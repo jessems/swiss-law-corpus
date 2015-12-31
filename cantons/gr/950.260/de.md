@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.260"
 title: "Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39317/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7708"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Vollziehungsverordnung zum Gesetz über den sozialen
 Wohnungsbau und die Verbesserung der Wohnverhältnisse
 im Berggebiet
-Vom 5. Oktober 1984 (Stand 1. Januar 2008)
+Vom 5. Oktober 1984 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 15 des Gesetzes über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet1)
 vom Grossen Rat erlassen am 5. Oktober 19842)
@@ -27,7 +27,7 @@ Art. 1
 Art
 1
 Die Bürgschaft wird in der Regel als einfache Bürgschaft gemäss Artikel 495 des
-Schweizerischen Obligationenrechtes 3) errichtet.
+Schweizerischen Obligationenrechtes3) errichtet.
 Art. 2
 Umfang und Dauer
 1
@@ -36,7 +36,7 @@ Bei Wohnbauvorhaben kann der Kanton das investierte Fremdkapital bis zu höchste
 Die Bürgschaft wird nur für Nachgangshypotheken gewährt, wobei die Gesamtbelastung durch Hypotheken 95 Prozent der Anlagekosten nicht übersteigen darf.
 3
 Die Verbürgung setzt voraus, dass die Gemeinde oder Dritte sich verpflichten,
-einen allfälligen Verlust aus der Bürgschaft von 40-70 Prozent zu übernehmen.
+einen allfälligen Verlust aus der Bürgschaft von 70 Prozent zu übernehmen. *
 1)
 2)
 3)
@@ -106,8 +106,7 @@ Einkommens- und Vermögensgrenze
 1
 Die Darlehensbeiträge werden gewährt, soweit das steuerbare Einkommen nach direkter Bundessteuer aller Bewohner 50 000 Franken nicht übersteigt und das Reinvermögen nicht höher ist als 144 000 Franken. *
 2
-Für jedes minderjährige oder sich noch in Ausbildung befindende Kind und für
-jede andere Person, mit Ausnahme des Ehegatten, der eingetragenen Partnerin oder
+Für jedes minderjährige oder sich noch in Ausbildung befindende Kind und für jede andere Person, mit Ausnahme des Ehegatten, der eingetragenen Partnerin oder
 des eingetragenen Partners, für welche die Familie aufkommt, erhöht sich die zulässige Einkommensgrenze um 2500 Franken und die zulässige Vermögensgrenze um
 16 900 Franken. *
 3
@@ -171,7 +170,8 @@ Wohnhygienische Sanierungen
 Ausserhalb des Berggebietes im Sinne des landwirtschaftlichen Produktionskatasters können Beiträge an die Zu- und Ableitung von Wasser und den Einbau sanitärer
 Installationen ausgerichtet werden.
 2
-Für den Beitragssatz von Kanton und Gemeinden, die Einkommens- und Vermögensgrenze sowie die übrigen Voraussetzungen sind die Bestimmungen über die Verbesserung der Wohnverhältnisse in Berggebieten massgebend.
+Für den Beitragssatz von Kanton und Gemeinden, die Einkommens- und Vermögensgrenze sowie die übrigen Voraussetzungen sind die Bestimmungen über die
+Verbesserung der Wohnverhältnisse in Berggebieten massgebend.
 
 1.3. ERWERB VON WOHNUNGS- UND HAUSEIGENTUM
 Art. 17
@@ -183,7 +183,9 @@ Bau von preisgünstigen Wohnungen.
 Art. 18
 Voraussetzungen
 1
-Der Erwerb von Wohnungs- und Hauseigentum wird gefördert, soweit er dem eigenen Bedarf natürlicher Personen dient und ein Eigenkapital von mindestens 5 Prozent der Anlagekosten ausgewiesen wird.
+Der Erwerb von Wohnungs- und Hauseigentum wird gefördert, soweit er dem
+eigenen Bedarf natürlicher Personen dient und ein Eigenkapital von mindestens 5
+Prozent der Anlagekosten ausgewiesen wird.
 2
 Im übrigen gelten die Voraussetzungen gemäss Artikel 5.
 
@@ -204,8 +206,8 @@ Geltungsbereich
 1
 Leistungen für den Bau, die Erneuerung und den Erwerb von Wohnungen und
 Hauseigentum im Sinne dieses 1. Abschnittes werden nur ausgerichtet, wenn keine
-Beiträge gemäss den Bestimmungen über die Verbesserung der Wohnverhältnisse im
-Berggebiet1) ausgelöst werden können.
+Beiträge gemäss den Bestimmungen über die Verbesserung der Wohnverhältnisse
+im Berggebiet4) ausgelöst werden können.
 Art. 21
 Finanzierung Kanton
 1
@@ -216,7 +218,11 @@ Für Nachgangshypotheken dürfen jährlich Bürgschaften bis zu 5 Mio. Franken e
 Art. 22
 Beteiligung der Gemeinde oder Dritter
 1
-Voraussetzung für Beitragsleistungen des Kantons ist, dass die Gemeinde die Leistungen im Sinne dieser Verordnung je nach Finanzkraft zu 40-70 Prozent übernimmt. Der Beitrag Dritter wird durch die Regierung bestimmt. Für wohnhygienische Sanierungen gelten die Bestimmungen über die Verbesserung der Wohnverhältnisse im Berggebiet2).
+Voraussetzung für Beitragsleistungen des Kantons ist, dass die Gemeinde die Leistungen im Sinne dieser Verordnung vorbehältlich bestehender Vereinbarungen zu 70
+Prozent übernimmt. Der Beitrag Dritter wird durch die Regierung bestimmt. Dieser
+Absatz gilt nicht für Verbesserungen der Wohnverhältnisse im Berggebiet. *
+2
+Für wohnhygienische Sanierungen gelten die Bestimmungen über die Verbesserung der Wohnverhältnisse im Berggebiet. *
 Art. 23
 Bauliche Anforderungen
 1
@@ -226,29 +232,27 @@ für zweckmässige, nach wirtschaftlichen Grundsätzen und bewährten Erkenntnis
 b)
 für Wohnungen, deren Wohnfläche ein bestimmtes Mindestmass erreicht und
 die Ausstattung bestimmte Mindestanforderungen erfüllt.
+
+4)
+
+Art. 31 ff.
+
+5
+
+950.260
 Art. 24
 Weitere Voraussetzungen
 1
 Die Gewährung von Leistungen setzt voraus, dass
 a)
 die vorgesehenen Kapitalverzinsungen nicht höher sind als die jeweiligen Ansätze der Graubündner Kantonalbank;
-1)
-2)
-
-Art. 31 ff.
-Art. 31 ff.
-
-5
-
-950.260
 b)
-c)
-d)
-
 die Erstellungskosten ein bestimmtes Mass nicht überschreiten;
+c)
 die Landkosten nicht übersetzt sind;
-die Eigentümerlasten unter Ausschluss der Verzinsung des Eigenkapitals in einem angemessenen Verhältnis zum Einkommen stehen.
-
+d)
+die Eigentümerlasten unter Ausschluss der Verzinsung des Eigenkapitals in
+einem angemessenen Verhältnis zum Einkommen stehen.
 Art. 25
 Prioritäten
 1
@@ -285,14 +289,13 @@ Zweckerhaltung
 1
 Die mit der Wohnbauhilfe verbilligten Mietwohnungen dürfen während 25 Jahren
 nur für Wohnzwecke im Rahmen der in der Beitragsverfügung enthaltenen Bedingungen verwendet werden.
-
 6
 
 950.260
 Art. 29
 Kaufs- und Vorkaufsrecht
 1
-Die Ausübung des Kaufs- und Vorkaufsrechts im Sinne von Artikel 9 des Gesetzes1) verfügt die Regierung.
+Die Ausübung des Kaufs- und Vorkaufsrechts im Sinne von Artikel 9 des Gesetzes5) verfügt die Regierung.
 Art. 30
 Zuständigkeit und Verfahren
 1
@@ -301,10 +304,9 @@ hat bei der zuständigen kantonalen Amtsstelle ein Gesuch mit Finanzierungsauswe
 einzureichen. Nach Abklärung der Voraussetzungen entscheidet die Regierung.
 2
 Der Gesuchsteller hat innerhalb von 30 Tagen seit Erhalt der Beitragszusicherung
-der kantonalen Amtsstelle schriftlich mitzuteilen, ob er die an die Zusicherung ge knüpften Verpflichtungen übernimmt. Die Annahme hat vorbehaltlos zu erfolgen.
+der kantonalen Amtsstelle schriftlich mitzuteilen, ob er die an die Zusicherung geknüpften Verpflichtungen übernimmt. Die Annahme hat vorbehaltlos zu erfolgen.
 3
-Übernimmt der Gesuchsteller die an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht, so fällt die getroffene Verfügung dahin. Die zuständige
-kantonale Amtsstelle kann die Frist gemäss Absatz 2 nötigenfalls erstrecken.
+Übernimmt der Gesuchsteller die an die Beitragszusicherung geknüpften Verpflichtungen nicht fristgerecht, so fällt die getroffene Verfügung dahin. Die zuständige kantonale Amtsstelle kann die Frist gemäss Absatz 2 nötigenfalls erstrecken.
 
 2. Verbesserung der Wohnverhältnisse im Berggebiet
 Art. 31 *
@@ -312,50 +314,15 @@ Beitragsansatz
 1
 Der Kantonsbeitrag beträgt zusammen mit dem Beitrag der Gemeinde, in welcher
 die Verbesserung ausgeführt wird, 50 Prozent der anrechenbaren Kosten. Die zuständige Bewilligungsinstanz setzt die anrechenbaren Kosten nach dem Ausmass der
-vorgesehenen Massnahmen, der Finanzlage des Gesuchstellers und den im kantona len Budget bereitgestellten Mitteln fest.
-Art. 32
-Beitrag der Gemeinde
-1
-Der Gemeindebeitrag wird nach der Finanzkraft der Gemeinde wie folgt abge stuft: *
-Finanzkraftkategorie
+vorgesehenen Massnahmen, der Finanzlage des Gesuchstellers und den im kantonalen Budget bereitgestellten Mitteln fest.
+Art. 32 *
 
-Gemeindeleistung und anrechenbare
-Leistung Dritter in Prozenten der anrechenbaren Kosten
+…
 
-I
-
-20
-
-II
-
-16
-
-III
-
-12
-
-IV
-
-10
-
-V
-
-6
-
-1)
-
-BR 950.250
-
-7
-
-950.260
-2
-
-Der Beitrag der Gemeinde kann auch von Dritten übernommen werden. Diese Beitragsleistungen unterliegen den gleichen Bedingungen wie die Anteile der Gemeinden.
 Art. 33
 Verfahren
 1
-Die Gemeinden können die Beitragsleistung durch Gesetz allgemeingültig festlegen. Gesuche sind innert Monatsfrist durch die zuständige Gemeindebehörde zu erledigen.
+Gesuche sind beim zuständigen Amt einzureichen. *
 Art. 34 *
 
 …
@@ -364,12 +331,22 @@ Art. 34 *
 Art. 35
 Ausführungsbestimmungen
 1
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen 1).
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen6).
+
+5)
+6)
+
+BR 950.250
+BR 950.270
+
+7
+
+950.260
 Art. 36
 Inkrafttreten
 1
 Diese Verordnung tritt zusammen mit dem Gesetz über den sozialen Wohnungsbau
-und die Verbesserung der Wohnverhältnisse im Berggebiet in Kraft. 2)
+und die Verbesserung der Wohnverhältnisse im Berggebiet in Kraft.7)
 2
 Ihr widersprechende Erlasse gelten als aufgehoben.
 Art. 37
@@ -377,15 +354,13 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung zum
 Gesetz über die Verbesserung der Wohnverhältnisse im Berggebiet des Kantons
-Graubünden vom 23. Februar l9713) aufgehoben.
+Graubünden vom 23. Februar l9718) aufgehoben.
 
-1)
-2)
-3)
+7)
+8)
 
 8
 
-BR 950.270
 Gesetz mit RB 2868/85 auf den 1. Januar 1986 in Kraft gesetzt.
 AGS 1971, 76
 
@@ -405,6 +380,11 @@ Beschluss
 18.04.2007
 18.04.2007
 18.04.2007
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.01.1986
@@ -419,6 +399,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -433,6 +418,11 @@ Art. 8 Abs. 2
 Art. 31
 Art. 32 Abs. 1
 Art. 34
+Art. 2 Abs. 3
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 32
+Art. 33 Abs. 1
 
 Änderung
 Erstfassung
@@ -447,10 +437,19 @@ geändert
 totalrevidiert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 
 AGS Fundstelle
 2007, 1029
--
+2014-029
+2014-029
+2014-029
+2014-029
+2014-029
 
 9
 
@@ -459,6 +458,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 3
 Art. 5
 Art. 8
 Art. 8 Abs. 1
@@ -467,14 +467,19 @@ Art. 10
 Art. 11 Abs. 2
 Art. 12
 Art. 12 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 31
+Art. 32
 Art. 32 Abs. 1
+Art. 33 Abs. 1
 Art. 34
 
 10
 
 Beschluss
 05.10.1984
+18.11.2014
 02.10.1991
 02.10.1991
 16.11.1993
@@ -483,12 +488,17 @@ Beschluss
 02.10.1991
 02.10.1991
 16.11.1993
+18.11.2014
+18.11.2014
 18.04.2007
+18.11.2014
 18.04.2007
+18.11.2014
 18.04.2007
 
 Inkrafttreten
 01.01.1986
+01.01.2016
 01.01.1991
 01.01.1991
 16.11.1993
@@ -497,12 +507,17 @@ Inkrafttreten
 01.01.1991
 01.01.1991
 16.11.1993
+01.01.2016
+01.01.2016
 01.01.2008
+01.01.2016
 01.01.2008
+01.01.2016
 01.01.2008
 
 Änderung
 Erstfassung
+geändert
 totalrevidiert
 totalrevidiert
 geändert
@@ -511,10 +526,19 @@ Titel geändert
 geändert
 totalrevidiert
 geändert
+geändert
+eingefügt
 totalrevidiert
+aufgehoben
+geändert
 geändert
 aufgehoben
 
 AGS Fundstelle
+2014-029
 2007, 1029
+2014-029
+2014-029
+2014-029
+2014-029
 -

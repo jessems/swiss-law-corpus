@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.260"
 title: "Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39317/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245115/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7708"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Ordinaziun executiva tar la lescha davart la construcziun
 d'abitaziuns socialas e la meglieraziun da las relaziuns
 d'abitar en il territori da muntogna
-dals 05-10-1984 (versiun dals 01-01-2008)
+dals 05-10-1984 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 15 da la lescha davart la construcziun d'abitaziuns socialas e la
-meglieraziun da las relaziuns d'abitar en il territori da muntogna 1)
+meglieraziun da las relaziuns d'abitar en il territori da muntogna1)
 relaschada dal cussegl grond ils 5 d'october 19842)
 
 1. Construcziun, renovaziun ed acquist d'abitaziuns e da
@@ -28,7 +28,7 @@ Art. 1
 Gener
 1
 La garanzia vegn fundada per regla sco garanzia simpla tenor l'artitgel 495 dal
-dretg d'obligaziuns 3).
+dretg d'obligaziuns3).
 Art. 2
 Dimensiun e durada
 1
@@ -53,8 +53,8 @@ CS 220
 950.260
 3
 
-La garanzia premetta che la vischnanca u las terzas persunas s'obligheschan da
-surpigliar in'eventuala perdita or da la garanzia da 40 – 70 pertschient.
+La garanzia premetta che la vischnanca u las terzas persunas s'obligheschian da
+surpigliar 70 pertschient d'ina eventuala perdita or da la garanzia. *
 4
 La tariffa da tschains da las ipotecas da successiun garantidas na dastga betg esser
 pli auta che quella da la banca chantunala grischuna.
@@ -198,7 +198,8 @@ entradas e da la facultad sco er per las ulteriuras premissas èn decisivas las
 disposiziuns davart la meglieraziun da las relaziuns d'abitar en il territori da
 muntogna.
 
-1.3. ACQUIST DA PROPRIETAD D'ABITAZIUNS E DA CHASAS
+1.3. ACQUIST DA PROPRIETAD D'ABITAZIUNS E DA
+CHASAS
 Art. 17
 Gener, dimensiun e durada
 1
@@ -211,11 +212,13 @@ Premissas
 L'acquist da proprietad d'abitaziuns e da chasas vegn promovì, uschenavant ch'el
 serva a l'agen basegn da persunas natiralas ed uschenavant ch'i vegn cumprovà in
 agen chapital d'almain 5 pertschient dals custs d'investiziun.
-2
-Dal rest valan las premissas tenor l'artitgel 5.
 4
 
 950.260
+2
+
+Dal rest valan las premissas tenor l'artitgel 5.
+
 Art. 19
 Limita da las entradas e da la facultad
 1
@@ -231,7 +234,7 @@ Champ d'applicaziun
 Las prestaziuns per la construcziun, per la renovaziun e per l'acquist d'abitaziuns e
 da proprietad da chasas en il senn da questa emprima part vegnan pajadas mo, sch'i
 na pon betg vegnir deliberadas contribuziuns tenor las disposiziuns davart la
-meglieraziun da las relaziuns d'abitar en il territori da muntogna 1).
+meglieraziun da las relaziuns d'abitar en il territori da muntogna4).
 Art. 21
 Finanziaziuntras il chantun
 1
@@ -244,11 +247,14 @@ milliuns francs.
 Art. 22
 Participaziun da la vischnanca u da terzas persunas
 1
-La premissa per las contribuziuns dal chantun è che la vischnanca surpiglia 40–70
-pertschient da las prestaziuns en il senn da questa ordinaziun e tenor sia forza
-finanziala. La contribuziun da terzas persunas vegn fixada da la regenza. Per
-sanaziuns da l'igiena d'abitar valan las disposiziuns davart la meglieraziun da las
-relaziuns d'abitar en il territori da muntogna. 2)
+La premissa per las contribuziuns dal chantun è che la vischnanca surpiglia 70
+pertschient da las prestaziuns en il senn da questa ordinaziun, cun resalva da
+cunvegnas existentas. La contribuziun da terzas persunas vegn fixada da la regenza.
+Quest alinea na vala betg en cas da meglieraziuns da las relaziuns d'abitar en il
+territori da muntogna. *
+2
+Per sanaziuns da l'igiena d'abitar valan las disposiziuns davart la meglieraziun da
+las relaziuns d'abitar en il territori da muntogna. *
 Art. 23
 Pretensiuns architectonicas
 1
@@ -260,11 +266,8 @@ b)
 per abitaziuns, da las qualas la surfatscha d'abitar cuntanscha ina tscherta
 mesira minimala e da las qualas l'equipament ademplescha tschertas
 pretensiuns minimalas.
+4)
 
-1)
-2)
-
-art. 31 ss.
 art. 31 ss.
 
 5
@@ -289,8 +292,8 @@ Prioritads
 1
 La regenza vul cuntanscher ina collavuraziun cun ils instituts da daners per crear
 pussaivladads da finanziaziun favuraivlas, sco models da respargns immobigliars e
-tariffas da tschains ipotecars pli bunmartgadas. Edifizis d'abitar cun pussaivladads da
-finanziaziun favuraivlas vegnan preferids.
+tariffas da tschains ipotecars pli bunmartgadas. Edifizis d'abitar cun pussaivladads
+da finanziaziun favuraivlas vegnan preferids.
 2
 Tar la concessiun da prestaziuns stoi vegnir procurà per ina repartiziun regiunala
 adequata che correspunda als basegns.
@@ -336,7 +339,7 @@ Art. 29
 Dretg da cumpra e da precumpra
 1
 La regenza dispona l'applicaziun dal dretg da cumpra e da precumpra en il senn da
-l'artitgel 9 da la lescha1).
+l'artitgel 9 da la lescha5).
 Art. 30
 Cumpetenza e procedura
 1
@@ -365,57 +368,22 @@ imputabels. L'instanza da permissiun cumpetenta fixescha ils custs imputabels te
 la dimensiun da las mesiras previsas, tenor la situaziun finanziala da la petenta u dal
 petent e tenor ils meds finanzials che vegnan mess a disposiziun en il preventiv
 chantunal.
-Art. 32
-Contribuziun da la vischnanca
-1
-La contribuziun communala vegn graduada tenor la forza finanziala da la
-vischnanca sco suonda: *
+Art. 32 *
 
-1)
+…
+
+Art. 33
+Procedura
+1
+Las dumondas ston vegnir inoltradas a l'uffizi cumpetent. *
+
+5)
 
 DG 950.250
 
 7
 
 950.260
-Categoria da la forza finanziala
-
-Prestaziun da la vischnanca e
-prestaziuns imputablas da terzas
-persunas en pertschients dals custs
-imputabels
-
-I
-
-20
-
-II
-
-16
-
-III
-
-12
-
-IV
-
-10
-
-V
-
-6
-
-2
-
-La contribuziun communala po er vegnir surpigliada da terzas persunas. Questas
-prestaziuns da contribuziuns èn suttamessas a las medemas cundiziuns sco las parts
-da las vischnancas.
-Art. 33
-Procedura
-1
-Las vischnancas pon fixar la prestaziun da contribuziuns tras lescha sco
-generalmain valaivla. Las dumondas ston vegnir liquidadas da l'autoritad
-communala cumpetenta entaifer in mais.
 Art. 34 *
 
 …
@@ -424,37 +392,31 @@ Art. 34 *
 Art. 35
 Disposiziuns executivas
 1
-La regenza relascha las disposiziuns executivas necessarias. 1)
+La regenza relascha las disposiziuns executivas necessarias.6)
 Art. 36
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur ensemen cun la lescha davart la construcziun
 d'abitaziuns socialas e la meglieraziun da las relaziuns d'abitar en il territori da
-muntogna.2)
+muntogna.7)
 2
 Relaschs che cuntrafan a questa ordinaziun valan sco abolids.
-
-1)
-2)
-
-8
-
-DG 950.270
-mess en vigur la lescha cun CR 2868/85 per il 1. da schaner 1986
-
-950.260
 Art. 37
 Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa ordinaziun vegn abolida l'ordinaziun executiva tar
 la lescha davart la meglieraziun da las relaziuns d'abitar en ils territoris da muntogna
-dal chantun Grischun dals 23 da favrer 19713).
+dal chantun Grischun dals 23 da favrer 19718).
 
-3)
+6)
+7)
+8)
 
+8
+
+DG 950.270
+mess en vigur la lescha cun CR 2868/85 per il 1. da schaner 1986
 CUL 1971, 76
-
-9
 
 950.260
 
@@ -472,8 +434,11 @@ Conclus
 18-04-2007
 18-04-2007
 18-04-2007
-
-10
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 
 Entrada en vigur
 01-01-1986
@@ -488,6 +453,11 @@ Entrada en vigur
 01-01-2008
 01-01-2008
 01-01-2008
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -502,6 +472,11 @@ Art. 8 al. 2
 Art. 31
 Art. 32 al. 1
 Art. 34
+Art. 2 al. 3
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 32
+Art. 33 al. 1
 
 Modificaziun
 emprima versiun
@@ -516,16 +491,28 @@ midada
 revisiun totala
 midada
 aboliziun
+midada
+midada
+integraziun
+aboliziun
+midada
 
 Publicaziun en la CUL
 2007, 1029
--
+2014-029
+2014-029
+2014-029
+2014-029
+2014-029
+
+9
 
 950.260
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2 al. 3
 Art. 5
 Art. 8
 Art. 8 al. 1
@@ -534,12 +521,19 @@ Art. 10
 Art. 11 al. 2
 Art. 12
 Art. 12 al. 1
+Art. 22 al. 1
+Art. 22 al. 2
 Art. 31
+Art. 32
 Art. 32 al. 1
+Art. 33 al. 1
 Art. 34
+
+10
 
 Conclus
 05-10-1984
+18-11-2014
 02-10-1991
 02-10-1991
 16-11-1993
@@ -548,12 +542,17 @@ Conclus
 02-10-1991
 02-10-1991
 16-11-1993
+18-11-2014
+18-11-2014
 18-04-2007
+18-11-2014
 18-04-2007
+18-11-2014
 18-04-2007
 
 Entrada en vigur
 01-01-1986
+01-01-2016
 01-01-1991
 01-01-1991
 16-11-1993
@@ -562,12 +561,17 @@ Entrada en vigur
 01-01-1991
 01-01-1991
 16-11-1993
+01-01-2016
+01-01-2016
 01-01-2008
+01-01-2016
 01-01-2008
+01-01-2016
 01-01-2008
 
 Modificaziun
 emprima versiun
+midada
 revisiun totala
 revisiun totala
 midada
@@ -576,12 +580,19 @@ midada dal titel
 midada
 revisiun totala
 midada
+midada
+integraziun
 revisiun totala
+aboliziun
+midada
 midada
 aboliziun
 
 Publicaziun en la CUL
+2014-029
 2007, 1029
+2014-029
+2014-029
+2014-029
+2014-029
 -
-
-11

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.260"
 title: "Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39317/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245115/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7708"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Ordinanza d'esecuzione della legge sulla costruzione di
 abitazioni a scopo sociale e sul miglioramento delle
 condizioni d'abitazione nella regione di montagna
-del 5 ottobre 1984 (stato 1 gennaio 2008)
+del 5 ottobre 1984 (stato 1 gennaio 2016)
 
 emanata dal Gran Consiglio il 5 ottobre 19841)
-giusta l'art. 15 della legge sulla costruzione di abitazioni a scopo sociale e sul mi glioramento delle condizioni d'abitazione nella regione di montagna 2)
+giusta l'art. 15 della legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna2)
 
 1. Costruzione, rinnovo e accesso alla proprietà di abitazioni e di
 case familiari
@@ -27,7 +27,7 @@ Art. 1
 Genere
 1
 La fideiussione viene di regola istituita quale fideiussione semplice ai sensi
-dell'articolo 495 del codice svizzero delle obbligazioni. 3)
+dell'articolo 495 del codice svizzero delle obbligazioni.3)
 Art. 2
 Estensione e durata
 1
@@ -36,8 +36,7 @@ investito di terzi fino a un massimo del 35 per cento dei costi dell'impianto.
 2
 La fideiussione viene concessa soltanto per ipoteche di grado inferiore; l'onere totale delle ipoteche non può superare il 95 per cento dei costi dell'impianto.
 3
-La garanzia presuppone l'impegno del comune o di terzi di assumersi tra il 40 e il
-70 per cento di un'eventuale perdita risultante dalla fideiussione.
+La garanzia presuppone l'impegno del comune o di terzi di assumersi il 70 per cento di un'eventuale perdita risultante dalla fideiussione. *
 1)
 2)
 3)
@@ -120,7 +119,7 @@ Agli anziani invalidi e persone bisognose di cure si attribuisce come reddito 1/
 del patrimonio eccedente il limite consentito.
 5
 Il Governo adegua le quote di cui ai capoversi 1 e 2 alle nuove situazioni e in casi
-di vigore può derogare dal limite reddituale e patrimoniale. 1)
+di vigore può derogare dal limite reddituale e patrimoniale.4)
 
 1.1.3. Contributi suppletivi
 Art. 9
@@ -144,12 +143,12 @@ Limite reddituale e patrimoniale
 1
 I contributi suppletivi vengono concessi per quanto, dopo detrazione dell'imposta
 federale diretta, il reddito imponibile di tutte le persone non superi 50 000 franchi e
-il patrimonio netto non sia superiore a 144 000 franchi.2) *
+il patrimonio netto non sia superiore a 144 000 franchi.5) *
 2
 Per il resto si applicano le disposizioni conformemente all'articolo 8.
 
-1)
-2)
+4)
+5)
 
 Aliquote giusta il cpv. 1 e 2 adeguate con DG del 16 novembre 1993
 Aliquote adeguate con DG del 16 nov. 1993
@@ -218,7 +217,7 @@ Campo di validità
 1
 I contributi per la costruzione, il rinnovo e l'accesso alla proprietà di appartamenti e
 case familiari ai sensi del presente capitolo primo vengono erogati soltanto se mancano i presupposti per contributi giusta le disposizioni per il miglioramento delle
-condizioni di abitazione nella regione di montagna. 1)
+condizioni di abitazione nella regione di montagna.6)
 Art. 21
 Finanziamento del Cantone
 1
@@ -226,14 +225,17 @@ La spesa del Cantone per la promozione della costruzione di abitazioni aggiunta 
 mezzi per il miglioramento delle condizioni di abitazione nella regione di montagna
 non può superare annualmente 1,8 milioni di franchi.
 2
-Per ipoteche di grado inferiore possono essere assunte annualmente fideiussioni
-fino a 5 milioni di franchi.
+Per ipoteche di grado inferiore possono essere assunte annualmente fideiussioni fino a 5 milioni di franchi.
 Art. 22
 Partecipazione del comune o di terzi
 1
-I contributi del Cantone vengono versati a condizione che il comune si assuma a
-seconda della capacità finanziaria dal 40 al 70 per cento delle prestazioni giusta la
-presente ordinanza. Il Governo stabilisce il contributo di terzi. Per i risanamenti igienico-edilizi fanno stato le disposizioni per il miglioramento delle condizioni di abitazione nella regione di montagna. 2)
+I contributi del Cantone vengono versati a condizione che il comune si assuma il
+70 per cento delle prestazioni giusta la presente ordinanza, fatte salve convenzioni
+esistenti. Il Governo stabilisce il contributo di terzi. Questo capoverso non fa stato
+per miglioramenti delle condizioni d'abitazione nella regione di montagna. *
+2
+Per i risanamenti di igiene abitativa fanno stato le disposizioni per il miglioramento
+delle condizioni di abitazione nella regione di montagna. *
 Art. 23
 Requisiti edilizi
 1
@@ -244,6 +246,14 @@ collaudate della tecnica edilizia;
 b)
 per abitazioni la cui superficie abitabile è sufficiente e nelle quali la dotazione
 raggiunge un determinato livello minimo.
+
+6)
+
+Art. 31 segg.
+
+5
+
+950.260
 Art. 24
 Ulteriori presupposti
 1
@@ -251,23 +261,12 @@ La concessione di contributi presuppone che:
 a)
 i previsti interessi del capitale non superino i tassi del momento della Banca
 cantonale grigione;
-1)
-2)
-
-Art. 31 segg.
-Art. 31 segg.
-
-5
-
-950.260
 b)
-c)
-d)
-
 i costi di costruzione non superino determinati limiti;
+c)
 i costi del terreno non siano eccessivi;
-gli oneri del proprietario esclusi gli interessi del capitale proprio siano adegua tamente proporzionati al reddito.
-
+d)
+gli oneri del proprietario esclusi gli interessi del capitale proprio siano adeguatamente proporzionati al reddito.
 Art. 25
 Priorità
 1
@@ -298,19 +297,19 @@ devono essere sospesi per il prossimo termine di disdetta possibile.
 La restituzione dei mutui e dei contributi suppletivi percepiti ingiustamente deve
 essere pretesa con un interesse del 5 per cento immediatamente dopo la constatazione della percezione abusiva. Il diritto di pretendere il rimborso si estingue entro 10
 anni dall'erogazione.
+
+6
+
+950.260
 Art. 28
 Conservazione della destinazione
 1
 Le abitazioni date in affitto ridotto con l'aiuto della costruzione di abitazioni per un
 periodo di 25 anni possono essere usate soltanto per abitarvi nei limiti delle condizioni contenute nella decisione di contributo.
-
-6
-
-950.260
 Art. 29
 Diritto di acquisto di prelazione
 1
-Il Governo dispone l'esercizio del diritto di acquisto e di prelazione giusta l'articolo 9 della legge.1)
+Il Governo dispone l'esercizio del diritto di acquisto e di prelazione giusta l'articolo 9 della legge.7)
 Art. 30
 Competenza e procedura
 1
@@ -320,7 +319,7 @@ di abitazione, deve presentare al competente ufficio cantonale una domanda corre
 Entro 30 giorni dalla ricezione della promessa di contributo il richiedente deve comunicare per iscritto all'ufficio cantonale se intende assumersi gli obblighi collegati
 all'assegnazione. L'accettazione deve avvenire senza riserve.
 3
-Se il richiedente non si assume entro termine utile gli obblighi collegati all'assegna zione di contributo, la decisione emanata decade. Il competente ufficio cantonale
+Se il richiedente non si assume entro termine utile gli obblighi collegati all'assegnazione di contributo, la decisione emanata decade. Il competente ufficio cantonale
 può prorogare all'occorrenza il termine ai sensi del capoverso 2.
 
 2. Miglioramento delle condizioni d’abitazione nella regione di
@@ -329,88 +328,53 @@ Art. 31 *
 Aliquota di contributo
 1
 Il contributo cantonale ammonta, insieme al contributo del comune nel quale viene
-eseguito il miglioramento, al 50 per cento delle spese computabili. L'autorità compe tente per il rilascio dell'autorizzazione fissa le spese computabili in base alle misure
+eseguito il miglioramento, al 50 per cento delle spese computabili. L'autorità competente per il rilascio dell'autorizzazione fissa le spese computabili in base alle misure
 previste, alla situazione finanziaria del richiedente e ai mezzi a disposizione nel preventivo cantonale.
-Art. 32
-Contributo del comune
+Art. 32 *
+
+…
+
+Art. 33
+Procedura
 1
-Il contributo del comune viene graduato secondo la sua capacità finanziaria come
-segue: *
-Gruppo di capacità finanziaria
+Le domande vanno inoltrate all'Ufficio competente. *
+Art. 34 *
 
-Contributo del comune e contributi
-computabili di terzi indicati in percentuali delle spese computabili
+7)
 
-I
-
-20
-
-II
-
-16
-
-III
-
-12
-
-IV
-
-10
-
-1)
+…
 
 CSC 950.250
 
 7
 
 950.260
-Gruppo di capacità finanziaria
-
-Contributo del comune e contributi
-computabili di terzi indicati in percentuali delle spese computabili
-
-V
-
-6
-
-2
-
-Il contributo del comune può essere assunto da terzi. Queste prestazioni di contri buto sono soggette alle medesime condizioni come le quote dei comuni.
-Art. 33
-Procedura
-1
-I comuni possono fissare mediante legge generalmente vincolante la prestazione di
-contributo. Le domande devono essere evase entro un mese dalla competente autorità comunale.
-Art. 34 *
-
-…
-
 3. Disposizioni di attuazione, entrata in vigore
 Art. 35
 Disposizioni di attuazione
 1
-Il Governo emana le necessarie disposizioni di attuazione. 1)
+Il Governo emana le necessarie disposizioni di attuazione.8)
 Art. 36
 Entrata in vigore
 1
-La presente ordinanza entra in vigore insieme con la legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna.2)
+La presente ordinanza entra in vigore insieme con la legge sulla costruzione di abitazioni a scopo sociale e sul miglioramento delle condizioni d'abitazione nella regione di montagna.9)
 2
 Gli atti legislativi da essa divergenti sono considerati come abrogati.
 Art. 37
 Abrogazioni
 1
 Con l'entrata in vigore della presente ordinanza viene abrogata l'ordinanza d'esecuzione della legge concernente il miglioramento delle condizioni d'abitazione nelle
-regioni di montagna del Cantone del Grigioni del 23 febbraio 1971. 3)
+regioni di montagna del Cantone del Grigioni del 23 febbraio 1971.10)
 
-1)
-2)
-3)
-
-8
+8)
 
 CSC 950.270
 Legge dichiarata in vigore per il 1° gennaio 1986 con DG 2868/85
+10)
 AGS 1971, 76
+9)
+
+8
 
 950.260
 
@@ -428,6 +392,11 @@ Decisione
 18.04.2007
 18.04.2007
 18.04.2007
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.1986
@@ -442,6 +411,11 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -456,6 +430,11 @@ Art. 8 cpv. 2
 Art. 31
 Art. 32 cpv. 1
 Art. 34
+Art. 2 cpv. 3
+Art. 22 cpv. 1
+Art. 22 cpv. 2
+Art. 32
+Art. 33 cpv. 1
 
 Cambiamento
 prima versione
@@ -470,10 +449,19 @@ modifica
 revisione totale
 modifica
 abrogazione
+modifica
+modifica
+introduzione
+abrogazione
+modifica
 
 Rimando AGS
 2007, 1029
--
+2014-029
+2014-029
+2014-029
+2014-029
+2014-029
 
 9
 
@@ -482,6 +470,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 3
 Art. 5
 Art. 8
 Art. 8 cpv. 1
@@ -490,14 +479,19 @@ Art. 10
 Art. 11 cpv. 2
 Art. 12
 Art. 12 cpv. 1
+Art. 22 cpv. 1
+Art. 22 cpv. 2
 Art. 31
+Art. 32
 Art. 32 cpv. 1
+Art. 33 cpv. 1
 Art. 34
 
 10
 
 Decisione
 05.10.1984
+18.11.2014
 02.10.1991
 02.10.1991
 16.11.1993
@@ -506,12 +500,17 @@ Decisione
 02.10.1991
 02.10.1991
 16.11.1993
+18.11.2014
+18.11.2014
 18.04.2007
+18.11.2014
 18.04.2007
+18.11.2014
 18.04.2007
 
 Entrata in vigore
 01.01.1986
+01.01.2016
 01.01.1991
 01.01.1991
 16.11.1993
@@ -520,12 +519,17 @@ Entrata in vigore
 01.01.1991
 01.01.1991
 16.11.1993
+01.01.2016
+01.01.2016
 01.01.2008
+01.01.2016
 01.01.2008
+01.01.2016
 01.01.2008
 
 Cambiamento
 prima versione
+modifica
 revisione totale
 revisione totale
 modifica
@@ -534,10 +538,19 @@ modifica titolo
 modifica
 revisione totale
 modifica
+modifica
+introduzione
 revisione totale
+abrogazione
+modifica
 modifica
 abrogazione
 
 Rimando AGS
+2014-029
 2007, 1029
+2014-029
+2014-029
+2014-029
+2014-029
 -
