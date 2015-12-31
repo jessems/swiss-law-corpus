@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/56517/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/56519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des automobiles et de la navigation
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
@@ -89,11 +89,11 @@ RS 747.201
 RSN 766.10
 5)
 er
-Teneur selon A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013, A du
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014, A du
 er
-18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du 17 décembre 2014
+17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015 et A du 16 décembre 2015
 er
-(FO 2014 N° 51) avec effet au 1 janvier 2015
+(FO 2015 N° 50) avec effet au 1 janvier 2016
 
 1
 
@@ -115,8 +115,8 @@ Permis de conduire (PCC) format carte de crédit:
 
 55.-
 
-- Duplicata, changement de nom, ajout-suppression de
-code ou de date d'échéance ............................................
+- Duplicata, changement de nom, ajout-suppression
+de code ou de date d'échéance .......................................
 
 45.-
 
@@ -405,6 +405,13 @@ Prolongation du stockage des plaques, par année.............
 
 30.-
 
+6.6
+
+Remplacement d'une plaque existante du même numéro,
+la plaque………………………………………………...........
+
+20.-
+
 7.
 
 Dispositions concernant les conducteurs de bateaux
@@ -463,6 +470,12 @@ conduite pour bateaux
 
 7.7.
 
+4
+
+Dispense de présenter les véhicules neufs au contrôle:
+- enquête, formation et délivrance de la dispense ou
+modification ou mutation .................................................
+
 8.
 
 Dispositions concernant les demandes de permis de
@@ -489,18 +502,12 @@ Examen pratique, catégories
 
 120.240.-
 
+761.43
 8.4.
-
-4
-
-Dispense de présenter les véhicules neufs au contrôle:
-- enquête, formation et délivrance de la dispense ou
-modification ou mutation .................................................
 
 Les examens supplémentaires lors d’échec théorique ou
 pratique sont facturés selon ch. 8.2 et 8.3.
 
-761.43
 8.5.
 
 Etablissement du permis de conduire ................................
@@ -612,18 +619,20 @@ l'étranger (assurance non comprise) ..................................
 9.13.
 10
 
+180.-
+
 Dispositions concernant le louage de bateaux et les
+5
+
+761.43
 écoles de navigation
+
+6
 
 10.1.
 
 Autorisation d'exploiter une entreprise de louage ...............
 
-180.-
-
-300.5
-
-761.43
 10.2.
 
 Contrôle périodique des bateaux de location, par
@@ -691,7 +700,7 @@ fixées par l'article 79 OCR
 Transports exceptionnels dont les poids et dimensions
 excèdent les normes fixées par l'article 79 OCR
 
-30.60.-
+300.30.60.-
 
 50.- à 500.-
 
@@ -760,12 +769,11 @@ Fr.
 
 150.-
 
-250.Poids total en
-kg de 36.000
-
-6
+250.-
 
 761.43
+Poids total en
+kg de 36.000
 à 56.000
 150.-
 
@@ -793,16 +801,17 @@ d'utilisation de la voie publique
 Courses automobiles, courses de motocycles, courses en
 circuit, selon le genre et la durée .......................................
 
-de
-
-150.- à 500.-
-
 13.2.
+13.3.
 
 Rallyes, moto-cross, karting, etc., selon le genre et la
 durée .................................................................................
 
-13.3.
+de
+
+150.- à 500.-
+
+30.- à 200.-
 
 Manifestations sportives nautiques, fêtes nautiques, etc.,
 selon le genre et la durée ..................................................
@@ -820,8 +829,6 @@ Autres manifestations sportives, selon le genre et la durée
 Autres demandes d'autorisations .......................................
 
 50.- à 500.-
-
-30.- à 200.-
 
 Le cas échéant, les frais de déplacement et d'enquête, selon chiffre 15 du
 présent ACE, seront perçus en sus des émoluments ci-dessus.
@@ -887,17 +894,17 @@ Frais de déplacement, d'enquête et travaux divers
 Les frais de déplacement et d'enquête sont supportés par les intéressés.
 En ce qui concerne les contrôles hors des locaux ou installations du service
 cantonal des automobiles et de la navigation, le tarif suivant est appliqué.
+
+7
+
+761.43
 15.1.
 
 Déplacement:
 - selon temps consacré, par heure .....................................
+- kilomètres parcourus .......................................................
 
 180.-.70
-7
-
-761.43
-- kilomètres parcourus .......................................................
-15.2.
 
 Service de police, remorquage, renflouage, recherches et
 travaux divers, selon matériel engagé, par heure...............
@@ -926,6 +933,8 @@ expressément mentionnés dans le présent arrêté, selon
 temps consacré, par heure ................................................
 
 180.-
+
+15.2.
 
 16.2.
 
@@ -961,9 +970,11 @@ Contrôles médicaux subséquents, frais de rappel ..............
 
 16.7.
 
-Carte de parcage pour handicapés ....................................
+Carte de parcage pour personnes handicapées:
+- établissement, modification, prolongation........................
+- délivrance d'un duplicata………………..……...................
 
-40.-
+40.20.-
 
 16.8.
 
@@ -1002,10 +1013,6 @@ satisfait à ses obligations.
 
 Lorsqu’un séquestre n’a pu être exécuté, l’annonce dans le système de
 recherche informatisé de police RIPOL est facturé 50 francs.
-5
-
-La notification d'une décision de retrait du permis de conduire par la police est
-assujettie à un émolument de 60 francs.
 
 6)
 
@@ -1016,6 +1023,10 @@ er
 Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1 janvier 2012
 
 761.43
+5
+
+La notification d'une décision de retrait du permis de conduire par la police est
+assujettie à un émolument de 60 francs.
 Art. 3 1Le SCAN édicte des directives d'application, en accord avec la
 législation fédérale, de l'article 16a de la loi sur la taxe des véhicules
 automobiles, des remorques et des bateaux concernant la mise aux enchères
@@ -1059,9 +1070,6 @@ Art. 9 Les plaques de contrôle déposées restent à la disposition du détente
 durant une période limitée d’une année.
 Art. 108) 1L'usager qui ne se présente pas pour une prestation sur rendezvous doit s'acquitter de l'émolument y relatif à moins qu'il n'ait informé le
 service par écrit dans les délais suivants:
-- pour les examens pratiques: 10 jours ouvrables à l'avance;
-- pour les autres prestations: 3 jours ouvrables à l'avance.
-
 7)
 8)
 
@@ -1074,6 +1082,8 @@ Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 201
 9
 
 761.43
+- pour les examens pratiques: 10 jours ouvrables à l'avance;
+- pour les autres prestations: 3 jours ouvrables à l'avance.
 2
 
 L'usager qui se présente pour une prestation sur rendez-vous sans les
