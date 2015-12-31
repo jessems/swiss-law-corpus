@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/125943/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/125955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.01.2015)
+vom 18.05.2005 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -908,7 +908,11 @@ Leistungen (Beurteilungsstufe C) können keine Gehaltsstufen angerechnet werden.
 4
 
 Eine gute Leistung (Beurteilungsstufe A) liegt vor, wenn die Zielvorgaben oder
-Leistungserwartungen erfüllt sind. Abweichungen davon sind im Beurteilungsblatt kurz zu begründen. *
+Leistungserwartungen erfüllt sind. *
+5
+
+Die Beurteilungsstufe ist im Beurteilungsblatt kurz zu begründen. *
+
 Art. 45
 Bemessungskriterien
 1
@@ -1484,14 +1488,16 @@ Kindes hatte;
 der Person, bei der das Kind überwiegend lebt oder bis zu seiner Mündigkeit lebte;
 der Person, auf welche die Familienzulagenordnung im Wohnsitzkanton
 des Kindes anwendbar ist;
-der Person mit dem höheren AHV-pflichtigen Einkommen.
+der Person mit dem höheren AHV-pflichtigen Einkommen aus unselbstständiger Erwerbstätigkeit;
 
 30
 
 153.011.1
 
-2
+f*
 
+der Person mit dem höheren AHV-pflichtigen Einkommen aus selbstständiger Erwerbstätigkeit.
+2
 Richten sich die Familienzulagenansprüche der erst- und der zweitanspruchsberechtigten Person nach den Familienzulagenordnungen von zwei verschiedenen Kantonen, so hat die zweitanspruchsberechtigte Person Anspruch auf die
 Differenz, wenn der gesetzliche Mindestansatz in ihrem Kanton höher ist als im
 anderen. *
@@ -1541,13 +1547,21 @@ Massgabe der Richtwerte gemäss Artikel 81 Absatz 1 ausgerichtet werden. *
 2
 
 Die Zulage wird durch die vorgesetzte Direktion oder die Staatskanzlei im Einvernehmen mit dem Personalamt festgesetzt.
-3
-
-Sie ist nicht pensionskassenpflichtig.
 
 31
 
 153.011.1
+
+3
+
+Im Einvernehmen mit dem Personalamt kann in begründeten Ausnahmefällen
+eine höhere Zulage festgesetzt werden. *
+4
+
+Die Zulage ist auf maximal fünf Jahre zu befristen. In begründeten Ausnahmefällen kann die Zulage im Einvernehmen mit dem Personalamt befristet verlängert werden. *
+5
+
+Sie ist nicht pensionskassenpflichtig. *
 
 Art. 81
 Übernahme einer befristeten Stellvertretung
@@ -1571,7 +1585,10 @@ Im Einvernehmen mit dem Personalamt kann in begründeten Ausnahmefällen
 eine höhere Zulage festgesetzt werden.
 3
 
-Für unbefristete Stellvertretungsverhältnisse ist Artikel 36 anwendbar.
+Die Zulage ist auf maximal fünf Jahre zu befristen. Sie ist nicht pensionskassenpflichtig. *
+4
+
+Für unbefristete Stellvertretungsverhältnisse ist Artikel 36 anwendbar. *
 
 Art. 82
 Aufhebung der Zulage
@@ -1585,6 +1602,11 @@ Zuständigkeit; Voraussetzung
 1
 Die Direktionen und die Staatskanzlei können beim Regierungsrat einen begründeten Antrag zur Überprüfung der Gehälter bestimmter Berufsgruppen oder
 einzelner Funktionen mit Bezug auf den Arbeitsmarkt stellen.
+
+32
+
+153.011.1
+
 2
 
 Ist eine Gehaltsanpassung aufgrund der Entwicklung auf dem Arbeitsmarkt
@@ -1601,10 +1623,6 @@ Sie wird nicht an die Teuerung angepasst.
 3
 
 Sie ist nicht pensionskassenpflichtig.
-
-32
-
-153.011.1
 
 5.1.4 Zulagen für Pikett-, Nacht- und Wochenenddienst *
 Art. 84a *
@@ -1631,6 +1649,11 @@ die Weiterausrichtung der Zulagen.
 Die Zulagen während der Arbeitsverhinderung bemessen sich im ersten Kalendermonat nach Massgabe der individuellen Einteilung gemäss Dienstplan
 und in der Folgezeit nach den durchschnittlich bezahlten Zulagen der letzten
 zwölf Monate.
+
+33
+
+153.011.1
+
 4
 
 Der Anspruch auf Zulagen während der Arbeitsverhinderung entsteht nach einer Karenzfrist von fünf Arbeitstagen, bei Krankheit und Unfall unter Vorlage ei nes Arztzeugnisses. Dauert die Arbeitsverhinderung länger als fünf Arbeitstage,
@@ -1645,10 +1668,6 @@ Anordnung hin ausserhalb der ordentlichen Arbeitszeit bereithalten, um nötigenf
 2
 
 Pikettdienst wird geleistet als Präsenzdienst oder als Bereitschaftsdienst.
-
-33
-
-153.011.1
 
 3
 
@@ -1678,6 +1697,14 @@ Präsenzdienst darf nur bei dienstlicher Notwendigkeit angeordnet werden.
 
 Die betroffenen Betriebe regeln die weiteren Einzelheiten.
 
+1)
+
+SR 822.111
+
+34
+
+153.011.1
+
 Art. 84e * 3 Bereitschaftsdienst
 1
 Bereitschaftsdienst leisten Mitarbeiterinnen und Mitarbeiter, die sich in einem
@@ -1693,15 +1720,6 @@ Die betroffenen Betriebe regeln die weiteren Einzelheiten.
 Art. 84f * 4 Zuständigkeit zur Anordnung
 1
 Zuständig für die Anordnung von Pikettdienst sind die Direktionen, die Staatskanzlei oder die von ihnen ermächtigten Organisationseinheiten.
-
-1)
-
-SR 822.111
-
-34
-
-153.011.1
-
 Art. 84g *
 
 Zulagen für Nacht- und Wochenenddienst
@@ -1717,8 +1735,8 @@ Wildhut entfällt die Nachtzulage. Die Nachtzulage ist gehaltsmässig mit einer
 angemessenen Höhereinreihung berücksichtigt. Die Wochenendarbeit ist jedoch zulagenberechtigt.
 Art. 84h * 2 Meldepflicht
 1
-Die geleisteten Nacht- und Wochenendarbeitsstunden sind dem Personalamt
-alle drei Monate zu melden.
+Die geleisteten Pikettdienste, Nacht- und Wochenendarbeitsstunden sind dem
+Personalamt mindestens alle drei Monate zu melden. *
 
 5.2 Prämien
 5.2.1 Leistungsprämie
@@ -1729,6 +1747,10 @@ Die durch die Direktionen und die Staatskanzlei bezeichneten Organisationseinhei
 2
 
 Die Leistungsprämie beträgt pro Jahr und Person höchstens 5000 Franken.
+
+35
+
+153.011.1
 
 3
 
@@ -1744,21 +1766,16 @@ Voraussetzungen
 Eine Leistungsprämie wird für Leistungen ausgerichtet, die nach ihrer Art, ihrem Umfang und ihrer Qualität deutlich über die nach der entsprechenden Stellenbeschreibung zu erwartende Leistung hinausgehen.
 2
 
-Als prämierungswürdige Leistungen kommen insbesondere in Betracht:
-
 a
 b
-
-ein besonders erfolgreicher Projekteinsatz,
-eine hervorragende Leistung auf einem Gebiet oder Teilgebiet,
-
-35
 c
 d
 e
 f
 
-153.011.1
+Als prämierungswürdige Leistungen kommen insbesondere in Betracht:
+ein besonders erfolgreicher Projekteinsatz,
+eine hervorragende Leistung auf einem Gebiet oder Teilgebiet,
 ein massgebender Beitrag im Rahmen eines Gruppeneinsatzes,
 ein besonderer Einsatz für die betreffende Organisationseinheit,
 eine besonders effiziente Problemlösung oder Auftragserledigung,
@@ -1791,6 +1808,10 @@ Massgabe der jeweiligen Personalbudgets verteilt. *
 Die Auszahlung erfolgt durch das Personalamt gestützt auf die Meldung der
 Direktionen und der Staatskanzlei.
 
+36
+
+153.011.1
+
 5.2.2 Innovationsprämie
 Art. 89
 Grundsatz
@@ -1805,11 +1826,6 @@ Inhalt
 Der Vorschlag soll möglichst präzis den verbesserungswürdigen Gegenstand,
 das Vorgehen zur erwünschten Verbesserung und den entsprechenden Nutzen
 darstellen.
-
-36
-
-153.011.1
-
 Art. 91
 Einreichen des Vorschlags
 1
@@ -1834,6 +1850,11 @@ melden.
 Die Amtsvorsteherin oder der Amtsvorsteher leitet Vorschläge, die einen überdurchschnittlichen Nutzen erwarten lassen, mit dem Antrag auf eine 1000 Franken übersteigende Entschädigung an die vorgesetzte Direktion oder an die
 Staatskanzlei weiter. Die Direktion oder die Staatskanzlei kann im Einvernehmen mit dem Personalamt eine Prämie nach Massgabe des Nutzens und des
 Werts des Vorschlags zusprechen.
+
+37
+
+153.011.1
+
 Art. 94
 Finanzielle Abwicklung
 1
@@ -1852,10 +1873,6 @@ und danach nach jeweils fünf weiteren geleisteten Dienstjahren. Für die Berech
 2
 
 Die Treueprämie entspricht einem bezahlten Urlaub von elf Arbeitstagen.
-
-37
-
-153.011.1
 
 3
 
@@ -1891,6 +1908,10 @@ Fallen durch Gesetz öffentliche Aufgaben an den Kanton, ist die in der entsprec
 
 Abwesenheiten infolge Krankheit werden als Dienstzeit angerechnet.
 
+38
+
+153.011.1
+
 Art. 98
 Nicht oder teilweise anrechenbare Dienstzeit
 1
@@ -1907,11 +1928,7 @@ Entscheid über Umwandlungsgesuche
 1
 Über Gesuche um Umwandlung der Treueprämie in Entgelt entscheiden die
 Direktionen und die Staatskanzlei oder die von ihnen ermächtigten Organisationseinheiten nach Massgabe der dienstlichen Bedürfnisse.
-
-38
 2
-
-153.011.1
 
 Die bewilligte Umwandlung ist dem Personalamt mitzuteilen.
 
@@ -1935,6 +1952,11 @@ Die Spesenabrechnungen für Unterkunft, Verpflegung und Fahrkosten sind
 auf ihre materielle Richtigkeit zu prüfen und einer formellen und rechnerischen
 Prüfung zu unterziehen. Die Amtsvorsteherin oder der Amtsvorsteher oder die
 von ihnen ermächtigten Abteilungsvorsteherinnen oder Abteilungsvorsteher visieren die Abrechnung und nehmen sie in den Zahlungsvorschlag auf.
+
+39
+
+153.011.1
+
 2
 
 Die Entschädigungen sind in der Regel auf das Ende eines Quartals abzurechnen. Wo es die Verhältnisse erlauben, erfolgt die Abrechnung monatlich.
@@ -1955,10 +1977,6 @@ Ansatzes für eine Hauptmahlzeit vergütet, wenn keine Entschädigung nach Absat
 4
 
 Für das Übernachten mit Frühstück wird eine Entschädigung ausgerichtet.
-
-39
-
-153.011.1
 
 Art. 104
 Entschädigungsansätze
@@ -1982,6 +2000,11 @@ Art. 106a * Verpflegung in Kantonsbetrieben
 Soweit Mitarbeiterinnen und Mitarbeiter von Kantonsbetrieben nicht zum Kreis
 der Naturalbezüger gehören, bezahlen sie für die abgegebenen Mahlzeiten
 einen kostendeckenden Betrag.
+
+40
+
+153.011.1
+
 Art. 107
 Besondere Regelung
 1
@@ -1998,11 +2021,6 @@ Grundsatz
 1
 Für Dienstreisen sollen in erster Linie die öffentlichen Verkehrsmittel benützt
 werden. *
-
-40
-
-153.011.1
-
 2
 
 Die Benützung privater oder kantonaler Motorfahrzeuge kann bewilligt werden, wenn erheblich Zeit oder Kosten eingespart werden oder der Einsatz eines
@@ -2029,6 +2047,11 @@ Billettkosten vergütet.
 Können die Fahrkosten in öffentlichen Verkehrsmitteln durch die Verwendung
 von Mehrfahrtenkarten herabgesetzt werden, dürfen keine Einzelbillette verrechnet werden. Wird eine Herabsetzung der Fahrkosten in öffentlichen Verkehrsmitteln durch die Verwendung von Monats-, Jahres-, ½-Preis- oder Generalabonnementen erreicht, können die Kosten für diese Abonnemente ganz
 oder teilweise übernommen werden.
+
+41
+
+153.011.1
+
 3
 
 In den Gehaltsklassen 19 bis 30 eingereihte Mitarbeiterinnen und Mitarbeiter
@@ -2047,11 +2070,7 @@ Motorfahrzeugen.
 Der Regierungsrat setzt die Kilometerentschädigungen für Dienstfahrten mit
 privaten Motorfahrzeugen fest. Mit der Kilometerentschädigung sind alle Kosten
 für Betrieb und Unterhalt des privaten Motorfahrzeugs abgegolten.
-
-41
 3
-
-153.011.1
 
 Parkgebühren werden zusätzlich entschädigt. *
 
@@ -2073,6 +2092,10 @@ Schäden am Fahrzeug sind unter Beilage eines Unfallrapports und einer Situation
 
 Anträge auf ganze oder teilweise Übernahme des Schadens sind dem Personalamt auf dem Dienstweg einzureichen.
 
+42
+
+153.011.1
+
 5.3.4 Infrastrukturkosten *
 Art. 114a *
 1
@@ -2089,15 +2112,6 @@ Art. 114b * Besondere Art des Dienstes *
 1
 Die Direktionen regeln im Einvernehmen mit dem Personalamt den Ersatz von
 weiteren Auslagen für bestimmte Funktionen, deren besondere Art des Dienstes eine spezielle Regelung erfordert.
-
-1)
-
-BSG 153.01
-
-42
-
-153.011.1
-
 Art. 114c * Vorstellungskosten von Kandidatinnen und Kandidaten
 1
 Eingeladenen Kandidatinnen und Kandidaten können erhebliche Reise- und
@@ -2115,14 +2129,23 @@ Art. 116 *
 Art. 117 *
 Art. 118 *
 
+1)
+
+BSG 153.01
+
 …
+
+43
+
+153.011.1
 
 5.5 Zeitgutschrift für Nachtarbeit *
 Art. 119
 Vergütung
 1
-Die Zeitgutschrift für Nachtarbeit wird für Einsätze zwischen 20.00 und 06.00
-Uhr im Umfang von 20 Prozent gewährt. Sie gilt für folgende Personalkategorien in den Gehaltsklassen 1 bis 18: *
+Die Zeitgutschrift für Nachtarbeit wird für tatsächlich geleistete Arbeitseinsätze
+zwischen 20.00 und 06.00 Uhr im Umfang von 20 Prozent gewährt. Sie gilt für
+folgende Personalkategorien in den Gehaltsklassen 1 bis 18: *
 a*
 
 Pflegepersonal in den psychiatrischen Diensten und im Amt für Freiheitsentzug und Betreuung,
@@ -2144,10 +2167,6 @@ Art. 120 *
 
 …
 
-43
-
-153.011.1
-
 5.6 Schaden- und Kostenersatz
 Art. 121
 Schadenersatz
@@ -2160,6 +2179,14 @@ Kostenersatz
 Gesuche um Bevorschussung oder Ersatz von Gerichts- und Anwaltskosten
 gemäss Artikel 51 PG sind bei der zuständigen Direktion oder der Staatskanzlei
 einzureichen. Diese entscheidet nach Einholen einer Stellungnahme des Personalamts über das Gesuch und richtet allfällige Leistungen aus.
+
+1)
+
+BSG 153.01
+
+44
+
+153.011.1
 
 5.7 Abgangsentschädigung
 Art. 123
@@ -2186,14 +2213,6 @@ Stelle beim Kanton oder einem anderen Arbeitgeber antritt. *
 
 Die monatliche Rate wird ausbezahlt, sofern die betroffene Person gegenüber
 der zuständigen Stelle bis jeweils am 10. des jeweiligen Monats schriftlich erklärt, nicht anderswo zumutbar angestellt zu sein. *
-1)
-
-BSG 153.01
-
-44
-
-153.011.1
-
 6
 
 Wird die neue zumutbare Anstellung in der Probezeit aufgelöst oder erweist
@@ -2208,6 +2227,11 @@ Art. 124
 Normalarbeitszeit
 1
 Die Arbeitszeit des gesamten Kantonspersonals beträgt bei einem Beschäftigungsgrad von 100 Prozent 42 Stunden pro Woche.
+
+45
+
+153.011.1
+
 Art. 125
 Arbeitszeitrahmen
 1
@@ -2230,11 +2254,6 @@ mindestens 30 Minuten bezogen werden.
 5
 
 Vorbehalten bleiben Arbeitszeiten, die an eine Schicht oder an einen Spezialeinsatz gebunden sind.
-
-45
-
-153.011.1
-
 Art. 126
 Besondere Regelungen
 1
@@ -2254,6 +2273,11 @@ treffen. Sie können diese Zuständigkeit den Organisationseinheiten mit 24Stund
 
 Vorbehalten bleiben die besonderen Vorschriften für einzelne Berufsgruppen
 gemäss Artikel 1 Absatz 3.
+
+46
+
+153.011.1
+
 Art. 127
 Pause
 1
@@ -2277,28 +2301,35 @@ Art. 129 * Jahresarbeitszeitsaldo
 Am Ende einer einjährigen Abrechnungsperiode darf ein Saldo von höchstens
 100 Plus- oder Minusstunden auf die neue Abrechnungsperiode übertragen
 werden.
+2
 
-46
+…*
+
+3
+
+Wird auf Ende eines Kalenderjahres der festgelegte Höchstsaldo von 100
+Plusstunden überschritten, erfolgt eine Kompensation in Geld bis auf einen
+Restsaldo von 50 Plusstunden, sofern ein Antrag zur Auszahlung durch das
+Amt gestellt wird und das betreffende Mitglied des Regierungsrates, die Staatsschreiberin oder der Staatsschreiber, die oder der Vorsitzende der Justizleitung,
+die Generalsekretärin oder der Generalsekretär des Grossen Rates, die oder
+der Beauftragte für Datenschutz, die Vorsteherin oder der Vorsteher der Finanzkontrolle, die Universitätsleitung, die Rektorin oder der Rektor der Berner Fachhochschule beziehungsweise die Rektorin oder der Rektor der Pädagogischen
+Hochschule der Auszahlung zustimmt. Wird die Zustimmung verweigert, verfallen die den zulässigen Höchstsaldo übersteigenden Plusstunden entschädigungslos. *
+4
+
+Statt einer Kompensation in Geld kann unter denselben Bedingungen wie im
+vorherigen Absatz ein Übertrag des Zeitguthabens auf das Folgejahr erfolgen.
+Dafür muss zwingend eine Abbauvereinbarung für die den Höchstsaldo überschreitenden Stunden vorliegen. *
+
+47
 
 153.011.1
 
-2
-
-Dieser Saldo kann von den Direktionen, der Staatskanzlei, der Justizleitung
-sowie den von ihnen ermächtigten Organisationseinheiten aus betrieblichen
-Gründen individuell und schriftlich für jeweils ein Jahr ausgedehnt oder eingeschränkt werden. Erteilte Bewilligungen sind dem betreffenden Regierungsmitglied, der Staatsschreiberin oder dem Staatsschreiber beziehungsweise der
-oder dem Vorsitzenden der Justizleitung zu melden.
-3
-
-Zeitguthaben verfallen, wenn sie die festgelegte Höchstzahl an Plusstunden
-überschreiten und das Gesuch um Ausdehnung der zuständigen Stelle nicht vor
-dem Ende der Abrechnungsperiode schriftlich eingereicht worden ist. Die Bewilligung kann mit Auflagen verbunden werden.
-4
+5
 
 Überschreitet der Saldo am Ende einer Abrechnungsperiode die festgelegte
 Höchstzahl an Minusstunden, kann im Einverständnis zwischen Vorgesetzten
 und Mitarbeiterinnen und Mitarbeitern in Form eines Gehaltsabzugs verrechnet
-werden.
+werden. *
 Art. 129a * Arbeitszeitsaldi bei Übertritt oder Beendigung des Arbeitsverhältnisses *
 1
 Ein positiver oder negativer Arbeitszeitsaldo ist bis zum Übertritt in eine andere Organisationseinheit oder bis zum Austritt aus dem Kantonsdienst möglichst
@@ -2322,11 +2353,6 @@ Vorbehalten bleibt die Arbeit bis 23.00 Uhr gemäss Artikel 125 Absatz 1.
 
 Als Wochenendarbeit gilt die am Sonntag und an öffentlichen Feiertagen zwischen 6.00 Uhr und 20.00 Uhr sowie die am Samstag zwischen 12.00 Uhr und
 20.00 Uhr geleistete Arbeit. *
-
-47
-
-153.011.1
-
 Art. 131 * Schwangere Frauen, stillende Mütter
 1
 Schwangere Frauen und stillende Mütter dürfen nicht über die vereinbarte ordentliche Dauer der täglichen Arbeit hinaus beschäftigt werden, jedoch keinesfalls über neun Stunden hinaus. *
@@ -2335,6 +2361,11 @@ Schwangere Frauen und stillende Mütter dürfen nicht über die vereinbarte orde
 Bei hauptsächlich stehend zu verrichtender Tätigkeit ist schwangeren Frauen
 ab dem vierten Schwangerschaftsmonat eine tägliche Ruhezeit von zwölf Stunden zu gewähren, und sie haben Anspruch auf eine zusätzlich bezahlte Pause
 von je zehn Minuten während des Vormittags und des Nachmittags. *
+
+48
+
+153.011.1
+
 3
 
 Ab dem sechsten Schwangerschaftsmonat sind stehende Tätigkeiten auf insgesamt vier Stunden pro Tag zu beschränken.
@@ -2384,11 +2415,6 @@ Zuständigkeit; Grundsatz
 Die Anstellungsbehörde kann bewilligte Stellen in Teilzeitstellen aufteilen,
 wenn es die dienstlichen Verhältnisse zulassen und die Leistungsfähigkeit der
 Organisationseinheit nicht beeinträchtigt wird. *
-
-48
-
-153.011.1
-
 2
 
 Teilzeitbeschäftigte dürfen gegenüber Vollzeitbeschäftigten nicht benachteiligt
@@ -2397,6 +2423,11 @@ Art. 138
 Änderung des Beschäftigungsgrads
 1
 Ein Anspruch auf Änderung des Beschäftigungsgrads besteht nicht.
+
+49
+
+153.011.1
+
 Art. 139
 Höchstmöglicher Beschäftigungsgrad
 1
@@ -2433,16 +2464,17 @@ In einer Zusatzvereinbarung sind insbesondere zu regeln: Arbeitszeiten,
 Arbeitsplatz, Aufgabenteilung mit gemeinsamer oder getrennter Verantwortung,
 Stellvertretung sowie Voraussetzungen zur Beendigung des Jobsharing.
 
-49
-
-153.011.1
-
 6.2 Ferien
 Art. 143
 Zuständigkeit
 1
 Zuständig zur Bewilligung der Feriendaten sind die Amtsvorsteherinnen und
 Amtsvorsteher oder die von ihnen bezeichneten Vorgesetzten.
+
+50
+
+153.011.1
+
 Art. 144 * Ferienanspruch
 1
 Der Ferienanspruch beträgt für Mitarbeiterinnen und Mitarbeiter in den Gehaltsklassen 1 bis 18 pro Kalenderjahr: *
@@ -2474,11 +2506,6 @@ Art. 145
 Teilzeitbeschäftigte
 1
 Der Ferienanspruch der teilzeitlich tätigen Mitarbeiterinnen und Mitarbeiter besteht im gleichen Umfang wie für das übrige Personal, jedoch dem Beschäftigungsgrad entsprechend.
-
-50
-
-153.011.1
-
 Art. 146
 Kürzung der Ferien
 1
@@ -2488,6 +2515,11 @@ Hälfte erhalten.
 
 Bei Militärdienst, Zivilschutzdienst und Zivildienst wird für die Ermittlung des
 Umfangs der Ferienkürzung nach Absatz 1 nur auf die Arbeitsabwesenheit abgestellt, deren Dauer einen Monat übersteigt.
+
+51
+
+153.011.1
+
 3
 
 Bezahlter Mutterschaftsurlaub, Arbeitsverhinderung wegen eines dienstlich erlittenen Unfalls und Berufskrankheit sind für die Kürzung nicht anzurechnen. *
@@ -2506,9 +2538,9 @@ Können die Ferien infolge Krankheit oder Unfalls auf den festgesetzten Zeitpunk
 Art. 148
 Krankheit während der Ferien
 1
-Bei Krankheit oder Unfall während der Ferien gilt die Abwesenheit als Krankheitsurlaub. Die Ferien können im Einvernehmen mit der Amtsvorsteherin oder
-dem Amtsvorsteher um die Dauer dieses Urlaubs verlängert oder zu einem späteren Zeitpunkt nachbezogen werden. Es ist ein entsprechendes Arztzeugnis
-einzureichen.
+Bei Krankheit oder Unfall während der Ferien können diese im Einvernehmen
+mit der Amtsvorsteherin oder dem Amtsvorsteher nachbezogen werden, sofern
+eine Ferienunfähigkeit vorliegt. Es ist ein entsprechendes Arztzeugnis vorzulegen. *
 Art. 149
 Bezug von freien Tagen *
 1
@@ -2522,11 +2554,6 @@ In jedem Kalenderjahr sind mindestens 20 freie Tage zu beziehen. *
 
 Von diesen 20 freien Tagen sind in jedem Kalenderjahr mindestens 10 Tage zu
 Lasten des Ferienguthabens zu beziehen. *
-
-51
-
-153.011.1
-
 Art. 149a * Übertrag auf das Langzeitkonto *
 1
 Ein am Ende des Kalenderjahrs verbleibendes Ferienguthaben wird unter Vorbehalt von Artikel 149 Absatz 3 auf das Langzeitkonto gemäss Artikel 160b Absatz 1 übertragen. *
@@ -2539,6 +2566,11 @@ per Ende des betreffenden Kalenderjahres entschädigungslos. *
 
 Soweit der Bezug gemäss Artikel 149 Absatz 3 nicht vollumfänglich erfolgt ist,
 verfallen die zu wenig bezogenen Ferientage am Ende des betreffenden Kalenderjahres entschädigungslos. *
+
+52
+
+153.011.1
+
 Art. 150
 Ausgleich des Ferienanspruchs *
 1
@@ -2572,24 +2604,23 @@ Samstag oder Sonntag fällt.
 4
 
 Am 1. Mai wird den Mitarbeiterinnen und Mitarbeitern, die an der Maifeier teilnehmen, ein freier halber Tag gewährt.
-
-52
-
-153.011.1
-
 5
 
 Fallen die unter Absatz 1 aufgeführten arbeitsfreien Tage in die Zeitperiode eines Militär-, Zivil- oder Zivilschutzdiensts, eines bezahlten oder unbezahlten Urlaubs, einer Krankheit oder eines Unfalls, werden sie nicht als arbeitsfreie Tage
 nachgewährt. *
 6
+7
 
 …*
-
-7
 
 Für teilzeitlich tätige Mitarbeiterinnen und Mitarbeiter besteht der Anspruch auf
 arbeitsfreie Tage, Halbtage und gekürzte Soll-Arbeitszeit, unabhängig von der
 Arbeitszeitschichtung, im Umfang des Beschäftigungsgrads.
+
+53
+
+153.011.1
+
 Art. 152
 Besondere Regelung
 1
@@ -2619,25 +2650,28 @@ Art. 155
 Begriff
 1
 Als Urlaub gilt jede auf Gesuch hin bewilligte bezahlte oder unbezahlte Dienstabwesenheit.
-
-53
-
-153.011.1
-
 Art. 156
 Bezahlter Kurzurlaub
 1
 Die Amtsvorsteherinnen und Amtsvorsteher oder die von ihnen ermächtigten
 Stellen bewilligen bezahlte Kurzurlaube im Einzelfall wie folgt:
 a*
+b*
+c*
 
 bis zu vier Arbeitstagen wegen plötzlicher Erkrankung oder Todes einer
 oder eines nahen Familienangehörigen,
-b * bis zu zwei Arbeitstagen wegen eigener Heirat, Eintragung der Partnerschaft gleichgeschlechtlicher Paare oder Wohnungswechsels,
-c * bis zu einem Arbeitstag wegen obligatorischen Orientierungstages für
+bis zu zwei Arbeitstagen wegen eigener Heirat, Eintragung der Partnerschaft gleichgeschlechtlicher Paare oder Wohnungswechsels,
+bis zu einem Arbeitstag wegen obligatorischen Orientierungstages für
 Wehrpflichtige oder Abgabe des persönlichen Materials bei Entlassung
 aus der Wehrpflicht.
+
+54
+
+153.011.1
+
 2
+
 Der Regierungsrat kann in besonderen Fällen, insbesondere bei Naturereignissen, einem bestimmten Personenkreis einen bezahlten Kurzurlaub im Rahmen der benötigten Zeit generell bewilligen. *
 3
 
@@ -2670,11 +2704,7 @@ Art. 157
 Unbezahlter Urlaub
 1
 Zur Bewilligung von unbezahltem Urlaub sind die Direktionen, die Staatskanzlei oder die von ihnen ermächtigten unterstellten Organisationseinheiten zuständig.
-
-54
 2
-
-153.011.1
 
 …*
 
@@ -2690,6 +2720,10 @@ dem Vorsorgereglement der zuständigen Vorsorgeeinrichtung und nach den gesetzli
 Art. 159 *
 
 …
+
+55
+
+153.011.1
 
 Art. 160
 Meldung an das Personalamt
@@ -2709,37 +2743,36 @@ Es steht allen Mitarbeiterinnen und Mitarbeitern offen, die nach Personalgesetz 
 Art. 160b * Bildung der LZK-Guthaben
 1
 Das LZK-Guthaben wird mit nicht bezogenen Ferientagen und allfälligen
-Treueprämien gebildet. Der maximal zulässige Saldo beträgt 125 Tage. *
+Treueprämien gebildet. Der maximal zulässige Saldo beträgt 50 Tage. *
 2
 
 Der vorgeschriebene Mindestbezug von freien Tagen und Ferientagen gemäss
 Artikel 149 Absätze 2 und 3 bleibt vorbehalten. *
+3
+
+Wird auf Ende eines Kalenderjahres der zulässige Höchstsaldo für das LZKGuthaben von 50 Tagen überschritten, verfällt das den Höchstsaldo übersteigende LZK-Guthaben entschädigungslos. *
 Art. 160c * Bezugsformen der LZK-Guthaben
 1
 LZK-Guthaben können im Einvernehmen mit der Amtsvorsteherin oder dem
 Amtsvorsteher oder der ermächtigten Stelle nach frühzeitiger Absprache jederzeit in einer der folgenden Formen bezogen werden:
 a
-
-bezahlter Urlaub,
-
-55
-
-153.011.1
-
 b
 
+bezahlter Urlaub,
 befristete Reduktion des Beschäftigungsgrads bei gleich bleibendem Gehalt oder
 c
 Vorruhestandsurlaub.
 2
-Wird auf Ende eines Kalenderjahrs der zulässige LZK-Saldo gemäss Artikel
-160b Absatz 1 überschritten, erfolgt eine Kompensation in Geld im Umfang von
-mindestens zehn Tagen. *
+…*
+
+56
+
+153.011.1
+
 3
 
 LZK-Guthaben werden bei Übertritt in eine andere Organisationseinheit, Austritt aus dem Kantonsdienst, Vollinvalidisierung oder Tod in Geld kompensiert.
-Auf Wunsch der betroffenen Person und mit Einverständnis der neuen Anstellungsbehörde kann das Zeitguthaben mit der entsprechenden Rückstellung
-auch zur neuen Organisationseinheit transferiert werden. *
+Auf Wunsch der betroffenen Person kann das Zeitguthaben mit der entsprechenden Rückstellung auch zur neuen Organisationseinheit transferiert werden. *
 4
 
 Ein LZK-Saldo wird finanziell auf der Basis des aktuellen monatlichen Bruttogehalts einschliesslich des Anteils des 13. Monatsgehalts, jedoch ohne allfällige
@@ -2766,14 +2799,14 @@ eine Standortbestimmung in Form eines Mitarbeitergesprächs vor.
 2
 
 Das Mitarbeitergespräch ist ein Führungs- und Qualitätsentwicklungsinstrument.
-
-56
-
-153.011.1
-
 3
 
 Kernpunkte des Mitarbeitergesprächs sind die Zielvereinbarung, die Arbeitsbedingungen, das Arbeitsklima und die Führungskultur, die beruflichen Entwicklungsmöglichkeiten und Perspektiven sowie die Leistungs- und Verhaltensbeurteilung.
+
+57
+
+153.011.1
+
 Art. 162
 Instrumentarium
 1
@@ -2814,14 +2847,14 @@ Ergebnisse
 1
 Die Ergebnisse der Leistungs- und Verhaltensbeurteilung sowie die neu vereinbarten Ziele und Massnahmen werden schriftlich festgehalten, von den Gesprächspartnerinnen und -partnern im Sinne der Kenntnisnahme unterzeichnet
 und im Personaldossier abgelegt.
-
-57
-
-153.011.1
-
 2
 
 Die Mitarbeiterinnen und Mitarbeiter erhalten eine Kopie der abgelegten Dokumente.
+
+58
+
+153.011.1
+
 Art. 165
 Vorgehen bei Differenzen
 1
@@ -2860,16 +2893,16 @@ Art. 169
 Kurse des Personalamts
 1
 Das Personalamt bietet für Mitarbeiterinnen und Mitarbeiter interne Weiterbildungskurse an. *
-
-58
-
-153.011.1
-
 2
 
 Anmeldungen zu Weiterbildungsveranstaltungen sind für die Mitarbeiterinnen
 und Mitarbeiter verbindlich. Sie erfolgen im Einvernehmen mit der vorgesetzten
 Stelle. *
+
+59
+
+153.011.1
+
 3
 
 Bei Abmeldung bzw. Nichtteilnahme einer angemeldeten Mitarbeiterin oder eines angemeldeten Mitarbeiters stellt das Personalamt der betroffenen Organisationseinheit die folgenden Annullierungskosten in Rechnung, *
@@ -2909,16 +2942,17 @@ Die Weiterbildung einzelner Mitarbeiterinnen und Mitarbeiter wird durch Beiträg
 
 …*
 
-59
-
-153.011.1
-
 Art. 173
 Dienstliches Interesse
 1
 Eine externe Weiterbildung liegt im überwiegenden Interesse des Kantons,
 wenn sie die Mitarbeiterinnen und Mitarbeiter befähigt, ihre Aufgaben rascher,
 umfassender und qualitativ besser zu erfüllen, oder wenn sie dazu dient, eige nem Personal für die geplante Übernahme von neuen Aufgaben die dazu erforderlichen Kompetenzen zu vermitteln.
+
+60
+
+153.011.1
+
 2
 
 Eine externe Weiterbildung liegt nur beschränkt oder gar nicht im Interesse
@@ -2965,7 +2999,7 @@ Interne Weiterbildungen gemäss Kursangebot des Personalamts sind von der
 Meldepflicht gemäss Absatz 1 ausgenommen. Sie werden von der jeweiligen
 Organisationseinheit den Rechnungsstellerinnen und -stellern direkt bezahlt. *
 
-60
+61
 
 153.011.1
 
@@ -3009,7 +3043,7 @@ sinngemäss nach Artikel 179 und Artikel 180 Buchstaben b und c.
 2
 In Härtefällen kann von der Regelung in Absatz 1 abgewichen werden.
 
-61
+62
 
 153.011.1
 
@@ -3060,7 +3094,7 @@ Ausnahmeregelung
 1
 Der Regierungsrat kann für bestimmte Personalkategorien oder Berufsgruppen bezüglich der Bewilligungskompetenzen und Rückzahlungsvorschriften abweichende Regelungen beschliessen.
 
-62
+63
 
 153.011.1
 
@@ -3111,7 +3145,7 @@ daraus ergebenden Massnahmen obliegen dem Personalamt.
 Der Prämienanteil der Mitarbeiterinnen und Mitarbeiter wird monatlich vom
 Gehalt abgezogen.
 
-63
+64
 
 153.011.1
 
@@ -3158,7 +3192,7 @@ eine Parkiergelegenheit besteht. *
 Das Amt für Grundstücke und Gebäude bestimmt nach Anhörung der betroffenen Direktion oder der Staatskanzlei, welche Wohnungen, über die der Kanton
 verfügt, als Dienstwohnungen gelten.
 
-64
+65
 
 153.011.1
 
@@ -3204,7 +3238,7 @@ Gebäude nach den effektiven Kosten ermittelt. Auf dieser Grundlage wird der
 Betrag für die monatlichen Teilzahlungen festgelegt und zusammen mit dem
 Dienstwohnungswert vom Gehalt in Abzug gebracht.
 
-65
+66
 
 153.011.1
 
@@ -3256,7 +3290,7 @@ Zustimmung zu Stelleneinreihungen von Projektleiterinnen und Projektleitern sowi
 Beurteilung von Neueinreihungsgesuchen der Mitarbeiterinnen und Mitarbeiter gemäss Artikel 197 Absatz 2 und 3 sowie
 Funktion als Konsultativorgan des Personalamts bei Neueinreihungsanträgen der Direktionen und der Staatskanzlei, wenn es sich um Fragestellungen von grundlegender Bedeutung handelt.
 
-66
+67
 
 153.011.1
 
@@ -3271,9 +3305,8 @@ von Anhang l stellen. *
 Die Direktion, die Staatskanzlei oder die Justizleitung leitet das Gesuch, ergänzt durch ihre Stellungnahme, an die Bewertungskommission weiter. *
 3
 
-Die Bewertungskommission beurteilt das Neueinreihungsgesuch und teilt das
-kurz begründete Ergebnis der Gesuchstellerin oder dem Gesuchsteller auf dem
-Dienstweg mit. *
+Die Bewertungskommission beurteilt das Neueinreihungsgesuch und teilt der
+Gesuchstellerin oder dem Gesuchsteller das kurz begründete Ergebnis mit. *
 4
 
 Die Gesuchstellerin oder der Gesuchsteller hat danach die Möglichkeit, zum
@@ -3311,14 +3344,14 @@ Begriff
 1
 Ein öffentliches Amt übt aus, wer als Mitglied eines Parlaments, einer Exekutive, eines Gerichts oder einer Kommission der Eidgenossenschaft, eines
 Kantons, einer Gemeinde, einer Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts tätig ist.
-
-67
-
-153.011.1
-
 2
 
 Als öffentliches Amt gilt ebenfalls die Dienstleistung in örtlichen oder regionalen Feuerwehren im Rahmen der Einsätze und der üblichen Ausbildung, einschliesslich der Kaderausbildung.
+
+68
+
+153.011.1
+
 Art. 200
 Vorbehalt
 1
@@ -3352,11 +3385,6 @@ Grundsatz
 Jede Nebenbeschäftigung, welche die Amtstätigkeit beeinträchtigt, ist unzulässig. Eine Beeinträchtigung liegt insbesondere vor, wenn ein Interessenkonflikt
 besteht oder die Arbeitskraft dauernd und erheblich beansprucht wird. Untersagt sind ebenfalls Nebenbeschäftigungen, welche mit der dienstlichen Stellung
 nicht vereinbar sind. *
-
-68
-
-153.011.1
-
 2
 
 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, der Amtsvorsteherin
@@ -3365,6 +3393,11 @@ sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen
 und Mitarbeiter sind diesem gegenüber meldepflichtig. Einer gesetzlichen
 Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht
 offen zu legen. *
+
+69
+
+153.011.1
+
 Art. 204
 Bewilligungspflicht *
 1
@@ -3400,11 +3433,6 @@ Die Ermächtigung zur Ausübung einer bewilligungspflichtigen Nebenbeschäftigun
 
 Die Aufsichtsbehörde kann für bestimmte Nebenbeschäftigungen generelle
 Ermächtigungen erteilen.
-
-69
-
-153.011.1
-
 Art. 206
 Infrastrukturbenützung
 1
@@ -3414,6 +3442,10 @@ oder Personal des Kantons in Anspruch genommen, ist dafür eine kostendeckende E
 
 Die Amtsvorsteherinnen und Amtsvorsteher stellen die periodische Abrechnung über die nach Absatz 1 zu leistende Entschädigung sowie deren Inkasso
 sicher.
+
+70
+
+153.011.1
 
 11 Dienstweg
 Art. 207
@@ -3439,34 +3471,25 @@ Bei Streitigkeiten aus dem Arbeitsverhältnis erlässt der Arbeitgeber eine Verf
 
 Über umstrittene vermögensrechtliche Ansprüche verfügt das Personalamt.
 Als vermögensrechtliche Ansprüche gelten *
-a*
-b*
-c*
-d*
-e*
-f*
-g*
-
-das Gehalt,
-die Betreuungszulagen,
-die Anrechnung von Dienstjahren,
-die Rückforderungen,
-die Reversverpflichtungen,
-der Kostenersatz nach Artikel 51 PG sowie
-der Ersatz von Personen- oder Sachschaden nach Artikel 54 PG.
-
-70
-
-153.011.1
-
+a * das Gehalt,
+b * die Betreuungszulagen,
+c * die Anrechnung von Dienstjahren,
+d * die Rückforderungen,
+e * die Reversverpflichtungen,
+f * der Kostenersatz nach Artikel 51 PG sowie
+g * der Ersatz von Personen- oder Sachschaden nach Artikel 54 PG.
 3
-
 Ist der Anspruch auf Familienzulagen streitig, verfügt die Familienausgleichskasse. *
 4
 
 In den übrigen Fällen, insbesondere bei Streitigkeiten über den individuellen
 Gehaltsaufstieg, verfügt die Anstellungsbehörde oder die am Vertragsverhältnis
 für den Kanton beteiligte Organisationseinheit. *
+
+71
+
+153.011.1
+
 Art. 210
 Streitigkeiten über den individuellen Gehaltsaufstieg
 1
@@ -3499,18 +3522,19 @@ die Anstellungsbehörde der beschuldigten Person. *
 4
 
 Die Anstellungsbehörde ist zur Einlassung in das Schlichtungsverfahren verpflichtet. *
-1)
-
-BSG 152.072
-
-71
-
-153.011.1
-
 5
 
 Der Kanton wird in der Schlichtungsverhandlung durch die Anstellungsbehörde oder durch eine von ihr bezeichnete Person vertreten. Die Vertreterin oder
 der Vertreter kann sich während der Verhandlung begleiten und beraten lassen. *
+
+1)
+
+BSG 152.072
+
+72
+
+153.011.1
+
 6
 
 Die betroffene Anstellungsbehörde erstattet dem Personalamt Meldung, sobald sie vom Eingang eines Schlichtungsgesuches bei der kantonalen Schlichtungsstelle Kenntnis erhalten hat. *
@@ -3551,16 +3575,16 @@ im Umfang eines 1/13 des Jahresgehalts. *
 
 Die Treueprämie kann ganz oder teilweise in bezahlten Urlaub umgewandelt
 werden.
-
-72
-
-153.011.1
-
 Art. 215
 Mutterschaft
 1
 Mitarbeiterinnen, deren Kind am 13. Mai 2005 oder später geboren wird, haben Anspruch auf sechzehn Wochen Mutterschaftsurlaub unabhängig von den
 geleisteten Dienstjahren.
+
+73
+
+153.011.1
+
 Art. 216
 Betreuungszulagen
 1
@@ -3597,20 +3621,20 @@ Bisherige Bewilligungen
 Gemäss bisherigem Recht erteilte Bewilligungen bleiben in Kraft. Wurden sie
 befristet erteilt, erfolgen allfällig nachfolgende Bewilligungen nach Ablauf der
 Frist nach neuem Recht.
-1)
-
-BSG 153.411.101
-
-73
-
-153.011.1
-
 Art. 221
 Rückzahlungsverpflichtungen
 1
 Gemäss bisherigem Recht eingegangene Rückzahlungsverpflichtungen sind
 gemäss neuem Recht geltend zu machen. Vorbehalten bleiben unter altem
 Recht bewilligte Sonderregelungen.
+1)
+
+BSG 153.411.101
+
+74
+
+153.011.1
+
 Art. 222
 Anrechnung von Gehaltsstufen
 1
@@ -3659,20 +3683,11 @@ Recht
 Die folgenden Beschlüsse des Regierungsrates werden aufgehoben:
 1.
 2.
-1)
-2)
-
-RRB 4671/84 (Leistungen Dritter),
-RRB 1716/96 (RPU),
-Aufgehoben durch V vom 12. 9. 2012 über die Universität, BSG 436.111.1
-Aufgehoben durch V vom 27. 1. 2010 über die Anstellung der Assistenzärztinnen und Assistenzärzte sowie der Oberärztinnen und Oberärzte an den kantonalen Psychiatrieinstitutionen, BSG
-811.123
-
-74
 3.
 4.
 
-153.011.1
+RRB 4671/84 (Leistungen Dritter),
+RRB 1716/96 (RPU),
 RRB 1041/98 (Mitarbeitergespräch),
 RRB 3190/04 (Leistungsprämie).
 
@@ -3680,6 +3695,16 @@ Art. 226
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
+1)
+2)
+
+Aufgehoben durch V vom 12. 9. 2012 über die Universität, BSG 436.111.1
+Aufgehoben durch V vom 27. 1. 2010 über die Anstellung der Assistenzärztinnen und Assistenzärzte sowie der Oberärztinnen und Oberärzte an den kantonalen Psychiatrieinstitutionen, BSG
+811.123
+
+75
+
+153.011.1
 
 T1 Übergangsbestimmungen der Änderung vom 13.09.2006 *
 Art. T1-1 *
@@ -3711,7 +3736,7 @@ sind nach altem Recht geltend zu machen.
 Bei der Personalkommission am 31. Dezember 2008 hängige Neueinreihungsgesuche werden ohne Weiteres von der Bewertungskommission weiter
 bearbeitet.
 
-75
+76
 
 153.011.1
 
@@ -3732,13 +3757,34 @@ ebenfalls finanziell bis zu einem Mindestsaldo von 25 Tagen abgegolten werden. D
 
 Das Personalamt regelt die einheitliche administrative Abwicklung mit Weisung.
 
+T4 Übergangsbestimmungen der Änderung vom 28.10.2015 *
+Art. T4-1 *
+1
+LZK-Guthaben von mehr als 50 Tagen sind bis zum 31. Dezember 2019 durch
+Kompensation abzubauen oder finanziell abzugelten. Die Kompensation der
+Guthaben bzw. deren finanzielle Abgeltung erfolgen in Absprache und mit Zustimmung der Amtsvorsteherin oder dem Amtsvorsteher oder der ermächtigten
+Stelle.
+2
+
+Zudem können innert derselben Übergangsfrist einmalig und auf Gesuch der
+Mitarbeiterin oder des Mitarbeiters hin LZK-Guthaben von 50 oder weniger Tagen in Absprache und mit Zustimmung der Amtsvorsteherin oder dem Amtsvorsteher bis zu einem Mindestsaldo von 20 Tagen ausbezahlt werden.
+3
+
+Die Auszahlung der LZK-Guthaben kann in Absprache mit der Mitarbeiterin
+oder dem Mitarbeiter gestaffelt erfolgen.
+4
+
+Das Personalamt regelt die einheitliche administrative Abwicklung mit Weisung.
+
+77
 Bern, 18. Mai 2005
 
+153.011.1
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Nuspliger
 
-76
+78
 
 153.011.1
 
@@ -3963,7 +4009,7 @@ BAG-Fundstelle
 06-100
 06-100
 
-77
+79
 Beschluss
 13.09.2006
 13.09.2006
@@ -4200,7 +4246,7 @@ BAG-Fundstelle
 06-100
 06-100
 
-78
+80
 Beschluss
 13.09.2006
 13.09.2006
@@ -4437,7 +4483,7 @@ BAG-Fundstelle
 08-114
 08-114
 
-79
+81
 Beschluss
 15.10.2008
 15.10.2008
@@ -4674,7 +4720,7 @@ BAG-Fundstelle
 08-114
 08-114
 
-80
+82
 Beschluss
 15.10.2008
 15.10.2008
@@ -4911,7 +4957,7 @@ BAG-Fundstelle
 08-114
 08-114
 
-81
+83
 Beschluss
 15.10.2008
 15.10.2008
@@ -5148,7 +5194,7 @@ BAG-Fundstelle
 10-65
 10-65
 
-82
+84
 Beschluss
 18.08.2010
 18.08.2010
@@ -5385,7 +5431,7 @@ BAG-Fundstelle
 10-65
 10-65
 
-83
+85
 Beschluss
 18.08.2010
 18.08.2010
@@ -5622,7 +5668,7 @@ BAG-Fundstelle
 12-93
 12-93
 
-84
+86
 Beschluss
 17.10.2012
 17.10.2012
@@ -5859,7 +5905,7 @@ BAG-Fundstelle
 12-93
 12-93
 
-85
+87
 Beschluss
 17.10.2012
 17.10.2012
@@ -6096,7 +6142,7 @@ BAG-Fundstelle
 14-96
 14-96
 
-86
+88
 Beschluss
 22.10.2014
 22.10.2014
@@ -6142,6 +6188,7 @@ Beschluss
 29.10.2014
 05.11.2014
 05.11.2014
+28.10.2015
 
 153.011.1
 Inkrafttreten
@@ -6189,6 +6236,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 
 Element
 Art. 115
@@ -6235,6 +6283,7 @@ Anhang 1
 Anhang 1
 Art. 8a
 Art. 8b
+Art. 44 Abs. 4
 
 Änderung
 aufgehoben
@@ -6281,6 +6330,7 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 14-96
@@ -6327,8 +6377,136 @@ BAG-Fundstelle
 14-100
 14-109
 14-109
+15-85
 
-87
+89
+Beschluss
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+
+153.011.1
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 44 Abs. 5
+Art. 79 Abs. 1, e
+Art. 79 Abs. 1, f
+Art. 80 Abs. 3
+Art. 80 Abs. 4
+Art. 80 Abs. 5
+Art. 81 Abs. 3
+Art. 81 Abs. 4
+Art. 84h Abs. 1
+Art. 119 Abs. 1
+Art. 129 Abs. 2
+Art. 129 Abs. 3
+Art. 129 Abs. 4
+Art. 129 Abs. 5
+Art. 148 Abs. 1
+Art. 160b Abs. 1
+Art. 160b Abs. 3
+Art. 160c Abs. 2
+Art. 160c Abs. 3
+Art. 197 Abs. 3
+Titel T4
+Art. T4-1
+Anhang 1
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+15-85
+
+90
 
 153.011.1
 
@@ -6553,7 +6731,7 @@ BAG-Fundstelle
 08-114
 08-114
 
-88
+91
 Element
 Art. 18 Abs. 1
 Art. 18 Abs. 1
@@ -6790,7 +6968,7 @@ BAG-Fundstelle
 10-65
 10-65
 
-89
+92
 Element
 Art. 38 Abs. 2, d
 Art. 38 Abs. 2, e
@@ -6812,6 +6990,8 @@ Art. 43 Abs. 1
 Art. 43 Abs. 1
 Art. 43 Abs. 1
 Art. 44 Abs. 4
+Art. 44 Abs. 4
+Art. 44 Abs. 5
 Art. 45 Abs. 1
 Art. 45 Abs. 3
 Art. 46 Abs. 1
@@ -6835,8 +7015,6 @@ Art. 49 Abs. 2
 Art. 51 Abs. 1, b
 Art. 52
 Art. 52 Abs. 1
-Art. 52 Abs. 1, a
-Art. 52 Abs. 1, b
 
 153.011.1
 Beschluss
@@ -6860,6 +7038,8 @@ Beschluss
 17.10.2012
 22.10.2014
 13.09.2006
+28.10.2015
+28.10.2015
 13.09.2006
 18.08.2010
 18.08.2010
@@ -6879,8 +7059,6 @@ Beschluss
 15.10.2008
 15.10.2008
 15.10.2008
-13.09.2006
-13.09.2006
 13.09.2006
 13.09.2006
 13.09.2006
@@ -6907,6 +7085,8 @@ Inkrafttreten
 01.01.2013
 01.01.2015
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2011
 01.01.2011
@@ -6926,8 +7106,6 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2007
-01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
@@ -6955,6 +7133,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -6976,8 +7156,6 @@ eingefügt
 geändert
 geändert
 Titel geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -7001,6 +7179,8 @@ BAG-Fundstelle
 12-93
 14-96
 06-100
+15-85
+15-85
 06-100
 10-65
 10-65
@@ -7024,11 +7204,11 @@ BAG-Fundstelle
 06-100
 06-100
 06-100
-06-100
-06-100
 
-90
+93
 Element
+Art. 52 Abs. 1, a
+Art. 52 Abs. 1, b
 Art. 52 Abs. 2
 Art. 52 Abs. 3
 Art. 52 Abs. 4
@@ -7072,11 +7252,11 @@ Art. 77 Abs. 1
 Art. 77 Abs. 2
 Art. 78
 Art. 78 Abs. 1
-Art. 78 Abs. 1, a
-Art. 78 Abs. 1, b
 
 153.011.1
 Beschluss
+13.09.2006
+13.09.2006
 13.09.2006
 15.10.2008
 28.11.2007
@@ -7120,10 +7300,10 @@ Beschluss
 15.10.2008
 15.10.2008
 15.10.2008
-15.10.2008
-15.10.2008
 
 Inkrafttreten
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2009
 01.03.2008
@@ -7167,36 +7347,36 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -7214,10 +7394,10 @@ geändert
 eingefügt
 Titel geändert
 geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+06-100
+06-100
 06-100
 08-114
 08-10
@@ -7261,11 +7441,11 @@ BAG-Fundstelle
 08-114
 08-114
 08-114
-08-114
-08-114
 
-91
+94
 Element
+Art. 78 Abs. 1, a
+Art. 78 Abs. 1, b
 Art. 78 Abs. 1, c
 Art. 78 Abs. 1, d
 Art. 78 Abs. 2
@@ -7280,6 +7460,8 @@ Art. 79 Abs. 1, b
 Art. 79 Abs. 1, c
 Art. 79 Abs. 1, d
 Art. 79 Abs. 1, e
+Art. 79 Abs. 1, e
+Art. 79 Abs. 1, f
 Art. 79 Abs. 2
 Titel 5.1.1a
 Art. 79a
@@ -7287,7 +7469,12 @@ Art. 79a
 Art. 79b
 Art. 80 Abs. 1
 Art. 80 Abs. 1
+Art. 80 Abs. 3
+Art. 80 Abs. 4
+Art. 80 Abs. 5
 Art. 81 Abs. 1
+Art. 81 Abs. 3
+Art. 81 Abs. 4
 Titel 5.1.4
 Art. 84a
 Art. 84b
@@ -7297,20 +7484,11 @@ Art. 84e
 Art. 84f
 Art. 84g
 Art. 84h
+Art. 84h Abs. 1
 Art. 88 Abs. 1
 Art. 88 Abs. 2
 Art. 95 Abs. 3
 Art. 96 Abs. 1
-Art. 97 Abs. 1
-Art. 97 Abs. 2
-Art. 106a
-Art. 108
-Art. 109 Abs. 1
-Art. 109 Abs. 2
-Art. 109 Abs. 3
-Art. 113 Abs. 3
-Titel 5.3.4
-Art. 114a
 
 153.011.1
 Beschluss
@@ -7330,12 +7508,21 @@ Beschluss
 15.10.2008
 15.10.2008
 15.10.2008
+28.10.2015
+28.10.2015
+15.10.2008
+15.10.2008
 15.10.2008
 17.10.2012
 17.10.2012
 13.09.2006
 28.11.2007
+28.10.2015
+28.10.2015
+28.10.2015
 13.09.2006
+28.10.2015
+28.10.2015
 22.10.2014
 22.10.2014
 22.10.2014
@@ -7345,20 +7532,11 @@ Beschluss
 22.10.2014
 22.10.2014
 22.10.2014
+28.10.2015
 18.08.2010
 18.08.2010
 17.10.2012
 15.10.2008
-17.10.2012
-17.10.2012
-28.11.2007
-17.10.2012
-18.08.2010
-18.08.2010
-18.08.2010
-17.10.2012
-28.11.2007
-28.11.2007
 
 Inkrafttreten
 01.01.2009
@@ -7377,12 +7555,21 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2013
 01.01.2013
 01.01.2007
 01.03.2008
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -7392,24 +7579,17 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2013
 01.01.2009
-01.01.2013
-01.01.2013
-01.03.2008
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.03.2008
-01.03.2008
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -7424,6 +7604,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 Titel geändert
 eingefügt
@@ -7432,6 +7614,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -7444,15 +7631,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 08-114
@@ -7471,12 +7649,21 @@ BAG-Fundstelle
 08-114
 08-114
 08-114
+15-85
+15-85
+08-114
+08-114
 08-114
 12-93
 12-93
 06-100
 08-10
+15-85
+15-85
+15-85
 06-100
+15-85
+15-85
 14-96
 14-96
 14-96
@@ -7486,23 +7673,24 @@ BAG-Fundstelle
 14-96
 14-96
 14-96
+15-85
 10-65
 10-65
 12-93
 08-114
-12-93
-12-93
-08-10
-12-93
-10-65
-10-65
-10-65
-12-93
-08-10
-08-10
 
-92
+95
 Element
+Art. 97 Abs. 1
+Art. 97 Abs. 2
+Art. 106a
+Art. 108
+Art. 109 Abs. 1
+Art. 109 Abs. 2
+Art. 109 Abs. 3
+Art. 113 Abs. 3
+Titel 5.3.4
+Art. 114a
 Titel 5.3.5
 Art. 114b
 Art. 114b
@@ -7513,6 +7701,7 @@ Art. 116
 Art. 117
 Art. 118
 Titel 5.5
+Art. 119 Abs. 1
 Art. 119 Abs. 1
 Art. 119 Abs. 1, a
 Art. 119 Abs. 1, b
@@ -7537,20 +7726,19 @@ Art. 125 Abs. 3
 Art. 126 Abs. 1
 Art. 126 Abs. 3
 Art. 129
-Art. 129
-Art. 129
-Art. 129a
-Art. 129a
-Art. 129a Abs. 2
-Art. 129a Abs. 2
-Art. 129a Abs. 3
-Art. 129b
-Art. 129b
-Art. 130 Abs. 2
-Art. 131
 
 153.011.1
 Beschluss
+17.10.2012
+17.10.2012
+28.11.2007
+17.10.2012
+18.08.2010
+18.08.2010
+18.08.2010
+17.10.2012
+28.11.2007
+28.11.2007
 28.11.2007
 28.11.2007
 17.10.2012
@@ -7562,6 +7750,7 @@ Beschluss
 22.10.2014
 22.10.2014
 22.10.2014
+28.10.2015
 22.10.2014
 22.10.2014
 22.10.2014
@@ -7585,19 +7774,18 @@ Beschluss
 13.09.2006
 13.09.2006
 13.09.2006
-18.08.2010
-17.10.2012
-13.09.2006
-28.11.2007
-28.11.2007
-17.10.2012
-28.11.2007
-13.09.2006
-17.10.2012
-13.09.2006
-13.09.2006
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.03.2008
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.03.2008
+01.03.2008
 01.03.2008
 01.03.2008
 01.01.2013
@@ -7609,6 +7797,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -7632,19 +7821,18 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2011
-01.01.2013
-01.01.2007
-01.03.2008
-01.03.2008
-01.01.2013
-01.03.2008
-01.01.2007
-01.01.2013
-01.01.2007
-01.01.2007
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -7656,42 +7844,42 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
 geändert
 eingefügt
 aufgehoben
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
+12-93
+12-93
+08-10
+12-93
+10-65
+10-65
+10-65
+12-93
+08-10
+08-10
 08-10
 08-10
 12-93
@@ -7703,6 +7891,7 @@ BAG-Fundstelle
 14-96
 14-96
 14-96
+15-85
 14-96
 14-96
 14-96
@@ -7726,20 +7915,24 @@ BAG-Fundstelle
 06-100
 06-100
 06-100
-10-65
-12-93
-06-100
-08-10
-08-10
-12-93
-08-10
-06-100
-12-93
-06-100
-06-100
 
-93
+96
 Element
+Art. 129
+Art. 129
+Art. 129 Abs. 2
+Art. 129 Abs. 3
+Art. 129 Abs. 4
+Art. 129 Abs. 5
+Art. 129a
+Art. 129a
+Art. 129a Abs. 2
+Art. 129a Abs. 2
+Art. 129a Abs. 3
+Art. 129b
+Art. 129b
+Art. 130 Abs. 2
+Art. 131
 Art. 131
 Art. 131 Abs. 1
 Art. 131 Abs. 2
@@ -7764,11 +7957,204 @@ Art. 144 Abs. 2, a
 Art. 144 Abs. 2, b
 Art. 144 Abs. 2, c
 Art. 146 Abs. 3
+Art. 148 Abs. 1
 Art. 149
 Art. 149 Abs. 1
 Art. 149 Abs. 1, a
 Art. 149 Abs. 1, a
 Art. 149 Abs. 1, b
+
+153.011.1
+Beschluss
+18.08.2010
+17.10.2012
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+13.09.2006
+28.11.2007
+28.11.2007
+17.10.2012
+28.11.2007
+13.09.2006
+17.10.2012
+13.09.2006
+13.09.2006
+17.10.2012
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+15.10.2008
+17.10.2012
+15.10.2008
+28.11.2007
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+28.10.2015
+13.09.2006
+13.09.2006
+13.09.2006
+17.10.2012
+13.09.2006
+
+Inkrafttreten
+01.01.2011
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2007
+01.03.2008
+01.03.2008
+01.01.2013
+01.03.2008
+01.01.2007
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2013
+01.01.2009
+01.03.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2007
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+
+BAG-Fundstelle
+10-65
+12-93
+15-85
+15-85
+15-85
+15-85
+06-100
+08-10
+08-10
+12-93
+08-10
+06-100
+12-93
+06-100
+06-100
+12-93
+14-96
+14-96
+14-96
+14-96
+14-96
+06-100
+06-100
+06-100
+06-100
+06-100
+08-114
+12-93
+08-114
+08-10
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+15-85
+06-100
+06-100
+06-100
+12-93
+06-100
+
+97
+Element
 Art. 149 Abs. 1, b
 Art. 149 Abs. 1, c
 Art. 149 Abs. 2
@@ -7785,198 +8171,6 @@ Art. 150
 Art. 150 Abs. 1
 Art. 150 Abs. 1
 Art. 150 Abs. 2
-
-153.011.1
-Beschluss
-17.10.2012
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-15.10.2008
-17.10.2012
-15.10.2008
-28.11.2007
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-13.09.2006
-13.09.2006
-13.09.2006
-17.10.2012
-13.09.2006
-17.10.2012
-17.10.2012
-13.09.2006
-17.10.2012
-13.09.2006
-15.10.2008
-17.10.2012
-15.10.2008
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-28.11.2007
-13.09.2006
-28.11.2007
-13.09.2006
-
-Inkrafttreten
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2013
-01.01.2009
-01.03.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2007
-01.01.2013
-01.01.2013
-01.01.2007
-01.01.2013
-01.01.2007
-01.01.2009
-01.01.2013
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.03.2008
-01.01.2007
-01.03.2008
-01.01.2007
-
-Änderung
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-12-93
-14-96
-14-96
-14-96
-14-96
-14-96
-06-100
-06-100
-06-100
-06-100
-06-100
-08-114
-12-93
-08-114
-08-10
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-12-93
-06-100
-06-100
-06-100
-12-93
-06-100
-12-93
-12-93
-06-100
-12-93
-06-100
-08-114
-12-93
-08-114
-12-93
-12-93
-12-93
-12-93
-08-10
-06-100
-08-10
-06-100
-
-94
-Element
 Art. 150 Abs. 2
 Art. 150 Abs. 2
 Art. 150 Abs. 3
@@ -8005,26 +8199,26 @@ Titel 6.5
 Art. 160a
 Art. 160b
 Art. 160b Abs. 1
-Art. 160b Abs. 2
-Art. 160c
-Art. 160c Abs. 2
-Art. 160c Abs. 2
-Art. 160c Abs. 3
-Art. 160c Abs. 4
-Art. 160d
-Art. 160e
-Art. 160f
-Art. 162 Abs. 2
-Art. 167 Abs. 1
-Art. 168 Abs. 2
-Art. 169 Abs. 1
-Art. 169 Abs. 2
-Art. 169 Abs. 3
-Art. 169 Abs. 4
-Art. 171 Abs. 1
+Art. 160b Abs. 1
 
 153.011.1
 Beschluss
+17.10.2012
+17.10.2012
+13.09.2006
+17.10.2012
+13.09.2006
+15.10.2008
+17.10.2012
+15.10.2008
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+28.11.2007
+13.09.2006
+28.11.2007
+13.09.2006
 28.11.2007
 17.10.2012
 28.11.2007
@@ -8053,25 +8247,25 @@ Beschluss
 13.09.2006
 13.09.2006
 17.10.2012
-17.10.2012
-13.09.2006
-15.10.2008
-17.10.2012
-17.10.2012
-17.10.2012
-13.09.2006
-13.09.2006
-17.10.2012
-17.10.2012
-18.08.2010
-15.10.2008
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+28.10.2015
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2013
+01.01.2007
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.03.2008
+01.01.2007
+01.03.2008
+01.01.2007
 01.03.2008
 01.01.2013
 01.03.2008
@@ -8100,26 +8294,26 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2013
-01.01.2013
-01.01.2007
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2016
 
 Änderung
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -8147,25 +8341,25 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 
 BAG-Fundstelle
+12-93
+12-93
+06-100
+12-93
+06-100
+08-114
+12-93
+08-114
+12-93
+12-93
+12-93
+12-93
+08-10
+06-100
+08-10
+06-100
 08-10
 12-93
 08-10
@@ -8194,26 +8388,30 @@ BAG-Fundstelle
 06-100
 06-100
 12-93
-12-93
-06-100
-08-114
-12-93
-12-93
-12-93
-06-100
-06-100
-12-93
-12-93
-10-65
-08-114
-12-93
-12-93
-12-93
-12-93
-12-93
+15-85
 
-95
+98
 Element
+Art. 160b Abs. 2
+Art. 160b Abs. 3
+Art. 160c
+Art. 160c Abs. 2
+Art. 160c Abs. 2
+Art. 160c Abs. 2
+Art. 160c Abs. 3
+Art. 160c Abs. 3
+Art. 160c Abs. 4
+Art. 160d
+Art. 160e
+Art. 160f
+Art. 162 Abs. 2
+Art. 167 Abs. 1
+Art. 168 Abs. 2
+Art. 169 Abs. 1
+Art. 169 Abs. 2
+Art. 169 Abs. 3
+Art. 169 Abs. 4
+Art. 171 Abs. 1
 Art. 171 Abs. 2
 Art. 172 Abs. 1
 Art. 172 Abs. 2
@@ -8239,6 +8437,198 @@ Art. 185
 Art. 185 Abs. 1
 Art. 185 Abs. 2
 Art. 187
+
+153.011.1
+Beschluss
+17.10.2012
+28.10.2015
+13.09.2006
+15.10.2008
+17.10.2012
+28.10.2015
+17.10.2012
+28.10.2015
+17.10.2012
+13.09.2006
+13.09.2006
+17.10.2012
+17.10.2012
+18.08.2010
+15.10.2008
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+17.10.2012
+17.10.2012
+15.10.2008
+17.10.2012
+17.10.2012
+17.10.2012
+13.09.2006
+13.09.2006
+15.10.2008
+13.09.2006
+17.10.2012
+15.10.2008
+13.09.2006
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+
+Inkrafttreten
+01.01.2013
+01.01.2016
+01.01.2007
+01.01.2009
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2007
+01.01.2013
+01.01.2009
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+
+BAG-Fundstelle
+12-93
+15-85
+06-100
+08-114
+12-93
+15-85
+12-93
+15-85
+12-93
+06-100
+06-100
+12-93
+12-93
+10-65
+08-114
+12-93
+12-93
+12-93
+12-93
+12-93
+12-93
+06-100
+06-100
+06-100
+06-100
+06-100
+12-93
+12-93
+08-114
+12-93
+12-93
+12-93
+06-100
+06-100
+08-114
+06-100
+12-93
+08-114
+06-100
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+
+99
+Element
 Titel 8.1.3
 Art. 191a
 Art. 192 Abs. 1
@@ -8259,198 +8649,6 @@ Art. 195 Abs. 1
 Art. 195 Abs. 2
 Art. 195 Abs. 3
 Art. 195 Abs. 4
-
-153.011.1
-Beschluss
-17.10.2012
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-17.10.2012
-17.10.2012
-15.10.2008
-17.10.2012
-17.10.2012
-17.10.2012
-13.09.2006
-13.09.2006
-15.10.2008
-13.09.2006
-17.10.2012
-15.10.2008
-13.09.2006
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-13.09.2006
-13.09.2006
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-22.10.2014
-15.10.2008
-17.10.2012
-22.10.2014
-22.10.2014
-22.10.2014
-22.10.2014
-
-Inkrafttreten
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2013
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2007
-01.01.2013
-01.01.2009
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2015
-01.01.2009
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Änderung
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-12-93
-06-100
-06-100
-06-100
-06-100
-06-100
-12-93
-12-93
-08-114
-12-93
-12-93
-12-93
-06-100
-06-100
-08-114
-06-100
-12-93
-08-114
-06-100
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-06-100
-06-100
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-14-96
-08-114
-12-93
-14-96
-14-96
-14-96
-14-96
-
-96
-Element
 Art. 196 Abs. 1
 Art. 196 Abs. 1
 Art. 196 Abs. 1, a
@@ -8471,10 +8669,203 @@ Art. 197 Abs. 1
 Art. 197 Abs. 2
 Art. 197 Abs. 2
 Art. 197 Abs. 3
+Art. 197 Abs. 3
 Art. 197 Abs. 4
 Art. 197 Abs. 5
 Art. 197 Abs. 6
 Art. 197 Abs. 7
+
+153.011.1
+Beschluss
+13.09.2006
+13.09.2006
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+22.10.2014
+15.10.2008
+17.10.2012
+22.10.2014
+22.10.2014
+22.10.2014
+22.10.2014
+13.09.2006
+15.10.2008
+15.10.2008
+18.08.2010
+22.10.2014
+15.10.2008
+18.08.2010
+22.10.2014
+15.10.2008
+18.08.2010
+22.10.2014
+15.10.2008
+18.08.2010
+22.10.2014
+22.10.2014
+18.08.2010
+22.10.2014
+15.10.2008
+18.08.2010
+15.10.2008
+28.10.2015
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+
+Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2015
+01.01.2009
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2015
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2016
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+06-100
+06-100
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+14-96
+08-114
+12-93
+14-96
+14-96
+14-96
+14-96
+06-100
+08-114
+08-114
+10-65
+14-96
+08-114
+10-65
+14-96
+08-114
+10-65
+14-96
+08-114
+10-65
+14-96
+14-96
+10-65
+14-96
+08-114
+10-65
+08-114
+15-85
+08-114
+08-114
+08-114
+08-114
+
+100
+Element
 Art. 201
 Art. 201 Abs. 1
 Art. 201 Abs. 2
@@ -8496,198 +8887,6 @@ Art. 209 Abs. 2, g
 Art. 209 Abs. 3
 Art. 209 Abs. 3
 Art. 209 Abs. 4
-
-153.011.1
-Beschluss
-13.09.2006
-15.10.2008
-15.10.2008
-18.08.2010
-22.10.2014
-15.10.2008
-18.08.2010
-22.10.2014
-15.10.2008
-18.08.2010
-22.10.2014
-15.10.2008
-18.08.2010
-22.10.2014
-22.10.2014
-18.08.2010
-22.10.2014
-15.10.2008
-18.08.2010
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-18.08.2010
-18.08.2010
-18.08.2010
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-13.09.2006
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-15.10.2008
-13.09.2006
-15.10.2008
-15.10.2008
-
-Inkrafttreten
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2009
-01.01.2011
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2015
-01.01.2009
-01.01.2011
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2007
-01.01.2009
-01.01.2009
-
-Änderung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-06-100
-08-114
-08-114
-10-65
-14-96
-08-114
-10-65
-14-96
-08-114
-10-65
-14-96
-08-114
-10-65
-14-96
-14-96
-10-65
-14-96
-08-114
-10-65
-08-114
-08-114
-08-114
-08-114
-08-114
-10-65
-10-65
-10-65
-06-100
-06-100
-06-100
-06-100
-06-100
-06-100
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-08-114
-06-100
-08-114
-08-114
-
-97
-Element
 Art. 210 Abs. 1
 Art. 211 Abs. 1
 Art. 211 Abs. 1
@@ -8712,29 +8911,30 @@ Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 4
-Anhang 4
 
 153.011.1
 Beschluss
+18.08.2010
+18.08.2010
+18.08.2010
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+13.09.2006
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+15.10.2008
+13.09.2006
+15.10.2008
+15.10.2008
 15.10.2008
 15.10.2008
 18.08.2010
@@ -8759,28 +8959,29 @@ Beschluss
 15.10.2008
 17.10.2012
 17.10.2012
-26.10.2005
-22.02.2006
-24.05.2006
-16.05.2007
-28.11.2007
-02.07.2008
-15.10.2008
-29.10.2008
-12.05.2010
-18.08.2010
-26.10.2011
-17.10.2012
-17.10.2012
-19.02.2014
-22.10.2014
-29.10.2014
-13.09.2006
-18.08.2010
-28.11.2007
-18.08.2010
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2007
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2011
@@ -8805,28 +9006,29 @@ Inkrafttreten
 01.01.2009
 01.01.2013
 01.01.2013
-01.01.2006
-01.01.2006
-01.08.2006
-01.08.2007
-01.03.2008
-01.08.2008
-01.01.2009
-01.01.2009
-01.08.2010
-01.01.2011
-01.01.2012
-01.01.2013
-01.01.2012
-01.06.2014
-01.01.2014
-01.01.2015
-01.01.2007
-01.01.2011
-01.03.2008
-01.01.2011
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -8851,28 +9053,29 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
+10-65
+10-65
+10-65
+06-100
+06-100
+06-100
+06-100
+06-100
+06-100
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+08-114
+06-100
+08-114
+08-114
 08-114
 08-114
 10-65
@@ -8897,6 +9100,112 @@ BAG-Fundstelle
 08-114
 12-93
 12-93
+
+101
+Element
+Titel T4
+Art. T4-1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 4
+Anhang 4
+
+153.011.1
+Beschluss
+28.10.2015
+28.10.2015
+26.10.2005
+22.02.2006
+24.05.2006
+16.05.2007
+28.11.2007
+02.07.2008
+15.10.2008
+29.10.2008
+12.05.2010
+18.08.2010
+26.10.2011
+17.10.2012
+17.10.2012
+19.02.2014
+22.10.2014
+29.10.2014
+28.10.2015
+13.09.2006
+18.08.2010
+28.11.2007
+18.08.2010
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2006
+01.01.2006
+01.08.2006
+01.08.2007
+01.03.2008
+01.08.2008
+01.01.2009
+01.01.2009
+01.08.2010
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2013
+01.06.2014
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2007
+01.01.2011
+01.03.2008
+01.01.2011
+
+Änderung
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+15-85
+15-85
 05-129
 06-34
 06-69
@@ -8913,6 +9222,7 @@ BAG-Fundstelle
 14-28
 14-96
 14-100
+15-85
 06-100
 10-65
 08-10
@@ -8923,11 +9233,10 @@ BAG-Fundstelle
 153.011.1-A1
 
 Anhang 1: Einreihung der Stellen in die Gehaltsklassen
-(Stand 01.01.2015)
-
+(Stand 01.01.2016)
 Mit * ergänzte Funktionen werden nach Artikel 34a durch die Bewertungskommission
 begleitet.
-GK Stellenbezeichnung
+GK Funktionsbezeichnung
 30
 
 Direktor(in) Universitäre Psychiatrische Dienste
@@ -9067,6 +9376,10 @@ Leiter(in) Recht Direktion Ia
 28
 
 Leiter(in) Ressourcen Direktion I
+
+28
+
+Präsident(in) KESB
 
 28
 
@@ -9224,13 +9537,13 @@ Generalsekretär(in) Ober-/Verwaltungsgericht
 
 Generalsekretär(in) Staatskanzlei
 
-27
-
-Institutsleiter(in) I PH
-
 3
 
 153.011.1-A1
+
+27
+
+Institutsleiter(in) I PH
 
 27
 
@@ -9239,10 +9552,6 @@ Leiter(in) Recht Direktion I
 27
 
 Leiter(in) Ressourcen Direktion II
-
-27
-
-Präsident(in) KESB
 
 27
 
@@ -9386,7 +9695,7 @@ Leitende(r) oder spezialisierte(r) Spitalfacharzt, -ärztin
 
 25
 
-Naturschutzinspektor(in)
+Leiter(in) Abteilung Naturförderung
 
 25
 
@@ -9530,10 +9839,6 @@ Bereichsleiter(in) Jagd
 
 23
 
-Bereichsleiter(in) Naturschutz I
-
-23
-
 Betreibungs- und Konkursbeamte, -beamtin I
 
 23
@@ -9543,6 +9848,10 @@ Dozent(in) III
 23
 
 Fachbereichsleiter(in) Inforama III
+
+23
+
+Fachbereichsleiter(in) Naturschutz I
 
 23
 
@@ -9654,10 +9963,6 @@ Bereichsleiter(in) Fischerei II
 
 22
 
-Bereichsleiter(in) Naturschutz II
-
-22
-
 Betreibungs- und Konkursbeamte, -beamtin II
 
 22
@@ -9675,6 +9980,10 @@ Dozent(in) IV
 22
 
 Fachsteuerexperten-Gruppenchef, -chefin
+
+22
+
+Fachbereichsleiter(in) Naturschutz II
 
 22
 
@@ -10374,7 +10683,7 @@ Musiktherapeut(in)
 
 17
 
-Naturschutzaufseher(in) I
+Naturschutzgebietsbetreuer(in) I
 
 17
 
@@ -10534,7 +10843,7 @@ Mitarbeiter(in) I Verkehr Polizei
 
 16
 
-Naturschutzaufseher(in) II
+Naturschutzgebietsbetreuer(in) II
 
 16
 
