@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "837.535"
 title: "Verwaltungsreglement Max-Müller-Fonds"
 lang: "de"
-version: "2015-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/837.535/versions/4417/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/837.535/versions/4514/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verwaltungsreglement Max-Müller-Fonds
 
-Vom 13.12.2011 (Stand 01.10.2015)
+Vom 13.12.2011 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### § 5 Gesuch
 
-<sup>1</sup> Das Gesuch ist schriftlich und begründet beim Amt für soziale Sicherheit einzureichen.
+<sup>1</sup> Das Gesuch ist schriftlich oder elektronisch und begründet beim Departement des Innern einzureichen.\*
 
 <sup>2</sup> Das Gesuch hat Angaben zu enthalten über:
 
@@ -86,11 +86,11 @@ beschliesst:
 - f) Finanzierung (Personal, Voranschlag, Eigenleistungen und allfällige Reserven);
 - g) Gemeinnützigkeit.
 
-<sup>3</sup> Gesuchsformulare können beim Amt für soziale Sicherheit bezogen werden.
+<sup>3</sup> Gesuchsformulare können beim Departement des Innern bezogen werden.\*
 
 ###### § 6 Zuständigkeit
 
-<sup>1</sup> Die Aufsicht über den Max-Müller-Fonds führt das Departement des Innern. Verwaltungs- und Auszahlungsstelle ist das Amt für soziale Sicherheit.
+<sup>1</sup> Die Aufsicht über den Max-Müller-Fonds führt das Departement des Innern. Dieses ist auch Verwaltungs- und Auszahlungsstelle.\*
 
 <sup>2</sup> Anlage und Verzinsung des Kapitals obliegen dem Finanzdepartement.
 
@@ -98,13 +98,13 @@ beschliesst:
 
 ###### § 7 Finanzielle Kompetenzen
 
-<sup>1</sup> Das Amt für soziale Sicherheit bewilligt nichtstreitige, jährlich einmalige Beiträge bis 20'000 Franken. In Ausnahmefällen können jährlich wiederkehrende Beiträge bis 5'000 Franken zugesprochen werden.
+<sup>1</sup> Das Departement des Innern bewilligt nichtstreitige, jährlich einmalige Beiträge bis 20'000 Franken. In Ausnahmefällen können jährlich wiederkehrende Beiträge bis 5'000 Franken zugesprochen werden.\*
 
 <sup>2</sup> Übrige Beiträge bewilligt der Regierungsrat.
 
 ###### § 8 Zusicherung und Auszahlung
 
-<sup>1</sup> Projektbeiträge, die vom Amt für soziale Sicherheit bewilligt werden, werden in der Regel unmittelbar ausbezahlt.
+<sup>1</sup> Projektbeiträge, die vom Departement des Innern bewilligt werden, werden in der Regel unmittelbar ausbezahlt.\*
 
 <sup>2</sup> Für Projektbeiträge, die vom Regierungsrat bewilligt werden, werden in der Regel 80% direkt ausbezahlt. Die Restzahlung erfolgt nach Vorliegen des Schlussberichtes und der Schlussabrechnung.
 
@@ -130,10 +130,20 @@ GS 2011, 67
 |---|---|---|---|---|
 | 13.12.2011 | 01.01.2012 | Erlass | Erstfassung | GS 2011, 67 |
 | 25.08.2015 | 01.10.2015 | § 6 Abs. 3 | geändert | GS 2015, 32 |
+| 01.03.2016 | 01.01.2016 | § 5 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 5 Abs. 3 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 6 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 7 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2016, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2011 | 01.01.2012 | Erstfassung | GS 2011, 67 |
+| § 5 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 5 Abs. 3 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 6 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
 | § 6 Abs. 3 | 25.08.2015 | 01.10.2015 | geändert | GS 2015, 32 |
+| § 7 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 8 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
