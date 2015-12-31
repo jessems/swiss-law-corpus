@@ -3,380 +3,239 @@ jurisdiction: "NW"
 number: "826.3"
 title: "Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/63751/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/826.3/versions/696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12171"
-format: "pdf"
+format: "lexwork"
 ---
 
-826.3 Gesetz über das Halten von Hunden (Hundegesetz, HuG) 12
-vom 4. Februar 2004 1
+826.3
+
+Gesetz<br>über das Halten von Hunden \*
+
+(Hundegesetz, HuG)
+
+vom 04.02.2004 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 32 und 60 der Kantonsverfassung, in Ausführung von Art. 30 und 59 des Tierseuchengesetzes vom 1.
-Juli 1966 (TSG) 2 sowie Art. 78 und 79 der Tierschutzverordnung vom 23. April 2008 (TSchV) 11 , 12
+
+gestützt auf Art. 32 und 60 der Kantonsverfassung, in Ausführung von Art. 30 und 59 des Tierseuchengesetzes vom 1. Juli 1966 (TSG)[^1] sowie Art. 78 und 79 der Tierschutzverordnung vom 23. April 2008 (TSchV)[^2], \*
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNG
+# 1 Allgemeine Bestimmung
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt:
 
-1 Dieses Gesetz regelt:
+- 1. das Halten, die Zucht und die Kontrolle von Hunden;
+- 2. die Erhebung der Hundesteuer.
 
-1.
+<sup>2</sup> Vorbehalten bleiben die Tierschutzgesetzgebung[^3], die weiteren Bestimmungen der Tierseuchengesetzgebung[^4] und die Bestimmungen betreffend Hunde in der Jagd[^5]- und Polizeigesetzgebung[^6].
 
-das Halten, die Zucht und die Kontrolle von Hunden;
+# 2 Haltung, Zucht und Kontrolle
 
-2.
+## 2.1 Hundehaltung
 
-die Erhebung der Hundesteuer.
-2 Vorbehalten bleiben die Tierschutzgesetzgebung 3 , die weiteren Bestimmungen der Tierseuchengesetzgebung 4
+###### Art. 2 Artgerechte Haltung
 
-und die Bestimmungen betreffend Hunde in der Jagd 5 - und Polizeigesetzgebung 6 .
-II.
+<sup>1</sup> Hunde sind nach den Vorschriften der Tierschutzgesetzgebung[^7] artgerecht zu halten.
 
-HALTUNG, ZUCHT UND KONTROLLE
+###### Art. 3 Gefährdung, Belästigung
 
-A.
+<sup>1</sup> Hunde sind so zu halten, dass sie Menschen und Tiere nicht gefährden oder belästigen und fremdes Eigentum nicht beschädigen.
 
-Hundehaltung
+<sup>2</sup> Die Ausbildung von Hunden für den Polizei- oder Bewachungsdienst hat derart zu erfolgen, dass die Hunde für die Allgemeinheit keine Gefahr darstellen.
 
-Art. 2
+###### Art. 4 Angriffe
 
-Artgerechte Haltung
+<sup>1</sup> Es ist verboten:
 
-Hunde sind nach den Vorschriften der Tierschutzgesetzgebung 4 artgerecht zu halten.
-Art. 3
+- 1. Hunde auf Menschen oder Tiere zu hetzen;
+- 2. Hunde absichtlich zu reizen;
+- 3. Hunde unbeaufsichtigt frei laufen zu lassen.
 
-Gefährdung, Belästigung
+<sup>2</sup> Die mit der Aufsicht über einen Hund betraute Person hat mit allen ihr zu Gebote stehenden Mitteln einzugreifen, wenn ihr Hund einen Menschen oder ein Tier bedroht oder angreift.
 
-1 Hunde sind so zu halten, dass sie Menschen und Tiere nicht gefährden oder belästigen und fremdes Eigentum nicht
-beschädigen.
-2 Die Ausbildung von Hunden für den Polizei- oder Bewachungsdienst hat derart zu erfolgen, dass die Hunde für die
-Allgemeinheit keine Gefahr darstellen.
+<sup>3</sup> Vorbehalten bleiben die Ausbildung und der Einsatz von Hunden im Polizei- und Bewachungsdienst.
 
-Art. 4
+###### Art. 5 \* Meldung von Angriffen und Aggressionsverhalten
 
-Angriffe
+<sup>1</sup> Die Meldepflicht für Vorfälle mit Hunden richtet sich nach der Tierschutzverordnung[^8].
 
-1 Es ist verboten:
+###### Art. 6 Massnahmen
 
-1.
+<sup>1</sup> Das zuständige Amt ordnet die erforderlichen Massnahmen an, wenn:
 
-Hunde auf Menschen oder Tiere zu hetzen;
+- 1. die Halterinnen und Halter von Hunden ihren Pflichten nicht nachkommen;
+- 2. Bissverletzungen gemeldet werden;
+- 3. ein schwerwiegender Verdacht einer Bedrohung besteht;
+- 4. Verhaltensauffälligkeiten festgestellt werden.
 
-2.
+<sup>2</sup> Es kann insbesondere:
 
-Hunde absichtlich zu reizen;
+- 1. Weisungen über Erziehung, Pflege oder Unterbringung des Hundes erlassen;
+- 2. Weisungen über Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang erlassen;
+- 3. einen Hund zu Lasten der Halterin oder des Halters unter Beobachtung stellen;
+- 4. einen Wesenstest des Hundes anordnen;
+- 5. den Besuch eines Erziehungskurses für Hunde anordnen;
+- 6. in schwerwiegenden Fällen die Hundehaltung verbieten oder die Beseitigung des Hundes anordnen.
 
-3.
+<sup>3</sup> Rechtskräftige Verfügungen betreffend oben genannte Massnahmen eines anderen Kantons finden auch in Nidwalden Anwendung.
 
-Hunde unbeaufsichtigt frei laufen zu lassen.
+###### Art. 7 Betretverbot, Leinenzwang
 
-2 Die mit der Aufsicht über einen Hund betraute Person hat mit allen ihr zu Gebote stehenden Mitteln einzugreifen,
-wenn ihr Hund einen Menschen oder ein Tier bedroht oder angreift.
-3 Vorbehalten bleiben die Ausbildung und der Einsatz von Hunden im Polizei- und Bewachungsdienst.
+<sup>1</sup> Das Mitführen oder Laufenlassen von Hunden auf Friedhöfen, auf Spielplätzen und in Strandbädern ist verboten. Auf Sportplätzen und in Schulhausanlagen sind Hunde an der Leine zu führen.
 
-Art. 5
+<sup>2</sup> Die Halterinnen und Halter sorgen dafür, dass ihr Hund ohne Einwilligung private Gärten und Wiesen im fortgeschrittenen Wachstum nicht betritt.
 
-Meldung von Angriffen und Aggressionsverhalten 12
+<sup>3</sup> Der Regierungsrat kann weitere Einschränkungen wie Leinenzwang, Maulkorbzwang oder hundefreie Zonen anordnen.
 
-Die Meldepflicht für Vorfälle mit Hunden richtet sich nach der Tierschutzverordnung 11 .
-Art. 6
+###### Art. 8 Verunreinigung, Einrichtungen der Gemeinde
 
-Massnahmen
+<sup>1</sup> Die begleitende Person eines Hundes ist verpflichtet, den Kot des Hundes von öffentlichen und fremden privaten Grundstücken aufzunehmen und ordnungsgemäss zu beseitigen.
 
-1 Das zuständige Amt ordnet die erforderlichen Massnahmen an, wenn:
+<sup>2</sup> Die politischen Gemeinden erstellen und unterhalten die notwendigen Einrichtungen für die Beseitigung des Hundekots.
 
-1.
+###### Art. 9 Streunende Hunde
 
-die Halterinnen und Halter von Hunden ihren Pflichten nicht nachkommen;
+<sup>1</sup> Das zuständige Amt sorgt auf Kosten der Halterin oder des Halters für die Unterbringung und Pflege streunender Hunde.
 
-2.
+<sup>2</sup> Schwerkranke oder seuchenverdächtige Hunde können vor Ablauf der Frist von zwei Monaten gemäss Art. 722 des Schweizerischen Zivilgesetzbuches[^9] ohne Entschädigung eingeschläfert werden.
 
-Bissverletzungen gemeldet werden;
+## 2.2 Zucht
 
-3.
+###### Art. 10 Gewerbsmässige Zucht
 
-ein schwerwiegender Verdacht einer Bedrohung besteht;
+<sup>1</sup> Die gewerbsmässige Zucht von Hunden bedarf einer Bewilligung.
 
-4.
+<sup>2</sup> Der Regierungsrat regelt die Voraussetzungen für die Bewilligung.
 
-Verhaltensauffälligkeiten festgestellt werden.
+<sup>3</sup> Die Bewilligung wird entzogen, wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr erfüllt sind oder wenn keine Gewähr für eine ordnungsgemässe Ausübung der Zucht mehr geboten ist.
 
-2 Es kann insbesondere:
+###### Art. 11 Verbotene Zucht
 
-1.
+<sup>1</sup> Eine auf Aggressivität zielende Zucht von Hunden ist verboten.
 
-Weisungen über Erziehung, Pflege oder Unterbringung des Hundes erlassen;
+## 2.3 Hundekontrolle
 
-2.
+###### Art. 12 Meldepflicht, Kennzeichnung
 
-Weisungen über Beaufsichtigung einschliesslich Leinen- und Maulkorbzwang erlassen;
+<sup>1</sup> Das Halten von Hunden ist meldepflichtig und untersteht der Kontrolle durch den Kanton.
 
-3.
+<sup>2</sup> Alle meldepflichtigen Hunde müssen gekennzeichnet und in einer Datenbank registriert sein.
 
-einen Hund zu Lasten der Halterin oder des Halters unter Beobachtung stellen;
+<sup>3</sup> Die Kosten für die Kennzeichnung des Hundes trägt die Hundehalterin oder der Hundehalter.
 
-4.
+<sup>4</sup> Der Regierungsrat regelt die Kennzeichnung und die Registrierung.
 
-einen Wesenstest des Hundes anordnen;
+###### Art. 13 Tierärztliche Kontrolle
 
-5.
+<sup>1</sup> Wenn es die seuchenpolizeiliche Lage gebietet, sind tierärztliche Kontrollen der Hunde anzuordnen.
 
-den Besuch eines Erziehungskurses für Hunde anordnen;
+# 3 Hundesteuer
 
-6.
+###### Art. 14 Steuerpflicht
 
-in schwerwiegenden Fällen die Hundehaltung verbieten oder die Beseitigung des Hundes anordnen.
+<sup>1</sup> Für jeden meldepflichtigen, im Kanton gehaltenen Hund hat die Halterin oder der Halter jährlich eine Steuer zu entrichten.
 
-3 Rechtskräftige Verfügungen betreffend oben genannte Massnahmen eines anderen Kantons finden auch in
-Nidwalden Anwendung.
+<sup>2</sup> Wurde für einen Hund die Steuer bereits in einem anderen Kanton entrichtet, wird für das laufende Kalenderjahr keine Steuer erhoben.
 
-Art. 7
+###### Art. 15 Ansatz
 
-Betretverbot, Leinenzwang
+<sup>1</sup> Die jährliche Steuer beträgt Fr. 120.–.
 
-1 Das Mitführen oder Laufenlassen von Hunden auf Friedhöfen, auf Spielplätzen und in Strandbädern ist verboten. Auf
-Sportplätzen und in Schulhausanlagen sind Hunde an der Leine zu führen.
-2 Die Halterinnen und Halter sorgen dafür, dass ihr Hund ohne Einwilligung private Gärten und Wiesen im
-fortgeschrittenen Wachstum nicht betritt.
-3 Der Regierungsrat kann weitere Einschränkungen wie Leinenzwang, Maulkorbzwang oder hundefreie Zonen
-anordnen.
+<sup>2</sup> Wird ein Hund nicht während eines ganzen Kalenderjahres gehalten, wird die Steuer anteilsmässig in monatlichen Einheiten erhoben.
 
-Art. 8
+###### Art. 16 Bezug
 
-Verunreinigung, Einrichtungen der Gemeinde
+<sup>1</sup> Die Steuerforderung ist mit der Zustellung der Steuerrechnung fällig. Die Zahlungsfrist beträgt 30 Tage.
 
-1 Die begleitende Person eines Hundes ist verpflichtet, den Kot des Hundes von öffentlichen und fremden privaten
-Grundstücken aufzunehmen und ordnungsgemäss zu beseitigen.
-2 Die politischen Gemeinden erstellen und unterhalten die notwendigen Einrichtungen für die Beseitigung des
-Hundekots.
+<sup>2</sup> Wer die Hundesteuer nicht rechtzeitig entrichtet, wird schriftlich gemahnt. Für die erste Mahnung werden keine amtlichen Kosten erhoben.
 
-Art. 9
+###### Art. 17 Verwendung
 
-Streunende Hunde
+<sup>1</sup> Der Steuerertrag fällt dem Kanton zu.
 
-1 Das zuständige Amt sorgt auf Kosten der Halterin oder des Halters für die Unterbringung und Pflege streunender
-Hunde.
-2 Schwerkranke oder seuchenverdächtige Hunde können vor Ablauf der Frist von zwei Monaten gemäss Art. 722 des
+<sup>2</sup> Der Steuerertrag ist zweckgebunden für den durch Hunde verursachten Aufwand zu verwenden, insbesondere für die Kosten der Gemeinden zur Einrichtung und Betrieb von Versäuberungsanlagen oder ähnlicher Einrichtungen, die Beiträge an Hundeschulen sowie die Unterhaltskosten von gefundenen Hunden.
 
-Schweizerischen Zivilgesetzbuches 7 ohne Entschädigung eingeschläfert werden.
-B.
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Verwendung der Mittel.
 
-Zucht
+# 4 Rechtsschutz und Strafbestimmung
 
-Art. 10
+###### Art. 18 \* …
 
-Gewerbsmässige Zucht
+###### Art. 19 \* Strafbestimmung
 
-1 Die gewerbsmässige Zucht von Hunden bedarf einer Bewilligung.
-2 Der Regierungsrat regelt die Voraussetzungen für die Bewilligung.
-3 Die Bewilligung wird entzogen, wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr erfüllt sind oder
-wenn keine Gewähr für eine ordnungsgemässe Ausübung der Zucht mehr geboten ist.
+<sup>1</sup> Mit Busse wird bestraft, wer:
 
-Art. 11
+- 1. seiner Meldepflicht gemäss Art. 12 nicht nachkommt;
+- 2. seinen Hund nicht gemäss Art. 12 kennzeichnet;
+- 3. Hunde auf Menschen oder Tiere hetzt;
+- 4. Hunde absichtlich reizt;
+- 5. Hunde nicht gehörig verwahrt, beaufsichtigt oder diese unbeaufsichtigt frei laufen lässt;
+- 6. Verbote und Pflichten gemäss Art. 7 verletzt;
+- 7. seiner Pflicht zur Beseitigung des Hundekots gemäss Art. 8 nicht nachkommt;
+- 8. eine auf Aggressivität zielende Zucht von Hunden betreibt;
+- 9. ohne Bewilligung eine gewerbsmässige Zucht von Hunden betreibt.
 
-Verbotene Zucht
+# 5 Übergangs- und Schlussbestimmungen
 
-Eine auf Aggressivität zielende Zucht von Hunden ist verboten.
-C.
+###### Art. 20 Vollzug
 
-Hundekontrolle
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Art. 12
+###### Art. 21 Kennzeichnung der Hunde
 
-Meldepflicht, Kennzeichnung
+<sup>1</sup> Die beim Inkrafttreten dieses Gesetzes gehaltenen Hunde sind innerhalb von 6 Monaten gemäss Art. 12 zu kennzeichnen.
 
-1 Das Halten von Hunden ist meldepflichtig und untersteht der Kontrolle durch den Kanton.
-2 Alle meldepflichtigen Hunde müssen gekennzeichnet und in einer Datenbank registriert sein.
-3 Die Kosten für die Kennzeichnung des Hundes trägt die Hundehalterin oder der Hundehalter.
-4 Der Regierungsrat regelt die Kennzeichnung und die Registrierung.
+###### Art. 22 Aufhebung bisherigen Rechts
 
-Art. 13
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-Tierärztliche Kontrolle
+- 1. Art. 16 des Gesetzes vom 27. April 1969 über das Veterinärwesen[^10];
+- 2. § 20 sowie Ziffer 18 im Anhang der Vollziehungsverordnung vom 3. Dezember 1982 zum Gesetz über das Veterinärwesen (Kantonale Tierseuchenverordnung)[^11].
 
-Wenn es die seuchenpolizeiliche Lage gebietet, sind tierärztliche Kontrollen der Hunde anzuordnen.
-III.
+###### Art. 23 Inkrafttreten
 
-HUNDESTEUER
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Art. 14
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^12] fest.
 
-Steuerpflicht
+A 2004, 255, 695, 1600, 1717, 2035
 
-1 Für jeden meldepflichtigen, im Kanton gehaltenen Hund hat die Halterin oder der Halter jährlich eine Steuer zu
-entrichten.
-2 Wurde für einen Hund die Steuer bereits in einem anderen Kanton entrichtet, wird für das laufende Kalenderjahr
-keine Steuer erhoben.
+# Änderungstabelle - Nach Beschluss
 
-Art. 15
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.02.2004 | 01.01.2005 | Erlass | Erstfassung | A 2004, 255, 695, 1600, 1717, 2035 |
+| 25.10.2006 | 01.01.2007 | Art. 19 | totalrevidiert | A 2006, 1705, A 2007, 5 |
+| 19.10.2011 | 01.01.2012 | Erlasstitel | geändert | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Ingress | geändert | A 2011, 1377, A 2012, 100 |
+| 19.10.2011 | 01.01.2012 | Art. 5 | totalrevidiert | A 2011, 1377, A 2012, 100 |
+| 27.05.2015 | 01.01.2016 | Art. 18 | aufgehoben | A 2015, 881, 1338 |
 
-Ansatz
+# Änderungstabelle - Nach Artikel
 
-1 Die jährliche Steuer beträgt Fr. 120.–.
-2 Wird ein Hund nicht während eines ganzen Kalenderjahres gehalten, wird die Steuer anteilsmässig in monatlichen
-Einheiten erhoben.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.02.2004 | 01.01.2005 | Erstfassung | A 2004, 255, 695, 1600, 1717, 2035 |
+| Erlasstitel | 19.10.2011 | 01.01.2012 | geändert | A 2011, 1377, A 2012, 100 |
+| Ingress | 19.10.2011 | 01.01.2012 | geändert | A 2011, 1377, A 2012, 100 |
+| Art. 5 | 19.10.2011 | 01.01.2012 | totalrevidiert | A 2011, 1377, A 2012, 100 |
+| Art. 18 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 19 | 25.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1705, A 2007, 5 |
 
-Art. 16
-
-Bezug
-
-1 Die Steuerforderung ist mit der Zustellung der Steuerrechnung fällig. Die Zahlungsfrist beträgt 30 Tage.
-2 Wer die Hundesteuer nicht rechtzeitig entrichtet, wird schriftlich gemahnt. Für die erste Mahnung werden keine
-amtlichen Kosten erhoben.
-
-Art. 17
-
-Verwendung
-
-1 Der Steuerertrag fällt dem Kanton zu.
-2 Der Steuerertrag ist zweckgebunden für den durch Hunde verursachten Aufwand zu verwenden, insbesondere für die
-Kosten der Gemeinden zur Einrichtung und Betrieb von Versäuberungsanlagen oder ähnlicher Einrichtungen, die
-Beiträge an Hundeschulen sowie die Unterhaltskosten von gefundenen Hunden.
-3 Der Regierungsrat regelt durch Verordnung die Verwendung der Mittel.
-
-IV.
-
-RECHTSSCHUTZ UND STRAFBESTIMMUNG
-
-Art. 18
-
-Beschwerde
-
-1 Verfügungen des Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der zuständigen
-Direktion angefochten werden.
-2 Verfügungen der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat
-angefochten werden.
-3 Beschwerdeentscheide der zuständigen Direktion sowie Verfügungen und Beschwerdeentscheide des
-Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht
-angefochten werden.
-
-Art. 19
-
-Strafbestimmung 10
-
-Mit Busse wird bestraft, wer:
-1.
-
-seiner Meldepflicht gemäss Art. 12 nicht nachkommt;
-
-2.
-
-seinen Hund nicht gemäss Art. 12 kennzeichnet;
-
-3.
-
-Hunde auf Menschen oder Tiere hetzt;
-
-4.
-
-Hunde absichtlich reizt;
-
-5.
-
-Hunde nicht gehörig verwahrt, beaufsichtigt oder diese unbeaufsichtigt frei laufen lässt;
-
-6.
-
-Verbote und Pflichten gemäss Art. 7 verletzt;
-
-7.
-
-seiner Pflicht zur Beseitigung des Hundekots gemäss Art. 8 nicht nachkommt;
-
-8.
-
-eine auf Aggressivität zielende Zucht von Hunden betreibt;
-
-9.
-
-ohne Bewilligung eine gewerbsmässige Zucht von Hunden betreibt.
-
-V.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 20
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 21
-
-Kennzeichnung der Hunde
-
-Die beim Inkrafttreten dieses Gesetzes gehaltenen Hunde sind innerhalb von 6 Monaten gemäss Art. 12 zu
-kennzeichnen.
-Art. 22
-
-Aufhebung bisherigen Rechts
-
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1.
-
-Art. 16 des Gesetzes vom 27. April 1969 über das Veterinärwesen; 8
-
-2.
-
-§ 20 sowie Ziffer 18 im Anhang der Vollziehungsverordnung vom 3. Dezember 1982 zum Gesetz über das
-Veterinärwesen (Kantonale Tierseuchenverordnung) 9 .
-
-Art. 23
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-
-Endnoten
-1
-
-A 2004, 255, 695, 1600, 1717, 2035; in Kraft seit 1. Januar 2005
-
-2
-
-SR 916.40
-
-3
-
-SR 455, NG 333.1
-
-4
-
-SR 916, NG 826
-
-5
-
-NG 841
-
-6
-
-NG 911
-
-7
-
-SR 210
-
-8
-
-NG 826.1
-
-9
-
-NG 826.11
-
-10
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
-
-11
-
-SR 455.1
-
-12
-
-Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1377, A 2012, 100; in Kraft seit 1. Januar 2012
+[^1]: SR 916.40
+[^2]: SR 455.1
+[^3]: SR 455, NG 333.1
+[^4]: SR 916, NG 826
+[^5]: NG 841
+[^6]: NG 911
+[^7]: SR 916, NG 826
+[^8]: SR 455.1
+[^9]: SR 210
+[^10]: NG 826.1
+[^11]: NG 826.11
+[^12]: In Kraft seit 1. Januar 2005
