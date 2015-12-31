@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "816.11"
 title: "Verordnung zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/816.11/versions/793/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/816.11/versions/1056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1878"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose
 
-vom 28.05.1931 (Stand 01.01.2013)
+vom 28.05.1931 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -141,7 +141,7 @@ verordnet:
 
 ###### Art. 15 Ansteckungsgefährliche Kinder
 
-<sup>1</sup> Über die definitive Entfernung ansteckungsgefährlicher Kinder aus der Schule oder Anstalt entscheidet die kantonale Vollziehungsbehörde im Benehmen mit dem von ihr beigezogenen Arzte und dem Departement Bildung. Diese Amtsstellen haben dafür zu sorgen, dass den aus den öffentlichen Schulen ausgeschlossenen Kindern, wenn irgend möglich, eine entsprechende Schulbildung zuteil wird; eventuell haben sie weitere Massnahmen zu treffen.
+<sup>1</sup> Über die definitive Entfernung ansteckungsgefährlicher Kinder aus der Schule oder Anstalt entscheidet die kantonale Vollziehungsbehörde im Benehmen mit dem von ihr beigezogenen Arzte und dem Departement Bildung und Kultur. Diese Amtsstellen haben dafür zu sorgen, dass den aus den öffentlichen Schulen ausgeschlossenen Kindern, wenn irgend möglich, eine entsprechende Schulbildung zuteil wird; eventuell haben sie weitere Massnahmen zu treffen. \*
 
 ###### Art. 16 Lehr- und Pflegepersonal
 
@@ -151,7 +151,7 @@ verordnet:
 
 <sup>1</sup> Tuberkulöse, ansteckungsgefährliche Lehrer und Pflegepersonen sind aus der Schule oder Anstalt zu entfernen.
 
-<sup>2</sup> Die definitive Entlassung erfolgt auf Antrag der kantonalen Vollziehungsbehörde und des von ihr beigezogenen Arztes sowie des Departements Bildung durch den Regierungsrat.
+<sup>2</sup> Die definitive Entlassung erfolgt auf Antrag der kantonalen Vollziehungsbehörde und des von ihr beigezogenen Arztes sowie des Departements Bildung und Kultur durch den Regierungsrat. \*
 
 <sup>3</sup> An pensionsberechtigtes Personal wird eine Invalidenrente nach Massgabe der Statuten der Lehrerpensionskasse[^24] ausgerichtet.
 
@@ -241,6 +241,8 @@ Lf. Nr. / Abl. aGS II/243
 | 20.02.2012 | 01.01.2013 | Art. 18 Abs. 4 | geändert | 1207 / 2012, S. 262 |
 | 20.02.2012 | 01.01.2013 | Art. 18 Abs. 5 | geändert | 1207 / 2012, S. 262 |
 | 20.02.2012 | 01.01.2013 | Art. 19 Abs. 2 | geändert | 1207 / 2012, S. 262 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -249,6 +251,8 @@ Lf. Nr. / Abl. aGS II/243
 | Erlass | 28.05.1931 | 09.06.1931 | Erstfassung | aGS II/243 |
 | Art. 2 Abs. 3 | 25.10.1973 | *keine Angabe* | geändert | aGS IV/641 / 1973, S. 650 |
 | Art. 2 Abs. 3 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 17 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 18 | 25.10.1973 | *keine Angabe* | totalrevidiert | aGS IV/641 / 1973, S. 650 |
 | Art. 18 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 18 Abs. 4 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
