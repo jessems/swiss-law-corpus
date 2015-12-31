@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "671.111"
 title: "Reglement über den Fonds zur Förderung der Kultur"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83487/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/83492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16906"
 format: "pdf-layout"
 ---
@@ -15,13 +15,13 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 27 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 22. Oktober 1986,[^2]
+gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG)[^2],[^3]
 
 beschliesst:
 
-###### § 1[^3] 1. Zweck
+###### § 1[^4] 1. Zweck
 
-<sup>1</sup> Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds im Sinne von § 27 des Gesetzes über den kantonalen Finanzhaushalt.[^4]
+<sup>1</sup> Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds im Sinne von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
 
 <sup>2</sup> Die Mittel des Fonds sind zur Förderung des künstlerischen Schaffens und der kulturellen Bestrebungen zu verwenden.
 
@@ -126,12 +126,12 @@ Der Aufwand der Kulturkommission wird dem Fonds belastet.
 
 <sup>3</sup> Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 19-143 mit Änderung vom 17. Juni 2008 (GS 22-22ab), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60a).
 [^2]: SRSZ 144.110.
-[^3]: Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^4]: SRSZ 144.110.
+[^3]: Ingress in der Fassung vom 9. Dezember 2015.
+[^4]: Abs. 1 in der Fassung vom 9. Dezember 2015.
 [^5]: Fassung vom 17. Juni 2008.
 [^6]: Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
 [^7]: Abs. 2 und 3 in der Fassung vom 17. Dezember 2013.
 [^8]: GS 15-284.
-[^9]: Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^9]: Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
