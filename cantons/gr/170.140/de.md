@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/50171/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. April 2015)
+Vom 8. Dezember 2005 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung 2) und Art. 69 des Gesetzes über
@@ -78,10 +78,8 @@ Art. 3
 3. Nichtteilnahme
 1
 Die Nichtteilnahme an einer Session ist frühzeitig, in der Regel spätestens zwei
-Wochen vor Beginn der Session, dem zuständigen Kreisamt zu melden. Das
-Kreisamt teilt der Standeskanzlei die Einsitznahme von Stellvertreterinnen oder
-Stellvertretern spätestens am Freitag vor der Eröffnung der Session mit. Vorbehalten
-bleiben besondere Fälle.
+Wochen vor Beginn der Session, dem Regionalausschuss zu melden. Der Regionalausschuss teilt der Standeskanzlei die Einsitznahme von Stellvertreterinnen oder
+Stellvertretern spätestens am Freitag vor der Eröffnung der Session der Standeskanz lei mit. Vorbehalten bleiben besondere Fälle. *
 Art. 4
 4. Zustellung der Unterlagen
 1
@@ -1308,6 +1306,7 @@ Beschluss
 12.06.2014
 12.06.2014
 12.06.2014
+13.01.2015
 11.02.2015
 
 Inkrafttreten
@@ -1346,6 +1345,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2016
 01.04.2015
 
 Element
@@ -1384,6 +1384,7 @@ Art. 40 Abs. 3
 Art. 41 Abs. 1
 Art. 41 Abs. 3
 Art. 43 Abs. 1
+Art. 3 Abs. 1
 Art. 62a Abs. 2
 
 Änderung
@@ -1423,10 +1424,12 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2007, 1043
 2010, 4820
+2015-002
 2015-014
 
 27
@@ -1436,6 +1439,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
 Art. 11 Abs. 4, i)
 Art. 11 Abs. 4, u)
 Art. 22 Abs. 2, c)
@@ -1476,6 +1480,7 @@ Art. 73 Abs. 5
 
 Beschluss
 08.12.2005
+13.01.2015
 18.04.2012
 31.08.2006
 17.10.2006
@@ -1514,6 +1519,7 @@ Beschluss
 
 Inkrafttreten
 01.08.2006
+01.01.2016
 01.08.2012
 01.01.2008
 01.05.2007
@@ -1556,6 +1562,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -1589,6 +1596,7 @@ geändert
 geändert
 
 AGS Fundstelle
+2015-002
 2007, 1043
 2010, 4820
 2015-014

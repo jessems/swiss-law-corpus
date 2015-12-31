@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "rm"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/50171/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50172/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Urden da gestiun dal cussegl grond (UGCG)
-dals 08-12-2005 (versiun dals 01-04-2015)
+dals 08-12-2005 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 32 al. 1 da la constituziun chantunala 2) e sin l'art. 69 da la lescha
@@ -84,11 +84,11 @@ fatschentas.
 Art. 3
 3. nunparticipaziun
 1
-La nunparticipaziun ad ina sessiun sto vegnir annunziada a temp a l'uffizi cirquital
-cumpetent, per ordinari il pli tard duas emnas avant che la sessiun cumenza. L'uffizi
-cirquital communitgescha a la chanzlia chantunala la participaziun da suppleantas u
-da suppleants il pli tard il venderdi avant l'avertura da la sessiun. Resalvads restan
-cas spezials.
+La nunparticipaziun ad ina sessiun sto vegnir annunziada a temp a la cumissiun
+regiunala, per ordinari il pli tard duas emnas avant che la sessiun cumenza. La
+cumissiun regiunala communitgescha a la chanzlia chantunala la participaziun da
+suppleantas u da suppleants il pli tard il venderdi avant l'avertura da la sessiun.
+Resalvads restan cas spezials. *
 Art. 4
 4. consegna dals documents
 1
@@ -1504,6 +1504,7 @@ Conclus
 12-06-2014
 12-06-2014
 12-06-2014
+13-01-2015
 11-02-2015
 
 Entrada en vigur
@@ -1542,6 +1543,7 @@ Entrada en vigur
 01-08-2014
 01-08-2014
 01-08-2014
+01-01-2016
 01-04-2015
 
 Element
@@ -1580,6 +1582,7 @@ Art. 40 al. 3
 Art. 41 al. 1
 Art. 41 al. 3
 Art. 43 al. 1
+Art. 3 al. 1
 Art. 62a al. 2
 
 Modificaziun
@@ -1619,10 +1622,12 @@ midada
 aboliziun
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2007, 1043
 2010, 4820
+2015-002
 2015-014
 
 27
@@ -1632,6 +1637,7 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 1
 Art. 11 al. 4, i)
 Art. 11 al. 4, u)
 Art. 22 al. 2, c)
@@ -1672,6 +1678,7 @@ Art. 73 al. 5
 
 Conclus
 08-12-2005
+13-01-2015
 18-04-2012
 31-08-2006
 17-10-2006
@@ -1710,6 +1717,7 @@ Conclus
 
 Entrada en vigur
 01-08-2006
+01-01-2016
 01-08-2012
 01-01-2008
 01-05-2007
@@ -1752,6 +1760,7 @@ midada
 midada
 midada
 midada
+midada
 aboliziun
 aboliziun
 midada dal titel
@@ -1785,6 +1794,7 @@ midada
 midada
 
 Publicaziun en la CUL
+2015-002
 2007, 1043
 2010, 4820
 2015-014
