@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.141"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/9413/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2620"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ zum Gesetz über die Einführung des
 Bundesgesetzes über die
 Krankenversicherung
 (V zum KVG)
-vom 5. Januar 2010 (Stand 1. Januar 2012)
+vom 5. Januar 2010 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Einführungsgesetz vom 14. September 2009 zum Bundesgesetz über die Krankenversicherung1),
@@ -50,7 +50,7 @@ b) * …
 EG zum KVG (bGS 833.14)
 KVG (SR 832.10)
 * vgl. Änderungstabelle am Schluss des Erlasses
-1127
+Lf. Nr. / Abl. 1127
 2)
 
 1
@@ -61,7 +61,8 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Sie entrichtet zulasten des Kantons die Vergütung für die nach der Bundesgesetzgebung über die Krankenversicherung ausstehenden Forderungen aus der obligatorischen Krankenversicherung aus den Mitteln der Prämienverbilligung. *
+Sie entrichtet zulasten des Kantons die Vergütung für die nach der Bundesgesetzgebung über die Krankenversicherung ausstehenden Forderungen
+aus der obligatorischen Krankenversicherung aus den Mitteln der Prämienverbilligung. *
 3
 
 Sie erhält vom Versicherer die Rückzahlungen aus der Bewirtschaftung der
@@ -85,7 +86,7 @@ Ausstand des Leistungserbringers
 1
 
 Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des
-Bundesgesetzes über die Krankenversicherung 1) dem Departement Gesundheit.
+Bundesgesetzes über die Krankenversicherung1) dem Departement Gesundheit und Soziales. *
 
 II. Individuelle Prämienverbilligung
 Art. 5
@@ -109,8 +110,8 @@ a)
 
 (2.)
 
-der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) angehören, der
-25 000 Franken übersteigt;
+der Betrag an die Säule 3a von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge2) angehören, der 25 000 Franken
+übersteigt;
 der Einkaufsbeitrag an eine Einrichtung der beruflichen Vorsorge, der
 25 000 Franken übersteigt;
 der Liegenschaftsaufwand, der grösser ist als 20 Prozent des Eigenmietwerts bzw. der Mieteinnahmen;
@@ -138,8 +139,7 @@ bei Zuzug aus dem Ausland mit dem Monat der Antragstellung.
 
 2
 
-Er endet bei Wegzug ins Ausland und bei Tod ab dem darauffolgenden
-Monat.
+Er endet bei Wegzug ins Ausland und bei Tod ab dem darauffolgenden Monat.
 Art. 7
 
 Höhe der Prämienverbilligung
@@ -169,7 +169,8 @@ a) Einreichung
 1
 
 Personen, die Anspruch auf Prämienverbilligung erheben, reichen ihren
-Antrag bis spätestens 31. März bei der AHV-Gemeindezweigstelle der Gemeinde ein, in welcher sie am 1. Januar des Jahres Wohnsitz hatten.
+Antrag bis spätestens 31. März bei der AHV-Gemeindezweigstelle der
+Gemeinde ein, in welcher sie am 1. Januar des Jahres Wohnsitz hatten.
 2
 
 Die Ausgleichskasse kann in Härtefällen die Frist für die Einreichung des
@@ -274,163 +275,100 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 17.01.2012
-
-Inkrafttreten
-01.01.2012
-
-Element
-Art. 1
-
-Änderung
-Titel geändert
-
 17.01.2012
-
-01.01.2012
-
-Art. 1 Abs. 1
-
-geändert
-
 17.01.2012
-
-01.01.2012
-
-Art. 1 Abs. 1, a) aufgehoben
-
 17.01.2012
-
-01.01.2012
-
-Art. 1 Abs. 1, b) aufgehoben
-
 17.01.2012
-
-01.01.2012
-
-Art. 2
-
-Titel geändert
-
 17.01.2012
-
-01.01.2012
-
-Art. 2 Abs. 1
-
-geändert
-
 17.01.2012
-
-01.01.2012
-
-Art. 2 Abs. 1, a) aufgehoben
-
 17.01.2012
-
-01.01.2012
-
-Art. 2 Abs. 1, b) aufgehoben
-
 17.01.2012
-
-01.01.2012
-
-Art. 2 Abs. 2
-
-eingefügt
-
 17.01.2012
-
-01.01.2012
-
-Art. 2 Abs. 3
-
-eingefügt
-
 17.01.2012
-
-01.01.2012
-
-Art. 3
-
-Titel geändert
-
 17.01.2012
-
-01.01.2012
-
-Art. 3 Abs. 1
-
-geändert
-
 17.01.2012
-
-01.01.2012
-
-Art. 3 Abs. 2
-
-aufgehoben
-
 17.01.2012
-
-01.01.2012
-
-Art. 12a
-
-eingefügt
-
 17.01.2012
-
-01.01.2012
-
-Titel 4.
-
-eingefügt
-
 17.01.2012
-
-01.01.2012
-
-Art. 16
-
-eingefügt
+11.05.2015
 
 6
 
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2016
+
+Element
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 12a
+Titel 4.
+Art. 16
+Art. 4 Abs. 1
+
+Änderung
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+
 Lf. Nr. / Abl.
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -439,160 +377,97 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 4 Abs. 1
+Art. 12a
+Titel 4.
+Art. 16
 
 Beschluss
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+17.01.2012
+11.05.2015
+17.01.2012
+17.01.2012
 17.01.2012
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2016
+01.01.2012
+01.01.2012
+01.01.2012
 
 Änderung
 Titel geändert
-
-Art. 1 Abs. 1
-
-17.01.2012
-
-01.01.2012
-
 geändert
-
-Art. 1 Abs. 1, a) 17.01.2012
-
-01.01.2012
-
 aufgehoben
-
-Art. 1 Abs. 1, b) 17.01.2012
-
-01.01.2012
-
 aufgehoben
-
-Art. 2
-
-17.01.2012
-
-01.01.2012
-
 Titel geändert
-
-Art. 2 Abs. 1
-
-17.01.2012
-
-01.01.2012
-
 geändert
-
-Art. 2 Abs. 1, a) 17.01.2012
-
-01.01.2012
-
 aufgehoben
-
-Art. 2 Abs. 1, b) 17.01.2012
-
-01.01.2012
-
 aufgehoben
-
-Art. 2 Abs. 2
-
-17.01.2012
-
-01.01.2012
-
 eingefügt
-
-Art. 2 Abs. 3
-
-17.01.2012
-
-01.01.2012
-
 eingefügt
-
-Art. 3
-
-17.01.2012
-
-01.01.2012
-
 Titel geändert
-
-Art. 3 Abs. 1
-
-17.01.2012
-
-01.01.2012
-
 geändert
-
-Art. 3 Abs. 2
-
-17.01.2012
-
-01.01.2012
-
 aufgehoben
-
-Art. 12a
-
-17.01.2012
-
-01.01.2012
-
+geändert
 eingefügt
-
-Titel 4.
-
-17.01.2012
-
-01.01.2012
-
 eingefügt
-
-Art. 16
-
-17.01.2012
-
-01.01.2012
-
 eingefügt
 
 Lf. Nr. / Abl.
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
-1203 / 2012, S.
-77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1287 / 2015, S. 588
+1203 / 2012, S. 77
+1203 / 2012, S. 77
+1203 / 2012, S. 77
 
 7
