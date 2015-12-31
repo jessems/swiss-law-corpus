@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.21"
 title: "Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2011-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.21/versions/551/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.21/versions/963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2353"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Bundesgesetzgebung über die Ausländerinnen und Ausländer \*
 
-vom 29.10.2007 (Stand 01.07.2011)
+vom 29.10.2007 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -21,9 +21,9 @@ gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und A
 
 verordnet:
 
-###### Art. 1 Departement Sicherheit und Justiz
+###### Art. 1 Departement Inneres und Sicherheit \*
 
-<sup>1</sup> Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Sicherheit und Justiz.
+<sup>1</sup> Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Inneres und Sicherheit. \*
 
 ###### Art. 2 Migrationsamt \*
 
@@ -74,6 +74,8 @@ Lf. Nr. / Abl. 997
 | 06.06.2011 | 01.07.2011 | Art. 4 Abs. 1 | geändert | 1189/2011, S. 664 |
 | 06.06.2011 | 01.07.2011 | Art. 4 Abs. 2 | geändert | 1189/2011, S. 664 |
 | 06.06.2011 | 01.07.2011 | Art. 4a | eingefügt | 1189/2011, S. 664 |
+| 11.05.2015 | 01.01.2016 | Art. 1 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -81,6 +83,8 @@ Lf. Nr. / Abl. 997
 |---|---|---|---|---|
 | Erlass | 29.10.2007 | 01.01.2008 | Erstfassung | 997 |
 | Erlasstitel | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
+| Art. 1 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 2 | 06.06.2011 | 01.07.2011 | Titel geändert | 1189/2011, S. 664 |
 | Art. 2 Abs. 1 | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
 | Art. 3 Abs. 1 | 06.06.2011 | 01.07.2011 | geändert | 1189/2011, S. 664 |
