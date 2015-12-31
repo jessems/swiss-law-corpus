@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "941.24"
 title: "Verordnung zum Energiegesetz über Staatsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/79008/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/79009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15885"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 941.24
 Verordnung zum Energiegesetz über
 Staatsbeiträge (EnGVB)
-Vom 25. September 2012 (Stand 1. Januar 2013)
+Vom 25. September 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 3, 5, 19 Absatz 2 Buchstabe b des kantonalen Energiegesetzes (EnGSO) vom 3. März 19911) sowie auf § 165 Absatz 1 Buchstabe b des
@@ -152,7 +152,8 @@ Auszahlung
 1
 Die Auszahlung von Beiträgen nach § 2 erfolgt in der Regel an den Ge bäudeeigentümer oder an eine von ihm bevollmächtigte Person.
 2
-Die Beiträge werden aufgrund von vollständigen und geordneten Abrechnungsunterlagen nach Abschluss der Arbeiten ausbezahlt. Der Abschluss der Arbeiten muss von den Gesuchstellenden unterschriftlich bestätigt werden.
+Die Beiträge werden aufgrund von vollständigen und geordneten Abrechnungsunterlagen nach Abschluss der Arbeiten ausbezahlt. Der Abschluss der Arbeiten muss von den Gesuchstellenden unterschriftlich
+bestätigt werden.
 3
 Auf Antrag kann die Energiefachstelle Teilzahlungen, entsprechend dem
 Projektfortschritt, leisten.
@@ -176,6 +177,8 @@ wenn Bedingungen und Auflagen nicht eingehalten werden.
 3
 
 941.24
+2
+
 Die Rückforderung von Beiträgen muss innert 12 Monaten seit Kenntnisnahme des Verfallgrundes geltend gemacht werden. Für die Verjährung
 gelten im Übrigen die Bestimmungen des Schweizerischen Obligationenrechts.
 3
@@ -183,7 +186,6 @@ In besonderen Fällen, beispielsweise bei Versuchsanlagen, welche die Erwartunge
 verzichtet werden.
 4
 Die Energiefachstelle kann die Frist nach Absatz 1 Buchstabe a in begründeten Fällen und auf Antrag bis maximal 6 Monate verlängern.
-2
 
 4. Schlussbestimmungen
 § 10
@@ -198,6 +200,44 @@ Inkrafttreten am 1. Januar 2013.
 Publiziert im Amtsblatt vom 14. Dezember 2012.
 
 4
+
+941.24
+* Änderungstabelle - Nach Beschluss
+Beschluss
+27.10.2015
+
+Inkrafttreten
+01.01.2016
+
+Element
+Anhang 1
+
+Änderung
+Inhalt geändert
+
+GS Fundstelle
+GS 2015, 50
+
+5
+
+941.24
+* Änderungstabelle - Nach Artikel
+Element
+Anhang 1
+
+6
+
+Beschluss
+27.10.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+Inhalt geändert
+
+GS Fundstelle
+GS 2015, 50
 
 941.24
 Anhang I1)
@@ -224,11 +264,33 @@ pro kWth
 
 CHF 5‘000 als Bonus
 
+Wärmepumpen2)
+(Wärmepumpen als Ersatz einer
+bestehenden Elektroheizung)
+•
+•
+
+Luft-Wasser
+bis 10 kWth
+Luft-Wasser
+ab 10 kWth bis 50 kWth
+
+Neues Verteilsystem bei Ersatz
+von Einzelöfen
+
+pauschal CHF 2'600
+CHF 2'100 + CHF 50
+pro kWth
+CHF 5'000 als Bonus
+
 Holzenergie
 Stückholz- / Pelletsfeuerung
 mit Tagesbehälter bis 70 kW
 •
 •
+
+1)
+2)
 
 Ersatz- und Neuanlagen
 Kesselersatz Holz - Holz
@@ -236,6 +298,12 @@ Kesselersatz Holz - Holz
 pauschal CHF 2‘600
 pauschal CHF 1‘040
 
+Anhang I Fassung vom 27. Oktober 2015.
+Abschnitt Wärmepumpen eingefügt am 27. Oktober 2015.
+
+1
+
+941.24
 Automatische Holzfeuerung
 bis 25 kW
 •
@@ -248,18 +316,11 @@ Kesselersatz
 Neues Verteilsystem bei Ersatz
 von Einzelöfen
 
-1)
-
 pauschal CHF 4‘600
 pauschal CHF 1‘840
 
 CHF 5‘000 als Bonus
 
-Anhang I Fassung vom 25. September 2012.
-
-1
-
-941.24
 Automatische Holzfeuerung
 ab 25 kW bis 70 kW
 •
