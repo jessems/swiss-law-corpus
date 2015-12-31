@@ -1,215 +1,240 @@
 ---
 jurisdiction: "VS"
 number: "550.2"
-title: "Gesetz betreffend den Beitritt des Kantons Wallis zum Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz"
+title: "Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz"
 lang: "de"
-version: "1990-06-20"
-source: "https://www.lexfind.ch/tolv/94140/de"
+version: "2016-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.2/versions/1540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18691"
-format: "pdf"
+format: "lexwork"
 ---
 
 550.2
--1-
 
-Gesetz
-betreffend den Beitritt des Kantons Wallis zum
-Konkordat über die polizeiliche Zusammenarbeit
-in der Westschweiz
-vom 20. Juni 1990
-Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 7, Absatz 2, und 102, Ziffer 7 der Bundesverfassung;
-eingesehen die Artikel 30, Ziffer 2, und 44, Ziffer 2 der Kantonsverfassung;
-auf Antrag des Staatsrates,
-beschliesst:
-Art. 1
-Der Kanton Wallis tritt dem Konkordat vom 10. Oktober 1988 über die
-polizeiliche Zusammenarbeit in der Westschweiz bei, welches am 13. März
-1989 vom Bundesrat genehmigt wurde und dessen Wortlaut nachstehend
-wiedergegeben wird.
-Art. 2
-Der Staatsrat erlässt alle zweckdienlichen Bestimmungen für den Vollzug des
-vorliegenden Gesetzes. Dieses wird dem Bundesrat unterbreitet, um dem
-Beitritt des Kantons Wallis zum Konkordat Gültigkeit zu verleihen.
-Art. 3
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
-Gesetzes, welches der Volksabstimmung unterworfen ist.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 20. Juni
-1990.
-Der Präsident des Grossen Rates: Bernard Premand
-Die Schriftführer: Hermann Fux, Jean-Dominique Cipolla
+Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz[^1]
 
-550.2
--2-
+vom 03.04.2014 (Stand 01.01.2016)
 
-Konkordat betreffend die polizeiliche
-Zusammenarbeit in der Westschweiz
-Art. 1
-Anwendungsbereich
-1
-Mitglieder des Konkordates sind die Kantone der Westschweiz, die ihren
-Beitritt erklären.
-2
-Weitere Kantone können dem Konkordat beitreten, sofern die Regierungen
-aller beteiligten Kantone ihre Zustimmung geben.
-3
-Die Unterzeichnerkantone können, wenn ihre Rechtsordnung es erlaubt, ihre
-Gemeindepolizeikorps zur Hilfeleistung an einen ersuchenden Kanton
-auffordern.
-Art. 2
-Zweck
-Das Konkordat bezweckt die polizeiliche Zusammenarbeit und gegenseitige
-Hilfeleistung der beteiligten Kantone;
-a) in Katastrophenfällen;
-b) bei
-Gewaltverbrechen,
-wie
-Terrorakte,
-Flugzeugentführungen,
-Geiselnahmen, schwere Raubüberfälle;
-c) bei inneren Unruhen oder Gefahr schwerer Aufstände, die Personen oder
-Güter gefährden;
-d) für die Durchführung gemeinsamer kriminalpolizeilicher Kontrollen;
-e) bei Grossanlässen;
-f) bei wichtigen Treffen, namentlich anlässlich internationaler Konferenzen.
-Art. 3
-Grundsatz
-Die Hilfeleistung kann nur angefordert werden, wenn der ersuchende Kanton
-aus eigener Kraft und mit eigenen Mitteln die eingetretene Situation nicht
-mehr bewältigen kann.
-Art. 4
-Hilfeleistung auf Gebiet der Konkordatskantone
-1
-1 Die Kantonsregierung ist die zuständige Behörde für die Anforderung und
-Gewährung der Hilfeleistung.
-2
-Der ersuchte Kanton ist gehalten, soweit er nicht eigene vordringliche
-Aufgaben zu erfüllen hat, dem Gesuchsteller die von der Konkordatsbehörde
-vorgesehenen Personalbestände zur Verfügung zu stellen.
-3
-Die Hilfeleistung auf dem Gebiet der Konkordatskantone hat Vorrang vor
-allen anderen Gesuchstellern..
-4
-Wenn
-gleichzeitig
-Hilfeleistungsersuchen
-von
-mehreren
-Konkordatskantonen vorliegen, setzt die Konkordatsbehörde Prioritäten oder
-entscheidet über eine angemessene Aufteilung der Bestände.
-Art. 5
-Meldung an die Konkordatskantone und Bundesbehörden
-1
-Der ersuchende Kanton informiert die Konkordatspartner.
+Die Kantone Freiburg, Genf, Jura, Neuenburg, Waadt und Wallis,
 
-550.2
--3In den in Artikel 2, Buchstabe a, b und c aufgeführten Fällen wird dem
-Bun-desrat ebenfalls Meldung erstattet.
-2
+gestützt auf Artikel 48 der Bundesverfassung vom 18. April 1999;
 
-Art. 6
-Leitung
-1
-Die eigenen wie die ausserkantonalen Polizeikräfte stehen unter der Leitung
-des Polizeikommandanten des Einsatzkantons.
-2
-Erstreckt sich der Einsatz über mehrere Konkordatskantone bestimmen die
-beteiligten Polizeikommandanten einen Leiter.
-Art. 7
-Rechtsstellung der ausserkantonalen Polizei
-1
-Die ausserkantonalen Polizeikräfte haben im Rahmen des befohlenen
-Einsatzes die gleichen Befugnisse und Pflichten wie die kantonale Polizei des
-ersuchenden Kantons. Sie haben bei ihren Amtshandlungen die im
-Einsatzkanton geltenden Vorschriften anzuwenden.
-2
-Disziplinarisch unterstehen sie dem Stammkanton.
-Art. 8
-Haftung für rechtswidrige Handlungen
-1
-Für Schaden, den ausserkantonale Polizeikräfte in Ausübung dienstlicher
-Obliegenheiten dem Einsatzkanton widerrechtlich, vorsätzlich oder durch
-grobe Fahrlässigkeit zufügen, haftet der Stammkanton.
-2
-Der Einsatzkanton haftet, gemäss seiner Rechtsordnung, für Schaden an
-Drittpersonen, der von ausserkantonalen Polizeikräften im Einsatz verursacht
-wird. Im Falle von Vorsatz oder grober Fahrlässigkeit kann der Einsatzkanton
-auf den Stammkanton Rückgriff nehmen.
-3
-Dem Einsatzkanton oder Drittpersonen steht gegenüber ausserkantonalen
-Polizeibeamten kein unmittelbares Klagerecht zu.
-4
-Die Haftung des Polizeibeamten gegenüber seinem Stammkanton untersteht
-dem Recht dieses Kantons.
-5
-Die Grundsätze des Obligationsrechts über den Ausschluss der Haftung bei
-Selbstverschulden des Geschädigten, die Festsetzung des Schadens und die
-Bemessung des Schadenersatzes sowie die Leistung von Genugtuung finden
-entsprechende Anwendung, wenn der Schaden im Sinne der Absätze 1 und 2
-verursacht wurde.
-Art. 9
-Haftung für rechtmässige Handlungen
-Der Einsatzkanton haftet entsprechend der herrschenden Rechtsordnung für
-Schaden, den ausserkantonale Polizeikräfte Drittpersonen anlässlich ihres
-Einsatzes infolge rechtmässiger Handlungen zugefügt haben.
-Art. 10
-Unfälle
-1
-Der Stammkanton gewährt seinen Beamten für die Folgen von Unfällen, die
-sie im Einsatzkanton erleiden, die Entschädigungen, zu denen er gemäss
-eigenem Recht verpflichtet ist.
-2
-Der Einsatzkanton vergütet dem Stammkanton die Leistungen, die dieser
-gemäss Absatz 1 erbringen musste, soweit sie nicht durch einen Dritten
-gedeckt sind.
+in Achtung des Vertrags vom 5. März 2010 über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland (Vertrag über die Mitwirkung der Parlamente, ParlVer);
 
-550.2
--4Hat der Stammkanton einem bei der Dienstleistung im Einsatzkanton
-verunfallten Polizeibeamten Lohnzahlungen während einer mehr als
-vierzehntägigen Arbeitsunfähigkeit zu leisten, so hat der Einsatzkanton diesen
-Betrag zu vergüten, soweit er nicht durch einen Dritten gedeckt ist.
-3
+in der Erwägung, dass die interkantonale Zusammenarbeit zwischen Polizei- und Strafverfolgungsbehörden angesichts der kantonsüberschreitenden kriminellen Aktivitäten von grundlegender Bedeutung ist;
 
-Art. 11
-Finanzielles
-1
-Die Kosten für gemeinsame kriminalpolizeiliche Kontrollen werden nicht
-verrechnet.
-2
-Hilfeleistungen im Katastrophenfall werden nur in Rechnung gestellt, wenn
-Drittpersonen dafür haften und wenn sie dafür aufkommen.
-3
-In den übrigen Fällen hat der Einsatzkanton dem Stammkanton die
-entstandenen Kosten für Mannschaft, Fahrzeuge und Material zu vergüten; der
-Artikel 354 StGB bleibt vorbehalten.
-Art. 12
-Konkordatsbehörde
-1
-Die Departementsvorsteher, die für Polizeiangelegenheiten zuständig sind,
-bilden die Konkordatsbehörde. Diese konstituiert sich selber.
-2
-Die Aufgaben und Befugnisse dieser Behörde sind folgende:
-- sie überwacht die polizeiliche Zusammenarbeit und Hilfeleistung und
-erteilt den Polizeikommandanten die nötigen Weisungen;
-- sie fördert und kontrolliert die Planung und Vorbereitung gemeinsamer
-Einsätze;
-- sie bestimmt die Polizeikontingente und die Ausrüstung, welche die
-Vertragspartner gemäss Artikel 4 zur Verfügung stellen müssen;
-- sie beschliesst die Tarife für die Einsatzkosten der Polizeikorps (Art. 10);
-- sie überprüft Streitfälle in bezug auf Kosten und Schadenersatzforderungen
-und unterbreitet den betroffenen Kantonen Lösungsvorschläge.
-Art. 13
-Dauer des Konkordats, Kündigung
-1
-Das Konkordat gilt auf unbeschränkte Dauer.
-2
-Der Austritt eines Kantons ist unter Einhaltung einer einjährigen Frist auf
-Ende eines Jahres möglich. Die verbleibenden Kantone entscheiden über die
-Weiterführung des Konkordats.
-Art. 14
-Inkraftsetzung
-Das Konkordat tritt, sobald mindestens drei Kantone ihm beigetreten sind und
-nach Genehmigung durch den Bundesrat in Kraft.
-Der Beitritt ist den Regierungen der Westschweizer Kantone mitzuteilen.
+in der Erwägung, dass in dieser Hinsicht insbesondere der Informationsaustausch und Synergien zwischen den Westschweizer Polizeien von erstrangiger Bedeutung sind;
 
-Powered by TCPDF (www.tcpdf.org)
+haben dieses Konkordat über die polizeiliche Zusammenarbeit in der Westschweiz (nachfolgend: das Konkordat) vereinbart[^2]:
+
+# 1 Allgemeine Bestimmungen
+
+###### Art. 1 Geltungsbereich
+
+<sup>1</sup> Dem Konkordat gehören die Kantone der Westschweiz an, die den Beitritt erklären.
+
+<sup>2</sup> Mit Zustimmung der Regierungen aller beteiligten Kantone können auch andere Kantone diesem Konkordat beitreten.
+
+<sup>3</sup> Zur Hilfeleistung im Rahmen des Konkordats an einen darum ersuchenden Kanton können die beteiligten Kantone nach Massgabe ihrer Rechtsordnung auch Gemeindepolizeien beiziehen.
+
+###### Art. 2 Zweck
+
+<sup>1</sup> Das Konkordat bezweckt die Sicherstellung der Zusammenarbeit zwischen Polizeien:
+
+- a) bei Hilfeleistungen im Rahmen des Konkordats;
+- b) beim Austausch von kriminalpolizeilichen Daten;
+- c) bei der Umsetzung operativer, technischer, wissenschaftlicher und logistischer Synergien sowie der entsprechenden Ausbildung.
+
+###### Art. 3 Konkordatsbehörde
+
+<sup>1</sup> Die Konkordatsbehörde setzt sich aus den zuständigen Polizeidirektorinnen und -direktoren zusammen. Sie konstituiert sich selbst.
+
+<sup>2</sup> Die Konkordatsbehörde hat namentlich folgende Aufgaben und Befugnisse:
+
+- a) die Förderung der Zusammenarbeit zwischen Polizeien und die gegenseitige Hilfe im Sinne dieses Konkordats;
+- b) die Erteilung der notwendigen Aufträge an die Polizeikommandos;
+- c) die Überwachung der Einhaltung dieses Konkordats;
+- d) die Festsetzung des Gebührentarifs für die Kosten der Einsätze der Polizeikräfte gemäss Artikel 13;
+- e) die Untersuchung von Streitfällen betreffend Kosten und Schadenersatzforderungen und die Unterbreitung von Vergleichsvorschlägen an die beteiligten Kantone;
+- f) die Kenntnisnahme des Einsatzberichts, der ihr spätestens sechs Monate nach dem Ende des Einsatzes unterbreitet werden muss.
+
+# 2 Hilfeleistung im Rahmen des Konkordats
+
+###### Art. 4 Grundsatz
+
+<sup>1</sup> Die Hilfeleistung im Rahmen des Konkordats kann nur angefordert werden, wenn der ersuchende Kanton sich ausserstande sieht, die Situation allein und mit eigenen Mitteln zu meistern.
+
+###### Art. 5 Fälle der Hilfeleistung im Rahmen des Konkordats
+
+<sup>1</sup> In folgenden Fällen kann eine Hilfeleistung im Rahmen des Konkordats angefordert werden:
+
+- a) bei Katastrophen;
+- b) bei Gewaltverbrechen wie Terrorakten, Flugzeugentführungen, Geiselnahmen, schweren Raubüberfällen;
+- c) bei inneren Unruhen oder drohenden schweren aufrührerischen Ereignissen, welche Personen oder Sachwerte gefährden;
+- d) bei der Durchführung gemeinsamer kriminalpolizeilicher Kontrollen oder grossangelegter Fahndungen;
+- e) bei Erstermittlungen im Rahmen von kriminalpolizeilichen Untersuchungen zu schweren, wichtigen und/oder komplexen Fällen;
+- f) bei Grossanlässen;
+- g) bei wichtigen Treffen, insbesondere anlässlich von internationalen Konferenzen oder Staatsbesuchen.
+
+###### Art. 6 Hilfeleistung im Konkordatsgebiet
+
+<sup>1</sup> Die Kantonsregierung ist zuständig, Hilfeleistung im Sinne des Konkordats anzufordern oder zu gewähren. In Notfallsituationen kann sie diese Zuständigkeit an die kantonale Polizeidirektorin bzw. den kantonalen Polizeidirektoren übertragen werden.
+
+<sup>2</sup> Soweit ihn nicht eigene vordringliche Aufgaben daran hindern, ist der ersuchte Kanton gehalten, dem ersuchenden Kanton den von der Konkordatsbehörde bestimmten Mannschaftsbestand zur Verfügung zu stellen.
+
+<sup>3</sup> Die Hilfeleistung im Rahmen des Konkordats auf dem Konkordatsgebiet geht den Unterstützungsbegehren anderer Kantone vor.
+
+<sup>4</sup> Wird ein Kanton gleichzeitig von mehreren Konkordatskantonen ersucht, so befindet die Konkordatsbehörde über die Prioritäten oder über eine angemessene Aufteilung der Mannschaftsbestände.
+
+###### Art. 7 Meldung an die Konkordatskantone
+
+<sup>1</sup> Der im Rahmen des Konkordats um Hilfeleistung ersuchende Kanton ist verpflichtet, die übrigen Konkordatsmitglieder von seinem Gesuch in Kenntnis zu setzen.
+
+###### Art. 8 Leitung
+
+<sup>1</sup> Die eigenen sowie die im Rahmen des Konkordats zur Verfügung gestellten ausserkantonalen Polizeikräfte stehen unter der Leitung des Polizeikommandanten des Einsatzkantons.
+
+<sup>2</sup> Erstreckt sich der Einsatz über mehrere Kantone, bestimmen die beteiligten Polizeikommandanten den Leiter.
+
+###### Art. 9 Rechtsstellung der ausserkantonalen Polizeikräfte
+
+<sup>1</sup> Die ausserkantonalen Polizeikräfte haben im Rahmen des befohlenen Einsatzes die gleichen Befugnisse und Pflichten wie die kantonale Polizei des ersuchenden Kantons. Sie haben bei ihren Amtshandlungen die im Einsatzkanton geltenden Vorschriften anzuwenden.
+
+<sup>2</sup> In Disziplinar- und Verwaltungsfragen unterstehen sie ihrem Stammkanton.
+
+###### Art. 10 Haftung bei unerlaubter Handlung
+
+<sup>1</sup> Für den Schaden, den ausserkantonale Polizeikräfte bei ihrem Einsatz dem Einsatzkanton mit Absicht oder infolge grober Fahrlässigkeit widerrechtlich zufügen, haftet ihr Stammkanton.
+
+<sup>2</sup> Für Schaden, den ausserkantonale Polizeikräfte bei ihrem Einsatz einem Dritten zufügen, haftet der Einsatzkanton nach seiner Rechtsordnung. Haben die Polizeikräfte den Schaden mit Absicht oder grobfahrlässig verursacht, kann der haftbare Einsatzkanton auf ihren Stammkanton Rückgriff nehmen.
+
+<sup>3</sup> Dem Einsatzkanton und dem geschädigten Dritten stehen gegen die Angehörigen ausserkantonaler Polizeien kein unmittelbares Klagerecht zu.
+
+<sup>4</sup> Die Haftung eines Angehörigen der Polizei gegenüber seinem Stammkanton untersteht dem Recht dieses Kantons.
+
+<sup>5</sup> Die Grundsätze des Obligationenrechts über den Ausschluss der Haftung bei Selbstverschulden der geschädigten Person, die Festsetzung des Schadens, die Bemessung des Schadenersatzes und die Leistung von Genugtuung sind in Schadenfällen nach den Absätzen 1 und 2 sinngemäss anwendbar.
+
+###### Art. 11 Haftung bei rechtmässigem Handeln
+
+<sup>1</sup> Für Schaden, den ausserkantonale Polizeikräfte bei ihrem Einsatz einem Dritten aufgrund rechtmässigen Handelns zufügen, haftet der Einsatzkanton, falls und soweit dessen Rechtsordnung eine solche Haftung vorsieht.
+
+###### Art. 12 Unfälle
+
+<sup>1</sup> Der Stammkanton entrichtet den Angehörigen seiner Polizei für die Folgen von Unfällen, die sie beim Dienst im Einsatzkanton erleiden, jene Leistungen, die er nach Massgabe seines Rechts zu erbringen hat.
+
+<sup>2</sup> Der Einsatzkanton vergütet dem Kanton, der die Hilfeleistung im Rahmen des Konkordats gewährt hat, die Leistungen, die dieser nach Absatz 1 zu erbringen hat, soweit sie nicht durch einen Dritten gedeckt werden.
+
+<sup>3</sup> Hat der Stammkanton einem bei der Dienstleistung im Einsatzkanton verunfallten Angehörigen der Polizei Lohnzahlungen während einer mehr als vierzehntägigen Arbeitsunfähigkeit zu leisten, so hat der Einsatzkanton diese Kosten zu vergüten, soweit sie nicht durch einen Dritten gedeckt werden.
+
+###### Art. 13 Finanzielles
+
+<sup>1</sup> Für gemeinsame kriminalpolizeiliche Kontrollen und grossangelegte Fahndungen werden keine Kosten berechnet.
+
+<sup>2</sup> Die Kosten für die Erstermittlungen im Rahmen von kriminalpolizeilichen Untersuchungen zu schweren, wichtigen und/oder komplexen Fällen werden gemäss dem Gebührentarif in Rechnung gestellt.
+
+<sup>3</sup> Für Hilfeleistungen im Rahmen des Konkordats bei Katastrophen werden nur dann Kosten berechnet, wenn und soweit Dritte dafür aufkommen.
+
+<sup>4</sup> In den übrigen Fällen hat der Einsatzkanton dem Stammkanton die entstandenen Kosten für Mannschaft, Fahrzeuge und Material zu vergüten; vorbehalten bleibt der Artikel 47 der Schweizerischen Strafprozessordnung.
+
+<sup>5</sup> Der Gebührentarif wird von der Konkordatsbehörde festgesetzt.
+
+# 3 Austausch von polizeilichen Daten
+
+###### Art. 14 Gemeinsame Datenbanken
+
+<sup>1</sup> Zur Aufklärung von Widerhandlungen und zur Identifikation von Tätern oder unbekannten lebenden oder verstorbenen Personen sowie zur Suche von vermissten Personen pflegen die Kantone über gemeinsame Datenbanken den Austausch polizeilicher Informationen namentlich über Tatverdächtige von Verbrechen oder Vergehen, Verbrechen oder Vergehen, Spuren, Zahn- und Bilddaten.
+
+<sup>2</sup> Die Konkordatsbehörde legt die Verfahren, die Zuständigkeiten und die Regeln zum Betrieb der gemeinsamen Datenbanken fest.
+
+# 4 Operative, technische, wissenschaftliche und logistische Synergien
+
+###### Art. 15 Rahmen und Synergiebereiche
+
+<sup>1</sup> Das Konkordat stellt den ständigen Rahmen für die Förderung und Umsetzung von Synergien zur Verstärkung der Bekämpfung der Kriminalität und zur Sicherstellung eines wirtschaftlichen Mitteleinsatzes.
+
+<sup>2</sup> Die Synergien umfassen operative, technische, wissenschaftliche und logistische Bereiche sowie die entsprechende Ausbildung. Kein Partnerkanton kann zu ihrer Umsetzung verpflichtet werden.
+
+# 5 Schlussbestimmungen
+
+###### Art. 16 Dauer des Konkordats, Kündigung
+
+<sup>1</sup> Das Konkordat gilt auf unbeschränkte Dauer.
+
+<sup>2</sup> Der Austritt eines Kantons ist unter Einhaltung einer dreijährigen Frist auf das Ende eines Jahres möglich. Die verbleibenden Kantone entscheiden gegebenenfalls über die Weiterführung des Konkordates.
+
+###### Art. 17 Inkrafttreten
+
+<sup>1</sup> Das Konkordat tritt in Kraft, sobald mindestens drei Kantone ihm beigetreten sind.
+
+<sup>2</sup> Der Beitritt ist den Regierungen der Westschweizer Kantone über das Sekretariat der Konferenz der Justiz- und Polizeidirektoren der lateinischen Schweiz (LKJPD) mitzuteilen.
+
+###### Art. 18 Aufhebung
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Konkordats wird das Konkordat vom 10. Oktober 1988 über die polizeiliche Zusammenarbeit in der Westschweiz aufgehoben.
+
+# A1 Anhang 1
+
+## A1.1 Zum Gebührentarif für Hilfeleistungen im Rahmen des Konkordats
+
+### A1.1.1 In Anwendung von Artikel 13 des Konkordats vom 3. April 2014 über die polizeiliche Zusammenarbeit in der Westschweiz setzt die Konkordatsbehörde folgenden Gebührentarif fest:
+
+###### Art. A1-1
+
+<sup>1</sup> Wer als Hilfeleistung im Rahmen des Konkordats Polizeikräfte zur Verfügung stellt, hat Anspruch auf folgende Vergütungen:
+
+- a) für jedes Mitglied der Polizei eine Tagesentschädigung in der Höhe von 100 Franken ab dem Austritt und bis zur Wiedereingliederung in das Stammkorps. Angebrochene Tage werden als ganze Tage verrechnet;
+- b) für die Benützung von Motorfahrzeugen eine Kilometerentschädigung von 0.70 Franken/km für leichte Fahrzeuge und 1 Franken/km für schwere Fahrzeuge.
+
+###### Art. A1-2
+
+<sup>1</sup> Zusätzlich zu den Entschädigungen nach Artikel 1 können folgende Kosten verrechnet werden:
+
+- a) Verpflegungs- und Unterkunftskosten für die Polizeimitglieder;
+- b) Kosten für die Benützung von Material und Reparaturkosten.
+
+###### Art. A1-3
+
+<sup>1</sup> Über die Verrechnung von Kosten, die nicht in diesem Gebührentarif geregelt sind, entscheidet die Konkordatsbehörde.
+
+###### Art. A1-4
+
+<sup>1</sup> Dieser Gebührentarif tritt mit dem Konkordat in Kraft.
+
+# A2 Anhang 2
+
+## A2-1 Zur Verrechnung von Kosten für Erstermittlungen im Rahmen von kriminalpolizeilichen Untersuchungen zu schweren, wichtigen und/oder komplexen Fällen
+
+###### Art. A2-1 Ausgangslage 1
+
+<sup>1</sup> Kanton A hat den Entführungsalarm ausgelöst. Da der Kanton für die erste Ermittlungsphase nicht über genügend Kräfte verfügt, hat er die Hilfe der anderen Kantone im Rahmen des Westschweizer Konkordats angefordert. Er hat während 5 Tagen die Unterstützung von 50 Personen mit 25 Dienstfahrzeugen erhalten, die jeweils 600 km zurückgelegt haben. Verrechnung:
+
+- a) Entschädigung für die Polizeimitglieder
+- b) Entschädigung für die Dienstfahrzeuge
+- c) Verpflegungs- und Unterkunftskosten (Fr. 150.-)
+- d) Gesamttotal
+
+###### Art. A2-2 Ausgangssituation 2
+
+<sup>1</sup> Infolge von 3 Fällen von qualifiziertem Raub an einem Tag hat der Kanton A, der nicht über genügend Kräfte für die Erstermittlung verfügt, die Hilfe der anderen Kantone im Rahmen des Westschweizer Konkordats angefordert. Er hat während 3 Tagen die Unterstützung von 20 Personen mit 10 Dienstfahrzeugen erhalten, die jeweils 300 km zurückgelegt haben. Verrechnung:
+
+- a) Entschädigung für die Polizeimitglieder
+- b) Entschädigung für die Dienstfahrzeuge
+- c) Verpflegungs- und Unterkunftskosten (Fr. 150.-)
+- d) Gesamttotal
+
+CSW BO/Abl. 41/2015, 6/2016
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 03.04.2014 | 01.01.2016 | Erlass | Erstfassung | BO/Abl. 41/2015, 6/2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 03.04.2014 | 01.01.2016 | Erstfassung | BO/Abl. 41/2015, 6/2016 |
+
+[^1]: Beitritt des Kantons Wallis am 09.09.2015. Inkrafttreten am 01.01.2016.
+[^2]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
