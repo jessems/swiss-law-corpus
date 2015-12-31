@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/24881/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/24882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "pdf"
 ---
@@ -205,7 +205,7 @@ Communications mensuelles
 1
 
 L’officier ou l’officière communique dans les huit premiers jours de
-chaque mois au Service des impôts sur les successions et les donations :
+chaque mois au Service cantonal des contributions :
 a) tous les décès de personnes domiciliées dans le canton survenus dans
 son arrondissement pendant le mois précédent ;
 b) tous les décès de personnes domiciliées dans son arrondissement
