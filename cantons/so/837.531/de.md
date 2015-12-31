@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "837.531"
 title: "Verwaltungsreglement Adolf-Schläfli-Fonds"
 lang: "de"
-version: "2015-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/837.531/versions/4415/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/837.531/versions/4512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16316"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verwaltungsreglement Adolf-Schläfli-Fonds
 
-Vom 03.05.1993 (Stand 01.10.2015)
+Vom 03.05.1993 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -74,7 +74,7 @@ beschliesst
 
 ###### § 5 Gesuch
 
-<sup>1</sup> Das Gesuch ist schriftlich und begründet bei der Koordinationsstelle Jugend einzureichen.
+<sup>1</sup> Das Gesuch ist schriftlich oder elektronisch und begründet beim Departement des Innern einzureichen.\*
 
 <sup>2</sup> Das Gesuch hat Angaben zu enthalten über:
 
@@ -90,7 +90,7 @@ beschliesst
 - j) Finanzierung (auch Eigenleistungen und allfällige Reserven);
 - k) Gemeinnützigkeit.
 
-<sup>3</sup> Gesuchsformulare können bei der Koordinationsstelle Jugend bezogen werden.
+<sup>3</sup> Gesuchsformulare können beim Departement des Innern bezogen werden.\*
 
 ###### § 6\* Zuständigkeit
 
@@ -98,7 +98,7 @@ beschliesst
 
 <sup>2</sup> Das Departement des Innern bewilligt nichtstreitige jährlich einmalige Beiträge bis 50'000 Franken und nichtstreitige jährlich wiederkehrende Beiträge bis 5'000 Franken.
 
-<sup>3</sup> Das Departement kann seine jeweiligen Zuständigkeiten im Einzelfall oder generell an ein Amt delegieren.
+<sup>3</sup> …\*
 
 <sup>4</sup> Streitige Beiträge und jährlich einmalige Beiträge, die 50'000 Franken übersteigen, höchstens jedoch 200'000 Franken im Einzelfall sowie jährlich wiederkehrende Beiträge, die 5'000 Franken übersteigen, jedoch höchstens 200'000 Franken im Einzelfall, bewilligt der Regierungsrat.
 
@@ -108,7 +108,7 @@ beschliesst
 
 <sup>1</sup> Die finanziellen Leistungen werden aufgrund der Gesuchsunterlagen und des eingereichten Voranschlages provisorisch zugesichert.
 
-<sup>2</sup> Liegt die Schlussabrechnung vor, wird die Leistung von der Koordinationsstelle Jugend definitiv festgelegt und ausbezahlt. Höhere Leistungen als die zugesicherten werden jedoch nicht gewährt.
+<sup>2</sup> Liegt die Schlussabrechnung vor, wird die Leistung vom Departement des Innern definitiv festgelegt und ausbezahlt. Höhere Leistungen als die zugesicherten werden jedoch nicht gewährt.\*
 
 <sup>3</sup> In besondern Fällen können Vorschüsse geleistet werden.
 
@@ -129,11 +129,19 @@ In der GS nicht publiziert.
 | 03.05.1993 | 03.05.1993 | Erlass | Erstfassung | In der GS nicht publiziert. |
 | 03.07.2001 | 01.07.2001 | § 6 | totalrevidiert | - |
 | 25.08.2015 | 01.10.2015 | § 6 Abs. 5 | geändert | GS 2015, 32 |
+| 01.03.2016 | 01.01.2016 | § 5 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 5 Abs. 3 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 6 Abs. 3 | aufgehoben | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 7 Abs. 2 | geändert | GS 2016, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.1993 | 03.05.1993 | Erstfassung | In der GS nicht publiziert. |
+| § 5 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 5 Abs. 3 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
 | § 6 | 03.07.2001 | 01.07.2001 | totalrevidiert | - |
+| § 6 Abs. 3 | 01.03.2016 | 01.01.2016 | aufgehoben | GS 2016, 4 |
 | § 6 Abs. 5 | 25.08.2015 | 01.10.2015 | geändert | GS 2015, 32 |
+| § 7 Abs. 2 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
