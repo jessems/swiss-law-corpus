@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Zollverordnung des EFD vom 4. April 2007 (ZV-EFD)"
 short: "ZV-EFD"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20140701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung des EFD
 631.011
 
 (ZV-EFD)
-vom 4. April 2007 (Stand am 1. Juli 2014)
+vom 4. April 2007 (Stand am 1. Januar 2016)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 3 Absatz 5, 8 Absatz 1 Buchstabe b, 73 Absatz 2,
@@ -44,6 +44,9 @@ b.
 
 alkoholische Getränke.
 
+2. Abschnitt: Reiseverkehr
+Art. 24
+
 AS 2007 1617
 1
 SR 631.0
@@ -52,18 +55,18 @@ SR 631.01
 3
 [AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
 Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute: die Organisationsverordnung für das eidgenössische Finanzdepartement vom 17. Febr. 2010 (SR 172.215.1).
+4
+Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit
+1. Juli 2014 (AS 2014 983).
 
 1
 
 631.011
+Art. 3
 
 Zollordnung im Allgemeinen
 
-2. Abschnitt: Reiseverkehr
-Art. 24
-Art. 3
-
-... 5
+…5
 (Art. 16 ZG; Art. 68 Abs. 3 ZV)
 
 1 Für zollpflichtige Waren des Reiseverkehrs gelten die Pauschalansätze nach An-
@@ -116,22 +119,7 @@ Zuständigkeit
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
 
 Die Oberzolldirektion bestimmt die Zollstellen, die für die Veranlagung des Grenzweidegangs zuständig sind.
-
-4
-5
-
-2
-
-Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli
-2014 (AS 2014 983).
-Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit 1. Juli
-2014 (AS 2014 983).
-
-Zollverordnung des EFD
-
 Art. 7
-
-631.011
 
 Anmeldung des Grenzweidegangs
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
@@ -141,7 +129,18 @@ Anmeldung des Grenzweidegangs
 zwei Tage im Voraus melden.
 2 Die Zollstelle entscheidet über Zeit und Ort der Veranlagung.
 
+5
+
+2
+
+Aufgehoben durch Ziff. I der V des EFD vom 2. April 2014, mit Wirkung seit
+1. Juli 2014 (AS 2014 983).
+
+Zollverordnung des EFD
+
 Art. 8
+
+631.011
 
 Voraussetzungen für den Grenzweidegang
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
@@ -203,17 +202,17 @@ Jungtiere
 1 Im Zollgebiet geborene Tiere müssen spätestens mit der Herde ins Herkunftsland
 
 ausgeführt werden. Sie sind zum Ausfuhrverfahren anzumelden.
-3
-
-631.011
-
-Zollordnung im Allgemeinen
-
 2 Im Zollausland geborene Tiere sind zum Verfahren der Überführung in den zoll-
 
 rechtlich freien Verkehr anzumelden. Sie sind zollfrei, wenn sie im Viehregister
 vermerkt sind und spätestens mit der Herde ins Zollgebiet verbracht werden.
+
+3
+
+631.011
 Art. 12
+
+Zollordnung im Allgemeinen
 
 Milch und Milchprodukte
 (Art. 43 Abs. 1 Bst. a ZG; Art. 119 Abs. 2 ZV)
@@ -634,10 +633,13 @@ Warenbezeichnung
 
 1
 
-Fleisch und Fleischzubereitungen, mit Ausnahme von
-Wild
+Fleisch und Fleischzubereitungen, mit Ausnahme
+von Wild
+– bis 10 kg pro Person
+– mehr als 10 kg pro Person
 
 17.– je kg
+23.– je kg
 
 2
 
@@ -688,8 +690,7 @@ zollfrei
 Pauschalansatz
 in Franken
 
-Fassung gemäss Ziff. I der V des EFD vom 2. April 2014, in Kraft seit 1. Juli 2014
-(AS 2014 983).
+Fassung gemäss Ziff. I der V des EFD vom 2. April 2014 (AS 2014 983). Bereinigt gemäss Ziff. I der V des EFD vom 5. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5655).
 
 631.011
 
@@ -703,68 +704,79 @@ Funktionen
 
 Grade
 
-Hauptabteilungschef/in
-Chef/in des Grenzwachtkorps
-
+Chef/in Grenzwachtkorps
 Brigadier im GWK
-
-Abteilungschef/in
-Grenzwachtkommandant/in grosse Region
+(Hauptabteilungschef/in bzw. Vizedirektor/in)
+Stv Chef/in Grenzwachtkorps
 
 Oberst im GWK
 
-Sektionschef/in
-Grenzwachtkommandant/in mittlere Region
-Grenzwachtkommandant/in kleine Region
+Grenzwachtkommandant/in
 
-Oberstleutnant im GWK oder
-Major im GWK
+Oberst oder Oberstleutnant im GWK
 
-Stv. Grenzwachtkommandant/in
-Stv. Sektionschef/in
+Chef/in Kommandobereich
 
-Major im GWK, Hauptmann im
-GWK oder Oberleutnant im GWK
+Oberstleutnant oder Major im GWK
 
-Dienstgruppenleiter/in
+Stv Grenzwachtkommandant/in
+Stv Chef/in Kommandobereich
+
+Major oder Hauptmann im GWK
+
+Chef/in Fachbereich
 Einsatzoffizier/in
-Stabsoffizier/in
-Fachstellenleiter/in
+Chef/in Dienstbereich
+Verbindungsoffizier/in
+Offizier/in
 
-Hauptmann im GWK oder
-Oberleutnant im GWK
+Hauptmann im GWK
 
 Fachspezialist/in
 
-Hauptmann im GWK,
-Oberleutnant im GWK,
-Leutnant im GWK,
-Stabsadjutant im GWK,
-Adjutant im GWK oder
-Feldweibel im GWK
-
-Stv. Dienstgruppenleiter/in
-
-Stabsadjutant im GWK,
-Adjutant im GWK oder
-Feldweibel im GWK
+Oberleutnant, Leutnant, Stabsadjutant, Adjutant oder Feldweibel im
+GWK
 
 Dienstchef/in
 
-Stabsadjutant im GWK,
-Adjutant im GWK oder
-Feldweibel im GWK
+Adjutant im GWK
 
 Postenchef/in
-Chef/in Einsatzzentrale
+
+Oberleutnant, Leutnant oder Adjutant
+im GWK
+
 Teamchef/in Sonderformation (SOFO)
 
 Adjutant im GWK
 
+Stv Postenchef/in
+Teamchef/in
+
+Feldweibel im GWK
+
+Stv Teamchef/in
+Chef/in Reiseverkehr
+
+Feldweibel oder Wachtmeister im
+GWK
+
+Einsatzleiter/in
+Operator/in
+Sachbearbeiter/in
+
+Wachtmeister im GWK
+
+Grenzwächter/in
+Sachbearbeiter/in
+
+Korporal oder Gefreiter im GWK
+oder Grenzwächter
+
 25
 
-Bereinigt gemäss Ziff. II der V des EFD vom 25. Febr. 2011, in Kraft seit
-1. April 2011 (AS 2011 1073).
+Fassung gemäss Ziff. I der V des EFD vom 17. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4039).
 
 11
 
@@ -772,40 +784,6 @@ Bereinigt gemäss Ziff. II der V des EFD vom 25. Febr. 2011, in Kraft seit
 
 Zollordnung im Allgemeinen
 
-Funktionen
-
-Grade
-
-Stv. Postenchef/in
-Stv. Chef/in Einsatzzentrale
-Observant/in
-Teamchef/in
-Chef/in Reiseverkehr
-
-Feldweibel im GWK
-
-Stv. Teamchef/in
-Operator/in
-
-Feldweibel im GWK oder
-Wachtmeister im GWK
-
-Einsatzleiter/in
-Wachtmeister im GWK
-Chef/in Motorisierte Autorevisionsequipe (MAR)
-Stv. Chef/in MAR
-Sachbearbeiter/in mit besonderen Aufgaben
-Grenzwächter/in
-Sachbearbeiter/in
-
-12
-
-Korporal im GWK, Gefreiter im
-GWK oder Grenzwächter
-
-Zollverordnung des EFD
-
-631.011
 Anhang 3
 (Art. 30)
 
@@ -820,6 +798,8 @@ Folgende Erlasse werden aufgehoben:
 31
 32
 33
+
+12
 
 1.
 
@@ -864,11 +844,3 @@ Reglement vom 2. Dezember 197133 über die zollfreie Einfuhr von Kriegsmaterial 
 [AS 2002 335, 2007 35 37]
 [AS 2002 4206]
 Sammelband des Militäramtsblatts (SMA) 88 970
-
-13
-
-631.011
-
-14
-
-Zollordnung im Allgemeinen
