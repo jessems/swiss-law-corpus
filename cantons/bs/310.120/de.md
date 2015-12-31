@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2015-07-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/3512/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/3657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 16. Juli 2015)
+Vom 6. Dezember 2011 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -45,17 +45,17 @@ beschliesst:
 
 ## II.3. Bewilligungsbehörden
 
-###### § 4 Gesundheitsdienste
+###### § 4 Medizinische Dienste \*
 
-<sup>1</sup> Der Bereich Gesundheitsdienste erteilt die Bewilligung zur selbstständigen Berufsausübung für:
+<sup>1</sup> Die Medizinischen Dienste erteilen die Bewilligung zur selbstständigen Berufsausübung für: \*
 
-- a) Ärztinnen und Ärzte, Chiropraktorinnen und Chiropraktoren sowie Apothekerinnen und Apotheker;
-- b) die Berufe und Tätigkeiten in den Gebieten Augenoptik (Optometrie), Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Psychotherapie, Geburtshilfe sowie des Rettungswesens;
+- a) \* Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren sowie Apothekerinnen und Apotheker;
+- b) \* die Berufe und Tätigkeiten in den Gebieten Augenoptik (Optometrie), Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Psychotherapie, Geburtshilfe, Dentalhygiene, Zahnprothetik sowie des Rettungswesens;
 - c) das Führen eines medizinischen Laboratoriums;
 - d) nicht ärztliche alternativ- und komplementärmedizinische Berufe und Tätigkeiten;
 - e) das Erbringen von medizinischen Ferndienstleistungen für die in den Bst. a bis d genannten Gebiete vom Kanton Basel-Stadt aus.
 
-<sup>2</sup> Der Bereich Gesundheitsdienste erteilt die Betriebsbewilligung an:
+<sup>2</sup> Die Medizinischen Dienste erteilen die Betriebsbewilligung an: \*
 
 - a) ambulante Einrichtungen, deren Bewilligungen nicht durch eine andere Behörde erteilt werden;
 - b) Einrichtungen, welche Betriebsärztinnen oder Betriebsärzte beschäftigen;
@@ -66,21 +66,22 @@ beschliesst:
 - g) Augenoptikerbetriebe;
 - h) medizinische Laboratorien;
 - i) Rettungsdienste.
+- j) \* ambulante Einrichtungen der Zahnmedizin.
 
-###### § 5 Gesundheitsschutz
+###### § 5 Kantonales Veterinäramt \*
 
-<sup>1</sup> Der Bereich Gesundheitsschutz erteilt die Bewilligung zur selbstständigen Berufsausübung für
+<sup>1</sup> Das kantonale Veterinäramt erteilt die Bewilligung zur selbstständigen Berufsausübung für: \*
 
-- a) Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte;
-- b) die Berufe und Tätigkeiten in den Gebieten Dentalhygiene sowie Zahnprothetik;
-- c) das Erbringen von medizinischen Ferndienstleistungen für die in den Bst. a und b genannten Gebiete vom Kanton Basel-Stadt aus.
+- a) \* Tierärztinnen und Tierärzte;
+- b) \* …
+- c) \* das Erbringen von medizinischen Ferndienstleistungen für die im Bst. a genannten Gebiete vom Kanton Basel-Stadt aus.
 
-<sup>2</sup> Der Bereich Gesundheitsschutz erteilt die Betriebsbewilligung an:
+<sup>2</sup> Das kantonale Veterinäramt erteilt die Betriebsbewilligung an: \*
 
 - a) Tierspitäler;
 - b) Einrichtungen, welche bei stationärer Tierhaltung Betriebstierärztinnen oder Betriebstierärzte beschäftigen;
-- c) ambulante Einrichtungen der Zahnmedizin sowie der Veterinärmedizin;
-- d) Organisationen, die im Bereich der Zahnmedizin oder Veterinärmedizin vom Kanton Basel-Stadt aus medizinische Ferndienstleistungen anbieten.
+- c) \* ambulante Einrichtungen der Veterinärmedizin;
+- d) \* Organisationen, die im Bereich der Veterinärmedizin vom Kanton Basel-Stadt aus medizinische Ferndienstleistungen anbieten.
 
 ###### § 6 Gesundheitsversorgung
 
@@ -568,7 +569,7 @@ beschliesst:
 
 <sup>1</sup> Als Zertifikat im Sinne von § 11 Abs. 1 Bst. a gilt der eidgenössisch oder interkantonal anerkannte in- oder ausländische Nachweis des erfolgreichen Abschlusses einer Ausbildung für die in § 49 genannten Fachrichtungen.
 
-<sup>1<sup>bis</sup></sup> Der Bereich Gesundheitsdienste entscheidet im Einzelfall, ob eine Gesuchstellerin oder ein Gesuchsteller über ein genügendes Zertifikat und über genügende Fähigkeitsnachweise im Sinne von Abs. 1 verfügt. \*
+<sup>1<sup>bis</sup></sup> Die Medizinischen Dienste entscheiden im Einzelfall, ob eine Gesuchstellerin oder ein Gesuchsteller über ein genügendes Zertifikat und über genügende Fähigkeitsnachweise im Sinne von Abs. 1 verfügt. \*
 
 <sup>2</sup> … \*
 
@@ -624,6 +625,22 @@ beschliesst:
 - l) Verordnung über die Apotheken (Apothekenverordnung) vom 18. Mai 1982;
 - m) Verordnung über die Drogerien (Drogerieverordnung) vom 7. September 2004.
 
+# XI.5. Übergangsbestimmung zur Änderung vom 22.12.2015[^5] \*
+
+###### § 61 \* Nicht ärztliche Alternativ- und Komplementärmedizin
+
+<sup>1</sup> Bis zum 31. Dezember 2020 kann anstelle eines Zertifikats gemäss § 52 Abs. 1 ein anderer Ausbildungsabschluss anerkannt werden, sofern folgende Nachweise kumulativ erbracht werden:
+
+- a) Nachweis der bestandenen medizinischen Grundlagenprüfung;
+- b) Nachweis der nicht ärztlichen alternativ- und komplementärmedizinischen Fachkunde (500 Stunden und Abschlussprüfung);
+- c) Nachweis der praktischen Erfahrung im entsprechenden Fachgebiet (200 Stunden).
+
+<sup>2</sup> Der Nachweis der medizinischen Grundlagenprüfung gilt als erbracht bei erfolgreichem Abschluss eines eidgenössischen oder eidgenössisch anerkannten universitären Medizinalberufes sowie bei Vorweisen eines Zertifikats im Gebiet der Physiotherapie gemäss § 34 Abs. 1 lit. c) oder im Gebiet der Gesundheits- und Krankenpflege gemäss § 34 Abs.1 lit. e).
+
+<sup>3</sup> Auf die Nachweise gemäss Abs. 1 kann verzichtet werden, wenn eine Registrierung im entsprechenden Fach bei einer von den Medizinischen Diensten diesbezüglich anerkannten Institution vorliegt.
+
+<sup>4</sup> Diese Übergangsbestimmung gilt nicht für die Tätigkeit im Bereich Osteopathie.
+
 Schlussbestimmung
 
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2012 wirksam.
@@ -655,7 +672,6 @@ KB 10.12.2011
 | 07.07.2015 | 16.07.2015 | § 33 Abs. 1 | geändert | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 33 Abs. 2 | aufgehoben | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 51 | aufgehoben | KB 15.07.2015 |
-| 07.07.2015 | 16.07.2015 | § 52 Abs. 1<sup>bis</sup> | eingefügt | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 52 Abs. 2 | aufgehoben | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 52 Abs. 3 | aufgehoben | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 52 Abs. 4 | aufgehoben | KB 15.07.2015 |
@@ -665,12 +681,43 @@ KB 10.12.2011
 | 07.07.2015 | 16.07.2015 | § 57 | aufgehoben | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 58 | aufgehoben | KB 15.07.2015 |
 | 07.07.2015 | 16.07.2015 | § 59 | aufgehoben | KB 15.07.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 | Titel geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 1, lit. a) | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 1, lit. b) | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 4 Abs. 2, lit. j) | eingefügt | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 | Titel geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 1 | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 1, lit. a) | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 1, lit. b) | aufgehoben | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 1, lit. c) | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 2 | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 2, lit. c) | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 5 Abs. 2, lit. d) | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 52 Abs. 1<sup>bis</sup> | geändert | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | Titel XI.5. | eingefügt | KB 22.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 61 | eingefügt | KB 22.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| § 4 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 22.12.2015 |
+| § 4 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 4 Abs. 1, lit. a) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 4 Abs. 1, lit. b) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 4 Abs. 2 | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 4 Abs. 2, lit. j) | 22.12.2015 | 01.01.2016 | eingefügt | KB 22.12.2015 |
+| § 5 | 22.12.2015 | 01.01.2016 | Titel geändert | KB 22.12.2015 |
+| § 5 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 5 Abs. 1, lit. a) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 5 Abs. 1, lit. b) | 22.12.2015 | 01.01.2016 | aufgehoben | KB 22.12.2015 |
+| § 5 Abs. 1, lit. c) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 5 Abs. 2 | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 5 Abs. 2, lit. c) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
+| § 5 Abs. 2, lit. d) | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | Titel III.3. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 9 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 9 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
@@ -690,7 +737,7 @@ KB 10.12.2011
 | § 33 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
 | § 33 Abs. 2 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 51 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
-| § 52 Abs. 1<sup>bis</sup> | 07.07.2015 | 16.07.2015 | eingefügt | KB 15.07.2015 |
+| § 52 Abs. 1<sup>bis</sup> | 22.12.2015 | 01.01.2016 | geändert | KB 22.12.2015 |
 | § 52 Abs. 2 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 52 Abs. 3 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 52 Abs. 4 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
@@ -701,8 +748,11 @@ KB 10.12.2011
 | § 57 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 58 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 59 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| Titel XI.5. | 22.12.2015 | 01.01.2016 | eingefügt | KB 22.12.2015 |
+| § 61 | 22.12.2015 | 01.01.2016 | eingefügt | KB 22.12.2015 |
 
 [^1]: SG 300.100.
 [^2]: SR 811.11.
 [^3]: SR 935.81.
 [^4]: SG 329.110.
+[^5]: Erlassdatum redaktionell ergänzt.
