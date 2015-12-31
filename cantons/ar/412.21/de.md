@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "412.21"
 title: "Verordnung über die Anstellung der Lehrenden an den Volksschulen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/7900/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2166"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Anstellung der Lehrenden an den
 Volksschulen
 (Anstellungsverordnung Volksschule)
-vom 2. Juni 2008 (Stand 1. August 2009)
+vom 2. Juni 2008 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 30 des Gesetzes vom 24. September 2000 über Schule und
@@ -90,8 +90,8 @@ Besoldungseinstufung.
 
 3
 
-Die Arbeitgeber melden dem Departement Bildung die Anstellung und Kündigung von Lehrenden. Das Departement Bildung überprüft und genehmigt
-insbesondere die Lehrdiplome und die Besoldungseinstufung.
+Die Arbeitgeber melden dem Departement Bildung und Kultur die Anstellung und Kündigung von Lehrenden. Das Departement Bildung und Kultur
+überprüft und genehmigt insbesondere die Lehrdiplome und die Besoldungseinstufung. *
 Art. 4
 1
 
@@ -131,7 +131,6 @@ Die Anstellung kann von jeder Partei auf Ende eines Schulsemesters
 schriftlich ordentlich gekündigt werden. Die ordentliche Kündigung durch den
 Arbeitgeber bedarf eines sachlichen Grundes. Die Kündigungsfrist beträgt
 drei Monate.
-
 2
 
 Ausserrhodische Gesetzessammlung
@@ -234,8 +233,8 @@ Wird die Kündigung vor einer Sperrfrist ausgesprochen und ist die Kündigungsfr
 3
 
 Gilt für die Beendigung des Arbeitsverhältnisses ein Endtermin, wie das
-Ende eines Monats, und fällt dieser Termin nicht mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum
-Ende des laufenden Monats.
+Ende eines Monats, und fällt dieser Termin nicht mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum Ende
+des laufenden Monats.
 Art. 9
 
 Anfechtung der Kündigung
@@ -473,7 +472,7 @@ Das Mitarbeitendengespräch dient der Förderung und der Motivation der
 Lehrenden und gibt ihnen Gelegenheit, Anliegen vorzubringen. Im Mitarbeitendengespräch werden Ziele und allfällige Entwicklungsmassnahmen vereinbart und überprüft.
 3
 
-Das Departement Bildung erlässt Weisungen.
+Das Departement Bildung und Kultur erlässt Weisungen. *
 
 Art. 20
 
@@ -733,14 +732,14 @@ Heilpädagogik und einem Stufenlehrdiplom erhalten die Besoldung von 95
 Prozent der Kategorie II.
 7
 
-Müssen ausnahmsweise Personen, welche über keine Lehrdiplome verfügen, für eine Lehrtätigkeit eingesetzt werden, werden sie mit 90 Prozent
-der jeweiligen Besoldungskategorie, höchstens aber nach der jeweiligen
-Klasse A besoldet.
+Müssen ausnahmsweise Personen, welche über keine Lehrdiplome verfügen, für eine Lehrtätigkeit eingesetzt werden, werden sie mit 90 Prozent der
+jeweiligen Besoldungskategorie, höchstens aber nach der jeweiligen Klasse
+A besoldet.
 8
 
-Müssen ausnahmsweise Personen mit einem Lehrdiplom für eine Lehrtätigkeit auf einer anderen Stufe eingesetzt werden, werden sie nach der
-Stufe besoldet, für welche sie ein Lehrdiplom besitzen, höchstens aber auf
-der Höhe der zu unterrichtenden Stufe.
+Müssen ausnahmsweise Personen mit einem Lehrdiplom für eine Lehrtätigkeit auf einer anderen Stufe eingesetzt werden, werden sie nach der Stufe
+besoldet, für welche sie ein Lehrdiplom besitzen, höchstens aber auf der
+Höhe der zu unterrichtenden Stufe.
 9
 
 Ändern sich die Ausbildungsvoraussetzungen für einzelne Kategorien von
@@ -850,14 +849,14 @@ sind Teil des Berufsauftrags und stehen mit diesem im Zusammenhang.
 
 Für die Fort- und Weiterbildung ist in der Regel die unterrichtsfreie Zeit zu
 verwenden. Über Ausnahmen entscheidet bei Angeboten des Kantons das
-Departement Bildung, bei Angeboten der Gemeinden die Schulkommission.
+Departement Bildung und Kultur, bei Angeboten der Gemeinden die Schulkommission. *
 3
 
 Die Weiterbildung kann in folgenden Formen stattfinden:
 
 a)
 b)
-c)
+c) *
 d)
 e)
 f)
@@ -865,7 +864,7 @@ f)
 in gemeinde- oder schulinternen Fort- und Weiterbildungen;
 durch individuelle Fort- und Weiterbildung in Kursen öffentlicher oder
 privater Anbieterinnen und Anbieter;
-an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung anordnet;
+an Arbeitstagungen oder Kursen, welche die Schule oder das Departement Bildung und Kultur anordnet;
 in der Intensivweiterbildung;
 an Veranstaltungen der Organisationen von Lehrenden;
 in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
@@ -875,24 +874,21 @@ in der Mitarbeit an Projekten der Schulentwicklung oder in Arbeitsgruppen.
 Der Regierungsrat erlässt Weisungen zur Kostenbeteiligung und Spesenregelung der Lehrenden bei freiwilligen Weiterbildungsangeboten.
 Art. 27
 
-Angebote des Departements Bildung
+Angebote des Departements Bildung und Kultur *
 
 1
 
-Das Departement Bildung kann obligatorische Fort- und Weiterbildungen
-organisieren, welche in engem Zusammenhang mit laufenden Projekten der
-Schulentwicklung oder mit der Einführung neuer Lehrmittel und Lehrformen
-stehen. Es kann Lehrende bis zu drei Tagen pro Jahr zum Besuch solcher
-Weiterbildungen verpflichten. Die Kosten trägt der Kanton.
+Das Departement Bildung und Kultur kann obligatorische Fort- und Weiterbildungen organisieren, welche in engem Zusammenhang mit laufenden
+Projekten der Schulentwicklung oder mit der Einführung neuer Lehrmittel
+und Lehrformen stehen. Es kann Lehrende bis zu drei Tagen pro Jahr zum
+Besuch solcher Weiterbildungen verpflichten. Die Kosten trägt der Kanton. *
 2
 
-Das Departement Bildung kann freiwillige Fort- und Weiterbildungen anbieten. Die Kosten trägt der Kanton. Die Lehrenden können verpflichtet werden,
-einen Beitrag an die Kosten zu leisten und insbesondere auch einen Teil der
-Spesen selber zu tragen.
+Das Departement Bildung und Kultur kann freiwillige Fort- und Weiterbildungen anbieten. Die Kosten trägt der Kanton. Die Lehrenden können verpflichtet werden, einen Beitrag an die Kosten zu leisten und insbesondere
+auch einen Teil der Spesen selber zu tragen. *
 3
 
-Das Departement Bildung kann Zusatz- oder Kaderausbildungen im Schulbereich mit Beiträgen unterstützen.
-
+Das Departement Bildung und Kultur kann Zusatz- oder Kaderausbildungen im Schulbereich mit Beiträgen unterstützen. *
 13
 
 412.21
@@ -945,7 +941,8 @@ einmal drei Monate zu 90 Prozent besoldet.
 Die Intensivweiterbildung ist vor Erreichung des 58. Altersjahres anzutreten. Die Schulkommission kann auf Antrag der Schulleitung Ausnahmen bewilligen.
 3
 
-Die Schulkommission bewilligt auf Antrag der Schulleitung die Intensivweiterbildung und die Kostenbeteiligung. Sie genehmigt das Programm sowie den Zeitpunkt und stellt die Stellvertretung sicher.
+Die Schulkommission bewilligt auf Antrag der Schulleitung die Intensivweiterbildung und die Kostenbeteiligung. Sie genehmigt das Programm sowie
+den Zeitpunkt und stellt die Stellvertretung sicher.
 4
 
 Das Programm der Intensivweiterbildung soll im Zusammenhang mit dem
@@ -989,8 +986,7 @@ Weiterbildungsveranstaltungen der Organisationen von Lehrenden
 Die Organisationen der Lehrenden können für Weiterbildungen, welche alle
 Lehrenden oder diejenigen einzelner Stufen betreffen, an höchstens zwei
 Unterrichtstagen pro Jahr Veranstaltungen durchführen. Die Lehrenden sind
-zur Teilnahme verpflichtet. Das Departement Bildung kann Beiträge an die
-Kosten bewilligen.
+zur Teilnahme verpflichtet. Das Departement Bildung und Kultur kann Beiträge an die Kosten bewilligen. *
 
 VII. Übrige Anstellungsbedingungen
 Art. 33
@@ -1424,8 +1420,7 @@ Der Regierungsrat passt die altrechtlichen Besoldungstabellen5) der Lehrenden an
 2
 
 Falls der Regierungsrat gestützt auf die altrechtliche Kompetenz 6) auf den
-1. Januar 2009 eine Anpassung der Besoldung an die Lebenshaltungskosten vornimmt, werden die Lohntabellen nach Art. 22 Abs. 1 entsprechend
-angepasst.
+1. Januar 2009 eine Anpassung der Besoldung an die Lebenshaltungskosten vornimmt, werden die Lohntabellen nach Art. 22 Abs. 1 entsprechend angepasst.
 Art. 53
 
 Inkrafttreten
@@ -1452,3 +1447,127 @@ Art. 8 Abs. 3 Anstellungsverordnung Volksschule vom 26. März 2001 (lf. Nr. 753)
 3)
 
 22
+
+Ausserrhodische Gesetzessammlung
+
+412.21
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 3 Abs. 3
+Art. 19 Abs. 3
+Art. 26 Abs. 2
+Art. 26 Abs. 3, c)
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 32 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+23
+
+412.21
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3 Abs. 3
+Art. 19 Abs. 3
+Art. 26 Abs. 2
+Art. 26 Abs. 3, c)
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 32 Abs. 1
+
+24
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
