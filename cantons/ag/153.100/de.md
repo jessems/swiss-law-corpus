@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2015-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/2068/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/3188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.03.2015)
+Vom 26.03.1985 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -113,7 +113,7 @@ beschliesst:
 
 ###### § 9 \* Auslagerung von Vollzugsaufgaben
 
-<sup>1</sup> Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das Submissionsverfahren[^1] nicht zur Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
+<sup>1</sup> Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das öffentliche Beschaffungswesen[^1] nicht zur Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
 
 <sup>2</sup> Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle der Leistungsvereinbarung, mittels Beteiligung oder durch andere geeignete Massnahmen. Er stellt den Rechtsschutz sicher.
 
@@ -281,7 +281,7 @@ beschliesst:
 
 ###### § 35 Verwaltungsräte
 
-<sup>1</sup> Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen diesen während höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
+<sup>1</sup> Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre dem Verwaltungsrat angehört haben. \*
 
 <sup>2</sup> Diese Regelung gilt für Regierungsräte während ihrer Amtszeit nicht.
 
@@ -305,7 +305,7 @@ beschliesst:
 | Muri | Muri |
 | Rheinfelden | Rheinfelden |
 | Zofingen | Zofingen |
-| Zurzach | Bad Zurzach \* |
+| Zurzach | Bad Zurzach[^4] \* |
 
 ###### § 37 Kreise
 
@@ -325,7 +325,7 @@ beschliesst:
 
 ###### § 40a \* Stellvertretung Bezirksämter
 
-<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten[^4]. \*
+<sup>1</sup> Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten[^5]. \*
 
 # 5. Zusammenarbeit in der Verwaltung
 
@@ -351,7 +351,7 @@ beschliesst:
 
 ###### § 44 Verwaltungsrechtspflegegesetz
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^5] wird wie folgt ergänzt:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^6] wird wie folgt ergänzt:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -363,13 +363,13 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^6] ist aufgehoben.
+<sup>2</sup> Das Gesetz über die Einrichtung der Bezirksämter vom 16. März 1854[^7] ist aufgehoben.
 
-<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^7] ist aufgehoben.
+<sup>3</sup> Das Dekret über die Zugehörigkeit eines Mitgliedes des Regierungsrates zur Bundesversammlung vom 25. Februar 1969[^8] ist aufgehoben.
 
-<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^8] sind mit Ausnahme von § 23[^9] aufgehoben.
+<sup>4</sup> Die Bestimmungen des Dekretes über die Organisation und Geschäftsführung des Regierungsrates und seiner Departemente vom 17. März 1969[^9] sind mit Ausnahme von § 23[^10] aufgehoben.
 
-<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^10] ist aufgehoben.
+<sup>5</sup> Die Verordnung über die Finanzverwaltung der Landeskirchen und der Kirchgemeinden vom 9. Januar 1929[^11] ist aufgehoben.
 
 ###### § 47 \* …
 
@@ -385,7 +385,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 22. September 1985.*
 
-*Inkrafttreten: 1. Januar 1986*[^11]
+*Inkrafttreten: 1. Januar 1986*[^12]
 
 Bd. 11 S. 565
 
@@ -433,6 +433,7 @@ Bd. 11 S. 565
 | 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-02 |
 | 05.06.2012 | 01.08.2013 | § 9a | eingefügt | 2013/1-09 |
 | 26.08.2014 | 01.03.2015 | § 10 Abs. 3 | eingefügt | 2015/1-03 |
+| 30.06.2015 | 01.01.2016 | § 35 Abs. 1 | geändert | 2015/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -464,6 +465,7 @@ Bd. 11 S. 565
 | § 30 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
 | § 31 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
 | § 34 Abs. 4 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-05 |
+| § 35 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 36 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
 | § 37 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
@@ -479,14 +481,15 @@ Bd. 11 S. 565
 | § 46 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 47 | 26.02.2002 | 01.01.2003 | aufgehoben | 2002 S. 351 |
 
-[^1]: Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
+[^1]: Interkantonale Vereinbarung über das öffentliche Beschaffungswesen (IVöB) vom 15. November 2019 (SAR 150.960) sowie Dekret über das öffentliche Beschaffungswesen (DöB) vom 23. März 2021 (SAR 150.920)
 [^2]: SAR 150.700
 [^3]: SAR 271.200
-[^4]: Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung vom 16. März 2010) aufgehobenen Bezirksämter.
-[^5]: AGS Bd. 7 S. 199
-[^6]: AGS Bd. 1 S. 121
-[^7]: AGS Bd. 7 S. 171
-[^8]: AGS Bd. 7 S. 229, 795
-[^9]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
-[^10]: AGS Bd. 2 S. 407
-[^11]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+[^4]: Zusammenschluss der Gemeinden Bad Zurzach, Baldingen, Böbikon, Kaiserstuhl, Rekingen, Rietheim, Rümikon und Wislikofen zur Gemeinde Zurzach per 1. Januar 2022 (GRB 2020-1646)
+[^5]: Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung vom 16. März 2010) aufgehobenen Bezirksämter.
+[^6]: AGS Bd. 7 S. 199
+[^7]: AGS Bd. 1 S. 121
+[^8]: AGS Bd. 7 S. 171
+[^9]: AGS Bd. 7 S. 229, 795
+[^10]: § 23 wurde gemäss § 50 lit. c des Dekrets über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
+[^11]: AGS Bd. 2 S. 407
+[^12]: RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
