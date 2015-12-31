@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.122"
 title: "Richtlinien über die Bemessung der Beitragssätze gemäss Art. 34 und 35 der Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen (Beitragsverordnung)"
 lang: "de"
-version: "1994-06-21"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.122/versions/446/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.122/versions/1018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2021"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Richtlinien<br>über die Bemessung der Beitragssätze gemäss Art. 34 und 35 der Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen (Beitragsverordnung)
 
-vom 21.06.1994 (Stand 21.06.1994)
+vom 21.06.1994 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A. Rh. erlässt,
 
@@ -41,7 +41,7 @@ folgende Richtlinien:
 
 ###### Ziff. 3 Beitragsschlüssel
 
-<sup>1</sup> Für die Detailumsetzung der Punkte 1 und 2 in Form eines Beitragsschlüssels ist das Departement Bau und Umwelt zuständig.
+<sup>1</sup> Für die Detailumsetzung der Punkte 1 und 2 in Form eines Beitragsschlüssels ist das Departement Bau und Volkswirtschaft zuständig. \*
 
 ###### Ziff. 4 Inkrafttreten
 
@@ -54,12 +54,14 @@ Lf. Nr. / Abl. 494
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 21.06.1994 | 21.06.1994 | Erlass | Erstfassung | 494 |
+| 11.05.2015 | 01.01.2016 | Ziff. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 21.06.1994 | 21.06.1994 | Erstfassung | 494 |
+| Ziff. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Beitragsverordnung (bGS 721.12)
 [^2]: 21. Juni 1994
