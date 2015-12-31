@@ -3,321 +3,354 @@ jurisdiction: "NW"
 number: "313.12"
 title: "Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/66304/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/66309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12873"
 format: "pdf"
 ---
 
-313.12 Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche
-(Brückenangebotsverordnung, BrAV) 5
-vom 09. Dezember 2008 1
-Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 5 des Einführungsgesetzes vom 23.
-Januar 2008 zur Bundesgesetzgebung über die Berufsbildung (Kantonales Berufsbildungsgesetz, kBBG) 2 ,
-beschliesst:
+313.12
+Vollzugsverordnung
+über die Brückenangebote für schulentlassene
+Jugendliche
+(Brückenangebotsverordnung, BrAV)5
+vom 09. Dezember 20081
+
+De r Regieru ngsr a t von Nidwal den,
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
+von Art. 5 des Einführungsgesetzes vom 23. Januar 2008 zur Bundesgesetzgebung über die Berufsbildung (Kantonales Berufsbildungsgesetz, kBBG)2,
+b e sch li e s st:
 I.
 
 ALLGEMEINE BESTIMMUNGEN
 
-§ 1
+§1
 
 Zweck
 
-1 Brückenangebote bereiten Jugendliche, die nach der obligatorischen Schulzeit trotz Bemühungen bei der Suche
-nach einem Ausbildungsplatz oder wegen fehlender Berufswahlreife keine Anschlusslösung gefunden haben, auf die
-berufliche Grundbildung vor. 6
-2 Brückenangebote dauern in der Regel ein Jahr und unterstützen Jugendliche bei:
+Brückenangebote bereiten Jugendliche, die nach der obligatorischen
+Schulzeit trotz Bemühungen bei der Suche nach einem Ausbildungsplatz oder wegen fehlender Berufswahlreife keine Anschlusslösung gefunden haben, auf die berufliche Grundbildung vor.6
+1
 
-1.
+Brückenangebote dauern in der Regel ein Jahr und unterstützen Jugendliche bei:
+1. der Berufsfindung;
+2. der Ausbildungsplatzsuche;
+3. der Persönlichkeitsentwicklung;
+4. dem Auf- und Ausbau von schulischen Grundlagen;
+5. der Integration (Deutsch- und Kulturkenntnisse).
+2
 
-der Berufsfindung;
-
-2.
-
-der Ausbildungsplatzsuche;
-
-3.
-
-der Persönlichkeitsentwicklung;
-
-4.
-
-dem Auf- und Ausbau von schulischen Grundlagen;
-
-5.
-
-der Integration (Deutsch- und Kulturkenntnisse).
-
-§ 2
+§2
 
 Angebot
-1. Grundsatz 6
+1. Grundsatz6
 
-1 Die Inhalte der angebotenen Brückenangebote richten sich nach dem Rahmenlehrplan Brückenangebote
-Zentralschweiz.
+Die Inhalte der angebotenen Brückenangebote richten sich nach dem
+Rahmenlehrplan Brückenangebote Zentralschweiz.
 
-§ 3
+Stand: 1. Januar 2016
 
-… 6
+1
 
-§ 4
+313.12
 
-2. 6 Kombiniertes Brückenangebot
+Brückenangebotsverordnung, BrAV
 
-1 Das Kombinierte Brückenangebot richtet sich an Jugendliche mit mindestens genügenden schulischen Leistungen.
-2 Es findet als Teilzeitunterricht ergänzt mit einem Betriebspraktikum statt. 6
+§3
 
-§ 5
+…6
 
-3. 6 Integratives Brückenangebot
+§4
 
-1 Das Integrative Brückenangebot richtet sich an Jugendliche mit noch ungenügenden Deutschkenntnissen.
-2 Es findet als Vollzeitunterricht statt. 6
+2.6 Kombiniertes Brückenangebot
 
-§ 6
+Das Kombinierte Brückenangebot richtet sich an Jugendliche mit
+mindestens genügenden schulischen Leistungen.
+1
+
+Es findet als Teilzeitunterricht ergänzt mit einem Betriebspraktikum
+statt.6
+2
+
+§5
+
+3.6 Integratives Brückenangebot
+
+Das Integrative Brückenangebot richtet sich an Jugendliche mit noch
+ungenügenden Deutschkenntnissen.
+1
+
+2
+
+Es findet als Vollzeitunterricht statt.6
+
+§6
+1
 
 Unentgeltlichkeit
 
-1 Der Unterricht in den Pflicht- und Wahlpflichtfächern ist unentgeltlich.
-2 Für persönliche Lehrmittel und Materialien sowie für Schulveranstaltungen werden Beiträge erhoben.
+Der Unterricht in den Pflicht- und Wahlpflichtfächern ist unentgeltlich.
+
+Für persönliche Lehrmittel und Materialien sowie für Schulveranstaltungen werden Beiträge erhoben.
+2
 
 II.
+§7
 
 ORGANISATION
-
-§ 7
-
 Berufsfachschule
 
 Die Brückenangebote sind Teil des Leistungsangebots der Berufsfachschule.
-§ 8
+§8
 
 Aufnahmekommission
 1. Zusammensetzung
 
-1 Die Direktion wählt eine Aufnahmekommission mit drei bis fünf Mitgliedern und bezeichnet die Präsidentin oder den
-Präsidenten.
-2 Eine Vertretung der Berufsberatung nimmt an den Sitzungen der Aufnahmekommission mit beratender Stimme teil.
+Die Direktion wählt eine Aufnahmekommission mit drei bis fünf Mitgliedern und bezeichnet die Präsidentin oder den Präsidenten.
+1
 
-§ 9
+Eine Vertretung der Berufsberatung nimmt an den Sitzungen der
+Aufnahmekommission mit beratender Stimme teil.
+2
+
+§9
 
 2. Aufgaben
 
-Die Aufnahmekommission ist zuständig für die Organisation und Durchführung des Aufnahmeverfahrens, insbesondere
-für:
-1.
+Die Aufnahmekommission ist zuständig für die Organisation und Durchführung des Aufnahmeverfahrens, insbesondere für:
+1. die Festlegung der Termine für das Aufnahmeverfahren;
 
-die Festlegung der Termine für das Aufnahmeverfahren;
+2
+
+Brückenangebotsverordnung, BrAV
 
 2.
 
-die Festlegung von Form und Inhalt der Bewerbungsunterlagen für das Aufnahmeverfahren;
+313.12
+
+die Festlegung von Form und Inhalt der Bewerbungsunterlagen für
+das Aufnahmeverfahren;
+die Durchführung von Aufnahmegesprächen mit Gesuchstellerinnen und Gesuchstellern sowie den Beizug von Erziehungsberechtigten und Fachpersonen;
+den Aufnahmeentscheid und die Zuweisung zu einem Brückenangebot.
 
 3.
-
-die Durchführung von Aufnahmegesprächen mit Gesuchstellerinnen und Gesuchstellern sowie den Beizug von
-Erziehungsberechtigten und Fachpersonen;
-
 4.
-
-den Aufnahmeentscheid und die Zuweisung zu einem Brückenangebot.
 
 III.
 
 AUFNAHMEBEDINGUNGEN
-6 Kombiniertes Brückenangebot
 
 § 10
 
-1 In das Kombinierte Brückenangebot werden Jugendliche aufgenommen, welche die folgenden Kriterien erfüllen 6 :
+Kombiniertes Brückenangebot6
 
-1.
+In das Kombinierte Brückenangebot werden Jugendliche aufgenommen, welche die folgenden Kriterien erfüllen:6
+1. Abschluss der dritten Klasse der Orientierungsschule;
+2. aktive Berufswahlbemühungen;
+3. Lernbereitschaft;
+4. Kenntnisse der deutschen Sprache, die es erlauben, dem Unterricht zu folgen.
+1
 
-Abschluss der dritten Klasse der Orientierungsschule;
+Der Nachweis über aktive Berufswahlbemühungen ist erfüllt, wenn:
+1. ein Berufsentscheid vorliegt, das Berufsziel aufgrund der schulischen Voraussetzungen als realistisch beurteilt werden kann und
+mehrere Bewerbungen in mindestens zwei verschiedenen Berufen
+vorliegen;
+2. noch kein gefestigter Berufsentscheid getroffen ist, aber nachweisbare Bemühungen bei der Berufsfindung (Berufserkundungen,
+Schnupperlehren, Besuch der Berufsberatung, Besuch von Informationsveranstaltungen und andere) vorliegen und die Berufswünsche aufgrund der schulischen Voraussetzungen als realistisch beurteilt werden können.
+2
 
-2.
+3
 
-aktive Berufswahlbemühungen;
+...6
 
-3.
-
-Lernbereitschaft;
-
-4.
-
-Kenntnisse der deutschen Sprache, die es erlauben, dem Unterricht zu folgen.
-2 Der Nachweis über aktive Berufswahlbemühungen ist erfüllt, wenn:
-
-1.
-
-ein Berufsentscheid vorliegt, das Berufsziel aufgrund der schulischen Voraussetzungen als realistisch beurteilt
-werden kann und mehrere Bewerbungen in mindestens zwei verschiedenen Berufen vorliegen;
-
-2.
-
-noch kein gefestigter Berufsentscheid getroffen ist, aber nachweisbare Bemühungen bei der Berufsfindung
-(Berufserkundungen, Schnupperlehren, Besuch der Berufsberatung, Besuch von Informationsveranstaltungen und
-andere) vorliegen und die Berufswünsche aufgrund der schulischen Voraussetzungen als realistisch beurteilt
-werden können.
-3… 6
-
-4 Die Lernbereitschaft wird aufgrund eines Eignungsberichtes der Klassenlehrperson sowie aufgrund von Angaben im
-Bewerbungsdossier und im Bewerbungsgespräch beurteilt.
+Die Lernbereitschaft wird aufgrund eines Eignungsberichtes der
+Klassenlehrperson sowie aufgrund von Angaben im Bewerbungsdossier
+und im Bewerbungsgespräch beurteilt.
+4
 
 § 11
 
 Integratives Brückenangebot
 
-1 In das Integrative Brückenangebot werden Jugendliche aufgenommen, welche die folgenden Kriterien erfüllen:
+In das Integrative Brückenangebot werden Jugendliche aufgenommen, welche die folgenden Kriterien erfüllen:
+1. Nachweis einer schulischen Bildung;
+1
 
-1.
+Stand: 1. Januar 2016
 
-Nachweis einer schulischen Bildung;
+3
 
+313.12
 2.
-
-Kenntnisse der deutschen Sprache, die es erlauben, dem Unterricht zu folgen;
-
 3.
-
-Lernbereitschaft;
-
 4.
 
+Brückenangebotsverordnung, BrAV
+
+Kenntnisse der deutschen Sprache, die es erlauben, dem Unterricht zu folgen;
+Lernbereitschaft;
 Lebensalter in der Regel zwischen 15 und 20 Jahren.
-2 Die Lernbereitschaft ist durch ein Empfehlungsschreiben einer Schule oder einer anderen Institution nachzuweisen.
+
+Die Lernbereitschaft ist durch ein Empfehlungsschreiben einer Schule oder einer anderen Institution nachzuweisen.
+2
 
 § 12
 
 Aufnahme bei ausserkantonalem Wohnsitz
 
-Jugendliche mit Wohnsitz in einem anderen Kanton können aufgenommen werden, sofern vom Wohnsitzkanton eine
-Kostengutsprache gemäss den Ansätzen der interkantonalen Vereinbarungen geleistet wird.
+Jugendliche mit Wohnsitz in einem anderen Kanton können aufgenommen werden, sofern vom Wohnsitzkanton eine Kostengutsprache gemäss den Ansätzen der interkantonalen Vereinbarungen geleistet wird.
 IV.
-§ 13
 
 AUFNAHMEVERFAHREN
+
+§ 13
+
 Information
 
-1 Die Aufnahmekommission legt jeweils zu Beginn des der Aufnahme vorangehenden Schuljahres den Anmeldetermin
-für die Einreichung des Aufnahmegesuches, den Zeitplan und die Gesuchunterlagen für das Aufnahmeverfahren fest
-und teilt diese den Schulleitungen der Orientierungsschulen sowie der Berufsfachschule umgehend mit.
-2 Diese Daten, die geforderten Gesuchunterlagen und die Höhe der Aufnahmegebühr werden bis Ende Januar im
+Die Aufnahmekommission legt jeweils zu Beginn des der Aufnahme
+vorangehenden Schuljahres den Anmeldetermin für die Einreichung des
+Aufnahmegesuches, den Zeitplan und die Gesuchunterlagen für das
+Aufnahmeverfahren fest und teilt diese den Schulleitungen der Orientierungsschulen sowie der Berufsfachschule umgehend mit.
+1
 
-Amtsblatt veröffentlicht.
+Diese Daten, die geforderten Gesuchunterlagen und die Höhe der
+Aufnahmegebühr werden bis Ende Januar im Amtsblatt veröffentlicht.
+2
+
 § 14
 
 Gesuch
 
-1 Das Gesuch ist der Aufnahmekommission fristgerecht mittels des kantonalen Formulars einzureichen. In
-begründeten Fällen kann auf nicht fristgerecht eingereichte Gesuche eingetreten werden.
-2 Dem Gesuch sind die von der Aufnahmekommission festgelegten Unterlagen beizulegen.
+Das Gesuch ist der Aufnahmekommission fristgerecht mittels des
+kantonalen Formulars einzureichen. In begründeten Fällen kann auf
+nicht fristgerecht eingereichte Gesuche eingetreten werden.
+1
+
+Dem Gesuch sind die von der Aufnahmekommission festgelegten
+Unterlagen beizulegen.
+2
 
 § 15
 
 Aufnahmegebühr
 
-Mit der Einreichung des Gesuchs ist eine Bearbeitungsgebühr von Fr. 100.– zu entrichten.
+Mit der Einreichung des Gesuchs ist eine Bearbeitungsgebühr von
+Fr. 100.- zu entrichten.
 § 16
 
 Aufnahmeentscheid
 
-1 Die Aufnahmekommission prüft die Unterlagen und fällt einen Aufnahmeentscheid.
-2 Sie kann Bewerberinnen und Bewerber, Erziehungsberechtigte und Fachpersonen zu einem Aufnahmegespräch
-einladen.
-3 Sie kann den Aufnahmeentscheid an Bedingungen knüpfen.
+Die Aufnahmekommission prüft die Unterlagen und fällt einen Aufnahmeentscheid.
+1
+
+4
+
+Brückenangebotsverordnung, BrAV
+
+313.12
+
+Sie kann Bewerberinnen und Bewerber, Erziehungsberechtigte und
+Fachpersonen zu einem Aufnahmegespräch einladen.
+2
+
+3
+
+Sie kann den Aufnahmeentscheid an Bedingungen knüpfen.
 
 § 17
 
 Zuweisungsentscheid
 
-1 Die Aufnahmekommission weist aufgenommene Bewerberinnen und Bewerber einem geeigneten Brückenangebot
-zu. Sie beachtet dabei:
+Die Aufnahmekommission weist aufgenommene Bewerberinnen und
+Bewerber einem geeigneten Brückenangebot zu. Sie beachtet dabei:
+1. die schulische Leistungsfähigkeit;
+2. die Berufswahlsituation;
+3. die persönlichen Interessen und Ziele;
+4. den individuellen Förderbedarf.
+1
 
-1.
-
-die schulische Leistungsfähigkeit;
-
-2.
-
-die Berufswahlsituation;
-
-3.
-
-die persönlichen Interessen und Ziele;
-
-4.
-
-den individuellen Förderbedarf.
-2 Bewerberinnen und Bewerber haben kein Anrecht auf Zuweisung in ein bestimmtes Brückenangebot.
+Bewerberinnen und Bewerber haben kein Anrecht auf Zuweisung in
+ein bestimmtes Brückenangebot.
+2
 
 § 18
 
 Schulort
 
-Bei beschränkter Zahl an Ausbildungsplätzen kann das Amt für Berufsbildung und Mittelschule Zuweisungen an
-ausserkantonale Standorte vornehmen.
+Bei beschränkter Zahl an Ausbildungsplätzen kann das Amt für Berufsbildung und Mittelschule Zuweisungen an ausserkantonale Standorte
+vornehmen.
 V.
-§ 19
 
 SCHULBETRIEB
+
+§ 19
+
 Ausbildungsvereinbarung
 
-Zwischen der Berufsfachschule, den Jugendlichen und den Erziehungsberechtigten wird eine Ausbildungsvereinbarung
-abgeschlossen.
+Zwischen der Berufsfachschule, den Jugendlichen und den Erziehungsberechtigten wird eine Ausbildungsvereinbarung abgeschlossen.
 § 20
 
 Zeugnis
 
-1 Die Jugendlichen erhalten am Ende jedes Semesters ein Zeugnis über Schulbesuch, Leistungen und Verhalten.
-2 Die Schulleitung legt die Einzelheiten fest.
+Die Jugendlichen erhalten am Ende jedes Semesters ein Zeugnis
+über Schulbesuch, Leistungen und Verhalten.
+1
+
+2
+
+Die Schulleitung legt die Einzelheiten fest.
 
 § 21
 
 Disziplin
 
-Fehlt der nötige Einsatz und bringen die Disziplinarmassnahmen gemäss Art. 32 Abs. 1 und 2 des kBBG 2 keinen
-Erfolg, entscheidet die Schulleitung nach Anhörung der Beteiligten über den Ausschluss aus dem Brückenangebot.
+Fehlt der nötige Einsatz und bringen die Disziplinarmassnahmen gemäss Art. 32 Abs. 1 und 2 des kBBG2 keinen Erfolg, entscheidet die
+Schulleitung nach Anhörung der Beteiligten über den Ausschluss aus
+dem Brückenangebot.
+
+Stand: 1. Januar 2016
+
+5
+
+313.12
 VI.
-§ 22
+
+Brückenangebotsverordnung, BrAV
 
 SCHLUSSBESTIMMUNGEN
-Rechtsschutz
 
-Die Rechtsmittel richten sich nach Art. 31 und 32 des Bildungsgesetzes 3 .
+§ 22
+
+…7
+
 § 23
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung vom 18. November 2003 über die Brückenangebote für schulentlassene Jugendliche 4 wird
-aufgehoben.
+Die Vollzugsverordnung vom 18. November 2003 über die Brückenangebote für schulentlassene Jugendliche4 wird aufgehoben.
 § 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-Endnoten
+______________________
 1
 
 A 2008, 2486
-
+NG 313.1
+3
+NG 311.1
+4
+A 2003, 1631; NG 312.21
+5
+Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2010, A 2010, 2179; in
+Kraft seit 1. August 2010
+6
+Fassung gemäss Regierungsratsbeschluss vom 11. November 2014, A 2014, 2024; in
+Kraft seit 1. August 2015
+7
+Fassung gemäss Regierungsratsbeschluss vom 3. November 2015; A 2015, 1771, in
+Kraft seit 1. Januar 2016
 2
 
-NG 313.1
-
-3
-
-NG 311.1
-
-4
-
-A 2003, 1631; NG 312.21
-
-5
-
-Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2010, A 2010, 2179; in Kraft seit 1. August 2010
-
 6
-
-Fassung gemäss Regierungsratsbeschluss vom 11. November 2014, A 2014, 2024; in Kraft seit 1. August 2015
