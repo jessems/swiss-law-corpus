@@ -3,1254 +3,1108 @@ jurisdiction: "VD"
 number: "177.11"
 title: "LOI sur la profession d'avocat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122080/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/230147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22025"
 format: "pdf"
 ---
 
-Adopté le 24.09.2002, entrée en vigueur le 01.01.2003 - Etat au 01.01.2011 (en vigueur)
+Entrée en vigueur dès le 01.01.2016 jusqu'au 31.05.2023 (Actuelle)
+Document généré le : 02.05.2023
 
 LOI
 sur la profession d'avocat
-(LPAv)
+(LPAv )
 
 177.11
 
-du 24 septembre 2002
-
+du 9 juin 2015
 LE GRAND CONSEIL DU CANTON DE VAUD
-
-vu la loi fédérale du 23 juin 2000 sur la libre circulation des avocats (LLCA) A
 vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
+Art. 1
 
 Dispositions générales
+But
 
-Art. 1
-Mission de l'avocat
-1
-L'avocat a pour mission de conseiller les justiciables, de les assister et de les défendre en justice.
+1 La présente loi a pour but :
+
+a.
+
+de mettre en œuvre la loi fédérale sur la libre circulation des avocats (LLCA)[A] dans le Canton de
+Vaud ;
+
+b.
+
+de régler la formation et les conditions d'accès à la profession d'avocat ;
+
+c.
+
+d'assurer la qualité des prestations de services fournies par les avocats ainsi que la protection du
+public.
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
 Art. 2
-Représentation professionnelle 7
-1
-Sous réserve des dispositions légales contraires, seuls les avocats sont autorisés à représenter professionnellement les
-parties devant les juridictions civiles et pénales.
-2
-...
-3
-En matière administrative, le mandat exclusif de l'avocat est limité à la juridiction exercée par les tribunaux civils ou
-pénaux et aux causes qui appellent l'application de la loi cantonale sur l'expropriation A.
-4
-...
-Art. 3 7
 
-…
+Champ d'application personnel
+
+1 La présente loi s'applique aux avocats, aux avocats conseils et aux avocats stagiaires, ainsi qu'aux
+
+avocats inscrits au registre d'un autre canton ou ressortissants d'un Etat membre de l'UE ou de l'AELE
+et qui exercent leur activité dans le canton.
+
+Art. 3
+
+Définitions
+
+1 Au sens de la présente loi, on entend par :
+
+a.
+
+avocat : tout titulaire du brevet d'avocat inscrit au registre cantonal des avocats ;
+
+b.
+
+avocat-conseil : tout titulaire du brevet d'avocat inscrit au registre cantonal des avocats-conseils, qui
+pratique à titre indépendant mais ne participe pas à l'activité monopolistique de l'avocat ;
+
+c.
+
+avocat stagiaire : toute personne suivant la formation pratique en vue d'obtenir le brevet d'avocat et
+inscrite au registre cantonal des avocats stagiaires.
+
+1
 
 Art. 4
-Libre choix de l'avocat
-1
-Tout justiciable a le droit d'instruire et de plaider lui-même sa cause devant les tribunaux et, s'il ne veut ou ne peut pas
-faire usage de ce droit, de choisir librement son avocat.
-2
-Sont réservés les cas d'assistance judiciaire, ceux relevant de la loi fédérale sur l'aide aux victimes d'infractions (ci-après :
-LAVI) Aet les défenses pénales d'office.
-Art. 5
-Incompatibilités
-1
-Les lois qui régissent les magistratures et les fonctions officielles déterminent les incompatibilités entre celles-ci et la
-profession d'avocat.
-2
-L'exercice du Barreau est incompatible avec les professions de notaire et d'agent d'affaires.
-3
-L'avocat ne peut s'associer qu'avec un autre avocat inscrit à un registre ou à un tableau cantonal.
-Art. 6
-Procuration
-1
-La procuration délivrée à l'avocat ou au stagiaire est dispensée de la légalisation.
-Art. 7
+
 Titre d'avocat
-1
-Nul ne peut se prévaloir du titre d'avocat sans être titulaire d'un brevet d'avocat.
+
+1 Nul ne peut se prévaloir du titre d'avocat sans être titulaire d'un brevet d'avocat.
+
+Art. 5
+
+Mission de l'avocat
+
+1 L'avocat a pour mission de conseiller les justiciables, de les assister, de les représenter et de les
+
+défendre en justice.
+
+Art. 6
+
+Représentation professionnelle
+
+1 La législation fédérale règle la représentation professionnelle en matière de procédure civile et de
+
+procédure pénale.
+
+2 En matière administrative, le mandat exclusif de l'avocat est limité à la juridiction exercée par les
+
+tribunaux civils ou pénaux et aux causes qui appellent l'application de la loi cantonale sur
+l'expropriation[B] .
+[B] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+
+Art. 7
+
+Protection du public
+
+1 Il est interdit à toute personne non inscrite au registre cantonal des avocats ou à un autre registre
+
+cantonal d'offrir ses services au public dans une forme qui puisse faire croire qu'elle est soumise aux
+mêmes obligations que les avocats inscrits, en particulier en matière de secret professionnel.
+
 Art. 8
-Contraventions 2
-1
-Toute personne qui commet une contravention à l'article précédent est punissable de l'amende.
-2
-…
-3
-La poursuite est exercée conformément aux dispositions de la loi sur les contraventions A.
-4
-Si l'intérêt public l'exige, la publication du jugement dans un ou plusieurs journaux, aux frais du condamné, peut être
-ordonnée.
 
-177.11
-Chapitre II
-SECTION I
+Incompatibilités
 
-L. profession d'avocat
+1 Les lois qui régissent les magistratures et les fonctions officielles déterminent les incompatibilités
 
-Autorités compétentes
-CHAMBRE DES AVOCATS
+entre celles-ci et la profession d'avocat.
+
+2 La profession d'avocat est incompatible avec les professions de notaire et d'agent d'affaires.
+3 L'avocat ne peut être associé qu'avec un autre avocat inscrit à un registre cantonal ou un avocat
+
+conseil.
 
 Art. 9
-Autorité de surveillance 1, 4
-1
-La Chambre des avocats (ci-après : la Chambre) est l'autorité cantonale chargée de la surveillance des avocats.
-2
-Elle est composée de cinq membres, soit d'un juge cantonal qui la préside, du Bâtonnier de l'Ordre des avocats et de trois
-autres membres choisis parmi les avocats inscrits au registre cantonal et qui ont au moins dix ans de pratique dans le
-canton.
-3
-Les membres sont nommés par le Tribunal cantonal sur préavis de l'Ordre des avocats pour une période de cinq ans. Ils
-sont rééligibles.
-4
-Le Tribunal cantonal nomme un suppléant pour chaque membre.
-5
-La Chambre est pourvue d'un secrétariat tenu par le Tribunal cantonal. Un greffier du Tribunal cantonal fonctionne
-comme secrétaire de la Chambre.
-6
-Les décisions rendues par la Chambre ou par son président, par délégation, peuvent faire l’objet d’un émolument fixé
-selon un règlement du Tribunal cantonal A.
+
+Procuration
+
+1 La procuration délivrée à l'avocat est dispensée de la légalisation.
+
 Art. 10
-Compétences
-1
-La Chambre se saisit d'office, sur plainte ou sur dénonciation, de toute question concernant l'activité professionnelle d'un
-avocat.
+
+Dispositions pénales
+
+1 Toute personne qui commet une contravention aux articles 4, 7 et 8 précédents est punie de
+
+l'amende.
+
+2 La poursuite est exercée conformément aux dispositions de la loi sur les contraventions[C] .
+3 Si l'intérêt public l'exige, la publication du jugement dans un ou plusieurs journaux, aux frais du
+
+condamné, peut être ordonnée.
+
+[C] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
 2
-Sont réservées les compétences que la présente loi attribue à d'autres autorités.
+
+Chapitre II
+
+Autorités compétentes
+
+Section I
+
+Chambre des avocats
+
 Art. 11
-Vote
-1
-Lorsque la Chambre siège, le président prend part au vote. En cas d'égalité, sa voix est prépondérante.
+
+Compétences
+
+1 La Chambre des avocats est l'autorité cantonale chargée de la surveillance des avocats.
+2 Elle se saisit d'office, sur plainte ou sur dénonciation, de toute question concernant l'activité
+
+professionnelle d'un avocat.
+
+3 Elle est également l'autorité disciplinaire des avocats stagiaires.
+
 Art. 12
-Relations avec les autres autorités de surveillance
-1
-Les relations avec les autorités de surveillance des autres cantons et Etats relèvent du président de la Chambre. Il procède
-à toute communication prévue par la législation fédérale.
+
+Composition
+
+1 La Chambre des avocats est composée de cinq membres et de cinq membres suppléants.
+2 Elle comprend un juge cantonal qui la préside, le Bâtonnier de l'Ordre des avocats et trois autres
+
+membres choisis parmi les avocats inscrits au registre cantonal et qui ont au moins dix ans de
+pratique dans le canton.
+
+3 Les membres et membres suppléants sont nommés par le Tribunal cantonal, après mise au concours,
+
+pour une période de cinq ans. Ils sont rééligibles.
+
+4 Le Tribunal cantonal nomme, pour la même période, un suppléant pour chaque membre.
+5 La Chambre des avocats est pourvue d'un secrétariat tenu par le Tribunal cantonal. Un greffier du
+
+Tribunal cantonal fonctionne comme secrétaire de la Chambre.
+
 Art. 13
-Récusation
-1
-Les membres de la Chambre et leurs suppléants se récusent spontanément ou peuvent être récusés si les relations qu'ils ont
-avec l'avocat ou l'une des parties intéressées sont de nature à compromettre leur impartialité.
-2
-La demande de récusation est adressée au président de la Chambre. Ce dernier statue et désigne, le cas échéant, un
-suppléant.
-3
-La demande de récusation du président est adressée au Tribunal cantonal.
 
-SECTION II
+Relations avec les autres autorités de surveillance
 
-TRIBUNAL CANTONAL
+1 Le président de la Chambre est chargé des relations avec les autorités de surveillance des autres
 
+cantons et Etats, ainsi que de toute communication prévue par le droit fédéral.
+
+Section II
 Art. 14
-Autorité de recours
-1
-Le Tribunal cantonal connaît des recours contre les décisions de la Chambre ou de son président.
-Art. 15
-Procédure 5
-1
-Toute décision de la Chambre ou de son président en application de la présente loi peut faire l'objet d'un recours au
-Tribunal cantonal dans les trente jours dès sa communication ou sa notification. Le recours est exercé et instruit
-conformément à la loi sur la procédure administrative A.
-2
-Le juge cantonal qui préside la Chambre ne participe pas à la procédure de recours devant le Tribunal cantonal.
-Art. 16
-Attributions générales
-1
-Le Tribunal cantonal organise les examens d'avocat ainsi que les autres épreuves d'aptitude prévues par la législation
-fédérale.
-2
-Il fixe l'émolument du brevet d'avocat et les indemnités allouées aux membres de la commission d'examens, ainsi qu'aux
-membres de la Chambre.
+
+Chambre du stage
+Compétences
+
+1 La Chambre du stage est l'autorité cantonale chargée de surveiller les conditions dans lesquelles se
+
+déroule le stage et de veiller à la qualité de la formation des avocats stagiaires.
+
+2 La Chambre du stage peut subordonner l'admission aux examens d'avocat à la fréquentation de cours
+
+spécifiques liés à la pratique du droit ou à la profession d'avocat[D] , et à la réussite des examens y
+relatifs.
+
+3 Elle se saisit, d'office, sur plainte ou sur dénonciation, de toute question concernant le déroulement du
+
+stage ou la formation des avocats stagiaires.
+
+4 Elle dénonce d'office à la Chambre des avocats les cas pouvant donner lieu à une action disciplinaire.
+
+[D] Voir la directive sur la formation des avocats stagiaires (FAO 09.02.2016)
+
 3
-Il édicte les règlements d'application de la présente loi.
 
-177.11
+Art. 15
 
-Avocats
+Composition
 
-Chapitre III
-SECTION I
+1 La Chambre du stage est composée de cinq membres et cinq membres suppléants.
+2 Elle est présidée par un membre du conseil de l'Ordre des avocats vaudois.
+3 Elle est composée :
 
-De l'obtention du brevet d'avocat
-DES STAGIAIRES
+-
+
+de deux avocats choisis parmi ceux inscrits au registre cantonal et ayant au moins dix ans de
+pratique dans le canton ;
+
+-
+
+d'un avocat ayant moins de cinq ans de pratique ou un avocat stagiaire ;
+
+-
+
+d'un juge cantonal.
+
+4 Les membres de la Chambre du stage ne peuvent être membres de la Chambre des avocats.
+5 Les membres sont nommés pour une prériode de deux ans par le Tribunal cantonal :
+
+-
+
+sur préavis de l'OAV pour les avocats ayant plus de dix ans de pratique ;
+
+-
+
+sur préavis du Jeune Barreau pour l'avocat ayant moins de cinq ans de pratique ou l'avocat stagiaire.
+
+6 Sur la base des mêmes préavis, le Tribunal cantonal nomme, pour la même période, un suppléant pour
+
+chaque membre.
+
+7 Les membres et leurs suppléants sont rééligibles deux fois.
+
+Section III
+Art. 16
+
+Dispositions communes à la Chambre des avocats et à la
+Chambre du stage
+Organisation
+
+1 La Chambre délibère à cinq membres.
+2 Son président prend part au vote. En cas d'égalité, sa voix est prépondérante.
+3 Pour le surplus, la Chambre s'organise elle-même.
 
 Art. 17
-Conditions d'admission au stage 4
-1
-Tout titulaire d’une licence ou d'un bachelor universitaire en droit suisse délivré par une université suisse ou tout titulaire
-d'un diplôme équivalent, délivré par une université de l'un des Etats qui ont conclu avec la Suisse un accord de
-reconnaissance mutuelle de diplômes, peut requérir son inscription au tableau des stagiaires, s'il satisfait aux conditions
-prescrites à l'article 8, alinéa 1 de la loi fédérale du 23 juin 2000 sur la libre circulation des avocats (ci-après : loi fédérale)
-A
-et s'il produit la déclaration d'un avocat habilité à former des stagiaires, certifiant son entrée en stage.
+
+Récusation
+
+1 Le président de la Chambre statue sur les demandes de récusation de l'un de ses membres.
+2 Le Tribunal cantonal statue sur les demandes de récusation du président.
+
 Art. 18
-Avocats habilités à former des stagiaires 4, 7
-1
-Sont habilités à former des stagiaires les avocats inscrits au registre cantonal qui ont au moins cinq ans de pratique et qui
-n'ont pas fait l'objet d'une mesure disciplinaire d'interdiction temporaire de pratiquer au cours des cinq dernières années ou
-d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession, à moins que cette condamnation
-ne figure plus sur l'extrait privé du casier judiciaire.
+
+Rémunération
+
+1 Le Tribunal cantonal fixe la rémunération des membres de la Chambre.
+
 Art. 19
-Tableau des stagiaires 3
-1
-Le Tribunal cantonal dresse et tient à jour le tableau des stagiaires.
-2
-Il renseigne sur les conditions d’accès au stage et à l’examen.
+
+Emoluments
+
+1 La Chambre ou son président peuvent percevoir un émolument pour les décisions et attestations
+
+qu'ils rendent. Le montant de l'émolument est fixé par le Tribunal cantonal.
+
+4
+
+Section IV
 Art. 20
-Serment
-1
-Avant de procéder à l'inscription au tableau des stagiaires, le Tribunal cantonal fait solenniser la promesse suivante aux
-stagiaires :
-– « Je promets, comme avocat, d'exercer ma fonction avec dignité, conscience, indépendance, probité et humanité et
-de respecter les obligations professionnelles prévues par la loi ».
+
+Tribunal cantonal
+Compétences
+
+1 Le Tribunal cantonal organise les examens d'avocat ainsi que les autres épreuves d'aptitude prévues
+
+par la législation fédérale.
+
+2 Il édicte les règlements d'application de la présente loi.
+
+Chapitre III
+
+De l'obtention du brevet d'avocat
+
+Section I
+
+du stage
+
 Art. 21
-Durée du stage
-1
-La durée du stage est de deux ans.
-2
-Une partie du stage, limitée à six mois au maximum, peut être effectuée dans un autre canton ou auprès d'une autorité
-judiciaire ou du Ministère public, avec l'autorisation préalable du Tribunal cantonal.
+
+Conditions d'admission
+
+1 Peut requérir son inscription au registre cantonal des avocats stagiaires tout titulaire d'une licence ou
+
+d'un bachelor universitaire en droit suisse délivré par une université suisse ou tout titulaire d'un
+diplôme équivalent, délivré par une université de l'un des Etats qui ont conclu avec la Suisse un accord
+de reconnaissance mutuelle de diplômes.
+2 L'avocat stagiaire doit également satisfaire aux conditions personnelles de l'article 8, alinéa 1 LLCA[A]
+
+et produire la déclaration d'un avocat habilité à former des avocats stagiaires, certifiant son entrée en
+stage ou l'autorisation préalable du Tribunal cantonal, au sens de l'article 25, alinéa 2 de la présente loi.
+3 Après consultation de l'Université de Lausanne, le Tribunal cantonal détermine les titres requis pour
+
+l'inscription au registre des avocats stagiaires.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
 Art. 22
-Responsabilité des stagiaires 6
-1
-…
-2
-Ils peuvent, sous la direction et sous la responsabilité d'un avocat, assister les parties devant les juridictions civile, pénale
-et administrative et la partie civile ou la victime au sens de la LAVI Adevant les tribunaux pénaux.
-3
-La police d'assurance responsabilité professionnelle du maître de stage couvre également la responsabilité professionnelle
-du stagiaire.
+
+Avocats habilités à former des stagiaires
+
+1 Sont habilités à former des avocats stagiaires les avocats qui ont au moins sept ans de pratique en
+
+tant qu'avocats inscrits à un registre cantonal, dont deux au cours des deux dernières années.
+
+2 Nul ne peut former des avocats stagiaires s'il a fait l'objet, au cours des cinq dernières années :
+
+a.
+
+d'une mesure disciplinaire lui interdisant de former des avocats stagiaires ou ;
+
+b.
+
+d'une mesure disciplinaire lui interdisant de pratiquer de manière temporaire ou ;
+
+c.
+
+d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession, à moins
+que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire.
+
+3 Un avocat ne peut avoir plus d'un avocat stagiaire sous sa responsabilité. Lorsque des circonstances
+
+particulières le justifient, et sur demande motivée, la Chambre du stage peut l'autoriser à avoir deux
+avocats stagiaires sous sa responsabilité pour une période déterminée.
+
 Art. 23
-Signature des pièces de procédure
-1
-Les avocats signent les pièces de procédure que rédigent leurs stagiaires. Ils en sont responsables comme de tout écrit qui
-émane d'eux-mêmes.
+
+Registre des avocats stagiaires
+
+1 Le Tribunal cantonal dresse et tient à jour le registre cantonal des avocats stagiaires.
+
+5
+
+2 Il renseigne sur les conditions d'accès au stage et à l'examen.
+
 Art. 24
-Obligations des stagiaires
-1
-En matière pénale, les stagiaires sont, pour les défenses d'office, astreints aux mêmes obligations que les avocats.
+
+Serment
+
+1 Avant de procéder à l'inscription au registre cantonal des avocats stagiaires, le Tribunal cantonal leur
+
+fait solenniser la promesse suivante :
+
+"Je promets, comme avocat stagiaire, d'exercer ma fonction avec dignité, conscience, indépendance,
+probité et humanité et de respecter les obligations professionnelles prévues par la loi".
+
 Art. 25
-Renvoi aux dispositions applicables aux avocats
-1
-Les dispositions de la présente loi relatives aux avocats s'appliquent aussi aux stagiaires.
 
-SECTION II
+Durée du stage
 
-DES EXAMENS D'AVOCAT
+1 La durée du stage est de deux ans. Sur requête, le Tribunal cantonal peut la réduire jusqu'à 18 mois si
+
+le candidat atteste d'une activité de 6 mois au moins en qualité de greffier d'une autorité judiciaire ou
+au Ministère public.
+2 Avec l'autorisation du Tribunal cantonal :
+
+-
+
+une partie du stage, limitée à six mois au maximum, peut être effectuée dans un autre canton ou
+auprès d'une autorité judiciaire ou d'un Ministère public suisse ;
+
+-
+
+une partie du stage, d'une durée de trois mois au maximum, peut être effectuée dans un autre Etat
+membre de l'UE ou de l'AELE auprès d'un avocat ou d'une autorité offrant des conditions de
+formation équivalentes.
+
+3 La durée du stage effectué sous la responsabilité d'un avocat inscrit au registre cantonal des avocats
+
+ne doit pas être inférieure à dix-huit mois.
+
+4 Le taux d'occupation de l'avocat stagiaire ne peut être inférieur à 50%. La durée du stage est
+
+prolongée proportionnellement au taux d'occupation.
 
 Art. 26
-Conditions d'admission aux examens 4
-1
-Pour être admis aux examens d'avocat, le stagiaire doit :
-a. être titulaire soit d'un bachelor universitaire en droit suisse et d’un master universitaire en droit suisse ou d'un master
-en droit jugé équivalent selon l'article 7 LLCA, soit d’une licence en droit suisse ;
-b. avoir été inscrit au tableau des avocats stagiaires et exercé le barreau deux ans au moins sous la direction d'un avocat
-habilité à former des stagiaires et produire une attestation de sa part certifiant ce qui précède. L’article 21,
-alinéa 2 est réservé ;
-c. produire trois attestations de plaidoirie jugée suffisante délivrées par les autorités juridictionnelles du canton.
-2
-Les conditions de l'article 8, alinéa 1 de la loi fédérale doivent être remplies.
-2bis
-Après consultation de la Chambre des avocats, le Tribunal cantonal peut en outre subordonner l’admission aux examens
-à la fréquentation de cours spécifiques liés à l’exercice de la profession.
-3
-Le candidat adresse au Tribunal cantonal une demande d'admission, en produisant les documents nécessaires.
 
-177.11
+Contrat de stage
 
-L. profession d'avocat
+1 Un contrat de stage écrit est établi entre le maître de stage et l'avocat stagiaire.
+2 Sur préavis de la Chambre du stage, le Conseil d'Etat édicte un contrat-type de stage applicable pour
 
-4
+l'ensemble du territoire cantonal. Le cas échéant, le Conseil d'Etat peut y introduire des dispositions en
+matière salariale.
 
-Après consultation de la Chambre des avocats, le Tribunal cantonal détermine quels sont les bachelors et les masters
-universitaires ouvrant l’accès respectivement au stage d’avocat et aux examens d’avocat.
 Art. 27
-Commission d'examens 4
-1
-La commission d'examens est nommée pour deux ans par le Tribunal cantonal.
-2
-Elle est composée d'un juge au Tribunal cantonal, président, d'un second juge au Tribunal cantonal ou d'un président de
-tribunal d'arrondissement, d'un juge à la Cour de droit administratif et public, d'un professeur à la Faculté de droit de
-l'Université de Lausanne proposé par le conseil de cette faculté et de deux avocats inscrits au registre cantonal. En cas
-d'égalité, le président a voix prépondérante.
-3
-En lieu et place d'un professeur, le conseil de la Faculté de droit de l'Université de Lausanne peut proposer un maître
-d'enseignement, un privat-docent ou un chargé de cours de la Faculté.
-4
-Chaque membre a deux suppléants.
+
+Déroulement du stage
+
+1 Sur proposition de la Chambre du stage, le Tribunal cantonal fixe par règlement les règles à suivre par
+
+les avocats stagiaires et les avocats qui les forment, afin d'assurer la qualité de leur formation.
+
 Art. 28
-Contenu des examens 4
-1
-Les examens comprennent quatre épreuves écrites qui portent sur la rédaction d’actes de procédure ou de consultations
-juridiques et un examen oral, qui porte sur l’exposé d’un cas pratique.
-2
-Un règlement Adétermine l'organisation, le contenu, le mode d'appréciation des examens ainsi que la finance d'inscription.
+
+Responsabilité des avocats stagiaires
+
+1 Dans les limites de la loi, les avocats stagiaires peuvent, sous la direction et responsabilité de leur
+
+maître de stage, conseiller, assister et représenter les parties devant les juridictions civile, pénale et
+administrative.
+2 La police d'assurance responsabilité professionnelle du maître de stage doit couvrir la responsabilité
+
+professionnelle de l'avocat stagiaire.
+
+6
+
 Art. 29
-Résultat des examens 5
-1
-La commission adresse un rapport sur le résultat des examens à la Cour administrative du Tribunal cantonal, laquelle
-accorde ou refuse le brevet d'avocat.
-2
-Un troisième échec est définitif.
-3
-La décision de la Cour administrative peut faire l'objet d'un recours au Tribunal cantonal dans les trente jours dès la
-notification, conformément à la loi sur la procédure administrative A.
-4
-Les juges cantonaux qui ont participé à la commission d'examens ou à la décision de la Cour administrative ne participent
-pas à la procédure de recours devant le Tribunal cantonal.
 
-Chapitre IV
-SECTION I
+Signature des pièces de procédure
 
-De l'inscription au registre ou au tableau des avocats
-REGISTRE CANTONAL DES AVOCATS
+1 Les avocats signent les pièces de procédure que rédigent leurs avocats stagiaires. Ils en sont
+
+responsables comme de tout écrit qui émane d'eux-mêmes.
 
 Art. 30
-Tenue du registre
-1
-La Chambre des avocats dresse et tient à jour le registre cantonal des avocats. Elle peut déléguer cette compétence à son
-président.
+
+Devoirs des maîtres de stage
+
+1 Le maître de stage veille, de manière régulière et attentive à la formation de l'avocat stagiaire dont il a
+
+la responsabilité.
+
+2 Il le forme à la déontologie et à la pratique de la profession d'avocat, et présente, à cet effet, la
+
+disponibilité nécessaire.
+
+3 Il veille à ce que l'avocat stagiaire puisse exercer des tâches impliquant la rédaction de mémoires et
+
+d'actes de procédures, la réception de clients, la gestion de dossiers, les démarches en justice,
+l'assistance ou la représentation des parties en audience, la plaidoirie.
+4 Le maître de stage laisse à l'avocat stagiaire le temps nécessaire pour participer aux cours,
+
+séminaires et conférences destinées à compléter sa formation professionnelle.
+
 Art. 31
-Conditions 4
-1
-Tout avocat titulaire d'un brevet d'avocat qui veut requérir son inscription au registre cantonal des avocats doit satisfaire
-aux conditions des articles 7, alinéas 1 et 2, et 8 de la loi fédérale A.
-2
-Le Tribunal cantonal, sur préavis du Département des institutions et des relations extérieures B, dresse la liste des
-organisations reconnues d'utilité publique (art. 8, al. 2 de la loi fédérale).
+
+Devoirs des avocats stagiaires
+
+1 Les avocats stagiaires suivent les directives et instructions de leur maître de stage et de la Chambre
+
+du stage relatives à leur formation et activité professionnelles.
+
+2 Dans les causes qui leurs sont confiées par leurs maîtres de stage, les avocats stagiaires sont
+
+astreints aux mêmes obligations que les avocats.
+
+Section II
 Art. 32
-Inscription au registre
-1
-La Chambre vérifie si les conditions d'inscription sont remplies et procède, le cas échéant, à l'inscription. A cet effet, elle
-est habilitée à requérir toute pièce justificative utile.
-2
-La Chambre peut déléguer cette compétence à son président.
-3
-Sa décision est sujette à recours, conformément à l'article 15.
-4
-L'inscription au registre est publiée dans la Feuille des avis officiels.
+
+Des examens d'avocat
+Conditions d'admission
+
+1 Pour être admis aux examens d'avocat, le stagiaire doit :
+
+a.
+
+être titulaire soit d'un bachelor universitaire en droit suisse et d'un master universitaire en droit
+suisse ou d'un master en droit jugé équivalent selon l'article 7 LLCA[A] , soit d'une licence en droit
+suisse ;
+
+b.
+
+avoir accompli le stage prévu à la section I du présent chapitre ;
+
+c.
+
+avoir suivi les cours de formation imposés par la Chambre du stage[D] et passé avec succès les
+éventuels examens y relatifs ;
+
+d.
+
+avoir rempli les autres conditions imposées par le Tribunal cantonal ou la Chambre du stage.
+
+2 Les conditions de l'article 8, alinéa 1 LLCA doivent être remplies.
+3 Le candidat dispose d'un délai de deux ans dès la fin de son stage pour se présenter aux examens
+
+d'avocat. En cas d'échec, il dispose d'un délai de dix-huit mois depuis la communication dudit échec
+pour se représenter.
+4 Après consultation de l'Université de Lausanne, le Tribunal cantonal détermine les titres donnant
+
+accès aux examens d'avocat.
+
+7
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+[D] Voir la directive sur la formation des avocats stagiaires (FAO 09.02.2016)
+
 Art. 33
-Exercice de la profession dans le canton par un avocat inscrit à un autre registre
-1
-L'avocat qui est inscrit au registre d'un autre canton, mais qui exerce une activité professionnelle dans le canton de Vaud,
-peut être requis de fournir, sur demande des autorités, une attestation du registre auquel il est inscrit et toute information
-relative à sa situation.
-2
-L'avocat qui est inscrit au registre d'un autre canton, mais qui dispose d'une adresse professionnelle dans le canton de
-Vaud, peut solliciter la mention de cette adresse dans une annexe au registre cantonal vaudois. Cette mention facultative est
-effectuée à titre d'information uniquement.
+
+Commission d'examens
+
+1 En fonction du nombre prévisible de candidats et de sessions d'examens, le Tribunal cantonal
+
+nomme pour deux ans les personnes susceptibles de fonctionner dans la commission d'examens.
+2 Pour chaque session, le président de la commission d'examens désigne, parmi les personnes
+
+mentionnées à l'alinéa 1, les membres de la commission, qui comprend au moins six membres, soit :
+-
+
+deux juges au Tribunal cantonal, dont le président ;
+
+-
+
+un magistrat de première instance ;
+
+-
+
+un professeur, maître d'enseignement, privat-docent ou chargé de cours à la Faculté de droit de
+l'Université de Lausanne proposé par le conseil de cette faculté ;
+
+-
+
+deux avocats inscrits au registre cantonal.
+
+3 Cette proportion doit dans la mesure du possible être respectée si la commission comprend plus que
+
+le nombre de membres minimum.
+
+4 La commission siège au complet lorsqu'elle approuve le rapport destiné à la Cour administrative. Elle
+
+peut siéger en délégation de deux membres au moins pour faire passer et apprécier les épreuves
+d'examens.
+5 Pour le surplus, la commission s'organise elle-même.
+
+6 Tous les membres de la commission sont rémunérés. Le Tribunal cantonal fixe le montant de cette
+
+rémunération.
+
 Art. 34
-Radiation du registre
-1
-Lorsque l'avocat ne remplit plus les conditions prescrites pour l'exercice de la profession selon l'article 8 de la loi fédérale
-A, la Chambre procède à la radiation du registre.
-2
-L'avocat est entendu.
-3
-Un avocat suppléant est désigné si nécessaire à l'avocat radié. L'article 64 est applicable.
 
-177.11
+Contenu des examens
 
-Avocats
+1 Les examens comprennent quatre épreuves écrites qui portent sur la rédaction d'actes de procédure
+
+ou de consultations juridiques et un examen oral.
+
+2 Après consultation de la Chambre du stage, le Tribunal cantonal édicte un règlement[E] déterminant
+
+l'organisation, le contenu, le mode d'appréciation des examens, ainsi que la finance d'inscription.
+[E] Règlement du 03.12.2002 pour les examens d'avocat (BLV 177.11.2)
 
 Art. 35
-Réinscription au registre
-1
-La réinscription au registre est subordonnée aux conditions de l'article 8 de la loi fédérale A. En particulier, si l'avocat a
-fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession, l'inscription au casier
-judiciaire doit être radiée (art. 8, al. 1, litt. b de la loi fédérale).
-2
-La réinscription est publiée dans la Feuille des avis officiels.
+
+Résultat des examens
+
+1 La commission adresse un rapport sur le résultat des examens à la Cour administrative du Tribunal
+
+cantonal, laquelle accorde ou refuse le brevet d'avocat.
+2 Un troisième échec est définitif.
+
+8
+
 Art. 36
-Empêchement d'exercer la profession
-1
-En cas d'empêchement majeur, d'absence prolongée, de maladie ou de décès, la sauvegarde des intérêts des clients et la
-conservation des dossiers doivent être confiées à un avocat suppléant.
-2
-L'avocat à suppléer, ou sa famille ou ses proches, désignent l'avocat suppléant et en informent la Chambre.
-3
-Si la suppléance n'est pas organisée conformément à l'alinéa ci-dessus, la Chambre y pourvoit d'office. L'article 64 est
-applicable par analogie.
 
-SECTION II
+Fraude
 
-REGISTRE CANTONAL DES AVOCATS-CONSEILS
+1 Le candidat qui influe ou tente d'influer de manière illicite sur le résultat des examens, notamment en
+
+utilisant des moyens non autorisés, est exclu de la session et considéré comme y ayant échoué.
+
+2 La Cour administrative du Tribunal cantonal peut, selon la gravité de la faute, exclure de manière
+
+définitive le candidat qui ne pourra plus se représenter aux examens.
+
+Chapitre IV
+
+De l'inscription au registre ou au tableau des avocats
+
+Section I
+
+Registre cantonal des avocats
 
 Art. 37
-Principe
-1
-L'avocat qui n'entend pas pratiquer la représentation en justice peut faire état de son titre à des fins professionnelles et
-exercer à titre indépendant une activité de conseil sous le titre d'avocat-conseil, pour autant qu'il remplisse les conditions de
-l'article 8 de la loi fédérale A.
+
+Tenue du registre
+
+1 La Chambre des avocats dresse et tient à jour le registre cantonal des avocats. Elle peut déléguer
+
+cette compétence à son président.
+
 Art. 38
-Inscription et tenue du registre
-1
-L'avocat-conseil qui a son adresse professionnelle principale dans le canton de Vaud doit requérir son inscription au
-registre cantonal des avocats-conseils.
-2
-La Chambre des avocats dresse et tient à jour le registre des avocats-conseils. Elle peut déléguer cette compétence à son
-président.
-3
-L'inscription est publiée dans la Feuille des avis officiels.
+
+Inscription
+
+a) Conditions
+
+1 Tout avocat titulaire d'un brevet d'avocat qui veut requérir son inscription au registre cantonal des
+
+avocats doit satisfaire aux conditions des articles 7, alinéas 1 et 2, et 8 LLCA[A] .
+
+2 Le Tribunal cantonal, sur préavis du département en charge des liens avec l'Ordre judiciaire[F] , dresse
+
+la liste des organisations reconnues d'utilité publique (art. 8, al. 2 LLCA).
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+[F]
+
+Voir l'organigramme de l'Etat de Vaud
+
 Art. 39
-Renvoi aux dispositions applicables aux avocats
-1
-Les dispositions de la présente loi sont applicables à l'avocat-conseil, à l'exception du devoir d'accepter des défenses
-d'office et des mandats d'assistance judiciaire et ceux relevant de la LAVI A.
 
-SECTION III
+b) Procédure
 
-TABLEAU DES AVOCATS RESSORTISSANTS DES ETATS MEMBRES DE L'UNION EUROPÉENNE OU DE
-L'ASSOCIATION EUROPÉENNE DE LIBRE-ÉCHANGE
+1 La Chambre des avocats vérifie si les conditions d'inscription sont remplies et procède, le cas
+
+échéant, à l'inscription. A cet effet, elle est habilitée à requérir toute pièce justificative utile.
+2 La Chambre peut déléguer cette compétence à son président.
+3 L'inscription au registre est publiée dans la Feuille des avis officiels.
 
 Art. 40
-Exercice permanent par des avocats des Etats membres de l'UE ou de l'AELE (art. 27 ss LLCA)
-1
-La Chambre des avocats dresse et tient à jour le tableau des avocats ressortissants des Etats membres de l'Union
-européenne (ci-après : UE) ou de l'Association européenne de libre-échange (ci-après : AELE) autorisés à pratiquer à titre
-permanent dans le canton, sous leur titre professionnel d'origine.
-2
-La Chambre vérifie si les conditions d'inscription sont réalisées et procède à l'inscription. A cet effet, elle est habilitée à
-requérir toute pièce justificative utile.
-3
-Elle peut déléguer ces compétences à son président.
-4
-L'inscription est publiée dans la Feuille des avis officiels.
+
+Radiation
+
+1 Lorsque l'avocat ne remplit plus les conditions prescrites pour l'exercice de la profession selon
+
+l'article 8 LLCA[A] , la Chambre des avocats procède d'office à la radiation du registre.
+
+2 Le recours dirigé contre une décision de radiation du registre n'a pas d'effet suspensif, sauf décision
+
+contraire de l'autorité de recours.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+9
+
+Section II
 Art. 41
 
-Inscription d'avocats des Etats membres de l'UE ou de l'AELE au registre cantonal des avocats
-(art. 30 ss LLCA)
-1
-L'avocat inscrit au tableau des avocats ressortissants des Etats membres de l'UE ou de l'AELE peut solliciter son
-inscription au registre cantonal des avocats aux conditions de l'article 30 de la loi fédérale A.
-2
-Le Tribunal cantonal détermine l'organisation et le contenu de l'épreuve d'aptitude prévue à l'article 31 de la loi fédérale.
-La commission d'examens prévue à l'article 27 fait passer l'épreuve d'aptitude.
-3
-Le cas échéant, cette commission d'examens procède à l'entretien de vérification au sens de l'article 32 de la loi fédérale.
+Registre cantonal des avocats-conseils
+Inscription et tenue du registre
+
+1 L'avocat-conseil qui a son adresse professionnelle principale dans le Canton de Vaud doit requérir son
+
+inscription au registre cantonal des avocats-conseils.
+
+2 L'inscription est subordonnée au respect de l'article 8 LLCA[A] .
+3 La Chambre des avocats dresse et tient à jour le registre des avocats-conseils. Elle peut déléguer
+
+cette compétence à son président.
+
+4 L'inscription est publiée dans la Feuille des avis officiels.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
 Art. 42
-Prestation de services par des avocats des Etats membres de l'UE ou de l'AELE (art. 21 ss LLCA)
-1
-L'avocat ressortissant d'un Etat membre de l'UE ou de l'AELE qui est dispensé de l'inscription au tableau des avocats des
-Etats membres de l'UE ou de l'AELE s'annonce à la Chambre et fournit toute information utile sur sa qualité d'avocat, ainsi
-que sur l'autorité de surveillance dont il dépend.
+
+Règles professionnelles
+
+1 Les articles 12, lettres a) à f) et h) à j), et 13 LLCA[A] sont applicables aux avocats-conseils.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Section III
+
 Art. 43
-Renvoi aux dispositions générales
-1
-Tout avocat ressortissant d'un Etat membre de l'UE ou de l'AELE qui exerce une activité dans le canton est soumis aux
-dispositions de la loi fédérale Aet de la présente loi.
 
-177.11
+Tableau des avocats ressortissants des Etats membres de
+l'Union européenne ou de l'Association européenne de libreéchange
+Exercice permanent par des avocats des Etats membres de l'UE ou de l'AELE (art.
+27 ss LLCA)
 
-L. profession d'avocat
+1 La Chambre des avocats dresse et tient à jour le tableau des avocats ressortissants des Etats
 
-SECTION IV
+membres de l'Union européenne (ci-après : UE) ou de l'Association européenne de libre-échange (ciaprès : AELE) autorisés à pratiquer à titre permanent dans le canton, sous leur titre professionnel
+d'origine.
+2 La Chambre des avocats vérifie si les conditions d'inscription sont réalisées et procède à l'inscription.
 
-AVOCATS RESSORTISSANTS D'ETATS NON MEMBRES DE L'UNION EUROPÉENNE OU DE
-L'ASSOCIATION EUROPÉENNE DE LIBRE-ÉCHANGE
+A cet effet, elle est habilitée à requérir toute pièce justificative utile.
+3 Elle peut déléguer ces compétences à son président.
+4 L'inscription est publiée dans la Feuille des avis officiels.
 
 Art. 44
+
+Inscription d'avocats des Etats membres de l'UE ou de l'AELE au registre cantonal
+des avocats (art. 30 ss LLCA)
+
+1 L'avocat inscrit au tableau des avocats ressortissants des Etats membres de l'UE ou de l'AELE peut
+
+solliciter son inscription au registre cantonal des avocats aux conditions de l'article 30 LLCA[A] .
+2 Le Tribunal cantonal détermine l'organisation et le contenu de l'épreuve d'aptitude prévue à
+
+l'article 31 LLCA. La commission d'examens ou une délégation de celle-ci fait passer l'épreuve
+d'aptitude.
+10
+
+3 Le Tribunal cantonal désigne la délégation de la commission d'examens chargée d'organiser et de
+
+conduire l'entretien de vérification au sens de l'article 32 LLCA.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Section IV
+Art. 45
+
+Avocats ressortissants d'Etats non membres de l'Union
+européenne ou de l'Association européenne de libre-échange
 Conditions pour exercer dans le canton
-1
-La Chambre des avocats peut autoriser un avocat ressortissant d'un Etat non membre de l'UE ou de l'AELE à plaider dans
-un cas spécial devant les juridictions vaudoises. Les articles 21 et suivants de la loi fédérale Asont applicables par analogie.
-2
-La Chambre peut déléguer cette compétence à son président.
-3
-L'avocat doit, en même temps qu'il présente sa requête, soumettre les pièces justifiant de sa qualité d'avocat et de son droit
-de plaider dans l'Etat où il exerce sa profession.
+
+1 La Chambre des avocats peut autoriser un avocat ressortissant d'un Etat non membre de l'UE ou de
+
+l'AELE à plaider dans un cas spécial devant les juridictions vaudoises. Les articles 21 et suivants
+LLCA[A] sont applicables par analogie.
+2 La Chambre peut déléguer cette compétence à son président.
+
+3 L'avocat doit, en même temps qu'il présente sa requête, soumettre les pièces justifiant de sa qualité
+
+d'avocat et de son droit de plaider dans l'Etat où il exerce sa profession.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
 
 Chapitre V
 
 Des honoraires de l'avocat
 
-Art. 45
-Principe
-1
-L'avocat a droit à des honoraires fixés en tenant compte du temps consacré à l'exécution du mandat, des difficultés et des
-délais d'exécution de celui-ci, de l'importance des intérêts en cause, du résultat obtenu et de son expérience.
-2
-Le Tribunal cantonal établit les principes applicables en matière d'honoraires dus à titre de dépens et en arrête le tarif A.
+Section I
+
+Principes
+
 Art. 46
 
-Droit aux honoraires et débours alloués par jugement
-a) principe
+Fixation
 
-1
+1 L'avocat a droit à des honoraires fixés en tenant compte du temps consacré à l'exécution du mandat,
 
-L'avocat a un droit personnel exclusif aux honoraires et débours qui sont alloués par le jugement ou l'arrêt à titre de
-dépens, sous réserve de règlement de compte avec son client.
+des difficultés et des délais d'exécution de celui-ci, de l'importance des intérêts en cause, du résultat
+obtenu et de son expérience.
+
 Art. 47
 
-b) pluralité d'avocats dans une même affaire
+Droit aux honoraires et débours alloués par jugement
 
-1
+1 L'avocat a un droit personnel exclusif aux honoraires et débours qui sont alloués par le jugement ou
 
-Lorsque plusieurs avocats se sont occupés de la même affaire, le montant total des dépens alloués est recouvré par celui
-qui a procédé en dernier lieu devant les tribunaux du canton, sous réserve de répartition en proportion des opérations
-effectuées par chacun d'eux.
+l'arrêt à titre de dépens, sous réserve de règlement de compte avec son client.
+
+2 Lorsque plusieurs avocats se sont occupés de la même affaire, le montant total des dépens alloués
+
+est recouvré par celui qui a procédé en dernier lieu devant les tribunaux du canton, sous réserve de
+répartition en proportion des opérations effectuées par chacun d'eux.
+
 Art. 48
-Contenu de la note d'honoraires
-1
-L'avocat remet à son client la note de ses honoraires et débours, conformément à l'article 12, litt. i de la loi fédérale A.
-Art. 49
+
 Cession des droits litigieux
-1
-Toute convention par laquelle l'avocat soumis à la présente loi se fait céder des droits litigieux à titre de rémunération
-complète ou partielle est nulle et de nul effet.
-Art. 50
+
+1 Toute convention par laquelle l'avocat soumis à la présente loi se fait céder des droits litigieux à titre
+
+de rémunération complète ou partielle est nulle et de nul effet.
+
+11
+
+Section II
+Art. 49
+
 Modération
-1
-Les décisions relatives à des contestations en matière de fixation d'honoraires et de débours dus par un client à son avocat
-ressortissent au président du tribunal ou au juge dont relève le litige. En cours de procès, ce magistrat transmet la requête de
-modération à un autre magistrat de même rang.
-2
-La note qui concerne une affaire n'ayant pas fait l'objet d'un litige est soumise au président de la Chambre.
-3
-L'avocat justifie ses opérations en produisant le dossier de l'affaire. Si ce dossier comprend des pièces strictement
-confidentielles, il peut demander au juge de prendre les mesures nécessaires pour la sauvegarde du caractère confidentiel de
-ces documents. Le client produit toutes les pièces que l'avocat lui a restituées ou qu'il a remises à un avocat ultérieurement
-consulté. Au besoin, l'autorité de modération se fait remettre les pièces par celui-ci.
-4
-L'autorité de modération statue sur dossier.
+Principe
+
+1 En cas de contestation relative à la note d'honoraires et de débours, l'avocat ou son client peuvent la
+
+soumettre à modération.
+
+2 La modération est ouverte :
+
+-
+
+lorsque la note a trait à une activité judiciaire, pour toutes les affaires portées devant une autorité
+judiciaire du canton ;
+
+-
+
+lorsque la note a trait à des activités extrajudiciaires, uniquement aux avocats inscrits au registre
+cantonal ;
+
+-
+
+lorsque la note a trait à l'activité judiciaire d'un avocat inscrit au registre cantonal devant une
+autorité judiciaire fédérale.
+
+Art. 50
+
+Autorité de modération
+
+1 L'autorité de modération est :
+
+-
+
+lorsqu'une procédure a été ouverte, le juge ou le procureur dont relève le litige. En cours de procès, ce
+magistrat transmet la requête de modération à un autre magistrat de même rang;
+
+-
+
+lorsqu'aucune procédure n'a été ouverte, ou qu'elle l'a été devant une autorité judiciaire fédérale, le
+président de la Chambre des avocats.
+
 Art. 51
-Recours 5
-1
-La décision de modération peut faire l'objet d'un recours à la Cour de modération, conformément à la loi d'organisation
-judiciaire A. Le délai de recours est de trente jours dès la notification de la décision et la procédure est fixée par la loi sur la
-procédure administrative B.
+
+Procédure
+
+1 L'avocat justifie ses opérations en produisant le dossier de l'affaire. Il est délié du secret
+
+professionnel dans la mesure nécessaire.
+
+2 Le client produit toutes les pièces en sa possession ou qu'il a remises à un avocat ultérieurement
+
+consulté.
+
+3 L'autorité de modération peut demander des observations écrites aux magistrats qui ont connu
+
+l'affaire.
+
+4 Elle peut également tenter une conciliation.
+5 Elle statue en principe sur pièces.
 
 Chapitre VI
-
-De la discipline
-
 Art. 52
-Police de l'audience
-1
-A l'audience, le tribunal veille à l'observation des règles professionnelles.
-2
-S'il y a lieu, le président rappelle l'avocat à l'ordre. Au besoin, le tribunal peut lui retirer la parole.
-3
-Le tribunal peut en outre lui adresser une réprimande. En cas de récidive et dans les cas graves, il le dénonce à la
-Chambre.
+
+Discipline
+
+Sanctions disciplinaires
+
+a) A l'encontre des avocats
+
+1 Les sanctions disciplinaires à l'encontre des avocats sont prévues par la LLCA[A] .
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+12
+
 Art. 53
-1
 
-Procédure disciplinaire
-a) ouverture
+b) A l'encontre des maîtres de stage
 
-Le président de la Chambre ouvre la procédure disciplinaire; il peut préalablement recueillir des renseignements
-complémentaires.
+1 L'avocat qui, en sa qualité de maître de stage, enfreint, soit intentionnellement, soit par négligence, la
 
-177.11
-
-Avocats
-
-2
-3
-
-La prescription est interrompue par l'ouverture de la procédure disciplinaire.
-En cas de plainte ou de dénonciation manifestement mal fondée, le président peut refuser d'y donner suite.
+présente loi ou ses dispositions d'application, ou compromet de toute autre manière la formation de
+son avocat stagiaire, peut se voir retirer l'autorisation de former des avocats stagiaires, à titre
+temporaire ou définitif.
 
 Art. 54
 
-b) audition préliminaire
+c) A l'encontre des avocats stagiaires
 
-1
+1 L'avocat stagiaire qui, soit intentionnellement, soit par négligence, commet une infraction à la
 
-Le président, ou un autre membre de la Chambre qu'il délègue, convoque les parties et les entend. Il tente de les concilier.
-A l'issue de cette audition ou après une instruction sommaire, le président rend une décision brièvement motivée de
-classement ou de renvoi devant la Chambre.
-3
-La décision de classement prise en application de l'alinéa précédent peut faire l'objet d'une réclamation auprès de la
-Chambre dans les dix jours dès sa notification.
-2
+présente loi ou à ses dipositions d'application, viole ses devoirs professionnels ou la promesse qu'il a
+solennisée est passible d'une peine disciplinaire.
+2 Les peines disciplinaires sont :
+
+a.
+
+l'avertissement ;
+
+b.
+
+une amende de 5'000 francs au plus ;
+
+c.
+
+l'interdiction temporaire d'effectuer un stage dans le Canton de Vaud pour une durée maximale de
+deux ans ;
+
+d.
+
+l'interdiction définitive d'effectuer un stage dans le Canton de Vaud.
 
 Art. 55
 
-c) saisie de la Chambre
+Procédure disciplinaire
 
-1
+a) Ouverture
 
-Lorsque la Chambre est saisie, elle peut, sans instruction complémentaire, prononcer une mesure disciplinaire qui
-n'excède pas l'avertissement, le blâme ou une amende jusqu'à cinq mille francs.
-2
-Les articles 60 et suivants sont alors applicables aux décisions rendues en vertu de l'alinéa précédent.
+1 Le président de la Chambre des avocats ouvre la procédure disciplinaire d'office ou sur requête.
+2 Le président peut refuser de donner suite à une dénonciation manifestement mal fondée.
+3 Dans les autres cas, il ouvre l'enquête disciplinaire et désigne un membre de la Chambre ou un expert
+
+en qualité d'enquêteur.
+
 Art. 56
 
-d) retrait provisoire de l'autorisation de pratiquer
+b) Suspension de l'instruction
 
-1
+1 L'instruction peut être suspendue jusqu'à droit connu sur une action judiciaire.
+2 La prescription relative ne court pas durant la suspension.
 
-Conformément à l'article 17, alinéa 3 de la loi fédérale A, la Chambre peut retirer provisoirement l'autorisation de
-pratiquer.
-2
-Un suppléant est désigné, conformément à l'article 64.
 Art. 57
 
-e) suspension de l'instruction
+c) Procédure d'enquête
 
-1
+1 L'enquêteur tente la conciliation.
+2 Il entend l'avocat ou l'avocat stagiaire et le dénonciateur.
+3 Il peut procéder à d'autres opérations d'instruction. Il en informe le président de la Chambre.
 
-L'instruction peut, selon les circonstances et sous réserve d'urgence, être suspendue jusqu'à droit connu sur une action
-judiciaire.
-2
-La faculté de prononcer une sanction disciplinaire subsiste, quelle que soit l'issue de l'action pénale ou civile.
-3
-La prescription relative ne court pas durant la suspension.
 Art. 58
 
-f) procédure d'enquête
+d) Procédure devant la Chambre
 
-1
+1 Une fois l'enquête terminée, l'enquêteur transmet son rapport à la Chambre des avocats.
+2 Ce rapport est soumis à l'avocat ou à l'avocat stagiaire visé pour déterminations.
 
-Le président de la Chambre ou un membre qu'il délègue procède à l'instruction.
-L'enquête est contradictoire; les parties sont entendues. Elles peuvent être assistées.
-3
-Les parties ont le droit de prendre connaissance du dossier dans la mesure qui les concerne. L'avocat intimé peut présenter
-ses explications par écrit dans le délai imparti.
-4
-Le président de la Chambre ou le membre délégué décide s'il y a lieu à réplique, l'avocat intimé pouvant alors dupliquer.
-5
-Le président de la Chambre ou le membre délégué décide des preuves à administrer et peut procéder à toutes auditions
-jugées utiles; procès-verbal en est tenu.
-6
-Le concours d'experts peut être requis.
-2
+13
+
+3 Celle-ci siège en séance plénière. En principe, les séances ne sont pas publiques.
+4 La Chambre des avocats peut auditionner le dénonciateur et l'avocat ou l'avocat stagiaire, et ordonner
+
+des mesures d'instruction complémentaire.
+
+5 Elle délibère et statue à huis clos à la majorité des voix.
 
 Art. 59
 
-g) procédure à l'issue de l'enquête
+e) Emolument et frais d'enquête
 
-1
+1 La Chambre des avocats peut mettre un émolument de cent à cinq mille francs ainsi que les frais
 
-L'enquête étant terminée, la Chambre siège en séance plénière. Les parties et les témoins sont convoqués et entendus. Le
-président peut ordonner le huis-clos si des circonstances particulières le justifient.
-2
-La Chambre peut ordonner un complément d'enquête.
-3
-La Chambre délibère et statue à huis clos à la majorité des voix.
-4
-La décision disciplinaire est motivée en fait et en droit.
-5
-Elle est notifiée à l'avocat dans toute sa teneur et aux autres parties dans la mesure où elle les concerne.
+d'enquête en tout ou partie à la charge de l'avocat ou de l'avocat stagiaire lorsqu'une peine disciplinaire
+est prononcée contre lui ou lorsque, à défaut de sanction, il a provoqué ou compliqué l'enquête par son
+attitude.
+2 Elle peut mettre les mêmes frais et émoluments à la charge du dénonciateur en cas de dénonciation
+
+abusive.
+
 Art. 60
 
-h) recours
+f) Publication et notification
 
-1
+1 La Chambre des avocats peut, si les circonstances le justifient, notifier la décision au dénonciateur.
+2 Les décisions portant sur l'interdiction temporaire ou définitive de pratiquer et la désignation de
 
-La décision peut faire l'objet d'un recours, conformément à l'article 15.
-Ont qualité pour recourir l'avocat concerné par la décision disciplinaire et toute personne qui a un intérêt digne de
-protection à ce que la décision soit annulée ou modifiée.
-2
+l'avocat suppléant sont publiées dans la Feuille des avis officiels.
 
 Art. 61
 
-i) émoluments et frais d'enquête
+Extinction de l'action disciplinaire
 
-1
+1 L'action disciplinaire s'éteint :
 
-Un émolument de cent à cinq mille francs ainsi que les frais d'enquête peuvent être mis en tout ou partie, par la Chambre,
-à la charge de l'avocat lorsqu'une peine disciplinaire est prononcée contre lui ou lorsque, à défaut de sanction, il a provoqué
-ou compliqué l'enquête par son attitude.
-2
-Les frais en tout ou partie et un émolument de cent à cinq mille francs peuvent être mis à la charge du plaignant ou du
-dénonciateur en cas de plainte abusive.
-3
-Dans les autres cas, les frais sont laissés à la charge de l'Etat.
+-
+
+par la prescription (art. 19 LLCA[A] ) ;
+
+-
+
+avec le décès de l'avocat ou de l'avocat stagiaire mis en cause.
+
+2 L'article 19 LLCA est applicable à la prescription de l'action disciplinaire à l'encontre des avocats
+
+stagiaires et des maîtres de stage.
+
+[A] Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+
+Chapitre VII
 Art. 62
-1
 
-j) révision
+Suppléance
 
-La décision prononçant une peine disciplinaire est sujette en tout temps à révision lorsque des faits importants ou des
-moyens de preuves sérieux, dont l'autorité disciplinaire n'avait pas connaissance, viennent à être invoqués.
+Cas de suppléance
 
-177.11
+1 La Chambre des avocats désigne un suppléant à l'avocat :
 
-L. profession d'avocat
+-
 
-2
+qui fait l'objet d'une interdiction temporaire ou définitive de pratiquer ;
 
-Le droit de demander la révision appartient à l'avocat ou, en cas de décès, à sa famille ou à ses proches. L'effet suspensif
-peut être ordonné.
-3
-La Chambre examine la demande; elle statue par une décision motivée.
+-
+
+qui est décédé, radié ou durablement empêché de pratiquer, lorsque la sauvegarde des intérêts des
+clients l'exige.
+
 Art. 63
-1
 
-k) extinction de la poursuite disciplinaire
+Missions de l'avocat suppléant
 
-La poursuite disciplinaire est éteinte :
-– par la prescription, conformément à l'article 19 de la loi fédérale A;
-– par le décès.
+1 L'avocat suppléant doit effectuer toutes les opérations nécessaires à la sauvegarde des intérêts des
+
+clients.
+
+14
+
+2 Il doit veiller à la conservation des dossiers de l'avocat suppléé.
+3 La Chambre peut confier d'autres missions à l'avocat suppléant.
 
 Art. 64
 
-l) suppléance
+Rémunération de l'avocat suppléant
 
-1
+1 L'avocat suppléé ou ses ayants droit indemnisent l'avocat suppléant et supportent les autres frais de
 
-En cas de retrait provisoire ou définitif du droit de pratiquer, la sauvegarde des intérêts des clients et la conservation des
-dossiers doivent être assurées par un avocat suppléant.
-2
-L'avocat suppléant est désigné par la Chambre. L'avocat à suppléer, ou sa famille ou ses proches, peuvent lui soumettre
-des propositions.
-3
-L'avocat suppléant est indemnisé par l'avocat suppléé ou par ses ayants droit ou, à leur défaut, par l'Etat.
+la suppléance.
+
+2 Lorsque l'avocat suppléé ou ses ayants droit font défaut, l'indemnité est versée par l'Etat.
+3 En cas de divergence au sujet de l'indemnité due à l'avocat suppléant, ou lorsqu'elle doit être versée
+
+par l'Etat, la Chambre en fixe le montant.
+
+Chapitre VIII
 Art. 65
-1
 
-m) publication
+Voies de droit
 
-La décision du retrait du droit de pratiquer et la désignation de l'avocat suppléant peuvent être publiées.
+Recours
 
-Chapitre VII
+1 Les décisions rendues en application de la présente loi peuvent faire l'objet d'un recours auprès du
 
-Dispositions finales et transitoires
+Tribunal cantonal.
 
+2 Le recours s'exerce conformément à la loi sur la procédure administrative[G] .
+
+[G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Chapitre IX
 Art. 66
-Abrogation
-1
-La loi du 22 novembre 1944 sur le Barreau est abrogée.
-Art. 67
-Dispositions transitoires
-1
-Les avocats et avocats-conseils inscrits sur les Tableaux conformément à la loi du 22 novembre 1944 sur le Barreau
-disposent d'un délai de trois mois, dès l'entrée en vigueur de la présente loi, pour solliciter la confirmation de leur
-inscription au nouveau registre cantonal qui les concerne.
-2
-Passé ce délai, les inscriptions dont la confirmation n'a pas été sollicitée, seront radiées d'office.
-Art. 68
-Entrée en vigueur
-1
-Le chapitre IV, sections 3 et 4 de la présente loi n'entre en vigueur que si les dispositions correspondantes de la loi
-fédérale entrent en vigueur A.
-2
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et la mettra en vigueur par voie d'arrêté.
-Entrée en vigueur : 01.01.2003
 
-en vigueur
-Etat au 01.01.2011
+Dispositions transitoires et finales
 
-Tableau des modifications ( LPAv )
+Disposition transitoire
 
-177.11
+1 Les conditions d'admission aux examens posées par l'article 26 de la loi du 24 septembre 2002 sur la
 
-Loi sur la profession d'avocat (LPAv)
-du 24.09.2002
+profession d'avocat[H] demeurent applicables aux candidats qui adressent leur demande d'admission
+au plus tard une année après l'entrée en vigueur de la présente loi ou une nouvelle demande
+d'admission après un échec.
 
-(RA/FAO 2002 420)
+2 Pour les personnes qui ont terminé leur stage à l'entrée en vigueur de la présente loi, le délai de deux
 
-ev le 01.01.2003
+ans prévu à l'article 32, alinéa 3 commence à courir à la date d'entrée en vigueur de la présente loi.
+3 Pour les personnes qui ont déjà échoué à une ou deux reprises aux examens d'avocat, le délai
 
-EMPL :
-03.09.2002 am 2511
+de 18 mois prévu à l'article 32, alinéa 3 commence à courir à la date d'entrée en vigueur de la présente
+loi. En cas de nouvel échec, si une nouvelle tentative est possible conformément à l'alinéa 3, le
+candidat dispose à nouveau d'un délai de 18 mois dès la communication de l'échec pour se présenter à
+nouveau.
+4 Les avocats qui, au jour de l'entrée en vigueur de la présente loi, forment des stagiaires, peuvent en
 
-1er débat :
-03.09.2002 am 2546, 2555,
-pm 2596, 2612
+achever la formation même s'ils ne remplissent pas les conditions prévues par l'article 22,
+alinéas 1 et 3 relatives à la durée de pratique et au nombre de stagiaires autorisés. Il en va de
+même pour les avocats qui ont signé un contrat de stage avant l'entrée en vigueur de la présente loi et
+pour autant que l'entrée en stage s'effectue dans le délai d'une année.
+[H] L’article 26 de la loi du 24.09.2002 sur la profession d’avocat dispose :
 
-2ème débat :
-18.09.2002 pm 3169, 3186,
-3196
-
-3ème débat :
-24.09.2002 am 3400, 3407
-
-177.11-01
-
-modif. en
-bloc le 21.03.2006
-
-(RA/FAO 21.04.2006)
-
-ev le 01.07.2006
-
-EMPL :
-07.03.2006 pm 8432
-
-1er débat :
-07.03.2006 pm 8432
-
-2ème débat :
-21.03.2006 pm 9271
-
-Art.
-9
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-3
-
-177.11-02
-
-modif. en
-bloc le 04.07.2006
-
-EMPL :
-20.06.2006 am 1349
-Art.
-8
-
-Alinéa(s)
-1
-
-8
-
-2
-
-177.11-03
-
-(RA/FAO 25.07.2006)
-
-(RA/FAO 2002 420)
-
-(RA/FAO 16.06.2006)
-
-historique
-
-ev le 01.01.2007
-
-(RA/FAO 10.10.2006)
-
-1er débat :
-2ème débat :
-20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
-En vigueur le
-
-modif. en
-bloc le 12.06.2007
-
-Etat
-Modification
-
-historique
-
-Abrogation
-
-historique
-
-(RA/FAO 29.06.2007)
-
-ev le 01.01.2008
-
-(RA/FAO 21.08.2007)
-Actes liés
-
-Art.
-27
-
-Alinéa(s)
-2
-
-177.11-04
-
-En vigueur le
-
-Etat
-Modification
-
-modif. diff. le 19.06.2007 (RA/FAO 03.07.2007)
-
-historique
-
-ev le 01.09.2007
-
-(RA/FAO 21.08.2007)
-
-1er débat :
-EMPL :
-TOME Mai-juin 2007 Grand
-Législature 2002-2007,
-TOME Mai-juin 2007 Conseil Conseil 439
-d'Etat 548
-
-2ème débat :
-TOME Mai-juin 2007 Grand
-Conseil 546
-
-Art.
-9
-
-Alinéa(s)
-6
-
-Etat
-Introduction
-
-historique
-
-17
-
-1
-
-Modification
-
-historique
-
-18
-
-1
-
-Modification
-
-historique
-
-19
-
-2
-
-Modification
-
-historique
-
-26
-
-1 a-c,2
-
-Modification
-
-historique
-
-26
-
-2bis,4
-
-Introduction
-
-historique
-
-27
-
-4
-
-01.01.2008
-
-Modification
-
-historique
-
-28
-
-1
-
-01.01.2008
-
-Modification
-
-historique
-
-31
-
-1
-
-Modification
-
-historique
-
-177.11-05
-
-En vigueur le
-
-modif. en
-bloc le 28.10.2008
-
-(RA/FAO 11.11.2008)
-
-Actes liés
-
-ev le 01.01.2009
-
-(RA/FAO 30.12.2008)
-Actes liés
-
-Art.
 15
 
-Alinéa(s)
-1
+Conditions d'admission aux examens
+Pour être admis aux examens d'avocat, le stagiaire doit :
+a. être titulaire soit d'un bachelor universitaire en droit suisse et d’un master universitaire en droit
+suisse ou d'un master en droit jugé équivalent selon l'article 7 LLCA, soit d’une licence en droit
+suisse ;
+b. avoir été inscrit au tableau des avocats stagiaires et exercé le barreau deux ans au moins sous
+la direction d'un avocat habilité à former des stagiaires et produire une attestation de sa part
+certifiant ce qui précède. L’article 21, alinéa 2 est réservé ;
+c. produire trois attestations de plaidoirie jugée suffisante délivrées par les autorités
+juridictionnelles du canton.
+Les conditions de l'article 8, alinéa 1 de la loi fédérale doivent être remplies.
+Après consultation de la Chambre des avocats, le Tribunal cantonal peut en outre subordonner
+l’admission aux examens à la fréquentation de cours spécifiques liés à l’exercice de la profession.
+Le candidat adresse au Tribunal cantonal une demande d'admission, en produisant les
+documents nécessaires.
 
-29
-
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-51
-
-1
-
-177.11-06
-
-Modification
-
-modif. en
-bloc le 19.05.2009
-
-(RA/FAO 16.06.2009)
-
-historique
-
-ev le 31.12.2010
-
-(RA/FAO 27.04.2010)
-Actes liés
-
-Art.
-22
-
-Alinéa(s)
-1
-
-22
-
-2
-
-177.11-07
-
-En vigueur le
-
-modif. en
-bloc le 16.12.2009
-
-Etat
-Abrogation
-
-historique
-
-Modification
-
-historique
-
-(RA/FAO 26.01.2010)
-
-ev le 01.01.2011
-
-(RA/FAO 27.04.2010)
-Actes liés
-
-Les modiﬁcations 6 et 7 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
-sont mentionnées.
-Art.
-2
-
-Alinéa(s)
-t,1
-
-2
-
-2,4
-
-En vigueur le
-
-Etat
-Modification
-
-historique
+Art. 67
 
 Abrogation
 
-historique
-
-3
-
-Abrogation
-
-historique
-
-18
-
-Modification
-
-historique
-
-Tableau des commentaires (LPAv)
-
-177.11
-
-en vigueur
-
-lien vers acte en vigueur
-
-Loi sur la profession d'avocat (LPAv)
-du 24.09.2002
-
-Préambule
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
-Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire (RSV 173.01)
-Comm. B : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
-
-Art. 8
-
-lien vers article
-
-Comm. A : Loi du 18.11.1969 sur les contraventions (RSV 312.11)
-Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Règlement du 19.02.2008 sur les émoluments perçus par la Chambre des avocats ou son
-président, par délégation ( RSV 177.11.4)
-
-Art. 15
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 17
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
-
-Art. 26
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 28
-
-lien vers article
-
-Comm. A : Règlement du 03.12.2002 pour les examens d'avocat (RSV 177.11.2)
-
-Art. 29
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 31
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-Comm. B : Actuellement Département des finances et des relations extérieures
-
-Art. 34
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 35
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 37
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 39
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.03.2007 sur l'aide aux victimes d'infractions (RS 312.5)
-
-Art. 41
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 43
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 44
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 45
-
-lien vers article
-
-Comm. A : Tarif du 17.06.1986 des honoraires d'avocat dus à titre de dépens ( RSV 177.11.3). Abrogé par
-tarif du 23.11.2010 des dépens en matière civile (RSV 270.11.6)
-
-Art. 48
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 51
-
-lien vers article
-
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
-Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 56
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
-
-Art. 63
-
-lien vers article
-
-Comm. A : Loi fédérale du 23.06.2000 sur la libre circulation des avocats (RS 935.61)
+1 La loi du 24 septembre 2002 sur la profession d'avocat est abrogée.
 
 Art. 68
 
-lien vers article
+Exécution
 
-Comm. A : Celles-ci sont entré en vigueur au 01.01.2007 (RO 2006 438)
+1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à
+
+l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
+en vigueur.
+
+16
