@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/127563/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/127567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé publique et de
 la prévoyance sociale (Ordonnance d'organisation SAP, OO SAP)
-du 29.11.2000 (état au 01.12.2015)
+du 29.11.2000 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur
@@ -55,9 +55,9 @@ RSB 152.01
 * Tableaux des modifications à la fin du document
 01-1
 
-2
-
 152.221.121
+
+2
 
 2 Structure
 Art. 2
@@ -108,8 +108,8 @@ Centre de pédagogie spécialisée Landorf Köniz – Schlössli Kehrsatz
 (CPSKK).
 3
 L’est également la Commission cantonale d’éthique de la recherche (CCER
-Berne) instituée par l’ordonnance du 20 août 2014 sur la Commission cantonale
-d’éthique de la recherche (OCCER)1). *
+Berne) instituée par l’ordonnance du 20 août 2014 sur la Commission
+cantonale d’éthique de la recherche (OCCER)1). *
 
 1)
 
@@ -173,9 +173,9 @@ décisions du ressort de celle-ci, pour autant que la compétence de décision
 n'ait pas été déléguée au Secrétariat général, à un office ou à une autre unité
 administrative par la législation ou le règlement de la Direction.
 
-4
-
 152.221.121
+
+4
 
 2
 
@@ -205,9 +205,9 @@ Secrétaire général ou secrétaire générale, chefs ou cheffes
 d'office
 1
 Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d'office
-veillent à l'accomplissement des tâches attribuées à leur unité administrative. Ils
-collaborent dans la mesure requise avec les autres unités administratives de la
-Direction et de l'administration ainsi qu'avec les services externes à celle-ci.
+veillent à l'accomplissement des tâches attribuées à leur unité administrative.
+Ils collaborent dans la mesure requise avec les autres unités administratives de
+la Direction et de l'administration ainsi qu'avec les services externes à celle-ci.
 2
 
 Ils fixent par écrit les tâches, les compétences et les responsabilités de leurs
@@ -256,9 +256,9 @@ parlementaires, s'occupe de la préparation des affaires parlementaires et
 veille à l'exécution des motions et des postulats adoptés par le Grand
 Conseil;
 …
-coordonne avec les autres Directions les efforts déployés dans le domaine
-sanitaire et social, pourvoit à la représentation du canton au sein des
-organes de coordination intercantonaux de la santé publique et de la
+coordonne avec les autres Directions les efforts déployés dans le
+domaine sanitaire et social, pourvoit à la représentation du canton au sein
+des organes de coordination intercantonaux de la santé publique et de la
 prévoyance sociale et assure la liaison avec les autorités fédérales.
 
 e
@@ -275,6 +275,7 @@ Art. 8
 1
 Le Secrétariat général
 a
+
 b
 c
 d*
@@ -285,7 +286,8 @@ h
 
 pourvoit, par le biais de sa coordination et de son assistance, à la
 planification, à l'exécution, au controlling et à l'information dans tout ce qui
-touche aux tâches (objectifs et mesures) et aux ressources de la Direction;
+touche aux tâches (objectifs et mesures) et aux ressources de la
+Direction;
 gère les finances et la comptabilité de la Direction;
 s'occupe du personnel de la Direction, y compris de la nomination des
 représentants et représentantes cantonaux et des membres de
@@ -301,11 +303,10 @@ gère les autres services centraux, tels que l'enregistrement, le tri et la
 distribution du courrier, la messagerie, la reprographie, les fournitures,
 l'intendance et les services techniques;
 
-6
-
 152.221.121
-
 i*
+
+6
 
 organise le relevé des statistiques fédérales obligatoires des
 établissements de santé, encadre l'élaboration des rapports en matière
@@ -332,8 +333,8 @@ e
 est compétent pour la préparation et la mise en œuvre de la stratégie de
 propriétaire selon les articles 94 et 95 de l'ordonnance du 30 novembre
 2005 sur les soins hospitaliers (OSH)1);
-traite toutes les affaires qui ne relèvent de la compétence d'aucun office de
-la Direction ou les attribue à un office déterminé.2)
+traite toutes les affaires qui ne relèvent de la compétence d'aucun office
+de la Direction ou les attribue à un office déterminé. 2)
 
 Art. 10
 Office juridique (OJ SAP)
@@ -428,8 +429,8 @@ la conclusion de contrats de prestations avec les fournisseurs de
 prestations et l’octroi aux communes d’autorisations d’admission à la
 compensation des charges des dépenses découlant des prestations de
 l’aide sociale institutionnelle,
-l’octroi d’autorisations et la surveillance des fournisseurs de prestations de
-l’aide sociale institutionnelle,
+l’octroi d’autorisations et la surveillance des fournisseurs de prestations
+de l’aide sociale institutionnelle,
 la surveillance des professions soignantes,
 l’exécution de la législation fédérale sur l’assurance-maladie,
 la préparation et l’exécution des accords intercantonaux sur la rétribution
@@ -442,9 +443,9 @@ de personnel.
 Ancienne lettre e
 Ancienne lettre f
 
-8
-
 152.221.121
+
+8
 
 m * la garantie de la disponibilité des places nécessaires à l’exécution du
 placement à des fins d’assistance dans des institutions et foyers
@@ -486,8 +487,8 @@ la mise en place d'un système de financement efficace et économique,
 l'élaboration des bases de données nécessaires au pilotage ainsi qu'à la
 planification et la gestion d'un système de controlling,
 l’octroi de subventions de construction et d’exploitation aux fournisseurs
-de prestations d’aide sociale institutionnelle et le contrôle de l’utilisation de
-ces subventions sur le plan de la légalité et de l’économicité,
+de prestations d’aide sociale institutionnelle et le contrôle de l’utilisation
+de ces subventions sur le plan de la légalité et de l’économicité,
 la conclusion de contrats de prestations avec des fournisseurs de
 prestations et l’octroi aux communes d’autorisations d’admission à la
 compensation des charges des dépenses découlant des prestations de
@@ -520,8 +521,8 @@ admission à la compensation des charges, l’exécution de la compensation
 des charges, les paiements compensatoires découlant de la loi du 1er
 février 2012 sur la protection de l’enfant et de l’adulte (LPEA) 2) et la
 fixation des contributions des biens de bourgeoisie,
-m * l’octroi d’autorisations et la surveillance des fournisseurs de prestations de
-l’aide sociale institutionnelle,
+m * l’octroi d’autorisations et la surveillance des fournisseurs de prestations
+de l’aide sociale institutionnelle,
 n * l'exécution de la législation fédérale sur l'assurance-maladie,
 o * la préparation et l'exécution des accords intercantonaux sur la rétribution
 des prestations réciproques,
@@ -552,8 +553,8 @@ g
 2)
 3)
 
-la conception et la mise en œuvre de la planification des soins, incluant les
-prestations de formation et de perfectionnement,
+la conception et la mise en œuvre de la planification des soins, incluant
+les prestations de formation et de perfectionnement,
 l'élaboration des contrats conclus avec les fournisseurs de prestations,
 l'examen et le suivi des projets d'investissement,
 la fixation du montant des rétributions des prestations convenues et des
@@ -568,21 +569,19 @@ Ancienne lettre i
 RSB 213.316
 Ancienne lettre p
 
-10
-
 152.221.121
-
 h
 i*
 k
+l*
+
+10
 
 l'exécution de la loi fédérale sur l'assurance-maladie,
 les autorisations,
 la préparation et l'exécution, dans son domaine de spécialité, des accords
 intercantonaux sur la rétribution des prestations réciproques,
 les conseils et l'information aux fournisseurs de prestations.
-
-l*
 
 Art. 14
 Office du pharmacien cantonal (OPHC)
@@ -661,16 +660,16 @@ k * l'octroi d'autorisations au sens de l'article 8 de la loi fédérale du 18
 décembre 1998 sur la procréation médicalement assistée (LPMA) 2) et
 l'exécution des autres tâches dévolues par cette loi à l'autorité cantonale
 délivrant les autorisations,
-l * la reconnaissance de la formation de logopédiste au sens de l'article 50 de
-l'ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal) 3),
+l * la reconnaissance de la formation de logopédiste au sens de l'article 50
+de l'ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)3),
 m * les autorisations dans son domaine,
 n * l’exécution de l’article 119 du Code pénal suisse du 21 décembre 1937
 (CP)4),
 o * la libération du secret professionnel au sens de l'article 8, alinéa 2 et du
 devoir de discrétion au sens de l'article 27, alinéa 2 de la loi du 2
 décembre 1984 sur la santé publique (LSP)5),
-p * la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de la
-loi fédérale du 17 décembre 2004 sur les conditions et la procédure
+p * la réception des annonces effectuées en vertu de l’article 10, alinéa 2 de
+la loi fédérale du 17 décembre 2004 sur les conditions et la procédure
 régissant la stérilisation de personnes (loi sur la stérilisation) 6).
 3
 …*
@@ -698,9 +697,9 @@ RS 311.0
 RSB 811.01
 RS 211.111.1
 
-12
-
 152.221.121
+
+12
 
 2
 
@@ -713,12 +712,12 @@ y relatives. *
 Il est en particulier compétent pour
 
 a*
-
 b*
 c*
 d*
 
 e
+f*
 
 1)
 2)
@@ -728,65 +727,63 @@ e
 6)
 7)
 8)
+9)
 
-l’exécution du contrôle des denrées alimentaires et de l'eau potable, de
-l'ordonnance fédérale du 23 novembre 2005 sur la production primaire
-(OPPr)2), de l'ordonnance du DFE du 23 novembre 2005 concernant
-l'hygiène dans la production primaire (OHyPPr) 3), de l'ordonnance du DFE
-du 23 novembre 2005 réglant l'hygiène dans la production laitière
-(OHyPL)4) ainsi que du contrôle des objets usuels dans les limites fixées
-par la législation sur les denrées alimentaires,
+l’exécution de la législation fédérale sur les denrées alimentaires, y
+compris dans les domaines de la production primaire de denrées
+alimentaires végétales, de l’eau potable et des objets usuels,
 l'exécution de la législation fédérale sur les produits chimiques
 conformément aux dispositions de l'ordonnance du 24 mai 2006 portant
-introduction à la loi fédérale sur les produits chimiques (OiLChim) 5),
+introduction à la loi fédérale sur les produits chimiques (OiLChim) 2),
 le contrôle de l'hygiène de l'eau conformément à l'ordonnance du 12
-janvier 1985 concernant les bains et les piscines6),
+janvier 1985 concernant les bains et les piscines3),
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
 contre les accidents majeurs (ordonnance sur les accidents majeurs,
-OPAM)7) conformément aux dispositions de l'ordonnance du 22 septembre
-1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs
-(OiOPAM)8),
+OPAM)4) conformément aux dispositions de l'ordonnance du 22
+septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents
+majeurs (OiOPAM)5),
 l'exécution de la législation sur la radioprotection, pour autant qu'elle ne
 relève pas de la Confédération,
+l’exécution de l’ordonnance du 5 juillet 2000 sur les emballages pour
+boissons (OEB)6), de l’ordonnance du 15 juin 2001 sur les conseillers à la
+sécurité pour le transport de marchandises dangereuses par route, par
+rail ou par voie navigable (ordonnance sur les conseillers à la sécurité,
+OCS)7), de l’ordonnance du 25 août 1999 sur l’utilisation des organismes
+en milieu confiné (ordonnance sur l’utilisation confinée, OUC) 8) ainsi que
+de l’ordonnance du 10 septembre 2008 sur l’utilisation d’organismes dans
+l’environnement (ordonnance sur la dissémination dans l’environnement,
+ODE)9),
 
 RS 814.01
-RS 916.020
-RS 916.020.1
-RS 916.351.021.1
 RSB 813.151
 RSB 815.171
 RS 814.012
 RSB 820.131
+RS 814.621
+RS 741.622
+RS 814.912
+RS 814.911
 
 13
 
 152.221.121
 
-f*
+g*
 
-l’exécution de l’ordonnance du 5 juillet 2000 sur les emballages pour
-boissons (OEB)1), de l’ordonnance du 15 juin 2001 sur les conseillers à la
-sécurité pour le transport de marchandises dangereuses par route, par rail
-ou par voie navigable (ordonnance sur les conseillers à la sécurité,
-OCS)2), de l’ordonnance du 25 août 1999 sur l’utilisation des organismes
-en milieu confiné (ordonnance sur l’utilisation confinée, OUC) 3) ainsi que
-de l’ordonnance du 10 septembre 2008 sur l’utilisation d’organismes dans
-l’environnement (ordonnance sur la dissémination dans l’environnement,
-ODE)4),
-g * l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
+l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
 déclaration de produits agricoles issus de modes de production interdits
-en Suisse (ordonnance agricole sur la déclaration, OAgrD) 5) ainsi que pour
-le contrôle du commerce des vins des vignerons-encaveurs et des
+en Suisse (ordonnance agricole sur la déclaration, OAgrD) 1) ainsi que
+pour le contrôle du commerce des vins des vignerons-encaveurs et des
 vigneronnes-encaveuses conformément aux dispositions de l'ordonnance
-du 29 mai 1996 sur la viticulture (OVit)6),
+du 29 mai 1996 sur la viticulture (OVit)2),
 h * l'exécution de la surveillance du marché en vertu de l'ordonnance du 10
-janvier 2001 sur la mise en circulation des engrais 7),
+janvier 2001 sur la mise en circulation des engrais 3),
 i* …
 k
-les autorisations relevant de son domaine.8)
+les autorisations relevant de son domaine.4)
 4
 Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme
-fédéral de chimiste pour l'analyse des denrées alimentaires. 9)
+fédéral de chimiste pour l'analyse des denrées alimentaires. 5)
 Art. 17 *
 Institutions psychiatriques cantonales *
 1
@@ -802,34 +799,10 @@ directeur ou la directrice de la santé publique et de la prévoyance sociale. *
 L'organisation et les compétences internes sont définies par les institutions
 psychiatriques cantonales dans un règlement devant être approuvé par le
 directeur ou la directrice de la santé publique et de la prévoyance sociale. *
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-
-RS 814.621
-RS 741.622
-RS 814.912
-RS 814.911
-RS 916.51
-RSB 916.141.111
-RS 916.171
-Ancienne lettre i
-Ancien alinéa 3
-
-14
-
-152.221.121
-
 4
 
 Sont réservées les prescriptions de l’ordonnance du 18 décembre 2013 sur le
-conseil transitoire des Services psychiatriques universitaires de Berne 10) ainsi
+conseil transitoire des Services psychiatriques universitaires de Berne 6) ainsi
 que les dispositions dérogatoires de la législation sur l’Université pour toutes
 les tâches universitaires déléguées aux institutions psychiatriques. *
 Art. 18 *
@@ -842,15 +815,32 @@ Institutions pédagogiques et socio-pédagogiques *
 Les institutions pédagogiques et socio-pédagogiques de la Direction de la
 santé publique et de la prévoyance sociale *
 a
+1)
+2)
+3)
+4)
+5)
+6)
+
+remplissent le mandat de prestations qui leur a été attribué;
+RS 916.51
+RSB 916.141.111
+RS 916.171
+Ancienne lettre i
+Ancien alinéa 3
+RSB 812.51
+
+152.221.121
 b
 
 c*
 
-remplissent le mandat de prestations qui leur a été attribué;
+14
+
 fixent leur organisation et les domaines de compétence de leurs secteurs,
-groupes et services dans un règlement interne et un organigramme devant
-être approuvés par le directeur ou la directrice de la santé publique et de
-la prévoyance sociale;
+groupes et services dans un règlement interne et un organigramme
+devant être approuvés par le directeur ou la directrice de la santé
+publique et de la prévoyance sociale;
 sont dirigés par un directeur ou une directrice, dont la suppléance est
 définie par le règlement interne.
 
@@ -875,14 +865,6 @@ et socio-pédagogiques.
 2
 Le règlement désigne les autres postes de cadres.
 
-10)
-
-RSB 812.51
-
-15
-
-152.221.121
-
 6 Dispositions finales
 Art. 21
 Abrogation d'un acte législatif
@@ -904,7 +886,7 @@ Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 
-16
+15
 
 152.221.121
 
@@ -1128,7 +1110,7 @@ modifié
 10-19
 11-56
 
-17
+152.221.121
 Décision
 01.06.2011
 01.06.2011
@@ -1175,7 +1157,7 @@ Décision
 29.10.2014
 29.10.2014
 
-152.221.121
+16
 Entrée en
 vigueur
 01.07.2011
@@ -1364,16 +1346,18 @@ abrogé
 14-107
 14-107
 
-18
+17
 Décision
 16.09.2015
 16.09.2015
+04.11.2015
 
 152.221.121
 Entrée en
 vigueur
 01.12.2015
 01.12.2015
+01.01.2016
 
 Elément
 
@@ -1383,16 +1367,19 @@ Référence ROB
 
 Art. 4 al. 1, q
 Art. 4 al. 1, r
+Art. 16 al. 3, a
 
 modifié
 introduit
+modifié
 
 15-69
 15-69
-
-19
+15-91
 
 152.221.121
+
+18
 
 Tableau des modifications par disposition
 Elément
@@ -1615,7 +1602,7 @@ modifié
 12-97
 11-56
 
-20
+19
 
 152.221.121
 
@@ -1648,6 +1635,7 @@ Art. 15 al. 3
 Art. 15 al. 4
 Art. 16 al. 2
 Art. 16 al. 3, a
+Art. 16 al. 3, a
 Art. 16 al. 3, b
 Art. 16 al. 3, c
 Art. 16 al. 3, d
@@ -1666,7 +1654,6 @@ Art. 19
 Art. 19 al. 1
 Art. 19 al. 1, c
 Art. 20 al. 1, b
-Art. 20 al. 1, d
 
 01.06.2011
 01.06.2011
@@ -1693,6 +1680,7 @@ Art. 20 al. 1, d
 01.06.2011
 24.10.2001
 22.11.2006
+04.11.2015
 22.11.2006
 23.10.2002
 22.11.2006
@@ -1711,7 +1699,6 @@ Art. 20 al. 1, d
 01.06.2011
 22.11.2006
 26.10.2005
-22.11.2006
 
 Entrée en
 vigueur
@@ -1740,6 +1727,7 @@ vigueur
 01.07.2011
 01.01.2002
 01.02.2007
+01.01.2016
 01.02.2007
 01.01.2003
 01.02.2007
@@ -1758,7 +1746,6 @@ vigueur
 01.07.2011
 01.02.2007
 01.01.2006
-01.02.2007
 
 Modification
 
@@ -1795,6 +1782,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 titre modifié
@@ -1804,7 +1792,6 @@ modifié
 modifié
 abrogé
 titre modifié
-modifié
 modifié
 modifié
 modifié
@@ -1834,6 +1821,7 @@ modifié
 11-56
 01-76
 07-11
+15-91
 07-11
 02-75
 07-11
@@ -1852,24 +1840,26 @@ modifié
 11-56
 07-11
 05-123
-07-11
-
-21
 
 152.221.121
+
+20
 
 Elément
 
 Décision
 
+Art. 20 al. 1, d
 Art. 20 al. 1, e
 Annexe 1
 
+22.11.2006
 01.06.2011
 01.06.2011
 
 Entrée en
 vigueur
+01.02.2007
 01.07.2011
 01.07.2011
 
@@ -1878,8 +1868,10 @@ Modification
 Référence ROB
 
 modifié
+modifié
 Contenu modifié
 
+07-11
 11-56
 11-56
 
