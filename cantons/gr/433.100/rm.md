@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "433.100"
 title: "Gesetz über die Unterstützung der Fortbildung Jugendlicher und Erwachsener im Kanton Graubünden"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/46513/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242192/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8720"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha davart il sustegn dal perfecziunament da giuvenils e
 da creschids en il chantun Grischun (lescha davart il
 perfecziunament)
-dals 13-06-1976 (versiun dals 01-12-2012)
+dals 13-06-1976 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 13 da zercladur 19761)
 
@@ -29,11 +29,11 @@ Art. 2 *
 Purtader
 1
 Contribuziuns vegnan pajadas a vischnancas, a corporaziuns da vischnancas u a
-circuls ed ad organisaziuns d'utilitad publica e culturalas, sco scolas da puras e
+regiuns ed ad organisaziuns d'utilitad publica e culturalas, sco scolas da puras e
 d'economia da chasa ed universitads popularas, sch'ils purtaders n'obtegnan nagin
 gudogn e sch'els èn dependents da contribuziuns. Per curs da perfecziunament dals
 giuvenils che han terminà la scola na duain vegnir incassads nagins u mo modests
-custs da curs u taxas.
+custs da curs u taxas. *
 Art. 3
 Occurrenzas
 1
@@ -74,7 +74,7 @@ Tgi che dumonda tenor questa lescha contribuziuns chantunalas sto inol–trar �
 mintgamai sin la publicaziun – in preventiv dals custs al departament d'educaziun,
 cun inditgar il program da l'instrucziun respectivamain da las occurrenzas ed il
 dumber probabel da participantas e da participants. La regenza po relaschar
-disposiziuns correspundentas davart ils dumbers da participantas e da participants. 1)
+disposiziuns correspundentas davart ils dumbers da participantas e da participants.3)
 Art. 5 *
 
 Perfecziunament
@@ -100,7 +100,7 @@ mars ed ils 31 d'october. Ils pajaments succedan medemamain mintga mez onn.
 Sche contribuziuns federalas vegnan concedidas transmetta il departament
 d'educaziun ils rendaquints als uffizis cumpetents.
 
-1)
+3)
 
 2
 
@@ -111,30 +111,30 @@ vesair l'art. 3 OER tar questa lescha, DG 433.150
 Art. 8
 Execuziun
 1
-La regenza regla l'execuziun da questa lescha. 1)
+La regenza regla l'execuziun da questa lescha.4)
 Art. 9
 Entrada en vigur
 1
-La regenza fixescha il termin da l'entrada en vigur. 2)
+La regenza fixescha il termin da l'entrada en vigur.5)
 2
 Per quest termin vegnan abolidas tut las disposiziuns da la legislaziun chantunala
 che stattan en cuntradicziun cun quella, en spezial:
 a)
 la lescha davart las scolas da perfecziunament e la furmaziun da creschids en
 il chantun Grischun (lescha davart la scola da perfecziunament) dals
-16 d'october 1966;3)
+16 d'october 1966;6)
 b)
 l'ordinaziun davart la salarisaziun dals magisters e dals manaders da las scolas
-da perfecziunament en il chantun Grischun dals 27 da matg 1969; 4)
+da perfecziunament en il chantun Grischun dals 27 da matg 1969;7)
 c)
 il plan d'instrucziun per las scolas da perfecziunament dal chantun Grischun
-dals 28 d'october 1968.5)
+dals 28 d'october 1968.8)
 
-1)
-2)
-3)
 4)
 5)
+6)
+7)
+8)
 
 vesair OER, DG 433.150
 messa en vigur cun CR dals 21 da zercladur 1976 per il 1. da fanadur 1976
@@ -151,6 +151,7 @@ Conclus
 13-06-1976
 28-09-1997
 19-10-2011
+13-01-2015
 
 4
 
@@ -158,19 +159,22 @@ Entrada en vigur
 01-07-1976
 01-01-1998
 01-12-2012
+01-01-2016
 
 Element
 relasch
 Art. 2
 Art. 5
+Art. 2 al. 1
 
 Modificaziun
 emprima versiun
 revisiun totala
 revisiun totala
+midada
 
 Publicaziun en la CUL
--
+2015-005
 
 433.100
 
@@ -178,24 +182,29 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 2
+Art. 2 al. 1
 Art. 5
 
 Conclus
 13-06-1976
 28-09-1997
+13-01-2015
 19-10-2011
 
 Entrada en vigur
 01-07-1976
 01-01-1998
+01-01-2016
 01-12-2012
 
 Modificaziun
 emprima versiun
 revisiun totala
+midada
 revisiun totala
 
 Publicaziun en la CUL
+2015-005
 -
 
 5
