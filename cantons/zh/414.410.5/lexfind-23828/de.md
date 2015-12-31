@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.5"
 title: "Weisung zu den Gebühren der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/133625/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/133628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23828"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ c. Gebühren, die im Zusammenhang mit der Benutzung der Bibliothek und der Forsc
 d. Gebühren für die Benützung von Einrichtungen der PHZH durch
 deren Angehörigen, soweit eine Spezialregelung besteht.
 
-1. 10. 15 - 90
+1. 1. 16 - 91
 
 1
 
@@ -76,13 +76,11 @@ B. Gebührenhöhe
 Gebührenbemessung
 a. Ausbildung
 
-§ 4. 1 Für Studienangebote, für die im Rahmen der FHV oder von
-anderen Interkantonalen Vereinbarungen keine Abgeltung vorgesehen ist, wird neben der ordentlichen eine zusätzliche Semestergebühr
-erhoben. Diese Gebühr richtet sich nach der Anzahl eingeschriebener
-ECTS-Punkte. Die Gebühr für einen Punkt berechnet sich nach der
-Formel der Kommission Interkantonale Fachhochschulvereinbarung
-für einen in einem Vollzeitstudiengang der PHZH erreichten Punkt.
-2 Für Studiengänge, die zu einem Bachelor- oder Masterdiplom führen, entfällt die zusätzliche Semestergebühr für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich.
+§ 4. 1 Für Studienangebote, für die im Rahmen der FHV5 oder von
+anderen Interkantonalen Vereinbarungen keine Abgeltung vorgesehen
+ist, wird für Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons Zürich neben der ordentlichen eine zusätzliche Semestergebühr erhoben. Diese Gebühr richtet sich nach der Anzahl eingeschriebener ECTS-Punkte. Die Gebühr für einen Punkt berechnet sich
+nach der Formel der Kommission Interkantonale Fachhochschulvereinbarung für einen in einem Vollzeitstudiengang der PHZH erreichten Punkt.8
+2 . . .9
 3 Die Gebührenordnung kann Ausnahmen vorsehen.
 4 Für die Festlegung der Gebühren für Angebote, für die eine Anerkennung der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren oder des Bundes angestrebt wird, wird von der Anerkennung ausgegangen.
 2
@@ -123,7 +121,7 @@ a. Semestergebühren der Studiengänge, die zu einem Bachelor- oder
 Masterdiplom führen,
 b. Teilnahmegebühren für MAS-Diplomstudien und CAS-Lehrgänge.
 
-1. 10. 15 - 90
+1. 1. 16 - 91
 
 3
 
@@ -194,7 +192,7 @@ erheblich veränderte Lebensumstände anerkannt werden. Der Entscheid liegt bei 
 Veranstaltungen
 nehmendenzahl werden bereits bezahlte Gebühren zurückerstattet.
 
-1. 10. 15 - 90
+1. 1. 16 - 91
 
 5
 
@@ -260,9 +258,13 @@ Inkrafttreten: 1. Oktober 2015.
 5 LS 414.12.
 6 LS 414.20.
 7 LS 682.
+8 Fassung gemäss B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09). In
+Kraft seit 1. Januar 2016.
+9 Aufgehoben durch B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09).
+In Kraft seit 1. Januar 2016.
 2
 
-1. 10. 15 - 90
+1. 1. 16 - 91
 
 7
 
@@ -276,15 +278,21 @@ Gebührenordnung
 der Pädagogischen Hochschule Zürich
 1. Gebühren im Zusammenhang mit Ausbildungsleistungen
 1.1 Studien, die nicht zu einem Bachelor- oder Masterdiplom führen
-1.1.1 Ergänzungsstudium einzelne Fächer
+1.1.1 Ergänzungsstudium einzelne Fächer8
 a) mit FHV-Beiträgen
 für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich
 b) ohne FHV-Beiträge
-für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich
+für Studierende mit stipendienrechtlichem
+Wohnsitz im Kanton Zürich
+für Studierende ohne stipendienrechtlichen
+Wohnsitz im Kanton Zürich
 
 Die Gebühren gemäss §§ 2–4 a Verordnung
 über die Studiengebühren an der Zürcher
 Fachhochschule6 gelten analog.
+Die Gebühren gemäss §§ 2–4 a Verordnung
+über die Studiengebühren an der Zürcher
+Fachhochschule gelten analog.
 Fr. 425 pro ECTS-Punkt
 zuzüglich Einschreibe- und Semestergebühr
 sowie ASVZ-Beitrag gemäss Verordnung
@@ -403,7 +411,7 @@ pro Semester
 
 Fr. 10
 
-1. 10. 15 - 90
+1. 1. 16 - 91
 
 9
 
@@ -558,7 +566,7 @@ Fr. 150
 
 2.3.7 Abmeldung von Weiterbildungsveranstaltungen gemäss § 13 Abs. 3
 
-1. 10. 15 - 90
+1. 1. 16 - 91
 
 Fr. 50
 
