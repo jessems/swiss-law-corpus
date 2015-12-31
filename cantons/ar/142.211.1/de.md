@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.1"
 title: "Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/9015/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2486"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 Spesen, Pikettdienst und ausserordentliche
 Arbeitszeit
 (REIS)
-vom 20. November 2007 (Stand 1. Januar 2010)
+vom 20. November 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 1 der Besoldungsverordnung vom 30. Oktober 20061),
@@ -45,17 +45,16 @@ Die Abgeltung von Zulagen, Spesen, Pikettdienst und ausserordentlicher
 Arbeitszeit in Ergänzung zur BVO erfolgt aufgrund dieses Reglements.
 2
 
-Pauschale Abgeltungen werden in zwölf Monatsraten ausbezahlt, ausgenommen die Zulage für die ausserfamiliäre Kinderbetreuung nach Art. 11
-BVO. Pauschalen können nicht mit einzelnen Abgeltungen in der gleichen
-Sache kumuliert und geltend gemacht werden.
+Pauschale Abgeltungen werden in zwölf Monatsraten ausbezahlt, ausgenommen die Zulage für die ausserfamiliäre Kinderbetreuung nach
+Art. 11 BVO. Pauschalen können nicht mit einzelnen Abgeltungen in der gleichen Sache kumuliert und geltend gemacht werden.
 
 1)
-2)
 
 BVO (bGS 142.211)
 PG (bGS 142.21)
-
-1138
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1138
+2)
 
 1
 
@@ -73,8 +72,8 @@ Zuständigkeiten
 1
 
 Der Arbeitgeber meldet der für die Lohnadministration zuständigen Stelle
-die Angaben über den Anspruch auf eine Ausrichtung von Zulagen sowie für
-die Abgeltung von Pikettdienst und ausserordentlicher Arbeitszeit.
+die Angaben über den Anspruch auf eine Ausrichtung von Entschädigungen
+an Angestellte. *
 2
 
 Die berechtigte, vorgesetzte Stelle überprüft und visiert die Spesenrechnungen auf dem vorgeschriebenen Formular und leitet diese zur Auszahlung
@@ -116,8 +115,8 @@ a)
 
 1)
 
-Abgeltung Pikettdienst und ausserordentliche Arbeitszeit (Art. 9
-BVO)
+Abgeltung Pikettdienst und ausserordentliche Arbeitszeit
+(Art. 9 BVO)
 
 Für Pikettdienst werden folgende Entschädigungen pauschal ausgerichtet:
 
@@ -132,9 +131,9 @@ f) *
 
 (2.)
 
-Polizei (Bereitschaftsdienst ausserhalb der regulären Arbeitszeit) 25.– /
+Polizei (Bereitschaftsdienst ausserhalb der regulären Arbeitszeit)25.– /
 24 Std.
-Verhöramt
+Staatsanwaltschaft
 25.– / 24 Std.
 Angestellte kantonale Zentren1)
 1.
@@ -181,9 +180,9 @@ b)
 c)
 
 Polizei von 22.00–06.00: 20 % Zeitgutschrift
-Verhöramt von 22.00–06.00: 20 % Zeitgutschrift
-Angestellte kantonale Zentren von 23.30–07.00;
-bei Abruf aus dem Präsenzdienst: 20 % Zeitgutschrift
+Staatsanwaltschaft von 22.00–06.00: 20 % Zeitgutschrift
+Angestellte kantonale Zentren von 23.30–07.00; bei Abruf aus dem
+Präsenzdienst: 20 % Zeitgutschrift
 d)
 Angestellte Spitalverbund; bei Abruf aus dem Pikettdienst: 20 % Zeitgutschrift
 e)
@@ -213,7 +212,7 @@ Spezialfunktionen
 Inkonvenienzen Kommandodienste
 4.
 Inkonvenienzen Polizeidienste allgemein
-Verhöramt
+Staatsanwaltschaft
 1.
 Inkonvenienzen Untersuchungsdienste
 
@@ -262,11 +261,11 @@ Art. 6
 
 1
 
-Für Fahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die Kosten für ein HalbtaxAbonnement entschädigt; zuständig ist die vorgesetzte Stelle.
+Für Fahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die Kosten für ein Halbtax-Abonnement entschädigt; zuständig ist die vorgesetzte Stelle.
 2
 
-Angestellten mit einer Vorgesetztenfunktion nach Art. 44 der Organisationsverordnung1) wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte zusammen mit den erwähnten Vorgesetzten, so wird ihnen ebenfalls
-ein Billett 1. Klasse vergütet.
+Angestellten mit einer Vorgesetztenfunktion nach Art. 44 der Organisationsverordnung1) wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte
+zusammen mit den erwähnten Vorgesetzten, so wird ihnen ebenfalls ein Billett 1. Klasse vergütet.
 Art. 7
 
 Motorfahrzeuge – Entschädigung innerhalb des Kantons und
@@ -279,8 +278,9 @@ oder ein anderes Angebot des Kantons zu nutzen. Bei Benützung von
 Dienstfahrzeugen wird keine Entschädigung ausbezahlt.
 2
 
-Dienstfahrten mit privaten Fahrzeugen bedürfen einer Bewilligung des Arbeitgebers. Für bewilligte Dienstfahrten werden sämtliche Kosten der Fahrzeugbenützung mit einer pauschalen Kilometerentschädigung anteilmässig
-nach folgenden Ansätzen abgegolten:
+Dienstfahrten mit privaten Fahrzeugen bedürfen einer Bewilligung des
+Arbeitgebers. Für bewilligte Dienstfahrten werden sämtliche Kosten der
+Fahrzeugbenützung mit einer pauschalen Kilometerentschädigung anteilmässig nach folgenden Ansätzen abgegolten:
 a)
 b)
 c)
@@ -309,8 +309,8 @@ die Kilometerangaben gemäss der Distanztabelle im Anhang massgebend.
 In besonderen Fällen kann die effektiv gefahrene Distanz verrechnet werden.
 4
 
-Die Vergütung der Fahrtkosten wird in der Regel vom Dienstort aus berechnet. Dienstfahrten am Dienstort geben ebenfalls Anspruch auf Entschädigung. Angestellte, deren Wohnort nicht mit dem Dienstort zusammenfällt, können an Tagen, an denen sie nicht am Dienstort arbeiten, nur die
-Vergütung für die Mehrkilometer gegenüber der sonst üblichen Distanz zum
+Die Vergütung der Fahrtkosten wird in der Regel vom Dienstort aus berechnet. Dienstfahrten am Dienstort geben ebenfalls Anspruch auf Entschädigung. Angestellte, deren Wohnort nicht mit dem Dienstort zusammenfällt,
+können an Tagen, an denen sie nicht am Dienstort arbeiten, nur die Vergütung für die Mehrkilometer gegenüber der sonst üblichen Distanz zum
 Dienstort beanspruchen.
 5
 
@@ -356,8 +356,7 @@ Verpflegung
 1
 
 Für eine Hauptmahlzeit werden pauschal Fr. 30.– oder für ein einzelnes
-Frühstück ohne Übernachtung Fr. 8.– vergütet, wenn sie wegen einer
-dienstlichen Verpflichtung auswärts eingenommen werden müssen.
+Frühstück ohne Übernachtung Fr. 8.– vergütet, wenn sie wegen einer dienstlichen Verpflichtung auswärts eingenommen werden müssen.
 
 5
 
@@ -378,19 +377,7 @@ Andere Auslagen
 Andere Auslagen für dienstliche Notwendigkeiten werden nach dem belegten, effektiven Aufwand entschädigt.
 2
 
-Für private Telefonanschlüsse, die zur dienstlichen Nutzung zur Verfügung
-gestellt werden müssen, werden folgende Entschädigungen ausgerichtet: *
-a)
-b)
-c)
-
-analoger Telefonanschluss
-digitaler Telefonanschluss
-Internetanschluss, zusätzlich zum Telefonanschluss
-
-26.– / Monat
-43.– / Monat
-17.– / Monat
+…*
 
 3
 
@@ -404,6 +391,19 @@ pro Tag (mindestens 7 Stunden)
 
 10.–
 20.–
+
+Art. 10a * Entschädigung von privaten Netzanschlüssen
+1
+
+Private Netzanschlüsse, die zur dienstlichen Nutzung zur Verfügung gestellt werden müssen, werden bei ausgewiesenem Bedarf und regelmässiger Nutzung entschädigt. Dies betrifft insbesondere Netzanschlüsse von Angestellten mit Pikett-, Notfall-, mehrheitlichem Aussendienst oder ohne festen Arbeitsplatz.
+2
+
+Die vom Arbeitgeber bewilligte dienstliche Nutzung wird mit einem pauschalen Betrag von Fr. 20.- monatlich entschädigt. Pro Person wird nur ein
+Netzanschluss entschädigt.
+3
+
+Mit der Entschädigung für den Netzanschluss gilt die Verwendung privater
+Geräte wie Telefon, Handy, Tablet, PC, Notebook, Fax, Drucker usw. als mitabgegolten.
 
 IV. Schlussbestimmung
 Art. 11
@@ -426,73 +426,63 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 17.03.2009
+17.03.2009
+17.03.2009
+17.03.2009
+17.03.2009
+08.12.2009
+08.12.2009
+08.12.2015
+08.12.2015
+08.12.2015
 
 Inkrafttreten
 01.04.2009
+01.04.2009
+01.04.2009
+01.04.2009
+01.04.2009
+01.01.2010
+01.01.2010
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
-Änderung
-Art. 4 Abs. 1, f) geändert
-
-17.03.2009
-
-01.04.2009
-
-Art. 4 Abs. 3, g) eingefügt
-
-17.03.2009
-
-01.04.2009
-
+Art. 4 Abs. 1, f)
+Art. 4 Abs. 3, g)
 Art. 7 Abs. 6
-
-geändert
-
-17.03.2009
-
-01.04.2009
-
 Art. 10 Abs. 2
-
-geändert
-
-17.03.2009
-
-01.04.2009
-
 Art. 10 Abs. 3
-
-geändert
-
-08.12.2009
-
-01.01.2010
-
 Art. 4 Abs. 2bis
+Art. 5 Abs. 1, c)
+Art. 3 Abs. 1
+Art. 10 Abs. 2
+Art. 10a
 
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 eingefügt
 
-08.12.2009
-
-01.01.2010
-
-Art. 5 Abs. 1, c) geändert
-
-Fundstelle
-1105 / Abl.
-2009, S. 316
-1105 / Abl.
-2009, S. 316
-1105 / Abl.
-2009, S. 316
-1105 / Abl.
-2009, S. 316
-1105 / Abl.
-2009, S. 316
-1137 / Abl.
-2009, S. 1636
-1137 / Abl.
-2009, S. 1636
+Lf. Nr. / Abl.
+1105 / 2009, S. 316
+1105 / 2009, S. 316
+1105 / 2009, S. 316
+1105 / 2009, S. 316
+1105 / 2009, S. 316
+1137 / 2009, S. 1636
+1137 / 2009, S. 1636
+1295 / 2015, S. 1414
+1295 / 2015, S. 1414
+1295 / 2015, S. 1414
 
 7
 
@@ -502,76 +492,66 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
-Beschluss
-Art. 4 Abs. 1, f) 17.03.2009
-
-Inkrafttreten
-01.04.2009
-
-Änderung
-geändert
-
+Art. 3 Abs. 1
+Art. 4 Abs. 1, f)
 Art. 4 Abs. 2bis
-
-08.12.2009
-
-01.01.2010
-
-eingefügt
-
-Art. 4 Abs. 3, g) 17.03.2009
-
-01.04.2009
-
-eingefügt
-
-Art. 5 Abs. 1, c) 08.12.2009
-
-01.01.2010
-
-geändert
-
+Art. 4 Abs. 3, g)
+Art. 5 Abs. 1, c)
 Art. 7 Abs. 6
-
-17.03.2009
-
-01.04.2009
-
-geändert
-
 Art. 10 Abs. 2
-
-17.03.2009
-
-01.04.2009
-
-geändert
-
+Art. 10 Abs. 2
 Art. 10 Abs. 3
-
-17.03.2009
-
-01.04.2009
-
-geändert
+Art. 10a
 
 8
 
-Fundstelle
-1105 / Abl.
-2009, S. 316
-1137 / Abl.
-2009, S. 1636
-1105 / Abl.
-2009, S. 316
-1137 / Abl.
-2009, S. 1636
-1105 / Abl.
-2009, S. 316
-1105 / Abl.
-2009, S. 316
-1105 / Abl.
-2009, S. 316
+Beschluss
+08.12.2015
+17.03.2009
+08.12.2009
+17.03.2009
+08.12.2009
+17.03.2009
+17.03.2009
+08.12.2015
+17.03.2009
+08.12.2015
+
+Inkrafttreten
+01.01.2016
+01.04.2009
+01.01.2010
+01.04.2009
+01.01.2010
+01.04.2009
+01.04.2009
+01.01.2016
+01.04.2009
+01.01.2016
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+
+Lf. Nr. / Abl.
+1295 / 2015, S. 1414
+1105 / 2009, S. 316
+1137 / 2009, S. 1636
+1105 / 2009, S. 316
+1137 / 2009, S. 1636
+1105 / 2009, S. 316
+1105 / 2009, S. 316
+1295 / 2015, S. 1414
+1105 / 2009, S. 316
+1295 / 2015, S. 1414
 
 142.211.1
 
