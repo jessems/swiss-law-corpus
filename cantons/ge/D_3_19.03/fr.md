@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/179825/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
@@ -43,11 +43,15 @@ a) prolongation du délai pour le retour de la déclaration en matière d'impôt
 
 40 F
 
-b) rappel recommandé
+b) rappel ordinaire pour le non-retour de la déclaration en matière d’impôts périodiques dans le délai initial
 
-20 F
+10 F(3)
 
-c) photocopie :
+c) rappel recommandé
+
+20 F(3)
+
+d) photocopie :
 1° de la déclaration pour les impôts périodiques, comprenant la formule principale et ses annexes
 
 20 F
@@ -64,32 +68,27 @@ c) photocopie :
 
 dès la 11 e page
 
-1F
+1 F(3)
 
-d) photocopie certifiée conforme :
+e) photocopie certifiée conforme :
 – en sus des tarifs de base
 
-5F
+5 F(3)
 
-e) attestation :
 1° de type fiscal
 
 10 F
 
+f) attestation :
+
 2° relative à des dossiers antérieurs à la dernière année fiscale
 
-15 F
+15 F(3)
 
-f) relevés de comptes détaillés relatifs aux périodes fiscales 2000 et antérieures :
+g) relevés de comptes détaillés relatifs aux périodes fiscales 2000 et antérieures :
 1° par période fiscale
-
-15 F
-
 2° relevés complexes ou nécessitant de nombreuses recherches, en sus par période fiscale
-
-25 F
-
-g) demandes de renseignements : selon l'importance du travail fourni
+h) demandes de renseignements : selon l'importance du travail fourni
 
 2. Prix des documents
 
@@ -99,8 +98,10 @@ Chapitre II Dispositions finales et transitoires
 Art. 3 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2010.
 
+15 F
+25 F(3)
 200 F max.
-l'heure
+l'heure (3)
 
 RSG
 
@@ -121,12 +122,15 @@ Entrée en vigueur
 31.08.2010
 27.03.2013
 24.09.2014
+16.12.2015
 
 31.08.2010
 01.01.2013
 01.01.2015
+01.01.2016
 
 Modifications et commentaire :
 a. changement de la référence du règlement (anc. D 3 05.05)
 1. n.t. : 2/a 1°
 2. n.t. : 2/a 1°, 2/a 2°
+3. n. : (d. : 2/b-g >> 2/c-h) 2/b
