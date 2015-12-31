@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "638.3"
 title: "Décret approuvant une modification apportée à l'accord signé le 11 avril 1983 par le Conseil fédéral et par le Gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers d'une part, concernant la compensation financière prévue par cet accord d'autre part"
 lang: "fr"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/54272/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10203"
 format: "pdf"
 ---
@@ -22,6 +22,10 @@ le Gouvernement de la République française relatif
 frontaliers d'une part, concernant la compensation
 financière prévue par cet accord d'autre part
 
+Etat au
+er
+1 janvier 2016
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 février 1986,
 décrète:
@@ -31,7 +35,7 @@ d'échange de lettres des 2 et 5 septembre 1985 entre le Conseil fédéral et le
 Gouvernement de la République française, portant modification de l'article 6 de
 l'accord du 11 avril 1983 relatif à l'imposition des rémunérations des
 travailleurs frontaliers (abrégé ci-après: "l'accord").
-Art. 2 1L'Etat participe à raison de 25% au produit de la compensation
+Art. 21) 1En 2016 et 2017, l'Etat participe à raison de 25% à la compensation
 financière versée par la France en vertu des articles 2 et 3 de l'accord.
 2
 
@@ -39,16 +43,51 @@ Le 75% restant est encaissé par la commune du lieu où s'exerce l'activité
 personnelle du travailleur frontalier.
 3
 
-Si ce lieu est situé hors du canton, le 75% restant est encaissé par la
-commune où se trouve l'établissement stable au service duquel le travail
-s'effectue.
-Art. 3 1La compensation financière versée par l'Etat à la France en vertu des
-articles 2 et 3 de l'accord est prise en charge à raison de 75% par la commune
-du domicile.
+Si ce lieu est situé hors canton, le 75% restant est encaissé par la commune
+où se trouve l'établissement stable au service duquel le travail s'effectue.
+4
+
+Dès l'année 2018, l'Etat participe à raison de 60% à la compensation
+financière versée par la France en vertu des articles 2 et 3 de l'accord.
+5
+
+Le 40% restant est encaissé par la commune du lieu où s'exerce l'activité
+personnelle.
+6
+
+Si ce lieu est situé hors canton, le 40% restant est encaissé par la commune
+où se trouve l'établissement stable au service duquel le travail s'effectue.
+Art. 32) 1La compensation financière versée par l'Etat à la France en vertu
+des articles 2 et 3 de l'accord est prise en charge en 2016 et 2017 à raison de
+75% par la commune du domicile.
 2
 
 Si cette commune partage l'impôt direct communal avec une autre commune
 neuchâteloise, le 75% en question est réparti entre elles dans la même mesure
+que le produit du travail.
+
+RLN XI 413
+1)
+er
+er
+Teneur selon L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+2)
+er
+er
+Teneur selon L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+
+1
+
+638.3
+3
+
+La compensation financière versée par l'Etat à la France en vertu des articles
+2 et 3 de l'accord est prise en charge dès 2018 à raison de 40% par la
+commune de domicile.
+4
+
+Si cette commune partage l'impôt direct communal avec une autre commune
+neuchâteloise, le 40% en question est réparti entre elles dans la même mesure
 que le produit du travail.
 Art. 4
 
@@ -62,6 +101,4 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
 présent décret, qui entre en vigueur avec effet au 1er janvier 1986.
 Décret promulgué par le Conseil d'Etat le 28 mai 1986.
 
-RLN XI 413
-
-1
+2
