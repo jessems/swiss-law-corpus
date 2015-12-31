@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20150201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20150201-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. Februar 2015)
+vom 25. September 1952 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -997,7 +997,7 @@ Hinterlassenenversicherung
 anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung von
 Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen
 jedoch 0,5 Prozent nicht übersteigen. Nichterwerbstätige entrichten je nach ihren
-sozialen Verhältnissen einen Beitrag. Der Mindestbeitrag beträgt höchstens 23 Franken im Jahr.101 Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die
+sozialen Verhältnissen einen Beitrag. Der Mindestbeitrag beträgt höchstens 21 Franken im Jahr.101 Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die
 Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in
 gleicher Weise abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das Verhältnis zu wahren zwischen dem vorstehend erwähnten
 Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8 Absatz 1 des
@@ -1036,9 +1036,9 @@ Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
 SR 831.10
 Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Unveränderter Mindestbeitrag im Jahr für Nichterwerbstätige gemäss V 15 vom 15. Okt.
-2014 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft
-seit 1. Jan. 2015 (AS 2014 3335).
+Betrag gemäss Art. 9 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft vom 1. Jan. 2016 bis zum 31. Dez. 2020
+(AS 2015 3079).
 Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 SR 830.1
 Fassung des zweiten Satzes gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den
@@ -1097,10 +1097,8 @@ EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und
 EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
 flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
 (AS 2006 979; BBl 2004 5891 6565).
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
-Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
-gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des revidierten EFTA-Übereinkommens.
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen
+Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des revidierten EFTAÜbereinkommens.
 Fassung gemäss Art. 3 Ziff. 8 des BB vom 13. Juni 2008 über die Genehmigung der Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der Europäischen
 Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und die Umsetzung
 des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und
