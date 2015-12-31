@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.121"
 title: "Verordnung über die Lohneinreihungen von Lehrpersonen an den Berufsbildungszentren des Kantons Zug"
 lang: "de"
-version: "2008-11-22"
-source: "https://www.lexfind.ch/tolv/115681/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/115684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21172"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Lohneinreihungen von Lehrpersonen an den
 Berufsbildungszentren des Kantons Zug
-Vom 13. Mai 2008 (Stand 22. November 2008)
+Vom 13. Mai 2008 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 1 Abs. 3, § 44 Abs. 1, § 47 Abs. 2 und § 48 des Personalgesetzes vom 1. September 19941),
@@ -61,6 +61,9 @@ Bei guter Leistung, Fähigkeit und Eignung erfolgen die Gehaltsklassenund Stufen
 a) Der Aufstieg innerhalb der Gehaltsklassen erfolgt in einjährigen Stufen jeweils auf Beginn eines Kalenderjahrs.
 b) * Steht ein Gehaltsanstieg im Sinn von § 1 Bst. a) und b) an, wird die
 Zahl der angerechneten Stufen jeweils um eine reduziert.
+2
+Der erste Stufenanstieg erfolgt frühestens auf Beginn des Kalenderjahres
+nach dem erfüllten ersten Dienstjahr. *
 § 4
 Besitzstand und Neueinreihung
 1
@@ -88,43 +91,20 @@ Berufsschule des Kantons Zug vom 24. Juni 1996 zusammen mit den
 Besoldungstabellen für Hauptlehrer, Lehrbeauftragte und Stellvertreter
 der GIBZ/STZ;
 b) Anstellungsbedingungen für Lehrkräfte an der Kaufmännischen Berufsschule Zug vom 31. Januar 1997.
+
+2
+
+413.121
 § 7
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2008 in Kraft.
-2
-
-413.121
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-13.05.2008
-18.11.2008
-
-Inkrafttreten
-01.08.2008
-22.11.2008
-
-Element
-Erlass
-§ 3 Abs. 1, b)
-
-Änderung
-Erstfassung
-geändert
-
-GS Fundstelle
-GS 29, 733
-GS 29, 977
 
 3
 
 413.121
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 3 Abs. 1, b)
+Änderungstabelle - Nach Beschluss
 
 4
 
@@ -136,6 +116,16 @@ Inkrafttreten
 01.08.2008
 22.11.2008
 
+25.08.2015
+
+01.01.2016
+
+Element
+Erlass
+§ 3 Abs. 1,
+b)
+§ 3 Abs. 2
+
 Änderung
 Erstfassung
 geändert
@@ -143,3 +133,42 @@ geändert
 GS Fundstelle
 GS 29, 733
 GS 29, 977
+
+eingefügt
+
+GS 2015/055
+
+413.121
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 3 Abs. 1,
+b)
+§ 3 Abs. 2
+
+Beschluss
+13.05.2008
+18.11.2008
+
+Inkrafttreten
+01.08.2008
+22.11.2008
+
+Änderung
+Erstfassung
+geändert
+
+GS Fundstelle
+GS 29, 733
+GS 29, 977
+
+25.08.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015/055
+
+5
