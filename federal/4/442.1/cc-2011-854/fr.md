@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Loi fédérale du 11 décembre 2009 sur l'encouragement de la culture (Loi sur l'encouragement de la culture, LEC)"
 short: "LEC"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20130101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur l’encouragement de la culture*
 442.1
 
 (Loi sur l’encouragement de la culture, LEC)
-du 11 décembre 2009 (Etat le 1er janvier 2013)
+du 11 décembre 2009 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 69, al. 2, et 70, al. 3, de la Constitution1,
+vu les art. 67a, al. 1 et 3, 69, al. 2, et 70, al. 3, de la Constitution1,2
 vu les messages du Conseil fédéral du 8 juin 2007 relatifs à la loi fédérale sur
-l’encouragement de la culture2 et à la loi fédérale sur la fondation Pro Helvetia3,
+l’encouragement de la culture3 et à la loi fédérale sur la fondation Pro Helvetia4,
 arrête:
 
 Chapitre 1
@@ -55,11 +55,11 @@ Champ d’application
 réservées:
 a.
 
-loi du 18 décembre 1992 sur la Bibliothèque nationale4;
+loi du 18 décembre 1992 sur la Bibliothèque nationale5;
 
 b.
 
-loi du 12 juin 2009 sur les musées et les collections5;
+loi du 12 juin 2009 sur les musées et les collections6;
 
 RO 2011 6127
 *
@@ -67,12 +67,15 @@ Les termes désignant des personnes s’appliquent également aux femmes et aux 
 1
 RS 101
 2
-FF 2007 4579
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5587; FF 2015 461).
 3
-FF 2007 4617
+FF 2007 4579
 4
-RS 432.21
+FF 2007 4617
 5
+RS 432.21
+6
 RS 432.30
 
 1
@@ -84,20 +87,21 @@ Encouragement de la culture
 c.
 
 loi fédérale du 6 octobre 1995 sur les aides financières pour la sauvegarde et
-la promotion des langues et des cultures romanche et italienne6;
+la promotion des langues et des cultures romanche et italienne7;
 
 d.
 
-loi du 14 décembre 2001 sur le cinéma7;
+loi du 14 décembre 2001 sur le cinéma8;
 
 e.
 
-loi du 20 juin 2003 sur le transfert des biens culturels8;
+loi du 20 juin 2003 sur le transfert des biens culturels9;
 
 f.
 
-loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage9.
+loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage10;
 
+g.11 loi du 21 mars 2014 sur les écoles suisses à l’étranger12.
 2 Les dispositions relatives au financement visées à l’art. 27 sont applicables.
 
 Art. 3
@@ -144,6 +148,25 @@ que nécessaire.
 
 ragement de la culture et adhérer à des corporations de droit privé.
 
+7
+8
+9
+10
+11
+12
+
+2
+
+[RO 1996 2280 2514. RO 2009 6605 annexe ch. I]
+RS 443.1
+RS 444.1
+RS 451
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5587; FF 2015 461).
+RS 418.0
+
+L sur l’encouragement de la culture
+
 Chapitre 2
 Section 1
 
@@ -154,25 +177,12 @@ Art. 6
 
 Intérêt national
 
-1 La Confédération ne soutient que les projets, les institutions et les organisations
-
-présentant un intérêt national.
-2 Il y a intérêt national en particulier dans les cas suivants:
-6
-7
-8
-9
-
-2
-
-[RO 1996 2280 2514. RO 2009 6605 annexe ch. I]
-RS 443.1
-RS 444.1
-RS 451
-
 442.1
 
-Loi fédérale
+1 Sous réserve de l’art. 12, la Confédération ne soutient que les projets, les institu-
+
+tions et les organisations présentant un intérêt national.13
+2 Il y a intérêt national en particulier dans les cas suivants:
 
 a.
 
@@ -227,11 +237,31 @@ b.
 ils contribuent de façon notable à sauvegarder ou à développer la diversité
 culturelle et linguistique.
 
+Art. 9a14
+
+Participation culturelle
+
+La Confédération peut soutenir des projets visant à renforcer la participation de la
+population à la vie culturelle.
+13
+14
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5587; FF 2015 461).
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5587; FF 2015 461).
+
+3
+
+442.1
+
+Encouragement de la culture
+
 Section 2
 
 Mesures d’encouragement et de soutien
 
-Art. 910
+Art. 915
 
 Sécurité sociale des artistes
 
@@ -246,21 +276,9 @@ b.
 
 à une autre forme de prévoyance au sens de l’art. 82, al. 2, de la loi fédérale
 du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et
-invalidité11 de l’artiste concerné.
+invalidité16 de l’artiste concerné.
 
 2 Le Conseil fédéral fixe ce pourcentage.
-
-10
-11
-
-En vigueur depuis le 1er janv. 2013 (RO 2012 6077).
-RS 831.40
-
-3
-
-442.1
-
-Encouragement de la culture
 
 Art. 10
 
@@ -285,8 +303,45 @@ Art. 12
 
 Formation musicale
 
-La Confédération encourage à titre subsidiaire les mesures prises par les cantons et
+1 La Confédération encourage à titre subsidiaire les mesures prises par les cantons et
+
 les communes dans le domaine de la formation musicale.
+2 Elle soutient la formation et la formation continue des moniteurs ainsi que des
+
+camps et des cours de musique pour les enfants et les jeunes. Elle gère à cette fin le
+programme «jeunesse et musique».17
+3 Elle peut confier à des tiers l’exécution du programme «jeunesse et musique».18
+
+15
+16
+17
+18
+
+4
+
+En vigueur depuis le 1er janv. 2013 (RO 2012 6077).
+RS 831.40
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5587; FF 2015 461).
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5587; FF 2015 461).
+
+L sur l’encouragement de la culture
+
+Art. 12a19
+
+442.1
+
+Ecolages dans les écoles de musique
+
+1 Les écoles de musique bénéficiant du soutien de cantons ou de communes pré-
+
+voient pour tous les enfants et tous les jeunes jusqu’à la fin du niveau secondaire II
+des écolages clairement inférieurs à ceux pratiqués pour les adultes.
+2 Lors de l’établissement des tarifs, les écoles de musique tiennent compte de la
+situation économique des parents ou des autres personnes en charge de l’entretien et
+des besoins accrus de formation des élèves doués en musique.
+
 Art. 13
 
 Prix, distinctions et acquisitions
@@ -312,10 +367,13 @@ La Confédération peut soutenir les organisations d’acteurs culturels et d’
 actifs dans le domaine culturel.
 Art. 15
 
-Promotion de la lecture
+Promotion de la lecture et de la littérature20
 
-La Confédération peut prendre des mesures pour combattre l’illettrisme et pour
+1 La Confédération peut prendre des mesures pour combattre l’illettrisme et pour
+
 promouvoir la lecture.
+2 Elle peut prendre des mesures visant à promouvoir la littérature.21
+
 Art. 16
 
 Manifestations culturelles et projets
@@ -327,21 +385,32 @@ l’organisation et au financement de telles manifestations.
 
 2 Elle peut soutenir les projets qui présentent les caractéristiques suivantes:
 
-a.
+19
+20
+21
 
-4
+a.
 
 ils fournissent une contribution culturelle dans le cadre de manifestations
 ponctuelles destinées à un large public;
-
-442.1
-
-Loi fédérale
 
 b.
 
 ils sont particulièrement novateurs et susceptibles de donner des impulsions
 à la culture.
+
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5587; FF 2015 461).
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5587; FF 2015 461).
+Introduit par le ch. I de la LF du 19 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5587; FF 2015 461).
+
+5
+
+442.1
+
+Encouragement de la culture
 
 Art. 17
 
@@ -401,26 +470,30 @@ Collaboration internationale
 
 Le Conseil fédéral peut, afin de promouvoir les relations internationales, conclure
 des accords internationaux ou de droit privé sur:
+
+6
+
 a.
 
 la collaboration culturelle;
 
 b.
 
-la participation financière à des mesures d’encouragement de la culture prises sur le plan international.
-5
+la participation financière à des mesures d’encouragement de la culture
+prises sur le plan international.
 
-442.1
+L sur l’encouragement de la culture
+
 Art. 23
 
-Encouragement de la culture
+442.1
 
 Mesures de soutien
 
-1 Les mesures visées aux art. 10, 12, 13, 14, 15, 16, al. 1 et 2, let. a, 17 et 18 et les
+1 Les mesures visées aux art. 9a, 10, 12 à 15, 16, al. 1 et 2, let. a, 17 et 18 et les
 
 mesures de médiation qui y sont étroitement liées relèvent de la compétence de
-l’Office fédéral de la culture.
+l’Office fédéral de la culture.22
 2 Les mesures visées aux art. 11, 16, al. 2, let. b, 19, 20 et 21 relèvent de la compétence de la fondation Pro Helvetia (art. 31 à 45).
 
 Art. 24
@@ -447,7 +520,7 @@ cautionnements, de prestations en nature ou de prêts remboursables sous conditi
 de patronages ou d’autres prestations non monétaires.
 3 Les aides financières peuvent aussi être accordées en vertu d’un contrat de presta-
 
-tions conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions12.
+tions conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions23.
 Art. 26
 
 Dispositions procédurales
@@ -458,6 +531,19 @@ fédérale sont applicables, sous réserve de l’al. 2. En cas de recours porta
 sommes inférieures à 100 000 francs, une procédure simplifiée et abrégée, entraînant
 une charge administrative et des frais de moindre importance, est appliquée.
 2 Le grief d’inopportunité n’est pas admis dans la procédure de recours.
+
+22
+23
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5587; FF 2015 461).
+RS 616.1
+
+7
+
+442.1
+
+Encouragement de la culture
 
 Section 5
 
@@ -470,28 +556,14 @@ Priorités et financement
 1 Tous les quatre ans, le Conseil fédéral soumet à l’Assemblée fédérale un message
 
 relatif au financement de l’ensemble de l’encouragement de la culture par la Confédération; il y fixe ses priorités.
-
-12
-
-6
-
-RS 616.1
-
-442.1
-
-Loi fédérale
-
 2 La Confédération entend au préalable les cantons, les villes et les communes ainsi
 que les milieux intéressés.
 3 L’Assemblée fédérale approuve les plafonds de dépenses et les crédits d’enga-
 
 gement suivants:
-a.
-
-le plafond de dépenses pour les mesures visées aux art. 10, 12, 13, 14, 15,
-16, al. 1 et 2, let. a, 17 et 18, d’une part, et 11, 16, al. 2, let. b, 19, 20 et 21,
+a.24 le plafond de dépenses pour les mesures visées aux art. 9a, 10, 12 à 15, 16,
+al. 1 et 2, let. a, 17 et 18, d’une part, et aux art. 11, 16, al. 2, let. b, et 19 à 21,
 d’autre part;
-
 b.
 
 les plafonds de dépenses pour les domaines régis par des lois spéciales;
@@ -499,7 +571,7 @@ les plafonds de dépenses pour les domaines régis par des lois spéciales;
 c.
 
 le crédit-cadre visé à l’art. 16a de la loi fédérale du 1er juillet 1966 sur la
-protection de la nature et du paysage13 pour le domaine de la protection du
+protection de la nature et du paysage25 pour le domaine de la protection du
 paysage et de la conservation des monuments historiques.
 
 Art. 28
@@ -508,7 +580,7 @@ Régimes d’encouragement
 
 1 Le Département fédéral de l’intérieur édicte des régimes d’encouragement pour les
 
-domaines visés aux art. 10, 12, 13, 14, 15, 16, al. 1 et 2, let. a, 17 et 18.
+domaines visés aux art. 9a, 10, 12 à 15, 16, al. 1 et 2, let. a, 17 et 18.26
 2 Les régimes d’encouragement définissent les objectifs, les instruments et les cri-
 
 tères déterminants pour l’octroi d’un soutien.
@@ -525,7 +597,24 @@ ration et coordonne les activités des services fédéraux compétents.
 2 Le Département fédéral de l’intérieur et le Département fédéral des affaires étran-
 
 gères coordonnent les activités qu’ils mènent dans le domaine de la politique culturelle internationale.
+
+24
+25
+26
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5587; FF 2015 461).
+RS 451
+Nouvelle teneur selon le ch. I de la LF du 19 juin 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5587; FF 2015 461).
+
+L sur l’encouragement de la culture
+
 Art. 30
+
+442.1
 
 Statistique et évaluation
 
@@ -538,16 +627,6 @@ des mesures d’encouragement prises.
 3 Les résultats de l’évaluation sont publiés. L’Office fédéral de la culture invite les
 
 milieux intéressés à se prononcer sur cette évaluation.
-
-13
-
-RS 451
-
-7
-
-442.1
-
-Encouragement de la culture
 
 Chapitre 3
 Section 1
@@ -601,6 +680,13 @@ Conseil de fondation
 
 1 Le conseil de fondation se compose de sept à neuf membres qualifiés.
 2 Le Conseil fédéral nomme le président et les autres membres du conseil de fondation pour quatre ans. Il vise à une représentation équitable des quatre régions linguistiques. Chaque membre peut être reconduit une fois dans ses fonctions.
+
+9
+
+442.1
+
+Encouragement de la culture
+
 3 Le Conseil fédéral peut révoquer tout membre du conseil de fondation pour de
 
 justes motifs.
@@ -610,8 +696,6 @@ membre du conseil se récuse en cas de conflit d’intérêt. Un conflit d’int
 exclut toute appartenance au conseil de fondation.
 5 Le conseil de fondation exerce les tâches suivantes:
 
-8
-
 a.
 
 il veille à la mise en œuvre des objectifs stratégiques fixés par le Conseil
@@ -620,10 +704,6 @@ fédéral et lui présente un rapport sur leur réalisation;
 b.
 
 il adopte le budget;
-
-442.1
-
-Loi fédérale
 
 c.
 
@@ -656,10 +736,9 @@ i.
 il édicte le règlement d’organisation et l’ordonnance sur les subventions de
 la fondation.
 
-6 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)14
+6 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)27
 
-s’applique par analogie aux honoraires et aux autres conditions contractuelles
-convenues avec les membres du conseil de fondation.
+s’applique par analogie aux honoraires et aux autres conditions contractuelles convenues avec les membres du conseil de fondation.
 Art. 35
 
 Direction
@@ -689,29 +768,28 @@ fondation; toute décision s’écartant du préavis doit être motivée.
 
 4 Le règlement d’organisation fixe les modalités.
 
+27
+
+10
+
+RS 172.220.1
+
+L sur l’encouragement de la culture
+
 Art. 36
+
+442.1
 
 Organe de révision
 
 1 L’organe de révision est nommé par le Conseil fédéral.
-2 Les art. 727 à 731a du code des obligations15 s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au
+2 Les art. 727 à 731a du code des obligations28 s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au
 système de rapports de l’organe de révision, sous réserve de l’al. 3.
 3 L’organe de révision présente au conseil de fondation et au Conseil fédéral un
 rapport sur le résultat de sa vérification.
 4 Le Conseil fédéral peut révoquer l’organe de révision pour de justes motifs.
 
-14
-15
-
-RS 172.220.1
-RS 220
-
-9
-
-442.1
 Art. 37
-
-Encouragement de la culture
 
 Commission d’experts
 
@@ -738,7 +816,7 @@ Personnel
 1 Le personnel de la fondation et les membres de la direction sont engagés sur la
 
 base de contrats de droit privé.
-2 Dans sa politique du personnel, la fondation tient compte des art. 4 et 5 LPers16.
+2 Dans sa politique du personnel, la fondation tient compte des art. 4 et 5 LPers29.
 3 L’art. 6a LPers s’applique par analogie au salaire et aux autres conditions contrac-
 
 tuelles convenues avec le directeur et les autres membres de la direction.
@@ -748,6 +826,18 @@ conditions contractuelles dans le règlement du personnel.
 5 Le personnel de la fondation est assuré auprès de la Caisse fédérale de pensions
 
 (PUBLICA).
+
+28
+29
+
+RS 220
+RS 172.220.1
+
+11
+
+442.1
+
+Encouragement de la culture
 
 Section 3
 
@@ -771,16 +861,6 @@ Trésorerie
 1 L’Administration fédérale des finances gère les liquidités de la fondation dans le
 
 cadre de la trésorerie centrale.
-16
-
-10
-
-RS 172.220.1
-
-442.1
-
-Loi fédérale
-
 2 L’Administration fédérale des finances accorde des prêts à la fondation aux con-
 
 ditions du marché pour lui permettre d’assurer les paiements nécessaires à
@@ -814,6 +894,8 @@ Impôts
 communes.
 2 Sont réservés les impôts fédéraux suivants:
 
+12
+
 a.
 
 la taxe sur la valeur ajoutée;
@@ -826,6 +908,8 @@ c.
 
 les droits de timbre.
 
+L sur l’encouragement de la culture
+
 Section 4
 
 Protection des intérêts de la Confédération
@@ -833,6 +917,8 @@ Protection des intérêts de la Confédération
 Art. 44
 
 Surveillance
+
+442.1
 
 1 La fondation est soumise à la surveillance du Conseil fédéral.
 2 Le Conseil fédéral exerce sa fonction de surveillance notamment en nommant le
@@ -847,13 +933,6 @@ Objectifs stratégiques
 
 tion. Il veille à ce que le conseil de fondation soit entendu au préalable. Il tient
 compte de la liberté opérationnelle et artistique de la fondation.
-
-11
-
-442.1
-
-Encouragement de la culture
-
 2 Le Conseil fédéral contrôle annuellement la réalisation des objectifs stratégiques
 
 en se basant sur le rapport du conseil de fondation et d’autres éclaircissements
@@ -880,20 +959,21 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 201217
-Art. 9: 1er janvier 201318
+Date de l’entrée en vigueur: 1er janvier 201230
+Art. 9: 1er janvier 201331
 
-17
-18
-
-12
+30
+31
 
 ACF du 20 déc. 2011
 ACF du 7 nov. 2012 (RO 2012 6077).
 
-Loi fédérale
+13
 
 442.1
+
+Encouragement de la culture
+
 Annexe
 (art. 47)
 
@@ -902,62 +982,56 @@ I
 Sont abrogés:
 1.
 
-la loi fédérale du 19 décembre 2003 sur l’octroi d’aides financières à la fondation Bibliomedia19;
+la loi fédérale du 19 décembre 2003 sur l’octroi d’aides financières à la fondation Bibliomedia32;
 
 2.
 
 la loi fédérale du 20 mars 2008 sur l’octroi d’aides financières au Musée
-suisse des transports20;
+suisse des transports33;
 
 3.
 
 la loi fédérale du 16 décembre 2005 sur l’octroi d’aides financières à
-l’association Memoriav21;
+l’association Memoriav34;
 
 4.
 
-l’arrêté fédéral du 22 décembre 1887 concernant l’avancement et l’encouragement des arts en Suisse22;
+l’arrêté fédéral du 22 décembre 1887 concernant l’avancement et l’encouragement des arts en Suisse35;
 
 5.
 
 l’arrêté fédéral du 18 décembre 1917 concernant le développement des arts
-appliqués (arts décoratifs et industriels)23;
+appliqués (arts décoratifs et industriels)36;
 
 6.
 
-la loi fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia24.
+la loi fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia37.
 
 7.
 
 la loi fédérale du 7 octobre 1994 concernant la fondation «Assurer l’avenir
-des gens du voyage suisses»25.
+des gens du voyage suisses»38.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-...26
+...39
 
-19
-20
-21
-22
-23
-24
-25
-26
+32
+33
+34
+35
+36
+37
+38
+39
+
+14
 
 [RO 2004 2077, 2008 319]
 [RO 2008 3517]
 [RO 2006 1255]
 [RS 4 208]
-[RS 4 221; RO 1991 857 appendice ch. 6]
+[RS 4 221; RO 1991 857 app. ch. 6]
 [RO 1966 689, 1981 821, 1993 879 annexe 3 ch. 10, 2006 2197 annexe ch. 42]
 [RO 1996 3040]
 Les mod. peuvent être consultées au RO 2011 6127.
-
-13
-
-442.1
-
-14
-
-Encouragement de la culture

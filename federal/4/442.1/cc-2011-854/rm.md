@@ -4,32 +4,32 @@ sr: "442.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG)"
 lang: "rm"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20130101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20130101-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 442.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha federala
 davart la promoziun da la cultura
 (Lescha per promover la cultura, LPCu)
-dals 11 da december 2009 (versiun dal 1. da schaner 2013)
+dals 11 da december 2009 (versiun dal 1. da schaner 2016)
 
-Attenziun: Las midadas per ils 1-1-2016 n’èn betg anc integradas.
+Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin ils artitgels 69 alinea 2 e 70 alinea 3 da la Constituziun federala1,
+sa basond sin ils artitgels 67a alineas 1 e 3, 69 alinea 2 e 70 alinea 3 da la Constituziun federala1,2
 suenter avair gì invista da las missivas dal Cussegl federal dals 8 da zercladur 2007
-tar
-la Lescha per promover la cultura2 e tar la Lescha davart la fundaziun Pro Helvetia3,
+tar la Lescha per promover la cultura3 e tar la Lescha davart la fundaziun Pro Helvetia4,
 concluda:
 
-1. chapitel: Disposiziuns generalas
+1. chapitel
+
+Disposiziuns generalas
+
 Art. 1
 
 Object
@@ -49,7 +49,23 @@ b.
 
 l’organisaziun da la fundaziun Pro Helvetia.
 
+CULF 2011 6127
+1
+CS 101
+2
+Versiun tenor la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner
+2016 (CULF 2015 5587; Fegl uffizial federal 2015 497)
+3
+Fegl uffizial federal 2007 4819
+4
+Fegl uffizial federal 2007 4857
+
+1
+
+442.1
 Art. 2
+
+Promoziun da la cultura
 
 Champ d’applicaziun
 
@@ -57,48 +73,34 @@ Champ d’applicaziun
 
 promoziun da la cultura da la Confederaziun resta resalvada tenor las
 suandantas leschas spezialas:
-
-CULF 2011 6127
-1
-CS 101
-2
-Fegl uffizial federal 2007 4819 (versiun tudestga)
-3
-Fegl uffizial federal 2007 4857 (versiun tudestga)
-
-1
-
-442.1
-
-Promoziun da la cultura
-
 a.
 
-Lescha davart la Biblioteca naziunala dals 18 da december 19924;
+Lescha davart la Biblioteca naziunala dals 18 da december 19925;
 
 b.
 
-Lescha davart ils museums e las collecziuns dals 12 da zercladur 20095;
+Lescha davart ils museums e las collecziuns dals 12 da zercladur 20096;
 
 c.
 
-Lescha federala dals 6 d’october 19956 davart agids finanzials per
+Lescha federala dals 6 d’october 19957 davart agids finanzials per
 mantegnair e promover la lingua e cultura rumantscha e taliana;
 
 d.
 
-Lescha da films dals 14 da december 20017;
+Lescha da films dals 14 da december 20018;
 
 e.
 
-Lescha federala dals 20 da zercladur 20038 davart il transferiment da bains
+Lescha federala dals 20 da zercladur 20039 davart il transferiment da bains
 culturals;
 
 f.
 
-Lescha federala dal 1. da fanadur 19669 davart la protecziun da la natira e da
-la patria.
+Lescha federala dal 1. da fanadur 196610 davart la protecziun da la natira e
+da la patria;
 
+g.11 Lescha dals 21 da mars 201412 davart las scolas svizras a l’exteriur.
 2 Da
 
 questa resalva èn exceptadas las disposiziuns davart la finanziaziun tenor
@@ -135,23 +137,15 @@ Subsidiaritad
 
 En ses champ da cumpetenza cumplettescha la Confederaziun las activitads da la
 politica culturala dals chantuns, da las citads e da las vischnancas.
-Art. 5
 
-Coordinaziun e collavuraziun
-
-1 Cun fixar las prioritads da sia politica culturala resguarda la Confederaziun la
-
-politica culturala dals chantuns, da las citads e da las vischnancas e collavura cun els
-sche necessari.
-2 Ella po collavurar cun auters acturs publics e privats da la promoziun da la cultura
-sco er sa participar a corporaziuns da dretg privat.
-
-4
 5
 6
 7
 8
 9
+10
+11
+12
 
 2
 
@@ -161,22 +155,39 @@ CS 432.30
 CS 443.1
 CS 444.1
 CS 451
+Integrà tras la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner 2016
+(CULF 2015 5587; Fegl uffizial federal 2015 497)
+CS 418.0
 
 442.1
 
-Lescha federala
+Lescha per promover la cultura
 
-2. chapitel: Promoziun da la cultura
-1. part: Premissas generalas
+Art. 5
+
+Coordinaziun e collavuraziun
+
+1 Cun fixar las prioritads da sia politica culturala resguarda la Confederaziun la
+
+politica culturala dals chantuns, da las citads e da las vischnancas e collavura cun els
+sche necessari.
+2 Ella po collavurar cun auters acturs publics e privats da la promoziun da la cultura
+
+sco er sa participar a corporaziuns da dretg privat.
+
+2. chapitel
+1. part
+
+Promoziun da la cultura
+Premissas generalas
+
 Art. 6
 
 Interess naziunal
 
-1 La
+1 Cun resalva da l’artitgel 12 sustegna la Confederaziun mo projects, instituziuns ed
 
-Confederaziun sustegna mo projects, instituziuns ed organisaziuns che èn
-d‘interess naziunal.
-
+organisaziuns ch’èn d’in interess naziunal.13
 2 In interess naziunal exista spezialmain, sche:
 
 a.
@@ -240,24 +251,12 @@ Priorisaziun
 La Confederaziun sustegna da preferenza projects che:
 a.
 
+13
+
 pussibiliteschan e faciliteschan a la populaziun l’access a la cultura;
 
-b.
-
-gidan particularmain a mantegnair u a sviluppar la diversitad culturala u
-linguistica.
-
-2. part: Mesiras da promoziun e da sustegn
-Art. 910
-
-Segirezza sociala da las persunas che lavuran en il champ cultural
-
-1 La Confederaziun e la fundaziun Pro Helvetia assegnan ina procentuala da lur
-
-subsidis per persunas che lavuran sin il champ cultural a:
-10
-
-Quest art. è entrà en vigur il 1. da schaner 2013 (CULF 2012 6077)
+Versiun tenor la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner
+2016 (CULF 2015 5587; Fegl uffizial federal 2015 497)
 
 3
 
@@ -265,6 +264,22 @@ Quest art. è entrà en vigur il 1. da schaner 2013 (CULF 2012 6077)
 
 Promoziun da la cultura
 
+b.
+
+gidan particularmain a mantegnair u a sviluppar la diversitad culturala u
+linguistica.
+
+2. part
+
+Mesiras da promoziun e da sustegn
+
+Art. 914
+
+Segirezza sociala da las persunas che lavuran en il champ cultural
+
+1 La Confederaziun e la fundaziun Pro Helvetia assegnan ina procentuala da lur
+
+subsidis per persunas che lavuran sin il champ cultural a:
 a.
 
 la cassa da pensiun da quella persuna che survegn l’agid finanzial; u
@@ -272,11 +287,17 @@ la cassa da pensiun da quella persuna che survegn l’agid finanzial; u
 b.
 
 in’autra furma da prevenziun tenor l’artitgel 82 alinea 2 da la Lescha
-federala dals 25 da zercladur 198211 davart la prevenziun professiunala per
+federala dals 25 da zercladur 198215 davart la prevenziun professiunala per
 vegls, survivents ed invaliditad da questa persuna.
 
 2 Il Cussegl federal fixescha la procentuala.
 
+Art. 9a16
+
+Participaziun culturala
+
+La Confederaziun po sustegnair projects che han l’intent da rinforzar la participaziun
+da la populaziun a la vita culturala.
 Art. 10
 
 Mesiras per conservar il patrimoni cultural
@@ -303,8 +324,45 @@ Art. 12
 
 Promoziun da la furmaziun musicala
 
-La Confederaziun promova la furmaziun musicala cumplementarmain a las mesiras
-da furmaziun chantunalas e communalas.
+1 La
+
+Confederaziun promova la furmaziun musicala cumplementarmain a las
+mesiras da furmaziun chantunalas e communalas.
+
+14
+15
+16
+
+4
+
+Quest art. è entrà en vigur il 1. da schaner 2013 (CULF 2012 6077)
+CS 831.40
+Integrà tras la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner 2016
+(CULF 2015 5587; Fegl uffizial federal 2015 497)
+
+Lescha per promover la cultura
+
+442.1
+
+2 Ella promova la scolaziun e la furmaziun supplementara dals manaders sco er la
+
+purschida da champs da musica e da curs da musica per uffants e per giuvenils. Per
+quest intent maina ella il program «Giuventetgna e musica».17
+3 Ella po incumbensar terzas persunas cun l’execuziun dal program «Giuventetgna e
+
+musica».18
+Art. 12a19
+
+Tariffas da las scolas da musica
+
+1 Las scolas da musica che vegnan sustegnidas dals chantuns u da las vischnancas
+
+prevesan per tut ils uffants e giuvenils fin a la terminaziun dal stgalim secundar II
+tariffas ch’èn cleramain pli bassas che las tariffas per persunas creschidas.
+2 Fixond las tariffas resguardan ellas la situaziun economica dals geniturs u d’autras
+
+persunas cun obligaziuns da mantegniment sco er il basegn da scolaziun spezial da
+talents musicals.
 Art. 13
 
 Premis, distincziuns ed acquisiziuns
@@ -330,29 +388,42 @@ La Confederaziun po sustegnair organisaziuns da persunas che lavuran en il champ
 cultural sco er da laicas e laics activs en il champ cultural.
 Art. 15
 
-Promoziun da la lectura
+Promoziun da la lectura e da la litteratura20
 
-La Confederaziun po prender mesiras per cumbatter l’illetrissem e per promover la
+1 La Confederaziun po prender mesiras per cumbatter l’illetrissem e per promover la
+
 lectura.
-
-11
-
-4
-
-CS 831.40
-
-442.1
-
-Lescha federala
+2 Ella po prender mesiras per promover la litteratura.21
 
 Art. 16
 
 Occurrenzas culturalas e projects
 
-1 La
+1 La Confederaziun po organisar occurrenzas culturalas u sa participar a l’organisa-
 
-Confederaziun po organisar occurrenzas culturalas u sa participar a
-l’organisaziun ed a la finanziaziun da quellas.
+ziun ed a la finanziaziun da quellas.
+17
+18
+19
+20
+21
+
+Integrà tras la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner 2016
+(CULF 2015 5587; Fegl uffizial federal 2015 497)
+Integrà tras la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner 2016
+(CULF 2015 5587; Fegl uffizial federal 2015 497)
+Integrà tras la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner 2016
+(CULF 2015 5587; Fegl uffizial federal 2015 497)
+Versiun tenor la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner
+2016 (CULF 2015 5587; Fegl uffizial federal 2015 497)
+Integrà tras la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner 2016
+(CULF 2015 5587; Fegl uffizial federal 2015 497)
+
+5
+
+442.1
+
+Promoziun da la cultura
 
 2 Ella po sustegnair projects che:
 
@@ -413,19 +484,19 @@ culturas.
 
 mund ed en ils pajais, cun ils quals la Svizra ha in barat spezial.
 
-5
+3. part
 
-442.1
+Cumpetenza e coordinaziun
 
-Promoziun da la cultura
-
-3. part: Cumpetenza e coordinaziun
 Art. 22
 
 Collavuraziun internaziunala
 
 Per promover las relaziuns internaziunalas po il Cussegl federal far contracts
 internaziunals u da dretg privat davart:
+
+6
+
 a.
 
 la collavuraziun culturala;
@@ -434,17 +505,21 @@ b.
 
 la participaziun finanziala a mesiras internaziunalas per promover la cultura.
 
+Lescha per promover la cultura
+
 Art. 23
+
+442.1
 
 Mesiras da sustegn
 
-1 Per las mesiras tenor ils artitgels 10, 12, 13, 14, 15, 16 alineas 1 e 2 litera a, 17 e18
+1 Per las mesiras tenor ils artitgels 9a, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18
 
-sco er per las mesiras d’intermediaziun che stattan en in connex direct cun quels è
-cumpetent l’Uffizi federal da cultura.
+sco er per las mesiras d’intermediaziun che stattan en in connex direct cun quellas è
+cumpetent l’Uffizi federal da cultura.22
 2 Per las mesiras tenor ils artitgels 11, 16 alinea 2 litera b, 19, 20 e 21 è cumpetenta
 
-la fundaziun Pro Helvetia (art. 31 fin 45).
+la fundaziun Pro Helvetia (art. 31–45).
 Art. 24
 
 Coordinaziun da las mesiras a l’exteriur
@@ -453,7 +528,10 @@ Il Departament federal da l’intern (DFI) ed il Departament federal d’affars 
 (DFAE) coordineschan lur activitads culturalas a l’exteriur e reglan ils detagls da lur
 collavuraziun.
 
-4. part: Furmas dal sustegn e proceduras
+4. part
+
+Furmas dal sustegn e proceduras
+
 Art. 25
 
 Subsidis finanzials ed autras furmas da sustegn
@@ -468,7 +546,7 @@ tschertas cundiziuns.
 surpigliar patrunadis u tras autras prestaziuns betg monetaras.
 3 Subsidis finanzials pon er vegnir concedids tras in contract da prestaziuns en il
 
-senn da l’artitgel 16 alinea 2 da la Lescha da subvenziuns dals 5 d’october 199012.
+senn da l’artitgel 16 alinea 2 da la Lescha da subvenziuns dals 5 d’october 199023.
 Art. 26
 
 Disposiziuns dal dretg processual
@@ -479,19 +557,25 @@ l’alinea 2 – tenor las disposiziuns generalas da l’organisaziun giudiziala
 recurs cunter subsidis da fin e cun 100 000 francs vegn applitgada ina procedura
 simplifitgada e scursanida che chaschuna evidentamain damain custs administrativs
 e generals.
-12
+2 La reprimanda da l’inadequatezza n’è betg admessa en proceduras da recurs.
 
-6
+22
+23
 
+Versiun tenor la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner
+2016 (CULF 2015 5587; Fegl uffizial federal 2015 497)
 CS 616.1
+
+7
 
 442.1
 
-Lescha federala
+Promoziun da la cultura
 
-2 La reprimanda da l’inadequatezza n’è betg admessa en proceduras da recurs.
+5. part
 
-5. part: Finanziaziun e regulaziun
+Finanziaziun e regulaziun
+
 Art. 27
 
 Prioritads da la promoziun da la cultura e finanziaziun
@@ -505,12 +589,9 @@ sco er ils circuls interessads.
 3 L’Assamblea federala permetta las suandantas limitas d’expensas ed ils suandants
 
 credits d’impegn:
-a.
-
-mintgamai ina limita d’expensas per las mesiras tenor ils artitgels 10, 12, 13,
-14, 15, 16 alineas 1 e 2 litera a, 17 e 18 sco er per las mesiras tenor ils
-artitgels 11, 16 alinea 2 litera b, 19, 20 e 21;
-
+a.24 mintgamai ina limita d’expensas per las mesiras tenor ils artitgels 9a, 10,
+12–15, 16 alineas 1 e 2 litera a, 17 e 18 sco er per las mesiras tenor ils
+artitgels 11, 16 alinea 2 litera b e 19–21;
 b.
 
 las limitas d’expensas per ils secturs da promoziun da dretg spezial;
@@ -518,20 +599,19 @@ las limitas d’expensas per ils secturs da promoziun da dretg spezial;
 c.
 
 in credit general tenor l’artitgel 16a da la Lescha federala dal 1. da fanadur
-196613 davart la protecziun da la natira e da la patria, per il sectur protecziun
+196625 davart la protecziun da la natira e da la patria, per il sectur protecziun
 da la patria e tgira da monuments.
 
 Art. 28
 
 Concepts da promoziun
 
-1 Il Departament federal da l’intern formulescha concepts da promoziun per singuls
+1 Il DFI decretescha concepts da promoziun per singuls secturs da la promoziun da
 
-secturs da la promoziun da la cultura tenor ils artitgels 10, 12, 13, 14, 15, 16 alineas
-1 e 2 litera a, 17 e 18.
+la cultura tenor ils artitgels 9a, 10, 12–15, 16 alineas 1 e 2 litera a, 17 e 18.26
 2 Ils concepts da promoziun fixeschan las finamiras da la promoziun, ils instruments
 da la promoziun ed ils criteris decisivs da la promoziun.
-3 Els vegnan relaschads en la furma d’ina ordinaziun e per regla per la durada da
+3 Els vegnan decretads en la furma d’ina ordinaziun e per regla per la durada da
 
 validitad dals decrets da finanziaziun tenor l’artitgel 27 alinea 3.
 Art. 29
@@ -544,30 +624,34 @@ autoritad spezialisada realisescha l’Uffizi federal da cultura la politica
 culturala da la Confederaziun e coordinescha las activitads dals posts federals
 cumpetents.
 
-2 Il Departament federal da l’intern ed il Departament federal d’affars exteriurs
+2 Il DFI ed il DFAE coordineschan lur activitads en il rom da la politica culturala
 
-coordineschan lur activitads en il rom da la politica culturala internaziunala.
+internaziunala.
 
-13
+24
+25
+26
 
+8
+
+Versiun tenor la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner
+2016 (CULF 2015 5587; Fegl uffizial federal 2015 497)
 CS 451
+Versiun tenor la cifra I da la LF dals 19 da zercladur 2015, en vigur dapi il 1. da schaner
+2016 (CULF 2015 5587; Fegl uffizial federal 2015 497)
 
-7
-
-442.1
-
-Promoziun da la cultura
+Lescha per promover la cultura
 
 Art. 30
 
+442.1
+
 Statistica ed evaluaziun
 
-1 L’Uffizi
+1 L’Uffizi federal da statistica fa ina statistica culturala. Questa statistica infurme-
 
-federal da statistica fa ina statistica culturala. Questa statistica
-infurmescha en spezial davart las subvenziuns dal maun public e davart las
-contribuziuns da persunas privatas a favur da la cultura.
-
+scha en spezial davart las subvenziuns dal maun public e davart las contribuziuns da
+persunas privatas a favur da la cultura.
 2 La Confederaziun controlla periodicamain l’efficacitad da sia politica culturala e
 
 da las mesiras da promoziun ch’èn vegnidas realisadas.
@@ -575,8 +659,12 @@ da las mesiras da promoziun ch’èn vegnidas realisadas.
 
 als circuls interessads da prender posiziun davart quests resultats.
 
-3. chapitel: Fundaziun Pro Helvetia
-1. part: Disposiziuns generalas
+3. chapitel
+1. part
+
+Fundaziun Pro Helvetia
+Disposiziuns generalas
+
 Art. 31
 
 Furma giuridica e sedia
@@ -596,7 +684,10 @@ Incumbensas
 lavur artistica e culturala svizra, promova la cultura populara e tgira il barat cultural.
 2 La fundaziun ademplescha sias incumbensas en moda autonoma.
 
-2. part: Organs e persunal
+2. part
+
+Organs e persunal
+
 Art. 33
 
 Organs
@@ -624,11 +715,11 @@ Cussegl da fundaziun
 fundaziun per ina perioda d’uffizi da 4 onns. El emprova da cuntanscher ina
 represchentanza adequata da las quatter regiuns linguisticas. Mintga commember po
 vegnir reelegì ina giada.
-8
+9
 
 442.1
 
-Lescha federala
+Promoziun da la cultura
 
 3 Per motivs impurtants po il Cussegl federal revocar commembers dal cussegl da
 
@@ -672,8 +763,7 @@ El elegia ils commembers da la cumissiun spezialisada.
 
 h.
 
-Cun resalva da l’approvaziun dal Cussegl federal relascha el las cundiziuns
-d’engaschament.
+Cun resalva da l’approvaziun dal Cussegl federal decretescha el las cundiziuns d’engaschament.
 
 i.
 
@@ -681,10 +771,10 @@ El fixescha l’urden da gestiun e l’ordinaziun da contribuziuns da la
 fundaziun.
 
 6 L’artitgel 6a da la Lescha davart il persunal da la Confederaziun dals 24 da mars
-200014 (LPers) vala tenor il senn per l’onurari dals commembers dal cussegl da
+
+200027 (LPers) vala tenor il senn per l’onurari dals commembers dal cussegl da
 fundaziun e per ulteriuras cundiziuns contractualas ch’èn vegnidas fixadas cun
 questas persunas.
-
 Art. 35
 
 Direcziun
@@ -698,7 +788,9 @@ conflict d’interess prenda il commember respectiv recusaziun. Conflicts d’in
 durabels excludan ina commembranza.
 3 Il directur presidiescha la direcziun. El:
 
-14
+27
+
+10
 
 a.
 
@@ -716,11 +808,9 @@ divergeschan da la proposta ston vegnir motivadas.
 
 CS 172.220.1
 
-9
+Lescha per promover la cultura
 
 442.1
-
-Promoziun da la cultura
 
 4 Ils detagls vegnan reglads en l’urden da gestiun.
 
@@ -732,7 +822,7 @@ Post da revisiun
 2 Cun resalva da l’alinea 3, sa drizzan l’incumbensa d’examinaziun, la posiziun, la
 
 qualificaziun, l’independenza, la perioda d’uffizi e la rapportaziun dal post da
-revisiun confurm al senn tenor ils artitgels 727–731a dal Dretg d’obligaziuns15.
+revisiun confurm al senn tenor ils artitgels 727–731a dal Dretg d’obligaziuns28.
 3 Il post da revisiun preschenta al cussegl da fundaziun ed al Cussegl federal in
 
 rapport davart il resultat da l’examinaziun.
@@ -770,8 +860,9 @@ Persunal
 1 Il persunal da la fundaziun ed ils commembers da la direcziun vegnan engaschads
 
 tenor il dretg privat.
-2 En sia politica da persunal resguarda la fundaziun ils artitgels 4 e 5 LPers16.
+2 En sia politica da persunal resguarda la fundaziun ils artitgels 4 e 5 LPers29.
 3 L’artitgel 6a LPers vala tenor il senn per il salari dal directur e dals ulteriurs
+
 commembers da la direcziun sco er per las cundiziuns contractualas ch’èn vegnidas
 fixadas cun questas persunas.
 4 Salarisaziun,
@@ -781,19 +872,22 @@ vegnan regladas en il reglament da persunal.
 
 5 Il persunal da la fundaziun è assicurà tar la Cassa federala da pensiun (PUBLICA).
 
-15
-16
-
-10
+28
+29
 
 CS 220
 CS 172.220.1
 
+11
+
 442.1
 
-Lescha federala
+Promoziun da la cultura
 
-3. part: Finanzas
+3. part
+
+Finanzas
+
 Art. 40
 
 Finanziaziun
@@ -826,12 +920,10 @@ Rendaquint
 1 Il rendaquint da la fundaziun duai preschentar la situaziun da la facultad, da las
 
 finanzas e dals retgavs tenor las relaziuns effectivas.
-2 Il
+2 Il rendaquint suonda ils princips da l’essenzialitad, da la chapaivladad, da la cunti-
 
-rendaquint suonda ils princips da l’essenzialitad, da la chapaivladad, da la
-cuntinuitad e da la preschentaziun brutta e s’orientescha tenor las normas
-generalmain renconuschidas.
-
+nuitad e da la preschentaziun brutta e s’orientescha tenor las normas generalmain
+renconuschidas.
 3 Las reglas da bilantschaziun e da valitaziun ch’èn vegnidas deducidas dals princips
 
 da rendaquint ston vegnir communitgadas.
@@ -846,6 +938,8 @@ Taglias
 chantuns e tras las vischnancas.
 2 Resalvadas restan las suandantas taglias federalas:
 
+12
+
 a.
 
 la taglia sin la plivalur;
@@ -858,16 +952,17 @@ c.
 
 las taxas da bul.
 
-11
+Lescha per promover la cultura
 
-442.1
+4. part
 
-Promoziun da la cultura
+Garanzia dals interess federals
 
-4. part: Garanzia dals interess federals
 Art. 44
 
 Surveglianza
+
+442.1
 
 1 La fundaziun è suttamessa a la surveglianza dal Cussegl federal.
 2 Il Cussegl federal exequescha sia funcziun da surveglianza en spezial cun eleger il
@@ -880,19 +975,21 @@ Finamiras strategicas
 
 1 Il Cussegl federal fixescha las finamiras strategicas da la fundaziun mintgamai per
 
-4 onns. El procura ch’il cussegl da fundaziun vegnia consultà ordavant. El
-garantescha la libertad operativa ed artistica da la fundaziun.
+4 onns. El procura ch’il cussegl da fundaziun vegnia consultà ordavant. El garantescha la libertad operativa ed artistica da la fundaziun.
 2 Il Cussegl federal controlla annualmain che las finamiras strategicas sajan vegnidas
 
 ademplidas, e quai sa basond sin il rapport dal cussegl da fundaziun e sin eventuals
 ulteriurs scleriments.
 
-4. chapitel: Disposiziuns finalas
+4. chapitel
+
+Disposiziuns finalas
+
 Art. 46
 
 Execuziun
 
-Il Cussegl federal relascha las disposiziuns executivas.
+Il Cussegl federal decretescha las disposiziuns executivas.
 Art. 47
 
 Aboliziun e midada dal dretg vertent
@@ -905,73 +1002,76 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 201217
-L’art. 9 entra en vigur il 1. da schaner 201318
+Entrada en vigur: 1. da schaner 201230
+L’art. 9 entra en vigur il 1. da schaner 201331
 
-17
-18
-
-12
+30
+31
 
 COCF dals 20 da december 2011
 Ordinaziun dals 7 da november 2012
 
-Lescha federala
+13
 
 442.1
+
+Promoziun da la cultura
+
 Agiunta
 (art. 47)
 
 Aboliziun e midada dal dretg vertent
 I
-Ils suandants relaschs vegnan abolids:
+Ils suandants decrets vegnan abolids:
 1.
 
-Lescha federala dals 19 da december 200319 davart il pajament d’agids
+Lescha federala dals 19 da december 200332 davart il pajament d’agids
 finanzials a la fundaziun Bibliomedia;
 
 2.
 
-Lescha federala dals 20 da mars 200820 davart il pajament d’agids finanzials
+Lescha federala dals 20 da mars 200833 davart il pajament d’agids finanzials
 al Museum svizzer da transports;
 
 3.
 
-Lescha federala dals 16 da december 200521 davart il pajament d’agids
+Lescha federala dals 16 da december 200534 davart il pajament d’agids
 finanzials a l’uniun Memoriav;
 
 4.
 
-Conclus federal dals 22 da december 188722 concernent l’avanzament e la
+Conclus federal dals 22 da december 188735 concernent l’avanzament e la
 promoziun da l’art en Svizra;
 
 5.
 
-Conclus federal dals 18 da december 191723 concernent l’avanzament e la
+Conclus federal dals 18 da december 191736 concernent l’avanzament e la
 promoziun da l’art applitgà (industrial ed artisanal);
 
 6.
 
-Lescha federala dals 17 da december 196524 davart la fundaziun Pro
+Lescha federala dals 17 da december 196537 davart la fundaziun Pro
 Helvetia;
 
 7.
 
-Lescha federala dals 7 d’october 199425 davart la fundaziun «In futur per ils
+Lescha federala dals 7 d’october 199438 davart la fundaziun «In futur per ils
 viagiants svizzers».
 
 II
-Ils relaschs qua sutvart vegnan midads sco suonda:
-…26
+Ils decrets qua sutvart vegnan midads sco suonda:
+…39
 
-19
-20
-21
-22
-23
-24
-25
-26
+32
+33
+34
+35
+36
+37
+38
+39
+
+14
 
 [CULF 2004 2077, 2008 319]
 [CULF 2008 3517]
@@ -981,11 +1081,3 @@ Ils relaschs qua sutvart vegnan midads sco suonda:
 [CULF 1966 665, 1981 821, 1993 879 agiunta 3 cifra 10, 2006 2197 agiunta cifra 42]
 [CULF 1996 3040]
 Las midadas pon vegnir consultadas en il CULF 2011 6127.
-
-13
-
-442.1
-
-14
-
-Promoziun da la cultura
