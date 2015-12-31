@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/884/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
 
-vom 26.05.2010 (Stand 01.01.2015)
+vom 26.05.2010 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -70,7 +70,7 @@ beschliesst:
 
 <sup>2</sup> Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder -kürzungen zur Verfügung steht[^4], keinen Anteil für individuelle Lohnmassnahmen vorsieht.
 
-<sup>3</sup> Das Departement Bildung informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen Anstiege.
+<sup>3</sup> Das Departement Bildung und Kultur informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen Anstiege. \*
 
 ###### Art. 7 Zeitpunkt und Dauer der Laufbahnqualifikation
 
@@ -228,6 +228,7 @@ Lf. Nr. / Abl. 1161
 | 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "38" | eingefügt | 1277 / 2014, S. 1356 |
 | 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "39" | eingefügt | 1277 / 2014, S. 1356 |
 | 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "40" | eingefügt | 1277 / 2014, S. 1356 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -237,6 +238,7 @@ Lf. Nr. / Abl. 1161
 | Art. 5 Abs. 2, b) | 20.03.2012 | 01.05.2012 | geändert | 1218 / 2012, S. 364 |
 | Art. 5 Abs. 2, b1) | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 5 Abs. 3 | 20.03.2012 | 01.05.2012 | eingefügt | 1218 / 2012, S. 364 |
+| Art. 6 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 14 Abs. 1, Tabelle, "21" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 14 Abs. 1, Tabelle, "22" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 14 Abs. 1, Tabelle, "23" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
