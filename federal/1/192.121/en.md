@@ -4,8 +4,8 @@ sr: "192.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Verordnung vom 7. Dezember 2007 zum Bundesgesetz über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge (Gaststaatverordnung, V-GSG)"
 lang: "en"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20130715/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20130715-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,15 +18,13 @@ to the Federal Act on the Privileges, Immunities and
 Facilities and the Financial Subsidies
 granted by Switzerland as a Host State
 (Host State Ordinance, HSO)
-of 7 December 2007 (Status as at 15 July 2013)
-
-Please note: this translation does not yet include the amendments of 01.01.2016
+of 7 December 2007 (Status as of 1 January 2016)
 
 The Swiss Federal Council,
-on the basis of Article 33 of the Host State Act of 22 June 20071 (‘HSA’),
+on the basis of Article 33 of the Host State Act of 22 June 20071 (HSA),
 decrees:
 
-Chapter 1:
+Chapter 1
 
 Subject Matter and Definitions
 
@@ -57,8 +55,8 @@ the rules governing the granting of financial subsidies and other support measur
 the Ordinance of 6 June 20112 on Private Household Employees.3
 Art. 2
 
-Meaning of permanent mission or other representation
-to intergovernmental organisations
+Meaning of permanent mission or other representation to
+intergovernmental organisations
 
 A permanent mission or other representation to intergovernmental organisations means in
 particular:
@@ -69,10 +67,6 @@ the permanent missions to the United Nations Office or to other intergovernmenta
 b.
 
 the permanent representations to the Conference on Disarmament;
-
-c.4
-
-the permanent delegations of institutional beneficiaries under Article 2 paragraph 1 letters a, b, i and k HSA at intergovernmental organisations;
 
 AS 2007 6657
 1
@@ -86,9 +80,11 @@ Employees, in force since 1 July 2011 (AS 2011 2425).
 1
 
 192.121
-d.
 
 International Organisations
+
+c.4 the permanent delegations of institutional beneficiaries under Article 2 paragraph 1 letters a, b, i and k HSA at intergovernmental organisations;
+d.
 
 observer bureaux.
 
@@ -127,8 +123,8 @@ on Special Missions, but who do not form part of the transferable staff of the s
 These persons may be nationals of the sending State or of another State. They generally perform the duties of service staff within the meaning of the aforementioned Conventions but may
 also perform other duties referred to in those Conventions.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Scope of Privileges, Immunities and Facilities
 Institutional Beneficiaries
@@ -165,18 +161,19 @@ d.
 
 consular posts;
 
-e.
-
-permanent missions or other representations to intergovernmental organisations;
-
-Amended by No I of the Ordinance of 26 June 2013, in force since 15 July 2013
-(AS 2013 2107).
+Amended by No I of the Ordinance of 26 June 2013, in force since 15 July 2013 (AS 2013 2107).
 SR 0.191.2
 SR 0.191.01
 SR 0.191.02
 SR 0.191.2
 
 Host State Ordinance
+
+192.121
+
+e.
+
+permanent missions or other representations to intergovernmental organisations;
 
 f.
 
@@ -201,8 +198,6 @@ international courts;
 k.
 
 arbitration tribunals.
-
-192.121
 
 2 Diplomatic missions and permanent missions or other representations to intergovernmental
 
@@ -256,7 +251,6 @@ prominence.
 3 Subject to any special provisions contained in a headquarters agreement entered into with the
 
 Federal Council or in any other international treaty to which Switzerland is party, other international bodies may be hosted by an intergovernmental organisation or by an international institution only with the consent of the Federal Department of Foreign Affairs (FDFA).
-
 9
 10
 11
@@ -271,7 +265,7 @@ SR 0.191.2
 
 International Organisations
 
-Section 2:
+Section 2
 
 Individual Beneficiaries
 
@@ -403,8 +397,8 @@ to f.
 
 Art. 12
 
-Individuals who are called to act in an official capacity
-at a quasi-governmental international organisation
+Individuals who are called to act in an official capacity at a quasi-governmental
+international organisation
 
 1 Individuals who, whether on a permanent or a temporary basis, are called to act in an official
 
@@ -454,8 +448,8 @@ immunities and facilities set out in Article 3 HSA. The Federal Council shall de
 scope of the privileges, immunities and facilities according to the circumstances of each particular case.
 Art. 15
 
-Duration of privileges, immunities and facilities granted
-to individual beneficiaries
+Duration of privileges, immunities and facilities granted to
+individual beneficiaries
 
 1 Privileges, immunities and facilities are granted to individual beneficiaries for the duration of
 
@@ -472,7 +466,7 @@ accordance with Article 13 of the Ordinance of 6 June 201112 on Private Househol
 accordance with international practice, to accord a limited extension of time (courtesy period)
 in order to give those concerned time to make arrangements for their departure.
 
-Chapter 3:
+Chapter 3
 
 Entry, Residence and Employment Requirements
 
@@ -486,39 +480,48 @@ possession of a recognised identity document and, where applicable, a visa.
 2 A request must be made to the FDFA by the institutional beneficiary concerned in order for
 
 the individual beneficiary to be allowed take up his or her duties.
-Art. 17
+Art. 1714
 
 Residence requirements
 
-1 The FDFA shall issue legitimation cards to members of the staff of institutional beneficiaries
+1 The FDFA shall issue legitimation cards to the following persons:
 
-established in Switzerland who are entitled to privileges and immunities and to persons entitled
-to accompany such persons. It shall determine the different types of legitimation card to be
-issued and the conditions attaching thereto.
-2 The immigration authority of the canton concerned shall issue a standard residence permit in
+a.
 
-accordance with the applicable law to persons called to act in an official capacity at institutional beneficiaries who are entitled only to exemption from taxes, and to persons entitled to accompany them.
-3 The legitimation card issued by the FDFA serves as a residence permit for Switzerland,
+members of the staff of institutional beneficiaries established in Switzerland who are
+entitled to privileges and immunities and persons entitled to accompany such persons;
 
-certifies the holder’s privileges and immunities, and exempts him or her from any visa requirement for the duration of his or her function.
+b.
 
+members of the staff of institutional beneficiaries established in Switzerland who are
+not entitled to any immunities, and persons entitled to accompany such persons, provided the institutional privileges include an exemption from the residence requirements
+under Article 3 paragraph 1 letter i HSA and provided the persons are not Swiss citizens and that on commencement of their employment they did not hold a valid residence permit, permanent residence permit or cross-border commuter permit.
+
+2 It shall determine the additional requirements for issuing the card and various forms of legit-
+
+imation cards.
 12
 13
+14
 
 6
 
 SR 192.126
 Amended in accordance with the Annex to the Ordinance of 6 June 2011 on Private Household
 Employees, in force since 1 July 2011 (AS 2011 2425).
+Amended by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
 
 Host State Ordinance
 
 192.121
 
-4 Individual beneficiaries holding a legitimation card issued by the FDFA who are not Swiss
+3 The legitimation card issued by the FDFA serves as a residence permit for Switzerland,
 
-citizens are exempted from the obligation to register with their cantonal residents registry. They
-may however register voluntarily.14
+confirms any privileges and immunities to which the holder is entitled and exempts the beneficiary from the visa obligation for the duration of his or her official duties.
+4 Beneficiaries holding a legitimation card issued by the FDFA who are not Swiss citizens are
+
+exempted from the obligation to register with their cantonal residents’ registry. They may
+however register voluntarily.
 Art. 18
 
 Employment requirements
@@ -555,7 +558,6 @@ Accompanying persons
 
 enjoy the same privileges, immunities and facilities if living together in the same household:
 
-14
 15
 
 a.
@@ -582,9 +584,6 @@ e.
 
 the unmarried children up to the age of 25 of the spouse, or of the same-sex partner, or
 of the cohabiting partner, if officially in that person’s care.
-
-Amended by No I of the Ordinance of 26 June 2013, in force since 15 July 2013
-(AS 2013 2107).
 Amended in accordance with the Annex to the Ordinance of 6 June 2011 on Private Household
 Employees, in force since 1 July 2011 (AS 2011 2425).
 
@@ -629,10 +628,51 @@ f.
 
 in exceptional cases, other persons in the sole care of the principal individual beneficiary if it is not possible for them to be entrusted to the care of a third party in the country of origin (cases of force majeure).
 
+2bis An exemption from the requirement of living in the same household with the principal
+individual beneficiary may be granted:
+
+a.
+
+to persons under paragraph 1 letters d and e and 2 letters c and d: if they are resident
+abroad for the purpose of their studies;
+
+b.
+
+to persons under paragraphs 1 and 2: on application by the relevant institutional beneficiary for a maximum duration of one year if the principal individual beneficiary who is
+employed by an institutional beneficiary under Article 2 paragraph 1 letters a, b and i
+HSA moves to a place of work for professional reasons where the constant presence of
+their family is not possible or desirable for security reasons and the family must for
+these reasons forgo living together;
+
+c.
+
+to persons under paragraph 1 letters a and b: during the divorce, separation, or marriage
+protection or proceedings for the judicial dissolution of the registered partnership of the
+principal individual beneficiary; during this period living in the same household is not
+required either for children under paragraph 1 letters d and e if they are in the custody
+of the relevant person under paragraph 1 letter a or b, or for children under paragraph 2
+letters c and d; the provisions of Swiss tax law remain reserved.16
+
 3 Private household employees may be authorised by the FDFA to accompany a principal
 
 individual beneficiary if they satisfy the requirements laid down in the Ordinance of 6 June
-201116 on Private Household Employees.17
+201117 on Private Household Employees.18
+
+16
+17
+18
+
+8
+
+Inserted by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+SR 192.126
+Amended in accordance with the Annex to the Ordinance of 6 June 2011 on Private Household
+Employees, in force since 1 July 2011 (AS 2011 2425).
+
+Host State Ordinance
+
+192.121
+
 4 Authorisation for the persons referred to in this Article to accompany a principal individual
 
 beneficiary must be sought prior to the entry into Switzerland of such persons.
@@ -642,47 +682,73 @@ individual beneficiary satisfies the requirements of this article. All questions
 shall be resolved in accordance with diplomatic practice between the FDFA and the institutional beneficiary concerned and without the individual beneficiary being involved in any way.
 Art. 21
 
-Access to employment for persons called to act in an official
-capacity
+Access to employment for persons called to act in an official capacity
 
 1 Persons who are called to act in an official capacity at an institutional beneficiary must as rule
 
-perform their official duties on a full-time basis. This is without prejudice to the special provisions governing honorary consuls under the Vienna Convention of 24 April 196318 on Consular
+perform their official duties on a full-time basis. This is without prejudice to the special provisions governing honorary consuls under the Vienna Convention of 24 April 196319 on Consular
 Relations, and those governing persons whose duties are limited to a specific mandate, such as
 lawyers engaged in proceedings before international courts or arbitration tribunals.
 2 Persons who are called to act in an official capacity at an institutional beneficiary may, by
 way of exception, be authorised by the relevant cantonal authorities to carry out a secondary
 gainful activity for up to ten hours a week, provided that they are living in Switzerland and the
-
-16
-17
-18
-
-8
-
-SR 192.126
-Amended in accordance with the Annex to the Ordinance of 6 June 2011 on Private Household
-Employees, in force since 1 July 2011 (AS 2011 2425).
-SR 0.191.02
-
-Host State Ordinance
-
-192.121
-
 activity concerned is not incompatible with the performance of their official duties. The decision of the cantonal authorities shall be taken in agreement with the FDFA.
 3 Teaching a specialised subject may, in particular, constitute an acceptable secondary activity,
 but any activity of a commercial nature, inter alia, shall be deemed incompatible with the
 performance of the person’s official duties.
-4 Persons who are called to act in an official capacity at an institutional beneficiary who engage
+4 Persons who are called to act in an official capacity at an institutional beneficiary and who
 
-in a secondary gainful activity do not enjoy privileges or immunities of any kind in respect of
-that activity. In particular, they have no immunity from criminal, civil and administrative
-proceedings or from execution of any judgment or sentence arising in relation to the secondary
-gainful activity. Such persons are subject to Swiss law in relation to the secondary gainful
-activity, in particular Swiss social security legislation, and to tax in Switzerland on earnings
-from the activity, unless otherwise provided for under a bilateral convention on double taxation
-or on social security.
+engage in a secondary gainful activity do not enjoy privileges or immunities of any kind in
+respect of that activity. In particular, they have no immunity from criminal, civil and administrative proceedings or from execution of any judgment or sentence arising in relation to the
+secondary gainful activity.20
+5 Such persons are subject to Swiss law in relation to the secondary gainful activity; in particu-
+
+lar, unless otherwise provided for under a bilateral convention on social security, in relation to
+the secondary gainful activity they are subject to the Swiss legislation on:
+a.
+
+old-age, survivors‘ and invalidity insurance;
+
+b.
+
+accident insurance;
+
+c.
+
+loss of earnings compensation;
+
+d.
+
+family allowances;
+
+e.
+
+unemployment insurance; and
+
+f.
+
+maternity insurance.21
+
+6 Income from the secondary gainful activity must be taxed in Switzerland unless a bilateral
+
+double taxation agreement provides otherwise.22
+
+19
+20
+21
+22
+
+SR 0.191.02
+Amended by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+Inserted by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+Inserted by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+
+9
+
+192.121
 Art. 22
+
+International Organisations
 
 Facilitated access to employment for persons entitled to accompany the
 principal individual beneficiary
@@ -730,25 +796,60 @@ of a contract of employment, an offer of employment, or a declaration to the eff
 intend to engage in a self-employed activity together with a description of that activity, be
 issued by the cantonal authority concerned with a special residence permit, known as a ‘Ci
 permit’, in place of their legitimation card. A self-employed activity may be carried out only
-9
-
-192.121
-
-International Organisations
-
 after the Ci permit-holder has been authorised by the competent authorities to carry out the
 profession or occupation in question.
 4 Persons within the scope of paragraph 1 who engage in gainful activity in Switzerland are
 
-subject to Swiss law in relation to that activity. In particular, they enjoy no privileges or immunities and are subject to Swiss social security legislation and to tax in Switzerland on the
-earnings from the gainful activity unless otherwise provided for under a bilateral convention on
-double taxation or on social security.
-5 The further implementation rules shall be laid down by the FDFA with the agreement of the
+subject to Swiss law in relation to that activity. In particular, they enjoy no privileges or immunities in relation to that activity.23
+5 Unless a social insurance agreement provides otherwise, they are subject to the Swiss legisla-
 
-State Secretariat for Migration19.
+tion on:
 
-Chapter 4:
+23
+
+10
+
+a.
+
+old-age, survivors‘ and invalidity insurance;
+
+b.
+
+accident insurance;
+
+c.
+
+loss of earnings compensation;
+
+d.
+
+family allowances;
+
+Amended by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+
+Host State Ordinance
+
+e.
+
+unemployment insurance; and
+
+f.
+
+maternity insurance.24
+
+192.121
+
+6 Income from the secondary gainful activity must be taxed in Switzerland unless a bilateral
+
+double taxation agreement provides otherwise.25
+7 The FDFA shall otherwise regulate implementation in consultation with the State Secretariat
+
+for Migration.26
+
+Chapter 4
+
 Procedures for Granting Privileges, Immunities and Facilities
+
 Art. 23
 
 The Granting of Privileges, Immunities and Facilities
@@ -788,9 +889,9 @@ persons called to act in an official capacity at such institutional beneficiarie
 entitled to accompany such persons are granted by way of an agreement to that effect entered
 into between the Federal Council and the institutional beneficiary concerned:
 
-19
-
-10
+24
+25
+26
 
 a.
 
@@ -812,16 +913,19 @@ e.
 
 international courts;
 
-The name of this administrative unit was amended by Art. 16 para. 3 of the Publication Ordinance of
-17 Nov. 2004 (SR 170.512.1), in force since 1 Jan. 2015.
-
-Host State Ordinance
-
 f.
+
+arbitration tribunals.
+
+Amended by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+Inserted by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+Inserted by No I of the Ordinance of 11 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 5063).
+
+11
 
 192.121
 
-arbitration tribunals.
+International Organisations
 
 3 The privileges, immunities and facilities of the following institutional beneficiaries, of the
 
@@ -849,7 +953,7 @@ other international bodies.
 
 mandate are granted by way of a unilateral decision of the Federal Council.
 
-Chapter 5:
+Chapter 5
 
 Acquisition of Land and Buildings for Official Purposes
 
@@ -899,13 +1003,11 @@ Decision
 
 The FDFA shall issue its decision after receiving the opinion of the canton concerned.
 
-11
+12
 
-192.121
+Host State Ordinance
 
-International Organisations
-
-Chapter 6:
+Chapter 6
 
 Financial Subsidies and other Support Measures
 
@@ -913,13 +1015,15 @@ Art. 27
 
 Financial powers
 
+192.121
+
 1 The Federal Council shall decide on financial subsidies and other support measures with a
 
 foreseeable cost exceeding CHF 3 million in the case of a one-off measure, or CHF 2 million
 per annum in the case of a recurring measure.
 2 The FDFA:
 
-a.20 shall decide on one-off financial subsidies and in-kind subsidies not exceeding CHF 3
+a.27 shall decide on one-off financial subsidies and in-kind subsidies not exceeding CHF 3
 million;
 b.
 
@@ -945,18 +1049,18 @@ respect of each appropriation during the authorisation process.
 effect to Article 20, letter f, HSA is laid down in agreements to be entered into with each canton concerned. The FDFA shall be authorised to enter into such agreements. It indicates in the
 agreement that, where applicable, the relevant credits are subject to approval by Parliament.
 
-Chapter 7:
+Chapter 7
 
 International Non-Governmental Organisations
 
 Art. 29
 International non-governmental organisations (INGOs) wishing to benefit from the measures
 provided for under federal legislation, in particular the tax exemption provided for by the
-Federal Act of 14 December 199021 on Direct Federal Taxation and the facilitated employment
+Federal Act of 14 December 199028 on Direct Federal Taxation and the facilitated employment
 of foreign staff provided for under Swiss legislation, must satisfy the relevant statutory requirements and submit an application to the competent authority designated by the relevant
 statute.
 
-Chapter 8:
+Chapter 8
 
 Powers of the FDFA
 
@@ -966,10 +1070,8 @@ Art. 30
 shall:
 a.
 
-20
-21
-
-12
+27
+28
 
 negotiate the agreements to be entered into pursuant to the HSA or this Ordinance, in
 consultation with the bodies concerned;
@@ -977,9 +1079,11 @@ consultation with the bodies concerned;
 AS 2009 1747
 SR 642.11
 
-Host State Ordinance
+13
 
 192.121
+
+International Organisations
 
 b.
 
@@ -1018,7 +1122,7 @@ in Switzerland.
 
 2 The FDFA shall adopt rules regulating its own internal allocation of responsibilities.
 
-Chapter 9:
+Chapter 9
 
 Final Provisions
 
@@ -1033,21 +1137,26 @@ Commencement
 
 This Ordinance comes into force on 1 January 2008.
 
-13
+14
+
+Host State Ordinance
 
 192.121
-
-International Organisations
-
 Annex
 (Art. 31)
 
 Amendment of Current Legislation
 The following Ordinances are amended as follows:
-…22
+…29
 
-22
-
-14
+29
 
 The amendments may be consulted under AS 2007 6657.
+
+15
+
+192.121
+
+16
+
+International Organisations
