@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179577/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -125,22 +125,32 @@ encontre, ils sont libérés de toute responsabilité.
 Art. 13 Présomption de propriété des immeubles
 La personne inscrite comme propriétaire d'un immeuble au registre foncier est responsable des impôts afférents à l'immeuble, respectivement solidairement responsable des impôts à
 percevoir auprès de l'usufruitier.
-Art. 14 Imposition d’après la dépense
-1 Les personnes physiques qui, pour la première fois ou après une absence d'au moins 10 ans, prennent domicile ou séjournent en Suisse, sans y exercer d'activité lucrative, ont le
-droit, jusqu'à la fin de la période de taxation en cours, de payer un impôt sur la dépense, au lieu des impôts sur le revenu et la fortune.
-2 Lorsque ces personnes ne sont pas des ressortissants suisses, le droit de payer l'impôt calculé sur la dépense peut être accordé au-delà de cette limite.
-3 L'impôt est calculé sur la base de la dépense du contribuable et de sa famille et il est perçu d'après le barème de l'impôt ordinaire. Il ne doit toutefois pas être inférieur aux impôts
-calculés d'après le barème ordinaire sur l'ensemble des éléments bruts suivants :
-a) la fortune immobilière sise en Suisse et les revenus qui en proviennent;
-b) les objets mobiliers se trouvant en Suisse et les revenus qui en proviennent;
-c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par un gage immobilier, et les revenus qui en proviennent;
-d) les droits d'auteur, brevets et autres droits analogues exploités en Suisse et les revenus qui en proviennent;
-e) les retraites, rentes et pensions de source suisse;
-f) les revenus pour lesquels le contribuable requiert un dégrèvement partiel ou total d'impôts étrangers en application d'une convention conclue par la Suisse en vue d'éviter les
-doubles impositions.
-4 Le Conseil d'Etat édicte les dispositions nécessaires à la perception de l'impôt sur la dépense. Il peut arrêter des bases d'imposition et un mode de calcul de l'impôt dérogeant à
-l’alinéa 3, si cela est nécessaire pour permettre aux contribuables mentionnés aux alinéas 1 et 2 d'obtenir le dégrèvement des impôts d'un Etat étranger avec lequel la Suisse a conclu
-une convention en vue d'éviter les doubles impositions.
+Art. 14(9) Imposition d’après la dépense
+1 Les personnes physiques ont le droit d’être imposées d’après la dépense au lieu de verser l’impôt sur le revenu et sur la fortune si elles remplissent les conditions suivantes :
+a) ne pas avoir la nationalité suisse;
+b) être assujetties à titre illimité (art. 2) pour la première fois ou après une absence d’au moins 10 ans;
+c) ne pas exercer d’activité lucrative en Suisse.
+2 Les époux vivant en ménage commun doivent remplir l’un et l’autre les conditions de l’alinéa 1.
+3 L’impôt qui remplace l’impôt sur le revenu est calculé sur la base des dépenses annuelles du contribuable et des personnes dont il a la charge effectuées durant la période de calcul
+en Suisse et à l’étranger pour assurer leur train de vie, mais au minimum d’après le plus élevé des montants suivants :
+a) 400 000 F;
+b) pour les contribuables chefs de ménage : 7 fois le loyer annuel ou la valeur locative au sens de l’article 24, alinéa 1, lettre b; dans le calcul de la valeur locative, la pondération
+pour occupation continue et la limite correspondant au taux d’effort prévues à l’article 24, alinéa 2, ne sont pas applicables;
+c) pour les autres contribuables : 3 fois le prix de la pension annuelle pour le logement et la nourriture au lieu du domicile au sens de l’article 2.
+4 Il est en outre tenu compte de l’imposition sur la fortune par une majoration de 10% du montant de la dépense déterminé d’après l’alinéa 3.
+5 L’impôt est perçu d’après le barème de l’impôt ordinaire (art. 41).
+6 Le montant de l’impôt d’après la dépense doit être au moins égal à la somme des impôts sur le revenu et sur la fortune calculés selon les barèmes ordinaires sur le montant total des
+éléments bruts suivants :
+a) la fortune immobilière sise en Suisse et son rendement;
+b) les objets mobiliers se trouvant en Suisse et les revenus qu’ils produisent;
+c) les capitaux mobiliers placés en Suisse, y compris les créances garanties par gage immobilier et les revenus qu’ils produisent;
+d) les droits d’auteur, brevets et droits analogues exploités en Suisse et les revenus qu’ils produisent;
+e) les retraites, rentes et pensions de sources suisses;
+f) les revenus pour lesquels le contribuable requiert un dégrèvement partiel ou total d’impôts étrangers en application d’une convention contre les doubles impositions conclue par
+la Suisse.
+7 Si les revenus provenant d’un Etat étranger y sont exonérés à la condition que la Suisse les impose, seuls ou avec d’autres revenus, au taux du revenu total, l’impôt est calculé non
+seulement sur la base des revenus mentionnés à l’alinéa 6, mais aussi de tous les éléments du revenu provenant de l’Etat-source qui sont attribués à la Suisse en vertu de la
+convention correspondante contre les doubles impositions.
 
 Section 4 Exonérations
 Art. 15 Allégements fiscaux
@@ -169,9 +179,12 @@ I. Principe(6)
 1 Sont imposables tous les revenus provenant d’une activité exercée dans le cadre de rapports de travail, qu’elle soit régie par le droit privé ou par le droit public, y compris les revenus
 accessoires, tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les
 tantièmes, les avantages appréciables en argent dérivant de participations de collaborateur et les autres avantages appréciables en argent. (6)
-2 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont
-imposables d'après les dispositions de l’article 45.
+2 Quel que soit leur montant, les frais de formation et de perfectionnement à des fins professionnelles assumés par l’employeur, frais de reconversion compris, ne constituent pas des
+avantages appréciables en argent au sens de l’alinéa 1.(8)
+3 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont
+imposables d'après les dispositions de l’article 45.(8)
 Art. 18A(6) IA. Participations de collaborateur
+
 1 Sont considérées comme participations de collaborateur proprement dites :
 a) les actions, les bons de jouissance, les bons de participation, les parts sociales et toute autre participation que l’employeur, la société mère ou une autre société du groupe
 offre au collaborateur;
@@ -184,7 +197,6 @@ prix d’acquisition.
 2 Lors du calcul de la prestation imposable des actions de collaborateur, il est tenu compte des délais de blocage par un escompte de 6% sur la valeur vénale des actions par année de
 blocage. L’escompte est limité à 10 ans.
 3 Les avantages appréciables en argent dérivant d’options de collaborateur non négociables ou non cotées en bourse sont imposés au moment de l’exercice des options. La prestation
-
 imposable est égale à la valeur vénale de l’action moins le prix d’exercice.
 Art. 18C(6) IC. Revenus provenant de participations de collaborateur improprement dites
 Les avantages appréciables en argent dérivant de participations de collaborateur improprement dites sont imposables au moment de l’encaissement de l’indemnité.
@@ -262,6 +274,7 @@ Art. 23 II. Cas particuliers
 1 Sont également considérés comme rendement de la fortune mobilière au sens de l’article 22, alinéa 1, lettre c :
 a) le produit de la vente d’une participation d’au moins 20% au capital-actions ou au capital social d’une société de capitaux ou d’une société coopérative représentant un transfert
 de la fortune privée à la fortune commerciale d’une autre personne physique ou d’une personne morale, pour autant que de la substance non nécessaire à l’exploitation, existante
+
 et susceptible d’être distribuée au sens du droit commercial au moment de la vente, soit distribuée dans les 5 ans avec la participation du vendeur; il en va de même lorsque
 plusieurs participants procèdent en commun à la vente d’une telle participation ou que plusieurs participations représentant ensemble au moins 20% sont vendues dans les 5
 ans; si de la substance est distribuée, le vendeur est, le cas échéant, imposé ultérieurement en procédure de rappel d’impôt au sens des articles 59, alinéa 1, 60 et 61 de la loi
@@ -275,7 +288,6 @@ seraient pas rendus.
 Art. 24 Rendement de la fortune immobilière
 1 Le rendement de la fortune immobilière est imposable, en particulier :
 a) tous les revenus provenant de la location, de l'affermage, de l'usufruit ou d'autres droits de jouissance;
-
 b) la valeur locative des immeubles ou de parties d'immeubles dont le contribuable se réserve l'usage en raison de son droit de propriété ou d'un droit de jouissance obtenu à titre
 gratuit;
 c) les revenus de droits de superficie;
@@ -329,12 +341,14 @@ travaux administratifs et les indemnités pour les prestations fournies volontai
 Section 3 Détermination du revenu net
 Art. 28 En règle générale
 Le revenu net se calcule en défalquant du total des revenus imposables les déductions générales et les frais mentionnés aux articles 29 à 37.
-Art. 29 Déductions liées à l’exercice d’une activité lucrative dépendante
-Sont déduits du revenu :
-a) les frais professionnels, soit notamment les frais de déplacement, les frais supplémentaires résultant des repas pris hors du domicile, les frais de vêtements spéciaux, fixés
-forfaitairement à 3% du revenu de chaque contribuable, correspondant au revenu brut après les déductions prévues à l’article 31, lettres a et b (avant déduction des rachats), à
-concurrence d'un montant minimum de 600 F et d'un maximum de 1 700 F. La justification de frais effectifs plus élevés demeure réservée;
-b) les frais de perfectionnement et de reconversion professionnels en rapport avec l'activité exercée.
+Art. 29(8) Déductions liées à l’exercice d’une activité lucrative dépendante
+1 Sont déduits du revenu :
+a) les frais de déplacement nécessaires entre le domicile et le lieu de travail jusqu’à concurrence de 500 F; (10)
+b) les frais supplémentaires résultant des repas pris hors du domicile et du travail par équipe;
+c) les autres frais indispensables à l'exercice de la profession; l'article 36B est réservé.
+2 La totalité des frais professionnels mentionnés à l’alinéa 1, lettres a à c, est fixée forfaitairement à 3% du revenu de chaque contribuable, correspondant au revenu brut après les
+déductions prévues à l’article 31, lettres a et b (avant déduction des rachats), à concurrence d'un montant minimum de 600 F et d'un maximum de 1 700 F. La justification de frais
+effectifs plus élevés demeure réservée.
 Art. 30 Déductions liées à l’exercice d’une activité lucrative indépendante
 Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou professionnel. Font notamment partie de ces frais :
 a) les dépenses faites pour l'exploitation d'un commerce, d'une industrie ou d'une entreprise et celles qui sont nécessaires pour l'exercice d'une profession ou d'un métier;
@@ -357,10 +371,12 @@ déficitaire dans le cadre d’un assainissement. Ces principes sont aussi appli
 g) les versements légaux, les cotisations et les primes aux caisses de compensation, en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de
 gain, maternité, et aux caisses d'assurance contre le chômage;
 h) les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que
+
 toute utilisation contraire à leur but soit exclue;
 i) la taxe professionnelle communale;
 j) les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de
-capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition.
+capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
+k) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (8)
 Art. 31 Déductions de prévoyance
 Sont déduits du revenu les versements dans un but de prévoyance et les revenus des capitaux d'épargne dans la mesure ci-après :
 a) les cotisations versées par le contribuable aux caisses de compensation en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain,
@@ -374,7 +390,6 @@ Ces limites sont portées au double lorsque les deux époux, respectivement le c
 prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour
 les époux est portée à une fois et demie;
 2° cette déduction est augmentée de 900 F pour chaque charge de famille au sens de l'article 39, alinéa 2.
-
 Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des
 charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du
 couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée.
@@ -386,7 +401,7 @@ a) les primes d'assurance-maladie et celles d'assurances-accidents qui ne tomben
 concurrence d'un montant équivalant, pour l'année fiscale considérée, au double de la prime moyenne cantonale relative à l'assurance obligatoire des soins déterminée par
 l'Office fédéral de la santé publique par classe d'âge des assurés;
 b) les frais provoqués par la maladie et les accidents du contribuable ou d’une personne à sa charge, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent
-0,5% des revenus imposables diminués des déductions prévues aux articles 29 à 36A de la présente loi (avant déduction des frais eux-mêmes);(4)
+0,5% des revenus imposables diminués des déductions prévues aux articles 29 à 36B de la présente loi (avant déduction des frais eux-mêmes);(8)
 c) les frais liés au handicap du contribuable ou d’une personne à sa charge, lorsque le contribuable ou cette personne est handicapé au sens de la loi fédérale sur l’élimination
 des inégalités frappant les personnes handicapées, du 13 décembre 2002, et que le contribuable supporte lui-même ces frais.
 Art. 33 Contribution d’entretien
@@ -415,10 +430,15 @@ profession, du commerce ou de l'entreprise de l'autre; une déduction analogue e
 profession, son commerce ou son entreprise.
 Art. 36A(4) Gains de loterie
 Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 F.
+Art. 36B(8) Frais de formation et de perfectionnement à des fins professionnelles
+Sont déduits du revenu les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 F pour autant que le
+contribuable remplisse l’une des conditions suivantes :
+a) il est titulaire d’un diplôme du degré secondaire II;
+b) il a atteint l’âge de 20 ans et suit une formation visant à l’obtention d’un diplôme autre qu’un premier diplôme du degré secondaire II.
 Art. 37 Déduction des dons
 1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt
-en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36A. Les dons en faveur de
-la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure. (4)
+en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36B. Les dons en faveur de
+la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure. (8)
 2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 F en faveur d’un parti politique, pour autant alternativement que ce parti :
 a) soit inscrit au registre des partis conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
 b) soit représenté au Grand Conseil;
@@ -426,7 +446,7 @@ c) ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conse
 Art. 38 Frais et dépenses non déductibles
 Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 a) les frais d'entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses privées résultant de sa situation professionnelle;
-b) les frais de formation professionnelle;
+b) (8)
 c) les sommes affectées au remboursement des dettes;
 d) les frais d'acquisition, de production ou d'amélioration d'éléments de fortune, y compris les intérêts sur crédit de construction;
 e) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts étrangers analogues; (3)
@@ -447,6 +467,7 @@ l’entretien;
 Enfants majeurs
 
 b) chaque enfant majeur, jusqu'à l’âge de 25 ans révolus, qui est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement
+
 d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 F, lorsqu’il n’a pas un revenu supérieur à 15 333 F (charge entière) ou 23 000 F (demicharge), pour celui des parents qui pourvoit à son entretien;
 Proches incapables de subvenir entièrement à leurs besoins
 
@@ -467,15 +488,17 @@ F
 
 F
 
-F
-0 à
-
-57 500
-
 majorée
 
 (un époux rentier) (deux époux rentiers)
 F
+
+F
+
+0 à
+
+57 500
+
 10 000
 
 11 500
@@ -671,7 +694,6 @@ Art. 44 Procédure simplifiée
 1 Pour les petites rémunérations provenant d’une activité lucrative salariée, l’impôt est prélevé au taux de 4,5% sans tenir compte des autres revenus, ni d’éventuels frais
 professionnels ou déductions sociales, à la condition que l’employeur paie l’impôt dans le cadre de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale concernant des
 mesures en matière de lutte contre le travail au noir, du 17 juin 2005. Les impôts cantonaux et communaux sur ces rémunérations sont ainsi acquittés.
-
 2 L’article 18, alinéa 1, lettre a, de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est applicable par analogie.
 3 Le débiteur de la prestation imposable a l’obligation de verser périodiquement les impôts à la caisse de compensation AVS compétente.
 4 La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu. Elle verse à l’autorité fiscale compétente les impôts
@@ -740,6 +762,7 @@ ventes effectuées à des prix de caractère spéculatif;
 e) les autres immeubles, notamment les villas, parcs, jardins d'agrément, ainsi que les immeubles en copropriété par étage, sont estimés en tenant compte du coût de leur
 construction, de leur état de vétusté, de leur ancienneté, des nuisances éventuelles, de leur situation, des servitudes et autres charges foncières les grevant, de prix d'achats
 récents ou d'attribution ensuite de succession ou de donation et des prix obtenus pour d'autres propriétés de même nature qui se trouvent dans des conditions analogues, à
+
 l'exception des ventes effectuées à des prix de caractère spéculatif.
 Cette estimation est diminuée de 4% par année d'occupation continue par le même propriétaire ou usufruitier, jusqu'à concurrence de 40%. Il est également tenu compte de la
 durée d'occupation continue par le précédent propriétaire, lorsqu'il s'agit, en cas de liquidation du régime matrimonial, de donation, d'acquisition par avancement d'hoirie ou par
@@ -763,7 +786,6 @@ b) Immeubles estimés
 3 Lorsque, pendant cette période, un immeuble est aliéné à titre onéreux ou à titre gratuit, ou dévolu pour cause de mort, la valeur d'aliénation ou la valeur de succession retenue par le
 département pour la perception des droits d'enregistrement et de succession se substitue à la valeur d'estimation pour le reste de la période décennale.
 4 Pour le reste de la période décennale, l'adaptation de la valeur d'estimation selon l'alinéa 3 est suspendue :
-
 a) pour les propriétés rurales, tant qu'elles sont exploitées à des fins exclusivement agricoles par le propriétaire;
 b) en cas de succession, pour le logement principal de la personne décédée, s'il est attribué en propriété ou en usufruit à un héritier qui faisait ménage commun avec elle, tant
 que cet héritier continue à occuper personnellement le logement comme résidence principale;
@@ -1099,10 +1121,11 @@ l'assujettissement du conjoint survivant.
 précédant celle au cours de laquelle ces enfants deviennent majeurs.
 
 Chapitre VI Compensation des effets de la progression à froid
+
 Art. 67 Adaptation au renchérissement
 1 Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée.
-2 Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 27,
-lettre m, 29, lettre a, 31, lettre d, 35, 36, 36A, 39, 40, 47, lettre h, et 58.(5)
+2 Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 14,
+alinéa 3, lettre a, 27, lettre m, 29, alinéa 1, lettre a, et alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.(10)
 3 L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre de
 l’année t-2 à août de l’année t-1, arrondie à une décimale.
 4 Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement ainsi que les barèmes indexés; les montants adaptés sont publiés tous les 4 ans.
@@ -1118,7 +1141,6 @@ c) la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LI
 d) la loi sur l'imposition des personnes physiques – Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22 septembre 2000;
 e) la loi sur l'imposition des personnes physiques – Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la progression à froid (LIPPV), du 22 septembre 2000.
 2 Restent toutefois réservées les dispositions prévues à l’article 72, alinéa 1.
-
 Art. 70 Dispositions procédurales
 La loi de procédure fiscale, du 4 octobre 2001, dispose des règles de procédure pour l’application de la présente loi.
 Art. 71 Entrée en vigueur
@@ -1153,6 +1175,20 @@ Modification du 29 août 2013
 
 8 La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée
 en vigueur du nouveau droit.(5)
+Modification du 18 septembre 2015
+
+9 L'adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 29, alinéa 2, est effectuée conformément aux alinéas 4 et 5 du présent article. (8)
+10 La première adaptation au renchérissement, selon l'article 67, alinéa 2, du montant prévu à l'article 36B a lieu pour la période fiscale 2017. L'indice de renchérissement pour l'année
+de référence est celui pour l'année 2016.(8)
+Modification du 15 octobre 2015
+
+11 Pour les personnes physiques qui sont imposées d’après la dépense le 1 er janvier 2016, l’ancienne teneur de l’article 14 est encore applicable jusqu’à l’année fiscale 2020. (9)
+12 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 14, alinéa 3, lettre a, a lieu pour la période fiscale 2017. L’indice de
+renchérissement pour l’année de référence est celui pour l’année 2016.(9)
+Modification du 17 décembre 2015
+
+13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa 1, lettre a, a lieu pour la période fiscale 2017. L’indice de
+renchérissement pour l’année de référence est celui pour l’année 2016.(10)
 
 RSG
 
@@ -1189,8 +1225,16 @@ Entrée en vigueur
 01.01.2014
 
 19.09.2014
+18.09.2015
 
 01.01.2013
+01.01.2016
+
+15.10.2015
+17.12.2015
+
+01.01.2016
+01.01.2016
 
 Modifications et commentaires :
 a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur)
@@ -1203,3 +1247,8 @@ n.t. : 26/e, 32/b, 37/1, 67/2
 6. n. : 18A, 18B, 18C, 18D, 49A;
 n.t. : 3/2b, 18 (note), 18/1
 7. n.t. : 35
+8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 72/9, 72/10;
+n.t. : 29, 32/b, 37/1, 67/2;
+a. : 38/b
+9. n. : 72/11, 72/12; n.t. : 14, 67/2
+10. n. : 72/13; n.t. : 29/1a, 67/2
