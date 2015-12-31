@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20140101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ der Entsorgung von tierischen Nebenprodukten
 
 916.407
 
-vom 10. November 2004 (Stand am 1. Januar 2014)
+vom 10. November 2004 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 45a Absatz 3 und 53 Absatz 1 des Tierseuchengesetzes
 vom 1. Juli 19661,2
 verordnet:
+
 Art. 1
 
 Beiträge
@@ -51,11 +52,6 @@ Voraussetzungen für die Ausrichtung der Beiträge
 
 1 Für Tiere der Rindergattung werden die Beiträge ausgerichtet:
 
-a.
-
-wenn die Meldung der Geburt eines Tieres bei der Tierverkehrsdatenbank
-eingegangen ist;
-
 AS 2004 4925
 1
 SR 916.40
@@ -80,9 +76,15 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 1
 
 916.407
-b.
 
 Landwirtschaftliche Produktion
+
+a.
+
+wenn die Meldung der Geburt eines Tieres bei der Tierverkehrsdatenbank
+eingegangen ist;
+
+b.
 
 wenn die Meldung der Schlachtung eines Tieres bei der Tierverkehrsdatenbank eingegangen ist und wenn bei der Meldung der Schlachtung:
 1. die Meldung der Geburt in der Tierverkehrsdatenbank registriert ist,
@@ -115,20 +117,12 @@ Auszahlung und Verrechnung der Beiträge
 
 1 Die Betreiberin der Tierverkehrsdatenbank erstellt eine Abrechnung und zahlt die
 
-Beiträge aus. Sie kann diese mit den Gebühren, welche die Betriebe nach der Verordnung vom 16. Juni 200611 über die Gebühren für den Tierverkehr schulden,
-verrechnen.
+Beiträge aus. Sie kann diese mit den fälligen Gebühren nach der Verordnung vom
+28. Oktober 201511 über die Gebühren für den Tierverkehr verrechnen.12
 2 Bei der Überweisung der Beiträge an die Schlachtbetriebe werden die von den
 
-Schlachtbetrieben nach Artikel 38a der Tierseuchenverordnung vom 27. Juni 199512
-zu erhebenden Schlachtabgaben abgezogen.13
-Art. 4
-
-Rechtsmittel
-
-1 Wer mit der Abrechnung der Beiträge oder der Schlachtabgaben nicht einverstan-
-
-den ist, kann innert 30 Tagen beim Bundesamt für Landwirtschaft eine Verfügung
-verlangen.14
+Schlachtbetrieben nach Artikel 38a der Tierseuchenverordnung vom 27. Juni 199513
+zu erhebenden Schlachtabgaben abgezogen.14
 
 8
 9
@@ -145,21 +139,28 @@ SR 916.441.22
 Fassung gemäss Ziff. III der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5475).
 SR 916.404.2
+Fassung gemäss Art. 7 Abs. 2 der V vom 28. Okt. 2015 über die Gebühren für den Tierverkehr, in Kraft seit 1. Jan. 2016 (AS 2015 4577).
 SR 916.401
 Eingefügt durch Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 947).
-Fassung gemäss Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 947).
 
 Ausrichtung von Beiträgen an die Kosten
 der Entsorgung von tierischen Nebenprodukten. V
 
+Art. 4
+
 916.407
 
+Rechtsmittel
+
+1 Wer mit der Abrechnung der Beiträge oder der Schlachtabgaben nicht einverstan-
+
+den ist, kann innert 30 Tagen beim Bundesamt für Landwirtschaft eine Verfügung
+verlangen.15
 2 Die Verfügung unterliegt der Beschwerde nach den allgemeinen Bestimmungen
 
-über die Bundesrechtspflege.15
-3 …16
+über die Bundesrechtspflege.16
+3 …17
 
 Art. 5
 
@@ -178,9 +179,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 15
-
 16
 
+17
+
+Fassung gemäss Ziff. I der V vom 15. März 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 947).
 Fassung gemäss Ziff. II 103 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 Aufgehoben durch Ziff. II 103 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
