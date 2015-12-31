@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.21"
 title: "Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/8571/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/8572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2353"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zur Bundesgesetzgebung über die
 Ausländerinnen und Ausländer *
-vom 29. Oktober 2007 (Stand 1. Juli 2011)
+vom 29. Oktober 2007 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen
@@ -22,11 +22,11 @@ und Ausländer1) und Art. 74 Abs. 2 der Kantonsverfassung2),
 verordnet:
 Art. 1
 
-Departement Sicherheit und Justiz
+Departement Inneres und Sicherheit *
 
 1
 
-Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Sicherheit und Justiz.
+Der Vollzug der Bundesgesetzgebung über die Ausländerinnen und Ausländer steht unter Aufsicht des Departements Inneres und Sicherheit. *
 Art. 2
 
 Migrationsamt *
@@ -48,10 +48,9 @@ AuG (SR 142.20)
 bGS 111.1
 3)
 Vgl. Art. 73 ff. AuG, SR 142.20
-2)
-
 * vgl. Änderungstabelle am Schluss des Erlasses
-997
+Lf. Nr. / Abl. 997
+2)
 
 1
 
@@ -65,7 +64,7 @@ Richterliche Behörde
 1
 
 Zuständige richterliche Behörde für Zwangsmassnahmen im Sinne des
-Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Obergerichtes1). *
+Bundesgesetzes ist die Einzelrichterin oder der Einzelrichter des Obergerichtes4). *
 Art. 4
 
 Gemeinde *
@@ -108,7 +107,7 @@ Inkrafttreten
 
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
-1)
+4)
 
 Vgl. Art. 29 Abs. 1 lit. c Justizgesetz (bGS 145.31)
 bGS 122.22
@@ -126,89 +125,63 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+11.05.2015
+11.05.2015
 
 Inkrafttreten
 01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2016
+01.01.2016
 
 Element
 Erlasstitel
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4a
+Art. 1
+Art. 1 Abs. 1
 
 Änderung
 geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 2
-
 Titel geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 2 Abs. 1
-
 geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 3 Abs. 1
-
 geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 4
-
 Titel geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 4 Abs. 1
-
 geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 4 Abs. 2
-
 geändert
-
-06.06.2011
-
-01.07.2011
-
-Art. 4a
-
 eingefügt
+Titel geändert
+geändert
 
 Lf. Nr. / Abl.
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 3
 
@@ -219,88 +192,62 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
+Art. 1
+Art. 1 Abs. 1
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4a
+
+4
 
 Beschluss
+06.06.2011
+11.05.2015
+11.05.2015
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
+06.06.2011
 06.06.2011
 
 Inkrafttreten
 01.07.2011
+01.01.2016
+01.01.2016
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
 
 Änderung
 geändert
-
-Art. 2
-
-06.06.2011
-
-01.07.2011
-
 Titel geändert
-
-Art. 2 Abs. 1
-
-06.06.2011
-
-01.07.2011
-
 geändert
-
-Art. 3 Abs. 1
-
-06.06.2011
-
-01.07.2011
-
-geändert
-
-Art. 4
-
-06.06.2011
-
-01.07.2011
-
 Titel geändert
-
-Art. 4 Abs. 1
-
-06.06.2011
-
-01.07.2011
-
 geändert
-
-Art. 4 Abs. 2
-
-06.06.2011
-
-01.07.2011
-
 geändert
-
-Art. 4a
-
-06.06.2011
-
-01.07.2011
-
+Titel geändert
+geändert
+geändert
 eingefügt
 
-4
-
 Lf. Nr. / Abl.
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
-1189/Abl.
-2011, S. 664
+1189/2011, S. 664
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
+1189/2011, S. 664
