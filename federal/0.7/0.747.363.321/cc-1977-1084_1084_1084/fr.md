@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2014-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20140320/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20140320-fr-xml.xml"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20160101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 20 mars 2014)
+(État le 1<sup>er</sup> janvier 2016)
 
 Les parties à la présente Convention,
 
@@ -277,7 +277,7 @@ k)[^18] Un navire qui a une capacité de manœuvre restreinte lorsqu’il effect
 
 l)[^19] Un navire qui a une capacité de manœuvre restreinte lorsqu’il effectue une opération en vue de poser, de réparer ou de relever un câble sous-marin à l’intérieur d’un dispositif de séparation du trafic, est dispensé de satisfaire à la présente règle dans la mesure nécessaire pour effectuer l’opération.
 
-### Section II Conduite des navires en vue les uns des autres
+## Section II Conduite des navires en vue les uns des autres
 
 ###### Règle 11 Champ d’application
 
@@ -359,7 +359,7 @@ e) Un hydravion amerri doit, en règle générale, se tenir largement à l’éc
 - f)[^21] i) Un navion doit, lorsqu’il décolle, atterrit ou vole près de la surface, se maintenir à bonne distance de tous les autres navires et éviter de gêner leur navigation.
 - ii) Un navion exploité à la surface de l’eau doit observer les règles de la présente partie en tant que navire à propulsion mécanique.
 
-### Section III Conduite des navires par visibilité réduite
+## Section III Conduite des navires par visibilité réduite
 
 ###### Règle 19 Conduite des navires par visibilité réduite
 
@@ -376,7 +376,7 @@ d) Un navire qui détecte au radar seulement la présence d’un autre navire do
 
 e) Sauf lorsqu’il a été établi qu’il n’existe pas de risque d’abordage, tout navire qui entend, dans une direction qui lui paraît être sur l’avant du travers, le signal de brume d’un autre navire, ou qui ne peut éviter une situation très rapprochée avec un autre navire situé sur l’avant du travers, doit réduire sa vitesse au minimum nécessaire pour maintenir son cap. Il doit, si nécessaire, casser son erre et, en toutes circonstances, naviguer avec une extrême précaution jusqu’à ce que le risque d’abordage soit passé.
 
-### Partie C Feux et marques
+# Partie C Feux et marques
 
 ###### Règle 20 Champ d’application
 
@@ -603,7 +603,7 @@ f)[^45] Les navires de longueur inférieure à 12 mètres, lorsqu’ils sont éc
 
 Un hydravion ou un navion qui est dans l’impossibilité de montrer les feux et marques présentant les caractéristiques ou situés aux emplacements prescrits par les règles de la présente partie, doit montrer des feux et marques se rapprochant le plus possible de ceux prescrits par ces règles.
 
-### Partie D Signaux sonores et lumineux
+# Partie D Signaux sonores et lumineux
 
 ###### Règle 32 Définitions
 
@@ -687,7 +687,7 @@ Tout navire peut, s’il juge nécessaire d’appeler l’attention d’un autre
 
 Un navire qui est en détresse et demande assistance doit utiliser ou montrer les signaux décrits[^60] à l’Annexe IV du présent Règlement.
 
-### Partie E Exemptions
+# Partie E Exemptions
 
 ###### Règle 38 Exemptions
 
@@ -709,6 +709,35 @@ f) Changement de l’emplacement des feux de côté résultant des prescriptions
 g) Spécifications du matériel de signalisation sonore prescrites par l’Annexe III du présent Règlement:[^65] neuf ans à compter de la date d’entrée en vigueur du présent Règlement.
 
 h)[^66] Changement de l’emplacement des feux visibles, sur tout l’horizon résultant des prescriptions de la section 9 b) de l’Annexe I du présent Règlement: exemption permanente.
+
+# Partie F[^67] Vérification du respect des dispositions de la Convention
+
+###### Règle 39 Définitions
+
+a) *Audit* désigne un processus systématique, indépendant et dûment étayé qui vise à obtenir des preuves d’audit et à les analyser objectivement pour déterminer la mesure dans laquelle les critères d’audit sont remplis.
+
+b) *Programme d’audit* désigne le Programme d’audit des États Membres de l’OMI que l’Organisation a établi et qui tient compte des directives élaborées par l’Organisation.
+
+c) *Code d’application* désigne le Code d’application des instruments de l’OMI (Code III), que l’Organisation a adopté par la résolution A.1070(28).
+
+d) *Norme d’audit* désigne le Code d’application.
+
+###### Règle 40 Application
+
+Les Gouvernements contractants utilisent les dispositions du Code d’application lorsqu’ils s’acquittent des devoirs et responsabilités qui leur incombent en vertu de la présente Convention.
+
+###### Règle 41 Vérification de la conformité
+
+a) Toute Partie contractante fait l’objet d’audits périodiques qu’effectue l’Organisation conformément à la norme d’audit en vue de vérifier qu’elle respecte et applique les dispositions de la présente Convention.
+
+b) Le Secrétaire général de l’Organisation est responsable de l’administration du Programme d’audit conformément aux directives élaborées par l’Organisation.
+
+c) Il incombe à toute Partie contractante de faciliter la conduite de l’audit et la mise en œuvre d’un programme d’action visant à donner suite aux conclusions, en se fondant sur les directives adoptées par l’Organisation.
+
+d) L’audit de chaque Partie contractante doit:
+
+- i) suivre un calendrier global établi par le Secrétaire général de l’Organisation qui tienne compte des directives élaborées par l’Organisation, et
+- ii) être effectué à des intervalles réguliers, compte tenu des directives élaborées par l’Organisation.
 
 Annexe I
 
@@ -743,7 +772,7 @@ h) Lorsqu’ils sont réunis en un fanal combiné et portés par un navire à pr
 i) Lorsque les règles prescrivent deux ou trois feux superposés, ceux-ci doivent être espacés de la manière suivante:
 
 - i) à bord d’un navire de longueur égale ou supérieure à 20 mètres, ces feux doivent être espacés de 2 mètres au moins; le feu inférieur doit se trouver à une hauteur de 4 mètres au moins au-dessus du plat-bord, sauf si le navire est tenu de porter un feu de remorquage;
-- [tab] ii)[^67]
+- [tab] ii)[^68]
 - iii) lorsque trois feux sont portés, ils doivent être placés à intervalles réguliers.
 
 j) Le feu le plus bas des deux feux visibles sur tout l’horizon prescrits pour les navires en train de pêcher doit se trouver à une hauteur au-dessus des feux de côté au moins égale à deux fois la distance qui sépare les deux feux verticaux.
@@ -859,7 +888,7 @@ Les feux non électriques doivent avoir autant que possible les intensités mini
 
 Nonobstant les dispositions de la section 2 f) de la présente Annexe, le feu de manœuvre décrit à la règle 34 b) doit être situé dans le même plan axial que le feu ou les feux de tête de mât et, lorsque cela est possible, à une distance verticale de 2 mètres au moins au-dessus du feu de tête de mât avant, à condition d’être porté à une distance verticale d’au moins 2 mètres au-dessus ou au-dessous du feu de tête de mât arrière. S’il n’y a qu’un seul feu de tête de mât, le feu de manœuvre, s’il existe, doit être installé à l’endroit le plus visible, à une distance verticale d’au moins deux mètres du feu de tête de mât.
 
-## 13. Engins à grande vitesse[^68]
+## 13. Engins à grande vitesse[^69]
 
 a) Le feu de tête de mât des engins à grande vitesse peut être placé à une hauteur qui, par rapport à la largeur de l’engin, est inférieure à celle qui est prescrite au par. 2 a) i) de la présente annexe, à condition que l’angle à la base du triangle isocèle formé par le feu de tête de mât et les feux de côté, vus de face, ne soit pas inférieur à 27°.
 
@@ -1162,8 +1191,8 @@ Champ d’application le 20 mars 2014
 | Sainte-Hélène et dépendances <br> (Ascension et Tristan da <br> Cunha) | 8 août | 1977 A | 15 juillet | 1977 |
 | Russie | 9 novembre | 1973 A | 15 juillet | 1977 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 juin | 2004 |
-| Sainte-Lucie | 20 mai | 2004 | 20 mai | 2004 |
 | Saint-Vincent-et-les Grenadines | 28 octobre | 1983 A | 28 octobre | 1983 |
+| Sainte-Lucie | 20 mai | 2004 | 20 mai | 2004 |
 | Samoa | 23 octobre | 1979 A | 23 octobre | 1979 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 octobre | 1998 |
 | Sénégal | 27 octobre | 1978 A | 27 octobre | 1978 |
@@ -1261,5 +1290,6 @@ Champ d’application le 20 mars 2014
 [^64]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^65]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^66]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^67]: Sans objet dans le texte français
-[^68]: Se reporter au Recueil international de règles de sécurité applicables aux engins à grande vitesse de 1994 et au Recueil international de règles de sécurité applicables aux engins à grande vitesse, 2000.
+[^67]: Introduite par la D de l’OMI du 4 déc. 2013, en vigueur pour la Suisse depuis le 1er janv. 2016 (RO 2025 324).
+[^68]: Sans objet dans le texte français
+[^69]: Se reporter au Recueil international de règles de sécurité applicables aux engins à grande vitesse de 1994 et au Recueil international de règles de sécurité applicables aux engins à grande vitesse, 2000.
