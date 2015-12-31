@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48437/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/48442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -58,25 +58,22 @@ d'assurance-maladie et de prise en charge des créances irrécouvrables.
 
 832.115
 
-2
+2 Elle communique son calcul sous forme d'attestation ou de décision à
 
-Elle communique son calcul sous forme d'attestation ou de décision à
 chaque assuré ou famille (art. 15 et 19).
 3
 
 Elle annonce régulièrement le droit à la réduction des primes aux
 assureurs.
-4
+4 Elle édicte les directives nécessaires en la matière.
 
 Assureurs
 
-Elle édicte les directives nécessaires en la matière.
-
 Art. 5 1 Les assureurs informent et conseillent leurs assurés en matière
 de réduction des primes.
-2
+2 Ils fournissent tout
 
-Ils fournissent tout renseignement utile au sujet du décompte annuel
+renseignement utile au sujet du décompte annuel
 transmis à la Caisse de compensation.
 Agences
 communales
@@ -85,9 +82,8 @@ AVS
 Art. 6 1 Les agences communales AVS renseignent et conseillent les
 assurés lors de leurs démarches visant à obtenir une réduction des
 primes.
-2
+2 Elles tiennent des formules de demande de réduction des primes à la
 
-Elles tiennent des formules de demande de réduction des primes à la
 disposition des assurés.
 SECTION 3 : Calcul des réductions
 Principes
@@ -100,18 +96,16 @@ réductions.
 Sous réserve de l'article 10, il définit la réduction maximale qui
 correspond à un pourcentage de la prime de l'assureur qui offre, sur
 l'ensemble du territoire cantonal, la prime la plus avantageuse.
-3
+3 La prime la plus avantageuse selon l'alinéa 2 est calculée séparément
 
-La prime la plus avantageuse selon l'alinéa 2 est calculée séparément
 pour les adultes, les adultes de moins de 25 ans révolus et les enfants de
 moins de 18 ans révolus.
-4
+4 La prime est réduite, pour les enfants de moins de 18 ans révolus et les
 
-La prime est réduite, pour les enfants de moins de 18 ans révolus et les
 adultes de moins de 25 ans en formation qui sont à la charge de leurs
 parents, d'au moins la moitié de la prime cantonale moyenne fixée dans
 l'ordonnance du DFI relative aux primes moyennes de l'assurance
-obligatoire des soins pour le calcul des prestations complémentaires5).
+obligatoire des soins pour le calcul des prestations complémentaires 5).
 
 2
 
@@ -123,9 +117,7 @@ déterminant
 Art. 8 1 Le revenu imposable taxé définitivement pour l'avant-dernière
 année fiscale qui précède l'année d'assurance sert de base de calcul du
 revenu déterminant.
-2
-
-Le revenu imposable est corrigé de la manière suivante :
+2 Le revenu imposable est corrigé de la manière suivante :
 
 a) le rendement ou l'excédent de dépenses provenant de la propriété
 immobilière, tous les intérêts passifs, les pertes des exercices
@@ -142,9 +134,9 @@ e) la déduction par enfant à charge est majorée d'un montant fixé chaque
 année;
 f) un pourcentage allant jusqu'à 5 % de la fortune imposable taxée
 définitivement est ajouté; il est arrêté chaque année.
-3
+3 Pour les
 
-Pour les personnes imposées à la source, le revenu imposable taxé
+personnes imposées à la source, le revenu imposable taxé
 définitivement pour l'année fiscale qui précède l'année d'assurance ou, à
 défaut, le revenu de l'année d'assurance sert de base de calcul au revenu
 déterminant. Seules les corrections prévues à l'alinéa 2, lettres c, d et e,
@@ -153,13 +145,11 @@ d'assurance, pour autant que les membres de leur famille résident en
 Suisse au 1er janvier de l'année d'assurance considérée ou qu'ils y
 prennent domicile à la même date. Les requérants vivant seuls en Suisse
 sont considérés comme célibataires.
-4
+4 Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
 
-Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
 réductions.
-5
+5 Le revenu déterminant pour les parents est également valable pour les
 
-Le revenu déterminant pour les parents est également valable pour les
 enfants dont ils assument la charge.
 Calcul des
 réductions
@@ -185,16 +175,16 @@ revenu déterminant.
 b) Réduction
 totale des primes
 
-Art. 108) Une réduction totale de la prime est accordée aux catégories
+Art. 108)9) Une réduction totale de la prime est accordée aux catégories
 d'assurés suivantes :
 a) les bénéficiaires de prestations complémentaires à l'AVS/AI jusqu’à
-concurrence de la prime moyenne cantonale fixée dans l’ordonnance
-du DFI5);
+concurrence de la prime de l'assureur qui offre, sur l'ensemble du
+territoire cantonal, la prime la plus avantageuse en tiers payant;
 b) les bénéficiaires de prestations d'aide sociale, y compris ceux qui
 pourraient obtenir de l'aide sociale s'ils ne bénéficiaient pas de la
 réduction de prime, jusqu'à concurrence de la prime de l'assureur qui
 offre, sur l'ensemble du territoire cantonal, la prime la plus
-avantageuse.
+avantageuse en tiers payant.
 
 c) Couverture
 des primes,
@@ -209,19 +199,24 @@ irrécouvrables
 Art. 11 1 Une partie des subsides sert à financer les primes et les intérêts
 moratoires qui s'avèrent irrécouvrables conformément à l’article
 64a LAMal1).
-2
+1bis Les primes et les intérêts moratoires irrécouvrables des bénéficiaires
 
-Les participations aux coûts qui s'avèrent irrécouvrables sont à charge
+de prestations complémentaires à l'AVS/AI sont mis à la charge de ces
+derniers en déduction du montant de leur prestation complémentaire
+mensuelle s'ils possèdent une fortune nette après déduction de la valeur
+prise en compte pour leur immeuble servant d'habitation au sens de
+l'article 11, alinéas 1, lettre c, et 1bis, LPC2).10)
+2 Les participations aux coûts qui s'avèrent irrécouvrables sont à charge
+
 de l’aide sociale; la Caisse de compensation transmet le décompte
 annuel des montants pris en charge au Service de l’action sociale.
-3
+3 Les frais de poursuite sont imputés à l’Office cantonal des assurances
 
-Les frais de poursuite sont imputés à l’Office cantonal des assurances
 sociales.
-4
-
 L’organe de contrôle au sens de l’article 64a, alinéa 3, LAMal1) est
 l’organe de révision selon l’article 86 OAMal3).
+4
+
 SECTION 4 : Procédure
 Cercle des
 bénéficiaires
@@ -230,22 +225,20 @@ Art. 12 1 Les personnes soumises à l'obligation de s'assurer dans le
 Canton bénéficient, sur demande, de réductions de primes si leur revenu
 déterminant ne dépasse pas le montant maximal fixé par le
 Gouvernement.
-2
-
-Exceptions
-
-Les articles 10 et 18 demeurent réservés.
-
-Art. 13 Ne bénéficient pas des réductions de primes :
-a) les personnes qui se sont assurées à titre facultatif;
-
 4
 
 832.115
 
+2 Les articles 10 et 18 demeurent réservés.
+
+Exceptions
+
+Art. 13 Ne bénéficient pas des réductions de primes :
+a) les personnes qui se sont assurées à titre facultatif;
 b) les personnes qui ont été taxées d'office par le Service des
-contributions selon l'article 140 de la loi d'impôt6) faute d'avoir rempli
+contributions selon l'article 140 de la loi d'impôt 6) faute d'avoir rempli
 une déclaration d'impôt.
+
 Demande
 a) En général
 
@@ -258,30 +251,31 @@ b) Attestation
 Art. 15 1 La Caisse de compensation fournit une attestation à chaque
 assuré ou famille qui a droit aux réductions des primes (art. 4, al. 2) dans
 la mesure où il n'en bénéficiait pas l'année précédente.
-2
+2 L'assuré présente l'attestation dûment remplie, signée et accompagnée
 
-L'assuré présente l'attestation dûment remplie, signée et accompagnée
 de son certificat d'assurance-maladie à la Caisse de compensation à titre
 de demande.
-3
+3 L'attestation indique le revenu déterminant et le montant de la réduction
 
-L'attestation indique le revenu déterminant et le montant de la réduction
 de la prime mensuelle ou annuelle.
-4
+4 Ne reçoivent pas d'attestation :
 
-Ne reçoivent pas d'attestation :
+
+
+
+
+
+
 les personnes imposées à la source;
 les assurés âgés de moins de 25 ans;
 les personnes bénéficiant de l'aide sociale;
 les personnes taxées à titre provisoire;
 les personnes assujetties à l'impôt à titre partiel et domiciliées dans le
 Canton;
-les personnes arrivées dans le Canton durant l'année qui précède
+ les personnes arrivées dans le Canton durant l'année qui précède
 l'année d'assurance.
+5 L'attestation des parents est également valable pour les enfants dont ils
 
-5
-
-L'attestation des parents est également valable pour les enfants dont ils
 assument l'entretien.
 c) Formule de
 demande
@@ -291,15 +285,14 @@ nécessaires sur la formule de demande avec les annexes exigées et les
 transmet à la Caisse de compensation qui calcule le revenu déterminant
 sur la base de la décision de taxation remise par le Service des
 contributions ou l'assuré.
-2
-
-Les assurés imposés à la source joignent une attestation du dernier
-salaire à leur formule de demande.
 
 5
 
 832.115
+2
 
+Les assurés imposés à la source joignent une attestation du dernier
+salaire à leur formule de demande.
 d) Assurés de
 moins de 25 ans
 
@@ -338,16 +331,15 @@ droit à la
 réduction des
 primes
 
-Art. 21 1 Le droit à la réduction des primes prend naissance le 1er janvier
+Art. 21 1 Le droit à la réduction des primes prend naissance le 1 er janvier
 de l'année au cours de laquelle la demande est déposée.
 2
 
 En cas d'admission d'un assuré au cours de l'année, le droit à la
 réduction des primes naît le premier jour du mois de l'affiliation, à
 condition que la demande soit déposée avant la fin de cette année.
-3
+3 Le droit à la réduction des primes prend fin le dernier jour du mois du
 
-Le droit à la réduction des primes prend fin le dernier jour du mois du
 décès ou du départ à l'étranger; il s'éteint dans tous les cas à la fin de
 l'année s'il n'est pas confirmé par la Caisse de compensation pour l'année
 qui suit.
@@ -356,18 +348,17 @@ intermédiaire
 
 Art. 22 1 L'assuré peut demander un ajustement à la baisse du revenu
 déterminant en cours d'année s'il a perdu son emploi.
-2
+2 L'assuré peut demander, sur la base de la taxation définitive de l'année
 
-L'assuré peut demander, sur la base de la taxation définitive de l'année
 fiscale qui précède l'année d'assurance, un ajustement à la baisse du
 revenu déterminant.
-3
-
-Les parents peuvent prétendre à une réduction de primes pour les
-enfants dont ils commencent d'assumer la charge au cours de l'année.
 6
 
 832.115
+3 Les
+
+parents peuvent prétendre à une réduction de primes pour les
+enfants dont ils commencent d'assumer la charge au cours de l'année.
 4
 
 Les assurés en provenance de l'étranger peuvent déposer une
@@ -402,9 +393,7 @@ restant à la fin décembre de la même année, sur la base du montant des
 réductions de primes déterminé pour l’année d’assurance; la différence
 par rapport au décompte final (art. 24) est réglée au cours de l'année
 suivante, en général dans les trois mois.
-2
-
-Il n'est pas versé d'intérêt sur les subsides à payer.
+2 Il n'est pas versé d'intérêt sur les subsides à payer.
 
 Décompte des
 assureurs
@@ -417,29 +406,26 @@ Contrôles
 Art. 25 1 La Caisse de compensation contrôle les décomptes établis par
 les assureurs. Elle peut se rendre dans les administrations des assureurs
 et demander des renseignements aux organes de contrôle des assureurs.
-2
+2 L'organe de révision de la Caisse de compensation vérifie le décompte
 
-L'organe de révision de la Caisse de compensation vérifie le décompte
 cantonal établi par la Caisse de compensation et résume ses
 constatations dans un rapport de révision.
-Restitution
-
-Art. 26 1 Les subsides cantonaux versés à tort doivent être restitués.
 7
 
 832.115
 
-2
+Restitution
 
-L'assureur peut renoncer à la restitution lorsque l'assuré était de bonne
+Art. 26 1 Les subsides cantonaux versés à tort doivent être restitués.
+2 L'assureur peut renoncer à la restitution lorsque l'assuré était de bonne
+
 foi et serait mis dans une situation difficile. Le droit de demander la
 restitution s’éteint un an après le moment où l'assureur a eu
 connaissance du fait, mais au plus tard cinq ans après le versement de la
 prestation. Si la créance naît d’un acte punissable pour lequel le droit
 pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
-3
+3 Si un décompte est incomplet ou présente des inexactitudes, ou si les
 
-Si un décompte est incomplet ou présente des inexactitudes, ou si les
 dispositions fédérales ou cantonales n'ont pas été respectées, les
 subsides cantonaux peuvent être bloqués ou réduits jusqu'à ce que la
 situation soit régularisée.
@@ -449,19 +435,27 @@ Recours
 Art. 27 1 Les décisions d'octroi et de refus de réduction de primes ainsi
 que les attestations de la Caisse de compensation sont sujettes à
 opposition.
-2
+2 Les décisions sur opposition de la Caisse de compensation sont sujettes
 
-Les décisions sur opposition de la Caisse de compensation sont sujettes
 à recours à la Cour des assurances.
-3
+3 La procédure est régie par le Code de procédure administrative 7).
 
-La procédure est régie par le Code de procédure administrative7).
+SECTION 7 : Dispositions transitoire et finales9)
+Disposition
+transitoire
 
-SECTION 7 : Dispositions finales
+27a10) L'article 11, alinéa 1bis, de la présente ordonnance est applicable
+aux primes dues dès le 1er janvier 2016 et aux intérêts moratoires y
+relatifs.
+
 Abrogation
 
 Art. 28 L'ordonnance du 21 novembre 1995 concernant la réduction des
 primes dans l'assurance-maladie est abrogée.
+
+8
+
+832.115
 
 Entrée en
 vigueur
@@ -474,28 +468,22 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
-8
-
-832.115
-
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
 
 RS 832.10
 RS 831.30
-RS 832.102
-RSJU 832.10
-RS 831.309.1
-RSJU 641.11
-RSJU 175.1
-Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis
+3) RS 832.102
+4) RSJU 832.10
+5) RS 831.309.1
+6) RSJU 641.11
+7) RSJU 175.1
+8) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis
 le 1er janvier 2015
+9) Nouvelle teneur selon le ch. I de l'ordonnance du 3 novembre 2015, en vigueur
+depuis le 1er janvier 2016
+10) Introduit par le ch. I de l'ordonnance du 3 novembre 2015, en vigueur depuis le 1 er
+janvier 2016
+2)
 
 9
 
