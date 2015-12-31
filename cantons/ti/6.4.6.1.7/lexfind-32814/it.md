@@ -1,0 +1,45 @@
+---
+jurisdiction: "TI"
+number: "6.4.6.1.7"
+title: "Decreto esecutivo concernente le basi di calcolo per l’applicazione delle riduzioni di premio LAMal per l’anno 2016"
+lang: "it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/189931/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32814"
+format: "pdf"
+---
+
+6.4.6.1.7
+Decreto esecutivo
+concernente le basi di calcolo per l’applicazione delle riduzioni
+di premio LAMal per l’anno 2016
+(del 18 novembre 2015)
+IL CONSIGLIO DI STATO
+DELLA REPUBBLICA E CANTONE TICINO
+visti gli art. 40 e 43b della legge cantonale di applicazione della legge federale sull’assicurazione
+malattie (LCAMal);
+in applicazione dell’Ordinanza federale sulla correzione dei premi del 12 settembre 2014;
+ritenuto il preavviso dell’Istituto delle assicurazioni sociali;
+considerati i principi di Alleggerimento della legislazione cantonale;
+decreta:
+Art. 1
+Le basi di calcolo per le riduzioni di premio nell’assicurazione malattie per l’anno 2016
+sono definite come segue:
+a) periodo fiscale per l’accertamento del reddito disponibile di riferimento: classificazioni
+dell’imposta cantonale per l’anno 2013.
+b) premio medio di riferimento:
+– adulti:
+CHF 4’981.00
+– giovani adulti di età tra 18 e 25 anni: CHF 4’563.00
+– minorenni:
+CHF 1’066.00
+c) costante per il calcolo del reddito disponibile massimo:
+– unità di riferimento senza figli:
+3.4
+– unità di riferimento con figli:
+3.9
+1Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+Art. 2
+2Esso entra in vigore il 1 gennaio 2016 e mantiene la sua validità fino al 31 dicembre 2016.
+
+Pubblicato nel BU 2015, 515.
