@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "857.111"
 title: "Ausführungsbestimmungen über die Familienzulagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/857.111/versions/698/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/857.111/versions/1016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12708"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Familienzulagen
 
-vom 02.12.2008 (Stand 01.01.2011)
+vom 02.12.2008 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Art. 1 \* Beitragssatz
 
-<sup>1</sup> Der Beitragssatz der Arbeitgeber, die der Familienausgleichskasse Obwalden angeschlossen sind, beträgt 1,5 Prozent des massgebenden Lohns im Sinne der AHV-Gesetzgebung[^2].
+<sup>1</sup> Der Beitragssatz der Arbeitgeber, die der Familienausgleichskasse Obwalden angeschlossen sind, beträgt 1,4 Prozent des massgebenden Lohns im Sinne der AHV-Gesetzgebung[^2]. \*
 
 ###### Art. 2 Verfahren des Lastenausgleichs
 
@@ -51,7 +51,8 @@ Ursprüngliche Fundstelle: OGS 2008, 119
 
 geändert durch
 
-- Nachtrag vom 31. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 56)
+- Nachtrag vom 31. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 56),
+- Nachtrag vom 10. November 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 60)
 
 OGS 2008, 119
 
@@ -61,6 +62,7 @@ OGS 2008, 119
 |---|---|---|---|---|
 | 02.12.2008 | 01.01.2009 | Erlass | Erstfassung | OGS 2008, 119 |
 | 31.08.2010 | 01.01.2011 | Art. 1 | totalrevidiert | OGS 2010, 56 |
+| 10.11.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | OGS 2015, 60 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -68,6 +70,7 @@ OGS 2008, 119
 |---|---|---|---|---|
 | Erlass | 02.12.2008 | 01.01.2009 | Erstfassung | OGS 2008, 119 |
 | Art. 1 | 31.08.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 56 |
+| Art. 1 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | OGS 2015, 60 |
 
 [^1]: GDB 857.1
 [^2]: SR 831.1
