@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung 2015 für Personen im Kanton St.Gallen"
+title: "Regierungsbeschluss über die Prämienverbilligung 2016 für Personen im Kanton St.Gallen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/72823/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/72828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Gesetzessammlung des Kantons St.Gallen
 331.538
 
 Regierungsbeschluss
-über die Prämienverbilligung 2015 für Personen im Kanton
+über die Prämienverbilligung 2016 für Personen im Kanton
 St.Gallen
-vom 9. Dezember 2014 (Stand 1. Januar 2015)
+vom 8. Dezember 2015 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -52,10 +52,10 @@ die Referenzprämie nach dem zivilrechtlichen Wohnsitz im Zeitpunkt der Antragst
 2
 
 sGS 331.111.
-Im Amtsblatt veröffentlicht am 22. Dezember 2014, ABl 2014, 3548 ff.; in Vollzug ab 1. Januar
-2015.
+Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3849 ff.; in Vollzug ab 1. Januar
+2016.
 
-nGS 2015-034
+nGS 2016-007
 
 331.538
 Art. 3
@@ -64,17 +64,17 @@ Höhe
 
 Die regionalen Referenzprämien betragen:
 a) für eine erwachsene Person ab dem 26. Altersjahr
-1. Region 1: Fr. 3867.00
-2. Region 2: Fr. 3520.20
-3. Region 3: Fr. 3387.00
+1. Region 1: Fr. 4065.00
+2. Region 2: Fr. 3752.40
+3. Region 3: Fr. 3595.80
 b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr
-1. Region 1: Fr. 3718.80
-2. Region 2: Fr. 3404.40
-3. Region 3: Fr. 3262.80
+1. Region 1: Fr. 3912.00
+2. Region 2: Fr. 3602.40
+3. Region 3: Fr. 3458.40
 c) für ein Kind
-1. Region 1: Fr. 866.40
-2. Region 2: Fr. 789.60
-3. Region 3: Fr. 768.00
+1. Region 1: Fr. 908.40
+2. Region 2: Fr. 844.80
+3. Region 3: Fr. 817.20
 1
 
 II. Belastungsgrenzen
@@ -95,19 +95,19 @@ Höhe
 
 Die Belastungsgrenzen in Prozent betragen:
 a) für Alleinstehende ohne Kinder
-1. massgebendes Einkommen bis Fr. 7500.–: 12,4 Prozent
-2. massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 14,4 Prozent
-3. massgebendes Einkommen ab Fr. 12 501.–: 15,4 Prozent
+1. massgebendes Einkommen bis Fr. 7500.–: 12,9 Prozent
+2. massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 14,9 Prozent
+3. massgebendes Einkommen ab Fr. 12 501.–: 15,9 Prozent
 b) für Verheiratete ohne Kinder
-1. massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
-2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
-3. massgebendes Einkommen ab Fr. 15 001.–: 15,4 Prozent
+1. massgebendes Einkommen bis Fr. 10 000.–: 12,9 Prozent
+2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,9 Prozent
+3. massgebendes Einkommen ab Fr. 15 001.–: 15,9 Prozent
 c) für Alleinstehende mit Kindern
-1. massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
-2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
-3. massgebendes Einkommen ab Fr. 15 001.–: 16,4 Prozent
+1. massgebendes Einkommen bis Fr. 10 000.–: 12,9 Prozent
+2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,9 Prozent
+3. massgebendes Einkommen ab Fr. 15 001.–: 16,9 Prozent
 d) für Verheiratete mit Kindern
-1. massgebendes Einkommen bis Fr. 15 000.–: 12,4 Prozent
+1. massgebendes Einkommen bis Fr. 15 000.–: 12,9 Prozent
 1
 
 3
@@ -120,8 +120,8 @@ sGS 331.111.
 2.
 3.
 
-massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 14,4 Prozent
-massgebendes Einkommen ab Fr. 20 001.–: 16,4 Prozent
+massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 14,9 Prozent
+massgebendes Einkommen ab Fr. 20 001.–: 16,9 Prozent
 
 III. Obergrenze des Einkommens
 Art. 6
@@ -147,7 +147,7 @@ l) für Verheiratete mit fünf und mehr Kindern Fr. 80 000.–
 1
 
 Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
-über die Krankenversicherung vom 12. Dezember 19955 wird sachgemäss angewendet.
+über die Krankenversicherung vom 12. Dezember 1995 5 wird sachgemäss angewendet.
 2
 
 Art. 7
@@ -191,26 +191,11 @@ Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
 über die Krankenversicherung vom 12. Dezember 19957 wird sachgemäss angewendet.
 2
 
-IV. Schlussbestimmungen
-Art. 8
-
-8
-
-Art. 9
-
-9
-
 7
-8
-9
 
 4
 
 sGS 331.111.
-Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-Der Vollzugsbeginn wird nicht aufgeführt.
-
-(4.)
 
 331.538
 
@@ -222,16 +207,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2015-034
+2016-007
 
 Erlassdatum Vollzugsbeginn
-09.12.2014
-01.01.2015
+08.12.2015
+01.01.2016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-09.12.2014
-01.01.2015
+08.12.2015
+01.01.2016
 
 Bestimmung
 Erlass
@@ -240,6 +225,6 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2015-034
+2016-007
 
 5
