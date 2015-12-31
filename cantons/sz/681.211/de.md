@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.211"
 title: "Verordnung über den Fonds zur Förderung des Sports"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84036/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/84040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17014"
 format: "pdf"
 ---
@@ -17,16 +17,16 @@ Verordnung über den Fonds zur Förderung des Sports
 (Vom 29. November 1994)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf das Bundesgesetz vom 8. Juni 1923 über die Lotterien und die
-gewerbsmässigen Wetten, 2 die Statuten der Schweizerischen Sport-TotoGeseIIschaft vom 9. Juni 1984 und § 27 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 22. Oktober 1986, 3
+gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom
+20. November 2013 (FHG) 2, 3
 
 beschliesst:
 §14
 
 1. Zweck
 
-Es besteht ein «Fonds zur Förderung des Sports» als Spezialfonds im Sinne
-von § 27 des Gesetzes über den kantonalen Finanzhaushalt. 5
+Es besteht ein „Fonds zur Förderung des Sports“ als Spezialfonds im Sinne
+von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
 2
 Die Mittel des Fonds sind zur Förderung des freiwilligen Breitensports zu verwenden.
 3
@@ -34,7 +34,7 @@ Die Mittel des Fonds können zur Talent- und Nachwuchsförderung verwendet
 werden. Es sind auch persönliche Beiträge möglich.
 1
 
-§26
+§25
 
 2. Einlagen
 
@@ -42,7 +42,7 @@ In den Fonds werden eingelegt:
 a) die Swisslos-/Sport-Toto-Anteile;
 b) freiwillige Zuwendungen;
 c) der Zinsertrag.
-§37
+§36
 
 3. Beiträge
 a) Arten
@@ -53,7 +53,7 @@ b) an die Beschaffung von Material und Sportgeräten sowie die Miete von
 Sportanlagen;
 c) an den Bau von Sportanlagen.
 d) zur Unterstützung von Sporttalenten.
-§48
+§47
 
 b) Beitragsempfänger
 
@@ -62,14 +62,15 @@ a) Verbände, die von Swiss Olympic anerkannt sind und dem Sportverband des
 Kantons Schwyz angehören;
 b) Sportorganisationen im Kanton Schwyz, die Mitglieder der Verbände nach
 Buchstabe a sind;
-SRSZ 1.1.2015
+c) Bezirke und Gemeinden für Sportanlagen, die sie nicht aus gesetzlichem
+Auftrag erstellen oder finanzieren und die von Sportorganisationen benützt
+werden können;
+
+SRSZ 1.2.2016
 
 1
 
 681.211
-c) Bezirke und Gemeinden für Sportanlagen, die sie nicht aus gesetzlichem
-Auftrag erstellen oder finanzieren und die von Sportorganisationen benützt
-werden können;
 d) weitere Träger des Sportbetriebes, die vom Regierungsrat anerkannt werden.
 e) Talente, die Inhaber einer Swiss Olympic Card sind.
 §5
@@ -102,11 +103,12 @@ von Sportanlagen, die dem Breitensport dienen.
 Nicht beitragsberechtigt sind Sportanlagen, die aus gesetzlichem Auftrag bereitzustellen sind, die kommerziellen Zwecken dienen sowie die Unterhaltsarbeiten während der normalen Nutzungsdauer von Sportanlagen.
 1
 
-§89
+§88
 
 f) Beitragsleistung
 
 Der Beitragssatz beträgt höchstens 20 Prozent der nachgewiesenen Kosten.
+2
 Anstelle von Prozentbeiträgen können auch Pauschalbeiträge ausgerichtet
 werden.
 3
@@ -118,17 +120,13 @@ Olympic Card sind und im Kanton Schwyz Wohnsitz haben.
 Die Sport-Toto-Kommission legt Kriterien für die Ausrichtung von persönlichen
 Beiträgen an die Sporttalente fest.
 1
-2
 
-§ 9 10
+§99
 
 g) Verteilung
 
 Mindestens zwei Drittel der jährlichen Swisslos-/Sport-Toto-Anteile werden direkt
 gemäss § 3 Bst. a und b verwendet.
-2
-
-681.211
 § 10
 
 h) Ermessen
@@ -139,7 +137,10 @@ Fonds.
 Die Auszahlung der Beiträge an Sportanlagen kann in Raten erfolgen.
 1
 
-§ 11 11
+2
+
+681.211
+§ 11 10
 
 4. Organe
 a) Regierungsrat
@@ -153,7 +154,7 @@ Sportvereine.
 1
 2
 
-§ 12 12
+§ 12 11
 
 b) Sport-Toto-Kommission
 
@@ -166,35 +167,28 @@ bzw. dem Regierungsrat Antrag für höhere Beitragsleistungen.
 Die Abteilung Sport ist die Geschäftsstelle der Sport-Toto-Kommission.
 1
 
-§ 13 13
+§ 13 12
 
 c) Bildungsdepartement
 
-1
 Das Bildungsdepartement übt die Aufsicht über die Sport-Toto-Kommission
 aus.
 2
 Es sichert auf Antrag der Sport-Toto-Kommission Beiträge zwischen Fr. 5 000.-und Fr. 20 000.-- zu.
+1
 
 § 14
 
 d) Aufwand
 
 Der Aufwand der Sport-Toto-Kommission wird dem Fonds belastet.
-
-§ 15 14
+§ 15 13
 
 5. Verfahren
 a) Gesuchseingabe
 
 Beitragsgesuche sind der Abteilung Sport einzureichen:
 a) bis spätestens 31. Mai des Folgejahres für wiederkehrende Beiträge;
-
-SRSZ 1.1.2015
-
-3
-
-681.211
 b) laufend vor der Durchführung eines Anlasses oder dem Baubeginn einer
 Sportanlage für einmalige Beiträge.
 § 16
@@ -206,9 +200,16 @@ von Sportanlagen sind die Pläne, der Kostenvoranschlag, der Finanzierungsnachwe
 2
 Mit den Bauarbeiten darf erst nach der Beitragszusicherung begonnen werden,
 andernfalls entfällt der Beitrag. Die Sport-Toto-Kommission kann dem vorzeitigen Baubeginn zustimmen, wenn keine Einwände gegen das Projekt bestehen.
-3
-Beiträge an Sportanlagen sind mit der Auflage zu versehen, dass sie den Sportorganisationen kostengünstig zur Verfügung gestellt werden.
 1
+
+SRSZ 1.2.2016
+
+3
+
+681.211
+Beiträge an Sportanlagen sind mit der Auflage zu versehen, dass sie den Sportorganisationen kostengünstig zur Verfügung gestellt werden.
+
+3
 
 § 17
 
@@ -216,75 +217,58 @@ c) Kontrolle
 
 Die Sport-Toto-Kommission darf zur Kontrolle die Vorlage von Abrechnungen und
 Rechnungsbelegen verlangen.
-§ 18 15
+§ 18 14
 
 6. Schlussbestimmungen
 
 Das Reglement über die Verwendung der Sport-Toto-Gewinnanteile vom 22.
-Mai 1978 16 wird aufgehoben.
+Mai 1978 15 wird aufgehoben.
 2
-Dieser Erlass tritt am 1. Januar 1995 in Kraft. 17
+Dieser Erlass tritt am 1. Januar 1995 in Kraft. 16
 3
 Er wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
 
 1
+
 GS 18-489 mit Änderungen vom 22. Juni 1999 (GS 19-397), vom 17. Juni 2008 (GS 22-15),
-vom 18. Dezember 2012 (GS 23-65) und vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97).
+vom 18. Dezember 2012 (GS 23-65), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60b).
 2
-SR 935.51.
+SRSZ 144.110.
 3
+Ingress in der Fassung vom 9. Dezember 2015.
 4
+Abs. 3 neu eingefügt am 18. Dezember 2012; Abs. 1 in der Fassung vom 9. Dezember 2015.
 5
+Bst. a in der Fassung vom 17. Juni 2008.
 6
 
-SRSZ 144.110.
-Abs. 3 neu eingefügt am 18. Dezember 2012; Abs. 1 in der Fassung vom 17. Dezember 2013.
-SRSZ 144.110.
-Bst. a in der Fassung vom 17. Juni 2008.
-
-7
-
 Bst. d neu eingefügt am 18. Dezember 2012.
-
-8
-
 Bst. a in der Fassung vom 17. Juni 2008; Bst. e neu eingefügt am 18. Dezember 2012.
+8
 Abs. 3 in der Fassung vom 17. Juni 2008; Abs. 4 und 5 neu eingefügt am 18. Dezember 2012.
-
 9
-
-10
-11
-
 Fassung vom 17. Juni 2008.
+10
 Abs. 2 und Abs. 3 (neu) in der Fassung vom 22. Juni 1999.
-
-12
-
+11
 Abs. 2 und 3 in der Fassung vom 17. Juni 2008.
+12
 Überschrift und Abs. 1 in der Fassung vom 17. Juni 2008; Abs. 2 neu eingefügt am 22. Juni
 1999.
-14
-Einleitung in der Fassung vom 17. Juni 2008.
 13
+Einleitung in der Fassung vom 17. Juni 2008.
+14
+Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+7
 
 15
 
-Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-
+GS 17-37.
+Änderungen vom 22. Juni 1999 am 1. Juli 1999, vom 17. Juni 2008 am 1. Juli 2008 (Abl
+2008 1329), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2932), vom 17. Dezember
+2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl
+2015 2849) in Kraft getreten.
 16
 
-GS 17-37.
-
 4
-
-681.211
-17
-Änderungen vom 22. Juni 1999 am 1. Juli 1999, vom 17. Juni 2008 am 1. Juli 2008 (Abl
-2008 1329), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2932) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
-
-SRSZ 1.1.2015
-
-5
