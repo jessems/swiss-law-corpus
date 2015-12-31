@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/37013/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/37015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die Entlöhnung der
 Behördenmitglieder sowie des Staats- und
 Lehrpersonals
 (Lohnverordnung)
-Vom 21. November 2007 (Stand 1. Januar 2013)
+Vom 21. November 2007 (Stand 1. Januar 2016)
 
 Der Landrat des Kantons Glarus,
 gestützt auf Artikel 91 Buchstabe f der Kantonsverfassung1)sowie auf die Artikel 17 des Personalgesetzes2) und 74 des Bildungsgesetzes3),
@@ -136,7 +136,7 @@ Zuordnung zu den Lohnbändern
 
 1
 
-Der Regierungsrat bestimmt Instrument und Methode der Funktionsbewertung.
+Der Regierungsrat bestimmt Instrument und Methode der Funktionsbewer tung.
 2
 Der Funktionswert und daraus abgeleitet die Lohnbandzuordnung der
 Funktionen ergibt sich aus der Bewertung der Anforderungen und Belastun gen.
@@ -205,7 +205,8 @@ Kontrolle und Auszahlung
 
 1
 
-Dem Landratspräsidium bzw. den Kommissionspräsidien obliegt die Kontrolle über die Sitzungsgelder und Reiseentschädigungen der Ratsmitglieder.
+Dem Landratspräsidium bzw. den Kommissionspräsidien obliegt die
+Kontrolle über die Sitzungsgelder und Reiseentschädigungen der Ratsmitglieder.
 2
 Die Auszahlung der Sitzungs- und Reiseentschädigungen erfolgt jeweils im
 Januar und Juni.
@@ -255,13 +256,8 @@ Das Pensum des Obergerichtspräsidiums beträgt 50 Prozent. Es wird mit
 der Hälfte des Jahresgehalts der vollamtlichen Gerichtspräsidien entschädigt.
 Art. 14 *
 
-Jahrespauschale *
-
-1
-
-Die Jahrespauschale für das Präsidium der Steuerrekurskommission beträgt 15,5 Prozent des Lohnbandmaximums in Lohnband 16.
-2
 …… *
+
 Art. 15
 
 Besoldungsnachgenuss
@@ -289,15 +285,13 @@ das Studium umfangreicher Akten oder Rechtsschriften ein zusätzliches Sitzungsg
 3
 Die übrigen Kommissionen beziehen ein Sitzungsgeld analog der Regelung
 des Sitzungsgeldes für den Landrat.
-
 4
-
-II C/1/1
-4
-
 Der Regierungsrat bzw. die Verwaltungskommission der Gerichte kann
 Präsidien oder Mitgliedern von Kommissionen eine ausserordentliche Aufwand- und Spesenentschädigung zusprechen, wenn sie durch eine Aufgabe
 ungewöhnlich beansprucht wurden.
+4
+
+II C/1/1
 Art. 17
 
 Reiseentschädigung
@@ -308,7 +302,8 @@ Die Reiseentschädigung für Sitzungen des Landrates, des Büros und der
 Kommissionen wird jedem Ratsmitglied ausgerichtet, das an der betreffenden Sitzung teilgenommen hat. Pro Tag wird nur eine Reiseentschädigung
 ausbezahlt.
 2
-Das Landratspräsidium und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu denen sie aufgrund ihrer Funktion eingeladen wurden.
+Das Landratspräsidium und die Mitglieder des Büros erhalten die Reiseentschädigung ebenfalls für die Vertretung des Landrats an Veranstaltungen, zu
+denen sie aufgrund ihrer Funktion eingeladen wurden.
 3
 Sind Augenscheine auf Bergen und Alpen mit einem Fussmarsch von mindestens 1 Stunde verbunden, kann zur Reiseentschädigung eine Zulage von
 10 Franken in Rechnung gestellt werden.
@@ -326,7 +321,8 @@ Die Anstellungsinstanz legt das Anfangsgehalt im Einvernehmen mit dem
 zuständigen Personaldienst fest.
 2
 Das Anfangsgehalt hängt von der Funktion und der nutzbaren Erfahrung
-ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen.
+ab. Ergänzend werden interne Lohnvergleiche und die Lage auf dem
+Arbeitsmarkt berücksichtigt. Für besondere Berufsgruppen kann die zuständige Instanz Richtlinien erlassen.
 3
 Das Anfangsgehalt kann unter dem für eine Funktion vorgesehenen Lohnband liegen, wenn noch nicht alle nötigen Voraussetzungen erfüllt werden.
 Der Lohn wird in diesem Fall innerhalb von drei Jahren schrittweise angehoben.
@@ -347,15 +343,16 @@ vom Regierungsrat bestimmten Abrechnungskreise rechnerisch ermittelt. In
 begründeten Fällen kann die Anstellungsinstanz im Einvernehmen mit dem
 Personaldienst von den berechneten Lohnvorschlägen abweichen. Dabei ist
 die den betreffenden Abrechnungskreisen zur Verfügung stehende Lohnsumme einzuhalten.
-5
-
-II C/1/1
 3
-
 Erfolgt der Eintritt oder die Festlegung eines neuen Lohnes nach dem 1.
 August, so tritt die erste individuelle Lohnanpassung in der Regel auf Beginn
 des übernächsten Kalenderjahres ein.
+
+5
+
+II C/1/1
 4
+
 Auf eine Lohnerhöhung kann verzichtet werden, wenn die Abwesenheit einer Mitarbeiterin oder eines Mitarbeiters vom Arbeitsplatz sechs Monate
 übersteigt oder wenn aus anderen Gründen eine Leistungsbeurteilung nicht
 sinnvoll ist.
@@ -394,15 +391,20 @@ Art. 22
 
 Treueprämien
 
-Bei pflichtgetreuer Erfüllung des 10. und danach aller weiteren fünf Dienstjahre erhalten die Mitarbeiterinnen und Mitarbeiter eine Treueprämie. Diese
-beträgt für das 10. und 15. Dienstjahr ein Vierundzwanzigstel, ab dem 20.
-Dienstjahr ein Zwölftel der Jahresbesoldung. Als Bemessungsgrundlage gilt
-der Durchschnitt des Beschäftigungsumfanges der letzten fünf Jahre. Anstelle des Barbetrages kann den Mitarbeiterinnen und Mitarbeitern, sofern
-es die dienstlichen Verhältnisse zulassen, bezahlter Urlaub gewährt werden.
+Mitarbeiterinnen und Mitarbeiter erhalten ab dem 10. Dienstjahr alle fünf
+Jahre eine Treueprämie. Diese beträgt 1,5 Prozent des Lohnmaximums in
+Lohnband 16. *
 2
-Bei Teilzeitbeschäftigung im Stundenlohn ist für die Berechnung der Treueprämie der in den letzten sechs Monaten bezogene Lohn massgebend.
+Anstelle des Barbetrags kann den Mitarbeiterinnen und Mitarbeitern, sofern es die dienstlichen Verhältnisse zulassen und für den Arbeitgeber keine
+weiteren Kostenfolgen entstehen, ein bezahlter Urlaub von fünf Tagen
+gewährt werden. *
 3
-Bei Wiedereintritt werden frühere Dienstjahre angerechnet; Lehrjahre werden nicht angerechnet.
+Als Bemessungsgrundlage gilt der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre. *
+4
+Die Treueprämie wird anteilsmässig ausgerichtet, wenn die Mitarbeiterin
+oder der Mitarbeiter nach mehr als zehn Dienstjahren aus dem Arbeitsverhältnis wegen Altersrücktritt, Versetzung in den Ruhestand, Beendigung infolge krankheitsbedingter Pensionierung oder infolge Erreichen des AHVAlters ausscheidet. *
+5
+Bei Wiedereintritt werden frühere Dienstjahre angerechnet; Lehrjahre werden nicht angerechnet. *
 
 6
 
@@ -808,6 +810,66 @@ geändert
 
 SBE 2013 07
 
+30.09.2015
+
+01.01.2016
+
+Art. 14
+
+aufgehoben
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 22 Abs. 1
+
+geändert
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 22 Abs. 2
+
+geändert
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 22 Abs. 3
+
+geändert
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 22 Abs. 4
+
+eingefügt
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 22 Abs. 5
+
+eingefügt
+
+SBE 2015 42
+
 12
 
 II C/1/1
@@ -863,6 +925,16 @@ Sachüberschrift geänd.
 
 SBE 2013 07
 
+Art. 14
+
+30.09.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 42
+
 Art. 14 Abs. 2
 
 20.02.2013
@@ -902,6 +974,56 @@ Art. 16 Abs. 1
 geändert
 
 SBE 2013 07
+
+Art. 22 Abs. 1
+
+30.09.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 42
+
+Art. 22 Abs. 2
+
+30.09.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 42
+
+Art. 22 Abs. 3
+
+30.09.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 42
+
+Art. 22 Abs. 4
+
+30.09.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 42
+
+Art. 22 Abs. 5
+
+30.09.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 42
 
 Art. A1-1
 
