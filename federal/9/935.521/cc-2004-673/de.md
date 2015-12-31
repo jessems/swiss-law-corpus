@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Verordnung vom 24. September 2004 über Glücksspiele und Spielbanken (Spielbankenverordnung, VSBG)"
 short: "VSBG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20110101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 935.521
 
 (Spielbankenverordnung, VSBG)
-vom 24. September 2004 (Stand am 1. Januar 2011)
+vom 24. September 2004 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 58 und 59 des Spielbankengesetzes vom
@@ -1662,10 +1662,10 @@ Betreibt die Spielbank ein Jackpotsystem, so stellt sie vor dessen Inbetriebnahm
 sicher, dass die Jackpotsumme spätestens am übernächsten Bankarbeitstag der
 Gewinnerin oder dem Gewinner eines Jackpots ausbezahlt oder überwiesen werden
 kann. Diese Bestimmung gilt auch, wenn Jackpotsysteme verschiedener Spielbanken
-
 20
 
-Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4387).
+Eingefügt durch Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007
+(AS 2007 4387).
 
 23
 
@@ -2253,11 +2253,11 @@ Spielbankenverordnung
 
 935.521
 
-2 Das Generalsekretariat des Departementes kann in seinem Budget einen Global-
+2 Das Generalsekretariat des Departementes kann in seinem Budget einen Sammel-
 
-kredit nach Artikel 25 Absatz 1 der Finanzhaushaltsverordnung vom 11. Juni 199032
+kredit nach Artikel 20 Absatz 3 der Finanzhaushaltverordnung vom 5. April 200632
 einstellen. Es darf diesem Sach- und Personalausgaben der Spielbankenkommission
-und ihres Sekretariates belasten.
+und ihres Sekretariates belasten.33
 
 2. Abschnitt: Amtshilfe
 Art. 101
@@ -2283,7 +2283,7 @@ ersuchen.
 2 Die Kommission und das Sekretariat dürfen ausländischen Behörden, die für den
 
 Vollzug der Glücksspielgesetzgebung zuständig sind, unter Beachtung von Artikel 6
-des Bundesgesetzes vom 19. Juni 199233 über den Datenschutz Daten, Auskünfte
+des Bundesgesetzes vom 19. Juni 199234 über den Datenschutz Daten, Auskünfte
 und Unterlagen, welche nicht öffentlich zugänglich sind, übermitteln, sofern sichergestellt ist, dass:
 a.
 
@@ -2307,12 +2307,13 @@ keine Fabrikations- oder Geschäftsgeheimnisse offen gelegt werden.
 3 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
 32
-
 33
 
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999
-1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004
-4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom 5. April 2006 (SR 611.01).
+34
+
+SR 611.01
+Fassung gemäss Anhang Ziff. 4 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung, NFB), in Kraft seit
+1. Jan. 2016 (AS 2015 4019).
 SR 235.1
 
 33
@@ -2365,7 +2366,7 @@ g.
 Angaben darüber, mit welchen organisatorischen Mitteln die Spielbank die
 Einhaltung des SBG und seiner Vollzugserlasse gewährleistet;
 
-h.34 Angaben über die berufliche Ausbildung und die persönlichen Qualifikationen der mit der Geschäftsführung der Spielbanken betrauten Personen;
+h.35 Angaben über die berufliche Ausbildung und die persönlichen Qualifikationen der mit der Geschäftsführung der Spielbanken betrauten Personen;
 i.
 
 Erklärungen, Gesuche und Dokumente, welche die Spielbanken bei der
@@ -2387,7 +2388,7 @@ Berichte über Kontrollen sowie Akten von Zivil-, Straf- und Verwaltungsverfahre
 
 m. Entscheide im Zusammenhang mit Glücks- und Geschicklichkeitsspielen;
 
-34
+35
 
 34
 
@@ -2431,7 +2432,7 @@ Mutation, dem Ablauf oder dem Entzug der Konzession aufbewahrt.
 3 Wird vor Ablauf der Fristen nach den Absätzen 1 und 2 ein Verfahren eingeleitet,
 
 so werden die Daten erst nach Abschluss des Verfahrens gelöscht.
-4 Die Bestimmungen des Bundesgesetzes vom 26. Juni 199835 über die Archivierung
+4 Die Bestimmungen des Bundesgesetzes vom 26. Juni 199836 über die Archivierung
 
 sind auf die Aufbewahrung von Daten anwendbar, die während des Verfahrens zur
 Konzessionserteilung gesammelt wurden.
@@ -2463,7 +2464,7 @@ die Kosten für die Abgabenerhebung nach Artikel 88 Absatz 5.
 Art. 107
 Die Aufsichtskosten werden durch die Aufsichtsabgaben der konzessionierten
 Spielbanken und durch Gebühren gedeckt.
-35
+36
 
 SR 152.1
 
@@ -2620,7 +2621,7 @@ gewährt.
 
 5 Die Zinssätze für Verzugs- und Rückerstattungszinsen entsprechen den vom Eid-
 
-genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199236 über
+genössischen Finanzdepartement in der Verordnung vom 10. Dezember 199237 über
 Fälligkeit und Verzinsung der direkten Bundessteuer festgelegten Sätzen.
 Art. 119
 
@@ -2689,7 +2690,7 @@ Aufträge an Sachverständige
 2 Die Aufträge an die Sachverständigen erfolgen gestützt auf die Vorschriften über
 
 das öffentliche Beschaffungswesen.
-36
+37
 
 38
 
@@ -2702,7 +2703,7 @@ Spielbankenverordnung
 3 Bei Aufträgen technischer Natur zieht die Kommission Stellen bei, die in der
 
 Schweiz nach Massgabe der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 199637 akkreditiert sind oder über eine gleichwertige Qualifikation verfügen.
+17. Juni 199638 akkreditiert sind oder über eine gleichwertige Qualifikation verfügen.
 4 Sie ergreift Massnahmen zur Sicherstellung einer einheitlichen Ausführung der
 
 Aufträge. Sie kann insbesondere die Sachverständigen aus- und weiterbilden.
@@ -2723,7 +2724,7 @@ Meldepflicht der Sachverständigen
 Werden Verletzungen gesetzlicher Vorschriften oder sonstige Missstände festgestellt, so benachrichtigen die beigezogenen Sachverständigen oder die mit der Aufsicht über die Spielbanken betrauten kantonalen Behördenvertreter unverzüglich die
 Kommission.
 
-13. Kapitel:38 …
+13. Kapitel:39 …
 Art. 124
 
 14. Kapitel: Schlussbestimmungen
@@ -2731,7 +2732,7 @@ Art. 125
 
 Aufhebung bisherigen Rechts
 
-Die Spielbankenverordnung vom 23. Februar 200039 wird aufgehoben.
+Die Spielbankenverordnung vom 23. Februar 200040 wird aufgehoben.
 Art. 126
 
 Übergangsbestimmungen über den Weiterbetrieb von bisherigen
@@ -2743,9 +2744,9 @@ Automaten, die nach der neuen Gesetzgebung als Glücksspielautomaten gelten, im
 Rahmen von Artikel 60 SBG von den Kantonen zum Weiterbetrieb zugelassen, so
 dürfen diese nur bis zum 31. März 2005 am bisherigen Standort weiter betrieben
 werden.
-37
 38
 39
+40
 
 SR 946.512
 Aufgehoben durch Ziff. IV 80 der V vom 22. Aug. 2007 zur formellen Bereinigung des
@@ -2770,9 +2771,9 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 83, 88 Absatz 5 sowie 11. Kapitel, 1.-3. Abschnitt (Art. 106–111)
 
-treten rückwirkend auf den 1. Januar 2004 in Kraft.40
+treten rückwirkend auf den 1. Januar 2004 in Kraft.41
 
-40
+41
 
 40
 
