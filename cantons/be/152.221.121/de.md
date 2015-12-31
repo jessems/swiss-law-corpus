@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/127563/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/127567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits- und
 Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF)
-vom 29.11.2000 (Stand 01.12.2015)
+vom 29.11.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 28 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -27,17 +27,14 @@ beschliesst:
 1 Aufgaben der Gesundheits- und Fürsorgedirektion
 Art. 1
 1
-Die Gesundheits- und Fürsorgedirektion erfüllt die ihr zugewiesenen Aufgaben
-auf dem Gebiet der Gesundheit und der Sozialhilfe, der Opferhilfe-, Heilmittel-,
-Betäubungsmittel-, Lebensmittel- und Chemikaliengesetzgebung sowie in Umweltbereichen. *
+Die Gesundheits- und Fürsorgedirektion erfüllt die ihr zugewiesenen Aufgaben auf dem Gebiet der Gesundheit und der Sozialhilfe, der Opferhilfe-, Heilmittel-, Betäubungsmittel-, Lebensmittel- und Chemikaliengesetzgebung sowie
+in Umweltbereichen. *
 2
 
-Sie entscheidet in allen Fällen, für die nicht der Grosse Rat, der Regierungsrat
-oder eine andere Behörde zuständig ist.
+Sie entscheidet in allen Fällen, für die nicht der Grosse Rat, der Regierungsrat oder eine andere Behörde zuständig ist.
 3
 
-Sie koordiniert in ihrem Geschäftsbereich die Tätigkeiten der Direktionen unter
-Vorbehalt der Zuständigkeit anderer Direktionen im Umweltschutz.
+Sie koordiniert in ihrem Geschäftsbereich die Tätigkeiten der Direktionen unter Vorbehalt der Zuständigkeit anderer Direktionen im Umweltschutz.
 4
 
 Sie besorgt in ihrem Geschäftsbereich den Verkehr mit den Bundesbehörden
@@ -58,9 +55,9 @@ BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 01-1
 
-2
-
 152.221.121
+
+2
 
 b
 c
@@ -144,8 +141,7 @@ p* …
 q * Übergangsrat der Universitären Psychiatrischen Dienste Bern,
 r * Beirat für medizinische Innovationen.
 2
-Der Regierungsrat und die Gesundheits- und Fürsorgedirektion können weitere nicht ständige beratende Kommissionen einsetzen. Die Einsetzung ständiger
-Kommissionen erfolgt durch Verordnung.
+Der Regierungsrat und die Gesundheits- und Fürsorgedirektion können weitere nicht ständige beratende Kommissionen einsetzen. Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung.
 3
 
 Bei der Besetzung der Kommissionen ist darauf zu achten, dass Frauen und
@@ -155,10 +151,9 @@ Männer angemessen vertreten sind.
 Art. 5
 Direktorin oder Direktor
 1
-Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen
-im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht durch
-die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem
-Amt oder einer anderen Organisationseinheit übertragen ist.
+Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht
+durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat,
+einem Amt oder einer anderen Organisationseinheit übertragen ist.
 2
 
 Sie oder er regelt in einer Direktionsverordnung und in der Geschäftsordnung
@@ -177,27 +172,27 @@ e
 weitere, die Organisation der Direktion betreffende Fragen.
 3
 Sie oder er genehmigt die Organisationsreglemente des Generalsekretariats
-und der Ämter sowie die Stellenbeschreibungen der Generalsekretärin oder des
-Generalsekretärs, der stellvertretenden Generalsekretärinnen und Generalsekretäre, der Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der
+und der Ämter sowie die Stellenbeschreibungen der Generalsekretärin oder
+des Generalsekretärs, der stellvertretenden Generalsekretärinnen und Generalsekretäre, der Amtsvorsteherinnen und Amtsvorsteher und der Leitungen der
 gleichgestellten Organisationseinheiten. *
 
-4
-
 152.221.121
+
+4
 
 Art. 6
 
 Generalsekretärin oder Generalsekretär, Vorsteherinnen und Vorsteher
 1
 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
-Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
+Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungsexternen
+Stellen zusammen.
 2
 
 Sie umschreiben die Organisation ihrer Organisationseinheit in einem Reglement und legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest.
 3
 
-Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher
-von Stäben, Abteilungen, Unterabteilungen und Dienststellen.
+Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen, Unterabteilungen und Dienststellen.
 
 4 Aufgaben der Organisationseinheiten
 Art. 7
@@ -223,9 +218,8 @@ sorgt zusammen mit den Ämtern für die Bearbeitung aller Fragen, die für
 die Gesundheits- und Sozialpolitik von grundsätzlicher Bedeutung sind,
 koordiniert die Tätigkeit der Ämter und legt wenn nötig für Geschäfte, die
 mehrere Ämter betreffen, die Federführung fest,
-betreut die gleichgestellten Organisationseinheiten in allen Verwaltungsobliegenheiten und übrigen Belangen, soweit diese durch die Gesetzgebung
-oder die Geschäftsordnung nicht der Organisationseinheit selbst oder
-durch die nachfolgenden Bestimmungen einem Amt übertragen sind,
+betreut die gleichgestellten Organisationseinheiten in allen Verwaltungsobliegenheiten und übrigen Belangen, soweit diese durch die Gesetzgebung oder die Geschäftsordnung nicht der Organisationseinheit selbst
+oder durch die nachfolgenden Bestimmungen einem Amt übertragen sind,
 koordiniert die Information der Öffentlichkeit über die Tätigkeit der Direktion,
 vermittelt den Verkehr mit den Direktionen, der Staatskanzlei, dem Regierungsrat und den Organen des Grossen Rates,
 ist verantwortlich für die Bearbeitung der Antworten auf parlamentarische
@@ -292,18 +286,16 @@ c*
 …
 …
 
-6
-
 152.221.121
-
 d*
+e
+
+6
 
 ist zuständig für die Vorbereitung und Umsetzung der Eigentümerstrategie
 gemäss Artikel 94 und 95 der Spitalversorgungsverordnung vom 30. November 2005 (SpVV)1)
 behandelt alle Geschäfte, für die kein Amt der Direktion zuständig ist, oder
 weist sie einem Amt zu.2)
-
-e
 
 Art. 10
 Rechtsamt (RA GEF)
@@ -329,7 +321,9 @@ die Vorbereitung von Eingaben und die Vertretung der Direktion und des
 Regierungsrates im Rahmen der jeweiligen Zuständigkeiten vor kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten,
 die Instruktion von Verfahren gemäss der Informationsgesetzgebung um
 Einsicht in Akten der Gesundheits- und Fürsorgedirektion,
-das Vernehmlassungs- und das Mitberichtsverfahren unter Beizug der Ämter und des Generalsekretariats zu Erlassen des Kantons und des Bundes,
+das Vernehmlassungs- und das Mitberichtsverfahren unter Beizug der
+Ämter und des Generalsekretariats zu Erlassen des Kantons und des
+Bundes,
 die Sicherstellung einer einheitlichen Rechtsanwendung innerhalb der Gesundheits- und Fürsorgedirektion,
 Datenschutzfragen der Direktion und ist Anlaufstelle für alle einschlägigen
 Fragen des Generalsekretariats, der Ämter und der gleichgestellten Organisationseinheiten.
@@ -361,7 +355,8 @@ die Sicherung eines wirksamen und wirtschaftlichen Finanzierungssystems,
 c
 die Gewährung von Bau- und Betriebsbeiträgen an Leistungserbringer der
 institutionellen Sozialhilfe, die Prüfung und Begleitung von mit Beiträgen
-des Kantons finanzierten Investitionsprojekten sowie die Kontrolle der Verwendung der Beiträge auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
+des Kantons finanzierten Investitionsprojekten sowie die Kontrolle der
+Verwendung der Beiträge auf Gesetzmässigkeit und Wirtschaftlichkeit hin,
 d
 die Erarbeitung der zur Steuerung und Planung notwendigen Datengrundlagen und die Führung eines Controllings,
 e
@@ -393,10 +388,11 @@ Sozialamt (SOA)
 Das Sozialamt vollzieht die dem Kanton obliegenden Aufgaben im Rahmen
 der individuellen und institutionellen Sozialhilfe mit Ausnahme der Bereiche Alter und Behinderung.
 
-8
+152.221.121
 2
 
-152.221.121
+8
+
 Es ist in seinem Bereich insbesondere zuständig für *
 
 a*
@@ -448,9 +444,7 @@ o*
 
 die Vorbereitung und den Vollzug interkantonaler Abkommen über die Abgeltung gegenseitiger Leistungen,
 …
-die Beratung und Information von Organen und Personal der Sozialdienste
-sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fort- und
-Weiterbildung.2)
+die Beratung und Information von Organen und Personal der Sozialdienste sowie der Sozialhilfeinstitutionen in Fachfragen und Fragen der Fortund Weiterbildung.2)
 
 p*
 q
@@ -505,9 +499,9 @@ Es ist insbesondere zuständig für
 die pharmazeutischen Belange der Gesundheitsvorsorge und Gesundheitsförderung,
 Entspricht dem bisherigen Buchstaben p
 
-10
-
 152.221.121
+
+10
 
 b*
 
@@ -520,8 +514,7 @@ die Aufsicht über die pharmazeutischen Berufe und Hilfsberufe,
 f * die Aufsicht über die Apotheken, Drogerien und andere Betriebe für die
 Herstellung oder den Handel von Heilmitteln, soweit nicht andere Institutionen oder Behörden dafür zuständig sind,
 g
-den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem
-Bereich,
+den Vollzug des Bundesgesetzes über die Krankenversicherung in seinem Bereich,
 h
 Bewilligungen und Zulassungen in seinem Bereich.
 3
@@ -559,8 +552,8 @@ die Aufsicht über den schulärztlichen Dienst,
 die ihm durch die Gesetzgebung über den Bevölkerungsschutz übertragenen Aufgaben, insbesondere den koordinierten Sanitätsdienst und das
 Führen von Sonderstäben als Teil der Kantonalen Führungsorganisation
 (KFO),
-den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG 1)) in
-seinem Bereich, insbesondere der Kostenübernahme gemäss Artikel 41
+den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG 1))
+in seinem Bereich, insbesondere der Kostenübernahme gemäss Artikel 41
 Absatz 3 KVG,
 die Entgegennahme von Meldungen gemäss Artikel 44 Absatz 2 KVG,
 
@@ -598,6 +591,11 @@ Das Kantonale Laboratorium bearbeitet alle Geschäfte, die ihm die Gesetzgebung 
 
 Es ist Fachstelle für Biologische Sicherheit gemäss Artikel 42 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz,
 USG)6)und koordiniert den Vollzug in diesem Bereich. *
+3
+
+Es ist insbesondere zuständig für
+
+a*
 
 1)
 2)
@@ -605,6 +603,8 @@ USG)6)und koordiniert den Vollzug in diesem Bereich. *
 4)
 5)
 6)
+
+den Vollzug der eidgenössischen Lebensmittelgesetzgebung in den Bereichen Lebensmittel einschliesslich Primärproduktion pflanzlicher Lebensmittel, Trinkwasser und Gebrauchsgegenstände,
 
 SR 814.90
 SR 832.102
@@ -613,13 +613,7 @@ BSG 811.01
 SR 211.111.1
 SR 814.01
 
-12
-3
-
-Es ist insbesondere zuständig für
-
-a*
-
+152.221.121
 b*
 c*
 d*
@@ -627,72 +621,71 @@ d*
 e
 f*
 
+g*
+
+h*
+i*
 1)
 
-152.221.121
-
-den Vollzug der Lebensmittel- und Trinkwasserkontrolle einschliesslich der
-Verordnung des Bundesrates vom 23. November 2005 über die Primärproduktion (VPrP1)), der Verordnung des EVD vom 23. November 2005 über
-die Hygiene bei der Primärproduktion (VHyPrP 2)) und der Verordnung des
-EVD vom 23. November 2005 über die Hygiene bei der Milchproduktion
-(VHyMP3)) sowie für die Kontrolle von Gebrauchsgegenständen im Rahmen der Lebensmittelgesetzgebung,
-den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den Bestimmungen der Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG4)),
-die Kontrolle der Badewasserhygiene nach der Verordnung vom 12. November 1985 über die Schwimmbäder5),
+den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den
+Bestimmungen der Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG1)),
+die Kontrolle der Badewasserhygiene nach der Verordnung vom 12. November 1985 über die Schwimmbäder2),
 den Vollzug der Verordnung des Bundesrates vom 27. Februar 1991 über
-den Schutz vor Störfällen (Störfallverordnung, StFV 6)) nach den Bestimmungen der Einführungsverordnung vom 22. September 1993 zur eidgenössischen Störfallverordnung (EV StFV7)),
+den Schutz vor Störfällen (Störfallverordnung, StFV 3)) nach den Bestimmungen der Einführungsverordnung vom 22. September 1993 zur eidgenössischen Störfallverordnung (EV StFV4)),
 den Vollzug der Strahlenschutzgesetzgebung, soweit der Vollzug nicht
 dem Bund vorbehalten ist,
-den Vollzug der Verordnung des Bundesrates vom 5. Juli 2000 über Getränkeverpackungen (VGV8)), der Verordnung des Bundesrates vom 15.
-Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV9)), der Verordnung des Bundesrates vom 25. August 1999
+den Vollzug der Verordnung des Bundesrates vom 5. Juli 2000 über Getränkeverpackungen (VGV5)), der Verordnung des Bundesrates vom 15.
+Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV6)), der Verordnung des Bundesrates vom 25. August 1999
 über den Umgang mit Organismen in geschlossenen Systemen
-(Einschliessungsverordnung, ESV10)) sowie der Verordnung des Bundesrates vom 10. September 2008 über den Umgang mit Organismen in der
-Umwelt (Freisetzungsverordnung, FrSV11)).
+(Einschliessungsverordnung, ESV7)) sowie der Verordnung des Bundesrates vom 10. September 2008 über den Umgang mit Organismen in der
+Umwelt (Freisetzungsverordnung, FrSV8)).
+den Vollzug der Verordnung des Bundesrates vom 26. November 2003
+über die Deklaration für landwirtschaftliche Erzeugnisse aus in der
+Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV9)) sowie die Weinhandelskontrolle der Selbsteinkellererinnen
+und Selbsteinkellerer nach den Bestimmungen der Rebbauverordnung
+vom 29. Mai 1996 (RebV10)),
+den Vollzug der Marktüberwachung nach der Verordnung vom 10. Januar
+2001 über das Inverkehrbringen von Düngern11),
+…
 
-SR 916.020
-SR 916.020.1
-3)
-SR 916.351.021.1
-4)
 BSG 813.151
-5)
 BSG 815.171
-6)
+3)
 SR 814.012
-7)
+4)
 BSG 820.131
-8)
+5)
 SR 814.621
-9)
+6)
 SR 741.622
-10)
+7)
 SR 814.912
-11)
+8)
 SR 814.911
+9)
+SR 916.51
+10)
+BSG 916.141.111
+11)
+SR 916.171
 2)
+
+12
 
 13
 
 152.221.121
 
-g*
-
-den Vollzug der Verordnung des Bundesrates vom 26. November 2003
-über die Deklaration für landwirtschaftliche Erzeugnisse aus in der
-Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV1)) sowie die Weinhandelskontrolle der Selbsteinkellererinnen
-und Selbsteinkellerer nach den Bestimmungen der Rebbauverordnung
-vom 29. Mai 1996 (RebV2)),
-h * den Vollzug der Marktüberwachung nach der Verordnung vom 10. Januar
-2001 über das Inverkehrbringen von Düngern3),
-i* …
-k
-das Bewilligungswesen in seinem Bereich.4)
+das Bewilligungswesen in seinem Bereich.12)
 4
 Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen Lebensmittelchemikerdiploms sein.5)
+k
+
 Art. 17 *
 Kantonale Psychiatrieinstitutionen *
 1
-Die drei kantonalen Psychiatrieinstitutionen gemäss Artikel 3 Buchstaben a bis
-c erfüllen die ihnen erteilten Leistungsaufträge. *
+Die drei kantonalen Psychiatrieinstitutionen gemäss Artikel 3 Buchstaben a
+bis c erfüllen die ihnen erteilten Leistungsaufträge. *
 2
 
 Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor legt die Organisationsstrukturen, Leitungsfunktionen und Verantwortlichkeitsbereiche in den kantonalen Psychiatrieinstitutionen fest. *
@@ -707,25 +700,7 @@ Vorbehalten bleiben die Vorschriften der Verordnung vom 18. Dezember 2013
 abweichende Bestimmungen der Universitätsgesetzgebung, soweit den kantonalen Psychiatrieinstitutionen universitäre Aufgaben übertragen sind. *
 Art. 18 *
 
-1)
-2)
-3)
-4)
-5)
-6)
-
 …
-
-SR 916.51
-BSG 916.141.111
-SR 916.171
-Entspricht dem bisherigen Buchstaben i
-Entspricht dem bisherigen Absatz 3
-BSG 812.51
-
-14
-
-152.221.121
 
 Art. 19
 
@@ -737,12 +712,24 @@ b
 
 c*
 
+12)
+5)
+6)
+
 erfüllen den ihnen erteilten Leistungsauftrag,
 legen ihre Organisationsstrukturen und die Verantwortlichkeitsbereiche für
 ihre Abteilungen, Gruppen und Dienste in Organisations- oder Geschäftsreglementen und Organigrammen fest, welche von der Gesundheits- und
 Fürsorgedirektorin oder vom Gesundheits- und Fürsorgedirektor zu genehmigen sind,
 werden von einer Vorsteherin oder einem Vorsteher geleitet, deren oder
 dessen Stellvertretung im Organisations- oder Geschäftsreglement zu regeln ist.
+
+Entspricht dem bisherigen Buchstaben i
+Entspricht dem bisherigen Absatz 3
+BSG 812.51
+
+152.221.121
+
+14
 
 5 Personal
 Art. 20
@@ -758,7 +745,8 @@ zwei stellvertretende Generalsekretärinnen oder Generalsekretäre,
 sieben Amtsvorsteherinnen oder Amtsvorsteher,
 eine Vorsitzende oder einen Vorsitzenden der Geschäftsleitung der UPD
 sowie je eine Klinikdirektorin einen Klinikdirektor des PZM und der PDBBJ,
-e * drei Vorsteherinnen oder Vorsteher der kantonalen pädagogischen und sozialpädagogischen Institutionen.
+e * drei Vorsteherinnen oder Vorsteher der kantonalen pädagogischen und
+sozialpädagogischen Institutionen.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
@@ -766,8 +754,7 @@ Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 Art. 21
 Aufhebung eines Erlasses
 1
-Die Verordnung über die Organisation und die Aufgaben der Gesundheits- und
-Fürsorgedirektion vom 18. Oktober 1995 wird aufgehoben.
+Die Verordnung über die Organisation und die Aufgaben der Gesundheitsund Fürsorgedirektion vom 18. Oktober 1995 wird aufgehoben.
 Art. 22
 Inkrafttreten
 1
@@ -777,15 +764,13 @@ Kraft.
 
 Artikel 16 Absatz 2 Buchstabe h tritt am 1. Januar 2002 in Kraft.
 
-15
 Bern, 29. November 2000
 
-152.221.121
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
-16
+15
 
 152.221.121
 
@@ -1010,7 +995,7 @@ BAG-Fundstelle
 11-56
 11-56
 
-17
+152.221.121
 Beschluss
 01.06.2011
 01.06.2011
@@ -1058,7 +1043,7 @@ Beschluss
 16.09.2015
 16.09.2015
 
-152.221.121
+16
 Inkrafttreten
 01.07.2011
 01.07.2011
@@ -1247,9 +1232,26 @@ BAG-Fundstelle
 15-69
 15-69
 
-18
+17
+Beschluss
+04.11.2015
 
 152.221.121
+Inkrafttreten
+01.01.2016
+
+Element
+Art. 16 Abs. 3, a
+
+Änderung
+geändert
+
+BAG-Fundstelle
+15-91
+
+152.221.121
+
+18
 
 Änderungstabelle - nach Artikel
 Element
@@ -1498,6 +1500,7 @@ Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 16 Abs. 2
 Art. 16 Abs. 3, a
+Art. 16 Abs. 3, a
 Art. 16 Abs. 3, b
 Art. 16 Abs. 3, c
 Art. 16 Abs. 3, d
@@ -1518,7 +1521,6 @@ Art. 19 Abs. 1, c
 Art. 20 Abs. 1, b
 Art. 20 Abs. 1, d
 Art. 20 Abs. 1, e
-Anhang 1
 
 152.221.121
 Beschluss
@@ -1546,6 +1548,7 @@ Beschluss
 01.06.2011
 24.10.2001
 22.11.2006
+04.11.2015
 22.11.2006
 23.10.2002
 22.11.2006
@@ -1565,7 +1568,6 @@ Beschluss
 22.11.2006
 26.10.2005
 22.11.2006
-01.06.2011
 01.06.2011
 
 Inkrafttreten
@@ -1593,6 +1595,7 @@ Inkrafttreten
 01.07.2011
 01.01.2002
 01.02.2007
+01.01.2016
 01.02.2007
 01.01.2003
 01.02.2007
@@ -1612,7 +1615,6 @@ Inkrafttreten
 01.02.2007
 01.01.2006
 01.02.2007
-01.07.2011
 01.07.2011
 
 Änderung
@@ -1646,6 +1648,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -1660,7 +1663,6 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
 
 BAG-Fundstelle
 11-56
@@ -1687,6 +1689,7 @@ BAG-Fundstelle
 11-56
 01-76
 07-11
+15-91
 07-11
 02-75
 07-11
@@ -1707,11 +1710,23 @@ BAG-Fundstelle
 05-123
 07-11
 11-56
-11-56
-
-20
 
 152.221.121
+Element
+Anhang 1
+
+20
+Beschluss
+01.06.2011
+
+Inkrafttreten
+01.07.2011
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
+11-56
 
 1
 Anhang 1 zu Artikel 2
