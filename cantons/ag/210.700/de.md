@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.700"
 title: "Gesetz über die BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.700/versions/1876/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.700/versions/2158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die BVG- und Stiftungsaufsicht
 
 (G-BVSA)
 
-Vom 15.01.2013 (Stand 01.01.2014)
+Vom 15.01.2013 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -52,7 +52,9 @@ beschliesst:
 
 <sup>1</sup> Der Verwaltungsrat ist das oberste Organ der BVSA.
 
-<sup>2</sup> Er besteht aus drei bis fünf Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder auf eine Amtsdauer von zwei Jahren. Die gesamte Amtszeit eines Mitglieds darf 14 Jahre nicht überschreiten und endet in jedem Fall mit der Vollendung des 70. Altersjahrs.
+<sup>2</sup> Er besteht aus drei bis fünf Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder auf eine Amtsdauer von einem Jahr. \*
+
+<sup>2<sup>bis</sup></sup> Wählbar sind Personen, die bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre dem Verwaltungsrat angehört haben. \*
 
 <sup>3</sup> Der Verwaltungsrat nimmt die strategische Führung der Anstalt wahr und stellt die Überwachung der Geschäftsführung sicher. Ihm obliegen namentlich:
 
@@ -204,12 +206,16 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 15.01.2013 | 01.08.2013 | Erlass | Erstfassung | 2013/4-01 |
+| 30.06.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.01.2013 | 01.08.2013 | Erstfassung | 2013/4-01 |
+| § 4 Abs. 2 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 4 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
 
 [^1]: SR 831.40
 [^2]: SR 210
