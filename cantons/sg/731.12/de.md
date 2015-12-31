@@ -1,0 +1,52 @@
+---
+jurisdiction: "SG"
+number: "731.12"
+title: "Verordnung zum Bundesgesetz über Zweitwohnungen"
+lang: "de"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.12/versions/2048/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/17266"
+format: "lexwork"
+---
+
+731.12
+
+Verordnung<br>zum Bundesgesetz über Zweitwohnungen
+
+vom 15.12.2015 (Stand 01.01.2016)
+
+Die Regierung des Kantons St.Gallen
+
+erlässt
+
+in Ausführung von Art. 15 und Art. 16 Abs. 2 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015[^1].
+
+als Verordnung:[^2]
+
+###### Art. 1 Aufsichtsbehörde
+
+<sup>1</sup> Das Amt für Raumentwicklung und Geoinformation ist Aufsichtsbehörde nach Art. 15 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015[^3].
+
+###### Art. 2 Meldungen der Grundbuchämter
+
+<sup>1</sup> Das Grundbuchamt meldet eine Eigentumsübertragung nach Art. 16 Abs. 2 des Bundesgesetzes über Zweitwohnungen vom 20. März 2015[^4] innert 30 Tagen mit den Daten nach Art. 23 Abs. 1 der Verordnung über das Grundbuch vom 7. Januar 2014[^5]. Das Grundbuchinspektorat kann Weisungen erlassen.
+
+nGS 2016-032
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2016-032 | 15.12.2015 | 01.01.2016 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 15.12.2015 | 01.01.2016 | Erlass | Grunderlass | 2016-032 |
+
+[^1]: SR 702.
+[^2]: Im Amtsblatt veröffentlicht am 21. Dezember 2015, ABl 2015, 3861 f.; in Vollzug ab 1. Januar 2016.
+[^3]: SR 702.
+[^4]: SR 702.
+[^5]: sGS 914.3.
