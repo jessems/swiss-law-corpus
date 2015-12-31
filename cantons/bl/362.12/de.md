@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1377/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362.12/versions/1379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Prämienverbilligung in der Krankenpflegeversicherung
 
 (Prämienverbilligungsverordnung, PVV)
 
-Vom 12.11.2002 (Stand 01.01.2015)
+Vom 12.11.2002 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -51,9 +51,9 @@ beschliesst:
 
 <sup>1</sup> Die Richtprämie beträgt: \*
 
-- a. \* CHF 215 im Monat für Erwachsene,
-- b. CHF 195 im Monat für jugendliche Erwachsene,
-- c. CHF 125 im Monat für Kinder.
+- a. \* CHF 200 im Monat für Erwachsene,
+- b. \* CHF 180 im Monat für jugendliche Erwachsene,
+- c. \* CHF 110 im Monat für Kinder.
 
 <sup>2</sup> Bei Änderungen der Richtprämien informiert der Regierungsrat die zuständige Kommission des Landrates.
 
@@ -288,6 +288,9 @@ GS 34.0694
 | 30.09.2014 | 01.01.2015 | § 14b | eingefügt | GS 2014.101 |
 | 30.09.2014 | 01.01.2015 | § 14c | eingefügt | GS 2014.101 |
 | 30.09.2014 | 01.01.2015 | § 18 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.101 |
+| 27.10.2015 | 01.01.2016 | § 5 Abs. 1, Bst. a. | geändert | GS 2015.061 |
+| 27.10.2015 | 01.01.2016 | § 5 Abs. 1, Bst. b. | geändert | GS 2015.061 |
+| 27.10.2015 | 01.01.2016 | § 5 Abs. 1, Bst. c. | geändert | GS 2015.061 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -298,6 +301,9 @@ GS 34.0694
 | § 4 | 20.12.2011 | 01.01.2012 | Titel geändert | GS 37.775 |
 | § 5 Abs. 1 | 20.10.2009 | 01.01.2010 | geändert | GS 36.1213 |
 | § 5 Abs. 1, Bst. a. | 30.09.2014 | 01.01.2015 | geändert | GS 2014.101 |
+| § 5 Abs. 1, Bst. a. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
+| § 5 Abs. 1, Bst. b. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
+| § 5 Abs. 1, Bst. c. | 27.10.2015 | 01.01.2016 | geändert | GS 2015.061 |
 | § 6 Abs. 2 | 25.10.2005 | 01.01.2006 | geändert | GS 35.710 |
 | § 7 Abs. 2 | 28.11.2006 | 01.01.2007 | geändert | GS 35.1040 |
 | § 7 Abs. 3 | 28.11.2006 | 01.01.2007 | geändert | GS 35.1040 |
