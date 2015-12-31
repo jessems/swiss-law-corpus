@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131144/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/131155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die regionalen Verkehrskonferenzen (RVKV)
-vom 24.10.2007 (Stand 01.01.2015)
+vom 24.10.2007 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absätze 1 und 3 des Gemeindegesetzes vom 16. März
@@ -62,9 +62,9 @@ BSG 762.4
 07-118
 2)
 
-2
-
 762.413
+
+2
 
 Art. 3
 Doppelmitgliedschaft, Gastrecht
@@ -101,8 +101,8 @@ und Pflichten.
 Einer Regionalkonferenz gehören ab ihrer Einführung die im Anhang aufgeführten Gemeinden an. Die Übergangsfristen gelten nicht.
 3
 
-Der Regierungsrat entscheidet auf Gesuch der betroffenen Gemeinden hin, ob
-bestehende Doppelmitgliedschaften weitergeführt werden.
+Der Regierungsrat entscheidet auf Gesuch der betroffenen Gemeinden hin,
+ob bestehende Doppelmitgliedschaften weitergeführt werden.
 
 3 Übergangs- und Schlussbestimmungen
 Art. 6
@@ -110,7 +110,9 @@ Art. 6
 Übergangsfrist für den Wechsel von Gemeinden zu einer anderen
 RVK
 1
-Für den Wechsel von Gemeinden von einer bisherigen zu der im Anhang festgelegten RVK gilt eine Übergangsfrist bis zum 31. Dezember 2009. Diese Übergangsfrist gilt nicht, wenn im betreffenden Gebiet eine Regionalkonferenz eingeführt wird (Art. 7).
+Für den Wechsel von Gemeinden von einer bisherigen zu der im Anhang festgelegten RVK gilt eine Übergangsfrist bis zum 31. Dezember 2009. Diese
+Übergangsfrist gilt nicht, wenn im betreffenden Gebiet eine Regionalkonferenz
+eingeführt wird (Art. 7).
 2
 
 Der Anhang bezeichnet die betroffenen Gemeinden und die Übergangsfrist für
@@ -128,9 +130,8 @@ Statuten entsprechend an.
 Art. 7
 Übergangsregelung bei Einführung einer Regionalkonferenz
 1
-Gemeinden, die zum Zeitpunkt der Einführung einer Regionalkonferenz einem
-anderen Gebiet angehören, wechseln auf diesen Zeitpunkt in das Gebiet der im
-Anhang festgelegten Regionalkonferenz.
+Gemeinden, die zum Zeitpunkt der Einführung einer Regionalkonferenz einem anderen Gebiet angehören, wechseln auf diesen Zeitpunkt in das Gebiet
+der im Anhang festgelegten Regionalkonferenz.
 2
 
 Die vom Wechsel von Gemeinden betroffenen RVK passen ihre Statuten entsprechend an.
@@ -153,26 +154,27 @@ Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 1
 Gemeinden der RVK 1 / Regionalkonferenz Biel/Bienne-Seeland- Jura bernois:
 
-4
-
 762.413
 
-Aarberg, Aegerten, Arch, Bangerten (spätestens ab 1.1.2010) 1), Bargen (BE),
-Bellmund, Belprahon, Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an
-der Aare, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court,
-Courtelary, Crémines, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Eschert,
-Evilard (Leubringen), Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, La Ferrière,
-La Neuveville, Lengnau (BE), Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss,
-Malleray, Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier,
-Müntschemier, Nidau, Nods, Oberwil bei Büren, Orpund, Orvin, Perrefitte, PéryLa Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE) (spätestens ab 1.1.2010)2), Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt, Sauge, Saules
-(BE), Schelten, Scheuren, Schüpfen (spätestens ab 1.1.2010) 3), Schwadernau,
-Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, StImier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten,
-Tschugg, Twann-Tüscherz, Valbirse, Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben. *
+4
+
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
+Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
+Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei
+Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard (Leubringen), Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck, Hermrigen, Ins,
+Ipsach, Jens, Kallnach, Kappelen, La Ferrière, La Neuveville, Lengnau (BE),
+Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier, Nidau, Nods, Oberwil
+bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE) (spätestens ab 1.1.2010) 1),
+Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen
+(spätestens ab 1.1.2010)2), Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen,
+Täuffelen, Tavannes, Tramelan, Treiten, Tschugg, Twann-Tüscherz, Valbirse,
+Villeret, Vinelz, Walperswil, Wengi bei Büren, Worben. *
 Art. A1-2 * Regionale Verkehrskonferenz Oberaargau (RVK 2) / Regionalkonferenz Oberaargau
 1
 Gemeinden der RVK 2 / Regionalkonferenz Oberaargau:
-Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach, Busswil bei Melchnau, Dürrenroth (bis spätestens 31.12.2009), Eriswil, Farnern,
-Gondiswil, Graben, Heimenhausen, Hermiswil, Herzogenbuchsee, Huttwil, Inkwill, Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp,
+Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
+Busswil bei Melchnau, Dürrenroth (bis spätestens 31.12.2009), Eriswil, Farnern, Gondiswil, Graben, Heimenhausen, Herzogenbuchsee, Huttwil, Inkwill,
+Langenthal, Lotzwil, Madiswil, Melchnau, Niederbipp, Niederönz, Oberbipp,
 Obersteckholz, Ochlenberg, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach,
 Rohrbachgraben, Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen,
 Walterswil (BE), Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg,
@@ -183,9 +185,7 @@ Gemeinden der RVK 3 / Regionalkonferenz Emmental:
 
 1)
 2)
-3)
 
-bisher: RVK Bern-Mittelland
 bisher: RVK Bern-Mittelland
 bisher: RVK Bern-Mittelland
 
@@ -202,12 +202,8 @@ Freimettigen (bis spätestens 31.12.2009), Grosshöchstetten (bis spätestens
 ab 1.1.2010)3), Höchstetten, Kernenried (spätestens ab 1.1.2010) 4), Kirchberg
 (BE), Konolfingen (bis spätestens 31.12.2009), Koppigen, Krauchthal (spätestens ab 1.1.2010)5), Landiswil (bis spätestens 31.12.2009), Langnau im Emmental, Lauperswil, Linden (bis spätestens 31.12.2009), Lützelflüh, Lyssach,
 Mirchel (bis spätestens 31.12.2009), Mötschwil, Niederhünigen (bis spätestens
-31.12.2009), Niederösch, Oberburg, Oberdiessbach (bis spätestens
-31.12.2009), Oberhünigen (bis spätestens 31.12.2009), Oberösch, Oberthal
-(bis spätestens 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau,
-Schlosswil (bis spätestens 31.12.2009), Signau, Sumiswald, Trachselwald,
-Trub, Trubschachen, Utzenstorf, Walkringen (bis spätestens 31.12.2009), Wiler
-bei Utzenstorf, Willadingen, Wynigen, Zäziwil (bis spätestens 31.12.2009), Zielebach. *
+31.12.2009), Oberburg, Oberdiessbach (bis spätestens 31.12.2009), Oberhünigen (bis spätestens 31.12.2009), Oberthal (bis spätestens 31.12.2009), Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Schlosswil (bis spätestens 31.12.2009), Signau, Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Walkringen
+(bis spätestens 31.12.2009), Wiler bei Utzenstorf, Willadingen, Wynigen, Zäziwil (bis spätestens 31.12.2009), Zielebach. *
 Art. A1-4 * Regionale Verkehrskonferenz Bern-Mittelland (RVK 4) / Regionalkonferenz Bern-Mittelland
 1
 Gemeinden der RVK 4 / Regionalkonferenz Bern- Mittelland:
@@ -224,27 +220,27 @@ bisher: RVK Bern-Mittelland
 bisher: RVK Bern-Mittelland
 bisher: RVK Bern-Mittelland
 
-6
-
 762.413
+
+6
 
 Allmendingen, Arni (BE) (spätestens ab 1.1.2010) 1), Bangerten (bis spätestens
 31.12.2009), Bäriswil, Bätterkinden (bis spätestens 31.12.2009), Belp, Bern,
-Biglen (spätestens ab 1.1.2010)2), Bolligen, Bowil (spätestens ab 1.1.2010)3),
+Biglen (spätestens ab 1.1.2010)2), Bolligen, Bowil (spätestens ab 1.1.2010) 3),
 Bremgarten bei Bern, Brenzikofen (spätestens ab 1.1.2010) 4), Clavaleyres,
 Deisswil bei Münchenbuchsee, Diemerswil, Ferenbalm, Fraubrunnen, Frauenkappelen, Freimettigen (spätestens ab 1.1.2010) 5), Gelterfingen, Gerzensee,
 Golaten, Grosshöchstetten (spätestens ab 1.1.2010) 6), Guggisberg, Gurbrü,
-Häutligen (spätestens ab 1.1.2010)7), Herbligen (spätestens ab 1.1.2010)8), Hindelbank (bis spätestens 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf, Kaufdorf,
-Kehrsatz, Kernenried (bis spätestens 31.12.2009), Kiesen, Kirchdorf (BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen (spätestens ab 1.1.2010) 9),
-Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil (spätestens ab
-1.1.2010)10), Laupen, Linden (spätestens ab 1.1.2010) 11), Lohnstorf (spätestens
-ab 1.1.2010)12), Mattstetten, Meikirch, Mirchel (spätestens ab 1.1.2010) 13),
-Moosseedorf, Mühleberg, Mühledorf (BE), Mühlethurnen, Münchenbuchsee,
-Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010)14), Niedermuhlern, Noflen (spätestens ab 1.1.2010) 15), Oberbalm, Oberdiessbach (spätestens ab 1.1.2010) 16), Oberhünigen (spätestens ab
-1.1.2010)17), Oberthal (spätestens ab 1.1.2010)18), Oppligen, Ostermundigen,
-Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg, Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil (spätestens ab 1.1.2010) 19), Schüpfen
-(bis spätestens 31.12.2009), Schwarzenburg, Stettlen, Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (spätestens ab 1.1.2010) 20),
-1)
+Häutligen (spätestens ab 1.1.2010)7), Herbligen (spätestens ab 1.1.2010)8),
+Hindelbank (bis spätestens 31.12.2009), Iffwil, Ittigen, Jaberg, Jegenstorf,
+Kaufdorf, Kehrsatz, Kernenried (bis spätestens 31.12.2009), Kiesen, Kirchdorf
+(BE), Kirchenthurnen, Kirchlindach, Köniz, Konolfingen (spätestens ab
+1.1.2010)9), Krauchthal (bis spätestens 31.12.2009), Kriechenwil, Landiswil
+(spätestens ab 1.1.2010)10), Laupen, Linden (spätestens ab 1.1.2010) 11), Lohnstorf (spätestens ab 1.1.2010)12), Mattstetten, Meikirch, Mirchel (spätestens ab
+1.1.2010)13), Moosseedorf, Mühleberg, Mühledorf (BE), Mühlethurnen, Münchenbuchsee, Münchenwiler, Münsingen, Muri bei Bern, Neuenegg, Niederhünigen (spätestens ab 1.1.2010)14), Niedermuhlern, Noflen (spätestens ab
+1.1.2010)15), Oberbalm, Oberdiessbach (spätestens ab 1.1.2010)16), Oberhünigen (spätestens ab 1.1.2010)17), Oberthal (spätestens ab 1.1.2010)18), Oppligen, Ostermundigen, Rapperswil (BE) (bis spätestens 31.12.2009), Riggisberg,
+Rubigen, Rüeggisberg, Rümligen, Rüschegg, Schlosswil (spätestens ab
+1.1.2010)19), Schüpfen (bis spätestens 31.12.2009), Schwarzenburg, Stettlen,
+Tägertschi, Toffen, Urtenen-Schönbühl, Vechigen, Wald (BE), Walkringen (spä1)
 
 bisher: RVK Emmental
 bisher: RVK Emmental
@@ -282,42 +278,42 @@ bisher: RVK Emmental
 bisher: RVK Emmental
 19)
 bisher: RVK Emmental
-20)
-bisher: RVK Emmental
 2)
 
 7
 
 762.413
 
-Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil (spätestens
-ab 1.1.2010)21), Zollikofen, Zuzwil (BE). *
+testens ab 1.1.2010)1), Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern,
+Worb, Zäziwil (spätestens ab 1.1.2010)2), Zollikofen, Zuzwil (BE). *
 Art. A1-5 * Regionale Verkehrskonferenz Oberland West (RVK 5) / Regionalkonferenz Thun-Oberland West
 1
 Gemeinden der RVK 5 / Regionalkonferenz Thun- Oberland West:
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen, Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im Simmental, Fahrni,
 Forst-Längenbühl, Frutigen, Gsteig, Gurzelen, Heiligenschwendi, Heimberg,
-Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Lohnstorf (bis spätestens 31.12.2009), Noflen (bis spätestens 31.12.2009), Oberhofen am Thunersee, Oberlangenegg, Oberwil im Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Schwendibach,
-Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal
-(BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg.
+Hilterfingen, Homberg, Horrenbach-Buchen, Kandergrund, Kandersteg, Krattigen, Lauenen, Lenk, Lohnstorf (bis spätestens 31.12.2009), Noflen (bis spätestens 31.12.2009), Oberhofen am Thunersee, Oberlangenegg, Oberwil im Simmental, Pohlern, Reichenbach im Kandertal, Reutigen, Saanen, Schwendibach, Seftigen, Sigriswil, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Teuffenthal (BE), Thierachern, Thun, Uebeschi, Uetendorf, Unterlangenegg, Uttigen, Wachseldorn, Wattenwil, Wimmis, Zweisimmen, Zwieselberg.
 Art. A1-6 * Regionale Verkehrskonferenz Oberland Ost (RVK 6) / Regionalkonferenz Oberland Ost
 1
 Gemeinden der RVK 6 / Regionalkonferenz Oberland Ost:
-Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz, Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal, Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil.
+Beatenberg, Bönigen, Brienz (BE), Brienzwiler, Därligen, Grindelwald, Gsteigwiler, Gündlischwand, Guttannen, Habkern, Hasliberg, Hofstetten bei Brienz,
+Innertkirchen, Interlaken, Iseltwald, Lauterbrunnen, Leissigen, Lütschenthal,
+Matten bei Interlaken, Meiringen, Niederried bei Interlaken, Oberried am Brienzersee, Ringgenberg (BE), Saxeten, Schattenhalb, Schwanden bei Brienz, Unterseen, Wilderswil.
 
 Bern, 24. Oktober 2007
 
-21)
+1)
+2)
 
+bisher: RVK Emmental
 bisher: RVK Emmental
 
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-8
-
 762.413
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -338,6 +334,9 @@ Beschluss
 06.11.2013
 13.11.2013
 12.11.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.01.2008
@@ -357,6 +356,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -376,9 +378,15 @@ Art. A1-5
 Art. A1-6
 Art. A1-4
 Art. A1-1
+Art. A1-1 Abs. 1
+Art. A1-2 Abs. 1
+Art. A1-3 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -414,6 +422,9 @@ BAG-Fundstelle
 13-98
 13-101
 14-111
+15-89
+15-89
+15-89
 
 9
 
@@ -426,10 +437,13 @@ Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
 Art. A1-2
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1
+Art. A1-2 Abs. 1
 Art. A1-3
+Art. A1-3 Abs. 1
 Art. A1-3 Abs. 1
 Art. A1-4
 Art. A1-4 Abs. 1
@@ -445,11 +459,14 @@ Beschluss
 11.11.2009
 22.12.2010
 07.11.2012
+28.10.2015
 01.12.2010
 15.10.2008
 11.11.2009
+28.10.2015
 06.11.2013
 15.10.2008
+28.10.2015
 13.11.2013
 15.10.2008
 11.11.2009
@@ -464,11 +481,14 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2013
+01.01.2016
 01.01.2011
 01.01.2009
 01.01.2010
+01.01.2016
 01.01.2014
 01.01.2010
+01.01.2016
 01.01.2014
 01.01.2010
 01.01.2010
@@ -495,6 +515,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 07-118
@@ -502,11 +525,14 @@ BAG-Fundstelle
 09-142
 11-6
 12-104
+15-89
 10-105
 08-115
 09-142
+15-89
 13-98
 08-115
+15-89
 13-101
 08-115
 09-142
