@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "813.11.1"
 title: "RÈGLEMENT d'application de la loi fédérale du 15 décembre 2000 sur les produits chimiques"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6aeae17f-9f0a-4b83-872b-7a7e2fcd1c0e/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/813.11.1?id=661c4617-6a91-4fe0-8b82-485c680fcc43"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21982"
 format: "portal-html"
 ---
@@ -31,7 +31,7 @@ arrête
 
 <sup>1</sup> Le présent règlement définit l'exécution par les autorités cantonales de la loi fédérale du 15 décembre 2000 sur les produits chimiques (LChim - RS 813.1) et de ses ordonnances d'application (ci-après : la législation fédérale sur les produits chimiques), dont en particulier :
 
-- a. l'ordonnance du 18 mai 2005 sur les produits chimiques (OChim - RS 813.11) ;
+- a. l'ordonnance du 18 mai 2005 sur les produits chimiques (OChim - RS 813.11)[^2] ;
 - b. l'ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim - RS 814.81) ;
 - c. l'ordonnance du 18 mai 2005 sur les produits biocides (OPBio - RS 813.12) ;
 - d. l'ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise des substances et des préparations particulièrement dangereuses (abrégée ci-après : OCTChim - RS 813.131.21) ;
@@ -40,7 +40,7 @@ arrête
 - g. les ordonnances du DETEC du 28 juin 2005 relatives au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (OPer-AH - RS 814.812.34), au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S - RS 814.812.35), au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo - RS 814.812.36), au permis pour l'emploi de produits pour la conservation du bois (OPer-B - RS 814.812.37) et au permis pour l'utilisation de fluides frigorigènes (OPer-FI - RS 814.812.38) ;
 - h. l'ordonnance du 18 mai 2005 sur la mise en circulation des produits phytosanitaires (OPPh - RS 916.161).
 
-###### Art. 2 Compétences[^2]
+###### Art. 2 Compétences[^3]
 
 <sup>1</sup> Les autorités cantonales d'exécution de la législation fédérale sur les produits chimiques sont :
 
@@ -49,13 +49,13 @@ arrête
 - c. le Service des forêts, de la faune et de la nature (SFFN) ;
 - d. l'Etablissement d'assurance contre l'incendie et les éléments naturels (ECA) ;
 - e. le Service de l'emploi (SDE) ;
-- f. le Service de l'agriculture (SAgr) ;
-- g. l'Office cantonal de la viticulture (OCV) ;
+- f. le service en charge de l'agriculture ;
+- g. le service en charge de la viticulture[^4] ;
 - h. le Service de la santé publique (SSP).
 
 <sup>2</sup> Le SEVEN dispose de toutes les compétences que le présent règlement n'attribue pas à une autre autorité.
 
-<sup>3</sup> La législation applicable notamment en matière de santé publique[^3] , de lutte contre l'incendie[^4] , de protection de l'environnement[^5] , d'aménagement du territoire et des constructions[^6] , est réservée.
+<sup>3</sup> La législation applicable notamment en matière de santé publique[^5] , de lutte contre l'incendie[^6] , de protection de l'environnement[^7] , d'aménagement du territoire et des constructions[^8] , est réservée.
 
 ###### Art. 3 Délégations
 
@@ -85,7 +85,7 @@ arrête
 
 ###### Art. 7 Tâches issues des art. 100 à 102 OChim
 
-<sup>1</sup> Le contrôle du marché des substances, préparations et objets régis par l'OChim[^7] , visant en particulier :
+<sup>1</sup> Le contrôle du marché des substances, préparations et objets régis par l'OChim[^2] , visant en particulier :
 
 l'obligation de notifier, de déclarer ou de communiquer, ainsi que les dispositions relatives aux informations complémentaires ;
 
@@ -95,7 +95,7 @@ la publicité et les échantillons ;
 
 relève de la compétence du SEVEN.
 
-<sup>2</sup> La législation applicable en matière de santé publique[^8] , notamment celle régissant les drogueries, pharmacies et laboratoires d'analyses, est réservée.
+<sup>2</sup> La législation applicable en matière de santé publique[^9] , notamment celle régissant les drogueries, pharmacies et laboratoires d'analyses, est réservée.
 
 ###### Art. 8 Tâches issues de l'art. 103, al. 1 OChim
 
@@ -121,7 +121,7 @@ l'annonce en cas de vol, de perte ou de mise sur le marché par erreur ;
 
 relève de la compétence du SEVEN, en collaboration avec le SESA, le SDE et l'ECA.
 
-<sup>2</sup> La législation applicable en matière de lutte contre l'incendie[^4] et celle régissant les engins pyrotechniques[^9] sont réservées.
+<sup>2</sup> La législation applicable en matière de lutte contre l'incendie[^6] et celle régissant les engins pyrotechniques[^10] sont réservées.
 
 ###### Art. 9 Tâches issues de l'art. 103, al. 2 OChim
 
@@ -131,7 +131,7 @@ relève de la compétence du SEVEN, en collaboration avec le SESA, le SDE et l'E
 
 <sup>1</sup> L'information portant sur la qualité de l'air ambiant des locaux à l'organe de réception des notifications relève de la compétence du SEVEN. Ce dernier peut demander la collaboration du SSP pour les aspects liés à la santé publique.
 
-<sup>2</sup> La législation applicable en matière de protection des travailleurs[^10][^11] et d'assurance-accidents[^12] est réservée.
+<sup>2</sup> La législation applicable en matière de protection des travailleurs[^11][^12] et d'assurance-accidents[^13] est réservée.
 
 # Section IV Application de l'ORRChim
 
@@ -149,12 +149,12 @@ relève de la compétence du SEVEN, en collaboration avec le SESA, le SDE et l'E
 
 ###### Art. 14 Tâches issues des art. 11 et 13 ORRChim
 
-<sup>1</sup> La surveillance des établissements et des personnes soumises au régime des permis au sens de l'ORRChim[^13] pour leurs activités exercées à titre professionnel ou commercial relève de la compétence :
+<sup>1</sup> La surveillance des établissements et des personnes soumises au régime des permis au sens de l'ORRChim[^14] pour leurs activités exercées à titre professionnel ou commercial relève de la compétence :
 
-- a. du SEVEN pour l'emploi de produits pour la conservation du bois (OPer-B)[^14] , pour l'utilisation de fluides frigorigènes (OPer-Fl)[^15] , de désinfectants pour l'eau des piscines publiques (OPer-D)[^16] , de pesticides sur mandat de tiers (OPer-P)[^17] et de fumigants (OPer-Fu)[^18] ;
-- b. du SEVEN, en collaboration avec le SAgr, l'OCV et le SESA, pour l'emploi de produits phytosanitaires dans l'agriculture et dans l'horticulture (OPer-AH)[^19] ;
-- c. du SEVEN, en collaboration avec le SESA, pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)[^20] ;
-- d. du SFFN, en collaboration avec le SEVEN et le SESA, pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)[^21] .
+- a. du SEVEN pour l'emploi de produits pour la conservation du bois (OPer-B)[^15] , pour l'utilisation de fluides frigorigènes (OPer-Fl)[^16] , de désinfectants pour l'eau des piscines publiques (OPer-D)[^17] , de pesticides sur mandat de tiers (OPer-P)[^18] et de fumigants (OPer-Fu)[^19] ;
+- b. du SEVEN, en collaboration avec le SAgr, l'OCV et le SESA, pour l'emploi de produits phytosanitaires dans l'agriculture et dans l'horticulture (OPer-AH)[^20] ;
+- c. du SEVEN, en collaboration avec le SESA, pour l'emploi de produits phytosanitaires dans des domaines spéciaux (OPer-S)[^21] ;
+- d. du SFFN, en collaboration avec le SEVEN et le SESA, pour l'emploi de produits phytosanitaires dans l'économie forestière (OPer-Fo)[^22] .
 
 ###### Art. 15 Tâches issues de l'art. 20 ORRChim
 
@@ -192,7 +192,7 @@ relève de la compétence du SEVEN, en collaboration avec le SESA, le SDE et l'E
 
 ###### Art. 23 Tâches issues de l'OPPh
 
-<sup>1</sup> Les dispositions d'application au sens de l'article 64 OPPh[^22] sont de la compétence du SEVEN en collaboration avec le SAgr et l'OCV.
+<sup>1</sup> Les dispositions d'application au sens de l'article 64 OPPh[^23] sont de la compétence du SEVEN en collaboration avec le SAgr et l'OCV.
 
 # Section VI Dispositions finales
 
@@ -205,25 +205,25 @@ relève de la compétence du SEVEN, en collaboration avec le SESA, le SDE et l'E
 <sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2008.
 
 [^1]: Voir Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations dangereuses (RS 813.1) et l'ensemble de la section RS 813
-[^2]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^3]: Voir l'ensemble de la section RSV 800
-[^4]: Voir section RSV 963
-[^5]: Voir la section RSV 811
-[^6]: Voir l'ensemble de la section 700
-[^7]: Ordonnance du 18.05.2005 sur la protection contre les substances et les préparations dangereuses (RS 813.11),
-[^8]: Voir loi du 29.05.1985 sur la santé publique ( BLV 800.01) et l'ensemble de la section BLV 800
-[^9]: Voir directives du 18.04.2006 sur les engins pyrotechniques de divertissement, publié dans la FAO du 25.04.2006 et disponible sur le site www.police.vd.ch
-[^10]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[^11]: Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi (BLV 822.11.1)
-[^12]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^13]: Ordonnance du 18.05.2005 sur la réduction des risques liés aux produits chimiques (RS 814.81)
-[^14]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits pour la conservation du bois (RS 814.812.37)
-[^15]: Ordonnance du 28.06.2005 relative au permis pour l'utilisation de fluides frigorigènes (RS 814.812.38)
-[^16]: Ordonnance du 28.06.2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (RS 814.812.31)
-[^17]: Ordonnance du 28.06.2005 relative au permis pour l'emploi des pesticides en général RS 814.812.32)
-[^18]: Ordonnance du 28.06.2005 relative au permis pour l'emploi des fumigants (RS 814.812.33)
-[^19]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (RS 814.812.34)
-[^20]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (RS 814.812.35)
-[^21]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (RS 814.812.36)
-[^22]: Ordonnance du 18.05.2005 sur la mise en circulation des produits phytosanitaires (RS 916.161)
-[^23]: Service de l'agriculture et de la viticulture
+[^2]: Ordonnance du 18.05.2005 sur la protection contre les substances et les préparations dangereuses (RS 813.11),
+[^3]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^4]: Service de l'agriculture et de la viticulture
+[^5]: Voir l'ensemble de la section RSV 800
+[^6]: Voir section RSV 963
+[^7]: Voir la section RSV 811
+[^8]: Voir l'ensemble de la section 700
+[^9]: Voir loi du 29.05.1985 sur la santé publique ( BLV 800.01) et l'ensemble de la section BLV 800
+[^10]: Voir directives du 18.04.2006 sur les engins pyrotechniques de divertissement, publié dans la FAO du 25.04.2006 et disponible sur le site www.police.vd.ch
+[^11]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^12]: Règlement du 07.12.2005 d'application de la loi du 05.07.2005 sur l'emploi (BLV 822.11.1)
+[^13]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^14]: Ordonnance du 18.05.2005 sur la réduction des risques liés aux produits chimiques (RS 814.81)
+[^15]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits pour la conservation du bois (RS 814.812.37)
+[^16]: Ordonnance du 28.06.2005 relative au permis pour l'utilisation de fluides frigorigènes (RS 814.812.38)
+[^17]: Ordonnance du 28.06.2005 relatives au permis pour l'emploi des désinfectants pour l'eau des piscines publiques (RS 814.812.31)
+[^18]: Ordonnance du 28.06.2005 relative au permis pour l'emploi des pesticides en général RS 814.812.32)
+[^19]: Ordonnance du 28.06.2005 relative au permis pour l'emploi des fumigants (RS 814.812.33)
+[^20]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'agriculture et l'horticulture (RS 814.812.34)
+[^21]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans des domaines spéciaux (RS 814.812.35)
+[^22]: Ordonnance du 28.06.2005 relative au permis pour l'emploi de produits phytosanitaires dans l'économie forestière (RS 814.812.36)
+[^23]: Ordonnance du 18.05.2005 sur la mise en circulation des produits phytosanitaires (RS 916.161)
