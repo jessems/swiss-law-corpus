@@ -1,0 +1,373 @@
+---
+jurisdiction: "BS"
+number: "BeE 680.100"
+title: "Benützungs- und Gebührenreglement Baslerhofscheune Bettingen"
+lang: "de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/22952/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5222"
+format: "pdf"
+---
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+
+BeE 680.100
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+Bettingen (Benützungs- und Gebührenreglement
+Baslerhofscheune)
+Vom 14. Dezember 2015 (Stand 1. Januar 2016)
+Der Gemeinderat Bettingen,
+gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 1),
+erlässt folgende Reglement:
+
+§ 1
+
+Zweck
+
+Die Räume der Baslerhofscheune bzw. des Neubaus stehen für
+gemeindeeigene Veranstaltungen sowie eine Vermietung an Institutionen, Vereine, Gruppierungen und Private zur Verfügung.
+2
+Die Scheune wie auch der Neubau können separat genutzt werden der Innenhof erweitert das vielseitige Nutzungsangebot.
+3
+Die Räume können für Ausstellungen (max. Dauer von zwei Wochen) gemietet werden.
+4
+Der Neubau kann auch quartalsweise, regelmässig zu derselben Zeit
+pro Woche genutzt werden.
+5
+Das Benützungs- und Gebührenreglement stellt einen geordneten
+Betrieb sicher.
+1
+
+§ 2
+
+Räumlicher Geltungsbereich
+
+Das Benützungs- und Gebührenreglement ist für die Scheune, den
+Neubau inkl. Küche und den Innenhof (befestigter Vorplatz) gültig.
+Für die Ausstattung der Räumlichkeiten wird auf den Info-Flyer verwiesen.
+2
+Die hindernisfreie Toilette beim Eingang zur Baslerhofscheune ist
+öffentlich zugänglich, auch während der Vermietung der Räumlichkeiten.
+1
+
+§ 3
+
+Benützungsrecht / Belegungsprioritäten
+
+Veranstaltungen der Einwohnergemeinde Bettingen haben Vorrang,
+die Vermietung an andere Gruppierungen resp. Personen erfolgt nach
+dem Eingangsdatum der Anmeldung.
+2
+Die Räumlichkeiten der Baslerhofscheune können nur von volljährigen Personen gemietet werden.
+3
+Das Mietrecht kann nicht auf eine andere Person oder Gruppe / Verein übertragen werden.
+1
+
+1)
+
+BeE 111.100
+
+1
+
+BeE 680.100
+
+Bettingen: Einwohnergemeinde
+
+Bei Benutzung der Räumlichkeiten durch Minderjährige muss das
+Benutzungsgesuch von einer volljährigen Person gestellt werden. Diese Person hat die Aufsicht und Verantwortung für den Anlass zu übernehmen.
+4
+
+§ 4
+
+Benützungsbewilligung
+
+Zuständig für die Benützung und Vermietung der Räumlichkeiten ist
+die Einwohnergemeinde Bettingen. Der Gemeinderat entscheidet
+über längerfristige und regelmässige Vermietungen.
+2
+Die Benützungsbewilligung wird auf entsprechendes Gesuch hin
+durch die Gemeindeverwaltung erteilt.
+3
+Veranstaltungen und Sitzungen der Einwohnergemeinde bedürfen
+keiner Bewilligung, die Verantwortlichen haben jedoch auf bereits erfolgte Reservierungen Privater Rücksicht zu nehmen.
+4
+Externe Buchungen der Räume sind frühestens 18 Monate vor dem
+Anlass bewilligungsfähig.
+1
+
+§ 5
+
+Benützungsgebühren
+
+Ein Tarif im Anhang regelt die Benützungsgebühren für die Benutzerinnen und Benutzer.
+2
+Die Benützungsgebühren werden im Reservationsvertrag festgehalten.
+3
+In den Benützungsgebühren sind die Kosten für Heizung, Wasserund Abwassergebühr, elektrischer Strom und die Benützung der Kücheneinrichtung enthalten. Für eine ausserordentlich starke Nutzung
+wird ein Zusatzbetrag verrechnet. Dieser ist im Voraus festzulegen.
+4
+Der Gemeinderat kann auf Antrag eine Gebührenreduktion für
+einen fördernswerten Zweck (z.B. Aufführungen Primarschule) erlassen - er entscheidet abschliessend.
+5
+Anfallende Abfälle sind durch die Nutzenden ordnungsgemäss zu
+entsorgen. Für Meetings / Seminare kann die Entsorgung in die Reinigungs- und Nebenkostenpauschale aufgenommen werden.
+6
+Unabhängig von der Benützungsgebühr wird eine Reinigungspauschale pro Anlass erhoben.
+7
+Bei Annullierung einer Reservation bis 30 Tage vor dem Anlass ist
+eine Bearbeitungsgebühr von Fr. 50.00 zu entrichten. Bei Annullierung innerhalb eines Monats vor dem Reservationstermin sind die
+ganzen Benützungsgebühren (ohne Reinigungspauschale) zur Zahlung fällig. Bei unentgeltlicher Nutzung wird in jedem Fall ein Betrag
+von Fr. 50.00 erhoben.
+8
+Die Fälligkeit der Mietgebühr ist 30 Tage nach Rechnungsstellung
+durch die Gemeindeverwaltung.
+1
+
+§ 6
+
+Benützungsbedingungen
+
+Vor der Belegung der Räumlichkeiten ist mit der bzw. dem Hausverantwortlichen Kontakt aufzunehmen.
+2
+Die Anweisungen der bzw. des Hausverantwortlichen sind zu befolgen.
+1
+
+2
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+
+BeE 680.100
+
+Die Benutzerinnen und Benutzer sind verpflichtet, zu den Räumlichkeiten und deren Einrichtung Sorge zu tragen. An den Wänden darf
+weder etwas aufgehängt noch befestigt werden. Befestigungen am
+Mobiliar dürfen nur mit problemlos entfernbaren Klebstreifen erfolgen.
+4
+Die Benutzerinnen und Benutzer haften für Schäden. Die Gemeindeverwaltung ist nach eigenem Ermessen berechtigt, bei Veranstaltungen mit grösserem Schadenpotential vorgängig eine Sicherheitsleistung zu verlangen, welche in Korrelation mit der Anzahl Benutzerinnen oder Benutzer, der Veranstaltungsart und Benützungsdauer steht.
+Vor Hinterlegung der Sicherheitsleistung auf dem dafür bezeichneten
+Konto der Gemeindeverwaltung oder in bar wird die Benützungsbewilligung nicht erteilt.
+5
+Die Kosten für fehlende oder beschädigte Gegenstände werden in
+Rechnung gestellt.
+6
+In sämtlichen Räumen besteht ein Rauchverbot.
+7
+Das Aufstellen und Betreiben von eigenen Grills und Feuerstellen,
+insbesondere Fackeln, Finnenkerzen und dergleichen ist verboten.
+8
+In sämtlichen Räumen und im Innenhof ist Pyrotechnik verboten.
+9
+Es ist verboten, Hunde oder andere Tiere in die Innenräume mitzunehmen (ausgenommen sind Assistenzhunde). Im Innenhof ist ein genereller Leinenzwang für Hunde 2).
+10
+Die Benutzerinnen und Benutzer haben die polizeilichen Vorschriften für die Sicherheit (Brandschutz, Notfallwege etc.) einzuhalten.
+3
+
+§ 7
+
+Betriebseinschränkungen
+
+Die Anzahl der Personen beschränkt sich auf 80 (Scheune) und 40
+(Neubau).
+2
+Es gelten folgende Öffnungszeiten für die Scheune wie für den Neubau:
+Montag bis Donnerstag 07:00 - 01:00 Uhr
+Freitag und Samstag 07:00 - 02:00 Uhr
+Sonntag / Feiertage
+07:00 - 22:00 Uhr
+3
+Für den Innenhof gelten folgende Nutzungszeiten:
+Montag bis Donnerstag 07:00 - 23:00 Uhr
+Freitag und Samstag 07:00 - 24:00 Uhr
+4
+Im Innenhof ist ab 22:00 Uhr die Nachtruhe zu beachten.
+5
+Die Küche dient lediglich zur Warmhaltung angelieferter Speisen.
+6
+Der maximale Innenraumpegel in der Scheune ist auf 94 dB - jener
+für den Neubau auf 97 dB fixiert.
+7
+Die Aussentüren in den Innenhof, die Türen der Veranstaltungsräume ins Foyer und alle Fenster der Veranstaltungsräume sind während
+Veranstaltungen mit Musik geschlossen zu halten.
+8
+Die Gäste müssen darauf hingewiesen werden, dass beim Verlassen
+des Gebäudes sämtliche Lärmemissionen zu vermeiden sind (angrenzende Wohnhäuser).
+1
+
+2)
+
+SG 365.110 § 5 Abs. 2
+
+3
+
+BeE 680.100
+§ 8
+
+Bettingen: Einwohnergemeinde
+
+Zufahrt und Parkierung
+
+Vor dem Gebäude stehen keine Parkplätze zur Verfügung. Das Parkieren von Autos auf dem Areal der Baslerhofscheune und dem Restaurant ist untersagt. Parkflächen befinden sich beim Badi-Parkplatz
+und in der weiteren Umgebung auf der Allmend.
+2
+Die Anlieferung zur Küche kann über den Innenhof (höchstens mit
+einem Lieferwagen) oder über die Zufahrt zum Restaurant Baslerhof
+erfolgen.
+1
+
+§ 9
+
+Verantwortlichkeiten
+
+Die passende Bestuhlung wird durch die bzw. den Hausverantwortlichen bereitgestellt; die Hebebühne darf nur durch geschultes Gemeindepersonal bedient werden.
+2
+Hinweise der bzw. des Hausverantwortlichen sind zu beachten.
+3
+Die Räumlichkeiten sind besenrein zurückzugeben - die Küche mit
+Mobiliar und Geschirr ist in einwandfrei sauberem Zustand abzugeben.
+4
+Die Endreinigung erfolgt durch ein professionelles Reinigungsinstitut.
+1
+
+§ 10
+
+Zutritt, Schliessung, Schlüsselverantwortung
+
+Nutzende der Räumlichkeiten erhalten den Schlüssel vor dem Anlass von der bzw. dem Hausverantwortlichen. Beim Verlassen des Gebäudes sind die Aussentüren abzuschliessen und die Beleuchtung zu
+löschen.
+2
+Handwerkerinnen und Handwerker oder Lieferantinnen und Lieferanten erhalten den Schlüssel für den Zutritt entweder von der
+Einwohnergemeinde oder von der Hausverantwortlichen bzw. dem
+Hausverantwortlichen.
+3
+Geht ein Schlüssel des Schliessplans verloren, so haftet die Besitzerin
+bzw. der Besitzer zum Zeitpunkt des Verlustes für die Folgen. Die
+Einwohnergemeinde entscheidet, ob der Schliessplan geändert und
+die Schlösser gewechselt werden müssen. Allfällige Kosten gehen zu
+Lasten der verursachenden Schlüsselinhaberin bzw. des verursachenden Schlüsselinhabers.
+1
+
+§ 11
+
+Gelegenheits- und Festwirtschaftsbewilligung
+
+Wer bei Festen und anderen vorübergehenden Veranstaltungen
+wirten möchte, d.h. gegen Entgelt Getränke und/oder Esswaren zum
+Konsum an Ort und Stelle anbieten will, benötigt hierfür eine Gelegenheits- und Festwirtschaftsbewilligung.
+2
+Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 3).
+3
+Bei gemeindeeigenen Veranstaltungen wird in Anwendung des Gastgewerbegesetzes keine Bewilligung benötigt, auch dann nicht, wenn
+die Gemeinde Bettingen selber Getränke / Speisen zum Konsum an
+Ort und Stelle gegen Entgelt abgibt.
+1
+
+3)
+
+4
+
+http://www.bi-bs.ch
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+
+§ 12
+
+BeE 680.100
+
+Sanktionen
+
+Benutzerinnen und Benutzer, die gegen dieses Reglement verstossen, können von der Benützung der Räumlichkeiten zeitweise oder
+gänzlich ausgeschlossen werden. Der endgültige Entscheid darüber
+liegt beim Gemeinderat.
+2
+Vorbehalten bleibt in jedem Fall die Geltendmachung von Schadenersatzansprüchen.
+1
+
+Schlussbestimmung
+Dieses Reglement ist zu publizieren; es wird am 1. Januar 2016 wirksam.
+
+5
+
+Benützungs- und Gebührenreglement Baslerhofscheune
+
+Anhang
+
+BeE 680.100
+
+Anhang zum Benützungs- und Gebührenreglement Baslerhofscheune
+Tarifmodell
+Scheune (ganzes
+Ensemble)
+Mo Do
+
+Reinigung nur Annexbau
++ NK pro
+Benützung
+
+Fr - So
+pro Miete
+Feiertage
+
+Mo Do
+
+Reinigung
++ NK pro
+Benützung
+
+Fr - So
+pro Miete
+Feiertage
+
+Einwohnerinnen gratis 200.00
+und Einwohner
+
+150.00
+
+gratis 100.00
+
+40.00
+
+Auswärtige
+
+250.00 450.00
+
+150.00
+
+125.00 225.00
+
+40.00
+
+Firmen / kantonale Fachstellen*
+
+350.00 550.00
+
+150.00
+
+175.00 275.00
+
+40.00
+
+Bettinger
+Vereine
+
+gratis 200.00
+
+150.00
+
+gratis 100.00
+
+40.00
+
+Bei 2-tägiger Benützung
+beträgt die Gebühr =
+Tagestarif plus 50%
+bei 3-tägiger Benützung
+beträgt die Gebühr =
+Tagestarif plus 75%
+Bei längerer dauernder Benützung
+legt der Gemeinderat die Gebühr fest
+
+*Aufpreis während Messezeiten
+möglich - der Gemeinderat legt die
+Gebühr fest
+
+1
