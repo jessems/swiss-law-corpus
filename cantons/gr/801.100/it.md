@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.100"
 title: "Raumplanungsgesetz für den Kanton Graubünden"
 lang: "it"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/42286/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/42296/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7984"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla pianificazione territoriale del Cantone dei
 Grigioni (LPTC)
-del 6 dicembre 2004 (stato 31 dicembre 2015)
+del 6 dicembre 2004 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 80 della Costituzione cantonale2),
@@ -25,20 +25,17 @@ Art. 1
 Oggetto
 1
 La legge disciplina la pianificazione del territorio nel Cantone dei Grigioni. Essa
-stabilisce i compiti che competono ai comuni, alle corporazioni regionali e al Cantone.
+stabilisce i compiti che competono ai comuni, alle regioni e al Cantone. *
 2
 La legge definisce le norme cantonali edilizie e di zona. Essa disciplina le procedure stabilite dal diritto cantonale.
 Art. 2
 Obbligo di pianificazione
 1
-Comuni, corporazioni regionali e Cantone provvedono alla pianificazione ai sensi
-della legislazione sulla pianificazione territoriale. Essi tengono conto degli intenti
-della pianificazione territoriale anche per le altre loro attività.
+Comuni, regioni e Cantone provvedono alla pianificazione ai sensi della legislazione sulla pianificazione territoriale. Essi tengono conto degli intenti della pianificazione territoriale anche per le altre loro attività. *
 2
-Comuni, corporazioni regionali e Cantone adempiono ai loro compiti di comune
-accordo ed armonizzano le basi, le pianificazioni e le attività di incidenza territoriale
-fra di loro e con le basi, i concetti e le pianificazioni settoriali della Confederazione,
-nonché con le pianificazioni dei Cantoni e dei Paesi confinanti.
+Comuni, regioni e Cantone adempiono ai loro compiti di comune accordo ed armonizzano le basi, le pianificazioni e le attività di incidenza territoriale fra di loro e con
+le basi, i concetti e le pianificazioni settoriali della Confederazione, nonché con le
+pianificazioni dei Cantoni e dei Paesi confinanti. *
 
 1)
 2)
@@ -59,8 +56,7 @@ Enti di pianificazione
 La pianificazione locale è compito dei comuni. Essi adempiono autonomamente a
 tale compito nel quadro del diritto di rango superiore.
 2
-La pianificazione sovralocale compete di regola alle corporazioni regionali e al
-Cantone.
+La pianificazione sovralocale compete di regola alle regioni e al Cantone. *
 3
 Il Governo esercita la vigilanza sulla pianificazione territoriale. Esso designa il Dipartimento competente (Dipartimento) e il Servizio per la pianificazione territoriale
 (Servizio).
@@ -77,9 +73,7 @@ Procedure, termine per l'evasione
 1
 Per le procedure concernenti pianificazioni, progetti di costruzione, ricomposizioni
 particellari e la riscossione dei tributi di urbanizzazione, definite nella presente legge
-e nell'ordinanza1), fa stato esclusivamente il diritto cantonale, nella misura in cui i
-comuni e le corporazioni regionali non vengano esplicitamente autorizzati o obbligati ad emanare proprie prescrizioni procedurali divergenti o complementari oppure a
-disciplinare autonomamente determinate procedure.
+e nell'ordinanza, fa stato esclusivamente il diritto cantonale, nella misura in cui i comuni e le regioni non vengano esplicitamente autorizzati o obbligati ad emanare proprie prescrizioni procedurali divergenti o complementari oppure a disciplinare autonomamente determinate procedure. *
 2
 Le autorità competenti evadono le domande nei termini ordinatori definiti nella
 presente legge o nell'ordinanza, qualora non sia concordato altrimenti. I termini cominciano a decorrere non appena le domande sono formalmente corrette e complete,
@@ -91,11 +85,8 @@ Art. 6
 Mediazione
 1
 Le autorità di opposizione e di ricorso possono in ogni momento sospendere procedure pendenti a favore di una mediazione, se le parti lo richiedono. Il Governo disciplina i particolari in un'ordinanza.
-1)
 
 2
-
-CSC 801.110
 
 801.100
 2
@@ -138,9 +129,8 @@ Sussidi cantonali
 1. Principio, presupposti
 1
 Nel limite dei mezzi disponibili, il Cantone può accordare sussidi a comuni e corporazioni regionali, nonché ad organizzazioni, istituzioni e ad altri responsabili di
-progetti per:
-1.
-basi e pianificazioni;
+progetti per: *
+1. * basi e pianificazioni ad eccezione della pianificazione delle utilizzazioni comunale;
 
 3
 
@@ -161,30 +151,15 @@ cantonale e vengano eseguiti sotto la guida di specialisti.
 Art. 11
 2. Calcolo
 1
-Sussidi a comuni e regioni vengono versati sotto forma di sussidi di base e sussidi
-supplementari. *
+…*
 2
-I sussidi di base vengono commisurati alla capacità finanziaria dei comuni e delle
-regioni ed al tipo di prestazione. I sussidi di base massimi alle spese computabili ammontano per: *
-1.
-comuni:
-a)
-basi, progetti al 40%
-b)
-pianificazioni al 30%
-2. * regioni:
-a)
-basi, pianificazioni, progetti al 50%
-Se il bilancio cantonale lo richiede, il Governo può ridurre sussidi di base del 10 - 50
-per cento.
+…*
 3
-Sussidi supplementari fino ad un massimo del 20 percento delle spese computabili
-vengono concessi, se i lavori sono di particolare importanza dal punto di vista della
-pianificazione territoriale e dell'economia pubblica.
+…*
 4
-Sussidi ad organizzazioni, istituzioni e ad altri enti responsabili per progetti ai sensi
-dell'articolo 10 capoverso 1 devono essere commisurati a seconda dell'importanza
-dal punto di vista della pianificazione territoriale e dell'economia pubblica e ammon tano ad un massimo del 50 percento delle spese computabili.
+I sussidi devono essere commisurati a seconda dell'importanza dal punto di vista
+della pianificazione territoriale e dell'economia pubblica e ammontano a un massimo
+del 50 per cento delle spese computabili. *
 Art. 12
 3. Garanzia, rimedi giuridici
 1
@@ -194,12 +169,7 @@ dei costi. Il Governo può delegare questa competenza al Dipartimento e al Servi
 La garanzia avviene di regola nel quadro di accordi di prestazioni, che contengono
 almeno la finalità, le prestazioni del beneficiario del sussidio e del Servizio, lo sca denzario, le spese computabili, nonché le modalità del conteggio e del versamento
 del sussidio e dell'esame funzionale.
-
-4
-
-801.100
 3
-
 Il Governo decide in caso di disaccordi sui sussidi e di ulteriori controversie sugli
 accordi di prestazioni. Se la garanzia avviene da parte del Servizio, la decisione
 compete al Dipartimento.
@@ -209,6 +179,9 @@ Le decisioni del Dipartimento possono essere impugnate con ricorso amministrativ
 Il Governo decide in via definitiva sulla garanzia o sul rifiuto di sussidi ai quali non
 esiste un diritto legale. *
 
+4
+
+801.100
 2. Pianificazione cantonale
 2.1. DISPOSIZIONI GENERALI
 Art. 13
@@ -222,7 +195,7 @@ Art. 14
 Piano direttore cantonale
 1
 Il piano direttore dei Grigioni e le sue modifiche vengono elaborati dal Cantone e
-dalle corporazioni regionali sulla base di un partenariato.
+dalle regioni sulla base di un partenariato. *
 2
 I decreti in merito all'emanazione e alle modifiche del piano direttore cantonale
 competono al Governo. Gli aggiornamenti competono di regola al Dipartimento.
@@ -242,15 +215,15 @@ anche per progetti di pianificazione sovracomunali, se ciò semplifica la proced
 3
 Il Governo disciplina tramite ordinanza la procedura per i piani di utilizzazione
 cantonali.
-5
-
-801.100
 4
-
 Per pianificazioni delle utilizzazioni cantonali secondo legislazione speciale, la
 procedura si conforma alla relativa legislazione speciale. Le determinazioni riguardanti oggetti nei piani di utilizzazione comunali che secondo la legislazione speciale
 sono riservati alle pianificazioni delle utilizzazioni cantonali, valgono soltanto come
 indicazioni.
+
+5
+
+801.100
 Art. 16
 Zone di pianificazione cantonali
 1
@@ -267,33 +240,29 @@ zona di pianificazione entra in vigore con la pubblicazione.
 Art. 17
 Compiti
 1
-Compiti di pianificazione regionali vengono assolti da corporazioni regionali. Per
-quanto riguarda i compiti, che superano i confini regionali, le corporazioni regionali
-perseguono un adempimento comune dei compiti.
+Compiti di pianificazione regionali vengono assolti dalle regioni. Per quanto riguarda i compiti che superano i confini regionali, le regioni perseguono un adempimento comune dei compiti. *
 2
-Le corporazioni regionali provvedono allo sviluppo territoriale sostenibile nel loro
-territorio. Esse adempiono in particolare ai compiti, che gli competono secondo la
-legislazione sulla pianificazione territoriale e il piano direttore cantonale o che risul tano dalla politica regionale e di agglomerazione oppure da altri settori politici di incidenza territoriale. Esse contribuiscono alla graduale realizzazione del piano direttore cantonale.
+Le regioni provvedono allo sviluppo territoriale sostenibile nel loro territorio. Esse
+adempiono in particolare ai compiti, che competono loro secondo la legislazione sulla pianificazione territoriale e il piano direttore cantonale o che risultano dalla politica regionale e di agglomerazione oppure da altri settori politici di incidenza territoriale. Esse contribuiscono alla graduale realizzazione del piano direttore cantonale. *
 Art. 18
 Piano direttore regionale
 1
-Le corporazioni regionali emanano i piani direttori regionali necessari alla realizzazione del piano direttore cantonale, nonché prescritti nella legislazione. Esse possono emanare ulteriori piani direttori regionali.
+Le regioni emanano i piani direttori regionali necessari alla realizzazione del piano
+direttore cantonale, nonché prescritti nella legislazione. Esse possono emanare ulteriori piani direttori regionali. *
 2
-I decreti in merito all'emanazione e alle modifiche dei piani direttori regionali competono ai delegati della corporazione regionale (Assemblea regionale). Gli aggiornamenti competono di regola alla Sovrastanza.
+I decreti in merito all'emanazione e alle modifiche dei piani direttori regionali competono alla conferenza dei sindaci (Assemblea regionale). Anche gli aggiornamenti
+competono di regola alla conferenza dei sindaci. *
 3
 L'emanazione e le modifiche dei piani direttori regionali necessitano dell'approvazione del Governo che li rende vincolanti per le autorità del Cantone, della regione e
 dei comuni interessati. Di regola gli aggiornamenti vengono approvati dal Dipartimento.
+4
+Se i piani direttori o parti di essi probabilmente non possono essere approvati, la regione può richiedere al Dipartimento una procedura di conciliazione. Se non si raggiunge un accordo, decide il Governo. *
+5
+Il Governo disciplina tramite ordinanza ulteriori dettagli della procedura. Le regioni emanano prescrizioni complementari. *
 
 6
 
 801.100
-4
-
-Se i piani direttori o parti di essi probabilmente non possono essere approvati, la
-corporazione regionale può richiedere al Dipartimento una procedura di conciliazione. Se non si raggiunge un accordo, decide il Governo.
-5
-Il Governo disciplina tramite ordinanza ulteriori dettagli della procedura. Le corporazioni regionali emanano prescrizioni complementari.
-
 4. Pianificazione locale
 4.1. DISPOSIZIONI GENERALI
 Art. 19
@@ -313,7 +282,8 @@ Art. 20
 Piani direttori comunali, modelli di sviluppo
 1
 I comuni possono emanare piani direttori comunali, nei quali viene stabilito lo sviluppo territoriale auspicato dai comuni riguardo all'utilizzazione, strutturazione, urbanizzazione ed attrezzatura. Essi mostrano come le attività di incidenza territoriale
-del comune vengano coordinate con quelle dei comuni vicini, della corporazione regionale e del Cantone.
+del comune vengano coordinate con quelle dei comuni vicini, della regione e del
+Cantone. *
 2
 I comuni disciplinano la competenza e la procedura per l'emanazione di piani direttori comunali. Essi eseguono un'esposizione di partecipazione.
 3
@@ -324,9 +294,6 @@ pubblici e possono essere visionati da chiunque.
 Lo sviluppo territoriale auspicabile può essere stabilito anche in piani di sviluppo e
 simili.
 
-7
-
-801.100
 4.3. PIANIFICAZIONE DELLE UTILIZZAZIONI COMUNALE
 4.3.1. Provvedimenti cautelativi
 Art. 21
@@ -334,7 +301,12 @@ Zone di pianificazione comunale
 1
 Se viene avviata l'emanazione o la modifica dell'ordinamento base o di un piano di
 quartiere, la Sovrastanza comunale può emanare una zona di pianificazione per i re lativi territori.
+
+7
+
+801.100
 2
+
 Nella zona di pianificazione non può essere intrapreso nulla che possa ostacolare o
 contrastare la nuova pianificazione. In particolare progetti di costruzione possono essere autorizzati, soltanto se non sono in contrasto né con le pianificazioni e prescrizioni passate in giudicato né con quelle nuove previste.
 3
@@ -360,10 +332,6 @@ L'ordinamento base tiene conto delle direttive e prescrizioni del diritto di ran
 regolamentazione di rango superiore.
 4
 I comuni sostengono di regola i costi per l'elaborazione e l'emanazione dell'ordinamento base. In caso di pianificazioni, riferite ad un progetto, i comuni possono addebitare in parte o per intero le spese di pianificazione alle persone che traggono parti colare vantaggio dalla pianificazione.
-
-8
-
-801.100
 Art. 23
 Ordinamento sostitutivo
 1
@@ -374,7 +342,9 @@ Se il comune non ottempera a questo invito, il Governo emana un ordinamento sost
 Se il comune emana in seguito un ordinamento base che soddisfa i requisiti legali,
 l'ordinamento sostitutivo viene annullato con l'approvazione dell'ordinamento base
 modificato.
+8
 
+801.100
 4.3.2.2. Legge edilizia
 Art. 24
 
@@ -413,11 +383,7 @@ dall'edificio.
 L'intensità dell'utilizzazione è determinata dalle dimensioni dell'edificio e dagli indici di sfruttamento. Per territori, per i quali viene eseguita una pianificazione di area
 come pianificazione consecutiva, si possono stabilire valori indicativi o limiti per le
 dimensioni dell'edificio e gli indici di sfruttamento.
-9
-
-801.100
 3
-
 Si può rinunciare a indici di sfruttamento, qualora l'intensità dell'utilizzazione è
 sufficientemente stabilita nell'ordinamento base tramite le dimensioni dell'edificio rispettivamente altri provvedimenti pianificatori.
 4
@@ -427,6 +393,9 @@ essere definiti nella legge edilizia.
 5
 Il Governo emana in un'ordinanza disposizioni sui concetti e sui modi di misurazione dell'edificazione normativa.
 
+9
+
+801.100
 4.3.2.3. Piano delle zone
 Art. 26
 Piano delle zone
@@ -464,13 +433,13 @@ considerate zone edificabili.
 In presenza di zone miste si possono stabilire quote di utilizzazione per le diverse
 utilizzazioni. In tutte le zone edificabili si possono inoltre stabilire superfici o quote
 di superficie per utilizzazioni pubbliche o che servono ad interessi pubblici.
+4
+Per garantire alla popolazione residente un'offerta sufficiente di appartamenti fi nanziariamente accessibili e un rapporto adeguato tra appartamenti abitati in modo
+permanente ed appartamenti di vacanza, i comuni possono stabilire quote di appartamenti destinati a dimora principale o regolamentazioni equivalenti.
+
 10
 
 801.100
-4
-
-Per garantire alla popolazione residente un'offerta sufficiente di appartamenti fi nanziariamente accessibili e un rapporto adeguato tra appartamenti abitati in modo
-permanente ed appartamenti di vacanza, i comuni possono stabilire quote di appartamenti destinati a dimora principale o regolamentazioni equivalenti.
 Art. 28
 2. Zone per edifici ed impianti pubblici
 1
@@ -506,17 +475,17 @@ Art. 31
 1
 Le zone di conservazione servono alla conservazione di piccoli insediamenti di valore paesaggistico e storico-culturale. Gli edifici e gli impianti devono essere conservati nel loro carattere originario e nella loro sostanza. I dintorni devono essere lasciati nel loro aspetto tipico per il paesaggio. Non sono ammesse nuove costruzioni.
 Tutti i progetti di costruzione sono sottoposti alla consulenza in materia di struttura zione. Sono ammessi miglioramenti di tipo strutturale.
-
-11
-
-801.100
 2
-
 Edifici che al momento dell'inoltro della domanda di costruzione sono ancora utilizzabili conformemente alla loro destinazione e non sono designati nel piano delle
 zone o nel piano generale delle strutture né come integralmente protetti né come necessari per scopi agricoli, possono essere trasformati entro il volume dell'edificio
 dato e modificati nella loro utilizzazione. La struttura edilizia di base, l'aspetto ester no, nonché il carattere originario dell'edificio devono essere conservati nei tratti essenziali. Interventi molesti precedenti devono venire rimossi. Costruzioni annesse
 subordinate possono venire autorizzate nell'interesse della conservazione della sostanza edilizia storica.
+
+11
+
+801.100
 3
+
 La ricostruzione dopo distruzione è consentita. Nella legge edilizia i comuni possono dichiarare ammessa anche la ricostruzione dopo demolizione. Le licenze edilizie
 per ricostruzioni possono venire rilasciate solo se
 1.
@@ -551,10 +520,6 @@ Governo tramite ordinanza sullo spazio abitativo agricolo.
 3
 Edifici ed impianti che vanno oltre una trasformazione interna ai sensi del diritto
 federale, possono essere autorizzati come conformi alla zona nelle zone di produzione indipendente dal suolo delimitate dai comuni.
-
-12
-
-801.100
 Art. 33
 
 Zone di protezione
@@ -562,7 +527,12 @@ Zone di protezione
 1
 Le zone di protezione della natura comprendono spazi vitali naturali (biotopi) o al tri ambienti naturali di vita e altri siti naturali che si distinguono per la loro particolare varietà di specie o per l'esistenza di specie rare, nonché per formazioni di notevole
 valore dal punto di vista geologico o della storia dello sviluppo della terra (geotopi).
+
+12
+
+801.100
 2
+
 Nuovi edifici ed impianti, nonché interventi come prosciugamenti o irrigazione e
 concimazioni non sono ammessi. Edifici ed impianti esistenti possono solo essere
 rinnovati. Interventi edilizi per rinaturalizzazione o rivitalizzazione, nonché utilizzazione agricola adeguata, nell'ambito delle misure di cura, sono ammessi. Rimangono
@@ -599,13 +569,13 @@ Le zone archeologiche comprendono quelle superfici sulle quali è molto probabil
 il rinvenimento di oggetti e reperti archeologici. Intenti edilizi devono essere resi
 noti al comune prima dell'elaborazione dei piani di progetto. Il comune stabilisce le
 condizioni necessarie dopo aver conferito con il Servizio archeologico.
+2
+Le zone di protezione archeologica comprendono luoghi noti per rinvenimenti archeologici. Sono autorizzati solo edifici ed impianti che servono allo scopo della
+zona.
+
 13
 
 801.100
-2
-
-Le zone di protezione archeologica comprendono luoghi noti per rinvenimenti archeologici. Sono autorizzati solo edifici ed impianti che servono allo scopo della
-zona.
 Art. 37
 5. Zone di protezione delle acque sotterranee e delle sorgenti
 1
@@ -640,15 +610,15 @@ Art. 39
 2. Zone per gli sport invernali
 1
 Le zone per gli sport invernali comprendono i territori necessari per gli sport invernali.
+2
+Costruzioni ed impianti, modificazioni del terreno, nonché utilizzazioni quali piantagioni e concimazioni non devono pregiudicare la pratica degli sport invernali. Le
+recinzioni nell'area delle piste devono essere tolte durante la stagione invernale abituale.
 
 14
 
 801.100
-2
-
-Costruzioni ed impianti, modificazioni del terreno, nonché utilizzazioni quali piantagioni e concimazioni non devono pregiudicare la pratica degli sport invernali. Le
-recinzioni nell'area delle piste devono essere tolte durante la stagione invernale abituale.
 3
+
 Sono autorizzati costruzioni ed impianti ad ubicazione vincolata per gli sport invernali. Alle stesse condizioni possono venire autorizzati costruzioni ed impianti che
 servono all'utilizzazione sportiva o turistica al di fuori della stagione invernale.
 4
@@ -685,16 +655,17 @@ In particolare la base delle determinazioni è costituita da analisi dell'insedi
 inventari degli edifici, inventari del paesaggio, studi, nonché risultati di concorsi.
 3
 Nella misura in cui le conseguenze giuridiche delle singole determinazioni non risultino dal diritto cantonale, queste vengono disciplinate nell'ordinamento base.
-
-15
-
-801.100
 Art. 43
 2. Insediamento
 1
 Aree di insediamento ed edifici singoli di particolare importanza artistica, storica,
 architettonica o paesaggistica vengono inseriti, sulla base di analisi dell'insediamento o di altre basi, nel piano generale delle strutture come aree di insediamento o edi fici singoli in genere protetti (oggetti protetti).
+
+15
+
+801.100
 2
+
 Modifiche edilizie ad oggetti protetti sono autorizzate solo sulla base di un inventario degli edifici. Quest'ultimo deve essere eseguito prima dell'elaborazione dei piani
 di progetto e costituisce la base per la determinazione delle modifiche edilizie ammissibili e per eventuali disposizioni di conservazione nella licenza edilizia.
 3
@@ -730,14 +701,12 @@ piste ciclabili e per cavalli.
 I comuni distinguono nel piano generale delle strutture gli impianti esistenti da
 quelli pianificati. Essi disciplinano nell'ordinamento base le conseguenze giuridiche
 delle singole determinazioni, nella misura in cui queste ultime non risultino dal diritto cantonale.
+4
+Nella progettazione di impianti pianificati sono ammesse piccole divergenze rispetto al piano generale delle strutture, per quanto siano preservate le direttive concet tuali.
 
 16
 
 801.100
-4
-
-Nella progettazione di impianti pianificati sono ammesse piccole divergenze rispetto al piano generale delle strutture, per quanto siano preservate le direttive concet tuali.
-
 4.3.2.6. Piano di area
 Art. 46
 Piano di area
@@ -771,10 +740,6 @@ La Sovrastanza comunale decide sulle richieste dei proprietari fondiari relative
 all'avvio della procedura.
 3
 Il Governo disciplina tramite ordinanza la procedura di esame preliminare e di partecipazione pubblica.
-
-17
-
-801.100
 Art. 48
 Emanazione
 1
@@ -785,6 +750,9 @@ I piani di area vengono emanati dalla Sovrastanza comunale, nella misura in cui 
 comuni non dichiarino competente il Consiglio comunale.
 3
 
+17
+
+801.100
 La Sovrastanza comunale può decidere modifiche di piani di importanza subordinata, come piccoli adeguamenti di confini delle zone a nuovi piani, nella misura in cui
 non siano pervenute obiezioni durante l'esposizione di partecipazione.
 4
@@ -823,17 +791,16 @@ L'autorità di approvazione provvede al coordinamento contenutistico dell'approv
 L'autorità di approvazione decide in merito a richieste per autorizzazioni supple mentari cantonali nel quadro del decreto di approvazione, anche se una decisione
 unica contribuisce a migliorare il coordinamento, serve ad accelerare la procedura o
 se è stata concordata tra le parti.
-18
-
-801.100
 3
-
 Se l'autorizzazione supplementare viene rilasciata dall'autorità competente secondo
 la legislazione speciale, l'autorità di approvazione provvede per quanto possibile ad
 una notifica contemporanea.
 4
 Il Governo disciplina ulteriori particolari sul coordinamento in un'ordinanza.
 
+18
+
+801.100
 4.3.3. Pianificazione di quartiere
 Art. 51
 
@@ -867,12 +834,7 @@ Procedura
 La Sovrastanza comunale è competente per l'avvio e la realizzazione della pianificazione di quartiere, nonché per l'emanazione e le modifiche del piano di quartiere. I
 comuni possono dichiarare competente per l'emanazione e le modifiche il Consiglio
 comunale.
-
-19
-
-801.100
 2
-
 La Sovrastanza comunale decide d'ufficio o su istanza di privati in merito all'avvio
 della pianificazione di quartiere. Qualora respinga le richieste di privati, lo comunica
 agli istanti tramite una decisione impugnabile.
@@ -881,6 +843,10 @@ La procedura di avvio viene meno per le pianificazioni di quartiere elaborate da
 privati (pianificazione di quartiere privata).
 4
 Dettagli concernenti la procedura sono disciplinati dal Governo tramite ordinanza.
+
+19
+
+801.100
 Art. 54
 Spese di pianificazione e di urbanizzazione
 1
@@ -911,16 +877,16 @@ Parti di edifici sporgenti come cornicioni di gronda, tettoie, scale esterne, bo
 livello del campo stradale.
 4
 Restano riservate le prescrizioni sulle linee di arretramento in altri decreti cantonali.
-
-20
-
-801.100
 Art. 56
 Linee di livello
 1
 Le linee di livello determinano la quota degli impianti per il traffico pianificati.
 2
 Edifici ed impianti su fondi confinanti devono essere adeguati alle linee di livello.
+
+20
+
+801.100
 Art. 57
 Eccezioni, procedura
 1
@@ -963,17 +929,16 @@ Programma di urbanizzazione
 I comuni allestiscono un programma di urbanizzazione. Esso stabilisce, in accordo
 con la pianificazione finanziaria, quando e quali parti della zona edificabile vengono
 urbanizzate, nonché quando e quali impianti di urbanizzazione vengono risanati.
-
-21
-
-801.100
 2
-
 I comuni disciplinano competenza e procedura per l'emanazione e la modifica del
 programma di urbanizzazione. I comuni eseguono un'esposizione di partecipazione.
 3
 Il programma di urbanizzazione è vincolante per gli organi comunali incaricati dei
 compiti di pianificazione. Esso è pubblico e può essere visionato da chiunque.
+
+21
+
+801.100
 Art. 60
 
 Attuazione
@@ -1012,14 +977,15 @@ Finanziamento
 1
 I comuni coprono i loro esborsi secondo l'articolo 60 mediante la riscossione di tri buti di urbanizzazione. Essi partecipano alle spese nella misura in cui sussistono un
 interesse pubblico agli impianti o circostanze particolari.
+2
+Gli impianti per il traffico vengono finanziati mediante la riscossione di contributi,
+gli impianti di approvvigionamento e di smaltimento mediante contributi, rispettivamente tasse. I comuni determinano quali impianti di approvvigionamento e di smal timento vengono finanziati mediante contributi e quali mediante tasse.
+
 22
 
 801.100
-2
-
-Gli impianti per il traffico vengono finanziati mediante la riscossione di contributi,
-gli impianti di approvvigionamento e di smaltimento mediante contributi, rispettivamente tasse. I comuni determinano quali impianti di approvvigionamento e di smal timento vengono finanziati mediante contributi e quali mediante tasse.
 3
+
 I tributi di urbanizzazione vanno di principio pagati dalle persone che traggono beneficio economico particolare dagli impianti pubblici o che li hanno utilizzati o li
 potrebbero utilizzare. La Sovrastanza comunale può esigere un'adeguata garanzia,
 qualora il pagamento di un tributo prevedibile risulti minacciato.
@@ -1064,16 +1030,14 @@ Art. 64
 3. Tasse
 1
 Vengono riscosse tasse a copertura delle spese per la costruzione, l'esercizio, la manutenzione e il rinnovo di impianti di approvvigionamento e di smaltimento.
-
-23
-
-801.100
 2
-
 I comuni stabiliscono in un atto normativo comunale quali tasse vengono riscosse.
 Definiscono la cerchia delle persone assoggettate, le basi di calcolo e le aliquote, e
 disciplinano la procedura di tassazione e riscossione delle tasse.
 
+23
+
+801.100
 4.5. RICOMPOSIZIONE PARTICELLARE
 Art. 65
 Scopo
@@ -1109,17 +1073,15 @@ Dopo aver disposto una ricomposizione particellare l'autorità competente può d
 la durata di due anni. Per l'emanazione e il prolungamento del bando di ricomposizione valgono per analogia le prescrizioni sulle zone di pianificazione comunali. Il
 bando di ricomposizione va menzionato a registro fondiario con indicazione della
 sua durata.
-
-24
-
-801.100
 2
-
 Durante il bando di ricomposizione, senza il consenso dell'autorità competente, non
 possono essere emesse decisioni di diritto o di fatto riguardanti i fondi, che potreb bero compromettere o rendere più difficile la ricomposizione.
 3
 Per la durata di una ricomposizione particellare all'ente responsabile della ricompo sizione spetta un diritto di prelazione su tutti i fondi del comprensorio, nella misura
 in cui il fondo venga utilizzato per adempiere ad una funzione pubblica.
+24
+
+801.100
 Art. 68
 Rilievo del vecchio possesso, esposizione, opposizione
 1
@@ -1153,6 +1115,10 @@ Epurazione dei diritti
 1
 Prima della nuova assegnazione vanno epurati, in collaborazione con l'Ufficio del
 registro fondiario, i diritti reali, le annotazioni e le menzioni e va preparata la richiesta d'iscrizione.
+2
+Ad eccezione dei diritti trasferiti o di diritti ricostituiti e dei diritti di pegno immo biliare, con l'acquisto della proprietà sui nuovi fondi assegnati decadono tutti i diritti
+reali limitati del vecchio possesso, nonché tutte le annotazioni e le menzioni.
+
 1)
 
 CSC 803.100
@@ -1160,10 +1126,6 @@ CSC 803.100
 25
 
 801.100
-2
-
-Ad eccezione dei diritti trasferiti o di diritti ricostituiti e dei diritti di pegno immo biliare, con l'acquisto della proprietà sui nuovi fondi assegnati decadono tutti i diritti
-reali limitati del vecchio possesso, nonché tutte le annotazioni e le menzioni.
 Art. 71
 Spese
 1
@@ -1196,16 +1158,15 @@ creare un buon effetto generale.
 Nei casi in cui la presente legge o la pianificazione locale prevedano un obbligo di
 consulenza in materia di strutturazione, il committente, nell'ambito dell'elaborazione
 dei piani di progetto, e l'autorità edilizia, nella valutazione del progetto di costruzione, devono farsi consigliare da specialisti in questioni di strutturazione edilizia.
-
-26
-
-801.100
 3
-
 Se una costruzione o un impianto deturpa le caratteristiche locali o il paesaggio a
 causa di manutenzione insufficiente, l'autorità competente per l'autorizzazione obbliga il proprietario ad intraprendere le misure necessarie. Se questo non assolve agli
 obblighi entro il termine stabilito, in seguito a comminatoria l'autorità fa eseguire le
 necessarie misure da terzi a spese degli inadempienti.
+
+26
+
+801.100
 Art. 74
 Oggetti protetti
 1
@@ -1244,17 +1205,17 @@ Art. 76
 Per superfici aperte coperte da un tetto, come pensiline e simili valgono le distanze
 dal confine per gli edifici, misurate a partire dal cornicione di gronda fino al confine
 del fondo.
-
-27
-
-801.100
 2
-
 Muri liberi, muri di sponda (muri di controriva), scarpate e simili possono essere
 eretti al confine, purché non siano più alti di 1,0 m. Qualora superino l'altezza di
 1,0 m, devono rispettare una distanza dal confine nella misura della loro maggiore
 altezza, tuttavia al massimo di 2,5 m.
+
+27
+
+801.100
 3
+
 Per gli scavi va osservata una distanza dal confine di 0,5 m, misurata partendo dal
 bordo superiore della scarpata dello scavo. Se il fondo vicino viene assicurato me diante un muro di sostegno o misure edilizie paragonabili, non si dovrà osservare alcuna distanza dal confine.
 4
@@ -1289,6 +1250,7 @@ eccezioni a queste distanze, se non vi si oppongono interessi pubblici preponder
 3
 La distanza di costruzioni ed impianti dal bosco si conforma alla legislazione cantonale sulle foreste. Le linee di distanza dal bosco, stabilite nell'ordinamento base,
 hanno la precedenza sulla distanza dal bosco secondo la legislazione sulle foreste.
+
 28
 
 801.100
@@ -1358,8 +1320,8 @@ pubblici e privati preponderanti.
 L'autorizzazione d'eccezione può essere subordinata alla condizione che il proprietario del fondo si impegni, con una dichiarazione di garanzia, a ripristinare su richiesta dell'autorità competente lo stato legale. In questo caso i dispendi che aumentano
 il valore, in sede di successiva espropriazione, non saranno indennizzati.
 3
-Qualora su edifici o impianti esistenti vengano autorizzati isolamenti esterni, è permesso scostarsi dall'altezza dell'edificio e del colmo, dagli indici di sfruttamento,
-dalle distanze dal confine e dagli edifici, nonché dalle linee di arretramento in misura dello spessore dell'isolamento esterno.
+Qualora su edifici o impianti esistenti vengano autorizzati isolamenti esterni, è permesso scostarsi dall'altezza dell'edificio e del colmo, dalla lunghezza dell'edificio,
+dagli indici di sfruttamento, dalle distanze dal confine e dagli edifici, nonché dalle linee di arretramento in misura dello spessore dell'isolamento esterno.
 
 5.6. ECCEZIONI PER EDIFICI ED IMPIANTI AL DI FUORI
 DELLE ZONE EDIFICABILI
@@ -1710,7 +1672,7 @@ amministrativo.
 2
 Decisioni del Governo ai sensi del capoverso 1, nonché decisioni sull'emanazione
 del piano direttore cantonale e sull'approvazione di piani direttori regionali possono
-essere impugnate dai comuni e dalle corporazioni regionali interessati, quali responsabili della pianificazione locale rispettivamente regionale, con ricorso presso il Tribunale amministrativo.
+essere impugnate dai comuni e dalle regioni interessati, quali responsabili della pianificazione locale rispettivamente regionale, con ricorso presso il Tribunale amministrativo. *
 Art. 103
 2. Decisioni di autorità cantonali
 1
@@ -1848,6 +1810,27 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1863,9 +1846,30 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
 31.12.2015
 31.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -1876,9 +1880,30 @@ Art. 100 cpv. 2
 Art. 101 cpv. 4
 Art. 102
 Art. 103 cpv. 1
+Art. 10 cpv. 1
+Art. 10 cpv. 1, 1.
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 11 cpv. 3
+Art. 11 cpv. 4
+Art. 1 cpv. 1
+Art. 2 cpv. 1
+Art. 2 cpv. 2
+Art. 3 cpv. 2
+Art. 5 cpv. 1
+Art. 10 cpv. 1
 Art. 11 cpv. 1
 Art. 11 cpv. 2
 Art. 11 cpv. 2, 2.
+Art. 14 cpv. 1
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 4
+Art. 18 cpv. 5
+Art. 20 cpv. 1
+Art. 102 cpv. 2
 
 Cambiamento
 prima versione
@@ -1888,6 +1913,27 @@ modifica
 modifica
 abrogazione
 revisione totale
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -1901,6 +1947,27 @@ Rimando AGS
 2006, 3323
 2006, 3323
 2006, 3323
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2015-005
 2015-005
 2015-005
@@ -1910,15 +1977,36 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
+Art. 2 cpv. 1
+Art. 2 cpv. 2
+Art. 3 cpv. 2
+Art. 5 cpv. 1
+Art. 10 cpv. 1
+Art. 10 cpv. 1
+Art. 10 cpv. 1, 1.
+Art. 11 cpv. 1
 Art. 11 cpv. 1
 Art. 11 cpv. 2
+Art. 11 cpv. 2
 Art. 11 cpv. 2, 2.
+Art. 11 cpv. 3
+Art. 11 cpv. 4
 Art. 12 cpv. 4
 Art. 12 cpv. 5
+Art. 14 cpv. 1
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 4
+Art. 18 cpv. 5
+Art. 20 cpv. 1
 Art. 68 cpv. 2
 Art. 100 cpv. 2
 Art. 101 cpv. 4
 Art. 102
+Art. 102 cpv. 2
 Art. 103 cpv. 1
 
 Decisione
@@ -1926,25 +2014,67 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+13.01.2015
+13.01.2015
+18.11.2014
+13.01.2015
+18.11.2014
+18.11.2014
+13.01.2015
+18.11.2014
+13.01.2015
+13.01.2015
+18.11.2014
+18.11.2014
+31.08.2006
+31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 31.08.2006
 31.08.2006
 31.08.2006
-31.08.2006
-31.08.2006
+13.01.2015
 31.08.2006
 
 Entrata in vigore
 01.11.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+31.12.2015
+01.01.2016
 31.12.2015
 31.12.2015
-31.12.2015
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
+01.01.2016
 01.01.2007
 
 Cambiamento
@@ -1953,23 +2083,65 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+modifica
+modifica
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 abrogazione
 revisione totale
+modifica
 modifica
 
 Rimando AGS
 2015-005
 2015-005
 2015-005
+2015-005
+2015-005
+2014-031
+2015-005
+2014-031
+2014-031
+2015-005
+2014-031
+2015-005
+2015-005
+2014-031
+2014-031
 2006, 3322
 2006, 3322
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 3322
 2006, 3323
 2006, 3323
 2006, 3323
+2015-005
 2006, 3323
 
 43
