@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.171"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92592/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/189351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18488"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung der Evangelischen Synode des Kantons
 Thurgau über Leistungen der Landeskirche zu Gunsten
 von finanzschwachen Kirchgemeinden
-vom 29. Juni 2009 (Stand 1. Januar 2011)
+vom 29. Juni 2009 (Stand 1. Januar 2016)
 
 1. Zweck und Gegenstand
 § 1
@@ -49,12 +49,13 @@ beträgt bei Inkrafttreten dieser Verordnung 75 Prozent der durchschnittlichen k
 1
 
 187.171
+§ 4
 
 V der Evang. Synode - Leistungen der Landeskirche
 
-§ 4
 Berechnung
-1 Für die Berechnung der Steuerkraft einer Kirchgemeinde pro Mitglied wird der
+
+Für die Berechnung der Steuerkraft einer Kirchgemeinde pro Mitglied wird der
 durchschnittliche gesamte Steuerertrag einer Kirchgemeinde in den dem Berechnungsjahr vorangehenden drei Jahren durch ihren durchschnittlichen Kirchensteuerfuss und ihre durchschnittliche Mitgliederzahl in denselben drei Jahren geteilt.
 2 Für die Berechnung der durchschnittlichen Steuerkraft der Landeskirche pro Mitglied wird der durchschnittliche gesamte Steuerertrag der Landeskirche in den dem
 Berechnungsjahr vorangehenden drei Jahren durch den durchschnittlichen Kirchensteuerfuss und die durchschnittliche Mitgliederzahl in denselben drei Jahren geteilt.
@@ -62,6 +63,7 @@ Berechnungsjahr vorangehenden drei Jahren durch den durchschnittlichen Kirchenst
 gewährleisteten Mindeststeuerertrag pro Mitglied und Steuerprozent massgebend.
 Diese Differenz wird mit der durchschnittlichen Anzahl Mitglieder und dem durchschnittlichen Kirchensteuerfuss der vorangegangenen drei Jahre der betreffenden
 Kirchgemeinde multipliziert.
+1
 
 2.2. Baubeiträge
 § 5
@@ -69,7 +71,7 @@ Anspruch
 1 Anspruch auf zusätzlich zur Mindestausstattung ausgerichtete Baubeiträge haben
 Kirchgemeinden, die eine deutlich überdurchschnittliche Belastung für Amortisation
 und Verzinsung der vom Kirchenrat genehmigten Bauten und Renovationen im Verhältnis zur Steuerkraft aufweisen.
-2 Der Kirchenrat legt einen Mindestquotienten für das Verhältnis von Bauaufwen dungen zur Steuerkraft fest, der grundsätzlich zum Bezug von Baubeiträgen berechtigt.
+2 Der Kirchenrat legt einen Mindestquotienten für das Verhältnis von Bauaufwendungen zur Steuerkraft fest, der grundsätzlich zum Bezug von Baubeiträgen berechtigt.
 § 6
 Gesamtvolumen
 1 Das Gesamtvolumen, das für Baubeiträge eingesetzt wird, darf im Verhältnis zum
@@ -125,20 +127,24 @@ Zusammenschluss der Finanzausgleich nicht entlastet wird.
 3
 
 187.171
+§ 11
 
 V der Evang. Synode - Leistungen der Landeskirche
 
-§ 11
 Weitere Reorganisationen
-1 Zur Förderung weiterer Reorganisationen, die Kosteneinsparungen zur Folge haben, namentlich der Einführung von gemeinsamen Pfarrämtern und weiteren
+
+Zur Förderung weiterer Reorganisationen, die Kosteneinsparungen zur Folge haben, namentlich der Einführung von gemeinsamen Pfarrämtern und weiteren
 gemeinsamen Diensten, kann der Kirchenrat einmalig oder maximal für drei aufeinander folgende Jahre Beiträge sprechen.
+1
 
 2.4. Unumgängliche ausserordentliche Aufwendungen
 § 12
 Härtefälle
-1 An unumgängliche ausserordentliche Aufwendungen einer Kirchgemeinde kann
-der Kirchenrat einmalige oder wiederkehrende Beiträge leisten, sofern die Kirchge meinde nachweisen kann, dass sie durch diese Aufwendungen unzumutbar belastet
-wird.
+1 An unumgängliche regelmässige oder ausserordentliche Aufwendungen einer
+Kirchgemeinde kann der Kirchenrat einmalige oder wiederkehrende Beiträge leisten,
+sofern die Kirchgemeinde nachweisen kann, dass sie durch diese Aufwendungen unzumutbar belastet wird. *
+2 Wo Gemeinden in den zurückliegenden 5 Jahren Härtefallbeiträge erhalten haben,
+machen sie bei anstehenden personellen Wechseln, deren Lohnsumme finanziell relevant ist, vor der Wiederbesetzung dem Kirchenrat Mitteilung. *
 
 3. Finanzierung
 § 13
@@ -153,21 +159,23 @@ Sonderrechnung
 § 15
 Entscheid
 1 Der Kirchenrat entscheidet über die Beitragsleistungen und legt die Zahlungsverfahren fest. Die kirchenrätliche Verordnung regelt die Einzelheiten.
-§ 16
-Kontrolle
-1 Der Kirchenrat führt eine Statistik über die Mitgliederzahlen und die Finanzen der
-Kirchgemeinden. Die Kirchgemeinden liefern neben der vollständigen Jahresrechnung soweit nötig ergänzendes Zahlenmaterial.
 
 4
 
 V der Evang. Synode - Leistungen der Landeskirche
 
+§ 16
+
 187.171
 
-Bei ungünstiger Entwicklung der Finanzlage einer Kirchgemeinde kann ihr der
+Kontrolle
+
+Der Kirchenrat führt eine Statistik über die Mitgliederzahlen und die Finanzen der
+Kirchgemeinden. Die Kirchgemeinden liefern neben der vollständigen Jahresrechnung soweit nötig ergänzendes Zahlenmaterial.
+2 Bei ungünstiger Entwicklung der Finanzlage einer Kirchgemeinde kann ihr der
 Kirchenrat nach vorheriger Anhörung und Beratung Auflagen erteilen. Werden diese
 nicht erfüllt, können Finanzausgleichsbeiträge gekürzt werden.
-2
+1
 
 § 17
 Rückforderung
@@ -193,17 +201,20 @@ unterbreitet der Synode eine diesbezügliche Vorlage.
 Bereits beschlossene und ausgeführte Bauten und Renovationen
 1 Bauten und Renovationen, die vor Inkraftsetzung dieser Verordnung unter Einhaltung der Bestimmungen des im Zeitpunkt des Beschlusses geltenden Rechts beschlossen und ausgeführt worden sind, gelten als genehmigt im Sinn von § 8 dieser
 Verordnung.
-§ 22
-Aufhebung bisherigen Rechtes
-1 Die Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen
-aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden vom
-25. Nov. 2002 wird aufgehoben.
 
 5
 
 187.171
+§ 22
 
 V der Evang. Synode - Leistungen der Landeskirche
+
+Aufhebung bisherigen Rechtes
+
+Die Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen
+aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden vom
+25. Nov. 2002 wird aufgehoben.
+1
 
 § 23
 Inkrafttreten
@@ -224,20 +235,31 @@ V der Evang. Synode - Leistungen der Landeskirche
 Element
 Erlass
 §3
+§ 12 Abs. 1
+§ 12 Abs. 2
 
 Beschluss
 29.06.2009
 28.06.2010
+24.11.2014
+24.11.2014
 
 Inkrafttreten
 29.06.2009
 01.01.2011
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
 
 Amtsblatt
+09/2010
 34/2010
+16/2015
+16/2015
 
 7
