@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/27382/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/27385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -1692,7 +1692,7 @@ Folgende Kommissionen beurteilen Beschwerden in den im Gesetz
 vorgesehenen Fällen:
 a) die Rekurskommission der Universität;
 b) die Rekurskommission für Bodenverbesserungen;
-c) die Rekurskommission für neue Parzellarvermessungen.
+c) die Rekurskommission für die Ersterhebung.
 Art. 118
 
 Ausschöpfung der vorgängigen Rechtsmittel
@@ -2098,45 +2098,39 @@ Festsetzung der Kostenlisten der bezeichneten Rechtsbeistände.
 5 Um periodisch zu überprüfen, ob die Bedingungen für eine solche
 Rückforderung erfüllt sind, kann das für die Beziehungen zur richterlichen
 Gewalt zuständige Amt im Abrufverfahren auf die Daten des für die
-direkten Steuern zuständigen kantonalen Amtes und der Betreibungsämter
+direkten Steuern zuständigen kantonalen Amtes 2) und der Betreibungsämter
 zugreifen; die Bestimmungen des Datenschutzes bleiben vorbehalten. Der
 Staatsrat legt die Modalitäten in einem Reglement fest.
 1) Heute: Amt für Justiz.
+2) Heute : Kantonale Steuerverwaltung.
 
 Art. 145c Rechtsmittel
 Gegen Entscheide kann gemäss den Artikeln 88, 120 und 148 Einsprache
 oder Beschwerde erhoben werden.
 4. KAPITEL
 Gemeinsame Bestimmungen
-Art. 146
-
-Festsetzung der Beiträge
-
-1
-
-Die Höhe der Verfahrenskosten, der Parteientschädigung und der
+Art. 146 Festsetzung der Beiträge
+1 Die Höhe der Verfahrenskosten, der Parteientschädigung und der
 Entschädigung des zugewiesenen Rechtsbeistands werden im Rahmen der
 dafür erlassenen Tarife festgesetzt.
 2 Die Beiträge werden in der Entscheidformel angegeben.
-Art. 147
-
-Tarife
-
+Art. 147 Tarife
 1 Der Staatsrat erlässt nach Anhören des Kantonsgerichts:
-
 a) den Tarif der Verfahrenskosten vor den Verwaltungsjustizbehörden;
 b) den Tarif der Parteientschädigungen;
 c) den Tarif der Entschädigungen der zugewiesenen Rechtsbeistände.
-2 Die Tarife der erstinstanzlichen Verfahrenskosten werden gemäss der
-Spezialgesetzgebung erlassen.
 
 41
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
 
-Art. 148
-
 150.1
+
+2
+
+Die Tarife der erstinstanzlichen Verfahrenskosten werden gemäss der
+Spezialgesetzgebung erlassen.
+Art. 148
 
 Rechtsmittel
 
@@ -2167,3 +2161,9 @@ sowie dem Anpassungsgesetz und dem Anpassungsbeschluss in Kraft. 1)
 1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 30.12.1991).
 
 42
+
+Gesetz über die Verwaltungsrechtspflege (VRG)
+
+150.1
+
+43
