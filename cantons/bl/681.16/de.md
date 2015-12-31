@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.16"
 title: "Verordnung über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung"
 lang: "de"
-version: "2013-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/1399/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/2647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1879"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Organisation und Durchführung der Qualifikationsverfahr
 
 (Prüfungsverordnung)
 
-Vom 17.03.2009 (Stand 01.06.2013)
+Vom 17.03.2009 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 2002[^2],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Bst. f des Bildungsgesetzes vom 6. Juni 2002[^2],
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 - b. Teilprüfungen,
 - c. Attestprüfungen,
 - d. Standortbestimmungen,
-- e. andere Qualifikationsverfahren gemäss Artikel 31 Absatz 1 der Verordnung vom 19. November 2003[^3] über die Berufsbildung (BBV).
+- e. andere Qualifikationsverfahren gemäss Art. 31 Abs. 1 der Verordnung vom 19. November 2003[^3] über die Berufsbildung (BBV).
 
 ###### § 3 Zuständigkeit
 
@@ -47,14 +47,14 @@ beschliesst:
 
 <sup>3</sup> Das AfBB hat insbesondere folgende Aufgaben:
 
-- a. Es erstellt das Prüfungsprogramm und bringt dieses der Kommission für Qualifikationsverfahren der beruflichen Grundbildung (Prüfungskommission) zur Kenntnis;
-- b. es bietet die Kandidatinnen und Kandidaten auf und ist besorgt für die Durchführung korrekter Qualifikationsverfahren gemäss den Vorschriften des Bundesamtes für Berufsbildung und Technologie (BBT) und den Beschlüssen der kantonalen Prüfungskommission;
-- c. es delegiert Qualifikationsverfahren in zahlenmässig schwach vertretenen Berufen an andere Kantone oder führt nach Absprache mit anderen Kantonen regionale Qualifikationsverfahren durch;
-- d. es entscheidet über die Zulassung zu Qualifikationsverfahren;
-- e. es stellt nach den Bestimmungen der betreffenden Verordnung über die berufliche Grundbildung oder des entsprechenden eidg. Qualifikations- oder Kompetenzenprofils fest, ob das Qualifikationsverfahren als bestanden oder als nicht bestanden gilt und stellt eidg. Fähigkeitszeugnisse, eidg. Berufsatteste und Notenausweise aus;
-- f. es stellt auf Begehren und gegen Gebühr Duplikate von Fähigkeitszeugnissen, Berufsattesten und Notenausweisen aus;
-- g. es berät diejenigen, welche das Qualifikationsverfahren nicht bestanden haben, und trifft im Sinne der Lehraufsicht die geeigneten Massnahmen;
-- h. es stellt die Koordination mit den Berufsmaturitätsprüfungen, die von Ende Mai bis Anfang Juni stattfinden, sicher.
+- a. Es erstellt das Prüfungsprogramm und bringt dieses der Kommission für Qualifikationsverfahren der beruflichen Grundbildung (Prüfungskommission) zur Kenntnis.
+- b. Es bietet die Kandidatinnen und Kandidaten auf und ist besorgt für die Durchführung korrekter Qualifikationsverfahren gemäss den Vorschriften des Bundesamtes für Berufsbildung und Technologie (BBT) und den Beschlüssen der kantonalen Prüfungskommission.
+- c. Es delegiert Qualifikationsverfahren in zahlenmässig schwach vertretenen Berufen an andere Kantone oder führt nach Absprache mit anderen Kantonen regionale Qualifikationsverfahren durch.
+- d. Es entscheidet über die Zulassung zu Qualifikationsverfahren.
+- e. Es stellt nach den Bestimmungen der betreffenden Verordnung über die berufliche Grundbildung oder des entsprechenden eidg. Qualifikations- oder Kompetenzenprofils fest, ob das Qualifikationsverfahren als bestanden oder als nicht bestanden gilt und stellt eidg. Fähigkeitszeugnisse, eidg. Berufsatteste und Notenausweise aus.
+- f. Es stellt auf Begehren und gegen Gebühr Duplikate von Fähigkeitszeugnissen, Berufsattesten und Notenausweisen aus.
+- g. Es berät diejenigen, welche das Qualifikationsverfahren nicht bestanden haben, und trifft im Sinne der Lehraufsicht die geeigneten Massnahmen.
+- h. Es stellt die Koordination mit den Berufsmaturitätsprüfungen, die von Ende Mai bis Anfang Juni stattfinden, sicher.
 
 <sup>4</sup> Für die Organisation und Durchführung der Abschlussprüfungen in der allgemeinen schulischen Bildung (Allgemeinbildung) sind die Rektorate der Berufsfachschulen in Absprache mit der zuständigen Chefexpertin oder dem Chefexperten verantwortlich.
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>3</sup> Als Expertinnen und Experten für die Abschlussprüfung in der Allgemeinbildung sind Lehrerinnen und Lehrer mit qualifiziertem Abschluss gemäss Art. 46 BBV wählbar, die an einer anerkannten Berufsfachschule unterrichten.
 
-<sup>4</sup> Bei Vorliegen gleichwertiger Qualifikationen kann die Prüfungskommission in Ausnahmefällen von den Voraussetzungen gemäss den Absätzen 2 und 3 absehen.
+<sup>4</sup> Bei Vorliegen gleichwertiger Qualifikationen kann die Prüfungskommission in Ausnahmefällen von den Voraussetzungen gemäss den Abs. 2 und 3 absehen.
 
 <sup>5</sup> Expertinnen oder Experten können vom AfBB zum Besuch von Kursen des Bundes verpflichtet werden.
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>3</sup> Bei einer früheren Aufgabe der Berufstätigkeit oder bei einem Berufswechsel scheidet die Expertin oder der Experte auf Ende der laufenden Amtsdauer aus.
 
-<sup>4</sup> Über Ausnahmen von den Absätzen 2 und 3 entscheidet die Prüfungskommission.
+<sup>4</sup> Über Ausnahmen von den Abs. 2 und 3 entscheidet die Prüfungskommission.
 
 ###### § 7 Chefexpertinnen und Chefexperten
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>2</sup> Gesuche um Verschiebung des Qualifikationsverfahrens, um Ablegung in einem andern Kanton oder um Prüfungserleichterung wegen einer Behinderung sind mit der Anmeldung schriftlich und begründet, spätestens aber bis 31. Dezember des der Prüfung vorangehenden Jahres, an das AfBB zu richten.
 
-<sup>3</sup> Kandidatinnen oder Kandidaten nach Artikel 31 und Artikel 32 BBV melden sich bis spätestens 31. August des Vorjahres beim AfBB zum Qualifikationsverfahren an.
+<sup>3</sup> Kandidatinnen oder Kandidaten nach Art. 31 und Art. 32 BBV melden sich bis spätestens 31. August des Vorjahres beim AfBB zum Qualifikationsverfahren an.
 
 ###### § 10 Aufgebot zum Qualifikationsverfahren
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>3</sup> Kandidatinnen und Kandidaten im interkantonalen Prüfungsaustausch unterstehen der Rechtsordnung des Kantons, in welchem die berufliche Grundbildung absolviert wird.
 
-<sup>4</sup> Kandidatinnen und Kandidaten nach Artikel 31 und Artikel 32 BBV unterstehen der Rechtsordnung ihres Wohnortskantons.
+<sup>4</sup> Kandidatinnen und Kandidaten nach Art. 31 und Art. 32 BBV unterstehen der Rechtsordnung ihres Wohnortskantons.
 
 <sup>5</sup> Die Aufgebote für die Schlussprüfung im Fach Allgemeinbildung werden von der entsprechenden Berufsfachschule erlassen.
 
@@ -123,13 +123,19 @@ beschliesst:
 
 <sup>1</sup> Das Qualifikationsverfahren findet im Betrieb der Berufsbildungsverantwortlichen, in einer anderen geeigneten Lokalität oder an einer Berufsfachschule statt.
 
-###### § 12 Kosten für Prüfungsmaterial
+###### § 12 Kosten für Prüfungsmaterial und Infrastruktur \*
 
-<sup>1</sup> Die Berufsbildungsverantwortlichen stellen ihren Lernenden das für die Herstellung der Prüfungsarbeiten notwendige Material sowie die erforderlichen Werkzeuge unentgeltlich zur Verfügung.
+<sup>1</sup> Die Berufsbildungsverantwortlichen stellen ihren Lernenden für innerbetriebliche Qualifikationsverfahren (IPA) das für die Herstellung der Prüfungsarbeiten notwendige Material sowie die erforderlichen Werkzeuge unentgeltlich zur Verfügung. \*
 
-<sup>2</sup> Das AfBB oder die Organisationen der Arbeitswelt stellen den Berufsbildungsverantwortlichen Rechnung für Material- und Infrastrukturaufwand, Raummiete, Maschinen und Werkzeugabnutzung.
+<sup>2</sup> … \*
 
-<sup>3</sup> Kandidatinnen und Kandidaten, die nach Artikel 31 und Artikel 32 BBV das Qualifikationsverfahren ablegen, haben die Kosten gemäss Artikel 39 Absatz 2 BBV selber zu tragen.
+<sup>2<sup>bis</sup></sup> Der Kanton verzichtet auf die Weiterverrechnung der Kosten für Infrastruktur und Material von zentral durchgeführten Qualifikationsverfahren an Baselbieter Berufsbildungsverantwortliche und Repetierende ohne Lehrvertrag. \*
+
+<sup>2<sup>ter</sup></sup> Kostensteigerungen für zentral durchgeführte Qualifikationsverfahren von mehr als 5 % im Vergleich zum Durchschnitt der 3 Vorjahre sowie alle nicht jährlich anfallenden Kosten für Anschaffungen sind von der Chefexpertin oder dem Chefexperten des jeweiligen Berufs vorab dem AfBB zur Genehmigung zu unterbreiten. \*
+
+<sup>2<sup>quater</sup></sup> Nur die gemäss Abs. 2<sup>ter</sup> genehmigten Kostensteigerungen unterliegen dem Weiterverrechnungsverzicht gemäss Abs. 2<sup>bis</sup>. \*
+
+<sup>3</sup> Kandidatinnen und Kandidaten, die nach Art. 31 und Art. 32 BBV das Qualifikationsverfahren ablegen, haben die Kosten gemäss Art. 39 Abs. 2 BBV selber zu tragen.
 
 ###### § 13 Zutritt zu den Qualifikationsverfahren
 
@@ -145,9 +151,9 @@ beschliesst:
 
 <sup>2</sup> Tritt eine Kandidatin oder ein Kandidat ohne entschuldbare Gründe zum Qualifikationsverfahren nicht an, gilt das ganze Qualifikationsverfahren als absolviert und nicht bestanden.
 
-<sup>3</sup> Kandidatinnen und Kandidaten, die unentschuldigt dem Qualifikationsverfahren fernbleiben, haben gemäss Artikel 41 Absatz 2 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^4] (BBG) für die verursachten Kosten aufzukommen.
+<sup>3</sup> Kandidatinnen und Kandidaten, die unentschuldigt dem Qualifikationsverfahren fernbleiben, haben gemäss Art. 41 Abs. 2 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^4] (BBG) für die verursachten Kosten aufzukommen.
 
-<sup>4</sup> Repetentinnen und Repetenten sowie Kandidatinnen und Kandidaten nach Artikel 31 und Artikel 32 BBV, die sich nach Erhalt des Prüfungsprogramms wieder abmelden, haben für die verursachten Kosten aufzukommen.
+<sup>4</sup> Repetentinnen und Repetenten sowie Kandidatinnen und Kandidaten nach Art. 31 und Art. 32 BBV, die sich nach Erhalt des Prüfungsprogramms wieder abmelden, haben für die verursachten Kosten aufzukommen.
 
 ###### § 15 Abbruch des Qualifikationsverfahrens oder Unregelmässigkeiten während des Qualifikationsverfahrens
 
@@ -157,7 +163,7 @@ beschliesst:
 
 <sup>3</sup> Die Prüfungskommission entscheidet, ob das Qualifikationsverfahren ganz oder teilweise im Rahmen der nächsten ordentlichen Prüfungssession wiederholt werden kann.
 
-<sup>4</sup> Die entstandenen Kosten gehen zulasten der Kandidatin oder des Kandidaten gemäss Artikel 41 Absatz 2 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG).
+<sup>4</sup> Die entstandenen Kosten gehen zulasten der Kandidatin oder des Kandidaten gemäss Art. 41 Abs. 2 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 (BBG).
 
 ###### § 16 Eröffnung des Prüfungsergebnisses
 
@@ -211,6 +217,12 @@ GS 36.1015
 |---|---|---|---|---|
 | 17.03.2009 | 01.01.2009 | Erlass | Erstfassung | GS 36.1015 |
 | 12.03.2013 | 01.06.2013 | § 8 | aufgehoben | wg. GS 38.81 |
+| 30.06.2015 | 01.01.2016 | § 12 | Titel geändert | GS 2015.042 |
+| 30.06.2015 | 01.01.2016 | § 12 Abs. 1 | geändert | GS 2015.042 |
+| 30.06.2015 | 01.01.2016 | § 12 Abs. 2 | aufgehoben | GS 2015.042 |
+| 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>bis</sup> | eingefügt | GS 2015.042 |
+| 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>ter</sup> | eingefügt | GS 2015.042 |
+| 30.06.2015 | 01.01.2016 | § 12 Abs. 2<sup>quater</sup> | eingefügt | GS 2015.042 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -218,9 +230,15 @@ GS 36.1015
 |---|---|---|---|---|
 | Erlass | 17.03.2009 | 01.01.2009 | Erstfassung | GS 36.1015 |
 | § 8 | 12.03.2013 | 01.06.2013 | aufgehoben | wg. GS 38.81 |
+| § 12 | 30.06.2015 | 01.01.2016 | Titel geändert | GS 2015.042 |
+| § 12 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | GS 2015.042 |
+| § 12 Abs. 2 | 30.06.2015 | 01.01.2016 | aufgehoben | GS 2015.042 |
+| § 12 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
+| § 12 Abs. 2<sup>ter</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
+| § 12 Abs. 2<sup>quater</sup> | 30.06.2015 | 01.01.2016 | eingefügt | GS 2015.042 |
 
-[^1]: SGS 100, GS 29.276
-[^2]: SGS 640, GS 34.6637
+[^1]: SGS 100
+[^2]: SGS 640
 [^3]: SR 412.101
 [^4]: SR 412.10
-[^5]: GS 34.30, SGS 681.16
+[^5]: GS 34.30
