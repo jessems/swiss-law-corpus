@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.211"
 title: "Verordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2009-12-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.211/versions/793/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.211/versions/1469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20864"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über den Feuerschutz
 
-Vom 21. März 1995 (Stand 1. Dezember 2009)
+Vom 21. März 1995 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -47,16 +47,18 @@ beschliesst:
 
 ###### § 4 \* Kontrollen
 
-<sup>1</sup> Die gemeindliche Feuerschau kontrolliert:
+<sup>1</sup> Die gemeindliche Feuerschau kontrolliert alle fünf Jahre: \*
 
-- a) alle zwei Jahre
-  -  Wohnbauten ab der Hochhausgrenze,
-  -  Industrie-, Gewerbe- und Verwaltungsbauten,
-  -  Landwirtschaftsbauten,
-  -  Parkhäuser und Einstellräume mit mehr als 20 Autoabstellplätzen.
-- b) alle Jahre Bauten mit grosser Personenbelegung wie Krankenhäuser, Heime, kollektive Asylunterkünfte, Vollzugsanstalten, Schulbauten, Beherbergungsbetriebe, Gastgewerbebetriebe, Einkaufszentren.
+- 1. \* Bauten und Anlagen mit Räumen mit grosser Personenbelegung
+- 2. \* Beherbergungsbetriebe
+- 3. \* Wohnbauten ab der Hochhausgrenze
+- 4. \* Parkings
+- 5. \* Industrie- und Gewerbebauten
+- 6. \* Verwaltungs-, Büro- und Schulbauten
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Wohnbauten bis zur Hochhausgrenze kontrolliert die gemeindliche Feuerschau stichprobenweise.
+<sup>2</sup> Aus besonderem Anlass können die Feuerschutzorgane jederzeit sowohl kontrollpflichtige als auch nicht kontrollpflichtige Bauten und Anlagen überprüfen. \*
 
 <sup>3</sup> Bei nicht kontrollpflichtigen Bauten sorgt die Eigentümerschaft für die Einhaltung der Brandschutzvorschriften.
 
@@ -297,6 +299,16 @@ GS 25, 65
 | 10.11.2009 | 01.12.2009 | § 25 | Titel geändert | GS 30, 321 |
 | 10.11.2009 | 01.12.2009 | § 25 Abs. 1 | geändert | GS 30, 321 |
 | 10.11.2009 | 01.12.2009 | § 26 Abs. 1 | geändert | GS 30, 321 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, 1. | eingefügt | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, 2. | eingefügt | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, 3. | eingefügt | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, 4. | eingefügt | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, 5. | eingefügt | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, 6. | eingefügt | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, a) | aufgehoben | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1, b) | aufgehoben | GS 2015/047 |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | GS 2015/047 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -308,6 +320,16 @@ GS 25, 65
 | § 2<sup>bis</sup> | 10.11.2009 | 01.12.2009 | eingefügt | GS 30, 321 |
 | § 3 | 10.11.2009 | 01.12.2009 | totalrevidiert | GS 30, 321 |
 | § 4 | 10.11.2009 | 01.12.2009 | totalrevidiert | GS 30, 321 |
+| § 4 Abs. 1 | 15.09.2015 | 01.01.2016 | geändert | GS 2015/047 |
+| § 4 Abs. 1, 1. | 15.09.2015 | 01.01.2016 | eingefügt | GS 2015/047 |
+| § 4 Abs. 1, 2. | 15.09.2015 | 01.01.2016 | eingefügt | GS 2015/047 |
+| § 4 Abs. 1, 3. | 15.09.2015 | 01.01.2016 | eingefügt | GS 2015/047 |
+| § 4 Abs. 1, 4. | 15.09.2015 | 01.01.2016 | eingefügt | GS 2015/047 |
+| § 4 Abs. 1, 5. | 15.09.2015 | 01.01.2016 | eingefügt | GS 2015/047 |
+| § 4 Abs. 1, 6. | 15.09.2015 | 01.01.2016 | eingefügt | GS 2015/047 |
+| § 4 Abs. 1, a) | 15.09.2015 | 01.01.2016 | aufgehoben | GS 2015/047 |
+| § 4 Abs. 1, b) | 15.09.2015 | 01.01.2016 | aufgehoben | GS 2015/047 |
+| § 4 Abs. 2 | 15.09.2015 | 01.01.2016 | geändert | GS 2015/047 |
 | § 5 | 10.11.2009 | 01.12.2009 | aufgehoben | GS 30, 321 |
 | Titel 1.3. | 10.11.2009 | 01.12.2009 | geändert | GS 30, 321 |
 | § 6 Abs. 1 | 10.11.2009 | 01.12.2009 | geändert | GS 30, 321 |
