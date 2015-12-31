@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.56"
 title: "Verordnung über die Berufskosten"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/109593/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/109598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20565"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berufskosten * (Berufskostenverordnung, BKV)
-vom 18.10.2000 (Stand 01.01.2014)
+vom 18.10.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 74 Buchstabe c des Steuergesetzes vom 21. Mai 2000
@@ -27,7 +27,8 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Abzugsmöglichkeit der Berufskosten bei unselbstständiger Erwerbstätigkeit und legt die dafür geltenden Teilpauschalen fest. *
+Diese Verordnung regelt die Abzugsmöglichkeit der Berufskosten bei unselbstständiger Erwerbstätigkeit und legt die dafür geltenden Teilpauschalen
+fest. *
 2
 
 Beiträge der Arbeitgeberin oder des Arbeitgebers an die Berufskosten sind im
@@ -41,12 +42,12 @@ und in einem direkten ursächlichen Zusammenhang dazu stehen.
 2
 
 Als Berufskosten abziehbar sind nebst den in Artikel 31 StG 2) explizit aufgeführten Kosten insbesondere die notwendigen Mehrkosten der Unterkunft bei
-auswärtigem Wochenaufenthalt.
+auswärtigem Wochenaufenthalt. *
 3
 
 a
 b
-c
+
 1)
 
 Nicht als Berufskosten abziehbar sind:
@@ -54,7 +55,6 @@ Aufwendungen für den Unterhalt der steuerpflichtigen Person und ihrer
 Familie;
 der durch die berufliche Stellung der steuerpflichtigen Person bedingte
 Mehraufwand;
-die Ausbildungskosten;
 
 BSG 661.11
 BSG 661.11
@@ -62,12 +62,13 @@ BSG 661.11
 00-96
 2)
 
-2
-
 661.312.56
-
+c*
 d
 
+2
+
+…
 Kosten, die von der Arbeitgeberin bzw. dem Arbeitgeber oder einer Drittperson übernommen wurden.
 
 2 Mitarbeit von Ehegatten *
@@ -104,23 +105,29 @@ Art. 7
 Fahrkosten
 1
 Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können
-bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
+bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden
+Auslagen abgezogen werden.
 2
 
 Bei Benützung privater Fahrzeuge sind als notwendige Kosten nur die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
-3
-
-Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen werden. Der
-Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten.
 
 3
 
 661.312.56
 
+3
+
+Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen Benützung objektiv nicht zumutbar, so können die Kosten des privaten Fahrzeugs
+gemäss den Teilpauschalen nach Artikel 6 Absatz 2 abgezogen werden. Der
+Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten.
 4
 
 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe
 des vollen Abzugs für auswärtige Verpflegung beschränkt.
+5
+
+Als Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können maximal
+6700 Franken geltend gemacht werden. *
 Art. 8
 Mehrkosten für Verpflegung
 1
@@ -137,19 +144,25 @@ Abziehbar sind die Kosten gemäss den Teilpauschalen nach Artikel 6 Absatz
 3
 
 Nur der halbe Abzug ist zulässig, wenn die Verpflegung von der Arbeitgeberin
-oder dem Arbeitgeber anders als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem Personalrestaurant oder einer Gaststätte der Arbeitgeberin oder des Arbeitgebers eingenommen werden kann. *
+oder dem Arbeitgeber anders als in bar verbilligt wird (Abgabe von Gutscheinen) oder wenn sie in einer Kantine, einem Personalrestaurant oder einer
+Gaststätte der Arbeitgeberin oder des Arbeitgebers eingenommen werden
+kann. *
 4
 
 Kein Abzug ist mangels Mehrkosten zulässig, wenn die Arbeitgeberin bzw. der
-Arbeitgeber bei der Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich die steuerpflichtige Person zu Preisen verpflegen kann, die unter diesen Bewertungsansätzen liegen.
+Arbeitgeber bei der Bewertung von Naturalbezügen die von den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich die steuerpflichtige
+Person zu Preisen verpflegen kann, die unter diesen Bewertungsansätzen liegen.
 5
 
-Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt,
-sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen
-werden können.
+Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
 6
 
 Die Arbeitgeberin oder der Arbeitgeber muss die Anzahl Tage mit Schichtoder Nachtarbeit sowie den Arbeitsort auf Verlangen bescheinigen. *
+
+661.312.56
+
+4
+
 Art. 9
 Übrige Berufskosten
 1
@@ -161,18 +174,12 @@ privates Arbeitszimmer, Berufskleider, besonderen Schuh- und Kleiderverschleiss,
 Die Kosten für ein Arbeitszimmer in der Privatwohnung sind abziehbar, wenn
 folgende drei Bedingungen erfüllt sind:
 a
-b
 
 am Arbeitsort besteht keine zumutbare Möglichkeit, die Berufsarbeiten zu
 erledigen,
+b
 in der privaten Wohnung ist für die Berufsarbeiten ein Arbeitszimmer ausgeschieden,
-
-4
-
-661.312.56
-
 c
-
 das Zimmer wird hauptsächlich und regelmässig für einen wesentlichen
 Teil der Berufsarbeit benützt.
 3
@@ -182,20 +189,10 @@ Art. 10
 Mitgliederbeiträge
 1
 Abziehbar sind die Mitgliederbeiträge an Berufsverbände, sofern die Mitgliedschaft mit der Erwerbstätigkeit in Zusammenhang steht.
-Art. 11
-Weiterbildungs- und Umschulungskosten
-1
-Abziehbar sind Weiterbildungskosten, sofern sie
-a
-b
+Art. 11 *
 
-von der steuerpflichtigen Person selber getragen werden und
-der Auffrischung oder der Vertiefung von Kenntnissen dienen, die mit der
-gegenwärtigen Berufsausübung unmittelbar zusammenhängen.
-2
-Umschulungskosten, die entstehen, weil die steuerpflichtige Person durch
-äussere Umstände veranlasst worden ist, einen Berufswechsel vorzunehmen,
-sind abziehbar.
+…
+
 Art. 12
 Auswärtiger Wochenaufenthalt
 1
@@ -212,16 +209,18 @@ ein Zimmer abziehbar.
 4
 
 Als notwendige Fahrkosten sind die Kosten der regelmässigen Heimkehr an
-den steuerlichen Wohnsitz und die Fahrkosten nach Artikel 7 abziehbar.
+den steuerlichen Wohnsitz und die Fahrkosten nach Artikel 7 abziehbar. Sie
+sind bis zum Maximalbetrag nach Artikel 7 Absatz 5 abziehbar. *
+
+5
+
+661.312.56
+
 Art. 13
 Nebenerwerb
 1
 Für die mit einer unselbstständigen Nebenerwerbstätigkeit verbundenen
 Berufskosten kann eine Teilpauschale nach Artikel 6 Absatz 2 abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
-
-5
-
-661.312.56
 
 5 Sitzungsgelder
 Art. 14
@@ -245,9 +244,9 @@ Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
-6
-
 661.312.56
+
+6
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -262,6 +261,11 @@ Beschluss
 04.12.2013
 04.12.2013
 04.12.2013
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 Inkrafttreten
 01.01.2001
@@ -275,6 +279,11 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -288,6 +297,11 @@ Art. 4
 Titel 3.
 Art. 5
 Titel 4
+Art. 2 Abs. 2
+Art. 2 Abs. 3, c
+Art. 7 Abs. 5
+Art. 11
+Art. 12 Abs. 4
 
 Änderung
 Erstfassung
@@ -299,6 +313,11 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
 aufgehoben
 geändert
 
@@ -314,6 +333,11 @@ BAG-Fundstelle
 14-7
 14-7
 14-7
+15-67
+15-67
+15-67
+15-67
+15-67
 
 7
 
@@ -324,40 +348,55 @@ Element
 Erlass
 Erlasstitel
 Art. 1 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3, c
 Titel 2
 Art. 3
 Art. 4
 Titel 3.
 Art. 5
 Titel 4
+Art. 7 Abs. 5
 Art. 8 Abs. 3
 Art. 8 Abs. 6
+Art. 11
+Art. 12 Abs. 4
 
 Beschluss
 18.10.2000
 03.12.2003
 04.12.2013
+16.09.2015
+16.09.2015
 04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
+16.09.2015
 17.10.2007
 17.10.2007
+16.09.2015
+16.09.2015
 
 Inkrafttreten
 01.01.2001
 01.01.2005
 01.01.2014
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
@@ -367,20 +406,30 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
 aufgehoben
 geändert
+eingefügt
 geändert
+geändert
+aufgehoben
 geändert
 
 BAG-Fundstelle
 00-96
 04-33
 14-7
+15-67
+15-67
 14-7
 14-7
 14-7
 14-7
 14-7
 14-7
+15-67
 07-111
 07-111
+15-67
+15-67
