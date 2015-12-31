@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/20123/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -550,7 +550,7 @@ Ergänzendes Recht
 Art. 34
 Folgende Bestimmungen des Gesetzes über die Gemeinden gelten
 sinngemäss:
-a) der Artikel 7bis über die massgebliche Bevölkerungszahl;
+a) der Artikel 7b über die massgebliche Bevölkerungszahl;
 b) die Artikel 56 Abs. 2, 59, 61, 61a und 64–66 über den Gemeinderat;
 bbis) die Artikel 9bis und 38 Abs. 4 über die Öffentlichkeit der Sitzungen der
 Gemeindeversammlung bzw. des Generalrats sowie den öffentlichen
