@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.11"
 title: "Gesetz über den Spitalverbund Appenzell Ausserrhoden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/6966/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1928"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ Gesetz
 über den Spitalverbund Appenzell
 Ausserrhoden
 (Spitalverbundgesetz; SVARG)
-vom 19. September 2011 (Stand 1. Januar 2012)
+vom 19. September 2011 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 48 der Verfassung des Kantons Appenzell A.Rh. vom 30.
-1)
-April 1995 ,
+April 19951),
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -34,7 +33,6 @@ Rechtsform, Sitz und Struktur des Spitalverbundes
 
 Der Spitalverbund Appenzell Ausserrhoden (Spitalverbund, SVAR) ist eine
 selbständige öffentlich-rechtliche Anstalt des Kantons mit Sitz in Herisau.
-
 2
 
 Er führt in Herisau und Heiden ein somatisches Spital und in Herisau ein
@@ -46,9 +44,7 @@ Aufgaben
 1
 
 Der SVAR erfüllt Aufgaben der medizinischen Versorgung sowie zusätzliche, insbesondere auch gemeinwirtschaftliche Leistungen nach Massgabe
-2)
-von Gesundheitsgesetz und Leistungsaufträgen.
-
+von Gesundheitsgesetz2) und Leistungsaufträgen.
 2
 
 Soweit die Erfüllung dieser Aufgaben nicht beeinträchtigt wird, kann sich
@@ -59,7 +55,7 @@ der SVAR im Gesundheitswesen unternehmerisch frei betätigen.
 KV (bGS 111.1)
 bGS 811.1
 * vgl. Änderungstabelle am Schluss des Erlasses
-lf. Nr. 1199 / Abl. 2011, S. 1104
+Lf. Nr. / Abl. 1199 / 2011, S. 1104
 2)
 
 1
@@ -117,9 +113,7 @@ Der Regierungsrat delegiert ein Mitglied in den Verwaltungsrat.
 
 3
 
-Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Der Regierungsrat kann aus wichtigen Gründen ein Mitglied des Verwaltungsrates
-abberufen.
-
+Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Der Regierungsrat kann aus wichtigen Gründen ein Mitglied des Verwaltungsrates abberufen.
 4
 
 Die Direktorin oder der Direktor nimmt in der Regel an den Sitzungen des
@@ -127,7 +121,6 @@ Verwaltungsrates mit beratender Stimme teil und hat ein Antragsrecht. Der
 Verwaltungsrat kann weitere Mitglieder der Geschäftsleitung sowie Dritte zu
 seinen Beratungen beiziehen.
 Art. 6
-
 1
 
 Der Verwaltungsrat:
@@ -166,6 +159,7 @@ o)
 
 p)
 q)
+r)
 
 812.11
 
@@ -183,24 +177,23 @@ Leistungen;
 regelt die privatärztlichen Tätigkeiten und die Benützung der Einrichtungen des SVAR für diese Tätigkeiten;
 beaufsichtigt die Geschäftsleitung;
 beurteilt das Konzept für Errichtung, Erneuerung und Unterhalt der
-Bauten und technischen Einrichtungen unter Kenntnisgabe an den
-Regierungsrat;
+Bauten und technischen Einrichtungen unter Kenntnisgabe an den Regierungsrat;
 gewährleistet die interne Kontrolle sowie das Qualitätsmanagement
 des SVAR;
 kann unter Berücksichtigung der gesetzlichen Aufgaben mit anderen
 kantonalen oder ausserkantonalen Institutionen des Gesundheitswesens und mit Versicherern Verträge zur Zusammenarbeit abschliessen;
-kann im Rahmen der gesetzlichen Aufgaben einzelne Betriebsbereiche verselbständigen, an Dritte veräussern oder sich an anderen Unternehmen beteiligen. Vorbehalten bleibt die Genehmigung des Regierungsrates;
+kann im Rahmen der gesetzlichen Aufgaben einzelne Betriebsbereiche
+verselbständigen, an Dritte veräussern oder sich an anderen Unternehmen beteiligen. Vorbehalten bleibt die Genehmigung des Regierungsrates;
 genehmigt das Datenschutzkonzept und wählt eine Beauftragte oder
 einen Beauftragten für die Rechte der Patientinnen und Patienten sowie für den Datenschutz;
 stellt den Betrieb in ausserordentlichen Lagen sicher;
 behandelt weitere grundlegende Aufgaben des SVAR;
+genehmigt das Personalleitbild sowie das Personalreglement;
 3
 
 812.11
-r)
 s)
 
-genehmigt das Personalleitbild sowie das Personalreglement;
 erlässt ein Reglement für die Personalkommission.
 
 Art. 7
@@ -249,8 +242,7 @@ Personalkommission
 
 1
 
-Die Personalkommission vertritt gemäss Art. 7 Abs. 4 des Personalgeset1)
-zes die Anliegen und Interessen der Mitarbeitenden gegenüber Geschäftsleitung und Verwaltungsrat.
+Die Personalkommission vertritt gemäss Art. 7 Abs. 4 des Personalgesetzes1) die Anliegen und Interessen der Mitarbeitenden gegenüber Geschäftsleitung und Verwaltungsrat.
 2
 
 Sie besteht aus mindestens fünf Mitgliedern, die alle zwei Jahre durch die
@@ -275,14 +267,12 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Sie erfüllt ihre Aufgaben nach den Grundsätzen des Finanzhaushaltsge1)
-setzes sowie den anerkannten Regeln der Revisionstätigkeit.
+Sie erfüllt ihre Aufgaben nach den Grundsätzen des Finanzhaushaltsgesetzes2) sowie den anerkannten Regeln der Revisionstätigkeit.
 3
 
 Sie erstattet dem Verwaltungsrat die Prüfberichte. Zuhanden des Regierungsrates und der zuständigen kantonsrätlichen Kommissionen erstattet sie
 einen Bestätigungsbericht über die Prüfung der Jahresrechnung.
 2. Abschnitt: Aufsicht
-
 Art. 11
 1
 
@@ -311,7 +301,7 @@ f)
 
 g)
 
-1)
+2)
 
 Kantonsrat
 
@@ -327,8 +317,7 @@ wählt die Mitglieder des Verwaltungsrats und dessen Präsidentin oder
 Präsidenten und legt deren Entschädigung fest;
 wählt jährlich die Revisionsstelle;
 schliesst den Rahmenvertrag des Kantons mit dem SVAR ab;
-stellt zuhanden des Kantonsrates Anträge für den Voranschlag und
-besondere Kredite des Kantons und bringt dem Kantonsrat den Geschäftsbericht sowie die Jahresrechnung zur Kenntnis;
+stellt zuhanden des Kantonsrates Anträge für den Voranschlag und besondere Kredite des Kantons und bringt dem Kantonsrat den Geschäftsbericht sowie die Jahresrechnung zur Kenntnis;
 genehmigt das Finanzreglement und nimmt von der mehrjährigen Aufgaben- und Finanzplanung des SVAR Kenntnis;
 erlässt eine Verordnung über die besondere Honorierung der Ärzteschaft sowie über besondere Besoldungen von spezialisierten Angestellten;
 genehmigt Beschlüsse des Verwaltungsrates über die Verselbständigung oder die Veräusserung einzelner Betriebsbereiche oder über die
@@ -352,23 +341,19 @@ Er übt die Aufsicht des Kantons über den SVAR aus.
 
 Art. 13
 
-Departement Gesundheit
+Departement Gesundheit und Soziales *
 
 1
 
-Das Departement Gesundheit bereitet die Geschäfte des Regierungsrates
-vor.
-
+Das Departement Gesundheit und Soziales bereitet die Geschäfte des Regierungsrates vor. *
 2
 
 Es beaufsichtigt zuhanden des Regierungsrates die Aufgabenerfüllung des
 SVAR, insbesondere bezüglich Wirksamkeit, Wirtschaftlichkeit und Rechtmässigkeit der Tätigkeiten des SVAR.
-
 3
 
-1)
-
-Es genehmigt gemäss Art. 7 Abs. 4 des Personalgesetzes das Reglement über die Personalkommission.
+Es genehmigt gemäss Art. 7 Abs. 4 des Personalgesetzes 1) das Reglement
+über die Personalkommission.
 
 III. Personal
 Art. 14
@@ -381,15 +366,11 @@ Massgebliches Personalrecht
 
 Die Arbeitsverhältnisse im SVAR bestimmen sich nach dem kantonalen
 Personalrecht.
-
 2
 
-2)
-
-Der Regierungsrat kann, unter Berücksichtigung des Personalgesetzes ,
+Der Regierungsrat kann, unter Berücksichtigung des Personalgesetzes 2),
 für die Entschädigung von Inkonvenienzen, Überzeit und Spesen sowie für
-den Pikett-, Präsenz-, Nacht- und Wochenenddienst und weitere ausserordentliche Arbeitszeiten auf Antrag des Verwaltungsrates besondere Bestimmungen erlassen, soweit diese aus medizinischen oder betrieblichen
-Gründen notwendig sind.
+den Pikett-, Präsenz-, Nacht- und Wochenenddienst und weitere ausserordentliche Arbeitszeiten auf Antrag des Verwaltungsrates besondere Bestimmungen erlassen, soweit diese aus medizinischen oder betrieblichen Gründen notwendig sind.
 Art. 15
 
 Besondere Verträge
@@ -399,32 +380,30 @@ Besondere Verträge
 Der Verwaltungsrat kann mit Ärztinnen und Ärzten und anderen spezialisierten Angestellten besondere Verträge abschliessen, namentlich wenn auf
 dem Arbeitsmarkt zu den Bedingungen des kantonalen Personalrechts keine
 entsprechenden Mitarbeitenden gefunden werden können.
+2
+
+Der Regierungsrat erlässt durch Verordnung nähere Bestimmungen.
 
 1)
+
+PG (bGS 142.21)
+PG (bGS 142.21)
+
 2)
 
 6
 
-PG (bGS 142.21)
-PG (bGS 142.21)
-
 Ausserrhodische Gesetzessammlung
 
-2
+Art. 16
 
 812.11
-
-Der Regierungsrat erlässt durch Verordnung nähere Bestimmungen.
-
-Art. 16
 
 Berufliche Vorsorge
 
 1
 
-Die Angestellten des SVAR sind bei der Pensionskasse von Appenzell
-1)
-Ausserrhoden gemäss dem Pensionskassenrecht versichert.
+Die Angestellten des SVAR sind bei der Pensionskasse von Appenzell Ausserrhoden gemäss dem Pensionskassenrecht2) versichert.
 
 IV. Patientinnen und Patienten
 Art. 17
@@ -445,8 +424,7 @@ V. Aufgaben- und Finanzplanung
 Art. 18
 1
 
-Der SVAR erstellt eine mittelfristige, jährlich fortgeführte Aufgaben- und
-Finanzplanung. Diese gibt insbesondere Auskunft über:
+Der SVAR erstellt eine mittelfristige, jährlich fortgeführte Aufgaben- und Finanzplanung. Diese gibt insbesondere Auskunft über:
 a)
 b)
 c)
@@ -455,7 +433,7 @@ e)
 f)
 g)
 
-1)
+2)
 
 das Leistungsangebot in Medizin und Pflege;
 die Entwicklung von Standards und Qualität der Leistungen in Medizin
@@ -481,8 +459,7 @@ Art. 19
 
 (VI.)
 
-Grundstücke, Bauten und Baurecht der Spitäler Heiden und
-Herisau
+Grundstücke, Bauten und Baurecht der Spitäler Heiden und Herisau
 
 1
 
@@ -494,14 +471,12 @@ verlängert werden.
 2
 
 Das Baurecht richtet sich nach den Grundsätzen der Art. 779–779l des
-1)
-ZGB .
+ZGB1).
 3
 
 Der Kanton überträgt im Baurecht dem SVAR alle Bauten der Spitäler Heiden und Herisau, die im Zeitpunkt der Verselbständigung Bestandteil der
 Grundstücke nach Abs. 1 sind, in Form einer Sacheinlage zu bedingtem
 Eigentum. Ausgenommen sind die geschützten Operationsstellen der Spitäler Heiden und Herisau.
-
 4
 
 Der Baurechtszins beachtet den Grundstückswert. Er wird mindestens alle
@@ -525,8 +500,7 @@ Mobilien, medizinische und technische Einrichtungen
 
 Die Mobilien, einschliesslich der medizinischen und technischen Apparate,
 Anlagen und Einrichtungen, gehen mit der Selbständigkeit des SVAR als
-Sacheinlage in dessen Eigentum über. Der Wert der Mobilien wird unter
-Berücksichtigung der allgemein anerkannten Grundsätze der Rechnungslegung im Spitalwesen bestimmt.
+Sacheinlage in dessen Eigentum über. Der Wert der Mobilien wird unter Berücksichtigung der allgemein anerkannten Grundsätze der Rechnungslegung im Spitalwesen bestimmt.
 
 1)
 
@@ -554,7 +528,6 @@ Dotationskapital
 
 Der SVAR erhält vom Kanton auf den Zeitpunkt der Verselbständigung ein
 Dotationskapital.
-
 2
 
 Dieses wird nicht verzinst.
@@ -565,8 +538,7 @@ Fonds
 
 1
 
-Der SVAR erhält auf den Zeitpunkt der Verselbständigung die für die öffentlichen Spitäler und ähnlichen Institutionen von Appenzell Ausserrhoden
-errichteten Fonds und Stiftungen zu Eigentum und zweckgebundener Nutzung.
+Der SVAR erhält auf den Zeitpunkt der Verselbständigung die für die öffentlichen Spitäler und ähnlichen Institutionen von Appenzell Ausserrhoden errichteten Fonds und Stiftungen zu Eigentum und zweckgebundener Nutzung.
 Art. 24
 
 Darlehen
@@ -612,13 +584,10 @@ Leistungsentschädigungen
 1
 
 Die Leistungen des SVAR werden nach Massgabe des Bundesgesetzes
-1)
-über die Krankenversicherung entschädigt.
+über die Krankenversicherung1) entschädigt.
 2
 
-Patientinnen und Patienten, die über die Grundversicherung hinausgehende Leistungen beanspruchen, entrichten besondere Leistungsentschädigungen. Ergänzend kann ein ärztliches Zusatzhonorar in Rechnung gestellt
-werden.
-
+Patientinnen und Patienten, die über die Grundversicherung hinausgehende Leistungen beanspruchen, entrichten besondere Leistungsentschädigungen. Ergänzend kann ein ärztliches Zusatzhonorar in Rechnung gestellt werden.
 3
 
 Der Verwaltungsrat erlässt eine Tarifordnung.
@@ -629,8 +598,7 @@ Rechnungsführung
 
 1
 
-Der SVAR führt seine Rechnungen entsprechend den Vorgaben der Bundesgesetzgebung über die Krankenversicherung, den Grundsätzen des Fi2)
-nanzhaushaltsgesetzes , dem Finanzreglement und den im schweizerischen Spitalwesen üblichen Grundsätzen.
+Der SVAR führt seine Rechnungen entsprechend den Vorgaben der Bundesgesetzgebung über die Krankenversicherung, den Grundsätzen des Finanzhaushaltsgesetzes2), dem Finanzreglement und den im schweizerischen Spitalwesen üblichen Grundsätzen.
 
 VII. Haftung
 
@@ -641,7 +609,6 @@ Art. 28
 
 Für Schaden, den der SVAR, dessen Organe, Angestellte und Beauftragte
 verursachen, haftet der SVAR nach den Grundsätzen des Staatshaftungsrechts von Appenzell Ausserrhoden.
-
 2
 
 Der SVAR hat sich für seine Risiken angemessen zu versichern.
@@ -725,7 +692,8 @@ a)
 b)
 
 tritt der SVAR in die bisher den SVAR betreffenden Rechtsverhältnisse, insbesondere die Behandlungsverträge mit den Patientinnen und
-Patienten sowie die bisherigen Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter ein;
+Patienten sowie die bisherigen Arbeitsverhältnisse der Mitarbeiterinnen
+und Mitarbeiter ein;
 gehen die Rechte und Pflichten des SVAR gegenüber Dritten sowie
 das Eigentum an den Betriebseinrichtungen gemäss Vermögensinventar auf die selbständige Anstalt über;
 11
@@ -755,63 +723,113 @@ Spezialfinanzierung/Vorfinanzierung
 Die Immobilien und Mobilien der Spitäler Heiden und Herisau sowie die
 Mobilien des Psychiatrischen Zentrums Appenzell Ausserrhoden werden auf
 den Zeitpunkt der Verselbständigung bewertet.
-
 2
 
 Der daraus resultierende Aufwertungsgewinn gegenüber der Bilanz wird
 dem neuen Konto „Spezialfinanzierung/Vorfinanzierung“ zugeführt.
-
 3
 
 Die Spezialfinanzierung/Vorfinanzierung dient der Ausrichtung von Investitionsbeiträgen und Kapitalkosten an den SVAR.
 Art. 32
-1
 
 Haftung für frühere Verbindlichkeiten
 
+1
+
 Der Kanton haftet nach der Verselbständigung des SVAR für Schulden, die
 aufgrund eines Sachverhaltes entstanden sind oder entstehen, der sich vor
-der Verselbständigung des Spitalverbundes ereignet hat und dessen Kostenfolgen nicht aufgrund der bisherigen Kosten- und Beitragsregelungen
+der Verselbständigung des Spitalverbundes ereignet hat und dessen
+Kostenfolgen nicht aufgrund der bisherigen Kosten- und Beitragsregelungen
 gedeckt gewesen sind.
+Art. 33
 
-12
+Änderung bisherigen Rechts
 
-812.11
+1
 
-Ausserrhodische Gesetzessammlung
-
-Art. 33 Änderung bisherigen Rechts
+Das Gesundheitsgesetz vom 25. November 20071) wird wie folgt geändert:2)
+Art. 34
 1
 
 1)
-
-Das Gesundheitsgesetz vom 25. November 2007 wird wie folgt geän2)
-dert:
-Art. 34
 
 Referendum und Inkfraftreten
 
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-3)
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten.
-
-4)
-
-1)
+Dieses Gesetz untersteht dem fakultativen Referendum.3)
 
 bGS 811.1
 Die Änderungen wurden in den betreffenden Erlass eingefügt.
 3)
 Die Referendumsfrist ist am 22. November 2011 unbenützt abgelaufen (RRB vom
 13. Dezember 2011; Abl. 2011, S. 1451).
-4)
-1. Januar 2012 (RRB vom 13. Dezember 2011; Abl. 2011, S. 1451).
 2)
 
+12
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Der Regierungsrat bestimmt das Inkrafttreten.4)
+
+4)
+
+1. Januar 2012 (RRB vom 13. Dezember 2011; Abl. 2011, S. 1451).
+
+812.11
+
 13
+
+812.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+
+14
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Element
+Art. 13
+Art. 13 Abs. 1
+
+Änderung
+Titel geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+Ausserrhodische Gesetzessammlung
+
+812.11
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 13
+Art. 13 Abs. 1
+
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Änderung
+Titel geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+15
