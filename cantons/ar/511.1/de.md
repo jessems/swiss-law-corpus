@@ -3,580 +3,290 @@ jurisdiction: "AR"
 number: "511.1"
 title: "Bevölkerungsschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/7681/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/511.1/versions/999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2101"
-format: "pdf"
+format: "lexwork"
 ---
 
 511.1
 
 Bevölkerungsschutzgesetz
-vom 13. September 2004 (Stand 1. Januar 2005)
+
+vom 13.09.2004 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz 1),
+
+gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz [^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# (1.) I. Allgemeine Bestimmungen
 
-(1.)
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt die Vorbereitung, Durchführung und Finanzierung der erforderlichen Massnahmen bei besonderen und ausserordentlichen Lagen oder bei Katastrophen und Notlagen sowie die Organisation der zuständigen Stellen.
 
-1
+###### Art. 2 Zweck
 
-Dieses Gesetz regelt die Vorbereitung, Durchführung und Finanzierung der
-erforderlichen Massnahmen bei besonderen und ausserordentlichen Lagen
-oder bei Katastrophen und Notlagen sowie die Organisation der zuständigen
-Stellen.
-Art. 2
-1
+<sup>1</sup> Das Gesetz bezweckt namentlich:
 
-Das Gesetz bezweckt namentlich:
+- a) die Tätigkeit und den Betrieb der politischen Institutionen und der öffentlichen Dienste sicherzustellen sowie die gegenseitige grenzüberschreitende Hilfeleistung zu gewährleisten;
+- b) die Regierungstätigkeit, die Sicherheit und Ordnung, die Alarmierung und die Information von Behörden und Bevölkerung sowie den Vollzug der vom Bund delegierten Aufgaben[^2] zu garantieren.
 
-a)
+###### Art. 3 Begriffe
 
-b)
+<sup>1</sup> Besondere Lagen sind Situationen, in denen sektoriell gewisse Aufgaben mit den ordentlichen Abläufen nicht mehr bewältigt werden können und eine rasche Konzentration der Mittel und Straffung der Verfahren notwendig machen.
 
-1)
-2)
+<sup>2</sup> Ausserordentliche Lagen sind Situationen, in denen in zahlreichen Bereichen und Sektoren die ordentlichen Abläufe nicht genügen, um die anstehenden Aufgaben zu bewältigen und eine rasche Konzentration der Mittel und Straffung der Verfahren notwendig machen.
 
-Zweck
+<sup>3</sup> Die Notorganisation umfasst alle für die Bewältigung von besonderen und ausserordentlichen Lagen notwendigen Führungsstäbe und Mittel des Kantons, der Gemeinden und Dritter.
 
-die Tätigkeit und den Betrieb der politischen Institutionen und der öffentlichen Dienste sicherzustellen sowie die gegenseitige grenzüberschreitende Hilfeleistung zu gewährleisten;
-die Regierungstätigkeit, die Sicherheit und Ordnung, die Alarmierung
-und die Information von Behörden und Bevölkerung sowie den Vollzug
-der vom Bund delegierten Aufgaben2) zu garantieren.
+<sup>4</sup> Eine Katastrophe ist ein natur- oder zivilisationsbedingtes Schadenereignis, bzw. schwerer Unglücksfall, der so viele Schäden oder Unfälle verursacht, dass die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordert sind.
 
-Bevölkerungs- und Zivilschutzgesetz (BZG; SR 520.1)
-Im Bereich Bevölkerungsschutz und wirtschaftliche Landesversorgung
+<sup>5</sup> Eine Notlage ist eine Situation, die aus einer gesellschaftlichen Entwicklung oder einem technischen Ereignis entsteht und mit den ordentlichen Abläufen nicht wirkungsvoll bewältigt werden kann, weil sie die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordert.
 
-885
+# (2.) II. Aufgaben und Verantwortlichkeiten
 
-1
+###### Art. 4 Regierungsrat
 
-511.1
-Art. 3
+<sup>1</sup> Der Regierungsrat ist für die Vorbereitung und den Vollzug der in Art. 2 genannten Aufgaben und Massnahmen verantwortlich[^3].
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Er arbeitet mit den Gemeinden, anderen Kantonen, dem Bund und dem benachbarten Ausland zusammen. Er kann dazu Vorschriften erlassen und die erforderlichen Verträge abschliessen.
 
-Begriffe
+<sup>3</sup> Der Regierungsrat ist für die Erklärung der Katastrophe oder Notlage zuständig und bezeichnet das betroffene Gebiet. Er orientiert unverzüglich die Öffentlichkeit und erstattet dem Kantonsrat Bericht.
 
-1
+<sup>4</sup> Er ist im Weiteren insbesondere zuständig für:
 
-Besondere Lagen sind Situationen, in denen sektoriell gewisse Aufgaben
-mit den ordentlichen Abläufen nicht mehr bewältigt werden können und eine
-rasche Konzentration der Mittel und Straffung der Verfahren notwendig machen.
-2
+- a) den Entscheid über den Einsatz der Notorganisation auf kantonaler Ebene;
+- b) die Bezeichnung der Stabschefin oder des Stabschefs des kantonalen Führungsstabes (KFS) und ihrer oder seiner Stellvertretung;
+- c) die Wahl der Mitglieder des Kernstabes des kantonalen Führungsstabes;
+- d) den Erlass des Gefahrenkatasters.
 
-Ausserordentliche Lagen sind Situationen, in denen in zahlreichen Bereichen und Sektoren die ordentlichen Abläufe nicht genügen, um die anstehenden Aufgaben zu bewältigen und eine rasche Konzentration der Mittel
-und Straffung der Verfahren notwendig machen.
-3
+###### Art. 5 Departement Inneres und Sicherheit \*
 
-Die Notorganisation umfasst alle für die Bewältigung von besonderen und
-ausserordentlichen Lagen notwendigen Führungsstäbe und Mittel des Kantons, der Gemeinden und Dritter.
-4
+<sup>1</sup> Das Departement Inneres und Sicherheit vollzieht dieses Gesetz, soweit die Zuständigkeit in diesem Erlass nicht anders geregelt oder vom Regierungsrat nicht einer anderen Instanz zugewiesen ist. Es bezeichnet insbesondere die Mitglieder des erweiterten Stabes des KFS. \*
 
-Eine Katastrophe ist ein natur- oder zivilisationsbedingtes Schadenereignis, bzw. schwerer Unglücksfall, der so viele Schäden oder Unfälle verursacht, dass die personellen und materiellen Mittel der betroffenen Gemeinschaft überfordert sind.
-5
+###### Art. 6 Gemeinden
 
-Eine Notlage ist eine Situation, die aus einer gesellschaftlichen Entwicklung oder einem technischen Ereignis entsteht und mit den ordentlichen Abläufen nicht wirkungsvoll bewältigt werden kann, weil sie die personellen und
-materiellen Mittel der betroffenen Gemeinschaft überfordert.
+<sup>1</sup> Die Gemeinden sind in ihrem Bereich zuständig für die Bewältigung von besonderen und ausserordentlichen Lagen[^4].
 
-II. Aufgaben und Verantwortlichkeiten
-Art. 4
+<sup>2</sup> Sie planen Massnahmen zum Schutz der Bevölkerung, treffen Massnahmen zur Bewältigung von Schadenereignissen und halten ihre Mittel für die überörtliche Hilfe zur Verfügung.
 
-(2.)
+<sup>3</sup> Sie vollziehen dieses Gesetz, soweit die Zuständigkeit in diesem Erlass den Gemeinden übertragen ist. Sie entscheiden insbesondere über den Einsatz der Notorganisation auf kommunaler Ebene.
 
-Regierungsrat
+###### Art. 7 Führungsstäbe
 
-1
+<sup>1</sup> Der Kanton bestellt den kantonalen Führungsstab (KFS), und die Gemeinden bestellen die Gemeindeführungsstäbe (GFS).
 
-Der Regierungsrat ist für die Vorbereitung und den Vollzug der in Art. 2 genannten Aufgaben und Massnahmen verantwortlich1).
-2
+###### Art. 8 Aufgaben der Führungsstäbe
 
-Er arbeitet mit den Gemeinden, anderen Kantonen, dem Bund und dem
-benachbarten Ausland zusammen. Er kann dazu Vorschriften erlassen und
-die erforderlichen Verträge abschliessen.
-3
+<sup>1</sup> In der Vorbereitungsphase planen die Führungsstäbe die Massnahmen für besondere und ausserordentliche Lagen.
 
-Der Regierungsrat ist für die Erklärung der Katastrophe oder Notlage zuständig und bezeichnet das betroffene Gebiet. Er orientiert unverzüglich die
-Öffentlichkeit und erstattet dem Kantonsrat Bericht.
+<sup>2</sup> In der Einsatzphase obliegt den Führungsstäben die Bewältigung der besonderen und ausserordentlichen Lagen. Sie beraten die Behörden, setzen die angeordneten Massnahmen um und koordinieren den Einsatz aller Mittel.
 
-1)
+<sup>3</sup> Der Kanton unterstützt die Gemeinden mit Einsatzkoordinatorinnen oder Einsatzkoordinatoren.
 
-2
+###### Art. 9 Infrastruktur
 
-Vgl. Art. 90 Kantonsverfassung (KV; bGS 111.1)
+<sup>1</sup> Der Kanton und die Gemeinden stellen ihren Führungsstäben die notwendigen Räumlichkeiten und Mittel zur Verfügung.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 10 Koordination
 
-4
+<sup>1</sup> Soweit der Bundesrat nicht anders verfügt, bestimmt der Regierungsrat, nach welchen Grundsätzen Bereiche und Aufgaben zu koordinieren sind. Er bezeichnet ferner das Gebiet sowie Beginn und Dauer der Anwendung der entsprechenden Grundsätze.
 
-511.1
+# (3.) III. Partnerorganisationen
 
-Er ist im Weiteren insbesondere zuständig für:
+###### Art. 11 Zusammenarbeit
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Polizei, Feuerwehr, Organisationen des Gesundheitswesens, technische Werke und Zivilschutz arbeiten zusammen, wo es der Schutz der Bevölkerung erfordert.
 
-den Entscheid über den Einsatz der Notorganisation auf kantonaler
-Ebene;
-die Bezeichnung der Stabschefin oder des Stabschefs des kantonalen
-Führungsstabes (KFS) und ihrer oder seiner Stellvertretung;
-die Wahl der Mitglieder des Kernstabes des kantonalen Führungsstabes;
-den Erlass des Gefahrenkatasters.
+<sup>2</sup> Gemeinsame Führungsorgane koordinieren die Zusammenarbeit.
 
-Art. 5
+###### Art. 12 Verbund
 
-Departement Sicherheit und Justiz
+<sup>1</sup> Die Partnerorganisationen arbeiten im Verbund zusammen, wenn besondere und ausserordentliche Lagen sowie bewaffnete Konflikte nach Ausmass und Dauer der Gefährdung der Bevölkerung und ihrer Lebensgrundlagen den gemeinsamen Einsatz erfordern.
 
-1
+<sup>2</sup> Sie sind in Organisation, Ausbildung, Ausrüstung und Einsatzplanung vorbereitet, im Verbund zusammenzuarbeiten.
 
-Das Departement Sicherheit und Justiz vollzieht dieses Gesetz, soweit die
-Zuständigkeit in diesem Erlass nicht anders geregelt oder vom Regierungsrat nicht einer anderen Instanz zugewiesen ist. Es bezeichnet insbesondere
-die Mitglieder des erweiterten Stabes des KFS.
-Art. 6
+###### Art. 13 Aufgaben
 
-Gemeinden
+<sup>1</sup> Die Partnerorganisationen erfüllen ihre Aufgaben nach Massgabe der besonderen Gesetzgebung[^5] bzw. von Leistungsvereinbarungen.
 
-1
+<sup>2</sup> Sie stellen nach Massgabe ihrer Zuständigkeit die Führung im Einsatzgebiet sicher.
 
-Die Gemeinden sind in ihrem Bereich zuständig für die Bewältigung von
-besonderen und ausserordentlichen Lagen1).
-2
+###### Art. 14 Technische Werke
 
-Sie planen Massnahmen zum Schutz der Bevölkerung, treffen Massnahmen zur Bewältigung von Schadenereignissen und halten ihre Mittel für die
-überörtliche Hilfe zur Verfügung.
-3
+<sup>1</sup> Die technischen Werke sind im Verbund mit den anderen Partnerorganisationen zur Zusammenarbeit verpflichtet.
 
-Sie vollziehen dieses Gesetz, soweit die Zuständigkeit in diesem Erlass
-den Gemeinden übertragen ist. Sie entscheiden insbesondere über den Einsatz der Notorganisation auf kommunaler Ebene.
-Art. 7
+<sup>2</sup> Die örtliche Korporation, die Aufgaben der technischen Werke erfüllt, sorgt für die Zusammenarbeit im Verbund mit den anderen Partnerorganisationen.
 
-Führungsstäbe
+<sup>3</sup> Die Gemeinden üben die Aufsicht aus und können Weisungen erlassen. Erstreckt sich eine örtliche Korporation über mehrere Gemeinden[^6], obliegen der Erlass von Weisungen und die Aufsicht derjenigen Gemeinde, welche die meisten Einwohnerinnen und Einwohner im Korporationsgebiet aufweist.
 
-1
+<sup>4</sup> Das privatrechtliche Unternehmen, das Aufgaben der technischen Werke erfüllt, gewährleistet nach Massgabe der Leistungsvereinbarung mit den Gemeinden[^7] oder dem Kanton die Zusammenarbeit mit den anderen Partnerorganisationen im Verbund.
 
-Der Kanton bestellt den kantonalen Führungsstab (KFS), und die Gemeinden bestellen die Gemeindeführungsstäbe (GFS).
-Art. 8
+# (4.) IV. Ausbildung und Einsatz
 
-Aufgaben der Führungsstäbe
+###### Art. 15 Ausbildung
 
-1
+<sup>1</sup> Der Kanton ist zuständig für die Durchführung der Orientierungstage, der Grund- und Kaderausbildung der Führungsstäbe und des Personals für die Führungsunterstützung. Er kann das für die Notorganisation erforderliche Fachpersonal zu Kursen und Übungen aufbieten.
 
-In der Vorbereitungsphase planen die Führungsstäbe die Massnahmen für
-besondere und ausserordentliche Lagen.
+<sup>2</sup> Der Kanton und die Gemeinden führen regelmässig Übungen für ihre Führungsstäbe sowie gemeinsame Übungen mit den Partnerorganisationen durch.
 
-1)
+###### Art. 16 Aufgebot und Einsatz
 
-Vgl. Art. 20 Gemeindegesetz (bGS 151.11)
+<sup>1</sup> Aufgebote der Führungsstäbe richten sich nach den vier Führungsstufen Alltagsereignisse, Grossereignisse, längerdauernde Einsätze und Kriegsfall[^8].
 
-3
+<sup>2</sup> Der Stabschefin oder dem Stabschef KFS im Einsatz sind unterstellt:
 
-511.1
+- a) Führungsstäbe;
+- b) Verwaltungsstellen;
+- c) Partnerorganisationen
+- d) sowie weitere vom Regierungsrat bezeichnete Stellen.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 17 Zusammenarbeit
 
-2
+<sup>1</sup> Der Kanton und die Gemeinden unterstützen auf Begehren andere Kantone im Rahmen ihrer Möglichkeiten, insbesondere durch Mittel des Bevölkerungsschutzes. Die Koordination obliegt dem Kanton.
 
-In der Einsatzphase obliegt den Führungsstäben die Bewältigung der besonderen und ausserordentlichen Lagen. Sie beraten die Behörden, setzen
-die angeordneten Massnahmen um und koordinieren den Einsatz aller Mittel.
-3
+<sup>2</sup> Der Regierungsrat kann die Hilfe des Bundes, anderer Kantone und Dritter anfordern.
 
-Der Kanton unterstützt die Gemeinden mit Einsatzkoordinatorinnen oder
-Einsatzkoordinatoren.
-Art. 9
+<sup>3</sup> Der Regierungsrat kann mit dem Bund, anderen Kantonen und Dritten Vereinbarungen über die Hilfeleistung treffen.
 
-Infrastruktur
+###### Art. 18 Gemeinden
 
-1
+<sup>1</sup> Die Gemeinden können durch Vereinbarung Aufgaben im Bevölkerungsschutz gemeinsam erfüllen[^9].
 
-Der Kanton und die Gemeinden stellen ihren Führungsstäben die notwendigen Räumlichkeiten und Mittel zur Verfügung.
-Art. 10
+<sup>2</sup> Der Regierungsrat kann Gemeinden verpflichten, Aufgaben im Bevölkerungsschutz gemeinsam zu erfüllen, wenn eine wirksame Aufgabenerfüllung und ein wirtschaftlicher Mitteleinsatz es verlangen. Er kann seine finanzielle Beteiligung vom Grad der Zusammenarbeit abhängig machen.
 
-Koordination
+# (5.) V. Besondere Sachgebiete
 
-1
+###### Art. 19 Wirtschaftliche Landesversorgung
 
-Soweit der Bundesrat nicht anders verfügt, bestimmt der Regierungsrat,
-nach welchen Grundsätzen Bereiche und Aufgaben zu koordinieren sind. Er
-bezeichnet ferner das Gebiet sowie Beginn und Dauer der Anwendung der
-entsprechenden Grundsätze.
+<sup>1</sup> Um die vom Bund übertragenen Aufgaben der wirtschaftlichen Landesversorgung zu erfüllen,
 
-III. Partnerorganisationen
-Art. 11
+- a) führt der Kanton eine Zentralstelle für wirtschaftliche Landesversorgung;
+- b) führen die Gemeinden eine Stelle für wirtschaftliche Landesversorgung und bezeichnen eine verantwortliche Leiterin oder einen verantwortlichen Leiter und eine Stellvertretung.
 
-(3.)
+<sup>2</sup> Gegen Verfügungen der kantonalen Zentralstelle für wirtschaftliche Landesversorgung kann beim Departement Inneres und Sicherheit Rekurs erhoben werden. Dieses entscheidet abschliessend. \*
 
-Zusammenarbeit
+###### Art. 20 Unterbringung und Betreuung
 
-1
+<sup>1</sup> Der Kanton trifft die nötigen Massnahmen für die Unterbringung und angemessene Betreuung von obdachlosen und Schutz suchenden Personen.
 
-Polizei, Feuerwehr, Organisationen des Gesundheitswesens, technische
-Werke und Zivilschutz arbeiten zusammen, wo es der Schutz der Bevölkerung erfordert.
-2
+###### Art. 21 Pflicht zur Hilfeleistung und Requisition
 
-Gemeinsame Führungsorgane koordinieren die Zusammenarbeit.
+<sup>1</sup> Reichen die ordentlichen Organe nicht mehr aus, können die Führungsstäbe alle für die Hilfeleistungen
 
-Art. 12
+- a) geeigneten Personen, Betriebe und Organisationen aufbieten;
+- b) erforderlichen Mittel requirieren. Das Verfahren richtet sich sinngemäss nach den bundesrechtlichen Vorschriften[^10].
 
-Verbund
+###### Art. 22 Gesundheitswesen
 
-1
+<sup>1</sup> In besonderen und ausserordentlichen Lagen trifft der Regierungsrat die notwendigen Massnahmen zur Sicherstellung der erforderlichen Behandlung, Betreuung und Pflege von Patientinnen und Patienten.
 
-Die Partnerorganisationen arbeiten im Verbund zusammen, wenn besondere und ausserordentliche Lagen sowie bewaffnete Konflikte nach Ausmass und Dauer der Gefährdung der Bevölkerung und ihrer Lebensgrundlagen den gemeinsamen Einsatz erfordern.
-2
+<sup>2</sup> Er kann:
 
-Sie sind in Organisation, Ausbildung, Ausrüstung und Einsatzplanung vorbereitet, im Verbund zusammenzuarbeiten.
+- a) die Institutionen des Gesundheitswesens zur Aufnahme, Behandlung und Pflege von Patientinnen und Patienten verpflichten;
+- b) die freie Arzt- und Spitalwahl einschränken oder aufheben.
 
-4
+<sup>3</sup> In allen Institutionen des Gesundheitswesens sind im Rahmen des koordinierten Sanitätsdienstes für besondere und ausserordentliche Lagen Notfallorganisationen vorzubereiten und zu unterhalten. Der Regierungsrat legt nach den Vorgaben des Departements Gesundheit und Soziales deren Umfang fest. \*
 
-Ausserrhodische Gesetzessammlung
+###### Art. 23 Heilmittel
 
-Art. 13
+<sup>1</sup> Die Institutionen des Gesundheitswesens können verpflichtet werden, für besondere und ausserordentliche Lagen nach den Vorgaben des Departements Gesundheit und Soziales Vorräte an Medizinalprodukten und Arzneimitteln bereitzuhalten. \*
 
-511.1
+###### Art. 24 Geschütztes Spital
 
-Aufgaben
+<sup>1</sup> Die Inbetriebnahme des geschützten Spitals wird vom Bundesrat oder vom Regierungsrat angeordnet.
 
-1
+<sup>2</sup> Die Betreiberin oder der Betreiber des Akutspitals führt das geschützte Spital.
 
-Die Partnerorganisationen erfüllen ihre Aufgaben nach Massgabe der besonderen Gesetzgebung1) bzw. von Leistungsvereinbarungen.
-2
+<sup>3</sup> Die kantonale Zivilschutzorganisation unterstützt den Betrieb und den Unterhalt des geschützten Spitals.
 
-Sie stellen nach Massgabe ihrer Zuständigkeit die Führung im Einsatzgebiet sicher.
-Art. 14
+# (6.) VI. Finanzierung
 
-Technische Werke
+###### Art. 25 Grundsatz
 
-1
+<sup>1</sup> Der Kanton trägt die Kosten, die nicht von den Gemeinden oder den Partnerorganisationen getragen werden müssen.
 
-Die technischen Werke sind im Verbund mit den anderen Partnerorganisationen zur Zusammenarbeit verpflichtet.
-2
+<sup>2</sup> Die Gemeinden tragen insbesondere die Kosten für Arbeiten, die in ihrer Zuständigkeit stehen sowie für die Einsatzbereitschaft und den Einsatz ihrer Führungsstäbe, des Personals der Führungsunterstützung und den Unterhalt und Betrieb der Alarmierungssysteme.
 
-Die örtliche Korporation, die Aufgaben der technischen Werke erfüllt, sorgt
-für die Zusammenarbeit im Verbund mit den anderen Partnerorganisationen.
-3
+<sup>3</sup> Zur Finanzierung von Gemeindeübungen und Einsätzen kann der Kanton Beiträge leisten.
 
-Die Gemeinden üben die Aufsicht aus und können Weisungen erlassen.
-Erstreckt sich eine örtliche Korporation über mehrere Gemeinden2), obliegen
-der Erlass von Weisungen und die Aufsicht derjenigen Gemeinde, welche
-die meisten Einwohnerinnen und Einwohner im Korporationsgebiet aufweist.
-4
+###### Art. 26 Partnerorganisationen
 
-Das privatrechtliche Unternehmen, das Aufgaben der technischen Werke
-erfüllt, gewährleistet nach Massgabe der Leistungsvereinbarung mit den Gemeinden3) oder dem Kanton die Zusammenarbeit mit den anderen Partnerorganisationen im Verbund.
+<sup>1</sup> Die Träger der Partnerorganisationen finanzieren die durch diese verursachten Kosten nach Massgabe der besonderen Gesetzgebung[^11].
 
-IV. Ausbildung und Einsatz
-Art. 15
+###### Art. 27 Führungsorgane und Führungsunterstützung
 
-(4.)
+<sup>1</sup> Der Kanton trägt die Kosten der Grund- und der Kaderausbildung der Angehörigen der Führungsstäbe und des Personals der kantonalen Führungsunterstützung.
 
-Ausbildung
+<sup>2</sup> Die Kosten werden nicht übernommen, wenn eine nach Art. 12 Abs. 2 gebotene Mitwirkung der Gemeinde in einem gemeinsamen Führungsorgan unterbleibt.
 
-1
+###### Art. 28 Rückgriff
 
-Der Kanton ist zuständig für die Durchführung der Orientierungstage, der
-Grund- und Kaderausbildung der Führungsstäbe und des Personals für die
-Führungsunterstützung. Er kann das für die Notorganisation erforderliche
-Fachpersonal zu Kursen und Übungen aufbieten.
-2
+<sup>1</sup> Der Kanton und die Gemeinden können für die Kosten, die ihnen im Zusammenhang mit besonderen und ausserordentlichen Lagen entstehen, auf die Verursacherinnen oder Verursacher Rückgriff nehmen.
 
-Der Kanton und die Gemeinden führen regelmässig Übungen für ihre Führungsstäbe sowie gemeinsame Übungen mit den Partnerorganisationen
-durch.
+###### Art. 29 Entschädigung
 
-1)
-2)
-3)
+<sup>1</sup> Die Entschädigung Dritter wird in der Verordnung geregelt.
 
-Polizeigesetz (bGS 521.1); Feuerschutzgesetz (bGS 861.0)
-Art. 30 ff. Gemeindegesetz (bGS 151.11)
-Vgl. Art. 30 Gemeindegesetz (bGS 151.11)
+# (7.) VII. Schlussbestimmungen
 
-5
+###### Art. 30 Strafbestimmungen
 
-511.1
-Art. 16
+<sup>1</sup> Wer vorsätzlich oder fahrlässig den Verfügungen oder Anordnungen der nach diesem Gesetz oder den Ausführungsbestimmungen zuständigen Behörden zuwiderhandelt, wird mit Busse bis Fr. 40 000.– bestraft.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 31 Ausführungsbestimmungen
 
-Aufgebot und Einsatz
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-1
+###### Art. 32 Aufhebung bisherigen Rechts
 
-Aufgebote der Führungsstäbe richten sich nach den vier Führungsstufen
-Alltagsereignisse, Grossereignisse, längerdauernde Einsätze und Kriegsfall1).
-2
+<sup>1</sup> Die Verordnung vom 5. April 1983 über die Organisation der kantonalen Zivilverteidigung und Katastrophenhilfe[^12] und die vorläufige Verordnung vom 16. Dezember 2003 zum Bevölkerungs- und Zivilschutzgesetz[^13] werden aufgehoben.
 
-Der Stabschefin oder dem Stabschef KFS im Einsatz sind unterstellt:
+###### Art. 33 Referendum und Inkrafttreten
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^14]
 
-Führungsstäbe;
-Verwaltungsstellen;
-Partnerorganisationen
-sowie weitere vom Regierungsrat bezeichnete Stellen.
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^15]
 
-Art. 17
+Lf. Nr. / Abl. 885
 
-Zusammenarbeit
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 13.09.2004 | 01.01.2005 | Erlass | Erstfassung | 885 |
+| 11.05.2015 | 01.01.2016 | Art. 5 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 23 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
-Der Kanton und die Gemeinden unterstützen auf Begehren andere Kantone im Rahmen ihrer Möglichkeiten, insbesondere durch Mittel des Bevölkerungsschutzes. Die Koordination obliegt dem Kanton.
-2
+# Änderungstabelle - Nach Artikel
 
-Der Regierungsrat kann die Hilfe des Bundes, anderer Kantone und Dritter
-anfordern.
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 13.09.2004 | 01.01.2005 | Erstfassung | 885 |
+| Art. 5 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 23 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-Der Regierungsrat kann mit dem Bund, anderen Kantonen und Dritten Vereinbarungen über die Hilfeleistung treffen.
-Art. 18
-
-Gemeinden
-
-1
-
-Die Gemeinden können durch Vereinbarung Aufgaben im Bevölkerungsschutz gemeinsam erfüllen2).
-2
-
-Der Regierungsrat kann Gemeinden verpflichten, Aufgaben im Bevölkerungsschutz gemeinsam zu erfüllen, wenn eine wirksame Aufgabenerfüllung
-und ein wirtschaftlicher Mitteleinsatz es verlangen. Er kann seine finanzielle
-Beteiligung vom Grad der Zusammenarbeit abhängig machen.
-
-1)
-
-Vgl. Schweizerischer Feuerwehrverband, Führung von Grossereignissen, Teil A,
-Ausbildungsbehelf, Ziff. 1.3 und Ziff. 6.2 des Konzeptes Bevölkerungsschutz AR
-2004
-2)
-Art. 28 ff. Gemeindegesetz (bGS 151.11)
-
-6
-
-Ausserrhodische Gesetzessammlung
-
-V. Besondere Sachgebiete
-Art. 19
-
-511.1
-(5.)
-
-Wirtschaftliche Landesversorgung
-
-1
-
-Um die vom Bund übertragenen Aufgaben der wirtschaftlichen Landesversorgung zu erfüllen,
-a)
-b)
-
-führt der Kanton eine Zentralstelle für wirtschaftliche Landesversorgung;
-führen die Gemeinden eine Stelle für wirtschaftliche Landesversorgung
-und bezeichnen eine verantwortliche Leiterin oder einen verantwortlichen Leiter und eine Stellvertretung.
-
-2
-
-Gegen Verfügungen der kantonalen Zentralstelle für wirtschaftliche Landesversorgung kann beim Departement Sicherheit und Justiz Rekurs erhoben werden. Dieses entscheidet abschliessend.
-Art. 20
-
-Unterbringung und Betreuung
-
-1
-
-Der Kanton trifft die nötigen Massnahmen für die Unterbringung und angemessene Betreuung von obdachlosen und Schutz suchenden Personen.
-Art. 21
-
-Pflicht zur Hilfeleistung und Requisition
-
-1
-
-Reichen die ordentlichen Organe nicht mehr aus, können die Führungsstäbe alle für die Hilfeleistungen
-a)
-b)
-
-geeigneten Personen, Betriebe und Organisationen aufbieten;
-erforderlichen Mittel requirieren. Das Verfahren richtet sich sinngemäss nach den bundesrechtlichen Vorschriften1).
-
-Art. 22
-
-Gesundheitswesen
-
-1
-
-In besonderen und ausserordentlichen Lagen trifft der Regierungsrat die
-notwendigen Massnahmen zur Sicherstellung der erforderlichen Behandlung, Betreuung und Pflege von Patientinnen und Patienten.
-2
-
-Er kann:
-
-a)
-b)
-1)
-
-die Institutionen des Gesundheitswesens zur Aufnahme, Behandlung
-und Pflege von Patientinnen und Patienten verpflichten;
-die freie Arzt- und Spitalwahl einschränken oder aufheben.
-
-Verordnung über die Requisition (SR 519.7)
-
-7
-
-511.1
-
-Ausserrhodische Gesetzessammlung
-
-3
-
-In allen Institutionen des Gesundheitswesens sind im Rahmen des koordinierten Sanitätsdienstes für besondere und ausserordentliche Lagen Notfallorganisationen vorzubereiten und zu unterhalten. Der Regierungsrat legt
-nach den Vorgaben des Departements Gesundheit deren Umfang fest.
-Art. 23
-
-Heilmittel
-
-1
-
-Die Institutionen des Gesundheitswesens können verpflichtet werden, für
-besondere und ausserordentliche Lagen nach den Vorgaben des Departements Gesundheit Vorräte an Medizinalprodukten und Arzneimitteln bereitzuhalten.
-Art. 24
-
-Geschütztes Spital
-
-1
-
-Die Inbetriebnahme des geschützten Spitals wird vom Bundesrat oder vom
-Regierungsrat angeordnet.
-2
-
-Die Betreiberin oder der Betreiber des Akutspitals führt das geschützte Spital.
-3
-
-Die kantonale Zivilschutzorganisation unterstützt den Betrieb und den Unterhalt des geschützten Spitals.
-
-VI. Finanzierung
-Art. 25
-
-(6.)
-
-Grundsatz
-
-1
-
-Der Kanton trägt die Kosten, die nicht von den Gemeinden oder den Partnerorganisationen getragen werden müssen.
-2
-
-Die Gemeinden tragen insbesondere die Kosten für Arbeiten, die in ihrer
-Zuständigkeit stehen sowie für die Einsatzbereitschaft und den Einsatz ihrer
-Führungsstäbe, des Personals der Führungsunterstützung und den Unterhalt und Betrieb der Alarmierungssysteme.
-3
-
-Zur Finanzierung von Gemeindeübungen und Einsätzen kann der Kanton
-Beiträge leisten.
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-Art. 26
-
-511.1
-
-Partnerorganisationen
-
-1
-
-Die Träger der Partnerorganisationen finanzieren die durch diese verursachten Kosten nach Massgabe der besonderen Gesetzgebung1).
-Art. 27
-
-Führungsorgane und Führungsunterstützung
-
-1
-
-Der Kanton trägt die Kosten der Grund- und der Kaderausbildung der Angehörigen der Führungsstäbe und des Personals der kantonalen Führungsunterstützung.
-2
-
-Die Kosten werden nicht übernommen, wenn eine nach Art. 12 Abs. 2 gebotene Mitwirkung der Gemeinde in einem gemeinsamen Führungsorgan
-unterbleibt.
-Art. 28
-
-Rückgriff
-
-1
-
-Der Kanton und die Gemeinden können für die Kosten, die ihnen im Zusammenhang mit besonderen und ausserordentlichen Lagen entstehen, auf
-die Verursacherinnen oder Verursacher Rückgriff nehmen.
-Art. 29
-1
-
-Entschädigung
-
-Die Entschädigung Dritter wird in der Verordnung geregelt.
-
-VII. Schlussbestimmungen
-Art. 30
-
-(7.)
-
-Strafbestimmungen
-
-1
-
-Wer vorsätzlich oder fahrlässig den Verfügungen oder Anordnungen der
-nach diesem Gesetz oder den Ausführungsbestimmungen zuständigen Behörden zuwiderhandelt, wird mit Busse bis Fr. 40 000.– bestraft.
-Art. 31
-
-Ausführungsbestimmungen
-
-1
-
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-1)
-
-Polizeigesetz (bGS 521.1); Feuerschutzgesetz (bGS 861.0); Zivilschutzgesetz (bGS
-511.2)
-
-9
-
-511.1
-Art. 32
-
-Ausserrhodische Gesetzessammlung
-
-Aufhebung bisherigen Rechts
-
-1
-
-Die Verordnung vom 5. April 1983 über die Organisation der kantonalen Zivilverteidigung und Katastrophenhilfe1) und die vorläufige Verordnung vom
-16. Dezember 2003 zum Bevölkerungs- und Zivilschutzgesetz2) werden aufgehoben.
-Art. 33
-
-Referendum und Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.3)
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten.4)
-
-1)
-
-bGS 511.1 (lf. Nr. 114)
-bGS 511.0 (lf. Nr. 857)
-3)
-Die Referendumsfrist ist am 16. November 2004 unbenutzt abgelaufen (Abl. 2004,
-S. 979).
-4)
-1. Januar 2005 (RRB vom 23. November 2004; Abl. 2004, S. 979)
-2)
-
-10
+[^1]: Bevölkerungs- und Zivilschutzgesetz (BZG; SR 520.1)
+[^2]: Im Bereich Bevölkerungsschutz und wirtschaftliche Landesversorgung
+[^3]: Vgl. Art. 90 Kantonsverfassung (KV; bGS 111.1)
+[^4]: Vgl. Art. 20 Gemeindegesetz (bGS 151.11)
+[^5]: Polizeigesetz (bGS 521.1); Feuerschutzgesetz (bGS 861.0)
+[^6]: Art. 30 ff. Gemeindegesetz (bGS 151.11)
+[^7]: Vgl. Art. 30 Gemeindegesetz (bGS 151.11)
+[^8]: Vgl. Schweizerischer Feuerwehrverband, Führung von Grossereignissen, Teil A, Ausbildungsbehelf, Ziff. 1.3 und Ziff. 6.2 des Konzeptes Bevölkerungsschutz AR 2004
+[^9]: Art. 28 ff. Gemeindegesetz (bGS 151.11)
+[^10]: Verordnung über die Requisition (SR 519.7)
+[^11]: Polizeigesetz (bGS 521.1); Feuerschutzgesetz (bGS 861.0); Zivilschutzgesetz (bGS 511.2)
+[^12]: bGS 511.1 (lf. Nr. 114)
+[^13]: bGS 511.0 (lf. Nr. 857)
+[^14]: Die Referendumsfrist ist am 16. November 2004 unbenutzt abgelaufen (Abl. 2004, S. 979).
+[^15]: 1. Januar 2005 (RRB vom 23. November 2004; Abl. 2004, S. 979)
