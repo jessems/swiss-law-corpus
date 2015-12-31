@@ -3,221 +3,127 @@ jurisdiction: "ZG"
 number: "826.192"
 title: "Gebührentarif für die Benützung des Rettungsdienstes"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/113801/de"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.192/versions/1493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20979"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Zug
 
 826.192
 
 Gebührentarif für die Benützung des Rettungsdienstes
-Vom 17. Oktober 1995 (Stand 1. September 2004)
+
+Vom 17. Oktober 1995 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 34 des Gesetzes über das Gesundheitswesen vom 21. Mai
-19701) und Ziff. 116 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März
-19742),
+
+gestützt auf § 34 des Gesetzes über das Gesundheitswesen vom 21. Mai 1970[^1] und Ziff. 116 des Kantonsratsbeschlusses über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11. März 1974[^2],
+
 beschliesst:
-§ 1*
-Einsätze des Rettungsdienstes innerhalb des Kantonsgebietes
-1
-Für den Transport einer Einzelperson stellt der Rettungsdienst folgende
-Tarife in Rechnung:
-1.
-Grundtaxe (Teilpauschale, mit der die erste Arbeitsstunde der Normalbesatzung, die Einsatzdisposition, die Infrastrukturkosten und die Pikettstellungen abgegolten wird): Fr. 250.–
-2.
-Pauschalzuschlag für Notfalleinsätze: Fr. 150.–
-3.
-a) Pauschalzuschlag für Nacht- (19.00–07.00), Sonn- oder Feiertagseinsätze (00.00–24.00): Fr. 100.–. Der Nacht- bzw. Sonnund Feiertagszuschlag gilt unter Vorbehalt von Bst. b für Einsätze, die in der erwähnten Zeitperiode begonnen werden oder enden.
-b) Pauschalzuschlag für Nachteinsätze an Sonn- und Feiertagen:
-Fr. 150.–. Der Zuschlag gilt bei allen Einsätzen, die sowohl die
-Kriterien für den Nacht- als auch für den Sonn- und Feiertagszuschlag erfüllen.
-4.
-Zuschlag für Einsätze, die länger als 1 Stunde dauern, pro Mitarbeiterin bzw. Mitarbeiter und angebrochene 15 Minuten: Fr. 25.–
-5.
-Pauschalzuschlag für den Einsatz des Notfall-Einsatzfahrzeuges:
-Fr. 300.–
-1)
-2)
 
-BGS 821.1
-BGS 641.1
+###### § 1 \* Einsätze des Rettungsdienstes \*
+
+<sup>1</sup> Für den Einsatz zu Gunsten einer Einzelperson stellt der Rettungsdienst folgende Positionen in Rechnung: \*
+
+- 1. \* Grundtaxe: Fr. 250.–. Mit der Grundtaxe werden die erste Arbeitsstunde der Besatzung, die Einsatzdisposition, die Infrastrukturkosten und die Pikettstellung abgegolten.
+- 2. \* Grundtaxe für Notfalleinsätze: Fr. 500.–. Als Notfall gelten Einsätze, die nach Eingang des Auftrags (Alarmierung) innerhalb einer Stunde stattfinden müssen.
+- 3.
+  -  Pauschalzuschlag für Nacht- (20.00–06.00), Sonn- oder Feiertagseinsätze (00.00–24.00) Fr. 100.–. Der Nacht- bzw. Sonn- und Feiertagszuschlag gilt unter Vorbehalt von Bst. b) für Einsätze, die in der erwähnten Zeitperiode begonnen werden oder enden.
+  -  Pauschalzuschlag für Nachteinsätze an Sonn- und Feiertagen: Fr. 150.–. Der Zuschlag gilt bei allen Einsätzen, die sowohl die Kriterien für den Nacht- als auch für den Sonn- und Feiertagszuschlag erfüllen.
+- 4. \* Zuschlag für Einsätze, die länger als 1 Stunde dauern, pro Besatzungsmitglied und angebrochene 15 Minuten: Fr. 35.–.
+- 5. \* Pauschalzuschlag für den Einsatz des Notfall-Einsatzfahrzeuges: Fr. 500.–.
+- 6. \* Preis pro gefahrenen Kilometer: Fr. 3.–.
+
+<sup>1a</sup> Für Zusatzaufwendungen wie spezifisches Material, das für rettungsdienstliche Behandlungen benötigt wird, für die Reinigung und Administration sowie weitere Leistungen werden fallweise zusätzliche Pauschalen in Rechnung gestellt. Diese Pauschalen werden von der Gesundheitsdirektion festgelegt. \*
+
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+
+<sup>2</sup> Wenn gleichzeitig mehrere Personen im gleichen Fahrzeug transportiert werden, kommt bei Abs. 1 Ziff. 1-6 ein Tarifansatz von 75 % pro Person zur Anwendung. Die Kosten gemäss Absätzen 4 und 5 werden anteilsmässig in Rechnung gestellt. Zusatzaufwendungen gemäss § 1 Abs. 1a werden je nach bezogener Leistung verrechnet. \*
+
+<sup>3</sup> Für den Transport von Material und Organen gilt der Normaltarif.
+
+<sup>4</sup> Gebühren für Bahnverlad, Fähren- oder Tunnelbenützung: effektive Kosten. \*
+
+<sup>5</sup> Unterkunft und Verpflegung der Besatzung bei Einsätzen, die länger als 5 Stunden dauern: gemäss kantonaler Personalverordnung. \*
+
+###### § 2 \* …
+
+###### § 3 Einsätze im Ausland
+
+<sup>1</sup> Es werden die Tarife gemäss § 1 erhoben und es sind die effektiven Auslagen der Besatzung zu übernehmen. \*
+
+<sup>2</sup> Es wird ein Kostenvorschuss verlangt.
+
+###### § 4 Besondere Bestimmungen
+
+<sup>1</sup> Die Anwendung der Tarifpositionen in speziellen Fällen ist Sache der Gesundheitsdirektion. \*
+
+###### § 5 Inkrafttreten
+
+<sup>1</sup> Dieser Gebührentarif ersetzt den Gebührentarif für die Benützung des Rettungsdienstes vom 14. November 1994[^3] und tritt per 1. Januar 1996 in Kraft. Er ist im Amtsblatt zu veröffentlichen.
 
 GS 25, 165
 
-1
+# Änderungstabelle - Nach Beschluss
 
-826.192
-1a
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 17.10.1995 | 01.01.1996 | Erlass | Erstfassung | GS 25, 165 |
+| 22.12.1998 | 01.01.1999 | § 4 Abs. 1 | geändert | GS 26, 191 |
+| 29.06.2004 | 01.09.2004 | § 1 | totalrevidiert | GS 28, 133 |
+| 29.06.2004 | 01.09.2004 | § 2 Abs. 1, 1. | geändert | GS 28, 133 |
+| 25.08.2015 | 01.01.2016 | § 1 | Titel geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1, 1. | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1, 2. | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1, 3., a) | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1, 4. | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1, 5. | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1, 6. | eingefügt | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1a | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1a, a) | aufgehoben | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1a, b) | aufgehoben | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1a, c) | aufgehoben | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1a, d) | aufgehoben | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 1a, e) | aufgehoben | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 2 | geändert | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 4 | eingefügt | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 1 Abs. 5 | eingefügt | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 2 | aufgehoben | GS 2015/055 |
+| 25.08.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015/055 |
 
-Für Zusatzaufwendungen wie Material, Administration, Reinigung werden fallweise zusätzlich folgende Pauschalen in Rechnung gestellt:
-a) für Versorgungs-Pakete
-aa) Blutdruck: inbegriffen
-ab) Pulsoxymeter: inbegriffen
-ac) EKG: Fr. 30.–
-ad) Sauerstoff bis 5 l/min: Fr. 25.–
-ae) Sauerstoff ab 6 l/min: Fr. 40.–
-af) Infusion mit iv-Zugang: Fr. 50.–
-ag) Intubation mit CO2 Endexsp. Messung: Fr. 80.–
-ah) Medikamentengabe (bis 2 Medikamente): Fr. 15.–
-ai) Medikamentengabe (ab 3 Medikamente): Fr. 40.–
-aj) Wundversorgung klein: Fr. 10.–
-ak) Wundversorgung gross: Fr. 30.–
-b) für Behandlungs-Pakete (nicht mit Bst. a kombinierbar)
-ba) Polytrauma ohne Intubation: Fr. 300.–
-bb) Polytrauma mit Intubation: Fr. 400.–
-bc) Reanimation normaler Aufwand: Fr. 300.–
-bd) Reanimation grosser Aufwand: Fr. 400.–
-c) Materialsets und Spezialmedikamente
-ca) Halskragen: Fr. 25.–
-cb) Infusionsflüssigkeit: Fr. 15.–
-cc) Kältebeutel: Fr. 6.–
-cd) Thoraxdrainageset: Fr. 150.–
-ce) Blutzucker-Test: Fr. 10.–
-cf) Verbrennungsset (Gel, pro Set): Fr. 60.–
-cg) Solu Medrol Stechampulle 2 g: Fr. 300.–
-ch) Stimulationselektroden für Defibrillator: Fr. 65.–
-ci) Geburtshilfeset: Fr. 30.–
-cj) Intraossäre Nadel (Set): Fr. 65.–
-ck) Quicktrach: Fr. 200.–
-cl) ReplantatVersorgungsSet Hand: Fr. 50.–
-cm) ReplantatVersorgungsSet Arm: Fr. 65.–
-cn) ReplantatVersorgungsSet Bein: Fr. 95.–
-co) Schutzset infektiöse Krankheiten: Fr. 150.–
-cp) Maschinelle Beatmung inkl. Retablierung: Fr. 60.–
-cq) Perfusorbenützung inkl. Retablierung, pro Gerät: Fr. 30.–
-cr) Laryngstubus: Fr. 75.–
-cs) Orion Rettungsdecke: Fr. 60.–
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.10.1995 | 01.01.1996 | Erstfassung | GS 25, 165 |
+| § 1 | 29.06.2004 | 01.09.2004 | totalrevidiert | GS 28, 133 |
+| § 1 | 25.08.2015 | 01.01.2016 | Titel geändert | GS 2015/055 |
+| § 1 Abs. 1 | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1, 1. | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1, 2. | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1, 3., a) | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1, 4. | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1, 5. | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1, 6. | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015/055 |
+| § 1 Abs. 1a | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 1a, a) | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
+| § 1 Abs. 1a, b) | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
+| § 1 Abs. 1a, c) | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
+| § 1 Abs. 1a, d) | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
+| § 1 Abs. 1a, e) | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
+| § 1 Abs. 2 | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 1 Abs. 4 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015/055 |
+| § 1 Abs. 5 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015/055 |
+| § 2 | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
+| § 2 Abs. 1, 1. | 29.06.2004 | 01.09.2004 | geändert | GS 28, 133 |
+| § 3 Abs. 1 | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
+| § 4 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 
-826.192
-d)
-
-für Administration
-da) Administration / Wäsche / Reinigung (falls keine medizinische
-Behandlung): Fr. 18.–
-db) Administration / Wäsche / Reinigung mittel: Fr. 25.–
-dc) Administration / Wäsche / Reinigung gross: Fr. 75.–
-e) weitere, nicht namentlich aufgeführte Leistungen: Fr. 10.– bis
-Fr. 150.–
-2
-Wenn gleichzeitig mehrere Personen im gleichen Fahrzeug transportiert
-werden, kommt bei Abs. 1 Ziff. 1–5 sowie § 2 Ziff. 1 ein Tarifansatz von
-75 % pro Person zur Anwendung. Zusatzaufwendungen gemäss § 1 Abs. 1a
-werden je nach bezogener Leistung verrechnet. Die Kosten für Unterkunft
-und Verpflegung gemäss § 2 Ziff. 3 werden anteilmässig aufgeteilt.
-3
-Für den Transport von Material und Organen gilt der Normaltarif.
-§ 2
-Einsätze des Rettungsdienstes ausserhalb des Kantonsgebietes
-1
-Es gelten die Ansätze gemäss § 1 mit folgenden Zuschlägen:
-1. * pro gefahrenen Kilometer
-a) bis 100 km: Fr. 4.50
-b) 101 bis 200 km: Fr. 4.–
-c) über 200 km: Fr. 3.50
-2
-Gebühren für Bahnverlad, Fähren- oder Tunnelbenützung: effektive
-Kosten
-3
-Unterkunft und Verpflegung der Mannschaft bei Einsätzen, die länger als 5
-Stunden dauern: gemäss kantonaler Personalverordnung
-§ 3
-Einsätze im Ausland
-1
-Es werden die Tarife gemäss § 2 (Einsätze ausserhalb des Kantonsgebietes) erhoben, und es sind die effektiven Auslagen der Mannschaft zu übernehmen.
-2
-Es wird ein Kostenvorschuss verlangt.
-§ 4
-Besondere Bestimmungen
-1
-Die Anwendung der Tarifpositionen in speziellen Fällen ist Sache der Gesundheitsdirektion. *
-
-3
-
-826.192
-§ 5
-Inkrafttreten
-1
-Dieser Gebührentarif ersetzt den Gebührentarif für die Benützung des Rettungsdienstes vom 14. November 19941) und tritt per 1. Januar 1996 in
-Kraft. Er ist im Amtsblatt zu veröffentlichen.
-
-1)
-
-4
-
-GS 24, 519
-
-826.192
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.10.1995
-22.12.1998
-29.06.2004
-29.06.2004
-
-Inkrafttreten
-01.01.1996
-01.01.1999
-01.09.2004
-01.09.2004
-
-Element
-Erlass
-§ 4 Abs. 1
-§1
-§ 2 Abs. 1, 1.
-
-Änderung
-Erstfassung
-geändert
-totalrevidiert
-geändert
-
-GS Fundstelle
-GS 25, 165
-GS 26, 191
-GS 28, 133
-GS 28, 133
-
-5
-
-826.192
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§1
-§ 2 Abs. 1, 1.
-§ 4 Abs. 1
-
-6
-
-Beschluss
-17.10.1995
-29.06.2004
-29.06.2004
-22.12.1998
-
-Inkrafttreten
-01.01.1996
-01.09.2004
-01.09.2004
-01.01.1999
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-
-GS Fundstelle
-GS 25, 165
-GS 28, 133
-GS 28, 133
-GS 26, 191
+[^1]: BGS 821.1
+[^2]: BGS 641.1
+[^3]: GS 24, 519
