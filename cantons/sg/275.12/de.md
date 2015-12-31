@@ -1,192 +1,291 @@
 ---
 jurisdiction: "SG"
 number: "275.12"
-title: "Verordnung über Staatsbeiträge an Massnahmen der Denkmalpflege"
+title: "Verordnung über Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/275.12/versions/1399/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/275.12/versions/2039/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16615"
 format: "lexwork"
 ---
 
 275.12
 
-Verordnung<br>über Staatsbeiträge an Massnahmen der Denkmalpflege
+Verordnung<br>über Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter
 
-vom 02.05.2001 (Stand 01.07.2001)
+(VKG)
+
+vom 15.12.2015 (Stand 01.01.2016)
 
 Die Regierung des Kantons St.Gallen
 
 erlässt
 
-in Ausführung von Art. 2 Abs. 1 lit. b des Kulturförderungsgesetzes vom 9. November 1995[^1]
+in Ausführung von Art. 2 Abs. 1 Bst. b des Kulturförderungsgesetzes vom 9. November 1995[^1]
 
 als Verordnung:[^2]
 
-# (1.) I. Beiträge
+# (1.1.) I. Allgemeine Bestimmungen
 
-###### Art. 1 Grundsatz
+###### Art. 1 Zweck
 
-<sup>1</sup> Der Staat kann an die Kosten der Erhaltung und Instandstellung folgender Schutzgegenstände Beiträge gewähren:
+<sup>1</sup> Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter bezwecken:
 
-- a) bedeutende Ortsbilder, geschichtliche Stätten und Kulturdenkmäler;[^3]
-- b) künstlerisch oder geschichtlich wertvolle Bauten oder Bauteile.[^4]
+- a) die Erhaltung und Überlieferung des baulichen und archäologischen kulturellen Erbes;
+- b) die Pflege und den Fortbestand des baulichen kulturellen Erbes unter Berücksichtigung einer angemessenen Nutzung;
+- c) die Milderung erhöhter Belastungen, die Eigentümerinnen und Eigentümer von schützenswerten Kulturgütern aufgrund von Schutzmassnahmen und denkmalpflegerischen Auflagen zu tragen haben.
 
-<sup>2</sup> Staatsbeiträge können auch für Zugehör und Fahrnis ausgerichtet werden, die in einem engen Zusammenhang zum Schutzgegenstand stehen.
+###### Art. 2 Schützenswerte Kulturgüter a) Begriff
 
-###### Art. 2 Ausnahme
+<sup>1</sup> Als schützenswerte Kulturgüter nach diesem Erlass gelten:
 
-<sup>1</sup> Der Staat kann den Erwerb eines Schutzgegenstandes nach Art. 1 dieser Verordnung mit Beiträgen unterstützen, wenn:
+- a) Baudenkmäler: herausragende bauliche Objekte und Ensembles von besonderem kulturellem Zeugniswert wie Ortsbilder, Baugruppen, Bauten und Bauteile, Anlagen sowie deren Umgebung, feste Ausstattungen und Zugehör;
+- b) archäologische Denkmäler: ortsfeste archäologische und geschichtliche Stätten von besonderem kulturellem Zeugniswert.
 
-- a) dieser besonders wertvoll ist;
-- b) dessen Erhaltung ohne Erwerb erheblich gefährdet wäre;
-- c) dieser öffentlichen Zwecken dient.
+###### Art. 3 b) Einstufung 1. Grundsatz
 
-<sup>2</sup> In besonderen Fällen können Staatsbeiträge für Rekonstruktionen nach einem historischen Vorbild und für die Einfügung von Neubauten in ein geschütztes Ortsbild oder in die unmittelbare Umgebung von Schutzgegenständen gewährt werden, wenn diese aussergewöhnlich hohe Kosten verursacht.
+<sup>1</sup> Als schützenswerte Kulturgüter von kantonaler oder nationaler Bedeutung nach diesem Erlass gelten Objekte, die:
 
-###### Art. 3 Empfängerin oder Empfänger
+- a) in einem zwischen dem Kanton und der jeweils betroffenen politischen Gemeinden vereinbarten Inventar als Kulturgüter von kantonaler oder nationaler Bedeutung bezeichnet sind;
+- b) vom Kanton im Rahmen eines Beitragsgesuchs als Objekte von kantonaler oder nationaler Bedeutung anerkannt werden.
 
-<sup>1</sup> Die Beiträge werden der Eigentümerin oder dem Eigentümer oder der Erwerberin oder dem Erwerber des Schutzgegenstandes ausgerichtet.
+###### Art. 4 2. Bezeichnung durch Vereinbarung
 
-###### Art. 4 Kostenteilung
+<sup>1</sup> Das Amt für Kultur kann als Grundlage für die Ausrichtung von Kantonsbeiträgen mit politischen Gemeinden Inventare vereinbaren, die für das betreffende Gemeindegebiet die schützenswerten Kulturgüter von kantonaler und nationaler Bedeutung erfassen und bezeichnen.
 
-<sup>1</sup> Staatsbeiträge werden in der Regel nur ausgerichtet, wenn die politische Gemeinde, auf deren Gebiet sich der Schutzgegenstand befindet, und bei Sakralbauten zusätzlich der betreffende Konfessionsteil wenigstens einen gleich hohen Beitrag leisten.[^5]
+###### Art. 5 3. Anerkennung im Einzelfall
 
-###### Art. 5 Beitragsberechtigte Kosten a) Definition
+<sup>1</sup> Die für die Beitragszusicherung zuständige Stelle kann Objekte bei Vorliegen eines Beitragsgesuchs nach Anhörung der politischen Gemeinde, auf deren Gebiet sich das Objekt befindet, als schützenswertes Kulturgut von kantonaler oder nationaler Bedeutung anerkennen, wenn:
 
-<sup>1</sup> Beitragsberechtigt sind die Kosten, die für die fachgerechte und zweckmässige Erhaltung und Instandstellung des Schutzgegenstandes oder für dessen Erwerb erforderlich sind.
+- a) für das betreffende Gemeindegebiet noch kein Inventar nach Art. 4 dieses Erlasses vereinbart wurde oder
+- b) es sich um ein in seinem kulturellen Zeugniswert bisher nicht bekanntes Objekt handelt (Entdeckung).
 
-###### Art. 6 b) Abzüge
+###### Art. 6 Zuständige Stelle
 
-<sup>1</sup> Von den beitragsberechtigten Kosten können abgezogen werden:
+<sup>1</sup> Die kantonale Fachstelle für Denkmalpflege ist zuständige Stelle nach diesem Erlass. Sie vollzieht diesen Erlass, wenn nichts anderes bestimmt ist.
 
-- a) die durch vernachlässigten Unterhalt verursachten Kosten;
-- b) für den Schutzgegenstand zusätzlich ausgerichtete Leistungen, insbesondere zur Verbesserung der Wohnverhältnisse und der Versicherungsleistungen.
+<sup>2</sup> Sie berät gesuchstellende Personen unentgeltlich.
 
-###### Art. 7 Beitragssätze a) Grundsatz
+# (1.2.) II. Kantonsbeiträge
 
-<sup>1</sup> Der Staatsbeitrag wird als Prozentsatz der beitragsberechtigten Kosten berechnet.
+###### Art. 7 Beitragszweck
 
-<sup>2</sup> Der Staatsbeitrag sowie die Beiträge der politischen Gemeinde und des betreffenden Konfessionsteils[^6] betragen zusammen:
+<sup>1</sup> Kantonsbeiträge können insbesondere ausgerichtet werden für:
 
-- a) bei Unterhalts- und Instandstellungsarbeiten sowie Massnahmen nach Art. 2 Abs. 2 dieser Verordnung:
-  -  35 Prozent bei Objekten von kantonaler und nationaler Bedeutung;
-  -  25 Prozent bei Objekten von regionaler Bedeutung;
-  -  15 Prozent bei Objekten von lokaler Bedeutung;
-- b) beim Erwerb eines Schutzgegenstandes: 15 bis 35 Prozent.
+- a) die Kosten der Erhaltung und Instandstellung von Baudenkmälern von kantonaler oder nationaler Bedeutung;
+- b) die Kosten der Durchführung von Architekturwettbewerben und Planungen von Neubau-, Erneuerungs- oder Umnutzungsprojekten, wenn diese:
+  -  Baudenkmäler von kantonaler oder nationaler Bedeutung oder deren unmittelbare Umgebung betreffen;
+  -  den kulturellen Zeugniswert der betroffenen Baudenkmäler berücksichtigen;
+- c) den Erwerb schützenswerter Kulturgüter von kantonaler oder nationaler Bedeutung, wenn deren Erhaltung anders als durch Kauf nicht möglich ist;
+- d) die Kosten der Inventarisierung schützenswerter Kulturgüter.
 
-###### Art. 8 b) Ausnahme
+<sup>2</sup> Ausgeschlossen sind Beiträge an:
 
-<sup>1</sup> Zur Vermeidung von Härtefällen oder zur Berücksichtigung von besonderen Umständen können die Beitragssätze erhöht werden.
+- a) die Erhaltung und Instandstellung von Objekten im Eigentum des Kantons oder einer politischen Gemeinde;
+- b) Massnahmen, die ausschliesslich Objekte von lokaler Bedeutung betreffen.
 
-<sup>2</sup> Besondere Umstände liegen vor, wenn die Empfängerin oder der Empfänger den Schutzgegenstand nicht oder nur in erheblich beschränktem Umfang nutzen kann, insbesondere bei:
+###### Art. 8 Voraussetzungen für die Ausrichtung von Kantonsbeiträgen a) Allgemein
 
-- a) Burgruinen;
-- b) künstlerisch wertvollen und teuren Bestandteilen, wenn diese für den Wert des Schutzgegenstandes wesentlich sind.
+<sup>1</sup> Die Zusicherung eines Kantonsbeitrags, ausgenommen Beiträge an Inventarisierungen, setzt voraus, dass:
 
-###### Art. 9 Auflagen und Bedingungen
+- a) das Objekt nach Art. 3 dieses Erlasses als schützenswertes Kulturgut von kantonaler oder nationaler Bedeutung gilt;
+- b) bei Sakralbauten der betreffende Konfessionsteil wenigstens einen halb so hohen Beitrag wie der Kanton leistet;
+- c) das Beitragsgesuch vollständig vor Beginn der Arbeiten bei der zuständigen Stelle eingereicht wird;
+- d) die Arbeiten fachgerecht nach anerkannten Grundsätzen ausgeführt und durch die zuständige Stelle begleitet werden.
 
-<sup>1</sup> In der Beitragszusicherung kann mit Auflagen und Bedingungen insbesondere festgelegt werden, dass:
+###### Art. 9 b) an die Erhaltung und Instandstellung oder an den Erwerb
+
+<sup>1</sup> Die Zusicherung eines Beitrags von Fr. 20 000.– oder höher an die Erhaltung und Instandstellung oder an den Erwerb schützenswerter Kulturgüter setzt in Ergänzung zu Art. 8 dieses Erlasses voraus, dass:
+
+- a) die jeweilige Grundeigentümerin oder der jeweilige Grundeigentümer verpflichtet wird:
+  -  das Objekt sowie die im Eigentum der Empfängerin oder des Empfängers stehende Umgebung des Objekts in einem dem Beitragszweck entsprechenden Zustand zu erhalten;
+  -  Änderungen des Zustands nur mit Zustimmung der zuständigen Stelle vorzunehmen;
+  -  den Zutritt zur Überwachung des Zustands durch die zuständige Stelle zu dulden;
+  -  der zuständigen Stelle Handänderungen oder andere rechtliche Veränderungen unverzüglich zu melden;
+- b) die Eigentumsbeschränkungen nach Bst. a dieser Bestimmung im Grundbuch angemerkt werden.
+
+###### Art. 10 c) an Inventarisierungen
+
+<sup>1</sup> Die Ausrichtung eines Kantonsbeitrags an Inventarisierungen schützenswerter Kulturgüter setzt voraus, dass:
+
+- a) das Beitragsgesuch vollständig vor Beginn der Arbeiten bei der zuständigen Stelle eingereicht wird;
+- b) die Arbeiten fachgerecht nach anerkannten Grundsätzen ausgeführt und durch die zuständige Stelle begleitet werden.
+
+<sup>2</sup> Die Ausrichtung eines Beitrags an Inventarisierungen schützenswerter Kulturgüter durch politische Gemeinden setzt zudem voraus, dass das Inventar bezüglich der Objekte von kantonaler und nationaler Bedeutung vollständig und nachvollziehbar ist.
+
+###### Art. 11 Beitragsempfängerin oder -empfänger
+
+<sup>1</sup> Beiträge können ausgerichtet werden an:
+
+- a) die Eigentümerin oder den Eigentümer des Objekts bei Erhaltungs- und Instandstellungsmassnahmen;
+- b) die Veranstalterin oder den Veranstalter bei Architekturwettbewerben und Planungen;
+- c) die Erwerberin oder den Erwerber beim Kauf eines Objekts;
+- d) die für die Erstellung des Inventars verantwortliche Organisation bei der Inventarisierung schützenswerter Kulturgüter.
+
+###### Art. 12 Anrechenbare Kosten bei Erhaltung und Instandstellung
+
+<sup>1</sup> Anrechenbar sind die Kosten der Massnahmen, die für die fachgerechte und zweckmässige Erhaltung und Instandstellung des Baudenkmals erforderlich sind. Von den anrechenbaren Kosten können die durch vernachlässigten Unterhalt verursachten Kosten abgezogen werden.
+
+<sup>2</sup> Die zuständige Stelle legt für die einzelnen Arbeitsgattungen Norm-Prozentsätze zur Ermittlung der anrechenbaren Kosten fest. Die Norm-Prozentsätze werden publiziert.
+
+<sup>3</sup> Von den Norm-Prozentsätzen kann im Einzelfall abgewichen werden, wenn:
+
+- a) die Massnahmen den als üblich angenommenen Umfang massgeblich über- oder unterschreiten;
+- b) die Anforderungen an eine fachgerechte und wirtschaftliche Ausführung einzelner baulicher Massnahmen nicht oder nicht genügend erfüllt sind.
+
+###### Art. 13 Beitragssätze a) Erhaltung und Instandstellung
+
+<sup>1</sup> Der Kantonsbeitrag an Erhaltungs- und Instandstellungsmassnahmen wird in Prozent der anrechenbaren Kosten berechnet.
+
+<sup>2</sup> Der Kantonsbeitrag beträgt:
+
+- a) 40 bis 60 Prozent bei Einzelobjekten von kantonaler oder nationaler Bedeutung;
+- b) 40 bis 50 Prozent bei Ensembles und Ortsbildern von kantonaler Bedeutung;
+- c) 40 bis 60 Prozent bei Ensembles und Ortsbildern von nationaler Bedeutung.
+
+<sup>3</sup> Der konkrete Beitragssatz wird im Einzelfall durch die zuständige Stelle nach dem kulturellen Zeugniswert des Objekts, dem Nutzen der Massnahme und der Finanzkraft der Gesuchstellerin oder des Gesuchstellers festgelegt. Bei Sakralbauten wird der Beitrag des betreffenden Konfessionsteils an den Kantonsbeitrag angerechnet.
+
+###### Art. 14 b) Architekturwettbewerbe und Planungen
+
+<sup>1</sup> Der Kantonsbeitrag an Architekturwettbewerbe und Planungen wird von der zuständigen Stelle im Einzelfall nach der Bedeutung des betroffenen Baudenkmals oder der betroffenen Baudenkmäler sowie aufgrund des öffentlichen Interesses am Wettbewerb oder der Planung festgelegt.
+
+###### Art. 15 c) Erwerb
+
+<sup>1</sup> Der Kantonsbeitrag beträgt beim Erwerb von schützenswerten Objekten und Grundstücken 10 bis 50 Prozent der für den Erwerb anfallenden Kosten.
+
+<sup>2</sup> Der konkrete Prozentsatz wird im Einzelfall durch die zuständige Stelle aufgrund der Bedeutung des Objekts, des öffentlichen Interesses am Erwerb sowie aufgrund der Beteiligung Dritter festgelegt.
+
+###### Art. 16 d) Inventarisierung
+
+<sup>1</sup> Der Kantonsbeitrag beträgt bei Inventarisierungen zwischen 30 bis 50 Prozent der Gesamtkosten. Die zuständige Stelle legt die Kriterien fest, nach denen die Beiträge im Einzelfall abgestuft werden.
+
+<sup>2</sup> Die zuständige Stelle und die für die Erstellung des Inventars verantwortliche Organisation regeln durch Vereinbarung insbesondere die Leistungen des Kantons und der Organisation sowie das Verfahren und den Ablauf der Inventarisierung.
+
+###### Art. 17 e) Beitragserhöhung in besonderen Fällen
+
+<sup>1</sup> Der Kantonsbeitrag kann ausnahmsweise bis auf 100 Prozent der Gesamtkosten erhöht werden, wenn:
+
+- a) unerlässliche Massnahmen für den Erhalt und die Pflege eines schützenwerten Kulturguts trotz angemessenen Bemühungen nicht finanziert werden können;
+- b) die Empfängerin oder der Empfänger das schützenswerte Kulturgut nicht oder nur in erheblich beschränktem Umfang nutzen kann;
+- c) ein schützenswertes Kulturgut besonders gefährdet ist;
+- d) besonders aufwändige Arbeiten zur Erreichung des Beitragszwecks erforderlich sind.
+
+###### Art. 18 f) Bundesbeiträge
+
+<sup>1</sup> Wird ein Bundesbeitrag ausgerichtet, kann der Kantonsbeitrag:
+
+- a) gemindert werden, wenn dies zur Erzielung einer angemessenen Gesamtbeitragshöhe nötig ist;
+- b) erhöht werden, wenn die Auflagen und Bedingungen des Bundes betreffend Kostenbeteiligung des Kantons dies verlangen.
+
+###### Art. 19 Auflagen und Bedingungen
+
+<sup>1</sup> In der Zusicherung eines Kantonsbeitrags kann mit Auflagen und Bedingungen insbesondere festgelegt werden, dass:
 
 - a) die für die subventionierte Massnahme notwendigen Untersuchungen vorgenommen werden;
 - b) eine Abschlussdokumentation erstellt wird;
-- c) das Objekt unter Schutz gestellt wird;
-- d) das Objekt in einem den Schutzbestimmungen entsprechenden Zustand erhalten wird;
-- e) das Objekt in einem mit seiner Zweckbestimmung vereinbarten Mass zugänglich gemacht wird;
-- f) die Zugehörigkeit von Zugehör und Fahrnis zu einem Schutzgegenstand rechtlich sichergestellt wird;
-- g) die Eigentumsbeschränkungen, die an die Gewährung von Staatsbeiträgen geknüpft werden, im Grundbuch angemerkt werden.[^7]
+- c) das Objekt gemäss kantonalem Bau- und Planungsrecht eigentümerverbindlich unter Schutz gestellt wird;
+- d) das Objekt in einem dem Beitragszweck entsprechenden Zustand erhalten wird und Änderungen des Zustandes nur mit Zustimmung der zuständigen Stelle vorgenommen werden;
+- e) der Zutritt zur Überwachung des Zustands durch die zuständige Stelle geduldet wird;
+- f) der zuständigen Stelle Handänderungen oder andere rechtliche Veränderungen unverzüglich gemeldet werden;
+- g) das Objekt in einem mit seiner Zweckbestimmung vereinbaren Mass öffentlich zugänglich gemacht wird;
+- h) die Zugehörigkeit von Zugehör und Fahrnis zum schützenswerten Kulturgut rechtlich sichergestellt wird;
+- i) die Eigentumsbeschränkungen, die an die Gewährung von Kantonsbeiträgen geknüpft werden, im Grundbuch angemerkt werden.
 
-###### Art. 10 Mitwirkung des Bundes
+# (3.) III. Zuständigkeiten und Verfahren
 
-<sup>1</sup> Leistet der Bund einen Beitrag nach der eidgenössischen Gesetzgebung über Heimatschutz- und Denkmalpflege[^8], kann von den Beitragssätzen nach Art. 7 dieser Verordnung zur Erzielung eines angemessenen Gesamtbeitrags abgewichen werden.
+###### Art. 20 Geltungsbereich
 
-# (2.) II. Zuständigkeit und Verfahren
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für Gesuche um Kantonsbeiträge an Erhaltungs- und Instandstellungsmassnahmen.
 
-###### Art. 11 Zuständigkeit
+<sup>2</sup> Für Gesuche um Kantonsbeiträge an andere Massnahmen werden sie sachgemäss angewendet.
 
-<sup>1</sup> Die kantonale Fachstelle für Denkmalpflege vollzieht diese Verordnung, soweit nichts anderes bestimmt ist.
+###### Art. 21 Beitragsgesuch a) Einreichung
 
-<sup>2</sup> Sie berät die gesuchstellende Person.
+<sup>1</sup> Das Beitragsgesuch wird vor Beginn der Arbeiten zusammen mit den erforderlichen Unterlagen der zuständigen Stelle eingereicht. Diese informiert die zuständige Gemeindebehörde über den Eingang des Gesuchs.
 
-###### Art. 12 Beitragsgesuch a) Einreichung
-
-<sup>1</sup> Das Beitragsgesuch wird vor Beginn der Arbeiten zusammen mit den erforderlichen Unterlagen der zuständigen Gemeindebehörde zuhanden der kantonalen Fachstelle für Denkmalpflege eingereicht.
-
-###### Art. 13 b) zeitliche Bestimmungen
+###### Art. 22 b) zeitliche Bestimmungen
 
 <sup>1</sup> Auf Gesuche, die erst nach Beginn der Arbeiten eingereicht werden, wird nicht eingetreten.
 
-<sup>2</sup> Werden die Arbeiten während der Hängigkeit des Gesuches begonnen, hat dies in der Regel die Abweisung des Gesuches zur Folge.
+<sup>2</sup> Werden die Arbeiten während der Hängigkeit des Gesuchs begonnen, hat dies in der Regel die Abweisung des Gesuchs zur Folge.
 
-<sup>3</sup> Die kantonale Fachstelle für Denkmalpflege kann auf begründetes Gesuch hin in dringlichen Fällen den vorzeitigen Baubeginn bewilligen, wenn der Beitragszweck nicht gefährdet wird.
+<sup>3</sup> Die zuständige Stelle kann auf begründetes Gesuch hin den vorzeitigen Baubeginn bewilligen, wenn der Beitragszweck nicht gefährdet wird.
 
-###### Art. 14 c) Prüfung und Koordination
+###### Art. 23 c) Prüfung und Entscheid
 
-<sup>1</sup> Die kantonale Fachstelle für Denkmalpflege prüft das Gesuch und leitet es, sofern sie nicht selber entscheidet, innert nützlicher Frist mit einem Antrag den für den Beitragsentscheid zuständigen Stellen weiter.
+<sup>1</sup> Die zuständige Stelle prüft das Gesuch für Beiträge an Massnahmen, die Objekte von kantonaler sowie nationaler Bedeutung betreffen.
 
-<sup>2</sup> Sie koordiniert das Beitragsverfahren zwischen Bund, Kanton und Gemeinde.
+<sup>2</sup> Wenn für das Gemeindegebiet, auf dem sich das Objekt befindet, noch kein Inventar nach Art. 4 dieses Erlasses vereinbart wurde oder es sich um ein in seinem kulturellen Zeugniswert bisher nicht bekanntes Objekt nach Art. 5 Bst. b dieses Erlasses handelt, entscheidet die zuständige Stelle vorgängig über die Anerkennung des betroffenen Objekts als schützenswertes Kulturgut von kantonaler oder nationaler Bedeutung.
 
-###### Art. 15 Informationspflicht
+<sup>3</sup> Unter Vorbehalt der besonderen Gesetzgebung entscheidet die zuständige Stelle nach der Prüfung des Gesuchs über die Beitragsausrichtung.
 
-<sup>1</sup> Die Empfängerin oder der Empfänger meldet den Beginn, wesentliche Zwischenstadien und das Ende der Arbeiten sowie Projekt- und Kostenänderungen unverzüglich der zuständigen Gemeindebehörde zuhanden der kantonalen Fachstelle für Denkmalpflege.
+###### Art. 24 d) Weiterleitung, Information und Koordination
 
-###### Art. 16 Kontrolle
+<sup>1</sup> Die zuständige Stelle leitet Gesuche, über die sie nicht selbst entscheidet, innert nützlicher Frist weiter an:
 
-<sup>1</sup> Die kantonale Fachstelle für Denkmalpflege überwacht die dem Schutzzweck entsprechende Ausführung der subventionierten Massnahmen sowie die Einhaltung der Auflagen und Bedingungen.
+- a) die für den Beitragsentscheid zuständige Stelle des Kantons mit einem Antrag;
+- b) die zuständige Gemeindebehörde.
 
-###### Art. 17 Mehrkosten
+<sup>2</sup> Sie informiert die politische Gemeinde, auf deren Gebiet sich das Objekt befindet, über den Beitragsentscheid des Kantons.
 
-<sup>1</sup> Der Staatsbeitrag kann erhöht werden, wenn die beitragsberechtigten Kosten unvorhersehbar und zwingend höher ausfallen und dies der zuständigen Gemeindebehörde zuhanden der kantonalen Fachstelle für Denkmalpflege unverzüglich gemeldet wird.
+<sup>3</sup> Sie koordiniert das Beitragsverfahren bei Sakralbauten mit dem betreffenden Konfessionsteil und bei Bedarf mit dem Bund.
 
-###### Art. 18 Geltungsdauer
+###### Art. 25 Meldepflicht
 
-<sup>1</sup> Die Beitragszusicherung erlischt, wenn die Arbeiten nicht innert drei Jahren nach Eintritt der Rechtskraft begonnen werden. Die Frist ruht während der Hängigkeit von privatrechtlichen Baueinspracheprozessen.[^9]
+<sup>1</sup> Die Empfängerin oder der Empfänger von Kantonsbeiträgen melden der zuständigen Stelle namentlich:
+
+- a) den Beginn der Arbeiten;
+- b) wesentliche Zwischenstadien der Arbeiten;
+- c) das Ende der Arbeiten;
+- d) Projekt- und Kostenänderungen.
+
+###### Art. 26 Kontrolle
+
+<sup>1</sup> Die zuständige Stelle überwacht in Zusammenarbeit mit den zuständigen Gemeindebehörden die dem Beitragszweck entsprechende Ausführung der Massnahmen sowie die Einhaltung der Auflagen und Bedingungen.
+
+###### Art. 27 Mehrkosten
+
+<sup>1</sup> Die zuständige Stelle kann den Kantonsbeitrag erhöhen, wenn unvorhersehbar und unvermeidbar die anrechenbaren Kosten massgeblich höher ausfallen und dies der zuständigen Stelle unverzüglich gemeldet wird.
+
+###### Art. 28 Geltungsdauer
+
+<sup>1</sup> Die Beitragszusicherung erlischt, wenn die Arbeiten nicht innert drei Jahren nach Eintritt der Rechtskraft begonnen werden. Die Frist ruht während der Hängigkeit von privatrechtlichen Baueinspracheprozessen.
 
 <sup>2</sup> Die Beitragszusicherung erlischt in jedem Fall nach Ablauf von fünf Jahren nach Eintritt der Rechtskraft. Die Frist wird mit dem Einreichen der Abrechnung gewahrt.
 
-<sup>3</sup> Die Frist nach Abs. 2 dieser Bestimmung kann durch die kantonale Fachstelle für Denkmalpflege um längstens drei Jahre verlängert werden, wenn die zeitgerechte Beendigung der Arbeiten aus besonderen Gründen nicht möglich ist.
+<sup>3</sup> Die Frist nach Abs. 2 dieser Bestimmung kann durch die zuständige Stelle verlängert werden, wenn die zeitgerechte Beendigung der Arbeiten aus besonderen Gründen nicht möglich ist.
 
-###### Art. 19 Auszahlung
+###### Art. 29 Auszahlung
 
-<sup>1</sup> Nach Abschluss der Arbeiten reicht die Empfängerin oder der Empfänger der zuständigen Gemeindebehörde zuhanden der kantonalen Fachstelle für Denkmalpflege die Abrechnung und die weiteren verlangten Unterlagen[^10] ein.
+<sup>1</sup> Nach Abschluss der Arbeiten reicht die Empfängerin oder der Empfänger der zuständigen Stelle die Abrechnung ein. Die zuständige Stelle kann weitere Unterlagen verlangen.
 
-<sup>2</sup> Nach der Prüfung und der Genehmigung der Abrechnung sowie nach der Abnahme der Arbeiten veranlasst die kantonale Fachstelle für Denkmalpflege die Auszahlung der Staatsbeiträge.
+<sup>2</sup> Nach der Prüfung und der Genehmigung der Abrechnung sowie nach der Abnahme der Arbeiten veranlasst die zuständige Stelle die Auszahlung des Kantonsbeitrags.
 
-<sup>3</sup> In besonderen Fällen, namentlich bei langwierigen und teuren Bauarbeiten, kann der Staatsbeitrag auf begründetes Gesuch hin nach Massgabe des Baufortschritts in Raten ausbezahlt werden.
+<sup>3</sup> In besonderen Fällen, namentlich bei langwierigen und teuren Bauarbeiten, kann der Kantonsbeitrag auf begründetes Gesuch hin nach Massgabe des Baufortschritts in Raten ausbezahlt werden.
 
-<sup>4</sup> Erfüllt die Empfängerin oder der Empfänger ihre oder seine Aufgabe nicht oder nur mangelhaft oder beeinträchtigt sie oder er den Schutzgegenstand in anderer Weise, wird der Staatsbeitrag gekürzt oder verweigert.
+<sup>4</sup> Erfüllt der Empfänger seine ihm obliegenden Pflichten nicht oder beeinträchtigt er das schützenswerte Kulturgut in anderer Weise, kann der Kantonsbeitrag gemindert oder widerrufen werden.
 
-###### Art. 20 Rückforderung
+###### Art. 30 Rückforderung
 
-<sup>1</sup> Wurden die Staatsbeiträge zu Unrecht bezogen, wird der Schutzgegenstand nachträglich beeinträchtigt oder wird dieser ganz oder teilweise zweckentfremdet, werden die Beiträge ganz oder teilweise zurückgefordert.
+<sup>1</sup> Kantonsbeiträge werden ganz oder teilweise zurückgefordert, wenn:
 
-# (3.) III. Schlussbestimmung
+- a) der Beitrag zu Unrecht bezogen wurde;
+- b) Auflagen oder Bedingungen nicht oder nicht vollständig erfüllt werden;
+- c) der kulturelle Zeugniswert des schützenswerten Kulturguts innert 20 Jahren nach der Beitragsgewährung nachträglich wesentlich beeinträchtigt wird.
 
-###### Art. 21 Vollzugsbeginn
-
-<sup>1</sup> Diese Verordnung wird ab 1. Juli 2001 angewendet.
-
-nGS 36–52
+nGS 2016-025
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 36–52 | 02.05.2001 | 01.07.2001 |
+| Erlass | Grunderlass | 2016-025 | 15.12.2015 | 01.01.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 02.05.2001 | 01.07.2001 | Erlass | Grunderlass | 36–52 |
+| 15.12.2015 | 01.01.2016 | Erlass | Grunderlass | 2016-025 |
 
 [^1]: sGS 275.1.
-[^2]: In Vollzug ab 1. Juli 2001.
-[^3]: Art. 98 Abs. 1 lit. c BauG, sGS 731.1.
-[^4]: Art. 98 Abs. 1 lit. f BauG, sGS 731.1.
-[^5]: Art. 5 des Kulturförderungsgesetzes, sGS 275.1.
-[^6]: Art. 4 dieser V.
-[^7]: Art. 99 Abs. 1 BauG, sGS 731.1.
-[^8]: Art. 13 f. des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451; Art. 4 ff. der eidgV über den Natur- und Heimatschutz vom 16. Januar 1991, SR 451.1.
-[^9]: Vgl. Art. 88BauG, sGS 731.1.
-[^10]: Art. 9 lit. a und b dieser V.
+[^2]: Abgekürzt VKG. Im Amtsblatt veröffentlicht am 4. Januar 2016, ABl 2016, 7 ff.; rückwirkend in Vollzug ab 1. Januar 2016.
