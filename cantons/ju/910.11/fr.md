@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.11"
 title: "Décret sur le développement rural"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47018/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8838"
 format: "pdf"
 ---
@@ -25,13 +25,12 @@ But
 
 Article premier 1 Le présent décret a pour but de permettre à l'agriculture
 d'assumer les multiples fonctions que lui assigne le droit fédéral.
-2
+2 Il met en œuvre la politique agricole cantonale telle qu'elle est définie par la
 
-Il met en œuvre la politique agricole cantonale telle qu'elle est définie par la
 loi sur le développement rural.
-3
+3 Il
 
-Il applique et complète les mesures fédérales de politique agricole et de
+applique et complète les mesures fédérales de politique agricole et de
 développement rural par des mesures cantonales.
 Mesures
 
@@ -62,7 +61,6 @@ l'exerce par le Département de l'Economie.
 
 Le Service de l'économie rurale est le service compétent en matière de
 développement rural.
-
 Collaboration
 
 Art. 4 Le Service de l'économie rurale collabore avec les services intéressés
@@ -102,9 +100,7 @@ b) zones du cadastre de la production;
 c) charge qu'impose le projet au maître de l'ouvrage;
 d) moyens propres fournis par le maître de l'ouvrage lors de la réalisation du
 projet.
-2
-
-Le cas échéant, il peut être renoncé à l'octroi d'une subvention ou d'un prêt.
+2 Le cas échéant, il peut être renoncé à l'octroi d'une subvention ou d'un prêt.
 
 2
 
@@ -145,9 +141,7 @@ des prêts
 Art. 12 1 Les subventions ou les prêts sont versés sur la base du décompte
 final, accompagné des factures acquittées et signées, remis au Service de
 l'économie rurale un an au plus tard après la fin des travaux.
-2
-
-Des acomptes peuvent être versés en fonction de l'avancement des travaux.
+2 Des acomptes peuvent être versés en fonction de l'avancement des travaux.
 
 Ressources
 financières
@@ -205,7 +199,6 @@ principal ou accessoire, peuvent bénéficier de prêts et de subventions.
 Des prêts et des subventions peuvent également être accordés pour
 financer l'étude et la réalisation de mesures collectives liées à la
 diversification des productions et des spécialités régionales.
-
 SECTION 5 : Diversification des activités
 Principe
 
@@ -214,7 +207,6 @@ Art. 21 1 L'Etat favorise la diversification des activités dans l'agriculture.
 
 L'Etat encourage la création et le maintien d'emplois complémentaires à
 l'agriculture dans les régions rurales.
-
 Affectation des
 prêts
 
@@ -252,9 +244,8 @@ Principe
 
 Art. 25 1 L'Etat encourage la mise en valeur et l'écoulement des produits
 agricoles.
-2
+2 Il soutient notamment les mesures tendant à identifier les produits agricoles
 
-Il soutient notamment les mesures tendant à identifier les produits agricoles
 et les produits agricoles transformés en provenance du territoire jurassien en
 vue d'en faciliter l'écoulement.
 Marque de
@@ -268,9 +259,8 @@ intitulée : "Spécialité de la République et Canton du Jura".
 
 La marque est déposée auprès de l'Office fédéral de la propriété
 intellectuelle.
-3
+3 Elle est attribuée aux produits agricoles, aux produits agricoles transformés
 
-Elle est attribuée aux produits agricoles, aux produits agricoles transformés
 et aux services satisfaisant aux exigences formulées dans un cahier des
 charges établi pour chaque produit et pour chaque service.
 Commission des
@@ -278,18 +268,16 @@ marques
 
 Art. 27 1 En vue de contribuer à améliorer la qualité des produits agricoles et
 d'en faciliter l'écoulement, l'Etat crée une commission des marques.
-2
+2 La commission se compose de neuf personnes au moins représentant l'Etat,
 
-La commission se compose de neuf personnes au moins représentant l'Etat,
 les producteurs, les transformateurs et les consommateurs.
 
 5
 
 910.11
 
-3
+3 Les membres de la commission sont nommés par le Gouvernement pour la
 
-Les membres de la commission sont nommés par le Gouvernement pour la
 législature; leur mandat est renouvelable deux fois.12)
 4
 
@@ -322,18 +310,15 @@ commercialisation par l'octroi de prêts et de subventions.
 
 de
 
-2
+2 Il peut participer au financement de marchés tendant à faciliter l'écoulement
 
-Il peut participer au financement de marchés tendant à faciliter l'écoulement
 de la production agricole par l'octroi de subventions.
 SECTION 7 : Production ménageant l'environnement et sauvegarde des
 espèces
 Principe
 
 Art. 29 1 L'Etat favorise la production ménageant l'environnement.
-2
-
-Il prend des mesures visant à :
+2 Il prend des mesures visant à :
 
 a) sauvegarder les espèces animales et végétales menacées;
 b) réduire les nuisances occasionnées par les activités agricoles aux
@@ -358,39 +343,53 @@ Art. 30a13) 1 L'Etat peut, en complément à celles octroyées par le
 Confédération, octroyer des contributions pour des projets régionaux ou
 propres à une branche qui visent à améliorer l'utilisation durable des
 ressources naturelles.
-2
+2 Le montant de ces contributions s'élève à 20 % au plus des coûts pris en
 
-Le montant de ces contributions s'élève à 20 % au plus des coûts pris en
 compte pour la réalisation des projets et des mesures.
 SECTION 8 : Mesures de politique agricole fédérale
-Service de
-l'économie
-rurale
+Principe
 
-Art. 31 1 Le Service de l'économie rurale est chargé de l'application de la
+Art. 3114) 1 Le Service de l'économie rurale est chargé de l'application de la
 législation fédérale relative aux paiements directs et aux autres contributions.
-2
+2 Il est compétent pour déterminer le droit aux contributions, pour déterminer
 
-Il peut assumer ces tâches en collaboration avec d'autres cantons ou
-d'autres instances.
-3
+le mode d'enregistrement des données et les délais d'annonce ainsi que pour
+rendre les décisions nécessaires.
+Contrôle et
+inspections des
+exploitations
 
-Il est compétent pour déterminer le droit aux contributions; il arrête les
-décisions nécessaires.
-Délégation
+Art. 31a15) Le Service de l'économie rurale vérifie les données fournies par
+les exploitations, le respect des charges et des conditions ainsi que le droit
+aux aides individuelles.
 
-Art. 32 1 Le Département de l'Economie peut confier tout ou partie des
-tâches assumées par le Service de l'économie rurale, en vertu de l'article 31,
-à des organisations au sens de l'article 66, alinéa 1, de l'ordonnance fédérale
-du 7 décembre 1998 sur les paiements directs4).
-2
+Coordination
 
-L'Etat peut octroyer une subvention aux organisations auxquelles de telles
-tâches sont confiées.
-3
+Art. 31b15) Le Service de l'économie rurale assure la coordination avec les
+inspections qui doivent être réalisées en vertu d'autres dispositions légales,
+notamment en matière de protection des animaux et de protection des eaux.
 
-Les frais de contrôle assumés par les organisations mandatées peuvent être
-couverts par des cotisations ou par des émoluments.
+Collaboration et
+délégation
+a) Principe
+
+Art. 3214) 1 Le Service de l'économie rurale peut assumer les tâches qui lui
+incombent en vertu des articles 31, 31a et 31b en collaboration avec d'autres
+cantons ou d'autres instances.
+2 Le Département de l'Economie peut également confier tout ou partie de ces
+
+tâches aux préposés à l'agriculture ou à d'autres organismes de contrôle.
+b) Indemnisation
+
+Art. 32a15) Dans la mesure où ils ne sont pas rémunérés directement par les
+exploitants, les tiers auxquels des tâches sont déléguées sont indemnisés en
+fonction du temps de travail et des frais effectifs, ou au moyen d'un forfait
+calculé sur cette base.
+
+7
+
+910.11
+
 Préposés à
 l'agriculture
 
@@ -398,36 +397,49 @@ Art. 33 1 Les préposés à l'agriculture sont notamment chargés d'informer les
 autorités communales et les agriculteurs, de collecter les données
 nécessaires à l'application de la politique agricole fédérale et de procéder aux
 contrôles qui y sont liés.
+2 Les préposés à l'agriculture sont nommés par le Département de l'Economie
 
-7
+pour la législature; au terme d'une période, ils peuvent être reconduits dans
+leurs fonctions.14)
+3 Les préposés à l'agriculture doivent être au bénéficie d'un certificat fédéral
 
-910.11
-
-2
-
-Les préposés à l'agriculture sont nommés par le Département de l'Economie
-pour quatre ans; au terme d'une période, ils peuvent être reconduits dans
-leurs fonctions.
-3
-
-Les préposés à l'agriculture doivent être au bénéficie d'un certificat fédéral
 de capacité en agriculture et, en principe, d'une maîtrise fédérale
 d'agriculteur.
+4 …16)
+
+Financement
+a) Exploitants
+
+Art. 33a15) 1 Les frais de contrôles assumés par les tiers auxquels des tâches
+sont déléguées peuvent être couverts par des cotisations ou des émoluments
+perçus directement auprès des exploitants.
+2 Les frais de contrôles peuvent être mis à charge des exploitants.
+3 Les frais sont déterminés chaque année par le Service de l'économie rurale
+
+en fonction du coût effectif des contrôles et inspections réalisés.
 4
 
-Les frais inhérents à l'activité des préposés à l'agriculture sont couverts à
-raison de 50 % par le Canton, de 30 % par les communes et de 20 % par les
-bénéficiaires de paiements directs. Lorsqu'un préposé est nommé pour
-plusieurs communes, la participation de ces dernières se détermine sur la
-base de leurs surface agricoles utiles (SAU; article 14 de l'ordonnance
-fédérale du 7 décembre 1998 sur la terminologie agricole (Oterm)5))
-respectives.
+Ils peuvent, avec l'accord des exploitants, être directement déduits des
+contributions octroyées.
+b) Communes
+
+Art. 33b15) 1 Les communes participent à raison de 30 % aux frais inhérents à
+l'activité des préposés à l'agriculture pour les contrôles et l'information.
+2
+
+La répartition entre les communes a lieu sur la base de leurs surfaces
+agricoles utiles (SAU; article 14 de l'ordonnance fédérale du 7 décembre 1998
+sur la terminologie agricole (OTerm)5)) respectives.
 SECTION 9 : Dispositions particulières
 Collaborations
 extérieures
 
 Art. 34 L'Etat et ses services collaborent aux activités propres à favoriser le
 développement rural.
+
+8
+
+910.11
 
 Activités
 culturelles
@@ -445,17 +457,13 @@ administrative6). L'article 16, alinéa 2, demeure réservé.
 Régime
 transitoire
 
-Art. 37 L'entrée en fonction des préposés à l'agriculture interviendra le 1er
+Art. 37 L'entrée en fonction des préposés à l'agriculture interviendra le 1 er
 janvier 2005 au plus tard.
 
 Abrogation
 
 Art. 38 Le décret du 30 novembre 1994 sur le développement rural est
 abrogé.
-
-8
-
-910.11
 
 Entrée en
 vigueur
@@ -469,40 +477,46 @@ Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 RS 910.1
 RSJU 910.1
-3)
 RSJU 914.1
-4)
 RS 910.13
-5)
 RS 910.91
-6)
 RSJU 175.1
-7)
 1er septembre 2001
-8)
-Nouvelle teneur selon l'article 26, alinéa 2, de la loi du 19 mai 2004 sur la formation
-professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur depuis
-le 1er août 2004
-9)
-Nouvelle teneur selon le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1er
-mars 2005
-10)
-Introduit par le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1er mars 2005
-11)
-Abrogé(e)(s) par le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1er mars
-2005
-12)
-Nouvelle teneur selon le ch. XXVI de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
-13)
-Introduit par le ch. I du décret du 21 novembre 2012, en vigueur depuis le 1er janvier 2013
-2)
 
 9
 
 910.11
+
+8)
+
+Nouvelle teneur selon l'article 26, alinéa 2, de la loi du 19 mai 2004 sur la formation
+professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur depuis
+le 1er août 2004
+9) Nouvelle teneur selon le ch. l du décret du 17 décembre 2004, en vigueur depuis le
+1er mars 2005
+10) Introduit par le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1 er mars 2005
+11) Abrogé(e)(s) par le ch. l du décret du 17 décembre 2004, en vigueur depuis le 1 er mars
+2005
+12) Nouvelle teneur selon le ch. XXVI de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
+13) Introduit par le ch. I du décret du 21 novembre 2012, en vigueur depuis le 1 er janvier 2013
+14) Nouvelle teneur selon le ch. Il de la loi du 17 décembre 2014 portant modification des
+actes législatifs liés à des mesures d'économie dans le domaine de l'agriculture, en
+vigueur depuis le 1er janvier 2016
+15) Introduit par le ch. Il de la loi du 17 décembre 2014 portant modification des actes
+législatifs liés à des mesures d'économie dans le domaine de l'agriculture, en vigueur
+depuis le 1er janvier 2016
+16) Abrogé par le ch. Il de la loi du 17 décembre 2014 portant modification des actes législatifs
+liés à des mesures d'économie dans le domaine de l'agriculture, en vigueur depuis le
+1er janvier 2016
 
 10
