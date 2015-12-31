@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2015-10-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/2138/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/2597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.10.2015)
+vom 06.05.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -77,6 +77,7 @@ beschliesst:
 - a. Führung des Finanzhaushaltes,
 - b. Finanzaufsicht über die Gemeinden,
 - c. \* …
+- c<sup>bis</sup>. \* innerkantonaler Finanzausgleich,
 - d. Erhebung von Steuern,
 - e. Durchführung von Güterschatzungen,
 - f. zentrale Bewirtschaftung der Verlustscheine,
@@ -115,7 +116,7 @@ beschliesst:
 - b. Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden oder Entscheide anderer Departemente betreffen,
 - c. \* …
 - d. \* …
-- e. \* innerkantonaler Finanzausgleich,
+- e. \* …
 - f. allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
 - g. \* Gemeindeförderung,
 - h. Organisation und Durchführung von Wahlen und Abstimmungen,
@@ -227,6 +228,7 @@ G 2003 127
 | § 3 Abs. 1, j. | 05.06.2007 | 01.01.2008 | aufgehoben | G 2007 177 |
 | § 4 | 21.12.2004 | 01.01.2005 | geändert | G 2004 637 |
 | § 4 Abs. 1, c. | 06.12.2011 | 01.01.2012 | aufgehoben | G 2011 380 |
+| § 4 Abs. 1, c<sup>bis</sup>. | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 341 |
 | § 4 Abs. 1, h. | 11.12.2007 | 01.01.2008 | geändert | G 2007 497 |
 | § 4 Abs. 1, i. | 15.06.2007 | 01.01.2008 | aufgehoben | G 2007 208 |
 | § 5 | 05.06.2007 | 01.01.2008 | geändert | G 2007 177 |
@@ -234,6 +236,7 @@ G 2003 127
 | § 6 Abs. 1, c. | 01.09.2015 | 01.10.2015 | aufgehoben | G 2015 224 |
 | § 6 Abs. 1, d. | 01.09.2015 | 01.10.2015 | aufgehoben | G 2015 224 |
 | § 6 Abs. 1, e. | 06.12.2011 | 01.01.2012 | eingefügt | G 2011 380 |
+| § 6 Abs. 1, e. | 24.11.2015 | 01.01.2016 | aufgehoben | G 2015 341 |
 | § 6 Abs. 1, g. | 16.03.2007 | 01.07.2007 | geändert | G 2007 33 |
 | § 6 Abs. 1, j. | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
 | § 7 Abs. 1, b<sup>bis</sup>. | 01.09.2015 | 01.10.2015 | eingefügt | G 2015 224 |
@@ -311,6 +314,8 @@ G 2003 127
 | 01.09.2015 | 01.10.2015 | § 6 Abs. 1, c. | aufgehoben | G 2015 224 |
 | 01.09.2015 | 01.10.2015 | § 6 Abs. 1, d. | aufgehoben | G 2015 224 |
 | 01.09.2015 | 01.10.2015 | § 7 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2015 224 |
+| 24.11.2015 | 01.01.2016 | § 4 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2015 341 |
+| 24.11.2015 | 01.01.2016 | § 6 Abs. 1, e. | aufgehoben | G 2015 341 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
