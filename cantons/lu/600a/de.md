@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62355/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/62357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. August 2013)
+vom 17. Dezember 2010 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2, 33
@@ -37,7 +37,7 @@ und die Landwirtschaftliche Kreditkasse des Kantons Luzern kommt die Verordnung
 sinngemäss zur Anwendung. *
 3
 
-Für das Luzerner Kantonsspital, die Luzerner Psychiatrie und den Verkehrsverbund Luzern gilt Teil IV der Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist.
+Für das Luzerner Kantonsspital, die Luzerner Psychiatrie und den Verkehrsverbund Luzern gilt Teil 4 der Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist.
 
 1
 
@@ -62,7 +62,8 @@ sicher, dass die Ausgaben und Einnahmen auf einer genügenden Rechtsgrundlage be
 2
 
 Die Haushaltmittel sind so einzusetzen, dass sie die grösstmögliche Wirkung erzielen.
-Kann das Ziel eines Vorhabens auf verschiedene Weise erreicht werden, ist die wirtschaftlich günstigste Lösung zu wählen.
+Kann das Ziel eines Vorhabens auf verschiedene Weise erreicht werden, ist die
+wirtschaftlich günstigste Lösung zu wählen.
 3
 
 Ausgabenbegehren sind stets auf die Notwendigkeit und die Tragbarkeit der Ausgabe
@@ -460,9 +461,7 @@ a.
 Risiken mit einem Schadenpotenzial von weniger als 100 000 Franken pro Jahr
 werden nicht versichert,
 b.
-Risiken mit einem Schadenpotenzial ab 100 000 Franken pro Jahr werden
-grundsätzlich versichert; ausgenommen sind Versicherungsprodukte mit einem
-schlechten Preis-Leistungs-Verhältnis,
+Risiken mit einem Schadenpotenzial ab 100 000 Franken pro Jahr werden grundsätzlich versichert; ausgenommen sind Versicherungsprodukte mit einem schlechten Preis-Leistungs-Verhältnis,
 c.
 der Selbstbehalt pro versichertes Ereignis beträgt mindestens 20 000 und maximal
 100 000 Franken.
@@ -489,8 +488,7 @@ Jede Dienststelle verfügt über ein dokumentiertes internes Kontrollsystem (IKS
 
 Insbesondere sind die Zuständigkeiten, die Abläufe und die Instrumente für das IKS
 der Dienststelle zu regeln. Die Dienststellenleiterinnen und -leiter sind verantwortlich
-für die Einführung, den Einsatz und die Überwachung des Kontrollsystems in ihrem
-Zuständigkeitsbereich.
+für die Einführung, den Einsatz und die Überwachung des Kontrollsystems in ihrem Zuständigkeitsbereich.
 3
 
 Das IKS ist in das Führungssystem der Dienststelle eingebunden. Es unterliegt der regelmässigen Kontrolle und Berichterstattung.
@@ -652,9 +650,8 @@ Freibestimmbare und gebundene Ausgaben für das gleiche Vorhaben werden in der R
 3
 
 Ist dasselbe Organ für freibestimmbare und gebundene Ausgaben zuständig, werden
-die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem
-Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung der übrigen Organe und
-stellt diesen gleichzeitig Antrag auf Bewilligung der Ausgaben.
+die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung der übrigen Organe und stellt
+diesen gleichzeitig Antrag auf Bewilligung der Ausgaben.
 
 12
 
@@ -714,8 +711,7 @@ freibestimmbare Ausgaben bis 100 000 Franken,
 b.
 gebundene Ausgaben bis 1 000 000 Franken.
 3
-Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können
-zusätzlich über freibestimmbare Ausgaben bis 500 000 Franken beschliessen.
+Die Dienststelle Immobilien und die Dienststelle Verkehr und Infrastruktur können zusätzlich über freibestimmbare Ausgaben bis 500 000 Franken beschliessen.
 1
 
 Nr. 600a
@@ -742,8 +738,7 @@ Kantonsgericht in ihrem Aufgabenbereich. *
 § 34
 
 Form der Ausgabenbewilligung
-Die Ausgaben der Departemente und der Staatskanzlei werden durch Verfügung der
-zuständigen Stelle bewilligt.
+Die Ausgaben der Departemente und der Staatskanzlei werden durch Verfügung der zuständigen Stelle bewilligt.
 1
 
 2
@@ -884,8 +879,7 @@ Mobile Kulturgüter und Beiträge an Kulturgüter werden nicht bilanziert.
 
 3
 
-Unproduktive Flächen und Gewässer, wie Biotope, werden im Anschaffungsjahr
-vollständig abgeschrieben.
+Unproduktive Flächen und Gewässer, wie Biotope, werden im Anschaffungsjahr vollständig abgeschrieben.
 
 § 44
 
@@ -975,14 +969,15 @@ Rückstellungen werden ab 100 000 Franken pro Ereignis gebildet. Ausnahmen regel
 das Finanzdepartement.
 1
 
-Nr. 600a
-
-17
-
 3
 
 Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet
 wurden.
+
+Nr. 600a
+
+17
+
 4
 
 Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss § 45 Absatz 2 des Gesetzes nicht mehr erfüllen.
@@ -990,7 +985,8 @@ Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss §
 § 50
 
 Vorsorgeverpflichtungen
-Massgebend für die Bilanzierung von Vorsorgeverpflichtungen ist die Wahrscheinlichkeit und verlässliche Schätzung einer wirtschaftlichen Verpflichtung oder eines wirtschaftlichen Nutzens.
+Massgebend für die Bilanzierung von Vorsorgeverpflichtungen ist die Wahrscheinlichkeit und verlässliche Schätzung einer wirtschaftlichen Verpflichtung oder eines
+wirtschaftlichen Nutzens.
 1
 
 2
@@ -1029,22 +1025,23 @@ Die zu veranlagenden und in der Erfolgsrechnung n auszuweisenden Staatssteuern s
 a.
 den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in
 Rechnung gestellten Steuern,
+b. * den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
+bbis. * allfälligen Korrekturen der in den Jahresrechnungen n–3 bis n–1 vorgenommenen
+Schätzungen der erwarteten Nach- und Rückträge,
 
 18
 
 Nr. 600a
 
-b.
-
-den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n; diese Nach- und Rückträge ergeben sich aus dem Durchschnitt der
-tatsächlichen Nach- und Rückträge in den Jahren n–7 bis n; liegt das geschätzte
-Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1, sind die zu erwartenden
-Nach- und Rückträge tiefer anzusetzen,
-der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nachund Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
-den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
-
 c.
+
+der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nachund Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
 d.
+den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4.
+3
+Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren
+n–7 bis n. Die zu erwartenden Nach- und Rückträge sind tiefer anzusetzen, wenn das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1 liegt. Ist infolge Änderungen
+des Steuergesetzes oder der Staatssteuereinheiten mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, sind diese entsprechend anzupassen. *
 
 § 53
 
@@ -1139,14 +1136,12 @@ den zu konsolidierenden Einheiten weisungsberechtigt. Es hält sich dabei an die
 2
 
 Die zu konsolidierende Einheit liefert die Daten dem fachlich zuständigen Departement. Dieses gibt sie zuhanden des Finanzdepartementes frei.
-
-20
 3
-
-Nr. 600a
 
 Die Anteile an der Luzerner Kantonalbank im Verwaltungsvermögen werden nach der
 Equity-Methode konsolidiert.
+
+20
 
 5 Schlussbestimmungen
 § 58
@@ -1154,6 +1149,8 @@ Equity-Methode konsolidiert.
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
+
+Nr. 600a
 
 Nr. 600a
 
@@ -1181,7 +1178,11 @@ Titel 2.6
 § 31 Abs. 1
 § 33 Abs. 2
 § 48 Abs. 1
+§ 52 Abs. 2, b.
+§ 52 Abs. 2, bbis.
+§ 52 Abs. 3
 § 53 Abs. 2
+Anhang 2
 Anhang 2
 
 Beschlussdatum
@@ -1205,8 +1206,12 @@ Beschlussdatum
 30.04.2013
 30.04.2013
 30.04.2013
+15.12.2015
+15.12.2015
+15.12.2015
 30.04.2013
 21.05.2013
+27.11.2015
 
 Inkrafttreten
 01.01.2011
@@ -1229,8 +1234,12 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+31.12.2015
+31.12.2015
+31.12.2015
 01.06.2013
 01.08.2013
+01.01.2016
 
 Änderung
 Erstfassung
@@ -1254,6 +1263,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -1277,8 +1290,12 @@ G 2012 389
 G 2013 187
 G 2013 187
 G 2013 187
+G 2015 369
+G 2015 369
+G 2015 369
 G 2013 187
 G 2013 266
+G 2015 348
 
 22
 
@@ -1308,6 +1325,10 @@ Beschlussdatum
 30.04.2013
 21.05.2013
 21.05.2013
+27.11.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2011
@@ -1332,6 +1353,10 @@ Inkrafttreten
 01.06.2013
 01.08.2013
 01.08.2013
+01.01.2016
+31.12.2015
+31.12.2015
+31.12.2015
 
 Element
 Erlass
@@ -1356,6 +1381,10 @@ Titel 2.6
 § 53 Abs. 2
 § 1 Abs. 2
 Anhang 2
+Anhang 2
+§ 52 Abs. 2, b.
+§ 52 Abs. 2, bbis.
+§ 52 Abs. 3
 
 Änderung
 Erstfassung
@@ -1380,6 +1409,10 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2010 371
@@ -1404,6 +1437,10 @@ G 2013 187
 G 2013 187
 G 2013 266
 G 2013 266
+G 2015 348
+G 2015 369
+G 2015 369
+G 2015 369
 
 Nr. 600a-A1
 
@@ -1462,83 +1499,123 @@ Nr. 600a-A2
 
 1
 Anhang 2
-(Stand 01.08.2013)
+(Stand 01.01.2016)
 
 Bestimmungen gemäss § 32 Absatz 1c
-Gesetz über die Volksschulbildung (SRL Nr. 400a)
-Betriebskostenbeiträge an die Gemeinden; pauschale Pro-Kopf-Beiträge für Lernende
-der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende
-fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen;
-Betriebskostenbeiträge an das Sonderschulangebot; Beiträge an die in kantonalem Auftrag tätigen Trägerschaften (§ 62 Abs. 1–4).
-Gesetz über die Berufsbildung und die Weiterbildung (SRL Nr. 430)
-Kosten der kantonalen Bildungsinstitutionen (§ 46 Abs. 1); Kantonsbeiträge an die in
-kantonalem Auftrag tätigen Bildungsinstitutionen (§ 47 Abs. 1).
-Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der
+1. Zuständigkeitsbereich Bau-, Umwelt- und Wirtschaftsdepartement
+1.1 Gesetz über den öffentlichen Verkehr (SRL Nr. 775)
+Kosten aus dem Betrieb des öffentlichen Personenverkehrs, Beiträge an Tarifverbunde
+und Kosten für weitere Massnahmen zugunsten des öffentlichen Verkehrs; Verwaltungskosten des Verkehrsverbundes Luzern (§§ 23 Abs. 1c und d).
+
+2. Zuständigkeitsbereich Bildungs- und Kulturdepartement
+2.1 Gesetz über die Volksschulbildung (SRL Nr. 400a)
+
+Betriebskostenbeiträge an die Gemeinden; pauschale Pro-Kopf-Beiträge für Lernende der
+Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder
+Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen; Betriebskostenbeiträge an das Sonderschulangebot; Beiträge an die in kantonalem Auftrag tätigen Trägerschaften (§ 62 Abs. 1–4).
+
+2.2 Kulturförderungsgesetz (SRL Nr. 402)
+
+Beiträge an den Zweckverband für die Finanzierung der grossen Kulturbetriebe (§ 7a Abs. 4
+und 5).
+
+2.3 Interkantonale Vereinbarung über den schweizerischen Hochschulbereich
+(SRL Nr. 404)
+Kosten der Schweizerischen Hochschulkonferenz (Art. 8 Abs. 1).
+
+2.4 Gesetz über die Berufsbildung und die Weiterbildung (SRL Nr. 430)
+
+Kosten der kantonalen Bildungsinstitutionen (§ 46 Abs. 1); Kantonsbeiträge an die in kantonalem Auftrag tätigen Bildungsinstitutionen (§ 47 Abs. 1).
+
+2.5 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (SRL Nr. 446)
-Pauschalbeiträge an die Betriebs- und Infrastrukturkosten für den Unterricht an ausserkantonalen Berufsfachschulen (Art. 4 Abs. 1, Art. 5).
-Gesetz über die Gymnasialbildung (SRL Nr. 501)
-Betriebskosten der Kantonsschulen (§ 33 Abs. 1); Beiträge an die in kantonalem Auftrag
-tätigen Trägerschaften (§ 37 Abs. 1).
-Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule
-Luzern (SRL Nr. 515)
-Finanzierungsbeiträge des Kantons (§ 24 Abs. 1).
-Zentralschweizer Fachhochschul-Vereinbarung (SRL Nr. 520)
-Finanzierungsbeiträge der Trägerkantone (Art. 29 Abs. 1).
-Interkantonale Fachhochschulvereinbarung ab 2005 (SRL Nr. 535)
-Beiträge an die Ausbildungskosten der Studierenden (Art. 3).
-Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft (SRL Nr. 537)
-Betriebskosten-Leistungspauschale pro Studierende oder Studierenden ( Art. 7).
-Gesetz über die universitäre Hochschulbildung (SRL Nr. 539)
-Beitrag an die Ausbildungskosten der eigenen Kantonsangehörigen sowie Kostenabgeltungspauschale pro Studierende oder Studierenden (Betriebspauschale und Beitrag
-für betriebliche Investitionskosten; § 27 Abs. 1 und 2).
-Interkantonale Universitätsvereinbarung (SRL Nr. 543a)
-Beitrag an die Ausbildungskosten der eigenen Kantonsangehörigen (Art. 3 Abs. 1).
+
+Pauschalbeiträge an die Ausbildungskosten der Lernenden für den Unterricht an ausserkantonalen Berufsfachschulen (Art. 4 Abs. 1, Art. 5).
+
+2.6 Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren
+Fachschulen (SRL Nr. 450)
+
+Pauschalbeiträge an die Ausbildungskosten der Studierenden an ausserkantonalen höheren
+Fachschulen (Art. 5 Abs. 1, Art. 6).
 
 2
 
 Nr. 600a-A2
 
-Interkantonales Konkordat über universitäre Koordination (SRL Nr. 543b)
-Beitrag an die Kosten der Schweizerischen Universitätskonferenz (Art. 4 Abs. 3).
-Gesetz über Ausbildungsbeiträge (SRL Nr. 575)
-Stipendien und Darlehen (§ 1 Abs. 3).
-Gesetz über den Finanzausgleich (SRL Nr. 610)
-topografischer und soziodemografischer Lastenausgleich (§ 11 Abs. 1).
-Bundesgesetz über die Familienzulagen in der Landwirtschaft (SR 836.1)
-Beitrag an den Bund für Familienzulagen in der Landwirtschaft (Art. 21).
-Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (SR 837.0)
-Kantonsbeitrag an den Bund für den AVIG-Vollzug (Art. 92 Abs. 7bis).
-Sozialhilfegesetz (SRL Nr. 892)
-Beitrag an die Auslagen des Zweckverbands für institutionelle Sozialhilfe und Gesundheitsförderung (§ 24a Abs. 4); Kostenersatz wirtschaftliche Sozialhilfe (§ 33).
-Gesetz über soziale Einrichtungen (SRL Nr. 894)
-Kostenanteil an Leistungspauschalen, bewilligten ausserkantonalen Leistungen und
-sonstigen Kosten gemäss Gesetz (§ 28 Abs. 1).
-Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und
-Ausrichtung von Beiträgen (RSA 2009) vom 4. Juni 2009
-Pauschalbeiträge pro Auszubildende oder Auszubildenden und Jahr (Art. 7).
-Regionales Schulabkommen Zentralschweiz vom 30. April 1993
-Beiträge pro Studierende oder Studierenden und Schuljahr (Ziff. 4).
-Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens vom 21. September 1998
-Pauschale Betriebskostenbeiträge pro Lernende oder Lernenden (Art. 3).
-Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für
-Gesundheitsberufe vom 7. November 2000
-Kantonsbeitrag pro Lernende oder Lernenden und Ausbildungsjahr (Art. 2).
-Interkantonale Fachschulvereinbarung (FSV) vom 27. August 1998
-Beiträge pro Studierende oder Studierenden und Semester (Art. 4).
-Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für
-Hochbegabte vom 20. Februar 2003
-Beiträge pro Schülerin oder Schüler und Semester (Art. 7).
-Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes
-in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung (Landwirtschaftliche Schulgeldvereinbarung) vom 7. Februar 1997
-Beiträge pro Schülerin oder Schüler (Art. 4).
+2.7 Gesetz über die Gymnasialbildung (SRL Nr. 501)
+
+Betriebskosten der Kantonsschulen (§ 33 Abs. 1); Beiträge an die in kantonalem Auftrag tätigen Trägerschaften (§ 37 Abs. 1).
+
+2.8 Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule
+Luzern (SRL Nr. 515)
+Finanzierungsbeiträge des Kantons (§ 24 Abs. 1).
+
+2.9 Zentralschweizer Fachhochschul-Vereinbarung (SRL Nr. 520)
+Finanzierungsbeiträge der Trägerkantone (Art. 29 Abs. 1).
+
+2.10 Interkantonale Fachhochschulvereinbarung ab 2005 (SRL Nr. 535)
+Beiträge an die Ausbildungskosten der Studierenden (Art. 3).
+
+2.11 Interkantonale Universitätsvereinbarung (SRL Nr. 543a)
+
+Beitrag an die Ausbildungskosten der eigenen Kantonsangehörigen (Art. 3 Abs. 1).
+
+2.12 Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden
+und Ausrichtung von Beiträgen (RSA 2009) vom 4. Juni 2009
+Pauschalbeiträge pro Auszubildenden und Auszubildende und Jahr (Art. 7).
+
+2.13 Regionales Schulabkommen Zentralschweiz vom 30. April 1993
+Beiträge pro Studierenden und Studierende und Schuljahr (Ziff. 4).
+
+2.14 Interkantonale Fachschulvereinbarung (FSV) vom 27. August 1998
+Beiträge pro Studierenden und Studierende und Semester (Art. 4).
+
+2.15 Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten
+für Hochbegabte vom 20. Februar 2003
+Beiträge pro Schüler und Schülerin und Semester (Art. 7).
+
+2.16 Vereinbarung zwischen dem Kanton Luzern und der Interkantonalen Hochschule
+für Heilpädagogik Zürich (hfh) vom 24. Januar 2007
+Restkosten pro Studienplatz und Studienjahr (Ziff. 6).
+
+2.17 Vereinbarung zwischen dem Kanton Luzern und dem Kanton Zug über die Aufnahme von Volksschülerinnen und -schülern aus der Gemeinde Meierskappel in die
+Schulen von Rotkreuz, Gemeinde Risch, vom 4. Oktober 2005
+Schulgelder pro Schüler und Schülerin und Schuljahr (Art. 2).
+
+3. Zuständigkeitsbereich Finanzdepartement
+3.1 Gesetz über den Finanzausgleich (SRL Nr. 610)
+
+Topografischer und soziodemografischer Lastenausgleich (§ 11 Abs. 1).
+
+4. Zuständigkeitsbereich Gesundheits- und Sozialdepartement
+4.1 Bundesgesetz über die Krankenversicherung (SR 832.10)
+
+Abgeltung der stationären Leistungen (Art. 64a Abs. 4).
 
 Nr. 600a-A2
-Vereinbarung zwischen dem Kanton Luzern und der Interkantonalen Hochschule für
-Heilpädagogik Zürich (hfh) vom 24. Januar 2007
-Restkosten pro Studienplatz und Studienjahr (Ziff. 6).
-Vereinbarung zwischen dem Kanton Luzern und dem Kanton Zug über die Aufnahme
-von Volksschülerinnen und -schülern aus der Gemeinde Meierskappel in die Schulen
-von Rotkreuz, Gemeinde Risch, vom 4. Oktober 2005
-Schulgeld pro Schülerin oder Schüler und Schuljahr (Art. 2).
 
 3
+
+4.2 Bundesgesetz über die Familienzulagen in der Landwirtschaft (SR 836.1)
+
+Beiträge an den Bund für Familienzulagen in der Landwirtschaft (Art. 21).
+
+4.3 Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (SR 837.0)
+Kantonsbeitrag an den Bund für den AVIG-Vollzug (Art. 92 Abs. 7bis).
+
+4.4 Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (SRL Nr. 880)
+Kostentragung für übertragene kantonale Aufgaben (§ 8 Abs. 2).
+
+4.5 Sozialhilfegesetz (SRL Nr. 892)
+
+Beiträge an die Auslagen des Zweckverbands für institutionelle Sozialhilfe und Gesundheitsförderung (§ 23 Abs. 4); Kostenersatz wirtschaftliche Sozialhilfe (§ 34).
+
+4.6 Gesetz über soziale Einrichtungen (SRL Nr. 894)
+
+Kostenanteile an Leistungspauschalen, bewilligten ausserkantonalen Leistungen und sonstigen Kosten gemäss Gesetz (§ 28 Abs. 1).
+
+5. Zuständigkeitsbereich Justiz- und Sicherheitsdepartement
+5.1 Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (SRL Nr. 776)
+
+Anteile der Verkehrssteuern an die Gemeinden für Strassenaufwendungen gemäss § 83a des
+Strassengesetzes (§ 9).
