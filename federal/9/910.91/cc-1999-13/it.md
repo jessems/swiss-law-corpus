@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordinanza del 7 dicembre 1998 sulla terminologia agricola e sul riconoscimento delle forme di azienda (Ordinanza sulla terminologia agricola, OTerm)"
 short: "OTerm"
 lang: "it"
-version: "2014-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140408-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle forme di azienda
 910.91
 
 (Ordinanza sulla terminologia agricola, OTerm)
-del 7 dicembre 1998 (Stato 8 aprile 2014)
+del 7 dicembre 1998 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -52,6 +52,7 @@ assume il rischio d’impresa.4
 2 Se un gestore gestisce più unità di produzione, queste sono considerate come
 
 un’azienda.
+
 RU 1999 62
 1
 RS 910.1
@@ -71,9 +72,10 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 Promovimento dell’agricoltura in generale
 
-3 Se coniugi o partner registrati non separati oppure conviventi gestiscono più unità
+3 Se coniugi o conviventi non separati oppure persone in unione domestica registrata
 
-di produzione, queste sono considerate insieme come un’azienda.5
+non separate gestiscono più unità di produzione, queste sono considerate insieme
+come un’azienda. Fanno eccezione le aziende portate nella convivenza e che continuano a essere gestite come aziende autonome e indipendenti secondo l’articolo 6.5
 4 Se
 
 un’azienda produce prodotti conformemente al titolo secondo della legge
@@ -82,68 +84,68 @@ Art. 36
 
 Unità standard di manodopera
 
-1 L’unità standard di manodopera (USM) è un’unità per calcolare con l’ausilio di
+1 L’unità
 
-coefficienti standardizzati il tempo di lavoro necessario in tutta l’azienda.
-2 Le USM sono calcolate in base ai seguenti coefficienti:
+standard di manodopera (USM) è un’unità per stabilire le dimensioni
+dell’azienda calcolata utilizzando coefficienti standardizzati fondati su basi di economia del lavoro.
+
+2 Per calcolare il numero di USM per azienda si applicano i seguenti coefficienti:
 
 a.
 
-b.
-
-c.
-
-Superficie agricola utile SAU (art. 14)
-1. SAU senza colture speciali (art. 15)
+superfici
+1. superficie agricola utile (SAU) senza colture
+speciali (art. 15)
 2. colture speciali senza vigneti in zone in forte
 pendenza e terrazzate
 3. vigneti in zone in forte pendenza e terrazzate
-Animali da reddito (art. 27)
+(declività naturale superiore al 30 %)
+
+0.022 USM per ha
+0.323 USM per ha
+1.077 USM per ha
+
+b.
+
+animali da reddito (art. 27)
 1. vacche da latte, pecore da latte e capre da latte
-2. suini da ingrasso, rimonte di oltre 25 kg e
-suinetti svezzati
-3. Suini d’allevamento
-4. Altri animali da reddito
+0.039 USM per UBG
+2. suini da ingrasso, rimonte di oltre 25 kg e suinetti 0.008 USM per UBG
+svezzati
+3. suini da allevamento
+0.032 USM per UBG
+4. altri animali da reddito
+0.027 USM per UBG
 
-0.028 USM per ha
-0.30 USM per ha
-1.00 USM per ha
-0.043 USM per UBG
-0.007 USM per UBG
-0.04 USM per UBG
-0.03 USM per UBG
+c.
 
-Supplementi
+supplementi
 1. terreni declivi nella regione di montagna e nella
 0.015 USM per ha
 zona collinare (declività 18–35 %)
 2. terreni in forte pendenza nella regione di monta0.03 USM per ha
-gna e nella zona collinare (declività superiore
-al 35 %)
+gna e nella zona collinare (declività superiore al
+35 %)
 3. agricoltura biologica
 coefficienti lett. a maggiorati del 20 %
-4. alberi da frutto d’alto fusto nei campi
-0.001 USM per albero
+4. alberi da frutto ad alto fusto nei campi 0.001 USM per albero
 
 3 Nel calcolo dei supplementi secondo il capoverso 2 lettera c si considerano soltanto
 
 le superfici aventi diritto ai rispettivi pagamenti diretti. Per il supplemento per gli
 alberi da frutto ad alto fusto nei campi secondo il capoverso 2 lettera c numero 4 si
-considerano soltanto gli alberi per i quali vengono versati i contributi per la biodiversità per la qualità del livello I.7
-
+considerano soltanto gli alberi per i quali vengono versati i contributi per la biodiversità del livello qualitativo I.
 5
 6
-7
 
 2
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3901).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4873).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3901).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 Art. 4
 
@@ -181,7 +183,7 @@ b.
 
 comprende una o più unità di produzione;
 
-c.8
+c.7
 
 è autonoma dal profilo giuridico, economico, organizzativo e finanziario ed
 è indipendente da altre aziende;
@@ -206,7 +208,7 @@ nel quale sono attive una o più persone; e
 
 c.
 
-che comprende una o più aziende detentrici di animali di cui all’articolo 11.9
+che comprende una o più aziende detentrici di animali di cui all’articolo 11.8
 
 2bis In deroga al capoverso 2, un locale di stabulazione che il gestore di un’azienda
 
@@ -214,14 +216,14 @@ agricola riconosciuta prende in affitto o in locazione da un terzo è considerat
 un’unità di produzione di tale azienda, se:
 a.
 
-8
+7
 
-9
+8
 
 il locatore non detiene più animali della stessa categoria per la cui detenzione è utilizzato il locale di stabulazione;
 
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4873). Vedi comunque l’eccezione di cui all’ art. 5 cpv. 2 dell’O
+(RU 2003 4873). Vedi comunque l’eccezione di cui all’art. 5 cpv. 2 dell’O
 sull’agricoltura biologica del 22 set. 1997 (RU 1997 2498).
 Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2381).
@@ -232,29 +234,29 @@ Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 201
 
 Promovimento dell’agricoltura in generale
 
-b.10 è fornita la prova che le esigenze ecologiche sono rispettate conformemente
-agli articoli 11–25 dell’ordinanza del 23 ottobre 201311 sui pagamenti diretti
+b.9 è fornita la prova che le esigenze ecologiche sono rispettate conformemente
+agli articoli 11–25 dell’ordinanza del 23 ottobre 201310 sui pagamenti diretti
 (OPD); e
-c.12 le disposizioni dell’ordinanza del 23 ottobre 201313 sugli effettivi massimi,
-dell’OPD, dell’ordinanza del 22 settembre 199714 sull’agricoltura biologica
-e di altri atti normativi nel settore agricolo sono rispettate.15
+c.11 le disposizioni dell’ordinanza del 23 ottobre 201312 sugli effettivi massimi,
+dell’OPD, dell’ordinanza del 22 settembre 199713 sull’agricoltura biologica
+e di altri atti normativi nel settore agricolo sono rispettate.14
 3 Se un’azienda comprende più di un’unità di produzione, per centro dell’azienda
 
 s’intende il luogo nel quale si trova l’edificio principale oppure si svolgono le attività economiche principali.
-4 Il requisito di cui al capoverso 1 lettera c non è adempiuto in particolare se:16
+4 Il requisito di cui al capoverso 1 lettera c non è adempiuto in particolare se:15
 
 a.
 
 il gestore non può prendere decisioni per la gestione dell’azienda indipendentemente da gestori di altre aziende;
 
-b.17 il gestore di un’altra azienda o il suo socio, socio di società cooperativa,
+b.16 il gestore di un’altra azienda o il suo socio, socio di società cooperativa,
 azionista o rappresentante partecipa con il 25 per cento o più al capitale
 proprio o totale dell’azienda; o
 c.
 
-i lavori dell’azienda sono svolti per lo più da altre aziende senza alcuna forma di comunità riconosciuta conformemente agli articoli 10 o 12.18
+i lavori dell’azienda sono svolti per lo più da altre aziende senza alcuna forma di comunità riconosciuta conformemente agli articoli 10 o 12.17
 
-Art. 719
+Art. 718
 Art. 8
 
 Azienda con pascoli comunitari
@@ -272,9 +274,10 @@ c.
 
 dispone di edifici o di installazioni per la messa al pascolo; e
 
-d.20 è gestita da un ente di diritto pubblico, da un’almenda o da una società di
+d.19 è gestita da un ente di diritto pubblico, da un’almenda o da una società di
 persone.
 
+9
 10
 11
 12
@@ -285,7 +288,6 @@ persone.
 17
 18
 19
-20
 
 4
 
@@ -306,7 +308,7 @@ Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2
 Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 1° gen. 2009
 (RU 2008 3813).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 Art. 9
 
@@ -332,7 +334,7 @@ d.
 
 dispone di edifici o di installazioni necessari all’estivazione;
 
-e.21 è gestita durante l’estivazione; e
+e.20 è gestita durante l’estivazione; e
 f.
 
 è indipendente da altre aziende d’estivazione.
@@ -356,8 +358,8 @@ b.
 le aziende sono state gestite in modo autonomo almeno per tre anni prima
 del raggruppamento in comunità;
 
-c.22 ciascuna delle aziende, prima del raggruppamento, raggiunge un volume di
-lavoro minimo necessario di 0,25 USM;
+c.21 ciascuna delle aziende, prima del raggruppamento, raggiunge un volume di
+lavoro di almeno 0.20 USM;
 d.
 
 le aziende mettono a disposizione della comunità aziendale le loro terre
@@ -368,13 +370,13 @@ e.
 la totalità degli animali da reddito e il parco macchine diviene proprietà della
 comunità aziendale;
 
-f.23 esiste un contratto scritto sulla comunità aziendale, dal quale si evince che i
+f.22 esiste un contratto scritto sulla comunità aziendale, dal quale si evince che i
 membri gestiscono la comunità aziendale per proprio conto e a proprio
 rischio e pericolo e quindi si assumono il rischio d’impresa;
 
+20
 21
 22
-23
 
 g.
 
@@ -388,8 +390,8 @@ ripartizione fra i membri.
 
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1378).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3901).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3901).
 
@@ -419,19 +421,19 @@ un’altra comunità aziendale.
 3 Il termine di tre anni di cui al capoverso 1 lettera b non si applica alle aziende che
 
 erano state affittate particella per particella in virtù di un’autorizzazione accordata
-giusta l’articolo 31 capoverso 2 lettera e della legge federale del 4 ottobre 198524
+giusta l’articolo 31 capoverso 2 lettera e della legge federale del 4 ottobre 198523
 sull’affitto agricolo (LAAgr) o che, prima del raggruppamento, facevano già parte di
 una comunità aziendale.
 4 La comunità aziendale è considerata un’azienda.
 
-Art. 1125
+Art. 1124
 
 Aziende detentrici di animali
 
 1 Per aziende detentrici di animali s’intendono le stalle e le installazioni (senza i
 
 ricoveri per i pascoli) destinate alla detenzione regolare di animali sull’unità di
-produzione e nell’azienda d’estivazione o nell’azienda con pascoli comunitari.26
+produzione e nell’azienda d’estivazione o nell’azienda con pascoli comunitari.25
 2 Un’azienda detentrice di animali comprende:
 
 a.
@@ -443,7 +445,7 @@ b.
 
 per le aziende d’estivazione e le aziende con pascoli comunitari: le stalle e le
 installazioni dell’azienda, indipendentemente dalla distanza che le separa dal
-centro della stessa.27
+centro della stessa.26
 
 3 In alcuni casi i Cantoni possono decidere che fanno parte dell’azienda detentrice di
 
@@ -454,10 +456,10 @@ Cantoni, si considera che per ogni Cantone vi sia un’azienda detentrice di ani
 deroga al capoverso 2. I Cantoni interessati possono decidere se si tratta di un’unica
 azienda.
 
+23
 24
 25
 26
-27
 
 6
 
@@ -469,9 +471,9 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3901).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
-Art. 11a28
+Art. 11a27
 
 910.91
 
@@ -482,9 +484,9 @@ a.
 
 i gestori di cui all’articolo 2 che tengono animali;
 
-b.29 i gestori di aziende d’estivazione e di aziende con pascoli comunitari che
+b.28 i gestori di aziende d’estivazione e di aziende con pascoli comunitari che
 tengono animali.
-Art. 1230
+Art. 1229
 
 Comunità aziendale settoriale
 
@@ -523,10 +525,10 @@ la comunità ha designato un membro incaricato di rappresentarla.
 2 Il termine di tre anni di cui al capoverso 1 lettera b non si applica alle aziende che
 
 erano state affittate particella per particella in virtù di un’autorizzazione accordata
-giusta l’articolo 31 capoverso 2 lettera e LAAgr31 o che, prima della collaborazione,
+giusta l’articolo 31 capoverso 2 lettera e LAAgr30 o che, prima della collaborazione,
 facevano già parte di una comunità aziendale.
 
-Sezione 2a:32
+Sezione 2a:31
 Prestazioni per la produzione agricola e attività affini all’agricoltura
 Art. 12a
 
@@ -538,11 +540,11 @@ prestazioni per la produzione agricola s’intendono le attività agricole di
 aziende e forme di comunità fornite a terzi dietro pagamento con superfici, edifici,
 installazioni, apparecchiature e manodopera propri dell’azienda.
 
+27
 28
 29
 30
 31
-32
 
 Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2381).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
@@ -574,18 +576,15 @@ o della forma di comunità e hanno una correlazione con l’azienda.
 Sezione 3: Superfici
 Art. 13
 
-Superficie aziendale (SA)
+Superficie aziendale32
 
-La superficie aziendale comprende:
+La superficie aziendale (SA) comprende:33
 a.
 
 la superficie agricola utile;
 
-b.33
-
-la foresta (senza la superficie di pascolo dei pascoli boschivi) nonché altre
+b.34 la foresta (senza la superficie di pascolo dei pascoli boschivi) nonché altre
 superfici alberate;
-
 c.
 
 la superficie improduttiva ricoperta di vegetazione;
@@ -598,17 +597,21 @@ e.
 
 le superfici non agricole quali cave di ghiaia, cave di pietra o corsi d’acqua.
 
-Art. 14
+Art. 1435
 
-Superficie agricola utile (SAU)
+Superficie agricola utile
 
 1 Per
 
-superficie agricola utile s’intende la superficie dipendente da un’azienda,
-utilizzata per la produzione vegetale, esclusa la superficie d’estivazione (art. 24) che
-è a disposizione del gestore tutto l’anno. La superficie agricola utile comprende:
+superficie agricola utile (SAU) s’intende la superficie dipendente da
+un’azienda, utilizzata per la produzione vegetale, esclusa la superficie d’estivazione
+(art. 24) che è a disposizione del gestore tutto l’anno e che viene gestita soltanto
+dall’azienda (art. 6). La superficie agricola utile comprende:
 
+32
 33
+34
+35
 
 8
 
@@ -631,29 +634,34 @@ la superficie con colture perenni;
 e.
 
 la superficie coltivata tutto l’anno al coperto (serre, tunnel, letti di forzatura);
-
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3901).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 f.
 
 910.91
 
 la superficie con siepi e boschetti rivieraschi e campestri che non fa parte
-della foresta conformemente alla legge del 4 ottobre 199134 sulle foreste;
+della foresta conformemente alla legge del 4 ottobre 199136 sulle foreste.
 
-g.35 ...
-2 Non rientrano nella SAU i terreni da strame che:
+2 Non rientrano nella SAU:
 
 a.
 
-si trovano nella regione d’estivazione; o
+i terreni da strame che si trovano nella regione d’estivazione o che fanno parte di aziende d’estivazione o di aziende con pascoli comunitari;
 
 b.
 
-fanno parte di aziende d’estivazione o di aziende con pascoli comunitari.36
+le superfici permanentemente inerbite (art. 19) che sono gestite da aziende
+d’estivazione o da aziende con pascoli comunitari.
 
 Art. 15
 
@@ -701,8 +709,6 @@ le superfici con impianti fotovoltaici.38
 
 2 Una superficie non ha quale destinazione principale l’utilizzazione agricola se:
 
-34
-35
 36
 37
 38
@@ -721,9 +727,6 @@ c.
 la funzione di cura è predominante.
 
 RS 921.0
-Introdotta dal n. I dell’O del 9 giu. 2006 (RU 2006 2493). Abrogata dal n. I dell’O del 23
-ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3901).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3901).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
@@ -815,7 +818,7 @@ Nuovo testo giusta il n. 50 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 1° mag. 2007 (RU 2007 1469).
 RS 631.0
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 910.91
 
@@ -980,7 +983,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3901).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 910.91
 
@@ -1092,7 +1095,7 @@ Art. 29a56
 Riconoscimento di forme di azienda (art. 6–9), comunità aziendali
 (art. 10) e comunità aziendali settoriali (art. 12)
 
-1 Le aziende con un volume di lavoro di almeno 0,25 USM, le aziende con pascoli
+1 Le aziende con un volume di lavoro di almeno 0.20 USM, le aziende con pascoli
 
 comunitari, le aziende d’estivazione, le comunità aziendali e le comunità aziendali
 settoriali devono essere riconosciute dal competente servizio cantonale.57
@@ -1116,12 +1119,12 @@ con effetto dal 1° gen. 2007 (RU 2006 4833).
 Originario avanti l’art. 30. Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal
 1° gen. 2004 (RU 2003 4873).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4873).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3901).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4525).
 RS 211.412.11
 Introdotto dal n. I dell’O del 9 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2493).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 Art. 29b60
 
@@ -1254,7 +1257,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4873).
 
-Terminologia agricola. O
+O sulla terminologia agricola
 
 910.91
 
@@ -1344,7 +1347,7 @@ Ovini
 
 3.1
 3.2
-3.372
+3.3
 
 Pecore munte
 Altri ovini di oltre 1 anno
@@ -1360,13 +1363,8 @@ dell’anno)
 3.4
 
 71
-72
 
 18
-
-Nuovo testo giusta il n. II dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3901).
-Correzione dell’8 apr. 2014 (RU 2014 863).
 
 1,00
 1,00
@@ -1386,7 +1384,11 @@ Correzione dell’8 apr. 2014 (RU 2014 863).
 0,00
 0,03
 
-Terminologia agricola. O
+Nuovo testo giusta il n. II dell’O del 23 ott. 2013 (RU 2013 3901). Aggiornato dalla
+correzione dell’8 apr. 2014 (RU 2014 863) e dal n. I dell’O del 20 mag. 2015, in vigore
+dal 1° gen. 2016 (RU 2015 1753).
+
+O sulla terminologia agricola
 
 910.91
 Coefficiente per
@@ -1404,8 +1406,8 @@ Capre munte
 Altri caprini di oltre 1 anno
 Capretti fino a 1 anno (compresi nel coefficiente dell’animale
 di sesso femminile)
-Capre nane: tenuta di animali da reddito (grandi effettivi, a scopo
-di lucro)
+Capre nane di oltre 1 anno: tenuta di animali da reddito (grandi
+effettivi, a scopo di lucro)
 
 4.4
 5.
@@ -1490,7 +1492,7 @@ Ingrasso preparatorio di tacchini (ca. 6 cicli l’anno)
 0,00
 0,085
 
-0,80
+1,00
 0,40
 0,10
 0,20
