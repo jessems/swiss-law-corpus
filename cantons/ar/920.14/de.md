@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "920.14"
 title: "Verordnung über die Tierzucht"
 lang: "de"
-version: "2000-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/920.14/versions/404/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/920.14/versions/1078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Tierzucht
 
 (TZV)
 
-vom 07.12.1999 (Stand 01.01.2000)
+vom 07.12.1999 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ###### Art. 2 Fachkommission für Tierzucht
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft setzt eine Fachkommission für Tierzucht ein. Diese berät, beschliesst und vollzieht die Förderungsmassnahmen, soweit keine andere Zuständigkeit besteht. Sie ist insbesondere zuständig für die Vergabe von Zuchtbeiträgen gemäss Art. 18 des Gesetzes über die Landwirtschaft.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft setzt eine Fachkommission für Tierzucht ein. Diese berät, beschliesst und vollzieht die Förderungsmassnahmen, soweit keine andere Zuständigkeit besteht. Sie ist insbesondere zuständig für die Vergabe von Zuchtbeiträgen gemäss Art. 18 des Gesetzes über die Landwirtschaft. \*
 
 <sup>2</sup> Das Landwirtschaftsamt führt das Aktuariat der Fachkommission und leistet ihr Unterstützung beim Vollzug der Förderungsmassnahmen.
 
@@ -53,7 +53,7 @@ verordnet:
 
 ###### Art. 6 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen der Fachkommission kann innert zwanzig Tagen Rekurs an das Departement Volks- und Landwirtschaft erhoben werden.
+<sup>1</sup> Gegen Verfügungen der Fachkommission kann innert zwanzig Tagen Rekurs an das Departement Bau und Volkswirtschaft erhoben werden. \*
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
@@ -70,12 +70,16 @@ Lf. Nr. / Abl. 722
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 07.12.1999 | 01.01.2000 | Erlass | Erstfassung | 722 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 07.12.1999 | 01.01.2000 | Erstfassung | 722 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: SR 916.310
 [^2]: bGS 920.1
