@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1138/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1200/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
-vom 10.11.1992 (Stand 01.01.2015)
+vom 10.11.1992 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -370,13 +370,17 @@ vom 10.11.1992 (Stand 01.01.2015)
 
 ###### § 26b Mitwirkungsentschädigung \*
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von drei Prozent des Steuerabzuges; diese bringt die Bezugsbehörde in der Quellensteuerrechnung zum Abzug.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision, welche die Bezugsbehörde in der Quellensteuerrechnung zum Abzug bringt. Die Provision beträgt: \*
+
+- 1. \* zwei Prozente des Steuerabzugs, sofern die Abrechnung elektronisch gemäss Absatz 4 erfolgt;
+- 2. \* ein Prozent des Steuerabzugs, sofern die Abrechnung nicht gemäss Absatz 4 erfolgt;
+- 3. \* ein Prozent des Steuerabzugs auf Kapitalleistungen aus Vorsorge gemäss § 25a, höchstens aber Fr. 100.–.
 
 <sup>2</sup> Die Entschädigung kann gekürzt oder verweigert werden, wenn die Quellensteuer nicht fristgerecht oder nicht ordnungsgemäss abgerechnet wird. Verunmöglicht der Schuldner der steuerbaren Leistung eine Kontrolle der Steuererhebung, kann die Entschädigung zurückgefordert werden.
 
 <sup>3</sup> Die AHV-Ausgleichskassen erhalten für den Bezug der nach § 38a des Gesetzes einkassierten Quellensteuern eine Provision von 10 Prozent. \*
 
-<sup>4</sup> Die Abrechnung kann vom Schuldner der steuerbaren Leistung mittels elektronischem Lohnmeldeverfahren übermittelt werden. \*
+<sup>4</sup> Die Abrechnung kann vom Schuldner der steuerbaren Leistung mittels elektronischem Lohnmeldeverfahren oder online mit eQuest übermittelt werden. \*
 
 ###### § 26c \* Meldepflicht der Arbeitgeber
 
@@ -626,6 +630,10 @@ vom 10.11.1992 (Stand 01.01.2015)
 
 <sup>4</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung, Verzugs- sowie Rückerstattungszinsen werden nicht bezogen beziehungsweise nicht ausbezahlt, wenn sie nicht mehr als Fr. 30.– betragen. \*
 
+###### § 48a \* Rückkauf von Verlustscheinen
+
+<sup>1</sup> Die Steuerverwaltung regelt den Rückkauf von Verlustscheinen unter dem Nominalwert.
+
 ###### § 49 Weisungsrecht
 
 <sup>1</sup> Die Steuerverwaltung kann allen am Steuerbezug beteiligten Behörden Weisungen erteilen.
@@ -651,6 +659,8 @@ vom 10.11.1992 (Stand 01.01.2015)
 <sup>3</sup> Die Behörde prüft, ob für die steuerpflichtige Person Einschränkungen in der Lebenshaltung geboten und zumutbar sind oder gewesen wären. Einschränkungen gelten grundsätzlich als zumutbar, wenn die Auslagen die sich nach den Ansätzen für die Berechnung des betreibungsrechtlichen Existenzminimums ergebenden Lebenshaltungskosten übersteigen.
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Ein Erlass kann an Auflagen und Bedingungen geknüpft werden. Werden diese nicht erfüllt, geht die Erlassforderung nicht unter. \*
 
 ###### § 50b \* Erlassvoraussetzungen
 
@@ -877,8 +887,13 @@ ABl. 51/1992
 | § 26 Abs. 3 | 11.11.2003 | 01.01.2004 | geändert | ABl. 45/2003 |
 | § 26a | 18.10.1994 | 01.01.1995 | eingefügt | ABl. 42/1994 |
 | § 26b | 11.11.2003 | 01.01.2004 | Titel geändert | ABl. 45/2003 |
+| § 26b Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | ABl. 48/2015 |
+| § 26b Abs. 1, 1. | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
+| § 26b Abs. 1, 2. | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
+| § 26b Abs. 1, 3. | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
 | § 26b Abs. 3 | 04.12.2007 | 01.01.2008 | geändert | ABl. 49/2007 |
 | § 26b Abs. 4 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
+| § 26b Abs. 4 | 24.11.2015 | 01.01.2016 | geändert | ABl. 48/2015 |
 | § 26c | 11.11.2003 | 01.01.2004 | eingefügt | ABl. 45/2003 |
 | § 26c | 02.12.2008 | 01.01.2009 | geändert | ABl. 49/2008 |
 | § 26c Abs. 2 | 26.11.2013 | 01.01.2014 | eingefügt | ABl. 48/2013 |
@@ -923,9 +938,11 @@ ABl. 51/1992
 | § 48 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
 | § 48 Abs. 4 | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
 | § 48 Abs. 4 | 02.12.2014 | 01.01.2015 | geändert | ABl. 49/2014 |
+| § 48a | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
 | § 50 Abs. 4 | 11.11.2003 | 01.01.2004 | eingefügt | ABl. 45/2003 |
 | § 50a | 23.10.2001 | 01.01.2002 | eingefügt | ABl. 44/2001 |
 | § 50a Abs. 4 | 11.11.2003 | 01.01.2004 | aufgehoben | ABl. 45/2003 |
+| § 50a Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | ABl. 48/2015 |
 | § 50b | 27.11.2012 | 01.01.2013 | eingefügt | ABl. 48/2012 |
 | § 52 Abs. 1 | 23.10.2001 | 01.01.2002 | geändert | ABl. 44/2001 |
 | § 52 Abs. 1 | 05.12.2006 | 01.01.2007 | geändert | ABl. 49/2006 |
