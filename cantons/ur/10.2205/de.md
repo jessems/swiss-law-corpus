@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/89538/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/89540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienreglement)
-(vom 8. Juli 2003 1 ; Stand am 1. Mai 2015)
+(vom 8. Juli 2003 1 ; Stand am 1. Januar 2016)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 24 der Verordnung vom 11. Dezember 2002 über die
@@ -214,29 +214,27 @@ b) übrige Kosten wie Kleider, Wäsche und Taschengeld: bis 18 Jahre
 c) bei gesuchstellenden Personen, die bereits eine Erstausbildung abgeschlossen haben und berufsbegleitend eine zweite Ausbildung absolvieren: zusätzlich 7 000 Franken. 13
 2 Ist der gesuchstellenden Person das Wohnen bei den Eltern aus Gründen
 wie Alter oder persönliche Verhältnisse nicht zumutbar, werden die allgemeinen Lebenshaltungskosten mit folgenden Beträgen berücksichtigt:
-a) alleinstehende Personen: 25 000 Franken, abzüglich der Betrag der
-ausbezahlten Prämienverbilligung;
+a) alleinstehende Personen: zusätzlich zu den Ansätzen gemäss Artikel 9a
+Absatz 1 Buchstabe b: 7 000 Franken abzüglich des Betrags der ausbezahlten Prämienverbilligung; 14
 b) verheiratete Personen oder Personen in eingetragener Partnerschaft:
-36 000 Franken, abzüglich der Betrag der ausbezahlten Prämienverbilligung; 14
+36 000 Franken, abzüglich der Betrag der ausbezahlten Prämienverbilligung; 15
 c) für jedes minderjährige oder in Ausbildung stehende Kind, für dessen
 Unterhalt die gesuchstellende Person zu sorgen hat: 6 000 Franken.
-3 Absatz 2 findet keine Anwendung: 15
-a) bei gesuchstellenden Personen, die Sozialhilfe beziehen;
-b) bei anerkannten Flüchtlingen.
+3 … 16
 Artikel 10
 
 Zumutbare Eigenleistung
 
-1 Die zumutbare Eigenleistung setzt sich zusammen aus: 16
+1 Die zumutbare Eigenleistung setzt sich zusammen aus: 17
 
 a) dem Betrag nach Artikel 12 Absatz 1 Buchstabe a;
 b) dem Reinvermögen nach Artikel 53 des Gesetzes über die direkten
 Steuern im Kanton Uri abzüglich 20 000 Franken und abzüglich 10 000
 Franken für jedes minderjährige oder in Ausbildung stehende Kind, für
 dessen Unterhalt die gesuchstellende Person zu sorgen hat, geteilt
-durch die mutmassliche Ausbildungsdauer in Jahren. 17
+durch die mutmassliche Ausbildungsdauer in Jahren. 18
 2 Das minimale anrechenbare Einkommen (obligatorischer Ferienverdienst)
-beträgt für Vollzeitausbildungen: 18
+beträgt für Vollzeitausbildungen: 19
 a) auf der Sekundarstufe II bis zum Alter von 19 Jahren 1 000 Franken;
 b) auf der Sekundarstufe II im Alter von über 19 Jahren 3 000 Franken;
 ___________
@@ -245,18 +243,21 @@ ___________
 Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2011).
 14
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+15
 Fassung gemäss RRB vom 9. Januar 2007, in Kraft gesetzt auf den 1. Februar 2007
 (AB vom 19. Januar 2007).
-15
-Eingefügt durch RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
-(AB vom 23. Januar 2015).
 16
+Aufgehoben gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+17
 Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
 (AB vom 23. April 2004).
-17
+18
 Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2010).
-18
+19
 Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
 (AB vom 23. Januar 2015).
 
@@ -265,9 +266,10 @@ Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 201
 10.2205
 c) auf der Tertiärstufe 3 000 Franken.
 3 Bei Lernenden wird beim Lohn ein Freibetrag von 3 000 Franken in Abzug
-gebracht. 19
+gebracht. 20
 4 Liegt bei Vollzeitausbildung der tatsächliche Ferienverdienst über 15 000
-Franken, wird der darüber liegende Betrag zum obligatorischen Ferienverdienst hinzugerechnet. 20
+Franken, wird der darüber liegende Betrag zum obligatorischen Ferienverdienst hinzugerechnet. 21
+5 Die Berechnung gemäss Absatz 1 für verheiratete gesuchstellende Personen gilt analog auch für eheähnliche Gemeinschaften. 22
 Artikel 11
 
 Zumutbare Fremdleistung
@@ -278,17 +280,17 @@ beitrages.
 2 Der mögliche Elternbeitrag errechnet sich aus der Differenz zwischen dem
 
 anrechenbaren Einkommen und den stipendienrechtlichen Abzügen.
-Artikel 12 21
+Artikel 12 23
 
 Anrechenbares Einkommen und
 anrechenbares Vermögen
 
-1 Das anrechenbare Einkommen setzt sich zusammen aus: 22
+1 Das anrechenbare Einkommen setzt sich zusammen aus: 24
 
 a) dem Total der steuerbaren Einkünfte nach Artikel 18 bis 23 und 27 bis
-28 des Gesetzes über die direkten Steuern im Kanton Uri 23 , korrigiert um
+28 des Gesetzes über die direkten Steuern im Kanton Uri 25 , korrigiert um
 die Abzüge nach Artikel 31 bis 36 und Artikel 38 Absatz 1 Buchstabe d
-und f des Gesetzes über die direkten Steuern im Kanton Uri 24 ;
+und f des Gesetzes über die direkten Steuern im Kanton Uri 26 ;
 b) zuzüglich 6 Prozent des anrechenbaren Vermögens;
 c) zuzüglich der an den Familienhaushalt ausbezahlten Prämienverbilligung.
 2 Als anrechenbares Vermögen gilt das Reinvermögen nach Artikel 53 des
@@ -296,42 +298,45 @@ Gesetzes über die direkten Steuern im Kanton Uri abzüglich eines Betrages
 von 50 000 Franken.
 
 ___________
-19
+20
 
 Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2010).
-20
+21
 Eingefügt durch RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
 (AB vom 23. Januar 2015).
-21
+22
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 19. Januar 2016).
+23
 Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2010).
-22
+24
 Fassung gemäss RRB vom 13. Januar 2015, in Kraft gesetzt auf den 1. Februar 2015
 (AB vom 23. Januar 2015).
-23
+25
 RB 3.2211
-24
+26
 RB 3.2211
 
 6
 
 10.2205
-Artikel 13 25
+Artikel 13 27
 
 Stipendienrechtliche Abzüge
 
 1 Die stipendienrechtlichen Abzüge betragen:
 
-a) 60 000 Franken 26 für in rechtlich und tatsächlich ungetrennter Ehe oder
+a) 60 000 Franken 28 für in rechtlich und tatsächlich ungetrennter Ehe oder
 eingetragener Partnerschaft Lebende;
 b) 50 000 Franken für Alleinerziehende;
 c) 7 000 Franken für jedes minderjährige oder in Ausbildung stehende
 Kind, für dessen Unterhalt die Eltern oder der allein erziehende Elternteil
 sorgt;
 d) die Staats-, Gemeinde-, Kirchen- und Bundessteuern der massgebenden Steuerveranlagung.
-2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 27
-Artikel 13a 28 Besondere Fälle
+2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 29
+Artikel 13a 30 Besondere Fälle
 1 Ist ein Elternteil der gesuchstellenden Person mit einer neuen Partnerin
 
 oder einem neuen Partner verheiratet, werden die stipendienrechtlichen
@@ -347,16 +352,16 @@ Bei der teilweisen Eltern unabhängigen Berechnung nach Artikel 13 Absatz 3 der 
 Elternbeitrages angerechnet, der nach Abzug allfälliger Beiträge an die weiteren sich in Ausbildung befindenden Kinder 40 000 Franken übersteigt.
 
 ___________
-25
+27
 
 Fassung gemäss RRB vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 25. August 2006).
-26
+28
 Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
-27
+29
 Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2011).
-28
+30
 Eingefügt durch RRB vom 6. März 2012, in Kraft gesetzt auf den 1. April 2012
 (AB vom 16. März 2012).
 
@@ -371,10 +376,10 @@ Artikel 15
 
 Höchst- und Mindestansätze
 
-1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 29
+1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 31
 
-a) 11 000 Franken bei unmündigen gesuchstellenden Personen;
-b) 14 000 Franken bei mündigen ledigen gesuchstellenden Personen;
+a) 12 000 Franken bei unmündigen gesuchstellenden Personen; 32
+b) 16 000 Franken bei mündigen gesuchstellenden Personen; 33
 c) 19 000 Franken bei verheirateten oder in eingetragener Partnerschaft
 lebenden gesuchstellenden Personen;
 d) 32 000 Franken bei verheirateten oder in eingetragener Partnerschaft
@@ -407,24 +412,30 @@ Verzinsung
 
 folgenden Monat zu verzinsen. Der Beginn der Verzinsung kann in begründeten Fällen aufgeschoben werden.
 2 Das Direktionssekretariat der Bildungs- und Kulturdirektion setzt den Beginn der Zinspflicht in Form einer Verfügung schriftlich fest.
-3 Sofern das Darlehen innert vier Monaten ab Beginn der Zinspflicht vollständig zurückbezahlt wird, entfällt die Zahlung eines Zinses. 30
-Artikel 18
-
-Zinssatz
-
-Der Zinssatz entspricht dem Satz für variable 1. Hypotheken der Urner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Januar.
+3 Sofern das Darlehen innert vier Monaten ab Beginn der Zinspflicht vollständig zurückbezahlt wird, entfällt die Zahlung eines Zinses. 34
 ___________
-29
+31
 
 Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2010).
-30
+32
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 19. Januar 2016).
+33
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 19. Januar 2016).
+34
 Eingefügt durch RRB vom 14. April 2015, in Kraft gesetzt auf den 1. Mai 2015 (AB vom
 24. April 2015).
 
 8
 
 10.2205
+Artikel 18
+
+Zinssatz
+
+Der Zinssatz entspricht dem Satz für variable 1. Hypotheken der Urner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Januar.
 Artikel 19
 
 Beginn der Rückzahlungspflicht
@@ -465,6 +476,10 @@ Mitteilung des Entscheides
 
 Das Direktionssekretariat der Bildungs- und Kulturdirektion teilt den Entscheid über die Gewährung des Ausbildungsbeitrages der gesuchstellenden
 Person und dem Amt für Finanzen in Form einer Verfügung schriftlich mit.
+
+9
+
+10.2205
 Artikel 23
 
 Ausfertigung des Darlehensvertrages
@@ -472,21 +487,9 @@ Ausfertigung des Darlehensvertrages
 1 Das Direktionssekretariat der Bildungs- und Kulturdirektion fertigt den Dar-
 
 lehensvertrag aus und unterbreitet ihn der Darlehensnehmerin oder dem
-Darlehensnehmer zur Unterzeichnung. 31
-___________
-31
-
-Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-
-9
-
-10.2205
-2 Bei
-
-unmündigen Personen ist der Darlehensvertrag zusätzlich von der
+Darlehensnehmer zur Unterzeichnung. 35
+2 Bei unmündigen Personen ist der Darlehensvertrag zusätzlich von der
 gesetzlichen Vertretung zu unterzeichnen.
-
 Artikel 24
 
 Auszahlung
@@ -501,7 +504,7 @@ Artikel 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 32 wird aufgehoben.
+Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 36 wird aufgehoben.
 Artikel 26
 
 Inkrafttreten
@@ -513,8 +516,11 @@ Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-32
+35
 
+Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+36
 RB 10.2205
 
 10
