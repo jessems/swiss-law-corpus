@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/50171/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50172/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 aprile 2015)
+del 8 dicembre 2005 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
@@ -77,9 +77,9 @@ Se dei giorni festivi cadono in una sessione, questa può venire anticipata o po
 Art. 3
 3. Non partecipazione
 1
-La non partecipazione ad una sessione deve essere annunciata in anticipo al competente ufficio di circolo, di regola al più tardi due settimane prima dell'inizio della
-sessione. L'ufficio di circolo comunica alla Cancelleria dello Stato il subentro di supplenti, al più tardi il venerdì precedente l'apertura della sessione. Sono fatti salvi casi
-particolari.
+La non partecipazione ad una sessione deve essere annunciata in anticipo al comitato regionale, di regola al più tardi due settimane prima dell'inizio della sessione. Il
+comitato regionale comunica alla Cancelleria dello Stato il subentro di supplenti, al
+più tardi il venerdì precedente l'apertura della sessione. Sono fatti salvi casi particolari. *
 Art. 4
 4. Invio della documentazione
 1
@@ -1281,6 +1281,7 @@ Decisione
 12.06.2014
 12.06.2014
 12.06.2014
+13.01.2015
 11.02.2015
 
 26
@@ -1321,6 +1322,7 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2016
 01.04.2015
 
 Elemento
@@ -1359,6 +1361,7 @@ Art. 40 cpv. 3
 Art. 41 cpv. 1
 Art. 41 cpv. 3
 Art. 43 cpv. 1
+Art. 3 cpv. 1
 Art. 62a cpv. 2
 
 Cambiamento
@@ -1398,10 +1401,12 @@ modifica
 abrogazione
 modifica
 modifica
+modifica
 
 Rimando AGS
 2007, 1043
 2010, 4820
+2015-002
 2015-014
 
 170.140
@@ -1409,6 +1414,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 1
 Art. 11 cpv. 4, i)
 Art. 11 cpv. 4, u)
 Art. 22 cpv. 2, c)
@@ -1447,6 +1453,7 @@ Art. 73 cpv. 5
 
 Decisione
 08.12.2005
+13.01.2015
 18.04.2012
 31.08.2006
 17.10.2006
@@ -1485,6 +1492,7 @@ Decisione
 
 Entrata in vigore
 01.08.2006
+01.01.2016
 01.08.2012
 01.01.2008
 01.05.2007
@@ -1527,6 +1535,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
 modifica titolo
@@ -1560,6 +1569,7 @@ modifica
 modifica
 
 Rimando AGS
+2015-002
 2007, 1043
 2010, 4820
 2015-014
