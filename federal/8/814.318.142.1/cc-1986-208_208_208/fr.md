@@ -5,19 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2015-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20151116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20151116-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-814.318.142.1
-
 Ordonnance
 sur la protection de l’air
-(OPair)
-du 16 décembre 1985 (Etat le 16
 
-novembre 2015)
+814.318.142.1
+
+(OPair)
+du 16 décembre 1985 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection
@@ -679,7 +678,7 @@ particulier le programme de calcul pour les poêles de faïence de la
 Société suisse des entrepreneurs poêliers et carreleurs23, ou
 2. dans lesquels un système de captage des poussières réduit la concentration des matières solides dans les effluents gazeux d’au moins 60 % en
 régime normal.
-2 ... 24
+2 …24
 3 Les cantons peuvent autoriser l’expérimentation pratique, pendant au maximum
 
 deux ans, d’un nombre limité d’installations non encore au bénéfice d’une déclaration de conformité. Les installations qui, à l’échéance de ce délai, n’auront pas de
@@ -2847,11 +2846,12 @@ Installations de zingage
 
 34
 
-Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124) et du 15 déc. 1997
+Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124), du 15 déc. 1997
 (RO 1998 223), le ch. 5 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires (RO 1999 2045), le ch. II de l’O du 30 avr. 2003 (RO 2003 1345), le ch. II 5 de
 l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets (RO 2005 4199), le ch. II
-des O du 4 juil. 2007 (RO 2007 3875), du 18 juin 2010 (RO 2010 2965) et du
-14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
+des O du 4 juil. 2007 (RO 2007 3875), du 18 juin 2010 (RO 2010 2965), du 14 oct. 2015
+(RO 2015 4171) et le ch. 7 de l’annexe 6 de l’O du 4 déc. 2015 sur les déchets, en vigueur
+depuis le 1er janv. 2016 (RO 2015 5699).
 
 Protection de l’air. O
 
@@ -2980,18 +2980,22 @@ Fours à ciment et fours à chaux hydraulique
 Combustibles et déchets
 
 1 Le ch. 81 n’est pas applicable aux fours à ciment.
-2 Les déchets ne seront transformés ou valorisés dans des fours à ciment que si leur
+2 Les déchets ne peuvent être valorisés dans des fours à ciment que s’ils s’y prêtent
 
-nature, leur quantité et leur composition s’y prêtent. L’OFEV édicte des directives à
-ce sujet.
+selon l’art. 24 de l’ordonnance du 4 décembre 2015 sur les déchets70.
+
+111bis Grandeur de référence
+Les valeurs limites d’émission se rapportent à une teneur en oxygène dans les
+effluents gazeux de 10 % (% vol).
 
 112
 
 Oxydes d’azote
 
 Les émissions d’oxydes d’azote (monoxyde et dioxyde), exprimées en dioxyde
-d’azote, doivent être limitées dans la mesure où le permettent la technique et l’exploitation et où cela est économiquement supportable; elles ne dépasseront en aucun
-cas 800 mg/m3 et seront si possible inférieures.
+d’azote, doivent être limitées dans la mesure où le permettent la technique et
+l’exploitation et où cela est économiquement supportable; elles ne dépasseront en
+aucun cas 500 mg/m3 et seront si possible inférieures.
 
 113
 
@@ -2999,6 +3003,88 @@ Oxydes de soufre
 
 Les émissions d’oxydes de soufre, exprimées en anhydride sulfureux, ne doivent pas
 dépasser 500 mg/m3.
+
+114
+
+Composés organiques sous forme de gaz
+
+1 Les limitations des émissions selon l’annexe 1, ch. 7, ne sont pas applicables.
+2 Les émissions de composés organiques sous forme de gaz sont exprimées en car-
+
+bone total et ne doivent pas dépasser 80 mg/m3.
+
+115
+
+Poussières
+
+Les émissions sous forme de poussières ne doivent pas dépasser 20 mg/m3.
+
+116
+
+Mercure et cadmium
+
+Les émissions de mercure et de cadmium ainsi que de leurs composés, exprimées en
+métaux, ne doivent pas dépasser 0,05 mg/m3 pour chacun d’entre eux.
+
+70
+
+36
+
+RS 814.600
+
+Protection de l’air. O
+
+117
+
+814.318.142.1
+
+Plomb et zinc
+
+Les émissions de plomb et de zinc ainsi que de leurs composés, exprimées en métaux, ne doivent pas dépasser 1 mg/m3 pour chacun d’entre eux.
+
+118
+
+Dioxines et furanes
+
+Les émissions de polychlorodibenzo-p-dioxines (dioxines) et de dibenzofuranes
+(furanes), exprimées en somme des équivalents de toxicité selon la norme EN
+1948-171, ne doivent pas dépasser 0,1 ng/m3.
+
+119
+
+Surveillance
+
+1 Il convient de mesurer et de relever en permanence la teneur dans les effluents
+
+gazeux:
+a.
+
+en oxydes d’azote;
+
+b.
+
+en oxydes de soufre;
+
+c.
+
+en composés organiques sous forme de gaz;
+
+d.
+
+en poussières.
+
+2 Quiconque utilise des déchets contenant des composés organiques comme matière
+
+première pour la fabrication de ciment doit, en plus des exigences de l’al. 1:
+a.
+
+mesurer et relever en permanence la teneur en benzène dans les effluents
+gazeux;
+
+b.
+
+vérifier annuellement si les valeurs limites d’émissions notamment pour le
+benzo[a]pyrène et le dibenzo[a,h]anthracène sont respectées.
 
 12
 121
@@ -3017,6 +3103,20 @@ Composés du fluor
 1 La limitation des émissions pour les composés du fluor selon l’annexe 1, ch. 5 et 6,
 
 n’est pas applicable.
+
+71
+
+La norme mentionnée peut être consultée gratuitement auprès de l’Office fédéral de
+l’environnement (OFEV), Worblentalstr. 68, 3063 Ittigen, ou être commandée contre
+paiement auprès de l’Association Suisse de Normalisation (SNV), Bürglistrasse 29,
+8400 Winterthour, www.snv.ch
+
+37
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
 2 Les émissions de composés du fluor, exprimées en acide fluorhydrique, ne doivent
 
 pas dépasser 250 g/h.
@@ -3028,12 +3128,6 @@ Oxydes d’azote
 Les émissions d’oxydes d’azote (monoxyde et dioxyde), exprimées en dioxyde
 d’azote, doivent être limitées dans la mesure où le permettent la technique et l’exploitation et où cela est économiquement supportable; lorsque le débit massique est
 égal ou supérieur à 2000 g/h, elles ne dépasseront en aucun cas 150 mg/m3.
-
-36
-
-814.318.142.1
-
-Protection de l’air. O
 
 124
 
@@ -3088,6 +3182,9 @@ pas applicable.
 
 d’azote, doivent être limitées dans la mesure où le permettent la technique et l’exploitation et où cela est économiquement supportable; elles ne dépasseront en aucun
 cas les valeurs suivantes:
+
+38
+
 a.
 
 verre creux:
@@ -3100,6 +3197,10 @@ autres verres:
 
 6,5 kg par tonne de verre produit
 
+814.318.142.1
+
+Protection de l’air. O
+
 134
 
 …
@@ -3110,13 +3211,7 @@ Oxydes de soufre
 
 Les émissions d’oxydes de soufre issues de la matière première, exprimées en anhydride sulfureux, ne dépasseront pas 500 mg/m3.
 
-37
-
-814.318.142.1
-
 136
-
-Protection de l’équilibre écologique
 
 Applicabilité du ch. 81
 
@@ -3173,25 +3268,25 @@ de 20 à 50 t/jour
 
 2,0
 
+39
+
+814.318.142.1
+
 plus de 50 t/jour
 
-0,5
-
 222
+
+Protection de l’équilibre écologique
+
+0,5
 
 Sulfure d’hydrogène
 
 1 Les effluents gazeux doivent subir une postcombustion.
 2 Les émissions de sulfure d’hydrogène ne doivent pas dépasser 10 mg/m3.
 
-38
-
-Protection de l’air. O
-
 23
 231
-
-814.318.142.1
 
 Installations pour la production de chlore
 Chlore
@@ -3240,8 +3335,14 @@ Installations pour la fabrication de noir de fumée
 
 Les émissions sous forme de poussières ne doivent pas dépasser au total 20 mg/m3.
 
+40
+
+Protection de l’air. O
+
 28
 281
+
+814.318.142.1
 
 Installations pour la fabrication de carbone (carbone cuit) ou
 d’électrographite
@@ -3251,13 +3352,7 @@ Substances organiques
 dépasser la limitation des émissions fixée aux ch. 282 à 284.
 2 La limitation des émissions selon l’annexe 1, ch. 7, n’est pas applicable.
 
-39
-
-814.318.142.1
-
 282
-
-Protection de l’équilibre écologique
 
 Mixage et façonnage
 
@@ -3303,6 +3398,12 @@ Définition et champ d’application
 Le présent chiffre s’applique aux installations pour la distillation ou au raffinage de
 pétrole et de produits pétroliers ainsi qu’aux installations pour la fabrication d’hydrocarbures.
 
+41
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
 312 Fours de raffinerie
 312.1 Grandeurs de référence
 1 Les valeurs limites d’émission se rapportent à une teneur en oxygène des effluents
@@ -3311,12 +3412,6 @@ gazeux de 3 % (% vol).
 2 La puissance calorifique totale de la raffinerie sert à déterminer les exigences rela-
 
 tives à la limitation des émissions provenant des fours.
-
-40
-
-Protection de l’air. O
-
-814.318.142.1
 
 312.2 Oxydes de soufre
 Les émissions d’oxydes de soufre, exprimées en anhydride sulfureux, ne dépasseront
@@ -3370,8 +3465,13 @@ Autres sources d’émissions
 
 pération. Ils seront réutilisés, subiront une épuration, seront incinérés ou encore brûlés dans une torchère. Cette disposition vaut en particulier pour:
 a.
+42
 
 les dispositifs de détente et de vidange;
+
+814.318.142.1
+
+Protection de l’air. O
 
 b.
 
@@ -3393,12 +3493,6 @@ f.
 
 le transvasement de matières premières, de produits intermédiaires ou finis,
 qui présentent une pression de vapeur supérieure à 13 mbar à une température de 20 °C.
-
-41
-
-814.318.142.1
-
-Protection de l’équilibre écologique
 
 2 Les dispositifs de détente utilisés en cas de catastrophe ou d’incendie ne doivent
 
@@ -3453,7 +3547,13 @@ Entreposage
 Pour limiter les émissions pendant l’entreposage, on prévoira des réservoirs à toit
 fixe avec membrane flottante ou des réservoirs à toit flottant munis de joints efficaces, ou encore des mesures équivalentes.
 
+43
+
+814.318.142.1
+
 33
+
+Protection de l’équilibre écologique
 
 Installations pour le transvasement de l’essence
 
@@ -3467,12 +3567,6 @@ vapeur.
 bles aux postes de distribution d’essence.
 3 Les postes de distribution d’essence seront équipés et exploités de manière que:
 
-42
-
-Protection de l’air. O
-
-814.318.142.1
-
 a.
 
 les émissions de gaz ou de vapeurs organiques produites lors de leur approvisionnement soient confinées et refoulées dans les conteneurs de transport
@@ -3483,7 +3577,7 @@ l’air libre pendant le fonctionnement normal;
 b.
 
 pendant le ravitaillement des véhicules équipés d’orifices de remplissage
-normalisés70, les émissions de substances organiques ne dépassent pas 10 %
+normalisés72, les émissions de substances organiques ne dépassent pas 10 %
 du total des substances organiques contenues dans les vapeurs refoulées.
 Cette condition est réputée satisfaite lorsque les résultats des mesures effectuées par un service officiel l’attestent et que le système de récupération des
 vapeurs est installé et exploité comme il se doit.
@@ -3517,28 +3611,27 @@ Cubilots
 Poussières
 
 Les émissions sous forme de poussières ne doivent pas dépasser au total 20 mg/m3.
+72
 
-422
-
-Monoxyde de carbone
-
-Les émissions de monoxyde de carbone dans les effluents gazeux des fours à air
-chaud avec récupérateur auto-alimenté en aval ne doivent pas dépasser 1000 mg/m3.
-
-70
+44
 
 ISO 13331
 La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
 Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
 suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
 
-43
+Protection de l’air. O
+
+422
 
 814.318.142.1
 
-423
+Monoxyde de carbone
 
-Protection de l’équilibre écologique
+Les émissions de monoxyde de carbone dans les effluents gazeux des fours à air
+chaud avec récupérateur auto-alimenté en aval ne doivent pas dépasser 1000 mg/m3.
+
+423
 
 Applicabilité du ch. 81
 
@@ -3592,20 +3685,19 @@ Poussières
 
 Les émissions sous forme de poussières ne doivent pas dépasser au total 10 mg/m3.
 
+45
+
+814.318.142.1
+
 452
+
+Protection de l’équilibre écologique
 
 Dispositions complémentaires pour les usines de zingage à chaud
 
 1 Les valeurs limites d’émission se rapportent à une quantité d’air évacué de 3000 m3
 
 par mètre carré de surface de bain de zinc et par heure.
-
-44
-
-Protection de l’air. O
-
-814.318.142.1
-
 2 Les émissions de zinc seront récupérées à 80 % au moins; à cette fin, on installera
 
 une enceinte couverte, une hotte, une aspiration latérale, ou on appliquera toute autre
@@ -3660,19 +3752,20 @@ Grandeur de référence
 Les valeurs limites d’émission se rapportent à une teneur en oxygène des effluents
 gazeux de 5 % (% vol).
 
+46
+
+Protection de l’air. O
+
 473
+
+814.318.142.1
 
 Oxydes d’azote
 
 Les émissions d’oxydes d’azote, exprimées en dioxyde d’azote, ne dépasseront pas
 les valeurs qui ressortent du diagramme ci-après.
-45
-
-814.318.142.1
 
 474
-
-Protection de l’équilibre écologique
 
 Mesures
 
@@ -3685,8 +3778,14 @@ Applicabilité du ch. 81
 
 Le ch. 81 est applicable.
 
+47
+
+814.318.142.1
+
 48
 481
+
+Protection de l’équilibre écologique
 
 Aciéries électriques
 Champ d’application
@@ -3695,13 +3794,7 @@ Le présent chiffre s’applique aux installations électriques de production d�
 coulée continue comprise, d’une capacité de fusion supérieure à 2,5 tonnes d’acier
 par heure.
 
-46
-
-Protection de l’air. O
-
 482
-
-814.318.142.1
 
 Poussières
 
@@ -3713,7 +3806,7 @@ Dioxines et furanes
 
 Les dibenzo-p-dioxines (dioxines) et les dibenzofuranes (furanes) émis par les fours
 à arc électrique, exprimés en somme des équivalents de toxicité selon la norme
-EN 1948-171, ne dépasseront pas 0,1 ng/m3.
+EN 1948-173, ne dépasseront pas 0,1 ng/m3.
 
 5
 51
@@ -3731,26 +3824,20 @@ Distances minimales
 
 Lors de la construction d’une installation, il y a lieu de respecter les distances minimales jusqu’à la zone habitée, requises par les règles de l’élevage. Sont notamment
 considérées comme règles de l’élevage les recommandations de la Station fédérale
-de recherche d’économie d’entreprise et de génie rural72.
+de recherche d’économie d’entreprise et de génie rural74.
 
 513
 
 Systèmes d’aération
 
-Les systèmes d’aération doivent répondre aux règles de la technique. Sont notamment considérées comme telles les recommandations de la «Schweizerische Stallklima-Norm»73. Elles existent uniquement en allemand.
+Les systèmes d’aération doivent répondre aux règles de la technique. Sont notamment considérées comme telles les recommandations de la «Schweizerische Stallklima-Norm»75. Elles existent uniquement en allemand.
 
-52
-521
-
-Fumoirs
-Champ d’application
-
-Le présent chiffre s’applique aux fumoirs pour la viande, la charcuterie et les poissons.
-
-71
-
-72
 73
+
+74
+75
+
+48
 
 La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
 Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
@@ -3758,13 +3845,19 @@ suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
 Source: Station de recherche Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
 Source: Institut für Nutzierwissenschaften, ETH-Zentrum, 8092 Zürich.
 
-47
+Protection de l’air. O
+
+52
+521
 
 814.318.142.1
 
-522
+Fumoirs
+Champ d’application
 
-Protection de l’équilibre écologique
+Le présent chiffre s’applique aux fumoirs pour la viande, la charcuterie et les poissons.
+
+522
 
 Production de la fumée
 
@@ -3838,6 +3931,12 @@ Exigences relatives à la construction et à l’exploitation
 1 Les installations de production automatisées et les entrepôts, pouvant dégager des
 
 odeurs, seront aménagés dans des locaux fermés.
+49
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
 2 Les effluents gazeux dégageant de mauvaises odeurs seront récupérés et acheminés
 
 vers une installation d’épuration des gaz.
@@ -3845,13 +3944,7 @@ vers une installation d’épuration des gaz.
 
 neurs fermés.
 
-48
-
-Protection de l’air. O
-
 533
-
-814.318.142.1
 
 Applicabilité du ch. 81
 
@@ -3884,7 +3977,7 @@ au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81
 
 55
 
-...
+…
 
 56
 561
@@ -3896,32 +3989,33 @@ Substances organiques
 2 Les émissions de substances organiques sous forme de gaz ou de vapeur sont
 
 exprimées en carbone total. Pour les installations d’une capacité de torréfaction supérieure à 100 kg de matière brute par heure, elles ne dépasseront pas les valeurs suivantes:
+
+50
+
 a.
 
 installations d’une capacité de torréfaction jusqu’à 750 kg/h:
+
+150 mg/m3
 
 b.
 
 installations d’une capacité de torréfaction supérieure à 750 kg/h: 50 mg/m3
 
-562
+814.318.142.1
 
-150 mg/m3
+Protection de l’air. O
+
+562
 
 Applicabilité du ch. 81
 
 Lorsqu’il s’agit d’une installation dans laquelle des produits sont traités directement
 au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81.
 
-49
-
-814.318.142.1
-
 6
 61
 611
-
-Protection de l’équilibre écologique
 
 Revêtements et impression
 Installations pour l’application de revêtements et pour
@@ -3986,13 +4080,17 @@ cuisson
 
 installations de séchage ou de cuisson fonctionnant à des températures supérieures à
 120 °C.
+
+51
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
 2 Pour un débit massique supérieur à 250 g/h, les émissions de substances organi-
 
 ques, sous forme de gaz ou de vapeur, exprimées en carbone total, ne dépasseront
 pas les valeurs suivantes:
-
-50
-
 a.
 
 pour les rotatives offset à bobines:
@@ -4005,11 +4103,7 @@ pour tous les autres équipements:
 
 50 mg/m3
 
-Protection de l’air. O
-
 615
-
-814.318.142.1
 
 Applicabilité du ch. 81
 
@@ -4020,7 +4114,8 @@ au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81
 71
 
 Déchets
-Installations pour l’incinération des déchets urbains et des déchets spéciaux
+Installations pour l’incinération des déchets urbains et des
+déchets spéciaux
 Champ d’application et définitions
 
 711
@@ -4071,9 +4166,19 @@ les déchets selon l’annexe 5, ch. 3, al. 2, let. b.
 
 3 Sont réputés déchets spéciaux les déchets désignés comme tels dans la liste des
 
-déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)74.
+déchets établie en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets (OMD)76.
+
+76
+
+52
+
+RS 814.610
+
+Protection de l’air. O
 
 712
+
+814.318.142.1
 
 Applicabilité de l’annexe 1
 
@@ -4082,17 +4187,7 @@ Applicabilité de l’annexe 1
 
 l’est indépendamment des débits massiques qui y sont fixés.
 
-74
-
-RS 814.610
-
-51
-
-814.318.142.1
-
 713
-
-Protection de l’équilibre écologique
 
 Grandeur de référence et évaluation des émissions
 
@@ -4112,12 +4207,12 @@ avec des déchets liquides:
 
 3 % (% vol)
 
+c.
+
 installations pour l’incinération de déchets solides seuls ou
 avec des déchets liquides ou gazeux:
 
 11 % (% vol)
-
-c.
 
 2 Pour évaluer les émissions, on calculera la moyenne des valeurs enregistrées pen-
 
@@ -4185,39 +4280,32 @@ total:
 
 20 mg/m3
 
-k.
-
 monoxyde de carbone:
 
 50 mg/m3
 
-l.
-
-dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité
-selon la norme EN 1948-175
-
-0,1 ng/m3
-
 f.
 g.
+
+k.
+
+53
+
+814.318.142.1
+
+l.
+
+Protection de l’équilibre écologique
+
+dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité
+selon la norme EN 1948-177
+
+0,1 ng/m3
 
 2 Pour
 
 les installations présentant une teneur en oxydes d’azote (monoxyde et
 dioxyde), exprimés en dioxyde d’azote, de 1000 mg/m3 ou plus dans le gaz brut,
-
-75
-
-52
-
-La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
-Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
-suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
-
-Protection de l’air. O
-
-814.318.142.1
-
 l’autorité peut, en dérogation de l’al. 1, let. h, fixer une valeur limite d’émission
 moins sévère pour l’ammoniac et les composés de l’ammonium.
 
@@ -4269,7 +4357,19 @@ tallations d’une puissance calorifique inférieure à 350 kW.
 qui, de par leur composition, ne peuvent pas être éliminés en tant que déchets
 urbains.
 
+77
+
+54
+
+La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
+Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
+suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
+
+Protection de l’air. O
+
 719
+
+814.318.142.1
 
 Incinération de déchets particulièrement dangereux pour
 l’environnement
@@ -4281,14 +4381,9 @@ communiquera le résultat à l’autorité compétente.
 
 émissions qui sont à la fois hautement toxiques et difficilement dégradables, tels les
 hydrocarbures aromatiques polyhalogénés.
-53
-
-814.318.142.1
 
 72
 721
-
-Protection de l’équilibre écologique
 
 Installations pour l’incinération de bois usagé, de déchets de
 papier et d’autres déchets similaires
@@ -4331,22 +4426,27 @@ Les émissions sous forme de poussières ne dépasseront pas les valeurs suivant
 a.
 
 pour les installations ayant une puissance calorifique inférieure
-ou égale à 10 MW:
 20 mg/m3
+ou égale à 10 MW:
 
 b.
 
 pour les installations ayant une puissance calorifique supérieure
-à 10 MW:
 10 mg/m3
+à 10 MW:
 
 724
 
 Plomb et zinc
 
 Les émissions de plomb et de zinc ne dépasseront pas au total 5 mg/m3.
+55
+
+814.318.142.1
 
 725
+
+Protection de l’équilibre écologique
 
 Substances organiques
 
@@ -4360,13 +4460,6 @@ bone total et ne dépasseront pas 50 mg/m3.
 Monoxyde de carbone et oxydes d’azote
 
 1 Les émissions de monoxyde de carbone ne dépasseront pas 250 mg/m3.
-
-54
-
-Protection de l’air. O
-
-814.318.142.1
-
 2 Les émissions d’oxydes d’azote des installations ayant une puissance calorifique
 supérieure à 10 MW, exprimées en dioxyde d’azote, ne dépasseront pas 150 mg/m3.
 
@@ -4413,7 +4506,13 @@ Champ d’application
 
 1 Le présent chiffre s’applique aux installations d’incinération ou de décomposition
 
-thermique des déchets biogènes solides et des produits issus de l’agriculture, mélangés ou non à du bois de chauffage au sens de l’annexe 5. Les engrais de ferme et les
+thermique des déchets biogènes solides et des produits issus de l’agriculture, mélan56
+
+814.318.142.1
+
+Protection de l’air. O
+
+gés ou non à du bois de chauffage au sens de l’annexe 5. Les engrais de ferme et les
 autres déchets et produits à odeur forte ne doivent être ni incinérés ni décomposés
 thermiquement dans de telles installations.
 2 Lorsque de tels déchets et produits sont incinérés avec des déchets selon le ch. 711
@@ -4424,13 +4523,7 @@ ou 721, les dispositions des ch. 71 et 72 sont applicables.
 sens de l’annexe 5, la valeur limite du mélange selon l’annexe 3, ch. 82, est applicable.
 4 Les dispositions du présent chiffre ne s’appliquent pas aux fours à ciment (ch. 11).
 
-55
-
-814.318.142.1
-
 742
-
-Protection de l’équilibre écologique
 
 Valeurs limites d’émission
 
@@ -4501,6 +4594,13 @@ par le combustible lui-même. Si l’on utilise du charbon ou de l’huile de ch
 sulfureux, doivent être limitées de manière à ne pas dépasser celles qui se produisent
 lors de l’utilisation d’un combustible d’une teneur en soufre de 1,0 % (% masse) et
 qui n’ont pas été réduites.
+
+57
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
 3 Les émissions d’oxydes de soufre produites par les biens traités sont régies par
 
 l’annexe 1, ch. 6.
@@ -4513,12 +4613,6 @@ Grandeur de référence
 
 Les valeurs limites d’émission se rapportent à une teneur en oxygène des effluents
 gazeux de 5 % (% vol).
-
-56
-
-814.318.142.1
-
-Protection de l’air. O
 
 822
 
@@ -4562,22 +4656,15 @@ au moins, avec des carburants
 – fonctionnement avec des combustibles
 ou des carburants liquides
 650
-– Oxydes d’azote (NOx), exprimés en
 mg/m3
+– Oxydes d’azote (NOx), exprimés en
 dioxyde d’azote (NO2)
 – fonctionnement avec des combustibles
 ou des carburants gazeux au sens de
 l’annexe 5, ch. 41, al. 1
 250
-– fonctionnement avec des combustibles
-ou des carburants gazeux au sens de
-l’annexe 5, ch. 41, al. 1, let. d et e, si
-l’installation fonctionne à 80 % par an,
-au moins, avec des carburants
-400
-– fonctionnement avec des combustibles
-ou des carburants liquides
-400
+
+58
 
 300
 
@@ -4595,9 +4682,28 @@ ou des carburants liquides
 
 100
 
+814.318.142.1
+
+Protection de l’air. O
+
+Puissance calorifique
+jusqu’à 100 kW sup. à 100 kW sup. à 1 MW
+
+– fonctionnement avec des combustibles
+ou des carburants gazeux au sens de
+l’annexe 5, ch. 41, al. 1, let. d et e, si
+l’installation fonctionne à 80 % par an,
+au moins, avec des carburants
+– fonctionnement avec des combustibles
+ou des carburants liquides
+
+400
+
 250
 
 100
+
+400
 
 250
 
@@ -4607,13 +4713,7 @@ ou des carburants liquides
 
 tion, les émissions d’ammoniac et de composés d’ammonium, exprimées en ammoniac, ne dépasseront pas 30 mg/m3.
 
-57
-
-814.318.142.1
-
 825
-
-Protection de l’équilibre écologique
 
 Bancs d’essai
 
@@ -4655,7 +4755,13 @@ Grandeur de référence
 Les valeurs limites d’émission se rapportent à une teneur en oxygène des effluents
 gazeux de 15 % (% vol).
 
+59
+
+814.318.142.1
+
 832
+
+Protection de l’équilibre écologique
 
 Combustibles
 
@@ -4675,12 +4781,6 @@ ne doivent pas dépasser l’indice de suie 2 (annexe 1, ch. 22).
 Monoxyde de carbone
 
 Les émissions de monoxyde de carbone ne dépasseront pas les valeurs suivantes:
-58
-
-814.318.142.1
-
-Protection de l’air. O
-
 Puissance calorifique
 
 – Monoxyde de carbone (CO)
@@ -4730,6 +4830,8 @@ carburants gazeux au sens de l’annexe 5, ch. 41, al. 1
 – fonctionnement avec des combustibles ou des
 carburants liquides
 
+60
+
 jusqu’à
 40 MW
 
@@ -4743,6 +4845,10 @@ sup. à
 50
 
 40
+
+Protection de l’air. O
+
+814.318.142.1
 
 2 Pour les turbines à gaz équipées d’un système de dénitrification, les émissions
 
@@ -4762,14 +4868,8 @@ ne sont pas applicables.
 plus pendant 50 heures par année, l’autorité fixe la limitation préventive des émissions conformément à l’art. 4; l’annexe 1 et l’annexe 2, ch. 833, 834 et 836, ne sont
 pas applicables.
 
-59
-
-814.318.142.1
-
 84
 841
-
-Protection de l’équilibre écologique
 
 Installations pour la fabrication de panneaux d’aggloméré
 Champ d’application
@@ -4814,7 +4914,13 @@ Applicabilité du ch. 81
 Lorsqu’il s’agit d’une installation dans laquelle des produits sont traités directement
 au moyen des effluents gazeux de la combustion, on appliquera en outre le ch. 81.
 
+61
+
+814.318.142.1
+
 85
+
+Protection de l’équilibre écologique
 
 Nettoyage des textiles
 
@@ -4835,13 +4941,6 @@ d’être extraits de la machine.
 5 Si l’air vicié émanant de la machine est aspiré, il sera épuré au moyen d’un filtre à
 
 charbon actif ou de toute autre méthode équivalente.
-
-60
-
-Protection de l’air. O
-
-814.318.142.1
-
 6 L’air ambiant sera aspiré de manière à ce qu’une dépression règne en permanence
 
 dans les locaux d’exploitation.
@@ -4874,6 +4973,9 @@ le point d’ébullition est inférieur à 150° C à une pression de 1013 mbar.
 2 Les installations de traitement de surfaces seront équipées et exploitées comme
 
 suit:
+
+62
+
 a.
 
 les objets et les produits seront traités dans une enceinte fermée, exception
@@ -4881,8 +4983,13 @@ faite des ouvertures servant à l’aspiration des effluents gazeux;
 
 b.
 
-un dispositif de fermeture automatique doit garantir que les objets ou les produits ne peuvent être sortis de l’enceinte avant que la concentration en substances organiques halogénées dans la zone de prélèvement soit égale ou inférieure à 1 g/m3;
+un dispositif de fermeture automatique doit garantir que les objets ou les produits ne peuvent être sortis de l’enceinte avant que la concentration en subs-
 
+Protection de l’air. O
+
+814.318.142.1
+
+tances organiques halogénées dans la zone de prélèvement soit égale ou inférieure à 1 g/m3;
 c.
 
 les effluents gazeux évacués doivent être éliminés dans un séparateur. Au
@@ -4900,13 +5007,8 @@ d’un système de récupération des vapeurs ou par une mesure équivalente.
 exigences de l’al. 2, let. a et b, les émissions devront être réduites par des mesures
 telles que l’encapsulage, l’isolation et l’extraction de l’air sortant de l’installation, la
 mise en place de sas à air ou d’une aspiration de l’air, dans la mesure où le permettent la technique et l’exploitation, et où cela est économiquement supportable.
-61
-
-814.318.142.1
 
 88
-
-Protection de l’équilibre écologique
 
 Chantiers
 
@@ -4920,12 +5022,13 @@ L’OFEV édicte des directives à ce sujet.
 
 engins de chantier ni aux chantiers.
 
-62
-
-Protection de l’air. O
+63
 
 814.318.142.1
-Annexe 376
+
+Protection de l’équilibre écologique
+
+Annexe 378
 (art. 3, al. 2, let. b)
 
 Limitation complémentaire et dérogatoire des émissions
@@ -4984,7 +5087,9 @@ les installations de combustion dont la puissance calorifique ne dépasse pas
 
 c. et d …
 
-76
+78
+
+64
 
 e.
 
@@ -5001,13 +5106,11 @@ ch. II des O du 15 déc. 1997 (RO 1998 223), du 23 juin 2004 (RO 2004 3561), du
 4 juil. 2007 (RO 2007 3875), du 22 oct. 2008 (RO 2008 5163), du 18 juin 2010
 (RO 2010 2965) et du 14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
 
-63
-
-814.318.142.1
+Protection de l’air. O
 
 23
 
-Protection de l’équilibre écologique
+814.318.142.1
 
 Mesure et appréciation des émissions
 
@@ -5067,19 +5170,19 @@ a. Installations de combustion équipées de brûleurs à air pulsé
 1
 b. Installations de combustion équipées de brûleurs à évaporation d’huile
 2
-– Monoxyde de carbone (CO):
 
-64
-
-Protection de l’air. O
+65
 
 814.318.142.1
 
+Protection de l’équilibre écologique
+
+– Monoxyde de carbone (CO):
 a. Installations de combustion équipées de brûleurs à air pulsé
 80 mg/m3
 b. Installations de combustion équipées de brûleurs à évaporation d’huile, avec
-ventilateur
 150 mg/m3
+ventilateur
 – Oxydes d’azote (NOx), exprimés en dioxyde d’azote (NO2):
 a. Installations mentionnées à l’art. 20
 120 mg/m3
@@ -5134,14 +5237,16 @@ pas contenir de particules d’huile partiellement brûlées.
 
 effluents gazeux sont généralement réputés exempts de particules d’huile
 incomplètement brûlées lorsque, dans le cadre des contrôles périodiques des installations de combustion, les valeurs limites appliquées au monoxyde de carbone au sens
-du ch. 411 sont respectées. En cas d’odeurs, l’autorité peut effectuer un test complémentaire au moyen de solvants.
-65
+
+66
 
 814.318.142.1
 
-414
+Protection de l’air. O
 
-Protection de l’équilibre écologique
+du ch. 411 sont respectées. En cas d’odeurs, l’autorité peut effectuer un test complémentaire au moyen de solvants.
+
+414
 
 Normes énergétiques
 
@@ -5184,24 +5289,24 @@ Puissance calorifique
 Huiles de chauffage «moyenne» et «lourde»
 – Grandeur de référence
 les valeurs limites se rapportent à une teneur
-en oxygène des effluents gazeux de
 %vol
+en oxygène des effluents gazeux de
 – Particules solides au total:
 pour les huiles de chauffage ayant une teneur
-en souffre de 1% au plus (masse):
 mg/m3
+en souffre de 1% au plus (masse):
 pour les autres huiles de chauffage:
 mg/m3
 – Monoxyde de carbone (CO)
 mg/m3
-– Oxydes de soufre (SOx), exprimés en anhymg/m3
-dride sulfureux (SO2)
+– Oxydes de soufre (SOx), exprimés en anhydride sulfureux (SO2)
+mg/m3
 – Oxydes d’azote (NOx), exprimés en dioxyde
 d’azote (NO2)
 mg/m3
 – Ammoniac et composés de l’ammonium,
-exprimés en ammoniac
 mg/m3
+exprimés en ammoniac
 
 de 5 MW
 à 50 MW
@@ -5248,16 +5353,16 @@ plus de
 
 30
 
+67
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
 2 La valeur limite d’émission pour les oxydes de soufre, fixée à 1700 mg/m3 , est
 
 réputée respectée lorsque la teneur en soufre de l’huile utilisée ne dépasse pas 1 %
 (% masse).
-
-66
-
-814.318.142.1
-
-Protection de l’air. O
 
 422
 
@@ -5308,9 +5413,9 @@ mg/m3
 –
 – autres chauffages utilisant
 3
-–
 de la houille
 mg/m
+–
 – autres installations
 mg/m3
 –
@@ -5428,18 +5533,47 @@ plus de
 Remarques:
 – Un tiret dans le tableau signifie qu’aucune limitation n’est prescrite ni dans l’annexe 3 ni
 dans l’annexe 1.
-1 Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un
+
+68
+
+814.318.142.1
+
+Protection de l’air. O
+
+Puissance calorifique
+jusqu’à
+70 kW
+
+1
+
+de
+70 kW
+à
+500 kW
+
+de
+500 kW
+à
+1 MW
+
+de
+1 MW
+à
+10 MW
+
+de
+plus de
+10 MW 100 MW
+à
+100 MW
+
+Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un
 dispositif de dénitrification.
+
 2 L’autorité fixe la limitation préventive des émissions pour les substances inorgani-
 
 ques essentiellement sous forme de poussières ainsi que pour les composés du chlore
 et du fluor conformément à l’art. 4; l’annexe 1, ch. 5, ainsi que la limitation des
-67
-
-814.318.142.1
-
-Protection de l’équilibre écologique
-
 émissions fixée pour les composés du chlore et du fluor à l’annexe 1, ch. 6, ne sont
 pas applicables.
 
@@ -5481,7 +5615,13 @@ n’utilisera que du bois à l’état naturel au sens de l’annexe 5, ch. 31, 
 inférieure ou égale à 40 kW, on n’utilisera que du bois à l’état naturel au sens de
 l’annexe 5, ch. 31, al. 1, let. a et b.
 
+69
+
+814.318.142.1
+
 522
+
+Protection de l’équilibre écologique
 
 Valeurs limites d’émission
 
@@ -5494,49 +5634,12 @@ jusqu’à
 
 Bois de chauffage
 – Grandeur de référence:
-
-68
-
-de
-70 kW
-à
-500 kW
-
-de
-500 kW
-à
-1 MW
-
-de
-1 MW
-à
-10 MW
-
-plus de
-10 MW
-
-814.318.142.1
-
-Protection de l’air. O
-
-Puissance calorifique
-jusqu’à
-70 kW
-
-–
-
-–
-
-–
-–
-–
-
 les valeurs limites se rapportent à une
 teneur en oxygène des effluents gazeux
 de
 %vol
 13
-Particules solides au total:
+– Particules solides au total:
 er
 3
 – à partir du 1 septembre 2007
@@ -5550,7 +5653,7 @@ er
 – à partir du 1 janvier 2012
 mg/m
 –
-Monoxyde de carbone (CO):
+– Monoxyde de carbone (CO):
 – pour le bois de chauffage selon
 l’annexe 5, ch. 3, al. 1, let. a et b
 – à partir du 1er septembre 2007 mg/m3 40002
@@ -5561,17 +5664,17 @@ l’annexe 5, ch. 3, al. 1, let. c
 – à partir du 1er septembre 2007 mg/m3 1000
 – à partir du 1er janvier 2012
 mg/m3 1000
-Oxydes d’azote (NOx), exprimés en
+– Oxydes d’azote (NOx), exprimés en
 dioxyde d’azote (NO2)
 mg/m3 3
-Substances organiques sous forme
+– Substances organiques sous forme
 gazeuse, exprimées en carbone total (C) mg/m3
 –
-Ammoniac et composés de
+– Ammoniac et composés de
 4
 3
-l’ammonium, exprimés en ammoniac mg/m
 –
+l’ammonium, exprimés en ammoniac mg/m
 
 de
 70 kW
@@ -5681,7 +5784,13 @@ et pour les substances organiques sous forme de gaz, de vapeur ou de particules
 conformément à l’art. 4; la limitation des émissions fixée pour les composés du
 chlore à l’annexe 1, ch. 6, ainsi que la limitation des émissions fixée pour les substances organiques à l’annexe 1, ch. 7, ne sont pas applicables.
 
+70
+
+Protection de l’air. O
+
 523
+
+814.318.142.1
 
 Exigences spéciales pour les installations de combustion chargées
 manuellement
@@ -5689,13 +5798,6 @@ manuellement
 Les chaudières chargées manuellement qui ne peuvent pas respecter les valeurs
 limites d’émission au sens du ch. 522 à 30 % de la puissance calorifique nominale
 doivent être équipées d’un accumulateur de chaleur capable de stocker au moins la
-
-69
-
-814.318.142.1
-
-Protection de l’équilibre écologique
-
 moitié de l’énergie calorifique produite par une charge de combustible à la puissance
 calorifique nominale.
 
@@ -5751,17 +5853,17 @@ b. installations de combustion d’une puissance calorifique supérieure à
 30 mg/m3
 a
 
-70
-
 Remarque:
 Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un
 dispositif de dénitrification.
 
-Protection de l’air. O
+71
+
+814.318.142.1
 
 62
 
-814.318.142.1
+Protection de l’équilibre écologique
 
 Dispositions complémentaires relatives aux émissions d’oxydes
 d’azote
@@ -5825,13 +5927,13 @@ tionnant avec des combustibles liquides au sens de l’annexe 5, ch. 13.
 
 installations d’une puissance calorifique inférieure à 350 kW.
 
-71
+72
 
 814.318.142.1
 
-8
+Protection de l’air. O
 
-Protection de l’équilibre écologique
+8
 
 Installations à combustibles multiples et installations de
 combustion mixtes
@@ -5876,7 +5978,7 @@ G1, G2 ... Gn
 
 =
 
-valeur limite d’émission des différents combustibles77
+valeur limite d’émission des différents combustibles79
 
 E1, E2 ... En
 
@@ -5901,9 +6003,7 @@ et les autres combustibles)
 
 soufre.
 
-77
-
-72
+79
 
 Remarque: pour les oxydes de soufre, on utilisera les valeurs limites d’émission suivantes:
 a. Pour l’huile «extra-légère»:
@@ -5911,11 +6011,13 @@ G = 330 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (
 b. Pour le gaz:
 G = 38 mg/m3, rapporté à une teneur en oxygène des effluents gazeux de 3 % (% vol)
 
+73
+
 814.318.142.1
 
-Protection de l’air. O
+Protection de l’équilibre écologique
 
-Annexe 478
+Annexe 480
 (art. 3, al. 2, let. c)
 
 Normes relatives aux installations de combustion, aux machines
@@ -5943,13 +6045,13 @@ indiquées dans le tableau ci-après.
 Type d’installation
 
 Norme européenne
-déterminante79
+déterminante81
 
 Brûleur à air pulsé pour huile
 EN 267
 «extra-légère» (art. 20, al. 1, let. a)
-Brûleur automatique à air pulsé
 EN 676
+Brûleur automatique à air pulsé
 pour combustibles gazeux (art.
 20, al. 1, let. a)
 Chaudière équipée de brûleurs à air EN 303 et 304
@@ -5965,9 +6067,11 @@ EN 625, EN 656
 EN 677
 gazeux avec brûleurs atmosphériques (art. 20, al. 1, let. d)
 
-78
+80
 
-79
+81
+
+74
 
 Classes d’émission déterminantes ou valeurs
 limites d’émission pour les oxydes d’azote
@@ -5993,16 +6097,14 @@ Les normes peuvent être consultées gratuitement auprès de l’Office fédéra
 l’environnement, Worblentalstrasse 68, 3063 Ittigen ou obtenues contre paiement auprès
 de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
 
-73
-
 814.318.142.1
+
+Protection de l’air. O
 
 Type d’installation
 
-Protection de l’équilibre écologique
-
 Norme européenne
-déterminante79
+déterminante81
 
 Chaudière et générateur de chaleur EN 1, EN 303
 à circulation avec brûleurs à
@@ -6041,12 +6143,12 @@ Type d’installation
 
 Norme
 européenne
-déterminante80
+déterminante82
 
 Exigences spéciales (valeurs limites d’émission)a pour le
 monoxyde de carbone (CO) et pour les particules solides
 (poussières)
-à partir du 1er janvier 2008
+à partir du 1er janvier 2008 à partir du 1er janvier 2011
 
 Chaudière pour chauffageà
 EN 303-5 ou
@@ -6073,14 +6175,9 @@ combustibles solides
 Fourneau de chauffage central EN 12815
 pour combustibles solides
 
-80
-
-74
-
-à partir du 1er janvier 2011
+82
 
 CO: 800 mg/m3
-
 CO: 800 mg/m3
 poussières: 60 mg/m3 poussières: 50 mg/m3
 CO: 400 mg/m3
@@ -6107,25 +6204,29 @@ l’environnement, Worblentalstrasse 68, 3063 Ittigen ou obtenues contre paiemen
 de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour,
 www.snv.ch.
 
-814.318.142.1
+75
 
-Protection de l’air. O
+814.318.142.1
 
 Type d’installation
 
+Protection de l’équilibre écologique
+
 Norme
 européenne
-déterminante80
+déterminante82
 
 Exigences spéciales (valeurs limites d’émission)a pour le
 monoxyde de carbone (CO) et pour les particules solides
 (poussières)
-à partir du 1er janvier 2008 à partir du 1er janvier 2011
+à partir du 1er janvier 2008
 
 Insert de cheminée et cheminée EN 13229
 ouverte pour combustibles
 solides
 a
+
+à partir du 1er janvier 2011
 
 CO: 1500 mg/m3
 CO: 1500 mg/m3
@@ -6187,13 +6288,13 @@ classe NOx de la norme européenne déterminante.
 
 les valeurs d’émissions de CO et de poussières en mg/m3 visées au ch. 212, rapportées à une teneur de référence en oxygène dans les effluents gazeux.
 
-75
+76
 
-814.318.142.1
+Protection de l’air. O
 
 3
 
-Protection de l’équilibre écologique
+814.318.142.1
 
 Exigences de qualité de l’air pour les machines de chantier et
 leurs systèmes de filtres à particules
@@ -6203,12 +6304,12 @@ Normes relatives aux machines de chantier
 
 1 Les émissions des machines de chantier doivent satisfaire aux exigences définies
 
-pour les engins mobiles non routiers de la directive 97/68/CE81 pour leur année de
+pour les engins mobiles non routiers de la directive 97/68/CE83 pour leur année de
 fabrication.
 2 Les émissions des machines de chantier ne doivent en outre pas dépasser 1×1012
 
 1/kWh particules solides d’un diamètre supérieur à 23 nm dans les gaz d’échappement, valeur déterminée conformément à l’état reconnu de la technique, notamment
-au programme de mesure des particules de la CEE-ONU82 et aux cycles d’essais de
+au programme de mesure des particules de la CEE-ONU84 et aux cycles d’essais de
 la directive 97/68/CE.
 3 Les exigences selon l’al. 2 sont réputées respectées si la machine de chantier est
 
@@ -6220,10 +6321,8 @@ Normes relatives aux systèmes de filtres à particules
 
 1 Les systèmes de filtres à particules destinés aux machines de chantier doivent:
 
-81
-82
-
-76
+83
+84
 
 a.
 
@@ -6269,11 +6368,12 @@ en dernier lieu par la série d’amendements 04, complément 8, en vigueur dès
 www.unece.org. Le règlement peut être consulté gratuitement auprès de l’Office fédéral
 de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
 
-Protection de l’air. O
-
-h.
+77
 
 814.318.142.1
+h.
+
+Protection de l’équilibre écologique
 
 limiter les émissions secondaires de polluants dans la mesure que permettent
 l’état de la technique et les conditions de fonctionnement, et pour autant que
@@ -6281,8 +6381,8 @@ cela soit économiquement supportable.
 
 2 Les méthodes de mesure ainsi que les procédures d’essai sont définis conformé-
 
-ment à l’état reconnu de la technique, notamment à la norme SN 27720683 ou au
-règlement UNECE no 13284.
+ment à l’état reconnu de la technique, notamment à la norme SN 27720685 ou au
+règlement UNECE no 13286.
 
 33
 
@@ -6333,9 +6433,11 @@ al. 1 et 2.
 moteurs conformes au sens de l’art. 19b, al. 2, ne nécessitent pas de plaquette sur le
 système de filtre à particules.
 
-83
+85
 
-84
+86
+
+78
 
 La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
 Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
@@ -6346,13 +6448,11 @@ moteurs à allumage par compression; modifié par la série d’amendements 01, 
 dès le 22 janvier 2015 (Add. 131 Rév.1). Commande: www. unece.org. Le règlement peut
 être consulté gratuitement auprès de l’Office fédéral de l’environnement, Worblentalstrasse 68, 3063 Ittigen.
 
-77
-
-814.318.142.1
+Protection de l’air. O
 
 34
 
-Protection de l’équilibre écologique
+814.318.142.1
 
 Service antipollution et contrôle
 
@@ -6376,20 +6476,21 @@ des normes européennes déterminantes applicables aux moteurs à allumage comma
 Parlement européen et du Conseil du 16 décembre 1997 sur le rapprochement des
 législations des Etats membres relatives aux mesures contre les émissions de gaz et
 de particules polluants provenant des moteurs à combustion interne destinés aux
-engins mobiles non routiers85.
+engins mobiles non routiers87.
 2 Les limitations d’émission selon l’annexe 1 ne s’appliquent pas.
 
-85
-
-78
+87
 
 JO L 59 du 27.02.1998, p. 1, modifiée en dernier lieu par la Directive 2010/26/UE,
 JO L 86 du 01.04.2010, p. 29.
 
-Protection de l’air. O
+79
 
 814.318.142.1
-Annexe 586
+
+Protection de l’équilibre écologique
+
+Annexe 588
 (art. 21 et 24)
 
 Normes relatives aux combustibles et aux carburants
@@ -6439,7 +6540,9 @@ Normes
 d’émissions de substances nocives plus élevées ou autres que celles qui proviennent
 de l’huile de chauffage «extra-légère».
 
-86
+88
+
+80
 
 Mise à jour selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124), le ch. I de l’O du
 25 août 1999 (RO 1999 2498), le ch. II des O du 23 juin 2004 (RO 2004 3561), du
@@ -6447,11 +6550,9 @@ Mise à jour selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124), le ch. I de
 (RO 2010 2965) et les ch. I et II de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
 (RO 2015 4171). Voir aussi les disp. trans. de la mod. du 19 sept. 2008, ci-devant.
 
-79
-
 814.318.142.1
 
-Protection de l’équilibre écologique
+Protection de l’air. O
 
 2 La teneur des huiles de chauffage en substances nocives ne dépassera pas les
 
@@ -6508,8 +6609,6 @@ Définitions
 
 1 Sont réputés bois de chauffage:
 
-80
-
 a.
 
 le bois à l’état naturel et en morceaux, y compris son écorce, en particulier
@@ -6527,9 +6626,11 @@ les résidus de l’industrie du bois et de son artisanat, dans la mesure où le
 n’est pas imprégné d’un enduit ni recouvert d’un revêtement renfermant des
 composés organo-halogénés.
 
-Protection de l’air. O
+81
 
 814.318.142.1
+
+Protection de l’équilibre écologique
 
 2 Ne sont pas réputés bois de chauffage:
 
@@ -6560,13 +6661,13 @@ que si:
 a.
 
 les granulés répondent aux exigences de la norme SN EN ISO 17225-2 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 2:
-Classes de granulés de bois87), posées aux classes de propriétés A1 ou A2, ou
+Classes de granulés de bois89), posées aux classes de propriétés A1 ou A2, ou
 sont de qualité équivalente;
 
 b.
 
 les briquettes répondent aux exigences de la norme SN EN 17225-3 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 3:
-Classes de briquettes de bois88), posées aux classes de propriétés A1 ou A2,
+Classes de briquettes de bois90), posées aux classes de propriétés A1 ou A2,
 ou sont de qualité équivalente.
 
 4
@@ -6577,9 +6678,11 @@ Définition
 
 1 Sont réputés combustibles ou carburants gazeux:
 
-87
+89
 
-88
+90
+
+82
 
 a.
 
@@ -6600,11 +6703,9 @@ La norme peut être consultée gratuitement auprès de l’Office fédéral de l
 Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
 suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
 
-81
-
 814.318.142.1
 
-Protection de l’équilibre écologique
+Protection de l’air. O
 
 d.
 
@@ -6705,8 +6806,6 @@ de carbone)
 – autres composés oxye
 génés
 % (V/V)
-– Teneur en soufre
-mg/kg
 
 –
 –
@@ -6727,10 +6826,8 @@ mg/kg
 22,0
 
 –
-–
 
 15,0
-10,0
 
 – Teneur en oxygène
 – Composés oxygénés:
@@ -6738,8 +6835,6 @@ mg/kg
 –
 –
 –
-
-82
 
 EN ISO 5164
 EN ISO 5163
@@ -6755,11 +6850,11 @@ EN ISO 22854
 EN 1601, EN 13132,
 EN ISO 22854
 
-EN ISO 20846, EN ISO 20884
+83
 
 814.318.142.1
 
-Protection de l’air. O
+Protection de l’équilibre écologique
 
 Paramètre
 
@@ -6767,14 +6862,19 @@ Unité
 
 Minimuma Maximuma Essaib
 
+– Teneur en soufre
 – Teneur en plomb
 
+mg/kg
 mg/l
 
 –
+–
 
+10,0
 5,0
 
+EN ISO 20846, EN ISO 20884
 EN 237
 
 Remarques:
@@ -6859,6 +6959,8 @@ Huile diesel
 – Distillation: 95 % (V/V)
 recueillie à
 
+84
+
 Minimuma Maximuma Essaib
 
 51,0c
@@ -6883,11 +6985,9 @@ EN ISO 3675, EN ISO 12185
 
 EN ISO 3405, EN ISO 3924
 
-83
-
 814.318.142.1
 
-Protection de l’équilibre écologique
+Protection de l’air. O
 
 Paramètre
 
@@ -6923,12 +7023,13 @@ suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
 c Pour les qualités hivernales et en dérogation au tableau, l’indice de cétane doit satisfaire au
 moins aux exigences de la norme SN EN 590.
 
-84
-
-Protection de l’air. O
+85
 
 814.318.142.1
-Annexe 689
+
+Protection de l’équilibre écologique
+
+Annexe 691
 (art. 6, al. 3)
 
 Hauteur minimale des cheminées industrielles
@@ -6979,7 +7080,9 @@ Détermination de Ho dans chaque cas
 
 la hauteur des cheminées et la dispersion des effluents gazeux lorsque:
 
-89
+91
+
+86
 
 a.
 
@@ -6992,15 +7095,11 @@ la température des effluents gazeux est inférieure à 55 °C.
 Mise à jour selon le ch. II de l’O du 15 déc. 1997, en vigueur depuis le 1er mars 1998
 (RO 1998 223).
 
-85
+Protection de l’air. O
 
 814.318.142.1
 
-Protection de l’équilibre écologique
-
-2 Lorsque la température des effluents gazeux est inférieure à 55 °C, Ho doit cepen-
-
-dant équivaloir au moins à la valeur correspondant à une température de 55 °C selon
+2 Lorsque la température des effluents gazeux est inférieure à 55 °C, Ho doit cependant équivaloir au moins à la valeur correspondant à une température de 55 °C selon
 le diagramme 1.
 
 4
@@ -7059,13 +7158,13 @@ Normes supplémentaires
 Si les circonstances le justifient, l’autorité exigera des cheminées plus élevées, par
 exemple lorsque:
 a.
-86
 
 le bâtiment a une forme particulière;
+87
 
 814.318.142.1
 
-Protection de l’air. O
+Protection de l’équilibre écologique
 
 b.
 
@@ -7153,14 +7252,15 @@ Oxydes d’azote, exprimés en dioxyde d’azote
 Substances selon l’annexe 1, ch. 5:
 – classe 1
 
+88
+
 0,5
-87
 
 814.318.142.1
 
-Polluant
+Protection de l’air. O
 
-Protection de l’équilibre écologique
+Polluant
 
 S (µg/m3)
 
@@ -7200,22 +7300,22 @@ Substances selon l’annexe 1, ch. 8:
 
 1
 
-88
-
 Poussières fines en suspension dont le diamètre aérodynomique est inférieur à 10m).
-
-Protection de l’air. O
-
-814.318.142.1
-
-Détermination du paramètre Ho pour les cheminées industrielles
-Diagramme 1
 
 89
 
 814.318.142.1
 
 Protection de l’équilibre écologique
+
+Détermination du paramètre Ho pour les cheminées industrielles
+Diagramme 1
+
+90
+
+Protection de l’air. O
+
+814.318.142.1
 
 Détermination du facteur de correction g pour les zones de construction
 et de végétation
@@ -7227,13 +7327,13 @@ I
 
 H1 = hauteur minimale de la cheminée en terrain plat sans obstacles (ch. 4)
 
-90
+91
 
 814.318.142.1
 
-Protection de l’air. O
+Protection de l’équilibre écologique
 
-Annexe 790
+Annexe 792
 (art. 2, al. 5)
 
 Valeurs limites d’immission
@@ -7295,7 +7395,9 @@ Poussières en suspension
 
 Plomb (Pb) dans les poussières en suspension (PM10)
 Cadmium (Cd) dans les poussières en suspension (PM10)
-90
+92
+
+92
 
 100 µg/m3
 
@@ -7332,11 +7434,9 @@ Moyenne annuelle
 Nouvelle teneur selon le ch II de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
 (RO 2015 4171). Erratum du 4 fév. 2014, ne concerne que le texte italien (RO 2014 403).
 
-91
-
 814.318.142.1
 
-Protection de l’équilibre écologique
+Protection de l’air. O
 
 Substance
 
@@ -7377,122 +7477,122 @@ d = jour
 «» signifie «plus petit ou égal à».
 a Poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 μm.
 
-92
-
-Protection de l’air. O
-
-814.318.142.1
-
-Table des matières
-Chapitre 1 Dispositions générales
-But et champ d’application .............................................................Art. 1
-Définitions ......................................................................................Art. 2
-
-Chapitre 2 Emissions
-Section 1 Limitation des émissions dues aux nouvelles
-installations stationnaires
-Limitation préventive des émissions selon les annexes 1 à
-4 ......................................................................................................Art. 3
-Limitation préventive des émissions par l’autorité ........................Art. 4
-Limitation plus sévère des émissions par l’autorité .......................Art. 5
-Captage et évacuation des émissions ..............................................Art. 6
-
-Section 2 Limitation des émissions des installations
-stationnaires existantes
-Limitation préventive des émissions ..............................................Art. 7
-Obligation d’assainir ......................................................................Art. 8
-Limitation plus sévère des émissions .............................................Art. 9
-Délais d’assainissement ................................................................Art. 10
-Allégements ..................................................................................Art. 11
-
-Section 3 Contrôle des installations stationnaires
-Déclaration des émissions ............................................................Art. 12
-Mesures et contrôles des émissions ..............................................Art. 13
-Exécution des mesures .................................................................Art. 14
-Appréciation des émissions ..........................................................Art. 15
-Conduites d’évitement et pannes d’exploitation ..........................Art. 16
-
-Section 4 Emissions dues aux véhicules et aux
-infrastructures destinées aux transports
-Limitation préventive des émissions dues aux véhicules .............Art. 17
-Limitation préventive des émissions dues aux
-infrastructures destinées aux transports ........................................Art. 18
-Mesures contre les immissions excessives dues au trafic.............Art. 19
-
-Section 4a Exigences applicables aux machines de
-chantier et à leurs systèmes de filtres à particules
-Exigences ....................................................................................Art. 19a
 93
 
 814.318.142.1
 
 Protection de l’équilibre écologique
 
-Preuve de conformité ................................................................. Art. 19b
+Table des matières
+Chapitre 1 Dispositions générales
+But et champ d’application ............................................................ Art. 1
+Définitions ..................................................................................... Art. 2
 
-Section 5 Mise dans le commerce d’installations de
-combustion
-Conditions de mise dans le commerce......................................... Art. 20
-Preuve de conformité ................................................................. Art. 20a
+Chapitre 2 Emissions
+Section 1 Limitation des émissions dues aux nouvelles
+installations stationnaires
+Limitation préventive des émissions selon les annexes 1 à
+4 ..................................................................................................... Art. 3
+Limitation préventive des émissions par l’autorité ........................ Art. 4
+Limitation plus sévère des émissions par l’autorité ....................... Art. 5
+Captage et évacuation des émissions ............................................. Art. 6
 
-Section 5a Mise dans le commerce d’engins de travail
-Conditions de mise dans le commerce....................................... Art. 20b
-Preuve de conformité ..................................................................Art. 20c
+Section 2 Limitation des émissions des installations
+stationnaires existantes
+Limitation préventive des émissions ............................................. Art. 7
+Obligation d’assainir ...................................................................... Art. 8
+Limitation plus sévère des émissions ............................................ Art. 9
+Délais d’assainissement ............................................................... Art. 10
+Allégements ................................................................................. Art. 11
 
-Section 6 Combustibles
-Exigences ..................................................................................... Art. 21
-Déclaration ................................................................................... Art. 22
-..................................................................................................... Art. 23
+Section 3 Contrôle des installations stationnaires
+Déclaration des émissions............................................................ Art. 12
+Mesures et contrôles des émissions ............................................. Art. 13
+Exécution des mesures ................................................................. Art. 14
+Appréciation des émissions ......................................................... Art. 15
+Conduites d’évitement et pannes d’exploitation.......................... Art. 16
 
-Section 7 Carburants
-Exigences ..................................................................................... Art. 24
-Déclaration ................................................................................... Art. 25
-Installations destinées à l’essence sans plomb pour moteurs ...... Art. 26
+Section 4 Emissions dues aux véhicules et aux
+infrastructures destinées aux transports
+Limitation préventive des émissions dues aux véhicules ............ Art. 17
+Limitation préventive des émissions dues aux
+infrastructures destinées aux transports ....................................... Art. 18
+Mesures contre les immissions excessives dues au trafic ............ Art. 19
 
-Section 8 Incinération de déchets
-Incinération en installation ........................................................ Art. 26a
-Incinération hors installation ..................................................... Art. 26b
-
-Chapitre 3 Immissions
-Section 1 Détermination et appréciation
-Détermination des immissions ..................................................... Art. 27
-Prévisions sur les immissions ...................................................... Art. 28
-Surveillance de certaines installations ......................................... Art. 29
-Appréciation des immissions ....................................................... Art. 30
-
-Section 2 Mesures contre les immissions excessives
-Elaboration d’un plan des mesures .............................................. Art. 31
-Contenu du plan de mesures ........................................................ Art. 32
-Réalisation du plan de mesures.................................................... Art. 33
-Demandes des cantons ................................................................. Art. 34
-
-Chapitre 4 Dispositions finales
-Section 1 Exécution
-Exécution par les cantons ............................................................ Art. 35
+Section 4a Exigences applicables aux machines de
+chantier et à leurs systèmes de filtres à particules
+Exigences ................................................................................... Art. 19a
 94
 
 Protection de l’air. O
 
 814.318.142.1
 
-Exécution par la Confédération ....................................................Art. 36
+Preuve de conformité ..................................................................Art. 19b
+
+Section 5 Mise dans le commerce d’installations de
+combustion
+Conditions de mise dans le commerce .........................................Art. 20
+Preuve de conformité ..................................................................Art. 20a
+
+Section 5a Mise dans le commerce d’engins de travail
+Conditions de mise dans le commerce .......................................Art. 20b
+Preuve de conformité .................................................................. Art. 20c
+
+Section 6 Combustibles
+Exigences ......................................................................................Art. 21
+Déclaration ...................................................................................Art. 22
+......................................................................................................Art. 23
+
+Section 7 Carburants
+Exigences ......................................................................................Art. 24
+Déclaration ...................................................................................Art. 25
+Installations destinées à l’essence sans plomb pour moteurs .......Art. 26
+
+Section 8 Incinération de déchets
+Incinération en installation .........................................................Art. 26a
+Incinération hors installation ......................................................Art. 26b
+
+Chapitre 3 Immissions
+Section 1 Détermination et appréciation
+Détermination des immissions .....................................................Art. 27
+Prévisions sur les immissions .......................................................Art. 28
+Surveillance de certaines installations ..........................................Art. 29
+Appréciation des immissions ........................................................Art. 30
+
+Section 2 Mesures contre les immissions excessives
+Elaboration d’un plan des mesures ...............................................Art. 31
+Contenu du plan de mesures .........................................................Art. 32
+Réalisation du plan de mesures ....................................................Art. 33
+Demandes des cantons ..................................................................Art. 34
+
+Chapitre 4 Dispositions finales
+Section 1 Exécution
+Exécution par les cantons .............................................................Art. 35
+95
+
+814.318.142.1
+
+Protection de l’équilibre écologique
+
+Exécution par la Confédération ................................................... Art. 36
 Surveillance du marché des machines de chantier, de leurs
 systèmes de filtres à particules, des installations de
-combustion et des engins de travail ..............................................Art. 37
-Combustibles et carburants...........................................................Art. 38
-Relevés sur la pollution atmosphérique ........................................Art. 39
-Géoinformation...........................................................................Art. 39a
+combustion et des engins de travail ............................................. Art. 37
+Combustibles et carburants .......................................................... Art. 38
+Relevés sur la pollution atmosphérique ....................................... Art. 39
+Géoinformation .......................................................................... Art. 39a
 
 Section 2
 Modification et abrogation du droit en vigueur
-......................................................................................................Art. 40
-Abrogation du droit en vigueur ....................................................Art. 41
+..................................................................................................... Art. 40
+Abrogation du droit en vigueur.................................................... Art. 41
 
 Section 3 Disposition transitoire
-......................................................................................................Art. 42
+..................................................................................................... Art. 42
 
 Section 4 Entrée en vigueur
-......................................................................................................Art. 43
+..................................................................................................... Art. 43
 
 Dispositions finales de la modification du 20 novembre
 1991
@@ -7514,17 +7614,23 @@ Limitation complémentaire et dérogatoire des
 émissions pour certaines installations spéciales ...................... Annexe 2
 Limitation complémentaire et dérogatoire des
 émissions pour les installations de combustion ....................... Annexe 3
-95
+96
+
+Protection de l’air. O
 
 814.318.142.1
 
-Protection de l’équilibre écologique
-
 Normes relatives aux installations de combusion, aux
 machines de chantier et à leurs systèmes de filtres à
-particules ainsi qu’aux engins de travail .................................. Annexe 4
+particules ainsi qu’aux engins de travail.................................. Annexe 4
 Normes relatives aux combustibles et aux carburants ............. Annexe 5
-Hauteur minimale des cheminées industrielles........................ Annexe 6
+Hauteur minimale des cheminées industrielles ....................... Annexe 6
 Valeurs limites d’immission .................................................... Annexe 7
 
-96
+97
+
+814.318.142.1
+
+98
+
+Protection de l’équilibre écologique
