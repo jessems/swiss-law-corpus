@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50851/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Regierungs- und Verwaltungsorganisationsverordnung
 (RVOV)
-Vom 24. Oktober 2006 (Stand 1. Januar 2013)
+Vom 24. Oktober 2006 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 49 der Kantonsverfassung1) und Art. 24 des Regierungs- und Verwaltungsorganisationsgesetzes2)
 von der Regierung erlassen am 24. Oktober 2006
@@ -203,18 +203,22 @@ BR 170.300
 Änderungstabelle - Nach Beschluss
 Beschluss
 24.10.2006
+30.06.2015
 
 Inkrafttreten
 01.01.2007
+01.01.2016
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 AGS Fundstelle
--
+2015-021
 
 5
 
@@ -223,26 +227,30 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Anhang 1
 
 6
 
 Beschluss
 24.10.2006
+30.06.2015
 
 Inkrafttreten
 01.01.2007
+01.01.2016
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 AGS Fundstelle
--
+2015-021
 
 170.310-A1
 
 Anhang 1: Aufgabenbereiche und Gliederung der
 Departemente (Art. 10 und 11)
-(Stand 1. Januar 2013)
+(Stand 1. Januar 2016)
 
 1. Aufgabenbereiche der Departemente und der Standeskanzlei
 
@@ -297,6 +305,7 @@ a) Sozialhilfe
 – Integration behinderter Erwachsener
 – Familienfragen
 – Opferhilfe/Kindesschutz
+– Suchthilfe
 b) Sozialversicherungen
 – AHV-Ausgleichskasse
 – IV-Stelle
@@ -426,7 +435,6 @@ b)
 c)
 d)
 e)
-
 4
 
 Natur und Landschaft
@@ -447,9 +455,7 @@ c) Finanzverwaltung
 – Finanz- und Rechnungswesen
 – Tresorerie
 – Stiftungsaufsicht
-d) Personal und Organisation
-– Personalmanagement
-– Organisationsfragen
+d) Personal
 e) Pensionskasse
 f) Steuern
 – Vollzug des kantonalen Steuergesetzes
@@ -462,7 +468,7 @@ h) Schätzungen
 
 1.4.2. Gemeinden
 a) Gemeindeaufsicht
-b) Interkommunaler Finanzausgleich
+b) Finanzausgleich für Gemeinden
 
 1.5.
 
@@ -479,11 +485,11 @@ c) Hochbau
 – Bauvorhaben
 – Bewirtschaftung für Immobilien
 
+1.5.2. Wasser und Energie
+a) Wasserkraftnutzung
 5
 
 170.310-A1
-1.5.2. Wasser und Energie
-a) Wasserkraftnutzung
 b) Energienutzung und -beratung 1)
 c) Energieversorgung
 
@@ -541,7 +547,7 @@ Informationsdienst für die Regierung
 Koordination Aussenbeziehungen
 Koordination Electronic Government
 Politische Rechte
-Übersetzungsdienst für Regierung und Kantonale Verwaltung
+Übersetzungsdienst für Regierung und kantonale Verwaltung
 Formelle Gesetzgebung
 Datenschutz
 Zentrale Dienste (Postdienst, Drucksachen und Materialdienst, Legalisationen)
@@ -593,7 +599,6 @@ h) Staatsanwaltschaft
 i) Kindes- und Erwachsenenschutzbehörden
 Dem Departement für Justiz, Sicherheit und Gesundheit sind zugewiesen:
 a) Psychiatrische Dienste Graubünden
-
 7
 
 170.310-A1
@@ -624,15 +629,21 @@ Das Departement für Finanzen und Gemeinden gliedert sich wie folgt:
 a) Departementssekretariat
 b) Amt für Schätzungswesen
 c) Finanzverwaltung
-d) Personal- und Organisationsamt
+d) Personalamt
 e) Steuerverwaltung
 f) Amt für Informatik
 g) Amt für Gemeinden
 h) Finanzkontrolle
-Dem Departement für Finanzen und Gemeinden ist zugewiesen:
-– Kantonale Pensionskasse
+Dem Departement für Finanzen und Gemeinden sind zugewiesen:
+a) Pensionskasse Graubünden 1
+b) Graubündner Kantonalbank2
+1
+2
 
 8
+
+Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
+Formlose Berichtigung gemäss Art. 12 Abs. 1 des Publikationsgesetzes (BR 180.100)
 
 170.310-A1
 2.5.

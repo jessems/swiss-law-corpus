@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50851/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50857/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart l'organisaziun da la regenza e da
 l'administraziun (OORA)
-dals 24-10-2006 (versiun dals 01-01-2013)
+dals 24-10-2006 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 49 da la constituziun chantunala 1) e sin l'art. 24 da la lescha davart
 l'organisaziun da la regenza e da l'administraziun 2)
@@ -230,18 +230,22 @@ DG 170.300
 Tabella da las modificaziuns - tenor conclus
 Conclus
 24-10-2006
+30-06-2015
 
 Entrada en vigur
 01-01-2007
+01-01-2016
 
 Element
 relasch
+Agiunta 1
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2015-021
 
 5
 
@@ -250,32 +254,41 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Agiunta 1
 
 6
 
 Conclus
 24-10-2006
+30-06-2015
 
 Entrada en vigur
 01-01-2007
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2015-021
 
 170.310-A1
 
 Agiunta 1: Champs d'incumbensa e structuraziun dals
-departaments (art. 10 und 11)
-(versiun dals 01-01-2013)
+departaments (art. 10 ed 11)
+(versiun dals 01-01-2016)
 
-1. Champs d'incumbensa dals departaments e da la chanzlia
+1.
+
+Champs d'incumbensa dals departaments e da la chanzlia
 chantunala
 
-1.1. DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
+1.1.
+
+DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
 SOCIALS
+
 1.1.1. Economia publica
 a) register da commerzi e register funsil
 b) agricultura
@@ -322,13 +335,18 @@ a) agid social
 – integraziun da persunas creschidas cun impediments
 – dumondas da famiglia
 – agid a victimas e protecziun dals uffants
+– agid per persunas dependentas
 b) assicuranzas socialas
 – cassa da cumpensaziun da la AVS
 – uffizi da la AI
 – cassa da cumpensaziun per famiglias
 
-1.2. DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
-1.3.1. Giustia
+1.2.
+
+DEPARTAMENT DA GIUSTIA, SEGIREZZA
+E SANADAD
+
+1.2.1. Giustia
 a) giustia
 – fatgs giudizials
 – inquisiziun e persecuziun penala
@@ -344,76 +362,59 @@ c) dretg da burgais e dretg civil
 – dretg da la protecziun d'uffants e da creschids
 d) fatgs d'advocatas e d'advocats e fatgs da notariat
 
-1.3.2. Segirezza
-a) polizia chantunala
 2
 
 170.310-A1
-
-b)
-
-c)
-d)
-e)
-f)
-
-g)
-h)
-
-i)
-
-j)
-k)
-
-l)
-
+1.2.2. Segirezza
+a) polizia chantunala
 – incumbensas generalas da la polizia
 – polizia da traffic
 – polizia criminala
 – polizia da segirezza
-dretg da persunas estras
+b) dretg da persunas estras
 – polizia da persunas estras
 – integraziun
 – fatgs d'asil
-passaports e patentas
-polizia da gieus e lottarias
-bullaziun e metrologia
-traffic sin via
+c) passaports e patentas
+d) polizia da gieus e lottarias
+e) bullaziun e metrologia
+f) traffic sin via
 – taglias per vehichels
 – examinaziuns da manischunzas e da manischunzs ed acceptaziun da vehichels
 – permissiuns spezialas
 – chastis e mesiras
-navigaziun
-assicuranza d'edifizis
+g) navigaziun
+h) assicuranza d'edifizis
 – assicuranza d'edifizis
 – donns elementars
-polizia da fieu
+i) polizia da fieu
 – prevenziun d'incendis
 – cumbat cunter il fieu
-militar
+j) militar
 – commando cirquital
-protecziun civila
+k) protecziun civila
 – edifizis
 – scolaziun
-cooperaziun chantunala da segirezza
+l) cooperaziun chantunala da segirezza
 – organisaziun directiva chantunala per cas da catastrofa
 – stab directiv chantunal
 – stabs directivs communals
 
-1.3.3. Sanadad
+1.2.3. Sanadad
 a) chasas da persunas attempadas e da tgira
 – contribuziuns
 – planisaziun
 b) fatgs da sepultura
 c) narcotics
 d) promoziun da la sanadad e prevenziun
+
+3
+
+170.310-A1
 e) polizia da sanadad
 – surveglianza
 – permissiuns
 f) protecziun da la sanadad
-3
-
-170.310-A1
 g) medicaments
 h) assicuranza da persunas malsaunas
 – reducziun da las premias
@@ -433,7 +434,10 @@ n) ospitals
 – planisaziun
 o) spitex
 
-1.3. DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
+1.3.
+
+DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
+
 1.3.1. Educaziun
 a)
 b)
@@ -457,22 +461,19 @@ archiv dal stadi e biblioteca chantunala
 museums chantunals
 
 1.3.3. Protecziun da l'ambient
-a)
-b)
-c)
-d)
-e)
-
+a) natira e cuntrada
+b) ecologia
+c) aua ed aua persa
 4
 
-natira e cuntrada
-ecologia
-aua ed aua persa
-rument e gera
-aria, canera e radiaziun
-
 170.310-A1
-1.4. DEPARTAMENT DA FINANZAS E VISCHNANCAS
+d) rument e gera
+e) aria, canera e radiaziun
+
+1.4.
+
+DEPARTAMENT DA FINANZAS E VISCHNANCAS
+
 1.4.1. Finanzas
 a) politica da finanzas
 b) controlla da finanzas
@@ -480,9 +481,7 @@ c) administraziun da finanzas
 – finanzas e contabilitad
 – tresoraria
 – surveglianza da fundaziuns
-d) persunal ed organisaziun
-– manaschament dal persunal
-– dumondas d'organisaziun
+d) persunal
 e) cassa da pensiun
 f) taglias
 – execuziun da la lescha chantunala da taglia
@@ -496,9 +495,13 @@ h) stimaziuns
 
 1.4.2. Vischnancas
 a) surveglianza da las vischnancas
-b) gulivaziun da finanzas intercommunala
+b) gulivaziun da finanzas per vischnancas
 
-1.5. DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E SELVICULTURA
+1.5.
+
+DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
+E SELVICULTURA
+
 1.5.1. Construcziun
 a) construcziun e mantegniment da las vias
 – projectaziun
@@ -509,7 +512,6 @@ b) dustanzas da flums e d'auals
 c) construcziun auta
 – projects da construcziun
 – administraziun d'immobiglias
-
 5
 
 170.310-A1
@@ -550,7 +552,10 @@ tgira da la selvaschina
 surveglianza da la pestga
 regulaziun da la pestga
 
-1.6. CHANZLIA CHANTUNALA
+1.6.
+
+CHANZLIA CHANTUNALA
+
 a)
 b)
 c)
@@ -582,10 +587,16 @@ k) servetsch da protocol per occurrenzas da la regenza
 nova designaziun "effizienza da l'energia", cf. CR nr. 630 dals 22 da matg 2007
 
 170.310-A1
-2. Structuraziun dals departaments e da la chanzlia chantunala
+2.
 
-2.1. DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
+Structuraziun dals departaments e da la chanzlia
+chantunala
+
+2.1.
+
+DEPARTAMENT D'ECONOMIA PUBLICA E FATGS
 SOCIALS
+
 Il departament d'economia publica e fatgs socials è structurà sco suonda:
 a) secretariat dal departament
 b) inspecturat dal register funsil e register da commerzi
@@ -599,7 +610,11 @@ i) uffizi dal servetsch social
 Al departament d'economia publica e fatgs socials è attribuì:
 – l'institut d'assicuranza sociala
 
-2.2. DEPARTAMENT DA GIUSTIA, SEGIREZZA E SANADAD
+2.2.
+
+DEPARTAMENT DA GIUSTIA, SEGIREZZA
+E SANADAD
+
 Il departament da giustia, segirezza e sanadad è structurà sco suonda:
 a) secretariat dal departament
 b) uffizi per l'execuziun giudiziala
@@ -611,13 +626,16 @@ g) uffizi da sanadad
 h) procura publica
 i) autoritads per la protecziun d'uffants e da creschids
 Al departament da giustia, segirezza e sanadad èn attribuids:
-a) ils servetschs psichiatrics dal Grischun
-b) l'institut d'assicuranza d'edifizis
-
 7
 
 170.310-A1
-2.3. DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
+a) ils servetschs psichiatrics dal Grischun
+b) l'institut d'assicuranza d'edifizis
+
+2.3.
+
+DEPARTAMENT D'EDUCAZIUN, CULTURA E PROTECZIUN DA L'AMBIENT
+
 Il departament d'educaziun, cultura e protecziun da l'ambient è structurà sco suonda:
 a) servetschs dal departament (incl. post da stab per l'egualitad da las schanzas)
 b) uffizi per la scola populara ed il sport
@@ -630,21 +648,32 @@ a) il center da furmaziun per la sanadad ed ils fatgs socials
 b) la scola auta da pedagogia
 c) la scola auta da tecnica ed economia
 
-2.4. DEPARTAMENT DA FINANZAS E VISCHNANCAS
+2.4.
+
+DEPARTAMENT DA FINANZAS E VISCHNANCAS
+
 Il departament da finanzas e vischnancas è structurà sco suonda:
 a) secretariat dal departament
 b) uffizi da stimaziun
 c) administraziun da finanzas
-d) uffizi da persunal e d'organisaziun
+d) uffizi da persunal
 e) administraziun da taglia
 f) uffizi d'informatica
 g) uffizi da vischnancas
 h) controlla da finanzas
-Al departament da finanzas e vischnancas è attribuida:
-– la cassa da pensiun chantunala
 
-2.5. DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC E
-SELVICULTURA
+8
+
+170.310-A1
+Al departament da finanzas e vischnancas èn attribuids:
+a) la cassa da pensiun dal Grischun 1
+b) la banca chantunala grischun 2
+
+2.5.
+
+DEPARTAMENT DA CONSTRUCZIUN, TRAFFIC
+E SELVICULTURA
+
 Il departament da construcziun, traffic e selvicultura è structurà sco suonda:
 a) secretariat dal departament
 b) uffizi da construcziun auta
@@ -652,14 +681,13 @@ c) uffizi d'energia e da traffic
 d) uffizi da construcziun bassa
 e) uffizi da guaud e privels da la natira
 f) uffizi da chatscha e pestga
-8
-
-170.310-A1
-
 Al departament da construcziun, traffic e selvicultura è attribuì:
 – il center da furmaziun per il guaud a Maiavilla
 
-2.6. CHANZLIA CHANTUNALA
+2.6.
+
+CHANZLIA CHANTUNALA
+
 La chanzlia chantunala è structurada sco suonda:
 a) sustegn da la direcziun
 b) servetschs generals
@@ -667,5 +695,11 @@ c) secretariat da la direcziun da la chanzlia
 d) secretariat dal cussegl grond
 A la chanzlia chantunala è attribuì:
 – il post da surveglianza da la protecziun da datas
+
+1
+2
+
+Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
+Rectificaziun nunformala tenor l'art. 12 al. 1 da la lescha da publicaziun (DG 180.100)
 
 9
