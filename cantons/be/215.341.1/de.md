@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/120749/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/120768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ format: "pdf"
 215.341.1
 
 Kantonale Verordnung über die amtliche Vermessung (KVAV)
-vom 05.03.1997 (Stand 01.01.2013)
+vom 05.03.1997 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 32 Absatz 4, Artikel 44 Absatz 3 und Artikel 46 des Gesetzes
-vom 15. Januar 1996 über die amtliche Vermessung1) (AVG),
-auf Antrag der Bau-, Verkehrs- und Energiedirektion,
+gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz
+2 und Artikel 42 Absatz 1 der Verordnung des Bundesrats vom 18. November
+1992 über die amtliche Vermessung (VAV)1) sowie Artikel 67 des Kantonalen
+Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG)2), *
 beschliesst:
 
 1 Laufende Nachführung und Bewirtschaftung der Daten der
@@ -28,37 +29,49 @@ Art. 1
 Aufgaben
 1
 Die Nachführungsgeometerinnen und -geometer
-a
-
-besorgen die laufende Nachführung der Bestandteile der amtlichen Vermessung;
+a*
 b
-führen Aufträge für Änderungen an Grundstückgrenzen und für das Anbringen oder die Rekonstruktion von Grenzzeichen aus;
 c
-gewähren Einsicht in die Daten und geben auf Verlangen Auszüge und
-Auswertungen ab;
 d
-erstellen Pläne für das Grundbuch und bescheinigen deren Richtigkeit;
 e
-unterhalten die ihnen anvertrauten Daten;
 f
-archivieren die Auszüge für die Grundbuchführung und die technische Dokumentation;
-g * melden dem Amt für Geoinformation der Bau-, Verkehrs- und Energiedirektion alle im Übersichtsplan darstellbaren Änderungen des Grunddatensatzes sowie den gebührenpflichtigen Bezug von Daten.
-2
-Sie sorgen für die Personal- und Sachmittel, die zur Aufgabenerfüllung notwendig sind. Numerische Daten müssen über die amtliche Vermessungsschnittstelle übernommen, bearbeitet und geliefert werden können.
-3
-
-Die Gemeinden stellen ihnen die notwendigen Bestandteile der amtlichen Vermessung zur Verfügung.
+g*
+h*
 
 1)
 
+besorgen die laufende Nachführung der Bestandteile der amtlichen Vermessung und liefern die Daten an die kantonale Fachstelle nach Artikel 7
+KGeoIG;
+führen Aufträge für Änderungen an Grundstückgrenzen und für das Anbringen oder die Rekonstruktion von Grenzzeichen aus;
+gewähren Einsicht in die Daten und geben auf Verlangen Auszüge und
+Auswertungen ab;
+erstellen Pläne für das Grundbuch und bescheinigen deren Richtigkeit;
+unterhalten die ihnen anvertrauten Daten;
+archivieren die Auszüge für die Grundbuchführung und die technische Dokumentation;
+melden der Vermessungsaufsicht alle im Übersichtsplan darstellbaren Änderungen der Daten der amtlichen Vermessung im unvermessenen Gebiet;
+melden der Vermessungsaufsicht im Rahmen des Jahresberichts den Bezug von Daten.
+
+SR 211.432.2
 BSG 215.341
 * Änderungstabellen am Schluss des Erlasses
 97-34
-
-2
+2)
 
 215.341.1
 
+2
+
+2
+
+Sie sorgen für die Personal- und Sachmittel, die zur Aufgabenerfüllung notwendig sind. Sie stellen sicher, dass ihre Informatiksysteme die Anforderungen
+nach Artikel 45 der Technischen Verordnung des VBS vom 10. Juni 1994 über
+die amtliche Vermessung (TVAV)1) und Artikel 15 der Technischen Verordnung
+des EJPD und des VSB vom 28. Dezember 2012 über das Grundbuch
+(TGBV)2) erfüllen. *
+3
+
+Die Gemeinden stellen ihnen die notwendigen Bestandteile der amtlichen
+Vermessung zur Verfügung.
 Art. 2
 
 Pflichten der Nachführungsgeometerinnen und -geometer
@@ -68,20 +81,22 @@ Die Nachführungsgeometerinnen und -geometer sind verpflichtet, die ihnen
 übertragenen Aufgaben vorschriftsgemäss und innert nützlicher Frist zu erledigen.
 2
 
-Sie führen Änderungen von Gebäuden der Informationsebene «Bodenbedeckung» mindestens einmal pro Jahr nach.
+Sie führen projektierte Bauwerke mit deren Adressen innert vier Wochen nach
+Erhalt der Bewilligung, neue oder geänderte Bauwerke innert sechs Monaten
+nach Zustellung der baupolizeilichen Selbstdeklaration nach. *
 3
 
 Sie sind verpflichtet, Aufträge zu übernehmen, die in ihre Zuständigkeit fallen.
 
 4
 
-Sie sind berechtigt, Aufträge abzulehnen, wenn der Kostenvorschuss nach Artikel 39 AVG1) nicht geleistet wird.
+Sie sind berechtigt, Aufträge abzulehnen, wenn der Kostenvorschuss nach Artikel 61 KGeoIG nicht geleistet wird. *
 Art. 3
 2 Ausstandspflicht
 1
 Die Nachführungsgeometerinnen und -geometer treten bei der Erfüllung ihrer
-Aufgaben in den Ausstand, wenn sie ein persönliches Interesse haben oder aus
-andern Gründen in der Sache befangen sein könnten.
+Aufgaben in den Ausstand, wenn sie ein persönliches Interesse haben oder
+aus andern Gründen in der Sache befangen sein könnten.
 2
 
 Sie überweisen in diesen Fällen die Angelegenheit ihrer Stellvertretung.
@@ -90,40 +105,46 @@ Art. 4
 3 Persönliche Leitung
 1
 Die Nachführungsgeometerinnen und -geometer haben die Arbeiten persönlich zu leiten. Die Übertragung auf selbständige Dritte bedarf der Zustimmung
-des Amtes für Geoinformation. *
+der Vermessungsaufsicht. *
 2
 
 Sie haften für Arbeiten, die von Angestellten oder selbständigen Dritten ausgeführt werden, wie wenn sie diese Arbeiten selber ausgeführt hätten.
-Art. 5
-4 Stellvertretung
-1
-Bei Abwesenheiten, die länger als vierzehn Tage dauern, ist eine patentierte
-Ingenieur-Geometerin oder ein patentierter Ingenieur-Geometer mit der Stellvertretung zu beauftragen.
-Art. 6
-5 Fehler und Mängel im Grunddatensatz
-1
-Nachführungsgeometerinnen und -geometer haben Fehler im Grunddatensatz, die sie selber verursacht haben, auf ihre Kosten zu verbessern. Das Amt
-für Geoinformation und die Gemeinde können hiefür Fristen setzen. *
-2
 
-Stellen Nachführungsgeometerinnen und -geometer Fehler im Grunddatensatz fest, die sie nicht selber verursacht haben, machen sie die Gemeinde und
-das Amt für Geoinformation darauf aufmerksam. *
 1)
+2)
 
-BSG 215.341
+SR 211.432.21
+SR 211.432.11
 
 3
 
 215.341.1
 
+Art. 5
+4 Stellvertretung
+1
+Bei Abwesenheiten, die länger als 14 Tage dauern, ist eine patentierte und im
+Register eingetragene Ingenieur-Geometerin oder ein patentierter und im Register eingetragener Ingenieur-Geometer mit der Stellvertretung zu beauftragen. *
+Art. 6
+5 Fehler und Mängel in den Daten der amtlichen Vermessung *
+1
+Nachführungsgeometerinnen und -geometer haben Fehler in den Daten der
+amtlichen Vermessung, die sie selber verursacht haben, auf ihre Kosten zu
+verbessern. Die Vermessungsaufsicht und die Gemeinde können hiefür Fristen
+setzen. *
+2
+
+Stellen Nachführungsgeometerinnen und -geometer Fehler in den Daten der
+amtlichen Vermessung fest, die sie nicht selber verursacht haben, machen sie
+die Gemeinde und die Vermessungsaufsicht darauf aufmerksam. *
 3
 
-Die Behebung von Fehlern der Informationsebene «Liegenschaften» bedarf in
-jedem Fall der Zustimmung der betroffenen Grundeigentümerinnen und Grundeigentümer.
-Art. 7
-6 Berufshaftpflichtversicherung
-1
-Die Nachführungsgeometerinnen und -geometer sind verpflichtet, eine Berufshaftpflichtversicherung abzuschliessen.
+…*
+
+Art. 7 *
+
+…
+
 Art. 8
 
 7 Beschädigung und Zerstörung von Bestandteilen der amtlichen
@@ -139,41 +160,42 @@ Art. 9
 
 8 Übergabe des Vermessungswerks nach Beendigung des Vertragsverhältnisses
 1
-Nach Beendigung des Vertragsverhältnisses sind die Bestandteile des Vermessungswerkes nach den Anweisungen des Amtes für Geoinformation den
-Nachfolgerinnen oder Nachfolgern zu übergeben. *
+Nach Beendigung des Vertragsverhältnisses sind die Bestandteile des Vermessungswerkes nach den Anweisungen der Vermessungsaufsicht den Nachfolgerinnen oder Nachfolgern zu übergeben. *
 Art. 10
 Entschädigung
 1
 Die Gemeinden entschädigen die zuständigen Nachführungsgeometerinnen
-oder -geometer für
+und -geometer für *
 a
 
 den Unterhalt der amtlichen Vermessung und die Datenaufbewahrung
 (ohne Lage- und Höhenfixpunkte 1 und 2 sowie Übersichtsplan),
-b
-die allgemeine Auskunftserteilung,
-c * die Meldungen an das Amt für Geoinformation für die Nachführung des
-Übersichtsplanes,
-d
-die Aufwendungen im Zusammenhang mit der Datenlieferung für die periodische Sicherung der Daten gemäss Artikel 11 Absatz 3.
-2
-Im übrigen werden die Nachführungsgeometerinnen und -geometer durch die
-Gebühren entschädigt, welche sie für ihre Verrichtungen erheben.
-
-4
 
 215.341.1
 
+4
+
+b
+c*
+
+die allgemeine Auskunftserteilung,
+die Meldungen an die Vermessungsaufsicht für die Nachführung des
+Übersichtsplanes,
+d * die Aufwendungen im Zusammenhang mit der Datenlieferung für die Archivierung nach Artikel 10 KGeoIG und die periodische Sicherung der Daten nach Artikel 11 Absatz 3.
+2
+Im übrigen werden die Nachführungsgeometerinnen und -geometer durch die
+Gebühren entschädigt, welche sie für ihre Verrichtungen erheben.
 Art. 11
-Geschäftsverkehr mit dem Amt für Geoinformation *
+Geschäftsverkehr mit der Vermessungsaufsicht *
 1
-Die Nachführungsgeometerinnen und -geometer haben dem Amt für Geoinformation im Januar über ihre Tätigkeit im vergangenen Jahr Bericht zu erstatten. *
+Die Nachführungsgeometerinnen und -geometer haben der Vermessungsaufsicht im Januar über ihre Tätigkeit im vergangenen Jahr Bericht zu erstatten. *
 2
 
-Die Bestandteile der amtlichen Vermessung stehen dem Amt für Geoinformation und seinen Organen jederzeit zur Einsicht zur Verfügung. *
+Die Bestandteile der amtlichen Vermessung stehen der Vermessungsaufsicht
+und ihren Organen jederzeit zur Einsicht zur Verfügung. *
 3
 
-Das Amt für Geoinformation kann periodisch Daten der amtlichen Vermessung
+Die Vermessungsaufsicht kann periodisch Daten der amtlichen Vermessung
 sichern. *
 Art. 12
 Geschäftsverkehr mit dem Grundbuch
@@ -191,6 +213,11 @@ Energiedirektion.
 4
 
 Über Streitigkeiten zwischen den Nachführungsgeometerinnen bzw. -geometern und den Grundbuchämtern entscheidet der Regierungsrat kantonal letztinstanzlich. *
+
+5
+
+215.341.1
+
 Art. 12a * Anmeldung und Aufhebung von projektierten Geschäften
 1
 Projektierte Geschäfte der Informationsebene "Liegenschaften" sind innerhalb
@@ -203,30 +230,48 @@ der einjährigen Frist beim zuständigen Grundbuchamt. *
 3
 
 Die Nachführungsgeometerin oder der Nachführungsgeometer hebt Geschäfte auf, die nicht innerhalb der einjährigen oder der verlängerten Frist angemeldet worden sind, wenn das Grundbuchamt sie dazu auffordert *
-
-5
-
-215.341.1
-
 4
 
 Die Kosten der Aufhebung der Mutation und der allfälligen Rückvermarkung
 tragen die Auftraggebenden.
+Art. 12b * Meldewesen
+1
+Die Eröffnung der Bauentscheide an die Nachführungsgeometerin oder den
+Nachführungsgeometer richtet sich nach den Vorschriften über das Baubewilligungsverfahren.
+2
 
-2 Gemeinden mit eigener Dienststelle für Vermessung
-Art. 13
-Sinngemässe Geltung von Vorschriften
-1
-Für Gemeinden mit eigener Dienststelle für Vermessung gelten die Bestimmungen dieser Verordnung sinngemäss.
-Art. 14
-Gebühren für Bewilligungen zur gewerblichen Nutzung
-1
-Die Gemeinden mit eigener Dienststelle für Vermessung liefern dem Amt für
-Geoinformation jährlich bis zum 15. Januar des folgenden Jahres die Hälfte der
-Gebühren ab, die sie für die Erteilung von Bewilligungen für die gewerbliche
-Nutzung von Auszügen und Auswertungen der amtlichen Vermessung bezogen
-haben (Art. 44 Abs. 2 AVG 1)). Davon ausgenommen sind Gebühren, die für die
-Bestimmung des an den Bund abzuliefernden Betrages nicht mitgerechnet werden. *
+Die Vermessungsaufsicht leitet die Meldungen der Bundesbehörden und der
+Bahnbetriebe mit eigener Dienststelle für Vermessung betreffend neue Bauten
+und Anlagen an die zuständige Nachführungsgeometerin oder den zuständigen
+Nachführungsgeometer weiter.
+3
+
+Die Behörde, die in einem besonderen Verfahren Bauten, bauliche Anlagen,
+Rodungen oder Aufforstungen bewilligt, stellt ihre Bewilligung der Nachführungsgeometerin oder dem Nachführungsgeometer zu.
+4
+
+Die Bewilligungsbehörden informieren die Nachführungsgeometerin oder den
+Nachführungsgeometer innerhalb von drei Monaten über verfallene Baubewilligungen.
+5
+
+Die Gemeinden teilen der Nachführungsgeometerin oder dem Nachführungsgeometer neue oder geänderte Gebäudeadressen unverzüglich mit.
+6
+
+Die Nachführungsgeometerin oder der Nachführungsgeometer teilt der
+Gemeinde Änderungen von Grundstücknummern bebauter Grundstücke unverzüglich mit.
+
+215.341.1
+
+6
+
+2…*
+Art. 13 *
+
+…
+
+Art. 14 *
+
+…
 
 3 Gebühren für die Verrichtungen der Nachführungsgeometerinnen
 und -geometer *
@@ -237,8 +282,9 @@ Die Gebühren für die Verrichtungen der Nachführungsgeometerinnen und
 -geometer berechnen sich durch Multiplikation der Anzahl Taxpunkte des Anhangs 1 mit dem Wert des Taxpunktes. *
 2
 
-Die nach Absatz 1 berechneten Gebühren müssen reduziert werden, wenn sie
-in einem offensichtlichen Missverhältnis zum Aufwand stehen, der für die konkreten Verrichtungen geboten war. *
+Die nach Absatz 1 berechneten Gebühren müssen reduziert werden, wenn
+sie in einem offensichtlichen Missverhältnis zum Aufwand stehen, der für die
+konkreten Verrichtungen geboten war. *
 3
 
 Die Gebühren schliessen die Mehrwertsteuer nicht ein. *
@@ -249,22 +295,61 @@ Taxpunktwert
 Der Wert des Taxpunktes wird im Nachführungsvertrag zwischen der Gemeinde und der Nachführungsgeometerin oder dem Nachführungsgeometer vereinbart. Er darf den Wert nach Anhang 2 nicht übersteigen. *
 2
 
-1)
-
 …*
 
-BSG 215.341
+3a Vermarkung *
+Art. 16a * Vereinfachte Grenzfeststellung
+1
+In Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster sowie in unproduktiven Gebieten können die Grenzen gestützt auf Pläne, Luftbilder oder andere
+geeignete Grundlagen festgestellt werden.
+2
 
-6
+Eine Nachführung in diesen Gebieten bedarf der Zustimmung der betroffenen
+Grundeigentümerinnen und Grundeigentümer zum Verfahren der vereinfachten
+Grenzfeststellung.
+Art. 16b * Verzicht auf die Vermarkung
+1
+Auf das Anbringen von dauerhaften Grenzzeichen kann verzichtet werden
+a
+
+in zusammenlegungsbedürftigen Gebieten,
+
+7
 
 215.341.1
+
+b
+
+in Gebieten, in denen die Grenzzeichen durch landwirtschaftliche Nutzung
+oder andere Einwirkungen dauernd gefährdet sind,
+in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster sowie in
+unproduktiven Gebieten,
+bei Feld- und Waldwegen sowie Gewässern, mit Ausnahme der aufstossenden Eigentumsgrenzen,
+an Bauwerken, wenn durch die Anbringung mit einem unverhältnismässigen Schaden gerechnet werden muss.
+
+c
+d
+e
+
+Art. 16c * Grenzzeichen
+1
+Die Vermessungsaufsicht erlässt Weisungen über die Anforderungen an die
+Kennzeichnung der Grenzen und die zulässigen Grenzzeichen.
+
+3b Umsetzung des Vermessungsprogramms *
+Art. 16d *
+1
+Die Vermessungsaufsicht unterstützt die Gemeinden bei Vergaben von Arbeiten im Bereich der amtlichen Vermessung.
+2
+
+Sie koordiniert die Finanzierung und Abrechnung nach Artikel 56 KGeoIG.
 
 4 Schlussbestimmungen
 Art. 17
 Bisherige Nachführungsverträge
 1
 Mit dem Inkrafttreten dieser Verordnung erlöschen die Nachführungsverträge
-zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG2)).
+zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG)1). *
 Art. 18
 Aufhebung von Erlassen
 1
@@ -280,6 +365,13 @@ Art. 19
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+1)
+
+BAG 96-60
+
+215.341.1
+
+8
 
 T1 Übergangsbestimmungen der Änderung vom 09.08.2000 *
 Art. T1-1 *
@@ -294,19 +386,13 @@ Art. T2-1 *
 1
 Bis zum 31. Dezember 2012 wird der Taxpunktwert nach Anhang 2 bestimmt.
 
-2)
-
-BSG 215.341
-
-7
 Bern, 5. März 1997
 
-215.341.1
 Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
 
-8
+9
 
 215.341.1
 
@@ -341,6 +427,19 @@ Beschluss
 02.03.2011
 02.03.2011
 02.03.2011
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 Inkrafttreten
 01.01.1998
@@ -372,6 +471,19 @@ Inkrafttreten
 01.06.2011
 01.06.2011
 01.06.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -403,6 +515,19 @@ Titel T2
 Art. T2-1
 Anhang 1
 Anhang 2
+Ingress
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, g
+Art. 1 Abs. 1, h
+Art. 1 Abs. 2
+Art. 2 Abs. 2
+Art. 2 Abs. 4
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
 
 Änderung
 Erstfassung
@@ -434,6 +559,19 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
 
 BAG-Fundstelle
 97-34
@@ -465,107 +603,286 @@ BAG-Fundstelle
 11-28
 11-28
 11-28
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
 
-9
+215.341.1
+Beschluss
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+
+10
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 7
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 1, c
+Art. 10 Abs. 1, d
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12b
+Titel 2
+Art. 13
+Art. 14
+Titel 3a
+Art. 16a
+Art. 16b
+Art. 16c
+Titel 3b
+Art. 16d
+Art. 17 Abs. 1
+Anhang 1
+Anhang 2
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+
+11
 
 215.341.1
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, a
 Art. 1 Abs. 1, g
+Art. 1 Abs. 1, g
+Art. 1 Abs. 1, h
+Art. 1 Abs. 2
+Art. 2 Abs. 2
+Art. 2 Abs. 4
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 6
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 7
 Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 1, c
+Art. 10 Abs. 1, c
+Art. 10 Abs. 1, d
+Art. 11
 Art. 11
 Art. 11 Abs. 1
+Art. 11 Abs. 1
 Art. 11 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 Art. 11 Abs. 3
 Art. 12 Abs. 4
 Art. 12a
 Art. 12a Abs. 2
 Art. 12a Abs. 3
+Art. 12b
+Titel 2
+Art. 13
+Art. 14
 Art. 14 Abs. 1
-Titel 3
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 15 Abs. 3
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Anhang 1
-Anhang 1
-Anhang 2
 
 Beschluss
 05.03.1997
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
 29.10.2008
 09.08.2000
 14.10.2009
 14.10.2009
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
-02.03.2011
-02.03.2011
-02.03.2011
-02.03.2011
-02.03.2011
-02.03.2011
-09.08.2000
-09.08.2000
-02.03.2011
-02.03.2011
-24.10.2001
-02.03.2011
-02.03.2011
 
 Inkrafttreten
 01.01.1998
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
 01.01.2009
 01.10.2000
 01.01.2010
 01.01.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.01.2013
-01.01.2013
-01.10.2000
-01.10.2000
-01.06.2011
-01.06.2011
-01.01.2002
-01.06.2011
-01.06.2011
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -577,10 +894,151 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
+
+BAG-Fundstelle
+97-34
+15-94
+15-94
+05-11
+15-94
+15-94
+15-94
+15-94
+15-94
+05-11
+15-94
+15-94
+15-94
+05-11
+15-94
+05-11
+15-94
+15-94
+15-94
+05-11
+15-94
+15-94
+05-11
+15-94
+15-94
+05-11
+15-94
+05-11
+15-94
+05-11
+15-94
+05-11
+15-94
+08-122
+00-61
+09-119
+09-119
+15-94
+15-94
+15-94
+15-94
+05-11
+
+215.341.1
+Element
+Titel 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Titel 3a
+Art. 16a
+Art. 16b
+Art. 16c
+Titel 3b
+Art. 16d
+Art. 17 Abs. 1
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+
+12
+Beschluss
+02.03.2011
+02.03.2011
+02.03.2011
+02.03.2011
+02.03.2011
+02.03.2011
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+09.08.2000
+09.08.2000
+02.03.2011
+02.03.2011
+24.10.2001
+02.03.2011
+11.11.2015
+02.03.2011
+11.11.2015
+
+Inkrafttreten
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.10.2000
+01.10.2000
+01.06.2011
+01.06.2011
+01.01.2002
+01.06.2011
+01.01.2016
+01.06.2011
+01.01.2016
+
+Änderung
 geändert
 geändert
 geändert
@@ -591,47 +1049,49 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
-97-34
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-08-122
-00-61
-09-119
-09-119
-05-11
 11-28
 11-28
 11-28
 11-28
 11-28
 11-28
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
 00-61
 00-61
 11-28
 11-28
 01-73
 11-28
+15-94
 11-28
+15-94
 
 1
 
 215.341.1-A1
 
 Anhang 1 zu Artikel 15 Absatz 1
-(Stand 01.06.2011)
+(Stand 01.01.2016)
 
 1. Tarifpositionen
 1.1 Preisbildende Elemente
@@ -908,6 +1368,12 @@ Tarifposition
 
 Leistungsbeschrieb
 
+Preisbildendes
+Element
+
+TP
+Detail
+
 Technische Vorarbeiten für Feldarbeiten
 Vorbereiten und Bereitstellen der erforderlichen Unterlagen wie:
 – Information Grundeigentümerinnen und
@@ -919,6 +1385,15 @@ transferieren
 Technische Vorarbeiten für Büroarbeiten
 Vorarbeiten und Bereitstellen der erforderlichen Unterlagen wie:
 – Akten, Pläne, Instrumente, EDV-Geräte
+
+AUFTR
+
+21.8
+
+AUFTR
+
+76.8
+
 Administrative Abschlussarbeiten
 Aufstellen der Abrechnung mit Ausscheidung
 Privat- und Gemeindeanteile, Versand der
@@ -940,20 +1415,6 @@ Vorbereiten und Bereitstellen der erforderlichen Unterlagen wie:
 – Koordinatenverzeichnisse, Flächendefinitionen, Netzplan
 – AV-Datensatz aufbereiten, auf Instrumente
 transferieren
-
-Preisbildendes
-Element
-
-TP
-Detail
-
-AUFTR
-
-21.8
-
-AUFTR
-
-76.8
 
 AUFTR
 
@@ -1299,7 +1760,9 @@ Neue Situation
 21.112
 
 21.12
+
 21.13
+
 21.2
 21.21
 21.211
@@ -1307,6 +1770,7 @@ Neue Situation
 21.213
 
 21.214
+
 21.22
 21.221
 
@@ -1374,6 +1838,7 @@ Tarifposition
 30
 
 31
+
 31.1
 31.101
 31.102
@@ -1387,6 +1852,7 @@ Tarifposition
 
 31.110
 31.111
+
 31.112
 31.113
 31.114
@@ -1641,6 +2107,12 @@ Tarifposition
 
 Leistungsbeschrieb
 
+Preisbildendes
+Element
+
+TP
+Detail
+
 40.211 – Studium der Netzänderung/-ergänzung, evtl.
 Versicherungsart
 40.212 – Koordinatenberechnung mit oder ohne Höhe
@@ -1662,38 +2134,6 @@ NBIdent, Lage- und Höhengenauigkeit, Lageund Höhenzuverlässigkeit, Punktzeich
 Pos. 40.212)
 40.24 Freie Station für die Aufnahme von Situationspunkten
 40.241 – Berechnung Abriss (analog Pos. 40.11)
-40.242 – Koordinatenberechnung mit oder ohne Höhen (analog Pos. 40.212, nur Hälfte)
-40.3
-Wegfallende LFP
-40.31 Wegfallende LFP
-40.311 – Löschen der Koordinaten
-inkl. Nachführung der Dateien
-40.312 – Nachführung der LFP-Pläne
-40.32 Umattributierung LFP in GP
-41
-Grenzpunkte (GP)
-41.1
-Bestehende GP
-41.11 Berechnung Absteckungselemente für
-Rekonstruktionen
-41.12 Nachführung Dateien: Rekonstruktion
-Koordinatenverzeichnis, Mutationsverzeichnis,
-AV-Datensatz
-41.121 – Nachführen der Attribute (Punktzeichen,
--qualität, Genauigkeit, exakt definiert)
-41.122 – Nachführen der grafischen Information
-zur Grenzpunktnummer (Position,
-Orientierung, Ausrichtung des Textes
-und Grösse)
-
-Preisbildendes
-Element
-
-TP
-Detail
-
-TP
-Rechnung
 
 FP
 
@@ -1735,17 +2175,33 @@ FP
 18.0
 18.0
 
-50.5
-
-52.3
-
-FP
-
-27.0
-
 FP
 
 18.0
+
+40.242 – Koordinatenberechnung mit oder ohne Höhen (analog Pos. 40.212, nur Hälfte)
+40.3
+Wegfallende LFP
+40.31 Wegfallende LFP
+40.311 – Löschen der Koordinaten
+inkl. Nachführung der Dateien
+40.312 – Nachführung der LFP-Pläne
+40.32 Umattributierung LFP in GP
+41
+Grenzpunkte (GP)
+41.1
+Bestehende GP
+41.11 Berechnung Absteckungselemente für
+Rekonstruktionen
+41.12 Nachführung Dateien: Rekonstruktion
+Koordinatenverzeichnis, Mutationsverzeichnis,
+AV-Datensatz
+41.121 – Nachführen der Attribute (Punktzeichen,
+-qualität, Genauigkeit, exakt definiert)
+41.122 – Nachführen der grafischen Information
+zur Grenzpunktnummer (Position,
+Orientierung, Ausrichtung des Textes
+und Grösse)
 
 FP
 
@@ -1756,10 +2212,22 @@ FP
 
 10.9
 
+50.5
+
+52.3
+
+FP
+
 FP
 FP
 
+TP
+Rechnung
+
+27.0
+
 17.3
+
 6.4
 25.0
 
@@ -1785,6 +2253,9 @@ Tarifposition
 215.341.1-A1
 
 Leistungsbeschrieb
+
+Preisbildendes
+Element
 
 41.123 – Nachführen der grafischen Information
 zu den Grenzpunktzeichen (Orientierung
@@ -1825,14 +2296,14 @@ Grenzpunktsymbole)
 41.244 – Nachführung Grenzliniendefinition
 41.25 Erstellen von Mutationsakten
 Aufstellen und Anfertigen der Messurkunde mit Planbeilage
-41.26
-
-Nachführung neuer Grenzpunkte in Hoheitsgrenzen (Mehraufwand)
-
-Preisbildendes
-Element
 
 GP
+
+41.26
+
+GP
+
+Nachführung neuer Grenzpunkte in Hoheitsgrenzen (Mehraufwand)
 
 TP
 Detail
@@ -1879,6 +2350,8 @@ GP
 
 7.0
 
+31.7
+
 GP
 
 7.0
@@ -1891,11 +2364,6 @@ GP
 GP
 
 10.7
-
-GP
-
-31.7
-
 14.6
 
 30.0
@@ -1911,6 +2379,7 @@ Tarifposition
 41.34
 42
 42.1
+
 42.11
 42.111
 42.112
@@ -2252,8 +2721,7 @@ AUFTR
 
 8.0
 
-45.121 Lieferung
-von
+45.121 Lieferung von
 grafischen
 Produkten
 Standardauszüge aus:
@@ -2265,6 +2733,7 @@ Standardauszüge aus:
 Bereitstellung des verlangten Planes
 
 15
+
 Tarifposition
 
 215.341.1-A1
@@ -2334,10 +2803,7 @@ Bar-
 45.2
 
 – Ausgabe elektronischer Daten
-inkl.
-Erstellung
-Abgabedokumente,
-Produktebeschreibung,
+inkl. Erstellung Abgabedokumente, Produktebeschreibung,
 Material,
 Datenträger
 
@@ -2472,16 +2938,6 @@ BEGL
 
 39.0
 
-45.6
-
-Datenhaltung
-Die Datenhaltungskosten werden von
-der Gemeinde getragen. Die Auftraggeber
-von Nachführungen der AV bezahlen der
-Gemeinde 1,5% der «Totalkosten Auftraggeber» an die Datenhaltungskosten.
-Die Kosten für Datensicherung gem.
-SN 612010 und Datenhaltung werden jährlich wie folgt entschädigt:
-
 Beglaubigung
 
 mit
@@ -2490,15 +2946,42 @@ Nach-
 
 17
 
-215.341.1-A1
-
 Tarifposition
 
+45.6
+
+215.341.1-A1
+
 Leistungsbeschrieb
+
+Datenhaltung und Datenlieferung
+Die Datenhaltungskosten werden von der
+Gemeinde getragen. Die Auftraggeber von
+Nachführungen der AV bezahlen der Gemeinde 1,5% der «Totalkosten Auftraggeber» an die Datenhaltungskosten.
 
 Preisbildendes
 Element
 
+Taxpunkte
+Rechnung
+
+2.7%
+
+Verrechnung
+von 2,7% der
+Totalkosten
+des Auftrages
+zulasten Auftraggeber
+(1,5% Datenhaltung + 1,2%
+Datenlieferung)
+
+Die ereignisbezogene Datenlieferung an die
+kantonale Fachstelle gemäss Artikel 7
+KGeoIG wird mit 1,2% der «Totalkosten
+Auftraggeber» dem Auftraggeber verrechnet.
+Die Kosten für Datensicherung gemäss SN
+612010 und Datenhaltung werden jährlich
+wie folgt entschädigt:
 45.61
 
 Grundpauschale pro Gemeinde
@@ -2551,9 +3034,6 @@ des gesamten
 jährlichen
 Nachführungsumsatzes AV
 
-Taxpunkte
-Rechnung
-
 1.3 Zuschläge zu den Feldarbeiten
 Für die Feldarbeiten inkl. Versicherung werden unter bestimmten Voraussetzungen
 Zuschläge ausgerichtet.
@@ -2568,6 +3048,10 @@ Zuschlag für Verkehrsbehinderung
 
 Der definitive Zuschlag Zi entspricht der Summe obiger Zuschläge.
 
+18
+
+215.341.1-A1
+
 1.3.1 Neigungszuschlag (Zia)
 Sämtliche Feldakkordpreise inkl. Versicherung werden um den Neigungszuschlag erhöht.
 Dabei entspricht die Neigung in Prozent dem entsprechenden Zuschlag in Prozent (z.B.
@@ -2578,7 +3062,6 @@ Vermarkungsarbeiten effektiv erschwert werden.
 1.3.2 Zuschlag für Sichtbehinderung (Zib)
 Sämtliche Feldakkordpreise
 Sichtbehinderung erhöht.
-Der Zuschlag beträgt
 
 inkl.
 
@@ -2594,13 +3077,12 @@ Zuschlag
 
 für
 
-18
+Der Zuschlag beträgt
 10%
 20%
 30%
 40%
 
-215.341.1-A1
 für schwache Sichtbehinderung
 für mittelstarke Sichtbehinderung
 für starke Sichtbehinderung
@@ -2649,7 +3131,6 @@ a = r / v * 60
 b = 25
 c = 2a + b
 z = 492
-D = c / z * 100
 
 U = Umfang des Gemeindegebietes in km
 r = mittlerer Radius des Gemeindegebietes in km
@@ -2659,10 +3140,14 @@ b = Integration in Verkehr, Parking, Verschiebung Mittagszeit
 b = in Minuten
 c = Dislokationszeit in Minuten
 z = tägliche Arbeitszeit in Minuten (41-Stunden-Woche)
+
+19
+D = c / z * 100
+
+215.341.1-A1
 D = Dislokationszuschlag in %
 
-Die Berechnung des Dislokationszuschlages für jede Gemeinde erfolgt durch das Amt für
-Geoinformation.
+Die Berechnung des Dislokationszuschlages für jede Gemeinde erfolgt durch die Vermessungsaufsicht.
 
 2. Tarif nach Zeitaufwand
 2.1 Grundsätze
@@ -2671,18 +3156,12 @@ Folgende Verrichtungen werden nach Zeitaufwand entschädigt:
 2.1.1 Mit Funktionslöhnen:
 – Verrichtungen, die nicht in den Arbeitspositionen umschrieben sind;
 – grossräumige Umnummerierungen von Gebäuden;
-
-19
 – kleinere
 Rekonstruktionen
-500 Taxpunkten.
-
-215.341.1-A1
 von
-
 Grenzzeichen
-
 mit
+500 Taxpunkten.
 
 2.1.2 Mit Zeitmitteltarif:
 – reine Kulturgrenzmutationen
@@ -2718,16 +3197,6 @@ G
 Technisches Hilfspersonal
 G
 Kaufmännisches Personal, qualifiziertes Sekretariatspersonal –
-Sekretariatspersonal
-G
-Sekretariatshilfspersonal
-G
-Hilfspersonal
-Qualifizierte Messassistentin oder qualifizierter Messassistent G
-Messassistentin oder Messassistent
-G
-Lernende 1. bis 2. Lehrjahr
-Lernende 3. bis 4. Lehrjahr
 
 Stufen
 2
@@ -2755,14 +3224,44 @@ D
 F
 G
 E
+
+E
+F
+D
+
+weniger
+
+als
+
+20
+
+Sekretariatspersonal
+Sekretariatshilfspersonal
+Hilfspersonal
+Qualifizierte Messassistentin oder qualifizierter Messassistent
+Messassistentin oder Messassistent
+Lernende 1. bis 2. Lehrjahr
+Lernende 3. bis 4. Lehrjahr
+
+215.341.1-A1
+1
+
+Stufen
+2
+
+3
+
+G
+G
+
 F
 G
 
 E
 F
-D
-E
-F
+
+G
+G
 
 F
 E
@@ -2771,11 +3270,7 @@ F
 ½ G
 ¾ G
 
-weniger
-
-als
-
-20
+21
 
 215.341.1-A1
 
@@ -2839,15 +3334,14 @@ Kantonaler Gebäudeidentifikator
 Eidgenössischer Gebäudeidentifikator
 Eidgenössischer Eingangsidentifikator
 Amtliche Vermessung
-Amtliche Vermessung mit reduziertem Inhalt
-(Geoprodukt)
+Amtliche Vermessung mit reduziertem Inhalt (Geoprodukt)
 Amt für Geoinformation
 Datenformat (Interlis)
 
 AGI
 ITF
 
-21
+22
 
 215.341.1-A1
 
@@ -2871,7 +3365,7 @@ Grundstückdateninformationssystems des Kantons Bern
 215.341.1-A2
 
 Anhang 2 zu Artikel 16
-(Stand 01.06.2011)
+(Stand 01.01.2016)
 
 Taxpunktwert
 Der Taxpunktwert (TW) wird wie folgt berechnet:
@@ -2882,5 +3376,5 @@ Landesindex der Konsumentenpreise im Oktober 1995 (102,8)
 
 Franken
 
-Das Amt für Geoinformation gibt den maximal zulässigen Taxpunktwert alljährlich auf den 1.
+Die Vermessungsaufsicht gibt den maximal zulässigen Taxpunktwert alljährlich auf den 1.
 Januar bekannt.
