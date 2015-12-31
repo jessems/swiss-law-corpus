@@ -5,497 +5,239 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/615"
 title: "Bundesgesetz vom 20. Juni 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSG)"
 short: "KGSG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/615/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-615-20150101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/615/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2014-615-20160101-de-xml-9.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über den Schutz der Kulturgüter bei bewaffneten
-Konflikten, bei Katastrophen und in Notlagen
-
 520.3
+
+Bundesgesetz <br>über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen
 
 (KGSG)
-vom 20. Juni 2014 (Stand am 1. Januar 2015)
+
+vom 20. Juni 2014 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 61 Absätze 1 und 2 der Bundesverfassung1,
-in Ausführung des Haager Abkommens vom 14. Mai 19542 für den Schutz von
-Kulturgut bei bewaffneten Konflikten (Abkommen),
-der Ausführungsbestimmungen vom 14. Mai 19543 des Haager Abkommens für
-den Schutz von Kulturgut bei bewaffneten Konflikten (Haager Ausführungsbestimmungen),
-des Haager Protokolls vom 14. Mai 19544 über den Schutz von Kulturgut bei
-bewaffneten Konflikten (Erstes Protokoll)
-und des Zweiten Protokolls vom 26. März 19995 zum Haager Abkommen von 1954
-für den Schutz von Kulturgut bei bewaffneten Konflikten (Zweites Protokoll),
-nach Einsicht in die Botschaft des Bundesrates vom 13. November 20136,
+
+gestützt auf Artikel 61 Absätze 1 und 2 der Bundesverfassung[^1],<br>in Ausführung des Haager Abkommens vom 14. Mai 1954[^2] für den Schutz von Kulturgut bei bewaffneten Konflikten (Abkommen),<br>der Ausführungsbestimmungen vom 14. Mai 1954[^3] des Haager Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten (Haager Ausführungsbestimmungen),<br>des Haager Protokolls vom 14. Mai 1954[^4] über den Schutz von Kulturgut bei bewaffneten Konflikten (Erstes Protokoll)<br>und des Zweiten Protokolls vom 26. März 1999[^5] zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten (Zweites Protokoll), <br>nach Einsicht in die Botschaft des Bundesrates vom 13. November 2013[^6],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Dieses Gesetz regelt:
-a.
 
-die Massnahmen zum Schutz von Kulturgütern bei bewaffneten Konflikten,
-bei Katastrophen und in Notlagen;
+- a. die Massnahmen zum Schutz von Kulturgütern bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
+- b. die Aufgaben und die Zusammenarbeit von Bund und Kantonen im Bereich Kulturgüterschutz bei bewaffneten Konflikten, bei Katastrophen und in Notlagen.
 
-b.
-
-die Aufgaben und die Zusammenarbeit von Bund und Kantonen im Bereich
-Kulturgüterschutz bei bewaffneten Konflikten, bei Katastrophen und in Notlagen.
-
-AS 2014 3545
-1
-SR 101
-2
-SR 0.520.3
-3
-SR 0.520.31
-4
-SR 0.520.32
-5
-SR 0.520.33
-6
-BBl 2013 8987
-
-1
-
-520.3
-Art. 2
-
-Bevölkerungs- und Zivilschutz
-
-Begriffe
+###### Art. 2 Begriffe
 
 In diesem Gesetz gelten als:
-a.
 
-Kulturgüter: Güter, Gebäude und Orte nach Artikel 1 des Abkommens;
+- a. *Kulturgüter:* Güter, Gebäude und Orte nach Artikel 1 des Abkommens;
+- b. *Kulturgüterschutzräume:* geschützte Depotstandorte für die wichtigsten Bestände von Sammlungen und Archiven der Kulturgüter von nationaler Bedeutung;
+- c. *Bergungsort:* geschützte Räumlichkeit, die der Bund zur vorübergehenden treuhänderischen Aufbewahrung von beweglichen Kulturgütern, die ein Teil des kulturellen Erbes eines Staates sind und in ihrem Eigentümer- oder Besitzerstaat akut gefährdet sind, zur Verfügung stellt.
 
-b.
+# 2. Abschnitt: Aufgaben und Zusammenarbeit im Bereich Kulturgüterschutz
 
-Kulturgüterschutzräume: geschützte Depotstandorte für die wichtigsten
-Bestände von Sammlungen und Archiven der Kulturgüter von nationaler
-Bedeutung;
+###### Art. 3 Aufgaben des Bundes
 
-c.
+<sup>1</sup> Der Bund bereitet die Schutzmassnahmen für Kulturgüter, die sein Eigentum oder ihm anvertraut sind, vor und führt sie durch. Er kann vorbereitende Massnahmen von gesamtschweizerischem Interesse koordinieren.
 
-Bergungsort: geschützte Räumlichkeit, die der Bund zur vorübergehenden
-treuhänderischen Aufbewahrung von beweglichen Kulturgütern, die ein Teil
-des kulturellen Erbes eines Staates sind und in ihrem Eigentümer- oder
-Besitzerstaat akut gefährdet sind, zur Verfügung stellt.
+<sup>2</sup> Er unterhält Kontakte auf nationaler und auf internationaler Ebene im Bereich des Kulturgüterschutzes.
 
-2. Abschnitt:
-Aufgaben und Zusammenarbeit im Bereich Kulturgüterschutz
-Art. 3
+<sup>3</sup> Er kann Massnahmen für den Schutz von Kulturgütern, deren Erhaltung im staatspolitischen Interesse der Schweiz liegt, sowie zur Durchführung des Abkommens und des Zweiten Protokolls vorschreiben.
 
-Aufgaben des Bundes
+<sup>4</sup> Er kann die Kantone bei der Erstellung von Sicherstellungsdokumentationen und fotografischen Sicherheitskopien unterstützen.
 
-1 Der Bund bereitet die Schutzmassnahmen für Kulturgüter, die sein Eigentum oder
+<sup>5</sup> Der Bundesrat regelt die Einteilung der Kulturgüter in Kategorien und legt dafür die Kriterien fest.
 
-ihm anvertraut sind, vor und führt sie durch. Er kann vorbereitende Massnahmen
-von gesamtschweizerischem Interesse koordinieren.
-2 Er unterhält Kontakte auf nationaler und auf internationaler Ebene im Bereich des
+###### Art. 4 Aufgaben des Bundesamtes für Bevölkerungsschutz
 
-Kulturgüterschutzes.
-3 Er kann Massnahmen für den Schutz von Kulturgütern, deren Erhaltung im staats-
+Das Bundesamt für Bevölkerungsschutz (BABS) hat zur Sicherung der Kulturgüter folgende Aufgaben:
 
-politischen Interesse der Schweiz liegt, sowie zur Durchführung des Abkommens
-und des Zweiten Protokolls vorschreiben.
-4 Er kann die Kantone bei der Erstellung von Sicherstellungsdokumentationen und
-fotografischen Sicherheitskopien unterstützen.
-5 Der Bundesrat regelt die Einteilung der Kulturgüter in Kategorien und legt dafür
+- a. Es berät und unterstützt die Bundesbehörden in Fragen des Kulturgüterschutzes und koordiniert die Arbeiten.
+- b. Es berät die kantonalen Behörden in Fragen des Kulturgüterschutzes und unterstützt sie bei der Vorbereitung und Durchführung der in ihre Zuständigkeit fallenden Massnahmen.
+- c. Es informiert und berät Dritte in Fragen des Kulturgüterschutzes.
+- d. Es führt ein Kulturgüterschutzinventar mit Objekten von nationaler und regionaler Bedeutung (KGS-Inventar), legt es dem Bundesrat zur Genehmigung vor und veröffentlicht es.
+- e. Es führt das geografische Informationssystem des Kulturgüterschutzes nach der Geoinformationsgesetzgebung[^7].
+- f. Es nimmt die Koordinationsaufgaben für die Gesuche um Erlangung des Status des Sonderschutzes (Art. 7) oder des verstärkten Schutzes (Art. 8) wahr.
+- g. Es bildet das Kader des Zivilschutzes, das für den Kulturgüterschutz zuständig ist, aus.
+- h. Es kann Personal kultureller Institutionen im Bereich des Kulturgüterschutzes ausbilden; der Bundesrat kann für die Ausbildung Mindestanforderungen vorsehen.
 
-die Kriterien fest.
-Art. 4
+###### Art. 5 Aufgaben der Kantone
 
-Aufgaben des Bundesamtes für Bevölkerungsschutz
+<sup>1</sup> Jeder Kanton bezeichnet eine für die Sicherung der Kulturgüter zuständige Stelle.
 
-Das Bundesamt für Bevölkerungsschutz (BABS) hat zur Sicherung der Kulturgüter
-folgende Aufgaben:
+<sup>2</sup> Die Kantone bezeichnen die auf ihrem Gebiet liegenden Kulturgüter, die im Fall eines bewaffneten Konfliktes, einer Katastrophe oder einer Notlage geschützt werden müssen. Befinden sich Kulturgüter nicht im Eigentum des Bundes oder des Kantons, so wird ihre Bezeichnung sowie die Vorbereitung und Durchführung der Schutzmassnahmen den Eigentümerinnen und Eigentümern mitgeteilt.
 
-2
+<sup>3</sup> Sie erstellen von ihren besonders schutzwürdigen Kulturgütern Sicherstellungsdokumentationen und fotografische Sicherheitskopien.
 
-a.
+<sup>4</sup> Sie planen Notfallmassnahmen zum Schutz gegen Feuer, Gebäudeeinsturz, Wasser, Erdbeben, Murgänge und weitere spezifische Gefahren.
 
-Es berät und unterstützt die Bundesbehörden in Fragen des Kulturgüterschutzes und koordiniert die Arbeiten.
+<sup>5</sup> Sie bilden Kulturgüterschutzspezialistinnen und -spezialisten des Zivilschutzes aus.
 
-b.
+<sup>6</sup> Sie können Kulturgüterschutzräume bereitstellen.
 
-Es berät die kantonalen Behörden in Fragen des Kulturgüterschutzes und
-unterstützt sie bei der Vorbereitung und Durchführung der in ihre Zuständigkeit fallenden Massnahmen.
+<sup>7</sup> Sie können Personal kultureller Institutionen im Bereich des Kulturgüterschutzes ausbilden.
 
-c.
+# 3. Abschnitt: Massnahmen zum Schutz von Kulturgütern
 
-Es informiert und berät Dritte in Fragen des Kulturgüterschutzes.
+###### Art. 6
 
-d.
+<sup>1</sup> Der Schutz der Kulturgüter umfasst deren Sicherung nach Artikel 5 des Zweiten Protokolls und deren Respektierung nach Artikel 6 des Zweiten Protokolls.
 
-Es führt ein Kulturgüterschutzinventar mit Objekten von nationaler und
-regionaler Bedeutung (KGS-Inventar), legt es dem Bundesrat zur Genehmigung vor und veröffentlicht es.
+<sup>2</sup> Die zuständigen Behörden treffen alle zivilen Schutzmassnahmen materieller oder organisatorischer Art, die geeignet sind, schädigende Auswirkungen eines bewaffneten Konfliktes, einer Katastrophe oder einer Notlage auf Kulturgüter zu verhindern oder zu mildern.
 
-Schutz der Kulturgüter,
-bei bewaffneten Konflikten bei Katastrophen und in Notlagen. BG
+# 4. Abschnitt: Schutzkategorien
 
-520.3
+###### Art. 7 Sonderschutz
 
-e.
+<sup>1</sup> Der Bundesrat kann in Zusammenarbeit mit dem betroffenen Kanton für ein Kulturgut von nationaler Bedeutung bei der Unesco ein Gesuch um Erlangung des Sonderschutzes nach den Artikeln 8–11 des Abkommens einreichen.
 
-Es führt das geografische Informationssystem des Kulturgüterschutzes nach
-der Geoinformationsgesetzgebung7.
+<sup>2</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport stellt im Einvernehmen mit dem Eidgenössischen Departement des Innern dem Bundesrat den Antrag auf Einreichung des Gesuchs.
 
-f.
+###### Art. 8 Verstärkter Schutz
 
-Es nimmt die Koordinationsaufgaben für die Gesuche um Erlangung des
-Status des Sonderschutzes (Art. 7) oder des verstärkten Schutzes (Art. 8)
-wahr.
+<sup>1</sup> Der Bundesrat kann in Zusammenarbeit mit dem betroffenen Kanton für ein Kulturgut von nationaler Bedeutung bei der Unesco ein Gesuch um Erlangung des verstärkten Schutzes nach den Artikeln 10–14 des Zweiten Protokolls einreichen.
 
-g.
+<sup>2</sup> Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport stellt im Einvernehmen mit dem Eidgenössischen Departement des Innern dem Bundesrat den Antrag auf Einreichung des Gesuchs.
 
-Es bildet das Kader des Zivilschutzes, das für den Kulturgüterschutz zuständig ist, aus.
+# 5. Abschnitt: Kennzeichen Kulturgüterschild
 
-h.
+###### Art. 9 Kennzeichen
 
-Es kann Personal kultureller Institutionen im Bereich des Kulturgüterschutzes ausbilden; der Bundesrat kann für die Ausbildung Mindestanforderungen
-vorsehen.
+<sup>1</sup> Das Kennzeichen des Abkommens besteht aus einem mit der Spitze nach unten zeigenden Schild in Ultramarinblau und Weiss (der Schild wird aus einem ultramarinblauen Quadrat, dessen eine Ecke die Spitze des Schildes darstellt, und einem oberhalb des Quadrats angeordneten ultramarinblauen Dreieck gebildet, wobei der verbleibende Raum auf beiden Seiten von je einem weissen Dreieck ausgefüllt wird).
 
-Art. 5
+[Bild]
 
-Aufgaben der Kantone
+<sup>2</sup> Der Bundesrat legt die technischen Vorgaben für die Herstellung des Kennzeichens fest.
 
-1 Jeder Kanton bezeichnet eine für die Sicherung der Kulturgüter zuständige Stelle.
-2 Die Kantone bezeichnen die auf ihrem Gebiet liegenden Kulturgüter, die im Fall
+###### Art. 10 Verwendung des Kennzeichens
 
-eines bewaffneten Konfliktes, einer Katastrophe oder einer Notlage geschützt werden müssen. Befinden sich Kulturgüter nicht im Eigentum des Bundes oder des
-Kantons, so wird ihre Bezeichnung sowie die Vorbereitung und Durchführung der
-Schutzmassnahmen den Eigentümerinnen und Eigentümern mitgeteilt.
-3 Sie erstellen von ihren besonders schutzwürdigen Kulturgütern Sicherstellungs-
+<sup>1</sup> Kulturgüter von nationaler Bedeutung werden mit einem einzelnen Schild gekennzeichnet.
 
-dokumentationen und fotografische Sicherheitskopien.
-4 Sie planen Notfallmassnahmen zum Schutz gegen Feuer, Gebäudeeinsturz, Was-
+<sup>2</sup> Kulturgüter, die unter Sonderschutz stehen, werden mit drei Schilden in folgender Anordnung gekennzeichnet:
 
-ser, Erdbeben, Murgänge und weitere spezifische Gefahren.
-5 Sie
+[Bild]
 
-bilden Kulturgüterschutzspezialistinnen und -spezialisten des Zivilschutzes
+<sup>3</sup> Kulturgüter, die unter verstärktem Schutz stehen, werden mit mindestens einem Schild gekennzeichnet.
 
-aus.
-6 Sie können Kulturgüterschutzräume bereitstellen.
-7 Sie können Personal kultureller Institutionen im Bereich des Kulturgüterschutzes
+<sup>4</sup> Im Übrigen richtet sich die Verwendung des Kennzeichens nach Artikel 17 des Abkommens.
 
-ausbilden.
+###### Art. 11 Kennzeichnung
 
-3. Abschnitt: Massnahmen zum Schutz von Kulturgütern
-Art. 6
-1 Der Schutz der Kulturgüter umfasst deren Sicherung nach Artikel 5 des Zweiten
+<sup>1</sup> Die Kennzeichen sind auf Anordnung des Bundesrates bei einem Aufgebot der Armee oder des Zivilschutzes im Hinblick auf einen bewaffneten Konflikt anzubringen.
 
-Protokolls und deren Respektierung nach Artikel 6 des Zweiten Protokolls.
-2 Die zuständigen Behörden treffen alle zivilen Schutzmassnahmen materieller oder
+<sup>2</sup> Die Kantone können die auf ihrem Gebiet befindlichen Kulturgüter von nationaler Bedeutung bereits in Friedenszeiten kennzeichnen.
 
-organisatorischer Art, die geeignet sind, schädigende Auswirkungen eines bewaffneten Konfliktes, einer Katastrophe oder einer Notlage auf Kulturgüter zu verhindern
-oder zu mildern.
+# 6. Abschnitt: Bergungsort
 
-7
+###### Art. 12
 
-SR 510.62, 510.620, 510.620.1
+<sup>1</sup> Sind Kulturgüter durch bewaffnete Konflikte, Katastrophen und Notlagen bedroht, so kann der Bund einen Bergungsort nach Artikel 2 Buchstabe c zur Verfügung stellen, wenn die treuhänderische Aufbewahrung der Kulturgüter unter der Schirmherrschaft der Unesco steht.
 
-3
+<sup>2</sup>
 
-520.3
+Der Bundesrat kann hierzu Staatsverträge abschliessen. Diese regeln:
 
-Bevölkerungs- und Zivilschutz
+- a. die Modalitäten und Voraussetzungen für den Transport der Kulturgüter;
+- b. den Schutz, die Aufbewahrung und den Unterhalt der Kulturgüter;
+- c. den Zugang zu den Kulturgütern;
+- d. die Modalitäten und Voraussetzungen für Ausstellungen mit Kulturgütern und für Studien zu Kulturgütern;
+- e. die Dauer der Aufbewahrung;
+- f. die Modalitäten und Voraussetzungen für die Rückgabe der Kulturgüter an den Herkunftsstaat;
+- g. die Übernahme von Kosten für den Transport, die Versicherung, die Aufbewahrung und den Unterhalt der Kulturgüter;
+- h. die Versicherung der Kulturgüter;
+- i. die Haftung für die Kulturgüter;
+- j. das anwendbare Recht;
+- k. den Gerichtsstand.
 
-4. Abschnitt: Schutzkategorien
-Art. 7
+<sup>3</sup> Solange sich die Kulturgüter in der Schweiz befinden, können Dritte keine Rechtsansprüche geltend machen.
 
-Sonderschutz
+# 7. Abschnitt: Finanzierung
 
-1 Der Bundesrat kann in Zusammenarbeit mit dem betroffenen Kanton für ein Kul-
-
-turgut von nationaler Bedeutung bei der Unesco ein Gesuch um Erlangung des
-Sonderschutzes nach den Artikeln 8–11 des Abkommens einreichen.
-2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-stellt im Einvernehmen mit dem Eidgenössischen Departement des Innern dem
-Bundesrat den Antrag auf Einreichung des Gesuchs.
-Art. 8
-
-Verstärkter Schutz
-
-1 Der Bundesrat kann in Zusammenarbeit mit dem betroffenen Kanton für ein Kul-
-
-turgut von nationaler Bedeutung bei der Unesco ein Gesuch um Erlangung des
-verstärkten Schutzes nach den Artikeln 10–14 des Zweiten Protokolls einreichen.
-2 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-stellt im Einvernehmen mit dem Eidgenössischen Departement des Innern dem
-Bundesrat den Antrag auf Einreichung des Gesuchs.
-
-5. Abschnitt: Kennzeichen Kulturgüterschild
-Art. 9
-
-Kennzeichen
-
-1 Das Kennzeichen des Abkommens besteht aus einem mit der Spitze nach unten
-
-zeigenden Schild in Ultramarinblau und Weiss (der Schild wird aus einem ultramarinblauen Quadrat, dessen eine Ecke die Spitze des Schildes darstellt, und einem
-oberhalb des Quadrats angeordneten ultramarinblauen Dreieck gebildet, wobei der
-verbleibende Raum auf beiden Seiten von je einem weissen Dreieck ausgefüllt
-wird).
-
-2 Der
-
-Bundesrat legt die technischen Vorgaben für die Herstellung des Kennzeichens fest.
-Art. 10
-
-Verwendung des Kennzeichens
-
-1 Kulturgüter von nationaler Bedeutung werden mit einem einzelnen Schild gekenn-
-
-zeichnet.
-
-4
-
-Schutz der Kulturgüter,
-bei bewaffneten Konflikten bei Katastrophen und in Notlagen. BG
-
-520.3
-
-2 Kulturgüter, die unter Sonderschutz stehen, werden mit drei Schilden in folgender
-
-Anordnung gekennzeichnet:
-
-3 Kulturgüter, die unter verstärktem Schutz stehen, werden mit mindestens einem
-
-Schild gekennzeichnet.
-4 Im Übrigen richtet sich die Verwendung des Kennzeichens nach Artikel 17 des
-
-Abkommens.
-Art. 11
-
-Kennzeichnung
-
-1 Die Kennzeichen sind auf Anordnung des Bundesrates bei einem Aufgebot der
-
-Armee oder des Zivilschutzes im Hinblick auf einen bewaffneten Konflikt anzubringen.
-2 Die Kantone können die auf ihrem Gebiet befindlichen Kulturgüter von nationaler
-
-Bedeutung bereits in Friedenszeiten kennzeichnen.
-
-6. Abschnitt: Bergungsort
-Art. 12
-1 Sind Kulturgüter durch bewaffnete Konflikte, Katastrophen und Notlagen bedroht,
-
-so kann der Bund einen Bergungsort nach Artikel 2 Buchstabe c zur Verfügung
-stellen, wenn die treuhänderische Aufbewahrung der Kulturgüter unter der Schirmherrschaft der Unesco steht.
-2 Der Bundesrat kann hierzu Staatsverträge abschliessen. Diese regeln:
-
-a.
-
-die Modalitäten und Voraussetzungen für den Transport der Kulturgüter;
-
-b.
-
-den Schutz, die Aufbewahrung und den Unterhalt der Kulturgüter;
-
-c.
-
-den Zugang zu den Kulturgütern;
-
-d.
-
-die Modalitäten und Voraussetzungen für Ausstellungen mit Kulturgütern
-und für Studien zu Kulturgütern;
-
-e.
-
-die Dauer der Aufbewahrung;
-
-f.
-
-die Modalitäten und Voraussetzungen für die Rückgabe der Kulturgüter an
-den Herkunftsstaat;
-
-5
-
-520.3
-
-Bevölkerungs- und Zivilschutz
-
-g.
-
-die Übernahme von Kosten für den Transport, die Versicherung, die Aufbewahrung und den Unterhalt der Kulturgüter;
-
-h.
-
-die Versicherung der Kulturgüter;
-
-i.
-
-die Haftung für die Kulturgüter;
-
-j.
-
-das anwendbare Recht;
-
-k.
-
-den Gerichtsstand.
-
-3 Solange sich die Kulturgüter in der Schweiz befinden, können Dritte keine Rechts-
-
-ansprüche geltend machen.
-
-7. Abschnitt: Finanzierung
-Art. 13
-
-Kostentragung
+###### Art. 13 Kostentragung
 
 Der Bund trägt die Kosten:
-a.
 
-für die Erfüllung seiner eigenen Aufgaben nach den Artikeln 3 und 4;
+- a. für die Erfüllung seiner eigenen Aufgaben nach den Artikeln 3 und 4;
+- b. die ihm aus der Mitwirkung als Schutzmacht, aus der Beteiligung an der internationalen Aufsicht von Kulturgütertransporten und aus der Erfüllung internationaler Kontrollaufgaben nach dem Abkommen erwachsen;
+- c. für die Besoldungen und Ausgaben des Generalkommissärs für Kulturgut, der Inspektorinnen und Inspektoren, der Sachverständigen und der Delegierten der Schutzmächte nach Artikel 10 der Haager Ausführungsbestimmungen.
 
-b.
+###### Art. 14[^8]
 
-die ihm aus der Mitwirkung als Schutzmacht, aus der Beteiligung an der
-internationalen Aufsicht von Kulturgütertransporten und aus der Erfüllung
-internationaler Kontrollaufgaben nach dem Abkommen erwachsen;
+###### Art. 15 Verfahren
 
-c.
+<sup>1</sup> Der Bund gewährt nur Beiträge, wenn die Restfinanzierung sichergestellt ist.
 
-für die Besoldungen und Ausgaben des Generalkommissärs für Kulturgut,
-der Inspektorinnen und Inspektoren, der Sachverständigen und der Delegierten der Schutzmächte nach Artikel 10 der Haager Ausführungsbestimmungen.
+<sup>2</sup> Bei der Beitragsfestsetzung werden die kostenmässigen Vorteile angerechnet, die mit der Durchführung der Schutzmassnahmen voraussichtlich verbunden sind.
 
-Art. 14
+<sup>3</sup> Nimmt das BABS bei der Beitragszusicherung Kürzungen vor, verweigert es die Beiträge oder nimmt es bei der Revision von Abrechnungen Kürzungen vor, so muss es dies begründen. Gegen den Entscheid kann innerhalb von 30 Tagen nach Eröffnung Einsprache erhoben werden.
 
-Beiträge an Schutzmassnahmen
+<sup>4</sup> Der Bundesrat regelt die Voraussetzungen für die Gewährung, die Verweigerung und die Kürzung der Beiträge sowie die Auszahlungsmodalitäten.
 
-1 Der
+# 8. Abschnitt: Strafbestimmungen
 
-Bund kann im Rahmen der bewilligten Kredite Beiträge von höchstens
-20 Prozent an das Erstellen von Sicherstellungsdokumentationen und fotografischen
-Sicherheitskopien nach Artikel 5 Absatz 3 leisten, sofern diese Massnahmen wesentlich zur Erhaltung des kulturellen Erbes beitragen und sie ausserordentlich hohe
-Kosten verursachen.
+###### Art. 16 Missbrauch des Kennzeichens
 
-2 Er leistet keine Beiträge an Unterhaltskosten irgendwelcher Art und an die Kosten
+Wer, um den völkerrechtlichen Schutz oder einen andern Vorteil zu erwirken, vorsätzlich und unrechtmässig das Kennzeichen oder das Wort «Kulturgüterschild» oder irgendein anderes damit verwechselbares Kennzeichen oder Wort verwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-der Nachführung von Sicherstellungsdokumentationen und fotografischen Sicherheitskopien.
-Art. 15
+###### Art. 17 Missbrauch des Kennzeichens für kommerzielle Zwecke
 
-Verfahren
+<sup>1</sup> Wer vorsätzlich und unrechtmässig das Kennzeichen oder das Wort «Kulturgüterschild» oder irgendein anderes damit verwechselbares Kennzeichen oder Wort auf Geschäftsschildern, Geschäftspapieren, Waren oder ihren Verpackungen anbringt oder so gekennzeichnete Waren verkauft, feilhält oder sonst in Verkehr bringt, wird mit Busse bestraft.
 
-1 Der Bund gewährt nur Beiträge, wenn die Restfinanzierung sichergestellt ist.
-2 Bei der Beitragsfestsetzung werden die kostenmässigen Vorteile angerechnet, die
+<sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis zu 5000 Franken.
 
-mit der Durchführung der Schutzmassnahmen voraussichtlich verbunden sind.
+###### Art. 18 Störung und Hinderung von Schutzmassnahmen
 
-6
+<sup>1</sup> Wer die Durchführung der vom BABS angeordneten Massnahmen stört oder hindert oder unrechtmässig die zur Kennzeichnung geschützter Kulturgüter angebrachten Schilde entfernt oder unkenntlich macht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-Schutz der Kulturgüter,
-bei bewaffneten Konflikten bei Katastrophen und in Notlagen. BG
+<sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
 
-520.3
-
-3 Nimmt das BABS bei der Beitragszusicherung Kürzungen vor, verweigert es die
-
-Beiträge oder nimmt es bei der Revision von Abrechnungen Kürzungen vor, so muss
-es dies begründen. Gegen den Entscheid kann innerhalb von 30 Tagen nach Eröffnung Einsprache erhoben werden.
-4 Der Bundesrat regelt die Voraussetzungen für die Gewährung, die Verweigerung
-
-und die Kürzung der Beiträge sowie die Auszahlungsmodalitäten.
-
-8. Abschnitt: Strafbestimmungen
-Art. 16
-
-Missbrauch des Kennzeichens
-
-Wer, um den völkerrechtlichen Schutz oder einen andern Vorteil zu erwirken, vorsätzlich und unrechtmässig das Kennzeichen oder das Wort «Kulturgüterschild»
-oder irgendein anderes damit verwechselbares Kennzeichen oder Wort verwendet,
-wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
-Art. 17
-
-Missbrauch des Kennzeichens für kommerzielle Zwecke
-
-1 Wer vorsätzlich und unrechtmässig das Kennzeichen oder das Wort «Kulturgüter-
-
-schild» oder irgendein anderes damit verwechselbares Kennzeichen oder Wort auf
-Geschäftsschildern, Geschäftspapieren, Waren oder ihren Verpackungen anbringt
-oder so gekennzeichnete Waren verkauft, feilhält oder sonst in Verkehr bringt, wird
-mit Busse bestraft.
-2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis zu 5000
-
-Franken.
-Art. 18
-
-Störung und Hinderung von Schutzmassnahmen
-
-1 Wer
-
-die Durchführung der vom BABS angeordneten Massnahmen stört oder
-hindert oder unrechtmässig die zur Kennzeichnung geschützter Kulturgüter angebrachten Schilde entfernt oder unkenntlich macht, wird mit Freiheitsstrafe bis zu
-drei Jahren oder Geldstrafe bestraft.
-
-2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu
-
-180 Tagessätzen.
-Art. 19
-
-Strafverfolgung nach anderen Gesetzen
+###### Art. 19 Strafverfolgung nach anderen Gesetzen
 
 Die Strafverfolgung nach anderen Gesetzen bleibt vorbehalten.
-Art. 20
 
-Strafverfolgung
+###### Art. 20 Strafverfolgung
 
 Die Verfolgung und Beurteilung strafbarer Handlungen ist Sache der Kantone.
 
-7
+# 9. Abschnitt: Schlussbestimmungen
 
-520.3
+###### Art. 21 Vollzug
 
-Bevölkerungs- und Zivilschutz
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-9. Abschnitt: Schlussbestimmungen
-Art. 21
+<sup>2</sup> Der Vollzug ist Aufgabe der Kantone, soweit dieses Gesetz ihn nicht den Bundesbehörden zuweist.
 
-Vollzug
+###### Art. 22 Aufhebung eines andern Erlasses
 
-1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Der Vollzug ist Aufgabe der Kantone, soweit dieses Gesetz ihn nicht den Bundes-
+Das Bundesgesetz vom 6. Oktober 1966[^9] über den Schutz der Kulturgüter bei bewaffneten Konflikten wird aufgehoben.
 
-behörden zuweist.
-Art. 22
+###### Art. 23 Änderung eines andern Erlasses
 
-Aufhebung eines andern Erlasses
+…[^10]
 
-Das Bundesgesetz vom 6. Oktober 19668 über den Schutz der Kulturgüter bei
-bewaffneten Konflikten wird aufgehoben.
-Art. 23
+###### Art. 24 Referendum und Inkrafttreten
 
-Änderung eines andern Erlasses
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-…9
-Art. 24
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Referendum und Inkrafttreten
+Inkrafttreten: 1. Januar 2015[^11]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Inkrafttreten: 1. Januar 201510
-
-8
-9
-10
-
-8
-
-[AS 1968 1025, 1991 857 Anhang Ziff. 11, 2007 5779 Ziff. II 9, 2008 3437 Ziff. II 24,
-2011 5891 Ziff. II 2]
-Die Änderung kann unter AS 2014 3545 konsultiert werden.
-BRB vom 20. Juni 2014
+[^1]: SR 101
+[^2]: SR 0.520.3
+[^3]: SR 0.520.31
+[^4]: SR 0.520.32
+[^5]: SR 0.520.33
+[^6]: BBl 2013 8987
+[^7]: SR 510.62,510.620,510.620.1
+[^8]: Aufgehoben durch Ziff. I 1 des BG vom 19. Juni 2015 über das Konsolidierungs- und Aufgabenüberprüfungspaket 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 4747; BBl 2013 823; 2014 8345).
+[^9]: [AS 1968 1025,1991 857 Anhang Ziff. 11,2007 5779 Ziff. II 9,2008 3437 Ziff. II 24,2011 5891 Ziff. II 2]
+[^10]: Die Änderung kann unter AS 2014 3545 konsultiert werden.
+[^11]: BRB vom 20. Juni 2014
