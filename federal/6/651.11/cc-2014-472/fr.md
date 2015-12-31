@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/472"
 title: "Ordonnance du 20 août 2014 sur l'assistance administrative internationale en matière fiscale (Ordonnance sur l'assistance administrative fiscale, OAAF)"
 short: "OAAF"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/472/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-472-20140801-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/472/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-472-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ en matière fiscale
 651.11
 
 (Ordonnance sur l’assistance administrative fiscale, OAAF)
-du 20 août 2014 (Etat le 1er août 2014)
+du 20 août 2014 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
-vu la loi du 28 septembre 2012 sur l’assistance administrative fiscale (LAAF)1,
+vu les art. 6, al. 2bis, et 18, al. 3, de la loi du 28 septembre 2012 sur l’assistance
+administrative fiscale (LAAF)1,2
 arrête:
 
 Art. 1
@@ -73,21 +74,24 @@ une justification claire et fondée sur des faits de l’hypothèse selon laquel
 les contribuables du groupe visé par la demande n’ont pas respecté le droit
 applicable;
 
-h.
-
-une explication démontrant que les renseignements demandés aideraient à
-déterminer si le comportement des contribuables du groupe est conforme au
-droit;
-
 RO 2014 2753
 1
-RS 672.5
+RS 651.1
+2
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4939).
 
 1
 
 651.11
 
-Double imposition
+Echange de renseignements en matière fiscale
+
+h.
+
+une explication démontrant que les renseignements demandés aideraient à
+déterminer si le comportement des contribuables du groupe est conforme au
+droit;
 
 i.
 
@@ -108,20 +112,84 @@ la déclaration précisant que l’Etat requérant a utilisé tous les moyens di
 2 Lorsque ces conditions ne sont pas remplies, l’Administration fédérale des contri-
 
 butions en informe l’autorité requérante par écrit et lui donne la possibilité de compléter sa demande par écrit.
+Art. 2a3
+
+Frais
+
+1 L’ampleur des frais est considérée comme exceptionnelle notamment lorsque les
+
+frais ont été engendrés par des demandes ayant occasionné des charges supérieures à
+la moyenne, par des demandes dont le traitement était particulièrement complexe ou
+par des demandes urgentes.
+2 Les frais comprennent les éléments suivants:
+
+a.
+
+les frais en lien direct avec le personnel;
+
+b.
+
+les frais en lien direct avec les places de travail;
+
+c.
+
+un supplément de 20 % sur les frais en lien direct avec le personnel pour
+couvrir les frais généraux;
+
+d.
+
+les frais en lien direct avec le matériel et l’exploitation;
+
+e.
+
+les débours.
+
+3 Les débours se composent des éléments suivants:
+
+a.
+
+les frais de voyage et de transport;
+
+b.
+
+les frais afférents aux prestations effectuées par des tiers.
+
+4 L’ordonnance générale du 8 septembre 2004 sur les émoluments4 est applicable,
+sous réserve des dispositions spéciales de la présente ordonnance.
+
+3
+4
+
+2
+
+Introduit par le ch. I de l’O du 11 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4939).
+RS 172.041.1
+
+O sur l’assistance administrative fiscale
+
 Art. 3
+
+651.11
 
 Abrogation d’un autre acte
 
 L’ordonnance du 16 janvier 2013 relative à l’assistance administrative en cas de
-demandes groupées d’après les conventions fiscales internationales2 est abrogée.
+demandes groupées d’après les conventions fiscales internationales5 est abrogée.
 Art. 4
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif le 1er août 2014.
 
-2
-
-2
+5
 
 [RO 2013 245]
+
+3
+
+651.11
+
+4
+
+Echange de renseignements en matière fiscale
