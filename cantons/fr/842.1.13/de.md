@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/23908/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/23909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -142,7 +142,7 @@ Höhe der Prämienverbilligung (Art. 15 KVGG)
 
 1 Die Ansätze der Prämienverbilligung werden wie folgt festgesetzt:
 
-a) 16 % der regionalen Durchschnittsprämie bei Versicherten und
+a) 14 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen weniger als 15 % unter der
 gesetzlichen Einkommensgrenze liegt;
 
@@ -152,7 +152,7 @@ Krankenversicherung, Prämienverbilligung – V
 
 842.1.13
 
-b) 33 % der regionalen Durchschnittsprämie bei Versicherten und
+b) 31 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen zwischen 15 und 29,99 %
 unter der gesetzlichen Einkommensgrenze liegt;
 c) 56 % der regionalen Durchschnittsprämie bei Versicherten und
@@ -165,7 +165,7 @@ e) ...
 2 Für Kinder und junge Erwachsene in Ausbildung bis zum 25. Altersjahr
 beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
-3 Der massgebende Betrag der Durchschnittsprämie entspricht 95 % des
+3 Der massgebende Betrag der Durchschnittsprämie entspricht 93 % des
 vom Eidgenössischen Departement des Innern für die Berechnung der
 Ergänzungsleistungen zur AHV und IV festgelegten Betrags, aufgerundet
 auf den nächsten Franken.
@@ -260,9 +260,3 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 5
-
-Krankenversicherung, Prämienverbilligung – V
-
-842.1.13
-
-6
