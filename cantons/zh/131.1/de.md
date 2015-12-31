@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/126239/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/126243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ vermehrt, so erfolgt sie durch Gesetz.
 schlüsse unterliegen der Genehmigung des Regierungsrates.
 2 Der Kantonsrat kann von sich aus die Vereinigung von Schulgemeinden mit der politischen Gemeinde oder mit anderen Schulgemeinden anordnen, wenn die besonderen Verhältnisse der Gemeinden die Vereinigung als zweckmässig erscheinen lassen.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 1
 
@@ -137,7 +137,7 @@ der Behörden stattzufinden habe.
 der Kantonsrat auf Antrag des Regierungsrates und auf Ersuchen der von Gemeindenamen
 Gemeinde.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 3
 
@@ -227,7 +227,7 @@ bürgerrecht
 2 Der Angehörige eines anderen Schweizer Kantons erwirbt das
 Kantonsbürgerrecht mit der Erteilung des Gemeindebürgerrechtes.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 5
 
@@ -317,8 +317,11 @@ oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 Kraftloserklärung des erstausgestellten erteilt werden. Von einer
 Kraftloserklärung kann nach den Umständen des Falles mit Bewilligung des Statthalteramtes Umgang genommen werden, wenn sie als
 offenbar zwecklos erscheint.
-
-1. 1. 15 - 87
+§ 29. 1 Ein Bürger kann vom Gemeinderat die Entlassung aus D. Entlassung
+dem Gemeindebürgerrecht verlangen, wenn er nicht in der Gemeinde
+wohnt und nachweist, dass er das Bürgerrecht einer andern Gemeinde
+des Kantons besitzt.23
+1. 1. 16 - 91
 
 7
 
@@ -326,12 +329,6 @@ offenbar zwecklos erscheint.
 
 Gemeindegesetz (GG)
 
-D. Entlassung
-
-§ 29. 1 Ein Bürger kann vom Gemeinderat die Entlassung aus
-dem Gemeindebürgerrecht verlangen, wenn er nicht in der Gemeinde
-wohnt und nachweist, dass er das Bürgerrecht einer andern Gemeinde
-des Kantons besitzt.23
 2 Die Entlassung aus dem Kantonsbürgerrecht erfolgt durch den
 Regierungsrat oder die von ihm als zuständig bezeichnete Direktion
 nach Anhören des Gemeinderates. Sie darf nur gewährt werden, wenn
@@ -355,273 +352,7 @@ zuständige Behörde nicht ausdrücklich anders beschliesst.
 F. Verfahren
 
 § 31. Das Verfahren bei der Erteilung des Gemeinde- und Kantonsbürgerrechtes und bei der Entlassung daraus wird durch eine Verordnung des Regierungsrates geregelt.
-
-Dritter Titel: Niederlassung und Aufenthalt; Ausführungsbestimmungen zum Registerharmonisierungsgesetz65
-I. Melde- und Auskunftspflichten, Ausstellung von Schriften64
-Persönliche
-Meldepflicht
-a. Im
-Allgemeinen
-
-§ 32.65 1 Eine Person meldet sich bei der politischen Gemeinde
-(Gemeinde), wenn sie
-a. sich dort niederlässt,
-b. dort Aufenthalt begründet,
-c. dort Räume bezieht, um eine berufliche Tätigkeit auszuüben,
-d. innerhalb der Gemeinde oder des Gebäudes umzieht,
-e. zusätzlich in einer anderen Gemeinde einen Aufenthalt begründet
-oder diesen aufgibt,
-f. von der Gemeinde wegzieht.
-
-8
-
-Gemeindegesetz (GG)
-
-131.1
-
-2 Niederlassung gemäss Abs. 1 lit. a liegt vor, wenn sich eine Person
-in der Absicht dauernden Verbleibens in der Gemeinde aufhält, um
-dort den Mittelpunkt ihres Lebens zu begründen, welcher für Dritte
-erkennbar sein muss. Eine Person wird in derjenigen Gemeinde als
-niedergelassen betrachtet, in der sie das erforderliche Dokument hinterlegt hat. Sie kann nur eine Niederlassungsgemeinde haben.
-3 Aufenthalt gemäss Abs. 1 lit. b liegt vor, wenn sich eine Person zu
-einem bestimmten Zweck ohne Absicht dauernden Verbleibens mindestens während dreier aufeinander folgender Monate oder dreier
-Monate innerhalb eines Jahres in der Gemeinde aufhält.
-4 Die Erfüllung ausländerrechtlicher Pflichten befreit nicht von der
-Meldepflicht.
-
-§ 32 a.64 Für die Bewohner folgender Kollektivhaushalte gemäss b. Bei KollektivArt. 2 lit. abis der Registerharmonisierungsverordnung vom 21. Novem- haushalten
-ber 2007 (RHV)18 besteht unter den Voraussetzungen von § 32 eine persönliche Meldepflicht:
-a. Alters- und Pflegeheime,
-b. Internate und Studentenwohnheime,
-c. Institutionen für Behinderte,
-d. Klöster und andere Unterkünfte religiöser Vereinigungen.
-§ 33.65 1 Personen mit persönlicher Meldepflicht geben der Ge- Persönliche
-meinde wahrheitsgetreu und vollständig Auskunft über die im Ein- Auskunftspflicht
-wohnerregister zu führenden Daten.
-2 Mieter legen bei der Meldung vor:
-a. den Wohnungsausweis gemäss § 37 d Abs. 1 lit. b oder
-b. den Mietvertrag, aus dem die Angaben gemäss § 37 d Abs. 1 lit. b
-ersichtlich sein müssen.
-3 Auf Verlangen weist eine Person die Richtigkeit ihrer Angaben
-nach und legt insbesondere vor:
-a. Bescheinigungen über den Zivilstand,
-b. den Kaufvertrag über die von ihr bewohnte Wohnung oder Liegenschaft, aus dem die Angaben gemäss § 37d Abs. 1 lit. b Ziff. 1 ersichtlich sein müssen,
-c. die Bescheinigung der Niederlassung in einer anderen Gemeinde,
-wenn sie sich zum Aufenthalt meldet.
-4 Kommt eine Person ihrer Melde- und Auskunftspflicht nicht nach,
-kann die Gemeinde beim Arbeitgeber Auskünfte einholen.
-
-1. 1. 15 - 87
-
-9
-
-131.1
-
-Gemeindegesetz (GG)
-
-Meldepflichten
-Dritter
-
-§ 33 a.64 1 Vermieter und Logisgeber melden der Gemeinde den
-Ein- und Auszug von Mietern bzw. Logisnehmern. Sie geben insbesondere die Angaben nach § 37 d Abs. 1 lit. b bekannt.
-2 Folgende Kollektivhaushalte nach Art. 2 lit. abis RHV18 melden der
-Gemeinde die Bewohner:
-a. Wohn- und Erziehungsheime für Kinder und Jugendliche,
-b. Spitäler, Heilstätten und ähnliche Institutionen im Gesundheitsbereich,
-c. Institutionen des Straf- und Massnahmenvollzugs,
-d. Gemeinschaftsunterkünfte für Asylsuchende,
-e. Kollektivhaushalte nach § 32 a, soweit die Bewohner die Voraussetzungen von § 32 nicht erfüllen.
-3 Periodizität und Inhalt der Meldungen nach Abs. 2 richten sich
-nach den Vorgaben des Bundes.
-
-Meldefrist
-
-§ 34.65 1 Die Meldefrist beträgt 14 Tage ab Eintritt des zu meldenden Ereignisses.
-2 Die Gemeindevorsteherschaft kann verlangen, dass die Anmeldung zum Aufenthalt jährlich wiederholt wird.
-3 Meldungen gemäss § 33 a Abs. 2 erfolgen innerhalb von 14 Tagen
-nach dem vom Bund jeweils bekannt gegebenen Stichtag.
-
-Gästekontrolle
-in Beherbergungsbetrieben
-
-§ 35.65 Meldepflichtig ist auch, wer eine meldepflichtige Person
-aufnimmt. Beherbergungsbetriebe haben eine Gästekontrolle zu führen. Der Meldeschein ist der Polizei zur Verfügung zu stellen.
-
-Schriftenhinterlegung
-
-§ 36. Wer sich ausserhalb seiner Heimatgemeinde niederlässt,
-muss einen Heimatschein, wer Aufenthalt nimmt, einen Heimatausweis hinterlegen.
-
-Ausstellung
-der Schriften
-
-§ 37. 1 Die Heimatgemeinde stellt Bürgern, die sich in einer
-anderen schweizerischen Gemeinde niederlassen, einen Heimatschein
-aus. Wer ausserhalb der Niederlassungsgemeinde Aufenthalt nimmt,
-erhält von dieser einen Heimatausweis.
-2 Heimatschein und Heimatausweis werden erst ersetzt, wenn ihr
-Verlust glaubhaft dargetan ist. Die Abklärungskosten trägt, wer den
-Verlust zu verantworten hat; er kann mit Ordnungsbusse belegt werden.
-
-10
-
-Gemeindegesetz (GG)
-
-131.1
-
-II. Führung des Einwohnerregisters64
-§ 37 a.64 1 Die Gemeinden führen das Einwohnerregister entspre- Im Allgemeinen
-chend den Vorgaben des Registerharmonisierungsgesetzes17 und nach
-den Weisungen der Koordinationsstelle.
-2 Die Registrierung von Bewohnern von Kollektivhaushalten ohne
-persönliche Meldepflicht nach § 33 a Abs. 2 erfolgt nur zu statistischen
-Zwecken. Die Registrierung begründet keinen melderechtlichen Aufenthalt in der Gemeinde.
-3 Im Einwohnerregister werden die Identifikatoren und Merkmale
-nach Art. 6 RHG17 sowie die amtliche Wohnungsnummer geführt.
-4 Die Gemeinde kann ihre industriellen Werke und andere registerführende Stellen der Gemeinde verpflichten, der Einwohnerkontrolle
-Weg-, Um- und Zuzüge von Personen sowie die Kontaktangaben von
-Grundeigentümern und Liegenschaftsverwaltungen periodisch und
-unentgeltlich zu melden.
-§ 37 b.64 Der Regierungsrat bezeichnet eine Amtsstelle, die für die KoordinationsKoordination, Durchführung und Qualitätskontrolle der Registerhar- stelle
-monisierung gemäss Art. 9 RHG17 zuständig ist (Koordinationsstelle).
-§ 37 c.64 1 Die Gemeinden vergeben den Wohnungen, die sich Wohnungsanhand der Gebäudeadresse nicht eindeutig identifizieren lassen, nummern
-Nummern (amtliche Wohnungsnummern). Bei Neubauten sowie bei a. Aufgaben
-Umbauten, die sich auf die Anzahl der Wohnungen im Gebäude aus- der Gemeinden
-wirken, erfolgt dies im Rahmen des Baubewilligungs- und Bauabnahmeverfahrens.
-2 Die Gemeinden melden die Nummern der für die Führung des
-kantonalen Gebäude- und Wohnungsregisters (GWR) zuständigen
-Stelle.
-3 Sie geben die Nummern den Grundeigentümern bekannt.
-4 Die Koordinationsstelle regelt das Nähere.
-§ 37 d.64 1 Die Grundeigentümer sind verpflichtet, unentgeltlich b. Aufgaben von
-Grundeigenund entsprechend den Vorgaben der Koordinationsstelle
-tümern und
-a. der Gemeinde die Angaben zu machen, die für die Vergabe der Liegenschaftsamtlichen Wohnungsnummern und für die Nachführung des GWR verwaltungen
-erforderlich sind,
-
-1. 1. 15 - 87
-
-11
-
-131.1
-
-Gemeindegesetz (GG)
-
-b. beim Abschluss eines Mietvertrages dem Mieter einen Wohnungsausweis mit folgenden Angaben auszuhändigen:
-1. Gebäudeadresse und amtliche Wohnungsnummer,
-2. Name und Vorname des Mieters,
-3. Name und Adresse des Vermieters bzw. der Liegenschaftsverwaltung,
-4. Beginn des Mietverhältnisses,
-c. beim Abschluss eines schriftlichen Mietvertrages die amtliche
-Wohnungsnummer im Mietvertrag einzutragen.
-2 Hat ein Grundeigentümer eine Liegenschaftsverwaltung eingesetzt, obliegt dieser die Erfüllung der Aufgaben nach Abs. 1.
-3 Kommt ein Grundeigentümer oder eine Liegenschaftsverwaltung
-diesen Pflichten nicht nach, kann die Gemeinde die Wohnung auf Kosten des Grundeigentümers oder der Liegenschaftsverwaltung physisch
-nummerieren.
-c. Aufgaben der
-Notariate
-
-§ 37 e.64 Die Notariate führen bei Handänderungen die amtliche
-Wohnungsnummer auf dem entsprechenden Grundeigentumsübertragungsvertrag und in der Handänderungsanzeige auf.
-
-III. Datenbekanntgabe und Datenlieferung64
-Voraussetzungen
-
-§ 38.65 Die Gemeinde gibt Personendaten aus dem Einwohnerregister bekannt, wenn
-a. eine rechtliche Bestimmung dazu ermächtigt,
-b. die betroffene Person im Einzelfall eingewilligt hat oder
-c. es zur Abwendung einer unmittelbar drohenden Gefahr für Leib
-und Leben notwendig ist.
-
-Datenbekanntgabe
-a. An öffentliche
-Organe
-
-§ 38 a.64 1 Die Gemeinde kann einem anderen öffentlichen Organ
-gemäss § 3 des Gesetzes über die Information und den Datenschutz
-(IDG) vom 12. Februar 20076 Zugriff auf das Einwohnerregister gewähren oder regelmässige Auskünfte daraus erteilen, sofern eine rechtliche Bestimmung dies vorsieht und Inhalt, Umfang und Modalitäten
-der Bekanntgabe regelt.
-2 Einem anderen öffentlichen Organ sowie den Organen anderer
-Kantone oder des Bundes gibt sie im Einzelfall Personendaten ausserdem bekannt, wenn das Organ, das Personendaten verlangt, diese zur
-Erfüllung seiner gesetzlichen Aufgaben benötigt.
-
-12
-
-Gemeindegesetz (GG)
-
-131.1
-
-§ 39.59 1 Die Gemeinde gibt einer privaten Person im Einzelfall b. An Private65
-voraussetzungslos Name, Vorname, Adresse, Datum von Zu- und
-Wegzug einer Person aus dem Einwohnerregister bekannt.
-2 Zuzugs- und Wegzugsort, Geburtsdatum, Geschlecht, Zivilstand
-und Heimatort einer Person gibt sie bekannt, wenn ein berechtigtes
-Interesse glaubhaft gemacht wird.
-3 Werden diese Daten mit Ausschluss von Zuzugs- und Wegzugsort
-ausschliesslich für ideelle Zwecke verwendet und nicht an Dritte weitergegeben, so können sie nach bestimmten Gesichtspunkten geordnet
-bekannt gegeben werden.
-§ 39 a. 1 Das Recht der von der Verfassung3 anerkannten kirch- c. An religiöse
-lichen Körperschaften beziehungsweise der von der Verfassung3 aner- Gemein-65
-kannten jüdischen Gemeinden auf Angaben aus dem Einwohnerregis- schaften
-ter richtet sich nach § 15 des Kirchengesetzes8 beziehungsweise § 7 des
-Gesetzes über die anerkannten jüdischen Gemeinden9.60
-2 Der Regierungsrat kann andern religiösen Gemeinschaften christlicher oder jüdischer Zugehörigkeit das gleiche Recht einräumen,
-wenn sie
-1. entweder im Kanton mehr als 3000 Mitglieder zählen und in der
-Schweiz während mehr als 30 Jahren im Einklang mit der Rechtsordnung gewirkt haben oder ein traditionelles europäisches Bekenntnis verkörpern,
-2. die Rechtsordnung beachten,
-3. ihre Strukturen in demokratischen Formen beschlossen haben und
-befolgen.
-§ 39 b.64 Daten von Personen nach § 37 a Abs. 2 werden nicht d. Ausschluss
-bekannt gegeben.
-§ 39 c.64 Verlegt eine meldepflichtige Person ihre Niederlassung Datenaustausch
-oder ihren Aufenthalt in eine andere Gemeinde, tauschen die Einwoh- bei Umzug
-nerkontrollen der betreffenden Gemeinden die im Einwohnerregister
-zu führenden Daten entsprechend den Vorgaben von Art. 10 RHG17
-und Art. 6 RHV18 aus.
-§ 39 d.64 1 Die Gemeinde ist die für die Datenlieferung gemäss Datenlieferung
-Art. 8 RHV18 zuständige Stelle.
-a. An das
-2 Sie schliesst sich nach den Vorgaben der Koordinationsstelle an Bundesamt
-für Statistik
-die zentrale Informatik- und Kommunikationsplattform des Bundes
-(Sedex) an.
-
-1. 1. 15 - 87
-
-13
-
-131.1
-
-Gemeindegesetz (GG)
-
-b. An die
-Direktion
-
-§ 39 e.64 1 Die Gemeinde liefert der für die Statistik zuständigen
-Direktion des Regierungsrates (Direktion) unentgeltlich Daten aus
-dem Einwohnerregister. Die Direktion bestimmt in Absprache mit
-den Gemeinden die Übermittlungsweise, den Zeitpunkt, die Periodizität und den Umfang der Datenlieferungen.
-2 Die Direktion kann andere vom Bund, vom Kanton oder von den
-Gemeinden erhobene Verwaltungsdaten und statistische Daten für
-statistische Zwecke beziehen.
-3 Sie kann die Daten für statistische Zwecke auswerten, mit anderen Daten kombinieren und die Resultate unter Berücksichtigung des
-Datenschutzrechts veröffentlichen.
-
-c. An die Koordinationsstelle
-
-§ 39 f.64 1 Die Gemeinde liefert der Koordinationsstelle unentgeltlich Daten aus dem Einwohnerregister. Die Koordinationsstelle
-bestimmt in Absprache mit den Gemeinden die Übermittlungsweise,
-den Zeitpunkt, die Periodizität und den Umfang der Datenlieferungen.
-2 Die Koordinationsstelle kann die Daten für die Aufgaben der
-Registerharmonisierung verwenden.
-
-IV. Strafbestimmung64
-§ 39 g.64 1 Mit Busse wird bestraft, wer
-a. Melde- und Auskunftspflichten nach §§ 32–35 verletzt,
-b. Mitwirkungspflichten nach § 37 d verletzt.
-2 In leichten Fällen kann ein Verweis erteilt werden.
+§§ 32–39 g.76
 
 Vierter Titel: Ordentliche Gemeindeorganisation
 I. Gemeindeversammlung
@@ -634,7 +365,8 @@ B. Befugnisse
 § 41. 1 Die Gemeindeversammlung beschliesst über Fragen des
 Bestandes und der Organisation der Gemeinde sowie über die Aufgaben der einzelnen Organe. Die politische Gemeinde und die Schulgemeinde erlassen hierüber eine Gemeindeordnung, die der Genehmigung des Regierungsrates unterliegt. Die Genehmigung muss erteilt
 werden, wenn die Überprüfung die Gesetzmässigkeit der Gemeindeordnung ergibt.
-14
+
+8
 
 Gemeindegesetz (GG)
 
@@ -674,9 +406,9 @@ dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
 nahme an allen oder einzelnen Gemeindeversammlungen verpflichten
 oder die Gemeindevorsteherschaft ermächtigen, die Teilnahme an einzelnen Gemeindeversammlungen unter Androhung einer Ordnungsbusse obligatorisch zu erklären.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-15
+9
 
 131.1
 
@@ -734,7 +466,7 @@ der Behörden
 § 46.47 1 Die Gemeindeversammlung beschliesst in der Regel auf
 Antrag der Gemeindebehörde, der vor der Versammlung den Stimmberechtigten zur Einsicht aufgelegt wird. Der Antrag wird vom Präsidenten oder einem von der Behörde bestellten Berichterstatter erläutert.
 
-16
+10
 
 Gemeindegesetz (GG)
 
@@ -774,9 +506,9 @@ Abstimmung
 mungsfolge bekannt.
 2 Die Abstimmung erfolgt offen, sofern nicht ein Viertel der anwesenden Stimmberechtigten die geheime Abstimmung verlangt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-17
+11
 
 131.1
 
@@ -835,7 +567,7 @@ von Wahlvorschlägen
 2 Die Gemeindevorsteherschaft veröffentlicht die Wahlvorschläge.
 3 Bei der Wahl in der Versammlung sind die Stimmberechtigten an
 die Wahlvorschläge nicht gebunden.
-18
+12
 
 Gemeindegesetz (GG)
 
@@ -875,9 +607,9 @@ Rechte5.
 Gegenstand der Gemeindeverwaltung von allgemeinem Interesse eine
 Anfrage an die Gemeindevorsteherschaft zu richten.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-19
+13
 
 131.1
 
@@ -926,7 +658,7 @@ Strafbefugnisse einzelnen oder mehreren Mitgliedern zu übertragen.
 Stellen sich dabei Fragen von grundsätzlicher Bedeutung, setzen die
 Mitglieder das Verfahren aus und legen der Gesamtbehörde die Grundsatzfrage zum Entscheid vor.
 2 Gegen Anordnungen dieser Mitglieder ist der Rekurs zulässig.
-20
+14
 
 Gemeindegesetz (GG)
 
@@ -964,9 +696,9 @@ Urkunden usw. Aufschluss zu geben hat, von sämtlichen mitwirkenden
 Personen zu unterzeichnen und im Archiv des Bezirksrates und bei der
 betreffenden Amtsstelle aufzubewahren ist.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-21
+15
 
 131.1
 
@@ -1023,7 +755,7 @@ erlässt der Präsident die nötigen Mahnungen. Bleiben diese fruchtlos,
 so schreitet die Behörde gemäss dem Gesetz betreffend die Ordnungsstrafen11 ein. Hat auch dieses Mittel keinen Erfolg, so gibt sie hievon
 dem Bezirksrat zu weiterer Verfügung Kenntnis.
 
-22
+16
 
 Gemeindegesetz (GG)
 
@@ -1059,9 +791,9 @@ lichung kann sich auf die Bezeichnung des Beschlusses und die Fristansetzung bes
 Gemeinderatskanzlei aufliegt.
 § 68 b.29 Die Gemeindevorsteherschaft sorgt innert angemessener 6. Information
 Frist für eine geeignete Veröffentlichung ihrer Beschlüsse von öffentlichem Interesse und informiert die Bevölkerung über wesentliche Gemeindeangelegenheiten.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-23
+17
 
 131.1
 
@@ -1117,7 +849,7 @@ Eigentum gegen Schädigungen und Gefahren jeder Art und trifft alle
 Vorkehren für die richtige Erfüllung der Aufgaben der Ortspolizei auf
 allen Verwaltungsgebieten.
 
-24
+18
 
 Gemeindegesetz (GG)
 2
@@ -1160,9 +892,9 @@ Beratungsgegenstände ausgeschlossen werden.53
 § 82. 1 Die besonderen Aufgaben der Schulpflege werden durch 2. Befugnisse
 die Gesetzgebung über das Schulwesen bestimmt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-25
+19
 
 131.1
 
@@ -1205,7 +937,7 @@ D. Aufsicht
 § 87.68 Die Aufsicht über den Gemeindeammann richtet sich nach
 dem GOG10.
 
-26
+20
 
 Gemeindegesetz (GG)
 
@@ -1242,9 +974,9 @@ in der Regel nur zulässig, wenn die auf dem Gebiet der politischen
 Gemeinde bestehenden Schul- und Zivilgemeinden63 gänzlich mit der
 politischen Gemeinde verschmolzen werden. Vermag die politische
 Gemeinde diese Voraussetzungen nicht zu erfüllen, so kann der Regierungsrat eine Ausnahme bewilligen.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-27
+21
 
 131.1
 
@@ -1298,7 +1030,7 @@ um Anordnung der Gemeindeabstimmung einreicht,
 Grossen Gemeinderates ein solches Begehren stellt.
 2 . . .72
 
-28
+22
 
 Gemeindegesetz (GG)
 
@@ -1342,9 +1074,9 @@ nach den Vorschriften des GPR5 über die gleichzeitige Abstimmung
 des Gemeinderates abweichende Vorlage und kommt es über diese
 Vorlage zur Volksabstimmung, kann der Gemeinderat den Stimmberechtigten neben der Vorlage des Grossen Gemeinderates auch seinen eigenen, ursprünglichen Antrag unterbreiten.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-29
+23
 
 131.1
 
@@ -1388,7 +1120,7 @@ A. Organisation
 wird durch die Gemeindeordnung bestimmt.
 2 Die Wahl erfolgt nach dem Verhältniswahlverfahren gemäss den
 Vorschriften über die Wahl der Mitglieder des Kantonsrates.47
-30
+24
 
 Gemeindegesetz (GG)
 
@@ -1427,9 +1159,9 @@ dritten Wahlgang das relative Mehr.
 2 Die Präsidentin oder der Präsident und die Vizepräsidentin oder
 der Vizepräsident werden im geheimen Verfahren gewählt.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-31
+25
 
 131.1
 
@@ -1478,7 +1210,7 @@ Gemeinderates Präsident der Schulpflege ist oder dass der von den
 Stimmberechtigten gewählte Präsident der Schulpflege von Amtes
 wegen dem Gemeinderat angehört.30
 
-32
+26
 
 Gemeindegesetz (GG)
 
@@ -1520,9 +1252,9 @@ durch die Gemeindebehörden verlangt werden kann. Gegen deren
 Entscheid ist der Rekurs zulässig.40
 § 115 b.61
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-33
+27
 
 131.1
 
@@ -1565,7 +1297,7 @@ der Abstimmung durch die Urne nicht unterstellt werden:
 4. die Abnahme der Jahresrechnung,
 5. in der Gemeindeordnung besonders bezeichnete Geschäfte.
 
-34
+28
 
 Gemeindegesetz (GG)
 
@@ -1600,9 +1332,9 @@ oder dem Grossen Gemeinderat zur Genehmigung.
 § 124.30 Die Gemeindevorsteherschaft gibt Erläuterungen zur G. Erläuterunwirtschaftlichen Beurteilung von Voranschlag, Spezialbeschlüssen und gen
 Jahresrechnung.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-35
+29
 
 131.1
 
@@ -1660,7 +1392,7 @@ mit andern Gemeinden, stellt sie ihren Anteil jährlich in die Rechnung
 ein.30
 2 Zweckverbände teilen die Betriebsverluste oder Betriebsgewinne
 sowie die Investitionskosten jährlich auf die Gemeinden auf. Die Bildung von Rückstellungen für gesetzliche Verpflichtungen bleibt vorbehalten.37
-36
+30
 
 Gemeindegesetz (GG)
 
@@ -1696,9 +1428,9 @@ sätzen bilanziert.
 § 137.30 1 Das Verwaltungsvermögen wird zum jeweiligen Rest- F. Verwaltungsvermögen
 buchwert bilanziert.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-37
+31
 
 131.1
 
@@ -1739,7 +1471,7 @@ zur Überwachung und Kontrolle des Kassen- und Rechnungswesens
 beiziehen.43
 3 Soweit die Prüfungsorgane ihre Feststellungen der Rechnungsprüfungskommission zur Kenntnis bringen, kann sie auf eigene Prüfung verzichten.
 
-38
+32
 
 Gemeindegesetz (GG)
 
@@ -1776,9 +1508,9 @@ meinden und nimmt jährlich Stichproben vor.
 prüfungskommission und die Beschlüsse der Gemeindeversammlung
 oder des Grossen Gemeinderates jeweils bis Ende Juni ein.
 § 146.28
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-39
+33
 
 131.1
 
@@ -1827,7 +1559,7 @@ zu ernennen, der nach seinen Instruktionen und unter seiner Oberleitung die Verw
 3 In dringenden Fällen ist der Regierungsrat berechtigt, die Gemeindebehörden sofort in ihren Verrichtungen einzustellen. Eine solche
 Massnahme ist innerhalb Monatsfrist dem Kantonsrat zur Genehmigung vorzulegen.
 
-40
+34
 
 Gemeindegesetz (GG)
 
@@ -1865,9 +1597,9 @@ seits den Rechtsmittelweg beschreiten soll:
 a. in Gemeinden mit Grossem Gemeinderat der Grosse Gemeinderat,
 b. in Gemeinden ohne Grossen Gemeinderat die Gemeindevorsteherschaft in gemeinsamer Sitzung mit der Rechnungsprüfungskommission. Der Stichentscheid liegt bei der Präsidentin oder dem Präsidenten der Gemeindevorsteherschaft.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-41
+35
 
 131.1
 
@@ -1918,7 +1650,7 @@ des bisherigen Schulkreises belassen.
 3 Wo nach der bisherigen Gesetzgebung mehrere politische Gemeinden eine Primarschulgemeinde bildeten, bleibt die bisherige Organisation bestehen. Durch Beschluss des Kantonsrates kann jeder politischen Gemeinde gestattet werden, eine eigene Primarschulgemeinde
 zu bilden.
 
-42
+36
 
 Gemeindegesetz (GG)
 
@@ -1957,9 +1689,9 @@ Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge ihrer
 Dringlichkeit vorzunehmen.
 § 7. Für jedes Vorhaben ist jene Variante zu wählen, welche Wirtschaftlichbei gegebener Zielsetzung die wirtschaftlich günstigste Lösung keit
 gewährleistet.
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-43
+37
 
 131.1
 
@@ -2009,7 +1741,7 @@ Eventualverpflichtungen
 
 § 14. Bürgschaften und sonstige Garantien sowie Pfandbestellungen zugunsten Dritter werden in einem Zusatz zur Bilanz aufgeführt.
 
-44
+38
 
 Gemeindegesetz (GG)
 
@@ -2046,9 +1778,9 @@ oder für die Vergleichbarkeit von Rechnungen erforderlich sind.
 § 23. Die Investitionsrechnung enthält jene Finanzvorfälle, Investitionsdie bedeutende eigene oder subventionierte Vermögenswerte mit rechnung
 mehrjähriger Nutzungsdauer schaffen.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-45
+39
 
 131.1
 
@@ -2092,7 +1824,7 @@ Programm.
 2 Der Kantonsrat oder der Regierungsrat entscheidet über die
 Aufteilung in einzelne Objektkredite. Diese dürfen nur beschlossen werden, wenn die Projekte ausführungsreif und allfällige Folgekosten ermittelt sind.
 
-46
+40
 
 Gemeindegesetz (GG)
 
@@ -2121,9 +1853,9 @@ Vorschriften den externen Voranschlag betreffen.
 Gesetzes
 rungsbeschlusses des Kantonsrates folgenden Tag in Kraft2.
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-47
+41
 
 131.1
 
@@ -2131,7 +1863,7 @@ Gemeindegesetz (GG)
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2015
+Stand 1. Januar 2016
 
 Die politischen Gemeinden19
 
@@ -2199,7 +1931,7 @@ Bubikon
 Dürnten
 Fischenthal
 
-48
+42
 
 131.1
 
@@ -2219,12 +1951,11 @@ Uster
 Volketswil
 WangenBrüttisellen
 
-Kyburg
 Lindau
 Pfäffikon
 Russikon
-
 Weisslingen
+
 Wila
 Wildberg
 
@@ -2261,7 +1992,7 @@ Unterstammheim
 Volken
 Waltalingen
 
-Bezirk Pfäffikon74
+Bezirk Pfäffikon74, 75
 Bauma
 Fehraltorf
 Hittnau
@@ -2284,9 +2015,9 @@ Dachsen
 Dorf
 Feuerthalen
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-49
+43
 
 131.1
 
@@ -2362,7 +2093,7 @@ Verzeichnis der Kirchgemeinden des Kantons Zürich
 Die Aufzählung der evangelisch-reformierten Kirchgemeinden, der
 französischen Kirchgemeinschaften, der römisch-katholischen Kirchgemeinden und der christkatholischen Kirchgemeinde wird aufgehoben61.
 
-50
+44
 
 131.1
 
@@ -2393,7 +2124,6 @@ Zürich
 Bezirk Affoltern
 Aeugst a. A.
 Affoltern a. A.
-Bonstetten
 Maschwanden
 Mettmenstetten
 Obfelden
@@ -2406,6 +2136,7 @@ Hausen a. A.
 KnonauMaschwandenMettmenstetten
 ObfeldenOttenbach
 
+Bonstetten
 Hausen a. A.
 Kappel a. A.
 Knonau
@@ -2432,9 +2163,9 @@ Thalwil
 
 Bezirk Horgen
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-51
+45
 
 131.1
 Primarschulgemeinden
@@ -2490,7 +2221,6 @@ Schwerzenbach DübendorfSchwerzenbach
 NänikonGreifensee
 Uster
 
-Egg
 Fällanden
 Volketswil
 
@@ -2498,13 +2228,14 @@ Dübendorf
 Greifensee
 Uster
 
+Egg
 Maur
 Mönchaltorf
 WangenBrüttisellen
 
 Bezirk Uster
 
-52
+46
 
 131.1
 
@@ -2537,7 +2268,6 @@ Wildberg
 Bauma
 Fehraltorf
 IllnauEffretikon
-Kyburg
 Lindau
 Pfäffikon
 Russikon
@@ -2552,7 +2282,7 @@ Hofstetten
 Schlatt
 Turbenthal
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
 Elgg
 Elsau-Schlatt
@@ -2576,7 +2306,7 @@ Pfungen
 Winterthur
 Zell
 
-53
+47
 
 131.1
 Primarschulgemeinden
@@ -2593,6 +2323,10 @@ Mit der politischen
 Gemeinde
 verbundene Primarschulgemeinden
 
+Mit der politischen
+Gemeinde verbundene vereinigte
+Schulgemeinden
+
 Bezirk Andelfingen
 Adlikon
 Andelfingen
@@ -2607,21 +2341,17 @@ Trüllikon
 Truttikon
 
 Andelfingen
-Feuerthalen
-Kreis Uhwiesen Flaachtal
+Flaachtal
+Kreis Uhwiesen Stammertal
 Marthalen
-Stammertal
 OssingenTruttikon
 
-54
+48
 
 Henggart
+Feuerthalen
 Rheinau
 Thalheim a. d. Th.
-
-Mit der politischen
-Gemeinde verbundene vereinigte
-Schulgemeinden
 
 131.1
 
@@ -2700,9 +2430,9 @@ Stadel
 Steinmaur
 Weiach
 
-1. 1. 15 - 87
+1. 1. 16 - 91
 
-55
+49
 
 131.1
 Primarschulgemeinden
@@ -2745,7 +2475,7 @@ Die Zivilgemeinden wurden gemäss § 6 des Gemeindegesetzes und Art. 143 Abs. 1
 der Kantonsverfassung vom 27. Februar 20053 bis 1. Januar 2010 aufgelöst und mit
 ihrer politischen Gemeinde vereinigt.
 
-56
+50
 
 Gemeindegesetz (GG)
 
@@ -2753,39 +2483,7 @@ Gemeindegesetz (GG)
 
 Übergangsbestimmungen zur Änderung vom 11. Januar 2010
 (OS 65, 180)
-§ 1. 1 Die für die Einführung der amtlichen Wohnungsnummern Einführung
-erforderlichen Aufgaben werden bei Gebäuden, die zu einem von der amtlicher
-Koordinationsstelle zu bestimmenden Zeitpunkt bereits bestehen, im Wohnungsnummern
-ganzen Kanton durch einen von der Koordinationsstelle bezeichneten a. Grundsätze
-Dritten und entsprechend der mit dem Dritten getroffenen Vereinbarung erfüllt.
-2 Die Gemeinden stellen dem Dritten die von der Koordinationsstelle bezeichneten Daten zur Verfügung.
-3 Die Koordinationsstelle kann bei der kantonalen Gebäudeversicherungsanstalt die Kontaktangaben von Grundeigentümern und
-Liegenschaftsverwaltungen beziehen und diese dem beauftragten Dritten übergeben.
-4 Die Koordinationsstelle legt in Absprache mit den Gemeinden
-und unter Berücksichtigung deren Bedürfnisse das Vorgehen zur Einführung der amtlichen Wohnungsnummer fest.
-5 Von den durch die Aufgabenübertragung an den Dritten entstehenden Kosten übernimmt der Kanton eine von der Einwohnerzahl
-jeder Gemeinde abhängige Pauschale und 80 Rappen pro Person, die
-ein Gebäude mit mehr als einer Wohnung bewohnt. Die übrigen Kosten trägt die Gemeinde.
-§ 2. 1 Die Grundeigentümer und die Liegenschaftsverwaltungen b. Aufgaben der
-sind verpflichtet, unentgeltlich und entsprechend den Vorgaben der Grundeigentümer und
-Koordinationsstelle dem Dritten nach § 1
-Bewohner
-a. die notwendigen Angaben für die Einführung der amtlichen Wohnungsnummer zur Verfügung zu stellen,
-b. Zutritt bis vor die Wohnungstür zu gewähren und, soweit bekannt,
-Auskunft zu geben über Namen und Vornamen der in einer Wohnung wohnhaften Personen.
-2 Kommt ein Grundeigentümer oder eine Liegenschaftsverwaltung
-diesen Pflichten nicht nach, kann die Gemeinde die Wohnung auf Kosten des Grundeigentümers bzw. der Liegenschaftsverwaltung physisch
-nummerieren.
-3 Die Pflichten nach Abs. 1 gelten auch für die Bewohner von Wohnungen.
-§ 3. Die Verletzung von Pflichten gemäss § 2 Abs. 1 und 3 wird Strafmit Busse bestraft. In leichten Fällen kann ein Verweis erteilt werden. bestimmung
-
-1. 1. 15 - 87
-
-57
-
-131.1
-
-Gemeindegesetz (GG)
+. . .76
 
 Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 133)
 Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
@@ -2818,7 +2516,18 @@ In Kraft seit 22. Juni 1926.
 seit 1. Januar 1982 (OS 48, 264).
 23 Fassung gemäss Sozialhilfegesetz vom 14. Juni 1981 (OS 48, 197). In Kraft seit
 1. Januar 1982 (OS 48, 264).
-24 Aufgehoben durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft
+2
+
+1. 1. 16 - 91
+
+51
+
+131.1
+24
+
+Gemeindegesetz (GG)
+
+Aufgehoben durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft
 seit 1. Januar 1985 (OS 49, 140).
 25 Eingefügt durch Wahlgesetz vom 4. September 1983 (OS 48, 785). In Kraft seit
 1. Januar 1985 (OS 49, 140).
@@ -2826,17 +2535,7 @@ seit 1. Januar 1985 (OS 49, 140).
 1. Januar 1985 (OS 49, 140).
 27 Abs. 3 und 4 aufgehoben durch G vom 23. September 1984 (OS 49, 155). In
 Kraft seit 1. Januar 1986 (OS 49, 165).
-2
-
-58
-
-Gemeindegesetz (GG)
-
-131.1
-
-28
-
-Aufgehoben durch G vom 23. September 1984 (OS 49, 155). In Kraft seit
+28 Aufgehoben durch G vom 23. September 1984 (OS 49, 155). In Kraft seit
 1. Januar 1986 (OS 49, 165).
 29 Eingefügt durch G vom 23. September 1984 (OS 49, 155). In Kraft seit 1. Januar 1986 (OS 49, 165).
 30 Fassung gemäss G vom 23. September 1984 (OS 49, 155). In Kraft seit 1. Januar 1986 (OS 49, 165).
@@ -2870,7 +2569,16 @@ seit 1. Januar 2002 (OS 57, 93).
 seit 1. Januar 2002 (OS 57, 93).
 45 Eingefügt durch G vom 30. Juni 2003 (OS 58, 206; ABl 2003, 83). In Kraft seit
 1. Januar 2004 (OS 58, 258).
-46 Eingefügt durch G über die politischen Rechte vom 1. September 2003
+
+52
+
+Gemeindegesetz (GG)
+
+131.1
+
+46
+
+Eingefügt durch G über die politischen Rechte vom 1. September 2003
 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
 47 Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58,
 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
@@ -2878,17 +2586,7 @@ seit 1. Januar 2002 (OS 57, 93).
 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
 49 Eingefügt durch G über die politischen Rechte vom 17. November 2003
 (OS 59, 69; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-
-1. 1. 15 - 87
-
-59
-
-131.1
-50
-
-Gemeindegesetz (GG)
-
-Eingefügt durch G vom 30. August 2004 (OS 59, 396; ABl 2003, 2206). In Kraft
+50 Eingefügt durch G vom 30. August 2004 (OS 59, 396; ABl 2003, 2206). In Kraft
 seit 1. April 2005 (OS 60, 67).
 51 Eingefügt durch G über selbstständige Gemeindeanstalten vom 25. Oktober
 2004 (OS 60, 71; ABl 2003, 2219). In Kraft seit 1. April 2005 (OS 60, 73).
@@ -2923,21 +2621,21 @@ seit 1. April 2010.
 66 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung
 und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft
 seit 1. Juli 2010.
-67 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+1. 1. 16 - 91
+
+53
+
+131.1
+67
+
+Gemeindegesetz (GG)
+
+Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 68 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
-
-60
-
-Gemeindegesetz (GG)
-
-131.1
-
-69
-
-Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
+69 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
 2009, 172). In Kraft seit 1. Januar 2012.
 70 Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
@@ -2947,7 +2645,9 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 68, 133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
 73 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
 74 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+75 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
+Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+76 Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister
+vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 
-1. 1. 15 - 87
-
-61
+54
