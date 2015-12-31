@@ -1,29 +1,29 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2015"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2016"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/54753/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-12
+11
 novembre
-2014
+2015
 
 Arrêté
 fixant les normes de classification et le montant des
 subsides en matière d'assurance-maladie obligatoire des
-soins pour l'année 2015
+soins pour l'année 2016
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2016
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
 vu la loi d’introduction de la loi fédérale sur l’assurance-maladie (LILAMal), du
 4 octobre 19952);
@@ -42,8 +42,8 @@ de référence
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2015 sur la base des données
-disponibles résultant de leur déclaration fiscale 2014.
+classifiées dans le courant de l'année 2016 sur la base des données
+disponibles résultant de leur taxation fiscale 2015.
 
 Cercle des
 bénéficiaires
@@ -76,7 +76,7 @@ Art. 3 L’enfant mineur ou le jeune adulte en formation initiale issu de l'unit
 économique de référence au sens de la LHaCoPS dont le revenu déterminant
 o
 
-FO 2014 N 46
+FO 2015 N 45
 1)
 RS 832.10
 2)
@@ -204,7 +204,7 @@ la coordination des prestations sociales (LHaCoPS) sont classifiées, selon leur
 revenu déterminant, dans les classifications suivantes:
 Classifications
 
-Revenu déterminant.
+Revenu déterminant
 
 Classification 1
 Classification 2
@@ -274,9 +274,9 @@ Fr.
 
 59.840.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 2
 
@@ -284,9 +284,9 @@ Fr.
 
 68.840.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 3
 
@@ -294,9 +294,9 @@ Fr.
 
 77.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 4
 
@@ -304,9 +304,9 @@ Fr.
 
 84.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 5
 
@@ -314,9 +314,9 @@ Fr.
 
 90.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 6
 
@@ -324,9 +324,9 @@ Fr.
 
 95.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 7
 
@@ -334,9 +334,9 @@ Fr.
 
 100.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 3
 
 821.102
@@ -346,9 +346,9 @@ Fr.
 
 105.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 9
 
@@ -356,9 +356,9 @@ Fr.
 
 110.440.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 Subside
 pour enfant
@@ -394,9 +394,9 @@ de Fr.
 
 78.940.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 2
 
@@ -404,9 +404,9 @@ de Fr.
 
 87.940.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 3
 
@@ -414,9 +414,9 @@ de Fr.
 
 96.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 4
 
@@ -424,9 +424,9 @@ de Fr.
 
 103.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 5
 
@@ -434,9 +434,9 @@ de Fr.
 
 109.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 6
 
@@ -444,9 +444,9 @@ de Fr.
 
 114.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 7
 
@@ -454,9 +454,9 @@ de Fr.
 
 119.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 8
 
@@ -464,9 +464,9 @@ de Fr.
 
 124.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 9
 
@@ -474,9 +474,9 @@ de Fr.
 
 129.540.–
 
-60.–
+65.–
 
-250.–
+265.–
 
 Fr.
 
@@ -485,8 +485,16 @@ Fr.
 Art. 12 1Les montants maximums des subsides, par classification, pour la
 franchise annuelle au sens de l'article 103, alinéa 1, OAMal, sont les suivants:
 
-Classificatio
-n
+Classification
+
+1
+2
+3
+4
+5
+OSL
+Aide sociale
+PC AVS/AI
 
 Jeunes
 adultes
@@ -500,15 +508,14 @@ initiale
 25 ans)
 
 Jeunes
-adultes
-actifs (de
-19 à 25
-ans)
-
 Adultes en
+adultes
 formation
+actifs (de
 initiale
+19 à 25
 (dès 26 ans)
+ans)
 
 Adultes
 actifs dès
@@ -524,63 +531,48 @@ Fr.
 
 Fr.
 
-1
-2
-3
-
-60.–
-60.–
-60.–
-
-250.–
-250.–
-250.–
-
-270.–
-200.–
-130.–
-
-250.–
-250.–
-250.–
-
-310.–
-230.–
-150.–
-
-4
-5
-OSL
-Aide sociale
-PC AVS/AI
-
-60.–
-60.–
-60.–
+65.–
+65.–
+65.–
+65.–
+65.–
+65.–
 100.–
-91.–
+104.–
 
-250.–
-250.–
-250.–
-410.–
-405.–
+265.–
+265.–
+265.–
+265.–
+265.–
+265.–
+400.–
+436.–
 
-60.–
-30.–
--.410.–
-405.–
+300.–
+215.–
+130.–
+65.–
+32.–
+-.400.–
+436.–
 
-250.–
-250.–
-250.–
-450.–
-424.–
+265.–
+265.–
+265.–
+265.–
+265.–
+265.–
+430.–
+459.–
 
-70.–
-35.–
--.450.–
-424.–
+340.–
+240.–
+150.–
+79.–
+37.–
+-.430.–
+459.–
 
 2
 
@@ -599,19 +591,15 @@ jusqu'au terme de résiliation de l'assurance le plus proche, à partir duquel l
 montant maximum prévu est en principe applicable.
 4
 
-Lorsque les bénéficiaires de l'aide sociale matérielle demeurent affiliés malgré
-eux à leur caisse en raison de l'existence de créances impayées au sens de
-l'article 64a, alinéa 6 LAMal, les primes dépassant le montant prévu à l'alinéa 1
-sont prises en charge intégralement.
-5
-
 Pour les cas de rigueur reconnus au sens de l'article 40, alinéa 2 RALILAMal,
 le subside correspond à celui prévu pour les adultes en formation initiale.
 Revenu
 déterminant
+a) classification
+annuelle
 
 Art. 13 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la déclaration fiscale 2014 et se compose:
+résultant de la taxation fiscale 2015 et se compose:
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion de la valeur locative privée (chiffre 4.1), et
 sous seules déductions des cotisations AVS/AI/APG/AC versées par des
@@ -642,18 +630,38 @@ déductibles.
 Les déductions admises aux chiffres 6.4 et 6.5 de la déclaration fiscale sont
 prises en considération à concurrence des montants effectifs, mais au
 maximum 10.000 francs pour le chiffre 6.4 et 2.400 francs pour le chiffre 6.5.
+b) classification
+intermédiaire
+
+Art. 14 Le revenu déterminant se fonde sur:
+a) les éléments composant le revenu déterminant unifié (ci-après: RDU)
+établis conformément au RELHaCoPS, tels que les guichets sociaux
+régionaux (ci-après: GSR) les auront déterminés.
+b) les prestations selon la loi fédérale sur les prestations complémentaires à
+l'AVS et à l'AI et les prestations sociales au sens de la loi sur
+l'harmonisation et la coordination des prestations sociales (LHaCoPS), du
+23 février 2005.
+c) du dixième de la fortune effective selon le chiffre 6.15 (colonne fortune)
+après déduction de 6.000 francs pour une personne seule, 9.000 francs
+pour un couple et 5.000 francs par enfant mineur à charge. La fortune est
+prise en compte en principe à son état au 1er janvier de l'année courante.
+
 Classification des
 jeunes adultes et
 des adultes en
 formation initiale
 
-Art. 14 1Le jeune adulte et l'adulte en formation initiale au sens de l'article 7
+Art. 15 1Le jeune adulte et l'adulte en formation initiale au sens de l'article 7
 sont exclusivement classifiés sur demande, selon les règles fixées à l'article 38
 RALILAMal.
 2
 
 L’assuré est tenu de déposer, à l'appui de sa demande, tous les justificatifs
 utiles à établir notamment:
+
+5
+
+821.102
 a) sa formation;
 b) la situation financière de ses parents.
 3
@@ -665,20 +673,16 @@ Classification
 présumée des
 adultes
 
-Art. 15 1Les assurés majeurs, célibataires, veufs, divorcés ou séparés, âgés
+Art. 16 1Les assurés majeurs, célibataires, veufs, divorcés ou séparés, âgés
 de moins de 25 ans, sans enfant à charge, ainsi que les assurés dont le
 revenu effectif au sens de l’article 13, alinéa 1, lettre a, est inférieur à 15.000
-
-5
-
-821.102
 francs pour une personne seule, 20.000 francs pour un couple, sont classifiés
 dans le groupe des personnes non bénéficiaires.
 2
 
 S’ils entendent néanmoins bénéficier de subsides, compte tenu de leur
 situation personnelle ou familiale, ils peuvent demander une révision de leur
-classification selon la procédure prévue à l’article 21.
+classification selon la procédure prévue à l’article 227).
 3
 
 La limite fixée à l'alinéa 1 est augmentée de 3.000 francs par enfant mineur à
@@ -686,30 +690,30 @@ charge.
 Dates d'effet de la
 classification
 
-Art. 16 1Lorsque la déclaration fiscale 2014 a été déposée par l'assuré dans
+Art. 17 1Lorsque la déclaration fiscale 2015 a été déposée par l'assuré dans
 le délai ordinaire prescrit par le service des contributions, la classification
-prend effet au 1er janvier 2015 si elle est en sa faveur, au 1er du mois suivant si
+prend effet au 1er janvier 2016 si elle est en sa faveur, au 1er du mois suivant si
 elle est en sa défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2014, la classification prend effet au 1er
-janvier 2015 si elle est en faveur de l'assuré, au 1er avril 2015 si elle est en sa
+pour le dépôt de la déclaration fiscale 2015, la classification prend effet au 1er
+janvier 2016 si elle est en faveur de l'assuré, au 1er avril 2016 si elle est en sa
 défaveur.
 3
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2014 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2015 dans
 le délai ordinaire imparti par le service des contributions sans avoir obtenu de
 ce service un délai supplémentaire, il est classifié d'office dans la catégorie des
-personnes non bénéficiaires avec effet au 1er avril 2015. L'assuré peut
+personnes non bénéficiaires avec effet au 1er avril 2016. L'assuré peut
 demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
 alinéa 3 LILAMal.
 4
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2014 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2015 dans
 le délai supplémentaire accordé par le service des contributions, il est classifié
-d'office dans la classification des personnes non bénéficiaires avec effet au 1 er
-avril 2015. L'assuré peut demander à bénéficier d'une classification
+d'office dans la classification des personnes non bénéficiaires avec effet au 1er
+avril 2016. L'assuré peut demander à bénéficier d'une classification
 intermédiaire au sens de l'article 18, alinéa 3 LILAMal.
 Dates d'effet de la
 classification des
@@ -717,26 +721,34 @@ assurés de
 condition
 indépendante
 
-Art. 17 La date d'effet du subside prend effet au 1er janvier 2015 et se termine
-le 31 décembre 2015.
+Art. 18 La date d'effet du subside prend effet au 1er janvier 2016 et se termine
+le 31 décembre 2016.
 
-Art. 18 1L'office cantonal de l’assurance-maladie (ci-après: OCAM)
-Communication de communique aux assurés de condition indépendante au sens fiscal leur
+Communication de Art. 19 L'office
+cantonal de l’assurance-maladie (ci-après: OCAM)
 la classification
-éventuelle qualité de bénéficiaires potentiels dès que les données
+communique
+aux
+assurés de condition indépendante au sens fiscal leur
 annuelle
-déterminantes résultant de leur déclaration fiscale 2014 sont établies.
+éventuelle
+qualité
+de bénéficiaires potentiels dès que les données
 a) assurés
-indépendants
-
+indépendants déterminantes résultant de leur déclaration fiscale 2015 sont établies.
 b) autres assurés
 
-2
+7)
 
-Une liste de mutations est adressée à l’assureur conventionné dès que la
-demande prévue à l’article 30, alinéa 3 RALILAMal est déposée.
-Art. 19 1L'OCAM communique aux assurés bénéficiaires leur classification
-dès que les données déterminantes résultant de leur déclaration fiscale 2014
+6
+
+er
+
+Correction effectuée le 1 juillet 2016
+
+821.102
+Art. 20 1L'OCAM communique aux assurés bénéficiaires leur classification
+dès que les données déterminantes résultant de leur déclaration fiscale 2015
 sont établies.
 2
 
@@ -746,15 +758,11 @@ Comparaison et
 restitution de
 subside
 
-6
-
-Art. 20 1L'OCAM procède, sur la base des données de la taxation définitive
-2014 rendue par le service des contributions dès l'année 2015, à une
+Art. 21 1L'OCAM procède, sur la base des données de la taxation définitive
+2015 rendue par le service des contributions dès l'année 2016, à une
 comparaison entre le droit au subside fondé sur la classification résultant des
-données de la déclaration fiscale remplie en 2014 (déclaration 2013) et le droit
-résultant des données de la taxation définitive valable pour l'année 2014.
-
-821.102
+données de la déclaration fiscale remplie en 2015 (déclaration 2014) et le droit
+résultant des données de la taxation définitive valable pour l'année 2016.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -762,13 +770,13 @@ dépasse 20%, l'OCAM peut exiger la restitution du subside indu.
 Dérogation aux
 critères fiscaux
 
-Art. 21 Lors d'une révision de classification, l'OCAM peut déroger aux critères
+Art. 22 Lors d'une révision de classification, l'OCAM peut déroger aux critères
 fiscaux lorsque leur application conduirait à une classification manifestement
 inéquitable.
 
 Formule
 
-Art. 22 1La demande de révision de la classification doit être présentée au
+Art. 23 1La demande de révision de la classification doit être présentée au
 moyen de la formule officielle éditée par le Guichet social régional.
 2
 
@@ -776,25 +784,25 @@ Cette formule doit être remplie, datée, signée et être accompagnée de toute
 pièces justificatives utiles.
 Abrogation
 
-Art. 23 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins pour l'année 2014, du 18
-décembre 20137), est abrogé.
+Art. 24 L'arrêté fixant les normes de classification et le montant des subsides
+en matière d'assurance-maladie obligatoire des soins pour l'année 2015, du 12
+novembre 20148), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 24
+Art. 25
 
 1
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2015.
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2016.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+8)
 
 FO 2013 N° 51
 
