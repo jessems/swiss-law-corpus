@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Verordnung vom 18. Juni 2010 über die elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens (VeÜ-VwV)"
 short: "VeÜ-VwV"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20121201-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ eines Verwaltungsverfahrens
 172.021.2
 
 (VeÜ-VwV)1
-vom 18. Juni 2010 (Stand am 1. Dezember 2012)
+vom 18. Juni 2010 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11b Absatz 2, 21a Absatz 1 und 34 Absatz 1bis des
@@ -38,8 +38,7 @@ Verfahren, auf die das VwVG Anwendung findet.
 
 a.
 
-Eingaben, die im Hinblick auf den Erlass einer Verfügung im Sinne von
-Artikel 5 VwVG erfolgen;
+Eingaben, die im Hinblick auf den Erlass einer Verfügung im Sinne von Artikel 5 VwVG erfolgen;
 
 b.
 
@@ -52,6 +51,13 @@ Anerkannte Plattformen für die sichere Zustellung
 Als anerkannte Plattformen gelten Zustellplattformen, die nach Artikel 3 der Verordnung vom 18. Juni 20104 über die elektronische Übermittlung im Rahmen von
 Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren
 anerkannt worden sind.
+
+2. Abschnitt: Eingaben an eine Behörde
+Art. 3
+
+Zulässigkeit der elektronischen Übermittlung
+
+1 Eingaben können jeder Behörde elektronisch übermittelt werden.
 
 AS 2010 3031
 1
@@ -68,14 +74,8 @@ SR 272.1
 
 172.021.2
 
-Verwaltungsverfahren
+Bundesrat und Bundesverwaltung
 
-2. Abschnitt: Eingaben an eine Behörde
-Art. 3
-
-Zulässigkeit der elektronischen Übermittlung
-
-1 Eingaben können jeder Behörde elektronisch übermittelt werden.
 2 Dem Bundesverwaltungsgericht, dem Bundesstrafgericht oder einer Behörde der
 
 dezentralen Bundesverwaltung können Eingaben elektronisch übermittelt werden,
@@ -135,17 +135,7 @@ Behörde (öffentlicher Chiffrierschlüssel) und für die Überprüfung der elek
 elektronischen Verkehr für alle oder nur für bestimmte Verwaltungsverfahren zulassen (Positiv- oder Negativliste).
 4 Die Bundeskanzlei kann die Aufnahme und die Nachführung der Einträge regeln.
 
-5
-
-2
-
-SR 510.411
-
-Elektronische Übermittlung
-
 Art. 5
-
-172.021.2
 
 Format
 
@@ -157,6 +147,17 @@ Parteien haben ihre Eingaben einschliesslich Beilagen in dem Format zu
 2 Kann die Behörde eine Eingabe oder Beilagen nicht lesen, so räumt sie der Partei
 
 eine kurze Frist ein, damit diese:
+
+5
+
+2
+
+SR 510.411
+
+Elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens. V
+
+172.021.2
+
 a.
 
 die Eingabe oder die Beilagen noch einmal in dem von der Behörde festgelegten Format senden kann; oder
@@ -203,16 +204,6 @@ Zertifikat
 Ist das qualifizierte Zertifikat mit dem Signaturprüfschlüssel weder auf der von der
 Behörde verwendeten Zustellplattform zugänglich noch im Verzeichnis der anerkannten Anbieterin aufgeführt, so muss es der Sendung beigefügt werden.
 
-6
-
-SR 943.03
-
-3
-
-172.021.2
-
-Verwaltungsverfahren
-
 3. Abschnitt: Eröffnung von Verfügungen
 Art. 8
 
@@ -222,11 +213,25 @@ Zustimmungsvoraussetzung
 
 sofern die Partei dieser Art der Mitteilung im Rahmen des konkreten Verfahrens
 ausdrücklich zugestimmt hat.
+
+6
+
+SR 943.03
+
+3
+
+172.021.2
+
+Bundesrat und Bundesverwaltung
+
 2 Eine Person, die regelmässig Partei in einem Verfahren vor einer bestimmten
 
 Behörde ist oder regelmässig Parteien vor einer bestimmten Behörde vertritt, kann
 dieser Behörde mitteilen, dass ihr in einem oder in allen Verfahren die Verfügungen
 auf elektronischem Weg zu eröffnen sind.
+2bis Eine Person kann einer Behörde mitteilen, dass ihr Rechnungen mit Verfügungscharakter als E-Rechnungen zu eröffnen sind. Rechnungen mit Verfügungscharakter
+sind Verfügungen, deren Hauptzweck die Festlegung der Pflicht zur Zahlung eines
+bestimmten Betrags ist und die zusammen mit der Rechnung versendet werden.7
 3 Die Zustimmung kann jederzeit widerrufen werden.
 4 Zustimmung und Widerruf müssen schriftlich erfolgen; sie müssen nicht unter-
 
@@ -247,39 +252,66 @@ b.
 
 den Zeitpunkt der Zustellung eindeutig festzustellen; und
 
-c.7 die Verfügung bis zur Zustellung vor Veränderung und unberechtigter
+c.8 die Verfügung bis zur Zustellung vor Veränderung und unberechtigter
 Kenntnisnahme zu schützen.
+2bis Der Zeitpunkt der Zustellung von E-Rechnungen mit Verfügungscharakter muss
+abweichend von Absatz 2 Buchstabe b nicht feststellbar sein. Diese Rechnungen
+werden über die für den elektronischen Rechnungsaustausch üblichen Dienstleister
+zugestellt:
+
+a.
+
+in ein Buchhaltungssystem der Adressatin oder des Adressaten;
+
+b.
+
+in das E-Banking der Adressatin oder des Adressaten.9
+
 3 Die Verfügungen werden im Format PDF/A, die Beilagen im Format PDF über-
 
-mittelt.
+mittelt. Die E-Rechnungen mit Verfügungscharakter werden im Format PDF und
+zusätzlich als strukturierte Daten übermittelt.10
 4 Die Verfügungen werden mit einer qualifizierten elektronischen Signatur versehen,
 
 die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin basiert.
-5 Bei der Zustellung von Massenverfügungen, die nicht einzeln von einer Vertretung
-
-der Behörde unterzeichnet werden können, dürfen Verfügungen mit einer elektronischen Signatur versehen werden, die von einer anerkannten Anbieterin herausgegeben und mit Mitteln erzeugt wurde, die die Inhaberin unter ihrer alleinigen Kontrolle
-halten kann.
-6 Für die Zustellung von Rechnungen mit Verfügungscharakter regelt das Eidgenös-
-
-sische Finanzdepartement die technischen und organisatorischen Vorgaben und das
-Datenformat. Es bestimmt die zu verwendende elektronische Signatur; diese muss
-auf einem Zertifikat einer anerkannten Anbieterin basieren.8
 
 7
 8
+9
+10
 
 4
 
+Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4243).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6069).
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6069).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4243).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4243).
 
-Elektronische Übermittlung
-
-Art. 10
+Elektronische Übermittlung im Rahmen eines Verwaltungsverfahrens. V
 
 172.021.2
+
+5 Mit einer fortgeschrittenen elektronischen Signatur (Art. 2 Bst. b des BG vom
+
+19. Dez. 200311 über die elektronische Signatur), die auf einem Zertifikat einer
+anerkannten Anbieterin basiert, dürfen versehen werden:
+a.
+
+Verfügungen, die in einem automatisierten Verfahren erlassen werden und
+aufgrund ihrer grossen Anzahl nicht einzeln von einer Vertretung der Behörde unterzeichnet werden (Massenverfügungen);
+
+b.
+
+E-Rechnungen mit Verfügungscharakter; auf diesen Rechnungen kann die
+Signatur im Auftrag der zuständigen Behörde von den für den elektronischen Rechnungsaustausch üblichen Dienstleistern angebracht werden.12
+
+6 …13
+
+Art. 10
 
 Zeitpunkt der Zustellung
 
@@ -293,10 +325,44 @@ die Zustellung in ein elektronisches Postfach der Adressatin oder des
 Adressaten, das auf einer anerkannten Zustellplattform nach persönlicher Identifikation der Inhaberin oder des Inhabers des Postfaches eingerichtet wurde, so gilt diese
 Zustellung als Erstzustellungsversuch im Sinne von Artikel 20 Absatz 2bis VwVG.
 
-3 Rechnungen mit Verfügungscharakter, die nicht in ein elektronisches Postfach der
+3 E-Rechnungen mit Verfügungscharakter gelten 30 Tage nach der Gutschrift einer
 
-Adressatin oder des Adressaten zugestellt wurden, gelten 30 Tage nach Gutschrift
-des Rechnungsbetrages als zugestellt.9
+Zahlung als zugestellt.14
+Art. 10a15
+
+Erneute Verfügung bei E-Rechnungen mit Verfügungscharakter
+
+1 Leistet die Adressatin oder der Adressat einer E-Rechnung mit Verfügungscharak-
+
+ter innert 30 Tagen nach dem Versanddatum keine Zahlung, so wird eine erneute
+Verfügung entweder als Papierdokument gegen Empfangsbestätigung oder nach
+Artikel 9 Absatz 1 oder 2 zugestellt.
+2 Für
+
+die Bestimmung des Zeitpunkts der Zustellung fällt die Zustellung der
+E-Rechnung in diesem Fall ausser Betracht.
+
+11
+12
+13
+14
+15
+
+SR 943.03
+Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4243).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012 (AS 2012 6069). Aufgehoben durch
+Ziff. I der V vom 21. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4243).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012 (AS 2012 6069). Fassung gemäss Ziff. I
+der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4243).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4243).
+
+5
+
+172.021.2
+
+Bundesrat und Bundesverwaltung
 
 4. Abschnitt: Trägerwandel
 Art. 11
@@ -339,40 +405,29 @@ tigung, dass der Ausdruck den Inhalt der elektronischen Eingabe korrekt wiedergi
 
 nenden Person zu versehen.
 
-9
-
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6069).
-
-5
-
-172.021.2
-
-Verwaltungsverfahren
-
 5. Abschnitt: Schlussbestimmungen
 Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Oktober 200710 über die elektronische Übermittlung im
+Die Verordnung vom 17. Oktober 200716 über die elektronische Übermittlung im
 Rahmen eines Verwaltungsverfahrens wird aufgehoben.
 Art. 14
 
 Änderung bisherigen Rechts
 
-…11
+…17
 Art. 15
 
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-2 Die Artikel 3 Absätze 2 und 3 sowie 4 Absatz 3 gelten bis zum 31. Dezember
+2 Die Artikel 3 Absätze 2 und 3 sowie 4 Absatz 3 gelten bis zum 31. Dezem-
 
-2016.
+ber 2016.
 
-10
-11
+16
+17
 
 6
 

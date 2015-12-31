@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/408"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives (OCEl-PA)"
 short: "OCEl-PA"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20121201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/408/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-408-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le cadre de procédures administratives
 172.021.2
 
 (OCEl-PA)1
-du 18 juin 2010 (Etat le 1er décembre 2012)
+du 18 juin 2010 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 11b, al. 2, 21a, al. 1, et 34, al. 1bis, de la loi fédérale du 20 décembre 1968
@@ -52,7 +52,7 @@ Art. 2
 
 Plateformes reconnues de messagerie sécurisée
 
-Par plateformes reconnues de messagerie sécurisée (plateformes) ont entend celles
+Par plateformes reconnues de messagerie sécurisée (plateformes) on entend celles
 qui le sont conformément à l’art. 3 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures
 en matière de poursuite pour dettes et de faillite4.
 
@@ -71,7 +71,7 @@ RS 272.1
 
 172.021.2
 
-Procédure administrative
+Conseil fédéral et administration fédérale
 
 Section 2
 
@@ -152,7 +152,7 @@ toire et leur actualisation.
 
 RS 510.411
 
-Communication électronique
+Communication électronique dans le cadre de procédures administratives. O
 
 Art. 5
 
@@ -219,7 +219,7 @@ RS 943.03
 
 172.021.2
 
-Procédure administrative
+Conseil fédéral et administration fédérale
 
 Section 3
 
@@ -238,6 +238,9 @@ cause.
 déterminée ou qui représente régulièrement des parties devant elle peut demander à
 cette autorité de lui notifier par voie électronique les décisions afférentes à une
 procédure donnée ou à l’ensemble des procédures.
+2bis Toute personne peut demander à une autorité de lui notifier les factures à caractère de décision par voie électronique. Les factures à caractère de décision sont des
+décisions qui visent principalement à constater l’obligation de payer un certain
+montant et qui sont envoyées avec la facture.7
 3 L’acceptation peut être révoquée en tout temps.
 4 L’acceptation et la révocation doivent être communiquées par écrit; il n’est pas
 
@@ -258,39 +261,64 @@ b.
 
 d’enregistrer de manière précise le moment de la notification, et
 
-c.7 de protéger la communication jusqu’au destinataire de toute modification et
+c.8 de protéger la communication jusqu’au destinataire de toute modification et
 de toute prise de connaissance par des personnes non autorisées.
-3 Les décisions sont en format PDF/A, les pièces annexées en format PDF.
-4 Les décisions sont munies d’une signature électronique qualifiée basée sur un
-
-certificat qualifié qui émane d’un fournisseur reconnu.
-5 Lorsqu’un grand nombre de décisions qui ne peuvent pas être signées individuel-
-
-lement par un représentant de l’autorité sont notifiées, elles peuvent être munies
-d’une signature électronique qui fait l’objet d’un certificat délivré par un fournisseur
-reconnu et qui a été créée par des moyens dont seul le titulaire du certificat détient le
-contrôle.
-6 Le Département fédéral des finances fixe les spécifications techniques, les modali-
-
-tés d’organisation et le format des données applicables à la notification des factures
-à caractère de décision. Il détermine la signature électronique à utiliser; celle-ci doit
-être basée sur un certificat émanant d’un fournisseur reconnu.8
+2bis Contrairement à ce que prévoit l’al. 2, let. b, le moment de la notification de
+factures électroniques à caractère de décision ne doit pas être enregistré. Ces factures
+sont notifiées par l’intermédiaire des prestataires habituels pour l’échange électronique de factures:
 
 7
 8
+9
 
 4
 
+a.
+
+dans un système comptable du destinataire;
+
+b.
+
+dans la banque électronique du destinataire.9
+
+Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4243).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6069).
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6069).
+Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4243).
 
-Communication électronique
-
-Art. 10
+Communication électronique dans le cadre de procédures administratives. O
 
 172.021.2
+
+3 Les
+
+décisions sont transmises en format PDF/A, les pièces annexées en format PDF. Les factures électroniques à caractère de décision sont transmises en
+format PDF ainsi que sous forme de données structurées.10
+
+4 Les décisions sont munies d’une signature électronique qualifiée basée sur un
+
+certificat qualifié qui émane d’un fournisseur reconnu.
+5 Peuvent être munies d’une signature électronique avancée (art. 2, let. b, de la loi du
+
+19 décembre 2003 sur la signature électronique11), basée sur un certificat émanant
+d’un fournisseur reconnu:
+a.
+
+les décisions notifiées selon une procédure automatisée, qui, en raison de
+leur grand nombre, ne peuvent pas être signées individuellement par un
+représentant de l’autorité (décisions notifiées en masse);
+
+b.
+
+les factures électroniques à caractère de décision; ces factures peuvent être
+signées par les prestataires habituels pour l’échange électronique de factures
+sur mandat de l’autorité compétente.12
+
+6 …13
+
+Art. 10
 
 Moment de la notification
 
@@ -302,10 +330,47 @@ est réputée avoir lieu au moment où l’envoi est téléchargé par celui-ci.
 ouverte, après identification du détenteur, sur une plateforme reconnue, le dépôt de
 l’envoi dans cette boîte postale électronique est réputé être une première tentative
 infructueuse de distribution au sens de l’art. 20, al. 2bis, PA.
-3 Les factures à caractère de décision qui n’ont pas été envoyées dans une boîte
+3 Les factures électroniques à caractère de décision sont réputées notifiées 30 jours
 
-électronique du destinataire sont réputées notifiées 30 jours après réception de leur
-montant.9
+après réception d’un paiement.14
+Art. 10a15
+
+Nouvelle décision pour les factures électroniques à caractère
+de décision
+
+1 Si le destinataire d’une facture électronique à caractère de décision n’a effectué
+
+aucun paiement 30 jours après la date de l’envoi, une nouvelle décision lui est adressée sous forme de document imprimé avec accusé de réception, ou selon l’art. 9,
+al. 1 ou 2.
+
+10
+11
+12
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4243).
+RS 943.03
+Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4243).
+Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Abrogé par le ch. I de l’O du
+21 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4243).
+Introduit par le ch. I de l’O du 31 oct. 2012 (RO 2012 6069). Nouvelle teneur selon le
+ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4243).
+Introduit par le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4243).
+
+5
+
+172.021.2
+
+Conseil fédéral et administration fédérale
+
+2 Dans ce cas, l’envoi de la facture électronique n’est pas pris en considération pour
+
+déterminer le moment de la notification.
 
 Section 4
 
@@ -352,17 +417,6 @@ l’attestation selon laquelle ce document est conforme à l’écrit communiqu�
 
 signée.
 
-9
-
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6069).
-
-5
-
-172.021.2
-
-Procédure administrative
-
 Section 5
 
 Dispositions finales
@@ -372,23 +426,36 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du 17 octobre 2007 sur la communication électronique dans le cadre
-d’une procédure administrative10 est abrogée.
+d’une procédure administrative16 est abrogée.
 Art. 14
 
 Modification du droit en vigueur
 
-...11
+…17
+
+16
+17
+
+6
+
+[RO 2007 5093]
+La mod. peut être consultée au RO 2010 3031.
+
+Communication électronique dans le cadre de procédures administratives. O
+
 Art. 15
+
+172.021.2
 
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2011.
 2 Les art. 3, al. 2 et 3, et 4, al. 3, ont effet jusqu’au 31 décembre 2016.
 
-10
-11
+7
 
-6
+172.021.2
 
-[RO 2007 5093]
-La mod. peut être consultée au RO 2010 3031.
+8
+
+Conseil fédéral et administration fédérale
