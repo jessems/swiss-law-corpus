@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/814/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/1555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2096"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-vom 13.05.2002 (Stand 01.06.2013)
+vom 13.05.2002 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann in besonderen Lagen andere Kantone um Unterstützung ersuchen oder den Einsatz der Kantonspolizei in anderen Kantonen anordnen.
 
-<sup>1<sup>bis</sup></sup> Das Departement Sicherheit und Justiz kann im Rahmen des Ostschweizer Polizeikonkordates ausserkantonale Konkordatseinsätze der Kantonspolizei bewilligen oder das Konkordat um Hilfe ersuchen. \*
+<sup>1<sup>bis</sup></sup> Das Departement Inneres und Sicherheit kann im Rahmen des Ostschweizer Polizeikonkordates ausserkantonale Konkordatseinsätze der Kantonspolizei bewilligen oder das Konkordat um Hilfe ersuchen. \*
 
 <sup>2</sup> Bei hoher zeitlicher und sachlicher Dringlichkeit kann das Polizeikommando die notwendigen Anordnungen treffen.
 
@@ -249,7 +249,7 @@ beschliesst:
 
 <sup>1</sup> Öffentliche Plätze und Strassen können mit Videokameras überwacht werden, welche die Personenidentifikation nicht zulassen.
 
-<sup>2</sup> Das Departement Sicherheit und Justiz kann die örtlich begrenzte Überwachung mit Videokameras bewilligen, welche die Personenidentifikation zulassen, wenn der Einsatz solcher Videokameras zur Wahrung der öffentlichen Sicherheit und Ordnung geeignet und erforderlich ist und wenn die Öffentlichkeit mit Hinweistafeln auf diesen Einsatz aufmerksam gemacht wird.
+<sup>2</sup> Das Departement Inneres und Sicherheit kann die örtlich begrenzte Überwachung mit Videokameras bewilligen, welche die Personenidentifikation zulassen, wenn der Einsatz solcher Videokameras zur Wahrung der öffentlichen Sicherheit und Ordnung geeignet und erforderlich ist und wenn die Öffentlichkeit mit Hinweistafeln auf diesen Einsatz aufmerksam gemacht wird. \*
 
 <sup>3</sup> Aufzeichnungsmaterial von Überwachungseinrichtungen ist nach 100 Tagen zu vernichten. Vorbehalten bleibt die Weiterverwendung in einem Strafverfahren.
 
@@ -323,11 +323,15 @@ beschliesst:
 
 ###### Art. 31a \* ViCLAS-Konkordat
 
-<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten[^15].
+<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung vom 2. April 2009 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten[^15].
 
-<sup>2</sup> Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von Art. 13 Abs. 1 lit. b ViCLAS-Konkordat entscheidet das Zwangsmassnahmengericht.
+<sup>2</sup> Folgende Behörden teilen der Kantonspolizei die für die Löschung von Datensätzen und für den Fristenstillstand relevanten Ereignisse aus dem Anwendungsbereich des ViCLAS-Konkordats mit:
 
-<sup>3</sup> Der Regierungsrat bestimmt die Behörden, die für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme zuständig sind (Art. 13 Abs. 3 ViCLAS-Konkordat).
+- a) die Staatsanwaltschaft ihre rechtskräftigen Verfahrenseinstellungen,
+- b) die Gerichte die von ihnen ergangenen rechtskräftigen Freisprüche und Verfahrenseinstellungen,
+- c) die für den Straf- und Massnahmenvollzug zuständige Behörde den Beginn und das Ende von Strafen und Massnahmen.
+
+<sup>3</sup> …
 
 # (6.) VI. Präventiver Bundesstaatsschutz
 
@@ -347,13 +351,13 @@ beschliesst:
 
 <sup>1</sup> Anstellung, Besoldung und allfällige Uniformierung der gemeindepolizeilichen Organe sind Sache der Gemeinde. Diese werden von der Kantonspolizei aus- und weitergebildet.
 
-<sup>2</sup> Das Departement Sicherheit und Justiz regelt mit der Gemeinde den Aufgabenbereich und die Strafkompetenz dieser Organe und stellt diesen einen entsprechenden Ausweis aus.
+<sup>2</sup> Das Departement Inneres und Sicherheit regelt mit der Gemeinde den Aufgabenbereich und die Strafkompetenz dieser Organe und stellt diesen einen entsprechenden Ausweis aus. \*
 
 # (8.) VIII. Organisation und Dienstrecht
 
 ###### Art. 35 Organisation
 
-<sup>1</sup> Die Kantonspolizei steht unter der Aufsicht des Regierungsrates und ist dem Departement Sicherheit und Justiz unterstellt. Sie wird von einer Kommandantin oder einem Kommandanten geführt.
+<sup>1</sup> Die Kantonspolizei steht unter der Aufsicht des Regierungsrates und ist dem Departement Inneres und Sicherheit unterstellt. Sie wird von einer Kommandantin oder einem Kommandanten geführt. \*
 
 <sup>2</sup> Die Verordnung regelt die Einzelheiten der Organisation.
 
@@ -369,19 +373,19 @@ beschliesst:
 
 ###### Art. 37 Aufnahmebedingungen
 
-<sup>1</sup> Personen mit Schweizer Bürgerrecht können durch Wahl des Departements Sicherheit und Justiz in die Kantonspolizei definitiv aufgenommen werden, sofern sie die polizeiliche Grundausbildung erfolgreich absolviert und den eidgenössischen Fachausweis Polizist/Polizistin erlangt haben. \*
+<sup>1</sup> Personen mit Schweizer Bürgerrecht können durch Wahl des Departements Inneres und Sicherheit in die Kantonspolizei definitiv aufgenommen werden, sofern sie die polizeiliche Grundausbildung erfolgreich absolviert und den eidgenössischen Fachausweis Polizist/Polizistin erlangt haben. \*
 
 <sup>2</sup> Die Polizeikommandantin oder der Polizeikommandant und die Polizeioffizierinnen oder Polizeioffiziere werden vom Regierungsrat gewählt.
 
 <sup>3</sup> Personen mit besonderen Fachkenntnissen können auch ohne Absolvierung der Polizeischule in die Kantonspolizei aufgenommen werden.
 
-<sup>4</sup> Ausnahmsweise kann das Departement Sicherheit und Justiz bei Spezialistinnen und Spezialisten auf das Erfordernis des Schweizer Bürgerrechts verzichten. \*
+<sup>4</sup> Ausnahmsweise kann das Departement Inneres und Sicherheit bei Spezialistinnen und Spezialisten auf das Erfordernis des Schweizer Bürgerrechts verzichten. \*
 
 ###### Art. 38 Aus- und Weiterbildung
 
-<sup>1</sup> Die Polizeiaspirantinnen und die Polizeiaspiranten werden in einer Polizeischule ausgebildet, die vom Departement Sicherheit und Justiz bestimmt wird.
+<sup>1</sup> Die Polizeiaspirantinnen und die Polizeiaspiranten werden in einer Polizeischule ausgebildet, die vom Departement Inneres und Sicherheit bestimmt wird. \*
 
-<sup>2</sup> Das Departement Sicherheit und Justiz entscheidet abschliessend über die Aufnahme in die Polizeischule.
+<sup>2</sup> Das Departement Inneres und Sicherheit entscheidet abschliessend über die Aufnahme in die Polizeischule. \*
 
 <sup>3</sup> Die Rückerstattung der Ausbildungskosten regelt die Verordnung.
 
@@ -391,7 +395,7 @@ beschliesst:
 
 <sup>1</sup> Polizeiangehörige, die in die Pikettorganisation eingebunden sind, haben im Kanton Wohnsitz zu nehmen. Sind sie einem Polizeiposten zugeteilt, so hat die Wohnsitznahme im Dienstbereich zu erfolgen.
 
-<sup>2</sup> Das Departement Sicherheit und Justiz kann Ausnahmen bewilligen, wobei sie insbesondere die persönlichen Verhältnisse der gesuchstellenden Person und die Bedürfnisse des Polizeikommandos berücksichtigt.
+<sup>2</sup> Das Departement Inneres und Sicherheit kann Ausnahmen bewilligen, wobei sie insbesondere die persönlichen Verhältnisse der gesuchstellenden Person und die Bedürfnisse des Polizeikommandos berücksichtigt. \*
 
 ###### Art. 40 Dienstrecht
 
@@ -407,11 +411,11 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei betreibt Haftzellen. \*
 
-<sup>2</sup> Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung[^18] geregelt.
+<sup>2</sup> Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Inneres und Sicherheit und wird in einer eigenen Verordnung[^18] geregelt. \*
 
 ###### Art. 42 Transportwesen
 
-<sup>1</sup> Das Departement Sicherheit und Justiz kann Polizeitransporte im Rahmen einer überregionalen oder nationalen Regelung einer privaten Organisation übertragen.
+<sup>1</sup> Das Departement Inneres und Sicherheit kann Polizeitransporte im Rahmen einer überregionalen oder nationalen Regelung einer privaten Organisation übertragen. \*
 
 ###### Art. 42a \* Notrufzentrale und Funkwesen
 
@@ -541,6 +545,17 @@ Lf. Nr. / Abl. 774
 | 20.02.2012 | 01.01.2013 | Art. 25 Abs. 1 | geändert | 1206 / 2012, S. 246 |
 | 11.02.2013 | 01.06.2013 | Art. 2 Abs. 1, d<sup>bis</sup> | eingefügt | 1253 / 2012, S. 1320 |
 | 11.02.2013 | 01.06.2013 | Art. 23 Abs. 3 | eingefügt | 1253 / 2012, S. 1320 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1<sup>bis</sup> | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 24a Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 34 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 35 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 37 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 37 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 38 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 38 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 41 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 42 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -551,6 +566,7 @@ Lf. Nr. / Abl. 774
 | Art. 2 Abs. 1, d<sup>bis</sup> | 11.02.2013 | 01.06.2013 | eingefügt | 1253 / 2012, S. 1320 |
 | Art. 10 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 13 Abs. 1<sup>bis</sup> | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 13 Abs. 1<sup>bis</sup> | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 15a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 16 Abs. 1, d) | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 16 Abs. 3 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
@@ -576,16 +592,26 @@ Lf. Nr. / Abl. 774
 | Art. 22b Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 23 Abs. 3 | 11.02.2013 | 01.06.2013 | eingefügt | 1253 / 2012, S. 1320 |
 | Art. 24a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 24a Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 25 | 20.02.2012 | 01.01.2013 | Titel geändert | 1206 / 2012, S. 246 |
 | Art. 25 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 28a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 31a | 06.06.2011 | 01.10.2011 | eingefügt | 1191/ 2011, S. 238 |
+| Art. 34 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 35 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 37 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
+| Art. 37 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 37 Abs. 4 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 37 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 38 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 38 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 40 Abs. 1 | 24.10.2005 | 01.01.2008 | geändert | 1034 / 2005, S. 1016 |
 | Art. 40 Abs. 1<sup>bis</sup> | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 41 | 14.09.2009 | 15.03.2010 | Titel geändert | 1144 / 2009, S. 1226 |
 | Art. 41 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
+| Art. 41 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 42 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 42a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 
 [^1]: KV (bGS 111.1)
