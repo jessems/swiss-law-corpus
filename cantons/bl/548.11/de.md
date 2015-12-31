@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "548.11"
 title: "Verordnung zum Gesetz über die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/548.11/versions/1388/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/548.11/versions/1430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3895"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Erhebung einer Gasttaxe
 
 (Gasttaxenverordnung)
 
-Vom 17.12.2013 (Stand 01.01.2014)
+Vom 17.12.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -61,6 +61,10 @@ beschliesst:
 
 <sup>3</sup> Im Zweifelsfall kann von der zuständigen Direktion eine entsprechende Feststellungsverfügung verlangt werden.
 
+###### § 5<sup>bis</sup> \* Befreiung von der Gasttaxe
+
+<sup>1</sup> Angehörige der Armee, des Zivilschutzes und der Feuerwehr sind bei der dienstlichen Einquartierung von der Bezahlung der Gasttaxe befreit
+
 ###### § 6 Schadenersatz
 
 <sup>1</sup> Erhebungspflichtige Beherbergungsbetriebe sind verpflichtet, die Gasttaxe einzukassieren und der beauftragten Organisation weiterzuleiten. Kommt ein Beherbergungsbetrieb dieser Pflicht nicht nach, so wird er schadenersatzpflichtig.
@@ -100,11 +104,13 @@ GS 38.0344
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 17.12.2013 | 01.01.2014 | Erlass | Erstfassung | GS 38.0344 |
+| 08.12.2015 | 01.01.2016 | § 5<sup>bis</sup> | eingefügt | GS 2015.085 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.12.2013 | 01.01.2014 | Erstfassung | GS 38.0344 |
+| § 5<sup>bis</sup> | 08.12.2015 | 01.01.2016 | eingefügt | GS 2015.085 |
 
 [^1]: SGS 100, GS 29.276
