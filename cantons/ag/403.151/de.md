@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/1885/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/2140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Schulgeld
 
-Vom 16.12.1985 (Stand 01.01.2014)
+Vom 16.12.1985 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -47,28 +47,28 @@ beschliesst:
 
 - a) Der Wert der Kosteneinheit (Absatz 2) wird mit der Anzahl Kosteneinheiten für die betreffende Schulabteilung (Absatz 3) multipliziert.
 - b) Die sich aus dem Produkt von litera a ergebenden Kosten für eine Schulabteilung werden mit der Anzahl Abteilungen der betreffenden Schulstufe multipliziert.
-- c) \* Die sich aus dem Produkt von litera b ergebenden Anlagekosten vermindern sich um 10 % für die Standortgunst und den im Basisjahr massgebenden Subventionssatz für Schulbauten der Gemeinden.
-- d) Von den sich aus litera c ergebenden Nettoanlagekosten wird der Annuitätsanteil bei einem Zinssatz der Kantonalbank für Gemeindedarlehen im November des Basisjahres und einer Laufzeit von 40 Jahren errechnet.
+- c) \* Die sich aus dem Produkt von litera b ergebenden Anlagekosten vermindern sich um 10 % für die Standortgunst.
+- d) \* Von den sich aus litera c ergebenden Nettoanlagekosten wird der Annuitätsanteil bei einem Zinssatz der Kantonalbank für Gemeindedarlehen im November des Basisjahres und einer Laufzeit von 35 Jahren errechnet.
 - e) Der Annuitätsanteil geteilt durch die Anzahl Schüler der in Betracht fallenden Schulabteilungen ergibt den Anlagekostenanteil des Schulgeldes.
 
-<sup>2</sup> Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit für Schulbauten, die im Basisjahr in Betrieb genommen worden sind, beträgt Fr. 360'000.–. Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens um 30 % (Altersentwertung). \*
+<sup>2</sup> Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit für Schulbauten, die im Basisjahr in Betrieb genommen worden sind, beträgt Fr. 454'680.–. Erhöht oder senkt sich der Zürcher Baukostenindex (Stand per 1. April 2014: 126.3 Punkte, Basis April 1998) um jeweils 10 %, verändert sich der Wert der Kosteneinheit entsprechend. Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens um 30 % (Altersentwertung). \*
 
 <sup>3</sup> Die Schulabteilungen weisen folgende Kosteneinheiten auf: \*
 
 - a) Primarschule, Einschulungsklasse und Kleinklasse Primarschule
 - b) Oberstufe der Volksschule
 
-<sup>3<sup>bis</sup></sup> Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist anteilmässig zu kürzen, wenn einzelne Schulräume nicht vorhanden oder kleiner sind oder die Voraussetzungen für die Subventionierung gemäss der Verordnung über Errichtung, Benützung und Subventionierung der Schulbauten (Schulbauverordnung) vom 25. Oktober 1995[^3] nicht erfüllen. \*
+<sup>3<sup>bis</sup></sup> Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist angemessen zu kürzen, wenn einzelne Schulräume nicht vorhanden oder nicht bedürfnisgerecht sind. \*
 
 <sup>4</sup> Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
 
-<sup>5</sup> Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein, als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 19. September 2012[^4]. Entsprechende Einnahmen sind in Abzug zu bringen, und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. \*
+<sup>5</sup> Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein, als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 19. September 2012[^3]. Entsprechende Einnahmen sind in Abzug zu bringen, und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. \*
 
 ###### § 5
 
-<sup>1</sup> Der Betriebskostenanteil berechnet sich aus dem um 10 % für die Standortgunst verminderten Nettoaufwand, geteilt durch die Anzahl Schüler aller oder der betreffenden Schulstufen. \*
+<sup>1</sup> Der Betriebskostenanteil berechnet sich aus dem Nettoaufwand, geteilt durch die Anzahl Schülerinnen und Schüler aller oder der betreffenden Schulstufen. \*
 
-<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die Schulverwaltung, abzüglich der Staatsbeiträge, der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. \*
+<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die Schulverwaltung, abzüglich der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. \*
 
 ###### § 5a \*
 
@@ -124,6 +124,12 @@ Bd. 11 S. 651
 | 19.09.2012 | 01.01.2014 | § 4 Abs. 5 | geändert | 2013/7-03 |
 | 19.09.2012 | 01.01.2014 | § 5 Abs. 2 | geändert | 2013/7-03 |
 | 05.12.2012 | 01.08.2013 | § 5 Abs. 2 | geändert | 2013/1-17 |
+| 18.03.2015 | 01.01.2016 | § 4 Abs. 1, lit. c) | geändert | 2015/5-01 |
+| 18.03.2015 | 01.01.2016 | § 4 Abs. 1, lit. d) | geändert | 2015/5-01 |
+| 18.03.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | 2015/5-01 |
+| 18.03.2015 | 01.01.2016 | § 4 Abs. 3<sup>bis</sup> | geändert | 2015/5-01 |
+| 18.03.2015 | 01.01.2016 | § 5 Abs. 1 | geändert | 2015/5-01 |
+| 18.03.2015 | 01.01.2016 | § 5 Abs. 2 | geändert | 2015/5-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -136,19 +142,24 @@ Bd. 11 S. 651
 | § 3 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
 | § 3 Abs. 1 | 19.09.2012 | 01.01.2014 | geändert | 2013/7-03 |
 | § 4 Abs. 1, lit. c) | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
+| § 4 Abs. 1, lit. c) | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
+| § 4 Abs. 1, lit. d) | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
 | § 4 Abs. 2 | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
+| § 4 Abs. 2 | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
 | § 4 Abs. 3 | 08.04.1998 | 30.06.1998 | geändert | 1998 S.155 |
 | § 4 Abs. 3<sup>bis</sup> | 08.04.1998 | 30.06.1998 | eingefügt | 1998 S. 155 |
+| § 4 Abs. 3<sup>bis</sup> | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
 | § 4 Abs. 5 | 26.02.1990 | 01.01.1990 | eingefügt | Bd. 13 S. 233 |
 | § 4 Abs. 5 | 19.09.2012 | 01.01.2014 | geändert | 2013/7-03 |
 | § 5 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
+| § 5 Abs. 1 | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
 | § 5 Abs. 2 | 19.09.2012 | 01.01.2014 | geändert | 2013/7-03 |
 | § 5 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 5 Abs. 2 | 18.03.2015 | 01.01.2016 | geändert | 2015/5-01 |
 | § 5a | 16.11.2005 | 01.01.2006 | eingefügt | 2005 S. 697 |
 | § 6 | 19.12.1988 | 01.01.1989 | totalrevidiert | Bd. 12 S. 731 |
 | § 6 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 463 |
 
 [^1]: SAR 401.100
 [^2]: SAR 411.250
-[^3]: AGS 1995 S. 197; aufgehoben (AGS 2005 S. 668)
-[^4]: SAR 617.113
+[^3]: SAR 617.113
