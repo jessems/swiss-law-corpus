@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.325"
 title: "Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48090/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9052"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Ausführungsbestimmungen zur grossrätlichen
 Vollziehungsverordnung zum Bundesgesetz über
 explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25.
 März 1977 (RAB zum Sprengstoffgesetz)
-Vom 20. Dezember 1982 (Stand 1. Januar 2011)
+Vom 20. Dezember 1982 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 13 der grossrätlichen Vollziehungsverordnung vom 28. September
-1982 zum Sprengstoffgesetz 1)
+1982 zum Sprengstoffgesetz1)
 von der Regierung erlassen am 20. Dezember 1982
 
 1. Zuständigkeit
@@ -33,18 +33,12 @@ Liste über solche Organisationen;
 b)
 erteilt Verkaufsbewilligungen gemäss Artikel 17 und 18 der Sprengstoffverordnung2). Gesuche sind bei der Kantonspolizei einzureichen;
 c)
-teilt die Verkaufsbewilligungen und Sprengmittellager den folgenden Sektoren
-zu:
-1.
-Sektor 1: Bezirke: Albula, Heinzenberg, Imboden, Oberlandquart, Plessur, Unterlandquart, Hinterrhein = 2 Sprengmittelverkaufslager
-2.
-Sektor 2: Bezirke: Glenner, Vorderrhein = 1 Sprengmittelverkaufslager
-3.
-Sektor 3: Bezirke: Inn, Maloja, Münstertal = 2 Sprengmittelverkaufslager
-4.
-Sektor 4: Bezirk: Moesa = 1 Sprengmittelverkaufslager
-5.
-Sektor 5: Bezirk: Bernina = 1 Sprengmittelverkaufslager;
+teilt die Verkaufsbewilligungen und Sprengmittellager den folgenden Sektoren zu:
+1. * Sektor 1: Regionen Albula, Imboden, Prättigau/Davos, Plessur, Landquart, Viamala = 2 Sprengmittelverkaufslager;
+2. * Sektor 2: Region Surselva = 1 Sprengmittelverkaufslager;
+3. * Sektor 3: Regionen Engiadina Bassa/Val Müstair, Maloja = 2 Sprengmittelverkaufslager;
+4. * Sektor 4: Region Moesa = 1 Sprengmittelverkaufslager;
+5. * Sektor 5: Region Bernina = 1 Sprengmittelverkaufslager;
 
 1)
 2)
@@ -134,7 +128,7 @@ Art. 8
 Besondere Kontrollen
 1
 Für besondere Kontrollen, zu denen der Bewilligungsinhaber berechtigten Anlass
-gegeben hat, können Fr. 50.– bis Fr. 200.– berechnet werden 1).
+gegeben hat, können Fr. 50.– bis Fr. 200.– berechnet werden3).
 
 4. Verfahren
 Art. 9 *
@@ -145,11 +139,12 @@ Art. 9 *
 Art. 10
 Inkrafttreten
 1
-Diese Ausführungsbestimmungen treten zusammen mit der grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) (GVV zum Sprengstoffgesetz) vom 25. März 1977 und zur Verordnung über
-explosionsgefährliche Stoffe (Sprengstoffverordnung) vom 26. März 1980 in Kraft2).
+Diese Ausführungsbestimmungen treten zusammen mit der grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) (GVV zum Sprengstoffgesetz) vom 25. März 1977 und zur Verordnung
+über explosionsgefährliche Stoffe (Sprengstoffverordnung) vom 26. März 1980 in
+Kraft4).
 
-1)
-2)
+3)
+4)
 
 BR 350.000
 Siehe BR 350.320; FN zu Art. 14
@@ -170,6 +165,11 @@ Beschluss
 24.10.2006
 24.10.2006
 21.12.2010
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 4
 
@@ -184,6 +184,11 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -196,6 +201,11 @@ Art. 7
 Art. 1
 Art. 2
 Art. 9
+Art. 1 Abs. 1, c), 1.
+Art. 1 Abs. 1, c), 2.
+Art. 1 Abs. 1, c), 3.
+Art. 1 Abs. 1, c), 4.
+Art. 1 Abs. 1, c), 5.
 
 Änderung
 Erstfassung
@@ -208,11 +218,21 @@ aufgehoben
 Titel geändert
 totalrevidiert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 4284
 2006, 4284
 2010, 4814
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 
 350.325
 
@@ -221,6 +241,11 @@ Element
 Erlass
 Art. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1, c), 1.
+Art. 1 Abs. 1, c), 2.
+Art. 1 Abs. 1, c), 3.
+Art. 1 Abs. 1, c), 4.
+Art. 1 Abs. 1, c), 5.
 Art. 1 Abs. 1, d)
 Art. 2
 Art. 4
@@ -233,6 +258,11 @@ Beschluss
 20.12.1982
 24.10.2006
 27.10.1998
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 27.10.1998
 24.10.2006
 27.10.1998
@@ -245,6 +275,11 @@ Inkrafttreten
 24.03.1983
 01.01.2007
 01.12.1998
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.12.1998
 01.01.2007
 01.12.1998
@@ -258,6 +293,11 @@ Erstfassung
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 totalrevidiert
 aufgehoben
@@ -267,6 +307,11 @@ aufgehoben
 
 AGS Fundstelle
 2006, 4284
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2006, 4284
 2010, 4814
 
