@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "521.81"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/80255/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/80257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16224"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 521.81
 Verordnung über die
 Wehrpflichtersatzabgabe*
-Vom 10. Juni 1997 (Stand 1. Januar 2010)
+Vom 10. Juni 1997 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 22 Absatz 4 des Bundesgesetzes über den Wehrpflichtersatz (WPEG) vom 12. Juni 19591)
@@ -30,11 +30,11 @@ Entscheid über Stundung und Erlass von Ersatzabgaben und Kosten.
 Der Ersatzpflichtige kann gegen den Erlassentscheid der Verwaltung für
 die Wehrpflichtersatzabgabe innert 10 Tagen Beschwerde beim kantonalen Steuergericht erheben.*
 § 3
-Sektionschefs und Kreiskommando
+Kreiskommando*
 1
-Die Sektionschefs sind für den Bezug der Wehrpflichtersatzabgabe fachtechnisch der Verwaltung für die Wehrpflichtersatzabgabe unterstellt.*
+…*
 2
-Das Kreiskommando ist zuständig für die Meldung von Zuzug und Wegzug von Ersatzpflichtigen.
+Das Kreiskommando ist zuständig für die Meldung von Zuzug und Weg zug von Ersatzpflichtigen.
 § 4
 Regierungsrat
 1
@@ -49,7 +49,7 @@ verweigern, wenn es von der Verwaltung für die Wehrpflichtersatzabgabe
 gestützt auf Artikel 49 Absatz 1 und 2 WPEV eine entsprechende Weisung
 erhalten hat.*
 2
-Es hat die Vorschriften von Artikel 49 Absatz 3 WPEV über die Herausgabe von Pässen an landesabwesende Wehrpflichtige zu beachten.
+Es hat die Vorschriften von Artikel 49 Absatz 3 WPEV über die Herausga be von Pässen an landesabwesende Wehrpflichtige zu beachten.
 
 1)
 
@@ -114,7 +114,7 @@ Die Einspruchsfrist ist am 21. August 1997 unbenutzt abgelaufen.
 GS 81, 329 (BGS 521.81).
 
 521.81
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 02.12.2003
 02.12.2003
@@ -127,6 +127,7 @@ Beschluss
 02.12.2003
 01.12.2009
 01.12.2009
+30.06.2015
 
 Inkrafttreten
 01.04.2004
@@ -140,6 +141,7 @@ Inkrafttreten
 01.04.2004
 01.01.2010
 01.01.2010
+01.01.2016
 
 Element
 Erlasstitel
@@ -153,6 +155,13 @@ Erlasstitel
 § 9 Abs. 2
 § 5 Abs. 1
 § 8bis
+§3
+
+30.06.2015
+
+01.01.2016
+
+§ 3 Abs. 1
 
 Änderung
 geändert
@@ -166,19 +175,40 @@ geändert
 geändert
 geändert
 aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
 
 GS Fundstelle
--
+GS 2015, 26
+GS 2015, 26
 
 3
 
 521.81
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 §1
 §2
 § 2 Abs. 2
+§3
+
+Beschluss
+02.12.2003
+02.12.2003
+02.12.2003
+02.12.2003
+30.06.2015
+
+Inkrafttreten
+01.04.2004
+01.04.2004
+01.04.2004
+01.04.2004
+01.01.2016
+
+§ 3 Abs. 1
 § 3 Abs. 1
 § 4 Abs. 1
 § 5 Abs. 1
@@ -187,40 +217,35 @@ Erlasstitel
 § 8bis
 § 9 Abs. 2
 
+02.12.2003
+30.06.2015
+02.12.2003
+01.12.2009
+02.12.2003
+02.12.2003
+01.12.2009
+02.12.2003
+
+01.04.2004
+01.01.2016
+01.04.2004
+01.01.2010
+01.04.2004
+01.04.2004
+01.01.2010
+01.04.2004
+
 4
-
-Beschluss
-02.12.2003
-02.12.2003
-02.12.2003
-02.12.2003
-02.12.2003
-02.12.2003
-01.12.2009
-02.12.2003
-02.12.2003
-01.12.2009
-02.12.2003
-
-Inkrafttreten
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.04.2004
-01.01.2010
-01.04.2004
-01.04.2004
-01.01.2010
-01.04.2004
 
 Änderung
 geändert
 totalrevidiert
 totalrevidiert
 eingefügt
+Sachüberschrift
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 totalrevidiert
@@ -229,4 +254,6 @@ aufgehoben
 geändert
 
 GS Fundstelle
+GS 2015, 26
+GS 2015, 26
 -
