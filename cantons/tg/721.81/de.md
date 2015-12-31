@@ -3,307 +3,211 @@ jurisdiction: "TG"
 number: "721.81"
 title: "Verordnung des Regierungsrates zum Wassernutzungsgesetz"
 lang: "de"
-version: "2012-04-14"
-source: "https://www.lexfind.ch/tolv/88860/de"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.81/versions/2215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17968"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.81
 
-Verordnung des Regierungsrates zum
-Wassernutzungsgesetz
-vom 7. Dezember 1999 (Stand 14. April 2012)
+Verordnung des Regierungsrates zum Wassernutzungsgesetz
 
-1. Allgemeine Bestimmungen
-§ 1
-Zuständigkeiten
-1 Der Regierungsrat ist zuständig für:
-1.
-die Anordnung zur Ausscheidung von öffentlichen Oberflächengewässern als
-selbständige Grundstücke;
-2.
-die Abtretung von neu gewonnenem Land nach § 27 des Gesetzes.
-2 Das Departement für Bau und Umwelt führt die Oberaufsicht über die Wasserversorgung. Es ist
-1.
-zuständiges Departement im Sinne des Gesetzes,
-2.
-Konzessionsbehörde im Sinne des Gesetzes,
-3.
-zuständig für den Verkauf von mehr als 500 m³ verfügbarem Material gemäss
-§ 26 des Gesetzes.
-3 Im Übrigen vollzieht das Amt für Umwelt das Gesetz und diese Verordnung, soweit keine abweichenden Zuständigkeiten festgelegt sind. Es führt die direkte Aufsicht über die Wasserversorgungen der Gemeinden und ist insbesondere
-1.
-Bewilligungsbehörde im Sinne des Gesetzes,
-2.
-zuständig für den Verkauf von bis zu 500 m³ verfügbarem Material gemäss
-§ 26 des Gesetzes.
-§ 2
-Öffentliches Wasser
-1 Ist streitig, ob Wasser öffentlich im Sinne von § 1 des Gesetzes ist, entscheidet das
-Departement für Bau und Umwelt.
+(WNV)
 
-* Änderungstabelle am Schluss des Erlasses
+vom 07.12.1999 (Stand 01.01.2016)
 
-1
+# 1. Allgemeine Bestimmungen
 
-721.81
+###### § 1 Zuständigkeiten
 
-RRV Wassernutzung (WNV)
+<sup>1</sup> Der Regierungsrat ist zuständig für:
 
-2. Konzessionen und Bewilligungen
-2.1. Allgemeines
-§ 3
-Konzessionspflicht
-1 Einer Konzession zur Nutzung öffentlichen Wassers bedürfen unter Vorbehalt von
-§ 4 namentlich:
-1.
-die Entnahme von Grund- oder Oberflächenwasser für die Wasserversorgung,
-zu Wärme- und Kühlzwecken, zu industriellen und gewerblichen Brauchzwe cken, zur Bewässerung und zur Speisung von Weihern;
-2.
-die Wasserkraftnutzung;
-3.
-die räumliche Nutzung der Oberflächengewässer gemäss § 25 des Gesetzes;
-4.
-die Erstellung von Bauten oder Anlagen im Grundwasserleiter.
-§ 4
-Bewilligungspflicht
-1 Einer Bewilligung zur Nutzung öffentlichen Wassers bedürfen:
-1.
-die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen
-gemäss § 25 Ziffer 1 des Gesetzes von weniger als vier Monaten Dauer;
-2.
-die Entnahme von Grund- oder Oberflächenwasser zur Bewässerung von weniger als zwei Monaten Dauer;
-3.
-die Materialentnahmen gemäss § 25 Ziffer 3 des Gesetzes bis zu einer Menge
-von 500 m³.
-§ 5
-Grundsätze für die Erteilung von Konzessionen oder Bewilligungen
-1 Bei der Erteilung von Konzessionen oder Bewilligungen achten die zuständigen
-Behörden darauf, dass
-1.
-die Wasservorkommen nachhaltig genutzt werden,
-2.
-die Wasserqualität erhalten und, wenn möglich, verbessert werden kann,
-3.
-die Versorgung mit Trink- oder Brauchwasser sichergestellt ist,
-4.
-Lebensräume von Tieren oder Pflanzen erhalten bleiben.
-2 Die Entnahme von Grund- oder Oberflächenwasser zur Bewässerung ist zu gestatten, soweit dies für die Sicherung des ortsüblichen Ertrages notwendig ist und die
-öffentlichen Interessen gewahrt bleiben.
+- 1. die Anordnung zur Ausscheidung von öffentlichen Oberflächengewässern als selbständige Grundstücke;
+- 2. die Abtretung von neu gewonnenem Land nach § 27 des Gesetzes.
 
-2
+<sup>2</sup> Das Departement für Bau und Umwelt führt die Oberaufsicht über die Wasserversorgung. Es ist
 
-RRV Wassernutzung (WNV)
+- 1. zuständiges Departement im Sinne des Gesetzes,
+- 2. Konzessionsbehörde im Sinne des Gesetzes,
+- 3. zuständig für den Verkauf von mehr als 500 m³ verfügbarem Material gemäss § 26 des Gesetzes.
 
-721.81
+<sup>3</sup> Im Übrigen vollzieht das Amt für Umwelt das Gesetz und diese Verordnung, soweit keine abweichenden Zuständigkeiten festgelegt sind. Es führt die direkte Aufsicht über die Wasserversorgungen der Gemeinden und ist insbesondere
 
-2.2. Verfahren
-§ 6
-Gesuchsunterlagen
-1 Das Departement legt je nach Art und Umfang des Projektes fest, inwieweit dem
-Gesuch im Doppel beizufügen sind:
-1.
-Technischer Bericht mit Beschreibung der projektierten Anlage und ihrer Auswirkungen auf das Gewässer und seine Umgebung;
-2.
-Grundbuchplankopie mit Projekteintrag sowie bei ausgedehnten Anlagen ein
-Übersichtsplan im Massstab 1:5000;
-3.
-Längen- und Querprofile des Gewässers, soweit dieses von der Anlage beeinflusst wird, sowie allfälliger Kanalanlagen;
-4.
-Detailpläne für Stauanlagen, Fassungs- und Rückgabebauwerke, Grundablässe, Bauten und Anlagen im Gewässer und dergleichen;
-5.
-Kreislaufschemata mit Angaben über Steuerungs-, Überwachungs- und Sicherheitseinrichtungen;
-6.
-Geologische und hydrologische Gutachten und Berichte über Sondierungen
-und Pumpversuche, soweit diese zur Beurteilung des Vorhabens erforderlich
-sind;
-7.
-Katasterplan mit Bewässerungsperimeter und Parzellenangaben sowie Angaben zum Jahreswasserbedarf in m³ pro Parzelle und Kultur bei Gesuchen für
-Bewässerungen.
-2 Die Unterlagen sind von Sachverständigen anzufertigen.
-3 Bei Nutzungen von untergeordneter Bedeutung können der Umfang der Gesuchsunterlagen und die Ansprüche an diese reduziert werden.
-§ 7
-Verzicht auf öffentliche Auflage
-1 Vorhaben von untergeordneter Bedeutung im Sinne von § 13 Absatz 4 des Gesetzes, bei denen auf eine öffentliche Auflage verzichtet werden kann, sind insbesondere:
-1.
-Vorhaben, die der Bewilligungspflicht nach § 4 unterstehen;
-2.
-Wasserentnahmen aus Grundwasser und Oberflächengewässern von weniger
-als 100 l/min;
-3.
-die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen
-gemäss § 25 Ziffer 1 des Gesetzes, wenn die der allgemeinen Nutzung entzogene Fläche weniger als 100 m² beträgt.
-2 Die öffentliche Auflage kann bei Konzessions- oder Bewilligungserneuerungen für
-Einrichtungen, welche nur auf Zusehen hin und unter Vorbehalt der Rechte Dritter
-konzessioniert oder bewilligt werden, unterbleiben.
+- 1. Bewilligungsbehörde im Sinne des Gesetzes,
+- 2. zuständig für den Verkauf von bis zu 500 m³ verfügbarem Material gemäss § 26 des Gesetzes.
 
-3
+###### § 2 Öffentliches Wasser
 
-721.81
+<sup>1</sup> Ist streitig, ob Wasser öffentlich im Sinne von § 1 des Gesetzes ist, entscheidet das Departement für Bau und Umwelt.
 
-RRV Wassernutzung (WNV)
+# 2. Konzessionen und Bewilligungen
 
-§ 8
-Einreichung des Gesuchs
-1 Gesuche für Wassernutzungen sind bei der Gemeinde einzureichen. Die Gemeinde
-leitet die Unterlagen mit ihrer Stellungnahme zur Beurteilung an den Kanton weiter.
-2 Gesuche für Wassernutzungen zur Bewässerung landwirtschaftlicher Kulturen können direkt beim Amt für Umwelt eingereicht werden.
+## 2.1. Allgemeines
 
-2.3. Gebühren
-§ 9
-Erhebung
-1 Für den Vollzug der Gebührenentscheide nach § 17 des Gesetzes gelten die allgemeinen Bestimmungen der Verordnung des Grossen Rates über die Gebühren der
-kantonalen Verwaltungsbehörden 1) sinngemäss.
-§ 10
-Massgebliche Bruttofläche
-1 Als massgebliche Bruttofläche für die Festlegung der Gebühr nach § 17 Absatz 1 Ziffer 3 des Gesetzes gilt:
-1.
-Länge x Breite gemäss Schiffsausweis für Einzelboote an Bojen oder Pfählen;
-2. * bei Bauten und Anlagen wie Stege, Platten, Wege, Schlipfe oder Gebäude im
-Hochwasserprofil diejenige Fläche, welche der allgemeinen Nutzung ganz
-oder weitgehend entzogen wird;
-3.
-bei Hafen oder Steganlagen sowie bei Bojenfeldern privater Konzessionsnehmer diejenige Fläche im Hochwasserprofil, welche tatsächlich oder aufgrund
-von Abgrenzungseinrichtungen, wie Pfählen, Ketten, schwimmenden Balken,
-Ufermauern oder Schüttungen der allgemeinen Nutzung entzogen wird. Die
-Fläche wird in der Regel in der Konzession planlich festgelegt.
-§ 10a * Tarife
-1 Die Verleihungsgebühr pro Jahr und pro m² massgeblicher Bruttofläche beträgt für:
-1.
-Plattenwege, deren Platten ohne Abstand verlegt sind
-Fr. 10.–
-2.
-Plattenwege, deren Platten mit einem Abstand von mindestens 20 cm verlegt
-sind
-Fr. 8.–
-3.
-Treppen aus Holz
-Fr. 8.–
-4.
-Treppen aus anderen Materialien
-Fr. 10.–
-5.
-Schlipfe aus Beton
-Fr. 10.–
-6.
-Schlipfe aus Kies oder ähnlichem Material
-Fr. 5.–
-7.
-Stege in lichtundurchlässiger Konstruktion
-Fr. 10.–
-8.
-Stege in lichtdurchlässiger Konstruktion
-Fr. 8.–
-1)
+###### § 3 Konzessionspflicht
 
-4
+<sup>1</sup> Einer Konzession zur Nutzung öffentlichen Wassers bedürfen unter Vorbehalt von § 4 namentlich:
 
-631.1
+- 1. die Entnahme von Grund- oder Oberflächenwasser für die Wasserversorgung, zu Wärme- und Kühlzwecken, zu industriellen und gewerblichen Brauchzwecken, zur Bewässerung und zur Speisung von Weihern;
+- 2. die Wasserkraftnutzung;
+- 3. die räumliche Nutzung der Oberflächengewässer gemäss § 25 des Gesetzes;
+- 4. die Erstellung von Bauten oder Anlagen im Grundwasserleiter.
 
-RRV Wassernutzung (WNV)
+###### § 4 Bewilligungspflicht
 
-721.81
+<sup>1</sup> Einer Bewilligung zur Nutzung öffentlichen Wassers bedürfen:
 
-9.
-Mauern aus Beton
-Fr. 10.–
-10. Mauern aus Naturstein
-Fr. 8.–
-11. Bootsgebäude
-Fr. 10.–
-12. Badehäuser
-Fr. 10.–
-13. Badehäuser auf Stelzen
-Fr. 8.–
-14. Flosse
-Fr. 5.–
-15. Gleisanlagen
-Fr. 8.–
-16. Molen
-Fr. 5.–
-17. Bootsstationierungsflächen
-Fr. 10.–
-18. Bootsmanövrierflächen
-Fr. 2.50
-2 Zur Bestimmung der Verleihungsgebühr für andere Nutzungen ordnet die Konzessions- oder Bewilligungsbehörde die entsprechende Nutzung einer Tarifposition gemäss Absatz 1 zu.
-3 Für gewerbliche Nutzungen beträgt die Verleihungsgebühr für Bootsmanövrierflächen Fr. 2.50, in allen andern Fällen Fr. 10.– pro Jahr und m².
-4 Konzessions- oder bewilligungspflichtige Bauten- oder Anlagen, die nach § 10 des
-Gesetzes zum Schutz und zur Pflege der Natur und der Heimat 1) geschützt sind, gelten als Wassernutzungen zu öffentlichen Zwecken im Sinne von § 17 Absatz 3 des
-Gesetzes.
+- 1. die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen gemäss § 25 Ziff. 1 des Gesetzes von weniger als vier Monaten Dauer;
+- 2. die Entnahme von Grund- oder Oberflächenwasser zur Bewässerung von weniger als zwei Monaten Dauer;
+- 3. die Materialentnahmen gemäss § 25 Ziff. 3 des Gesetzes bis zu einer Menge von 500 m³.
 
-3. Wasserversorgung
-§ 11
-Generelles Wasserversorgungsprojekt
-1 Dem Gesuch um Genehmigung des generellen Wasserversorgungsprojektes (GWP)
-gemäss § 20 Absatz 2 des Gesetzes sind mindestens ein Übersichtsplan, ein hydraulisches Schema sowie ein technischer Bericht beizulegen.
-2 Das Amt für Umwelt kann bei Bedarf weitere Unterlagen verlangen oder verbindliche Richtlinien für die Erstellung des GWP erlassen.
+###### § 5 Grundsätze für die Erteilung von Konzessionen oder Bewilligungen
 
-4. Übergangs- und Schlussbestimmungen
-§ 12
-Übergangsbestimmungen
-1 Mit Ausnahme von § 15 finden die Bestimmungen des Gesetzes Anwendung in bei
-Inkrafttreten hängigen Konzessionsverfahren für Wassernutzungen.
+<sup>1</sup> Bei der Erteilung von Konzessionen oder Bewilligungen achten die zuständigen Behörden darauf, dass
 
-1)
+- 1. die Wasservorkommen nachhaltig genutzt werden,
+- 2. die Wasserqualität erhalten und, wenn möglich, verbessert werden kann,
+- 3. die Versorgung mit Trink- oder Brauchwasser sichergestellt ist,
+- 4. Lebensräume von Tieren oder Pflanzen erhalten bleiben.
 
-450.1
+<sup>2</sup> Die Entnahme von Grund- oder Oberflächenwasser zur Bewässerung ist zu gestatten, soweit dies für die Sicherung des ortsüblichen Ertrages notwendig ist und die öffentlichen Interessen gewahrt bleiben.
 
-5
+## 2.2. Verfahren
 
-721.81
+###### § 6 Gesuchsunterlagen
 
-RRV Wassernutzung (WNV)
+<sup>1</sup> Das Departement legt je nach Art und Umfang des Projektes fest, inwieweit dem Gesuch im Doppel beizufügen sind:
 
-§ 13
+- 1. Technischer Bericht mit Beschreibung der projektierten Anlage und ihrer Auswirkungen auf das Gewässer und seine Umgebung;
+- 2. Grundbuchplankopie mit Projekteintrag sowie bei ausgedehnten Anlagen ein Übersichtsplan im Massstab 1:5000;
+- 3. Längen- und Querprofile des Gewässers, soweit dieses von der Anlage beeinflusst wird, sowie allfälliger Kanalanlagen;
+- 4. Detailpläne für Stauanlagen, Fassungs- und Rückgabebauwerke, Grundablässe, Bauten und Anlagen im Gewässer und dergleichen;
+- 5. Kreislaufschemata mit Angaben über Steuerungs-, Überwachungs- und Sicherheitseinrichtungen;
+- 6. Geologische und hydrologische Gutachten und Berichte über Sondierungen und Pumpversuche, soweit diese zur Beurteilung des Vorhabens erforderlich sind;
+- 7. Katasterplan mit Bewässerungsperimeter und Parzellenangaben sowie Angaben zum Jahreswasserbedarf in m³ pro Parzelle und Kultur bei Gesuchen für Bewässerungen.
 
-...1)
+<sup>2</sup> Die Unterlagen sind von Sachverständigen anzufertigen.
 
-§ 14
+<sup>3</sup> Bei Nutzungen von untergeordneter Bedeutung können der Umfang der Gesuchsunterlagen und die Ansprüche an diese reduziert werden.
 
-...2)
+###### § 7 Verzicht auf öffentliche Auflage
 
-§ 15
-Inkrafttreten
-1 Das Wassernutzungsgesetz vom 25. August 1999 und diese Verordnung treten auf
-den 1. Januar 2000 in Kraft.
+<sup>1</sup> Vorhaben von untergeordneter Bedeutung im Sinne von § 13 Abs. 4 des Gesetzes, bei denen auf eine öffentliche Auflage verzichtet werden kann, sind insbesondere:
 
-1)
-2)
+- 1. Vorhaben, die der Bewilligungspflicht nach § 4 unterstehen;
+- 2. Wasserentnahmen aus Grundwasser und Oberflächengewässern von weniger als 100 l/min;
+- 3. die räumliche Nutzung von Oberflächengewässern durch Bauten und Anlagen gemäss § 25 Ziff. 1 des Gesetzes, wenn die der allgemeinen Nutzung entzogene Fläche weniger als 100 m² beträgt.
 
-6
+<sup>2</sup> Die öffentliche Auflage kann bei Konzessions- oder Bewilligungserneuerungen für Einrichtungen, welche nur auf Zusehen hin und unter Vorbehalt der Rechte Dritter konzessioniert oder bewilligt werden, unterbleiben.
 
-Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
-Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
+<sup>3</sup> Vorhaben nach Abs. 1 und Abs. 2 sind den Anstössern schriftlich mitzuteilen. Die Mitteilung enthält den Hinweis, dass innert 20 Tagen ab Zustellung gegen das Vorhaben Einsprache im Sinne von § 14 des Gesetzes erhoben werden kann. \*
 
-721.81
+###### § 8 Einreichung des Gesuchs
 
-RRV Wassernutzung (WNV)
+<sup>1</sup> Gesuche für Wassernutzungen sind bei der Gemeinde einzureichen. Die Gemeinde leitet die Unterlagen mit ihrer Stellungnahme zur Beurteilung an den Kanton weiter.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 10 Abs. 1, 2.
-§ 10a
+<sup>2</sup> Gesuche für Wassernutzungen zur Bewässerung landwirtschaftlicher Kulturen können direkt beim Amt für Umwelt eingereicht werden.
 
-Beschluss
-07.12.1999
-10.04.2012
-10.04.2012
+## 2.3. Gebühren
 
-Inkrafttreten
-01.01.2000
-14.04.2012
-14.04.2012
+###### § 9 Erhebung
 
-Änderung
-Erstfassung
-geändert
-eingefügt
+<sup>1</sup> Für den Vollzug der Gebührenentscheide nach § 17 des Gesetzes gelten die allgemeinen Bestimmungen der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden[^1] sinngemäss.
 
-Amtsblatt
+###### § 10 Massgebliche Bruttofläche
+
+<sup>1</sup> Als massgebliche Bruttofläche für die Festlegung der Gebühr nach § 17 Abs. 1 Ziff. 3 des Gesetzes gilt:
+
+- 1. \* …
+- 2. \* bei Bauten und Anlagen wie Stege, Platten, Wege, Schlipfe oder Gebäude im Hochwasserprofil diejenige Fläche, welche der allgemeinen Nutzung ganz oder weitgehend entzogen wird;
+- 3. \* bei Hafen- oder Steganlagen diejenige Fläche im Hochwasserprofil, welche tatsächlich oder aufgrund von Abgrenzungseinrichtungen, wie Pfählen, Ketten, schwimmenden Balken, Ufermauern oder Schüttungen der allgemeinen Nutzung entzogen wird. Die Fläche wird in der Regel in der Konzession planlich festgelegt.
+
+###### § 10a \* Tarife
+
+<sup>1</sup> Die Verleihungsgebühr pro Jahr und pro m² massgeblicher Bruttofläche beträgt für: \*
+
+- 1. \* Plattenwege, deren Platten ohne Abstand verlegt sind
+- 2. \* Plattenwege, deren Platten mit einem Abstand von mindestens 20 cm verlegt sind
+- 3. \* Treppen aus Holz
+- 4. \* Treppen aus anderen Materialien
+- 5. \* Schlipfe aus Beton
+- 6. \* Schlipfe aus Kies oder ähnlichem Material
+- 7. \* Stege in lichtundurchlässiger Konstruktion
+- 8. \* Stege in lichtdurchlässiger Konstruktion
+- 9. \* Mauern aus Beton
+- 10. \* Mauern aus Naturstein
+- 11. \* Bootsgebäude
+- 12. \* Badehäuser
+- 13. \* Badehäuser auf Stelzen
+- 14. \* Flosse
+- 15. \* Gleisanlagen
+- 16. \* Molen
+- 17. \* Bootsstationierungsflächen
+- 18. \* Bootsmanövrierflächen
+
+<sup>2</sup> Zur Bestimmung der Verleihungsgebühr für andere Nutzungen ordnet die Konzessions- oder Bewilligungsbehörde die entsprechende Nutzung einer Tarifposition gemäss Abs. 1 zu.
+
+<sup>3</sup> Für gewerbliche Nutzungen beträgt die Verleihungsgebühr für Bootsmanövrierflächen Fr. 4, in den übrigen Fällen Fr. 13 pro Jahr und m². Für gewerblich genutzte Bojen beträgt die Gebühr pauschal Fr. 500 pro Boje. \*
+
+<sup>4</sup> Für Bauten und Anlagen der Gemeinden im Oberflächengewässer gemäss § 25 des Gesetzes, die von jedermann benützt werden dürfen, kann auf Verleihungsgebühren verzichtet werden. \*
+
+# 3. Wasserversorgung
+
+###### § 11 Generelles Wasserversorgungsprojekt
+
+<sup>1</sup> Dem Gesuch um Genehmigung des generellen Wasserversorgungsprojektes (GWP) gemäss § 20 Abs. 2 des Gesetzes sind mindestens ein Übersichtsplan, ein hydraulisches Schema sowie ein technischer Bericht beizulegen.
+
+<sup>2</sup> Das Amt für Umwelt kann bei Bedarf weitere Unterlagen verlangen oder verbindliche Richtlinien für die Erstellung des GWP erlassen.
+
+# 4. Übergangs- und Schlussbestimmungen
+
+###### § 12 Übergangsbestimmungen
+
+<sup>1</sup> Mit Ausnahme von § 15 finden die Bestimmungen des Gesetzes Anwendung in bei Inkrafttreten hängigen Konzessionsverfahren für Wassernutzungen.
+
+###### § 13 ...[^2]
+
+###### § 14 ...[^3]
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Das Wassernutzungsgesetz vom 25. August 1999 und diese Verordnung treten auf den 1. Januar 2000 in Kraft.
+
 49/1999
-15/2012
-15/2012
 
-7
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 07.12.1999 | 01.01.2000 | Erstfassung | 49/1999 |
+| § 7 Abs. 3 | 17.11.2015 | 01.01.2016 | eingefügt | 47/2015 |
+| § 10 Abs. 1, 1. | 17.11.2015 | 01.01.2016 | aufgehoben | 47/2015 |
+| § 10 Abs. 1, 2. | 10.04.2012 | 14.04.2012 | geändert | 15/2012 |
+| § 10 Abs. 1, 3. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a | 10.04.2012 | 14.04.2012 | eingefügt | 15/2012 |
+| § 10a Abs. 1 | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 1. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 2. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 3. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 4. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 5. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 6. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 7. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 8. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 9. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 10. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 11. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 12. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 13. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 14. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 15. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 16. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 17. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 1, 18. | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 3 | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+| § 10a Abs. 4 | 17.11.2015 | 01.01.2016 | geändert | 47/2015 |
+
+[^1]: 631.1
+[^2]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
+[^3]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 2551.
