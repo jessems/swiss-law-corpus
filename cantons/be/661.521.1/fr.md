@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.521.1"
 title: "Verordnung über das Veranlagungsverfahren"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/109478/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/109484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20552"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la procédure de taxation * (OPT)
-du 30.01.2002 (état au 01.01.2008)
+du 30.01.2002 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 215, lettre d de la loi du 21 mai 2000 sur les impôts (LI) 1),
@@ -29,8 +29,8 @@ La présente ordonnance règle la procédure de taxation en matière d’impôts
 périodiques des personnes physiques et d’impôt sur les gains immobiliers. *
 2
 
-La rémunération des prestations de services fiscaux que le canton fournit pour
-les communes est régie par l'ordonnance du 12 décembre 2001 sur la
+La rémunération des prestations de services fiscaux que le canton fournit
+pour les communes est régie par l'ordonnance du 12 décembre 2001 sur la
 rémunération des prestations de services en procédure fiscale (ORPS) 2).
 
 2 Procédure de taxation en matière d’impôts périodiques des
@@ -56,9 +56,9 @@ fiscale (ORPS); RSB 661.113
 02-13
 2)
 
-2
-
 661.521.1
+
+2
 
 3…*
 Art. 3
@@ -101,8 +101,8 @@ Le centre de saisie Impôts se charge de l'enregistrement des déclarations
 d'impôt dans le système informatique cantonal.
 3
 
-Sa coopération avec le canton est présentée dans un manuel d'organisation et
-fait l'objet d'un contrat.
+Sa coopération avec le canton est présentée dans un manuel d'organisation
+et fait l'objet d'un contrat.
 
 4…*
 Art. 6 *
@@ -129,7 +129,7 @@ L'Intendance cantonale des impôts veille à la sécurité des données.
 
 5…*
 Art. 7
-Taxation *
+Taxation et notification des décisions *
 1
 La taxation ressortit à l'Intendance cantonale des impôts.
 2
@@ -138,6 +138,29 @@ Les décisions et les décisions sur réclamation sont notifiées par écrit à 
 personne contribuable. Leur notification aux communes peut intervenir sous
 une autre forme (ex: sur supports de données ou par système de
 communication informatique).
+3
+
+La notification à la personne contribuable se fait en règle générale par
+courrier ordinaire. L’Intendance cantonale des impôts peut, en option, proposer
+la notification par e-facture. Elle communique les conditions et le
+fonctionnement concret de ce service sur son site Internet. *
+4
+
+La notification par e-facture est réservée aux personnes contribuables qui le
+souhaitent. L’inscription et la désinscription à ce service sont possibles à tout
+moment. *
+5
+
+Les décisions notifiées par e-facture sont envoyées sur le cyberportail de
+l’établissement financier (banque ou Postfinance) de la personne contribuable.
+Simultanément, celle-ci en est avisée par courriel envoyé à l’adresse de
+messagerie électronique communiquée lors de son inscription. *
+6
+
+Les conditions d’utilisation indiquent que le délai pour saisir la voie de droit
+commence à courir dès la notification sur le cyberportail de l’établissement
+financier (banque ou Postfinance) et que la vérification régulière du cyberportail
+est de la responsabilité de la personne contribuable. *
 
 5a *
 Art. 7a *
@@ -146,6 +169,11 @@ Obligation d’annoncer
 Les bureaux du registre foncier annoncent à l’Intendance cantonale des
 impôts chaque fait parvenu à leur connaissance pouvant donner matière à
 l’imposition d’un gain immobilier.
+
+661.521.1
+
+4
+
 2
 
 La personne contribuable est tenue d’annoncer à l’Intendance cantonale des
@@ -164,27 +192,19 @@ l’aliénateur ou l’aliénatrice peut déposer une déclaration sommaire du m
 présumé du gain immobilier.
 2
 
+La déclaration sommaire est obligatoire dans les cas suivants:
+
 a
 
-1)
-
-La déclaration sommaire est obligatoire dans les cas suivants:
-en cas de transfert de propriété assujetti à l’impôt sur le revenu (art. 21, al.
-4 LI) ou à l’impôt sur le bénéfice (art. 85, al. 4 LI),
-
-RSB 661.11
-
-4
-
-661.521.1
-
-en cas de transfert de propriété à titre gratuit au sens de l’article 131 LI 1),
+en cas de transfert de propriété assujetti à l’impôt sur le revenu (art. 21,
+al. 4 LI) ou à l’impôt sur le bénéfice (art. 85, al. 4 LI),
+b
+en cas de transfert de propriété à titre gratuit au sens de l’article 131 LI 2),
 l’acte de transfert devant être déposé simultanément.
 3
 Le dépôt de la déclaration sommaire ne dispense pas la personne
 contribuable de l’obligation de déposer sa déclaration d’impôt et les éventuels
 justificatifs visés à l’article 177, alinéa 2 LI.
-b
 
 6 Disposition finale
 Art. 8
@@ -195,7 +215,9 @@ La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier
 Berne, le 30 janvier 2002
 
 1)
+2)
 
+RSB 661.11
 RSB 661.11
 
 Au nom du Conseil-exécutif,
@@ -227,6 +249,11 @@ vigueur
 17.10.2007
 17.10.2007
 17.10.2007
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 01.01.2008
 01.01.2008
@@ -239,6 +266,11 @@ vigueur
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -260,6 +292,11 @@ Art. 7
 Titre 5a
 Art. 7a
 Art. 7b
+Art. 7
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
 
 première version
 modifié
@@ -278,6 +315,11 @@ titre modifié
 introduit
 introduit
 introduit
+titre modifié
+introduit
+introduit
+introduit
+introduit
 
 07-112
 07-112
@@ -290,10 +332,15 @@ introduit
 07-112
 07-112
 07-112
-
-6
+15-68
+15-68
+15-68
+15-68
+15-68
 
 661.521.1
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -323,6 +370,11 @@ Titre 4
 Art. 6
 Titre 5
 Art. 7
+Art. 7
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
 Titre 5a
 Art. 7a
 Art. 7b
@@ -341,6 +393,11 @@ modifié
 17.10.2007
 17.10.2007
 17.10.2007
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 17.10.2007
 17.10.2007
 17.10.2007
@@ -353,6 +410,11 @@ modifié
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -365,6 +427,11 @@ abrogé
 modifié
 introduit
 titre modifié
+titre modifié
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -377,6 +444,11 @@ introduit
 07-112
 07-112
 07-112
+15-68
+15-68
+15-68
+15-68
+15-68
 07-112
 07-112
 07-112
