@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111128/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/111144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le pilotage des finances et des prestations (OFP)
-du 03.12.2003 (état au 01.01.2015)
+du 03.12.2003 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 77 de la loi du 26 mars 2002 sur le pilotage des finances et des
@@ -58,9 +58,9 @@ RSB 620.0
 04-33
 2)
 
-2
-
 621.1
+
+2
 
 Art. 4
 Universalité et déclaration d'universalité
@@ -140,8 +140,8 @@ Compétence pour la tenue de la comptabilité
 1
 Les unités comptables établissent la comptabilité financière, la comptabilité
 analytique d’exploitation, le calcul des prestations, la comptabilité des
-immobilisations ainsi que le relevé des temps de travail et des prestations selon
-des directives uniformes.
+immobilisations ainsi que le relevé des temps de travail et des prestations
+selon des directives uniformes.
 2
 
 Les directives garantissent que les données définies par la Direction des
@@ -156,16 +156,16 @@ des comptes conforme aux règles comptables et garantir le respect des
 prescriptions légales.
 2
 
-Après consultation des Directions, de la Chancellerie d’Etat et du Contrôle des
-finances, l’Administration des finances peut édicter des instructions concernant
-le système de contrôle interne et ses composants, notamment pour la
-documentation des processus ainsi que pour la conservation et la destruction
-des livres généraux et auxiliaires, des pièces comptables et de la
+Après consultation des Directions, de la Chancellerie d’Etat et du Contrôle
+des finances, l’Administration des finances peut édicter des instructions
+concernant le système de contrôle interne et ses composants, notamment pour
+la documentation des processus ainsi que pour la conservation et la
+destruction des livres généraux et auxiliaires, des pièces comptables et de la
 correspondance.
 
-4
-
 621.1
+
+4
 
 Art. 13
 Création d’unités comptables
@@ -249,9 +249,9 @@ Art. 19
 Modifications du plan comptable général
 1
 Sur proposition de la Direction concernée ou de la Chancellerie d'Etat,
-l'Administration des finances autorise les modifications des groupes de comptes
-et l'ouverture de nouveaux comptes pour autant qu’elles soient nécessaires du
-point de vue cantonal.
+l'Administration des finances autorise les modifications des groupes de
+comptes et l'ouverture de nouveaux comptes pour autant qu’elles soient
+nécessaires du point de vue cantonal.
 Art. 20
 Imputations internes et facturation des prestations *
 1
@@ -281,9 +281,9 @@ manière uniforme sur la base du catalogue cantonal des prestations. *
 
 Les imputations assorties de flux monétaires ne sont pas autorisées. *
 
-6
-
 621.1
+
+6
 
 7
 
@@ -306,11 +306,11 @@ subventions redistribuées, les attributions aux financements spéciaux et les
 imputations internes.
 3
 
-Les revenus regroupent les impôts, les recettes provenant des droits régaliens
-et des concessions, les revenus des biens, les contributions, les parts à des
-recettes et contributions sans affectation, les remboursements de collectivités
-publiques, les subventions acquises, les subventions à redistribuer, les
-prélèvements sur les financements spéciaux et les imputations internes.
+Les revenus regroupent les impôts, les recettes provenant des droits
+régaliens et des concessions, les revenus des biens, les contributions, les
+parts à des recettes et contributions sans affectation, les remboursements de
+collectivités publiques, les subventions acquises, les subventions à redistribuer,
+les prélèvements sur les financements spéciaux et les imputations internes.
 Art. 22
 Provisions: principe
 1
@@ -354,9 +354,9 @@ Toute valeur résiduelle inférieure à 500 francs est amortie à un franc.
 
 3
 
-Le patrimoine administratif des financements spéciaux (art. 14 LFP) est amorti
-à 100 pour cent pendant l'année en cours, tant que le financement spécial
-dispose du capital nécessaire.
+Le patrimoine administratif des financements spéciaux (art. 14 LFP) est
+amorti à 100 pour cent pendant l'année en cours, tant que le financement
+spécial dispose du capital nécessaire.
 Art. 26
 Amortissements non planifiés
 1
@@ -376,9 +376,9 @@ qu’accorde la Banque Cantonale Bernoise sur les comptes courants au 1 er
 janvier et au 1er juillet de l’année en cours, augmenté d’un quart de pour-cent. *
 3
 
-Le service compétent de la Direction des finances peut convenir de rémunérer
-des fonds de tiers, des legs et des fondations non autonomes à des taux
-d'intérêt conformes au marché. *
+Le service compétent de la Direction des finances peut convenir de
+rémunérer des fonds de tiers, des legs et des fondations non autonomes à des
+taux d'intérêt conformes au marché. *
 
 1.2.2.2 Compte des investissements
 Art. 28
@@ -391,9 +391,9 @@ concernant la création ou la liquidation de biens du patrimoine administratif.
 
 RSB 620.0
 
-8
-
 621.1
+
+8
 
 Art. 29
 Dépenses d'investissement
@@ -412,7 +412,7 @@ permettant de l'étendre ou de la prolonger considérablement, que ce soit
 qualitativement ou quantitativement,
 les prestations propres pour la création de biens du patrimoine
 administratif,
-transferts du patrimoine financier au patrimoine administratif,
+les transferts du patrimoine financier au patrimoine administratif,
 le versement de subventions d’investissement à la création ou à
 l'amélioration de biens du patrimoine administratif,
 l'allocation de prêts et l'achat de participations dans le cadre de
@@ -503,16 +503,16 @@ lorsqu’il est probable que les différentes factures de livraisons et de prest
 excèdent un montant de 1000 francs.
 3
 
-La constitution d’actifs et de passifs transitoires est soumise à l’autorisation de
-l’Administration des finances à partir de 100'000 francs par événement.
+La constitution d’actifs et de passifs transitoires est soumise à l’autorisation
+de l’Administration des finances à partir de 100'000 francs par événement.
 4
 
 L’Administration des finances peut prescrire ou autoriser des exceptions aux
 alinéas 2 et 3.
 
-10
-
 621.1
+
+10
 
 1.2.4 Tableau de financement
 Art. 36
@@ -557,9 +557,8 @@ Le Grand Conseil fixe le cadre du nouvel endettement conformément à
 l’article 76, lettre d de la Constitution cantonale1) dans des arrêtés distincts.
 2
 
-Le Conseil-exécutif décide d’emprunter des ressources financières dans le
-cadre du nouvel endettement arrêté par le Grand Conseil et en fixe les
-conditions.
+…*
+
 3
 
 L’Administration des finances est chargée de l’exécution.
@@ -570,7 +569,11 @@ Attribution
 1
 Les financements spéciaux au sens de l’article 14 LFP 2) font partie intégrante
 de la comptabilité et des finances cantonales.
+2
 
+Les financements spéciaux sont attribués de manière fixe à une unité
+comptable. Chaque financement spécial doit être présenté au moyen d’un
+segment propre.
 1)
 2)
 
@@ -581,11 +584,6 @@ RSB 620.0
 
 621.1
 
-2
-
-Les financements spéciaux sont attribués de manière fixe à une unité
-comptable. Chaque financement spécial doit être présenté au moyen d’un
-segment propre.
 Art. 42
 Versements et prélèvements
 1
@@ -599,8 +597,8 @@ Avances
 1
 Les avances sur le compte de fonctionnement prévues à l’article 14, alinéa 4
 LFP1) doivent être remboursées à l’aide des excédents de revenus futurs des
-tâches faisant l’objet du financement spécial, dans un délai maximal de huit ans
-après leur première inscription au bilan.
+tâches faisant l’objet du financement spécial, dans un délai maximal de huit
+ans après leur première inscription au bilan.
 Art. 44
 Frais de gestion
 1
@@ -624,6 +622,11 @@ Stocks
 1
 Tous les stocks sont évalués au maximum à leur coût d’acquisition ou de
 production, ou au prix du marché s’il est inférieur.
+Art. 48
+Biens agricoles et cheptel
+1
+Les biens agricoles et le cheptel sont évalués conformément aux directives
+habituelles dans la branche.
 
 1)
 2)
@@ -631,15 +634,10 @@ production, ou au prix du marché s’il est inférieur.
 RSB 620.0
 RSB 620.0
 
-12
-
 621.1
 
-Art. 48
-Biens agricoles et cheptel
-1
-Les biens agricoles et le cheptel sont évalués conformément aux directives
-habituelles dans la branche.
+12
+
 Art. 49
 Titres et participations
 1
@@ -648,10 +646,10 @@ d’acquisition, ou bien au cours ou à la valeur du marché s’ils sont infér
 2
 
 Lorsque des actifs sont transférés à des personnes morales de droit public ou
-privé et que le canton y conserve une participation, celle-ci ne doit pas, en règle
-générale, être évaluée à un montant excédant l’ancienne valeur comptable des
-actifs. Toute évaluation supérieure à cette valeur donne lieu à une rectification
-correspondante dans les comptes annuels.
+privé et que le canton y conserve une participation, celle-ci ne doit pas, en
+règle générale, être évaluée à un montant excédant l’ancienne valeur
+comptable des actifs. Toute évaluation supérieure à cette valeur donne lieu à
+une rectification correspondante dans les comptes annuels.
 Art. 50
 Prêts
 1
@@ -674,8 +672,8 @@ du paiement.
 Art. 54
 Biens-fonds
 1
-Dans le patrimoine financier, les biens-fonds bâtis sont évalués au maximum à
-leur valeur officielle, et les biens-fonds non bâtis au maximum à leur valeur
+Dans le patrimoine financier, les biens-fonds bâtis sont évalués au maximum
+à leur valeur officielle, et les biens-fonds non bâtis au maximum à leur valeur
 d’acquisition.
 2
 
@@ -698,8 +696,8 @@ Art. 57
 Activation des prestations propres
 1
 Les immobilisations corporelles créées par le canton sont inscrites à l’actif
-lorsqu’il est possible d’enregistrer et de mesurer individuellement leurs coûts de
-fabrication et lorsque leur durée d’utilisation escomptée excède une période
+lorsqu’il est possible d’enregistrer et de mesurer individuellement leurs coûts
+de fabrication et lorsque leur durée d’utilisation escomptée excède une période
 comptable.
 2
 
@@ -717,8 +715,8 @@ l’évaluation des actifs.
 Art. 59
 Seuil d’inventaire
 1
-Toutes les immobilisations dont la valeur d’acquisition s’élève au moins à 5000
-francs sont inventoriées.
+Toutes les immobilisations dont la valeur d’acquisition s’élève au moins à
+5000 francs sont inventoriées.
 Art. 60
 Stocks
 1
@@ -745,9 +743,9 @@ Instructions
 La Direction des finances peut édicter des instructions complémentaires sur
 l’inventaire.
 
-14
-
 621.1
+
+14
 
 1.2.8 Protection du patrimoine
 Art. 64
@@ -867,9 +865,9 @@ prêts,
 biens d’investissement (sauf biens-fonds),
 subventions d’investissement.
 
-16
-
 621.1
+
+16
 
 Art. 75
 Débiteurs
@@ -908,8 +906,8 @@ la valeur incorporelle est identifiable,
 la valeur incorporelle génère pour le canton des avantages quantifiables
 sur plusieurs années,
 c
-les dépenses afférentes à la création de la valeur incorporelle peuvent être
-enregistrées et mesurées séparément, et
+les dépenses afférentes à la création de la valeur incorporelle peuvent
+être enregistrées et mesurées séparément, et
 d
 il est probable que les moyens nécessaires à la création et à la
 commercialisation ou à l’utilisation propre de la valeur incorporelle sont
@@ -925,8 +923,8 @@ d’acquisition ou de fabrication.
 1.3.5 Conciliation des opérations financières
 Art. 80
 1
-La conciliation des opérations financières permet d’établir les écarts d’une part
-entre le compte de fonctionnement et le compte de résultats et d’autre part
+La conciliation des opérations financières permet d’établir les écarts d’une
+part entre le compte de fonctionnement et le compte de résultats et d’autre part
 entre le bilan et le bilan d’exploitation. Elle est réalisée par les unités
 comptables.
 2
@@ -972,13 +970,13 @@ analytique d’exploitation,
 les différences d’amortissement entre comptabilité financière et
 comptabilité analytique d’exploitation,
 les différences d’amortissement des financements spéciaux,
-les postes d’actifs et de passifs des comptes spéciaux sans la comptabilité
-analytique d’exploitation,
+les postes d’actifs et de passifs des comptes spéciaux sans la
+comptabilité analytique d’exploitation,
 les éventuelles différences provenant des comptes spéciaux.
 
-18
-
 621.1
+
+18
 
 1.3.6 Calcul des coûts et des rentrées financières
 Art. 81
@@ -1012,9 +1010,9 @@ Art. 84
 Coûts et rentrées financières primaires
 1
 Les coûts et les rentrées financières primaires sont les coûts et les rentrées
-financières générés par les flux de valeurs de biens et de services extérieurs au
-champ d’application de la LFP. Ils sont alloués à des centres de coûts ou à des
-unités d’imputation.
+financières générés par les flux de valeurs de biens et de services extérieurs
+au champ d’application de la LFP. Ils sont alloués à des centres de coûts ou à
+des unités d’imputation.
 2
 
 Ils sont repris du compte de fonctionnement dans le calcul des charges par
@@ -1058,10 +1056,10 @@ de son usure technique ou économique sur une durée d’utilisation prévue ou
 usuelle.
 2
 
-L’amortissement standard d’une immobilisation est toujours réalisé de manière
-linéaire, depuis l’activation jusqu’à la fin de la durée d’utilisation prévue.
-L’Administration des finances fixe la durée d’utilisation pour chaque classe
-d’immobilisations.
+L’amortissement standard d’une immobilisation est toujours réalisé de
+manière linéaire, depuis l’activation jusqu’à la fin de la durée d’utilisation
+prévue. L’Administration des finances fixe la durée d’utilisation pour chaque
+classe d’immobilisations.
 3
 
 L’amortissement standard des immobilisations en cours de construction ne
@@ -1077,9 +1075,9 @@ sur la durée d’utilisation prolongée.
 Les bénéfices de réévaluation doivent figurer en tant que rentrées financières
 dans la marge contributive I.
 
-20
-
 621.1
+
+20
 
 Art. 88
 
@@ -1108,7 +1106,9 @@ attribués avec les coûts secondaires aux centres de coûts ou aux unités
 d’imputation bénéficiaires des prestations au moyen d’une facturation ou d’une
 répartition.
 Art. 91
-Affectation directe des rentrées financières aux unités d’imputation
+
+Affectation directe des rentrées financières aux unités
+d’imputation
 1
 Les rentrées financières sont directement affectées aux unités d’imputation.
 2
@@ -1127,17 +1127,17 @@ Structure des centres de coûts
 1
 La structure des centres de coûts doit refléter la structure de l’organisation de
 l’unité comptable.
+
+21
+
+621.1
+
 2
 
 Les centres de coûts peuvent être fixés de manière impérative par
 l'Administration des finances au niveau cantonal ou par les Directions, la
 Chancellerie d'Etat, les autorités judiciaires et le Ministère public dans leur
 domaine de compétence organisationnel. *
-
-21
-
-621.1
-
 Art. 94
 Facturation interne et répartition
 1
@@ -1184,23 +1184,23 @@ comptabilité financière.
 Les mandats activables inachevés sont décomptés en fin de période
 comptable dans le bilan d’exploitation, ainsi que dans le bilan si cela est
 pertinent pour la comptabilité financière.
+
+621.1
+
+22
+
 3
 
 Les mandats non activables (projets) doivent être imputés en fin d’exécution
 ou au plus tard en fin de période comptable aux centres de coûts ou aux unités
 d’imputation pour lesquels ils ont été exécutés.
-
-22
-
-621.1
-
 Art. 99
 Financements spéciaux
 1
 Les financements spéciaux sont tenus en règle générale comme des unités
 d’imputation. Les unités comptables peuvent, avec l’autorisation de
-l’Administration des finances, les gérer comme des centres principaux dans des
-cas motivés.
+l’Administration des finances, les gérer comme des centres principaux dans
+des cas motivés.
 
 1.3.6.3 Calcul des coûts par unité d’imputation
 Art. 100
@@ -1222,8 +1222,8 @@ des groupes de produits. *
 
 La structure du calcul des coûts par unité d'imputation comporte au minimum
 deux niveaux. Elle comprend obligatoirement les niveaux des produits et des
-groupes de produits, et éventuellement ceux des mandats, des sous-produits et
-autres niveaux de détail. *
+groupes de produits, et éventuellement ceux des mandats, des sous-produits
+et autres niveaux de détail. *
 4
 
 Toutes les unités d'imputation doivent être affectées de façon univoque à un
@@ -1253,9 +1253,9 @@ Le calcul des marges contributives doit être établi selon la structure figuran
 l’annexe 2 de la présente ordonnance.
 2
 
-Le solde du niveau de marge contributive III par groupe de produits est
+Le solde du niveau de marge contributive I par groupe de produits est
 pertinent en tant que paramètre de pilotage au sens de l’article 55, alinéa 1,
-lettre b LFP1).
+lettre b LFP1). *
 3
 
 L’Administration des finances définit l’affectation des coûts et des rentrées
@@ -1296,15 +1296,15 @@ Art. 106
 Subventions cantonales
 1
 Les subventions cantonales au sens de l’article 3 de la loi du 16 septembre
-1992 sur les subventions cantonales (LCSu)2) et leur remboursement éventuel
+1992 sur les subventions cantonales (LCSu) 2) et leur remboursement éventuel
 doivent être présentés au niveau de la marge contributive IV.
 2
 
 Les valeurs cadres des subventions cantonales au sens de l’article 62, alinéa
-4 LFP3) désignent les coûts et les rentrées financières de toutes les subventions
-cantonales par groupe de produits. Elles ne comprennent pas les coûts et les
-rentrées financières afférents à l’exploitation des subventions cantonales.
-
+4 LFP3) désignent les coûts et les rentrées financières de toutes les
+subventions cantonales par groupe de produits. Elles ne comprennent pas les
+coûts et les rentrées financières afférents à l’exploitation des subventions
+cantonales.
 1)
 2)
 3)
@@ -1313,17 +1313,17 @@ RSB 620.0
 RSB 641.1
 RSB 620.0
 
-24
-
 621.1
+
+24
 
 1.4 Comptabilité des immobilisations
 Art. 107
 Définition
 1
 La comptabilité des immobilisations enregistre les valeurs du patrimoine des
-immobilisations financières, corporelles et incorporelles conformément à l’article
-108.
+immobilisations financières, corporelles et incorporelles conformément à
+l’article 108.
 2
 
 Elle fournit les données de comptabilisation nécessaires (valeurs du bilan,
@@ -1370,9 +1370,10 @@ supplémentaires.
 3
 
 La classe d’immobilisations constitue le plus bas niveau de classification.
-Chaque classe d’immobilisations est affectée de manière univoque à un compte
-de bilan du plan comptable général au sens de l’article 18 (annexe 1), à
-l’exception des avoirs et engagements conditionnels conformément à l’alinéa 2.
+Chaque classe d’immobilisations est affectée de manière univoque à un
+compte de bilan du plan comptable général au sens de l’article 18 (annexe 1),
+à l’exception des avoirs et engagements conditionnels conformément à l’alinéa
+2.
 
 25
 
@@ -1435,13 +1436,13 @@ rémunératoires en matière d’impôts directs (OIMR) 2).
 RSB 620.0
 RSB 661.738.2
 
-26
+621.1
 3
 
 L’article 74 LFP3) s’applique aux émoluments.
 complémentaires de la législation spéciale sont réservées.
 
-621.1
+26
 Les
 
 dispositions
@@ -1485,12 +1486,12 @@ l'accord de la Direction compétente, de la Chancellerie d'Etat, des autorités
 judiciaires ou du Ministère public. *
 2
 
-Les coûts afférents à l’organisme qui gère les cartes de crédit ou de débit sont
-supportés par l’unité comptable.
+Les coûts afférents à l’organisme qui gère les cartes de crédit ou de débit
+sont supportés par l’unité comptable.
 3
 
-Seule l’Administration des finances est compétente pour conclure des contrats
-avec des organismes gérant les cartes de crédit ou de débit.
+Seule l’Administration des finances est compétente pour conclure des
+contrats avec des organismes gérant les cartes de crédit ou de débit.
 
 3)
 
@@ -1550,9 +1551,9 @@ Trésorerie
 L’Administration des finances veille à ce que la capacité de paiement du
 canton soit constante.
 
-28
-
 621.1
+
+28
 
 Art. 126
 Instructions
@@ -1566,8 +1567,8 @@ Legs et fondations non autonomes
 La prise en charge des legs et fondations non autonomes incombe
 a*
 
-au Conseil-exécutif ou à la Direction de la magistrature, pour autant que la
-libéralité soit supérieure à 200'000 francs ou que le canton doive
+au Conseil-exécutif ou à la Direction de la magistrature, pour autant que
+la libéralité soit supérieure à 200'000 francs ou que le canton doive
 contracter des engagements suite à la prise en charge ou à l'acceptation
 de telles libéralités,
 b * à la Direction compétente à raison de la matière, à la Chancellerie d'Etat,
@@ -1599,10 +1600,10 @@ c
 d
 
 La demande au Conseil-exécutif comprend
-un exposé exhaustif des raisons matérielles motivant la tenue d’un compte
-spécial,
-le concept spécialisé et le concept du système nécessaires pour le compte
-spécial,
+un exposé exhaustif des raisons matérielles motivant la tenue d’un
+compte spécial,
+le concept spécialisé et le concept du système nécessaires pour le
+compte spécial,
 un programme d’exécution permettant une mise en place impeccable,
 la présentation des coûts supplémentaires liés à la mise en place et à
 l’exploitation du compte spécial,
@@ -1618,16 +1619,16 @@ finances,
 f
 un projet d’ordonnance conformément à l’article 36, alinéa 2 LFP 1).
 3
-La Direction des finances peut édicter des instructions complémentaires sur la
-tenue des comptes spéciaux.
+La Direction des finances peut édicter des instructions complémentaires sur
+la tenue des comptes spéciaux.
 
 1.7 Calcul des prestations
 Art. 129
 Définition
 1
 Le calcul des prestations inclut de manière systématique l’ensemble des
-prestations fournies par le canton ainsi que leurs caractéristiques qualitatives et
-quantitatives.
+prestations fournies par le canton ainsi que leurs caractéristiques qualitatives
+et quantitatives.
 2
 
 Avec le calcul des coûts et des rentrées financières défini à l’article 81, il
@@ -1645,17 +1646,16 @@ a
 b
 c
 d
-e
+e*
+f
+g
 
 son nom,
 sa description,
 ses bases juridiques,
 les bénéficiaires de la prestation,
-les objectifs de prestation et les indicateurs correspondants comprenant
-les valeurs cibles et effectives,
-f
+des informations sur les prestations,
 les coûts, les rentrées financières et le solde,
-g
 le volume des prestations (indications sur la quantité, le nombre ou le
 nombre de pièces d’un produit).
 3
@@ -1666,23 +1666,21 @@ Art. 131
 Sous-produit
 1
 Les unités comptables peuvent subdiviser les produits en sous-produits.
-
-1)
-
-RSB 620.0
-
-30
-
-621.1
-
 2
 
 Les sous-produits comprennent uniquement les éléments obligatoires
 suivants:
 a
-b
+1)
 
 nom,
+RSB 620.0
+
+621.1
+b
+
+30
+
 coûts, rentrées financières et solde.
 
 Art. 132
@@ -1709,59 +1707,51 @@ adéquation des niveaux technique et politique.
 2
 Un groupe de produits est déterminé par les éléments suivants:
 a
-b
-c
-d
-e
-
 son nom,
+b
 sa description,
+c
 ses bases juridiques,
+d
 les bénéficiaires de la prestation,
-les objectifs d’effet et les indicateurs correspondants comprenant les
-valeurs cibles et les valeurs effectives,
-f
-les objectifs de prestation et les indicateurs correspondants comprenant
-les valeurs cibles et les valeurs effectives,
+e * des informations sur les prestations,
+f* …
 g
 les coûts, les rentrées financières et le solde.
 3
-Il n’est pas impératif de définir des objectifs d’effet pour les groupes de
-produits qui comprennent uniquement des tâches transversales et des tâches
-d’état-major ne visant aucun effet externe, ni pour ceux qui comprennent
-uniquement des prestations relatives à la procédure et à la juridiction
-administrative internes à l’administration.
+…*
 4
 
 Les éléments d’un groupe de produits qui sont définis lors du processus de
 planification peuvent être modifiés uniquement lors du processus de
 planification suivant.
-1)
-
-RSB 620.0
-
-31
-
-621.1
-
 Art. 134
 Contrats de prestations
 1
-Les contrats de prestations au sens de l’article 22 LOCA 1) décrivent les
+Les contrats de prestations au sens de l’article 22 LOCA 2) décrivent les
 prestations qu’un office ou une unité comptable doit fournir sur mandat de la
 Direction ou de la Chancellerie d’Etat durant une période déterminée, les
 moyens disponibles à cet effet et les consignes à respecter.
 2
 
-Ils comprennent notamment les éléments suivants:
-
 a
 b
+1)
+2)
+
+Ils comprennent notamment les éléments suivants:
+les parties au contrat et l’objet de celui-ci,
+la durée de validité,
+RSB 620.0
+RSB 152.01
+
+31
+
+621.1
+
 c
 d
 
-les parties au contrat et l’objet de celui-ci,
-la durée de validité,
 les tâches incombant à l’office ou à l’unité comptable,
 les objectifs supérieurs et les priorités stratégiques pour la période du
 contrat,
@@ -1779,8 +1769,8 @@ par législature.
 Art. 135
 Instructions
 1
-La Direction des finances peut édicter des instructions complémentaires sur le
-calcul des prestations.
+La Direction des finances peut édicter des instructions complémentaires sur
+le calcul des prestations.
 
 2 Dépenses, autorisations de dépenses
 2.1 Généralités
@@ -1795,17 +1785,7 @@ Bases juridiques
 1
 Les Directions et la Chancellerie d’Etat vérifient pour tout engagement ou
 dépense relevant de leur domaine de compétences l'existence de bases
-juridiques suffisantes au sens de l'article 44 LFP2).
-1)
-2)
-
-RSB 152.01
-RSB 620.0
-
-32
-
-621.1
-
+juridiques suffisantes au sens de l'article 44 LFP1).
 2
 
 Les dépenses importantes et les dépenses nouvelles périodiques requièrent
@@ -1815,11 +1795,22 @@ Accord de la Direction des finances
 1
 L’accord de la Direction des finances est requis dans les cas suivants:
 a
-propositions au Conseil-exécutif qui concernent les finances du canton,
 b
+c*
+1)
+
+propositions au Conseil-exécutif qui concernent les finances du canton,
 réponses à des mandats ou motions pouvant entraîner des dépenses,
-c* …
+…
+
+RSB 620.0
+
+621.1
+
+32
+
 2
+
 Si les Directions concernées ou la Chancellerie d'Etat ne parviennent pas à
 s'entendre avec la Direction des finances, le Conseil-exécutif tranche.
 3
@@ -1865,13 +1856,7 @@ les comptes à débiter,
 les exercices comptables concernés,
 une présentation aussi exhaustive que possible des éventuels coûts
 induits au sens de l’article 145.
-
-33
-
-621.1
-
 2
-
 Elle doit en outre indiquer si la dépense et ses éventuels coûts induits sont
 couverts par un crédit budgétaire, un crédit supplémentaire ou un report de
 crédit, et s’ils sont inscrits dans le plan financier.
@@ -1880,6 +1865,14 @@ crédit, et s’ils sont inscrits dans le plan financier.
 Le rapport relatif à une autorisation de dépenses du Grand Conseil obéit aux
 consignes prescrites à l'article 68 du règlement du 4 juin 2013 sur le Grand
 Conseil (RGC)1). *
+1)
+
+RSB 151.211
+
+33
+
+621.1
+
 Art. 140
 Exceptions
 1
@@ -1893,15 +1886,15 @@ d
 dépenses d’un montant inférieur ou égal à 10'000 francs,
 salaires et prestations sociales,
 redevances et émoluments prescrits par la législation,
-factures de téléphone (excepté les frais d’installations téléphoniques et les
-paiements d’émoluments) et d’affranchissement,
+factures de téléphone (excepté les frais d’installations téléphoniques et
+les paiements d’émoluments) et d’affranchissement,
 e * émoluments et frais d'établissements financiers ainsi que coût du
 financement,
 f
 factures d’eau et d’électricité,
 g
 paiements résultant de jugements d’autorités judiciaires indépendantes de
-l’administration au sens de l’article 97 ConstC2),
+l’administration au sens de l’article 97 ConstC1),
 h
 remboursements de capitaux et paiement d’intérêts,
 i * imputations internes et facturation de prestations au sens de l’article 20.
@@ -1920,17 +1913,6 @@ connu.
 
 Une réserve clairement déclarée est incluse dans le calcul des coûts pour
 parer à tout imprévu.
-
-1)
-2)
-
-RSB 151.211
-RSB 101.1
-
-34
-
-621.1
-
 Art. 142
 Principe du montant net
 1
@@ -1943,9 +1925,19 @@ Sont réputées promises de manière contraignante les contributions qui
 peuvent être déterminées de manière suffisante et définitive également en ce
 qui concerne leur montant, sur la base notamment
 a
-b
+
+1)
 
 de dispositions du droit fédéral, cantonal ou communal,
+
+RSB 101.1
+
+621.1
+
+34
+
+b
+
 de décisions ou d’autres promesses écrites de la Confédération, de
 cantons ou de communes,
 c
@@ -1989,15 +1981,6 @@ Les frais d’études préalables et de mise au concours font également l’obj
 d’une autorisation de dépenses distincte. Ils ne sont pas pris en compte pour
 déterminer l’organe compétent financièrement pour accorder le crédit de
 réalisation proprement dit.
-
-1)
-
-RSB 620.0
-
-35
-
-621.1
-
 Art. 144
 Coûts d’étude de projet
 1
@@ -2015,15 +1998,23 @@ Coûts induits
 Les coûts induits sont les frais supplémentaires qui seront occasionnés à
 l’avenir par la réalisation d’un projet, en particulier les nouveaux frais ou les
 frais plus élevés de personnel, d'entretien ou de fonctionnement.
+1)
+
+RSB 620.0
+
+35
+
+621.1
+
 2
 
 Pour les projets de rénovation ou d'agrandissement, les coûts induits sont les
 frais supplémentaires qui résultent de la rénovation ou de l'agrandissement.
 3
 
-Les coûts induits font l’objet d’une autorisation distincte. Ils ne sont pas pris en
-compte pour déterminer la compétence en matière d’autorisation de dépenses,
-mais doivent figurer dans l’autorisation de dépenses.
+Les coûts induits font l’objet d’une autorisation distincte. Ils ne sont pas pris
+en compte pour déterminer la compétence en matière d’autorisation de
+dépenses, mais doivent figurer dans l’autorisation de dépenses.
 
 2.2 Types de dépenses et d'autorisations de dépenses
 Art. 146
@@ -2040,23 +2031,14 @@ Elles sont autorisées pour un ou plusieurs exercices comptables.
 Art. 147
 Différents types de dépenses
 1
-Si un projet comprend à la fois des dépenses nouvelles au sens de l'article 48,
-alinéa 1 LFP et des dépenses liées au sens de l'article 48, alinéa 2 LFP, il faut
-en distinguer les montants. *
+Si un projet comprend à la fois des dépenses nouvelles au sens de l'article
+48, alinéa 1 LFP et des dépenses liées au sens de l'article 48, alinéa 2 LFP, il
+faut en distinguer les montants. *
 2
 
 Le montant des dépenses nouvelles détermine l’organe compétent en matière
 d’autorisation de dépenses, pour autant que le montant des dépenses liées ne
 justifie pas la compétence d’un organe supérieur.
-
-1)
-
-RSB 620.0
-
-36
-
-621.1
-
 3
 
 Si un projet comprend à la fois des dépenses uniques au sens de l'article 46
@@ -2074,11 +2056,18 @@ Art. 149
 Crédit-cadre
 1
 Le crédit-cadre est libéré avec les arrêtés d’exécution.
+
+1)
+
+RSB 620.0
+
+621.1
 2
 
 La libération incombe au service
 correspondant (art. 53, al. 2, lit. a LFP1)).
 
+36
 mentionné
 
 dans
@@ -2116,15 +2105,6 @@ Si l'autorisation de dépenses contient une clause d'indexation des prix ou des
 taux de change, il n'est pas nécessaire d'obtenir un crédit complémentaire pour
 les dépenses additionnelles liées au renchérissement ou aux fluctuations des
 taux de change.
-1)
-2)
-
-RSB 620.0
-RSB 620.0
-
-37
-
-621.1
 
 2.3 Compétences en matière d'autorisation de dépenses
 Art. 152
@@ -2143,11 +2123,23 @@ dépense liée périodique inférieure ou égale à 200'000 francs.
 2
 La Direction de la magistrature, les autorités judiciaires et le Ministère public
 autorisent les dépenses selon l'article 18 de la loi du 11 juin 2009 sur
-l'organisation des autorités judiciaires et du Ministère public (LOJM)1). *
+l'organisation des autorités judiciaires et du Ministère public (LOJM)3). *
+1)
+2)
+3)
+
+RSB 620.0
+RSB 620.0
+RSB 161.1
+
+37
+
+621.1
+
 3
 
 Le Contrôle des finances autorise les dépenses selon l'article 8, alinéa 2 de la
-loi du 1er décembre 1999 sur le Contrôle des finances (LCCF) 2). *
+loi du 1er décembre 1999 sur le Contrôle des finances (LCCF) 1). *
 4
 
 L'annexe 3 fournit une vue d'ensemble des compétences en matière
@@ -2171,24 +2163,13 @@ de compétences en matière d'autorisation de dépenses.
 Le Conseil-exécutif, les Directions ou la Chancellerie d'Etat peuvent limiter les
 compétences en matière d'autorisation de dépenses d'un organe qui leur est
 subordonné ou les lui retirer.
-
-1)
-2)
-
-RSB 161.1
-RSB 622.1
-
-38
-
-621.1
-
 Art. 154
 Autorisations de dépenses au sens de l’article 48, alinéa 3 LFP
 1
 La Chancellerie d’Etat transmet pour information à la Commission des
 finances du Grand Conseil, au Contrôle des finances et à la Direction des
 finances les autorisations de dépenses du Conseil-exécutif concernant des
-dépenses liées au sens de l’article 48, alinéa 3 LFP3).
+dépenses liées au sens de l’article 48, alinéa 3 LFP2).
 Art. 154a * Durée de validité des autorisations de dépenses
 1
 Les autorisations de dépenses concernant des dépenses périodiques sont
@@ -2200,13 +2181,23 @@ plus longue, les autorisations de dépenses concernant des dépenses
 périodiques sont en général valables pour une durée de cinq ans, au maximum
 de dix ans.
 
+1)
+2)
+
+RSB 622.1
+RSB 620.0
+
+621.1
+
+38
+
 2.4 Contrôle des crédits d'engagement
 Art. 155
 Définition
 1
 Le contrôle des crédits d'engagement fournit des éclaircissements sur l'état
-des crédits autorisés, leur répartition prévue par année et leur utilisation par des
-paiements.
+des crédits autorisés, leur répartition prévue par année et leur utilisation par
+des paiements.
 Art. 156
 Compétence
 1
@@ -2229,17 +2220,8 @@ ou par le peuple sont présentés en chiffres bruts dans le rapport de gestion.
 
 L’arrêté de compte est approuvé par la Direction compétente ou la
 Chancellerie d’Etat, ou par l’unité administrative compétente qui lui est
-subordonnée en cas de délégation de compétences en matière de dépenses au
-sens de l’article 153, alinéa 1.
-
-3)
-
-RSB 620.0
-
-39
-
-621.1
-
+subordonnée en cas de délégation de compétences en matière de dépenses
+au sens de l’article 153, alinéa 1.
 5
 
 Les arrêtés de compte concernant des constructions subventionnées par le
@@ -2255,11 +2237,20 @@ Spécialité temporelle
 Tout crédit budgétaire qui n'a pas été utilisé pendant l'exercice comptable est
 périmé à la fin de celui-ci, sauf si le report du crédit a été approuvé
 conformément à l'article 56 LFP1).
+
+1)
+
+RSB 620.0
+
+39
+
+621.1
+
 Art. 159
 Report de crédit
 1
 Les Directions et la Chancellerie d’Etat soumettent chaque année au Conseilexécutif une demande groupée de reports de crédit au sens de l’article 56
-LFP2). Les reports de crédits doivent être présentés et motivés pour chaque
+LFP1). Les reports de crédits doivent être présentés et motivés pour chaque
 projet.
 2
 
@@ -2286,22 +2277,12 @@ relevant du domaine de compétence du Conseil-exécutif ou des unités
 administratives qui lui sont subordonnées, l'autorisation de dépenses est
 accordée sous réserve de l'approbation du crédit supplémentaire par le Grand
 Conseil.
-1)
-2)
-
-RSB 620.0
-RSB 620.0
-
-40
-
-621.1
-
 3
 
 Les engagements entraînant le dépassement des crédits budgétaires ne
 peuvent pas être pris avant que le Grand Conseil ait autorisé le crédit
 supplémentaire correspondant. Les engagements impossibles à différer au
-sens de l’article 58 LFP3) sont réservés. Le rapport concernant le crédit
+sens de l’article 58 LFP2) sont réservés. Le rapport concernant le crédit
 supplémentaire doit indiquer les raisons pour lesquelles l'engagement était
 impossible à différer.
 4
@@ -2312,6 +2293,15 @@ compensation est possible et les suites de celle-ci. L'exposé contient en
 particulier les raisons pour lesquelles des fonds non utilisés dans un groupe de
 produits sont disponibles ou les prestations supprimées du fait de la
 compensation. *
+1)
+2)
+
+RSB 620.0
+RSB 620.0
+
+621.1
+
+40
 
 2.6 Système de contrôle interne pour la vérification, la comptabilisation
 et le règlement des factures
@@ -2325,16 +2315,16 @@ b
 c
 d
 e
-f
-g
+f*
+g*
 
 identification et enregistrement des factures,
 vérification des prestations,
 vérification des factures,
 vérification de la comptabilisation,
 libération de la proposition de règlement par l’unité comptable,
-proposition de règlement par la Trésorerie,
-signature du mandat de paiement.
+libération de la proposition de règlement par la Trésorerie,
+libération du service de banque en ligne (e-banking) par la Trésorerie.
 
 Art. 162
 Vérification des prestations
@@ -2350,14 +2340,6 @@ suppléments ou rabais éventuels.
 Pour les paiements ne comportant pas de contre-prestation (p. ex. les
 subventions), l'examen matériel est effectué à partir des bases légales ou de
 l'autorisation de dépenses et, le cas échéant, des arrêtés de compte.
-3)
-
-RSB 620.0
-
-41
-
-621.1
-
 Art. 163
 Vérification des factures
 1
@@ -2379,14 +2361,20 @@ a
 
 respect des directives pour la mise en compte et des règles de
 comptabilisation,
+
+41
+
+621.1
+
 b
+
 concordance des montants avec ceux figurant sur l’original de la pièce
 comptable,
 c
 compétence en matière d’autorisation de dépenses,
 d
-désignation du créancier avec le nom du destinataire du paiement selon la
-facture,
+désignation du créancier avec le nom du destinataire du paiement selon
+la facture,
 e
 exécution et visa des contrôles de l’exactitude matérielle, formelle et
 numérique.
@@ -2410,11 +2398,6 @@ Libération de la proposition de règlement
 Une personne désignée par l’unité comptable effectue un contrôle de
 plausibilité des postes de la proposition de règlement et libère celle-ci afin que
 l’Administration des finances puisse l’exécuter.
-
-42
-
-621.1
-
 Art. 166
 Visa
 1
@@ -2433,12 +2416,17 @@ La vérification des factures au sens de l’article 163 peut être confiée aux
 personnes chargées de tenir la comptabilité financière.
 3
 
-La personne chargée de vérifier la comptabilisation ne peut pas traiter la pièce
-comptable aux autres étapes de la procédure prévue à l’article 161.
+La personne chargée de vérifier la comptabilisation ne peut pas traiter la
+pièce comptable aux autres étapes de la procédure prévue à l’article 161.
 4
 
 Après toute modification des coordonnées de règlement d'une pièce
 comptable validée, le système procède à une nouvelle vérification du SCI. *
+
+621.1
+
+42
+
 5
 
 Les Directions et la Chancellerie d’Etat peuvent, d’entente avec le Contrôle
@@ -2465,11 +2453,6 @@ Direction des procédures
 1
 La Direction des finances dirige les procédures d'élaboration du budget, du
 plan intégré «mission-financement» et du rapport de gestion. *
-
-43
-
-621.1
-
 2
 
 Elle édicte les instructions correspondantes et vérifie que les résultats sont
@@ -2491,11 +2474,16 @@ personnel et les investissements nécessaires.
 
 Elles élaborent le budget et le plan intégré «mission-financement»
 conformément aux consignes du Conseil-exécutif.
+
+43
+
+621.1
+
 3
 
 La Direction des finances contrôle la plausibilité des résultats de la
-planification des Directions, de la Chancellerie d'Etat, des autorités judiciaires et
-du Ministère public, vérifie que les consignes sont respectées et soumet au
+planification des Directions, de la Chancellerie d'Etat, des autorités judiciaires
+et du Ministère public, vérifie que les consignes sont respectées et soumet au
 Conseil-exécutif une proposition pour corriger les écarts constatés,
 accompagnée des prises de position précédemment recueillies auprès des
 Directions, de la Chancellerie d'Etat, des autorités judiciaires et du Ministère
@@ -2513,11 +2501,6 @@ résultat de la procédure de planification et rapport sur les différents
 domaines.
 2
 Les autres subdivisions sont arrêtées par la Direction des finances.
-
-44
-
-621.1
-
 Art. 173
 
 Commentaires dans le budget, le plan intégré «missionfinancement» et le rapport de gestion
@@ -2541,6 +2524,15 @@ Les Directions, la Chancellerie d'Etat, les autorités judiciaires et le Minist�
 public sont compétents pour les commentaires concernant leur domaine. Les
 commentaires relatifs aux domaines supérieurs incombent à la Direction des
 finances. *
+
+1)
+
+RSB 620.0
+
+621.1
+
+44
+
 Art. 174
 Adoption du budget et du plan intégré «mission-financement»
 1
@@ -2568,17 +2560,9 @@ Préparation du processus de clôture
 1
 Le Conseil-exécutif charge les Directions, la Chancellerie d'Etat, les autorités
 judiciaires et le Ministère public d'élaborer les parties du rapport de gestion
-relevant de leur domaine de compétence. Il définit en outre les informations que
-doivent fournir des institutions qui sont présentées dans le rapport de gestion
-mais qui ne font pas partie de l'administration cantonale. *
-1)
-
-RSB 620.0
-
-45
-
-621.1
-
+relevant de leur domaine de compétence. Il définit en outre les informations
+que doivent fournir des institutions qui sont présentées dans le rapport de
+gestion mais qui ne font pas partie de l'administration cantonale. *
 Art. 179
 Elaboration du rapport de gestion
 1
@@ -2607,6 +2591,10 @@ même structure que dans le budget et le plan intégré «mission-financement»
 
 Le rapport de gestion contient en outre une annexe aux comptes annuels.
 
+45
+
+621.1
+
 Art. 181
 Approbation du rapport de gestion
 1
@@ -2631,10 +2619,6 @@ Controlling des Directions, de la Chancellerie d’Etat et des offices
 1
 Les Directions, la Chancellerie d’Etat, les offices et les unités comptables ont
 l’obligation d’harmoniser leur controlling avec celui du Conseil-exécutif.
-
-46
-
-621.1
 
 3.6 Antenne
 Art. 185
@@ -2661,45 +2645,38 @@ Chancellerie d’Etat ainsi que devant le Conseil-exécutif.
 
 L’antenne informe l’auteur ou l’auteure de la requête du traitement réservé à
 celle-ci.
+1)
+
+RSB 152.01
+
+621.1
+
+46
+
 3
 
-L’antenne rend annuellement compte de ses activités dans le cadre du rapport
-de gestion conformément à l’article 63 LFP2).
+L’antenne rend annuellement compte de ses activités dans le cadre du
+rapport de gestion conformément à l’article 63 LFP 1).
 
 3.7 Assurance-qualité
 Art. 187
 Contenu de l’assurance-qualité
 1
-L’assurance-qualité au sens de l’article 48a LOCA 3) doit suivre les principes de
-l’accent mis sur la direction stratégique, sur les prestations, sur les effets ainsi
-que sur les coûts et les rentrées financières.
+L’assurance-qualité au sens de l’article 48a LOCA 2) doit suivre les principes
+de l’accent mis sur la direction stratégique, sur les prestations, sur les effets
+ainsi que sur les coûts et les rentrées financières.
 Art. 188
 Cas de certification
 1
-Les cas de certification dûment motivés au sens de l’article 48a LOCA 4) sont
+Les cas de certification dûment motivés au sens de l’article 48a LOCA 3) sont
 en particulier ceux où
 a
 b
 
-1)
-2)
-3)
-4)
-
 le droit de rang supérieur exige la certification,
 la certification est usuelle et répandue dans le domaine ou la branche
 concernée,
-RSB 152.01
-RSB 620.0
-RSB 152.01
-RSB 152.01
-
-47
-
-621.1
-
 c
-
 l’administration se trouve en concurrence avec d’autres fournisseurs
 certifiés.
 2
@@ -2723,6 +2700,19 @@ l’instruction publique.
 Dans les différentes unités administratives, les sondages du personnel sont
 réalisés uniquement pour déterminer des besoins spécifiques concernant
 l’exploitation.
+
+1)
+2)
+3)
+
+RSB 620.0
+RSB 152.01
+RSB 152.01
+
+47
+
+621.1
+
 Art. 191
 Anonymat des sondages
 1
@@ -2748,14 +2738,7 @@ utilisé uniquement dans le domaine de l’organisation ou des prestations de
 l’ancienne exploitation-pilote NOG concernée.
 2
 
-1)
-
 Le bonus est utilisé en fonction des besoins d’exploitation.
-RSB 620.0
-
-48
-
-621.1
 
 3
 
@@ -2784,10 +2767,16 @@ productivité du personnel.
 L’utilisation d’un bonus aux fins suivantes est interdite:
 a
 b
+1)
 
 pour distribuer de l’argent ou des prestations pécuniaires aux agents et
 agentes cantonaux,
 pour augmenter ou étendre les subventions cantonales.
+RSB 620.0
+
+621.1
+
+48
 
 Art. 193
 Réduction d’un malus
@@ -2805,10 +2794,6 @@ Compensation du malus
 La compensation du malus peut intervenir exclusivement dans le domaine de
 l’organisation ou des prestations de l’ancienne exploitation-pilote NOG
 concernée.
-
-49
-
-621.1
 
 4.2 Bilans d'ouverture
 Art. 195
@@ -2843,6 +2828,13 @@ présentés au Grand Conseil sous la forme d’un rapport spécial.
 Le Conseil-exécutif forme une organisation de projet chargée d’assurer le
 suivi et l’évaluation de la mise en place de la réforme de l’administration et de
 préparer les comptes rendus.
+1)
+
+RSB 620.0
+
+49
+
+621.1
 
 5 Dispositions finales
 Art. 197
@@ -2850,35 +2842,28 @@ Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés: Ordonnance du 22 février 1995
 fixant les émoluments de l’administration cantonale (Ordonnance sur les
-émoluments, OEmo)2), Ordonnance du 18 octobre 2000 sur les frais
-professionnels (OFrP)3).
+émoluments, OEmo)1), Ordonnance du 18 octobre 2000 sur les frais
+professionnels (OFrP)2).
 Art. 198
 Abrogation d’un acte législatif
 1
-L’ordonnance du 24 août 1994 sur les finances (OF) (RSB 621.1) est abrogée.
-1)
-2)
-3)
-
-RSB 620.0
-RSB 154.21
-RSB 661.312.56
-
-50
-
-621.1
-
+L’ordonnance du 24 août 1994 sur les finances (OF) (RSB 621.1) est
+abrogée.
 Art. 199
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur 1) en même temps que la loi du 26
-mars 2002 sur le pilotage des finances et des prestations 2).
+La présente ordonnance entre en vigueur 3) en même temps que la loi du 26
+mars 2002 sur le pilotage des finances et des prestations 4).
 
 Berne, le 3 décembre 2003
 
 1)
 2)
+3)
+4)
 
+RSB 154.21
+RSB 661.312.56
 1.1.2005
 RSB 620.0
 
@@ -2886,9 +2871,9 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-51
-
 621.1
+
+50
 
 Tableau des modifications par date de décision
 Décision
@@ -3066,7 +3051,7 @@ abrogé
 abrogé
 modifié
 introduit
-modifié
+titre modifié
 
 04-33
 04-86
@@ -3110,7 +3095,7 @@ modifié
 15-7
 15-7
 
-52
+51
 Décision
 10.12.2014
 10.12.2014
@@ -3150,6 +3135,12 @@ Décision
 10.12.2014
 10.12.2014
 10.12.2014
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 621.1
 Entrée en
@@ -3192,6 +3183,12 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -3237,8 +3234,14 @@ Art. 180 al. 2
 Art. 181 al. 1
 Art. 182 al. 1
 Annexe 3
+Art. 40 al. 2
+Art. 104 al. 2
+Art. 130 al. 2, e
+Art. 133 al. 2, e
+Art. 133 al. 2, f
+Art. 133 al. 3
 
-titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -3276,6 +3279,12 @@ abrogé
 modifié
 modifié
 Contenu modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
 
 15-7
 15-7
@@ -3315,6 +3324,44 @@ Contenu modifié
 15-7
 15-7
 15-7
+15-98
+15-98
+15-98
+15-98
+15-98
+15-98
+
+621.1
+Décision
+11.11.2015
+11.11.2015
+11.11.2015
+
+52
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 161 al. 1, f
+Art. 161 al. 1, g
+Annexe 2
+
+modifié
+modifié
+Titre et contenu
+modifiés
+
+15-98
+15-98
+15-98
 
 53
 
@@ -3349,6 +3396,7 @@ Art. 31 al. 1
 Art. 33
 Art. 33 al. 4
 Art. 39
+Art. 40 al. 2
 Art. 52
 Art. 60 al. 1
 Art. 60 al. 2
@@ -3363,9 +3411,8 @@ Art. 101 al. 1
 Art. 101 al. 2
 Art. 101 al. 3
 Art. 101 al. 4
+Art. 104 al. 2
 Art. 107 al. 3
-Art. 114 al. 1
-Art. 118 al. 1
 
 03.12.2003
 10.12.2014
@@ -3391,6 +3438,7 @@ Art. 118 al. 1
 10.12.2014
 10.12.2014
 10.12.2014
+11.11.2015
 10.12.2014
 10.12.2014
 10.12.2014
@@ -3405,8 +3453,7 @@ Art. 118 al. 1
 10.12.2014
 10.12.2014
 10.12.2014
-10.12.2014
-10.12.2014
+11.11.2015
 10.12.2014
 
 Entrée en
@@ -3435,6 +3482,7 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3449,8 +3497,7 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
+01.01.2016
 01.01.2015
 
 Modification
@@ -3482,6 +3529,7 @@ titre modifié
 introduit
 abrogé
 abrogé
+abrogé
 modifié
 introduit
 modifié
@@ -3495,9 +3543,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
-modifié
-modifié
 
 04-33
 15-7
@@ -3523,6 +3570,7 @@ modifié
 15-7
 15-7
 15-7
+15-98
 15-7
 15-7
 15-7
@@ -3537,22 +3585,27 @@ modifié
 15-7
 15-7
 15-7
+15-98
 15-7
-15-7
-15-7
-
-54
 
 621.1
+
+54
 
 Elément
 
 Décision
 
+Art. 114 al. 1
+Art. 118 al. 1
 Art. 119 al. 1
 Art. 127 al. 1, a
 Art. 127 al. 1, b
 Art. 127 al. 2
+Art. 130 al. 2, e
+Art. 133 al. 2, e
+Art. 133 al. 2, f
+Art. 133 al. 3
 Art. 138 al. 1, c
 Art. 138a
 Art. 139 al. 3
@@ -3566,6 +3619,8 @@ Art. 152 al. 3
 Art. 152 al. 4
 Art. 154a
 Art. 160 al. 4
+Art. 161 al. 1, f
+Art. 161 al. 1, g
 Art. 164 al. 2
 Art. 167 al. 4
 Art. 169 al. 1
@@ -3585,13 +3640,17 @@ Art. 181 al. 1
 Art. 182 al. 1
 Art. 192 al. 3, c
 Art. 192 al. 3, d
-Annexe 3
-Annexe 3
 
 10.12.2014
 10.12.2014
 10.12.2014
 10.12.2014
+10.12.2014
+10.12.2014
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 21.12.2005
 21.12.2005
 10.12.2014
@@ -3605,6 +3664,8 @@ Annexe 3
 10.12.2014
 10.12.2014
 10.12.2014
+11.11.2015
+11.11.2015
 10.12.2014
 10.12.2014
 10.12.2014
@@ -3624,8 +3685,6 @@ Annexe 3
 10.12.2014
 15.10.2008
 15.10.2008
-27.10.2010
-10.12.2014
 
 Entrée en
 vigueur
@@ -3633,6 +3692,12 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2006
 01.01.2006
 01.01.2015
@@ -3646,6 +3711,8 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3665,8 +3732,6 @@ vigueur
 01.01.2015
 01.01.2009
 01.01.2009
-01.01.2011
-01.01.2015
 
 Modification
 
@@ -3676,6 +3741,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 abrogé
 introduit
 introduit
@@ -3696,25 +3767,31 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
 modifié
 modifié
 abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
-Contenu modifié
-Contenu modifié
 
 15-7
 15-7
 15-7
 15-7
+15-7
+15-7
+15-98
+15-98
+15-98
+15-98
 06-15
 06-15
 15-7
@@ -3728,6 +3805,8 @@ Contenu modifié
 15-7
 15-7
 15-7
+15-98
+15-98
 15-7
 15-7
 15-7
@@ -3747,6 +3826,42 @@ Contenu modifié
 15-7
 08-114
 08-114
+
+55
+
+621.1
+
+Elément
+
+Décision
+
+Annexe 2
+
+11.11.2015
+
+Entrée en
+vigueur
+01.01.2016
+
+Annexe 3
+Annexe 3
+
+27.10.2010
+10.12.2014
+
+01.01.2011
+01.01.2015
+
+Modification
+
+Référence ROB
+
+Titre et contenu
+modifiés
+Contenu modifié
+Contenu modifié
+
+15-98
 10-108
 15-7
 
@@ -3758,32 +3873,25 @@ Annexe 1 aux articles 18 et 83
 
 1
 Annexe 2 à l'article 104
-(état au 01.01.2005)
+(état au 01.01.2016)
 Structure du calcul des marges contributives
 Rentrées financières
-Frais de personnel directs
-Autres coûts directs
-Marge contributive I
-Frais de personnel indirects
-Autres coûts indirects
-Marge contributive II
-Coûts liés à la consommation obligatoire (interne au canton)
-Marge contributive III
-Rentrées financières des subventions cantonales
+(+) Rentrées financières
+Coûts
+(-) Frais de personnel
+(-) Coûts matériels
+(-) Intérêts et amortissements prévisionnels
+(-) Autres coûts
+Solde I (budget global)
+Recettes des subventions cantonales
+(+) Recettes des subventions cantonales
 Coûts des subventions cantonales
+(-) Coûts des subventions cantonales
 Rentrées fiscales et amendes
-Marge contributive IV
-JUSTIFICATION STATISTIQUE
-Subventions redistribuées et à redistribuer
-Coûts
-Rentrées financières
-Investissements directement affectables
-Dépenses
-Recettes
-Solde
-Fonds de tiers
-Coûts
-Rentrées financières
+(+) Rentrées fiscales et amendes
+Solde II (comptabilité analytique d’exploitation)
+(-/+) Régularisations
+Solde III (comptabilité financière)
 
 621.1-A2
 
