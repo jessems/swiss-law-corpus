@@ -1,895 +1,564 @@
 ---
 jurisdiction: "FR"
 number: "433.1"
-title: "Gesetz über die Pädagogische Hochschule"
+title: "Gesetz über die Pädagogische Hochschule Freiburg"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/32107/de"
+version: "2016-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.1/versions/7130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6589"
-format: "pdf"
+format: "lexwork"
 ---
 
 433.1
-Gesetz
-vom 4. Oktober 1999
 
-über die Pädagogische Hochschule (PHG) 1)
-1) Erlass bis 31.12.2015 unter 412.2.12 eingeordnet.
+Gesetz über die Pädagogische Hochschule Freiburg
+
+(PHFG)
+
+vom 21.05.2015 (Fassung in Kraft getreten am 01.01.2016)
 
 Der Grosse Rat des Kantons Freiburg
-nach Einsicht in die Botschaft des Staatsrates vom 30. März 1999;
+
+gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich;
+
+nach Einsicht in die Botschaft 2014-DICS-74 des Staatsrats vom 3. Februar 2015;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-1. KAPITEL
-Allgemeine Bestimmungen
-Art. 1
-Definition und Auftrag
-1 Die Pädagogische Hochschule (PH) ist eine Schule der Tertiärstufe für die
-Ausbildung zu pädagogischen Berufen.
-2 Die PH hat folgende Aufträge:
-a) Sie stellt die Grundausbildung der Lehrpersonen für die Vorschul- und
-die Primarschulstufe sicher und begleitet diese am Anfang ihrer
-Berufstätigkeit.
-b) Sie organisiert, fördert und koordiniert in Zusammenarbeit mit den
-betroffenen Diensten und Organisationen die Weiterbildung der
-Lehrpersonen namentlich der Vorschulstufe, der Primarschule, der
-Schulen der Orientierungsstufe und der Mittelschulstufe wie ihrer
-Kader und Ausbildnerinnen und Ausbildner.
-c) Sie trägt in enger Zusammenarbeit mit der Universität zur Forschung
-und Entwicklung im Erziehungs- und Bildungsbereich bei.
-d) Sie stellt den Lehrpersonen nach Buchstabe b die für ihre berufliche
-Tätigkeit und ihre Ausbildung nötigen Dokumentations- und
-technischen Hilfsmittel zur Verfügung.
-e) Sie fördert die Beherrschung der Partnersprache bei den Lehrpersonen
-und entwickelt die Zweisprachigkeit.
-1
-
-Pädagogische Hochschule – G
-
-433.1
-
-3 Bei
-
-der Erfüllung ihres Auftrags sorgt die PH für die Förderung des
-pädagogischen
-und
-sozialen
-Verantwortungsbewusstseins
-der
-Lehrpersonen. Als höhere Fachschule trägt sie zur wissenschaftlichen,
-ethischen, kulturellen und künstlerischen Entwicklung der Gesellschaft bei.
-Art. 2
-Status
-Die PH ist eine öffentlich-rechtliche Anstalt ohne Rechtspersönlichkeit,
-welche der Direktion administrativ zugewiesen ist, die für die
-Berufsausbildung der Lehrpersonen zuständig ist 1) (die Direktion).
-1) Heute: Direktion für Erziehung, Kultur und Sport.
-
-Art. 3
-
-Unterrichtssprachen
-
-1 Die Ausbildung der Lehrpersonen und die Tätigkeiten im Bereich der
-
-pädagogischen Beratung und Entwicklung erfolgen in den beiden
-Amtssprachen des Kantons.
-2 Für einen Teil der Ausbildung bedient sich die PH der Zweisprachigkeit
-und namentlich der sprachlichen Immersion.
-3 Die PH stellt sicher, dass die Lehrpersonen am Ende ihrer
-Grundausbildung die Partnersprache wirklich beherrschen und in der Lage
-sind, ein Fach in dieser zweiten Sprache zu erteilen.
-Art. 4
-
-Grundausbildung der Lehrpersonen der Orientierungs- und
-Mittelschulen und des Sonderschulunterrichtes
-1 Die Grundausbildung der Lehrpersonen der Orientierungs- und
-Mittelschulen und in schulischer Heilpädagogik (Sonderschulunterricht)
-wird der Universität anvertraut.
-2 Die Lehrpläne und Reglemente dieser Ausbildungen werden in
-Übereinstimmung mit den interkantonalen Reglementen über die
-Anerkennung der Diplome von der Universität verabschiedet und von der
-Direktion genehmigt.
-Art. 5
-
-Zusammenarbeit zwischen der PH und der Universität
-
-1 PH und Universität arbeiten bei der Erfüllung der Aufträge nach Artikel 1
-
-Abs. 2 eng zusammen.
-2 Sie sind gehalten, auf ihre schrittweise Annäherung hinzuwirken, so dass
-ein einziges Bildungs- und Kompetenzzentrum entsteht.
-3 Die beiden Einrichtungen sind durch eine Vereinbarung zur
-Zusammenarbeit eng miteinander verbunden. Diese wird dem Staatsrat zur
-Genehmigung unterbreitet und ist Gegenstand einer verbindlichen
-Leistungsvereinbarung zwischen Staat und Universität.
-2
-
-Pädagogische Hochschule – G
-
-433.1
-
-4 Die Vereinbarung zur Zusammenarbeit regelt namentlich:
-
-a) die Bedingungen, die mit dem Status der Studierenden verbunden sind;
-b) die Organisation der gemeinsamen beruflichen Grundausbildung der
-verschiedenen Kategorien von Lehrpersonen;
-c) die administrativen und finanziellen Bedingungen bei Kursaustausch
-und allen andern Leistungen;
-d) die Organisation und den Betrieb der gemeinsamen Abteilung für
-Forschung über den Unterricht und die Ausbildung;
-e) die Organisation und die Zusammenarbeit auf dem Gebiet der
-Weiterbildung der Lehrpersonen und der Ausbildung der
-Ausbildnerinnen und Ausbildner;
-f) die Zusammenarbeit der Bibliotheken und Dokumentationsstellen der
-PH und der betroffenen universitären Departemente;
-g) die Einzelheiten zur Arbeit des mit der Einsetzung und Verwaltung der
-PH betrauten gemeinsamen Organs.
-Art. 6
-
-Zusammenarbeit mit andern Instanzen
-
-Die PH baut eine Zusammenarbeit auf mit anderen Hochschulen und
-Instanzen wie mit regionalen, nationalen und internationalen Lehrerinnenund Lehrerbildungsorganen.
-Art. 7
-
-Pädagogische Bildungskonferenz
-a) Aufgabe
-1 Als Beratungs- und Koordinationsorgan der Lehrerinnen- und
-Lehrerbildung
-der
-Vorschulund
-Primarschulstufe,
-des
-Sonderschulunterrichtes wie der Schulen der Orientierungsstufe und der
-Mittelschulstufe wird eine pädagogische Bildungskonferenz geschaffen.
-2 Sie ist administrativ der Direktion angegliedert.
-Art. 8
-
-b) Befugnisse
-
-Die pädagogische Bildungskonferenz hat folgende Befugnisse:
-a) Sie erarbeitet zuhanden der Direktion Leitlinien und Vorschläge zur
-Grundausbildung und Weiterbildung der Lehrpersonen und zur
-gebundenen Forschung im Feld schulischer Erziehung.
-b) Sie führt die Vereinbarung zur Zusammenarbeit zwischen der PH und
-der Universität aus und sorgt für die schrittweise Annäherung dieser
-Einrichtungen bei der Lehrerinnen- und Lehrerbildung.
-c) Sie prüft weitere Fragen von allgemeiner Bedeutung, die die
-Lehrerinnen- und Lehrerbildung betreffen.
-3
-
-Pädagogische Hochschule – G
-
-Art. 9
-
-433.1
-
-c) Zusammensetzung und Arbeitsweise
-
-1
-
-Die pädagogische Bildungskonferenz setzt sich zusammen aus einer
-Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem
-Vizepräsidenten, zehn bis dreizehn weiteren Mitgliedern und einer
-Sekretärin oder einem Sekretär; sie werden vom Staatsrat für vier Jahre
-ernannt und können einmal wieder gewählt werden. Die Vorsteherin oder
-der Vorsteher der Direktion für Erziehung, Kultur und Sport präsidiert die
-Konferenz.
-2
-Die Vertreterinnen und Vertreter der Lehrerinnen- und
-Lehrervereinigungen, der Direktion, der wirtschaftlichen und kulturellen
-Kreise, der Universität, der PH und anderer Bildungsinstitutionen sind
-Mitglieder der pädagogischen Bildungskonferenz. Die Vertreterinnen und
-Vertreter der Lehrerinnen- und Lehrervereinigungen werden von diesen
-Vereinigungen selber vorgeschlagen. Alle Mitglieder werden aufgrund
-ihrer Kompetenzen ausgewählt, und zwar so, dass die beiden
-Sprachgemeinschaften vertreten sind.
-3 Die pädagogische Bildungskonferenz kann sich in Subkommissionen
-organisieren oder Arbeitsgruppen bilden, insbesondere auf dem Gebiet der
-Weiterbildung oder der Forschung und Entwicklung.
-4 Sie schafft ein gemeinsames Organ der PH und der Universität, das den
-Auftrag hat, die Vereinbarung zur Zusammenarbeit zwischen den beiden
-Einrichtungen auszuführen. Sie legt die Zusammensetzung und die
-Befugnisse dieses Organs fest.
-5 Der Staatsrat erlässt Bestimmungen über deren Arbeitsweise.
-2. KAPITEL
-Stellung der Studierenden und der Ausbildnerinnen und Ausbildner
-A. Studierende
-Art. 10
-
-Aufnahme
-in die PH aufgenommen werden will, muss einen eidgenössisch
-anerkannten gymnasialen Maturitätsausweis haben.
-2 Die Direktion entscheidet über die Gleichwertigkeit anderer Ausbildungen
-und legt die Zusatzbedingungen für die Kandidatinnen und Kandidaten fest,
-die keinen eidgenössischen gymnasialen Maturitätsausweis haben.
-3
-Alle Kandidatinnen und Kandidaten haben sich einem
-Aufnahmeverfahren zu unterziehen, dessen Modalitäten und Bedingungen
-im Reglement festgelegt werden.
-1 Wer
-
-4
-
-Pädagogische Hochschule – G
-
-433.1
-
-4 Die
-
-Zulassung kann ausnahmsweise beschränkt werden, wenn wegen
-nicht ausreichender Aufnahmekapazitäten der PH oder ungenügender
-Anzahl Praktikumsplätze die Qualität der Ausbildung nicht mehr
-gewährleistet werden kann.
-5 Der Staatsrat ist auf Antrag der Direktion zuständig, eine solche
-Massnahme von Jahr zu Jahr einzuführen. Die Auswahl der Kandidatinnen
-und Kandidaten erfolgt aufgrund einer Eignungsabklärung.
-Art. 11
-
-Verantwortungssinn
-
-Das Studium wird so organisiert, dass die Selbständigkeit der Studierenden
-und ihr Verantwortungs- und Solidaritätssinn gefördert wird. Besondere
-Aufmerksamkeit wird ihrer Fähigkeit zur Teamarbeit geschenkt.
-Art. 12
-Rechte und Pflichten
-Die Studierenden nehmen aktiv am Schulleben teil. Einzeln und
-gemeinsam haben sie das Recht, vom Direktionsrat über die sie
-betreffenden Fragen informiert zu werden und den Direktionsorganen
-Vorschläge zur Arbeitsweise der PH und ihrer Abteilungen zu unterbreiten.
-2 Zur Ausübung ihres Mitwirkungsrechts, das ihnen vom Gesetz oder
-Reglement her zusteht, bilden sie eine Versammlung, der beide
-sprachlichen Abteilungen angehören.
-3 Die Studierenden haben die Reglemente und die Weisungen der PH
-einzuhalten.
-1
-
-Art. 13
-
-Schulgeld und andere Gebühren
-
-1 Für den Besuch der PH muss ein Schulgeld entrichtet werden.
-2 Für die besonderen Leistungen der PH können Gebühren erhoben werden.
-3 Die Schulgelder und die Gebühren werden vom Staatsrat festgelegt. Die
-
-PH-Verwaltung erhebt sie bei den Studierenden.
-4 Bei der Festlegung der Schulgelder kann der Staatsrat den
-ausserkantonalen
-Wohnsitz
-der
-Studierenden
-berücksichtigen;
-interkantonale Vereinbarungen bleiben vorbehalten.
-Art. 14
-
-Disziplinarstrafen
-
-1
-
-Gegen Studierende, die die Gesetzes- oder Reglementsvorschriften
-schuldhaft übertreten oder das Berufsethos, das von einer angehenden
-Lehrperson erwartet wird, verletzen, können Disziplinarstrafen verhängt
-werden.
-2 Die höchste Strafe ist der Ausschluss. Er wird vom Direktionsrat
-ausgesprochen.
-5
-
-Pädagogische Hochschule – G
-
-433.1
-
-3 Das Reglement legt die Strafen und das Disziplinarverfahren fest.
-
-B. Ausbildnerinnen und Ausbildner
-Art. 15
-
-Zusammensetzung
-
-1 Dem Lehrkörper der PH gehören an:
-
-a) die Dozentinnen und Dozenten;
-b) die Lehrbeauftragten;
-c) die Praxisausbildnerinnen und -bildner.
-2 Die Dozentinnen und Dozenten müssen einen Hochschulabschluss oder
-einen gleichwertigen Ausweis haben, über praktische Unterrichtserfahrung
-verfügen und zusätzliche Qualifikationen auf dem Gebiet des
-Erziehungswesens erworben haben.
-3 Die Lehrbeauftragten müssen ein Lehrdiplom für die Maturitätsschulen
-oder ein Diplom der Tertiärstufe ihres Fachbereiches haben.
-4 Die Praxisausbildnerinnen und Praxisausbildner sind in erster Linie
-Klassenlehrerinnen und Klassenlehrer einer Klasse des Vorschulunterrichts
-oder der Primarschule und werden berufen, teilzeitlich an der didaktischen
-Ausbildung der PH mitzuarbeiten. Diese sichert und übernimmt deren
-besondere Ausbildung.
-Art. 16
-
-Status
-
-1
-
-Die Ausbildnerinnen und Ausbildner werden auf Antrag des
-Direktionsrates der PH von der Direktion angestellt.
-2 Die Ausbildnerinnen und Ausbildner der PH unterstehen, unter Vorbehalt
-der besonderen Bestimmungen des Ausführungsreglementes, der
-Gesetzgebung
-für
-das
-Staatspersonal.
-Im
-Rahmen
-ihrer
-Berufsbildungstätigkeit unterstehen sie der Abteilungsleiterin oder dem
-Abteilungsleiter.
-Art. 17
-
-Mandat
-
-Die Ausbildnerinnen und Ausbildner sind mit dem Unterricht gemäss den
-verschiedenen Formen der Berufsbildung der Lehrpersonen beauftragt;
-ihnen können in Zusammenhang mit dem Auftrag der PH weitere Aufgaben
-oder Mandate übertragen werden. Sie können verpflichtet werden, an
-verschiedenen Institutionen zu arbeiten.
-Art. 18
-
-Mitwirkungsrecht
-
-1
-
-Die Ausbildnerinnen und Ausbildner sind berechtigt, den
-Direktionsorganen einzeln oder gemeinsam Vorschläge zur Tätigkeit, zu
-6
-
-Pädagogische Hochschule – G
-
-433.1
-
-den Ausbildungs- und Entwicklungsplänen sowie der Arbeitsweise der PH
-zu unterbreiten.
-2 Zur Ausübung ihres Mitwirkungsrechts, das ihnen vom Gesetz oder
-Reglement her zusteht, bilden die Ausbildnerinnen und Ausbildner eine
-Versammlung, der beide sprachliche Abteilungen angehören.
-Art. 19
-Rücktritt
-Ausbildnerinnen und Ausbildner können unter Einhaltung einer
-sechsmonatigen Frist auf Ende eines Schuljahres von ihrer Funktion
-zurücktreten. Ein Rücktritt auf einen anderen Zeitpunkt kann eingereicht
-werden, wenn wichtige Gründe vorliegen oder die Parteien ihn vereinbaren.
-Art. 20
-
-Praktikumslehrerinnen und -lehrer
-
-1
-
-Die PH beteiligt Praktikumslehrerinnen und -lehrer, welche die
-Studierenden zwecks Berufspraxis in ihrer Klasse aufnehmen und
-begleiten, an ihrem Grundausbildungsauftrag.
-2
-Die
-Anstellungsbedingungen
-und
-die
-Entlöhnung
-der
-Praktikumslehrerinnen und -lehrer werden im Ausführungsreglement
-festgelegt.
-3 Die PH nimmt die Anstellung der Praktikumslehrerinnen und -lehrer vor
-und sichert deren besondere Ausbildung im Einvernehmen mit der
-betroffenen Schulinspektorin oder dem betroffenen Schulinspektor und
-nach Anhören der örtlichen Schulbehörden.
-4
-Im Rahmen ihrer Berufsbildungstätigkeit unterstehen die
-Praktikumslehrerinnen und -lehrer der Abteilungsleiterin oder dem
-Abteilungsleiter.
-Art. 21
-
-Temporäre oder gelegentliche Ausbildnerinnen und Ausbildner
-
-1 Die Abteilungsleiterinnen und -leiter können im Rahmen der Tätigkeiten
-
-und der Ausbildungsprogramme ihrer Abteilung Ausbildnerinnen und
-Ausbildner oder Referentinnen und Referenten für temporäre oder
-gelegentliche Mandate heranziehen.
-2 Die temporären oder gelegentlichen Ausbildnerinnen und Ausbildner sind
-nicht der Gesetzgebung für das Staatspersonal unterstellt. Ihre
-Anstellungsbedingungen und ihre Entlöhnung werden gemäss den
-Weisungen der Direktion für die Organisation der Lehrerweiterbildung
-festgelegt.
-
-7
-
-Pädagogische Hochschule – G
-
-433.1
-
-3. KAPITEL
-Grundausbildung – Pädagogische Beratung, Forschung und
-Entwicklung
-Art. 22
-Gliederung der PH
-1 Die PH ist in zwei Bereiche gegliedert:
-a) Grundausbildung;
-b) Pädagogische Beratung, Forschung und Entwicklung.
-2 Jeder Bereich wird in zwei sprachlichen Abteilungen organisiert.
-A. Grundausbildung
-Art. 23
-
-Lehrpläne und Studienreglement
-
-1 Die Lehrpläne und das Studienreglement der Grundausbildung werden auf
-
-Antrag des Direktionsrates von der Direktion genehmigt.
-2 Die Lehrpläne entsprechen den interkantonalen Reglementen über die
-Anerkennung der Diplome.
-Art. 24
-
-Ausgestellte Ausweise
-
-1
-
-Am Ende des Studiums stellt die Direktion den Kandidatinnen und
-Kandidaten, die alle im Studienreglement festgelegten Bedingungen
-erfüllen, den Fähigkeitsausweis für den Unterricht an Kindergärten und
-Primarschulen aus. Auf der Grundlage von zusätzlichen im genannten
-Reglement festgelegten Bedingungen kann der Vermerk «zweisprachig»
-den Fähigkeitsausweis für den Unterricht ergänzen.
-2 Der Staatsrat kann über die Ausstellung von weiteren Ausweisen
-entscheiden.
-B. Pädagogische Beratung, Forschung und Entwicklung
-Art. 25
-
-Auftrag
-
-Der Bereich der pädagogischen Beratung, Forschung und Entwicklung hat
-folgenden Auftrag:
-a) Forschung und Entwicklung im Bereich des Unterrichts und der
-Ausbildung;
-b) Lehrerweiterbildung;
-c) Zurverfügungstellung von Dokumentations- und technischen
-Ressourcen.
-8
-
-Pädagogische Hochschule – G
-
-Art. 26
-
-433.1
-
-Zusammenarbeit zwischen PH und Universität
-
-1 Dieser Bereich setzt sich zusammen aus drei vernetzten Dienststellen:
-
-a) Dienststelle für Forschung im Bereich des Unterrichts und der
-Ausbildung;
-b) Dienststelle für Weiterbildung;
-c) Didaktisches Zentrum.
-2 Die Dienststelle für Forschung im Bereich des Unterrichts und der
-Ausbildung ist ein gemeinsames Organ von Universität und PH. Sie ist
-Gegenstand von besonderen Reglementen im Rahmen der Vereinbarung zur
-Zusammenarbeit zwischen den beiden Einrichtungen.
-Art. 27
-
-Befugnisse der Leiterinnen und Leiter
-
-Die Leiterinnen und Leiter der Dienststellen des Bereichs der
-pädagogischen Beratung, Forschung und Entwicklung haben folgende
-Befugnisse:
-a) Sie sorgen für den guten Betrieb und die Leitung ihrer Dienststelle und
-die Führung ihres Personals.
-b) Sie erarbeiten in Absprache mit den betroffenen Organen und
-Institutionen, namentlich mit der Universität, die Ausbildungs- und
-Tätigkeitsprogramme ihrer Dienststelle.
-c) Sie vertreten ihre Dienststelle in den ihren Tätigkeitsbereich
-betreffenden kantonalen und interkantonalen Kommissionen.
-4. KAPITEL
-Organisation
-A. Kantonale Behörden
-Art. 28
-
-Staatsrat
-
-1 Der Staatsrat übt die Oberaufsicht über die PH aus.
-2 Er übt die Kompetenzen aus, die ihm durch dieses Gesetz und die
-Reglemente übertragen werden.
-3 Er erlässt die nötigen Ausführungsbestimmungen und kann der Direktion
-die Kompetenz, Ausführungsbestimmungen für besondere Bereiche zu
-erlassen, abtreten.
-
-Art. 29
-
-Direktion
-
-1 Die Direktion 1) ist für die Ausbildung der Lehrpersonen verantwortlich.
-
-9
-
-Pädagogische Hochschule – G
-
-433.1
-
-2 Sie
-
-überwacht die Erfüllung der Aufträge der PH, die diese gemäss
-diesem Gesetz und den Reglementen auszuüben hat.
-3 Sie übt ausserdem jene Kompetenzen aus, welche das Gesetz oder das
-Reglement nicht ausdrücklich einer andern Behörde zusprechen.
-1) Heute: Direktion für Erziehung, Kultur und Sport.
-
-B. Organisation der PH
-Art. 30
-Organe
-Die Organe der PH sind:
-a) die PH-Kommission;
-b) der Direktionsrat;
-c) die Rektorin oder der Rektor;
-d) die Abteilungsleiterinnen und -leiter.
-Art. 31
-
-PH-Kommission
-a) Auftrag
-Die PH-Kommission ist das zuständige Organ der PH für Fragen in Bezug
-auf deren Ausrichtung, Organisation und Verwaltung.
-Art. 32
-b) Befugnisse
-Die PH-Kommission hat folgende Befugnisse:
-a) Sie übt die Kontrolle über die PH aus und berät sie.
-b) Sie unterstützt die Tätigkeit und die Entwicklung der PH und
-unterbreitet dem Direktionsrat Empfehlungen zu allen Fragen von
-allgemeinem Interesse betreffend die PH.
-c) Sie stellt Antrag zuhanden der Direktion und des Staatsrates zur
-Mehrjahresplanung,
-zum
-Globalbudget,
-zum
-Budget,
-zur
-Jahresrechnung und zum Tätigkeitsbericht der PH.
-d) Sie stellt zuhanden der Direktion und des Staatsrates Antrag zur
-Auswahl der Abteilungsleiterinnen und Abteilungsleiter und der
-Rektorin oder des Rektors.
-e) Sie stellt Antrag zu den Reglementen der PH.
-f) Sie unterzieht die Tätigkeit und den Betrieb der PH ganz oder teilweise
-einer regelmässigen Evaluation.
-
-10
-
-Pädagogische Hochschule – G
-
-Art. 33
-
-433.1
-
-c) Zusammensetzung und Arbeitsweise
-
-1
-
-Die PH-Kommission setzt sich aus einer Präsidentin oder einem
-Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten und neun
-Mitgliedern zusammen, die vom Staatsrat in dem Sinne ernannt werden,
-dass die beiden Sprachgemeinschaften vertreten sind. Das Mandat dauert
-vier Jahre und kann einmal erneuert werden.
-2 Die Versammlung der PH-Ausbildnerinnen und PH-Ausbildner und die
-Versammlung der PH-Studierenden sind in der Kommission vertreten.
-3 Die Mitglieder des Direktionsrats nehmen mit beratender Stimme an den
-Sitzungen teil und führen deren Sekretariat.
-4 Der Staatsrat erlässt Bestimmungen über die Arbeitsweise der
-Kommission.
-Art. 34
-
-Direktionsrat
-a) Auftrag und Zusammensetzung
-1 Der Direktionsrat ist das leitende und vollziehende Organ der PH.
-2 Der Direktionsrat setzt sich aus den vier Leiterinnen und Leitern der
-sprachlichen Abteilungen beider Bereiche zusammen; eine dieser Personen
-amtet als Rektorin bzw. Rektor.
-3 Er tritt in regelmässigen Abständen zusammen und kann ausnahmsweise
-auf Verlangen von mindestens zwei Abteilungsleiterinnen und -leitern
-einberufen werden.
-Art. 35
-
-b) Befugnisse
-
-Der Direktionsrat hat folgende Befugnisse:
-a) Er leitet die PH in pädagogischer und administrativer Hinsicht.
-b) Er stellt die Entwicklung der Schule sicher und sorgt für ihre Öffnung
-gegen aussen, insbesondere in Bezug auf die Zusammenarbeit mit
-anderen Institutionen.
-c) Er sichert die Anwendung der Zusammenarbeitsvereinbarung mit der
-Universität.
-d) Er erarbeitet die für den Betrieb der PH erforderlichen
-Reglementsentwürfe.
-e) Er erarbeitet den Entwurf der Mehrjahresplanung, den Vorschlag für
-das Globalbudget und den Entwurf des allgemeinen Budgets.
-f) Er beantragt bei der Direktion die Anstellung der Ausbildnerinnen und
-Ausbildner und der administrativen und technischen Mitarbeiterinnen
-und Mitarbeiter.
-11
-
-Pädagogische Hochschule – G
-
-433.1
-
-g) Er stellt die Rechnungsführung der PH, die Personalverwaltung und
-eine zweckmässige Nutzung der Räumlichkeiten und Ausrüstungen der
-PH sicher.
-h) Er hört zu wichtigen Entscheiden die PH-Kommission an und behandelt
-deren Vorschläge.
-i) Er übt die Kompetenzen aus, die das Gesetz oder die Reglemente nicht
-ausdrücklich einem anderen Organ vorbehalten.
-Art. 36
-
-Rektorin oder Rektor
-a) Bezeichnung und Mandat
-1 Die Direktion bezeichnet die Rektorin oder den Rektor unter den
-Abteilungsleiterinnen und -leitern. Dieser Entscheid bedarf der
-Genehmigung durch den Staatsrat.
-2 Die Rektorin oder der Rektor ist gegenüber dem Staatsrat und der
-Direktion verantwortlich.
-3 Die Rektorin oder der Rektor wird für vier Jahre bezeichnet; das Mandat
-kann nur einmal erneuert werden.
-4 Die Rektorin oder der Rektor behält die Funktion als Abteilungsleiterin
-oder -leiter vollumfänglich bei. Während der Dauer des Mandats wird die
-Rektorin oder der Rektor ganz oder teilweise von Unterrichtsaufgaben
-befreit.
-Art. 37
-
-b) Befugnisse
-
-Die Person, die das Amt der Rektorin oder des Rektors der PH bekleidet,
-hat folgende Befugnisse:
-a) Sie leitet den Direktionsrat, führt den Vorsitz, vollzieht Entscheide des
-Rates und behandelt die laufenden Geschäfte.
-b) Sie sorgt für den guten Betrieb der PH und trifft die zu diesem Zweck
-nützlichen Massnahmen und Initiativen.
-c) Sie vertritt die PH; sie kann sich dabei vertreten lassen.
-d) Sie koordiniert die Ausarbeitung des allgemeinen Budgets und der
-Rechnung der PH und erstellt den Geschäftsbericht.
-Art. 38
-
-Abteilungsleiterinnen und -leiter
-a) Bezeichnung
-1 Die Abteilungsleiterinnen und -leiter werden von der Direktion
-bezeichnet. Ihr Mandat dauert vier Jahre und ist zweimal erneuerbar. Für
-die amtierende Rektorin oder den amtierenden Rektor ist ein viertes Mandat
-zulässig.
-12
-
-Pädagogische Hochschule – G
-
-433.1
-
-2 Die für die Grundausbildung verantwortlichen Abteilungsleiterinnen und
-
--leiter werden grundsätzlich unter den Dozentinnen und Dozenten
-ausgewählt.
-3 Die Abteilungsleiterinnen und -leiter des Bereichs der pädagogischen
-Beratung, Forschung und Entwicklung werden grundsätzlich unter den
-Leiterinnen und Leitern der Dienststellen dieses Bereichs ausgewählt.
-Art. 39
-
-b) Befugnisse der Abteilungsleiterinnen und -leiter der
-Grundausbildung
-1
-Die
-beiden
-für
-die
-Grundausbildung
-verantwortlichen
-Abteilungsleiterinnen und -leiter haben innerhalb ihrer Abteilung folgende
-Befugnisse:
-a) Sie stellen den guten Betrieb und die Leitung der Abteilung sowie die
-Verwaltung des Personals und der Studierenden sicher.
-b) Sie erarbeiten in Zusammenarbeit mit den betroffenen Organen die
-Ausbildungs- und Tätigkeitsprogramme.
-c) Sie sorgen dafür, dass die erteilten Ausbildungen oder die erbrachten
-Leistungen den Anforderungen des Lehrberufs und dem Auftrag der PH
-entsprechen.
-d) Sie vertreten ihre Abteilung in den ihrer Tätigkeit entsprechenden
-kantonalen und interkantonalen Kommissionen.
-e) ...
-2 Die Abteilungsleiterinnen und -leiter der Grundausbildung widmen einen
-Teil ihrer Zeit dem Unterricht.
-Art. 40
-
-c) Befugnisse der Abteilungsleiterinnen und -leiter des Bereichs
-der pädagogischen Beratung, Forschung und Entwicklung
-1 Die beiden Abteilungsleiterinnen und -leiter des Bereichs der
-pädagogischen Beratung, Forschung und Entwicklung haben innerhalb
-ihrer Abteilung folgende Befugnisse:
-a) Sie stellen die Koordination der Tätigkeiten und Leistungen der
-Dienststellen sicher.
-b) Sie sorgen dafür, dass die erteilten Ausbildungen oder die erbrachten
-Leistungen den Anforderungen des Lehrberufs und dem Auftrag der PH
-entsprechen.
-c) ...
-2 Die Abteilungsleiterinnen und -leiter des Bereichs der pädagogischen
-Beratung, Forschung und Entwicklung bleiben vollumfänglich für eine der
-Dienststellen der Abteilung verantwortlich.
-13
-
-Pädagogische Hochschule – G
-
-Art. 41
-
-433.1
-
-Administratives und technisches Personal
-
-Die PH-Verwaltung verfügt über administratives und technisches Personal,
-das der Rektorin oder dem Rektor unterstellt ist und der Gesetzgebung für
-das Staatspersonal untersteht.
-5. KAPITEL
-Finanzierung
-Art. 42
-a) Im Allgemeinen
-1 Der Staat stellt der PH die für ihren Betrieb und ihre Entwicklung
-erforderlichen Mittel zur Verfügung.
-2 Die Finanzierung der PH wird mit dem kantonalen Budget, den
-Schulgeldern, den Gebühren und den Beiträgen der Studierenden oder
-Dritter sichergestellt; die interkantonalen Vereinbarungen bleiben
-vorbehalten.
-Art. 43
-
-b) Globalbudget und Budget
-
-1 Nach Überprüfung der Mehrjahresplanung beschliesst der Staatsrat auf
-
-Antrag der Direktion das für den Betrieb und die Entwicklung der PH
-nötige Globalbudget.
-2
-Die PH erarbeitet im Rahmen dieses Globalbudgets einen
-Budgetvorschlag.
-3 Die PH verfügt innerhalb der Vorgaben der Gesetzgebung für das
-Staatspersonal
-und
-ihres
-Bildungsund
-pädagogischen
-Entwicklungsauftrags frei über das Globalbudget.
-4 Die budgetären Zuständigkeiten des Grossen Rates bleiben vorbehalten.
-6. KAPITEL
-Rechtsmittel
-Art. 44
-
-Entscheide über die Stellung der Studierenden
-a) Entscheide der Ausbildnerinnen und Ausbildner, der
-Abteilungsleiterinnen und -leiter und der Rektorin oder des
-Rektors
-1 Gegen jeden Entscheid einer Ausbildnerin oder eines Ausbildners, einer
-Abteilungsleiterin oder eines Abteilungsleiters oder der Rektorin oder des
-Rektors, der die Stellung einer oder eines Studierenden beeinträchtigt oder
-zu beeinträchtigen vermag, kann innert zehn Tagen beim Direktionsrat der
-PH schriftlich Einsprache erhoben werden.
-14
-
-Pädagogische Hochschule – G
-
-433.1
-
-2 Der Direktionsrat entscheidet innert kurzer Frist.
-3 Der Staatsrat regelt das Einspracheverfahren.
-
-Art. 45
-b) Entscheide des Direktionsrats
-Gegen jeden Entscheid des Direktionsrates, der die Stellung einer oder
-eines Studierenden beeinträchtigt oder zu beeinträchtigen vermag, kann
-innert zehn Tagen bei der Direktion Beschwerde eingereicht werden.
-Art. 46
-
-Entscheide bezüglich Abschlussprüfungen
-
-1 Gegen
-
-jeden Entscheid zu den Abschlussprüfungen kann innert zehn
-Tagen bei der Behörde, die über die Ausstellung des Diploms entscheidet,
-Einsprache erhoben werden.
-2 Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion
-Beschwerde eingereicht werden.
-Art. 47
-Entscheide der Direktion
-Gegen Entscheide der Direktion kann beim Kantonsgericht Beschwerde
-eingereicht werden.
-Art. 48
-Rechtsmittelbelehrung
-Jeder schriftliche Entscheid, der die Stellung von Studierenden
-beeinträchtigt oder zu beeinträchtigen vermag, und jeder Entscheid zu den
-Abschlussprüfungen muss einen Hinweis auf das offenstehende
-Rechtsmittel und auf die Einsprache- und Beschwerdefrist enthalten.
-Art. 49
-
-Aufsichtsbeschwerde der Studierenden
-
-1 Sind die Rechtsmittel der Einsprache oder der Beschwerde nicht gegeben,
-
-so können die Studierenden Aufsichtsbeschwerde einreichen gegen
-Handlungen oder Unterlassungen einer Mitarbeiterin oder eines
-Mitarbeiters oder einer verantwortlichen Person der PH, die sie persönlich
-und schwer wiegend treffen und die gegen Bestimmungen dieses Gesetzes
-oder der Reglemente verstossen.
-2 Die Beschwerdeinstanz beurteilt, ob die Beschwerde begründet ist, und
-informiert die Beschwerdeführerin oder den Beschwerdeführer über ihren
-Entscheid.
-3
-Den
-Studierenden,
-die
-leichtfertig
-oder
-missbräuchlich
-Aufsichtsbeschwerde einlegen, können die Verfahrenskosten auferlegt
-werden.
-4 Die Beschwerdeführerin oder der Beschwerdeführer kann innert zehn
-Tagen gegen den Entscheid, der die Aufsichtsbeschwerde als unzulässig
-erklärt oder abweist oder Verfahrenskosten auferlegt, Beschwerde erheben.
-15
-
-Pädagogische Hochschule – G
-
-433.1
-
-5
-
-Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das
-Verfahren.
-Art. 50
-
-Gesuche, Aufsichtsbeschwerden und Beschwerden des PHPersonals
-Die Gesuche, Aufsichtsbeschwerden und Beschwerden des PH-Personals
-richten sich nach der Gesetzgebung über das Dienstverhältnis des
-Staatspersonals.
-7. KAPITEL
-Schlussbestimmungen
-Art. 51
-Übergangsbestimmungen
-1
-Die Bedingungen zur Erlangung der Lehrdiplome für den
-Vorschulunterricht und die Primarschule, textiles und nichttextiles
-Handarbeiten, Hauswirtschaft und textiles Handarbeiten in der
-Orientierungsschule gemäss Gesetz vom 11. April 1991 über den
-Mittelschulunterricht und einschlägige Reglemente sind auf die
-Kandidatinnen und Kandidaten anwendbar, die ihre Ausbildung am
-Kantonalen Lehrerseminar spätestens 1998 (fünfjährige Ausbildungen)
-oder 1999 (kürzere Ausbildungen) begonnen haben.
-2 Das gleiche gilt für die Inhaberinnen und Inhaber eines gymnasialen
-Maturitätsausweises oder eines als gleichwertig anerkannten Ausweises, die
-ihre Ausbildung am Kantonalen Lehrerseminar spätestens im Jahr 2000
-begonnen haben.
-3 Die Schülerinnen und Schüler des Kantonalen Lehrerseminars, welche die
-Abschlussprüfung im Juni 2003 nicht bestehen, können diese Prüfung nach
-den Bedingungen der vorgenannten Gesetzgebung wiederholen.
-4 Die vom Kantonalen Lehrerseminar bis zum Jahre 2003 ausgehändigten
-Diplome behalten ihre volle Gültigkeit. Bescheinigte Zusatzausbildungen,
-deren Modalitäten im Ausführungsreglement festgelegt werden, werden
-den Inhaberinnen und Inhabern dieser Diplome vorgeschlagen im Hinblick
-auf die Erlangung von zusätzlichen Kompetenzen, welche dem Lehrplan
-der PH entsprechen. Diese Ausbildungen werden grundsätzlich im Rahmen
-der Weiterbildung angeboten.
-Art. 52
-
-Erstmalige Aufnahme
-
-Erstmals werden im Herbst 2002 Studierende aufgenommen.
-
-16
-
-Pädagogische Hochschule – G
-
-Art. 53
-
-433.1
-
-Änderung bisherigen Rechts
-
-Das Gesetz vom 11. April 1991 über den Mittelschulunterricht (SGF
-412.0.1) wird wie folgt geändert:
-...
-Art. 54
-
-Vollzug und Inkrafttreten
-
-Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt; er legt das
-Datum seines Inkrafttretens fest. 1)
-1) Datum des Inkrafttretens: 1. Februar 2000 (StRB 25.1.2000).
-
-17
+
+# 1 Allgemeine Bestimmungen
+
+###### Art. 1 Stellung
+
+<sup>1</sup> Die Pädagogische Hochschule Freiburg (HEP-PH FR) ist eine Institution der Tertiärstufe für die Ausbildung zu pädagogischen Berufen. Sie ist eine autonome öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
+
+<sup>2</sup> Sie hat ihren Sitz in Freiburg.
+
+###### Art. 2 Aufsicht
+
+<sup>1</sup> Die HEP-PH FR steht unter der Oberaufsicht des Staatsrats. Dieser übt die Aufsicht durch die Direktion aus, die für die Ausbildung der Lehrpersonen zuständig ist[^1] (die Direktion).
+
+###### Art. 3 Aufgaben
+
+<sup>1</sup> Die HEP-PH FR hat folgende Aufgaben:
+
+- a) Sie stellt die Grundausbildung der Lehrpersonen für die Primarstufe sicher und begleitet diese am Anfang ihrer Berufstätigkeit.
+- b) Sie organisiert, fördert und koordiniert in Zusammenarbeit mit den betreffenden Diensten und Organisationen die Weiterbildung des Personals, insbesondere im Bereich des obligatorischen Unterrichts sowie je nach Bedarf auch in anderen Bildungsinstitutionen.
+- c) Sie betreibt Forschung und Entwicklung in Erziehung und Bildung.
+- d) Sie stellt den Personen, die insbesondere im obligatorischen Unterricht und an der HEP-PH FR tätig sind, Lehr- und Lernmaterialien für ihre berufliche Tätigkeit und ihre Ausbildung zur Verfügung.
+- e) Sie sorgt für das Gleichgewicht der Sprachen innerhalb der Institution, insbesondere innerhalb ihrer Organisation, und fördert das Beherrschen der Partnersprache und die Zweisprachigkeit.
+
+<sup>2</sup> Der Staatsrat kann ihr weitere Aufgaben übertragen.
+
+<sup>3</sup> Bei der Ausführung ihrer Aufgaben achtet die HEP-PH FR die in ihrem Leitbild verankerten Werte:
+
+- a) Sie fördert den Sinn für pädagogische und gesellschaftliche Verantwortung und die Chancengleichheit und
+- b) trägt zur wissenschaftlichen, ethischen, kulturellen und künstlerischen Entwicklung der Gesellschaft bei.
+
+###### Art. 4 Qualitätssicherung und Qualitätsentwicklung
+
+<sup>1</sup> Die HEP-PH FR überprüft periodisch die Qualität ihrer Lehre, ihrer Forschung und ihrer Dienstleistungen. Dazu richtet sie ein Qualitätsmanagementsystem ein.
+
+<sup>2</sup> Sie sorgt für die langfristige Qualitätssicherung und -entwicklung, für die Wirksamkeit ihres Qualitätsmanagementsystems und dafür, dass dieses an die Entwicklung ihrer Aufgaben und ihrer Umgebung angepasst wird.
+
+###### Art. 5 Unterrichtssprachen
+
+<sup>1</sup> Die Ausbildung der Lehrpersonen und die Tätigkeit im Bereich der pädagogischen Beratung und Entwicklung werden in den beiden Amtssprachen des Kantons sichergestellt.
+
+<sup>2</sup> Die HEP-PH FR bietet einen Teil der Ausbildung zweisprachig an und setzt dabei namentlich auf die sprachliche Immersion.
+
+<sup>3</sup> Die HEP-PH FR stellt sicher, dass die Studierenden am Ende ihrer Grundausbildung die Partnersprache ausreichend beherrschen und in der Lage sind, eine Unterrichtseinheit in der anderen Sprache zu unterrichten.
+
+###### Art. 6 Grundausbildung der Lehrpersonen der Sekundarstufen und der Sonderpädagogik
+
+<sup>1</sup> Die Grundausbildung der Lehrpersonen der Orientierungs- und Mittelschulen sowie im Bereich der Sonderpädagogik wird der Universität anvertraut.
+
+<sup>2</sup> Die Studienpläne und Reglemente dieser Ausbildungen werden in Übereinstimmung mit den interkantonalen Reglementen über die Anerkennung der Diplome von der Universität verabschiedet und von der Direktion genehmigt.
+
+###### Art. 7 Zusammenarbeit zwischen der HEP-PH FR und der Universität
+
+<sup>1</sup> Die HEP-PH FR und die Universität arbeiten bei der Erfüllung ihrer Aufgaben in der Lehrerinnen- und Lehrerbildung eng zusammen.
+
+<sup>2</sup> Die beiden Institutionen sind durch eine Zusammenarbeitsvereinbarung eng miteinander verbunden. Diese wird dem Staatsrat zur Genehmigung unterbreitet.
+
+<sup>3</sup> Die Zusammenarbeitsvereinbarung regelt insbesondere:
+
+- a) die Bedingungen, die mit der Stellung der Studierenden verbunden sind;
+- b) die Organisation von gemeinsamen Ausbildungsgrundlagen für die verschiedenen Kategorien von Lehrpersonen;
+- c) die Organisation und die Modalitäten der Zusammenarbeit in der Unterrichts- und Bildungsforschung;
+- d) die Organisation und die Zusammenarbeit im Bereich der Fort- oder Weiterbildung der Personen, die im Unterricht tätig sind, und des Lehrpersonals der beiden Institutionen;
+- e) die Zusammenarbeit der Bibliotheken und Dokumentationsstellen der HEP-PH FR und der betreffenden universitären Instanzen;
+- f) die Arbeitsweise des mit der Umsetzung und Verwaltung der Zusammenarbeit betrauten gemeinsamen Organs;
+- g) die administrativen und finanziellen Bedingungen für jeden Dienstleistungsaustausch.
+
+###### Art. 8 Zusammenarbeit mit anderen Institutionen
+
+<sup>1</sup> Die HEP-PH FR pflegt und fördert die Zusammenarbeit mit anderen Hochschulen und Institutionen sowie mit den regionalen, nationalen und internationalen Gremien der Lehrerinnen- und Lehrerbildung.
+
+# 2 Studierende, Gaststudierende und andere Personen in Ausbildung
+
+###### Art. 9 Definitionen
+
+<sup>1</sup> Als Studierende gelten Personen, die an der HEP-PH FR immatrikuliert sind und die Grundausbildung zur Erlangung des Bachelordiploms und der Lehrbefähigung für die Primarstufe besuchen.
+
+<sup>2</sup> Als Gaststudierende gelten Personen, die an einer anderen Bildungsinstitution der Tertiärstufe immatrikuliert sind und einen Teil ihrer Ausbildung an der HEP-PH FR absolvieren.
+
+<sup>3</sup> Als andere Personen in Ausbildung gelten Personen, die an der HEP-PH FR Fort- oder Weiterbildungskurse besuchen.
+
+###### Art. 10 Zulassung
+
+<sup>1</sup> Die Bedingungen für die Zulassung der Studierenden richten sich nach den einschlägigen interkantonalen Vorschriften und werden in den Ausführungsbestimmungen präzisiert.
+
+<sup>2</sup> Die Direktion kann in den Ausführungsbestimmungen zusätzliche Anforderungen festlegen.
+
+<sup>3</sup> Alle Kandidatinnen und Kandidaten müssen ein Zulassungsverfahren durchlaufen, dessen Bedingungen in den Ausführungsbestimmungen festgelegt werden.
+
+<sup>4</sup> Die Zulassung der Studierenden kann ausnahmsweise eingeschränkt werden, wenn die Qualität der Ausbildung wegen ungenügender Aufnahmekapazitäten der HEP-PH FR oder mangelnder Praktikumsstellen nicht mehr gewährleistet werden kann.
+
+<sup>5</sup> Der Staatsrat ist befugt, eine solche Massnahme auf Antrag der Direktion für jeweils ein Jahr anzuordnen. Die Kandidatinnen und Kandidaten werden gestützt auf die vom Staatsrat festgelegten Kriterien ausgewählt.
+
+<sup>6</sup> Die Bedingungen für die Zulassung der Gaststudierenden und der anderen Personen in Ausbildung werden in den Ausführungsbestimmungen oder gegebenenfalls in den Weisungen der HEP-PH FR geregelt.
+
+###### Art. 11 Studium
+
+<sup>1</sup> Die Organisation des Studiums, die Prüfungen, die Promotion und Bewertung sowie die Bedingungen zur Erlangung von Diplomen und Zertifikaten werden in den Ausführungsbestimmungen geregelt.
+
+<sup>2</sup> Die Studierenden müssen ihr Studium in der maximal zulässigen Studiendauer, die in den Ausführungsbestimmungen festgelegt wird, abschliessen.
+
+<sup>3</sup> Studierende, die ihr Studium in dieser Zeit nicht abschliessen, werden von der Ausbildung ausgeschlossen.
+
+<sup>4</sup> Die maximal zulässige Studiendauer kann ausnahmsweise verlängert werden, sofern triftige Gründe vorliegen.
+
+###### Art. 12 Gebühren und besondere Beiträge
+
+<sup>1</sup> Die HEP-PH FR erhebt Gebühren für ihre Leistungen im Zusammenhang mit dem Studium.
+
+<sup>2</sup> Die HEP-PH FR kann ausserdem für besondere Leistungen Beiträge an die Studienkosten verlangen.
+
+<sup>3</sup> Die Höhe der Gebühren darf kein Hindernis für den Zugang zum Studium darstellen.
+
+<sup>4</sup> Der Staatsrat legt die Gebühren und besonderen Beiträge fest.
+
+<sup>5</sup> Die HEP-PH FR setzt Gebühren für ihre Leistungen auf dem Gebiet der Fort- und Weiterbildung fest und erhebt diese.
+
+<sup>6</sup> Von Studierenden, die nicht im Besitz einer Niederlassungsbewilligung sind, können höhere Gebühren erhoben werden; internationale Verträge und interkantonale Vereinbarungen bleiben vorbehalten.
+
+###### Art. 13 Rechte und Pflichten
+
+<sup>1</sup> Die Studierenden nehmen aktiv am Schulleben teil. Einzeln und gemeinsam haben sie das Recht, vom Direktionsrat über die sie betreffenden Fragen informiert zu werden und den Direktionsorganen Vorschläge zu den Tätigkeiten der HEP-PH FR zu unterbreiten.
+
+<sup>2</sup> Zur Ausübung des Mitwirkungsrechts, das ihnen nach dem Gesetz und den Ausführungsbestimmungen zusteht, bilden sie eine Versammlung, der beide Sprachabteilungen angehören.
+
+<sup>3</sup> Die Versammlung wird von den Direktionsorganen der HEP-PH FR regelmässig angehört und teilt diesen ihre Stellungnahmen mit. Sie erstellt für sich ein Organisationsreglement, das von der Kommission der HEP-PH FR genehmigt wird.
+
+<sup>4</sup> Die Studierenden, die Gaststudierenden und die anderen Personen in Ausbildung sind verpflichtet, die Ausführungsbestimmungen und die Weisungen der HEP-PH FR einzuhalten.
+
+###### Art. 14 Disziplinarstrafen
+
+<sup>1</sup> Gegen Studierende, Gaststudierende und andere Personen in Ausbildung, welche die Gesetzesbestimmungen oder reglementarischen Vorschriften schuldhaft übertreten oder das Berufsethos, das von einer angehenden Lehrperson erwartet wird, verletzen, können Disziplinarstrafen verhängt werden.
+
+<sup>2</sup> Die höchste Strafe ist der Ausschluss. Er wird vom Direktionsrat ausgesprochen.
+
+<sup>3</sup> Die Ausführungsbestimmungen legen die Strafen und das Disziplinarverfahren fest.
+
+# 3 Personal
+
+###### Art. 15 Allgemeines
+
+<sup>1</sup> Das Personal der HEP-PH FR setzt sich aus folgenden Kategorien zusammen:
+
+- a) das Lehrpersonal;
+- b) der Mittelbau;
+- c) das administrative und technische Personal.
+
+<sup>2</sup> Die Kategorien, die bei der Anstellung verlangten Qualifikationen, die Funktionen und die Aufgaben der Lehrpersonen und des Mittelbaus werden in den Ausführungsbestimmungen geregelt.
+
+<sup>3</sup> Die HEP-PH FR beteiligt Praktikumslehrerinnen und -lehrer an ihren Grundausbildungsaufgaben. Diese nehmen die Studierenden in ihre Klasse auf und begleiten sie beim Erwerben von Berufspraxis. Die Anstellungs- und Gehaltsbedingungen werden in den Ausführungsbestimmungen festgelegt.
+
+<sup>4</sup> Darüber hinaus kann die HEP-PH FR externe Referentinnen und Referenten einsetzen.
+
+<sup>5</sup> Das Personal der HEP-PH FR untersteht der Gesetzgebung über das Staatspersonal; besondere Ausführungsbestimmungen bleiben vorbehalten.
+
+###### Art. 16 Lehrpersonal – Stellung und Aufgaben
+
+<sup>1</sup> Die Mitglieder des Lehrpersonals werden auf Antrag der zuständigen Abteilungsleiterin oder des zuständigen Abteilungsleiters von der Rektorin oder vom Rektor angestellt.
+
+<sup>2</sup> Sie unterstehen der Leiterin oder dem Leiter ihrer Abteilung.
+
+<sup>3</sup> Sie sind zuständig für die Grundausbildung der Studierenden in den verschiedenen Formen. Ihnen können im Zusammenhang mit dem Auftrag der HEP-PH FR weitere Aufgaben übertragen werden.
+
+###### Art. 17 Lehrpersonal – Studienurlaub
+
+<sup>1</sup> Mitgliedern des Lehrpersonals kann zu besonderen Zwecken ein bezahlter oder teilweise bezahlter Studienurlaub gewährt werden.
+
+<sup>2</sup> Die Voraussetzungen für die Gewährung eines Studienurlaubs werden in den Ausführungsbestimmungen geregelt.
+
+###### Art. 18 Lehrpersonal – Mitwirkungsrecht
+
+<sup>1</sup> Die Mitglieder des Lehrpersonals sind berechtigt, den Direktionsorganen einzeln oder gemeinsam Vorschläge zur Tätigkeit der HEP-PH FR zu unterbreiten.
+
+<sup>2</sup> Zur Ausübung ihres Mitwirkungsrechts, das ihnen nach dem Gesetz und den Ausführungsbestimmungen zusteht, bilden sie eine Versammlung, der beide Sprachabteilungen angehören.
+
+<sup>3</sup> Die Versammlung wird von den Direktionsorganen der HEP-PH FR regelmässig angehört und teilt diesen ihre Stellungnahmen mit. Sie erstellt für sich ein Organisationsreglement, das von der Kommission der HEP-PH FR genehmigt wird.
+
+###### Art. 19 Lehrpersonal – Kündigung und Pensionierung
+
+<sup>1</sup> Die Mitglieder des Lehrpersonals können unter Einhaltung einer sechsmonatigen Kündigungsfrist auf das Ende des akademischen Jahres kündigen. Besondere Vereinbarungen und die Bestimmungen über den Studienurlaub bleiben vorbehalten.
+
+<sup>2</sup> Die Mitglieder des Lehrkörpers werden von Gesetzes wegen grundsätzlich auf das Ende des akademischen Studienjahres pensioniert, in dem sie das Höchstalter für die Pensionierung erreicht haben.
+
+###### Art. 20 Mittelbau – Stellung und Aufgaben
+
+<sup>1</sup> Die Mitglieder des Mittelbaus werden auf Antrag der zuständigen Abteilungsleiterin oder des zuständigen Abteilungsleiters von der Rektorin oder vom Rektor angestellt.
+
+<sup>2</sup> Sie unterstehen entweder der verantwortlichen Dozentin oder dem verantwortlichen Dozenten oder der Abteilungsleiterin oder dem Abteilungsleiter.
+
+<sup>3</sup> Sie nehmen wissenschaftliche, insbesondere forschungsbezogene Aufgaben wahr.
+
+###### Art. 21 Mittelbau – Mitwirkungsrecht
+
+<sup>1</sup> Die Mitglieder des Mittelbaus sind berechtigt, den Direktionsorganen einzeln oder gemeinsam Vorschläge zur Tätigkeit der HEP-PH FR zu unterbreiten. Zur Ausübung ihres Mitwirkungsrechts, das ihnen nach dem Gesetz und den Ausführungsbestimmungen zusteht, nehmen sie an der Versammlung des administrativen und technischen Personals teil.
+
+###### Art. 22 Administratives und technisches Personal – Stellung und Aufgaben
+
+<sup>1</sup> Das administrative und technische Personal wird von der Rektorin oder vom Rektor angestellt.
+
+<sup>2</sup> Es untersteht entweder der Leiterin oder dem Leiter der Verwaltung oder der Abteilungsleiterin oder dem Abteilungsleiter.
+
+<sup>3</sup> Es erfüllt die administrativen Aufgaben der Zentral- und Abteilungsverwaltung.
+
+###### Art. 23 Administratives und technisches Personal – Mitwirkungsrecht
+
+<sup>1</sup> Die Mitglieder des administrativen und technischen Personals sind berechtigt, den Direktionsorganen einzeln oder gemeinsam Vorschläge zur Tätigkeit der HEP-PH FR zu unterbreiten.
+
+<sup>2</sup> Zur Ausübung ihres Mitwirkungsrechts, das ihnen nach dem Gesetz und den Ausführungsbestimmungen zusteht, bilden sie eine zweisprachige Versammlung.
+
+<sup>3</sup> Die Versammlung wird von den Direktionsorganen der HEP-PH FR regelmässig angehört und teilt diesen ihre Stellungnahmen mit. Sie erstellt für sich ein Organisationsreglement, das von der Kommission der HEP-PH FR genehmigt wird.
+
+# 4 Gliederung
+
+###### Art. 24 Gliederung
+
+<sup>1</sup> Die HEP-PH FR umfasst drei Abteilungen:
+
+- a) Grundausbildung;
+- b) Weiterbildung;
+- c) Forschung und Dienstleistungen für Dritte.
+
+<sup>2</sup> Die HEP-PH FR verfügt über eine Zentralverwaltung, welche die Abteilungen in der Ausführung ihrer Aufgaben und der Verwaltung des Personals, der Finanzen, der Infrastruktur und der Logistik unterstützt.
+
+<sup>3</sup> Die HEP-PH FR kann Kompetenzzentren oder Organisationseinheiten einrichten, die entweder dem Direktionsrat oder einer Abteilung zugewiesen sind.
+
+## 4.1 Grundausbildung
+
+###### Art. 25 Aufgaben und Organisation
+
+<sup>1</sup> Die Abteilung Grundausbildung bietet den Studierenden die Ausbildung für die Erlangung der Lehrbefähigung für die Primarstufe an.
+
+<sup>2</sup> Sie betreibt auf diesem Gebiet auch Forschung und wird dabei von den Forschungseinheiten unterstützt.
+
+<sup>3</sup> Ihr können im Zusammenhang mit den Aufgaben der HEP-PH FR weitere Aufträge erteilt werden.
+
+<sup>4</sup> Sie ist in zwei Sprachabteilungen unterteilt. Jede untersteht einer Abteilungsleiterin oder einem Abteilungsleiter.
+
+###### Art. 26 Akademische Grade und Titel
+
+<sup>1</sup> Nach Abschluss des Studiums stellt die HEP-PH FR den Kandidatinnen und Kandidaten, die alle Bedingungen gemäss den Ausführungsbestimmungen erfüllen, das Bachelordiplom und die Lehrbefähigung für die Primarstufe aus.
+
+<sup>2</sup> In den Ausführungsbestimmungen werden die Ausstellung weiterer akademischer Grade oder Titel sowie die zusätzlichen Bedingungen für die Verleihung der Vermerke geregelt.
+
+###### Art. 27 Schutz der akademischen Grade und Titel
+
+<sup>1</sup> Die akademischen Grade und Titel der HEP-PH FR werden von diesem Gesetz geschützt.
+
+<sup>2</sup> Wer einen nach diesem Gesetz geschützten Titel trägt, ohne Inhaber des entsprechenden Grades zu sein, wird mit Busse bestraft.
+
+<sup>3</sup> Die Verfolgung und die Beurteilung dieser Übertretungen werden in der Strafprozessordnung geregelt. Im Übrigen gelten die Bestimmungen der Spezialgesetzgebung.
+
+<sup>4</sup> Die Bestimmungen des schweizerischen Strafgesetzbuchs bleiben vorbehalten.
+
+## 4.2 Weiterbildung
+
+###### Art. 28 Aufgaben und Organisation
+
+<sup>1</sup> Die Abteilung Weiterbildung ist zuständig für:
+
+- a) die Fort- und Weiterbildung des Personals, insbesondere im Bereich des obligatorischen Unterrichts sowie je nach Bedarf auch in anderen Bildungsinstitutionen;
+- b) die Begleitung der Lehrpersonen am Anfang ihrer Berufstätigkeit.
+
+<sup>2</sup> Ihr können im Zusammenhang mit den Aufgaben der HEP-PH FR weitere Aufträge erteilt werden.
+
+<sup>3</sup> Sie untersteht einer Abteilungsleiterin oder einem Abteilungsleiter.
+
+## 4.3 Forschung und Dienstleistungen für Dritte
+
+###### Art. 29 Aufgaben und Organisation
+
+<sup>1</sup> Die Abteilung Forschung und Dienstleistungen für Dritte ist zuständig für:
+
+- a) die Unterstützung und Valorisierung der Forschungstätigkeit der HEP-PH FR;
+- b) die Bereitstellung von Lehr- und Lernmaterialien für Personen, die insbesondere im obligatorischen Unterricht und in der HEP-PH FR tätig sind.
+
+<sup>2</sup> Ihr können im Zusammenhang mit den Aufgaben der HEP-PH FR weitere Aufträge erteilt werden.
+
+<sup>3</sup> Sie untersteht einer Abteilungsleiterin oder einem Abteilungsleiter.
+
+# 5 Organisation
+
+## 5.1 Kantonale Behörden
+
+###### Art. 30 Staatsrat
+
+<sup>1</sup> Der Staatsrat übt die Kompetenzen aus, die ihm von diesem Gesetz und den Reglementen übertragen werden.
+
+<sup>2</sup> Er ist insbesondere dafür zuständig,
+
+- a) die Mehrjahresplanung einschliesslich der allgemeinpolitischen und entwicklungsstrategischen Ziele der HEP-PH FR zu genehmigen;
+- b) der HEP-PH FR allenfalls zusätzliche Aufgaben zu übertragen;
+- c) auf Antrag der Direktion gegebenenfalls aufgrund spezifischer örtlicher Bedingungen eine Beschränkung der Zulassung zur HEP-PH FR zu beschliessen;
+- d) die Gebühren und besonderen Beiträge festzulegen;
+- e) das Globalbudget, das Budget und die Jahresrechnung der HEP-PH FR zu genehmigen;
+- f) die Rektorin oder den Rektor auf Antrag der Direktion anzustellen;
+- g) die Mitglieder der Kommission der HEP-PH FR zu ernennen.
+
+<sup>3</sup> Der Staatsrat erlässt die Ausführungsbestimmungen zum Gesetz.
+
+###### Art. 31 Direktion
+
+<sup>1</sup> Die Direktion fördert die Entwicklung der HEP-PH FR.
+
+<sup>2</sup> Sie ist insbesondere dafür zuständig,
+
+- a) zur Mehrjahresplanung einschliesslich der allgemeinpolitischen und entwicklungsstrategischen Ziele der HEP-PH FR Stellung zu nehmen;
+- b) den Tätigkeitsbericht zu genehmigen;
+- c) die Studienpläne der Grundausbildung zu genehmigen;
+- d) dem Staatsrat eine Zulassungsbeschränkung und zusätzliche Anforderungen für die Zulassung zur HEP-PH FR zu beantragen;
+- e) dem Staatsrat den Antrag für das Globalbudget, das Budget und die Jahresrechnung der HEP-PH FR zu unterbreiten;
+- f) dem Staatsrat die Anstellung der Rektorin oder des Rektors zu beantragen.
+
+<sup>3</sup> Die Direktion kann dem Staatsrat Vorschläge unterbreiten oder zu Vorschlägen Stellung nehmen, die darauf abzielen, der HEP-PH FR zusätzliche Aufgaben zu übertragen.
+
+## 5.2 Organe der HEP-PH FR
+
+###### Art. 32 Organe
+
+<sup>1</sup> Die Organe der HEP-PH FR sind:
+
+- a) die Kommission der HEP-PH FR;
+- b) der Direktionsrat;
+- c) die Rektorin oder der Rektor;
+- d) die Abteilungsleiterinnen und Abteilungsleiter.
+
+###### Art. 33 Kommission der HEP-PH FR – Zusammensetzung
+
+<sup>1</sup> Die Kommission der HEP-PH FR besteht aus zwölf Mitgliedern; sechs werden vom Staat und sechs von der HEP-PH FR bezeichnet. Alle werden für fünf Jahre gewählt.
+
+<sup>2</sup> Die vom Staat bezeichneten Mitglieder gehören nicht zum Personenkreis der HEP-PH FR und werden aufgrund ihrer beruflichen, wissenschaftlichen, kulturellen, wirtschaftlichen oder sozialen Fähigkeiten ausgewählt. Beide Sprachgemeinschaften sind vertreten. Drei dieser Mitglieder werden vom Grossen Rat und drei vom Staatsrat gewählt.
+
+<sup>3</sup> Die HEP-PH FR wird von zwei Mitgliedern des Lehrpersonals, einem Mitglied des Mittelbaus, einem Mitglied des administrativen und technischen Personals und zwei Studierenden vertreten; sie werden nach den Modalitäten gewählt, die für die jeweilige Kategorie gelten.
+
+<sup>4</sup> Die Vorsteherin oder der Vorsteher der Direktion sowie die Mitglieder des Direktionsrats der HEP-PH FR nehmen mit beratender Stimme an den Sitzungen teil. Die Vorsteherin oder der Vorsteher der Direktion kann sich an den Sitzungen vertreten lassen. Der Direktionsrat organisiert das Sekretariat.
+
+###### Art. 34 Kommission der HEP-PH FR – Arbeitsweise
+
+<sup>1</sup> Der Staatsrat ernennt die Präsidentin oder den Präsidenten der Kommission der HEP-PH FR. Im Übrigen organisiert sich die Kommission selbst.
+
+<sup>2</sup> Die Kommission der HEP-PH FR setzt zur Vorbereitung der Sitzungen ein Büro ein. Die Rektorin oder der Rektor ist Mitglied des Büros.
+
+<sup>3</sup> Die Kommission der HEP-PH FR ist beschlussfähig, wenn die Hälfte der Mitglieder und dabei mindestens drei der vom Staat und drei der von der Gemeinschaft der HEP-PH FR bezeichneten Mitglieder anwesend sind. Die Beschlüsse werden mit der Stimmenmehrheit der anwesenden Mitglieder gefasst. Bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
+
+###### Art. 35 Kommission der HEP-PH FR – Befugnisse
+
+<sup>1</sup> Die Kommission der HEP-PH FR ist das oberste beschlussfassende Organ der HEP-PH FR und hat folgende Befugnisse:
+
+- a) Sie überwacht die Ausführung der Aufgaben, die der HEP-PH FR gemäss diesem Gesetz und den Reglementen obliegen.
+- b) Sie fördert die Tätigkeit, die Entwicklung und das Ansehen der HEP-PH FR und unterbreitet dem Direktionsrat Empfehlungen zu allen Fragen von allgemeinem Interesse im Zusammenhang mit der HEP-PH FR.
+- c) Sie achtet auf die Zusammenarbeit mit anderen Lehr- und Forschungsinstitutionen, insbesondere mit der Universität.
+- d) Sie nimmt Stellung zum Vorschlag des Direktionsrats für die Mehrjahresplanung einschliesslich der allgemeinpolitischen und entwicklungsstrategischen Ziele der HEP-PH FR und legt diesen dem Staatsrat zur Genehmigung vor.
+- e) Sie genehmigt das Leitbild der HEP-PH FR.
+- f) Sie verabschiedet den Tätigkeitsbericht und legt ihn der Direktion zur Genehmigung vor.
+- g) Sie genehmigt das Qualitätsmanagementsystem und lässt im Einvernehmen mit dem Direktionsrat die allgemeine Politik, die Tätigkeit, die Vorlesungen und Kurse sowie den Betrieb der HEP-PH FR ganz oder teilweise periodisch evaluieren.
+- h) Sie verabschiedet den Antrag für das Globalbudget, das Budget und die Jahresrechnung zuhanden des Staatsrats.
+- i) Sie nimmt zuhanden der Direktion Stellung zur Anstellung der Rektorin oder des Rektors.
+- j) Sie genehmigt die Anstellung der von der Rektorin oder vom Rektor vorgeschlagenen Abteilungsleiterinnen und -leiter.
+- k) Sie erlässt die Organisationsreglemente der Versammlungen des Lehrpersonals, des administrativen und technischen Personals und der Studierenden.
+- l) Sie genehmigt die Statuten der Kompetenzzentren und Organisationseinheiten.
+- m) Sie erlässt Weisungen auf Antrag des Direktionsrats.
+- n) Sie nimmt zuhanden des Staatsrats Stellung zu den Ausführungsbestimmungen des Gesetzes.
+- o) Sie nimmt zuhanden der Direktion Stellung zu den Studienplänen der Grundausbildung.
+
+###### Art. 36 Direktionsrat – Zusammensetzung und Arbeitsweise
+
+<sup>1</sup> Der Direktionsrat wird von der Rektorin oder vom Rektor präsidiert. Ihm gehören ausserdem die Abteilungsleiterinnen und -leiter an.
+
+<sup>2</sup> Die Leiterin oder der Leiter der Verwaltung nimmt an den Sitzungen teil.
+
+<sup>3</sup> Bei Bedarf kann der Direktionsrat die Leiterinnen und Leiter der Kompetenzzentren und Organisationseinheiten beiziehen.
+
+###### Art. 37 Direktionsrat – Befugnisse
+
+<sup>1</sup> Der Direktionsrat hat folgende Befugnisse:
+
+- a) Er erarbeitet den Entwurf für die Mehrjahresplanung einschliesslich der allgemeinpolitischen und entwicklungsstrategischen Ziele der HEP-PH FR zuhanden der Kommission der HEP-PH FR.
+- b) Er definiert und koordiniert die Tätigkeit der Abteilungen und der Verwaltung und gewährleistet die Koordination von Lehre und Forschung.
+- c) Er definiert das Qualitätsmanagementsystem und setzt es um.
+- d) Er erarbeitet den Antrag für das Globalbudget und das Budget sowie die Jahresrechnung und den Tätigkeitsbericht.
+- e) Er verabschiedet die Statuten der Kompetenzzentren und der Organisationseinheiten zuhanden der Kommission der HEP-PH FR.
+- f) Er erarbeitet die Weisungen und Studienpläne, die für den guten Betrieb der HEP-PH FR erforderlich sind.
+- g) Er gewährleistet die Anwendung der Zusammenarbeitsvereinbarungen mit anderen Lehr- und Forschungsinstitutionen, insbesondere mit der Universität.
+- h) Er sorgt für die Aufrechterhaltung der Ordnung und ergreift die Disziplinarmassnahmen gemäss dem Gesetz und den Ausführungsbestimmungen.
+- i) Er sorgt für die Anwendung des Gesetzes und der Reglemente.
+
+<sup>2</sup> Der Direktionsrat ist ausserdem zuständig für alle Entscheide zum Betrieb der HEP-PH FR, die das Gesetz oder die Ausführungsbestimmungen nicht ausdrücklich einem anderen Organ übertragen oder die der Direktionsrat keinem anderen Organ übertragen hat.
+
+###### Art. 38 Rektorin oder Rektor – Anstellung
+
+<sup>1</sup> Die Rektorin oder der Rektor der HEP-PH FR wird auf Antrag der Kommission der HEP-PH FR vom Staatsrat angestellt.
+
+<sup>2</sup> Sie oder er ist der Gesetzgebung über das Staatspersonal unterstellt.
+
+###### Art. 39 Rektorin oder Rektor – Befugnisse
+
+<sup>1</sup> Die Rektorin oder der Rektor hat folgende Befugnisse: Sie oder er
+
+- a) leitet die HEP-PH FR und sorgt für ihren guten Betrieb;
+- b) präsidiert den Direktionsrat und sorgt für die Umsetzung seiner Entscheide;
+- c) gewährleistet die Umsetzung der Mehrjahresplanung im Einklang mit den allgemeinpolitischen und entwicklungsstrategischen Zielen der HEP-PH FR;
+- d) legt Rechenschaft über die Finanzen und die Verwaltung der HEP-PH FR ab;
+- e) sorgt für die Personalführung, die Haushalts- und Rechnungsführung der HEP-PH FR sowie die zweckmässige Nutzung ihrer Räumlichkeiten und Einrichtungen;
+- f) stellt das Personal an;
+- g) beantragt der Kommission der HEP-PH FR die Anstellung der Abteilungsleiterinnen und -leiter;
+- h) gewährleistet eine kohärente interne und externe Kommunikation und garantiert die Förderung der Institutionsattraktivität;
+- i) vertritt die Institution persönlich oder durch eine delegierte Person nach aussen und stellt dabei insbesondere die Verbindung zu den Behörden und zu den interessierten Wissenschafts- und Berufskreisen her;
+- j) schliesst auf Antrag des Direktionsrats Vereinbarungen über die Zusammenarbeit ab, insbesondere zwischen der HEP-PH FR und der Universität.
+
+###### Art. 40 Abteilungsleiterinnen und -leiter – Anstellung
+
+<sup>1</sup> Die Abteilungsleiterinnen und -leiter werden auf Antrag der Kommission der HEP-PH FR von der Rektorin oder vom Rektor angestellt.
+
+<sup>2</sup> Sie unterstehen der Rektorin oder dem Rektor und sind der Gesetzgebung über das Staatspersonal unterstellt.
+
+###### Art. 41 Abteilungsleiterinnen und -leiter – Befugnisse
+
+<sup>1</sup> Die Abteilungsleiterinnen und -leiter haben in ihrer jeweiligen Abteilung folgende Befugnisse: Sie
+
+- a) definieren die Leistungen und Ziele der betreffenden Abteilung im Einklang mit der Mehrjahresplanung, stellen ihre Erfüllung und die Entwicklung ihrer Qualität sicher und unterziehen sie periodisch einer Evaluation;
+- b) stellen die Verwaltung der Finanzen und die Führung des Personals sicher und nehmen Stellung zu den Anstellungen;
+- c) vertreten die betreffende Abteilung in den kantonalen und interkantonalen Kommissionen, soweit ihnen diese Aufgabe von der Rektorin oder vom Rektor übertragen wurde;
+- d) sorgen für die Information und die Koordination in der betreffenden Abteilung und für die Zusammenarbeit mit den anderen Abteilungen oder Organen der HEP-PH FR.
+
+# 6 Finanzierung
+
+###### Art. 42 Im Allgemeinen
+
+<sup>1</sup> Der Staat stellt der HEP-PH FR die für ihren Betrieb und ihre Entwicklung erforderlichen Mittel zur Verfügung.
+
+<sup>2</sup> Die Finanzierung der HEP-PH FR wird mit dem kantonalen Budget, den Gebühren und besonderen Beiträgen der Studierenden, den Beiträgen Dritter und den Beiträgen gemäss den interkantonalen Vereinbarungen sichergestellt.
+
+###### Art. 43 Globalbudget und Budget
+
+<sup>1</sup> Nach Überprüfung der Mehrjahresplanung beschliesst der Staatsrat auf Antrag der Direktion gemäss der einschlägigen kantonalen Gesetzgebung das nötige Globalbudget für den Betrieb und die Entwicklung der HEP-PH FR.
+
+<sup>2</sup> Die HEP-PH FR erarbeitet im Rahmen dieses Globalbudgets einen Budgetantrag.
+
+<sup>3</sup> Die HEP-PH FR verfügt innerhalb der Vorgaben der Gesetzgebung über das Staatspersonal, des Gesetzes über den Finanzhaushalt des Staates und ihrer Aufgaben bei der pädagogischen Bildung und Entwicklung frei über das Globalbudget.
+
+<sup>4</sup> Die budgetären Zuständigkeiten des Grossen Rates bleiben vorbehalten.
+
+###### Art. 44 Rechnung und Revision
+
+<sup>1</sup> Die Rechnung der HEP-PH FR wird gemäss der einschlägigen kantonalen Gesetzgebung dem Staat vorgelegt.
+
+<sup>2</sup> Die Finanzbuchhaltung der HEP-PH FR wird jährlich vom Finanzinspektorat des Staats revidiert.
+
+<sup>3</sup> Der Staatsrat kann eine externe Revisionsstelle beauftragen.
+
+###### Art. 45 Räume
+
+<sup>1</sup> Der Staat stellt die Räume zur Verfügung, die für den Betrieb der HEP-PH FR benötigt werden.
+
+<sup>2</sup> Auf Beschluss des Direktionsrats der HEP-PH FR können die Räume mit ihren Einrichtungen und Anlagen Dritten zur Verfügung gestellt werden; grundsätzlich wird dafür ein Entgelt verlangt.
+
+# 7 Rechtsmittel
+
+###### Art. 46 Entscheide der Mitglieder des Lehrpersonals und der Abteilungsleiterinnen und -leiter
+
+<sup>1</sup> Gegen jeden Entscheid eines Mitglieds des Lehrpersonals oder einer Abteilungsleiterin oder eines Abteilungsleiters, der die Stellung einer oder eines Studierenden beeinträchtigt oder zu beeinträchtigen vermag, kann innert zehn Tagen beim Direktionsrat der HEP-PH FR schriftlich Einsprache erhoben werden.
+
+<sup>2</sup> Dieser entscheidet innert kurzer Frist.
+
+<sup>3</sup> Das Einspracheverfahren wird in den Ausführungsbestimmungen geregelt.
+
+###### Art. 47 Entscheide des Direktionsrats
+
+<sup>1</sup> Gegen jeden Entscheid des Direktionsrats der HEP-PH FR, der die Stellung einer oder eines Studierenden beeinträchtigt oder zu beeinträchtigen vermag, kann innert zehn Tagen bei der Direktion Beschwerde eingereicht werden.
+
+###### Art. 48 Entscheide zu den Abschlussprüfungen
+
+<sup>1</sup> Gegen jeden Entscheid zu den Abschlussprüfungen kann innert zehn Tagen bei der Behörde, die über die Ausstellung des Diploms entscheidet, Einsprache erhoben werden.
+
+<sup>2</sup> Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion Beschwerde eingereicht werden.
+
+###### Art. 49 Entscheide der Direktion
+
+<sup>1</sup> Gegen Entscheide der Direktion kann beim Kantonsgericht Beschwerde eingereicht werden.
+
+###### Art. 50 Rechtsmittelbelehrung
+
+<sup>1</sup> Jeder schriftliche Entscheid, der die Stellung von Studierenden beeinträchtigt oder zu beeinträchtigen vermag, und jeder Entscheid zu den Abschlussprüfungen muss einen Hinweis auf das offenstehende Rechtsmittel und auf die Einsprache- und Beschwerdefrist enthalten.
+
+###### Art. 51 Aufsichtsbeschwerde der Studierenden
+
+<sup>1</sup> Sind die Rechtsmittel der Einsprache oder der Beschwerde nicht gegeben, so können die Studierenden Aufsichtsbeschwerde einreichen gegen Handlungen oder Unterlassungen einer Mitarbeiterin oder eines Mitarbeiters oder einer verantwortlichen Person der HEP-PH FR, die sie persönlich und schwerwiegend treffen und die gegen dieses Gesetz oder die Ausführungsbestimmungen verstossen.
+
+<sup>2</sup> Die Aufsichtsbeschwerdeinstanz beurteilt, ob die Aufsichtsbeschwerde begründet ist, und informiert die beschwerdeführende Person über ihren Entscheid.
+
+<sup>3</sup> Den Studierenden, die leichtfertig oder missbräuchlich Aufsichtsbeschwerde einlegen, können die Verfahrenskosten auferlegt werden.
+
+<sup>4</sup> Die beschwerdeführende Person kann innert zehn Tagen gegen den Entscheid, der die Aufsichtsbeschwerde als unzulässig erklärt oder abweist oder Verfahrenskosten auferlegt, Beschwerde erheben.
+
+<sup>5</sup> Der Staatsrat bezeichnet die Beschwerdebehörden und regelt das Verfahren.
+
+###### Art. 52 Gesuche, Aufsichtsbeschwerden und Beschwerden in Personalfragen
+
+<sup>1</sup> Gesuche, Aufsichtsbeschwerden und Beschwerden in Personalfragen richten sich nach der Gesetzgebung über das Staatspersonal.
+
+# 8 Schlussbestimmungen
+
+###### Art. 53 Übergangsbestimmungen
+
+<sup>1</sup> Die bei Inkrafttreten dieses Gesetzes laufenden Verfahren werden nach dem bisherigen Recht weitergeführt.
+
+<sup>2</sup> Die Mitglieder des Personals werden von der HEP-PH FR als autonomer öffentlich-rechtlicher Anstalt übernommen, unter Vorbehalt von laufenden Verfahren.
+
+<sup>3</sup> Soweit die geltenden Reglemente und Richtlinien der HEP-PH FR dem vorliegenden Gesetz nicht widersprechen, bleiben sie in Kraft.
+
+###### Art. 54 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 4. Oktober 1999 über die Pädagogische Hochschule (SGF 412.2.1) wird aufgehoben.
+
+###### Art. 55 Referendum und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
+
+<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^2]
+
+2015_049
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 21.05.2015 | Erlass | Grunderlass | 01.01.2016 | 2015_049 |
+| 10.09.2015 | Art. 33 | geändert | 01.01.2016 | 2015_089 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 21.05.2015 | 01.01.2016 | 2015_049 |
+| Art. 33 | geändert | 10.09.2015 | 01.01.2016 | 2015_089 |
+
+[^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
+[^2]: Datum des Inkrafttretens: 1. Januar 2016 (StRB 09.07.2015).
