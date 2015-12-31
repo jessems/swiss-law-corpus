@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/6852/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. August 2015)
+Vom 17. März 2009 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -28,7 +28,8 @@ Geltungsbereich
 1
 Die Verordnung regelt insbesondere:
 a.
-den Vollzug des Bundesgesetzes vom 13. Dezember 2002 3) über die Berufsbildung (BBG), der Verordnung vom 19. November 2003 4) über die
+den Vollzug des Bundesgesetzes vom 13. Dezember 2002 3) über die
+Berufsbildung (BBG), der Verordnung vom 19. November 2003 4) über die
 Berufsbildung (BBV) und der Verordnung vom 30. November 1998 5) über
 die Berufsmaturität, soweit dieser nicht durch das Bildungsgesetz vom 6.
 Juni 2002 gewährleistet ist;
@@ -178,7 +179,8 @@ Organisationen mit einem Bildungsauftrag des Kantons übertragen wurde.
 Beurteilung und Qualifikationsverfahren der betrieblichen Ausbildung der Wirtschaftsmittelschule
 1
 Begleitung, Beurteilung und Qualifikationsverfahren der betrieblichen Ausbildung der Wirtschaftsmittelschule richten sich nach der Verordnung über die
-schulische und betriebliche Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann EFZ und der Berufsmaturität an der Wirtschaftsmittelschule.
+schulische und betriebliche Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann EFZ und der
+Berufsmaturität an der Wirtschaftsmittelschule.
 2.3 Überbetriebliche Kurse
 § 11
 Überbetriebliche Kurse für Lernende
@@ -260,9 +262,9 @@ und Berufsberatung.
 
 GS 36.1022
 
-6
-
 681.11
+
+6
 
 § 15
 Übertragung von Qualifikationsverfahren
@@ -271,12 +273,10 @@ Das Amt für Berufsbildung und Berufsberatung ist verantwortlich für die Organi
 2
 Es kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen
 oder privatrechtlichen Organisationen übertragen.
-§ 16
-Beiträge an die Prüfungskosten
-1
-An den Kosten, die dem Lehrbetrieb im Zusammenhang mit dem Qualifikationsverfahren entstehen, richtet das Amt für Berufsbildung und Berufsberatung
-dem Lehrbetrieb eine pauschale Vergütung von 200 Fr. pro durchgeführter
-Lehrabschluss- oder Attestprüfung aus.
+§ 16 *
+
+…
+
 2.5 Kurse für Berufsbildnerinnen und Berufsbildner
 § 17
 
@@ -286,8 +286,7 @@ Berufsbildnerinnen und Berufsbildner verfügen nebst einer qualifizierten fachli
 100 Lernstunden oder über den Nachweis eines Ausbildungskurses für Berufsbildnerinnen und Berufsbildner im Umfang von 40 Kursstunden.
 2
 Für Berufsbildnerinnen und Berufsbildner, welche in ihrem Betrieb erstmals
-für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Absatz 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden,
-spätestens aber im ersten Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren.
+für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Absatz 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden, spätestens aber im ersten Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren.
 3
 Das Amt für Berufsbildung und Berufsberatung kann Dritte mit der Durchführung von Ausbildungskursen für Berufsbildnerinnen und Berufsbildner beauftragen.
 4
@@ -380,8 +379,7 @@ Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprach
 festlegen.
 3
 Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
-festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung
-zuständig.
+festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
 § 22 *
 Schulort
 1
@@ -508,15 +506,18 @@ i.
 das Vorgehen in Konfliktfällen;
 j.
 den Einsatz der finanziellen Mittel;
+*
 k.
 die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter.
+und der Gleichstellung der Geschlechter;
+*
+l.
+das Medienkonzept.
 3.4 Interne Evaluation
 § 27
 Zielsetzung
 1
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu
-erhalten.
+Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -707,8 +708,8 @@ Der Unterricht darf aus Gründen, die ausschliesslich im Interesse des Lehrbetri
 § 38
 Dispensation
 1
-Lernende können aus triftigen Gründen und, ausser im Rahmen der Wirtschaftsmittelschule, im Einverständnis mit dem Lehrbetrieb für einzelne Fächer
-vom Unterrichtsbesuch dispensiert werden. *
+Lernende können aus triftigen Gründen und, ausser im Rahmen der
+Wirtschaftsmittelschule, im Einverständnis mit dem Lehrbetrieb für einzelne Fächer vom Unterrichtsbesuch dispensiert werden. *
 2
 Über die Dispensation entscheidet die Schulleitung auf Gesuch der Erziehungsberechtigten oder der volljährigen Lernenden.
 3
@@ -897,8 +898,9 @@ Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
 § 51
 Konferenz der Schulleitungen der berufsbildenden Schulen
 1
-Die Rektorinnen und Rektoren der kantonalen Berufsfachschulen und der Berufsfachschulen von privatrechtlichen Organisationen bilden zusammen mit einer Vertretung des Amtes für Berufsbildung und Berufsberatung die Konferenz
-der Schulleitungen der berufsbildenden Schulen (Konferenz).
+Die Rektorinnen und Rektoren der kantonalen Berufsfachschulen und der
+Berufsfachschulen von privatrechtlichen Organisationen bilden zusammen mit
+einer Vertretung des Amtes für Berufsbildung und Berufsberatung die Konferenz der Schulleitungen der berufsbildenden Schulen (Konferenz).
 2
 Die Konferenz hat insbesondere folgende Aufgaben:
 a.
@@ -922,7 +924,7 @@ und laufende Aktivitäten an den einzelnen Berufsfachschulen.
 Die Konferenz gibt sich eine Geschäftsordnung.
 4
 Die Konferenz untersteht der Leiterin oder dem Leiter des Amtes für Berufsbildung und Berufsberatung.
-4.2 Lehrerinnen und Lehrer
+4.2 Schulrat
 § 52
 Zusammensetzung
 1
@@ -982,14 +984,16 @@ zulasten des Kantons.
 § 58
 Allgemeines
 1
-Das Amt für Berufsbildung und Berufsberatung leitet und koordiniert die Berufsbildung und Berufsberatung sowie die Ausrichtung von Ausbildungsbeiträgen des Kantons.
+Das Amt für Berufsbildung und Berufsberatung leitet und koordiniert die
+Berufsbildung und Berufsberatung sowie die Ausrichtung von Ausbildungsbeiträgen des Kantons.
 § 59
 Aufgaben in der Berufsbildung
 1
 Das Amt für Berufsbildung und Berufsberatung hat in der Berufsbildung insbesondere folgende Aufgaben:
 a.
 es entwickelt Strategien und Konzepte zur nachhaltigen Sicherung des
-Lehrstellenangebots in Zusammenarbeit mit Organisationen der Wirtschaft;
+Lehrstellenangebots in Zusammenarbeit mit Organisationen der
+Wirtschaft;
 b.
 es unterstützt und beaufsichtigt die Berufsfachschulen und Lehrwerkstätten;
 c.
@@ -1029,8 +1033,8 @@ es ist für die Berufs-, Studien- und Laufbahnberatung von Schülerinnen
 und Schülern sowie von Erwachsenen zuständig, wobei die persönlichen
 Beratungen vertraulich sind;
 b.
-es führt öffentliche Beratungs- und Informationszentren über Ausbildungen und Angebote der beruflichen und persönlichen Fort- und Weiterbildung, der Nachholbildung und - in Zusammenarbeit mit den jeweils
-zuständigen Organisationen der Arbeitswelt - zum Thema Anrechenbarkeit bereits erbrachter Bildungsleistungen;
+es führt öffentliche Beratungs- und Informationszentren über Ausbildungen und Angebote der beruflichen und persönlichen Fort- und Weiterbildung, der Nachholbildung und - in Zusammenarbeit mit den jeweils zuständigen Organisationen der Arbeitswelt - zum Thema Anrechenbarkeit
+bereits erbrachter Bildungsleistungen;
 c.
 es hilft bei der Suche nach einer Ausbildungsstelle;
 d.
@@ -1195,8 +1199,7 @@ Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorisch
 Der Kanton kann Dritte mit der Führung von berufsvorbereitenden Angeboten
 beauftragen.
 3
-Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten
-sinngemäss.
+Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten sinngemäss.
 § 69
 Lernende mit Behinderungen
 1
@@ -1405,6 +1408,16 @@ aufgehoben
 
 wg. GS 38.147
 
+30.06.2015
+
+01.01.2016
+
+§ 16
+
+aufgehoben
+
+GS 2015.041
+
 10.11.2015
 
 01.08.2015
@@ -1434,6 +1447,26 @@ GS 2015.067
 aufgehoben
 
 GS 2015.067
+
+22.12.2015
+
+01.01.2016
+
+§ 26 Abs. 2, lit. k.
+
+geändert
+
+GS 2015.094
+
+22.12.2015
+
+01.01.2016
+
+§ 26 Abs. 2, lit. l.
+
+eingefügt
+
+GS 2015.094
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1524,6 +1557,16 @@ aufgehoben
 
 GS 2015.067
 
+§ 16
+
+30.06.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.041
+
 § 18 Abs. 1 bis
 
 07.06.2011
@@ -1563,6 +1606,26 @@ GS 37.858
 totalrevidiert
 
 GS 37.557
+
+§ 26 Abs. 2, lit. k.
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.094
+
+§ 26 Abs. 2, lit. l.
+
+22.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.094
 
 § 35 Abs. 1
 
