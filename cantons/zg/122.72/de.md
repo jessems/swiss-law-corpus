@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "122.72"
 title: "Verordnung über die Kommission für Integrationsfragen und gegen Rassismus"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/102008/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19820"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Kommission für Integrationsfragen und gegen
 Rassismus
-Vom 8. August 2000 (Stand 1. Januar 2001)
+Vom 8. August 2000 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. a, b und d der Kantonsverfassung1) sowie gestützt auf § 33 des Kantonsratsbeschlusses über die Geschäftsordnung des
@@ -97,23 +97,14 @@ BGS 154.21
 SR 311.0
 
 122.72
-§ 4
-Finanzierung
-1
-Der Integrationskommission wird jährlich ein Voranschlagskredit zugesprochen, über den sie zum Zweck der Erfüllung ihrer Aufgaben selbständig
-verfügen kann. Im Rahmen dieses Kredits kann sie Aufträge an Dritte vergeben.
-2
-Kommissionsmitglieder, die der Kommission nicht in behördlicher oder
-amtlicher Eigenschaft angehören, werden für ihre Tätigkeit gemäss dem Gesetz über die Entschädigung der nebenamtlichen Behördemitglieder vom
-27. Januar 19943) entschädigt.
+§ 4*
+
+…
+
 § 5
 Inkrafttreten
 1
 Dieser Beschluss tritt am 1. Januar 2001 in Kraft. Er ist im Amtsblatt bekannt zu geben und in die Gesetzessammlung aufzunehmen.
-
-3)
-
-BGS 154.25
 
 3
 
@@ -123,24 +114,29 @@ BGS 154.25
 Beschluss
 08.08.2000
 19.12.2000
+25.08.2015
 
 4
 
 Inkrafttreten
 01.12.2000
 23.12.2000
+01.01.2016
 
 Element
 Erlass
 § 1 Abs. 1
+§4
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 26, 727
 GS 26, 899
+GS 2015/055
 
 122.72
 
@@ -148,21 +144,26 @@ GS 26, 899
 Element
 Erlass
 § 1 Abs. 1
+§4
 
 Beschluss
 08.08.2000
 19.12.2000
+25.08.2015
 
 Inkrafttreten
 01.12.2000
 23.12.2000
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 26, 727
 GS 26, 899
+GS 2015/055
 
 5
