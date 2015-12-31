@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/102291/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'aide sociale (OASoc)
-du 24.10.2001 (état au 01.12.2015)
+du 24.10.2001 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 13, lettre d, l’article 18, alinéa 2, l’article 20, alinéa 3, l’article 31,
@@ -24,17 +24,17 @@ alinéa 1, l’article 47, alinéa 3, l’article 48, alinéa 3, l’article 74,
 l’article 77f, alinéa 4, l’article 79, alinéa 2, l’article 80, alinéas 2 et 3, les articles
 83 et 84, l’article 87, alinéas 3 et 4 de la loi du 11 juin 2001 sur l’aide sociale
 (LASoc)1), ainsi que l’article 35, alinéa 2 de la loi fédérale du 24 juin 1977 sur la
-compétence en matière d’assistance des personnes dans le besoin (loi fédérale
-en matière d’assistance, LAS)2), sur proposition de la Direction de la santé
-publique et de la prévoyance sociale, *
+compétence en matière d’assistance des personnes dans le besoin (loi
+fédérale en matière d’assistance, LAS)2), sur proposition de la Direction de la
+santé publique et de la prévoyance sociale, *
 arrête:
 
 1 Organisation et compétences (art. 11 à 21 LASoc)
 Art. 1
 Controlling stratégique
 1
-Le controlling stratégique a pour objet de garantir efficacité et effectivité à tous
-les niveaux de responsabilité.
+Le controlling stratégique a pour objet de garantir efficacité et effectivité à
+tous les niveaux de responsabilité.
 2
 
 Axé sur les effets et sur les objectifs, il permet de vérifier que les fonds
@@ -65,19 +65,17 @@ RS 851.1
 01-77
 2)
 
-2
-
 860.111
-
 d*
+e*
+
+2
 
 la répartition des tâches entre le personnel spécialisé et le personnel
 administratif est appropriée;
-pour la collaboration interinstitutionnelle (CII), une personne de contact est
-disponible et les recommandations élaborées avec les acteurs concernés
-dans le cadre de l’évaluation CII peuvent être mises en œuvre.
-
-e*
+pour la collaboration interinstitutionnelle (CII), une personne de contact
+est disponible et les recommandations élaborées avec les acteurs
+concernés dans le cadre de l’évaluation CII peuvent être mises en œuvre.
 
 Art. 3
 2 Taille minimale
@@ -93,10 +91,11 @@ a
 la création d'un service social plus important ne serait pas raisonnable
 pour des raisons géographiques ou autres;
 b
-les objectifs d'effets et les critères de qualité peuvent être respectés et que
+les objectifs d'effets et les critères de qualité peuvent être respectés et
+que
 c
-la suppléance ainsi que l'échange avec d'autres membres de la profession
-sont assurés par le biais d'une réglementation.
+la suppléance ainsi que l'échange avec d'autres membres de la
+profession sont assurés par le biais d'une réglementation.
 3
 L'Office des affaires sociales (OAS) de la Direction de la santé publique et de
 la prévoyance sociale (SAP) décide si le service social satisfait à ces
@@ -112,11 +111,11 @@ Art. 3b *
 2 Travailleurs sociaux et travailleuses sociales
 1
 Sont considérées comme travailleurs sociaux et travailleuses sociales les
-personnes qui accomplissent les tâches définies à l’article 3c et disposent d’une
-formation reconnue en travail social ou en éducation sociale accomplie dans
-une université, une haute école spécialisée, une école supérieure ou une école
-professionnelle, ainsi que les personnes qui suivent une telle formation en
-cours d’emploi.
+personnes qui accomplissent les tâches définies à l’article 3c et disposent
+d’une formation reconnue en travail social ou en éducation sociale accomplie
+dans une université, une haute école spécialisée, une école supérieure ou une
+école professionnelle, ainsi que les personnes qui suivent une telle formation
+en cours d’emploi.
 2
 
 Dans des cas particuliers justifiés, sont également considérées comme
@@ -188,9 +187,9 @@ Des tâches liées à la gestion des cas peuvent être déléguées au personnel
 administratif dès lors qu’elles ne requièrent pas de conseil spécialisé ni
 d’encadrement régulier.
 
-4
-
 860.111
+
+4
 
 Art. 4
 
@@ -225,8 +224,8 @@ sociale, la politique de couverture du minimum vital et la politique de la
 famille;
 suit l’évolution de ces politiques à l’échelle cantonale, nationale et
 internationale;
-encourage l’échange d’informations et d’expériences en la matière entre le
-canton, les communes, les organisations professionnelles et les
+encourage l’échange d’informations et d’expériences en la matière entre
+le canton, les communes, les organisations professionnelles et les
 partenaires sociaux;
 se prononce sur les questions et les projets qui lui sont soumis par le
 Conseil-exécutif, la SAP ou des communes.
@@ -305,9 +304,9 @@ mesure de fournir une prestation d'intégration. *
 Les normes CSIAS peuvent être obtenues auprès de la Conférence suisse des institutions
 d’action sociale, Monbijoustrasse 22, case postale, 3000 Berne 14.
 
-6
-
 860.111
+
+6
 
 2
 
@@ -323,8 +322,8 @@ formation reconnue de degré secondaire ou tertiaire;
 b * 200 francs par mois si elles élèvent seules un enfant de moins de quatre
 ans, un enfant handicapé ou plusieurs enfants et ne peuvent exercer
 d'activité lucrative en raison de leurs tâches de soins ou d'éducation ou si,
-à côté de ces tâches, elles participent à une mesure au sens de l'article 72
-LASoc.
+à côté de ces tâches, elles participent à une mesure au sens de l'article
+72 LASoc.
 c* …
 3
 …*
@@ -350,8 +349,8 @@ calcul est opéré sur la base du plus élevé. *
 Art. 8c *
 Examen des conditions
 1
-Les conditions d’octroi du supplément d’intégration doivent être examinées sur
-demande ou d’office, tous les six mois au moins.
+Les conditions d’octroi du supplément d’intégration doivent être examinées
+sur demande ou d’office, tous les six mois au moins.
 2
 
 Le service social prend une nouvelle décision à chaque fois que le résultat de
@@ -363,8 +362,8 @@ Franchise sur les revenus
 1
 Toute personne dans le besoin ayant achevé l’école obligatoire ou ayant 16
 ans révolus qui exerce ou prend un emploi ou qui élargit son activité
-professionnelle a droit à une franchise sur les revenus provenant de son activité
-lucrative. *
+professionnelle a droit à une franchise sur les revenus provenant de son
+activité lucrative. *
 
 7
 
@@ -407,9 +406,9 @@ d’occupation.
 Art. 8f *
 Plafond
 1
-Les suppléments d’intégration et franchises cu-mulés ne doivent pas dépasser
-850 francs par mois pour un ménage comptant jusqu’à cinq personnes et 1000
-francs par mois pour un ménage de six personnes et plus.
+Les suppléments d’intégration et franchises cu-mulés ne doivent pas
+dépasser 850 francs par mois pour un ménage comptant jusqu’à cinq
+personnes et 1000 francs par mois pour un ménage de six personnes et plus.
 Art. 8g *
 Travail convenable
 1
@@ -423,16 +422,16 @@ cofinancé par le canton ou par des communes peut être exigée dès lors
 qu’aucune raison de santé ni aucune tâche de soins ou d’éducation ne s’y
 opposent.
 
-8
-
 860.111
+
+8
 
 Art. 8h *
 Assurance obligatoire des soins *
 1
 Les bénéficiaires de l’aide sociale se voient octroyer, en plus de la réduction
 ordinaire de leurs primes au sens de l’article 11 de l’ordonnance cantonale du
-25 octobre 2000 sur l’assurance-maladie (OCAMal)1), les prestations
+25 octobre 2000 sur l’assurance-maladie (OCAMal) 1), les prestations
 suivantes: *
 a*
 
@@ -522,9 +521,9 @@ Les restrictions ne sont pas applicables aux personnes titulaires d’une
 autorisation de court séjour délivrée pour un contrat de travail de durée
 inférieure à une année et tombant, pendant la période de validité de
 l’autorisation, sous le coup de l’Accord du 21 juin 1999 entre la Confédération
-suisse d’une part, et la Communauté européenne et ses Etats membres d’autre
-part, sur la libre circulation des personnes ou de la Convention du 4 janvier
-1960 instituant l’Association européenne de libre-échange (AELE).
+suisse d’une part, et la Communauté européenne et ses Etats membres
+d’autre part, sur la libre circulation des personnes ou de la Convention du 4
+janvier 1960 instituant l’Association européenne de libre-échange (AELE).
 4
 
 Pour les personnes visées à l’alinéa 1 dont le retour dans le pays de domicile,
@@ -536,9 +535,9 @@ sociale est limitée à un forfait pour l’entretien réduit dans une proportio
 
 RS 0.632.31
 
-10
-
 860.111
+
+10
 
 Art. 8m * Offres pour adolescents et jeunes adultes
 1
@@ -609,8 +608,8 @@ remboursement est équivalent au taux fixé chaque année par le Conseilexécuti
 Art. 11b * 2 Situation économique
 1
 L’amélioration des conditions économiques est considérée comme notable au
-sens de l’article 40, alinéa 1 LASoc dès lors que la personne ayant bénéficié de
-l’aide matérielle
+sens de l’article 40, alinéa 1 LASoc dès lors que la personne ayant bénéficié
+de l’aide matérielle
 a
 b
 
@@ -641,9 +640,9 @@ Art. 11d * Domicile
 La commune dans laquelle la personne dans le besoin a déposé ses papiers
 est, sauf preuve contraire, réputée commune de domicile.
 
-12
-
 860.111
+
+12
 
 Art. 12
 Commune de séjour
@@ -668,7 +667,7 @@ Art. 13
 Exécution de la LAS
 1 Assistance
 1
-L'aide matérielle au sens des articles 30ss LASoc2) est considérée comme
+L'aide matérielle au sens des articles 30ss LASoc 2) est considérée comme
 assistance au sens de la LAS.
 Art. 14
 2 Avis d'assistance
@@ -764,9 +763,9 @@ et la sixième année précédant le début de la période de contribution. *
 
 RSB 860.1
 
-14
-
 860.111
+
+14
 
 Art. 21
 2 Montant des contributions *
@@ -835,8 +834,8 @@ dans le domaine juridique,
 dans le domaine social ou
 dans le domaine de la sécurité.
 2
-Ils doivent disposer des connaissances juridiques requises, en particulier dans
-le domaine de l’aide sociale et du droit de la procédure.
+Ils doivent disposer des connaissances juridiques requises, en particulier
+dans le domaine de l’aide sociale et du droit de la procédure.
 Art. 23b * Mandat d’inspection sociale
 1
 Les mandats d’inspection sociale sont établis en la forme écrite.
@@ -875,9 +874,9 @@ sociales est soumise à autorisation.
 Les inspecteurs sociaux et les inspectrices sociales mandatés pour effectuer
 une enquête sont autorisés à administrer des preuves.
 
-16
-
 860.111
+
+16
 
 Art. 23d * Rapport
 1
@@ -909,8 +908,8 @@ ou les communes sous forme de contributions.
 2
 
 L'octroi de ces contributions est régi par les dispositions de la loi du 16
-septembre 1992 sur les subventions cantonales (LCSu)2) et par l'ordonnance du
-23 mars 1994 sur les subventions cantonales (OCSu)3).
+septembre 1992 sur les subventions cantonales (LCSu)2) et par l'ordonnance
+du 23 mars 1994 sur les subventions cantonales (OCSu)3).
 Art. 25a *
 
 Coûts des soins en mode résidentiel
@@ -940,28 +939,28 @@ CHF 0.00 par jour
 860.111
 
 c * degré de soins 3:
-CHF 3.70 par jour
+CHF 4.15 par jour
 d * degré de soins 4:
-CHF 15.60 par jour
+CHF 16.25 par jour
 e * degré de soins 5:
-CHF 27.50 par jour
+CHF 28.35 par jour
 f * degré de soins 6:
-CHF 39.40 par jour
+CHF 40.45 par jour
 g * degré de soins 7:
-CHF 51.30 par jour
+CHF 52.55 par jour
 h * degré de soins 8:
-CHF 63.25 par jour
+CHF 64.65 par jour
 i * degré de soins 9:
-CHF 75.15 par jour
+CHF 76.75 par jour
 k * degré de soins 10:
-CHF 87.05 par jour
+CHF 88.85 par jour
 l * degré de soins 11:
-CHF 98.95 par jour
+CHF 100.95 par jour
 m * degré de soins 12:
-CHF 110.90 par jour
+CHF 113.05 par jour
 2
-Les factures établies par les fournisseurs de prestations doivent comporter les
-indications suivantes:
+Les factures établies par les fournisseurs de prestations doivent comporter
+les indications suivantes:
 a
 b
 c
@@ -1009,9 +1008,9 @@ CHF 15.95 par heure
 CHF 15.95 par heure
 CHF 15.95 par heure
 
-18
-
 860.111
+
+18
 
 Art. 25d * 2 Participation aux coûts des bénéficiaires de prestations
 1
@@ -1023,8 +1022,8 @@ La participation ne doit pas dépasser le pourcentage fixé à l’article 25a, 
 5 LAMal.
 3
 
-Les bénéficiaires de prestations sont exemptés de participer aux coûts jusqu’à
-concurrence d’un revenu déterminant de 50'000 francs.
+Les bénéficiaires de prestations sont exemptés de participer aux coûts
+jusqu’à concurrence d’un revenu déterminant de 50'000 francs.
 4
 
 La participation maximale aux coûts leur est facturée à partir d’un revenu
@@ -1046,10 +1045,10 @@ Les subventions cantonales de construction et d’investissement sont
 autorisées par le Conseil-exécutif. *
 2
 
-La SAP est habilitée à autoriser des subventions cantonales de construction et
-d’investissement dans les limites des compétences en matière d’autorisation de
-dépenses qui lui sont déléguées en vertu de l’article 152 de l’ordonnance du 3
-décembre 2003 sur le pilotage des finances et des prestations (OFP) 1). *
+La SAP est habilitée à autoriser des subventions cantonales de construction
+et d’investissement dans les limites des compétences en matière d’autorisation
+de dépenses qui lui sont déléguées en vertu de l’article 152 de l’ordonnance du
+3 décembre 2003 sur le pilotage des finances et des prestations (OFP) 1). *
 3
 
 Les subventions cantonales d’exploitation sont autorisées par la SAP. *
@@ -1135,9 +1134,9 @@ Les établissements médicosociaux (EMS) et les services d’aide et de soins à
 domicile participent à la formation et au perfectionnement pratiques des
 professions de la santé non universitaires selon l’annexe 2.
 
-20
-
 860.111
+
+20
 
 Art. 31b * Potentiel de formation
 1
@@ -1200,8 +1199,8 @@ RS 832.112.31
 Art. 31f * 2 Points de formation et de perfectionnement
 1
 La prestation de formation ou de perfectionnement sous forme de points
-correspond au total des points de formation ou de perfectionnement prévus aux
-alinéas 2 et 3.
+correspond au total des points de formation ou de perfectionnement prévus
+aux alinéas 2 et 3.
 2
 
 La prestation en points pour chaque formation et chaque perfectionnement
@@ -1259,9 +1258,9 @@ L’Office des hôpitaux verse les indemnités prévues à l’annexe 3 pour la
 prestation de formation et de perfectionnement fournie par le fournisseur de
 prestations.
 
-22
-
 860.111
+
+22
 
 2
 
@@ -1290,8 +1289,8 @@ mentionnée à l’article 31h, alinéa 2.
 Si l’indemnisation due pour la prestation de formation et de perfectionnement
 effectivement fournie est supérieure à la somme reçue sur la base de l’article
 31g, alinéa 1 pendant l’exercice, la compensation représente le triple du
-montant obtenu en multipliant la différence en pour cent entre la prestation fixée
-par décision et la prestation effective par la somme reçue.
+montant obtenu en multipliant la différence en pour cent entre la prestation
+fixée par décision et la prestation effective par la somme reçue.
 4
 
 L'Office des hôpitaux fixe la compensation par voie de décision. *
@@ -1308,7 +1307,7 @@ présente ordonnance (art. 25ss).
 
 Sont considérées comme dépenses admises à la compensation des charges
 pour d'autres mesures les dépenses consenties pour les organes de médiation
-au sens de l'article 21 LASoc1) et pour des mesures particulières au sens de
+au sens de l'article 21 LASoc 1) et pour des mesures particulières au sens de
 l'article 73 LASoc.
 1)
 
@@ -1350,8 +1349,9 @@ sociale sont pris en compte uniquement s’ils disposent d’au moins 100 pour
 cent de poste.
 4
 
-L’OAS paie un forfait pour les frais de traitement à la demande des communes
-et après examen de l’attestation du besoin fournie par ces dernières.
+L’OAS paie un forfait pour les frais de traitement à la demande des
+communes et après examen de l’attestation du besoin fournie par ces
+dernières.
 5
 
 Ce forfait doit être totalement ou partiellement remboursé si les postes n’ont
@@ -1372,14 +1372,16 @@ b
 4000 francs au maximum par personne concernée et par année civile,
 6000 francs au maximum par personne concernée et par année civile si
 des surveillances ont été nécessaires pour établir les faits.
-2
-Les services sociaux des communes procèdent au décompte des inspections
-sociales achevées dans le cadre du rapport annuel adressé à l’OAS.
-
-24
-3
 
 860.111
+
+24
+
+2
+
+Les services sociaux des communes procèdent au décompte des inspections
+sociales achevées dans le cadre du rapport annuel adressé à l’OAS.
+3
 
 L’OAS rembourse les coûts après examen du rapport et des factures.
 
@@ -1426,7 +1428,6 @@ l'avoir pas fait dans les délais fixés ou lorsqu'elle omet de faire valoir le
 remboursement au sens de l'article 47, alinéa 2 LASoc auprès de la commune
 ou corporation bourgeoise compétente, les prestations d'aide matérielle
 correspondantes sont exclues de la compensation des charges.
-
 1)
 
 RSB 860.1
@@ -1463,12 +1464,12 @@ de la délégation de tâches prévue à l’article 3c, alinéa 2. *
 
 Les forfaits par poste approuvé sont les suivants: *
 
-a * travailleurs sociaux et travailleuses sociales 132'800 francs
-b * personnel administratif 110'400 francs
+a * travailleurs sociaux et travailleuses sociales 134'100 francs,
+b * personnel administratif 111'500 francs.
 3
-Ils sont réduits de 23'400 francs pour les personnes suivant une formation de
-travailleur social ou de travailleuse sociale en cours d’emploi ainsi que pour les
-personnes citées à l’article 3b, alinéa 2, dès lors que la reconnaissance de leur
+Ils sont réduits de 23'600 francs pour les personnes suivant une formation de
+travailleur social ou de travailleuse sociale en cours d'emploi ainsi que pour les
+personnes citées à l'article 3b, alinéa 2, dès lors que la reconnaissance de leur
 formation est liée à des obligations. *
 4
 
@@ -1478,12 +1479,12 @@ la compensation des charges pour le personnel de direction. *
 5
 
 Les montants effectivement versés aux travailleurs sociaux et travailleuses
-sociales ainsi qu’au personnel administratif au titre d’allocations d’entretien sont
-admis à la compensation des charges en sus des forfaits. *
-
-26
+sociales ainsi qu’au personnel administratif au titre d’allocations d’entretien
+sont admis à la compensation des charges en sus des forfaits. *
 
 860.111
+
+26
 
 Art. 34a *
 
@@ -1506,7 +1507,7 @@ Ces frais administratifs sont admis à la compensation des charges sur une
 base forfaitaire.
 3
 
-Les forfaits annuels par poste à 100 pour cent se montent à 110'400 francs. *
+Les forfaits annuels par poste à 100 pour cent se montent à 111'500 francs. *
 
 4
 
@@ -1534,9 +1535,9 @@ Le personnel satisfait aux exigences prescrites à l'alinéa 1 dès le 1 er janv
 Art. 35
 Stagiaires
 1
-Les dépenses effectives consenties pour les frais de traitement des personnes
-accomplissant un stage dans un service social dans le cadre d'une formation
-sociale spécialisée sont admis à la compensation des charges.
+Les dépenses effectives consenties pour les frais de traitement des
+personnes accomplissant un stage dans un service social dans le cadre d'une
+formation sociale spécialisée sont admis à la compensation des charges.
 
 27
 
@@ -1595,9 +1596,9 @@ Il tient compte du nombre de cas pris en charge, de sa composition et de son
 
 RSB 631.1
 
-28
-
 860.111
+
+28
 
 Art. 38a * Calcul des postes
 1
@@ -1609,8 +1610,13 @@ c*
 
 80 à 100 cas par travailleur social ou travailleuse sociale,
 160 à 200 cas par collaborateur ou collaboratrice de l’administration,
-300 cas par collaborateur ou collaboratrice chargé de l’exécution du
-recouvrement et des avances de contributions d’entretien.
+230 cas par collaborateur ou collaboratrice chargée de l'exécution des
+avances de contributions d'entretien et du recouvrement en vertu de
+l’article 3 de la loi du 6 février 1980 sur l'aide au recouvrement et les
+avances de contributions d'entretien1),
+d * 300 cas par collaborateur ou collaboratrice chargée de l'exécution du
+recouvrement en vertu de l’article 37 LASoc et des articles 1 et 1a de la
+loi sur l'aide au recouvrement et les avances de contributions d'entretien.
 2
 …*
 3
@@ -1648,25 +1654,27 @@ Art. 40a * Registre du personnel des services sociaux
 Les services sociaux annoncent les personnes pour lesquelles leurs
 organismes responsables font valoir un forfait, afin que l’OAS contrôle les
 dépenses pouvant être admises à la compensation des charges.
+1)
+
+RSB 213.22
+
+29
 2
+
+860.111
+
+Les communications comprennent les indications suivantes:
 
 a
 b
 c
 d
+e
 
-Les communications comprennent les indications suivantes:
 nom et prénom,
 statut,
 pourcentage de poste,
 début et fin de l’engagement,
-
-29
-
-860.111
-
-e
-
 diplôme obtenu ou formation en cours suivie par les travailleurs sociaux et
 les travailleuses sociales.
 3
@@ -1702,6 +1710,15 @@ Les demandes d'autorisation déposées pour des prestations d'aide sociale
 institutionnelle doivent être examinées en tenant compte des frais de traitement
 versés aux personnes accomplissant un stage dans l'institution dans le cadre
 d'une formation spécialisée. *
+
+1)
+
+RSB 213.318
+
+860.111
+
+30
+
 Art. 41a * 2 sans autorisation
 1
 Sont considérés comme dépenses admises à la compensation des charges
@@ -1709,15 +1726,6 @@ découlant de la législation spéciale les remboursements au sens de la
 législation sur l'exécution des peines et des mesures ainsi que les dépenses
 résultant de la législation sur l’aide au recouvrement et les avances de
 contributions d’entretien. *
-
-1)
-
-RSB 213.318
-
-30
-
-860.111
-
 Art. 41b *
 
 Efficience des services sociaux
@@ -1726,9 +1734,10 @@ Efficience des services sociaux
 Les facteurs structurels suivants sont déterminants pour calculer le bonus ou
 le malus respectivement octroyé ou infligé aux services sociaux:
 a
-b
 
-la proportion des personnes étrangères au sein de la population résidante,
+la proportion des personnes étrangères au sein de la population
+résidante,
+b
 la proportion des bénéficiaires de prestations complémentaires au sein de
 la population résidante,
 c * la proportion des réfugiés et des personnes admises à titre provisoire au
@@ -1764,6 +1773,11 @@ actualisée périodiquement.
 
 Le bonus et le malus sont respectivement crédités ou débités aux communes
 affiliées à un service social régional au prorata de leur population.
+
+31
+
+860.111
+
 Art. 41c * 2 Renonciation
 1
 L’OAS renonce à infliger un malus si l’organisme responsable du service
@@ -1771,10 +1785,6 @@ social peut prouver que la sanction est objectivement infondée, car le résulta
 obtenu est imputable à des facteurs sur lesquels la commune ne peut pas
 influer et qui ne sont pas pris en considération dans la formule indiquée à
 l’annexe 2.
-
-31
-
-860.111
 
 4.3 Procédure
 Art. 42
@@ -1799,9 +1809,9 @@ Les communes offrant conjointement des prestations institutionnelles à
 l'échelle de leur région doivent indiquer dans leur demande d'admission à la
 compensation des charges un seul bureau désigné pour procéder au
 décompte. Cette tâche est généralement assurée par la commune-siège de
-l'organe responsable de l'institution. Si les communes sont affiliées à un service
-social conjoint, le décompte peut être confié à son organe responsable à
-condition que les compétences des différents organes soient clairement
+l'organe responsable de l'institution. Si les communes sont affiliées à un
+service social conjoint, le décompte peut être confié à son organe responsable
+à condition que les compétences des différents organes soient clairement
 réglées. *
 4
 
@@ -1815,15 +1825,15 @@ Comptabilité
 Les communes comptabilisent les charges et les revenus de l'aide sociale
 conformément aux directives de l'Office des affaires communales et de
 l'organisation du territoire (OACOT) sur la gestion financière des communes.
+
+860.111
+
+32
+
 2
 
 Les adaptations des directives de l'OACOT en matière de comptabilisation de
 l'aide sociale sont effectuées d'entente avec l'OAS.
-
-32
-
-860.111
-
 Art. 44
 Données à fournir
 1
@@ -1890,9 +1900,9 @@ Les dépenses des communes pour les frais de traitement du personnel
 spécialisé dans l'animation de jeunesse qui étaient portées à la compensation
 des charges en vertu de l'ordonnance du 27 octobre 1999 sur l'admission des
 frais de traitement à la répartition des charges 1) continuent d'y être admises
-dans la même proportion pour un besoin équivalent jusqu'à la mise sur pied des
-prestations de l'aide sociale institutionnelle relevant de l'animation de jeunesse
-conformément aux dispositions de la LASoc.
+dans la même proportion pour un besoin équivalent jusqu'à la mise sur pied
+des prestations de l'aide sociale institutionnelle relevant de l'animation de
+jeunesse conformément aux dispositions de la LASoc.
 Art. 47
 
 Financement des hautes écoles spécialisées dans les domaines
@@ -1900,7 +1910,7 @@ sanitaire et social
 1
 Conformément au chiffre 4 du contrat de prestations des 8 et 12 novembre
 1999 ainsi qu'à la Convention romande pour l'exploitation de l'Ecole d'études
-sociales et pédagogiques de Lausanne du 1 er juillet 1972 et à son avenant des
+sociales et pédagogiques de Lausanne du 1er juillet 1972 et à son avenant des
 7 et 27 janvier 1997, le canton octroie des subventions respectivement à
 l'Association des centres de formation au travail social de Berne et à la
 Fondation de l'Ecole d'études sociales et pédagogiques de Lausanne.
@@ -1923,17 +1933,16 @@ charge des autorités sociales (tarif médical social; RSB 811.923),
 ordonnance du 28 juin 1978 portant exécution de la loi fédérale sur la
 compétence en matière d'assistance des personnes dans le besoin
 (ordonnance LAS, OLAS; RSB 860.121),
-ordonnance du 20 septembre 2000 sur le calcul de l'aide sociale matérielle
-(ordonnance sur l'aide matérielle, OAM; RSB 860.131),
-ordonnance du 27 octobre 1999 sur l'admission des frais de traitement à la
-répartition des charges (RSB 865.2),
+ordonnance du 20 septembre 2000 sur le calcul de l'aide sociale
+matérielle (ordonnance sur l'aide matérielle, OAM; RSB 860.131),
+ordonnance du 27 octobre 1999 sur l'admission des frais de traitement à
+la répartition des charges (RSB 865.2),
 Abrogée par O du 24.10.2001 sur l'aide sociale (OASoc); RSB 860.111
 
-34
-
 860.111
-
 5.
+
+34
 
 ordonnance du 23 mai 1958 concernant les bureaux auxiliaires pour l'aide
 aux Suisses de l'étranger et rapatriés (RSB 868.11).
@@ -1952,7 +1961,7 @@ T1 Dispositions transitoires de la modification du 21.09.2005 *
 Art. T1-1 *
 1
 Les services sociaux examinent le droit aux prestations des personnes qui
-touchaient une aide matérielle avant le 1er janvier 2006 et redéfinissent les
+touchaient une aide matérielle avant le 1 er janvier 2006 et redéfinissent les
 prestations dues sur la base des nouvelles dispositions jusqu'au 30 juin 2006
 au plus tard.
 2
@@ -2013,9 +2022,9 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-36
-
 860.111
+
+36
 
 Tableau des modifications par date de décision
 Décision
@@ -2155,8 +2164,8 @@ Art. 21
 
 première version
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -2473,7 +2482,7 @@ titre modifié
 10-100
 10-100
 
-38
+860.111
 Décision
 27.10.2010
 27.10.2010
@@ -2520,7 +2529,7 @@ Décision
 02.11.2011
 02.11.2011
 
-860.111
+38
 Entrée en
 vigueur
 01.01.2011
@@ -2639,8 +2648,8 @@ introduit
 titre modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 titre modifié
 modifié
 introduit
@@ -2879,8 +2888,8 @@ modifié
 titre modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 abrogé
@@ -2945,7 +2954,7 @@ modifié
 12-78
 12-78
 
-40
+860.111
 Décision
 19.09.2012
 19.09.2012
@@ -2992,7 +3001,7 @@ Décision
 23.10.2013
 23.10.2013
 
-860.111
+40
 Entrée en
 vigueur
 01.01.2013
@@ -3417,7 +3426,7 @@ modifié
 14-10
 14-10
 
-42
+860.111
 Décision
 04.12.2013
 04.12.2013
@@ -3455,8 +3464,16 @@ Décision
 04.05.2015
 04.05.2015
 16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
-860.111
+42
 Entrée en
 vigueur
 01.01.2015
@@ -3495,6 +3512,14 @@ vigueur
 01.01.2015
 01.01.2015
 01.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -3538,6 +3563,14 @@ Art. 34 al. 2, b
 Art. 34 al. 3
 Art. 34a al. 3
 Annexe 2
+Art. 25a al. 1, c
+Art. 25a al. 1, d
+Art. 25a al. 1, e
+Art. 25a al. 1, f
+Art. 25a al. 1, g
+Art. 25a al. 1, h
+Art. 25a al. 1, i
+Art. 25a al. 1, k
 
 introduit
 modifié
@@ -3575,6 +3608,14 @@ modifié
 modifié
 modifié
 Contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 14-10
 14-10
@@ -3612,10 +3653,74 @@ Contenu modifié
 15-40
 15-40
 15-69
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
 
 43
+Décision
+16.09.2015
+16.09.2015
+21.10.2015
+21.10.2015
+25.01.2016
+25.01.2016
+25.01.2016
+25.01.2016
 
 860.111
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 25a al. 1, l
+Art. 25a al. 1, m
+Art. 38a al. 1, c
+Art. 38a al. 1, d
+Art. 34 al. 2, a
+Art. 34 al. 2, b
+Art. 34 al. 3
+Art. 34a al. 3
+
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+
+15-79
+15-79
+15-83
+15-83
+16-009
+16-009
+16-009
+16-009
+
+860.111
+
+44
 
 Tableau des modifications par disposition
 Elément
@@ -3838,7 +3943,7 @@ modifié
 09-73
 11-132
 
-44
+45
 
 860.111
 
@@ -4077,9 +4182,9 @@ introduit
 11-132
 11-132
 
-45
-
 860.111
+
+46
 
 Elément
 
@@ -4123,11 +4228,11 @@ Art. 25a
 Art. 25a al. 1, c
 Art. 25a al. 1, c
 Art. 25a al. 1, c
+Art. 25a al. 1, c
 Art. 25a al. 1, d
 Art. 25a al. 1, d
 Art. 25a al. 1, d
-Art. 25a al. 1, e
-Art. 25a al. 1, e
+Art. 25a al. 1, d
 Art. 25a al. 1, e
 
 23.10.2013
@@ -4168,12 +4273,12 @@ Art. 25a al. 1, e
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
-04.12.2013
-17.09.2014
 
 Entrée en
 vigueur
@@ -4215,12 +4320,12 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
-01.01.2014
-01.01.2015
 
 Modification
 
@@ -4309,14 +4414,14 @@ modifié
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
-14-10
-14-85
 
-46
+47
 
 860.111
 
@@ -4324,24 +4429,34 @@ Elément
 
 Décision
 
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, e
+Art. 25a al. 1, f
 Art. 25a al. 1, f
 Art. 25a al. 1, f
 Art. 25a al. 1, f
 Art. 25a al. 1, g
 Art. 25a al. 1, g
 Art. 25a al. 1, g
+Art. 25a al. 1, g
+Art. 25a al. 1, h
 Art. 25a al. 1, h
 Art. 25a al. 1, h
 Art. 25a al. 1, h
 Art. 25a al. 1, i
 Art. 25a al. 1, i
 Art. 25a al. 1, i
+Art. 25a al. 1, i
+Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, k
 Art. 25a al. 1, l
 Art. 25a al. 1, l
 Art. 25a al. 1, l
+Art. 25a al. 1, l
+Art. 25a al. 1, m
 Art. 25a al. 1, m
 Art. 25a al. 1, m
 Art. 25a al. 1, m
@@ -4358,38 +4473,38 @@ Art. 31b
 Art. 31c
 Art. 31d
 Art. 31e
-Art. 31e al. 1
-Art. 31f
-Art. 31g
-Art. 31h
-Art. 31i
-Art. 31i al. 4
-Art. 32 al. 3
-Art. 32 al. 4
-Art. 32a
-Art. 32b
 
+04.12.2013
+17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 02.11.2011
 02.11.2011
 02.11.2011
@@ -4403,40 +4518,40 @@ Art. 32b
 23.10.2013
 23.10.2013
 23.10.2013
-29.10.2014
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
-29.10.2014
-23.10.2013
-02.11.2011
-02.11.2011
-02.11.2011
 
 Entrée en
 vigueur
+01.01.2014
+01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2012
 01.04.2012
 01.04.2012
@@ -4450,16 +4565,6 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
 
 Modification
 
@@ -4486,6 +4591,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -4496,41 +4611,41 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
 introduit
 introduit
 introduit
 
+14-10
+14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 11-132
 11-132 | 12-9
 11-132 | 12-9
@@ -4544,25 +4659,25 @@ introduit
 13-91
 13-91
 13-91
-14-107
-13-91
-13-91
-13-91
-13-91
-14-107
-13-92
-11-132
-11-132
-11-132
-
-47
 
 860.111
+
+48
 
 Elément
 
 Décision
 
+Art. 31e al. 1
+Art. 31f
+Art. 31g
+Art. 31h
+Art. 31i
+Art. 31i al. 4
+Art. 32 al. 3
+Art. 32 al. 4
+Art. 32a
+Art. 32b
 Art. 32c
 Art. 33 al. 2, a
 Art. 33 al. 2, b
@@ -4593,21 +4708,21 @@ Art. 34 al. 2
 Art. 34 al. 2, a
 Art. 34 al. 2, a
 Art. 34 al. 2, a
+Art. 34 al. 2, a
 Art. 34 al. 2, b
 Art. 34 al. 2, b
 Art. 34 al. 2, b
-Art. 34 al. 3
-Art. 34 al. 3
-Art. 34 al. 3
-Art. 34 al. 3
-Art. 34 al. 3
-Art. 34 al. 3
-Art. 34 al. 4
-Art. 34 al. 4
-Art. 34 al. 5
-Art. 34a
-Art. 34a al. 1
 
+29.10.2014
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+29.10.2014
+23.10.2013
+02.11.2011
+02.11.2011
+02.11.2011
 02.11.2011
 20.10.2004
 20.10.2004
@@ -4638,23 +4753,23 @@ Art. 34a al. 1
 02.04.2013
 06.03.2014
 04.05.2015
+25.01.2016
 02.04.2013
 06.03.2014
 04.05.2015
-21.09.2005
-02.11.2011
-02.04.2013
-04.12.2013
-06.03.2014
-04.05.2015
-21.09.2005
-02.11.2011
-04.12.2013
-04.12.2013
-29.10.2014
 
 Entrée en
 vigueur
+01.01.2015
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2005
 01.01.2005
@@ -4685,25 +4800,25 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
-01.01.2015
-01.01.2006
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2006
-01.01.2013
-01.01.2015
-01.01.2015
 01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -4734,21 +4849,21 @@ modifié
 introduit
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
+modifié
 modifié
 
+14-107
+13-91
+13-91
+13-91
+13-91
+14-107
+13-92
+11-132
+11-132
+11-132
 11-132
 04-82
 04-82
@@ -4779,22 +4894,12 @@ modifié
 13-35
 14-34
 15-40
+16-009
 13-35
 14-34
 15-40
-05-110
-11-132
-13-35
-14-10
-14-34
-15-40
-05-110
-11-132
-14-10
-14-10
-14-107
 
-48
+49
 
 860.111
 
@@ -4802,8 +4907,22 @@ Elément
 
 Décision
 
+Art. 34 al. 2, b
+Art. 34 al. 3
+Art. 34 al. 3
+Art. 34 al. 3
+Art. 34 al. 3
+Art. 34 al. 3
+Art. 34 al. 3
+Art. 34 al. 3
+Art. 34 al. 4
+Art. 34 al. 4
+Art. 34 al. 5
+Art. 34a
+Art. 34a al. 1
 Art. 34a al. 1, a
 Art. 34a al. 1, b
+Art. 34a al. 3
 Art. 34a al. 3
 Art. 34a al. 4
 Art. 34a al. 5
@@ -4832,11 +4951,208 @@ Art. 38 al. 4
 Art. 38 al. 4
 Art. 38 al. 5
 Art. 38 al. 5
+
+25.01.2016
+21.09.2005
+02.11.2011
+02.04.2013
+04.12.2013
+06.03.2014
+04.05.2015
+25.01.2016
+21.09.2005
+02.11.2011
+04.12.2013
+04.12.2013
+29.10.2014
+29.10.2014
+29.10.2014
+04.05.2015
+25.01.2016
+29.10.2014
+29.10.2014
+29.10.2014
+27.10.2010
+02.11.2011
+02.11.2011
+04.12.2013
+02.11.2011
+23.10.2013
+23.10.2013
+02.11.2011
+02.11.2011
+20.10.2004
+02.11.2011
+19.09.2012
+04.12.2013
+20.10.2004
+02.11.2011
+04.12.2013
+20.10.2004
+19.09.2012
+04.12.2013
+20.10.2004
+02.11.2011
+04.12.2013
+04.03.2009
+02.11.2011
+
+Entrée en
+vigueur
+01.01.2016
+01.01.2006
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2006
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2013
+01.01.2013
+01.01.2005
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2005
+01.01.2013
+01.01.2014
+01.01.2005
+01.01.2013
+01.01.2015
+01.01.2005
+01.01.2013
+01.01.2015
+01.01.2009
+01.01.2013
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+introduit
+abrogé
+
+16-009
+05-110
+11-132
+13-35
+14-10
+14-34
+15-40
+16-009
+05-110
+11-132
+14-10
+14-10
+14-107
+14-107
+14-107
+15-40
+16-009
+14-107
+14-107
+14-107
+10-100
+11-132
+11-132
+14-10
+11-132
+13-92
+13-92
+11-132
+11-132
+04-82
+11-132
+12-78
+14-10
+04-82
+11-132
+14-10
+04-82
+12-78
+14-10
+04-82
+11-132
+14-10
+09-31
+11-132
+
+860.111
+
+50
+
+Elément
+
+Décision
+
 Art. 38a
 Art. 38a al. 1
 Art. 38a al. 1, a
 Art. 38a al. 1, b
 Art. 38a al. 1, c
+Art. 38a al. 1, c
+Art. 38a al. 1, d
 Art. 38a al. 2
 Art. 38a al. 3
 Art. 39
@@ -4846,201 +5162,6 @@ Art. 40
 Art. 40 al. 2
 Art. 40a
 Art. 40a al. 4
-
-29.10.2014
-29.10.2014
-04.05.2015
-29.10.2014
-29.10.2014
-29.10.2014
-27.10.2010
-02.11.2011
-02.11.2011
-04.12.2013
-02.11.2011
-23.10.2013
-23.10.2013
-02.11.2011
-02.11.2011
-20.10.2004
-02.11.2011
-19.09.2012
-04.12.2013
-20.10.2004
-02.11.2011
-04.12.2013
-20.10.2004
-19.09.2012
-04.12.2013
-20.10.2004
-02.11.2011
-04.12.2013
-04.03.2009
-02.11.2011
-02.11.2011
-04.12.2013
-04.12.2013
-04.12.2013
-04.12.2013
-19.09.2012
-04.12.2013
-20.10.2004
-04.03.2009
-27.10.2010
-02.11.2011
-19.09.2012
-02.11.2011
-19.09.2012
-
-Entrée en
-vigueur
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2005
-01.01.2013
-01.01.2013
-01.01.2014
-01.01.2005
-01.01.2013
-01.01.2014
-01.01.2005
-01.01.2013
-01.01.2015
-01.01.2005
-01.01.2013
-01.01.2015
-01.01.2009
-01.01.2013
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2013
-01.01.2015
-01.01.2005
-01.01.2009
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2013
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-introduit
-abrogé
-introduit
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-
-14-107
-14-107
-15-40
-14-107
-14-107
-14-107
-10-100
-11-132
-11-132
-14-10
-11-132
-13-92
-13-92
-11-132
-11-132
-04-82
-11-132
-12-78
-14-10
-04-82
-11-132
-14-10
-04-82
-12-78
-14-10
-04-82
-11-132
-14-10
-09-31
-11-132
-11-132
-14-10
-14-10
-14-10
-14-10
-12-78
-14-10
-04-82
-09-31
-10-100
-11-132
-12-78
-11-132
-12-78
-
-49
-
-860.111
-
-Elément
-
-Décision
-
 Art. 41
 Art. 41 al. 3
 Art. 41a
@@ -5069,15 +5190,23 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
-Annexe 1
-Annexe 2
-Annexe 2
-Annexe 2
-Annexe 3
-Annexe 4
-Annexe 5
-Annexe 6
 
+02.11.2011
+04.12.2013
+04.12.2013
+04.12.2013
+04.12.2013
+21.10.2015
+21.10.2015
+19.09.2012
+04.12.2013
+20.10.2004
+04.03.2009
+27.10.2010
+02.11.2011
+19.09.2012
+02.11.2011
+19.09.2012
 20.10.2004
 20.10.2004
 20.10.2004
@@ -5106,17 +5235,25 @@ Annexe 6
 02.11.2011
 23.10.2013
 23.10.2013
-02.11.2011
-02.11.2011
-23.10.2013
-16.09.2015
-23.10.2013
-23.10.2013
-23.10.2013
-23.10.2013
 
 Entrée en
 vigueur
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2015
+01.01.2005
+01.01.2009
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2013
 01.01.2005
 01.01.2005
 01.01.2005
@@ -5145,19 +5282,27 @@ vigueur
 01.01.2012
 01.01.2014
 01.01.2014
-01.01.2012
-01.01.2012
-01.01.2014
-01.12.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
 titre modifié
 modifié
 introduit
@@ -5186,15 +5331,23 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-Contenu modifié
-Contenu modifié
-introduit
-introduit
-introduit
-Contenu modifié
 
+11-132
+14-10
+14-10
+14-10
+14-10
+15-83
+15-83
+12-78
+14-10
+04-82
+09-31
+10-100
+11-132
+12-78
+11-132
+12-78
 04-82
 04-82
 04-82
@@ -5223,6 +5376,57 @@ Contenu modifié
 11-132
 13-91
 13-91
+
+51
+
+860.111
+
+Elément
+
+Décision
+
+Annexe 1
+Annexe 2
+Annexe 2
+Annexe 2
+Annexe 3
+Annexe 4
+Annexe 5
+Annexe 6
+
+02.11.2011
+02.11.2011
+23.10.2013
+16.09.2015
+23.10.2013
+23.10.2013
+23.10.2013
+23.10.2013
+
+Entrée en
+vigueur
+01.01.2012
+01.01.2012
+01.01.2014
+01.12.2015
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+Contenu modifié
+Contenu modifié
+introduit
+introduit
+introduit
+Contenu modifié
+
 11-132
 11-132
 13-91
