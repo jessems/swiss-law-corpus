@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/1665/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.200/versions/2149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe und die soziale Prävention
 
 (Sozialhilfe- und Präventionsgesetz, SPG)
 
-Vom 06.03.2001 (Stand 01.01.2013)
+Vom 06.03.2001 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -180,27 +180,74 @@ beschliesst:
 
 <sup>3</sup> Die Einschränkung der Sozialhilfe richtet sich nach den massgeblichen Bestimmungen des Bundesrechts.
 
-###### § 18 Zuweisung, Unterstützung und Betreuung
+###### § 17a \* Zuständigkeiten
 
-<sup>1</sup> Die Zuweisung des Aufenthaltsortes ist Sache des Kantons.
+<sup>1</sup> Der Kanton ist in der Regel zuständig für Unterbringung, Unterstützung und Betreuung von Asylsuchenden und ausreisepflichtigen Personen.
 
-<sup>2</sup> Die Betreuung erfolgt zunächst in kantonalen Unterkünften, wobei die finanzielle Unterstützung Sache des Kantons ist. Der Kanton kann die Führung kantonaler Unterkünfte Dritten übertragen.
+<sup>2</sup> Die Gemeinden sind in der Regel zuständig für Unterbringung, Unterstützung und Betreuung von vorläufig Aufgenommenen ohne Flüchtlingseigenschaft.
+
+<sup>3</sup> Vorbehalten bleibt das Recht auf freie Wohnsitzwahl gemäss den bundesrechtlichen Bestimmungen.
+
+###### § 18 Zuweisung an die Gemeinden, Unterstützung und Betreuung \*
+
+<sup>1</sup> Der Kanton weist den Gemeinden die gemäss § 17a Abs. 2 in deren Zuständigkeit fallenden Personen zu. Bei der Zuweisung ist eine angemessene Vorlaufzeit einzuräumen. \*
+
+<sup>1<sup>bis</sup></sup> Mit der Zuweisungsverfügung werden die Ersatzvornahme und deren Kosten angedroht. Der Regierungsrat legt diese Kosten in Form einer Pauschale pro Tag fest, die sich am zu erwartenden Aufwand für die Ersatzvornahmen orientiert. \*
+
+<sup>2</sup> Eine Beschwerde gegen die Zuweisungsverfügung hat in der Regel keine aufschiebende Wirkung. Die Beschwerdeinstanz kann von Amtes wegen oder auf Antrag eine andere Anordnung treffen. \*
 
 <sup>3</sup> Mit der Zuweisung an die Gemeinde geht die Pflicht zur finanziellen Unterstützung und Betreuung auf die Gemeinde über. Diese kann die Betreuung Dritten übertragen. \*
 
 <sup>4</sup> Der Regierungsrat legt auf der Grundlage der Abgeltungen des Bundes die Entschädigungen an die Gemeinden fest. \*
 
-###### § 19 Verteilschlüssel und Ersatzabgabe \*
+###### § 18a \* Pflichten der Gemeinden
 
-<sup>1</sup> Der Regierungsrat bestimmt nach Anhörung der Gemeinden den Verteilschlüssel.
+<sup>1</sup> Die Gemeinden sind nach Massgabe ihrer schweizerischen Wohnbevölkerung verpflichtet, die in ihre Zuständigkeit fallenden Personen aufzunehmen.
 
-<sup>2</sup> Gemeinden, die ihre Aufnahmepflicht nicht oder nur teilweise erfüllen, entrichten dem Kanton eine Ersatzabgabe. Diese beträgt maximal Fr. 10.– pro Tag und pro nicht aufgenommene Person. \*
+<sup>2</sup> An die Erfüllung der Aufnahmequote angerechnet werden
 
-<sup>3</sup> Die Aufnahmepflicht der einzelnen Gemeinde erstreckt sich auf die dem Kanton zugewiesenen Personen, verteilt auf die Gemeinden gemäss Einwohnerzahl. \*
+- a) Personen in kantonalen Unterkünften,
+- b) Personen in Bundesunterkünften,
+- c) Personen gemäss Art. 83 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^5].
 
-<sup>4</sup> Mehrere Gemeinden können mittels Vertrag die gemeinsame Erfüllung der Aufnahmepflicht vereinbaren. Für die Ersatzabgabe haften sie dem Kanton solidarisch. \*
+###### § 19 Kantonale Unterkünfte \*
 
-<sup>5</sup> Der Regierungsrat legt die Ersatzabgabe im Detail fest und regelt die Modalitäten für die Abrechnung. \*
+<sup>1</sup> Der Kanton sorgt für die Bereitstellung genügender Unterkünfte zur Unterbringung der in seine Zuständigkeit fallenden Personen. \*
+
+<sup>2</sup> Er kann Unterkünfte erwerben, bauen oder mieten. Diese Aufgabe kann er ganz oder teilweise Dritten übertragen. \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+###### § 19a \* Betrieb der kantonalen Unterkünfte
+
+<sup>1</sup> Der Betrieb der kantonalen Unterkünfte ist Sache des Kantons. Er trägt die Kosten.
+
+<sup>2</sup> Der Kanton kann den Betrieb ganz oder teilweise Dritten übertragen.
+
+<sup>3</sup> Können Personen gemäss § 16 Abs. 1, welche die öffentliche Sicherheit und Ordnung gefährden oder durch ihr Verhalten den ordentlichen Betrieb einer Unterkunft erheblich stören, nicht in ein besonderes Zentrum des Bundes zurückversetzt werden, sind sie in einer kantonalen Unterkunft mit besonderen Einschränkungen gemäss Absatz 5 unterzubringen.
+
+<sup>4</sup> Der Betrieb einer Unterkunft ist in Bezug auf Unterbringung, Betreuung und Sicherheit auf die verschiedenen Zielgruppen wie Familien, unbegleitete minderjährige Personen, alleinreisende Männer oder Ausreisepflichtige auszurichten.
+
+<sup>5</sup> Zur Wahrung eines geordneten Betriebs kann die zuständige kantonale Behörde folgende Anordnungen treffen:
+
+- a) zeitliche und örtliche Beschränkung des Ausgangs,
+- b) Einschränkung des Besuchsrechts,
+- c) Zutrittskontrollen,
+- d) Personen- und Effektenkontrollen,
+- e) Einsatz von elektronischen Mitteln zur Überwachung,
+- f) Erteilung von Verhaltensanweisungen.
+
+<sup>6</sup> Die Durchführung von Personen- und Effektenkontrollen kann Dritten, die Gewähr für eine rechtlich und qualitativ einwandfreie Durchführung bieten, übertragen werden.
+
+<sup>7</sup> Die zuständige kantonale Behörde erlässt die Hausordnungen für die kantonalen Unterkünfte.
+
+###### § 19b \* Ergänzende Vorschriften zur Unterbringung von Asylsuchenden
+
+<sup>1</sup> Der Regierungsrat regelt Einzelheiten und Sanktionen durch Verordnung.
 
 ## 2.2. Rückerstattung
 
@@ -300,7 +347,7 @@ beschliesst:
 
 <sup>3</sup> Unter Vorbehalt von Art. 290 ZGB erheben die Gemeinden jährlich für ihre Aufwändungen im Rahmen der Inkassohilfe bei guten finanziellen Verhältnissen der anspruchsberechtigten Person eine Gebühr. Der Regierungsrat regelt die Einzelheiten und bestimmt die Ansätze.
 
-<sup>4</sup> Die Inkassohilfe gemäss dem internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956[^5] liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. \*
+<sup>4</sup> Die Inkassohilfe gemäss dem internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956[^6] liegt in der Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. \*
 
 ## 3.5. Bevorschussung von Unterhaltsbeiträgen für Kinder
 
@@ -349,7 +396,7 @@ beschliesst:
 
 ###### § 38 Vernachlässigung von Unterhaltspflichten
 
-<sup>1</sup> Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^6] steht den Sozialbehörden der Gemeinden sowie der Kindes- und Erwachsenenschutzbehörde zu. \*
+<sup>1</sup> Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217 Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^7] steht den Sozialbehörden der Gemeinden sowie der Kindes- und Erwachsenenschutzbehörde zu. \*
 
 ## 3.6. Weitere Massnahmen
 
@@ -462,7 +509,7 @@ beschliesst:
 - a) der Anzahl der Fälle, bezogen auf die Bevölkerung der Gemeinde, sowie
 - b) den pro Einwohnerin und Einwohner der Gemeinde entstandenen Nettoaufwändungen im Vergleich zum Kantonsmittel.
 
-<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.[^7] \*
+<sup>4</sup> Massgebend ist die Bevölkerungszahl am 31. Dezember des Beitragsjahres gemäss den Erhebungen des Statistischen Amtes.[^8] \*
 
 ###### § 47a \* Massnahmen gegen häusliche Gewalt
 
@@ -509,6 +556,8 @@ beschliesst:
 
 <sup>3</sup> … \*
 
+<sup>4</sup> Der Regierungsrat regelt durch Verordnung, in welchen Fällen der Kanton anstelle der Standortgemeinde einer kantonalen Unterkunft als Wohnsitzgemeinde von Personen gemäss § 16 Abs. 1 die Folgekosten trägt. \*
+
 ###### § 52 Gemeinde
 
 <sup>1</sup> Die Gemeinde trägt die Kosten für
@@ -553,7 +602,7 @@ beschliesst:
 
 <sup>3</sup> Die Beschwerdefrist beträgt 30 Tage. \*
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^8]. \*
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^9]. \*
 
 # 8. Strafbestimmungen
 
@@ -569,7 +618,7 @@ beschliesst:
 
 ###### § 60 Übergangsrecht
 
-<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^9] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
+<sup>1</sup> Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936[^10] dauernd durch ihn unterstützten Personen mit Aargauer Bürgerrecht.
 
 <sup>2</sup> Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und Verfahren und deren Kostenverteilung ist das bisherige Recht anwendbar, soweit es um Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
 
@@ -580,7 +629,7 @@ beschliesst:
 - a) die rückerstattungspflichtige Person nicht mehr im Kanton Aargau Wohnsitz hat oder
 - b) der Kanton eine schriftliche Rückerstattungsverpflichtung, eine pfandrechtliche Sicherstellung oder eine Forderungsabtretung besitzt.
 
-<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^10] als anerkannt.
+<sup>5</sup> Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes[^11] als anerkannt.
 
 <sup>6</sup> Bewilligungspflichtige stationäre Einrichtungen mit sozialer Zweckbestimmung im Sinne von § 57 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung einzureichen.
 
@@ -592,19 +641,19 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Sozialhilfegesetz vom 2. März 1982[^11] mit Ausnahme der §§ 42 und 44;
-- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^12];
-- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^13].
+- a) das Sozialhilfegesetz vom 2. März 1982[^12] mit Ausnahme der §§ 42 und 44;
+- b) das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 12. November 1946[^13];
+- c) das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915[^14].
 
-<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^14] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^15] wird wie folgt geändert:
+<sup>2</sup> Das Gesundheitsgesetz (GesG) vom 10. November 1987[^15] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^16] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^16] wird wie folgt geändert:
+
+*Text im betreffenden Erlass eingefügt.*
+
+<sup>4</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^17] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -632,7 +681,7 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 10. Juni 2001.*
 
-*Inkrafttreten: 1. Januar 2003*[^17]
+*Inkrafttreten: 1. Januar 2003*[^18]
 
 2002 S. 254
 
@@ -681,6 +730,21 @@ i.V. Meier
 | 06.12.2011 | 01.01.2013 | § 38 Abs. 1 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 42 Abs. 1, lit. e) | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 42 Abs. 1, lit. f) | eingefügt | 2012/6-03 |
+| 05.05.2015 | 01.01.2016 | § 17a | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 18 | Titel geändert | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 18 Abs. 1 | geändert | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 18 Abs. 1<sup>bis</sup> | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 18 Abs. 2 | geändert | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 18a | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19 | Titel geändert | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19 Abs. 1 | geändert | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19 Abs. 2 | geändert | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19 Abs. 3 | aufgehoben | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19 Abs. 4 | aufgehoben | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19 Abs. 5 | aufgehoben | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19a | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 19b | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 51 Abs. 4 | eingefügt | 2015/6-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -688,13 +752,27 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 06.03.2001 | 01.01.2003 | Erstfassung | 2002 S. 254 |
 | § 1a | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 329 |
+| § 17a | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 18 | 05.05.2015 | 01.01.2016 | Titel geändert | 2015/6-02 |
+| § 18 Abs. 1 | 05.05.2015 | 01.01.2016 | geändert | 2015/6-02 |
+| § 18 Abs. 1<sup>bis</sup> | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 18 Abs. 2 | 05.05.2015 | 01.01.2016 | geändert | 2015/6-02 |
 | § 18 Abs. 3 | 22.06.2004 | 01.01.2005 | geändert | 2004 S. 189 |
 | § 18 Abs. 4 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 189 |
+| § 18a | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 19 | 22.06.2004 | 01.01.2005 | Titel geändert | 2004 S. 190 |
+| § 19 | 05.05.2015 | 01.01.2016 | Titel geändert | 2015/6-02 |
+| § 19 Abs. 1 | 05.05.2015 | 01.01.2016 | geändert | 2015/6-02 |
 | § 19 Abs. 2 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
+| § 19 Abs. 2 | 05.05.2015 | 01.01.2016 | geändert | 2015/6-02 |
 | § 19 Abs. 3 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
+| § 19 Abs. 3 | 05.05.2015 | 01.01.2016 | aufgehoben | 2015/6-02 |
 | § 19 Abs. 4 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
+| § 19 Abs. 4 | 05.05.2015 | 01.01.2016 | aufgehoben | 2015/6-02 |
 | § 19 Abs. 5 | 22.06.2004 | 01.01.2005 | eingefügt | 2004 S. 190 |
+| § 19 Abs. 5 | 05.05.2015 | 01.01.2016 | aufgehoben | 2015/6-02 |
+| § 19a | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 19b | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 27 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 27 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 31 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -716,6 +794,7 @@ i.V. Meier
 | § 49 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
 | § 49 Abs. 2 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 290 |
 | § 51 Abs. 3 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 392 |
+| § 51 Abs. 4 | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 52 Abs. 1, lit. d) | 18.01.2011 | 01.07.2011 | geändert | 2011/3-17 |
 | § 52 Abs. 1, lit. e) | 18.01.2011 | 01.07.2011 | eingefügt | 2011/3-17 |
 | § 56 | 02.05.2006 | 01.01.2007 | aufgehoben | 2006 S. 133 |
@@ -732,16 +811,17 @@ i.V. Meier
 [^2]: SR 851.1
 [^3]: SR 210
 [^4]: Heute: Departement Gesundheit und Soziales
-[^5]: SR 0.274.15
-[^6]: SR 311.0
-[^7]: Heute: Statistik Aargau
-[^8]: SAR 271.200
-[^9]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
-[^10]: Heute: Departement Gesundheit und Soziales
-[^11]: AGS Bd. 11 S. 13; 1995 S. 146
-[^12]: AGS Bd. 3 S. 479; Bd. 5 S. 303
-[^13]: AGS Bd. 2 S. 128; Bd. 10 S. 310
-[^14]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
-[^15]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^16]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
-[^17]: RRB vom 6. März 2002 (AGS 2002 S. 275)
+[^5]: SR 142.20
+[^6]: SR 0.274.15
+[^7]: SR 311.0
+[^8]: Heute: Statistik Aargau
+[^9]: SAR 271.200
+[^10]: AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
+[^11]: Heute: Departement Gesundheit und Soziales
+[^12]: AGS Bd. 11 S. 13; 1995 S. 146
+[^13]: AGS Bd. 3 S. 479; Bd. 5 S. 303
+[^14]: AGS Bd. 2 S. 128; Bd. 10 S. 310
+[^15]: AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
+[^16]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^17]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367 (SAR 210.100)
+[^18]: RRB vom 6. März 2002 (AGS 2002 S. 275)
