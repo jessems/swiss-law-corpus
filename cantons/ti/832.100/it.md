@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "832.100"
 title: "Legge concernente l’istituzione dell’azienda cantonale dei rifiuti"
 lang: "it"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/108118/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/108121/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20408"
 format: "pdf"
 ---
@@ -73,8 +73,6 @@ a) il Consiglio di amministrazione;
 Cpv. introdotto dalla L 9.11.2010; in vigore dal 1.2.2011 - BU 2011, 37.
 Cpv. modificato dalla L 9.11.2010; in vigore dal 1.2.2011 - BU 2011, 37.
 
-1
-
 b)
 c)
 
@@ -123,8 +121,8 @@ a) stipula i contratti di lavoro con il personale;
 b) assume, sospende, destituisce i membri della Direzione;
 c) esercita la sorveglianza sulle persone incaricate della gestione.
 Compiti finanziari
+1Il Consiglio di amministrazione in particolare:
 Art. 14
-Il Consiglio di amministrazione in particolare:
 a) stipula con il Consiglio di Stato i contratti di prestazione;
 b) propone al Consiglio di Stato, sulla base dei contratti di prestazione, l’ammontare annuale
 delle tasse di smaltimento;
@@ -132,7 +130,16 @@ c) elabora la relazione annuale sulla gestione e la trasmette al Gran Consiglio 
 d) contrae i prestiti necessari;
 e) decide circa l’alienazione di beni patrimoniali, riservata, per gli immobili, l’approvazione del
 Consiglio di Stato giusta l’art. 21 lett. i).
+2L’ACR versa allo Stato un contributo annuo di fr. 2’000’000.– per la pianificazione cantonale dello
+smaltimento dei rifiuti e a compensazione dei vantaggi derivanti dalla sua forma giuridica di
+3
+azienda cantonale.
+
 Convocazione e sedute
+3
+
+Cpv. introdotto dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71.
+
 1Il Consiglio di amministrazione si riunisce, su convocazione del Presidente, ogni
 Art. 15
 qualvolta gli affari lo richiedono o a seguito di una richiesta scritta e motivata di almeno due
@@ -140,9 +147,6 @@ membri del Consiglio o del Direttore.
 2Il Consiglio può validamente deliberare se sono presenti almeno tre membri.
 3Il Consiglio decide a maggioranza dei presenti. I membri del Consiglio di amministrazione non
 possono astenersi dal voto.
-
-2
-
 4In caso di parità decide il voto del Presidente o chi ne fa le veci.
 5Le deliberazioni del Consiglio sono consegnate in un verbale.
 
@@ -194,22 +198,18 @@ approva l’alienazione dei beni immobili di cui all’art. 14 lett. e);
 l)
 fissa le tasse come all’art. 24;
 m) accorda all’ACR le necessarie fideiussioni.
-3
+4
 
 Capitolo IIIa
 Rimedi di diritto
-Autorità di ricorso
-4
-Art. 21a Contro le decisioni di diritto amministrativo dell’ACR è dato ricorso al Tribunale
-cantonale amministrativo.
-3
 4
 
 Capitolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
 
-3
-
+Autorità di ricorso
+5
+Art. 21a Contro le decisioni di diritto amministrativo dell’ACR è dato ricorso al Tribunale
+cantonale amministrativo.
 Capitolo IV
 Finanziamento
 Principi
@@ -264,17 +264,18 @@ Sussidio speciale
 1Il Consiglio di Stato entro 60 giorni dall’entrata in vigore della presente legge - con la
 Art. 28
 presentazione dei preventivi di spesa e i piani di finanziamento per la costruzione del nuovo
+5
+
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 39.
+
 impianto cantonale di termodistruzione dei rifiuti urbani non riciclabili e di quelli ad essi assimilabili
 - provvederà a richiedere un sussidio speciale per la costruzione del nuovo impianto cantonale di
 termodistruzione dei rifiuti urbani non riciclabili e di quelli ad essi assimilabili che verrà stanziato
 dal Gran Consiglio con decreto legislativo sottoposto a referendum facoltativo.
 2L’inizio dei lavori dell’impianto potrà aver luogo solo dopo lo stanziamento del sussidio speciale di
 cui al cpv. 1.
-
-4
-
 Abrogazione di legge
-5
+6
 Art. 29
 La legge concernente l’istituzione di un Ente per lo smaltimento dei rifiuti del
 Sottoceneri del 20 giugno 1988 è abrogata a far tempo della decisione del Consiglio di Stato di cui
@@ -283,16 +284,14 @@ Entrata in vigore
 Art. 30
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-6
+7
 vigore.
 
 Pubblicata nel BU 2004, 219.
 
-5
+6
 
 Abrogazione formale con effetto 1° gennaio 2007 della L concernente l’istituzione di un Ente per lo
 smaltimento dei rifiuti del Sottoceneri del 20 giugno 1988 - BU 2007, 487.
-6
+7
 Entrata in vigore: 21 maggio 2004 - BU 2004, 219.
-
-5
