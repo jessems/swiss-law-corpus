@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "681.100"
 title: "Gesetz über die Aargauische Kantonalbank"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.100/versions/470/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/681.100/versions/3777/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/92"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Aargauische Kantonalbank
 
 (AKBG)
 
-Vom 27.03.2007 (Stand 01.01.2007)
+Vom 27.03.2007 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -47,7 +47,9 @@ beschliesst:
 
 <sup>1</sup> Der Kanton stellt das gemäss den banken- und börsenrechtlichen Bestimmungen und für die Geschäftsentwicklung erforderliche Grundkapital zur Verfügung.
 
-<sup>2</sup> Die Bank erstattet dem Kanton dessen marktgerechte Refinanzierungskosten.
+<sup>2</sup> … \*
+
+<sup>3</sup> Das Grundkapital zählt zum Eigenkapital der Bank. \*
 
 ###### § 5 Staatsgarantie
 
@@ -67,15 +69,20 @@ beschliesst:
 
 ###### § 7 Bankrat
 
-<sup>1</sup> Der Bankrat besteht aus sieben bis neun Mitgliedern, die für eine Amtsdauer von vier Jahren gewählt werden. Die gesamte Amtszeit eines Mitglieds darf 16 Jahre nicht überschreiten und endet in jedem Fall mit der Vollendung des 70. Altersjahrs.
+<sup>1</sup> Der Bankrat besteht aus sieben bis neun Mitgliedern, die für eine Amtsdauer von vier Jahren gewählt werden. \*
 
 <sup>2</sup> Auf Antrag des Regierungsrats wählt der Grosse Rat die Mitglieder sowie die Präsidentin oder den Präsidenten.
 
-<sup>3</sup> Die Vorsteherin oder der Vorsteher des Departements Finanzen und Ressourcen ist als Vertreterin beziehungsweise als Vertreter des Regierungsrats von Amtes wegen Mitglied des Bankrats.
+<sup>3</sup> … \*
 
 ###### § 8 Wahlvoraussetzungen
 
-<sup>1</sup> Wählbar in den Bankrat sind Personen, die Gewähr für eine einwandfreie Geschäftstätigkeit bieten und einen guten Ruf geniessen.
+<sup>1</sup> Wählbar in den Bankrat sind Personen, die \*
+
+- a) \* Gewähr für eine einwandfreie Geschäftstätigkeit bieten,
+- b) \* einen guten Ruf geniessen,
+- c) \* bei Amtsantritt das 68. Altersjahr noch nicht vollendet haben,
+- d) \* bei Amtsantritt noch nicht 14 Jahre dem Bankrat angehört haben.
 
 <sup>2</sup> Die Mehrheit des Bankrats verfügt insbesondere über ausgewiesene Kenntnisse in Unternehmensführung oder in den Bereichen Finanzdienstleistung, Rechnungslegung oder Recht.
 
@@ -115,6 +122,14 @@ beschliesst:
 
 <sup>2</sup> Ihr obliegt nach Massgabe des Geschäfts- und Organisationsreglements die gesamte Führung der Geschäfte. Zudem ist sie für die Vertretung der Bank nach aussen zuständig, soweit diese Aufgabe nicht dem Bankrat vorbehalten ist.
 
+<sup>3</sup> Der Bruttolohn eines Mitglieds der Geschäftsleitung beträgt maximal das Doppelte des Bruttolohns eines Mitglieds des Regierungsrats. \*
+
+<sup>4</sup> Die Mitglieder der Geschäftsleitung erhalten im Verhältnis zu ihrem Lohn maximal die gleichen Vorsorgebeiträge wie alle anderen Mitarbeitenden. \*
+
+<sup>5</sup> Der Grosse Rat kann den Bruttolohn und die Vorsorgeleistungen an die Entwicklung der wirtschaftlichen Rahmenbedingungen sowie der Teuerung anpassen. \*
+
+<sup>6</sup> Die Mitglieder der Geschäftsleitung erhalten keine Abgangs- oder andere Entschädigung, keine Vergütung im Voraus, keine Prämie für Käufe und Verkäufe von anderen Gesellschaften und keinen zusätzlichen Berater- oder Arbeitsvertrag von einer anderen Gesellschaft der Gruppe. \*
+
 ###### § 12 Unvereinbarkeit
 
 <sup>1</sup> Die Mitglieder des Bankrats dürfen nicht als Angestellte, Beauftragte oder Organe eines die Bank in ihrem Kerngeschäft und in ihrem Hauptgeschäftskreis konkurrenzierenden Unternehmens tätig sein.
@@ -136,8 +151,11 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat
 
 - a) genehmigt das Geschäfts- und Organisationsreglement,
-- b) genehmigt die Entschädigungen des Bankrats,
-- c) kann jederzeit von einer unabhängigen, durch die Eidgenössische Bankenkommission anerkannten Revisionsstelle eine besondere Untersuchung veranlassen, wenn dies zur Wahrnehmung der Eigentümerrechte des Kantons erforderlich ist.
+- b) \* genehmigt das Vergütungsreglement inklusive Nebenleistungen des Bankrats und die Vergütungen der einzelnen Mitglieder des Bankrats,
+- b<sup>bis</sup>) \* genehmigt das Vergütungsreglement inklusive Nebenleistungen und die Gesamtvergütung der Geschäftsleitung,
+- b<sup>ter</sup>) \* genehmigt die Vergütung der oder des Vorsitzenden der Geschäftsleitung,
+- c) \* kann jederzeit von einer unabhängigen, durch die Eidgenössische Bankenkommission anerkannten Revisionsstelle eine besondere Untersuchung veranlassen, wenn dies zur Wahrnehmung der Eigentümerrechte des Kantons erforderlich ist,
+- d) \* beschliesst auf Antrag des Bankrats Käufe und Teilkäufe sowie Verkäufe und Teilverkäufe von anderen Gesellschaften ab einer Höhe von Fr. 20 Mio.
 
 ###### § 15 Grosser Rat
 
@@ -149,7 +167,7 @@ beschliesst:
 - d) beschliesst über die Entlastung der Mitglieder des Bankrats,
 - e) kann Mitglieder des Bankrats nach vorheriger Anhörung abberufen, wobei Entschädigungsansprüche der Abberufenen vorbehalten bleiben.
 
-<sup>2</sup> Er kann veranlassen, dass der Regierungsrat eine besondere Untersuchung nach § 14 lit. c einleitet.
+<sup>2</sup> Er kann veranlassen, dass der Regierungsrat eine besondere Untersuchung nach § 14 lit. c einleitet. \*
 
 # 4. Jahresrechnung und Gewinnverwendung
 
@@ -161,7 +179,9 @@ beschliesst:
 
 ###### § 17 Gewinnverwendung
 
-<sup>1</sup> Der für die Ausschüttung massgebende Betrag ergibt sich aus dem Jahresgewinn und der Zuweisung an die Reserven für allgemeine Bankrisiken abzüglich der Verzinsung des Grundkapitals. Das Ziel eines Eigenkapitaldeckungsgrades von mindestens 165 % (ohne Eigenmittelrabatt) ist mitzuberücksichtigen.
+<sup>1</sup> Der für die Ausschüttung massgebende Betrag ergibt sich aus dem Jahresgewinn und der Zuweisung an die Reserven für allgemeine Bankrisiken. \*
+
+<sup>2</sup> Bei der Gewinnverwendung ist als Ziel mitzuberücksichtigen, dass die Gesamtkapitalquote die regulatorischen Mindestanforderungen um vier Prozentpunkte übersteigt. \*
 
 # 5. Verantwortlichkeit und Schweigepflicht
 
@@ -189,7 +209,7 @@ beschliesst:
 
 ###### § 21 Übergangsrecht
 
-<sup>1</sup> Die vor Inkrafttreten dieses Gesetzes gewählten Mitglieder des Bankrats bleiben bis zum Ablauf ihrer Amtsperiode im Amt.
+<sup>1</sup> … \*
 
 Aarau, 27. März 2007
 
@@ -216,11 +236,55 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 27.03.2007 | 01.01.2007 | Erlass | Erstfassung | 2007 S. 148 |
+| 30.06.2015 | 01.01.2016 | § 4 Abs. 2 | aufgehoben | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 4 Abs. 3 | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 7 Abs. 1 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 7 Abs. 3 | aufgehoben | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 8 Abs. 1, lit. a) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 8 Abs. 1, lit. b) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 8 Abs. 1, lit. c) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 8 Abs. 1, lit. d) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 11 Abs. 3 | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 11 Abs. 4 | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 11 Abs. 5 | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 11 Abs. 6 | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 14 Abs. 1, lit. b) | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 14 Abs. 1, lit. b<sup>bis</sup>) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 14 Abs. 1, lit. b<sup>ter</sup>) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 14 Abs. 1, lit. c) | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 14 Abs. 1, lit. d) | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 15 Abs. 2 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 17 Abs. 1 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 17 Abs. 2 | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 21 Abs. 1 | aufgehoben | 2015/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.03.2007 | 01.01.2007 | Erstfassung | 2007 S. 148 |
+| § 4 Abs. 2 | 30.06.2015 | 01.01.2016 | aufgehoben | 2015/6-10 |
+| § 4 Abs. 3 | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 7 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 7 Abs. 3 | 30.06.2015 | 01.01.2016 | aufgehoben | 2015/6-10 |
+| § 8 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 8 Abs. 1, lit. a) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 8 Abs. 1, lit. b) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 8 Abs. 1, lit. c) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 8 Abs. 1, lit. d) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 11 Abs. 3 | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 11 Abs. 4 | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 11 Abs. 5 | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 11 Abs. 6 | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 14 Abs. 1, lit. b) | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 14 Abs. 1, lit. b<sup>bis</sup>) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 14 Abs. 1, lit. b<sup>ter</sup>) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 14 Abs. 1, lit. c) | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 14 Abs. 1, lit. d) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 15 Abs. 2 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 17 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 17 Abs. 2 | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 21 Abs. 1 | 30.06.2015 | 01.01.2016 | aufgehoben | 2015/6-10 |
 
 [^1]: RRB vom 29. August 2007
