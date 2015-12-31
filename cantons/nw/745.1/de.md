@@ -3,105 +3,88 @@ jurisdiction: "NW"
 number: "745.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2001-06-01"
-source: "https://www.lexfind.ch/tolv/64071/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/745.1/versions/716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12249"
-format: "pdf"
+format: "lexwork"
 ---
 
-745.1 Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih
-(Kantonales Arbeitsvermittlungsgesetz)
-vom 07. Februar 2001 1
+745.1
+
+Einführungsgesetz<br>zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih \*
+
+(Kantonales Arbeitsvermittlungsgesetz, kAVG)
+
+vom 07.02.2001 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 1989 über die
-Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) 2 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)[^1],
+
 beschliesst:
-I.
 
-PRIVATE ARBEITSVERMITTLUNG UND PERSONALVERLEIH
+# 1 Private Arbeitsvermittlung und Personalverleih
 
-Art. 1
+###### Art. 1 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Das kantonale Arbeitsamt vollzieht die Vorschriften über die private Arbeitsvermittlung und den Personalverleih.
 
-Das kantonale Arbeitsamt vollzieht die Vorschriften über die private Arbeitsvermittlung und den Personalverleih.
-Art. 2
+###### Art. 2 Kaution
 
-Kaution
+<sup>1</sup> Die von den Personalverleiherinnen und Personalverleihern zu leistende Kaution ist beim kantonalen Arbeitsamt zu hinterlegen.
 
-1 Die von den Personalverleiherinnen und Personalverleihern zu leistende Kaution ist beim kantonalen Arbeitsamt zu
-hinterlegen.
-2 Die Höhe der Kaution wird gemäss den Bestimmungen der eidgenössischen Arbeitsvermittlungsgesetzgebung
-bemessen.
+<sup>2</sup> Die Höhe der Kaution wird gemäss den Bestimmungen der eidgenössischen Arbeitsvermittlungsgesetzgebung bemessen.
 
-II.
+# 2 Öffentliche Arbeitsvermittlung
 
-ÖFFENTLICHE ARBEITSVERMITTLUNG
+###### Art. 3 Zuständigkeit
 
-Art. 3
+<sup>1</sup> Das kantonale Arbeitsamt vollzieht die Vorschriften über die öffentliche Arbeitsvermittlung, soweit durch die Gesetzgebung keine andere Vollzugsbehörde bestimmt wird.
 
-Zuständigkeit
+###### Art. 4 Beiträge
 
-Das kantonale Arbeitsamt vollzieht die Vorschriften über die öffentliche Arbeitsvermittlung, soweit durch die
-Gesetzgebung keine andere Vollzugsbehörde bestimmt wird.
-Art. 4
+<sup>1</sup> Der Kanton kann Massnahmen der Arbeitsvermittlung, die der Verhinderung von Arbeitslosigkeit oder der Eingliederung von Personen in den Erwerbsprozess dienen, durch Beiträge fördern.
 
-Beiträge
+# 3 Rechtsschutz und Schlussbestimmungen
 
-Der Kanton kann Massnahmen der Arbeitsvermittlung, die der Verhinderung von Arbeitslosigkeit oder der Eingliederung
-von Personen in den Erwerbsprozess dienen, durch Beiträge fördern.
-III.
+###### Art. 5 \* …
 
-RECHTSSCHUTZ UND SCHLUSSBESTIMMUNGEN
+###### Art. 6 Vollzug
 
-Art. 5
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 
-Beschwerde
+###### Art. 7 Aufhebung bisherigen Rechts
 
-1 Verfügungen des kantonalen Arbeitsamtes können binnen 20 Tagen nach erfolgter Zustellung bei der zuständigen
-Direktion angefochten werden.
-2 Beschwerdeentscheide der zuständigen Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde
-beim Verwaltungsgericht angefochten werden.
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-Art. 6
+- 1. das Einführungsgesetz vom 27. April 1969 zur Bundesgesetzgebung über die Arbeitsvermittlung[^2];
+- 2. die Vollziehungsverordnung vom 3. April 1970 zum Einführungsgesetz zur Bundesgesetzgebung über die Arbeitsvermittlung[^3].
 
-Vollzug
+###### Art. 8 Inkrafttreten
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
-Art. 7
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Aufhebung bisherigen Rechts
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^4] fest.
 
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1.
+A 2001, 207, 653
 
-das Einführungsgesetz vom 27. April 1969 zur Bundesgesetzgebung über die Arbeitsvermittlung 3 ,
+# Änderungstabelle - Nach Beschluss
 
-2.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.02.2001 | 01.06.2001 | Erlass | Erstfassung | A 2001, 207, 653 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 5 | aufgehoben | A 2015, 881, 1338 |
 
-die Vollziehungsverordnung vom 3. April 1970 zum Einführungsgesetz zur Bundesgesetzgebung über die
-Arbeitsvermittlung 4 .
+# Änderungstabelle - Nach Artikel
 
-Art. 8
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.02.2001 | 01.06.2001 | Erstfassung | A 2001, 207, 653 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 5 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-
-Endnoten
-1
-
-A 2001, 207, 653; in Kraft seit 1. Juni 2001
-
-2
-
-SR 823.11
-
-3
-
-A 1960, 519
-
-4
-
-A 1970, 594,925
+[^1]: SR 823.11
+[^2]: A 1960, 519
+[^3]: A 1970, 594, 925
+[^4]: In Kraft seit 1. Juni 2001
