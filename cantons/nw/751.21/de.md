@@ -3,197 +3,128 @@ jurisdiction: "NW"
 number: "751.21"
 title: "Verordnung zum Gesetz über die Wohnbau- und Eigentumsförderung"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/64048/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/751.21/versions/714/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12244"
-format: "pdf"
+format: "lexwork"
 ---
 
-751.21 Verordnung zum Gesetz über die Wohnbau- und Eigentumsförderung
-vom 21. Dezember 1994 1
+751.21
+
+Verordnung<br>zum Gesetz über die Wohnbau- und Eigentumsförderung \*
+
+(Kantonale Wohnbauverordnung, kWEV)
+
+vom 21.12.1994 (Stand 01.01.2016)
+
 Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 5 des Gesetzes vom 23. Oktober 1994 über die
-Wohnbau- und Eigentumsförderung 2 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 5 des Gesetzes vom 23. Oktober 1994 über die Wohnbau- und Eigentumsförderung[^1],
+
 beschliesst:
-§ 1
 
-Regierungsrat
+###### § 1 Regierungsrat
 
-1 Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen und kantonalen Bestimmungen über die
-Wohnbau- und Eigentumsförderung aus.
-2
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen und kantonalen Bestimmungen über die Wohnbau- und Eigentumsförderung aus.
 
-Es obliegen ihm insbesondere:
+<sup>2</sup> Es obliegen ihm insbesondere:
 
-1.
+- 1. Ausübung des gesetzlichen Kaufs- oder Vorkaufsrechts gemäss der Bundesgesetzgebung über die Wohnbau- und Eigentumsförderung;
+- 2. Antragstellung an den Landrat betreffend die Bewilligung von Rahmenkrediten gemäss Art. 4 des Gesetzes über die Wohnbau- und Eigentumsförderung.
 
-Ausübung des gesetzlichen Kaufs- oder Vorkaufsrechts gemäss der Bundesgesetzgebung über die Wohnbau- und
-Eigentumsförderung;
+###### § 2 Direktion
 
-2.
+<sup>1</sup> Die zuständige Direktion übt unter dem Vorbehalt der Befugnisse des Bundes die Leitung über den Vollzug der eidgenössischen und kantonalen Vorschriften über die Wohnbau- und Eigentumsförderung aus.
 
-Antragstellung an den Landrat betreffend die Bewilligung von Rahmenkrediten gemäss Art. 4 des Gesetzes über
-die Wohnbau- und Eigentumsförderung.
+<sup>2</sup> Es obliegen ihr insbesondere:
 
-§ 2
+- 1. Anhörung der Gemeinden in bezug auf die Festlegung der erforderlichen Rahmenkredite gemäss Art. 4 des Gesetzes über die Wohnbau- und Eigentumsförderung;
+- 2. Vollzug aller Massnahmen gemäss der eidgenössischen und kantonalen Gesetzgebung über die Wohnbau- und Eigentumsförderung, die nicht andern Organen übertragen sind.
 
-Direktion
+###### § 3 Amt für Wohnbau und Eigentumsförderung
 
-1 Die zuständige Direktion übt unter dem Vorbehalt der Befugnisse des Bundes die Leitung über den Vollzug der
-eidgenössischen und kantonalen Vorschriften über die Wohnbau- und Eigentumsförderung aus.
-2
+<sup>1</sup> Das kantonale Amt für Wohnbau- und Eigentumsförderung (kantonales Amt) ist zuständig für den Vollzug der eidgenössischen und kantonalen Wohnbau- und Eigentumsförderungsgesetzgebung.
 
-Es obliegen ihr insbesondere:
+<sup>2</sup> Es obliegen ihm insbesondere:
 
-1.
+- 1. Beratung von Gesuchstellern über eidgenössische und kantonale Förderungsmassnahmen;
+- 2. Vorprüfung von Gesuchen und Weiterleitung von Gesuchen zuhanden des zuständigen Bundesamtes;
+- 3. Zusammenarbeit mit dem zuständigen Bundesamt;
+- 4. Überprüfung der Einhaltung von Bedingungen und Auflagen;
+- 5. Entscheid über die Gewährung von Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung; vorbehalten bleibt die Gewährung von Zusatzverbilligungen des Bundes;
+- 6. Vollzug der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
-Anhörung der Gemeinden in bezug auf die Festlegung der erforderlichen Rahmenkredite gemäss Art. 4 des
-Gesetzes über die Wohnbau- und Eigentumsförderung;
+###### § 4 Gesuch
 
-2.
+<sup>1</sup> Wer Zusatzverbilligungen beansprucht, hat das entsprechende Gesuch beim kantonalen Amt einzureichen.
 
-Vollzug aller Massnahmen gemäss der eidgenössischen und kantonalen Gesetzgebung über die Wohnbau- und
-Eigentumsförderung, die nicht andern Organen übertragen sind.
+###### § 5 Prüfung des Gesuches
 
-§ 3
+<sup>1</sup> Das kantonale Amt prüft das Gesuch und erhebt die für die Leistung von Beiträgen erforderlichen Steuerwerte.
 
-Amt für Wohnbau und Eigentumsförderung
+<sup>2</sup> Es überweist das Gesuch dem zuständigen Bundesamt für die Zusicherung von Bundesbeiträgen.
 
-1 Das kantonale Amt für Wohnbau- und Eigentumsförderung (kantona-les Amt) ist zuständig für den Vollzug der
-eidgenössischen und kantonalen Wohnbau- und Eigentumsförderungsgesetzgebung.
-2
+###### § 6 Beitragsempfänger 1. Bewohner
 
-Es obliegen ihm insbesondere:
+<sup>1</sup> Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung werden für folgende Bewohner entrichtet:
 
-1.
+- 1. Familien und Alleinstehende mit unmündigen Kindern;
+- 2. Invalide und Betagte;
+- 3. weitere Personen im Sinne der Bestimmungen der eidgenössischen Wohnbau- und Eigentumsförderungsgesetzgebung.
 
-Beratung von Gesuchstellern über eidgenössische und kantonale Förderungsmassnahmen;
+###### § 7 2. Gesuchsteller
 
-2.
+<sup>1</sup> Reichen die verfügbaren Kredite für die Gewährung von Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung nicht aus, werden die Förderungsmassnahmen nach folgenden Prioritäten zugesichert:
 
-Vorprüfung von Gesuchen und Weiterleitung von Gesuchen zuhanden des zuständigen Bundesamtes;
+- 1. privatrechtliche Organisationen und Träger des gemeinnützigen Wohnungsbaus;
+- 2. Private und Korporationen;
+- 3. Gemeinden.
 
-3.
+<sup>2</sup> Der Regierungsrat kann für den Zeitraum eines Rahmenkredites gemeindeweise Kontingente festlegen.
 
-Zusammenarbeit mit dem zuständigen Bundesamt;
+<sup>3</sup> Als gemeinnützig gelten Organisationen und Träger, deren Tätigkeit nicht gewinnstrebend ist und deren statutarischer Zweck auf die Deckung des Bedarfs an preisgünstigen Wohnungen ausgerichtet ist.
 
-4.
+<sup>4</sup> Für Zweit- und Ferienwohnungen werden keine Leistungen im Sinne der Gesetzgebung über die Wohnbau- und Eigentumsförderung entrichtet.
 
-Überprüfung der Einhaltung von Bedingungen und Auflagen;
+###### § 8 Verfügung
 
-5.
+<sup>1</sup> Liegt die Zusicherung der Leistung von Bundesbeiträgen vor, verfügt das kantonale Amt unter Berücksichtigung von bewilligten Rahmenkrediten über die Leistung von jährlichen, nicht rückzahlbaren Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung.
 
-Entscheid über die Gewährung von Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und
-Eigentumsförderung; vorbehalten bleibt die Gewährung von Zusatzverbilligungen des Bundes;
+###### § 9 Kontrolle
 
-6.
+<sup>1</sup> Das zuständige Steueramt meldet dem kantonalen Amt auf Gesuch hin die provisorischen und definitiven Veranlagungen für die direkte Bundessteuer von Personen, die Leistungen gemäss den eidgenössischen und kantonalen Bestimmungen über die Wohnbau- und Eigentumsförderung erhalten.
 
-Vollzug der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
+<sup>2</sup> Reicht der Empfänger von Zusatzverbilligungen die Steuererklärung nicht fristgemäss ein, wird die Leistung von Zusatzverbilligungen sistiert.
 
-§ 4
+###### § 10 \* …
 
-Gesuch
+###### § 11 Übergangsbestimmung
 
-Wer Zusatzverbilligungen beansprucht, hat das entsprechende Gesuch beim kantonalen Amt einzureichen.
-§ 5
+<sup>1</sup> Gesuchsteller, die vor dem 1. Januar 1995 Zusicherungen von Bundesbeiträgen erhalten haben, sind vom Empfang von Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung ausgeschlossen.
 
-Prüfung des Gesuches
+###### § 12 Rechtskraft
 
-1
+<sup>1</sup> Die Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 
-Das kantonale Amt prüft das Gesuch und erhebt die für die Leistung von Beiträgen erforderlichen Steuerwerte.
+<sup>2</sup> Sie tritt gemäss Art. 46 des Organisationsgesetzes[^2] rückwirkend auf den 1. Januar 1995 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
-2
+A 1994, 2625; A 1995, 511
 
-Es überweist das Gesuch dem zuständigen Bundesamt für die Zusicherung von Bundesbeiträgen.
+# Änderungstabelle - Nach Beschluss
 
-§ 6
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.12.1994 | 01.01.1995 | Erlass | Erstfassung | A 1994, 2625; A 1995, 511 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | § 10 | aufgehoben | A 2015, 881, 1338 |
 
-Beitragsempfänger
-1. Bewohner
+# Änderungstabelle - Nach Artikel
 
-Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung werden für folgende
-Bewohner entrichtet:
-
-1.
-
-Familien und Alleinstehende mit unmündigen Kindern;
-
-2.
-
-Invalide und Betagte;
-
-3.
-
-weitere Personen im Sinne der Bestimmungen der eidgenössischen Wohnbau- und
-Eigentumsförderungsgesetzgebung.
-
-§ 7
-
-2. Gesuchsteller
-
-1 Reichen die verfügbaren Kredite für die Gewährung von Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die
-Wohnbau- und Eigentumsförderung nicht aus, werden die Förderungsmassnahmen nach folgenden Prioritäten
-zugesichert:
-
-1.
-
-privatrechtliche Organisationen und Träger des gemeinnützigen Wohnungsbaus;
-
-2.
-
-Private und Korporationen;
-
-3.
-
-Gemeinden.
-2
-
-Der Regierungsrat kann für den Zeitraum eines Rahmenkredites gemeindeweise Kontingente festlegen.
-
-3 Als gemeinnützig gelten Organisationen und Träger, deren Tätigkeit nicht gewinnstrebend ist und deren
-statutarischer Zweck auf die Deckung des Bedarfs an preisgünstigen Wohnungen ausgerichtet ist.
-4 Für Zweit- und Ferienwohnungen werden keine Leistungen im Sinne der Gesetzgebung über die Wohnbau- und
-Eigentumsförderung entrichtet.
-
-§ 8
-
-Verfügung
-
-Liegt die Zusicherung der Leistung von Bundesbeiträgen vor, verfügt das kantonale Amt unter Berücksichtigung von
-bewilligten Rahmenkrediten über die Leistung von jährlichen, nicht rückzahlbaren Zusatzverbilligungen gemäss Art. 2
-des Gesetzes über die Wohnbau- und Eigentumsförderung.
-§ 9
-
-Kontrolle
-
-1 Das zuständige Steueramt meldet dem kantonalen Amt auf Gesuch hin die provisorischen und definitiven
-Veranlagungen für die direkte Bundessteuer von Personen, die Leistungen gemäss den eidgenössischen und
-kantonalen Bestimmungen über die Wohnbau- und Eigentumsförderung erhalten.
-2 Reicht der Empfänger von Zusatzverbilligungen die Steuererklärung nicht fristgemäss ein, wird die Leistung von
-Zusatzverbilligungen sistiert.
-
-§ 10
-
-Rechtsmittel
-
-1 Gegen Verfügungen des kantonalen Amtes kann binnen 20 Tagen nach erfolgter Zustellung bei der zuständigen
-Direktion Beschwerde erhoben werden.
-2 Gegen Verfügungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
-beim Verwaltungsgericht Beschwerde erhoben werden.
-
-§ 11
-
-Übergangsbestimmung
-
-Gesuchsteller, die vor dem 1. Januar 1995 Zusicherungen von Bundesbeiträgen erhalten haben, sind vom Empfang von
-Zusatzverbilligungen gemäss Art. 2 des Gesetzes über die Wohnbau- und Eigentumsförderung ausgeschlossen.
-§ 12
-1
-
-Rechtskraft
-Die Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 3 rückwirkend auf den 1. Januar 1995 in Kraft und ist in die
-Gesetzessammlung aufzunehmen.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.1994 | 01.01.1995 | Erstfassung | A 1994, 2625; A 1995, 511 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| § 10 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+
+[^1]: NG 751.1
+[^2]: NG 151.1
