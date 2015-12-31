@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/682/versions/2552/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/682/versions/2581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11587"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Verordnung<br>über den Gebührenbezug der Luzerner Polizei
 
-vom 10.06.2003 (Stand 01.01.2015)
+vom 10.06.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 32 des Gesetzes über die Luzerner Polizei[^1] vom 27. Januar 1998[^2],
+gestützt auf die §§ 32 Absatz 3 und 32a Absatz 3 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998[^1],
 
-auf Antrag des Sicherheitsdepartementes,
+auf Antrag des Sicherheitsdepartementes, \*
 
 beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Erhebung der Gebühren und Auslagen für die Tätigkeiten der Luzerner Polizei.
+<sup>1</sup> Diese Verordnung regelt die Erhebung der Gebühren und Auslagen für die Tätigkeiten der Luzerner Polizei[^2]. \*
 
 <sup>2</sup> Die Gebühren fallen unabhängig vom Ausgang des Geschäfts an.
 
@@ -50,15 +50,29 @@ beschliesst:
 - a. bis 5000 Franken die Luzerner Polizei,
 - b. über 5000 Franken das Justiz- und Sicherheitsdepartement.
 
-###### § 4 \* Kostenersatz für Polizeieinsätze bei Veranstaltungen
+###### § 4 \* Kostenersatz bei Veranstaltungen \*
 
-<sup>1</sup> Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter 100 Prozent der Kosten des Polizeieinsatzes gemäss § 5 in Rechnung. Der kommerzielle Zweck einer Veranstaltung zeigt sich insbesondere in der Rechtspersönlichkeit des Veranstalters, der Gewinnorientierung der Veranstaltung, der Professionalisierung der Akteurinnen und Akteure, der Erhebung eines Eintrittsgeldes sowie in den Zahlungen an die Funktionärinnen und Funktionäre, welche deren Auslagenersatz übersteigen.
+<sup>1</sup> Der kommerzielle Zweck einer Veranstaltung zeigt sich insbesondere in \*
 
-<sup>2</sup> Bei Veranstaltungen mit ganz oder teilweise ideellem Zweck stellt die Luzerner Polizei im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des ideellen Zwecks reduzierte Kosten in Rechnung. Bei Kundgebungen wird auf die Rechnungsstellung verzichtet. Der ideelle Zweck einer Veranstaltung zeigt sich insbesondere in den darin verkörperten Elementen Brauchtum, Tradition, Kultur, Politik oder Breiten- und Behindertensport.
+- a. \* der Rechtspersönlichkeit des Veranstalters,
+- b. \* der Gewinnorientierung der Veranstaltung,
+- c. \* der Professionalisierung der Akteurinnen und Akteure,
+- d. \* der Erhebung eines Eintrittsgeldes oder
+- e. \* den Zahlungen an die Funktionärinnen und Funktionäre, welche deren Auslagenersatz übersteigen.
+
+<sup>2</sup> Der ideelle Zweck einer Veranstaltung zeigt sich insbesondere in den darin verkörperten Elementen \*
+
+- a. \* Brauchtum,
+- b. \* Tradition,
+- c. \* Kultur,
+- d. \* Politik oder
+- e. \* Breiten- und Behindertensport.
 
 <sup>3</sup> Spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justiz- und Sicherheitsdepartementes möglich.
 
 <sup>4</sup> … \*
+
+<sup>5</sup> Pro Veranstaltung sind 200 Einsatzstunden im Rahmen der polizeilichen Grundversorgung unentgeltlich. \*
 
 ###### § 4a \* Gebühren für die Gesuchsbehandlung betreffend gesteigerten Gemeingebrauch
 
@@ -216,9 +230,25 @@ G 2003 218
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.06.2003 | 01.09.2003 | Erstfassung | G 2003 218 |
+| Ingress | 13.10.2015 | 01.01.2016 | geändert | G 2015 250 |
+| § 1 Abs. 1 | 13.10.2015 | 01.01.2016 | geändert | G 2015 250 |
 | § 2 Abs. 1, a. | 05.06.2012 | 01.09.2012 | geändert | G 2012 128 |
 | § 4 | 05.06.2012 | 01.09.2012 | geändert | G 2012 128 |
+| § 4 | 13.10.2015 | 01.01.2016 | Titel geändert | G 2015 250 |
+| § 4 Abs. 1 | 13.10.2015 | 01.01.2016 | geändert | G 2015 250 |
+| § 4 Abs. 1, a. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 1, b. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 1, c. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 1, d. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 1, e. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 2 | 13.10.2015 | 01.01.2016 | geändert | G 2015 250 |
+| § 4 Abs. 2, a. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 2, b. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 2, c. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 2, d. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
+| § 4 Abs. 2, e. | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
 | § 4 Abs. 4 | 07.05.2013 | 11.08.2013 | aufgehoben | K 2013 2428 \| G 2013 392 |
+| § 4 Abs. 5 | 13.10.2015 | 01.01.2016 | eingefügt | G 2015 250 |
 | § 4a | 16.12.2003 | 01.01.2004 | eingefügt | G 2003 425 |
 | § 5 Abs. 1, a. | 28.11.2014 | 01.01.2015 | geändert | G 2014 406 |
 | § 6 Abs. 1, a., 1. | 16.11.2004 | 01.01.2005 | geändert | G 2004 529 |
@@ -294,9 +324,25 @@ G 2003 218
 | 28.11.2014 | 01.01.2015 | § 6 Abs. 1, f<sup>bis</sup>. | eingefügt | G 2014 406 |
 | 28.11.2014 | 01.01.2015 | § 6 Abs. 1, h., 6. | geändert | G 2014 406 |
 | 28.11.2014 | 01.01.2015 | § 6 Abs. 1, h., 7. | geändert | G 2014 406 |
+| 13.10.2015 | 01.01.2016 | Ingress | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 | Titel geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, a. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, b. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, c. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, d. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 1, e. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, a. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, b. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, c. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, d. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 2, e. | eingefügt | G 2015 250 |
+| 13.10.2015 | 01.01.2016 | § 4 Abs. 5 | eingefügt | G 2015 250 |
 
-[^1]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel, im Ingress sowie in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-[^2]: SRL Nr. 350
+[^1]: SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel und in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
 [^3]: SRL Nr. 680
 [^4]: SR 822.221
 [^5]: SR 822.222
