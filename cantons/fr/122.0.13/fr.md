@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/29500/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/29505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -58,8 +58,8 @@ e)
 
 l’Université (Uni) ;
 la Haute Ecole pédagogique (HEP) ;
-la Haute Ecole de santé Fribourg (HEdS-FR) ;
-la Haute Ecole fribourgeoise de travail social (HEF-TS) ;
+…
+…
 l’Office cantonal du matériel scolaire (OCMS).
 
 Art. 2
@@ -133,22 +133,19 @@ g) le Service de la statistique (SStat) ;
 h) le Service du logement (SLog).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) la Caisse publique de chômage (CPCh) ;
-b) la Haute Ecole fribourgeoise de technique et de gestion (HEF-TG).
+b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HESSO//FR).
 Art. 5
-
 Direction de la santé et des affaires sociales (DSAS)
-
-1
-
-La Direction de la santé et des affaires sociales comprend les unités
+1 La Direction de la santé et des affaires sociales comprend les unités
 administratives subordonnées suivantes :
-a) le Secrétariat général (SG-DSAS) ;
+
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+a) le Secrétariat général (SG-DSAS) ;
 b) le Service de la santé publique (SSP) ;
 c) le Service du médecin cantonal (SMC) ;
 d) le Service dentaire scolaire (SDS) ;
@@ -172,7 +169,7 @@ subordonnées suivantes :
 a) le Secrétariat général (SG-DFIN) ;
 b) l’Administration des finances (AFin) ;
 c) le Service cantonal des contributions (SCC) ;
-d) le Service des impôts sur les successions et les donations (SISD) ;
+d) …
 e) le Service du personnel et d’organisation (SPO) ;
 f) le Service de l’informatique et des télécommunications (SITel) ;
 g) le Service du cadastre et de la géomatique (SCG) ;
@@ -181,7 +178,6 @@ RFBr, RFVe).
 2 Lui sont rattachées administrativement les unités suivantes :
 a) l’Inspection des finances (IF) ;
 b) la Caisse de prévoyance du personnel de l’Etat (CPPEF).
-
 4
 
 Unités administratives des Directions et de la Chancellerie – O
@@ -209,7 +205,8 @@ Chancellerie d’Etat (CHA)
 
 suivantes :
 a) le Service de législation (SLeg) ;
-b) le Service d’achat du matériel et des imprimés (SAMI).
+b) le Service d’achat du matériel et des imprimés (SAMI) ;
+c) les Archives de l’Etat (AEF).
 2 Lui est en outre rattachée administrativement l’Autorité cantonale de la
 transparence et de la protection des données (ATPrD).
 
@@ -222,20 +219,23 @@ b) l’Administration des finances ;
 c) le Service du personnel et d’organisation ;
 d) le Service de l’informatique et des télécommunications ;
 e) le Service des bâtiments ;
-f) le Service d’achat du matériel et des imprimés.
+f) le Service d’achat du matériel et des imprimés ;
+g) les Archives de l’Etat.
 Art. 10
 Organigrammes
 1 Les organigrammes officiels des Directions du Conseil d’Etat et de la
 Chancellerie d’Etat figurent en annexe à la présente ordonnance.
-2 Le Service du personnel et d’organisation édicte des directives relatives
-aux organigrammes, soumises à l’approbation du Conseil d’Etat et portant
-notamment sur :
+
 5
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+2 Le Service du personnel et d’organisation édicte des directives relatives
+
+aux organigrammes, soumises à l’approbation du Conseil d’Etat et portant
+notamment sur :
 a) les aspects complémentaires relatifs à la présentation graphique des
 organigrammes des Directions, en vue de la diffusion de ces derniers
 sur Internet et dans d’autres publications ;
@@ -245,9 +245,7 @@ c) les processus d’établissement et de mise à jour des organigrammes ;
 d) les principes de publication des organigrammes sur les sites Internet de
 l’Etat et dans d’autres publications.
 Art. 11
-
 Exécution et entrée en vigueur
-
 La Direction des finances est chargée de l’exécution de la présente
 ordonnance, qui entre en vigueur le 1er janvier 2003.
 
@@ -344,59 +342,6 @@ Unités administratives des Directions et de la Chancellerie – O
 
 Direction de l’économie et de l’emploi (DEE)
 
-Direction
-
-Secrétariat général
-
-Unité administrative
-subordonnée (Service)
-
-Direction de l’économie
-et de l’emploi
-(DEE)
-
-Secrétariat général
-(SG-DEE)
-
-Promotion économique
-du canton de Fribourg
-(PromFR)
-
-Service public
-de l’emploi
-(SPE)
-
-Service du registre
-du commerce
-(SRC)
-
-Service de la formation
-professionnelle
-(SFP)
-
-Service de l’énergie
-(SdE)
-
-Service
-de la statistique
-(SStat)
-
-Service
-du logement
-(SLog)
-
-Unité rattachée
-administrativement
-
-Caisse publique
-de chômage
-(CPCh)
-
-Haute Ecole
-fribourgeoise de technique
-et de gestion
-(HEF-TG)
-
 10
 
 Unités administratives des Directions et de la Chancellerie – O
@@ -472,61 +417,6 @@ Unités administratives des Directions et de la Chancellerie – O
 
 Direction des finances (DFIN)
 
-Direction
-
-Secrétariat général
-
-Direction des finances
-(DFIN)
-
-Secrétariat général
-(SG-DFIN)
-
-Service central
-
-Administration
-des finances
-(AFin)
-
-Service du personnel
-et d’organisation
-(SPO)
-
-Service de
-l’informatique et des
-télécommunications
-(SITel)
-
-Unité administrative
-subordonnée (Service)
-
-Service cantonal
-des contributions
-(SCC)
-
-Service des impôts
-sur les successions
-et les donations
-(SISD)
-
-Service du cadastre
-et de la géomatique
-(SCG)
-
-Registres fonciers
-(RF)
-
-Unité rattachée
-administrativement
-
-Inspection
-des finances
-(IF)
-
-Caisse de prévoyance
-du personnel de l’Etat
-(CPPEF)
-
 12
 
 Unités administratives des Directions et de la Chancellerie – O
@@ -543,33 +433,5 @@ Unités administratives des Directions et de la Chancellerie – O
 122.0.13
 
 Chancellerie d’Etat (CHA)
-
-Direction
-
-Service central
-
-Unité rattachée
-administrativement
-
-Chancellerie d’Etat
-(CHA)
-
-Service
-de législation
-(SLeg)
-
-Service
-d’achat du matériel
-et des imprimés
-(SAMI)
-
-Service d’achat
-du matériel
-
-Autorité cantonale
-de la transparence
-et de la protection
-des données
-(ATPrD)
 
 14
