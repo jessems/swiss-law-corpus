@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.111"
 title: "Ordonnance concernant la nomination, les tâches et l'indemnisation des préposés à l'agriculture et de leurs suppléants"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/45233/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8430"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ du 1er juin 2004
 
 Le Gouvernement de la République et Canton du Jura,
 vu l'article 20, alinéa 1, de la loi du 20 juin 2001 sur le développement rural1),
-vu les articles 31, alinéa 1, et 33 du décret du 20 juin 2001 sur le
-développement rural2),
+vu les articles 31 à 33b du décret du 20 juin 2001 sur le développement
+rural2),8)
 vu l'ordonnance du 9 décembre 1997 portant exécution de la législation
 fédérale sur les épizooties et l'élimination des déchets animaux3),
 arrête :
@@ -42,17 +42,14 @@ l'agriculture
 
 Art. 3 1 Les préposés et leurs suppléants sont nommés par le Département
 de l'Economie pour une ou plusieurs communes.
-2
+2 Les préposés peuvent également être nommés en qualité de suppléants.
 
 2. Durée du
 mandat
 
-Les préposés peuvent également être nommés en qualité de suppléants.
-
 Art. 4 1 La période de fonction correspond à la législature.
-2
+2 Les préposés sont rééligibles, à l'exception toutefois de ceux âgés de 65 ans
 
-Les préposés sont rééligibles, à l'exception toutefois de ceux âgés de 65 ans
 ou plus.
 3. Retrait du
 mandat
@@ -76,103 +73,70 @@ Cahier des
 charges
 
 Art. 7 1 Les tâches des préposés sont précisées dans un cahier des charges
-établi par le Service de l'économie rurale et le Service vétérinaire.
-2
+établi par le Service de l'économie rurale et le Service de la consommation et
+des affaires vétérinaires11).
+2 Les préposés peuvent accepter d'autres mandats confiés par le Service de
 
-Les préposés peuvent accepter d'autres mandats confiés par le Service de
-l'économie rurale ou le Service vétérinaire.
+l'économie rurale ou le Service de la consommation et des affaires
+vétérinaires11).
 Indemnités
-1. Relevé des
-données
-agricoles
+1. Tâches
+ordinaires
 
-Art. 8 1 Une indemnité de 200 francs par set de formules destiné au relevé
-des données agricoles est versée aux préposés.
+Art. 89) 1 Pour leurs tâches ordinaires de contrôle et d'information, les
+préposés sont indemnisés sur une base forfaitaire.
 2
 
-Un supplément de 25 francs par set de formules est octroyé lorsque le
-préposé saisit les données par Internet.
-
-3
-
-Une indemnité de 10 francs est octroyée lorsque le détenteur n'a pas
-l'obligation de remplir le set de formules, notamment dans le cas où l'activité
-du préposé se limite à la perception de cotisations en faveur de la Caisse des
-épizooties.
-
-3bis
-
-Pour chaque constat d'érosion selon l'ordonnance sur la protection des
-sols6), les préposés reçoivent une indemnité forfaitaire de 30 francs.7)
+L'indemnité est calculée sur la base d'un tarif horaire de 35 francs, du
+nombre d'exploitations dont ils ont la charge et du temps moyen par
+exploitation nécessaire aux préposés pour accomplir leurs tâches ordinaires.
+3 Elle est fixée chaque année par le Service de l'économie rurale.
 4
 
-Les préposés fonctionnant à l'extérieur de leur commune de domicile ont
-droit à une indemnité de déplacement conformément à l'ordonnance
-concernant les indemnités journalières et de déplacement des membres de
-commissions cantonales4). Lorsque plusieurs déplacements sont nécessaires
-dans une même commune, le Service de l'économie rurale peut fixer une
-indemnité forfaitaire.
-
+Pour leurs frais de déplacement, les préposés ont droit à une indemnité
+forfaitaire de 50 francs par commune dont ils ont la charge. Pour les
+communes fusionnées, l'état avant la fusion est déterminant.
 2. Cours de
 formation
 
 Art. 9 La participation aux cours de formation organisés par le Service de
-l'économie rurale ou le Service vétérinaire est indemnisée conformément aux
-dispositions de l'ordonnance concernant les indemnités journalières et de
+l'économie rurale ou le Service de la consommation et des affaires
+vétérinaires11) est indemnisée conformément aux dispositions de l'ordonnance
+concernant la durée des mandats et les indemnités journalières et de
 déplacement des membres de commissions cantonales4).
-
-2
-
-910.111
 
 3. Mandats
 particuliers
 
 Art. 10 1 Pour les mandats particuliers confiés par le Service de l'économie
-rurale, les préposés sont rémunérés conformément à l'article 10 de
-l'ordonnance concernant l'organisation, le fonctionnement et l'indemnisation
-des commissions cantonales d'experts en matière d'appréciation d'animaux5).
+rurale, les préposés ont droit à une indemnité horaire de 35 francs.
+L'ordonnance concernant la durée des mandats et les indemnités journalières
+et de déplacement des membres de commissions cantonales4) est applicable
+pour le surplus.9)
+
 2
-
-Pour les mandats particuliers confiés par le Service vétérinaire, les préposés
-sont rémunérés conformément à l'article 36, alinéa 2, de l'ordonnance portant
-exécution de la législation fédérale sur les épizooties et l'élimination des
-déchets animaux3).
-4. Contributions
-d'estivage
-
-Art. 11 Les préposés effectuent les contrôles liés à l'octroi des contributions
-d'estivage.
-
-5. Perception
-
-Art. 12 1 La part des indemnités à charge des bénéficiaires des paiements
-directs est perçue comme suit :
-a) par les préposés, moyennant quittance, ou
-b) par déduction sur les paiements directs, moyennant accord écrit préalable
-du bénéficiaire.
-2
-
-Les préposés sont en droit d'exiger un supplément de 20 francs, à charge
-des bénéficiaires des paiements directs, par set de formules rendu après le
-délai fixé.
-3
-
-Les formules qui ne sont pas attestées par les préposés ne peuvent pas être
-prises en considération pour l'octroi des paiements directs.
-6. Paiement aux
-préposés
-
-Art. 13 1 Les indemnités sont payées sur présentation d'un décompte et des
-pièces justificatives.
-2
-
-Les indemnités visées par les articles 8, alinéa 4, 9 et 10 sont à la charge
-exclusive de l'Etat.
-
-3
 
 910.111
+
+2 Pour les mandats particuliers confiés par le Service de la consommation et
+
+des affaires vétérinaires11), les préposés sont rémunérés conformément à
+l'article 36, alinéa 2, de l'ordonnance portant exécution de la législation
+fédérale sur les épizooties et l'élimination des déchets animaux3).
+Art. 1110)
+5. Perception
+
+Art. 129) La part des indemnités versées aux préposés en application de
+l'article 8 de la présente ordonnance mise à charge des exploitants est perçue
+comme suit :
+a) lorsque les exploitants sont bénéficiaires des paiements directs :
+1. par déduction sur les paiements directs, sans frais, moyennant accord
+écrit préalable du bénéficiaire, ou
+2. sur facture, moyennant perception des frais induits par ce mode de
+perception;
+b) dans les autres cas, lors de la facturation des cotisations annuelles à la
+Caisse des épizooties.
+Art. 1310)
 
 Entrée en
 vigueur
@@ -191,7 +155,6 @@ Le chancelier : Sigismond Jacquod
 4)
 5)
 6)
-7)
 
 RSJU 910.1
 RSJU 910.11
@@ -199,7 +162,22 @@ RSJU 916.51
 RSJU 172.356
 RSJU 916.411.1
 RSJU 814.12
+
+3
+
+910.111
+
+7)
+
 Introduit par l'article 14 de l'ordonnance du 11 décembre 2007 sur la protection des sols
 (RSJU 814.12), en vigueur depuis le 1er janvier 2008
+8) Nouvelle teneur du préambule selon le ch. I de l'ordonnance du 17 novembre 2015, en
+vigueur depuis le 1er janvier 2016
+9) Nouvelle teneur selon le ch. I de l'ordonnance du 17 novembre 2015, en vigueur depuis le
+1er janvier 2016
+10) Abrogé par le ch. I de l'ordonnance du 17 novembre 2015, en vigueur depuis le 1 er janvier
+2016
+11) Nouvelle dénomination selon l'article 28a du décret d'organisation du Gouvernement et de
+l'administration cantonale, en vigueur depuis le 1er août 2011
 
 4
