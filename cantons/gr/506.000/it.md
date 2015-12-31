@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45454/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45456/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge sulla promozione della cura degli ammalati e
 dell'assistenza alle persone anziane e bisognose di cure *
 (Legge sulla cura degli ammalati)
-del 2 dicembre 1979 (stato 1 gennaio 2014)
+del 2 dicembre 1979 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 2 dicembre 19791)
 
@@ -880,68 +880,22 @@ Governo nelle professioni sanitarie e sociali.
 17
 
 506.000
-10. Sussidi ai servizi di consulenza alle madri e ai padri *
+10. … *
 Art. 31g *
-Competenza
-1
-I comuni provvedono a una sufficiente offerta di servizi di consulenza alle madri e
-ai padri.
-2
-I capoversi 2 e 3 dell'articolo 20 fanno stato per analogia.
+
+…
+
 Art. 31h *
-Sussidi
-1
-Il Cantone e i comuni concedono ai servizi di consulenza alle madri e ai padri con
-un mandato di prestazioni comunale sussidi alle prestazioni da fornire.
-2
-Le prestazioni da fornire sono:
-a)
-consulenza nella cura e nell'assistenza di lattanti e bambini piccoli;
-b)
-organizzazione di corsi di formazione per genitori.
-3
-Il Cantone e i comuni concedono ai servizi un sussidio forfetario di 180 franchi, ri spettivamente di 360 franchi per ogni bambino nel primo anno di vita che il 31 dicembre dell'anno precedente era residente a Coira o nella Valle grigione del Reno e
-un sussidio forfetario di 250 franchi, rispettivamente di 500 franchi per ogni bambino nel primo anno di vita che il 31 dicembre dell'anno precedente era residente nelle
-altre regioni. Il Governo può adeguare i sussidi al rincaro.
-4
-È tenuto a versare sussidi il comune di domicilio del bambino.
-5
-Le prestazioni secondo il capoverso 2 sono gratuite per i gruppi di persone aventi
-diritto.
+
+…
+
 Art. 31i *
-Diritto a prestazioni
-1
-Hanno diritto a prestazioni conformemente all'articolo 31g capoverso 2:
-a)
-i futuri genitori;
-b)
-i genitori di lattanti e bambini fino a tre anni compiuti;
-c)
-persone di riferimento che sostituiscono i genitori di lattanti e bambini fino a
-tre anni compiuti.
+
+…
+
 Art. 31k *
-Riduzione dei sussidi
-1
-I sussidi cantonali possono venire ridotti del 5 – 30 percento se:
-a)
-le prestazioni non vengono fornite secondo i requisiti fissati dal Governo relativi alla qualità della struttura;
-b)
-i dati relativi alle spese e alle prestazioni vengono inoltrati in modo incompleto, con errori o in ritardo;
-c)
-vengono negate prestazioni a persone aventi diritto;
-d)
-le prestazioni vengono fatturate ai gruppi di persone aventi diritto;
-e)
-i sussidi del Cantone e dei comuni portano a un superamento delle riserve
-massime ammesse conformemente alla direttiva del Governo;
 
-18
-
-506.000
-f)
-
-non vengono osservate le prescrizioni emanate dal Governo sulla gestione e
-sul rendiconto.
+…
 
 Art. 31bis *
 
@@ -971,8 +925,11 @@ Le persone trasportate dal servizio pre-ospedaliero di soccorso e trasporto sani
 di un ospedale pubblico allertato dal posto centrale di coordinamento devono partecipare alle spese d'esercizio del posto di coordinamento. L'ammontare della partecipazione è stabilito dal Governo. L'importo stabilito va fatturato dall'ospedale e inoltrato al posto di coordinamento. *
 Art. 35 *
 
+18
+
 …
 
+506.000
 Art. 36 *
 Servizi di trasporto, autorizzazione
 1
@@ -984,12 +941,7 @@ Il servizio pre-ospedaliero di soccorso e trasporto sanitario non effettuato su 
 nonché la localizzazione, il soccorso ed il salvataggio di persone che si trovano in
 pericolo incombe alle istituzioni private e pubbliche di salvataggio riconosciute dal
 Governo.
-
-19
-
-506.000
 3
-
 Per il trasporto di ammalati e di persone infortunate a scopo professionale è necessaria un'autorizzazione.
 Art. 37 *
 
@@ -1026,6 +978,9 @@ effettuato da un'organizzazione riconosciuta sono irrecuperabili, esse vanno a c
 del conto d'esercizio dell'ospedale della rispettiva regione ospedaliera.
 2
 Il Cantone può assumersi le spese irrecuperabili di operazioni di ricerca, di soccorso e di salvataggio delle ulteriori organizzazioni partecipanti.
+19
+
+506.000
 Art. 43 *
 
 …
@@ -1033,11 +988,8 @@ Art. 43 *
 12.a Istituzioni di psichiatria dei bambini e degli adolescenti *
 Art. 44 *
 
-20
-
 …
 
-506.000
 Art. 45 *
 
 …
@@ -1074,8 +1026,15 @@ I sussidi garantiti prima dell'entrata in vigore della revisione parziale e non 
 versati, vengono versati secondo il diritto previgente. Nella determinazione dei sussidi conformemente all'articolo 11 capoverso 3 essi vengono computati al 100 percento. Non trova applicazione la limitazione temporale secondo il capoverso 1.
 Art. 49b *
 
+1)
+
+20
+
 …
 
+Le modifiche del diritto previgente non vengono indicate.
+
+506.000
 Art. 49c *
 3. Case per anziani e di cura e unità di cura
 1
@@ -1085,15 +1044,8 @@ viene presentato un conteggio entro sei anni dall'entrata in vigore della revisi
 parziale. Questo termine è sospeso nel corso di una procedura di impugnazione.
 Art. 49d *
 
-1)
-
 …
 
-Le modifiche del diritto previgente non vengono indicate.
-
-21
-
-506.000
 Art. 49e *
 1
 A progetti di costruzione che hanno ricevuto una garanzia di sussidio dal Governo
@@ -1114,6 +1066,21 @@ Ospedale cantonale dei Grigioni
 Il Governo garantisce che tra i membri del Consiglio di fondazione della fondazione "Ospedale cantonale dei Grigioni" da esso nominati siano rappresentati entrambi i
 sessi.
 
+1)
+
+2)
+
+Entrata in vigore il 1° gen. 1980 giusta DG 10 dic. 1979; fa parte della revisione parziale
+del 24 set. 1989, entrata in vigore il 1o gen. 1990, la seguente disposizione transitoria: La
+revisione parziale viene dichiarata in vigore dal Governo dopo la sua accettazione da parte
+del Popolo. Per i progetti che sono stati annunciati dopo il 31 dic. 1985 e che non ricevono
+più sussidi federali, vale il riveduto art. 20 cpv. 2, nella misura in cui i progetti non siano
+ancora conclusi alla data della dichiarazione in vigore della presente disposizione
+AGS 1964, 537
+
+21
+
+506.000
 12. … *
 Art. 52 *
 
@@ -1128,22 +1095,6 @@ Nel primo anno dopo l'entrata in vigore della revisione parziale, il credito glo
 stabilito dal Gran Consiglio per le prestazioni economicamente di interesse generale
 viene suddiviso tra i singoli ospedali secondo la chiave applicata dal Governo nel
 2011.
-
-1)
-
-2)
-
-22
-
-Entrata in vigore il 1° gen. 1980 giusta DG 10 dic. 1979; fa parte della revisione parziale
-del 24 set. 1989, entrata in vigore il 1o gen. 1990, la seguente disposizione transitoria: La
-revisione parziale viene dichiarata in vigore dal Governo dopo la sua accettazione da parte
-del Popolo. Per i progetti che sono stati annunciati dopo il 31 dic. 1985 e che non ricevono
-più sussidi federali, vale il riveduto art. 20 cpv. 2, nella misura in cui i progetti non siano
-ancora conclusi alla data della dichiarazione in vigore della presente disposizione
-AGS 1964, 537
-
-506.000
 Art. 53 *
 b) Compensazione dei sussidi agli investimenti versati agli ospedali
 1
@@ -1161,12 +1112,12 @@ Art. 54 *
 
 1)
 
+22
+
 Disposizioni transitorie relative alla revisione parziale del 31 agosto
 20121)
 
 Le modifiche del diritto previgente non vengono indicate.
-
-23
 
 506.000
 
@@ -1234,8 +1185,6 @@ Decisione
 27.08.2010
 27.08.2010
 
-24
-
 Entrata in vigore
 01.01.1980
 01.01.1990
@@ -1428,6 +1377,8 @@ introduzione
 Rimando AGS
 -
 
+23
+
 506.000
 Decisione
 27.08.2010
@@ -1496,6 +1447,8 @@ Decisione
 16.06.2011
 31.08.2012
 31.08.2012
+
+24
 
 Entrata in vigore
 01.01.2011
@@ -1704,8 +1657,6 @@ modifica
 Rimando AGS
 -
 
-25
-
 506.000
 Decisione
 31.08.2012
@@ -1749,8 +1700,11 @@ Decisione
 31.08.2012
 28.08.2013
 28.08.2013
-
-26
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.2013
@@ -1794,6 +1748,11 @@ Entrata in vigore
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 Art. 5 cpv. 1, a)
@@ -1837,6 +1796,11 @@ Art. 52
 Art. 54
 Titolo 7.
 Art. 28
+Titolo 10.
+Art. 31g
+Art. 31h
+Art. 31i
+Art. 31k
 
 Cambiamento
 modifica
@@ -1880,9 +1844,20 @@ modifica titolo
 introduzione
 modifica
 revisione totale
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+
+25
 
 506.000
 
@@ -1949,6 +1924,8 @@ Art. 18 cpv. 4
 Art. 18a
 Art. 18b
 Art. 18c
+
+26
 
 Decisione
 02.12.1979
@@ -2142,8 +2119,6 @@ revisione totale
 Rimando AGS
 -
 
-27
-
 506.000
 Elemento
 Art. 18d
@@ -2210,10 +2185,8 @@ Art. 31f cpv. 1, e)
 Art. 31f cpv. 1, f)
 Art. 31f cpv. 1, g)
 Titolo 10.
+Titolo 10.
 Art. 31g
-Art. 31h
-
-28
 
 Decisione
 16.06.2011
@@ -2280,7 +2253,7 @@ Decisione
 27.08.2010
 27.08.2010
 31.08.2012
-27.08.2010
+18.11.2014
 27.08.2010
 
 Entrata in vigore
@@ -2348,7 +2321,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2013
-01.01.2011
+01.01.2016
 01.01.2011
 
 Cambiamento
@@ -2416,15 +2389,23 @@ modifica
 introduzione
 introduzione
 modifica
-introduzione
+abrogazione
 introduzione
 
 Rimando AGS
+2014-031
 -
+
+27
 
 506.000
 Elemento
+Art. 31g
+Art. 31h
+Art. 31h
 Art. 31i
+Art. 31i
+Art. 31k
 Art. 31k
 Art. 31bis
 Titolo 11.
@@ -2466,9 +2447,16 @@ Art. 52
 Art. 53
 Art. 54
 
+28
+
 Decisione
+18.11.2014
 27.08.2010
+18.11.2014
 27.08.2010
+18.11.2014
+27.08.2010
+18.11.2014
 13.06.2007
 31.08.2012
 28.09.1997
@@ -2510,8 +2498,13 @@ Decisione
 31.08.2012
 
 Entrata in vigore
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
+01.01.2011
+01.01.2016
 01.01.2008
 01.01.2013
 01.01.1998
@@ -2553,8 +2546,13 @@ Entrata in vigore
 01.01.2013
 
 Cambiamento
+abrogazione
 introduzione
+abrogazione
 introduzione
+abrogazione
+introduzione
+abrogazione
 abrogazione
 modifica
 revisione totale
@@ -2596,6 +2594,8 @@ introduzione
 introduzione
 
 Rimando AGS
+2014-031
+2014-031
+2014-031
+2014-031
 -
-
-29
