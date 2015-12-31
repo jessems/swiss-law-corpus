@@ -1,119 +1,73 @@
 ---
 jurisdiction: "UR"
 number: "3.2213"
-title: "REGLEMENT über die Besteuerung nach dem Aufwand"
+title: "Reglement über die Besteuerung nach dem Aufwand"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/88726/de"
+version: "2016-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2213/versions/409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17949"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.2213
-REGLEMENT
-über die Besteuerung nach dem Aufwand
-(vom 17. Mai 2005 1 ; Stand am 1. Januar 2007)
+
+Reglement<br>über die Besteuerung nach dem Aufwand
+
+Vom 16.02.2016 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 18 Absatz 4 des Gesetzes vom 17. Mai 1992 über die
-direkten Steuern im Kanton Uri (StG) 2 ,
+
+gestützt auf Artikel 270 des Gesetzes vom 26. September 2010 über die direkten Steuern im Kanton Uri (StG, RB 3.2211),
+
 beschliesst:
-Artikel 1
 
-Ziel und Zweck
+###### Artikel 1 Ziel und Zweck
 
-Dieses Reglement ordnet die Besteuerung nach dem Aufwand für natürliche
-Personen gemäss Artikel 18 Absatz 1 und 2 StG.
-Artikel 2
+<sup>1</sup> Dieses Reglement ordnet die Besteuerung nach dem Aufwand für natürliche Personen gemäss Artikel 14 StG.
 
-Bemessungsgrundlagen
+###### Artikel 2 Abzüge bei der Steuerberechnung
 
-1 Die Steuer nach dem Aufwand wird nach den jährlichen, in der Bemes-
+<sup>1</sup> Bei der Steuerberechnung nach Artikel 14 Absatz 6 StG (Kontrollrechnung) können abgezogen werden:
 
-sungsperiode entstandenen Lebenshaltungskosten der steuerpflichtigen
-Person und der von ihr unterhaltenen, im Kanton lebenden Personen berechnet. Sie beruht mindestens auf:
-a) dem Fünffachen des Mietzinses oder des Mietwertes der Wohnung im
-eigenen Haus für steuerpflichtige Personen, die einen eigenen Haushalt
-führen;
-b) dem Doppelten des Pensionspreises für Unterkunft und Verpflegung für
-die übrigen steuerpflichtigen Personen.
-2 Ergibt sich nach Artikel 18 Absatz 3 StG ein höherer Steuerbetrag, so geht
-dieser vor.
-Artikel 3
+- a) die Kosten für den Unterhalt von Liegenschaften des Privatvermögens gemäss Artikel 37 StG
+- b) die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit die daraus fliessenden Einkünfte besteuert werden
 
-Kontrollrechnung nach Artikel 18 Absatz 3 StG
+<sup>2</sup> Andere Abzüge, insbesondere solche für Schuldzinsen, Renten und dauernde Lasten, sind nicht abzugsfähig.
 
-1 Bei der Steuerberechnung nach Artikel 18 Absatz 3 StG können abgezo-
+###### Artikel 3 Ausschluss der Sozialabzüge
 
-gen werden:
-a) die Kosten für den Unterhalt von Liegenschaften des Privatvermögens
-gemäss Artikel 36 StG;
-b) die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen,
-soweit dieses Vermögen und die daraus fliessenden Einkünfte besteuert
-werden.
-___________
-1
-2
+<sup>1</sup> Sozialabzüge nach den Artikel 41 und 56 StG sind nicht zulässig.
 
-AB vom 3. Juni 2005
-RB 3.2211
+###### Artikel 4 Modifizierte Besteuerung
 
-1
+<sup>1</sup> Bei der Besteuerung nach dem Aufwand nach Artikel 14 Absatz 7 StG sind nur die Kosten nach Artikel 2 Absatz 1 abziehbar.
 
-3.2213
-2 Andere Abzüge, insbesondere die Schulden, Schuldzinsen, Renten und
+###### Artikel 5 Veranlagungsergebnis
 
-dauernde Lasten, sind nicht zulässig.
-Artikel 4
+<sup>1</sup> Das Amt für Steuern eröffnet in der Veranlagungsverfügung nach Artikel 198 StG stets das höchste nach Artikel 14 Absätze 3 bis 7 StG berechnete Veranlagungsergebnis.
 
-Ausschluss der Sozialabzüge
+###### Artikel 6 Aufhebung bisherigen Rechts
 
-Die Sozialabzüge nach den Artikeln 46 und 66 StG sind nicht zulässig.
-Artikel 5
+<sup>1</sup> Das Reglement vom 17. Mai 2005 über die Besteuerung nach dem Aufwand wird aufgehoben.
 
-Anwendbare Tarife; Satzbestimmung
+###### Artikel 7 Übergangsbestimmungen
 
-1 Die jährliche Steuer nach dem Aufwand wird nach den ordentlichen Ein-
+<sup>1</sup> Für Personen, die beim Inkrafttreten dieses Reglements bereits nach dem Aufwand besteuert wurden, gilt bis zum Steuerjahr 2020 Artikel 2 des Reglements vom 17. Mai 2005 über die Besteuerung nach dem Aufwand.
 
-kommens- und Vermögenssteuertarifen gemäss Artikel 47, 48, 67 und 68
-StG berechnet.
-2 Das nicht unter Artikel 18 Absatz 3 Buchstaben a bis f StG fallende Einkommen und Vermögen der steuerpflichtigen Person bleibt in Abweichung
-von Artikel 10 Absatz 1 StG auch für die Festsetzung des Steuersatzes
-ausser Betracht.
-Artikel 6
+###### Artikel 8 Inkrafttreten
 
-Modifizierte Besteuerung nach dem Aufwand
-bei einzelnen Doppelbesteuerungsabkommen
+<sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. Januar 2016 in Kraft.
 
-1 Werden Einkünfte und Vermögen aus einem Staat nur dann von dessen
+AB 26.02.2016
 
-Steuern entlastet, wenn die Schweiz diese Einkünfte und dieses Vermögen
-allein oder mit anderen Einkünften und Vermögen zum Satz des Gesamteinkommens bzw. Gesamtvermögens besteuert, so muss die steuerpflichtige Person neben den in Artikel 18 Absatz 3 StG bezeichneten Einkünften
-und Vermögen alle aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommens- und Vermögensbestandteile aus dem Quellenstaat versteuern. Abziehbar sind nur die Kosten gemäss
-Artikel 3 Absatz 1 StG.
-2 Der Steuersatz für diese Einkünfte und dieses Vermögen bestimmt sich
-nach dem Grundsatz der Vollprogression gemäss Artikel 10 Absatz 1 StG.
-Artikel 7
+# Änderungstabelle - Nach Beschluss
 
-Eröffnung der Veranlagung
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 16.02.2016 | 01.01.2016 | Erlass | Erstfassung | AB 26.02.2016 |
 
-Eröffnet nach Artikel 168 StG wird stets das höchste aus den Artikeln 2, 3
-oder 6 resultierende Veranlagungsergebnis. Ist das Veranlagungsergebnis
-nach Artikel 6 eröffnet worden, so muss der steuerpflichtigen Person auch
-das höhere der beiden Veranlagungsergebnisse nach den Artikeln 2 oder 3
-mitgeteilt werden.
+# Änderungstabelle - Nach Artikel
 
-2
-
-3.2213
-Artikel 8
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Juli 2005 in Kraft.
-
-Im Auftrag des Regierungsrats
-Der Landammann: Josef Arnold
-Der Kanzleidirektor: Dr. Peter Huber
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.02.2016 | 01.01.2016 | Erstfassung | AB 26.02.2016 |
