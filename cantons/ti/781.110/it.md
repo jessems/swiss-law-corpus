@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "781.110"
 title: "Regolamento della legge cantonale d’applicazione alla legge federale 3 ottobre 1975 sulla navigazione interna del 22 novembre 1982"
 lang: "it"
-version: "2015-04-17"
-source: "https://www.lexfind.ch/tolv/123691/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/123695/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22247"
 format: "pdf"
 ---
@@ -225,47 +225,45 @@ Esame teorico:
 1.
 scritto
 2.
-scritto, per ogni ripetizione
+Proroga validità esame teorico
 b)
 Esame pratico:
 1.
-cat. natanti motorizzati, natanti a vela, natanti di costruzione
-particolare
+cat. natanti motorizzati, natanti a vela
 2.
-cat. natanti motorizzati, natanti a vela, natanti di costruzione
-particolare, per ogni ripetizione
 3
 cat. natanti a vela motorizzati
 4.
-cat. natanti a vela motorizzati, per ogni ripetizione
 5.
 cat. battelli per passeggeri, natanti motorizzati per il trasporto di
 merci, battelli di spinta e rimorchiatori
 6.
-cat. battelli per passeggeri, natanti motorizzati per il trasporto di
-merci, battelli di spinta e rimorchiatori, per ogni ripetizione
+7.
+cat. natanti di costruzione particolare
 2.
 Permesso di condurre
 a)
 Apertura incarto
 b)
 Rilascio:
-1.
-del permesso di condurre o del certificato internazionale di capacità
-per conducenti di imbarcazioni di diporto
-2.
-del permesso di condurre in sostituzione di un permesso di altri
+1. del permesso di condurre, del certificato
+internazionale di capacità per conducenti
+di imbarcazioni di diporto, dell’autorizzazione
+all’esame
+2. del permesso di condurre in sostituzione di un permesso di altri
 Cantoni o federale
-c)
-Sostituzione o emissione di un duplicato del permesso di condurre o del
-certificato internazionale di capacità
-d)
-Modifica del permesso di condurre o del certificato internazionale di
-capacità ad eccezione del cambiamento d’indirizzo
+c) Sostituzione o emissione di un duplicato del permesso
+di condurre, del certificato internazionale di capacità,
+dell’autorizzazione all’esame
+d) Modifica del permesso di condurre, del certificato
+internazionale di capacità, dell’autorizzazione
+all’esame, ad eccezione del cambiamento d’indirizzo
+e) Conversione di una licenza estera ed emissione
+del permesso di condurre
 3.
 Ispezione dei natanti
 a)
-Prima immatricolazione di natanti omologati e a beneficio
+Prima immatricolazione di natanti omologati e
 dell’attestazione di conformità
 b)
 Ispezione di collaudo:
@@ -280,32 +278,19 @@ con chiglia
 3.
 natanti motorizzati:
 –
-con potenza propulsiva fino a 6 kW
+con potenza propulsiva < o = a 6 kW
 –
-con potenza propulsiva compresa fra 6 kW e 30 kW
+con potenza propulsiva > a 6 kW e < a 30 kW
 –
-con potenza propulsiva superiore a 30 kW
+con potenza propulsiva > a 30 kW e < a 150 kW
+con potenza propulsiva > a 150 kW
 c)
 Ispezioni periodiche, speciali o d’ufficio:
-1.
-natanti non motorizzati
-2.
-natanti a vela:
-–
-con deriva
-–
-con chiglia
-3.
-natanti motorizzati:
-–
-con potenza propulsiva fino a 6 kW
-–
-con potenza propulsiva compresa fra 6 kW e 30 kW
 11
-12
 
-Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 138.
-Art. modificato dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 676.
+a
+
+beneficio
 
 fr.
 fr.
@@ -315,51 +300,51 @@ fr.
 
 fr.
 
+100.–
+
+fr.
+
 80.–
 
 fr.
 
-70.–
+300.–
 
-fr.
-fr.
-fr.
+da fr.
 
-60.–
-50.–
-200.–
+100.-- a
 
 fr.
 
-190.–
-
-fr.
-
-30.–
-
-fr.
-
-40.–
-
-fr.
-
-30.–
-
-fr.
-
-30.–
-
-fr.
-
-10.–
-
-fr.
-
-30.–
+30.--
 
 fr.
 
 50.–
+
+fr.
+
+30.–
+
+fr.
+
+30.–
+
+fr.
+
+15.–
+
+fr.
+
+90.--
+
+fr.
+
+30.–
+
+fr.
+
+50.--
 
 fr.
 fr.
@@ -375,29 +360,37 @@ fr.
 80.–
 100.–
 130.–
-30.–
+170.--
 
-fr.
-fr.
+300.--
 
-60.–
-100.–
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 138.
+Art. modificato dal R 3.11.2015; in vigore dal 1.1.2016 - BU 2015, 489; precedente modifica: BU 2008,
+676.
+12
 
-fr.
-fr.
-
-60.–
-80.–
-
+1.
+natanti non motorizzati
+2.
+natanti a vela:
+con deriva
+con chiglia
+3.
+natanti motorizzati:
 –
-
-con potenza propulsiva superiore a 30 kW
+con potenza propulsiva < o = a 6 kW
+–
+con potenza propulsiva > a 6 kW e < a 30 kW
+–
+con potenza propulsiva > a 30 kW e < a 150 kW
+con potenza propulsiva > a 150 kW
+d)
 Ispezioni di natanti non sdoganati
-Misurazione dei rumori, dei gas di scarico, altre perizie e controlli
-diversi, secondo il genere del natante, le apparecchiature utilizzate ed il
+e) Misurazione dei rumori, dei gas di scarico,
+altre perizie, controlli diversi o supplementari,
+controlli fuori acqua, secondo il genere del
+natante, le apparecchiature utilizzate ed il
 tempo consacrato
-da
-a
 4)
 Targhe
 a)
@@ -414,12 +407,11 @@ Esame e decisione concernente il sequestro di targhe
 Licenze di navigazione
 a)
 Rilascio:
-1.
-della licenza di navigazione per natanti motorizzati o a vela, della
-licenza di navigazione collettiva o della licenza di navigazione per
-natanti non sdoganati
-2.
-della licenza di navigazione per natanti non motorizzati
+1. della licenza di navigazione per natanti
+motorizzati o a vela, della licenza di navigazione
+collettiva o della licenza di navigazione per natanti
+non sdoganati
+2. della licenza di navigazione per natanti non motorizzati
 b)
 Sostituzione o emissione di un duplicato:
 1.
@@ -453,24 +445,34 @@ Altre autorizzazioni e loro rinnovi
 da
 a
 d)
-Esame e decisione concernente il rilascio di una licenza di navigazione
-collettiva
+Esame e decisione concernente il rilascio di una licenza di
+navigazione collettiva
 e)
 Dichiarazioni ed attestazioni diverse
-d)
-e)
+
+fr.
+
+30.--
 
 fr.
 fr.
 
+60.-100.--
+
+fr.
+fr.
+fr.
+fr.
+fr.
+
+60.–
+80.–
 110.–
-30.–
+150.-30.–
 
-fr.
-fr.
+da fr.
 
-20.–
-500.–
+50.-- a 1000.--
 
 fr.
 fr.
@@ -481,20 +483,20 @@ fr.
 
 fr.
 
+50.--
+
+fr.
+
 40.--
 
 fr.
 
-20.--
-
-fr.
-
-30.--
+40.--
 
 fr.
 fr.
 
-15.-10.--
+20.-15.--
 
 fr.
 fr.
@@ -527,18 +529,18 @@ stabilisce le condizioni e la procedura.
 TITOLO II
 Stanziamento dei natanti
 Principio
+
 1Lo stazionamento dei natanti sul demanio pubblico è ammesso solo negli impianti
 Art. 21
 autorizzati.
 2Sono ammesse la sosta e l’ancoraggio per poche ore dove non è vietato da altre disposizioni e
 purché ciò non sia in conflitto con le esigenze di sicurezza, della protezione dell’ambiente, della pesca
 o con altri interessi degni di protezione.
+
 Obbligo di contrassegni
 1I natanti stazionati sul demanio pubblico devono essere provvisti di regolari contrassegni.
 Art. 22
-
 2Fanno eccezione i natanti appartenenti alle categorie elencate nell’art. 16 cpv. 2 lett. b), c) e d)
-
 dell’O.N.I..
 Messa in acqua
 1I natanti possono essere messi in acqua o a terra solo negli appositi impianti autorizzati o
@@ -585,7 +587,9 @@ su area di demanio pubblico, un permesso rilasciato in virtù della legge sul de
 documentazione tecnica, dal regolamento d’esercizio, dal contratto d’affitto tipo e dal piano di
 finanziamento comprendente il calcolo dei canoni d’affitto; questi atti fanno parte integrante
 dell’autorizzazione.
+
 3Su richiesta delle autorità competenti, il beneficiario dell’autorizzazione è obbligato a presentare tutte
+
 le pezze giustificative necessarie per il controllo dell’adempimento del presente regolamento e
 dell’autorizzazione.
 Revoca
@@ -593,7 +597,6 @@ Art. 29
 Un interesse pubblico per la revoca di una concessione è dato in particolare quando esiste
 la possibilità di riordinare attracchi singoli o boe in impianti collettivi o quando essi compromettono la
 realizzazione e l’uso di opere di interesse pubblico.
-
 TITOLO III
 Salvataggio, ricerca e ricupero
 Competenza
@@ -641,13 +644,15 @@ Indennità
 Art. 37
 Società di salvataggio a titolo gratuito, le indennità applicabili nelle operazioni di ricerca e ricupero
 vengono così stabilite:
-a) indennità oraria per persona al momento dell’allarme o dopo il ricupero della o delle vittime fr. 25.- all’ora;
+
+indennità oraria per persona al momento dell’allarme o dopo il ricupero della o delle vittime fr. 25.- all’ora;
 b) indennità per pasto (pranzo o cena) fr. 20.-c) indennità per natante di pronto intervento senza personale fr. 80.-- all’ora;
 d) indennità per natante di lavoro senza personale fr. 80.-- all’ora;
 e) indennità per materiale per ogni intervento o giorno fr. 70.--;
 f) indennità per veicoli di appoggio fr. 2.-- al km.
 2Tali indennità vincolano le Società di salvataggio finché è in atto la collaborazione con la Polizia
 cantonale.
+a)
 
 Fatture
 Art. 38
@@ -698,6 +703,12 @@ c) l’organizzazione di servizi temporanei o permanenti di pronto intervento;
 d) la posa di cartelli segnaletici.
 TITOLO IV
 Provvedimenti amministrativi e penali
+13
+14
+
+Cpv. modificato dal DE 9.7.2002; in vigore dal 12.7.2002 - BU 2002, 195.
+Cpv. modificato dal R 28.1.1997; in vigore dal 4.2.1997 - BU 1997, 58.
+
 Competenze
 Art. 43
 Le infrazioni alle norme delle leggi federale e cantonale, del presente regolamento o a
@@ -707,13 +718,6 @@ Denuncia all’autorità federale
 Art. 44
 La Sezione circolazione denuncia all’autorità federale competente le infrazioni commesse
 dalle imprese titolari di una concessione federale.
-
-13
-14
-
-Cpv. modificato dal DE 9.7.2002; in vigore dal 12.7.2002 - BU 2002, 195.
-Cpv. modificato dal R 28.1.1997; in vigore dal 4.2.1997 - BU 1997, 58.
-
 TITOLO V
 Norme finali
 Concessioni e autorizzazioni vigenti
