@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/1104/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/1498/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
-Vom 7. August 1984 (Stand 1. Januar 2013)
+Vom 7. August 1984 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -105,7 +105,7 @@ Von dieser Regelung ausgenommen sind:
 
 ###### § 9 Verzinsung und Rückzahlung von Darlehen
 
-<sup>1</sup> Darlehen sind mit Wirkung ab 1. Januar des auf den Abschluss der Ausbildung folgenden Jahres zu verzinsen. Der Zinsfuss ist gleich dem jeweiligen Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember). In Härtefällen kann die Direktion für Bildung und Kultur diese Bedingungen ändern. \*
+<sup>1</sup> Darlehen sind mit Wirkung ab 1. Januar des auf den Abschluss der Ausbildung folgenden Jahres zu verzinsen. Der Zinsfuss ist gleich dem jeweiligen Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember), mindestens aber 0.5 %. In Härtefällen kann die Direktion für Bildung und Kultur diese Bedingungen ändern. \*
 
 <sup>2</sup> Spätestens fünf Jahre nach abgeschlossener Ausbildung beginnt die Rückzahlungspflicht des Schuldners, wobei das Darlehen in der Regel innert weiterer fünf Jahre zurückbezahlt sein muss. \*
 
@@ -261,6 +261,7 @@ GS 22, 501
 | 24.01.2012 | 01.03.2012 | § 9 Abs. 2 | geändert | GS 31, 395 |
 | 24.01.2012 | 01.03.2012 | § 9 Abs. 3 | eingefügt | GS 31, 395 |
 | 27.11.2012 | 01.01.2013 | § 12 Abs. 1, 4. | geändert | GS 31, 687 |
+| 01.12.2015 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2015/058 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -279,6 +280,7 @@ GS 22, 501
 | § 7 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 8 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 9 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 9 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | GS 2015/058 |
 | § 9 Abs. 2 | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 9 Abs. 3 | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
 | § 10 | 24.09.2002 | 01.08.2002 | totalrevidiert | GS 27, 511 |
