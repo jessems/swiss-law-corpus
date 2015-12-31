@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 1. Januar 2015)
+vom 13. Dezember 2002 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -69,6 +69,14 @@ d.
 
 die Qualifikationsverfahren, Ausweise und Titel;
 
+e.
+
+die Bildung der Berufsbildungsverantwortlichen;
+
+f.
+
+die Zuständigkeit und die Grundsätze der Berufs-, Studien- und Laufbahnberatung;
+
 AS 2003 4557
 1
 SR 101
@@ -78,18 +86,9 @@ BBl 2000 5686
 1
 
 412.10
+g.
 
 Berufsbildung
-
-e.
-
-die Bildung der Berufsbildungsverantwortlichen;
-
-f.
-
-die Zuständigkeit und die Grundsätze der Berufs-, Studien- und Laufbahnberatung;
-
-g.
 
 die Beteiligung des Bundes an den Kosten der Berufsbildung.
 
@@ -146,18 +145,14 @@ Bestimmungen dieses Gesetzes abweichen.
 4 Die Qualität und die Unabhängigkeit der Berufsbildungsforschung müssen durch
 
 qualifizierte Forschungseinrichtungen gewährleistet werden.
-
-2
-
-Berufsbildungsgesetz
-
 Art. 5
-
-412.10
 
 Information, Dokumentation und Lehrmittel
 
 Der Bund fördert:
+
+2
+
 a.
 
 die Information und Dokumentation, soweit sie von gesamtschweizerischer
@@ -167,7 +162,11 @@ b.
 
 die Erstellung von Lehrmitteln für sprachliche Minderheiten.
 
+Berufsbildungsgesetz
+
 Art. 6
+
+412.10
 
 Verständigung und Austausch zwischen den Sprachgemeinschaften
 
@@ -215,13 +214,7 @@ Mitspracherechte der Lernenden
 
 Die Anbieter der Bildung in beruflicher Praxis und der schulischen Bildung räumen
 den Lernenden angemessene Mitspracherechte ein.
-
-3
-
-412.10
 Art. 11
-
-Berufsbildung
 
 Private Anbieter
 
@@ -231,6 +224,12 @@ dieses Gesetzes keine ungerechtfertigten Wettbewerbsverzerrungen entstehen.
 2 Öffentliche Anbieter, die in Konkurrenz zu nicht subventionierten privaten Anbie-
 
 tern stehen, haben für ihre Angebote der berufsorientierten Weiterbildung Marktpreise zu verlangen.
+
+3
+
+412.10
+
+Berufsbildung
 
 2. Kapitel: Berufliche Grundbildung
 1. Abschnitt: Allgemeine Bestimmungen
@@ -270,17 +269,6 @@ kantonale Behörde und gegebenenfalls die Berufsfachschule zu benachrichtigen.
 mehr nach den gesetzlichen Vorschriften, so sorgen die kantonalen Behörden nach
 Möglichkeit dafür, dass eine begonnene Grundbildung ordnungsgemäss beendet
 werden kann.
-
-3
-
-4
-
-SR 220
-
-Berufsbildungsgesetz
-
-412.10
-
 6 Wird der Abschluss eines Lehrvertrages unterlassen oder wird dieser nicht oder
 
 verspätet zur Genehmigung eingereicht, so unterliegt das Lehrverhältnis dennoch
@@ -294,6 +282,16 @@ Gegenstand
 1 Die berufliche Grundbildung dient der Vermittlung und dem Erwerb der Fähigkei-
 
 ten, Kenntnisse und Fertigkeiten (nachfolgend Qualifikationen), die zur Ausübung
+3
+
+4
+
+SR 220
+
+Berufsbildungsgesetz
+
+412.10
+
 einer Tätigkeit in einem Beruf oder in einem Berufs- oder Tätigkeitsfeld (nachfolgend Berufstätigkeit) erforderlich sind.
 2 Sie umfasst insbesondere die Vermittlung und den Erwerb:
 
@@ -333,9 +331,6 @@ Inhalte, Lernorte, Verantwortlichkeiten
 
 1 Die berufliche Grundbildung besteht aus:
 
-4
-5
-
 a.
 
 Bildung in beruflicher Praxis;
@@ -349,18 +344,11 @@ c.
 Ergänzung der Bildung in beruflicher Praxis und schulischer Bildung, wo
 die zu erlernende Berufstätigkeit dies erfordert.
 
-SR 415.0
-Fassung gemäss Art. 34 Ziff. 3 des Sportförderungsgesetzes vom 17. Juni 2012, in Kraft
-seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
-
-5
-
-412.10
-
-Berufsbildung
-
 2 Die Vermittlung der beruflichen Grundbildung findet in der Regel an folgenden
 Lernorten statt:
+
+4
+5
 
 a.
 
@@ -374,6 +362,16 @@ in Berufsfachschulen für die allgemeine und die berufskundliche Bildung;
 c.
 
 in überbetrieblichen Kursen und vergleichbaren dritten Lernorten für Ergänzungen der beruflichen Praxis und der schulischen Bildung.
+
+SR 415.0
+Fassung gemäss Art. 34 Ziff. 3 des Sportförderungsgesetzes vom 17. Juni 2012, in Kraft
+seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
+
+5
+
+412.10
+
+Berufsbildung
 
 3 Die Anteile der Bildung gemäss Absatz 1, ihre organisatorische Ausgestaltung und
 
@@ -421,13 +419,7 @@ Begleitung von Personen mit Lernschwierigkeiten in zweijährigen beruflichen
 Grundbildungen.
 3 Der Bund kann die fachkundige individuelle Begleitung fördern.
 
-6
-
-Berufsbildungsgesetz
-
 Art. 19
-
-412.10
 
 Bildungsverordnungen
 
@@ -438,8 +430,15 @@ Antrag der Organisationen der Arbeitswelt oder, bei Bedarf, von sich aus.
 2 Die Bildungsverordnungen regeln insbesondere:
 
 a.
+6
+
+6
 
 den Gegenstand und die Dauer der Grundbildung;
+Ausdruck gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Berufsbildungsgesetz
 
 b.
 
@@ -457,13 +456,12 @@ e.
 
 die Qualifikationsverfahren, Ausweise und Titel.
 
+412.10
+
 3 Die Qualifikationsverfahren für die nicht formalisierten Bildungen orientieren sich
 
 an den entsprechenden Bildungsverordnungen.
-4 Die Bildungsverordnungen werden in Form eines Verweises nach Artikel 5 Ab-
-
-satz 2 des Publikationsgesetzes vom 18. Juni 20047 in der Amtlichen Sammlung des
-Bundesrechts veröffentlicht.8
+4 …7
 
 3. Abschnitt: Anbieter
 Art. 20
@@ -487,24 +485,7 @@ lichem und allgemein bildendem Unterricht.
 
 a.
 
-6
-
-7
-8
-
 fördert die Entfaltung der Persönlichkeit und die Sozialkompetenz der Lernenden durch die Vermittlung der theoretischen Grundlagen zur Berufsausübung und durch Allgemeinbildung;
-
-Ausdruck gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-SR 170.512
-Eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004, in Kraft seit
-1. Jan. 2005 (AS 2004 4929; BBl 2003 7711).
-
-7
-
-412.10
-
-Berufsbildung
 
 b.
 
@@ -522,6 +503,19 @@ berufsorientierten Weiterbildung bereitstellen.
 5 Die Berufsfachschule kann sich in Zusammenarbeit mit den Organisationen der
 
 Arbeitswelt und den Betrieben an überbetrieblichen Kursen und weiteren vergleichbaren dritten Lernorten beteiligen.
+
+7
+
+Eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004
+(AS 2004 4929; BBl 2003 7711). Aufgehoben durch Anhang Ziff. 4 des BG vom
+26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+
+7
+
+412.10
+
+Berufsbildung
+
 6 Sie kann Koordinationsaufgaben im Hinblick auf die Zusammenarbeit der an der
 
 Berufsbildung Beteiligten übernehmen.
@@ -558,13 +552,6 @@ dies erfordert.
 
 ausreichendes Angebot an überbetrieblichen Kursen und vergleichbaren dritten
 Lernorten.
-
-8
-
-Berufsbildungsgesetz
-
-412.10
-
 3 Der Besuch der Kurse ist obligatorisch. Die Kantone können auf Gesuch des
 
 Anbieters von Bildung in beruflicher Praxis hin Lernende vom Besuch der Kurse
@@ -579,6 +566,12 @@ vergleichbare Angebote durchführen, können zur Vermeidung von Wettbewerbsverze
 
 Bundesrat legt die Voraussetzungen für die Kostenbeteiligung und deren
 Umfang fest.
+
+8
+
+Berufsbildungsgesetz
+
+412.10
 
 4. Abschnitt: Aufsicht
 Art. 24
@@ -630,12 +623,6 @@ b.
 
 einen Lehrvertrag aufheben.
 
-9
-
-412.10
-
-Berufsbildung
-
 5. Abschnitt: Eidgenössische Berufsmaturität
 Art. 25
 1 Die eidgenössische Berufsmaturität schafft die Voraussetzungen für ein Studium
@@ -651,6 +638,12 @@ richt.
 
 Kantone können private Anbieter unterstützen.
 5 Der Bundesrat regelt die Berufsmaturität.
+
+9
+
+412.10
+
+Berufsbildung
 
 3. Kapitel: Höhere Berufsbildung
 Art. 26
@@ -689,15 +682,7 @@ voraus.
 2 Die zuständigen Organisationen der Arbeitswelt regeln die Zulassungsbedingun-
 
 gen, Lerninhalte, Qualifikationsverfahren, Ausweise und Titel. Sie berücksichtigen
-dabei die anschliessenden Bildungsgänge. Die Vorschriften unterliegen der Genehmigung durch das SBFI. Sie werden in Form eines Verweises nach Artikel 13 Ab-
-
-10
-
-Berufsbildungsgesetz
-
-412.10
-
-sätze 1 Buchstabe g und 3 des Publikationsgesetzes vom 18. Juni 20049 im Bundesblatt veröffentlicht.10
+dabei die anschliessenden Bildungsgänge. Die Vorschriften unterliegen der Genehmigung durch das SBFI. Sie werden in Form eines Verweises nach Artikel 13 Absätze 1 Buchstabe g und 3 des Publikationsgesetzes vom 18. Juni 20048 im Bundesblatt veröffentlicht.9
 3 Der Bundesrat regelt Voraussetzungen und Verfahren der Genehmigung.
 4 Die Kantone können vorbereitende Kurse anbieten.
 
@@ -712,7 +697,21 @@ Bildungsgang integriert ist.
 2 Die vollzeitliche Bildung dauert inklusive Praktika mindestens zwei Jahre, die
 
 berufsbegleitende Bildung mindestens drei Jahre.
-3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
+
+8
+9
+
+10
+
+SR 170.512
+Vierter Satz eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004,
+in Kraft seit 1. Jan. 2005 (AS 2004 4929; BBl 2003 7711).
+
+Berufsbildungsgesetz
+
+412.10
+
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)10
 
 stellt in Zusammenarbeit mit den zuständigen Organisationen für die eidgenössische
 Anerkennung der Bildungsgänge und Nachdiplomstudien an höheren Fachschulen
@@ -748,22 +747,6 @@ Art. 32
 Massnahmen des Bundes
 
 1 Der Bund fördert die berufsorientierte Weiterbildung.
-9
-10
-11
-
-SR 170.512
-Vierter Satz eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004,
-in Kraft seit 1. Jan. 2005 (AS 2004 4929; BBl 2003 7711).
-Ausdruck gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-11
-
-412.10
-
-Berufsbildung
-
 2 Er unterstützt insbesondere Angebote, die darauf ausgerichtet sind:
 
 a.
@@ -780,7 +763,21 @@ und Qualität des Weiterbildungsangebotes fördern.
 4 Die vom Bund geförderten Angebote der berufsorientierten Weiterbildung und die
 
 arbeitsmarktlichen Massnahmen nach dem Arbeitslosenversicherungsgesetz vom
-25. Juni 198212 sind zu koordinieren.
+25. Juni 198211 sind zu koordinieren.
+
+10
+
+11
+
+Ausdruck gemäss Ziff. I 8 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+SR 837.0
+
+11
+
+412.10
+
+Berufsbildung
 
 5. Kapitel: Qualifikationsverfahren, Ausweise und Titel
 1. Abschnitt: Allgemeine Bestimmungen
@@ -815,16 +812,6 @@ Nur Inhaberinnen und Inhaber eines Abschlusses der beruflichen Grundbildung und
 der höheren Berufsbildung sind berechtigt, den in den entsprechenden Vorschriften
 festgelegten Titel zu führen.
 
-12
-
-12
-
-SR 837.0
-
-Berufsbildungsgesetz
-
-412.10
-
 2. Abschnitt: Berufliche Grundbildung
 Art. 37
 
@@ -846,7 +833,13 @@ Eidgenössisches Fähigkeitszeugnis
 standen oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen hat.
 2 Es wird von der kantonalen Behörde ausgestellt.
 
+12
+
+Berufsbildungsgesetz
+
 Art. 39
+
+412.10
 
 Eidgenössisches Berufsmaturitätszeugnis
 
@@ -855,7 +848,7 @@ Eidgenössisches Berufsmaturitätszeugnis
 higkeitszeugnis besitzt und die vom Bund anerkannte Berufsmaturitätsprüfung
 bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen
 hat.
-2 …13
+2 …12
 3 Die
 
 Kantone sorgen für die Durchführung der Berufsmaturitätsprüfungen und
@@ -884,17 +877,6 @@ in beruflicher Praxis keine Prüfungsgebühren erhoben werden.
 
 Wiederholung der Prüfung sind Gebühren zulässig.
 
-13
-
-Aufgehoben durch Anhang Ziff. II 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103;
-BBl 2009 4561).
-
-13
-
-412.10
-
-Berufsbildung
-
 3. Abschnitt: Höhere Berufsbildung
 Art. 42
 
@@ -916,6 +898,18 @@ Fachausweis und Diplom; Registereintrag
 
 Wer die eidgenössische höhere Fachprüfung bestanden hat, erhält ein Diplom.
 2 Der Fachausweis und das Diplom werden vom SBFI ausgestellt.
+
+12
+
+Aufgehoben durch Anhang Ziff. II 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103;
+BBl 2009 4561).
+
+13
+
+412.10
+
+Berufsbildung
+
 3 Das SBFI führt ein öffentliches Register mit den Namen der Inhaberinnen und
 
 Inhaber der Fachausweise und der Diplome.
@@ -956,13 +950,7 @@ der berufsorientierten Weiterbildung unterrichten, verfügen über eine fachlich
 eine pädagogische und methodisch-didaktische Bildung.
 2 Der Bundesrat legt die Mindestanforderungen an die Bildung der Lehrkräfte fest.
 
-14
-
-Berufsbildungsgesetz
-
 Art. 47
-
-412.10
 
 Andere Berufsbildungsverantwortliche
 
@@ -971,12 +959,23 @@ kann der Bund Angebote bereitstellen.
 Art. 48
 
 Förderung der Berufspädagogik; Eidgenössisches Hochschulinstitut
-für Berufsbildung (Institut)14
+für Berufsbildung (Institut)13
 
 1 Der Bund fördert die Berufspädagogik.
 2 Er führt zu diesem Zweck ein Institut auf Hochschulstufe, das folgende Aufgaben
 
 hat:
+13
+
+14
+
+Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+
+Berufsbildungsgesetz
+
+412.10
+
 a.
 
 Bildung und Weiterbildung von Berufsbildungsverantwortlichen, insbesondere von Lehrkräften, soweit nicht die Kantone zuständig sind;
@@ -993,7 +992,7 @@ schem Interesse betrauen.
 auf die Bedürfnisse der Kantone und der Sprachregionen Rücksicht.
 5 Für Rechnung, Voranschlag und Finanzplanung des Instituts gilt das Finanzhaus-
 
-haltsgesetz vom 6. Oktober 198915. Der Bundesrat kann in besonderen Fällen Abweichungen vorsehen, soweit es die Aufgaben des Instituts rechtfertigen.
+haltsgesetz vom 6. Oktober 198914. Der Bundesrat kann in besonderen Fällen Abweichungen vorsehen, soweit es die Aufgaben des Instituts rechtfertigen.
 6 Für Bildungsangebote und Dienstleistungen des Instituts kann eine Gebühr erho-
 
 ben werden. Der Bundesrat erlässt die Ausführungsbestimmungen.
@@ -1002,19 +1001,13 @@ ben werden. Der Bundesrat erlässt die Ausführungsbestimmungen.
 den Kantonen eine entsprechende Einrichtung schaffen oder bestehende anerkennen.
 8 Das Institut arbeitet mit geeigneten Bildungsinstitutionen zusammen.
 
-Art. 48a16
+Art. 48a15
 
 Gewerbliche Leistungen
 
 1 Das Institut kann Dritten gewerbliche Leistungen erbringen, wenn diese Leistun-
 
 gen:
-
-14
-15
-
-16
-
 a.
 
 mit den Hauptaufgaben in einem engen Zusammenhang stehen;
@@ -1023,8 +1016,20 @@ b.
 
 die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
 
-Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5003; BBl 2009 7207).
+c.
+
+keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
+
+2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrech-
+
+nung zu mindestens kostendeckenden Preisen zu erbringen. Das WBF kann für
+bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die Privatwirtschaft nicht
+konkurrenziert wird.
+
+14
+
+15
+
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
@@ -1036,17 +1041,9 @@ Eingefügt durch Anhang Ziff. 1 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 
 15
 
 412.10
-c.
 
 Berufsbildung
 
-keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
-
-2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrech-
-
-nung zu mindestens kostendeckenden Preisen zu erbringen. Das WBF kann für
-bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die Privatwirtschaft nicht
-konkurrenziert wird.
 7. Kapitel: Berufs-, Studien- und Laufbahnberatung
 Art. 49
 
@@ -1076,7 +1073,7 @@ Aufgabe der Kantone
 2 Sie sorgen für die Abstimmung der Berufs-, Studien- und Laufbahnberatung auf
 
 die arbeitsmarktlichen Massnahmen gemäss Arbeitslosenversicherungsgesetz vom
-25. Juni 198217.
+25. Juni 198216.
 
 8. Kapitel: Beteiligung des Bundes an den Kosten der Berufsbildung;
 Berufsbildungsfonds
@@ -1092,18 +1089,11 @@ Kosten der Berufsbildung nach diesem Gesetz.
 
 Aufgaben nach Artikel 53. Die Kantone leiten diese Beiträge in dem Ausmass an
 Dritte weiter, in dem diesen die genannten Aufgaben übertragen sind.
-
-17
+3 Den Rest seines Beitrags leistet der Bund an:
 
 16
 
-SR 837.0
-
-Berufsbildungsgesetz
-
-412.10
-
-3 Den Rest seines Beitrags leistet der Bund an:
+16
 
 a.
 
@@ -1115,7 +1105,13 @@ b.
 Kantone und Dritte für besondere Leistungen im öffentlichen Interesse
 (Art. 55);
 
+SR 837.0
+
+Berufsbildungsgesetz
+
 c.
+
+412.10
 
 Dritte für die Durchführung von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen sowie für Bildungsgänge höherer
 Fachschulen (Art. 56).
@@ -1129,10 +1125,8 @@ Pauschalbeiträge an die Kantone
 der Anzahl Personen bemessen, die sich in der beruflichen Grundbildung befinden.
 Sie tragen zudem dem Umfang und der Art der Grundbildung sowie dem Angebot
 an höherer Berufsbildung angemessen Rechnung. Der Bundesrat kann weitere
-Kriterien berücksichtigen.18
+Kriterien berücksichtigen.17
 2 Die Pauschalbeiträge werden für folgende Aufgaben geleistet:
-
-18
 
 a.
 
@@ -1158,21 +1152,24 @@ b.
 die Durchführung von Prüfungen und anderen Qualifikationsverfahren
 (Art. 40 Abs. 1) unter Vorbehalt von Artikel 52 Absatz 3 Buchstabe c.
 
+Art. 54
+
+Beiträge für Projekte zur Entwicklung der Berufsbildung
+und zur Qualitätsentwicklung
+
+Die Beiträge für Projekte zur Entwicklung der Berufsbildung nach Artikel 4 Absatz 1 und die Beiträge für Projekte zur Qualitätsentwicklung nach Artikel 8 Absatz 2 sind befristet.
+
+17
+
 Fassung gemäss Ziff. II 4 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 17
 
 412.10
-Art. 54
+Art. 55
 
 Berufsbildung
-
-Beiträge für Projekte zur Entwicklung der Berufsbildung
-und zur Qualitätsentwicklung
-
-Die Beiträge für Projekte zur Entwicklung der Berufsbildung nach Artikel 4 Absatz 1 und die Beiträge für Projekte zur Qualitätsentwicklung nach Artikel 8 Absatz 2 sind befristet.
-Art. 55
 
 Beiträge für besondere Leistungen im öffentlichen Interesse
 
@@ -1239,20 +1236,16 @@ Fachprüfungen; Bildungsgänge höherer Fachschulen
 
 Der Bund kann die Durchführung von eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen sowie Bildungsgänge höherer Fachschulen,
 die von Organisationen der Arbeitswelt angeboten werden, mit Beiträgen unterstützen.
-
-18
-
-Berufsbildungsgesetz
-
 Art. 57
-
-412.10
 
 Bedingungen und Auflagen
 
 1 Beiträge nach den Artikeln 53–56 werden nur gewährt, wenn das zu subventionie-
 
 rende Vorhaben:
+
+18
+
 a.
 
 bedarfsgerecht ist;
@@ -1264,6 +1257,10 @@ zweckmässig organisiert ist;
 c.
 
 ausreichende Massnahmen zur Qualitätsentwicklung einschliesst.
+
+Berufsbildungsgesetz
+
+412.10
 
 2 Der Bundesrat kann weitere Bedingungen und Auflagen vorsehen. Er regelt die
 
@@ -1309,14 +1306,18 @@ Insbesondere sollen sie die Betriebe in ihrer Branche in der berufsspezifischen
 Weiterbildung unterstützen.
 3 Der Bundesrat kann auf Antrag der zuständigen Organisation deren Berufsbil-
 
-dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmun19
+dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur Entrichtung von Bildungsbeiträgen verpflichten. Dabei gelten sinngemäss die Bestimmungen des Bundesgesetzes vom 28. September 195618 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+4 Voraussetzung für die Verbindlicherklärung ist, dass:
+
+18
+
+SR 221.215.311
+
+19
 
 412.10
 
 Berufsbildung
-
-gen des Bundesgesetzes vom 28. September 195619 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
-4 Voraussetzung für die Verbindlicherklärung ist, dass:
 
 a.
 
@@ -1357,19 +1358,17 @@ a.
 
 eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
 
-b.20 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung.
-c. und d.21 …
+b.19 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung.
+c. und d.20 …
 2 Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über
 
 die Bundesverwaltungsrechtspflege.
 
 19
 20
-21
 
 20
 
-SR 221.215.311
 Fassung gemäss Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 35 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -1413,7 +1412,7 @@ b.
 
 einen Titel verwendet, der den Eindruck erweckt, er oder sie habe die entsprechende Prüfung bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen.
 
-2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198622 gegen den
+2 Die Strafbestimmungen des Bundesgesetzes vom 19. Dezember 198621 gegen den
 unlauteren Wettbewerb bleiben vorbehalten.
 
 Art. 64
@@ -1446,7 +1445,7 @@ Bildungsverordnungen.
 
 4 Der Bund hat die Oberaufsicht über den Vollzug dieses Gesetzes durch die Kantone.
 
-22
+21
 
 SR 241
 
@@ -1464,7 +1463,7 @@ Art. 67
 
 Übertragung von Aufgaben an Dritte
 
-Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.23
+Bund und Kantone können Organisationen der Arbeitswelt Vollzugsaufgaben übertragen. Diese können für Verfügungen und Dienstleistungen Gebühren erheben.22
 Art. 68
 
 Anerkennung ausländischer Diplome und Ausweise; internationale
@@ -1485,7 +1484,7 @@ Eidgenössische Berufsbildungskommission
 
 Organisationen der Arbeitswelt sowie der Wissenschaft zusammen. Die Kantone
 haben für drei Mitglieder das Vorschlagsrecht.
-3 Sie wird vom von der Staatssekretärin oder dem Staatssekretär des SBFI24 geleitet.
+3 Sie wird von der Staatssekretärin oder dem Staatssekretär des SBFI23 geleitet.
 4 Das SBFI führt das Sekretariat.
 
 Art. 70
@@ -1512,8 +1511,8 @@ Artikel 48 Absatz 2 Buchstabe b.
 2 Sie kann von sich Anträge stellen und gibt zu den zu beurteilenden Projekten
 
 zuhanden der Subventionsbehörde Empfehlungen ab.
+22
 23
-24
 
 22
 
@@ -1530,7 +1529,7 @@ Art. 71
 
 Eidgenössische Berufsmaturitätskommission
 
-Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.25 Die
+Der Bundesrat setzt eine eidgenössische Berufsmaturitätskommission ein.24 Die
 Kommission ist beratendes Organ in Fragen der Berufsmaturität, insbesondere in
 Fragen der Anerkennung von Qualifikationsverfahren.
 
@@ -1562,10 +1561,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200426
+Datum des Inkrafttretens: 1. Januar 200425
 
+24
 25
-26
 
 Fassung gemäss Ziff. I 6.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 BRB vom 19. Nov. 2003
@@ -1584,20 +1583,20 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. April 197827 über die Berufsbildung
+Bundesgesetz vom 19. April 197826 über die Berufsbildung
 
 2.
 
-Bundesgesetz vom 19. Juni 199228 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
+Bundesgesetz vom 19. Juni 199227 über Finanzhilfen an die Höheren Fachschulen im Sozialbereich
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…29
+…28
+
+26
 
 27
-
 28
-29
 
 24
 
