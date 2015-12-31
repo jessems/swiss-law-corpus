@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordinanza del 2 febbraio 2000 sugli impianti di trasporto in condotta (OITC)"
 short: "OITC"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20130401-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di trasporto in condotta
 746.11
 
 (OITC)
-del 2 febbraio 2000 (Stato 1° aprile 2013)
+del 2 febbraio 2000 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 52 capoverso 2 della legge federale del 4 ottobre 19631 sugli impianti
@@ -54,17 +54,6 @@ istituto federale che non soddisfano i criteri di cui alla lettera a.
 sottoporre l’intero impianto, costituito da condotte che soddisfano le condizioni di
 cui al capoverso 1 e da altre che non le soddisfano, alle norme che disciplinano le
 sue parti più importanti.
-
-RU 2000 746
-1
-RS 746.1
-
-1
-
-746.11
-
-Impianti di trasporto in condotta
-
 Art. 3
 
 Impianti non sottoposti alla legge
@@ -75,7 +64,16 @@ a.
 
 le condotte che sono parti costitutive di impianti di deposito, travaso, trattamento o impiego di combustibili e di carburanti liquidi o gassosi a condizione che non superino di più di 100 m l’area destinata all’installazione;
 
+RU 2000 746
+1
+RS 746.1
+
+1
+
+746.11
 b.
+
+Impianti di trasporto in condotta
 
 le condotte che collegano le stazioni di distribuzione di gas dell’impresa ai
 consumatori e non superino i 100 m di lunghezza.
@@ -147,10 +145,6 @@ c.
 
 la motivazione del progetto;
 
-746.11
-
-Ordinanza
-
 d.
 
 una descrizione generale del progetto con indicazione dei dati relativi ai
@@ -164,6 +158,10 @@ i dati tecnici della condotta;
 f.
 
 il progetto di protezione catodica;
+
+Impianti di trasporto in condotta. O
+
+746.11
 
 g.
 
@@ -188,17 +186,15 @@ b.4 un breve rapporto secondo l’articolo 5 capoverso 3 dell’ordinanza del
 27 febbraio 19915 sulla protezione contro gli incidenti rilevanti (OPIR);
 c.6 se necessario in base ai risultati della valutazione di cui all’articolo 6 OPIR,
 un’analisi dei rischi ai sensi dell’allegato 4.4 OPIR;
-d.
-
-una perizia idro-geologica circa le zone con presenza di acque sotterranee
-utilizzabili, le captazioni di sorgenti e di acque artesiane, i perimetri di protezione delle falde freatiche, la natura del suolo, le caratteristiche del terreno
-che possono costituire un pericolo per le condotte (come frane, cedimenti,
-cadute di pietre, valanghe o erosioni);
-
+d.7 una perizia idrogeologica circa le zone con presenza di acque sotterranee utilizzabili, le captazioni d’acqua sotterranea e gli impianti di ravvenamento
+della falda freatica, le aree di protezione delle acque sotterranee, la natura
+del suolo, nonché le caratteristiche del terreno che possono costituire un
+pericolo per le condotte (come frane, cedimenti, cadute di pietre, valanghe o
+erosioni);
 e.
 
 cartografie di protezione del suolo conformemente alle direttive sulla protezione del suolo adottate dall’Ufficio federale dell’energia il 1° gennaio
-19977.
+19978.
 
 Art. 8
 
@@ -212,6 +208,7 @@ I piani del progetto comprendono:
 5
 6
 7
+8
 
 a.
 
@@ -225,6 +222,11 @@ piani d’insieme in scala 1:5000 o 1:10 000;
 c.
 
 piani di situazione secondo l’articolo 10 in scala 1:1000 oppure 1:500;
+
+d.
+
+piani d’oggetto e piani-tipo;
+
 [RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l’O del 4 apr. 2007
 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
 RS 814.011
@@ -233,6 +235,8 @@ Nuovo testo giusta il n. III dell’O del 13 feb. 2013, in vigore dal 1° apr. 2
 RS 814.012
 Nuovo testo giusta il n. II dell’O del 13 feb. 2013, in vigore dal 1° apr. 2013
 (RU 2013 749).
+Nuovo testo giusta il n. 1 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
 Ottenibile presso l’Ufficio federale dell’energia, Monbijoustrasse 74, 3003 Berna.
 
 3
@@ -241,14 +245,10 @@ Ottenibile presso l’Ufficio federale dell’energia, Monbijoustrasse 74, 3003 
 
 Impianti di trasporto in condotta
 
-d.
-
-piani d’oggetto e piani-tipo;
-
 e.
 
 piani delle opere annesse, ivi compresi i fabbricati e le opere di genio civile,
-con piani di facciate e di configurazione dei dintorni e indicanti le zone protette secondo gli articoli 15 e 19 dell’ordinanza del 20 aprile 19838 sulle prescrizioni di sicurezza degli impianti di trasporto in condotta;
+con piani di facciate e di configurazione dei dintorni e indicanti le zone protette secondo gli articoli 15 e 19 dell’ordinanza del 20 aprile 19839 sulle prescrizioni di sicurezza degli impianti di trasporto in condotta;
 
 f.
 
@@ -266,19 +266,20 @@ Contenuto dei piani d’insieme
 2 Nei piani d’insieme devono figurare i rinvii ai piani di situazione corrispondenti.
 3 I confini cantonali e comunali, le vie di comunicazione, i corsi d’acqua e i confini
 delle zone forestali devono essere contrassegnati come tali.
-4 Nei piani d’insieme, inoltre, devono essere evidenziati anche le captazioni di sor-
+4 Nei piani d’insieme devono inoltre essere evidenziati le captazioni d’acqua sotter-
 
-genti e di acque artesiane, le zone di costruzione e agricole, le zone protette, i
-monumenti e i siti sottoposti alla protezione della collettività nonché i progetti di
-costruzione con incidenza territoriale, quali le vie di comunicazione stradali e ferroviarie.
+ranea e gli impianti di ravvenamento della falda freatica, le zone di costruzione e
+agricole, le zone protette, i monumenti e i siti sottoposti alla protezione della collettività nonché i progetti di costruzione con incidenza territoriale, quali le vie di
+comunicazione stradali e ferroviarie.10
 Art. 10
 
 Contenuto dei piani di situazione
 
 I piani di situazione comprendono:
 
-8
 9
+10
+11
 
 4
 
@@ -296,7 +297,7 @@ Comune, il nome e l’indirizzo del proprietario;
 
 c.
 
-le zone protette e l’indicazione delle distanze di sicurezza secondo gli articoli 10–19 dell’ordinanza del 20 aprile 19839 sulle prescrizioni di sicurezza
+le zone protette e l’indicazione delle distanze di sicurezza secondo gli articoli 10–19 dell’ordinanza del 20 aprile 198311 sulle prescrizioni di sicurezza
 degli impianti di trasporto in condotta;
 
 d.
@@ -314,12 +315,14 @@ la pressione massima di servizio;
 
 [RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l’O del 4 apr. 2007
 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
+Nuovo testo giusta il n. 1 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
 [RU 1983 579, 1996 2422. RU 2007 1823 art. 62]. Vedi ora l’O del 4 apr. 2007
 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (RS 746.12).
 
-746.11
+Impianti di trasporto in condotta. O
 
-Ordinanza
+746.11
 
 g.
 
@@ -329,10 +332,8 @@ h.
 
 le strisce di terreno necessarie per la costruzione e i confini di dissodamento;
 
-i.
-
-le prese d’acqua con le zone di protezione;
-
+i.12 le captazioni d’acqua sotterranea, gli impianti di ravvenamento della falda
+freatica e le zone di protezione delle acque sotterranee;
 j.
 
 le zone caratterizzate dalla presenza di falde freatiche utilizzabili e le zone di
@@ -387,6 +388,9 @@ Picchettamento
 1 Per il picchettamento di progetti di trasporto in condotta valgono le seguenti pre-
 
 scrizioni:
+
+12
+
 a.
 
 l’asse della condotta è contrassegnato in modo ben visibile con picchetti
@@ -407,16 +411,19 @@ d.
 i lati esterni degli edifici appartenenti alla condotta sono contrassegnati con
 profili.
 
-2 Il picchettamento dev’essere mantenuto per tutto il periodo di deposito del pro-
-
-getto.
+Nuovo testo giusta il n. 1 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
 
 5
 
 746.11
-Art. 13
 
 Impianti di trasporto in condotta
+
+2 Il picchettamento dev’essere mantenuto per tutto il periodo di deposito del pro-
+
+getto.
+Art. 13
 
 Modifiche sostanziali del progetto
 
@@ -452,6 +459,7 @@ d.
 le prescrizioni relative all’esecuzione dei lavori.
 
 2 L’Ufficio federale può rilasciare concessioni parziali per segmenti di una condotta
+
 incontestati a condizione che il tracciato della condotta non venga pregiudicato nel
 settore contestato.
 3 La decisione di approvazione dei piani statuisce in merito alle richieste presentate
@@ -481,12 +489,12 @@ b.
 
 30 giorni lavorativi per redigere la decisione dopo la conclusione delle trattative concernenti le opposizioni ed il ricevimento dei pareri delle autorità.
 
+Impianti di trasporto in condotta. O
+
 746.11
 
-Ordinanza
-
 Sezione 3: Costruzione
-Art. 1710
+Art. 1713
 
 Piani di costruzione
 
@@ -528,7 +536,7 @@ Domanda di permesso d’esercizio
 all’Ufficio federale una domanda di un nuovo permesso d’esercizio o di complemento del permesso già esistente.
 2 Alla domanda devono essere allegati:
 
-10
+13
 
 a.
 
@@ -643,9 +651,9 @@ b.
 
 esercizio e manutenzione delle stazioni e dei diversi segmenti della condotta;
 
-746.11
+Impianti di trasporto in condotta. O
 
-Ordinanza
+746.11
 
 c.
 
@@ -834,11 +842,11 @@ destinazione del suolo all’interno di una striscia di terreno larga 10 metri
 misurata orizzontalmente da entrambi i lati della condotta o, all’interno della
 zona di protezione, dagli impianti accessori e dal portale delle gallerie;
 
-746.11
-
-Ordinanza
+Impianti di trasporto in condotta. O
 
 b.
+
+746.11
 
 lavori all’esplosivo come anche la sistemazione di impianti che producono
 vibrazioni o che sono fonte di influenze elettriche, chimiche o altre e che
@@ -880,9 +888,9 @@ dell’ufficio cantonale competente. Le condizioni da soddisfare sono regolate
 dall’articolo 27.
 
 Sezione 7: …
-Art. 29 a 3311
+Art. 29 a 3314
 
-11
+14
 
 Abrogati dal n. 4 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti e sulle tasse di
 vigilanza dell’Ufficio federale dell’energia, con effetto dal 1° gen. 2007 (RU 2006 4889).
@@ -954,16 +962,16 @@ dell’articolo 26 capoverso 4
 è punibile giusta l’articolo 45 della legge.
 12
 
-746.11
+Impianti di trasporto in condotta. O
 
-Ordinanza
+746.11
 
 Sezione 10: Disposizioni finali
 Art. 37
 
 Abrogazione del diritto vigente
 
-L’ordinanza dell’11 settembre 196812 sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza dell’11 settembre 196815 sugli impianti di trasporto in condotta è abrogata.
 Art. 38
 
 Disposizioni transitorie
@@ -982,7 +990,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-12
+15
 
 [RU 1968 1079, 1970 969, 1972 532, 1976 789, 1983 600, 1986 1436,
 1991 748 art. 24 n. 2, 1993 879 all. 3 n. 15 2609, 1996 2418]

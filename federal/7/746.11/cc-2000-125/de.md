@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Rohrleitungsverordnung vom 2. Februar 2000 (RLV)"
 short: "RLV"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20130401-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Rohrleitungsverordnung
 746.11
 
 (RLV)
-vom 2. Februar 2000 (Stand am 1. April 2013)
+vom 2. Februar 2000 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 52 Absatz 2 des Rohrleitungsgesetzes vom 4. Oktober 19631
@@ -153,13 +153,13 @@ e.
 
 die rohrleitungstechnischen Angaben;
 
-Rohrleitungsverordnung
-
-746.11
-
 f.
 
 das Kathodenschutzkonzept;
+
+Rohrleitungsverordnung
+
+746.11
 
 g.
 
@@ -183,15 +183,13 @@ b.4 einen Kurzbericht nach Artikel 5 Absatz 3 der Störfallverordnung vom
 27. Februar 19915 (StFV);
 c.6 eine Risikoermittlung im Sinne von Anhang 4.4 StFV, wenn das aufgrund
 der Beurteilung nach Artikel 6 StFV notwendig ist;
-d.
-
-einen hydrologisch-geologischen Bericht über Gebiete mit nutzbaren
-Grundwasservorkommen, Grundwasser- und Quellfassungen, Grundwasserschutzarealen, Bodenbeschaffenheit sowie terrainbedingten Gefahren für die
-Rohrleitung (wie Rutschungen, Senkungen, Steinschlag, Lawinen oder Erosionen);
-
+d.7 einen hydrologisch-geologischen Bericht über Gebiete mit nutzbaren Grundwasservorkommen, Grundwasserfassungen und -anreicherungsanlagen,
+Grundwasserschutzarealen, Bodenbeschaffenheit sowie terrainbedingten
+Gefahren für die Rohrleitung (wie Rutschungen, Senkungen, Steinschlag,
+Lawinen oder Erosionen);
 e.
 
-Bodenschutzkartierungen nach den vom Bundesamt erlassenen Bodenschutzrichtlinien vom 1. Januar 19977.
+Bodenschutzkartierungen nach den vom Bundesamt erlassenen Bodenschutzrichtlinien vom 1. Januar 19978.
 
 Art. 8
 
@@ -205,6 +203,7 @@ Die Projektpläne umfassen:
 5
 6
 7
+8
 
 a.
 
@@ -231,6 +230,8 @@ Fassung gemäss Ziff. III der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
 SR 814.012
 Fassung gemäss Ziff. III der V vom 13. Febr. 2013, in Kraft seit 1. April 2013
 (AS 2013 749).
+Fassung gemäss Anhang Ziff. 1 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4791).
 Zu beziehen beim Bundesamt für Energie, Monbijoustrasse 74, 3003 Bern.
 
 3
@@ -242,7 +243,7 @@ Rohrleitungsanlagen
 e.
 
 Pläne von Nebenanlagen, einschliesslich Hoch- und Tiefbauten, mit Fassaden- und Umgebungsgestaltungsplänen und eingetragenen Schutzzonen
-nach den Artikeln 15 und 19 der Verordnung vom 20. April 19838 über Sicherheitsvorschriften für Rohrleitungsanlagen;
+nach den Artikeln 15 und 19 der Verordnung vom 20. April 19839 über Sicherheitsvorschriften für Rohrleitungsanlagen;
 
 f.
 
@@ -261,19 +262,20 @@ Inhalt der Übersichtspläne
 3 Kantons- und Gemeindegrenzen, Verkehrswege und Gewässer sowie Grenzen der
 
 Waldgebiete sind kenntlich zu machen.
-4 In den Übersichtsplänen müssen im Weiteren Grundwasser- und Quellfassungen,
+4 In den Übersichtsplänen müssen im Weiteren Grundwasserfassungen und -anrei-
 
-Bau-, Landwirtschafts- und Schutzzonen, die unter öffentlichem Schutz stehenden
-Natur- und Kulturobjekte sowie die Bauvorhaben mit räumlichen Auswirkungen wie
-Bahnen und Strassen eingetragen werden.
+cherungsanlagen, Bau-, Landwirtschafts- und Schutzzonen, die unter öffentlichem
+Schutz stehenden Natur- und Kulturobjekte sowie die Bauvorhaben mit räumlichen
+Auswirkungen wie Bahnen und Strassen eingetragen werden.10
 Art. 10
 
 Inhalt der Situationspläne
 
 Die Situationspläne umfassen:
 
-8
 9
+10
+11
 
 4
 
@@ -289,7 +291,7 @@ Grenzen und Nummern der Parzellen, deren Gemeinde- und Kantonszugehörigkeit, Na
 c.
 
 Schutzzonen und Hinweise auf die Sicherheitsabstände nach den Artikeln 10
-bis 19 der Verordnung vom 20. April 19839 über Sicherheitsvorschriften für
+bis 19 der Verordnung vom 20. April 198311 über Sicherheitsvorschriften für
 Rohrleitungsanlagen;
 
 d.
@@ -309,23 +311,22 @@ g.
 Namen von Gewässern, Strassen und Plätzen sowie andere Bezeichnungen,
 die der Identifikation der Objekte dienen;
 
-h.
-
-Baustreifen, Rodungsgrenzen;
-
 [AS 1983 579, 1996 2422. AS 2007 1823 Art. 62] Siehe heute: die V vom 4. April 2007
 über die Sicherheitsvorschriften für Rohrleitungsanlagen (SR 746.12).
+Fassung gemäss Anhang Ziff. 1 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4791).
 [AS 1983 579, 1996 2422. AS 2007 1823 Art. 62] Siehe heute: die V vom 4. April 2007
 über die Sicherheitsvorschriften für Rohrleitungsanlagen (SR 746.12).
 
 Rohrleitungsverordnung
 
+h.
+
 746.11
 
-i.
+Baustreifen, Rodungsgrenzen;
 
-Wasserfassungen mit Schutzzonen;
-
+i.12 Grundwasserfassungen, -anreicherungsanlagen und -schutzzonen;
 j.
 
 Gebiete mit nutzbaren Grundwasservorkommen, Grundwasserschutzareale;
@@ -398,20 +399,24 @@ Profile zu kennzeichnen.
 2 Die Aussteckung muss während der ganzen Dauer der Auflage des Projektes auf-
 
 rechterhalten werden.
+
+12
+
+Fassung gemäss Anhang Ziff. 1 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4791).
+
+5
+
+746.11
 Art. 13
+
+Rohrleitungsanlagen
 
 Wesentliche Projektänderungen
 
 Ergeben sich während des Plangenehmigungsverfahrens wesentliche Änderungen
 gegenüber dem ursprünglichen Projekt, so muss das geänderte Projekt den Betroffenen erneut zur Stellungnahme vorgelegt oder gegebenenfalls öffentlich aufgelegt
 werden.
-
-5
-
-746.11
-
-Rohrleitungsanlagen
-
 Art. 14
 
 Verfahren des Inspektorates
@@ -458,6 +463,9 @@ Behandlungsfristen
 
 Für die Behandlung eines Plangenehmigungsgesuches gelten für das Bundesamt in
 der Regel die folgenden Fristen:
+
+6
+
 a.
 
 zehn Arbeitstage vom Eingang des vollständigen Gesuches bis zur Übermittlung an die Kantone und betroffenen Bundesbehörden;
@@ -467,26 +475,18 @@ b.
 30 Arbeitstage für die Ausfertigung des Entscheides nach Abschluss der
 Einspracheverhandlungen und dem Vorliegen der Stellungnahmen der Behörden.
 
+Rohrleitungsverordnung
+
+746.11
+
 3. Abschnitt: Bau
-Art. 1710
+Art. 1713
 
 Baupläne
 
 1 Im Anschluss an die Plangenehmigung und in Ausführung derselben hat die Un-
 
 ternehmung dem Bundesamt die Baupläne vorzulegen.
-
-10
-
-6
-
-Fassung gemäss Anhang Ziff. 4 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
-(AS 2008 2745).
-
-Rohrleitungsverordnung
-
-746.11
-
 2 Das Bundesamt prüft die Baupläne auf ihre Übereinstimmung mit der Plangeneh-
 
 migung.
@@ -523,6 +523,8 @@ Gesuch um die Betriebsbewilligung
 Gesuch um Erteilung einer neuen oder um Ergänzung der bestehenden Betriebsbewilligung einzureichen.
 2 Dem Gesuch sind beizulegen:
 
+13
+
 a.
 
 das Betriebsreglement;
@@ -536,7 +538,15 @@ c.
 die Bestätigung, dass die Übersichtskarten im Massstab 1:25 000 mit den
 eingetragenen Markierungssignalen an die betroffenen Gemeinden und Rettungsdienste verteilt worden sind.
 
+Fassung gemäss Anhang Ziff. 4 der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008
+(AS 2008 2745).
+
+7
+
+746.11
 Art. 20
+
+Rohrleitungsanlagen
 
 Abnahmeprüfung
 
@@ -549,12 +559,6 @@ kontrollierten Bauplänen entspricht;
 b.
 
 die Prüfung von Druck und Dichtheit der Rohrleitung;
-
-7
-
-746.11
-
-Rohrleitungsanlagen
 
 c.
 
@@ -637,6 +641,10 @@ c.
 
 Pflichtenhefte für Kontrolle und Unterhalt von Stationen und Leitungen;
 
+Rohrleitungsverordnung
+
+746.11
+
 d.
 
 Konzept über die Information der betroffenen Grundeigentümer und Gemeinden;
@@ -662,8 +670,6 @@ i.
 
 besondere Betriebszustände;
 
-Rohrleitungsverordnung
-
 j.
 
 Sondervorschriften für Molchungen;
@@ -671,8 +677,6 @@ Sondervorschriften für Molchungen;
 k.
 
 Werkzeugmagazine und Einsatzmaterial.
-
-746.11
 
 3 Das Betriebsreglement umfasst die folgenden Angaben über die Rohrleitungsan-
 
@@ -741,7 +745,12 @@ a.
 
 die Kontrolle der Unterlagen wie Betriebsreglement, Pläne, Schemas;
 
+9
+
+746.11
 b.
+
+Rohrleitungsanlagen
 
 Trasseekontrollen (Markierung, Geländeveränderungen, Bauten Dritter, Bepflanzung);
 
@@ -768,11 +777,6 @@ die Funktionskontrolle der Absperreinrichtungen, Fernmelde-, Fernsteuerund Über
 h.
 
 Dichtheitsprüfungen.
-9
-
-746.11
-
-Rohrleitungsanlagen
 
 2 Das Inspektorat ordnet die Verbesserung allfälliger Mängel an und setzt dafür eine
 
@@ -813,11 +817,17 @@ wollen, müssen rechtzeitig vor Baubeginn die Zustimmung des Bundesamtes einhole
 
 a.
 
+10
+
 Grabarbeiten (einschliesslich Tiefpflügen und Bodenlockerungen), Aufschüttungen, Unterhöhlungen und erhebliche Nutzungsänderungen innerhalb
 eines waagrecht gemessenen Abstandes von 10 m von der Rohrleitung bzw.
 innerhalb der Schutzzone von Nebenanlagen und Stollenportalen;
 
+Rohrleitungsverordnung
+
 b.
+
+746.11
 
 Sprengungen und die Erstellung von Anlagen, die Erschütterungen, elektrische, chemische oder andere Beeinflussungen erzeugen und die Sicherheit
 der Rohrleitungsanlage oder deren Betrieb beeinträchtigen können.
@@ -829,14 +839,7 @@ Rechtskraft der Plangenehmigungsverfügung.
 für Bauvorhaben eine Zustimmung nach Absatz 1 einholen müssen, mindestens einmal alle vier Jahre schriftlich auf die Pflicht aufmerksam, für die Ausführung von
 Bauvorhaben die Zustimmung des Bundesamtes einzuholen. Verstösse gegen diese
 Pflicht sind dem Bundesamt unverzüglich zu melden.
-
-10
-
-Rohrleitungsverordnung
-
 Art. 27
-
-746.11
 
 Verfahren und Voraussetzung für die Zustimmung
 
@@ -862,7 +865,19 @@ Buchstabe a zu einer Rohrleitungsanlage mit einem Betriebsdruck über 500 000 Pa
 (5 bar), ist die Zustimmung der zuständigen kantonalen Stelle einzuholen. Die Voraussetzungen für die Zustimmung richten sich nach Artikel 27.
 
 7. Abschnitt: …
-Art. 29-3311
+Art. 29-3314
+
+14
+
+Aufgehoben durch Anhang 2 Ziff. 4 der V vom 22. Nov. 2006 V über die Gebühren und
+Aufsichtsabgaben des Bundesamtes für Energie, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4889).
+
+11
+
+746.11
+
+Rohrleitungsanlagen
 
 8. Abschnitt: Organisation
 Art. 34
@@ -876,19 +891,7 @@ Vertrag zwischen dem Bundesamt und dem SVTI geregelt.
 2 Es verkehrt mit den Unternehmungen, Behörden und Dritten direkt. Bei Meinungs-
 
 verschiedenheiten entscheidet das Bundesamt.
-
-11
-
-Aufgehoben durch Anhang 2 Ziff. 4 der V vom 22. Nov. 2006 V über die Gebühren und
-Aufsichtsabgaben des Bundesamtes für Energie, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4889).
-
-11
-
-746.11
 Art. 35
-
-Rohrleitungsanlagen
 
 Sicherheitskommission
 
@@ -918,6 +921,9 @@ c.
 9. Abschnitt: Strafbestimmungen
 Art. 36
 Strafbar im Sinne von Artikel 45 des Gesetzes ist:
+
+12
+
 a.
 
 wer der Mitteilungspflicht nach Artikel 24 Absatz 3 nicht nachkommt;
@@ -937,25 +943,17 @@ d.
 wer Mitteilungspflichten nach Artikel 26 Absatz 4 trotz Mahnung nicht
 wahrnimmt.
 
+Rohrleitungsverordnung
+
+746.11
+
 10. Abschnitt: Schlussbestimmungen
 Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Rohrleitungsverordnung vom 11. September 196812 wird aufgehoben.
-
-12
-
-12
-
-[AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 Art. 24 Ziff. 2,
-1993 879 Anhang 3 Ziff. 15 2609, 1996 2418]
-
-Rohrleitungsverordnung
-
+Die Rohrleitungsverordnung vom 11. September 196815 wird aufgehoben.
 Art. 38
-
-746.11
 
 Übergangsbestimmungen
 
@@ -974,6 +972,11 @@ Art. 39
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2000 in Kraft.
+
+15
+
+[AS 1968 1120, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 Art. 24 Ziff. 2,
+1993 879 Anhang 3 Ziff. 15 2609, 1996 2418]
 
 13
 
