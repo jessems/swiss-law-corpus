@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.215"
 title: "Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.215/versions/1172/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.215/versions/1487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20675"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals
 
-Vom 17. Mai 2005 (Stand 1. August 2013)
+Vom 17. Mai 2005 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -83,7 +83,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 ###### § 7 Dauer
 
-<sup>1</sup> Ein ganz oder teilweise bezahlter Studienurlaub kann einmal für höchstens sechs Monate bewilligt werden. Der Urlaub kann auch in zweimal drei Monate aufgeteilt werden.
+<sup>1</sup> Ein ganz oder teilweise bezahlter Studienurlaub kann einmal für höchstens drei Monate bewilligt werden. \*
 
 ###### § 8 Kosten und Auflagen
 
@@ -141,6 +141,7 @@ GS 28, 351
 | 01.07.2008 | 01.08.2008 | § 6 Abs. 3 | geändert | GS 29, 819 |
 | 10.08.2010 | 01.08.2011 | § 2 Abs. 1 | geändert | GS 30, 561 |
 | 02.07.2013 | 01.08.2013 | § 6 Abs. 2 | geändert | GS 2013/030 |
+| 25.08.2015 | 01.01.2016 | § 7 Abs. 1 | geändert | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -152,6 +153,7 @@ GS 28, 351
 | § 6 Abs. 2 | 06.12.2005 | 17.12.2005 | geändert | GS 28, 569 |
 | § 6 Abs. 2 | 02.07.2013 | 01.08.2013 | geändert | GS 2013/030 |
 | § 6 Abs. 3 | 01.07.2008 | 01.08.2008 | geändert | GS 29, 819 |
+| § 7 Abs. 1 | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
 
 [^1]: BGS 154.21
 [^2]: BGS 154.211
