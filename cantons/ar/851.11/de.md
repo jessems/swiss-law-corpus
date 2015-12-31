@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "851.11"
 title: "Verordnung zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2009-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/851.11/versions/305/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/851.11/versions/1068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2581"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die öffentliche Sozialhilfe
 
 (Sozialhilfeverordnung; SHV)
 
-vom 16.12.2008 (Stand 01.01.2009)
+vom 16.12.2008 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -25,7 +25,7 @@ verordnet:
 
 ###### Art. 1 Organisation der Sozialhilfe a) Fachstelle (Art. 6 SHG)
 
-<sup>1</sup> Der Kanton führt eine Fachstelle Sozialhilfe und Sozialarbeit als Kompetenzzentrum im Bereich der öffentlichen Sozialhilfe. Die Fachstelle steht unter der Aufsicht des Departementes Inneres und Kultur.
+<sup>1</sup> Der Kanton führt eine Fachstelle Sozialhilfe und Sozialarbeit als Kompetenzzentrum im Bereich der öffentlichen Sozialhilfe. Die Fachstelle steht unter der Aufsicht des Departementes Gesundheit und Soziales. \*
 
 <sup>2</sup> Die Dienstleistungen der Fachstelle stehen den Gemeinden grundsätzlich kostenlos zur Verfügung. Ausserordentlicher Aufwand kann weiterverrechnet werden.
 
@@ -53,7 +53,7 @@ verordnet:
 
 ###### Art. 6 Verkehr mit anderen Kantonen (Art. 32 SHG)
 
-<sup>1</sup> Zuständiges Departement im Sinne des Gesetzes ist das Departement Inneres und Kultur. Der Verkehr mit den anderen Kantonen geht über die Fachstelle. Das Departement ist zuständig für Beschlüsse und Beschwerden gemäss Bundesrecht.[^2]
+<sup>1</sup> Zuständiges Departement im Sinne des Gesetzes ist das Departement Gesundheit und Soziales. Der Verkehr mit den anderen Kantonen geht über die Fachstelle. Das Departement ist zuständig für Beschlüsse und Beschwerden gemäss Bundesrecht.[^2] \*
 
 ###### Art. 7 Finanzierung a) Integration in den Arbeitsmarkt (Art. 36 SHG)
 
@@ -70,7 +70,7 @@ verordnet:
 
 ###### Art. 9 c) Zuständigkeit (Art. 36–38 SHG)
 
-<sup>1</sup> Über Art und Höhe der Beiträge und den Abschluss von Leistungsvereinbarungen gemäss Art. 36 bis 38 SHG entscheidet das Departement Inneres und Kultur.
+<sup>1</sup> Über Art und Höhe der Beiträge und den Abschluss von Leistungsvereinbarungen gemäss Art. 36 bis 38 SHG entscheidet das Departement Gesundheit und Soziales. \*
 
 ###### Art. 10 Inkrafttreten
 
@@ -83,12 +83,18 @@ Lf. Nr. / Abl. 1096
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 16.12.2008 | 01.01.2009 | Erlass | Erstfassung | 1096 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1096 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: SHG (bGS 851.1)
 [^2]: Art. 34 Zuständigkeitsgesetz (ZUG; SR 851.1)
