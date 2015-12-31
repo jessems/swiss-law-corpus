@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "920.12"
 title: "Verordnung über die Strukturverbesserungen in der Landwirtschaft"
 lang: "de"
-version: "2000-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/920.12/versions/290/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/920.12/versions/1076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1765"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Strukturverbesserungen in der Landwirtschaft
 
 (Strukturverbesserungsverordnung)
 
-vom 07.12.1999 (Stand 01.01.2000)
+vom 07.12.1999 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -41,9 +41,9 @@ verordnet:
 
 <sup>3</sup> Er kann die freien Mittel der Betriebshilfe unter Berücksichtigung einer angemessenen Verlustreserve dem Agrarfonds zuweisen[^6].
 
-###### Art. 3 Departement Volks- und Landwirtschaft
+###### Art. 3 Departement Bau und Volkswirtschaft \*
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft bewilligt die Beiträge für einzelbetriebliche und gemeinschaftliche Massnahmen gemäss kantonalem Landwirtschaftsgesetz und Strukturverbesserungsverordnung des Bundes.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft bewilligt die Beiträge für einzelbetriebliche und gemeinschaftliche Massnahmen gemäss kantonalem Landwirtschaftsgesetz und Strukturverbesserungsverordnung des Bundes. \*
 
 <sup>2</sup> Es gewährleistet die Koordination zwischen Strukturverbesserungsbeiträgen und Darlehen der landwirtschaftlichen Kreditkasse[^7].
 
@@ -130,12 +130,16 @@ Lf. Nr. / Abl. 720
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 07.12.1999 | 01.01.2000 | Erlass | Erstfassung | 720 |
+| 11.05.2015 | 01.01.2016 | Art. 3 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 07.12.1999 | 01.01.2000 | Erstfassung | 720 |
+| Art. 3 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: LwG (SR 910.1)
 [^2]: SVV (SR 913.1)
