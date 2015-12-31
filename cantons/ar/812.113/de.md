@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "812.113"
 title: "Verordnung über die spitalexterne Kranken- und Gesundheitspflege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/6911/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1910"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Verordnung
 über die spitalexterne Kranken- und
 Gesundheitspflege
 (Spitex-Verordnung)
-vom 11. Dezember 2007 (Stand 1. Januar 2008)
+vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 39 Abs. 4 der Verfassung des Kantons Appenzell A.Rh.
-vom 30. April 19951) sowie auf Art. 3 Abs. 3, Art. 4 Abs. 1 lit. i, Art. 7 lit. b
-und Art. 8 Abs. 2 lit. e des Gesundheitsgesetzes vom 25. November 20072),
+gestützt auf Art. 39 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom
+30. April 19951) sowie auf Art. 3 Abs. 3, Art. 4 Abs. 1 lit. i, Art. 7 lit. b und
+Art. 8 Abs. 2 lit. e des Gesundheitsgesetzes vom 25. November 20072),
 verordnet:
 
 I. Allgemeine Bestimmungen
@@ -55,12 +55,12 @@ ergänzende Dienstleistungen.
 
 Die Pflegeleistungen umfassen die Pflege und die Betreuung von spitalexternen Patientinnen und Patienten sowie die Gesundheitsvorsorge.
 1)
-2)
 
 KV (bGS 111.1)
 bGS 811.1
-
-1064
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1064
+2)
 
 1
 
@@ -172,7 +172,7 @@ Spitex-Organisationen
 
 Spitex-Organisationen im Sinn dieser Verordnung sind Institutionen, die
 von der Gemeinde anerkannt sind. Sie verfügen über eine Bewilligung des
-Departements Gesundheit.
+Departements Gesundheit und Soziales. *
 
 III. Finanzierung
 Art. 8
@@ -288,15 +288,13 @@ Die Kantonsbeiträge werden in der Regel direkt an die Spitex-Organisationen aus
 Kantonsbeiträge werden ausgerichtet, wenn:
 
 a)
-b)
-c)
-d)
 
 die Dienste allen Einwohnerinnen und Einwohnern zur Verfügung stehen;
+b)
 keine Erträge aus Stiftungen und Fonds mehr erhältlich sind;
+c)
 die Koordination mit Angeboten anderer Spitex-Organisationen sichergestellt ist;
-die Rechnung ordnungsgemäss geführt, die Richtlinien des Departements Gesundheit eingehalten und die Beiträge ordnungsgemäss geltend gemacht werden.
-
+d) * die Rechnung ordnungsgemäss geführt, die Richtlinien des Departements Gesundheit und Soziales eingehalten und die Beiträge ordnungsgemäss geltend gemacht werden.
 3
 
 Spitex-Organisationen, deren Eigenkapital zwei Jahresausgaben übersteigt, wird der errechnete Kantonsbeitrag um die die zwei Jahresausgaben
@@ -308,8 +306,8 @@ Verfahren
 1
 
 Die Beitragsgesuche sind mit dem Jahresbericht, der Jahresrechnung,
-dem Revisorenbericht, der Kostenrechnung gemäss Richtlinie des Departements Gesundheit und dem Voranschlag für das kommende Jahr bis Ende
-März beim Spitex Kantonalverband einzureichen.
+dem Revisorenbericht, der Kostenrechnung gemäss Richtlinie des Departements Gesundheit und Soziales und dem Voranschlag für das kommende
+Jahr bis Ende März beim Spitex Kantonalverband einzureichen. *
 2
 
 Der Spitex Kantonalverband prüft die Gesuche und leitet sie bis Ende Mai
@@ -342,7 +340,8 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Der Kanton übernimmt die reinen Schulungskosten bis zu einem vom Kantonsrat im Rahmen des Voranschlages festgelegten Höchstbetrag. Der
+Der Kanton übernimmt die reinen Schulungskosten bis zu einem vom
+Kantonsrat im Rahmen des Voranschlages festgelegten Höchstbetrag. Der
 Höchstbetrag wird prozentual zu den ausgewiesenen Schulungskosten der
 Spitex-Organisationen verteilt.
 Art. 13
@@ -351,7 +350,7 @@ Verfahren
 
 1
 
-Die Beitragsgesuche sind bis jeweils 15. Oktober beim Spitex-Kantonalverband einzureichen.
+Die Beitragsgesuche sind bis jeweils 15. Oktober beim Spitex Kantonalverband einzureichen.
 2
 
 Dieser prüft die Gesuche und leitet die Unterlagen bis 15. November an
@@ -369,3 +368,67 @@ Art. 14
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
 (4.)
+
+Ausserrhodische Gesetzessammlung
+
+812.113
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 7 Abs. 1
+Art. 10 Abs. 2, d)
+Art. 11 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+7
+
+812.113
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 7 Abs. 1
+Art. 10 Abs. 2, d)
+Art. 11 Abs. 1
+
+8
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
