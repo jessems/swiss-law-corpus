@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordonnance de l'OFT du 14 mai 2012 sur l'accès au réseau ferroviaire (OARF-OFT)"
 short: "OARF-OFT"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20130101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ format: "pdf"
 Ordonnance de l’OFT
 relative à l’ordonnance sur l’accès au réseau ferroviaire
 (OARF-OFT)
-du 14 mai 2012 (Etat le 1er janvier 2013)
+du 14 mai 2012 (Etat le 1er janvier 2016)
 
 L’Office fédéral des transports (OFT),
 vu les art. 10, al. 2, et 19 de l’ordonnance du 25 novembre 1998 sur l’accès
 au réseau ferroviaire (OARF)1,
 arrête:
+
 Art. 1
 
 Prix de base
@@ -59,7 +60,6 @@ ferroviaire sur les lignes et aux gares énumérées à l’annexe 2.
 3 Lorsqu’un train est séparé ou assemblé à une gare conformément à l’horaire, le
 
 supplément pour cet arrêt n’est perçu qu’une fois.
-
 RO 2012 3233
 1
 RS 742.122
@@ -104,6 +104,8 @@ par 1,15 pour les autres courses.
 
 entreprises de transport ferroviaire bénéficient jusqu’au 31 décembre 2015 d’un
 rabais de 10 % sur le prix de l’électricité pour les trains donnant droit à une indemnité, le chargement des automobiles et les trains de marchandises.2
+6 La durée de validité de l’al. 5 est prolongée jusqu’au 31 décembre 2016.3
+
 Art. 4
 
 Rabais ETCS
@@ -124,6 +126,11 @@ Flüelen – Chiasso.
 2 La demande de rabais doit être présentée à l’OFT et renouvelée annuellement.
 3 Elle contient:
 
+2
+3
+
+2
+
 a.
 
 une liste des véhicules pour lesquels le rabais ETCS est demandé;
@@ -133,21 +140,18 @@ b.
 l’attestation selon laquelle ces véhicules circulent régulièrement sur un des
 tronçons énumérés à l’al. 1.
 
-4 Sur la base de la demande approuvée par l’OFT, le gestionnaire d’infrastructure
-
-accorde le rabais ETCS à l’utilisateur du réseau.
-
-2
-
-2
-
 Introduit par le ch. I de l’O de l’OFT du 25 janv. 2013, en vigueur depuis le
 1er janv. 2013 (RO 2013 395).
+Introduit par le ch. I de l’O de l’OFT du 10 déc. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5689).
+
+O sur l’accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
 
-O de l’OFT relative à l’O sur l’accès au réseau ferroviaire
+4 Sur la base de la demande approuvée par l’OFT, le gestionnaire d’infrastructure
 
+accorde le rabais ETCS à l’utilisateur du réseau.
 Art. 5
 
 Triage
@@ -198,21 +202,16 @@ Art. 8
 Abrogation du droit en vigueur
 
 Les dispositions d’exécution du 7 juin 1999 de l’ordonnance sur l’accès au réseau
-ferroviaire3 sont abrogées.
+ferroviaire4 sont abrogées.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-14 mai 2012
+4
 
-Office fédéral des transports:
-Peter Füglistaler
-
-3
-
-RO 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249
+[RO 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
 
 3
 
@@ -239,11 +238,13 @@ service
 aucun
 
 2. Catégorie de tronçon B; coefficient lié
+2. Catégorie de tronçon B; coefficient lié
 à la demande: 2
+à la demande: 2
+aucun
 100.1 Lausanne – Montreux
 150 Genève Aéroport – Lausanne
-205 (Lausanne –) L.-Sébeillon (– Renens
-VD)
+205 (Lausanne –) L.-Sébeillon (– Renens VD)
 210.1 Renens VD – Yverdon-les-Bains
 210.2 Neuchâtel – Biel/Bienne
 250.1 Lausanne – Palézieux
@@ -260,62 +261,62 @@ VD)
 500.1 Basel SBB – Liestal – Olten
 500.2 Olten Nord – Olten RB – Olten
 501 (Muttenz –) Pratteln (– Liestal)
-504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz
+504 (Basel SBB –) Basel SBB RB Nordkopf –
+Muttenz
 508 Gellert Nord – Basel SBB RB Nordkopf
 510 Olten – Sursee – Luzern
-520 (Basel SBB –) Basel Nord – Basel
-Bad. Bf.
+520 (Basel SBB –) Basel Nord – Basel Bad.
+Bf.
 601.1 Biasca – Bellinzona – Giubiasco
 601.3 Immensee – Arth-Goldau – Erstfeld
 630 Locarno – Giubiasco
-650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach
+650 Olten – Aarau – Lenzburg – KillwangenSpreitenbach
 653 (Lenzburg –) Rotkreuz – Immensee
 660 Thalwil – Zug – Fluhmühle (– Luzern)
 670 Pfäffikon SZ – Rapperswil
-700 Pratteln – Stein-Säckingen – Brugg
-AG
-703 Zürich Altstetten – Herdern – Zürich
-HB
-
-2. Catégorie de tronçon B; coefficient lié
-à la demande: 2
-aucun
-
-4
-
-O de l’OFT relative à l’O sur l’accès au réseau ferroviaire
-
-a. voie normale:
-
-742.122.4
-
-b. voie étroite:
-
+700 Pratteln – Stein-Säckingen – Brugg AG
+703 Zürich Altstetten – Herdern – Zürich HB
 704.2 Zürich Altstetten – Hard (– Zürich
 Oerlikon)
 710 Brugg AG – Zürich HB
-711 Zürich Altstetten – Zürich Hardbrücke
-– Zürich HB (Museumstrasse)
-715 Zürich Altstetten – Vorbhf. – Zürich
-HB
-719 Zürich Altstetten (– Zürich Wiedikon)
-720 (Zürich HB –) ZBT (– Thalwil)
-721 Zürich HB – Kilchberg – Thalwil –
+711 Zürich Altstetten – Zürich Hardbrücke –
+Zürich HB (Museumstrasse)
+
+4
+
+742.122.4
+
+O sur l’accès au réseau ferroviaire. O de l’OFT
+
+a. voie normale:
+
+b. voie étroite:
+
+715
+719
+720
+721
+
+Zürich Altstetten – Vorbhf. – Zürich HB
+Zürich Altstetten (– Zürich Wiedikon)
+(Zürich HB –) ZBT (– Thalwil)
+Zürich HB – Kilchberg – Thalwil –
 Pfäffikon SZ
 733 Zürich Stadelhofen – Stettbach –
 Chriesbach (– Dübendorf)
 734 (Stettbach –) Neugut – Dietlikon
 735 Zürich HB (Museumstrasse) – Meilen
 740 Wallisellen – Uster – Rapperswil
-750 Zürich Hardbrücke – Zürich Flughafen – Hürlistein
+750 Zürich Hardbrücke – Zürich Flughafen –
+Hürlistein
 751 Zürich HB – Zürich Wipkingen –
 Dietlikon – Winterthur
-752 Zürich Altstetten – Zürich HB –
-Zürich Oerlikon (DML), à partir
-de la mise en service
+752 Zürich Altstetten – Zürich HB – Zürich
+Oerlikon (DML), à partir de la mise en
+service
 755.1 Würenlos – Zürich Oerlikon
-755.2 Zürich Oerlikon – Opfikon Süd –
-Kloten – Dorfnest
+755.2 Zürich Oerlikon – Opfikon Süd – Kloten –
+Dorfnest
 755.3 Zürich Seebach – Opfikon Süd
 760.1 Zürich Oerlikon – Oberglatt
 760.2 Bülach – Eglisau – Schaffhausen
@@ -323,98 +324,88 @@ Kloten – Dorfnest
 850 Gossau SG – St. Gallen St. Fiden
 870 Herisau – St. Gallen
 3. Catégorie de tronçon B; coefficient lié
-à la demande: 1
-026 (St-Louis –) frontière – Basel
-St. Johann – Basel SBB
-070 Basel Bad Bf. – frontière (– Weil
-(Rhein))
-072 Basel Bad Bf. – frontière (– Lörrach)
-075 Basel Bad Bf. – frontière (– Waldshut)
-081 Buchs SG – frontière (– Schaan)
-083 St. Margrethen – frontière (– Lustenau)
-100.1 Montreux – Martigny – Sion
-100.2 Sion – Brig
-131 Monthey – Les Paluds (– St-Maurice)
-145 Brig – frontière (– Iselle di Trasquera)
-151 (Bellegarde –) frontière – La Plaine –
-Genève
-152 La Praille – Furet (– Châtelaine)
-153 Genève-Stade (– Genève)
-190 Denges/Lonay – Lausanne-Triage –
-Bussigny/Renens VD
-200 Frontière – Vallorbe – Daillens
-210.1 Yverdon-les-Bains – Neuchâtel
-211 Orbe – Chavornay
-220 (Neuchâtel –) Kerzers – Bern
-
 3. Catégorie de tronçon B; coefficient lié
 à la demande: 1
-101 Lausanne-Flon – Echallens – Bercher
+à la demande: 1
+026 (St-Louis –) frontière – Basel St. Johann – 101 Lausanne-Flon – Echallens – Bercher
+Basel SBB
 112 Blonay – Ondallaz (– Les Pleïades)
-121 Montreux – Caux (– Rochers-deNaye)
+070 Basel Bad Bf. – frontière (– Weil (Rhein) 121 Montreux – Caux (– Rochers-de-Naye)
+072 Basel Bad Bf. – frontière (– Lörrach)
 125 Aigle – Leysin
 126 Champéry – Monthey – Aigle
-127 Bex – Villars-sur-Ollon (– Col-deBretaye)
+075 Basel Bad Bf. – frontière (–Waldshut)
+081 Buchs SG – frontière (– Schaan)
+127 Bex – Villars-sur-Ollon (– Col-de083 St. Margrethen – frontière (– Lustenau)
+Bretaye)
+100.1 Montreux – Martigny – Sion
 132 Martigny – Le Châtelard-Frontière
+100.2 Sion – Brig
 140 Zermatt – Visp – Brig
+131 Monthey – Les Paluds (– St-Maurice)
 295 Worblaufen – Worb
 296 Worblaufen – Unterzollikofen
+145 Brig – frontière (– Iselle di Trasquera)
+151 (Bellegarde –) frontière – La Plaine –
 311 Interlaken Ost – Lauterbrunnen
+Genève
 312 Zweilütschinen – Grindelwald
+152 La Praille – Furet (– Châtelaine)
 315 Lauterbrunnen – Wengen
+153 Genève-Stade (– Genève)
 420 Bern – Worblaufen – Solothurn
 470 Interlaken Ost – Meiringen – Luzern
+190 Denges/Lonay – Lausanne-Triage –
+Bussigny/Renens VD
 480 Hergiswil – Engelberg
+200 Frontière – Vallorbe – Daillens
 610 Brig – Andermatt
 611 Andermatt – Disentis/Mustér
+210.1 Yverdon-les-Bains – Neuchâtel
+211 Orbe – Chavornay
 612 Andermatt – Göschenen
+220 (Neuchâtel –) Kerzers – Bern
 615 Oberwald – Gletsch – Realp
+226 Delémont – Moutier
+635 Lugano – Ponte Tresa
+643 Aarau – Schöftland
+229 Basel SBB GB St. Jakob – Ruchfeld
+230 Delémont – Basel SBB
+644 Aarau – Menziken
+232 Lengnau – Grenchenberg – Moutier
+655 Wohlen – Bremgarten – Dietikon
+856 Gais – Altstätten
+250 Palézieux – Fribourg – Flamatt
+260 Biel/Bienne – Zollikofen
+858 Rheineck – Walzenhausen
+280 Flamatt – Laupen (– Gümmenen)
+908 Chur – Landquart
 
 5
 
 742.122.4
 
-Chemins de fer
-
 a. voie normale:
 
-b. voie étroite:
-
-226
-229
-230
-232
-250
-260
-280
 295
 297
 298
+299
 
-635
-643
-644
-655
-856
-858
-908
-910
-940
+Chemins de fer
 
-Delémont – Moutier
-Basel SBB GB St. Jakob – Ruchfeld
-Delémont – Basel SBB
-Lengnau – Grenchenberg – Moutier
-Palézieux – Fribourg – Flamatt
-Biel/Bienne – Zollikofen
-Flamatt – Laupen (– Gümmenen)
+b. voie étroite:
+
 Zollikofen – Worblaufen – Deisswil
+910
 Schwarzenburg – Bern Fischermätteli
-(Bern –) Holligen – Belp – Thun
-Abzw.
-299 (Zollikofen –) Löchligut – Wankdorf
+940
+(Bern –) Holligen – Belp – Thun Abzw. 955
+959
+(Zollikofen –) Löchligut – Wankdorf
 Abzweigung (– Ostermundigen)
 301 Spiez – Kandersteg – Brig
+960
 320 Zweisimmen – Spiez
 409 Biel Mett Abzw. – Madretsch
 412 Oensingen – Balsthal
@@ -426,70 +417,38 @@ Abzw.
 444 Ramsei – Sumiswald-Grünen
 451 Burgdorf – Langenthal
 460 Langnau i.E. – Konolfingen
-490 (Rothrist –) Aarburg West – Aarburg
-Süd (– Zofingen)
-508 Basel Kleinhüningen Hafen – Basel
-Bad Bf.
+490 (Rothrist –) Aarburg West – Aarburg Süd
+(– Zofingen)
+508 Basel Kleinhüningen Hafen – Basel Bad
+Bf.
 509 (Basel SBB RB) – Birsfelden Hafen –
 Basel Auhafen
-512 (Olten Tunnel –) Olten Nord – Olten
-Ost (– Dulliken)
+512 (Olten Tunnel –) Olten Nord – Olten Ost
+(– Dulliken)
 514 Zofingen – Suhr – Lenzburg
 550 Rupperswil – Brugg AG
 601.1 Giubiasco – Lugano – Chiasso
 601.2 Erstfeld – Göschenen – Biasca
 603 Vitznau – Rigi Kulm
 604 Rigi Staffel – Arth-Goldau
-633 Lugano-Vedeggio – TaverneTorricella
+633 Lugano-Vedeggio – Taverne-Torricella
 637 Mendrisio – Stabio – frontière
-(– Varese), à partir de la mise en
-service
+(– Varese), à partir de la mise en service
 638 Balerna bif. – Chiasso SM
 654 Brugg AG – Hendschiken (– Wohlen)
 655 Wohlen – Bremgarten West
 665 Zug – Arth-Goldau
 670.1 Arth-Goldau – Biberbrugg
 670.2 Samstagern – Pfäffikon SZ
-672 Wädenswil – Samstagern – Biberbrugg – Einsiedeln
-699 (Schinznach Dorf –) Brugg Nord –
-Brugg Süd (– Lupfig)
+672 Wädenswil – Samstagern – Biberbrugg –
+Einsiedeln
+699 (Schinznach Dorf –) Brugg Nord – Brugg
+Süd (– Lupfig)
 704.1 Würenlos – Killwangen-Spreitenbach
 705 Bülach – Winterthur
 711 Zürich Altstetten (– Zug Chollermüli)
-
-6
-
-955
-959
-960
-
-Lugano – Ponte Tresa
-Aarau – Schöftland
-Aarau – Menziken
-Wohlen – Bremgarten – Dietikon
-Gais – Altstätten
-Rheineck – Walzenhausen
-Chur – Landquart
-Landquart – Davos Platz
-Chur – Reichenau-Tamins –
-St. Moritz
-Klosters – Sagliains
-Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung
-Samedan – Pontresina
-
-O de l’OFT relative à l’O sur l’accès au réseau ferroviaire
-
-a. voie normale:
-
-742.122.4
-
-b. voie étroite:
-
-712
-713
-
-Zürich HB – Sihlbrugg
-(Uetliberg –) Ringlikon – Zürich
+712 Zürich HB – Sihlbrugg
+713 (Uetliberg –) Ringlikon – Zürich
 Giesshübel
 721 Pfäffikon SZ – Ziegelbrücke
 735 Meilen – Rapperswil
@@ -497,16 +456,34 @@ Giesshübel
 755 Wettingen – Würenlos
 757 Effretikon – Wetzikon – Bäretswil
 760 Oberglatt – Bülach
-770 (Waldshut –) frontière – Trasadingen
-– Schaffhausen – Thayngen – frontière
+
+6
+
+Landquart – Davos Platz
+Chur – Reichenau-Tamins – St. Moritz
+Klosters – Sagliains
+Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung
+Samedan – Pontresina
+
+742.122.4
+
+O sur l’accès au réseau ferroviaire. O de l’OFT
+
+a. voie normale:
+
+b. voie étroite:
+
+770
+
+(Waldshut –) frontière – Trasadingen –
+Schaffhausen – Thayngen – frontière
 (– Singen)
 820 Kreuzlingen – Romanshorn – Rorschach
 830 Kreuzlingen – frontière (– Konstanz)
 831 (Konstanz –) frontière – Kreuzlingen
 Hafen
 840 Winterthur – Weinfelden – Romanshorn
-849 (Weinfelden –) Romanshorn Süd –
-Romanshorn West (– Rorschach)
+849 (Weinfelden –) Romanshorn Süd – Romanshorn West (– Rorschach)
 850.1 Winterthur – Wil – Gossau SG
 850.2 St. Gallen St. Fiden – Rorschach
 852 Gossau SG – Sulgen
@@ -527,8 +504,8 @@ Romanshorn West (– Rorschach)
 201 Le Brassus – Le Pont – Le Day
 218.1 Buttes – Fleurier – Travers
 218.2 St-Sulpice – Fleurier
-221 (Pontarlier –) frontière – Les Verrières
-– Auvernier (– Neuchâtel)
+221 (Pontarlier –) frontière – Les Verrières –
+Auvernier (– Neuchâtel)
 223 (Morteau –) frontière – Le Locle
 (– Neuchâtel)
 225 La Chaux-de-Fonds – Biel/Bienne
@@ -537,11 +514,22 @@ Romanshorn West (– Rorschach)
 240 (Delle –) frontière – Porrentruy –
 Delémont
 251 Palézieux – Payerne – Murten – Lyss
-252 Yverdon-les-Bains – Payerne –
-Fribourg
+252 Yverdon-les-Bains – Payerne – Fribourg
 254 Romont – Bulle
 255.1 Ins – Muntelier (– Murten)
 255.2 Murten – Givisiez (– Fribourg)
+411 Moutier – Solothurn West
+415 Busswil – Büren an der Aare
+503 Sissach – Läufelfingen – Olten Nord
+443 Sumiswald-Grünen – Wasen i.E.
+444 Sumiswald-Grünen – Affoltern-Weier –
+Huttwil
+445 Langenthal – Huttwil – Wolhusen
+460 Langnau – Fluhmühle (– Luzern)
+511 Triengen-Winikon – Sursee
+602 (Luzern –) Gütsch – Immensee
+631 Cadenazzo Ovest – frontière (– Luino)
+645 (Lenzburg –) Gruemet – Wettingen
 
 4. Catégorie de tronçon C
 112 Vevey – Blonay
@@ -557,7 +545,8 @@ Fribourg
 224 Les Brenets – Le Locle
 236 La Chaux-de-Fonds – Le Noirmont –
 Tramelan – Tavannes
-237 Le Noirmont – Saignelégier – Glovelier
+237 Le Noirmont – Saignelégier –
+Glovelier
 253 Bulle-bif. – Broc
 256 Palézieux – Bulle – Montbovon
 261 Ins – Täuffelen – Biel/Bienne
@@ -566,85 +555,27 @@ Tramelan – Tavannes
 413 Solothurn – Niederbipp – Oensingen
 414 Niederbipp – Langenthal – St. Urban
 Ziegelei
-
-7
-
-742.122.4
-
-Chemins de fer
-
-a. voie normale:
-
-b. voie étroite:
-
-411
-415
-503
-443
-444
-
-Moutier – Solothurn West
-Busswil – Büren an der Aare
-Sissach – Läufelfingen – Olten Nord
-Sumiswald-Grünen – Wasen i.E.
-Sumiswald-Grünen – Affoltern-Weier
-– Huttwil
-
-445
-460
-511
-602
-631
-645
-651
-
-Langenthal – Huttwil – Wolhusen
-Langnau – Fluhmühle (– Luzern)
-Triengen-Winikon – Sursee
-(Luzern –) Gütsch – Immensee
-Cadenazzo Ovest – frontière (– Luino)
-(Lenzburg –) Gruemet – Wettingen
-Lenzburg – Hübeli LU (– Emmenbrücke)
-
-652
-701
-
-Villmergen – Wohlen
-(Waldshut –) frontière – Koblenz –
-Turgi
-Stein-Säckingen – Koblenz – Eglisau
-Uznach – Ziegelbrücke – Glarus –
-Linthal
-Winterthur Grüze – Bauma – Rüti
-Bäretswil – Bauma
-Niederweningen – Oberglatt
-Etzwilen – Ramsen – frontière
-(– Singen)
-Schaffhausen – Kreuzlingen
-Oberwinterthur – Etzwilen
-Wil – Weinfelden – Kreuzlingen
-Wattwil – Nesslau-Neu St. Johann
-Wil – Lichtensteig (– Wattwil)
-
 474 Meiringen – Innertkirchen
 502 Liestal – Waldenburg
 505 Basel Dreispitz– Aesch BL Dorf
 506.1 Rodersdorf – Basel Heuwaage
 506.2 Basel Ruchfeld– Dornach
-620 (Domodossola –) frontière – Camedo
-– Locarno
+620 (Domodossola –) frontière – Camedo –
+Locarno
 632 Castione-Arbedo – Cama
 731 Zürich Rehalp – Esslingen
 835 Frauenfeld – Wil
 854 Gossau SG – Appenzell – Wasserauen
-855 St. Gallen – Gais – Appenzell
-859 St. Gallen – Trogen
-915 Filisur – Davos Platz
-920 Disentis/Mustér (– ReichenauTamins)
-930 Chur – Arosa
-950 St. Moritz – Campocologno – Tirano
-960 Bever – Scuol-Tarasp
 
+7
+
+742.122.4
+
+a. voie normale:
+
+651
+652
+701
 706
 736
 754
@@ -657,10 +588,42 @@ Wil – Lichtensteig (– Wattwil)
 870
 872
 
+b. voie étroite:
+
+Lenzburg – Hübeli LU (– Emmenbrücke) 855
+Villmergen – Wohlen
+859
+(Waldshut –) frontière – Koblenz – Turgi 915
+920
+Stein-Säckingen – Koblenz – Eglisau
+Uznach – Ziegelbrücke – Glarus – Linthal 930
+Winterthur Grüze – Bauma – Rüti
+950
+960
+Bäretswil – Bauma
+Niederweningen – Oberglatt
+Etzwilen – Ramsen – frontière
+(– Singen)
+Schaffhausen – Kreuzlingen
+Oberwinterthur – Etzwilen
+Wil – Weinfelden – Kreuzlingen
+Wattwil – Nesslau-Neu St. Johann
+Wil – Lichtensteig (– Wattwil)
+
 5. Catégorie de tronçon D
 aucun
 
 8
+
+Chemins de fer
+
+St. Gallen – Gais – Appenzell
+St. Gallen – Trogen
+Filisur – Davos Platz
+Disentis/Mustér (– Reichenau-Tamins)
+Chur – Arosa
+St. Moritz – Campocologno – Tirano
+Bever – Scuol-Tarasp
 
 5. Catégorie de tronçon D
 Réseaux de tramway Zürich, Bâle, Berne,
@@ -672,13 +635,13 @@ Basel Schänzli – Pratteln (BLT)
 
 742.122.4
 
-O de l’OFT relative à l’O sur l’accès au réseau ferroviaire
+O sur l’accès au réseau ferroviaire. O de l’OFT
 
 Annexe 2
 (art. 2)
 
-Tronçons et gares avec supplément pour arrêt conformément
-à l’art. 19a, al. 4, OARF:
+Tronçons et gares avec supplément pour arrêt conformément à
+l’art. 19a, al. 4, OARF:
 1. Tronçons
 a. voie normale:
 
@@ -753,8 +716,7 @@ mise en service
 654 Brugg AG – Hendschiken (– Wohlen)
 660 Thalwil – Zug – Fluhmühle (– Luzern)
 665 Zug – Arth-Goldau
-699 (Schinznach Dorf –) Brugg Nord – Brugg Süd
-(– Lupfig)
+699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig)
 700 Pratteln – Stein-Säckingen – Brugg AG
 703 Zürich Altstetten – Herdern – Zürich HB
 704.1 Würenlos – Killwangen-Spreitenbach
@@ -770,8 +732,8 @@ mise en service
 740 Wallisellen – Uster – Rapperswil
 750 Zürich Hardbrücke – Zürich Flughafen – Hürlistein
 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur
-752 Zürich Altstetten – Zürich HB – Zürich Oerlikon
-(DML), à partir de la mise en service
+752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML), à
+partir de la mise en service
 755 Wettingen – Würenlos – Zürich Oerlikon – Kloten –
 Dorfnest
 760 Zürich Oerlikon – Bülach – Schaffhausen
@@ -795,7 +757,7 @@ b. voie étroite:
 
 742.122.4
 
-O de l’OFT relative à l’O sur l’accès au réseau ferroviaire
+O sur l’accès au réseau ferroviaire. O de l’OFT
 
 2. Gares
 a. Voie normale:
@@ -884,7 +846,7 @@ Chemins de fer
 
 b. Voie étroite:
 
-O de l’OFT relative à l’O sur l’accès au réseau ferroviaire
+O sur l’accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
 Annexe 3

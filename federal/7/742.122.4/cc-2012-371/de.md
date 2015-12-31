@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Verordnung des BAV vom 14. Mai 2012 über den Eisenbahn-Netzzugang (NZV-BAV)"
 short: "NZV-BAV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20130101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ zur Eisenbahn-Netzzugangsverordnung
 742.122.4
 
 (NZV-BAV)
-vom 14. Mai 2012 (Stand am 1. Januar 2013)
+vom 14. Mai 2012 (Stand am 1. Januar 2016)
 
 Das Bundesamt für Verkehr (BAV),
 gestützt auf die Artikel 10 Absatz 2 und 19 der Eisenbahn-Netzzugangsverordnung
 vom 25. November 19981 (NZV),
 verordnet:
+
 Art. 1
 
 Basispreis
@@ -109,6 +110,8 @@ Strecken, die von den Schweizerischen Bundesbahnen (SBB) mit Strom
 versorgt werden, erhalten die Eisenbahnverkehrsunternehmen für abgeltungsberechtigte Züge sowie für Autoverladezüge und Güterzüge bis zum 31. Dezember 2015
 einen Rabatt von 10 Prozent auf dem Strompreis.2
 
+6 Die Geltungsdauer von Absatz 5 wird bis zum 31. Dezember 2016 verlängert.3
+
 Art. 4
 
 ETCS-Rabatt
@@ -142,13 +145,16 @@ den Nachweis, dass diese Fahrzeuge regelmässig auf einer Strecke nach Absatz 1 
 Strecke den ETCS-Rabatt der Netzbenutzerin.
 
 2
+3
 
 2
 
 Eingefügt durch Ziff. I der V des BAV vom 25. Jan. 2013, in Kraft seit 1. Jan. 2013
 (AS 2013 395).
+Eingefügt durch Ziff. I der V des BAV vom 10. Dez. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5689).
 
-V des BAV zur Eisenbahn-Netzzugangsverordnung
+Eisenbahn-Netzzugangsverordnung. V des BAV
 
 Art. 5
 
@@ -200,14 +206,14 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen vom 7. Juni 19993 zur Eisenbahn-Netzzugangsverordnung werden aufgehoben.
+Die Ausführungsbestimmungen vom 7. Juni 19994 zur Eisenbahn-Netzzugangsverordnung werden aufgehoben.
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-3
+4
 
 [AS 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
 
@@ -277,11 +283,11 @@ keine
 
 4
 
-V des BAV zur Eisenbahn-Netzzugangsverordnung
+742.122.4
+
+Eisenbahn-Netzzugangsverordnung. V des BAV
 
 a. Normalspur:
-
-742.122.4
 
 b. Schmalspur:
 
@@ -468,11 +474,11 @@ Klosters – Sagliains
 Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung
 Samedan – Pontresina
 
-V des BAV zur Eisenbahn-Netzzugangsverordnung
+742.122.4
+
+Eisenbahn-Netzzugangsverordnung. V des BAV
 
 a. Normalspur:
-
-742.122.4
 
 b. Schmalspur:
 
@@ -655,7 +661,7 @@ Basel Schänzli – Pratteln (BLT)
 
 742.122.4
 
-V des BAV zur Eisenbahn-Netzzugangsverordnung
+Eisenbahn-Netzzugangsverordnung. V des BAV
 
 Anhang 2
 (Art. 2)
@@ -777,7 +783,7 @@ b. Schmalspur:
 
 742.122.4
 
-V des BAV zur Eisenbahn-Netzzugangsverordnung
+Eisenbahn-Netzzugangsverordnung. V des BAV
 
 2. Bahnhöfe
 a. Normalspur:
@@ -866,7 +872,7 @@ Eisenbahnen
 
 b. Schmalspur:
 
-V des BAV zur Eisenbahn-Netzzugangsverordnung
+Eisenbahn-Netzzugangsverordnung. V des BAV
 
 742.122.4
 Anhang 3
@@ -929,7 +935,8 @@ Basel (Grenze) – Olten – Bern – Thun – Brig
 
 5.
 
-Basel (Grenze) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – Chiasso (Grenze)
+Basel (Grenze) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco –
+Chiasso (Grenze)
 
 6.
 
