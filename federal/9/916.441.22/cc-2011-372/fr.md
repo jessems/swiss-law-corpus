@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)"
 short: "OSPA"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20151201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’élimination des sous-produits animaux
 (OESPA)
-du 25 mai 2011 (Etat le 1er décembre 2015)
+du 25 mai 2011 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 10, al. 1, 10a, 22 et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties
@@ -2527,7 +2527,7 @@ a. de gibier ongulé ou à plumes qui ont été soumis à un traitement taxiderm
 b. d’autres espèces que le gibier ongulé ou à plumes provenant de régions
 qui ne sont soumises à aucune restriction pour des raisons sanitaires.
 
-551
+5
 
 Laine qui a subi un lavage en usine.
 
@@ -2539,19 +2539,17 @@ température de 100 °C.
 
 49
 50
-51
 
 38
 
-Mise à jour selon le ch. II de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4271).
+Mise à jour selon l’erratum du 5 juil. 2011 (RO 2011 3253) et le ch. II de l’O du
+28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4271).
 RS 916.307
-RO 2011 3253
 
 Elimination des sous-produits animaux. O
 
 916.441.22
-Annexe 7
+Annexe 751
 (art. 25, al. 2)
 
 Exigences applicables aux sites d’enfouissement des cadavres
@@ -2563,12 +2561,11 @@ Emplacement
 11
 
 Les sites destinés à l’enfouissement des cadavres d’animaux ne doivent se
-trouver ni dans des zones de protection des eaux souterraines (zones S 1,
-S 2, S 3), ni dans les périmètres de protection des eaux souterraines. En cas
-d’enfouissement de grandes quantités de cadavres d’animaux, le site
-d’enfouissement ne doit pas se situer dans les secteurs particulièrement
-menacés visés à l’art. 29, al. 1, de l’ordonnance du 28 octobre 1998 sur la
-protection des eaux52.
+trouver ni dans des zones de protection des eaux souterraines, ni dans les
+périmètres de protection des eaux souterraines. En cas d’enfouissement de
+grandes quantités de cadavres d’animaux, le site d’enfouissement ne doit pas
+se situer dans les secteurs particulièrement menacés visés à l’art. 29, al. 1, de
+l’ordonnance du 28 octobre 1998 sur la protection des eaux52.
 
 12
 
@@ -2601,8 +2598,11 @@ animale.
 Les cimetières pour animaux doivent être clôturés ou séparés d’une autre
 manière des alentours.
 
+51
 52
 
+Mise à jour selon le ch. 5 de l’annexe à l’O du 4 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4791).
 RS 814.201
 
 39
@@ -2620,7 +2620,7 @@ L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits ani
 est abrogée.
 II
 Les ordonnances suivantes sont modifiées comme il suit:
-... 54
+… 54
 
 53
 54

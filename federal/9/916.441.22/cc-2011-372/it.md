@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Ordinanza del 25 maggio 2011 concernente i sottoprodotti di origine animale (OSOAn)"
 short: "OSOAn"
 lang: "it"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20151201-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di origine animale
 916.441.22
 
 (OESA)
-del 25 maggio 2011 (Stato 1° dicembre 2015)
+del 25 maggio 2011 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 1, 10a, 22 e 53 capoverso 1 della legge
@@ -2065,7 +2065,6 @@ Allegato 549
 lett. a, 33 lett. a e b n. 4, 34 lett. a e 35 lett. a)
 
 Metodi di trasformazione dei sottoprodotti di origine animale
-
 1
 
 Sterilizzazione a pressione
@@ -2114,24 +2113,24 @@ Se non sono conformi alla normativa in materia di derrate alimentari, i grassi d
 essere prodotti secondo i criteri seguenti:
 311
 
-49
-
-32
-
 Il grasso di mammiferi deve essere scaldato portando la temperatura a
 133 °C per 20 minuti.
-
-Aggiornato dal n. II dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4271).
-
-Eliminazione dei sottoprodotti di origine animale. O
-
-916.441.22
 
 312
 
 I grassi fusi ottenuti da ruminanti devono essere purificati in modo che il
 livello massimo del totale di impurità insolubili rimanenti non superi lo
 0,15 per cento in peso.
+
+49
+
+32
+
+Aggiornato dal n. II dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4271).
+
+Eliminazione dei sottoprodotti di origine animale. O
+
+916.441.22
 
 313
 
@@ -2190,15 +2189,15 @@ trattamento, il collagene può essere sottoposto ad essiccamento.
 
 33
 
-916.441.22
-
-33
-
-Produzione agricola
-
 Produzione di gelatina
 Se non è conforme alla normativa in materia di derrate alimentari, la gelatina
 deve essere prodotta mediante un processo tale da assicurare che il materiale
+33
+
+916.441.22
+
+Produzione agricola
+
 greggio sia sottoposto a un trattamento con acido od alcali, seguito da uno o
 più risciacqui. La gelatina è estratta mediante riscaldamento e purificata per
 filtrazione e sterilizzazione.
@@ -2247,22 +2246,28 @@ c. tale precipitato sia infine essiccato con aria calda aria avente una temperat
 Se il fosfato bicalcico viene ottenuto da ossa sgrassate, queste ultime devono
 essere state dichiarate commestibili dal controllo delle carni.
 
+36
+
+Trasformazione in fosfato tricalcico
+Il fosfato tricalcico deve essere ottenuto mediante un processo atto a garantire che:
+
 34
 
 Eliminazione dei sottoprodotti di origine animale. O
 
-36
+a.
+
+b.
+c.
 
 916.441.22
 
-Trasformazione in fosfato tricalcico
-Il fosfato tricalcico deve essere ottenuto mediante un processo atto a garantire che:
-a. tutto il materiale osseo sia finemente triturato in modo da ottenere
+tutto il materiale osseo sia finemente triturato in modo da ottenere
 frammenti ossei di dimensioni inferiori ai 14 mm, sgrassato con un
 getto contrario di acqua calda e sottoposto a cottura continua a vapore a
 145 °C per 30 minuti a 4 bar;
-b. il brodo di proteine venga separato dall’idrossiepatite (fosfato tricalcico) tramite centrifugazione; e
-c. il fosfato tricalcico venga granulato dopo essere stato essiccato in un
+il brodo di proteine venga separato dall’idrossiepatite (fosfato tricalcico) tramite centrifugazione; e
+il fosfato tricalcico venga granulato dopo essere stato essiccato in un
 letto fluido con aria a 200 °C.
 
 37
@@ -2305,19 +2310,18 @@ considerato soddisfacente se tutti i campioni hanno un numero di batteri
 inferiore o uguale a m;
 M = valore massimo per quanto riguarda il numero di batteri; il risultato è
 considerato insoddisfacente se uno o più campioni hanno un numero di
-
-35
-
-916.441.22
-
-Produzione agricola
-
 batteri pari o superiore a M;
 c = numero di campioni nei quali il contenuto batterico può essere compreso
 fra m e M; il campione è considerato accettabile se il numero di batteri
 contenuti negli altri campioni è uguale o inferiore a m.
 
+35
+
+916.441.22
+
 39
+
+Produzione agricola
 
 Trasformazione in concime non preceduta da fermentazione o
 compostaggio
@@ -2372,20 +2376,19 @@ una definizione completa delle condizioni di trasformazione e una convalida
 del processo. La convalida deve dimostrare che si perviene alla seguente riduzione complessiva del rischio:
 a. una riduzione di 5 log10 dell’Enterococcus faecalis o della Salmonella
 senftenberg (775W, H2S negativa);
+b. una riduzione di almeno 3 log10 del titolo infettante dei virus termoresistenti come il Parvovirus ogniqualvolta essi vengano riconosciuti
+come un rischio pertinente; e
 
 36
 
 Eliminazione dei sottoprodotti di origine animale. O
 
-b.
 c.
 
 5
 
 916.441.22
 
-una riduzione di almeno 3 log10 del titolo infettante dei virus termoresistenti come il Parvovirus ogniqualvolta essi vengano riconosciuti
-come un rischio pertinente; e
 nel caso di processi chimici, una riduzione di almeno il 99,9 %
 (3 log10) dei parassiti resistenti, quali le uova di Ascaris sp., in fase
 vitale.
@@ -2452,10 +2455,11 @@ Aggiornato dal n. II dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 
 RS 916.307
 RU 2011 3253
 
+916.441.22
+
 Eliminazione dei sottoprodotti di origine animale. O
 
-916.441.22
-Allegato 7
+Allegato 753
 (art. 25 cpv. 2)
 
 Requisiti dei luoghi di sotterramento di corpi di animali e misure
@@ -2467,10 +2471,10 @@ Ubicazione
 11
 
 I luoghi previsti per il sotterramento dei corpi di animali non devono trovarsi
-nelle zone di protezione delle acque sotterranee (zone S1, S2, S3) né nelle
-aree di protezione delle acque sotterranee. Se il luogo è destinato al sotterramento di grandi quantità di corpi di animali, esso non può essere situato in
-un settore particolarmente minacciato ai sensi dell’articolo 29 capoverso 1
-dell’ordinanza del 28 ottobre 199853 sulla protezione delle acque.
+nelle zone di protezione delle acque sotterranee né nelle aree di protezione
+delle acque sotterranee. Se il luogo è destinato al sotterramento di grandi
+quantità di corpi di animali, esso non può essere situato in un settore particolarmente minacciato ai sensi dell’articolo 29 capoverso 1 dell’ordinanza del
+28 ottobre 199854 sulla protezione delle acque.
 
 12
 
@@ -2504,7 +2508,10 @@ I cimiteri per animali devono essere recintati o separati adeguatamente in
 altro modo dall’ambiente circostante.
 
 53
+54
 
+Aggiornato dal n. 5 dell’all. all’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4791).
 RS 814.201
 
 39
@@ -2518,14 +2525,14 @@ Allegato 8
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 23 giugno 200454 concernente l’eliminazione dei sottoprodotti di
+L’ordinanza del 23 giugno 200455 concernente l’eliminazione dei sottoprodotti di
 origine animale è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…55
+…56
 
-54
 55
+56
 
 40
 
