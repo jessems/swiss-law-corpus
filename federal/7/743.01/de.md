@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (Seilbahngesetz, SebG)"
 short: "SebG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20130701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 743.01
 
 (Seilbahngesetz, SebG)
-vom 23. Juni 2006 (Stand am 1. Juli 2013)
+vom 23. Juni 2006 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87 der Bundesverfassung1,
@@ -132,6 +132,10 @@ eine Seilbahn, ein Teilsystem oder ein Sicherheitsbauteil einer Seilbahn
 entsprechend den technischen Normen erstellt oder hergestellt, so wird vermutet,
 dass die grundlegenden Anforderungen erfüllt werden.
 
+3 Wer eine Seilbahn in Betrieb nimmt oder Teilsysteme oder Sicherheitsbauteile
+
+einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
+Weise erfüllt werden.
 3
 4
 
@@ -147,10 +151,6 @@ wurde im ganzen Text vorgenommen.
 
 Seilbahngesetz
 
-3 Wer eine Seilbahn in Betrieb nimmt oder Teilsysteme oder Sicherheitsbauteile
-
-einer Seilbahn in Verkehr bringen will, die den technischen Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere
-Weise erfüllt werden.
 4 Sind keine grundlegenden Anforderungen festgelegt worden, so muss nachgewie-
 
 sen werden können, dass die Seilbahn, das Teilsystem oder das Sicherheitsbauteil
@@ -296,7 +296,8 @@ Einsprache
 1 Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 19687 über
 
 das Verwaltungsverfahren oder des Bundesgesetzes vom 20. Juni 19308 über die
-Enteignung Partei ist, kann während der Auflagefrist beim BAV Einsprache erheben.
+Enteignung (EntG) Partei ist, kann während der Auflagefrist beim BAV Einsprache
+erheben.
 2 Die Gemeinden wahren ihre Interessen mit Einsprache.
 3 Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 
@@ -353,8 +354,7 @@ Art. 16
 Anwendbares Recht
 
 Das Plangenehmigungsverfahren richtet sich subsidiär nach dem Eisenbahngesetz
-vom 20. Dezember 195710 und nach dem Bundesgesetz vom 20. Juni 193011 über
-die Enteignung.
+vom 20. Dezember 1957 (EBG)10 und nach dem EntG vom 20. Juni 193011.
 
 3. Abschnitt: Betrieb
 Art. 17
@@ -424,7 +424,7 @@ Art. 18a12
 
 Anwendbares Recht
 
-Das Eisenbahngesetz vom 20. Dezember 195713 (EBG) gilt sinngemäss für:
+Das EBG13 gilt sinngemäss für:
 a.
 
 die unabhängige Unfalluntersuchung (Art. 15 EBG);
@@ -433,11 +433,7 @@ b.
 
 die Finanzierung der Infrastruktur (Art. 49–57 EBG);
 
-c.
-
-die Ausübung sicherheitsrelevanter Tätigkeiten des Personals (Art. 81–85,
-87–88a EBG).
-
+c.14 …
 Art. 19
 
 Beseitigung der Seilbahn
@@ -446,11 +442,11 @@ Wird der Betrieb einer Seilbahn definitiv eingestellt, so sind die Anlagen auf K
 des Eigentümers oder der Eigentümerin zu entfernen. Die zuständige Behörde entscheidet, inwieweit der ursprüngliche Zustand wiederherzustellen ist.
 
 4. Abschnitt: Haftung und Versicherungspflicht
-Art. 2014
+Art. 2015
 
 Haftung
 
-Für die Haftung des Betreibers oder der Betreiberin einer Seilbahn gelten die Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195715.
+Für die Haftung des Betreibers oder der Betreiberin einer Seilbahn gelten die Artikel 40b–40f des EBG16.
 Art. 21
 
 Versicherungspflicht
@@ -466,6 +462,7 @@ von der Versicherungsaufsichtsbehörde anerkannten Einrichtung genügend zu vers
 13
 14
 15
+16
 
 a.
 
@@ -482,12 +479,13 @@ Ansprüche aus Sachschäden, die die folgenden Angehörigen der ersatzpflichtige
 c.
 
 Ansprüche aus Sachschäden an beförderten Sachen.
-
 Eingefügt durch Ziff. II 18 des BG vom 20. März 2009 über die Bahnreform 2
 (AS 2009 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 6 des BG vom 16.
 März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013
 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 742.101
+Aufgehoben durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
 Fassung gemäss Ziff. I 4 des BG vom 19. Dez. 2009 über Änderungen des Transportrechts, in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
 SR 742.101
 
@@ -553,11 +551,123 @@ erteilen und sämtliche Dokumente herauszugeben. Er oder sie hat der Aufsichtsbe
 
 Seilbahngesetz
 
-6. Abschnitt: Strafbestimmungen
-Art. 25
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
+5a. Abschnitt:17
+Sicherheitsrelevante Tätigkeiten im Seilbahnbereich
+Art. 24a
 
-lich:16
+Dienstunfähigkeit
+
+Wer wegen Alkohol-, Betäubungsmittel- oder Arzneimitteleinfluss oder aus anderen
+Gründen nicht über die erforderliche körperliche und geistige Leistungsfähigkeit
+verfügt, ist dienstunfähig und darf während dieser Zeit keine sicherheitsrelevante
+Tätigkeit im Seilbahnbereich ausüben.
+Art. 24b
+
+Feststellung der Dienstunfähigkeit
+
+1 Personen, die im Seilbahnbereich eine sicherheitsrelevante Tätigkeit ausüben, kön-
+
+nen einer Atemalkoholprobe unterzogen werden.
+2 Weist die betroffene Person Anzeichen von Dienstunfähigkeit auf und sind diese
+
+nicht oder nicht allein auf Alkoholeinfluss zurückzuführen, so kann sie weiteren
+Voruntersuchungen, namentlich Urin-, Speichel-, Schweiss-, Haar- und Nagelproben, unterzogen werden.
+3 Eine Blutprobe ist anzuordnen, wenn:
+
+a.
+
+Anzeichen von Dienstunfähigkeit vorliegen; oder
+
+b.
+
+die betroffene Person sich der Durchführung der Atemalkoholprobe widersetzt oder entzieht oder den Zweck dieser Massnahme vereitelt.
+
+4 Die Blutprobe kann aus wichtigen Gründen auch gegen den Willen der der Dienst-
+
+unfähigkeit verdächtigten Person abgenommen werden. Andere Beweismittel bleiben vorbehalten.
+Art. 24c
+
+Verhinderung der Ausübung sicherheitsrelevanter Tätigkeiten
+
+Befindet sich eine Person, die im Seilbahnbereich eine sicherheitsrelevante Tätigkeit
+ausübt, in einem Zustand, der die sichere Ausübung einer solchen Tätigkeit ausschliesst, so ist ihr die Ausübung dieser Tätigkeit so lange als erforderlich zu untersagen.
+Art. 24d
+
+Zuständigkeiten
+
+Die Anordnung und Durchführung von Massnahmen nach den Artikeln 24a und 24b
+obliegt:
+
+17
+
+a.
+
+den von den Seilbahnunternehmen bezeichneten Personen oder Unternehmenseinheiten;
+
+b.
+
+den von den Kantonen als zuständig erklärten Behörden;
+
+c.
+
+dem BAV;
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+9
+
+743.01
+d.
+
+Seilbahnen
+
+der Transportpolizei, sofern sie von den zuständigen Organen nach den
+Buchstaben a–c beauftragt wird.
+
+Art. 24e
+
+Ausführungsbestimmungen
+
+1 Der Bundesrat:
+
+a.
+
+legt fest, bei welcher Blutalkoholkonzentration unabhängig von weiteren
+Beweisen und individueller Alkoholverträglichkeit Dienstunfähigkeit im
+Sinne von Artikel 24a angenommen wird (Angetrunkenheit) und welche
+Blutalkoholkonzentration als qualifiziert gilt;
+
+b.
+
+kann für andere die Dienstfähigkeit herabsetzende Substanzen festlegen, bei
+welchen Konzentrationen im Blut unabhängig von weiteren Beweisen und
+individueller Verträglichkeit Dienstunfähigkeit im Sinne von Artikel 24a
+angenommen wird;
+
+c.
+
+erlässt Vorschriften über die Voruntersuchungen (Art. 24b Abs. 2), das Vorgehen bei der Atemalkohol- und der Blutprobe, die Auswertung dieser Proben und die zusätzliche ärztliche Untersuchung der der Dienstunfähigkeit
+verdächtigten Person;
+
+d.
+
+kann vorschreiben, dass zur Feststellung einer Sucht, welche die Dienstfähigkeit einer Person herabsetzt, die nach Artikel 24b Absätze 2 und 3 gewonnen Proben ausgewertet werden;
+
+e.
+
+legt die persönlichen, fachlichen und organisatorischen Anforderungen an
+die nach Artikel 24d Buchstabe a bezeichneten Personen und Unternehmenseinheiten fest.
+
+2 Er bezeichnet die sicherheitsrelevanten Tätigkeiten im Seilbahnbereich.
+
+6. Abschnitt: Strafbestimmungen
+Art. 2518
+
+Vergehen
+
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
+
 a.
 
 eine Seilbahn ohne die dafür erforderliche Plangenehmigung (Art. 9) oder,
@@ -566,29 +676,109 @@ bei Seilbahnen ohne Bundeskonzession, ohne die dafür erforderliche kantonale Be
 b.
 
 eine Seilbahn ohne Betriebsbewilligung (Art. 17) oder in Widerspruch dazu
-betreibt oder betreiben lässt;
+betreibt oder betreiben lässt.
 
-c.
+2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 
-seiner Sorgfaltspflicht (Art. 18), Meldepflicht (Art. 24. Abs. 1) oder Mitwirkungspflicht (Art. 24 Abs. 2) zuwiderhandelt;
+18
 
-d.
+10
 
-einer Ausführungsvorschrift zuwiderhandelt, deren Verletzung vom Bundesrat für strafbar erklärt wird;
+Fassung gemäss Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 
-e.
+743.01
 
-gegen eine an ihn gerichtete Verfügung verstösst, welche auf dieses Gesetz
-oder eine Ausführungsbestimmung gestützt ist und auf die Strafandrohung
-dieses Artikels hinweist.
+Seilbahngesetz
 
-2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.17
-3 Die Verfolgung und Beurteilung strafbarer Handlungen nach diesem Gesetz ist
+Art. 25a19
 
+Übertretungen
+
+1 Auf Antrag wird mit Busse bestraft, wer vorsätzlich oder fahrlässig seine Sorg-
+
+faltspflicht (Art. 18), Meldepflicht (Art. 24 Abs. 1) oder Mitwirkungspflicht (Art. 24
+Abs. 2) verletzt.
+2 Der Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen für straf-
+
+bar erklären.
+Art. 25b20
+
+Ausübung einer sicherheitsrelevanten Tätigkeit
+in dienstunfähigem Zustand
+
+1 Wer
+
+in angetrunkenem Zustand im Seilbahnbereich eine sicherheitsrelevante
+Tätigkeit ausübt, wird mit Busse bestraft. Die Strafe ist Freiheitsstrafe bis zu drei
+Jahren oder Geldstrafe, wenn eine qualifizierte Blutalkoholkonzentration vorliegt.
+
+2 Wer wegen des Einflusses von Betäubungsmitteln oder Arzneimitteln oder aus
+
+anderen Gründen dienstunfähig im Sinne von Artikel 24a ist und in diesem Zustand
+im Seilbahnbereich eine sicherheitsrelevante Tätigkeit ausübt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+3 Die vorgesetzte Person, die vorsätzlich eine nach Absatz 1 oder 2 strafbare Hand-
+
+lung veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen Strafandrohung.
+Art. 25c21
+
+Vereitelung von Massnahmen zur Feststellung der Dienstunfähigkeit
+
+1 Wer im Seilbahnbereich eine sicherheitsrelevante Tätigkeit ausübt und sich vor-
+
+sätzlich einer Blutprobe, einer Atemalkoholprobe oder einer anderen vom Bundesrat
+geregelten Voruntersuchung, die angeordnet wurde oder mit deren Anordnung
+gerechnet werden musste, oder einer zusätzlichen ärztlichen Untersuchung widersetzt oder entzogen oder den Zweck dieser Massnahmen vereitelt hat, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2 Die vorgesetzte Person, die vorsätzlich eine nach Absatz 1 strafbare Handlung
+
+veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen
+Strafandrohung.
+Art. 25d22
+
+Verfolgung von Amtes wegen
+
+Nach dem Strafgesetzbuch23 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
+werden:
+19
+20
+21
+22
+23
+
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+SR 311.0
+
+11
+
+743.01
+
+Seilbahnen
+
+a.
+
+Angestellte von Seilbahnunternehmen mit einer Bewilligung nach Artikel 3
+Absatz 1 oder 2 dieses Gesetzes oder einer Konzession oder Bewilligung
+nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März
+200924;
+
+b.
+
+Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
+betraut sind.
+
+Art. 25e25
+
+Strafverfolgung
+
+Die Verfolgung und Beurteilung strafbarer Handlungen nach diesem Gesetz ist
 Sache der Kantone.
-4 Urteile und Einstellungsbeschlüsse sind nach ihrem Erlass ohne Verzug in voll-
-
-ständiger Ausfertigung der Bundesanwaltschaft zuzustellen.
 
 7. Abschnitt: Vollzug
 Art. 26
@@ -597,10 +787,6 @@ Vorschriften des Bundesrates
 
 Der Bundesrat erlässt, nach Anhörung der Kantone und der interessierten Kreise, die
 Ausführungsbestimmungen. Darüber hinaus erlässt er Vorschriften über:
-
-16
-17
-
 a.
 
 Planung, Bau, Betrieb und Aufsicht von Seilbahnen;
@@ -613,15 +799,7 @@ c.
 
 das Verfahren zur Anerkennung von unabhängigen Stellen, die Konformitätsbewertungen durchführen.
 
-Fassung gemäss Ziff. I 6 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Fassung gemäss Ziff. I 6 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-9
-
-743.01
 Art. 27
-
-Seilbahnen
 
 Übertragung von Aufsichtsaufgaben
 
@@ -641,6 +819,20 @@ Art. 29
 1 Gesuche, die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig sind, werden
 
 von der nach bisherigem Recht zuständigen Behörde nach bisherigem Recht beurteilt.
+
+24
+25
+
+12
+
+SR 745.1
+Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+743.01
+
+Seilbahngesetz
+
 2 Nach bisherigem Recht erteilte eidgenössische Konzessionen bleiben bis zu ihrem
 
 Ablauf gültig. Für nach bisherigem kantonalen oder Bundesrecht erteilte Betriebsbewilligungen gilt Artikel 17 Absatz 4.
@@ -651,32 +843,27 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200718
+Datum des Inkrafttretens: 1. Januar 200726
 
-18
-
-10
+26
 
 BRB vom 21. Dez. 2006
 
-Seilbahngesetz
+13
 
 743.01
+
+Seilbahnen
+
 Anhang
 (Art. 28)
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…19
+…27
 
-19
+27
+
+14
 
 Die Änderungen können unter AS 2006 5753 konsultiert werden.
-
-11
-
-743.01
-
-12
-
-Seilbahnen
