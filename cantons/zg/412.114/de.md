@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.114"
 title: "Reglement betreffend das Übertrittsverfahren"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.114/versions/1209/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.114/versions/1472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20367"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend das Übertrittsverfahren \*
 
-Vom 17. Dezember 1991 (Stand 1. August 2013)
+Vom 17. Dezember 1991 (Stand 1. Januar 2016)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -56,6 +56,10 @@ beschliesst:
 - c) die Neigungen und Interessen des Schülers.
 
 <sup>3</sup> Die diesbezüglichen Feststellungen sind von der Lehrperson in den Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen (nachfolgend Beobachtungs- und Beurteilungsunterlagen genannt) festzuhalten. \*
+
+<sup>4</sup> Für den Eintritt ins Langzeitgymnasium gilt ein Orientierungswert von 5.2, welcher sich aus dem Durchschnitt der Fächer Deutsch, Mathematik sowie Mensch und Umwelt bildet. \*
+
+<sup>5</sup> Die Durchschnittsnote gemäss Absatz 4 wird ausgewiesen. \*
 
 ###### § 4<sup>bis</sup> \* Standardaufgaben
 
@@ -165,6 +169,10 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement tritt am 1. August 1992 in Kraft.
 
+###### § 19 \* Übergangsbestimmung
+
+<sup>1</sup> Die Ausführungen zum Orientierungswert im Zusammenhang mit dem Übertrittsverfahren gelten erstmals für die Schülerinnen und Schüler der 5. Klassen im Schuljahr 2015/16.
+
 GS 23, 895
 
 # Änderungstabelle - Nach Beschluss
@@ -231,6 +239,9 @@ GS 23, 895
 | 20.03.2013 | 01.08.2013 | § 13 Abs. 3 | eingefügt | GS 2013/045 |
 | 20.03.2013 | 01.08.2013 | § 14 | aufgehoben | GS 2013/045 |
 | 20.03.2013 | 01.08.2013 | § 17 | aufgehoben | GS 2013/045 |
+| 02.09.2015 | 01.01.2016 | § 4 Abs. 4 | eingefügt | GS 2015/049 |
+| 02.09.2015 | 01.01.2016 | § 4 Abs. 5 | eingefügt | GS 2015/049 |
+| 02.09.2015 | 01.01.2016 | § 19 | eingefügt | GS 2015/049 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -255,6 +266,8 @@ GS 23, 895
 | § 4 Abs. 2, a) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 4 Abs. 2, b) | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
 | § 4 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
+| § 4 Abs. 4 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
+| § 4 Abs. 5 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
 | § 4<sup>bis</sup> | 18.02.2003 | 01.03.2003 | eingefügt | GS 27, 653 |
 | § 5 | 20.03.2013 | 01.08.2013 | Titel geändert | GS 2013/045 |
 | § 5 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/045 |
@@ -296,6 +309,7 @@ GS 23, 895
 | § 14 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/045 |
 | § 15 | 31.08.1999 | 01.08.2000 | aufgehoben | GS 26, 393 |
 | § 17 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/045 |
+| § 19 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/049 |
 
 [^1]: BGS 412.11
 [^2]: BGS 412.11
