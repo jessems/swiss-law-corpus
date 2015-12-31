@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/84/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/1006/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Baugesetz
 
-vom 07.07.1994 (Stand 01.09.2011)
+vom 07.07.1994 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -274,9 +274,9 @@ als Verordnung:
 <sup>1</sup> Dem Baugesuch sind in der vorgeschriebenen Anzahl beizulegen:
 
 - a. \* ein Situationsplan basierend auf einem aktuellen Auszug aus dem Grunddatensatz der amtlichen Vermessung, in der Regel im Massstab 1:500, in welchem der geplante Bau und die Nachbargebäude, die Grenz-, Gebäude-, Strassen- und andern Abstände, die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind sowie zusätzlich ein Auszug des nachgeführten Plans für das Grundbuch mit gleichem Ausschnitt und Massstab, datiert von der zur Ausgabe berechtigten Stelle;
-- b. die Grundrisse aller Geschosse mit Keller- und Dachgeschoss und die Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne müssen Angaben enthalten über Fassaden- und Gebäudehöhe sowie Erdgeschoss- und Firsthöhe in Metern über Meer oder ab Fixpunkt, die hauptsächlichsten Innen- und Aussenmasse, Art der Fundation, Stockwerk- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
+- b. \* die Grundrisse aller Geschosse mit Keller- und Dachgeschoss und die Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne müssen Angaben enthalten über Fassaden- und Gesamthöhe sowie Erdgeschoss- und Firstkoten in Metern über Meer oder ab Fixpunkt, die hauptsächlichsten Innen- und Aussenmasse, Art der Fundation, Geschoss- und lichte Höhe, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den massgebenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
 - c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem die Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen sowie weitere für die Beurteilung wichtige Punkte, wie Gewässer, Wald usw., eingezeichnet und vermasst sind;
-- d. gegebenenfalls die detaillierte Berechnung der Dichteziffer mit entsprechendem Grundrissschema;
+- d. \* …
 - e. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben;
 - f. ein gültiger Auszug aus dem Grundbuch.
 
@@ -408,6 +408,18 @@ Die Beilagen gemäss Buchstabe c und e können vom Gemeinderat in einem spätere
 
 <sup>2</sup> Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.[^13]
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 1995, 23
+
+Ursprüngliches Inkrafttreten: 1. September 1994
+
+geändert durch:
+
+- Nachtrag vom 14. April 2011 (OGS 2011, 27), in Kraft seit 1. Juni 2011 (OGS 2011, 32)
+- Geoinformationsgesetz vom 1. Juli 2011 (OGS 2011, 36) in Kraft seit 1. September 2011 (OGS 2011, 46)
+- Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55)
+
 OGS 1995, 23
 
 # Änderungstabelle - Nach Beschluss
@@ -421,6 +433,8 @@ OGS 1995, 23
 | 14.04.2011 | 01.06.2011 | Art. 26 Abs. 1, f. | geändert | OGS 2011, 27 |
 | 14.04.2011 | 01.06.2011 | Art. 26 Abs. 1, g. | eingefügt | OGS 2011, 27 |
 | 01.07.2011 | 01.09.2011 | Art. 28 Abs. 1, a. | geändert | OGS 2011, 36 |
+| 29.01.2015 | 01.01.2016 | Art. 28 Abs. 1, b. | geändert | OGS 2015, 7 |
+| 29.01.2015 | 01.01.2016 | Art. 28 Abs. 1, d. | aufgehoben | OGS 2015, 7 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -433,6 +447,8 @@ OGS 1995, 23
 | Art. 26 Abs. 1, f. | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 27 |
 | Art. 26 Abs. 1, g. | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 27 |
 | Art. 28 Abs. 1, a. | 01.07.2011 | 01.09.2011 | geändert | OGS 2011, 36 |
+| Art. 28 Abs. 1, b. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
+| Art. 28 Abs. 1, d. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
 
 [^1]: GDB 710.1
 [^2]: SR 700
