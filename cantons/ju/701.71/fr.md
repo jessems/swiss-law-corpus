@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.71"
 title: "Décret concernant les contributions des propriétaires fonciers"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/49694/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9391"
 format: "pdf"
 ---
@@ -26,9 +26,8 @@ SECTION 1 : Dispositions générales
 Article premier 1 Les propriétaires fonciers sont tenus de participer aux
 frais d’équipement selon les possibilités d’utilisation du sol définies par la
 législation sur les constructions et compte tenu des conditions locales.
-2
+2 L’obligation de verser des contributions en faveur d’autres ouvrages et
 
-L’obligation de verser des contributions en faveur d’autres ouvrages et
 mesures d’intérêt public peut être prescrite par les communes (art. 92
 LCAT).
 3
@@ -52,11 +51,10 @@ Art. 3 1 Dans leur règlement de construction ou dans un règlement
 spécial, les communes ont la faculté de prévoir une participation selon le
 principe de la couverture des frais effectifs ou selon le principe de la taxe
 d’équipement.
-2
-
 Si la commune prescrit le versement de contributions pour d’autres
 ouvrages et mesures d’intérêt public (art. 1er, al. 2) mais n’en détermine
 pas les règles, le présent décret s’applique par analogie.
+2
 
 1
 
@@ -78,9 +76,7 @@ a) Conditions
 
 Art. 5 1 Des contributions sont perçues auprès des propriétaires fonciers
 pour des ouvrages qui leur apportent un avantage particulier.
-2
-
-Une plus-value est considérée comme réalisée, notamment :
+2 Une plus-value est considérée comme réalisée, notamment :
 
 a) lorsque la réalisation de l’équipement considéré permet de remplir les
 exigences de l’article 4 de la loi sur les constructions et
@@ -94,25 +90,22 @@ contribution
 
 Art. 6 1 La contribution ne peut être supérieure à l’avantage apporté par
 les équipements au bien-fonds.
-2
+2 II est tenu compte équitablement des désavantages occasionnés par
 
-II est tenu compte équitablement des désavantages occasionnés par
 l’équipement.
-3
+3 Les contributions calculées en application des dispositions du présent
 
-Les contributions calculées en application des dispositions du présent
 décret sont présumées correspondre aux avantages retirés.
 c) Obligation
 initiale
 
 Art. 7 1 L’obligation naît dès que l’équipement est achevé.
-2
-
 Un équipement est réputé achevé lorsqu’il est, pour l’essentiel,
 construit et prêt à être utilisé.
-3
+2
 
-Si un équipement est construit par étapes, l’obligation naît, pour chaque
+3 Si un équipement est construit par étapes, l’obligation naît, pour chaque
+
 étape, à l’achèvement de celle-ci.
 d) Obligation
 postérieure
@@ -130,9 +123,7 @@ du territoire;
 
 701.71
 c) une dérogation améliore considérablement l’utilisation du bien-fonds.
-2
-
-Aucune contribution postérieure ne peut être exigée :
+2 Aucune contribution postérieure ne peut être exigée :
 
 a) dès l’instant où les contributions versées par les propriétaires fonciers
 ont atteint le maximum légal (art. 14);
@@ -151,9 +142,8 @@ La demande de rétrocession doit être présentée par écrit à la
 commune, au plus tard une année après la mise en vigueur des mesures
 officielles ou, s’il s’agit de travaux, au plus tard une année après leur
 achèvement.
-3
+3 Si la demande est rejetée totalement ou partiellement par la commune,
 
-Si la demande est rejetée totalement ou partiellement par la commune,
 le propriétaire du bien-fonds peut introduire action devant le juge
 administratif dans les 30 jours qui suivent la notification de la décision de
 rejet.
@@ -179,17 +169,17 @@ de construction et d’aménagement de l’équipement au sens de l’article
 84 de la loi sur les constructions et l’aménagement du territoire. Des
 contributions sont aussi exigibles pour les prestations que les communes
 doivent fournir en faveur de l’aménagement des routes cantonales au
-sens de l’article 36 de la loi sur la construction et l’entretien des routes2).
+sens de l’article 36 de la loi sur la construction et l’entretien des routes 2).
 
 3
 
 701.71
 
-2
-
 Les frais d’entretien et d’exploitation des équipements ne peuvent
 donner lieu à contribution. Les dispositions légales contraires sont
 réservées.
+2
+
 2. Frais
 déterminants
 
@@ -203,16 +193,15 @@ déduites.
 des propriétaires
 fonciers
 
-Art. 14 1 La participation des propriétaires fonciers peut s’élever :
-a) jusqu’aux 100 % des frais effectifs pour l’équipement de détail, ainsi
-que pour l’équipement de la zone de maisons de vacances;
-b) jusqu’aux 80 % des frais effectifs pour les équipements de base à
+Art. 147) 1 La participation des propriétaires fonciers est comprise entre :
+a) 80 % et 100 % des frais effectifs pour l’équipement de détail ainsi que
+pour l’équipement de la zone de maisons de vacances;
+b) 50 % et 80 % des frais effectifs pour les équipements de base à
 caractère collecteur de quartiers;
-c) jusqu’aux 50 % des frais effectifs pour les autres équipements de
-base.
-2
+c) 30 % et 50 % des frais effectifs pour les autres équipements de base.
+2 La part des frais d'équipement incombant aux propriétaires fonciers doit
 
-La part des frais incombant aux propriétaires fonciers est fixée dans la
+être fixée dans la procédure d'aménagement et est précisée dans la
 décision d’ouverture de crédit rendue par l’organe communal compétent.
 Les dispositions relatives à la taxe d’équipement (art. 30 à 39) sont
 réservées.
@@ -229,13 +218,12 @@ a) En général
 
 Art. 16 1 La surface utile imputable est calculée en multipliant la surface
 cadastrale du terrain par l’indice d’utilisation.
-2
-
 L’utilisation possible au sens des prescriptions de construction est
 déterminante et non l’utilisation effective.
-3
+2
 
-Si les prescriptions communales ne fixent pas d’indice d’utilisation, ce
+3 Si les prescriptions communales ne fixent pas d’indice d’utilisation, ce
+
 dernier est calculé sur la base du nombre d’étages autorisé par la
 législation sur les constructions. Dans les régions de construction en
 ordre non contigu, l’indice sera de 0,2 par étage complet et de 0,3 dans
@@ -250,9 +238,8 @@ surface utile imputable se calcule en fonction du but prévu.
 
 701.71
 
-2
+2 L’article 16, alinéa 2, est applicable pour les constructions et l’espace
 
-L’article 16, alinéa 2, est applicable pour les constructions et l’espace
 environnant. Les zones de verdure ou tout autre aménagement de nature
 paysagère ne sont pas compris dans le calcul.
 c) Biens-fonds
@@ -262,9 +249,7 @@ autres
 Art. 18 1 Pour les biens-fonds industriels et artisanaux sans indice
 d’utilisation, la surface utile imputable est calculée avec un indice
 d’utilisation de 0,2 par étage ou par tranche de 4 m de hauteur autorisée.
-2
-
-L’indice d’utilisation est fixé à
+2 L’indice d’utilisation est fixé à
 
 a) 0,6 pour les lieux de décharge et les lieux d’extraction de matériaux;
 b) 0,3 pour les installations telles que terrains de camping, installations
@@ -275,18 +260,16 @@ agricoles
 Art. 19 1 Si des biens-fonds agricoles acquièrent une plus-value du fait
 de la réalisation de l’équipement, leur surface utile imputable est fixée en
 tenant compte de l’avantage acquis.
-2
-
 L’autorité tient compte de la pratique communale en matière de
 construction de chemins ruraux.
+2
+
 6. Classes de
 contribution
 
 Art. 20 1 Les biens-fonds sont rangés en classes de contribution,
 échelonnées en pour-cent proportionnellement aux avantages obtenus.
-2
-
-L’autorité prend en particulier en considération :
+2 L’autorité prend en particulier en considération :
 
 a) la longueur de l’équipement desservant le bien-fonds;
 b) l’éloignement du bien-fonds par rapport à l’équipement réalisé;
@@ -297,9 +280,9 @@ contribution
 Art. 21 1 La surface déterminante pour le calcul de la contribution
 (surface de contribution) est obtenue en multipliant la surface utile
 imputable par la classe de contribution.
-2
+2 La
 
-La contribution de chaque propriétaire est calculée en multipliant sa
+contribution de chaque propriétaire est calculée en multipliant sa
 surface de contribution par le rapport entre le coût total de l’équipement
 considéré et la somme des surfaces de contribution contenues dans le
 périmètre.
@@ -316,9 +299,8 @@ contributions
 Art. 22 1 En vue de déterminer les contributions dues par chacun des
 propriétaires, le conseil communal établit un plan et un tableau des
 contributions. II peut déléguer cette compétence à une commission.
-2
+2 Le plan des contributions indique les équipements faisant l’objet de la
 
-Le plan des contributions indique les équipements faisant l’objet de la
 répartition et le ou les périmètres de contribution.
 3
 
@@ -339,9 +321,8 @@ et opposition
 
 Art. 23 1 Le plan et le tableau des contributions sont déposés
 publiquement pendant 30 jours.
-2
+2 Une notification écrite du dépôt public est envoyée aux propriétaires
 
-Une notification écrite du dépôt public est envoyée aux propriétaires
 fonciers concernés. Elle les avise de leur droit de former opposition par
 écrit pendant la durée du dépôt public. L’opposition motivée est adressée
 à la commune.
@@ -350,14 +331,12 @@ voies de recours
 
 Art. 24 1 La commune tente la conciliation et adapte au besoin le plan et
 le tableau des contributions.
-2
+2 Le conseil communal statue sur les oppositions. II notifie ses décisions
 
-Le conseil communal statue sur les oppositions. II notifie ses décisions
 à chaque propriétaire foncier par lettre recommandée en indiquant les
 voies de recours.
-3
+3 Les décisions du conseil communal peuvent faire l’objet d’un recours
 
-Les décisions du conseil communal peuvent faire l’objet d’un recours
 devant le juge administratif dans les 30 jours à compter de leur
 notification. Pour le surplus, les dispositions du Code de procédure
 administrative3) sont applicables.
@@ -366,26 +345,24 @@ administrative3) sont applicables.
 
 701.71
 
-4
+4 Les pertes subies suite à l’acceptation d’un recours sont à la charge de
 
-Les pertes subies suite à l’acceptation d’un recours sont à la charge de
 la commune.
 SECTION 4 : Perception des contributions
 1. Exigibilité
 
 Art. 25 1 Le plan et le tableau des contributions entrés en force ont les
 mêmes effets qu’un jugement exécutoire au sens de l’article 80 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite4).
-2
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite 4).
+2 Les contributions sont exigibles dès que les décisions sont exécutoires.
 
-Les contributions sont exigibles dès que les décisions sont exécutoires.
 Après expiration d’un délai de paiement de 90 jours, elles portent intérêt
 au taux de l’intérêt moratoire en matière d’impôt cantonal.
 2. Hypothèque
 légale
 
 Art. 265) Les contributions sont garanties par une hypothèque légale,
-conformément à l'article 88 de la loi d'introduction du Code civil suisse6).
+conformément à l'article 88 de la loi d'introduction du Code civil suisse 6).
 
 3. Compensation
 
@@ -397,9 +374,8 @@ créances du propriétaire foncier liées à l’équipement ou à la mesure.
 Art. 28 1 Dans les cas de rigueur, en particulier par rapport aux biensfonds sis dans la zone agricole ou dans la zone de fermes, le conseil
 communal peut accorder un paiement par tranches ou un ajournement
 de la contribution.
-2
+2 Cet ajournement devient caduc dès que le bien-fonds est aliéné à des
 
-Cet ajournement devient caduc dès que le bien-fonds est aliéné à des
 fins de construction ou qu’il s’y établit des constructions.
 5. Libération des
 contributions
@@ -433,9 +409,8 @@ d) la prise en compte des conditions particulières du lieu;
 e) le mode de notification et de perception de la contribution;
 f) la procédure d’opposition;
 g) les exceptions éventuelles.
-3
+3 Un règlement-type est élaboré par le Département de l'Environnement
 
-Un règlement-type est élaboré par le Département de l'Environnement
 et de I’Equipement.
 2. Obligation de
 verser la taxe
@@ -444,17 +419,16 @@ Art. 31 1 La taxe d’équipement, dont le taux est modulé en fonction des
 conditions particulières du lieu, est due lorsque des équipements
 apportent un avantage particulier aux propriétaires fonciers ou lorsque
 ceux-ci sollicitent un équipement existant pour une construction.
-2
-
 La taxe d’équipement ne doit pas être supérieure à l’avantage
 particulier que le bien-fonds retire du fait de l’équipement existant ou à
 réaliser. Les inconvénients causés par l’équipement doivent être pris en
 considération de manière équitable. Les contributions calculées
 conformément aux dispositions du présent décret sont présumées
 correspondre aux avantages retirés.
-3
+2
 
-Lorsqu’un propriétaire foncier a déjà contribué, en vertu d’anciennes
+3 Lorsqu’un propriétaire foncier a déjà contribué, en vertu d’anciennes
+
 dispositions légales, aux frais d’équipement, le montant de la taxe en est
 réduit d’autant.
 3. Etendue de la
@@ -477,9 +451,8 @@ construction ou la transformation.
 
 701.71
 
-2
+2 Les modifications de valeur officielle dues à une indexation ou à une
 
-Les modifications de valeur officielle dues à une indexation ou à une
 révision générale ne donnent pas lieu à la perception d’une taxe
 d’équipement. II en est de même des travaux d’entretien ou de
 rénovation qui ne sollicitent pas davantage l’équipement.
@@ -490,9 +463,8 @@ dépenses moyennes sur dix ans pour les équipements au sens des
 articles 14, alinéa 1, et 32, d’une part, et l’augmentation moyenne sur dix
 ans des valeurs officielles corrigées des conditions particulières du lieu,
 d’autre part.
-2
+2 En cas de fluctuation sensible de l’un des paramètres, mais au moins
 
-En cas de fluctuation sensible de l’un des paramètres, mais au moins
 une fois tous les cinq ans, le taux doit être révisé.
 5. Conditions du
 lieu
@@ -501,9 +473,7 @@ Art. 35 1 Pour tenir compte des conditions particulières du lieu, le
 règlement communal établira des catégories de taxe d’équipement qui
 comporteront chacune un taux de participation différent; ces catégories
 figureront sur le plan annexé au règlement communal.
-2
-
-Les communes peuvent déterminer des catégories à taux nul.
+2 Les communes peuvent déterminer des catégories à taux nul.
 
 6. Perception
 a) Notification,
@@ -565,6 +535,7 @@ Le vice-chancelier : Jean-Claude Montavon
 5)
 
 6)
+7)
 
 RSJU 701.1
 RSJU 722.11
@@ -574,5 +545,8 @@ Nouvelle teneur selon le ch. X de la loi du 29 février 2012 portant adaptation 
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
 depuis le 1er juin 2012
 RSJU 211.1
+Nouvelle teneur selon le ch. VI de la loi du 9 septembre 2015 portant adaptation de
+la législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
+2016
 
 10
