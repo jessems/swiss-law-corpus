@@ -3,293 +3,187 @@ jurisdiction: "NW"
 number: "332.12"
 title: "Verordnung über den Schutz des Gnappiriedes in der Gemeinde Stans"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65826/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/332.12/versions/710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12760"
-format: "pdf"
+format: "lexwork"
 ---
 
-332.12 Verordnung über den Schutz des Gnappiriedes in der Gemeinde Stans
-vom 19. September 1988 1
+332.12
+
+Verordnung<br>über den Schutz des Gnappiriedes in der Gemeinde Stans
+
+vom 19.09.1988 (Stand 01.01.2016)
+
 Der Regierungsrat,
-gestützt auf Art. 18 und folgende des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Heimatschutz 2 , in
-Ausführung von § 2, § 11, § 13 Abs. 2 und 3, sowie § 14 der Verordnung vom 16. Dezember 1961 über den
-Heimatschutz 3 ,
+
+gestützt auf Art. 18 und folgende des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Heimatschutz[^1], in Ausführung von § 2, § 11, § 13 Abs. 2 und 3, sowie § 14 der Verordnung vom 16. Dezember 1961 über den Heimatschutz[^2],
+
 beschliesst:
-I.
 
-GESCHÜTZTES GEBIET
+# 1 Geschütztes Gebiet
 
-§ 1
+###### § 1 Zweck
 
-Zweck
+<sup>1</sup> Das Gnappiried und seine Umgebung werden zur Sicherung vor Verunstaltung und zur Gewährleistung des erforderlichen Unterhalts im Sinne von Art. 18b) des Bundesgesetzes über den Natur- und Heimatschutz unter den Schutz des Kantons gestellt.
 
-1 Das Gnappiried und seine Umgebung werden zur Sicherung vor Verunstaltung und zur Gewährleistung des
-erforderlichen Unterhalts im Sinne von Art. 18b) des Bundesgesetzes über den Natur- und Heimatschutz unter den
-Schutz des Kantons gestellt.
-2 Das Schutzgebiet besteht aus Ried- und Moorflächen verschiedener Ausbildung.
+<sup>2</sup> Das Schutzgebiet besteht aus Ried- und Moorflächen verschiedener Ausbildung.
 
-§ 2
+###### § 2 Schutzziel
 
-Schutzziel
+<sup>1</sup> Mit der Unterschutzstellung wird die langfristige und ungeschmälerte Erhaltung des Riedgebietes als Lebensraum für zahlreiche seltene und geschützte Pflanzen und Tiere sowie Pflanzengesellschaften und Tiergemeinschaften angestrebt.
 
-Mit der Unterschutzstellung wird die langfristige und ungeschmälerte Erhaltung des Riedgebietes als Lebensraum für
-zahlreiche seltene und geschützte Pflanzen und Tiere sowie Pflanzengesellschaften und Tiergemeinschaften angestrebt.
-§ 3
+###### § 3 Zoneneinteilung
 
-Zoneneinteilung
+<sup>1</sup> Das Schutzgebiet wird in folgende Zonen eingeteilt:
 
-1 Das Schutzgebiet wird in folgende Zonen eingeteilt:
+- 1. Naturschutzzone;
+- 2. Randzone;
+- 3. Zone für militärische Ausbildung.
 
-1.
+<sup>2</sup> Die Grenzen und Zonen des Schutzgebietes richten sich nach dem im Anhang enthaltenen Übersichtsplan.
 
-Naturschutzzone;
+# 2 Zonenvorschriften
 
-2.
+###### § 4 Naturschutzzone 1. Grundsatz
 
-Randzone;
+<sup>1</sup> Die Naturschutzzone dient der umfassenden Erhaltung der schutzwürdigen Fläche als Lebensraum seltener Pflanzen und Tiere und dem Schutz der Landschaft.
 
-3.
+<sup>2</sup> Die Riedflächen werden jährlich nach dem 15. September zur Streuegewinnung genutzt; die ausnahmsweise Nutzung vor diesem Zeitpunkt kann aufgrund des Schutzkonzeptes gemäss § 15 bewilligt werden, wenn sie der Rückgewinnung von extensivem Streueland dient.
 
-Zone für militärische Ausbildung.
-2 Die Grenzen und Zonen des Schutzgebietes richten sich nach dem im Anhang enthaltenen Übersichtsplan.
+###### § 5 2. Pflanzen- und Tierschutz
 
-II.
-§ 4
+<sup>1</sup> In der Naturschutzzone sind untersagt:
 
-ZONENVORSCHRIFTEN
-Naturschutzzone
-1. Grundsatz
+- 1. das Ausbringen von Dünger und Pestiziden aller Art sowie das Weidenlassen von Vieh;
+- 2. das Ansiedeln von standortfremden Pflanzen und Tieren;
+- 3. das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen sowie das Entfernen von Bäumen und Sträuchern;
+- 4. das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren sowie das Beschädigen ihrer Unterschlupfe, Nester und Gelege.
 
-1 Die Naturschutzzone dient der umfassenden Erhaltung der schutzwürdigen Fläche als Lebensraum seltener Pflanzen
-und Tiere und dem Schutz der Landschaft.
-2 Die Riedflächen werden jährlich nach dem 15. September zur Streuegewinnung genutzt; die ausnahmsweise
-Nutzung vor diesem Zeitpunkt kann aufgrund des Schutzkonzeptes gemäss § 15 bewilligt werden, wenn sie der
-Rückgewinnung von extensivem Streueland dient.
+###### § 6 3. Verbot von baulichen Anlagen
 
-§ 5
+<sup>1</sup> In der Naturschutzzone sind untersagt:
 
-2. Pflanzen- und Tierschutz
+- 1. das Errichten von Bauten und Anlagen aller Art sowie Erweiterung und Ausbau des bestehenden Wegnetzes;
+- 2. die Vornahme von Geländeveränderungen sowie das Ablagern von Gegenständen aller Art;
+- 3. die Zu- oder Ableitung von Wasser sowie die Veränderung des Wasserhaushalts.
 
-In der Naturschutzzone sind untersagt:
-1.
+###### § 7 4. Zutritt
 
-das Ausbringen von Dünger und Pestiziden aller Art sowie das Weidenlassen von Vieh;
+<sup>1</sup> In der Naturschutzzone sind verboten:
 
-2.
+- 1. das Anfachen von Feuer, das Lagern, Zelten und Kampieren;
+- 2. das Befahren mit Fahrzeugen aller Art, mit Ausnahme für die landwirtschaftliche Nutzung;
+- 3. das Laufenlassen von Hunden, das Reiten sowie das Eindringen in die Wasserflächen.
 
-das Ansiedeln von standortfremden Pflanzen und Tieren;
+###### § 8 Randzone
 
-3.
+<sup>1</sup> Die Randzone dient der Sicherung der Naturschutzzone vor schädigenden Einwirkungen aus der unmittelbaren Umgebung. Das Landschaftsbild darf nicht beeinträchtigt werden.
 
-das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen sowie das Entfernen von Bäumen und
-Sträuchern;
+<sup>2</sup> Eine landwirtschaftliche extensive Nutzung ist gewährleistet.
 
-4.
+<sup>3</sup> In der Randzone sind untersagt:
 
-das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren sowie das Beschädigen ihrer Unterschlupfe,
-Nester und Gelege.
+- 1. das Errichten von Bauten aller Art sowie Erweiterung und Ausbau des bestehenden Wegnetzes;
+- 2. die Vornahme von Geländeveränderungen sowie das Ablagern von Gegenständen aller Art;
+- 3. das Ausbringen von Kunstdünger, Jauche, Klärschlamm und Pestiziden aller Art;
+- 4. das Befahren mit zivilen Fahrzeugen aller Art, mit Ausnahme für die landwirtschaftliche Nutzung.
 
-§ 6
+###### § 9 Zone für militärische Ausbildung
 
-3. Verbot von baulichen Anlagen
+<sup>1</sup> Die Zone für militärische Ausbildung umfasst die bestehende Aufschüttung und dient der Truppenausbildung. Die Gestaltung des Reliefs kann aus Sicherheitsgründen unter dem Vorbehalt der Bewilligung gemäss § 11 verändert werden.
 
-In der Naturschutzzone sind untersagt:
-1.
+<sup>2</sup> In der Zone für militärische Ausbildung sind untersagt:
 
-das Errichten von Bauten und Anlagen aller Art sowie Erweiterung und Ausbau des bestehenden Wegnetzes;
+- 1. das Ablagern von Gegenständen aller Art;
+- 2. die Anwendung von Pestiziden aller Art;
+- 3. das Ansiedeln von standortfremden Pflanzen und Tieren;
+- 4. das vorsätzliche Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren sowie das vorsätzliche Beschädigen ihrer Unterschlupfe, Nester und Gelege;
+- 5. das Befahren mit zivilen Fahrzeugen aller Art;
+- 6. das Laufenlassen von Hunden, das Reiten sowie das Eindringen in die Wasserflächen.
 
-2.
+# 3 Gemeinsame Bestimmungen
 
-die Vornahme von Geländeveränderungen sowie das Ablagern von Gegenständen aller Art;
+###### § 10 Unterhalt
 
-3.
+<sup>1</sup> Zur Erreichung des Schutzziels ist das Naturschutzgebiet fachgerecht zu nutzen und pflegen; die dafür erforderlichen Massnahmen sind von den Verboten gemäss den Paragraphen 5–9 ausgenommen.
 
-die Zu- oder Ableitung von Wasser sowie die Veränderung des Wasserhaushalts.
+###### § 11 Ausnahmebewilligung
 
-§ 7
+<sup>1</sup> Die Direktion des Innern kann nach erfolgter Begutachtung durch die Fachkommission aus wichtigen Gründen örtlich und zeitlich begrenzte Ausnahmen von diesen Vorschriften bewilligen, sofern damit der Schutzzweck nicht beeinträchtigt wird.
 
-4. Zutritt
+<sup>2</sup> Die Ausnahmebewilligung kann unter Bedingungen und Auflagen erteilt werden.
 
-In der Naturschutzzone sind verboten:
-1.
+# 4 Vollzug und Verfahren
 
-das Anfachen von Feuer, das Lagern, Zelten und Kampieren;
+###### § 12 Vollzug 1. Direktion
 
-2.
+<sup>1</sup> Der Vollzug dieser Verordnung obliegt der Direktion des Innern.
 
-das Befahren mit Fahrzeugen aller Art, mit Ausnahme für die landwirtschaftliche Nutzung;
+<sup>2</sup> Für die Erfüllung von Teilaufgaben können private Organisationen beigezogen werden.
 
-3.
+###### § 13 2. Fachkommission
 
-das Laufenlassen von Hunden, das Reiten sowie das Eindringen in die Wasserflächen.
+<sup>1</sup> Der Vorsteher der Direktion des Innern wählt auf die verfassungsmässige Amtsdauer eine Fachkommission von fünf Mitgliedern; die Verwaltung des Waffenplatzes Wil sowie Vereinigungen für Natur- und Heimatschutz, denen gestützt auf § 12 Abs. 2 Vollzugsaufgaben übertragen wurden, haben das Vorschlagsrecht für je ein Kommissionsmitglied.
 
-§ 8
+###### § 14 3. Waffenplatzverwaltung
 
-Randzone
+<sup>1</sup> Die Verwaltung des Waffenplatzes Wil orientiert alle Militärpersonen, die das Ausbildungsgelände benutzen, über das Schutzgebiet, die Zielsetzungen und die verbotenen Tätigkeiten gemäss dieser Verordnung.
 
-1 Die Randzone dient der Sicherung der Naturschutzzone vor schädigenden Einwirkungen aus der unmittelbaren
-Umgebung. Das Landschaftsbild darf nicht beeinträchtigt werden.
-2 Eine landwirtschaftliche extensive Nutzung ist gewährleistet.
-3 In der Randzone sind untersagt:
+<sup>2</sup> Die Aufsicht über die Einhaltung der Bestimmungen durch die Truppen ist Aufgabe der Verwaltung und des Kommandos des Waffenplatzes Wil.
 
-1.
+###### § 15 Schutzkonzept
 
-das Errichten von Bauten aller Art sowie Erweiterung und Ausbau des bestehenden Wegnetzes;
+<sup>1</sup> Die Gestaltung, die Pflege, der Unterhalt, die Nutzung, die Markierung und die wissenschaftliche Kontrolle werden in einem Schutzkonzept ausführlich festgelegt.
 
-2.
+<sup>2</sup> Dieses Konzept ist vom Regierungsrat zu genehmigen.
 
-die Vornahme von Geländeveränderungen sowie das Ablagern von Gegenständen aller Art;
+###### § 16 Verfahren
 
-3.
+<sup>1</sup> Das Verfahren richtet sich nach der Verwaltungsrechtspflegeverordnung[^3].
 
-das Ausbringen von Kunstdünger, Jauche, Klärschlamm und Pestiziden aller Art;
+###### § 17 \* …
 
-4.
+# 5 Straf- und Schlussbestimmungen
 
-das Befahren mit zivilen Fahrzeugen aller Art, mit Ausnahme für die landwirtschaftliche Nutzung.
+###### § 18 Widerhandlungen
 
-§ 9
+<sup>1</sup> Widerhandlungen gegen diese Verordnung werden mit Busse bestraft. \*
 
-Zone für militärische Ausbildung
+###### § 19 Rechtskraft
 
-1 Die Zone für militärische Ausbildung umfasst die bestehende Aufschüttung und dient der Truppenausbildung. Die
-Gestaltung des Reliefs kann aus Sicherheitsgründen unter dem Vorbehalt der Bewilligung gemäss § 11 verändert
-werden.
-2 In der Zone für militärische Ausbildung sind untersagt:
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-1.
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-das Ablagern von Gegenständen aller Art;
+<sup>3</sup> Alle mit ihr in Widerspruch stehenden Verfügungen und Schutzbestimmungen sind aufgehoben, insbesondere die entsprechenden Teile des Landschafts- und Naturschutzgebietes gemäss dem Plan der provisorischen Schutzgebiete vom 22. November 1972 / 30. April 1973 sowie die Schutzbestimmungen gemäss Regierungsratsbeschluss vom 16. November 1971.
 
-2.
+# A1 Anhang: Plan
 
-die Anwendung von Pestiziden aller Art;
+###### § A1-1
 
-3.
+<sup>1</sup> Plan
 
-das Ansiedeln von standortfremden Pflanzen und Tieren;
-
-4.
-
-das vorsätzliche Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren sowie das vorsätzliche
-Beschädigen ihrer Unterschlupfe, Nester und Gelege;
-
-5.
-
-das Befahren mit zivilen Fahrzeugen aller Art;
-
-6.
-
-das Laufenlassen von Hunden, das Reiten sowie das Eindringen in die Wasserflächen.
-
-III.
-
-GEMEINSAME BESTIMMUNGEN
-
-§ 10
-
-Unterhalt
-
-Zur Erreichung des Schutzziels ist das Naturschutzgebiet fachgerecht zu nutzen und pflegen; die dafür erforderlichen
-Massnahmen sind von den Verboten gemäss den Paragraphen 5-9 ausgenommen.
-§ 11
-
-Ausnahmebewilligung
-
-1 Die Direktion des Innern kann nach erfolgter Begutachtung durch die Fachkommission aus wichtigen Gründen örtlich
-und zeitlich begrenzte Ausnahmen von diesen Vorschriften bewilligen, sofern damit der Schutzzweck nicht beeinträchtigt
-wird.
-2 Die Ausnahmebewilligung kann unter Bedingungen und Auflagen erteilt werden.
-
-IV.
-§ 12
-
-VOLLZUG UND VERFAHREN
-Vollzug
-1. Direktion
-
-1 Der Vollzug dieser Verordnung obliegt der Direktion des Innern.
-
-2 Für die Erfüllung von Teilaufgaben können private Organisationen beigezogen werden.
-
-§ 13
-
-2. Fachkommission
-
-Der Vorsteher der Direktion des Innern wählt auf die verfassungsmässige Amtsdauer eine Fachkommission von fünf
-Mitgliedern; die Verwaltung des Waffenplatzes Wil sowie Vereinigungen für Natur- und Heimatschutz, denen gestützt auf
-§ 12 Abs. 2 Vollzugsaufgaben übertragen wurden, haben das Vorschlagsrecht für je ein Kommissionsmitglied.
-§ 14
-
-3. Waffenplatzverwaltung
-
-1 Die Verwaltung des Waffenplatzes Wil orientiert alle Militärpersonen, die das Ausbildungsgelände benutzen, über das
-Schutzgebiet, die Zielsetzungen und die verbotenen Tätigkeiten gemäss dieser Verordnung.
-2 Die Aufsicht über die Einhaltung der Bestimmungen durch die Truppen ist Aufgabe der Verwaltung und des
-Kommandos des Waffenplatzes Wil.
-
-§ 15
-
-Schutzkonzept
-
-1 Die Gestaltung, die Pflege, der Unterhalt, die Nutzung, die Markierung und die wissenschaftliche Kontrolle werden in
-einem Schutzkonzept ausführlich festgelegt.
-2 Dieses Konzept ist vom Regierungsrat zu genehmigen.
-
-§ 16
-
-Verfahren
-
-Das Verfahren richtet sich nach der Verwaltungsrechtspflegeverordnung 4 .
-§ 17
-
-Rechtsmittel
-
-1 Gegen Verfügungen der Direktion des Innern kann binnen 20 Tagen seit der Zustellung beim Regierungsrat
-Beschwerde erhoben werden.
-2 Gegen Verfügungen und Entscheide des Regierungsrates kann binnen 20 Tagen seit der Zustellung beim
-Verwaltungsgericht Beschwerde erhoben werden.
-3 Die Rechtsmittel aufgrund der Bundesgesetzgebung bleiben vorbehalten.
-4 Die Legitimation zur Einreichung eines Rechtsmittels richtet sich nach der kantonalen und eidgenössischen Naturund Heimatschutzgesetzgebung.
-
-V.
-
-STRAF- UND SCHLUSSBESTIMMUNGEN
-
-§ 18
-
-Widerhandlungen
-
-Widerhandlungen gegen diese Verordnung werden mit Busse 5 bestraft.
-§ 19
-
-Rechtskraft
-
-1 Diese Verordnung tritt sofort in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Verfügungen und Schutzbestimmungen sind aufgehoben, insbesondere die
-entsprechenden Teile des Landschafts- und Naturschutzgebietes gemäss dem Plan der provisorischen Schutzgebiete
-vom 22. November 1972 / 30. April 1973 sowie die Schutzbestimmungen gemäss Regierungsratsbeschluss vom 16.
-November 1971.
-
-Endnoten
-1
+[Bild]
 
 A 1988, 1555
 
-2
+# Änderungstabelle - Nach Beschluss
 
-SR 451
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.09.1988 | 19.09.1988 | Erlass | Erstfassung | A 1988, 1555 |
+| 25.10.2006 | 01.01.2007 | § 18 Abs. 1 | geändert | A 2006, 1705, A 2007, 5 |
+| 03.11.2015 | 01.01.2016 | § 17 | aufgehoben | A 2015, 1771 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-A 1961, 1105
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.09.1988 | 19.09.1988 | Erstfassung | A 1988, 1555 |
+| § 17 | 03.11.2015 | 01.01.2016 | aufgehoben | A 2015, 1771 |
+| § 18 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
 
-4
-
-NG 265.1
-
-5
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+[^1]: SR 451
+[^2]: A 1961, 1105
+[^3]: NG 265.1
