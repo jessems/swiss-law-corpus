@@ -4,8 +4,8 @@ sr: "170.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Bundesgesetz vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsgesetz, PublG)"
 lang: "rm"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20100101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20100101-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2004-745-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,6 +21,7 @@ e davart il Fegl uffizial federal
 (Lescha davart las publicaziuns uffizialas, LPubl)
 dals 18 da zercladur 2004 (versiun dal 1. da schaner 2010)
 Attenziun: Las midadas per il 1.1.2016 n’èn betg anc integradas.
+Attenziun: Las midadas per il 1.4.2016 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 173 alinea 2 da la Constituziun federala (Cst.)1, suenter avair
@@ -57,10 +58,6 @@ c.
 
 las ordinaziuns da l’Assamblea federala;
 
-d.
-
-las ordinaziuns dal Cussegl federal;
-
 CULF 2004 4929
 1
 CS 101
@@ -72,6 +69,10 @@ Fegl uffizial federal 2003 7711
 170.512
 
 Publicaziuns uffizialas
+
+d.
+
+las ordinaziuns dal Cussegl federal;
 
 e.
 
@@ -144,6 +145,9 @@ Publicaziun tras renviament
 
 CULF pervia da lur caracter spezial, vegnan publitgads mo cun il titel sco er cun la
 referenza u cun la funtauna, numnadamain sch’els:
+
+2
+
 a.
 
 concernan mo in pitschen circul da persunas;
@@ -156,15 +160,13 @@ c.
 
 ston vegnir publitgads en in auter format.
 
-2 Er mo cun il titel sco er cun la referenza u cun la funtauna vegnan publitgads texts
-
-en la CULF:
-2
-
 Lescha da publicaziun
 
 170.512
 
+2 Er mo cun il titel sco er cun la referenza u cun la funtauna vegnan publitgads texts
+
+en la CULF:
 a.
 
 sch’ina lescha federala u in’ordinaziun da l’Assamblea federala ordinescha
