@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.31"
 title: "Gesetz über den Sonntagsverkauf"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/822.31/versions/577/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.31/versions/1060/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1866"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Sonntagsverkauf
 
-vom 19.09.2011 (Stand 01.01.2012)
+vom 19.09.2011 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Auserrhoden,
 
@@ -38,9 +38,9 @@ beschliesst:
 
 ###### Art. 3 Rechtsschutz
 
-<sup>1</sup> Gegen letztinstanzliche Verfügungen der Gemeindebehörden über Bewilligungen kann innert 20 Tagen beim Departement Volks- und Landwirtschaft Rekurs erhoben werden.
+<sup>1</sup> Gegen letztinstanzliche Verfügungen der Gemeindebehörden über Bewilligungen kann innert 20 Tagen beim Departement Bau und Volkswirtschaft Rekurs erhoben werden. \*
 
-<sup>2</sup> Gegen Rekursentscheide des Departements Volks- und Landwirtschaft kann innert 30 Tagen beim Obergericht Beschwerde erhoben werden.
+<sup>2</sup> Gegen Rekursentscheide des Departements Bau und Volkswirtschaft kann innert 30 Tagen beim Obergericht Beschwerde erhoben werden. \*
 
 ###### Art. 4 Strafbestimmung
 
@@ -65,12 +65,16 @@ Lf. Nr. / Abl. 1195 / 2011, S. 371
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 19.09.2011 | 01.01.2012 | Erlass | Erstfassung | 1195 / 2011, S. 371 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.09.2011 | 01.01.2012 | Erstfassung | 1195 / 2011, S. 371 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Art. 7 V zum BG vom 13. März 1964 über Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) (bGS 822.11)
