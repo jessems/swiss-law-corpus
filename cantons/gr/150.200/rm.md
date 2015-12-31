@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.200"
 title: "Verordnung über die politischen Rechte im Kanton Graubünden"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/50342/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50343/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9514"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart ils dretgs politics en il chantun Grischun
 (ODPC)
-dals 20-09-2005 (versiun dals 01-01-2015)
+dals 20-09-2005 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 104 da la lescha
 davart ils dretgs politics en il chantun Grischun2)
@@ -40,7 +40,7 @@ Il register electoral è la basa exclusiva da la votaziun. Il dretg da votar po 
 exequì mo da las persunas ch'èn inscrittas en il register.
 2
 Il register electoral cumpiglia tut las persunas cun dretg da votar en chaussas
-federalas, chantunalas, regiunalas, districtualas, cirquitalas e communalas. *
+federalas, chantunalas, regiunalas, districtualas e communalas. *
 
 1)
 2)
@@ -134,10 +134,10 @@ a las persunas cun dretg da votar.
 Art. 10
 Cedels da votar, bul da controlla
 1
-Las vischnancas, en lur chaussas er las corporaziuns regiunalas, ils districts ed ils
-circuls, pon prescriver ch'ils cedels da votar vegnian munids cun in bul, avant che
-consegnar quels a las persunas cun dretg da votar, e che cedels da votar che na
-portan betg quest bul na sajan betg valaivels.
+Las vischnancas, en lur chaussas er las regiuns ed ils districts, pon prescriver ch'ils
+cedels da votar vegnian munids cun in bul, avant che consegnar quels a las persunas
+cun dretg da votar, e che cedels da votar che na portan betg quest bul na sajan betg
+valaivels. *
 2
 Las vischnancas pon prescriver ch'ils cedels da votar stoppian vegnir bullads il
 mument da la votaziun sin la vart davos e che cedels da votar che na portan betg
@@ -237,10 +237,10 @@ Art. 20
 La cuverta da votar e la cuverta da consegna sco er eventuals formulars vegnan
 consegnads gratuitamain da la vischnanca a las persunas cun dretg da votar.
 2
-La chanzlia chantunala metta a disposiziun gratuitamain a las vischnancas ed als
-circuls il dumber necessari da cuvertas da votar, da cuvertas da consegna e
-d'eventuals ulteriurs documents. Las vischnancas ed ils circuls pon dentant er prevair
-atgnas soluziuns che ston però ademplir las pretensiuns tenor l'artitgel 17.
+La chanzlia chantunala metta a disposiziun gratuitamain a las vischnancas ed a las
+regiuns il dumber necessari da cuvertas da votar, da cuvertas da consegna e
+d'eventuals ulteriurs documents. Las vischnancas e las regiuns pon dentant er prevair
+atgnas soluziuns che ston però ademplir las pretensiuns tenor l'artitgel 17. *
 Art. 21
 Substituziun da persunas invalidas
 1
@@ -303,6 +303,9 @@ Conclus
 01-07-2014
 01-07-2014
 01-07-2014
+23-06-2015
+23-06-2015
+23-06-2015
 
 Entrada en vigur
 01-01-2006
@@ -317,6 +320,9 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -331,6 +337,9 @@ Art. 9a
 Titel 5.
 Art. 21a
 Titel 6.
+Art. 3 al. 2
+Art. 10 al. 1
+Art. 20 al. 2
 
 Modificaziun
 emprima versiun
@@ -345,9 +354,14 @@ integraziun
 midada
 integraziun
 integraziun
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2015-019
+2015-019
+2015-019
 
 7
 
@@ -360,10 +374,13 @@ Art. 2
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 3 al. 2
+Art. 3 al. 2
 Art. 3a
 Art. 4
 Art. 9
 Art. 9a
+Art. 10 al. 1
+Art. 20 al. 2
 Titel 5.
 Art. 21a
 Titel 6.
@@ -376,10 +393,13 @@ Conclus
 02-06-2009
 02-06-2009
 02-06-2009
+23-06-2015
 02-06-2009
 02-06-2009
 02-06-2009
 02-06-2009
+23-06-2015
+23-06-2015
 01-07-2014
 01-07-2014
 01-07-2014
@@ -390,10 +410,13 @@ Entrada en vigur
 01-07-2009
 01-07-2009
 01-07-2009
+01-01-2016
 01-07-2009
 01-07-2009
 01-07-2009
 01-07-2009
+01-01-2016
+01-01-2016
 01-01-2015
 01-01-2015
 01-01-2015
@@ -404,13 +427,19 @@ midada dal titel
 midada
 aboliziun
 midada
+midada
 integraziun
 revisiun totala
 midada dal titel
 integraziun
 midada
+midada
+midada
 integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-019
+2015-019
+2015-019
 -
