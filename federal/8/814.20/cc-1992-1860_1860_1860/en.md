@@ -4,8 +4,8 @@ sr: "814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 lang: "en"
-version: "2015-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20150908/en/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20150908-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Protection of Waters
 (Waters Protection Act, WPA)
-of 24 January 1991 (Status as of 8 September 2015)
+of 24 January 1991 (Status as of 1 January 2016)
 
-Please note: this translation does not yet include the amendments of 1.1.2016
+Please note: this translation does not yet include the amendments of 01.01.2017
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 76 paragraphs 2 and 3 of the Federal Constitution1,2
@@ -85,9 +85,10 @@ BBl 1987 II 1061
 1
 
 814.20
-Art. 3
 
 Protection of the Ecological Balance
+
+Art. 3
 
 Duty of care
 
@@ -102,67 +103,80 @@ Art. 4
 Definitions
 
 In this Act:
-a. surface waters
-b. underground waters:
-c. detrimental effects:
-d. pollution:
-e. waste water:
+a.
 
-f. polluted waste water:
-g. farm manure:
-h. flow rate Q347 :
+surface waters: means water bodies and their beds including the bottoms and
+banks, together with the fauna and flora living there.
 
-i. permanent flow:
-k. residual flow:
-l. required water
-endowment:
+b.
+
+underground waters: means groundwater (including spring water), aquifer,
+lower and upper confining bed.
+
+c.
+
+detrimental effects: means pollution and any other intervention which harms
+the character or function of waters.
+
+d.
+
+pollution: means any detrimental physical, chemical or biological change in
+the nature of waters.
+
+e.
+
+waste water: means water which has been altered by domestic, industrial,
+commercial, agricultural or other uses, as well as that which flows with such
+water in sewers, and precipitation water flowing off built-up or sealed areas.
+
+f.
+
+polluted waste water: means waste water which may pollute waters into
+which it flows.
+
+g.
+
+farm manure: means liquid manure, stable manure stemming from animal
+husbandry as well as liquids emitted by fodder silos.
+
+h.
+
+flow rate Q347: means the flow rate which, averaged over ten years, is
+reached or exceeded on an average of 347 days per year and which is not
+substantially affected by damming, withdrawal or supply of water.
+
+i.
+
+permanent flow: means a flow rate Q347 which is greater than zero.
+
+k.
+
+residual flow: means the flow rate of a watercourse which remains after one
+or several withdrawals of water.
+
+l.
+
+required water endowment: means the amount of water required to ensure
+the maintenance of a particular residual flow after withdrawal of water.
+
+m.5 rehabilitation: means the re-establishment by means of civil engineering of
+the natural functions of channelled, straightened, covered or culverted surface waters.
 
 4
+5
 
 2
 
-means water bodies and their beds including the
-bottoms and banks, together with the fauna and flora
-living there.
-means groundwater (including spring water), aquifer,
-lower and upper confining bed.
-means pollution and any other intervention which
-harms the character or function of waters.
-means any detrimental physical, chemical or biological change in the nature of waters.
-means water which has been altered by domestic,
-industrial, commercial, agricultural or other uses, as
-well as that which flows with such water in sewers,
-and precipitation water flowing off built-up or sealed
-areas.
-means waste water which may pollute waters into
-which it flows.
-means liquid manure, stable manure stemming from
-animal husbandry as well as liquids emitted by
-fodder silos.
-means the flow rate which, averaged over ten years,
-is reached or exceeded on an average of 347 days per
-year and which is not substantially affected by damming, withdrawal or supply of water.
-means a flow rate Q347 which is greater than zero.
-means the flow rate of a watercourse which remains
-after one or several withdrawals of water.
-means the amount of water required to ensure the
-maintenance of a particular residual flow after withdrawal of water.
-
 Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
-
-814.20
+(AS 1997 2243; BBl 1996 IV 1217).
+Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
+2011 (AS 2010 4285; BBl 2008 8043 8079).
 
 Waters Protection Act
 
-m.5
-
-rehabilitation:
-
 Art. 5
 
-means the re-establishment by means of civil engineering of the natural functions of channelled,
-straightened, covered or culverted surface waters.
+814.20
 
 Exemptions for reasons of national defence or emergencies
 
@@ -196,6 +210,7 @@ Disposal of waste water
 
 body of water with the authorisation of the cantonal authority.
 2 Non-polluted waste water must be discharged by infiltration according to the
+
 instructions of the cantonal authority. If local conditions do not permit this, such
 non-polluted water may be discharged into surface waters; in this case retention
 measures must be taken if possible so as to ensure a steady discharge in the event of
@@ -205,20 +220,23 @@ approved by the canton requires the consent of the cantonal authority.6
 
 drainage plans.7
 Art. 88
-5
-6
+Art. 9
 
+Federal Council regulations on the discharge and infiltration of
+substances
+
+1 The Federal Council shall specify the water quality requirements for surface and
+underground waters.
+
+6
 7
 8
 
-Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
-2011 (AS 2010 4285; BBl 2008 8043 8079).
-Amended by No I 3 of the Federal Act of 21 Dec 2007 on the Abolition and Simplification of Licensing Procedures, in force since 1 June 2008
-(AS 2008 2265 2268; BBl 2007 315).
+Amended by No I 3 of the Federal Act of 21 Dec 2007 on the Abolition and Simplification of Licensing Procedures, in force since 1 June 2008 (AS 2008 2265; BBl 2007 315).
 Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
-Repealed by Annex No 2 of the Federal Act of 21 Dec. 1995 (AS 1997 1155;
-BBl 1993 II 1445).
+(AS 1997 2243; BBl 1996 IV 1217).
+Repealed by Annex No 2 of the Federal Act of 21 Dec. 1995, with effect from 1 July
+1997 (AS 1997 1155; BBl 1993 II 1445).
 
 3
 
@@ -226,14 +244,6 @@ BBl 1993 II 1445).
 
 Protection of the Ecological Balance
 
-Art. 9
-
-Federal Council regulations on the discharge and infiltration of
-substances
-
-1 The Federal Council shall specify the water quality requirements for surface and
-
-underground waters.
 2 It shall enact regulations on:
 
 a.
@@ -290,11 +300,6 @@ Duty to connect to sewers and to accept polluted waste water
 discharged into such sewers.
 2 The areas served by public sewers shall include:
 
-9
-10
-
-4
-
 a.
 
 building zones;
@@ -304,22 +309,28 @@ b.
 other zones as soon as they are connected to the public sewers (Art. 10 para.
 1, let. b);
 
-Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
-Repealed by No I of the Federal Act of 20 June 1997 (AS 1997 2243; BBl 1996 IV 1217).
-
-Waters Protection Act
-
 c.
-
-814.20
 
 other zones where connection to the public sewers is expedient and reasonable.
 
 3 The person responsible for the sewers is obliged to accept waste water and convey
 
 it to the appropriate central waste water treatment plant.
+9
+10
+
+4
+
+Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+Repealed by No I of the Federal Act of 20 June 1997, with effect from 1 Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+
+Waters Protection Act
+
 Art. 12
+
+814.20
 
 Special cases in areas covered by public sewers
 
@@ -327,14 +338,12 @@ Special cases in areas covered by public sewers
 
 for discharge into the drainage system must subject such waste water to pretreatment. Such pre-treatment shall be regulated by the cantons.
 2 The cantonal authorities shall decide on the appropriate way to dispose of waste
-
 water which is not suited for treatment by a central water treatment plant.
 3 Non-polluted waste water with permanent flow shall not be passed through a
-
 central waste water treatment plant either directly or indirectly. The cantonal authorities may authorise exceptions to this rule.
 4 In a farm comprising a substantial stock of cattle or pigs, domestic waste water
-may be used agriculturally together with the liquid manure (Art. 14) provided that:
 
+may be used agriculturally together with the liquid manure (Art. 14) provided that:
 a.
 
 residential or industrial buildings and their adjoining land are situated in an
@@ -371,6 +380,15 @@ compatible way and according to the state-of-the-art.
 
 However, the cantonal authorities may require a higher storage capacity for establishments situated in mountain areas or in areas with unfavourable climatic or special crop growing conditions. Lower storage capacities may also be authorised for
 buildings which are occupied by livestock for only short periods of time.
+4 A maximum of three livestock units of manure may be spread on 1 ha of agricul-
+
+tural land. If part of the farm manure is used outside the normal local farming area,
+the number of animals kept must be such that at least half the manure produced by
+the farm may be used on the agricultural land owned or leased.11
+11
+
+Amended by Annex No 6 of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
+(AS 2013 3463 3863; BBl 2012 2075).
 
 5
 
@@ -378,9 +396,6 @@ buildings which are occupied by livestock for only short periods of time.
 
 Protection of the Ecological Balance
 
-4 A maximum of three livestock units of manure may be spread on 1 ha of agricultural land. If part of the farm manure is used outside the normal local farming area,
-the number of animals kept must be such that at least half the manure produced by
-the farm may be used on the agricultural land owned or leased.11
 5 Farms that provide manure must record each delivery in the information system in
 
 accordance with Article 165f of the Agriculture Act of 29 April 199812.13
@@ -421,7 +436,6 @@ inspection of installations
 
 The Federal Council shall lay down the requirements for:
 
-11
 12
 13
 14
@@ -445,23 +459,21 @@ d.
 
 the inspection of installations and equipment;
 
-Amended by Annex No 6 of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
-(AS 2013 3463 3863; BBl 2012 2075).
+e.
+
+the use of waste water issuing from the processing of farm manure.
+
 SR 910.1
 Amended by Annex No 6 of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 Amended by No I of the Federal Act of 24 March 2006, in force since 1 Jan. 2007
-(AS 2006 4287 4288; BBl 2005 937).
+(AS 2006 4287; BBl 2005 937).
 Amended by Annex No 6 of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
 
 Waters Protection Act
 
-e.
-
 814.20
-
-the use of waste water issuing from the processing of farm manure.
 
 Section 3:
 Technical Waste Water Requirements for the Granting
@@ -519,7 +531,7 @@ if they may pose a risk to the waters.16
 16
 
 Amended by No I of the Federal Act of 24 March 2006, in force since 1 Jan. 2007
-(AS 2006 4287 4288; BBl 2005 937).
+(AS 2006 4287; BBl 2005 937).
 
 7
 
@@ -592,7 +604,7 @@ correspond to the state of the art and document the results of the test.
 8
 
 Amended by No I of the Federal Act of 24 March 2006, in force since 1 Jan. 2007
-(AS 2006 4287 4288; BBl 2005 937).
+(AS 2006 4287; BBl 2005 937).
 
 Waters Protection Act
 
@@ -651,9 +663,9 @@ ensure that additional measures shall be applied to the body of water itself.
 19
 
 Repealed by No I of the Federal Act of 24 March 2006, with effect from 1 Jan. 2007
-(AS 2006 4287 4288; BBl 2005 937).
+(AS 2006 4287; BBl 2005 937).
 Repealed by No I of the Federal Act of 24 March 2006, with effect from 1 Jan. 2007
-(AS 2006 4287 4288; BBl 2005 937).
+(AS 2006 4287; BBl 2005 937).
 
 9
 
@@ -953,7 +965,7 @@ b.
 
 it is necessary for the provision of navigable passage or for the use of hydropower in the public interest;
 
-bbis.27 it is necessary for the constuction of a landfill that can only be constructed
+bbis.27 it is necessary for the construction of a landfill that can only be constructed
 at the planned location and in which only unpolluted excavation material,
 quarried material or spoil is deposited;
 22
@@ -963,8 +975,8 @@ quarried material or spoil is deposited;
 26
 27
 
-Originally Art. 37. Amended by No I of the Federal Act of 11 Dec. 2009 (Restoration), in
-force since 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+Amended by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
+2011 (AS 2010 4285; BBl 2008 8043 8079).
 Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 700
@@ -1340,15 +1352,16 @@ agencies concerned shall participate in the enforcement procedures in accordance
 18
 
 Amended by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
+(AS 1997 2243; BBl 1996 IV 1217).
 Repealed by Art. 12 No 3 of the Consultation Procedure Act of 18 March 2005, with
-effect from 1 Sept. 2005 (SR 172.061).
-Amended by No I 15 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000
-(AS 1999 3071 3124; BBl 1998 2591).
+effect from 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
+Amended by No I 15 of the Federal Act of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071;
+BBl 1998 2591).
 The name of this administrative unit was changed in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
+Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 Expression in accordance with Annex No 5 of the Gene Technology Act of 21 March
-2003, in force since 1 Jan. 2004 (SR 814.91). This amendment has been taken into account throughout the text.
+2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391). This amendment has
+been taken into account throughout the text.
 
 Waters Protection Act
 
@@ -1443,8 +1456,8 @@ Art. 53
 Enforcement measures
 
 The authorities may implement the measures enacted by them by means of enforcement orders. Insofar as cantonal law either contains no regulations or does not
-contain stricter regulations, Article 41 of the Administrative Procedure Act41 applies
-to cantonal procedures.
+contain stricter regulations, Article 41 of the Administrative Procedure Act of 20
+December 196841 applies to cantonal procedures.
 Art. 54
 
 Costs of safety and remedial measures
@@ -1559,6 +1572,9 @@ Protection of the Ecological Balance
 
 Chapter 3:42 Financing
 Art. 60a
+
+Cantonal waste water charges43
+
 1 The cantons shall ensure that the costs of the construction, operation, maintenance,
 
 improvement and replacement of waste water treatment plants that serve the public
@@ -1586,16 +1602,59 @@ optimisation.
 2 If imposing cost-covering charges that comply with the polluter pays principle
 
 jeopardises the environmentally compatible disposal of waste water, disposal may be
-financed differently to the extent required .
+financed differently to the extent required.
 3 The persons responsible for the waste water treatment plants must form the re-
 
 quired financial reserves.
 4 The principles for calculating the charges shall be made public.
 
-Chapter 4:43 Incentives
-Art. 6144
+Art. 60b44
 
-Waste water treatment plants
+Federal waste water charge
+
+1 The Confederation shall collect from the persons responsible for central waste
+
+water treatment plants a charge to finance the payment for measures to remove
+organic trace substances in accordance with Article 61a, including the Confederation’s implementation costs.
+2 Persons
+
+responsible for central waste water treatment plants who have taken
+measures under Article 61a and submitted the related final account for the investment made by 30 September in any calendar year are exempted from paying the
+charge from the following calendar year onwards.
+
+3 The level of the charge is based on the number of residents connected to the waste
+
+water treatment plant. The annual charge rate amounts to a maximum of 9 francs per
+resident.
+4 The Federal Council shall determine the charge rate based on the anticipated costs
+
+and regulate the procedure for collecting the charge. The charge shall cease to apply
+by 31 December 2040 at the latest.
+42
+43
+44
+
+22
+
+Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
+(AS 1997 2243; BBl 1996 IV 1217).
+Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Jan. 2016
+(AS 2014 3327; BBl 2013 5549).
+Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Jan. 2016
+(AS 2014 3327; BBl 2013 5549).
+
+Waters Protection Act
+
+814.20
+
+5 The persons responsible for the plants shall pass on the charge to the persons
+
+responsible for producing the waste water.
+
+Chapter 4:45 Incentives
+Art. 6146
+
+Nitrogen removal in waste water treatment plants47
 
 1 Within the limits of the approved credits and on the basis of programme agree-
 
@@ -1614,24 +1673,52 @@ sewers that are constructed instead of installations and equipment in accordance
 2 The level of the compensatory payments is determined by the volume of nitrogen
 
 that is removed by means of the measures mentioned in paragraph 1.
-42
-43
-44
+Art. 61a48
 
-22
+Removal of organic trace substances in waste water plants
 
-Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
+1 Within the limits of the approved credits and the available resources, the Confeder-
+
+ation shall grant the cantons global compensatory payments for the construction and
+procurement of:
+a.
+
+installations and equipment for removing organic trace substances at central
+waste water treatment plants where they are required to comply with the
+regulations on discharging waste water into bodies of water;
+
+b.
+
+sewers that are constructed instead of installations and equipment in accordance with letter a.
+
+2 The compensatory payments are made if the construction or procurement of the
+
+installations, equipment or sewers was begun after 1 January 2012 and within 20
+years of the entry into force of the amendment to this Act of 21 March 2014.
+3 The payments amount to 75 per cent of the attributable costs.
+
+45
+46
+
+47
+48
+
 Originally Chap. 3.
 Amended by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Amended by No I of the Federal Act of 21 March 2014, in force since 1 Jan. 2016
+(AS 2014 3327; BBl 2013 5549).
+Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Jan. 2016
+(AS 2014 3327; BBl 2013 5549).
 
-Waters Protection Act
-
-Art. 6245
+23
 
 814.20
+
+Protection of the Ecological Balance
+
+Art. 6249
 
 Waste disposal installations
 
@@ -1664,17 +1751,17 @@ the new first instance decision is taken before 1 November 2005; and
 
 d.
 
-construction is begun before 1 November 2006.46
+construction is begun before 1 November 2006.50
 
-3 …47
+3 …51
 4 The compensatory payments shall amount to:
 
 a.
 
 25 per cent of the attributable costs for installations and equipment in accordance with paragraphs 1 and 2;
 
-b.48 …
-Art. 62a49
+b.52 …
+Art. 62a53
 
 Measures in agriculture
 
@@ -1684,32 +1771,33 @@ tory payments for measures in agriculture to prevent washing away or leaching of
 substances if:
 a.
 
-45
-
-46
-47
-48
 49
+
+50
+51
+52
+53
+
+24
 
 the measures are necessary to fulfil the requirements relating to water quality
 of surface and underground waters;
 
 Amended by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217). See also the Final Provision on this Amendment at the end of this text.
+(AS 1997 2243; BBl 1996 IV 1217). See also the Final Provision on this Amendment at
+the end of this text.
 Inserted by No I of the Federal Act of 8 Oct. 2004, in force since 1 Oct. 2006
-(AS 2006 3859 3860; BBl 2003 8025 8043).
+(AS 2006 3859; BBl 2003 8025 8043).
 Repealed by No II 33 of the Federal Act of 20 March 2008 on the Formal Revision of
 Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Repealed by No II 33 of the Federal Act of 20 March 2008 on the Formal Revision of
 Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Inserted by Annex No 6 of the Agriculture Act of 29 April 1998, in force since. 1 Jan.
-1999 (SR 910.1).
+1999 (AS 1998 3033; BBl 1996 IV 1).
 
-23
+Waters Protection Act
 
 814.20
-
-Protection of the Ecological Balance
 
 b.
 
@@ -1723,8 +1811,8 @@ the measures are not economically viable.
 
 the substances that are to be prevented from washing away or leaching, and by the
 costs of the measures that are not covered by contributions under the Agriculture Act
-of 29 April 199850 or the Federal Act of 1 July 196651 on Nature and Cultural Heritage.52
-3 …53
+of 29 April 199854 or the Federal Act of 1 July 196655 on Nature and Cultural Heritage.56
+3 …57
 4 The
 
 Federal Office for Agriculture shall grant the compensatory payments as
@@ -1732,9 +1820,8 @@ global contributions on the basis of programme agreements entered into with the
 cantons for each area in which the measures are required. In order to assess whether
 the programmes guarantee the required protection of waters, it shall consult the
 Federal Office for the Environment. The cantons shall allocate the compensatory
-payments to the individuals entitled.54
-
-Art. 62b55
+payments to the individuals entitled.58
+Art. 62b59
 
 Rehabilitation of waters
 
@@ -1754,42 +1841,42 @@ the effectiveness of the measures.
 responsible for it is obliged to dismantle it.
 5 The managers of the space provided for waters shall be granted compensatory
 
-payments in accordance with the Agriculture Act of 29 April 199856 for the exten-
-
-50
-51
-52
-
-53
+payments in accordance with the Agriculture Act of 29 April 199860 for the exten-
 
 54
-
 55
 56
 
-24
+57
+
+58
+
+59
+60
 
 SR 910.1
 SR 451
 Amended by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Repealed by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-with effect from 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+with effect from 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Amended by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 910.1
 
-Waters Protection Act
+25
 
 814.20
 
+Protection of the Ecological Balance
+
 sive use of their lands. The agriculture budget as well as the related spending ceilings shall be increased for this purpose.
-Art. 62c57
+Art. 62c61
 
 Planning the remediation of hydropeaking and of the bed load
 budget
@@ -1800,7 +1887,7 @@ compensatory payments for planning in accordance with Article 83b, provided the
 plans are submitted to the Confederation by 31 December 2014.
 2 The compensatory payments shall amount to 35 per cent of the attributable costs.
 
-Art. 6358
+Art. 6362
 
 General requirements for the granting of compensatory payments
 
@@ -1814,7 +1901,7 @@ Provision of fundamentals, training and information
 1 Within the limits of the approved credits, the Confederation may grant the cantons
 
 compensatory payments for ascertaining the causes of inadequate water quality in an
-important body of water with a view to remedial measures.59
+important body of water with a view to remedial measures.63
 2 It may provide financial assistance for the training of specialists and for the provi-
 
 sion of information to the public.
@@ -1828,53 +1915,54 @@ the inventories are prepared according to federal guidelines; and
 
 b.
 
-the applications are submitted before 1 November 2010.60
+the applications are submitted before 1 November 2010.64
 
-4 The federal payments shall not exceed 40 per cent of the costs.61
-
-57
-58
-59
-
-60
+4 The federal payments shall not exceed 40 per cent of the costs.65
 
 61
+62
+63
+
+64
+
+65
+
+26
 
 Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since
 1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
 Amended by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
+(AS 1997 2243; BBl 1996 IV 1217).
 Amended by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Amended by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Amended by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
+(AS 1997 2243; BBl 1996 IV 1217).
 
-25
+Waters Protection Act
+
+Art. 64a66
 
 814.20
-Art. 64a62
-
-Protection of the Ecological Balance
 
 Risk guarantee
 
 The Confederation may provide a risk guarantee in respect of promising new installations and equipment. This may not exceed 60 per cent of the attributable costs.
-Art. 6563
+Art. 6567
 
 Financing
 
 1 The Federal Assembly shall approve by a simple federal decree a temporary credit
 
-facility to ensure the payment of contributions.64
+facility to ensure the payment of contributions.68
 2 It shall approve by simple federal decree for successive four year periods the
 
 resources for the payment of compensatory payments that have been guaranteed in
 principle in application of Article 13 paragraph 6 of the Subsidies Act of 5 October
-199065.
+199069.
 3 It shall approve by means of a multi-year guarantee credit the maximum amount
 for risk guarantee provided by the Confederation under Article 64a.
 
@@ -1887,14 +1975,14 @@ Reclaiming payments
 tion or piece of equipment is used for a purpose other than that intended.
 2 The right to bring federal claims expires five years after their establishment.
 
-Chapter 5:66 Procedure
-Art. 6767
+Chapter 5:70 Procedure
+Art. 6771
 
 Administration of justice
 
 The appeal procedure is governed by the general provisions on the administration of
 federal justice.
-Art. 67a68
+Art. 67a72
 
 Public authority appeal
 
@@ -1902,39 +1990,39 @@ Public authority appeal
 
 under federal and cantonal law in respect of decisions of the cantonal authorities in
 application of this Act and its implementing provisions.
-62
-63
-64
-
-65
 66
 67
 68
 
-26
+69
+70
+71
+72
 
 Inserted by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
+(AS 1997 2243; BBl 1996 IV 1217).
 Amended by No I of the Federal Act of 20 June 1997, in force since 1 Nov. 1997
-(AS 1997 2243 2248; BBl 1996 IV 1217).
+(AS 1997 2243; BBl 1996 IV 1217).
 Amended by No II 23 of the Federal Act of 6 Oct. 2006 on the New System of Financial
 Equalisation and Division of Tasks between the Confederation and the Cantons (NFEA),
-in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+in force since 1 Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 SR 616.1
 Originally Chap. 4.
 Amended by Annex No 92 of the Administrative Court Act of 17 June 2005, in force
-since 1 Jan. 2007 (SR 173.32).
+since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Inserted by No I 15 of the Federal Act of 18 June 1999 on the Coordination and
 Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071
 3124; BBl 1998 2591).
 
-Waters Protection Act
+27
 
 814.20
 
-2 …69
+Protection of the Ecological Balance
 
-Art. 6870
+2 …73
+
+Art. 6874
 
 Land consolidation, compulsory purchase and possession
 
@@ -1946,7 +2034,7 @@ compulsory purchase procedure. They may delegate this power to third parties.
 2 The compulsory purchase procedure shall only be applied if efforts to secure a
 
 private acquisition or for land consolidation are unsuccessful.
-3 The cantons may declare the Federal Act of 20 June 193071 on Compulsory Pur-
+3 The cantons may declare the Federal Act of 20 June 193075 on Compulsory Pur-
 
 chase to be applicable in their implementing regulations; they shall specify that:
 a.
@@ -1964,47 +2052,47 @@ the compulsory purchase precisely.
 compulsory purchase applies. The Federal Department of the Environment,
 Transport, Energy and Communications shall decide on compulsory purchase matters.
 5 The surfaces in the space provided for waters that are exploited shall wherever
-possible remain in the possession of the farmers. They are deemed to be areas reserved for promoting biodiversity.72
+possible remain in the possession of the farmers. They are deemed to be areas reserved for promoting biodiversity.76
 
-Title 4:73
+Title 4:
 
 …
 
-Art. 69
+Art. 6977
 
-69
-70
-71
-72
 73
+74
+75
+76
+77
+
+28
 
 Repealed by Annex No 92 of the Administrative Court Act of 17 June 2005, with effect
-from 1 Jan. 2007 (SR 173.32).
+from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Amended by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
 2011 (AS 2010 4285; BBl 2008 8043 8079).
 SR 711
 Amended by Annex No 6 of the Federal Act of 22 March 2013, in force since 1 Jan. 2014
 (AS 2013 3463 3863; BBl 2012 2075).
-Repealed by Annex No 2 of the Federal Act of 21 Dec. 1995 (AS 1997 1155;
-BBl 1993 II 1445).
+Repealed by Annex No 2 of the Federal Act of 21 Dec. 1995, with effect from 1 July
+1997 (AS 1997 1155; BBl 1993 II 1445).
 
-27
-
-814.20
-
-Protection of the Ecological Balance
+Waters Protection Act
 
 Title 5:
 
-Criminal Provisions74
+Criminal Provisions
 
 Art. 70
 
 Misdemeanours
 
+814.20
+
 1 The penalty shall be a custodial sentence of up to three years or a monetary penalty
 
-for any person who wilfully:75
+for any person who wilfully:78
 a.
 
 unlawfully discharges into waters substances which may pollute water directly or indirectly, allows them to infiltrate or stores or spreads them outside waters in such a way as to create a water pollution risk (Art. 6);
@@ -2023,8 +2111,8 @@ point of withdrawal (Art. 35);
 
 d.
 
-unlawfully artificially reinforces or unlawfully corrects watercourses (Art.
-37)
+unlawfully artificially reinforces or unlawfully corrects watercourses
+(Art. 37)
 
 e.
 
@@ -2043,20 +2131,12 @@ such a permit (Art. 44);
 
 2 In cases of negligence, the offender shall be liable to a monetary penalty of up to
 
-180 daily penalty units.76
+180 daily penalty units.79
 Art. 71
 
 Contraventions
 
-1 The penalty shall be a fine of up to 20,000 francs for any person who wilfully:77
-
-74
-
-75
-76
-77
-
-28
+1 The penalty shall be a fine of up to 20,000 francs for any person who wilfully:80
 
 a.
 
@@ -2067,9 +2147,12 @@ b.
 contravenes an individual order that is communicated to him and includes a
 specific reference to the penalties mentioned in this Article.
 
-From 1 Jan. 2007 the penalties and time limits must be interpreted and recalculated in
-application of Art. 333 para. 2-6 of the Criminal Code (SR 311.0) in the version contained
-in the Federal Act of 13 Dec. 2002 (AS 2006 3459).
+2 In cases of negligence, the penalty shall be a fine.
+3 Aiding and abetting is also an offence.
+78
+79
+80
+
 Amended by No II 2 of the Federal Act of 19 March 2010, in force since 1 Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
 Amended by No II 2 of the Federal Act of 19 March 2010, in force since 1 Aug. 2010
@@ -2077,27 +2160,27 @@ Amended by No II 2 of the Federal Act of 19 March 2010, in force since 1 Aug. 20
 Amended by No II 2 of the Federal Act of 19 March 2010, in force since 1 Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
 
-Waters Protection Act
+29
 
 814.20
 
-2 In cases of negligence, the penalty shall be a fine.
-3 Aiding and abetting is also an offence.
-4 …78
+Protection of the Ecological Balance
+
+4 …81
 
 Art. 72
 
 Application of the Criminal Code
 
 Where a violation of this Act also constitutes an offence under Article 234 of the
-Swiss Criminal Code79, only the latter provision applies. In all other cases, the
+Swiss Criminal Code82, only the latter provision applies. In all other cases, the
 criminal provisions of this Act apply concomitantly with those of the Criminal
 Code.
 Art. 73
 
 Application of administrative criminal law
 
-Articles 6 and 7 of the Federal Act of 22 March 197480 on Administrative Criminal
+Articles 6 and 7 of the Federal Act of 22 March 197483 on Administrative Criminal
 Law shall apply by analogy to offences under this Act.
 
 Title 6:
@@ -2110,48 +2193,50 @@ Art. 74
 
 Repeal of the Waters Protection Act
 
-The Federal Act of 8 October 197181 on the Protection of Waters against Pollution
+The Federal Act of 8 October 197184 on the Protection of Waters against Pollution
 (the Waters Protection Act) is repealed.
 Art. 75
 
 Amendments to federal legislation
 
-…82
-
-78
-79
-80
-81
-
-82
-
-Repealed by No II 2 of the Federal Act of 19 March 2010, with effect from 1 Aug. 2010
-(AS 2010 3233; BBl 2009 5435).
-SR 311.0
-SR 313.0
-[AS 1972 950, 1979 1573 Art. 38, 1980 1796, 1982 1961, 1984 1122 Art. 66 No 3,
-1985 660 No I 51, 1991 362 No II 402 857 Annex No 19,
-1992 288 Annex No 32]
-The amendments may be consulted under AS 1992 1860.
-
-29
-
-814.20
-
-Protection of the Ecological Balance
+…85
 
 Chapter 2: Transitional Provisions
 Section 1:
 Disposal of Non-polluted Waste Water, Manure Storage Facilities and
 Flotsam at Dams
-Art. 7683
+Art. 7686
 
 Disposal of non-polluted waste water
 
 The cantons shall ensure that at the latest 15 years after this Act comes into force the
 operation of any water treatment plant is no longer impaired by permanent flows of
 non-polluted waste water (Art. 12 para. 3).
+
+81
+82
+83
+84
+85
+86
+
+30
+
+Repealed by No II 2 of the Federal Act of 19 March 2010, with effect from 1 Aug. 2010
+(AS 2010 3233; BBl 2009 5435).
+SR 311.0
+SR 313.0
+[AS 1972 950, 1979 1573 Art. 38, 1980 1796, 1982 1961, 1984 1122 Art. 66 No 3,
+1985 660 No I 51, 1991 362 No II 402 857 Annex No 19, 1992 288 Annex No 32]
+The amendments may be consulted under AS 1992 1860.
+The correction of 8 Sept. 2015 made by the Federal Assembly Drafting Committee
+concerns only the French text (AS 2015 3021).
+
+Waters Protection Act
+
 Art. 77
+
+814.20
 
 Manure storage facilities
 
@@ -2159,7 +2244,7 @@ The cantonal authorities shall lay down the transitional period for the adjustme
 manure storage facility capacities according to the urgency of individual cases. They
 shall ensure that at the latest 15 years after the entry into force of this Act all such
 storage facilities are improved.
-Art. 78 and 7984
+Art. 78 and 7987
 
 Section 2:
 
@@ -2180,38 +2265,19 @@ concern watercourses situated in landscapes or including habitats which are list
 national or cantonal inventories, or in cases where overriding public interests require
 it. The procedures for ascertaining whether compensation must be paid and for
 fixing their amount shall be based on the procedures contained in the Compulsory
-Purchase Act of 20 June 193085.
+Purchase Act of 20 June 193088.
 3 If small hydro-electric power plants or other installations on waters of historic
 
 value are affected by the order for more extensive remediation measures in areas
-listed in inventories in terms of paragraph 2, the authority shall weigh up the interests of the protection of cultural heritage versus that of the listed areas.86
-83
-84
-85
-86
-
-30
-
-The correction of 8 Sept. 2015 made by the Federal Assembly Drafting Committee
-concerns only the French text (AS 2015 3021).
-Repealed by No II 33 of the Federal Act of 20 March 2008 on the Formal Revision of
-Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-SR 711
-Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
-2011 (AS 2010 4285; BBl 2008 8043 8079).
-
-Waters Protection Act
-
+listed in inventories in terms of paragraph 2, the authority shall weigh up the interests of the protection of cultural heritage versus that of the listed areas.89
 Art. 81
-
-814.20
 
 Transitional periods for remediation
 
 1 The authorities shall lay down the latest date for the completion of remediation
 
 measures according to the urgency of individual cases.
-2 They shall ensure that remediation is completed by the end of 2012 at the latest .87
+2 They shall ensure that remediation is completed by the end of 2012 at the latest.90
 
 Art. 82
 
@@ -2221,8 +2287,25 @@ Basic principles of remediation
 
 Article 29, which shall contain information on:
 a.
+87
+88
+89
+90
 
 the amount of water withdrawn;
+Repealed by No II 33 of the Federal Act of 20 March 2008 on the Formal Revision of
+Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+SR 711
+Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since 1 Jan.
+2011 (AS 2010 4285; BBl 2008 8043 8079).
+Amended by No I 11 of the Federal Act of 19 Dec. 2003 on the 2003 Budget Relief
+Programme, in force since 1 Jan. 2005 (AS 2004 1633; BBl 2003 5615).
+
+31
+
+814.20
+
+Protection of the Ecological Balance
 
 b.
 
@@ -2237,12 +2320,13 @@ d.
 the legal situation.
 
 2 They shall evaluate the water withdrawals listed in the inventory and adjudicate
+
 whether and to what extent remediation is necessary. Their findings shall take the
 form of a report. As far as possible this shall include the time-spans over which
 remediation must be completed.
 3 They shall present their inventories to the federal authority within two years and
-their report within five years after this Act comes into force.
 
+their report within five years after this Act comes into force.
 Art. 83
 
 Water withdrawals in accordance with licences already granted
@@ -2256,28 +2340,15 @@ require compensation. No right of compensation shall exist in respect of measure
 taken under Article 31 of this Act in cases where licenses were granted after June 1,
 1987.
 2 In cases where overriding public interests require more extensive protection, the
-
 authorities shall require all necessary measures to be taken in accordance with this
 Act. The procedures for ascertaining whether compensation must be paid and fixing
 their amount shall be based on the procedures contained in the Compulsory Purchase
-Act of 20 June 193088.
+Act of 20 June 193091.
 3 The authorities shall require such measures to be taken at the latest before the
+
 commencement of the building work for the water withdrawal installation in question.
 
-87
-88
-
-Amended by No I 11 of the Federal Act of 19 Dec. 2003 on the 2003 Budget Relief
-Programme, in force since 1 Jan. 2005 (AS 2004 1633 1647; BBl 2003 5615).
-SR 711
-
-31
-
-814.20
-
-Protection of the Ecological Balance
-
-Section 2bis:89 Hydropeaking and Bed Load Budget
+Section 2bis:92 Hydropeaking and Bed Load Budget
 Art. 83a
 
 Remediation measures
@@ -2292,25 +2363,29 @@ Planning and reporting
 1 The cantons shall plan the measures in accordance with Article 83a and specify the
 
 deadlines for their implementation. The planning also includes the measures that
+
+91
+92
+
+32
+
+SR 711
+Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since
+1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+
+814.20
+
+Waters Protection Act
+
 must be implemented by persons responsible for hydropower plants in accordance
-with Article 10 of the Federal Act of 21 June 199190 on Fishing.
+with Article 10 of the Federal Act of 21 June 199193 on Fishing.
 2 The cantons shall submit the plans to the Confederation by 31 December 2014.
 3 They shall report to the Confederation every four years on the measures that have
 
 been implemented.
 
-Section 3:
-
-Compensatory Payments
-
-Art. 84
-1 Applications for compensatory payments in respect of installations and equipment
-
-whose construction began before this Act comes into force shall be decided on in
-accordance with the previous law. The compensatory payment shall be calculated
-according to the financial resources of the canton at the time of the decision to make
-the payment.
-2 …91
+Section 3: …
+Art. 8494
 
 Chapter 3:
 
@@ -2319,31 +2394,14 @@ Referendum and Commencement
 Art. 85
 1This Act is subject to optional referendum.
 2The Federal Council shall determine the commencement date.
-92
+95
 
 Commencement date: 1 November 1992
 
-89
-90
-91
-92
-
-32
-
-Inserted by No I of the Federal Act of 11 Dec. 2009 (Restoration), in force since
-1 Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
-SR 923.0
-Repealed by No I of the Federal Act of 20 June 1997 (AS 1997 2243; BBl 1996 IV 1217).
-Federal Council Decree of 5 Oct. 1992 (AS 1992 1887; BBl 1992 V 451).
-
-Waters Protection Act
-
-814.20
-
-Final Provision of the Amendment of 20 June 199793
+Final Provision of the Amendment of 20 June 199796
 1 Applications for compensatory payments under Article 61 paragraph 2 letters a, b,
 
-c, e and f of the Waters Protection Act in its version of 24 January 199194 shall be
+c, e and f of the Waters Protection Act in its version of 24 January 199197 shall be
 assessed according to this law if they were submitted before 1 January 1995. The
 condition contained therein to the effect that construction work must be started
 within five years of the Act coming into force is replaced by the condition that the
@@ -2351,7 +2409,7 @@ decision in the first instance on the construction of the installation must be t
 before 1 November 1997.
 2 Applications for compensatory payments under Article 61 paragraph 1 letter c of
 
-the Waters Protection Act in its version of 18 March 199495 shall be assessed according to this law if they are submitted before 1 November 2002 and these
+the Waters Protection Act in its version of 18 March 199498 shall be assessed according to this law if they are submitted before 1 November 2002 and these
 measures are taken and brought to account before that date.
 3 Applications
 
@@ -2362,7 +2420,14 @@ amendment comes into force shall be assessed according to the new law.
 93
 94
 95
+96
+97
+98
 
+SR 923.0
+Repealed by No I of the Federal Act of 21 March 2014, with effect from 1 Jan. 2016
+(AS 2014 3327; BBl 2013 5549).
+Federal Council Decree of 5 Oct. 1992.
 AS 1997 2243; BBl 1996 IV 1217
 AS 1992 1860
 AS 1994 1634
