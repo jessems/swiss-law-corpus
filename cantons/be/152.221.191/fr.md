@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/126676/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/126682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des travaux publics, des
 transports et de l'énergie (Ordonnance d'organisation TTE, OO TTE)
-du 18.10.1995 (état au 01.01.2015)
+du 18.10.1995 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 33 et 50, lettre b de la loi du 20 juin 1995 sur
@@ -110,6 +110,7 @@ Commission des mines,
 d
 Commission technique de l'énergie,
 e* …
+e1 * Commission de géoinformation,
 f * Commission de nomenclature.
 2
 Le Conseil-exécutif et la Direction des travaux publics, des transports et de
@@ -281,7 +282,7 @@ g*
 h*
 
 exécute les tâches assignées au canton par les législations fédérale et
-cantonale en matière de mensuration;
+cantonale en matière de géoinformation;
 coordonne et accomplit les tâches incombant à la Direction dans le
 domaine du remaniement parcellaire de terrains à bâtir et des
 rectifications des limites;
@@ -295,8 +296,7 @@ exerce la surveillance des mensurations cadastrales.
 conseille, soutient et coordonne les Directions et la Chancellerie d’Etat en
 matière d’informations géographiques et édicte les directives techniques
 requises;
-dirige les organes de coordination interdirectionnels dans le domaine de
-l’information géographique;
+exerce la surveillance du cadastre des conduites;
 
 6
 
@@ -666,8 +666,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -745,6 +745,9 @@ Décision
 29.10.2014
 05.11.2014
 05.11.2014
+11.11.2015
+11.11.2015
+11.11.2015
 
 152.221.191
 Entrée en
@@ -753,6 +756,9 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -764,16 +770,25 @@ Art. 14 al. 1, d
 Annexe 1
 Art. 1 al. 1, m
 Art. 14 al. 1, f
+Art. 3 al. 1, e1
+Art. 9 al. 1, a
+Art. 9 al. 1, h
 
 abrogé
 Contenu modifié
 introduit
 introduit
+introduit
+modifié
+modifié
 
 14-100
 14-100
 14-109
 14-109
+15-95
+15-95
+15-95
 
 12
 
@@ -796,6 +811,7 @@ Art. 2 al. 1, e
 Art. 2 al. 1, g
 Art. 2 al. 1, h
 Art. 3 al. 1, e
+Art. 3 al. 1, e1
 Art. 3 al. 1, f
 Art. 4 al. 4
 Art. 6
@@ -807,7 +823,9 @@ Art. 8
 Art. 9
 Art. 9
 Art. 9 al. 1, a
+Art. 9 al. 1, a
 Art. 9 al. 1, g
+Art. 9 al. 1, h
 Art. 9 al. 1, h
 Art. 9 al. 1, i
 Art. 9 al. 1, k
@@ -822,9 +840,6 @@ Art. 12 al. 1, g
 Art. 12 al. 1, h
 Art. 13
 Art. 14 al. 1, a
-Art. 14 al. 1, c
-Art. 14 al. 1, d
-Art. 14 al. 1, f
 
 18.10.1995
 29.10.2014
@@ -838,6 +853,7 @@ Art. 14 al. 1, f
 29.10.2014
 20.10.2004
 23.01.2013
+11.11.2015
 15.09.2010
 10.11.1999
 02.07.1997
@@ -849,8 +865,10 @@ Art. 14 al. 1, f
 26.01.2005
 26.01.2005
 26.01.2011
+11.11.2015
 26.01.2005
 26.01.2005
+11.11.2015
 15.09.2010
 15.09.2010
 15.09.2010
@@ -864,9 +882,6 @@ Art. 14 al. 1, f
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
-29.10.2014
-05.11.2014
 
 Entrée en
 vigueur
@@ -882,6 +897,7 @@ vigueur
 01.01.2015
 01.01.2005
 01.04.2013
+01.01.2016
 01.01.2011
 01.02.2000
 01.01.1998
@@ -893,8 +909,10 @@ vigueur
 01.04.2005
 01.04.2005
 01.04.2011
+01.01.2016
 01.04.2005
 01.04.2005
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -903,9 +921,6 @@ vigueur
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -929,17 +944,20 @@ modifié
 modifié
 abrogé
 introduit
+introduit
 abrogé
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
 modifié
 titre modifié
 modifié
+modifié
+modifié
 introduit
+modifié
 modifié
 introduit
 introduit
@@ -954,9 +972,6 @@ modifié
 introduit
 modifié
 modifié
-modifié
-abrogé
-introduit
 
 95-96
 14-100
@@ -970,6 +985,7 @@ introduit
 14-100
 04-86
 13-10
+15-95
 10-70
 00-1
 97-54
@@ -981,8 +997,10 @@ introduit
 05-11
 05-11
 05-11
+15-95
 05-11
 05-11
+15-95
 10-70
 10-70
 10-70
@@ -996,9 +1014,6 @@ introduit
 14-100
 14-100
 14-100
-14-100
-14-100
-14-109
 
 13
 
@@ -1008,11 +1023,17 @@ Elément
 
 Décision
 
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 14 al. 1, f
 Art. 15
 Art. 16 al. 1, b
 Art. 16 al. 1, c
 Annexe 1
 
+29.10.2014
+29.10.2014
+05.11.2014
 26.10.2005
 02.07.1997
 29.10.2008
@@ -1020,6 +1041,9 @@ Annexe 1
 
 Entrée en
 vigueur
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2006
 01.01.1998
 01.01.2009
@@ -1030,10 +1054,16 @@ Modification
 Référence ROB
 
 modifié
+abrogé
+introduit
+modifié
 modifié
 modifié
 Contenu modifié
 
+14-100
+14-100
+14-109
 05-129
 97-54
 08-125
