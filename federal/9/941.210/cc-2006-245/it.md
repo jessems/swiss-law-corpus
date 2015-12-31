@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordinanza del 15 febbraio 2006 sugli strumenti di misurazione (OStrM)"
 short: "OStrM"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20151001-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli strumenti di misurazione
 941.210
 
 (OStrM)1
-del 15 febbraio 2006 (Stato 1° ottobre 2015)
+del 15 febbraio 2006 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5, 7 capoverso 2, 8 capoverso 2, 9 capoversi 2 e 3, 11 e
@@ -295,12 +295,19 @@ ziali avviene secondo le procedure di valutazione della conformità di cui all�
 
 procedure di valutazione della conformità secondo l’allegato 2 sono applicabili ai
 rispettivi strumenti di misurazione.
-Art. 12
+Art. 1211
 
 Organismi di valutazione della conformità
 
-Gli organismi di valutazione della conformità devono dimostrare di soddisfare i
-criteri di cui all’allegato 3.
+1 Gli organismi di valutazione della conformità che partecipano a valutazioni della
+
+conformità nel quadro di un trattato internazionale sul reciproco riconoscimento in
+materia di valutazione della conformità devono dimostrare di soddisfare le condizioni di cui all’articolo 25 dell’ordinanza del 17 giugno 199612 sull’accreditamento e
+sulla designazione (OAccD).
+2 Gli organismi di valutazione della conformità che partecipano a valutazioni della
+
+conformità rette esclusivamente dal diritto svizzero devono dimostrare di soddisfare
+le condizioni di cui all’allegato 5 OAccD.
 Art. 13
 
 Dichiarazione di conformità
@@ -314,6 +321,9 @@ eseguite.
 
 inglese.
 3 La dichiarazione di conformità deve contenere almeno le indicazioni seguenti:
+
+11
+12
 
 a.
 
@@ -337,7 +347,16 @@ e.
 
 se del caso, eventuali indicazioni relative a un’utilizzazione particolare;
 
+Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5835).
+RS 946.512
+
+5
+
+941.210
 f.
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 se del caso, il nome e l’indirizzo dell’organismo di valutazione della conformità.
 
@@ -352,12 +371,6 @@ Documentazione tecnica
 1 Per dieci anni a decorrere dalla fabbricazione dello strumento di misurazione, la
 
 persona responsabile dell’immissione sul mercato deve poter fornire, entro un termine adeguato, la documentazione tecnica sufficiente per dimostrare che lo strumento
-5
-
-941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
 adempie i requisiti essenziali. Per le produzioni in serie, il termine decennale decorre
 dalla fabbricazione dell’ultimo esemplare.
 2 La documentazione tecnica deve essere redatta in una lingua ufficiale svizzera o in
@@ -381,7 +394,7 @@ c.
 la documentazione necessaria alla rispettiva procedura di valutazione della
 conformità.
 
-Art. 1511
+Art. 1513
 
 Marcature di conformità
 
@@ -403,6 +416,17 @@ Ammissione di strumenti di misurazione
 1 L’ammissione di uno strumento di misurazione avviene conformemente a una delle
 
 procedure seguenti, disciplinate nell’allegato 5 numero 1:
+13
+
+6
+
+Nuovo testo giusta il n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3083).
+
+Strumenti di misurazione. O
+
+941.210
+
 a.
 
 l’ammissione ordinaria in base a un esame del tipo o a un esame del metodo
@@ -422,19 +446,7 @@ procedure di cui al capoverso 1 sono applicabili.
 3 Per provare l’idoneità di uno strumento di misurazione o se condizioni d’esercizio
 
 particolari lo esigono, il METAS può rilasciare un’ammissione limitata nel tempo.
-
-11
-
-6
-
-Nuovo testo giusta il n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015
-(RU 2015 3083).
-
-Strumenti di misurazione. O
-
 Art. 17
-
-941.210
 
 Verificazione iniziale
 
@@ -470,7 +482,13 @@ deve essere garantita la reciprocità del riconoscimento.
 sulla base di trattati internazionali deve poter presentare al METAS, su richiesta, la
 documentazione tecnica secondo l’allegato 2 cifra II.
 
-Capitolo 3: Controllo successivo12
+7
+
+941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Capitolo 3: Controllo successivo14
 Art. 20
 
 Principio
@@ -484,17 +502,6 @@ Obblighi dell’utilizzatore
 1 L’utilizzatore provvede affinché lo strumento di misurazione da lui utilizzato sia
 
 conforme ai requisiti legali e fa sì che le procedure per il mantenimento della stabilità di misurazione di cui all’articolo 24 siano eseguite.
-12
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
-
-7
-
-941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
 2 L’utilizzatore deve annunciare alle competenti autorità d’esecuzione l’impiego di
 
 un nuovo strumento di misurazione ed essere in grado di fornire loro in ogni
@@ -514,12 +521,12 @@ informare l’utilizzatore sui suoi obblighi secondo l’articolo 21.
 
 Art. 23
 
-Sorveglianza del mercato13
+Sorveglianza del mercato15
 
 1 Nell’ambito della sorveglianza del mercato, gli organi d’esecuzione controllano
 
 che gli strumenti di misurazione immessi sul mercato e messi in servizio conformemente alle procedure di cui al capitolo 2 sezione 3 soddisfino le disposizioni della
-presente ordinanza.14
+presente ordinanza.16
 2 La sorveglianza del mercato avviene mediante campioni scelti a caso o sulla scorta
 di indizi motivati secondo i quali uno strumento di misurazione non corrisponde alle
 prescrizioni.
@@ -532,8 +539,26 @@ Esame della stabilità di misurazione
 
 l’intero periodo d’utilizzazione di uno strumento di misurazione, gli
 organi d’esecuzione competenti secondo l’ordinanza specifica concernente lo strumento ne esaminano periodicamente la stabilità di misurazione. Quest’ultima va
-inoltre sempre esaminata in presenza di indizi secondo i quali risulta che lo strumento di misurazione non soddisfa più i requisiti legali, che i sigilli sono stati danneggiati o che sono state riparate parti rilevanti per la misurazione. Gli strumenti di misurazione devono essere presentati all’esame in stato ineccepibile.
+inoltre sempre esaminata in presenza di indizi secondo i quali risulta che lo strumento di misurazione non soddisfa più i requisiti legali, che i sigilli sono stati danneggia-
 
+14
+15
+16
+
+8
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
+
+Strumenti di misurazione. O
+
+941.210
+
+ti o che sono state riparate parti rilevanti per la misurazione. Gli strumenti di misurazione devono essere presentati all’esame in stato ineccepibile.
 2 Le procedure per il mantenimento della stabilità di misurazione sono disciplinate
 
 nell’allegato 7.
@@ -543,22 +568,7 @@ procedure applicabili a ogni strumento e determinano la frequenza con cui la sta
 4 Il METAS può riconoscere esami esteri per il mantenimento della stabilità di
 
 misurazione.
-
-13
-14
-
-8
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
-
-Strumenti di misurazione. O
-
 Art. 25
-
-941.210
 
 Ispezione generale
 
@@ -591,33 +601,10 @@ sempreché il diritto federale deleghi loro tale competenza.
 3 Il METAS esegue i controlli degli strumenti di misurazione immessi sul mercato,
 
 sempreché tali controlli non siano eseguiti dai Cantoni. Per l’esecuzione di singoli
-controlli può far capo, sotto la propria responsabilità, a servizi terzi.15
+controlli può far capo, sotto la propria responsabilità, a servizi terzi.17
 
-Capitolo 4: Provvedimenti16
-Art. 2717
-Art. 28
-
-Provvedimenti
-
-1 Se nell’ambito della sorveglianza del mercato si constata che uno strumento di
-
-misurazione non soddisfa le disposizioni legali, il METAS informa la persona
-responsabile dell’immissione sul mercato, dandole la possibilità di prendere posizione. Dopo di che, il METAS ordina i provvedimenti opportuni e accorda un termine adeguato per la loro attuazione. Può in particolare vietare un’ulteriore immissione sul mercato dello strumento di misurazione, ordinarne il ritiro, il sequestro o la
-confisca, nonché pubblicare i provvedimenti adottati.18
-2 Il METAS informa:19
-15
-16
 17
-18
-19
 
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
-Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7207).
 
@@ -626,6 +613,19 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 941.210
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Capitolo 4: Provvedimenti18
+Art. 2719
+Art. 28
+
+Provvedimenti
+
+1 Se nell’ambito della sorveglianza del mercato si constata che uno strumento di
+
+misurazione non soddisfa le disposizioni legali, il METAS informa la persona
+responsabile dell’immissione sul mercato, dandole la possibilità di prendere posizione. Dopo di che, il METAS ordina i provvedimenti opportuni e accorda un termine adeguato per la loro attuazione. Può in particolare vietare un’ulteriore immissione sul mercato dello strumento di misurazione, ordinarne il ritiro, il sequestro o la
+confisca, nonché pubblicare i provvedimenti adottati.20
+2 Il METAS informa:21
 
 a.
 
@@ -645,8 +645,8 @@ ordina i provvedimenti atti a ristabilire la conformità alla legge.
 
 generale risulta che uno strumento di misurazione non è conforme alle prescrizioni,
 l’infrazione è punita secondo le disposizioni penali previste agli articoli 20–24
-LMetr, agli articoli 23–30 LOTC e all’articolo 248 del Codice penale20. L’autorità di
-controllo riscuote un emolumento calcolato secondo il tempo impiegato.21
+LMetr, agli articoli 23–30 LOTC e all’articolo 248 del Codice penale22. L’autorità di
+controllo riscuote un emolumento calcolato secondo il tempo impiegato.23
 Art. 29
 
 Modo di procedere in caso di contestazione di risultati
@@ -654,73 +654,79 @@ di misurazione
 
 1 Se un interessato contesta il risultato di una misurazione, il servizio competente per
 
-l’esame della stabilità di misurazione riesamina che le prescrizioni siano state rispettate. Le spese sono a carico della parte soccombente.22
-2 Tale riesame non influisce sul termine per l’esecuzione della procedura di mante-
-
-nimento della stabilità di misurazione.
-
-Capitolo 5: Informazione23
-Art. 3024
-Art. 31
-
-Informazioni da parte del METAS
-
-Il METAS raccoglie informazioni sulle categorie e sui tipi di strumenti di misurazione e le trasmette ai servizi competenti.
-Art. 3225
-
+l’esame della stabilità di misurazione riesamina che le prescrizioni siano state rispettate. Le spese sono a carico della parte soccombente.24
+18
+19
 20
 21
 22
 23
 24
-25
 
 10
 
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
+Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
 RS 311.0
 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7207).
 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7207).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7207).
-Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
-Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
 
 Strumenti di misurazione. O
 
 941.210
 
+2 Tale riesame non influisce sul termine per l’esecuzione della procedura di mante-
+
+nimento della stabilità di misurazione.
+
+Capitolo 5: Informazione25
+Art. 3026
+Art. 31
+
+Informazioni da parte del METAS
+
+Il METAS raccoglie informazioni sulle categorie e sui tipi di strumenti di misurazione e le trasmette ai servizi competenti.
+Art. 3227
+
 Capitolo 6: Disposizioni esecutive e finali
-Art. 3326
+Art. 3328
 
 Dipartimento
 
 Il Dipartimento federale di giustizia e polizia stabilisce i requisiti specifici relativi
 all’immissione sul mercato e all’utilizzazione di strumenti di misurazione.
-Art. 34 e 3527
+Art. 34 e 3529
 Art. 36
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 dicembre 198428 sulle verificazioni è abrogata.
+L’ordinanza del 17 dicembre 198430 sulle verificazioni è abrogata.
 Art. 37
 
 Disposizioni transitorie
 
-Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 198429 sulle verificazioni rimangono in vigore. Sulla base di tali ammissioni, nuovi strumenti di misurazione possono essere immessi sul mercato e sottoposti a verificazione iniziale ancora
+Le ammissioni rilasciate in base all’ordinanza del 17 dicembre 198431 sulle verificazioni rimangono in vigore. Sulla base di tali ammissioni, nuovi strumenti di misurazione possono essere immessi sul mercato e sottoposti a verificazione iniziale ancora
 per 10 anni.
-Art. 38
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 30 ottobre 2006.
-
+25
 26
 27
 28
 29
+30
+31
 
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7207).
+Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
+Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7207).
 Abrogati dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 7207).
@@ -730,10 +736,20 @@ Abrogati dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 20
 11
 
 941.210
+Art. 38
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 130
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 30 ottobre 2006.
+
+12
+
+Strumenti di misurazione. O
+
+941.210
+Allegato 132
 (art. 5 cpv. 1)
 
 Requisiti essenziali degli strumenti di misurazione
@@ -764,15 +780,15 @@ Un dispositivo inteso a riprodurre o a fornire in modo permanente, nel corso del
 impiego, uno o più valori noti di una data grandezza.
 Transazione commerciale di vendita diretta
 Una transazione in cui:
-30
-
-12
+32
 
 Aggiornato dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3083).
 
-Strumenti di misurazione. O
+13
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 –
 
@@ -830,11 +846,13 @@ elettrica e le altre grandezze d’influenza suscettibili di pregiudicarne l’a
 Ambienti climatici
 Salvo disposizioni diverse contenute nelle ordinanze specifiche concernenti
 gli strumenti di misurazione, il fabbricante deve specificare il limite superiore e inferiore di temperatura di ciascuno dei valori indicati nella tabella 1,
-indicare se lo strumento è progettato per l’umidità condensata o per l’umi13
+indicare se lo strumento è progettato per l’umidità condensata o per l’umi-
+
+14
 
 941.210
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+Strumenti di misurazione. O
 
 dità non condensata e precisare l’ubicazione prevista dello strumento, ossia
 in luogo aperto o chiuso.
@@ -870,8 +888,6 @@ b.
 
 1.3.3
 
-14
-
 a.
 
 Gli ambienti meccanici sono suddivisi nelle classi M1–M3 descritte in
@@ -899,9 +915,11 @@ di un veicolo. Tali strumenti devono soddisfare i requisiti della
 classe E2 e i seguenti requisiti aggiuntivi:
 – riduzioni della tensione d’alimentazione causate dall’alimentazione di circuiti di starter dei motori a combustione interna;
 
-Strumenti di misurazione. O
+15
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 –
 
@@ -945,6 +963,8 @@ cui è probabile che si manifesti la grandezza d’influenza.
 
 1.4.2
 
+16
+
 Umidità ambiente
 – A seconda dell’ambiente climatico di funzionamento in cui lo strumento di misurazione è destinato a essere impiegato, possono essere appropriate sia la prova di calore umido stabile (in assenza di condensazione)
 sia la prova di calore umido ciclico (con condensazione).
@@ -952,12 +972,11 @@ sia la prova di calore umido ciclico (con condensazione).
 un’elevata condensazione o in cui la penetrazione di vapore acqueo sia
 accelerata per effetto della respirazione. Qualora l’umidità non condensata costituisca un fattore, è appropriata la prova di calore umido stabile.
 
-15
+Strumenti di misurazione. O
 
-941.210
 2
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+941.210
 
 Riproducibilità
 La determinazione del medesimo misurando in luoghi diversi o da parte di
@@ -1022,11 +1041,11 @@ nel tempo, lo strumento di misurazione deve essere insensibile a fluttuazioni
 di piccola entità del valore del misurando oppure deve reagire in modo
 appropriato.
 
-16
-
-Strumenti di misurazione. O
+17
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 7.5
 
@@ -1095,15 +1114,17 @@ Sullo strumento di misurazione devono essere apposte le seguenti iscrizioni:
 nonché, se del caso:
 – indicazioni sulle condizioni d’impiego;
 – la capacità di misurazione;
-17
+
+18
+
+Strumenti di misurazione. O
+
+–
+–
+–
+–
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
-–
-–
-–
 
 il campo di misurazione;
 la marcatura d’identificazione;
@@ -1111,8 +1132,6 @@ il numero del certificato di esame del tipo o del certificato di esame del
 progetto;
 indicazioni che precisano se i dispositivi supplementari da cui si ottengono risultati metrologici soddisfano o no le disposizioni della presente
 ordinanza sui controlli metrologici legali dopo l’immissione sul mercato.
-
-–
 
 9.2
 
@@ -1157,17 +1176,17 @@ da una scala, accompagnati dall’unità di misura.
 9.7
 
 Le unità di misura impiegate e i rispettivi simboli devono essere conformi
-alle disposizioni dell’ordinanza del 23 novembre 199431 sulle unità.
+alle disposizioni dell’ordinanza del 23 novembre 199433 sulle unità.
 
-31
-
-18
+33
 
 RS 941.202
 
-Strumenti di misurazione. O
+19
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 9.8
 
@@ -1229,11 +1248,11 @@ accompagnato dalle informazioni atte a identificare quella specifica transazione
 – la misurazione non è ripetibile, e
 – lo strumento di misurazione è normalmente destinato a essere impiegato in assenza di una delle parti della transazione.
 
-19
+20
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 11.2
 
@@ -1247,11 +1266,11 @@ Valutazione della conformità
 Uno strumento di misurazione deve essere progettato in modo da consentire
 un’agevole valutazione della conformità ai requisiti della presente ordinanza.
 
-20
+21
 
 941.210
 
-Strumenti di misurazione. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 2
 (art. 11 cpv. 1 e 19 cpv. 2)
@@ -1309,11 +1328,11 @@ misurazione immesso sul mercato. Tuttavia questo requisito può essere
 interpretato come applicabile a un lotto o a un invio, anziché ai singoli strumenti, nei casi in cui un gran numero di strumenti sia fornito a un unico
 utilizzatore.
 
-21
+22
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Mandatario del fabbricante
 7
@@ -1359,8 +1378,6 @@ ordinanza.
 Controlli del prodotto mediante campioni scelti a caso
 5
 
-22
-
 Un organismo di valutazione della conformità scelto dal fabbricante esegue,
 o fa eseguire, a intervalli opportuni da esso stesso determinati, controlli del
 prodotto al fine di verificare la qualità dei controlli interni del prodotto,
@@ -1369,10 +1386,11 @@ misurazione e del quantitativo prodotto. L’organismo di valutazione della
 conformità esamina un campione adeguato dei prodotti finali, da esso stesso
 prelevato prima dell’immissione sul mercato; esegue inoltre le prove appropriate individuate in uno o più documenti di cui all’articolo 7, o prove equivalenti, per controllare la conformità degli strumenti ai pertinenti requisiti
 della presente ordinanza. In assenza di tali documenti, l’organismo di valutazione della conformità decide in merito alle prove appropriate da eseguire.
-
-Strumenti di misurazione. O
+23
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Nei casi in cui un elevato numero di strumenti del campione non risulti
 conforme a un livello qualitativo accettabile, l’organismo di valutazione della conformità prende i provvedimenti appropriati.
@@ -1421,16 +1439,17 @@ L’organismo di valutazione della conformità decide il metodo più appropriato
 a. esame di un esemplare, rappresentativo della produzione considerata,
 dello strumento di misurazione completo;
 
-23
+24
 
-941.210
+Strumenti di misurazione. O
+
 b.
 
 c.
 
 3
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+941.210
 
 esame di esemplari, rappresentativi della produzione considerata, di una
 o più parti essenziali dello strumento di misurazione, più valutazione
@@ -1481,11 +1500,11 @@ Eseguire o far eseguire gli esami e le prove appropriate per controllare se,
 nei casi in cui il fabbricante ha scelto di applicare le soluzioni indicate nei
 documenti di cui all’articolo 7, tali soluzioni sono state applicate correttamente.
 
-24
-
-Strumenti di misurazione. O
+25
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 4.3
 
@@ -1538,11 +1557,11 @@ caratteristiche degli strumenti fabbricati;
 – nel caso di una sottounità, tutte le informazioni necessarie a garantire la
 compatibilità con altre sottounità o con altri strumenti di misurazione.
 
-25
+26
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Il certificato ha una validità di dieci anni a decorrere dalla data di rilascio e
 può essere in seguito rinnovato per periodi della durata di dieci anni
@@ -1591,16 +1610,16 @@ MODULO C
 Dichiarazione di conformità al tipo basata sul controllo di produzione interno
 1
 
-26
-
 La dichiarazione di conformità al tipo basata sul controllo di produzione
 interno è la parte della procedura di valutazione della conformità mediante la
 quale il fabbricante adempie gli obblighi definiti nel presente modulo, e
 garantisce e dichiara che gli strumenti di misurazione in questione sono con-
 
-Strumenti di misurazione. O
+27
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 formi al tipo descritto nel certificato di esame del tipo e soddisfano i pertinenti requisiti della presente ordinanza.
 Fabbricazione
@@ -1642,6 +1661,8 @@ sulle prove del prodotto eseguite da un organismo di valutazione della
 conformità
 1
 
+28
+
 La dichiarazione di conformità al tipo basata sul controllo di produzione
 interno e sulle prove del prodotto eseguite da un organismo di valutazione
 della conformità è la parte della procedura di valutazione della conformità
@@ -1649,11 +1670,10 @@ mediante la quale il fabbricante adempie gli obblighi definiti nel presente
 modulo, e garantisce e dichiara che gli strumenti di misurazione in questione
 sono conformi al tipo descritto nel certificato di esame del tipo e soddisfano
 i pertinenti requisiti della presente ordinanza.
-27
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Fabbricazione
 2
@@ -1702,14 +1722,14 @@ interpretato come applicabile a un lotto o a un invio, anziché ai singoli strum
 Mandatario del fabbricante
 6
 
-28
-
 Gli obblighi spettanti al fabbricante, previsti al numero 5, possono essere
 adempiuti, a nome del fabbricante e sotto la sua responsabilità, dal suo mandatario domiciliato in Svizzera.
 
-Strumenti di misurazione. O
+29
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Se né il fabbricante né il suo mandatario sono domiciliati in Svizzera, gli
 obblighi di cui al numero 5 spettano all’importatore o a qualsiasi altra persona che immette lo strumento sul mercato svizzero.
@@ -1753,13 +1773,18 @@ sistema di gestione della qualità deve consentire un’interpretazione coerente
 dei programmi, degli schemi, dei manuali e dei rapporti riguardanti la garanzia della qualità.
 Detta documentazione include, in particolare, un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle responsabilità e competenze della direzione in materia di qualità dei prodotti;
-29
 
-941.210
+30
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+Strumenti di misurazione. O
 
 –
+–
+–
+–
+3.3
+
+941.210
 
 delle tecniche di fabbricazione, di controllo della qualità e di garanzia
 della qualità, dei processi e degli interventi sistematici che sono utilizzati;
@@ -1769,11 +1794,6 @@ della documentazione in materia di garanzia della qualità, quali i rapporti isp
 del personale impiegato, ecc.;
 dei mezzi che consentono il controllo della qualità richiesta del prodotto
 e dell’efficacia del sistema di gestione della qualità.
-
-–
-–
-–
-3.3
 
 L’organismo di valutazione della conformità valuta il sistema di gestione
 della qualità per determinare se soddisfa i requisiti di cui al numero 3.2.
@@ -1809,13 +1829,13 @@ Sorveglianza sotto la responsabilità dell’organismo di valutazione della
 conformità
 4.1
 
-30
-
 La sorveglianza è intesa a garantire che il fabbricante soddisfi tutti gli obblighi derivanti dal sistema di gestione della qualità ammesso.
 
-Strumenti di misurazione. O
+31
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 4.2
 
@@ -1871,11 +1891,12 @@ conformità, di cui ai numeri 3.5, 4.3 e 4.4.
 
 Ogni organismo di valutazione della conformità comunica periodicamente
 allo Stato contraente che lo ha designato l’elenco delle ammissioni di sistemi
-31
+
+32
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 di gestione della qualità rilasciate o rifiutate e informa immediatamente lo
 Stato che lo ha designato del ritiro dell’ammissione di un sistema di gestione
@@ -1928,13 +1949,12 @@ La domanda contiene:
 – la documentazione relativa al sistema di gestione della qualità;
 – la documentazione tecnica di cui al numero 2.
 
-32
-
-Strumenti di misurazione. O
-
-5.2
+33
 
 941.210
+5.2
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Il sistema di gestione della qualità deve garantire la conformità degli strumenti di misurazione ai pertinenti requisiti della presente ordinanza.
 Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono
@@ -1978,11 +1998,11 @@ Il fabbricante tiene informato l’organismo di valutazione della conformità
 che ha ammesso il sistema di gestione della qualità di qualsiasi modifica
 prevista del sistema di gestione della qualità.
 
-33
+34
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema di gestione della qualità modificato continua a soddisfare
@@ -2039,12 +2059,11 @@ Tale dichiarazione identifica il modello di strumento per il quale è stata
 redatta.
 Una copia della dichiarazione è fornita unitamente a ciascuno strumento di
 misurazione immesso sul mercato. Tuttavia questo requisito può essere
-
-34
-
-Strumenti di misurazione. O
+35
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 interpretato come applicabile a un lotto o a un invio, anziché ai singoli strumenti, nei casi in cui un gran numero di strumenti sia fornito a un unico utilizzatore.
 9
@@ -2097,19 +2116,19 @@ gestione della qualità a un organismo di valutazione della conformità di sua
 scelta.
 La domanda contiene:
 – tutte le indicazioni utili sulla categoria di strumenti di misurazione prevista;
-35
+
+36
+
+Strumenti di misurazione. O
+
+–
+–
+3.2
 
 941.210
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
-–
-–
-
 la documentazione relativa al sistema di gestione della qualità;
 la documentazione tecnica relativa al tipo ammesso e una copia del certificato di esame del tipo.
-
-3.2
 
 Il sistema di gestione della qualità deve garantire la conformità degli strumenti di misurazione al tipo descritto nel certificato di esame del tipo e ai
 pertinenti requisiti della presente ordinanza.
@@ -2150,12 +2169,11 @@ che rimanga adeguato ed efficiente.
 Il fabbricante tiene informato l’organismo di valutazione della conformità
 che ha ammesso il sistema di gestione della qualità di qualsiasi modifica
 prevista del sistema di gestione della qualità.
-
-36
-
-Strumenti di misurazione. O
+37
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema di gestione della qualità modificato continua a soddisfare
@@ -2208,11 +2226,13 @@ Tale dichiarazione identifica il modello di strumento per il quale è stata
 redatta.
 Una copia della dichiarazione è fornita unitamente a ciascuno strumento di
 misurazione immesso sul mercato. Tuttavia questo requisito può essere
-interpretato come applicabile a un lotto o a un invio, anziché ai singoli stru37
+interpretato come applicabile a un lotto o a un invio, anziché ai singoli stru-
+
+38
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 menti, nei casi in cui un gran numero di strumenti sia fornito a un unico utilizzatore.
 7
@@ -2264,15 +2284,15 @@ dell’ultimo strumento.
 Fabbricazione
 4
 
-38
-
 Il fabbricante applica un sistema di gestione della qualità ammesso per la
 produzione, l’ispezione finale e le prove eseguite sullo strumento di misurazione in questione secondo quanto specificato al numero 5, ed è soggetto alla
 sorveglianza di cui al numero 6.
 
-Strumenti di misurazione. O
+39
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sistema di gestione della qualità
 5.1
@@ -2315,11 +2335,11 @@ di valutazione deve comprendere una perizia in loco degli impianti del fabbrican
 La decisione sulla valutazione del sistema di gestione della qualità è notificata al fabbricante. La notificazione deve contenere le conclusioni
 dell’esame e la motivazione circostanziata della decisione.
 
-39
+40
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 5.4
 
@@ -2370,16 +2390,16 @@ sono state eseguite prove, un rapporto sulle medesime.
 Marcature
 7
 
-40
-
 Il fabbricante appone su ciascuno strumento di misurazione che soddisfa i
 pertinenti requisiti della presente ordinanza la marcatura di conformità, la
 marcatura metrologica supplementare e, sotto la responsabilità dell’organismo di valutazione della conformità di cui al numero 5.1, il numero
 d’identificazione di quest’ultimo.
 
-Strumenti di misurazione. O
+41
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Dichiarazione scritta di conformità
 8
@@ -2430,15 +2450,15 @@ soddisfano i pertinenti requisiti della presente ordinanza.
 Fabbricazione
 2
 
+42
+
 Il fabbricante adotta tutti i provvedimenti necessari a garantire la conformità
 degli strumenti di misurazione fabbricati al tipo descritto nel certificato di
 esame del tipo e ai pertinenti requisiti della presente ordinanza.
 
-41
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Verifica
 3
@@ -2497,19 +2517,20 @@ Il procedimento statistico deve soddisfare i seguenti requisiti:
 la verifica statistica deve basarsi su attributi. Il sistema di campionamento
 deve garantire:
 
-42
-
-Strumenti di misurazione. O
-
-–
-–
-5.4
+43
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+–
 
 un livello normale di qualità che corrisponde a una probabilità di accettazione del 95 %, con una percentuale di non conformità inferiore
 all’1 %;
 un livello limite di qualità che corrisponde a una probabilità di accettazione del 5 %, con una percentuale di non conformità inferiore al 7 %.
+
+–
+5.4
 
 Se un lotto è accettato, tutti gli strumenti di misurazione del lotto sono
 ammessi, ad eccezione degli strumenti del campione risultati non conformi.
@@ -2549,12 +2570,13 @@ interpretato come applicabile a un lotto o a un invio, anziché ai singoli strum
 Se l’organismo di valutazione della conformità di cui al numero 3 dà il
 proprio consenso, il fabbricante appone inoltre sugli strumenti di misurazione il numero d’identificazione dell’organismo in questione, sotto la responsabilità di quest’ultimo.
 
-43
+44
 
-941.210
+Strumenti di misurazione. O
+
 8
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+941.210
 
 Se l’organismo di valutazione della conformità dà il proprio consenso e sotto
 la responsabilità del medesimo, il fabbricante può apporre il numero d’identificazione dell’organismo in questione nel corso del processo di fabbricazione.
@@ -2608,14 +2630,14 @@ e prova degli strumenti su base statistica secondo quanto stabilito al numero 7.
 
 6
 
-44
-
 Verifica della conformità ai requisiti metrologici mediante esame e prova di
 ogni singolo strumento di misurazione
 
-Strumenti di misurazione. O
+45
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 6.1
 
@@ -2669,11 +2691,11 @@ L’organismo di valutazione della conformità rilascia un certificato di confor
 apporre sotto la propria responsabilità, il proprio numero d’identificazione
 su ogni singolo strumento di misurazione ammesso.
 
-45
+46
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Il fabbricante tiene i certificati di conformità a disposizione delle autorità
 competenti per un periodo di dieci anni a decorrere dalla certificazione dello
@@ -2716,15 +2738,15 @@ d’identificazione dell’organismo in questione nel corso del processo di fabb
 Mandatario del fabbricante
 11
 
-46
-
 Ad eccezione di quelli previsti ai numeri 4 e 7.1, gli obblighi spettanti al
 fabbricante possono essere adempiuti, a nome del fabbricante e sotto la sua
 responsabilità, dal suo mandatario domiciliato in Svizzera.
 
-Strumenti di misurazione. O
+47
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 MODULO G
 Dichiarazione di conformità basata sulla verifica di un unico prodotto
@@ -2769,17 +2791,17 @@ certificazione dello strumento di misurazione.
 Marcature
 5
 
+48
+
 Il fabbricante appone su ciascuno strumento di misurazione che soddisfa i
 pertinenti requisiti della presente ordinanza la marcatura di conformità e
 la marcatura metrologica supplementare nonché, sotto la responsabilità
 dell’organismo di valutazione della conformità di cui al numero 4, il numero
 d’identificazione di quest’ultimo.
 
-47
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Dichiarazione scritta di conformità
 6
@@ -2831,12 +2853,11 @@ Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono
 essere documentati in modo sistematico e ordinato sotto forma di disposizioni, procedure e istruzioni scritte. Questa documentazione relativa al
 sistema di gestione della qualità deve consentire un’interpretazione coerente
 dei programmi, degli schemi, dei manuali e dei rapporti riguardanti la garanzia della qualità.
-
-48
-
-Strumenti di misurazione. O
+49
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Detta documentazione include, in particolare, un’adeguata descrizione:
 – degli obiettivi di qualità, della struttura organizzativa, delle responsabilità e competenze della direzione in materia di qualità dei prodotti;
@@ -2883,11 +2904,11 @@ Il fabbricante tiene informato l’organismo di valutazione della conformità
 che ha ammesso il sistema di gestione della qualità di qualsiasi modifica
 prevista del sistema di gestione della qualità.
 
-49
+50
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 L’organismo di valutazione della conformità valuta le modifiche proposte e
 decide se il sistema di gestione della qualità modificato continua a soddisfare
@@ -2938,17 +2959,16 @@ d’identificazione di quest’ultimo.
 Dichiarazione scritta di conformità
 6
 
-50
-
 Per ciascun modello di strumento di misurazione è redatta una dichiarazione
 di conformità che è tenuta a disposizione delle autorità competenti per un
 periodo di dieci anni a decorrere dalla fabbricazione dell’ultimo strumento.
 Tale dichiarazione identifica il modello di strumento per il quale è stata
 redatta.
-
-Strumenti di misurazione. O
+51
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Una copia della dichiarazione è fornita unitamente a ciascuno strumento di
 misurazione immesso sul mercato. Tuttavia questo requisito può essere
@@ -3002,14 +3022,15 @@ del numero 4.
 Sistema di gestione della qualità
 3.1
 
+52
+
 Il fabbricante presenta una domanda di valutazione del suo sistema di
 gestione della qualità a un organismo di valutazione della conformità di sua
 scelta.
-51
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 La domanda contiene:
 – tutte le indicazioni utili sulla categoria di strumenti di misurazione prevista;
@@ -3049,12 +3070,11 @@ della qualità soddisfa le corrispondenti specifiche della norma svizzera che
 attua la norma armonizzata pertinente dal momento in cui sono stati pubblicati i relativi riferimenti.
 Oltre a fornire consulenza sui sistemi di gestione della qualità, il gruppo
 incaricato della valutazione deve avere un’adeguata esperienza nel campo
-
-52
-
-Strumenti di misurazione. O
+53
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 della metrologia in questione e della tecnologia dello strumento di misurazione e deve conoscere i requisiti applicabili della presente ordinanza. La
 procedura di valutazione deve comprendere una perizia in loco degli impianti del fabbricante.
@@ -3105,11 +3125,12 @@ della fabbricazione e del funzionamento dello strumento;
 – la documentazione che attesta l’adeguatezza del progetto tecnico. Tali
 documenti supplementari devono citare tutte le norme che sono state
 applicate, in particolare qualora non siano state applicate integralmente
-53
+
+54
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 le norme di cui all’articolo 7, e comprendere, se necessario, i risultati
 delle prove eseguite in laboratori appropriati del fabbricante oppure, a
@@ -3157,18 +3178,17 @@ l’organismo di valutazione della conformità notifica al fabbricante la motiva
 
 4.4
 
-54
-
 Il fabbricante tiene informato l’organismo di valutazione della conformità
 che ha rilasciato il certificato di esame del progetto, di qualsiasi modifica
 prevista del progetto ammesso. Qualora le modifiche al progetto ammesso
 possano influire sulla conformità ai requisiti essenziali della presente ordinanza, sulle condizioni di validità del certificato o sulle condizioni previste
 per l’impiego dello strumento, le modifiche in questione devono essere
 oggetto di un’ulteriore ammissione da parte dell’organismo di valutazione
-
-Strumenti di misurazione. O
+55
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 della conformità che ha rilasciato il certificato di esame del progetto. Tale
 ulteriore ammissione è rilasciata sotto forma di un supplemento all’originario certificato di esame del progetto.
@@ -3220,11 +3240,11 @@ senza preavviso presso il fabbricante. In tale occasione l’organismo di valuta
 prodotto per verificare il corretto funzionamento del sistema di gestione della qualità. L’organismo trasmette al fabbricante un rapporto sulla visita e, se
 sono state eseguite prove, un rapporto sulle medesime.
 
-55
+56
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Marcature
 6
@@ -3278,11 +3298,11 @@ quando questi ultimi sono correttamente regolati avvalendosi degli
 opportuni mezzi previsti; e
 – l’integrità dello strumento di misurazione.
 
-56
-
-Strumenti di misurazione. O
+57
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3
 
@@ -3349,12 +3369,11 @@ Il fabbricante indica la posizione dei sigilli e delle marcature.
 Il fabbricante indica, se del caso, i requisiti di compatibilità con interfacce e
 sottounità.
 
-57
+58
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
 Allegato 3
 (art. 12)
 
@@ -3401,13 +3420,13 @@ Il personale dell’organismo di valutazione della conformità deve disporre:
 – di una conoscenza soddisfacente delle prescrizioni relative ai compiti
 che svolge e un’esperienza adeguata in merito a tali compiti;
 
-58
-
-Strumenti di misurazione. O
-
-–
+59
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+–
 
 della capacità necessaria alla redazione di certificati, verbali e rapporti
 atti a dimostrare che i compiti sono stati svolti.
@@ -3432,12 +3451,11 @@ sono tenuti al segreto professionale su tutte le informazioni di cui vengono a
 conoscenza nel corso dell’esercizio delle loro funzioni nell’ambito della presente ordinanza, eccetto nei confronti dell’autorità dello Stato contraente che
 ha designato l’organismo.
 
-59
+60
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
 Allegato 4
 (art. 15)
 
@@ -3497,11 +3515,11 @@ significato o per la loro forma, possono essere confuse con le marcature di
 conformità prescritte o possono pregiudicarne la visibilità e la leggibilità,
 inducendo terzi in errore.
 
-60
+61
 
 941.210
 
-Strumenti di misurazione. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 5
 (art. 16 cpv. 1 e 17 cpv. 1)
@@ -3565,11 +3583,11 @@ Il certificato contiene la marcatura d’ammissione riprodotta nell’allegato 6
 il numero d’ordine, nonché il nome e l’indirizzo del fabbricante e i dati
 necessari all’identificazione dello strumento di misurazione.
 
-61
+62
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 1.1.8
 
@@ -3637,11 +3655,11 @@ Il METAS pubblica l’elenco delle marcature approvate.
 Le disposizioni dei numeri 1.1.2–1.1.4 e 1.1.9–1.1.11 sono applicabili per
 analogia.
 
-62
-
-Strumenti di misurazione. O
+63
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 1.3
 
@@ -3690,13 +3708,13 @@ certificato e lo strumento di misurazione esaminato deve essere garantita.
 Il METAS può riconoscere le verificazioni iniziali estere, a condizione che
 soddisfino i requisiti svizzeri.
 
-63
+64
 
 941.210
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+Strumenti di misurazione. O
 
-Allegato 632
+Allegato 634
 (art. 18 cpv. 1)
 
 Elenco delle marcature
@@ -3756,15 +3774,16 @@ essere combinato con il sigillo privato. Il segno deve essere scelto in modo
 da escludere qualsiasi possibilità di scambio di persone. Il METAS tiene un
 apposito elenco.
 
-32
-
-64
+34
 
 Aggiornato dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 7207).
 
-Strumenti di misurazione. O
+65
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 Allegato 7
 (art. 24 cpv. 2)
 
@@ -3819,11 +3838,11 @@ Sorveglianza delle misurazioni durante l’esercizio
 Rilevamento periodico delle misurazioni a intervalli di tempo ripetuti, in
 base a un programma approvato dall’utilizzatore e dall’organismo competente, e confronto di tali dati con valori equivalenti rilevati in precedenza.
 
-65
+66
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3.1
 
@@ -3882,11 +3901,11 @@ rispetto degli errori massimi tollerati, eseguiti dall’utilizzatore medesimo o
 da un organo autorizzato per tale operazione dall’organismo di sorveglianza
 competente.
 
-66
-
-Strumenti di misurazione. O
+67
 
 941.210
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 6.1
 
@@ -3955,13 +3974,14 @@ parti metrologicamente rilevanti dello strumento da parte della persona competen
 
 9.1
 
+68
+
 Dopo una riparazione o dopo l’esecuzione di lavori di manutenzione, i
 privati autorizzati dagli uffici cantonali di verificazione possono eseguire la
-67
+
+Strumenti di misurazione. O
 
 941.210
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 piombatura di uno strumento di misurazione mediante sigilli privati, al fine
 di permettere l’utilizzazione dello strumento fino al successivo controllo
@@ -3978,4 +3998,10 @@ La persona responsabile della manutenzione o della regolazione, o se del
 caso l’utilizzatore, è tenuta ad annunciare lo strumento di misurazione
 all’organismo competente per l’esame della stabilità di misurazione.
 
-68
+69
+
+941.210
+
+70
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
