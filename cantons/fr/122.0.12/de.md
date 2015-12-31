@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/18757/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/18758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -39,23 +39,31 @@ Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 umfasst:
 a) die obligatorische Schule;
 b) die Allgemeinbildung auf der Sekundarstufe 2;
-
+c) …
 1
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-c) den beruflichen Unterricht auf der Tertiärstufe für die Berufe auf dem
-Gebiet der Gesundheit und der sozialen Arbeit;
-d) die Berufsausbildung der Lehrpersonen;
-e) die Angelegenheiten der Universität;
-f) die Schul- und Berufsberatung;
-g) …
-h) die Erwachsenenbildung;
-i) die Gewährung der Ausbildungsbeiträge;
-j) die Kulturförderung;
-k) die kulturellen Institutionen des Staates;
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+die Berufsausbildung der Lehrpersonen;
+die Angelegenheiten der Universität;
+die Schul- und Berufsberatung;
+…
+die Erwachsenenbildung;
+die Gewährung der Ausbildungsbeiträge;
+die Kulturförderung;
+die kulturellen Institutionen des Staates mit Ausnahme des
+Staatsarchivs;
 l) die Erhaltung der archäologischen Stätten und der Kulturgüter sowie
 den Schutz der beweglichen Naturdenkmäler;
 m) den Sportunterricht und die Sportförderung,
@@ -81,6 +89,7 @@ kbis)die Mediation in Zivil- und Strafsachen;
 l) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
 lbis) die Bewährungshilfe;
 m) die Advokatur und das Notariat;
+
 2
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -143,12 +152,12 @@ die Arbeitsbeziehungen;
 den Arbeitnehmerschutz;
 das Handelsregister;
 die Berufsbildung;
-den beruflichen Unterricht in den gewerblichen, industriellen,
-kaufmännischen und technischen Berufen und in den Berufen der
-Gesundheit, der sozialen Arbeit und der bildenden Kunst sowie die
-berufsorientierte Weiterbildung;
-h) die höhere Berufsbildung und die Nachdiplomstudien in Technik und
-Wirtschaft;
+den beruflichen und höheren beruflichen Unterricht in den
+gewerblichen, industriellen, kaufmännischen und technischen Berufen
+und in den Berufen der Gesundheit, der sozialen Arbeit und der
+bildenden Kunst sowie die berufsorientierte Weiterbildung;
+h) den beruflichen Unterricht und die anwendungsorientierte Forschung
+auf der Tertiärstufe A;
 i) …
 j) die Energie;
 k) die Beziehungen zu den Freiburgischen Elektrizitätswerken;
@@ -265,14 +274,15 @@ b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in
 Zusammenarbeit mit dem Sekretariat des Grossen Rates;
 c) die Information und den Zugang zu den Dokumenten;
 cbis)den Datenschutz;
+cter)die Archivierung der Dokumente der öffentlichen Organe;
 d) die amtlichen Veröffentlichungen;
-e) den Sprachendienst;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+e) den Sprachendienst;
 f) die Koordination der Aussenbeziehungen;
 g) die Materialbeschaffung und die Drucksachen;
 h) die Wahlen und Abstimmungen;
