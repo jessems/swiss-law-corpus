@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Ordinanza del 7 dicembre 2007 sulle tasse nel settore delle telecomunicazioni (OTST)"
 short: "OTST"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20130101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse nel settore delle telecomunicazioni
 784.106
 
 (OTST)
-del 7 dicembre 2007 (Stato 1° gennaio 2013)
+del 7 dicembre 2007 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 39 capoverso 5, 41 capoverso 1, 56 capoverso 4 e 62 capoverso 1
@@ -71,9 +71,12 @@ le tasse.
 3 Se una modifica delle circostanze ha effetti sull’importo delle tasse, il nuovo
 
 importo è dovuto dal primo giorno del mese successivo alla modifica.
-Art. 43
+4 Le tasse riscosse in relazione con i domini Internet la cui gestione è di competenza
 
+della Confederazione sono dovute dal momento in cui il nome di dominio è attribuito.3
 Concessioni di breve durata
+
+Art. 44
 
 1 Per le concessioni di una durata massima di 30 giorni sono dovute le seguenti tasse
 
@@ -121,39 +124,45 @@ corrispondente concessione.
 2 Al fine di determinare il periodo di calcolo, l’esercizio di impianti di telecomuni-
 
 cazione è considerato motivo della riscossione delle tasse ai sensi dell’articolo 3.
-3 Le tasse sono dovute dal momento dell’entrata in funzione degli impianti di tele-
-
-comunicazione.
-
 3
+4
 
 2
 
+Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4427).
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6583).
 
-Tasse nel settore delle telecomunicazioni
-
-Art. 6
+Tasse nel settore delle telecomunicazioni. O
 
 784.106
+
+3 Le tasse sono dovute dal momento dell’entrata in funzione degli impianti di tele-
+
+comunicazione.
+Art. 6
 
 Eccezioni all’esazione retroattiva
 
 Le tasse annuali o pluriennali riscosse in anticipo non sono rimborsate nei casi
-seguenti:4
+seguenti:5
 a.
 
 revoca di elementi d’indirizzo ai sensi dell’articolo 11 capoverso 1 lettere b,
-c–d oppure dell’articolo 24g dell’ordinanza del 6 ottobre 19975 concernente
+c–d oppure dell’articolo 24g dell’ordinanza del 6 ottobre 19976 concernente
 gli elementi d’indirizzo nel settore delle telecomunicazioni;
 
 b.
 
 rinuncia ad un numero attribuito individualmente;
 
-c.6 rinuncia ad un indicativo di chiamata attribuito per la trasmissione dati a
-pacchetto (packet radio) sulle frequenze di radiocomunicazione ad uso generale.
+c.7
+
+rinuncia ad un indicativo di chiamata attribuito per la trasmissione dati a
+pacchetto (packet radio) sulle frequenze di radiocomunicazione ad uso generale;
+
+d.8 revoca dell’attribuzione di un nome di dominio subordinato a un dominio la
+cui gestione è di competenza della Confederazione.
 Art. 7
 
 Tasse amministrative della Commissione delle comunicazioni
@@ -186,20 +195,17 @@ il collegamento nei due sensi tra due ricetrasmittenti che occupano in alternanz
 
 il prezzo di base della frequenza per i coefficienti di gamma delle frequenze, di
 larghezza di banda e di categoria di banda delle frequenze.
-3 Il prezzo di base della frequenza ammonta a 2 franchi all’anno. Per i collegamenti
 
-transfrontalieri in cui solo il trasmettitore o il ricevitore è situato in Svizzera, il
-prezzo di base della frequenza ammonta alla metà.
-4 Il coefficiente di gamma delle frequenze è determinato come segue:
-
-4
 5
 6
+7
+8
 
 Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6583).
 RS 784.104
 Introdotta dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6583).
+Introdotta dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4427).
 
 3
 
@@ -207,27 +213,38 @@ Introdotta dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2
 
 Telecomunicazioni
 
+3 Il prezzo di base della frequenza ammonta a 2 franchi all’anno. Per i collegamenti
+
+transfrontalieri in cui solo il trasmettitore o il ricevitore è situato in Svizzera, il
+prezzo di base della frequenza ammonta alla metà.
+4 Il coefficiente di gamma delle frequenze è determinato come segue:
 Gamma delle frequenze
 
 Coefficiente
 
 meno di 1 GHz
 da 1 fino a meno di 10 GHz
-da 10 fino a meno di 20 GHz
-da 20 fino a meno di 30 GHz
+da 10 fino a meno di 16 GHz
+da 16 fino a meno di 20 GHz
+da 20 fino a meno di 24 GHz
+da 24 fino a meno di 27 GHz
+da 27 fino a meno di 30 GHz
 da 30 fino a meno di 40 GHz
-da 40 fino a meno di 50 GHz
-da 50 fino a meno di 70 GHz
+da 40 fino a meno di 45 GHz
+da 45 fino a meno di 70 GHz
 70 GHz e oltre
 
 10,0
 1,4
-1,2
-1,0
-0,8
-0,6
-0,4
-0,02
+1,1
+0,5
+0,75
+0,5
+0,75
+0,40
+0,125
+0,12
+0,006 .9
 
 5 Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda
 
@@ -266,15 +283,23 @@ Bande superiori a 26 GHz
 0,3
 0,2
 
+9
+
+4
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4427).
+
+784.106
+
+Tasse nel settore delle telecomunicazioni. O
+
 4 Il coefficiente di larghezza di banda è calcolato dividendo per 25 kHz la larghezza
 di banda attribuita e arrotondando il risultato al numero intero superiore.
 5 Il coefficiente di territorio per le concessioni nazionali è 42 000. Per le concessioni
 
 regionali è calcolato moltiplicando il coefficiente di superficie per il coefficiente di
 attrattiva:
-
-4
-
 a.
 
 il coefficiente di superficie corrisponde alla superficie del territorio che deve
@@ -284,16 +309,11 @@ b.
 
 il coefficiente di attrattiva è calcolato come segue:
 
-784.106
-
-Tasse nel settore delle telecomunicazioni
-
 Art. 10
 
 Numero di abitanti nella zona di concessione per km2
 
-Coefficiente di
-attrattiva
+Coefficiente di attrattiva
 
 1– 99
 100– 199
@@ -359,7 +379,12 @@ a.
 
 il collegamento da una stazione spaziale verso una o più stazioni terrene sulla stessa frequenza;
 
+5
+
+784.106
 b.
+
+Telecomunicazioni
 
 il collegamento da una o più stazioni terrene verso una stazione spaziale sulla stessa frequenza.
 
@@ -369,13 +394,6 @@ cando il prezzo di base della frequenza per i coefficienti di gamma delle freque
 di larghezza di banda e di territorio.
 3 Il prezzo di base della frequenza ammonta a 2 franchi all’anno.
 4 Il coefficiente di gamma delle frequenze è determinato come segue:
-
-5
-
-784.106
-
-Telecomunicazioni
-
 Gamma delle frequenze
 
 Coefficiente
@@ -439,6 +457,10 @@ attribuita per 25 kHz.
 
 6
 
+784.106
+
+Tasse nel settore delle telecomunicazioni. O
+
 a.
 
 se la larghezza di banda è attribuita a un’unica rete satellitare, si applica il
@@ -448,10 +470,6 @@ b.
 
 se la larghezza di banda è attribuita a più reti satellitari o se è utilizzata con
 funzioni di radiocomunicazione terrestre, si applica il coefficiente 0,2.
-
-784.106
-
-Tasse nel settore delle telecomunicazioni
 
 Art. 12
 
@@ -498,7 +516,7 @@ UHF
 
 1 La tassa di concessione per la trasmissione digitale unidirezionale di dati nelle
 
-bande VHF e UHF7 è calcolata moltiplicando il prezzo di base della frequenza per i
+bande VHF e UHF10 è calcolata moltiplicando il prezzo di base della frequenza per i
 coefficienti di larghezza di banda e di territorio.
 2 Il prezzo di base della frequenza ammonta a 5200 franchi all’anno.
 3 Il coefficiente di larghezza di banda corrisponde alla parte della larghezza di banda
@@ -507,26 +525,23 @@ attribuita nella concessione espressa in MHz, non utilizzata per la diffusione d
 programmi radiotelevisivi.
 4 Il coefficiente di territorio corrisponde al numero dei canali di frequenza attribuiti
 
-per la copertura di una regione geografica ben definita8.
+per la copertura di una regione geografica ben definita11.
+10
+
+Cfr. direttive del 2 mag. 2007 del CF concernenti l’utilizzazione di frequenze per la radio
+e la televisione nelle bande VHF e UHF (Direttive VHF/UHF; FF 2007 3133).
+
+7
+
+784.106
 Art. 14
+
+Telecomunicazioni
 
 Radiocomunicazioni su onde corte e onde lunghe
 
 La tassa di concessione per le radiocomunicazioni su onde corte o onde lunghe è
 determinata in base alla larghezza di banda complessiva attribuita come segue:
-7
-8
-
-Cfr. direttive del 2 mag. 2007 del CF concernenti l’utilizzazione di frequenze per la radio
-e la televisione nelle bande VHF e UHF (Direttive VHF/UHF; FF 2007 3133).
-Cfr. art. 2 lett. c delle direttive VHF/UHF del CF.
-
-7
-
-784.106
-
-Telecomunicazioni
-
 larghezza di banda complessiva
 
 tassa
@@ -566,16 +581,13 @@ da più di 8 MHz
 Art. 15
 Altre concessioni di radiocomunicazione
 Per ogni concessione di radiocomunicazione, la tassa ammonta ogni anno a:
-a.9 48 franchi per i radar terrestri, le radiocomunicazioni aeronautiche, marittime o renane, gli impianti di radiocomunicazione marittima portatili con
+a.12 48 franchi per i radar terrestri, le radiocomunicazioni aeronautiche, marittime o renane, gli impianti di radiocomunicazione marittima portatili con
 chiamata selettiva digitale (digital selective calling, DSC), le prove di radiocomunicazione e le dimostrazioni di radiocomunicazione;
 b.
 
 24 franchi per le radiocomunicazioni amatoriali;
 
-c.
-
-...10
-
+c.13 ...
 Art. 16
 
 Esenzione dalle tasse
@@ -584,34 +596,34 @@ Esenzione dalle tasse
 
 LTC nonché le organizzazioni e le persone ai sensi dell’articolo 39 capoverso 5 LTC
 sono esentate dalle tasse di concessione.
+
+11
+12
+13
+
+8
+
+Cfr. art. 2 lett. c delle direttive VHF/UHF del CF.
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6583).
+Abrogata dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6583).
+
+Tasse nel settore delle telecomunicazioni. O
+
+784.106
+
 2 Sono considerate imprese di trasporti pubblici ai sensi dell’articolo 39 capoverso 5
 
 lettera b LTC:
 a.
 
-9
-10
-11
-
-8
-
-le imprese di trasporto soggette alla legge federale del 18 giugno 199311 sul
+le imprese di trasporto soggette alla legge federale del 18 giugno 199314 sul
 trasporto di viaggiatori, che trasportano persone beneficiando di una concessione federale o un’autorizzazione cantonale;
-
-Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6583).
-Abrogata dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6583).
-[RU 1993 3128, 1997 2452, 1998 2859, 2000 2877. RU 2009 5631 Art. 64]. Vedi ora la
-LF del 20 mar. 2009 (RS 745.1).]
-
-Tasse nel settore delle telecomunicazioni
 
 b.
 
-784.106
-
 le imprese di trasporto aereo che dispongono di un’autorizzazione
-d’esercizio giusta l’articolo 27 della legge federale del 21 dicembre 194812
+d’esercizio giusta l’articolo 27 della legge federale del 21 dicembre 194815
 sulla navigazione aerea.
 
 Capitolo 4: Disposizioni finali
@@ -619,7 +631,7 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 199713 sulle tasse nel settore delle telecomunicazioni è
+L’ordinanza del 6 ottobre 199716 sulle tasse nel settore delle telecomunicazioni è
 abrogata.
 Art. 18
 
@@ -627,9 +639,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-12
-13
+14
+15
+16
 
+[RU 1993 3128, 1997 2452, 1998 2859, 2000 2877. RU 2009 5631 Art. 64]. Vedi ora la
+LF del 20 mar. 2009 (RS 745.1).
 RS 748.0
 [RU 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777, 2005 3387, 2007
 1047]
