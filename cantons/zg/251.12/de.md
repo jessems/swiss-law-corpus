@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/116021/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/116024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Einführungsgesetz zum Bundesgesetz über die
 Harmonisierung der Einwohnerregister und anderer
 amtlicher Personenregister
 (Verordnung zum EG RHG)
-Vom 3. März 2009 (Stand 1. August 2014)
+Vom 3. März 2009 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 12 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher
@@ -55,7 +55,9 @@ GS 30, 81
 
 251.12
 g) * die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug
-(KBZ), des Gymnasiums Kantonsschule Zug (KSZ), der Kantonsschule Menzingen (KSM).
+(KBZ), des Gymnasiums Kantonsschule Zug (KSZ), des Kantonalen
+Gymnasiums Menzingen (kgm), der Berufsschule für Gesundheitsund Krankenpflege Zug (GKP);
+h) * das Benutzerregister des Amtes für Informatik und Organisation.
 § 2
 Gemeindliche Register
 1
@@ -198,62 +200,104 @@ Die Verordnung tritt rückwirkend am 1. Januar 2009 in Kraft.
 251.12
 
 Änderungstabelle - Nach Beschluss
+
+6
+
 Beschluss
 03.03.2009
 27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-27.11.2012
-30.04.2013
-24.06.2014
-
-6
 
 Inkrafttreten
 01.01.2009
 01.01.2013
+
+27.11.2012
+
+01.01.2013
+
+27.11.2012
+27.11.2012
+
 01.01.2013
 01.01.2013
-01.01.2013
+
+27.11.2012
+27.11.2012
+30.04.2013
+
 01.01.2013
 01.01.2013
 04.05.2013
+
+24.06.2014
+
 01.08.2014
+
+01.09.2015
+
+01.01.2016
+
+01.09.2015
+
+01.01.2016
 
 Element
 Erlass
-§ 9 Abs. 1, d)
-§ 9 Abs. 1, e)
+§ 9 Abs. 1,
+d)
+§ 9 Abs. 1,
+e)
 § 9 Abs. 1, f)
-§ 9 Abs. 1, g)
+§ 9 Abs. 1,
+g)
 § 10
 § 10 Abs. 1
-§ 1 Abs. 1, g)
-§ 1 Abs. 1, g)
+§ 1 Abs. 1,
+g)
+§ 1 Abs. 1,
+g)
+§ 1 Abs. 1,
+g)
+§ 1 Abs. 1,
+h)
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 geändert
 
 GS Fundstelle
 GS 30, 81
 GS 31, 687
+
+geändert
+
+GS 31, 687
+
+geändert
+geändert
+
 GS 31, 687
 GS 31, 687
-GS 31, 687
+
+Titel geändert
+geändert
+geändert
+
 GS 31, 687
 GS 31, 687
 GS 2013/016
+
+geändert
+
 GS 2014/031
+
+geändert
+
+GS 2015/041
+
+eingefügt
+
+GS 2015/041
 
 251.12
 
@@ -262,6 +306,8 @@ Element
 Erlass
 § 1 Abs. 1, g)
 § 1 Abs. 1, g)
+§ 1 Abs. 1, g)
+§ 1 Abs. 1, h)
 § 9 Abs. 1, d)
 § 9 Abs. 1, e)
 § 9 Abs. 1, f)
@@ -273,6 +319,8 @@ Beschluss
 03.03.2009
 30.04.2013
 24.06.2014
+01.09.2015
+01.09.2015
 27.11.2012
 27.11.2012
 27.11.2012
@@ -284,6 +332,8 @@ Inkrafttreten
 01.01.2009
 04.05.2013
 01.08.2014
+01.01.2016
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -296,6 +346,8 @@ Erstfassung
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -306,6 +358,8 @@ GS Fundstelle
 GS 30, 81
 GS 2013/016
 GS 2014/031
+GS 2015/041
+GS 2015/041
 GS 31, 687
 GS 31, 687
 GS 31, 687
