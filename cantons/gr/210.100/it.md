@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49385/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49386/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Legge d'introduzione al Codice civile svizzero 1)
-del 12 giugno 1994 (stato 1 gennaio 2015)
+del 12 giugno 1994 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 12 giugno 19942)
 
@@ -246,21 +246,20 @@ Art. 43 Titolo finale, diffida pubblica per la notifica e l'iscrizione di diritt
 Art. 20
 I. Circondari e uffici di stato civile
 1
-I circondari di stato civile comprendono il territorio di uno o più circoli o parti di
-essi e vengono determinati in via definitiva dal Governo nell'ambito del diritto federale e dopo aver udito i circoli interessati. *
+I circondari di stato civile comprendono il territorio di una o più regioni o parti di
+esse e vengono determinati in via definitiva dal Governo nell'ambito del diritto fede rale e dopo aver udito le regioni interessate. *
 2
-Il Governo definisce in via definitiva, dopo aver udito i circoli interessati, la sede e
-il nome degli uffici di stato civile. *
+Il Governo definisce in via definitiva, dopo aver udito le regioni interessate, la sede
+e il nome degli uffici di stato civile. *
 3
 Sono eleggibili le persone che soddisfano i requisiti del diritto federale e che sem brano abili all'esercizio autonomo della funzione. *
 Art. 20a *
 II. Ufficiale di stato civile
 1
-Il consiglio di circolo nomina, previa approvazione da parte dell'autorità cantonale
-di vigilanza, il numero necessario di ufficiali di stato civile, designa il capo dell'uffi cio e ne disciplina la supplenza.
+Il comitato regionale o la conferenza dei sindaci nomina, previa approvazione da
+parte dell'autorità cantonale di vigilanza, il numero necessario di ufficiali di stato civile, designa il capo dell'ufficio e ne disciplina la supplenza. *
 2
-Se un circondario di stato civile si estende al territorio di più circoli politici, questi
-si accordano sull'autorità di nomina e sulla procedura di nomina.
+Se un circondario di stato civile si estende al territorio di più regioni, queste si accordano sull'autorità di nomina e sulla procedura di nomina. *
 3
 Sono eleggibili le persone che soddisfano i requisiti del diritto federale e che sem brano abili all'esercizio autonomo della funzione.
 Art. 20b *
@@ -524,23 +523,20 @@ I. Autorità di protezione dei minori e degli adulti
 1. Organizzazione e competenza geografica
 1
 Esistono le seguenti autorità di protezione dei minori e degli adulti:
-a)
-Engadina/Valli meridionali (Distretti Bernina, Inn e Maloja);
-b)
-Grigioni centrale/Moesa (Distretti Albula, Hinterrhein e Moesa);
-c)
-Grigioni settentrionale (Distretti Landquart, Plessur e Imboden);
-d)
-Prettigovia/Davos (Distretto Prettigovia/Davos);
-e)
-Surselva (Distretto Surselva).
-2
-I membri dell'autorità hanno diritto e sono tenuti alla supplenza in seno ad altre autorità di protezione dei minori e degli adulti.
+a) * Engadina/Valli meridionali (regioni Bernina, Engiadina Bassa/Val Müstair e
+Maloja);
+b) * Grigioni centrale/Moesa (regioni Albula, Moesa e Viamala);
+c) * Grigioni settentrionale (regioni Landquart, Plessur e Imboden);
+d) * Prettigovia/Davos (regione Prettigovia/Davos);
+e) * Surselva (regione Surselva).
+
 10
 
 210.100
-3
+2
 
+I membri dell'autorità hanno diritto e sono tenuti alla supplenza in seno ad altre autorità di protezione dei minori e degli adulti.
+3
 Dal punto di vista amministrativo, le autorità di protezione dei minori e degli adulti
 sono subordinate al Dipartimento designato dal Governo.
 Art. 39
@@ -583,6 +579,10 @@ Art. 41
 Il Governo esercita la vigilanza sulle autorità di protezione dei minori e degli adulti.
 2
 Nei limiti delle facoltà di vigilanza, può impartire istruzioni alle autorità di prote zione dei minori e degli adulti.
+
+11
+
+210.100
 Art. 42
 5. Sede
 1
@@ -591,14 +591,9 @@ generale (art. 26) il comune:
 a)
 nel quale l'interessato ha il proprio domicilio al momento della costituzione
 della tutela oppure della curatela generale, oppure
-11
-
-210.100
 b)
-
 nel quale trasferisce il proprio domicilio dopo la costituzione della tutela o
 della curatela generale.
-
 Art. 43
 6. Organico
 1
@@ -639,6 +634,10 @@ caso di rinvio di minori.
 Questa autorità può incaricare servizi idonei dell'adempimento di compiti, in particolare dell'accertamento della situazione del minore e della famiglia all'estero, dello
 svolgimento di procedure di conciliazione e mediazione all'estero, nonché del rinvio
 di un minore all'estero.
+
+12
+
+210.100
 Art. 46
 
 II. Uffici dei curatori professionali
@@ -648,13 +647,8 @@ La gestione dell'ufficio dei curatori professionali è un compito regionale. Le 
 2
 Gli uffici dei curatori professionali dirigono, su incarico dell'autorità di protezione
 dei minori e degli adulti, le misure di protezione dei minori e degli adulti ordinate.
-12
-
-210.100
 3
-
 Essi sono competenti per la consulenza e il sostegno dei tutori e dei curatori privati.
-
 Art. 47
 2. Organico
 1
@@ -687,6 +681,10 @@ III. Direzione degli uffici dei curatori professionali
 I curatori professionali si occupano di curatele che l'autorità di protezione dei mi nori e degli adulti non delega a terzi.
 2
 Le disposizioni sulla gestione delle curatele valgono per analogia per il settore della protezione dei minori.
+
+13
+
+210.100
 Art. 50a
 2. Vigilanza
 1
@@ -695,9 +693,6 @@ Art. 50b
 3. Esecuzione sostitutiva
 1
 L'autorità di protezione dei minori e degli adulti può accollare i costi dell'esecuzione sostitutiva ai curatori che colpevolmente non adempiono ai loro doveri.
-13
-
-210.100
 Art. 51
 
 IV. Ricovero a scopo di assistenza
@@ -713,8 +708,7 @@ dell'assistenza di base;
 in possesso di un titolo di medico specialista in psichiatria e psicoterapia;
 3.
 in possesso di un titolo di medico specialista in psichiatria e psicoterapia infantile e dell'adolescenza;
-b)
-ogni medico distrettuale;
+b) * ogni medico delegato;
 c)
 il medico curante dell'istituto collocante.
 2
@@ -740,6 +734,9 @@ adulti gli ha delegato la competenza relativa alla dimissione.
 2
 Se la competenza per la dimissione spetta all'autorità di protezione dei minori e degli adulti, l'istituto deve presentare una proposta motivata appena le condizioni per il
 ricovero non sono più adempite.
+14
+
+210.100
 Art. 54
 
 4. Assistenza e cure successive al ricovero
@@ -749,9 +746,6 @@ All'occorrenza, il medico curante può concordare con la persona ricoverata, pri
 della sua dimissione, assistenza e cure successive al ricovero adeguate.
 2
 Se non si giunge a un tale accordo, in caso di rischio di recidiva l'autorità di protezione dei minori e degli adulti può, su richiesta del medico curante, ordinare assistenza e cure successive al ricovero adeguate per un massimo di dodici mesi.
-14
-
-210.100
 Art. 54a
 b) Vigilanza
 1
@@ -796,6 +790,10 @@ di osservare ulteriori istruzioni sul comportamento.
 3
 Le misure ambulatoriali possono fare parte dell'assistenza e delle cure successive al
 ricovero.
+
+15
+
+210.100
 Art. 55a
 b) Vigilanza e revoca
 1
@@ -804,10 +802,6 @@ L'autorità di protezione dei minori e degli adulti vigila sul rispetto delle mi
 Essa le revoca d'ufficio o su richiesta se lo scopo è raggiunto oppure non può essere raggiunto e se è necessario un ricovero a scopo di assistenza.
 3
 Per il resto sono applicabili le disposizioni relative all'assistenza e alle cure successive al ricovero ordinate.
-
-15
-
-210.100
 Art. 56
 
 V. Procedura
@@ -851,6 +845,10 @@ c)
 concessione del gratuito patrocinio;
 d)
 emanazione di decisioni di stralcio e di non entrata nel merito.
+
+16
+
+210.100
 Art. 58a
 b) Audizione
 1
@@ -860,10 +858,6 @@ dell'autorità. In presenza di circostanze particolari può esserne incaricato u
 Su richiesta dell'interessato o in caso di grave intervento nei diritti della personali tà, l'audizione viene svolta dall'autorità collegiale, qualora ciò non risulti sproporzionato.
 3
 Il contenuto sostanziale per la decisione va annotato in un verbale.
-
-16
-
-210.100
 Art. 58b
 c) Esecuzione dell'obbligo di collaborare
 1
@@ -907,28 +901,28 @@ b)
 nuovo disciplinamento dell'autorità parentale in caso di accordo tra i genitori o
 di decesso di un genitore, nonché approvazione di contratti di mantenimento
 (art. 134 cpv. 3, art. 287);
-c)
-nuovo disciplinamento delle relazioni personali in caso di accordo tra i genitori, senza modifica dell'autorità parentale o del contributo di mantenimento
-(art. 134 cpv. 4);
-d)
-presentazione di un'istanza che ordini una rappresentanza del figlio in procedure di divorzio o di separazione (art. 146 cpv. 2 n. 2, art. 299 cpv. 2 lett. b
-CPC);
-e)
-consenso all'adozione di un minore sotto tutela (art. 265 cpv. 3);
-f)
-trasferimento dell'autorità parentale da un genitore all'altro a richiesta congiunta dei genitori (art. 298 cpv. 3);
-g)
-trasferimento dell'autorità parentale congiunta a richiesta congiunta
-(art. 298a cpv. 1);
 
 17
 
 210.100
+c)
+d)
+e)
+f)
+g)
 h)
 i)
 j)
 k)
 
+nuovo disciplinamento delle relazioni personali in caso di accordo tra i genitori, senza modifica dell'autorità parentale o del contributo di mantenimento
+(art. 134 cpv. 4);
+presentazione di un'istanza che ordini una rappresentanza del figlio in procedure di divorzio o di separazione (art. 146 cpv. 2 n. 2, art. 299 cpv. 2 lett. b
+CPC);
+consenso all'adozione di un minore sotto tutela (art. 265 cpv. 3);
+trasferimento dell'autorità parentale da un genitore all'altro a richiesta congiunta dei genitori (art. 298 cpv. 3);
+trasferimento dell'autorità parentale congiunta a richiesta congiunta
+(art. 298a cpv. 1);
 nomina di un curatore per l'accertamento della paternità e per disciplinare il
 mantenimento (art. 309, art. 308 cpv. 2);
 ordine di compilazione di un inventario e di consegna periodica di conti e rap porti sulla sostanza del figlio (art. 318 cpv. 3, art. 322 cpv. 2);
@@ -968,6 +962,9 @@ cantonale.
 3
 Non trovano applicazione le disposizioni sulla sospensione del termine, nonché su
 nuovi fatti e mezzi di prova.
+18
+
+210.100
 Art. 61
 
 VI. Disposizioni comuni
@@ -979,10 +976,6 @@ adulta, sono obbligate a dare avviso di tale minaccia.
 Chi è in possesso di direttive del paziente, deve comunicarle al medico curante,
 qualora venga a conoscenza dell'incapacità di discernimento della persona che le ha
 impartite.
-
-18
-
-210.100
 Art. 62
 2. Comunicazioni
 1
@@ -1016,6 +1009,10 @@ I costi delle misure sono a carico dell'interessato o di chi detiene l'autorità
 2
 In via subordinata sono a carico dell'ente pubblico competente per l'assistenza di
 diritto pubblico. Sono applicabili le disposizioni corrispondenti.
+
+19
+
+210.100
 Art. 64
 
 4. Archiviazione
@@ -1033,11 +1030,7 @@ che conserva gli atti.
 2
 La consultazione degli atti viene autorizzata se può essere fatto valere un interesse
 degno di tutela.
-19
-
-210.100
 3
-
 Decisioni concernenti la consultazione degli atti possono essere impugnate entro
 30 giorni con reclamo scritto all'autorità di vigilanza.
 Art. 65
@@ -1072,7 +1065,12 @@ in ragione di metà ciascuno al comune di domicilio e di attinenza, se il testat
 2.
 per intero al comune di attinenza, se il testatore era attinente del Cantone, ma
 domiciliato all'estero;
+
+20
+
+210.100
 3.
+
 in ragione di metà ciascuno al comune di domicilio e al Cantone, se il testatore era domiciliato nel Cantone, ma non attinente dello stesso.
 2
 Se il testatore era attinente di diversi comuni grigioni, la quota spettante al comune
@@ -1084,10 +1082,6 @@ Art. 68
 1
 Se l'eredità è devoluta a un ente pubblico, vengono applicate per analogia le disposizioni della presente legge concernenti l'inventario pubblico, in seguito a grida
 (art. 592).
-
-20
-
-210.100
 Art. 69 *
 
 II. Deposito e apertura di testamenti e contratti successori
@@ -1122,7 +1116,12 @@ Art. 72 *
 1
 Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a inol trare lo stesso al competente presidente del tribunale distrettuale per l'apertura, non
 appena è venuto a conoscenza del decesso del testatore.
+
+21
+
+210.100
 2
+
 Se il testatore è deceduto, gli eredi conosciuti devono essere convocati dinanzi
 all'ufficio distrettuale per l'apertura del testamento o del contratto successorio.
 L'apertura deve essere annotata nel registro.
@@ -1136,9 +1135,6 @@ orali dinanzi a ogni presidente di tribunale distrettuale giusta gli articoli 50
 Quest'ultimo deve consegnare alla competente istanza del comune di domicilio del
 testatore l'atto redatto dai testimoni o, in caso di dichiarazione orale, il relativo ver bale per la custodia o l'apertura.
 
-21
-
-210.100
 2.3.2. Della devoluzione dell'eredità
 Art. 74
 
@@ -1172,6 +1168,10 @@ Gli attivi e i passivi possono essere stimati; a tale scopo si può far capo ad 
 4
 Le indicazioni dell'inventario assicurativo non sono definitive per la divisione
 dell'eredità.
+
+22
+
+210.100
 Art. 76
 
 II Inventario pubblico
@@ -1190,11 +1190,7 @@ e compila con la maggior sollecitudine possibile l'inventario, facendosi assiste
 dall'amministratore dell'eredità. *
 2
 I fondi possono essere stimati dalle commissioni ufficiali di stima, altri beni patrimoniali per quanto necessario da periti.
-22
-
-210.100
 3
-
 Se sussistono dubbi sull'appartenenza di determinati beni patrimoniali all'eredità,
 ciò nonostante saranno stimati e inseriti nell'inventario con un apposito rinvio.
 Art. 78
@@ -1225,7 +1221,12 @@ caso, su altri organi di pubblicazione. *
 Il termine per l'inoltro delle pretese deve essere fissato per lo meno in un mese, a
 contare dal giorno della prima pubblicazione sul Foglio Ufficiale Cantonale. Nella
 pubblicazione si deve attirare l'attenzione dei creditori sulle conseguenze della mancata notifica.
+
+23
+
+210.100
 3
+
 A ogni creditore si dovrà rilasciare su richiesta e a spese dell'eredità un'attestazione
 dell'avvenuta notifica.
 Art. 81 *
@@ -1235,10 +1236,6 @@ Il presidente del tribunale distrettuale constata la chiusura dell'inventario no
 2
 I creditori morosi non possono beneficiare della proroga dei termini concessa dal
 presidente del tribunale distrettuale ai sensi dell'articolo 587.
-
-23
-
-210.100
 Art. 82
 III. Tariffa
 1
@@ -1271,16 +1268,6 @@ asserzioni da essa presentate, per quanto il codice civile 2)) non prescriva div
 Il tribunale può ordinare su istanza o d'ufficio ulteriori rilievi di prove.
 4
 Il giudice decide in libero apprezzamento la ripartizione delle spese.
-
-2.4. DEI DIRITTI REALI
-2.4.1. Delle parti costitutive ed accessorie
-Art. 86
-I. Parte costitutiva
-1
-Sono parti costitutive di un immobile tenore uso locale, ai sensi dell'articolo 642,
-fino a tanto che non sia provato uso contrario, specialmente:
-1.
-i muri e le cinte esistenti nel suolo;
 1)
 2)
 
@@ -1290,18 +1277,25 @@ CSC 219.300
 RS 210
 
 210.100
+2.4. DEI DIRITTI REALI
+2.4.1. Delle parti costitutive ed accessorie
+Art. 86
+I. Parte costitutiva
+1
+Sono parti costitutive di un immobile tenore uso locale, ai sensi dell'articolo 642,
+fino a tanto che non sia provato uso contrario, specialmente:
+1.
+i muri e le cinte esistenti nel suolo;
 2.
-3.
-4.
-5.
-6.
-
 tutto ciò che è fisso in un edificio per connessione di ferro e chiodo;
+3.
 armadi e specchi incastrati nella parete;
+4.
 i forni e focolari connessi al suolo o fissati mediante un muro tagliafuoco;
+5.
 le porte e finestre;
+6.
 le installazioni connesse per costruzione a un edificio, come macchine, motori, ascensori, tubazioni, condotte elettriche, impianti sanitari e di riscaldamento, caldaie, fosse di concime e simili.
-
 Art. 87
 II. Accessori
 1
@@ -1328,20 +1322,18 @@ Non rientrano in questo divieto di frazionamento piazze e terreni da fabbrica, g
 3
 I fondi assegnati nella procedura di raggruppamento dei terreni non possono essere
 nuovamente suddivisi in altre parcelle.
+
+25
+
+210.100
 4
+
 Il Dipartimento dell'interno e dell'economia pubblica 1) può autorizzare eccezioni
 per motivi importanti. Per l'autorizzazione al frazionamento della foresta è compe tente il Dipartimento costruzioni, trasporti e foreste.
 5
 I contratti di compra-vendita, di permuta e di divisione nonché le proposte di suddivisione particellare che contraddicono questo divieto di frazionamento sono, qualora non ci sia alcuna autorizzazione d'eccezione, nulli e non possono essere iscritti a
 registro fondiario.
 
-1)
-
-Ora Dipartimento dell'economia pubblica e socialità
-
-25
-
-210.100
 2.4.3. Dei diritti di vicinato
 Art. 89 *
 
@@ -1391,14 +1383,18 @@ un'altezza di 3 m; il vicino può pretendere che ogni anno in autunno essi venga
 0,30 m per le vigne.
 2
 Se il fondo vicino è un vigneto, queste distanze aumentano della metà della loro di mensione, fatta eccezione della distanza per le vigne.
-3
-Il diritto di sollevare opposizione contro la violazione delle norme sulle distanze si
-prescrive dopo cinque anni a contare dalla piantagione. Le disposizioni del presente
-articolo valgono per analogia per le piante e gli arbusti selvatici.
+1)
 
 26
 
+Ora Dipartimento dell'economia pubblica e socialità
+
 210.100
+3
+
+Il diritto di sollevare opposizione contro la violazione delle norme sulle distanze si
+prescrive dopo cinque anni a contare dalla piantagione. Le disposizioni del presente
+articolo valgono per analogia per le piante e gli arbusti selvatici.
 Art. 97
 2. Risarcimento causa privazione di luce o sole
 1
@@ -1435,7 +1431,12 @@ Art. 99
 Ognuno dei due comproprietari, nei limiti della legge, ha il diritto, a proprie spese,
 di innalzare il muro tagliafuoco oppure di spingerlo più profondamente nel suolo. Se
 il vicino costruisce a ridosso del nuovo muro, dovrà pagare il rispettivo importo delle spese a norma dell'articolo 98 capoverso 3 della presente legge.
+
+27
+
+210.100
 2
+
 Se le esigenze di una nuova costruzione o di una trasformazione lo richiedono, il
 proprietario che costruisce può demolire il muro tagliafuoco esistente e sostituirlo
 con uno nuovo. Egli dovrà assumersi da solo le spese e usare all'occorrenza sul proprio fondo il suolo necessario per lo spessore maggiore del muro. Egli deve risarcire
@@ -1446,11 +1447,7 @@ Da nessuna parte si potranno fare nel muro divisorio tagliafuoco modifiche edili
 che ne pregiudichino la funzione; in modo particolare non si potranno immettere nel
 muro tagliafuoco travi, armadi o altri incavi che si addentrano più di 5 cm nella metà
 del muro.
-27
-
-210.100
 4
-
 Per il resto per l'obbligo di manutenzione di muri tagliafuoco in comune fa stato
 l'articolo 698.
 Art. 100
@@ -1485,6 +1482,9 @@ Si presume che le recinzioni dei fondi chiusi da ogni lato siano accessori dei m
 Riguardo alle recinzioni che racchiudono fondi dal lato delle strade, dalle piazze
 pubbliche, dei boschi e dei pascoli comunali, si presume che esse facciano parte del
 fondo recintato.
+28
+
+210.100
 Art. 102
 XII. Ciglioni e fossi
 1
@@ -1494,12 +1494,7 @@ Art. 103
 XIII. Utilizzazione del suolo altrui
 1
 Il vicino deve tollerare l'accesso al proprio fondo o la temporanea utilizzazione dello stesso, se ciò è indispensabile per erigere, riparare o ricostruire sul confine una re cinzione, un edificio o un altro impianto edilizio.
-
-28
-
-210.100
 2
-
 Egli deve essere avvisato tempestivamente e ha diritto al pieno risarcimento del
 danno.
 Art. 104
@@ -1529,6 +1524,10 @@ risarcimento, esigere dai proprietari dei fondi inferiori di permettere il trans
 2
 L'estrazione del legname mediante risine dovrà avvenire d'inverno se fattibile e in
 modo che arrechi il minor danno possibile ai fondi inferiori.
+
+29
+
+210.100
 Art. 106
 XVI. Sentieri campestri c forestali
 1
@@ -1540,10 +1539,6 @@ proprietari partecipano alla costruzione. Altri proprietari di fondi possono acq
 in un secondo tempo i codiritti mediante compera.
 3
 Restano riservate le disposizioni concernenti le migliorie del suolo.
-
-29
-
-210.100
 Art. 107
 XVII. Vie d'inverno
 1
@@ -1572,30 +1567,26 @@ una nuova demarcazione. Il presidente del tribunale distrettuale deve invitare t
 vicini confinanti interessati e all'occorrenza un geometra alla seduta di sopralluogo.
 Egli deve redigere un verbale e fissarvi in modo particolare il risultato della trattati va. Il verbale deve essere sottoscritto da lui e dai partecipanti alle trattative. L'accer tamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debita mente citati, riservata la comprova della sua inesattezza anche per coloro che non
 hanno ottemperato alla citazione senza motivo sufficiente. *
+
+30
+
+210.100
 3
+
 L'impugnazione si conforma al Codice di procedura civile 1). *
+
 Art. 110
 III. Terminazione in sede di misurazione
 1
 Per la terminazione e la rettifica dei confini in sede di misurazione catastale fanno
 stato le norme federali e cantonali.
 Art. 111
+IV. Archivi pubblici *
 1
 …*
 2
 …*
-
-1)
-
-30
-
-RS 272
-
-IV. Archivi pubblici *
-
-210.100
 3
-
 Il Governo può regolare mediante ordinanza 2)) l'amministrazione degli archivi pubblici. Esso è autorizzato ad adottare misure allo scopo di rendere accessibili alla ri cerca gli archivi dei comuni nonché degli enti e delle istituzioni di diritto pubblico.
 4
 …*
@@ -1628,7 +1619,17 @@ modo rilevante;
 se la deviazione deve avvenire fuori dei confini cantonali.
 2
 Il Governo può, per motivi d'interesse pubblico, rifiutare l'autorizzazione o subordinarla a condizioni cautelari.
+1)
+2)
+
+RS 272
+CSC 490.150
+
+31
+
+210.100
 3
+
 Il presente articolo è applicabile anche alle acque pubbliche, riservate le disposizioni diverse del diritto pubblico.
 Art. 114
 III. Ruscelli privati
@@ -1638,13 +1639,6 @@ a danno di un altro cointeressato.
 2
 I proprietari sono tenuti a cedere l'acqua eccedente a proprietari di altri fondi, in
 quanto questa sia necessaria per la loro coltivazione e specialmente anche per l'irrigazione. Restano riservati rapporti giuridici esistenti, deroganti da ciò.
-2)
-
-CSC 490.150
-
-31
-
-210.100
 Art. 115
 IV. Sorgenti d'acqua minerale
 1
@@ -1682,7 +1676,12 @@ le strade appartenenti allo Stato.
 3
 Ai fiumi e ai ruscelli sono parificate le sorgenti che hanno una portata tale che il
 loro deflusso dalle origini ha il carattere di un ruscello o di un fiume.
+
+32
+
+210.100
 4
+
 Se il territorio di due comuni è separato da acque o strade, si presume che la loro li nea di mezzo costituisca il confine tra il territorio e la proprietà dei due comuni.
 Art. 120
 b) Uso pubblico e godimento particolare
@@ -1692,10 +1691,6 @@ all'uso pubblico.
 2
 Fintanto che queste cose servono all'uso pubblico, non si possono acquistare su di
 esse diritti particolari di godimento di fronte all'ente pubblico, se non in virtù di concessioni. È esclusa l'occupazione o la prescrizione acquisitiva.
-
-32
-
-210.100
 Art. 121
 V. Acqua freatica
 1
@@ -1725,14 +1720,6 @@ Il proprietario gravato ha il diritto di riscattare il diritto di pascolo contro
 2
 Restano riservate le disposizioni della legislazione forestale concernenti il riscatto
 per motivi di polizia forestale.1)
-Art. 124
-3. Riscatto contro cessioni di terreno
-1
-Se un comune o un consorzio ha un diritto di pascolo sul terreno appartenente a un
-altro comune o consorzio, la corporazione a cui spetta questo diritto è tenuta a permettere il riscatto solo contro cessione in proprietà di una corrispondente porzione
-dell'immobile gravato.
-2
-Il medesimo diritto compete inoltre ai proprietari privati di alpi, i quali abbisogna no di un rifugio contro la neve per il loro bestiame.
 
 1)
 
@@ -1741,6 +1728,14 @@ Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
 33
 
 210.100
+Art. 124
+3. Riscatto contro cessioni di terreno
+1
+Se un comune o un consorzio ha un diritto di pascolo sul terreno appartenente a un
+altro comune o consorzio, la corporazione a cui spetta questo diritto è tenuta a permettere il riscatto solo contro cessione in proprietà di una corrispondente porzione
+dell'immobile gravato.
+2
+Il medesimo diritto compete inoltre ai proprietari privati di alpi, i quali abbisogna no di un rifugio contro la neve per il loro bestiame.
 Art. 125
 
 II. Diritto di far legna
@@ -1776,7 +1771,15 @@ Il riscatto del pascolo pubblico su fondi privati è garantito.
 Ogni comune può decidere il riscatto del pascolo pubblico per il suo territorio o,
 dove ci sono motivi speciali, anche solo per una parte dello stesso. Fino a tanto che
 non è avvenuto il riscatto generale, è compito dei proprietari dei fondi riscattati pro teggerli mediante recinzione o altre opere dalla pascolazione pubblica.
+1)
+
+34
+
+Vedi art. 42 seg. legge forestale, CSC 920.100
+
+210.100
 4
+
 I proprietari i cui fondi sono stati riscattati dal pascolo pubblico, possono essere
 esclusi dal comune dalla partecipazione al traso con quella parte del loro bestiame
 che corrisponde alla diminuzione del terreno soggetto al pascolo pubblico, avvenuta
@@ -1786,13 +1789,7 @@ Nei comuni dove il pascolo pubblico serve al bene comune, esso potrà essere int
 redento mediante riscatto. La decisione del Governo è definitiva. L'introduzione può
 essere decisa solo con il consenso di due terzi di tutti i proprietari di fondi, ai quali
 appartengono almeno i due terzi del terreno soggetto al pascolo pubblico. *
-1)
 
-34
-
-Vedi art. 42 seg. legge forestale, CSC 920.100
-
-210.100
 2.4.8. Del pegno immobiliare
 Art. 129
 I. Purgazione delle ipoteche
@@ -1823,8 +1820,19 @@ Un'ipoteca legale che prevale su tutti gli altri pegni sussiste:
 1. * per i premi dell'Assicurazione fabbricati dovuti dal proprietario del fondo;
 2. * per i contributi dovuti da immobili ed edifici a imprese di utilità pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari, acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari
 e simili) fatta eccezione per le periodiche tasse di utilizzazione;
+1)
+2)
+
+RS 210
+CSC 801.100
+
+35
+
+210.100
 3.
+
 per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie.3)
+
 Art. 132
 3. Costituzione e durata
 1
@@ -1833,19 +1841,7 @@ entro due anni dalla data di scadenza non viene iscritta a registro fondiario. P
 l'aumento di valore accertato con l'imposta sul reddito, sugli utili o l'imposta supplementare nonché per l'imposta sugli immobili la scadenza è di due anni. *
 2
 La sospensione degli atti esecutivi, la moratoria o l'impugnazione del credito da garantire non sospendono la decorrenza dei termini.
-1)
-2)
-3)
-
-RS 210
-CSC 801.100
-CSC 915.100
-
-35
-
-210.100
 3
-
 Se il credito si estingue mediante ammortamento, prescrizione, condono o in altro
 modo, si estingue in ogni caso anche l'ipoteca.
 4
@@ -1876,9 +1872,15 @@ dell'avente diritto oppure su disposizione del giudice.
 Chi fa valere un interesse tutelabile, può esigere la cancellazione dell'ipoteca. Se
 l'avente diritto si rifiuta di autorizzare la totale o parziale cancellazione, entro il ter mine di 30 giorni egli deve emanare una relativa decisione impugnabile.
 Art. 135 *
+3)
+
+36
+
+CSC 915.100
 
 …
 
+210.100
 2.4.9. Del pegno mobiliare
 Art. 136
 1. Ordinanza d'esecuzione e d'attuazione
@@ -1888,9 +1890,6 @@ bestiame, in cui vengono designati i circoli e i funzionari.
 2
 Il Governo è competente per emanare un'ordinanza sull'esercizio del prestito a pe gno e del mestiere di rigattiere.
 
-36
-
-210.100
 2.4.10. Del registro fondiario
 Art. 137 *
 
@@ -1930,6 +1929,10 @@ Art. 140 *
 4. Segretezza
 1
 Gli impiegati degli uffici del registro fondiario soggiacciono all'obbligo di discrezione.
+
+37
+
+210.100
 Art. 141 *
 5. Ricusa
 1
@@ -1942,13 +1945,6 @@ Se l'ufficiale del registro fondiario e i supplenti sono contemporaneamente in s
 di ricusa, l'organo di vigilanza designa un supplente straordinario.
 4
 L'organo di vigilanza decide in caso di controversie in merito alla ricusa.
-1)
-
-CSC 210.300
-
-37
-
-210.100
 Art. 142 *
 
 6. Rimedi giuridici
@@ -1984,21 +1980,23 @@ II. Tenuta del registro fondiario
 1. Intavolazione dei fondi senza padrone e di dominio pubblico
 1
 I fondi senza padrone e i fondi di dominio pubblico devono essere intavolati nel registro fondiario.
+1)
+2)
+
+38
+
+CSC 210.300
+CSC 370.100
+
+210.100
 2
+
 I fondi senza padrone e i fondi di dominio pubblico dei comuni politici possono essere intavolati nel registro fondiario sulla base di una dichiarazione di intavolazione.
 Art. 145a * 2. Restrizioni della proprietà fondate sul diritto pubblico
 1
 Le restrizioni di diritto pubblico cantonale e comunale decise per un determinato
 fondo che limitano durevolmente l'uso del fondo o la facoltà di disporne o che impongono durevolmente al proprietario un obbligo inerente al fondo devono essere
 menzionate nel registro fondiario.
-
-2)
-
-38
-
-CSC 370.100
-
-210.100
 Art. 145b * 3. Obbligo di conservazione
 1
 Gli atti del registro fondiario cartaceo devono essere conservati in modo opportuno
@@ -2028,6 +2026,10 @@ Art. 146a * 2. Disponibilità dei dati
 1
 I circondari del registro fondiario mettono a disposizione i loro dati del registro
 fondiario per l'allestimento e l'esercizio di sistemi d'informazione elettronici ammes si.
+
+39
+
+210.100
 Art. 146b * 3. Portale d'informazione elettronico
 1
 In base a particolari accordi, il servizio specializzato rilascia alle persone o alle isti tuzioni aventi diritto in virtù del diritto federale l'autorizzazione all'accesso elettronico nella procedura di richiamo.
@@ -2037,10 +2039,6 @@ dei dati e revoca immediatamente il diritto d'accesso in caso di ottenimento abu
 o elaborazione abusiva dei dati.
 3
 Con domanda scritta al servizio specializzato, i proprietari fondiari possono richiedere di prendere visione dei protocolli concernenti i loro fondi.
-
-39
-
-210.100
 Art. 146c * 4. Pubblicazione dei dati in internet
 1
 Il Cantone pubblica in internet i dati del libro mastro ottenibili senza far valere un
@@ -2077,6 +2075,9 @@ b)
 la verifica dei diritti iscritti e il loro trasferimento nello stato aggiornato nel registro fondiario federale;
 c)
 la cancellazione di diritti non idonei all'iscrizione e di quelli decaduti.
+40
+
+210.100
 Art. 147a * 2. Disposizione
 1
 L'organo di vigilanza stabilisce l'inizio e il comprensorio della procedura d'introduzione.
@@ -2086,12 +2087,7 @@ il registro fondiario.
 Art. 147b * 3. Procedura
 1
 Il comune incarica l'ufficio del registro fondiario di introdurre il registro fondiario.
-
-40
-
-210.100
 2
-
 L'ufficio del registro fondiario emana una grida per la notificazione per l'iscrizione,
 la modifica o la cancellazione di diritti e li aggiorna. Se l'introduzione del registro
 fondiario avviene in base all'acquisto della proprietà a seguito di un raggruppamento
@@ -2879,6 +2875,16 @@ Decisione
 11.06.2014
 11.06.2014
 11.06.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 48
 
@@ -2887,21 +2893,60 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 Art. 147d
 Art. 148
 Art. 155
 Art. 156
+Art. 20 cpv. 1
+Art. 20 cpv. 2
+Art. 20a cpv. 1
+Art. 20a cpv. 2
+Art. 38 cpv. 1, a)
+Art. 38 cpv. 1, b)
+Art. 38 cpv. 1, c)
+Art. 38 cpv. 1, d)
+Art. 38 cpv. 1, e)
+Art. 51 cpv. 1, b)
 
 Cambiamento
 introduzione
 revisione totale
 revisione totale
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 210.100
 
@@ -2942,10 +2987,14 @@ Titolo 1.2.
 Art. 17
 Art. 20 cpv. 1
 Art. 20 cpv. 1
+Art. 20 cpv. 1
+Art. 20 cpv. 2
 Art. 20 cpv. 2
 Art. 20 cpv. 2
 Art. 20 cpv. 3
 Art. 20a
+Art. 20a cpv. 1
+Art. 20a cpv. 2
 Art. 20b
 Art. 20c
 Art. 20d
@@ -2964,10 +3013,6 @@ Art. 25a
 Art. 25a
 Art. 25a cpv. 1
 Art. 25a cpv. 2
-Art. 32 cpv. 3
-Art. 32 cpv. 5
-Titolo 2.2.
-Art. 69
 
 Decisione
 12.06.1994
@@ -3005,10 +3050,14 @@ Decisione
 18.10.2004
 20.10.2004
 31.08.2006
+13.01.2015
 20.10.2004
 31.08.2006
+13.01.2015
 20.10.2004
 20.10.2004
+13.01.2015
+13.01.2015
 20.10.2004
 20.10.2004
 20.10.2004
@@ -3026,10 +3075,6 @@ Decisione
 25.06.1995
 31.08.2006
 22.10.2007
-16.06.2010
-31.08.2006
-31.08.2006
-07.12.2011
 16.06.2010
 
 Entrata in vigore
@@ -3068,10 +3113,14 @@ Entrata in vigore
 01.05.2005
 01.01.2005
 01.01.2007
+01.01.2016
 01.01.2005
 01.01.2007
+01.01.2016
 01.01.2005
 01.01.2005
+01.01.2016
+01.01.2016
 01.01.2005
 01.01.2005
 01.01.2005
@@ -3089,10 +3138,6 @@ Entrata in vigore
 25.06.1995
 01.07.2007
 01.01.2008
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2013
 01.01.2011
 
 Cambiamento
@@ -3133,8 +3178,12 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 introduzione
 introduzione
+modifica
+modifica
 introduzione
 introduzione
 introduzione
@@ -3153,10 +3202,6 @@ introduzione
 modifica titolo
 modifica
 modifica
-modifica
-modifica
-modifica
-revisione totale
 
 Rimando AGS
 2010, 2483
@@ -3183,17 +3228,28 @@ Rimando AGS
 2006, 3311
 2010, 2483
 2006, 3311
+2015-005
 2006, 3311
+2015-005
+2015-005
+2015-005
 01.01.2011
-2010, 2483
-2006, 3311
-2006, 3311
 2010, 2483
 
 49
 
 210.100
 Elemento
+Art. 32 cpv. 3
+Art. 32 cpv. 5
+Titolo 2.2.
+Art. 38 cpv. 1, a)
+Art. 38 cpv. 1, b)
+Art. 38 cpv. 1, c)
+Art. 38 cpv. 1, d)
+Art. 38 cpv. 1, e)
+Art. 51 cpv. 1, b)
+Art. 69
 Art. 70 cpv. 1
 Art. 72
 Art. 73 cpv. 1
@@ -3250,20 +3306,20 @@ Art. 146
 Art. 146a
 Art. 146b
 Art. 146c
-Art. 146d
-Art. 146e
-Art. 147
-Art. 147a
-Art. 147b
-Art. 147c
-Art. 147d
-Art. 148
-Art. 153a
-Art. 155
 
 50
 
 Decisione
+31.08.2006
+31.08.2006
+07.12.2011
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
@@ -3320,18 +3376,18 @@ Decisione
 11.06.2014
 11.06.2014
 11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-07.12.2011
-11.06.2014
 
 Entrata in vigore
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3388,18 +3444,18 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2013
-01.01.2015
 
 Cambiamento
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+revisione totale
 modifica
 revisione totale
 modifica
@@ -3456,18 +3512,17 @@ revisione totale
 introduzione
 introduzione
 introduzione
-introduzione
-introduzione
-revisione totale
-introduzione
-introduzione
-introduzione
-introduzione
-revisione totale
-introduzione
-revisione totale
 
 Rimando AGS
+2006, 3311
+2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2010, 2483
 2010, 2483
 2010, 2483
 2010, 2483
@@ -3488,6 +3543,16 @@ Rimando AGS
 
 210.100
 Elemento
+Art. 146d
+Art. 146e
+Art. 147
+Art. 147a
+Art. 147b
+Art. 147c
+Art. 147d
+Art. 148
+Art. 153a
+Art. 155
 Art. 156
 Titolo 3.1.5.
 Art. 160a
@@ -3495,17 +3560,47 @@ Art. 163
 
 Decisione
 11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+07.12.2011
+11.06.2014
+11.06.2014
 16.06.2010
 16.06.2010
 07.12.2011
 
 Entrata in vigore
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2013
+01.01.2015
+01.01.2015
 01.01.2011
 01.01.2011
 01.01.2013
 
 Cambiamento
+introduzione
+introduzione
+revisione totale
+introduzione
+introduzione
+introduzione
+introduzione
+revisione totale
+introduzione
+revisione totale
 abrogazione
 introduzione
 introduzione
