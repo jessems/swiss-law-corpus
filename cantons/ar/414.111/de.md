@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/414.111/versions/888/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/414.111/versions/995/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung
 
 (kant. BBV)
 
-vom 11.12.2007 (Stand 01.01.2015)
+vom 11.12.2007 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -33,13 +33,13 @@ verordnet:
 
 # (2.) II. Organe
 
-###### Art. 2 Departement Bildung
+###### Art. 2 Departement Bildung und Kultur \*
 
 <sup>1</sup> Der Vollzug der Bestimmungen der Berufsbildungsgesetzgebung obliegt dem Amt für Mittel- und Hochschulen und Berufsbildung[^2].
 
 ###### Art. 3 Schulreglement der Berufsfachschule und Lehrpläne \*
 
-<sup>1</sup> Das Departement Bildung erlässt für die Berufsfachschule ein Schulreglement. Dieses bestimmt mindestens:
+<sup>1</sup> Das Departement Bildung und Kultur erlässt für die Berufsfachschule ein Schulreglement. Dieses bestimmt mindestens: \*
 
 - a) die Organisationsstruktur;
 - b) die Aufgaben, Kompetenzen und Zuständigkeiten;
@@ -47,7 +47,7 @@ verordnet:
 - d) das Absenzenwesen;
 - e) die Disziplinarmassnahmen.
 
-<sup>2</sup> Das Departement Bildung erlässt Rahmenlehrpläne für diejenigen Ausbildungen, welche nicht bereits geregelt sind und legt die Schwerpunkte innerhalb der Vorgaben des Bundes fest. \*
+<sup>2</sup> Das Departement Bildung und Kultur erlässt Rahmenlehrpläne für diejenigen Ausbildungen, welche nicht bereits geregelt sind und legt die Schwerpunkte innerhalb der Vorgaben des Bundes fest. \*
 
 ###### Art. 4 Berufsbildungskommission
 
@@ -64,7 +64,7 @@ verordnet:
 <sup>6</sup> Der Berufsbildungskommission obliegen namentlich:
 
 - a) Stellungnahme zur Bildungsstrategie und zu den Angeboten, Massnahmen und Pilotprojekten in der Berufs- und Weiterbildung und der Berufs-, Studien- und Laufbahnberatung;
-- b) Beratung des Departements Bildung in allen Fragen der Berufs- und Weiterbildung und der Berufs-, Studien- und Laufbahnberatung;
+- b) \* Beratung des Departements Bildung und Kultur in allen Fragen der Berufs- und Weiterbildung und der Berufs-, Studien- und Laufbahnberatung;
 - c) Kenntnisnahme der Berichte der Kantonalen Berufs- und Weiterbildung, der kantonalen Berufsfachschulen und weiterführenden Schulen, der Prüfungskommission sowie privaten Bildungsinstitutionen, mit welchen eine Leistungsvereinbarung abgeschlossen wurde.
 
 <sup>7</sup> Die Mitglieder der Berufsbildungskommission haben in Absprache mit der Schulleitung das Recht, den Unterricht in Brückenangeboten und der beruflichen Grundbildung zu besuchen.
@@ -119,7 +119,7 @@ verordnet:
 
 <sup>1</sup> Lernende, welche gegen das Schulreglement verstossen oder welche durch ihr Verhalten den ordentlichen Schulbetrieb oder den Praktikumseinsatz erheblich beeinträchtigen und denen zuvor erfolglos ein schriftlicher Verweis erteilt wurde, können von der Leitung vorzeitig aus einem Brückenangebot entlassen werden.
 
-<sup>2</sup> Das Departement Bildung, die Erziehungsberechtigten und die Lernenden sind vor einem Ausschluss anzuhören.
+<sup>2</sup> Das Departement Bildung und Kultur, die Erziehungsberechtigten und die Lernenden sind vor einem Ausschluss anzuhören. \*
 
 ###### Art. 8 Qualitätssicherung und -entwicklung
 
@@ -371,7 +371,7 @@ verordnet:
 - c) schriftlicher Verweis;
 - d) Androhung des Schulausschlusses bei erneutem Fehlverhalten.
 
-<sup>2</sup> Das Departement Bildung erlässt eine Disziplinarordnung für die Berufsfachschule.
+<sup>2</sup> Das Departement Bildung und Kultur erlässt eine Disziplinarordnung für die Berufsfachschule. \*
 
 # (9.) IX. Inkrafttreten
 
@@ -398,24 +398,36 @@ Lf. Nr. / Abl. 1058
 | 09.12.2014 | 01.01.2015 | Art. 12 Abs. 2 | eingefügt | 1277 / 2014, S. 1356 |
 | 09.12.2014 | 01.01.2015 | Art. 12 Abs. 3 | eingefügt | 1277 / 2014, S. 1356 |
 | 09.12.2014 | 01.01.2015 | Art. 13 Abs. 2 | geändert | 1277 / 2014, S. 1356 |
+| 11.05.2015 | 01.01.2016 | Art. 2 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 6, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1058 |
+| Art. 2 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 3 | 09.12.2014 | 01.01.2015 | Titel geändert | 1277 / 2014, S. 1356 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 3 Abs. 2 | 09.12.2014 | 01.01.2015 | geändert | 1277 / 2014, S. 1356 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 6, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Titel 2a | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 4a | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 4b | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 4c | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 7 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10 Abs. 2 | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 12 | 09.12.2014 | 01.01.2015 | Titel geändert | 1277 / 2014, S. 1356 |
 | Art. 12 Abs. 1 | 09.12.2014 | 01.01.2015 | geändert | 1277 / 2014, S. 1356 |
 | Art. 12 Abs. 2 | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 12 Abs. 3 | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 13 Abs. 2 | 09.12.2014 | 01.01.2015 | geändert | 1277 / 2014, S. 1356 |
+| Art. 39 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: EG zum BBG (bGS 414.11)
 [^2]: Nachfolgend Amt genannt.
