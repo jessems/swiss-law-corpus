@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20150501-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 1° maggio 2015)
+del 21 marzo 1997 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;2
@@ -199,9 +199,8 @@ in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
 Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati
 internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali,
 in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
-Introdotto dal n. I 1 della LF del 26 set. 2014 sulla competenza di concludere trattati
-internazionali di portata limitata e sull’applicazione provvisoria dei trattati internazionali,
-in vigore dal 1° mag. 2015 (RU 2015 969; FF 2012 969).
+Introdotto dal n. I 1 della LF del 8 ott. 2004 sull’applicazione provvisoria di trattati
+internazionali, in vigore dal 1° apr. 2005 (RU 2005 1245; FF 2004 665 883).
 
 3
 
@@ -924,12 +923,53 @@ Strumenti di direzione
 In seno al dipartimento il capo di dipartimento ha per principio il diritto illimitato di
 dare istruzioni, procedere a controlli e intervenire personalmente. Sono salve le
 disposizioni particolari concernenti talune unità amministrative o le competenze specifiche conferite dalla legislazione federale.
+Art. 38a35
+
+Convenzioni sulle prestazioni
+
+1 I dipartimenti gestiscono mediante convenzioni annuali sulle prestazioni:
+
+a.
+
+le unità amministrative dell’Amministrazione federale centrale;
+
+b.
+
+le unità amministrative dell’Amministrazione federale decentralizzata che
+non tengono una contabilità propria.
+
+2 Il Controllo federale delle finanze è escluso dalla gestione mediante convenzione
+
+sulle prestazioni. Il Consiglio federale può prevedere altre eccezioni.
+3 Se gruppi e uffici gestiscono unità amministrative che dispongono di un proprio
+
+preventivo globale, il dipartimento può delegare loro la competenza di concludere le
+convenzioni sulle prestazioni con tali unità amministrative.
+4 Nella convenzione sulle prestazioni i compiti delle unità amministrative sono arti-
+
+colati in progetti e gruppi di prestazioni. I compiti devono essere associati a obiettivi
+misurabili.
+5 Le unità amministrative presentano annualmente un rapporto sul conseguimento
+
+degli obiettivi. All’inizio di ogni programma di legislatura controllano la struttura e
+gli obiettivi dei loro gruppi di prestazioni.
 Art. 39
 
 Collaboratori personali
 
 Il capo di dipartimento può nominare collaboratori personali, di cui definisce i compiti.
+35
+
+14
+
+Introdotto dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
+dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+
+Organizzazione del Governo e dell’Amministrazione. L
+
 Art. 40
+
+172.010
 
 Informazione
 
@@ -954,13 +994,6 @@ Funzioni
 
 ganizzazione e nel coordinamento delle attività dipartimentali, come pure negli
 affari che competono al capo di dipartimento.
-
-14
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-172.010
-
 2 Assume compiti di vigilanza conformemente alle istruzioni del capo di diparti-
 
 mento.
@@ -993,20 +1026,13 @@ dipartimenti. Con l’approvazione del Consiglio federale possono riunire gli uf
 gruppi.
 5 I direttori definiscono la struttura particolareggiata dei loro uffici.
 
-Art. 4435
+15
 
-Unità amministrative GEMAP
+172.010
 
-1 Il Consiglio federale può gestire unità amministrative idonee mediante mandati di
+Consiglio federale e Amministrazione federale
 
-prestazione e preventivo globale (unità amministrative GEMAP). A tale scopo esso
-si attiene ai principi della gestione amministrativa orientata ai risultati.
-2 Nel mandato di prestazione, le prestazioni delle unità amministrative GEMAP sono
-
-articolate secondo gruppi di prodotti.
-3 Prima di assegnare un mandato di prestazione, il Consiglio federale consulta le
-
-commissioni parlamentari competenti.
+Art. 4436
 Art. 45
 
 Direzione e responsabilità
@@ -1015,19 +1041,8 @@ I direttori dei gruppi e degli uffici sono responsabili di fronte ai loro superi
 direzione delle unità amministrative loro subordinate e dell’esecuzione dei compiti
 loro assegnati.
 
-35
-
-Nuovo testo giusta l’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della
-Confederazione, in vigore dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
-
-15
-
-172.010
-
-Consiglio federale e Amministrazione federale
-
-Sezione 4: Segretari di Stato36
-Art. 45a37
+Sezione 4: Segretari di Stato37
+Art. 45a38
 
 Nomina e funzione
 
@@ -1039,7 +1054,7 @@ Segreteria di Stato.
 2 I segretari di Stato assistono e sgravano i capi di dipartimento segnatamente nelle
 
 relazioni con l’estero.
-Art. 4638
+Art. 4639
 
 Conferimento temporaneo del titolo di «segretario di Stato»
 
@@ -1047,11 +1062,20 @@ Il Consiglio federale può conferire temporaneamente il titolo di «segretario d
 a persone dell’Amministrazione federale che, su suo mandato, rappresentano la
 Svizzera in negoziati internazionali al più alto livello.
 
-Capitolo 3:39 Emolumenti
+Capitolo 3:40 Emolumenti
 Art. 46a
 1 Il Consiglio federale emana disposizioni sulla riscossione di adeguati emolumenti
 per le decisioni e le prestazioni di servizi dell’amministrazione federale.
 2 Esso stabilisce le modalità di riscossione, in particolare:
+
+36
+
+37
+38
+39
+40
+
+16
 
 a.
 
@@ -1060,6 +1084,22 @@ la procedura di riscossione;
 b.
 
 l’ammontare degli emolumenti;
+
+Abrogato dal n. 2 dell’all. alla LF del 26 set. 2014 (Nuovo modello di gestione
+dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 1583; FF 2014
+711).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
+FF 2002 1895, 2010 6895).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
+FF 2002 1895, 2010 6895).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
+(RU 2013 4549; FF 2002 1895, 2010 6895).
+Introdotto dal n. I 3 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
+dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
+
+Organizzazione del Governo e dell’Amministrazione. L
+
+172.010
 
 c.
 
@@ -1077,26 +1117,6 @@ equivalenza e del principio di copertura dei costi.
 4 Può prevedere eccezioni all’assoggettamento se la decisione o la prestazione di
 
 servizi riveste un interesse pubblico preponderante.
-
-36
-37
-38
-39
-
-16
-
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014
-(RU 2013 4549; FF 2002 1895, 2010 6895).
-Introdotto dal n. I 3 della LF del 19 dic. 2003 sul programma di sgravio 2003, in vigore
-dal 1° gen. 2005 (RU 2004 1633; FF 2003 4857).
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-172.010
 
 Titolo quarto: Competenze, pianificazione e coordinamento
 Capitolo 1: Competenze
@@ -1123,7 +1143,7 @@ rale sull’organizzazione giudiziaria. Se il ricorso al Consiglio federale è i
 
 materia, in quanto le relative decisioni siano impugnabili con ricorso al Tribunale
 amministrativo federale. Rimane salvo il ricorso contro le decisioni del Consiglio
-federale di cui all’articolo 33 lettere a e b della legge del 17 giugno 200540 sul Tribunale amministrativo federale.41
+federale di cui all’articolo 33 lettere a e b della legge del 17 giugno 200541 sul Tribunale amministrativo federale.42
 Art. 48
 
 Attività normativa
@@ -1134,7 +1154,20 @@ di diritto. Esso tiene conto al riguardo della portata di tali norme.
 2 Una tale delega a gruppi o uffici è ammissibile soltanto se autorizzata da una legge
 
 federale o da un decreto federale di obbligatorietà generale.
-Art. 48a42
+
+41
+42
+
+RS 173.32
+Nuovo testo giusta il n. 9 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+
+17
+
+172.010
+Art. 48a43
+
+Consiglio federale e Amministrazione federale
 
 Conclusione di trattati internazionali
 
@@ -1143,24 +1176,11 @@ Conclusione di trattati internazionali
 trattati internazionali. Per trattati di portata limitata, può delegare questa competenza
 anche a un aggruppamento o a un ufficio federale.
 2 Riferisce annualmente all’Assemblea federale sui trattati conclusi da esso stesso,
-dai dipartimenti, dagli aggruppamenti o dagli uffici federali.
+dai dipartimenti, dagli aggruppamenti o dagli uffici federali. Soltanto la Delegazione
+delle Commissioni della gestione viene informata dei trattati non pubblicati in virtù
+dell’articolo 6 della legge del 18 giugno 200444 sulle pubblicazioni ufficiali.45
 
-40
-41
-42
-
-RS 173.32
-Nuovo testo giusta il n. 9 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
-1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-
-17
-
-172.010
 Art. 49
-
-Consiglio federale e Amministrazione federale
 
 Diritto di firma
 
@@ -1180,7 +1200,7 @@ c.
 ad altre persone della segreteria generale nell’ambito delle competenze del
 dipartimento quale istanza di ricorso.
 
-2 Parimenti può delegare la firma di decisioni.43
+2 Parimenti può delegare la firma di decisioni.46
 3 I direttori dei gruppi e degli uffici regolano il diritto di firma nel loro settore di
 
 competenza.
@@ -1201,7 +1221,26 @@ dei capi di dipartimento.
 loro competenza, con altre autorità e servizi federali, cantonali e comunali, nonché
 con privati.
 
-Capitolo 2: Pianificazione e coordinamento44
+43
+44
+45
+46
+
+18
+
+Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
+1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+RS 170.512
+Nuovo testo giusta il n. 1 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3977; FF 2013 6069).
+Nuovo testo giusta il n. II 5 della LF del 20 mar. 2008 concernente l’aggiornamento
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+
+Organizzazione del Governo e dell’Amministrazione. L
+
+172.010
+
+Capitolo 2: Pianificazione e coordinamento47
 Art. 51
 
 Pianificazione
@@ -1221,21 +1260,6 @@ Conferenza dei segretari generali
 1 La Conferenza dei segretari generali dirige, sotto la presidenza del cancelliere della
 
 Confederazione, i lavori di coordinamento in seno all’Amministrazione federale.
-43
-44
-
-18
-
-Nuovo testo giusta il n. II 5 della LF del 20 mar. 2008 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
-commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941;
-FF 2007 6027).
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-172.010
-
 2 Essa assume il coordinamento di compiti o affari dei quali non si occupa nessun
 
 altro organo di coordinamento, specialmente nel quadro della preparazione degli
@@ -1245,20 +1269,44 @@ affari del Consiglio federale.
 rarli per il Consiglio stesso.
 4 Il segretario generale dell’Assemblea federale può partecipare con voto consultivo
 
-alla Conferenza dei segretari generali.45
+alla Conferenza dei segretari generali.48
 Art. 54
 
 Conferenza dei responsabili dell’informazione
 
 1 La Conferenza dei responsabili dell’informazione riunisce il portavoce del Consi-
 
-glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.46
+glio federale e i responsabili dell’informazione di ciascun dipartimento. Un rappresentante dei servizi del Parlamento può partecipare con voto consultivo.49
 2 La Conferenza tratta i problemi correnti dei Dipartimenti e del Consiglio federale
 
-in materia d’informazione; coordina e pianifica l’informazione.47
-3 È presieduta dal portavoce del Consiglio federale.48
+in materia d’informazione; coordina e pianifica l’informazione.50
+3 È presieduta dal portavoce del Consiglio federale.51
 
+47
+
+48
+49
+50
+51
+
+Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
+commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941;
+FF 2007 6027).
+Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 273; FF 1999 4178 4961).
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
+(RU 2000 2095; FF 1997 III 1291, 1999 2180).
+Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
+(RU 2000 273; FF 1999 4178 4961).
+Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
+(RU 2000 2095; FF 1997 III 1291, 1999 2180).
+
+19
+
+172.010
 Art. 55
+
+Consiglio federale e Amministrazione federale
 
 Altri organi permanenti di stato maggiore, pianificazione e
 coordinamento
@@ -1272,38 +1320,18 @@ Gruppi di lavoro interdipartimentali
 Il Consiglio federale può istituire gruppi di lavoro incaricati di importanti compiti
 interdipartimentali di durata limitata.
 
-45
-46
-47
-48
-
-Introdotto dal n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273; FF 1999 4178 4961).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095; FF 1997 III 1291, 1999 2180).
-Nuovo testo giusta il n. 3 dell’all. della LF dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 273; FF 1999 4178 4961).
-Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1º set. 2000
-(RU 2000 2095; FF 1997 III 1291, 1999 2180).
-
-19
-
-172.010
-
-Consiglio federale e Amministrazione federale
-
-Capitolo 3: Consulenza esterna e commissioni extraparlamentari49
-Sezione 1: Consulenza esterna50
+Capitolo 3: Consulenza esterna e commissioni extraparlamentari52
+Sezione 1: Consulenza esterna53
 Art. 57
 
-…51
+…54
 
 1 Il Consiglio federale e i dipartimenti possono far capo alla consulenza di organiz-
 
 zazioni e persone esterne all’Amministrazione federale.
-2 …52
+2 …55
 
-Sezione 2:53 Commissioni extraparlamentari
+Sezione 2:56 Commissioni extraparlamentari
 Art. 57a
 
 Scopo
@@ -1321,7 +1349,31 @@ Può essere istituita una commissione extraparlamentare qualora l’adempimento 
 compiti:
 a.
 
+52
+
+53
+54
+55
+56
+
+20
+
 richieda conoscenze specialistiche particolari di cui l’Amministrazione federale non dispone;
+Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
+commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941;
+FF 2007 6027).
+Introdotto dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
+
+Organizzazione del Governo e dell’Amministrazione. L
+
+172.010
 
 b.
 
@@ -1340,31 +1392,6 @@ Istituzione
 
 essere adempiuto più adeguatamente da un’unità dell’Amministrazione federale
 centrale oppure da un’organizzazione o persona esterna all’Amministrazione federale.
-49
-
-50
-51
-52
-53
-
-20
-
-Nuovo testo giusta il n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle
-commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941;
-FF 2007 6027).
-Introdotto dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-Abrogato dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-Introdotta dal n. I dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni
-extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941; FF 2007 6027).
-
-Organizzazione del Governo e dell’Amministrazione. L
-
-172.010
-
 2 Il Consiglio federale istituisce commissioni extraparlamentari e ne nomina i mem-
 
 bri.
@@ -1399,7 +1426,7 @@ d’esecuzione.
 2 Chi rifiuta di rendere pubbliche le sue relazioni d’interesse non può essere nomi-
 
 nato membro di una commissione.
-Art. 57g54
+Art. 57g57
 
 Indennizzo
 
@@ -1408,7 +1435,7 @@ Indennizzo
 commissioni.
 2 L’importo degli indennizzi è di pubblico dominio.
 
-54
+57
 
 In vigore dal 1° gen. 2010 (RU 2009 6135).
 
@@ -1418,10 +1445,10 @@ In vigore dal 1° gen. 2010 (RU 2009 6135).
 
 Consiglio federale e Amministrazione federale
 
-Capitolo 4:55 Trattamento dei dati
-Sezione 1: Documentazione della corrispondenza e degli affari56
-Art. 57h57
-1 Ogni organo federale conformemente alla legge federale del 19 giugno 199258 sulla
+Capitolo 4:58 Trattamento dei dati
+Sezione 1: Documentazione della corrispondenza e degli affari59
+Art. 57h60
+1 Ogni organo federale conformemente alla legge federale del 19 giugno 199261 sulla
 
 protezione dei dati può gestire un sistema d’informazione e di documentazione per la
 registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli
@@ -1453,7 +1480,7 @@ sonali e soltanto in quanto tali dati siano necessari per adempiere i loro compi
 Consiglio federale emana disposizioni d’esecuzione sull’organizzazione e la
 gestione di questi sistemi d’informazione e di documentazione nonché sulla protezione dei dati personali ivi contenuti.
 
-Sezione 2:59
+Sezione 2:62
 Trattamento di dati personali derivanti dall’utilizzazione
 dell’infrastruttura elettronica
 Art. 57i
@@ -1463,12 +1490,12 @@ Rapporto con altre leggi federali
 Le disposizioni della presente sezione non si applicano nel caso in cui il trattamento
 dei dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica sia disciplinato in un’altra legge federale.
 
-55
-
-56
-57
 58
+
 59
+60
+61
+62
 
 22
 
@@ -1490,7 +1517,7 @@ Art. 57j
 
 Principi
 
-1 Gli organi federali secondo la legge federale del 19 giugno 199260 sulla protezione
+1 Gli organi federali secondo la legge federale del 19 giugno 199263 sulla protezione
 
 dei dati non possono registrare e analizzare dati personali derivanti dall’utilizzazione
 della loro infrastruttura elettronica o dell’infrastruttura elettronica gestita su loro
@@ -1539,7 +1566,7 @@ Registrazione di dati personali
 Gli organi federali possono registrare dati personali derivanti dall’utilizzazione
 dell’infrastruttura elettronica per le seguenti finalità:
 
-60
+63
 
 a.
 
@@ -1695,9 +1722,10 @@ esercitare un’altra professione o un’industria.
 dell’organo di vigilanza o dell’organo di controllo di un’organizzazione che svolge
 un’attività economica.
 3 È vietato ai membri del Consiglio federale e al cancelliere della Confederazione
+
 esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne
-cavalleresche da autorità estere.61
-Art. 6162
+cavalleresche da autorità estere.64
+Art. 6165
 
 Incompatibilità personale
 
@@ -1719,8 +1747,8 @@ due persone i cui coniugi o partner registrati sono fratelli o sorelle.
 
 zione e i membri del Consiglio federale.
 
-61
-62
+64
+65
 
 Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
 di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
@@ -1733,10 +1761,10 @@ in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 
 Consiglio federale e Amministrazione federale
 
-Art. 61a63
+Art. 61a66
 
-Capitolo 2: Approvazione di atti normativi cantonali64
-Art. 61b65
+Capitolo 2: Approvazione di atti normativi cantonali67
+Art. 61b68
 1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
 
 loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
@@ -1747,8 +1775,8 @@ riserva.
 
 Capitolo 3:
 Informazione sui trattati intercantonali e sui trattati dei Cantoni
-con l’estero66
-Art. 61c67
+con l’estero69
+Art. 61c70
 
 Obbligo di informare
 
@@ -1759,12 +1787,12 @@ la Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzio
 definite di comune accordo.
 2 Sono eccettuati i trattati che:
 
-63
-
-64
-65
 66
+
 67
+68
+69
+70
 
 26
 
@@ -1778,7 +1806,7 @@ sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amminis
 
 Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543;
 FF 2001 3097 4867). Abrogato dal n. 2 dell’all. alla LF del 17 giu. 2011 (Richieste di
-soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497
+soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497
 6537).
 Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
@@ -1791,7 +1819,7 @@ FF 2004 6299).
 
 Organizzazione del Governo e dell’Amministrazione. L
 
-Art. 6268
+Art. 6271
 
 172.010
 
@@ -1814,7 +1842,7 @@ soluzione definita di comune accordo con i Cantoni contraenti.
 sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di
 cui al capoverso 1.
 
-Capitolo 4:69 Accentramento delle procedure decisionali
+Capitolo 4:72 Accentramento delle procedure decisionali
 Art. 62a
 
 Consultazione
@@ -1844,9 +1872,9 @@ delle divergenze; a tal fine può avvalersi di altre autorità o specialisti.
 
 direttiva.
 
-68
+71
 
-69
+72
 
 Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
 giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
@@ -1880,7 +1908,7 @@ vazione dei piani di costruzione e degli impianti.
 
 richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-Capitolo 5:70
+Capitolo 5:73
 Esenzione fiscale e protezione della proprietà della Confederazione
 Art. 62d
 
@@ -1900,12 +1928,12 @@ seguito a turbamenti dell’ordine pubblico.
 
 Confederazione.
 
-Capitolo 6:71 Diritto di polizia
+Capitolo 6:74 Diritto di polizia
 Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-70
-71
+73
+74
 
 28
 
@@ -1918,14 +1946,14 @@ Organizzazione del Governo e dell’Amministrazione. L
 
 172.010
 
-Capitolo 7:72 Disposizioni finali
+Capitolo 7:75 Disposizioni finali
 Art. 63
 
 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 197873 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
-Art. 6474
-Art. 6575
+La legge federale del 19 settembre 197876 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
+Art. 6477
+Art. 6578
 Art. 66
 
 Referendum ed entrata in vigore
@@ -1933,15 +1961,15 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199776
-
-72
-73
-
-74
+Data dell’entrata in vigore: 1° ottobre 199779
 
 75
 76
+
+77
+
+78
+79
 
 Originario Cap. 3.
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
@@ -1964,9 +1992,9 @@ Consiglio federale e Amministrazione federale
 Allegato
 
 Modifica di altre leggi federali
-… 77
+… 80
 
-77
+80
 
 30
 
