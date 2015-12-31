@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40284/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245089/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.100
 
 Legge sulle bonifiche fondiarie del Cantone dei Grigioni
-del 5 aprile 1981 (stato 1 gennaio 2008)
+del 5 aprile 1981 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 5 aprile 19811)
 
@@ -69,7 +69,7 @@ Comprensorio
 1
 Il comprensorio abbraccia tutti i fondi inclusi in un'operazione di bonifica.
 2
-Una bonifica fondiaria deve di regola estendersi a un territorio delimitato da confi ni naturali o formante un'unità economica, che si adatta allo sfruttamento agricolo o
+Una bonifica fondiaria deve di regola estendersi a un territorio delimitato da confini naturali o formante un'unità economica, che si adatta allo sfruttamento agricolo o
 serve ad esso.
 Art. 6 *
 Competenza per la determinazione del comprensorio
@@ -87,15 +87,13 @@ Ente responsabile
 L'ente responsabile dell'operazione è, nel caso di operazioni collettive, il consorzio
 composto dai proprietari fondiari partecipanti. Il consorzio è una corporazione di diritto pubblico con propria personalità giuridica.
 2
-Nei casi elencati all'articolo 17 anche i comuni ed il Cantone possono essere gli
-enti responsabili di un'operazione.
+Nei casi elencati all'articolo 17 anche i comuni ed il Cantone possono essere gli enti responsabili di un'operazione.
 Art. 8
 Annessione ad operazioni esistenti
 1
 L'annessione di altre operazioni dev'essere permessa se i presupposti naturali e tecnici la permettono.
 2
-Se non si giunge a un'intesa sull'annessione, il Governo decide in via definitiva.
-Esso stabilisce un rimborso adeguato per le prestazioni fornite. *
+Se non si giunge a un'intesa sull'annessione, il Governo decide in via definitiva. Esso stabilisce un rimborso adeguato per le prestazioni fornite. *
 Art. 9
 Fondazione e scioglimento del consorzio
 1
@@ -135,7 +133,7 @@ a)
 all'utilizzazione razionale del suolo nell'economia agricola e forestale,
 b)
 alla coordinazione di sfruttamenti nel quadro della ricomposizione particellare
-generale ai sensi della legge cantonale sulla pianificazione territoriale, 1)
+generale ai sensi della legge cantonale sulla pianificazione territoriale,2)
 c)
 alle misure di pianificazione locale, se costruzioni stradali, canalizzazioni e
 costruzioni ferroviarie o altre opere pregiudicano lo sfruttamento agricolo del
@@ -143,9 +141,9 @@ suolo,
 d)
 alla preparazione per l'introduzione del registro fondiario federale.
 2
-I raggruppamenti di terreni, oltre a raggruppare parcelle e a fabbricare strade, devo no comprendere altre migliorie di interesse comune che siano necessarie per mantenere la capacità produttiva del suolo o per aumentarla o per semplificare la coltiva zione oppure per contribuire alla razionale suddivisione del nuovo possesso (bonifiche integrali).
+I raggruppamenti di terreni, oltre a raggruppare parcelle e a fabbricare strade, devono comprendere altre migliorie di interesse comune che siano necessarie per mantenere la capacità produttiva del suolo o per aumentarla o per semplificare la coltiva zione oppure per contribuire alla razionale suddivisione del nuovo possesso (bonifiche integrali).
 
-1)
+2)
 
 CSC 801.100
 
@@ -205,7 +203,7 @@ Se ordinata d'ufficio, l'esecuzione del raggruppamento di terreni può essere de
 ad un consorzio di proprietari fondiari o al comune. Viceversa l'assemblea deliberante può anche incaricare il comune dell'esecuzione del raggruppamento di terreni, se
 ciò rientra nell'interesse pubblico e se il comune accetta l'incarico.
 3
-Se la procedura viene eseguita da un'autorità, quest'ultima si assume i diritti e i do veri conferiti all'assemblea consortile e alla sovrastanza del consorzio.
+Se la procedura viene eseguita da un'autorità, quest'ultima si assume i diritti e i doveri conferiti all'assemblea consortile e alla sovrastanza del consorzio.
 Art. 18 *
 Impugnazione della decisione e dell'ordine
 1
@@ -226,7 +224,7 @@ l'uso locale.
 2
 Durante il bando di ricomposizione particellare nessuna modifica di diritto e di fatto dei fondi, che possa pregiudicare il raggruppamento di terreni, può venire effettuata senza l'approvazione dell'autorità incaricata dell'esecuzione.
 3
-I bandi di ricomposizione particellare devono essere menzionati nel registro fon diario.
+I bandi di ricomposizione particellare devono essere menzionati nel registro fondiario.
 Art. 21
 Rilievo del vecchio possesso
 1
@@ -296,7 +294,7 @@ cantonale sulle espropriazioni.
 Se il comune è l'ente responsabile dell'operazione, la procedura d'espropriazione e
 di stima dev'essere eseguita secondo la legge sulle espropriazioni.
 5
-I minori valori e le inconvenienze causati da un'opera pubblica, ai sensi dell'artico lo 26 capoverso 1, devono essere fatti valere dall'interessato in procedura di stima,
+I minori valori e le inconvenienze causati da un'opera pubblica, ai sensi dell'articolo 26 capoverso 1, devono essere fatti valere dall'interessato in procedura di stima,
 secondo la legge sulle espropriazioni, nei confronti dell'avente il diritto d'espropriazione.
 Art. 28
 Criteri della nuova assegnazione
@@ -310,7 +308,7 @@ La nuova assegnazione dev'essere decisa dalla sovrastanza del consorzio.
 Art. 29
 Eccezioni al principio del risarcimento reale
 1
-Se un risarcimento reale completo non è attuabile e il proprietario fondiario interessato deve accettare un'assegnazione in meno, quest'ultima va calcolata in base al va lore commerciale.
+Se un risarcimento reale completo non è attuabile e il proprietario fondiario interessato deve accettare un'assegnazione in meno, quest'ultima va calcolata in base al valore commerciale.
 2
 Si procede in maniera analoga per un'assegnazione in più.
 Art. 30
@@ -318,12 +316,12 @@ Trattamento del terreno edificabile
 1
 Se un raggruppamento di terreni include anche terreno edificabile, quest'ultimo
 dev'essere trattato secondo le norme di una ricomposizione di terreno edificabile ai
-sensi della legge cantonale sulla pianificazione territoriale. 1) A tal riguardo va tenuto
+sensi della legge cantonale sulla pianificazione territoriale. 3) A tal riguardo va tenuto
 conto degli interessi agricoli a seconda delle possibilità.
 Art. 31
 Coordinazione
 1
-La permuta fra terreno edificabile e terreno coltivo presuppone di regola il consen so dei proprietari fondiari interessati e deve farsi in base a valori commerciali.
+La permuta fra terreno edificabile e terreno coltivo presuppone di regola il consenso dei proprietari fondiari interessati e deve farsi in base a valori commerciali.
 Art. 32
 Epurazione dei diritti reali limitati e dei diritti personali annotati
 1
@@ -333,7 +331,7 @@ cosa vale per l'epurazione dei diritti personali annotati.
 2
 Ad eccezione dei diritti riportati o di nuovi diritti costituiti e dei diritti di pegno immobiliare, tutti i diritti reali limitati del vecchio possesso decadono con l'acquisto
 della proprietà sulle nuove parcelle assegnate.
-1)
+3)
 
 CSC 801.100
 
@@ -372,8 +370,7 @@ Acquisto della proprietà
 1
 L'acquisto della proprietà avviene, dopo l'entrata in vigore della nuova assegnazione, su proposta dell'ente responsabile mediante decreto del Governo. Esso è definitivo e viene pubblicato nel Foglio Ufficiale Cantonale. *
 2
-Si può disporre dei nuovi fondi assegnati solo dopo l'acquisto della proprietà e
-dopo la loro iscrizione nel registro fondiario.
+Si può disporre dei nuovi fondi assegnati solo dopo l'acquisto della proprietà e dopo la loro iscrizione nel registro fondiario.
 
 2.4. PROTEZIONE GIURIDICA
 Art. 37
@@ -411,7 +408,7 @@ esporre ancora una volta i loro punti di vista. *
 La commissione di stima cerca di conciliare le parti in via bonaria e avanza delle
 relative proposte di transazione. I risultati di questo tentativo devono essere verbalizzati e riconosciuti dalle parti mediante la firma.
 3
-L'autorità che ha emanato la decisione può, nell'ambito della procedura d'opposi zione, confermare, abrogare o modificare la sua decisione senza ulteriore motivazio ne.
+L'autorità che ha emanato la decisione può, nell'ambito della procedura d'opposizione, confermare, abrogare o modificare la sua decisione senza ulteriore motivazione.
 4
 Prima dell'abrogazione o della modifica di una decisione gli interessati eventuali
 devono essere ascoltati. Se necessario bisogna eseguire una nuova procedura d'esposizione.
@@ -559,9 +556,7 @@ Il Cantone versa sussidi al massimo fino al 40 per cento delle spese sussidiabil
 il raggruppamento di terreni al massimo fino al 50 per cento. *
 2
 Il Governo decide definitivamente sull'ammontare dei sussidi. Esso può vincolare
-le promesse di sussidio con condizioni e oneri. Nel caso di operazioni collettive esso
-impone al comune interessato l'onere di partecipare al sussidio del Cantone con una
-parte corrispondente alla sua efficienza finanziaria.
+le promesse di sussidio con condizioni e oneri. *
 Art. 50
 Fondo di bonifica fondiaria
 1
@@ -583,13 +578,14 @@ Sono da rimborsare tutti i sussidi qualora siano adempiuti i presupposti legali 
 rimborso dei sussidi federali. Questo si verifica segnatamente se:
 a)
 i fondi o i fabbricati e gli impianti vengono sottratti alla loro destinazione,
+b)
+i fondi non vengono coltivati o la manutenzione di opere è insufficiente,
+
 12
 
 915.100
-b)
 c)
 
-i fondi non vengono coltivati o la manutenzione di opere è insufficiente,
 i fabbricati vengono alienati con guadagno o rimangono per lungo tempo vuoti,
 d)
 non vengono adempiute le condizioni né rispettati gli oneri.
@@ -606,17 +602,17 @@ il fondo di bonifica fondiaria.
 Art. 53
 Entrata in vigore
 1
-La presente legge viene dichiarata in vigore dal Governo 1) una volta accettata dal
-Popolo e approvata dal Consiglio Federale.2)
+La presente legge viene dichiarata in vigore dal Governo 4) una volta accettata dal
+Popolo e approvata dal Consiglio Federale.5)
 Art. 54
 Ordinanza dei Gran Consiglio
 1
-Il Gran Consiglio emana un'ordinanza d'esecuzione 3) e può autorizzare4) il Governo
+Il Gran Consiglio emana un'ordinanza d'esecuzione6) e può autorizzare7) il Governo
 a emanare le necessarie disposizioni di attuazione.
 Art. 55
 Abrogazioni
 1
-Viene abrogata la legge sulle bonifiche fondiarie del 7 aprile 1957. 5)
+Viene abrogata la legge sulle bonifiche fondiarie del 7 aprile 1957.8)
 Art. 56
 Diritto transitorio
 1
@@ -634,11 +630,11 @@ per le bonifiche fondiarie che sono state decise dai proprietari fondiari dopo i
 Gli statuti d'operazioni esistenti devono essere inviati per esame al Dipartimento
 dell'interno entro un anno dall'entrata in vigore di questa legge.
 
-1)
-2)
-3)
 4)
 5)
+6)
+7)
+8)
 
 Approvata dal Consiglio Federale il 3 giugno 1981
 Con DG 15 giu. 1981, dichiarata in vigore il 1° lug. 1981
@@ -677,6 +673,7 @@ Decisione
 31.08.2006
 18.04.2007
 18.04.2007
+18.11.2014
 
 14
 
@@ -706,6 +703,7 @@ Entrata in vigore
 01.01.2007
 01.01.2008
 01.01.2008
+01.01.2016
 
 Elemento
 atto normativo
@@ -733,6 +731,7 @@ Art. 44 cpv. 3
 Art. 44quater cpv. 3
 Art. 49 cpv. 1
 Art. 50bis
+Art. 49 cpv. 2
 
 Cambiamento
 prima versione
@@ -760,6 +759,7 @@ modifica
 abrogazione
 modifica
 abrogazione
+modifica
 
 Rimando AGS
 1995, 3412
@@ -776,7 +776,7 @@ Rimando AGS
 2006, 3330
 2006, 3330
 2006, 3330
--
+2014-031
 
 915.100
 
@@ -805,6 +805,7 @@ Art. 44quater
 Art. 44quater cpv. 3
 Art. 44quinquies
 Art. 49 cpv. 1
+Art. 49 cpv. 2
 Art. 50 cpv. 3
 Art. 50bis
 
@@ -832,6 +833,7 @@ Decisione
 31.08.2006
 06.06.1993
 18.04.2007
+18.11.2014
 20.10.1998
 18.04.2007
 
@@ -859,6 +861,7 @@ Entrata in vigore
 01.01.2007
 01.07.1993
 01.01.2008
+01.01.2016
 01.11.1998
 01.01.2008
 
@@ -886,6 +889,7 @@ introduzione
 abrogazione
 introduzione
 modifica
+modifica
 introduzione
 abrogazione
 
@@ -904,6 +908,7 @@ Rimando AGS
 2006, 3330
 2006, 3330
 2006, 3330
+2014-031
 -
 
 15

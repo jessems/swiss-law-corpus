@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40284/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245089/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.100
 
 Lescha da meglieraziun dal chantun Grischun
-dals 05-04-1981 (versiun dals 01-01-2008)
+dals 05-04-1981 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 5 d'avrigl 19811)
 
@@ -151,7 +151,7 @@ a)
 a l'utilisaziun raziunala dal terren en l'agricultura ed en la selvicultura;
 b)
 al detretschament d'utilisaziuns en il rom dal regruppament total tenor la
-lescha davart la planisaziun dal territori per il chantun Grischun; 1)
+lescha davart la planisaziun dal territori per il chantun Grischun;2)
 c)
 a las mesiras da la planisaziun locala, regiunala e naziunala, sche vias,
 construcziuns da chanalisaziun e da viafier sco er autras ovras
@@ -164,7 +164,7 @@ immobigliars e da las vias er ulteriuras meglieraziuns d'interess communabel ch'
 necessarias per mantegnair u per augmentar la productivitad dal terren u per facilitar
 sia cultivaziun u per repartir raziunalmain il possess nov (meglieraziun generala).
 
-1)
+2)
 
 DG 801.100
 
@@ -372,7 +372,7 @@ Tractament dal terren da construcziun
 1
 Sch'ina arrundaziun dal terren cumpiglia er terren da construcziun, sto quel vegnir
 tractà tenor ils princips d'in regruppament dal terren da construcziun en il senn da la
-lescha chantunala davart la planisaziun dal territori 1). Ils interess agriculs ston vegnir
+lescha chantunala davart la planisaziun dal territori 3). Ils interess agriculs ston vegnir
 resguardads tenor pussaivladad.
 Art. 31
 Barat
@@ -381,7 +381,7 @@ Il barat tranter terren da construcziun e terren cultivà premetta per regla il
 consentiment dals proprietaris da bains immobigliars pertutgads e sto vegnir fatg per
 las valurs commerzialas.
 
-1)
+3)
 
 DG 801.100]]
 
@@ -410,8 +410,8 @@ ils proprietaris participads en proporziun dal niz ch'als resulta da l'interpres
 Terzas persunas pon medemamain vegnir obligadas da pajar contribuziuns,
 uschenavant ch'ellas han in avantatg spezial da l'interpresa.
 3
-Terzas persunas en il senn da l'alinea 2 han ils medems dretgs sco ils associads en il
-rom da la procedura da repartiziun dals custs.
+Terzas persunas en il senn da l'alinea 2 han ils medems dretgs sco ils associads en
+il rom da la procedura da repartiziun dals custs.
 Art. 34
 Mantegniment
 1
@@ -650,9 +650,7 @@ dretg da subvenziuns, ad arrundaziuns dal terren contribuziuns da fin maximalmai
 50 pertschient. *
 2
 La regenza decida definitivamain davart l'import da la contribuziun. Ella po colliar
-cundiziuns e pretensiuns cun las garanzias da contribuziun. En cas d'interpresas
-communablas fa ella la pretensiun a la vischnanca respectiva che la vischnanca
-prestia ina part che correspunda a sia forza finanziala a la contribuziun dal chantun.
+cundiziuns e pretensiuns cun las garanzias da contribuziun. *
 Art. 50
 Fond da meglieraziun
 1
@@ -665,14 +663,12 @@ Il fond da meglieraziun po vegnir augmentà cun apports or dal quint administrat
 ordinari.
 3
 Il chantun tschainsescha il saldo dal fond confurm al martgà. *
-
-12
-
-915.100
 Art. 50bis *
+12
 
 …
 
+915.100
 Art. 51
 Restituziun da contribuziuns
 1
@@ -704,22 +700,27 @@ Art. 53
 Entrada en vigur
 1
 La regenza metta en vigur questa lescha suenter ch'ella è vegnida acceptada dal
-pievel e suenter l'approvaziun tras il cussegl federal 1).2)
+pievel e suenter l'approvaziun tras il cussegl federal4).5)
 Art. 54
 Ordinaziun dal cussegl grond
 1
-Il cussegl grond relascha in'ordinaziun executiva. 3) El po autorisar la regenza da
-relaschar las disposiziuns executivas.4)
+Il cussegl grond relascha in'ordinaziun executiva. 6) El po autorisar la regenza da
+relaschar las disposiziuns executivas.7)
 Art. 55
 Aboliziun dal dretg vertent
 1
-La lescha da meglieraziun dals 7 d'avrigl 19575) vegn abolida.
+La lescha da meglieraziun dals 7 d'avrigl 19578) vegn abolida.
+Art. 56
+Dretg transitoric
+1
+Per meglieraziuns ch'èn gia concludidas il mument da l'entrada en vigur da questa
+lescha vala il dretg vegl.
 
-1)
-2)
-3)
 4)
 5)
+6)
+7)
+8)
 
 approvada dal cussegl federal ils 3 da zercladur 1981
 messa en vigur cun CR dals 15 da zercladur 1981 per il 1. da fanadur 1981
@@ -730,12 +731,8 @@ vDG 1577 e midadas tenor register
 13
 
 915.100
-Art. 56
-Dretg transitoric
-1
-Per meglieraziuns ch'èn gia concludidas il mument da l'entrada en vigur da questa
-lescha vala il dretg vegl.
 2
+
 Il departament cumpetent po:
 a)
 declerar per applitgablas tschertas prescripziuns dals chapitels I fin III da
@@ -780,6 +777,7 @@ Conclus
 31-08-2006
 18-04-2007
 18-04-2007
+18-11-2014
 
 Entrada en vigur
 01-07-1981
@@ -807,6 +805,7 @@ Entrada en vigur
 01-01-2007
 01-01-2008
 01-01-2008
+01-01-2016
 
 Element
 relasch
@@ -834,6 +833,7 @@ Art. 44 al. 3
 Art. 44quater al. 3
 Art. 49 al. 1
 Art. 50bis
+Art. 49 al. 2
 
 Modificaziun
 emprima versiun
@@ -861,6 +861,7 @@ midada
 aboliziun
 midada
 aboliziun
+midada
 
 Publicaziun en la CUL
 1995, 3412
@@ -877,7 +878,7 @@ Publicaziun en la CUL
 2006, 3330
 2006, 3330
 2006, 3330
--
+2014-031
 
 15
 
@@ -908,6 +909,7 @@ Art. 44quater
 Art. 44quater al. 3
 Art. 44quinquies
 Art. 49 al. 1
+Art. 49 al. 2
 Art. 50 al. 3
 Art. 50bis
 
@@ -937,6 +939,7 @@ Conclus
 31-08-2006
 06-06-1993
 18-04-2007
+18-11-2014
 20-10-1998
 18-04-2007
 
@@ -964,6 +967,7 @@ Entrada en vigur
 01-01-2007
 01-07-1993
 01-01-2008
+01-01-2016
 01-11-1998
 01-01-2008
 
@@ -991,6 +995,7 @@ integraziun
 aboliziun
 integraziun
 midada
+midada
 integraziun
 aboliziun
 
@@ -1009,4 +1014,5 @@ Publicaziun en la CUL
 2006, 3330
 2006, 3330
 2006, 3330
+2014-031
 -
