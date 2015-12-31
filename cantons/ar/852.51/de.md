@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/9194/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zur Interkantonalen Vereinbarung für Soziale
 Einrichtungen
-vom 11. Dezember 2007 (Stand 1. Januar 2013)
+vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf die Interkantonale Vereinbarung für Soziale Einrichtungen1) und
@@ -43,12 +43,10 @@ Verbindungsstelle
 
 1
 
-Das Amt für Soziale Einrichtungen des Departements Gesundheit ist die
-Verbindungsstelle nach Art. 10 IVSE.
+Das Amt für Soziale Einrichtungen des Departements Gesundheit und Soziales ist die Verbindungsstelle nach Art. 10 IVSE. *
 2
 
-Im Anwendungsbereich von Art. 1 Abs. 2 melden die Einrichtungen die
-Aufnahme von Personen der Verbindungsstelle.
+Im Anwendungsbereich von Art. 1 Abs. 2 melden die Einrichtungen die Aufnahme von Personen der Verbindungsstelle.
 1)
 
 IVSE (bGS 852.5)
@@ -94,9 +92,10 @@ b) Zuständigkeit
 
 1
 
-Das Departement Gesundheit ist zuständig für den Entscheid über die Anerkennung. Für Einrichtungen gemäss Art. 3 lit. a und d erfolgt der Entscheid
-über die Anerkennung auf Antrag des für die fachliche Aufsicht zuständigen
-Departements.
+Das Departement Gesundheit und Soziales ist zuständig für den Entscheid
+über die Anerkennung. Für Einrichtungen gemäss Art. 3 lit. a und d erfolgt
+der Entscheid über die Anerkennung auf Antrag des für die fachliche Aufsicht
+zuständigen Departements. *
 Art. 5
 
 c) Voraussetzungen und Widerruf
@@ -143,20 +142,16 @@ gelten als Mindeststandards.
 Art. 7
 1
 
-Die wirtschaftliche Aufsicht übt aus:
-
-a)
-
-b)
-
-2
-
 b) Wirtschaftlich
 
-Das Departement Gesundheit über die Einrichtungen nach
-Art. 3 lit. a – c mit Ausnahme des Teils Sonderschule der Sonderschulen mit Internat;
-das Departement Bildung über die Einrichtungen nach Art. 3 lit. d sowie über den Teil Sonderschule der Sonderschulen mit Internat; Art. 4
-bleibt vorbehalten. Das Departement Bildung informiert das Departement Gesundheit über die Ergebnisse.
+Die wirtschaftliche Aufsicht übt aus:
+
+a) * Das Departement Gesundheit und Soziales über die Einrichtungen
+nach Art. 3 lit. a – c mit Ausnahme des Teils Sonderschule der Sonderschulen mit Internat;
+b) * das Departement Bildung und Kultur über die Einrichtungen nach
+Art. 3 lit. d sowie über den Teil Sonderschule der Sonderschulen mit Internat; Art. 4 bleibt vorbehalten. Das Departement Bildung und Kultur
+informiert das Departement Gesundheit und Soziales über die Ergebnisse.
+2
 
 Dem zuständigen Departement sind insbesondere einzureichen:
 
@@ -218,7 +213,8 @@ d)
 Im Bereich A gemäss IVSE (Stationäre Einrichtungen für Kinder und
 Jugendliche):
 1.
-die Jugendanwaltschaft, soweit der Aufenthalt von ihr angeordnet worden ist;
+die Jugendanwaltschaft, soweit der Aufenthalt von ihr angeordnet
+worden ist;
 2.
 das Amt für Volksschule und Sport für Sonderschulen mit Internat, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist;
 3. * die betroffene Gemeinde, soweit der Aufenthalt aus kindes- oder
@@ -299,8 +295,7 @@ a)
 
 b)
 
-Anrechenbare Einnahmen nach den Vorschriften über die Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung. Die Renten aus gesetzlich vorgeschriebenen
-Versicherungen werden in der Regel zu 80 % angerechnet;
+Anrechenbare Einnahmen nach den Vorschriften über die Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung. Die Renten aus gesetzlich vorgeschriebenen Versicherungen werden in der Regel zu 80 % angerechnet;
 Ergänzungsleistungen, soweit sie für die Deckung der Heimkosten bestimmt sind.
 
 Art. 13
@@ -345,8 +340,7 @@ weiter.
 Die Aufnahme der betreffenden Person darf erst nach Erteilen der Kostenübernahmegarantie erfolgen, ansonsten trägt die Einrichtung das Inkassorisiko. Vorbehalten bleibt Art. 26 Abs. 2 IVSE.
 5
 
-Die Einrichtung meldet der Verbindungsstelle Wohnsitzwechsel und Austritte von aufgenommenen Personen. Die Verbindungsstelle informiert ein
-allfällig zuständiges Departement gemäss Art. 7.
+Die Einrichtung meldet der Verbindungsstelle Wohnsitzwechsel und Austritte von aufgenommenen Personen. Die Verbindungsstelle informiert ein allfällig zuständiges Departement gemäss Art. 7.
 
 V. Beiträge der Unterhaltspflichtigen, Rückzahlung und
 Verjährung
@@ -360,7 +354,7 @@ Beiträge der Unterhaltspflichtigen
 Der Beitrag der oder des Unterhaltspflichtigen nach Art. 22 IVSE beträgt
 Fr. 25.– je Tag. Für die Sonderschulen mit Internat sowie für Einrichtungen
 der externen Sonderschulung gelten spezielle Vorschriften. Diese werden
-durch das Departement Bildung erlassen.
+durch das Departement Bildung und Kultur erlassen. *
 
 6
 
@@ -407,6 +401,11 @@ Beschluss
 11.12.2012
 11.12.2012
 11.12.2012
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
 8
 
@@ -414,13 +413,28 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 9 Abs. 1, a), 3.
 Art. 12 Abs. 1
 Art. 12 Abs. 3, a)
+Art. 2 Abs. 1
+Art. 4 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 15 Abs. 1
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -429,6 +443,11 @@ Lf. Nr. / Abl.
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -436,28 +455,53 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 2 Abs. 1
+Art. 4 Abs. 1
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
 Art. 9 Abs. 1, a), 3.
 Art. 12 Abs. 1
 Art. 12 Abs. 3, a)
+Art. 15 Abs. 1
 
 Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 11.12.2012
 11.12.2012
 11.12.2012
+11.05.2015
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 
 Änderung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
 1241 / 2012, S. 1504
+1287 / 2015, S. 588
 
 9
