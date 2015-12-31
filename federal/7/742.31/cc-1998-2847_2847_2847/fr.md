@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Loi du 20 mars 1998 sur les Chemins de fer fédéraux (LCFF)"
 short: "LCFF"
 lang: "fr"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20111201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ sur les Chemins de fer fédéraux
 742.31
 
 (LCFF)
-du 20 mars 1998 (Etat le 1er décembre 2012)
+du 20 mars 1998 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,2
 vu le message du Conseil fédéral du 13 novembre 19963,
 arrête:
 
-Chapitre 1
+Section4 1
 
 Dispositions générales
 
@@ -42,7 +42,7 @@ sociale «Schweizerische Bundesbahnen SBB, Chemins de fer fédéraux CFF, Ferrov
 2 Elle est inscrite au registre du commerce.
 3 Les CFF sont une entreprise ferroviaire au sens de l’art. 1, al. 2, de la loi fédérale
 
-du 20 décembre 1957 sur les chemins de fer4.5
+du 20 décembre 1957 sur les chemins de fer5.6
 Art. 3
 
 But et principes de gestion
@@ -61,8 +61,12 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 3
 FF 1997 I 853
 4
-RS 742.101
+Nouveau terme selon le ch. II 5 de la LF du 21 juin 2013 sur le financement et
+l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016
+(RO 2015 651; FF 2012 1371). Il a été tenu compte de cette mod. dans tout le texte.
 5
+RS 742.101
+6
 Introduit par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2,
 en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
@@ -81,13 +85,11 @@ installations.
 3 La gestion des CFF obéit aux principes de l’économie d’entreprise. Les CFF main-
 
 tiennent l’infrastructure en bon état et l’adaptent aux exigences du trafic et aux progrès de la technique.
-4 S’agissant d’investissements et de prestations qui ne répondent pas à ces critères, il
+4 …7
 
-incombe aux tiers qui y sont particulièrement intéressés et qui les demandent d’y
-participer dans une juste mesure.
-Art. 4 et 56
+Art. 4 et 58
 
-Chapitre 2
+Section 2
 
 Capital-actions et actionnaires
 
@@ -105,54 +107,36 @@ Actionnaires
 2 Le Conseil fédéral peut aliéner des actions ou en offrir en souscription à des tiers.
 3 La Confédération doit toujours détenir la majorité des voix et des actions.
 
-Chapitre 3
-
-Convention sur les prestations et plafond des dépenses
-
-Art. 7a7
-
-Objectifs stratégiques
-
-Tous les quatre ans, le Conseil fédéral fixe les objectifs stratégiques des CFF sur la
-base d’une convention sur les prestations.
-Art. 8
-1 Tous les quatre ans, le Conseil fédéral définit les objectifs élaborés en collabora-
-
-tion avec les CFF dans une convention sur les prestations; les cantons sont entendus
-lors de l’élaboration de cette convention.
-6
 7
+8
 
 2
 
+Abrogé par le ch. II 5 de la LF du 21 juin 2013 sur le financement et l’aménagement de
+l’infrastructure ferroviaire, avec effet au 1er janv. 2016 (RO 2015 651; FF 2012 1371).
 Abrogés par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2,
 avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-Introduit par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 Chemins de fer fédéraux. LF
 
+Section 3
+
 742.31
 
-2 Il soumet la convention sur les prestations, conjointement avec un rapport des CFF
+Objectifs stratégiques9
 
-sur la période en cours, à l’approbation de l’Assemblée fédérale.
-3 Si des raisons importantes et imprévisibles le justifient, le Conseil fédéral peut
+Art. 7a10
+Art. 811
+1 Tous les quatre ans, le Conseil fédéral définit les objectifs stratégiques que la
 
-modifier la convention sur les prestations pendant sa période de validité.
-4 L’Assemblée fédérale fixe, en fonction de la convention de prestations et pour la
+Confédération veut atteindre en tant que propriétaire des CFF.
+2 Le conseil d’administration des CFF veille à la réalisation des objectifs straté-
 
-même période de quatre ans, un plafond de dépenses pour la gestion financière des
-CFF. Ce plafond est pris en compte lors des délibérations sur le budget annuel de la
-Confédération.
-5 Les investissements financés dans le cadre de l’enveloppe financière servent avant
+giques. Il adresse au Conseil fédéral un rapport annuel l’informant sur la mise en
+œuvre des objectifs fixés et lui fournissant les informations nécessaires pour vérifier
+la réalisation de ces objectifs.
 
-tout à maintenir l’infrastructure en bon état et à adapter celle-ci aux besoins du trafic
-ainsi qu’aux progrès de la technique. Les investissements plus ambitieux peuvent
-être assurés par les financements spéciaux de la Confédération et des cantons ou
-peuvent être réglementés expressément dans la convention sur les prestations.8
-
-Chapitre 4
+Section 4
 
 Organes et responsabilité
 
@@ -168,7 +152,7 @@ Assemblée générale
 
 1 Les attributions de l’assemblée générale sont régies par les dispositions du code
 
-des obligations9 sur la société anonyme.
+des obligations12 sur la société anonyme.
 2 Tant que la Confédération est l’unique actionnaire, le Conseil fédéral exerce les
 
 pouvoirs de l’assemblée générale.
@@ -182,27 +166,40 @@ Conseil d’administration
 1 Sauf disposition contraire de la présente loi, le conseil d’administration exerce les
 
 attributions inaliénables et intransmissibles définies à l’art. 716a, al. 1, du code des
-obligations10.
-2 Les membres du conseil d’administration ne sont pas tenus d’être actionnaires.
-3 Le personnel de l’entreprise doit être représenté de manière appropriée au sein du
-
-conseil d’administration.
-
-8
+obligations13.
 9
+
 10
 
-Introduit par le ch. I de la LF du 17 juin 2005, en vigueur depuis le 1er janv. 2005
-(RO 2005 4777; FF 2004 4977).
+11
+
+12
+13
+
+Nouvelle teneur selon le ch. II 5 de la LF du 21 juin 2013 sur le financement et
+l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016
+(RO 2015 651; FF 2012 1371).
+Introduit par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2
+(RO 2009 5597; FF 2005 2269, 2007 2517). Abrogé par le ch. II 5 de la LF du 21 juin
+2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, avec effet au
+1er janv. 2016 (RO 2015 651; FF 2012 1371).
+Nouvelle teneur selon le ch. II 5 de la LF du 21 juin 2013 sur le financement et
+l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016
+(RO 2015 651; FF 2012 1371).
 RS 220
 RS 220
 
 3
 
 742.31
-Art. 12
 
 Chemins de fer
+
+2 Les membres du conseil d’administration ne sont pas tenus d’être actionnaires.
+3 Le personnel de l’entreprise doit être représenté de manière appropriée au sein du
+
+conseil d’administration.
+Art. 12
 
 Gestion de l’entreprise
 
@@ -220,15 +217,15 @@ Organe de révision
 1 L’assemblée générale nomme un organe de révision.
 2 Les tâches de l’organe de révision sont déterminées par les art. 728 ss du code des
 
-obligations11.
+obligations14.
 Art. 14
 
 Responsabilité
 
 La responsabilité des membres du conseil d’administration, de la direction générale
-des CFF et de l’organe de révision est régie par les art. 752 ss du code des obligations12.
+des CFF et de l’organe de révision est régie par les art. 752 ss du code des obligations15.
 
-Chapitre 5
+Section 5
 
 Personnel
 
@@ -242,23 +239,19 @@ Rapports de service
 2 Le Conseil fédéral peut autoriser les CFF à modifier ou à compléter les rapports de
 
 service dans des conventions collectives de travail.
-3 La conclusion de contrats régis par le code des obligations13 est autorisée dans les
+3 La conclusion de contrats régis par le code des obligations16 est autorisée dans les
 
 cas où elle se justifie.
 Art. 16
 
 Prévoyance professionnelle
 
-1 Les CFF gèrent leur caisse de pensions.14
-2 La caisse de pensions peut être gérée comme une unité organisationnelle des CFF,
+1 Les CFF gèrent leur caisse de pensions.17
 
-revêtir la forme juridique d’une fondation ou d’une coopérative ou être administrée
-comme un établissement de droit public. Moyennant l’approbation du Conseil fédéral, elle peut s’affilier à une autre caisse de pensions.15
-11
-12
-13
 14
 15
+16
+17
 
 4
 
@@ -267,50 +260,42 @@ RS 220
 RS 220
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 1er déc. 2011 (RO 2011 5031; FF 2010 2295).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
-1er déc. 2011 (RO 2011 5031; FF 2010 2295).
 
 Chemins de fer fédéraux. LF
 
 742.31
 
+2 La caisse de pensions peut être gérée comme une unité organisationnelle des CFF,
+
+revêtir la forme juridique d’une fondation ou d’une coopérative ou être administrée
+comme un établissement de droit public. Moyennant l’approbation du Conseil fédéral, elle peut s’affilier à une autre caisse de pensions.18
 3 La caisse de pensions des CFF est gérée selon le principe de l’établissement du
 
-bilan en caisse fermée.16
-4 ...17
+bilan en caisse fermée.19
+4 ...20
 
-Chapitre 6
+Section 6
 
 Comptabilité
 
-Art. 17 à 1918
-Art. 20
+Art. 17 à 1921
+Art. 2022
 
-Financement des investissements
+Financement
 
-1 Les nouveaux investissements du secteur de l’infrastructure sont, en règle générale,
+1 Les investissements opérés en dehors du secteur de l’infrastructure sont financés
 
-financés par des prêts à intérêt variable remboursables sous conditions, accordés par
-la Confédération.
-2 Les investissements destinés au maintien de l’infrastructure existante sont couverts
+par des prêts remboursables, intégralement rémunérés, accordés par la Confédération. D’entente avec l’Administration fédérale des finances, les CFF peuvent utiliser
+d’autres modalités de financement dans les cas où de telles modalités peuvent se
+révéler plus avantageuses.
+2 Le Conseil fédéral fixe dans les objectifs stratégiques le montant maximal autorisé
 
-par des contributions à fonds perdu à hauteur du montant des amortissements.
-3 Les investissements du secteur des transports et les investissements commerciaux
-
-sont financés par des prêts remboursables, intégralement rémunérés, accordés par la
-Confédération. D’entente avec l’Administration fédérale des finances, les CFF
-peuvent utiliser d’autres modalités de financement, dans les cas où de telles modalités peuvent se révéler économiquement plus avantageuses.
-4 La
-
-convention sur les prestations fixe le montant maximal autorisé pour les
-emprunts auprès de la Confédération. Elle définit également si et dans quelle mesure
-les prêts conditionnellement remboursables de la Confédération peuvent être remboursés à l’aide de fonds d’amortissements non réinvestis.19
-
+pour les emprunts auprès de la Confédération.
 Art. 21
 
-Dispense de l’obligation de s’assurer20
+Dispense de l’obligation de s’assurer23
 
-1 …21
+1 …24
 2 Les
 
 CFF ne sont pas soumis aux dispositions cantonales et communales sur
@@ -319,29 +304,36 @@ l’assurance obligatoire.
 3 L’indemnité
 
 à verser en vertu de la loi fédérale du 22 décembre 1916 sur
-l’utilisation des forces hydrauliques22 est réservée.
+l’utilisation des forces hydrauliques25 est réservée.
 
-16
-17
 18
 19
 20
-
 21
+22
 
+23
+
+24
+25
+
+Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
+1er déc. 2011 (RO 2011 5031; FF 2010 2295).
 Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le
 1er déc. 2011 (RO 2011 5031; FF 2010 2295).
 Abrogé par le ch. I de la LF du 18 mars 2011, avec effet au 1er déc. 2011 (RO 2011 5031;
 FF 2010 2295).
 Abrogés par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2,
 avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-Nouvelle teneur selon le ch. I de la LF du 17 juin 2005, en vigueur depuis
-le 1er janv. 2005 (RO 2005 4777; FF 2004 4977).
+Nouvelle teneur selon le ch. II 5 de la LF du 21 juin 2013 sur le financement et
+l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016
+(RO 2015 651; FF 2012 1371).
 Nouvelle teneur selon le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de
 fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Abrogé par le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2,
 avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+RS 721.80
 
 5
 
@@ -349,20 +341,20 @@ avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 Chemins de fer
 
-Chapitre 7
+Section 7
 
 Droit applicable
 
-Art. 2223
+Art. 2226
 1 Sauf disposition contraire de la présente loi, les dispositions du code des obliga-
 
-tions24 sur les sociétés anonymes ainsi que la loi du 3 octobre 2003 sur la fusion25, à
+tions27 sur les sociétés anonymes ainsi que la loi du 3 octobre 2003 sur la fusion28, à
 l’exception de ses art. 99 à 101, sont applicables par analogie aux CFF.
 2 Sauf disposition contraire de la présente loi, la législation ferroviaire s’applique
 
 aussi aux CFF.
 
-Chapitre 8
+Section 8
 
 Dispositions finales
 
@@ -411,14 +403,12 @@ les rapports de service actuels.
 
 fondation.
 
-22
-23
-24
-25
+26
+27
+28
 
 6
 
-RS 721.80
 Nouvelle teneur selon le ch. II 17 de la LF du 20 mars 2009 sur la réforme des chemins de
 fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 RS 220
@@ -440,12 +430,12 @@ Reprise de l’actif et du passif
 
 1 Dès l’entrée en vigueur de la présente loi, les CFF reprennent l’actif et le passif de
 
-l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 sur le refinancement des Chemins de fer fédéraux26.
+l’établissement CFF, sous réserve de l’arrêté fédéral du 20 mars 1998 sur le refinancement des Chemins de fer fédéraux29.
 2 Les mutations au registre foncier des droits de propriété immobilière et des autres
 
 droits réels transférés aux CFF ou aux sociétés qu’ils ont désignées et dans lesquelles ils détiennent la majorité sont effectuées conformément à l’annonce qui en est
 faite et sans qu’aucun impôt ni aucun émolument ne soit perçu.
-Art. 26a27
+Art. 26a30
 
 Disposition transitoire
 
@@ -458,10 +448,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:28 1er janvier 1999
+Date de l’entrée en vigueur:31 1er janvier 1999
 Art. 16: 1er décembre 1998
 
-Disposition transitoire de la modification du 18 mars 201129
+Disposition transitoire de la modification du 18 mars 201132
 Refinancement d’une contribution à l’assainissement de la caisse de pensions des
 CFF
 1 La Confédération refinance les CFF à titre unique par un montant de 1148 millions
@@ -470,12 +460,13 @@ de francs affecté à l’assainissement de leur caisse de pensions.
 2 En leur qualité d’employeur, les CFF versent à leur caisse de pensions, dans le
 
 cadre d’une stratégie d’assainissement, un montant de 1148 millions de francs auquel s’ajoutent d’importantes contributions d’assainissement au sens de l’art. 65d, al.
-3, let. a, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité30.
-26
-27
-28
+3, let. a, de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité33.
+
 29
 30
+31
+32
+33
 
 [RO 1998 2845. RO 2008 3437 ch.I 13]
 Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er janv. 2011
@@ -501,17 +492,14 @@ documents suivants sont à la disposition du Département fédéral des finances
 
 a.
 
-une attestation de l’organe de contrôle de la caisse de pensions des CFF
-confirmant que, sur la base d’une stratégie d’assainissement, les CFF se sont
-engagés envers leur caisse de pensions à lui verser un montant unique de
-1148 millions de francs;
+une attestation de l’organe de contrôle de la caisse de pensions des CFF confirmant que, sur la base d’une stratégie d’assainissement, les CFF se sont engagés envers leur caisse de pensions à lui verser un montant unique de 1148
+millions de francs;
 
 b.
 
 une attestation de l’expert en matière de prévoyance de la caisse de pensions
 des CFF confirmant que, sur la base de la stratégie d’assainissement, les
-autres mesures d’assainissement nécessaires, y compris d’importantes
-contributions d’assainissement des employeurs et des salariés, sont adoptées;
+autres mesures d’assainissement nécessaires, y compris d’importantes contributions d’assainissement des employeurs et des salariés, sont adoptées;
 
 c.
 
@@ -524,14 +512,14 @@ Chemins de fer fédéraux. LF
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux31
+1. La loi fédérale du 23 juin 1944 sur les Chemins de fer fédéraux34
 Abrogée
 
 2. à 9.
-…32
+…35
 
-31
-32
+34
+35
 
 [RS 7 195; RO 1962 365, 1968 1265 ch. II al. 1, 1977 2249 ch. I 813, 1979 114 art. 69,
 1982 1225, 1986 1974 art. 53 ch. 6, 1987 263, 1997 3017]
