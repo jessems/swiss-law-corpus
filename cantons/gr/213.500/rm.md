@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49023/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49024/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 (OSCC)
-dals 20-03-2007 (versiun dals 01-01-2013)
+dals 20-03-2007 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 20 da la lescha
 introductiva tar il cudesch civil svizzer 2)
@@ -23,36 +23,26 @@ relaschada da la regenza ils 20 da mars 2007
 Art. 1
 Circuls da stadi civil
 1
-Cun ina cunvegna administrativa reglan las vischnancas politicas ed ils circuls
-politics, che furman in circul da stadi civil, la sedia uffiziala, il num, l'organisaziun e
-la repartiziun dals custs administrativs da tal. Questa cunvegna sto vegnir approvada
-da la regenza.
+Ils purtaders d'in circul da stadi civil (purtaders) fixeschan l'organisaziun e la
+repartiziun dals custs administrativs en ina cunvegna. Quella sto vegnir suttamessa a
+l'autoritad chantunala da surveglianza per laschar prender enconuschientscha. *
 2
 Sco circuls da stadi civil vegnan designads: *
-1.
-Alvra-Tavau cun sedia a Tavau e cun filiala a Casti, cumpigliond ils circuls
-d'Alvaschagn, da Belfort, da Bravuogn, da Surses e da Tavau;
-2.
-Cadi cun sedia a Trun, cumpigliond il circul da la Cadi;
-3.
-En cun sedia a Ramosch, cumpigliond ils circuls da Ramosch, da Suot Tasna,
-da Sur Tasna e da la Val Müstair;
-4.
-Valragn cun sedia a Cazas, cumpigliond ils circuls d'Avras, da Schons, da la
-Tumleastga, da Tusaun e da Valragn;
-5.
-Glion cun sedia a Glion, cumpigliond ils circuls da la Foppa, da Rueun e da
-Stussavgia;
-6.
-Plaun cun sedia a Domat, cumpigliond ils circuls da Razén e da Trin;
-7.
-Landquart cun sedia a Landquart, cumpigliond ils circuls dals Tschintg Vitgs e
-da Maiavilla;
-8.
-Lumnezia cun sedia a Camuns, cumpigliond il circul da la Lumnezia;
-9.
-Moesano cun sedia a Sta. Maria i.C., cumpigliond ils circuls da la Calanca, da
-Mesauc e da Roveredo;
+1. * Alvra cun sedia uffiziala a Casti, cumpigliond la regiun Alvra;
+2. * Plaun cun sedia uffiziala a Domat, cumpigliond la regiun Plaun;
+3. * En cun sedia uffiziala a Scuol, cumpigliond la regiun Engiadina bassa/Val
+Müstair;
+4. * Landquart cun sedia uffiziala a Landquart, cumpigliond la regiun Landquart;
+5. * Malögia cun sedia uffiziala a San Murezzan, cumpigliond la regiun Malögia;
+6. * Moesano cun sedia uffiziala a Sta. Maria i.C., cumpigliond la regiun Moesa;
+7. * Plessur cun sedia uffiziala a Cuira, cumpigliond la regiun Plessur;
+8. * Partenz/Tavau cun sedia uffiziala a Tavau, cumpigliond la regiun
+Partenz/Tavau;
+9. * Surselva cun sedia uffiziala a Glion, cumpigliond la regiun Surselva;
+10. * Valposchiavo cun sedia uffiziala a Puschlav, cumpigliond la regiun Bernina;
+11. * Viamala cun sedia uffiziala a Cazas, cumpigliond la regiun Viamala.
+12. * …
+13. * …
 1)
 2)
 
@@ -64,32 +54,14 @@ DG 210.100
 1
 
 213.500
-10.
-11.
-12.
-13.
-
-Engiadin'ota/Bregaglia cun sedia a San Murezzan, cumpigliond ils circuls da
-la Bregaglia e d'Engiadin'ota;
-Plessur cun sedia a Cuira, cumpigliond ils circuls da Churwalden, da Cuira e
-dal Scanvetg;
-Partenz cun sedia a Schiers, cumpigliond ils circuls da Claustra, da Jenaz, da
-Küblis, da Luzein, da Schiers e da Seewis;
-Valposchiavo cun sedia a Puschlav, cumpigliond ils circuls da Brusio e da
-Puschlav.
-
 Art. 2
 Lingua uffiziala
 1
 La lingua uffiziala correspunda a la lingua da la cuminanza linguistica tradiziunala
 dal circul da stadi civil. Las linguas uffizialas d'in circul da stadi civil pluriling
-correspundan a las linguas uffizialas da las vischnancas politicas e dals circuls
-politics che furman quest circul da stadi civil.
+correspundan a las linguas uffizialas dals purtaders. *
 2
-Extracts or dals registers da las burgaisas e dals burgais, or dals registers da
-famiglia ed or dals registers particulars vegnan fatgs en la lingua da l'uffizi da stadi
-civil cumpetent. En circuls da stadi civil plurilings vegnan ils extracts fatgs en ina da
-las linguas uffizialas, e quai tenor il giavisch da la persuna che fa la dumonda.
+…*
 3
 En in circul da stadi civil monoling cun rumantsch sco lingua uffiziala vegnan – sin
 giavisch da la persuna che fa la dumonda – ils extracts fatgs en tudestg.
@@ -105,9 +77,8 @@ termin en cas excepziunals motivads.
 Art. 4
 2. substituziun
 1
-Sche las vischnancas politicas ed ils circuls politics che furman in circul da stadi
-civil approveschan quai, po ina funcziunaria u in funcziunari da stadi civil vegnir
-numnà sco substituziun d'in auter circul da stadi civil.
+Cun il consentiment dals purtaders po ina funcziunaria u in funcziunari da stadi
+civil vegnir incumbensà cun la substituziun d'in auter circul da stadi civil. *
 2
 En cas da circumstanzas spezialas designescha l'autoritad chantunala da
 surveglianza ina substituziun extraordinaria. En quest connex po il champ
@@ -121,39 +92,49 @@ stadi civil. Questa incumbensa po ella delegar er ad in'autra instituziun.
 2
 La participaziun è obligatorica per tut las funcziunarias e per tut ils funcziunaris da
 stadi civil.
-2
-
-213.500
 Art. 6
 Locals d'uffizi ed uras d'avertura
 1
-Las vischnancas politicas ed ils circuls politics che furman in circul da stadi civil
-mettan a disposiziun a l'uffizi da stadi civil almain in local ch'è degn da vegnir duvrà
-per maridaglias e per la documentaziun da partenadis registrads sco er localitads
-utilas per las ulteriuras activitads da l'uffizi da stadi civil.
+Ils purtaders mettan a disposiziun a l'uffizi da stadi civil almain in local ch'è degn
+da vegnir duvrà per maridaglias e per la documentaziun da partenadis registrads sco
+er localitads utilas per las ulteriuras activitads da l'uffizi da stadi civil. *
 2
-Ellas ed els fixeschan las uras d'avertura da l'uffizi da stadi civil e las uras, durant
-las qualas ils spus vegnan maridads ed ils partenadis registrads vegnan documentads.
+Els fixeschan las uras d'avertura da l'uffizi da stadi civil e las uras, durant las qualas
+ils spus vegnan maridads ed ils partenadis registrads vegnan documentads. *
 3
-Ellas ed els fixeschan ina sonda per mais, nua ch'i pon vegnir celebradas
-maridaglias e documentads partenadis registrads. En quest connex ston las localitads
-designadas vegnir resguardadas confurm als basegns. En cas da dispitas decida
-l'autoritad da surveglianza. *
+Els fixeschan ina sonda per mais, nua ch'i pon vegnir celebradas maridaglias e
+documentads partenadis registrads. En quest connex ston las localitads designadas
+vegnir resguardadas confurm als basegns. En cas da dispitas decida l'autoritad da
+surveglianza. *
+
+2
+
+213.500
 Art. 6a *
 Exemziun da taxas
 1
-Las vischnancas politicas ed ils circuls politics che furman in circul da stadi civil
-pon prevair da relaschar dal tuttafatg u per part la taxa per la maridaglia u per la
-documentaziun d'in partenadi registrà e per il viadi da servetsch ch'è vegnì fatg en
-quest connex.
+Ils purtaders pon prevair da relaschar dal tuttafatg u per part la taxa per la
+maridaglia u per la documentaziun d'in partenadi registrà e per il viadi da servetsch
+ch'è vegnì fatg en quest connex. *
 2
-L'exemziun da taxas sto vegnir reglada en la cunvegna.
+…*
 Art. 7
 Segirada da datas
 1
-Las vischnancas politicas ed ils circuls politics che furman in circul da stadi civil
-procuran ch'ils registers, ils mussaments ed ils purtaders da datas electronicas
-vegnian tegnids en salv en moda segira.
+Ils purtaders procuran ch'ils registers, ils mussaments ed ils purtaders da datas
+electronicas vegnian tegnids en salv en moda segira. *
+Art. 7a *
+Access al register central da persunas e d'objects
+1
+L'uffizi da stadi civil ha access a las datas ch'el dovra per ademplir sias
+incumbensas legalas. Il dretg d'access na vala betg per datas persunalas spezialmain
+sensiblas u per profils da persunalitad.
+2
+L'access a las datas po avair lieu tras ina procedura d'invista. Consultaziuns en
+massa èn pussaivlas.
+3
+Dal rest valan las disposiziuns da la lescha davart ils registers d'abitantas e
+d'abitants e davart ulteriurs registers da persunas e d'objects 1).
 Art. 8
 
 Custs
@@ -169,9 +150,6 @@ Art. 9
 La tariffa per ura per transferir inscripziuns ch'èn fermamain manglusas en il
 register dal stadi civil informatisà importa 60 francs.
 
-3
-
-213.500
 2. Funcziun uffiziala
 Art. 10
 
@@ -185,10 +163,16 @@ l'uffizi da stadi civil ch'è cumpetent per il lieu d'origin per:
 decisiuns estras,
 2.
 documents esters,
+1)
+
+DG 171.200
+
+3
+
+213.500
 3.
 decisiuns administrativas da la confederaziun,
-4.
-midadas da num en cas da domicil a l'exteriur,
+4. * …
 5.
 natiralisaziuns (en il lieu d'origin nov),
 6.
@@ -199,10 +183,13 @@ l'uffizi da stadi civil ch'è cumpetent al lieu da la decisiun per:
 1.
 sentenzias giudizialas svizras (a la sedia uffiziala da la dretgira
 d'emprima instanza),
-2.
-midadas da num en cas da domicil en il chantun,
-3.
-renconuschientschas testamentaras d'uffants.
+2. * midadas da num,
+3. * renconuschientschas testamentaras d'uffants,
+4. * decisiuns d'adopziun da las autoritads per la protecziun d'uffants e da
+creschids.
+2
+En ils ulteriurs cas è cumpetent l'uffizi da stadi civil al domicil d'ina persuna
+pertutgada u l'uffizi da stadi civil che sto suenter exequir in ulteriur act uffizial. *
 Art. 11 *
 2. communicaziun da decisiuns da la dretgira e da l'administraziun
 1
@@ -232,6 +219,7 @@ stadi civil – munids cun la disposiziun da documentaziun – a l'uffizi da sta
 cumpetent.
 2
 Ils documents originals vegnan archivads da l'uffizi da stadi civil cumpetent.
+Art. 14 *
 
 1)
 
@@ -239,21 +227,19 @@ Ils documents originals vegnan archivads da l'uffizi da stadi civil cumpetent.
 
 CS 211.112.2
 
+…
+
 213.500
-Art. 14
-Publicaziun da cas da stadi civil
-1
-La publicaziun da cas da stadi civil è admissibla en il rom da l'artitgel 57 OSC1).
 Art. 15
 Procedura da recurs
 1
 La procedura da recurs sa drizza tenor las disposiziuns da la lescha davart la
-giurisdicziun administrativa2) concernent il recurs administrativ.
+giurisdicziun administrativa1) concernent il recurs administrativ.
 
 3. Disposiziuns finalas
 Art. 16
 
-Midada dal dretg vertent3)
+Midada dal dretg vertent2)
 
 Art. 17
 Entrada en vigur, aboliziun dal dretg vertent
@@ -261,14 +247,12 @@ Entrada en vigur, aboliziun dal dretg vertent
 Questa ordinaziun entra en vigur il 1. d'avrigl 2007.
 2
 Cun quest termin vegn abolida l'ordinaziun davart il stadi civil (OSCC) dal 1. da
-favrer 20054).
+favrer 20053).
 
 1)
 2)
 3)
-4)
 
-CS 211.112.2
 DG 370.100
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 CUL 2005, FUC 354
@@ -286,6 +270,36 @@ Conclus
 21-12-2010
 20-12-2011
 11-12-2012
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
 
 6
 
@@ -297,6 +311,36 @@ Entrada en vigur
 01-01-2011
 01-01-2012
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -306,6 +350,36 @@ Art. 6a
 Art. 12 al. 1
 Art. 1 al. 2
 Art. 10 al. 1, a), 7.
+Art. 1 al. 1
+Art. 1 al. 2, 1.
+Art. 1 al. 2, 2.
+Art. 1 al. 2, 3.
+Art. 1 al. 2, 4.
+Art. 1 al. 2, 5.
+Art. 1 al. 2, 6.
+Art. 1 al. 2, 7.
+Art. 1 al. 2, 8.
+Art. 1 al. 2, 9.
+Art. 1 al. 2, 10.
+Art. 1 al. 2, 11.
+Art. 1 al. 2, 12.
+Art. 1 al. 2, 13.
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 4 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6a al. 1
+Art. 6a al. 2
+Art. 7 al. 1
+Art. 7a
+Art. 10 al. 1, a), 4.
+Art. 10 al. 1, b), 2.
+Art. 10 al. 1, b), 3.
+Art. 10 al. 1, b), 4.
+Art. 10 al. 2
+Art. 14
 
 Modificaziun
 emprima versiun
@@ -315,50 +389,258 @@ integraziun
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+integraziun
+aboliziun
+midada
+midada
+integraziun
+integraziun
+aboliziun
 
 Publicaziun en la CUL
--
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
 
 213.500
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
 Art. 1 al. 2
+Art. 1 al. 2, 1.
+Art. 1 al. 2, 2.
+Art. 1 al. 2, 3.
+Art. 1 al. 2, 4.
+Art. 1 al. 2, 5.
+Art. 1 al. 2, 6.
+Art. 1 al. 2, 7.
+Art. 1 al. 2, 8.
+Art. 1 al. 2, 9.
+Art. 1 al. 2, 10.
+Art. 1 al. 2, 11.
+Art. 1 al. 2, 12.
+Art. 1 al. 2, 13.
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 4 al. 1
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
 Art. 6 al. 3
 Art. 6a
+Art. 6a al. 1
+Art. 6a al. 2
+Art. 7 al. 1
+Art. 7a
+Art. 10 al. 1, a), 4.
 Art. 10 al. 1, a), 7.
+Art. 10 al. 1, b), 2.
+Art. 10 al. 1, b), 3.
+Art. 10 al. 1, b), 4.
+Art. 10 al. 2
 Art. 11
 Art. 12 al. 1
+Art. 14
 
 Conclus
 20-03-2007
+01-12-2015
 20-12-2011
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
 23-02-2010
+01-12-2015
 21-12-2010
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
 11-12-2012
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
 23-02-2010
 21-12-2010
+01-12-2015
 
 Entrada en vigur
 01-04-2007
+01-01-2016
 01-01-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-04-2010
+01-01-2016
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-04-2010
 01-01-2011
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
-integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada
+aboliziun
+midada
+midada
+midada
 integraziun
 midada
+integraziun
+midada
+aboliziun
+midada
+integraziun
+aboliziun
+midada
+midada
+midada
+integraziun
+integraziun
 revisiun totala
 midada
+aboliziun
 
 Publicaziun en la CUL
--
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
 
 7

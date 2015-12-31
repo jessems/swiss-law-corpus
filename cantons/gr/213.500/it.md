@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/49023/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49024/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sullo stato civile del Cantone dei Grigioni
 (OSCC)
-del 20 marzo 2007 (stato 1 gennaio 2013)
+del 20 marzo 2007 (stato 1 gennaio 2016)
 
 emanata dal Governo il 20 marzo 2007
 visti l'art. 45 della Costituzione cantonale1) e l'art. 20 della legge d'introduzione al
@@ -23,31 +23,20 @@ Codice civile svizzero2)
 Art. 1
 Circondari dello stato civile
 1
-I comuni e i circoli politici che formano un circondario dello stato civile disciplina no tramite accordi amministrativi la sede, il nome, l'organizzazione e la ripartizione
-delle spese amministrative. Gli accordi sono soggetti all'approvazione del Governo.
+L'ente responsabile di un circondario dello stato civile (ente responsabile) disciplina l'organizzazione e la ripartizione delle spese amministrative in un accordo. Tale
+accordo va portato a conoscenza dell'autorità cantonale di vigilanza. *
 2
 Vengono definiti circondari dello stato civile: *
-1.
-Albula-Davos con sede a Davos e ufficio a Tiefencastel, comprendente i Circoli di Alvaschein, Belfort, Bergün, Davos e Surses;
-2.
-Cadi con sede a Trun, comprendente il Circolo di Disentis;
-3.
-Inn/En con sede a Ramosch, comprendente i Circoli di Ramosch, Suot Tasna,
-Sur Tasna e Val Müstair;
-4.
-Hinterrhein con sede a Cazis, comprendente i Circoli di Avers, Domleschg,
-Rheinwald, Schams e Thusis;
-5.
-Ilanz con sede a Ilanz, comprendente i Circoli di Ilanz, Ruis e Safien;
-6.
-Imboden con sede a Domat/Ems, comprendente i Circoli di Rhäzüns e Trins;
-7.
-Landquart con sede a Landquart, comprendente i Circoli di Fünf Dörfer e Maienfeld;
-8.
-Lumnezia/Lugnez con sede a Camuns, comprendente il Circolo di
-Lumnezia/Lugnez;
-9.
-Moesano con sede a Sta. Maria i.C., comprendente i Circoli di Calanca, Mesocco e Roveredo;
+1. * Albula con sede dell'ufficio a Tiefencastel, comprendente la Regione Albula;
+2. * Imboden con sede dell'ufficio a Domat/Ems, comprendente la Regione Imboden;
+3. * Inn/En con sede dell'ufficio a Scuol, comprendente la Regione Engiadina Bassa/Val Müstair;
+4. * Landquart con sede dell'ufficio a Landquart, comprendente la Regione Landquart;
+5. * Maloja con sede dell'ufficio a St. Moritz, comprendente la Regione Maloja;
+6. * Moesano con sede dell'ufficio a Sta. Maria i.C., comprendente la Regione
+Moesa;
+7. * Plessur con sede dell'ufficio a Coira, comprendente la Regione Plessur;
+8. * Prättigau/Davos con sede dell'ufficio a Davos, comprendente la Regione Prättigau/Davos;
+9. * Surselva con sede dell'ufficio a Ilanz/Glion, comprendente la Regione Surselva;
 
 1)
 2)
@@ -60,28 +49,18 @@ CSC 210.100
 1
 
 213.500
-10.
-11.
-12.
-13.
-
-Engadina Alta/Bregaglia con sede a St. Moritz, comprendente i Circoli di Bregaglia e dell'Engadina Alta;
-Plessur con sede a Coira, comprendente i Circoli di Coira, Churwalden e
-Schanfigg;
-Prettigovia con sede a Schiers, comprendente i Circoli di Jenaz, Klosters, Küblis, Luzein, Schiers e Seewis;
-Valposchiavo con sede a Poschiavo, comprendente i Circoli di Brusio e Poschiavo.
-
+10. * Valposchiavo con sede dell'ufficio a Poschiavo, comprendente la Regione Bernina;
+11. * Viamala con sede dell'ufficio a Cazis, comprendente la Regione Viamala.
+12. * …
+13. * …
 Art. 2
 Lingua ufficiale
 1
 La lingua ufficiale corrisponde alla lingua della comunità linguistica autoctona del
 circondario dello stato civile. Le lingue ufficiali di un circondario dello stato civile
-plurilingue corrispondono alle lingue ufficiali dei comuni e circoli politici che formano il circondario dello stato civile.
+plurilingue corrispondono alle lingue ufficiali dell'ente responsabile. *
 2
-Gli estratti di precedenti registri dei cittadini, delle famiglie e dei registri particolari
-vengono redatti nella lingua ufficiale dell'ufficio dello stato civile competente. In
-circondari dello stato civile plurilingui gli estratti devono essere redatti in una lingua
-ufficiale, secondo il desiderio del richiedente.
+…*
 3
 In un circondario dello stato civile monolingue con romancio quale lingua ufficiale,
 su richiesta del richiedente gli estratti devono essere redatti in tedesco.
@@ -96,8 +75,8 @@ eccezionali motivati, l'autorità cantonale di vigilanza può prolungare questo 
 Art. 4
 2. Supplenza
 1
-Con il consenso dei comuni e circoli politici che formano un circondario dello stato
-civile, un ufficiale dello stato civile può essere nominato supplente di un altro circondario dello stato civile.
+Con il consenso dell'ente responsabile, a un ufficiale dello stato civile può essere
+affidata la supplenza per un altro circondario dello stato civile. *
 2
 Se esistono circostanze particolari l'autorità cantonale di vigilanza designa un supplente straordinario. La sfera di attività può essere adeguata alle circostanze particolari.
 Art. 5
@@ -107,33 +86,44 @@ L'autorità cantonale di vigilanza organizza secondo necessità corsi di perfezi
 compito anche a un'altra istituzione.
 2
 La partecipazione è obbligatoria per tutti gli ufficiali dello stato civile.
+Art. 6
+Locali e orari d'apertura
+1
+L'ente responsabile mette a disposizione dell'ufficio dello stato civile perlomeno un
+locale dignitoso per lo svolgimento di matrimoni e per la documentazione di unioni
+domestiche registrate, nonché locali adeguati per le altre attività dello stato civile. *
+2
+Esso stabilisce gli orari d'apertura dell'ufficio dello stato civile e gli orari nei quali
+è possibile unire in matrimonio gli sposi e documentare unioni domestiche registrate. *
 
 2
 
 213.500
-Art. 6
-Locali e orari d'apertura
-1
-I comuni e circoli politici che formano un circondario dello stato civile mettono a
-disposizione dell'ufficio dello stato civile perlomeno un locale dignitoso per lo svolgimento di matrimoni e per la documentazione di unioni domestiche registrate, nonché locali adeguati per le altre attività dello stato civile.
-2
-Essi stabiliscono gli orari d'apertura dell'ufficio dello stato civile e gli orari nei qua li è possibile unire in matrimonio gli sposi e documentare unioni domestiche regi strate.
 3
-Essi fissano un sabato al mese nel quale è possibile celebrare matrimoni e documentare unioni domestiche registrate. I locali designati vanno considerati a seconda
-del bisogno. In caso di controversie decide l'autorità di vigilanza. *
+
+Esso fissa un sabato al mese nel quale è possibile celebrare matrimoni e documentare unioni domestiche registrate. I locali designati vanno considerati a seconda del
+bisogno. In caso di controversie decide l'autorità di vigilanza. *
 Art. 6a *
 Esenzione da tasse
 1
-I comuni politici e i circoli che costituiscono un circondario dello stato civile possono prevedere che la tassa per matrimoni e per la documentazione di unioni dome stiche registrate, come pure per la trasferta di servizio effettuata a questo proposito
-venga interamente o parzialmente condonata.
+L'ente responsabile può stabilire che la tassa per matrimoni e per la documentazione di unioni domestiche registrate, come pure per la trasferta di servizio effettuata a
+questo proposito venga interamente o parzialmente condonata. *
 2
-L'esenzione da tasse va disciplinata nell'accordo.
+…*
 Art. 7
 Sicurezza dei dati
 1
-I comuni e circoli politici che formano un circondario dello stato civile provvedono
-a una conservazione sicura dei registri, dei documenti giustificativi e dei supporti
-elettronici di dati.
+L'ente responsabile provvede a una conservazione sicura dei registri, dei documenti
+giustificativi e dei supporti elettronici di dati. *
+Art. 7a *
+Accesso al registro centrale delle persone e degli oggetti
+1
+L'ufficio dello stato civile può accedere ai dati di cui necessita per adempiere i
+compiti attribuitigli dalla legge. Il diritto d'accesso non si estende a dati personali degni di particolare protezione o a profili della personalità.
+2
+L'accesso ai dati può avvenire tramite una procedura di richiamo. Sono possibili interrogazioni di massa.
+3
+Per il resto si applicano le disposizioni della legge sui registri degli abitanti e su al tri registri delle persone e degli oggetti 1).
 Art. 8
 
 Costi
@@ -147,6 +137,10 @@ Art. 9
 1
 La tariffa oraria per il trasferimento nel registro dello stato civile informatizzato di
 iscrizioni a registro grossolanamente errate ammonta a 60 franchi.
+
+1)
+
+CSC 171.200
 
 3
 
@@ -166,8 +160,7 @@ decisioni estere,
 documenti esteri,
 3.
 decisioni amministrative della Confederazione;
-4.
-cambiamenti di nome in caso di domicilio all'estero;
+4. * …
 5.
 naturalizzazioni (nel nuovo luogo di attinenza);
 6.
@@ -177,10 +170,13 @@ b)
 l'ufficio dello stato civile competente nel luogo della decisione per:
 1.
 sentenze giudiziarie emanate in Svizzera (nella sede del tribunale di prima istanza);
-2.
-cambiamenti di nome in caso di domicilio nel Cantone;
-3.
-riconoscimenti testamentari di bambini.
+2. * cambiamenti di nome;
+3. * riconoscimenti testamentari di bambini;
+4. * decisioni d'adozione delle autorità di protezione dei minori e degli adulti.
+2
+Negli altri casi la competenza spetta all'ufficio dello stato civile del domicilio
+dell'interessato oppure all'ufficio dello stato civile che dovrà in seguito procedere a
+un ulteriore atto d'ufficio. *
 Art. 11 *
 2. Comunicazione di decisioni giudiziarie e amministrative
 1
@@ -201,13 +197,6 @@ sottoporre altri casi all'obbligo di esame degli atti.
 2
 L'autorità cantonale di vigilanza può esonerare totalmente o parzialmente da questo
 obbligo un ufficio dello stato civile.
-Art. 13
-2. Fatti di stato civile all'estero
-1
-L'autorità cantonale di vigilanza trasmette i documenti di stato civile esteri, muniti
-della decisione di documentazione, al competente ufficio dello stato civile.
-2
-I documenti originali vengono archiviati dall'ufficio dello stato civile competente.
 
 1)
 
@@ -216,20 +205,26 @@ I documenti originali vengono archiviati dall'ufficio dello stato civile compete
 RS 211.112.2
 
 213.500
-Art. 14
-Pubblicazione di fatti di stato civile
+Art. 13
+2. Fatti di stato civile all'estero
 1
-La pubblicazione di fatti di stato civile è ammissibile nei limiti dell'articolo 57
-OSC1).
+L'autorità cantonale di vigilanza trasmette i documenti di stato civile esteri, muniti
+della decisione di documentazione, al competente ufficio dello stato civile.
+2
+I documenti originali vengono archiviati dall'ufficio dello stato civile competente.
+Art. 14 *
+
+…
+
 Art. 15
 Procedura di ricorso
 1
-La procedura di ricorso si conforma alle disposizioni della legge sulla giustizia amministrativa2) relative al ricorso amministrativo.
+La procedura di ricorso si conforma alle disposizioni della legge sulla giustizia amministrativa1) relative al ricorso amministrativo.
 
 3. Disposizioni finali
 Art. 16
 
-Modifica del diritto previgente3)
+Modifica del diritto previgente2)
 
 Art. 17
 Entrata in vigore, abrogazione del diritto previgente
@@ -237,14 +232,12 @@ Entrata in vigore, abrogazione del diritto previgente
 La presente ordinanza entra in vigore il 1° aprile 2007.
 2
 A questa data viene abrogata l'ordinanza sullo stato civile (OSCC) del 1° febbraio
-20054).
+20053).
 
 1)
 2)
 3)
-4)
 
-RS 211.112.2
 CSC 370.100
 Le modifiche del diritto previgente non vengono indicate.
 AGS 2005, FUC 354
@@ -262,6 +255,36 @@ Decisione
 21.12.2010
 20.12.2011
 11.12.2012
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 6
 
@@ -273,6 +296,36 @@ Entrata in vigore
 01.01.2011
 01.01.2012
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -282,6 +335,36 @@ Art. 6a
 Art. 12 cpv. 1
 Art. 1 cpv. 2
 Art. 10 cpv. 1, a), 7.
+Art. 1 cpv. 1
+Art. 1 cpv. 2, 1.
+Art. 1 cpv. 2, 2.
+Art. 1 cpv. 2, 3.
+Art. 1 cpv. 2, 4.
+Art. 1 cpv. 2, 5.
+Art. 1 cpv. 2, 6.
+Art. 1 cpv. 2, 7.
+Art. 1 cpv. 2, 8.
+Art. 1 cpv. 2, 9.
+Art. 1 cpv. 2, 10.
+Art. 1 cpv. 2, 11.
+Art. 1 cpv. 2, 12.
+Art. 1 cpv. 2, 13.
+Art. 2 cpv. 1
+Art. 2 cpv. 2
+Art. 4 cpv. 1
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 6a cpv. 1
+Art. 6a cpv. 2
+Art. 7 cpv. 1
+Art. 7a
+Art. 10 cpv. 1, a), 4.
+Art. 10 cpv. 1, b), 2.
+Art. 10 cpv. 1, b), 3.
+Art. 10 cpv. 1, b), 4.
+Art. 10 cpv. 2
+Art. 14
 
 Cambiamento
 prima versione
@@ -291,50 +374,258 @@ introduzione
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+abrogazione
 
 Rimando AGS
--
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
 
 213.500
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
 Art. 1 cpv. 2
+Art. 1 cpv. 2, 1.
+Art. 1 cpv. 2, 2.
+Art. 1 cpv. 2, 3.
+Art. 1 cpv. 2, 4.
+Art. 1 cpv. 2, 5.
+Art. 1 cpv. 2, 6.
+Art. 1 cpv. 2, 7.
+Art. 1 cpv. 2, 8.
+Art. 1 cpv. 2, 9.
+Art. 1 cpv. 2, 10.
+Art. 1 cpv. 2, 11.
+Art. 1 cpv. 2, 12.
+Art. 1 cpv. 2, 13.
+Art. 2 cpv. 1
+Art. 2 cpv. 2
+Art. 4 cpv. 1
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6a
+Art. 6a cpv. 1
+Art. 6a cpv. 2
+Art. 7 cpv. 1
+Art. 7a
+Art. 10 cpv. 1, a), 4.
 Art. 10 cpv. 1, a), 7.
+Art. 10 cpv. 1, b), 2.
+Art. 10 cpv. 1, b), 3.
+Art. 10 cpv. 1, b), 4.
+Art. 10 cpv. 2
 Art. 11
 Art. 12 cpv. 1
+Art. 14
 
 Decisione
 20.03.2007
+01.12.2015
 20.12.2011
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 23.02.2010
+01.12.2015
 21.12.2010
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 11.12.2012
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 23.02.2010
 21.12.2010
+01.12.2015
 
 Entrata in vigore
 01.04.2007
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2010
+01.01.2016
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2010
 01.01.2011
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
-introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+modifica
 introduzione
 modifica
+introduzione
+modifica
+abrogazione
+modifica
+introduzione
+abrogazione
+modifica
+modifica
+modifica
+introduzione
+introduzione
 revisione totale
 modifica
+abrogazione
 
 Rimando AGS
--
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
+2015-043
 
 7
