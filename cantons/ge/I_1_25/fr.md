@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 25"
 title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/177701/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/177702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31628"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le GRAND CONSEIL de la République et canton de Genève,
 vu les statuts de l'Association pour le contrôle officiel suisse des chronomètres, du 29 juin 2007;
 vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le
 contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part;
-vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 44A et 44B;
+vu la loi sur l’instruction publique, du 17 septembre 2015; (4)
 vu la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (2),
 décrète ce qui suit :
 Art. 1 But
@@ -71,12 +71,12 @@ l'incapacité de bien gérer ou un manquement grave à sa mission, un conflit d'
 4 Le conseil de fondation statue à la majorité des membres présents sur les cas ponctuels de récusation.
 Art. 6 Commission technique du poinçon de Genève
 1 L'activité du poinçon de Genève est placée sous la direction technique d'une commission de 7 membres, nommés pour leurs compétences et connaissances tous les 5 ans par le
-conseil de fondation. (4)
+conseil de fondation. (5)
 2 Elle est présidée par le directeur ou la directrice du centre de formation professionnelle technique qui peut déléguer cette compétence à un autre membre de la direction.
 Art. 7 Mission de la commission technique du poinçon de Genève
 1 La commission du poinçon de Genève est chargée de déterminer le degré de bienfacture exigé par les différentes parties techniques de la montre.
 2 En outre, elle est chargée de désigner la pièce du mouvement qui doit recevoir le poinçon.
-Art. 8 (4) Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
+Art. 8 (5) Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
 L'activité de l'unité de compétences en horlogerie et en microtechnique est placée sous la direction technique et scientifique d'une commission de 5 membres, nommés pour leurs
 compétences et connaissances tous les 5 ans par le conseil de fondation.
 Art. 9 Mission de la commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
@@ -93,8 +93,8 @@ Art. 11 Budget et financement
 3 Une convention d'objectifs lie le Laboratoire à l'Etat de Genève.
 Art. 12 Transfert de ressources
 1 Les membres du personnel affectés au Bureau officiel sont transférés à la fondation avec les droits et obligations liés à leur ancien statut.
-2 Le capital de dotation de la fondation est fourni par l'Etat de Genève. Il est constitué par le capital du Bureau officiel de Genève disponible après répartition selon le bilan arrêté au 31
 
+2 Le capital de dotation de la fondation est fourni par l'Etat de Genève. Il est constitué par le capital du Bureau officiel de Genève disponible après répartition selon le bilan arrêté au 31
 décembre 2007.
 Art. 13 Exécution
 Le département de l'instruction publique, de la culture et du sport (1) est chargé de l'exécution de la présente loi.
@@ -122,6 +122,7 @@ Entrée en vigueur
 18.05.2010
 01.04.2014
 15.05.201415.05.2014
+17.09.2015
 15.10.2015
 
 18.05.2010
@@ -131,6 +132,8 @@ Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 3/2b, 3/4, 13)
 2. n.t. : rectification selon 7C/1, B 2 05 (4°cons.)
 3. n.t. : rectification selon 7C/1, B 2 05 (3/2b)
-4. n.t. : 6/1, 8
+4. n.t. : 3°cons.
+5. n.t. : 6/1, 8
 
+01.01.2016
 19.12.2015
