@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/7179/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1990"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Energiegesetz
 (Energieverordnung; kEnV)
-vom 18. Dezember 2001 (Stand 1. Januar 2012)
+vom 18. Dezember 2001 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 24 des Energiegesetzes vom 24. September 20011),
@@ -207,7 +207,7 @@ nach den bewilligten Plänen ausgeführt worden ist und nach Fertigstellung vors
 
 Die Gemeinde überprüft wenigstens zehn Prozent der Nachweise und der
 Bestätigungen auf deren Rechtmässigkeit. Sie meldet Unregelmässigkeiten
-unverzüglich dem Amt für Umweltschutz.
+unverzüglich dem Amt für Umwelt.
 Art. 6 *
 
 …
@@ -901,19 +901,20 @@ Bemessungskriterien für deren Verteilung.
 
 2
 
-Das Departement Bau und Umwelt orientiert in geeigneter Form über die
-vom Regierungsrat beschlossenen Förderungsprogramme.
+Das Departement Bau und Volkswirtschaft orientiert in geeigneter Form
+über die vom Regierungsrat beschlossenen Förderungsprogramme. *
 Art. 26
 
 Einreichung der Gesuche; Entscheid
 
 1
 
-Gesuche sind vor Inangriffnahme eines Vorhabens zusammen mit den notwendigen Unterlagen dem Amt für Umweltschutz einzureichen. Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten.
+Gesuche sind vor Inangriffnahme eines Vorhabens zusammen mit den notwendigen Unterlagen dem Amt für Umwelt einzureichen. Auf Gesuche, welche erst später eingereicht werden, wird nicht eingetreten. *
 2
 
-Das Departement Bau und Umwelt entscheidet über die Gesuche in Form
-einer anfechtbaren Beitragszusicherung. Es kann die Zusicherung an Auflagen und Bedingungen knüpfen.
+Das Departement Bau und Volkswirtschaft entscheidet über die Gesuche in
+Form einer anfechtbaren Beitragszusicherung. Es kann die Zusicherung an
+Auflagen und Bedingungen knüpfen. *
 3
 
 Werden auch Förderungsbeiträge durch Dritte ausgerichtet, wird der kantonale Beitrag entsprechend gekürzt. Davon ausgenommen sind Förderungsbeiträge der Gemeinden. Die gesuchstellende Person ist verpflichtet, auf allfällige Förderungsbeiträge von Dritten hinzuweisen. *
@@ -953,8 +954,8 @@ Rückzahlung des Förderungsbeitrages
 Fallen innerhalb von fünf Jahren nach Auszahlung des Beitrages eine oder
 mehrere Voraussetzungen für die Gewährung von Beiträgen weg, oder wird
 die Anlage oder Einrichtung innert dieser Frist entfernt, zweckentfremdet
-oder ausser Betrieb gesetzt, kann das Departement Bau und Umwelt von
-der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer die Rückzahlung des Beitrages verlangen.
+oder ausser Betrieb gesetzt, kann das Departement Bau und Volkswirtschaft
+von der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer die Rückzahlung des Beitrages verlangen. *
 2
 
 Der Förderungsbeitrag ist durch die jeweilige Eigentümerin oder den jeweiligen Eigentümer in jedem Fall dann zurückzubezahlen, wenn er durch
@@ -977,8 +978,7 @@ Berichterstattung
 
 1
 
-Das Departement Bau und Umwelt erstattet dem zuständigen Bundesamt
-über die durchgeführten Förderungsprogramme Bericht.
+Das Departement Bau und Volkswirtschaft erstattet dem zuständigen Bundesamt über die durchgeführten Förderungsprogramme Bericht. *
 
 5. Abschnitt: Schlussbestimmungen
 Art. 31
@@ -1310,6 +1310,11 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
 Inkrafttreten
 01.01.2012
@@ -1360,6 +1365,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 14
@@ -1410,6 +1420,11 @@ Art. 26 Abs. 3
 Anhang 4
 Anhang 6
 Anhang 7
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 28 Abs. 1
+Art. 30 Abs. 1
 
 Änderung
 Titel geändert
@@ -1460,6 +1475,11 @@ geändert
 Inhalt geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 750.11
 Lf. Nr. / Abl.
@@ -1511,6 +1531,11 @@ Lf. Nr. / Abl.
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 19
 
@@ -1823,7 +1848,12 @@ Art. 24d
 Art. 24e
 Art. 24f
 Art. 24g
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 26 Abs. 2
 Art. 26 Abs. 3
+Art. 28 Abs. 1
+Art. 30 Abs. 1
 Anhang 4
 Anhang 6
 Anhang 7
@@ -1873,7 +1903,12 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+11.05.2015
+11.05.2015
+11.05.2015
 06.12.2011
+11.05.2015
+11.05.2015
 06.12.2011
 06.12.2011
 06.12.2011
@@ -1923,7 +1958,12 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1973,6 +2013,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Inhalt geändert
 eingefügt
@@ -2024,12 +2069,23 @@ Lf. Nr. / Abl.
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1197 / 2011, S. 1422
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
 1197 / 2011, S. 1422
 
 21
+
+750.11
+
+22
+
+Ausserrhodische Gesetzessammlung
 
 750.11
 
