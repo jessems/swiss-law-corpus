@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/12083/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/12085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. August 2015)
+Vom 8. Juni 2000 (Stand 1. Januar 2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841) sowie auf § 30, § 32 Absatz 1, § 39 Absatz 1, § 57 Absatz 4, § 59 Absatz 4, § 65 des Gesetzes vom 25. September
@@ -69,9 +69,8 @@ Entschädigung von angeordneter Überzeit durch Kompensation oder Barvergütung
 § 4a *
 Jahresarbeitszeit der Ärztinnen und Ärzte
 1
-In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für
-Assistenzärztinnen und Assistenzärzte und für Oberärztinnen und Oberärzte
-auf der Basis von 50 Stunden pro Woche. Sie ist für Teilzeitarbeitende anteilsmässig zu kürzen.
+In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für Assistenzärztinnen und Assistenzärzte und für Oberärztinnen und Oberärzte auf
+der Basis von 50 Stunden pro Woche. Sie ist für Teilzeitarbeitende anteilsmässig zu kürzen.
 2
 In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für
 Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende Ärzte auf
@@ -83,22 +82,31 @@ Jahresarbeitszeit der Lehrpersonen
 1
 Die nachstehend bezeichneten Lektionen bilden einen Teil der Gesamtarbeitszeit gemäss § 4 Absatz 1. Die wöchentliche Unterrichtsverpflichtung der
 Lehrpersonen beträgt unter Vorbehalt anderer gesetzlicher Bestimmungen für:
-a. * Kindergarten: 28 Lektionen
-b. * Primarschule: 28 Lektionen
+a. * Kindergarten
+28 Lektionen,
+b. * Primarschule
+28 Lektionen,
 c.
-Sekundarstufe I: 26 Lektionen
+Sekundarstufe
+26 Lektionen,
 d.
-Gymnasium: 21/25 Lektionen
-e. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule: 21/25 Lektionen
+Gymnasium
+21/25 Lektionen,
+e. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule 21/25 Lektionen,
 f. * Kaufmännische Vorbereitungsschule, Schulisches Brückenangebot plus
-modular und Berufsvorbereitende Schule 2: 21/22/25 Lektionen
-g. * Berufsfachschule: 21/22/23/25 Lektionen
+modular und Berufsvorbereitende Schule 2
+21/22/25 Lektionen,
+g. * Berufsfachschule
+21/22/23/25 Lektionen,
 h.
-Vorlehre: 23/25 Lektionen
+Vorlehre
+23/25 Lektionen,
 i.
-Musikschule: 27 Lektionen
+Musikschule
+27 Lektionen,
 l.
-Psychomotorik und Logopädie: 27 Lektionen
+Psychomotorik und Logopädie
+27 Lektionen.
 Die zeitliche Differenz zwischen wöchentlicher Unterrichtsverpflichtung und
 Jahresarbeitszeit verwenden die Lehrpersonen für die Erfüllung der weiteren
 ihnen übertragenen Aufgaben.
@@ -115,15 +123,20 @@ GS 33.1248
 In Abweichung zu den Bestimmungen in Absatz 1 gelten für die Schuljahre
 2013/2014, 2014/2015 und 2015/2016 für die Fachlehrpersonen der Sekundarstufe I und II folgende Unterrichtsverpflichtungen:
 a.
-Sekundarstufe I: 27 Lektionen
+Sekundarstufe I
+27 Lektionen,
 b.
-Gymnasium: 22/26 Lektionen
-c. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule: 22/26 Lektionen
+Gymnasium
+22/26 Lektionen,
+c. * Berufsmittelschule Vollzeit und Wirtschaftsmittelschule 22/26 Lektionen,
 d. * Kaufmännische Vorbereitungsschule, Schulisches Brückenangebot plus
-modular und Berufsvorbereitende Schule 2: 22/23/26 Lektionen
-e. * Berufsfachschule: 22/23/24/26 Lektionen
+modular und Berufsvorbereitende Schule 2
+22/23/26 Lektionen,
+e. * Berufsfachschule
+22/23/24/26 Lektionen,
 f.
-Vorlehre: 24/26 Lektionen
+Vorlehre
+24/26 Lektionen.
 Die Bildungs-, Kultur- und Sportdirektion evaluiert die Auswirkungen der Erhöhung der Unterrichtsverpflichtung der Fachlehrpersonen im Hinblick auf eine
 definitive Erhöhung der Pflichtlektionen.
 2
@@ -170,8 +183,7 @@ Gesamtpensum
 1
 Das Gesamtpensum umfasst alle Anstellungen beim Kanton Basel-Landschaft.
 2
-Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum
-gemäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
+Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum gemäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
 3
 Ein Gesamtpensum, das ein Vollpensum bis zu maximal 10% übersteigt, ist
 zulässig, wenn es arbeitsorganisatorisch bedingt ist und in der nächsten Planperiode, jedoch spätestens im folgenden Jahr ausgeglichen werden kann.
@@ -535,11 +547,14 @@ Mitglieder des Regierungsrates
 Den Mitgliedern des Regierungsrates werden 12 Monatslöhne ohne Anspruch
 auf das 13. Monatsgehalt gemäss Anhang II Ziffer 2 ausgerichtet:
 a.
-Präsidentin bzw. Präsident des Regierungsrates Ansatz A 1,
+Präsidentin bzw. Präsident des Regierungsrates
+Ansatz A 1,
 b.
-Vizepräsidentin bzw. Vizepräsident des Regierungsrates Ansatz A 2,
+Vizepräsidentin bzw. Vizepräsident des Regierungsrates
+Ansatz A 2,
 c.
-übrige Mitglieder des Regierungsrates Ansatz A 3.
+übrige Mitglieder des Regierungsrates
+Ansatz A 3.
 2
 Den Mitgliedern des Regierungsrates wird zur Abgeltung der ordentlichen persönlichen Spesen eine nichtindexierte Jahrespauschale von CHF 15'000 ausgerichtet.
 § 32
@@ -560,11 +575,14 @@ ausgerichtet. *
 Den Chefärztinnen und Chefärzten der kantonalen Krankenanstalten werden
 13 Monatslöhne gemäss Anhang II Ziffer 2 ausgerichtet:
 a.
-operierende Chefärztinnen/Chefärzte Ansätze B 1,
+operierende Chefärztinnen/Chefärzte
+Ansätze B 1,
 b.
-nichtoperierende Chefärztinnen/Chefärzte Ansätze B 2,
+nichtoperierende Chefärztinnen/Chefärzte
+Ansätze B 2,
 c.
-Institutsleiterinnen/Institutsleiter Ansätze B 3.
+Institutsleiterinnen/Institutsleiter
+Ansätze B 3.
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -578,26 +596,18 @@ GS 33.1248
 2bis
 
 Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
-Kantonalen
-Psychiatrischen
-Dienste
-werden
-13
-Monatslöhne
-gemäss Anhang II Ziffer 2 ausgerichtet: *
+Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang II Ziffer 2 ausgerichtet: *
 a.
-operierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 1
+operierende Leitende Ärztinnen/Leitende Ärzte
+80% der Ansätze B 1,
 b.
-nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2
+nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2,
 c.
-Institutsleiterinnen/Institutsleiter 80% der Ansätze B 3
+Institutsleiterinnen/Institutsleiter
+80% der Ansätze B 3,
 d.
-Leitende
-Ärztinnen/Leitende
-Ärzte
-ohne
-vergütungsberechtigte
-Nebentätigkeit 80% der Ansätze B 2
+Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit
+80% der Ansätze B 2.
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
 2ter
 Den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und
@@ -617,24 +627,30 @@ Weitere vom Landrat gewählte Funktionsträgerinnen und -träger
 Den weiteren vom Landrat gewählten Funktionsträgerinnen und -trägern werden folgende Lohnansätze zugewiesen: *
 a.
 Der Vorsteherin bzw. dem Vorsteher der Finanzkontrolle gemäss
-Anhang II Ziffer 2: Ansatz D1.
+Anhang II Ziffer 2
+Ansatz D1,
 b.
-Der Vorsteherin bzw. dem Vorsteher der Datenschutzstelle gemäss
-Anhang II Ziffer 2: Ansatz D2.
+der Vorsteherin bzw. dem Vorsteher der Datenschutzstelle gemäss
+Anhang II Ziffer 2
+Ansatz D2,
 c.
-Dem Ombudsman gemäss Anhang II Ziffer 2: Ansatz D2.
+dem Ombudsman gemäss Anhang II Ziffer 2
+Ansatz D2,
 d.
-Der Ersten Staatsanwältin bzw. dem Ersten Staatsanwalt gemäss
-Anhang II Ziffer 2: Ansatz D3.
+der Ersten Staatsanwältin bzw. dem Ersten Staatsanwalt gemäss
+Anhang II Ziffer 2
+Ansatz D3,
 e.
-Den Leitenden Staatsanwältinnen I und den Leitenden Staatsanwälten I
-gemäss Anhang II Ziffer 2: Ansatz D4.
+den Leitenden Staatsanwältinnen I und den Leitenden Staatsanwälten I
+gemäss Anhang II Ziffer 2
+Ansatz D4,
 f.
-Der Leitenden Jugendanwältin bzw. dem Leitenden Jugendanwalt
-gemäss Anhang II Ziffer 2: Ansatz D4.
+der Leitenden Jugendanwältin bzw. dem Leitenden Jugendanwalt gemäss Anhang II Ziffer 2
+Ansatz D4,
 g.
-Den Leitenden Staatsanwältinnen II und den Leitenden Staatsanwälten II
-gemäss Anhang II Ziffer 2: Ansatz D5.
+den Leitenden Staatsanwältinnen II und den Leitenden Staatsanwälten II
+gemäss Anhang II Ziffer 2
+Ansatz D5.
 1bis
 Den in Absatz 1 genannten Funktionsträgerinnen und -trägern werden
 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt ausgerichtet. *
@@ -654,8 +670,7 @@ In der ersten Amtsperiode wird der Lohn mindestens gemäss dem Minimum
 festgelegt. Zusätzlich können Erfahrungsjahre angerechnet werden, die in
 gleichwertigen Funktionen geleistet wurden.
 4
-Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20 Prozent der
-Differenz zwischen Minimal- und Maximallohn erreicht.
+Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20% der Differenz zwischen Minimal- und Maximallohn erreicht.
 5
 Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gewährt.
 6
@@ -666,12 +681,15 @@ Urlaub entsprechend § 22 bewilligen. *
 § 33 *
 Monatliche Vergütungen
 1
-Die pauschale monatliche Vergütung wird gemäss folgenden, in Anhang II Ziffer 2 definierten Ansätzen ausgerichtet. Sie wird in 12 gleichen Teilen pro Kalenderjahr ausbezahlt.
+Die pauschale monatliche Vergütung wird gemäss folgenden, in Anhang II Ziffer 2 definierten Ansätzen ausgerichtet:
 a.
 Abteilungs-Vizepräsidentinnen und Abteilungs-Vizepräsidenten des
-Kantonsgerichts Ansatz C 13.1;
+Kantonsgerichts
+Ansatz C 13.1;
 b.
-Mitglieder des Kantonsgerichts Ansatz C 13.2.
+Mitglieder des Kantonsgerichts
+Ansatz C 13.2.
+Sie wird in 12 gleichen Teilen pro Kalenderjahr ausbezahlt.
 § 33a * Ausserordentliche jährliche Vergütung
 1
 Vizepräsidentinnen und Vizepräsidenten der erstinstanzlichen Gerichte, die
@@ -720,9 +738,11 @@ Für das Aktenstudium wird pro Sitzung folgende Vergütung gemäss Anhang II
 Ziffer 2 ausgerichtet:
 a.
 Mitglieder und Ersatzmitglieder des Kantonsgerichts, mit Ausnahme der
-Präsidentinnen und Präsidenten, Ansatz C 7;
+Präsidentinnen und Präsidenten,
+Ansatz C 7;
 b. * Mitglieder und Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts,
-des Jugendgerichts und des Steuer- und Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Ansatz C 5.2.
+des Jugendgerichts und des Steuer- und Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten,
+Ansatz C 5.2.
 § 36
 Zuschlag für Sitzungspräsidium
 1
@@ -764,16 +784,14 @@ Für Aktenstudium von geringfügigem oder überdurchschnittlichem Umfang
 kann die Vergütung gemäss § 35 durch die Präsidentin bzw. den Präsidenten
 herabgesetzt beziehungsweise erhöht werden.
 3
-Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung
-gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungsweise herabgesetzt werden.
+Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungsweise herabgesetzt werden.
 4
 Bei aussergewöhnlicher Inanspruchnahme eines Mitgliedes des Gerichtes
 kann die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
 § 39 *
 Vergütungen für die Friedensrichterinnen und Friedensrichter
 1
-Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung
-gemäss Ansatz C 8.
+Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung gemäss Ansatz C 8.
 2
 Für jeden erledigten Fall erhalten sie eine Vergütung gemäss Ansatz C 4.
 3
@@ -862,15 +880,20 @@ Umfang
 1
 Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach
 a.
-10 Dienstjahren CHF 1'500,
+10 Dienstjahren
+CHF 1'500,
 b.
-15 Dienstjahren CHF 2'000,
+15 Dienstjahren
+CHF 2'000,
 c.
-20 Dienstjahren CHF 3'000,
+20 Dienstjahren
+CHF 3'000,
 d.
-25 Dienstjahren CHF 4'000,
+25 Dienstjahren
+CHF 4'000,
 e.
-30, 35, 40 oder 45 Dienstjahren CHF 5'000.
+30, 35, 40 oder 45 Dienstjahren
+CHF 5'000.
 2
 Für die Berechnung der Treueprämie ist der durchschnittliche Beschäftigungsgrad während der der Fälligkeit vorausgegangenen 5 Jahre massgebend.
 § 48 *
@@ -928,8 +951,8 @@ Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 3
 …*
 4
-Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt
-werden. *
+Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben,
+können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
 2
 
 § 51
@@ -973,8 +996,8 @@ An den Kanton gehen bis zur Höhe der von ihm bei Krankheit, öffentlicher
 Dienstleistung, Unfall oder Tod erbrachten Leistungen über:
 a.
 Ansprüche der Mitarbeiterinnen und Mitarbeiter oder ihrer Hinterbliebenen
-gegen haftpflichtige Dritte, mit Ausnahme von Genugtuungs- und Integritätsentschädigungsforderungen, wobei der Kanton die Ausstellung einer Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner
-Rechte dadurch erleichtert wird;
+gegen haftpflichtige Dritte, mit Ausnahme von Genugtuungs- und Integritätsentschädigungsforderungen, wobei der Kanton die Ausstellung einer
+Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner Rechte dadurch erleichtert wird;
 b.
 Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfall- oder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt wird;
 c.
@@ -2369,6 +2392,26 @@ Inhalt geändert
 
 GS 2014.127
 
+22.10.2015
+
+01.01.2016
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2015.059
+
+22.10.2015
+
+01.01.2016
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2015.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -3422,6 +3465,16 @@ Name und Inhalt geändert
 
 GS 2014.127
 
+Anhang 2
+
+22.10.2015
+
+01.01.2016
+
+Name und Inhalt geändert
+
+GS 2015.059
+
 Anhang 3
 
 17.06.2010
@@ -3471,6 +3524,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2014.127
+
+Anhang 3
+
+22.10.2015
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2015.059
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4153,7 +4216,7 @@ Finanz- und Kirchendirektion
 Kanton Basel-Landschaft
 Personalamt
 
-Lohntabelle 2015
+Lohntabelle 2016
 Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
@@ -4189,6 +4252,7 @@ Gewährter Teuerungsausgleich
 2013
 2014
 2015
+2016
 
 100.0
 103.3
@@ -4206,6 +4270,7 @@ Gewährter Teuerungsausgleich
 112.3
 112.6
 114.1
+117.1
 117.1
 117.1
 117.1
@@ -4237,8 +4302,10 @@ Gewährter Teuerungsausgleich
 0.0%
 0.0%
 0.0%
+0.0%
 
 Berechnungsgrundlage
+
 Jahresstunden
 Monatsstunden
 
@@ -4270,9 +4337,9 @@ Stunden pro Woche
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 1
@@ -4299,399 +4366,399 @@ Stufe
 
 C
 
-170'513.85
+168'808.70
 
-13'116.45
+12'985.30
 
-71.79
+71.07
 
-161'306.60
+159'693.55
 
-12'408.20
+12'284.10
 
-67.92
+67.24
 
 C
 
 B
 
-178'373.65
+176'589.90
 
-13'721.05
+13'583.85
 
-75.10
+74.35
 
-168'726.35
+167'039.10
 
-12'978.95
+12'849.15
 
-71.04
+70.33
 
 B
 
 A
 
-186'234.10
+184'371.75
 
-14'325.70
+14'182.45
 
-78.41
+77.63
 
-176'147.40
+174'385.95
 
-13'549.80
+13'414.30
 
-74.16
+73.42
 
 A
 
 1
 
-194'093.25
+192'152.30
 
-14'930.25
+14'780.95
 
-81.72
+80.90
 
-183'567.80
+181'732.10
 
-14'120.60
+13'979.40
 
-77.29
+76.52
 
 1
 
 2
 
-201'678.75
+199'661.95
 
-15'513.75
+15'358.60
 
-84.91
+84.06
 
-190'728.20
+188'820.90
 
-14'671.40
+14'524.70
 
-80.30
+79.50
 
 2
 
 3
 
-209'262.95
+207'170.30
 
-16'097.15
+15'936.20
 
-88.11
+87.23
 
-197'889.90
+195'911.00
 
-15'222.30
+15'070.10
 
-83.32
+82.49
 
 3
 
 4
 
-216'847.80
+214'679.30
 
-16'680.60
+16'513.80
 
-91.30
+90.39
 
-205'051.60
+203'001.10
 
-15'773.20
+15'615.45
 
-86.33
+85.47
 
 4
 
 5
 
-224'433.30
+222'188.95
 
-17'264.10
+17'091.45
 
-94.49
+93.55
 
-212'212.00
+210'089.90
 
-16'324.00
+16'160.75
 
-89.35
+88.46
 
 5
 
 6
 
-227'752.20
+225'474.70
 
-17'519.40
+17'344.20
 
-95.89
+94.93
 
-215'346.30
+213'192.85
 
-16'565.10
+16'399.45
 
-90.67
+89.76
 
 6
 
 7
 
-231'075.00
+228'764.25
 
-17'775.00
+17'597.25
 
-97.29
+96.32
 
-218'482.55
+216'297.70
 
-16'806.35
+16'638.30
 
-91.99
+91.07
 
 7
 
 8
 
-234'394.55
+232'050.60
 
-18'030.35
+17'850.05
 
-98.69
+97.70
 
-221'617.50
+219'401.35
 
-17'047.50
+16'877.05
 
-93.31
+92.38
 
 8
 
 9
 
-237'715.40
+235'338.25
 
-18'285.80
+18'102.95
 
-100.09
+99.09
 
-224'752.45
+222'504.95
 
-17'288.65
+17'115.75
 
-94.63
+93.68
 
 9
 
 10
 
-240'013.15
+237'613.00
 
-18'462.55
+18'277.90
 
-101.05
+100.04
 
-227'014.45
+224'744.30
 
-17'462.65
+17'288.00
 
-95.58
+94.63
 
 10
 
 11
 
-242'310.25
+239'887.15
 
-18'639.25
+18'452.85
 
-102.02
+101.00
 
-229'277.10
+226'984.35
 
-17'636.70
+17'460.35
 
-96.53
+95.57
 
 11
 
 12
 
-244'606.70
+242'160.65
 
-18'815.90
+18'627.75
 
-102.99
+101.96
 
-231'539.75
+229'224.35
 
-17'810.75
+17'632.65
 
-97.49
+96.51
 
 12
 
 13
 
-246'903.80
+244'434.75
 
-18'992.60
+18'802.65
 
-103.96
+102.92
 
-233'801.10
+231'463.10
 
-17'984.70
+17'804.85
 
-98.44
+97.45
 
 13
 
 14
 
-249'200.25
+246'708.25
 
-19'169.25
+18'977.55
 
-104.92
+103.87
 
-236'064.40
+233'703.75
 
-18'158.80
+17'977.20
 
-99.39
+98.40
 
 14
 
 15
 
-251'497.35
+248'982.40
 
-19'345.95
+19'152.50
 
-105.89
+104.83
 
-238'325.10
+235'941.85
 
-18'332.70
+18'149.35
 
-100.34
+99.34
 
 15
 
 16
 
-253'795.75
+251'257.80
 
-19'522.75
+19'327.50
 
-106.86
+105.79
 
-240'590.35
+238'184.45
 
-18'506.95
+18'321.90
 
-101.30
+100.28
 
 16
 
 17 + 18
 
-256'092.20
+253'531.30
 
-19'699.40
+19'502.40
 
-107.82
+106.75
 
-242'850.40
+240'421.90
 
-18'680.80
+18'494.00
 
-102.25 17 + 18
+101.23 17 + 18
 
 19 + 20
 
-257'327.20
+254'753.95
 
-19'794.40
+19'596.45
 
-108.34
+107.26
 
-244'015.20
+241'575.05
 
-18'770.40
+18'582.70
 
-102.74 19 + 20
+101.71 19 + 20
 
 21 + 22
 
-258'562.85
+255'977.20
 
-19'889.45
+19'690.55
 
-108.86
+107.78
 
-245'180.65
+242'728.85
 
-18'860.05
+18'671.45
 
-103.23 21 + 22
+102.20 21 + 22
 
 23 + 24
 
-259'800.45
+257'202.45
 
-19'984.65
+19'784.80
 
-109.39
+108.29
 
-246'343.50
+243'880.05
 
-18'949.50
+18'760.00
 
-103.72 23 + 24
+102.68 23 + 24
 
 25 + 26
 
-261'036.75
+258'426.40
 
-20'079.75
+19'878.95
 
-109.91
+108.81
 
-247'507.65
+245'032.55
 
-19'039.05
+18'848.65
 
-104.21 25 + 26
+103.17 25 + 26
 
 27
 
-262'273.70
+259'650.95
 
-20'174.90
+19'973.15
 
-110.43
+109.32
 
-248'672.45
+246'185.75
 
-19'128.65
+18'937.35
 
-104.70
+103.65
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 3
@@ -4718,399 +4785,399 @@ Stufe
 
 C
 
-152'095.45
+150'574.50
 
-11'699.65
+11'582.65
 
-64.04
+63.40
 
-142'886.90
+141'458.05
 
-10'991.30
+10'881.40
 
-60.16
+59.56
 
 C
 
 B
 
-159'077.10
+157'486.35
 
-12'236.70
+12'114.35
 
-66.98
+66.31
 
-149'429.15
+147'934.85
 
-11'494.55
+11'379.60
 
-62.91
+62.29
 
 B
 
 A
 
-166'059.40
+164'398.80
 
-12'773.80
+12'646.05
 
-69.92
+69.22
 
-155'972.70
+154'412.95
 
-11'997.90
+11'877.90
 
-65.67
+65.01
 
 A
 
 1
 
-173'042.35
+171'311.95
 
-13'310.95
+13'177.85
 
-72.86
+72.13
 
-162'514.95
+160'889.80
 
-12'501.15
+12'376.15
 
-68.42
+67.74
 
 1
 
 2
 
-179'778.30
+177'980.50
 
-13'829.10
+13'690.80
 
-75.69
+74.94
 
-168'830.35
+167'142.05
 
-12'986.95
+12'857.10
 
-71.08
+70.37
 
 2
 
 3
 
-186'516.20
+184'651.05
 
-14'347.40
+14'203.95
 
-78.53
+77.74
 
-175'143.80
+173'392.35
 
-13'472.60
+13'337.85
 
-73.74
+73.00
 
 3
 
 4
 
-193'254.10
+191'321.55
 
-14'865.70
+14'717.05
 
-81.37
+80.55
 
-181'459.20
+179'644.60
 
-13'958.40
+13'818.80
 
-76.40
+75.64
 
 4
 
 5
 
-199'989.40
+197'989.50
 
-15'383.80
+15'229.95
 
-84.20
+83.36
 
-187'773.95
+185'896.20
 
-14'444.15
+14'299.70
 
-79.06
+78.27
 
 5
 
 6
 
-202'939.10
+200'909.70
 
-15'610.70
+15'454.60
 
-85.44
+84.59
 
-190'539.05
+188'633.65
 
-14'656.85
+14'510.30
 
-80.22
+79.42
 
 6
 
 7
 
-205'890.75
+203'831.85
 
-15'837.75
+15'679.35
 
-86.69
+85.82
 
-193'304.15
+191'371.10
 
-14'869.55
+14'720.85
 
-81.39
+80.57
 
 7
 
 8
 
-208'839.80
+206'751.40
 
-16'064.60
+15'903.95
 
-87.93
+87.05
 
-196'069.25
+194'108.55
 
-15'082.25
+14'931.45
 
-82.55
+81.73
 
 8
 
 9
 
-211'789.50
+209'671.60
 
-16'291.50
+16'128.60
 
-89.17
+88.28
 
-198'833.05
+196'844.70
 
-15'294.85
+15'141.90
 
-83.72
+82.88
 
 9
 
 10
 
-214'017.70
+211'877.50
 
-16'462.90
+16'298.25
 
-90.11
+89.21
 
-201'026.15
+199'015.90
 
-15'463.55
+15'308.90
 
-84.64
+83.79
 
 10
 
 11
 
-216'245.90
+214'083.45
 
-16'634.30
+16'467.95
 
-91.05
+90.14
 
-203'218.60
+201'186.40
 
-15'632.20
+15'475.90
 
-85.56
+84.71
 
 11
 
 12
 
-218'473.45
+216'288.70
 
-16'805.65
+16'637.60
 
-91.98
+91.07
 
-205'412.35
+203'358.25
 
-15'800.95
+15'642.95
 
-86.49
+85.62
 
 12
 
 13
 
-220'702.30
+218'495.30
 
-16'977.10
+16'807.35
 
-92.92
+91.99
 
-207'605.45
+205'529.40
 
-15'969.65
+15'809.95
 
-87.41
+86.54
 
 13
 
 14
 
-222'929.85
+220'700.55
 
-17'148.45
+16'976.95
 
-93.86
+92.92
 
-209'796.60
+207'698.65
 
-16'138.20
+15'976.80
 
-88.33
+87.45
 
 14
 
 15
 
-225'158.05
+222'906.45
 
-17'319.85
+17'146.65
 
-94.80
+93.85
 
-211'990.35
+209'870.45
 
-16'306.95
+16'143.90
 
-89.26
+88.36
 
 15
 
 16
 
-227'386.25
+225'112.40
 
-17'491.25
+17'316.35
 
-95.74
+94.78
 
-214'183.45
+212'041.60
 
-16'475.65
+16'310.90
 
-90.18
+89.28
 
 16
 
 17 + 18
 
-229'613.80
+227'317.65
 
-17'662.60
+17'485.95
 
-96.68
+95.71
 
-216'376.55
+214'212.80
 
-16'644.35
+16'477.90
 
-91.10 17 + 18
+90.19 17 + 18
 
 19 + 20
 
-230'705.80
+228'398.75
 
-17'746.60
+17'569.15
 
-97.14
+96.16
 
-217'397.05
+215'223.10
 
-16'722.85
+16'555.60
 
-91.53 19 + 20
+90.62 19 + 20
 
 21 + 22
 
-231'797.15
+229'479.20
 
-17'830.55
+17'652.25
 
-97.59
+96.62
 
-218'416.25
+216'232.10
 
-16'801.25
+16'633.25
 
-91.96 21 + 22
+91.04 21 + 22
 
 23 + 24
 
-232'891.10
+230'562.20
 
-17'914.70
+17'735.55
 
-98.06
+97.07
 
-219'438.05
+217'243.65
 
-16'879.85
+16'711.05
 
-92.39 23 + 24
+91.47 23 + 24
 
 25 + 26
 
-233'983.10
+231'643.25
 
-17'998.70
+17'818.70
 
-98.52
+97.53
 
-220'457.25
+218'252.70
 
-16'958.25
+16'788.65
 
-92.82 25 + 26
+91.89 25 + 26
 
 27
 
-235'075.10
+232'724.35
 
-18'082.70
+17'901.85
 
-98.97
+97.98
 
-221'479.05
+219'264.25
 
-17'036.85
+16'866.50
 
-93.25
+92.32
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 5
@@ -5137,399 +5204,399 @@ Stufe
 
 C
 
-133'671.20
+132'334.50
 
-10'282.40
+10'179.60
 
-56.28
+55.72
 
-124'462.00
+123'217.40
 
-9'574.00
+9'478.25
 
-52.40
+51.88
 
 C
 
 B
 
-139'776.00
+138'378.25
 
-10'752.00
+10'644.50
 
-58.85
+58.26
 
-130'127.40
+128'826.15
 
-10'009.80
+9'909.70
 
-54.79
+54.24
 
 B
 
 A
 
-145'880.80
+144'422.00
 
-11'221.60
+11'109.40
 
-61.42
+60.81
 
-135'795.40
+134'437.45
 
-10'445.80
+10'341.35
 
-57.17
+56.60
 
 A
 
 1
 
-151'986.25
+150'466.40
 
-11'691.25
+11'574.35
 
-63.99
+63.35
 
-141'460.80
+140'046.20
 
-10'881.60
+10'772.80
 
-59.56
+58.96
 
 1
 
 2
 
-157'877.85
+156'299.05
 
-12'144.45
+12'023.00
 
-66.47
+65.81
 
-146'929.25
+145'459.95
 
-11'302.25
+11'189.25
 
-61.86
+61.24
 
 2
 
 3
 
-163'770.10
+162'132.40
 
-12'597.70
+12'471.70
 
-68.95
+68.26
 
-152'398.35
+150'874.35
 
-11'722.95
+11'605.70
 
-64.17
+63.52
 
 3
 
 4
 
-169'661.05
+167'964.45
 
-13'050.85
+12'920.35
 
-71.43
+70.72
 
-157'866.15
+156'287.50
 
-12'143.55
+12'022.10
 
-66.47
+65.80
 
 4
 
 5
 
-175'553.95
+173'798.40
 
-13'504.15
+13'369.10
 
-73.91
+73.18
 
-163'334.60
+161'701.25
 
-12'564.20
+12'438.55
 
-68.77
+68.08
 
 5
 
 6
 
-178'133.80
+176'352.45
 
-13'702.60
+13'565.55
 
-75.00
+74.25
 
-165'727.90
+164'070.60
 
-12'748.30
+12'620.80
 
-69.78
+69.08
 
 6
 
 7
 
-180'713.00
+178'905.85
 
-13'901.00
+13'762.00
 
-76.09
+75.33
 
-168'122.50
+166'441.30
 
-12'932.50
+12'803.20
 
-70.79
+70.08
 
 7
 
 8
 
-183'293.50
+181'460.55
 
-14'099.50
+13'958.50
 
-77.17
+76.40
 
-170'516.45
+168'811.30
 
-13'116.65
+12'985.50
 
-71.79
+71.08
 
 8
 
 9
 
-185'873.35
+184'014.60
 
-14'297.95
+14'154.95
 
-78.26
+77.48
 
-172'910.40
+171'181.30
 
-13'300.80
+13'167.80
 
-72.80
+72.07
 
 9
 
 10
 
-188'013.80
+186'133.65
 
-14'462.60
+14'317.95
 
-79.16
+78.37
 
-175'003.40
+173'253.35
 
-13'461.80
+13'327.20
 
-73.68
+72.95
 
 10
 
 11
 
-190'154.90
+188'253.35
 
-14'627.30
+14'481.05
 
-80.06
+79.26
 
-177'095.10
+175'324.15
 
-13'622.70
+13'486.45
 
-74.56
+73.82
 
 11
 
 12
 
-192'294.70
+190'371.75
 
-14'791.90
+14'644.00
 
-80.96
+80.15
 
-179'186.80
+177'394.95
 
-13'783.60
+13'645.75
 
-75.44
+74.69
 
 12
 
 13
 
-194'437.10
+192'492.75
 
-14'956.70
+14'807.15
 
-81.86
+81.05
 
-181'279.15
+179'466.35
 
-13'944.55
+13'805.10
 
-76.32
+75.56
 
 13
 
 14
 
-196'578.20
+194'612.40
 
-15'121.40
+14'970.20
 
-82.77
+81.94
 
-183'372.15
+181'538.45
 
-14'105.55
+13'964.50
 
-77.21
+76.43
 
 14
 
 15
 
-198'719.95
+196'732.75
 
-15'286.15
+15'133.30
 
-83.67
+82.83
 
-185'463.85
+183'609.20
 
-14'266.45
+14'123.80
 
-78.09
+77.31
 
 15
 
 16
 
-200'861.70
+198'853.10
 
-15'450.90
+15'296.40
 
-84.57
+83.72
 
-187'554.90
+185'679.35
 
-14'427.30
+14'283.05
 
-78.97
+78.18
 
 16
 
 17 + 18
 
-203'002.15
+200'972.15
 
-15'615.55
+15'459.40
 
-85.47
+84.62
 
-189'647.90
+187'751.40
 
-14'588.30
+14'442.40
 
-79.85 17 + 18
+79.05 17 + 18
 
 19 + 20
 
-203'977.80
+201'938.00
 
-15'690.60
+15'533.70
 
-85.88
+85.02
 
-190'576.10
+188'670.35
 
-14'659.70
+14'513.10
 
-80.24 19 + 20
+79.44 19 + 20
 
 21 + 22
 
-204'954.10
+202'904.55
 
-15'765.70
+15'608.05
 
-86.29
+85.43
 
-191'504.30
+189'589.25
 
-14'731.10
+14'583.80
 
-80.63 21 + 22
+79.82 21 + 22
 
 23 + 24
 
-205'929.10
+203'869.80
 
-15'840.70
+15'682.30
 
-86.70
+85.84
 
-192'432.50
+190'508.20
 
-14'802.50
+14'654.50
 
-81.02 23 + 24
+80.21 23 + 24
 
 25 + 26
 
-206'904.10
+204'835.05
 
-15'915.70
+15'756.55
 
-87.11
+86.24
 
-193'360.70
+191'427.10
 
-14'873.90
+14'725.15
 
-81.41 25 + 26
+80.60 25 + 26
 
 27
 
-207'882.35
+205'803.55
 
-15'990.95
+15'831.05
 
-87.53
+86.65
 
-194'289.55
+192'346.65
 
-14'945.35
+14'795.90
 
-81.80
+80.98
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 7
@@ -5556,399 +5623,399 @@ Stufe
 
 C
 
-115'152.70
+114'001.15
 
-8'857.90
+8'769.30
 
-48.48
+48.00
 
-106'666.30
+105'599.65
 
-8'205.10
+8'123.05
 
-44.91
+44.46
 
 C
 
 B
 
-120'412.50
+119'208.40
 
-9'262.50
+9'169.90
 
-50.70
+50.19
 
-111'591.35
+110'475.45
 
-8'583.95
+8'498.10
 
-46.98
+46.51
 
 B
 
 A
 
-125'672.95
+124'416.20
 
-9'667.15
+9'570.50
 
-52.91
+52.38
 
-116'517.05
+115'351.90
 
-8'962.85
+8'873.20
 
-49.06
+48.57
 
 A
 
 1
 
-130'934.70
+129'625.35
 
-10'071.90
+9'971.20
 
-55.13
+54.58
 
-121'440.80
+120'226.40
 
-9'341.60
+9'248.20
 
-51.13
+50.62
 
 1
 
 2
 
-135'979.35
+134'619.55
 
-10'459.95
+10'355.35
 
-57.25
+56.68
 
-126'100.65
+124'839.65
 
-9'700.05
+9'603.05
 
-53.09
+52.56
 
 2
 
 3
 
-141'024.65
+139'614.40
 
-10'848.05
+10'739.55
 
-59.38
+58.78
 
-130'761.15
+129'453.55
 
-10'058.55
+9'957.95
 
-55.06
+54.50
 
 3
 
 4
 
-146'069.95
+144'609.25
 
-11'236.15
+11'123.80
 
-61.50
+60.89
 
-135'423.60
+134'069.35
 
-10'417.20
+10'313.05
 
-57.02
+56.45
 
 4
 
 5
 
-151'113.95
+149'602.80
 
-11'624.15
+11'507.90
 
-63.62
+62.99
 
-140'083.45
+138'682.60
 
-10'775.65
+10'667.90
 
-58.98
+58.39
 
 5
 
 6
 
-153'323.30
+151'790.05
 
-11'794.10
+11'676.15
 
-64.55
+63.91
 
-142'121.85
+140'700.65
 
-10'932.45
+10'823.15
 
-59.84
+59.24
 
 6
 
 7
 
-155'532.00
+153'976.70
 
-11'964.00
+11'844.35
 
-65.48
+64.83
 
-144'160.90
+142'719.30
 
-11'089.30
+10'978.40
 
-60.70
+60.09
 
 7
 
 8
 
-157'739.40
+156'162.00
 
-12'133.80
+12'012.45
 
-66.41
+65.75
 
-146'200.60
+144'738.60
 
-11'246.20
+11'133.75
 
-61.56
+60.94
 
 8
 
 9
 
-159'948.10
+158'348.60
 
-12'303.70
+12'180.65
 
-67.34
+66.67
 
-148'239.65
+146'757.25
 
-11'403.05
+11'289.00
 
-62.41
+61.79
 
 9
 
 10
 
-161'983.25
+160'363.40
 
-12'460.25
+12'335.65
 
-68.20
+67.52
 
-150'095.40
+148'594.45
 
-11'545.80
+11'430.35
 
-63.20
+62.56
 
 10
 
 11
 
-164'021.65
+162'381.45
 
-12'617.05
+12'490.90
 
-69.06
+68.37
 
-151'950.50
+150'431.00
 
-11'688.50
+11'571.60
 
-63.98
+63.34
 
 11
 
 12
 
-166'058.10
+164'397.50
 
-12'773.70
+12'645.95
 
-69.92
+69.22
 
-153'804.95
+152'266.90
 
-11'831.15
+11'712.85
 
-64.76
+64.11
 
 12
 
 13
 
-168'095.20
+166'414.25
 
-12'930.40
+12'801.10
 
-70.77
+70.07
 
-155'660.70
+154'104.10
 
-11'973.90
+11'854.15
 
-65.54
+64.88
 
 13
 
 14
 
-170'132.95
+168'431.60
 
-13'087.15
+12'956.30
 
-71.63
+70.92
 
-157'515.80
+155'940.65
 
-12'116.60
+11'995.45
 
-66.32
+65.66
 
 14
 
 15
 
-172'169.40
+170'447.70
 
-13'243.80
+13'111.35
 
-72.49
+71.76
 
-159'371.55
+157'777.85
 
-12'259.35
+12'136.75
 
-67.10
+66.43
 
 15
 
 16
 
-174'205.20
+172'463.15
 
-13'400.40
+13'266.40
 
-73.35
+72.61
 
-161'226.00
+159'613.75
 
-12'402.00
+12'278.00
 
-67.88
+67.20
 
 16
 
 17 + 18
 
-176'242.95
+174'480.50
 
-13'557.15
+13'421.60
 
-74.20
+73.46
 
-163'081.10
+161'450.30
 
-12'544.70
+12'419.25
 
-68.66 17 + 18
+67.98 17 + 18
 
 19 + 20
 
-177'131.50
+175'360.20
 
-13'625.50
+13'489.25
 
-74.58
+73.83
 
-163'892.95
+162'254.00
 
-12'607.15
+12'481.10
 
-69.00 19 + 20
+68.31 19 + 20
 
 21 + 22
 
-178'020.70
+176'240.50
 
-13'693.90
+13'556.95
 
-74.95
+74.20
 
-164'702.20
+163'055.20
 
-12'669.40
+12'542.70
 
-69.35 21 + 22
+68.65 21 + 22
 
 23 + 24
 
-178'909.90
+177'120.80
 
-13'762.30
+13'624.70
 
-75.33
+74.57
 
-165'514.05
+163'858.90
 
-12'731.85
+12'604.55
 
-69.69 23 + 24
+68.99 23 + 24
 
 25 + 26
 
-179'797.80
+177'999.80
 
-13'830.60
+13'692.30
 
-75.70
+74.94
 
-166'323.95
+164'660.70
 
-12'794.15
+12'666.20
 
-70.03 25 + 26
+69.33 25 + 26
 
 27
 
-180'686.35
+178'879.50
 
-13'898.95
+13'759.95
 
-76.08
+75.31
 
-167'135.15
+165'463.80
 
-12'856.55
+12'728.00
 
-70.37
+69.67
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 9
@@ -5975,399 +6042,399 @@ Stufe
 
 C
 
-99'099.65
+98'108.65
 
-7'623.05
+7'546.80
 
-41.72
+41.31
 
-92'479.40
+91'554.60
 
-7'113.80
+7'042.65
 
-38.94
+38.55
 
 C
 
 B
 
-103'675.00
+102'638.25
 
-7'975.00
+7'895.25
 
-43.65
+43.21
 
-96'742.75
+95'775.30
 
-7'441.75
+7'367.35
 
-40.73
+40.32
 
 B
 
 A
 
-108'251.65
+107'169.15
 
-8'327.05
+8'243.80
 
-45.58
+45.12
 
-101'006.10
+99'996.05
 
-7'769.70
+7'692.00
 
-42.53
+42.10
 
 A
 
 1
 
-112'830.25
+111'701.95
 
-8'679.25
+8'592.45
 
-47.51
+47.03
 
-105'269.45
+104'216.75
 
-8'097.65
+8'016.65
 
-44.32
+43.88
 
 1
 
 2
 
-117'172.90
+116'001.15
 
-9'013.30
+8'923.15
 
-49.33
+48.84
 
-109'344.30
+108'250.85
 
-8'411.10
+8'327.00
 
-46.04
+45.58
 
 2
 
 3
 
-121'516.20
+120'301.05
 
-9'347.40
+9'253.95
 
-51.16
+50.65
 
-113'419.80
+112'285.60
 
-8'724.60
+8'637.35
 
-47.75
+47.28
 
 3
 
 4
 
-125'860.80
+124'602.20
 
-9'681.60
+9'584.80
 
-52.99
+52.46
 
-117'494.65
+116'319.70
 
-9'038.05
+8'947.65
 
-49.47
+48.97
 
 4
 
 5
 
-130'204.75
+128'902.70
 
-10'015.75
+9'915.60
 
-54.82
+54.27
 
-121'569.50
+120'353.80
 
-9'351.50
+9'258.00
 
-51.19
+50.67
 
 5
 
 6
 
-132'105.35
+130'784.30
 
-10'161.95
+10'060.35
 
-55.62
+55.06
 
-123'353.10
+122'119.55
 
-9'488.70
+9'393.80
 
-51.94
+51.42
 
 6
 
 7
 
-134'005.95
+132'665.90
 
-10'308.15
+10'205.05
 
-56.42
+55.86
 
-125'137.35
+123'886.00
 
-9'625.95
+9'529.70
 
-52.69
+52.16
 
 7
 
 8
 
-135'907.20
+134'548.15
 
-10'454.40
+10'349.85
 
-57.22
+56.65
 
-126'920.30
+125'651.10
 
-9'763.10
+9'665.45
 
-53.44
+52.90
 
 8
 
 9
 
-137'807.80
+136'429.70
 
-10'600.60
+10'494.60
 
-58.02
+57.44
 
-128'704.55
+127'417.50
 
-9'900.35
+9'801.35
 
-54.19
+53.65
 
 9
 
 10
 
-139'482.20
+138'087.40
 
-10'729.40
+10'622.10
 
-58.73
+58.14
 
-130'203.45
+128'901.40
 
-10'015.65
+9'915.50
 
-54.82
+54.27
 
 10
 
 11
 
-141'154.65
+139'743.10
 
-10'858.05
+10'749.45
 
-59.43
+58.84
 
-131'703.00
+130'385.95
 
-10'131.00
+10'029.70
 
-55.45
+54.90
 
 11
 
 12
 
-142'827.75
+141'399.45
 
-10'986.75
+10'876.90
 
-60.14
+59.53
 
-133'201.90
+131'869.90
 
-10'246.30
+10'143.85
 
-56.08
+55.52
 
 12
 
 13
 
-144'502.80
+143'057.75
 
-11'115.60
+11'004.45
 
-60.84
+60.23
 
-134'701.45
+133'354.45
 
-10'361.65
+10'258.05
 
-56.71
+56.15
 
 13
 
 14
 
-146'175.90
+144'714.15
 
-11'244.30
+11'131.85
 
-61.55
+60.93
 
-136'201.00
+134'839.00
 
-10'477.00
+10'372.25
 
-57.35
+56.77
 
 14
 
 15
 
-147'849.00
+146'370.50
 
-11'373.00
+11'259.25
 
-62.25
+61.63
 
-137'699.90
+136'322.90
 
-10'592.30
+10'486.40
 
-57.98
+57.40
 
 15
 
 16
 
-149'521.45
+148'026.25
 
-11'501.65
+11'386.65
 
-62.95
+62.32
 
-139'199.45
+137'807.45
 
-10'707.65
+10'600.55
 
-58.61
+58.02
 
 16
 
 17 + 18
 
-151'195.85
+149'683.90
 
-11'630.45
+11'514.15
 
-63.66
+63.02
 
-140'698.35
+139'291.35
 
-10'822.95
+10'714.70
 
-59.24 17 + 18
+58.65 17 + 18
 
 19 + 20
 
-151'938.80
+150'419.40
 
-11'687.60
+11'570.70
 
-63.97
+63.33
 
-141'362.65
+139'949.00
 
-10'874.05
+10'765.30
 
-59.52 19 + 20
+58.92 19 + 20
 
 21 + 22
 
-152'679.15
+151'152.35
 
-11'744.55
+11'627.10
 
-64.28
+63.64
 
-142'026.30
+140'606.05
 
-10'925.10
+10'815.85
 
-59.80 21 + 22
+59.20 21 + 22
 
 23 + 24
 
-153'420.80
+151'886.60
 
-11'801.60
+11'683.60
 
-64.60
+63.95
 
-142'691.25
+141'264.35
 
-10'976.25
+10'866.50
 
-60.08 23 + 24
+59.48 23 + 24
 
 25 + 26
 
-154'163.10
+152'621.45
 
-11'858.70
+11'740.10
 
-64.91
+64.26
 
-143'356.85
+141'923.30
 
-11'027.45
+10'917.20
 
-60.36 25 + 26
+59.75 25 + 26
 
 27
 
-154'904.75
+153'355.70
 
-11'915.75
+11'796.60
 
-65.22
+64.57
 
-144'019.20
+142'579.00
 
-11'078.40
+10'967.60
 
-60.64
+60.03
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 11
@@ -6394,399 +6461,399 @@ Stufe
 
 C
 
-86'340.15
+85'476.75
 
-6'641.55
+6'575.15
 
-36.35
+35.99
 
-80'679.95
+79'873.15
 
-6'206.15
+6'144.10
 
-33.97
+33.63
 
 C
 
 B
 
-90'312.95
+89'409.80
 
-6'947.15
+6'877.70
 
-38.02
+37.64
 
-84'383.65
+83'539.80
 
-6'491.05
+6'426.15
 
-35.53
+35.17
 
 B
 
 A
 
-94'284.45
+93'341.60
 
-7'252.65
+7'180.10
 
-39.70
+39.30
 
-88'084.75
+87'203.90
 
-6'775.75
+6'708.00
 
-37.09
+36.72
 
 A
 
 1
 
-98'257.25
+97'274.70
 
-7'558.25
+7'482.65
 
-41.37
+40.96
 
-91'784.55
+90'866.70
 
-7'060.35
+6'989.75
 
-38.64
+38.26
 
 1
 
 2
 
-102'080.55
+101'059.75
 
-7'852.35
+7'773.85
 
-42.98
+42.55
 
-95'356.30
+94'402.75
 
-7'335.10
+7'261.75
 
-40.15
+39.75
 
 2
 
 3
 
-105'903.20
+104'844.15
 
-8'146.40
+8'064.95
 
-44.59
+44.14
 
-98'929.35
+97'940.05
 
-7'609.95
+7'533.85
 
-41.65
+41.24
 
 3
 
 4
 
-109'726.50
+108'629.25
 
-8'440.50
+8'356.10
 
-46.20
+45.74
 
-102'499.15
+101'474.15
 
-7'884.55
+7'805.70
 
-43.16
+42.72
 
 4
 
 5
 
-113'550.45
+112'414.95
 
-8'734.65
+8'647.30
 
-47.81
+47.33
 
-106'070.90
+105'010.20
 
-8'159.30
+8'077.70
 
-44.66
+44.21
 
 5
 
 6
 
-115'224.20
+114'071.95
 
-8'863.40
+8'774.75
 
-48.51
+48.03
 
-107'634.80
+106'558.45
 
-8'279.60
+8'196.80
 
-45.32
+44.86
 
 6
 
 7
 
-116'897.95
+115'728.95
 
-8'992.15
+8'902.25
 
-49.22
+48.73
 
-109'197.40
+108'105.45
 
-8'399.80
+8'315.80
 
-45.98
+45.52
 
 7
 
 8
 
-118'573.00
+117'387.25
 
-9'121.00
+9'029.80
 
-49.92
+49.42
 
-110'761.30
+109'653.70
 
-8'520.10
+8'434.90
 
-46.63
+46.17
 
 8
 
 9
 
-120'244.80
+119'042.35
 
-9'249.60
+9'157.10
 
-50.63
+50.12
 
-112'324.55
+111'201.30
 
-8'640.35
+8'553.95
 
-47.29
+46.82
 
 9
 
 10
 
-121'647.50
+120'431.05
 
-9'357.50
+9'263.95
 
-51.22
+50.71
 
-113'641.45
+112'505.05
 
-8'741.65
+8'654.25
 
-47.85
+47.37
 
 10
 
 11
 
-123'046.95
+121'816.50
 
-9'465.15
+9'370.50
 
-51.81
+51.29
 
-114'959.00
+113'809.40
 
-8'843.00
+8'754.55
 
-48.40
+47.92
 
 11
 
 12
 
-124'447.70
+123'203.20
 
-9'572.90
+9'477.15
 
-52.40
+51.87
 
-116'274.60
+115'111.85
 
-8'944.20
+8'854.75
 
-48.96
+48.47
 
 12
 
 13
 
-125'847.15
+124'588.70
 
-9'680.55
+9'583.75
 
-52.99
+52.46
 
-117'592.80
+116'416.85
 
-9'045.60
+8'955.15
 
-49.51
+49.02
 
 13
 
 14
 
-127'247.25
+125'974.80
 
-9'788.25
+9'690.35
 
-53.58
+53.04
 
-118'909.05
+117'719.95
 
-9'146.85
+9'055.40
 
-50.06
+49.56
 
 14
 
 15
 
-128'648.65
+127'362.15
 
-9'896.05
+9'797.10
 
-54.17
+53.62
 
-120'225.95
+119'023.70
 
-9'248.15
+9'155.65
 
-50.62
+50.11
 
 15
 
 16
 
-130'048.10
+128'747.60
 
-10'003.70
+9'903.65
 
-54.75
+54.21
 
-121'542.85
+120'327.40
 
-9'349.45
+9'255.95
 
-51.17
+50.66
 
 16
 
 17 + 18
 
-131'448.20
+130'133.70
 
-10'111.40
+10'010.30
 
-55.34
+54.79
 
-122'859.10
+121'630.50
 
-9'450.70
+9'356.20
 
-51.73 17 + 18
+51.21 17 + 18
 
 19 + 20
 
-132'057.25
+130'736.70
 
-10'158.25
+10'056.65
 
-55.60
+55.04
 
-123'418.75
+122'184.55
 
-9'493.75
+9'398.80
 
-51.96 19 + 20
+51.44 19 + 20
 
 21 + 22
 
-132'666.30
+131'339.65
 
-10'205.10
+10'103.05
 
-55.86
+55.30
 
-123'977.10
+122'737.35
 
-9'536.70
+9'441.35
 
-52.20 21 + 22
+51.68 21 + 22
 
 23 + 24
 
-133'275.35
+131'942.60
 
-10'251.95
+10'149.45
 
-56.11
+55.55
 
-124'536.10
+123'290.75
 
-9'579.70
+9'483.90
 
-52.43 23 + 24
+51.91 23 + 24
 
 25 + 26
 
-133'881.80
+132'543.00
 
-10'298.60
+10'195.60
 
-56.37
+55.81
 
-125'095.75
+123'844.80
 
-9'622.75
+9'526.50
 
-52.67 25 + 26
+52.14 25 + 26
 
 27
 
-134'490.20
+133'145.30
 
-10'345.40
+10'241.95
 
-56.63
+56.06
 
-125'654.75
+124'398.20
 
-9'665.75
+9'569.10
 
-52.91
+52.38
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 13
@@ -6813,399 +6880,399 @@ Stufe
 
 C
 
-75'463.70
+74'709.05
 
-5'804.90
+5'746.85
 
-31.77
+31.46
 
-70'762.90
+70'055.25
 
-5'443.30
+5'388.85
 
-29.79
+29.50
 
 C
 
 B
 
-78'917.80
+78'128.60
 
-6'070.60
+6'009.90
 
-33.23
+32.89
 
-73'991.45
+73'251.55
 
-5'691.65
+5'634.75
 
-31.15
+30.84
 
 B
 
 A
 
-82'372.55
+81'548.80
 
-6'336.35
+6'273.00
 
-34.68
+34.33
 
-77'217.40
+76'445.25
 
-5'939.80
+5'880.40
 
-32.51
+32.19
 
 A
 
 1
 
-85'825.35
+84'967.10
 
-6'601.95
+6'535.95
 
-36.14
+35.77
 
-80'447.25
+79'642.80
 
-6'188.25
+6'126.35
 
-33.87
+33.53
 
 1
 
 2
 
-89'159.20
+88'267.60
 
-6'858.40
+6'789.80
 
-37.54
+37.16
 
-83'562.70
+82'727.05
 
-6'427.90
+6'363.60
 
-35.18
+34.83
 
 2
 
 3
 
-92'491.10
+91'566.20
 
-7'114.70
+7'043.55
 
-38.94
+38.55
 
-86'677.50
+85'810.75
 
-6'667.50
+6'600.85
 
-36.49
+36.13
 
 3
 
 4
 
-95'823.65
+94'865.40
 
-7'371.05
+7'297.35
 
-40.35
+39.94
 
-89'793.60
+88'895.65
 
-6'907.20
+6'838.15
 
-37.81
+37.43
 
 4
 
 5
 
-99'156.85
+98'165.30
 
-7'627.45
+7'551.20
 
-41.75
+41.33
 
-92'908.40
+91'979.30
 
-7'146.80
+7'075.35
 
-39.12
+38.73
 
 5
 
 6
 
-100'617.40
+99'611.25
 
-7'739.80
+7'662.40
 
-42.36
+41.94
 
-94'272.10
+93'329.40
 
-7'251.70
+7'179.20
 
-39.69
+39.30
 
 6
 
 7
 
-102'076.65
+101'055.90
 
-7'852.05
+7'773.55
 
-42.98
+42.55
 
-95'635.15
+94'678.80
 
-7'356.55
+7'283.00
 
-40.27
+39.86
 
 7
 
 8
 
-103'534.60
+102'499.25
 
-7'964.20
+7'884.55
 
-43.59
+43.16
 
-97'000.80
+96'030.80
 
-7'461.60
+7'387.00
 
-40.84
+40.43
 
 8
 
 9
 
-104'994.50
+103'944.55
 
-8'076.50
+7'995.75
 
-44.21
+43.76
 
-98'365.80
+97'382.15
 
-7'566.60
+7'490.95
 
-41.42
+41.00
 
 9
 
 10
 
-106'215.20
+105'153.05
 
-8'170.40
+8'088.70
 
-44.72
+44.27
 
-99'477.30
+98'482.55
 
-7'652.10
+7'575.60
 
-41.88
+41.46
 
 10
 
 11
 
-107'435.90
+106'361.55
 
-8'264.30
+8'181.65
 
-45.23
+44.78
 
-100'590.75
+99'584.85
 
-7'737.75
+7'660.35
 
-42.35
+41.93
 
 11
 
 12
 
-108'657.90
+107'571.30
 
-8'358.30
+8'274.70
 
-45.75
+45.29
 
-101'702.90
+100'685.85
 
-7'823.30
+7'745.05
 
-42.82
+42.39
 
 12
 
 13
 
-109'877.95
+108'779.15
 
-8'452.15
+8'367.65
 
-46.26
+45.80
 
-102'815.05
+101'786.90
 
-7'908.85
+7'829.75
 
-43.29
+42.86
 
 13
 
 14
 
-111'099.95
+109'988.95
 
-8'546.15
+8'460.70
 
-46.78
+46.31
 
-103'928.50
+102'889.20
 
-7'994.50
+7'914.55
 
-43.76
+43.32
 
 14
 
 15
 
-112'320.00
+111'196.80
 
-8'640.00
+8'553.60
 
-47.29
+46.82
 
-105'040.65
+103'990.25
 
-8'080.05
+7'999.25
 
-44.23
+43.78
 
 15
 
 16
 
-113'542.65
+112'407.20
 
-8'734.05
+8'646.70
 
-47.81
+47.33
 
-106'153.45
+105'091.90
 
-8'165.65
+8'084.00
 
-44.69
+44.25
 
 16
 
 17 + 18
 
-114'762.05
+113'614.45
 
-8'827.85
+8'739.55
 
-48.32
+47.84
 
-107'265.60
+106'192.95
 
-8'251.20
+8'168.70
 
-45.16 17 + 18
+44.71 17 + 18
 
 19 + 20
 
-115'299.60
+114'146.60
 
-8'869.20
+8'780.50
 
-48.55
+48.06
 
-107'768.05
+106'690.35
 
-8'289.85
+8'206.95
 
-45.37 19 + 20
+44.92 19 + 20
 
 21 + 22
 
-115'837.15
+114'678.80
 
-8'910.55
+8'821.45
 
-48.77
+48.28
 
-108'269.85
+107'187.15
 
-8'328.45
+8'245.15
 
-45.59 21 + 22
+45.13 21 + 22
 
 23 + 24
 
-116'372.75
+115'209.00
 
-8'951.75
+8'862.25
 
-49.00
+48.51
 
-108'773.60
+107'685.85
 
-8'367.20
+8'283.55
 
-45.80 23 + 24
+45.34 23 + 24
 
 25 + 26
 
-116'910.95
+115'741.85
 
-8'993.15
+8'903.20
 
-49.22
+48.73
 
-109'276.05
+108'183.30
 
-8'405.85
+8'321.80
 
-46.01 25 + 26
+45.55 25 + 26
 
 27
 
-117'447.85
+116'273.35
 
-9'034.45
+8'944.10
 
-49.45
+48.96
 
-109'779.15
+108'681.35
 
-8'444.55
+8'360.10
 
-46.22
+45.76
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 15
@@ -7232,399 +7299,399 @@ Stufe
 
 C
 
-66'500.85
+65'835.85
 
-5'115.45
+5'064.30
 
-28.00
+27.72
 
-62'715.90
+62'088.75
 
-4'824.30
+4'776.05
 
-26.41
+26.14
 
 C
 
 B
 
-69'525.95
+68'830.70
 
-5'348.15
+5'294.65
 
-29.27
+28.98
 
-65'560.30
+64'904.70
 
-5'043.10
+4'992.65
 
-27.60
+27.33
 
 B
 
 A
 
-72'550.40
+71'824.90
 
-5'580.80
+5'525.00
 
-30.55
+30.24
 
-68'406.00
+67'721.95
 
-5'262.00
+5'209.40
 
-28.80
+28.51
 
 A
 
 1
 
-75'575.50
+74'819.75
 
-5'813.50
+5'755.35
 
-31.82
+31.50
 
-71'251.70
+70'539.20
 
-5'480.90
+5'426.10
 
-30.00
+29.70
 
 1
 
 2
 
-78'494.65
+77'709.70
 
-6'038.05
+5'977.65
 
-33.05
+32.72
 
-73'997.95
+73'257.95
 
-5'692.15
+5'635.25
 
-31.16
+30.84
 
 2
 
 3
 
-81'415.10
+80'600.95
 
-6'262.70
+6'200.05
 
-34.28
+33.94
 
-76'744.20
+75'976.75
 
-5'903.40
+5'844.35
 
-32.31
+31.99
 
 3
 
 4
 
-84'334.25
+83'490.90
 
-6'487.25
+6'422.40
 
-35.51
+35.15
 
-79'490.45
+78'695.55
 
-6'114.65
+6'053.50
 
-33.47
+33.13
 
 4
 
 5
 
-87'253.40
+86'380.85
 
-6'711.80
+6'644.70
 
-36.74
+36.37
 
-82'235.40
+81'413.05
 
-6'325.80
+6'262.55
 
-34.62
+34.28
 
 5
 
 6
 
-88'531.95
+87'646.65
 
-6'810.15
+6'742.05
 
-37.28
+36.90
 
-83'438.55
+82'604.15
 
-6'418.35
+6'354.15
 
-35.13
+34.78
 
 6
 
 7
 
-89'809.85
+88'911.75
 
-6'908.45
+6'839.35
 
-37.81
+37.43
 
-84'641.05
+83'794.65
 
-6'510.85
+6'445.75
 
-35.64
+35.28
 
 7
 
 8
 
-91'087.75
+90'176.85
 
-7'006.75
+6'936.70
 
-38.35
+37.97
 
-85'842.90
+84'984.45
 
-6'603.30
+6'537.25
 
-36.14
+35.78
 
 8
 
 9
 
-92'365.65
+91'442.00
 
-7'105.05
+7'034.00
 
-38.89
+38.50
 
-87'045.40
+86'174.95
 
-6'695.80
+6'628.85
 
-36.65
+36.28
 
 9
 
 10
 
-93'380.95
+92'447.15
 
-7'183.15
+7'111.30
 
-39.32
+38.92
 
-87'956.70
+87'077.15
 
-6'765.90
+6'698.25
 
-37.03
+36.66
 
 10
 
 11
 
-94'394.95
+93'451.00
 
-7'261.15
+7'188.55
 
-39.74
+39.35
 
-88'869.30
+87'980.60
 
-6'836.10
+6'767.75
 
-37.42
+37.04
 
 11
 
 12
 
-95'409.60
+94'455.50
 
-7'339.20
+7'265.80
 
-40.17
+39.77
 
-89'783.20
+88'885.35
 
-6'906.40
+6'837.35
 
-37.80
+37.42
 
 12
 
 13
 
-96'422.95
+95'458.70
 
-7'417.15
+7'343.00
 
-40.60
+40.19
 
-90'695.15
+89'788.20
 
-6'976.55
+6'906.80
 
-38.19
+37.80
 
 13
 
 14
 
-97'437.60
+96'463.20
 
-7'495.20
+7'420.25
 
-41.02
+40.61
 
-91'607.10
+90'691.05
 
-7'046.70
+6'976.25
 
-38.57
+38.18
 
 14
 
 15
 
-98'452.25
+97'467.75
 
-7'573.25
+7'497.50
 
-41.45
+41.04
 
-92'521.00
+91'595.80
 
-7'117.00
+7'045.85
 
-38.95
+38.57
 
 15
 
 16
 
-99'466.25
+98'471.60
 
-7'651.25
+7'574.75
 
-41.88
+41.46
 
-93'432.95
+92'498.60
 
-7'187.15
+7'115.30
 
-39.34
+38.95
 
 16
 
 17 + 18
 
-100'481.55
+99'476.75
 
-7'729.35
+7'652.05
 
-42.31
+41.88
 
-94'344.25
+93'400.80
 
-7'257.25
+7'184.70
 
-39.72 17 + 18
+39.33 17 + 18
 
 19 + 20
 
-100'953.45
+99'943.90
 
-7'765.65
+7'688.00
 
-42.50
+42.08
 
-94'790.15
+93'842.25
 
-7'291.55
+7'218.65
 
-39.91 19 + 20
+39.51 19 + 20
 
 21 + 22
 
-101'425.35
+100'411.10
 
-7'801.95
+7'723.95
 
-42.70
+42.28
 
-95'235.40
+94'283.05
 
-7'325.80
+7'252.55
 
-40.10 21 + 22
+39.70 21 + 22
 
 23 + 24
 
-101'895.95
+100'877.00
 
-7'838.15
+7'759.75
 
-42.90
+42.47
 
-95'680.00
+94'723.20
 
-7'360.00
+7'286.40
 
-40.28 23 + 24
+39.88 23 + 24
 
 25 + 26
 
-102'367.85
+101'344.15
 
-7'874.45
+7'795.70
 
-43.10
+42.67
 
-96'124.60
+95'163.35
 
-7'394.20
+7'320.25
 
-40.47 25 + 26
+40.07 25 + 26
 
 27
 
-102'839.75
+101'811.35
 
-7'910.75
+7'831.65
 
-43.30
+42.87
 
-96'569.20
+95'603.50
 
-7'428.40
+7'354.10
 
-40.66
+40.25
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 17
@@ -7651,399 +7718,399 @@ Stufe
 
 C
 
-59'397.65
+58'803.65
 
-4'569.05
+4'523.35
 
-25.01
+24.76
 
-56'517.50
+55'952.35
 
-4'347.50
+4'304.05
 
-23.80
+23.56
 
 C
 
 B
 
-62'089.95
+61'469.05
 
-4'776.15
+4'728.40
 
-26.14
+25.88
 
-59'091.50
+58'500.60
 
-4'545.50
+4'500.05
 
-24.88
+24.63
 
 B
 
 A
 
-64'782.90
+64'135.05
 
-4'983.30
+4'933.45
 
-27.28
+27.00
 
-61'665.50
+61'048.85
 
-4'743.50
+4'696.05
 
-25.96
+25.70
 
 A
 
 1
 
-67'471.95
+66'797.25
 
-5'190.15
+5'138.25
 
-28.41
+28.12
 
-64'237.55
+63'595.15
 
-4'941.35
+4'891.95
 
-27.05
+26.78
 
 1
 
 2
 
-70'066.75
+69'366.10
 
-5'389.75
+5'335.85
 
-29.50
+29.21
 
-66'701.05
+66'034.05
 
-5'130.85
+5'079.55
 
-28.08
+27.80
 
 2
 
 3
 
-72'660.25
+71'933.65
 
-5'589.25
+5'533.35
 
-30.59
+30.29
 
-69'163.90
+68'472.25
 
-5'320.30
+5'267.10
 
-29.12
+28.83
 
 3
 
 4
 
-75'253.10
+74'500.55
 
-5'788.70
+5'730.80
 
-31.68
+31.37
 
-71'626.10
+70'909.85
 
-5'509.70
+5'454.60
 
-30.16
+29.86
 
 4
 
 5
 
-77'849.20
+77'070.70
 
-5'988.40
+5'928.50
 
-32.78
+32.45
 
-74'089.60
+73'348.70
 
-5'699.20
+5'642.20
 
-31.19
+30.88
 
 5
 
 6
 
-78'984.10
+78'194.25
 
-6'075.70
+6'014.95
 
-33.26
+32.92
 
-75'167.95
+74'416.25
 
-5'782.15
+5'724.35
 
-31.65
+31.33
 
 6
 
 7
 
-80'119.65
+79'318.45
 
-6'163.05
+6'101.40
 
-33.73
+33.40
 
-76'247.60
+75'485.10
 
-5'865.20
+5'806.55
 
-32.10
+31.78
 
 7
 
 8
 
-81'256.50
+80'443.95
 
-6'250.50
+6'188.00
 
-34.21
+33.87
 
-77'324.65
+76'551.40
 
-5'948.05
+5'888.55
 
-32.56
+32.23
 
 8
 
 9
 
-82'390.75
+81'566.85
 
-6'337.75
+6'274.35
 
-34.69
+34.34
 
-78'401.70
+77'617.70
 
-6'030.90
+5'970.60
 
-33.01
+32.68
 
 9
 
 10
 
-83'205.85
+82'373.80
 
-6'400.45
+6'336.45
 
-35.03
+34.68
 
-79'119.30
+78'328.10
 
-6'086.10
+6'025.25
 
-33.31
+32.98
 
 10
 
 11
 
-84'019.65
+83'179.45
 
-6'463.05
+6'398.40
 
-35.38
+35.02
 
-79'836.90
+79'038.55
 
-6'141.30
+6'079.90
 
-33.61
+33.28
 
 11
 
 12
 
-84'833.45
+83'985.10
 
-6'525.65
+6'460.40
 
-35.72
+35.36
 
-80'554.50
+79'748.95
 
-6'196.50
+6'134.55
 
-33.92
+33.58
 
 12
 
 13
 
-85'647.25
+84'790.80
 
-6'588.25
+6'522.35
 
-36.06
+35.70
 
-81'270.80
+80'458.10
 
-6'251.60
+6'189.10
 
-34.22
+33.88
 
 13
 
 14
 
-86'463.00
+85'598.35
 
-6'651.00
+6'584.50
 
-36.40
+36.04
 
-81'987.75
+81'167.85
 
-6'306.75
+6'243.70
 
-34.52
+34.17
 
 14
 
 15
 
-87'275.50
+86'402.75
 
-6'713.50
+6'646.35
 
-36.75
+36.38
 
-82'704.05
+81'877.00
 
-6'361.85
+6'298.25
 
-34.82
+34.47
 
 15
 
 16
 
-88'090.60
+87'209.70
 
-6'776.20
+6'708.45
 
-37.09
+36.72
 
-83'422.30
+82'588.10
 
-6'417.10
+6'352.95
 
-35.12
+34.77
 
 16
 
 17 + 18
 
-88'904.40
+88'015.35
 
-6'838.80
+6'770.40
 
-37.43
+37.06
 
-84'141.20
+83'299.80
 
-6'472.40
+6'407.70
 
-35.43 17 + 18
+35.07 17 + 18
 
 19 + 20
 
-89'325.60
+88'432.35
 
-6'871.20
+6'802.50
 
-37.61
+37.23
 
-84'541.60
+83'696.20
 
-6'503.20
+6'438.15
 
-35.59 19 + 20
+35.24 19 + 20
 
 21 + 22
 
-89'748.10
+88'850.60
 
-6'903.70
+6'834.65
 
-37.79
+37.41
 
-84'945.25
+84'095.80
 
-6'534.25
+6'468.90
 
-35.76 21 + 22
+35.41 21 + 22
 
 23 + 24
 
-90'169.30
+89'267.60
 
-6'936.10
+6'866.75
 
-37.96
+37.58
 
-85'346.30
+84'492.85
 
-6'565.10
+6'499.45
 
-35.93 23 + 24
+35.57 23 + 24
 
 25 + 26
 
-90'591.80
+89'685.90
 
-6'968.60
+6'898.90
 
-38.14
+37.76
 
-85'748.00
+84'890.50
 
-6'596.00
+6'530.05
 
-36.10 25 + 26
+35.74 25 + 26
 
 27
 
-91'013.65
+90'103.50
 
-7'001.05
+6'931.05
 
-38.32
+37.94
 
-86'150.35
+85'288.85
 
-6'626.95
+6'560.70
 
-36.27
+35.91
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 19
@@ -8070,399 +8137,399 @@ Stufe
 
 C
 
-53'974.70
+53'434.95
 
-4'151.90
+4'110.40
 
-22.73
+22.50
 
-51'479.35
+50'964.55
 
-3'959.95
+3'920.35
 
-21.67
+21.46
 
 C
 
 B
 
-56'451.20
+55'886.70
 
-4'342.40
+4'299.00
 
-23.77
+23.53
 
-53'847.30
+53'308.85
 
-4'142.10
+4'100.70
 
-22.67
+22.44
 
 B
 
 A
 
-58'926.40
+58'337.15
 
-4'532.80
+4'487.45
 
-24.81
+24.56
 
-56'215.90
+55'653.75
 
-4'324.30
+4'281.05
 
-23.67
+23.43
 
 A
 
 1
 
-61'402.90
+60'788.85
 
-4'723.30
+4'676.05
 
-25.85
+25.59
 
-58'584.50
+57'998.65
 
-4'506.50
+4'461.45
 
-24.67
+24.42
 
 1
 
 2
 
-63'753.95
+63'116.40
 
-4'904.15
+4'855.10
 
-26.84
+26.57
 
-60'823.75
+60'215.50
 
-4'678.75
+4'631.95
 
-25.61
+25.35
 
 2
 
 3
 
-66'102.40
+65'441.40
 
-5'084.80
+5'033.95
 
-27.83
+27.55
 
-63'064.30
+62'433.65
 
-4'851.10
+4'802.60
 
-26.55
+26.29
 
 3
 
 4
 
-68'451.50
+67'767.00
 
-5'265.50
+5'212.85
 
-28.82
+28.53
 
-65'303.55
+64'650.50
 
-5'023.35
+4'973.10
 
-27.50
+27.22
 
 4
 
 5
 
-70'800.60
+70'092.60
 
-5'446.20
+5'391.75
 
-29.81
+29.51
 
-67'542.80
+66'867.35
 
-5'195.60
+5'143.65
 
-28.44
+28.15
 
 5
 
 6
 
-71'829.55
+71'111.25
 
-5'525.35
+5'470.10
 
-30.24
+29.94
 
-68'523.00
+67'837.75
 
-5'271.00
+5'218.30
 
-28.85
+28.56
 
 6
 
 7
 
-72'859.15
+72'130.55
 
-5'604.55
+5'548.50
 
-30.68
+30.37
 
-69'503.20
+68'808.15
 
-5'346.40
+5'292.95
 
-29.26
+28.97
 
 7
 
 8
 
-73'887.45
+73'148.60
 
-5'683.65
+5'626.80
 
-31.11
+30.80
 
-70'483.40
+69'778.55
 
-5'421.80
+5'367.60
 
-29.68
+29.38
 
 8
 
 9
 
-74'915.10
+74'165.95
 
-5'762.70
+5'705.05
 
-31.54
+31.23
 
-71'462.30
+70'747.70
 
-5'497.10
+5'442.15
 
-30.09
+29.79
 
 9
 
 10
 
-75'559.25
+74'803.65
 
-5'812.25
+5'754.15
 
-31.81
+31.50
 
-72'092.80
+71'371.85
 
-5'545.60
+5'490.15
 
-30.35
+30.05
 
 10
 
 11
 
-76'203.40
+75'441.35
 
-5'861.80
+5'803.20
 
-32.08
+31.76
 
-72'722.65
+71'995.40
 
-5'594.05
+5'538.10
 
-30.62
+30.31
 
 11
 
 12
 
-76'846.90
+76'078.45
 
-5'911.30
+5'852.20
 
-32.36
+32.03
 
-73'353.80
+72'620.25
 
-5'642.60
+5'586.15
 
-30.88
+30.58
 
 12
 
 13
 
-77'491.05
+76'716.15
 
-5'960.85
+5'901.25
 
-32.63
+32.30
 
-73'984.30
+73'244.45
 
-5'691.10
+5'634.20
 
-31.15
+30.84
 
 13
 
 14
 
-78'136.50
+77'355.15
 
-6'010.50
+5'950.40
 
-32.90
+32.57
 
-74'613.50
+73'867.35
 
-5'739.50
+5'682.10
 
-31.41
+31.10
 
 14
 
 15
 
-78'780.00
+77'992.20
 
-6'060.00
+5'999.40
 
-33.17
+32.84
 
-75'243.35
+74'490.90
 
-5'787.95
+5'730.05
 
-31.68
+31.36
 
 15
 
 16
 
-79'424.15
+78'629.90
 
-6'109.55
+6'048.45
 
-33.44
+33.11
 
-75'874.50
+75'115.75
 
-5'836.50
+5'778.15
 
-31.95
+31.63
 
 16
 
 17 + 18
 
-80'068.95
+79'268.25
 
-6'159.15
+6'097.55
 
-33.71
+33.37
 
-76'504.35
+75'739.30
 
-5'884.95
+5'826.10
 
-32.21 17 + 18
+31.89 17 + 18
 
 19 + 20
 
-80'453.75
+79'649.20
 
-6'188.75
+6'126.85
 
-33.87
+33.54
 
-76'869.00
+76'100.30
 
-5'913.00
+5'853.85
 
-32.36 19 + 20
+32.04 19 + 20
 
 21 + 22
 
-80'839.85
+80'031.45
 
-6'218.45
+6'156.25
 
-34.04
+33.70
 
-77'234.95
+76'462.60
 
-5'941.15
+5'881.75
 
-32.52 21 + 22
+32.19 21 + 22
 
 23 + 24
 
-81'224.65
+80'412.40
 
-6'248.05
+6'185.55
 
-34.20
+33.86
 
-77'600.90
+76'824.90
 
-5'969.30
+5'909.60
 
-32.67 23 + 24
+32.35 23 + 24
 
 25 + 26
 
-81'608.80
+80'792.70
 
-6'277.60
+6'214.80
 
-34.36
+34.02
 
-77'966.20
+77'186.55
 
-5'997.40
+5'937.45
 
-32.83 25 + 26
+32.50 25 + 26
 
 27
 
-81'993.60
+81'173.65
 
-6'307.20
+6'244.15
 
-34.52
+34.18
 
-78'330.85
+77'547.55
 
-6'025.45
+5'965.20
 
-32.98
+32.65
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 21
@@ -8489,399 +8556,399 @@ Stufe
 
 C
 
-49'291.45
+48'798.55
 
-3'791.65
+3'753.75
 
-20.75
+20.55
 
-47'281.00
+46'808.20
 
-3'637.00
+3'600.65
 
-19.91
+19.71
 
 C
 
 B
 
-51'573.60
+51'057.85
 
-3'967.20
+3'927.55
 
-21.71
+21.50
 
-49'485.15
+48'990.30
 
-3'806.55
+3'768.50
 
-20.83
+20.63
 
 B
 
 A
 
-53'857.05
+53'318.50
 
-4'142.85
+4'101.40
 
-22.68
+22.45
 
-51'689.95
+51'173.05
 
-3'976.15
+3'936.40
 
-21.76
+21.55
 
 A
 
 1
 
-56'139.85
+55'578.45
 
-4'318.45
+4'275.25
 
-23.64
+23.40
 
-53'894.75
+53'355.80
 
-4'145.75
+4'104.30
 
-22.69
+22.46
 
 1
 
 2
 
-58'306.95
+57'723.90
 
-4'485.15
+4'440.30
 
-24.55
+24.30
 
-55'996.20
+55'436.25
 
-4'307.40
+4'264.35
 
-23.58
+23.34
 
 2
 
 3
 
-60'475.35
+59'870.60
 
-4'651.95
+4'605.45
 
-25.46
+25.21
 
-58'095.70
+57'514.75
 
-4'468.90
+4'424.20
 
-24.46
+24.22
 
 3
 
 4
 
-62'641.15
+62'014.75
 
-4'818.55
+4'770.35
 
-26.37
+26.11
 
-60'197.80
+59'595.80
 
-4'630.60
+4'584.30
 
-25.35
+25.09
 
 4
 
 5
 
-64'808.90
+64'160.80
 
-4'985.30
+4'935.45
 
-27.29
+27.01
 
-62'299.25
+61'676.25
 
-4'792.25
+4'744.35
 
-26.23
+25.97
 
 5
 
 6
 
-65'757.25
+65'099.70
 
-5'058.25
+5'007.65
 
-27.69
+27.41
 
-63'219.00
+62'586.80
 
-4'863.00
+4'814.35
 
-26.62
+26.35
 
 6
 
 7
 
-66'704.95
+66'037.90
 
-5'131.15
+5'079.85
 
-28.09
+27.80
 
-64'136.80
+63'495.45
 
-4'933.60
+4'884.25
 
-27.00
+26.73
 
 7
 
 8
 
-67'653.95
+66'977.40
 
-5'204.15
+5'152.10
 
-28.48
+28.20
 
-65'057.20
+64'406.65
 
-5'004.40
+4'954.35
 
-27.39
+27.12
 
 8
 
 9
 
-68'602.30
+67'916.30
 
-5'277.10
+5'224.35
 
-28.88
+28.60
 
-65'977.60
+65'317.80
 
-5'075.20
+5'024.45
 
-27.78
+27.50
 
 9
 
 10
 
-69'163.90
+68'472.25
 
-5'320.30
+5'267.10
 
-29.12
+28.83
 
-66'516.45
+65'851.30
 
-5'116.65
+5'065.50
 
-28.01
+27.73
 
 10
 
 11
 
-69'726.15
+69'028.90
 
-5'363.55
+5'309.90
 
-29.36
+29.06
 
-67'054.65
+66'384.10
 
-5'158.05
+5'106.45
 
-28.23
+27.95
 
 11
 
 12
 
-70'288.40
+69'585.50
 
-5'406.80
+5'352.75
 
-29.59
+29.30
 
-67'594.80
+66'918.85
 
-5'199.60
+5'147.60
 
-28.46
+28.18
 
 12
 
 13
 
-70'850.00
+70'141.50
 
-5'450.00
+5'395.50
 
-29.83
+29.53
 
-68'133.65
+67'452.30
 
-5'241.05
+5'188.65
 
-28.69
+28.40
 
 13
 
 14
 
-71'412.25
+70'698.15
 
-5'493.25
+5'438.30
 
-30.07
+29.77
 
-68'673.15
+67'986.40
 
-5'282.55
+5'229.70
 
-28.91
+28.62
 
 14
 
 15
 
-71'973.85
+71'254.10
 
-5'536.45
+5'481.10
 
-30.30
+30.00
 
-69'212.65
+68'520.50
 
-5'324.05
+5'270.80
 
-29.14
+28.85
 
 15
 
 16
 
-72'536.10
+71'810.75
 
-5'579.70
+5'523.90
 
-30.54
+30.23
 
-69'752.15
+69'054.65
 
-5'365.55
+5'311.90
 
-29.37
+29.07
 
 16
 
 17 + 18
 
-73'097.70
+72'366.70
 
-5'622.90
+5'566.65
 
-30.78
+30.47
 
-70'291.65
+69'588.75
 
-5'407.05
+5'353.00
 
-29.60 17 + 18
+29.30 17 + 18
 
 19 + 20
 
-73'428.55
+72'694.25
 
-5'648.35
+5'591.85
 
-30.92
+30.61
 
-70'588.05
+69'882.15
 
-5'429.85
+5'375.55
 
-29.72 19 + 20
+29.42 19 + 20
 
 21 + 22
 
-73'759.40
+73'021.80
 
-5'673.80
+5'617.05
 
-31.06
+30.74
 
-70'886.40
+70'177.55
 
-5'452.80
+5'398.25
 
-29.85 21 + 22
+29.55 21 + 22
 
 23 + 24
 
-74'088.95
+73'348.05
 
-5'699.15
+5'642.15
 
-31.19
+30.88
 
-71'183.45
+70'471.60
 
-5'475.65
+5'420.90
 
-29.97 23 + 24
+29.67 23 + 24
 
 25 + 26
 
-74'419.80
+73'675.60
 
-5'724.60
+5'667.35
 
-31.33
+31.02
 
-71'479.20
+70'764.40
 
-5'498.40
+5'443.40
 
-30.10 25 + 26
+29.79 25 + 26
 
 27
 
-74'750.65
+74'003.15
 
-5'750.05
+5'692.55
 
-31.47
+31.16
 
-71'776.90
+71'059.15
 
-5'521.30
+5'466.10
 
-30.22
+29.92
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 23
@@ -8908,399 +8975,399 @@ Stufe
 
 C
 
-45'449.30
+44'994.80
 
-3'496.10
+3'461.15
 
-19.14
+18.94
 
-43'785.95
+43'348.10
 
-3'368.15
+3'334.45
 
-18.44
+18.25
 
 C
 
 B
 
-47'581.95
+47'106.15
 
-3'660.15
+3'623.55
 
-20.03
+19.83
 
-45'854.90
+45'396.35
 
-3'527.30
+3'492.05
 
-19.31
+19.11
 
 B
 
 A
 
-49'714.60
+49'217.45
 
-3'824.20
+3'785.95
 
-20.93
+20.72
 
-47'924.50
+47'445.25
 
-3'686.50
+3'649.65
 
-20.18
+19.98
 
 A
 
 1
 
-51'847.90
+51'329.40
 
-3'988.30
+3'948.40
 
-21.83
+21.61
 
-49'996.05
+49'496.10
 
-3'845.85
+3'807.40
 
-21.05
+20.84
 
 1
 
 2
 
-53'888.90
+53'350.00
 
-4'145.30
+4'103.85
 
-22.69
+22.46
 
-51'985.05
+51'465.20
 
-3'998.85
+3'958.85
 
-21.89
+21.67
 
 2
 
 3
 
-55'930.55
+55'371.25
 
-4'302.35
+4'259.35
 
-23.55
+23.31
 
-53'974.05
+53'434.30
 
-4'151.85
+4'110.35
 
-22.72
+22.50
 
 3
 
 4
 
-57'972.20
+57'392.50
 
-4'459.40
+4'414.80
 
-24.41
+24.16
 
-55'963.05
+55'403.40
 
-4'304.85
+4'261.80
 
-23.56
+23.33
 
 4
 
 5
 
-60'012.55
+59'412.40
 
-4'616.35
+4'570.20
 
-25.27
+25.01
 
-57'951.40
+57'371.90
 
-4'457.80
+4'413.20
 
-24.40
+24.16
 
 5
 
 6
 
-60'906.30
+60'297.25
 
-4'685.10
+4'638.25
 
-25.64
+25.39
 
-58'823.05
+58'234.80
 
-4'524.85
+4'479.60
 
-24.77
+24.52
 
 6
 
 7
 
-61'799.40
+61'181.40
 
-4'753.80
+4'706.25
 
-26.02
+25.76
 
-59'692.75
+59'095.80
 
-4'591.75
+4'545.85
 
-25.13
+24.88
 
 7
 
 8
 
-62'691.85
+62'064.95
 
-4'822.45
+4'774.25
 
-26.40
+26.13
 
-60'562.45
+59'956.85
 
-4'658.65
+4'612.05
 
-25.50
+25.24
 
 8
 
 9
 
-63'586.25
+62'950.40
 
-4'891.25
+4'842.35
 
-26.77
+26.50
 
-61'434.10
+60'819.75
 
-4'725.70
+4'678.45
 
-25.87
+25.61
 
 9
 
 10
 
-64'102.35
+63'461.35
 
-4'930.95
+4'881.65
 
-26.99
+26.72
 
-61'926.80
+61'307.55
 
-4'763.60
+4'715.95
 
-26.07
+25.81
 
 10
 
 11
 
-64'616.50
+63'970.35
 
-4'970.50
+4'920.80
 
-27.21
+26.93
 
-62'418.20
+61'794.00
 
-4'801.40
+4'753.40
 
-26.28
+26.02
 
 11
 
 12
 
-65'133.25
+64'481.90
 
-5'010.25
+4'960.15
 
-27.42
+27.15
 
-62'912.20
+62'283.10
 
-4'839.40
+4'791.00
 
-26.49
+26.22
 
 12
 
 13
 
-65'648.70
+64'992.20
 
-5'049.90
+4'999.40
 
-27.64
+27.36
 
-63'404.25
+62'770.20
 
-4'877.25
+4'828.50
 
-26.70
+26.43
 
 13
 
 14
 
-66'166.10
+65'504.45
 
-5'089.70
+5'038.80
 
-27.86
+27.58
 
-63'895.65
+63'256.70
 
-4'915.05
+4'865.90
 
-26.90
+26.63
 
 14
 
 15
 
-66'680.90
+66'014.10
 
-5'129.30
+5'078.00
 
-28.07
+27.79
 
-64'387.70
+63'743.80
 
-4'952.90
+4'903.35
 
-27.11
+26.84
 
 15
 
 16
 
-67'197.00
+66'525.05
 
-5'169.00
+5'117.30
 
-28.29
+28.01
 
-64'847.90
+64'199.40
 
-4'988.30
+4'938.40
 
-27.30
+27.03
 
 16
 
 17 + 18
 
-67'610.40
+66'934.30
 
-5'200.80
+5'148.80
 
-28.47
+28.18
 
-65'133.90
+64'482.55
 
-5'010.30
+4'960.20
 
-27.42 17 + 18
+27.15 17 + 18
 
 19 + 20
 
-67'897.05
+67'218.10
 
-5'222.85
+5'170.60
 
-28.59
+28.30
 
-65'421.20
+64'767.00
 
-5'032.40
+4'982.10
 
-27.54 19 + 20
+27.27 19 + 20
 
 21 + 22
 
-68'184.35
+67'502.50
 
-5'244.95
+5'192.50
 
-28.71
+28.42
 
-65'708.50
+65'051.40
 
-5'054.50
+5'003.95
 
-27.67 21 + 22
+27.39 21 + 22
 
 23 + 24
 
-68'471.65
+67'786.95
 
-5'267.05
+5'214.40
 
-28.83
+28.54
 
-65'994.50
+65'334.55
 
-5'076.50
+5'025.75
 
-27.79 23 + 24
+27.51 23 + 24
 
 25 + 26
 
-68'758.30
+68'070.70
 
-5'289.10
+5'236.20
 
-28.95
+28.66
 
-66'280.50
+65'617.70
 
-5'098.50
+5'047.50
 
-27.91 25 + 26
+27.63 25 + 26
 
 27
 
-69'045.60
+68'355.15
 
-5'311.20
+5'258.10
 
-29.07
+28.78
 
-66'568.45
+65'902.75
 
-5'120.65
+5'069.45
 
-28.03
+27.75
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 25
@@ -9327,399 +9394,399 @@ Stufe
 
 C
 
-42'294.20
+41'871.25
 
-3'253.40
+3'220.85
 
-17.81
+17.63
 
-41'014.35
+40'604.20
 
-3'154.95
+3'123.40
 
-17.27
+17.10
 
 C
 
 B
 
-44'309.85
+43'866.75
 
-3'408.45
+3'374.35
 
-18.66
+18.47
 
-42'979.30
+42'549.50
 
-3'306.10
+3'273.05
 
-18.10
+17.91
 
 B
 
 A
 
-46'326.15
+45'862.90
 
-3'563.55
+3'527.90
 
-19.50
+19.31
 
-44'944.90
+44'495.45
 
-3'457.30
+3'422.75
 
-18.92
+18.73
 
 A
 
 1
 
-48'342.45
+47'859.05
 
-3'718.65
+3'681.45
 
-20.35
+20.15
 
-46'910.50
+46'441.40
 
-3'608.50
+3'572.40
 
-19.75
+19.55
 
 1
 
 2
 
-50'284.65
+49'781.80
 
-3'868.05
+3'829.35
 
-21.17
+20.96
 
-48'807.20
+48'319.15
 
-3'754.40
+3'716.85
 
-20.55
+20.34
 
 2
 
 3
 
-52'226.85
+51'704.60
 
-4'017.45
+3'977.30
 
-21.99
+21.77
 
-50'702.60
+50'195.55
 
-3'900.20
+3'861.20
 
-21.35
+21.13
 
 3
 
 4
 
-54'169.05
+53'627.35
 
-4'166.85
+4'125.20
 
-22.81
+22.58
 
-52'598.65
+52'072.65
 
-4'046.05
+4'005.60
 
-22.15
+21.92
 
 4
 
 5
 
-56'111.25
+55'550.15
 
-4'316.25
+4'273.10
 
-23.62
+23.39
 
-54'494.70
+53'949.75
 
-4'191.90
+4'150.00
 
-22.94
+22.71
 
 5
 
 6
 
-56'962.10
+56'392.50
 
-4'381.70
+4'337.90
 
-23.98
+23.74
 
-55'326.05
+54'772.80
 
-4'255.85
+4'213.30
 
-23.29
+23.06
 
 6
 
 7
 
-57'812.30
+57'234.20
 
-4'447.10
+4'402.65
 
-24.34
+24.10
 
-56'156.75
+55'595.20
 
-4'319.75
+4'276.55
 
-23.64
+23.41
 
 7
 
 8
 
-58'663.15
+58'076.50
 
-4'512.55
+4'467.40
 
-24.70
+24.45
 
-56'986.15
+56'416.30
 
-4'383.55
+4'339.70
 
-23.99
+23.75
 
 8
 
 9
 
-59'512.70
+58'917.55
 
-4'577.90
+4'532.10
 
-25.06
+24.81
 
-57'815.55
+57'237.40
 
-4'447.35
+4'402.90
 
-24.34
+24.10
 
 9
 
 10
 
-59'983.30
+59'383.45
 
-4'614.10
+4'567.95
 
-25.26
+25.00
 
-58'262.75
+57'680.10
 
-4'481.75
+4'436.95
 
-24.53
+24.29
 
 10
 
 11
 
-60'451.95
+59'847.45
 
-4'650.15
+4'603.65
 
-25.45
+25.20
 
-58'710.60
+58'123.50
 
-4'516.20
+4'471.05
 
-24.72
+24.47
 
 11
 
 12
 
-60'921.25
+60'312.05
 
-4'686.25
+4'639.40
 
-25.65
+25.39
 
-59'156.50
+58'564.95
 
-4'550.50
+4'505.00
 
-24.91
+24.66
 
 12
 
 13
 
-61'389.90
+60'776.00
 
-4'722.30
+4'675.10
 
-25.85
+25.59
 
-59'604.35
+59'008.30
 
-4'584.95
+4'539.10
 
-25.10
+24.84
 
 13
 
 14
 
-61'860.50
+61'241.90
 
-4'758.50
+4'710.90
 
-26.05
+25.78
 
-60'052.20
+59'451.70
 
-4'619.40
+4'573.20
 
-25.28
+25.03
 
 14
 
 15
 
-62'327.20
+61'703.95
 
-4'794.40
+4'746.45
 
-26.24
+25.98
 
-60'338.85
+59'735.45
 
-4'641.45
+4'595.05
 
-25.40
+25.15
 
 15
 
 16
 
-62'613.85
+61'987.70
 
-4'816.45
+4'768.30
 
-26.36
+26.10
 
-60'625.50
+60'019.25
 
-4'663.50
+4'616.85
 
-25.53
+25.27
 
 16
 
 17 + 18
 
-62'901.15
+62'272.15
 
-4'838.55
+4'790.15
 
-26.48
+26.22
 
-60'912.15
+60'303.05
 
-4'685.55
+4'638.70
 
-25.65 17 + 18
+25.39 17 + 18
 
 19 + 20
 
-63'187.80
+62'555.90
 
-4'860.60
+4'812.00
 
-26.60
+26.34
 
-61'199.45
+60'587.45
 
-4'707.65
+4'660.55
 
-25.77 19 + 20
+25.51 19 + 20
 
 21 + 22
 
-63'474.45
+62'839.70
 
-4'882.65
+4'833.80
 
-26.72
+26.46
 
-61'484.80
+60'869.95
 
-4'729.60
+4'682.30
 
-25.89 21 + 22
+25.63 21 + 22
 
 23 + 24
 
-63'761.75
+63'124.15
 
-4'904.75
+4'855.70
 
-26.85
+26.58
 
-61'772.75
+61'155.00
 
-4'751.75
+4'704.25
 
-26.01 23 + 24
+25.75 23 + 24
 
 25 + 26
 
-64'047.75
+63'407.25
 
-4'926.75
+4'877.50
 
-26.97
+26.70
 
-62'058.75
+61'438.15
 
-4'773.75
+4'726.00
 
-26.13 25 + 26
+25.87 25 + 26
 
 27
 
-64'335.70
+63'692.35
 
-4'948.90
+4'899.40
 
-27.09
+26.82
 
-62'346.70
+61'723.25
 
-4'795.90
+4'747.95
 
-26.25
+25.99
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
-Lohntabelle 2015
+Lohntabelle 2016
 (Anhang II zum Personaldekret)
 
 Lohnklasse 27
@@ -9746,442 +9813,442 @@ Stufe
 
 C
 
-39'834.60
+39'436.25
 
-3'064.20
+3'033.55
 
-16.77
+16.60
 
-38'867.40
+38'478.75
 
-2'989.80
+2'959.90
 
-16.36
+16.20
 
 C
 
 B
 
-41'764.45
+41'346.80
 
-3'212.65
+3'180.50
 
-17.58
+17.41
 
-40'765.40
+40'357.75
 
-3'135.80
+3'104.45
 
-17.16
+16.99
 
 B
 
 A
 
-43'696.25
+43'259.30
 
-3'361.25
+3'327.65
 
-18.40
+18.21
 
-42'666.00
+42'239.35
 
-3'282.00
+3'249.20
 
-17.96
+17.78
 
 A
 
 1
 
-45'626.10
+45'169.85
 
-3'509.70
+3'474.60
 
-19.21
+19.02
 
-44'564.00
+44'118.35
 
-3'428.00
+3'393.70
 
-18.76
+18.58
 
 1
 
 2
 
-47'489.00
+47'014.10
 
-3'653.00
+3'616.45
 
-19.99
+19.79
 
-46'396.35
+45'932.40
 
-3'568.95
+3'533.25
 
-19.53
+19.34
 
 2
 
 3
 
-49'353.20
+48'859.65
 
-3'796.40
+3'758.45
 
-20.78
+20.57
 
-48'230.00
+47'747.70
 
-3'710.00
+3'672.90
 
-20.31
+20.10
 
 3
 
 4
 
-51'216.10
+50'703.95
 
-3'939.70
+3'900.30
 
-21.56
+21.35
 
-50'061.70
+49'561.10
 
-3'850.90
+3'812.40
 
-21.08
+20.87
 
 4
 
 5
 
-53'077.70
+52'546.90
 
-4'082.90
+4'042.05
 
-22.35
+22.12
 
-51'894.05
+51'375.10
 
-3'991.85
+3'951.95
 
-21.85
+21.63
 
 5
 
 6
 
-53'894.10
+53'355.15
 
-4'145.70
+4'104.25
 
-22.69
+22.46
 
-52'716.95
+52'189.80
 
-4'055.15
+4'014.60
 
-22.20
+21.97
 
 6
 
 7
 
-54'710.50
+54'163.40
 
-4'208.50
+4'166.40
 
-23.04
+22.80
 
-53'540.50
+53'005.10
 
-4'118.50
+4'077.30
 
-22.54
+22.32
 
 7
 
 8
 
-55'524.95
+54'969.70
 
-4'271.15
+4'228.45
 
-23.38
+23.14
 
-54'366.00
+53'822.35
 
-4'182.00
+4'140.20
 
-22.89
+22.66
 
 8
 
 9
 
-56'340.70
+55'777.30
 
-4'333.90
+4'290.55
 
-23.72
+23.48
 
-55'188.25
+54'636.35
 
-4'245.25
+4'202.80
 
-23.24
+23.00
 
 9
 
 10
 
-56'765.15
+56'197.50
 
-4'366.55
+4'322.90
 
-23.90
+23.66
 
-55'578.25
+55'022.45
 
-4'275.25
+4'232.50
 
-23.40
+23.17
 
 10
 
 11
 
-57'190.90
+56'619.00
 
-4'399.30
+4'355.30
 
-24.08
+23.84
 
-55'946.80
+55'387.35
 
-4'303.60
+4'260.55
 
-23.56
+23.32
 
 11
 
 12
 
-57'614.05
+57'037.90
 
-4'431.85
+4'387.55
 
-24.26
+24.02
 
-56'232.80
+55'670.45
 
-4'325.60
+4'282.35
 
-23.68
+23.44
 
 12
 
 13
 
-58'024.85
+57'444.60
 
-4'463.45
+4'418.80
 
-24.43
+24.19
 
-56'520.75
+55'955.55
 
-4'347.75
+4'304.25
 
-23.80
+23.56
 
 13
 
 14
 
-58'311.50
+57'728.40
 
-4'485.50
+4'440.65
 
-24.55
+24.31
 
-56'806.75
+56'238.70
 
-4'369.75
+4'326.05
 
-23.92
+23.68
 
 14
 
 15
 
-58'598.80
+58'012.80
 
-4'507.60
+4'462.50
 
-24.67
+24.43
 
-57'094.05
+56'523.10
 
-4'391.85
+4'347.95
 
-24.04
+23.80
 
 15
 
 16
 
-58'885.45
+58'296.60
 
-4'529.65
+4'484.35
 
-24.79
+24.54
 
-57'380.05
+56'806.25
 
-4'413.85
+4'369.70
 
-24.16
+23.92
 
 16
 
 17 + 18
 
-59'172.75
+58'581.00
 
-4'551.75
+4'506.25
 
-24.91
+24.66
 
-57'666.70
+57'090.05
 
-4'435.90
+4'391.55
 
-24.28 17 + 18
+24.04 17 + 18
 
 19 + 20
 
-59'458.10
+58'863.50
 
-4'573.70
+4'527.95
 
-25.03
+24.78
 
-57'953.35
+57'373.80
 
-4'457.95
+4'413.35
 
-24.40 19 + 20
+24.16 19 + 20
 
 21 + 22
 
-59'745.40
+59'147.95
 
-4'595.80
+4'549.85
 
-25.15
+24.90
 
-58'241.95
+57'659.55
 
-4'480.15
+4'435.35
 
-24.52 21 + 22
+24.28 21 + 22
 
 23 + 24
 
-60'032.05
+59'431.75
 
-4'617.85
+4'571.65
 
-25.28
+25.02
 
-58'527.95
+57'942.65
 
-4'502.15
+4'457.15
 
-24.64 23 + 24
+24.40 23 + 24
 
 25 + 26
 
-60'318.70
+59'715.50
 
-4'639.90
+4'593.50
 
-25.40
+25.14
 
-58'814.60
+58'226.45
 
-4'524.20
+4'478.95
 
-24.76 25 + 26
+24.52 25 + 26
 
 27
 
-60'606.00
+59'999.95
 
-4'662.00
+4'615.40
 
-25.52
+25.26
 
-59'101.90
+58'510.90
 
-4'546.30
+4'500.85
 
-24.88
+24.64
 
 Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2015
+Januar 2016
 
 Finanz- und Kirchendirektion
 Kanton Basel-Landschaft
 Personalamt
 
-Familien- und Erziehungszulagen 2015
+Familien- und Erziehungszulagen 2016
 in Fr.
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
 
-5'819.25
+5'761.05
 
 =
 
-428.40
+424.10
 
 b. von
 
-5'819.30
+5'761.10
 
 bis
 
-7'217.05
+7'144.90
 
 =
 
-395.35
+391.40
 
 c. von
 
-7'217.10
+7'144.95
 
 bis
 
-8'614.80
+8'528.65
 
 =
 
-362.60
+358.95
 
-8'614.85
+8'528.70
 
 =
 
-329.45
+326.15
 
 d. über
 
@@ -10201,7 +10268,7 @@ Die monatliche Ausbildungszulage beträgt pro Kind
 
 Familien- und Erziehungszulagen
 
-Januar 2015
+Januar 2016
 
 Finanz- und Kirchendirektion
 Kanton Basel-Landschaft
@@ -10222,20 +10289,20 @@ Ansatz B 1
 Ansatz B 2
 Ansatz B 3
 
-25'501.85
-24'374.75
-23'811.10
-22'699.75
-22'269.25
-21'838.70
+25'246.85
+24'131.00
+23'573.00
+22'472.75
+22'046.55
+21'620.30
 Minimallohn Maximallohn
-14'372.10
-22'578.95
-25'314.65
+14'228.40
+22'353.15
+25'061.50
 
-17'612.30
-26'065.10
-28'882.75
+17'436.20
+25'804.45
+28'593.90
 
 Gruppe C: (Sitzungsgelder und Pauschalentschädigungen)
 Ansatz C 2
@@ -10278,29 +10345,29 @@ Ansatz D 3
 Ansatz D 4
 Ansatz D 5
 
-15'390.00
-11'970.00
-15'000.00
-13'333.35
-11'666.70
+15'236.10
+11'850.30
+14'850.00
+13'200.00
+11'550.05
 
-17'955.00
-14'535.00
-17'291.65
-15'416.65
-13'750.00
+17'775.45
+14'389.65
+17'118.75
+15'262.50
+13'612.50
 
-19'494.00
-16'074.00
-18'666.65
-16'666.65
-15'000.00
+19'299.05
+15'913.25
+18'480.00
+16'500.00
+14'850.00
 
-20'520.00
-17'100.00
-19'583.35
-17'500.00
-15'833.35
+20'314.80
+16'929.00
+19'387.50
+17'325.00
+15'675.00
 
 Hinweise:
 Die Ansätze für die Ausbildungs- und Praktikalöhne sind in der Verordnung über die Vergütungen während der
@@ -10314,7 +10381,7 @@ Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
 
 Ausnahmen
 
-Januar 2015
+Januar 2016
 
 Erlasstitel
 
@@ -10345,6 +10412,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+22.10.2015
+
+2015.059
+
+01.01.2016
+
+LRV 2015/355
 
 17.06.2010
 
@@ -10488,6 +10563,7 @@ Sonderregelung Staatsanwaltschaft
 
 mit EG StPO
 
+2
 15.04.2010
 
 37.57
@@ -10496,7 +10572,6 @@ mit EG StPO
 
 Traktandum 6; LRV 2009-220
 
-2
 07.05.2009
 
 36.1222
