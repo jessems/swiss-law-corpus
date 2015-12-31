@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "2015-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/909/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/1035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)
 
-vom 14.11.1983 (Stand 01.07.2015)
+vom 14.11.1983 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -116,7 +116,7 @@ verordnet:
 
 ###### Art. 10 \* Rekurs
 
-<sup>1</sup> Verfügungen des Strassenverkehrsamtes können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden. \*
+<sup>1</sup> Verfügungen des Strassenverkehrsamtes können mit Rekurs an das Departement Inneres und Sicherheit weitergezogen werden. \*
 
 ###### Art. 11 Inkrafttreten
 
@@ -144,6 +144,7 @@ Lf. Nr. / Abl. 684
 | 23.02.2015 | 01.07.2015 | Art. 8 Abs. 3 | eingefügt | 1282 / 2015, S. 231 |
 | 23.02.2015 | 01.07.2015 | Art. 8 Abs. 4 | eingefügt | 1282 / 2015, S. 231 |
 | 23.02.2015 | 01.07.2015 | Art. 8a | eingefügt | 1282 / 2015, S. 231 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -165,6 +166,7 @@ Lf. Nr. / Abl. 684
 | Art. 8a | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
 | Art. 10 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
 | Art. 10 Abs. 1 | 26.11.2012 | 01.12.2012 | geändert | 1249 / 2012, S. 1438 |
+| Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: EG SVG (bGS 761.11)
 [^2]: SVG (SR 741.01)
