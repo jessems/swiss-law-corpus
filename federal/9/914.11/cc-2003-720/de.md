@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Verordnung vom 26. November 2003 über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)"
 short: "SBMV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20140101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Landwirtschaft
 914.11
 
 (SBMV)
-vom 26. November 2003 (Stand am 1. Januar 2014)
+vom 26. November 2003 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 79 Absatz 2, 80 Absätze 2 und 3, 81 Absatz 1, 86a Absatz 2
@@ -54,10 +54,9 @@ Art. 2
 
 Erforderlicher Arbeitsbedarf
 
-1 Darlehen nach Artikel 1 Absatz 1 Buchstabe b werden nur ausgerichtet, wenn auf
+1 Darlehen werden nur ausgerichtet, wenn auf dem Betrieb ein Arbeitsbedarf für
 
-dem Betrieb ein Arbeitsbedarf für mindestens 1,25 Standardarbeitskräfte (SAK)
-besteht.4
+mindestens 1,0 Standarbeitskräfte (SAK) besteht.4
 
 AS 2003 4883
 1
@@ -69,8 +68,8 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 Aufgehoben durch Ziff. I der V vom 14. Nov. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 6211).
 4
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6353).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4537).
 
 1
 
@@ -81,16 +80,10 @@ Landwirtschaftlicher Kredit
 2 Das Bundesamt für Landwirtschaft (BLW) kann ergänzend zu Artikel 3 der Land-
 
 wirtschaftlichen Begriffsverordnung vom 7. Dezember 19985 für spezielle Betriebszweige für die Berechnung der SAK zusätzliche Faktoren festlegen.6
-3 Für die Berechnung des Arbeitsbedarfs werden nicht berücksichtigt:
-
-a.7 landwirtschaftliche Nutzflächen, die in einer Fahrdistanz von mehr als
-15 km vom Betriebszentrum entfernt liegen;
-b.
+3 …7
 
 Art. 3
 
-Massnahmen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und
-landwirtschaftsnahen Bereich nach Artikel 106 Absatz 1 Buchstabe c LwG.
 Erforderlicher Arbeitsbedarf in gefährdeten Gebieten
 
 1 In Gebieten des Berg- und Hügelgebiets, in denen die Bewirtschaftung oder eine
@@ -112,6 +105,23 @@ Direktzahlungsverordnung vom 23. Oktober 201310 erfüllt.11
 
 setzt zudem voraus, dass die Gesuchstellerin oder der Gesuchsteller über eine der
 folgenden Qualifikationen verfügt:
+a.
+
+eine berufliche Grundbildung als Landwirtin/Landwirt mit einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom
+13. Dezember 200212 (BBG);
+
+b.
+
+eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
+
+c.
+
+eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.13
+
+3 Bei
+
+verheirateten Gesuchstellerinnen oder Gesuchstellern genügt es, wenn ein
+Ehepartner die Voraussetzungen nach Absatz 2 erfüllt.
 
 5
 6
@@ -125,23 +135,11 @@ folgenden Qualifikationen verfügt:
 
 2
 
-a.
-
-eine berufliche Grundbildung als Landwirtin/Landwirt mit einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom
-13. Dezember 200212 (BBG);
-
-b.
-
-eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
-
-c.
-
-eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.13
 SR 910.91
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3927).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3927).
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4537).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3927).
 Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
@@ -156,11 +154,6 @@ Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 Soziale Begleitmassnahmen in der Landwirtschaft. V
 
 914.11
-
-3 Bei
-
-verheirateten Gesuchstellerinnen oder Gesuchstellern genügt es, wenn ein
-Ehepartner die Voraussetzungen nach Absatz 2 erfüllt.
 
 4 Eine während mindestens drei Jahren ausgewiesene, erfolgreiche Betriebsführung
 
@@ -245,7 +238,8 @@ Voraussetzungen für Darlehen bei Betriebsaufgabe
 1 Darlehen nach Artikel 1 Absatz 1 Buchstabe c können nur gewährt werden, wenn
 
 das frei werdende Land an ein oder mehrere bestehende, innerhalb einer Fahrdistanz
-von höchstens 15 km liegende Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 199121 über das bäuerliche Bodenrecht verkauft oder für mindestens 12 Jahre verpachtet wird.22
+von höchstens 15 km liegende Gewerbe nach den Artikeln 5 und 7 des Bundesgesetzes vom 4. Oktober 199121 über das bäuerliche Bodenrecht (BGBB) verkauft oder
+für mindestens 12 Jahre verpachtet wird.22
 2 Die Gesuchstellerinnen und Gesuchsteller können die Gebäude und eine Fläche
 
 von höchstens 100 Aren landwirtschaftliche Nutzfläche, wovon höchstens 30 Aren
@@ -405,8 +399,8 @@ die Überbauung oder Verwendung von Boden zu anderen als landwirtschaftlichen Zw
 
 c.
 
-die Aufgabe der Selbstbewirtschaftung nach Artikel 9 des Bundesgesetzes
-vom 4. Oktober 199128 über das bäuerliche Bodenrecht, ausser bei Verpachtung an einen Nachkommen;
+die Aufgabe der Selbstbewirtschaftung nach Artikel 9 BGBB28, ausser bei
+Verpachtung an einen Nachkommen;
 
 d.
 
@@ -498,10 +492,8 @@ Gewinnbringende Veräusserung
 gewinnbringender Veräusserung vor Ablauf der ursprünglich vereinbarten
 Rückzahlungsfrist sind Betriebshilfedarlehen zurückzuzahlen.32
 
-2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 des Bundesgesetzes
-
-vom 4. Oktober 199133 über das bäuerliche Bodenrecht berechnet. Das BLW legt
-die Anrechnungswerte fest.
+2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 BGBB33 berechnet.
+Das BLW legt die Anrechnungswerte fest.
 3 …34
 
 Art. 16
@@ -514,7 +506,13 @@ Finanzierung
 
 men der bewilligten Kredite. Die Bundesmittel werden erst nach der Bewilligung
 der Kantonsleistung ausbezahlt.
+Art. 17
 
+Verwaltung der Bundesmittel
+
+1 Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhän-
+
+giger Rechnung und legt dem BLW den Jahresabschluss bis Ende April vor.
 31
 32
 33
@@ -537,13 +535,6 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Landwirtschaftlicher Kredit
 
-Art. 17
-
-Verwaltung der Bundesmittel
-
-1 Der Kanton verwaltet die vom Bund zur Verfügung gestellten Mittel mit unabhän-
-
-giger Rechnung und legt dem BLW den Jahresabschluss bis Ende April vor.
 2 Er meldet dem BLW bis zum 10. Januar folgende Bestände per 31. Dezember des
 
 vorangehenden Rechnungsjahres:
@@ -604,10 +595,20 @@ Lebenskostenbeiträge.
 
 2 Pro Betrieb kann nur eine Person Umschulungsbeihilfen beantragen.
 
+Art. 2040
+
+Voraussetzungen
+
+1 Zusätzlich zu den Voraussetzungen nach Artikel 86a des Landwirtschaftsgesetzes
+
+müssen für die Gewährung von Umschulungsbeihilfen folgende Voraussetzungen
+erfüllt sein:
+
 36
 37
 38
 39
+40
 
 8
 
@@ -619,19 +620,13 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3927).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3927).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
 
 Soziale Begleitmassnahmen in der Landwirtschaft. V
 
-Art. 2040
-
 914.11
 
-Voraussetzungen
-
-1 Zusätzlich zu den Voraussetzungen nach Artikel 86a des Landwirtschaftsgesetzes
-
-müssen für die Gewährung von Umschulungsbeihilfen folgende Voraussetzungen
-erfüllt sein:
 a.
 
 Der Betrieb wurde mindestens während fünf Jahren auf eigene Rechnung
@@ -645,7 +640,7 @@ mindestens 0,75 SAK beansprucht.
 c.
 
 Das frei werdende Land wird an ein oder mehrere bestehende, im ortsüblichen Bewirtschaftungsbereich liegende Gewerbe nach den Artikeln 5
-und 7 des Bundesgesetzes vom 4. Oktober 199141 über das bäuerliche Bodenrecht verkauft oder für mindestens 12 Jahre verpachtet.
+und 7 BGBB41 verkauft oder für mindestens 12 Jahre verpachtet.
 
 d.
 
@@ -683,14 +678,27 @@ Anrechenbare Umschulungskosten
 An die Umschulungskosten angerechnet werden Schul- oder Kursgeld sowie eine
 Wegentschädigung berechnet nach dem Bundesgesetz vom 14. Dezember 199044
 über die direkte Bundessteuer.
-40
+Art. 24
+
+Abstufung der Lebenskostenbeiträge
+
+1 Das BLW legt für die Lebenskostenbeiträge Pauschalen fest. Es berücksichtigt
+
+dabei insbesondere:
+
 41
 42
 43
 44
 
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
+a.
+
+den Zeitpunkt der Betriebsaufgabe;
+
+b.
+
+die Familienstruktur;
+
 SR 211.412.11
 SR 412.10
 Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -700,24 +708,9 @@ SR 642.11
 9
 
 914.11
-Art. 24
+c.
 
 Landwirtschaftlicher Kredit
-
-Abstufung der Lebenskostenbeiträge
-
-1 Das BLW legt für die Lebenskostenbeiträge Pauschalen fest. Es berücksichtigt
-
-dabei insbesondere:
-a.
-
-den Zeitpunkt der Betriebsaufgabe;
-
-b.
-
-die Familienstruktur;
-
-c.
 
 die zur Verfügung stehenden Mittel.
 
@@ -767,10 +760,6 @@ Gesuche, Prüfung und Entscheid
 1 Gesuche um Beihilfen sind dem Kanton vor der Betriebsaufgabe einzureichen.45
 2 Das Beitragsgesuch umfasst insbesondere die folgenden Unterlagen:
 
-45
-
-10
-
 a.
 
 Angaben über die bisherige Ausbildung;
@@ -790,10 +779,6 @@ Angaben zum bisher geführten Betrieb;
 e.
 
 voraussichtliches Datum der Betriebsaufgabe;
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 887).
-
-Soziale Begleitmassnahmen in der Landwirtschaft. V
 
 f.
 
@@ -803,12 +788,21 @@ g.
 
 Einkommens- und Vermögenslage.
 
-914.11
-
 3 Ergeben die in Absatz 2 Buchstaben a–c verlangten Angaben keine ausreichende
 
 Klarheit über die Zweckmässigkeit der Ausbildung, kann von der Gesuchstellerin
 oder dem Gesuchsteller das Ergebnis einer Laufbahnberatung verlangt werden.
+45
+
+10
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+
+Soziale Begleitmassnahmen in der Landwirtschaft. V
+
+914.11
+
 4 Der Kanton prüft das Gesuch und leitet es mit seinem Antrag zum Entscheid an
 
 das BLW weiter.
@@ -849,27 +843,31 @@ zahlen, sofern der Betrieb weitergeführt wird. Zusätzlich werden Verwaltungsko
 in der Höhe von 1000 Franken erhoben. Bei einer unverschuldeten finanziellen
 Notlage kann das BLW auf die erforderliche Rückzahlung teilweise oder ganz
 verzichten.
-
-46
-47
-
-SR 910.91
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
-
-11
-
-914.11
-
-Landwirtschaftlicher Kredit
-
 3 Wer nach Erhalt von Umschulungsbeihilfen und der Betriebsaufgabe innerhalb von
 
 20 Jahren seit der letzten Auszahlung erneut einen Betrieb übernimmt und nach der
 Direktzahlungsverordnung vom 7. Dezember 199848 Beiträge erhält, muss die
 Umschulungsbeihilfen zurückzahlen. Die Frist für die Rückzahlung und die Verwaltungskosten richten sich nach Absatz 1. Der zu bezahlende Betrag wird von den
 Direktzahlungen abgezogen.49
+
+46
+47
+48
+49
+
+SR 910.91
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
+SR 910.13
+Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6211).
+
+11
+
+914.11
 Art. 30
+
+Landwirtschaftlicher Kredit
 
 Oberaufsicht
 
@@ -894,8 +892,6 @@ Inkrafttreten
 
 2019 verlängert.53
 
-48
-49
 50
 51
 52
@@ -903,9 +899,6 @@ Inkrafttreten
 
 12
 
-SR 910.13
-Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6211).
 [AS 1998 3121, 2001 169]
 Aufgehoben durch Ziff. IV 60 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
