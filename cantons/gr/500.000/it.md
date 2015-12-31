@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45928/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45930/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'igiene pubblica del Cantone dei Grigioni (Legge
 sull'igiene pubblica)
-del 2 dicembre 1984 (stato 1 gennaio 2013)
+del 2 dicembre 1984 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 2 dicembre 19841)
 
@@ -110,15 +110,13 @@ Art. 8 *
 
 500.000
 Art. 9
-5. Medici distrettuali *
+5. Medici delegati *
 1
-I medici distrettuali e i loro supplenti vengono nominati in servizio parziale per la
-durata di quattro anni dal Governo. Essi sono gli organi di vigilanza ed esecuzione
-della polizia sanitaria del Dipartimento e svolgono compiti di medicina legale e altri
-compiti d'ufficio.
+I medici delegati e i loro supplenti vengono nominati in servizio parziale per la durata di quattro anni dal Governo. Essi sono gli organi di vigilanza ed esecuzione della polizia sanitaria del Dipartimento e svolgono compiti di medicina legale e altri
+compiti d'ufficio. *
 2
 Ogni medico esercitante nel Cantone può essere obbligato ad assumersi compiti
-d'ufficio, se occorrono specifiche conoscenze professionali oppure se il medico distrettuale o il suo sostituto deve ricusarsi oppure non è disponibile.
+d'ufficio, se occorrono specifiche conoscenze professionali oppure se il medico delegato o il suo sostituto deve ricusarsi oppure non è disponibile. *
 3
 Il Governo regola mediante un'ordinanza i diritti e i doveri dei medici distrettuali.
 Art. 10 *
@@ -137,8 +135,7 @@ locali nonché per i compiti che sono loro affidati dalle leggi federali e canto
 2
 Essi sorvegliano in modo particolare l'igiene dell'ambiente e degli alloggi, adottano
 misure contro pregiudizi che minacciano e danneggiano generalmente la salute, attendono ai cimiteri e alle sepolture e provvedono alle offerte di servizi stazionari per
-la cura e l'assistenza di pazienti lungodegenti e persone anziane, alla cura e all'assistenza a domicilio, alla consulenza delle madri e dei padri, alla cura dei lattanti, al
-servizio medico e dentistico nelle scuole. *
+la cura e l'assistenza di pazienti lungodegenti e persone anziane, alla cura e all'assistenza a domicilio, al servizio medico e dentistico nelle scuole. *
 3
 I comuni possono affidare questi compiti anche a istituzioni pubbliche o private
 adatte nonché a privati oppure assolverli nell'ambito di corporazioni di comuni.
@@ -154,8 +151,8 @@ a)
 compiti sovracomunali;
 b)
 il sostegno specialistico ai comuni;
-c)
-il coordinamento delle attività dei comuni.
+c) * il coordinamento delle attività dei comuni;
+d) * la consulenza gratuita alle madri e ai padri nella cura e nell'assistenza di lat tanti e bambini piccoli.
 2
 Esso può delegare singoli compiti a terzi. *
 3
@@ -164,7 +161,6 @@ a)
 a progetti di promozione della salute e di prevenzione;
 b)
 per il rilevamento di basi concernenti lo stato di salute della popolazione;
-
 3
 
 500.000
@@ -486,10 +482,8 @@ c)
 con il compimento del settantesimo anno d'età.
 2
 L'autorizzazione non si estingue al compimento del settantesimo anno d'età se la
-persona interessata, sulla base di un attestato del medico distrettuale, fornisce la
-comprova di essere in grado sia dal punto di vista fisico che da quello psichico di
-continuare ad esercitare la professione. La comprova deve poi essere presentata ogni
-due anni.
+persona interessata, sulla base di un attestato del medico delegato, fornisce la comprova di essere in grado sia dal punto di vista fisico che da quello psichico di conti nuare a esercitare la professione. La comprova deve poi essere presentata ogni due
+anni. *
 Art. 31
 Rifiuto, revoca
 1
@@ -1089,6 +1083,13 @@ Decisione
 31.08.2012
 31.08.2012
 31.08.2012
+18.11.2014
+18.11.2014
+18.11.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.04.2006
@@ -1136,6 +1137,13 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 Art. 53 cpv. 2
@@ -1183,6 +1191,13 @@ Art. 19
 Art. 23
 Art. 25 cpv. 1
 Art. 26
+Art. 12 cpv. 2
+Art. 13 cpv. 1, c)
+Art. 13 cpv. 1, d)
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 30a cpv. 2
 
 Cambiamento
 abrogazione
@@ -1230,6 +1245,13 @@ revisione totale
 revisione totale
 modifica
 abrogazione
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 1799
@@ -1241,7 +1263,13 @@ Rimando AGS
 2010, 2405
 2010, 2405
 2010, 2405
--
+2014-031
+2014-031
+2014-031
+2015-005
+2015-005
+2015-005
+2015-005
 
 17
 
@@ -1262,11 +1290,17 @@ Art. 6a cpv. 1, g)
 Art. 7
 Art. 8
 Art. 9
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
 Art. 10
 Art. 11
 Art. 12 cpv. 2
+Art. 12 cpv. 2
 Titolo 3.
 Art. 13 cpv. 1
+Art. 13 cpv. 1, c)
+Art. 13 cpv. 1, d)
 Art. 13 cpv. 2
 Art. 13 cpv. 3
 Art. 14
@@ -1304,12 +1338,6 @@ Art. 28d
 Titolo 6.
 Titolo 6.1.
 Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 31 cpv. 1, a)
-Art. 31 cpv. 3
 
 18
 
@@ -1327,11 +1355,17 @@ Decisione
 19.10.2005
 19.10.2005
 19.10.2005
+13.01.2015
+13.01.2015
+13.01.2015
 19.10.2005
 19.10.2005
 04.03.2001
+18.11.2014
 19.10.2005
 19.10.2005
+18.11.2014
+18.11.2014
 19.10.2005
 19.10.2005
 19.10.2005
@@ -1369,12 +1403,6 @@ Decisione
 19.10.2005
 19.10.2005
 19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
-19.10.2005
 
 Entrata in vigore
 01.01.1985
@@ -1390,11 +1418,17 @@ Entrata in vigore
 01.04.2006
 01.04.2006
 01.04.2006
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2006
 01.04.2006
 01.01.2002
+01.01.2016
 01.04.2006
 01.04.2006
+01.01.2016
+01.01.2016
 01.04.2006
 01.04.2006
 01.04.2006
@@ -1432,12 +1466,6 @@ Entrata in vigore
 01.04.2006
 01.04.2006
 01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
-01.04.2006
 
 Cambiamento
 prima versione
@@ -1453,11 +1481,17 @@ introduzione
 revisione totale
 abrogazione
 modifica titolo
+modifica titolo
+modifica
+modifica
 abrogazione
 abrogazione
 modifica
 modifica
 modifica
+modifica
+modifica
+introduzione
 introduzione
 introduzione
 revisione totale
@@ -1495,21 +1529,28 @@ introduzione
 modifica
 introduzione
 revisione totale
-introduzione
-introduzione
-revisione totale
-introduzione
-modifica
-introduzione
 
 Rimando AGS
 2006, 1799
+2015-005
+2015-005
+2015-005
+2014-031
+2014-031
+2014-031
 2010, 2405
 2010, 2491
 -
 
 500.000
 Elemento
+Art. 29a
+Art. 29b
+Art. 30
+Art. 30a
+Art. 30a cpv. 2
+Art. 31 cpv. 1, a)
+Art. 31 cpv. 3
 Art. 32
 Titolo 6.2.
 Art. 33
@@ -1561,6 +1602,13 @@ Decisione
 19.10.2005
 19.10.2005
 19.10.2005
+13.01.2015
+19.10.2005
+19.10.2005
+19.10.2005
+19.10.2005
+19.10.2005
+19.10.2005
 19.10.2005
 16.06.2011
 19.10.2005
@@ -1608,6 +1656,13 @@ Entrata in vigore
 01.04.2006
 01.04.2006
 01.04.2006
+01.01.2016
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
+01.04.2006
 01.04.2006
 01.01.2012
 01.04.2006
@@ -1651,6 +1706,13 @@ Entrata in vigore
 01.04.2006
 
 Cambiamento
+introduzione
+introduzione
+revisione totale
+introduzione
+modifica
+modifica
+introduzione
 revisione totale
 introduzione
 revisione totale
@@ -1698,6 +1760,7 @@ abrogazione
 abrogazione
 
 Rimando AGS
+2015-005
 2010, 2405
 2010, 2405
 2010, 2405
