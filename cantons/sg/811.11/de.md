@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.11/versions/1856/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.11/versions/2049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 20.10.1998 (Stand 01.01.2015)
+vom 20.10.1998 (Stand 01.01.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -82,7 +82,7 @@ als Verordnung:[^2]
 
 ###### Art. 9\* Besteuerung nach dem Aufwand (Art. 27 StG)
 
-<sup>1</sup> Für die Steuer vom Einkommen wird die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer vom 15. März 1993[^6] sachgemäss angewendet. Sozialabzüge nach Art. 48 und 64 des Steuergesetzes sind nicht zulässig.
+<sup>1</sup> Für die Steuer vom Einkommen wird die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer vom 20. Februar 2013[^6] sachgemäss angewendet. Sozialabzüge nach Art. 48 und 64 des Steuergesetzes sind nicht zulässig.\*
 
 ###### Art. 10 Steuerbares Einkommen a) Bewertung der Naturalbezüge (Art. 29 Abs. 2 StG)
 
@@ -104,7 +104,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Als Einkünfte aus beweglichem Vermögen gelten alle Vermögenserträge, die dem Berechtigten namentlich durch Zahlung, Überweisung, Gutschrift oder Verrechnung zufliessen.
 
-<sup>2</sup> Zu den steuerbaren Vermögenserträgen gehören auch Rückzahlungen von Beteiligungsrechten, die aus Mitteln der Gesellschaft liberiert wurden, wie Gratisaktien, Gratisstammanteile, Gratispartizipationsscheine und Gratisnennwerterhöhungen.
+<sup>2</sup> …\*
 
 <sup>3</sup> Die Einkünfte werden dem Einkommen des Jahres zugerechnet, in dem der Steuerpflichtige einen rechtlichen Anspruch darauf erhält. Art. 33 Abs. 1 Bst. c zweiter Satz des Steuergesetzes bleibt vorbehalten.
 
@@ -112,9 +112,16 @@ als Verordnung:[^2]
 
 ###### Art. 13<sup>ter</sup>\* …
 
-###### Art. 14\* d) Mietwert von selbst genutzten Grundstücken (Art. 34 Abs. 2 und 3 StG)
+###### Art. 14\* d) Mietwert von selbst genutzten Grundstücken (Art. 34 Abs. 2, 3 und 4 StG)\*
 
 <sup>1</sup> Der Mietwert nach Art. 34 Abs. 1 Bst. b des Steuergesetzes vom 9. April 1998 wird im Verfahren nach dem Gesetz über die Durchführung der Grundstückschätzung vom 9. November 2000[^8] ermittelt. Er wird ohne Neubeurteilung der Schätzung im Sinn des Gesetzes über die Durchführung der Grundstückschätzung vom 9. November 2000[^9] an die Entwicklung der Marktpreise angepasst, wenn sich diese im Vergleich zum Stand im Zeitpunkt der letzten Mietwertermittlung um mehr als 10 Prozent verändert haben.
+
+<sup>2</sup> Der Mietwert nach Art. 34 Abs. 3 des Steuergesetzes wird reduziert, wenn:\*
+
+- a) er 30 Prozent der Bruttoeinkünfte des Steuerpflichtigen übersteigt und
+- b) das steuerbare Vermögen des Steuerpflichtigen höchstens Fr. 600 000.– beträgt.
+
+<sup>3</sup> Sind die Voraussetzungen nach Abs. 2 dieser Bestimmung erfüllt, wird der Mietwert soweit reduziert, wie er 30 Prozent der Bruttoeinkünfte des Steuerpflichtigen übersteigt. Art. 34 Abs. 4 Satz 2 des Steuergesetzes bleibt vorbehalten.\*
 
 ###### Art. 15 e) Unterhaltsbeiträge bei Scheidung oder Trennung (Art. 36 Bst. f StG)
 
@@ -124,15 +131,20 @@ als Verordnung:[^2]
 
 ###### Art. 17\* …
 
-###### Art. 18 Berufskosten bei unselbständiger Erwerbstätigkeit a) Fahrkosten (Art. 39 Abs. 1 Bst. a StG)
+###### Art. 18 Berufskosten bei unselbständiger Erwerbstätigkeit a) Fahrkosten (Art. 39 Abs. 1 Bst. a und Abs. 2 StG)\*
 
-<sup>1</sup> Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte werden bei Benützung der öffentlichen Verkehrsmittel die tatsächlich angefallenen Auslagen abgezogen.
+<sup>1</sup> …\*
 
-<sup>2</sup> Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel angefallen wären.
+<sup>1<sup>bis</sup></sup> Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können bis zum Betrag nach Art. 39 Abs. 1 Bst. a des Steuergesetzes abgezogen werden:\*
 
-<sup>3</sup> Die Kosten des privaten Fahrzeugs werden gemäss den für die direkte Bundessteuer massgebenden Pauschalansätzen[^10] abgezogen, wenn kein öffentliches Verkehrsmittel zur Verfügung steht oder insoweit dessen Benützung dem Steuerpflichtigen nicht zugemutet werden kann sowie für die Anfahrt bis zur nächsten Haltestelle des öffentlichen Verkehrsmittels. Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
+- a) die notwendigen Auslagen für die Benützung öffentlicher Verkehrsmittel oder
+- b) die notwendigen Kosten je gefahrene Kilometer für die Benützung eines privaten Fahrzeugs, sofern kein öffentliches Verkehrsmittel zur Verfügung steht oder dessen Benützung nicht zumutbar ist.
 
-<sup>4</sup> Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die Höhe des vollen Abzugs für auswärtige Verpflegung nach Art. 19 dieser Verordnung beschränkt.
+<sup>2</sup> …\*
+
+<sup>3</sup> Die Kosten des privaten Fahrzeugs nach Abs. 1<sup>bis</sup> Bst. b dieser Bestimmung werden gemäss den für die direkte Bundessteuer massgebenden Ansätzen für die Benützung eines privaten Fahrzeugs[^10] bestimmt.\*
+
+<sup>4</sup> …\*
 
 ###### Art. 19 b) Mehrkosten für Verpflegung (Art. 39 Abs. 1 Bst. b StG)
 
@@ -227,7 +239,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Für vorwiegend Wohnzwecken dienende Liegenschaften kann anstelle der tatsächlichen Kosten ein Pauschalabzug von 20 Prozent des Bruttomietertrags ohne Nebenkosten oder des angerechneten Eigenmietwerts geltend gemacht werden.
 
-<sup>2</sup> Der Steuerpflichtige kann für jede Veranlagungsperiode und für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
+<sup>2</sup> Der Steuerpflichtige kann für jede Steuerperiode und für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
 
 ###### Art. 29<sup>bis</sup>\* …
 
@@ -345,7 +357,7 @@ als Verordnung:[^2]
 
 ###### Art. 47\* …
 
-###### Art. 48 5. Festhalten von stillen Reserven (Art. 88 Abs. 2 StG)
+###### Art. 48 5. Festhalten von stillen Reserven (Art. 88 Abs. 5 StG)\*
 
 <sup>1</sup> Bei einer Überführung einer juristischen Person in eine Holding- oder Domizilgesellschaft sowie beim Wechsel in den Status einer Holding- oder Domizilgesellschaft werden die stillen Reserven im Zeitpunkt des Übergangs festgehalten. Eine allfällige spätere Besteuerung beschränkt sich auf diesen Bestand an stillen Reserven, soweit sie im Zeitpunkt der Realisierung noch vorhanden sind.
 
@@ -361,7 +373,7 @@ als Verordnung:[^2]
 - b) Leistungen, die geschäftsmässig begründeter Aufwand der Gesellschaft oder Genossenschaft sind;
 - c) Kapital- und Aufwertungsgewinne sowie Erlöse aus dem Verkauf von Bezugsrechten, soweit nicht Art. 91 des Steuergesetzes anwendbar ist.
 
-###### Art. 51\* c) Kapitalgewinne auf Beteiligungen (Art. 91 Abs. 1 Bst. b StG)
+###### Art. 51\* c) Kapitalgewinne auf Beteiligungen (Art. 91 Abs. 2 Bst. b StG)
 
 <sup>1</sup> Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet werden.
 
@@ -426,13 +438,19 @@ als Verordnung:[^2]
 
 ###### Art. 57 c) Nachträgliche Gewährung von Abzügen (Art. 108 Abs. 3 StG)
 
-<sup>1</sup> Ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton können bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres beim kantonalen Steueramt schriftlich ein Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen berücksichtigt sind, einreichen. Zuviel bezahlte Steuern werden zinslos zurückbezahlt.
+<sup>1</sup> Stellen ausländische Arbeitnehmer mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton ein Begehren um nachträgliche Gewährung von Abzügen, die nicht in den Tarifen berücksichtigt sind, wird eine nachträgliche ordentliche Veranlagung nach Art. 112 des Steuergesetzes durchgeführt.\*
 
-<sup>2</sup> Art. 186 des Steuergesetzes wird sachgemäss angewendet.
+<sup>2</sup> …\*
+
+<sup>3</sup> Das Begehren um nachträgliche Gewährung von Abzügen kann bis Ende März des auf die Fälligkeit der Leistung folgenden Kalenderjahres schriftlich beim kantonalen Steueramt eingereicht werden.\*
+
+<sup>4</sup> Die nachträgliche ordentliche Veranlagung findet bis zum Ende der Quellensteuerpflicht Anwendung.\*
+
+<sup>5</sup> Zuviel bezahlte Steuern werden zinslos zurückerstattet.\*
 
 ###### Art. 58 Ergänzende ordentliche Veranlagung (Art. 111 StG)
 
-<sup>1</sup> Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt oder auf Begehren nachträglich gewährt werden.
+<sup>1</sup> Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden allgemeine Abzüge und Sozialabzüge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt werden.\*
 
 ###### Art. 59 Nachträgliche ordentliche Veranlagung (Art. 112 StG)
 
@@ -591,6 +609,28 @@ als Verordnung:[^2]
 
 - a) Name und Adresse des Dritten, der ein wirtschaftliches Interesse nachweist;
 - b) Datum und Inhalt der Mitteilung.
+
+###### Art. 77a\* Elektronischer Zugriff auf Steuerdaten (Art. 162 Abs. 4 StG) a) Voraussetzungen
+
+<sup>1</sup> St.Gallischen öffentlichen Organen kann elektronisch Zugriff auf Steuerdaten gewährt werden, wenn sie für ihre Aufgabenerfüllung dauernd und häufig Steuerauskünfte des kantonalen Steueramtes benötigen.
+
+###### Art. 77b\* b) Zuständigkeit
+
+<sup>1</sup> Das kantonale Steueramt:
+
+- a) erteilt und entzieht die Zugriffsberechtigung;
+- b) besorgt den technischen Vollzug des elektronischen Zugriffs;
+- c) führt eine Liste der erteilten Zugriffsberechtigungen;
+- d) protokolliert die elektronischen Zugriffe;
+- e) kontrolliert die Einhaltung von Vorgaben des Datenschutzes.
+
+###### Art. 77c\* c) Datenschutz
+
+<sup>1</sup> Zugriffsberechtigte öffentliche Organe bezeichnen einen beschränkten Kreis von Personen, die den elektronischen Zugriff auf Steuerdaten vornehmen können.
+
+<sup>2</sup> Der Zugriff auf Steuerdaten wird soweit wie möglich auf Informationen beschränkt, die für den Vollzug von gesetzlichen Vorgaben benötigt werden.
+
+<sup>3</sup> Der Zugriff ist beschränkt auf Steuerdaten, die für die Aufgabenerfüllung notwendig sind. Die abgerufenen Steuerdaten werden ausschliesslich für die Erfüllung der Aufgabe des öffentlichen Organs verwendet.
 
 ###### Art. 78\* Meldepflicht (Art. 163 Abs. 3 StG)
 
@@ -783,13 +823,24 @@ nGS 33–117
 | Art. 3, Abs. 3 | eingefügt | 2015-043 | 16.12.2014 | 01.01.2015 |
 | Art. 4 | geändert | 47–25 | 13.12.2011 | *keine Angabe* |
 | Art. 9 | geändert | 47–25 | 13.12.2011 | *keine Angabe* |
+| Art. 9, Abs. 1 | geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 12 | geändert | 42–23 | 12.12.2006 | *keine Angabe* |
 | Art. 13 | geändert | 48–41 | 04.12.2012 | 01.01.2013 |
+| Art. 13, Abs. 2 | aufgehoben | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 13<sup>bis</sup> | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 13<sup>ter</sup> | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 14 | geändert | 42–23 | 12.12.2006 | *keine Angabe* |
+| Art. 14 | Artikeltitel geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 14, Abs. 2 | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 14, Abs. 3 | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 16 | aufgehoben | 48–41 | 04.12.2012 | 01.01.2013 |
 | Art. 17 | aufgehoben | 36–20 | 12.12.2000 | *keine Angabe* |
+| Art. 18 | Artikeltitel geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 18, Abs. 1 | aufgehoben | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 18, Abs. 1<sup>bis</sup> | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 18, Abs. 2 | aufgehoben | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 18, Abs. 3 | geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 18, Abs. 4 | aufgehoben | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 22 | geändert | 47–25 | 13.12.2011 | *keine Angabe* |
 | Art. 29 | geändert | 48–41 | 04.12.2012 | 01.01.2013 |
 | Art. 29<sup>bis</sup> | aufgehoben | 42–23 | 12.12.2006 | *keine Angabe* |
@@ -810,6 +861,7 @@ nGS 33–117
 | Art. 44 | aufgehoben | 42–23 | 12.12.2006 | *keine Angabe* |
 | Art. 45 | aufgehoben | 42–23 | 12.12.2006 | *keine Angabe* |
 | Art. 47 | aufgehoben | 42–23 | 12.12.2006 | *keine Angabe* |
+| Art. 48 | Artikeltitel geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 49 | aufgehoben | 42–23 | 12.12.2006 | *keine Angabe* |
 | Art. 51 | geändert | 48–41 | 04.12.2012 | 01.01.2013 |
 | Art. 52<sup>bis</sup> | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
@@ -825,6 +877,12 @@ nGS 33–117
 | Art. 56 | geändert | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 56, Abs. 4 | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
 | Art. 56, Abs. 5 | eingefügt | 2014-022 | 03.12.2013 | 01.01.2014 |
+| Art. 57, Abs. 1 | geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 57, Abs. 2 | aufgehoben | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 57, Abs. 3 | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 57, Abs. 4 | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 57, Abs. 5 | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 58, Abs. 1 | geändert | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 59<sup>bis</sup> | eingefügt | 36–20 | 12.12.2000 | *keine Angabe* |
 | Art. 61, Abs. 1, b) | geändert | 48–41 | 04.12.2012 | 01.01.2013 |
 | Gliederungstitel 2.3.2<sup>bis</sup>. | eingefügt | 43–45 | 04.12.2007 | *keine Angabe* |
@@ -834,6 +892,9 @@ nGS 33–117
 | Art. 63 | geändert | 48–41 | 04.12.2012 | 01.01.2013 |
 | Art. 65<sup>bis</sup> | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
 | Art. 75 | geändert | 47–25 | 13.12.2011 | *keine Angabe* |
+| Art. 77a | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 77b | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
+| Art. 77c | eingefügt | 2016-034 | 15.12.2015 | 01.01.2016 |
 | Art. 78 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
 | Art. 78 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
 | Art. 79a | aufgehoben | 44–27 | 23.12.2008 | *keine Angabe* |
@@ -949,6 +1010,27 @@ nGS 33–117
 | 03.12.2013 | 01.01.2014 | Art. 56, Abs. 4 | eingefügt | 2014-022 |
 | 03.12.2013 | 01.01.2014 | Art. 56, Abs. 5 | eingefügt | 2014-022 |
 | 16.12.2014 | 01.01.2015 | Art. 3, Abs. 3 | eingefügt | 2015-043 |
+| 15.12.2015 | 01.01.2016 | Art. 9, Abs. 1 | geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 13, Abs. 2 | aufgehoben | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 14 | Artikeltitel geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 14, Abs. 2 | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 14, Abs. 3 | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 18 | Artikeltitel geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 18, Abs. 1 | aufgehoben | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 18, Abs. 1<sup>bis</sup> | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 18, Abs. 2 | aufgehoben | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 18, Abs. 3 | geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 18, Abs. 4 | aufgehoben | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 48 | Artikeltitel geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 57, Abs. 1 | geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 57, Abs. 2 | aufgehoben | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 57, Abs. 3 | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 57, Abs. 4 | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 57, Abs. 5 | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 58, Abs. 1 | geändert | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 77a | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 77b | eingefügt | 2016-034 |
+| 15.12.2015 | 01.01.2016 | Art. 77c | eingefügt | 2016-034 |
 
 [^1]: sGS 811.1.
 [^2]: Abgekürzt StV. nGS 33–117; nGS 36–92; nGS 42–24. In Vollzug ab 1. Januar 1999.
