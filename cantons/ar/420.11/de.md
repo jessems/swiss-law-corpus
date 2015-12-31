@@ -3,96 +3,226 @@ jurisdiction: "AR"
 number: "420.11"
 title: "Kulturförderungsverordnung"
 lang: "de"
-version: "2007-11-27"
-source: "https://www.lexfind.ch/tolv/186975/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/420.11/versions/996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2132"
-format: "pdf"
+format: "lexwork"
 ---
 
-1042
-
-Ausserrhodische
-AusserrhodischeGesetzessammlung
-Gesetzessammlung
-
 420.11
 
 Kulturförderungsverordnung
-Änderung vom 27. November 2007
-Der Regierungsrat von Appenzell Ausserrhoden
+
+vom 04.07.2006 (Stand 01.01.2016)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+
+gestützt auf Art. 10 des Kulturförderungsgesetzes vom 28. November 2005[^1],
+
 beschliesst:
 
-I.
-Die Kulturförderungsverordnung vom 4. Juli 2006 wird wie folgt geändert:
+###### Art. 1 Zuständigkeit (Art. 6 KFG)
 
-Art. 1a
-1
+<sup>1</sup> Der Vollzug des Kulturförderungsgesetzes obliegt dem Departement Bildung und Kultur, soweit das Gesetz oder die Verordnung nichts anderes bestimmen. \*
 
-Kulturrat
+<sup>2</sup> Es verwaltet den Kulturfonds gemäss Art. 5 Abs. 2 des Gesetzes und bearbeitet Gesuche um Beiträge im Rahmen dieser Verordnung. Wo es nicht selber entscheidet, stellt es Antrag an den Regierungsrat.
 
-Der Regierungsrat wählt einen Kulturrat1.
+###### Art. 1a \* Kulturrat
 
-2
+<sup>1</sup> Der Regierungsrat wählt einen Kulturrat[^2].
 
-Der Kulturrat besteht aus fünf bis sieben Mitgliedern. Sie repräsentieren verschiedene Bereiche des kulturellen Lebens. Die Mehrheit der Mitglieder ist im
-Kanton wohnhaft oder im Kanton kulturell tätig. Eine sofortige Wiederwahl
-nach Ablauf einer Amtsdauer ist ausgeschlossen.
+<sup>2</sup> Der Kulturrat besteht aus fünf bis sieben Mitgliedern. Sie repräsentieren verschiedene Bereiche des kulturellen Lebens. Die Mehrheit der Mitglieder ist im Kanton wohnhaft oder im Kanton kulturell tätig. Eine sofortige Wiederwahl nach Ablauf einer Amtsdauer ist ausgeschlossen.
 
-3
+<sup>3</sup> Der Kulturrat berät den Regierungsrat sowie das Departement Bildung und Kultur in kulturellen Fragen. Er hat insbesondere folgende Aufgaben: \*
 
-Der Kulturrat berät den Regierungsrat sowie das Departement Inneres und
-Kultur in kulturellen Fragen. Er hat insbesondere folgende Aufgaben:
-a) Er gibt Empfehlungen ab zu Gesuchen für Leistungsvereinbarungen und
-Fördergesuchen, welche Fr. 5000.– übersteigen;
-b) er gibt Empfehlungen ab für den kantonalen Kulturpreis;
-c) er formuliert Empfehlungen für Strategien und Schwerpunkte der Kulturförderpraxis;
-d) er überprüft die Umsetzung der Ziele und Vorgaben.
+- a) Er gibt Empfehlungen ab zu Gesuchen für Leistungsvereinbarungen und Fördergesuchen, welche Fr. 5 000.– übersteigen;
+- b) er gibt Empfehlungen ab für den kantonalen Kulturpreis;
+- c) er formuliert Empfehlungen für Strategien und Schwerpunkte der Kulturförderpraxis;
+- d) er überprüft die Umsetzung der Ziele und Vorgaben.
 
-Art. 7a
+###### Art. 2 Fachstelle für Kulturförderung (Art. 3 Abs. 1 lit. d und Art. 9 KFG)
 
-Kulturpreis
+<sup>1</sup> Das Departement Bildung und Kultur führt eine Fachstelle für Kulturförderung. Diese ist Anlaufstelle für kulturelle Fragen. Sie bereitet insbesondere die Beitragsgesuche und Leistungsvereinbarungen vor, nimmt Koordinationsaufgaben wahr und vertritt den Kanton in regionalen, schweizerischen und grenzüberschreitenden Kulturgremien. Sie fördert die Information über die Kulturtätigkeit des Kantons. \*
 
-1
+###### Art. 3 Kulturelle Institutionen (Art. 4 Abs. 1 KFG) a) Museen von mindestens regionaler Bedeutung
 
-Der Regierungsrat verleiht mindestens alle drei Jahre auf Antrag des Departements Inneres und Kultur einen kantonalen Kulturpreis.
+<sup>1</sup> Der Kanton kann Museen mit mindestens regionaler Bedeutung mit jährlich wiederkehrenden finanziellen Beiträgen unterstützen.
 
-1
+<sup>2</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist einerseits an den Abschluss von Leistungsvereinbarungen gebunden und setzt andererseits eine finanzielle Unterstützung mindestens durch die Standortgemeinde voraus.
 
-Art. 92 KV, Art. 25 OrG
+<sup>3</sup> Die regionale Bedeutung wird insbesondere anhand der folgenden Kriterien bzw. Unterlagen beurteilt:
 
-420.11
+- a) Sammlung (Bedeutung, Inventarisierung, Dokumentation);
+- b) Bewahren (Konservierung, Pflege, Depot);
+- c) Erforschen (Forschungsprojekte, Publikationen);
+- d) Ausstellen (Dauerausstellungen und Sonderausstellungen);
+- e) Bildung und Vermittlung;
+- f) Professionalität (Ausbildungsstand des Personals);
+- g) Öffnungszeiten, Zugänglichkeit;
+- h) Publikumszuspruch, touristische Bedeutung;
+- i) Jahresrechnung, Jahresbericht, Voranschlag.
 
-Kulturförderungsverordnung
+###### Art. 4 b) Bibliotheken von regionaler Bedeutung
 
-1042
+<sup>1</sup> Der Kanton kann die Bibliotheken von regionaler Bedeutung mit jährlich wiederkehrenden finanziellen Beiträgen unterstützen.
 
-2
+<sup>2</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist einerseits an den Abschluss von Leistungsvereinbarungen gebunden und setzt andererseits eine finanzielle Unterstützung mindestens durch die Standortgemeinde voraus.
 
-Der Kulturpreis ist eine Auszeichnung für bedeutende Leistungen im Kulturbereich. Er kann verliehen werden an Personen, Gruppen oder Institutionen
-aus allen Kulturbereichen, die einen bedeutenden Beitrag mit überregionaler
-Ausstrahlung zum kulturellen Leben von Appenzell Ausserrhoden erbracht
-haben.
+<sup>3</sup> Die regionale Bedeutung wird insbesondere anhand der folgenden Kriterien bzw. Unterlagen beurteilt:
 
-3
+- a) Medienbestand;
+- b) Anzahl und Herkunft der Benutzerinnen und Benutzer;
+- c) Professionalität (Ausbildungsstand des Personals);
+- d) Öffnungszeiten, Zugänglichkeit;
+- e) Veranstaltungen im Bereich Leseförderung und Medienvermittlung;
+- f) Internet-Zugang, Online-Zugang zum Medienbestand;
+- g) Jahresrechnung, Jahresbericht, Voranschlag.
 
-Die Verleihung des Kulturpreises an frühere Preisträgerinnen oder Preisträger ist ausgeschlossen. Der Regierungsrat kann auf eine Preisverleihung verzichten, sofern es keine geeigneten Kandidaturen gibt.
+###### Art. 5 c) Kulturinstitutionen von kantonaler Bedeutung
 
-4
+<sup>1</sup> Der Kanton kann Kulturinstitutionen von kantonaler Bedeutung mit jährlich wiederkehrenden finanziellen Beiträgen unterstützen.
 
-Der Kulturpreis ist mit Fr. 20 000.– bis Fr. 30 000.– dotiert und wird mit einer
-vom Regierungsrat ausgestellten Urkunde an einer öffentlichen Feier übergeben.
+<sup>2</sup> Als Kulturorganisationen von kantonaler Bedeutung gelten gemeinnützige Trägerschaften (Vereine, Stiftungen, Genossenschaften, etc.), deren kontinuierliche Kulturtätigkeit das Kantonsgebiet abdeckt oder anderweitig den Kanton repräsentiert.
 
-Art. 15a
+<sup>3</sup> Die Ausrichtung von wiederkehrenden Beiträgen ist an den Abschluss von Leistungsvereinbarungen gebunden.
 
-Übergangsbestimmungen
+<sup>4</sup> Die kantonale Bedeutung wird insbesondere anhand der folgenden Kriterien bzw. Unterlagen beurteilt:
 
-1
+- a) Die Organisationen decken in ihrem Tätigkeitsfeld mindestens Appenzell Ausserrhoden ab oder repräsentieren den Kanton in anderer Weise.
+- b) Die Organisationen sind juristische Personen, mit denen verbindliche Leistungsvereinbarungen abgeschlossen werden.
+- c) Die Organisationen haben bereits einen bestimmten Leistungsausweis erbracht und bieten Gewähr für Kontinuität.
+- d) Jahresrechnung, Jahresbericht, Voranschlag.
 
-Der Kulturrat wird erstmals auf den 1. Januar 2008 für den Rest der Amtsdauer 2007 bis 2011 gewählt.
+###### Art. 6 d) Ausserkantonale Institutionen mit erheblicher Bedeutung für den Kanton
 
-2
+<sup>1</sup> Der Kanton kann ausserkantonale Institutionen mit erheblicher Bedeutung für den Kanton mit jährlich wiederkehrenden finanziellen Beiträgen unterstützen.
 
-Der Kulturpreis wird erstmals im Jahr 2008 verliehen.
+<sup>2</sup> Die erhebliche Bedeutung für den Kanton wird insbesondere anhand der folgenden Kriterien bzw. Unterlagen beurteilt:
 
-II.
-Diese Änderung tritt sofort in Kraft.
+- a) Die Institutionen werden von einem namhaften Teil der Bevölkerung von Appenzell Ausserhoden genutzt;
+- b) Die Institutionen sind juristische Personen;
+- c) Die Institutionen haben bereits einen bestimmten Leistungsausweis erbracht und bieten Gewähr für Kontinuität;
+- d) Jahresrechnung, Jahresbericht, Voranschlag.
+
+###### Art. 7 Kulturschaffende, Kulturvermittelnde, eigene Auftritte, kulturelle Projekte (Art. 4 Abs. 2 KFG)
+
+<sup>1</sup> Der Kanton kann private Kulturschaffende und Kulturvermittelnde sowie eigene Auftritte und kulturelle Projekte mit finanziellen Beiträgen unterstützen.
+
+<sup>2</sup> Diese Beiträge können, soweit es sich um wiederkehrende oder grössere Beiträge handelt, an den Abschluss von Leistungsvereinbarungen gebunden werden.
+
+<sup>3</sup> Die Leistungsvereinbarungen umschreiben im Wesentlichen die durch die kulturellen Institutionen zu erbringenden Leistungen sowie Art und Ausmass der finanziellen Unterstützungen. Sie orientieren sich an anerkannten Richtlinien.
+
+###### Art. 7a \* Kulturpreis
+
+<sup>1</sup> Der Regierungsrat verleiht mindestens alle drei Jahre auf Antrag des Departements Bildung und Kultur einen kantonalen Kulturpreis. \*
+
+<sup>2</sup> Der Kulturpreis ist eine Auszeichnung für bedeutende Leistungen im Kulturbereich. Er kann verliehen werden an Personen, Gruppen oder Institutionen aus allen Kulturbereichen, die einen bedeutenden Beitrag mit überregionaler Ausstrahlung zum kulturellen Leben von Appenzell Ausserrhoden erbracht haben.
+
+<sup>3</sup> Die Verleihung des Kulturpreises an frühere Preisträgerinnen oder Preisträger ist ausgeschlossen. Der Regierungsrat kann auf eine Preisverleihung verzichten, sofern es keine geeigneten Kandidaturen gibt.
+
+<sup>4</sup> Der Kulturpreis ist mit Fr. 20 000.– bis Fr. 30 000.– dotiert und wird mit einer vom Regierungsrat ausgestellten Urkunde an einer öffentlichen Feier übergeben.
+
+###### Art. 8 Neu- und Umbauten (Art. 4 Abs. 3 KFG)
+
+<sup>1</sup> Bei Neu- und Umbauten von kantonalen Gebäuden kann der Kanton im Rahmen des Baukredites Aufträge zur künstlerischen Ausgestaltung erteilen.
+
+###### Art. 9 Gesuch
+
+<sup>1</sup> Gesuche um Beiträge gestützt auf das Kulturförderungsgesetz sind bei der Fachstelle für Kulturförderung einzureichen.
+
+<sup>2</sup> Die Gesuche haben insbesondere folgende Angaben zu enthalten:
+
+- a) Name und Wohnsitz der Gesuchstellerin oder des Gesuchstellers;
+- b) gegebenenfalls Name und Wohnsitz der Projektverfasserin oder des Projektverfassers;
+- c) Beschreibung des zu unterstützenden Vorhabens;
+- d) Kostenvoranschlag über die zu erwartenden Einnahmen und Ausgaben;
+- e) Finanzierungsplan;
+- f) Angaben zu den Beitragsvoraussetzungen gemäss Art. 4 bis 7.
+
+<sup>3</sup> Die Fachstelle für Kulturförderung kann auf einzelne Angaben verzichten oder kann weitere Angaben und Unterlagen einverlangen.
+
+###### Art. 10 Beitragsvoraussetzungen (Art. 4 Abs. 2 KFG)
+
+<sup>1</sup> Beiträge können ausgerichtet werden, wenn die Leistungsempfängerin bzw. der Leistungsempfänger oder das Werk eine Beziehung zum Kanton aufweisen. Dies ist namentlich dann der Fall,
+
+- a) wenn die Leistungsempfängerin bzw. der Leistungsempfänger Wohnsitz in Appenzell Ausserrhoden oder eine wesentliche Beziehung zum Kanton hat,
+- b) bei Vorhaben, die für Appenzell Ausserrhoden oder einen Teil des Kantons von Bedeutung sind,
+- c) oder bei Vorhaben, die für die Allgemeinheit bestimmt sind und aus denen eine erhebliche Anzahl Kantonseinwohnerinnen oder -einwohner einen Nutzen ziehen.
+
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass angemessene Eigenleistungen erbracht und Bemühungen zur Erschliessung weiterer Beiträge Dritter unternommen werden.
+
+<sup>3</sup> Startbeiträge können gewährt werden, wenn für die Anschlussfinanzierung ein genügender Nachweis vorliegt.
+
+###### Art. 11 Art der Beiträge
+
+<sup>1</sup> Beiträge können als Barleistungen, Defizitgarantien, Ankäufe von Kunstobjekten oder in anderer Form gewährt werden. Sie können mit Auflagen versehen oder an Bedingungen geknüpft werden, wie insbesondere das Einreichen von Schlussabrechnungen oder Belegexemplaren.
+
+<sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
+
+###### Art. 12 Widerruf und Rückforderung
+
+<sup>1</sup> Beitragszusagen können teilweise oder ganz widerrufen werden, wenn sie missbräuchlich erwirkt wurden, insbesondere dann, wenn
+
+- a) im Gesuch falsche oder irreführende Angaben gemacht wurden,
+- b) das Vorhaben anders als vorgestellt verwirklicht wurde,
+- c) Mittel offensichtlich unsachgemäss eingesetzt wurden,
+- d) Bedingungen oder Auflagen nicht erfüllt wurden.
+
+<sup>2</sup> Unter den gleichen Voraussetzungen können erbrachte Leistungen teilweise oder ganz zurückgefordert werden.
+
+###### Art. 13 Entscheidbefugnisse
+
+<sup>1</sup> Über einmalige Beiträge bis Fr. 5 000.– und wiederkehrende Beiträge bis Fr. 2 000.– entscheidet das zuständige Departement und über höhere Beiträge der Regierungsrat.
+
+###### Art. 14 Kulturverzeichnis
+
+<sup>1</sup> Die Fachstelle für Kulturförderung führt ein Verzeichnis über Personen, die Unterstützungen erhalten haben. Erfasst werden Name, Jahrgang und Adresse der Betroffenen, bei juristischen Personen das geschäftsführende Organ, die Bezeichnung des Projekts mit Zuordnung zu den hauptsächlich betroffenen Kunstsparten, die Erledigung des Gesuchs und der Betrag der Unterstützung.
+
+<sup>2</sup> Zur Erfüllung der Zielsetzungen der Kulturförderung können die Daten an öffentliche oder gemeinnützige private Kulturförderungsstellen bekannt gegeben werden.
+
+###### Art. 15 Kulturstiftung
+
+<sup>1</sup> Die Ausserrhodische Kulturstiftung bezweckt die Förderung des kulturellen Lebens im Kanton Appenzell Ausserrhoden und ergänzt damit die staatliche Kulturförderung.
+
+<sup>2</sup> Der Regierungsrat ist nach Massgabe der Stiftungsurkunde befugt, vier Mitglieder des Stiftungsrats (darunter das Präsidium) zu wählen.
+
+###### Art. 15a \* Übergangsbestimmungen
+
+<sup>1</sup> Der Kulturrat wird erstmals auf den 1. Januar 2008 für den Rest der Amtsdauer 2007 bis 2011 gewählt.
+
+<sup>2</sup> Der Kulturpreis wird erstmals im Jahr 2008 verliehen.
+
+###### Art. 16 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2006 in Kraft.
+
+Lf. Nr. / Abl. 941
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 04.07.2006 | 01.08.2006 | Erlass | Erstfassung | 941 |
+| 27.11.2007 | 27.11.2007 | Art. 1a | eingefügt | 1042 / 2007, S. 1288 |
+| 27.11.2007 | 27.11.2007 | Art. 7a | eingefügt | 1042 / 2007, S. 1288 |
+| 27.11.2007 | 27.11.2007 | Art. 15a | eingefügt | 1042 / 2007, S. 1288 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 1a Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7a Abs. 1 | geändert | 1287 / 2015, S. 588 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 04.07.2006 | 01.08.2006 | Erstfassung | 941 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 1a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
+| Art. 1a Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
+| Art. 7a Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15a | 27.11.2007 | 27.11.2007 | eingefügt | 1042 / 2007, S. 1288 |
+
+[^1]: KFG (bGS 420.1)
+[^2]: Art. 92 KV, Art. 25 OrG
