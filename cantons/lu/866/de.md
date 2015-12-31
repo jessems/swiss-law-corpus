@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/58307/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/58308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsgesetz)
-vom 24. Januar 1995 (Stand 1. Januar 2014)
+vom 24. Januar 1995 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Juli 1994 1,
@@ -242,10 +242,13 @@ sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Ver
 1, 14, 15 und 17 Absatz 1 finden keine Anwendung. *
 3
 
-Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1
-oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 28. Oktober 19836 beziehen, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13
-Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene
-Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden. *
+Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder
+54 Absatz 1 des Sozialhilfegesetzes vom 16. März 20156 beziehen und deren Anspruch
+auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich
+§ 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht
+auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen
+und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die
+wirtschaftliche Sozialhilfe vom Bund übernommen werden. *
 4
 
 In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen
@@ -271,7 +274,7 @@ das Gesuch eingereicht wurde. *
 6
 
 SR 831.30
-SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+G 2015 253 (SRL Nr. 892). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 6
 
@@ -432,8 +435,8 @@ Höhe der Prämienverbilligung mit.
 
 Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des
 Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die
-für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. Bezieht eine Person
-wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes, geht eine Kopie der Meldung an die zuständige Gemeinde.
+für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. In den Fällen von § 8
+Absatz 3 geht eine Kopie der Meldung an die zuständige Gemeinde. *
 3
 
 Der Krankenversicherer teilt der Ausgleichskasse innert einer vom Regierungsrat festzusetzenden Frist mit, ob er die Meldung einer bei ihm versicherten Person zuordnen
@@ -457,14 +460,14 @@ ist eine Verfügung in Rechtskraft erwachsen, veranlasst die Ausgleichskasse die
 2
 
 Die Auszahlung erfolgt bargeldlos. Der Regierungsrat kann die Auszahlung geringfügiger Beträge ausschliessen.
+3
+
+Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungsnoch Verzugszinsen geschuldet.
 
 Nr. 866
 
 9
 
-3
-
-Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, sind weder Vergütungsnoch Verzugszinsen geschuldet.
 4
 
 Die Krankenversicherer legen der Ausgleichskasse die Jahresrechnung über die erhaltenen Zahlungen für die Prämienverbilligung bis zu einem durch den Regierungsrat zu
@@ -507,6 +510,10 @@ sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Versic
 b.
 durch unwahre oder unvollständige Angaben oder in anderer Weise für sich oder
 andere Leistungen nach diesem Gesetz, die ihm nicht zukommen, erwirkt,
+c.
+als Durchführungsorgan im Sinn dieses Gesetzes seine Pflichten, namentlich die
+Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen
+Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht.
 1
 
 11
@@ -517,12 +524,8 @@ SR 311.0
 
 Nr. 866
 
-c.
-
-als Durchführungsorgan im Sinn dieses Gesetzes seine Pflichten, namentlich die
-Schweigepflicht, verletzt oder seine Stellung zum Nachteil Dritter, zum eigenen
-Vorteil oder zum unrechtmässigen Vorteil anderer missbraucht.
 2
+
 Mit Busse wird bestraft, wer *
 a.
 in Verletzung der Auskunftspflicht unwahre Auskunft erteilt oder die Auskunft
@@ -603,6 +606,7 @@ Erlass
 §7
 § 8 Abs. 2
 § 8 Abs. 3
+§ 8 Abs. 3
 § 8a
 § 8a Abs. 2
 § 10 Abs. 1
@@ -616,6 +620,7 @@ Erlass
 § 15 Abs. 1
 § 16
 § 17
+§ 17 Abs. 2
 § 18
 § 19
 § 20
@@ -639,6 +644,7 @@ Beschlussdatum
 28.01.2013
 28.01.2013
 28.01.2013
+16.03.2015
 19.06.2006
 28.01.2013
 10.09.2007
@@ -652,6 +658,7 @@ Beschlussdatum
 28.01.2013
 28.01.2013
 28.01.2013
+16.03.2015
 28.01.2013
 28.01.2013
 28.01.2013
@@ -675,6 +682,7 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.07.2013
+01.01.2016
 01.01.2007
 01.07.2013
 01.01.2008
@@ -688,6 +696,7 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.07.2013
+01.01.2016
 01.07.2013
 01.07.2013
 01.07.2013
@@ -711,6 +720,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -723,6 +733,7 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -747,6 +758,7 @@ G 2013 149
 G 2013 149
 G 2013 149
 G 2013 149
+G 2015 253
 G 2006 201
 G 2013 149
 G 2007 342
@@ -760,6 +772,7 @@ G 2013 149
 G 2013 149
 G 2013 149
 G 2013 149
+G 2015 253
 G 2013 149
 G 2013 149
 G 2013 149
@@ -809,6 +822,8 @@ Beschlussdatum
 28.01.2013
 28.01.2013
 11.03.2013
+16.03.2015
+16.03.2015
 
 Inkrafttreten
 01.04.1995
@@ -845,6 +860,8 @@ Inkrafttreten
 01.07.2013
 01.07.2013
 01.01.2014
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -881,6 +898,8 @@ Erlass
 § 22
 § 25a
 § 3 Abs. 1
+§ 8 Abs. 3
+§ 17 Abs. 2
 
 Änderung
 Erstfassung
@@ -916,6 +935,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -953,3 +974,5 @@ G 2013 149
 G 2013 149
 G 2013 149
 G 2013 229
+G 2015 253
+G 2015 253
