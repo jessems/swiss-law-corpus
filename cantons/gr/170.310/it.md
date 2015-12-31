@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/50851/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50857/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sull'organizzazione del Governo e
 dell'Amministrazione (OOGA)
-del 24 ottobre 2006 (stato 1 gennaio 2013)
+del 24 ottobre 2006 (stato 1 gennaio 2016)
 
 emanata dal Governo il 24 ottobre 2006
 visti l'art. 49 della Costituzione cantonale 1) e l'art. 24 della legge sull'organizzazione
@@ -214,18 +214,22 @@ CSC 170.300
 Tabella modifiche - Secondo decisione
 Decisione
 24.10.2006
+30.06.2015
 
 Entrata in vigore
 01.01.2007
+01.01.2016
 
 Elemento
 atto normativo
+Allegato 1
 
 Cambiamento
 prima versione
+contenuto modificato
 
 Rimando AGS
--
+2015-021
 
 5
 
@@ -234,30 +238,32 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Allegato 1
 
 6
 
 Decisione
 24.10.2006
+30.06.2015
 
 Entrata in vigore
 01.01.2007
+01.01.2016
 
 Cambiamento
 prima versione
+contenuto modificato
 
 Rimando AGS
--
+2015-021
 
 170.310-A1
 
 Appendice 1: Settori di competenza e articolazione dei
 Dipartimenti (art. 10 e 11)
-(stato 1° gennaio 2013)
+(Stato 1 gennaio 2016)
 
-1.
-
-Settori di competenza dei Dipartimenti e della Cancelleria
+1. Settori di competenza dei Dipartimenti e della Cancelleria
 dello Stato
 
 1.1.
@@ -310,7 +316,8 @@ a) Assistenza sociale
 – vigilanza sugli istituti per bambini
 – integrazione di adulti disabili
 – questioni familiari
-– aiuto alle vittime / protezione dell'infanzia
+– aiuto alle vittime/protezione dell'infanzia
+– aiuto ai tossicodipendenti
 b) Assicurazioni sociali
 – Cassa di compensazione AVS
 – Ufficio AI
@@ -336,58 +343,40 @@ c) Diritto di cittadinanza e diritto civile
 – diritto in materia di protezione dei minori e degli adulti
 d) Avvocatura e notariato
 
-1.2.2. Sicurezza
-a) Polizia cantonale
 2
 
 170.310-A1
-
-b)
-
-c)
-d)
-e)
-f)
-
-g)
-h)
-
-i)
-
-j)
-k)
-
-l)
-
+1.2.2. Sicurezza
+a) Polizia cantonale
 – compiti generali di polizia
 – polizia stradale
 – polizia criminale
 – polizia di pubblica sicurezza
-Diritto degli stranieri
+b) Diritto degli stranieri
 – polizia degli stranieri
 – integrazione
 – asilo
-Passaporti e patenti
-Polizia dei giochi e lotterie
-Verificazioni e misurazioni
-Circolazione stradale
+c) Passaporti e patenti
+d) Polizia dei giochi e lotterie
+e) Verificazioni e misurazioni
+f) Circolazione stradale
 – imposte di circolazione
 – esami di guida e collaudo veicoli
 – autorizzazioni d'eccezione
 – pene e misure
-Navigazione
-Assicurazione fabbricati
+g) Navigazione
+h) Assicurazione fabbricati
 – assicurazione fabbricati
 – danni della natura
-Polizia del fuoco
+i) Polizia del fuoco
 – prevenzione incendi
 – lotta antincendio
-Militare
+j) Militare
 – Comando di circondario
-Protezione civile
+k) Protezione civile
 – costruzioni
 – formazione
-Cooperazione cantonale per la sicurezza
+l) Cooperazione cantonale per la sicurezza
 – organizzazione direttiva cantonale per i casi di catastrofe
 – Stato maggiore cantonale di direzione
 – Stati maggiori comunali di direzione
@@ -401,12 +390,12 @@ c) Stupefacenti
 d) Promozione della salute e prevenzione
 e) Polizia sanitaria
 – vigilanza
-– autorizzazioni
-f) Tutela della salute
-g) Medicamenti
 3
 
 170.310-A1
+– autorizzazioni
+f) Tutela della salute
+g) Medicamenti
 h) Assicurazione malattia
 – riduzione dei premi
 – obbligo di assicurazione
@@ -453,13 +442,18 @@ Archivio di Stato e Biblioteca cantonale
 Musei cantonali
 
 1.3.3. Protezione dell'ambiente
-a) Natura e paesaggio
-b) Ecologia
-c) Acque e acque di scarico
-d) Rifiuti e ghiaia
-e) Aria, rumore, radiazioni
-
+a)
+b)
+c)
+d)
+e)
 4
+
+Natura e paesaggio
+Ecologia
+Acque e acque di scarico
+Rifiuti e ghiaia
+Aria, rumore, radiazioni
 
 170.310-A1
 1.4.
@@ -473,22 +467,20 @@ c) Amministrazione delle finanze
 – finanze e contabilità
 – tesoreria
 – vigilanza sulle fondazioni
-d) Personale e organizzazione
-– gestione del personale
-– questioni organizzative
+d) Personale
 e) Cassa pensioni
 f) Imposte
 – esecuzione della legge cantonale sulle imposte
 – esecuzione dell'imposta federale diretta
 – legislazione (imposte generali)
 – imposte comunali
-– gratuito patrocinio (presa di posizione prima della con-cessione, nonché obbligo di rimborso in procedure ammi-nistrative, civili e penali)
+– gratuito patrocinio (presa di posizione prima della concessione, nonché obbligo di rimborso in procedure amministrative, civili e penali)
 g) Informatica
 h) Stime
 
 1.4.2. Comuni
 a) vigilanza sui comuni
-b) conguaglio finanziario intercomunale
+b) perequazione finanziaria per i comuni
 
 1.5.
 
@@ -506,11 +498,11 @@ c) Edilizia
 – progetti di costruzione
 – gestione di immobili
 
+1.5.2. Acqua ed energia
+a) Sfruttamento della forza idrica
 5
 
 170.310-A1
-1.5.2. Acqua ed energia
-a) Sfruttamento della forza idrica
 b) Sfruttamento dell'energia e consulenza energetica 1)
 c) Approvvigionamento energetico
 
@@ -547,6 +539,9 @@ Vigilanza sulla pesca
 Gestione della pesca
 
 1.6.
+
+CANCELLERIA DELLO STATO
+
 a)
 b)
 c)
@@ -558,12 +553,6 @@ h)
 i)
 j)
 k)
-
-1)
-
-6
-
-CANCELLERIA DELLO STATO
 
 Servizi generali di stato maggiore per il Governo
 Sostegno al Governo nella direzione
@@ -577,7 +566,11 @@ Protezione dei dati
 Servizi centrali (servizio postale, servizio stampati e materiale, legalizzazioni)
 Servizio protocollare per incontri del Governo
 
+1)
+
 Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 maggio 2007
+
+6
 
 170.310-A1
 2.
@@ -617,13 +610,14 @@ f) Ufficio del militare e della protezione civile
 g) Ufficio dell'igiene pubblica
 h) Procura pubblica
 i) autorità di protezione dei minori e degli adulti
-Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
-a) Servizi psichiatrici dei Grigioni
-b) Assicurazione fabbricati
 
 7
 
 170.310-A1
+Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
+a) Servizi psichiatrici dei Grigioni
+b) Assicurazione fabbricati
+
 2.3.
 
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E
@@ -650,13 +644,18 @@ Il Dipartimento delle finanze e dei comuni si articola come segue:
 a) Segretariato del Dipartimento
 b) Ufficio delle stime
 c) Amministrazione delle finanze
-d) Ufficio del personale e dell'organizzazione
+d) Ufficio del personale
 e) Amministrazione delle imposte
 f) Ufficio d'informatica
 g) Ufficio per i comuni
 h) Controllo delle finanze
-Al Dipartimento delle finanze e dei comuni è attribuita:
-– Cassa cantonale pensioni
+
+8
+
+170.310-A1
+Al Dipartimento delle finanze e dei comuni sono attribuiti:
+a) Cassa Pensioni dei Grigioni 1
+b) Banca Cantonale Grigione 2
 
 2.5.
 
@@ -668,15 +667,10 @@ a) Segretariato del Dipartimento
 b) Ufficio edile
 c) Ufficio dell'energia e dei trasporti
 d) Ufficio tecnico
-8
-
-170.310-A1
 e) Ufficio foreste e pericoli naturali
 f) Ufficio per la caccia e la pesca
 Al Dipartimento costruzioni, trasporti e foreste è attribuito:
-–
-
-Centro di formazione forestale Maienfeld
+– Centro di formazione forestale Maienfeld
 
 2.6.
 
@@ -688,8 +682,14 @@ b) Servizi generali
 c) Segreteria Direzione della Cancelleria
 d) Segreteria del Gran Consiglio
 Alla Cancelleria dello Stato è attribuito:
-–
+– Servizio di vigilanza sulla protezione dei dati
 
-Servizio di vigilanza sulla protezione dei dati
+1
+
+Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali (CSC
+180.100)
+2
+Rettifica informale secondo l'art. 12 cpv. 1 della legge sulle pubblicazioni ufficiali (CSC
+180.100)
 
 9
