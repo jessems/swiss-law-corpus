@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/30144/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/30146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ Art. 4
 
 Registrierung
 a) Datenbank
-Die Hunde werden in der Datenbank ANIS eingetragen.
+Die Hunde werden in der Datenbank AMICUS eingetragen.
 Art. 5
 
 b) Inhalt der Datenbank
@@ -820,7 +820,7 @@ b) einer Umsatzgebühr von 10 Franken für jeden umgesetzten Hund.
 2 Die Höhe der Umsatzgebühr wird aufgrund der Anzahl der Geschäfte, die
 im Gesuch um das Hundehandelspatent angegeben wurde, provisorisch
 festgelegt. Die definitive Festlegung der Höhe des Betrags kann auf der
-Grundlage der in der Datenbank ANIS gespeicherten Daten erfolgen.
+Grundlage der in der Datenbank AMICUS gespeicherten Daten erfolgen.
 3 Die Gemeinden können in ihrem Reglement die Grundgebühren und die
 Umsatzgebühren tiefer ansetzen als in Absatz 1 dieses Artikels vorgesehen.
 4. Erhebung und Hinterziehung
