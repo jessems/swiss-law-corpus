@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "223.1"
 title: "Verordnung über das Handelsregister"
 lang: "de"
-version: "2010-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/223.1/versions/610/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/223.1/versions/981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2239"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Handelsregister
 
-vom 27.04.1998 (Stand 01.01.2010)
+vom 27.04.1998 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -29,7 +29,7 @@ verordnet:
 
 ###### Art. 2 Aufsicht
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft ist kantonale Aufsichtsbehörde über das Handelsregister.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft ist kantonale Aufsichtsbehörde über das Handelsregister. \*
 
 ###### Art. 3 Öffentlichkeit und Einsichtnahme
 
@@ -57,7 +57,7 @@ verordnet:
 
 ###### Art. 7 \* Beschwerde
 
-<sup>1</sup> Gegen Verfügungen des Handelsregisteramtes kann innert 30 Tagen beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>1</sup> Gegen Verfügungen des Handelsregisteramtes kann innert 30 Tagen beim Obergericht Beschwerde erhoben werden.
 
 ###### Art. 8 Güterrechtsregister
 
@@ -77,12 +77,14 @@ Lf. Nr. / Abl. 1129
 |---|---|---|---|---|
 | 27.04.1998 | 30.06.1998 | Erlass | Erstfassung | 1129 |
 | 26.10.2009 | 01.01.2010 | Art. 7 | totalrevidiert | 1128 / 2009, S. 1386 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 27.04.1998 | 30.06.1998 | Erstfassung | 1129 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 | 26.10.2009 | 01.01.2010 | totalrevidiert | 1128 / 2009, S. 1386 |
 
 [^1]: OR (SR 220)
