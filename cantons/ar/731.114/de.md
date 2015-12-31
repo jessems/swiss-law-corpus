@@ -3,153 +3,108 @@ jurisdiction: "AR"
 number: "731.114"
 title: "Verordnung über die Beitragsleistung an die Anpassung oder Aufhebung von Bahnübergängen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/9150/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.114/versions/1024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2532"
-format: "pdf"
+format: "lexwork"
 ---
 
 731.114
 
-Verordnung
-über die Beitragsleistung an die Anpassung
-oder Aufhebung von Bahnübergängen
-vom 4. Dezember 2007 (Stand 1. Januar 2008)
+Verordnung<br>über die Beitragsleistung an die Anpassung oder Aufhebung von Bahnübergängen
+
+vom 04.12.2007 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 28a des Gesetzes vom 30. April 1972 über die Staatsstrassen1),
+
+gestützt auf Art. 28a des Gesetzes vom 30. April 1972 über die Staatsstrassen[^1],
+
 verordnet:
-Art. 1
 
-Anpassung; Begriff
+###### Art. 1 Anpassung; Begriff
 
-1
+<sup>1</sup> Als Anpassung eines bestehenden Bahnüberganges gilt der Ersatz einer der Gefahrensituation nicht angepassten Sicherheitseinrichtung durch eine Sicherheitseinrichtung höheren Rangs, namentlich der Ersatz von Andreaskreuzen durch eine Blinklichtanlage oder der Ersatz einer Blinklichtanlage durch eine Schrankenanlage.
 
-Als Anpassung eines bestehenden Bahnüberganges gilt der Ersatz einer
-der Gefahrensituation nicht angepassten Sicherheitseinrichtung durch eine
-Sicherheitseinrichtung höheren Rangs, namentlich der Ersatz von Andreaskreuzen durch eine Blinklichtanlage oder der Ersatz einer Blinklichtanlage
-durch eine Schrankenanlage.
-2
+<sup>2</sup> Nicht als Anpassung gilt der Ersatz einer der Gefahrensituation angepassten Sicherheitseinrichtung durch eine Sicherheitseinrichtung gleicher Art, namentlich der Ersatz aufgrund von Materialermüdungen, technischer Anpassungen sowie technischer Neuerungen.
 
-Nicht als Anpassung gilt der Ersatz einer der Gefahrensituation angepassten Sicherheitseinrichtung durch eine Sicherheitseinrichtung gleicher Art, namentlich der Ersatz aufgrund von Materialermüdungen, technischer Anpassungen sowie technischer Neuerungen.
-Art. 2
+###### Art. 2 Anrechenbare Kosten
 
-Anrechenbare Kosten
+<sup>1</sup> Als anrechenbare Kosten gelten diejenigen Kosten, welche direkt und unmittelbar mit dem Projekt in Zusammenhang stehen.
 
-1
+<sup>2</sup> Nicht als anrechenbare Kosten gelten insbesondere:
 
-Als anrechenbare Kosten gelten diejenigen Kosten, welche direkt und unmittelbar mit dem Projekt in Zusammenhang stehen.
-2
+- a) die Kosten für Studien und Vorabklärungen;
+- b) die Kosten für Massnahmen, welche für das Vorhaben nicht unbedingt notwendig sind;
+- c) Entschädigungen an Behörden sowie Zinsen für Baukredite;
+- d) die Kosten von Massnahmen, welche im Vergleich zu anderen möglichen Massnahmen unverhältnismässig oder unzweckmässig sind.
 
-Nicht als anrechenbare Kosten gelten insbesondere:
+<sup>3</sup> Um die Unterhaltskosten der angepassten Sicherungsanlage abzugelten, werden die anrechenbaren Kosten um 25 Prozent höher bewertet.
 
-a)
-b)
-c)
-1)
+<sup>4</sup> Wird die Anlage vor Ablauf der Nutzungszeit von 25 Jahren ersetzt oder erneuert oder wird der Bahnübergang vorher aufgehoben, ist die Höherbewertung im Verhältnis der nicht realisierten Nutzungszeit an Kanton und Gemeinden ihrem geleisteten Anteil entsprechend zurückzuerstatten.
 
-die Kosten für Studien und Vorabklärungen;
-die Kosten für Massnahmen, welche für das Vorhaben nicht unbedingt
-notwendig sind;
-Entschädigungen an Behörden sowie Zinsen für Baukredite;
+<sup>5</sup> Das Departement Bau und Volkswirtschaft bestimmt die anrechenbaren Kosten im Einzelfall. \*
 
-bGS 731.11 (heute Art. 86 Abs. 3 des Strassengesetzes; StrG; bGS 731.11))
+###### Art. 3 Unterstützungsbeiträge
 
-1049
+<sup>1</sup> Der Kanton und die Gemeinden der gelegenen Sache leisten Unterstützungsbeiträge an die Eigentümerinnen und Eigentümer von Privatstrassen, denen die Tragung der Sanierungskosten gemäss Art. 26 Abs. 2 des Eisenbahngesetzes[^2] unter Anrechnung der Beiträge von Kanton und Gemeinden teilweise oder gänzlich nicht zumutbar ist.
 
-1
+###### Art. 4 Gesuchseinreichung
 
-731.114
-d)
+<sup>1</sup> Das Beitragsgesuch ist von der Bahnunternehmung zusammen mit dem Sanierungsprojekt, dem Kostenvoranschlag sowie dem Kostenteiler dem Departement Bau und Volkswirtschaft zur Prüfung einzureichen. \*
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Das Departement Bau und Volkswirtschaft prüft das Gesuch unter Einbezug der Standortgemeinde. \*
 
-die Kosten von Massnahmen, welche im Vergleich zu anderen möglichen Massnahmen unverhältnismässig oder unzweckmässig sind.
+<sup>3</sup> Das Gesuch um Beiträge im Sinne von Art. 3 ist von den kostenpflichtigen Drittpersonen zusammen mit den für die Beurteilung der finanziellen Lage notwendigen Unterlagen beim Departement Bau und Volkswirtschaft einzureichen. \*
 
-3
+<sup>4</sup> Das Departement Bau und Volkswirtschaft kann weitere Unterlagen einverlangen. \*
 
-Um die Unterhaltskosten der angepassten Sicherungsanlage abzugelten,
-werden die anrechenbaren Kosten um 25 Prozent höher bewertet.
-4
+###### Art. 5 Entscheid
 
-Wird die Anlage vor Ablauf der Nutzungszeit von 25 Jahren ersetzt oder erneuert oder wird der Bahnübergang vorher aufgehoben, ist die Höherbewertung im Verhältnis der nicht realisierten Nutzungszeit an Kanton und Gemeinden ihrem geleisteten Anteil entsprechend zurückzuerstatten.
-5
+<sup>1</sup> Das Departement Bau und Volkswirtschaft und die Standortgemeinde entscheiden über die Ausrichtung der Beiträge mittels Beitragszusicherung. \*
 
-Das Departement Bau und Umwelt bestimmt die anrechenbaren Kosten im
-Einzelfall.
-Art. 3
+<sup>2</sup> Die Beitragszusicherung verfällt, wenn mit dem Bau des Projektes nicht innerhalb von fünf Jahren nach rechtskräftiger eisenbahnrechtlicher Plangenehmigung begonnen wird.
 
-Unterstützungsbeiträge
+###### Art. 6 Kontrolle
 
-1
+<sup>1</sup> Das Departement Bau und Volkswirtschaft überwacht die Einhaltung der Beitragsbedingungen und prüft die Kostenabrechnung. \*
 
-Der Kanton und die Gemeinden der gelegenen Sache leisten Unterstützungsbeiträge an die Eigentümerinnen und Eigentümer von Privatstrassen,
-denen die Tragung der Sanierungskosten gemäss Art. 26 Abs. 2 des Eisenbahngesetzes1) unter Anrechnung der Beiträge von Kanton und Gemeinden
-teilweise oder gänzlich nicht zumutbar ist.
-Art. 4
+###### Art. 7 Ausrichtung der Beiträge
 
-Gesuchseinreichung
+<sup>1</sup> Nach Prüfung der Schlussabrechnung durch das Departement Bau und Volkswirtschaft werden die Beiträge von Kanton und Gemeinden an die Bahnunternehmung geleistet. \*
 
-1
+###### Art. 8 Inkrafttreten
 
-Das Beitragsgesuch ist von der Bahnunternehmung zusammen mit dem
-Sanierungsprojekt, dem Kostenvoranschlag sowie dem Kostenteiler dem
-Departement Bau und Umwelt zur Prüfung einzureichen.
-2
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
-Das Departement Bau und Umwelt prüft das Gesuch unter Einbezug der
-Standortgemeinde.
-3
+Lf. Nr. / Abl. 1049
 
-Das Gesuch um Beiträge im Sinne von Art. 3 ist von den kostenpflichtigen
-Drittpersonen zusammen mit den für die Beurteilung der finanziellen Lage
-notwendigen Unterlagen beim Departement Bau und Umwelt einzureichen.
-4
+# Änderungstabelle - Nach Beschluss
 
-Das Departement Bau und Umwelt kann weitere Unterlagen einverlangen.
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 04.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1049 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
-Art. 5
+# Änderungstabelle - Nach Artikel
 
-Entscheid
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 04.12.2007 | 01.01.2008 | Erstfassung | 1049 |
+| Art. 2 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-1
-
-Das Departement Bau und Umwelt und die Standortgemeinde entscheiden
-über die Ausrichtung der Beiträge mittels Beitragszusicherung.
-
-1)
-
-2
-
-EBG (SR 742.101)
-
-Ausserrhodische Gesetzessammlung
-
-731.114
-
-2
-
-Die Beitragszusicherung verfällt, wenn mit dem Bau des Projektes nicht innerhalb von fünf Jahren nach rechtskräftiger eisenbahnrechtlicher Plangenehmigung begonnen wird.
-Art. 6
-
-Kontrolle
-
-1
-
-Das Departement Bau und Umwelt überwacht die Einhaltung der Beitragsbedingungen und prüft die Kostenabrechnung.
-Art. 7
-
-Ausrichtung der Beiträge
-
-1
-
-Nach Prüfung der Schlussabrechnung durch das Departement Bau und
-Umwelt werden die Beiträge von Kanton und Gemeinden an die Bahnunternehmung geleistet.
-Art. 8
-1
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2008 in Kraft.
-
-3
+[^1]: bGS 731.11 (heute Art. 86 Abs. 3 des Strassengesetzes; StrG; bGS 731.11))
+[^2]: EBG (SR 742.101)
