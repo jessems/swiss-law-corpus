@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.14"
 title: "Verordnung über die Finanzierung von Pflegeleistungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/9526/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2655"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Finanzierung von Pflegeleistungen
-Vom 22. Februar 2011 (Stand 1. Januar 2014)
-
+Vom 22. Februar 2011 (Stand 1. Januar 2016)
 Der Regierungsrat des Kanton Basel-Landschaft,
 gestützt auf §§ 15c und 17b des Einführungsgesetzes vom 25. März 19961)
 zum Bundesgesetz über die Krankenversicherung (EG KVG),
@@ -25,57 +24,47 @@ beschliesst:
 Anrechenbare Normkosten für Alters- und Pflegeheime
 1
 Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für Pflegeleistungen in Alters- und Pflegeheimen pro Tag:
-a.
-in der Pflegebedarfsstufe 1
-CHF 20.35,
-b.
-in der Pflegebedarfsstufe 2
-CHF 30.55,
+a. * in der Pflegebedarfsstufe 1
+CHF 22.75,
+b. * in der Pflegebedarfsstufe 2
+CHF 34.10,
+*
 c.
 in der Pflegebedarfsstufe 3
-CHF 50.95,
-d.
-in der Pflegebedarfsstufe 4
-CHF 71.30,
-e.
-in der Pflegebedarfsstufe 5
-CHF 91.65,
-f.
-in der Pflegebedarfsstufe 6
-CHF 112.05,
-g.
-in der Pflegebedarfsstufe 7
-CHF 132.40,
-h.
-in der Pflegebedarfsstufe 8
-CHF 152.80,
-i.
-in der Pflegebedarfsstufe 9
-CHF 173.15,
+CHF 56.85,
+d. * in der Pflegebedarfsstufe 4
+CHF 79.60,
+e. * in der Pflegebedarfsstufe 5
+CHF 102.35,
+f. * in der Pflegebedarfsstufe 6
+CHF 125.10,
+g. * in der Pflegebedarfsstufe 7
+CHF 147.85,
+h. * in der Pflegebedarfsstufe 8
+CHF 170.60,
+i. * in der Pflegebedarfsstufe 9
+CHF 193.35,
+*
 j.
 in der Pflegebedarfsstufe 10
-CHF 193.50,
-k.
-in der Pflegebedarfsstufe 11
-CHF 213.90,
-l.
-in der Pflegebedarfsstufe 12
-CHF 234.25.
-§ 1a *
-Anrechenbare Normkosten für ambulante Pflegeleistungen
+CHF 216.10,
+k. * in der Pflegebedarfsstufe 11
+CHF 238.85,
+l. * in der Pflegebedarfsstufe 12
+CHF 261.60.
+§ 1bis *
+Erhöhter Pflegebedarf
 1
-Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen
-pro Stunde:
-a.
-für Massnahmen der Abklärung, Beratung und Koordination CHF 87.80,
-b.
-für Massnahmen der Untersuchung und Behandlung
-CHF 73.40,
-c.
-für Massnahmen der Grundpflege
-CHF 62.60.
-
-1) SGS 362, GS 32.474
+Übersteigt der Pflegebedarf einer Bewohnerin oder eines Bewohners eines
+Alters- und Pflegeheims 241 Minuten pro Tag, wird dieser nach Aufwand mit
+CHF 68.25 pro Stunde abgegolten.
+2
+Die Gemeinde trägt die dadurch entstehenden Kosten, abzüglich des Beitrags
+des Krankenversicherers und der versicherten Person.
+3
+Der Pflegebedarf ist vorgängig durch das Amt für Gesundheit überprüfen zu
+lassen.
+1) GS 32.474, SGS 362
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -85,6 +74,30 @@ GS 37.0396
 
 2
 
+Die Gemeinden können vereinbaren, die dadurch entstehenden Kosten solidarisch zu tragen.
+4
+
+§ 1a *
+Anrechenbare Normkosten für ambulante Pflegeleistungen
+1
+Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen in
+der 1. Stunde: *
+a. * für Massnahmen der Abklärung, Beratung und Koordination CHF 90.80,
+b. * für Massnahmen der Untersuchung und Behandlung
+CHF 85.40,
+c. * für Massnahmen der Grundpflege
+CHF 75.60.
+2
+Die anrechenbaren Normkosten gemäss § 15c EG KVG betragen für ambulante Pflegeleistungen durch Spitex-Organisationen und Pflegefachpersonen
+ab der 2. Stunde: *
+a.
+für Massnahmen der Abklärung, Beratung und Koordination CHF 82.80,
+b.
+für Massnahmen der Untersuchung und Behandlung
+CHF 77.40,
+c.
+für Massnahmen der Grundpflege
+CHF 67.60.
 § 2*
 Kostenanteil der versicherten Person
 1
@@ -166,6 +179,186 @@ totalrevidiert
 
 GS 38.221
 
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. d.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. e.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. f.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. g.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. h.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. i.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. j.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. k.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1 Abs. 1, lit. l.
+
+geändert
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1bis
+
+eingefügt
+
+GS 2015.077
+
+01.12.2015
+
+01.01.2016
+
+§ 1a Abs. 1
+
+geändert
+
+GS 2015.078
+
+01.12.2015
+
+01.01.2016
+
+§ 1a Abs. 1, lit. a.
+
+geändert
+
+GS 2015.078
+
+01.12.2015
+
+01.01.2016
+
+§ 1a Abs. 1, lit. b.
+
+geändert
+
+GS 2015.078
+
+01.12.2015
+
+01.01.2016
+
+§ 1a Abs. 1, lit. c.
+
+geändert
+
+GS 2015.078
+
+01.12.2015
+
+01.01.2016
+
+§ 1a Abs. 2
+
+eingefügt
+
+GS 2015.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0396
@@ -205,6 +398,136 @@ totalrevidiert
 
 GS 38.221
 
+§ 1 Abs. 1, lit. a.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. b.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. c.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. d.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. e.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. f.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. g.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. h.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. i.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. j.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. k.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1 Abs. 1, lit. l.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.077
+
+§ 1bis
+
+01.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.077
+
 § 1a
 
 11.12.2012
@@ -214,6 +537,56 @@ GS 38.221
 eingefügt
 
 GS 37.1211
+
+§ 1a Abs. 1
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.078
+
+§ 1a Abs. 1, lit. a.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.078
+
+§ 1a Abs. 1, lit. b.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.078
+
+§ 1a Abs. 1, lit. c.
+
+01.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.078
+
+§ 1a Abs. 2
+
+01.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.078
 
 §2
 
