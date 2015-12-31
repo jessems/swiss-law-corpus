@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "611"
 title: "Verordnung über den Finanzausgleich"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/51956/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9809"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 611
 Verordnung
 über den Finanzausgleich
 (FAV)
-vom 3. Dezember 2002 (Stand 1. Juli 2014)
+vom 3. Dezember 2002 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 2, 4, 5 Absätze 3 und 4, 9 Absatz 3, 10 Absatz 4, 11 Absatz
@@ -25,15 +25,14 @@ beschliesst:
 § 1*
 
 Zuständigkeit
-Das Justiz- und Sicherheitsdepartement ist zuständiges Departement gemäss Gesetz
-über den Finanzausgleich vom 5. März 20022 (Gesetz).
+Das Finanzdepartement ist zuständiges Departement gemäss Gesetz über den Finanzausgleich vom 5. März 20022 (Gesetz). *
 1
 
 2
 
 Die Lustat Statistik Luzern berechnet die Finanzausgleichsleistungen, insbesondere das
 Ressourcenpotenzial, den Ressourcenausgleich, die Beiträge an den Disparitätenabbau,
-den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen zuhanden des Justiz- und Sicherheitsdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an. *
+den Lastenausgleich und den Pro-Kopf-Beitrag an Gemeindefusionen, zuhanden des Finanzdepartementes. Sie wendet dabei die in den Anhängen 1 bis 5 publizierten statistischen Formeln an. *
 
 § 2
 
@@ -81,7 +80,7 @@ Ressourcenpotenzials benötigten Ertragsquellen. Sind Korrekturen nötig, werden
 nach Rücksprache mit der Gemeinde ausgeführt. *
 3
 
-Das Justiz- und Sicherheitsdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. *
+Das Finanzdepartement erlässt die für die Berechnung des Ressourcenpotenzials notwendigen Weisungen. *
 
 § 4*
 
@@ -283,12 +282,13 @@ Der Fonds nach § 12a des Gesetzes wird nicht verzinst.
 § 11 *
 
 Zuständigkeit
-Gesuche um besondere Beiträge sind beim Justiz- und Sicherheitsdepartement einzureichen und haben alle notwendigen Informationen und Unterlagen zu enthalten.
-1
-
+Gesuche um besondere Beiträge haben alle notwendigen Informationen und Unterlagen zu enthalten und sind einzureichen *
+a. * beim Finanzdepartement für Sonderbeiträge an eine einzelne Gemeinde,
+b. * beim Justiz- und Sicherheitsdepartement für Beiträge an Gemeindefusionen und
+für Beiträge für die Zusammenarbeit von Gemeinden.
 2
-
-Das Justiz- und Sicherheitsdepartement prüft unter Mitwirkung des Finanzdepartementes die Gesuche und unterbreitet sie dem Regierungsrat zum Entscheid.
+Das zuständige Departement prüft die Gesuche unter Mitwirkung des andern Departementes gemäss Absatz 1 und unterbreitet sie dem Regierungsrat zum Entscheid. *
+1
 
 § 12 *
 
@@ -298,16 +298,16 @@ Dauer wirksam und nachhaltig gestärkt werden. In der Regel soll an eine Gemeind
 einmal ein Sonderbeitrag ausgerichtet werden.
 1
 
+Nr. 611
+
+7
+
 § 13 *
 
 Beiträge an Gemeindefusionen
 Gesuchen um Ausrichtung eines Pro-Kopf-Beitrags und um Zusprechung eines Zusatzbeitrags sind insbesondere der Entwurf des Fusionsvertrages sowie ein Finanzplan der
 neuen Gemeinde über einen Zeitraum von vier Jahren beizulegen. Das Justiz- und Sicherheitsdepartement kann weitere Unterlagen einfordern.
 1
-
-Nr. 611
-
-7
 
 § 13a *
 
@@ -355,22 +355,24 @@ i.
 Änderung dieser Verordnung durch den Regierungsrat.
 1
 
+8
+
+Nr. 611
+
 § 15
 1
 2
-3
 
 Interessenvertretung
 Der Verband Luzerner Gemeinden wählt eine Finanzausgleichsdelegation.
 Die Finanzausgleichsdelegation vertritt die Interessen der Gemeinden.
 
+3
+
 Der Verband Luzerner Gemeinden sorgt dafür, dass alle wichtigen Gemeindegruppen,
 insbesondere auch jene, die an den Disparitätenabbau bezahlt, angemessen berücksichtigt werden.
-
-8
 4
 
-Nr. 611
 Der Regierungsrat kann einzelne Gemeinden oder Gemeindegruppen separat anhören.
 
 5a ... *
@@ -402,6 +404,11 @@ angepasst.
 
 Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte
 Gemeinde ein Verlust, wird der bestehende Besitzstand um den Verlust erhöht.
+
+Nr. 611
+
+9
+
 4
 
 Resultiert aus einem Methodenwechsel im Finanzausgleich für eine fusionierte
@@ -411,11 +418,7 @@ Gemeinde ein Gewinn, wird er vom bestehenden Besitzstand abgezogen, soweit der B
 Als Methodenwechsel gelten Änderungen im Finanzausgleichssystem des Kantons, die
 mit Änderungen des Gesetzes oder des zugehörigen Verordnungsrechtes beschlossen
 werden.
-
-Nr. 611
 6
-
-9
 
 Geht eine Gemeinde aus mehr als einer Fusion hervor, werden die Verluste und Gewinne aus Methodenwechseln nach den Absätzen 4 und 5 auf die gemäss § 23 Absatz 2 des
 Gesetzes separat verwaltete Besitzstanddauer jeder Fusion verteilt. Die Verteilung erfolgt für jedes Ausgleichsgefäss im Verhältnis der Beiträge der einzelnen Fusionen zum
@@ -437,10 +440,13 @@ Element
 Erlass
 Ingress
 §1
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 1 Abs. 2
 § 2 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 2
+§ 3 Abs. 3
 § 3 Abs. 3
 §4
 §5
@@ -456,6 +462,10 @@ Titel 4
 § 10
 Titel 4.2
 § 11
+§ 11 Abs. 1
+§ 11 Abs. 1, a.
+§ 11 Abs. 1, b.
+§ 11 Abs. 2
 § 12
 § 13
 § 13a
@@ -479,11 +489,14 @@ Beschlussdatum
 03.12.2002
 23.05.2014
 06.12.2011
+24.11.2015
 23.05.2014
+24.11.2015
 20.11.2007
 07.02.2012
 07.04.2014
 06.12.2011
+24.11.2015
 07.02.2012
 07.02.2012
 07.02.2012
@@ -498,6 +511,10 @@ Beschlussdatum
 23.05.2014
 23.05.2014
 23.05.2014
+24.11.2015
+24.11.2015
+24.11.2015
+24.11.2015
 23.05.2014
 23.05.2014
 23.05.2014
@@ -521,11 +538,14 @@ Inkrafttreten
 01.01.2003
 01.06.2014
 01.01.2012
+01.01.2016
 01.06.2014
+01.01.2016
 01.12.2007
 01.01.2013
 01.07.2014
 01.01.2012
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -540,6 +560,10 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.06.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.06.2014
 01.06.2014
 01.06.2014
@@ -584,6 +608,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -605,11 +636,14 @@ Fundstelle G
 G 2002 558
 G 2014 265
 G 2011 380
+G 2015 341
 G 2014 265
+G 2015 341
 G 2007 380
 G 2012 17
 G 2014 181
 G 2011 380
+G 2015 341
 G 2012 17
 G 2012 17
 G 2012 17
@@ -624,6 +658,10 @@ G 2014 265
 G 2014 265
 G 2014 265
 G 2014 265
+G 2015 341
+G 2015 341
+G 2015 341
+G 2015 341
 G 2014 265
 G 2014 265
 G 2014 265
@@ -689,6 +727,13 @@ Beschlussdatum
 23.05.2014
 23.05.2014
 23.05.2014
+24.11.2015
+24.11.2015
+24.11.2015
+24.11.2015
+24.11.2015
+24.11.2015
+24.11.2015
 
 Inkrafttreten
 01.01.2003
@@ -731,6 +776,13 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.06.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -773,6 +825,13 @@ Titel 4.2
 § 12
 § 13
 § 13a
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 3 Abs. 3
+§ 11 Abs. 1
+§ 11 Abs. 1, a.
+§ 11 Abs. 1, b.
+§ 11 Abs. 2
 
 Änderung
 Erstfassung
@@ -815,6 +874,13 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 G 2002 558
@@ -857,6 +923,13 @@ G 2014 265
 G 2014 265
 G 2014 265
 G 2014 265
+G 2015 341
+G 2015 341
+G 2015 341
+G 2015 341
+G 2015 341
+G 2015 341
+G 2015 341
 
 Nr. 611-A1
 
