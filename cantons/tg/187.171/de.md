@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.171"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.171/versions/982/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.171/versions/1802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18488"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen der Landeskirche zu Gunsten von finanzschwachen Kirchgemeinden
 
-vom 29.06.2009 (Stand 01.01.2011)
+vom 29.06.2009 (Stand 01.01.2016)
 
 # 1. Zweck und Gegenstand
 
@@ -103,7 +103,9 @@ vom 29.06.2009 (Stand 01.01.2011)
 
 ###### § 12 Härtefälle
 
-<sup>1</sup> An unumgängliche ausserordentliche Aufwendungen einer Kirchgemeinde kann der Kirchenrat einmalige oder wiederkehrende Beiträge leisten, sofern die Kirchgemeinde nachweisen kann, dass sie durch diese Aufwendungen unzumutbar belastet wird.
+<sup>1</sup> An unumgängliche regelmässige oder ausserordentliche Aufwendungen einer Kirchgemeinde kann der Kirchenrat einmalige oder wiederkehrende Beiträge leisten, sofern die Kirchgemeinde nachweisen kann, dass sie durch diese Aufwendungen unzumutbar belastet wird. \*
+
+<sup>2</sup> Wo Gemeinden in den zurückliegenden 5 Jahren Härtefallbeiträge erhalten haben, machen sie bei anstehenden personellen Wechseln, deren Lohnsumme finanziell relevant ist, vor der Wiederbesetzung dem Kirchenrat Mitteilung. \*
 
 # 3. Finanzierung
 
@@ -167,5 +169,7 @@ vom 29.06.2009 (Stand 01.01.2011)
 |---|---|---|---|---|
 | Erlass | 29.06.2009 | 29.06.2009 | Erstfassung | 09/2010 |
 | § 3 | 28.06.2010 | 01.01.2011 | geändert | 34/2010 |
+| § 12 Abs. 1 | 24.11.2014 | 01.01.2016 | geändert | 16/2015 |
+| § 12 Abs. 2 | 24.11.2014 | 01.01.2016 | eingefügt | 16/2015 |
 
 [^1]: In Kraft gesetzt auf den 1. Januar 2011.
