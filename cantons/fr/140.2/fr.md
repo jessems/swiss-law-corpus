@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/20123/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -496,7 +496,7 @@ Droit complémentaire
 Art. 34
 1 Les dispositions suivantes de la loi sur les communes sont applicables par
 analogie:
-a) l’article 7bis sur l’utilisation du chiffre de la population ;
+a) l’article 7b sur l’utilisation du chiffre de la population ;
 b) les articles 56 al. 2, 59, 61, 61a et 64 à 66 sur le conseil communal ;
 bbis)les articles 9bis et 38 al. 4 sur la publicité des séances des organes
 délibératifs et des documents y relatifs ;
