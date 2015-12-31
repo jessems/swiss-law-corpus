@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/50244/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 28. August 2013)
+Vom 8. Dezember 2005 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -23,23 +23,15 @@ beschliesst:
 Art. 1
 Grundlage der Verteilung
 1
-Für die Verteilung der Grossratssitze auf die Kreise ist massgebend die schweizerische Wohnbevölkerung der Kreise aufgrund der eidgenössischen Statistik des jährlichen Bevölkerungsstandes, die jeweils im Jahr vor den Kreiswahlen publiziert wird.
-Art. 2
-Verteilungsverfahren
-1
-Die 120 Sitze des Grossen Rates werden auf die Kreise nach folgendem Verfahren
-verteilt:
-a)
-Vorwegverteilung:
-1.
-Die schweizerische Wohnbevölkerung des Kantons wird durch 120 geteilt. Die nächsthöhere ganze Zahl über dem Ergebnis bildet die erste
-Verteilungszahl. Jeder Kreis, dessen Bevölkerung diese Zahl nicht erreicht, erhält einen Sitz; er scheidet für die weitere Verteilung aus.
-2.
-Die schweizerische Wohnbevölkerung der verbleibenden Kreise wird
-durch die Zahl der noch nicht zugeteilten Sitze geteilt. Die nächsthöhere
-ganze Zahl über dem Ergebnis bildet die zweite Verteilungszahl. Jeder
-Kreis, dessen Bevölkerung diese Zahl nicht erreicht, erhält einen Sitz, er
-scheidet für die weitere Verteilung aus.
+Für die Verteilung der Grossratssitze auf die Wahlkreise ist massgebend die
+schweizerische Wohnbevölkerung der Wahlkreise aufgrund der eidgenössischen Statistik des jährlichen Bevölkerungsstandes, die jeweils im Jahr vor den Wahlen publiziert wird. *
+2
+Die Zuordnung der Gemeinden zu den Wahlkreisen ist im Anhang geregelt. *
+3
+Die Zugehörigkeit zum Wahlkreis von sich zusammenschliessenden Gemeinden ist
+in der Fusionsvereinbarung zu regeln. Stehen wichtige Gründe dieser Regelung entgegen oder können sich die Gemeinden nicht einigen, entscheidet die Regierung
+endgültig. Ist mehr als eine Region betroffen, so sind diese vorgängig anzuhören. *
+
 1)
 2)
 
@@ -51,27 +43,35 @@ BR 110.100
 1
 
 170.100
-3.
-b)
-c)
-
-Dieses Verfahren wird wiederholt, bis die verbleibenden Kreise die letzte Verteilungszahl erreichen.
-Hauptverteilung: Jeder verbliebene Kreis erhält so viele Sitze, als die letzte
-Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
-Restverteilung: Die restlichen Sitze werden auf die Kreise mit den grössten
-Restzahlen verteilt. Erreichen mehrere Kreise die gleiche Restzahl, so scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich nach der Teilung
-ihrer Bevölkerungszahl durch die erste Verteilungszahl ergeben. Sind auch die
-Reste gleich, so entscheidet das Los.
-
+Art. 2
+Verteilungsverfahren
+1
+Die 120 Sitze des Grossen Rates werden auf die Wahlkreise nach folgendem Verfahren verteilt: *
+a)
+Vorwegverteilung:
+1. * Die schweizerische Wohnbevölkerung des Kantons wird durch 120 geteilt. Die nächsthöhere ganze Zahl über dem Ergebnis bildet die erste
+Verteilungszahl. Jeder Wahlkreis, dessen Bevölkerung diese Zahl nicht
+erreicht, erhält einen Sitz; er scheidet für die weitere Verteilung aus.
+2. * Die schweizerische Wohnbevölkerung der verbleibenden Wahlkreise
+wird durch die Zahl der noch nicht zugeteilten Sitze geteilt. Die nächsthöhere ganze Zahl über dem Ergebnis bildet die zweite Verteilungszahl.
+Jeder Wahlkreis, dessen Bevölkerung diese Zahl nicht erreicht, erhält
+einen Sitz; er scheidet für die weitere Verteilung aus.
+3. * Dieses Verfahren wird wiederholt, bis die verbleibenden Wahlkreise die
+letzte Verteilungszahl erreichen.
+b) * Hauptverteilung: Jeder verbliebene Wahlkreis erhält so viele Sitze, als die
+letzte Verteilungszahl in seiner Bevölkerungszahl enthalten ist.
+c) * Restverteilung: Die restlichen Sitze werden auf die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen mehrere Wahlkreise die gleiche Restzahl, so
+scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich nach der Teilung ihrer Bevölkerungszahl durch die erste Verteilungszahl ergeben. Sind
+auch die Reste gleich, so entscheidet das Los.
 Art. 3
 Bekanntgabe
 1
-Die Regierung gibt die Zahl der von jedem Kreis zu wählenden Abgeordneten jeweils vor den Kreiswahlen im Kantonsamtsblatt bekannt.
+Die Regierung gibt die Zahl der in jedem Wahlkreis zu wählenden Abgeordneten
+jeweils vor den Wahlen im Kantonsamtsblatt bekannt. *
 Art. 4
 Stellvertreterinnen und Stellvertreter
 1
-Jeder Kreis wählt so viele Stellvertreterinnen und Stellvertreter, als er Abgeordnete
-zu wählen hat, höchstens jedoch zehn.
+Jeder Wahlkreis wählt so viele Stellvertreterinnen und Stellvertreter, als er Abgeordnete zu wählen hat, höchstens jedoch zehn. *
 Art. 5
 Wahlbeschwerden
 1
@@ -84,6 +84,10 @@ Entscheidung vor.
 3
 Den beanstandeten Abgeordneten ist der Einsitz bis zur Erledigung der Beschwerdeangelegenheiten durch den Grossen Rat gestattet. Bei der Behandlung haben sie in
 Ausstand zu treten.
+
+2
+
+170.100
 Art. 6
 Sessionen
 1
@@ -94,14 +98,6 @@ Art. 7 *
 Beginn der Amtsdauer
 1
 Die Amtsdauer beginnt jeweils am ersten Tag der Augustsession nach den Neuwah len.
-
-1)
-
-2
-
-BR 170.140
-
-170.100
 Art. 8
 Konstituierende Sitzung
 1
@@ -136,7 +132,15 @@ a)
 seine berufliche Tätigkeit;
 b)
 seine Tätigkeit in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts;
+1)
+
+BR 170.140
+
+3
+
+170.100
 c)
+
 dauernde Leitungs- und Beratungsfunktionen für bündnerische, schweizerische und internationale Interessengruppen.
 2
 Die Änderungen werden zu Beginn jedes Amtsjahres durch das Ratssekretariat erhoben. Das Register über die Tätigkeiten der Grossratsmitglieder ist öffentlich.
@@ -145,9 +149,6 @@ Amtsgeheimnis
 1
 Die Mitglieder des Grossen Rates sind in amtlichen Angelegenheiten, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim sind, zur Verschwiegenheit verpflichtet.
 
-3
-
-170.100
 2. Organisation
 2.1. PRÄSIDIUM
 Art. 13
@@ -178,6 +179,10 @@ Stellvertreterinnen oder Stellvertreter.
 2
 Die Kanzleidirektorin oder der Kanzleidirektor und die Leiterin oder der Leiter des
 Ratssekretariates nehmen an den Sitzungen mit beratenden Stimmen teil.
+
+4
+
+170.100
 Art. 15
 Stellung
 1
@@ -191,9 +196,6 @@ Fünf oder mehr Mitglieder des Grossen Rates können sich zu einer Fraktion zusa
 2
 Die Fraktionen beraten die Geschäfte der Session vor.
 
-4
-
-170.100
 2.4. KOMMISSIONEN
 Art. 17
 Tätigkeit im Allgemeinen
@@ -226,6 +228,10 @@ Der Grosse Rat kann für die Vorberatung von Geschäften nichtständige Kommissi
 ständigen Kommission fällt oder um eine ausgewogene Auslastung der ständigen
 Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich
 selber.
+
+5
+
+170.100
 Art. 20
 Parlamentarische Untersuchungskommission
 1
@@ -233,10 +239,6 @@ Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Justizverwaltun
 2
 Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem Grossen Rat Bericht und
 stellt Antrag.
-
-5
-
-170.100
 Art. 21
 Geschäftsverkehr zwischen Kommissionen
 1
@@ -268,6 +270,9 @@ Die Höhe der Taggelder und Spesenentschädigungen für die Präsidentin oder de
 Präsidenten und die Mitglieder sowie der jeweilige Beitrag an die Kosten der Fraktionen für die Sekretariatsarbeiten und die Vorbereitung der Ratsgeschäfte wird
 durch Verordnung des Grossen Rates festgesetzt.
 
+6
+
+170.100
 3. Informationsrechte und Amtsgeheimnis
 3.1. RATSMITGLIEDER
 Art. 26
@@ -277,12 +282,7 @@ Die Ratsmitglieder haben gegenüber der Verwaltung im Rahmen ihrer parlamentaris
 2
 Sie können in die Unterlagen zu den Ratsgeschäften Einsicht nehmen, soweit diese
 nicht dem Amtsgeheimnis unterliegen.
-
-6
-
-170.100
 3
-
 Wird die Auskunft oder die Akteneinsicht ganz oder teilweise verweigert, entscheidet die Präsidentenkonferenz nach mündlicher Anhörung des Ratsmitgliedes und der
 Regierung.
 
@@ -303,9 +303,7 @@ Art. 28
 1
 Die Kommissionen können im Rahmen ihres Auftrages überdies:
 a)
-im Einverständnis mit der zuständigen Departementsvorsteherin oder dem
-zuständigen Departementsvorsteher Sachbearbeitende der Verwaltung zum
-Geschäft befragen;
+im Einverständnis mit der zuständigen Departementsvorsteherin oder dem zuständigen Departementsvorsteher Sachbearbeitende der Verwaltung zum Geschäft befragen;
 b)
 Besichtigungen vornehmen;
 c)
@@ -320,7 +318,11 @@ Geschäftsprüfungskommission
 1
 Der Geschäftsprüfungskommission stehen alle Informationsrechte zu, welche sie
 zur Erfüllung der ihr übertragenen Aufgaben benötigt.
+7
+
+170.100
 2
+
 Die Informationsrechte bestehen gegenüber allen kantonalen Verwaltungsstellen
 und öffentlich-rechtlichen Institutionen des Kantons, soweit sie der Oberaufsicht des
 Kantons unterstehen.
@@ -329,10 +331,6 @@ Bei den übrigen Institutionen beschränken sich die Informationsrechte auf diej
 4
 Im Bereich der Justiz ist die Aufsicht der Geschäftsprüfungskommission auf die finanziellen Aspekte beschränkt. In diesem Bereich verfügt die Geschäftsprüfungskommission über die gleichen besonderen Informationsrechte wie die Kommission
 für Justiz und Sicherheit. *
-
-7
-
-170.100
 Art. 30
 2. Prüfungsunterlagen und Akteneinsichtsrecht
 1
@@ -356,6 +354,10 @@ Art. 32
 Die Geschäftsprüfungskommission ist befugt, in der Regel nach vorgängiger Orientierung der zuständigen Departementsvorsteherin oder des zuständigen Departementsvorstehers Inspektionen und Besichtigungen in der Staatsverwaltung, bei den
 öffentlichen Unternehmen und bei den Institutionen, welchen der Kanton öffentliche
 Aufgaben überträgt oder erhebliche finanzielle Zuwendungen erbringt, vorzunehmen.
+
+8
+
+170.100
 Art. 33
 5. Befragungen
 1
@@ -367,10 +369,6 @@ vorgesetzten Person geschehen.
 2
 Aus den wahrheitsgetreuen Äusserungen dürfen den Befragten keinerlei Nachteile
 erwachsen.
-
-8
-
-170.100
 Art. 34
 Kommission für Justiz und Sicherheit; besondere Informationsrechte
 1
@@ -414,7 +412,6 @@ Augenscheine vornehmen.
 2
 Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen
 der Zivilprozessordnung1).
-
 1)
 
 BR 320.000
@@ -712,8 +709,7 @@ oder eine Verordnung vorsieht. Er kann sie auch teilweise genehmigen oder die Ge
 Art. 66
 Stellungnahme
 1
-In einer eigenen Erklärung kann der Grosse Rat zu Berichten der Regierung
-gemäss Artikel 65 in einer allgemeinen Würdigung und zu einzelnen Teilen Stellung
+In einer eigenen Erklärung kann der Grosse Rat zu Berichten der Regierung gemäss Artikel 65 in einer allgemeinen Würdigung und zu einzelnen Teilen Stellung
 nehmen.
 2
 Der Grosse Rat nimmt von solchen Berichten zustimmend, ablehnend, in Form einer Erklärung oder ohne Stellungnahme Kenntnis.
@@ -764,8 +760,8 @@ Art. 72
 Aufhebung und Änderung bisherigen Rechts *
 1
 Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Vertretung der
-Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni 19721) aufgehoben.
-2 2)
+Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni 19722) aufgehoben.
+2 3)
 *
 Art. 73
 Referendum und In-Kraft-Treten
@@ -777,8 +773,8 @@ Dieses Gesetz tritt unter Vorbehalt des nachstehenden Absatzes 3 am 1. August
 3
 Artikel 71 tritt am 1. Juni 2006 in Kraft.
 
-1)
 2)
+3)
 
 AGS 1972, 141 und AGS 1995, 3426
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -810,6 +806,18 @@ Beschluss
 18.04.2012
 18.04.2012
 23.04.2013
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 18
 
@@ -835,6 +843,18 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 28.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -858,6 +878,18 @@ Art. 18 Abs. 4
 Art. 72
 Art. 72 Abs. 2
 Art. 44a
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a), 1.
+Art. 2 Abs. 1, a), 2.
+Art. 2 Abs. 1, a), 3.
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, c)
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Anhang 1
 
 Änderung
 Erstfassung
@@ -881,18 +913,52 @@ geändert
 Titel geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2006, 4571
 2006, 3309
 2006, 3309
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 170.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a), 1.
+Art. 2 Abs. 1, a), 2.
+Art. 2 Abs. 1, a), 3.
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, c)
+Art. 3 Abs. 1
+Art. 4 Abs. 1
 Art. 7
 Art. 10 Abs. 1
 Art. 10 Abs. 2
@@ -913,9 +979,21 @@ Art. 63
 Art. 64
 Art. 72
 Art. 72 Abs. 2
+Anhang 1
 
 Beschluss
 08.12.2005
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 18.04.2012
 18.04.2012
 18.04.2012
@@ -936,9 +1014,21 @@ Beschluss
 17.10.2006
 18.04.2012
 18.04.2012
+13.01.2015
 
 Inkrafttreten
 01.08.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.08.2012
 01.08.2012
 01.08.2012
@@ -959,9 +1049,21 @@ Inkrafttreten
 01.05.2007
 01.08.2012
 01.08.2012
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -981,12 +1083,126 @@ eingefügt
 totalrevidiert
 Titel geändert
 Titel geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 4571
 2006, 3309
 2006, 3309
--
+2015-005
 
 19
+
+170.100-A1
+
+Anhang 1: Art. 1 Abs. 2
+(Stand 1. Januar 2016)
+Die Gemeinden sind wie folgt den Wahlkreisen zugeordnet:
+Wahlkreis
+Alvaschein
+Avers
+Belfort
+Bergün
+Bregaglia
+Brusio
+Calanca
+Chur
+Churwalden
+Davos
+Disentis
+Domleschg
+Fünf Dörfer
+Ilanz
+Jenaz
+Klosters
+Küblis
+Lumnezia/Lugnez
+Luzein
+Maienfeld
+Mesocco
+Oberengadin
+
+Poschiavo
+Ramosch
+Rhäzüns
+Rheinwald
+
+Gemeinden
+Albula/Alvra, Mutten, Vaz/Obervaz
+Avers
+Lantsch/Lenz, Schmitten
+Bergün/Bravuogn, Filisur
+Bregaglia
+Brusio
+Buseno, Calanca, Castaneda, Rossa, Sta.
+Maria i.C.
+Chur
+Churwalden, Tschiertschen-Praden
+Davos
+Breil/Brigels, Disentis/Mustér, Medel
+(Lucmagn), Sumvitg, Trun, Tujetsch
+Domleschg, Fürstenau, Rothenbrunnen,
+Scharans, Sils i.D.
+Haldenstein, Landquart, Trimmis, Untervaz, Zizers
+Falera, Ilanz/Glion, Laax, Obersaxen
+Mundaun, Sagogn, Schluein
+Fideris, Furna, Jenaz
+Klosters-Serneus
+Conters i.P., Küblis
+Lumnezia, Vals
+Luzein
+Fläsch, Jenins, Maienfeld, Malans
+Lostallo, Mesocco, Soazza
+Bever, Celerina/Schlarigna, Madulain,
+Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, S-chanf, Sils i.E./Segl,
+Silvaplana, Zuoz
+Poschiavo
+Samnaun, Valsot
+Bonaduz, Domat/Ems, Rhäzüns
+Hinterrhein, Nufenen, Splügen, Sufers
+1
+
+170.100-A1
+Roveredo
+Ruis
+Safien
+Schams
+Schanfigg
+Schiers
+Seewis
+Suot Tasna
+Sur Tasna
+Surses
+Thusis
+Trins
+Val Müstair
+
+2
+
+Cama, Grono, Leggia, Roveredo, San
+Vittore, Verdabbio
+Andiast, Waltensburg/Vuorz
+Safiental
+Andeer, Casti-Wergenstein, Donat,
+Ferrera, Lohn, Mathon, Rongellen, ZillisReischen
+Arosa, Maladers
+Grüsch, Schiers
+Seewis
+Scuol
+Zernez
+Surses
+Cazis, Flerden, Masein, Thusis, Tschappina, Urmein
+Felsberg, Flims, Tamins, Trin
+Val Müstair
