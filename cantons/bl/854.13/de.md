@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "854.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/14145/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/14148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3408"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 über die Pflegeheimliste
-Vom 5. Dezember 1995 (Stand 1. Oktober 2013)
-
-Der Regierungsrat, gestützt auf § 2 Absatz 3 des Spitalgesetzes vom 24. Juni
-19761) beschliesst:
+Vom 5. Dezember 1995 (Stand 1. Januar 2016)
+Der Regierungsrat,
+gestützt auf § 2 Absatz 3 des Spitalgesetzes vom 24. Juni 19761),
+beschliesst:
 § 1
 1
 Die Pflegeheimliste wird in Ausführung von Art. 39 Absatz 3 des Bundesgesetzes vom 18. März 19942) über die Krankenversicherung (KVG) erstellt.
@@ -80,6 +80,26 @@ totalrevidiert
 
 GS 34.1349
 
+15.03.2016
+
+01.01.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.008
+
+15.03.2016
+
+01.01.2016
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2016.008
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
@@ -119,141 +139,380 @@ totalrevidiert
 
 GS 34.1349
 
+Anhang 1
+
+15.03.2016
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2016.008
+
+Anhang 2
+
+15.03.2016
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2016.008
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
 
 1
 
-Anhang zu SGS 854.13, Stand 01.01.2014
+Anhang zu SGS 854.13, Stand 01.01.2016
 
 Anhang I1
+
 Institution
+
 Ort
-Alterszentrum Im Brüel
+
+bewilligte
+Betten
+
+davon Demenzbetten
+
+Alterszentrum «Im Brüel»
+
 Aesch
-Alterszentrum Am Bachgraben
+
+126
+
+24
+
+Alterszentrum Am Bachgraben2
+
 Allschwil
+
+290
+
+136
+
+Adullam-Stiftung Basel
+
+Basel
+
+15
+
 Stiftung Landruhe
+
 Arlesheim
+
+30
+
 Stiftung Obesunne
+
 Arlesheim
-Langmatten und Schlossacker - Zentrum für W oh- Binningen
-nen und Pflege
-Verein Pflegewohnungen
+
+117
+
+Stiftung Alters- und Pflegeheime Binningen /
+Langmatten - Zentrum für Wohnen und Pflege
+
 Binningen
-Alterszentrum
+
+103
+
+Stiftung Alters- und Pflegeheime Binningen /
+Binningen
+Schlossacker - Zentrum für Wohnen und Pflege
+
+72
+
+24
+
+Verein Pflegewohnungen
+
+Binningen
+
+35
+
+29
+
+Alterszentrum Birsfelden
+
 Birsfelden
-W ohn- und Pflegeheim am W eiher
+
+170
+
+26
+
+Wohn- und Pflegeheim am Weiher
+
 Bubendorf
-Stiftung Eben-Ezer, begleitet W ohnen im Alter
+
+21
+
+Stiftung Eben-Ezer, begleitet wohnen im Alter
+
 Frenkendorf
-APH Schönthal
+
+64
+
+13
+
+Seniorenzentrum Schönthal4
+
 Füllinsdorf
-Altersheimstiftung Bürgergemeinde
+
+95
+
+26
+
+Altersheimstiftung Bürgergemeinde Gelterkinden «zum Eibach»
+
 Gelterkinden
-Seniorenzentrum Rosengarten
+
+84
+
+Rosengarten, Seniorenzentrum Laufental
+
 Laufen
-Seniorenzentrum Rosengarten, Zentrum Passwang Laufen/Breitenbach
-APH Homburg
+
+130
+
+35
+
+Zentrum Passwang
+
+Laufen/ Breitenbach
+
+30
+
+10
+
+Alters- und Pflegeheim Homburg
+
 Läufelfingen
+
+54
+
+8
+
 Pflegezentrum Brunnmatt
+
 Liestal
-APH Frenkenbündten
+
+70
+
+15
+
+Leben, Wohnen und Betreuung im Alter,
+Frenkenbündten
+
 Liestal
-APH Hofmatt
+
+139
+
+24
+
+Tertianum AG5
+
+Liestal
+
+40
+
+Stiftung Hofmatt
+
 Münchenstein
-APH Zum Park
+
+165
+
+74
+
+Alters- und Pflegeheim Zum Park6
+
 Muttenz
-APH Käppeli
+
+138
+
+19
+
+Alters- und Pflegeheim Käppeli
+
 Muttenz
-SPITEX Muttenz Pflegewohnungen Birshöhe und
+
+67
+
+18
+
+Pflegewohnungen Birshöhe und Seminarstrasse, SPITEX Muttenz
+
 Muttenz
-Seminarstrasse
-Gritt Seniorenzentrum W aldenburgertal
+
+23
+
+4
+
+Gritt Seniorenzentrum Waldenburgertal
+
 Niederdorf
-DREILINDEN, Leben und Wohnen im Alter
+
+140
+
+22
+
 Oberwil
-Zentrum Ergolz
+
+176
+
+28
+
+Zentrum Ergolz8
+
 Ormalingen
-APH Madle
+
+107
+
+35
+
+Alters- und Pflegeheim Madle
+
 Pratteln
-Naegelin-Stiftung
+
+115
+
+14
+
+Alters- und Pflegeheim Naegelin-Stiftung9
+
 Pratteln
-APH Moosmatt
-Reigoldswil
-Seniorenzentrum Aumatt
-Reinach
-Mülimatt Sissach, Zentrum für Pflege und Betreuung Sissach
-Stiftung Blumenrain
-Therwil
-APH Jakobushaus
-Thürnen
-Total
+
+59
+
+9
+
+3
+
+DREILINDEN, Leben und Wohnen im Alter
+
 1
 2
+3
+4
+5
+6
+7
+8
+9
 
-Fassung vom 15. Oktober 2013 (GS 38.262), rückwirkend in Kraft seit 1. Oktober 2013.
-Anzahl betriebene Betten Stand Mai 2013
+7
+
+Fassung vom 15. März 2016 (GS 2016.008), rückwirkend in Kraft seit 1. Januar 2016.
+200 Betten in Betrieb.
+Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
+Nach Umbau Ende 2016.
+Nimmt Betrieb 2018 auf.
+Umbau ca. Juni 2016 beendet.
+Theoretisch weitere 40 Betten als Demenzbetten nutzbar.
+105 Betten davon 45 Demenzbetten in Betrieb.
+Zwei Betten davon sind Entlastungs- und Ferienbetten.
+
+24
 
 2
 
-Anhang zu SGS 854.13, Stand 01.01.2014
+Anhang zu SGS 854.13, Stand 01.01.2016
+
+Senevita AG
+
+Pratteln
+
+48
+
+Alters- und Pflegeheim Moosmatt
+
+Reigoldswil
+
+67
+
+10
+
+Seniorenzentrum Aumatt
+
+Reinach
+
+169
+
+29
+
+Mülimatt Sissach, Zentrum für Pflege und Betreuung1
+
+Sissach
+
+145
+
+24
+
+Stiftung Blumenrain
+
+Therwil
+
+133
+
+21
+
+Alters- und Pflegeheim Jakobushaus
+
+Thürnen
+
+57
+
+13
+
+3294
+
+714
+
+Total
+
+1
+
+142 Betten in Betrieb.
+
+1
+
+Anhang zu SGS 854.13, Stand 01.01.2016
 
 Anhang II1
-Betten2
-121
-200
-30
-93
-102
-
 Kliniken und Spitäler
-Hospiz im Park
-Kantonsspital Baselland
-Psychiatrie Baselland
-Total
 
 Ort
-Arlesheim
-Bruderholz, Laufen,
-Liestal
+
+bewilligte Betten
+
+Psychiatrie Baselland
+
 Liestal
 
-39
-170
+24
+
+Kantonsspital Baselland
+
+Bruderholz, Laufen, Liestal
+
 20
-64
-85
-76
-77
-30
-53
-68
-139
-124
-112
-67
-23
-105
-148
-107
-115
-57
-67
-169
-142
-139
-58
-2800
+
+Arlesheim
+
+3
+
+Hospiz im Park
+
+2
+
+Total
+
 1
 2
 
-Fassung vom 15. Oktober 2013 (GS 38.262), rückwirkend in Kraft seit 1. Oktober 2013.
-Anzahl betriebene Betten Stand Mai 2013
+Fassung vom 15. März 2016 (GS 2016.008), rückwirkend in Kraft seit 1. Januar 2016.
+Zwei Betten in Betrieb.
 
-Betten2
-3
-50
-43
-96
+47
