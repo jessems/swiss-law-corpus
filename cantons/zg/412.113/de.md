@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1458/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1473/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Promotion an den öffentlichen Schulen \*
 
-Vom 5. Juni 1982 (Stand 1. August 2015)
+Vom 5. Juni 1982 (Stand 1. Januar 2016)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -343,7 +343,8 @@ als Normbereich definiert.
 <sup>2</sup> Für den Zuweisungsentscheid sind folgende Kriterien massgebend:
 
 - a) Besuch des Niveaus A in den Niveaufächern;
-- b) die Leistungen in den Fächern, welche die Erfahrungsnote bilden und der Verlauf der Entwicklung des Schülers im ersten Semester des Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
+- b) \* die Leistungen in den Fächern, welche die Erfahrungsnote bilden. Für den Eintritt ins Kurzzeitgymnasium gilt bei der Erfahrungsnote ein Orientierungswert von 5.2, für den Eintritt in die Fach- und die Wirtschaftsmittelschule gilt ein Orientierungswert von 5.0;
+- b1) \* der Verlauf der Entwicklung des Schülers im ersten Semester des Schuljahres, an dessen Ende ein Übertritt in eine kantonale Mittelschule beabsichtigt ist;
 - c) die Lern-, Sozial- und Selbstkompetenzen des Schülers;
 - d) die Neigungen und Interessen des Schülers.
 
@@ -354,6 +355,8 @@ als Normbereich definiert.
 <sup>1</sup> Voraussetzung für die Berechnung der Erfahrungsnote ist der Besuch des Niveaus A in den Niveaufächern. \*
 
 <sup>2</sup> Die Erfahrungsnote wird mit den Zeugnisnoten wie folgt berechnet: Die Summe aus Deutsch plus Französisch plus Englisch plus Arithmetik/Algebra plus Geometrie plus Durchschnitt aus Welt- und Umweltkunde und Naturlehre wird durch sechs geteilt. \*
+
+<sup>3</sup> Die Erfahrungsnote ist auszuweisen. \*
 
 ###### § 28a \* …
 
@@ -401,6 +404,12 @@ als Normbereich definiert.
 
 <sup>2</sup> Bei Bedarf kann die Klassenlehrperson der 1. Klasse der kantonalen Mittelschule ein Einzelgespräch mit der Lehrperson der 2. und 3. Sekundarklasse führen.
 
+###### § 30b <sup>bis</sup> \* Standardaufgaben
+
+<sup>1</sup> Den Lehrpersonen stehen im Sinne einer Hilfestellung Standardaufgaben zur Überprüfung der Lernziele und der eigenen Notengebung zur Verfügung.
+
+<sup>2</sup> Ergebnisse der Standardaufgaben dürfen nicht zur Berechnung der Zeugnisnoten verwendet werden.
+
 ###### § 30c \* Rechtsmittel
 
 <sup>1</sup> Das Rechtsmittelverfahren richtet sich nach den Bestimmungen des Schulgesetzes[^5] und des Verwaltungsrechtspflegegesetzes[^6] .
@@ -424,6 +433,8 @@ als Normbereich definiert.
 <sup>4</sup> … \*
 
 <sup>5</sup> Die im Zusammenhang mit dem Projekt «Sek I plus: Neugestaltung 9. Schuljahr» eingefügten Bestimmungen in den §§ 7 Abs. 4, 22 Abs. 1c, 22 Abs. 3 Bst. f, 22 Abs. 4 und 22a sind bis zum Schuljahr 2021/22 umzusetzen. Ab dem Schuljahr 2015/16 können diese Bestimmungen angewendet werden. Sie gelten spätestens für die Schüler der 3. Klassen der Sekundarstufe I im Schuljahr 2021/22. \*
+
+<sup>6</sup> Die Ausführungen zum Orientierungswert im Zusammenhang mit dem Übertrittsverfahren gelten erstmals für die Schülerinnen und Schüler der 2. Klassen im Schuljahr 2015/16 für die Übertritte am Ende der 3. Klasse ans Kurzzeitgymnasium, an die Fachmittelschule und an die Wirtschaftsmittelschule. Für die Schülerinnen und Schüler der 1. Klassen im Schuljahr 2015/16 gelten sie erstmals für den Übertritt am Ende der 2. Klasse ans Kurzzeitgymnasium. \*
 
 GS 22, 291
 
@@ -590,6 +601,11 @@ GS 22, 291
 | 01.08.2015 | 01.08.2015 | § 32 Abs. 3 | aufgehoben | GS 2015/036 |
 | 01.08.2015 | 01.08.2015 | § 32 Abs. 4 | aufgehoben | GS 2015/036 |
 | 01.08.2015 | 01.08.2015 | § 32 Abs. 5 | eingefügt | GS 2015/036 |
+| 02.09.2015 | 01.01.2016 | § 27f Abs. 2, b) | geändert | GS 2015/048 |
+| 02.09.2015 | 01.01.2016 | § 27f Abs. 2, b1) | eingefügt | GS 2015/048 |
+| 02.09.2015 | 01.01.2016 | § 28 Abs. 3 | eingefügt | GS 2015/048 |
+| 02.09.2015 | 01.01.2016 | § 30b <sup>bis</sup> | eingefügt | GS 2015/048 |
+| 02.09.2015 | 01.01.2016 | § 32 Abs. 6 | eingefügt | GS 2015/048 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -719,9 +735,12 @@ GS 22, 291
 | § 27d | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 27e | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 27f | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
+| § 27f Abs. 2, b) | 02.09.2015 | 01.01.2016 | geändert | GS 2015/048 |
+| § 27f Abs. 2, b1) | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
 | § 28 | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
 | § 28 Abs. 1 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 28 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 28 Abs. 3 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
 | § 28a | 28.02.2011 | 01.08.2011 | eingefügt | GS 31, 83 |
 | § 28a | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 28b | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
@@ -746,6 +765,7 @@ GS 22, 291
 | § 30 Abs. 5 | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 30a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 30b | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
+| § 30b <sup>bis</sup> | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
 | § 30c | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 32 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
 | § 32 Abs. 1 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
@@ -754,6 +774,7 @@ GS 22, 291
 | § 32 Abs. 4 | 14.01.2009 | 01.02.2009 | eingefügt | GS 30, 265 |
 | § 32 Abs. 4 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
 | § 32 Abs. 5 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
+| § 32 Abs. 6 | 02.09.2015 | 01.01.2016 | eingefügt | GS 2015/048 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
