@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.111"
 title: "Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81988/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/81992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16635"
 format: "pdf-layout"
 ---
@@ -35,11 +35,11 @@ Der Erziehungsrat erlässt die für den Vollzug der Bundesgesetzgebung über Tur
 
 <sup>3</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionsmitglieder.
 
-###### § 4
+###### § 4[^4]
 
-Die kantonale Finanzverwaltung schliesst die für die Durchführung von «Jugend und Sport» bundesrechtlich vorgeschriebene Haftpflichtversicherung ab.
+Das Amt für Finanzen schliesst die für die Durchführung von «Jugend und Sport» bundesrechtlich vorgeschriebene Haftpflichtversicherung ab.
 
-###### § 5[^4]
+###### § 5[^5]
 
 Lagerung, Wartung und Versand des „Jugend und Sport“-Materials besorgt die Retablierungsstelle für Angehörige der Armee und des Zivilschutzes (AdA/AdZS). Sie kontrolliert auch den Rückschub.
 
@@ -47,13 +47,14 @@ Lagerung, Wartung und Versand des „Jugend und Sport“-Materials besorgt die R
 
 <sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^5]
+<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^6]
 
-<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen, insbesondere der Regierungsratsbeschluss vom 18. Horner 1953 über die Durchführung des freiwilligen turnsportlichen Vorunterrichts im Kanton Schwyz,[^6] werden aufgehoben.
+<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen, insbesondere der Regierungsratsbeschluss vom 18. Horner 1953 über die Durchführung des freiwilligen turnsportlichen Vorunterrichts im Kanton Schwyz,[^7] werden aufgehoben.
 
-[^1]: GS 16-689 mit Änderung vom 17. Juni 2008 (GS 22-16).
+[^1]: GS 16-689 mit Änderung vom 17. Juni 2008 (GS 22-16) und vom 9. Dezember 2015 (FHV, GS 24-60i).
 [^2]: Fassung vom 17. Juni 2008.
 [^3]: Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
-[^4]: Fassung vom 17. Juni 2008.
-[^5]: 28. November 1975. Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1328) in Kraft getreten.
-[^6]: GS 13-452.
+[^4]: Fassung vom 9. Dezember 2015.
+[^5]: Fassung vom 17. Juni 2008.
+[^6]: 28. November 1975; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1328) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+[^7]: GS 13-452.
