@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)"
 lang: "fr"
-version: "2014-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20141002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20141002-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20012
 Instrument de ratification déposé par la suisse le 12 avril 2002
 Entrée en vigueur le 1er juin 2002
 
-(Etat le 2 octobre 2014)
+(Etat le 1er janvier 2016)
 
 La République d’Islande,
 la Principauté de Liechtenstein,
@@ -1096,8 +1096,10 @@ sentences arbitrales sont régis par les dispositions de l’annexe T.
 
 AELE. Conv.
 
-Chapitre XVIII Dispositions générales
+Chapitre XVIII
 Art. 49
+
+Dispositions générales
 
 Obligations découlant d’autres accords internationaux
 
@@ -1360,8 +1362,8 @@ Régimes douaniers
 
 Annexe B
 
-Relative à l’assistance administrative mutuelle
-en matière douanière
+Relative à l’assistance administrative mutuelle en
+matière douanière
 Art. 1
 
 Définitions
@@ -1951,8 +1953,8 @@ L 8 du 11.1.1989, p. 9–10).
 Décision 89/374/CEE de la Commission du 2 juin 1989 concernant l’organisation d’une expérimentation temporaire conformément à la directive
 66/402/CEE du Conseil concernant la commercialisation des semences de
 céréales, en vue de fixer les conditions auxquelles doivent satisfaire les
-cultures et les semences d’hybrides de seigle (JO L 166 du 16.6.1989,
-p. 66–67), modifiée en dernier lieu par la décision 92/520/CEE (JO L 325 du
+cultures et les semences d’hybrides de seigle (JO L 166 du 16.6.1989, p. 66–
+67), modifiée en dernier lieu par la décision 92/520/CEE (JO L 325 du
 11.11.1992, p. 25).
 
 –
@@ -2742,8 +2744,8 @@ de recommander au Conseil les modifications des appendices.
 Régimes douaniers
 
 Annexe F – Appendice 1
-Dispositions réglementaires applicables dans les Etats de l’AELE parties
-à l’Accord EEE
+Dispositions réglementaires applicables dans les Etats de l’AELE parties à
+l’Accord EEE
 Dispositions réglementaires nationales adoptées en application des actes de la CE
 suivants, tels qu’ils sont incorporés dans l’Accord EEE:
 Règlement (CEE) no 2092/91 du Conseil du 24 juin 1991 concernant le mode de
@@ -2815,8 +2817,8 @@ AELE. Conv.
 Annexe H
 
 Procédure de notification relative aux projets de
-réglementations techniques et des règles relatives
-aux services de la société de l’information
+réglementations techniques et des règles relatives aux services
+de la société de l’information
 (art. 14 de la Convention)
 Art. 1
 Au sens de la présente directive, on entend par:
@@ -3271,7 +3273,7 @@ qu’un accord soit trouvé au sein du comité.
 39
 
 Tel que modifié par la décision no 1/2007 du comité institué par l’annexe I
-(23 avril 2007).
+(23 avr. 2007).
 http://www.efta.int/mra/recognised-cabs
 
 63
@@ -3578,8 +3580,8 @@ Le Gouvernement du Liechtenstein
 Ministère des Transports et de la Communication
 Office fédéral de la communication (OFCOM)
 
-8. Appareils et systèmes de protection destinés à être utilisés
-en atmosphères explosibles
+8. Appareils et systèmes de protection destinés à être utilisés en
+atmosphères explosibles
 Etats AELE parties à l’EEE
 Islande:
 Liechtenstein:
@@ -3604,12 +3606,10 @@ Ministère des Transports et de la Communication
 Le Gouvernement du Liechtenstein
 Ministère de Justice et Police
 Ministère des Transports et de la Communication
-(pour les aspects CEM des équipements terminaux
-de télé- et de radiocommunication)
+(pour les aspects CEM des équipements terminaux de téléet de radiocommunication)
 Office fédéral de l’énergie (OFEN)
 Office fédéral de la communication (OFCOM)
-(pour les aspects CEM des équipements terminaux
-de télé- et de radiocommunication)
+(pour les aspects CEM des équipements terminaux de téléet de radiocommunication)
 
 69
 
@@ -3701,7 +3701,8 @@ Etudes environnementales sur tous les produits:
 Office fédéral de l’environnement (OFEV)
 Etudes de santé sur les produits pharmaceutiques:
 Swissmedic, Institut suisse des produits thérapeutiques
-Etudes de santé sur tous les produits autres que pharmaceutiques: Office fédéral de la santé publique (OFSP)
+Etudes de santé sur tous les produits autres que
+pharmaceutiques: Office fédéral de la santé publique (OFSP)
 
 15. Inspection BPF des médicaments et certification des lots
 Aux fins du présent chapitre, il y a lieu d’entendre par «organismes d’évaluation de
@@ -3716,8 +3717,8 @@ Agence islandaise de contrôle des médicaments
 Office de la santé
 Agence norvégienne des médicaments
 Swissmedic, Institut suisse des produits thérapeutiques,
-(pour tous les produits destinés à l’usage humain ou vétérinaire, exceptés les produits immunologiques destinés
-à l’usage vétérinaire)
+(pour tous les produits destinés à l’usage humain ou vétérinaire, exceptés les produits immunologiques destinés à
+l’usage vétérinaire)
 Institut de virologie et immunoprophylaxie
 (pour les produits immunobiologiques destinés à l’usage
 vétérinaire)
@@ -4278,8 +4279,8 @@ paiement et le recouvrement effectif des impôts ou à éviter l’évasion fisc
 éviter la double imposition entre les Etats membres, ou d’autres arrangements fiscaux.
 Art. 20
 
-Relation avec les accords bilatéraux dans les matières autres
-que la sécurité sociale et la double imposition
+Relation avec les accords bilatéraux dans les matières autres que la
+sécurité sociale et la double imposition
 
 1. Nonobstant les dispositions des art. 18 et 19, la présente annexe n’affecte pas les
 accords entre les Etats membres, tels les accords concernant les particuliers, les
@@ -4979,449 +4980,427 @@ géographique.
 
 96
 
+0.632.31
+
 AELE. Conv.
 
-0.632.31
-Annexe K – Appendice 2
+Annexe K – Appendice 255
 
 Coordination des systèmes de sécurité sociale
 (art. 21 de la Convention)
 Art. 1
 1. Les Etats membres conviennent d’appliquer entre eux, dans le domaine de la
-coordination des systèmes de sécurité sociale, les actes communautaires auxquels il
-est fait référence, tels qu’incorporés dans l’Accord EEE et dans l’Accord sur la libre
-circulation des personnes entre la Suisse et la CE55, tels qu’en vigueur au 21 juin
-1999 et tels que modifiés par la section A du présent appendice, ou des règles équivalentes à ceux-ci.
+coordination des systèmes de sécurité sociale, les actes de l’Union européenne
+auxquels il est fait référence et tels qu’adaptés par la section A du présent appendice,
+ou des règles équivalentes à ceux-ci.
 2. L’expression «Etat(s) membre(s)» figurant dans les actes auxquels il est fait référence à la section A du présent appendice doit être considérée renvoyer aux Etats
 membres de la présente Convention.
 Art. 2
-1. Aux fins de l’application des dispositions du présent appendice, les Etats membres prennent en considération les actes communautaires auxquels il est fait référence et tels qu’adaptés par la section B du présent appendice, tels qu’incorporés
-dans l’Accord EEE ainsi que dans l’Accord sur la libre circulation des personnes
-entre la Suisse et la CE et tels qu’en vigueur au 21 juin 1999.
-2. Aux fins de l’application du présent appendice, les Etats membres prennent acte
-des actes communautaires auxquels il est fait référence à la section C du présent
-appendice, tels qu’incorporés dans l’Accord EEE ainsi que dans l’Accord sur la libre
-circulation des personnes entre la Suisse et la CE et tels qu’en vigueur au 21 juin
-1999.
+1. Aux fins de l’application des dispositions du présent appendice, les Etats
+membres prennent en considération les actes de l’Union européenne auxquels il est
+fait référence et tels qu’adaptés par la section B du présent appendice.
+2. Aux fins de l’application des dispositions du présent appendice, les Etats
+membres prennent acte des actes de l’Union européenne auxquels il est fait référence
+et tels qu’adaptés par la section C du présent appendice.
 Art. 3
-1. Le régime relatif à l’assurance-chômage de travailleurs d’Etats membres autres
-que la Suisse bénéficiant d’un titre de séjour suisse d’une durée inférieure à un an est
-prévu dans le protocole 1 du présent appendice.
+1. Les régimes relatifs aux allocations pour impotent suisses et liechtensteinoises et
+à la prévoyance professionnelle suisse sont prévus dans le protocole 1 du présent
+appendice.
 2. Les sections A et B sont applicables aux relations entre le Liechtenstein et la
 Suisse sous réserve des conditions prévues au protocole 2 du présent appendice.
-3. Les sections A et B sont applicables aux relations entre la Norvège et la Suisse
-sous réserve des conditions prévues au protocole 3 du présent appendice.
+
+Section A
+
+Actes auxquels il est fait référence
+
+1. 32004 R 0883: règlement (CE) no 883/2004 du Parlement européen et du Conseil
+du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale
+(JO L 166 du 30.4.2004, p. 1), tel que corrigé au JO L 200 du 7.6.2004, p. 1, et au
+JO L 204 du 4.8.2007, p. 30, modifié par:
+–
 
 55
 
-RS 0.142.112.681
+32009 R 0988: règlement (CE) no 988/2009 du Parlement européen et du
+Conseil du 16 septembre 2009 modifiant le règlement (CE) no 883/2004
+
+Mise à jour selon la mod. du 13 juil. 2004 (RO 2005 1525) et les D du Conseil no 4/2007
+du 27 nov. 2007 (RO 2009 605) et no 5/2015 du 12 nov. 2015, en vigueur pour la Suisse
+depuis le 1er janv. 2016 (RO 2015 5877).
 
 97
 
 0.632.31
 
-Section A
-
 Régimes douaniers
 
-Actes auxquels il est fait référence
+portant sur la coordination des systèmes de sécurité sociale, et déterminant le
+contenu de ses annexes (JO L 284 du 30.10.2009, p. 43);
+–
 
-1. 371 R 140856: Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
-non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté,
-modifié et mis à jour par:
-397 R 118: Règlement (CE) no 118/97 du Conseil, du 2 décembre 1996 (JO L 28 du
-30.1.1997, p.1) portant modification et mise à jour du règlement (CEE) no 1408/71
-relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux
-travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur
-de la Communauté, et du règlement (CEE) no 574/72 fixant les modalités
-d’application du règlement (CEE) no 1408/71;
-397 R 1290: Règlement (CE) no 1290/97 du Conseil, du 27 juin 1997 (JO L 176 du
-4.7.1997, p.1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71;
-56
+32010 R 1244: règlement (UE) no 1244/2010 de la Commission du
+9 décembre 2010 modifiant le règlement (CE) no 883/2004 du Parlement européen et du Conseil portant sur la coordination des systèmes de sécurité sociale et le règlement (CE) no 987/2009 du Parlement européen et du Conseil
+fixant les modalités d’application du règlement (CE) no 883/2004 (JO L 338
+du 22.12.2010, p. 35);
+
+–
+
+32012 R 0465: règlement (UE) no 465/2012 du Parlement européen et du
+Conseil du 22 mai 2012 modifiant le règlement (CE) no 883/2004 portant
+sur la coordination des systèmes de sécurité sociale et le règlement (CE) no
+987/2009 fixant les modalités d’application du règlement (CE) no 883/2004
+(JO L 149 du 8.6.2012, p. 4);
+
+–
+
+32012 R 1224: règlement (UE) no 1224/2012 de la Commission du
+18 décembre 2012 modifiant le règlement (CE) no 883/2004 du Parlement
+européen et du Conseil portant sur la coordination des systèmes de sécurité
+sociale et le règlement (CE) no 987/2009 du Parlement européen et du Conseil fixant les modalités d’application du règlement (CE) no 883/2004
+(JO L 349 du 19.12.2012, p. 45).
+
+Aux fins de la présente Convention, les dispositions du règlement sont appliquées
+avec les adaptations suivantes:
+1.
+
+Pour l’application de l’art. 87a, par. 1, la période transitoire de dix ans
+commence à courir à partir de la date d’entrée en vigueur du règlement (UE)
+no 465/2012 du Parlement européen et du Conseil du 22 mai 2012 dans les
+relations entre les Etats de l’AELE. Les dates mentionnées dans l’art. 87a
+par. 1 sont adaptées en conséquence.
+
+2.
+
+L’annexe I, section I, est complétée par le texte suivant:
+«Islande
+Les avances sur pensions alimentaires accordées en vertu de la loi sur la sécurité sociale no 100/2007.
+Liechtenstein
+Les avances sur pensions alimentaires au titre de la loi du 21 juin 1989 relative à l’octroi d’avances sur les pensions alimentaires, telle que modifiée.
+Norvège
+Les avances sur pensions alimentaires au titre de la loi no 2 du 17 février
+1989 relative aux avances sur les pensions alimentaires en faveur des enfants.
+Suisse
+Les législations cantonales relatives aux avances sur pensions alimentaires
+fondées sur les art. 131, al. 2, et 293, al. 2, du code civil suisse.»
 
 98
 
-Les principes de la totalisation des droits aux allocations de chômage et de leur
-réalisation dans l’Etat du dernier emploi sont applicables indépendamment de la durée de
-l’emploi.
-Les personnes qui ont occupé un emploi d’une durée inférieure à un an sur le territoire
-d’un Etat membre peuvent y séjourner après la fin de leur emploi pour y chercher un
-emploi pendant un délai raisonnable, qui peut être de six mois au maximum, et qui leur
-permet de prendre connaissance des offres d’emploi correspondant à leurs qualifications
-professionnelles et de prendre, le cas échéant, les mesures nécessaires aux fins d’être
-engagées. Elles peuvent également y séjourner après la fin de leur emploi, si elles
-disposent pour elles-mêmes et les membres de leur famille de moyens financiers
-suffisants pour ne devoir faire appel à l’aide sociale pendant leur séjour et d’une
-assurance-maladie couvrant l’ensemble des risques. Les allocations de chômage auxquelles elles ont droit conformément aux dispositions de la législation nationale, le cas
-échéant complétée par les règles de la totalisation, sont à considérer comme des moyens
-financiers dans ce sens. Sont considérés comme suffisants les moyens financiers
-nécessaires qui dépassent le montant en-dessous duquel les nationaux, compte tenu de
-leur situation personnelle et, le cas échéant, de celle des membres de leur famille, peuvent
-prétendre à des prestations d’assistance. Lorsque cette condition ne peut s’appliquer, les
-moyens financiers du demandeur sont considérés comme suffisants lorsqu’ils sont
-supérieurs au niveau de la pension minimale de sécurité sociale versée par l’Etat
-d’accueil.
-Le travailleur saisonnier peut faire valoir ses droits aux allocations de chômage dans
-l’Etat de son dernier emploi indépendamment de la fin de la saison. Il peut y séjourner
-après la fin de son emploi, pourvu qu’il réponde aux conditions décrites au paragraphe
-précédant. S’il se met à la disposition du marché du travail dans l’Etat de sa résidence,
-il bénéficie des prestations de chômage dans ce pays selon les dispositions de l’art. 71 du
-règlement 1408/71.
-Le travailleur frontalier peut se mettre à la disposition du marché du travail dans l’Etat de
-sa résidence ou, s’il y a conservé des liens personnels et professionnels tels qu’il y
-dispose des meilleures chances de réinsertion professionnelle, dans l’Etat de son dernier
-travail. Il réalise ses droits aux allocations de chômage dans l’Etat où il se met à la
-disposition du marché du travail.
-
 AELE. Conv.
+
+3.
 
 0.632.31
 
-398 R 1223: Règlement (CE) no 1223/98 du Conseil, du 4 juin 1998 (JO L 168 du
-13.6.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71;
-398 R 1606: Règlement (CE) no 1606/98 du Conseil, du 29 juin 1998 (JO L 209 du
-25.7.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71;
-399 R 307: Règlement (CE) no 307/1999 du Conseil, du 8 février 1999 (JO L 38 du
-12.2.1999, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71, en vue d’étendre leur application aux étudiants.
-399 R 1399: Règlement (CE) n° 1399/1999 du Conseil, du 29 avril 1999, (JO L 164
-du 30.6.1999, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application
-des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés
-et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE) no
-1408/71.
-32001 R 1386: Règlement (CE) no 1386/2001 du Parlement européen et du Conseil
-du 5 juin 2001, (JO L 187 du 10.7.2001, p. 1), modifiant le règlement (CEE)
-no 1408/71 du Conseil relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se
-déplacent à l’intérieur de la Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités d’application du règlement (CEE) no 1408/71.
-32004 R 0631: Règlement (CE) no 631/2004 du Parlement européen et du Conseil
-du 31 mars 2004 (JO L 100, 6.4.2004, p. 1) amendant le règlement (CEE) no
-1408/71 du Conseil sur l’application des régimes de sécurité sociale aux travailleurs
-salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent
-à l’intérieur de la Communauté, et le Règlement (CEE) no 574/72 du Conseil prévoyant la procédure d’exécution du règlement (CEE) no 1408/71, en ce qui concerne
-l’alignement des droits et la simplification des procédures.
+L’annexe I, section II, est complétée par le texte suivant:
+«Islande
+Les allocations forfaitaires destinées à compenser le coût de l’adoption internationale, en application de la loi no 152/2006 relative aux allocations
+d’adoption.
+Norvège
+Les allocations forfaitaires de naissance en application de la loi sur
+l’assurance nationale.
+Les allocations forfaitaires d’adoption en application de la loi sur
+l’assurance nationale.
+Suisse
+Les allocations de naissance et les allocations d’adoption en application des
+législations cantonales pertinentes, qui se fondent sur l’art. 3, al. 2, de la loi
+fédérale sur les allocations familiales.»
+
+4.
+
+L’annexe II est complétée par le texte suivant:
+«Islande – Norvège
+L’art. 7 de la convention nordique de sécurité sociale du 12 juin 2012 (concernant la couverture des frais de voyage supplémentaires en cas de maladie
+durant un séjour dans un autre pays nordique augmentant le coût du voyage
+de retour vers le pays de résidence).
+Liechtenstein – Suisse
+(a) L’art. 14, par. 1, de la convention de sécurité sociale du 8 mars 1989
+modifiée par les conventions complémentaires no 1 du 9 février 1996 et
+no 2 du 29 novembre 2000, avec la réserve suivante: les mesures de réadaptation accordées selon la législation de l’Etat du dernier emploi ne
+sont octroyées que pour une période de trois ans. Par la suite,
+l’assurance de l’Etat de résidence poursuit les mesures comme si le
+droit à ces mesures avait pris naissance selon sa propre législation;
+l’art. 14, par. 3 et 4, de la convention susmentionnée;
+les art. 20 à 22 de la convention susmentionnée;
+le point 20 du protocole final à la convention susmentionnée et l’art. 3,
+par. 3, de la convention complémentaire no 2 susmentionnée.
+(b) L’art. 6 de la convention du 15 janvier 1979 sur l’assurance-chômage.
+Norvège – Suisse
+L’art. 6, par. 2, de la convention de sécurité sociale du 21 février 1979.»
 
 99
 
 0.632.31
+5.
 
 Régimes douaniers
 
-Aux fins de la présente convention, les dispositions du règlement sont appliquées
-avec les adaptations suivantes:
-1. L’al. 3 de l’art. 1, let. j), n’est pas applicable.
-2. L’art. 94 (9) n’est pas applicable.
-3. L’art. 95bis n’est pas applicable.
-4. L’art. 95ter n’est pas applicable.
-5. L’art. 96 n’est pas applicable.
-6. l’annexe I section I est complétée par le texte suivant:
-«ZA. Islande
-Est considéré comme travailleur salarié ou non salarié au sens de l’art. 1, let. a), ch.
-ii), du règlement, tout travailleur salarié ou non salarié au sens des dispositions
-concernant l’assurance contre les accidents du travail de la loi sur la sécurité sociale.
-ZB. Liechtenstein
-Sans objet.
-ZC. Norvège
-Est considéré comme travailleur salarié ou non salarié au sens de l’art. 1, let. a), ch.
-ii), du règlement, tout travailleur salarié ou non salarié au sens de la loi sur
-l’assurance nationale.
-ZD. Suisse
-Si une institution suisse est l’institution compétente pour l’octroi des prestations de
-soins de santé conformément au titre III, chap. 1, du règlement:
-a)
+L’annexe III est complétée par le texte suivant:
+«Islande
+Norvège»
 
-est considérée comme travailleur salarié au sens de l’art. 1, let. a), ch. ii), du
-règlement toute personne qui est travailleur salarié au sens de la Loi fédérale
-sur l’assurance-vieillesse et survivants57;
+6.
 
-b)
+L’annexe IV est complétée par le texte suivant:
+«Islande
+Liechtenstein
+Suisse»
 
-est considérée comme travailleur non salarié au sens de l’art. 1, let. a), ch.
-ii), du règlement toute personne qui est travailleur non salarié au sens de la
-Loi fédérale sur l’assurance-vieillesse et survivants.»
+7.
 
-7. L’annexe I section II est complétée par le texte suivant:
-«ZA. Islande
-Pour déterminer le droit aux prestations en nature en application des dispositions du
-chap. 1 du titre III du règlement, le terme «membre de la famille» désigne le conjoint ou un enfant âgé de moins de 25 ans.
+L’annexe VIII, partie 1, est complétée par le texte suivant:
+«Islande
+Toutes les demandes au titre du régime de base des pensions de vieillesse et
+du régime à prestations définies des fonctionnaires.
+Liechtenstein
+Toutes les demandes de pensions de vieillesse, de survie et d’invalidité au
+titre des assurances du régime légal de pension ainsi que les demandes de
+pensions de vieillesse, de survie et d’invalidité au titre du régime professionnel, dans la mesure où les règles du fonds de pensions concerné ne comprennent pas de dispositions en matière de réduction.
+Norvège
+Toutes les demandes de pensions de vieillesse, à l’exception de celles visées
+à l’annexe IX.
+Suisse
+Toutes les demandes de rentes de vieillesse, de survivants et d’invalidité au
+titre du régime de base (loi fédérale sur l’assurance-vieillesse et survivants et
+loi fédérale sur l’assurance-invalidité) ainsi que les rentes de vieillesse au
+titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la
+prévoyance professionnelle vieillesse, survivants et invalidité).»
 
-57
+8.
+
+L’annexe VIII, partie 2, est complétée par le texte suivant:
+«Islande
+Le régime de pension de vieillesse des salariés.
+Liechtenstein
+Les pensions de vieillesse, de survie et d’invalidité du régime professionnel.
+Norvège
+Les pensions de vieillesse en vertu de la loi sur l’assurance nationale
+(chap. 20) et les régimes de pension à contributions définies en vertu de la
+loi relative au régime professionnel obligatoire.
 
 100
-
-RS 831.10
 
 AELE. Conv.
 
 0.632.31
 
-ZB. Liechtenstein
-Pour déterminer le droit aux prestations en nature en application des dispositions du
-chap. 1 du titre III du règlement, le terme «membre de la famille» désigne le conjoint ou un enfant à charge âgé de moins de 25 ans.
-ZC. Norvège
-Pour déterminer le droit aux prestations en nature en application des dispositions du
-chap. 1 du titre III du règlement, le terme «membre de la famille» désigne le conjoint ou un enfant âgé de moins de 25 ans.
-ZD. Suisse
-Pour déterminer le droit aux prestations en nature en application du titre III, chap. 1,
-du règlement, le terme «membre de la famille» désigne le conjoint ainsi que les enfants de moins de 18 ans révolus et ceux de moins de 25 ans révolus qui fréquentent
-une école ou poursuivent des études ou un apprentissage.»
-8. L’annexe II section I est complétée par le texte suivant:
-«ZA. Islande
-Sans objet.
-ZB. Liechtenstein
-Sans objet
-ZC. Norvège
-Sans objet.
-ZD. Suisse
-Les allocations familiales aux indépendants en application des législations cantonales pertinentes (Grisons, Lucerne et Saint-Gall).»
-9. L’annexe II section II est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-a)
+Suisse
+Les rentes de vieillesse, de survivants et d’invalidité au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité).»
+9.
 
-Les allocations forfaitaires de naissance en application de la loi sur l’assurance nationale.
+L’annexe IX, section I, est complétée par le texte suivant:
+«Islande
+La pension pour enfant au titre de la loi no 100/2007 sur la sécurité sociale et
+la pension pour enfant au titre de la loi no 129/1997 sur le régime obligatoire
+d’assurance pension et les activités des fonds de pension.»
 
-b)
+10. L’annexe IX, section II, est complétée par le texte suivant:
+«Islande
+La pension d’invalidité sous la forme d’une pension de base, d’un complément de pension et d’un complément de pension lié à l’âge au titre de la loi
+no 100/2007 sur la sécurité sociale.
+La pension d’invalidité au titre de la loi no 129/1997 sur le régime obligatoire d’assurance pension et les activités des fonds de pension.
+Norvège
+La prestation norvégienne d’invalidité, même lorsqu’elle est convertie en
+pension de vieillesse à l’âge de la retraite et toutes les pensions (de survie et
+de vieillesse) fondées sur les revenus de pension d’une personne décédée.
+Suisse
+Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité).»
+11. L’annexe X est complétée par le texte suivant:
+«Liechtenstein
+(a) Les allocations pour les personnes non voyantes (loi du sur l’octroi
+d’allocations pour les personnes non voyantes 17 décembre 1970, telle
+que modifiée);
+(b) les allocations de maternité (loi sur l’octroi d’allocations de maternité
+du 25 novembre1981, telle que modifiée);
+(c) les prestations complémentaires de l’assurance vieillesse, survie et invalidité (loi sur les prestations complémentaires de l’assurance vieillesse,
+survie et invalidité du 10 décembre 1965, telle que modifiée).
+Norvège
+(a) La prestation complémentaire minimale garantie aux personnes nées
+handicapées ou dont l’invalidité est apparue à un très jeune âge, conformément à la loi sur l’assurance nationale;
 
-Les allocations forfaitaires d’adoption en application de la loi sur l’assurance
-nationale.
 101
 
 0.632.31
 
 Régimes douaniers
 
-ZD. Suisse
-Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes sur les prestations familiales (Fribourg, Genève, Jura,
-Lucerne, Neuchâtel, Schaffhouse, Schwyz, Soleure, Uri, Valais, Vaud).»
-10. L’annexe II section III est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-Néant.
-ZD. Suisse
-Sans objet.»
-11. L’annexe IIbis est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-a)
-
-Les allocations de non-voyant (loi sur l’octroi d’allocations de non-voyant
-du 17 décembre 1970).
-
-b)
-
-Les allocations de maternité (loi sur l’octroi d’allocations de maternité du
-25 novembre 1981).
-
-c)
-
-Les prestations complémentaires des personnes âgées, et l’assurance survie
-et invalidité (loi sur les prestations complémentaires à l’assurance vieillesse,
-survivants et invalidité du 10 décembre 1965 telle que modifiée le
-12 novembre 1992).
-
-d)
-
-L’allocation pour impotents (loi sur les prestations complémentaires à
-l’assurance vieillesse, survivants et invalidité du 10 décembre 1965 telle que
-modifiée le 12 novembre 1992).
-
-ZC. Norvège
-a)
+(b) les prestations spéciales, conformément à la loi no 21 du 29 avril 2005
+relative aux allocations supplémentaires servies aux personnes résidant
+en Norvège pour de courtes durées.
+Suisse
+(a) Les prestations complémentaires (loi fédérale sur les prestations complémentaires du 6 octobre 2006) et les prestations similaires prévues par
+les législations cantonales;
+(b) les rentes pour cas pénibles au titre de l’assurance-invalidité (art. 28,
+al. 1bis, de la loi fédérale sur l’assurance-invalidité du 19 juin 1959,
+dans sa version révisée du 7 octobre 1994);
+(c) les prestations non contributives de type mixte en cas de chômage, prévues par les législations cantonales;
+(d) les rentes extraordinaires non contributives en faveur d’invalides
+(art. 39 de la loi fédérale sur l’assurance-invalidité du 19 juin 1959) qui
+n’ont pas été soumis, avant leur incapacité de travail, à la législation
+suisse sur la base d’une activité salariée ou non salariée.»
+12. L’annexe XI est complétée par le texte suivant:
+«Islande
+1. (a) Sans préjudice des dispositions de l’art. 6 du règlement, les personnes qui n’ont pas exercé d’activité rémunérée dans un ou plusieurs
+Etats membres de la CE ou de l’AELE n’ont droit à une pension sociale
+islandaise que si elles sont résidents permanents en Islande depuis au
+moins trois années ou y ont résidé en permanence pendant au moins
+trois années, sous réserve des limites d’âge prévues par la législation
+islandaise.
+(b) Les dispositions ci-dessus ne s’appliquent pas au droit à la pension
+sociale islandaise des membres de la famille d’une personne qui exerce
+ou a exercé une activité rémunérée en Islande, ni aux étudiants ou aux
+membres de leur famille.
+2. Lorsqu’un travailleur salarié ou non salarié exerçant un emploi en
+Islande a terminé son activité et que la réalisation du risque a lieu pendant l’exercice d’un travail salarié ou non salarié dans un autre Etat auquel s’applique ce règlement et où la pension d’invalidité versée au titre
+des régimes de sécurité sociale et de pension complémentaire (caisses
+de pension) en Islande n’inclut plus la période comprise entre la réalisation du risque et l’âge d’admission à la pension (périodes futures), les
+périodes d’assurance accomplies sous la législation d’un autre Etat auquel s’applique ce règlement sont prises en considération pour répondre
+aux exigences concernant les périodes futures comme s’il s’agissait de
+périodes d’assurance accomplies en Islande.
 
 102
-
-Les allocations de base et prestations de soins, conformément aux art. 6–1 à
-6–8 de la loi no 19 du 28 février 1997 sur le régime national de sécurité sociale, destinées à couvrir des dépenses supplémentaires ou à fournir des
-soins particuliers, des soins de santé ou des services d’aide à domicile à la
-suite d’une invalidité sauf lorsque le bénéficiaire reçoit du régime national
-de sécurité sociale une pension de vieillesse, de survivants ou d’invalidité.
 
 AELE. Conv.
 
 0.632.31
 
-b)
-
-Le supplément minimal de pension garanti aux handicapés de naissance et
-aux personnes qui le deviennent à un âge précoce, conformément aux art. 3–
-21 et 3–22 de la loi no 19 du 28 février 1997 sur le régime national de sécurité sociale.
-
-c)
-
-Les allocations familiales et scolaires accordées au conjoint survivant conformément aux dispositions de l’art. 17–9 de la loi no 19 du 28 février 1997
-sur le régime national de sécurité sociale.
-
-ZD. Suisse
-a)
-
-Les prestations complémentaires (LF du 19 mars 1965 sur les prestations
-complémentaires58) et les prestations similaires prévues par les législations
-cantonales.
-
-a1) L’allocation pour impotent (LF du 19 juin 1959 sur l’assurance-invalidité59,
-LAI et LF du 20 déc. 1946 sur l’assurance-vieillesse et survivants60, LAVS
-dans leurs versions révisées du 8 oct. 1999).
-b)
-
-Les rentes pour cas pénibles de l’assurance-invalidité (art. 28 par. 1bis de la
-LF du 19 juin 1959 sur l’assurance-invalidité61 dans sa version révisée du 7
-oct. 1994).
-
-c)
-
-Les prestations non contributives de type mixte en cas de chômage, prévues
-par les législations cantonales.»
-
-12. L’annexe III partie A est complétée par le texte suivant:
-«106. Islande-Liechtenstein
-Sans objet.
-107. Islande-Norvège
-L’art. 10 de la convention nordique de sécurité sociale du 15 juin 1992.
-108. Islande-Suisse
-Sans objet
-109. Liechtenstein-Norvège
-Sans objet.
-
-58
-
-59
-60
-61
-
-[RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
-1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
-3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
-RO 2007 6055 art. 35]. Voir actuellement la LF du 6 oct. 2006 (RS 831.30).
-RS 831.20
-RS 831.10
-RS 831.20
-
+Norvège
+1. Les dispositions transitoires de la législation norvégienne prévoyant une
+réduction de la période d’assurance exigée pour le versement d’une
+pension complémentaire complète aux personnes nées avant 1937 sont
+applicables aux personnes couvertes par le règlement, pour autant
+qu’elles aient résidé en Norvège ou aient exercé une activité lucrative
+salariée ou non salariée en Norvège pendant le nombre d’années exigé
+après leur seizième anniversaire et avant le 1er janvier 1967, à savoir un
+nombre d’années équivalant au nombre d’années antérieures à 1937
+jusqu’à l’année de naissance de l’intéressé.
+2. Une personne assurée au titre de la loi sur l’assurance nationale dispensant des soins à des personnes assurées âgées, handicapées ou malades
+bénéficie, dans les conditions prévues, et pendant les périodes de soins
+d’un crédit de points pour le calcul de sa pension. De même, et sans
+préjudice de l’art. 44 du règlement (CE) no 987/2009, une personne
+prenant soin d’enfants en bas âge bénéficie d’un crédit de points pour le
+calcul de sa pension lorsqu’elle séjourne dans un autre Etat auquel
+s’applique le présent règlement, à condition de bénéficier d’un congé
+parental prévu par la loi norvégienne sur le travail.
+3. (a) Sans préjudice des dispositions de l’art. 6 du règlement, les personnes qui n’ont pas exercé d’activité rémunérée dans un ou plusieurs
+Etats membres de la CE ou de l’AELE n’ont droit à une pension sociale
+norvégienne que si elles sont résidents permanents en Norvège depuis
+au moins trois années ou y ont résidé en permanence pendant au moins
+trois années, sous réserve des limites d’âge prévues par la législation
+norvégienne.
+(b) Les dispositions ci-dessus ne s’appliquent pas au droit à la pension
+sociale norvégienne des membres de la famille d’une personne qui
+exerce ou a exercé une activité rémunérée en Norvège, ni aux étudiants
+ou aux membres de leur famille.
+Suisse
+1. L’art. 2 de la loi fédérale sur l’assurance-vieillesse et survivants ainsi
+que l’art. 1 de la loi fédérale sur l’assurance-invalidité, qui régissent
+l’assurance facultative dans ces branches d’assurance, sont applicables
+aux ressortissants des autres Etats membres qui résident hors de Suisse,
+du territoire des autres Etats membres et du territoire des Etats membres
+de l’Union européenne, lorsque ces personnes déclarent leur adhésion à
+l’assurance facultative au plus tard une année à compter du jour où elles
+ont cessé d’être couvertes par l’assurance-vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins
+cinq ans.
+2. Lorsqu’une personne cesse d’être couverte par l’assurance-vieillesse,
+survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans, elle a le droit de continuer l’assurance
+avec l’accord de l’employeur, si elle travaille pour le compte d’un employeur en Suisse dans un Etat auquel la présente Convention ne
 103
 
 0.632.31
 
-Régimes douaniers
+3.
 
-110. Liechtenstein-Suisse
-a)
+4.
+5.
 
-L’art. 4 de la convention de sécurité sociale62 du 8 mars 1989 modifiée par
-les conventions complémentaires no 163 du 9 février 1996 et no 264 du 29 novembre 2000 en ce qui concerne le paiement de prestations en espèces à des
-personnes résidant dans un Etat tiers;
-L’art. 14 par. 1 de la convention susmentionnée, avec la réserve suivante: les
-mesures de réadaptation accordées selon la législation de l’Etat du dernier
-emploi ne sont octroyées que pour une période de trois ans. Par la suite,
-l’assurance de l’Etat de résidence poursuit les mesures comme si le droit à
-ces mesures avait pris naissance selon sa propre législation;
-L’art. 14 par. 3 et 4 et les art. 20 à 22 de la convention susmentionnée;
-Le point 20 du protocole final à la convention susmentionnée et l’art. 3
-par. 3 de la convention complémentaire no 2 susmentionnée.
+6.
 
-b)
-
-L’art. 6 de la convention sur l’assurance-chômage65 du 15 janvier 1979.
-
-111. Norvège-Suisse
-L’art. 6, par. 2 de la convention de sécurité sociale66 du 21 février 1979.»
-13. L’annexe III partie B est complétée par le texte suivant:
-«106. Islande-Liechtenstein
-Sans objet.
-107. Islande-Norvège
-Néant.
-108. Islande-Suisse
-Sans objet.
-109. Liechtenstein-Norvège
-Sans objet.
-110. Liechtenstein-Suisse
-a)
-
-62
-63
-64
-65
-66
-67
-68
-69
+7.
 
 104
 
-L’art. 4 de la convention de sécurité sociale67 du 8 mars 1989 modifiée par
-les conventions complémentaires no 168 du 9 février 1996 et no 269 du 29 no-
+Régimes douaniers
 
-RS 0.831.109.514.1
-RS 0.831.109.514.11
-RS 0.831.109.514.13
-RS 0.837.951.4
-RS 0.831.109.598.1
-RS 0.831.109.514.1
-RS 0.831.109.514.11
-RS 0.831.109.514.13
+s’applique pas et si elle en fait la demande dans un délai de six mois à
+compter du jour où elle cesse d’être assurée.
+Assurance obligatoire dans l’assurance-maladie suisse et possibilités
+d’exemption
+Les dispositions juridiques suisses régissant l’assurance-maladie obligatoire s’appliquent aux personnes suivantes qui ne résident pas en
+Suisse:
+(i) les personnes soumises aux dispositions juridiques suisses en vertu
+du titre II du règlement;
+(ii) les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
+(iii) les personnes au bénéfice de prestations de l’assurance-chômage
+suisse;
+(iv) les membres de la famille des personnes visées aux points i), ii) et
+iii) ou d’un travailleur salarié ou non salarié résidant en Suisse qui est
+assuré au titre du régime d’assurance-maladie suisse.
+On entend par «membres de la famille», les personnes qui sont des
+membres de la famille au sens de la législation de l’Etat de résidence.
+Pour l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
+l’assureur compétent prend en charge la totalité des coûts facturés.
+Les périodes d’assurance d’indemnités journalières accomplies dans
+l’assurance d’un autre Etat auquel la présente Convention s’applique
+sont prises en compte pour réduire ou lever une éventuelle réserve dans
+l’assurance d’indemnités journalières en cas de maternité ou de maladie
+lorsque la personne s’assure auprès d’un assureur suisse dans les trois
+mois après sa sortie de l’assurance étrangère.
+Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non salariée couvrant ses besoins vitaux a dû cesser son activité
+à la suite d’un accident ou d’une maladie et qu’elle n’est plus soumise à
+la législation suisse sur l’assurance-invalidité, elle est considérée
+comme couverte par cette assurance pour l’octroi de mesures de réadaptation jusqu’au paiement d’une rente d’invalidité ainsi que durant la période pendant laquelle elle bénéficie de ces mesures, à condition qu’elle
+n’ait pas repris une nouvelle activité hors de Suisse.
+(a) Lorsque, en application des art. 12 et 16, une personne reste assujettie aux dispositions légales d’un Etat membre alors qu’elle exerce une
+activité lucrative sur le territoire d’un autre Etat membre, il en va de
+même pour le conjoint et les enfants qui séjournent avec elle sur le territoire de ce dernier Etat, pour autant qu’ils n’y exercent pas eux-mêmes
+d’activité lucrative.
+(b) Lorsque, conformément au par. a), les dispositions légales suisses
+sont applicables au conjoint et aux enfants, ces derniers sont assurés
+dans l’assurance-vieillesse, survivants et invalidité.»
 
 AELE. Conv.
 
 0.632.31
 
-vembre 2000 en ce qui concerne le paiement de prestations en espèces à des
-personnes résidant dans un Etat tiers;
-b)
+2. 32009 R 0987: règlement (CE) no 987/2009 du Parlement européen et du Conseil
+du 16 septembre 2009 fixant les modalités d’application du règlement (CE)
+no 883/2004 portant sur la coordination des systèmes de sécurité sociale (JO L 284
+du 30.10.2009, p. 1), modifié par:
+«32010 R 1244: règlement (UE) no 1244/2010 de la Commission du
+9 décembre 2010 modifiant le règlement (CE) no 883/2004 du Parlement européen et du Conseil portant sur la coordination des systèmes de sécurité sociale et le règlement (CE) no 987/2009 du Parlement européen et du Conseil
+fixant les modalités d’application du règlement (CE) no 883/2004 (JO L 338
+du 22.12.2010, p. 35);
+32012 R 0465: règlement (UE) no 465/2012 du Parlement européen et du
+Conseil du 22 mai 2012 modifiant le règlement (CE) no 883/2004 portant
+sur la coordination des systèmes de sécurité sociale et le règlement (CE) no
+987/2009 fixant les modalités d’application du règlement (CE) no 883/2004
+(JO L 149 du 8.6.2012, p. 4);
+32012 R 1224: règlement (UE) no 1224/2012 de la Commission du
+18 décembre 2012 modifiant le règlement (CE) no 883/2004 du Parlement
+européen et du Conseil portant sur la coordination des systèmes de sécurité
+sociale et le règlement (CE) no 987/2009 du Parlement européen et du Conseil fixant les modalités d’application du règlement (CE) no 883/2004
+(JO L 349 du 19.12.2012, p. 45).
+Aux fins de la présente Convention, les dispositions du règlement sont appliquées
+avec les adaptations suivantes:
+1.
 
-L’art. 6 de la convention sur l’assurance-chômage70 du 15 janvier 1979.
+L’annexe 1 est complétée par le texte suivant:
+«Islande – Norvège
+L’art. 15 de la convention nordique de sécurité sociale du 12 juin 2012: accord concernant la renonciation réciproque au remboursement conformément
+aux art. 36, 41 et 65 du règlement (CE) no 883/2004 (dépenses pour prestations en nature en cas de maladie et de maternité, d’accidents du travail et de
+maladies professionnelles, et prestations de chômage), ainsi qu’à l’art. 87 du
+règlement (CE) no 987/2009 (frais de contrôle administratif et médical).»
 
-111. Norvège-Suisse
-L’art. 6, par. 2 de la convention de sécurité sociale71 du 21 février 1979.»
-14. L’annexe IV partie A est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-Néant.
-ZD. Suisse
-Néant.»
-15. L’annexe IV partie B est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-Néant.
-ZD. Suisse
-Néant.»
-16. L’annexe IV partie C est complétée par le texte suivant:
-«ZA. Islande
-Toutes les demandes concernant les pensions de vieillesse de base et complémentaires et le régime spécial des fonctionnaires.
+2.
 
-70
-71
+L’annexe 3 est complétée par le texte suivant:
+«Norvège»
 
-RS 0.837.951.4
-RS 0.831.109.598.1
+3.
+
+L’annexe 5 est complétée par le texte suivant:
+«Liechtenstein
+Norvège»
 
 105
 
@@ -5429,89 +5408,122 @@ RS 0.831.109.598.1
 
 Régimes douaniers
 
-ZB. Liechtenstein
-Toutes les demandes de pensions ordinaires au titre d’assurances vieillesse, survivants et invalidité ainsi qu’au titre du régime professionnel de pensions de vieillesse,
-de survivants et d’invalidité pour autant que la réglementation du fonds de pension
-concerné ne contienne pas de dispositions relatives à une réduction.
-ZC. Norvège
-Toutes les demandes de pensions de vieillesse, sauf les pensions mentionnées à
-l’annexe IV partie D.
-ZD. Suisse
-Toutes les demandes de rentes de vieillesse, survivants et invalidité du régime de
-base ainsi que de rentes de vieillesse du régime de prévoyance professionnelle.»
-17. L’annexe IV partie D2 est complétée par le texte suivant:
-«g) Pensions d’invalidité norvégiennes, même converties en pension de vieillesse lorsque de l’âge d’admission à la pension de retraite est atteint, et toutes les pensions (de survivants et de vieillesse) basées sur les revenus de la
-pension d’une personne décédée.
-h)
+3. 31971 R 1408: règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à
+l’application des régimes de sécurité sociale aux travailleurs salariés et aux membres
+de leur famille qui se déplacent à l’intérieur de la Communauté (JO L 149 du
+5.7.1971, p. 2), modifié en dernier lieu par le règlement (CE) no 592/2008 du Parlement européen et du Conseil du 17 juin 2008 (JO L 177 du 4.7.2008, p. 1), dans la
+mesure où le règlement (CE) no 883/2004 ou (CE) no 987/2009 y fait référence ou
+lorsque des affaires qui ont eu lieu par le passé sont concernées.
+4. 31972 R 0574: règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant
+les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application
+des régimes de sécurité sociale aux travailleurs salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté (JO L 74 du 27.3.1972,
+p. 1), modifié en dernier lieu par le règlement (CE) no 120/2009 du 9 février 2009
+(JO L 39 du 10.2.2009, p. 29), dans la mesure où le règlement (CE) no 883/2004 ou
+(CE) no 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par le passé
+sont concernées.
+5. 31998 L 0049: directive 98/49/CE du Conseil du 29 juin 1998 relative à la
+sauvegarde des droits à pension complémentaire des travailleurs salariés et non
+salariés qui se déplacent à l’intérieur de la Communauté (JO L 209 du 25.7.1998,
+p. 46).
 
-Les rentes suisses de survivants et d’invalidité selon la Loi fédérale sur la
-prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin
-198272.»
+Section B
+Actes que les parties contractantes prennent en considération
+6.1
 
-18. L’annexe VI est complétée par le texte suivant:
-«ZA. Islande
-1. Lorsqu’un travailleur salarié ou non salarié exerçant un emploi en Islande a terminé son activité et que la réalisation du risque a lieu pendant l’exercice d’un travail
-salarié ou non salarié dans un autre Etat auquel s’applique ce règlement et où la pension d’invalidité versée au titre des régimes de sécurité sociale et de pension supplémentaire (caisses de pension) en Islande n’inclut plus la période comprise entre la
-réalisation du risque et l’âge d’admission à la pension (période future), les périodes
-d’assurance accomplies sous la législation d’un autre Etat auquel s’applique ce règlement sont prises en considération pour répondre aux exigences concernant la période future comme s’il s’agissait de périodes d’assurance accomplies en Islande.
-2. Toute personne couverte par un régime spécial des fonctionnaires qui réside en
-Islande et
-a.
+32010 D 0424(01): décision A1 du 12 juin 2009 concernant l’établissement
+d’une procédure de dialogue et de conciliation relative à la validité des documents, à la détermination de la législation applicable et au service des
+prestations au titre du règlement (CE) no 883/2004 du Parlement européen et
+du Conseil (JO C 106 du 24.4.2010, p. 1).
 
-qui n’est pas soumise aux dispositions du titre III, chap. 1, sections 2 à 7, et
+6.2
 
-b.
+32010 D 0424(02): décision A2 du 12 juin 2009 concernant l’interprétation
+de l’article 12 du règlement (CE) no 883/2004 du Parlement européen et du
+Conseil relatif à la législation applicable aux travailleurs salariés détachés et
+aux travailleurs non salariés qui exercent temporairement une activité en dehors de l’Etat compétent (JO C 106 du 24.4.2010, p. 5).
 
-qui n’a pas droit à une pension islandaise,
+6.3
 
-72
+32010 D 0608(01): décision A3 du 17 décembre 2009 concernant la totalisation des périodes de détachement ininterrompues accomplies conformément
+au règlement (CEE) no 1408/71 du Conseil et au règlement (CE)
+no 883/2004 du Parlement européen et du Conseil (JO C 149 du 8.6.2010,
+p. 3).
+
+7.1
+
+32010 D 0424(03): décision E1 du 12 juin 2009 établissant les modalités
+pratiques concernant la période transitoire aux fins de l’échange de données
+par voie électronique visé à l’art. 4 du règlement (CE) no 987/2009 du Parlement européen et du Conseil (JO C 106 du 24.4.2010, p. 9).
+
+7.2
+
+32010 D 0710(01): décision no E2 du 3 mars 2010 concernant la mise en
+place d’une procédure de gestion de la modification des informations rela-
 
 106
-
-RS 831.40
 
 AELE. Conv.
 
 0.632.31
 
-sera obligée de payer les frais résultant des prestations en nature qui sont octroyées à
-lui ou aux membres de sa famille en Islande, si ces prestations en nature sont couvertes par le régime spécial concerné et/ou par le régime d’assurance personnel qui
-le complète.
-3. Les personnes assurées en Islande, immatriculées au registre national, ayant leur
-résidence en Islande et poursuivant des études dans un autre Etat auquel s’applique
-ce règlement, sont couvertes par le régime de sécurité sociale islandais. L’assurance
-de l’étudiant n’est pas fonction de la durée des études. En cas de transfert de résidence de l’Islande vers un autre Etat auquel s’applique le présent règlement ou
-d’emploi actif dans un tel Etat, l’étudiant n’est plus couvert par l’assurance.
-ZB. Liechtenstein
-Pour l’application du chap. 3 du titre III du règlement, tout travailleur salarié ou non
-salarié qui n’est plus assujetti à la législation du Liechtenstein sur l’assurance invalidité est considéré comme assuré contre ce risque pour l’octroi d’une pension
-d’invalidité ordinaire :
-a)
+tives aux organismes définis à l’article premier du règlement (CE)
+no 883/2004 du Parlement européen et du Conseil et figurant dans le répertoire électronique faisant partie intégrante de l’EESSI (JO C 187 du
+10.7.2010, p. 5).
+7.3
 
-si, à la date de réalisation du risque assuré, conformément aux dispositions
-de la législation du Liechtenstein sur l’assurance invalidité:
-i) il bénéficie de mesures de rééducation prévues par l’assurance invalidité du Liechtenstein; ou
-ii) il est assuré au titre de la législation sur l’assurance vieillesse, survivants et invalidité d’un autre Etat auquel s’applique le présent règlement; ou
-iii) il peut prétendre à une pension de l’assurance invalidité ou vieillesse
-d’un autre Etat auquel s’applique le présent règlement; ou
-iv) alors qu’il est assujetti à la législation d’un autre Etat auquel s’applique
-le présent règlement, il est incapable de travailler et peut prétendre à des
-prestations de l’assurance maladie ou accidents de cet Etat ou reçoit une
-telle prestation; ou
-v) il peut prétendre, pour des raisons de chômage, à des prestations en espèces de l’assurance chômage d’un autre Etat auquel s’applique le présent règlement ou s’il reçoit une telle prestation;
+32012 D 0114(01): décision no E3 du 19 octobre 2011 concernant la période
+transitoire définie à l’art. 95 du règlement (CE) no 987/2009 du Parlement
+européen et du Conseil (JO C 12 du 14.1.2012, p. 6).
 
-b)
+8.1
 
-ou, s’il a travaillé au Liechtenstein comme frontalier et que, pendant les trois
-années qui ont immédiatement précédé la réalisation du risque conformément à la législation du Liechtenstein, il a versé des contributions au titre de
-cette législation pendant au moins douze mois;
+32010 D 0424(04): décision F1 du 12 juin 2009 concernant l’interprétation
+de l’article 68 du règlement (CE) no 883/2004 du Parlement européen et du
+Conseil relatif aux règles de priorité en cas de cumul de prestations familiales (JO C 106 du 24.4.2010, p. 11).
 
-c)
+9.1
 
-ou, s’il doit abandonner son travail salarié ou non salarié au Liechtenstein à
-la suite d’un accident ou d’une maladie, tant qu’il demeure au Liechtenstein;
-il est invité à verser des contributions sur la même base qu’une personne
-n’exerçant pas d’activité lucrative.
+32010 D 0424(05): décision H1 du 12 juin 2009 concernant la transition des
+règlements du Conseil (CEE) no 1408/71 et (CEE) no 574/72 aux règlements du Parlement européen et du Conseil (CE) no 883/2004 et (CE)
+no 987/2009 et l’application des décisions et recommandations de la commission administrative pour la coordination des systèmes de sécurité sociale
+(JO C 106 du 24.4.2010, p. 13).
+
+9.2
+
+32010 D 0424(06): décision H2 du 12 juin 2009 concernant le mode de
+fonctionnement et la composition de la commission technique pour le traitement de l’information près la commission administrative pour la coordination des systèmes de sécurité sociale (JO C 106 du 24.4.2010, p. 17).
+
+9.3
+
+32010 D 0424(16): décision H3 du 15 octobre 2009 relative à la date à
+prendre en compte pour établir les taux de change visée à l’article 90 du règlement (CE) no 987/2009 du Parlement européen et du Conseil (JO C 106
+du 24.4.2010, p. 56).
+Aux fins de la présente Convention, la décision est adaptée comme suit:
+En l’absence de taux de change publié par la Banque centrale européenne
+pour la couronne islandaise (ISK), le taux de change visé au point 1 de la décision no H3 s’entend comme le cours du jour fixé par la Banque centrale
+islandaise pendant le mois de référence.
+
+9.4
+
+32010 D 0427(01): décision H4 du 22 décembre 2009 concernant la composition et les modalités de fonctionnement de la commission des comptes près
+la commission administrative pour la coordination des systèmes de sécurité
+sociale (JO C 107 du 27.4.2010, p. 3).
+
+9.5
+
+32010 D 0608(02): décision H5 du 18 mars 2010 concernant la coopération
+dans le domaine de la lutte contre les fraudes et les erreurs dans le cadre des
+règlements (CE) no 883/2004 du Conseil et (CE) no 987/2009 du Parlement
+européen et du Conseil portant sur la coordination des systèmes de sécurité
+sociale (JO C 149 du 8.6.2010, p. 5).
+
+9.6
+
+32011 D 0212(01): décision no H6 du 16 décembre 2010 relative à
+l’application de certains principes concernant la totalisation des périodes en
+vertu de l’art. 6 du règlement (CE) no 883/2004 portant sur la coordination
+des systèmes de sécurité sociale (JO C 45 du 12.2.2011, p. 5).
 
 107
 
@@ -5519,182 +5531,166 @@ n’exerçant pas d’activité lucrative.
 
 Régimes douaniers
 
-ZC. Norvège
-1. Les dispositions transitoires de la législation norvégienne prévoyant une réduction de la période d’assurance exigée pour le versement d’une pension supplémentaire complète aux personnes nées avant 1937 sont applicables aux personnes couvertes par le règlement, pour autant qu’elles aient résidé en Norvège ou aient exercé
-une activité lucrative salariée ou non salariée en Norvège pendant le nombre
-d’années exigé après leur soixantième anniversaire et avant le 1er janvier 1967, à
-savoir un nombre d’années équivalant au nombre d’années antérieures à 1937
-jusqu’à la date de naissance de l’intéressé.
-2. Une personne assurée au titre de la loi sur l’assurance nationale dispensant des
-soins à des personnes assurées âgées, handicapées ou malades bénéficie, dans les
-conditions prévues, et pendant les périodes de soins, d’un crédit de points pour le
-calcul de sa pension. De même, une personne prenant soin d’enfants en bas âge bénéficie d’un crédit de points pour le calcul de sa pension lorsqu’elle séjourne dans un
-autre Etat que la Norvège auquel s’applique le présent règlement, à condition de bénéficier d’un congé parental prévu par la loi norvégienne sur le travail.
-3. Dans la mesure où la pension de survivants ou d’invalidité norvégienne est due
-en vertu du règlement, calculée conformément à l’art. 46 par. 2 et avec application
-de l’art. 45, les art. 12–2 section 3, 17–3 section 4 and 18–2 section 4, de la loi sur le
-régime national de sécurité sociale, en vertu desquels une pension peut être accordée
-par dérogation à l’obligation générale d’avoir été assuré conformément à ladite loi
-au cours des trois ans précédant la réalisation du risque, ne sont pas applicables.
-4. Les personnes assurées en Norvège, auxquelles le présent règlement s’applique,
-qui bénéficient d’un prêt ou d’une bourse de la caisse nationale de prêts d’études
-(Statens lånekasse for utdanning) et qui poursuivent des études dans un autre Etat
-auquel le présent règlement s’applique sont couvertes par le régime d’assurance national norvégien. Pour des études au Danemark, en Finlande, en Islande et en Suède,
-l’étudiant doit également être immatriculé au registre norvégien de la population.
-L’assurance de l’étudiant n’est pas fonction de la durée des études. En cas d’emploi
-actif dans un autre Etat auquel s’applique le présent règlement, l’étudiant n’est plus
-couvert par l’assurance.
-ZD. Suisse
-1. L’art. 2 de la Loi fédérale sur l’assurance-vieillesse73 et survivants ainsi que
-l’art. 1 de la Loi fédérale sur l’assurance-invalidité74 qui régissent l’assurance facultative dans ces branches d’assurance sont applicables aux ressortissants des autres
-Etats membres qui résident hors de Suisse, sur le territoire des autres Etats membres
-ou sur le territoire des Etats membres de la Communauté européenne, lorsque ces
-personnes déclarent leur adhésion à l’assurance facultative au plus tard une année à
-compter du jour où elles ont cessé d’être assurées à l’assurance-vieillesse, survivants
-et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq
-ans.
+10.1
 
-73
-74
+32010 D 0424(07): décision P1 du 12 juin 2009 concernant l’interprétation
+de l’art. 50, par. 4, de l’art. 58 et de l’art. 87, par. 5, du règlement (CE)
+no 883/2004 du Parlement européen et du Conseil pour la liquidation des
+prestations d’invalidité, de vieillesse et de survivant (JO C 106 du 24.4.2010,
+p. 21).
+
+11.1
+
+32010 D 0424(08): décision S1 du 12 juin 2009 concernant la carte européenne d’assurance maladie (JO C 106 du 24.4.2010, p. 23).
+
+11.2
+
+32010 D 0424(09): décision S2 du 12 juin 2009 concernant les caractéristiques techniques de la carte européenne d’assurance maladie (JO C 106 du
+24.4.2010, p. 26).
+Aux fins de la présente Convention, la décision est adaptée comme suit:
+Nonobstant le point 3.3.2 de l’annexe de la décision, les Etats EEE de
+l’AELE ont toutefois la possibilité de faire figurer l’emblème européen sur
+les cartes européennes d’assurance maladie qu’ils émettent56.
+
+11.3
+
+32010 D 0424(10): décision S3 du 12 juin 2009 définissant les prestations
+visées par l’art. 19, par. 1, et l’art. 27, par. 1, du règlement (CE) no 883/2004
+du Parlement européen et du Conseil, ainsi que par l’art. 25, section A, par.
+3, du règlement (CE) no 987/2009 du Parlement européen et du Conseil
+(JO C 106 du 24.4.2010, p. 40).
+
+11.4
+
+32010 D 0424(14): décision S4 du 2 octobre 2009 concernant les modalités
+de remboursement aux fins de l’application des art. 35 et 41 du règlement
+(CE) no 883/2004 du Parlement européen et du Conseil (JO C 106 du
+24.4.2010, p. 52).
+
+11.5
+
+32010 D 0424(15): décision S5 du 2 octobre 2009 concernant l’interprétation de la notion de «prestations en nature» définie à l’art. 1, point v
+bis), du règlement (CE) no 883/2004 du Parlement européen et du Conseil
+en cas de maladie ou de maternité et visée aux art. 17, 19, 20 et 22, à l’art.
+24, par. 1, aux art. 25 et 26, à l’art. 27, par. 1, 3, 4 et 5, aux art. 28 et 34 et à
+l’art. 6, par. 1 et 2, du règlement (CE) no 883/2004, et concernant la détermination des montants à rembourser en vertu des art. 62, 63 et 64 du règlement (CE) no 987/2009 du Parlement européen et du Conseil (JO C 106 du
+24.4.2010, p. 54).
+
+11.6
+
+32010 D 0427(02): décision no S6 du 22 décembre 2009 concernant
+l’inscription dans l’Etat membre de résidence prévue à l’art. 24 du règlement
+(CE) no 987/2009 et l’établissement des inventaires prévus à l’art. 64, par.
+4, dudit règlement (JO C 107 du 27.4.2010, p. 6).
+
+11.7
+
+32010 D 0427(03): décision no S7 du 22 décembre 2009 concernant la
+transition des règlements (CEE) no 1408/71 et (CEE) no 574/72 aux
+règlements (CE) no 883/2004 et (CE) no 987/2009 et l’application des procédures de remboursement (JO C 107 du 27.4.2010, p. 8).
+
+56
 
 108
 
-RS 831.10
-RS 831.20
+JO L 262 du 6.10.2011, p. 33, et supplément EEE no 54 du 6.10.2011, p. 46
 
 AELE. Conv.
 
 0.632.31
 
-2. Lorsqu’une personne cesse d’être assurée à l’assurance-vieillesse, survivants et
-invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans,
-elle a le droit de continuer l’assurance avec l’accord de l’employeur, si elle ne travaille pas dans un Etat membre ou un Etat membre de la Communauté européenne
-pour le compte d’un employeur en Suisse et si elle en fait la demande dans un délai
-de six mois à compter du jour où elle cesse d’être assurée.
-3. a)
+11.8
 
-Lorsque, en application de l’art. 14 par. 1, de l’art. 14bis par. 1 et de l’art. 17,
-une personne reste assujettie aux dispositions légales d’un Etat membre alors
-qu’elle exerce une activité lucrative sur le territoire d’un autre Etat membre,
-il en va de même pour le conjoint et les enfants qui séjournent avec elle sur
-le territoire de ce dernier Etat, pour autant qu’ils n’y exercent pas eux-mêmes d’activité lucrative.
+32011 D 0906(01): décision no S8 du 15 juin 2011 concernant l’octroi de
+prothèses, de grands appareillages ou d’autres prestations en nature d’une
+grande importance visés à l’art. 33 du règlement (CE) no 883/2004 portant
+sur la coordination des systèmes de sécurité sociale (JO C 262 du 6.9.2011,
+p. 6).
 
-b)
+12.1
 
-Lorsque, conformément au par. a), les dispositions légales suisses sont applicables au conjoint et aux enfants, ces derniers sont assurés dans l’assurance-vieillesse, survivants et invalidité.
+32010 D 0424(11): décision U1 du 12 juin 2009 concernant l’art. 54, par. 3,
+du règlement (CE) no 987/2009 du Parlement européen et du Conseil, relatif
+aux majorations des prestations de chômage pour charge de famille
+(JO C 106 du 24.4.2010, p. 42).
 
-4. Les dispositions légales suisses sur l’assurance-maladie obligatoire sont applicables aux personnes suivantes qui ne résident pas en Suisse:
-i)
+12.2
 
-les personnes soumises aux dispositions légales suisses en vertu du titre II du
-règlement;
+32010 D 0424(12): décision U2 du 12 juin 2009 concernant la portée de
+l’art. 65, par. 2, du règlement (CE) no 883/2004 du Parlement européen et
+du Conseil relatif au droit aux prestations de chômage des personnes en
+chômage complet autres que les travailleurs frontaliers qui résidaient sur le
+territoire d’un Etat membre autre que l’Etat compétent au cours de leur dernière période d’emploi ou d’activité non salariée (JO C 106 du 24.4.2010,
+p. 43).
 
-ii)
+12.3
 
-les personnes pour lesquelles la Suisse est l’Etat compétent en vertu des
-art. 28, 28bis ou 29 du règlement;
+32010 D 0424(13): décision U3 du 12 juin 2009 relative à la portée de la
+notion de «chômage partiel» applicable aux chômeurs visés à l’art. 65, par.
+1, du règlement (CE) no 883/2004 du Parlement européen et du Conseil
+(JO C 106 du 24.4.2010, p. 45).
 
-iii) les personnes au bénéfice de prestations de chômage de l’assurance suisse;
-iv) les membres de la famille de ces personnes ou d’un travailleur qui réside en
-Suisse et est assuré dans l’assurance-maladie suisse.
-5. Pour l’application des art. 22, 22bis, 22ter, 22quater, 25 et 31 du règlement,
-l’assureur suisse prend en charge la totalité des coûts facturés.
-6. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance
-d’un autre Etat membre sont prises en compte pour réduire ou lever une éventuelle
-réserve dans l’assurance d’indemnités journalières en cas de maternité ou de maladie
-lorsque la personne s’assure auprès d’un assureur suisse dans les trois mois après sa
-sortie de l’assurance étrangère.
-7. Tout travailleur salarié ou non salarié qui n’est plus assuré selon la législation
-suisse sur l’assurance-invalidité est considéré comme assuré par cette assurance
-pendant la durée d’un an à compter de l’interruption de travail ayant précédé
-l’invalidité, s’il a dû renoncer à son activité lucrative en Suisse suite à un accident ou
-à une maladie et si l’invalidité a été constatée dans ce pays; il est tenu de payer des
-cotisations à l’assurance-vieillesse, survivants et invalidité comme s’il était domicilié en Suisse.
+12.4
+
+32012 D 0225(01): décision no U4 du 13 décembre 2011 concernant les
+procédures de remboursement au titre de l’art. 65, par. 6 et 7, du règlement
+(CE) no 883/2004 et de l’art. 70 du règlement (CE) no 987/2009 (JO C 57 du
+25.2.2012, p. 4).
 
 109
 
 0.632.31
 
+Section C
+
 Régimes douaniers
 
-8. Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non
-salariée couvrant les besoins vitaux a dû cesser son activité suite à un accident ou
-une maladie et qu’elle n’est plus soumise à la législation suisse sur l’assurance-invalidité, elle est considérée comme assurée par cette assurance pour l’octroi de mesures de réadaptation ainsi que durant la période pendant laquelle elle bénéficie de ces
-mesures, à condition qu’elle n’ait pas repris une nouvelle activité hors de Suisse.»
-19. L’annexe VII est complétée par le texte suivant:
-«13. Exercice, par une personne résidant en Islande, d’une activité non salariée en
-Islande et d’une activité salariée dans tout autre Etat auquel ce règlement est applicable.
-14. Exercice d’une activité non salariée au Liechtenstein et d’une activité salariée
-dans tout autre Etat auquel ce règlement est applicable.
-15. Exercice, par une personne résidant en Norvège, d’une activité non salariée en
-Norvège et d’une activité salariée dans tout autre Etat auquel ce règlement est applicable.
-16. Exercice, par une personne résidant en Suisse, d’une activité non salariée en
-Suisse et d’une activité salariée dans tout autre Etat auquel ce règlement est applicable.»
-20. L’annexe VIII est complétée et libellée comme suit:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-Néant.
-ZD. Suisse
-Néant.»
-2. 372 R 0574: Règlement (CEE) no 574/72 du Conseil, du 21 mars 1972, fixant les
-modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté.
-modifié et mis à jour par:
-397 R 118: Règlement (CE) no 118/97 du Conseil, du 2 décembre 1996 (JO L 28 du
-30.01.1997, p.1) portant modification et mise à jour du règlement (CEE) no 1408/71
-relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux
+Actes dont les Parties contractantes prennent acte
+
+Les Etats membres prennent acte de la teneur des actes suivants:
+13.1
+
+32010 H 0424(02): recommandation U1 du 12 juin 2009 relative à la législation applicable aux chômeurs exerçant une activité professionnelle à temps
+réduit dans un Etat membre autre que l’Etat de résidence (JO C 106 du
+24.4.2010, p. 49).
+
+13.2
+
+32010 H 0424(03): recommandation U2 du 12 juin 2009 concernant
+l’application de l’art. 64, par. 1, point a), du règlement (CE) no 883/2004 du
+Parlement européen et du Conseil aux chômeurs qui accompagnent leur conjoint ou partenaire exerçant une activité professionnelle dans un Etat
+membre autre que l’Etat compétent (JO C 106 du 24.4.2010, p. 51).
+
+14.1
+
+32012 H 0810(01): recommandation S1 du 15 mars 2012 relative aux aspects financiers des dons transfrontaliers d’organes de donneurs vivants
+(JO C 240 du 10.8.2012, p. 3).
+
 110
 
 AELE. Conv.
 
 0.632.31
 
-travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur
-de la Communauté, et du règlement (CEE) no 574/72 fixant les modalités
-d’application du règlement (CEE) no 1408/71;
-397 R 1290: Règlement (CE) no 1290/97 du Conseil, du 27 juin 1997 (JO L 176 du
-4.7.1997, p.1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71;
-398 R 1223: Règlement (CE) no 1223/98 du Conseil, du 4 juin 1998 (JO L 168 du
-13.6.1998 p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71;
-398 R 1606: Règlement (CE) no 1606/98 du Conseil, du 29 juin 1998 (JO L 209 du
-25.7.1998, p.1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71;
-399 R 307: Règlement (CE) no 307/1999 du Conseil, du 8 février 1999 (JO L 38 du
-12.2.99, p.1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71, en vue d’étendre leur application aux étudiants.
-399 R 1399: Règlement (CE) no 1399/1999 du Conseil du 29.4.1999 (JO L 164 du
-30.6.1999, p.1), modifiant le règlement (CEE) n° 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71.
-32001 R 1386: Règlement (CE) no 1386/2001 du Parlement européen et du Conseil
-du 5.6.2001 (JO L 187 du 10.7.2001, p. 1), modifiant le règlement (CEE) no 1408/71
-du Conseil relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les
-modalités d’application du règlement (CEE) no 1408/71.
-32001 R 0089: Règlement (CE) no 89/2001 de la Commission du 17.1.2001 modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités d’application du
-règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale
-aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille
-qui se déplacent à l’intérieur de la Communauté (JO L 14 du 18.1.2001, p. 16).
+Protocole 1 à l’appendice 2
+
+Allocations suisses pour impotent
+Les allocations pour impotent prévues par la loi fédérale du 19 juin 1959 sur
+l’assurance-invalidité et la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants, telles que modifiées le 8 octobre 1999, sont octroyées uniquement aux personnes qui résident en Suisse.
+
+Allocations liechtensteinoises pour impotent
+Les allocations pour impotent prévues par la loi du 10 décembre 1965 sur les prestations complémentaires de l’assurance vieillesse, survie et invalidité, telle que modifiée, sont octroyées uniquement aux personnes qui résident en Islande, au Liechtenstein ou en Norvège.
+
+Prévoyance professionnelle vieillesse, survivants et invalidité suisse
+Nonobstant l’art. 10, par. 2, du règlement (CEE) no 1408/71, la prestation de sortie
+prévue par la loi fédérale du 17 décembre 1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité est versée sur demande à
+un travailleur salarié ou non salarié qui a l’intention de quitter la Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les dispositions du
+titre II du règlement, à la condition que cette personne quitte la Suisse dans les cinq
+ans après l’entrée en vigueur de l’annexe K57.
+
+57
+
+L'annexe K de la Convention est entrée en vigueur le 1er juin 2002.
 
 111
 
@@ -5702,1782 +5698,71 @@ qui se déplacent à l’intérieur de la Communauté (JO L 14 du 18.1.2001, p. 
 
 Régimes douaniers
 
-32002 R 0410: Règlement (CE) no 410/2002 de la Commission du 27.2.2002 modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités d’application du
-règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale
-aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille
-qui se déplacent à l’intérieur de la Communauté (JO L 62 du 5.3.2002, p. 17).
-32003 R 1851: Règlement (CE) no 1851/2003 de la Commission du 17 octobre 2003
-(JO L 271, 22.10.2003, p. 3) modifiant le règlement (CEE) no 574/72 du Conseil
-prévoyant la procédure d’exécution du règlement (CEE) no 1408/71 du Conseil sur
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
-non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté.
-32004 R 0631: Règlement (CE) no 631/2004 du Parlement européen et du Conseil
-du 31 mars 2004 (JO L 100, 6.4.2004, p. 1) modifiant le règlement (CEE) no
-1408/71 du Conseil sur l’application des régimes de sécurité sociale aux travailleurs
-salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent
-à l’intérieur de la Communauté, et le règlement (CEE) no 574/72 du Conseil prévoyant la procédure d’exécution du règlement (CEE) n° 1408/71 du Conseil, pour
-l’alignement des droits et la simplification des procédures.
-Aux fins de la présente convention, les dispositions du règlement sont appliquées
-avec les adaptations suivantes:
-1. L’annexe 1 est complétée par le texte suivant:
-«ZA. Islande
-1. Heilbrigðis- og tryggingamálaráðherra (ministre de la Santé et de la Sécurité sociale), Reykjavík
-2. Félagsmálaráðherra (ministre des Affaires sociales), Reykjavík
-3. Fjármálaráðherra (ministre des Finances), Reykjavík
-ZB. Liechtenstein
-Die Regierung des Fürstentums Liechtenstein (le gouvernement de la principauté de
-Liechtenstein), Vaduz
-ZC. Norvège
-1. Sosialdepartementet (Ministère des Affaires sociales), Oslo
-2. Helsedepartementet (Ministère de la Santé), Oslo
-3. Arbeids- og administrasjonsdepartementet (Ministère du Travail et de l’Administration publique), Oslo
-4. Barne- og familiedepartementet (Ministère de l’Enfance et de la Famille), Oslo
-5. Justisdepartementet (Ministère de la Justice), Oslo
-6. Utenriksdepartementet (Ministère des Affaires étrangères) Oslo.
+Protocole 2 à l’appendice 2
+
+Les sections A et B sont applicables aux relations entre le Liechtenstein et la Suisse
+sous réserve des dispositions du présent Protocole.
+
+1.
+
+Assujettissement obligatoire dans l’assurance-maladie
+
+1.1
+
+Les personnes résidant dans l’un des deux Etats sont soumises aux dispositions concernant l’assurance-maladie obligatoire de leur Etat de résidence
+lorsque:
+(a) elles exercent une activité lucrative et sont soumises dans l’un des deux
+Etats à la législation concernant les autres branches d’assurance sociale;
+(b) elles sont soumises à la législation de l’un des deux Etats en tant que
+bénéficiaire ou demandeur de rentes, conformément au titre III, chap. 1,
+du règlement;
+(c) elles touchent des prestations de l’assurance-chômage de l’un des deux
+Etats;
+(d) elles sont membres de la famille d’une personne soumise, en vertu des
+let. a) à c), aux dispositions concernant l’assurance-maladie obligatoire
+de l’un des deux Etats.
+
+1.2
+
+L’assujettissement à l’assurance d’indemnités journalières est déterminé par
+la législation applicable à la personne en raison de son activité lucrative.
+
+1.3
+
+Les travailleurs qui sont soumis aux dispositions légales suisses en vertu du
+point 1.1, let. a), et qui sont soumis aux dispositions du Liechtenstein en vertu du point 1.2 ont droit à un subside de la part de leur employeur au Liechtenstein correspondant à la contribution au paiement des primes d’assurancemaladie à la charge des employeurs au Liechtenstein pour leurs employés affiliés au système obligatoire de cet Etat.
+
+1.4
+
+Par analogie à l’art. 17 du règlement, les travailleurs frontaliers et les
+membres de leur famille qui sont soumis aux dispositions légales de leur Etat
+de résidence en matière d’assurance-maladie obligatoire en vertu du point
+1.1, let. a) et d), ont droit aux prestations en nature dans l’Etat dans lequel ils
+exercent leur activité comme s’ils étaient assurés dans cet Etat.
+
+2.
+
+Assurance-chômage
+
+Un travailleur ou un indépendant au chômage complet qui remplit, au sens l’art. 64,
+par. 1, du règlement, les conditions pour l’ouverture d’un droit aux prestations selon
+la législation d’un Etat et qui se rend dans l’autre Etat pour y chercher un emploi
+reçoit des prestations de l’institution compétente du premier Etat et doit se soumettre
+à ses prescriptions de contrôle.
 
 112
 
 AELE. Conv.
 
 0.632.31
-
-ZD. Suisse
-1. Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
-Berne- Ufficio federale delle assicurazioni sociali, Berna (Federal Social Insurance
-Office, Berne).
-2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
-l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna (State Secretariat for Economic Affairs, Directorate of Labour, Berne).»
-2. L’annexe 2 est complétée par le texte suivant:
-«ZA. Islande
-1. Maladie et maternité:
-a)
-
-Maladie:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-
-b)
-
-Maternité:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-
-2. Invalidité, vieillesse et décès (pensions):
-a)
-
-Pensions relevant de la loi sur les régimes de sécurité sociale:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-
-b)
-
-Pensions accordées en vertu de la loi sur le régime obligatoire de pensions et
-les activités des caisses de pensions:
-La caisse de pensions à laquelle l’intéressé a cotisé.
-L’organe de liaison pour les caisses de pensions est le Tryggingastofnun
-ríkisins (Administration des assurances sociales), Reykjavík
-
-3. Accidents du travail et maladies professionnelles:
-a)
-
-Prestations en nature et pensions relevant de la loi sur les régimes de sécurité
-sociale:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykajvík
-
-b)
-
-Pensions accordées en vertu de la loi sur le régime obligatoire de pensions et
-les activités des caisses de pensions:
-La caisse de pensions à laquelle l’intéressé a cotisé.
-L’organe de liaison pour les caisses de pensions est le Tryggingastofnun
-ríkisins (Administration des assurances sociales), Reykjavík
-
-113
-
-0.632.31
-
-Régimes douaniers
-
-4. Chômage:
-Vinnumálastofnun (Direction du Travail), Reykjavík
-5. Prestations familiales:
-a)
-
-Prestations familiales, à l’exception des prestations pour enfant:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-
-b)
-
-Prestations pour enfant et prestations supplémentaires pour enfant:
-Ríkisskattstjóri (Directeur du service des impôts), Reykjavík.
-
-ZB. Liechtenstein
-1. Maladie et maternité:
-–
-
-caisse d’assurance maladie reconnue auprès de laquelle l’intéressé est assuré,
-ou
-
-–
-
-Amt für Gesundheit (Office de la santé)
-
-2. Invalidité:
-a)
-
-Assurance invalidité:
-Liechtensteinische Invalidenversicherung (assurance invalidité du Liechtenstein)
-
-b)
-
-régime professionnel:
-caisse de retraite à laquelle est affilié le dernier employeur
-
-3. Vieillesse et décès (pensions):
-a)
-
-Assurance vieillesse et survivants:
-Liechtensteinische Alters- und Hinterlassenenversicherung (assurance vieillesse et survivants du Liechtenstein)
-
-b)
-
-Régime professionnel:
-caisse de retraite à laquelle est affilié le dernier employeur
-
-4. Accidents du travail et maladies professionnelles:
-–
-
-caisse d’assurance accidents auprès de laquelle l’intéressé est assuré, ou
-
-–
-
-Amt für Gesundheit (Office de la santé)
-
-5. Chômage:
-Amt für Volkswirtschaft (Office des affaires économiques)
-6. Prestations familiales:
-Liechtensteinische Familienausgleichskasse (caisse familiale de compensation du
-Liechtenstein)
-
-114
-
-AELE. Conv.
-
-0.632.31
-
-ZC. Norvège
-1. Prestations de chômage:
-Arbeidsdirektoratet, Oslo, fylkesarbeidskontorene og de lokale arbeids-kontorer på
-bostedet eller oppholdsstedet (office national de l’emploi, Oslo, offices régionaux de
-l’emploi et offices locaux de l’emploi du lieu de résidence ou de séjour)
-2. Toutes les autres prestations prévues par la loi norvégienne sur les assurances
-nationales:
-Folketrygdkontoret for utenlandssaker (bureau national d’assurances sociales à
-l’étranger), Oslo
-3. Allocations familiales:
-Rikstrygdeverket (administration nationale des assurances), Oslo, et Folketrygdkontoret for utenlandssaker (bureau national d’assurances sociales à l’étranger), Oslo
-4. Régime d’assurance pension pour les marins:
-Pensjonstrygden for sjømenn (assurance pension pour les marins), Oslo
-5. Loi du 16 juin 1989 sur l’assurance accidents du travail (lov av 16. juni 1989 om
-yrkesskadeforsikring):
-L’assureur par qui l’employeur est assuré. S’il n’est pas assuré, Yrkesskadeforsikringsforeningen (association d’assurance accidents du travail), Oslo
-6. Régime de garantie des droits de sécurité sociale conformément à l’art. 32 de la
-loi du 30 mai 1975 relative aux marins (sjømannsloven av 30. mai 1975):
-L’assureur par qui l’employeur est assuré.
-7. Prestations au titre de la loi no 26 du 28 juillet 1949 concernant la caisse de retraite du service public norvégien (lov av 28. juli 1949 nr 26 om Statens
-Pensjonskasse):
-Statens Pensjonskasse (caisse de retraite du service public norvégien).
-ZD. Suisse
-1. Maladie et maternité:
-Versicherer – Assureur – Assicuratore selon la Loi fédérale sur l’assurance-maladie75, auprès duquel l’intéressé est assuré.
-2. Invalidité:
-a)
-
-75
-
-Assurance-invalidité:
-i) Personnes résidant en Suisse:
-IV-Stelle – Office AI – Ufficio AI, du canton de résidence.
-
-RS 832.10
-
-115
-
-0.632.31
-
-Régimes douaniers
-
-ii)
-
-Personnes ne résidant pas en Suisse:
-IV-Stelle für Versicherte im Ausland, Genf – Office AI pour les assurés
-à l’étranger, Genève – Ufficio AI per gli assicurati all’estero, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Caisse de pension à laquelle est affilié le dernier employeur.
-
-3. Vieillesse et décès:
-a)
-
-Assurance-vieillesse et survivants:
-i) Personnes résidant en Suisse:
-Ausgleichskasse – Caisse de compensation – Cassa di compensazione,
-à laquelle les contributions ont été payées en dernier lieu.
-ii) Personnes ne résidant pas en Suisse:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Caisse de pension à laquelle est affilié le dernier employeur.
-
-4. Accidents du travail et maladies professionnelles:
-a)
-
-Travailleurs salariés:
-Assureur contre les accidents auprès duquel l’employeur est assuré.
-
-b)
-
-Travailleurs non salariés:
-Assureur contre les accidents auprès duquel l’intéressé est volontairement
-assuré.
-
-5. Chômage:
-a)
-
-En cas de chômage complet:
-Caisse d’assurance-chômage choisie par le travailleur salarié.
-
-b)
-
-En cas de chômage partiel:
-Caisse d’assurance-chômage choisie par l’employeur.
-
-6. Prestations familiales:
-a)
-
-Régime fédéral:
-i) Travailleurs salariés:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione, à laquelle est affilié l’employeur.
-ii) Travailleurs non salariés:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione, du canton de résidence.
-
-b)
-
-Régimes cantonaux:
-i) Travailleurs salariés:
-Familienausgleichskasse – Caisse de compensation familiale – Cassa di
-compensazione familiale, à laquelle est affilié le travailleur salarié, ou
-l’employeur.
-
-116
-
-0.632.31
-
-AELE. Conv.
-
-ii)
-
-Travailleurs non salariés:
-L’institution désignée par le canton.»
-
-3. L’annexe 3 est complétée par le texte suivant:
-«ZA. Islande
-1. Maladie, maternité, invalidité, vieillesse, décès, accidents du travail et maladies
-professionnelles:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-2. Chômage:
-Vinnumálastofnun (Direction du Travail), Reykjavík.
-3. Prestations familiales
-a)
-
-Prestations familiales, à l’exception des prestations pour enfant et des prestations supplémentaires pour enfant:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-
-b)
-
-Prestations pour enfant et prestations supplémentaires pour enfant:
-Ríkisskattstjóri (directeur du service des impôts), Reykjavík
-
-ZB. Liechtenstein
-1. Maladie, maternité, accidents du travail et maladies professionnelles:
-Amt für Gesundheit (Office de la santé)
-2. Vieillesse et décès
-a)
-
-Assurance vieillesse et survivants:
-Liechtensteinische Alters- und Hinterlassenenversicherung (assurance vieillesse et survivants du Liechtenstein)
-
-b)
-
-Régime professionnel:
-FMA Finanzmarktaufsicht Liechtenstein (Autorité de surveillance du marché financier du Liechtenstein)
-
-c)
-
-Régime professionnel des fonctionnaires:
-Stiftungsrat der Pensionskasse für das Staatspersonal (Conseil de fondation
-du régime professionnel des fonctionnaires).
-
-3. Invalidité:
-a)
-
-Assurance invalidité:
-Liechtensteinische Invalidenversicherung (assurance invalidité du Liechtenstein)
-
-b)
-
-Régime professionnel:
-
-117
-
-0.632.31
-
-Régimes douaniers
-
-FMA Finanzmarktaufsicht Liechtenstein (Autorité de surveillance du marché financier du Liechtenstein)
-c)
-
-Régime professionnel des fonctionnaires:
-Stiftungsrat der Pensionskasse für das Staatspersonal (Conseil de fondation
-du régime professionnel des fonctionnaires).
-
-4. Prestations familiales:
-Liechtensteinische Familienausgleichskasse (caisse familiale de compensation du
-Liechtenstein)
-5. Chômage:
-Amt für Volkswirtschaft (Office des affaires économiques).
-ZC. Norvège
-1. De lokale arbeidskontor og trygdekontor på bostedet eller oppholdsstedet (offices
-locaux du travail et bureaux locaux d’assurance du lieu de résidence ou
-de séjour)
-2. Loi du 16 juin 1989 sur l’assurance accidents du travail (lov av 16 juni 1989
-om yrkesskadeforsikring):
-L’assureur par qui l’employeur est assuré. S’il n’est pas assuré: Yrkesskadeforsikringsforeningen (association d’assurance accidents du travail), Oslo
-3. Régime de garantie des droits de sécurité sociale conformément à l’art. 32 de la
-loi, du 30 mai 1975, relative aux marins (sjømannsloven av 30. mai 1975):
-Les travailleurs peuvent prendre contact avec l’employeur sur le lieu de travail,
-c’est-à-dire à bord du navire. De son domicile ou de son lieu de résidence, le travailleur doit prendre contact avec l’assureur par qui l’employeur est assuré.
-4. Prestations au titre de la loi no 26 du 28 juillet 1949 concernant la caisse de retraite du service public norvégien (lov av 28. juli 1949 nr 26 om Statens
-Pensjonskasse):
-Statens Pensjonskasse (caisse de retraite du service public norvégien).
-ZD. Suisse
-1. Maladie et maternité:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal, Soleure –
-Istituzione commune LAMal, Soletta.
-2. Invalidité:
-a)
-
-Assurance-invalidité:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-
-118
-
-AELE. Conv.
-
-b)
-
-0.632.31
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-3. Vieillesse et décès:
-a)
-
-Assurance-vieillesse et survivants:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-4. Accidents du travail et maladies professionnelles:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
-5. Chômage:
-a)
-
-En cas de chômage complet:
-Caisse de chômage choisie par le travailleur salarié.
-
-b)
-
-En cas de chômage partiel:
-Caisse de chômage choisie par l’employeur.
-
-6. Prestations familiales:
-L’institution désignée par le canton de résidence ou de séjour.»
-4. l’annexe 4 est complétée par le texte suivant:
-«ZA. Islande
-1. Maladie, maternité, invalidité, vieillesse, décès, accidents du travail et maladies
-professionnelles:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-2. Chômage:
-Vinnumálastofnun (Direction du Travail), Reykjavík.
-3. Prestations familiales:
-a)
-
-Prestations familiales, à l’exception des prestations pour enfant et des prestations supplémentaires pour enfant:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
-
-b)
-
-Prestations pour enfants et prestations supplémentaires pour enfant:
-Ríkisskattstjóri (directeur des contributions), Reykjavík
-
-119
-
-0.632.31
-
-Régimes douaniers
-
-ZB. Liechtenstein
-1. Maladie, maternité, accidents du travail et maladies professionnelles:
-Amt für Gesundheit (Office de la santé)
-2. Vieillesse et décès:
-a)
-
-Assurance vieillesse et survivants:
-Liechtensteinische Alters- und Hinterlassenenversicherung (assurance vieillesse et survivants du Liechtenstein)
-
-b)
-
-Régime professionnel:
-FMA Finanzmarktaufsicht Liechtenstein (Autorité de surveillance du marché financier du Liechtenstein)
-
-c) Régime professionnel des fonctionnaires:
-Geschäftsleitung der Pensionsversicherung für das Staatspersonal (gestion
-du régime professionnel des fonctionnaires).
-3. Invalidité:
-a)
-
-Assurance invalidité:
-Liechtensteinische Invalidenversicherung (assurance invalidité du Liechtenstein)
-
-b)
-
-Régime professionnel:
-FMA Finanzmarktaufsicht Liechtenstein (Autorité de surveillance du marché financier du Liechtenstein)
-
-c) Régime professionnel des fonctionnaires:
-Geschäftsleitung der Pensionsversicherung für das Staatspersonal (gestion
-du régime professionnel des fonctionnaires).
-4. Prestations familiales:
-Liechtensteinische Familienausgleichskasse (caisse de compensation familiale du
-Liechtenstein)
-5. Chômage:
-Amt für Volkswirtschaft (Office des affaires économiques).
-ZC. Norvège
-1. Prestations de chômage:
-Arbeidsdirektoratet (office du travail), Oslo
-1a. Prestations au titre de la loi no 26 du 28 juillet 1949 concernant la caisse de retraite du service public norvégien (lov av 28. juli 1949 nr 26 om Statens Pensjonskasse): Statens Pensjonskasse (caisse de retraite du service public norvégien)
-2. Dans tous les autres cas:
-Rikstrygdeverket (administration nationale des assurances), Oslo.
-
-120
-
-AELE. Conv.
-
-0.632.31
-
-ZD. Suisse
-1. Maladie et maternité:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal, Soleure –
-Istituzione commune LAMal, Soletta.
-2. Invalidité:
-a)
-
-Assurance-invalidité:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-3. Vieillesse et décès:
-a)
-
-Assurance-vieillesse et survivants:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-4. Accidents du travail et maladies professionnelles:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
-5. Chômage:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit – Secrétariat d’Etat à l’économie, Direction du travail – Segretariato di Stato dell’economia, Direzione del lavoro.
-6. Prestations familiales:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
-Berne – Ufficio federale delle assicurazioni sociali, Berna.»
-5. L’annexe 5 est complétée par le texte suivant:
-«106. Islande-Liechtenstein
-Sans objet.
-107. Islande-Norvège
-Art. 23 de la convention nordique de sécurité sociale du 15 juin 1992. Arrangement
-concernant la renonciation réciproque au remboursement au titre de l’art. 36, par. 3,
-de l’art. 63, par. 3, et de l’art. 70, par. 3, du règlement (dépenses pour les prestations
-en nature servies en cas de la maladie, de maternité, d’accident du travail et de maladie professionnelle, ainsi que pour les prestations de chômage) et au titre de l’art.
-105, par. 2, du règlement d’application (dépenses pour frais de contrôle administratif
-et médical).
-121
-
-0.632.31
-
-Régimes douaniers
-
-108. Islande-Suisse
-Sans objet.
-109. Liechtenstein-Norvège
-Sans objet.
-110. Liechtenstein-Suisse
-Sans objet.
-111. Norvège-Suisse
-Sans objet.»
-6. L’annexe 6 est complétée par le texte suivant:
-«ZA. Islande
-Paiement direct.
-ZB. Liechtenstein
-Paiement direct.
-ZC. Norvège
-Paiement direct.
-ZD. Suisse
-Paiement direct.»
-7. L’annexe 7 est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Liechtensteinische Landesbank (Banque nationale du Liechtenstein), Vaduz.
-ZC. Norvège
-Sparebanken NOR (Union de banques de Norvège), Oslo.
-ZD. Suisse
-UBS S.A., Genf – Genève – Ginevra – Geneva.»
-
-122
-
-0.632.31
-
-AELE. Conv.
-
-8. L’annexe 8 est complétée par le texte suivant, à la fin du point A (a):
-«L’Islande et le Liechtenstein
-L’Islande et la Norvège
-Le Liechtenstein et la Norvège»
-9. L’annexe 9 est complétée par le texte suivant:
-«ZA. Islande
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par les régimes de sécurité sociale en Islande.
-ZB. Liechtenstein
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par les caisses de maladie reconnues conformément
-aux dispositions de la législation nationale sur l’assurance maladie.
-ZC. Norvège
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyés conformément au chap. 5 de la loi sur l’assurance nationale (loi du 28 février 1997), à la loi du 19 novembre 1982 sur les soins de santé
-municipaux, à la loi du 2 juillet 1999 sur les services de santé spécialisés, etc.
-ZD. Suisse
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par les assureurs conformément aux dispositions de la
-législation fédérale sur l’assurance-maladie.»
-10. L’annexe 10 est complétée par le texte suivant:
-«ZA. Islande
-1. Aux fins de l’application des art. 13 par. 2 point d), 14 par. 1 point a), 14 par. 2
-point b), 14bis par. 1 point a), 14bis par. 2, 14bis par. 4, 14ter par. 1, 14ter par. 2, 14ter
-par. 4, 14quater point a) et 14sexies du règlement et des art. 11, 11bis, 12bis par. 2
-point a), 12bis par. 5 point c), 12bis par. 7 point a) et 12ter du règlement
-d’application:
-Alþjóðadeild Tryggingastofnunar ríkisins (département
-l’Administration des assurances sociales), Reykjavík.
-
-international
-
-de
-
-2. Aux fins de l’application de l’art. 17 du règlement:
-Heilbrigðis- og tryggingamálaráðuneytið (ministère de la santé et de la sécurité sociale), Reykjavík.
-3. Aux fins de l’application des chap. 1, 2, 3, 4, 5 et 8 du titre III du règlement et
-des dispositions liées à ces dispositions dans le règlement d’application:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík.
-123
-
-0.632.31
-
-Régimes douaniers
-
-4. Aux fins de l’application du chap. 6 du titre III du règlement et des dispositions
-liées à ces dispositions dans le règlement d’application:
-Vinnumálastofnun (Direction du Travail), Reykjavík.
-5. Aux fins de l’application du chap. 7 du titre III du règlement et des dispositions
-liées à ces dispositions dans le règlement d’application:
-Ríkisskattstjóri (direction des contributions), Reykjavík.
-ZB. Liechtenstein
-1. Pour l’application de l’art. 11, par. 1, du règlement d’application:
-a)
-
-en relation avec l’art. 14, point 1, et l’art. 14ter, point 1, du règlement:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung (assurance vieillesse, survivants et invalidité du Liechtenstein)
-
-b)
-
-en relation avec l’art. 17 du règlement:
-Amt für Gesundheit (Office de la santé).
-
-2. Pour l’application de l’art. 11bis, par. 1, du règlement d’application:
-a)
-
-en liaison avec l’art. 14bis, point 1, et l’art. 14ter, point 2, du règlement:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung (assurance vieillesse, survivants et invalidité du Liechtenstein)
-
-b)
-
-en relation avec l’art. 17 du règlement:
-Amt für Gesundheit (Office de la santé).
-
-3. Pour l’application de l’art. 13, par. 2, et 3 et de l’art. 14, par. 1 et 2,
-du règlement d’application:
-Amt für Gesundheit und Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung (Office de la santé et assurance vieillesse, survivants et invalidité
-du Liechtenstein).
-4. Pour l’application de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 82, par. 2,
-et de l’art. 86, par. 2, du règlement d’application:
-Gemeindeverwaltung (administration communale) du lieu de résidence.
-5. Pour l’application de l’art. 80, par. 2, et de l’art. 81 du règlement d’application:
-Amt für Gesundheit (Office de la santé).
-6. Pour l’application de l’art. 102, par. 2, du règlement d’application en relation
-avec les art. 36, 63 et 70:
-Amt für Gesundheit (Office de la santé).
-7. Pour l’application de l’art. 113, par. 2, du règlement d’application:
-Amt für Gesundheit (Office de la santé).
-
-124
-
-AELE. Conv.
-
-0.632.31
-
-ZC. Norvège
-1. Pour l’application de l’art. 14, par. 1, sous a) et b) du règlement, de l’art. 11,
-par. 1, sous a) et par. 2 du règlement d’application, lorsque l’activité est exercée en
-dehors de la Norvège, et de l’art. 14bis, par. 1, sous b) du règlement:
-Folketrygdkontoret for utenlandssaker (bureau national des assurances sociales à
-l’étranger), Oslo.
-2. Pour l’application de l’art. 14bis, par. 1, sous a) du règlement, lorsque l’activité
-est exercée en Norvège:
-bureau local des assurances de la municipalité où réside l’intéressé.
-3. Pour l’application de l’art. 14, par. 1, points a) et b), du règlement, si l’intéressé
-est détaché en Norvège:
-Le bureau local d’assurance dans la municipalité où l’employeur a son siège central,
-et si l’employeur n’a pas de siège central en Norvège, Stavanger trygdekontor (bureau local d’assurance de Stavanger), Stavanger.
-4. Pour l’application de l’art. 14, par. 2 et 3, du règlement:
-bureau d’assurances local de la municipalité où réside l’intéressé.
-5. Pour l’application de l’art. 14bis, par. 2, du règlement:
-bureau d’assurances local de la municipalité où est exercée l’activité.
-6. Pour l’application de l’art. 14ter, par. 1 et 2, du règlement:
-Folketrygdkontoret for utenlandssaker (bureau national d’assurances sociales à
-l’étranger), Oslo.
-7. Pour l’application de l’art. 17 du règlement:
-a)
-
-Folketrygdkontoret for utenlandssaker (bureau national d’assurances sociales
-à l’étranger), Oslo
-
-b)
-
-Stavanger trygdekontor (bureau local d’assurance de Stavanger), Stavanger
-Pour le cas particulier de:
-i) personnes travaillant en Norvège pour un employeur étranger n’ayant
-pas de siège social en Norvège;
-ii) personnes travaillant en Norvège pour un employeur ayant son siège social à Stavanger.
-
-8. Pour l’application des art. 36, 63 et 87 du règlement et des art. 102, par. 2,
-et 105, par. 1, du règlement d’application:
-Rikstrygdeverket (administration nationale des assurances), Oslo
-
-125
-
-0.632.31
-
-Régimes douaniers
-
-9. Pour l’application des autres dispositions des chap. 1, 2, 3, 4, 5, 7 et 8, du titre
-III, du règlement et des dispositions y relatives du règlement d’application:
-Rikstrygdeverket (administration nationale des assurances), Oslo, et ses organismes
-désignés (Folketrygdkontoret for utenlandssaker, Oslo (bureau national d’assurances
-sociales à l’étranger), organismes locaux et régionaux d’assurances).
-10. Pour l’application du chap. 6 de la partie III du règlement et des dispositions y
-relatives du règlement d’application:
-Arbeidsdirektoratet (office de l’emploi), Oslo et ses organismes désignés.
-11. Pour l’application de l’art. 10bis du règlement et de l’art. 2 du règlement
-d’application:
-Folketrygdkontoret for utenlandssaker (bureau national d’assurances sociales à
-l’étranger), Oslo.
-12. Pour le régime d’assurance pension des marins:
-a)
-
-bureau d’assurances local du lieu de résidence lorsque l’intéressé réside en
-Norvège
-
-b)
-
-Folketrygdkontoret for utenlandssaker (bureau national d’assurances sociales
-à l’étranger), Oslo, en relation avec le service de prestations aux personnes
-résidant à l’étranger, au titre de ce régime.
-
-13. Prestations au titre de la loi no 26 du 28 juillet 1949 concernant la caisse de
-retraite du service public norvégien (lov av 28. juli 1949 nr 26 om Statens
-Pensjonskasse):
-Statens Pensjonskasse (caisse de retraite du service public norvégien).
-ZD. Suisse
-1. Pour l’application de l’art. 11, par. 1, du règlement d’application:
-a)
-
-en relation avec l’art. 14, par. 1, et l’art. 14ter, par. 1, du règlement:
-Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung –
-Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
-Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità
-– compétente;
-
-b)
-
-en relation avec l’art. 17 du règlement:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-2. Pour l’application de l’art. 11bis, par. 1, du règlement d’application:
-a)
-
-126
-
-en relation avec l’art. 14bis, par. 1, et l’art. 14ter, par. 2, du règlement:
-Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung –
-Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
-Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità
-– compétente;
-
-AELE. Conv.
-
-b)
-
-0.632.31
-
-en relation avec l’art. 17 du règlement:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-3. Pour l’application de l’art. 12bis du règlement d’application:
-Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de
-compensation de l’assurance-vieillesse, survivants et invalidité – Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità – compétente.
-4. Pour l’application de l’art. 13, par. 2 et 3, et de l’art. 14, par. 1 et 2,
-du règlement d’application:
-Eidgenössische Ausgleichskasse, Bern – Caisse fédérale de compensation, Berne –
-Cassa federale di compensazione, Berna.
-5. Pour l’application de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 82, par. 2, et
-de l’art. 86, par. 2, du règlement d’application:
-Gemeindeverwaltung – Administration communale – Amministrazione communale,
-du lieu de résidence.
-6. Pour l’application de l’art. 80, par. 2, et de l’art. 81 du règlement d’application:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit – Secrétariat d’Etat à
-l’économie, Direction du travail – Segretariato di Stato dell’economia, Direzione del
-lavoro.
-7. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-en relation avec l’art. 36 du règlement:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal,
-Soleure – Istituzione commune LAMal, Soletta.
-
-b)
-
-en relation avec l’art. 63 du règlement:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
-
-c)
-
-en relation avec l’art. 70 du règlement:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit – Secrétariat d’Etat à
-l’économie, Direction du travail – Segretariato di Stato dell’economia, Direzione del lavoro.
-
-8. Pour l’application de l’art. 113, par. 2, du règlement d’application:
-a)
-
-en relation avec l’art. 20, par. 1, du règlement d’application:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LAMal,
-Soleure – Istituzione commune LAMal, Soletta.
-
-b)
-
-en relation avec l’art. 62, par. 1, du règlement d’application:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale Suisse
-d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.»
-
-127
-
-0.632.31
-
-Régimes douaniers
-
-11. l’annexe 11 est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-Néant.
-ZD. Suisse
-Néant.»
-3. 398 L 0049: Directive 98/49 CE du Conseil du 29 juin 1998 (JO L 209 du
-25.7.1998 p.46) relative à la sauvegarde des droits à pension complémentaire des
-travailleurs salariés et non salariés qui se déplacent à l’intérieur de la Communauté.
-
-Section B
-Actes que les parties contractantes prennent en considération
-4.1
-
-373 Y 0919(02): Décision no 74, du 22 février 1973, concernant l’octroi des
-soins médicaux en cas de séjour temporaire, en application de l’art. 22, par.
-1, point a) i), du règlement (CEE) no 1408/71 et de l’art. 21 du règlement
-(CEE) no 574/72 (JO C 75 du 19.9.1973, p. 4).
-
-4.2
-
-373 Y 0919(03): Décision no 75, du 22 février 1973, concernant l’instruction
-des demandes en révision introduites sur la base de l’art. 94, par. 5, du règlement (CEE) no 1408/71 par les titulaires de pension d’invalidité (JO C 75 du
-19.9.1973, p. 5).
-
-4.3
-
-373Y 0919(06): Décision no 78, du 22 février 1973, concernant l’interprétation de l’art. 7, par. 1, point a), du règlement (CEE) no 574/72, relatif
-aux modalités d’application des clauses de réduction ou de suspension (JO C
-75 du 19.9.1973, p. 8).
-
-4.4
-
-373 Y 0919(07): Décision no 79, du 22 février 1973, concernant l’interprétation de l’art. 48 par. 2 du règlement (CEE) no 1408/71, relatif à la totalisation des périodes d’assurance et des périodes assimilées en matière
-d’assurance invalidité-vieillesse-décès (JO C 75 du 19.9.1973, p. 9).
-
-4.5
-
-373 Y 0919(09): Décision no 81, du 22 février 1973, concernant la totalisation des périodes d’assurance accomplies dans un emploi déterminé,en application de l’art. 45, par. 2, du règlement (CEE) no 1408/71 (JO C 75 du
-19.9.1973, p. 11).
-
-4.6
-
-373 Y 0919(11): Décision no 83, du 22 février 1973, concernant l’interprétation de l’art. 68, par. 2, du règlement (CEE) no 1408/71 et de l’art. 82
-
-128
-
-AELE. Conv.
-
-0.632.31
-
-du règlement (CEE) no 574/72, relatifs aux majorations des prestations de
-chômage pour charge de famille (JO C 75 du 19.9.1973, p. 14).
-4.7
-
-373 Y 0919(13): Décision no 85, du 22 février 1973, concernant l’interprétation de l’art. 57, par. 1, du règlement (CEE) no 1408/71 et de l’art. 67,
-par. 3 du règlement (CEE) no 574/72, relatif à la détermination de la législation applicable et de l’institution compétente pour l’octroi des prestations de
-maladies professionnelles (JO C 75 du 19.9.1973, p. 17).
-
-4.8
-
-373 Y 1113(02): Décision no 86, du 24 septembre 1973, concernant les
-modalités de fonctionnement et la composition de la Commission des
-comptes près la Commission administrative des Communautés européennes
-pour la sécurité sociale des travailleurs migrants (JO C 96 du 13.11.1973,
-p. 2) modifiée par:
-395 D 0512: Décision no 159, du 3 octobre 1995 (JO L 294, 8.12.95, p. 38).
-
-4.9
-
-374 Y 0720(06): Décision no 89, du 20 mars 1973, concernant
-l’interprétation de l’art. 16, par. 1 et 2, du règlement (CEE) no 1408/71 du
-Conseil relatif aux membres du personnel de service des missions diplomatiques ou postes consulaires (JO no C 86 du 20.7.1974, p. 7).
-
-4.10
-
-374 Y 0720(07): Décision no 91, du 12 juillet 1973, concernant l’interprétation de l’art. 46, par. 3, du règlement (CEE) no 1408/71 du Conseil relatif à la liquidation des prestations dues au titre du par. 1 dudit art. (JO C 86
-du 20.7.1974, p. 8).
-
-4.11
-
-374 Y 0823(04): Décision no 95, du 24 janvier 1974, concernant l’interprétation de l’art. 46, par. 2, du règlement (CEE) no 1408/71 relatif au calcul
-«prorata temporis» des pensions (JO C 99 du 23.8.1974, p. 5).
-
-4.12
-
-374 Y 1017(03): Décision no 96, du 15 mars 1974, concernant la revision
-des droits aux prestations en application de l’art. 49, par. 2, du règlement
-(CEE) no 1408/71 du Conseil (JO C 126 du 17.10.1974, p. 23).
-
-4.13
-
-375 Y 0705(02): Décision no 99, du 13 mars 1975, concernant
-l’interprétation de l’art. 107 par. 1 du règlement (CEE) no 574/72 quant à
-l’obligation de recalculer les prestations en cours (JO C 150 du 5.7.1975, p.
-2).
-
-4.14
-
-375 Y 0705(03): Décision no 100, du 23 janvier 1975, concernant le remboursement des prestations en espèces servies par les institutions du lieu de
-résidence ou de séjour pour le compte de l’institution compétente et les modalités du remboursement de ces prestations (JO C 150 du 5.7.1975, p. 3).
-
-4.15
-
-376 Y 0526(03): Décision no 105, du 19 décembre 1975, concernant
-l’application de l’art. 50 du règlement (CEE) no 1408/71 (JO C 117 du
-26.5.1976, p. 3).
-
-4.16
-
-...
-
-4.17
-
-383 Y 0115: Décision no 115, du 15 décembre 1982, concernant l’octroi des
-prothèses, du grand appareillage et d’autres prestations en nature de grande
-importance qui sont visés à l’art. 24, par. 2, du règlement (CEE) no 1408/71
-du Conseil (JO C 193 du 20.7.1983, p. 7).
-129
-
-0.632.31
-4.18
-
-Régimes douaniers
-
-383 Y 0117: Décision no 117, du 7 juillet 1982, relative aux conditions
-d’application de l’art. 50, par. 1, point a), du règlement (CEE) no 574/72 du
-Conseil, du 21 mars 1972 (JO C 238 du 7.9.1983, p. 3).
-Aux fins de la présente convention, la décision est adaptée comme suit:
-A l’art. 2, le par. 2 est complété comme suit:
-«Islande
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík.
-Liechtenstein
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung (Assurance vieillesse, survivants et invalidité du Liechtenstein), Vaduz.
-Norvège
-Rikstrygdeverket (Administration nationale des assurances), Oslo.
-Suisse
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.»
-
-4.19
-
-...
-
-4.20
-
-383 Y 1102 (03): Décision no 119, du 24 février 1983, concernant l’interprétation des art. 76 et 79, par. 3, du règlement (CEE) no 1408/71, ainsi que
-de l’art. 10, par. 1, du règlement (CEE) no 574/72, relatifs aux cumuls de
-prestations ou allocations familiales (JO C 295 du 2.11.1983, p. 3).
-
-4.21
-
-383 Y 0121: Décision no 121, du 21 avril 1983, concernant l’interprétation
-de l’art. 17, par. 7, du règlement (CEE) no 574/72, relatif à l’octroi des prothèses, du grand appareillage et d’autres prestations en nature de grande importance (JO C 193 du 20.7.1983, p. 10).
-
-4.22
-
-386 Y 0126: Décision no 126, du 17 octobre 1985, concernant l’application
-des art. 14, par. 1, point a), 14bis, par. 1, point a), et 14ter, par. 1 et 2, du règlement (CEE) no 1408/71 (JO C 141 du 7.6.1986, p. 3).
-
-4.23
-
-387 Y 1009(01): Décision no 132, du 23 avril 1987, concernant l’interprétation de l’art. 40, par. 3, point a) ii), du règlement (CEE) no 1408/71 du
-Conseil du 14 juin 1971 (JO C 271 du 9.10.1987, p. 3).
-
-4.24
-
-387 Y 1022(01): Décision no 133, du 2 juillet 1987, concernant l’application
-de l’art. 17, par. 7, et de l’art. 60, par. 6, du règlement (CEE) no 574/72 (JO
-C 284 du 22.10.1987, p. 3, et JO C 64 du 9.3.1988, p. 13).
-
-4.25
-
-388 Y 0309(01): Décision no 134, du 1er juillet 1987, concernant l’interprétation de l’art. 45, par. 2, du règlement (CEE) no 1408/71, relatif à la totalisation des périodes d’assurance accomplies dans une profession soumise à
-un régime spécial dans un ou plusieurs Etats membres (JO C 64 du 9.3.1988,
-p. 4).
-
-4.26
-
-388 Y 0309(03): Décision no 135, du 1er juillet 1987, concernant l’octroi des
-prestations en nature visées aux art. 17, par. 7, et 60, par. 6, du règlement
-(CEE) no 574/72 et la notion d’urgence au sens de l’art. 20 du règlement
-
-130
-
-AELE. Conv.
-
-0.632.31
-
-(CEE) no 1408/71 et d’urgence absolue au sens des art. 17, par. 7, et 60, par.
-6, du règlement (CEE) no 574/72 (JO C 281 du 9.3.1988, p. 7).
-Aux fins de la présente convention, la décision est adaptée comme suit:
-A l’art. 2, le par. 2 est complété comme suit:
-«– CHF 800 pour l’institution de résidence suisse;
-– Euro 500 pour l’institution du lieu de résidence en Islande, au Liechtenstein et en Norvège.»
-4.27
-
-388 Y 0309(01): Décision no 136, du 1er juillet 1987, concernant l’interprétation de l’art. 45, par. 1 à 3, du règlement (CEE) no 1408/71 du Conseil, relatif à la prise en considération des périodes d’assurance accomplies sous la
-législation d’autres Etats membres pour l’acquisition, le maintien ou le recouvrement du droit à prestations (JO C 64 du 9.3.1988, p. 7).
-Aux fins de la présente convention, la décision est adaptée comme suit:
-L’annexe est complétée par le texte suivant:
-«ZA. Islande
-Néant.
-ZB. Liechtenstein
-Néant.
-ZC. Norvège
-Néant.
-ZD. Suisse
-Néant.»
-
-4.28
-
-389 Y 0606(01): Décision no 137, du 15 décembre 1988, concernant
-l’application de l’art. 15, par. 3, du règlement (CEE) no 574/72 (JO C 140 du
-6.6.1989, p. 3).
-
-4.29
-
-389 Y 1115(01): Décision no 138, du 17 février 1989, concernant l’interprétation de l’art. 22, par. 1, point c), i), du règlement (CEE) no 1408/71 du
-Conseil dans le cas de transplantation d’organes ou d’autre intervention chirurgicale qui exige des analyses d’échantillons biologiques, l’intéressé ne se
-trouvant pas dans l’Etat membre où les analyses sont effectuées (JO C 287
-du 15.11.1989, p. 3).
-
-4.30
-
-390 Y 0412(01): Décision no 139, du 30 juin 1989, concernant la date à
-prendre en considération pour déterminer les taux de conversion visés à
-l’art. 107 du règlement (CEE) no 574/72, à appliquer lors du calcul de certaines prestations et cotisations (JO C 94 du 12.4.1990, p. 3).
-
-4.31
-
-390 Y 0412(02): Décision no 140, du 17 octobre 1989, concernant le taux de
-conversion à appliquer par l’institution du lieu de résidence d’un travailleur
-frontalier en chômage complet au dernier salaire perçu par ce travailleur
-dans l’Etat compétent (JO C 94 du 12.4.1990, p. 4).
-
-4.32
-
-...
-131
-
-0.632.31
-4.33
-
-Régimes douaniers
-
-390Y 0330(01): Décision no 142, du 13 février 1990, concernant
-l’application des art. 73, 74 et 75 du règlement (CEE) no 1408/71 (JO C 80
-du 30.3.1990, p. 7).
-Aux fins de la présente convention, la décision est adaptée comme suit:
-a) le point 1 n’est pas applicable;
-b) le point 3 n’est pas applicable.
-
-4.34
-
-391 D 0140: Décision no 144, du 9 avril 1990, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/ 71 et
-(CEE) no 574/72 du Conseil (E 401-E 410 F) (JO L 71 du 18.3.1991, p. 1).
-
-4.35
-
-391 D 0425: Décision no 147, du 11 octobre 1990, concernant l’application
-de l’art. 76 du règlement (CEE) no 1408/71 (JO L 235 du 23.8.1991, p. 21)
-modifiée par: 395 D 2353: Décision no 155, du 6 juillet 1994 (E 401 à 411)
-(JO L 209, 5.9.1995, p. 1).
-
-4.36
-
-393 D 0068: Décision no 148, du 25 juin 1992, concernant l’utilisation de
-l’attestation concernant la législation applicable (E 101) en cas de détachements n’excédant pas trois mois (JO L 22 du 30.1.1993, p. 124).
-
-4.37
-
-393 D 0825: Décision no 150, du 26 juin 1992, concernant l’application des
-art. 77, 78 et 79, par. 3, du règlement (CEE) no 1408/71 et de l’art. 10, par. 1,
-point b), ii), du règlement (CEE) no 574/72 (JO C 229 du 25.8.1993, p. 5).
-Aux fins de la présente convention, la décision est adaptée comme suit:
-L’annexe est complétée par le texte suivant:
-«ZA. Islande
-Tryggingastofnun ríkisins (Administration des assurances sociales), Laugavegur 114, 150 Reykjavík.
-ZB. Liechtenstein
-1. Pour les prestations familiales:
-Liechtensteinische Familienausgleichskasse (caisse de compensation familiale du Liechtenstein)
-2. Pour les pensions d’orphelins:
-Liechtensteinische Alters- und Hinterlassenenversicherung (assurance vieillesse et survivants du Liechtenstein).
-ZC. Norvège
-Folketrygdkontoret for Utenlandssaker (bureau national des assurances
-sociales à l’étranger), Oslo.
-ZD. Suisse
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.»
-
-132
-
-AELE. Conv.
-
-4.38
-
-0.632.31
-
-394 D 0602 Décision no 151, du 22 avril 1993, concernant l’application de
-l’art. 10bis du règlement (CEE) no 1408/71 et de l’art. 2 du règlement (CEE)
-no 1247/92 (JO L 244 du 19.9.1994, p. 1).
-Aux fins de la présente convention, la décision est adaptée comme suit:
-L’annexe est complétée par le texte suivant:
-«13. Islande:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Laugavegur 114, 150 Reykjavík.
-14. Norvège:
-Folketrygdkontoret for Utenlandssaker (bureau national des assurances
-sociales à l’étranger), Oslo.
-15. Liechtenstein:
-– Amt für Gesundheit (Office de la santé) en ce qui concerne les allocations familiales.
-– Liechtensteinische Alters- und Hinterlassenenversicherung (assurance
-vieillesse et survivants du Liechtenstein) concernant les allocations
-pour les veufs, prestations complémentaires à l’assurance vieillesse,
-survivants et invalidité et concernant les allocations pour impotents.
-– Liechtensteinische Invalidenversicherung (assurance invalidité du
-Liechtenstein) concernant les allocations pour les personnes aveugles.
-16. Suisse:
-1. Invalidité, vieillesse et décès
-a) Assurance-invalidité:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-b) Prévoyance professionnelle:
-Auffangeinrichtung – Institution supplétive – Fondazione istituto colletore LPP.
-2. Chômage
-Staatssekretariat für Wirtschaft – Secrétariat d’Etat à l’économie –
-Segretariato di Stato dell’economia.
-3. Prestations familiales
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.»
-
-4.39
-
-394 D 0604: Décision no 153, du 7 octobre 1993, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71et
-(CEE) no 574/72 (E 001, E 103 – E 127) (JO L 244 du 19.9.1994, p. 22).
-
-4.40
-
-394 D 0605: Décision no 154, du 8 février 1994, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71et
-
-133
-
-0.632.31
-
-Régimes douaniers
-
-(CEE) no 574/72 du Conseil (E 301, E 302, E 303) (JO L 244 du 19.9.1994,
-p. 123).
-4.41
-
-395 D 0353: Décision no 155, du 6 juillet 1994, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 401 – E 411) (JO L 244 du 5.9.1995, p. 1).
-
-4.42
-
-395 D 0419: Décision no 156, du 7 avril 1995, concernant les règles de
-priorité en matière de droits à l’assurance-maladie et maternité (JO L 249 du
-17.10.1995, p. 41).
-
-4.43
-
-396 D 0732: Décision no 158, du 27 novembre 1995, concernant les modèles
-de formulaires nécessaires à l’application des règlements (CEE) no 1408/71
-et (CEE) no 574/72 du Conseil (E 201-E215) (JO L 336 du 27.12.1996, p. 1).
-
-4.44
-
-395 D 0512: Décision no 159, du 3 octobre 1995, portant modification de la
-décision no 8/6, du 24 septembre 1973 concernant les modalités de fonctionnement et la composition de la Commission des comptes près la Commission administrative des Communautés européennes pour la sécurité sociale
-des travailleurs migrants (JO L 294 du 8.12.1995, p. 38).
-
-4.45
-
-396 D 0172: Décision no 160, du 28 novembre 1995, concernant la portée de
-l’art. 71, par. 1, point b), ii), du règlement (CEE) no 1408/71 du Conseil relatif au droit aux prestations de chômage des travailleurs autres que les travailleurs frontaliers qui, au cours de leur dernier emploi, résidaient sur le territoire d’un Etat membre autre que l’Etat compétent (JO C 49 du 28.2.1996,
-p. 31).
-
-4.46 à 4.48
-
-...
-
-4.49
-
-397 D 0533: Décision no 164, du 27 novembre 1996, concernant les modèles
-de formulaires nécessaires à l’application des règlements (CEE) no 1408/71
-et (CEE) no 574/72 (E 101 et E 102) (JO L 216 du 8.8.1997, p. 85).
-
-4.50
-
-397 D 0823: Décision no 165, du 30 juin 1997, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/ 71 et
-(CEE) no 574/72 (E 128 et E 128B) (JO L 341 du 12.12.1997, p. 61).
-
-4.51
-
-398 D 0441: Décision no 166 du 2 octobre 1997 concernant la modification à
-apporter aux formulaires E 106 et E 109 (JO L 195 du 11.07.1998, p. 25).
-
-4.52
-
-398 D 0442: Décision no 167 du 2 décembre 1997 modifiant la décision
-no 146 du 10 octobre 1990 concernant l’interprétation de l’art. 94, par. 9 du
-règlement (CEE) no 1408/71 (JO L 195 du 11.7.1998, p. 35).
-
-4.53
-
-398 D 0443: Décision no 168 du 11 juin 1998 concernant la modification à
-apporter aux formulaires E 121 et E 127 et la suppression du formulaire
-E 122 (JO L 195 du 11.7.1998, p. 37).
-
-4.54
-
-398 D 0444: Décision no 169 du 11 juin 1998 concernant les modes de
-fonctionnement et la composition de la commission technique pour le traitement de l’information près la commission administrative pour la sécurité sociale des travailleurs migrants (JO L 195 du 11.7.1998, p.46).
-
-134
-
-AELE. Conv.
-
-0.632.31
-
-4.55
-
-398 D 0565: Décision no 170 du 11 juin 1998 portant révision de la décision
-no 141 du 17 octobre 1989 concernant l’établissement des inventaires prévus
-à l’art. 94, par. 4, et à l’art. 95, par. 4, du règlement (CEE) no 574/72 du
-Conseil du 21 mars 1972 (JO L 275 du 10.10.1998, p. 40).
-
-4.56
-
-399 D 0370: Décision no 171, du 9 décembre 1998, portant modification de
-la décision no 135 du 1er juillet 1987 concernant l’octroi des prestations en
-nature visées aux art. 17, par. 7, et 60, par. 6, du règlement (CEE) no 574/72
-et la notion d’urgence au sens de l’art. 20 du règlement (CEE) no 1408/71 et
-d’urgence absolue au sens des art. 17, par. 7, et 60, par. 6, du règlement
-(CEE) no 574/72 (JO L 143 du 8.6.1999, p. 11).
-
-4.57
-
-399 D 0371: Décision no 172, du 9 décembre 1998, concernant le modèle
-des formulaires nécessaires à l’application des règlements (CEE) no 1408/71
-et (CEE) no 574/72 (E 101) (JO L 143 du 8.6.1999, p. 13), comme corrigé
-par JO L 159, 25.6.1999, p. 67.
-
-4.58
-
-32000 D 0129(01): Décision no 173, du 9 décembre 1998, concernant les
-modalités communes adoptées par les Etats membres en vue du remboursement entre les institutions après le passage à l’euro (JO C 27 du 29.1.2000,
-p. 21).
-
-4.59
-
-32000 D 0141: Décision no 174, du 20 avril 1999, concernant l’interprétation
-de l’art. 22bis du règlement (CEE) nº 1408/71 (JO L 47 du 19.2.2000, p. 30).
-
-4.60
-
-32000 D 0142: Décision no 175, du 23 juin 1999, concernant l’interprétation
-de la notion de ‹prestations en nature› en cas de maladie ou de maternité visée à l’art. 19, par. 1 et 2, aux art. 22, 22bis et 22ter, à l’art. 25, par. 1, 3 et 4, à
-l’art. 26, à l’art. 28, par. 1, ainsi qu’aux art. 28bis, 29, 31, 34bis et 34ter du règlement (CEE) no 1408/71 du Conseil et concernant la détermination des
-montants à rembourser en vertu des art. 93, 94 et 95 du règlement (CEE)
-no 574/72 ainsi que les avances à verser en application du par. 4 de l’art. 102
-du même règlement (JO L 47 du 19.2.2000, p. 32).
-
-4.61
-
-32000 D 0582: Décision no 176 du 24 juin 1999 concernant le remboursement par l’institution compétente d’un Etat membre des frais exposés lors
-d’un séjour dans un autre Etat membre selon la procédure visée à l’art. 34,
-par. 4, du règlement (CEE) no 574/72 (96/249/CE) (JO L 243 du 28.9.2000,
-p. 42).
-
-4.62
-
-32000 D 0748: Décision no 177 du 5 octobre 1999 concernant les formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et (CEE)
-no 574/72 du Conseil (E 128 et E 128 B) (JO L 302 du 1.12.2000, p. 65)
-
-4.63
-
-32000 D 0749: Décision no 178 du 9 décembre 1999 sur l’interprétation de
-l’art. 111, par. 1 et 2, du règlement (CEE) no 574/72 (JO L 302 du
-1.12.2000, p. 71).
-
-4.64
-
-32002 D 0154: Décision no 179 du 18 avril 2000 concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 111, E 111 B, E 113 à E 118 et E 125 à E
-127) (JO L 54 du 25.2.2002, p. 1).
-
-135
-
-0.632.31
-
-Régimes douaniers
-
-4.65
-
-32001 D 0070: Décision no 180 du 15 février 2000 concernant les modèles
-de formulaires nécessaires à l’application des règlements (CEE) no 1408/71
-et (CEE) no 574/72 du Conseil (E 211 et E 212) (JO L 23 du 25.1.2001, p.
-33).
-
-4.66
-
-32001 D 0891: Décision no 181 du 13 décembre 2000 concernant
-l’interprétation des art. 14, par. 1, 14bis, par. 1, et 14ter, par. 1 et 2, du règlement (CEE) no 1408/71 du Conseil relatif à la législation applicable aux travailleurs salariés détachés et aux travailleurs non salariés qui exercent temporairement une activité en dehors de l’Etat compétent (JO L 329 du
-14.12.2001, p. 73).
-
-4.67
-
-32001 D 0655: Décision no 182 du 13 décembre 2000 concernant
-l’établissement d’un cadre commun pour la collecte de données sur la liquidation des demandes de pension (JO L 230 du 28.8.2001, p. 20).
-
-4.68
-
-...
-
-4.69
-
-32002 D 0864: Décision 184 du 10 décembre 2001 concernant les modèles
-de formulaires nécessaires à l’application desrèglements (CEE) no 1408/71
-et (CEE) no 574/72 du Conseil(E 201 à E 207, E 210, E 213 et E 215) (JO L
-304, 6.11.2002, p. 1), comme corrigée par JO L 315, 19.11.2002, p. 22.
-
-4.70
-
-32003 D 0148: Décision no 185 du 27 juin 2002 (JO L 55, 1.3.2003, p. 74),
-comme corrigée par JO L 173, 11.7.2003, p. 44.
-
-4.71
-
-32003 D 0149: Décision no 186 du 27 juin 2002 concernant le modèle de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 101)(JO L 55, 1.3.2003, p. 80).
-
-4.72
-
-32003 D 0251: Décision no 187 du 27 juin 2002 concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 111 et E 111B) (JO L 93, 10.4.2003, p. 40).
-
-4.73
-
-32003 D 0306: Décision no 188 du 10 décembre 2002 concernant les modèles de formulaires nécessaires à l’application du règlement (CEE) no
-574/72 du Conseil (E 210 et E 211) (JO L 112, 6.5.2003, p. 12).
-
-4.74
-
-32003 D 0751: Décision no 189 du 18 juin 2003 visant à remplacer par la
-carte européenne d’assurance maladie les formulaires nécessaires à
-l’application des règlements (CEE) no 1408/71 et (CEE) no 574/72 du Conseil en ce qui concerne l’accès aux soins pendant un séjour temporaire dans
-un Etat membre autre que l’Etat compétent ou de résidence (JO L 276,
-27.10.2003, p. 1).
-
-4.75
-
-32003 D 0752: Décision no 190 du 18 juin 2003 concernant les caractéristiques techniques de la carte européenne d’assurance maladie (JO L 276,
-27.10.2003, p. 4).
-Aux fins de la présente Convention, les dispositions de la Décision devront
-être lues avec l’adaptation suivante:
-En accord avec le point 3.3.2 de l’annexe à la Décision, les cartes européennes d’assurance maladie à établir dans les Etats membres de l’EEE
-AELE ne porteront pas les étoiles européennes. Un Etat membre de l’EEE
-
-136
-
-AELE. Conv.
-
-0.632.31
-
-AELE devrait toutefois avoir la possibilité d’insérer les étoiles à une étape
-ultérieure si nécessaire.
-4.76
-
-32003 D 0753: Décision no 191 du 18 juin 2003 relative au remplacement
-des formulaires E 111 et E 111 B par la carte européenne d’assurance maladie (JO L 276, 27.10.2003, p. 19).
-
-4.77
-
-32004 D 0324: Décision no 192 du 29 octobre 2003 relative aux conditions
-d’application
-de
-l’art.
-50(1)(b)
-du
-règlement
-(CEE)
-no 574/72 du Conseil (JO L 104, 8.4.2004, p. 114).»
-Aux fins de la présente Convention, les dispositions de la Décision doivent
-être lues avec les adaptations suivantes:
-Les éléments suivants seront ajoutés au point 2(4):
-«Islande:
-Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavik.
-Liechtenstein:
-Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
-(Assurance vieillesse, survivants et invalidité du Liechtenstein), Vaduz.
-Norwegen:
-Arbeids- og velferdsdirektoratet (Directoire du travail et des affaires sociales), Oslo.
-Suisse:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.»
-
-4.78
-
-32004 D 0325: Décision no 193 du 29 octobre 2003 concernant le traitement
-des demandes de pensions (JO L 104, 8.4.2004, p. 123).
-
-4.79
-
-32004 D 0327: Décision no 194 du 17 décembre 2003 concernant
-l’application uniforme de l’art. 22(1)(a)(i) du règlement (CEE)
-no 1408/71 du Conseil dans l’Etat membre du séjour (JO L 104, 8.4.2004, p.
-127).
-
-4.80
-
-32004 D 0481: Décision no 195 du 23 mars 2004 relative à l’application
-uniforme
-de
-l’art.
-22(1)(a)(i)
-du
-règlement
-(CEE)
-no 1408/71 en ce qui concerne les prestations relatives à la
-grossesse et à l’accouchement (JO L 160, 30.4.2004, p. 134), comme corrigée par JO L 212, 12.6.2004, p. 82.
-
-4.81
-
-32004 D 0482: Décision no 196 du 23 mars 2004 en application de l’art.
-22(1a) du règlement (CEE) no 1408/71 (JO L 160, 30.4.2004, p. 136),
-comme corrigée par JO L 212, 12.6.2004, p. 83.
-
-4.82
-
-32004 D 0777: Décision no 197 du 23 mars 2004 relative aux périodes
-transitoires pour l’introduction de la carte européenne d’assurance maladie
-conformément à l’art. 5 de la décision no 191 (JO L 343, 19.11.2004, p. 28).
-
-137
-
-0.632.31
-4.83
-
-138
-
-Régimes douaniers
-
-32004 D 0562: Décision no 198 du 23 mars 2004 concernant le remplacement et la suppression des modèles de formulaires nécessaires à l’application
-des règlements (CEE) no 1408/71 et 574/72 du Conseil (E110, E111, E111B,
-E113, E114, E119, E128, E128B) (JO L 259, 5.8.2004, p. 1).
-
-AELE. Conv.
-
-0.632.31
-
-Section C
-Actes dont les Parties contractantes prennent acte
-Les Etats membres prennent acte de la teneur des actes suivants:
-5.1
-
-Recommandation no 14, du 23 janvier 1975, concernant la délivrance du formulaire E 111 aux travailleurs détachés (adoptée par la Commission administrative au cours de sa 139e session du 23 janvier 1975).
-
-5.2
-
-Recommandation no 15, du 19 décembre 1980, concernant la détermination
-de la langue d’émission des formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et 574/72 du Conseil (adoptée par la Commission administrative au cours de sa 176e session du 19 décembre 1980).
-
-5.3
-
-385 Y 0016: Recommandation no 16, du 12 décembre 1984, concernant la
-conclusion d’accords en vertu de l’art. 17 du règlement (CEE) no 1408/71 du
-Conseil (JO C 273 du 24.10.1985, p. 3).
-
-5.4
-
-385 Y 0017: Recommandation no 17, du 12 décembre 1984, concernant les
-renseignements statistiques à fournir annuellement en vue de l’établissement
-des rapports de la Commission administrative (JO C 273 du 24.10.1985,
-p. 3).
-
-5.5
-
-386 Y 0028: Recommandation no 18, du 28 février 1986, relative à la législation applicable aux chômeurs occupés à temps réduit dans un Etat
-membre autre que l’Etat de résidence (JO C 284 du 11.11.1986, p. 4).
-
-5.6
-
-392 Y 0019: Recommandation no 19 du 24 novembre 1992 concernant
-l’amélioration de la coopération entre Etats membres dans l’application de la
-réglementation communautaire (JO 199 du 23.7.1993, p. 11).
-
-5.7
-
-396 Y 0592: Recommandation no 20, du 31 mai 1996, concernant
-l’amélioration de la gestion et du règlement des créances réciproques (JO L
-259 du 12.10.1996, p. 19)
-
-5.8
-
-397 Y 0304(01): Recommandation no 21, du 28 novembre 1996, concernant
-l’application de l’art. 69, par. 1, point a), du règlement (CEE) no 1408/71
-aux chômeurs qui accompagnent leur conjoint employé dans un Etat membre
-autre que l’Etat compétent (JO C 67 du 4.3.1997, p. 3).
-
-5.9
-
-380 Y 0609(03): Mise à jour des déclarations des Etats membres prévues à
-l’art. 5 du règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés et à leur
-famille qui se déplacent à l’intérieur de la Communauté (JO C 139 du
-9.6.1980, p. 1).
-
-6.0
-
-381 Y 0613(01): Déclarations de la Grèce prévues à l’art. 5 du règlement
-(CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à l’application des régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent à l’intérieur de la Communauté (JO C 143 du 13.6.1981, p. 1).
-
-6.1
-
-386 Y 0609(01): Mise à jour des déclarations des Etats membres prévues à
-l’art. 5 du règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés et à leur
-
-139
-
-0.632.31
-
-Régimes douaniers
-
-famille qui se déplacent à l’intérieur de la Communauté (JO C 338 du
-31.12.1986, p. 1).
-6.2
-
-C/107/87/p. 1: Déclarations des Etats membres prévues à l’art. 5 du Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à l’application
-des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
-salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté (JO C 107 du 22.4.1987, p. 1).
-
-6.3
-
-C/323/80/p. 1: Notifications au Conseil par les gouvernements de la République fédérale d’Allemagne et du Grand-Duché de Luxembourg au sujet de
-la conclusion d’un accord entre ces deux gouvernements concernant diverses
-questions de sécurité sociale, en application des art. 8 par. 2 et 96 du règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à l’application
-des régimes de sécurité sociale aux travailleurs salariés et à leur famille qui
-se déplacent à l’intérieur de la Communauté (JO C 323 du 11.12.1980, p. 1).
-
-6.4
-
-L/90/87/p. 39: Déclaration de la République française faite en application de
-l’art. 1, point j), du règlement (CEE) no 1408/71 du Conseil relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté (JO L 90 du 2.4.1987, p. 39).
-
-6.5
-
-32003 H 0023: Recommandation no 23 du 29 octobre 2003 concernant le
-traitement des demandes de pensions (JO L 104, 8.4.2004, p.125).
-
-140
-
-AELE. Conv.
-
-0.632.31
-
-Protocole 1 à l’appendice 2
-Assurance-chômage
-1. En ce qui concerne l’assurance-chômage des travailleurs salariés au bénéfice
-d’un titre de séjour d’une durée inférieure à un an, le régime suivant est applicable:
-1.1 Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale exigée par la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas
-d’insolvabilité (LACI)76 et qui remplissent en outre les autres conditions du droit à
-l’indemnité de chômage ont droit aux prestations de l’assurance-chômage dans les
-conditions prévues par la loi.
-1.2 Une partie du produit des cotisations perçues pour les travailleurs ayant cotisé
-pendant une période trop courte pour avoir le droit à l’indemnité de chômage en
-Suisse conformément au point 1.1 sont rétrocédées à leurs Etats d’origine selon les
-modalités prévues au point 1.3, à titre de contribution aux coûts des prestations versées à ces travailleurs en cas de chômage complet; ces travailleurs n’ont dès lors pas
-droit aux prestations de l’assurance-chômage en cas de chômage complet en Suisse.
-Cependant, ils ont droit aux indemnités en cas d’intempéries et d’insolvabilité de
-l’employeur. Les prestations en cas de chômage complet sont assumées par l’Etat
-d’origine à condition que les travailleurs s’y mettent à la disposition des services
-d’emploi. Les périodes d’assurance accomplies en Suisse sont prises en compte
-comme si elles avaient été accomplies dans l’Etat d’origine.
-1.3 La partie des cotisations perçues pour les travailleurs selon le point 1.2 est remboursée annuellement conformément aux dispositions légales ci-après.
-a)
-
-Le produit des cotisations de ces travailleurs est calculé, par pays, sur la base
-du nombre annuel des travailleurs occupés et de la moyenne des cotisations
-annuelles versées pour chaque travailleur (cotisations de l’employeur et du
-travailleur).
-
-b)
-
-Du montant ainsi calculé, une partie correspondant au pourcentage des indemnités de chômage par rapport à toutes les autres sortes d’indemnités
-mentionnées au point 1.2 sera remboursée aux Etats d’origine des travailleurs et une réserve pour les prestations ultérieures retenue par la Suisse77.
-
-c)
-
-La Suisse transmet chaque année le décompte des cotisations rétrocédées.
-Elle indiquera aux Etats d’origine, si ceux-ci en font la demande, les bases
-de calcul et le montant des rétrocessions. Les Etats d’origine communiquent
-annuellement à la Suisse le nombre des bénéficiaires de prestations de chômage selon le point 1.2.
-
-1.4 La première phrase du point 1.2 et le point 1.3 ne sont pas applicables au Liechtenstein.
-76
-77
-
-RS 837.0
-Cotisations rétrocédées pour des travailleurs qui exerceront leur droit à l’assurancechômage en Suisse après avoir cotisé pendant six mois au moins – en plusieurs séjours –
-en l’espace de deux ans.
-
-141
-
-0.632.31
-
-Régimes douaniers
-
-2. L’art. 9 de l’Accord d’assurance-chômage entre la Confédération suisse et la
-Principauté de Liechtenstein du 15 janvier 197978 continue d’être appliqué.
-3. Les régimes selon les ch. 1 et 2 sont applicables pour une durée de sept ans à
-partir de l’entrée en vigueur de l’accord. En cas de difficulté pour un Etat membre au
-terme de la période de sept ans avec la fin du système des rétrocessions ou pour la
-Suisse avec le système de la totalisation, le Groupe de travail sur la sécurité sociale
-mentionné à l’art. 14 de l’annexe peut être saisi par un Etat membre.
-
-Allocations pour impotents
-Les allocations pour impotents de la loi fédérale sur l’assurance-vieillesse et survivants79 et de la loi fédérale sur l’assurance-invalidité80 seront inscrites dans le texte
-de l’appendice 2 à l’annexe sur la libre circulation des personnes, à l’annexe IIbis du
-règlement no 1408/71, par décision du Conseil, dès l’entrée en vigueur de la révision
-de ces lois statuant que ces prestations sont exclusivement financées par les pouvoirs
-publics.
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-Nonobstant l’art. 10, par. 2, du règlement no 1408/71, la prestation de sortie prévue
-par la Loi fédérale suisse sur le libre passage dans la prévoyance professionnelle
-vieillesse, survivants et invalidité du 17 décembre 199381 sera versée sur demande à
-un travailleur salarié ou non salarié qui a l’intention de quitter la Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les dispositions du titre II
-du règlement, à la condition que cette personne quitte la Suisse dans les cinq ans
-après l’entrée en vigueur du présent appendice.
-
-78
-79
-80
-81
-
-142
-
-RS 0.837.951.4
-RS 831.10
-RS 831.20
-RS 831.42
-
-AELE. Conv.
-
-0.632.31
-
-Protocole 2 à l’appendice 2
-Les sections A et B sont applicables aux relations entre le Liechtenstein et la Suisse
-sous réserve des dispositions du présent protocole.
-
-1. Assujettissement obligatoire dans l’assurance-maladie
-1.1 Les personnes résidant dans l’un des deux Etats sont soumises aux dispositions
-concernant l’assurance maladie obligatoire de leur Etat de résidence lorsque:
-a)
-
-elles exercent une activité lucrative et sont soumises dans l’un des deux Etats
-à la législation concernant les autres branches d’assurance sociale;
-
-b)
-
-elles sont soumises à la législation de l’un des deux Etats en tant que bénéficiaire ou demandeur de rentes, conformément au titre III, chap. 1, du règlement;
-
-c)
-
-elles touchent des prestations de l’assurance-chômage de l’un des deux
-Etats;
-
-d)
-
-elles sont membres de la famille d’une personne soumise, en vertu des let. a)
-à c), aux dispositions concernant l’assurance-maladie obligatoire de l’un des
-deux Etats.
-
-1.2 L’assujettissement à l’assurance pour indemnités journalières est déterminé par
-la législation applicable à la personne en raison de son activité lucrative.
-1.3 Les travailleurs qui sont soumis aux dispositions légales suisses en vertu du
-point 1.1, let. a), et qui sont soumis aux dispositions du Liechtenstein en vertu du
-point 1.2 ont droit à un subside de la part de leur employeur au Liechtenstein correspondant à la contribution au paiement des primes d’assurance-maladie à la charge
-des employeurs au Liechtenstein pour leurs employés affiliés au système obligatoire
-de cet Etat.
-1.4 L’art. 20 du règlement est applicable par analogie aux travailleurs frontaliers
-soumis à l’assurance-maladie obligatoire de leur Etat de résidence en vertu du point
-1.1, let. a).
-
-2. Rentes pour enfant et orphelin dans l’assurance-vieillesse, survivants
-et invalidité
-Le titre III, chap. 3, du règlement est applicable aux:
-a)
-
-Augmentations de rentes et suppléments pour enfants, lorsque le bénéficiaire
-de rente ne touche des prestations de vieillesse ou d’invalidité que du Liechtenstein et de la Suisse;
-
-b)
-
-Rentes pour orphelin, excepté celles de l’assurance en cas d’accidents ou
-maladies professionnels, si le travailleur salarié ou non-salarié décédé a été
-soumis uniquement à la législation du Liechtenstein et de la Suisse.
-
-143
-
-0.632.31
-
-Régimes douaniers
-
-3. Assurance-chômage
-Un travailleur ou un indépendant au chômage complet qui remplit, au sens du par. 1
-de l’art. 69 du Règlement, les conditions pour l’ouverture d’un droit aux prestations
-selon la législation d’un Etat et qui se rend dans l’autre Etat pour y chercher un emploi reçoit, en dérogation de la première phrase du par. 1 de l’art. 70 du Règlement,
-des prestations de l’institution compétente du premier Etat et doit se soumettre à ses
-prescriptions de contrôle.
-
-144
-
-AELE. Conv.
-
-0.632.31
-
-Protocole 3 à l’appendice 2
-Les sections A et B de l’appendice 2 sont applicables aux relations entre la Norvège
-et la Suisse sous réserve des dispositions du présent protocole.
-Le titre III, chap. 3, du règlement est applicable aux:
-a)
-
-Augmentations de rentes et suppléments pour enfants, lorsque le bénéficiaire
-de rente ne touche des prestations de vieillesse ou d’invalidité que de la
-Norvège et de la Suisse;
-
-b)
-
-Rentes pour orphelin, exceptées celles de l’assurance en cas d’accidents ou
-maladies professionnels, si le travailleur salarié ou non-salarié décédé a été
-soumis uniquement à la législation de la Norvège et de la Suisse.
-
-145
-
-0.632.31
-
-Régimes douaniers
-
-Annexe K – Appendice 382
+Annexe K – Appendice 358
 
 Reconnaissance mutuelle des qualifications professionnelles
 (diplômes, certificats et autres titres)
 (art. 22 de la Convention)
 1. Les Etats membres conviennent d’appliquer entre eux, dans le domaine de la
-reconnaissance mutuelle des qualifications professionnelles, les actes communautaires auxquels il est fait référence, tels qu’intégrés dans l’Accord EEE83 et dans
-l’Accord Suisse – CE sur la libre circulation des personnes84, tels qu’en vigueur au
+reconnaissance mutuelle des qualifications professionnelles, les actes communautaires auxquels il est fait référence, tels qu’intégrés dans l’Accord EEE59 et dans
+l’Accord Suisse – CE sur la libre circulation des personnes60, tels qu’en vigueur au
 21 juin 1999 et tels que modifiés par la section A du présent appendice, ou des
 règles équivalentes à ceux-ci.
 2. Aux fins de l’application du présent appendice, les Etats membres prennent acte
@@ -7494,6 +5779,12 @@ reconnaissance automatique
 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO
 L 255 du 30.9.2005, p. 22), telle que corrigée au JO L 271 du 16.10.2007, p. 18 et au
 JO L 93 du 4.4.2008, p. 28, modifiée par:
+
+58
+
+59
+60
+
 –
 
 32006 L 0100: directive 2006/100/CE du Conseil du 20 novembre 2006
@@ -7509,23 +5800,17 @@ du Parlement européen et du Conseil relative à la reconnaissance des qualifica
 –
 
 32008 R 0755: le règlement (CE) no 755/2008 de la Commission du 31 juillet 2008 modifiant l’annexe II de la directive 2005/36/CE du Parlement
-
-82
-
-83
-84
-
-146
-
-Mise à jour selon la D no 1/2013 du Conseil du 18 avril 2013, en vigueur pour la Suisse
-depuis le 18 avril 2013, à l’exception du titre II de la directive 2005/36/CE en vigueur
-pour la Suisse depuis le 2 sept. 2013 (RO 2014 803).
+Mise à jour selon la D no 1/2013 du Conseil du 18 avr. 2013, en vigueur pour la Suisse
+depuis le 18 avr. 2013, à l’exception du titre II de la directive 2005/36/CE en vigueur pour
+la Suisse depuis le 2 sept. 2013 (RO 2014 803).
 FF 1992 IV 657
 RS 0.142.112.681
 
-AELE. Conv.
+113
 
 0.632.31
+
+Régimes douaniers
 
 européen et du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 205 du 1.8.2008, p. 10),
 –
@@ -7569,11 +5854,11 @@ le tout sanctionné par un examen de formation professionnelle. Le
 détenteur de ce diplôme est autorisé à exercer sa profession, soit à
 titre d’indépendant, soit à titre salarié.
 – Bottier-orthopédiste diplômé, diplomierter Orthopädie-Schuhmachermeister, calzolaio ortopedico diplomato
-147
+114
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 Requiert au minimum 17 ans d’enseignement consistant en au
 moins 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et
@@ -7611,11 +5896,11 @@ pratique pédagogiques.»
 (c) Sous le titre «3. Domaine maritime»:
 (i) sous le sous-titre «(a) Navigation maritime»:
 «En Norvège:
-148
+115
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 –
 
@@ -7661,12 +5946,11 @@ Après trois années supplémentaires d’expérience pratique dans une
 entreprise assorties d’une formation théorique complémentaire de
 quatre ans, qui peut être effectuée simultanément, le candidat peut
 passer le diplôme national conduisant au titre professionnel mentionné ci-dessus.
-149
+116
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
 En général, la durée totale de cette formation varie entre 16 et
 19 ans.
 Réglementation:
@@ -7703,14 +5987,15 @@ en partie par un établissement professionnel ou 4 ans d’expérience
 professionnelle, suivis d’un enseignement et d’une expérience
 d’apprentissage de 2 ans, le tout sanctionné par un examen de formation professionnelle. Le détenteur de ce diplôme est autorisé à
 exercer sa profession à titre d’indépendant.»
+
 (D) Le texte suivant doit être ajouté à l’annexe V «Reconnaissance sur la base de
 la coordination des conditions minimales de formation»:
 (a) Sous le titre «V.1 Médecin»:
-150
+117
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 (i)
 
@@ -7733,53 +6018,55 @@ med.)
 
 Háskóli Íslands
 
+Vottorð um
+1er janviðbótarnám
+vier 1994
+(kandidatsár) útgefið
+af Landlækni
+
 Liechtenstein
 
 Les diplômes, certificats et
-Autorités compé- Certificat de stage
-1er mai
-autres titres délivrés dans un tentes
-délivré par les autori- 1995
+autres titres délivrés dans un
 autre État auquel la présente
-tés compétentes
-directive s’applique et énumérés dans la présente annexe
+directive s’applique et
+énumérés dans la présente
+annexe
+
+Autorités
+compétentes
+
+Certificat de stage
+1er mai
+délivré par les
+1995
+autorités compétentes
 
 Norvège
 
 Vitnemål for fullført grad
 Medisinsk univer- Bekreftelse på
-1er janpraktisk tjeneste som vier 1994
-candidata/ candidatus medici- sitetsfakultet
+1er jancandidata/ candidatus
+sitetsfakultet
+praktisk tjeneste som vier 1994
+medicinae, forme raccourcie
 lege utstedt av
-nae, forme raccourcie
-kompetent offentlig
 cand.med.
+kompetent offentlig
 myndighet
 
 Suisse
 
-Diplôme fédéral
-de médecin
-Eidgenössisches
-Arztdiplom
-Diploma federale
-di medico
-
-Vottorð um
-viðbótarnám (kandidatsár) útgefið af
-Landlækni
-
-Département
-fédéral de
+Diplôme fédéral de médecin Département
+Eidgenössisches Arztdiplom fédéral de
 l’intérieur
+Diploma federale di medico
 Eidgenössisches
 Departement des
 Innern
 Dipartimento
 federale
 dell’interno
-
-1er janvier 1994
 
 1er juin
 2002
@@ -7789,8 +6076,7 @@ Pays
 
 Titre de formation
 
-Organisme qui délivre le titre
-de formation
+Organisme qui délivre le titre de formation
 
 Date de
 référence
@@ -7835,18 +6121,17 @@ Diplom als Facharzt
 Eidgenössisches Departement des
 Innern und Verbindung der Schweizer Ärztinnen und Ärzte
 
-151
+118
 
 0.632.31
 
-Pays
+AELE. Conv.
 
-Régimes douaniers
+Pays
 
 Titre de formation
 
-Organisme qui délivre le titre
-de formation
+Organisme qui délivre le titre de formation
 
 Diploma di medico specialista
 
@@ -7981,13 +6266,13 @@ Ophtalmologie
 Ophthalmologie
 Oftalmologia
 
-152
+119
 
 0.632.31
 
-AELE. Conv.
-
 Pays
+
+Régimes douaniers
 
 Oto-rhino-laryngologie
 Durée minimale de formation:
@@ -8112,11 +6397,11 @@ matologie des Bewegungsapparates
 Chirurgia ortopedica e traumatologia
 del sistema motorio
 
-153
+120
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Neurologie
 Durée minimale de formation:
@@ -8245,11 +6530,11 @@ Dermatologie et vénéréologie
 Dermatologie und Venerologie
 Dermatologia e venerologia
 
-154
+121
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Microbiologie-bactériologie
 Durée minimale de formation:
@@ -8311,10 +6596,9 @@ Suisse
 
 Chirurgie cardiaque et
 vasculaire thoracique
-Herz- und thorakale
-Gefässchirurgie
-Chirurgia del cuore e
-dei vasi toracici
+Herz- und thorakale Gefässchirurgie
+Chirurgia del cuore e dei
+vasi toracici
 
 Chirurgie pédiatrique
 Durée minimale de formation:
@@ -8350,13 +6634,15 @@ Chirurgia pediatrica
 
 Pays
 
-Karkirurgi
+122
 
-155
+Karkirurgi
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
+
+Pays
 
 Cardiologie
 Durée minimale de formation:
@@ -8412,13 +6698,12 @@ Dénomination
 
 Dénomination
 
+Islande
+
 Gigtarlækningar
 
 Blóðmeinafræði
 
-Pays
-
-Islande
 Liechtenstein
 
 Rheumatologie
@@ -8483,13 +6768,13 @@ Médecine physique et réadaptation
 Physikalische Medizin und Rehabilitation
 Medicina fisica e riabilitazione
 
-156
+123
 
 0.632.31
 
-AELE. Conv.
-
 Pays
+
+Régimes douaniers
 
 Médecine tropicale
 Durée minimale de formation:
@@ -8503,16 +6788,18 @@ Dénomination
 
 Dénomination
 
+Tropenmedizin
+
+Kinder- und Jugendpsychiatrie und
+-psychotherapie
+
 Islande
 Liechtenstein
 
 Barna- og unglingageðlækningar
-Tropenmedizin
 
 Norvège
 
-Kinder- und Jugendpsychiatrie und
--psychotherapie
 Barne- og ungdomspsykiatri
 
 Suisse
@@ -8542,8 +6829,6 @@ Dénomination
 
 Dénomination
 
-Islande
-
 Öldrunarlækningar
 
 Nýrnalækningar
@@ -8559,6 +6844,8 @@ Norvège
 Geriatri
 
 Nyresykdommer
+
+Islande
 
 Suisse
 
@@ -8608,11 +6895,11 @@ Prévention et santé publique
 Prävention und Gesundheitswesen
 Prevenzione e salute pubblica
 
-157
+124
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Pharmacologie
 Durée minimale de formation:
@@ -8690,8 +6977,9 @@ Nukleærmedisin
 
 Suisse
 
-Allergologie et immunologie clini- Médecine nucléaire
-que
+Allergologie et immunologie
+Médecine nucléaire
+clinique
 Nuklearmedizin
 Allergologie und
 Medicina nucleare
@@ -8723,8 +7011,6 @@ Liechtenstein
 Norvège
 Suisse
 
-158
-
 Kiefer- und Gesichtschirurgie
 Klinisk nevrofysiologi
 
@@ -8735,9 +7021,11 @@ Mund-, Kiefer- und
 Gesichtschirurgie
 Chirurgia oro-maxillo-facciale
 
+125
+
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 (iv) sous le sous-titre «5.1.4 Titres de formation de médecin généraliste»:
 Pays
@@ -8847,23 +7135,30 @@ Infirmière, infirmier
 1er juin
 2002
 
+Diplomierte
+Pflegefachfrau,
+diplomierter
+Pflegefachmann
+
+126
+
 Høgskole
 
-Diplomierte Pflege- Schulen, die staatlich
-fachfrau, diplomier- anerkannte Bildungster Pflegefachmann gänge durchführen
+Schulen, die staatlich
+anerkannte
+Bildungsgänge
+durchführen
 
 Hjúkrunarfræðingur
 
 Pflegefachfrau,
 Pflegefachmann
 
-159
-
 0.632.31
 
-Pays
+AELE. Conv.
 
-Régimes douaniers
+Pays
 
 Titre de formation
 
@@ -8873,20 +7168,23 @@ de formation
 Infermiera diplomata e infermiere
 diplomato
 
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
+Date de
+référence
+
+Infermiera, infermiere
+Scuole che
+propongono dei cicli
+di formazione
+riconosciuti dallo Stato
 
 2. Bachelor of Science Ecoles qui propoin Pflege
 sent des filières de
 formation reconnues
 par l’Etat
 Schulen, die staatlich
-anerkannte Bildungsgänge durchführen
-
-Date de
-référence
-
-Infermiera, infermiere
+anerkannte
+Bildungsgänge
+durchführen
 
 Infirmière, infirmier
 
@@ -8938,7 +7236,9 @@ certificats et
 autres titres
 délivrés dans un
 autre État auquel
-la présente directive s’applique et
+la présente
+directive
+s’applique et
 énumérés dans la
 présente annexe
 
@@ -8961,16 +7261,16 @@ cand.odont.
 
 Tannlege
 
-160
-
 1er mai
 1995
 
 1er janvier 1994
 
+127
+
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Pays
 
@@ -8980,33 +7280,35 @@ Organisme qui délivre Certificat qui
 le titre de formation accompagne le
 titre de formation
 
-Suisse
-
-Diplôme fédéral Département
-de médecinfédéral de
-dentiste
-l’intérieur
-EidgenössiEidgenössisches
-sches ZahnDepartement des
-arztdiplom
-Innern
-Diploma federale Dipartimento
-di medicofederale
-dentista
-dell’interno
-
 Titre professionnel
 
 Date de
 référence
 
-Médecindentiste
+Suisse
 
-1er juin
+Diplôme fédéral
+de médecindentiste
+Eidgenössisches
+Zahnarztdiplom
+Diploma
+federale di
+medico-dentista
+
+Département
+fédéral de
+l’intérieur
+Eidgenössisches
+Departement des
+Innern
+Dipartimento
+federale
+dell’interno
+
+Médecin-dentiste 1er juin
 2002
-
 Zahnarzt
-Medicodentista
+Medico-dentista
 
 (ii) Sous le sous-titre «5.3.3 Titres de formation de praticien de l’art
 dentaire spécialiste»:
@@ -9015,8 +7317,8 @@ Pays
 
 Titre de formation
 
-Organisme qui délivre le titre
-de formation
+Organisme qui délivre le titre de
+formation
 
 Date de
 référence
@@ -9032,17 +7334,16 @@ Odontologisk universitetsfakultet
 
 Suisse
 
-Diplôme fédéral
-d’orthodontiste
-
-Département fédéral de
+Diplôme fédéral d’orthodontiste Département fédéral de
 1er juin
 l’intérieur et Société Suisse
 2002
 d’Odonto-stomatologie
+Diplom für Kieferorthopädie
 Eidgenössisches Departement
 des Innern und Schweizerische
 Zahnärzte-Gesellschaft
+Diploma di ortodontista
 Dipartimento federale
 dell’interno e Società Svizzera di
 Odontologia e Stomatologia
@@ -9050,16 +7351,13 @@ Odontologia e Stomatologia
 Islande
 Liechtenstein
 
-Diplom für Kieferorthopädie
-Diploma di ortodontista
-
 Chirurgie buccale
 Pays
 
 Titre de formation
 
-Organisme qui délivre le titre
-de formation
+Organisme qui délivre le titre de
+formation
 
 Date de
 référence
@@ -9075,27 +7373,27 @@ Islande
 Liechtenstein
 Norvège
 
-161
+128
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Chirurgie buccale
 Pays
 
 Titre de formation
 
-Organisme qui délivre le titre
-de formation
+Organisme qui délivre le titre de
+formation
 
 Date de
 référence
 
 Suisse
 
-Diplôme fédéral
-de chirurgie orale
+Diplôme fédéral de
+chirurgie orale
 
 Département fédéral de
 l’intérieur et Société Suisse
@@ -9110,10 +7408,8 @@ di Odontologia e Stomatologia
 30 avril
 2004
 
-Diplom für
-Oralchirurgie
-Diploma di
-chirurgia orale
+Diplom für Oralchirurgie
+Diploma di chirurgia orale
 
 (d) Sous le sous-titre «5.4.2 Titres de formation de vétérinaire», placé sous
 le titre «V.4 Vétérinaire»:
@@ -9121,43 +7417,33 @@ Pays
 
 Titre de formation
 
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Islande
 
-Les diplômes,
-Autorités
-certificats et autres
-compétentes
-titres délivrés dans un
-autre État auquel la
-présente directive
-s’applique et énumérés
-dans la présente annexe
-
-Certificat de stage
-1er janvier 1994
-délivré par les
-autorités compétentes
+Les diplômes, certifi- Autorités compétentes Certificat de stage
+1er jancats et autres titres
+délivré par les autori- vier 1994
+délivrés dans un autre
+tés compétentes
+État auquel la présente
+directive s’applique et
+énumérés dans la
+présente annexe
 
 Liechtenstein
 
-Les diplômes,
-Autorités
-certificats et autres
-compétentes
-titres délivrés dans un
-autre État auquel la
-présente directive
-s’applique et énumérés
-dans la présente annexe
-
-Certificat de stage
+Les diplômes, certifi- Autorités compétentes Certificat de stage
 1er mai
-1995
-délivré par les
-autorités compétentes
+cats et autres titres
+délivré par les autori- 1995
+délivrés dans un autre
+tés compétentes
+État auquel la présente
+directive s’applique et
+énumérés dans la
+présente annexe
 
 Norvège
 
@@ -9186,7 +7472,8 @@ veterinario
 
 Département fédéral
 de l’intérieur
-Eidgenössisches Departement des Innern
+Eidgenössisches
+Departement des Innern
 Dipartimento federale
 dell’interno
 
@@ -9199,18 +7486,18 @@ référence
 (e) Sous le sous-titre «5.5.2 Titres de formation de sage-femme», placé
 sous le titre «V.5 Sage-femme»:
 
-162
+129
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Pays
 
 Titre de formation
 
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Titre professionnel
 
@@ -9234,17 +7521,13 @@ Ljósmóðir
 
 Liechtenstein
 
-Les diplômes,
-Autorités
-certificats et autres
-compétentes
-titres délivrés dans un
-autre État auquel la
-présente directive
-s’applique et énumérés
-dans la présente annexe
-
-Hebamme
+Les diplômes, certifi- Autorités compétentes Hebamme
+cats et autres titres
+délivrés dans un autre
+État auquel la présente
+directive s’applique et
+énumérés dans la
+présente annexe
 
 1er mai
 1995
@@ -9254,39 +7537,33 @@ Norvège
 Vitnemål for bestått
 jordmorutdanning
 
-Høgskole
-
-Jordmor
-
 1er janvier 1994
 
 Suisse
 
+Sage-femme diplômée Ecoles qui
 Sage-femme
-diplômée
+proposent des filières
+de formation reconnues
+Diplomierte Hebamme par l’État
+Schulen, die staatlich Hebamme
+anerkannte
+Bildungsgänge
+Levatrice diplomata
+durchführen
 
-Ecoles qui proposent des filières de
-formation reconnues
-par l’État
-Schulen, die staatlich
-anerkannte Bildungsgänge durchführen
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
+Høgskole
 
-Sage-femme
+Jordmor
 
 1er juin
 2002
 
-Diplomierte
-Hebamme
-
 Levatrice
-diplomata
-
-Hebamme
-
-Levatrice
+Scuole che
+propongono dei cicli
+di formazione
+riconosciuti dallo Stato
 
 (f) Sous le sous-titre «5.6.2 Titres de formation de pharmacien», placé sous
 le titre «V.6 Pharmacien»:
@@ -9294,8 +7571,8 @@ Pays
 
 Titre de formation
 
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Islande
 
@@ -9305,15 +7582,16 @@ Háskóli Íslands
 
 Liechtenstein
 
-Les diplômes,
-Autorités
-certificats et autres
+Les diplômes, certifi- Autorités compétentes Certificat de stage
+1er mai
+cats et autres titres
+délivré par les autorités 1995
+délivrés dans un autre
 compétentes
-titres délivrés dans un
-autre État auquel la
-présente directive
-s’applique et énumérés
-dans la présente annexe
+État auquel la présente
+directive s’applique et
+énumérés dans la
+présente annexe
 
 Norvège
 
@@ -9324,6 +7602,8 @@ candidatus pharmaciae,
 forme raccourcie:
 cand.pharm.
 
+130
+
 Certificat qui accompagne
 le titre de formation
 
@@ -9331,26 +7611,19 @@ Date de
 référence
 
 1er janvier 1994
-Certificat de stage
-1er mai
-1995
-délivré par les
-autorités compétentes
 
 1er janvier 1994
 
-163
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Pays
 
 Titre de formation
 
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Suisse
 
@@ -9358,12 +7631,13 @@ Diplôme fédéral de
 pharmacien
 Eidgenössisches
 Apothekerdiplom
-Diploma federale
-di farmacista
+Diploma federale di
+farmacista
 
-Département fédéral
-de l’intérieur
-Eidgenössisches Departement des Innern
+Département fédéral de
+l’intérieur
+Eidgenössisches
+Departement des Innern
 Dipartimento federale
 dell’interno
 
@@ -9413,10 +7687,8 @@ l’année académique
 2000/2001
 -
 
-164
-
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Fachhochschule
 Liechtenstein
@@ -9439,16 +7711,18 @@ de référence
 2002/
 2003
 
+131
+
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Pays
 
 Titre de formation
 
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Norvège
 
@@ -9480,6 +7754,8 @@ Skole (BAS)
 -
 
 Suisse
+
+132
 
 Master i arkitektur
 
@@ -9554,18 +7830,16 @@ ralschweiz (FHZ)
 
 –
 
-165
-
 0.632.31
+
+AELE. Conv.
 
 Pays
 
-Régimes douaniers
-
 Titre de formation
 
-Organisme qui délivre
-le titre de formation
+Organisme qui délivre le
+titre de formation
 
 Certificat qui accompagne
 le titre de formation
@@ -9588,8 +7862,8 @@ und Bauingenieurwesen
 Master of Science MSc Ecole Polytechnique
 in Architecture,
 Fédérale de Lausanne
-Architecte (arch. dipl.
-EPF)
+Architecte (arch
+dipl. EPF)
 
 2007–
 2008
@@ -9618,10 +7892,7 @@ par les autorités compétentes
 
 Liechtenstein
 
-Les diplômes délivrés par la Fachhochschule
-[Dipl.-Arch. (FH)]
-
-1997/1998
+Les diplômes délivrés par la Fachhochschule [Dipl.-Arch. (FH)] 1997/1998
 
 Norvège
 
@@ -9645,16 +7916,16 @@ arch. dipl. PF
 Architekt REG A
 Architetto REG A
 
-166
-
 2004/2005
 
 2004/2005
 2004/2005
 
-AELE. Conv.
+133
 
 0.632.31
+
+Régimes douaniers
 
 B. Professions juridiques
 2. 377 L 0249: directive 77/249/CEE du Conseil du 22 mars 1977 tendant à
@@ -9704,7 +7975,8 @@ Rechtsanwalt,
 En Norvège:
 Advokat
 En Suisse:
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+Advokat, Rechtsanwalt, Anwalt, Fürsprecher,
+Fürsprech
 Avocat
 Avvocato»
 3. 398 L 0005: directive 98/5/CE du Parlement européen et du Conseil du
@@ -9713,14 +7985,14 @@ dans un Etat membre autre que celui où la qualification a été acquise (JO L 7
 du 14.3.1998, p. 36), modifiée par:
 –
 
+134
+
 1 03 T: acte relatif aux conditions d’adhésion de la République tchèque, de
 la République d’Estonie, de la République de Chypre, de la République de
 
-167
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 Lettonie, de la République de Lituanie, de la République de Hongrie, de la
 République de Malte, de la République de Pologne, de la République de
@@ -9742,7 +8014,8 @@ Rechtsanwalt,
 En Norvège:
 Advokat
 En Suisse:
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+Advokat, Rechtsanwalt, Anwalt, Fürsprecher,
+Fürsprech
 Avocat
 Avvocato»
 
@@ -9772,13 +8045,12 @@ Lettonie, de la République de Lituanie, de la République de Hongrie, de la
 République de Malte, de la République de Pologne, de la République de
 Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du 23.9.2003, p. 33),
 
-168
-
-AELE. Conv.
-
-–
+135
 
 0.632.31
+–
+
+Régimes douaniers
 
 32006 L 0101: la directive 2006/101/CE du Conseil du 20 novembre 2006
 portant adaptation des directives 73/239/CEE, 74/557/CEE et 2002/83/CE
@@ -9814,21 +8086,24 @@ coordination des droits des Etats membres concernant les agents commerciaux
 indépendants (JO L 382 du 31.12.1986, p. 17).
 
 Section B
+
 Actes dont les Etats membres prennent acte
+
 Les Etats membres prennent acte de la teneur des actes suivants:
 7. 389 X 0601: Recommandation 89/601/CEE de la Commission, du 8 novembre
 1989, concernant la formation des personnels de santé en matière de cancer (JO L
 346 du 27.11.1989, p. 1).
 
-169
+136
+
+AELE. Conv.
 
 0.632.31
 
-Régimes douaniers
-
 Protocole
-concernant la libre circulation des personnes
-entre la Suisse et le Liechtenstein
+concernant la libre circulation des personnes entre la Suisse et
+le Liechtenstein
+
 La Suisse et
 le Liechtenstein,
 ci-après dénommés les «parties»,
@@ -9865,13 +8140,14 @@ questions d’égalité de traitement du 2 novembre 1994;
 
 en application de la déclaration sur la libre circulation des personnes, signée
 le 6 avril 2001 à Genève dans le cadre des négociations menées par les délégations du Liechtenstein et de la Suisse en vue de la révision de la Convention AELE;
+
 ont convenu de ce qui suit:
 
-170
-
-AELE. Conv.
+137
 
 0.632.31
+
+Régimes douaniers
 
 A) Concernant le point 29 (Circulation des personnes) et l’annexe VIII
 de l’accord amendant la Convention instituant l’Association
@@ -9903,11 +8179,11 @@ nécessaires pour remédier à ce déséquilibre. Par priorité devront être ch
 mesures qui apportent le moins de perturbations au fonctionnement du présent
 accord.
 2. Mise en œuvre
-2.1. Une année après l’entrée en vigueur de l’Accord amendant la Convention instituant l’Association européenne de libre-échange, le Liechtenstein applique aux res171
+2.1. Une année après l’entrée en vigueur de l’Accord amendant la Convention instituant l’Association européenne de libre-échange, le Liechtenstein applique aux res138
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 sortissants suisses résidant déjà au Liechtenstein un traitement identique à celui qu’il
 applique aux ressortissants de l’EEE résidant au Liechtenstein.
@@ -9934,22 +8210,22 @@ l’appendice 2 à l’annexe VIII (Annexe K de la version consolidée de la Con
 AELE) de l’Accord amendant la Convention instituant l’Association européenne de
 libre-échange.
 
-C) Concernant le point 29 (Reconnaissance des diplômes) ainsi
-que l’annexe VIII et l’appendice 3 à l’annexe VIII de l’Accord
-amendant la Convention instituant l’Association européenne
-de libre-échange (art. 22 et annexe K de la version consolidée
-de la Convention AELE):
+C) Concernant le point 29 (Reconnaissance des diplômes) ainsi que
+l’annexe VIII et l’appendice 3 à l’annexe VIII de l’Accord amendant la
+Convention instituant l’Association européenne de libre-échange
+(art. 22 et annexe K de la version consolidée de la Convention AELE):
 Les relations entre la Suisse et le Liechtenstein sont régies par les dispositions de
 l’annexe VIII (Annexe K de la version consolidée de la Convention AELE) et de
 l’appendice 3 à l’annexe VIII (Annexe K de la version consolidée de la Convention
 AELE) de l’Accord amendant la Convention instituant l’Association européenne de
 libre-échange conformément aux dispositions sur la circulation des personnes convenues entre les parties.
 Le présent protocole fait partie intégrante de l’Accord amendant la Convention instituant l’Association européenne de libre-échange et entre en vigueur simultanément.
-172
+
+139
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Vaduz, le 21 juin 2001
 
@@ -9963,23 +8239,23 @@ Pascal Couchepin
 
 Ernst Walch
 
-173
+140
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Déclaration
-des gouvernements de la Suisse et du Liechtenstein
-concernant les négociations additionnelles entre la Suisse
-et le Liechtenstein relatives à l’égalité de traitement des ressortissants
-d’un Etat dans l’autre
+des gouvernements de la Suisse et du Liechtenstein concernant les
+négociations additionnelles entre la Suisse et le Liechtenstein relatives à
+l’égalité de traitement des ressortissants d’un Etat dans l’autre
 
 En ce qui concerne la mise en oeuvre des par. 2.1. à 2.3. du présent protocole (personnes domiciliées dans l’autre Etat respectif), la Suisse et le Liechtenstein examinent ensemble, d’ici à la fin de l’année 2001, la situation juridique relative à la
 nécessité d’établir une réglementation en vue d’élaborer un arrangement en la matière entre les deux parties. Par la suite, les travaux portant sur la clarification de la
 situation juridique visée par le par. 2.4. du présent protocole (personnes non domiciliées dans l’autre Etat respectif) seront entrepris.
 
 Vaduz, le 21 juin 2001
+
 Pour la
 Confédération suisse
 
@@ -9990,34 +8266,19 @@ Pascal Couchepin
 
 Ernst Walch
 
-174
-
-AELE. Conv.
+141
 
 0.632.31
-Annexe L85
+
+Régimes douaniers
+
+Annexe L61
 
 Réserves de l’Islande relatives aux investissements et services
 
-85
+61
 
-Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
-de tiré à part, auprès du SECO, 3003 Berne.
-
-175
-
-0.632.31
-
-Régimes douaniers
-
-Annexe M86
-
-Réserves du Liechtenstein relatives aux investissements et
-services
-
-86
-
-176
+142
 
 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du SECO, 3003 Berne.
@@ -10025,35 +8286,50 @@ de tiré à part, auprès du SECO, 3003 Berne.
 AELE. Conv.
 
 0.632.31
-Annexe N87
+Annexe M62
+
+Réserves du Liechtenstein relatives aux investissements
+et services
+
+62
+
+Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
+de tiré à part, auprès du SECO, 3003 Berne.
+
+143
+
+0.632.31
+
+Régimes douaniers
+
+Annexe N63
 
 Réserves de la Norvège relatives aux investissements et services
 
-87
+63
+
+144
 
 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du SECO, 3003 Berne.
 
-177
+AELE. Conv.
+
+0.632.31
+Annexe O64
+
+Réserves de la Suisse relatives aux investissements et services
+
+64
+
+Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
+de tiré à part, auprès du SECO, 3003 Berne.
+
+145
 
 0.632.31
 
 Régimes douaniers
-
-Annexe O88
-
-Réserves de la Suisse relatives aux investissements et services
-
-88
-
-178
-
-Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
-de tiré à part, auprès du SECO, 3003 Berne.
-
-0.632.31
-
-AELE. Conv.
 
 Annexe P
 
@@ -10061,7 +8337,9 @@ Transports terrestres
 (art. 35 de la Convention)
 
 Titre I
+
 Dispositions générales
+
 Art. 1
 
 Principes généraux et objectifs
@@ -10078,7 +8356,7 @@ le cadre de l’application de la présente annexe.
 4. L’application de la présente annexe est également fondée, dans les limites des
 compétences des Etats membres, sur les principes et les objectifs d’une mobilité durable et d’une politique des transports coordonnée dans les régions alpines tels qu’ils
 figurent dans le chap. 4 de l’accord du 21 juin 1999 sur les transports terrestres entre
-la Suisse et la CE89 (ci-après accord Suisse-CE)
+la Suisse et la CE65 (ci-après accord Suisse-CE)
 Art. 2
 
 Champ d’application
@@ -10092,16 +8370,17 @@ aux entreprises ferroviaires dont l’activité est limitée à l’exploitation
 transport routier ou par des entreprises ferroviaires établies dans l’un des Etats
 membres.
 
-89
+65
+
+146
 
 RS 0.740.72
 
-179
-
 0.632.31
-Art. 3
 
-Régimes douaniers
+AELE. Conv.
+
+Art. 3
 
 Définitions
 
@@ -10109,8 +8388,7 @@ Définitions
 Aux fins de la présente annexe, on entend par:
 –
 
-profession de transporteur de marchandises par route: l’activité de toute entreprise effectuant, au moyen soit d’un véhicule à moteur, soit d’un
-ensemble de véhicules, le transport de marchandises pour le compte d’autrui;
+profession de transporteur de marchandises par route: l’activité de toute entreprise effectuant, au moyen soit d’un véhicule à moteur, soit d’un ensemble de véhicules, le transport de marchandises pour le compte d’autrui;
 
 –
 
@@ -10160,11 +8438,11 @@ l’itinéraire normal, par le pays dans lequel il est immatriculé;
 autorisation: autorisation, licence ou concession exigible selon la législation
 de l’Etat membre;
 
-180
-
-AELE. Conv.
+147
 
 0.632.31
+
+Régimes douaniers
 
 2. Transports ferroviaires
 Aux fins de la présente annexe, on entend par:
@@ -10228,12 +8506,13 @@ transport combiné: les transports de marchandises effectués par des véhicules
 fer pour une partie du trajet et par route pour les parcours initiaux et/ou
 terminaux.
 
-181
+148
 
 0.632.31
-Art. 4
 
-Régimes douaniers
+AELE. Conv.
+
+Art. 4
 
 Accords bilatéraux existants
 
@@ -10287,13 +8566,12 @@ l’interdiction de circuler la nuit et le dimanche.
 4. Les exemptions aux règles de la Suisse relatives à la limite de poids et à
 l’interdiction de circuler la nuit et le dimanche sont énumérées à l’appendice 6.
 
-182
+149
 
 0.632.31
-
-AELE. Conv.
-
 Art. 8
+
+Régimes douaniers
 
 Régime transitoire pour le poids des véhicules
 
@@ -10333,11 +8611,11 @@ et de toute autorisation de transport.
 des autorisations ainsi que les procédures relatives à l’assistance mutuelle sont couvertes par les dispositions du Règlement (CEE) no 881/92, telles qu’elles figurent
 dans l’accord EEE et dans l’accord Suisse-CE, et par des dispositions suisses équivalentes.
 
-183
+150
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Art. 10
 
@@ -10372,8 +8650,7 @@ vertu de la présente annexe.
 
 C.
 
-Transports internationaux de voyageurs en autocar
-et autobus
+Transports internationaux de voyageurs en autocar et autobus
 
 Art. 13
 
@@ -10394,11 +8671,11 @@ concerne les normes applicables aux conducteurs et aux véhicules.
 2. Tout transporteur pour compte propre est admis à effectuer les services de transport visés à l’art. 1, point 3 de l’appendice 7 sans discrimination en raison de la
 nationalité ou du lieu d’établissement, à condition:
 
-184
+151
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 –
 
@@ -10449,12 +8726,13 @@ visé dans des accords bilatéraux conclus entre les Etats membres concernant le
 transport avec les pays tiers. Une liste de ces droits est reprise à l’appendice 8 de la
 présente annexe.
 
-185
+152
 
 0.632.31
-Art. 16
 
-Régimes douaniers
+AELE. Conv.
+
+Art. 16
 
 Opérations de transport entre deux points situés sur le territoire
 d’un même Etat membre
@@ -10512,11 +8790,11 @@ d’accès et/ou de transit définis par la législation communautaire à laquel
 référence dans l’appendice 1, section 4, tels qu’ils figurent dans l’accord EEE et
 dans l’accord Suisse-CE.
 
-186
+153
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 2. Les entreprises ferroviaires établies sur le territoire d’un Etat membre se voient
 accorder un droit d’accès à l’infrastructure sur le territoire des autres Etats membres
@@ -10556,12 +8834,13 @@ trajets concernés.
 empruntée.
 3. En vue de l’obtention du certificat de sécurité, l’entreprise ferroviaire doit respecter les prescriptions de la législation de l’Etat membre pour la partie du parcours
 situé sur le territoire de cet Etat membre.
-187
+154
 
 0.632.31
-Art. 23
 
-Régimes douaniers
+AELE. Conv.
+
+Art. 23
 
 Attribution des sillons
 
@@ -10612,13 +8891,12 @@ soit constituée.
 d’infrastructures ferroviaires. Elles en informent en outre le Comité institué par
 l’art. 29.
 
-188
+155
 
 0.632.31
-
-AELE. Conv.
-
 Art. 24
+
+Régimes douaniers
 
 Comptes et redevances d’utilisation
 
@@ -10661,12 +8939,13 @@ effectué en transit via la chaîne alpine suisse, à condition que le poids tot
 en charge du véhicule ne dépasse pas 28 tonnes, moyennant paiement d’une redevance pour l’utilisation de l’infrastructure. Cette redevance est fixée à CHF 50 en
 2001, CHF 60 en 2002, CHF 70 en 2003 et de CHF 80 en 2004. Ces trajets sont
 soumis à la procédure normale de contrôle.
-189
+156
 
 0.632.31
-Art. 27
 
-Régimes douaniers
+AELE. Conv.
+
+Art. 27
 
 Facilitation des contrôles aux frontières
 
@@ -10691,19 +8970,20 @@ les cas prévus dans la présente annexe.
 3. Il peut, en particulier, recommander au Conseil de modifier les dispositions des
 appendices 1 et 3 à 9 de la présente annexe.
 
-190
-
-AELE. Conv.
+157
 
 0.632.31
-Annexe P – Appendice 190
+
+Régimes douaniers
+
+Annexe P – Appendice 166
 
 Dispositions applicables
 Afin d’atteindre les objectifs fixés dans la présente annexe, les Etats membres prennent, selon les calendriers établis dans la présente annexe, toutes les mesures nécessaires propres à garantir que les droits et obligations équivalents à ceux qui figurent
 dans les instruments légaux ci-après de la Communauté européenne, tels qu’ils sont
 incorporés dans l’accord EEE et l’accord Suisse-CE, sont appliqués dans leurs relations:
 
-Section 1:
+Section 1
 –
 
 Directive 96/26/CE du Conseil, du 29 avril 1996, concernant l’accès à la
@@ -10721,7 +9001,7 @@ Les Etats membres reconnaissent les certificats délivrés par les autres Etats 
 conformément à l’art. 3(4)(d) de la directive, tel qu’il figure dans l’accord EEE et
 dans l’accord Suisse-CE
 
-Section 2:
+Section 2
 –
 
 Règlement (CE) no 68/2009 de la Commission du 23 janvier 2009 portant
@@ -10732,26 +9012,26 @@ par route (JO L 21 du 24.1.2009, p.3).
 Les dispositions du règlement doivent être lues avec les adaptations suivantes:
 Le ch. 1 (Données visibles) du chapitre IV de l’annexe I B relatif à la page de couverture de la carte de conducteur a la teneur suivante:
 
-90
+66
+
+158
 
 Mise à jour selon le ch. 1 des D du Conseil 3/2010 du 20 sept. 2010 (RO 2011 1551) et
 6/2011 du 4 oct. 2011, entrée en vigueur pour la Suisse le 4 oct. 2011 (RO 2012 6929).
 
-191
-
 0.632.31
+
+AELE. Conv.
+
 i)
 
 Le tableau des indications figurant en impression de fond est complété
 comme suit:
-
 «IS
 «FL
 «NO
 
 ii)
-
-Régimes douaniers
 
 Ökumannskort
 Fahrerkarte
@@ -10808,11 +9088,11 @@ p. 4).
 Les dispositions de la directive doivent être lues avec les adaptations suivantes:
 (a) Le paragraphe suivant est ajouté à l’art. 9:
 «Les conducteurs visés à l’art. 1er qui ont leur résidence normale au Liechtenstein et y travaillent sont autorisés à effectuer la formation continue stipulée à l’art. 7 en Suisse, en Autriche ou en Allemagne, sous réserve que la
-192
-
-AELE. Conv.
+159
 
 0.632.31
+
+Régimes douaniers
 
 formation assurée par ces pays respecte pleinement les dispositions de la directive.»
 (b) Les États de l’AELE peuvent délivrer une carte de qualification de conducteur conformément aux dispositions de la présente directive et en tenant
@@ -10848,17 +9128,18 @@ sociale dans le domaine des transports par route, modifiant les règlements
 (CEE) no 3821/85 et (CE) no 2135/98 du Conseil et abrogeant le règlement
 (CEE) n° 3820/85 du Conseil (JO L 102 du 11.4.2006, p. 1).
 
-Section 3:
+Section 3
 –
+
+160
 
 Règlement (CE) nº 2411/98 du Conseil du 3 novembre 1998 relatif à la reconnaissance en circulation intracommunautaire du signe distinctif de l’État
 membre d’immatriculation des véhicules à moteur et de leurs remorques
 (JO L 299 du 10.11.1998, p. 1).
-193
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 –
 
@@ -10926,14 +9207,12 @@ du 14.12.2004, p. 23).
 Directive 2009/40/CE du Parlement européen et du Conseil du 6 mai 2009
 relative au contrôle technique des véhicules à moteur et de leurs remorques
 (refonte) (JO L 141 du 6.6.2009, p. 11)
-
-194
-
-AELE. Conv.
-
-–
+161
 
 0.632.31
+–
+
+Régimes douaniers
 
 Directive 2008/68/CE du Parlement européen et du Conseil du 24 septembre
 2008 relative au transport intérieur des marchandises dangereuses (JO L 260
@@ -10969,11 +9248,11 @@ Référence initiale à la législation nationale: Appendice 1, par. 1.1.3.6.3(c
 l’ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route, (SDR; RS 741.621).
 Date d’expiration: 1er janvier 2017.
 
-195
+162
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 RO-a-CH-3
 Objet: transport de réservoirs vides non nettoyés, effectué par des entreprises qui
@@ -11013,11 +9292,11 @@ déchets domestiques contenant des marchandises dangereuses entre les sites de
 traitement publics et les installations de traitement de déchets.
 Date d’expiration: 1er janvier 2017
 
-196
-
-AELE. Conv.
+163
 
 0.632.31
+
+Régimes douaniers
 
 RO-bi-CH-2
 Objet: retour de feux d’artifices
@@ -11050,11 +9329,11 @@ camions-citernes prêts à l’inspection technique ou contrôlés au moment de 
 Les prescriptions du 1.3 et du 8.2.3 restent applicables.
 Date d’expiration: 1er janvier 2017.
 
-197
+164
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 2. Transport par rail
 Dérogations accordées à la Suisse sur la base de l’art. 6(2)(a) de la directive
@@ -11085,7 +9364,7 @@ Référence initiale à la législation nationale: annexe à l’ordonnance du D
 fer et par installation à câbles (RSD; RS 742.401.6).
 Date d’expiration: 1er janvier 2017.
 
-Section 4:
+Section 4
 –
 
 Directive 95/18/CE du Conseil, du 19 juin 1995, concernant les licences des
@@ -11097,28 +9376,27 @@ Directive 95/19/CE du Conseil, du 19 juin 1995, concernant la répartition
 des capacités d’infrastructure ferroviaire et la perception de redevances
 d’utilisation de l’infrastructure (JO L 143 du 27.6.1995, p. 75).
 
-198
-
-AELE. Conv.
-
-–
+165
 
 0.632.31
+–
+
+Régimes douaniers
 
 Directive 91/440/CEE du Conseil, du 29 juillet 1991, relative au développement de chemins de fer communautaires (JO L 237 du 24.8.1991, p. 25).
 
-Section 5:
+Section 5
 –
+
+166
 
 Directive 2004/54/CE du Parlement européen et du Conseil du 29 avril 2004
 concernant les exigences de sécurité minimales applicables aux tunnels du
 réseau routier transeuropéen (JO L 167 du 30.4.2004, p. 39).
 
-199
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe P – Appendice 2
 
@@ -11133,11 +9411,11 @@ au par. 3 de l’art. 8, et dont le poids total effectif en charge dépasse 34 t
 s’élèvera à 300 CHF pour un véhicule ne respectant pas les normes EURO, 240 CHF
 pour un véhicule respectant la norme EURO I et 210 CHF pour un véhicule respectant la norme EURO II.
 
-200
+167
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe P – Appendice 3
 
@@ -11147,7 +9425,7 @@ Modèle d’autorisation
 (Texte libellé dans la langue officielle ou l’une des langues officielles de l’Etat
 AELE qui délivre l’autorisation)
 Etat qui délivre l’autorisation
-Signe distinctif du pays91
+Signe distinctif du pays67
 
 Dénomination de l’autorité ou de
 l’organisme compétent
@@ -11160,7 +9438,7 @@ La présente autorisation permet à
 ......................................................................................................................................
 ......................................................................................................................................
 d’effectuer, sur toutes les relations de trafic, pour les trajets ou parties de trajets
-effectués sur le territoire de la Communauté européenne, de l’Islande, du Liechtenstein et de Norvège92, des transports internationaux de marchandises par route pour
+effectués sur le territoire de la Communauté européenne, de l’Islande, du Liechtenstein et de Norvège68, des transports internationaux de marchandises par route pour
 compte d’autrui tels que définis dans le règlement (CEE) no 881/92 du Conseil, du
 26 mars 1992 et adaptés aux fins de l’accord sur l’espace économique européen
 (accord EEE), et dans les dispositions générales de cette autorisation.
@@ -11171,21 +9449,21 @@ Observations particulières:
 ......................................................................................................................................
 La présente autorisation est valable du ...................................... au ............................
 Délivrée à ........................................................................, le .......................................
-............................................................................................................................. 93 (4)
+............................................................................................................................. 69 (4)
 
-91
-92
-93
+67
+68
+69
+
+168
 
 Signe distinctif du pays: IS (Islande), FL (Liechtenstein), N (Norvège),
 Désignés ci-après comme «les Etats de l’AELE»
 Signature et cachet de l’autorité ou de l’organisme compétent qui délivre l’autorisation
 
-201
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 (Deuxième page de l’autorisation)
 La présente autorisation est délivrée en vertu du règlement (CEE) no 881/92 du Conseil, du 26 mars 1992, adapté aux fins de l’accord EEE.
@@ -11228,7 +9506,7 @@ fourni des informations inexactes au sujet de données qui étaient nécessaires
 pour la délivrance ou le renouvellement de l’autorisation.
 
 L’original de l’autorisation doit être conservé par l’entreprise de transport.
-Une copie certifiée conforme de l’autorisation doit se trouver à bord du véhicule94.
+Une copie certifiée conforme de l’autorisation doit se trouver à bord du véhicule70.
 Elle doit, dans le cas d’un ensemble de véhicules couplés, accompagner le véhicule
 tracteur. Elle couvre l’ensemble des véhicules couplés même si la remorque ou la
 semi-remorque ne sont pas immatriculées ou admises à la circulation au nom du
@@ -11236,28 +9514,27 @@ titulaire de l’autorisation ou qu’elles sont immatriculées ou admises à la
 d’un Etat membre de la CE ou d’un autre Etat de l’AELE.
 L’autorisation doit être présentée à toute réquisition des agents chargés du contrôle.
 
-94
-
-202
+70
 
 Par «véhicule» il faut entendre un véhicule à moteur immatriculé dans un Etat de l’AELE
 ou un ensemble de véhicules couplés dont au moins le véhicule tracteur est immatriculé
 dans un Etat de l’AELE, destinés exclusivement au transport de marchandises.
 
-AELE. Conv.
-
-0.632.31
-
-Le titulaire est tenu de respecter sur le territoire de chaque Etat membre de la CE et
-des Etats de l’AELE les dispositions législatives et administratives en vigueur dans
-cet Etat, notamment en matière de transport et de circulation routière.
-
-203
+169
 
 0.632.31
 
 Régimes douaniers
 
+Le titulaire est tenu de respecter sur le territoire de chaque Etat membre de la CE et
+des Etats de l’AELE les dispositions législatives et administratives en vigueur dans
+cet Etat, notamment en matière de transport et de circulation routière.
+
+170
+
+AELE. Conv.
+
+0.632.31
 Annexe P – Appendice 4
 
 Catégories de transport exemptées de tout système de licence et
@@ -11304,11 +9581,12 @@ l’ensemble des activités de l’entreprise.
 d’autres articles nécessaires en cas de secours d’urgence, notamment en cas de
 catastrophes naturelles.
 
-204
-
-AELE. Conv.
+171
 
 0.632.31
+
+Régimes douaniers
+
 Annexe P – Appendice 5
 
 Inventaire des dispositions contenues dans les accords bilatéraux
@@ -11318,18 +9596,18 @@ transport de marchandises en trafic triangulaire:
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
 Royaume de Norvège relatif au transport international de personnes et de
-marchandises par la route95.
+marchandises par la route71.
 Art. 4: transport de marchandises
 
-95
+71
+
+172
 
 RS 0.741.619.598
 
-205
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe P – Appendice 6
 
@@ -11386,17 +9664,14 @@ b)
 avec autorisation spéciale:
 Pour les transports de marchandises qui, par leur nature, justifient des courses de nuit et, pour des motifs fondés, le dimanche:
 
-206
-
-AELE. Conv.
-
-–
-–
-–
-–
-–
+173
 
 0.632.31
+
+Régimes douaniers
+
+–
+
 de produits agricoles périssables (par exemple des baies, des fruits ou
 légumes, des plantes (fleurs coupées incluses) ou des jus de fruits fraîchement pressés) pendant toute l’année calendrier,
 des porcs d’abattage et de la volaille d’abattage,
@@ -11405,17 +9680,22 @@ du matériel de cirque, des instruments de musique d’un orchestre, des
 décors de théâtre, etc.,
 des quotidiens comprenant une partie rédactionnelle et des envois postaux dans le cadre du mandat légal de prestations.
 
+–
+–
+–
+–
+
 En vue de faciliter les procédures d’autorisation, des autorisations valables
 jusqu’à 12 mois pour n’importe quel nombre de courses peuvent être délivrées pour autant que toutes les courses soient de même nature.
 4. Les exemptions de l’interdiction de circuler la nuit sont accordées de manière non
 discriminatoire et peuvent être obtenues d’un guichet unique. Elles sont octroyées
 moyennant l’acquittement d’un droit destiné à couvrir les frais administratifs.
 
-207
+174
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe P – Appendice 7
 
@@ -11461,11 +9741,11 @@ L’organisation de services parallèles ou temporaires comparables aux services
 2.2. Les services visés au présent point 2 ne perdent pas le caractère de services
 occasionnels par le fait qu’ils sont effectués avec une certaine fréquence.
 
-208
+175
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 2.3. Les services occasionnels peuvent être exploités par un groupe de transporteurs
 agissant pour compte du même donneur d’ordre. Les noms de ces transporteurs ainsi
@@ -11484,7 +9764,9 @@ contrat de location à long terme, et soient conduits par un membre du personnel
 elle-même.
 
 Section I
+
 Services réguliers soumis à autorisation
+
 Art. 2
 
 Nature de l’autorisation
@@ -11520,15 +9802,14 @@ les arrêts et les horaires.
 no 2121/98 de la Commission du 2 octobre 1998 portant modalités d’application des
 règlements (CEE) no 684/92 et (CE) no 12/98 du Conseil en ce qui concerne les
 documents pour les transports de voyageurs effectués par autocar et autobus publié
-
-209
+au Journal officiel des Communautés européennes L 268 du 03/10/1998, p. 10, tel
+qu’il est intégré dans l’accord EEE et dans l’accord Suisse-CE.
+176
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
-au Journal officiel des Communautés européennes L 268 du 03/10/1998, p. 10, tel
-qu’il est intégré dans l’accord EEE et dans l’accord Suisse-CE.
 5. L’autorisation habilite son ou ses titulaires à effectuer le service régulier sur le
 territoire des Etats membres.
 6. L’exploitant d’un service régulier peut utiliser des véhicules de renfort pour faire
@@ -11558,7 +9839,7 @@ autres que la Suisse est effectuée en conformité avec les dispositions de l’
 règlement (CEE) 684/92 tel que modifié par le règlement (CE) no 11/98 et intégré
 dans l’accord EEE et l’accord Suisse-CE sur les transports terrestres et l’introduction
 des demandes d’autorisation par des opérateurs suisses est effectuée en conformité
-avec les dispositions du chap. 5 de l’ordonnance du 25 novembre 1998 sur les concessions pour le transport de voyageurs (OCTV)96. Pour les services exonérés
+avec les dispositions du chap. 5 de l’ordonnance du 25 novembre 1998 sur les concessions pour le transport de voyageurs (OCTV)72. Pour les services exonérés
 d’autorisation dans un Etat membre mais soumis à autorisation dans un autre,
 l’introduction des demandes d’autorisation par les opérateurs sera effectuée auprès
 des autorités compétentes de l’Etat où a lieu le départ.
@@ -11575,20 +9856,22 @@ Procédure d’autorisation
 
 1. L’autorisation est délivrée en accord avec les autorités compétentes des Etats
 membres sur le territoire desquelles des voyageurs sont pris en charge ou déposés.
-96
+L’autorité délivrante fournit à ces dernières – ainsi qu’aux autorités compétentes des
+Etats membres dont le territoire est traversé sans prise en charge ni dépose de voya-
 
-210
+72
 
 [RO 1999 721, 2000 2103 annexe ch. II 5, 2005 1167 annexe ch. II 5, 2008 3547.
 RO 2009 6027 art. 82 ch. 1]. Voir actuellement l'O du 4 nov. 2009 sur le transport de
 voyageurs (RS 745.11).
 
-AELE. Conv.
+177
 
 0.632.31
 
-L’autorité délivrante fournit à ces dernières – ainsi qu’aux autorités compétentes des
-Etats membres dont le territoire est traversé sans prise en charge ni dépose de voyageurs – en même temps que son appréciation, une copie de la demande et de tous
+Régimes douaniers
+
+geurs – en même temps que son appréciation, une copie de la demande et de tous
 autres documents utiles.
 2. Les autorités compétentes des Etats membres dont l’accord a été demandé font
 connaître leur décision à l’autorité délivrante dans un délai de deux mois. Ce délai
@@ -11638,15 +9921,15 @@ directs concernés, l’autorité compétente d’un Etat membre peut, avec
 l’accord du Comité, suspendre ou retirer l’autorisation d’exploiter le service
 international d’autobus et d’autocars après avoir donné un préavis de 6 mois
 au transporteur. Le fait qu’un transporteur offre des prix inférieurs à ceux offerts par d’autres transporteurs routiers, ou que la liaison en question est déjà
+exploitée par d’autres transporteurs routiers, ne peut en lui-même constituer
+une justification pour refuser la demande.
 
-211
+178
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
-exploitée par d’autres transporteurs routiers, ne peut en lui-même constituer
-une justification pour refuser la demande.
 5. L’autorité délivrante ne peut rejeter les demandes que pour des raisons compatibles avec la présente annexe.
 6. Si la procédure de formation de l’accord visé au par. 1 n’aboutit pas, le Comité
 peut être saisi.
@@ -11686,16 +9969,15 @@ l’art. 2 du présent appendice.
 les tarifs et les autres conditions d’exploitation, dans la mesure où celles-ci ne sont
 pas fixées par la loi, de façon à ce que ces informations soient facilement accessibles
 à tous les usagers.
-
-212
-
-0.632.31
-
-AELE. Conv.
-
 3. Les Etats membres concernés ont la faculté d’apporter, d’un commun accord et
 en accord avec le titulaire de l’autorisation, des modifications aux conditions
 d’exploitation d’un service régulier.
+
+179
+
+0.632.31
+
+Régimes douaniers
 
 Section II
 Services occasionnels et autres services exemptes d’autorisation
@@ -11751,16 +10033,17 @@ Contrôles sur route et dans les entreprises
 1. Dans le cas d’un transport pour compte d’autrui doivent se trouver à bord du
 véhicule et être présentées à la demande des agents chargés du contrôle, la copie
 certifiée conforme de la licence d’un Etat membre, ainsi que, suivant la nature du
-213
-
-0.632.31
-
-Régimes douaniers
-
 service, l’autorisation (ou une copie conforme de celle-ci) ou la feuille de route.
 Dans le cas d’un transport pour compte propre, l’attestation (ou une copie conforme
 de celle-ci) doit se trouver à bord du véhicule et être présentée à la demande des
 agents chargés du contrôle. Dans le cas des services visés à l’art. 14, par. 2, de
+
+180
+
+0.632.31
+
+AELE. Conv.
+
 l’annexe, le contrat ou une copie certifiée conforme du contrat tient lieu de document de contrôle.
 2. Les transporteurs exploitant des autocars et des autobus affectés aux transports
 internationaux de voyageurs autorisent tout contrôle visant à assurer que les opérations sont effectuées correctement, notamment en ce qui concerne les temps de conduite et de repos.
@@ -11807,11 +10090,11 @@ Ces sanctions sont déterminées en fonction de la gravité de l’infraction co
 le titulaire de la licence octroyée par un Etat membre et en fonction du nombre total
 des copies conformes dont il dispose au regard de son trafic international.
 
-214
+181
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe P – Appendice 8
 
@@ -11821,7 +10104,7 @@ autorisations au transport de voyageurs en trafic triangulaire:
 –
 
 Accord du 4 mars 1999 entre le Conseil fédéral suisse et le gouvernement de
-la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route97
+la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route73
 Art. 3: transport occasionnel de voyageurs
 Art. 4: transport régulier de voyageurs et services de navettes
 Art. 5: transport international
@@ -11829,75 +10112,76 @@ Art. 5: transport international
 –
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
-Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises98
+Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises74
 Art. 3: transport de voyageurs
 Art. 6: interdiction du cabotage
 
-97
-98
+73
+74
+
+182
 
 RS 0.741.619.514.1
 RS 0.741.619.598
 
-215
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
 Annexe P – Appendice 9
 
 Liste des accords bilatéraux conclus entre les Etats membres et
 portant en tout ou en partie sur le champ d’application matériel
 de l’annexe:
+
+75
+76
+77
+
 –
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
-Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises99
+Royaume de Norvège relatif aux transports internationaux par route de personnes et de marchandises75
 
 –
 
 Traité du 29 mars 1923 entre la Suisse et la Principauté du Liechtenstein
-concernant la réunion de la Principauté du Liechtenstein au territoire douanier suisse100
+concernant la réunion de la Principauté du Liechtenstein au territoire douanier suisse76
 
 –
 
 Accord du 4 mars 1999 entre le Conseil fédéral suisse et le gouvernement de
-la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route101
-
-99
-100
-101
-
-216
+la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route77
 
 RS 0.741.619.598
 RS 0.631.112.514
 RS 0.741.619.514.1
 
-AELE. Conv.
+183
 
 0.632.31
+
+Régimes douaniers
+
 Annexe P – Appendice 10
 
 Zone frontière de la Suisse
 La zone frontière de la Suisse est définie à l’annexe 4 du procès-verbal de la
 5e réunion du Comité mixte institué au titre de l’accord de 1992, réunion tenue à
 Bruxelles le 2 avril 1998. Il s’agit généralement d’une zone ayant un rayon de 10 km
-mesuré à partir du bureau de douane102.
+mesuré à partir du bureau de douane78.
 
-102
+78
+
+184
 
 Ce document peut être obtenu auprès du Ministère des transports de chaque Etat membre
 (en Suisse: Office fédéral des transports, 3003 Berne).
 
-217
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
-Annexe Q103
+Annexe Q79
 
 Transport aérien
 (art. 29 de la Convention)
@@ -11930,22 +10214,24 @@ Sociétés
 
 1. Dans le cadre de la présente annexe, les sociétés créées conformément au droit
 d’un Etat membre et ayant leur siège statutaire, leur administration centrale ou leur
-principal établissement sur le territoire d’un Etat membre sont assimilées aux personnes physiques ressortissantes d’un Etat membre.
-103
 
-218
+79
 
 Mise à jour selon les D du Conseil no 3/2004 du 5 nov. 2004 (RO 2005 1639 2201),
 no 1/2006 du 3 fév. 2006 (RO 2009 297), no 5/2007 du 13 déc. 2007 (RO 2009 299),
 no 4/2009 du 19 nov. 2009 (RO 2012 627), no 7/2011 du 4 oct. 2011 (RO 2012 907),
 no 1/2012 du 22 mars 2012 (RO 2012 2897), no 4/2012 du 6 nov. 2012 (RO 2013 961),
-no 2/2013 du 18 avril 2013 (RO 2013 2097) et no 1/2014 du 2 oct. 2014, en vigueur pour
-la Suisse depuis le 2 oct. 2014 (RO 2014 4425).
+no 2/2013 du 18 avr. 2013 (RO 2013 2097), no 1/2014 du 2 oct. 2014 (RO 2014 4425) et
+no 2/2015 du 17 juin 2015 (RO 2016 363) et no 4/2015 du 12 nov. 2015, en vigueur pour
+la Suisse depuis le 12 nov. 2015 (RO 2016 427).
+
+185
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
+principal établissement sur le territoire d’un Etat membre sont assimilées aux personnes physiques ressortissantes d’un Etat membre.
 2. Par «sociétés» on entend les sociétés de droit civil ou commercial, y compris les
 sociétés coopératives et les autres personnes relevant du droit public ou privé, à
 l’exception des sociétés qui ne poursuivent pas de but lucratif.
@@ -11995,14 +10281,15 @@ Art. 7
 Surveillance
 
 Les autorités compétentes respectives assurent un suivi permanent de tous les systèmes d’aides existant dans l’Etat membre concerné. Chaque Etat membre veille à ce
-que les autres Etats membres soient informés de toute procédure engagée afin de
-garantir le respect des règles de l’art. 6 et, si nécessaire, peut soumettre des observations avant qu’une décision définitive soit prise. A la demande d’un Etat membre, le
-219
+
+186
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
+que les autres Etats membres soient informés de toute procédure engagée afin de
+garantir le respect des règles de l’art. 6 et, si nécessaire, peut soumettre des observations avant qu’une décision définitive soit prise. A la demande d’un Etat membre, le
 Conseil examine toute mesure appropriée relative à l’objet et au fonctionnement de
 la présente annexe.
 Art. 8
@@ -12040,11 +10327,11 @@ horaire en cours à cette date.
 annexe et des règles définies par le règlement (CEE) no 2407/92 du Conseil figurant
 à l’appendice à la présente annexe ne sont pas affectés par l’expiration de la Convention ou par le retrait d’un Etat membre.
 
-220
+187
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe Q – Appendice
 Aux fins du présent appendice:
@@ -12087,11 +10374,11 @@ Slovénie et de la République slovaque, et aux adaptations des traités sur les
 
 (Art. 1 à 12 et 14 à 18)
 
-221
+188
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 No 2000/79
 Directive du Conseil du 27 novembre 2000 concernant la mise en oeuvre de l’accord
@@ -12127,11 +10414,11 @@ No 96/67
 Directive du Conseil du 15 octobre 1996 relative à l’accès au marché de l’assistance
 en escale dans les aéroports de la Communauté.
 (Art. 1–9, 11–23, 25)
-222
-
-AELE. Conv.
+189
 
 0.632.31
+
+Régimes douaniers
 
 No 2027/97
 Règlement du Conseil du 9 octobre 1997 relatif à la responsabilité des transporteurs
@@ -12164,11 +10451,11 @@ No 1899/2006
 Règlement du 12 décembre 2006 modifiant le règlement 3922/91 du Conseil relatif à
 l’harmonisation de règles techniques et de procédure administratives dans le domaine de l’aviation civile.
 
-223
+190
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
 
 No 1900/2006
 Règlement du 20 décembre 2006 modifiant le règlement 3922/91 du Conseil relatif à
@@ -12181,10 +10468,6 @@ Règlement 859/2008 du 20 août 2008 modifiant le règlement 3922/91 en ce qui
 concerne les règles techniques et procédures administratives communes applicables
 au transport commercial par avion.
 3. Sécurité aérienne
-No 94/56
-Directive du Conseil du 21 novembre 1994 établissant les principes fondamentaux
-régissant les enquêtes sur les accidents et les incidents dans l’aviation civile.
-(Art. 1–13)
 No 2004/36
 Directive du Parlement européen et du Conseil du 21 avril 2004 concernant la sécurité des aéronefs des pays tiers empruntant les aéroports communautaires (Art. 1 à 9
 et 11 à 14).
@@ -12200,31 +10483,18 @@ No 104/2004
 Règlement de la Commission du 22 janvier 2004 fixant les règles relatives à
 l’organisation et à la composition de la chambre de recours de l’Agence européenne
 de la sécurité aérienne.
-No 593/2007
-Règlement du 31 mai 2007 relatif aux honoraires et redevances perçus par l’Agence
-européenne de la sécurité aérienne.
-224
-
-AELE. Conv.
-
-0.632.31
-
-No 2042/2003
-Règlement de la Commission du 20 novembre 2003 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à
-l’agrément des organismes et des personnels participant à ces tâches.
-No 707/2006
-Règlement du 8 mai 2006 modifiant le règlement no 2042/2003 en ce qui concerne
-les agréments émis pour une durée limitée et les annexes I et III.
-No 376/2007
-Règlement du 30 mars 2007 modifiant le règlement 2042/2003 relatif au maintien de
-la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et
-relatif à l’agrément des organismes et des personnels participant à ces tâches.
 No 2003/42
 Directive du Parlement européen et du Conseil du 13 juin 2003 concernant les
 comptes rendus d’événements dans l’aviation civile.
 (Art. 1–12)
 No 2111/2005
 Règlement du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans
+191
+
+0.632.31
+
+Régimes douaniers
+
 la Communauté et l’information des passagers du transport aérien sur l’identité du
 transporteur aérien effectif, et abrogeant l’art. 9 de la directive 2004/36.
 No 473/2006
@@ -12244,55 +10514,29 @@ Règlement de la Commission du 24 septembre 2007 fixant les modalités
 d’application pour la diffusion, auprès des parties intéressées, des événements de
 l’aviation civile visés à l’art. 7, par. 2, de la directive 2003/42/CE du Parlement
 européen et du Conseil.
-
-225
-
-0.632.31
-
-Régimes douaniers
-
 No 1321/2007
 Règlement de la Commission du 12 novembre 2007 fixant les modalités
 d’application pour l’enregistrement, dans un répertoire central, d’informations
 relatives aux événements de l’aviation civile échangées conformément à la directive
 2003/42/CE du Parlement européen et du Conseil.
-No 287/2008
-Règlement de la Commission du 28 mars 2008 concernant la prolongation de la
-durée de validité visée à l’art. 2quater, par. 3, du règlement (CE) no 1702/2003.
 No 351/2008
 Règlement de la Commission du 16 avril 2008 portant application de la directive
 2004/36/CE du Parlement européen et du Conseil en ce qui concerne la hiérarchisation des inspections au sol des aéronefs empruntant les aéroports communautaires.
-No 1056/2008
-Règlement 1056/2008 du 27 octobre 2008 modifiant le règlement 2042/2003 relatif
-au maintient de la navigabilité des aéronefs et des produits, pièces et équipements
-aéronautiques, et relatif à l’agrément des organismes et des personnels participant à
-ces tâches.
-No 1356/2008
-Règlement de la Commission du 23 décembre 2008 portant modification du règlement (CE) no 593/2007 relatif aux honoraires et redevances perçus par l’Agence
-européenne de la sécurité aérienne.
 No 2008/49/CE
 Directive du 16 avril 2008 modifiant l’annexe II de la directive 2004/36/CE du
 Parlement européen et du Conseil concernant les critères pour la conduite des inspections au sol des aéronefs empruntant les aéroports communautaires.
-No 127/2010
-Règlement de la Commission du 5 février 2010 modifiant le règlement (CE)
-2042/2003 relatif au maintien de la navigabilité des aéronefs et des produits, pièces
-et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches.
-No 962/2010
-Règlement de la Commission du 26 octobre 2010 modifiant le règlement (CE) no
-2042/2003 de la Commission relatif au maintien de la navigabilité des aéronefs et
-des produits, pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches.
-
-226
-
-AELE. Conv.
-
-0.632.31
-
 No 216/2008
 Règlement du Parlement européen et du Conseil du 20 février 2008 concernant des
 règles communes dans le domaine de l’aviation civile et instituant une Agence
 européenne de la sécurité aérienne, et abrogeant la directive 91/670/CEE du Conseil,
 le règlement (CE) no 1592/2002 et la directive 2004/36/CE.
+
+192
+
+AELE. Conv.
+
+0.632.31
+
 Les dispositions du règlement seront, aux fins de la présente Convention, lues avec
 l’adaptation suivante:
 (a) A l’art. 12(1), les mots «ou d’un Etat membre de l’AELE» sont insérés après
@@ -12317,22 +10561,6 @@ No 1108/2009
 Règlement du Parlement européen et du Conseil du 21 octobre 2009 modifiant le
 règlement (CE) no 216/2008 dans le domaine des aérodromes, de la gestion du trafic
 aérien et des services de navigation aérienne, et abrogeant la directive 2006/23/CE.
-No 1149/2011
-Règlement de la Commission du 21 octobre 2011 modifiant le règlement (CE)
-no 2042/2003 relatif au maintien de la navigabilité des aéronefs et des produits,
-pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des
-personnels participant à ces tâches.
-No 593/2012
-Règlement de la Commission du 5 juillet 2012 modifiant le règlement (CE)
-no 2042/2003 relatif au maintien de la navigabilité des aéronefs et des produits,
-pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des
-personnels participant à ces tâches.
-227
-
-0.632.31
-
-Régimes douaniers
-
 No 748/2012
 Règlement de la Commission du 3 août 2012 établissant des règles d’application
 pour la certification de navigabilité et environnementale des aéronefs et des produits,
@@ -12345,6 +10573,13 @@ No 805/2011
 Règlement de la Commission du 10 août 2011 établissant les modalités relatives aux
 licences et à certains certificats de contrôleur de la circulation aérienne en vertu du
 règlement (CE) no 216/2008 du Parlement européen et du Conseil.
+
+193
+
+0.632.31
+
+Régimes douaniers
+
 No 1178/2011
 Règlement de la Commission du 3 novembre 2011 déterminant les exigences techniques et les procédures administratives applicables au personnel navigant de
 l’aviation civile conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil.
@@ -12355,19 +10590,8 @@ Règlement de la Commission du 30 mars 2012 modifiant le règlement (UE)
 no 1178/2011 déterminant les exigences techniques et les procédures administratives
 applicables au personnel navigant de l’aviation civile conformément au règlement
 (CE) no 216/2008 du Parlement européen et du Conseil.
-No 494/2012
-Règlement de la Commission du 11 juin 2012 modifiant le règlement (CE)
-no 593/2007 sur les honoraires et redevances perçus par l’Agence européenne de la
-sécurité aérienne.
 No 965/2012
 Règlement de la Commission du 5 octobre 2012 déterminant les exigences techniques et les procédures administratives applicables aux opérations aériennes conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil.
-
-228
-
-AELE. Conv.
-
-0.632.31
-
 No 800/2013
 Règlement de la Commission du 14 août 2013 modifiant le règlement (UE)
 no 965/2012 déterminant les exigences techniques et les procédures administratives
@@ -12388,25 +10612,94 @@ Règlement de la Commission du 8 janvier 2013 modifiant le règlement (UE)
 no 748/2012 établissant des règles d’application pour la certification de navigabilité
 et environnementale des aéronefs et produits, pièces et équipements associés, ainsi
 que pour la certification des organismes de conception et de production.
+194
+
+AELE. Conv.
+
+0.632.31
+
 No 628/2013
 Règlement d’exécution de la Commission du 28 juin 2013 relatif aux méthodes de
 travail de l’Agence européenne de la sécurité aérienne pour l’exécution d’inspections de normalisation et pour le contrôle de l’application des dispositions du règlement (CE) no 216/2008 du Parlement européen et du Conseil, et abrogeant le règlement (CE) no 736/2006 de la Commission.
-No 659/2013
-Règlement d’exécution de la Commission du 10 juillet 2013 modifiant le règlement
+No 70/2014
+Règlement de la Commission du 27 janvier 2014 modifiant le règlement (UE) no
+1178/2011 déterminant les exigences techniques et les procédures administratives
+applicables au personnel navigant de l’aviation civile conformément au règlement
+(CE) no 216/2008 du Parlement européen et du Conseil.
+No 245/2014
+Règlement de la Commission du 13 mars 2014 modifiant le règlement (UE)
+no 1178/2011 de la Commission du 3 novembre 2011 déterminant les exigences
+techniques et les procédures administratives applicables au personnel navigant de
+l’aviation civile.
+No 996/2010
+Règlement du Parlement européens et du Conseil du 20 octobre 2010 sur les enquêtes et la prévention des accidents et des incidents dans l’aviation civile et abrogeant la directive 94/56/CE.
+Les dispositions de ce règlement seront, aux fins de la présente Convention, lues
+avec l’adaptation suivante:
+La mention «Etant donné que le Liechtenstein et la Suisse ont une base de données
+commune au sens de la Directive 2003/42/CE, les données pertinentes transmises
+par le Liechtenstein seront intégrées dans le registre central avec celles transmises
+par la Suisse.» est ajoutée aux art. 18, al. 5 et 19, al. 1.
+No 368/2014
+Règlement d’exécution de la Commission du 10 avril 2014 modifiant le règlement
 (CE) no 474/2006 établissant la liste communautaire des transporteurs aériens qui
 font l’objet d’une interdiction d’exploitation dans la Communauté.
-4. Sûreté aérienne
-No 300/2008
-Règlement du Parlement européen et du Conseil du 11 mars 2008 relatif à
-l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile et
-abrogeant le règlement (CE) no 2320/2002.
+No 69/2014
+Règlement de la Commission du 27 janvier 2014 modifiant le règlement (UE) no
+748/2012 établissant des règles d’application pour la certification de navigabilité et
+environnementale des aéronefs et produits, pièces et équipements associés, ainsi que
+pour la certification des organismes de conception et de production.
+No 379/2014
+Règlement de la Commission du 7 avril 2014 modifiant le règlement (UE)
+no 965/2012 de la Commission déterminant les exigences techniques et les procé-
 
-229
+195
 
 0.632.31
 
 Régimes douaniers
 
+dures administratives applicables aux opérations aériennes conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil.
+No 2012/780/UE
+Décision de la Commission du 5 décembre 2012 relative aux droits d’accès au
+registre central européen des recommandations de sécurité et des réponses à ces
+recommandations institué en vertu de l’art. 18, par. 5, du règlement (UE) no
+996/2010 du Parlement européen et du Conseil sur les enquêtes et la prévention des
+accidents et des incidents dans l’aviation civile et abrogeant la directive 94/56/CE.
+No 319/2014
+Règlement (UE) de la Commission du 27 mars 2014 relatif aux honoraires et redevances perçus par l’Agence européenne de la sécurité aérienne et abrogeant le règlement (CE) no 593/2007.
+Les dispositions de ce règlement seront, aux fins de la présente Convention, lues
+avec l’adaptation suivante:
+A l’art. 3, al. 5, les mots «ou un Etat membre de l’AELE» sont insérés après les mots
+«l’Union».
+No 2015/445
+Règlement de la Commission du 17 mars 2015 modifiant le règlement (UE)
+no 1178/2011 en ce qui concerne les exigences techniques et les procédures administratives applicables au personnel navigant de l’aviation civile.
+No 1318/2014
+Règlement d’exécution de la Commission du 11 décembre 2014 modifiant le règlement (CE) no 474/2006 établissant la liste communautaire des transporteurs aériens
+qui font l’objet d’une interdiction d’exploitation dans la Communauté.
+No 2015/140
+Règlement de la Commission du 29 janvier 2015 modifiant le règlement
+(UE) no 965/2012 en ce qui concerne le concept de compartiment stérile de
+l’équipage de conduite et corrigeant ce règlement.
+No 139/2014
+Règlement de la Commission du 12 février 2014 établissant des exigences et des
+procédures administratives relatives aux aérodromes conformément au règlement
+(CE) no 216/2008 du Parlement européen et du Conseil.
+No 1321/2014
+Règlement de la Commission du 26 novembre 2014 relatif au maintien de la navigabilité des aéronefs et des produits, pièces et équipements aéronautiques, et relatif à
+l’agrément des organismes et des personnels participant à ces tâches.
+
+196
+
+AELE. Conv.
+
+0.632.31
+
+4. Sûreté aérienne
+No 300/2008
+Règlement du Parlement européen et du Conseil du 11 mars 2008 relatif à
+l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile et
+abrogeant le règlement (CE) no 2320/2002.
 No 272/2009
 Règlement de la Commission du 2 avril 2009 complétant les normes de base communes en matière de sûreté de l’aviation civile figurant à l’annexe du règlement
 (CE) no 300/2008 du Parlement européen et du Conseil.
@@ -12433,6 +10726,13 @@ No 357/2010
 Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE)
 no 185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
 normes de base communes dans le domaine de la sûreté de l’aviation civile.
+
+197
+
+0.632.31
+
+Régimes douaniers
+
 No 358/2010
 Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE)
 no 185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
@@ -12441,13 +10741,6 @@ No 573/2010
 Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE) no
 185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
 normes de base communes dans le domaine de la sûreté de l’aviation civile.
-
-230
-
-AELE. Conv.
-
-0.632.31
-
 No 334/2011
 Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE) no
 185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
@@ -12474,6 +10767,13 @@ Décision de la Commission du 20 décembre 2010 modifiant la Décision
 774/2010/UE de la Commission du 13 avril 2010 fixant des mesures détaillées pour
 la mise en œuvre des règles communes dans le domaine de la sûreté aérienne contenant les informations détaillées mentionnées à l’art. 18, point a), du règlement (CE)
 no 300/2008.
+
+198
+
+AELE. Conv.
+
+0.632.31
+
 No 983/2010
 Règlement de la Commission du 3 novembre 2010 modifiant le règlement (UE)
 no 185/2010 fixant des mesures détaillées pour la mise en œuvre des normes de base
@@ -12482,12 +10782,6 @@ No 1087/2011
 Règlement d’exécution de la Commission du 27 octobre 2011 modifiant le règlement (UE) no 185/2010 fixant des mesures détaillées pour la mise en œuvre des
 normes de base communes dans le domaine de la sûreté de l’aviation civile en ce qui
 concerne les systèmes de détection des explosifs.
-231
-
-0.632.31
-
-Régimes douaniers
-
 No 1141/2011
 Règlement de la Commission du 10 novembre 2011 modifiant le règlement (CE)
 no 272/2009 complétant les normes de base communes en matière de sûreté de
@@ -12514,6 +10808,12 @@ No 711/2012
 Règlement d’exécution de la Commission du 3 août 2012 modifiant le règlement
 (UE) no 185/2010 fixant des mesures détaillées pour la mise en œuvre des normes de
 base communes dans le domaine de la sûreté de l’aviation civile, en ce qui concerne
+199
+
+0.632.31
+
+Régimes douaniers
+
 les méthodes utilisées pour l’inspection/le filtrage des personnes autres que les
 passagers et des objets qu’elles transportent.
 No 5862/2011
@@ -12521,13 +10821,6 @@ Décision d’exécution de la Commission du 17 août 2011 modifiant la Décisio
 774/2010/UE de la Commission fixant des mesures détaillées pour la mise en œuvre
 des règles communes dans le domaine de la sûreté de l’aviation en ce qui concerne
 le fret et le courrier aériens.
-
-232
-
-AELE. Conv.
-
-0.632.31
-
 No 9407/2011
 Décision d’exécution de la Commission du 21 décembre 2011 modifiant la Décision
 774/2010/UE de la Commission en ce qui concerne le fret et le courrier aériens.
@@ -12555,6 +10848,13 @@ No 245/2013
 Règlement de la Commission du 19 mars 2013 modifiant le règlement (CE)
 no 272/2009 en ce qui concerne l’inspection-filtrage des liquides, aérosols et gels
 dans les aéroports de l’Union européenne.
+
+200
+
+AELE. Conv.
+
+0.632.31
+
 No 246/2013
 Règlement d’exécution de la Commission du 19 mars 2013 modifiant le règlement
 (UE) no 185/2010 en ce qui concerne l’inspection/filtrage des liquides, aérosols et
@@ -12562,13 +10862,6 @@ gels dans les aéroports de l’Union européenne.
 No 511/2013
 Décision d’exécution de la Commission du 4 février 2013 modifiant la décision
 C(2010)774 de la Commission en ce qui concerne l’inspection/filtrage des passagers
-
-233
-
-0.632.31
-
-Régimes douaniers
-
 et des personnes autres que les passagers au moyen d’un équipement de détection de
 traces d’explosifs associé à un détecteur de métaux portatif.
 No 654/2013
@@ -12594,51 +10887,116 @@ fret aérien et le courrier.
 No 1116/2013
 Règlement d’exécution de la Commission du 6 novembre 2013 modifiant le règlement (UE) no 185/2010 en ce qui concerne la clarification, l’harmonisation et la
 simplification de certaines mesures de sûreté aérienne spécifiques.
+
+201
+
+0.632.31
+
+Régimes douaniers
+
 No 7275/2013
 Décision d’exécution de la Commission du 6 novembre 2013 modifiant la décision
 C(2010)774 de la Commission en ce qui concerne la clarification, l’harmonisation et
 la simplification de certaines mesures de sûreté aérienne spécifiques.
-5. Gestion du trafic aérien
-No 549/2004
-Règlement du Parlement européen et du Conseil du 10 mars 2004 fixant le cadre
-pour la réalisation du ciel unique européen (‹règlement-cadre›).
-Aux fins de la présente convention, les dispositions du règlement se liront avec
-l’adaptation suivante:
-234
+No 278/2014
+Règlement d’exécution de la Commission du 19 mars 2014 modifiant le règlement
+(UE) no 185/2010 en ce qui concerne la clarification, l’harmonisation et la simplification de l’utilisation de systèmes de détection de traces d’explosifs.
+No 687/2014
+Règlement d’exécution de la Commission du 20 juin 2014 modifiant le règlement
+(UE) no 185/2010 en ce qui concerne la clarification, l’harmonisation et la simplification des mesures de sûreté aérienne, l’équivalence des normes de sûreté et les
+mesures de sûreté appliquées au fret et au courrier.
+No 1200/2014
+Décision d’exécution de la Commission du 5 mars 2014 modifiant la décision
+C(2010) 774 de la Commission définissant des mesures détaillées pour la mise en
+oeuvre des règles communes dans le domaine de la sûreté de l’aviation en ce qui
+concerne le fret et le courrier aérien.
+No 1635/2014
+Décision d’exécution de la Commission du 17 mars 2014 modifiant la décision
+C(2010) 774 de la Commission en ce qui concerne la clarification, l’harmonisation
+et la simplification de l’utilisation de systèmes de détection de traces d’explosifs.
+No 3870/2014
+Décision d’exécution de la Commission du 17 juin 2014 modifiant la décision
+774/2010/UE de la Commission en ce qui concerne la clarification, l’harmonisation
+et la simplification de l’utilisation de systèmes de détection de traces d’explosifs.
+No 4054/2014
+Décision d’exécution de la Commission du 20 juin 2014 modifiant la décision
+774/2010/UE de la Commission en ce qui concerne la clarification, l’harmonisation
+et la simplification de certaines mesures de sûreté aérienne spécifiques en ce qui
+concerne le fret aérien et le courrier transportés dans l’Union.
+No 2015/187
+Règlement d’exécution de la Commission du 6 février 2015 modifiant le règlement
+(UE) no 185/2010 en ce qui concerne l’inspection/le filtrage des bagages de cabine.
+
+202
 
 AELE. Conv.
 
 0.632.31
 
-Ce règlement ne s’applique pas au Liechtenstein.
-No 550/2004
-Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à la fourniture de services de navigation aérienne dans le ciel unique européen (‹règlement sur
-la fourniture de services›).
-Aux fins de la présente convention, les dispositions du règlement se liront avec les
-adaptations suivantes:
+No 561/2015
+Décision d’exécution de la Commission du 6 février 2015 modifiant la décision
+d’exécution de la Commission C(2010) 774 en ce qui concerne l’inspection/le filtrage des bagages de cabine.
+No 984/2015
+Décision d’exécution de la Commission du 16 décembre 2010 modifiant la décision
+de la Commission C(2010) 774 fixant des mesures détaillées pour la mise en œuvre
+des normes de base communes dans le domaine de la sûreté de l’aviation en ce qui
+concerne le fret et le courrier aériens transportés dans l’Union.
+5. Gestion du trafic aérien
+No 549/2004
+Les dispositions de ce règlement seront, aux fins de la présente Convention, lues
+avec l’adaptation suivante:
 a)
 
-Aux art. 3, par. 2, 7, par. 1 et 6, 8 par. 1 et 10, par. 1, l’expression ‹et les
-Etats membres de l’AELE› est insérée après les termes ‹la Communauté›;
+A l’art. 11, les mots «communautaires» est compris comme «régionaux ou
+nationaux» en ce qui concerne l’Islande.
 
 b)
 
-En ce qui concerne l’Islande, la dernière phrase de l’art. 14 se lit comme
-suit:
-‹Ce système est compatible avec l’art. 15 de la Convention de Chicago de
-1944 relative à l’aviation civile internationale104 et avec le système de redevances d’Eurocontrol relatif aux redevances de route ou avec les accords de
-financement conjoint administrés par l’OACI pour la région Nordatlantique.›;
+En ce qui concerne l’Islande, l’art. 11 s’applique à partir du 1er janvier 2015.
 
 c)
 
-En ce qui concerne l’Islande, la phrase suivante est ajoutée à la fin de la
-première phrase de l’art. 15, par. 2, let. b:
-
-d)
-
 Ce règlement ne s’applique pas au Liechtenstein.
 
-‹ou la région nord-atlantique.›;
+No 550/2004
+Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à
+l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen (‹règlement sur l’espace aérien›).
+Aux fins de la présente convention, les dispositions du règlement se liront avec
+l’adaptation suivante:
+Ce règlement ne s’applique pas au Liechtenstein.
+Les dispositions de ce règlement seront, aux fins de la présente Convention, lues
+avec l’adaptation suivante:
+«a) En ce qui concerne l’Islande, l’art. 9bis, al. 2, let. c sera lu comme il suit:
+«assure la cohérence avec le réseau européen de routes mis en place donformément à l’art. 6 du règlement sur l’espace aérien ou le réseau de routes mis
+en place dans la région ICAO NAT».
+b)
+
+En ce qui concerne l’Islande, l’art. 9bis, al. 2, let. i sera lu comme il suit:
+«facilitent la cohérence avec les objectifs de performance régionaux ou nationaux.»
+
+c)
+
+En ce qui concerne l’Islande, la dernière phrase de l’art. 14 sera lue comme
+il suit:
+
+203
+
+0.632.31
+
+Régimes douaniers
+
+«Ce système est également compatible avec l’art. 15 de la convention de
+Chicago de 1944 relative à l’aviation civile internationale80 et avec le système de redevances de route d’Eurocontrol ou l’accord de financement conjoint administré par l’OACI pour la région Atlantique Nord.»
+d)
+
+En ce qui concerne l’Islande, les mots suivants seront ajoutés à la fin de la
+première phrase de l’art. 15, al. 2, let. b:
+«ou la région Atlantique Nord.»
+
+e)
+
+Ce règlement ne s’applique pas au Liechtenstein.»
+
 No 551/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à
 l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen (‹règlement sur l’espace aérien›).
@@ -12651,9 +11009,6 @@ l’interopérabilité du réseau européen de gestion du trafic aérien (‹rè
 l’interopérabilité›).
 Aux fins de la présente convention, les dispositions du règlement se liront avec les
 adaptations suivantes:
-
-104
-
 a)
 
 Aux art. 5, par. 2 et 7, par. 4, ainsi qu’au deuxième et au dernier tirets de la
@@ -12664,14 +11019,6 @@ b)
 
 Ce règlement ne s’applique pas au Liechtenstein.
 
-RS 0.748.0
-
-235
-
-0.632.31
-
-Régimes douaniers
-
 No 2096/2005
 Règlement de la Commission du 20 décembre 2005 établissant les exigences communes pour la fourniture de services de navigation aérienne.
 No 2150/2005
@@ -12681,6 +11028,17 @@ No 730/2006
 Règlement de la Commission du 11 mai 2006 sur la classification de l’espace aérien
 et l’accès aux vols effectués selon les règles de vol à vue au-dessus du niveau de vol
 195.
+
+80
+
+204
+
+RS 0.748.0
+
+AELE. Conv.
+
+0.632.31
+
 No 1033/2006
 Règlement de la Commission du 4 juillet 2006 définissant les règles en matière de
 procédures applicables aux plans de vol durant la phase préalable au vol dans le ciel
@@ -12705,16 +11063,26 @@ No 668/2008
 Règlement de la Commission du 8 août 2008 modifiant les annexes II à V du règlement (CE) no 2096/2005 établissant les exigences communes pour la fourniture de
 services de navigation aérienne, en ce qui concerne les méthodes de travail et les
 procédures opérationnelles.
+No 29/2009
+Règlement de la Commission du 16 janvier 2009 définissant les exigences relatives
+aux services de liaison de données pour le ciel unique européen.
+Les dispositions de ce règlement seront, aux fins de la présente Convention, lues
+avec l’adaptation suivante:
+a)
 
-236
+Les mots «Suisse UIR» sont ajoutés à l’annexe I, partie A.
 
-AELE. Conv.
+b)
+
+Les mots «Norvège FIR au sud de 61° 30‟ sont ajoutés à l’annexe I, partie
+B.
+
+205
 
 0.632.31
 
-No 29/2009
-Règlement de la Commission du 16 janvier 2009 définissant les exigences relatives
-aux services de liaison de données pour le ciel unique européen
+Régimes douaniers
+
 No 262/2009
 Règlement de la Commission du 30 mars 2009 définissant les exigences relatives à
 l’attribution et l’utilisation coordonnées des codes d’interrogateur mode S pour le
@@ -12727,11 +11095,6 @@ No 30/2009
 Règlement de la Commission du 16 janvier 2009 modifiant le règlement (CE) no
 1032/2006 en ce qui concerne les exigences applicables aux systèmes d’échange de
 données de vol prenant en charge des services de liaison de données.
-No 1794/2006
-Règlement de la Commission du 6 décembre établissant un système commun de
-tarification des services de navigation aérienne (à appliquer par la Suisse dès l’entrée
-en vigueur de la législation suisse en la matière mais au plus tard le 1er janvier
-2012).
 No 255/2006
 Règlement de la Commission du 25 mars 2010 établissant des règles communes
 relatives à la gestion des courants de trafic aérien.
@@ -12745,13 +11108,6 @@ No 1079/2012
 Règlement d’exécution de la Commission du 16 novembre 2012 établissant des
 spécifications relatives à l’espacement des canaux de communication vocale pour le
 ciel unique européen.
-
-237
-
-0.632.31
-
-Régimes douaniers
-
 No 428/2013
 Règlement d’exécution de la Commission du 8 mai 2013 modifiant le règlement
 (CE) no 1033/2006 en ce qui concerne les dispositions de l’OACI visées à l’art. 3,
@@ -12759,6 +11115,98 @@ par. 1, et abrogeant le règlement (UE) no 929/2010.
 No 657/2013
 Règlement d’exécution de la Commission du 10 juillet 2013 modifiant le règlement
 d’exécution (UE) no 1079/2012 établissant des spécifications relatives à l’espacement des canaux de communication vocale pour le ciel unique européen.
+No 1070/2009
+Règlement du Parlement européen et du Conseil du 21 octobre 2009 modifiant les
+règlements (CE) no 549/2004, (CE) no 550/2004, (CE) no 551/2004 et (CE) no
+206
+
+AELE. Conv.
+
+0.632.31
+
+552/2004 afin d’accroître les performances et la viabilité du système aéronautique
+européen.
+No 923/2012
+Règlement d’exécution de la Commission du 26 septembre 2012 établissant les
+règles de l’air communes et des dispositions opérationnelles relatives aux services et
+procédures de navigation aérienne et modifiant le règlement d’exécution (UE) no
+1035/2011, ainsi que les règlements (CE) no 1265/2007, (CE) no 1794/2006, (CE) no
+730/2006, (CE) no 1033/2006 et (UE) no 255/2010.
+No 176/2011
+Règlement de la Commission du 24 février 2011 concernant les informations à
+fournir préalablement à la création ou à la modification d’un bloc d’espace aérien
+fonctionnel.
+No 121/2011
+Décision de la Commission du 21 février 2011 fixant les objectifs de performance de
+l’Union européenne et les seuils d’alerte pour la fourniture de services de navigation
+aérienne pour les années 2012 à 2014.
+No 677/2011
+Règlement de la Commission du 7 juillet 2011 établissant les modalités d’exécution
+des fonctions de réseau de la gestion du trafic aérien et modifiant le règlement (UE)
+no 691/2010.
+No 1034/2011
+Règlement d’exécution de la Commission du 17 octobre 2011 sur la supervision de
+la sécurité dans la gestion du trafic aérien et les services de navigation aérienne et
+modifiant le règlement (UE) no 691/2010.
+No 1035/2011
+Règlement d’exécution de la Commission du 17 octobre 2011 établissant des exigences communes pour la fourniture de services de navigation aérienne et modifiant
+les règlements (CE) no 482/2008 et (UE) no 691/2010.
+No 448/2014
+Règlement d’exécution de la Commission du 2 mai 2014 modifiant le règlement
+d’exécution (UE) no 1035/2011 en mettant à jour les références aux annexes à la
+convention de Chicago.
+No 1206/2011
+Règlement d’exécution de la Commission du 22 novembre 2011 fixant les exigences
+relatives à l’identification d’un aéronef dans le cadre des activités de surveillance
+pour le ciel unique européen.
+
+207
+
+0.632.31
+
+Régimes douaniers
+
+Les dispositions de ce règlement seront, aux fins de la présente convention, lues
+avec l’adaptation suivante:
+Les mots «Suisse UIR» sont ajoutés à l’annexe I.
+No 1207/2011
+Règlement d’exécution de la Commission du 22 novembre 2011 fixant les exigences
+relatives à la performance et à l’interopérabilité des activités de surveillance pour le
+ciel unique européen.
+No 390/2013
+Règlement d’exécution de la Commission du 3 mai 2013 établissant un système de
+performance pour les services de navigation aérienne et les fonctions de réseau.
+No 391/2013
+Règlement d’exécution de la Commission du 3 mai 2013 établissant un système
+commun de tarification des services de navigation aérienne.
+No 409/2013
+Règlement d’exécution de la Commission du 3 mai 2013 concernant la définition de
+projets communs et l’établissement d’un mécanisme de gouvernance et de mesures
+incitatives destinés à soutenir la mise en oeuvre du plan directeur européen de gestion du trafic aérien.
+No 132/2014
+Décision d’exécution de la Commission du 11 mars 2014 fixant les objectifs de
+performance de l’Union européenne et les seuils d’alerte pour la fourniture de services de navigation aérienne pour les années 2015 à 2019.
+No 716/2014
+Règlement d’exécution de la Commission du 27 juin 2014 sur la mise en place du
+projet pilote commun de soutien à la mise en oeuvre du plan directeur européen de
+gestion du trafic aérien.
+No 2015/310
+Règlement d’exécution de la Commission du 26 février 2015 modifiant le règlement
+(CE) no 29/2009 définissant les exigences relatives aux services de liaison de données pour le ciel unique européen et abrogeant le règlement d’exécution (UE) no
+441/2014.
+No 970/2014
+Règlement d’exécution de la Commission du 12 septembre 2014 modifiant le règlement (UE) no 677/2011 établissant les modalités d’exécution des fonctions de réseau
+de la gestion du trafic aérien.
+
+208
+
+AELE. Conv.
+
+0.632.31
+
+No 1028/2014
+Règlement d’exécution de la Commission du 26 septembre 2014 modifiant le règlement d’exécution (UE) no 1207/2011 fixant les exigences relatives à la performance
+et à l’interopérabilité des activités de surveillance pour le ciel unique européen.
 6. Divers
 No 90/314
 Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
@@ -12786,12 +11234,6 @@ Règlement 1358/2003 du 31 juillet 2003 concernant la mise en œuvre du règleme
 courrier par voie aérienne et modifiant ledit règlement.
 Les dispositions de ce règlement seront lues, dans le cadre de la présente convention,
 avec les adaptations suivantes:
-238
-
-0.632.31
-
-AELE. Conv.
-
 a)
 
 Ce règlement ne s’applique pas au Liechtenstein.
@@ -12800,6 +11242,13 @@ b)
 
 En ce qui concerne l’Islande et la Norvège, le texte suivant sera ajouté à
 l’annexe du règlement:
+
+209
+
+0.632.31
+
+Régimes douaniers
+
 Islande: Liste des aéroports communautaires
 Code OACI de l’aéroport
 
@@ -12832,6 +11281,9 @@ Bakki
 1
 
 Norvège: liste des aéroports Communautaires
+
+210
+
 Code OACI de l’aéroport
 
 Nom de l’aéroport
@@ -12865,6 +11317,10 @@ ENNK
 ENNM
 ENRA
 ENRM
+ENSB
+ENSD
+ENSG
+ENSH
 
 Ålesund Vigra
 Andenes Andøya
@@ -12893,6 +11349,10 @@ Narvik Framnes
 Namsos
 Mo i Rana Røssvold
 Rørvik Ryum
+Svalbard Longyear
+Sandane Anda
+Sogndal Haukåsen
+Svolvær Helle
 
 2
 1
@@ -12921,13 +11381,14 @@ Rørvik Ryum
 1
 1
 1
-239
+1
+1
+1
+1
 
 0.632.31
 
-240
-
-Régimes douaniers
+AELE. Conv.
 
 Code OACI de l’aéroport
 
@@ -12935,10 +11396,6 @@ Nom de l’aéroport
 
 Airport category in 2007
 
-ENSB
-ENSD
-ENSG
-ENSH
 ENSK
 ENSN
 ENSO
@@ -12951,10 +11408,6 @@ ENVA
 ENVD
 ENZV
 
-Svalbard Longyear
-Sandane Anda
-Sogndal Haukåsen
-Svolvær Helle
 Stokmarknes Skagen
 Skien Geitryggen
 Stord Sørstokken
@@ -12970,10 +11423,6 @@ Stavanger Sola
 1
 1
 1
-1
-1
-1
-1
 0
 0
 1
@@ -12982,10 +11431,12 @@ Stavanger Sola
 3
 1
 3
+
+211
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe R
 
@@ -13020,21 +11471,24 @@ l’exercice de cette activité par une autorité compétente d’un des Etats m
 i) la mise à disposition ou l’exploitation de réseaux fixes destinés à fournir un service au public dans le domaine de la production, du transport
 ou de la distribution de gaz ou de chaleur ou l’alimentation de ces réseaux en gaz ou en chaleur,
 
-241
+212
 
-0.632.31
-
-Régimes douaniers
+AELE. Conv.
 
 ii)
 
+81
+
+82
+
+0.632.31
 l’exploitation d’une aire géographique dans le but de prospecter ou
-d’extraire du pétrole, du gaz, du charbon ou d’autres combustibles solides105;
+d’extraire du pétrole, du gaz, du charbon ou d’autres combustibles solides81;
 
 c)
 
 «entités privées assurant un service au public», des entités qui ne sont pas
-couvertes par l’AMP106 mais bénéficient de droits exclusifs ou spéciaux délivrés pour l’exercice de cette activité par une autorité compétente d’un des
+couvertes par l’AMP82 mais bénéficient de droits exclusifs ou spéciaux délivrés pour l’exercice de cette activité par une autorité compétente d’un des
 Etats membres et ont parmi leurs activités l’une de celles citées aux ch. i) à
 v) ci-dessous ou plusieurs de ces activités:
 i) la mise à disposition ou l’exploitation de réseaux fixes destinés à fournir un service au public dans le domaine de la production, du transport
@@ -13059,12 +11513,9 @@ assurant un service au public (ci-après dénommées «entités couvertes»)
 telles qu’elles sont définies dans le présent article et spécifiées dans les appendices 1 à 9 de cette annexe ainsi qu’à l’attribution de tout marché par ces
 entités couvertes.
 
-105
-
 A la suite de changements des règles nationales concernant les entités assurant un service
-au public en Norvège, ayant établi des règles alternatives qui assurent que les entités
-acheteuses engagées dans l’exploitation de pétrole ou de gaz attribuent les marchés sur
-une base non-discriminatoire, transparente et compétitive, la Norvège est exemptée de
+au public en Norvège, ayant établi des règles alternatives qui assurent que les entités acheteuses engagées dans l’exploitation de pétrole ou de gaz attribuent les marchés sur une
+base non-discriminatoire, transparente et compétitive, la Norvège est exemptée de
 l’application des règles procédurales de la directive sur les entités assurant un service au
 public (Directive du Conseil 93/38/CEE du 14 juin 1993) aux entités engagées dans
 l’exploitation d’aires géographiques dans le but de prospecter ou d’extraire du pétrole ou
@@ -13072,15 +11523,14 @@ du gaz. Cette exemption a été accordée à la Norvège, à sa demande, suite �
 de l’Autorité de surveillance AELE concluant que la Norvège a correctement transposé la
 Directive du Conseil 94/22/CE du Parlement européen et du Conseil du 30 mai 1994 ce
 qui constitue une pré-condition pour l’octroi d’une telle exemption.
-106 RS 0.632.231.422. Tel qu’en vigueur au 21 juin 2001.
+RS 0.632.231.422. Tel qu’en vigueur au 21 juin 2001.
 
-242
+213
 
 0.632.31
-
-AELE. Conv.
-
 Art. 3
+
+Régimes douaniers
 
 Concurrence
 
@@ -13123,12 +11573,13 @@ Concernant les lois, règlements, procédures et pratiques de passation de march
 couverts par la présente annexe, chaque Etat membre accorde le traitement prévu à
 l’art. III de l’AMP.
 
-243
+214
 
 0.632.31
-Art. 7
 
-Régimes douaniers
+AELE. Conv.
+
+Art. 7
 
 Régime en dessous des valeurs seuils
 
@@ -13136,7 +11587,7 @@ Concernant les procédures et pratiques de passation des marchés en dessous des
 valeurs seuils fixées dans l’art. 5, les Etats membres s’engagent à encourager leurs
 entités couvertes à traiter les fournisseurs et les prestataires de services des autres
 Etats membres conformément aux dispositions du par. 2 de l’art. 37 de la Convention. Cette disposition est sans préjudice des mesures rendues nécessaires par le
-développement du marché intérieur suisse107 ou d’autres mesures notifiées par les
+développement du marché intérieur suisse83 ou d’autres mesures notifiées par les
 Etats membres et figurant dans l’appendice 12 de cette annexe.
 Art. 8
 
@@ -13168,17 +11619,18 @@ assure la mise en œuvre et l’opération effective de la présente annexe.
 2. Le Comité peut en particulier proposer au Conseil des modifications de la présente annexe et des appendices.
 3. Le Conseil peut modifier l’art. 5 et les appendices de la présente annexe.
 
-107
-
-244
+83
 
 Cette exemption couvre uniquement les procédures de contestation prévues par LF du
-6 oct. 1995 sur le marché intérieur (RS 943.02) pour des procédures de passation en dessous des valeurs seuils. La loi traite du développement du marché intérieur suisse en
+6 oct. 1995 sur le marché intérieur (RS 943.02) pour des procédures de passation en
+dessous des valeurs seuils. La loi traite du développement du marché intérieur suisse en
 tenant compte de la structure fédérale de la Suisse.
+
+215
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe R – Appendice 1
 
@@ -13200,11 +11652,11 @@ Entités de production, de transport et de distribution d’eau potable. Ces ent
 d’accords individuels respectant ladite législation.
 Par exemple: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-245
+216
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 2
 
@@ -13230,17 +11682,15 @@ Vassdragsreguleringsloven (LOV 1917-12-14 17) or Energiloven (LOV 1990-06-29
 Suisse
 Entités de transport et de distribution d’électricité auxquelles le droit d’expropriation
 peut être accordé conformément à la loi fédérale du 24 juin 1902 concernant les
-installations électriques à faible et à fort courant108.
+installations électriques à faible et à fort courant84.
 Entités de production d’électricité conformément à la loi fédérale du 22 décembre
-1916 sur l’utilisation des forces hydrauliques109 et à la loi fédérale du 23 décembre
-1959 sur l’utilisation pacifique de l’énergie atomique110.
+1916 sur l’utilisation des forces hydrauliques85 et à la loi fédérale du 23 décembre
+1959 sur l’utilisation pacifique de l’énergie atomique86.
 Par exemple: CKW, ATEL, EGL.
 
-108
-109
-110
-
-246
+84
+85
+86
 
 RS 734.0
 RS 721.80
@@ -13249,9 +11699,11 @@ art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 20
 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie nucléaire
 (RS 732.1).
 
+217
+
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe R – Appendice 3
 
@@ -13271,21 +11723,20 @@ Entités qui transportent ou distribuent la chaleur selon Lov om produksjon, omf
 Suisse
 Entités de transport ou de distribution de gaz en vertu de l’art. 2 de la loi fédérale du
 4 octobre 1963 sur les installations de transport par conduites de combustibles ou
-carburants liquides ou gazeux111.
+carburants liquides ou gazeux87.
 Entités de transport ou de distribution de chaleur en vertu d’une concession cantonale.
 Par exemple: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-111
+87
+
+218
 
 RS 746.1
 
-247
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
 Annexe R – Appendice 4
 
 Prospection et extraction de pétrole ou de gaz
@@ -13301,18 +11752,19 @@ petroleum i grunnen under norsk landomrade (LOV 1973-05-04 21) (Loi sur le pétr
 
 Suisse
 Entités de prospection et d’exploitation de pétrole ou gaz conformément au Concordat intercantonal du 24 septembre 1955 concernant la prospection et l’exploitation
-du pétrole entre les cantons de Zurich, Schwyz, Glaris, Zoug, Schaffhouse, Appenzell Rh.-Ext., Appenzell Rh.-Int., Saint-Gall, Argovie et Thurgovie112.
+du pétrole entre les cantons de Zurich, Schwyz, Glaris, Zoug, Schaffhouse, Appenzell Rh.-Ext., Appenzell Rh.-Int., Saint-Gall, Argovie et Thurgovie88.
 Par exemple: Seag AG.
 
-112
-
-248
+88
 
 RO 1957 163
 
-AELE. Conv.
+219
 
 0.632.31
+
+Régimes douaniers
+
 Annexe R – Appendice 5
 
 Prospection et extraction de charbon et d’autres combustibles
@@ -13329,16 +11781,16 @@ Norvège
 Suisse
 –
 
-249
+220
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 6
 
-Entités adjudicatrices dans le domaine des transports
-par chemin de fer
+Entités adjudicatrices dans le domaine des transports par
+chemin de fer
 Islande
 –
 
@@ -13352,26 +11804,26 @@ Norges Statsbaner (NSB) et entités opérant selon la Lov om anlegg go drift av 
 Suisse
 Chemins de fer fédéraux (CFF)
 Entités au sens de l’art. 1, al. 2 et l’art. 2, al. 1, de la loi fédérale du 20 décembre
-1957 sur les chemins de fer113, pour autant qu’elles exploitent des services de transport public par chemin de fer à voie normale et à voie étroite114.
+1957 sur les chemins de fer89, pour autant qu’elles exploitent des services de transport public par chemin de fer à voie normale et à voie étroite90.
 Par exemple: BLS, MthB, chemin de fer du Jura, RhB, FO, TPF.
 
-113
-114
-
-250
+89
+90
 
 RS 742.101
 A l’exception de participations financières et d’entreprises qui n’opèrent pas directement
 dans le domaine du transport.
 
+221
+
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe R – Appendice 7
 
-Entités adjudicatrices dans le domaine des transports
-par chemin de fer urbains, tramway, trolleybus ou autobus
+Entités adjudicatrices dans le domaine des transports par
+chemin de fer urbains, tramway, trolleybus ou autobus
 Islande
 Straetisvagnar Reykjavíkur (the Reykjavík Municipal Bus Service).
 Almeningsvagnar bs.
@@ -13389,34 +11841,35 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 
 Suisse
 Entités exploitant des services de tramway au sens de l’art. 2, al. 1, de la loi fédérale
-du 20 décembre 1957 sur les chemins de fer115.
+du 20 décembre 1957 sur les chemins de fer91.
 Entités offrant des services de transport public au sens de l’art. 4, al. 1, de la loi
-fédérale du 29 mars 1950 sur les entreprises de trolleybus116.
+fédérale du 29 mars 1950 sur les entreprises de trolleybus92.
 Entités qui, à titre professionnel, effectuent des courses régulières de transport de
 personnes selon un horaire en vertu d’une concession au sens de l’art. 4 de la loi
 fédérale du 18 juin 1993 sur le transport de voyageurs et les entreprises de transport
-par route117, et lorsque leurs lignes ont une fonction de desserte au sens de l’art. 5,
-al. 3 de l’ordonnance du 18 décembre 1995 sur les indemnités, les prêts et les aides
-financières selon la loi sur les chemins de fer118.
+par route93, et lorsque leurs lignes ont une fonction de desserte au sens de l’art. 5, al.
+3 de l’ordonnance du 18 décembre 1995 sur les indemnités, les prêts et les aides financières selon la loi sur les chemins de fer94.
 
-115
-116
-117
+91
+92
+93
+
+94
+
+222
 
 RS 742.101
 RS 744.21
 [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
 annexe ch. 2. RO 2009 5651 art. 64]. Voir actuellement la loi du 20 mars 2009
 (RS 745.1).
-118 [RO 1996 443, 1999 1070 art. 28 ch. 1. RO 2009 5981 art. 26 let. a]. Voir actuellement
+[RO 1996 443, 1999 1070 art. 28 ch. 1. RO 2009 5981 art. 26 let. a]. Voir actuellement
 l'O du 4 nov. 2009 sur les concessions et le financement de l’infrastructure ferroviaire
 (RS 742.120).
 
-251
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 8
 
@@ -13434,18 +11887,18 @@ Entités actives dans le domaine des installations aéroportuaires selon Luftfar
 
 Suisse
 Entités exploitant des aéroports en vertu d’une concession au sens de l’art. 37, al. 1,
-de la loi fédérale du 21 décembre 1948 sur la navigation aérienne119.
+de la loi fédérale du 21 décembre 1948 sur la navigation aérienne95.
 Par exemple: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-119
-
-252
+95
 
 RS 748.0
 
+223
+
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe R – Appendice 9
 
@@ -13465,11 +11918,11 @@ Entités selon Havneloven (LOV 1984-06-08 51).
 Suisse
 –
 
-253
+224
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 10
 
@@ -13485,7 +11938,7 @@ Services d’entretien et de réparation
 
 6112, 6122, 633, 886
 
-Services de transport terrestre120, y compris les services de
+Services de transport terrestre96, y compris les services de
 712 (sauf 71235)
 véhicules blindés et les services de courrier, à l’exclusion des 7512, 87304
 transports de courrier
@@ -13501,11 +11954,11 @@ des services de transport ferroviaire) et par air
 
 Services de télécommunications
 
-752121
+75297
 
 Services financiers:
 a) services d’assurances
-b) services bancaires et d’investissement122
+b) services bancaires et d’investissement98
 
 ex 81
 812, 814
@@ -13524,7 +11977,7 @@ Services d’études de marché et de sondages
 
 Services de conseil en gestion et services connexes
 
-865, 866123
+865, 86699
 
 867
 Services d’architecture; services d’ingénierie et services
@@ -13541,22 +11994,24 @@ propriétés
 
 874, 82201-82206
 
-120
-121
+96
+97
+98
+
+99
 
 A l’exclusion des services de transports ferroviaires
-A l’exclusion des services de téléphonie vocale, de télex, de radiotéléphonie,
-de radiomessagerie et de télécommunication par satellite
-122 A l’exclusion des marchés de services financiers relatifs à l’émission, à l’achat, à la vente
+A l’exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par satellite
+A l’exclusion des marchés de services financiers relatifs à l’émission, à l’achat, à la vente
 et au transfert de titres ou d’autres instruments financiers, ainsi que de services fournis par
 des banques centrales.
-123 A l’exclusion des services d’arbitrage et de conciliation.
+A l’exclusion des services d’arbitrage et de conciliation.
 
-254
+225
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Objet
 
@@ -13576,16 +12031,12 @@ d’assainissement et services analogues
 
 Les engagements pris par les parties dans le domaine des services au titre de
 l’annexe sont limités aux engagements initiaux spécifiés dans les listes d’engagements spécifiques du 15 avril 1994 présentées dans le cadre de l’Accord général sur
-le commerce des services124.
+le commerce des services100.
 La présente annexe ne s’applique pas:
-
-124
-125
-
 1.
 
 aux marchés de services attribués à une entité qui est elle-même un pouvoir
-adjudicateur au sens du présent accord et de l’annexe 1, 2 ou 3 de l’AMP125
+adjudicateur au sens du présent accord et de l’annexe 1, 2 ou 3 de l’AMP101
 sur la base d’un droit exclusif dont elle bénéficie en vertu de dispositions législatives, réglementaires ou administratives publiées.
 
 2.
@@ -13615,14 +12066,17 @@ aux marchés de l’emploi.
 aux marchés visant l’achat, le développement, la production ou la coproduction d’éléments de programmes par des organismes de radiodiffusion et aux
 marchés concernant les temps de diffusion.
 
+100
+101
+
+226
+
 RS 0.632.20 annexe 1B
 RS 0.632.231.422
 
-255
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 11
 
@@ -13667,36 +12121,37 @@ Autres services
 Les engagements pris par les parties dans le domaine des services de construction,
 au titre de l’annexe sont limités aux engagements initiaux spécifiés dans les liste
 d’engagements spécifiques du 15 avril 1994 présentées dans le cadre de l’Accord
-général sur le commerce des services126.
+général sur le commerce des services102.
 
-126
-
-256
+102
 
 RS 0.632.20 annexe 1B
 
-AELE. Conv.
+227
 
 0.632.31
+
+Régimes douaniers
+
 Annexe R – Appendice 12
 
 Mesures notifiées par les Etats membres
 Mesures notifiées par la Suisse:
 –
 
-127
+103
+
+228
 
 Les voies de recours conformément à l’art. 9 de l’annexe introduites dans les
 cantons et les communes pour les marchés en dessous des seuils sur la base
-de la loi fédérale sur le marché intérieur du 6 octobre 1995127.
+de la loi fédérale sur le marché intérieur du 6 octobre 1995103.
 
 RS 943.02
 
-257
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 13
 
@@ -13706,23 +12161,8 @@ Le service de transport par autobus au public n’est pas considéré comme une 
 selon l’art. 2 (c) de l’annexe, lorsque d’autres entités peuvent librement fournir ce
 service, soit d’une manière générale, soit dans une aire géographique spécifique,
 dans les mêmes conditions que les entités adjudicatrices.
-Approvisionnement
-à des réseaux:
-
-d’eau
-
-potable,
-
-d’électricité,
-
-de
-
-gaz
-
-ou
-
-chaleur
-
+Approvisionnement d’eau potable, d’électricité, de gaz ou chaleur à des
+réseaux:
 L’approvisionnement d’eau potable, d’électricité, de gaz ou chaleur à des réseaux
 destinés à fournir un service au public par une entité adjudicatrice autre que les pouvoirs publics n’est pas considéré comme une activité selon l’art. 2 de l’annexe, lorsque:
 a)
@@ -13753,11 +12193,11 @@ Les dispositions de l’annexe ne s’appliquent pas aux marchés que les entit�
 l’art. 2 de l’annexe ou pour la poursuite de leurs activités en dehors de chaque Etat
 membre, n’utilisant pas le réseau ou l’aire géographique de cet Etat membre.
 
-258
-
-AELE. Conv.
+229
 
 0.632.31
+
+Régimes douaniers
 
 Revente ou location à des tiers
 Les dispositions de l’annexe ne s’appliquent pas aux marchés passés à des fins de
@@ -13805,16 +12245,16 @@ Les dispositions de l’annexe ne s’appliquent pas à des contrats passés par
 acheteuses exerçant une activité selon l’art. 2, let. a) de l’annexe, lorsque ces contrats ont pour objet le refinancement selon le mode «sale and lease back» d’un
 marché passé conformément aux règles de l’annexe.
 
-259
+230
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Annexe R – Appendice 14
 
 Procédures de passation et de contestation
-Les dispositions suivantes de l’AMP128 sont applicables à l’annexe:
+Les dispositions suivantes de l’AMP104 sont applicables à l’annexe:
 Art. II
 
 Evaluation des marchés
@@ -13888,33 +12328,34 @@ Art. XXIV (6) (a & b)
 
 Dispositions finales (Rectifications ou modifications)
 
-128
-
-260
+104
 
 RS 0.632.231.422
 
-AELE. Conv.
+231
 
 0.632.31
+
+Régimes douaniers
+
 Annexe S
 
 Organes, comités et autres organismes institués par le Conseil
 (art. 43, par. 3, de la Convention)
 
 Comités
-1.129 …
-2. Comité des experts en matière d’obstacles techniques aux échanges130
-3. Comité des experts en matière d’origine et de douane131
-4.132 …
-5. Comité économique133
-6.134 …
-7. Comité de parlementaires135
-8. Comité consultatif136
-9. Comité du budget137
-10. Commission de contrôle des comptes138
-11.139 …
-12. Comité chargé des relations avec les pays tiers140
+1.105 …
+2. Comité des experts en matière d’obstacles techniques aux échanges106
+3. Comité des experts en matière d’origine et de douane107
+4.108 …
+5. Comité économique109
+6.110 …
+7. Comité de parlementaires111
+8. Comité consultatif112
+9. Comité du budget113
+10. Commission de contrôle des comptes114
+11.115 …
+12. Comité chargé des relations avec les pays tiers116
 13. Comité en matière de semences (annexe E)
 14. Comité en matière d’agriculture biologique (annexe F)
 15. Comité établi sous l’annexe I
@@ -13922,20 +12363,22 @@ Comités
 17. Comité en matière de transports terrestres (annexe P)
 18. Comité en matière de transport aérien (annexe Q)
 19. Comité en matière de marchés publics (annexe R)
-20. Comité de facilitation du commerce141
-129
-130
-131
-132
-133
-134
-135
-136
-137
-138
-139
-140
-141
+20. Comité de facilitation du commerce117
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+
+232
 
 D du Conseil no 2/2010 (voir RO 2010 3531).
 D du Conseil no 10/84, amendée par les D nos 8/88 et 4/94.
@@ -13952,24 +12395,22 @@ D du Conseil no 2/2010 (voir RO 2010 3531).
 D du Conseil no 2/96.
 D du Conseil no 1/2010 (voir RO 2010 3989).
 
-261
+AELE. Conv.
 
 0.632.31
 
 Groupe d’experts
-1. à 6.142 …
+1. à 6.118 …
 
-142
-
-262
+118
 
 D du Conseil no 2/2010 (voir RO 2010 3531).
 
-Régimes douaniers
+233
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Annexe T
 
@@ -14011,11 +12452,11 @@ toutes les audiences et faire des propositions orales.
 président du tribunal arbitral. Cette période peut être étendue de trois mois, si les
 parties au différend en conviennent.
 
-263
+234
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 10. Les frais du tribunal arbitral, y inclus les honoraires de ses membres, sont à la
 charge des parties au différend à parts égales. Les honoraires et les dépenses dus aux
@@ -14065,22 +12506,21 @@ Etat(s) membre(s), le même tribunal arbitral se réunit à nouveau pour déterm
 le degré des bénéfices suspendus par un Etat membre en vertu du par. 1 a un effet
 équivalant au préjudice subi.
 
-264
-
-AELE. Conv.
-
-0.632.31
-
-3. Le tribunal arbitral conduit la procédure conformément au par. 2 de l’art. 1 cidessus. La sentence du tribunal arbitral est rendue dans les soixante jours suivant la
-date de la demande visée au par. 2 ou tout autre délai convenu par les parties au
-différend.
-
-265
+235
 
 0.632.31
 
 Régimes douaniers
 
+3. Le tribunal arbitral conduit la procédure conformément au par. 2 de l’art. 1 cidessus. La sentence du tribunal arbitral est rendue dans les soixante jours suivant la
+date de la demande visée au par. 2 ou tout autre délai convenu par les parties au
+différend.
+
+236
+
+AELE. Conv.
+
+0.632.31
 Annexe U
 
 Application territoriale
@@ -14089,69 +12529,68 @@ Lorsqu’il ratifiera l’Accord amendant la Convention AELE du 21 juin 2001, le
 Royaume de Norvège pourra exempter de l’application de la Convention le territoire
 de Svalbard, sauf dans le domaine des échanges de marchandises.
 
-266
-
-AELE. Conv.
+237
 
 0.632.31
-Annexe V143
+
+Régimes douaniers
+
+Annexe V119
 (art. 8)
 
 Produits agricoles de base
 
-143
+119
+
+238
 
 Introduite par le ch. II de la D no 2/2012 du Conseil du 21 juin 2012, approuvée par
 l’Ass. féd. le 13 mars 2013 (RO 2013 2033; FF 2013 1153 1273). Mise à jour selon la
-D no 4/2013 du Conseil du 22 oct. 2013, en vigueur pour la Suisse depuis le 1er avril 2014
+D no 4/2013 du Conseil du 22 oct. 2013, en vigueur pour la Suisse depuis le 1er avr. 2014
 (RO 2014 759). L’annexe V de la Convention, disponible uniquement en anglais, peut
 être consultée sur le site Internet de l’AELE, à l’adresse suivante:
 www.efta.int/legal-texts/efta-convention/annexes
 
-267
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
-Annexe W144
+Annexe W120
 (art. 8)
 
 Produits agricoles transformés
 
-144
-
-268
+120
 
 Introduite par le ch. II de la D no 2/2012 du Conseil du 21 juin 2012, approuvée par
 l’Ass. féd. le 13 mars 2013, en vigueur pour la Suisse depuis le 1er juil. 2013
-(RO 2013 2033; FF 2013 1153 1273). L’annexe W de la Convention, disponible
-uniquement en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse
-suivante: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
+(RO 2013 2033; FF 2013 1153 1273). L’annexe W de la Convention, disponible uniquement en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse suivante:
+www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
 
-AELE. Conv.
-
-0.632.31
-Annexe X145
-(art. 8)
-
-Produits agricoles ne relevant pas des chap. 1 à 24 du
-Système harmonisé146
-
-145
-
-Introduite par le ch. II de la D no 2/2012 du Conseil du 21 juin 2012, approuvée par
-l’Ass. féd. le 13 mars 2013, en vigueur pour la Suisse depuis le 1er juil. 2013
-(RO 2013 2033; FF 2013 1153 1273). L’annexe X de la Convention, disponible
-uniquement en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse
-suivante: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
-146 RS 0.632.11
-
-269
+239
 
 0.632.31
 
 Régimes douaniers
+
+Annexe X121
+(art. 8)
+
+Produits agricoles ne relevant pas des chap. 1 à 24 du
+Système harmonisé122
+
+121
+
+Introduite par le ch. II de la D no 2/2012 du Conseil du 21 juin 2012, approuvée par
+l’Ass. féd. le 13 mars 2013, en vigueur pour la Suisse depuis le 1er juil. 2013
+(RO 2013 2033; FF 2013 1153 1273). L’annexe X de la Convention, disponible uniquement en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse suivante:
+www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
+122 RS 0.632.11
+
+240
+
+0.632.31
+
+AELE. Conv.
 
 Acte final
 Conclu à Vaduz le 21 juin 2001
@@ -14163,7 +12602,8 @@ de la Principauté de Liechtenstein,
 du Royaume de la Norvège,
 de la Confédération suisse,
 ci-après dénommés les «Etats de l’AELE»,
-réunis à Vaduz, le 21 juin 2001, pour la signature de l’Accord modifiant la Convention instituant l’Association européenne de libre-échange, ont arrêté les textes suivants:
+réunis à Vaduz, le 21 juin 2001, pour la signature de l’Accord modifiant la Convention instituant l’Association européenne de libre-échange,
+ont arrêté les textes suivants:
 1.
 
 l’Accord modifiant la Convention instituant l’Association européenne de
@@ -14183,18 +12623,15 @@ Annexe VI
 Annexe VII
 Annexe VIII
 
-270
-
 Annexe Dbis de la Convention – Listes des concessions tarifaires
 pour les produits agricoles
 Annexe J de la Convention – Semences
 Annexe K de la Convention – Agriculture biologique
 Annexe L de la Convention – Mesures sanitaires et phytosanitaires
 Annexe H de la Convention – Procédure de notification relative
-aux projets de règles techniques et de règles concernant les
-services de la société de l’information
-Annexe M de la Convention – Reconnaissance mutuelle en
-matière d’évaluation de la conformité
+aux projets de règles techniques et de règles concernant les services de la société de l’information
+Annexe M de la Convention – Reconnaissance mutuelle en matière
+d’évaluation de la conformité
 Appendice 1 Secteurs de produits
 Appendice 2 Principes généraux de désignation des organismes
 d’évaluation de la conformité
@@ -14205,15 +12642,24 @@ Appendice 2 Coordination des systèmes de sécurité sociale
 Protocole 1
 Protocole 2
 Protocole 3
-Appendice 3 Reconnaissance mutuelle de qualifications
-professionnelles (diplômes, certificats et autres
-preuves de qualifications officielles)
-
-AELE. Conv.
+Appendice 3 Reconnaissance mutuelle de qualifications professionnelles (diplômes, certificats et autres preuves
+de qualifications officielles)
+241
 
 0.632.31
 
 Annexe IX
+Annexe X
+Annexe XI
+Annexe XII
+Annexe XIII
+
+Annexe XIV
+Annexe XV
+
+242
+
+Régimes douaniers
 
 Annexe P de la Convention – Réserves de l’Islande relatives aux
 investissements et services
@@ -14230,16 +12676,13 @@ Appendice 2 Modalités d’application des redevances prévues
 Appendice 3 Modèle d’autorisation
 Appendice 4 Catégories de transports exemptés de tout système
 de licence et de toute autorisation
-Appendice 5 Inventaire des dispositions contenues dans les
-accords bilatéraux routiers conclus entre les
-différents Etats membres relatives au transport de
+Appendice 5 Inventaire des dispositions contenues dans les accords bilatéraux routiers conclus entre les différents Etats membres relatives au transport de
 marchandises en trafic triangulaire
 Appendice 6 Exemptions à la limite de poids et à l’interdiction
 de circuler la nuit et le dimanche
 Appendice 7 Transport international de passagers en autocar et
 autobus
-Appendice 8 Inventaire des dispositions contenues dans les
-accords bilatéraux routiers conclus entre les Etats
+Appendice 8 Inventaire des dispositions contenues dans les accords bilatéraux routiers conclus entre les Etats
 membres relatives à l’octroi des autorisations au
 transport de voyageurs en trafic triangulaire
 Appendice 9 Liste des accords bilatéraux conclus entre les Etats
@@ -14258,19 +12701,9 @@ combustibles solides
 Appendice 6 Entités adjudicatrices dans le domaine des transports par chemin de fer
 Appendice 7 Entités adjudicatrices dans le domaine des transports par chemin de fer urbains, tramway, trolleybus ou autobus
 
-Annexe X
-Annexe XI
-Annexe XII
-Annexe XIII
-
-Annexe XIV
-Annexe XV
-
-271
-
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Appendice 8
 
@@ -14280,23 +12713,18 @@ Annexe XVIII
 Annexe XIX
 Annexe XX
 
-Entités adjudicatrices dans le domaine des
-installations aéroportuaires
-Appendice 9 Entités adjudicatrices dans le domaine des
-installations portuaires maritimes ou intérieures ou
-autres terminaux
+Entités adjudicatrices dans le domaine des installations aéroportuaires
+Appendice 9 Entités adjudicatrices dans le domaine des installations portuaires maritimes ou intérieures ou autres terminaux
 Appendice 10 Services
 Appendice 11 Services de construction
 Appendice 12 Mesures notifiées par la Suisse
 Appendice 13 Exceptions
 Appendice 14 Procédures de passation et de contestation
-Annexe W de la Convention – Organes, comités et autres
-organismes institués par le Conseil
+Annexe W de la Convention – Organes, comités et autres organismes institués par le Conseil
 Annexe X de la Convention – Arbitrage
 Annexe F de la Convention – Application territoriale
 Table de concordance
-Version consolidée de la Convention instituant l’Association
-européenne de libre-échange
+Version consolidée de la Convention instituant l’Association européenne de libre-échange
 
 Les plénipotentiaires des Etats de l’AELE ont pris note que le Liechtenstein et la
 Suisse ont adopté un Protocole concernant la libre circulation des personnes entre le
@@ -14341,21 +12769,21 @@ Acte final.
 Enfin, les plénipotentiaires des Etats de l’AELE ont pris note du corrigendum qui est
 annexé au présent Acte final.
 
-272
-
-AELE. Conv.
+243
 
 0.632.31
+
+Régimes douaniers
 
 Fait à Vaduz, le 21 juin 2001, en un seul exemplaire, en anglais, qui fait foi et qui
 sera déposé auprès du gouvernement de la Norvège.
 Suivent les signatures
 
-273
+244
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
 Champ d’application de l’amendement le 1er juin 2002
 Etats parties
@@ -14371,8 +12799,6 @@ Suisse
 24 avril
 8 mars
 12 avril
-
-274
 
 Entrée en vigueur
 
@@ -14391,9 +12817,12 @@ Entrée en vigueur
 2002
 2002
 
-AELE. Conv.
+245
 
 0.632.31
+
+Régimes douaniers
+
 Déclaration commune
 
 Evolution du droit
@@ -14405,12 +12834,11 @@ vigueur de l’Accord du 21 juin 2001 amendant la Convention instituant l’AELE
 Etats membres adapteront la Convention pour tenir compte des développements
 communs de l’Accord EEE et des accords bilatéraux Suisse-CE.
 
-275
+246
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
 Déclaration commune
 
 Concurrence
@@ -14422,11 +12850,11 @@ Les Etats membres reconnaissent l’importance de la coopération sur les questi
 relevant de la politique de surveillance du respect des lois en matière de concurrence, notamment les notifications, les consultations et les échanges d’information,
 afin de faciliter une application efficace de l’art. 18 (ancien art. 15). Les Etats membres concluront des accords de coopération lorsqu’ils l’estimeront souhaitable.
 
-276
+247
 
 0.632.31
 
-AELE. Conv.
+Régimes douaniers
 
 Déclaration commune
 
@@ -14439,35 +12867,35 @@ et à l’art. 10 de l’annexe I n’entravent pas le bon fonctionnement de la 
 dans ce domaine, y compris à l’égard de la Communauté européenne. Les Etats
 membres réexamineront ces arrangements si nécessaire.
 
-277
+248
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
 Déclaration commune
 
-Application parallèle de l’Annexe I (version consolidée)
-sur la reconnaissance mutuelle en matière d’évaluation
-de la conformité et de l’Accord sur la reconnaissance mutuelle
-entre la Suisse et la CE
+Application parallèle de l’Annexe I (version consolidée) sur la
+reconnaissance mutuelle en matière d’évaluation de la
+conformité et de l’Accord sur la reconnaissance mutuelle entre la
+Suisse et la CE
 Les Etats membres conviennent que l’annexe doit être appliquée parallèlement à
 l’accord de reconnaissance mutuelle en matière d’évaluation de la conformité entre
-la Suisse et la CE147.
+la Suisse et la CE123.
 Les Etats membres s’engagent à mettre à jour les appendices de l’annexe I (version
 consolidée) au plus tard un mois après l’entrée en vigueur de celle-ci.
 Afin d’éviter tout doute, les Etats membres confirment qu’au sens de l’annexe, les
 rapports, certificats, autorisations et marques de conformité délivrés par des organismes reconnus au titre de l’ARM entre la Suisse et la CE seront acceptés.
 
-147
-
-278
+123
 
 RS 0.946.526.81
 
-AELE. Conv.
+249
 
 0.632.31
+
+Régimes douaniers
+
 Déclaration commune
 
 Reconnaissance mutuelle des bonnes pratiques cliniques et des
@@ -14482,12 +12910,11 @@ applicable à la vérification et à l’autorisation des essais cliniques dans 
 être étudiée en détail dans un avenir proche et les modalités pratiques devront être
 fixées dans un chapitre à part.
 
-279
+250
+
+AELE. Conv.
 
 0.632.31
-
-Régimes douaniers
-
 Déclaration commune
 
 Contingents pour les véhicules lourds
@@ -14495,30 +12922,29 @@ En ce qui concerne les par. 2 et 3 de l’art. 8 ainsi que l’art. 26 de l’an
 transports terrestres (version consolidée), les Etats membres déclarent qu’ils réexamineront leurs arrangements compte tenu de leurs expériences et de leurs besoins.
 La Suisse transmettra régulièrement au Conseil les statistiques et informations pertinentes quant à l’utilisation des contingents pour les véhicules lourds.
 
-280
-
-AELE. Conv.
+251
 
 0.632.31
+
+Régimes douaniers
+
 Déclaration commune
 
 Protection des investissements en relation avec les Etats tiers
 Les Etats membres visent à convenir de lignes directrices communes pour protéger
 les investissements de leurs investisseurs respectifs dans les Etats tiers.
 
-281
+252
 
 0.632.31
 
-Régimes douaniers
+AELE. Conv.
 
-Déclaration commune148
+Déclaration commune124
 
 Autre libéralisation relative aux produits agricoles de base
 
-148
-
-282
+124
 
 Introduite par le ch. III de la D no 2/2012 du Conseil du 21 juin 2012, approuvée par
 l’Ass. féd. le 13 mars 2013, en vigueur pour la Suisse depuis le 1er juil. 2013
@@ -14526,22 +12952,19 @@ l’Ass. féd. le 13 mars 2013, en vigueur pour la Suisse depuis le 1er juil. 20
 en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse suivante:
 www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
 
-AELE. Conv.
+253
 
 0.632.31
+
+Régimes douaniers
+
 Déclaration
 
-Déclaration de la Norvège et de la Suisse concernant
-le protocole 1 de l’appendice 2 de l’annexe K
-(version consolidée) sur les indemnités de chômage
+Déclaration de la Norvège et de la Suisse concernant le protocole
+1 de l’appendice 2 de l’annexe K (version consolidée) sur les
+indemnités de chômage
 En ce qui concerne la rétrocession des cotisations d’assurance-chômage, les arrangements figurant aux par. 1.2 et 1.3 du protocole 1 de l’appendice 2 de l’annexe K
 de la Convention (version consolidée), devront être fixées entre les autorités du marché du travail de la Norvège et de la Suisse avant l’entrée en vigueur de l’Accord
 amendant la Convention AELE du 21 juin 2001.
 
-283
-
-0.632.31
-
-284
-
-Régimes douaniers
+254
