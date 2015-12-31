@@ -4,8 +4,8 @@ sr: "814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)"
 lang: "en"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20151001/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20151001-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
