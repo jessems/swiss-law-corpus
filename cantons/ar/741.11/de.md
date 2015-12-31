@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "741.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/741.11/versions/359/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/741.11/versions/1028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2392"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBauV)
 
-vom 05.12.2006 (Stand 01.01.2007)
+vom 05.12.2006 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Der Gewässerkataster[^2] bildet den Verlauf der öffentlichen Gewässer ab; die Darstellung entspricht jener in den Grundbuchplänen.
 
-<sup>2</sup> Im Gewässerkataster enthaltene Gewässer gelten, soweit die Rechtsnatur noch nicht rechtskräftig festgelegt worden ist, vermutungsweise als öffentliche Gewässer. Ist die Rechtsnatur eines Gewässers umstritten, können betroffene Grundeigentümerinnen und Grundeigentümer vom Departement Bau und Umwelt einen Entscheid verlangen[^3].
+<sup>2</sup> Im Gewässerkataster enthaltene Gewässer gelten, soweit die Rechtsnatur noch nicht rechtskräftig festgelegt worden ist, vermutungsweise als öffentliche Gewässer. Ist die Rechtsnatur eines Gewässers umstritten, können betroffene Grundeigentümerinnen und Grundeigentümer vom Departement Bau und Volkswirtschaft einen Entscheid verlangen[^3]. \*
 
 ###### Art. 2 Überwachung der Gewässer
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Das Konzessionsgesuch wird während 30 Tagen öffentlich aufgelegt. Während dieser Frist kann beim Regierungsrat Einsprache erheben, wer vom Konzessionsprojekt berührt ist und ein schutzwürdiges Interesse an dessen Realisierung, Verhinderung oder Änderung hat.
 
-<sup>2</sup> Das Departement Bau und Umwelt versucht, die Einsprachen auf dem Wege der Verständigung zu erledigen. Bei wesentlichen Änderungen ist die öffentliche Auflage zu wiederholen.
+<sup>2</sup> Das Departement Bau und Volkswirtschaft versucht, die Einsprachen auf dem Wege der Verständigung zu erledigen. Bei wesentlichen Änderungen ist die öffentliche Auflage zu wiederholen. \*
 
 ###### Art. 7 Konzessionserteilung
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>2</sup> Zuständigkeit und Verfahren zur Erteilung der Baubewilligung richten sich nach dem Gesetz über die Raumplanung und das Baurecht[^7].
 
-<sup>3</sup> Das Konzessionierungs- und das Baubewilligungsverfahren sind inhaltlich zu koordinieren. Die Bauentscheide von Gemeinde und Kanton werden gleichzeitig mit dem Konzessionsentscheid des Regierungsrats eröffnet. Einheitliche Rechtsmittelinstanz für alle Verfahren ist das Verwaltungsgericht.
+<sup>3</sup> Das Konzessionierungs- und das Baubewilligungsverfahren sind inhaltlich zu koordinieren. Die Bauentscheide von Gemeinde und Kanton werden gleichzeitig mit dem Konzessionsentscheid des Regierungsrats eröffnet. Einheitliche Rechtsmittelinstanz für alle Verfahren ist das Obergericht.
 
 ###### Art. 11 Abgabe für Wasserentnahmen
 
@@ -120,12 +120,16 @@ Lf. Nr. / Abl. 971
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 05.12.2006 | 01.01.2007 | Erlass | Erstfassung | 971 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 05.12.2006 | 01.01.2007 | Erstfassung | 971 |
+| Art. 1 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: WBauG (bGS 741.1)
 [^2]: Art. 8 lit. a WBauG
