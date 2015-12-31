@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/103260/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/103275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -14,20 +14,21 @@ format: "pdf"
 842.111.1
 
 Kantonale Krankenversicherungsverordnung (KKVV)
-vom 25.10.2000 (Stand 01.07.2014)
+vom 25.10.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern
-gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, Unfall- und die Militärversicherung (EG KUMV) 1),
+gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, Unfall- und die Militärversicherung (EG
+KUMV)1),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
 
 1 Gegenstand
 Art. 1
 1
-Diese Verordnung regelt die Durchführung der Versicherungspflicht (Art. 6 des
-Bundesgesetzes vom 18. März 1994 über die Krankenversicherung 2) [KVG])
-und die Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung (Art. 65 KVG) sowie den Zahlungsverzug der Versicherten (Art. 64a
-KVG). *
+Diese Verordnung regelt die Durchführung der Versicherungspflicht (Art. 6
+des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung 2)
+[KVG]) und die Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung (Art. 65 KVG) sowie den Zahlungsverzug der Versicherten (Art.
+64a KVG). *
 
 2 Versicherungspflicht
 Art. 2
@@ -40,8 +41,7 @@ Das Amt für Sozialversicherungen (ASV) nimmt auf Gesuch hin Personen
 durch Verfügung von der Versicherungspflicht aus, wenn sie die bundesrechtlichen Voraussetzungen dafür erfüllen. *
 3
 
-Es unterstellt Personen, welche die Voraussetzungen von Artikel 3 oder Artikel
-6 KVV erfüllen, auf Gesuch hin durch Verfügung der Versicherungspflicht. *
+Es unterstellt Personen, welche die Voraussetzungen von Artikel 3 oder Artikel 6 KVV erfüllen, auf Gesuch hin durch Verfügung der Versicherungspflicht. *
 
 1)
 
@@ -51,9 +51,9 @@ SR 832.10
 00-110
 2)
 
-2
-
 842.111.1
+
+2
 
 Art. 3
 Zuweisung an einen Versicherer
@@ -96,10 +96,12 @@ Jahr noch nicht dauerhaft erzielen.
 Zur Familie zählen auch Personen, die nicht im Kanton wohnen. *
 3
 
-Bei alleinstehenden Eltern bilden Kinder und ledige junge Erwachsene zusammen mit der Mutter eine Familie, es sei denn, sie wohnen beim Vater oder haben vor Begründung des eigenen Wohnsitzes beim Vater gewohnt. *
+Bei alleinstehenden Eltern bilden Kinder und ledige junge Erwachsene zusammen mit der Mutter eine Familie, es sei denn, sie wohnen beim Vater oder
+haben vor Begründung des eigenen Wohnsitzes beim Vater gewohnt. *
 4
 
-Nicht zur Familie zählen Personen, welche das 18. Altersjahr überschritten haben und Anspruch auf eine Invalidenrente haben.
+Nicht zur Familie zählen Personen, welche das 18. Altersjahr überschritten
+haben und Anspruch auf eine Invalidenrente haben.
 Art. 6 *
 
 Finanzielle Verhältnisse
@@ -117,12 +119,11 @@ BSG 661.11
 
 2
 
-Das Nutzniessungsvermögen wird dem Reinvermögen der berechtigten Person zugerechnet. Zählen Liegenschaften zum Nutzniessungsvermögen, werden
-sie zum Repartitionswert eingesetzt, der sich aufgrund der Regeln über die Bewertung der Grundstücke bei interkantonalen Steuerausscheidungen ergibt. *
+Das Nutzniessungsvermögen wird dem Reinvermögen der berechtigten Person zugerechnet. Zählen Liegenschaften zum Nutzniessungsvermögen, werden sie zum Repartitionswert eingesetzt, der sich aufgrund der Regeln über die
+Bewertung der Grundstücke bei interkantonalen Steuerausscheidungen ergibt. *
 3
 
-Bei teilweiser Steuerpflicht im Kanton (Art. 8 StG) ist das gesamte Einkommen
-und Vermögen zu berücksichtigen.1) *
+Bei teilweiser Steuerpflicht im Kanton (Art. 8 StG) ist das gesamte Einkommen und Vermögen zu berücksichtigen.1) *
 4
 
 Das Reineinkommen wird wie folgt korrigiert: 2) *
@@ -134,8 +135,8 @@ Steuerbefreite Einkünfte und Gewinne werden dazugerechnet.
 Der Liegenschaftsunterhalt, der ein Prozent des amtlichen Werts überschreitet, wird dazugerechnet.
 c * Bei Erben- und Miteigentümergemeinschaften wird der den Liegenschaftsertrag übersteigende Liegenschaftsaufwand nicht berücksichtigt.
 d * Freiwillige Leistungen von Geld und anderen Vermögenswerten im Sinne
-von Artikel 38a Buchstabe a StG und Mitgliederbeiträge und nachgewiesene Zuwendungen im Sinne von Artikel 38 Buchstabe m StG werden nicht
-angerechnet.
+von Artikel 38a Buchstabe a StG und Mitgliederbeiträge und nachgewiesene Zuwendungen im Sinne von Artikel 38 Buchstabe m StG werden
+nicht angerechnet.
 e
 Die Auslagen für den auswärtigen Wochenaufenthalt werden nicht berücksichtigt.
 f
@@ -158,9 +159,9 @@ StG werden berücksichtigt.
 Entspricht dem bisherigen Absatz 4
 Entspricht dem bisherigen Absatz 2
 
-4
-
 842.111.1
+
+4
 
 Art. 7 *
 b Ermittlung des Einkommens und des Vermögens
@@ -202,8 +203,8 @@ ASV sich auf andere zuverlässige Grundlagen zu stützen. *
 Art. 8a *
 d Im Ausland wohnhafte Personen
 1
-Bei Personen, die im Ausland wohnen und in der Schweiz versichert sind, sind
-die Lebensunterhaltskosten des Wohnlandes zu berücksichtigen.
+Bei Personen, die im Ausland wohnen und in der Schweiz versichert sind,
+sind die Lebensunterhaltskosten des Wohnlandes zu berücksichtigen.
 
 5
 
@@ -223,8 +224,8 @@ c
 d*
 
 verheiratete Personen (pro Ehepaar): CHF 13'000
-alleinstehender Elternteil, der gemeinsam mit Personen nach Artikel 5 eine
-Familie bildet: CHF 6'500
+alleinstehender Elternteil, der gemeinsam mit Personen nach Artikel 5
+eine Familie bildet: CHF 6'500
 alleinstehende Person, die nach Artikel 5 nicht zur Familie zählt: CHF
 2'200
 Kinder und junge Erwachsene, die nach Artikel 5 zur Familie zählen (pro
@@ -254,9 +255,9 @@ die Höhe der Prämienverbilligung nach derjenigen Gemeinde, in welcher die
 anspruchsberechtigte Person am 1. Januar dieses Jahres ihren Wohnsitz hatte. *
 4
 
-Bei Personen, die während des laufenden Jahres aus dem Ausland neu in den
-Kanton Bern zuziehen, richtet sich die Höhe der Prämienverbilligung nach der
-Zuzugsgemeinde. *
+Bei Personen, die während des laufenden Jahres aus dem Ausland neu in
+den Kanton Bern zuziehen, richtet sich die Höhe der Prämienverbilligung nach
+der Zuzugsgemeinde. *
 5
 
 Die Gemeinden werden den Prämienregionen zugeteilt, die vom Bundesamt
@@ -265,9 +266,9 @@ für Gesundheit gestützt auf Artikel 61 Absatz 2 KVG festgelegt werden. *
 
 …*
 
-6
-
 842.111.1
+
+6
 
 Art. 10a * 2. Erwachsene
 1
@@ -316,8 +317,8 @@ d zwischen 25'001 und 67
 
 Art. 10b * 3. Junge Erwachsene, die nicht zur Familie ihrer Eltern zählen *
 1
-Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen und
-die sich nicht in Ausbildung befinden, erhalten monatlich folgende Prämienverbilligungen: *
+Junge Erwachsene, die nach Artikel 5 nicht zur Familie ihrer Eltern zählen
+und die sich nicht in Ausbildung befinden, erhalten monatlich folgende Prämienverbilligungen: *
 Massgebendes jährli- Prämienregion 1: in
 ches Einkommen
 CHF
@@ -388,7 +389,8 @@ b
 sie eigene, nach Artikel 5 zur Familie zählende Kinder haben und
 c * ihr massgebendes Familieneinkommen 30'500 Franken nicht übersteigt.
 5
-Massgebende Prämie für die Verbilligung nach Absatz 3 und 4 ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge Erwachsene den Wohnsitz nach Artikel 10 hat.
+Massgebende Prämie für die Verbilligung nach Absatz 3 und 4 ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge Erwachsene den
+Wohnsitz nach Artikel 10 hat.
 Art. 10c * 4. Junge Erwachsene, die zur Familie ihrer Eltern zählen *
 1
 Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie
@@ -400,18 +402,19 @@ Zählen junge Erwachsene nach Artikel 5 zur Familie ihrer Eltern, erhalten sie
 
 3
 
-Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge Erwachsene den Wohnsitz nach Artikel 10 hat.
+Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für junge Erwachsene der 20 günstigsten Krankenversicherer der Region, in welcher die oder der junge Erwachsene den Wohnsitz nach Artikel 10
+hat.
 Art. 10d * 5. Kinder
 1
-Kinder erhalten 50 Prozent der Prämie verbilligt, wenn das massgebende jährliche Familieneinkommen 30'500 Franken nicht übersteigt. *
+Kinder erhalten 50 Prozent der Prämie verbilligt, wenn das massgebende
+jährliche Familieneinkommen 30'500 Franken nicht übersteigt. *
 2
 
 …*
 
 3
 
-Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für Kinder der 20 günstigsten Krankenversicherer der Region, in welcher
-das Kind den Wohnsitz nach Artikel 10 hat. *
+Massgebende Prämie für die Verbilligung ist die durchschnittliche Vorjahresprämie für Kinder der 20 günstigsten Krankenversicherer der Region, in welcher das Kind den Wohnsitz nach Artikel 10 hat. *
 Art. 10e * 6. Erwachsene mit Wohnsitz im Ausland *
 1
 Erwachsene, die ihren Wohnsitz im Ausland haben und in der Schweiz versicherungspflichtig sind, erhalten monatlich folgende Prämienverbilligungen:
@@ -426,17 +429,17 @@ b zwischen 9001 und 17'000 Franken
 
 38 Prozent
 
-c zwischen 17'001 und 25'000 Franken
-
-25,5 Prozent
+842.111.1
 
 8
-
-842.111.1
 
 Massgebendes jährliches Einkommen (Art. 9 Höhe der Prämienverbilligung (Anteil an der
 Abs. 2)
 Durchschnittsprämie des jeweiligen Wohnsitzstaates)
+c zwischen 17'001 und 25'000 Franken
+
+25,5 Prozent
+
 d zwischen 25'001 und 30'500 Franken *
 
 13 Prozent
@@ -446,7 +449,7 @@ Art. 10f *
 7. Kinder und junge Erwachsene mit Wohnsitz im Ausland, die zur
 Familie ihrer Eltern zählen
 1
-Kinder und junge Erwachsene, die nach Artikel 5 zur Familie ihrer Eltern zäh len, erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
+Kinder und junge Erwachsene, die nach Artikel 5 zur Familie ihrer Eltern zählen, erhalten 50 Prozent der Durchschnittsprämie des jeweiligen Wohnsitzstaates verbilligt, wenn
 a
 b
 c*
@@ -516,8 +519,9 @@ Art. 11 *
 Personen, die Sozialhilfeleistungen, Zuschüsse nach Dekret oder
 Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen *
 1
-Personen, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach dem Dekret vom 16. Februar 1971 über Zuschüsse für minderbemittelte Personen (Zuschussdekret, ZuD1)) oder Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, erhalten die höchste Stufe der ordentlichen Prämienverbilligung ihrer Alterskategorie (Art. 4) und der Region entsprechend ihrer aktuellen
-Wohnsitzgemeinde. *
+Personen, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse nach dem
+Dekret vom 16. Februar 1971 über Zuschüsse für minderbemittelte Personen
+(Zuschussdekret, ZuD1)) oder Unterstützungen im Rahmen der Jugendstrafrechtspflege beziehen, erhalten die höchste Stufe der ordentlichen Prämienverbilligung ihrer Alterskategorie (Art. 4) und der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 2
 
 Junge Erwachsene, die im Kanton Bern Sozialhilfeleistungen, Zuschüsse
@@ -531,8 +535,8 @@ Krankenversicherer der Region entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 Art. 12
 Personen, die Ergänzungsleistungen beziehen *
 1
-Empfängerinnen und Empfängern von Ergänzungsleistungen zur AHV und zur
-IV erhalten die höchste Stufe der ordentlichen Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer aktuellen Wohnsitzgemeinde. *
+Empfängerinnen und Empfängern von Ergänzungsleistungen zur AHV und
+zur IV erhalten die höchste Stufe der ordentlichen Prämienverbilligung der jeweiligen Region und Alterskategorie entsprechend ihrer aktuellen Wohnsitzgemeinde. *
 2
 
 Junge Erwachsene, die Ergänzungsleistungen beziehen, erhalten 50 Prozent
@@ -549,9 +553,12 @@ mit den Ergänzungsleistungen verrechnet. *
 …*
 BSG 866.1
 
+842.111.1
+5
+
 10
 
-842.111.1
+Die Prämienverbilligung wird in die Ergänzungsleistung eingerechnet. *
 
 Art. 13
 Feststellen des Anspruchs
@@ -581,7 +588,8 @@ f * Personen, die während des laufenden Jahres aus dem Ausland in den
 Kanton Bern zugezogen und in der Schweiz versicherungspflichtig sind;
 g * Personen, deren zivilrechtlicher Wohnsitz am 1. Januar im Kanton Bern
 lag, deren steuerrechtlicher Wohnsitz aber in einem anderen Kanton liegt;
-h * Personen, die ihren Wohnsitz am 1. Januar in den Kanton Bern verlegt haben;
+h * Personen, die ihren Wohnsitz am 1. Januar in den Kanton Bern verlegt
+haben;
 i * Erwachsene, die im Jahr ein Einkommen nach Artikel 6 Absatz 4 von weniger als 14'000 Franken erzielen und nach Artikel 5 nicht eine Familie bilden;
 k * Personen, die zum Zeitpunkt ihres Wegzugs aus dem Kanton Bern Leistungen der Sozialhilfe oder Ergänzungsleistungen bezogen haben;
 l * Personen mit einem Bruttovermögen von mehr als 750'000 Franken.
@@ -592,13 +600,9 @@ l * Personen mit einem Bruttovermögen von mehr als 750'000 Franken.
 Für die versicherte Person kann die Prämienverbilligung beantragt werden
 von *
 a*
-b*
-c*
 1)
 
 der Ehegattin oder dem Ehegatten oder
-der eingetragenen Partnerin oder dem eingetragenen Partner.
-…
 
 SR 0.142.112.681
 
@@ -606,6 +610,10 @@ SR 0.142.112.681
 
 842.111.1
 
+b * der eingetragenen Partnerin oder dem eingetragenen Partner.
+c* …
+5
+Der Antrag ist mit dem entsprechenden amtlichen Formular und den erforderlichen Beilagen beim ASV einzureichen. *
 Art. 14
 Eröffnen des Anspruchs
 1
@@ -644,26 +652,26 @@ Jahres, in dem Antrag gestellt worden ist.
 Art. 17 *
 Einstellen der Prämienverbilligung
 1
-Die Verbilligung der Prämien in der obligatorischen Krankenpflegeversicherung ist einstweilen einzustellen oder herabzusetzen, wenn
+Die Verbilligung der Prämien in der obligatorischen Krankenpflegeversicherung ist einstweilen einzustellen oder herabzusetzen, wenn *
 a*
 
-b
-c*
+b*
 
 sich aufgrund der provisorischen Veranlagung der Steuerperiode, die für
 den definitiven oder vorläufigen Prämienverbilligungsanspruch massgebend ist (Art. 7), ergibt, dass der Anspruch auf Verbilligung voraussichtlich
 dahinfallen oder sich reduzieren wird,
-am 1. November weder die provisorische noch die definitive Veranlagung
-der letzten Steuerperiode vorliegt,
+…
+
+842.111.1
+c*
+
+12
+
 die versicherungspflichtige Person trotz Aufforderung des ASV nicht nachweist, dass sie eine obligatorische Krankenpflegeversicherung abgeschlossen hat.
 
 Art. 18 *
 
 …
-
-12
-
-842.111.1
 
 Art. 18a * Rückerstattung der Prämienverbilligung
 1
@@ -685,10 +693,10 @@ a
 einen Anspruch auf Prämienverbilligungen hätte, wenn sie einen Antrag
 auf Prämienverbilligung gestellt hätte oder
 b
-einen Anspruch auf Prämienverbilligungen hätte, sie aber darauf verzichtet
-hat.
+einen Anspruch auf Prämienverbilligungen hätte, sie aber darauf verzichtet hat.
 4
-Hat die betroffene Person zum Zeitpunkt des Erlasses der Rückforderungsverfügung keinen Anspruch auf Prämienverbilligung, ist auf den Teil der Rückforderung zu verzichten, der dazu führen würde, dass sie in die Kategorie der Anspruchsberechtigten fallen würde.
+Hat die betroffene Person zum Zeitpunkt des Erlasses der Rückforderungsverfügung keinen Anspruch auf Prämienverbilligung, ist auf den Teil der Rückforderung zu verzichten, der dazu führen würde, dass sie in die Kategorie der
+Anspruchsberechtigten fallen würde.
 
 4 Zusammenarbeit mit Dritten
 Art. 19 *
@@ -703,15 +711,15 @@ die Leistungen der Sozialhilfe beziehen, zur Verfügung. *
 
 Sie haben dem ASV innerhalb einer Woche, seitdem sie davon Kenntnis erhalten haben, jede wesentliche Änderung in den für die Prämienverbilligung
 massgebenden Verhältnissen und Daten von Personen, die Leistungen der Sozialhilfe beziehen, zu melden. *
-3
-
-Der Datenaustausch zwischen den zuständigen Stellen der Gemeinden und
-dem ASV hat für alle Meldungen nach Absatz 2 nach einem einheitlichen Standard und unter Nutzung der vom ASV dafür zur Verfügung gestellten elektronischen Plattform zu erfolgen. *
 
 13
 
 842.111.1
 
+3
+
+Der Datenaustausch zwischen den zuständigen Stellen der Gemeinden und
+dem ASV hat für alle Meldungen nach Absatz 2 nach einem einheitlichen Standard und unter Nutzung der vom ASV dafür zur Verfügung gestellten elektronischen Plattform zu erfolgen. *
 Art. 19a * 2. Abrechnung
 1
 Das ASV erstellt jährlich eine Abrechnung über die von den zuständigen Stellen der Gemeinden erstatteten Meldungen (Art. 19 Abs. 2). *
@@ -737,6 +745,11 @@ Kantons wohnen. *
 
 Die kantonale Steuerverwaltung stellt dem ASV für den Vollzug der Prämienverbilligung zusätzlich Informationen über die Einkommens- und Vermögensverhältnisse aller im Kanton steuerpflichtigen natürlichen Personen in einem
 Abrufverfahren zur Verfügung, soweit dies für den Vollzug nötig ist. *
+
+842.111.1
+
+14
+
 Art. 21
 Ausgleichskasse des Kantons Bern (AKB)
 1
@@ -746,11 +759,6 @@ kostenlos die folgenden Daten der Bezügerinnen und Bezüger von Leistungen
 der AHV oder der IV zur Verfügung: Name, Vorname, Adresse, Zivilstand, AHVNummer, Angaben darüber, ab wann eine Person Leistungen der AHV bezieht,
 Beginn und das Ende der Anspruchsberechtigung auf Ergänzungsleistungen
 zur AHV und zur IV. *
-
-14
-
-842.111.1
-
 2
 
 Die AKB kann ihre Zweigstellen ermächtigen, diese Daten dem ASV zur Verfügung zu stellen. *
@@ -781,7 +789,8 @@ den Beginn des Versicherungsverhältnisses und
 e
 das Ende des Versicherungsverhältnisses, falls es beendet worden ist.
 4
-Sie teilen die Daten nach Absatz 3 von all ihren Versicherten dem ASV auf Anfrage mit. *
+Sie teilen die Daten nach Absatz 3 von all ihren Versicherten dem ASV auf
+Anfrage mit. *
 5
 
 Sie teilen dem ASV auf Anfrage mit, ob und in welchem Zeitraum eine bestimmte Person bei ihnen versichert ist oder war. Das ASV kann eine solche
@@ -790,24 +799,21 @@ Art. 22a * 2. Jahresrechnung
 1
 Die Krankenversicherer haben dem ASV die Jahresrechnung nach Artikel
 106c Absatz 3 KVV bis zum 31. März des Folgejahres einzureichen.
-Art. 22b * 3. Gleichwertige Rechtstitel
-1
-Als gleichwertige Rechtstitel im Sinne von Artikel 105i KVV gelten:
-a
-b
-1)
-
-die Pfändungsurkunde nach Artikel 115 Absatz 1 des Bundesgesetzes
-vom 11. April 1889 über die Schuldbetreibung und Konkurs (SchKG) 1) und
-die rechtskräftige Verfügung betreffend die Einstellung des Konkursverfahrens mangels Aktiven nach Artikel 230 Absatz 1 SchKG.
-SR 281.1
 
 15
 
 842.111.1
 
-2
+Art. 22b * 3. Gleichwertige Rechtstitel
+1
+Als gleichwertige Rechtstitel im Sinne von Artikel 105i KVV gelten:
+a
 
+die Pfändungsurkunde nach Artikel 115 Absatz 1 des Bundesgesetzes
+vom 11. April 1889 über die Schuldbetreibung und Konkurs (SchKG) 1) und
+b
+die rechtskräftige Verfügung betreffend die Einstellung des Konkursverfahrens mangels Aktiven nach Artikel 230 Absatz 1 SchKG.
+2
 Wurde einem Krankenversicherer aufgrund eines Verlustscheins oder eines
 gleichwertigen Rechtstitels eine unbezahlte Forderung nach Artikel 64a Absatz
 4 KVG vergütet und meldet der Krankenversicherer zu einem späteren Zeitpunkt für die gleiche Forderung einen weiteren Verlustschein oder einen weiteren gleichwertigen Rechtstitel, so erhält er höchstens eine Vergütung für die
@@ -831,54 +837,75 @@ Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems 
 …*
 
 Art. 24
-Aktenaufbewahrung
+Datenvernichtung *
 1
-Die erhobenen Daten über eine Person werden vernichtet:
-a
-b
+Folgende Daten über eine Person werden spätestens sechs Jahre nach der
+Ermittlung des Prämienverbilligungsanspruchs vernichtet: *
+a*
+b*
+c*
+d*
+e*
+1)
 
-sechs Jahre nach Ende des Anspruchs auf Prämienverbilligung, bzw.
-sechs Jahre nach dem Dahinfallen der Zuständigkeit des Kantons Bern für
-die Durchsetzung der Versicherungspflicht.
+die von der kantonalen Steuerverwaltung zur Verfügung gestellten Steuerdaten,
+der Prämienverbilligungsantrag,
+die Berechnung des Prämienverbilligungsanspruchs,
+die Höhe des Prämienverbilligungsanspruchs,
+die Art der Ausrichtung der Prämienverbilligung.
+
+SR 281.1
+
+842.111.1
+
+16
+
+2
+
+Die Daten darüber, ob der Prämienverbilligungsanspruch einer oder eines
+jungen Erwachsenen dauerhaft unabhängig von ihren oder seinen Eltern beurteilt wird, werden spätestens nach dem Erreichen ihres oder seines 28. Altersjahres gelöscht. *
+3
+
+Die Daten werden am Ende des Kalenderjahres vernichtet, in dem die Frist
+nach Absatz 1 und 2 abgelaufen ist. *
 
 6 Übergangsbestimmung und Schlussbestimmungen
 Art. 25
 Übergangsbestimmung
 1
 Im Jahre 2001 sind die finanziellen Verhältnisse nach Artikel 8 bis 10 der Verordnung vom 25. Oktober 1995 über die Durchführung des Versicherungsobligatoriums und über die Verbilligung von Prämien in der obligatorischen Krankenpflegeversicherung1) zu bestimmen.
-
-1)
-
-BSG 842.114
-
-16
-
-842.111.1
-
 2
 
-Zur Ermittlung des anrechenbaren Einkommens wird im Jahr 2001 vom reinen
-Einkommen und reinen Vermögen (Ziffer 9) der rechtskräftigen Veranlagung der
-Steuerperiode 1999/2000 ausgegangen. Liegt diese nicht vor, wird auf die
-rechtskräftige oder die provisorische Steuerveranlagung 1997/1998 abgestellt.
+Zur Ermittlung des anrechenbaren Einkommens wird im Jahr 2001 vom reinen Einkommen und reinen Vermögen (Ziffer 9) der rechtskräftigen Veranlagung der Steuerperiode 1999/2000 ausgegangen. Liegt diese nicht vor, wird
+auf die rechtskräftige oder die provisorische Steuerveranlagung 1997/1998 abgestellt.
 3
 
-Zur Ermittlung des anrechenbaren Einkommens wird im Jahr 2002 vom reinen
-Einkommen und reinen Vermögen der rechtskräftigen Veranlagung der Steuerperiode 2001 ausgegangen. Liegt diese nicht vor, kann auf die rechtskräftige
-oder die provisorische Steuerveranlagung 1999/2000 abgestellt werden. *
+Zur Ermittlung des anrechenbaren Einkommens wird im Jahr 2002 vom reinen Einkommen und reinen Vermögen der rechtskräftigen Veranlagung der
+Steuerperiode 2001 ausgegangen. Liegt diese nicht vor, kann auf die
+rechtskräftige oder die provisorische Steuerveranlagung 1999/2000 abgestellt
+werden. *
 4
 
 Veränderungen, die sich aus dem Systemwechsel von der zweijährigen Vergangenheitsbemessung zur einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwände und Erträge, werden nicht berücksichtigt.
 Art. 26
 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung1) (Gebührenverordnung; GebV) wird wie folgt geändert:
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung2) (Gebührenverordnung; GebV) wird wie folgt geändert:
 Art. 27
 Inkrafttreten
 1
 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2001 in
 Kraft.
+1)
+2)
+
+BSG 842.114
+BSG 154.21
+
+17
 2
+
+842.111.1
 
 Der Artikel 6 tritt erst am 1. Januar 2002 in Kraft.
 
@@ -893,25 +920,19 @@ Von den Versicherern dem ASV abgetretene Verlustscheine für uneinbringliche, bi
 3
 
 Die Krankenversicherer können beim ASV Ersatz für bis am 31. Dezember
-2011 fällige, uneinbringliche Prämien und Kostenbeteiligungen verlangen, wenn
-die Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern wohnhaft
-waren. *
+2011 fällige, uneinbringliche Prämien und Kostenbeteiligungen verlangen,
+wenn die Versicherten zur Zeit der Entstehung der Schuld im Kanton Bern
+wohnhaft waren. *
 
-1)
-
-BSG 154.21
-
-17
 Bern, 25. Oktober 2000
 
-842.111.1
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
-18
-
 842.111.1
+
+18
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1319,8 +1340,8 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 
@@ -1371,7 +1392,7 @@ BAG-Fundstelle
 11-106
 11-106
 
-20
+842.111.1
 Beschluss
 14.09.2011
 14.09.2011
@@ -1419,7 +1440,7 @@ Beschluss
 26.10.2011
 26.10.2011
 
-842.111.1
+20
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -1838,9 +1859,9 @@ aufgehoben
 
 13-96
 
-22
-
 842.111.1
+
+22
 
 Beschluss
 30.10.2013
@@ -1882,9 +1903,35 @@ Inkrafttreten
 
 02.04.2014
 02.04.2014
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 01.07.2014
 01.07.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 10g Abs. 3, c
@@ -1911,6 +1958,19 @@ Tabelle, "d zwischen 25'001 und
 30'500 Franken"
 Art. 10g Abs. 3, c
 Art. 10g Abs. 4, c
+Art. 12 Abs. 5
+Art. 13 Abs. 5
+Art. 17 Abs. 1
+Art. 17 Abs. 1, b
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, d
+Art. 24 Abs. 1, e
+Art. 24 Abs. 2
+Art. 24 Abs. 3
 
 Änderung
 geändert
@@ -1952,9 +2012,35 @@ umbenannt
 
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 14-38
 14-38
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
 
 23
 
@@ -2181,7 +2267,7 @@ BAG-Fundstelle
 11-106
 11-106
 
-24
+842.111.1
 Element
 Art. 9 Abs. 2, a
 Art. 9 Abs. 2, a
@@ -2228,7 +2314,7 @@ Art. 10d Abs. 1
 Art. 10d Abs. 1
 Art. 10d Abs. 1
 
-842.111.1
+24
 Beschluss
 24.10.2001
 23.10.2002
@@ -2324,8 +2410,8 @@ BAG-Fundstelle
 01.07.2014
 
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 umbenannt
@@ -2377,8 +2463,8 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2620,8 +2706,9 @@ aufgehoben
 11-106
 13-96
 
-26
+842.111.1
 Element
+Art. 12 Abs. 5
 Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 13 Abs. 2
@@ -2639,6 +2726,7 @@ Art. 13 Abs. 4, a
 Art. 13 Abs. 4, a
 Art. 13 Abs. 4, b
 Art. 13 Abs. 4, c
+Art. 13 Abs. 5
 Art. 14 Abs. 1
 Art. 15
 Art. 15
@@ -2646,7 +2734,9 @@ Art. 16
 Art. 16
 Art. 16 Abs. 1, b
 Art. 17
+Art. 17 Abs. 1
 Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
 Art. 17 Abs. 1, c
 Art. 18
 Art. 18
@@ -2663,13 +2753,10 @@ Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 19 Abs. 3
 Art. 19a
-Art. 19a
-Art. 19a Abs. 1
-Art. 19a Abs. 2
-Art. 19b
 
-842.111.1
+26
 Beschluss
+16.09.2015
 14.09.2011
 29.10.2003
 30.08.2006
@@ -2687,6 +2774,7 @@ Beschluss
 14.09.2011
 14.09.2011
 14.09.2011
+16.09.2015
 14.09.2011
 29.10.2003
 14.09.2011
@@ -2694,7 +2782,9 @@ Beschluss
 14.09.2011
 30.08.2006
 14.09.2011
+16.09.2015
 30.08.2006
+16.09.2015
 26.10.2011
 30.08.2006
 17.10.2007
@@ -2711,12 +2801,9 @@ Beschluss
 14.09.2011
 26.10.2011
 24.06.2009
-14.09.2011
-26.10.2011
-26.10.2011
-24.06.2009
 
 Inkrafttreten
+01.01.2016
 01.01.2012
 01.01.2004
 01.01.2007
@@ -2734,6 +2821,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
 01.01.2012
 01.01.2004
 01.01.2012
@@ -2741,7 +2829,9 @@ Inkrafttreten
 01.01.2012
 01.01.2007
 01.01.2012
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2012
 01.01.2007
 01.01.2008
@@ -2758,12 +2848,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -2781,6 +2868,7 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -2789,6 +2877,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -2805,12 +2895,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+15-70
 11-106
 03-105
 06-92
@@ -2828,6 +2915,7 @@ BAG-Fundstelle
 11-106
 11-106
 11-106
+15-70
 11-106
 03-105
 11-106
@@ -2835,7 +2923,9 @@ BAG-Fundstelle
 11-106
 06-92
 11-106
+15-70
 06-92
+15-70
 11-129
 06-92
 07-106
@@ -2852,13 +2942,13 @@ BAG-Fundstelle
 11-106
 11-129
 09-72
-11-106
-11-129
-11-129
-09-72
 
 27
 Element
+Art. 19a
+Art. 19a Abs. 1
+Art. 19a Abs. 2
+Art. 19b
 Art. 19b
 Art. 19b Abs. 1
 Art. 20 Abs. 1
@@ -2880,6 +2970,15 @@ Art. 22c
 Art. 23 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 3
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, d
+Art. 24 Abs. 1, e
+Art. 24 Abs. 2
+Art. 24 Abs. 3
 Art. 25 Abs. 3
 Titel T1
 Art. T1-1
@@ -2891,6 +2990,10 @@ Beschluss
 14.09.2011
 26.10.2011
 26.10.2011
+24.06.2009
+14.09.2011
+26.10.2011
+26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -2909,6 +3012,15 @@ Beschluss
 30.08.2006
 26.10.2011
 30.08.2006
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 24.10.2001
 14.09.2011
 14.09.2011
@@ -2919,6 +3031,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2010
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2937,6 +3053,15 @@ Inkrafttreten
 01.01.2007
 01.01.2012
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2002
 01.01.2012
 01.01.2012
@@ -2944,6 +3069,10 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2965,6 +3094,15 @@ eingefügt
 geändert
 geändert
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2975,6 +3113,10 @@ BAG-Fundstelle
 11-106
 11-129
 11-129
+09-72
+11-106
+11-129
+11-129
 11-129
 11-129
 11-129
@@ -2993,6 +3135,15 @@ BAG-Fundstelle
 06-92
 11-129
 06-92
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
 01-82
 11-106
 11-106

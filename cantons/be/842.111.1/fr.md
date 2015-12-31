@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/103260/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/103275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l'assurance-maladie (OCAMal)
-du 25.10.2000 (état au 01.07.2014)
+du 25.10.2000 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu la loi du 6 juin 2000 portant introduction des lois fédérales sur l'assurancemaladie, sur l'assurance-accidents et sur l'assurance militaire (LiLAMAM) 1) ,
@@ -44,8 +44,9 @@ de s’assurer, par voie de décision, les personnes qui remplissent les conditi
 prévues par le droit fédéral. *
 3
 
-Sur requête, l'OAS soumet à l'obligation de s'assurer, par voie de décision, les
-personnes qui remplissent les conditions prévues aux articles 3 ou 6 OAMal. *
+Sur requête, l'OAS soumet à l'obligation de s'assurer, par voie de décision,
+les personnes qui remplissent les conditions prévues aux articles 3 ou 6
+OAMal. *
 
 1)
 
@@ -55,9 +56,9 @@ RS 832.10
 00-110
 2)
 
-2
-
 842.111.1
+
+2
 
 Art. 3
 Affiliation à un assureur
@@ -106,8 +107,8 @@ pas dans le canton. *
 3
 
 Les familles monoparentales sont composées de la mère ainsi que des
-enfants et des jeunes adultes célibataires, sauf si ceux-ci vivent chez le père ou
-ont vécu chez le père avant de prendre un domicile propre. *
+enfants et des jeunes adultes célibataires, sauf si ceux-ci vivent chez le père
+ou ont vécu chez le père avant de prendre un domicile propre. *
 4
 
 Ne sont pas réputés membres de la famille les personnes qui ont 18 ans
@@ -161,19 +162,19 @@ valeur officielle est ajouté;
 dans le cas des communautés héréditaires et des communautés de
 copropriétaires, les charges excédant le rendement des biens-fonds ne
 sont pas prises en considération;
-les dons en espèces ou sous forme d’autres valeurs patrimoniales au sens
-de l’article 38a, lettre a LI, les cotisations de membre et les libéralités
-prouvées au sens de l’article 38, lettre m LI ne sont pas pris en
+les dons en espèces ou sous forme d’autres valeurs patrimoniales au
+sens de l’article 38a, lettre a LI, les cotisations de membre et les
+libéralités prouvées au sens de l’article 38, lettre m LI ne sont pas pris en
 considération;
 les dépenses occasionnées par le séjour hors du domicile durant la
 semaine ne sont pas prises en considération;
 les excédents de pertes et les pertes au sens de l’article 35 LI sont
 ajoutés;
 la déduction accordée aux époux qui exercent tous deux une activité
-lucrative et la déduction accordée pour le conjoint qui seconde l’autre dans
-son entreprise au sens de l’article 38, alinéa 2 LI ne sont pas prises en
-considération;
-les cotisations de prévoyance professionnelle (2 e pilier) qui ne sont pas
+lucrative et la déduction accordée pour le conjoint qui seconde l’autre
+dans son entreprise au sens de l’article 38, alinéa 2 LI ne sont pas prises
+en considération;
+les cotisations de prévoyance professionnelle (2e pilier) qui ne sont pas
 comprises dans le calcul du salaire net II et n’ont pas été comptabilisées
 comme charges sont ajoutées;
 
@@ -181,9 +182,9 @@ RSB 661.11
 Ancien alinéa 4
 Ancien alinéa 2
 
-4
-
 842.111.1
+
+4
 
 les cotisations de prévoyance individuelle liée (3 e pilier a) jusqu’à
 concurrence du montant maximal admis par le droit fédéral pour les
@@ -197,13 +198,13 @@ i
 Art. 7 *
 b Calcul du revenu et de la fortune
 1
-Pour la période allant du 1 er janvier au 30 juin, le revenu net et la fortune nette
+Pour la période allant du 1er janvier au 30 juin, le revenu net et la fortune nette
 sont déterminés sur la base de la taxation fiscale définitive de l’avant-dernière
 période fiscale. Tant que celle-ci n’est pas disponible, il convient de se fonder
 provisoirement sur la taxation définitive de l’antépénultième période fiscale. Si
 le calcul fondé sur la taxation définitive de l’avant-dernière période fiscale
-révèle l’existence d’une différence entre le droit provisoire et le droit définitif à la
-réduction des primes, il convient de procéder à une correction rétroactive. *
+révèle l’existence d’une différence entre le droit provisoire et le droit définitif à
+la réduction des primes, il convient de procéder à une correction rétroactive. *
 2
 
 Pour la période allant du 1 er juillet au 31 décembre, le revenu net et la fortune
@@ -288,20 +289,20 @@ total.
 
 Pour la période allant du 1 er janvier au 30 juin, le montant de la réduction des
 primes dépend de la commune *
-dans laquelle l’ayant droit était domicilié le 1 er janvier de l’année
+dans laquelle l’ayant droit était domicilié le 1er janvier de l’année
 précédente ou
 b
 dans laquelle l’ayant droit nouvellement arrivé dans le canton de Berne a
 emménagé au cours de l’année précédente;
 3
-Pour la période allant du 1 er juillet au 31 décembre, le montant de la réduction
+Pour la période allant du 1er juillet au 31 décembre, le montant de la réduction
 des primes dépend de la commune dans laquelle l’ayant droit était domicilié le
 1er janvier de la même année. *
 a
 
-6
-
 842.111.1
+
+6
 
 4
 
@@ -319,8 +320,8 @@ LAMal. *
 
 Art. 10a * 2. Adultes
 1
-Les adultes bénéficient de réductions des primes correspondant aux montants
-mensuels suivants:
+Les adultes bénéficient de réductions des primes correspondant aux
+montants mensuels suivants:
 Revenu annuel
 déterminant (art. 9,
 al. 2)
@@ -433,6 +434,23 @@ francs
 
 67
 
+842.111.1
+
+8
+
+Revenu annuel
+déterminant (art. 9,
+al. 2)
+
+Région de primes 1:
+en CHF
+
+Région de primes 2:
+en CHF
+
+Région de primes 3:
+en CHF
+
 d supérieur à 25'001
 francs mais ne
 dépassant pas 30'500
@@ -471,13 +489,8 @@ c * que leur revenu familial déterminant ne dépasse pas 30'500 francs.
 5
 La prime déterminante pour la réduction au sens des alinéas 3 et 4 est
 calculée sur la base de la prime moyenne exigée des jeunes adultes l’année
-précédente par les 20 assureurs les moins chers dans la région dans laquelle le
-ou la jeune adulte est domiciliée au sens de l’article 10.
-
-8
-
-842.111.1
-
+précédente par les 20 assureurs les moins chers dans la région dans laquelle
+le ou la jeune adulte est domiciliée au sens de l’article 10.
 Art. 10c *
 
 4. Jeunes adultes réputés membres de la famille de leurs
@@ -494,14 +507,17 @@ le revenu familial déterminant ne dépasse pas 30'500 francs. *
 
 La prime déterminante pour la réduction est calculée sur la base de la prime
 moyenne exigée des jeunes adultes l’année précédente par les 20 assureurs
-les moins chers dans la région dans laquelle le ou la jeune adulte est domiciliée
-au sens de l’article 10.
+les moins chers dans la région dans laquelle le ou la jeune adulte est
+domiciliée au sens de l’article 10.
 Art. 10d * 5. Enfants
 1
 Les enfants bénéficient d’une réduction des primes de 50 pour cent si le
 revenu déterminant de la famille ne dépasse pas 30'500 francs. *
+
+9
 2
 
+842.111.1
 …*
 
 3
@@ -513,13 +529,13 @@ l’article 10. *
 Art. 10e * 6. Adultes résidant à l’étranger *
 1
 Les adultes qui résident à l’étranger et sont assurés obligatoirement dans
-l’assurance-maladie suisse bénéficient de réductions des primes correspondant
-aux montants mensuels suivants:
+l’assurance-maladie suisse bénéficient de réductions des primes
+correspondant aux montants mensuels suivants:
 Revenu annuel déterminant (art. 9, al. 2)
 
-Montants de la réduction des primes (part du
-montant moyen de la prime dans le pays de
-résidence)
+Montants de la réduction des primes (part
+du montant moyen de la prime dans le pays
+de résidence)
 
 a inférieur à 9'000 francs
 
@@ -539,10 +555,6 @@ d supérieur à 25'001 francs mais ne dépassant
 pas 30'500 francs *
 
 13 pour cent
-
-9
-
-842.111.1
 
 Art. 10f *
 
@@ -562,19 +574,24 @@ que le revenu familial déterminant ne dépasse pas 30'500 francs.
 
 Art. 10g *
 
-8. Jeunes adultes résidant à l’étranger et non réputés membres de
-la famille de leurs parents
+8. Jeunes adultes résidant à l’étranger et non réputés membres
+de la famille de leurs parents
 1
 Les jeunes adultes qui ne sont pas réputés membres de la famille de leurs
 parents au sens de l’article 5, sont domiciliés à l’étranger, sont assurés
 obligatoirement dans l’assurance-maladie suisse et ne sont pas en formation
 bénéficient de réductions des primes correspondant aux montants mensuels
 suivants: *
+
+842.111.1
+
+10
+
 Revenu annuel déterminant (art. 9, al. 2)
 
-Montants de la réduction des primes (part du
-montant moyen de la prime dans le pays de
-résidence)
+Montants de la réduction des primes (part
+du montant moyen de la prime dans le pays
+de résidence)
 
 a inférieur à 9'000 francs
 
@@ -605,19 +622,12 @@ Ils bénéficient d’une réduction de 50 pour cent du montant moyen de la prim
 dans le pays de résidence
 a
 b
-c*
 
 s’ils sont en formation;
 s’ils n’ont pas d’enfants réputés membres de leur famille au sens de
 l’article 5 et
-que leur revenu déterminant ne dépasse pas 30'500 francs.
-
-10
-
-842.111.1
-
+c * que leur revenu déterminant ne dépasse pas 30'500 francs.
 4
-
 Ils bénéficient d’une réduction de 50 pour cent du montant moyen de la prime
 dans le pays de résidence
 a
@@ -637,11 +647,19 @@ mineurs *
 1
 Les personnes qui, dans le canton de Berne, bénéficient de prestations
 sociales, d’allocations au sens du décret du 16 février 1971 concernant les
-allocations spéciales en faveur des personnes de condition modeste (décret sur
-les allocations, DAlloc)1) ou d’aides matérielles dans le cadre de la juridiction
-pénale des mineurs ont droit à la réduction ordinaire maximale des primes
-d’assurance obligatoire des soins accordée pour leur âge (art. 4) dans la région
-de leur commune de domicile actuelle. *
+allocations spéciales en faveur des personnes de condition modeste (décret
+sur les allocations, DAlloc)1) ou d’aides matérielles dans le cadre de la
+juridiction pénale des mineurs ont droit à la réduction ordinaire maximale des
+primes d’assurance obligatoire des soins accordée pour leur âge (art. 4) dans
+la région de leur commune de domicile actuelle. *
+1)
+
+RSB 866.1
+
+11
+
+842.111.1
+
 2
 
 Les jeunes adultes qui, dans le canton de Berne, bénéficient de prestations
@@ -663,20 +681,11 @@ accordée dans leur région en fonction de leur âge et de leur commune de
 domicile. *
 2
 
-Les jeunes adultes bénéficiant de prestations complémentaires ont droit à une
-réduction des primes de 50 pour cent. La prime déterminante est calculée sur la
-base de la prime moyenne exigée des jeunes adultes l’année précédente par
-les 20 assureurs les moins chers de la région en fonction de leur commune de
-domicile actuelle. *
-
-1)
-
-RSB 866.1
-
-11
-
-842.111.1
-
+Les jeunes adultes bénéficiant de prestations complémentaires ont droit à
+une réduction des primes de 50 pour cent. La prime déterminante est calculée
+sur la base de la prime moyenne exigée des jeunes adultes l’année précédente
+par les 20 assureurs les moins chers de la région en fonction de leur commune
+de domicile actuelle. *
 3
 
 Si un ayant droit reçoit des prestations complémentaires de manière
@@ -686,6 +695,10 @@ période en question seront déduits des prestations complémentaires. *
 
 …*
 
+5
+
+La réduction des primes est incluse dans le calcul de la prestation
+complémentaire. *
 Art. 13
 Constatation du droit
 1
@@ -698,15 +711,6 @@ a
 b*
 
 c
-d
-
-e*
-f*
-g*
-h*
-i*
-
-1)
 
 les personnes imposées à la source et celles qui l’ont été partiellement
 l’année précédente;
@@ -715,35 +719,33 @@ au sens de l’article 6, alinéa 4 inférieur à 14'000 francs, ne sont pas
 réputés membres de la famille de leurs parents et ne constituent pas euxmêmes une famille au sens de l’article 5;
 les personnes qui n’ont indiqué aucun revenu dans la dernière déclaration
 d’impôt ou qui ont été taxées par appréciation;
+
+842.111.1
+
+12
+
+d
+
 les personnes qui, en vertu de l’accord du 21 juin 1999 entre la
 Confédération suisse, d’une part, et la Communauté européenne et ses
 Etats membres, d’autre part, sur la libre circulation des personnes 1), sont
 assurées obligatoirement dans l’assurance-maladie suisse et ne résident
 pas en Suisse;
-les jeunes adultes en formation qui ne sont pas réputés membres d’une
+e * les jeunes adultes en formation qui ne sont pas réputés membres d’une
 famille en vertu de l’article 5, dans la mesure où ils entendent se prévaloir
 d’un droit à une réduction des primes de 50 pour cent.
-les personnes venant de l’étranger qui sont arrivées dans le canton de
+f * les personnes venant de l’étranger qui sont arrivées dans le canton de
 Berne en cours d’année et sont soumises à l’obligation de s’assurer en
 Suisse;
-les personnes dont le domicile au sens du code civil se trouvait dans le
+g * les personnes dont le domicile au sens du code civil se trouvait dans le
 canton de Berne au 1er janvier, mais dont le domicile fiscal est situé dans
 un autre canton;
-les personnes qui ont transféré au 1 er janvier leur domicile dans le canton
+h * les personnes qui ont transféré au 1 er janvier leur domicile dans le canton
 de Berne.
-les adultes qui, pendant l’année considérée, perçoivent un revenu au sens
-de l’article 6, alinéa 4 inférieur à 14'000 francs et ne constituent pas une
-famille au sens de l’article 5;
-
-RS 0.142.112.681
-
-12
-
-842.111.1
-
-k*
-
-les personnes qui bénéficiaient de l’aide sociale ou de prestations
+i * les adultes qui, pendant l’année considérée, perçoivent un revenu au
+sens de l’article 6, alinéa 4 inférieur à 14'000 francs et ne constituent pas
+une famille au sens de l’article 5;
+k * les personnes qui bénéficiaient de l’aide sociale ou de prestations
 complémentaires au moment où elles ont quitté le canton de Berne;
 l * les personnes dont la fortune brute dépasse 750'000 francs.
 3
@@ -752,14 +754,12 @@ l * les personnes dont la fortune brute dépasse 750'000 francs.
 
 La demande de réduction peut être formulée au nom de la personne assurée
 par *
-a*
-b*
-c*
-
-son conjoint ou sa conjointe,
-son ou sa partenaire enregistrée,
-…
-
+a * son conjoint ou sa conjointe,
+b * son ou sa partenaire enregistrée,
+c* …
+5
+La demande doit être transmise à l’OAS au moyen du formulaire officiel
+accompagné des annexes requises. *
 Art. 14
 Notification du droit
 1
@@ -770,8 +770,15 @@ de cette réduction doivent être communiqués par écrit à l’ayant droit. *
 L'ayant droit peut demander en tout temps une décision.
 
 Art. 15 *
+1)
 
 …
+
+RS 0.142.112.681
+
+13
+
+842.111.1
 
 Art. 16 *
 Nouvelle définition du droit
@@ -797,34 +804,28 @@ le revenu a changé (al. 1, lit. b), à compter de la date du changement,
 mais au plus tôt à partir du 1er janvier de l’année au cours de laquelle la
 demande a été formulée.
 
-13
-
-842.111.1
-
 Art. 17 *
 Suspension de la réduction des primes
 1
-La réduction des primes d’assurance obligatoire des soins doit être
-provisoirement suspendue ou diminuée
+La réduction des primes de l’assurance obligatoire des soins doit être
+provisoirement suspendue ou diminuée *
 a*
 
-b
+b*
 c*
 
 lorsqu’il s’avère, sur la base de la taxation provisoire de la période fiscale
 déterminante pour établir le droit définitif ou provisoire à la réduction des
 primes (art. 7), que le droit à la réduction des primes va probablement
 prendre fin ou que son montant va diminuer;
-lorsqu’au 1er novembre, ni la taxation fiscale définitive, ni la taxation
-provisoire de la dernière période fiscale ne sont disponibles ou
+…
 lorsque la personne tenue de s’assurer n’a pas prouvé, malgré la
 sommation de l’OAS, qu’elle a conclu une assurance-maladie obligatoire.
 
 Art. 18 *
+Art. 18a *
 
 …
-
-Art. 18a *
 
 Restitution des montants perçus au titre de la réduction des
 primes
@@ -834,11 +835,16 @@ de la décision en restitution pour déterminer si une restitution de montants
 indûment perçus au titre de la réduction des primes donne lieu pour la
 personne concernée à un cas de rigueur économique au sens de l’article 27,
 alinéa 3 LiLAMAM.
+
+842.111.1
+
+14
+
 2
 
 Il y a un cas de rigueur économique si, au moment de la décision en
-restitution, la personne concernée bénéficie d’une réduction des primes, d’aides
-sociales ou de prestations complémentaires à l’AVS et à l’AI.
+restitution, la personne concernée bénéficie d’une réduction des primes,
+d’aides sociales ou de prestations complémentaires à l’AVS et à l’AI.
 3
 
 Il peut y avoir un cas de rigueur économique en particulier lorsque, au
@@ -855,10 +861,6 @@ où la décision en restitution est prononcée, il convient de renoncer à exige
 remboursement de la part du montant à restituer qui la conduirait à faire partie
 de la catégorie des ayants droit.
 
-14
-
-842.111.1
-
 4 Collaboration avec les tiers
 Art. 19 *
 
@@ -867,8 +869,8 @@ Communes
 1
 Les services compétents des communes mettent gratuitement à la disposition
 de l’OAS toutes les données concernant leurs habitants et les bénéficiaires de
-prestations sociales nécessaires à la mise en œuvre de l’obligation de s’assurer
-et de la réduction des primes d’assurance obligatoire des soins. *
+prestations sociales nécessaires à la mise en œuvre de l’obligation de
+s’assurer et de la réduction des primes d’assurance obligatoire des soins. *
 2
 
 Ils sont tenus de communiquer à l’OAS, une semaine au plus après en avoir
@@ -888,10 +890,15 @@ les services compétents des communes (art. 19, al. 2). *
 2
 
 Les services compétents des communes doivent vérifier si le décompte est
-complet et exact et, le cas échéant, communiquer les corrections requises dans
-le délai fixé par l’OAS. Ils doivent également attester que les réductions des
-primes ont été octroyées aux personnes concernées de manière conforme au
-droit. *
+complet et exact et, le cas échéant, communiquer les corrections requises
+dans le délai fixé par l’OAS. Ils doivent également attester que les réductions
+des primes ont été octroyées aux personnes concernées de manière conforme
+au droit. *
+
+15
+
+842.111.1
+
 Art. 19b * 3. Directives
 1
 L’OAS peut, pour ce qui concerne la mise en oeuvre de l’obligation de
@@ -900,17 +907,12 @@ des instructions à l’intention des services compétents des communes. Celles-
 peuvent contenir en particulier des dispositions relatives à la procédure de
 communication au sens de l’article 19 ainsi qu’aux tâches évoquées à l’article
 19a, alinéa 2. *
-
-15
-
-842.111.1
-
 Art. 20
 Intendance cantonale des impôts
 1
 L'Intendance cantonale des impôts met, par le biais d'une procédure d'appel,
-à la disposition de l'OAS, pour la mise en œuvre de l'obligation de s'assurer, les
-données suivantes de toutes les personnes physiques imposables dans le
+à la disposition de l'OAS, pour la mise en œuvre de l'obligation de s'assurer,
+les données suivantes de toutes les personnes physiques imposables dans le
 canton:
 Nom, prénom, adresse, date de naissance, numéro d'identification cantonal,
 numéro AVS, état civil, dates de l'arrivée dans le canton ou de départ du
@@ -944,6 +946,11 @@ Assureurs
 L'OAS peut, pour la mise en œuvre de l'obligation de s'assurer et de la
 réduction des primes d'assurance obligatoire des soins, conclure des contrats
 de collaboration avec les assureurs. *
+
+842.111.1
+
+16
+
 2
 
 Les assureurs mettent gratuitement à la disposition de l'OAS, pour la mise en
@@ -955,16 +962,10 @@ dates du début et de la fin de l'assurance. *
 Ils sont tenus de communiquer à l’OAS les données suivantes, dans le cadre
 de l’échange des données prévu par l’article 65, alinéa 2 LAMal: *
 a
-
-les données personnelles selon l’article 105g OAMal,
-
-16
-
-842.111.1
-
 b
 c
 
+les données personnelles selon l’article 105g OAMal,
 la prime (tarifaire) mensuelle,
 l’existence ou non d’une couverture des accidents dans le rapport
 d’assurance,
@@ -986,7 +987,8 @@ Les assureurs doivent remettre à l’OAS le décompte annuel prévu par l’art
 106c, alinéa 3 OAMal, d’ici le 31 mars de l’année suivante.
 Art. 22b * 3. Titres équivalents
 1
-Sont considérés comme des titres équivalents au sens de l’article 105i OAMal,
+Sont considérés comme des titres équivalents au sens de l’article 105i
+OAMal,
 a
 
 le procès-verbal de saisie selon l’article 115, alinéa 1 de la loi fédérale du
@@ -1001,12 +1003,6 @@ Si un assureur, du fait de l’existence d’un acte de défaut de biens ou d’
 un nouveau titre équivalent pour la même créance, il se voit alors rembourser
 au plus les frais de poursuite et les intérêts moratoires nouvellement
 engendrés.
-Art. 22c * 4. Organe de révision
-1
-L’organe de révision selon l’article 64a, alinéa 3 LAMal est en règle générale
-l’organe de révision externe de l’assureur-maladie conformément à l’article 86
-OAMal. En cas de circonstances particulières, il est possible de désigner un
-autre organe de révision.
 
 1)
 
@@ -1015,6 +1011,13 @@ RS 281.1
 17
 
 842.111.1
+
+Art. 22c * 4. Organe de révision
+1
+L’organe de révision selon l’article 64a, alinéa 3 LAMal est en règle générale
+l’organe de révision externe de l’assureur-maladie conformément à l’article 86
+OAMal. En cas de circonstances particulières, il est possible de désigner un
+autre organe de révision.
 
 5 Protection de la personnalité
 Art. 23
@@ -1031,15 +1034,23 @@ Un organe de contrôle indépendant examine périodiquement la mise en
 …*
 
 Art. 24
-Conservation des dossiers
+Destruction des données *
 1
-Les données collectées sur une personne sont détruites
-a
-b
+Les données suivantes collectées sur une personne sont détruites au plus
+tard six ans après l’établissement du droit à la réduction des primes: *
+a * les données mises à disposition par l’Intendance cantonale des impôts,
+b * les demandes de réduction des primes,
+c * le calcul du droit à la réduction des primes,
+d * le montant du droit à la réduction des primes,
+e * le mode de versement du montant de la réduction des primes.
+2
+Pour les jeunes adultes, les données indiquant si leur droit à la réduction des
+primes a été calculé durablement de manière indépendante de celui de leurs
+parents sont détruites au plus tard lorsqu’ils atteignent l’âge de 28 ans. *
+3
 
-six ans après que le droit à la réduction des primes a pris fin, ou
-six ans après que la compétence du canton de Berne de mettre en uvre
-l'obligation de s'assurer a pris fin.
+Les données sont détruites à la fin de l’année civile au cours de laquelle le
+délai selon les alinéas 1 et 2 est échu. *
 
 6 Disposition transitoire et dispositions finales
 Art. 25
@@ -1048,13 +1059,21 @@ Disposition transitoire
 Pour l'année 2001, la situation financière sera déterminée conformément aux
 articles 8 à 10 de l'ordonnance du 25 octobre 1995 sur la mise en œuvre du
 régime de l'assurance obligatoire et la réduction des primes dans l'assurancemaladie obligatoire1).
+1)
+
+RSB 842.114
+
+842.111.1
+
+18
+
 2
 
 Le revenu à prendre en compte sera calculé, pour l'année 2001, sur la base
 du revenu net et de la fortune nette (chiffre 9) de la taxation entrée en force
-pour la période fiscale 1999/2000. En l'absence d'un tel document, il conviendra
-de se fonder sur la taxation fiscale entrée en force ou provisoire pour
-1997/1998.
+pour la période fiscale 1999/2000. En l'absence d'un tel document, il
+conviendra de se fonder sur la taxation fiscale entrée en force ou provisoire
+pour 1997/1998.
 3
 
 Le revenu à prendre en compte sera calculé, pour l'année 2002, sur la base
@@ -1066,15 +1085,6 @@ fonder sur la taxation fiscale entrée en force ou provisoire pour 1999/2000. *
 Les modifications résultant du passage de l'évaluation praenumerando
 bisannuelle à l'évaluation coïncidente annuelle, en particulier les charges et les
 revenus extraordinaires, ne sont pas prises en compte.
-
-1)
-
-RSB 842.114
-
-18
-
-842.111.1
-
 Art. 26
 Modification d'un acte législatif
 1
@@ -1107,20 +1117,21 @@ Les assureurs peuvent demander à l'OAS la compensation des primes et des
 participations aux coûts échues au 31 décembre 2011 qu'ils n'ont pas pu
 recouvrer pour autant que les assurés aient été domiciliés dans le canton de
 Berne au moment où ils ont contracté leur dette. *
-
-Berne, le 25 octobre 2000
-
 1)
 
 RSB 154.21
 
+19
+Berne, le 25 octobre 2000
+
+842.111.1
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 
-19
-
 842.111.1
+
+20
 
 Tableau des modifications par date de décision
 Décision
@@ -1342,7 +1353,7 @@ abrogé
 06-92
 06-92
 
-20
+21
 Décision
 17.10.2007
 17.10.2007
@@ -1530,8 +1541,8 @@ titre modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 
 07-106
 07-106
@@ -1578,7 +1589,7 @@ titre modifié
 11-106
 11-106
 
-21
+842.111.1
 Décision
 14.09.2011
 14.09.2011
@@ -1625,7 +1636,7 @@ Décision
 26.10.2011
 26.10.2011
 
-842.111.1
+22
 Entrée en
 vigueur
 01.01.2012
@@ -1814,7 +1825,7 @@ modifié
 11-129
 11-129
 
-22
+23
 Décision
 26.10.2011
 26.10.2011
@@ -2045,10 +2056,10 @@ modifié
 13-96
 13-96
 
-23
+842.111.1
 Décision
 
-842.111.1
+24
 
 30.10.2013
 
@@ -2189,16 +2200,42 @@ renommé
 14-38
 14-38
 
-24
+25
 Décision
 02.04.2014
 02.04.2014
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 842.111.1
 Entrée en
 vigueur
 01.07.2014
 01.07.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -2208,16 +2245,55 @@ Référence ROB
 
 Art. 10g al. 3, c
 Art. 10g al. 4, c
+Art. 12 al. 5
+Art. 13 al. 5
+Art. 17 al. 1
+Art. 17 al. 1, b
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, a
+Art. 24 al. 1, b
+Art. 24 al. 1, c
+Art. 24 al. 1, d
+Art. 24 al. 1, e
+Art. 24 al. 2
+Art. 24 al. 3
 
 modifié
 modifié
+introduit
+introduit
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 
 14-38
 14-38
-
-25
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
 
 842.111.1
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -2440,7 +2516,7 @@ titre modifié
 06-92
 11-106
 
-26
+27
 
 842.111.1
 
@@ -2595,8 +2671,8 @@ renommé
 01.07.2014
 
 introduit
-modifié
 titre modifié
+modifié
 modifié
 modifié
 renommé
@@ -2632,8 +2708,8 @@ modifié
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 
 13-96
 13-96
@@ -2644,9 +2720,9 @@ modifié
 11-106
 11-106
 
-27
-
 842.111.1
+
+28
 
 Elément
 
@@ -2824,7 +2900,7 @@ renommé
 
 14-38
 
-28
+29
 
 842.111.1
 
@@ -2850,6 +2926,7 @@ Art. 12 al. 2
 Art. 12 al. 3
 Art. 12 al. 3
 Art. 12 al. 4
+Art. 12 al. 5
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 2
@@ -2867,6 +2944,7 @@ Art. 13 al. 4, a
 Art. 13 al. 4, a
 Art. 13 al. 4, b
 Art. 13 al. 4, c
+Art. 13 al. 5
 Art. 14 al. 1
 Art. 15
 Art. 15
@@ -2874,8 +2952,6 @@ Art. 16
 Art. 16
 Art. 16 al. 1, b
 Art. 17
-Art. 17 al. 1, a
-Art. 17 al. 1, c
 
 30.10.2013
 30.10.2013
@@ -2895,6 +2971,7 @@ Art. 17 al. 1, c
 17.10.2007
 14.09.2011
 30.10.2013
+16.09.2015
 14.09.2011
 29.10.2003
 30.08.2006
@@ -2912,6 +2989,7 @@ Art. 17 al. 1, c
 14.09.2011
 14.09.2011
 14.09.2011
+16.09.2015
 14.09.2011
 29.10.2003
 14.09.2011
@@ -2919,8 +2997,6 @@ Art. 17 al. 1, c
 14.09.2011
 30.08.2006
 14.09.2011
-30.08.2006
-26.10.2011
 
 Entrée en
 vigueur
@@ -2942,6 +3018,7 @@ vigueur
 01.01.2008
 01.01.2012
 01.01.2014
+01.01.2016
 01.01.2012
 01.01.2004
 01.01.2007
@@ -2959,12 +3036,11 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
 01.01.2012
 01.01.2004
 01.01.2012
 01.01.2004
-01.01.2012
-01.01.2007
 01.01.2012
 01.01.2007
 01.01.2012
@@ -2991,6 +3067,7 @@ modifié
 introduit
 modifié
 abrogé
+introduit
 modifié
 modifié
 modifié
@@ -3008,11 +3085,10 @@ modifié
 modifié
 modifié
 abrogé
+introduit
 modifié
 modifié
 abrogé
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -3036,6 +3112,7 @@ modifié
 07-106
 11-106
 13-96
+15-70
 11-106
 03-105
 06-92
@@ -3053,6 +3130,7 @@ modifié
 11-106
 11-106
 11-106
+15-70
 11-106
 03-105
 11-106
@@ -3060,17 +3138,19 @@ modifié
 11-106
 06-92
 11-106
-06-92
-11-129
-
-29
 
 842.111.1
+
+30
 
 Elément
 
 Décision
 
+Art. 17 al. 1
+Art. 17 al. 1, a
+Art. 17 al. 1, b
+Art. 17 al. 1, c
 Art. 18
 Art. 18
 Art. 18
@@ -3111,11 +3191,11 @@ Art. 22c
 Art. 23 al. 1
 Art. 23 al. 1
 Art. 23 al. 3
-Art. 25 al. 3
-Titre T1
-Art. T1-1
-Art. T1-1 al. 2
 
+16.09.2015
+30.08.2006
+16.09.2015
+26.10.2011
 30.08.2006
 17.10.2007
 14.09.2011
@@ -3156,13 +3236,13 @@ Art. T1-1 al. 2
 30.08.2006
 26.10.2011
 30.08.2006
-24.10.2001
-14.09.2011
-14.09.2011
-26.10.2011
 
 Entrée en
 vigueur
+01.01.2016
+01.01.2007
+01.01.2016
+01.01.2012
 01.01.2007
 01.01.2008
 01.01.2012
@@ -3203,10 +3283,6 @@ vigueur
 01.01.2007
 01.01.2012
 01.01.2007
-01.01.2002
-01.01.2012
-01.01.2012
-01.01.2012
 
 Modification
 
@@ -3214,6 +3290,10 @@ Référence ROB
 
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 abrogé
 introduit
@@ -3252,11 +3332,11 @@ introduit
 modifié
 modifié
 abrogé
-introduit
-introduit
-introduit
-modifié
 
+15-70
+06-92
+15-70
+11-129
 06-92
 07-106
 11-106
@@ -3297,12 +3377,8 @@ modifié
 06-92
 11-129
 06-92
-01-82
-11-106
-11-106
-11-129
 
-30
+31
 
 842.111.1
 
@@ -3310,18 +3386,83 @@ Elément
 
 Décision
 
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1, a
+Art. 24 al. 1, b
+Art. 24 al. 1, c
+Art. 24 al. 1, d
+Art. 24 al. 1, e
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 25 al. 3
+Titre T1
+Art. T1-1
+Art. T1-1 al. 2
 Art. T1-1 al. 3
 
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+24.10.2001
+14.09.2011
+14.09.2011
+26.10.2011
 26.10.2011
 
 Entrée en
 vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2002
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
 modifié
 
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+15-70
+01-82
+11-106
+11-106
+11-129
 11-129
