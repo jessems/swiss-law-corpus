@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.112"
 title: "Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/7010/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1943"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Verordnung
 über die Gesundheitsvorsorge in Schulen
 und Heimen für Kinder und Jugendliche
-vom 8. März 1994 (Stand 8. März 1994)
+vom 8. März 1994 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 32 des Schulgesetzes vom 26. April 1981 1) sowie auf Art. 12
+gestützt auf Art. 32 des Schulgesetzes vom 26. April 19811) sowie auf Art. 12
 der Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz2),
 verordnet:
 
@@ -90,7 +90,7 @@ Impfungen
 
 1
 
-Impfungen werden bei Schuleintritt und vor Schulaustritt nach den Richtlinien des BAG und den Weisungen des Departements Gesundheit vorgenommen.
+Impfungen werden bei Schuleintritt und vor Schulaustritt nach den Richtlinien des BAG und den Weisungen des Departements Gesundheit und Soziales vorgenommen. *
 2
 
 Impfungen sind freiwillig; die Eltern sind darüber rechtzeitig schriftlich zu
@@ -134,7 +134,7 @@ Schulzahnärzte.
 Diese organisieren im Einverständnis mit der Schulkommission die Zahnuntersuchungen sowie die vorbeugenden Massnahmen.
 3
 
-Die Gemeinden orientieren das Departement Gesundheit über die Organisation des zahnärztlichen Dienstes.
+Die Gemeinden orientieren das Departement Gesundheit und Soziales über die Organisation des zahnärztlichen Dienstes. *
 
 III. Ärztlicher und zahnärztlicher Dienst an Privatschulen und
 Heimen für Kinder und Jugendliche
@@ -150,8 +150,8 @@ Privatschulen und Heime organisieren den ärztlichen und zahnärztlichen
 Dienst selbst.
 2
 
-Sie orientieren darüber das Departement Gesundheit, das im Bedarfsfall
-ergänzende Regelungen treffen kann.
+Sie orientieren darüber das Departement Gesundheit und Soziales, das im
+Bedarfsfall ergänzende Regelungen treffen kann. *
 3
 
 Die Bestimmungen über den ärztlichen und zahnärztlichen Dienst an den
@@ -166,7 +166,7 @@ Tarif
 
 1
 
-Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.1)
+Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.1) *
 
 1)
 
@@ -200,10 +200,11 @@ Zuständigkeit; Rechenschaftsberichte
 1
 
 Die Sanitätskommission beaufsichtigt die ärztlichen und zahnärztlichen
-Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung.
+Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung und Kultur. *
 2
 
-Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und der Schulkommission jährlich einen Bericht über ihre Tätigkeit.
+Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und Soziales und der Schulkommission jährlich einen Bericht über
+ihre Tätigkeit. *
 
 VI. Schlussbestimmungen
 Art. 12
@@ -225,3 +226,97 @@ Dienst in den Schulen und Heimen1).
 4
 
 bGS 411.4 (aGS IV/639)
+
+Ausserrhodische Gesetzessammlung
+
+811.112
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+08.03.1994
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+08.03.1994
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 9 Abs. 1
+Art. 4 Abs. 1
+Art. 7 Abs. 3
+Art. 8 Abs. 2
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+477
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+5
+
+811.112
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 4 Abs. 1
+Art. 7 Abs. 3
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+
+6
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+08.03.1994
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+08.03.1994
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+477
+1287 / 2015, S. 588
+1287 / 2015, S. 588
