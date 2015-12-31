@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/1877/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/2185/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2014)
+Vom 11.09.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 5 Besteuerung nach dem Aufwand (§ 24 StG)
 
-<sup>1</sup> Bei der Festlegung des dem Aufwand entsprechenden Einkommens findet die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer vom 15. März 1993[^3] sinngemäss Anwendung.
+<sup>1</sup> Bei der Festlegung des dem Aufwand entsprechenden Einkommens findet die Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer vom 20. Februar 2013[^3] sinngemäss Anwendung. \*
 
 ## 1.2. Einkommenssteuer
 
@@ -79,11 +79,7 @@ beschliesst:
 
 <sup>1</sup> Das Wohnrecht fällt unter die Nutzniessung und ist deshalb bei der berechtigten Person vollumfänglich einkommenssteuerpflichtig.
 
-###### § 10 Lotteriegewinne (§ 32 lit. e StG)
-
-<sup>1</sup> Als Einsatzkosten sind die mit dem steuerbaren Gewinn in Zusammenhang stehenden Einsätze der Steuerperiode abziehbar.
-
-<sup>2</sup> Die Einsatzkosten sind maximal im Umfang des steuerbaren Gewinnes abziehbar.
+###### § 10 \* …
 
 ###### § 11 Unterhaltsbeiträge (§§ 32 lit. f und 40 lit. c StG)
 
@@ -347,7 +343,7 @@ beschliesst:
 
 ###### § 51 \* Steuerfreie Vermögensanfälle (§ 142 Abs. 3 StG)
 
-<sup>1</sup> Steuerfrei sind auch Vermögensanfälle, die an den Ehegatten oder die Ehegattin von Nachkommen, Stiefkindern und Pflegekindern (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) oder die vom Ehegatten oder von der Ehegattin eines Elternteils an Nachkommen, Stiefkinder und Pflegekinder (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) ausgerichtet werden. Diese Bestimmung gilt sinngemäss auch für eingetragene Partnerschaften sowie für Vermögensanfälle an Ehegatten von Stiefeltern und Pflegeeltern. \*
+<sup>1</sup> Steuerfrei sind auch Vermögensanfälle, die an den Ehegatten oder die Ehegattin von Nachkommen, Stiefkindern und Pflegekindern (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) oder die vom Ehegatten oder von der Ehegattin eines Elternteils an Nachkommen, Stiefkinder und Pflegekinder (sofern das Pflegeverhältnis während mindestens 2 Jahren bestanden hat) ausgerichtet werden. Gleiches gilt für Vermögensanfälle an Ehegatten von Stiefeltern und Pflegeeltern sowie für Vermögensanfälle an die Eltern des Ehegatten oder der Ehegattin. Diese Bestimmung gilt sinngemäss für eingetragene Partnerschaften. \*
 
 ###### § 52 Gelegenheitsgeschenke (§ 142 Abs. 4 StG)
 
@@ -389,9 +385,9 @@ beschliesst:
 
 ###### § 58 Kontrollen des Gemeinderates und des Kantonalen Steueramtes (§§ 150 Abs. 1 und 171 Abs. 4 StG)
 
-<sup>1</sup> Der Gemeinderat hat alle Todesfälle in der Gemeinde sowie alle ihm zur Kenntnis gelangenden Steuerfälle in eine Kontrolle einzutragen und vierteljährlich auf besonderem Formular dem Kantonalen Steueramt zu melden.
+<sup>1</sup> Der Gemeinderat hat alle Todesfälle in der Gemeinde sowie alle ihm zur Kenntnis gelangenden Steuerfälle in eine Kontrolle einzutragen. \*
 
-<sup>2</sup> Das Kantonale Steueramt führt über die gemeldeten und unerledigten Steuerfälle Kontrolle, schreibt die zu verwendenden Formulare vor und trifft die Veranlagungs- und Einspracheverfügungen.
+<sup>2</sup> Das Kantonale Steueramt schreibt die zu verwendenden Formulare vor und trifft die Veranlagungs- und Einspracheverfügungen. \*
 
 # 5. Die Steuern der Gemeinden
 
@@ -427,9 +423,13 @@ beschliesst:
 
 <sup>1</sup> Ist streitig, ob ein Ausstandsgrund gegeben ist, entscheidet bei Mitgliedern einer Kollegialbehörde diese selbst, bei Vertreterinnen oder Vertretern des Kantons das Departement Finanzen und Ressourcen, bei Vertreterinnen oder Vertretern der Gemeinde die gesamte Steuerkommission.
 
-###### § 63 Auskunfts- und Meldepflicht der Grundbuchämter (§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3 StG)
+###### § 63 Auskunfts- und Meldepflichten (§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3 StG) \*
 
-<sup>1</sup> Die Grundbuchämter haben von jeder Handänderung den zuständigen Gemeinderäten und Gemeindesteuerämtern sowie dem Kantonalen Steueramt die für die Steuerveranlagung notwendigen Angaben zu melden.
+<sup>1</sup> … \*
+
+<sup>2</sup> Die für die Ausrichtung von Förderbeiträgen für energetische Modernisierung von Gebäuden zuständige kantonale Behörde meldet dem Kantonalen Steueramt auf Anfrage die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Leistungen. \*
+
+<sup>3</sup> Die Aargauische Gebäudeversicherung (AGV) meldet dem Kantonalen Steueramt die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Versicherungsleistungen der obligatorischen Gebäudeversicherung. \*
 
 ## 6.2. Veranlagung im ordentlichen Verfahren
 
@@ -514,17 +514,13 @@ beschliesst:
 
 <sup>3</sup> Durch die Kirchgemeinden bevollmächtigte Personen können in das Verzeichnis der Steuerpflichtigen Einsicht nehmen.
 
-###### § 74 Ablieferung der Kantonssteuern (§ 222 Abs. 6 lit. b StG)
-
-<sup>1</sup> Bis zum 10. jeden Monats haben die Gemeinden dem Kantonalen Steueramt die Höhe der eingegangenen Kantonssteuern zu melden. Der gemeldete Betrag wird jeweils bis Ende Monat dem Kanton gutgeschrieben.
-
-<sup>2</sup> Unterbleibt die monatliche Meldung oder ist sie unvollständig, so bestimmt das Kantonale Steueramt den gutzuschreibenden Betrag nach Ermessen.
+###### § 74 \* …
 
 ###### § 75 Abrechnung der Kantonssteuer (§ 222 StG)
 
 <sup>1</sup> Die Gemeinden erstellen bis zum 31. Januar die Abrechnungen über die ordentlichen Kantonssteuern, die Grundstückgewinnsteuern, die Erbschafts- und Schenkungssteuern sowie die Nachsteuern und die Bussen. Das Kantonale Steueramt kann den Gemeinden, die ihren Verpflichtungen nicht nachkommen, die Aufwendungen für seine Mitwirkung bei der Erstellung der Abrechnungen belasten.
 
-<sup>2</sup> Per 30. November kann von den Gemeinden ein Kantonssteuerausweis eingefordert werden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Gemeindebuchhaltung ist so zu führen, dass jederzeit der Anteil der Kantonssteuern an den eingegangenen Steuerbeträgen und am Ende des Jahres das Steuersoll ermittelt und überprüft werden können.
 
@@ -548,7 +544,7 @@ beschliesst:
 
 <sup>1</sup> Werden die Steuern bis zur Fälligkeit nicht bezahlt, sind die säumigen Steuerpflichtigen zu mahnen.
 
-<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte sowie für provisorische Steuern sofort Betreibung einzuleiten. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag beseitigen.
+<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte Steuern sofort Betreibung einzuleiten. Für erfolglos gemahnte provisorische Steuern kann eine Betreibung erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag beseitigen. \*
 
 ###### § 77b \* Vorauszahlungen, zu viel bezahlte Steuern und Zahlungsdatum (§§ 223a und 224a StG)
 
@@ -614,15 +610,13 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Soweit das Steuergesetz und diese Verordnung keine abweichenden Bestimmungen enthalten, gilt mit Ausnahme der Art. 4–6, 19–22, 24, 25 und 28–30 die Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer (Steuererlassverordnung) vom 19. Dezember 1994[^9]. \*
+<sup>4</sup> … \*
 
 ###### § 85 \* …
 
 ###### § 86 \* …
 
-###### § 86a \* Verfahren bei Zahlungserleichterungen, Erlass und Anständen im Bezugsverfahren
-
-<sup>1</sup> § 190 Abs. 2 des Gesetzes ist in Bezug auf die Vorladung nicht anwendbar.
+###### § 86a \* …
 
 ###### § 87 Administrative Abschreibung (§ 230 StG)
 
@@ -640,7 +634,7 @@ beschliesst:
 
 ###### § 89 Verfahrenskosten (§ 246 Abs. 1 lit. f StG)
 
-<sup>1</sup> Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 15 Abs. 1 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^10].
+<sup>1</sup> Die Verfahrenskosten für die Erstellung eines Strafbefehls richten sich nach § 15 Abs. 1 des Dekretes über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987[^9].
 
 ###### § 90 Steuerbetrugsverfahren (§ 255 Abs. 1 StG)
 
@@ -662,7 +656,7 @@ beschliesst:
 
 <sup>1</sup> § 263 Abs. 2–5 des Gesetzes sind nur anwendbar auf ausserordentliche Faktoren, die ausschliesslich wegen des Systemwechsels in die Bemessungslücke fallen. Ausserdem muss am 1. Januar 2001 eine Steuerpflicht im Kanton bestehen.
 
-<sup>2</sup> Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den Jahren 1999 und 2000 keine Jahressteuer gemäss § 34 des Steuergesetzes (Gesetz über die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und Schenkungen) vom 13. Dezember 1983[^11] vorgenommen wurde.
+<sup>2</sup> Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den Jahren 1999 und 2000 keine Jahressteuer gemäss § 34 des Steuergesetzes (Gesetz über die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und Schenkungen) vom 13. Dezember 1983[^10] vorgenommen wurde.
 
 <sup>3</sup> Im Rahmen von ausserordentlichen geschäftlichen Einkünften können, nebst den mit der Erzielung dieser Einkünfte unmittelbar zusammenhängenden Aufwendungen, auch geschäftliche Aufwendungen desselben Geschäftsjahres in Abzug gebracht werden, die ihrer Natur nach aussergewöhnlich sind.
 
@@ -700,10 +694,10 @@ beschliesst:
 
 <sup>2</sup> Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
 
-- a) die Verordnung zum Steuergesetz (StGV) vom 13. Juli 1984[^12];
-- b) die Verordnung über die steuerrechtliche Behandlung von Beiträgen an die berufliche Vorsorge (VBVSt) vom 10. September 1984[^13];
-- c) die Verordnung über die Pauschalierung der Berufskosten bei unselbstständiger Erwerbstätigkeit vom 17. August 1994[^14];
-- d) die Verordnung zum Aktiensteuergesetz (VAStG) vom 27. März 1972[^15].
+- a) die Verordnung zum Steuergesetz (StGV) vom 13. Juli 1984[^11];
+- b) die Verordnung über die steuerrechtliche Behandlung von Beiträgen an die berufliche Vorsorge (VBVSt) vom 10. September 1984[^12];
+- c) die Verordnung über die Pauschalierung der Berufskosten bei unselbstständiger Erwerbstätigkeit vom 17. August 1994[^13];
+- d) die Verordnung zum Aktiensteuergesetz (VAStG) vom 27. März 1972[^14].
 
 Aarau, 11. September 2000
 
@@ -797,6 +791,20 @@ Pfirter
 | 21.11.2012 | 01.01.2013 | § 85 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 86 | aufgehoben | 2012/7-37 |
 | 21.11.2012 | 01.01.2013 | § 86a | eingefügt | 2012/7-37 |
+| 11.11.2015 | 01.01.2016 | § 5 Abs. 1 | geändert | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 10 | aufgehoben | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 51 Abs. 1 | geändert | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 58 Abs. 1 | geändert | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 58 Abs. 2 | geändert | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 63 | Titel geändert | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 63 Abs. 1 | aufgehoben | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 63 Abs. 2 | eingefügt | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 63 Abs. 3 | eingefügt | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 74 | aufgehoben | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 75 Abs. 2 | aufgehoben | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 77a Abs. 2 | geändert | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 84 Abs. 4 | aufgehoben | 2015/6-24 |
+| 11.11.2015 | 01.01.2016 | § 86a | aufgehoben | 2015/6-24 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -806,8 +814,10 @@ Pfirter
 | § 1 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 4 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 4 Abs. 2 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 5 Abs. 1 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
 | § 7 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 7 Abs. 2 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 10 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 11a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 16 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 18 | 30.05.2012 | 01.01.2013 | Titel geändert | 2012/6-07 |
@@ -844,14 +854,23 @@ Pfirter
 | § 50 Abs. 3 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 51 | 20.12.2006 | 01.01.2007 | totalrevidiert | 2007 S. 5 |
 | § 51 Abs. 1 | 21.11.2012 | 01.01.2014 | geändert | 2012/7-37 |
+| § 51 Abs. 1 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
 | § 54a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 58 Abs. 1 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
+| § 58 Abs. 2 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
 | § 59 | 21.11.2012 | 01.01.2013 | Titel geändert | 2012/7-37 |
 | § 59 Abs. 3 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 61 Abs. 4 | 20.12.2006 | 01.01.2007 | eingefügt | 2007 S. 5 |
 | § 62 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 423 |
+| § 63 | 11.11.2015 | 01.01.2016 | Titel geändert | 2015/6-24 |
+| § 63 Abs. 1 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
+| § 63 Abs. 2 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
+| § 63 Abs. 3 | 11.11.2015 | 01.01.2016 | eingefügt | 2015/6-24 |
 | § 66a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
 | § 67 Abs. 1 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 68 Abs. 1 | 21.11.2012 | 01.01.2013 | geändert | 2012/7-37 |
+| § 74 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
+| § 75 Abs. 2 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 77 | 21.11.2012 | 01.01.2014 | Titel geändert | 2012/7-37 |
 | § 77 Abs. 1 | 21.11.2012 | 01.01.2014 | geändert | 2012/7-37 |
 | § 77 Abs. 2 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
@@ -859,6 +878,7 @@ Pfirter
 | § 77 Abs. 4 | 20.12.2006 | 01.01.2007 | geändert | 2007 S. 5 |
 | § 77 Abs. 4 | 21.11.2012 | 01.01.2014 | aufgehoben | 2012/7-37 |
 | § 77a | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
+| § 77a Abs. 2 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
 | § 77b | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 77c | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 77d | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
@@ -873,9 +893,11 @@ Pfirter
 | § 84 Abs. 2 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 84 Abs. 3 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 84 Abs. 4 | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 84 Abs. 4 | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 | § 85 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 86 | 21.11.2012 | 01.01.2013 | aufgehoben | 2012/7-37 |
 | § 86a | 21.11.2012 | 01.01.2013 | eingefügt | 2012/7-37 |
+| § 86a | 11.11.2015 | 01.01.2016 | aufgehoben | 2015/6-24 |
 
 [^1]: SAR 651.100
 [^2]: SAR 661.110
@@ -885,10 +907,9 @@ Pfirter
 [^6]: SR 642.116
 [^7]: SR 642.115.325.1
 [^8]: SR 281.1
-[^9]: SR 642.121
-[^10]: SAR 221.150
-[^11]: AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
-[^12]: AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
-[^13]: AGS Bd. 11 S. 373, 608
-[^14]: AGS Bd. 14 S. 653; 1998 S. 359
-[^15]: AGS Bd. 8 S. 108, 709, 737; Bd. 10 S. 6, 712; Bd. 11 S. 333; Bd. 12 S. 705; Bd. 13 S. 413
+[^9]: SAR 221.150
+[^10]: AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
+[^11]: AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
+[^12]: AGS Bd. 11 S. 373, 608
+[^13]: AGS Bd. 14 S. 653; 1998 S. 359
+[^14]: AGS Bd. 8 S. 108, 709, 737; Bd. 10 S. 6, 712; Bd. 11 S. 333; Bd. 12 S. 705; Bd. 13 S. 413
