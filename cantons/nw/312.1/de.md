@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/66466/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/66468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "pdf"
 ---
@@ -42,8 +42,7 @@ Schulgemeinde;
 
 Eltern:
 
-Personen, denen die elterliche Sorge
-beziehungsweise die Erziehungsberechtigung zusteht.
+Personen, denen die elterliche Sorge beziehungsweise die Erziehungsberechtigung zusteht.
 
 2 Schulbehörde ist im Sinne dieses Gesetzes für die Gemeindeschulen der Schulrat und für die kantonalen Schulen
 die für das Bildungswesen zuständige Direktion.
@@ -97,8 +96,8 @@ Unentgeltlichkeit
 1 Der Unterricht an der öffentlichen Volksschule ist unentgeltlich.
 2 Die Kosten für die Benützung öffentlicher Verkehrsmittel hat der Schulträger zu übernehmen, wenn der Schulweg
 unzumutbar ist.
-
 3 Lehrmittel sowie Schulmaterial werden im Kindergarten und während der obligatorischen Schulzeit unter dem
+
 Vorbehalt von Abs. 4 unentgeltlich zur Verfügung gestellt.
 4 Der Regierungsrat regelt in der Vollzugsverordnung die Beteiligung der Eltern an den Kosten für die Lebensmittel des
 Hauswirtschaftsunterrichts, für Schulmaterialien sowie für mehrtägige Exkursionen, Schulreisen und Klassenlager.
@@ -876,7 +875,7 @@ vorübergehende Wegweisung vom obligatorischen und fakultativen Unterricht bis h
 3.
 
 Versetzung in eine andere Schule.
-4 Disziplinarmassnahmen gemäss Abs. 2 können beim Schulrat angefochten werden. Dieser entscheidet endgültig.
+4 … 16
 
 Art. 55
 
@@ -1235,22 +1234,16 @@ RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
 
 Art. 80
 
-Rechtsmittel
+Einsprache 16
 
-1. Verwaltungsbeschwerde
-1 Zeugnisse und Entscheide über Beförderungen sowie Übertritte in Gemeindeschulen können binnen 20 Tagen nach
-erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden.
-2 Alle übrigen Verfügungen und Entscheide von Instanzen der Schulgemeinden, von kantonalen Amtsstellen oder der
-Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
+Einsprache 16
 
+Art. 80
+
+Gegen erstinstanzliche Entscheide kann binnen 20 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
 Art. 81
 
-2. Verwaltungsgerichtsbeschwerde
-
-1 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit
-Beschwerde beim Verwaltungsgericht angefochten werden.
-2 Entscheide des Regierungsrates über Prüfungsergebnisse, Schulzuteilungen und -versetzungen, Dispensationen,
-Promotions- und Zulassungsentscheide sind endgültig.
+… 16
 
 Art. 82
 
@@ -1307,7 +1300,6 @@ Art. 85
 Aufhebung bisherigen Rechts
 
 1 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom
-
 30. April 1972 über das Bildungswesen (Bildungsgesetz) 4 und die Vollziehungsverordnung vom 7. Februar 1986 zum
 Gesetz über das Bildungswesen (Bildungsverordnung) 8 .
 2 Alle gestützt auf das Bildungsgesetz vom 30. April 1972 und die Bildungsverordnung vom 7. Februar 1986 von der
@@ -1320,8 +1312,8 @@ Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 17. April 2002 über das Bildungswesen
-
 (Bildungsgesetz) 9 auf den 1. August 2002 in Kraft.
+
 Endnoten
 1
 
@@ -1382,3 +1374,7 @@ Fassung gemäss Landratsbeschluss vom 15. Dezember 2010, A 2010, 2221; A 2011, 3
 15
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+16
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit 1. Januar 2016
