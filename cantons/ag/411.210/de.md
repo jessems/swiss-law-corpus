@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.210"
 title: "Dekret über die Löhne der Lehrpersonen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/4566/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/4568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1279"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Löhne der Lehrpersonen (Lohndekret
 Lehrpersonen, LDLP)
-Vom 24. August 2004 (Stand 1. August 2015)
+Vom 24. August 2004 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung, § 66 Abs. 2 des Schulgesetzes
@@ -191,10 +191,10 @@ verfügen, erfolgt für eine befristete Übergangszeit von 5 Jahren ein Lohnabzu
 In besonders begründeten Fällen fehlender Qualifikation kann das zuständige Departement in Absprache mit der Anstellungsbehörde auf die Festsetzung eines Abzugs verzichten oder diesen auf maximal 10 % erhöhen. *
 § 10
 Zuständigkeiten
-1
 Der Regierungsrat erlässt die notwendigen Verfahrensvorschriften sowie die Richtlinien für die Festlegung und Anpassung der Löhne.
 2
 Er legt die zuständigen Stellen für die Festlegung der individuellen Löhne fest.
+1
 
 3. Steuerung der Lohnentwicklung
 § 11
@@ -300,9 +300,8 @@ Der Regierungsrat regelt Voraussetzungen, Höhe und nähere Ausgestaltung dieses
 Beitrags.
 § 17
 Ortszulagen
-Die Ausrichtung von Ortszulagen oder anderer Zulagen der Gemeinden und Gemeindeverbände an ihre Lehrpersonen ist nicht gestattet.
 1
-
+Die Ausrichtung von Ortszulagen oder anderer Zulagen der Gemeinden und Gemeindeverbände an ihre Lehrpersonen ist nicht gestattet.
 § 18 *
 
 …
@@ -404,6 +403,7 @@ den entsprechenden Bestimmungen der Personalvorsorgeeinrichtung, bei der die
 verstorbene Person vor ihrem Ableben versichert war. *
 § 25
 Lohnzahlung bei Freistellung
+1
 Das Departement Bildung, Kultur und Sport kann bei einer Freistellung einer
 Lehrperson durch die Anstellungsbehörde wegen eines hängigen Strafverfahrens,
 das den Schulbetrieb aufgrund der Art oder Schwere des angezeigten Vergehens
@@ -412,7 +412,6 @@ ganz einstellen.
 2
 Im Falle einer Einstellung des Strafverfahrens oder eines rechtskräftigen Freispruchs erfolgt eine entsprechende Nachzahlung, verzinst zu dem gemäss Verordnung über Skonto, Vergütungs- und Verzugszinsen (Zinsverordnung) vom
 22. November 2000 1) geltenden Verzugszinssatz.
-1
 
 1)
 
@@ -454,10 +453,11 @@ Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine bestri
 Zehntel, insgesamt jedoch nicht mehr Lohn als für eine Arbeitswoche zurückbehalten werden. Vorbehalten bleiben Lohneinstellungen oder -kürzungen bei Freistellungen im Sinne von § 25 dieses Dekrets.
 § 29
 Versicherungen
-1
 Der Kanton versichert alle durch ihn entlöhnten Lehrpersonen gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der Aargauischen Pensionskasse APK, soweit deren Regelungen es zulassen. Der Regierungsrat kann Ausnahmen von der Versicherungspflicht in Absprache mit der APK vorsehen.
 2
 Der Kanton versichert alle durch ihn entlöhnten Lehrpersonen gegen die Unfallfolgen. Die Lehrpersonen bilden eine Einheit im Sinne von Art. 75 Abs. 2 des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 1).
+1
+
 1)
 
 SR 832.20
@@ -493,16 +493,17 @@ vom 25. September 2000 2) als sinngemäss anwendbar erklären. *
 
 8. Stellvertretungen
 § 32
-Interne Stellvertretungen von kurzer Dauer
-Jede Lehrperson ist verpflichtet, an ihrer Schule im Rahmen des Berufsauftrags
-und im Sinne einer Sofortmassnahme zur Aufrechterhaltung des Schulbetriebs vorübergehend eine weitere Abteilung zu übernehmen oder zusätzliche Unterrichtslektionen zu erteilen.
-2
-Die Schulleitung sorgt für den entsprechenden teaminternen Ausgleich. Fällt eine
-Lehrperson voraussichtlich länger als eine Woche aus, ist eine externe Stellvertretung einzusetzen.
-3
-Interne Stellvertretungen gemäss Absatz 1 begründen keinen Anspruch auf eine
-spezielle Lohnzulage.
+Stellvertretungen *
 1
+Jede Lehrperson ist verpflichtet, an ihrer Schule im Rahmen des Berufsauftrags
+und im Sinne einer Sofortmassnahme zur Aufrechterhaltung des Schulbetriebs am
+laufenden Schultag eine weitere Abteilung zu übernehmen oder zusätzliche Unterrichtslektionen zu erteilen. *
+2
+Bei im Voraus planbaren Absenzen darf ab dem ersten Tag, bei nicht planbaren
+Absenzen ab dem zweiten Tag eine bezahlte Stellvertretung eingesetzt werden. *
+3
+Stellvertretungen gemäss Absatz 1 begründen keinen Anspruch auf eine spezielle
+Lohnzulage. *
 
 1)
 2)
@@ -564,12 +565,13 @@ Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 2005 in Kraft.
 § 39
 Aufhebung geltenden Rechts
-1
 Mit dem Inkrafttreten dieses Dekrets werden das Dekret über das Dienstverhältnis
 und die Besoldung der Lehrer an den öffentlichen Schulen (Lehrerbesoldungsdekret
 I) vom 24. November 1971 1) und das Dekret über das Dienstverhältnis und die Besoldung der Fachlehrer, Lehrbeauftragten und Stellvertreter, die Entschädigung für
 die Schulämter, den freiwilligen Schulsport und die Überstunden an öffentlichen
 Schulen (Lehrerbesoldungsdekret II) vom 5. November 1991 2) aufgehoben.
+1
+
 § 40
 Änderung bisherigen Rechts
 Das Dekret über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 3) wird wie folgt geändert:
@@ -595,6 +597,7 @@ Text im betreffenden Erlass eingefügt.
 1)
 
 2)
+
 3)
 4)
 5)
@@ -673,6 +676,16 @@ vor dem Inkrafttreten der neuen Schulstruktur 6/3 während mindestens fünf Jahr
 ununterbrochen an der Oberstufe unterrichtet haben.
 3
 Der Besitzstand wird auch auf spätere Erhöhungen im Beschäftigungsgrad gewährt.
+§ 41d * Überführung Löhne Kindergartenlehrpersonen
+1
+Die Anpassung der Lohneinstufung der Kindergartenlehrpersonen gemäss Einreihungsplan von Lohnstufe 2 auf Lohnstufe 5 (Anhang II A) wird in folgenden drei
+Schritten vollzogen:
+a)
+per 1. Januar 2016 auf Lohnstufe 3,
+b)
+per 1. Januar 2017 auf Lohnstufe 4,
+c)
+per 1. Januar 2018 auf Lohnstufe 5.
 § 42
 Ausdehnung des Geltungsbereichs GAL
 1
@@ -1022,6 +1035,12 @@ Beschluss
 08.11.2011
 25.11.2014
 25.11.2014
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
 
 16
 
@@ -1033,6 +1052,12 @@ Inkrafttreten
 01.08.2013
 01.08.2015
 01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 41c
@@ -1042,6 +1067,12 @@ Anhang II A
 Anhang III
 § 9 Abs. 3
 § 9 Abs. 4
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
+§ 41d
+Anhang II A
 
 Änderung
 eingefügt
@@ -1051,6 +1082,12 @@ Inhalt geändert
 Inhalt geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/1-6
@@ -1060,6 +1097,12 @@ AGS 2013/1-6
 AGS 2013/1-6
 AGS 2014/6-21
 AGS 2014/6-21
+AGS 2015/6-15
+AGS 2015/6-15
+AGS 2015/6-15
+AGS 2015/6-15
+AGS 2015/6-15
+AGS 2015/6-15
 
 411.210
 
@@ -1072,9 +1115,9 @@ Element
 § 5 Abs. 2bis
 § 6 Abs. 1
 § 6 Abs. 2
-§ 6 Abs. 2, Tabelle,
-"Praxis- bzw. Altersjahr"
 § 6 Abs. 2, Tabelle, "I" /
+"Praxis- bzw. Altersjahr"
+§ 6 Abs. 2, Tabelle,
 "Praxis- bzw. Altersjahr"
 § 6 Abs. 2, Tabelle, "II" /
 "Praxis- bzw. Altersjahr"
@@ -1112,6 +1155,10 @@ Element
 § 28 Abs. 1
 § 31 Abs. 2
 § 31 Abs. 2
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 2
+§ 32 Abs. 3
 § 37
 § 41
 § 41
@@ -1121,10 +1168,6 @@ Element
 § 41b
 § 41b
 § 41c
-§ 42 Abs. 2
-Anhang I
-Anhang I
-Anhang II A
 
 Beschluss
 03.05.2011
@@ -1154,7 +1197,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
-umbenannt
+geändert
 
 AGS Fundstelle
 AGS 2011/3-24
@@ -1170,7 +1213,7 @@ AGS 2011/3-24
 
 01.08.2011
 
-geändert
+umbenannt
 
 AGS 2011/3-24
 
@@ -1228,6 +1271,10 @@ AGS 2011/3-24
 23.09.2008
 03.05.2011
 08.11.2011
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
 23.02.2005
 22.11.2005
 03.05.2011
@@ -1237,10 +1284,6 @@ AGS 2011/3-24
 22.11.2005
 03.05.2011
 08.11.2011
-08.11.2011
-03.05.2011
-08.11.2011
-03.05.2011
 
 01.08.2011
 01.08.2011
@@ -1272,6 +1315,10 @@ AGS 2011/3-24
 01.07.2009
 01.08.2011
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2006
 01.01.2006
 01.08.2011
@@ -1281,10 +1328,6 @@ AGS 2011/3-24
 01.01.2006
 01.08.2011
 01.08.2013
-01.08.2013
-01.08.2011
-01.08.2013
-01.08.2011
 
 geändert
 eingefügt
@@ -1316,6 +1359,10 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 Titel geändert
@@ -1325,10 +1372,6 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 AGS 2011/3-24
 AGS 2011/3-24
@@ -1360,6 +1403,10 @@ AGS 2006 S. 250
 AGS 2008 S. 495
 AGS 2011/3-24
 AGS 2013/1-6
+AGS 2015/6-15
+AGS 2015/6-15
+AGS 2015/6-15
+AGS 2015/6-15
 AGS 2005 S. 586
 AGS 2005 S. 719
 AGS 2011/3-24
@@ -1369,26 +1416,40 @@ AGS 2011/3-24
 AGS 2005 S. 719
 AGS 2011/3-24
 AGS 2013/1-6
-AGS 2013/1-6
-AGS 2011/3-24
-AGS 2013/1-6
-AGS 2011/3-24
 
 17
 
 411.210
 Element
+§ 41d
+§ 42 Abs. 2
+Anhang I
+Anhang I
+Anhang II A
+Anhang II A
 Anhang II A
 Anhang II B
 Anhang II C
 
 Beschluss
+15.09.2015
 08.11.2011
+03.05.2011
+08.11.2011
+03.05.2011
+08.11.2011
+15.09.2015
 03.05.2011
 03.05.2011
 
 Inkrafttreten
+01.01.2016
 01.08.2013
+01.08.2011
+01.08.2013
+01.08.2011
+01.08.2013
+01.01.2016
 01.08.2011
 01.08.2011
 
@@ -1407,6 +1468,12 @@ Anhang IV
 18
 
 Änderung
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt
@@ -1416,7 +1483,13 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2015/6-15
 AGS 2013/1-6
+AGS 2011/3-24
+AGS 2013/1-6
+AGS 2011/3-24
+AGS 2013/1-6
+AGS 2015/6-15
 AGS 2011/3-24
 AGS 2011/3-24
 AGS 2011/3-24
@@ -1521,7 +1594,7 @@ AGS 2013/1-6
 1
 
 411.210
-Anhang II A * (Stand 1. August 2013) **
+Anhang II A * (Stand 1. Januar 2016)
 Einreihungsplan
 Die Einreihung der Lehrpersonen in Lohnstufen erfolgt gemäss nachstehendem
 Einreihungsplan:
@@ -1537,9 +1610,9 @@ Externe Fachperson I
 
 2
 
-Kindergarten
+Kindergarten 3)
 
-2
+5
 
 Primarstufe / Einschulungsklasse
 
@@ -1570,9 +1643,7 @@ Sekundarstufe I
 
 10
 
-Schulstufenübergreifender Fachunterricht
-
-1)
+Schulstufenübergreifender Fachunterricht 1)
 
 10-16
 
@@ -1613,12 +1684,15 @@ entscheidet innerhalb dieses Spektrums aufgrund der in Anhang II B festgelegten 
 Die Schulpflegen und Kreisschulpflegen entscheiden innerhalb dieses Spektrums aufgrund
 der in Anhang II C festgelegten Kriterien über die Einreihung im Einzelfall.
 
+3)
+
+Übergangsrecht: Die Kindergarten-Lehrpersonen sind im Jahr 2016 in Lohnstufe 3 und im
+Jahr 2017 in Lohnstufe 4 eingereiht.
+
 *
 
 Anhang II A zum Dekret über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen,
 LDLP) vom 24. August 2004 (SAR 411.210)
-**
-AGS 2013/1-6
 
 1
 
