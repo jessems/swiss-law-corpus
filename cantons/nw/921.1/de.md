@@ -3,230 +3,141 @@ jurisdiction: "NW"
 number: "921.1"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63039/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/921.1/versions/668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11988"
-format: "pdf"
+format: "lexwork"
 ---
 
-921.1 Gesetz über die öffentlichen Ruhetage (Ruhetagsgesetz)
-vom 1. Juni 2005 1
+921.1
+
+Gesetz<br>über die öffentlichen Ruhetage \*
+
+(Ruhetagsgesetz, RTG)
+
+vom 01.06.2005 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
+
 gestützt auf Art. 60 der Kantonsverfassung,
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Dieses Gesetz will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung sowie gemeinsame religiöse, soziale,
-kulturelle und sportliche Betätigung ermöglichen.
-Art. 2
+<sup>1</sup> Dieses Gesetz will den Menschen an öffentlichen Ruhetagen Ruhe und Erholung sowie gemeinsame religiöse, soziale, kulturelle und sportliche Betätigung ermöglichen.
 
-Öffentliche Ruhetage
+###### Art. 2 Öffentliche Ruhetage
 
-1 Öffentliche Ruhetage sind:
+<sup>1</sup> Öffentliche Ruhetage sind:
 
-1.
+- 1. die Sonntage;
+- 2. die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag und Weihnachtstag;
+- 3. die Feiertage: Neujahr, Josefstag (19. März), Auffahrt, Fronleichnam, Bundesfeiertag (1. August), Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember);
+- 4. die von den politischen Gemeinden in einem Reglement bezeichneten weiteren Feiertage.
 
-die Sonntage;
+<sup>2</sup> Neujahr, Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt, Allerheiligen, Maria Empfängnis und Weihnachtstag sind im Sinne des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz)[^1] den Sonntagen gleichgestellt.
 
-2.
+###### Art. 3 Sonntags- und Feiertagsruhe
 
-die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Bettag und Weihnachtstag;
+<sup>1</sup> An öffentlichen Ruhetagen sind Tätigkeiten und Veranstaltungen untersagt, welche die dem Sonn- oder Feiertag angemessene Ruhe und Würde ernstlich stören.
 
-3.
+<sup>2</sup> Ausgenommen sind:
 
-die Feiertage: Neujahr, Josefstag (19. März), Auffahrt, Fronleichnam, Bundesfeiertag (1. August), Maria
-Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember);
+- 1. Tätigkeiten in Betrieben, die gemäss Verordnung 2 zum Arbeitsgesetz[^2] vom Verbot der Sonntagsarbeit ausgenommen sind, oder für die eine Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
+- 2. die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder zumutbar ist;
+- 3. Hilfeleistungen und Arbeiten bei Naturereignissen, Bränden, Pannen, Unfällen und ähnlichen Vorkommnissen;
+- 4. unaufschiebbare Arbeiten in Gärtnereien und Landwirtschaftsbetrieben sowie in der Tierhaltung;
+- 5. unaufschiebbare Warentransporte sowie Wartungs- und Reparaturarbeiten;
+- 6. Märkte und Umzüge;
+- 7. Schiessübungen in unterirdischen Anlagen und Schiesswettkämpfe;
+- 8. öffentliche Dienste.
 
-4.
+<sup>3</sup> Das zuständige Amt kann aus wichtigen Gründen weitere Ausnahmen bewilligen.
 
-die von den politischen Gemeinden in einem Reglement bezeichneten weiteren Feiertage.
-2 Neujahr, Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt, Allerheiligen, Maria Empfängnis und Weihnachtstag
+<sup>4</sup> Bei erlaubten Tätigkeiten und Veranstaltungen ist die Störung der öffentlichen Ruhe auf das unumgängliche Mindestmass zu beschränken und jede Störung der öffentlichen Gottesdienste zu vermeiden.
 
-sind im Sinne des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) 2 den Sonntagen
-gleichgestellt.
-Art. 3
+###### Art. 4 Ruhe an hohen Feiertagen
 
-Sonntags- und Feiertagsruhe
+<sup>1</sup> An den hohen Feiertagen sind Veranstaltungen nicht religiöser Natur sowie organisierte sportliche Übungen und Wettkämpfe untersagt.
 
-1 An öffentlichen Ruhetagen sind Tätigkeiten und Veranstaltungen untersagt, welche die dem Sonn- oder Feiertag
-angemessene Ruhe und Würde ernstlich stören.
-2 Ausgenommen sind:
+<sup>2</sup> Der Gemeinderat kann ausnahmsweise kulturelle Veranstaltungen bewilligen, die dem Sinn des Tages angepasst sind.
 
-1.
+###### Art. 5 Verkaufsgeschäfte 1. Grundsatz
 
-Tätigkeiten in Betrieben, die gemäss Verordnung 2 zum Arbeitsgesetz 3 vom Verbot der Sonntagsarbeit
-ausgenommen sind, oder für die eine Bewilligung von Sonntagsarbeit nach dem Arbeitsgesetz vorliegt;
+<sup>1</sup> Verkaufsgeschäfte sind an öffentlichen Ruhetagen geschlossen zu halten.
 
-2.
+<sup>2</sup> Ausgenommen sind:
 
-die durch die täglichen Bedürfnisse bedingten Arbeiten und Verrichtungen, deren Unterlassung nicht möglich oder
-zumutbar ist;
+- 1. Bäckereien, Konditoreien und Lebensmittelgeschäfte mit einer Verkaufsfläche von höchstens 200 m²;
+- 2. Apotheken für den Notfalldienst;
+- 3. Tankstellen;
+- 4. Betriebe für Reisende gemäss Art. 26 der Verordnung 2 zum Arbeitsgesetz[^3] mit einer Verkaufsfläche von höchstens 200 m² und einem Warenangebot, das überwiegend auf die spezifischen Bedürfnisse der Reisenden ausgerichtet ist;
+- 5. Kioske sowie ähnliche Verkaufsstände in Spitälern, Heimen, Theatern, Kinos und dergleichen;
+- 6. Blumengeschäfte;
+- 7. temporäre Ausstellungen wie insbesondere Berufsschauen oder Gewerbeausstellungen mit Verkauf der ausgestellten Waren;
+- 8. Verkauf von Esswaren, Getränken, Spielwaren, Festartikeln, Souvenirs und dergleichen im Zusammenhang mit Fest-, Kultur- und Sportanlässen sowie ähnlichen Veranstaltungen auf den Plätzen und in den Räumlichkeiten, wo die Veranstaltungen stattfinden.
 
-3.
+<sup>3</sup> Von der Schliessungspflicht ausgenommene Verkaufsgeschäfte, die direkt oder indirekt miteinander verbunden sind, dürfen zusammen eine Verkaufsfläche von höchstens 200 m² haben.
 
-Hilfeleistungen und Arbeiten bei Naturereignissen, Bränden, Pannen, Unfällen und ähnlichen Vorkommnissen;
+<sup>4</sup> Die zulässige Verkaufsfläche bestimmt sich nach der Nettofläche des Verkaufsgeschäfts.
 
-4.
+###### Art. 6 2. Offenhalten mit Bewilligung
 
-unaufschiebbare Arbeiten in Gärtnereien und Landwirtschaftsbetrieben sowie in der Tierhaltung;
+<sup>1</sup> Das zuständige Amt kann in Orten mit bedeutendem Fremdenverkehr während der Saison das Offenhalten von Geschäftslokalen an öffentlichen Ruhetagen bewilligen. Vor der Erteilung ist der zuständige Gemeinderat anzuhören.
 
-5.
+<sup>2</sup> Andere Verkaufsgeschäfte dürfen mit Bewilligung des zuständigen Amtes je Kalenderjahr an zwei öffentlichen Ruhetagen mit Ausnahme der hohen Feiertage offen gehalten werden.
 
-unaufschiebbare Warentransporte sowie Wartungs- und Reparaturarbeiten;
+<sup>3</sup> Die Geschäfte dürfen von 8.00 Uhr bis 18.00 Uhr geöffnet sein.
 
-6.
+###### Art. 7 Vollzug
 
-Märkte und Umzüge;
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-7.
+<sup>2</sup> Das zuständige Amt trifft alle Massnahmen und Entscheide, die nicht einer anderen Instanz übertragen sind.
 
-Schiessübungen in unterirdischen Anlagen und Schiesswettkämpfe;
+###### Art. 8 \* …
 
-8.
+###### Art. 9 Strafbestimmung
 
-öffentliche Dienste.
-3 Das zuständige Amt kann aus wichtigen Gründen weitere Ausnahmen bewilligen.
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und Verfügungen werden mit Busse bestraft. \*
 
-4 Bei erlaubten Tätigkeiten und Veranstaltungen ist die Störung der öffentlichen Ruhe auf das unumgängliche
-Mindestmass zu beschränken und jede Störung der öffentlichen Gottesdienste zu vermeiden.
+###### Art. 10 Aufhebung bisherigen Rechts
 
-Art. 4
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-Ruhe an hohen Feiertagen
+- 1. das Gesetz vom 27. April 1980 über die öffentlichen Ruhetage (Ruhetagsgesetz)[^4];
+- 2. die Vollziehungsverordnung vom 11. Juli 1980 zum Gesetz über die öffentlichen Ruhetage (Ruhetagsverordnung)[^5].
 
-1 An den hohen Feiertagen sind Veranstaltungen nicht religiöser Natur sowie organisierte sportliche Übungen und
-Wettkämpfe untersagt.
-2 Der Gemeinderat kann ausnahmsweise kulturelle Veranstaltungen bewilligen, die dem Sinn des Tages angepasst
-sind.
+###### Art. 11 Inkrafttreten
 
-Art. 5
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Verkaufsgeschäfte
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^6] fest.
 
-1. Grundsatz
-1 Verkaufsgeschäfte sind an öffentlichen Ruhetagen geschlossen zu halten.
-2 Ausgenommen sind:
+A 2005, 844, 1258
 
-1.
+# Änderungstabelle - Nach Beschluss
 
-Bäckereien, Konditoreien und Lebensmittelgeschäfte mit einer Verkaufsfläche von höchstens 200 m2;
-
-2.
-
-Apotheken für den Notfalldienst;
-
-3.
-
-Tankstellen;
-
-4.
-
-Betriebe für Reisende gemäss Art. 26 der Verordnung 2 zum Arbeitsgesetz 3 mit einer Verkaufsfläche von
-höchstens 200 m2 und einem Warenangebot, das überwiegend auf die spezifischen Bedürfnisse der Reisenden
-ausgerichtet ist;
-
-5.
-
-Kioske sowie ähnliche Verkaufsstände in Spitälern, Heimen, Theatern, Kinos und dergleichen;
-
-6.
-
-Blumengeschäfte;
-
-7.
-
-temporäre Ausstellungen wie insbesondere Berufsschauen oder Gewerbeausstellungen mit Verkauf der
-ausgestellten Waren;
-
-8.
-
-Verkauf von Esswaren, Getränken, Spielwaren, Festartikeln, Souvenirs und dergleichen im Zusammenhang mit
-Fest-, Kultur- und Sportanlässen sowie ähnlichen Veranstaltungen auf den Plätzen und in den Räumlichkeiten, wo
-die Veranstaltungen stattfinden.
-
-3 Von der Schliessungspflicht ausgenommene Verkaufsgeschäfte, die direkt oder indirekt miteinander verbunden sind,
-dürfen zusammen eine Verkaufsfläche von höchstens 200 m2 haben.
-4 Die zulässige Verkaufsfläche bestimmt sich nach der Nettofläche des Verkaufsgeschäfts.
-
-Art. 6
-
-2. Offenhalten mit Bewilligung
-
-1 Das zuständige Amt kann in Orten mit bedeutendem Fremdenverkehr während der Saison das Offenhalten von
-Geschäftslokalen an öffentlichen Ruhetagen bewilligen. Vor der Erteilung ist der zuständige Gemeinderat anzuhören.
-2 Andere Verkaufsgeschäfte dürfen mit Bewilligung des zuständigen Amtes je Kalenderjahr an zwei öffentlichen
-Ruhetagen mit Ausnahme der hohen Feiertage offen gehalten werden.
-3 Die Geschäfte dürfen von 8.00 Uhr bis 18.00 Uhr geöffnet sein.
-
-Art. 7
-
-Vollzug
-
-1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-2 Das zuständige Amt trifft alle Massnahmen und Entscheide, die nicht einer anderen Instanz übertragen sind.
-
-Art. 8
-
-Beschwerde
-
-1 Verfügungen des zuständigen Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der
-zuständigen Direktion angefochten werden.
-2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung
-mit Beschwerde beim Regierungsrat angefochten werden.
-3 Beschwerdeentscheide der Direktion sowie Verfügungen und Beschwerdeentscheide des Regierungsrates können
-binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-
-Art. 9
-
-Strafbestimmung
-
-Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und Verfügungen
-werden mit Busse 6 bestraft.
-Art. 10
-
-Aufhebung bisherigen Rechts
-
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1.
-
-das Gesetz vom 27. April 1980 über die öffentlichen Ruhetage (Ruhetagsgesetz) 4 ;
-
-2.
-
-die Vollziehungsverordnung vom 11. Juli 1980 zum Gesetz über die öffentlichen Ruhetage (Ruhetagsverordnung)
-
-5.
-
-Art. 11
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-
-Endnoten
-1
-
-A 2005, 844, 1258: Datum des Inkrafttretens: 1. September 2005
-
-2
-
-SR 822.11 (Art. 20a)
-
-3
-
-SR 822.112
-
-4
-
-A 1980, 751
-
-5
-
-A 1980, 1095, 1329
-
-6
-
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.06.2005 | 01.09.2005 | Erlass | Erstfassung | A 2005, 844, 1258 |
+| 25.10.2006 | 01.01.2007 | Art. 9 Abs. 1 | geändert | A 2006, 1705, A 2007, 5 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 8 | aufgehoben | A 2015, 881, 1338 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.06.2005 | 01.09.2005 | Erstfassung | A 2005, 844, 1258 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 8 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 9 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
+
+[^1]: SR 822.11 (Art. 20a)
+[^2]: SR 822.112
+[^3]: SR 822.112
+[^4]: A 1980, 751
+[^5]: A 1980, 1095, 1329
+[^6]: Datum des Inkrafttretens: 1. September 2005
