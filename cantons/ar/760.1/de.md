@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "760.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2014-05-28"
-source: "https://www.lexfind.ch/tolv/7125/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1973"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Förderung des öffentlichen Verkehrs
-vom 28. April 1991 (Stand 28. Mai 2014)
+vom 28. April 1991 (Stand 1. Januar 2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 gestützt auf das Eisenbahngesetz vom 20. Dezember 19571), das Bundesgesetz vom 4. Oktober 1985 über den Transport im öffentlichen Verkehr2) sowie Art. 30 Ziff. 1 der Kantonsverfassung vom 26. April 19083),
@@ -331,12 +331,12 @@ Art. 19
 
 Ausserrhodische Gesetzessammlung
 
-Departement Volks- und Landwirtschaft
+Departement Bau und Volkswirtschaft *
 
 1
 
-Das Departement Volks- und Landwirtschaft bereitet die Vorlagen, Vereinbarungen und Beschlüsse des Regierungsrates vor, vollzieht sie und nimmt
-die nötigen Kontrollen vor.
+Das Departement Bau und Volkswirtschaft bereitet die Vorlagen, Vereinbarungen und Beschlüsse des Regierungsrates vor, vollzieht sie und nimmt die
+nötigen Kontrollen vor. *
 Art. 20
 
 Verkehrskommission
@@ -360,10 +360,9 @@ Vertreter der Verkehrsunternehmen.
 
 3
 
-Die Verkehrskommission berät das Departement Volks- und Landwirtschaft; sie erarbeitet das kantonale Leitbild zur Förderung des öffentlichen
-Verkehrs, nimmt zu Begehren um Änderungen des Angebots und anderen
-wesentlichen Neuerungen zuhanden der entscheidenden Behörde Stellung
-und koordiniert die Förderungsmassnahmen im Sinne von Art. 4.
+Die Verkehrskommission berät das Departement Bau und Volkswirtschaft;
+sie erarbeitet das kantonale Leitbild zur Förderung des öffentlichen Verkehrs, nimmt zu Begehren um Änderungen des Angebots und anderen wesentlichen Neuerungen zuhanden der entscheidenden Behörde Stellung und
+koordiniert die Förderungsmassnahmen im Sinne von Art. 4. *
 4
 
 Die Verkehrskommission kann Experten beiziehen.
@@ -421,6 +420,9 @@ Beschluss
 24.03.2014
 24.03.2014
 24.03.2014
+11.05.2015
+11.05.2015
+11.05.2015
 
 8
 
@@ -428,14 +430,23 @@ Inkrafttreten
 28.05.2014
 28.05.2014
 28.05.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 15 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 3
+Art. 19
+Art. 19 Abs. 1
+Art. 20 Abs. 3
 
 Änderung
 geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -443,6 +454,9 @@ Lf. Nr. / Abl.
 1269 / 2013, S. 1076
 1269 / 2013, S. 1076
 1269 / 2013, S. 1076
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -453,19 +467,31 @@ Element
 Art. 15 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 3
+Art. 19
+Art. 19 Abs. 1
+Art. 20 Abs. 3
 
 Beschluss
 24.03.2014
 24.03.2014
 24.03.2014
+11.05.2015
+11.05.2015
+11.05.2015
 
 Inkrafttreten
 28.05.2014
 28.05.2014
 28.05.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -473,5 +499,8 @@ Lf. Nr. / Abl.
 1269 / 2013, S. 1076
 1269 / 2013, S. 1076
 1269 / 2013, S. 1076
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 9
