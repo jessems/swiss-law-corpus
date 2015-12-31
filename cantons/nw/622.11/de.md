@@ -3,578 +3,342 @@ jurisdiction: "NW"
 number: "622.11"
 title: "Vollziehungsverordnung zum Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/65138/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/622.11/versions/815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12599"
-format: "pdf"
+format: "lexwork"
 ---
 
-622.11 Vollziehungsverordnung zum Gesetz über den Bau und Unterhalt der Strassen
-(Strassenverordnung, StrV 12 )
-vom 09. Juli 1966 1
+622.11
+
+Vollziehungsverordnung<br>zum Gesetz über den Bau und Unterhalt der Strassen \*
+
+(Strassenverordnung, StrV)
+
+vom 09.07.1966 (Stand 01.01.2016)
+
 Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Anwendung von Art. 82 des Gesetzes vom 24. April 1966 über den Bau
-und Unterhalt der Strassen (Strassengesetz) 2 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Anwendung von Art. 82 des Gesetzes vom 24. April 1966 über den Bau und Unterhalt der Strassen (Strassengesetz)[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-§ 1
+###### § 1 Umgrenzung der Strassen
 
-Umgrenzung der Strassen
+<sup>1</sup> Zu den Strassen im Sinne von Art. 3 des Strassengesetzes[^2] gehören insbesondere je nach ihrer Ausbauform und entsprechend den Erfordernissen:
 
-Zu den Strassen im Sinne von Art. 3 des Strassengesetzes 2 gehören insbesondere je nach ihrer Ausbauform und
-entsprechend den Erfordernissen:
-1.
+- 1. der Strassenkörper;
+- 2. Kunstbauten einschliesslich Über- und Unterführungsbauwerke;
+- 3. Anschlüsse;
+- 4. Erschliessungswege, Rastplätze und Parkplätze;
+- 5. Trottoirs, Fahrradstreifen und Abstellstreifen;
+- 6. Entwässerungsanlagen;
+- 7. Verkehrseinrichtungen, wie Signale, Markierungen, Signalanlagen, Verkehrsinseln, Mittelstreifen, Haltestellen, Beleuchtungsanlagen, Abschrankungen, Blendschutzeinrichtungen, Fernmeldeanlagen und automatische Verkehrszähler;
+- 8. Bepflanzungen;
+- 9. Einrichtungen für den Betrieb und Unterhalt der Strassen, wie Ventilations- und Sicherheitseinrichtungen in Tunnels, Werkhöfen und Materialdepots;
+- 10. Böschungen, deren Bewirtschaftung dem Anstösser nicht zugemutet werden kann;
+- 11. Einrichtungen gegen Schneeverwehungen, Lawinen- und Steinschlagverbauungen.
 
-der Strassenkörper;
+###### § 2 Bestimmung der Innerortsstrecken 1. Grundsatz
 
-2.
+<sup>1</sup> Die Ortschaftstafeln sind unter Berücksichtigung der Erfordernisse des Strassenverkehrs am Rande des besiedelten Gemeindegebietes anzubringen.
 
-Kunstbauten einschliesslich Über- und Unterführungsbauwerke;
+###### § 3 \* 2. Zuständigkeit
 
-3.
+<sup>1</sup> Die Innerortsstrecken von Kantonsstrassen werden auf Antrag der Justiz- und Sicherheitsdirektion durch den Regierungsrat bestimmt.
 
-Anschlüsse;
+<sup>2</sup> Vor der Beschlussfassung hat die Justiz- und Sicherheitsdirektion unter Ansetzung einer angemessenen Frist die Vernehmlassungen der zuständigen Direktion und der betroffenen Gemeinde einzuholen.
 
-4.
+###### § 4 Strassenverzeichnis 1. Inhalt
 
-Erschliessungswege, Rastplätze und Parkplätze;
+<sup>1</sup> Das Strassenverzeichnis nennt:
 
-5.
+- 1. die Art der Strasse gemäss Art. 4 Abs. 2 und Art. 11 des Strassengesetzes[^3];
+- 2. die Länge und normale Breite sowie den Anfangs- und Endpunkt der Strasse;
+- 3. die Grundbuch- und Parzellennummern, soweit diese für Strassen besonders ausgeschieden sind.
 
-Trottoirs, Fahrradstreifen und Abstellstreifen;
+###### § 5 2. Zuständigkeit
 
-6.
+<sup>1</sup> Die Führung und Veröffentlichung der Strassenverzeichnisse obliegt:
 
-Entwässerungsanlagen;
+- 1. für Nationalstrassen und Kantonsstrassen der zuständigen Direktion[^4];
+- 2. für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen dem Gemeinderat.
 
-7.
+<sup>2</sup> Der Gemeinderat bestimmt die Strassennamen und die Hausnummern, soweit er dies als notwendig erachtet.
 
-Verkehrseinrichtungen, wie Signale, Markierungen, Signalanlagen, Verkehrsinseln, Mittelstreifen, Haltestellen,
-Beleuchtungsanlagen, Abschrankungen, Blendschutzeinrichtungen, Fernmeldeanlagen und automatische
-Verkehrszähler;
+###### § 6 3. Nachführung
 
-8.
+<sup>1</sup> Die Strassenverzeichnisse sind laufend nachzuführen.
 
-Bepflanzungen;
+<sup>2</sup> Die Veröffentlichung der Nachträge erfolgt gemeinsam für Kanton und Gemeinden jeweils für ein ganzes Kalenderjahr zu Beginn des folgenden Jahres.
 
-9.
+###### § 7 Eintragung öffentlicher Strassen privater Eigentümer im Grundbuch
 
-Einrichtungen für den Betrieb und Unterhalt der Strassen, wie Ventilations- und Sicherheitseinrichtungen in
-Tunnels, Werkhöfen und Materialdepots;
+<sup>1</sup> Die öffentlichen Strassen privater Eigentümer sind nach erfolgter Veröffentlichung des Strassenverzeichnisses auf den belasteten Grundstücken als Gemeindedienstbarkeit einzutragen.
 
-10.
+<sup>2</sup> Die Eintragung im Grundbuch erfolgt auf Anmeldung durch den Gemeinderat und ist gebührenfrei.
 
-Böschungen, deren Bewirtschaftung dem Anstösser nicht zugemutet werden kann;
+###### § 8 Eigentumsverhältnisse am Boden von Kreuzungen
 
-11.
+<sup>1</sup> Die Eigentumsverhältnisse am Boden von Strassenkreuzungen oder von Kreuzungen einer Strasse mit einem andern Verkehrsträger sind durch Vertrag zu regeln.
 
-Einrichtungen gegen Schneeverwehungen, Lawinen- und Steinschlagverbauungen.
+# 2 Planung und Ausführungsprojekte
 
-§ 2
+###### § 9 Planung
 
-Bestimmung der Innerortsstrecken
-1. Grundsatz
+<sup>1</sup> Die Planung findet ihren Ausdruck in generellen Projekten.
 
-Die Ortschaftstafeln sind unter Berücksichtigung der Erfordernisse des Strassenverkehrs am Rande des besiedelten
-Gemeindegebietes anzubringen.
-§ 3
+<sup>2</sup> Diese umfassen in der Regel:
 
-2. Zuständigkeit 10
+- 1. Situationsplan im Massstab 1:5'000;
+- 2. Längenprofil im Massstab 1:5'000 / 500;
+- 3. Regelquerschnitt;
+- 4. technischen Bericht;
+- 5. Kostenschätzung.
 
-1 Die Innerortsstrecken von Kantonsstrassen werden auf Antrag der Justiz- und Sicherheitsdirektion durch den
-Regierungsrat bestimmt.
-2 Vor der Beschlussfassung hat die Justiz- und Sicherheitsdirektion unter Ansetzung einer angemessenen Frist die
-Vernehmlassungen der zuständigen Direktion und der betroffenen Gemeinde einzuholen.
+###### § 10 Ausarbeitung von Ausführungsprojekten durch Private
 
-§ 4
+<sup>1</sup> Die Ausarbeitung von Ausführungsprojekten für öffentliche Strassen privater Eigentümer und Privatstrassen ist durch den Träger der Strassenbaulast im Einvernehmen mit dem Gemeinderat durchzuführen.
 
-Strassenverzeichnis
-1. Inhalt
+<sup>2</sup> Der Gemeinderat kann über die Gestaltung der Pläne und die bei ihm zur Genehmigung einzureichenden Projektunterlagen verbindliche Weisungen erteilen.
 
-Das Strassenverzeichnis nennt:
-1.
+###### § 11 \* Einwendungen gegen Ausführungsprojekte
 
-die Art der Strasse gemäss Art. 4 Abs. 2 und Art. 11 des Strassengesetzes 2 ;
+<sup>1</sup> Einwendungen gegen Ausführungsprojekte oder Baulinien sind im Doppel für Kantonsstrassen beim Regierungsrat und für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen beim Gemeinderat einzureichen; sie müssen eine Begründung enthalten.
 
-2.
+###### § 11<sup>bis</sup> \* Grundbuchanmerkung
 
-die Länge und normale Breite sowie den Anfangs- und Endpunkt der Strasse;
+<sup>1</sup> Der Regierungsrat kann die endgültig festgelegten Baulinien für Kantonsstrassen, der Gemeinderat die endgültig festgelegten Baulinien für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen im Grundbuch der betroffenen Liegenschaften anmerken lassen.
 
-3.
+###### § 12 \* …
 
-die Grundbuch- und Parzellennummern, soweit diese für Strassen besonders ausgeschieden sind.
+###### § 13 Ausbauvorschriften für Nebenanlagen
 
-§ 5
+<sup>1</sup> Für den motorisierten Strassenbenützer bestimmte Verkaufsstellen dürfen durch die zuständige Behörde nur bewilligt werden, wenn die baulichen Anlagen sowie die Ein- und Ausfahrten den technischen Ausbauvorschriften der Vereinigung Schweizerischer Strassenfachmänner (VSS Normalien) entsprechen.
 
-2. Zuständigkeit
+<sup>2</sup> In die Bewilligung können weitere Bedingungen und Auflagen aufgenommen werden.
 
-1 Die Führung und Veröffentlichung der Strassenverzeichnisse obliegt:
+# 3 Landerwerb
 
-1.
+###### § 14–15 \* …
 
-für Nationalstrassen und Kantonsstrassen der zuständigen Direktion 11 ;
+###### § 16 \* Landerwerb für Kantonsstrassen 1. freihändiger Landerwerb
 
-2.
+<sup>1</sup> Die zuständige Direktion besorgt die Vorbereitung und Durchführung des freihändigen Landerwerbs und schliesst unter Vorbehalt der Genehmigung durch den Regierungsrat die notwendigen Verträge ab.
 
-für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen dem Gemeinderat.
-2 Der Gemeinderat bestimmt die Strassennamen und die Hausnummern, soweit er dies als notwendig erachtet.
+###### § 17 \* 2. Landumlegung
 
-§ 6
+<sup>1</sup> Die zuständige Direktion arbeitet für Landumlegungen Vorprojekte aus.
 
-3. Nachführung
+<sup>2</sup> Die Vorprojekte enthalten insbesondere die Grenzen des einzubeziehenden Gebietes, das anzulegende Wegnetz, die wichtigsten wasserbaulichen Anlagen und die geplante Neuzuteilung des Bodens auf die einzelnen Grundeigentümerinnen und Grundeigentümer.
 
-1 Die Strassenverzeichnisse sind laufend nachzuführen.
-2 Die Veröffentlichung der Nachträge erfolgt gemeinsam für Kanton und Gemeinden jeweils für ein ganzes
-Kalenderjahr zu Beginn des folgenden Jahres.
+<sup>3</sup> Der Regierungsrat kann die für den Bau der Kantonsstrassen notwendigen Landumlegungen verfügen, wenn die Grundeigentümerinnen und Grundeigentümer binnen einer vom Regierungsrat festgesetzten, angemessenen Frist nicht die freiwillige Durchführung beschliessen.
 
-§ 7
+<sup>4</sup> Die zuständige Direktion schliesst unter Vorbehalt der Genehmigung durch den Regierungsrat die notwendigen Verträge ab.
 
-Eintragung öffentlicher Strassen privater Eigentümer im Grundbuch
+###### § 18 \* 3. Enteignung
 
-1 Die öffentlichen Strassen privater Eigentümer sind nach erfolgter Veröffentlichung des Strassenverzeichnisses auf
-den belasteten Grundstücken als Gemeindedienstbarkeit einzutragen.
-2 Die Eintragung im Grundbuch erfolgt auf Anmeldung durch den Gemeinderat und ist gebührenfrei.
+<sup>1</sup> Der Regierungsrat kann die Durchführung des Enteignungsverfahrens beschliessen, wenn binnen 30 Tagen nach der Zustellung des Kaufangebots der zuständigen Direktion an die Grundeigentümerin oder den Grundeigentümer keine endgültige Einigung zustande kommt.
 
-§ 8
+<sup>2</sup> Im Enteignungsverfahren wird der Kanton durch die zuständige Direktion vertreten.
 
-Eigentumsverhältnisse am Boden von Kreuzungen
+###### § 19 \* 4. Schätzung von Bäumen und Schäden an Kulturland
 
-Die Eigentumsverhältnisse am Boden von Strassenkreuzungen oder von Kreuzungen einer Strasse mit einem andern
-Verkehrsträger sind durch Vertrag zu regeln.
-II.
+<sup>1</sup> Notwendige Schätzungen von Bäumen oder von Schäden an Kulturland sind durch die Landschätzerinnen oder Landschätzer vorzunehmen.
 
-PLANUNG UND AUSFÜHRUNGSPROJEKTE
+###### § 20 Landerwerb für Gemeindestrassen
 
-§ 9
+<sup>1</sup> Der Landerwerb für Gemeindestrassen ist Sache des Gemeinderates; er kann mit der Vorbereitung und Durchführung des Landerwerbs eine Kommission beauftragen.
 
-Planung
+<sup>2</sup> Für das Verfahren gelten sinngemäss die Bestimmungen von § 16 bis § 19.
 
-1 Die Planung findet ihren Ausdruck in generellen Projekten.
-2 Diese umfassen in der Regel:
+# 4 Bewilligungen
 
-1.
+###### § 21 Bewilligungsverfahren 1. für Bauten innerhalb von Projektierungszonen
 
-Situationsplan im Massstab 1:5000;
+<sup>1</sup> Für Neubauten und wertvermehrende Umbauten oder Anlagen sowie für wesentliche Geländeveränderungen innerhalb von Projektierungszonen ist die Bewilligung der Strassenaufsichtsbehörde einzuholen.
 
-2.
+<sup>2</sup> Dem Bewilligungsgesuch sind beizulegen:
 
-Längenprofil im Massstab 1:5000/500;
+- 1. \* für Hochbauten die gemäss Planungs- und Baugesetzgebung[^5] erforderlichen Unterlagen zum Baugesuch in einfacher Ausfertigung;
+- 2. für Tiefbauarbeiten und Geländeveränderungen:
+  -  eine genaue Bezeichnung des oder der Grundstücke und deren Eigentümer (Grundbuchplan im Massstab 1:500);
+  -  eine kurze Beschreibung des Umfangs der Anlage unter Angabe der Begrenzung und der Art der beabsichtigten Vorkehren und Einrichtungen mit entsprechenden Plänen.
 
-3.
+<sup>3</sup> Die Strassenaufsichtsbehörde kann weitere Unterlagen verlangen.
 
-Regelquerschnitt;
+###### § 22 2. für Nebenanlagen
 
-4.
+<sup>1</sup> Dem Bewilligungsgesuch für den Bau oder die Erweiterung einer Nebenanlage im Sinne von Art. 30 des Strassengesetzes[^6] sind beizulegen:
 
-technischen Bericht;
+- 1. \* für Hochbauten die gemäss Planungs- und Baugesetzgebung[^7] erforderlichen Unterlagen zum Baugesuch in zweifacher Ausfertigung;
+- 2. für die Ein- und Ausfahrt:
+  -  Situationsplan im Massstab 1:500;
+  -  Längenprofil im Massstab 1:100/10;
+  -  Regelquerschnitt.
 
-5.
+<sup>2</sup> Die Bewilligungsbehörde kann weitere Unterlagen verlangen.
 
-Kostenschätzung.
+###### § 23 3. für Massnahmen im Bereich von Strassen
 
-§ 10
+<sup>1</sup> Bewilligungsgesuche für Massnahmen im Bereich von Strassen im Sinne von Art. 50, Art. 68, Art. 69 Abs. 4, Art. 70 Abs. 3 und Art. 74 Ziff. 3 des Strassengesetzes[^8] haben sinngemäss die in § 21 genannten Unterlagen zu enthalten.
 
-Ausarbeitung von Ausführungsprojekten durch Private
+<sup>2</sup> Die Bewilligungsbehörde veranlasst die Vorkehren, die zur Sicherheit des Verkehrs auf der Strasse sowie zur Vermeidung der Gefahr für Personen und Sachen notwendig sind; die Kosten gehen zulasten des Bewilligungsinhabers.
 
-1 Die Ausarbeitung von Ausführungsprojekten für öffentliche Strassen privater Eigentümer und Privatstrassen ist durch
-den Träger der Strassenbaulast im Einvernehmen mit dem Gemeinderat durchzuführen.
-2 Der Gemeinderat kann über die Gestaltung der Pläne und die bei ihm zur Genehmigung einzureichenden
-Projektunterlagen verbindliche Weisungen erteilen.
+###### § 24 4. für Sondergebrauch a) Grundsätze
 
-§ 11
+<sup>1</sup> Wer an einer Strasse Sondergebrauch ausüben will, hat vor Beginn des Sondergebrauchs eine Bewilligung einzuholen.
 
-Einwendungen gegen Ausführungsprojekte 12
+<sup>2</sup> Die Bewilligung hat die erforderlichen Bedingungen und Auflagen für die Sicherheit und Flüssigkeit des Verkehrs zu enthalten, insbesondere in bezug auf die Wiederherstellung der Strasse und die allenfalls später nötig werdenden Ausbesserungen; ferner hat sie zu bestimmen, wer für die Kosten einer späteren Verlegung der bewilligten Anlage aufzukommen hat.
 
-Einwendungen gegen Ausführungsprojekte oder Baulinien sind im Doppel für Kantonsstrassen beim Regierungsrat und
-für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen beim Gemeinderat einzureichen; sie
-müssen eine Begründung enthalten.
-§ 11bis
+<sup>3</sup> Die Bewilligung für den Sondergebrauch ist zu verweigern, wenn ihr öffentliche Interessen entgegenstehen, insbesondere wenn daraus der Strasse oder dem allgemeinen Verkehr ein Nachteil erwachsen würde.
 
-Grundbuchanmerkung 6
+###### § 25 b) Gesuch
 
-Der Regierungsrat kann die endgültig festgelegten Baulinien für Kantonsstrassen, der Gemeinderat die endgültig
-festgelegten Baulinien für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen im Grundbuch
-der betroffenen Liegenschaften anmerken lassen.
-§ 12
+<sup>1</sup> Bewilligungsgesuche für den Sondergebrauch einer Strasse haben zu enthalten:
 
-Entschädigung für Beschränkungen des Grundeigentums durch Baulinien
+- 1. einen kurzen Beschrieb des geplanten Sondergebrauchs;
+- 2. Angaben über die zeitliche Dauer des Sondergebrauchs;
+- 3. die erforderlichen Planbeilagen, sofern im Bereich der Strasse irgendwelche bauliche Massnahmen vorgenommen werden müssen.
 
-1 Entschädigungsansprüche wegen Beschränkung des Grundeigentums durch Baulinien sind schriftlich und begründet
-für Kantonsstrassen beim Regierungsrat und für Gemeindestrassen beim Gemeinderat anzumelden.
-2 Die genannten Behörden entscheiden über die Anerkennung der Forderungen; ihr Entscheid kann binnen 30 Tagen
+<sup>2</sup> Die Bewilligungsinstanz kann weitere Unterlagen verlangen.
 
-an den Enteignungsrichter weitergezogen werden.
-§ 13
+# 5 Finanzielle Bestimmungen
 
-Ausbauvorschriften für Nebenanlagen
+###### § 26 \* …
 
-1 Für den motorisierten Strassenbenützer bestimmte Verkaufsstellen dürfen durch die zuständige Behörde nur bewilligt
-werden, wenn die baulichen Anlagen sowie die Ein- und Ausfahrten den technischen Ausbauvorschriften der
-Vereinigung Schweizerischer Strassenfachmänner (VSS Normalien) entsprechen.
-2 In die Bewilligung können weitere Bedingungen und Auflagen aufgenommen werden.
+###### § 27 \* Verleihungsgebühr
 
-III.
+<sup>1</sup> Die Verleihungsgebühr für den Bau oder die Erweiterung von Nebenanlagen an Kantonsstrassen im Sinne von Art. 30 des Strassengesetzes[^9] beträgt Fr. 100.– bis Fr. 2'500.–.
 
-LANDERWERB
+###### § 28 \* Bewilligungsgebühr für Sondergebrauch a) allgemein
 
-§ 14
+<sup>1</sup> Die Gebühr für die Bewilligung von Sondergebrauch einer Kantonsstrasse, insbesondere für die vorübergehende Inanspruchnahme einer Strasse durch Baugerüste, Baubaracken, Bauarbeiten, Marktstände oder Ablagerungen wird durch die Bewilligungsbehörde im Rahmen von Fr. 100.– bis Fr. 1'000.– festgesetzt.
 
-… 10
+<sup>2</sup> Die Gebühr für die Bewilligung von Ausnahmetransporten und von sportlichen Veranstaltungen richtet sich nach den Tarifen der Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr[^10].
 
-§ 15
+<sup>3</sup> Die Gebühr für die Bewilligung von Sondergebrauch einer Gemeindestrasse richtet sich sinngemäss nach Abs. 1.
 
-… 10
+###### § 29 \* b) Strassenaufbruch
 
-§ 16
+<sup>1</sup> Die Gebühr für die Bewilligung der Ausführung eines Strassenaufbruches wird durch die Bewilligungsbehörde im Rahmen von Fr. 100.– bis Fr. 1'000.– festgesetzt; ist der Strassenaufbruch für die Vornahme einer Leitungsreparatur erforderlich, wird keine Gebühr erhoben.
 
-Landerwerb für Kantonsstrassen 10
-1. freihändiger Landerwerb
+<sup>2</sup> Für die Inanspruchnahme einer Kantonsstrasse für Anlagen der Zuleitung und Verteilung elektrischer Energie haben kantonale und kommunale Elektrizitätswerke keine Gebühr zu bezahlen.
 
-Die zuständige Direktion besorgt die Vorbereitung und Durchführung des freihändigen Landerwerbs und schliesst unter
-Vorbehalt der Genehmigung durch den Regierungsrat die notwendigen Verträge ab.
-§ 17
+<sup>3</sup> Die Entschädigung für die Instandstellung des Deckbelages einer Kantonsstrasse im Zusammenhang mit einem Strassenaufbruch beträgt je m² Fr. 30.– bis Fr. 70.–; beträgt die Fläche mehr als 100 m², richtet sich die Entschädigung nach den tatsächlichen Auslagen.
 
-2. Landumlegung 10
+###### § 30 \* Verfahrensgebühren
 
-1 Die zuständige Direktion arbeitet für Landumlegungen Vorprojekte aus.
-2 Die Vorprojekte enthalten insbesondere die Grenzen des einzubeziehenden Gebietes, das anzulegende Wegnetz,
-die wichtigsten wasserbaulichen Anlagen und die geplante Neuzuteilung des Bodens auf die einzelnen
-Grundeigentümerinnen und Grundeigentümer.
-3 Der Regierungsrat kann die für den Bau der Kantonsstrassen notwendigen Landumlegungen verfügen, wenn die
-Grundeigentümerinnen und Grundeigentümer binnen einer vom Regierungsrat festgesetzten, angemessenen Frist nicht
-die freiwillige Durchführung beschliessen.
-4 Die zuständige Direktion schliesst unter Vorbehalt der Genehmigung durch den Regierungsrat die notwendigen
-Verträge ab.
+<sup>1</sup> Die zuständige Behörde erhebt die folgenden Verfahrensgebühren:
 
-§ 18
+- 1. Bewilligung für die Errichtung von Anlagen gemäss Art. 65 Abs. 2 des Strassengesetzes[^11] Fr. 50.– bis Fr. 200.–;
+- 2. Bewilligung von Haltestellen gemäss Art. 66 des Strassengesetzes[^12] Fr. 100.– bis Fr. 150.–;
+- 3. Bewilligung von baulichen Umgestaltungen im Bereich von Kantonsstrassen gemäss Art. 50 des Strassengesetzes[^13] Fr. 50.– bis Fr. 200.–;
+- 4. Baubewilligung innerhalb von Projektierungszonen gemäss Art. 25 des Strassengesetzes[^14] Fr. 50.– bis Fr. 200.–.
 
-3. Enteignung 10
+###### § 31 Gebühren für dauernde oder regelmässige Parkierung von Fahrzeugen
 
-1 Der Regierungsrat kann die Durchführung des Enteignungsverfahrens beschliessen, wenn binnen 30 Tagen nach der
-Zustellung des Kaufangebots der zuständigen Direktion an die Grundeigentümerin oder den Grundeigentümer keine
-endgültige Einigung zustande kommt.
-2 Im Enteignungsverfahren wird der Kanton durch die zuständige Direktion vertreten.
+<sup>1</sup> Gemeinden, die aufgrund von Art. 65 Abs. 3 des Strassengesetzes[^15] Parkierungsgebühren erheben wollen, haben diese in einem Reglement festzusetzen.
 
-§ 19
+<sup>2</sup> Das Reglement über die Parkierungsgebühren bedarf der Genehmigung durch den Regierungsrat.
 
-4. Schätzung von Bäumen und Schäden an Kulturland 10
+# 6 Straf-, Übergangs- und Schlussbestimmungen
 
-Notwendige Schätzungen von Bäumen oder von Schäden an Kulturland sind durch die Landschätzerinnen oder
-Landschätzer vorzunehmen.
-§ 20
+###### § 32 Strafbestimmung
 
-Landerwerb für Gemeindestrassen
+<sup>1</sup> Widerhandlungen gegen diese Vollziehungsverordnung werden gemäss Art. 84 des Strassengesetzes[^16] bestraft.
 
-1 Der Landerwerb für Gemeindestrassen ist Sache des Gemeinderates; er kann mit der Vorbereitung und
-Durchführung des Landerwerbs eine Kommission beauftragen.
-2 Für das Verfahren gelten sinngemäss die Bestimmungen von § 16 bis § 19.
+###### § 33 Änderung der Vollziehungsverordnung zum Gesetz über den Motorfahrzeug- und Fahrradverkehr
 
-IV.
-§ 21
+<sup>1</sup> Art. 11 Abs. 2 der Vollziehungsverordnung vom 27. Dezember 1952 zum Bundesgesetz über den Motorfahrzeug- und Fahrradverkehr[^17] ist aufgehoben.
 
-BEWILLIGUNGEN
-Bewilligungsverfahren
-1. für Bauten innerhalb von Projektierungszonen
+###### § 34 Rechtskraft
 
-1 Für Neubauten und wertvermehrende Umbauten oder Anlagen sowie für wesentliche Geländeveränderungen
-innerhalb von Projektierungszonen ist die Bewilligung der Strassenaufsichtsbehörde einzuholen.
-2 Dem Bewilligungsgesuch sind beizulegen:
+<sup>1</sup> Diese Vollziehungsverordnung tritt unter Vorbehalt des Referendums gemäss Art. 53 der Kantonsverfassung auf den 1. Januar 1967 in Kraft.
 
-1. 12
+<sup>2</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-für Hochbauten die gemäss Planungs- und Baugesetzgebung 13 erforderlichen Unterlagen zum Baugesuch in
-einfacher Ausfertigung;
-
-2.
-
-für Tiefbauarbeiten und Geländeveränderungen:
-a)
-
-eine genaue Bezeichnung des oder der Grundstücke und deren Eigentümer (Grundbuchplan im Massstab
-1:500);
-
-b)
-
-eine kurze Beschreibung des Umfangs der Anlage unter Angabe der Begrenzung und der Art der
-beabsichtigten Vorkehren und Einrichtungen mit entsprechenden Plänen.
-
-3 Die Strassenaufsichtsbehörde kann weitere Unterlagen verlangen.
-
-§ 22
-
-2. für Nebenanlagen
-
-1 Dem Bewilligungsgesuch für den Bau oder die Erweiterung einer Nebenanlage im Sinne von Art. 30 des
-
-Strassengesetzes 2 sind beizulegen:
-1. 12
-2.
-
-für Hochbauten die gemäss Planungs- und Baugesetzgebung 13 erforderlichen Unterlagen zum Baugesuch in
-zweifacher Ausfertigung;
-
-für die Ein- und Ausfahrt:
-a)
-
-Situationsplan im Massstab 1:500;
-
-b)
-
-Längenprofil im Massstab 1:100/10;
-
-c)
-
-Regelquerschnitt.
-
-2 Die Bewilligungsbehörde kann weitere Unterlagen verlangen.
-
-§ 23
-
-3. für Massnahmen im Bereich von Strassen
-
-1 Bewilligungsgesuche für Massnahmen im Bereich von Strassen im Sinne von Art. 50, Art. 68, Art. 69 Abs. 4, Art. 70
-Abs. 3 und Art. 74 Ziff. 3 des Strassengesetzes 2 haben sinngemäss die in § 21 genannten Unterlagen zu enthalten.
-2 Die Bewilligungsbehörde veranlasst die Vorkehren, die zur Sicherheit des Verkehrs auf der Strasse sowie zur
-Vermeidung der Gefahr für Personen und Sachen notwendig sind; die Kosten gehen zulasten des Bewilligungsinhabers.
-
-§ 24
-
-4. für Sondergebrauch
-a) Grundsätze
-
-1 Wer an einer Strasse Sondergebrauch ausüben will, hat vor Beginn des Sondergebrauchs eine Bewilligung
-einzuholen.
-2 Die Bewilligung hat die erforderlichen Bedingungen und Auflagen für die Sicherheit und Flüssigkeit des Verkehrs zu
-enthalten, insbesondere in bezug auf die Wiederherstellung der Strasse und die allenfalls später nötig werdenden
-Ausbesserungen; ferner hat sie zu bestimmen, wer für die Kosten einer späteren Verlegung der bewilligten Anlage
-aufzukommen hat.
-3 Die Bewilligung für den Sondergebrauch ist zu verweigern, wenn ihr öffentliche Interessen entgegenstehen,
-insbesondere wenn daraus der Strasse oder dem allgemeinen Verkehr ein Nachteil erwachsen würde.
-
-§ 25
-
-b) Gesuch
-
-1 Bewilligungsgesuche für den Sondergebrauch einer Strasse haben zu enthalten:
-
-1.
-
-einen kurzen Beschrieb des geplanten Sondergebrauchs;
-
-2.
-
-Angaben über die zeitliche Dauer des Sondergebrauchs;
-
-3.
-
-die erforderlichen Planbeilagen, sofern im Bereich der Strasse irgendwelche bauliche Massnahmen vorgenommen
-werden müssen.
-2 Die Bewilligungsinstanz kann weitere Unterlagen verlangen.
-
-V.
-
-FINANZIELLE BESTIMMUNGEN
-
-§ 26
-
-… 7
-
-§ 27
-
-Verleihungsgebühr 8
-
-Die Verleihungsgebühr für den Bau oder die Erweiterung von Nebenanlagen an Kantonsstrassen im Sinne von Art. 30
-
-des Strassengesetzes 2 beträgt Fr. 100.– bis Fr. 2500.–.
-§ 28
-
-Bewilligungsgebühr für Sondergebrauch 8
-a) allgemein
-
-1 Die Gebühr für die Bewilligung von Sondergebrauch einer Kantonsstrasse, insbesondere für die vorübergehende
-Inanspruchnahme einer Strasse durch Baugerüste, Baubaracken, Bauarbeiten, Marktstände oder Ablagerungen wird
-durch die Bewilligungsbehörde im Rahmen von Fr. 100.– bis Fr. 1000.– festgesetzt.
-2 Die Gebühr für die Bewilligung von Ausnahmetransporten und von sportlichen Veranstaltungen richtet sich nach den
-
-Tarifen der Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr 4 .
-3 Die Gebühr für die Bewilligung von Sondergebrauch einer Gemeindestrasse richtet sich sinngemäss nach Abs. 1.
-
-§ 29
-
-b) Strassenaufbruch 8
-
-1 Die Gebühr für die Bewilligung der Ausführung eines Strassenaufbruches wird durch die Bewilligungsbehörde im
-Rahmen von Fr. 100.– bis Fr. 1000.– festgesetzt; ist der Strassenaufbruch für die Vornahme einer Leitungsreparatur
-erforderlich, wird keine Gebühr erhoben.
-2 Für die Inanspruchnahme einer Kantonsstrasse für Anlagen der Zuleitung und Verteilung elektrischer Energie haben
-kantonale und kommunale Elektrizitätswerke keine Gebühr zu bezahlen.
-3 Die Entschädigung für die Instandstellung des Deckbelages einer Kantonsstrasse im Zusammenhang mit einem
-Strassenaufbruch beträgt je m2 Fr. 30.– bis Fr. 70.–; beträgt die Fläche mehr als 100 m2, richtet sich die Entschädigung
-nach den tatsächlichen Auslagen.
-
-§ 30
-
-Verfahrensgebühren 8
-
-Die zuständige Behörde erhebt die folgenden Verfahrensgebühren:
-1.
-
-Bewilligung für die Errichtung von Anlagen gemäss Art. 65 Abs. 2 des Strassengesetzes 2 Fr. 50.– bis Fr. 200.–;
-
-2.
-
-Bewilligung von Haltestellen gemäss Art. 66 des Strassengesetzes 2 Fr. 100.– bis Fr. 150.–;
-
-3.
-
-Bewilligung von baulichen Umgestaltungen im Bereich von Kantonsstrassen gemäss Art. 50 des Strassengesetzes
-2 Fr. 50.– bis Fr. 200.–;
-
-4.
-
-Baubewilligung innerhalb von Projektierungszonen gemäss Art. 25 des Strassengesetzes 2 Fr. 50.– bis Fr. 200.–.
-
-§ 31
-
-Gebühren für dauernde oder regelmässige Parkierung von Fahrzeugen
-
-1 Gemeinden, die aufgrund von Art. 65 Abs. 3 des Strassengesetzes 2 Parkierungsgebühren erheben wollen, haben
-diese in einem Reglement festzusetzen.
-2 Das Reglement über die Parkierungsgebühren bedarf der Genehmigung durch den Regierungsrat.
-
-VI.
-§ 32
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Strafbestimmung
-
-Widerhandlungen gegen diese Vollziehungsverordnung werden gemäss Art. 84 des Strassengesetzes 2 bestraft.
-§ 33
-
-Änderung der Vollziehungsverordnung zum Gesetz über den Motorfahrzeug- und Fahrradverkehr
-
-Art. 11 Abs. 2 der Vollziehungsverordnung vom 27. Dezember 1952 zum Bundesgesetz über den Motorfahrzeug- und
-Fahrradverkehr 5 ist aufgehoben.
-§ 34
-
-Rechtskraft
-
-1 Diese Vollziehungsverordnung tritt unter Vorbehalt des Referendums gemäss Art. 53 der Kantonsverfassung auf den
-1. Januar 1967 in Kraft.
-2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-
-1.
-
-Vollziehungsverordnung zum Gesetz betreffend den Ausbau und Unterhalt der Kantonsstrassen vom 30. Mai 1959;
-
-2.
-
-Verordnung betreffend Benützung der öffentlichen Strassen vom 29. Dezember 1900;
-
-3.
-
-Verordnung zum Gesetz vom 25. April 1954 betreffend den Neubau der Hauptstrasse Nr. 4 im Abschnitt
-Kantonsgrenze Luzern bis Stansstad und zum Gesetz vom 11. November 1956 betreffend die Abänderung und
-Ergänzung des Gesetzes vom 25. April 1954 über den Neubau der Hauptstrasse Nr. 4 im Abschnitt Kantonsgrenze
-Luzern bis Stansstad vom 28. Dezember 1957;
-
-4.
-
-Verordnung vom 23. April 1842 über die Ausmarchung der Landstrassen und Beaufsichtigung derselben;
-
-5.
-
-Verordnung wegen Unterhalt und Sicherheit der Brünigstrasse vom 21. Januar 1861;
-
-6.
-
-Verordnung betreffend Übergabe des Unterhaltes von Land- und Gemeindestrassen in Akkord vom 23. April 1879;
-
-7.
-
-Verordnung über die Erstellung von Einfriedungen mit Drahthägen oder Mauern vom 23. Januar 1906;
-
-8.
-
-Landratsbeschluss betreffend den Holztransport auf der Strasse Emmetten–Beckenried vom 8. Februar 1902;
-
-9.
-
-Landratsbeschluss betreffend Loskauf der Unterhaltspflicht an Landstrassen vom 25. November 1915;
-
-10.
-
-Reglement über das Verfahren beim Erwerb von Grundstücken, Gebäuden und Rechtsamen durch den Kanton
-vom 6. April 1955;
-
-11.
-
-Regulativ für die obrigkeitlichen Strassenarbeiter vom 29. Mai 1847;
-
-12.
-
-Dienstreglement betreffend die Achereggbrücke vom 10. September 1860;
-
-13.
-
-Reglement für die Strassenaufseher vom 18. Januar 1901;
-
-14.
-
-Dienstreglement der Strassenaufseher vom Dölli bis Haldiwald (ohne Datum).
-
-Endnoten
-1
+- 1. Vollziehungsverordnung zum Gesetz betreffend den Ausbau und Unterhalt der Kantonsstrassen vom 30. Mai 1959;
+- 2. Verordnung betreffend Benützung der öffentlichen Strassen vom 29. Dezember 1900;
+- 3. Verordnung zum Gesetz vom 25. April 1954 betreffend den Neubau der Hauptstrasse Nr. 4 im Abschnitt Kantonsgrenze Luzern bis Stansstad und zum Gesetz vom 11. November 1956 betreffend die Abänderung und Ergänzung des Gesetzes vom 25. April 1954 über den Neubau der Hauptstrasse Nr. 4 im Abschnitt Kantonsgrenze Luzern bis Stansstad vom 28. Dezember 1957;
+- 4. Verordnung vom 23. April 1842 über die Ausmarchung der Landstrassen und Beaufsichtigung derselben;
+- 5. Verordnung wegen Unterhalt und Sicherheit der Brünigstrasse vom 21. Januar 1861;
+- 6. Verordnung betreffend Übergabe des Unterhaltes von Land- und Gemeindestrassen in Akkord vom 23. April 1879;
+- 7. Verordnung über die Erstellung von Einfriedungen mit Drahthägen oder Mauern vom 23. Januar 1906;
+- 8. Landratsbeschluss betreffend den Holztransport auf der Strasse Emmetten-Beckenried vom 8. Februar 1902;
+- 9. Landratsbeschluss betreffend Loskauf der Unterhaltspflicht an Landstrassen vom 25. November 1915;
+- 10. Reglement über das Verfahren beim Erwerb von Grundstücken, Gebäuden und Rechtsamen durch den Kanton vom 6. April 1955;
+- 11. Regulativ für die obrigkeitlichen Strassenarbeiter vom 29. Mai 1847;
+- 12. Dienstreglement betreffend die Achereggbrücke vom 10. September 1860;
+- 13. Reglement für die Strassenaufseher vom 18. Januar 1901;
+- 14. Dienstreglement der Strassenaufseher vom Dölli bis Haldiwald (ohne Datum).
 
 A 1966, 819
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 622.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.07.1966 | 01.01.1967 | Erlass | Erstfassung | A 1966, 819 |
+| 15.04.1967 | 15.04.1967 | § 11<sup>bis</sup> | eingefügt | A 1967, 491 |
+| 25.09.1981 | 01.01.1982 | § 26 | aufgehoben | A 1981, 1084, 1314 |
+| 20.05.1987 | 01.07.1987 | § 27 | totalrevidiert | A 1987, 783, 1235 |
+| 20.05.1987 | 01.07.1987 | § 28 | totalrevidiert | A 1987, 783, 1235 |
+| 20.05.1987 | 01.07.1987 | § 29 | totalrevidiert | A 1987, 783, 1235 |
+| 20.05.1987 | 01.07.1987 | § 30 | totalrevidiert | A 1987, 783, 1235 |
+| 26.01.2005 | 15.04.2005 | § 3 | totalrevidiert | A 2005, 171, 547 |
+| 26.01.2005 | 15.04.2005 | § 14 | aufgehoben | A 2005, 171, 547 |
+| 26.01.2005 | 15.04.2005 | § 15 | aufgehoben | A 2005, 171, 547 |
+| 26.01.2005 | 15.04.2005 | § 16 | totalrevidiert | A 2005, 171, 547 |
+| 26.01.2005 | 15.04.2005 | § 17 | totalrevidiert | A 2005, 171, 547 |
+| 26.01.2005 | 15.04.2005 | § 18 | totalrevidiert | A 2005, 171, 547 |
+| 26.01.2005 | 15.04.2005 | § 19 | totalrevidiert | A 2005, 171, 547 |
+| 21.05.2014 | 01.01.2015 | Erlasstitel | geändert | A 2014, 874, 2227, 2228 |
+| 21.05.2014 | 01.01.2015 | § 11 | totalrevidiert | A 2014, 874, 2227, 2228 |
+| 21.05.2014 | 01.01.2015 | § 21 Abs. 2, 1. | geändert | A 2014, 874, 2227, 2228 |
+| 21.05.2014 | 01.01.2015 | § 22 Abs. 1, 1. | geändert | A 2014, 874, 2227, 2228 |
+| 27.05.2015 | 01.01.2016 | § 12 | aufgehoben | A 2015, 881, 1338 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-A 1961, 481
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.07.1966 | 01.01.1967 | Erstfassung | A 1966, 819 |
+| Erlasstitel | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| § 3 | 26.01.2005 | 15.04.2005 | totalrevidiert | A 2005, 171, 547 |
+| § 11 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
+| § 11<sup>bis</sup> | 15.04.1967 | 15.04.1967 | eingefügt | A 1967, 491 |
+| § 12 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| § 14 | 26.01.2005 | 15.04.2005 | aufgehoben | A 2005, 171, 547 |
+| § 15 | 26.01.2005 | 15.04.2005 | aufgehoben | A 2005, 171, 547 |
+| § 16 | 26.01.2005 | 15.04.2005 | totalrevidiert | A 2005, 171, 547 |
+| § 17 | 26.01.2005 | 15.04.2005 | totalrevidiert | A 2005, 171, 547 |
+| § 18 | 26.01.2005 | 15.04.2005 | totalrevidiert | A 2005, 171, 547 |
+| § 19 | 26.01.2005 | 15.04.2005 | totalrevidiert | A 2005, 171, 547 |
+| § 21 Abs. 2, 1. | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| § 22 Abs. 1, 1. | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| § 26 | 25.09.1981 | 01.01.1982 | aufgehoben | A 1981, 1084, 1314 |
+| § 27 | 20.05.1987 | 01.07.1987 | totalrevidiert | A 1987, 783, 1235 |
+| § 28 | 20.05.1987 | 01.07.1987 | totalrevidiert | A 1987, 783, 1235 |
+| § 29 | 20.05.1987 | 01.07.1987 | totalrevidiert | A 1987, 783, 1235 |
+| § 30 | 20.05.1987 | 01.07.1987 | totalrevidiert | A 1987, 783, 1235 |
 
-4
-
-NG 651.11
-
-5
-
-A 1953, 7
-
-6
-
-Fassung gemäss Landratsbeschluss vom 15. April 1967, A 1967, 491
-
-7
-
-Aufgehoben gemäss Landratsbeschluss vom 25. September 1981, A 1981, 1084, 1314; in Kraft seit 1. Januar 1982
-
-8
-
-Fassung gemäss Landratsbeschluss vom 20. Mai 1987, A 1987, 783, 1235; in Kraft seit 1. Juli 1987
-
-9
-
-Fassung gemäss Landratsbeschluss vom 24. Juni 1992, A 1992, 1093, 1585; in Kraft seit 1. Oktober 1992
-
-10
-
-Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 171, 547; in Kraft seit 15. April 2005
-
-11
-
-Der Begriff "Baudirektion" wurde durch "zuständige Direktion" ersetzt, A 2005, 176, 547
-
-12
-
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
-
-13
-
-NG 611.1
+[^1]: NG 622.1
+[^2]: NG 622.1
+[^3]: NG 622.1
+[^4]: Der Begriff «Baudirektion» wurde durch «zuständige Direktion» ersetzt, A 2005, 176, 547
+[^5]: NG 611.1
+[^6]: NG 622.1
+[^7]: NG 611.1
+[^8]: NG 622.1
+[^9]: NG 622.1
+[^10]: NG 651.11
+[^11]: NG 622.1
+[^12]: NG 622.1
+[^13]: NG 622.1
+[^14]: NG 622.1
+[^15]: NG 622.1
+[^16]: NG 622.1
+[^17]: A 1953, 7
