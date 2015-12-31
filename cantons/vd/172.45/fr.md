@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.45"
 title: "LOI sur la prévoyance professionnelle de certaines catégories de personnel"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/92389/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/92394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18470"
 format: "pdf"
 ---
 
-Adopté le 12.09.1984, entrée en vigueur le 01.01.1985 - Etat au 01.01.2014 (en vigueur)
+Adopté le 12.09.1984, entrée en vigueur le 01.01.1985 - Etat au 01.01.2016 (en vigueur)
 
 LOI
 sur la prévoyance professionnelle de certaines catégories de personnel
@@ -31,21 +31,40 @@ décrète
 
 Chapitre I
 
-Personnel âgé de moins de 20 ans
+Stagiaires6
 
 Art. 1 5
+1
 
-…
-
+Pour autant que la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité le prévoie, les salariés
+de l'Etat âgés de moins de 20 ans sont assurés par la Caisse de pensions de l'Etat de Vaud pour les risques de décès et
+d'invalidité, dès le 1er janvier qui suit la date à laquelle ils ont eu 17 ans et jusqu'à l'âge de 20 ans révolus (art. 7 LCP).
+2
+Pour les médecins assistants et les bûcherons-tâcherons, mentionnés aux chapitres suivants, l'assurance est prolongée
+jusqu'au 31 décembre qui suit la date à laquelle ils ont eu 24 ans.
 Art. 2 5
+1
 
-…
+La Caisse de pensions de l'Etat de Vaud leur garantit le versement des prestations minimales obligatoires selon la loi
+fédérale.
+Art. 3 5
+1
+2
 
-5
+Aucune cotisation n'est prélevée.
+L'Etat rembourse annuellement à la Caisse les versements qu'elle a effectués.
 
-…
+Art. 3a 6
+1
 
-Art. 3
+Les stagiaires, tels que définis par le Conseil d'Etat, sont affiliés à une institution de prévoyance inscrite dans le registre de
+la prévoyance professionnelle autre que la Caisse de pensions de l'Etat de Vaud et désignée par le Conseil d'Etat, pour
+autant qu'ils soient soumis à l'assurance obligatoire en vertu des articles 2 et 7 de la loi fédérale sur la prévoyance
+professionnelle, vieillesse, survivants et invalidité (LPP)A.
+Art. 3b 6
+1
+
+Les articles 7b et 7c s'appliquent par analogie aux stagiaires.
 
 Chapitre II
 
@@ -64,6 +83,10 @@ Art. 5
 
 Les cotisations sont, au plus, de 16 % du salaire déterminant pour l'AVS/AI.
 Elles sont supportées à parts égales par les médecins assistants et l'Etat.
+
+172.45
+
+L. prévoyance professionnelle de certains personnels
 
 Art. 6
 1
@@ -84,19 +107,16 @@ affiliation à la Caisse de pensions de l'Etat de Vaud.
 
 Chapitre IIbis
 
-Assistants à l'Université de Lausanne
+Assistants à l'Université de Lausanne, à la Haute école pédagogique ou dans une
+Haute école cantonale vaudoise de type HES6
 
-Art. 7a 1
+Art. 7a 1, 6
 1
 
-Les assistants, définis par le règlement sur les assistants à l'Université de Lausanne, et les assistants doctorants engagés
-par l'Etat de Vaud sont affiliés à une institution de prévoyance inscrite dans le registre de la prévoyance professionnelle
-autre que la Caisse de pensions de l'Etat de Vaud et désignée par le Conseil d'Etat.
-
-172.45
-
-L. prévoyance professionnelle de certains personnels
-
+Les assistants, définis par le règlement sur les assistants à l'Université de LausanneA, le règlement sur les assistants à la B
+et le règlement sur les assistants des hautes écoles cantonales vaudoises de type HESC, engagés par l'Etat de Vaud, sont
+affiliés à une institution de prévoyance inscrite dans le registre de la prévoyance professionnelle autre que la Caisse de
+pensions de l'Etat de Vaud et désignée par le Conseil d'Etat.
 Art. 7b 1
 1
 
@@ -149,6 +169,23 @@ Après déduction des primes afférentes aux risques invalidité et décès, le 
 prévoyance.
 2
 
+Salaires, retraites, assurances du personnel de l'État
+
+172.45
+
+Chapitre IIquaterPersonnel des Hautes écoles cantonales vaudoise de type HES et de la Haute école
+pédagogique engagé sur des fonds extérieurs à l'Etat6
+Art. 7g 6
+1
+
+Le personnel des Hautes écoles cantonales vaudoises de type HES ainsi que de la Haute école pédagogique, engagé sur
+des fonds extérieurs à l'Etat, est affilié à une institution de prévoyance inscrite dans le registre de la prévoyance
+professionnelle autre de la Caisse de pensions de l'Etat de Vaud et désignée par le Conseil d'Etat.
+Art. 7h 6
+1
+
+Les articles 7b et 7c s'appliquent par analogie au personnel engagé sur des fonds extérieurs à l'Etat.
+
 Chapitre III
 
 Bûcherons-tâcherons
@@ -182,10 +219,6 @@ Art. 10a 4
 1
 
 Les personnes liées par un partenariat enregistré sont soumises aux mêmes règles que les époux.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.45
 
 Art. 11
 1
@@ -227,10 +260,14 @@ Art. 16
 
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 15 ci-dessus.
+
+172.45
 Entrée en vigueur : 01.01.1985.
 
+L. prévoyance professionnelle de certains personnels
+
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2016
 
 Tableau des modifications ( LLPP )
 
@@ -468,7 +505,75 @@ historique
 
 Abrogation
 
+172.45-06
+
+modif. en
+bloc le 08.12.2015
+
+(RA/FAO 15.12.2015)
+
 historique
+
+ev le 01.01.2016
+
+(RA/FAO 08.03.2016)
+Actes liés
+
+Art.
+C1
+
+Etat
+Modification
+
+historique
+
+C2bis
+
+Modification
+
+historique
+
+C2quater
+
+Introduction
+
+historique
+
+3a
+
+Introduction
+
+historique
+
+3b
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+7g
+
+Introduction
+
+historique
+
+7h
+
+Introduction
+
+historique
+
+7a
+
+Alinéa(s)
+
+1
+
+En vigueur le
 
 Tableau des commentaires (LLPP)
 
@@ -489,6 +594,13 @@ Comm. B : Ordonnance du 18.04.1984 sur la prévoyance professionnelle vieillesse
 (RS 831.441.1)
 Comm. C : Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (RSV 172.43)
 
+Art. 3a
+
+lien vers article
+
+Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
+(RS 831.40)
+
 Art. 4
 
 lien vers article
@@ -502,6 +614,16 @@ lien vers article
 Comm. A : Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 (RS 831.40)
 Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+
+Art. 7a
+
+lien vers article
+
+Comm. A : Actuellement règlement du 13.06.2007 sur les assistants à l'Université de Lausanne (
+RSV 414.11.1.1)
+Comm. B : Règlement du 29.09.2010 sur les assistants à la Haute école pédagogique (RSV 419.11.3)
+Comm. C : Règlement du 01.04.2015 sur les assistants des hautes écoles cantonales vaudoises de type
+HES (RSV 419.01.5)
 
 Art. 7e
 
