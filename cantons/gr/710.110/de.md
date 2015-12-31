@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/43598/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/43601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Verordnung über den kantonalen Finanzhaushalt (FHV)
-Vom 25. September 2012 (Stand 31. Dezember 2015)
+Vom 25. September 2012 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 25. September 2012
@@ -35,7 +35,7 @@ e)
 einen Ausblick auf die finanzpolitischen Konsequenzen und allenfalls auf die
 einzuleitenden vorsorglichen Massnahmen.
 Art. 2
-Budget und IAFP
+Budget, IAFP und Jahresrechnung *
 1
 Die Regierung erlässt jährlich die Vorgaben für die Erarbeitung des Budgets, des
 Finanzplans und des Jahresprogramms.
@@ -60,8 +60,9 @@ BR 110.100
 710.110
 3
 
-Sofern ein starker Bezug zum Budget besteht, können in der Budgetbotschaft auch
-Anträge für die Schaffung oder Revision von grossrätlichen Rechtserlassen aufgenommen werden.
+Sofern ein starker Bezug zum Budget oder zur Rechnungslegung besteht, können
+mit der Botschaft zum Budget oder zur Jahresrechnung auch Anträge für die Schaffung oder Revision von grossrätlichen Rechtserlassen aufgenommen werden. Die
+Regierung muss diesem Vorgehen vorgängig zustimmen. *
 Art. 3
 Wirkungsorientierte Verwaltungsführung
 1
@@ -250,21 +251,28 @@ Umlagerungen von Personalaufwendungen
 1
 Die Departemente können im Sinne von Artikel 20 Absatz 3 Litera d des Finanzhaushaltsgesetzes Lohneinsparungen sowie zusätzliche Personalversicherungsleistungen aufgrund von Vakanzen und Dienstabwesenheiten für Umlagerungen zwischen Globalbudgets der Dienststellen verwenden.
 Art. 16
-Umlagerung von Strassenbaukrediten
+Umlagerung von Einzelkrediten *
 1
-Im Sinne von Artikel 21 Litera d des Finanzhaushaltsgesetzes können Kreditumlagerungen innerhalb der Investitionsrechnung für den Ausbau der National-, Kantonsund Verbindungsstrassen – pro Fall – bis 100 000 Franken durch das Tiefbauamt, bis
-600 000 Franken durch das Departement und über 600 000 Franken durch die Regierung bewilligt werden.
+Kreditumlagerungen im Sinne von Artikel 21 Litera d des Finanzhaushaltsgesetzes
+innerhalb der Investitionsrechnung für den Ausbau der National-, Kantons- und Verbindungsstrassen können – pro Einheit – bis 100 000 Franken durch das Tiefbauamt
+und über 100 000 Franken durch das Departement genehmigt werden. *
+
 5
 
 710.110
+2
+
+Kreditumlagerungen im Sinne von Artikel 21 Litera d des Finanzhaushaltsgesetzes
+zwischen gleich lautenden Beitragskonten der Erfolgsrechnung und der Investitionsrechnung können – pro Einheit – bis 50 000 Franken durch die zuständige Dienststelle und über 50 000 Franken durch das Departement genehmigt werden. *
+
 3. Rechnungslegung
 Art. 17
 Aufbau des Rechnungswesens
 1
 Die Bilanz mit Finanz- und Verwaltungsvermögen sowie Fremd- und Eigenkapital,
-der Eigenkapitalnachweis, der Anhang mit dem Rückstellungs-, Beteiligungs-,
-Gewährleistungs- und Anlagespiegel sowie die Arten und Funktionengliederung der
-Erfolgs- und Investitionsrechnung sind im Detail gemäss dem Anhang dieser Verordnung auszugestalten.
+der Anhang mit dem Eigenkapitalnachweis, dem Rückstellungs-, Beteiligungs-,
+Gewährleistungs- und Anlagespiegel sowie die Arten- und Funktionengliederung der
+Erfolgs- und Investitionsrechnung sind im Detail gemäss dem Anhang dieser Verordnung auszugestalten. *
 Art. 18
 Erfolgsrechnung
 1
@@ -297,17 +305,16 @@ erfassen.
 3
 Der bauliche Unterhalt an Strassen bis drei Millionen Franken pro Einheit wird der
 Erfolgsrechnung belastet. *
+
+6
+
+710.110
 Art. 22
 Geldflussrechnung
 1
 Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der
 Geldmittel.
-
-6
-
-710.110
 2
-
 Die Geldflussrechnung stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), den Geldfluss aus Investitionstätigkeit (Investitionsrechnung) und den
 Geldfluss aus Finanzierungstätigkeit gestuft dar.
 3
@@ -348,12 +355,13 @@ die Rechtsgrundlage zwar auf übergeordnetem Recht basiert, dieses aber dem
 Kanton einen erheblichen Gestaltungsspielraum offen lässt.
 2
 Sofern eine Zinspflicht besteht, werden Verpflichtungen und Vorschüsse der Spezialfinanzierungen zu den vom Departement für Finanzen und Gemeinden festgelegten Zinssätzen verzinst.
-3
-Die Regierung löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfallen ist oder nicht mehr sachgerecht verfolgt werden kann.
 
 7
 
 710.110
+3
+
+Die Regierung löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfallen ist oder nicht mehr sachgerecht verfolgt werden kann.
 Art. 26
 Anlagenbuchhaltung
 1
@@ -407,16 +415,17 @@ Wertberichtigungen
 1
 Ist bei einer Position des Finanz- oder des Verwaltungsvermögens eine dauerhafte
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
+
+8
+
+710.110
 2
+
 Dauerhaft ist die Wertminderung dann, wenn aller Voraussicht nach angenommen
 werden kann, dass der bilanzierte Wert auf absehbare Zeit nicht mehr erreicht werden kann, oder dann, wenn die Position durch Zerstörung, Alterung oder ähnliche
 Umstände den Wert teilweise oder ganz verloren hat beziehungsweise sie nicht mehr
 im bisherigen Ausmass genutzt werden kann.
-8
-
-710.110
 3
-
 Liegt bei den Forderungen ein Verlustrisiko vor, ist ein Delkredere zu bilden. Wesentliche Positionen bei Forderungen werden einzeln bewertet. Die übrigen Positionen können pauschal wertberichtigt werden. Der pauschale Wertberichtigungssatz
 beträgt maximal fünf Prozent.
 
@@ -449,21 +458,22 @@ a)
 Notwendigkeit für die Ermittlung von Gebühren oder Leistungen gegenüber
 Dritten;
 b)
-Grundlage für eine effiziente Haushaltführung und für finanzrelevante Entscheide.
+Grundlage für eine effiziente Haushaltsführung und für finanzrelevante Entscheide.
 Art. 32
 Interne Verrechnungen
 1
 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen
 für erbrachte Leistungen.
+9
+
+710.110
 2
+
 Sie sind nur vorzunehmen, wenn sie für die verursachergerechte Festlegung der
 Globalbudgets, für die Rechnungsstellung gegenüber Dritten sowie für die Verrechnung gegenüber Spezialfinanzierungen, den Sonderrechnungen und den kantonalen
 Gerichten notwendig sind.
 3
 Sie sind möglichst zu pauschalieren und auf die effektiven Kosten auszurichten.
-9
-
-710.110
 Art. 33
 Versicherungen
 1
@@ -484,32 +494,36 @@ sowie vom Kanton mitfinanzierte Institutionen können in den kantonalen Rahmenve
 
 5. Kantonsbeiträge
 Art. 34
-Beitragszusicherungen
+Beitragszusicherungen und offene Beitragsverpflichtungen *
 1
-Zugesicherte Kantonsbeiträge an Einzelvorhaben Dritter sind spätestens per Bilanzstichtag nach Abzug der geleisteten Zahlungen als Rückstellungen zu erfassen.
-Die Beitragszusicherungen sind mit einer Verfallklausel zu versehen. *
+Die Zusicherung von Beiträgen ist unter Kreditvorbehalt zu stellen. Zugesicherte
+Beiträge werden nur im Rahmen der genehmigten Budgetkredite ausbezahlt. *
 2
-Beitragszusicherungen an jährlich wiederkehrende Betriebsaufwendungen Dritter
-sind unter Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
+Die Dienststellen melden der Finanzverwaltung jeweils nach Ablauf eines Kalenderjahres den Stand der an Einzelvorhaben Dritter zugesicherten, abgelösten und
+noch offenen Beitragsverpflichtungen. Von der Meldepflicht ausgenommen sind: *
+a) * Beitragszusicherungen an jährlich wiederkehrende Betriebsaufwendungen
+Dritter;
+b) * Beitragsverpflichtungen aufgrund von mehrjährigen Finanzierungs- und Programmvereinbarungen mit dem Bund sowie aufgrund damit verbundenen Einzelprojekten;
+c) * zu einem Verpflichtungskredit gehörende Verpflichtungen;
+d) * Beiträge zulasten von Spezialfinanzierungen im Fremdkapital.
 3
-Beitragsverpflichtungen aufgrund von mehrjährigen Finanzierungs- und Programmvereinbarungen mit dem Bund sowie ergänzenden Einzelprojekten sind unter
-Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
+…*
 4
-Auf einem Verpflichtungskredit basierende Verpflichtungen sind gemäss Projektfortschritt zu passivieren. *
+…*
 5
-Beitragszusicherungen an Vorhaben mit mehr als zwei Beteiligten und wesentlichen Vorbehalten werden erst passiviert, wenn diese erfüllt sind.
+…*
 6
-Beiträge zulasten von Spezialfinanzierungen, deren Vermögen im Fremdkapital bilanziert sind, dürfen nur im Rahmen des Vermögensbestandes zugesichert werden.
+…*
+
+10
+
+710.110
 Art. 35
 Beitragsminimum
 1
 Beiträge werden nur ausbezahlt, wenn sie pro Empfänger, Bereich und Jahr mindestens 500 Franken betragen.
 2
 Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbeiträge.
-
-10
-
-710.110
 Art. 36
 Zuständigkeiten für die Beitragsgewährung
 1
@@ -542,6 +556,10 @@ die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren
 höchstens 50 Franken und für Rechtsöffnungsbegehren höchstens 200 Franken.
 3
 Es erteilt Vollmachten an Rechtsanwälte für die Vertretung des Kantons in Forde rungssachen.
+
+11
+
+710.110
 Art. 38
 Mitberichtsverfahren
 1
@@ -551,10 +569,6 @@ Beschluss dem Departement für Finanzen und Gemeinden für eine Vorprüfung zuzu
 2
 Für das Mitberichtsverfahren sind dem Departement für Finanzen und Gemeinden
 in der Regel zwei Wochen, im Zusammenhang mit Botschaften vier Wochen einzuräumen.
-
-11
-
-710.110
 Art. 39
 Departemente
 1
@@ -592,6 +606,10 @@ f)
 führen ein Inventar der bedeutenden Vermögenswerte;
 g)
 erstellen und kontrollieren die Rechnungsbelege auf ihre materielle und rechnerische Richtigkeit.
+
+12
+
+710.110
 Art. 42
 Bewirtschaftung von Finanzanlagen und Schulden
 1
@@ -600,9 +618,6 @@ Die Regierung erlässt ein Reglement über die Tresorerie.
 Die Finanzverwaltung ist im Rahmen des Reglements zuständig für die umfassen de Verwaltung der Finanzanlagen, der liquiden Mittel und der Schulden. Sie stellt
 die ständige Zahlungsbereitschaft sicher.
 
-12
-
-710.110
 7. Ausgaben- und Einnahmenkompetenz
 Art. 43
 Gebundene Ausgaben
@@ -641,7 +656,12 @@ sind ohne Betragslimiten zuständig für nachtragskreditbefreite Verpflichtungen
 4
 Ohne anderslautende Bestimmungen ab Stufe Departemente gelten die Kompetenzen gemäss Absatz 3 auch für Bilanzkonten. Für den Bau und Unterhalt der Strassen
 verdoppeln sich die Beträge.
+
+13
+
+710.110
 5
+
 Wird die ursprünglich genehmigte Verpflichtung um maximal zehn Prozent überschritten, bestimmt sich die Zuständigkeit zur Genehmigung der Zusatzverpflichtun gen nach den Absätzen 2 bis 4. Ansonsten sind die Gesamtaufwendungen inklusive
 der Zusatzverpflichtungen für die Bestimmung der Zuständigkeit massgebend.
 Art. 45
@@ -650,11 +670,7 @@ Geltungsbereich der Ausgabenkompetenzen
 Die Ausgabenkompetenzen gelten für:
 a)
 die Vergabe von Arbeiten;
-13
-
-710.110
 b)
-
 den Einkauf von Gütern, Waren und Dienstleistungen; den Kauf und Tausch
 von Liegenschaften im Verwaltungsvermögen sowie Dienstbarkeiten;
 c)
@@ -695,7 +711,11 @@ Abschreibung von Forderungen
 Bei einer erfolglosen Eintreibung einer Forderung ist nach Möglichkeit ein Verlustschein zu erwirken. Wenn die Eintreibung einer Forderung aufgrund vorliegender
 Unterlagen aussichtslos erscheint, kann der Ausstand administrativ abgeschrieben
 werden.
+14
+
+710.110
 2
+
 Über administrative Abschreibungen entscheiden im Einzelfall:
 a)
 bis 10 000 Franken die für das Inkasso zuständige Dienststelle;
@@ -703,10 +723,6 @@ b)
 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 3
 Für sämtliche Abschreibungen aufgrund von Verlustscheinen und von Forderungen, die in Haft umgewandelt werden, sind die mit dem Inkasso beauftragten Dienststellen zuständig. *
-
-14
-
-710.110
 Art. 49
 Berechtigte Personen *
 1
@@ -741,6 +757,10 @@ anzugeben. *
 Einnahmenbelege bedürfen grundsätzlich der Unterschrift einer anweisungsberechtigten Person. *
 3
 Der elektronische Beleg ist dem Beleg in Papierform gleichgestellt. *
+
+15
+
+710.110
 Art. 51
 Vorschuss- und Teilzahlungen
 1
@@ -749,12 +769,8 @@ Vorschusszahlungen sind nicht gestattet. Davon ausgenommen sind vertraglich vere
 Teilzahlungen können soweit geleistet werden, wie die Leistungen erbracht und
 nachgewiesen sind. Sie dürfen die voraussichtlichen Gesamtverpflichtungen des
 Kantons nicht übersteigen.
-
-15
-
-710.110
 Art. 52
-Aufbewahrungspflich
+Aufbewahrungspflicht
 1
 Unterlagen des Rechnungswesens sind solange aufzubewahren, wie sie als Beweismittel sowie zur Festlegung von Schuld- und Forderungsverhältnissen zur Verfügung
 stehen müssen, mindestens jedoch während zehn Jahren.
@@ -817,6 +833,24 @@ Beschluss
 16.12.2014
 16.12.2014
 15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.12.2012
@@ -846,7 +880,25 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -876,7 +928,25 @@ Art. 50 Abs. 1
 Art. 50 Abs. 2
 Art. 50 Abs. 3
 Anhang 1
+Art. 2
+Art. 2 Abs. 3
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
 Art. 19
+Art. 34
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a)
+Art. 34 Abs. 2, b)
+Art. 34 Abs. 2, c)
+Art. 34 Abs. 2, d)
+Art. 34 Abs. 3
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 34 Abs. 6
+Anhang 1
 
 Änderung
 Erstfassung
@@ -906,7 +976,25 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
 aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
 2014-039
@@ -936,6 +1024,24 @@ AGS Fundstelle
 2014-039
 2014-039
 2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
 
 17
 
@@ -944,14 +1050,31 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2
+Art. 2 Abs. 3
 Art. 7 Abs. 4
 Art. 8 Abs. 1
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
 Art. 19
 Art. 21 Abs. 3
 Art. 27 Abs. 1
 Art. 27 Abs. 1, c)
+Art. 34
 Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 2, a)
+Art. 34 Abs. 2, b)
+Art. 34 Abs. 2, c)
+Art. 34 Abs. 2, d)
+Art. 34 Abs. 3
 Art. 34 Abs. 4
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 34 Abs. 6
 Art. 36 Abs. 1
 Art. 36 Abs. 2
 Art. 36 Abs. 2, a)
@@ -971,13 +1094,36 @@ Art. 50 Abs. 1
 Art. 50 Abs. 2
 Art. 50 Abs. 3
 Anhang 1
+Anhang 1
 
 18
 
 Beschluss
 25.09.2012
+15.12.2015
+15.12.2015
 16.12.2014
 16.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+16.12.2014
+16.12.2014
+16.12.2014
+15.12.2015
+16.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+16.12.2014
+15.12.2015
+15.12.2015
 15.12.2015
 16.12.2014
 16.12.2014
@@ -998,20 +1144,35 @@ Beschluss
 16.12.2014
 16.12.2014
 16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
+15.12.2015
 
 Inkrafttreten
 01.12.2012
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1031,19 +1192,35 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
+01.01.2016
 
 Änderung
 Erstfassung
-aufgehoben
+Titel geändert
 geändert
 aufgehoben
 geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 geändert
+Titel geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1063,10 +1240,33 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2015-050
+2015-050
 2014-039
 2014-039
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2014-039
+2014-039
+2014-039
+2015-050
+2014-039
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2014-039
+2015-050
+2015-050
 2015-050
 2014-039
 2014-039
@@ -1087,16 +1287,12 @@ AGS Fundstelle
 2014-039
 2014-039
 2014-039
-2014-039
-2014-039
-2014-039
-2014-039
-2014-039
+2015-050
 
 710.110-A1
 
 Anhang 1: Aufbau des Rechnungswesens (Art. 17)
-(Stand 1. Januar 2015)
+(Stand 1. Januar 2016)
 
 1.
 
@@ -1172,17 +1368,15 @@ g) Bilanzüberschuss / Bilanzfehlbetrag.
 
 Rückstellungsspiegel
 
+1
 Im Rückstellungsspiegel sind alle wesentlichen Rückstellungen einzeln aufzuführen.
-2
-Die Rückstellungen sind nach Kategorien zu gliedern.
-3
-Der Rückstellungsspiegel enthält:
+2 Die Rückstellungen sind nach Kategorien zu gliedern.
+3 Der Rückstellungsspiegel enthält:
 a) Bezeichnung der Rückstellungsart;
 b) Kommentar zur Rückstellungsart;
 c) Stand Rückstellungshöhe Ende Vorjahr in Franken;
 d) Stand Rückstellungen Ende laufendes Jahr in Franken;
 e) Kommentar zur Veränderung der Rückstellung.
-1
 
 7.
 1
@@ -1197,12 +1391,12 @@ Der Beteiligungsspiegel enthält insbesondere:
 a) Darlehen und Beteiligungen, die mit der öffentlichen Aufgabenerfüllung im
 Zusammenhang stehen;
 b) Formen der interkantonalen Zusammenarbeit und die ausgelagerten Trägerschaften, an denen der Kanton als Mitglied oder Träger beteiligt ist.
-2
-Im Gewährleistungsspiegel sind alle Tatbestände aufzuführen, aus denen sich in
+2 Im Gewährleistungsspiegel sind alle Tatbestände aufzuführen, aus denen sich in
 Zukunft eine wesentliche Verpflichtung ergeben kann. Er umfasst insbesondere:
 a) Eventualverbindlichkeiten, bei denen der Kanton zugunsten Dritter eine Verpflichtung eingeht, insbesondere Bürgschaften, Garantieverpflichtungen und Defizitgarantien;
 b) Leasingverbindlichkeiten;
-c) sonstige Sachverhalte mit Eventualcharakter, falls diese noch nicht als Rückstellungen verbucht wurden, wie Konventionalstrafen und Reuegelder.
+c) sonstige Sachverhalte mit Eventualcharakter, falls diese noch nicht als Rückstellungen verbucht wurden, wie Konventionalstrafen und Reuegelder;
+d) zugesicherte und noch offene Kantonsbeiträge an Einzelvorhaben Dritter ausserhalb von Vereinbarungen mit dem Bund und ausserhalb von Verpflichtungskrediten sowie ohne Beiträge zulasten von Spezialfinanzierungen im Fremdkapital.
 
 8.
 
@@ -1234,13 +1428,13 @@ e) die Einlagen in Fonds und Spezialfinanzierungen;
 f) den Transferaufwand;
 g) die durchlaufenden Beiträge;
 h) den ausserordentlichen Aufwand;
+3
+
+710.110-A1
 i) die Aufwände aufgrund der internen Verrechnungen;
 j) den Fiskalertrag;
 k) die Erträge aus Regalien und Konzessionen;
 l) die Entgelte;
-3
-
-710.110-A1
 m) die verschiedenen Erträge;
 n) den Finanzertrag;
 o) die Entnahmen aus Fonds und Spezialfinanzierungen;
@@ -1270,7 +1464,7 @@ m) Rückzahlungen von Darlehen;
 n) Übertragungen von Beteiligungen;
 o) Rückzahlungen eigener Investitionsbeiträge;
 p) durchlaufende Investitionsbeiträge;
-r) ausserordentliche Investitionseinnahmen.
+q) ausserordentliche Investitionseinnahmen.
 
 11.
 
@@ -1282,18 +1476,39 @@ gegliedert:
 1 Öffentliche Ordnung und Sicherheit, Verteidigung
 2 Bildung
 3 Kultur, Sport und Freizeit, Kirche
-4 Gesundheit
-5 Soziale Sicherheit
-6 Verkehr und Nachrichtenübermittlung
-7 Umweltschutz und Raumordnung
-
 4
 
 710.110-A1
+4
+5
+6
+7
 8
 9
 
+Gesundheit
+Soziale Sicherheit
+Verkehr und Nachrichtenübermittlung
+Umweltschutz und Raumordnung
 Volkswirtschaft
 Finanzen und Steuern
+
+12.
+
+Zusätzliche Angaben
+
+Der Anhang enthält zusätzlich insbesondere:
+a) die funktionale Gliederung der Erfolgs- und Investitionsrechnung;
+b) ein Verzeichnis der Finanzanlagen;
+c) ein Verzeichnis der Liegenschaften;
+d) ein Verzeichnis der Verbindlichkeiten gegenüber der Spezialfinanzierungen und
+der Fonds im Fremdkapital;
+e) den Ausweis des erweiterten Eigenkapitals;
+f) den Ausweis der offenen derivativen Finanzinstrumente;
+g) Angaben zu Ereignissen nach dem Bilanzstichtag;
+h) den Stand der Beanspruchung der Verpflichtungskredite;
+i) ein Verzeichnis der Empfänger von Kantonsbeiträgen von mehr als 3 Millionen
+Franken;
+j) die Finanzkennzahlen.
 
 5
