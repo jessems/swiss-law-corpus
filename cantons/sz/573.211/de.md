@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "573.211"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/86080/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/86084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17510"
 format: "pdf-layout"
 ---
@@ -142,9 +142,9 @@ Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen und Mä
 
 ## C. Patientenapotheken
 
-###### § 13
+###### § 13[^6]
 
-<sup>1</sup> Die Führung einer Patientenapotheke durch Medizinalpersonen bedarf einer kantonalen Bewilligung.
+<sup>1</sup> Die Führung einer Patientenapotheke durch Medizinalpersonen und Naturheilpraktiker bedarf einer kantonalen Bewilligung.
 
 <sup>2</sup> Diese wird zusammen mit der Berufsausübungsbewilligung vom Amt für Gesundheit und Soziales erteilt, wenn die Voraussetzungen dafür erfüllt sind.
 
@@ -194,7 +194,7 @@ Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen Ausku
 
 ###### § 20 Verfahren und Rechtsschutz
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^6].
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^7].
 
 <sup>2</sup> Gegen Verfügungen des Amtes für Gesundheit und Soziales sowie des Kantonsapothekers kann innert 20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden.
 
@@ -214,7 +214,7 @@ Der Regierungsrat legt die Gebühren für die Erteilung von Bewilligungen sowie 
 
 ###### § 23 Änderung eines Erlasses
 
-Die Vollzugsverordnung zur Gesundheitsverordnung[^7] wird wie folgt geändert:
+Die Vollzugsverordnung zur Gesundheitsverordnung[^8] wird wie folgt geändert:
 
 § 7 Bst. s (neu) [Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18 Abs. 2 GesV):]
 
@@ -240,15 +240,16 @@ Die Vollzugsverordnung zur Gesundheitsverordnung[^7] wird wie folgt geändert:
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^8]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.[^9]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b).
+[^1]: GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b) und vom 9. Dezember 2015 (GesV, GS 24-59a).
 [^2]: Bundesgesetz über die Arzneimittel und Medizinprodukte vom 15. Dezember 2000, HMG, SR 812.21, und gestützt darauf erlassenes Verordnungsrecht.
 [^3]: SRSZ 571.110.
 [^4]: Verordnung über die Bewilligungen im Arzneimittelbereich vom 17. Oktober 2001 (Arzneimittel-Bewilligungsverordnung), AMBV, SR 812.212.1.
 [^5]: Neu eingefügt am 11. Februar 2014.
-[^6]: SRSZ 234.110.
-[^7]: SRSZ 571.111; GS 20-492.
-[^8]: Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 in Kraft getreten (Abl 2014 534).
+[^6]: Abs. 1 in der Fassung vom 9. Dezember 2015.
+[^7]: SRSZ 234.110.
+[^8]: SRSZ 571.111; GS 20-492.
+[^9]: Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2836) in Kraft getreten (Abl 2014 534).
