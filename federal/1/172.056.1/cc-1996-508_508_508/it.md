@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Legge federale del 16 dicembre 1994 sugli acquisti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20150401-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli acquisti pubblici
 172.056.1
 
 (LAPub)
-del 16 dicembre 1994 (Stato 1° aprile 2015)
+del 16 dicembre 1994 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;
@@ -91,7 +91,6 @@ g.9 l’Istituto federale di metrologia.
 esercitano in Svizzera attività nei settori dell’erogazione dell’acqua e dell’energia,
 nonché dei trasporti e delle telecomunicazioni e che per tali attività sono soggette
 alla presente legge in virtù del GPA o di altri trattati internazionali.
-
 3 Esso può decidere di applicare la presente legge o singole disposizioni ad altre
 
 commesse pubbliche della Confederazione. L’applicazione è estesa agli offerenti
@@ -153,8 +152,9 @@ Acquisti pubblici. LF
 
 172.056.1
 
-2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le disposizioni della presente legge se:
+2 Nell’assegnazione delle commesse, il committente non è tenuto a seguire le dispo-
 
+sizioni della presente legge se:
 a.
 
 sono minacciati i buoni costumi, l’ordine pubblico e la sicurezza;
@@ -246,7 +246,9 @@ Consiglio federale e Amministrazione federale
 commesse che i servizi automobilistici della Posta Svizzera appaltano
 in esecuzione della loro attività di trasporto passeggeri in Svizzera.10
 
-2 D’intesa con il Dipartimento federale dell’economia, della formazione e della
+2 D’intesa
+
+con il Dipartimento federale dell’economia, della formazione e della
 ricerca11, adegua periodicamente i valori soglia ai dati del GPA.
 
 Art. 7
@@ -256,14 +258,13 @@ Valore della commessa
 1 Una commessa non può essere suddivisa con l’intento di eludere l’applicazione
 
 della presente legge.
-
 2 Se, per la realizzazione di un’opera edile, il committente aggiudica diverse com-
 
 messe edili, è determinante il loro valore complessivo. Il Consiglio federale stabilisce l’ammontare delle singole commesse edili che in ogni caso sottostanno alla presente legge, nonché la loro parte percentuale nel valore globale (clausola bagattellare).
 3 Se il committente aggiudica diverse commesse di forniture o di servizi, simili fra di
-
 loro, o suddivide una commessa di forniture o di servizi in diverse commesse singole
 (lotti), simili fra di loro, il valore della commessa è calcolato in base:
+
 a.
 
 al valore effettivo delle commesse periodiche aggiudicate nel corso degli
@@ -303,9 +304,9 @@ b.
 il committente aggiudica la commessa per prestazioni in Svizzera solo ad
 offerenti che garantiscono il rispetto delle disposizioni in materia di protezione del lavoro e delle condizioni di lavoro della manodopera. Sono determinanti le disposizioni vigenti nel luogo della prestazione;
 
-Aggiornato dall’art. 1 dell’O del DEFR del 22 dic. 2013 sull’adeguamento dei valori
-soglia degli acquisti pubblici per gli anni 2014 e 2015, in vigore il 1° gen. 2014 al 31 dic.
-2015 (RU 2013 4395).
+Aggiornato dall’art. 1 dell’O del DEFR del 23 nov. 2015 sull’adeguamento dei valori
+soglia degli acquisti pubblici per gli anni 2016 e 2017, in vigore il 1° gen. 2016 al 31 dic.
+2017 (RU 2015 4743).
 Nuova espr. giusta il n. I 2 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
 vigore dal 1° gen. 2013 (RU 2012 3655).
 
@@ -335,11 +336,9 @@ Criteri di idoneità
 1 Il committente può esigere dall’offerente la prova dell’idoneità finanziaria, econo-
 
 mica e tecnica. A tal fine, precisa i criteri di idoneità.
-
 2 I criteri e le prove d’idoneità sono resi noti nel bando o nella relativa documenta-
 
 zione.
-
 Art. 10
 
 Sistema di verifica
@@ -347,11 +346,9 @@ Sistema di verifica
 1 Il committente12 può disporre un sistema di verifica dell’idoneità al quale saranno
 
 sottoposti gli offerenti.
-
 2 Gli offerenti che soddisfano i criteri di cui all’articolo 9 vengono iscritti in un
 
 elenco.
-
 3 Il Consiglio federale disciplina la procedura.
 
 Art. 11
@@ -403,6 +400,7 @@ RU 1974 1051).
 Consiglio federale e Amministrazione federale
 
 2 A tal fine tiene conto, per quanto possibile, delle norme internazionali o di quelle
+
 nazionali che traspongono norme internazionali.
 
 Sezione 4: Procedura di aggiudicazione
@@ -413,11 +411,9 @@ Tipi e scelta della procedura
 1 Il committente può appaltare una commessa pubblica nell’ambito di una procedura
 
 libera o selettiva o, a determinate condizioni, mediante trattativa privata.
-
 2 Il Consiglio federale fissa conformemente al GPA le condizioni che consentono la
 
 scelta dell’aggiudicazione mediante trattativa privata.
-
 3 Il Consiglio federale emana norme di concorrenza in materia di progettazione e di
 
 prestazione globale.
@@ -435,11 +431,9 @@ Procedura selettiva
 1 Il committente mette pubblicamente a concorso la commessa prevista.
 2 Tutti i candidati possono presentare una domanda di partecipazione.
 3 Il committente determina, in base all’idoneità giusta l’articolo 9 o 10, i candidati
-
 che possono presentare un’offerta.
-4 Esso può limitarne il numero, se l’aggiudicazione non può essere realizzata effica-
+4 Esso può limitarne il numero, se l’aggiudicazione non può essere realizzata efficacemente. Una concorrenza efficace dev’essere tuttavia garantita.
 
-cemente. Una concorrenza efficace dev’essere tuttavia garantita.
 Art. 16
 
 Aggiudicazione mediante trattativa privata
@@ -496,8 +490,9 @@ b.
 
 nessuna offerta risulti più conveniente dal profilo economico giusta l’articolo 21 capoverso 1.
 
-2 Il Consiglio federale disciplina la procedura secondo i principi della confidenzialità, della forma scritta e della parità di trattamento.
+2 Il Consiglio federale disciplina la procedura secondo i principi della confidenzia-
 
+lità, della forma scritta e della parità di trattamento.
 Art. 21
 
 Criteri d’aggiudicazione
@@ -515,7 +510,6 @@ di lotti. Deve indicarlo nel bando.15
 2 I criteri di aggiudicazione devono essere indicati nei documenti del bando, in
 
 ordine d’importanza.
-
 3 Trattandosi di beni ampiamente standardizzati, l’aggiudicazione dell’appalto può
 
 avvenire anche tenendo conto unicamente del criterio del minor prezzo.
@@ -544,11 +538,10 @@ Conclusione del contratto
 
 caso in cui il Tribunale amministrativo federale abbia attribuito ad un ricorso effetto
 sospensivo giusta l’articolo 28 capoverso 2.
-
 2 Se è pendente una procedura di ricorso contro la decisione di aggiudicazione, il
+
 committente comunica senza indugio la conclusione del contratto al Tribunale
 amministrativo federale.
-
 Art. 23
 
 Notificazione di decisioni
@@ -639,7 +632,6 @@ Ricorso
 1 Contro le decisioni del committente è ammesso il ricorso al Tribunale amministra-
 
 tivo federale.
-
 2 Il Tribunale amministrativo federale informa senza indugio il committente sulla
 
 proposizione del ricorso.
@@ -709,11 +701,10 @@ Decisione su ricorso
 1 Il Tribunale amministrativo federale decide esso stesso nel merito o rimanda la
 
 pratica al committente con istruzioni vincolanti.
-
 2 Se il ricorso si rivela giustificato e il contratto con l’offerente è già stato concluso,
+
 il Tribunale amministrativo federale accerta unicamente in quale misura la decisione
 impugnata violi il diritto federale.
-
 Art. 3321
 
 Revisione
@@ -731,11 +722,9 @@ o 33.
 2 La responsabilità di cui al capoverso 1 si limita alle spese indispensabili a carico
 
 dell’offerente, in relazione con la procedura di aggiudicazione e di ricorso.
-
 3 Per il rimanente, si applica la legge federale del 14 marzo 195822 sulla responsabi-
 
 lità.
-
 Art. 35
 
 Domanda di risarcimento dei danni e termine
@@ -743,7 +732,6 @@ Domanda di risarcimento dei danni e termine
 1 L’offerente presenta una domanda di risarcimento dei danni presso il committente.
 
 Il Consiglio federale designa il servizio cui spetta la decisione.
-
 2 Contro la decisione è ammissibile il ricorso al Tribunale amministrativo federale.23
 
 20
