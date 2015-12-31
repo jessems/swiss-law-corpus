@@ -3,206 +3,141 @@ jurisdiction: "NW"
 number: "922.1"
 title: "Verordnung über das Baden in öffentlichen Gewässern"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63025/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/922.1/versions/671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11986"
-format: "pdf"
+format: "lexwork"
 ---
 
-922.1 Verordnung über das Baden in öffentlichen Gewässern
-vom 27. September 1976 1
+922.1
+
+Verordnung<br>über das Baden in öffentlichen Gewässern
+
+vom 27.09.1976 (Stand 01.01.2016)
+
 Der Regierungsrat,
+
 gestützt auf Art. 64 Ziff. 1 der Kantonsverfassung,
+
 beschliesst:
-I.
 
-ÖFFENTLICHE STRANDBÄDER
+# 1 Öffentliche Strandbäder
 
-§ 1
+###### § 1 Begriff
 
-Begriff
+<sup>1</sup> Bäder, die ihre Einrichtungen jedermann gegen Entgelt zur Verfügung stellen, gelten als öffentliche Strandbäder.
 
-Bäder, die ihre Einrichtungen jedermann gegen Entgelt zur Verfügung stellen, gelten als öffentliche Strandbäder.
-§ 2
+###### § 2 Bademeister 1. Anstellung
 
-Bademeister
-1. Anstellung
+<sup>1</sup> Jedes öffentliche Strandbad ist der Aufsicht eines Bademeisters zu unterstellen.
 
-1 Jedes öffentliche Strandbad ist der Aufsicht eines Bademeisters zu unterstellen.
-2 Für den Fall der Verhinderung des Bademeisters ist ein Stellvertreter zu bezeichnen.
+<sup>2</sup> Für den Fall der Verhinderung des Bademeisters ist ein Stellvertreter zu bezeichnen.
 
-§ 3
+###### § 3 2. Fähigkeitsausweis
 
-2. Fähigkeitsausweis
+<sup>1</sup> Der Bademeister und dessen Stellvertreter müssen im Besitze des Brevets I der Schweizerischen Lebensrettungsgesellschaft sein.
 
-Der Bademeister und dessen Stellvertreter müssen im Besitze des Brevets I der Schweizerischen
-Lebensrettungsgesellschaft sein.
-§ 4
+###### § 4 3. Aufgaben
 
-3. Aufgaben
+<sup>1</sup> Der Bademeister hat während der ganzen Dauer des Badebetriebes anwesend zu sein und die Badegäste dauernd zu beaufsichtigen; er darf keiner Tätigkeit nachgehen, welche die Beaufsichtigung beeinträchtigt.
 
-1 Der Bademeister hat während der ganzen Dauer des Badebetriebes anwesend zu sein und die Badegäste dauernd
-zu beaufsichtigen; er darf keiner Tätigkeit nachgehen, welche die Beaufsichtigung beeinträchtigt.
-2 Bei Unfällen oder Gefahr von Unfällen hat er sofort Hilfe zu leisten und die notwendigen Massnahmen anzuordnen.
+<sup>2</sup> Bei Unfällen oder Gefahr von Unfällen hat er sofort Hilfe zu leisten und die notwendigen Massnahmen anzuordnen.
 
-§ 5
+###### § 5 Einrichtungen 1. Nichtschwimmerabteil
 
-Einrichtungen
-1. Nichtschwimmerabteil
+<sup>1</sup> Das Nichtschwimmerabteil muss deutlich bezeichnet und mindestens durch gut sichtbare Tafeln vom Schwimmerabteil abgegrenzt werden.
 
-Das Nichtschwimmerabteil muss deutlich bezeichnet und mindestens durch gut sichtbare Tafeln vom Schwimmerabteil
-abgegrenzt werden.
-§ 6
+###### § 6 2. Rettungs- und Sanitätsmaterial
 
-2. Rettungs- und Sanitätsmaterial
+<sup>1</sup> In jedem öffentlichen Strandbad muss mindestens folgendes Rettungs- und Sanitätsmaterial zum sofortigen Einsatz bereit stehen:
 
-In jedem öffentlichen Strandbad muss mindestens folgendes Rettungs- und Sanitätsmaterial zum sofortigen Einsatz
-bereit stehen:
-1.
+- 1. ein geeignetes Rettungsboot, das nicht ausgemietet werden darf;
+- 2. zwei Rettungsringe mit Sicherheitsseil;
+- 3. zwei Rettungsbälle;
+- 4. eine Rettungsleine;
+- 5. eine Rettungsstange mit Schlaufe;
+- 6. ein Rettungsgurt mit Sicherungsseil;
+- 7. ein Sinkeisen mit Seil und Markierungsblock;
+- 8. eine Taucherbrille und ein Paar Schwimmflossen;
+- 9. zwei Wolldecken;
+- 10. ein Sanitätskasten mit dem gebräuchlichen Sanitätsmaterial;
+- 11. ein Wiederbelebungsgerät (Ambugerät).
 
-ein geeignetes Rettungsboot, das nicht ausgemietet werden darf;
+###### § 7 3. Telefon
 
-2.
+<sup>1</sup> Jedes öffentliche Strandbad muss über einen Telefonanschluss verfügen.
 
-zwei Rettungsringe mit Sicherheitsseil;
+<sup>2</sup> Beim Telefon ist eine Liste mit den Telefonnummern der in der Umgebung praktizierenden Ärzte, des Kantonsspitals sowie der Kantonspolizei anzubringen.
 
-3.
+###### § 8 4. Sanitätszimmer
 
-zwei Rettungsbälle;
+<sup>1</sup> In jedem öffentlichen Strandbad muss ein hinreichend grosses Sanitätszimmer zur Verfügung stehen.
 
-4.
+<sup>2</sup> Im Sanitätszimmer dürfen ausschliesslich das Sanitätsmaterial und die Einrichtungen für die Erste Hilfe eingelagert werden.
 
-eine Rettungsleine;
+# 2 Private Strandbäder
 
-5.
+###### § 9 Begriff
 
-eine Rettungsstange mit Schlaufe;
+<sup>1</sup> Strandbäder, die nur einem eng begrenzten Personenkreis, zum Beispiel Gästen eines Hotels usw., zugänglich sind, gelten als private Strandbäder.
 
-6.
+###### § 10 Sanitäts- und Rettungsmaterial
 
-ein Rettungsgurt mit Sicherungsseil;
+<sup>1</sup> In den privaten Strandbädern muss mindestens folgendes Rettungsmaterial zum sofortigen Einsatz bereit stehen:
 
-7.
+- 1. ein Rettungsring mit Sicherheitsseil;
+- 2. zwei Rettungsbälle.
 
-ein Sinkeisen mit Seil und Markierungsblock;
+###### § 11 Weitere Vorschriften
 
-8.
+<sup>1</sup> Sofern der Umfang des Badebetriebes es rechtfertigt, kann das zuständige Departement die für die öffentlichen Strandbäder geltenden Vorschriften ganz oder teilweise auch für einzelne private Strandbäder anwendbar erklären.
 
-eine Taucherbrille und ein Paar Schwimmflossen;
+# 3 Ausserhalb von Strandbädern
 
-9.
+###### § 12 Badeverbote
 
-zwei Wolldecken;
+<sup>1</sup> Der Regierungsrat kann nach Anhören der Grundeigentümer und des zuständigen Gemeinderates Badeverbote für bestimmte Uferabschnitte erlassen.
 
-10.
+<sup>2</sup> Solche Verbote sind im Amtsblatt zu veröffentlichen und im Gelände kenntlich zu machen.
 
-ein Sanitätskasten mit dem gebräuchlichen Sanitätsmaterial;
+# 4 Straf- und Schlussbestimmungen
 
-11.
+###### § 13 Strafbestimmungen
 
-ein Wiederbelebungsgerät (Ambugerät).
+<sup>1</sup> Widerhandlungen gegen diese Verordnung werden vom Strafrichter mit Busse bestraft. \*
 
-§ 7
+###### § 14 Vollzug
 
-3. Telefon
+<sup>1</sup> Für den Vollzug sind die Polizeiorgane und die Gemeinderäte verantwortlich.
 
-1 Jedes öffentliche Strandbad muss über einen Telefonanschluss verfügen.
-2 Beim Telefon ist eine Liste mit den Telefonnummern der in der Umgebung praktizierenden Ärzte, des Kantonsspitals
+<sup>2</sup> Sie haben jederzeit das Recht, die Strandbäder zu betreten und die Einrichtungen sowie die Einhaltung der übrigen Bestimmungen dieser Verordnung zu kontrollieren.
 
-sowie der Kantonspolizei anzubringen.
-§ 8
+###### § 15 \* …
 
-4. Sanitätszimmer
+###### § 16 Rechtskraft
 
-1 In jedem öffentlichen Strandbad muss ein hinreichend grosses Sanitätszimmer zur Verfügung stehen.
-2 Im Sanitätszimmer dürfen ausschliesslich das Sanitätsmaterial und die Einrichtungen für die Erste Hilfe eingelagert
-werden.
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-II.
+<sup>2</sup> Sie tritt gemäss Art. 46 des Organisationsgesetzes[^1] in Kraft.
 
-PRIVATE STRANDBÄDER
-
-§ 9
-
-Begriff
-
-Strandbäder, die nur einem eng begrenzten Personenkreis, zum Beispiel Gästen eines Hotels usw., zugänglich sind,
-gelten als private Strandbäder.
-§ 10
-
-Sanitäts- und Rettungsmaterial
-
-In den privaten Strandbädern muss mindestens folgendes Rettungsmaterial zum sofortigen Einsatz bereit stehen:
-1.
-
-ein Rettungsring mit Sicherheitsseil;
-
-2.
-
-zwei Rettungsbälle.
-
-§ 11
-
-Weitere Vorschriften
-
-Sofern der Umfang des Badebetriebes es rechtfertigt, kann das zuständige Departement die für die öffentlichen
-Strandbäder geltenden Vorschriften ganz oder teilweise auch für einzelne private Strandbäder anwendbar erklären.
-III.
-
-AUSSERHALB VON STRANDBÄDERN
-
-§ 12
-
-Badeverbote
-
-1 Der Regierungsrat kann nach Anhören der Grundeigentümer und des zuständigen Gemeinderates Badeverbote für
-bestimmte Uferabschnitte erlassen.
-2 Solche Verbote sind im Amtsblatt zu veröffentlichen und im Gelände kenntlich zu machen.
-
-IV.
-
-STRAF- UND SCHLUSSBESTIMMUNGEN
-
-§ 13
-
-Strafbestimmungen
-
-Widerhandlungen gegen diese Verordnung werden vom Strafrichter mit Busse 3 bestraft.
-§ 14
-
-Vollzug
-
-1 Für den Vollzug sind die Polizeiorgane und die Gemeinderäte verantwortlich.
-2 Sie haben jederzeit das Recht, die Strandbäder zu betreten und die Einrichtungen sowie die Einhaltung der übrigen
-Bestimmungen dieser Verordnung zu kontrollieren.
-
-§ 15
-
-Rechtsmittel
-
-1 Verfügungen des zuständigen Departements können binnen 20 Tagen seit erfolgter Zustellung beim Regierungsrat
-angefochten werden; dieser entscheidet endgültig.
-2 Verfügungen des Regierungsrates können binnen 20 Tagen seit Zustellung oder Publikation an das
-Verwaltungsgericht weitergezogen werden.
-
-§ 16
-
-Rechtskraft
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 2 in Kraft.
-3 Alle mit ihr im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 13. Mai
-1963 betreffend Schutz der öffentlichen Sicherheit und Sittlichkeit beim Badebetrieb.
-
-Endnoten
-1
+<sup>3</sup> Alle mit ihr im Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Verordnung vom 13. Mai 1963 betreffend Schutz der öffentlichen Sicherheit und Sittlichkeit beim Badebetrieb.
 
 A 1976, 1236; 1977, 1297
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 151.1 (heute aufgehoben)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.09.1976 | 02.12.1976 | Erlass | Erstfassung | A 1976, 1236; 1977, 1297 |
+| 25.10.2006 | 01.01.2007 | § 13 Abs. 1 | geändert | A 2006, 1705, A 2007, 5 |
+| 03.11.2015 | 01.01.2016 | § 15 | aufgehoben | A 2015, 1771 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.09.1976 | 02.12.1976 | Erstfassung | A 1976, 1236; 1977, 1297 |
+| § 13 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
+| § 15 | 03.11.2015 | 01.01.2016 | aufgehoben | A 2015, 1771 |
+
+[^1]: NG 151.1 (heute aufgehoben)
