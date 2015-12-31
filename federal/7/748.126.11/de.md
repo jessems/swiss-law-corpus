@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/424_441_450"
 title: "Verordnung vom 17. März 1955 über die Organisation und den Einsatz des Such- und Rettungsdienstes der zivilen Luftfahrt (VSR)"
 short: "VSR"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/424_441_450/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-424_441_450-20020101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/424_441_450/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-424_441_450-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,31 +18,27 @@ der zivilen Luftfahrt
 748.126.11
 
 (VSR)1
-vom 17. März 1955 (Stand am 18. Dezember 2001)
+vom 17. März 1955 (Stand am 1. Januar 2016)
 
 Das Bundesamt für Zivilluftfahrt2,
 gestützt auf Artikel 22 des Luftfahrtgesetzes vom 21. Dezember 19483,
 sowie die Verordnung vom 7. November 20014 über den Such- und Rettungsdienst
 der zivilen Luftfahrt,5
 verordnet:
+
 Art. 16
 1 Das Gebiet der Schweiz und das des Fürstentums Liechtenstein bilden einen einzi-
 
 gen Such- und Rettungsbezirk. Seine Begrenzung fällt mit der Landesgrenze der
 Schweiz und derjenigen des Fürstentums Liechtenstein zusammen.
-2 Die Schweizerische Rettungsflugwacht (Rega) wird als schweizerische Leitstelle
+2 Die
 
-des Such- und Rettungsdienstes der zivilen Luftfahrt bezeichnet. Das Bundesamt für
-Zivilluftfahrt gibt im Luftfahrthandbuch (AIP) Schweiz, Kapitel SAR, an, wie die
-Leitstelle zu erreichen ist.
+Kantonspolizei Zürich wird als schweizerische Leitstelle des Such- und
+Rettungsdienstes der zivilen Luftfahrt bezeichnet. Das Bundesamt für Zivilluftfahrt
+gibt im Luftfahrthandbuch (AIP)7 Schweiz, Kapitel SAR, an, wie die Leitstelle zu
+erreichen ist.8
 3 Die Suchmassnahmen werden von der Luftwaffe durchgeführt.
 4 Die Einzelheiten werden vertraglich vereinbart.
-
-Art. 27
-Die Kontrollzentren für den Luftverkehr, die Flugplatzleiter und die übrigen Organe
-der Luftpolizei geben der Leitstelle auf dem raschesten Wege Bericht, wenn ein
-Luftfahrzeug mit den Organen der Flugsicherung keine Verbindung mehr besitzt
-oder wenn es überfällig ist.
 
 AS 1955 424
 1
@@ -61,8 +57,12 @@ Fassung gemäss Ziff. I der V des BAZL vom 9. Nov. 2001, in Kraft seit 1. Jan. 2
 Fassung gemäss Ziff. I der V des BAZL vom 9. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3094).
 7
-Fassung gemäss Ziff. I der V des BAZL vom 9. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3094).
+Das AIP (Aeronautical Information Publication) kann gegen Bezahlung bei Skyguide,
+Postfach 23, 8602 Wangen bei Dübendorf, www.skyguide.ch bezogen oder kostenlos
+beim BAZL, Mühlestrasse 2, 3063 Ittigen eingesehen werden.
+8
+Fassung gemäss Ziff. I der V des BAZL vom 7. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3707).
 
 1
 
@@ -70,6 +70,11 @@ Fassung gemäss Ziff. I der V des BAZL vom 9. Nov. 2001, in Kraft seit 1. Jan. 2
 
 Luftfahrt
 
+Art. 29
+Die Kontrollzentren für den Luftverkehr, die Flugplatzleiter und die übrigen Organe
+der Luftpolizei geben der Leitstelle auf dem raschesten Wege Bericht, wenn ein
+Luftfahrzeug mit den Organen der Flugsicherung keine Verbindung mehr besitzt
+oder wenn es überfällig ist.
 Art. 3
 1 Die Leitstelle benachrichtigt den Staat, in dem das Luftfahrzeug eingetragen ist,
 
@@ -84,7 +89,7 @@ Die Leitstelle versucht, alle irgendwie erhältlichen Angaben über das Luftfahr
 (Flugplan, Fluganmeldung, vorgesehene Ausweichflugplätze, Notlandung, Unfall
 usw.) zu beschaffen, den zurückgelegten Flugweg zu ermitteln und das Suchgebiet
 abzugrenzen.
-Art. 58
+Art. 510
 Die Kontrollzentren für den Luftverkehr versuchen, mit dem Luftfahrzeug Kontakt
 aufzunehmen und dessen Standort in der Luft oder am Boden ausfindig zu machen.
 Art. 6
@@ -97,24 +102,28 @@ Notlandung vorgenommen hat.
 die nötigen Einrichtungen verfügen, die Funkverbindung mit dem Luftfahrzeug herzustellen oder seine Ausstrahlungen aufzunehmen.
 Art. 7
 Die Leitstelle kann die Bevölkerung durch Presse und Rundspruch einladen, Beobachtungen bekanntzugeben, die zur Auffindung des Luftfahrzeuges dienen können.
+
+9
+10
+
+2
+
+Fassung gemäss Ziff. I der V des BAZL vom 9. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3094).
+Fassung gemäss Ziff. I der V vom 23. Jan. 1996, in Kraft seit 1. März 1996
+(AS 1996 767).
+
+Organisation und den Einsatz des Such- und Rettungsdienstes
+der zivilen Luftfahrt. V
+
+748.126.11
+
 Art. 8
 In räumlich beschränkten Suchgebieten können Nachforschungen durch Suchgruppen am Boden angeordnet werden.
 Art. 9
 1 Die erste Hilfe wird in der Regel durch die örtlichen Behörden geleistet und, wenn
 
 nötig, durch zusätzliche Hilfeleistungen der Leitstelle ergänzt.
-
-8
-
-2
-
-Fassung gemäss Ziff. I der V vom 23. Jan. 1996, in Kraft seit 1. März 1996
-(AS 1996 767).
-
-Organisation und Einsatz des Such- und Rettungsdienstes
-
-748.126.11
-
 2 Sofern sich das Wrack in schwer zugänglichem Gebiet befindet, kann die Leitstelle
 
 Bergungsmassnahmen durch Kolonnen am Boden oder mit Luftfahrzeugen anordnen.
@@ -136,8 +145,8 @@ Decken und Schutzkleidung
 
 Schwarz:
 
-Übriges Material, Funkgeräte, Kochapparate, Werkzeuge,
-Orientierungsmittel, Küchengeräte usw.
+Übriges Material, Funkgeräte, Kochapparate, Werkzeuge, Orien
+tierungsmittel, Küchengeräte usw.
 
 2 Enthält eine Packung Material verschiedener Gruppen, so sind Streifen aller in
 
@@ -161,16 +170,23 @@ Such- und Rettungsmannschaften nach dem internationalen Schlüssel B.
 
 verstanden haben, bestätigen es durch Abwurf einer Meldung oder durch Schwenken
 des Luftfahrzeuges um die Längsachse.
-Art. 13
-Diese Verordnung tritt am 1. Mai 1955 in Kraft.
 
 3
 
 748.126.11
+Art. 13
+Diese Verordnung tritt am 1. Mai 1955 in Kraft.
+
+4
 
 Luftfahrt
 
-Anhang9
+748.126.11
+
+Organisation und den Einsatz des Such- und Rettungsdienstes
+der zivilen Luftfahrt. V
+
+Anhang11
 (Art. 12)
 
 Internationaler Schlüssel A für die Zeichengebung
@@ -209,7 +225,7 @@ Y
 
 Begeben uns in diese Richtung
 
-↑
+
 
 Die Zeichen können mit Streifen aus Tuch oder Fallschirmstoff, mit Holzstücken
 oder mit Steinen ausgelegt werden; sie können auch mit Fussspuren in den Boden
@@ -264,11 +280,17 @@ in dieser Richtung befindet
 
 Haben nichts gefunden. Suchen weiter
 
-9
-
-4
+11
 
 NN
 
 Fassung gemäss Ziff. I der V des BAZL vom 8. Okt. 1981, in Kraft seit 1. Dez. 1981
 (AS 1981 1736).
+
+5
+
+748.126.11
+
+6
+
+Luftfahrt

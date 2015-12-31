@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/424_441_450"
 title: "Ordonnance du 17 mars 1955 concernant l'organisation et le fonctionnement du service de recherches et de sauvetage de l'aviation civile (ORS)"
 short: "ORS"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/424_441_450/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-424_441_450-20020101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/424_441_450/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-424_441_450-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,30 +18,24 @@ de l’aviation civile
 748.126.11
 
 (ORS)1
-du 17 mars 1955 (Etat le 18 décembre 2001)
+du 17 mars 1955 (Etat le 1er janvier 2016)
 
 L’Office fédéral de l’aviation civile2,
 vu l’art. 22 de la loi fédérale du 21 décembre 1948 sur l’aviation3
 et l’ordonnance du 7 novembre 2001 concernant le service de recherches et
 de sauvetage de l’aviation civile4,5
 arrête:
+
 Art. 16
 1 Les territoires de la Confédération suisse et de la Principauté du Liechtenstein
 
 constituent une seule région de recherches et de sauvetage. Cette dernière est délimitée par les frontières nationales respectives.
-2 La Garde aérienne suisse de sauvetage (Rega) est désignée comme centre suisse de
+2 La police cantonale de Zurich est désignée comme centre suisse de coordination de
 
-coordination de recherches et de sauvetage de l’aviation civile. Ce centre peut être
-atteint conformément aux indications contenues dans la Publication d’information
-aéronautique (AIP) Suisse, chapitre SAR.
+recherches et de sauvetage de l’aviation civile. Ce centre peut être atteint conformément aux indications contenues dans la Publication d’information aéronautique
+(AIP)7 Suisse, chapitre SAR.8
 3 Les opérations de recherches sont exécutées par les Forces Aériennes.
 4 Les modalités sont fixées par contrat.
-
-Art. 27
-Les centres de contrôle de la circulation aérienne, les chefs d’aérodromes et les
-autres organes de la police aérienne font rapport au centre de coordination par les
-voies les plus rapides, lorsqu’un aéronef a perdu la liaison avec les organes de
-contrôle ou que son retard dépasse les marges admises.
 
 RO 1955 441
 1
@@ -60,15 +54,22 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAC du 9 nov. 2001, en vigueur d
 Nouvelle teneur selon le ch. I de l’O de l’OFAC du 9 nov. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3094).
 7
-Nouvelle teneur selon le ch. I de l’O de l’OFAC du 9 nov. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3094).
+L’AIP (Aeronautical Information Publication) peut être obtenue contre paiement auprès
+de Skyguide, CP 23, 8602 Wangen bei Dübendorf, www.skyguide.ch, ou consultée gratuitement auprès de l’OFAC, Mühlestrasse 2, 3063 Ittigen.
+8
+Nouvelle teneur selon le ch. I de l’O de OFAC du 7 sept. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 3707).
 
 1
 
 748.126.11
 
-Avitation
+Aviation
 
+Art. 29
+Les centres de contrôle de la circulation aérienne, les chefs d’aérodromes et les
+autres organes de la police aérienne font rapport au centre de coordination par les
+voies les plus rapides, lorsqu’un aéronef a perdu la liaison avec les organes de contrôle ou que son retard dépasse les marges admises.
 Art. 3
 1 S’il déclenche des opérations de recherches, le centre de coordination l’annonce à
 
@@ -81,7 +82,7 @@ Art. 4
 Le centre de coordination cherche à obtenir tous les renseignements disponibles sur
 l’aéronef (plan de vol, avis de vol, aérodromes d’évitement prévus, atterrissage
 forcé, accidents, etc.), à reconstruire l’itinéraire suivi et à localiser la zone de recherches.
-Art. 58
+Art. 510
 Les centres de contrôle de la circulation aérienne cherchent à prendre contact avec
 l’aéronef et à déterminer sa position, en l’air ou au sol.
 Art. 6
@@ -97,6 +98,21 @@ toutes observations de nature à aider à retrouver l’aéronef.
 Art. 8
 Certaines opérations de recherches, dans des secteurs limités, peuvent être confiées à
 des patrouilles terrestres.
+9
+10
+
+2
+
+Nouvelle teneur selon le ch. I de l’O de l’OFAC du 9 nov. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3094).
+Nouvelle teneur selon le ch. I de l’O de l’OFAC du 23 janv. 1996, en vigueur depuis le
+1er mars 1996 (RO 1996 767).
+
+Organisation et fonctionnement du service de recherches et de sauvetage
+de l’aviation civile. O
+
+748.126.11
+
 Art. 9
 1 En règle générale, les premiers secours sont portés par les autorités locales, aux-
 
@@ -104,17 +120,6 @@ quelles le centre de coordination fournit des renforts en cas de nécessité.
 2 Si l’épave se trouve en un lieu difficilement accessible, le centre de coordination
 
 peut faire exécuter les opérations de secours et de sauvetage par des colonnes terrestres ou à l’aide d’aéronefs.
-8
-
-2
-
-Nouvelle teneur selon le ch. I de l’O de l’OFAC du 23 janv. 1996, en vigueur depuis le
-1er mars 1996 (RO 1996 767).
-
-Service de recherches et de sauvetage. Organisation et fonctionnement.
-
-748.126.11
-
 Art. 10
 1 Le contenu des colis de secours lancés par aéronefs aux survivants est indiqué par
 
@@ -133,8 +138,8 @@ Couvertures et vêtements protecteurs
 
 Noir:
 
-Matériels divers, appareils radio, réchauds, haches, boussoles,
-ustensiles de cuisine, etc.
+Matériels divers, appareils radio, réchauds, haches, boussoles, usten
+siles de cuisine, etc.
 
 2 Si des articles de groupes différents sont lancés dans un seul colis, le colis porte
 
@@ -164,13 +169,12 @@ La présente ordonnance entre en vigueur le 1er mai 1955.
 
 748.126.11
 
-Avitation
+Aviation
 
-Annexe9
-(Art. 12)
+Annexe11
+(art. 12)
 
-Code international A de signaux visuels sol-air
-à l’usage des survivants
+Code international A de signaux visuels sol-air à l’usage des survivants
 Numéro
 
 Message
@@ -205,15 +209,15 @@ Y
 
 Nous dirigeons dans cette direction
 
-↑
+
 
 Les signaux peuvent être formés à l’aide de bandes de toile ou de tissu de parachute,
 de morceaux de bois ou de pierres; ils peuvent consister en empreintes tracées avec
 les pieds ou d’une autre manière sur le sol ou dans la neige.
 Autant que possible, les signaux mesureront au moins 2,5 m et se détacheront visiblement du fond.
 
-Code international B de signaux visuels sol-air à l’usage
-des équipes de recherches et de sauvetage au sol
+Code international B de signaux visuels sol-air à l’usage des équipes de
+recherches et de sauvetage au sol
 Numero
 
 Message
@@ -256,7 +260,7 @@ Avons appris que l’aéronef est dans cette direction
 
 N’avons rien trouvé. Poursuivons les recherches
 
-9
+11
 
 4
 
