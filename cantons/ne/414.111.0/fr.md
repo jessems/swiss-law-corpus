@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60016/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/60018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ formation et le perfectionnement professionnels
 
 Etat au
 er
-1 août 2013
+1 janvier 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -42,15 +42,15 @@ des personnes
 assujetties
 2
 
-Abrogé
+Abrogé.
 
 3
 
-Abrogé
+Abrogé.
 
 4
 
-Abrogé
+Abrogé.
 
 Taxation d'office
 
@@ -100,40 +100,26 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 414.111.0
 Frais administratifs Art. 57) 1Les caisses perçoivent pour leurs tâches une indemnisation
 des caisses
-forfaitaire correspondant à 3% de la totalité des montants facturés au titre de la
+forfaitaire correspondant à 0.017‰ de la masse salariale servant de base à la
 
-contribution du fonds.
+facturation de la contribution au fonds.
 2
 
-Abrogé
+Abrogé.
 
-Restitution aux
-entreprises de la
-contribution
-relative à du
-personnel occupé
-à titre accessoire
-
-Art. 68)
-
-Restitution
-partielle
-exceptionnelle
-
-Art. 79)
-
+Art. 6 et 78)
 Voies de droit
 
-Art. 810) Les décisions des caisses peuvent faire l'objet d'une opposition dans
+Art. 89) Les décisions des caisses peuvent faire l'objet d'une opposition dans
 un délai de trente jours auprès de la caisse. La décision sur opposition peut
 faire l'objet d'un recours auprès du Tribunal cantonal conformément à la loi sur
-la procédure et la juridiction administratives (LPJA), du 27 juin 197911).
+la procédure et la juridiction administratives (LPJA), du 27 juin 197910).
 
 lI. Conditions de prise en charge des actions
 Prestations du
 fonds
 
-Art. 912) 1Le fonds contribue au financement d'actions en principe
+Art. 911) 1Le fonds contribue au financement d'actions en principe
 innovatrices, de caractère général et touchant le maximum de bénéficiaires
 dans la profession ou le secteur concerné.
 2
@@ -150,9 +136,9 @@ La participation fait l'objet d'une décision du conseil.
 
 Directives
 
-Art. 11 1Le conseil fixe des directives arrêtant des plafonds ou des montants
-forfaitaires quant à la prise en charge des actions mentionnées à l'article 3
-lettres b à h de la loi.
+Art. 1112) 1Le conseil fixe des directives arrêtant des plafonds ou des
+montants forfaitaires quant à la prise en charge des actions mentionnées à
+l'article 3, lettres b) à m) de la loi.
 2
 
 En ce qui concerne l'organisation de cours, sont en particulier pris en compte
@@ -160,31 +146,6 @@ les postes suivants:
 a) salaires et frais liés à l'enseignement;
 b) frais liés à l'occupation de salles;
 c) matériel didactique.
-
-7)
-
-er
-
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) avec effet rétroactif au 1 janvier
-2001, A du 22 décembre 2004 (FO 2004 N° 101) et A du 21 mai 2010 (FO 2010 N° 21)
-8)
-Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
-9)
-Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
-10)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 21 mai 2010 (FO 2010 N° 21) et A
-er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-11)
-RSN 152.130
-12)
-Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
-
-2
-
-414.111.0
-Cas particulier
-
 Art. 1213)
 
 lII. Demande de participation aux actions
@@ -195,13 +156,36 @@ demandes
 Art. 13 La demande de participation financière doit être adressée au conseil
 au moyen du formulaire ad hoc. Il doit en tout cas indiquer:
 a) les nom et adresse du requérant;
+7)
+
+Teneur selon A du 22 décembre 2004 (FO 2004 N° 101), A du 21 mai 2010 (FO 2010 N°
+er
+21) et A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+8)
+Abrogés par A du 21 mai 2010 (FO 2010 N° 21)
+9)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 21 mai 2010 (FO 2010 N° 21) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+10)
+RSN 152.130
+11)
+Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
+12)
+er
+Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+13)
+Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
+
+2
+
+414.111.0
 b) l'identité de la ou des personnes responsables de la demande;
 c) la nature de l'action prévue, au sens de l'article 3 de la loi;
 d) le contenu de l'action, sa durée, son époque et sa périodicité;
 e) les effectifs et les caractéristiques des bénéficiaires;
 f) le budget détaillé (y compris les subventions fédérales et cantonales
 éventuelles).
-
 Délai
 
 Art. 1414) La demande doit être adressée au plus tard douze mois après le
@@ -240,6 +224,40 @@ omettant volontairement de signaler certains faits.
 
 La poursuite pénale est réservée.
 
+Art. 18a15) 1Pour contrôler les aides versées, l'administration du fonds est en
+droit d'accéder aux systèmes d'informations des entités et aux données visées
+à l'article 15bis de la loi.
+2
+
+L'accès est restreint aux données relatives à l'identification d'une personne en
+formation, en particulier les données d'identité avec date de naissance, aux
+caractéristiques de la formation suivie, notamment la nature, la durée, les
+réussites, échecs et redoublements à l'exclusion des notes, ainsi qu'aux
+identifications et coordonnées des intervenants.
+3
+
+Le fonds peut conserver, pour les buts visés à l'alinéa premier:
+
+- les données d'identité de la personne en formation, y compris l'identifiant
+utilisé dans le système de formation;
+- les caractéristiques du contrat de formation, notamment nature, début et fin;
+- l'identification et les coordonnées des employeurs, écoles ou responsables
+de formation.
+14)
+15)
+
+Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
+er
+Introduit par A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+
+3
+
+414.111.0
+4
+
+Les données peuvent être conservées 10 ans. Les dispositions réglementant
+les archives de l'Etat sont applicables pour le surplus.
+
 V. Collaboration entre direction et caisses
 Art. 19 1Le conseil et les caisses collaborent dans l'application des
 dispositions légales et réglementaires.
@@ -247,25 +265,16 @@ dispositions légales et réglementaires.
 
 Ils peuvent constituer un organe de liaison.
 
-13)
-14)
-
-Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
-Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
-
-3
-
-414.111.0
 VI. Conseil de direction
 Nomination et
 composition
 
-Art. 2015) 1Le conseil est composé de six membres nommés par le Conseil
+Art. 2016) 1Le conseil est composé de six membres nommés par le Conseil
 d'Etat pour une période législative, renouvelable, à savoir:
 a) deux représentants de l'Etat:
-– un représentant du service de la formation professionnelle;
-– un représentant du Département de l'éducation et de la famille (ci-après:
-le département);
+– un représentant, chargé au sein de l'Etat de questions de formation
+professionnelle;
+– un représentant du Département de l'éducation et de la famille17) (ciaprès: le département);
 b) deux représentants des associations patronales;
 c) deux représentants des syndicats.
 2
@@ -298,6 +307,20 @@ présents.
 
 Deux de ses membres peuvent en demander la convocation.
 
+16)
+17)
+
+4
+
+er
+
+Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+414.111.0
 Procédure de vote
 
 Art. 23
@@ -328,16 +351,6 @@ Indemnités
 
 Art. 25 Les membres du conseil reçoivent une indemnité.
 
-15)
-
-4
-
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-
-414.111.0
 Groupe de travail
 et experts
 
@@ -355,7 +368,7 @@ Art. 27 Une fiduciaire assure le contrôle de la gestion du fonds.
 VII. Administration
 Compétences
 
-Art. 2816) 1L'administrateur animateur est chargé de la promotion du fonds
+Art. 2818) 1L'administrateur animateur est chargé de la promotion du fonds
 auprès des bénéficiaires potentiels. A cet effet, il a pour attributions de:
 a) représenter et promouvoir le fonds dans diverses manifestations et visites
 d'entreprises;
@@ -385,6 +398,13 @@ potentiels
 Art. 29 L'administrateur assure le lien avec les bénéficiaires potentiels. Il les
 conseille et les assiste en vue de la préparation de leurs requêtes.
 
+18)
+
+Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
+
+5
+
+414.111.0
 Cahier des
 charges
 
@@ -399,17 +419,11 @@ employeurs assujettis au fonds, le transfert de 800.000 francs du fonds pour
 l'encouragement des études et de la formation professionnelle permet le
 financement du dispositif et la prise en charge d'actions.
 
-16)
-
-Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
-
-5
-
-414.111.0
 Recours
 
-Art. 32 Les décisions du conseil peuvent faire l'objet d'un recours au Conseil
-d'Etat, dans les trente jours dès leur communication.
+Art. 3219) Les décisions du conseil peuvent faire l'objet d'un recours au
+Département de l'éducation et de la famille, dans les trente jours dès leur
+communication.
 
 Entrée en vigueur
 
@@ -418,12 +432,16 @@ Art. 33 Le présent règlement entre en vigueur immédiatement.
 Exécution et
 publication
 
-Art. 3417) Le département est chargé de l'exécution du présent règlement qui
+Art. 3420) Le département est chargé de l'exécution du présent règlement qui
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-17)
+19)
+20)
 
 6
 
+er
+
+Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
