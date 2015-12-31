@@ -5,683 +5,358 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Verordnung vom 2. November 1994 über den Wasserbau (Wasserbauverordnung, WBV)"
 short: "WBV"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20110601-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20160101/de/xml/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20160101-de-xml-3.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Wasserbau
-
 721.100.1
+
+Verordnung<br>über den Wasserbau
 
 (Wasserbauverordnung, WBV)
-vom 2. November 1994 (Stand am 1. Juni 2011)
+
+vom 2. November 1994 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 11 des Bundesgesetzes vom 21. Juni 19911 über den Wasserbau
-(Gesetz),
+
+gestützt auf Artikel 11 des Bundesgesetzes vom 21. Juni 1991[^1] über den Wasserbau (Gesetz),
+
 verordnet:
 
-1. Kapitel: Finanzielle Leistungen des Bundes
-1. Abschnitt: Allgemeine Bestimmung2
-Art. 13
-Abgeltungen4 werden gewährt, wenn:
-a.
+# 1. Kapitel: Finanzielle Leistungen des Bundes
 
-der Kanton sich an den Massnahmen angemessen beteiligt;
+## 1. Abschnitt: Allgemeine Bestimmung[^2]
 
-b.
+###### Art. 1[^3]
 
-die Massnahmen im öffentlichen Interesse notwendig und mit den öffentlichen Interessen aus anderen Sachbereichen koordiniert sind;
+Abgeltungen[^4] werden gewährt, wenn:
 
-c.
+- a. der Kanton sich an den Massnahmen angemessen beteiligt;
+- b. die Massnahmen im öffentlichen Interesse notwendig und mit den öffentlichen Interessen aus anderen Sachbereichen koordiniert sind;
+- c. die Massnahmen auf einer zweckmässigen Planung beruhen;
+- d. die Massnahmen den technischen, wirtschaftlichen und ökologischen Anforderungen genügen;
+- e. die übrigen Voraussetzungen des Bundesrechts erfüllt sind;
+- f. der weitere Unterhalt gesichert ist.
 
-die Massnahmen auf einer zweckmässigen Planung beruhen;
+## 2. Abschnitt:[^5] Massnahmen
 
-d.
+###### Art. 2[^6] Abgeltungen[^7]
 
-die Massnahmen den technischen, wirtschaftlichen und ökologischen Anforderungen genügen;
+<sup>1</sup>
 
-e.
+Abgeltungen an die wasserbaulichen Massnahmen, die Verlegung gefährdeter Bauten und Anlagen an sichere Orte sowie die Erstellung von Gefahrengrundlagen werden in der Regel global gewährt. Die Höhe der globalen Abgeltungen wird zwischen dem Bundesamt für Umwelt (BAFU) und dem betroffenen Kanton ausgehandelt und richtet sich nach:[^8]
 
-die übrigen Voraussetzungen des Bundesrechts erfüllt sind;
+- a. dem Gefahren- und Schadenpotenzial;
+- b. dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
 
-f.
+<sup>2</sup>
 
-der weitere Unterhalt gesichert ist.
+Abgeltungen können einzeln gewährt werden, wenn die Massnahmen:
 
-AS 1994 2502
-1
-SR 721.100
-2
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-3
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-4
-Ausdruck gemäss Anhang Ziff. 1 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+- a. mehr als 5 Millionen Franken kosten;
+- b. einen kantonsübergreifenden Bezug aufweisen oder Landesgrenzgewässer betreffen;
+- c. Schutzgebiete oder Objekte nationaler Inventare berühren;
+- d. wegen der möglichen Alternativen oder aus anderen Gründen in besonderem Mass eine komplexe oder spezielle fachliche Beurteilung erfordern; oder
+- e. unvorhersehbar waren.
 
-1
+<sup>3</sup>
 
-721.100.1
+Der Beitrag an die Kosten der Massnahmen nach Absatz 2 beträgt zwischen 35 und 45 Prozent und richtet sich nach:
 
-Öffentliche Werke
+- a. dem Gefahren- und Schadenpotenzial;
+- b. dem Grad der Umsetzung einer umfassenden Risikobetrachtung;
+- c. dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
 
-2. Abschnitt:5 Massnahmen
-Art. 26
+<sup>4</sup> Wird ein Kanton durch ausserordentliche Schutzmassnahmen, namentlich nach Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 3 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
 
-Abgeltungen an wasserbauliche Massnahmen
+<sup>5</sup>
 
-1 Abgeltungen an die wasserbaulichen Massnahmen und die Erstellung von Gefah-
+Keine Abgeltungen werden gewährt an:
 
-rengrundlagen werden in der Regel global gewährt. Die Höhe der globalen Abgeltungen wird zwischen dem Bundesamt für Umwelt (Bundesamt) und dem betroffenen Kanton ausgehandelt und richtet sich nach:
-a.
+- a.[^9]
+  Massnahmen zum Schutz von Bauten und Anlagen, die zum Zeitpunkt der Errichtung:
+  - 1. in bereits ausgeschiedenen Gefahrenzonen oder bekannten Gefahrengebieten erstellt wurden, und
+  - 2. nicht zwingend an diesen Standort gebunden waren;
+- b. Massnahmen zum Schutz touristischer Bauten und Anlagen wie Seilbahnen, Skilifte, Skipisten oder Wanderwege, die sich ausserhalb des Siedlungsgebietes befinden.
 
-dem Gefahren- und Schadenpotenzial;
+###### Art. 2a[^10] Anrechenbare Kosten
 
-b.
+<sup>1</sup> Für Abgeltungen nach Artikel 2 Absätze 1 und 2 sind nur Kosten anrechenbar, die tatsächlich entstanden sind und unmittelbar für die zweckmässige Erfüllung der beitragsberechtigten Aufgabe erforderlich sind. Dazu gehören die Kosten für die Projektierung, den Landerwerb und die Ausführung sowie die Vermarkungskosten.
 
-dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
+<sup>2</sup> Nicht anrechenbar sind insbesondere Gebühren und Steuern sowie Kosten, die auf Dritte, die massgebliche Nutzniesser oder Schadenverursacher sind, überwälzt werden können.
 
-2 Abgeltungen können einzeln gewährt werden, wenn die Massnahmen:
+###### Art. 3[^11]
 
-a.
+## 3. Abschnitt: Verfahren bei der Gewährung globaler Abgeltungen[^12]
 
-mehr als 5 Millionen Franken kosten;
+###### Art. 4[^13] Gesuch
 
-b.
+<sup>1</sup> Der Kanton reicht das Gesuch um globale Abgeltungen beim BAFU[^14] ein.
 
-einen kantonsübergreifenden Bezug aufweisen oder Landesgrenzgewässer
-betreffen;
+<sup>2</sup>
 
-c.
+Das Gesuch muss Angaben enthalten über:
 
-Schutzgebiete oder Objekte nationaler Inventare berühren;
+- a. die zu erreichenden Programmziele;
+- b. die zur Zielerreichung voraussichtlich notwendigen Massnahmen und deren Durchführung;
+- c. die Wirksamkeit der Massnahmen.
 
-d.
+<sup>3</sup> Bei Massnahmen mit kantonsübergreifender Wirkung stellen die Kantone die Koordination der Gesuche mit den betroffenen Kantonen sicher.
 
-wegen der möglichen Alternativen oder aus anderen Gründen in besonderem
-Mass eine komplexe oder spezielle fachliche Beurteilung erfordern; oder
+###### Art. 5[^15] Programmvereinbarung
 
-e.
+<sup>1</sup> Das BAFU schliesst die Programmvereinbarung mit der zuständigen kantonalen Behörde ab.
 
-unvorhersehbar waren.
+<sup>2</sup>
 
-3 Der Beitrag an die Kosten der Massnahmen nach Absatz 2 beträgt zwischen 35 und
+Gegenstand der Programmvereinbarung sind insbesondere:
 
-45 Prozent und richtet sich nach:
-a.
+- a. die gemeinsam zu erreichenden strategischen Programmziele;
+- b. die Leistung des Kantons;
+- c. die Beitragsleistung des Bundes;
+- d. das Controlling.
 
-dem Gefahren- und Schadenpotenzial;
+<sup>3</sup> Die Dauer der Programmvereinbarung beträgt höchstens vier Jahre.
 
-b.
+<sup>4</sup> Das BAFU erlässt Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 
-dem Grad der Umsetzung einer umfassenden Risikobetrachtung;
-
-c.
-
-dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
-
-4 Wird ein Kanton durch ausserordentliche Schutzmassnahmen, namentlich nach
-
-Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 3 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
-5 Keine Abgeltungen werden gewährt an:
-
-5
-
-6
-
-2
-
-a.
-
-Massnahmen, die zum Schutz von Neubauten und -anlagen in erheblich
-gefährdeten Gebieten erforderlich sind;
-
-b.
-
-Massnahmen zum Schutz touristischer Bauten und Anlagen wie Seilbahnen,
-Skilifte, Skipisten oder Wanderwege, die sich ausserhalb des Siedlungsgebietes befinden.
-
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823).
-Fassung gemäss Ziff. I 2 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
-
-Wasserbauverordnung
-
-721.100.1
-
-Art. 37
-
-3. Abschnitt:
-Verfahren bei der Gewährung globaler Abgeltungen8
-Art. 49
-
-Gesuch
-
-1 Der Kanton reicht das Gesuch um globale Abgeltungen beim Bundesamt ein.
-2 Das Gesuch muss Angaben enthalten über:
-
-a.
-
-die zu erreichenden Programmziele;
-
-b.
-
-die zur Zielerreichung voraussichtlich notwendigen Massnahmen und deren
-Durchführung;
-
-c.
-
-die Wirksamkeit der Massnahmen.
-
-3 Bei
-
-Massnahmen mit kantonsübergreifender Wirkung stellen die Kantone die
-Koordination der Gesuche mit den betroffenen Kantonen sicher.
-Art. 510
-
-Programmvereinbarung
-
-1 Das Bundesamt schliesst die Programmvereinbarung mit der zuständigen kanto-
-
-nalen Behörde ab.
-2 Gegenstand der Programmvereinbarung sind insbesondere:
-
-a.
-
-die gemeinsam zu erreichenden strategischen Programmziele;
-
-b.
-
-die Leistung des Kantons;
-
-c.
-
-die Beitragsleistung des Bundes;
-
-d.
-
-das Controlling.
-
-3 Die Dauer der Programmvereinbarung beträgt höchstens vier Jahre.
-4 Das Bundesamt erlässt Richtlinien über das Vorgehen bei Programmvereinbarun-
-
-gen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
-
-7
-8
-
-9
-
-10
-
-Aufgehoben durch Anhang Ziff. 1 der V vom 4. Mai 2011, mit Wirkung seit 1. Juni 2011
-(AS 2011 1955).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-3
-
-721.100.1
-Art. 611
-
-Öffentliche Werke
-
-Auszahlung
+###### Art. 6[^16] Auszahlung
 
 Globale Abgeltungen werden in Tranchen ausbezahlt.
-Art. 712
 
-Berichterstattung und Kontrolle
+###### Art. 7[^17] Berichterstattung und Kontrolle
 
-1 Der Kanton erstattet dem Bundesamt jährlich Bericht über die Verwendung der
+<sup>1</sup> Der Kanton erstattet dem BAFU jährlich Bericht über die Verwendung der globalen Abgeltungen.
 
-globalen Abgeltungen.
-2 Das Bundesamt kontrolliert stichprobenweise:
+<sup>2</sup>
 
-a.
+Das BAFU kontrolliert stichprobenweise:
 
-die Ausführung einzelner Massnahmen gemäss den Programmzielen;
+- a. die Ausführung einzelner Massnahmen gemäss den Programmzielen;
+- b. die Verwendung der ausbezahlten Beiträge.
 
-b.
+###### Art. 8[^18] Mangelhafte Erfüllung und Zweckentfremdung
 
-die Verwendung der ausbezahlten Beiträge.
+<sup>1</sup>
 
-Art. 813
+Das BAFU hält die Tranchenzahlungen während der Programmdauer ganz oder teilweise zurück, wenn der Kanton:
 
-Mangelhafte Erfüllung und Zweckentfremdung
+- a. seiner Berichterstattungspflicht (Art. 7 Abs. 1) nicht nachkommt;
+- b. eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 
-1 Das Bundesamt hält die Tranchenzahlungen während der Programmdauer ganz
+<sup>2</sup> Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so verlangt das BAFU vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
 
-oder teilweise zurück, wenn der Kanton:
-a.
+<sup>3</sup> Werden Anlagen oder Einrichtungen, an die Abgeltungen geleistet wurden, ihrem Zweck entfremdet, so kann das BAFU vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
 
-seiner Berichterstattungspflicht (Art. 7 Abs. 1) nicht nachkommt;
+<sup>4</sup> Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^19] (SuG).
 
-b.
+###### Art. 8a[^20]
 
-eine erhebliche Störung seiner Leistung schuldhaft verursacht.
+## 4. Abschnitt: Verfahren bei der Gewährung von Abgeltungen im Einzelfall[^21]
 
-2 Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so
+###### Art. 9[^22] Gesuch
 
-verlangt das Bundesamt vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
-3 Werden Anlagen oder Einrichtungen, an die Abgeltungen geleistet wurden, ihrem
+<sup>1</sup> Der Kanton reicht das Gesuch um Abgeltungen im Einzelfall beim BAFU ein.
 
-Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb
-einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
-4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
+<sup>2</sup> Das BAFU erlässt Richtlinien über die Angaben und Unterlagen zum Gesuch.
 
-lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
-Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199014 (SuG).
+###### Art. 10[^23] Gewährung und Auszahlung der Beiträge
 
-11
+<sup>1</sup> Das BAFU legt die Höhe der Abgeltung mittels Verfügung fest oder schliesst dazu mit dem Kanton einen Vertrag ab.
 
-12
+<sup>1bis</sup> Über Abgeltungen, die 10 Millionen Franken übersteigen, entscheidet das BAFU im Einvernehmen mit der Eidgenössischen Finanzverwaltung.[^24]
 
-13
+<sup>2</sup> Es richtet die Beiträge nach Fortschritt des Projektes aus.
 
-14
+###### Art. 11[^25] Mangelhafte Erfüllung und Zweckentfremdung
 
-4
+<sup>1</sup> Erfüllt der Kanton bei einer zugesicherten Abgeltung die Massnahme trotz Mahnung nicht oder mangelhaft, so wird die Abgeltung nicht ausbezahlt oder gekürzt.
 
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-SR 616.1
+<sup>2</sup> Sind Abgeltungen ausbezahlt worden und erfüllt der Kanton trotz Mahnung die Massnahme nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG[^26].
 
-Wasserbauverordnung
+<sup>3</sup> Werden Anlagen oder Einrichtungen, an die Abgeltungen geleistet wurden, ihrem Zweck entfremdet, so kann das BAFU vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
 
-Art. 8a15
+<sup>4</sup> Wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach Artikel 29 SuG.
 
-721.100.1
-
-Finanzlimiten
-
-Über Abgeltungen, die einzeln gewährt werden und 3 Millionen Franken übersteigen, entscheidet das Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
-
-4. Abschnitt:
-Verfahren bei der Gewährung von Abgeltungen im Einzelfall16
-Art. 917
-
-Gesuch
-
-1 Der Kanton reicht das Gesuch um Abgeltungen im Einzelfall beim Bundesamt ein.
-2 Das Bundesamt erlässt Richtlinien über die Angaben und Unterlagen zum Gesuch.
-
-Art. 1018
-
-Gewährung und Auszahlung der Beiträge
-
-1 Das Bundesamt legt die Höhe der Abgeltung mittels Verfügung fest oder schliesst
-
-dazu mit dem Kanton einen Vertrag ab.
-2 Es richtet die Beiträge nach Fortschritt des Projektes aus.
-
-Art. 1119
-
-Mangelhafte Erfüllung und Zweckentfremdung
-
-Erfüllt der Kanton bei einer zugesicherten Abgeltung die Massnahme trotz Mahnung
-nicht oder mangelhaft, so wird die Abgeltung nicht ausbezahlt oder gekürzt.
-2 Sind Abgeltungen ausbezahlt worden und erfüllt der Kanton trotz Mahnung die
-
-Massnahme nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel
-28 SuG20.
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-Eingefügt durch Ziff. I 61 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung (AS 1996 2243). Fassung gemäss Ziff. I 2 der
-V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
-Eingefügt durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-SR 616.1
-
-5
-
-721.100.1
-
-Öffentliche Werke
-
-3 Werden Anlagen oder Einrichtungen, an die Abgeltungen geleistet wurden, ihrem
-
-Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb
-einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
-4 Wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so
-
-richtet sich die Rückforderung nach Artikel 29 SuG.
-Art. 1221
-
-Berichterstattung und Kontrolle
+###### Art. 12[^27] Berichterstattung und Kontrolle
 
 Für die Berichterstattung und die Kontrolle gilt Artikel 7 sinngemäss.
-Art. 13–1522
 
-2. Kapitel: Aufsicht des Bundes
-Art. 16
+###### Art. 13–15[^28]
 
-Stellungnahme zu Massnahmen des Hochwasserschutzes
+# 2. Kapitel: Aufsicht des Bundes
 
-1 Bevor die Kantone über bauliche Massnahmen des Hochwasserschutzes nach Arti-
+###### Art. 16 Stellungnahme zu Massnahmen des Hochwasserschutzes
 
-kel 3 Absatz 2 des Gesetzes entscheiden, unterbreiten sie das Projekt dem Bundesamt zur Stellungnahme; davon ausgenommen sind Massnahmen ohne besonderen
-Aufwand.23
-2 In jedem Fall müssen Massnahmen zur Stellungnahme unterbreitet werden, wenn
+<sup>1</sup> Bevor die Kantone über bauliche Massnahmen des Hochwasserschutzes nach Artikel 3 Absatz 2 des Gesetzes entscheiden, unterbreiten sie das Projekt dem BAFU zur Stellungnahme; davon ausgenommen sind Massnahmen ohne besonderen Aufwand.[^29]
 
-sie:
-a.
+<sup>2</sup>
 
-Landesgrenzgewässer betreffen;
+In jedem Fall müssen Massnahmen zur Stellungnahme unterbreitet werden, wenn sie:
 
-b.
+- a. Landesgrenzgewässer betreffen;
+- b. sich auf den Hochwasserschutz anderer Kantone oder des Auslandes auswirken;
+- c. eine Umweltverträglichkeitsprüfung erfordern; oder
+- d. Schutzgebiete oder Objekte nationaler Inventare berühren.
 
-sich auf den Hochwasserschutz anderer Kantone oder des Auslandes auswirken;
+<sup>3</sup> Bei anderen Massnahmen des Hochwasserschutzes können die Kantone das BAFU um Stellungnahme ersuchen.
 
-c.
+<sup>4</sup> Die Stellungnahme kann sich auch dazu äussern, ob und in welcher ungefähren Höhe eine Abgeltung für die Massnahme voraussichtlich möglich ist.
 
-eine Umweltverträglichkeitsprüfung erfordern; oder
+###### Art. 17 Unterlagen
 
-d.
+<sup>1</sup>
 
-Schutzgebiete oder Objekte nationaler Inventare berühren.
+Für die Stellungnahme reichen die Kantone beim BAFU folgende Unterlagen ein:
 
-3 Bei anderen Massnahmen des Hochwasserschutzes können die Kantone das Bun-
+- a. einen umfassenden Projektbeschrieb samt Plänen;
+- b. den Kostenvoranschlag und den Kostenschlüssel;
+- c. eine Übersicht über die bestehende Naturgefahrensituation, die möglichen Schäden und die gewählten Schutzziele;
+- d. die Ergebnisse der Abklärungen über die Notwendigkeit der baulichen Massnahmen und deren Auswirkungen;
+- e. den allfälligen Bericht über die Umweltverträglichkeit; und
+- f. Angaben über die Vereinbarkeit mit der Richt- und Nutzungsplanung.
 
-desamt um Stellungnahme ersuchen.
-4 Die Stellungnahme kann sich auch dazu äussern, ob und in welcher ungefähren
+<sup>2</sup> Das BAFU kann weitere Unterlagen anfordern.
 
-Höhe eine Abgeltung für die Massnahme voraussichtlich möglich ist.
+###### Art. 18 Stellungnahme zu anderen Massnahmen
 
-21
+Bundesstellen, welche Massnahmen vorsehen oder mitfinanzieren, die den Abfluss von Wasser, den Transport von Feststoffen oder das Abflussgeschehen, insbesondere Hochwasserspitzen, erheblich beeinflussen, holen vor ihrem Entscheid die Stellungnahme des BAFU ein.
 
-22
+###### Art. 18a[^30] Verbot von gefährlichen Massnahmen
 
-23
+Das BAFU kann Massnahmen, die den Hochwasserschutz gefährden, verbieten oder verlangen, dass sie rückgängig gemacht werden.
 
-6
+# 3. Kapitel: Vollzug
 
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Aufgehoben durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
+## 1. Abschnitt: Vollzug durch den Bund
 
-Wasserbauverordnung
+###### Art. 19 Förderung
 
-Art. 17
+Das BAFU fördert die Aus- und Weiterbildung von Personen, die mit dem Vollzug des Hochwasserschutzes betraut sind.
 
-721.100.1
+###### Art. 20 Richtlinien
 
-Unterlagen
+Das BAFU erlässt Richtlinien namentlich über:
 
-1 Für die Stellungnahme reichen die Kantone beim Bundesamt folgende Unterlagen
+- a.[^31] die Anforderungen an den Hochwasserschutz und die Massnahmen des Hochwasserschutzes;
+- b. die Erstellung der Gefahrenkataster und -karten; und
+- c. die Erstellung der Abrechnung über die Abgeltungen.
 
-ein:
-a.
+###### Art. 20a[^32] Geoinformation
 
-einen umfassenden Projektbeschrieb samt Plänen;
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^33] als Fachstelle des Bundes bezeichnet ist.
 
-b.
+## 2. Abschnitt: Vollzug durch die Kantone
 
-den Kostenvoranschlag und den Kostenschlüssel;
+###### Art. 21[^34] Gefahrengebiete und Raumbedarf der Gewässer
 
-c.
+<sup>1</sup> Die Kantone bezeichnen die Gefahrengebiete.
 
-eine Übersicht über die bestehende Naturgefahrensituation, die möglichen
-Schäden und die gewählten Schutzziele;
+<sup>2</sup> …[^35]
 
-d.
+<sup>3</sup> Sie berücksichtigen die Gefahrengebiete und den Raumbedarf der Gewässer gemäss Artikel 36*a* des Gewässerschutzgesetzes vom 24. Januar 1991[^36] bei ihrer Richt- und Nutzungsplanung sowie bei ihrer übrigen raumwirksamen Tätigkeit.[^37]
 
-die Ergebnisse der Abklärungen über die Notwendigkeit der baulichen
-Massnahmen und deren Auswirkungen;
+###### Art. 22 Überwachung
 
-e.
+Die Kantone überprüfen periodisch die Gefahrensituation an den Gewässern und die Wirksamkeit der getroffenen Massnahmen des Hochwasserschutzes.
 
-den allfälligen Bericht über die Umweltverträglichkeit; und
-
-f.
-
-Angaben über die Vereinbarkeit mit der Richt- und Nutzungsplanung.
-
-2 Das Bundesamt kann weitere Unterlagen anfordern.
-
-Art. 18
-
-Stellungnahme zu anderen Massnahmen
-
-Bundesstellen, welche Massnahmen vorsehen oder mitfinanzieren, die den Abfluss
-von Wasser, den Transport von Feststoffen oder das Abflussgeschehen, insbesondere Hochwasserspitzen, erheblich beeinflussen, holen vor ihrem Entscheid die
-Stellungnahme des Bundesamtes ein.
-Art. 18a24
-
-Verbot von gefährlichen Massnahmen
-
-Das Bundesamt kann Massnahmen, die den Hochwasserschutz gefährden, verbieten
-oder verlangen, dass sie rückgängig gemacht werden.
-
-3. Kapitel: Vollzug
-1. Abschnitt: Vollzug durch den Bund
-Art. 19
-
-Förderung
-
-Das Bundesamt fördert die Aus- und Weiterbildung von Personen, die mit dem
-Vollzug des Hochwasserschutzes betraut sind.
-Art. 20
-
-Richtlinien
-
-Das Bundesamt erlässt Richtlinien namentlich über:
-a.25 die Anforderungen an den Hochwasserschutz und die Massnahmen des
-Hochwasserschutzes;
-24
-
-25
-
-Eingefügt durch Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(AS 2000 243).
-Fassung gemäss Anhang Ziff. 1 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
-
-7
-
-721.100.1
-
-Öffentliche Werke
-
-b.
-
-die Erstellung der Gefahrenkataster und -karten; und
-
-c.
-
-die Erstellung der Abrechnung über die Abgeltungen.
-
-Art. 20a26
-
-Geoinformation
-
-Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200827 als Fachstelle des Bundes bezeichnet ist.
-
-2. Abschnitt: Vollzug durch die Kantone
-Art. 2128
-
-Gefahrengebiete und Raumbedarf der Gewässer
-
-1 Die Kantone bezeichnen die Gefahrengebiete.
-2 …29
-3 Sie
-
-berücksichtigen die Gefahrengebiete und den Raumbedarf der Gewässer
-gemäss Artikel 36a des Gewässerschutzgesetzes vom 24. Januar 199130 bei ihrer
-Richt- und Nutzungsplanung sowie bei ihrer übrigen raumwirksamen Tätigkeit.31
-Art. 22
-
-Überwachung
-
-Die Kantone überprüfen periodisch die Gefahrensituation an den Gewässern und die
-Wirksamkeit der getroffenen Massnahmen des Hochwasserschutzes.
-Art. 23
-
-Unterhalt
+###### Art. 23 Unterhalt
 
 Die Kantone sorgen für den im Interesse des Hochwasserschutzes gebotenen Unterhalt der Gewässer. Sie berücksichtigen dabei die ökologischen Anforderungen.
-Art. 24
 
-Frühwarndienste
+###### Art. 24 Frühwarndienste
 
-Die Kantone sorgen für den Aufbau und den Betrieb der Frühwarndienste, welche
-zur Sicherung von Siedlungen und Verkehrswegen vor den Gefahren des Wassers
-erforderlich sind.
+Die Kantone sorgen für den Aufbau und den Betrieb der Frühwarndienste, welche zur Sicherung von Siedlungen und Verkehrswegen vor den Gefahren des Wassers erforderlich sind.
 
-26
-27
-28
-29
-30
-31
+###### Art. 25 Ausführungsbestimmungen
 
-8
+Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach Inkrafttreten des Gesetzes.
 
-Eingefügt durch Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (AS 2008 2809).
-SR 510.620
-Fassung gemäss Anhang 5 Ziff. 2 der Gewässerschutzverordnung vom 28. Okt. 1998,
-in Kraft seit 1. Jan. 1999 (AS 1998 2863).
-Aufgehoben durch Anhang Ziff. 1 der V vom 4. Mai 2011, mit Wirkung seit 1. Juni 2011
-(AS 2011 1955).
-SR 814.20
-Fassung gemäss Anhang Ziff. 1 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
+# 4. Kapitel: Grundlagenbeschaffung
 
-Wasserbauverordnung
+###### Art. 26 Grundlagenbeschaffung durch den Bund
 
-Art. 25
+<sup>1</sup> Das BAFU führt die Erhebungen durch über die Belange des Hochwasserschutzes. Insbesondere nimmt es Profile an Gewässern auf.
 
-721.100.1
+<sup>2</sup> Das BAFU erhebt die hydrologischen Grundlagen; es errichtet und betreibt die dazu erforderlichen Messstationen. Es kann hydrologische Arbeiten für Behörden, Gesellschaften und Private gegen Verrechnung der Kosten vornehmen, soweit dies der Geschäftsgang erlaubt.[^38]
 
-Ausführungsbestimmungen
+<sup>3</sup> Das BAFU koordiniert die Inventare der Kantone über Bauten und Anlagen, welche für die Hochwassersicherheit von Bedeutung sind.
 
-Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach
-Inkrafttreten des Gesetzes.
+<sup>4</sup> Es führt ein Inventar über die vom Bund mitfinanzierten Hochwasserschutzmassnahmen.
 
-4. Kapitel: Grundlagenbeschaffung
-Art. 26
+<sup>5</sup> Es analysiert Schadenereignisse von nationaler Bedeutung.[^39]
 
-Grundlagenbeschaffung durch den Bund
+###### Art. 27 Grundlagenbeschaffung durch die Kantone
 
-1 Das Bundesamt führt die Erhebungen durch über die Belange des Hochwasser-
+<sup>1</sup>
 
-schutzes. Insbesondere nimmt es Profile an Gewässern auf.
-2 Das Bundesamt erhebt die hydrologischen Grundlagen; es errichtet und betreibt die
+Die Kantone erarbeiten die Grundlagen für den Schutz vor Naturereignissen. Sie:[^40]
 
-dazu erforderlichen Messstationen. Es kann hydrologische Arbeiten für Behörden,
-Gesellschaften und Private gegen Verrechnung der Kosten vornehmen, soweit dies
-der Geschäftsgang erlaubt.32
-3 Das Bundesamt koordiniert die Inventare der Kantone über Bauten und Anlagen,
+- a.[^41] führen Inventare über Bauten und Anlagen, die für die Hochwassersicherheit von Bedeutung sind (Schutzbautenkataster);
+- b.[^42] dokumentieren Schadenereignisse (Ereigniskataster) und analysieren, soweit erforderlich, grössere Schadenereignisse;
+- c.[^43] erstellen Gefahrenkarten und, für den Ereignisfall, Notfallplanungen und führen diese periodisch nach;
+- d. erheben den Zustand der Gewässer und ihre Veränderung; und
+- e.[^44] …
+- f. richten die im Interesse des Hochwasserschutzes erforderlichen Messstellen ein und betreiben sie.
 
-welche für die Hochwassersicherheit von Bedeutung sind.
-4 Es führt ein Inventar über die vom Bund mitfinanzierten Hochwasserschutzmass-
+<sup>2</sup> Sie berücksichtigen die vom Bund erhobenen Grundlagen und seine technischen Richtlinien.
 
-nahmen.
-Art. 27
+<sup>3</sup> Sie stellen die Daten dem BAFU auf Verlangen zur Verfügung und machen sie der Öffentlichkeit in geeigneter Form zugänglich.[^45]
 
-Grundlagenbeschaffung durch die Kantone
+# 5. Kapitel: Schlussbestimmungen
 
-1 Die Kantone:
+###### Art. 28 Aufhebung bisherigen Rechts
 
-a.
+Die Vollziehungsverordnung vom 8. März 1879[^46] zum Bundesgesetz vom 22. Juni 1877 betreffend die Wasserbaupolizei im Hochgebirge wird aufgehoben.
 
-führen Inventare über Bauten und Anlagen, welche für die Hochwassersicherheit von Bedeutung sind;
-
-b.
-
-führen Gefahrenkataster;
-
-c.
-
-erstellen Gefahrenkarten und führen sie periodisch nach;
-
-d.
-
-erheben den Zustand der Gewässer und ihre Veränderung;
-
-e.
-
-dokumentieren grössere Schadenereignisse; und
-
-f.
-
-richten die im Interesse des Hochwasserschutzes erforderlichen Messstellen
-ein und betreiben sie.
-
-2 Sie berücksichtigen die vom Bund erhobenen Grundlagen und seine technischen
-
-Richtlinien.
-3 Sie stellen die Daten dem Bundesamt auf Verlangen zur Verfügung und machen
-
-sie der Öffentlichkeit in geeigneter Form zugänglich.33
-
-32
-
-33
-
-Fassung gemäss Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(AS 2000 243).
-Fassung gemäss Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (AS 2008 2809).
-
-9
-
-721.100.1
-
-Öffentliche Werke
-
-5. Kapitel: Schlussbestimmungen
-Art. 28
-
-Aufhebung bisherigen Rechts
-
-Die Vollziehungsverordnung vom 8. März 187934 zum Bundesgesetz vom 22. Juni
-1877 betreffend die Wasserbaupolizei im Hochgebirge wird aufgehoben.
-Art. 29
-
-Inkrafttreten
+###### Art. 29 Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 1994 in Kraft.
 
-34
-
-10
-
-[BS 4 935; AS 1985 685 Ziff. I 7, 1979 3 Anhang Ziff. 2]
+[^1]: SR 721.100
+[^2]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^3]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^4]: Ausdruck gemäss Anhang Ziff. 1 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^6]: Fassung gemäss Ziff. I 2 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
+[^7]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^8]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^9]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. März 2015 (AS 2015 427).
+[^10]: Eingefügt durch Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^11]: Aufgehoben durch Anhang Ziff. 1 der V vom 4. Mai 2011, mit Wirkung seit 1. Juni 2011 (AS 2011 1955).
+[^12]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^13]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^14]: Ausdruck gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^15]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^16]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^17]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^18]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^19]: SR 616.1
+[^20]: Eingefügt durch Ziff. I 61 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung (AS 1996 2243). Aufgehoben durch Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, mit Wirkung seit 1. Jan. 2016 (AS 2015 427).
+[^21]: Eingefügt durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^22]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^23]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^24]: Eingefügt durch Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^25]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^26]: SR 616.1
+[^27]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^28]: Aufgehoben durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit 1. Jan. 2008 (AS 2007 5823).
+[^29]: Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^30]: Eingefügt durch Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation, in Kraft seit 1. Jan. 2000 (AS 2000 243).
+[^31]: Fassung gemäss Anhang Ziff. 1 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+[^32]: Eingefügt durch Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^33]: SR 510.620
+[^34]: Fassung gemäss Anhang 5 Ziff. 2 der Gewässerschutzverordnung vom 28. Okt. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2863).
+[^35]: Aufgehoben durch Anhang Ziff. 1 der V vom 4. Mai 2011, mit Wirkung seit 1. Juni 2011 (AS 2011 1955).
+[^36]: SR 814.20
+[^37]: Fassung gemäss Anhang Ziff. 1 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011 (AS 2011 1955).
+[^38]: Fassung gemäss Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation, in Kraft seit 1. Jan. 2000 (AS 2000 243).
+[^39]: Eingefügt durch Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^40]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^41]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^42]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^43]: Fassung gemäss Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, in Kraft seit 1. Jan. 2016 (AS 2015 427).
+[^44]: Aufgehoben durch Ziff. I 3 der V vom 28. Jan. 2015 über Anpassungen des Verordnungsrechts im Umweltbereich, insbesondere hinsichtlich der Programmvereinbarungen für die Programmperiode 2016–2019, mit Wirkung seit 1. Jan. 2016 (AS 2015 427).
+[^45]: Fassung gemäss Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^46]: [BS 4 935; AS 1985 685 Ziff. I 7, 1979 3 Anhang Ziff. 2]
