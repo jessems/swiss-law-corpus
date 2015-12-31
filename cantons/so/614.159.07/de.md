@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.07"
 title: "Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4048/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/4435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15762"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte
 
-Vom 01.07.1986 (Stand 01.01.2013)
+Vom 01.07.1986 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Wer mit dem Vollzug des Steuergesetzes betraut ist oder dazu beigezogen wird, muss über Tatsachen, die ihm in Ausübung seines Amtes bekannt werden, und über die Verhandlungen in den Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten verweigern.
 
-<sup>2</sup> Auskünfte aus Steuerakten und die Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte sind nur im Rahmen dieser Verordnung oder mit besonderer Ermächtigung des Regierungsrates zulässig. Auskünfte im Rahmen dieser Verordnung werden in der Regel kostenlos erteilt.
+<sup>2</sup> Auskünfte aus Steuerakten und die Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte sind nur zulässig, soweit eine gesetzliche Grundlage im Bundesrecht oder im kantonalen Recht besteht, sowie im Rahmen dieser Verordnung oder mit besonderer Ermächtigung des Regierungsrates. Auskünfte im Rahmen dieser Verordnung werden in der Regel kostenlos erteilt.\*
 
 <sup>3</sup> Auskünfte aus Steuerakten und die Herausgabe von Steuerakten an Dritte sind in jedem Falle untersagt.
 
@@ -79,6 +79,8 @@ beschliesst:
 
 <sup>2</sup> Die in Absatz 1 genannten Behörden dürfen Auskünfte aus Steuerakten verlangen, soweit diese für die Erfüllung ihrer Aufgaben erforderlich sind.
 
+<sup>3</sup> Den Behörden anderer Kantone, welche die gleiche Funktion ausüben wie die in Absatz 1 genannten, dürfen im gleichen Umfang Auskünfte erteilt und Steuerakten herausgegeben werden.\*
+
 ###### § 5<sup>bis</sup>\* …
 
 # 3. Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Gerichtsbehörden sowie Aussagen vor Gericht
@@ -100,7 +102,7 @@ beschliesst:
 
 ###### § 8 1. Gesuch
 
-<sup>1</sup> Gesuche um Auskünfte aus Steuerakten oder um Herausgabe von Steuerakten sind schriftlich an die zuständige Veranlagungsbehörde zu richten. Gesuche über Akten der direkten Gemeindesteuern sind an die im Steuerreglement bezeichnete Behörde zu richten.
+<sup>1</sup> Gesuche um Auskünfte aus Steuerakten oder um Herausgabe von Steuerakten sind schriftlich an die zuständige Abteilung des Kantonalen Steueramtes zu richten. Gesuche über Akten der direkten Gemeindesteuern sind an die im Steuerreglement bezeichnete Behörde zu richten.\*
 
 <sup>2</sup> Die Gesuche sind zu begründen. In Gesuchen von Gerichtsbehörden in Zivilprozessen ist insbesondere anzugeben, ob das Begehren auf Veranlassung des Steuerpflichtigen selbst, von dessen Prozessgegner im Einverständnis des Steuerpflichtigen oder von Amtes wegen gestellt wird; in Strafverfahren ist anzugeben, ob es sich um die Verfolgung eines Offizialdeliktes handelt.
 
@@ -116,7 +118,7 @@ beschliesst:
 
 <sup>1</sup> Verwaltungsbehörden und Gerichten können die für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte aus Steuerakten mittels eines elektronischen Abrufverfahrens aus den Datenbanken des Steueramtes erteilt werden. Berechtigt sind:
 
-- a) das Amt für Finanzen für die Bewirtschaftung von Verlustscheinen;
+- a)\* das Amt für Finanzen für die Bewirtschaftung von Verlustscheinen und für Abklärungen über den Rückforderungsanspruch des Staates aus unentgeltlicher Rechtspflege und unentgeltlichem Rechtsbeistand (§ 5 Abs. 1 BSt. l);
 - b)\* das Amt für soziale Sicherheit und die Oberämter für die Abklärung der wirtschaftlichen Verhältnisse im Zusammenhang mit
   -  der Ausrichtung und Rückerstattung von Sozialhilfeleistungen und Pflegekostenbeiträgen,
   -  der Inanspruchnahme der Verwandtenunterstützungspflicht,
@@ -206,12 +208,17 @@ GS 90, 494
 | 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, j) | geändert | GS 2012, 55 |
 | 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, k) | geändert | GS 2012, 55 |
 | 03.09.2012 | 01.01.2013 | § 9<sup>bis</sup> Abs. 1, l) | eingefügt | GS 2012, 55 |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 2 | geändert | GS 2015, 38 |
+| 31.08.2015 | 01.01.2016 | § 5 Abs. 3 | eingefügt | GS 2015, 38 |
+| 31.08.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2015, 38 |
+| 31.08.2015 | 01.01.2016 | § 9<sup>bis</sup> Abs. 1, a) | geändert | GS 2015, 38 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.1986 | 01.01.1986 | Erstfassung | GS 90, 494 |
+| § 2 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 38 |
 | § 4 Abs. 2 | 21.04.1998 | 01.07.1998 | geändert | - |
 | § 5 Abs. 1, b) | 03.09.1996 | 01.01.1997 | geändert | - |
 | § 5 Abs. 1, c) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
@@ -229,12 +236,15 @@ GS 90, 494
 | § 5 Abs. 1, p) | 26.09.2006 | 01.01.2007 | eingefügt | - |
 | § 5 Abs. 1, q) | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 5 Abs. 1, r) | 29.10.2007 | 01.01.2008 | eingefügt | - |
+| § 5 Abs. 3 | 31.08.2015 | 01.01.2016 | eingefügt | GS 2015, 38 |
 | § 5<sup>bis</sup> | 26.09.2006 | 01.01.2007 | aufgehoben | - |
 | § 6 Abs. 1, b) | 28.03.1995 | 01.01.1995 | geändert | - |
 | § 6 Abs. 1, c) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 6 Abs. 1, d) | 03.09.1996 | 01.01.1997 | eingefügt | - |
 | § 7 | 03.09.1996 | 01.01.1997 | totalrevidiert | - |
+| § 8 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 38 |
 | § 9<sup>bis</sup> | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
+| § 9<sup>bis</sup> Abs. 1, a) | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 38 |
 | § 9<sup>bis</sup> Abs. 1, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9<sup>bis</sup> Abs. 1, h) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9<sup>bis</sup> Abs. 1, i) | 29.10.2007 | 01.01.2008 | eingefügt | - |
