@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.200"
 title: "Gesetz über Hochschulen und Forschung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/46995/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 427.200
 
 Gesetz über Hochschulen und Forschung (GHF)
-Vom 24. Oktober 2012 (Stand 1. August 2014)
+Vom 24. Oktober 2012 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 und Art. 89 Abs. 3 der Kantonsverfassung2),
-nach Einsicht in die Botschaft der Regierung vom 26. Juni 2012 3),
+nach Einsicht in die Botschaft der Regierung vom 26. Juni 20123),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -77,7 +77,7 @@ Verwertung der Forschungsergebnisse
 1
 Die Hochschulen und Forschungsstätten streben die Verwertung ihrer Forschungsergebnisse an.
 2
-Sie können sich im Rahmen ihrer gesetzlichen Aufgaben und ihres Leistungsauf trags zur Verwertung von Immaterialgüterrechten an juristischen Personen des öffentlichen und privaten Rechts beteiligen.
+Sie können sich im Rahmen ihrer gesetzlichen Aufgaben und ihres Leistungsauftrags zur Verwertung von Immaterialgüterrechten an juristischen Personen des öffentlichen und privaten Rechts beteiligen.
 3
 Der Kanton unterstützt die Hochschulen und Forschungsstätten bei im Kanton domizilierten Ausgründungen und kann dazu Beiträge ausrichten.
 
@@ -91,11 +91,11 @@ Trägerschaft.
 Die Einfügung in die schweizerische Hochschullandschaft, der Mehrwert für den
 Kanton und seine Wirtschaft sowie die Finanzierbarkeit sind nachzuweisen.
 3
-Hochschulen mit kantonaler Trägerschaft werden als selbstständige öffentlich-rechtliche Anstalten geführt.
+Hochschulen mit kantonaler Trägerschaft werden als selbstständige öffentlichrechtliche Anstalten geführt.
 Art. 8
 Bestehende Hochschulen
 1
-Die Pädagogische Hochschule Graubünden (PHGR) und die Hochschule für Technik und Wirtschaft Chur (HTW Chur) sind Hochschulen mit kantonaler Träger schaft.
+Die Pädagogische Hochschule Graubünden (PHGR) und die Fachhochschule Graubünden (FHGR) sind Hochschulen mit kantonaler Trägerschaft.
 
 2
 
@@ -104,17 +104,20 @@ Art. 9
 PHGR
 1
 Die PHGR sorgt für die Ausbildung von Lehrpersonen, wobei sie die Bedürfnisse
-des Kantons und der umliegenden Kantone besonders berücksichtigt. Sie bietet pädagogische Bachelorprogramme an und kann Masterprogramme durchführen.
+des Kantons und der umliegenden Kantone besonders berücksichtigt. Sie bietet
+pädagogische Bachelorprogramme an und kann Masterprogramme durchführen.
 2
 Sie fördert die Weiterbildung von Lehrpersonen aller Stufen der Volksschule und
 die Ausbildung der Praktikumslehrpersonen, betreibt angewandte Forschung und
 Entwicklung im Bereich der Volksschule und bietet Dritten Dienstleistungen an.
 Art. 10
-HTW Chur
+FHGR
 1
-Die HTW Chur bietet technische und ökonomische Bachelor- und Masterprogramme an.
+Die FHGR bietet technische und ökonomische Bachelor- und Masterprogramme
+an.
 2
-Sie fördert die Weiterbildung von Kaderkräften aus Wirtschaft und Verwaltung, betreibt angewandte Forschung und Entwicklung und erbringt Dienstleistungen für
+Sie fördert die Weiterbildung von Kaderkräften aus Wirtschaft und Verwaltung,
+betreibt angewandte Forschung und Entwicklung und erbringt Dienstleistungen für
 Dritte.
 Art. 11
 Zulassung
@@ -154,7 +157,8 @@ die Festlegung der Führungsorganisation sowie der Vorgaben für das Reporting u
 427.200
 d)
 
-die Wahl und Abwahl der Rektorin oder des Rektors, der Mitglieder der Hochschulleitung und der hauptamtlich Dozierenden;
+die Wahl und Abwahl der Rektorin oder des Rektors, der Mitglieder der
+Hochschulleitung und der hauptamtlich Dozierenden;
 e)
 die Vergabe und den Entzug des Professorentitels;
 f)
@@ -257,7 +261,7 @@ c)
 die Freigabe der jährlichen Globalbeiträge gestützt auf den vom Grossen Rat
 genehmigten Budgetkredit;
 d)
-die Festlegung der Kriterien zur Überprüfung der Zielerreichung von Leis tungsaufträgen sowie Vorgaben für Budgetierung und Rechnungslegung;
+die Festlegung der Kriterien zur Überprüfung der Zielerreichung von Leistungsaufträgen sowie Vorgaben für Budgetierung und Rechnungslegung;
 
 5
 
@@ -284,25 +288,25 @@ werden im Rahmen des Budgets festgelegt.
 An die Grundfinanzierung von Forschungseinrichtungen von nationaler Bedeutung
 gemäss Bundesgesetzgebung leistet der Kanton einen Beitrag, der maximal 80 Prozent des Beitrages des Bundes beträgt.
 3
-Der Kanton kann an weitere Forschungsstätten Beiträge von maximal 50 Prozent
-der anrechenbaren Kosten ausrichten. Die Regierung bestimmt die anrechenbaren
-Kosten unter Anwendung der entsprechenden bundesrechtlichen Bestimmungen.
+Der Kanton kann an die Grundfinanzierung weiterer Forschungsstätten von kantonaler Bedeutung Beiträge von maximal 50 Prozent der anrechenbaren Kosten ausrichten. Die Regierung bestimmt die anrechenbaren Kosten unter Anwendung der
+entsprechenden bundesrechtlichen Bestimmungen. Der Grosse Rat gewährt die erforderlichen Kredite in eigener Kompetenz. *
 Art. 24
 Investitionsbeiträge
 1
 Der Kanton kann im Rahmen der Finanzkompetenzen gemäss Kantonsverfassung
-Beiträge an die anrechenbaren Kosten für Neubauten, Erweiterungs- oder Umbau ten, Sanierungen sowie die damit verbundenen Einrichtungen und Forschungsinfrastrukturen gewähren.
+Beiträge an die anrechenbaren Kosten für Neubauten, Erweiterungs- oder Umbauten, Sanierungen sowie die damit verbundenen Einrichtungen und Forschungsinfrastrukturen gewähren.
 2
 Die Regierung bestimmt die anrechenbaren Kosten.
 3
 Die Hochschulen und Forschungsstätten beteiligen sich im Rahmen ihrer Möglichkeiten angemessen an den Investitionen.
 4
-Baubeiträge oder Beiträge an den Kauf von Liegenschaften können auch als Pau schale ausgerichtet werden.
+Baubeiträge oder Beiträge an den Kauf von Liegenschaften können auch als
+Pauschale ausgerichtet werden.
 Art. 25
 Auszeichnung und Förderbeiträge
 1
 Die Regierung kann besondere wissenschaftliche Leistungen auszeichnen und Förderbeiträge an vorzügliche bündnerische Wissenschafterinnen oder Wissenschafter
-sowie Doktorierende ausrichten. Dabei berücksichtigt sie auch sprachliche und kul turelle Anliegen.
+sowie Doktorierende ausrichten. Dabei berücksichtigt sie auch sprachliche und kulturelle Anliegen.
 
 6
 
@@ -376,7 +380,7 @@ Verweisen geltende Erlasse auf Bestimmungen, die durch dieses Gesetz ersetzt
 werden, finden die entsprechenden Bestimmungen dieses Gesetzes Anwendung.
 Art. 33
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts4)
 
 Art. 34
 Übergangsrecht
@@ -386,13 +390,13 @@ zu Ende geführt.
 Art. 35
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum5).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 3).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes6).
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 8
 
@@ -405,18 +409,22 @@ Mit RB vom 8. Juli 2014 auf den 1. August 2014 in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 24.10.2012
+22.12.2015
 
 Inkrafttreten
 01.08.2014
+01.01.2016
 
 Element
 Erlass
+Art. 23 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2015-056
 
 9
 
@@ -425,17 +433,21 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 23 Abs. 3
 
 10
 
 Beschluss
 24.10.2012
+22.12.2015
 
 Inkrafttreten
 01.08.2014
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2015-056
