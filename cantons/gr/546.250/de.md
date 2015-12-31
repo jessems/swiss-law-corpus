@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.250"
 title: "Gesetz über die Unterstützung Bedürftiger"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/44543/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/44544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8273"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Unterstützung Bedürftiger (Kantonales
 Unterstützungsgesetz)
-Vom 3. Dezember 1978 (Stand 1. Januar 2013)
+Vom 3. Dezember 1978 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 3. Dezember 19781)
 
@@ -94,17 +94,20 @@ Pflichten des Unterstützten
 1
 Die zu unterstützende und die unterstützte Person sind verpflichtet, jede sachdienliche Auskunft zu erteilen, die nötigen Unterlagen beizubringen sowie den mit der
 Unterstützungsleistung verbundenen Auflagen der Sozialbehörden Folge zu leisten.
+Art. 4a *
+Sicherung der Beiträge
+1
+Beiträge im Sinne dieses Gesetzes sind nicht abtretbar. Jede Abtretung von Beitragsansprüchen ist nichtig.
 
+2
+
+546.250
 2. Leistungen der Wohnorts- und Bürgergemeinde
 Art. 5 *
 Zuständigkeit für die Unterstützung
 1
 Die Unterstützungspflicht obliegt der politischen Gemeinde, in welcher der Bedürftige seinen Wohnsitz hat.
 2
-
-546.250
-2
-
 Der Bedürftige hat seinen Wohnsitz in der Gemeinde, in welcher er sich mit der
 Absicht dauernden Verbleibens aufhält.
 3
@@ -116,7 +119,7 @@ Gemeinde, in welcher sich der Bedürftige aufhält.
 Für die Unterstützung von Ausländern mit Wohnsitz oder Aufenthalt im Kanton
 gelten sinngemäss die Bestimmungen des Bundesgesetzes 2).
 5
-Für Ausländer, die sich nur auf der Durchreise befinden, obliegt die Unterstützungspflicht dem Kanton.
+…*
 Art. 6 *
 Wohnsitz
 1
@@ -136,23 +139,18 @@ Art. 8 *
 
 …
 
-Art. 9
-Ersatzpflicht im internationalen Verhältnis
-1
-Für ihre Bürger, die in anderen Kantonen oder Staaten wohnen, ist diejenige politische Gemeinde, in welcher der Betroffene sein Bürgerrecht hat, nach Massgabe des
-Bundesgesetzes4) und allfälliger Staatsverträge ersatzpflichtig.
+Art. 9 *
+
+…
+
 Art. 10 *
-Mehrfaches Bürgerrecht
-1
-Ist der Unterstützte Bürger mehrerer Gemeinden des Kantons, so ist jene politische
-Gemeinde ersatzpflichtig, deren Bürgerrecht zuletzt erworben wurde.
+
+…
 
 1)
 2)
 3)
-4)
 
-SR 851.1
 SR 851.1
 SR 851.1
 SR 851.1
@@ -167,17 +165,22 @@ Beiträge, die von unterstützungspflichtigen Verwandten geleistet werden, sind 
 welcher der Betroffene sein Bürgerrecht hat, im Verhältnis der auf sie entfallenden
 Unterstützungskosten zu verteilen. *
 2
-Verbessern sich die Vermögens- oder Erwerbsverhältnisse des Unterstützten, so
-kann er zur Rückerstattung der bezogenen Unterstützungshilfe ohne Zins verpflichtet werden. Die Rückerstattung soll nur soweit erfolgen, als dadurch keine neue Bedürftigkeit entsteht.
+Verbessern sich die Vermögens- oder Erwerbsverhältnisse des Unterstützten, so hat
+er die in den letzten 15 Jahren bezogene Unterstützungshilfe ohne Zins zurückzuerstatten. Die Rückerstattung hat nur soweit zu erfolgen, als dadurch keine neue Bedürftigkeit entsteht. *
 3
 Eine zu Unrecht bezogene Unterstützung muss mit Zinsen zurückerstattet werden.
 4
 Die unterstützende Behörde hat nach Massgabe der geleisteten Hilfe Anspruch auf
 den Nachlass des Unterstützten.
 5
-Der Rückerstattungsanspruch ist gegenüber dem Unterstützten unverjährbar; dagegen verjährt er gegenüber den Erben innerhalb eines Jahres seit dem Erbschaftsan tritt.
+Der Rückerstattungsanspruch verjährt: *
+a) * gegenüber der unterstützten Person 15 Jahre nach der letzten Leistungszahlung;
+b) * gegenüber den Erben der unterstützten Person ein Jahr nach dem Erbschaftsantritt.
 6
 Die erstatteten Beiträge werden wie Verwandtenunterstützungen verteilt.
+7
+Unterstützungsaufwendungen für die Teilnahme an Beschäftigungsprogrammen
+oder Arbeitsangeboten des zweiten Arbeitsmarktes unterliegen nicht der Rückerstattungspflicht. *
 Art. 12
 Meldewesen
 1
@@ -188,8 +191,7 @@ Die Missachtung der Meldepflicht führt zum Verlust des Ersatzanspruches.
 Art. 13
 Streitigkeiten
 1
-Entscheide und Einsprachen der Regierung in interkantonalen und internationalen
-Anständen sind für die am Streitfall beteiligten bündnerischen Gemeinden verbindlich.
+…*
 2
 Über Streitigkeiten, die sich aus der Anwendung des Unterstützungsgesetzes ergeben, entscheidet das Verwaltungsgericht.
 3
@@ -206,13 +208,19 @@ BG vom 24. Juni 1977 über die Unterstützung Bedürftiger, SR 851.1
 546.250
 3. Leistungen des Kantons
 Art. 14 *
-Beiträge des Kantons
+Aufgaben des Kantons *
 1
-Der Kanton beteiligt sich an den Nettoaufwendungen der Gemeinden gemäss dem
-Gesetz über den Lastenausgleich für bestimmte Sozialleistungen 1).
+Dem Kanton obliegt die Unterstützungspflicht: *
+a) * von bedürftigen Personen auf der Durchreise;
+b) * von Personen im Asylverfahren sowie vorläufig Aufgenommenen;
+c) * von Personen mit einem rechtskräftig abgewiesenen Asylgesuch oder ohne
+Aufenthaltsrecht;
+d) * in ausserordentlichen Fällen.
 2
-Zur Hilfeleistung in besonderen Fällen bewilligt der Grosse Rat einen jährlichen
-Kredit.
+Der Kanton trägt die Unterstützungskosten von in anderen Kantonen oder Staaten
+wohnenden Kantonsbürgerinnen und -bürgern nach Massgabe der Bundesgesetzgebung und allfälliger Staatsverträge. *
+3
+Er besorgt den Verkehr mit ausserkantonalen Stellen. *
 
 4. Behörden
 Art. 15
@@ -221,9 +229,10 @@ Gemeindebehörden, Organisation
 Die Organisation der Unterstützungshilfe ist Sache der politischen Gemeinden. *
 2
 Vorbehalten bleiben interne Regelungen zwischen der politischen Gemeinde und
-der entsprechenden Bürgergemeinde, sofern das Justiz-, Polizei- und Sanitätsdepartement dieser Bürgergemeinde auf Gesuch hin gestattet hat, diese Aufgaben für ihre
-Bürger anstelle der politischen Gemeinde wahrzunehmen. Das Gesuch ist innert eines Jahres seit Inkrafttreten des Gesetzes über den Lastenausgleich für bestimmte
-Sozialleistungen2) einzureichen.
+der entsprechenden Bürgergemeinde, sofern das Departement für Justiz, Sicherheit
+und Gesundheit dieser Bürgergemeinde auf Gesuch hin gestattet hat, diese Aufgaben
+für ihre Bürger anstelle der politischen Gemeinde wahrzunehmen. Das Gesuch ist
+innert eines Jahres seit Inkrafttreten des Gesetzes über den Lastenausgleich für bestimmte Sozialleistungen1) einzureichen.
 Art. 16
 Amtliche Veröffentlichungen
 1
@@ -234,25 +243,23 @@ Kantonale Behörden
 1
 Dem kantonalen Sozialdienst obliegt der Verkehr mit ausserkantonalen Stellen sowie mit den Gemeinden. Dieser hat auch die Abrechnungen der Gemeinden zu überprüfen. *
 2
-Das zuständige Departement3) erteilt den kommunalen Sozialbehörden die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
+Das zuständige Departement2) erteilt den kommunalen Sozialbehörden die erforderlichen Weisungen für den Vollzug dieses Gesetzes.
 Art. 18
 Aufsicht der Regierung
 1
 Die Regierung überwacht die Handhabung dieses Gesetzes.
-2
-Sie kann Gemeinden, welche die erlassenen Weisungen nicht befolgen, nach vorheriger Androhung die über diesem Gesetz vorgesehenen Kantonsbeiträge für eine angemessene Zeit ganz oder teilweise entziehen.
-
 1)
 2)
-3)
 
-BR 546.300
 BR 546.300
 DVS
 
 5
 
 546.250
+2
+
+Sie kann Gemeinden, welche die erlassenen Weisungen nicht befolgen, nach vorheriger Androhung die über diesem Gesetz vorgesehenen Kantonsbeiträge für eine angemessene Zeit ganz oder teilweise entziehen.
 Art. 19
 Beratung
 1
@@ -280,33 +287,44 @@ Art. 20
 Vollzug
 1
 Der Grosse Rat erlässt die erforderliche Vollziehungsverordnung 3).
+Art. 20a *
+Übergangsbestimmung
+1
+Die Verjährung des Rückerstattungsanspruches gemäss Artikel 11 gilt auch rückwirkend für die bereits bezogene Unterstützungshilfe.
 Art. 21
 Inkrafttreten, Aufhebung und Änderung bisherigen Rechtes
 1
 Dieses Gesetz tritt auf den 1. Januar 1979 in Kraft.
 2
 Der Armenfonds ist über die Verwaltungsrechnung aufzulösen.
-3
-Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über die öffentliche Armenfürsorge vom 24. April 19554) aufgehoben.
-4
-Gleichzeitig wird Artikel 31bis Absatz 1 des Gesetzes über das Wandergewerbe und
-die Spiel- und Filmpolizei vom 16. Oktober 19665) wie folgt geändert:6)
 
 1)
 2)
 3)
-4)
-5)
-6)
 
 6
 
 SR 312.0
 BR 350.100
 BR 546.260
+
+546.250
+3
+
+Auf den Zeitpunkt des Inkrafttretens des Gesetzes wird das Gesetz über die öffentliche Armenfürsorge vom 24. April 19554) aufgehoben.
+4
+Gleichzeitig wird Artikel 31bis Absatz 1 des Gesetzes über das Wandergewerbe und
+die Spiel- und Filmpolizei vom 16. Oktober 19662) wie folgt geändert:3)
+
+4)
+2)
+3)
+
 aRB 1431 und Revision AGS 1967, 356
 BR 935.100
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+7
 
 546.250
 
@@ -331,6 +349,27 @@ Beschluss
 07.12.2011
 07.12.2011
 07.12.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+8
 
 Inkrafttreten
 01.01.1979
@@ -352,6 +391,25 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -373,6 +431,25 @@ Titel 6.
 Art. 2 Abs. 3
 Art. 3
 Art. 6 Abs. 3
+Art. 4a
+Art. 5 Abs. 5
+Art. 9
+Art. 10
+Art. 11 Abs. 2
+Art. 11 Abs. 5
+Art. 11 Abs. 5, a)
+Art. 11 Abs. 5, b)
+Art. 11 Abs. 7
+Art. 13 Abs. 1
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1, a)
+Art. 14 Abs. 1, b)
+Art. 14 Abs. 1, c)
+Art. 14 Abs. 1, d)
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 20a
 
 Änderung
 Erstfassung
@@ -394,14 +471,49 @@ eingefügt
 geändert
 totalrevidiert
 geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2010, 2406
 2010, 2406
 2010, 2406
--
-
-7
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 546.250
 
@@ -413,21 +525,38 @@ Art. 2 Abs. 5
 Art. 2 Abs. 6
 Art. 2 Abs. 7
 Art. 3
+Art. 4a
 Art. 5
+Art. 5 Abs. 5
 Art. 6
 Art. 6 Abs. 3
 Art. 7
 Art. 8
+Art. 9
+Art. 10
 Art. 10
 Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 5
+Art. 11 Abs. 5, a)
+Art. 11 Abs. 5, b)
+Art. 11 Abs. 7
+Art. 13 Abs. 1
 Art. 14
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1, a)
+Art. 14 Abs. 1, b)
+Art. 14 Abs. 1, c)
+Art. 14 Abs. 1, d)
+Art. 14 Abs. 2
+Art. 14 Abs. 3
 Art. 15 Abs. 1
 Art. 17 Abs. 1
 Titel 5.
 Art. 19a
 Titel 6.
-
-8
+Art. 20a
 
 Beschluss
 03.12.1978
@@ -436,19 +565,38 @@ Beschluss
 10.12.2008
 10.12.2008
 07.12.2011
+18.11.2014
 12.06.1994
+18.11.2014
 12.06.1994
 07.12.2011
 12.06.1994
 12.06.1994
+18.11.2014
 12.06.1994
+18.11.2014
 12.06.1994
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 12.06.1994
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 12.06.1994
 12.06.1994
 16.06.2010
 16.06.2010
 16.06.2010
+18.11.2014
 
 Inkrafttreten
 01.01.1979
@@ -457,19 +605,38 @@ Inkrafttreten
 01.08.2009
 01.08.2009
 01.01.2013
+01.01.2016
 01.10.1994
+01.01.2016
 01.10.1994
 01.01.2013
 01.10.1994
 01.10.1994
+01.01.2016
 01.10.1994
+01.01.2016
 01.10.1994
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.10.1994
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.10.1994
 01.10.1994
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 
 Änderung
 Erstfassung
@@ -478,21 +645,61 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+eingefügt
 totalrevidiert
+aufgehoben
 totalrevidiert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 totalrevidiert
+aufgehoben
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 totalrevidiert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2010, 2406
 2010, 2406
 2010, 2406
+2014-031
+
+9
