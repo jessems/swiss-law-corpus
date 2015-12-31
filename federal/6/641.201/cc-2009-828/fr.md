@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Ordonnance du 27 novembre 2009 régissant la taxe sur la valeur ajoutée (OTVA)"
 short: "OTVA"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la taxe sur la valeur ajoutée*
 641.201
 
 (OTVA)
-du 27 novembre 2009 (Etat le 1er janvier 2015)
+du 27 novembre 2009 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 12 juin 2009 sur la TVA (LTVA)1,
@@ -84,8 +84,8 @@ d’engagement.
 déclaration d’engagement renonce à l’importation en son propre nom. Il doit mentionner cette renonciation sur la facture à son destinataire.
 Art. 42
 
-Livraison sur le territoire suisse à partir d’un dépôt
-sur le territoire suisse d’un bien provenant de l’étranger
+Livraison sur le territoire suisse à partir d’un dépôt sur le territoire
+suisse d’un bien provenant de l’étranger
 (art. 7, al. 1, LTVA)
 
 Pour les biens en provenance de l’étranger, apportés dans un dépôt sur le territoire
@@ -178,10 +178,9 @@ Prestations de transport
 Il y a également prestation de transport lorsque le moyen de transport est mis à disposition pour le transport avec le personnel de service.
 Art. 6a4
 
-Lieu de la prestation pour les prestations de la restauration
-ou pour les prestations culturelles et analogues, fournies dans
-le cadre de prestations de transport de personnes dans les régions
-frontalières
+Lieu de la prestation pour les prestations de la restauration ou pour
+les prestations culturelles et analogues, fournies dans le cadre de
+prestations de transport de personnes dans les régions frontalières
 (art. 9 LTVA)
 
 1 Les prestations visées à l’art. 8, al. 2, let. c et d, LTVA, qui sont fournies dans le
@@ -261,8 +260,8 @@ Seules les prestations de services peuvent être réputées prestations au sens 
 l’art. 10, al. 2, let. b, LTVA.
 Art. 10
 
-Prestations de services en matière d’informatique ou
-de télécommunications
+Prestations de services en matière d’informatique ou de
+télécommunications
 (art. 10, al. 2, let. b, LTVA)
 
 1 Sont réputés prestations de services en matière d’informatique ou de télécommuni-
@@ -721,8 +720,8 @@ Art. 28
 
 641.201
 
-Détachement transfrontalier de collaborateurs dans le cadre
-d’un groupe d’entreprises
+Détachement transfrontalier de collaborateurs dans le cadre d’un
+groupe d’entreprises
 (art. 18 LTVA)
 
 Il n’y a pas de rapport de prestations en cas de détachement transfrontalier de collaborateurs dans le cadre d’un groupe d’entreprises, si:
@@ -1280,8 +1279,8 @@ impôts directs et qu’ils puissent aussi servir au calcul de la taxe sur la va
 let. h, LTVA ou non.
 Art. 48
 
-Taxes cantonales destinées à des fonds pour l’approvisionnement
-en eau, le traitement des eaux usées ou la gestion des déchets
+Taxes cantonales destinées à des fonds pour l’approvisionnement en
+eau, le traitement des eaux usées ou la gestion des déchets
 (art. 24, al. 6, let. d, LTVA)
 
 1 L’AFC fixe pour chaque fonds les pourcentages de la déduction applicable à
@@ -1581,8 +1580,8 @@ l’impôt préalable est exclue.
 
 Art. 60
 
-Déduction de l’impôt préalable pour les prestations fournies
-à l’étranger
+Déduction de l’impôt préalable pour les prestations fournies à
+l’étranger
 (art. 29, al. 1, LTVA)
 
 La déduction de l’impôt préalable pour les prestations fournies à l’étranger est
@@ -2508,8 +2507,8 @@ peuvent pas imposer volontairement (opter) les prestations fournies en vertu de
 l’art. 21, al. 2, ch. 1 à 25, 27 et 29, LTVA.
 Art. 98
 
-Adhésion à la méthode des taux forfaitaires et changement
-de méthode de décompte
+Adhésion à la méthode des taux forfaitaires et changement de
+méthode de décompte
 (art. 37, al. 5, LTVA)
 
 1 Les collectivités publiques et les institutions analogues au sens de l’art. 97, al. 1,
@@ -2620,8 +2619,8 @@ Modes de décompte et cession de la créance fiscale
 
 Art. 106
 
-Changement du mode de décompte en cas de décompte selon
-la méthode effective
+Changement du mode de décompte en cas de décompte selon la
+méthode effective
 (art. 39 LTVA)
 
 1 En cas de passage du décompte selon les contre-prestations reçues au décompte
@@ -2655,8 +2654,8 @@ temps que le mode de décompte, les dispositions de l’art. 79, al. 4, ou de l�
 al. 6, de la présente ordonnance s’appliquent.
 Art. 107
 
-Changement du mode de décompte en cas de décompte selon
-la méthode des taux de la dette fiscale nette
+Changement du mode de décompte en cas de décompte selon la
+méthode des taux de la dette fiscale nette
 (art. 39 LTVA)
 
 1 En cas de passage du décompte selon les contre-prestations reçues au décompte
@@ -2882,24 +2881,27 @@ a.
 
 100 % en cas d’entreposage de marchandises de grande consommation;
 
+abis.32 10 % au maximum pour les opérateurs économiques agréés (Authorised
+Economic Operators, AEO) visés à l’art. 42a LD;
 b.
+31
+32
 
 au moins 25 % dans les autres cas.
 
-2 En cas de transit international, le montant de la sûreté est régi par les traités inter-
-
-nationaux.
-
-31
-
 RS 631.0
+Introduite par le ch. 2 de l’annexe à l’O du 18 nov. 2015, en vigueur depuis le
+1er janv. 2015 (RO 2015 4917).
 
 41
 
 641.201
-Art. 116
 
 Impôts
+
+2 En cas de transit international, le montant de la sûreté est régi par les traités internationaux.
+
+Art. 116
 
 Adaptation ultérieure des contre-prestations
 (art. 56, al. 5, LTVA)
@@ -3010,16 +3012,16 @@ L’autorisation est retirée si l’assujetti n’offre plus toutes les garanti
 déroulement de la procédure.
 Art. 121
 
-Non-perception de l’impôt grevant les opérations réalisées sur
-le territoire suisse
+Non-perception de l’impôt grevant les opérations réalisées sur le
+territoire suisse
 (art. 63, al. 2, LTVA)
 
 Les art. 118 à 120 sont applicables par analogie à l’autorisation prévue à l’art. 63,
 al. 2, LTVA.
 
 Titre 5
-Procédure applicable à l’impôt grevant les opérations réalisées
-sur le territoire suisse et à l’impôt sur les acquisitions
+Procédure applicable à l’impôt grevant les opérations réalisées sur le
+territoire suisse et à l’impôt sur les acquisitions
 Chapitre 1 Droits et obligations de l’assujetti
 Section 1
 Données et informations électroniques
@@ -3062,7 +3064,7 @@ Disponibilité et reproduction
 
 La disponibilité des données et informations pertinentes pour la perception ou le
 recouvrement de l’impôt conservées électroniquement ou d’une façon analogue est
-régie par les dispositions de la section 3 de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes32. L’assujetti doit offrir la
+régie par les dispositions de la section 3 de l’ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes33. L’assujetti doit offrir la
 garantie que ces données et informations puissent être lisibles et compréhensibles en
 tout temps pendant la durée du délai légal de conservation. Il doit mettre à disposition les moyens nécessaires à la consultation.
 Art. 124
@@ -3080,7 +3082,7 @@ condition que l’AFC ait admis expressément leur transmission électronique.
 être transmises sous forme cryptée en cas d’utilisation de réseaux accessibles à tous.
 3 L’ordonnance du 17 octobre 2007 sur la communication électronique dans le cadre
 
-d’une procédure administrative33 s’applique au surplus.
+d’une procédure administrative34 s’applique au surplus.
 Art. 125
 
 Dispositions d’exécution
@@ -3104,8 +3106,8 @@ Méthode de décompte effective
 gner de manière appropriée les valeurs suivantes dans le décompte avec l’AFC:
 a.
 
-32
 33
+34
 
 44
 
@@ -3131,7 +3133,7 @@ les prestations imposées, réparties en fonction des taux de l’impôt,
 les prestations qui ont été soumises volontairement à l’impôt (option)
 en vertu de l’art. 22 LTVA,
 les prestations exonérées de l’impôt selon l’art. 23 LTVA,
-les prestations fournies à des bénéficiaires au sens de l’art. 2 LEH34
+les prestations fournies à des bénéficiaires au sens de l’art. 2 LEH35
 exemptés de la taxe sur la valeur ajoutée selon l’art. 143 de la présente
 ordonnance,
 les prestations auxquelles la procédure de déclaration de l’art. 38 LTVA
@@ -3184,7 +3186,7 @@ report du paiement de l’impôt.
 2 L’AFC peut réunir plusieurs des valeurs énumérées à l’al. 1 sous un même chiffre
 du formulaire de décompte ou renoncer à les demander dans le cadre des décomptes
 périodiques.
-34
+35
 
 RS 192.12
 
@@ -3211,7 +3213,7 @@ opérations réalisées sur le territoire suisse; cela englobe notamment les
 contre-prestations pour:
 1. les prestations imposées, réparties en fonction des taux de la dette fiscale nette ou des taux forfaitaires,
 2. les prestations exonérées de l’impôt selon l’art. 23 LTVA,
-3. les prestations fournies à des bénéficiaires au sens de l’art. 2 LEH35
+3. les prestations fournies à des bénéficiaires au sens de l’art. 2 LEH36
 exemptés de la taxe sur la valeur ajoutée en vertu de l’art. 143 de la présente ordonnance,
 4. les prestations auxquelles la procédure de déclaration de l’art. 38 LTVA
 a été appliquée,
@@ -3251,7 +3253,7 @@ LTVA.
 du formulaire de décompte ou renoncer à les demander dans le cadre des décomptes
 périodiques.
 
-35
+36
 
 46
 
@@ -3403,14 +3405,14 @@ But du traitement des données et genre de données
 
 L’AFC peut traiter les données et les informations suivantes pour les tâches citées
 ci-après:
-a.36 détermination de l’assujettissement de personnes physiques ou morales et de
+a.37 détermination de l’assujettissement de personnes physiques ou morales et de
 collectivités de personnes: le nom, la forme juridique, l’inscription au registre du commerce, la date de naissance ou de fondation, l’adresse, le domicile et le siège social, les numéros de télécommunication, l’adresse e-mail, le
 lieu d’origine, le genre d’activité commerciale, les chiffres d’affaires réalisés
 ou prévisibles, la date d’inscription et de radiation, les relations bancaires,
 les données nécessaires pour le représentant légal et, pour les propriétaires
 d’entreprises en raison individuelle, en outre le numéro d’assuré AVS;
 
-36
+37
 
 48
 
@@ -3510,9 +3512,9 @@ Sécurité des données
 toute manipulation, modification ou destruction non autorisée ainsi que du vol.
 2 La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection de données37 et le chap. 1, section 3
+1993 relative à la loi fédérale sur la protection de données38 et le chap. 1, section 3
 de l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication
-dans l’administration fédérale38 ainsi que par les recommandations de l’Unité de
+dans l’administration fédérale39 ainsi que par les recommandations de l’Unité de
 stratégie informatique de la Confédération.
 3 L’AFC prend, dans son domaine, les mesures organisationnelles et techniques
 
@@ -3539,8 +3541,8 @@ Statistique
 
 l’accomplissement de ses tâches légales.
 
-37
 38
+39
 
 50
 
@@ -3556,7 +3558,7 @@ Taxe sur la valeur ajoutée. O
 
 sonnes intéressées des données à des fins statistiques, dans la mesure où celles-ci
 sont rendues anonymes et ne permettent pas de tirer des renseignements sur les
-personnes concernées. L’art. 10, al. 4 et 5, de la loi du 9 octobre 1992 sur la statistique fédérale39 demeure réservé.
+personnes concernées. L’art. 10, al. 4 et 5, de la loi du 9 octobre 1992 sur la statistique fédérale40 demeure réservé.
 3 Les données qui n’ont pas été rendues anonymes peuvent être utilisées à des fins
 
 de contrôle et de planification internes des affaires.
@@ -3582,7 +3584,7 @@ Durée de conservation, effacement et archivage des données
 délais fixés aux art. 70, al. 2 et 3, LTVA, et 105 LTVA. Les données qui sont toujours nécessaires à la perception de la taxe sur la valeur ajoutée demeurent réservées.
 2 Avant d’être effacées, les données sont proposées pour archivage aux Archives
 
-fédérales conformément à la loi du 26 juin 1998 sur l’archivage40. Le secret fiscal
+fédérales conformément à la loi du 26 juin 1998 sur l’archivage41. Le secret fiscal
 demeure réservé.
 Art. 139
 
@@ -3601,8 +3603,8 @@ Contrôle
 Art. 140
 Il y a réquisition de l’ensemble des pièces de l’assujetti lorsque sont demandés les
 comptes d’un exercice commercial avec ou sans les justificatifs comptables y relatifs.
-39
 40
+41
 
 RS 431.01
 RS 152.1
@@ -3623,7 +3625,7 @@ Procédure de recours
 (art. 81 LTVA)
 
 L’AFC a qualité pour recourir devant le Tribunal fédéral au sens de l’art. 89, al. 2,
-let. a, de la loi du 17 juin 2005 sur le Tribunal fédéral41.
+let. a, de la loi du 17 juin 2005 sur le Tribunal fédéral42.
 Art. 142
 
 Frais de poursuite
@@ -3646,7 +3648,7 @@ vement de la taxe sur la valeur ajoutée.
 
 a.
 
-les bénéficiaires visés à l’art. 2, al. 1, LEH42 qui bénéficient de l’exemption
+les bénéficiaires visés à l’art. 2, al. 1, LEH43 qui bénéficient de l’exemption
 des impôts indirects en vertu du droit international, d’un accord conclu avec
 le Conseil fédéral prévoyant l’exemption des impôts indirects ou d’une décision du Département fédéral des affaires étrangères (DFAE) prise conformément à l’art. 26, al. 3, LEH;
 
@@ -3657,8 +3659,8 @@ lorsqu’ils sont exemptés des impôts indirects par un acte constitutif, un pr
 
 3 Sont réputés personnes bénéficiaires:
 
-41
 42
+43
 
 52
 
@@ -3767,11 +3769,11 @@ de distribution.
 
 s’appliquent pas aux acquisitions de carburant pour lesquelles un bénéficiaire institutionnel ou une personne bénéficiaire peut faire valoir l’exonération de l’impôt sur
 les huiles minérales en vertu des art. 26 à 28 de l’ordonnance du 20 novembre 1996
-sur l’imposition des huiles minérales43, des art. 30 et 31 de l’ordonnance du 23 août
+sur l’imposition des huiles minérales44, des art. 30 et 31 de l’ordonnance du 23 août
 1989 concernant les privilèges douaniers des missions diplomatiques à Berne et des
-postes consulaires en Suisse44, ainsi que des art. 28 et 29 de l’ordonnance du
+postes consulaires en Suisse45, ainsi que des art. 28 et 29 de l’ordonnance du
 13 novembre 1985 concernant les privilèges douaniers des organisations internationales, des Etats dans leurs relations avec ces organisations et des Missions spéciales
-d’Etats étrangers45. Dans ce cas, le fournisseur de la prestation doit pouvoir prouver
+d’Etats étrangers46. Dans ce cas, le fournisseur de la prestation doit pouvoir prouver
 que l’AFD n’a pas perçu l’impôt sur les huiles minérales ou qu’elle le lui a remboursé.
 Art. 146
 
@@ -3796,9 +3798,9 @@ remboursement par année civile. Les demandes des personnes bénéficiaires doiv
 être groupées par l’institution à laquelle elles appartiennent en vue d’un envoi
 annuel unique.
 
-43
 44
 45
+46
 
 54
 
@@ -3841,8 +3843,8 @@ bénéficiaire a l’obligation de payer à l’assujetti le montant corresponda
 Si ce montant n’est pas payé, il est dû par l’assujetti, dans la mesure où celui-ci a
 commis une faute. Lors de l’acquisition de prestations de services d’entreprises qui
 ont leur siège à l’étranger, les bénéficiaires institutionnels et les personnes bénéficiaires ont l’obligation de payer l’impôt après coup.
-2 Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques46 et du
-24 avril 1963 sur les relations consulaires47 ainsi que les accords de siège sont
+2 Les Conventions de Vienne du 18 avril 1961 sur les relations diplomatiques47 et du
+24 avril 1963 sur les relations consulaires48 ainsi que les accords de siège sont
 réservés.
 
 Art. 150
@@ -3857,8 +3859,8 @@ du fait qu’ils soient assujettis ou non sur le territoire suisse. Cette option
 aux immeubles et aux parts d’immeubles servant des fins administratives, notamment des bureaux, des salles de conférences, des dépôts et des places de parking, ou
 servant exclusivement de résidence au chef d’une mission diplomatique, d’une
 mission permanente ou autre représentation auprès des organisations intergouvernementales ou d’un poste consulaire.
-46
 47
+48
 
 RS 0.191.01
 RS 0.191.02
@@ -3870,8 +3872,8 @@ RS 0.191.02
 Impôts
 
 Titre 7
-Remboursement de la taxe sur la valeur ajoutée à des acquéreurs
-dont le domicile ou le siège social est à l’étranger
+Remboursement de la taxe sur la valeur ajoutée à des acquéreurs dont
+le domicile ou le siège social est à l’étranger
 Art. 151
 
 Ayants droit
@@ -4008,17 +4010,17 @@ Impôts
 
 Titre 8
 
-Organe consultatif en matière de TVA48
+Organe consultatif en matière de TVA49
 
-Art. 15749
+Art. 15750
 
 Position
 (art. 109 LTVA)
 
 L’organe consultatif en matière de TVA (organe consultatif) est une commission
 extraparlementaire au sens de l’art. 57a de la loi du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration50.
-Art. 15851
+du gouvernement et de l’administration51.
+Art. 15852
 
 Composition de l’organe consultatif
 
@@ -4044,7 +4046,7 @@ Fonctionnement et secrétariat
 convocations.
 2 La Division principale de la taxe sur la valeur ajoutée de l’AFC se charge des
 
-tâches de secrétariat qui lui sont attribuées par le président et de la tenue du procèsverbal.52
+tâches de secrétariat qui lui sont attribuées par le président et de la tenue du procèsverbal.53
 Art. 160
 
 Avis et recommandations
@@ -4055,11 +4057,11 @@ Avis et recommandations
 
 tions de l’organe consultatif ainsi que les éventuels avis de la majorité et des minorités.
 
-48
 49
 50
 51
 52
+53
 
 58
 
@@ -4112,7 +4114,7 @@ Dispositions finales
 Abrogation et modification du droit en vigueur
 
 Art. 163
-L’ordonnance du 29 mars 2000 relative à la loi sur la TVA53 est abrogée.
+L’ordonnance du 29 mars 2000 relative à la loi sur la TVA54 est abrogée.
 
 Chapitre 2
 
@@ -4126,8 +4128,14 @@ Responsabilité subsidiaire en cas de cession
 Le cessionnaire ne répond que de la taxe sur la valeur ajoutée sur les créances qu’il
 acquiert sur la base d’une cession ou d’une cession globale conclue après le
 1er janvier 2010.
+Art. 165
 
-53
+Dégrèvement ultérieur de l’impôt préalable
+(art. 32 LTVA)
+
+Les dispositions sur le dégrèvement ultérieur de l’impôt préalable ne s’appliquent
+pas:
+54
 
 [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469
 annexe 4 ch. 24 6657 annexe ch. 9]
@@ -4135,23 +4143,17 @@ annexe 4 ch. 24 6657 annexe ch. 9]
 59
 
 641.201
-Art. 165
 
 Impôts
 
-Dégrèvement ultérieur de l’impôt préalable
-(art. 32 LTVA)
-
-Les dispositions sur le dégrèvement ultérieur de l’impôt préalable ne s’appliquent
-pas:
-a.54 aux éléments qui ne constituent pas des contre-prestations (art. 18, al. 2,
+a.55 aux éléments qui ne constituent pas des contre-prestations (art. 18, al. 2,
 LTVA) et qui n’entraînent plus, dès l’entrée en vigueur du nouveau droit
 selon l’art. 33, al. 1, LTVA, une réduction de la déduction de l’impôt préalable;
 b.
 
 aux propres prestations imposées dans le cadre des prestations à soi-même
 dans le domaine de la construction conformément à l’art. 9, al. 2, de la loi du
-2 septembre 1999 sur la TVA55.
+2 septembre 1999 sur la TVA56.
 
 Art. 166
 
@@ -4168,7 +4170,7 @@ méthode effective à la méthode des taux forfaitaires et inversement commencen
 courir à l’entrée en vigueur de la loi.
 3 Pour les cas dans lesquels l’art. 114, al. 2, LTVA prévoit un délai de 90 jours, ce
 
-délai prime le délai de 60 jours prévu aux art. 79, 81 et 98 de la présente ordonnance.56
+délai prime le délai de 60 jours prévu aux art. 79, 81 et 98 de la présente ordonnance.57
 
 Chapitre 3
 
@@ -4179,9 +4181,9 @@ Art. 167
 2010.
 2 L’art. 76 entre en vigueur ultérieurement.
 
-54
 55
 56
+57
 
 60
 
