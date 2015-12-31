@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/49385/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-Vom 12. Juni 1994 (Stand 1. Januar 2015)
+Vom 12. Juni 1994 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 12. Juni 19942)
 
@@ -287,21 +287,22 @@ SR 210
 Art. 20
 I. Zivilstandskreise, -ämter
 1
-Die Zivilstandskreise umfassen das Gebiet eines oder mehrerer Kreise oder Teile
-davon und werden von der Regierung im Rahmen des Bundesrechts und nach Anhörung der beteiligten Kreise endgültig festgelegt. *
+Die Zivilstandskreise umfassen das Gebiet einer oder mehrerer Regionen oder Teile davon und werden von der Regierung im Rahmen des Bundesrechts und nach Anhörung der beteiligten Regionen endgültig festgelegt. *
 2
-Die Regierung bezeichnet nach Anhörung der beteiligten Kreise Sitz und Name der
-Zivilstandsämter endgültig. *
+Die Regierung bezeichnet nach Anhörung der beteiligten Regionen Sitz und Name
+der Zivilstandsämter endgültig. *
 3
 Wählbar sind Personen, welche die Voraussetzungen des Bundesrechts erfüllen und
 zur selbstständigen Amtsausübung befähigt erscheinen. *
 Art. 20a *
 II. Zivilstandsbeamte
 1
-Der Kreisrat ernennt nach vorgängiger Genehmigung durch die kantonale Aufsichtsbehörde die nötige Anzahl Zivilstandsbeamte, bezeichnet den Leiter des Amtes
-und regelt die Stellvertretung.
+Der Regionalausschuss beziehungsweise die Präsidentenkonferenz ernennt nach
+vorgängiger Genehmigung durch die kantonale Aufsichtsbehörde die nötige Anzahl
+Zivilstandsbeamte, bezeichnet den Leiter des Amtes und regelt die Stellvertretung. *
 2
-Erstreckt sich ein Zivilstandskreis über das Gebiet mehrerer politischer Kreise, einigen sich diese über das Wahlorgan und das Wahlverfahren.
+Erstreckt sich ein Zivilstandskreis über das Gebiet mehrerer Regionen, einigen sich
+diese über das Wahlorgan und das Wahlverfahren. *
 3
 Wählbar sind Personen, welche die Voraussetzungen des Bundesrechts erfüllen und
 zur selbstständigen Amtsausübung befähigt erscheinen.
@@ -566,16 +567,11 @@ I. Kindes- und Erwachsenenschutzbehörde
 1. Organisation und geografische Zuständigkeit
 1
 Es bestehen folgende Kindes- und Erwachsenenschutzbehörden:
-a)
-Engadin/Südtäler (Bezirke Bernina, Inn und Maloja);
-b)
-Mittelbünden/Moesa (Bezirke Albula, Hinterrhein und Moesa);
-c)
-Nordbünden (Bezirke Landquart, Plessur und Imboden);
-d)
-Prättigau/Davos (Bezirk Prättigau/Davos);
-e)
-Surselva (Bezirk Surselva).
+a) * Engadin/Südtäler (Regionen Bernina, Engiadina Bassa/Val Müstair und Maloja);
+b) * Mittelbünden/Moesa (Regionen Albula, Moesa und Viamala);
+c) * Nordbünden (Regionen Landquart, Plessur und Imboden);
+d) * Prättigau/Davos (Region Prättigau/Davos);
+e) * Surselva (Region Surselva).
 2
 Die Behördenmitglieder sind zur Stellvertretung in anderen Kindes- und Erwachsenenschutzbehörden berechtigt und verpflichtet.
 3
@@ -752,8 +748,7 @@ der Grundversorgung;
 mit einem Facharzttitel der Psychiatrie und Psychotherapie;
 3.
 mit einem Facharzttitel der Kinder- und Jugendpsychiatrie und -psychotherapie;
-b)
-jeder Bezirksarzt;
+b) * jeder Amtsarzt;
 c)
 der behandelnde Arzt der überweisenden Einrichtung.
 2
@@ -1755,11 +1750,10 @@ Bedarf bis zu 100 Minutenlitern, für den häuslichen und gewerblichen Bedarf bi
 3
 Vorbehalten bleiben die Vorschriften über den Gewässerschutz.
 
-2.4.7. Dienstbarkeiten an Grundstücken und Gemeinatzung
-
 34
 
 210.100
+2.4.7. Dienstbarkeiten an Grundstücken und Gemeinatzung
 Art. 122
 
 I. Weidrechte
@@ -1799,23 +1793,21 @@ Berechtigten diesem den entsprechenden Wertbetrag zahlt oder ihm einen Teil des
 belasteten Waldes zu Eigentum abtritt.
 2
 Die Bestimmungen der Forstgesetzgebung sind vorbehalten. 2)
-Art. 127
-III. Waldstreuerecht
-1
-Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen Vorschriften ausgeübt werden.3)
+
 1)
 2)
-3)
 
-Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
 
 35
 
 210.100
+Art. 127
+III. Waldstreuerecht
+1
+Waldstreueberechtigungen dürfen nur im Rahmen der forstpolizeilichen Vorschriften ausgeübt werden.1)
 2
-
 Für die Ablösung dieser Berechtigung ist Artikel 126 dieses Gesetzes sinngemäss
 anwendbar.
 Art. 128
@@ -1843,7 +1835,17 @@ Bodens gehört, beschlossen werden. *
 Art. 129
 I. Einseitige Ablösung
 1
-Die Vorschriften des ZGB1) betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828 und 829) sind anwendbar.
+Die Vorschriften des ZGB2) betreffend die einseitige Ablösung von Grundpfandrechten (Art. 828 und 829) sind anwendbar.
+
+1)
+2)
+
+36
+
+Siehe Art. 21 Waldgesetz, BR 920.100 und Art. 17 GVV z KaWG, BR 920.110
+SR 210
+
+210.100
 Art. 130
 
 II. Gesetzliches Pfandrecht
@@ -1854,13 +1856,6 @@ des betroffenen Grundstückes nur, wenn das kantonale Recht es vorsieht. Das Pfa
 2
 Pfandrechte, die allen anderen vorgehen, haben unter sich den gleichen Rang. Die
 übrigen gesetzlichen Pfandrechte erhalten den Rang nach Massgabe ihrer Entstehung. *
-1)
-
-36
-
-SR 210
-
-210.100
 Art. 131
 2. Die einzelnen Pfandrechte
 1
@@ -1891,14 +1886,6 @@ den Fristenlauf nicht.
 3
 Geht die Forderung durch Tilgung, Verjährung, Erlass oder auf andere Weise unter,
 erlischt in jedem Falle auch das Pfandrecht.
-4
-Pfandrechte, die noch nicht eingetragen sind, verwirken nach Ablauf von fünf
-Jahren seit Ende des Kalenderjahres, in welchem der forderungsbegründende Tatbestand eingetreten ist.
-Art. 133
-4. Verfahren
-1
-Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare Pfandrechtsverfügung zu
-erlassen.
 
 1)
 2)
@@ -1909,8 +1896,16 @@ BR 915.100
 37
 
 210.100
-2
+4
 
+Pfandrechte, die noch nicht eingetragen sind, verwirken nach Ablauf von fünf
+Jahren seit Ende des Kalenderjahres, in welchem der forderungsbegründende Tatbestand eingetreten ist.
+Art. 133
+4. Verfahren
+1
+Wer ein gesetzliches Pfandrecht geltend macht oder dessen Erlöschen durch Eintragung in das Grundbuch hindern will, hat eine anfechtbare Pfandrechtsverfügung zu
+erlassen.
+2
 Diese ist kurz zu begründen und hat insbesondere den Pfandeigentümer, den Pfandgegenstand, die pfandgesicherte Forderung samt Zinsen und Kosten, den Schuldner
 der öffentlichen Forderung, die Berechnungsgrundlagen der Forderung zu bezeichnen und eine Rechtsmittelbelehrung zu enthalten; gegebenenfalls ist die Eintragung
 in das Grundbuch anzuordnen.
@@ -1940,16 +1935,6 @@ Der Grosse Rat ist zuständig zum Erlass einer Verordnung über die Viehverpfän
 2
 Die Regierung ist zuständig zum Erlass einer Verordnung über die Ausübung des
 Pfandleihe- und Trödlergewerbes. 2)
-
-2.4.10. Grundbuch
-Art. 137 *
-
-I. Allgemeine Bestimmungen
-1. Grundbuchkreise
-1
-Jede Gemeinde bildet einen Grundbuchkreis.
-2
-Die Regierung kann mehrere Gemeinden zu einem Grundbuchkreis vereinigen.
 1)
 2)
 
@@ -1959,10 +1944,17 @@ BR 219.400
 Noch nicht erlassen
 
 210.100
+2.4.10. Grundbuch
+Art. 137 *
+
+I. Allgemeine Bestimmungen
+1. Grundbuchkreise
+1
+Jede Gemeinde bildet einen Grundbuchkreis.
+2
+Die Regierung kann mehrere Gemeinden zu einem Grundbuchkreis vereinigen.
 3
-
 Die Entscheide der Regierung sind endgültig.
-
 Art. 138 *
 2. Aufsicht
 1
@@ -2004,6 +1996,14 @@ oder auf Gesuch in den Ausstand.
 Befinden sich die Grundbuchverwalter und die Stellvertreter gleichzeitig im Ausstand, bezeichnet die Aufsichtsstelle eine ausserordentliche Stellvertretung.
 4
 Bei Streitigkeiten über den Ausstand entscheidet die Aufsichtsstelle.
+
+1)
+
+BR 210.300
+
+39
+
+210.100
 Art. 142 *
 
 6. Rechtsmittel
@@ -2011,16 +2011,6 @@ a) Verfahrensrecht
 1
 Vorbehältlich anderslautender Bestimmungen gilt für das Rechtsmittelverfahren
 das Gesetz über die Verwaltungsrechtspflege 2).
-
-1)
-2)
-
-BR 210.300
-BR 370.100
-
-39
-
-210.100
 Art. 143 *
 b) Anfechtung von Verfügungen des Grundbuchamts
 1
@@ -2052,6 +2042,14 @@ Art. 145a * 2. Öffentlich-rechtliche Eigentumsbeschränkungen
 1
 Die für ein bestimmtes Grundstück verfügten Eigentumsbeschränkungen des öffentlichen kantonalen und kommunalen Rechts, die dem Eigentümer eine dauerhafte
 Nutzungs- und Verfügungsbeschränkung oder eine grundstückbezogene Pflicht auferlegen, sind im Grundbuch anzumerken.
+
+2)
+
+40
+
+BR 370.100
+
+210.100
 Art. 145b * 3. Aufbewahrungspflicht
 1
 Die Akten des Papier-Grundbuchs sind in zweckmässiger und geeigneter Weise
@@ -2061,11 +2059,7 @@ Die Hauptbuchblätter und Belege sind elektronisch einzulesen und zu sichern.
 Art. 145c * 4. Öffentliches Bereinigungsverfahren
 1
 Die Aufsichtsstelle ordnet auf Antrag des Grundbuchamts das öffentliche Bereinigungsverfahren an und bezeichnet das betroffene Gebiet.
-40
-
-210.100
 2
-
 Das Grundbuchamt überprüft mit den Beteiligten die Dienstbarkeiten sowie die
 Vor- und Anmerkungen auf ihre aktuelle rechtliche und tatsächliche Bedeutung und
 erstellt für jedes Grundstück ein Verzeichnis über die bereinigten oder unverändert
@@ -2099,7 +2093,12 @@ in die Protokolle betreffend ihre Grundstücke verlangen.
 Art. 146c * 4. Veröffentlichung der Daten im Internet
 1
 Der Kanton publiziert die ohne Interessennachweis einsehbaren Daten des Hauptbuchs im Internet.
+
+41
+
+210.100
 2
+
 Es dürfen nur grundstücksbezogene und bis maximal fünf Abfragen pro Tag erfol gen. Die Zugriffe werden automatisch protokolliert und die Protokolle während eines Jahres aufbewahrt.
 3
 Grundeigentümer können bei der Fachstelle auf schriftliches Gesuch hin Einsicht
@@ -2107,10 +2106,6 @@ in die Protokolle betreffend ihre Grundstücke verlangen.
 4
 Die Fachstelle prüft regelmässig die Zugriffsstatistik und ergreift Massnahmen bei
 Missbrauch.
-
-41
-
-210.100
 Art. 146d * 5. Elektronischer Geschäftsverkehr
 1
 Der elektronische Geschäftsverkehr für die Grundbuchämter ist zugelassen.
@@ -2150,7 +2145,12 @@ Das Grundbuchamt erlässt einen Aufruf zur Anmeldung der Eintragung, Änderung
 oder Löschung von Rechten und bereinigt diese. Erfolgt die Grundbucheinführung
 gestützt auf den Eigentumserwerb aus einer Güterzusammenlegung, kann auf den
 Aufruf und die nochmalige Bereinigung der Rechte verzichtet werden.
+
+42
+
+210.100
 3
+
 Das Grundbuchamt publiziert nach Abschluss der Bereinigungsarbeiten die Fertigstellung des Grundbuchs.
 4
 Streitige Fälle werden einer Einigungskommission unterbreitet. Diese beantragt bei
@@ -2159,11 +2159,7 @@ Art. 147c * 4. Verifikation, Inkraftsetzung
 1
 Das Grundbuchamt teilt die Fertigstellung der Grundbuchanlage der Fachstelle mit,
 welche die Richtigkeit prüft.
-42
-
-210.100
 2
-
 Auf Antrag der Fachstelle setzt die Aufsichtsstelle das eidgenössische Grundbuch
 in Kraft.
 3
@@ -2193,16 +2189,17 @@ durch Vertrag beziehungsweise Verzicht der Beteiligten;
 3.
 durch unverschuldeten Untergang der für das Fideikommiss angewiesenen
 Gegenstände;
+43
+
+210.100
 4.
+
 durch die Unfähigkeit des Stiftungsinhabers beziehungsweise seines Nachlasses, den verbrauchten Wert des Fideikommisses zu ersetzen.
 2
 Erlischt das Fideikommiss durch Aussterben des berechtigten Stammes, fällt es,
 abweichende Bestimmungen der Stiftungsurkunde vorbehalten, den Intestaterben
 des Stifters nach den Grundsätzen der gesetzlichen Erbfolge anheim.
 
-43
-
-210.100
 3.1.2. Familienrecht
 Art. 150
 
@@ -2235,14 +2232,15 @@ Gläubiger
 Lebt ein überlebender Ehegatte mit den gemeinsamen Kindern nach Inkrafttreten
 des neuen Eherechtes vom 5. Oktober 1984 unter einer fortgesetzten Gütergemeinschaft, können die Gläubiger, die bei der Betreibung auf Pfändung gegen den Ehegatten oder gegen eines der Kinder zu Verlust gekommen sind, beim Bezirksge richtspräsidenten die Aufhebung der Gütergemeinschaft verlangen. Wird diese Aufhebung von den Gläubigern eines Kindes gefordert, können die übrigen Beteiligten
 verlangen, dass es ausscheide.
+
+44
+
+210.100
 Art. 153a * II. Berufsbeistandschaften
 1
 Die Berufsbeistandschaften können von der bisherigen Trägerschaft oder einem
 Regionalverband bis zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen betrieben werden.
 
-44
-
-210.100
 3.1.3. Sachenrecht
 Art. 154
 I. Gesetzliches Pfandrecht
@@ -2283,18 +2281,16 @@ Art. 159
 1
 Die Regierung erlässt die notwendigen Ausführungsbestimmungen.
 
+45
+
+210.100
 3.1.4. Verfahrensrecht
 Art. 160
 I. Anwendbares Recht
 1
 Die Bestimmungen dieses Gesetzes finden auch auf Verfahren Anwendung, die im
 Zeitpunkt des Inkrafttretens rechtshängig sind.
-
-45
-
-210.100
 2
-
 Dabei gelten folgende Ausnahmen und Einschränkungen:
 1.
 die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist, beurteilt sich nach bisherigem Recht;
@@ -2326,28 +2322,29 @@ das EGzZGB vom 5. März 19442), aufgehoben.
 2
 Verweisen geltende Erlasse auf Bestimmungen, welche durch dieses Gesetz aufge hoben werden, finden die entsprechenden Bestimmungen dieses Gesetzes oder der
 mit ihm erlassenen Verordnungen Anwendung.
-Art. 163 *
-III. Änderung von Erlassen
-1
-Die Änderung von Gesetzen wird im Anhang3) geregelt.
 
 1)
 2)
-3)
 
 46
 
 Mit RB vom 27. Juni 1994 auf den 1. Oktober 1994 in Kraft gesetzt.
 aRB 222; Änderungen (AGS) gemäss Sachwortregister BR
-Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 4295 ff.
 
 210.100
+Art. 163 *
+III. Änderung von Erlassen
+1
+Die Änderung von Gesetzen wird im Anhang3) geregelt.
 2
-
 Soweit grossrätliche Verordnungen, die den Vorgaben von Artikel 32 Absatz 1
 Kantonsverfassung nicht entsprechen, nicht im Einklang mit der Teilrevision des
 Schweizerischen Zivilgesetzbuches vom 19. Dezember 2008 (Erwachsenenschutz,
 Personenrecht, Kindesrecht) stehen, kann der Grosse Rat sie durch Verordnung anpassen.
+
+3)
+
+Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 4295 ff.
 
 47
 
@@ -2942,6 +2939,16 @@ Beschluss
 11.06.2014
 11.06.2014
 11.06.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 50
 
@@ -2950,21 +2957,60 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 147d
 Art. 148
 Art. 155
 Art. 156
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20a Abs. 1
+Art. 20a Abs. 2
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 1, d)
+Art. 38 Abs. 1, e)
+Art. 51 Abs. 1, b)
 
 Änderung
 eingefügt
 totalrevidiert
 totalrevidiert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 210.100
 
@@ -3005,10 +3051,14 @@ Titel 1.2.
 Art. 17
 Art. 20 Abs. 1
 Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 Art. 20 Abs. 2
 Art. 20 Abs. 2
 Art. 20 Abs. 3
 Art. 20a
+Art. 20a Abs. 1
+Art. 20a Abs. 2
 Art. 20b
 Art. 20c
 Art. 20d
@@ -3027,10 +3077,6 @@ Art. 25a
 Art. 25a
 Art. 25a Abs. 1
 Art. 25a Abs. 2
-Art. 32 Abs. 3
-Art. 32 Abs. 5
-Titel 2.2.
-Art. 69
 
 Beschluss
 12.06.1994
@@ -3068,10 +3114,14 @@ Beschluss
 18.10.2004
 20.10.2004
 31.08.2006
+13.01.2015
 20.10.2004
 31.08.2006
+13.01.2015
 20.10.2004
 20.10.2004
+13.01.2015
+13.01.2015
 20.10.2004
 20.10.2004
 20.10.2004
@@ -3089,10 +3139,6 @@ Beschluss
 25.06.1995
 31.08.2006
 22.10.2007
-16.06.2010
-31.08.2006
-31.08.2006
-07.12.2011
 16.06.2010
 
 Inkrafttreten
@@ -3131,10 +3177,14 @@ Inkrafttreten
 01.05.2005
 01.01.2005
 01.01.2007
+01.01.2016
 01.01.2005
 01.01.2007
+01.01.2016
 01.01.2005
 01.01.2005
+01.01.2016
+01.01.2016
 01.01.2005
 01.01.2005
 01.01.2005
@@ -3152,10 +3202,6 @@ Inkrafttreten
 25.06.1995
 01.07.2007
 01.01.2008
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2013
 01.01.2011
 
 Änderung
@@ -3196,8 +3242,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3216,10 +3266,6 @@ eingefügt
 Titel geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-totalrevidiert
 
 AGS Fundstelle
 2010, 2483
@@ -3246,17 +3292,28 @@ AGS Fundstelle
 2006, 3311
 2010, 2483
 2006, 3311
+2015-005
 2006, 3311
+2015-005
+2015-005
+2015-005
 01.01.2011
-2010, 2483
-2006, 3311
-2006, 3311
 2010, 2483
 
 51
 
 210.100
 Element
+Art. 32 Abs. 3
+Art. 32 Abs. 5
+Titel 2.2.
+Art. 38 Abs. 1, a)
+Art. 38 Abs. 1, b)
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 1, d)
+Art. 38 Abs. 1, e)
+Art. 51 Abs. 1, b)
+Art. 69
 Art. 70 Abs. 1
 Art. 72
 Art. 73 Abs. 1
@@ -3313,20 +3370,20 @@ Art. 146
 Art. 146a
 Art. 146b
 Art. 146c
-Art. 146d
-Art. 146e
-Art. 147
-Art. 147a
-Art. 147b
-Art. 147c
-Art. 147d
-Art. 148
-Art. 153a
-Art. 155
 
 52
 
 Beschluss
+31.08.2006
+31.08.2006
+07.12.2011
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
@@ -3383,18 +3440,18 @@ Beschluss
 11.06.2014
 11.06.2014
 11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-07.12.2011
-11.06.2014
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -3451,18 +3508,18 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2013
-01.01.2015
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
 geändert
 totalrevidiert
 geändert
@@ -3519,18 +3576,17 @@ totalrevidiert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-totalrevidiert
 
 AGS Fundstelle
+2006, 3311
+2006, 3311
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2010, 2483
 2010, 2483
 2010, 2483
 2010, 2483
@@ -3551,6 +3607,16 @@ AGS Fundstelle
 
 210.100
 Element
+Art. 146d
+Art. 146e
+Art. 147
+Art. 147a
+Art. 147b
+Art. 147c
+Art. 147d
+Art. 148
+Art. 153a
+Art. 155
 Art. 156
 Titel 3.1.5.
 Art. 160a
@@ -3558,17 +3624,47 @@ Art. 163
 
 Beschluss
 11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+07.12.2011
+11.06.2014
+11.06.2014
 16.06.2010
 16.06.2010
 07.12.2011
 
 Inkrafttreten
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2013
+01.01.2015
+01.01.2015
 01.01.2011
 01.01.2011
 01.01.2013
 
 Änderung
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+totalrevidiert
 aufgehoben
 eingefügt
 eingefügt
