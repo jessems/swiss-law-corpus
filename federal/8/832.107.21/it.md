@@ -4,8 +4,8 @@ sr: "832.107.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/538"
 title: "Ordinanza del 12 settembre 2014 sulla correzione dei premi"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/538/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-538-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/538/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-538-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla correzione dei premi
 
 832.107.21
 
-del 12 settembre 2014 (Stato 1° gennaio 2015)
+del 12 settembre 2014 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 106c capoversi 1 e 2 della legge federale del 18 marzo 19941
@@ -93,9 +93,10 @@ premi.
 4 L’assicuratore
 
 che non sottopone all’UFSP una domanda di approvazione del
-supplemento di premio unico deve dimostrare che disporrà ancora di riserve sufficienti ai sensi dell’articolo 78a capoverso 1 dell’ordinanza del 27 giugno 19952
-sull’assicurazione malattie (OAMal) dopo aver versato il suo contributo al fondo
-conformemente all’articolo 106a capoverso 1 LAMal. La prova deve essere presentata conformemente all’articolo 78b capoverso 3 OAMal.
+supplemento di premio unico deve dimostrare che disporrà ancora di riserve sufficienti ai sensi dell’articolo 11 capoverso 1 dell’ordinanza del 18 novembre 20152
+sulla vigilanza sull’assicurazione malattie (OVAMal) dopo aver versato il suo contributo al fondo conformemente all’articolo 106a capoverso 1 LAMal. La prova
+deve essere presentata conformemente all’articolo 12 capoverso 3 OVAMal.3
+
 Art. 6
 
 Riscossione, deduzione e versamento da parte dell’assicuratore
@@ -123,12 +124,14 @@ all’istituzione comune.
 
 menti di premio e delle riduzioni di premio per assicuratore. L’UFAM compensa
 tale saldo con la ridistribuzione dei proventi delle tasse d’incentivazione.
+2
+3
 
 2
 
-2
-
-RS 832.102
+RS 832.121
+Nuovo testo giusta il n. 4 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione
+malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
 
 Correzione dei premi. O
 
@@ -166,8 +169,8 @@ Assicurazione contro le malattie e gli infortuni
 Allegato
 (art. 3 cpv. 1)
 
-Totale da compensare per Cantone in milioni di franchi
-(importo cantonale)
+Totale da compensare per Cantone in milioni di franchi (importo
+cantonale)
 ZH
 
 457.921

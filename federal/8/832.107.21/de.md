@@ -4,8 +4,8 @@ sr: "832.107.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/538"
 title: "Verordnung vom 12. September 2014 über die Prämienkorrektur"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/538/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-538-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/538/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-538-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 832.107.21
 
-vom 12. September 2014 (Stand am 1. Januar 2015)
+vom 12. September 2014 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 106c Absätze 1 und 2 des Bundesgesetzes
@@ -92,9 +92,8 @@ mit. Sie erfassen den Einmalzuschlag buchhalterisch getrennt von den Prämien.
 4 Reicht ein Versicherer dem BAG kein Gesuch um Genehmigung des Einmalzu-
 
 schlags auf den Prämien ein, so muss er nachweisen, dass er nach Bezahlung des
-Beitrags in den Fonds nach Artikel 106a Absatz 1 KVG immer noch über ausreichende Reserven nach Artikel 78a Absatz 1 der Verordnung vom 27. Juni 19952
-über die Krankenversicherung (KVV) verfügt. Der Nachweis ist nach Artikel 78b
-Absatz 3 KVV zu erbringen.
+Beitrags in den Fonds nach Artikel 106a Absatz 1 KVG immer noch über ausreichende Reserven nach Artikel 11 Absatz 1 der Krankenversicherungsaufsichtsverordnung vom 18. November 20152 (KVAV) verfügt. Der Nachweis ist nach
+Artikel 12 Absatz 3 KVAV zu erbringen.3
 Art. 6
 
 Erhebung, Abzug und Auszahlung durch den Versicherer
@@ -122,10 +121,13 @@ schläge und der Prämienabschläge pro Versicherer. Das BAFU verrechnet diesen
 Saldo mit der Rückverteilung der Lenkungsabgaben.
 
 2
+3
 
 2
 
-SR 832.102
+SR 832.121
+Fassung gemäss Anhang Ziff. 4 der Krankenversicherungsaufsichtsverordnung vom
+18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 
 Prämienkorrektur. V
 
@@ -158,6 +160,115 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft und gilt bis zum 31. Dezember
 
 832.107.21
 
-4
-
 Kranken- und Unfallversicherung
+
+Anhang
+(Art. 3 Abs. 1)
+
+Zu kompensierende Summe pro Kanton in Millionen Franken
+(Kantonsbetrag)
+ZH
+
+457.921
+
+BE
+
+–651.357
+
+LU
+
+–102.076
+
+UR
+
+–27.213
+
+SZ
+
+–13.766
+
+OW
+
+–29.000
+
+NW
+
+–21.987
+
+GL
+
+–31.344
+
+ZG
+
+13.841
+
+FR
+
+42.768
+
+SO
+
+–174.848
+
+BS
+
+–23.213
+
+BL
+
+–162.411
+
+SH
+
+–51.022
+
+AR
+
+–48.293
+
+AI
+
+2.821
+
+SG
+
+–93.412
+
+GR
+
+0.869
+
+AG
+
+–19.134
+
+TG
+
+109.029
+
+TI
+
+180.746
+
+VD
+
+563.176
+
+VS
+
+–78.705
+
+NE
+
+–1.240
+
+GE
+
+222.033
+
+JU
+
+–64.182
+
+4
