@@ -1,457 +1,250 @@
 ---
 jurisdiction: "FR"
 number: "214.6.16"
-title: "Tarif der Kosten für die Katastererstellung der Gebäude"
+title: "Verordnung über den Tarif der Kosten für die Katastererstellung der Gebäude"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28236/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/220121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6014"
 format: "pdf"
 ---
 
 214.6.16
-Tarif
-du 5 avril 2005
+Ordonnance fixant le tarif des frais de la cadastration des
+bâtiments
+du 26.01.2016 (version entrée en vigueur le 01.01.2016)
 
-des frais de la cadastration des bâtiments
-
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 7 novembre 2003 sur la mensuration officielle (LMO) ;
-Considérant :
-Les articles 86 à 88 et 111 LMO règlent la procédure de cadastration des
-bâtiments nouveaux ou modifiés.
-L’article 87 prévoit que le Conseil d’Etat arrête un tarif des frais à
-percevoir pour couvrir les coûts de la cadastration ou de la radiation des
-bâtiments. Il précise notamment ceci :
-a) les frais sont calculés sur la base de la valeur du bâtiment et, pour les
-valeurs situées dans une même tranche de 100 000 francs, le montant
-est fixe ;
-b) le montant des frais ne doit pas dépasser 3 ‰ de la valeur maximale de
-la tranche et ne peut être supérieur à 10 000 francs ;
-c) en cas de modification d’un bâtiment, les frais sont calculés sur la
-valeur de la modification ;
-d) les frais sont majorés par l’application, sur leur montant, d’un taux
-identique au taux ordinaire de la taxe sur la valeur ajoutée en vigueur au
-moment de l’opération de cadastration.
-Le tarif actuel des émoluments pour la cadastration des bâtiments, du 13
-décembre 1988, se fonde encore sur les dispositions abrogées de la loi sur
-la mensuration cadastrale et ne répond plus à tous les critères
-susmentionnés. Il doit être remplacé par un nouveau tarif de frais qui doit
-permettre la couverture des coûts de cadastration et de radiation des
-bâtiments dans les documents de la mensuration officielle (descriptif des
-immeubles, base de données et plans), selon les règles de la nouvelle loi sur
-la mensuration officielle.
+Le Conseil d'Etat du canton de Fribourg
+Vu les articles 86 à 88a et 111 de la loi du 7 novembre 2003 sur la mensuration officielle;
 Sur la proposition de la Direction des finances,
 
-Arrête :
+Arrête:
+Art. 1
+1
+Le Service du cadastre et de la géomatique (ci-après: le Service) perçoit les
+frais suivants pour la cadastration des bâtiments:
+Tranches de valeurs – Fr.
+
+Frais – Fr.
+
+0 – 100'000
+
+264
+
+101'000 – 200'000
+
+528
+
+201'000 – 300'000
+
+792
+
+301'000 – 400'000
+
+1056
+
+401'000 – 500'000
+
+1320
+
+501'000 – 600'000
+
+1584
+
+601'000 – 700'000
+
+1848
+
+701'000 – 800'000
+
+2112
+
+801'000 – 900'000
+
+2376
+
+901'000 – 1'000'000
+
+2640
+
+1'001'000 – 1'100'000
+
+2904
+
+1'101'000 – 1'200'000
+
+3168
+
+1'201'000 – 1'300'000
+
+3432
+
+1'301'000 – 1'400'000
+
+3696
+
+1'401'000 – 1'500'000
+
+3960
+
+1'501'000 – 1'600'000
+
+4224
+
+1'601'000 – 1'700'000
+
+4488
 1
 
 214.6.16
 
-Cadastration des bâtiments, frais – T
+Tarif des frais de la cadastration des bâtiments - O
+Tranches de valeurs – Fr.
 
-Art. 1
-1 Le tarif des frais, destiné à couvrir les coûts de la cadastration des
-bâtiments, est arrêté comme il suit :
+Frais – Fr.
 
-Tranches de valeurs
-Fr.
+1'701'000 – 1'800'000
 
-Radiation
+4752
 
-Frais
-Fr.
+1'801'000 – 1'900'000
 
-Frais avec majoration
-TVA (7,6 %) 1)
+5016
 
-200.–
+1'901'000 – 2'000'000
 
-216.00
+5280
 
-0
+2'001'000 – 2'100'000
 
-–
+5544
 
-100 000
+2'101'000 – 2'200'000
 
-240.–
+5808
 
-259.20
+2'201'000 – 2'300'000
 
-101 000
+6072
 
-–
+2'301'000 – 2'400'000
 
-200 000
+6336
 
-480.–
+2'401'000 – 2'500'000
 
-518.40
+6600
 
-201 000
+2'501'000 – 2'600'000
 
-–
+6864
 
-300 000
+2'601'000 – 2'700'000
 
-720.–
+7128
 
-777.60
+2'701'000 – 2'800'000
 
-301 000
+7392
 
-–
+2'801'000 – 2'900'000
 
-400 000
+7656
 
-960.–
+2'901'000 – 3'000'000
 
-1 036.80
+7920
 
-401 000
+3'001'000 – 3'100'000
 
-–
+8184
 
-500 000
+3'101'000 – 3'200'000
 
-1 200.–
+8448
 
-1 296.00
+3'201'000 – 5'000'000
 
-501 000
-
-–
-
-600 000
-
-1 440.–
-
-1 555.20
-
-601 000
-
-–
-
-700 000
-
-1 680.–
-
-1 814.40
-
-701 000
-
-–
-
-800 000
-
-1 920.–
-
-2 073.60
-
-801 000
-
-–
-
-900 000
-
-2 160.–
-
-2 332.80
-
-901 000
-
-–
-
-1 000 000
-
-2 400.–
-
-2 592.00
-
-1 001 000
-
-–
-
-1 100 000
-
-2 640.–
-
-2 851.20
-
-1 101 000
-
-–
-
-1 200 000
-
-2 880.–
-
-3 110.40
-
-1 201 000
-
-–
-
-1 300 000
-
-3 120.–
-
-3 369.60
-
-1 301 000
-
-–
-
-1 400 000
-
-3 360.–
-
-3 628.80
-
-1 401 000
-
-–
-
-1 500 000
-
-3 600.–
-
-3 888.00
-
-1 501 000
-
-–
-
-1 600 000
-
-3 840.–
-
-4 147.20
-
-1 601 000
-
-–
-
-1 700 000
-
-4 080.–
-
-4 406.40
-
-1 701 000
-
-–
-
-1 800 000
-
-4 320.–
-
-4 665.60
-
-1 801 000
-
-–
-
-1 900 000
-
-4 560.–
-
-4 924.80
-
-1 901 000
-
-–
-
-2 000 000
-
-4 800.–
-
-5 184.00
-
-2 001 000
-
-–
-
-2 100 000
-
-5 040.–
-
-5 443.20
-
-2 101 000
-
-–
-
-2 200 000
-
-5 280.–
-
-5 702.40
-2
-
-214.6.16
-
-Cadastration des bâtiments, frais – T
-
-Tranches de valeurs
-Fr.
-
-Frais
-Fr.
-
-Frais avec majoration
-TVA (7,6 %) 1)
-
-2 201 000
-
-–
-
-2 300 000
-
-5 520.–
-
-5 961.60
-
-2 301 000
-
-–
-
-2 400 000
-
-5 760.–
-
-6 220.80
-
-2 401 000
-
-–
-
-2 500 000
-
-6 000.–
-
-6 480.00
-
-2 501 000
-
-–
-
-2 600 000
-
-6 240.–
-
-6 739.20
-
-2 601 000
-
-–
-
-2 700 000
-
-6 480.–
-
-6 998.40
-
-2 701 000
-
-–
-
-2 800 000
-
-6 720.–
-
-7 257.60
-
-2 801 000
-
-–
-
-2 900 000
-
-6 960.–
-
-7 516.80
-
-2 901 000
-
-–
-
-3 000 000
-
-7 200.–
-
-7 776.00
-
-3 001 000
-
-–
-
-3 100 000
-
-7 440.–
-
-8 035.20
-
-3 101 000
-
-–
-
-3 200 000
-
-7 680.–
-
-8 294.40
-
-3 201 000
-
-–
-
-5 000 000
-
-7 920.–
-
-8 553.60
-
-10 000.–
-
-10 800.00
+8712
 
 Plus de 5 millions
 
-1) Montants adaptés à l’augmentation temporaire du taux normal de la TVA à
+11'000
 
-8 % (RO 2010, p. 2055).
-2 La tranche prise en considération est déterminée à partir de la valeur fixée
+Les frais sont perçus pour chaque bâtiment ou partie de bâtiment qui fait
+l'objet d'une demande de permis de construire.
+2
 
-par la commission d’estimation de l’Etablissement cantonal d’assurance des
-bâtiments.
-3 Les frais sont perçus pour chaque bâtiment ou partie de bâtiment qui fait
-l’objet d’une police d’assurance auprès de l’Etablissement cantonal
-d’assurance des bâtiments.
-4 Pour les petites constructions ou annexes qui doivent figurer au plan, mais
-qui n’ont pas fait l’objet d’estimation ou dont la valeur n’excède
-manifestement pas le plafond de la première tranche de valeur, le Service
-du cadastre et de la géomatique perçoit, pour leur cadastration, des frais à
-hauteur de la première tranche sans solliciter l’Etablissement cantonal
-d’assurance des bâtiments.
-5 Pour les modifications de la base de données ou des plans par suite de
-suppression, de changement ou d’adjonction de numéro d’adresse, les frais
-perçus sont de 100 francs par numéro supprimé, modifié ou ajouté.
-
+Les frais de cadastration des petites constructions ou annexes qui doivent figurer au plan, mais qui n'ont pas fait l'objet d'une demande de permis de
+construire, correspondent à la première tranche prévue à l'alinéa 1.
 3
 
-Cadastration des bâtiments, frais – T
+Art. 2
+1
+En cas de modifications de la base de données ou des plans, le Service per çoit les frais suivants en fonction des opérations effectuées:
+a) modifications mineures: 100 francs;
+b) radiations: 200 francs.
+Art. 3
+1
+Le tarif du 5 avril 2005 des frais de la cadastration des bâtiments (RSF
+214.6.16) est abrogé.
+Il reste toutefois applicable aux bâtiments estimés par l'Etablissement cantonal d'assurance des bâtiments avant le 1er janvier 2016.
+2
+
+2
+
+Tarif des frais de la cadastration des bâtiments - O
 
 214.6.16
 
-Art. 2
-1 Le tarif du 13 décembre 1988 des émoluments pour la cadastration des
-bâtiments (RSF 214.6.16) est abrogé.
-2 Il reste toutefois applicable pour les cadastrations ordonnées avant le 1er
-mai 2005.
+Art. 4
+1
+La présente ordonnance entre en vigueur avec effet rétroactif au 1 er janvier
+2016.
 
-Art. 3
-Le présent tarif entre en vigueur le 1er mai 2005.
+3
+
+214.6.16
+
+Tarif des frais de la cadastration des bâtiments - O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+26.01.2016
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.01.2016
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2016
+
+Source (ROF depuis 2002)
+
+2016_010
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+26.01.2016
 
 4
+
+2016_010
