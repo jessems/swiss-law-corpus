@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/43125/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/43130/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legislazione sulle imposte
 (DELIG)
-del 27 novembre 2007 (stato 1 gennaio 2014)
+del 27 novembre 2007 (stato 1 gennaio 2016)
 
 emanate dal Governo il 27 novembre 2007
 
@@ -33,24 +33,20 @@ computo globale d'imposta 4), nonché l'ordinanza del Consiglio federale del 2 o
 1. Le imposte delle persone fisiche
 1.1. ASSOGGETTAMENTO
 Art. 1
-I. Fattori fiscali del figlio (art. 10 cpv. 6 LIG)
+1. Fattori fiscali del figlio (art. 10 cpv. 6 LIG)
 1
 In caso di contribuenti tassati separatamente con autorità parentale congiunta, i fattori fiscali del figlio ai sensi dell'articolo 10 capoverso 5 LIG7) vengono assegnati al
 titolare dell'autorità parentale a cui viene concesso lo sgravio conformemente all'articolo 39 capoverso 3 LIG.
 Art. 2
-II. Unioni di persone
+2. Unioni di persone
 1
 Le unioni di persone senza personalità giuridica che secondo l'articolo 11 capoverso 2 LIG8) vengono tassate come un tutto sono assoggettate all'obbligo fiscale nel
 luogo della sede, dell'amministrazione effettiva o dell'ultimo domicilio del testatore.
-
-1.2. IMPOSTA SUL REDDITO
-Art. 3
-
-I. Sostanza commerciale
-1. Utili in capitale (art. 18 cpv. 2 LIG)
+Art. 2a *
+Imposizione secondo il dispendio (art. 15 cpv. 1 lett. a LIG)
 1
-In mancanza di libri contabili viene considerato valore dell'imposta sul reddito il
-prezzo di costo, dedotti gli ammortamenti presumibilmente considerati nelle precedenti tassazioni.
+L'importo minimo conformemente all'articolo 15 capoverso 1 lettera a LIG corrisponde a quello dell'articolo 14 capoverso 3 lettera a LIFD9).
+
 1)
 2)
 3)
@@ -59,6 +55,7 @@ prezzo di costo, dedotti gli ammortamenti presumibilmente considerati nelle prec
 6)
 7)
 8)
+9)
 
 2
 
@@ -70,10 +67,19 @@ RS 672.933.61
 CSC 110.100
 CSC 720.000
 CSC 720.000
+RS 642.11 La disposizione dell'art. 14 LIFD entra in vigore con effetto al 1° gennaio 2016;
+cfr. FF 2012 7295
 
 720.015
-2
+1.2. IMPOSTA SUL REDDITO
+Art. 3
 
+1. Sostanza commerciale
+a) Utili in capitale (art. 18 cpv. 2 LIG)
+1
+In mancanza di libri contabili viene considerato valore dell'imposta sul reddito il
+prezzo di costo, dedotti gli ammortamenti presumibilmente considerati nelle precedenti tassazioni.
+2
 Se il valore dell'imposta sul reddito è stato ridotto precedentemente in occasione di
 un risanamento, per calcolare l'utile in capitale esso può essere aumentato nella mi sura della precedente perdita subita dal contribuente e legata al risanamento.
 Art. 4 *
@@ -82,8 +88,8 @@ Art. 4 *
 
 Art. 5
 
-II. Deduzione per sottoutilizzazione (art. 22 cpv. 3 LIG)
-1. Definizione
+2. Deduzione per sottoutilizzazione (art. 22 cpv. 3 LIG)
+a) Definizione
 1
 Il valore locativo proprio per un immobile palesemente sottoutilizzato viene ridotto
 proporzionalmente.
@@ -97,7 +103,7 @@ per i passatempi, né quale camera per gli ospiti o in altro modo.
 4
 Con la deduzione per sottoutilizzazione si tiene conto unicamente di una sottoutilizzazione spaziale, ma non temporale.
 Art. 6
-2. Persone aventi diritto
+b) Persone aventi diritto
 1
 La deduzione per sottoutilizzazione può essere concessa unicamente a quei contribuenti che dispongono involontariamente di un immobile troppo grande.
 2
@@ -107,13 +113,17 @@ il suo partner, non può far valere la pretesa di una deduzione per sottoutilizz
 Non si può parlare di una palese sottoutilizzazione se un contribuente solo dispone
 di un'abitazione di quattro locali e una coppia sola di un'abitazione di cinque locali.
 Art. 7
-3. Spese di conseguimento
+c) Spese di conseguimento
 1
 La deduzione per sottoutilizzazione non porta a una riduzione degli interessi passi vi detraibili.
 2
 Le spese effettive per la manutenzione dell'immobile vengono ridotte proporzionalmente. Per il calcolo delle spese forfettarie per la manutenzione si parte dal rimanente valore locativo proprio.
+
+3
+
+720.015
 Art. 8
-4. Calcolo
+d) Calcolo
 1
 Per il calcolo della deduzione per sottoutilizzazione va tenuta in considerazione la
 circostanza, per cui i locali accessori (cucina, bagno, WC, cantina, solaio, ecc.) non
@@ -122,17 +132,12 @@ utilizzati.
 2
 La deduzione per sottoutilizzazione va calcolata sulla base del valore locativo dei
 locali d'abitazione senza il garage.
-
 3
-
-720.015
-3
-
 La deduzione per sottoutilizzazione può essere concessa soltanto se il valore locativo proprio è effettivamente tassato. Qualora il valore locativo proprio sia neutralizzato tramite la deduzione di interessi passivi e di spese di manutenzione, non può essere fatta valere la pretesa di una deduzione per sottoutilizzazione.
 4
 Di regola la deduzione per sottoutilizzazione deve essere calcolata secondo la se guente formula: Deduzione = (valore locativo senza garage x numero dei locali inutilizzati) / (numero dei locali + 2 o 3 [locali accessori]). In linea di massima per appartamenti si applica il fattore 2, per case monofamiliari il fattore 3.
 Art. 9
-5. Onere della prova
+e) Onere della prova
 1
 La sottoutilizzazione di un immobile costituisce un fatto che porta a una riduzione
 dell'imposta, il quale deve essere provato dal contribuente.
@@ -140,12 +145,43 @@ dell'imposta, il quale deve essere provato dal contribuente.
 Se l'autorità di tassazione rende impossibile la verifica della sottoutilizzazione, non
 può essere concessa una deduzione per sottoutilizzazione.
 Art. 10 *
-III. Riduzione del valore locativo proprio (art. 22 cpv. 3 LIG)
+3. Riduzione del valore locativo proprio (art. 22 cpv. 3 LIG)
 1
 In caso di una sostanza imponibile inferiore a 600 000 franchi il valore locativo
 proprio imponibile può ammontare al massimo al 30 per cento delle entrate in contanti.
+Art. 10a *
+
+4. Spese supplementari necessarie per il vitto e l'alloggio
+(art. 31 cpv. 1 lett. b LIG)
+1
+Per le spese supplementari legate al vitto fuori casa possono essere effettuate le seguenti deduzioni:
+a)
+15 franchi per ogni giorno lavorativo, in caso di vitto continuo fuori casa
+3200 franchi all'anno;
+b)
+7.50 franchi per ogni giorno lavorativo, in caso di vitto continuo fuori casa
+1600 franchi all'anno, se per ridurre il prezzo del vitto il datore di lavoro fornisce facilitazioni.
+2
+Le deduzioni indicate nel capoverso 1 valgono anche per il lavoro a turni o notturno.
+
+4
+
+720.015
+3
+
+Per le spese supplementari legate al vitto fuori casa, in caso di soggiorno fuori domicilio possono essere effettuate le seguenti deduzioni:
+a)
+15 franchi per pasto principale o 30 franchi per ogni giorno lavorativo, in caso
+di soggiorno fuori domicilio durante tutto l'anno 6400 franchi all'anno;
+b)
+22.50 franchi per ogni giorno lavorativo, in caso di soggiorno fuori domicilio
+durante tutto l'anno 4800 franchi all'anno, se per ridurre il prezzo del vitto il
+datore di lavoro fornisce facilitazioni.
+4
+Per le spese supplementari necessarie legate all'alloggio fuori casa possono essere
+dedotte le spese per una camera, conformemente alle pigioni usuali nel luogo di soggiorno. La deduzione ammonta al massimo a 9600 franchi all'anno.
 Art. 11
-IV. Gettoni di presenza (art. 31 cpv. 2 LIG)
+5. Gettoni di presenza (art. 31 cpv. 2 LIG) *
 1
 Per attività accessorie nell'interesse della collettività, a decorrere dal periodo fiscale
 2008 fa stato la seguente normativa:
@@ -156,29 +192,38 @@ b)
 per importi superiori fa stato il 50 per cento, tuttavia al massimo 1000 franchi
 quale spesa di conseguimento forfettaria. Spese di conseguimento superiori
 devono essere comprovate nell'insieme.
+Art. 11a *
+6. Ammortamenti e accantonamenti
+1
+Gli ammortamenti di cui all'articolo 32 capoverso 1 lettera a e all'articolo 81 capoverso 1 lettera b LIG, nonché gli accantonamenti di cui all'articolo 32 capoverso 1
+lettera b e all'articolo 81 capoverso 1 lettera c LIG vengono disciplinati negli allegati
+al presente atto normativo.
 Art. 12
 
-V. Riserve per spese di ricerca e di sviluppo
-1. Principio
+7. Riserve per spese di ricerca e di sviluppo
+a) Principio *
 1
 Possono essere costituite riserve per la ricerca e lo sviluppo ai sensi dell'artico lo 32 capoverso 1 lettera c, rispettivamente dell'articolo 81 capoverso 1 lettera d
 LIG1) soltanto se si riferiscono a progetti o prodotti concreti. L'impresa deve comprovare che i relativi esborsi avvengono in un arco di tempo di circa cinque anni.
 Art. 13
-2. Entità
+b) Entità
 1
 Le riserve non devono superare annualmente il 10 per cento dell'utile imponibile
 (prima della deduzione della riserva) e nel complesso l'importo di un milione di
 franchi.
+Art. 14
+
 1)
 
-4
+c) Scioglimento
 
 CSC 720.000
 
+5
+
 720.015
-Art. 14
-3. Scioglimento
 1
+
 Le riserve devono essere sciolte con ripercussioni sul conto economico, se entro il
 citato periodo di tempo non vengono sostenute spese per la ricerca e lo sviluppo.
 2
@@ -186,7 +231,7 @@ Le spese di ricerca e sviluppo per prodotti o progetti per i quali è stata cost
 una riserva devono essere contabilizzate a carico della riserva e non devono essere
 aggiunte al dispendio.
 Art. 15
-VI. Sostituzioni di beni
+8. Sostituzioni di beni *
 1
 Su domanda motivata, il periodo di due anni per l'ammortamento del bene sostituito ai sensi dell'articolo 33 capoverso 3, rispettivamente dell'articolo 84 capoverso 3
 LIG1) può essere esteso per un ulteriore anno. L'autorità di tassazione deve decidere
@@ -197,8 +242,8 @@ due anni secondo l'articolo 33 capoverso 3, rispettivamente l'articolo 84 capove
 LIG.
 Art. 16
 
-VII. Manutenzione di immobili (art. 35 cpv. 2 LIG)
-1. Deduzione forfettaria
+9. Manutenzione di immobili (art. 35 cpv. 2 LIG)
+a) Deduzione forfetaria *
 1
 Per la deduzione di spese di amministrazione e di manutenzione di immobili privati
 sovraedificati la deduzione forfettaria ammonta:
@@ -209,30 +254,31 @@ b)
 al 20 per cento del reddito locativo lordo, rispettivamente del valore locativo
 proprio, se l'edificio ha più di dieci anni.
 Art. 17
-2. Sottoutilizzazione
+b) Sottoutilizzazione
 1
 In caso di sottoutilizzazione l'importo forfettario per la manutenzione deve essere
 calcolato partendo dal valore locativo proprio decurtato della deduzione per sottoutilizzazione.
 Art. 18 *
-VIII. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG)
+10. Deduzione per i figli: concubinato (art. 38 cpv. 1 lett. d LIG) *
 1
 Nei rapporti di concubinato con figli comuni si presume che il concubino con il
 reddito netto maggiore provveda in misura principale al mantenimento dei figli.
-
-1)
-
-CSC 720.000
-
-5
-
-720.015
 Art. 19
-IX. Tariffa per coniugati
+11. Tariffa per coniugati *
 1
 Se il figlio vive alternamente nell'economia domestica della madre, rispettivamente
 del padre e nessun genitore può dedurre gli alimenti per figli, lo sgravio ai sensi
-dell'articolo 39 capoverso 3 LIG1) viene di regola concesso al genitore con il reddito
-superiore.
+dell'articolo 39 capoverso 3 LIG2) viene di regola concesso al genitore con il reddito
+netto superiore. *
+1)
+2)
+
+6
+
+CSC 720.000
+CSC 720.000
+
+720.015
 Art. 20 *
 
 …
@@ -244,7 +290,7 @@ Negozi giuridici misti (art. 43 lett. a LIG)
 In caso di negozi giuridici parzialmente rimunerati la tassazione viene dilazionata
 soltanto se il compenso non supera il valore d'investimento del proprietario prece dente.
 2
-Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG2). In caso contrario fa stato il compenso quale prezzo d'acquisto.
+Nel caso di dilazione fiscale, per l'acquirente viene applicato l'articolo 46 capoverso 2 LIG1). In caso contrario fa stato il compenso quale prezzo d'acquisto.
 3
 La deduzione per durata di possesso è commisurata alla durata media del possesso
 in considerazione dei valori d'investimento.
@@ -266,19 +312,21 @@ Art. 23
 2. Spostamento della chiusura dei conti
 1
 La data della chiusura dei conti non deve essere spostata per motivi prevalentemen te fiscali.
-1)
-2)
 
-6
-
-CSC 720.000
-CSC 720.000
-
-720.015
 2. Le imposte delle persone giuridiche
 Art. 24
-I. Società con entrate passive *
+
+1)
+
+1. Società con entrate passive *
+
+CSC 720.000
+
+7
+
+720.015
 1
+
 Per entrate passive ai sensi dell'articolo 87 capoverso 3 LIG1) si intendono in particolare i redditi di capitale, le tasse di licenze e di patenti, i canoni d'affitto, nonché i
 premi di riassicurazione.
 2
@@ -291,7 +339,7 @@ Art. 24a *
 3. Imposte alla fonte (art. 105e LIG)
 3.1. LAVORATORI *
 Art. 25
-I. Tariffe
+1. Tariffe
 1
 Per la ritenuta d'imposta alla fonte, ai lavoratori indicati di seguito vengono attri buiti i seguenti tariffari: *
 a)
@@ -318,22 +366,20 @@ Svizzera e l'Italia relativo all'imposizione dei lavoratori frontalieri ed alla
 compensazione finanziaria a favore dei Comuni italiani di confine che risiedono in un Comune italiano di confine e il cui coniuge esercita un'attività lucrativa al di fuori della Svizzera. Per questo tariffario viene inserito il tariffario C;
 è fatta salva la prova che il coniuge domiciliato all'estero non consegue alcun
 reddito da attività lucrativa (tariffa B);
+g)
+tariffario H: persone celibi o nubili, divorziate, separate legalmente o di fatto o
+vedove, che vivono in comunione domestica con figli o persone bisognose al
+cui sostentamento provvedono in modo essenziale;
 1)
 2)
+
+8
 
 CSC 720.000
 RS 0.642.045.43
 
-7
-
 720.015
-g)
-
-tariffario H: persone celibi o nubili, divorziate, separate legalmente o di fatto o
-vedove, che vivono in comunione domestica con figli o persone bisognose al
-cui sostentamento provvedono in modo essenziale;
-h)
-tariffario L: frontalieri secondo la Convenzione dell'11 agosto 19712) tra la
+tariffario L: frontalieri secondo la Convenzione dell'11 agosto 19711) tra la
 Confederazione Svizzera e la Repubblica federale di Germania per evitare la
 doppia imposizione in materia di imposte sul reddito e sulla sostanza (CDI-D)
 che adempiono le condizioni richieste per il tariffario A;
@@ -357,8 +403,10 @@ Su richiesta dei contribuenti che rientrano nel tariffario A, B, C, F o H e che 
 può concedere al debitore della prestazione imponibile deduzioni per i figli fino
 all'ammontare degli alimenti, al fine di attenuare i casi di rigore. Nell'anno successi vo il debito fiscale effettivo viene determinato d'ufficio nel quadro di una correzione
 della tariffa. *
+h)
+
 Art. 26
-II. Accertamento della deduzione fiscale
+2. Accertamento della deduzione fiscale
 1
 Per la deduzione fiscale sono determinanti le condizioni al momento del pagamen to, del versamento, dell'accreditamento o della compensazione della prestazione imponibile.
 2
@@ -366,32 +414,31 @@ Per l'accertamento della deduzione fiscale in caso di attività a titolo princip
 pari a un mese (30 giorni) più altre prestazioni imponibili pagate, versate, accreditate
 o compensate durante il relativo periodo di salario. Periodi di salario incompleti
 (mesi di entrata o di uscita) vengono convertiti su base mensile per la determinazione dell'aliquota.
-
-2)
-
-8
-
-RS 0.672.913.62
-
-720.015
 3
-
 In caso di stipendio a ore, per il calcolo dell'aliquota d'imposta sono in linea di
 massima determinanti le ore effettivamente prestate in un mese. Se non viene raggiunto un numero mensile di ore pari a 180 per i singoli periodi di salario, segnatamente per i mesi di entrata o di uscita, la paga oraria per i rispettivi periodi di salario
 va di regola moltiplicata per 180.
+
+1)
+
+RS 0.672.913.62
+
+9
+
+720.015
 4
+
 In caso di salario a cottimo, l'aliquota d'imposta viene di regola determinata sulla
 base del guadagno medio del contribuente oppure secondo la 180esima aliquota della paga oraria usuale nel settore.
 5
 In caso di proventi sostitutivi che vengono pagati dal datore di lavoro direttamente
 ai contribuenti, per determinare la deduzione fiscale i proventi pagati retroattivamente devono essere ripartiti sui rispettivi mesi.
 Art. 27
-III. Tariffa per attività lucrativa accessoria
+3. Tariffa per attività lucrativa accessoria
 1
-La tariffa per attività lucrativa accessoria è applicata:
-a)
-ad attività lucrative accessorie, se per la relativa attività l'orario di lavoro settimanale ammonta a meno di 15 ore e i proventi lordi mensili a meno di
-2000 franchi;
+La tariffa per attività lucrativa accessoria è applicata: *
+a) * ad attività lucrative accessorie. Un'attività lucrativa accessoria presuppone la
+sussistenza di un reddito da attività lucrativa principale;
 b)
 a prestazioni che l'assicuratore non versa in ragione del guadagno assicurato
 oppure che vengono ad aggiungersi a un eventuale reddito da attività lucrativa.
@@ -405,40 +452,39 @@ Chiesa di Stato il 10 per cento.
 3.2. PERSONE FISICHE CON DOMICILIO O DIMORA FISCALE
 IN SVIZZERA *
 Art. 28
-I. Tassazione ordinaria successiva *
+1. Tassazione ordinaria successiva *
 1
 Una tassazione ordinaria successiva ai sensi dell'articolo 105a LIG viene eseguita,
 se i proventi lordi durante un anno civile superano i 120 000 franchi.
 Art. 29
-II. Cambiamento tra imposta alla fonte e tassazione ordinaria *
+2. Cambiamento tra imposta alla fonte e tassazione ordinaria *
 1
 Se un contribuente solo, finora tassato alla fonte, ottiene un permesso di domicilio,
 dall'inizio del mese successivo viene tassato secondo la procedura ordinaria. Se è
 sposato, a partire dallo stesso momento viene tassato unitamente al coniuge.
 2
 Se un contribuente finora tassato alla fonte sposa una persona di cittadinanza svizzera oppure titolare di un permesso di domicilio, dall'inizio del mese successivo viene tassato secondo la procedura ordinaria.
-
-9
-
-720.015
 3
-
 Il divorzio, nonché la separazione di fatto o di diritto dal coniuge di cittadinanza
 svizzera o titolare di un permesso di domicilio comporta, per un lavoratore straniero
 sprovvisto di permesso di domicilio, il ritorno all'imposizione alla fonte dall'inizio
 del mese successivo.
+
+10
+
+720.015
 Art. 30
-III. Tassazione ordinaria in caso di prestazioni dall'estero *
+3. Tassazione ordinaria in caso di prestazioni dall'estero *
 1
 Se il contribuente riceve prestazioni da un debitore all'estero e queste non sono pre se a carico da uno stabilimento d'impresa o da un istituto con sede fissa in Svizzera,
 è tassato secondo la procedura ordinaria.
 Art. 31
-IV. Correzione della tariffa *
+4. Correzione della tariffa *
 1
 I contribuenti secondo l'articolo 98 capoverso 1 lettera a LIG, nonché i quasi residenti secondo l'articolo 98 capoverso 1 lettera b possono, per quanto non sia applicata alcuna aliquota fissa d'imposta, presentare domanda scritta di correzione della tariffa all'Amministrazione cantonale delle imposte entro la fine di marzo dell'anno civile che segue la scadenza della prestazione. In questo modo, nella misura in cui non
 siano già considerati nella tariffa, possono essere fatti valere deduzioni connesse al
-reddito, spese professionali aumentate, interessi passivi, contributi di mantenimento,
-contributi alla previdenza vincolata, spese per malattia e infortunio, spese per invali dità, nonché spese per la custodia dei figli. *
+reddito, spese professionali aumentate, spese di formazione e perfezionamento professionali, comprese spese di riqualificazione, interessi passivi, contributi di mantenimento, contributi alla previdenza vincolata, spese per malattia e infortunio, spese
+per invalidità, nonché spese per la custodia dei figli. *
 2
 Non viene eseguita alcuna correzione della tariffa per contribuenti con una tassazione ordinaria successiva.
 3
@@ -449,20 +495,16 @@ Per il resto, per la procedura fa stato l'articolo 42 per analogia. *
 3.3. PERSONE FISICHE E GIURIDICHE SENZA DOMICILIO O
 DIMORA FISCALE IN SVIZZERA *
 Art. 32
-I. Definizione
+1. Definizione
 1
 Sono considerati contribuenti residenti all'estero le persone fisiche senza domicilio
 o dimora fiscale in Svizzera e le persone giuridiche senza sede o amministrazione effettiva in Svizzera.
 Art. 33
-II. Valutazione di prestazioni in natura
+2. Valutazione di prestazioni in natura
 1
 Le prestazioni in natura vengono valutate secondo le aliquote vigenti per l'assicurazione federale per la vecchiaia e per i superstiti.
-
-10
-
-720.015
 Art. 34
-III. Artisti, ecc.
+3. Artisti, ecc.
 1
 Ai fini della determinazione dell'aliquota d'imposta, per i gruppi, la cui quota di
 ogni membro non è nota o è difficile da accertare, viene calcolato il reddito lordo
@@ -470,14 +512,18 @@ medio pro capite.
 2
 Per la deduzione delle spese di conseguimento è ammesso un importo forfettario
 del 20 per cento dei proventi lordi. È fatta salva la comprova di spese più elevate.
+
+11
+
+720.015
 Art. 35
-IV. Rendite
+4. Rendite
 1
 Se l'imposta alla fonte non viene riscossa perché l'imposizione spetta all'altro Stato
 contraente, il debitore della prestazione imponibile deve farsi confermare per iscritto
 che il domicilio del beneficiario è all'estero e verificare periodicamente questa situazione.
 Art. 36
-V. Beneficiari di prestazioni in capitale
+5. Beneficiari di prestazioni in capitale
 1
 Indipendentemente dalle disposizioni di accordi internazionali, le prestazioni in capitale di cui all'articolo 103 LIG1) soggiacciono sempre all'imposta alla fonte, se il
 beneficiario al momento del pagamento, del versamento, dell'accreditamento o della
@@ -492,7 +538,7 @@ allega all'istanza una conferma dell'autorità fiscale competente dello Stato
 contraente avente diritto, secondo cui essa è a conoscenza della prestazione in
 capitale.
 Art. 37
-VI. Importi minimi di riscossione
+6. Importi minimi di riscossione
 1
 La deduzione dell'imposta alla fonte viene meno, se i proventi imponibili ammontano a meno di:
 a)
@@ -506,34 +552,33 @@ d)
 
 3.4. DISPOSIZIONI COMUNI *
 Art. 38
-
-1)
-
-I. Esigibilità dell'imposta
-
-CSC 720.000
-
-11
-
-720.015
+1. Esigibilità dell'imposta
 1
-
 L'imposta riscossa alla fonte diventa esigibile al momento del pagamento, del versamento, dell'accreditamento o della compensazione della prestazione imponibile.
 L'imposta deve essere riscossa senza tener conto di eventuali contestazioni (articolo 42).
 Art. 39
-II. Prestazioni a terzi
+2. Prestazioni a terzi
 1
-All'imposta alla fonte soggiacciono anche prestazioni che non spettano al contribuente, bensì a terzi (articolo 8 capoverso 2 LIG)1).
+All'imposta alla fonte soggiacciono anche prestazioni che non spettano al contribuente, bensì a terzi (articolo 8 capoverso 2 LIG)2).
+1)
+2)
+
+12
+
+CSC 720.000
+CSC 720.000
+
+720.015
 Art. 40 *
 
-III. Procedura
-1. Obblighi procedurali generali
+3. Procedura
+a) Obblighi procedurali generali
 1
 Il contribuente e il debitore della prestazione imponibile devono, su richiesta, informare l'Amministrazione cantonale delle imposte circa le condizioni determinanti per
 la riscossione dell'imposta alla fonte. Fanno stato per analogia l'articolo 104, nonché
-gli articoli 127 – 132 LIG2).
+gli articoli 127 – 132 LIG3).
 Art. 41
-2. Obblighi procedurali particolari del debitore
+b) Obblighi procedurali particolari del debitore
 1
 Il debitore della prestazione imponibile è responsabile per l'applicazione della giu sta tariffa. Se il contribuente non fornisce informazioni affidabili circa la sua situa zione personale, il debitore applica le seguenti tariffe:
 a)
@@ -556,22 +601,21 @@ imposta di culto, nonché con imposte riscosse sull'attività lucrativa accessor
 5
 Se il debitore della prestazione imponibile procede alla trasmissione elettronica del
 conteggio dell'imposta alla fonte, la notifica conformemente all'articolo 104 capoverso 1 lettera d LIG può avvenire con il conteggio mensile. *
-1)
-2)
-
-12
-
-CSC 720.000
-CSC 720.000
-
-720.015
 Art. 42 *
-3. Decisione circa l'assoggettamento (art. 133 LIG)
+c) Decisione circa l'assoggettamento (art. 133 LIG)
 1
 Qualora il contribuente o il debitore della prestazione imponibile non siano d'accordo con la deduzione dell'imposta, possono chiedere all'Amministrazione cantonale
 delle imposte, entro la fine di marzo dell'anno civile che segue la scadenza della prestazione, una decisione circa la sussistenza e l'estensione dell'assoggettamento.
+
+3)
+
+CSC 720.000
+
+13
+
+720.015
 Art. 43
-4. Pagamento degli arretrati e restituzione
+d) Pagamento degli arretrati e restituzione
 1
 Se il debitore della prestazione imponibile non ha operato, oppure ha operato in
 misura insufficiente la deduzione dell'imposta, è tenuto al pagamento degli arretrati
@@ -585,13 +629,13 @@ dichiarata nel suo rendiconto all'autorità di riscossione competente, questa pu
 4
 Per il resto, l'obbligo di restituzione si conforma all'articolo 157 LIG.
 Art. 44
-5. Rimedi giuridici
+e) Rimedi giuridici
 1
 Contro una decisione concernente l'imposta alla fonte, oltre al contribuente, anche
 il debitore della prestazione imponibile può presentare reclamo ai sensi dell'articolo
 137 LIG1).
 Art. 45
-IV. Riscossione e consegna, nonché indennizzo *
+4. Riscossione e consegna, nonché indennizzo *
 1
 L'Amministrazione delle imposte verifica il conteggio ed emana una fattura o, in
 caso di differenze rispetto al conteggio, una decisione e fattura. *
@@ -603,42 +647,46 @@ Entro 60 giorni dalla fine del periodo di conteggio viene inviata una fattura. *
 Per pagamenti pervenuti in ritardo è dovuto un interesse di mora conformemente
 all'articolo 153 LIG. *
 5
-Per conteggi eseguiti elettronicamente il debitore della prestazione imponibile riceve una provvigione di riscossione supplementare pari all'1 per cento. *
+…*
 Art. 45a *
-V. Procedura di conteggio semplificata (art. 39a LIG)
+5. Procedura di conteggio semplificata (art. 99a LIG) *
 1
 L'imposta alla fonte viene ripartita come segue:
 a)
 Cantone e comuni ognuno il 45 per cento;
 b)
 Chiese di Stato il 10 per cento.
-
-1)
-
-CSC 720.000
-
-13
-
-720.015
 2
-
 La ripartizione fra i comuni avviene conformemente all'articolo 105d capoverso 2
 LIG.
 3
 Per la distribuzione degli introiti fiscali alle due Chiese di Stato viene applicata la
 stessa chiave utilizzata per la ripartizione dell'imposta di culto.
+
+1)
+
+14
+
+CSC 720.000
+
+720.015
 Art. 45b *
-VI. Quote delle Chiese
+6. Quote delle Chiese
 1
 Per gli assoggettati all'imposta alla fonte secondo la tariffa A - C nonché F - P
 l'assegnazione alle Chiese avviene in ragione dell'appartenenza alle Chiese degli assoggettati all'imposta alla fonte.
 Art. 46
-VII. Istruzioni *
+7. Istruzioni *
 1
 L'Amministrazione cantonale delle imposte rilascia istruzioni complementari ai debitori della prestazione imponibile e ai comuni.
 
 4. Diritto procedurale
 4.1. CRITERI PROCEDURALI GENERALI
+Art. 46a *
+Registrazione e conservazione di dati in forma elettronica
+1
+L'Amministrazione cantonale delle imposte emana le regolamentazioni relative alla
+trasmissione, alla forza probatoria, alla durata della conservazione e alla cancellazio ne dei dati.
 Art. 47
 Posizione dei coniugi (art. 123a cpv. 2 LIG)
 1
@@ -649,24 +697,23 @@ Foglio ufficiale cantonale e solo in casi particolari con invito scritto.
 4.2. PROCEDURA DI TASSAZIONE
 Art. 48
 
-Dichiarazione d'imposta
-1. Obbligo di presentare la dichiarazione (art. 127 cpv. 1 LIG) *
+1. Dichiarazione d'imposta
+a) Obbligo di presentare la dichiarazione (art. 127 cpv. 1 LIG) *
 1
 La dichiarazione d'imposta deve essere inoltrata anche se una persona fisica o giuridica è imponibile nei Grigioni in misura solo limitata.
 Art. 48a *
-2. Inoltro per via elettronica (art. 127 cpv. 2 LIG)
+b) Inoltro per via elettronica (art. 127 cpv. 2 LIG)
 1
-L'Amministrazione delle imposte è autorizzata ad ammettere l'inoltro della dichiarazione d'imposta per via elettronica a partire dal periodo fiscale 2012. Il contribuente può scegliere tra l'inoltro per via cartacea e l'inoltro per via elettronica.
+La dichiarazione d'imposta può essere inoltrata anche in forma elettronica. Il contribuente può scegliere tra l'inoltro per via cartacea e l'inoltro per via elettronica. *
 2
-Per la dichiarazione d'imposta 2012, l'Amministrazione cantonale delle imposte
-può prevedere una fase sperimentale.
+…*
 
-14
+15
 
 720.015
 4.3. RISCOSSIONE E GARANZIA
 Art. 49
-I. Riscossione delle imposte (art. 153 cpv. 1 lett. a LIG)
+1. Riscossione delle imposte (art. 153 cpv. 1 lett. a LIG)
 1
 La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo anno fiscale
 deve essere pagata a fine febbraio dell'anno successivo all'anno fiscale.
@@ -678,13 +725,13 @@ La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo anno 
 In caso di importi esigui l'Amministrazione delle imposte può rinunciare a emettere
 una fattura fiscale provvisoria.
 Art. 49a *
-II. Fatturazione elettronica (art. 152 cpv. 5 LIG)
+2. Fatturazione elettronica (art. 152 cpv. 5 LIG)
 1
 L'Amministrazione cantonale delle imposte è autorizzata, a partire dall'anno civile
 2013 e dopo l'annuncio del contribuente, a inviare le fatture per via elettronica.
 Art. 49b *
 
-III. Pagamento anticipato dell'imposta sugli utili da sostanza immobiliare (art. 153 cpv. 4 LIG)
+3. Pagamento anticipato dell'imposta sugli utili da sostanza immobiliare (art. 153 cpv. 4 LIG)
 1
 Un pagamento anticipato ai sensi dell'articolo 153 capoverso 4 LIG e un'eventuale
 eccedenza vengono accreditati o versati ai venditori.
@@ -693,14 +740,14 @@ Se da una vendita non risulta un'imposta sugli utili da sostanza immobiliare, be
 un'imposta sul reddito, il pagamento anticipato non viene remunerato con interessi.
 Art. 50
 
-IV. Tasse di diffida e di esecuzione (art. 154a cpv. 2, 155 cpv. 1
+4. Tasse di diffida e di esecuzione (art. 154a cpv. 2, 155 cpv. 1
 LIG) *
 1
 La tassa per la seconda diffida ammonta a 30 franchi.
 2
 La tassa di esecuzione ammonta a 50 franchi.
 Art. 51
-V. Tassazione zero (art. 156a LIG) *
+5. Tassazione zero (art. 156a LIG) *
 1
 Per i beneficiari di prestazioni complementari ai sensi della legge federale sulle
 prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità1), nonché per i beneficiari di prestazioni ai sensi dell'articolo 1 della legge cantonale sull'assistenza alle persone nel bisogno 2) può essere emanata su richiesta una
@@ -711,10 +758,10 @@ La sostanza determinante si compone dalla sostanza netta più la differenza tra 
 1)
 2)
 
+16
+
 RS 831.30
 CSC 546.250
-
-15
 
 720.015
 3
@@ -727,7 +774,7 @@ Art. 52
 Amministrazione cantonale delle imposte (art. 104 cpv. 4 LIFD) *
 1
 All'Amministrazione cantonale delle imposte compete:
-a) * la riscossione delle imposte alla fonte secondo LIFD 3)
+a) * la riscossione delle imposte alla fonte secondo LIFD 1)
 b) * …
 c)
 il perseguimento in caso di sottrazioni d'imposta e di violazioni degli obblighi
@@ -737,39 +784,38 @@ procedurali conformemente all'articolo 182 capoverso 4 LIFD;
 
 4.5. COLLABORAZIONE E INDENNITÀ DEI COMUNI
 Art. 53
-I. Preparazione della tassazione (art. 169 cpv. 1 lett. a LIG)
+1. Preparazione della tassazione (art. 169 cpv. 1 lett. a LIG)
 1
 I comuni sono tenuti a:
 a)
 pubblicare le comunicazioni e i solleciti prescritti;
 b)
 allestire il registro fiscale secondo le istruzioni dell'Amministrazione cantonale delle imposte;
-c)
-conservare gli atti fiscali secondo le istruzioni dell'Amministrazione cantonale
-delle imposte. L'Amministrazione cantonale delle imposte può prescrivere
-un'archiviazione elettronica.
+c) * conservare gli atti fiscali secondo le istruzioni dell'Amministrazione cantonale
+delle imposte;
+d) * inviare singoli moduli di dichiarazione d'imposta.
 Art. 54
-II. Requisiti minimi per la tassazione (art. 170 cpv. 1 LIG)
+2. Requisiti minimi per la tassazione (art. 170 cpv. 1 LIG)
 1
 I comuni che tassano un numero minimo di casi e che dispongono di collaboratori
 debitamente formati possono collaborare alla tassazione dell'imposta sul reddito e
 sulla sostanza. La persona che procede alla tassazione deve svolgere con successo la
 formazione e il perfezionamento professionali richiesti dall'Amministrazione cantonale delle imposte. *
 2
-Il comune deve tassare almeno 500 casi per collaboratore comunale.
+Il comune deve tassare almeno 1000 casi per collaboratore comunale. *
 3
 In casi fondati su motivi specifici, l'Amministrazione delle imposte può autorizzare
 delle deroghe.
 
-3)
-
-16
+1)
 
 RS 642.11
 
+17
+
 720.015
 Art. 55
-III. Possibilità di scelta (art. 170 cpv. 2 LIG)
+3. Possibilità di scelta (art. 170 cpv. 2 LIG)
 1
 Il comune può chiedere di tassare il 50, 60, 70 o l'80 per cento dei casi. La richiesta
 di collaborazione o di cambiamento del volume di collaborazione va presentata per
@@ -779,43 +825,42 @@ corrente per l'anno successivo. *
 In casi fondati su motivi specifici, l'Amministrazione delle imposte può accordare
 una quota maggiore, purché non ne consegua una complicazione dei processi lavorativi.
 Art. 56
-IV. Collaborazione alla tassazione (art. 170 cpv. 1 LIG)
+4. Collaborazione alla tassazione (art. 170 cpv. 1 LIG)
 1
 Secondo le istruzioni dell'Amministrazione delle imposte, i comuni che collaborano alla tassazione devono:
-a)
-accertare tutti i fatti rilevanti e archiviare tutta la documentazione per la tassazione, nonché verificare formalmente le indicazioni personali sui moduli principali e secondari in arrivo;
-b)
-tassare le persone esercitanti un'attività lucrativa dipendente, i contribuenti
-imponibili in misura limitata, nonché le persone che non esercitano attività lucrativa e verificare le basi per la tassazione delle persone esercitanti un'attività
-lucrativa indipendente;
+a) * accertare tutti i fatti rilevanti e archiviare tutta la documentazione per la tassazione, nonché verificare formalmente le indicazioni personali sui moduli principali e secondari in arrivo, per quanto le dichiarazioni d'imposta pervengano
+ancora al comune;
+b) * tassare le persone esercitanti un'attività lucrativa dipendente, i contribuenti
+imponibili in misura limitata, nonché le persone che non esercitano attività lucrativa;
 c)
 mettere a disposizione del commissario fiscale e dei suoi collaboratori locali
 di lavoro adatti dotati dell'infrastruttura informatica necessaria, nonché il personale qualificato necessario per il disbrigo dei lavori di segretariato.
 Art. 57
 
-V. Indennità
-1. Controllo degli incartamenti in arrivo
+5. Indennità
+a) Controllo degli incartamenti in arrivo
 1
-Se è prescritta l'archiviazione elettronica, il controllo degli incartamenti in arrivo
-ha luogo unitamente all'archiviazione.
+Per il controllo degli incartamenti in arrivo il comune riceve un'indennità di 7 franchi per ogni caso iscritto a registro, tuttavia almeno 1000 franchi, per quanto le dichiarazioni pervengano ancora al comune. *
 2
-Per il controllo degli incartamenti in arrivo il comune riceve un'indennità di 7 fran chi per ogni caso iscritto a registro, tuttavia almeno 1000 franchi.
+…*
 Art. 58
-2. Rilevamento preliminare
+b) Rilevamento preliminare
 1
 I comuni che collaborano alla tassazione sono tenuti a rilevare in via preliminare
-tutti i dati di tutte le dichiarazioni fiscali che pervengono loro. I comuni che non collaborano alla tassazione possono assumersi il rilevamento preliminare, se sono allacciati al sistema di tassazione elettronico (EVA).
+tutti i dati di tutte le dichiarazioni fiscali che pervengono al comune. I comuni che
+non collaborano alla tassazione possono assumersi il rilevamento preliminare, se
+sono allacciati al sistema di tassazione elettronico (EVA). *
 2
 Per il rilevamento preliminare manuale il comune riceve 7 franchi per ogni caso.
 L'indennità non viene versata in aggiunta all'indennità per la tassazione.
 3
 Il rilevamento preliminare effettuato tramite codici a barre o scanner non viene indennizzato.
 
-17
+18
 
 720.015
 Art. 59
-3. Tassazione da parte del comune (art. 171 cpv. 1 LIG)
+c) Tassazione da parte del comune (art. 171 cpv. 1 LIG)
 1
 Il comune riceve, per ogni caso da esso stesso tassato, un'indennità di
 a)
@@ -839,7 +884,7 @@ L'Amministrazione cantonale delle imposte può procedere a una riduzione
 dell'indennità se la persona che procede alla tassazione non dispone della formazione e del perfezionamento professionali in diritto fiscale richiesti o se la qualità del
 lavoro non corrisponde ai requisiti richiesti. *
 Art. 59a *
-VI. Tenuta dei dati dei registri e notifica (art. 171 cpv. 2 lett. b LIG)
+6. Tenuta dei dati dei registri e notifica (art. 171 cpv. 2 lett. b LIG)
 1
 Per la tenuta corretta dei dati dei registri degli assoggettati all'imposta alla fonte e
 per la notifica secondo l'articolo 169 capoverso 1 lettera d LIG, i comuni ricevono
@@ -851,80 +896,90 @@ requisiti richiesti.
 
 4.6. INDENNIZZO DEL CANTONE
 Art. 60
-I. Imposte sul reddito e sulla sostanza
+1. Imposte sul reddito e sulla sostanza
 1
 Per la tassazione, effettuata dall'Amministrazione cantonale delle imposte,
 dell'imposta sul reddito e sulla sostanza non si richiede ai comuni alcun indennizzo.
 2
 Per la tassazione delle persone fisiche tassate secondo il dispendio i comuni pagano
 150 franchi per ogni caso.
+3
+Per la scansione e l'archiviazione elettronica degli atti fiscali da parte dell'Amministrazione cantonale delle imposte i comuni versano un indennizzo pari a 2 franchi
+per ciascun contribuente. *
+
+1)
+
+CSC 720.000
+
+19
+
+720.015
 Art. 61
 
-II. Imposta sugli utili da sostanza immobiliare (art. 30 cpv. 1 LImpCC)
+2. Imposta sugli utili da sostanza immobiliare (art. 30 cpv. 1 LImpCC)
 1
 I comuni indennizzano l'Amministrazione cantonale delle imposte per la tassazione
 e la riscossione dell'imposta sugli utili da sostanza immobiliare con una forfettaria
 per caso di 90 franchi.
-
-1)
-
-18
-
-CSC 720.000
-
-720.015
 2
-
 La forfettaria per caso deve essere pagata anche in caso di una tassazione zero e di
 una sostituzione di beni.
 3
 Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG1) non da diritto a un indennizzo.
 Art. 61a *
-III. Imposta alla fonte (art. 165a cpv. 1 lett. f LIG)
+3. Imposta alla fonte (art. 165a cpv. 1 lett. f LIG)
 1
 L'Amministrazione cantonale delle imposte riceve dai comuni un'indennità pari al
 2,5 per cento della quota comunale riscossa.
 2
 Le Chiese riconosciute dallo Stato e i comuni parrocchiali indennizzano l'Ammini strazione cantonale delle imposte con il 4 per cento delle quote delle chiese riscosse.
+Art. 61b *
+
+4. Imposta sugli utili, sul capitale e di culto (art. 165a cpv. 1 lett. d
+ed e LIG)
+1
+Per la tassazione, la riscossione e il conteggio dell'imposta sugli utili e sul capitale
+per i comuni nonché dell'imposta di culto, l'Amministrazione cantonale delle imposte riscuote una tassa pari al 2 per cento delle imposte riscosse.
 
 5. Imposta preventiva, computo globale d'imposta, rimborso e
 computo della trattenuta supplementare d'imposta USA2)
 Art. 62
 
-I. Rimborso
-1. Domanda
+1. Rimborso
+a) Domanda
 1
 La domanda di rimborso sull'elenco dei titoli, rispettivamente sul rispettivo modulo
 deve essere inoltrata contemporaneamente alla dichiarazione d'imposta.
 Art. 63
-2. Decisione
+b) Decisione
 1
 L'Amministrazione cantonale delle imposte esamina le domande di rimborso ad
 essa pervenute, analizza i fatti, adotta tutte le misure necessarie per il calcolo corret to del diritto di rimborso e prende una decisione.
-2
-Nel caso dell'imposta preventiva, l'Amministrazione cantonale delle imposte può
-effettuare un rimborso provvisorio. La relativa decisione non deve essere motivata e
-non è impugnabile.
-Art. 64
-II. Rimborso o computo (art. 72 LIG)
-1
-Il rimborso degli importi computabili (computo globale d'imposta), nonché della
-trattenuta supplementare d'imposta USA avviene in base alla legge cantonale sulle
-imposte.
 
 1)
 2)
+
+20
 
 CSC 720.000
 Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo globale
 d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza concernente la convenzione
 svizzero-americana di doppia imposizione (RS 672.933.61)
 
-19
-
 720.015
+2
+
+Nel caso dell'imposta preventiva, l'Amministrazione cantonale delle imposte può
+effettuare un rimborso provvisorio. La relativa decisione non deve essere motivata e
+non è impugnabile.
+Art. 64
+2. Rimborso o computo (art. 72 LIG)
+1
+Il rimborso degli importi computabili (computo globale d'imposta), nonché della
+trattenuta supplementare d'imposta USA avviene in base alla legge cantonale sulle
+imposte.
 Art. 65
-III. Addebito al Cantone e ai comuni
+3. Addebito al Cantone e ai comuni
 1
 La quota del computo globale d'imposta che non è a carico della Confederazione
 secondo l'articolo 20 dell'ordinanza del Consiglio federale sul computo globale
@@ -947,43 +1002,42 @@ Art. 68 *
 7. Disposizioni finali
 Art. 69
 
-I. Diritto transitorio
-1. In generale *
+1. Diritto transitorio
+a) In generale *
 1
 Per i casi del periodo fiscale 2007, nonché dei periodi fiscali precedenti, si applicano le disposizioni di diritto sostanziale delle disposizioni esecutive della legge sulle
 imposte del 13 febbraio 2001.
 Art. 69a *
 
-2. Imposta comunale sugli utili da sostanza immobiliare
+b) Imposta comunale sugli utili da sostanza immobiliare
 (art. 6 cpv. 4 LImpCC)
 1
 La tassazione e la riscossione dell'imposta comunale sugli utili da sostanza immobiliare la cui fattispecie causante l'imposizione è avvenuta prima del 1° gennaio
 2009 avvengono da parte del comune competente. Lo stesso vale per decisioni su
 opposizione, su ricorso e altre decisioni.
-Art. 69b *
-3. Imposta sugli immobili (art. 19 cpv. 1 LImpCC)
-1
-La tassazione dell'imposta sugli immobili del periodo fiscale 2008 e dei periodi fiscali precedenti avviene per le persone giuridiche da parte del comune, per le persone fisiche da parte dell'autorità che secondo la legge fiscale è competente per le imposte dirette.
-Art. 70
-II. Entrata in vigore
-1
-Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
 1)
-
-20
 
 RS 672.201
 
-720.015
-2
+21
 
+720.015
+Art. 69b *
+c) Imposta sugli immobili (art. 19 cpv. 1 LImpCC)
+1
+La tassazione dell'imposta sugli immobili del periodo fiscale 2008 e dei periodi fiscali precedenti avviene per le persone giuridiche da parte del comune, per le persone fisiche da parte dell'autorità che secondo la legge fiscale è competente per le imposte dirette.
+Art. 70
+2. Entrata in vigore
+1
+Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
+2
 Con l'entrata in vigore delle presenti disposizioni esecutive vengono abrogate le di sposizioni esecutive del 13 febbraio 20011) fatto salvo l'articolo 69.
 
 1)
 
-AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
+22
 
-21
+AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
 
 720.015
 
@@ -1051,8 +1105,6 @@ Decisione
 15.10.2013
 15.10.2013
 
-22
-
 Entrata in vigore
 01.01.2008
 01.01.2010
@@ -1240,22 +1292,6 @@ abrogazione
 modifica
 modifica
 introduzione
-introduzione
-
-Rimando AGS
--
-
-720.015
-Decisione
-15.10.2013
-
-Entrata in vigore
-01.01.2014
-
-Elemento
-Art. 61a
-
-Cambiamento
 introduzione
 
 Rimando AGS
@@ -1264,13 +1300,190 @@ Rimando AGS
 23
 
 720.015
+Decisione
+15.10.2013
+23.09.2014
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+
+24
+
+Entrata in vigore
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elemento
+Art. 61a
+Art. 2a
+Art. 10a
+Art. 11
+Art. 11a
+Art. 12
+Art. 15
+Art. 16
+Art. 18
+Art. 19
+Art. 19 cpv. 1
+Art. 27 cpv. 1
+Art. 27 cpv. 1, a)
+Art. 31 cpv. 1
+Art. 45 cpv. 5
+Art. 45a
+Art. 46a
+Art. 48a cpv. 1
+Art. 48a cpv. 2
+Art. 53 cpv. 1, c)
+Art. 53 cpv. 1, d)
+Art. 54 cpv. 2
+Art. 56 cpv. 1, a)
+Art. 56 cpv. 1, b)
+Art. 57 cpv. 1
+Art. 57 cpv. 2
+Art. 58 cpv. 1
+Art. 60 cpv. 3
+Art. 61b
+Allegato 1
+Allegato 2
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+introduzione
+modifica
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+
+Rimando AGS
+2014-019
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+
+720.015
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2a
 Art. 4
 Art. 10
+Art. 10a
+Art. 11
+Art. 11a
+Art. 12
+Art. 15
+Art. 16
 Art. 18
+Art. 18
+Art. 19
+Art. 19 cpv. 1
 Art. 20
 Art. 24
 Art. 24a
@@ -1279,11 +1492,14 @@ Art. 25 cpv. 1
 Art. 25 cpv. 2
 Art. 25 cpv. 3
 Art. 25 cpv. 4
+Art. 27 cpv. 1
+Art. 27 cpv. 1, a)
 Titolo 3.2.
 Art. 28
 Art. 29
 Art. 30
 Art. 31
+Art. 31 cpv. 1
 Art. 31 cpv. 1
 Art. 31 cpv. 3
 Art. 31 cpv. 4
@@ -1303,13 +1519,233 @@ Art. 45 cpv. 2
 Art. 45 cpv. 3
 Art. 45 cpv. 4
 Art. 45 cpv. 5
+Art. 45 cpv. 5
+Art. 45a
 Art. 45a
 Art. 45b
 Art. 46
+Art. 46a
 Art. 48
 Art. 48a
+Art. 48a cpv. 1
+Art. 48a cpv. 2
 Art. 49a
 Art. 49b
+
+Decisione
+27.11.2007
+23.09.2014
+01.03.2011
+15.10.2013
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+18.12.2012
+15.02.2016
+15.02.2016
+15.02.2016
+15.10.2013
+22.12.2009
+01.03.2011
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.02.2016
+15.02.2016
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+18.12.2012
+15.02.2016
+18.12.2012
+01.03.2011
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.10.2013
+15.02.2016
+15.10.2013
+15.02.2016
+15.10.2013
+15.10.2013
+15.02.2016
+18.12.2012
+18.12.2012
+15.02.2016
+15.02.2016
+18.12.2012
+18.12.2012
+
+Entrata in vigore
+01.01.2008
+01.01.2016
+01.01.2011
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2010
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2013
+
+Cambiamento
+prima versione
+introduzione
+abrogazione
+revisione totale
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+revisione totale
+modifica titolo
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+modifica titolo
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+revisione totale
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+revisione totale
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+abrogazione
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+introduzione
+modifica
+abrogazione
+introduzione
+introduzione
+
+Rimando AGS
+2014-019
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+-
+
+25
+
+720.015
+Elemento
 Art. 50
 Art. 51
 Art. 51 cpv. 1
@@ -1317,226 +1753,632 @@ Art. 52
 Art. 52 cpv. 1, a)
 Art. 52 cpv. 1, b)
 Art. 52 cpv. 2
+Art. 53 cpv. 1, c)
+Art. 53 cpv. 1, d)
 Art. 54 cpv. 1
+Art. 54 cpv. 2
 Art. 55 cpv. 1
+Art. 56 cpv. 1, a)
+Art. 56 cpv. 1, b)
+Art. 57 cpv. 1
+Art. 57 cpv. 2
+Art. 58 cpv. 1
 Art. 59 cpv. 4
 Art. 59a
+Art. 60 cpv. 3
 Art. 61a
+Art. 61b
 Titolo 6.
 Art. 66
 Art. 67
 Art. 68
 Art. 69
 Art. 69a
-
-24
-
-Decisione
-27.11.2007
-01.03.2011
-15.10.2013
-18.12.2012
-15.10.2013
-22.12.2009
-01.03.2011
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-18.12.2012
-18.12.2012
-01.03.2011
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-18.12.2012
-22.12.2009
-15.10.2013
-15.10.2013
-22.12.2009
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-22.12.2009
-
-Entrata in vigore
-01.01.2008
-01.01.2011
-01.01.2014
-01.01.2013
-01.01.2014
-01.01.2010
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-
-Cambiamento
-prima versione
-abrogazione
-revisione totale
-revisione totale
-abrogazione
-modifica titolo
-abrogazione
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica titolo
-modifica titolo
-modifica titolo
-modifica titolo
-modifica
-abrogazione
-modifica
-modifica
-modifica
-revisione totale
-modifica
-abrogazione
-modifica
-introduzione
-introduzione
-revisione totale
-modifica
-modifica titolo
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica titolo
-modifica titolo
-introduzione
-introduzione
-introduzione
-modifica titolo
-modifica titolo
-modifica
-modifica titolo
-modifica
-abrogazione
-abrogazione
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica titolo
-introduzione
-
-Rimando AGS
--
-
-720.015
-Elemento
 Art. 69b
+Allegato 1
+Allegato 2
+
+26
 
 Decisione
+18.12.2012
+18.12.2012
 22.12.2009
+15.10.2013
+15.10.2013
+22.12.2009
+15.10.2013
+15.02.2016
+15.02.2016
+15.10.2013
+15.02.2016
+15.10.2013
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.02.2016
+15.10.2013
+15.10.2013
+15.02.2016
+15.10.2013
+15.02.2016
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+22.12.2009
+15.02.2016
+15.02.2016
 
 Entrata in vigore
+01.01.2013
+01.01.2013
 01.01.2010
+01.01.2014
+01.01.2014
+01.01.2010
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2016
+01.01.2016
 
 Cambiamento
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+abrogazione
+abrogazione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
+introduzione
+introduzione
+introduzione
 introduzione
 
 Rimando AGS
--
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+2016-002
+
+720.015-A1
+
+Allegato 1: Ammortamenti e accantonamenti (art. 11a
+DELIG)
+(Stato 1° gennaio 2016)
+
+1. Ammortamenti
+
+1.1. REGOLE GENERALI
+a) Gli ammortamenti su oggetti della sostanza aziendale devono essere giustificati
+dall'uso commerciale. Sono parificati agli ammortamenti diretti i depositi in fondi d'ammortamento, d'ammortizzazione, di rinnovamento e d'estinzione (ammortamenti indiretti).
+b) Gli ammortamenti devono essere comprovati da una contabilità regolare e da
+inventari completi. I contribuenti non soggetti alla tenuta dei libri contabili che
+non tengono una contabilità devono elencare gli ammortamenti in una tabella
+progressiva.
+c) Gli ammortamenti possono essere calcolati sul valore contabile o sul valore
+d'acquisto. Una volta scelto il metodo d'ammortamento, esso deve essere mantenuto. Se l'ammortamento viene effettuato sul valore di acquisto, i tassi di ammortamento devono essere ridotti della metà.
+d) I tassi d'ammortamento elencati alla cifra 1.2 corrispondono al normale deprezzamento. Maggiori ammortamenti possono essere concessi dal profilo fiscale
+soltanto quando il contribuente comprova un deprezzamento maggiore durante il
+periodo di calcolo.
+e) I deprezzamenti su titoli e partecipazioni di regola sono temporanei. Non può
+essere tenuto conto di queste diminuzioni del valore tramite ammortamenti, bensì soltanto tramite rettifiche del valore. Un ammortamento è pertanto ammesso
+soltanto quando il contribuente comprova che il deprezzamento è definitivo.
+L'autorità di tassazione può controllare in ogni periodo fiscale se le rettifiche di
+valore ammesse sono giustificate dall'uso commerciale.
+f) Nel quadro delle possibilità di compensazione delle perdite è ammesso il recupero di ammortamenti se negli anni in questione non è stato possibile effettuare gli
+ammortamenti necessari a causa del cattivo andamento degli affari e se la necessità di ricuperare è comprovata.
+g) Dal profilo fiscale non è ammessa la scomposizione del valore di un attivo allo
+scopo di ottenere maggiori tassi di ammortamento.
+
+1
+
+720.015-A1
+h) Gli ammortamenti in eccesso che vanno oltre i normali tassi e l'effettivo deprezzamento vengono addizionati al reddito/utile imponibile e aumentano quindi i
+valori del reddito/dell'utile o vengono dedotti nella procedura unica di liquidazione. La procedura unica di liquidazione consiste in un unico supplemento sul
+reddito/utile imponibile, in modo da pareggiare i vantaggi della progressione e
+degli interessi. Grazie alla procedura unica di liquidazione i valori del reddito/dell'utile non vengono modificati.
+Per la correzione di ammortamenti in eccesso di regola si effettua la procedura
+della liquidazione unica. La persona soggetta all'obbligo fiscale può però pretendere l'intero computo con la correzione dei valori del reddito/dell'utile.
+i) Gli ammortamenti immediati possono essere fatti valere nel quadro della cifra
+1.6. Se sono stati ammessi ammortamenti immediati, il valore residuo vale come
+valore d'investimento e ulteriori ammortamenti possono essere effettuati soltanto
+su questo valore residuo.
+Ammortamenti immediati sono ammessi soltanto per gli oggetti che presentano
+un deprezzamento relativamente elevato. Per immobili d'abitazione, edifici amministrativi, uffici, banche, grandi magazzini ecc. non sono possibili alcuni ammortamenti immediati.
+Gli ammortamenti immediati costituiscono spese straordinarie, nella misura in
+cui superano i normali tassi di ammortamento.
+j) II presente allegato viene applicato sia per l'imposta cantonale che per l'imposta
+federale diretta.
+Secondo la LIFD, gli attivi che sono stati rivalutati per pareggiare le perdite
+possono essere ammortizzati soltanto se la rivalutazione era ammissibile dal profilo del diritto commerciale e se le perdite sarebbero ancora state compensabili al
+momento dell'ammortamento.
+
+1.2 TASSI D'AMMORTAMENTO PER AZIENDE
+COMMERCIALI
+Per gli ammortamenti normali nonché per i supplementi per ammortamenti in eccesso fanno stato i seguenti tassi:
+Tassi d'ammorta- Supplemento in %
+mento in % del dell'ammortamento
+in eccesso
+valore contabile
+Case di abitazione e per il personale
+- sullo stabile solo1
+2
+45
+- sullo stabile unitamente al terreno2
+1,5
+47,5
+Edifici amministrativi, uffici e banche,
+grandi magazzini, cinematografi
+- sullo stabile solo1
+4
+42,5
+- sullo stabile unitamente al terreno2
+3
+45
+
+2
+
+720.015-A1
+
+Edifici per gli esercizi pubblici e l'industria alberghiera
+- sullo stabile solo1
+- sullo stabile unitamente al terreno2
+Fabbriche, depositi e costruzioni per
+l'artigianato come officine, autorimesse
+d'esercizio, distributori di carburante,
+silos, serre
+- sullo stabile solo1
+- sullo stabile unitamente al terreno2
+Piscine coperte, impianti sportivi
+- sullo stabile solo1
+- sullo stabile unitamente al terreno2
+Costruzioni mobili su fondi e terreni di
+terzi
+Raccordi di binari e acquedotti a scopi
+industriali
+Impianti di climatizzazione e di refrigerazione
+Impianti di aerazione e di lotta contro i
+rumori
+Serbatoi all'aperto e trasportabili, container
+Deposito a scansie verticali e installazioni analoghe
+Mobilio aziendale, attrezzature per
+officine e depositi a carattere di mobilia
+Mezzi di trasporto di ogni genere, senza
+veicoli a motore, compresi rimorchi
+Veicoli a motore di ogni genere
+Valori non materiali, che servono all'attività lucrativa quali brevetti, ragioni
+sociali, diritti d'edizione, di concessione, di licenza e altri diritti d'usufrutto,
+goodwill
+
+Tassi d'ammortamento in % del
+valore contabile
+
+Supplemento in %
+dell'ammortamento
+in eccesso
+
+6
+4
+
+38,5
+42,5
+
+8
+7
+
+35,5
+37
+
+10
+8
+20
+
+32,5
+35,5
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+15
 
 25
+
+25
+
+18
+
+30
+
+15
+
+40
+40
+
+10
+10
+
+3
+
+720.015-A1
+
+Apparecchi e macchine per scopi di
+produzione, macchine per le cucine nel
+settore degli esercizi pubblici e degli
+alberghi, apparecchiature cinematografiche, distributori automatici per la
+vendita
+Impianti per l'elaborazione dei dati,
+apparecchiature d'ufficio, software
+Sistemi automatici di comando, dispositivi di sicurezza, apparecchi elettronici di misurazione e di verifica
+Macchine che vengono impiegate prevalentemente nelle aziende con lavoro a
+turno o che vengono impiegate a speciali condizioni
+Utensili, attrezzi, utensili per macchine,
+apparecchi, incavallature, materiale per
+ponteggi, palette
+Stoviglie e biancheria in esercizi pubblici e alberghi
+1
+
+2
+
+Tassi d'ammortamento in % del
+valore contabile
+40
+
+Supplemento in %
+dell'ammortamento
+in eccesso
+10
+
+40
+
+10
+
+40
+
+10
+
+45
+
+7,5
+
+45
+
+7,5
+
+45
+
+7,5
+
+Il tasso d'ammortamento maggiore per edifici soli presuppone che lo stabile e il terreno
+vengano iscritti separatamente in bilancio. In tal caso sul terreno non possono essere effettuati ammortamenti dal profilo fiscale.
+Tale tasso deve essere applicato se lo stabile e il terreno vengono iscritti insieme
+in bilancio. Non è tuttavia ammesso effettuare ammortamenti al di sotto del valore d'investimento del terreno, o del valore reale inferiore del terreno.
+
+1.3 TASSI D'AMMORTAMENTO PER FUNIVIE, SCIOVIE ECC.
+I tassi d'ammortamento per funivie, sciovie ecc. vengono disciplinati all'interno
+dell'allegato 2 (CSC 720.015-A2).
+
+4
+
+720.015-A1
+1.4 AZIENDE AGRICOLE
+Per le aziende agricole fa stato il foglio d'istruzione dell'Amministrazione federale
+delle contribuzioni concernente gli ammortamenti (A/1993, agricoltura/foreste). I
+tassi d'ammortamento sono indicati nelle istruzioni per proprietari di aziende agricole.
+
+1.5 CASI ECCEZIONALI
+a) Installazioni che risparmiano energia
+Gli isolamenti termici a edifici esistenti, gli impianti per commutare il sistema di
+riscaldamento o per sfruttare l'energia solare nonché altri provvedimenti aventi
+lo scopo di risparmiare energia possono essere ammortizzati nel primo e nel secondo anno fino al 50 per cento del valore contabile e negli anni successivi in
+base ai tassi usuali per i relativi impianti.
+b) Impianti ecologici
+Gli impianti per la depurazione delle acque e dell'aria e quelli per la protezione
+fonica possono essere ammortizzati nel primo e nel secondo anno fino al 50 per
+cento del valore contabile e negli anni successivi in base ai tassi usuali per i relativi impianti.
+
+1.6. AMMORTAMENTI IMMEDIATI
+Sui beni della sostanza investita, che sono soggetti a una notevole perdita di valore,
+possono essere fatti valere gli ammortamenti immediati nell'anno d'acquisto o di
+costruzione nonché nell'anno successivo oppure nell'anno di ultimazione nonché in
+quello successivo. Gli ammortamenti immediati vengono effettuati sul valore d'investimento/sulle spese d'investimento senza calcolare il terreno.
+Per le aziende commerciali sono ammessi i seguenti ammortamenti immediati:
+Valori non materiali e oggetti mobili, come mobilia, autoveicoli, 100 %
+impianti EED, installazioni di deposito, impianti di produzione
+ecc.
+Fabbriche, depositi e costruzioni per l'artigianato come officine, 60 %
+autorimesse d'esercizio, serre ecc.
+Edifici per gli esercizi pubblici e l'industria alberghiera nonché 40 %
+alloggi per il personale
+Per le aziende agricole che vengono tassate in base a una contabilità o a una registrazione possono essere fatti valere gli ammortamenti immediati nel modo seguente:
+Installazioni meccaniche, macchinari e attrezzi
+100 %
+5
+
+720.015-A1
+Piante
+Edifici
+Bonifiche
+
+60 %
+60 %
+40 %
+
+I tassi per funivie, sciovie ecc. sono disciplinati nell'allegato 2 (CSC 720.015-A2).
+
+2. Accantonamenti
+
+2.1 SCORTE DI MERCI
+Possono essere effettuati accantonamenti forfetari sulle scorte di merci se è stato
+fatto un inventario completo ed esatto delle scorte. Esse devono essere valutate secondo le spese di acquisto o di produzione oppure, se il valore di mercato del luogo
+è inferiore, secondo lo stesso.
+Sul valore delle scorte di merci il 33⅓ per cento viene ammesso quale riserva privilegiata e non imponibile al momento del suo accrescimento. Se il valore delle scorte
+di merci diminuisce, anche la riserva privilegiata si riduce al 33⅓ per cento al massimo del nuovo valore di inventario. Gli immobili non sono considerati merce e
+nemmeno i prodotti fabbricati su incarico fisso di terzi (lavori iniziati e terminati).
+
+2.2 CREDITI AZIENDALI
+Al contribuente che presenta una regolare contabilità o registrazioni analoghe viene
+concessa, senza ulteriore esame, la costituzione di un cosiddetto accantonamento
+delcredere sotto forma di forfait. Questa comporta:
+– 5 per cento per crediti svizzeri
+– 10 per cento per crediti esteri
+Accantonamenti più elevati sono ammessi dal profilo fiscale soltanto se viene comprovata la giustificazione dell'uso commerciale dell'intero importo.
+
+2.3 OBBLIGHI DI GARANZIA
+II contribuente che deve contrarre obblighi di garanzia per prestazioni fornite può
+pretendere senza particolare comprova un accantonamento al massimo fino al 2 per
+cento della cifra d'affari soggetta all'obbligo di garanzia. Accantonamenti più elevati
+sono ammessi dal profilo fiscale soltanto se viene comprovata la giustificazione
+dell'uso commerciale dell'intero importo.
+
+6
+
+720.015-A1
+2.4 GRANDI RIPARAZIONI
+Accantonamenti per future spese dovute a grandi riparazioni possono essere formati
+annualmente nella misura dello 0,5 per cento del valore contabile. Possono comprendere al massimo il 10 per cento del valore contabile. Accantonamenti formati
+devono essere utilizzati durante l'esecuzione delle grandi riparazioni.
+
+3. Riserve per spese di ricerca e di sviluppo
+Fanno parte delle spese giustificate dall'uso commerciale anche le riserve per future
+spese di ricerca e sviluppo. Nel quadro delle disposizioni esecutive del Governo
+(art. 12 segg. DELIG), le riserve possono essere formate soltanto se si tratta di progetti o prodotti concreti. L'azienda deve giustificare che il relativo esborso sarà effettuato entro un periodo di tempo di cinque anni.
+Le riserve non devono superare annualmente il 10 per cento dell'utile imponibile
+(prima della deduzione della riserva) e nel complesso l'importo di un milione di
+franchi.
+Le riserve devono essere sciolte con ripercussioni sul conto economico, se entro il
+citato periodo di tempo non vengono sostenute spese per la ricerca e lo sviluppo. Se
+tali spese vengono effettuate esse devono essere contabilizzate a carico della riserva.
+
+7
+
+720.015-A2
+
+Allegato 2: Tassi d'ammortamento per funivie, sciovie ecc.
+(art. 11a DELIG)
+(Stato 1° gennaio 2016)
+
+1. Regole generali
+Le regole generali per ammortamenti secondo l'allegato 1 relativo ad ammortamenti
+e accantonamenti (CSC 720.015-A1) trovano applicazione anche per funivie, sciovie
+ecc. L'entità degli ammortamenti relativi a funivie, sciovie ecc. viene disciplinata in
+seguito.
+
+2. Tassi d'ammortamento per funivie
+Per gli ammortamenti ordinari e per i supplementi per ammortamenti in eccesso
+valgono i seguenti tassi:
+Tassi d'ammortamen- Supplemento in %
+to in % del valore dell'ammortamento
+in eccesso
+d'acquisto
+Funivie Funivie a
+a va e movimento
+continuo
+vieni
+Terreni e diritti
+3
+3
+38,5
+Edifici unitamente a terreno
+4
+4
+35,5
+Installazioni meccaniche
+10
+10
+20
+Installazioni elettriche
+10
+10
+20
+Tralicci intermediari e fondamenta
+4
+4
+35,5
+Cavi portanti
+10
+10
+20
+Cavi di trazione e di zavorra
+20
+10
+Cavi di trasporto e di trazione
+30
+5
+Cavi di tensione
+30
+30
+5
+Cavi ausiliari
+20
+30
+10/5
+Pulegge di supporto e di appoggio
+15
+25
+15/6,5
+
+1
+
+720.015-A2
+
+Installazioni di telecomunicazione e
+di sicurezza
+Cabine, seggi, vetture ausiliarie
+Contenitori per il trasporto di merci
+Mobilio
+Veicoli per marcia fuori strada soggetti a forte usura
+Macchine
+
+Tassi d'ammortamento in % del valore
+d'acquisto
+20
+20
+
+Supplemento in %
+dell'ammortamento
+in eccesso
+10
+
+10
+20
+12,5
+25
+
+20
+20
+12,5
+25
+
+20/10
+10
+18
+6,5
+
+15
+
+15
+
+15
+
+Per aziende annesse, edifici, veicoli per le piste ecc. valgono i seguenti tassi d'ammortamento:
+Tassi d'ammor- Supplemento in %
+tamento in % dell'ammortamento
+del valore d'ac- in eccesso
+quisto
+Edifici soli
+3
+38,5
+Edifici unitamente a terreno
+2
+42,5
+Installazioni, macchine, mobilio
+12,5
+18
+10
+Le costruzioni necessarie per le piste e i 20
+sentieri come ponti, gallerie, tunnel, muri
+di sostegno, sistemazioni del terreno ecc.
+Macchine da costruzione
+20
+10
+Veicoli per le piste
+25
+6,5
+Materiale per la marcatura delle piste
+25
+6,5
+Impianti d'innevamento
+25
+6,5
+Sciovie e seggiovie possono essere ammortate con l'aliquota forfetaria del 12 per
+cento (supplemento per ammortamento in eccesso 17 per cento). Se le singole parti
+dell'impianto vengono ammortate separatamente sono valevoli le aliquote per le
+funivie a movimento continuo. In questo caso i dispositivi di traino degli sciatori
+possono essere ammortati col 35 per cento (supplemento per ammortamento in eccesso 5 per cento).
+
+2
+
+720.015-A2
+
+3. Ammortamenti immediati
+Per funivie, sciovie ecc. possono essere effettuati i seguenti ammortamenti immediati:
+Funivie a va e vieni, funivie a movimento continuo
+- Mobilio, oggetti mobili, macchine ecc.
+100 %
+- Edifici, tralicci intermediari e fondamenta
+40 %
+Piste e sentieri
+80 %
+Sciovie
+60 %
+Alberghi e ristoranti
+40 %
+
+3
