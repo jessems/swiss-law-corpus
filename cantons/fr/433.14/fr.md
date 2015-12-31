@@ -1,59 +1,53 @@
 ---
 jurisdiction: "FR"
 number: "433.14"
-title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2015/16"
+title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2016/17"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/32241/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/32243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6616"
 format: "pdf"
 ---
 
 433.14
 Ordonnance
-du 20 janvier 2015
+du 19 janvier 2016
 
 limitant le nombre d’admissions à la Haute Ecole
-pédagogique fribourgeoise pour l’année académique
-2015/16 1)
-1) Acte classé sous 412.2.14 jusqu’au 31.12.2015.
+pédagogique Fribourg pour l’année académique 2016/17
 
 Le Conseil d’Etat du canton de Fribourg
-Vu l’article 10 al. 4 de la loi du 4 octobre 1999 sur la Haute Ecole
-pédagogique ;
-Vu l’ordonnance du 20 janvier 2015 concernant l’admission en formation
-initiale à la Haute Ecole pédagogique fribourgeoise ;
+Vu la loi du 21 mai 2015 sur la Haute Ecole pédagogique Fribourg ;
+Vu l’ordonnance du 19 janvier 2016 concernant l’admission en formation
+initiale à la Haute Ecole pédagogique Fribourg ;
 Considérant :
-Durant l’année académique 2014/15, le Conseil d’Etat a limité le nombre
+Durant l’année académique 2015/16, le Conseil d’Etat a limité le nombre
 d’admissions à 150, soit 100 places en section de langue française et
 50 places en section de langue allemande, en raison du fait que la Haute
-Ecole pédagogique fribourgeoise (HEP-PH FR) ne pouvait assurer une
+Ecole pédagogique Fribourg (HEP-PH FR) ne pouvait assurer une
 formation de qualité que dans les limites de sa capacité d’accueil, restreinte
 principalement en fonction des places de stage disponibles dans les écoles,
 de l’encadrement pour l’enseignement en groupes, du mentorat et du suivi
 des stages ainsi que de la disponibilité des locaux de cours.
 Etant donné que la capacité d’accueil et les conditions d’encadrement des
-étudiants et étudiantes restent inchangées par rapport à l’année précédente,
-il convient que la limitation d’admission pour 2015/16 soit maintenue.
+étudiants et étudiantes sont inchangées par rapport à l’année précédente, il
+convient que la limitation d’admission pour 2016/17 soit maintenue pour
+les deux sections linguistiques.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
 Art. 1
-
 Champ d’application et but
-
 1 La présente ordonnance s’applique à l’admission des personnes citées aux
-
-articles 4 al. 1 let. a, d, e et f et 5 de l’ordonnance du 20 janvier 2015
+articles 4 al. 1 let. a, d, e et f et 5 de l’ordonnance du 19 janvier 2016
 concernant l’admission en formation initiale à la Haute Ecole pédagogique
-fribourgeoise.
+Fribourg.
+2 Elle règle, pour l’année académique 2016/17, la limitation de l’accès aux
+études, fondée sur une procédure d’admission sélective.
 1
 
 433.14
-2 Elle règle, pour l’année académique 2015/16, la limitation de l’accès aux
-
-études, fondée sur une procédure d’admission sélective.
 Art. 2
 
 Capacité d’accueil
@@ -74,7 +68,7 @@ a) la moyenne des notes en langue 1, en langue 2 et en mathématiques,
 figurant sur le titre donnant droit à l’admission ;
 b) la somme des écarts vers le bas par rapport à la note 4 pour les trois
 disciplines précitées.
-2 D’ici au 15 juillet 2015, la commission d’admission communique aux
+2 D’ici au 20 juillet 2016, la commission d’admission communique aux
 personnes candidates la décision finale relative à leur demande
 d’admission.
 Art. 4
@@ -84,17 +78,17 @@ Organisation
 La procédure d’admission est organisée par la commission d’admission à la
 formation initiale de la HEP-PH FR, conformément à l’ordonnance
 concernant l’admission en formation initiale à la Haute Ecole pédagogique
-fribourgeoise.
+Fribourg.
 Art. 5
 Abrogation
-L’ordonnance 15 octobre 2013 limitant le nombre d’admissions à la Haute
-Ecole pédagogique fribourgeoise pour l’année scolaire 2014/15 (RSF
-412.2.14) est abrogée.
+L’ordonnance du 20 janvier 2015 limitant le nombre d’admissions à la
+Haute Ecole pédagogique fribourgeoise pour l’année scolaire 2015/16 (RSF
+433.14, anciennement 412.2.14) est abrogée.
 Art. 6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
-2015.
+2016.
 
 2
