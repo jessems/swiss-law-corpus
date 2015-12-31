@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.235"
 title: "Verordnung über die Lohneinreihungen von Lehrpersonen an den Gymnasien, an der Wirtschaftsmittelschule, an der Fachmittelschule und an den Brückenangeboten"
 lang: "de"
-version: "2008-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.235/versions/859/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.235/versions/1489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19757"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Lohneinreihungen von Lehrpersonen an den Gymnasien, an der Wirtschaftsmittelschule, an der Fachmittelschule und an den Brückenangeboten
 
-Vom 13. Mai 2008 (Stand 1. August 2008)
+Vom 13. Mai 2008 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -56,6 +56,8 @@ beschliesst:
 - a) Der Aufstieg innerhalb der Gehaltsklassen erfolgt in einjährigen Stufen jeweils auf Beginn eines Kalenderjahres.
 - b) Steht ein Gehaltsanstieg im Sinne von § 1 Bst. a und § 2 Bst. a an, wird die Zahl der angerechneten Stufen jeweils um eine reduziert.
 
+<sup>2</sup> Der erste Stufenanstieg erfolgt frühestens auf Beginn des Kalenderjahres nach dem erfüllten ersten Dienstjahr. \*
+
 ###### § 5 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die Verordnung über die Lohneinreihungen von Lehrpersonen an den Gymnasien, an der Handelsmittelschule, an der Fachmittelschule und an den Brückenangeboten vom 30. August 2005[^2] wird aufgehoben.
@@ -71,12 +73,14 @@ GS 29, 729
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 13.05.2008 | 01.08.2008 | Erlass | Erstfassung | GS 29, 729 |
+| 25.08.2015 | 01.01.2016 | § 4 Abs. 2 | eingefügt | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.05.2008 | 01.08.2008 | Erstfassung | GS 29, 729 |
+| § 4 Abs. 2 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015/055 |
 
 [^1]: BGS 154.21
 [^2]: GS 28, 435
