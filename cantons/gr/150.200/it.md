@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.200"
 title: "Verordnung über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/50342/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50343/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9514"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sui diritti politici nel Cantone dei Grigioni
 (ODPC)
-del 20 settembre 2005 (stato 1 gennaio 2015)
+del 20 settembre 2005 (stato 1 gennaio 2016)
 
 emanata dal Governo il 20 settembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 104 della legge sui diritti
@@ -38,7 +38,7 @@ Funzione, contenuto
 Il catalogo elettorale costituisce l'unica base della votazione. Il diritto di voto può
 essere esercitato esclusivamente dalle persone iscritte nel catalogo.
 2
-Nel catalogo elettorale figurano tutti gli aventi diritto di voto in affari federali, cantonali, regionali, distrettuali, di circolo e comunali. *
+Nel catalogo elettorale figurano tutti gli aventi diritto di voto in affari federali, cantonali, regionali, distrettuali e comunali. *
 
 1)
 2)
@@ -119,9 +119,9 @@ Le carte di legittimazione vengono trasmesse ai comuni per l'invio agli aventi d
 Art. 10
 Schede di voto, timbro di controllo
 1
-I comuni, le corporazioni regionali per i propri affari, i distretti e i circoli possono
-disporre che le schede di voto vengano munite di un timbro prima della consegna
-agli aventi diritto di voto e che le schede di voto prive del timbro siano da considerare nulle.
+I comuni, e con riferimento ai propri affari anche le regioni e i distretti, possono di sporre che le schede di voto vengano munite di un timbro prima della consegna agli
+aventi diritto di voto e che le schede di voto prive del timbro siano da considerare
+nulle. *
 2
 I comuni possono disporre che le schede di voto vengano timbrate sul retro al mo mento dell'esercizio del diritto di voto e che le schede di voto prive di questo timbro
 siano da considerare nulle.
@@ -208,7 +208,8 @@ Art. 20
 1
 La busta di voto e la busta di trasmissione, nonché eventuali moduli vengono consegnati gratuitamente dal comune agli aventi diritto di voto.
 2
-La Cancelleria dello Stato mette gratuitamente a disposizione dei comuni e dei cir coli un numero sufficiente di buste di voto, buste di trasmissione ed eventuale ulteriore documentazione. I comuni e i circoli possono tuttavia prevedere anche soluzioni proprie, le quali devono però soddisfare i requisiti di cui all'articolo 17.
+La Cancelleria dello Stato mette gratuitamente a disposizione dei comuni e delle
+regioni un numero sufficiente di buste di voto, buste di trasmissione ed eventuale ulteriore documentazione.I comuni e le regioni possono tuttavia prevedere anche soluzioni proprie, le quali devono però soddisfare i requisiti di cui all'articolo 17. *
 Art. 21
 Rappresentanza di invalidi
 1
@@ -266,6 +267,9 @@ Decisione
 01.07.2014
 01.07.2014
 01.07.2014
+23.06.2015
+23.06.2015
+23.06.2015
 
 Entrata in vigore
 01.01.2006
@@ -280,6 +284,9 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -294,6 +301,9 @@ Art. 9a
 Titolo 5.
 Art. 21a
 Titolo 6.
+Art. 3 cpv. 2
+Art. 10 cpv. 1
+Art. 20 cpv. 2
 
 Cambiamento
 prima versione
@@ -308,9 +318,14 @@ introduzione
 modifica
 introduzione
 introduzione
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2015-019
+2015-019
+2015-019
 
 7
 
@@ -323,10 +338,13 @@ Art. 2
 Art. 2 cpv. 1
 Art. 2 cpv. 2
 Art. 3 cpv. 2
+Art. 3 cpv. 2
 Art. 3a
 Art. 4
 Art. 9
 Art. 9a
+Art. 10 cpv. 1
+Art. 20 cpv. 2
 Titolo 5.
 Art. 21a
 Titolo 6.
@@ -339,10 +357,13 @@ Decisione
 02.06.2009
 02.06.2009
 02.06.2009
+23.06.2015
 02.06.2009
 02.06.2009
 02.06.2009
 02.06.2009
+23.06.2015
+23.06.2015
 01.07.2014
 01.07.2014
 01.07.2014
@@ -353,10 +374,13 @@ Entrata in vigore
 01.07.2009
 01.07.2009
 01.07.2009
+01.01.2016
 01.07.2009
 01.07.2009
 01.07.2009
 01.07.2009
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -367,13 +391,19 @@ modifica titolo
 modifica
 abrogazione
 modifica
+modifica
 introduzione
 revisione totale
 modifica titolo
 introduzione
 modifica
+modifica
+modifica
 introduzione
 introduzione
 
 Rimando AGS
+2015-019
+2015-019
+2015-019
 -

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.200"
 title: "Verordnung über die politischen Rechte im Kanton Graubünden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/50342/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9514"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die politischen Rechte im Kanton
 Graubünden (VPR)
-Vom 20. September 2005 (Stand 1. Januar 2015)
+Vom 20. September 2005 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 104 des Gesetzes über
 die politischen Rechte im Kanton Graubünden2)
@@ -38,7 +38,7 @@ Funktion, Inhalt
 Das Stimmregister bildet die ausschliessliche Grundlage der Stimmabgabe. Das
 Stimmrecht kann nur von den im Register eingetragenen Personen ausgeübt werden.
 2
-Das Stimmregister umfasst alle in eidgenössischen, kantonalen, regionalen, Bezirks-, Kreis- und Gemeindeangelegenheiten Stimmberechtigten. *
+Das Stimmregister umfasst alle in eidgenössischen, kantonalen, regionalen, Bezirks- und Gemeindeangelegenheiten Stimmberechtigten. *
 
 1)
 2)
@@ -119,10 +119,9 @@ Die Stimmrechtsausweise werden den Gemeinden für den Versand an die Stimmberech
 Art. 10
 Stimmzettel, Kontrollstempel
 1
-Die Gemeinden, in ihren Angelegenheiten auch die Regionalverbände, die Bezirke
-und die Kreise, können vorschreiben, dass die Stimmzettel vor der Abgabe an die
-Stimmberechtigten mit einem Stempel versehen werden und dass Stimmzettel, die
-diesen Stempel nicht tragen, ungültig sind.
+Die Gemeinden, in ihren Angelegenheiten auch die Regionen und die Bezirke, können vorschreiben, dass die Stimmzettel vor der Abgabe an die Stimmberechtigten
+mit einem Stempel versehen werden und dass Stimmzettel, die diesen Stempel nicht
+tragen, ungültig sind. *
 2
 Die Gemeinden können vorschreiben, dass die Stimmzettel bei der Stimmabgabe
 auf der Rückseite abzustempeln sind und Stimmzettel, die diesen Kontrollstempel
@@ -208,8 +207,8 @@ Art. 20
 Das Stimmkuvert und das Zustellkuvert sowie allfällige Formulare werden den
 Stimmberechtigten von der Gemeinde kostenlos abgegeben.
 2
-Die Standeskanzlei stellt den Gemeinden und Kreisen Stimmkuverts, Zustellkuverts und allfällige weitere Unterlagen in der nötigen Zahl unentgeltlich zur Verfü gung. Die Gemeinden und Kreise können aber auch eigene Lösungen vorsehen, die
-jedoch den Anforderungen gemäss Artikel 17 zu genügen haben.
+Die Standeskanzlei stellt den Gemeinden und Regionen Stimmkuverts, Zustellkuverts und allfällige weitere Unterlagen in der nötigen Zahl unentgeltlich zur Verfü gung. Die Gemeinden und Regionen können aber auch eigene Lösungen vorsehen,
+die jedoch den Anforderungen gemäss Artikel 17 zu genügen haben. *
 Art. 21
 Stellvertretung Invalider
 1
@@ -271,6 +270,9 @@ Beschluss
 01.07.2014
 01.07.2014
 01.07.2014
+23.06.2015
+23.06.2015
+23.06.2015
 
 Inkrafttreten
 01.01.2006
@@ -285,6 +287,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -299,6 +304,9 @@ Art. 9a
 Titel 5.
 Art. 21a
 Titel 6.
+Art. 3 Abs. 2
+Art. 10 Abs. 1
+Art. 20 Abs. 2
 
 Änderung
 Erstfassung
@@ -313,9 +321,14 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2015-019
+2015-019
+2015-019
 
 7
 
@@ -328,10 +341,13 @@ Art. 2
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 3 Abs. 2
+Art. 3 Abs. 2
 Art. 3a
 Art. 4
 Art. 9
 Art. 9a
+Art. 10 Abs. 1
+Art. 20 Abs. 2
 Titel 5.
 Art. 21a
 Titel 6.
@@ -344,10 +360,13 @@ Beschluss
 02.06.2009
 02.06.2009
 02.06.2009
+23.06.2015
 02.06.2009
 02.06.2009
 02.06.2009
 02.06.2009
+23.06.2015
+23.06.2015
 01.07.2014
 01.07.2014
 01.07.2014
@@ -358,10 +377,13 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
+01.01.2016
 01.07.2009
 01.07.2009
 01.07.2009
 01.07.2009
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -372,13 +394,19 @@ Titel geändert
 geändert
 aufgehoben
 geändert
+geändert
 eingefügt
 totalrevidiert
 Titel geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-019
+2015-019
+2015-019
 -
