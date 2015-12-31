@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2014-12-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4327/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.12.2014)
+Vom 25.05.2004 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -241,13 +241,13 @@ beschliesst:
 <sup>1</sup> Namens des Departementes werden unterzeichnet:
 
 - a) vom Departementssekretär oder von der Departementssekretärin oder vom Amtsvorsteher oder von der Amtsvorsteherin:
-  -  Verfügungen nach dem Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel;
+  -  …
   -  Verfügungen nach dem Energiegesetz; diese Verrichtungen können auch vom Leiter oder von der Leiterin Energiefachstelle unterzeichnet werden;
   -  Verfügungen nach der Bundesgesetzgebung über die Energie;
   -  …
   -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
-  -  Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung über den Ladenschluss[^10];
-  -  Verfügungen nach der Einführungsverordnung zum Bundesgesetz über den Konsumkredit[^11].
+  -  …
+  -  …
 - b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
   -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung. Verfügungen nach der Jagd- und Fischereigesetzgebung können auch vom Leiter oder von der Leiterin der Abteilung Jagd und Fischerei unterzeichnet werden.
 - c)\* vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Kantonsoberförster oder von der Kantonsoberförsterin oder vom Kreisförster oder von der Kreisförsterin:
@@ -292,7 +292,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^12]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^10]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -461,6 +461,9 @@ GS 99, 156
 | 19.08.2014 | 01.12.2014 | § 4 Abs. 1, h), 6. | geändert | GS 2014, 30 |
 | 19.08.2014 | 01.12.2014 | § 4 Abs. 1, h), 7. | aufgehoben | GS 2014, 30 |
 | 19.08.2014 | 01.12.2014 | § 4 Abs. 1, j<sup>bis</sup>) | eingefügt | GS 2014, 30 |
+| 22.09.2015 | 01.01.2016 | § 7 Abs. 1, a), 1. | aufgehoben | GS 2015, 48 |
+| 22.09.2015 | 01.01.2016 | § 7 Abs. 1, a), 6. | aufgehoben | GS 2015, 48 |
+| 22.09.2015 | 01.01.2016 | § 7 Abs. 1, a), 7. | aufgehoben | GS 2015, 48 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -602,13 +605,16 @@ GS 99, 156
 | § 6 Abs. 1, e) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 6 Abs. 1, f) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 7 Abs. 1, a), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
+| § 7 Abs. 1, a), 1. | 22.09.2015 | 01.01.2016 | aufgehoben | GS 2015, 48 |
 | § 7 Abs. 1, a), 2. | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 68 |
 | § 7 Abs. 1, a), 4. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 7 Abs. 1, a), 5. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | § 7 Abs. 1, a), 5. | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 7 Abs. 1, a), 6. | 06.05.2013 | 01.01.2012 | eingefügt | GS 2013, 13 |
 | § 7 Abs. 1, a), 6. | 14.01.2014 | 01.04.2014 | geändert | GS 2014, 1 |
+| § 7 Abs. 1, a), 6. | 22.09.2015 | 01.01.2016 | aufgehoben | GS 2015, 48 |
 | § 7 Abs. 1, a), 7. | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 7 Abs. 1, a), 7. | 22.09.2015 | 01.01.2016 | aufgehoben | GS 2015, 48 |
 | § 7 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, b) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -633,6 +639,4 @@ GS 99, 156
 [^7]: BGS 331.11.
 [^8]: BGS 331.12.
 [^9]: SR 211.412.11.
-[^10]: BGS 513.431.
-[^11]: BGS 944.11.
-[^12]: GS 93, 734 (BGS 122.218).
+[^10]: GS 93, 734 (BGS 122.218).
