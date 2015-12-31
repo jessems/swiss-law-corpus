@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Verordnung vom 1. Juli 1998 über Belastungen des Bodens (VBBo)"
 short: "VBBo"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20120601-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.12
 
 (VBBo)
-vom 1. Juli 1998 (Stand am 1. Juni 2012)
+vom 1. Juli 1998 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29, 33 Absatz 2, 35 Absatz 1 und 39 Absatz 1
@@ -37,25 +37,18 @@ b.
 
 die Massnahmen zur Vermeidung nachhaltiger Bodenverdichtung und -erosion;
 
-c.
-
-die Massnahmen beim Umgang mit ausgehobenem Boden;
-
+c.2 die Massnahmen beim Umgang mit abgetragenem Boden;
 d.
-
-die weitergehenden Massnahmen der Kantone bei belasteten Böden (Art. 34
-USG).
 
 Art. 2
 
+die weitergehenden Massnahmen der Kantone bei belasteten Böden (Art. 34
+USG).
 Begriffe
 
 1 Boden gilt als fruchtbar, wenn:
 
-a.
-
-er eine für seinen Standort typische artenreiche, biologisch aktive Lebensgemeinschaft und typische Bodenstruktur sowie eine ungestörte Abbaufähigkeit aufweist;
-
+a.3 die biologisch aktive Lebensgemeinschaft, die Bodenstruktur, der Bodenaufbau und die Mächtigkeit für seinen Standort typisch sind und er eine ungestörte Abbaufähigkeit aufweist;
 b.
 
 natürliche und vom Menschen beeinflusste Pflanzen und Pflanzengesellschaften ungestört wachsen und sich entwickeln können und ihre charakteristischen Eigenschaften nicht beeinträchtigt werden;
@@ -64,28 +57,32 @@ c.
 
 die pflanzlichen Erzeugnisse eine gute Qualität aufweisen und die Gesundheit von Menschen und Tieren nicht gefährden;
 
+AS 1998 1854
+1
+SR 814.01
+2
+Fassung gemäss Anhang 6 Ziff. 6 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1.
+Jan. 2016 (AS 2015 5699).
+3
+Fassung gemäss Anhang 6 Ziff. 6 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1.
+Jan. 2016 (AS 2015 5699).
+
+1
+
+814.12
 d.
+
+Schutz des ökologischen Gleichgewichts
 
 Menschen und Tiere, die ihn direkt aufnehmen, nicht gefährdet werden.
 
 2 Chemische Bodenbelastungen sind Belastungen des Bodens durch natürliche oder
 
 künstliche Stoffe (Schadstoffe).
-AS 1998 1854
-1
-SR 814.01
-
-1
-
-814.12
-
-Schutz des ökologischen Gleichgewichts
-
 3 Biologische Bodenbelastungen sind Belastungen des Bodens, insbesondere durch
 
-gentechnisch veränderte, pathogene oder gebietsfremde Organismen.2
+gentechnisch veränderte, pathogene oder gebietsfremde Organismen.4
 4 Physikalische Bodenbelastungen sind Belastungen des Bodens durch künstliche
-
 Veränderungen der Struktur, des Aufbaus oder der Mächtigkeit des Bodens.
 5 Prüfwerte geben für bestimmte Nutzungsarten Belastungen des Bodens an, bei
 
@@ -98,7 +95,7 @@ Art. 3
 
 Beobachtung der Bodenbelastung durch den Bund
 
-1 Das Bundesamt für Umwelt (BAFU)3 betreibt in Zusammenarbeit mit dem Bun-
+1 Das Bundesamt für Umwelt (BAFU)5 betreibt in Zusammenarbeit mit dem Bun-
 
 desamt für Landwirtschaft (BLW) ein nationales Referenznetz zur Beobachtung der
 Belastungen des Bodens (NABO).
@@ -127,12 +124,8 @@ Beurteilung der Bodenbelastung
 1 Bund und Kantone beurteilen die Bodenbelastung anhand der in den Anhängen
 
 festgelegten Richt-, Prüf- und Sanierungswerte.
-2 Fehlen Richtwerte, so wird anhand der Kriterien in Artikel 2 Absatz 1 im Einzelfall
-
-beurteilt, ob die Fruchtbarkeit des Bodens langfristig gewährleistet ist.
-
-2
-3
+4
+5
 
 2
 
@@ -142,51 +135,72 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
 wurde im ganzen Text vorgenommen.
 
-Belastungen des Bodens
+Belastungen des Bodens. V
 
 814.12
 
+2 Fehlen Richtwerte, so wird anhand der Kriterien in Artikel 2 Absatz 1 im Einzelfall
+beurteilt, ob die Fruchtbarkeit des Bodens langfristig gewährleistet ist.
 3 Fehlen für bestimmte Nutzungen Prüf- oder Sanierungswerte, so wird im Einzelfall
 
 beurteilt, ob die Bodenbelastung die Gesundheit von Menschen, Tieren oder Pflanzen konkret gefährdet. Das BAFU sorgt für die Beratung der Kantone.
 
 3. Abschnitt:
 Vermeidung nachhaltiger Bodenverdichtung und -erosion;
-Umgang mit ausgehobenem Boden
+Umgang mit abgetragenem Boden6
 Art. 6
 
 Vermeidung von Bodenverdichtung und -erosion
 
-1 Wer Anlagen erstellt oder den Boden bewirtschaftet, muss unter Berücksichtigung
+1 Wer Anlagen erstellt, den Boden bewirtschaftet oder anders beansprucht, muss
 
-der physikalischen Eigenschaften und der Feuchtigkeit des Bodens Fahrzeuge,
-Maschinen und Geräte so auswählen und einsetzen, dass Verdichtungen und andere
-Strukturveränderungen des Bodens vermieden werden, welche die Bodenfruchtbarkeit langfristig gefährden.
+unter Berücksichtigung der physikalischen Eigenschaften und der Feuchtigkeit des
+Bodens Fahrzeuge, Maschinen und Geräte so auswählen und einsetzen, dass Verdichtungen und andere Strukturveränderungen des Bodens vermieden werden,
+welche die Bodenfruchtbarkeit langfristig gefährden.7
 2 Wer Terrainveränderungen vornimmt oder den Boden bewirtschaftet, muss mit
 
 geeigneter Bau- und Bewirtschaftungsweise, insbesondere durch erosionshemmende
 Bau- oder Anbautechnik, Fruchtfolge und Flurgestaltung, dafür sorgen, dass die
-Bodenfruchtbarkeit nicht durch Erosion langfristig gefährdet wird. Sind dazu
-gemeinsame Massnahmen mehrerer Betriebe nötig, so ordnet der Kanton diese an,
+Bodenfruchtbarkeit nicht durch Erosion langfristig gefährdet wird. Sind dazu gemeinsame Massnahmen mehrerer Betriebe nötig, so ordnet der Kanton diese an,
 insbesondere bei der Erosion durch konzentrierten Oberflächenabfluss (Talwegerosion).
-Art. 7
+Art. 78
 
-Umgang mit ausgehobenem Boden
+Umgang mit abgetragenem Boden
 
-1 Wer Boden aushebt, muss damit so umgehen, dass dieser wieder als Boden ver-
+1 Wer Boden abträgt, muss damit so umgehen, dass dieser wieder als Boden ver-
 
-wendet werden kann.
-2 Wird ausgehobener Boden wieder als Boden verwendet (z. B. für Rekultivierungen
+wendet werden kann, insbesondere müssen Ober- und Unterboden getrennt abgetragen und gelagert werden.
+2 Wird abgetragener Ober- oder Unterboden wieder als Boden verwendet (z.B. für
 
-oder Terrainveränderungen), so muss er so aufgebracht werden, dass:
+Rekultivierungen oder Terrainveränderungen), so muss er so auf- oder eingebracht
+werden, dass:
+
+6
+7
+8
+
 a.
 
-die Fruchtbarkeit des vorhandenen und die des aufgebrachten Bodens durch
-physikalische Belastungen höchstens kurzfristig beeinträchtigt werden;
+die Fruchtbarkeit des vorhandenen und die des auf- oder eingebrachten Bodens durch physikalische Belastungen höchstens kurzfristig beeinträchtigt
+wird;
 
 b.
 
-der vorhandene Boden chemisch nicht zusätzlich belastet wird.
+der vorhandene Boden chemisch und biologisch nicht zusätzlich belastet
+wird.
+
+Fassung gemäss Anhang 6 Ziff. 6 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1.
+Jan. 2016 (AS 2015 5699).
+Fassung gemäss Anhang 6 Ziff. 6 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1.
+Jan. 2016 (AS 2015 5699).
+Fassung gemäss Anhang 6 Ziff. 6 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1.
+Jan. 2016 (AS 2015 5699).
+
+3
+
+814.12
+
+Schutz des ökologischen Gleichgewichts
 
 4. Abschnitt: Weitergehende Massnahmen bei belasteten Böden
 Art. 8
@@ -202,20 +216,13 @@ deutlich an, so ermitteln die Kantone die Ursachen der Belastung.
 chen Gewässerschutz, Katastrophenschutz, Luftreinhaltung, umweltgefährdende
 Stoffe und Organismen sowie Abfälle und physikalische Belastungen genügen, um
 im betroffenen Gebiet den weiteren Anstieg der Belastung zu verhindern.
-3
-
-814.12
-
-Schutz des ökologischen Gleichgewichts
-
 3 Genügen diese Massnahmen nicht, so treffen die Kantone weitergehende Mass-
 
 nahmen nach Artikel 34 Absatz 1 USG. Sie teilen diese vorher dem BAFU mit.
-4 Die
+4 Die Kantone führen die Massnahmen innert fünf Jahren durch, nachdem die Bo-
 
-Kantone führen die Massnahmen innert fünf Jahren durch, nachdem die
-Bodenbelastung festgestellt worden ist. Sie legen die Fristen nach der Dringlichkeit
-des Einzelfalls fest.
+denbelastung festgestellt worden ist. Sie legen die Fristen nach der Dringlichkeit des
+Einzelfalls fest.
 Art. 9
 
 Massnahmen der Kantone bei Überschreiten der Prüfwerte
@@ -250,6 +257,12 @@ Massnahmen oder an deren Stelle eine Verschärfung der Vorschriften des Bundes
 nach Artikel 33 USG notwendig ist, so stellt das Eidgenössische Departement für
 Umwelt, Verkehr, Energie und Kommunikation (UVEK) dem Bundesrat Antrag.
 
+4
+
+Belastungen des Bodens. V
+
+814.12
+
 5. Abschnitt: Empfehlungen des Bundes
 Art. 12
 1 Das BAFU und die anderen betroffenen Bundesstellen erlassen gemeinsam Emp-
@@ -260,14 +273,8 @@ und den betroffenen Organisationen der Wirtschaft zusammen.
 
 vorgesehene Massnahmen für die Anwendung dieser Verordnung eignen.
 
-4
-
-Belastungen des Bodens
-
-814.12
-
 6. Abschnitt: Schlussbestimmungen
-Art. 134
+Art. 139
 
 Vollzug
 
@@ -283,22 +290,23 @@ bleiben vorbehalten.
 3 Das
 
 BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 20085 als Fachstelle des Bundes bezeichnet ist.6
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200810 als Fachstelle des Bundes bezeichnet ist.11
+
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 9. Juni 19867 über Schadstoffe im Boden wird aufgehoben.
+Die Verordnung vom 9. Juni 198612 über Schadstoffe im Boden wird aufgehoben.
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-4
-5
-6
-7
+9
+10
+11
+12
 
 Fassung gemäss Ziff. II 13 der V vom 2. Febr. 2000 zum BG über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
@@ -318,6 +326,7 @@ Anhang 1
 
 Richt-, Prüf- und Sanierungswerte
 für anorganische Schadstoffe im Boden
+
 1
 11
 
@@ -372,19 +381,20 @@ Prüfwerte
 
 Nutzungsarten
 
-Probenahmetiefe
-(in cm)
-
 Gehalte
 (mg/kg TS für Böden bis 15 % Humus,
 mg/dm3 für Böden über 15 % Humus)
+Blei (Pb)
+
+Probenahmetiefe
+(in cm)
+
 Cadmium (Cd)
 
 Kupfer (Cu)
 
 t
 
-Blei (Pb)
 l
 
 t
@@ -447,7 +457,7 @@ t = Totalgehalt
 
 814.12
 
-Belastungen des Bodens
+Belastungen des Bodens. V
 
 13
 
@@ -543,11 +553,7 @@ Tabellen nach Ziffer 1 angegebenen Probenahmetiefen diesen Wert überschreitet.
 
 net und auf die Kornfraktion von 2 mm abgesiebt. Für die Umrechnung der Analysenergebnisse auf die Trockensubstanz werden repräsentative Teilproben bei 105 °C
 bis zur Gewichtskonstanz getrocknet.
-5 Zur
-
-Ermittlung der totalen und löslichen Schadstoffgehalte gilt die folgende
-Tabelle:
-
+5 Zur Ermittlung der totalen und löslichen Schadstoffgehalte gilt die folgende Tabelle:
 Parameter
 
 Lösungsmittel
@@ -590,13 +596,14 @@ Gehalte mit dem Trockenraumgewicht multipliziert.
 
 814.12
 
-Belastungen des Bodens
+Belastungen des Bodens. V
 
 Anhang 2
 (Art. 5 Abs. 1)
 
 Richt-, Prüf- und Sanierungswerte
 für organische Schadstoffe im Boden
+
 1
 11
 
@@ -726,7 +733,7 @@ oral, inhalativ, dermal
 
 814.12
 
-Belastungen des Bodens
+Belastungen des Bodens. V
 
 13
 
@@ -802,7 +809,8 @@ Schutz des ökologischen Gleichgewichts
 Anhang 3
 (Art. 5 Abs. 1 und 6 Abs. 2)
 
-Richtwerte für Erosion auf Ackerflächen8
+Richtwerte für Erosion auf Ackerflächen13
+
 1
 
 Richtwerte
@@ -839,7 +847,7 @@ sie für die entsprechenden Teilflächen ermittelt.
 
 Beobachtungen der letzten fünf Jahre geschätzt. Dabei werden die zeitliche Häufigkeit der Bildung von Erosionsrinnen sowie deren Anzahl und Tiefe berücksichtigt.
 
-8
+13
 
 12
 

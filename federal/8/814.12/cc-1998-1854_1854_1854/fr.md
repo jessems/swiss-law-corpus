@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Ordonnance du 1<sup>er</sup> juillet 1998 sur les atteintes portées aux sols (OSol)"
 short: "Osol"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20120601-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les atteintes portées aux sols
 814.12
 
 (OSol)
-du 1er juillet 1998 (Etat le 1er juin 2012)
+du 1er juillet 1998 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 29, 33, al. 2, 35, al. 1, et 39, al. 1, de la loi fédérale du 7 octobre 19831
@@ -40,9 +40,10 @@ b.
 
 les mesures destinées à prévenir les compactions persistantes et l’érosion;
 
-c.
+c.2
 
-les mesures à prendre pour la manipulation des matériaux terreux;
+les mesures à prendre pour le maniement des matériaux terreux issus du
+décapage du sol;
 
 d.
 
@@ -55,10 +56,9 @@ Définitions
 
 1 Le sol est considéré comme fertile:
 
-a.
-
-s’il présente une biocénose diversifiée et biologiquement active, une structure typique pour sa station et une capacité de décomposition intacte;
-
+a.3 s’il présente, pour sa station, une biocénose biologiquement active, une
+structure, une succession et une épaisseur typiques et qu’il dispose d’une
+capacité de décomposition intacte;
 b.
 
 s’il permet aux plantes et aux associations végétales naturelles ou cultivées
@@ -73,13 +73,15 @@ d.
 
 si son ingestion ou inhalation ne menace pas la santé de l’homme et des animaux.
 
-2 On entend par atteintes chimiques aux sols les atteintes portées aux sols par des
-
-substances naturelles ou artificielles (polluants).
-
 RO 1998 1854
 1
 RS 814.01
+2
+Nouvelle teneur selon le ch. 6 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+3
+Nouvelle teneur selon le ch. 6 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 
 1
 
@@ -87,10 +89,13 @@ RS 814.01
 
 Protection de l’équilibre écologique
 
+2 On entend par atteintes chimiques aux sols les atteintes portées aux sols par des
+
+substances naturelles ou artificielles (polluants).
 3 On entend par atteintes biologiques aux sols les atteintes portées aux sols par des
 
 organismes, en particulier par des organismes génétiquement modifiés, pathogènes
-ou exotiques.2
+ou exotiques.4
 4 On entend par atteintes physiques aux sols les atteintes à la structure, à la succes-
 
 sion des couches pédologiques ou à l’épaisseur des sols résultant d’interventions
@@ -108,7 +113,7 @@ Art. 3
 
 Observation par la Confédération des atteintes portées aux sols
 
-1 L’Office fédéral de l’environnement (OFEV)3 gère en collaboration avec l’Office
+1 L’Office fédéral de l’environnement (OFEV)5 gère en collaboration avec l’Office
 
 fédéral de l’agriculture (OFAG) un réseau national de référence pour l’observation
 des atteintes portées aux sols (NABO).
@@ -134,18 +139,14 @@ Evaluation des atteintes portées aux sols
 1 La Confédération et les cantons évaluent les atteintes portées aux sols en se fon-
 
 dant sur les valeurs indicatives, les seuils d’investigation et les valeurs d’assainissement qui figurent dans les annexes à la présente ordonnance.
-2 Si l’on ne dispose pas de valeurs indicatives, il convient d’évaluer, au cas par cas,
 
-si la fertilité du sol est assurée à long terme sur la base des critères énumérés à
-l’art. 2, al. 1.
-
-2
-3
+4
+5
 
 2
 
 Nouvelle teneur selon le ch. 9 de l’annexe V à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 à
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
 de cette mod. dans tout le texte.
 
@@ -153,6 +154,10 @@ Atteintes portées au sol
 
 814.12
 
+2 Si l’on ne dispose pas de valeurs indicatives, il convient d’évaluer, au cas par cas,
+
+si la fertilité du sol est assurée à long terme sur la base des critères énumérés à
+l’art. 2, al. 1.
 3 Si l’on ne dispose pas de seuils d’investigation ou de valeurs d’assainissement pour
 
 un type donné d’utilisation du sol, il convient d’évaluer, au cas par cas, si l’atteinte
@@ -160,48 +165,60 @@ portée à un sol menace la santé de l’homme, des animaux et des plantes. L�
 conseille les cantons.
 
 Section 3
-Prévention des compactions persistantes et de l’érosion;
-manipulation des matériaux terreux
+Prévention des compactions persistantes et de l’érosion; maniement
+des matériaux terreux issus du décapage du sol6
 Art. 6
 
 Prévention de la compaction et de l’érosion
 
-1 Quiconque construit une installation ou exploite un sol doit, en tenant compte des
+1 Quiconque construit une installation, exploite un sol ou l’occupe d’une autre ma-
 
-caractéristiques physiques du sol et de son état d’humidité, choisir et utiliser des
-véhicules, des machines et des outils de manière à prévenir les compactions et les
-autres modifications de la structure des sols qui pourraient menacer la fertilité du sol
-à long terme.
+nière doit, en tenant compte des caractéristiques physiques du sol et de son état
+d’humidité, choisir et utiliser des véhicules, des machines et des outils de manière à
+prévenir les compactions et les autres modifications de la structure des sols qui
+pourraient menacer la fertilité du sol à long terme.7
 2 Quiconque procède à des modifications des sols ou exploite un sol doit veiller, par
 des techniques de génie rural et d’exploitation appropriées, telles qu’un aménagement antiérosif des parcelles et des techniques culturales antiérosives, une rotation
 des cultures et des soles culturales adaptées, à prévenir l’érosion qui pourrait menacer la fertilité du sol à long terme. Si la protection du sol contre l’érosion exige des
 mesures communes à plusieurs exploitations, le canton rend ces mesures obligatoires; en particulier en cas d’érosion causée par les eaux de ruissellement concentrées
 (érosion des thalweg).
 
-Art. 7
+Art. 78
 
-Manipulation des matériaux terreux
+Maniement des matériaux terreux issus du décapage du sol
 
-1 Quiconque manipule, excave ou décape un sol doit procéder de telle façon que le
+1 Quiconque décape un sol doit procéder de telle façon que le sol puisse être réutilisé
 
-sol puisse être réutilisé en tant que tel.
-2 Si des matériaux terreux sont utilisés pour reconstituer un sol (p. ex. en vue de la
+en tant que tel; en particulier, la couche supérieure du sol et la couche sous-jacente
+du sol seront décapées et entreposées séparément.
+2 Si des matériaux terreux issus du décapage de la couche supérieure et de la couche
 
-remise en état ou du remodelage d’un terrain), ils doivent être mis en place de telle
-manière que:
+sous-jacente du sol sont utilisés pour reconstituer un sol (p. ex. en vue de la remise
+en état ou du remodelage d’un terrain), ils doivent être mis en place de sorte que:
 a.
 
-la fertilité du sol en place et celle du sol reconstitué ne soient que provisoirement perturbées par des atteintes physiques;
+6
+7
+8
 
-b.
+la fertilité du sol en place et celle du sol reconstitué ou intégré ne soient que
+provisoirement perturbées par des atteintes physiques;
 
-le sol en place ne subisse pas d’atteintes chimiques supplémentaires.
+Nouvelle teneur selon le ch. 6 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+Nouvelle teneur selon le ch. 6 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
+Nouvelle teneur selon le ch. 6 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 
 3
 
 814.12
+b.
 
 Protection de l’équilibre écologique
+
+le sol en place ne subisse pas d’atteintes chimiques et biologiques supplémentaires.
 
 Section 4
 Mesures complémentaires pour les sols menacés ou dégradés
@@ -251,7 +268,14 @@ interdisent les utilisations concernées.
 ramener l’atteinte portée au sol en dessous de la valeur d’assainissement, à un niveau
 tel que l’utilisation envisagée, conforme au milieu, soit possible sans menacer
 l’homme, les animaux ou les plantes.
+
+4
+
+Atteintes portées au sol
+
 Art. 11
+
+814.12
 
 Renforcement des prescriptions fédérales
 
@@ -259,13 +283,8 @@ Si, pour maintenir la fertilité du sol, le renforcement des prescriptions féd�
 selon l’art. 33 de la LPE s’avère nécessaire en plus ou en lieu et place des mesures
 cantonales supplémentaires, le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) en fait la demande au Conseil
 fédéral.
-4
-
-Atteintes portées au sol
 
 Section 5
-
-814.12
 
 Recommandations de la Confédération
 
@@ -281,7 +300,7 @@ Section 6
 
 Dispositions finales
 
-Art. 134
+Art. 139
 
 Exécution
 
@@ -296,37 +315,42 @@ légales sur l’obligation de garder le secret sont réservées.
 
 minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il
 est désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation5.6
+l’ordonnance du 21 mai 2008 sur la géoinformation10.11
 Art. 14
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 9 juin 19867 sur les polluants du sol est abrogée.
-Art. 15
+L’ordonnance du 9 juin 198612 sur les polluants du sol est abrogée.
+9
 
-Entrée en vigueur
+10
+11
+12
 
-La présente ordonnance entre en vigueur le 1er octobre 1998.
-
-4
-
-5
-6
-7
-
-Nouvelle teneur selon le ch. II 11 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+Nouvelle teneur selon le ch. II 11 à l’O du 2 fév. 2000 relative à la loi fédérale sur la
 coordination et la simplification des procédures de décision, en vigueur depuis le
 1er mars 2000 (RO 2000 703).
 RS 510.620
-Introduit par le ch. 6 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
+Introduit par le ch. 6 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
+vigueur depuis le 1er juillet 2008 (RO 2008 2809).
 [RO 1986 1147, 1996 2243 ch. I 26]
 
 5
 
 814.12
+Art. 15
 
 Protection de l’équilibre écologique
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er octobre 1998.
+
+6
+
+814.12
+
+Atteintes portées au sol
 
 Annexe 1
 (art. 5, al. 1)
@@ -434,13 +458,6 @@ s
 0,7
 –
 
-s = teneurs solubles
-t = teneurs totales
-1
-ingestion par voie orale, par voie dermale ou par inhalation
-
-6
-
 Profondeur de
 prélèvement
 (cm)
@@ -449,11 +466,17 @@ prélèvement
 0–20
 0–5
 
+s = teneurs solubles
+t = teneurs totales
+1 ingestion par voie orale, par voie dermale ou par inhalation
+
+7
+
 814.12
 
-Atteintes portées au sol
-
 13
+
+Protection de l’équilibre écologique
 
 Valeurs d’assainissement
 
@@ -579,23 +602,23 @@ Extraction à l’eau
 
 P = poids
 
+8
+
 V = volume
 
-7
+Atteintes portées au sol
 
 814.12
-
-Protection de l’équilibre écologique
 
 6 Pour les sols ayant une teneur en matière organique supérieure à 15 %, la transfor-
 
 mation de la teneur en polluants de mg/kg MS en mg/dm3 sera effectuée en multipliant la teneur en mg/kg MS par la densité apparente.
 
-8
+9
 
 814.12
 
-Atteintes portées au sol
+Protection de l’équilibre écologique
 
 Annexe 2
 (art. 5, al. 1)
@@ -611,11 +634,10 @@ Valeurs pour les dioxines (PCDD) et les furanes (PCDF)
 
 Valeurs
 
-Profondeur de
 PCDD/PCDF1
+Profondeur de
 (en ng I-TEQ/kg de matière sèche de sol pour les sols prélèvement
-3
-jusqu’à 15 % de matière organique et en ng/dm pour (cm)
+jusqu’à 15 % de matière organique et en ng/dm3 pour (cm)
 les sols au-dessus de 15 % de matière organique)
 
 Valeur indicative
@@ -651,22 +673,17 @@ Jardins privés et familiaux
 Agriculture et horticulture
 
 I-TEQ = équivalents de toxicité
-1
-PCDD/PCDF = somme des polychlorodibenzoparadioxines et des
+1 PCDD/PCDF = somme des polychlorodibenzoparadioxines et des
 polychlorodibenzofuranes
-2
-Risque d’ingestion par voie orale, par voie dermale ou par inhalation
-
-9
-
-814.12
+2 Risque d’ingestion par voie orale, par voie dermale ou par inhalation
 
 12
 
-Protection de l’équilibre écologique
-
 Valeurs pour les hydrocarbures aromatiques
 polycycliques (PAH)
+
+Valeurs
+
 Profondeur de
 PAH1
 prélèvement
@@ -674,9 +691,6 @@ prélèvement
 jusqu’à 15 % de matière organique et en mg/dm3
 (cm)
 pour les sols au-dessus de 15 % de matière organique)
-
-Valeurs
-
 Somme des
 16 congénères
 
@@ -703,9 +717,33 @@ Cultures alimentaires
 0–5
 0–20
 
+10
+
+814.12
+
+Atteintes portées au sol
+
+Profondeur de
+PAH1
+prélèvement
+(en mg/kg de matière sèche de sol pour les sols
+jusqu’à 15 % de matière organique et en mg/dm3
+(cm)
+pour les sols au-dessus de 15 % de matière organique)
+
+Valeurs
+
 Valeurs d’assainissement
 Places de jeux
 Jardins privés et familiaux
+1
+
+2
+
+Somme des
+16 congénères
+
+Benzo(a)pyrène
 
 100
 100
@@ -715,10 +753,6 @@ Jardins privés et familiaux
 
 0–5
 0–20
-
-1
-
-2
 
 La valeur d’appréciation se fonde sur la somme des 16 congénères- hydrocarbure
 aromatiques polycycliques PAH (liste des Priority pollutants de l’EPA/USA):
@@ -731,16 +765,15 @@ Risque d’ingestion par voie orale, par voie dermale ou par inhalation
 13
 
 Valeurs pour les polychlorobiphényles (PCB)
-
-Valeurs
-
 Profondeur de
 PCB1
 prélèvement
 (en mg/kg de matière sèche de sol pour les sols
-(cm)
 jusqu’à 15 % de matière organique et en mg/dm3
+(cm)
 pour les sols au-dessus de 15 % de matière organique)
+
+Valeurs
 
 Seuils d’investigation
 Risque par ingestion2
@@ -771,17 +804,11 @@ Agriculture et horticulture
 1
 2
 
-10
+2
 
 Somme des 7 isomères selon la liste de l’IRMM (Institute for Reference Materials and
 Measurements), IUPAC-no 28, 52, 101, 118, 138, 153, 180
 Risque d’ingestion par voie orale, par voie dermale ou par inhalation
-
-Atteintes portées au sol
-
-2
-
-814.12
 
 Détermination et évaluation de la teneur en polluants
 
@@ -790,6 +817,13 @@ Détermination et évaluation de la teneur en polluants
 dépassé lorsque la teneur en polluant d’un échantillon composé représentatif de la
 profondeur de prélèvement prescrite au ch. 1 dépasse la teneur fixée.
 2 Dans les cas motivés, d’autres profondeurs de prélèvement peuvent être prescrites.
+
+11
+
+814.12
+
+Protection de l’équilibre écologique
+
 3 Dans la mesure du possible, on tentera d’extraire la totalité des polluants organi-
 
 ques (teneur totale). L’office fédéral édicte des recommandations pour la préparation
@@ -800,16 +834,16 @@ transformation de la teneur en polluants de ng I-TEQ/kg de matière sèche (MS) 
 ng/dm3 sera effectuée en multipliant la teneur ng I-TEQ/kg MS par la densité apparente, et pour la teneur en mg/kg MS en mg/dm3 en multipliant la teneur en mg/kg
 MS par la densité apparente.
 
-11
+12
 
 814.12
 
-Protection de l’équilibre écologique
+Atteintes portées au sol
 
 Annexe 3
 (art. 5, al. 1, et 6, al. 2)
 
-Valeurs indicatives pour l’érosion sur les terres assolées8
+Valeurs indicatives pour l’érosion sur les terres assolées13
 1
 
 Valeurs indicatives
@@ -828,10 +862,10 @@ Plus de 70 cm
 
 1
 
-2
+Erosion moyenne = somme de l’érosion en nappe et de l’érosion linéaire de la
+parcelle
 
-Erosion moyenne = somme de l’érosion en nappe et de l’érosion linéaire
-de la parcelle
+2
 
 Détermination de l’érosion pour les terres assolées
 
@@ -847,8 +881,14 @@ informations couvrant au moins les cinq dernières années. Ce faisant, on tiend
 compte de la fréquence d’apparition des rigoles et des ravines, de leur nombre et de
 leur profondeur.
 
-8
-
-12
+13
 
 O du 7 déc. 1998 sur la terminologie agricole, art. 18 (RS 910.91)
+
+13
+
+814.12
+
+14
+
+Protection de l’équilibre écologique
