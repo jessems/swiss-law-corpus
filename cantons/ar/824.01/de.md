@@ -3,15 +3,11 @@ jurisdiction: "AR"
 number: "824.01"
 title: "Verordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/187091/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/8894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2456"
 format: "pdf"
 ---
-
-933
-
-Ausserrhodische Gesetzessammlung
 
 824.01
 
@@ -19,23 +15,281 @@ Verordnung
 zur Bundesgesetzgebung über die in die
 Schweiz entsandten Arbeitnehmerinnen und
 Arbeitnehmer und flankierende Massnahmen
-Änderung vom 24. Januar 2006
-Der Regierungsrat von Appenzell Ausserrhoden
+vom 11. Mai 2004 (Stand 1. Januar 2016)
+
+Der Regierungsrat des Kantons Appenzell A.Rh.,
+gestützt auf Art. 7 Abs. 1 und 5 des Bundesgesetzes vom 8. Oktober 1999
+über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen1), Art. 360b Abs. 1 des Schweizerischen Obligationenrechts vom 30.
+März 19112), Art. 6 Abs. 7 und Art. 9 der Verordnung vom 21. Mai 2003 über
+die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer3) sowie
+Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh. vom 30. April
+19954),
 verordnet:
-I.
-Die Verordnung vom 11. Mai 2004 zur Bundesgesetzgebung über die in die
-Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende
-Massnahmen wird wie folgt geändert:
-Arbeitsamt wird durch Arbeitsinspektorat und Volkswirtschaftsdirektion durch
-Departement Volks- und Landwirtschaft ersetzt.
+Art. 1
+
+Gegenstand
+
+1
+
+Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über die in
+die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen.
+Art. 2
+
+Arbeitsinspektorat
+
+1
+
+Das Arbeitsinspektorat des Kantons Appenzell A.Rh. ist die zuständige Behörde im Sinne von Art. 7 Abs. 1 lit. d EntsG.
+
+1)
+
+EntsG (SR 823.20)
+OR (SR 220)
+3)
+EntsV (SR 823.201)
+4)
+KV (bGS 111.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 865
+2)
+
+1
+
+824.01
+Art. 3
+
+Ausserrhodische Gesetzessammlung
+
+Tripartite Kommission
+
+1
+
+Die tripartite Kommission1) nimmt zusätzlich die Aufgaben wahr, welche
+sich aus folgenden Gesetzesbestimmungen ergeben:
+a)
+b)
+c)
+
+Art. 360a und 360b OR;
+Art. 1a des Bundesgesetzes über die Allgemeinverbindlicherklärung
+von Gesamtarbeitsverträgen;2)
+Art. 7 Abs. 1 lit. b EntsG.
+
+Art. 4
+
+Beizug von Fachleuten
+
+1
+
+Die tripartite Kommission und das Arbeitsinspektorat können Fachleute beiziehen.
+2
+
+Das Departement Bau und Volkswirtschaft ist befugt, mit anderen Kantonen oder mit öffentlichen oder privaten Institutionen Vereinbarungen über
+den Beizug von externen Fachleuten zu treffen. *
+3
+
+Das Departement Bau und Volkswirtschaft legt die Höhe und Modalitäten
+der Entschädigung externer Fachleute fest. *
+Art. 5
+1
+
+Sanktionen
+
+Das Arbeitsinspektorat verfügt Sanktionen gemäss Art. 9 EntsG.
+
+2
+
+Gegen Verfügungen des Arbeitsinspektorates kann innert 20 Tagen beim
+Departement Bau und Volkswirtschaft Rekurs erhoben werden. *
+3
+
+Rekursentscheide des Departements Bau und Volkswirtschaft können innert 30 Tagen mittels Beschwerde an das Obergericht weiter gezogen werden. *
+Art. 6
+
+Auskunft und Einsichtnahme
+
+1
+
+Die tripartite Kommission, das Arbeitsinspektorat und die beigezogenen
+Fachleute haben in den Betrieben das Recht auf Auskunft und Einsichtnahme in alle Dokumente, welche für die Durchführung der Untersuchung notwendig sind.
+2
+
+Im Streitfall entscheidet das Departement Bau und Volkswirtschaft. *
+
+1)
+
+Vgl. Art. 12 der V über die Arbeitsvermittlung und die Arbeitslosenversicherung
+(bGS 824.11)
+AVEG (SR 221.215.311)
+
+2)
+
+2
+
+Ausserrhodische Gesetzessammlung
 
 Art. 7
-(Abs. 1 und 2 unverändert)
-Das Departement Volks- und Landwirtschaft ist befugt, mit den mit der
-Durchsetzung eines Gesamtarbeitsvertrages betrauten paritätischen Organen Vereinbarungen über den gemeinsamen Vollzug der sich aus Art. 7 EntsG
-und Art. 360b OR ergebenden Kontroll- und Arbeitsmarktbeobachtungstätigkeiten zu treffen.
+
+824.01
+
+Datenschutz und Zusammenarbeit
+
+1
+
+Die Mitglieder der tripartiten Kommission und die beigezogenen Fachleute
+sind über betriebliche und private Angelegenheiten, die ihnen in dieser
+Eigenschaft zur Kenntnis gelangen, zur Verschwiegenheit gegenüber Dritten
+verpflichtet.
+2
+
+Die Organe nach dieser Verordnung sowie die Kantonale Steuerverwaltung, das Amt für Ausländerfragen, Sozialversicherungsträger und mit der
+Sozialhilfe befasste Stellen können gegenseitig Informationen austauschen,
+wenn sie über hinreichende Informationen verfügen, dass gegen kantonale
+oder bundesrechtliche Bestimmungen verstossen wird, die im Zusammenhang mit dem Vollzug der Bundesgesetzgebung über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer stehen.
+3
+
+Das Departement Bau und Volkswirtschaft ist befugt, mit den mit der
+Durchsetzung eines Gesamtarbeitsvertrages betrauten paritätischen Organen Vereinbarungen über den gemeinsamen Vollzug der sich aus
+Art. 7 EntsG und Art. 360b OR ergebenden Kontroll- und Arbeitsmarktbeobachtungstätigkeiten zu treffen. *
+Art. 8
+
+Finanzierung der paritätischen Kommissionen
+
+1
+
+Das Departement Bau und Volkswirtschaft legt Höhe und Modalitäten der
+Entschädigung der Mehrkosten fest, welche den paritätischen Kommissionen durch den Vollzug der Bundesgesetzgebung über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer im Vergleich zum üblichen
+Vollzug der Gesamtarbeitsverträge entstehen. *
+Art. 9
+
+Behörde zur Bekämpfung oder Verhinderung von Missbräuchen
+
+1
+
+Der Regierungsrat ist die zuständige kantonale Behörde zur Bekämpfung
+oder Verhinderung von Missbräuchen im Sinne von Art. 360a Abs. 1 OR. Er
+kann auf Antrag der tripartiten Kommission einen befristeten Normalarbeitsvertrag erlassen, der nach Regionen und gegebenenfalls Orten differenzierte Mindestlöhne vorsieht.
+Art. 10
+1
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juni 2004 in Kraft.
 
 3
 
-II.
-Diese Änderung tritt am 1. Februar 2006 in Kraft.
+824.01
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+24.01.2006
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+4
+
+Inkrafttreten
+01.02.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 7 Abs. 3
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 6 Abs. 2
+Art. 7 Abs. 3
+Art. 8 Abs. 1
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+933 / 2006, S. 53
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+Ausserrhodische Gesetzessammlung
+
+824.01
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 6 Abs. 2
+Art. 7 Abs. 3
+Art. 7 Abs. 3
+Art. 8 Abs. 1
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+24.01.2006
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.02.2006
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+933 / 2006, S. 53
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+5
