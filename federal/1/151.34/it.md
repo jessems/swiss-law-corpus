@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Ordinanza del 12 novembre 2003 concernente la concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili (OTDis)"
 short: "OTDis"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20100701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la concezione di una rete di trasporti pubblici
 conforme alle esigenze dei disabili
 (OTDis)
-del 12 novembre 2003 (Stato 1° luglio 2010)
+del 12 novembre 2003 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 23 della legge del 13 dicembre 20021 sui disabili (LDis),
@@ -54,9 +54,9 @@ b.
 alle prestazioni accessibili al pubblico fornite dalle imprese dei trasporti
 pubblici (art. 3 lett. e LDis).
 
-2 Per imprese dei trasporti pubblici si intendono le Ferrovie federali svizzere (FFS) e
+2 Per imprese dei trasporti pubblici si intendono le imprese di trasporto concessio-
 
-le altre imprese concessionarie.
+narie.2
 3 Sono considerati infrastrutture, veicoli e prestazioni dei trasporti pubblici in parti-
 
 colare:
@@ -75,12 +75,15 @@ i marciapiedi viaggiatori;
 RS 2003 4515
 1
 RS 151.3
+2
+Nuovo testo giusta il n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 3781).
 
 1
 
 151.34
 
-Diritti fondamentali
+Uguaglianza giuridica
 
 d.
 
@@ -98,7 +101,7 @@ i servizi igienici e i parcheggi annessi alle fermate e utilizzati prevalentemen
 g.
 
 i servizi accessori ai sensi dell’articolo 39 capoverso 1 della legge federale
-del 20 dicembre 19572 sulle ferrovie;
+del 20 dicembre 19573 sulle ferrovie;
 
 h.
 
@@ -140,23 +143,31 @@ Art. 5
 
 Accesso con mezzi ausiliari
 
-1 L’accesso alle infrastrutture e ai veicoli dei trasporti pubblici dev’essere garantito
+1 L’accesso alle infrastrutture e ai veicoli dei trasporti pubblici dev’essere garantito:
 
-alle sedie a rotelle con o senza motore elettrico di una lunghezza massima di
-120 cm, una larghezza massima di 70 cm e un peso complessivo non superiore a
-300 kg nonché ai deambulatori.3
-2
+a.
+
 3
 
 2
 
-RS 742.101
-Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
-(RU 2009 5931).
+alle sedie a rotelle con o senza motore elettrico di un peso complessivo non
+superiore a 300 kg:
+1. di una lunghezza massima di 1200 mm cui si aggiungono 50 mm per i
+piedi,
 
-Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
+RS 742.101
+
+Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili. O
+
+2.
+b.
 
 151.34
+
+di una larghezza massima di 700 mm cui si aggiungono 50 mm su ciascun lato per le mani quando la sedia a rotelle è in movimento;
+
+ai deambulatori.4
 
 2 Di regola, l’accesso ai mezzi di trasporto pubblici dovrebbe essere reso possibile
 
@@ -173,7 +184,7 @@ Spazi di sosta
 cizio ai quali i disabili sono particolarmente esposti durante la loro sosta nelle infrastrutture e nei veicoli.
 2 Gli elementi dell’arredo e le porte nelle fermate devono essere facilmente ricono-
 
-scibili. Le pensiline e le sale d’aspetto devono essere facilmente accessibili e individuabili da parte dei disabili.4
+scibili. Le pensiline e le sale d’aspetto devono essere facilmente accessibili e individuabili da parte dei disabili.5
 Art. 7
 
 Comandi e servizi igienici
@@ -185,7 +196,7 @@ esigenze dei disabili. I comandi dovrebbero essere standardizzati.
 2 I servizi igienici devono essere conformi alle esigenze delle persone con limita-
 
 zioni dovute all’età e degli ipovedenti. Devono inoltre essere accessibili, in numero
-sufficiente, ai disabili su sedia a rotelle.5
+sufficiente, ai disabili su sedia a rotelle.6
 Art. 8
 
 Disposizioni d’esecuzione
@@ -193,6 +204,23 @@ Disposizioni d’esecuzione
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni emana disposizioni relative ai requisiti tecnici per la concezione di stazioni,
 fermate, aeroporti, sistemi di comunicazione, sistemi di emissione dei biglietti e
 veicoli.
+
+4
+5
+6
+
+Nuovo testo giusta il n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 3781).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5931).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5931).
+
+3
+
+151.34
+
+Uguaglianza giuridica
 
 Capitolo 3: Aiuti finanziari
 Sezione 1: Principi relativi al finanziamento
@@ -207,184 +235,63 @@ zate anticipatamente.
 
 relative alla concezione di una rete di trasporti pubblici conforme alle esigenze dei
 disabili.
-4
-5
-
-Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
-(RU 2009 5931).
-Nuovo testo giusta il n. I dell'O del 4 nov. 2009, in vigore dal 1° lug. 2010
-(RU 2009 5931).
-
-3
-
-151.34
-
-Diritti fondamentali
-
 3 Gli aiuti finanziari sono concessi solo in un periodo di 20 anni dopo l’entrata in
 vigore della presente ordinanza (art. 23 LDis).
 4 Per misure realizzate anticipatamente si intendono le misure adottate prima del
 
 momento considerato opportuno dal punto di vista economico-aziendale. L’Ufficio
-federale dei trasporti (Ufficio federale) decide se una misura è da considerarsi realizzata anticipatamente. A tal fine, considera i tassi d’ammortamento di cui all’articolo 11 dell’ordinanza del DATEC del 18 dicembre 19956 sulla contabilità delle
+federale dei trasporti (Ufficio federale) decide se una misura è da considerarsi realizzata anticipatamente. A tal fine, considera i tassi d’ammortamento di cui all’articolo 11 dell’ordinanza del DATEC del 18 dicembre 19957 sulla contabilità delle
 imprese concessionarie.
 Art. 10
 
 Chiave di finanziamento
 
 La ripartizione dei costi tra la Confederazione e i Cantoni si conforma ai principi
-della legge federale del 20 dicembre 19577 sulle ferrovie.
+della legge federale del 20 dicembre 19578 sulle ferrovie.
 Art. 11
 
 Traffico regionale e offerte di trasporto oggetto di un’ordinazione
 
-1 Nel caso di modifiche o di acquisti di veicoli del traffico regionale, gli aiuti finan-
+1 In caso di trasformazione o di acquisto di veicoli del traffico regionale viaggiatori,
 
-ziari della Confederazione e dei Cantoni sono ripartiti in base alla chiave di ripartizione di cui all’articolo 3 capoverso 4 dell’ordinanza del 18 dicembre 19958 sulle
-quote cantonali di partecipazione alle indennità e agli aiuti finanziari destinati al
-traffico regionale.
+gli aiuti finanziari della Confederazione e dei Cantoni sono concessi in base alla
+chiave di ripartizione per le indennità di cui all’articolo 29b capoverso 2 dell’ordinanza dell’11 novembre 20099 sulle indennità per il traffico regionale viaggiatori.10
 2 Di regola, gli aiuti finanziari sono concessi solo per le offerte di trasporto oggetto
 
 di un’ordinazione da parte esclusiva della Confederazione o di questa insieme ai
 Cantoni. L’Ufficio federale stabilisce le eccezioni d’intesa con l’Amministrazione
 federale delle finanze.
 
-Sezione 2: Realizzazione a tappe e rete primaria
-Art. 12
-
-Realizzazione a tappe
-
-1 Nei primi dieci anni dopo l’entrata in vigore della LDis sono concessi aiuti finan-
-
-ziari solo per le misure volte a realizzare la rete primaria (art. 13–16).
-2 Le lacune esistenti nella rete di trasporto pubblico dovrebbero essere colmate nella
-
-seconda metà del termine di 20 anni per l’adeguamento dei trasporti pubblici conformemente all’articolo 22 capoverso 1 LDis.
-
-6
 7
 8
+9
+10
 
 4
 
-RS 742.221
+[RU 1996 458, 1999 1425. RU 2011 351 art. 22]. Vedi ora l’O del 18 gennaio 2011
+(RS 742.221).
 RS 742.101
-RS 742.101.2
+RS 745.16
+Nuovo testo giusta il n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 3781).
 
-Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
-
-Art. 13
-
-151.34
-
-Rete primaria
-
-Nella rete primaria rientrano offerte con:
-a.
-
-linee i cui treni sono scortati su tutte le corse;
-
-b.
-
-linee i cui treni non sono scortati, per quanto adempiano le condizioni
-dell’articolo 15;
-
-c.
-
-linee di autobus, tram, navigazione, teleferiche e funicolari del traffico
-regionale, per quanto adempiano le condizioni dell’articolo 16.
-
-Art. 14
-
-Offerte di trasporto con personale di scorta
-
-Il trasporto di viaggiatori su sedia a rotelle nei treni scortati su tutte le corse può
-essere subordinato a un preavviso di un’ora al massimo.
-Art. 15
-
-Offerte di trasporto senza personale di scorta
-
-1 I disabili devono avere accesso ai veicoli dei treni non scortati per lo meno in tutte
-
-le fermate che:
-a.
-
-offrono importanti coincidenze con altri mezzi di trasporto pubblici;
-
-b.
-
-registrano una frequenza di viaggiatori tale da far presupporre un utilizzo
-regolare da parte dei disabili; oppure
-
-c.
-
-soddisfano altre esigenze comprovate.
-
-2 Le deroghe a questi requisiti sono autorizzate per motivi aziendali o economici se
-
-esiste un’offerta di trasporto che prevede un percorso alternativo accettabile o se
-condizioni di spazio difficoltose non consentono di adeguare una fermata in modo
-conforme alle esigenze dei disabili.
-3 Nel caso di intervalli cadenzati di 30 minuti e oltre, ogni corsa dev’essere accessi-
-
-bile ai viaggiatori disabili. In caso di intervalli più brevi, una corsa su due dev’essere
-accessibile ai disabili. Si dovrebbero garantire coincidenze con le reti prioritarie dei
-trasporti pubblici.
-4 Non è lecito subordinare il trasporto a preavviso, se questo obbligo non si applica
-
-anche agli altri viaggiatori.
-Art. 16
-
-Offerte di trasporto con autobus, tram, battelli, teleferiche
-e funicolari del traffico regionale
-
-1 Ai disabili va di regola garantito l’accesso agli autobus, ai tram, ai battelli, alle
-teleferiche e alle funicolari del traffico regionale.
-2 Nel caso di intervalli cadenzati di 30 minuti e oltre, ogni corsa dev’essere accessi-
-
-bile ai viaggiatori disabili. In caso di intervalli più brevi, una corsa su due dev’essere
-accessibile ai disabili.
-
-5
+Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili. O
 
 151.34
 
-Diritti fondamentali
-
-3 Per motivi aziendali o economici è possibile rinunciare a un adeguamento confor-
-
-me alle esigenze dei disabili nel caso di:
-a.
-
-fermate che presentano condizioni di spazio difficoltose;
-
-b.
-
-fermate poco frequentate se un bisogno non è comprovato;
-
-c.
-
-un’offerta di trasporto che prevede un percorso alternativo accettabile;
-
-d.
-
-fermate che si trovano a distanza accettabile da una fermata della stessa linea
-accessibile ai disabili.
-
-4 Non è lecito subordinare il trasporto a preavviso, se questo obbligo non si applica
-
-anche agli altri viaggiatori.
+Sezione 2: …
+Art. 12 a 1611
 
 Sezione 3: Procedura
-Art. 17
+Art. 1712
 
 Programmi d’attuazione
 
 1 Gli aiuti finanziari sono concessi unicamente se le imprese dei trasporti pubblici
 
 presentano all’Ufficio federale un programma d’attuazione nel quale indicano in che
-modo intendono adempiere i requisiti tecnici entro il termine d’adeguamento accordato. I tratti della rete primaria rilevanti per l’impresa devono essere integrati nel
-programma d’attuazione.
+modo intendono adempiere i requisiti tecnici entro il termine d’adeguamento accordato.
 2 Il programma d’attuazione indica quali fra le misure per adeguare l’offerta alle
 
 esigenze dei disabili:
@@ -398,20 +305,12 @@ l’impresa dovrebbe adottare nel quadro del consueto programma d’investimento
 
 c.
 
-l’impresa adotterà al di fuori del consueto programma d’investimento nei
-primi dieci anni dopo l’entrata in vigore della LDis in base ai punti di cui
-agli articoli 13–16;
-
-d.
-
-l’impresa adotterà al di fuori del consueto programma d’investimento nei
-dieci anni successivi compresi nel termine di 20 anni per l’adeguamento dei
-trasporti pubblici secondo l’articolo 22 capoverso 1 LDis.
+l’impresa adotterà al di fuori del consueto programma d’investimento entro
+la scadenza del termine d’adeguamento di cui all’articolo 22 capoverso 1
+LDis.
 
 3 Il programma indica inoltre i costi derivanti da tali misure.
-4 Il programma d’attuazione dev’essere sottoposto all’Ufficio federale entro nove
 
-mesi dall’entrata in vigore della presente ordinanza. In casi motivati l’Ufficio federale può autorizzare proroghe.
 Art. 18
 
 Progetto d’attuazione
@@ -422,13 +321,7 @@ zione sulla base dei programmi d’attuazione (art. 23 cpv. 3 LDis).
 2 Le imprese dei trasporti pubblici possono chiedere aiuti finanziari per misure che
 
 costituiscono una parte essenziale del progetto d’attuazione.
-6
-
-Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili
-
 Art. 19
-
-151.34
 
 Domanda
 
@@ -436,6 +329,9 @@ Domanda
 
 plare.
 2 La domanda include:
+
+11
+12
 
 a.
 
@@ -447,7 +343,16 @@ b.
 nel caso di trasformazione o di acquisto anticipato di veicoli, la consueta
 documentazione relativa all’offerta;
 
+Abrogati dal n. I dell’O del 25 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3781).
+Nuovo testo giusta il n. I dell’O del 25 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 3781).
+
+5
+
+151.34
 c.
+
+Uguaglianza giuridica
 
 una lista delle norme applicabili ai progetti secondo le pertinenti disposizioni
 d’esecuzione, che indichi in che misura le norme sono rispettate.
@@ -499,12 +404,7 @@ prevista o considerata opportuna dal punto di vista economico.
 2 Possono essere accordati contributi a fondo perso per l’adeguamento di veicoli.
 3 L’Ufficio federale stabilisce nei singoli casi la modalità di concessione dei fondi.
 
-7
-
-151.34
 Art. 23
-
-Diritti fondamentali
 
 Assegnazione
 
@@ -515,7 +415,14 @@ crediti disponibili.
 2 L’Ufficio federale tiene un riepilogo dei contributi e dei mutui assegnati. Il riepilo-
 
 go indica il totale degli impegni assunti in base alle relative decisioni di finanziamento della Confederazione e dei Cantoni.
+
+6
+
+Concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili. O
+
 Art. 24
+
+151.34
 
 Versamento e restituzione
 
@@ -524,7 +431,7 @@ Versamento e restituzione
 i limiti dei fondi disponibili.
 2 Per il resto, il versamento e la restituzione degli aiuti finanziari della Confedera-
 
-zione sono retti dalle disposizioni della legge del 5 ottobre 19909 sui sussidi.
+zione sono retti dalle disposizioni della legge del 5 ottobre 199013 sui sussidi.
 Art. 25
 
 Condizioni e oneri
@@ -538,8 +445,14 @@ Capitolo 4: Entrata in vigore
 Art. 26
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-9
+13
+
+RS 616.1
+
+7
+
+151.34
 
 8
 
-RS 616.1
+Uguaglianza giuridica

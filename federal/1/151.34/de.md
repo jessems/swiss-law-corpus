@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Verordnung vom 12. November 2003 über die behindertengerechte Gestaltung des öffentlichen Verkehrs (VböV)"
 short: "VböV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20100701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des öffentlichen Verkehrs
 151.34
 
 (VböV)
-vom 12. November 2003 (Stand am 1. Juli 2010)
+vom 12. November 2003 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 23 des Behindertengleichstellungsgesetzes
@@ -58,9 +58,9 @@ b.
 
 von allen beanspruchbare Dienstleistungen der Unternehmen des öffentlichen Verkehrs (Art. 3 Bst. e BehiG).
 
-2 Unternehmen des öffentlichen Verkehrs sind die Schweizerischen Bundesbahnen
+2 Unternehmen des öffentlichen Verkehrs sind die konzessionierten Transportunter-
 
-(SBB) sowie die weiteren konzessionierten Unternehmen.
+nehmen.2
 3 Zu den Einrichtungen, Fahrzeugen und Dienstleistungen des öffentlichen Verkehrs
 
 gehören insbesondere:
@@ -68,19 +68,21 @@ a.
 
 die Zugänge zu den Bauten und Anlagen;
 
-b.
-
-die Orte, an denen ein Fahrzeug des öffentlichen Verkehrs Fahrgäste einoder aussteigen lässt (Haltepunkte);
-
 AS 2003 4515
 1
 SR 151.3
+2
+Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3781).
 
 1
 
 151.34
+b.
 
-Grundrechte
+Rechtsgleichheit
+
+die Orte, an denen ein Fahrzeug des öffentlichen Verkehrs Fahrgäste einoder aussteigen lässt (Haltepunkte);
 
 c.
 
@@ -103,7 +105,7 @@ Reisenden genutzt werden;
 g.
 
 Nebenbetriebe gemäss Artikel 39 Absatz 1 des Eisenbahngesetzes vom
-20. Dezember 19572;
+20. Dezember 19573;
 
 h.
 
@@ -145,26 +147,36 @@ zugänglich sein.
 3 Rollstuhlzugängliche Kurse und Haltepunkte sollen nach Möglichkeit in den Netz-
 
 und Fahrplänen zweckmässig verzeichnet sein.
-Art. 5
 
-Zugang mit Hilfsmitteln
-
-1 Der Zugang zu Einrichtungen und Fahrzeugen des öffentlichen Verkehrs muss für
-
-Hand- und Elektro-Rollstühle mit einer Länge von bis zu 120 cm, einer Breite von
-
-2
+3
 
 2
 
 SR 742.101
 
-Behindertengerechte Gestaltung des öffentlichen Verkehrs
+Behindertengerechte Gestaltung des öffentlichen Verkehrs. V
+
+Art. 5
 
 151.34
 
-bis zu 70 cm und einem Gesamtgewicht von bis zu 300 kg sowie für Rollatoren
-gewährleistet sein.3
+Zugang mit Hilfsmitteln
+
+1 Der Zugang zu Einrichtungen und Fahrzeugen des öffentlichen Verkehrs muss
+
+gewährleistet sein:
+a.
+
+für Hand- und Elektro-Rollstühle mit einem Gesamtgewicht von bis zu
+300 kg:
+1. mit einer Länge von bis zu 1200 mm zuzüglich 50 mm für die Füsse,
+2. mit einer Breite von bis zu 700 mm zuzüglich 50 mm an jeder Seite für
+die Hände bei Fortbewegung;
+
+b.
+
+für Rollatoren.4
+
 2 Die Benützung der öffentlichen Verkehrsmittel soll in der Regel auch für Rollstüh-
 
 le mit kuppelbaren elektrischen Antriebsgeräten, für Behinderten-Elektroscooter und
@@ -184,7 +196,7 @@ denen Behinderte beim Aufenthalt in den Einrichtungen und Fahrzeugen in besonder
 2 Möblierungselemente und Türen an Haltepunkten müssen leicht erkennbar sein.
 
 Witterungsunterstände und Warteräume sind für Behinderte leicht zugänglich und
-erkennbar auszugestalten.4
+erkennbar auszugestalten.5
 Art. 7
 
 Bedienungselemente und Toiletten
@@ -196,20 +208,19 @@ Bedienungselemente sollen standardisiert sein.
 2 Toiletten müssen so gestaltet sein, dass sie von altersbedingt eingeschränkten und
 
 von sehbehinderten Personen benützt werden können. Sie müssen in ausreichender
-Anzahl rollstuhlgängig sein.5
+Anzahl rollstuhlgängig sein.6
 Art. 8
 
 Ausführungsbestimmungen
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation erlässt Bestimmungen über die technischen Anforderungen an die Gestaltung der
 Bahnhöfe, der Haltestellen, der Flugplätze, der Kommunkationssysteme, der Billettausgabe sowie der Fahrzeuge.
-
-3
 4
 5
+6
 
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
-(AS 2009 5931).
+Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3781).
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
 (AS 2009 5931).
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
@@ -219,7 +230,7 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Juli 2010
 
 151.34
 
-Grundrechte
+Rechtsgleichheit
 
 3. Kapitel: Finanzhilfen
 1. Abschnitt: Finanzierungsgrundsätze
@@ -241,167 +252,59 @@ nung gewährt (Art. 23 BehiG).
 werden, der aus betriebswirtschaftlicher Sicht sinnvoll wäre. Das Bundesamt für
 Verkehr (Bundesamt) entscheidet über die Vorzeitigkeit einer Massnahme. Dabei
 berücksichtigt es die Abschreibungssätze nach Artikel 11 der Verordnung des
-UVEK vom 18. Dezember 19956 über das Rechnungswesen der konzessionierten
+UVEK vom 18. Dezember 19957 über das Rechnungswesen der konzessionierten
 Unternehmen.
 Art. 10
 
 Finanzierungsschlüssel
 
 Die finanzielle Aufteilung zwischen Bund und Kantonen richtet sich nach den
-Grundsätzen des Eisenbahngesetzes vom 20. Dezember 19577.
+Grundsätzen des Eisenbahngesetzes vom 20. Dezember 19578.
 Art. 11
 
 Regionalverkehr und bestellte Angebote
 
-1 Werden Fahrzeuge des Regionalverkehrs umgerüstet oder neu beschafft, so richten
+1 Werden
 
-sich die Finanzhilfen des Bundes und der Kantone nach dem Verteilschlüssel für die
-Abgeltungen gemäss Artikel 3 Absatz 4 der Verordnung vom 18. Dezember 19958
-über die Anteile der Kantone an die Abgeltungen und Finanzhilfen im Regionalverkehr.
+Fahrzeuge des regionalen Personenverkehrs umgerüstet oder neu beschafft, so richten sich die Finanzhilfen des Bundes und der Kantone nach dem
+Verteilschlüssel für die Abgeltungen gemäss Artikel 29b Absatz 2 der Verordnung
+vom 11. November 20099 über die Abgeltung des regionalen Personenverkehrs.10
+
 2 Finanzhilfen werden in der Regel nur für vom Bund allein oder gemeinsam mit
 
 Kantonen bestellte Verkehrsangebote gewährt. Über Ausnahmen entscheidet das
 Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
 
-2. Abschnitt: Etappierung und Grobnetz
-Art. 12
-
-Etappierung
-
-1 Finanzhilfen werden in den ersten 10 Jahren nach Inkrafttreten des BehiG nur für
-
-Massnahmen zur Realisierung des Grobnetzes (Art. 13–16) gewährt.
-
-6
 7
 8
+9
+10
 
 4
 
-SR 742.221
+[AS 1996 458, 1999 1425. AS 2011 351 Art. 22]. Siehe heute: die V vom 18. Jan. 2011
+(SR 742.221).
 SR 742.101
-SR 742.101.2
+SR 745.16
+Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3781).
 
-Behindertengerechte Gestaltung des öffentlichen Verkehrs
-
-151.34
-
-2 In
-
-den zweiten zehn Jahren der 20-jährigen Anpassungsfrist nach Artikel 22
-Absatz 1 BehiG sollen die bestehenden Lücken in den Transportketten geschlossen
-werden.
-Art. 13
-
-Grobnetz
-
-Zum Grobnetz gehören Angebote mit:
-a.
-
-Linien, deren Züge auf allen Kursen durch Zugpersonal begleitet sind;
-
-b.
-
-Linien mit unbegleiteten Zügen, soweit die Voraussetzungen nach Artikel 15
-erfüllt sind;
-
-c.
-
-Bus-, Tram-, Schifffahrts- und Seilbahnlinien des Regionalverkehrs, soweit
-die Voraussetzungen nach Artikel 16 erfüllt sind.
-
-Art. 14
-
-Angebote mit begleiteten Zügen
-
-Die Beförderung von Personen im Rollstuhl in Zügen, welche auf allen Kursen
-durch Zugpersonal begleitet sind, kann von einer Voranmeldung bis zu einer Stunde
-abhängig gemacht werden.
-Art. 15
-
-Angebote mit unbegleiteten Zügen
-
-1 Der Zugang zu den Fahrzeugen unbegleiteter Züge muss für Behinderte wenigs-
-
-tens gewährleistet sein an allen Haltepunkten mit:
-a.
-
-wichtigen Umsteigemöglichkeiten auf andere öffentliche Verkehrsmittel;
-
-b.
-
-Fahrgast-Frequenzzahlen, welche auf eine regelmässige Benützung durch
-behinderte Reisende schliessen lassen; oder
-
-c.
-
-anderem nachgewiesenem Bedürfnis.
-
-2 Abweichungen von diesen Anforderungen sind aus betrieblichen oder wirtschaft-
-
-lichen Gründen zulässig, wenn ein Angebot besteht, das einen zumutbaren Umweg
-bedingt, oder wenn schwierige räumliche Verhältnisse eine behindertengerechte
-Anpassung eines Haltepunktes nicht erlauben.
-3 Bei Taktintervallen von 30 Minuten und mehr muss jeder Kurs für Behinderte
-
-zugänglich sein. Bei kürzeren Taktintervallen muss jeder zweite Kurs zugänglich
-sein. Anschlüsse an übergeordnete Netze des öffentlichen Verkehrs sollen gewährleistet sein.
-4 Die Beförderung darf nicht von einer Voranmeldung abhängig gemacht werden,
-
-wenn diese Pflicht nicht auch für die übrigen Reisenden gilt.
-Art. 16
-
-Bus-, Tram-, Schifffahrts- und Seilbahnangebote
-des Regionalverkehrs
-
-1 Die Benützung von Bussen, Trams, Schiffen und Seilbahnen des Regionalverkehrs
-
-muss für Behinderte grundsätzlich gewährleistet sein.
-
-5
+Behindertengerechte Gestaltung des öffentlichen Verkehrs. V
 
 151.34
 
-Grundrechte
-
-2 Bei Taktintervallen von 30 Minuten und mehr muss jeder Kurs für Behinderte
-
-zugänglich sein. Bei kürzeren Taktintervallen muss jeder zweite Kurs zugänglich
-sein.
-3 Auf eine behindertengerechte Anpassung kann aus betrieblichen oder wirtschaft-
-
-lichen Gründen verzichtet werden bei:
-a.
-
-Haltepunkten mit schwierigen räumlichen Verhältnissen;
-
-b.
-
-schwach frequentierten Haltepunkten ohne ausgewiesenen Bedarf;
-
-c.
-
-einem Angebot mit zumutbarem Umweg;
-
-d.
-
-Haltepunkten, die sich in zumutbarer Entfernung eines behindertengerechten
-Haltepunktes der gleichen Linie befinden.
-
-4 Die Beförderung darf nicht von einer Voranmeldung abhängig gemacht werden,
-
-wenn diese Pflicht nicht auch für die übrigen Reisenden gilt.
+2. Abschnitt: …
+Art. 12–1611
 
 3. Abschnitt: Verfahren
-Art. 17
+Art. 1712
 
 Umsetzungsprogramme
 
 1 Finanzhilfen werden nur gewährt, wenn die Unternehmen des öffentlichen Ver-
 
 kehrs dem Bundesamt ein Umsetzungsprogramm einreichen, in welchem sie aufzeigen, wie die technischen Anforderungen innerhalb der gewährten Anpassungsfrist
-erfüllt werden. Die für die Unternehmen relevanten Teile des Grobnetzes müssen
-Bestandteil des Umsetzungsprogramms sein.
+erfüllt werden.
 2 Das Umsetzungsprogramm muss darlegen, welche Massnahmen für ein behinder-
 
 tengerechtes Angebot:
@@ -415,28 +318,11 @@ im Rahmen des für die Unternehmen üblichen Investitionsrhythmus getroffen werd
 
 c.
 
-ausserhalb des üblichen Investitionsrhythmus in den ersten 10 Jahren nach
-Inkrafttreten des BehiG auf Grund der Punkte nach den Artikeln 13–16
-getroffen werden;
-
-d.
-
-ausserhalb des üblichen Investitionsrhythmus in den zweiten 10 Jahren der
-20-jährigen Anpassungsfrist nach Artikel 22 Absatz 1 BehiG getroffen werden.
+ausserhalb des üblichen Investitionsrhythmus bis zum Ende der Anpassungsfrist nach Artikel 22 Absatz 1 BehiG getroffen werden.
 
 3 Es muss zudem die Kostenfolgen dieser Massnahmen aufzeigen.
-4 Das Umsetzungsprogramm muss dem Bundesamt spätestens neun Monate nach
-
-Inkrafttreten dieser Verordnung eingereicht werden. In begründeten Fällen kann das
-Bundesamt diese Frist verlängern.
-
-6
-
-Behindertengerechte Gestaltung des öffentlichen Verkehrs
 
 Art. 18
-
-151.34
 
 Umsetzungskonzept
 
@@ -453,6 +339,9 @@ Gesuch
 1 Der Gesuchsteller reicht das Beitragsgesuch dem Bundesamt im Doppel ein.
 2 Das Gesuch muss enthalten:
 
+11
+12
+
 a.
 
 bei der vorzeitigen Anpassung von öffentlich zugänglichen Einrichtungen
@@ -462,7 +351,17 @@ b.
 
 bei vorzeitiger Umrüstung oder Neuanschaffung von Fahrzeugen die üblichen Offertunterlagen;
 
+Aufgehoben durch Ziff. I der V vom 25. Sept. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3781).
+Fassung gemäss Ziff. I der V vom 25. Sept. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 3781).
+
+5
+
+151.34
 c.
+
+Rechtsgleichheit
 
 eine Auflistung der auf die Projekte anwendbaren Normen gemäss den entsprechenden Ausführungsbestimmungen mit der Angabe, inwiefern diese
 Normen erfüllt werden.
@@ -505,12 +404,7 @@ Fahrzeugen.
 
 3 Das Bundesamt bestimmt im Einzelfall die anrechenbaren Kosten.
 
-7
-
-151.34
 Art. 22
-
-Grundrechte
 
 A-fonds-perdu-Beiträge und Darlehen
 
@@ -524,14 +418,19 @@ Zeitpunkt keine zusätzliche Belastung in Form höherer Abschreibungsaufwendunge
 3 Das Bundesamt bestimmt im Einzelfall die Art der Mittelgewährung.
 
 Art. 23
+1 Das
 
 Zusicherungen
-
-1 Das
 
 Bundesamt prüft die Beitragsgesuche anhand einheitlicher Kriterien. Bei
 einem positiven Ergebnis kann es Finanzhilfen im Rahmen der verfügbaren Kredite
 zusichern.
+
+6
+
+Behindertengerechte Gestaltung des öffentlichen Verkehrs. V
+
+151.34
 
 2 Das Bundesamt führt eine Übersicht über die zugesicherten Beiträge und Darlehen.
 
@@ -546,7 +445,7 @@ Rahmen der verfügbaren Mittel.
 2 Im
 
 Übrigen richten sich Auszahlung und Rückforderung der Finanzhilfen des
-Bundes nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 19909.
+Bundes nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 199013.
 
 Art. 25
 
@@ -561,8 +460,14 @@ gungen festlegen.
 Art. 26
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-9
+13
+
+SR 616.1
+
+7
+
+151.34
 
 8
 
-SR 616.1
+Rechtsgleichheit

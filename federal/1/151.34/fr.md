@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/669"
 title: "Ordonnance du 12 novembre 2003 sur les aménagements visant à assurer l'accès des personnes handicapées aux transports publics (OTHand)"
 short: "OThand"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20100701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/669/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-669-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des personnes handicapées aux transports publics
 151.34
 
 (OTHand)
-du 12 novembre 2003 (Etat le 1er juillet 2010)
+du 12 novembre 2003 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 23 de la loi du 13 décembre 2002 sur l’égalité pour les handicapés
@@ -61,7 +61,9 @@ b.
 
 à toutes les prestations accessibles au public qui sont offertes par les entreprises de transports publics (art. 3, let. e, LHand).
 
-2 Les entreprises de transports publics sont constituées par les Chemins de fer fédéraux (CFF) et par les autres entreprises concessionnaires (art. 3, let. e, LHand).
+2 Les entreprises de transports publics sont constituées par les entreprises de trans-
+
+port concessionnaires.2
 3 Font notamment partie des équipements, des véhicules et des prestations de service
 
 des transports publics:
@@ -69,20 +71,22 @@ a.
 
 l’accès aux constructions et aux installations;
 
-b.
-
-les lieux où un véhicule des transports publics embarque ou débarque des
-passagers (arrêts);
-
 RO 2003 4515
 1
 RS 151.3
+2
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3781).
 
 1
 
 151.34
+b.
 
-Droits fondamentaux
+Egalité
+
+les lieux où un véhicule des transports publics embarque ou débarque des
+passagers (arrêts);
 
 c.
 
@@ -106,7 +110,7 @@ principalement par des voyageurs;
 g.
 
 les services accessoires au sens de l’art. 39, al. 1, de la loi fédérale du
-20 décembre 1957 sur les chemins de fer2;
+20 décembre 1957 sur les chemins de fer3;
 
 h.
 
@@ -150,14 +154,14 @@ l’espace réservé aux passagers.
 possible, être indiqués de manière appropriée dans les documents concernant le
 réseau et dans les horaires.
 
-2
+3
 
 2
 
 RS 742.101
 
-Aménagements visant à assurer l'accès des personnes handicapées
-aux transports publics
+Aménagements visant à assurer l’accès des personnes handicapées
+aux transports publics. O
 
 Art. 5
 
@@ -165,11 +169,21 @@ Art. 5
 
 Accès à l’aide de moyens auxiliaires
 
-1 L’accès aux équipements et aux véhicules des transports publics doit être garanti
+1 L’accès aux équipements et aux véhicules des transports publics doit être garanti:
 
-pour les chaises roulantes à propulsion manuelle ou électrique d’une longueur de
-120 cm au maximum, d’une largeur de 70 cm au maximum et d’un poids global de
-300 kg au maximum, ainsi que pour les déambulateurs.3
+a.
+
+pour les chaises roulantes à propulsion manuelle ou électrique d’un poids
+global de 300 kg au plus:
+1. dont la longueur atteint 1200 mm au maximum plus 50 mm pour les
+pieds,
+2. dont la largeur atteint 700 mm au maximum plus 50 mm de chaque côté
+pour les mains lorsque la chaise est en mouvement;
+
+b.
+
+pour les déambulateurs.4
+
 2 En règle générale, les moyens de transports publics doivent aussi être accessibles
 
 aux voyageurs qui utilisent des chaises roulantes avec moteur électrique débrayable,
@@ -187,7 +201,7 @@ tation auxquels sont particulièrement exposées les personnes handicapées lors
 2 Les éléments du mobilier et les portes des arrêts doivent être facilement reconnais-
 
 sables. Les abris et les salles d’attente doivent être aménagés de manière à être
-facilement reconnaissables et accessibles aux personnes handicapées. 4
+facilement reconnaissables et accessibles aux personnes handicapées. 5
 Art. 7
 
 Eléments de commande et toilettes
@@ -199,31 +213,32 @@ accessibles aux personnes handicapées. Ils doivent être standardisés.
 2 Les toilettes doivent être aménagées de manière à être utilisables par les personnes
 
 limitées dans leur mobilité du fait de l’âge et par les personnes malvoyantes. Elles
-doivent être accessibles, en nombre suffisant, aux personnes en chaise roulante. 5
+doivent être accessibles, en nombre suffisant, aux personnes en chaise roulante.6
 Art. 8
 
 Dispositions d’exécution
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication édicte des dispositions sur les exigences techniques imposées pour
-l’aménagement des gares, des arrêts, des aérodromes, des systèmes de communication, des systèmes d’émission de billets et des véhicules.
 
-3
 4
 5
+6
 
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3781).
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
 (RO 2009 5931).
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
-(RO 2009 5931).
-Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l'O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
 (RO 2009 5931).
 
 3
 
 151.34
 
-Droits fondamentaux
+Egalité
+
+l’aménagement des gares, des arrêts, des aérodromes, des systèmes de communication, des systèmes d’émission de billets et des véhicules.
 
 Chapitre 3
 Section 1
@@ -250,179 +265,66 @@ l’entrée en vigueur de la présente ordonnance (art. 23 LHand).
 sont prises avant la date jugée judicieuse du point de vue de l’économie d’entreprise.
 L’Office fédéral des transports (office) décide du caractère anticipé des mesures. Ce
 faisant, il tient compte des taux d’amortissement visés à l’art. 11 de l’ordonnance du
-DETEC du 18 décembre 1995 concernant la comptabilité des entreprises concessionnaires6.
+DETEC du 18 décembre 1995 concernant la comptabilité des entreprises concessionnaires7.
 Art. 10
 
 Clé de financement
 
-La répartition financière entre la Confédération et les cantons est régie par les principes fixés dans la loi du 20 décembre 1957 sur les chemins de fer7.
+La répartition financière entre la Confédération et les cantons est régie par les principes fixés dans la loi du 20 décembre 1957 sur les chemins de fer8.
 Art. 11
 
 Trafic régional et offres commandées
 
-1 Lors de transformations ou d’acquisitions de véhicules relevant du trafic régional,
+1 Lors de transformations ou d’acquisitions de véhicules destinés au trafic régional,
 
-les aides financières de la Confédération et des cantons seront régies par la clé de
-répartition pour les indemnités visée à l’art. 3, al. 4, de l’ordonnance du 18 décembre
-1995 sur les parts cantonales dans les indemnités et les aides financières pour le trafic régional8.
+les aides financières de la Confédération et des cantons sont régies par la clef de
+répartition pour les indemnités visées à l’art. 29b, al. 2, de l’ordonnance du
+11 novembre 2009 sur l’indemnisation du trafic régional de voyageurs9.10
 2 En règle générale, les aides financières ne sont accordées que pour les offres de
 
 transport commandées par la Confédération de concert avec les cantons ou par la
 seule Confédération. L’office statue sur les exceptions après accord avec l’Administration fédérale des finances.
 
-6
 7
 8
+9
+10
 
 4
 
-RS 742.221
+[RO 1996 458, 1999 1425. RO 2011 351 art. 22]. Voir actuellement l’O du 18 janv. 2011
+(RS 742.221).
 RS 742.101
-RS 742.101.2
+RS 745.16
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3781).
 
-Aménagements visant à assurer l'accès des personnes handicapées
-aux transports publics
+Aménagements visant à assurer l’accès des personnes handicapées
+aux transports publics. O
 
 Section 2
 
-Echelonnement et réseau primaire
-
-Art. 12
-
-Echelonnement
-
 151.34
 
-1 Dans les dix premières années suivant l’entrée en vigueur de la LHand, les aides
+…
 
-financières ne sont accordées que pour les mesures de réalisation du réseau primaire
-(art. 13 à 16).
-2 Les
-
-lacunes actuelles des chaînes de transport doivent être comblées dans la
-seconde moitié du délai d’adaptation de 20 ans fixé à l’art. 22, al. 1, LHand.
-Art. 13
-
-Réseau primaire
-
-Font partie du réseau primaire:
-a.
-
-les lignes dont les trains sont accompagnés par du personnel durant toutes
-les courses;
-
-b.
-
-les lignes avec des trains non accompagnés si les conditions fixées à l’art. 15
-sont remplies;
-
-c.
-
-les lignes de bus, de trams, de navigation, de téléphériques et de funiculaires
-du trafic régional si les conditions fixées à l’art. 16 sont remplies.
-
-Art. 14
-
-Offre fournie par des trains accompagnés
-
-Une annonce préalable d’une heure au plus peut être exigée pour le transport des
-personnes en chaise roulante dans les trains dont toutes les courses sont accompagnées par du personnel.
-Art. 15
-
-Offre fournie par des trains non accompagnés
-
-1 Les personnes handicapées doivent au moins avoir accès aux véhicules des trains
-
-non accompagnés à tous les arrêts:
-a.
-
-offrant d’importantes correspondances pour d’autres moyens de transports
-publics;
-
-b.
-
-enregistrant un trafic qui laisse supposer une utilisation régulière par des personnes handicapées, ou
-
-c.
-
-présentant d’autres besoins attestés.
-
-2 Les dérogations à ces exigences sont autorisées pour des raisons économiques ou
-
-d’exploitation lorsqu’une offre est disponible moyennant un détour acceptable ou
-lorsque des conditions spatiales difficiles ne permettent pas d’adapter un arrêt en
-fonction des besoins des personnes handicapées.
-3 Lorsque les intervalles entre les trains sont de 30 minutes ou davantage, chaque
-
-course doit être accessible aux personnes handicapées. Lorsque les intervalles sont
-plus courts, il faut qu’une course sur deux soit accessible. Les correspondances avec
-les réseaux supérieurs des transports publics doivent être garanties.
-
-5
-
-151.34
-
-Droits fondamentaux
-
-4 Le transport ne doit pas être subordonné à une annonce préalable si cette obligation
-
-ne s’applique pas non plus aux autres voyageurs.
-Art. 16
-
-Offre des bus, des trams, des bateaux, des téléphériques et des
-funiculaires dans le trafic régional
-
-1 L’utilisation des bus, des trams, des bateaux, des téléphériques et des funiculaires
-
-du trafic régional doit être garantie en principe pour les personnes handicapées.
-2 Lorsque les intervalles sont de 30 minutes ou davantage, chaque course doit être
-
-accessible aux personnes handicapées. Pour les intervalles plus brefs, une course sur
-deux doit l’être.
-3 On peut, pour des raisons économiques ou d’exploitation, renoncer à une adapta-
-
-tion aux besoins des personnes handicapées en cas:
-a.
-
-d’arrêts ayant des conditions spatiales difficiles;
-
-b.
-
-d’arrêts peu fréquentés si le besoin n’est pas attesté;
-
-c.
-
-d’offre disponible moyennant un détour raisonnable;
-
-d.
-
-d’arrêts qui sont situés à une distance raisonnable par rapport à un arrêt de la
-même ligne accessible aux personnes handicapées.
-
-4 Le transport ne doit pas être subordonné à une annonce préalable si cette obligation
-
-ne s’applique pas non plus aux autres voyageurs.
+Art. 12 à 1611
 
 Section 3
 
 Procédure
 
-Art. 17
+Art. 1712
 
 Programme de réalisation
 
 1 Les aides financières ne sont accordées que si les entreprises de transports publics
 
 présentent à l’office un programme de réalisation indiquant comment les exigences
-techniques peuvent être remplies dans le délai d’adaptation accordé. Les parties du
-réseau primaire qui présentent de l’importance pour les entreprises doivent faire
-partie du programme de réalisation.
-2 Le programme de réalisation doit présenter, parmi les mesures destinées è rendre
+techniques peuvent être remplies dans le délai d’adaptation accordé.
+2 Le programme de réalisation doit présenter, parmi les mesures destinées à rendre
 
 l’offre accessible aux personnes handicapées:
-
-6
-
 a.
 
 les mesures qui sont déjà réalisées;
@@ -433,26 +335,11 @@ les mesures qui doivent être réalisées dans le cadre du rythme d’investisse
 
 c.
 
-les mesures qui, dans les dix premières années après l’entrée en vigueur de
-la LHand, seront prises, sur la base des points figurant aux art. 13 à 16, en
-dehors du rythme d’investissement usuel;
-
-d.
-
-les mesures qui, dans la seconde moitié du délai d’adaptation de 20 ans fixé
-à l’art. 22, al. 1, LHand, seront prises en dehors du rythme d’investissement
-usuel.
-
-Aménagements visant à assurer l'accès des personnes handicapées
-aux transports publics
-
-151.34
+les mesures qui seront prises avant l’écoulement du délai d’adaptation visé à
+l’art. 22, al. 1, LHand.
 
 3 Il y a lieu d’indiquer les coûts découlant de ces mesures.
-4 Le programme de réalisation doit être soumis à l’office au plus tard neuf mois
 
-après l’entrée en vigueur de la présente ordonnance. Dans des cas justifiés, l’office
-peut prolonger ce délai.
 Art. 18
 
 Projet de réalisation
@@ -470,6 +357,9 @@ Demande
 1 Le requérant présentera sa demande, en deux exemplaires, à l’office.
 2 La demande comprendra:
 
+11
+12
+
 a.
 
 en cas d’adaptation anticipée des équipements des transports publics accessibles au public, un projet assorti d’un devis;
@@ -484,6 +374,15 @@ c.
 une énumération des normes applicables aux projets selon les dispositions
 d’exécution ad hoc, avec l’indication de la mesure dans laquelle ces normes
 sont respectées.
+Abrogés par le ch. I de l’O du 25 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3781).
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3781).
+
+5
+
+151.34
+
+Egalité
 
 3 L’office peut, dans des cas particuliers, exiger des documents supplémentaires.
 
@@ -509,13 +408,6 @@ Coûts imputables
 coûts de construction, principaux et accessoires, ainsi que les dépenses de transformation des véhicules. Si les coûts globaux ou certains éléments des coûts dépassent
 le montant usuel pour des projets comparables, les coûts imputables peuvent être
 réduits en conséquence.
-
-7
-
-151.34
-
-Droits fondamentaux
-
 2 Ne sont pas imputables:
 
 a.
@@ -552,6 +444,14 @@ Allocations
 
 tères uniformes. Lorsque cet examen donne un résultat positif, il peur allouer des
 aides financières dans le cadre des crédits disponibles.
+
+6
+
+Aménagements visant à assurer l’accès des personnes handicapées
+aux transports publics. O
+
+151.34
+
 2 Il tient une liste des contributions et des prêts accordés. Celle-ci englobe le mon-
 
 tant global des engagements qui sont contractés sur la base des décisions de financement fédérales et cantonales correspondantes.
@@ -564,7 +464,7 @@ Versement et restitution
 des crédits disponibles.
 2 Pour le reste, le versement et la restitution des aides financières fédérales sont régis
 
-par les dispositions de la loi du 5 octobre 1990 sur les subventions9.
+par les dispositions de la loi du 5 octobre 1990 sur les subventions13.
 Art. 25
 
 Conditions et charges
@@ -574,28 +474,21 @@ Conditions et charges
 tions.
 2 Il veille à ce que les charges soient exécutées et les conditions remplies.
 
-9
-
-8
-
-RS 616.1
-
-Aménagements visant à assurer l'accès des personnes handicapées
-aux transports publics
-
 Chapitre 4
-
-151.34
 
 Entrée en vigueur
 
 Art. 26
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-9
+13
+
+RS 616.1
+
+7
 
 151.34
 
-10
+8
 
-Droits fondamentaux
+Egalité
