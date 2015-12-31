@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61557/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800b
 Verordnung
 zum Spitalgesetz
-vom 22. November 2011 (Stand 1. Januar 2015)
+vom 22. November 2011 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Absatz 4, 6c Absätze 2 und 3, 17 Absatz 4 und 29a Absatz 3 des
@@ -163,9 +163,7 @@ sie bei der Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des P
 Referenztarife
 Bei nicht medizinisch begründeter Inanspruchnahme eines ausserkantonalen Spitals
 oder Geburtshauses, das sich nicht auf der Spitalliste des Kantons Luzern, aber auf jener
-des Standortkantons befindet, übernehmen der Kanton und der Versicherer die Vergütung anteilsmässig höchstens nach dem Tarif, der für die betreffende Behandlung im
-Luzerner Kantonsspital (Leistungen der Akut- und Rehabilitationsmedizin) oder in der
-Luzerner Psychiatrie (Leistungen der Psychiatrie) gilt.
+des Standortkantons befindet, übernehmen der Kanton und der Versicherer die Vergütung anteilsmässig höchstens nach dem Tarif, der für die betreffende Behandlung im Luzerner Kantonsspital (Leistungen der Akut- und Rehabilitationsmedizin) oder in der Luzerner Psychiatrie (Leistungen der Psychiatrie) gilt.
 1
 
 5
@@ -217,17 +215,20 @@ Die Amtsdauer endet mit deren Ablauf, mit dem Rücktritt, der Abberufung, dem Ve
 § 15
 
 Entschädigung
-Die Mitglieder der Spitalräte erhalten eine jährliche Grundentschädigung von 5000 bis
-15 000 Franken, der Präsident oder die Präsidentin erhält eine solche von 20 000 bis
-35 000 Franken sowie eine pauschale Entschädigung für Reisespesen bis maximal 3000
-Franken. Zudem werden ein Sitzungsgeld von 500 Franken für Spitalratssitzungen und
-Sitzungen der Ausschüsse sowie eine pauschale Spesenentschädigung von maximal 150
-Franken pro Sitzung ausgerichtet.
+Die jährliche Grundentschädigung beträgt: *
+a. * für Mitglieder 8500 bis 20 000 Franken;
+b. * für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken;
+c. * für den Vizepräsidenten oder die Vizepräsidentin des Spitalrates des Luzerner
+Kantonsspitals 22 000 Franken.
+Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
 1
 
 2
 
-Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
+Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet: *
+a. * ein Sitzungsgeld von 600 Franken für Sitzungen des Spitalrates;
+b. * eine Entschädigung von 100 bis 200 Franken pro Stunde für Sitzungen der Ausschüsse oder für Zusatzleistungen;
+c. * eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als Pauschale pro Tag.
 
 Nr. 800b
 
@@ -285,18 +286,58 @@ Nr. 800b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 15 Abs. 1
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
+§ 15 Abs. 2
+§ 15 Abs. 2, a.
+§ 15 Abs. 2, b.
+§ 15 Abs. 2, c.
 
 Beschlussdatum
 22.11.2011
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2011 340
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
 
 Nr. 800b
 
@@ -305,15 +346,55 @@ Nr. 800b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 22.11.2011
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+§ 15 Abs. 1
+§ 15 Abs. 1, a.
+§ 15 Abs. 1, b.
+§ 15 Abs. 1, c.
+§ 15 Abs. 2
+§ 15 Abs. 2, a.
+§ 15 Abs. 2, b.
+§ 15 Abs. 2, c.
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2011 340
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
+G 2015 371
