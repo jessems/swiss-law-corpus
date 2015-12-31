@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/123"
 title: "Loi du 24 mars 2000 sur le personnel de la Confédération (LPers)"
 short: "LPers"
 lang: "fr"
-version: "2015-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20150409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20150409-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/123/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-123-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le personnel de la Confédération
 172.220.1
 
 (LPers)
-du 24 mars 2000 (Etat le 9 avril 2015)
+du 24 mars 2000 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,
@@ -1381,75 +1381,6 @@ d.
 les catalogues de données.
 
 Art. 27e72
-
-Dossiers de la Caisse d’épargne du personnel fédéral
-
-1 La Caisse d’épargne du personnel fédéral (CEPF) traite, sur papier et dans un
-
-système d’information, les données personnelles concernant ses clients, y compris
-les données sensibles et les profils de la personnalité, dont elle a besoin pour exécuter les tâches suivantes:
-a.
-
-encourager l’épargne de ses clients et l’activité de conseil en la matière;
-
-b.
-
-exécuter les opérations de paiement pour le compte de ses clients et l’activité
-de conseil en la matière.
-
-2 La CEPF peut traiter les données sensibles et les profils de la personnalité de ses
-
-clients qui lui ont été transmis par ces derniers ou par les autorités de poursuite
-pénale.
-3 Les collaborateurs de la CEPF et les tiers chargés de l’exploitation technique, de
-
-l’exécution des opérations de paiement et de la saisie des données ont accès au
-système d’information pour autant que l’exécution de leurs tâches l’exige. Dans le
-cadre de son activité de révision, le CDF a également accès au système
-d’information de la CEPF.
-4 La CEPF échange régulièrement des données personnelles, y compris des données
-
-sensibles et des profils de la personnalité, avec l’Office fédéral du personnel,
-d’autres employeurs des clients et PUBLICA, afin de déterminer si la personne
-concernée est autorisée à détenir un compte.
-72
-
-18
-
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-
-Personnel de la Confédération. L
-
-172.220.1
-
-5 Les collaborateurs de la CEPF peuvent, pour l’exécution de leurs tâches, trans-
-
-mettre des données personnelles, y compris des données sensibles et des profils de la
-personnalité, à leurs supérieurs directs, même si ces derniers ne sont pas employés
-au sein la CEPF.
-6 La CEPF est responsable de la protection des données et de la sécurité du système
-
-d’information.
-7 Le Conseil fédéral édicte des dispositions d’exécution concernant:
-
-a.
-
-l’organisation et l’exploitation du système d’information;
-
-b.
-
-le traitement des données, notamment leur collecte, leur conservation, leur
-communication, leur archivage et leur destruction;
-
-c.
-
-les autorisations de traiter les données;
-
-d.
-
-les catalogues de données.
-
 Art. 28
 
 Données relatives à la santé
@@ -1473,12 +1404,31 @@ des fonctions touchant à la sécurité.73
 1bis Il peut traiter ces données dans un système d’information.74
 1ter Les employés du service médical et les services d’assistance technique ont accès
 au système d’information pour autant que l’exécution de leurs tâches l’exige.75
-1quater Le Conseil fédéral édicte des dispositions d’exécution concernant les domaines suivants:
+
+72
 
 73
 74
 75
-76
+
+18
+
+Introduit par le ch. I de la LF du 14 déc. 2012 (RO 2013 1493; FF 2011 6171). Abrogé
+par le ch. 1 de l’annexe à la LF du 19 juin 2015 (Optimisation du nouveau modèle
+comptable de la Confédération), avec effet au 1er janv. 2016 (RO 2015 4009;
+FF 2014 9127).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+
+Personnel de la Confédération. L
+
+172.220.1
+
+1quater Le Conseil fédéral édicte des dispositions d’exécution concernant les domaines suivants:
 
 a.
 
@@ -1497,21 +1447,6 @@ d.
 
 les mesures de protection techniques et organisationnelles visant à empêcher
 que des tiers non autorisés ne traitent des données personnelles.76
-
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-
-19
-
-172.220.1
-
-Conseil fédéral et administration fédérale
 
 2 Il ne peut communiquer aux services intéressés des renseignements sur les conclu-
 
@@ -1563,26 +1498,27 @@ Subrogation
 
 1 L’employeur au moment où l’événement survient est subrogé, jusqu’à concurrence
 
-du montant des prestations qu’il verse, dans les droits de l’assuré ou de ses survivants à l’égard du tiers responsable de la maladie, de l’accident, de l’invalidité ou
+du montant des prestations qu’il verse, dans les droits de l’assuré ou de ses sur-
+
+76
+
+Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+
+19
+
+172.220.1
+
+Conseil fédéral et administration fédérale
+
+vivants à l’égard du tiers responsable de la maladie, de l’accident, de l’invalidité ou
 du décès de l’employé.
 2 L’employeur ne peut faire valoir de prétentions récursoires contre le conjoint ou le
 
 partenaire enregistré de l’employé, contre ses parents en ligne ascendante ou en
 ligne descendante ou contre la personne vivant en communauté avec lui que s’ils ont
 provoqué l’empêchement de travailler intentionnellement ou par suite d’une négligence grave.77
-
-77
-
-20
-
-Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-
-Personnel de la Confédération. L
-
 Art. 31
-
-172.220.1
 
 Mesures et prestations sociales
 
@@ -1615,7 +1551,10 @@ Autres mesures et prestations
 
 Les dispositions d’exécution peuvent également prévoir:
 
+77
 78
+
+20
 
 a.
 
@@ -1629,6 +1568,16 @@ c.
 
 des mesures et des prestations destinées à promouvoir les inventions ou à
 récompenser des projets d’amélioration;
+
+Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 24 mars 2006 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
+2004 6459 6513).
+
+Personnel de la Confédération. L
+
+172.220.1
 
 d.
 
@@ -1649,16 +1598,6 @@ l’aide à l’achat ou à la location de logements;
 g.
 
 l’octroi de facilités sur les produits et services fournis par la Confédération.
-
-Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 24 mars 2006 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131; FF 1999 2942, 2000 4422,
-2004 6459 6513).
-
-21
-
-172.220.1
-
-Conseil fédéral et administration fédérale
 
 Section 4b79 Prévoyance professionnelle
 Art. 32a80
@@ -1693,7 +1632,25 @@ employeur pour leur personnel.
 
 sion de la caisse les employeurs faisant partie de la Caisse de prévoyance de la
 Confédération (art. 32d, al. 2).
+
+79
+
+80
+81
+
+Introduite par l’annexe à la loi du 20 déc. 2006 relative à PUBLICA, en vigueur depuis
+le 1er mai 2007 pour l’art. 32e, al. 3 (RO 2007 2239; FF 2005 5457) et le 1er juil. 2008
+pour les autres dispositions (RO 2008 577).
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+RS 172.222.1
+
+21
+
+172.220.1
 Art. 32c
+
+Conseil fédéral et administration fédérale
 
 Affiliation à PUBLICA
 
@@ -1706,30 +1663,6 @@ de droit public. Le DFF signe les contrats pour le Conseil fédéral.83
 
 et l’approbation de l’organe paritaire. Le contrat d’affiliation de tout autre employeur que le Conseil fédéral doit de plus être approuvé par ce dernier pour avoir
 force obligatoire.
-
-79
-
-80
-81
-82
-83
-
-22
-
-Introduite par l’annexe à la loi du 20 déc. 2006 relative à PUBLICA, en vigueur depuis
-le 1er mai 2007 pour l’art. 32e, al. 3 (RO 2007 2239; FF 2005 5457) et le 1er juil. 2008
-pour les autres dispositions (RO 2008 577).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-RS 172.222.1
-RS 172.222.1
-Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le
-1er juil. 2013 (RO 2013 1493; FF 2011 6171).
-
-Personnel de la Confédération. L
-
-172.220.1
-
 4 La modification d’un contrat d’affiliation requiert l’approbation du Conseil fédéral
 
 si elle a des répercussions financières pour l’employeur, pour les employés, pour les
@@ -1763,6 +1696,23 @@ tants de l’employeur et des employés.
 
 représentation des employeurs et des employés au sein de l’organe paritaire est
 déterminée en fonction de la part de chaque employeur dans la réserve mathématique globale de la caisse de prévoyance.
+
+82
+83
+84
+
+22
+
+RS 172.222.1
+Nouvelle teneur de la phrase selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le
+1er juil. 2013 (RO 2013 1493; FF 2011 6171).
+Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+
+Personnel de la Confédération. L
+
+172.220.1
+
 3 Le Conseil fédéral règle dans une ordonnance le mode de nomination des organes
 
 paritaires des caisses de prévoyance. Il peut déléguer cette compétence à des employeurs ne faisant pas partie de la Caisse de prévoyance de la Confédération.
@@ -1779,17 +1729,6 @@ la nouvelle institution de prévoyance ou dans la nouvelle caisse de prévoyance
 2 Lorsque l’intérêt de la Confédération à la sortie ou au changement de statut de
 
 l’employeur ou de l’unité administrative l’exige, l’assurance des bénéficiaires de
-84
-
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-
-23
-
-172.220.1
-
-Conseil fédéral et administration fédérale
-
 rentes peut être maintenue auprès de PUBLICA ou de leur précédente caisse de
 prévoyance.
 3 Après sa sortie ou son changement de statut, l’employeur dont relèvent des assurés
@@ -1823,6 +1762,21 @@ vieillesse, survivants et invalidité (LPP)85 et à l’art. 331, al. 3, CO86 en
 5 Le salaire assurable comprend le salaire soumis à l’AVS et les suppléments visés à
 
 l’art. 15. Ne font pas partie du salaire assurable les indemnités versées au titre du
+85
+86
+87
+
+RS 831.40
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+
+23
+
+172.220.1
+
+Conseil fédéral et administration fédérale
+
 remboursement de frais, ni les indemnités versées pour des prestations telles que les
 heures d’appoint, les heures supplémentaires, le service de permanence, le travail de
 nuit ou le travail en équipes.
@@ -1835,23 +1789,7 @@ en tant que pourcentage du salaire soumis à l’AVS.
 7 Le gain assuré correspond au salaire annuel assurable, déduction faite du montant
 
 de coordination.
-
-85
-86
-87
-
-24
-
-RS 831.40
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-
-Personnel de la Confédération. L
-
 Art. 32h
-
-172.220.1
 
 Prélèvement des cotisations patronales
 
@@ -1891,31 +1829,27 @@ Prévoyance invalidité ou décès
 LPP89 et qu’il ne reçoit plus de salaire de son employeur du fait de la fin des rapports de travail ni de prestations d’assurance remplaçant le salaire.90
 2bis Si l’assuré n’est pas invalide au sens de l’al. 2 mais que l’examen du service
 médical compétent révèle une invalidité professionnelle, PUBLICA peut lui verser
+88
+89
+90
+
+24
+
+RS 831.10
+RS 831.40
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+
+Personnel de la Confédération. L
+
+172.220.1
+
 des prestations d’invalidité sur proposition de son employeur lorsque les mesures de
 réadaptation sont restées sans succès. L’employeur rembourse à PUBLICA la
 réserve mathématique nécessaire.91
 3 Les prestations versées en cas d’invalidité ou de décès se fondent sur l’avoir de
 
 vieillesse pouvant être accumulé jusqu’à l’âge où cesse l’obligation de cotiser selon
-
-88
-89
-90
-91
-
-RS 831.10
-RS 831.40
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-
-25
-
-172.220.1
-
-Conseil fédéral et administration fédérale
-
 la LAVS92. Les règlements de prévoyance peuvent prévoir un intérêt de projection
 relatif à cet avoir.93
 Art. 32k
@@ -1953,7 +1887,27 @@ de bénéficiaires de rentes (art. 23, al. 2, in fine, de la loi du 20 déc. 200
 PUBLICA95), pour autant que ces bénéficiaires de rentes n’aient pas été transférés
 selon l’art. 24, al. 4, de la loi du 20 décembre 2006 relative à PUBLICA, à la caisse
 de prévoyance de la Confédération.
+
+91
+92
+93
+94
+95
+
+Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+RS 831.10
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+RS 831.10
+RS 172.222.1
+
+25
+
+172.220.1
 Art. 32m96
+
+Conseil fédéral et administration fédérale
 
 Adaptation extraordinaire des rentes au renchérissement et octroi
 d’une allocation unique par l’employeur
@@ -1961,27 +1915,7 @@ d’une allocation unique par l’employeur
 1 Si les revenus de la fortune de la caisse de prévoyance ne permettent pas d’adapter
 
 les rentes au renchérissement de manière suffisante, les employeurs peuvent décider
-d’adapter les rentes de leurs anciens employés de manière adéquate, à titre extraor92
-93
-94
-95
-96
-
-26
-
-RS 831.10
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-RS 831.10
-RS 172.222.1
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
-
-Personnel de la Confédération. L
-
-172.220.1
-
-dinaire, ou de leur verser une allocation unique. Dans le cas des employeurs affiliés
+d’adapter les rentes de leurs anciens employés de manière adéquate, à titre extraordinaire, ou de leur verser une allocation unique. Dans le cas des employeurs affiliés
 à la Caisse de prévoyance de la Confédération, le Conseil fédéral fixe l’adaptation
 extraordinaire des rentes ou décide de l’octroi d’une allocation unique.
 2 La décision des employeurs visée à l’art. 1 est sans effet pour:
@@ -2037,22 +1971,26 @@ sur les questions relatives à la sécurité au travail et aux mesures d’hygi�
 visées à l’art. 6, al. 3, de la loi du 13 mars 1964 sur le travail98.
 
 3 Il mène des négociations avec les associations du personnel.
+
+96
+97
+98
+
+26
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
+RS 172.222.1
+RS 822.11
+
+Personnel de la Confédération. L
+
+172.220.1
+
 4 Les dispositions d’exécution réglementent la participation du personnel et de ses
 
 associations. Elles peuvent prévoir des organes de consultation, d’arbitrage et de
 décision dont la composition peut être paritaire.
-
-97
-98
-
-RS 172.222.1
-RS 822.11
-
-27
-
-172.220.1
-
-Conseil fédéral et administration fédérale
 
 Section 6
 
@@ -2097,8 +2035,6 @@ pas le dossier à l’instance précédente, elle est tenue:
 102
 103
 
-28
-
 a.
 
 d’allouer une indemnité au recourant s’il y a eu résiliation ordinaire en
@@ -2111,11 +2047,6 @@ d’ordonner le versement du salaire jusqu’à l’expiration du délai de cong
 ordinaire ou du contrat de travail de durée déterminée s’il y a eu résiliation
 immédiate en l’absence de justes motifs;
 
-c.
-
-de prolonger les rapports de travail jusqu’à l’expiration du délai de congé
-ordinaire si les dispositions relatives aux délais de congé n’ont pas été respectées.
-
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
 (RO 2013 1493; FF 2011 6171).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
@@ -2127,9 +2058,15 @@ Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil.
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
 (RO 2013 1493; FF 2011 6171).
 
-Personnel de la Confédération. L
+27
 
 172.220.1
+c.
+
+Conseil fédéral et administration fédérale
+
+de prolonger les rapports de travail jusqu’à l’expiration du délai de congé
+ordinaire si les dispositions relatives aux délais de congé n’ont pas été respectées.
 
 2 L’instance de recours fixe l’indemnité visée à l’al. 1, let. a, en tenant compte des
 
@@ -2180,15 +2117,14 @@ décisions prises par l’employeur.109
 peuvent faire l’objet d’un recours devant une commission de recours composée des
 présidents des tribunaux administratifs des cantons de Vaud, de Lucerne et du Tessin. En cas d’empêchement, le remplacement est régi par les règles applicables au
 tribunal administratif dans lequel le membre concerné travaille. La procédure est
-régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral110. La commission est présidée par le membre dont la langue de travail est celle dans laquelle la
-procédure se déroule.
 104
 105
 106
 107
 108
 109
-110
+
+28
 
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
 (RO 2013 1493; FF 2011 6171).
@@ -2200,14 +2136,13 @@ Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 17 juin 2005 sur le T
 vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
 (RO 2013 1493; FF 2011 6171).
-RS 173.32
 
-29
+Personnel de la Confédération. L
 
 172.220.1
 
-Conseil fédéral et administration fédérale
-
+régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral110. La commission est présidée par le membre dont la langue de travail est celle dans laquelle la
+procédure se déroule.
 3 Les décisions qui concernent un rapport de travail au sein du Tribunal pénal fédéral
 peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.
 4 Les décisions qui concernent les rapports de travail au sein du Tribunal administra-
@@ -2242,14 +2177,6 @@ dispositions d’exécution pour autant que la présente loi ne réserve pas cet
 réserve de l’approbation du Conseil fédéral.113
 4 Si le CO114 s’applique par analogie en vertu de l’art. 6, al. 2, les employeurs peuvent fixer des dispositions d’exécution dérogeant aux dispositions suivantes:
 
-111
-112
-113
-114
-115
-
-30
-
 a.
 
 dispositions non impératives du CO;
@@ -2259,21 +2186,24 @@ b.
 dispositions impératives du CO, à condition qu’elles ne s’en écartent qu’en
 faveur du personnel.115
 
+110
+111
+
+RS 173.32
 Introduit par le ch. 12 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis
 le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+112 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
 (RO 2013 1493; FF 2011 6171).
-Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+113 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
 (RO 2013 1493; FF 2011 6171).
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2013 1493; FF 2011 6171).
+114 RS 220
 
-Personnel de la Confédération. L
-
-Art. 38
+29
 
 172.220.1
+Art. 38
+
+Conseil fédéral et administration fédérale
 
 Convention collective de travail
 
@@ -2320,23 +2250,31 @@ Modification du droit en vigueur
 
 …119
 
+115
 116
+117
 
+118
+119
+
+30
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2013 1493; FF 2011 6171).
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 17 déc. 2010 sur l’organisation de
 la Poste, en vigueur depuis le 1er oct. 2012 (RO 2012 5043; FF 2009 4731).
-117 Nouvelle teneur d’une partie de la phrase selon le ch. 12 de l’annexe à la loi du
+Nouvelle teneur d’une partie de la phrase selon le ch. 12 de l’annexe à la loi du
 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197;
 FF 2001 4000).
-118 [RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
+[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
 2001 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]
-119 Les mod. peuvent être consultées au RO 2001 894.
+Les mod. peuvent être consultées au RO 2001 894.
 
-31
+Personnel de la Confédération. L
 
-172.220.1
 Art. 41
 
-Conseil fédéral et administration fédérale
+172.220.1
 
 Dispositions transitoires
 
@@ -2392,8 +2330,6 @@ hommes, les règlements de prévoyance prévoient:
 
 125
 
-32
-
 [RO 1959 1221, 1962 295 1276, 1968 133 1720, 1971 105, 1972 196, 1973 157,
 1974 7, 1976 2713, 1977 1421, 1979 1290, 1982 49 945 1111, 1984 406 743,
 1986 197 2097, 1987 974, 1988 31, 1989 30 1223 1498, 1990 105, 1991 1087 1090 1148
@@ -2409,9 +2345,11 @@ le 1er mai 2007 pour l’al. 1 (RO 2007 2239; FF 2005 5457) et le 1er juil. 2008
 autres alinéas (RO 2008 577).
 RS 172.222.1
 
-Personnel de la Confédération. L
+31
 
 172.220.1
+
+Conseil fédéral et administration fédérale
 
 a.
 
@@ -2443,20 +2381,14 @@ pour les CFF: 1er janvier 2001126
 pour l’administration fédérale, les unités administratives décentralisées, les commissions
 fédérales de recours et d’arbitrage, le Tribunal fédéral et les Services du Parlement:
 1er janvier 2002127
-Pour la Poste: 1er janvier 2002128
+pour la Poste: 1er janvier 2002128
 
 126
 127
 128
 
+32
+
 Art. 1 al. 1 de l’O du 20 déc. 2000 (RO 2001 917).
 Art. 1 al. 1 de l’O du 3 juil. 2001 (RO 2001 2197)
 Art. 1 al. 1 de l’O du 21 nov. 2001 (RO 2001 3292)
-
-33
-
-172.220.1
-
-34
-
-Conseil fédéral et administration fédérale
