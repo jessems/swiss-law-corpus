@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/54284/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le fonds d'aide aux communes (LFAC)
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
@@ -227,8 +227,18 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 janvier 2002.
 L'entrée en vigueur est immédiate.
 
+Disposition transitoire à la modification du 6 décembre 20167)
+Pour l'année 2016, le Conseil d'Etat est exceptionnellement autorisé à prélever
+du fonds d'aide aux communes un montant de 1,3 millions de francs destiné à
+diminuer la part due par les communes au titre de l'article 29, alinéa 1 de la loi
+sur les transports publics (LTP), du 1er octobre 19968).
+
 6)
+7)
+8)
 
 RLN II 283
+FO 2016 N° 51
+RSN 765.1
 
 3
