@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.11.1"
 title: "RÈGLEMENT d’application de la loi du 16 novembre 1993 sur les Hospices cantonaux"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/99216/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/99222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19410"
 format: "pdf"
 ---
 
-Adopté le 20.05.2009, entrée en vigueur le 01.06.2009 - Etat au 01.01.2012 (en vigueur)
+Adopté le 20.05.2009, entrée en vigueur le 01.06.2009 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 d’application de la loi du 16 novembre 1993 sur les Hospices cantonaux
@@ -38,7 +38,6 @@ Champ d’application
 1
 Le présent règlement fixe les dispositions d’application de la loi du 16 novembre 1993 sur les Hospices cantonaux A.
 2
-
 Il décrit l’organisation générale du Centre hospitalier universitaire vaudois (ci-après : le CHUV) et détermine les règles
 financières et de gestion qui lui sont applicables.
 
@@ -52,7 +51,6 @@ Principes d’organisation
 Le CHUV est organisé en départements, dénommés également unités de gestion, qui sont dirigés par des chefs de
 département.
 2
-
 Les départements sont eux-mêmes organisés en services dénommés également unités de base. Ces derniers sont dirigés
 par des chefs de service.
 Art. 3
@@ -61,7 +59,6 @@ Direction
 Le CHUV est dirigé par un directeur général. Ce dernier a rang de chef de service sur le plan de l’administration
 cantonale.
 2
-
 Le directeur général s’adjoint les compétences d’un comité de direction, chargé de la direction opérationnelle du CHUV.
 Ce comité est présidé par le directeur général.
 Art. 4
@@ -70,29 +67,27 @@ Compétences du directeur général
 Sous réserve des compétences du Conseil d’Etat, du chef du département et de l’Université de Lausanne, par sa faculté de
 biologie et médecine en ce qui concerne les domaines de l’enseignement et de la recherche, le directeur général a
 notamment les compétences suivantes :
-a.
-
-de décider des collaborations avec d’autres établissements sanitaires, des délégations de missions ou d’activités
-au sens de l’article 9 du présent règlement et de leur financement éventuel ;
+a. de décider des collaborations avec d’autres établissements sanitaires, des délégations de missions ou d’activités au
+sens de l’article 9 du présent règlement et de leur financement éventuel ;
 b. de signer les contrats engageant le CHUV, y compris en matière de recherche ;
 c. de fixer l’organisation des directions transversales du CHUV ;
 d. de décider du budget des unités de gestion du CHUV ;
 e. de nommer les titulaires des fonds de département et de service au sens de l’article 42, alinéa 2 du présent
 règlement ;
-f. de valider la nomination des titulaires des fonds de recherche au sens de l’article 42, alinéa 3 du présent
-règlement ;
+f. de valider la nomination des titulaires des fonds de recherche au sens de l’article 42, alinéa 3 du présent règlement ;
 g. d'avaliser la politique du personnel proposée par la direction des ressources humaines ;
 h. de décider de l’engagement du personnel du CHUV ;
 i. d'émettre les directives nécessaires au bon fonctionnement du CHUV ;
 j. de définir les besoins du CHUV en matière de locaux et d’infrastructures.
-2
-Le directeur général peut déléguer ses compétences par le biais d’une directive. Il porte cette dernière à la connaissance du
-chef du département.
 
 810.11.1
 
 R. d'applic LHC
 
+2
+
+Le directeur général peut déléguer ses compétences par le biais d’une directive. Il porte cette dernière à la connaissance du
+chef du département.
 Art. 5
 Directions transversales
 1
@@ -111,7 +106,6 @@ Collèges
 Le CHUV comprend également le collège des chefs de département, le collège des directeurs administratifs ainsi que le
 collège des directeurs des soins.
 2
-
 Ces collèges assument des tâches d’exécution, d’information et de consultation au sein du CHUV.
 
 Chapitre III
@@ -122,25 +116,17 @@ Art. 8
 Missions
 1
 Le CHUV a pour missions :
-a.
-b.
-c.
-d.
-e.
-f.
-
-d’assurer les soins somatiques, psychiatriques et de médecine et santé communautaire de pratique courante
-selon l’organisation sanitaire cantonale ;
-d’assurer les soins somatiques, psychiatriques et de santé communautaire hautement spécialisés pour
-l’ensemble du canton et pour les cantons voisins, sous réserve des conventions intercantonales ;
-d’assurer une fonction d’enseignement, de formation postgraduée et de recherche en collaboration avec
-l’Université de Lausanne, par sa faculté de biologie et de médecine ;
-d’assurer les formations post-diplômes pour le personnel infirmier ainsi que des formations continues ;
-de collaborer à la formation des autres professions de la santé aux niveaux pré- et post-gradué et des formations
+a. d’assurer les soins somatiques, psychiatriques et de médecine et santé communautaire de pratique courante selon
+l’organisation sanitaire cantonale ;
+b. d’assurer les soins somatiques, psychiatriques et de santé communautaire hautement spécialisés pour l’ensemble du
+canton et pour les cantons voisins, sous réserve des conventions intercantonales ;
+c. d’assurer une fonction d’enseignement, de formation postgraduée et de recherche en collaboration avec l’Université
+de Lausanne, par sa faculté de biologie et de médecine ;
+d. d’assurer les formations post-diplômes pour le personnel infirmier ainsi que des formations continues ;
+e. de collaborer à la formation des autres professions de la santé aux niveaux pré- et post-gradué et des formations
 continues en offrant notamment des stages pratiques ;
-de dispenser des prestations en matière de transfert de technologie, cas échéant en collaboration avec
-l’Université de Lausanne.
-
+f. de dispenser des prestations en matière de transfert de technologie, cas échéant en collaboration avec l’Université de
+Lausanne.
 Art. 9
 Délégations d’activités et conventions de collaboration
 1
@@ -148,15 +134,12 @@ Dans l’exercice des missions attribuées au CHUV, le directeur général déci
 de conventions et contrats cadres de collaboration avec d’autres établissements sanitaires de droit public ou privé, reconnus
 d’intérêt public ou non, ayant des missions semblables. Ses décisions font l’objet d’une liste.
 2
-
 Lorsqu’il s’agit d’établissements universitaires, les collaborations sont instaurées d’entente avec l’Université de Lausanne,
 par sa faculté de biologie et médecine.
 3
-
 Le directeur général peut décider du versement d’une contribution financière en lien avec les conventions et contrats
 cadres de collaboration.
 4
-
 Les décisions du directeur général impliquant une délégation de mission ou d’activité du CHUV et les conventions de
 collaboration y relatives sont soumises à l’approbation du Conseil d’Etat.
 
@@ -170,7 +153,6 @@ Attributions
 Le Conseil du CHUV est un organe d'information, de réflexion et de préavis sur les décisions d’ordre stratégique touchant
 le CHUV.
 2
-
 Il participe à l’élaboration de la politique générale du CHUV, à la définition des objectifs périodiques et des principales
 règles.
 Art. 11
@@ -183,23 +165,22 @@ c. un représentant de la Direction de l'Université de Lausanne ;
 d. le doyen de la faculté de biologie et médecine de l’Université de Lausanne ;
 e. un représentant du Service de la santé publique ;
 f. le directeur général du CHUV.
-2
-Il comporte en outre des personnalités choisies en fonction de leur intérêt pour la chose publique.
-3
-
-Le Conseil du CHUV est nommé par le chef du département pour une période de quatre ans renouvelable. Il est présidé
-par le chef du département et, en son absence, par le directeur général du CHUV.
 
 810.11.1
 
 Hôpitaux et cliniques
 
+2
+
+Il comporte en outre des personnalités choisies en fonction de leur intérêt pour la chose publique.
+Le Conseil du CHUV est nommé par le chef du département pour une période de quatre ans renouvelable. Il est présidé
+par le chef du département et, en son absence, par le directeur général du CHUV.
+3
+
 Chapitre V
-
-Directions transversales
-
 SECTION I
 
+Directions transversales
 DIRECTION DES RESSOURCES HUMAINES
 
 Art. 12
@@ -209,11 +190,9 @@ La direction des ressources humaines du CHUV est responsable de la gestion opér
 l’application de la politique définie par le Conseil d’Etat en matière de personnel pour ce qui est du personnel du CHUV.
 Elle se concerte sur les principes avec le Service du personnel de l’Etat de Vaud.
 2
-
 Elle émet les directives et instructions internes nécessaires, après les avoir soumises au Service du personnel de l'Etat de
 Vaud.
 3
-
 Elle est responsable notamment du paiement des salaires.
 
 SECTION II
@@ -226,11 +205,8 @@ Compétence de la direction des systèmes d’information
 La direction des systèmes d’information du CHUV est responsable de la planification, de l’exploitation et du
 fonctionnement des systèmes d’information propres au CHUV.
 2
-
 Elle est responsable des achats de matériel informatique et de logiciels.
-
 3
-
 Elle collabore avec l’Université de Lausanne pour les besoins informatiques relatifs aux activités liées à la recherche et à
 l’enseignement.
 
@@ -245,11 +221,9 @@ La direction des constructions, ingénierie et technique est responsable des sch
 d’aménagement et de la planification des constructions pour les immeubles – terrains et bâtiments sanitaires – mis à
 disposition par l’Etat.
 2
-
 Elle répond de l’application de la directive émise par le directeur général en matière de gestion du fonds d’entretien et de
 transformation au sens de l’article 39 du présent règlement.
 3
-
 Elle collabore avec le Service Immeubles, Patrimoine et Logistique ainsi qu'avec le Service des bâtiments et travaux de
 l’Université de Lausanne pour l’application de la politique mise en œuvre par l’Etat en matière de constructions.
 
@@ -262,7 +236,6 @@ Compétences de la direction de la logistique
 1
 La direction de la logistique est responsable de la logistique générale du CHUV.
 2
-
 Elle prévoit et assure le bon fonctionnement du CHUV, notamment dans les domaines des achats, des
 approvisionnements, des aménagements extérieurs, des communications, de l’hygiène, de l’ingénierie biomédicale, des
 locaux et parkings, de la restauration et des transports.
@@ -289,45 +262,33 @@ Système de contrôle interne
 La direction administrative et financière assure la mise en œuvre et l’amélioration continue d’un système de contrôle
 interne efficace et efficient.
 2
-
 Dans ce cadre, elle collabore avec :
-a.
-
-les directions des unités de gestion, responsables de la mise en œuvre décentralisée du système de contrôle
-interne ;
+a. les directions des unités de gestion, responsables de la mise en œuvre décentralisée du système de contrôle interne ;
 b. le service d’audit interne et l’organe d’audit externe au sens de l’article 16 LHC A.
 3
 Les responsables des unités de gestion assurent une mise à jour régulière, mais au minimum une fois par an :
+a. des directives et procédures internes régissant les autorisations, le contrôle et le suivi ;
 
 810.11.1
-a.
-b.
 
 R. d'applic LHC
 
-des directives et procédures internes régissant les autorisations, le contrôle et le suivi ;
-de la réglementation des signatures et des systèmes de visa (manuels et informatiques) en respectant la
-séparation des fonctions.
-
+b. de la réglementation des signatures et des systèmes de visa (manuels et informatiques) en respectant la séparation
+des fonctions.
 Art. 19
 Trésorerie
 1
 Les besoins de trésorerie du CHUV sont couverts par l’Etat par un compte courant destiné à assurer les besoins de
 trésorerie du CHUV.
 2
-
 Ce compte courant porte intérêts.
-
 Art. 20
 Taux d’intérêts
 1
 Le département en charge des finances Afixe :
-a.
-b.
-
-le taux d'intérêt débiteur du compte courant basé sur le taux moyen de la dette consolidée de l'Etat de Vaud ;
-le taux d'intérêt créancier du compte courant basé sur la moyenne des taux de placement à trois mois de la
-période considérée.
+a. le taux d'intérêt débiteur du compte courant basé sur le taux moyen de la dette consolidée de l'Etat de Vaud ;
+b. le taux d'intérêt créancier du compte courant basé sur la moyenne des taux de placement à trois mois de la période
+considérée.
 
 Chapitre VI
 
@@ -343,21 +304,14 @@ Art. 22
 Eléments constitutifs
 1
 Le plan stratégique de développement comprend :
-–
-–
-–
-–
-–
-
-une analyse du contexte politique, social, sanitaire et économique du CHUV ;
-une description des forces et faiblesses du CHUV, ainsi que des menaces et opportunités qui impactent son
+– une analyse du contexte politique, social, sanitaire et économique du CHUV ;
+– une description des forces et faiblesses du CHUV, ainsi que des menaces et opportunités qui impactent son
 développement ;
-les objectifs stratégiques essentiels en matière de prise en charge sanitaire, formation et recherche, ainsi que de
-santé publique ;
-les méthodes utilisées pour mesurer l’atteinte des objectifs stratégiques ;
-une description des programmes nécessaires à la mise en œuvre du plan stratégique, ainsi que de leur impact
+– les objectifs stratégiques essentiels en matière de prise en charge sanitaire, formation et recherche, ainsi que de santé
+publique ;
+– les méthodes utilisées pour mesurer l’atteinte des objectifs stratégiques ;
+– une description des programmes nécessaires à la mise en œuvre du plan stratégique, ainsi que de leur impact
 financier.
-
 Art. 23
 Procédure d’évaluation
 1
@@ -369,26 +323,17 @@ Art. 24
 Rapport intermédiaire
 1
 Le rapport intermédiaire relatif à la mise en œuvre du plan stratégique de développement comprend :
-–
-–
-–
-
-une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de leurs coûts ;
-une première évaluation des données relatives à l’atteinte des objectifs ;
-les avenants nécessaires en cas de modifications importantes dans l’environnement du CHUV.
-
+– une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de leurs coûts ;
+– une première évaluation des données relatives à l’atteinte des objectifs ;
+– les avenants nécessaires en cas de modifications importantes dans l’environnement du CHUV.
 Art. 25
 Rapport final
 1
 Le rapport final concernant la mise en œuvre du plan écoulé comprend :
-–
-–
-–
-
-une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de leurs coûts ;
-une évaluation de l’atteinte des objectifs ;
-les leçons à tirer, notamment au niveau du choix des objectifs et des mesures correctrices éventuelles pour
-améliorer l’atteinte des objectifs, de la mise en œuvre du plan stratégique de développement.
+– une évaluation des projets de mise en œuvre du plan stratégique de développement ainsi que de leurs coûts ;
+– une évaluation de l’atteinte des objectifs ;
+– les leçons à tirer, notamment au niveau du choix des objectifs et des mesures correctrices éventuelles pour améliorer
+l’atteinte des objectifs, de la mise en œuvre du plan stratégique de développement.
 
 Chapitre VII
 
@@ -410,6 +355,7 @@ participation financière de l’Etat au CHUV.
 810.11.1
 
 Hôpitaux et cliniques
+
 2
 
 Le CHUV et le département en charge de la santé, par son Service de la santé publique élaborent également l’annexe
@@ -420,16 +366,14 @@ Art. 28
 Contenu du contrat annuel de prestations et de son annexe technique
 1
 Le contrat annuel de prestations comprend :
-–
-
-le budget de charges et de revenus du CHUV, les revenus par prestation et leur évolution, le détail de la
-participation de l’Etat et son évolution par rapport à l’année précédente ;
+– le budget de charges et de revenus du CHUV, les revenus par prestation et leur évolution, le détail de la participation
+de l’Etat et son évolution par rapport à l’année précédente ;
 – le catalogue des prestations fournies par le CHUV ;
 – les indicateurs utilisés pour mesurer la quantité et la qualité des prestations fournies par le CHUV ;
-– les engagements relatifs à l'information statistique et financière nécessaire à la négociation et au contrôle du
-contrat de prestations ;
-– les autres engagements de nature administrative ou financière, communs à l’ensemble des hôpitaux ou
-spécifiques au CHUV ;
+– les engagements relatifs à l'information statistique et financière nécessaire à la négociation et au contrôle du contrat
+de prestations ;
+– les autres engagements de nature administrative ou financière, communs à l’ensemble des hôpitaux ou spécifiques
+au CHUV ;
 – les règles de budgétisation, de financement et de correction, en application de la LPFES A.
 2
 L’annexe technique au contrat annuel de prestations comprend pour sa part la fixation définitive du budget, de la quantité
@@ -445,13 +389,9 @@ Art. 30
 Contenu du rapport d’évaluation
 1
 Le rapport d’évaluation comprend :
-–
-–
-–
-
-une analyse du contexte politique, social, sanitaire et économique du CHUV ;
-une analyse du respect des engagements du CHUV tels que formulés dans le contrat annuel de prestations ;
-les recommandations éventuelles pour améliorer le respect des engagements du CHUV.
+– une analyse du contexte politique, social, sanitaire et économique du CHUV ;
+– une analyse du respect des engagements du CHUV tels que formulés dans le contrat annuel de prestations ;
+– les recommandations éventuelles pour améliorer le respect des engagements du CHUV.
 
 Chapitre VIII
 
@@ -467,19 +407,14 @@ Tenue des comptes
 1
 Le CHUV tient un compte d'exploitation et un bilan selon son propre système comptable.
 2
-
 La direction administrative et financière tient une seule comptabilité pour l'ensemble du CHUV.
-
 3
-
 En fin d'exercice, le bilan du CHUV est intégré à celui de l'Etat selon le même plan de comptes que celui de l'Etat.
-
 Art. 33
 Présentation du budget et des comptes
 1
 Le budget du CHUV figure en annexe du budget de l’Etat selon le même plan comptable que ce dernier.
 2
-
 Les comptes de résultats du CHUV approuvés par le Conseil d’Etat figurent en annexe des comptes de l’Etat. La
 présentation des comptes de résultats est identique à celle du budget.
 Art. 34
@@ -488,7 +423,6 @@ Exploitation et suivi du budget
 Le CHUV exploite son budget selon le principe de l’enveloppe budgétaire et en faisant application par analogie des règles
 définies par la LPFES Apour le financement des autres hôpitaux subventionnés.
 2
-
 Un suivi budgétaire est établi de manière trimestrielle par la direction administrative et financière à l’attention du
 directeur général. Le suivi budgétaire est transmis pour information au département en charge de la santé B.
 Art. 35
@@ -497,15 +431,10 @@ Budget des unités de gestion
 La direction administrative et financière est chargée de l'établissement du budget des unités de gestion du CHUV. Il est
 soumis à l’approbation du directeur général et transmis au département en charge de la santé A.
 2
-
 Le budget est établi par unité de base dans le cadre de l'unité de gestion.
-
 3
-
 L'unité de gestion est responsable du résultat consolidé de ses unités de base. Des directives fixent les modalités.
-
 4
-
 Le budget des unités de gestion du CHUV est transmis pour information à la Commission des Finances du Grand Conseil
 jusqu’au 15 janvier de chaque année.
 
@@ -536,7 +465,6 @@ Le Grand Conseil accorde, par la voie du budget de fonctionnement de l'Etat, les
 rénovations et transformations d'immeubles comprises entre 1 et 8 millions à charge du CHUV, selon l'article 14, alinéa 1a
 LHC A.
 2
-
 Le CHUV transmet pour information, chaque année jusqu'au 31 mars, la liste des investissements de rénovations et de
 transformations inférieurs à 8 millions décidés et effectués au cours de l'année écoulée, ainsi que les investissements prévus
 au cours des 5 prochaines années, au Conseil d'Etat, ainsi qu'aux Commissions de gestion et des finances du Grand Conseil.
@@ -553,11 +481,9 @@ Fonds d’entretien et de transformation 1
 Le CHUV alimente annuellement un fonds porté à son bilan et destiné à financer les dépenses d'entretien et de
 transformation, mentionnées à l'article 38.
 2
-
 Les dépenses réelles de chaque exercice sont portées au compte d’exploitation. Elles sont couvertes en contrepartie par un
 prélèvement équivalent sur le fonds d’entretien et de transformation.
 3
-
 Le fonds d’entretien et de transformation ne peut pas être débiteur.
 
 Chapitre X
@@ -568,9 +494,7 @@ Art. 40
 Catégories
 1
 Les fonds affectés inscrits au bilan du CHUV sont classés en deux catégories :
-a.
-
-les fonds institutionnels et de réserve des départements, nommés ci-après fonds en relation avec l’activité
+a. les fonds institutionnels et de réserve des départements, nommés ci-après fonds en relation avec l’activité
 hospitalière ;
 b. les fonds de département et/ou service et les fonds de recherche, nommés ci-après fonds affectés à la recherche.
 2
@@ -581,7 +505,6 @@ Compétences
 Les fonds en relation avec l’activité hospitalière au sens de l’article 40, alinéa 1, litt. a) sont gérés d’entente entre le
 département en charge de la santé Aet le département en charge des finances B.
 2
-
 Sous réserve des dispositions contractuelles relatives à l’utilisation de fonds de tiers, les fonds affectés à la recherche au
 sens de l’article 40, alinéa 1, litt. b) sont gérées par le directeur général en concertation avec l’Université de Lausanne, par
 le Décanat de la faculté de biologie et médecine. Une directive règle notamment les principes et la stratégie de placement
@@ -591,11 +514,9 @@ Titulaires
 1
 Les fonds institutionnels et de réserve des départements sont gérés par le directeur général.
 2
-
 Pour les fonds de département et de service, le titulaire d'office est le responsable du département, respectivement du
 service concerné, sous réserve d’une décision contraire du directeur général.
 3
-
 Les titulaires des fonds affectés à la recherche sont désignés par le chef de département concerné, sous réserve des fonds
 alloués par des tiers à des collaborateurs du CHUV en particulier. Dans tous les cas, ces désignations sont validées par le
 directeur général.
@@ -611,11 +532,8 @@ Le titulaire est responsable de la bonne gestion des fonds affectés et de l'éq
 dans les limites de leur affectation. La vérification de la gestion et de l’utilisation conforme des fonds sont du ressort de la
 direction administrative départementale dont le titulaire de fonds dépend.
 2
-
 Le directeur général fixe les détails des règles de gestion dans des directives spécifiques.
-
 3
-
 Demeurent réservées notamment les dispositions régissant la gestion des fonds de service, inscrites dans le règlement
 du 9 janvier 2008 sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins
 agréés et médecins hospitaliers du CHUV A.
@@ -624,50 +542,35 @@ Organe de surveillance
 1
 Les fonds affectés inscrits au bilan du CHUV sont supervisés par la direction administrative et financière du CHUV.
 2
-
 La conformité de l’attribution et de l’utilisation des fonds affectés inscrits au bilan du CHUV est vérifiée par l’audit
 interne et externe du CHUV.
 3
-
 Les compétences du Contrôle cantonal des finances sont réservées.
-
 Art. 45
 Alimentation
 1
 Les fonds affectés inscrits au bilan du CHUV sont alimentés:
-a.
-b.
-c.
-
-conformément aux dispositions légales et réglementaires ou selon décision du Conseil d’Etat ;
-par des donations ou contributions affectées ;
-par le bénéfice d’exploitation de fonds d’une même catégorie (fonds liés à l’activité hospitalière ou fonds
-affectés à la recherche selon l’article 40 litt. a) respectivement litt. b).
-
+a. conformément aux dispositions légales et réglementaires ou selon décision du Conseil d’Etat ;
+b. par des donations ou contributions affectées ;
+c. par le bénéfice d’exploitation de fonds d’une même catégorie (fonds liés à l’activité hospitalière ou fonds affectés à
+la recherche selon l’article 40 litt. a) respectivement litt. b).
 Art. 46
 Prélèvements
 1
 Les prélèvements sur les fonds affectés inscrits au bilan du CHUV sont effectués:
-a.
-b.
-c.
-
-conformément aux dispositions légales et réglementaires ou selon décision du Conseil d’Etat ;
-sur décision du titulaire en vertu des compétences qui lui ont été déléguées ;
-pour la couverture des pertes d’exploitation d’une même catégorie (fonds liés à l’activité hospitalière ou fonds
+a. conformément aux dispositions légales et réglementaires ou selon décision du Conseil d’Etat ;
+b. sur décision du titulaire en vertu des compétences qui lui ont été déléguées ;
+c. pour la couverture des pertes d’exploitation d’une même catégorie (fonds liés à l’activité hospitalière ou fonds
 affectés à la recherche selon l’article 40 litt. a) respectivement litt. b).
-
 Art. 47
 Garantie
 1
 Un fonds affecté inscrit au bilan du CHUV ne peut être débiteur sans un fonds de garantie.
 
 Chapitre XI
-
-Audit interne
-
 SECTION I
 
+Audit interne
 SERVICE D’AUDIT INTERNE
 
 Art. 48
@@ -678,11 +581,8 @@ autonome et indépendant. Par autonomie et indépendance, on entend l’absence 
 général ainsi que la capacité pour l’audit interne d’agir sans directive ni contrainte concernant l’élaboration, la
 programmation ou la conduite des contrôles.
 2
-
 Demeurent réservés les mandats confiés par le directeur général et le comité d’audit.
-
 3
-
 Le chef du service d’audit interne est un spécialiste de la révision. Il est nommé par le directeur général du CHUV sur
 préavis du comité d’audit.
 Art. 49
@@ -690,44 +590,33 @@ Fonctionnement
 1
 Le service d’audit interne exerce ses missions en toute autonomie et indépendance.
 2
-
 Le service d’audit interne se dote d’un règlement d’organisation interne ou d’une charte, qui est préavisé par le comité
 d’audit et soumis à l’approbation du directeur général.
 3
-
 Son fonctionnement est soumis à un audit externe au moins tous les deux ans.
-
 Art. 50
 Missions du Service d’audit interne
 1
 Le service d’audit interne fixe ses missions sur une base annuelle. Des missions ponctuelles peuvent également lui être
 confiées directement par le directeur général ou le comité d’audit.
 2
-
 Le service d’audit interne intervient notamment dans les domaines suivants:
-a.
-b.
-c.
-d.
-
-évaluation du système de contrôle interne ;
-vérification du système d’information tant médico-économique que financier ;
-contrôle de l’utilisation économique des ressources en adéquation avec les objectifs de l’institution ;
-analyse des projets et programmes afin de s’assurer de l’application des méthodologies, du suivi de l’atteinte
+a. évaluation du système de contrôle interne ;
+b. vérification du système d’information tant médico-économique que financier ;
+c. contrôle de l’utilisation économique des ressources en adéquation avec les objectifs de l’institution ;
+d. analyse des projets et programmes afin de s’assurer de l’application des méthodologies, du suivi de l’atteinte des
+objectifs et du respect des modalités en vigueur relatives au financement ;
+e. examen de l’ensemble des opérations du CHUV dans les domaines de l’organisation de l’administration des biens et
 
 810.11.1
 
 R. d'applic LHC
 
-des objectifs et du respect des modalités en vigueur relatives au financement ;
-examen de l’ensemble des opérations du CHUV dans les domaines de l’organisation de l’administration des
-biens et services et de la gestion économique et financière ;
+services et de la gestion économique et financière ;
 f. vérification auprès des entités auditées de la mise en œuvre des recommandations émises.
 3
 Dans le cadre de l’accomplissement de ses missions, il bénéficie d’un accès illimité à toutes les fonctions, documents,
 informations, et procédures du CHUV.
-e.
-
 Art. 51
 Rapports
 1
@@ -735,11 +624,9 @@ Le service d’audit interne rapporte au directeur général et au secteur audit
 qui concerne les mandats confiés par ce dernier. Il formule dans ses rapports des recommandations de correction ou
 d’amélioration du fonctionnement du domaine audité.
 2
-
 Il fournit régulièrement à l’attention du directeur général un état de situation des recommandations non traitées, et
 l’informe également des retards dans la mise en œuvre des recommandations.
 3
-
 Il établit chaque année à l’attention du comité d’audit un rapport d’activité sur les missions effectuées, sur la
 communication des rapports d’audit interne, et sur les principaux renseignements contenus dans ceux-ci.
 
@@ -757,34 +644,24 @@ Fonctionnement
 1
 Le comité d’audit décide de son organisation et de ses règles de fonctionnement.
 2
-
 Il se réunit au minimum deux fois par année. A la demande d’un de ses membres, une séance extraordinaire peut être
 tenue.
 3
-
 Il a la mission d’évaluer la capacité de fonctionnement du système de contrôle interne (SCI) et d’apprécier l’efficacité de
 l’audit externe, du service d’audit interne, ainsi que de leur coopération. Il prend en outre connaissance des faits pouvant
 avoir un impact sur le système financier du CHUV et préavise le Conseil d’Etat en la matière.
 4
-
 Dans le cadre de l’exercice de ses missions, il a notamment les compétences suivantes:
-a.
-b.
-c.
-d.
-e.
-
-il conduit la procédure de désignation de l’organe de révision externe et propose la nomination de ce dernier au
+a. il conduit la procédure de désignation de l’organe de révision externe et propose la nomination de ce dernier au
 Conseil d’Etat ;
-il s’assure de l’indépendance de l’audit externe et évalue les honoraires. Il vérifie si le mandat d’audit externe
-est compatible avec d’éventuels autres mandats confiés par la direction du CHUV ;
-il réceptionne les rapports sur les comptes annuels émis par l’organe d’audit externe et préavise sur la
-proposition de recommandation au Conseil d’Etat d’approuver les comptes du CHUV ;
-il préavise la désignation du responsable du service d’audit interne et se prononce sur le règlement ou la charte
+b. il s’assure de l’indépendance de l’audit externe et évalue les honoraires. Il vérifie si le mandat d’audit externe est
+compatible avec d’éventuels autres mandats confiés par la direction du CHUV ;
+c. il réceptionne les rapports sur les comptes annuels émis par l’organe d’audit externe et préavise sur la proposition de
+recommandation au Conseil d’Etat d’approuver les comptes du CHUV ;
+d. il préavise la désignation du responsable du service d’audit interne et se prononce sur le règlement ou la charte
 d’organisation du service d’audit interne ;
-il reçoit le programme de travail annuel du service d’audit interne et il peut confier des mandats au service
-d’audit interne, respectivement requérir la mise à disposition d’un rapport émis par le service d’audit interne.
-
+e. il reçoit le programme de travail annuel du service d’audit interne et il peut confier des mandats au service d’audit
+interne, respectivement requérir la mise à disposition d’un rapport émis par le service d’audit interne.
 Art. 54
 Rapports
 1
@@ -795,9 +672,9 @@ Chapitre XII
 Vignobles du CHUV
 
 Art. 55
-Gestion
+Gestion2
 1
-Les vignobles du CHUV (immeubles et vignes) sont gérés par l’office cantonal de la viticulture qui tient les comptes
+Les vignobles du CHUV (immeubles et vignes) sont gérés par le service en charge de la viticultureAqui tient les comptes
 séparément des comptes de l’Etat.
 
 Chapitre XIII
@@ -878,12 +755,12 @@ Le fonds de recherche de la section des sciences cliniques
 
 Les fonds de tiers.
 
+en vigueur
+Etat au 01.01.2016
+
 Tableau des modifications ( RLHC )
 
 810.11.1
-
-en vigueur
-Etat au 01.01.2012
 
 Règlement d’application de la loi du 16 novembre 1993 sur les
 Hospices cantonaux (RLHC)
@@ -899,33 +776,66 @@ ev le 01.06.2009
 (RA/FAO 02.06.2009)
 
 modif. en
+bloc le 02.05.2012
 
 (RA/FAO 11.05.2012)
 
 ev le 01.01.2012
 
 (RA/FAO 11.05.2012)
-
-bloc le 02.05.2012
 Actes liés
+
 Art.
 37
-37a
-39
 
 Alinéa(s)
 1
+
+En vigueur le
+
+37a
+39
+
+1
+
+810.11.1-02
+
+modif. en
+bloc le 16.12.2015
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+(RA/FAO 12.01.2016)
+
+ev le 01.01.2016
+
+(RA/FAO 12.01.2016)
+Actes liés
+
+Modiﬁcation résultant de l'arrêté du 16 décembre 2015 sur l'adaptation terminologique suite à la réorganisation du Service de l'agriculture
+(RSVM 172.215.1.1).
+Art.
+55
+
+Alinéa(s)
 1
 
 En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
 
-historique
-historique
 historique
 
 810.11.1
@@ -939,6 +849,7 @@ lien vers acte en vigueur
 Règlement d’application de la loi du 16 novembre 1993 sur les Hospices
 cantonaux (RLHC)
 du 20.05.2009
+
 Préambule
 Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux (RSV 810.11)
 Comm. B : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
@@ -1001,7 +912,6 @@ lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
 public (RSV 810.01)
-
 Comm. B : Actuellement Département de la santé et de l'action sociale
 
 Art. 35
@@ -1036,6 +946,12 @@ lien vers article
 Comm. A : Règlement du 09.01.2008 sur les médecins chefs de département, les médecins chefs de
 service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV (
 RSV 811.13.1)
+
+Art. 55
+
+lien vers article
+
+Comm. A : Service de l'agriculture et de la viticulture
 
 ANNEXE
 Catégories et sous-catégories de fonds
