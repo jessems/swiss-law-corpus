@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/412.106-085.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/412.106-092.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -82,7 +82,15 @@ Sind Primar- und Oberstufenschulgemeinden getrennt, trägt die Oberstufenschulge
 
 <sup>3</sup> Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das Volksschulamt kann Teilzahlungen gewähren.
 
-###### § 12[^11] c. Investitionsbeiträge
+###### § 11a[^11] c. Leistungsbezogene Kostenanteile
+
+<sup>1</sup> Das Volksschulamt kann im Einvernehmen mit der privaten Trägerschaft anstelle der Kostenanteile gemäss § 11 pauschalierte, leistungsbezogene Kostenanteile ausrichten.
+
+<sup>2</sup> Die Berechnung der Pauschale beruht auf den Normlohnkosten für die Zahl der beitragsberechtigten Stellen gemäss § 8 Abs. 3 und einem prozentualen Anteil für Sachaufwand abzüglich der Versorgertaxe gemäss § 10.
+
+<sup>3</sup> Die Leistungsvereinbarung regelt insbesondere die Anforderungen an die Auslastung der Angebote, die Leistungsabgeltung und die Folgen einer Über- oder Unterdeckung aus der Pauschalabgeltung.
+
+###### § 12[^12] d. Investitionsbeiträge
 
 <sup>1</sup> Als beitragsberechtigte Investitionen gelten Schulhausanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb notwendigen Nebengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
 
@@ -164,21 +172,21 @@ Die Beitragsberechtigung für Wohnbauten richtet sich nach der Regelung für Jug
 - b. den Bericht der externen Revisionsstelle,
 - c. die Berichterstattungsformulare, insbesondere den Betriebsabrechnungsbogen und die Bilanz gemäss Kontenrahmen für soziale Einrichtungen IVSE von CURAVIVA, das Personalformular sowie den Belegungsnachweis.
 
-§§ 20–23.[^12]
+§§ 20–23.[^13]
 
-# D. Integrierte Sonderschulung in der Verantwortung der Regelschule (ISR)[^13]
+# D. Integrierte Sonderschulung in der Verantwortung der Regelschule (ISR)[^14]
 
-###### § 20[^13] Beitragsberechtigte Kosten
+###### § 20[^14] Beitragsberechtigte Kosten
 
 Beitragsberechtigt sind die Kosten für Unterricht, Therapie und Betreuung.
 
-###### § 21[^13] Gemeindeanteil
+###### § 21[^14] Gemeindeanteil
 
 <sup>1</sup> Der Gemeindeanteil entspricht der Versorgertaxe gemäss § 10 Abs. 1.
 
 <sup>2</sup> Er wird anteilmässig für die Dauer der ISR berechnet.
 
-###### § 22[^13] Kostenanteil
+###### § 22[^14] Kostenanteil
 
 <sup>1</sup> Das Volksschulamt legt Obergrenzen für Beträge nach § 65 Abs. 3 VSG für folgende Angebote fest:
 
@@ -191,7 +199,7 @@ Beitragsberechtigt sind die Kosten für Unterricht, Therapie und Betreuung.
 - a. den Pensenpool gemäss § 8 Abs. 3,
 - b. den durchschnittlichen beitragsberechtigten Sachaufwand.
 
-###### § 23[^13] Gesuch, Auszahlung
+###### § 23[^14] Gesuch, Auszahlung
 
 <sup>1</sup> Die Gemeinde reicht dem Volksschulamt das Gesuch um Erstattung des Kostenanteils für das vergangene Schuljahr bis spätestens 31. August ein.
 
@@ -202,9 +210,11 @@ Beitragsberechtigt sind die Kosten für Unterricht, Therapie und Betreuung.
 
 <sup>3</sup> Das Volksschulamt kann weitere Unterlagen verlangen.
 
-<sup>4</sup> Der Kostenanteil wird nach Prüfung des Gesuchs bis spätestens Ende des laufenden Kalenderjahres ausbezahlt. §§ 24 und 25.[^12]
+<sup>4</sup> Der Kostenanteil wird nach Prüfung des Gesuchs bis spätestens Ende des laufenden Kalenderjahres ausbezahlt.
 
-# E.[^14] Schlussbestimmung
+§§ 24 und 25.[^13]
+
+# E.[^15] Schlussbestimmung
 
 ###### § 26 Inkrafttreten
 
@@ -224,7 +234,7 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 Gesuche gemäss § 20 sind für das Schuljahr 2013/2014 bis am 30. September 2014 dem Volksschulamt einzureichen.
 
-# Anhang[^11]
+# Anhang[^12]
 
 [^1]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 216; ABl 2012, 1053). In Kraft seit 1. August 2012.
 [^2]: OS 62, 550; Begründung siehe ABl 2007, 2280.
@@ -236,7 +246,9 @@ Gesuche gemäss § 20 sind für das Schuljahr 2013/2014 bis am 30. September 201
 [^8]: LS 177.11.
 [^9]: LS 412.107.
 [^10]: Eingefügt durch RRB vom 28. August 2013 (OS 68, 516; ABl 2013-09-06). In Kraft seit 1. Januar 2014.
-[^11]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
-[^12]: Aufgehoben durch RRB vom 26. September 2012 (OS 67, 430; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
-[^13]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 253; ABl 2014-05-09). In Kraft seit 1. August 2013.
-[^14]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 253; ABl 2014-05-09). In Kraft seit 1. August 2013.
+[^11]: Eingefügt durch RRB vom 27. Januar 2016 (OS 71, 105; ABl 2016-02-05). In Kraft seit 1. Januar 2016.
+[^12]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^13]: Aufgehoben durch RRB vom 26. September 2012 (OS 67, 430; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^14]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 253; ABl 2014-05-09). In Kraft seit 1. August 2013.
+[^15]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 253; ABl 2014-05-09). In Kraft seit 1. August 2013.
+[^16]: Fassung gemäss RRB vom 27. Januar 2016 (OS 71, 105; ABl 2016-02-05). In Kraft seit 1. Januar 2016.
