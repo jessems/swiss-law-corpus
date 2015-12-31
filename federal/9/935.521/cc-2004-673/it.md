@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Ordinanza del 24 settembre 2004 sul gioco d'azzardo e le case da gioco (Ordinanza sulle case da gioco, OCG)"
 short: "OCG"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20110101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul gioco d’azzardo e le case da gioco
 935.521
 
 (Ordinanza sulle case da gioco, OCG)
-del 24 settembre 2004 (Stato 1° gennaio 2011)
+del 24 settembre 2004 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 58 e 59 della legge del 18 dicembre 19981 sulle case da gioco
@@ -155,7 +155,7 @@ i membri degli organi dei soci in affari più importanti;
 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5545).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -328,7 +328,7 @@ Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2
 Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
 Abrogato dal n. I dell’O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5545).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 a.
 
@@ -482,7 +482,7 @@ cambiamento importante relativo alle indicazioni e ai documenti presentati nel c
 della procedura di concessione.
 6
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 16
 
@@ -633,7 +633,7 @@ RS 955.0
 [RU 2000 808. RU 2007 2955 art. 30 cpv. 1]. Vedi ora l’O del 12 giu. 2007
 (RS 955.021).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -769,7 +769,7 @@ e.
 
 il flusso di denaro sia regolato, segnatamente per impedire reati patrimoniali;
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -931,7 +931,7 @@ le poste registrate di un visitatore (vincita netta).
 
 Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5545).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 33
 
@@ -1100,7 +1100,7 @@ Essa documenta le sue osservazioni e i provvedimenti presi.
 
 14
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 39
 
@@ -1266,7 +1266,7 @@ zati soltanto dati resi anonimi.
 
 16
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 44
 
@@ -1301,6 +1301,7 @@ Offerta autorizzata
 (art. 4 cpv. 2 LCG)
 
 1 Il Dipartimento designa i tipi di giochi da tavolo che le case da gioco possono
+
 offrire.
 2 Le case da gioco con una concessione B possono offrire tre tipi di giochi da tavolo
 
@@ -1378,7 +1379,7 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5545).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 53
 
@@ -1503,7 +1504,7 @@ destrezza o d’azzardo (apparecchio automatico da gioco) deve presentarlo alla 
 
 20
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -1616,7 +1617,7 @@ e i SECC messi in servizio. La lista è regolarmente aggiornata.
 
 22
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 69
 
@@ -1678,7 +1679,7 @@ automatici per i giochi d’azzardo nonché sulla gestione e sul collegamento di
 di jackpot e SECC.
 20
 
-Introdotto dal n. I dell’O del 5 set. 2007 (RU 2007 4387).
+Introdotto dal n. I dell’O del 5 set. 2007, in vigore il 1° ott. 2007 (RU 2007 4387).
 
 23
 
@@ -1741,16 +1742,18 @@ Esame
 1 Le case da gioco sottopongono ogni anno i loro conti annuali a un ufficio di revi-
 
 sione indipendente dal profilo economico e giuridico, nell’ambito di una revisione
-ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revi-
+ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revisione che dispongono di un’abilitazione di perito revisore ai sensi della legge del
+16 dicembre 200521 sui revisori.22
+21
 
 24
 
-Ordinanza sulle case da gioco
+RS 221.302
+
+O sulle case da gioco
 
 935.521
 
-sione che dispongono di un’abilitazione di perito revisore ai sensi della legge del
-16 dicembre 200521 sui revisori.22
 1bis Gli onorari annui derivanti da servizi di revisione e da altri servizi prestati a
 singole case da gioco e a società a esse collegate tramite direzione unica (gruppo)
 non devono superare il 10 per cento del totale degli onorari delle imprese di revisione.23
@@ -1795,17 +1798,21 @@ allestito regolarmente siano coperti dagli attivi esistenti e che i mezzi propri
 4 Nel rapporto di revisione, l’ufficio di revisione, oltre che sulle esigenze legali del
 
 codice delle obbligazioni25, deve pronunciarsi sui seguenti punti:
-a.
 
-21
 22
 23
 24
 25
 
+a.
+
 rispetto delle condizioni finanziarie richieste per la concessione;
 
-RS 221.302
+b.
+
+quadro completo di tutti i rischi e di tutte le necessarie rettifiche di valore
+relative agli attivi nonché degli accantonamenti per la loro copertura;
+
 Nuovo testo giusta il n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
 1° gen. 2008 (RU 2007 3989).
 Introdotto dal n. II 9 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
@@ -1817,15 +1824,9 @@ RS 220
 25
 
 935.521
+c.
 
 Servizi
-
-b.
-
-quadro completo di tutti i rischi e di tutte le necessarie rettifiche di valore
-relative agli attivi nonché degli accantonamenti per la loro copertura;
-
-c.
 
 legalità, idoneità e funzionalità dell’organizzazione interna della casa da
 gioco, tenendo conto della sorveglianza e dei controlli dell’attività e dei rendiconti mediante provvedimenti organizzativi aziendali.
@@ -1874,18 +1875,18 @@ Commissione.
 4 La Commissione definisce il contenuto e le modalità di trasmissione del conteggio
 
 globale. Se lo ritiene necessario, può modificare la frequenza con cui viene trasmesso il conteggio globale.
-
-26
-
-Ordinanza sulle case da gioco
-
-935.521
-
 5 Le case da gioco conservano i conteggi globali per cinque anni a contare dal ver-
 
 samento della tassa sulle case da gioco, salvo che altre leggi federali prevedano una
 durata maggiore.
+
+26
+
+O sulle case da gioco
+
 Art. 80
+
+935.521
 
 Obbligo di documentare e conteggi trattandosi di apparecchi
 automatici per i giochi d’azzardo
@@ -2017,7 +2018,7 @@ gioco dipende direttamente dal turismo stagionale.
 
 Abrogato dal n. I dell’O dell’11 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5037).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -2142,9 +2143,10 @@ federale diretta.
 30
 
 RS 642.11
-RS 642.123
+[RU 1982 1589. RU 1988 1335 art. 7 cpv. 1]. Vedi ora l’O del 15 mar. 1993
+sull’imposizione secondo il dispendio nell’imposta federale diretta (RS 642.123).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 93
 
@@ -2250,18 +2252,20 @@ Contabilità
 tivi sulle finanze della Confederazione.
 2 La Segreteria generale del Dipartimento può, nel suo preventivo, aprire un credito
 
-globale giusta l’articolo 25 capoverso 1 dell’ordinanza dell’11 giugno 199032 sulle
-finanze della Confederazione. Le spese per il materiale e il personale della Commissione e del suo segretariato possono essere messe a carico di tale credito.
+collettivo giusta l’articolo 20 capoverso 3 dell’ordinanza del 5 aprile 200632 sulle
+finanze della Confederazione. Le spese per il materiale e il personale della Commissione e del suo segretariato possono essere messe a carico di tale credito.33
+
+32
+33
 
 32
 
-32
+RS 611.01
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 ott. 2015 (Ottimizzazione del Nuovo
+modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in
+vigore dal 1° gen. 2016 (RU 2015 4019).
 
-[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
-2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
-art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -2287,7 +2291,7 @@ autorità estere competenti per l’esecuzione della legislazione sui giochi d�
 2 La Commissione e il segretariato possono trasmettere ad autorità estere competenti
 
 per l’esecuzione della legislazione sui giochi d’azzardo, nel rispetto dell’articolo 6
-della legge federale del 19 giugno 199233 sulla protezione dei dati, informazioni e
+della legge federale del 19 giugno 199234 sulla protezione dei dati, informazioni e
 documenti non accessibili pubblicamente, a condizione che sia garantito che:
 a.
 
@@ -2323,7 +2327,7 @@ Contenuto del registro
 
 a.
 
-33
+34
 
 le indicazioni sulle case da gioco, sui suoi organi dirigenti, sulle persone cui
 è affidata la direzione e la revisione di una casa da gioco nonché sul personale dirigente;
@@ -2362,7 +2366,7 @@ g.
 le indicazioni sui provvedimenti organizzativi con i quali le case da gioco
 assicurano l’osservanza della LCG e delle relative prescrizioni d’esecuzione;
 
-h.34 i dati sulla formazione professionale e le qualifiche personali delle persone
+h.35 i dati sulla formazione professionale e le qualifiche personali delle persone
 cui è affidata la direzione di una casa da gioco;
 i
 
@@ -2415,21 +2419,21 @@ cancellati.
 2 I dati che non sono più attuali in seguito a un cambiamento o che riguardano una
 
 casa da gioco che non ha più la concessione sono conservati per dieci anni a decorrere dal cambiamento o dalla fine o revoca della concessione.
-34
+35
 
 34
 
 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5545).
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
 3 Qualora sia avviato un procedimento prima della scadenza dei termini di cui ai
 
 capoversi 1 e 2, i dati vanno cancellati soltanto dopo la conclusione del procedimento.
-4 Le disposizioni della legge federale del 26 giugno 199835 sull’archiviazione si
+4 Le disposizioni della legge federale del 26 giugno 199836 sull’archiviazione si
 
 applicano alla conservazione dei dati raccolti nel corso della procedura di rilascio
 della concessione.
@@ -2475,7 +2479,7 @@ Calcolo
 
 emolumenti.
 
-35
+36
 
 RS 152.1
 
@@ -2544,7 +2548,7 @@ menti.
 
 36
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 935.521
 
@@ -2607,10 +2611,10 @@ della decisione.
 ze d’imposta da restituire.
 5 Le aliquote degli interessi di mora e sulle eccedenze d’imposta da restituire corri-
 
-spondono alle aliquote stabilite dal Dipartimento federale delle finanze nell’ordinanza del 10 dicembre 199236 sulla scadenza e gli interessi nell’imposta federale
+spondono alle aliquote stabilite dal Dipartimento federale delle finanze nell’ordinanza del 10 dicembre 199237 sulla scadenza e gli interessi nell’imposta federale
 diretta.
 
-36
+37
 
 RS 642.124
 
@@ -2683,19 +2687,19 @@ Mandati a periti
 
 1 La Commissione può conferire mandati a periti.
 2 I mandati ai periti sono conferiti in base alle prescrizioni sui mercati pubblici.
-3 Per mandati di natura tecnica la Commissione fa capo a organismi che sono accreditati in Svizzera conformemente all’ordinanza del 17 giugno 199637 sull’accreditamento e sulla designazione o che dispongono di una qualifica equivalente.
+3 Per mandati di natura tecnica la Commissione fa capo a organismi che sono accreditati in Svizzera conformemente all’ordinanza del 17 giugno 199638 sull’accreditamento e sulla designazione o che dispongono di una qualifica equivalente.
 4 Prende misure per garantire un’esecuzione uniforme dei mandati. In particolare
 
 può istituire corsi d’istruzione o di aggiornamento per i periti.
 5 Il Dipartimento può stabilire le condizioni di riconoscimento degli istituti esteri.
 
-37
+38
 
 38
 
 RS 946.512
 
-Ordinanza sulle case da gioco
+O sulle case da gioco
 
 Art. 122
 
@@ -2711,7 +2715,7 @@ Obbligo dei periti di annunciare
 
 Se constatano violazioni delle prescrizioni legali o altre irregolarità, i periti o i funzionari cantonali incaricati della vigilanza sulle case da gioco informano immediatamente la Commissione.
 
-Capitolo 13:38 …
+Capitolo 13:39 …
 Art. 124
 
 Capitolo 14: Disposizioni finali
@@ -2719,7 +2723,7 @@ Art. 125
 
 Diritto previgente: abrogazione
 
-L’ordinanza sulle case da gioco dal 23 febbraio 200039 è abrogata.
+L’ordinanza sulle case da gioco dal 23 febbraio 200040 è abrogata.
 Art. 126
 
 Disposizioni transitorie sul proseguimento dell’esercizio degli
@@ -2736,8 +2740,8 @@ giochi d’azzardo attualmente in esercizio con apparecchi dello stesso tipo son
 consentiti nella misura in cui il provvedimento serva al ripristino della situazione
 iniziale.
 
-38
 39
+40
 
 Abrogato dal n. IV 80 dell’O del 22 ago. 2007 concernente l’aggiornamento formale
 del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
@@ -2757,9 +2761,9 @@ Entrata in vigore
 verso 2.
 2 Gli articoli 83, 88 capoverso 5 e capitolo 11, sezioni 1–3 (articoli 106–111) entrano
 
-retroattivamente in vigore il 1° gennaio 2004.40
+retroattivamente in vigore il 1° gennaio 2004.41
 
-40
+41
 
 40
 
