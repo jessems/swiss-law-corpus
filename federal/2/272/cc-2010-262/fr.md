@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20140701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Code de procédure civile
 272
 
 (CPC)
-du 19 décembre 2008 (Etat le 1er juillet 2014)
+du 19 décembre 2008 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 122, al. 1, de la Constitution1,
@@ -130,40 +130,43 @@ g.
 la désignation d’un contrôleur spécial en vertu de l’art. 697b du code des
 obligations (CO)6;
 
-h.
-
-les litiges relevant de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux7 et de la loi fédérale du 24 mars 1995 sur les bourses et le
-commerce des valeurs mobilières8.
-
+h.7 les litiges relevant de la loi du 23 juin 2006 sur les placements collectifs8, de
+la loi du 24 mars 1995 sur les bourses9 et de la loi du 19 juin 2015 sur
+l’infrastructure des marchés financiers10.
 2 Cette juridiction est également compétente pour statuer sur les mesures provision-
 
 nelles requises avant litispendance.
-Art. 6
-
-Tribunal de commerce
-
-1 Les cantons peuvent instituer un tribunal spécial qui statue en tant qu’instance
-
-cantonale unique sur les litiges commerciaux (tribunal de commerce).
 
 4
 5
 6
 7
 8
+9
+10
 
 2
 
 RS 241
 RS 732.44
 RS 220
+Nouvelle teneur selon le ch. 3 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 RS 951.31
 RS 954.1
+RS 958.1
+
+Code de procédure civile
+
+Art. 6
 
 272
 
-CPC
+Tribunal de commerce
 
+1 Les cantons peuvent instituer un tribunal spécial qui statue en tant qu’instance
+
+cantonale unique sur les litiges commerciaux (tribunal de commerce).
 2 Un litige est considéré comme commercial aux conditions suivantes:
 
 a.
@@ -199,11 +202,11 @@ les litiges relevant du droit des sociétés commerciales et coopératives.
 provisionnelles requises avant litispendance.
 Art. 7
 
-Litiges portant sur les assurances complémentaires
-à l’assurance-maladie sociale
+Litiges portant sur les assurances complémentaires à
+l’assurance-maladie sociale
 
 Les cantons peuvent instituer un tribunal qui statue en tant qu’instance cantonale
-unique sur les litiges portant sur les assurances complémentaires à l’assurancemaladie sociale selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie9.
+unique sur les litiges portant sur les assurances complémentaires à l’assurancemaladie sociale selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie11.
 Art. 8
 
 Action directe devant le tribunal supérieur
@@ -227,7 +230,7 @@ For impératif
 1 Un for n’est impératif que si la loi le prévoit expressément.
 2 Les parties ne peuvent déroger à un for impératif.
 
-9
+11
 
 RS 832.10
 
@@ -247,7 +250,7 @@ a.
 
 pour les actions dirigées contre une personne physique, celui de son domicile;
 
-b.10 pour les actions dirigées contre les personnes morales, les établissements et
+b.12 pour les actions dirigées contre les personnes morales, les établissements et
 les corporations de droit public ainsi que les sociétés en nom collectif ou en
 commandite, celui de leur siège;
 c.
@@ -259,7 +262,7 @@ d.
 
 pour les actions intentées contre un canton, un tribunal du chef-lieu.
 
-2 Le domicile est déterminé d’après le code civil (CC)11. L’art. 24 CC n’est pas
+2 Le domicile est déterminé d’après le code civil (CC)13. L’art. 24 CC n’est pas
 
 applicable.
 Art. 11
@@ -286,12 +289,6 @@ Mesures provisionnelles
 
 Sauf disposition contraire de la loi, est impérativement compétent pour ordonner des
 mesures provisionnelles:
-
-10
-11
-
-4
-
 a.
 
 le tribunal compétent pour statuer sur l’action principale;
@@ -300,13 +297,6 @@ b.
 
 le tribunal du lieu où la mesure doit être exécutée.
 
-Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-RS 210
-
-272
-
-CPC
-
 Art. 14
 
 Demande reconventionnelle
@@ -314,6 +304,19 @@ Demande reconventionnelle
 1 Une demande reconventionnelle peut être formée au for de l’action principale
 
 lorsqu’elle est dans une relation de connexité avec la demande principale.
+
+12
+13
+
+4
+
+Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 210
+
+Code de procédure civile
+
+272
+
 2 Ce for subsiste même si la demande principale est liquidée, pour quelque raison
 
 que ce soit.
@@ -358,12 +361,6 @@ Sauf disposition contraire de la loi, le tribunal ou l’autorité du domicile o
 du requérant est impérativement compétent pour statuer sur les affaires relevant de
 la juridiction gracieuse.
 
-5
-
-272
-
-Procédure civile
-
 Section 2
 
 Droit des personnes
@@ -382,6 +379,12 @@ b.
 
 les requêtes en exécution du droit de réponse;
 
+5
+
+272
+
+Procédure civile
+
 c.
 
 les actions en protection du nom et en contestation d’un changement de
@@ -390,7 +393,7 @@ nom;
 d.
 
 les actions et requêtes fondées sur l’art. 15 de la loi fédérale du 19 juin 1992
-sur la protection des données12.
+sur la protection des données14.
 
 Art. 21
 
@@ -398,7 +401,7 @@ Déclaration de décès et d’absence
 
 Le tribunal du dernier domicile connu d’une personne disparue est impérativement
 compétent pour statuer sur les requêtes en déclaration de décès ou d’absence (art. 34
-à 38 CC13).
+à 38 CC15).
 Art. 22
 
 Modification des registres de l’état civil
@@ -430,19 +433,6 @@ Requêtes et actions en matière de partenariat enregistré
 Le tribunal du domicile de l’une des parties est impérativement compétent pour
 statuer sur les requêtes et actions en matière de partenariat enregistré ainsi que sur
 les requêtes en mesures provisionnelles.
-
-12
-13
-
-6
-
-RS 235.1
-RS 210
-
-272
-
-CPC
-
 Art. 25
 
 Constatation et contestation de la filiation
@@ -455,6 +445,19 @@ Entretien et dette alimentaire
 
 Le tribunal du domicile de l’une des parties est impérativement compétent pour
 statuer sur les actions indépendantes en entretien intentées par des enfants contre
+
+14
+15
+
+6
+
+RS 235.1
+RS 210
+
+Code de procédure civile
+
+272
+
 leurs père et mère et des actions intentées contre des parents tenus de fournir des
 aliments.
 Art. 27
@@ -510,12 +513,6 @@ les actions en constitution de droits de gages légaux.
 2 Le tribunal du domicile ou du siège du défendeur peut aussi statuer sur les autres
 
 actions relatives à des droits sur l’immeuble.
-7
-
-272
-
-Procédure civile
-
 3 Lorsque l’action concerne plusieurs immeubles ou un immeuble immatriculé dans
 
 plusieurs arrondissements, le tribunal du lieu où est situé l’immeuble ayant la plus
@@ -524,6 +521,13 @@ grande surface ou la plus grande surface de l’immeuble est compétent.
 
 foncier est impérativement compétent pour statuer sur les affaires de juridiction
 gracieuse portant sur des droits réels immobiliers.
+
+7
+
+272
+
+Procédure civile
+
 Art. 30
 
 Biens meubles
@@ -572,13 +576,6 @@ Bail à loyer ou à ferme portant sur un immeuble
 
 Le tribunal du lieu où est situé l’immeuble est compétent pour statuer sur les actions
 fondées sur un contrat de bail à loyer ou à ferme.
-
-8
-
-272
-
-CPC
-
 Art. 34
 
 Droit du travail
@@ -591,8 +588,18 @@ actions relevant du droit du travail.
 
 l’intermédiaire avec lequel le contrat a été conclu est également compétent pour
 statuer sur les actions de demandeurs d’emploi ou de travailleurs relevant de la loi
-du 6 octobre 1989 sur le service de l’emploi et la location de services14.
+du 6 octobre 1989 sur le service de l’emploi et la location de services16.
+16
+
+8
+
+RS 823.11
+
+Code de procédure civile
+
 Art. 35
+
+272
 
 Renonciation aux fors légaux
 
@@ -645,25 +652,24 @@ Accidents de véhicules à moteur et de bicyclettes
 compétent pour statuer sur les actions découlant d’accidents de véhicules à moteur
 ou de bicyclettes.
 2 En plus des tribunaux mentionnés à l’al. 1, le tribunal du siège d’une succursale du
-défendeur est compétent pour statuer sur les actions intentées contre le bureau natio-
+défendeur est compétent pour statuer sur les actions intentées contre le bureau national d’assurance (art. 74 de la loi du 19 déc. 1958 sur la circulation routière, LCR17)
+ou le fonds national de garantie (art. 76 LCR).
 
-14
+Art. 39
 
-RS 823.11
+Conclusions civiles
+
+La compétence du tribunal pénal pour statuer sur les conclusions civiles est réservée.
+
+17
+
+RS 741.01
 
 9
 
 272
 
 Procédure civile
-
-nal d’assurance (art. 74 de la loi du 19 déc. 1958 sur la circulation routière, LCR15)
-ou le fonds national de garantie (art. 76 LCR).
-Art. 39
-
-Conclusions civiles
-
-La compétence du tribunal pénal pour statuer sur les conclusions civiles est réservée.
 
 Section 8
 
@@ -674,13 +680,13 @@ Art. 40
 Droit des sociétés
 
 Le tribunal du domicile ou du siège du défendeur ou du siège de la société est compétent pour statuer sur les actions en responsabilité fondées sur le droit des sociétés.
-Art. 4116
+Art. 4118
 Art. 42
 
 Fusion, scission, transformation et transfert de patrimoine
 
 Le tribunal du siège d’un des sujets impliqués est compétent pour statuer sur les
-actions relevant de la loi du 3 octobre 2003 sur la fusion17.
+actions relevant de la loi du 3 octobre 2003 sur la fusion19.
 Art. 43
 
 Annulation de papiers-valeurs et de polices d’assurance et
@@ -704,38 +710,35 @@ Art. 44
 Emprunt par obligations
 
 Le tribunal compétent à raison du lieu pour autoriser la convocation de l’assemblée
-des créanciers est déterminé en vertu de l’art. 1165 CO18.
-
-15
-16
-17
-18
-
-10
-
-RS 741.01
-Abrogé par le ch. II 1 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013
-1103; FF 2011 6329).
-RS 221.301
-RS 220
-
-272
-
-CPC
-
+des créanciers est déterminé en vertu de l’art. 1165 CO20.
 Art. 45
 
 Fonds de placement
 
 Le tribunal du siège du titulaire de l’autorisation concerné est impérativement compétent pour statuer sur les actions intentées par les investisseurs ou par le représentant de la communauté des investisseurs.
 
+18
+19
+20
+
+10
+
+Abrogé par le ch. II 1 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013
+1103; FF 2011 6329).
+RS 221.301
+RS 220
+
+Code de procédure civile
+
 Section 9
+
+272
 
 Droit de la poursuite pour dettes et la faillite
 
 Art. 46
 Le présent chapitre régit la compétence à raison du lieu en cas d’actions fondées sur
-la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)19, dans
+la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)21, dans
 la mesure où la LP ne prévoit pas de for.
 
 Chapitre 3
@@ -760,7 +763,7 @@ témoin ou comme médiateur;
 
 c.
 
-ils sont conjoints, ex-conjoints, partenaires enregistrés20 ou ex-partenaires
+ils sont conjoints, ex-conjoints, partenaires enregistrés22 ou ex-partenaires
 enregistrés d’une partie, de son représentant ou d’une personne qui a agi
 dans la même cause comme membre de l’autorité précédente ou mènent de
 fait une vie de couple avec l’une de ces personnes;
@@ -784,8 +787,9 @@ d’un rapport d’amitié ou d’inimitié avec une partie ou son représentant
 
 procédures suivantes:
 
-19
-20
+21
+22
+23
 
 a.
 
@@ -795,18 +799,9 @@ b.
 
 la conciliation;
 
-RS 281.1
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-11
-
-272
-
-Procédure civile
-
 c.
 
-la mainlevée au sens des art. 80 à 84 LP21;
+la mainlevée au sens des art. 80 à 84 LP23;
 
 d.
 
@@ -816,7 +811,16 @@ e.
 
 la protection de l’union conjugale.
 
+RS 281.1
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 281.1
+
+11
+
+272
 Art. 48
+
+Procédure civile
 
 Obligation de déclarer
 
@@ -855,16 +859,6 @@ le tribunal.
 
 dispositions sur la révision sont applicables.
 
-21
-
-12
-
-RS 281.1
-
-272
-
-CPC
-
 Titre 3
 Chapitre 1
 
@@ -891,6 +885,13 @@ Principe de publicité
 1 Les débats et une éventuelle communication orale du jugement sont publics. Les
 
 décisions doivent être accessibles au public.
+
+12
+
+Code de procédure civile
+
+272
+
 2 Le droit cantonal détermine si les délibérations sont publiques.
 3 Le huis clos total ou partiel peut être ordonné lorsque l’intérêt public ou un intérêt
 
@@ -930,12 +931,6 @@ demandé, ni moins que ce qui est reconnu par la partie adverse.
 
 parties sont réservées.
 
-13
-
-272
-
-Procédure civile
-
 Chapitre 2
 
 Conditions de recevabilité
@@ -972,6 +967,12 @@ le litige ne fait pas l’objet d’une décision entrée en force;
 f.
 
 les avances et les sûretés en garantie des frais de procès ont été versées.
+
+13
+
+272
+
+Procédure civile
 
 Art. 60
 
@@ -1019,16 +1020,10 @@ procédure
 
 pétence est réintroduit dans le mois qui suit le retrait ou la déclaration d’irrecevabilité devant le tribunal ou l’autorité de conciliation compétent, l’instance est
 réputée introduite à la date du premier dépôt de l’acte.
-14
-
-272
-
-CPC
-
 2 Il en va de même lorsque la demande n’a pas été introduite selon la procédure
 
 prescrite.
-3 Les délais d’action légaux de la LP22 sont réservés.
+3 Les délais d’action légaux de la LP24 sont réservés.
 
 Art. 64
 
@@ -1048,7 +1043,17 @@ la compétence à raison du lieu est perpétuée.
 2 Lorsqu’un délai de droit privé se fonde sur la date du dépôt de la demande, de
 
 l’ouverture de l’action ou d’un autre acte introductif d’instance, le moment déterminant est le début de la litispendance au sens de la présente loi.
+24
+
+14
+
+RS 281.1
+
+Code de procédure civile
+
 Art. 65
+
+272
 
 Conséquence du désistement d’action
 
@@ -1078,9 +1083,6 @@ représentant légal.
 3 La personne qui n’a pas l’exercice des droits civils peut, pour autant qu’elle soit
 
 capable de discernement:
-
-22
-
 a.
 
 exercer ses droits strictement personnels de manière indépendante;
@@ -1088,14 +1090,6 @@ exercer ses droits strictement personnels de manière indépendante;
 b.
 
 accomplir provisoirement les actes nécessaires s’il y a péril en la demeure.
-
-RS 281.1
-
-15
-
-272
-
-Procédure civile
 
 Chapitre 2
 
@@ -1108,11 +1102,14 @@ Représentation conventionnelle
 1 Toute personne capable d’ester en justice peut se faire représenter au procès.
 2 Sont autorisés à représenter les parties à titre professionnel:
 
+25
+26
+
 a.
 
 dans toutes les procédures, les avocats autorisés à pratiquer la représentation
 en justice devant les tribunaux suisses en vertu de la loi fédérale du 23 juin
-2000 sur la libre circulation des avocats23;
+2000 sur la libre circulation des avocats25;
 
 b.
 
@@ -1122,7 +1119,16 @@ la procédure simplifiée et dans les affaires soumises à la procédure sommair
 c.
 
 dans les affaires soumises à la procédure sommaire en vertu de l’art. 251, les
-représentants professionnels au sens de l’art. 27 LP24;
+représentants professionnels au sens de l’art. 27 LP26;
+
+RS 935.61
+RS 281.1
+
+15
+
+272
+
+Procédure civile
 
 d.
 
@@ -1143,7 +1149,7 @@ Incapacité de procéder
 l’inviter à commettre un représentant. Si la partie ne donne pas suite à cette injonction dans le délai imparti, le tribunal en désigne un.
 2 Le tribunal avise l’autorité compétente lorsque des mesures de protection lui pa-
 
-raissent indiquées.25
+raissent indiquées.27
 
 Chapitre 3
 
@@ -1159,22 +1165,6 @@ doivent agir ou être actionnées conjointement.
 2 Les actes de procédure accomplis en temps utile par l’un des consorts valent pour
 
 ceux qui n’ont pas agi, à l’exception des déclarations de recours.
-
-23
-24
-25
-
-16
-
-RS 935.61
-RS 281.1
-Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
-(RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
-
-272
-
-CPC
-
 Art. 71
 
 Consorité simple
@@ -1182,9 +1172,9 @@ Consorité simple
 1 Les personnes dont les droits et les devoirs résultent de faits ou de fondements
 
 juridiques semblables peuvent agir ou être actionnées conjointement.
-2 La consorité simple est exclue lorsque les causes relèvent de procédures différen-
+2 La consorité simple est exclue lorsque les causes relèvent de procédures diffé-
 
-tes.
+rentes.
 3 Chaque consort peut procéder indépendamment des autres.
 
 Art. 72
@@ -1193,8 +1183,19 @@ Représentant commun
 
 Les consorts peuvent commettre un représentant commun. Tant qu’aucun représentant n’est désigné, les notifications sont adressées à chaque consort.
 
+27
+
+16
+
+Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
+(RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
+
+Code de procédure civile
+
 Chapitre 4
 Section 1
+
+272
 
 Intervention
 Intervention principale
@@ -1235,13 +1236,6 @@ Droits de l’intervenant
 1 L’intervenant peut accomplir tous les actes de procédure compatibles avec l’état du
 
 procès qui sont utiles à la partie principale dont il soutient la cause; il peut notamment faire valoir tous les moyens d’attaque et de défense ainsi qu’interjeter recours.
-
-17
-
-272
-
-Procédure civile
-
 2 Les actes de l’intervenant ne sont pas considérés s’ils contredisent les détermina-
 
 tions de la partie principale.
@@ -1261,6 +1255,12 @@ b.
 
 la partie principale a omis, intentionnellement ou par grave négligence, de
 faire valoir des moyens d’agir ou de défendre que l’intervenant ne connaissait pas.
+
+17
+
+272
+
+Procédure civile
 
 Chapitre 5
 Section 1
@@ -1302,12 +1302,6 @@ Effets de la dénonciation
 
 L’art. 77 est applicable par analogie.
 
-18
-
-272
-
-CPC
-
 Section 2
 
 Appel en cause
@@ -1338,7 +1332,13 @@ qu’il entend prendre contre l’appelé en cause et les motive succinctement.
 d’écritures qui s’y rapporte; l’art. 125 est réservé.
 4 La décision d’admission de l’appel en cause peut faire l’objet d’un recours.
 
+18
+
+Code de procédure civile
+
 Chapitre 6
+
+272
 
 Substitution de partie
 
@@ -1370,12 +1370,7 @@ Action condamnatoire
 fasse, s’abstienne de faire ou tolère quelque chose.
 2 L’action tendant au paiement d’une somme d’argent doit être chiffrée.
 
-19
-
-272
 Art. 85
-
-Procédure civile
 
 Action en paiement non chiffrée
 
@@ -1400,6 +1395,13 @@ Action formatrice
 
 Le demandeur intente une action formatrice pour obtenir la création, la modification
 ou la dissolution d’un droit ou d’un rapport de droit déterminé.
+
+19
+
+272
+
+Procédure civile
+
 Art. 88
 
 Action en constatation de droit
@@ -1436,9 +1438,6 @@ Cumul d’actions
 
 Le demandeur peut réunir dans la même action plusieurs prétentions contre le même
 défendeur pour autant que:
-
-20
-
 a.
 
 le même tribunal soit compétent à raison de la matière;
@@ -1446,10 +1445,6 @@ le même tribunal soit compétent à raison de la matière;
 b.
 
 elles soient soumises à la même procédure.
-
-272
-
-CPC
 
 Titre 7
 
@@ -1477,7 +1472,14 @@ Revenus et prestations périodiques
 capital est constitué du montant annuel du revenu ou de la prestation multiplié par
 vingt; s’il s’agit de rentes viagères, le montant du capital correspond à sa valeur
 actualisée.
+
+20
+
+Code de procédure civile
+
 Art. 93
+
+272
 
 Consorité simple et cumul d’actions
 
@@ -1525,12 +1527,6 @@ a.
 
 l’émolument forfaitaire de conciliation;
 
-21
-
-272
-
-Procédure civile
-
 b.
 
 l’émolument forfaitaire de décision;
@@ -1566,11 +1562,18 @@ Art. 96
 Tarif
 
 Les cantons fixent le tarif des frais.
+
+21
+
+272
+
+Procédure civile
+
 Art. 97
 
 Information sur les frais
 
-Le tribunal informe la partie qui n’est pas assistée d’un avocat sur le montant probable des frais26 et sur l’assistance judiciaire.
+Le tribunal informe la partie qui n’est pas assistée d’un avocat sur le montant probable des frais28 et sur l’assistance judiciaire.
 Art. 98
 
 Avance de frais
@@ -1608,18 +1611,8 @@ tions ci-dessus est réalisée pour chacun d’eux.
 
 a.
 
-26
-
-22
-
 dans la procédure simplifiée, à l’exception des affaires patrimoniales visées
 à l’art. 243, al. 1;
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-272
-
-CPC
 
 b.
 
@@ -1648,7 +1641,18 @@ Fourniture des avances et des sûretés
 3 Si les avances ou les sûretés ne sont pas fournies à l’échéance d’un délai supplé-
 
 mentaire, le tribunal n’entre pas en matière sur la demande ou la requête.
+
+28
+
+22
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+Code de procédure civile
+
 Art. 102
+
+272
 
 Avance des frais de l’administration des preuves
 
@@ -1685,13 +1689,6 @@ sion finale.
 4 En cas de renvoi de la cause, la juridiction supérieure peut déléguer la répartition
 
 des frais de la procédure de recours à la juridiction précédente.
-
-23
-
-272
-
-Procédure civile
-
 Art. 105
 
 Fixation et répartition des frais
@@ -1715,6 +1712,13 @@ tis selon le sort de la cause.
 
 accessoires, le tribunal détermine la part de chacune au frais du procès. Il peut les
 tenir pour solidairement responsables.
+
+23
+
+272
+
+Procédure civile
+
 Art. 107
 
 Répartition en équité
@@ -1768,13 +1772,7 @@ tion.
 
 a.
 
-24
-
 la transaction ne règle pas la répartition des frais;
-
-CPC
-
-272
 
 b.
 
@@ -1798,7 +1796,13 @@ personne à qui incombe la charge des frais verse le montant restant.
 celle-ci a fournies et lui verse les dépens qui lui ont été alloués.
 3 Les dispositions sur l’assistance judiciaire sont réservées.
 
+24
+
+Code de procédure civile
+
 Art. 112
+
+272
 
 Sursis, remise, prescription et intérêts
 
@@ -1821,17 +1825,13 @@ Procédure de conciliation
 canton du conseil juridique commis d’office est réservée.
 2 Il n’est pas perçu de frais judiciaires pour:
 
-27
-28
-29
-
 a.
 
-les litiges relevant de la loi du 24 mars 1995 sur l’égalité27;
+les litiges relevant de la loi du 24 mars 1995 sur l’égalité29;
 
 b.
 
-les litiges relevant de la loi du 13 décembre 2002 sur l’égalité pour les handicapés28;
+les litiges relevant de la loi du 13 décembre 2002 sur l’égalité pour les handicapés30;
 
 c.
 
@@ -1841,9 +1841,51 @@ commerciaux ou des baux à ferme agricoles;
 d.
 
 les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre
-1989 sur le service de l’emploi et la location de services29, lorsque la valeur
+1989 sur le service de l’emploi et la location de services31, lorsque la valeur
 litigieuse n’excède pas 30 000 francs;
 
+e.
+
+les litiges relevant de la loi du 17 décembre 1993 sur la participation32;
+
+f.
+
+les litiges portant sur des assurances complémentaires à l’assurance-maladie
+sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie33.
+
+Art. 114
+
+Procédure au fond
+
+Il n’est pas perçu de frais judiciaires dans la procédure au fond:
+
+29
+30
+31
+32
+33
+34
+35
+36
+
+a.
+
+les litiges relevant de la loi du 24 mars 1995 sur l’égalité34;
+
+b.
+
+les litiges relevant de la loi du 13 décembre 2002 sur l’égalité pour les handicapés35;
+
+c.
+
+les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre
+1989 sur le service de l’emploi et la location de services36, lorsque la valeur
+litigieuse n’excède pas 30 000 francs;
+RS 151.1
+RS 151.3
+RS 823.11
+RS 822.14
+RS 832.10
 RS 151.1
 RS 151.3
 RS 823.11
@@ -1854,42 +1896,14 @@ RS 823.11
 
 Procédure civile
 
-e.
-
-les litiges relevant de la loi du 17 décembre 1993 sur la participation30;
-
-f.
-
-les litiges portant sur des assurances complémentaires à l’assurance-maladie
-sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie31.
-
-Art. 114
-
-Procédure au fond
-
-Il n’est pas perçu de frais judiciaires dans la procédure au fond:
-a.
-
-les litiges relevant de la loi du 24 mars 1995 sur l’égalité32;
-
-b.
-
-les litiges relevant de la loi du 13 décembre 2002 sur l’égalité pour les handicapés33;
-
-c.
-
-les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre
-1989 sur le service de l’emploi et la location de services34, lorsque la valeur
-litigieuse n’excède pas 30 000 francs;
-
 d.
 
-les litiges relevant de la loi du 17 décembre 1993 sur la participation35;
+les litiges relevant de la loi du 17 décembre 1993 sur la participation37;
 
 e.
 
 les litiges portant sur des assurances complémentaires à l’assurance-maladie
-sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie36.
+sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie38.
 
 Art. 115
 
@@ -1915,17 +1929,6 @@ Art. 117
 Droit
 
 Une personne a droit à l’assistance judiciaire aux conditions suivantes:
-
-30
-31
-32
-33
-34
-35
-36
-
-26
-
 a.
 
 elle ne dispose pas de ressources suffisantes;
@@ -1933,18 +1936,6 @@ elle ne dispose pas de ressources suffisantes;
 b.
 
 sa cause ne paraît pas dépourvue de toute chance de succès.
-
-RS 822.14
-RS 832.10
-RS 151.1
-RS 151.3
-RS 823.11
-RS 822.14
-RS 832.10
-
-272
-
-CPC
 
 Art. 118
 
@@ -1963,8 +1954,8 @@ l’exonération des frais judiciaires;
 c.
 
 la commission d’office d’un conseil juridique par le tribunal lorsque la
-défense des droits du requérant l’exige, en particulier lorsque la partie adverse est assistée d’un avocat; l’assistance d’un conseil juridique peut déjà être
-accordée pour la préparation du procès.
+défense des droits du requérant l’exige, en particulier lorsque la partie adverse est assistée d’un avocat; l’assistance d’un conseil juridique peut déjà
+être accordée pour la préparation du procès.
 
 2 L’assistance judiciaire peut être accordée totalement ou partiellement.
 3 Elle ne dispense pas du versement des dépens à la partie adverse.
@@ -1976,6 +1967,19 @@ Requête et procédure
 1 La requête d’assistance judiciaire peut être présentée avant ou pendant la litispen-
 
 dance.
+
+37
+38
+
+26
+
+RS 822.14
+RS 832.10
+
+Code de procédure civile
+
+272
+
 2 Le requérant justifie de sa situation de fortune et de ses revenus et expose l’affaire
 
 et les moyens de preuve qu’il entend invoquer. Il peut indiquer dans sa requête le
@@ -2013,11 +2017,6 @@ liquidés comme suit:
 a.
 
 le conseil juridique commis d’office est rémunéré équitablement par le canton;
-27
-
-272
-
-Procédure civile
 
 b.
 
@@ -2045,6 +2044,12 @@ Remboursement
 
 de le faire.
 2 La créance du canton se prescrit par dix ans à compter de la fin du procès.
+
+27
+
+272
+
+Procédure civile
 
 Titre 9
 Chapitre 1
@@ -2093,12 +2098,6 @@ le commandent. La procédure peut notamment être suspendue lorsque la décision
 dépend du sort d’un autre procès.
 2 L’ordonnance de suspension peut faire l’objet d’un recours.
 
-28
-
-272
-
-CPC
-
 Art. 127
 
 Renvoi pour cause de connexité
@@ -2125,8 +2124,14 @@ sont punis d’une amende disciplinaire de 2000 francs au plus; l’amende est d
 francs au plus en cas de récidive.
 4 L’amende disciplinaire peut faire l’objet d’un recours.
 
+28
+
+Code de procédure civile
+
 Chapitre 2
 Section 1
+
+272
 
 Forme des actes de procédure
 Langue de la procédure
@@ -2143,9 +2148,9 @@ Art. 130
 
 Forme
 
-1 Les actes sont adressés au tribunal sous forme de documents papier ou électroni-
+1 Les actes sont adressés au tribunal sous forme de documents papier ou électro-
 
-ques. Ils doivent être signés.
+niques. Ils doivent être signés.
 2 Lorsqu’ils sont transmis par voie électronique, le document contenant l’acte et les
 
 pièces annexées doit être certifié par la signature électronique reconnue de
@@ -2153,19 +2158,12 @@ l’expéditeur. Le Conseil fédéral détermine le format du document.
 3 Le tribunal peut exiger que l’acte et les pièces annexées transmis par voie électro-
 
 nique soient produits sur support papier.
-
-29
-
-272
-
-Procédure civile
-
 Art. 131
 
 Nombre d’exemplaires
 
 Un exemplaire des actes et des pièces qui existent sur support papier est déposé pour
-le tribunal37 et un exemplaire pour chaque partie adverse; à défaut, le tribunal peut
+le tribunal39 et un exemplaire pour chaque partie adverse; à défaut, le tribunal peut
 accorder à la partie un délai supplémentaire ou faire les copies utiles aux frais de
 cette dernière.
 Art. 132
@@ -2181,6 +2179,16 @@ ou prolixes.
 3 Les actes abusifs ou introduits de manière procédurière sont renvoyés à l’expé-
 
 diteur.
+
+39
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+29
+
+272
+
+Procédure civile
 
 Section 3
 
@@ -2230,11 +2238,6 @@ Art. 135
 Renvoi de la comparution
 
 Le tribunal peut renvoyer la date de comparution pour des motifs suffisants:
-
-37
-
-30
-
 a.
 
 d’office;
@@ -2242,12 +2245,6 @@ d’office;
 b.
 
 lorsque la demande en est faite avant cette date.
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-272
-
-CPC
 
 Section 4
 
@@ -2282,6 +2279,13 @@ Forme
 1 Les citations, les ordonnances et les décisions sont notifiées par envoi recommandé
 
 ou d’une autre manière contre accusé de réception.
+
+30
+
+Code de procédure civile
+
+272
+
 2 L’acte est réputé notifié lorsqu’il a été remis au destinataire, à un de ses employés
 ou à une personne de seize ans au moins vivant dans le même ménage. L’ordre
 donné par le tribunal de notifier l’acte personnellement au destinataire est réservé.
@@ -2316,13 +2320,6 @@ Election de domicile
 
 Le tribunal peut ordonner aux parties dont le domicile ou le siège se trouve à
 l’étranger d’élire en Suisse un domicile de notification.
-
-31
-
-272
-
-Procédure civile
-
 Art. 141
 
 Notification par voie édictale
@@ -2358,6 +2355,13 @@ Computation
 1 Les délais déclenchés par la communication ou la survenance d’un événement
 
 courent dès le lendemain de celles-ci.
+
+31
+
+272
+
+Procédure civile
+
 2 Lorsqu’un délai est fixé en mois, il expire le jour du dernier mois correspondant au
 
 jour où il a commencé à courir. En l’absence d’une telle date, il expire le dernier
@@ -2390,12 +2394,6 @@ Prolongation
 2 Les délais fixés judiciairement peuvent être prolongés pour des motifs suffisants,
 
 lorsque la demande en est faite avant leur expiration.
-32
-
-272
-
-CPC
-
 Art. 145
 
 Suspension des délais
@@ -2425,9 +2423,21 @@ b.
 à la procédure sommaire.
 
 3 Les parties sont rendues attentives aux exceptions prévues à l’al. 2.
-4 Les dispositions de la LP38 sur les féries et la suspension des poursuites sont réservées.
+4 Les dispositions de la LP40 sur les féries et la suspension des poursuites sont réser-
+
+vées.
+
+40
+
+32
+
+RS 281.1
+
+Code de procédure civile
 
 Art. 146
+
+272
 
 Effets de la suspension
 
@@ -2468,17 +2478,7 @@ disparu.
 3 Si une décision a été communiquée, la restitution ne peut être requise que dans les
 
 six mois qui suivent l’entrée en force de la décision.
-
-38
-
-RS 281.1
-
-33
-
-272
 Art. 149
-
-Procédure civile
 
 Procédure
 
@@ -2498,7 +2498,13 @@ Objet de la preuve
 2 La preuve peut également porter sur l’usage, les usages locaux et, dans les litiges
 
 patrimoniaux, le droit étranger.
+
+33
+
+272
 Art. 151
+
+Procédure civile
 
 Faits notoires
 
@@ -2539,13 +2545,6 @@ Administration des preuves
 1 L’administration des preuves peut être déléguée à un ou plusieurs membres du
 
 tribunal.
-
-34
-
-272
-
-CPC
-
 2 Une partie peut requérir pour de justes motifs que les preuves soient administrées
 
 par le tribunal qui statue sur la cause.
@@ -2563,7 +2562,14 @@ Art. 157
 Libre appréciation des preuves
 
 Le tribunal établit sa conviction par une libre appréciation des preuves administrées.
+
+34
+
+Code de procédure civile
+
 Art. 158
+
+272
 
 Preuve à futur
 
@@ -2605,25 +2611,10 @@ a.
 de faire une déposition conforme à la vérité en qualité de partie ou de
 témoin;
 
-b.39 de produire les titres requis, à l’exception des documents concernant des
+b.41 de produire les titres requis, à l’exception des documents concernant des
 contacts entre une partie ou un tiers et un avocat autorisé à les représenter à
 titre professionnel ou un conseil en brevets aus sens de l’art. 2 de la loi du
-20 mars 2009 sur les conseils en brevets40;
-39
-
-40
-
-Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2012 sur l’adaptation de disp. de
-procédure relataives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013
-(RO 2013 847; FF 2011 7509).
-RS 935.62
-
-35
-
-272
-
-Procédure civile
-
+20 mars 2009 sur les conseils en brevets42;
 c.
 
 de tolérer un examen de leur personne ou une inspection de leurs biens par
@@ -2644,6 +2635,21 @@ leur droit de refuser de collaborer et aux conséquences du défaut.
 2 Il ne peut tenir compte des preuves administrées si les parties ou les tiers n’ont pas
 
 été informés de leur droit de refuser de collaborer, à moins que la personne concernée n’y consente ou que son refus de collaborer n’ait été injustifié.
+41
+
+42
+
+Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2012 sur l’adaptation de disp. de
+procédure relataives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013
+(RO 2013 847; FF 2011 7509).
+RS 935.62
+
+35
+
+272
+
+Procédure civile
+
 Art. 162
 
 Refus justifié de collaborer
@@ -2669,7 +2675,7 @@ sens de l’art. 165 à une poursuite pénale ou engager sa responsabilité civi
 b.
 
 lorsque la révélation d’un secret pourrait être punissable en vertu de l’art.
-321 du code pénal (CP)41; les réviseurs sont exceptés; l’art. 166, al. 1, let. b,
+321 du code pénal (CP)43; les réviseurs sont exceptés; l’art. 166, al. 1, let. b,
 in fine, est applicable par analogie.
 
 2 Les dépositaires d’autres secrets protégés par la loi peuvent refuser de collaborer
@@ -2682,16 +2688,6 @@ Refus injustifié
 
 Si une partie refuse de collaborer sans motif valable, le tribunal en tient compte lors
 de l’appréciation des preuves.
-
-41
-
-36
-
-RS 311.0
-
-272
-
-CPC
 
 Section 3
 
@@ -2719,21 +2715,30 @@ ses parents et alliés en ligne collatérale;
 
 d.
 
-les parents nourriciers, les enfants recueillis et les enfants élevés comme frères et sœurs d’une partie;
+les parents nourriciers, les enfants recueillis et les enfants élevés comme
+frères et sœurs d’une partie;
 
-e.42 la personne désignée comme tuteur, ou curateur d’une partie.
+e.44 la personne désignée comme tuteur, ou curateur d’une partie.
 2 Le partenariat enregistré est assimilé au mariage.
 3 Les demi-frères et les demi-sœurs sont assimilés aux frères et sœurs.
+43
+44
+
+36
+
+RS 311.0
+Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
+(RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
+
+Code de procédure civile
 
 Art. 166
+
+272
 
 Droit de refus restreint
 
 1 Tout tiers peut refuser de collaborer:
-
-42
-43
-44
 
 a.
 
@@ -2743,7 +2748,7 @@ proches au sens de l’art. 165 à une poursuite pénale ou d’engager sa respo
 b.
 
 dans la mesure où, de ce fait, la révélation d’un secret serait punissable en
-vertu de l’art. 321 CP43; les réviseurs sont exceptés; à l’exception des avocats et des ecclésiastiques, le tiers soumis à une obligation de dénoncer ou
+vertu de l’art. 321 CP45; les réviseurs sont exceptés; à l’exception des avocats et des ecclésiastiques, le tiers soumis à une obligation de dénoncer ou
 délié de l’obligation de garder le secret a le devoir de collaborer, à moins
 qu’il ne rende vraisemblable que l’intérêt à garder le secret l’emporte sur
 l’intérêt à la manifestation de la vérité;
@@ -2751,7 +2756,7 @@ l’intérêt à la manifestation de la vérité;
 c.
 
 à l’établissement de faits qui lui ont été confiés en sa qualité officielle de
-fonctionnaire au sens de l’art. 110, al. 344, CP ou de membre d’une autorité,
+fonctionnaire au sens de l’art. 110, al. 346, CP ou de membre d’une autorité,
 ou dont il a eu connaissance dans l’exercice de ses fonctions; il doit collaborer s’il est soumis à une obligation de dénoncer ou si l’autorité dont il relève
 l’y a habilité;
 
@@ -2765,16 +2770,6 @@ e.
 lorsqu’il serait amené, en tant que collaborateur ou auxiliaire participant à la
 publication d’informations dans la partie rédactionnelle d’un média à caractère périodique à révéler l’identité de l’auteur ou le contenu et les sources de
 ses informations.
-Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
-(RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
-RS 311.0
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-37
-
-272
-
-Procédure civile
 
 2 Les titulaires d’autres droits de garder le secret qui sont protégés par la loi peuvent
 
@@ -2795,7 +2790,7 @@ lui infliger une amende d’ordre de 1000 francs au plus;
 
 b.
 
-le menacer de prendre les sanctions prévues à l’art. 292 CP45;
+le menacer de prendre les sanctions prévues à l’art. 292 CP47;
 
 c.
 
@@ -2808,6 +2803,20 @@ mettre les frais causés par le refus de collaborer à la charge du tiers.
 2 En cas de défaut, le tiers encourt les mêmes conséquences que s’il avait refusé de
 collaborer sans motif valable.
 3 Le tiers peut interjeter un recours contre la décision du tribunal.
+
+45
+46
+47
+
+RS 311.0
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 311.0
+
+37
+
+272
+
+Procédure civile
 
 Chapitre 3
 Section 1
@@ -2856,16 +2865,6 @@ Objet
 
 Toute personne qui n’a pas la qualité de partie peut témoigner sur des faits dont elle
 a eu une perception directe.
-45
-
-38
-
-RS 311.0
-
-272
-
-CPC
-
 Art. 170
 
 Citation
@@ -2883,12 +2882,23 @@ Forme de l’audition
 
 1 Le témoin est préalablement exhorté à répondre conformément à la vérité; s’il a au
 
-moins quatorze ans, il est rendu attentif aux conséquences pénales du faux témoignage (art. 307 CP46).
+moins quatorze ans, il est rendu attentif aux conséquences pénales du faux témoignage (art. 307 CP48).
 2 Chaque témoin est interrogé hors la présence des autres témoins; la confrontation
 est réservée.
 3 Le témoin doit s’exprimer librement; le tribunal peut l’autoriser à faire usage de
 
 documents écrits.
+
+48
+
+38
+
+RS 311.0
+
+Code de procédure civile
+
+272
+
 4 Le tribunal interdit aux témoins d’assister aux autres audiences, tant qu’ils gardent
 
 la qualité de témoin.
@@ -2927,17 +2937,6 @@ Témoignage-expertise
 
 Lorsqu’un témoin possède des connaissances spéciales, le tribunal peut également
 l’interroger aux fins d’apprécier les faits de la cause.
-
-46
-
-RS 311.0
-
-39
-
-272
-
-Procédure civile
-
 Art. 176
 
 Procès-verbal
@@ -2945,7 +2944,7 @@ Procès-verbal
 1 L’essentiel des dépositions est consigné au procès-verbal, qui est lu ou remis pour
 
 lecture au témoin et signé par celui-ci. Les questions complémentaires des parties
-qui ont été rejetées sont également portées au procès-verbal sur requête d’une partie.47
+qui ont été rejetées sont également portées au procès-verbal sur requête d’une partie.49
 2 Les dépositions peuvent de plus être enregistrées sur bandes magnétiques, vidéo ou
 
 par tout autre moyen technique approprié.
@@ -2954,7 +2953,22 @@ par tout autre moyen technique approprié.
 au sens de l’al. 2, le tribunal ou le membre du tribunal à qui l’administration des
 preuves est déléguée peut renoncer à lire le procès-verbal au témoin ou à le lui
 remettre pour lecture et à le lui faire signer. Les enregistrements doivent être versés
-au dossier et conservés avec le procès-verbal.48
+au dossier et conservés avec le procès-verbal.50
+
+49
+
+50
+
+Nouvelle teneur selon le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction
+des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281
+5293).
+Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+
+39
+
+272
+
+Procédure civile
 
 Section 3
 
@@ -2990,21 +3004,6 @@ lorsqu’il y a des raisons fondées de douter de l’authenticité du titre.
 
 ceux-ci doivent être signalés.
 
-47
-
-48
-
-40
-
-Nouvelle teneur selon le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction
-des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281
-5293).
-Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-
-272
-
-CPC
-
 Section 4
 
 Inspection
@@ -3028,6 +3027,10 @@ Procès-verbal
 L’inspection fait l’objet d’un procès-verbal. Celui-ci est accompagné, le cas échéant,
 de plans, de dessins, de photographies ou d’autres supports techniques de représentation.
 
+40
+
+Code de procédure civile
+
 Section 5
 
 Expertise
@@ -3035,6 +3038,8 @@ Expertise
 Art. 183
 
 Principes
+
+272
 
 1 Le tribunal peut, à la demande d’une partie ou d’office, demander une expertise à
 
@@ -3054,7 +3059,7 @@ Droits et devoirs de l’expert
 rapport dans le délai prescrit.
 2 Le tribunal rend l’expert attentif aux conséquences pénales d’un faux rapport au
 
-sens de l’art. 307 CP49 et de la violation du secret de fonction au sens de l’art. 320
+sens de l’art. 307 CP51 et de la violation du secret de fonction au sens de l’art. 320
 CP ainsi qu’aux conséquences d’un défaut ou d’une exécution lacunaire du mandat.
 3 L’expert a droit à une rémunération. La décision y relative peut faire l’objet d’un
 
@@ -3066,17 +3071,6 @@ Mandat
 1 Le tribunal instruit l’expert et lui soumet, par écrit ou de vive voix à l’audience, les
 
 questions soumises à expertise.
-
-49
-
-RS 311.0
-
-41
-
-272
-
-Procédure civile
-
 2 Il donne aux parties l’occasion de s’exprimer sur les questions soumises à expertise
 
 et de proposer qu’elles soient modifiées ou complétées.
@@ -3103,6 +3097,16 @@ Rapport de l’expert
 
 té oralement. L’expert peut en outre être cité à l’audience pour commenter son
 rapport écrit.
+51
+
+RS 311.0
+
+41
+
+272
+
+Procédure civile
+
 2 Le rapport de l’expert présenté oralement est consigné au procès-verbal; l’art. 176
 est applicable par analogie.
 3 Lorsque plusieurs experts sont mandatés, chacun fournit un rapport séparé à moins
@@ -3133,9 +3137,6 @@ arbitre.
 3 Le tribunal est lié par les faits constatés dans le rapport lorsque les conditions
 
 suivantes sont réunies:
-
-42
-
 a.
 
 le litige est à la libre disposition des parties;
@@ -3148,10 +3149,6 @@ c.
 
 le rapport a été établi avec impartialité et n’est entaché d’aucune erreur
 manifeste.
-
-272
-
-CPC
 
 Section 6
 
@@ -3174,6 +3171,13 @@ Interrogatoire des parties
 1 Le tribunal peut auditionner les deux parties ou l’une d’entre elles sur les faits de la
 
 cause.
+
+42
+
+Code de procédure civile
+
+272
+
 2 Les parties sont exhortées à répondre conformément à la vérité; le tribunal les rend
 
 attentives au fait qu’en cas de mensonge délibéré, elles peuvent être punies d’une
@@ -3188,7 +3192,7 @@ Déposition des parties
 parties ou l’une d’entre elles à faire une déposition.
 2 Les parties sont exhortées au préalable à répondre conformément à la vérité; le tribu-
 
-nal les rend attentives aux conséquences d’une fausse déclaration (art. 306 CP50).
+nal les rend attentives aux conséquences d’une fausse déclaration (art. 306 CP52).
 Art. 193
 
 Procès-verbal
@@ -3205,20 +3209,7 @@ Art. 194
 Principe
 
 1 Les tribunaux ont l’obligation de s’entraider.
-2 Ils correspondent directement entre eux51.
-
-50
-51
-
-RS 311.0
-L’autorité judiciaire suisse territorialement compétente en matière de commissions
-rogatoires se trouve en ligne à l’adresse suivante: www.elorge.admin.ch
-
-43
-
-272
-
-Procédure civile
+2 Ils correspondent directement entre eux53.
 
 Art. 195
 
@@ -3230,13 +3221,26 @@ Art. 196
 
 Entraide
 
-1 Le tribunal peut demander l’entraide. La requête est établie dans la langue officiel-
+1 Le tribunal peut demander l’entraide. La requête est établie dans la langue offi-
 
-le du tribunal requérant ou du tribunal requis.
+cielle du tribunal requérant ou du tribunal requis.
 2 Le tribunal requis informe le tribunal requérant ainsi que les parties sur le lieu et le
 
 jour où l’acte de procédure requis est accompli.
 3 Le tribunal requis peut exiger le remboursement de ses frais.
+
+52
+53
+
+RS 311.0
+L’autorité judiciaire suisse territorialement compétente en matière de commissions
+rogatoires se trouve en ligne à l’adresse suivante: www.elorge.admin.ch
+
+43
+
+272
+
+Procédure civile
 
 Partie 2
 Titre 1
@@ -3256,11 +3260,6 @@ Art. 198
 Exceptions
 
 La procédure de conciliation n’a pas lieu:
-
-52
-
-44
-
 a.
 
 dans la procédure sommaire;
@@ -3279,7 +3278,7 @@ dans les procédures concernant la dissolution du partenariat enregistré;
 
 e.
 
-en cas d’actions relevant de la LP52:
+en cas d’actions relevant de la LP54:
 1. en libération de dette (art. 83, al. 2 LP),
 2. en constatation (art. 85a LP),
 3. en revendication (art. 106 à 109 LP),
@@ -3293,11 +3292,6 @@ f.
 
 dans les litiges qui sont de la compétence d’une instance cantonale unique en
 vertu des art. 5 et 6;
-RS 281.1
-
-CPC
-
-272
 
 g.
 
@@ -3318,6 +3312,11 @@ les parties peuvent renoncer à la procédure de conciliation d’un commun acco
 2 Le demandeur peut décider unilatéralement de renoncer à la procédure de concilia-
 
 tion:
+
+54
+
+44
+
 a.
 
 lorsque le domicile ou le siège du défendeur se trouve à l’étranger;
@@ -3326,9 +3325,15 @@ b.
 
 lorsque le lieu de résidence du défendeur est inconnu;
 
+RS 281.1
+
+Code de procédure civile
+
 c.
 
-dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité53.
+272
+
+dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité55.
 
 Art. 200
 
@@ -3337,7 +3342,7 @@ Autorités paritaires de conciliation
 1 Dans les litiges relatifs aux baux à loyer ou à ferme d’habitations ou de locaux
 
 commerciaux, l’autorité de conciliation se compose d’un président et de représentants siégeant paritairement.
-2 Dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité54, l’autorité de
+2 Dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité56, l’autorité de
 conciliation se compose d’un président et d’une représentation paritaire d’employeurs et d’employés des secteurs privé et public, l’ensemble des représentants
 étant constitué d’un nombre égal d’hommes et de femmes.
 
@@ -3367,18 +3372,6 @@ sée dans la forme prévue à l’art. 130 ou dictée au procès-verbal à l’a
 2 La requête de conciliation contient la désignation de la partie adverse, les conclu-
 
 sions et la description de l’objet du litige.
-53
-54
-
-RS 151.1
-RS 151.1
-
-45
-
-272
-
-Procédure civile
-
 3 L’autorité de conciliation notifie sans retard la requête à la partie adverse et cite
 
 simultanément les parties à l’audience.
@@ -3397,6 +3390,18 @@ de l’échange d’écritures.
 
 tés; elle peut procéder à une inspection. Elle peut également administrer les autres
 preuves qui lui sont offertes si une proposition de jugement au sens de l’art. 210 ou
+55
+56
+
+RS 151.1
+RS 151.1
+
+45
+
+272
+
+Procédure civile
+
 une décision au sens de l’art. 212 est envisagée, à condition que la procédure ne s’en
 trouve pas substantiellement retardée.
 3 L’audience n’est pas publique. Dans les affaires au sens de l’art. 200, l’autorité de
@@ -3411,9 +3416,9 @@ Art. 204
 Comparution personnelle
 
 1 Les parties doivent comparaître en personne à l’audience de conciliation.
-2 Elles peuvent se faire assister d’un conseil juridique ou d’une personne de confian-
+2 Elles peuvent se faire assister d’un conseil juridique ou d’une personne de con-
 
-ce.
+fiance.
 3 Sont dispensées de comparaître personnellement et peuvent se faire représenter:
 
 a.
@@ -3443,13 +3448,6 @@ Confidentialité de la procédure
 2 La prise en compte des dépositions dans une proposition de jugement ou une
 
 décision de l’autorité de conciliation est réservée.
-
-46
-
-272
-
-CPC
-
 Art. 206
 
 Défaut
@@ -3469,6 +3467,8 @@ Frais de la procédure de conciliation
 
 1 Les frais de la procédure de conciliation sont mis à la charge du demandeur:
 
+46
+
 a.
 
 lorsqu’il retire sa requête;
@@ -3477,7 +3477,11 @@ b.
 
 lorsque l’affaire est rayée du rôle en raison d’un défaut;
 
+Code de procédure civile
+
 c.
+
+272
 
 lorsqu’une autorisation de procéder est délivrée.
 
@@ -3504,9 +3508,9 @@ Art. 209
 
 Autorisation de procéder
 
-1 Lorsque la tentative de conciliation n’aboutit pas, l’autorité de conciliation consi-
+1 Lorsque la tentative de conciliation n’aboutit pas, l’autorité de conciliation con-
 
-gne l’échec au procès-verbal et délivre l’autorisation de procéder:
+signe l’échec au procès-verbal et délivre l’autorisation de procéder:
 a.
 
 au bailleur en cas de contestation d’une augmentation du loyer ou du fermage;
@@ -3523,8 +3527,7 @@ les noms et les adresses des parties et, le cas échéant, de leurs représentan
 
 b.
 
-les conclusions du demandeur, la description de l’objet du litige et les
-conclusions reconventionnelles éventuelles;
+les conclusions du demandeur, la description de l’objet du litige et les conclusions reconventionnelles éventuelles;
 
 c.
 
@@ -3533,11 +3536,6 @@ la date de l’introduction de la procédure de conciliation;
 d.
 
 la décision sur les frais de la procédure de conciliation;
-47
-
-272
-
-Procédure civile
 
 e.
 
@@ -3556,6 +3554,12 @@ d’habitations ou de locaux commerciaux et aux baux à ferme agricoles. Les aut
 délais d’action légaux ou judiciaires prévus dans les dispositions spéciales sont
 réservés.
 
+47
+
+272
+
+Procédure civile
+
 Chapitre 4
 
 Proposition de jugement et décision
@@ -3568,13 +3572,11 @@ Proposition de jugement
 
 a.
 
-dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité55;
+dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité57;
 
 b.
 
-dans les litiges relatifs aux baux à loyer ou à ferme d’habitations ou de locaux commerciaux et aux baux à ferme agricoles en ce qui concerne la
-consignation du loyer ou du fermage, la protection contre les loyers ou les
-fermages abusifs, la protection contre les congés ou la prolongation du bail à
+dans les litiges relatifs aux baux à loyer ou à ferme d’habitations ou de locaux commerciaux et aux baux à ferme agricoles en ce qui concerne la consignation du loyer ou du fermage, la protection contre les loyers ou les fermages abusifs, la protection contre les congés ou la prolongation du bail à
 loyer ou à ferme;
 
 c.
@@ -3611,17 +3613,6 @@ au demandeur dans les autres cas.
 
 délais, la proposition de jugement est considérée comme reconnue et déploie les
 effets d’une décision entrée en force.
-
-55
-
-48
-
-RS 151.1
-
-272
-
-CPC
-
 4 Les parties sont informées des effets prévus aux al. 1 à 3 dans la proposition de
 
 jugement.
@@ -3634,6 +3625,14 @@ Décision
 litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2000 francs.
 2 La procédure est orale.
 
+57
+
+48
+
+RS 151.1
+
+Code de procédure civile
+
 Titre 2
 
 Médiation
@@ -3641,6 +3640,8 @@ Médiation
 Art. 213
 
 Médiation remplaçant la procédure de conciliation
+
+272
 
 1 Si toutes les parties en font la demande, la procédure de conciliation est remplacée
 
@@ -3681,13 +3682,6 @@ Ratification de l’accord
 
 Les parties peuvent demander la ratification de l’accord conclu dans le cadre de la
 médiation. L’accord ratifié a les effets d’une décision entrée en force.
-
-49
-
-272
-
-Procédure civile
-
 Art. 218
 
 Frais de la médiation
@@ -3705,6 +3699,12 @@ b.
 le tribunal recommande le recours à la médiation.
 
 3 Le droit cantonal peut prévoir des dispenses de frais supplémentaires.
+
+49
+
+272
+
+Procédure civile
 
 Titre 3
 Chapitre 1
@@ -3775,12 +3775,6 @@ un bordereau des preuves invoquées.
 
 3 La demande peut contenir une motivation juridique.
 
-50
-
-272
-
-CPC
-
 Art. 222
 
 Réponse
@@ -3796,7 +3790,13 @@ allégués dans la demande sont reconnus ou contestés.
 déterminées (art. 125).
 4 Il notifie la réponse au demandeur.
 
+50
+
+Code de procédure civile
+
 Art. 223
+
+272
 
 Défaut de réponse
 
@@ -3813,9 +3813,9 @@ Demande reconventionnelle
 1 Le défendeur peut déposer une demande reconventionnelle dans sa réponse si la
 
 prétention qu’il invoque est soumise à la même procédure que la demande principale.
-2 Lorsque la valeur litigieuse de la demande reconventionnelle dépasse la compéten-
+2 Lorsque la valeur litigieuse de la demande reconventionnelle dépasse la compé-
 
-ce matérielle du tribunal, les deux demandes sont transmises au tribunal compétent.
+tence matérielle du tribunal, les deux demandes sont transmises au tribunal compétent.
 3 Si
 
 une demande reconventionnelle est introduite, le tribunal fixe un délai au
@@ -3845,12 +3845,6 @@ Modification de la demande
 1 La demande peut être modifiée si la prétention nouvelle ou modifiée relève de la
 
 même procédure et que l’une des conditions suivantes est remplie:
-51
-
-272
-
-Procédure civile
-
 a.
 
 la prétention nouvelle ou modifiée présente un lien de connexité avec la dernière prétention;
@@ -3865,6 +3859,12 @@ rielle du tribunal, celui-ci la transmet au tribunal compétent.
 3 La demande peut être restreinte en tout état de la cause; le tribunal saisi reste
 
 compétent.
+
+51
+
+272
+
+Procédure civile
 
 Chapitre 3
 
@@ -3923,13 +3923,6 @@ Art. 231
 Administration des preuves
 
 Le tribunal administre les preuves après les premières plaidoiries.
-
-52
-
-272
-
-CPC
-
 Art. 232
 
 Plaidoiries finales
@@ -3945,7 +3938,13 @@ Art. 233
 Renonciation aux débats principaux
 
 Les parties peuvent, d’un commun accord, renoncer aux débats principaux.
+52
+
+Code de procédure civile
+
 Art. 234
+
+272
 
 Défaut à l’audience des débats principaux
 
@@ -3996,12 +3995,6 @@ la signature du préposé au procès-verbal.
 gnés dans leur substance. Ils peuvent au surplus être enregistrés sur bandes magnétiques, vidéo ou par tout autre moyen technique approprié.
 3 Le tribunal statue sur les requêtes de rectification du procès-verbal.
 
-53
-
-272
-
-Procédure civile
-
 Chapitre 5
 
 Décision
@@ -4024,6 +4017,13 @@ Décision incidente
 
 rait prendre une décision contraire qui mettrait fin au procès et permettrait de réaliser
 une économie de temps ou de frais appréciable.
+
+53
+
+272
+
+Procédure civile
+
 2 La décision incidente est sujette à recours immédiat; elle ne peut être attaquée
 ultérieurement dans le recours contre la décision finale.
 
@@ -4083,14 +4083,7 @@ en notifiant le dispositif écrit.
 
 délai de dix jours à compter de la communication de la décision. Si la motivation
 n’est pas demandée, les parties sont considérées avoir renoncé à l’appel ou au recours.
-
-54
-
-272
-
-CPC
-
-3 Les dispositions de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral56 concernant la notification des décisions pouvant faire l’objet d’un recours devant le Tribunal fédéral sont réservées.
+3 Les dispositions de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral58 concernant la notification des décisions pouvant faire l’objet d’un recours devant le Tribunal fédéral sont réservées.
 
 Art. 240
 
@@ -4110,6 +4103,16 @@ Transaction, acquiescement et désistement d’action
 1 Toute transaction, tout acquiescement et tout désistement d’action consignés au
 
 procès-verbal par le tribunal doivent être signés par les parties.
+58
+
+54
+
+RS 173.110
+
+Code de procédure civile
+
+272
+
 2 Une transaction, un acquiescement ou un désistement d’action a les effets d’une
 
 décision entrée en force.
@@ -4135,48 +4138,34 @@ Champ d’application
 gieuse ne dépasse pas 30 000 francs.
 2 Elle s’applique quelle que soit la valeur litigieuse:
 
-56
-57
-58
-
 a.
 
-aux litiges relevant de la loi du 24 mars 1995 sur l’égalité57;
+aux litiges relevant de la loi du 24 mars 1995 sur l’égalité59;
 
 b.
 
 aux litiges portant sur des violences, des menaces ou du harcèlement au sens
-de l’art. 28b CC58;
+de l’art. 28b CC60;
 
 c.
 
 aux litiges portant sur des baux à loyer ou à ferme d’habitations et de locaux
-commerciaux et sur des baux à ferme agricoles en ce qui concerne la consignation du loyer ou du fermage, la protection contre les loyers ou les fermages abusifs, la protection contre les congés ou la prolongation du bail à loyer
-ou à ferme;
-
-RS 173.110
-RS 151.1
-RS 210
-
-55
-
-272
-
-Procédure civile
+commerciaux et sur des baux à ferme agricoles en ce qui concerne la consignation du loyer ou du fermage, la protection contre les loyers ou les fermages abusifs, la protection contre les congés ou la prolongation du bail à
+loyer ou à ferme;
 
 d.
 
 aux litiges portant sur le droit d’accès aux données prévu par la loi fédérale
-du 19 juin 1992 sur la protection des données59;
+du 19 juin 1992 sur la protection des données61;
 
 e.
 
-aux litiges relevant de la loi du 17 décembre 1993 sur la participation60;
+aux litiges relevant de la loi du 17 décembre 1993 sur la participation62;
 
 f.
 
 aux litiges portant sur des assurances complémentaires à l’assurance-maladie
-sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie61.
+sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie63.
 
 3 La procédure simplifiée ne s’applique pas aux litiges pour lesquels sont compétents
 une instance cantonale unique au sens des art. 5 et 8 ou le tribunal de commerce au
@@ -4190,8 +4179,24 @@ Demande simplifiée
 
 procès-verbal au tribunal. Elle contient:
 a.
+59
+60
+61
+62
+63
 
 la désignation des parties;
+RS 151.1
+RS 210
+RS 235.1
+RS 822.14
+RS 832.10
+
+55
+
+272
+
+Procédure civile
 
 b.
 
@@ -4245,20 +4250,6 @@ autant que possible lors de la première audience.
 2 Si les circonstances l’exigent, le tribunal peut ordonner un échange d’écritures et
 
 tenir des audiences d’instruction.
-59
-60
-61
-
-56
-
-RS 235.1
-RS 822.14
-RS 832.10
-
-272
-
-CPC
-
 Art. 247
 
 Etablissement des faits
@@ -4267,6 +4258,8 @@ Etablissement des faits
 
 tions insuffisantes et à désigner les moyens de preuve.
 2 Le tribunal établit les faits d’office:
+
+56
 
 a.
 
@@ -4278,6 +4271,8 @@ lorsque la valeur litigieuse ne dépasse pas 30 000 francs:
 1. dans les autres litiges portant sur des baux à loyer et à ferme d’habitations et de locaux commerciaux et sur des baux à ferme agricoles,
 2. dans les autres litiges portant sur un contrat de travail.
 
+Code de procédure civile
+
 Titre 5
 Chapitre 1
 
@@ -4287,6 +4282,8 @@ Champ d’application
 Art. 248
 
 Principe
+
+272
 
 La procédure sommaire s’applique:
 a.
@@ -4314,22 +4311,37 @@ Art. 249
 Code civil
 
 La procédure sommaire s’applique notamment dans les affaires suivantes:
-a.62 droit des personnes:
+a.64 droit des personnes:
 1. fixation du délai de ratification des actes du mineur ou de la personne
-sous curatelle de portée générale (art. 19a CC63),
+sous curatelle de portée générale (art. 19a CC65),
 2. exercice du droit de réponse (art. 28l CC),
 3. déclaration d’absence (art. 35 à 38 CC),
 4. modification d’une inscription dans les registres de l’état civil (art. 42
 CC);
-b.64 …
-c.
+b.66 …
 
-62
-63
 64
+65
+66
+
+c.
 
 droit des successions:
 1. consignation d’un testament oral (art. 507 CC),
+2. dépôt de sûretés en cas de succession d’une personne déclarée absente
+(art. 546 CC),
+3. sursis au partage et mesures conservatoires visant à protéger les droits
+des cohéritiers d’un insolvable (art. 604, al. 2 et 3, CC);
+
+d.
+
+droits réels:
+1. actes d’administration nécessaires au maintien de la valeur et de l’utilité
+de la chose en copropriété (art. 647, al. 2, ch. 1, CC),
+2. inscription de droits réels immobiliers acquis par prescription extraordinaire (art. 662 CC),
+3. annulation de l’opposition des copropriétaires aux décisions relatives à
+un étage (art. 712c, al. 3, CC),
+
 Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
 RS 210
@@ -4342,22 +4354,9 @@ FF 2006 6841; RO 2011 725; FF 2006 6635).
 
 Procédure civile
 
-2.
-3.
-d.
+4.
 
-dépôt de sûretés en cas de succession d’une personne déclarée absente
-(art. 546 CC),
-sursis au partage et mesures conservatoires visant à protéger les droits
-des cohéritiers d’un insolvable (art. 604, al. 2 et 3, CC);
-
-droits réels:
-1. actes d’administration nécessaires au maintien de la valeur et de l’utilité
-de la chose en copropriété (art. 647, al. 2, ch. 1, CC),
-2. inscription de droits réels immobiliers acquis par prescription extraordinaire (art. 662 CC),
-3. annulation de l’opposition des copropriétaires aux décisions relatives à
-un étage (art. 712c, al. 3, CC),
-4. nomination et révocation de l’administrateur de la propriété par étages
+nomination et révocation de l’administrateur de la propriété par étages
 (art. 712q et 712r CC),
 5. inscription provisoire d’hypothèques légales (art. 712i, 779d, 779k et
 837 à 839 CC),
@@ -4367,55 +4366,38 @@ de la possession (art. 760 et 762 CC),
 (art. 766 CC),
 8. mesures en faveur du créancier gagiste (art. 808, al. 1 et 2, et 809 à 811
 CC),
-9.65 mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
-10.66annulation de la cédule hypothécaire (art. 856 et 865 CC),
+9.67 mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
+10.68annulation de la cédule hypothécaire (art. 856 et 865 CC),
 11. annotation de restrictions au droit d’aliéner et inscriptions provisoires
 en cas de contestation (art. 960, al. 1, ch. 1, 961, al. 1, ch. 1, et 966,
 al. 2, CC).
-
 Art. 250
 
 Code des obligations
 
 La procédure sommaire s’applique notamment dans les affaires suivantes:
-a.
-
-65
-
-66
 
 67
 
+68
+
+69
+70
+
 58
 
+a.
+
 partie générale:
-1. dépôt en justice d’une procuration éteinte (art. 36, al. 1, CO67),
+1. dépôt en justice d’une procuration éteinte (art. 36, al. 1, CO69),
 2. fixation d’un délai convenable pour la fourniture de sûretés (art. 83,
 al. 2, CO),
 3. consignation et vente de la chose due en cas de demeure du créancier
 (art. 92, al. 2, et 93, al. 2, CO),
-Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de
-registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637;
-FF 2007 5015)
-Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de
-registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637;
-FF 2007 5015)
-RS 220
-
-272
-
-CPC
-
-4.
-5.
-6.
-
-68
-
-autorisation de l’exécution par un tiers (art. 98 CO),
-fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 168,
+4. autorisation de l’exécution par un tiers (art. 98 CO),
+5. fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 170,
 CO),
-consignation du montant d’une créance dont la propriété est contestée
+6. consignation du montant d’une créance dont la propriété est contestée
 (art. 168, al. 1, CO);
 
 b.
@@ -4423,19 +4405,40 @@ b.
 partie spéciale:
 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO),
-3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
-4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO),
-5. fixation d’un délai pour la publication d’une édition nouvelle d’une
-œuvre littéraire ou artistique (art. 383, al. 3, CO),
-6. restitution de l’objet d’un séquestre (art. 480 CO),
-7. couverture par gage d’une créance garantie par cautionnement solidaire
-(art. 496, al. 2, CO),
-8. suspension de la poursuite contre la caution moyennant sûretés
-(art. 501, al. 2, CO),
-9. fourniture de sûretés par le débiteur et libération de la caution (art. 506
-CO);
 
+Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de
+registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637;
+FF 2007 5015)
+Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de
+registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637;
+FF 2007 5015)
+RS 220
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+Code de procédure civile
+
+3.
+4.
+5.
+6.
+7.
+8.
+9.
 c.
+
+272
+
+fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
+désignation d’un expert pour examen de l’ouvrage (art. 367 CO),
+fixation d’un délai pour la publication d’une édition nouvelle d’une
+œuvre littéraire ou artistique (art. 383, al. 3, CO),
+restitution de l’objet d’un séquestre (art. 480 CO),
+couverture par gage d’une créance garantie par cautionnement solidaire
+(art. 496, al. 2, CO),
+suspension de la poursuite contre la caution moyennant sûretés
+(art. 501, al. 2, CO),
+fourniture de sûretés par le débiteur et libération de la caution (art. 506
+CO);
 
 droit des sociétés:
 1. retrait provisoire du pouvoir de représenter la société (art. 565, al. 2,
@@ -4452,33 +4455,25 @@ CO),
 6. fixation d’un délai lorsque le nombre des membres est insuffisant ou
 que des organes requis font défaut (art. 731b, 819 et 908 CO),
 7. obligation de renseigner les actionnaires et les créanciers d’une société
-anonyme, les associés de la société à responsabilité limitée et les membres de la société coopérative (art. 697, al. 4, 697h, al. 2, 802, al. 4, et
-857, al. 3, CO),
+anonyme, les associés de la société à responsabilité limitée et les
+membres de la société coopérative (art. 697, al. 4, 697h, al. 2, 802, al. 4,
+et 857, al. 3, CO),
 8. contrôle spécial de la société anonyme (art. 697a à 697g CO),
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
+9. convocation de l’assemblée générale de la société anonyme ou de la
+société coopérative et inscription d’un objet à l’ordre du jour et convocation de l’assemblée générale de la société à responsabilité limitée
+(art. 699, al. 4, 805, al. 5, ch. 2, et 881, al. 3, CO),
+10. désignation d’un représentant de la société en cas d’action en annulation d’une décision de l’assemblée générale intentée par son administration (art. 706a, al. 2, 808c et 891, al. 1, CO),
+11. désignation et révocation de l’organe de révision (art. 731b CO),
+12. consignation du montant de créances en cas de liquidation (art. 744,
+770, 826, al. 2, et 913 CO),
+13. révocation des administrateurs et des contrôleurs de la société coopérative (art. 890, al. 2, CO);
 59
 
 272
 
 Procédure civile
 
-9.
-
-10.
-11.
-12.
-13.
 d.
-
-convocation de l’assemblée générale de la société anonyme ou de la
-société coopérative et inscription d’un objet à l’ordre du jour et convocation de l’assemblée générale de la société à responsabilité limitée
-(art. 699, al. 4, 805, al. 5, ch. 2, et 881, al. 3, CO),
-désignation d’un représentant de la société en cas d’action en annulation d’une décision de l’assemblée générale intentée par son administration (art. 706a, al. 2, 808c et 891, al. 1, CO),
-désignation et révocation de l’organe de révision (art. 731b CO),
-consignation du montant de créances en cas de liquidation (art. 744,
-770, 826, al. 2, et 913 CO),
-révocation des administrateurs et des contrôleurs de la société coopérative (art. 890, al. 2, CO);
 
 papiers-valeurs:
 1. annulation de papiers-valeurs (art. 981 CO),
@@ -4492,8 +4487,7 @@ créanciers (art. 1165, al. 3 et 4, CO).
 
 Art. 251
 
-Loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite
+Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite
 
 La procédure sommaire s’applique notamment dans les affaires suivantes:
 a.
@@ -4503,7 +4497,7 @@ séquestre et de concordat;
 
 b.
 
-admission de l’opposition tardive (art. 77, al. 3, LP69) et de l’opposition dans
+admission de l’opposition tardive (art. 77, al. 3, LP71) et de l’opposition dans
 la procédure pour effets de change (art. 181 LP);
 
 c.
@@ -4527,17 +4521,6 @@ Art. 252
 Requête
 
 1 La procédure est introduite par une requête.
-
-69
-
-60
-
-RS 281.1
-
-272
-
-CPC
-
 2 La requête doit être déposée dans les formes prescrites à l’art. 130; dans les cas
 
 simples ou urgents, elle peut être dictée au procès-verbal au tribunal.
@@ -4554,6 +4537,10 @@ Moyens de preuve
 1 La preuve est rapportée par titres.
 2 D’autres moyens de preuve sont admissibles dans les cas suivants:
 
+71
+
+60
+
 a.
 
 leur administration ne retarde pas sensiblement la procédure;
@@ -4562,7 +4549,13 @@ b.
 
 le but de la procédure l’exige;
 
+RS 281.1
+
+Code de procédure civile
+
 c.
+
+272
 
 le tribunal établit les faits d’office.
 
@@ -4613,12 +4606,6 @@ la situation juridique est claire.
 
 pas être appliquée.
 
-61
-
-272
-
-Procédure civile
-
 Chapitre 4
 
 Mise à ban générale
@@ -4639,6 +4626,12 @@ Art. 259
 Avis
 
 La mise à ban est publiée et placée de manière bien visible sur l’immeuble.
+61
+
+272
+
+Procédure civile
+
 Art. 260
 
 Opposition
@@ -4682,9 +4675,6 @@ Objet
 
 Le tribunal peut ordonner toute mesure provisionnelle propre à prévenir ou à faire
 cesser le préjudice, notamment les mesures suivantes:
-
-62
-
 a.
 
 interdiction;
@@ -4692,10 +4682,6 @@ interdiction;
 b.
 
 ordre de cessation d’un état de fait illicite;
-
-272
-
-CPC
 
 c.
 
@@ -4722,6 +4708,13 @@ Sûretés et dommages-intérêts
 1 Le tribunal peut astreindre le requérant à fournir des sûretés si les mesures provi-
 
 sionnelles risquent de causer un dommage à la partie adverse.
+
+62
+
+Code de procédure civile
+
+272
+
 2 Le requérant répond du dommage causé par des mesures provisionnelles injusti-
 
 fiées. S’il prouve qu’il les a demandées de bonne foi, le tribunal peut réduire les
@@ -4753,7 +4746,8 @@ Le tribunal ne peut ordonner de mesures provisionnelles contre un média à cara
 périodique qu’aux conditions suivantes:
 a.
 
-l’atteinte est imminente et propre à causer un préjudice particulièrement grave;
+l’atteinte est imminente et propre à causer un préjudice particulièrement
+grave;
 
 b.
 
@@ -4768,13 +4762,6 @@ Art. 267
 Exécution
 
 Le tribunal qui a ordonné les mesures provisionnelles prend également les dispositions d’exécution qui s’imposent.
-
-63
-
-272
-
-Procédure civile
-
 Art. 268
 
 Modification et révocation
@@ -4790,18 +4777,25 @@ Art. 269
 Dispositions réservées
 
 Sont réservées les dispositions:
+
+63
+
+272
+
+Procédure civile
+
 a.
 
-de la LP70 concernant les mesures conservatoires lors de l’exécution de
+de la LP72 concernant les mesures conservatoires lors de l’exécution de
 créances pécuniaires;
 
 b.
 
-du CC71 concernant les mesures de sûreté en matière de successions;
+du CC73 concernant les mesures de sûreté en matière de successions;
 
 c.
 
-de la loi fédérale du 25 juin 1954 sur les brevets d’invention72 en cas
+de la loi fédérale du 25 juin 1954 sur les brevets d’invention74 en cas
 d’action en octroi de licence.
 
 Section 2
@@ -4811,9 +4805,9 @@ Mémoire préventif
 Art. 270
 1 Quiconque a une raison de croire qu’une mesure superprovisionnelle, un séquestre
 
-au sens des art. 271 à 281 de la LP73 ou toute autre mesure sera requise contre lui
+au sens des art. 271 à 281 de la LP75 ou toute autre mesure sera requise contre lui
 sans audition préalable peut se prononcer par anticipation en déposant un mémoire
-préventif.74
+préventif.76
 2 Le mémoire préventif est communiqué à l’autre partie uniquement si celle-ci
 introduit une procédure.
 3 Le mémoire est caduc six mois après son dépôt.
@@ -4830,29 +4824,20 @@ Champ d’application
 
 Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesures
 protectrices de l’union conjugale, notamment:
-70
-71
+
 72
 73
 74
+75
+76
+
+77
 
 64
 
-RS 281.1
-RS 210
-RS 232.14
-RS 281.1
-Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
-oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
-FF 2009 1497).
-
-272
-
-CPC
-
 a.
 
-aux mesures prévues aux art. 172 à 179 CC75;
+aux mesures prévues aux art. 172 à 179 CC77;
 
 b.
 
@@ -4872,6 +4857,18 @@ revenus, ses biens et ses dettes (art. 170, al. 2, CC);
 e.
 
 au prononcé de la séparation de biens et au rétablissement du régime antérieur (art. 185, 187, al. 2, 189 et 191 CC);
+RS 281.1
+RS 210
+RS 232.14
+RS 281.1
+Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
+oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
+FF 2009 1497).
+RS 210
+
+Code de procédure civile
+
+272
 
 f.
 
@@ -4922,17 +4919,6 @@ Introduction
 
 La procédure de divorce est introduite par le dépôt d’une requête commune ou d’une
 demande unilatérale tendant au divorce.
-
-75
-
-RS 210
-
-65
-
-272
-
-Procédure civile
-
 Art. 275
 
 Suspension de la vie commune
@@ -4955,6 +4941,12 @@ modification ou leur révocation.
 3 Le tribunal peut ordonner des mesures provisionnelles après la dissolution du
 
 mariage, tant que la procédure relative aux effets du divorce n’est pas close.
+65
+
+272
+
+Procédure civile
+
 Art. 277
 
 Etablissement des faits
@@ -4992,9 +4984,6 @@ Convention de partage des prestations de sortie
 1 Le tribunal ratifie la convention de partage des prestations de sortie prévues par la
 
 prévoyance professionnelle aux conditions suivantes:
-
-66
-
 a.
 
 les époux se sont entendus sur le partage et les modalités de son exécution;
@@ -5008,10 +4997,6 @@ réalisable;
 c.
 
 le tribunal est convaincu que la convention est conforme à la loi.
-
-272
-
-CPC
 
 2 Le tribunal communique aux institutions de prévoyance professionnelle les dispo-
 
@@ -5027,9 +5012,19 @@ Désaccord sur le partage des prestations de sortie
 
 1 En l’absence de convention et si le montant des prestations de sortie est fixé, le
 
-tribunal statue sur le partage conformément aux dispositions du CC76 (art. 122 et
+tribunal statue sur le partage conformément aux dispositions du CC78 (art. 122 et
 123 CC, en relation avec les art. 22 et 22a de la loi du 17 déc. 1993 sur le libre
-passage77), établit le montant à transférer et demande aux institutions de prévoyance
+78
+
+66
+
+RS 210
+
+Code de procédure civile
+
+272
+
+passage79), établit le montant à transférer et demande aux institutions de prévoyance
 professionnelle concernées, en leur fixant un délai à cet effet, une attestation du
 caractère réalisable du régime envisagé.
 2 L’art. 280, al. 2 est applicable par analogie.
@@ -5084,18 +5079,6 @@ la vie.
 
 juridiction de recours peut également réexaminer les contributions d’entretien
 allouées aux enfants, même si elles ne font pas l’objet du recours.
-76
-77
-
-RS 210
-RS 831.42
-
-67
-
-272
-
-Procédure civile
-
 Art. 283
 
 Décision unique
@@ -5108,9 +5091,22 @@ Art. 284
 
 Modification des effets du divorce ayant force de chose jugée
 
-1 La modification de la décision est régie par les art. 129 et 134 CC78 s’agissant des
+1 La modification de la décision est régie par les art. 129 et 134 CC80 s’agissant des
 
 conditions et de la compétence à raison de la matière.
+
+79
+80
+
+RS 831.42
+RS 210
+
+67
+
+272
+
+Procédure civile
+
 2 Les modifications qui ne sont pas contestées peuvent faire l’objet d’une convention
 
 écrite des parties; les dispositions du code civil concernant le sort des enfants sont
@@ -5165,22 +5161,12 @@ sur lesquels subsiste un désaccord.
 n’ont pas fait l’objet d’un accord.
 3 Au surplus, l’art. 285 est applicable par analogie.
 
-78
-
-68
-
-RS 210
-
-272
-
-CPC
-
-Art. 28779
+Art. 28781
 
 Audition des parties
 
 Si la requête est complète, le tribunal convoque les parties à une audition. Celle-ci
-est régie par le CC80.
+est régie par le CC82.
 Art. 288
 
 Suite de la procédure et décision
@@ -5190,12 +5176,27 @@ Suite de la procédure et décision
 nonce le divorce et ratifie la convention.
 2 Si les effets du divorce sont contestés, la suite de la procédure les concernant est
 
-contradictoire.81 Les rôles de demandeur et de défendeur dans la procédure peuvent
+contradictoire.83 Les rôles de demandeur et de défendeur dans la procédure peuvent
 être attribués aux parties par le tribunal.
+81
+
+82
+
+68
+
+Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la
+procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011
+(RO 2010 281 1861; FF 2008 1767 1783).
+RS 210
+
+Code de procédure civile
+
+272
+
 3 Si les conditions du divorce sur requête commune ne sont pas remplies, le tribunal
 
 rejette la requête commune de divorce et impartit à chaque époux un délai pour
-introduire une action en divorce.82 La litispendance et, le cas échéant, les mesures
+introduire une action en divorce.84 La litispendance et, le cas échéant, les mesures
 provisionnelles sont maintenues pendant ce délai.
 Art. 289
 
@@ -5213,16 +5214,6 @@ Dépôt de la demande
 
 La demande unilatérale de divorce peut être déposée sans motivation écrite. Elle
 contient:
-
-79
-
-80
-81
-
-82
-
-83
-
 a.
 
 les noms et adresses des époux et, le cas échéant, la désignation de leur
@@ -5231,7 +5222,7 @@ représentant;
 b.
 
 la conclusion consistant à demander la dissolution du mariage et l’énoncé du
-motif de divorce (art. 114 ou 115 CC83);
+motif de divorce (art. 114 ou 115 CC85);
 
 c.
 
@@ -5244,24 +5235,8 @@ les conclusions relatives aux enfants;
 e.
 
 les pièces nécessaires;
-Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la
-procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011
-(RO 2010 281 1861; FF 2008 1767 1783).
-RS 210
-Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la
-procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011
-(RO 2010 281 1861; FF 2008 1767 1783).
-Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la
-procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011
-(RO 2010 281 1861; FF 2008 1767 1783).
-RS 210
 
-69
-
-272
 f.
-
-Procédure civile
 
 la date et les signatures.
 
@@ -5277,6 +5252,27 @@ Audience de conciliation
 
 fixe un délai au demandeur pour déposer une motivation écrite. Si le délai n’est pas
 respecté, la demande est déclarée sans objet et rayée du rôle.
+
+83
+
+84
+
+85
+
+Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la
+procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011
+(RO 2010 281 1861; FF 2008 1767 1783).
+Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la
+procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011
+(RO 2010 281 1861; FF 2008 1767 1783).
+RS 210
+
+69
+
+272
+
+Procédure civile
+
 Art. 292
 
 Transformation en divorce sur requête commune
@@ -5322,13 +5318,6 @@ Art. 295
 Principe
 
 La procédure simplifiée s’applique aux procédures indépendantes.
-
-70
-
-272
-
-CPC
-
 Art. 296
 
 Maxime inquisitoire et maxime d’office
@@ -5350,6 +5339,13 @@ Art. 297
 Audition des parents et médiation
 
 1 Le tribunal entend les parents personnellement pour régler le sort des enfants.
+
+70
+
+Code de procédure civile
+
+272
+
 2 Il peut exhorter les parents à tenter une médiation.
 
 Art. 298
@@ -5376,30 +5372,15 @@ teur expérimenté dans le domaine de l’assistance et en matière juridique.
 2 Le tribunal examine s’il doit instituer une curatelle, en particulier dans les cas
 
 suivants:
-a.84 les parents déposent des conclusions différentes relatives à l’attribution de
+a.86 les parents déposent des conclusions différentes relatives à l’attribution de
 l’autorité parentale ou de la garde ou à des questions importantes concernant
 leurs relations personnelles avec l’enfant;
-b.85 l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
-
-84
-85
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
-vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
-Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
-(RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
-
-71
-
-272
-
-Procédure civile
-
+b.87 l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
 c.
 
 le tribunal, sur la base de l’audition des parents ou de l’enfant ou pour
 d’autres raisons:
-1.86 doute sérieusement du bien-fondé des conclusions communes des parents concernant l’attribution de l’autorité parentale ou de la garde ou la
+1.88 doute sérieusement du bien-fondé des conclusions communes des parents concernant l’attribution de l’autorité parentale ou de la garde ou la
 façon dont leurs relations personnelles avec l’enfant sont réglées,
 2. envisage d’ordonner une mesure de protection de l’enfant.
 
@@ -5411,10 +5392,29 @@ Art. 300
 Compétences du représentant
 
 Le représentant de l’enfant peut déposer des conclusions et interjeter recours lorsqu’il s’agit:
-a.87 de décisions relatives à l’attribution de l’autorité parentale ou de la garde;
+a.89 de décisions relatives à l’attribution de l’autorité parentale ou de la garde;
 b.
+86
+87
+88
+89
 
 de questions importantes concernant les relations personnelles;
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013
+(RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+
+71
+
+272
+
+Procédure civile
 
 c.
 
@@ -5433,7 +5433,7 @@ b.
 
 à l’enfant, s’il est âgé de quatorze ans au moins;
 
-c.88 le cas échéant, au curateur si la décision concerne l’attribution de l’autorité
+c.90 le cas échéant, au curateur si la décision concerne l’attribution de l’autorité
 parentale ou de la garde, des questions importantes relatives aux relations
 personnelles ou des mesures de protection de l’enfant.
 
@@ -5449,34 +5449,15 @@ Champ d’application
 
 a.
 
-86
-87
-88
-89
-90
-
-72
-
-aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants89 et de
-la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la
-garde des enfants90;
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
-vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
-vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
-vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315).
-RS 0.211.230.02
-RS 0.211.230.01
-
-CPC
-
-272
+aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants91 et
+de la convention européenne du 20 mai 1980 sur la reconnaissance et
+l’exécution des décisions en matière de garde des enfants et le rétablissement
+de la garde des enfants92;
 
 b.
 
 au versement à l’enfant d’une contribution extraordinaire nécessaire pour
-couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC91);
+couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC93);
 
 c.
 
@@ -5485,7 +5466,7 @@ de l’enfant, hors procès relatif à l’obligation alimentaire des père et m
 (art. 291 et 292 CC).
 
 2 Les dispositions de la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des
-adultes92 sont réservées.
+adultes94 sont réservées.
 
 Chapitre 4
 
@@ -5498,6 +5479,26 @@ Mesures provisionnelles
 1 Si la filiation est établie, le défendeur peut être tenu de consigner ou d’avancer des
 
 contributions d’entretien équitables.
+
+90
+91
+92
+93
+94
+
+72
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en
+vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315).
+RS 0.211.230.02
+RS 0.211.230.01
+RS 210
+RS 211.222.32
+
+Code de procédure civile
+
+272
+
 2 Lorsque la demande d’aliments est introduite avec l’action en paternité, le défen-
 
 deur doit, sur requête du demandeur:
@@ -5530,24 +5531,13 @@ Art. 305
 Champ d’application
 
 La procédure sommaire s’applique:
+
+95
+
 a.
 
-91
-92
-93
-
 à la fixation des contributions pécuniaires dues pour l’entretien de la communauté et l’injonction aux débiteurs (art. 13, al. 2 et 3, de la loi du 18 juin
-2004 sur le partenariat, LPart93);
-
-RS 210
-RS 211.222.32
-RS 211.231
-
-73
-
-272
-
-Procédure civile
+2004 sur le partenariat, LPart95);
 
 b.
 
@@ -5583,6 +5573,14 @@ h.
 
 à l’octroi de délais pour le remboursement de dettes entre les partenaires
 (art. 23, al. 1, LPart).
+
+RS 211.231
+
+73
+
+272
+
+Procédure civile
 
 Art. 306
 
@@ -5623,35 +5621,48 @@ les décisions de première instance sur les mesures provisionnelles.
 2 Dans les affaires patrimoniales, l’appel est recevable si la valeur litigieuse au
 
 dernier état des conclusions est de 10 000 francs au moins.
-
-74
-
-272
-
-CPC
-
 Art. 309
 
 Exceptions
 
-L’appel n’est pas recevable:94
+L’appel n’est pas recevable:96
+
+96
+
+97
+98
+
+74
+
 a.
 
 contre les décisions du tribunal de l’exécution;
 
 b.
 
-dans les affaires suivantes relevant de la LP95:
+dans les affaires suivantes relevant de la LP97:
 1. la révocation de la suspension (art. 57d LP),
 2. la recevabilité d’une opposition tardive (art. 77 LP),
 3. la mainlevée (art. 80 à 84 LP),
 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
 5. la recevabilité de l’opposition dans la poursuite pour effet de change
 (art. 185 LP),
-6.96 le séquestre (art. 272 et 278 LP),
-7.97 les décisions pour lesquelles le tribunal de la faillite ou du concordat est
-compétent selon la LP.
+6.98 le séquestre (art. 272 et 278 LP),
 
+Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
+oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
+FF 2009 1497).
+RS 281.1
+Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
+oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
+FF 2009 1497).
+
+Code de procédure civile
+
+272
+
+7.99 les décisions pour lesquelles le tribunal de la faillite ou du concordat est
+compétent selon la LP.
 Art. 310
 
 Motifs
@@ -5671,7 +5682,7 @@ Appel, réponse et appel joint
 
 Art. 311
 
-Introduction de l’appel98
+Introduction de l’appel100
 
 1 L’appel, écrit et motivé, est introduit auprès de l’instance d’appel dans les 30 jours
 
@@ -5686,32 +5697,6 @@ Réponse
 1 L’instance d’appel notifie l’appel à la partie adverse pour qu’elle se détermine par
 
 écrit, sauf si l’appel est manifestement irrecevable ou infondé.
-
-94
-
-95
-96
-
-97
-98
-
-Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
-oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
-FF 2009 1497).
-RS 281.1
-Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
-oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
-FF 2009 1497).
-Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la
-conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-75
-
-272
-
-Procédure civile
-
 2 La réponse doit être déposée dans un délai de 30 jours.
 
 Art. 313
@@ -5741,6 +5726,18 @@ Procédure sommaire
 
 l’appel et le dépôt de la réponse est de dix jours.
 2 L’appel joint est irrecevable.
+
+99
+
+Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la
+conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+100 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+75
+
+272
+
+Procédure civile
 
 Section 3
 
@@ -5787,12 +5784,6 @@ Faits et moyens de preuve nouveaux; modification de la demande
 1 Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux conditions
 
 suivantes:
-76
-
-272
-
-CPC
-
 a.
 
 ils sont invoqués ou produits sans retard;
@@ -5818,6 +5809,8 @@ Décision sur appel
 
 1 L’instance d’appel peut:
 
+76
+
 a.
 
 confirmer la décision attaquée;
@@ -5831,6 +5824,10 @@ c.
 renvoyer la cause à la première instance dans les cas suivants:
 1. un élément essentiel de la demande n’a pas été jugé,
 2. l’état de fait doit être complété sur des points essentiels.
+
+Code de procédure civile
+
+272
 
 2 L’instance d’appel communique sa décision aux parties avec une motivation écrite.
 3 Si l’instance d’appel statue à nouveau, elle se prononce sur les frais de la première
@@ -5874,12 +5871,6 @@ b.
 
 constatation manifestement inexacte des faits.
 
-77
-
-272
-
-Procédure civile
-
 Art. 321
 
 Introduction du recours
@@ -5900,9 +5891,9 @@ Art. 322
 
 Réponse
 
-1 L’instance de recours notifie le recours à la partie adverse pour qu’elle se détermi-
+1 L’instance de recours notifie le recours à la partie adverse pour qu’elle se déter-
 
-ne par écrit, sauf si le recours est manifestement irrecevable ou infondé.
+mine par écrit, sauf si le recours est manifestement irrecevable ou infondé.
 2 La réponse doit être déposée dans le même délai que le recours.
 
 Art. 323
@@ -5910,6 +5901,13 @@ Art. 323
 Recours joint
 
 Le recours joint est irrecevable.
+
+77
+
+272
+
+Procédure civile
+
 Art. 324
 
 Avis de l’instance précédente
@@ -5940,8 +5938,6 @@ Procédure et décision
 2 Elle peut statuer sur pièces.
 3 Si elle admet le recours, elle:
 
-78
-
 a.
 
 annule la décision ou l’ordonnance d’instruction et renvoie la cause à
@@ -5951,31 +5947,37 @@ b.
 
 rend une nouvelle décision, si la cause est en état d’être jugée.
 
-272
-
-CPC
-
 4 Si l’instance de recours constate un retard injustifié, elle peut impartir à l’instance
 
 précédente un délai pour traiter la cause.
 5 L’instance de recours communique sa décision aux parties avec une motivation
 
 écrite.
-Art. 327a99
+Art. 327a101
 
 Constatation de la force exécutoire selon la Convention de Lugano
 
 1 Lorsque le recours est dirigé contre une décision du tribunal de l’exécution au sens
 
 des art. 38 à 52 de la Convention du 30 octobre 2007 concernant la compétence
-judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale (Convention de Lugano)100, l’instance de recours examine avec un plein
+judiciaire, la reconnaissance et l’exécution des décisions en matière civile et commerciale (Convention de Lugano)102, l’instance de recours examine avec un plein
 pouvoir de cognition les motifs de refus prévus par la Convention de Lugano.
 2 Le recours a un effet suspensif. Les mesures conservatoires, en particulier le sé-
 
-questre visé à l’art. 271, al. 1, ch. 6, LP101, sont réservées.
+questre visé à l’art. 271, al. 1, ch. 6, LP103, sont réservées.
 3 En cas de recours contre la déclaration constatant la force exécutoire, le délai est
 
 régi par l’art. 43, par. 5, de la Convention de Lugano.
+101
+
+Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la
+conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
+102 RS 0.275.12
+103 RS 281.1
+
+78
+
+Code de procédure civile
 
 Chapitre 3
 
@@ -5984,6 +5986,8 @@ Révision
 Art. 328
 
 Motifs de révision
+
+272
 
 1 Une partie peut demander la révision de la décision entrée en force au tribunal qui
 
@@ -6007,7 +6011,7 @@ transaction judiciaire n’est pas valable.
 
 2 La révision pour violation de la convention du 4 novembre 1950 de sauvegarde des
 
-droits de l’homme et des libertés fondamentales (CEDH)102 peut être demandée aux
+droits de l’homme et des libertés fondamentales (CEDH)104 peut être demandée aux
 conditions suivantes:
 a.
 
@@ -6018,20 +6022,7 @@ b.
 
 une indemnité n’est pas de nature à remédier aux effets de la violation;
 
-99
-
-Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la
-conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
-100 RS 0.275.12
-101 RS 281.1
-102 RS 0.101
-
-79
-
-272
 c.
-
-Procédure civile
 
 la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -6060,6 +6051,17 @@ exécutoire de la décision.
 2 Le tribunal peut suspendre le caractère exécutoire de la décision. Il ordonne au
 
 besoin des mesures conservatoires ou la fourniture de sûretés.
+
+104
+
+RS 0.101
+
+79
+
+272
+
+Procédure civile
+
 Art. 332
 
 Décision sur la demande en révision
@@ -6072,9 +6074,9 @@ Nouvelle décision sur le fond
 1 Si le tribunal accepte la demande en révision, il annule la décision antérieure et
 
 statue à nouveau.
-2 Il statue également dans la nouvelle décision sur les frais de la procédure antérieu-
+2 Il statue également dans la nouvelle décision sur les frais de la procédure anté-
 
-re.
+rieure.
 3 Il communique sa décision aux parties avec une motivation écrite.
 
 Chapitre 4
@@ -6092,12 +6094,6 @@ calcul, le tribunal peut renoncer à demander aux parties de se déterminer.
 3 La décision d’interprétation ou de rectification peut faire l’objet d’un recours.
 4 La décision interprétée ou rectifiée est communiquée aux parties.
 
-80
-
-272
-
-CPC
-
 Titre 10
 Chapitre 1
 
@@ -6111,16 +6107,28 @@ Champ d’application
 1 Les décisions sont exécutées selon les dispositions du présent chapitre.
 2 Les décisions portant sur le versement d’une somme ou la fourniture de sûretés
 
-sont exécutées selon les dispositions de la LP103.
+sont exécutées selon les dispositions de la LP105.
 3 La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions
 
 étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la
-LDIP104 n’en dispose autrement.
+LDIP106 n’en dispose autrement.
 Art. 336
 
 Caractère exécutoire
 
 1 Une décision est exécutoire:
+
+105
+106
+
+80
+
+RS 281.1
+RS 291
+
+Code de procédure civile
+
+272
 
 a.
 
@@ -6159,22 +6167,12 @@ Art. 339
 
 Compétence et procédure
 
-1 Un des tribunaux suivants est impérativement compétent pour ordonner les mesu-
+1 Un des tribunaux suivants est impérativement compétent pour ordonner les me-
 
-res d’exécution ou suspendre l’exécution:
+sures d’exécution ou suspendre l’exécution:
 a.
-103
-104
 
 le tribunal du domicile ou du siège de la partie succombante;
-RS 281.1
-RS 291
-
-81
-
-272
-
-Procédure civile
 
 b.
 
@@ -6186,7 +6184,7 @@ le tribunal du lieu où la décision à exécuter a été rendue.
 
 2 Le tribunal rend sa décision en procédure sommaire.
 
-Art. 340105
+Art. 340107
 
 Mesures conservatoires
 
@@ -6199,6 +6197,19 @@ succombante
 
 1 Le tribunal de l’exécution examine le caractère exécutoire d’office.
 2 Il fixe à la partie succombante un bref délai pour se déterminer.
+
+107
+
+Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
+oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
+FF 2009 1497).
+
+81
+
+272
+
+Procédure civile
+
 3 Sur le fond, la partie succombante peut uniquement alléguer que des faits s’oppo-
 
 sant à l’exécution de la décision se sont produits après la notification de celle-ci, par
@@ -6220,7 +6231,7 @@ Obligation de faire, de s’abstenir ou de tolérer
 tribunal de l’exécution peut:
 a.
 
-assortir la décision de la menace de la peine prévue à l’art. 292 CP106;
+assortir la décision de la menace de la peine prévue à l’art. 292 CP108;
 
 b.
 
@@ -6241,20 +6252,6 @@ ordonner l’exécution de la décision par un tiers.
 2 La partie succombante et les tiers sont tenus de fournir tous renseignements utiles
 
 et de tolérer les perquisitions nécessaires.
-
-105
-
-Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en
-oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601;
-FF 2009 1497).
-106 RS 311.0
-
-82
-
-272
-
-CPC
-
 3 La personne chargée de l’exécution peut requérir l’assistance de l’autorité compé-
 
 tente.
@@ -6275,6 +6272,10 @@ Dommages-intérêts et prestation en argent
 
 1 La partie qui a obtenu gain de cause peut exiger:
 
+108
+
+82
+
 a.
 
 des dommages-intérêts, si la partie succombante n’exécute pas les mesures
@@ -6283,6 +6284,12 @@ prescrites par le tribunal;
 b.
 
 la conversion de la prestation due en une prestation en argent.
+
+RS 311.0
+
+Code de procédure civile
+
+272
 
 2 Le tribunal de l’exécution détermine le montant de la prestation en argent.
 
@@ -6323,16 +6330,9 @@ Art. 348
 Exceptions
 
 Ne sont pas directement exécutoires les titres relatifs à des prestations:
-
-83
-
-272
-
-Procédure civile
-
 a.
 
-relevant de la loi du 24 mars 1995 sur l’égalité107;
+relevant de la loi du 24 mars 1995 sur l’égalité109;
 
 b.
 
@@ -6341,12 +6341,12 @@ commerciaux et de bail à ferme agricole;
 
 c.
 
-relevant de la loi du 17 décembre 1993 sur la participation108;
+relevant de la loi du 17 décembre 1993 sur la participation110;
 
 d.
 
 découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur
-le service de l’emploi et la location de services109;
+le service de l’emploi et la location de services111;
 
 e.
 
@@ -6356,7 +6356,24 @@ Art. 349
 
 Titre portant sur une prestation en argent
 
-Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP110.
+Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP112.
+
+109
+110
+111
+112
+
+RS 151.1
+RS 822.14
+RS 823.11
+RS 281.1
+
+83
+
+272
+
+Procédure civile
+
 Art. 350
 
 Titre portant sur une autre prestation
@@ -6388,22 +6405,6 @@ Une décision judiciaire concernant la prestation due est réservée dans tous l
 La partie qui s’est obligée peut en particulier agir en tout temps pour faire constater
 l’inexistence, l’extinction ou la suspension de la prestation.
 
-107
-108
-109
-110
-
-84
-
-RS 151.1
-RS 822.14
-RS 823.11
-RS 281.1
-
-272
-
-CPC
-
 Partie 3
 Titre 1
 
@@ -6417,7 +6418,7 @@ Champ d’application
 1 Les dispositions de la présente partie s’appliquent aux procédures devant les tribu-
 
 naux arbitraux ayant leur siège en Suisse, sauf si les dispositions du chapitre 12 de la
-LDIP111 sont applicables.
+LDIP113 sont applicables.
 2 Les parties peuvent, par une déclaration expresse dans la convention d’arbitrage ou
 
 dans une convention conclue ultérieurement, exclure l’application du présent titre et
@@ -6428,7 +6429,18 @@ Objet de la convention d’arbitrage
 
 L’arbitrage peut avoir pour objet toute prétention qui relève de la libre disposition
 des parties.
+
+113
+
+84
+
+RS 291
+
+Code de procédure civile
+
 Art. 355
+
+272
 
 Siège du tribunal arbitral
 
@@ -6464,9 +6476,6 @@ recevoir la sentence en dépôt et attester son caractère exécutoire.
 2 Le canton du siège du tribunal arbitral désigne un tribunal différent ou composé
 
 différemment, qui, en instance unique:
-
-111
-
 a.
 
 nomme, récuse, destitue ou remplace des arbitres;
@@ -6478,14 +6487,6 @@ prolonge la mission du tribunal arbitral;
 c.
 
 assiste le tribunal arbitral dans l’accomplissement de tout acte de procédure.
-
-RS 291
-
-85
-
-272
-
-Procédure civile
 
 Titre 2
 
@@ -6518,6 +6519,11 @@ décision incidente ou dans la décision sur le fond.
 2 L’exception d’incompétence du tribunal arbitral doit être soulevée préalablement à
 
 toute défense au fond.
+85
+
+272
+
+Procédure civile
 
 Titre 3
 
@@ -6554,12 +6560,6 @@ Nomination par l’autorité judiciaire
 1 Lorsque la convention d’arbitrage ne prévoit pas d’autre organe de nomination ou
 
 si celui-ci ne nomme pas les membres dans un délai raisonnable, l’autorité judiciaire
-86
-
-272
-
-CPC
-
 compétente en vertu de l’art. 356, al. 2, procède à la nomination, sur requête de l’une
 des parties, dans les cas suivants:
 a.
@@ -6593,7 +6593,13 @@ des faits qui pourraient éveiller des doutes légitimes sur son indépendance o
 impartialité.
 2 Cette obligation perdure jusqu’à la clôture de la procédure arbitrale.
 
+86
+
+Code de procédure civile
+
 Art. 364
+
+272
 
 Acceptation du mandat
 
@@ -6626,12 +6632,6 @@ b.
 
 à la demande de l’une d’elles ou du tribunal arbitral, par une décision de
 l’autorité judiciaire compétente en vertu de l’art. 356, al. 2.
-
-87
-
-272
-
-Procédure civile
 
 Titre 4
 
@@ -6672,7 +6672,12 @@ délai au tribunal arbitral et à la partie adverse.
 362.
 3 Les membres du tribunal arbitral récusé peuvent être désignés à nouveau.
 
+87
+
+272
 Art. 369
+
+Procédure civile
 
 Procédure de récusation
 
@@ -6699,13 +6704,6 @@ Révocation
 2 Lorsqu’un arbitre n’est pas en mesure de remplir sa mission en temps utile ou ne
 
 s’en acquitte pas avec la diligence requise, il peut être destitué, à la demande d’une
-
-88
-
-272
-
-CPC
-
 partie, par l’organe désigné par les parties ou, à défaut, par l’autorité judiciaire
 compétente en vertu de l’art. 356, al. 2.
 3 L’art. 369, al. 5, s’applique au recours contre la décision de révocation.
@@ -6725,6 +6723,10 @@ convention l’exclut ou que le retrait d’un membre du tribunal arbitral la re
 quelle mesure les actes auxquels a participé l’arbitre remplacé sont réitérés.
 4 Le remplacement d’un arbitre ne suspend pas le délai dans lequel le tribunal arbitral doit rendre sa sentence.
 
+88
+
+Code de procédure civile
+
 Titre 5
 
 Procédure arbitrale
@@ -6732,6 +6734,8 @@ Procédure arbitrale
 Art. 372
 
 Litispendance
+
+272
 
 1 L’instance arbitrale est pendante:
 
@@ -6770,13 +6774,6 @@ soumettre la procédure arbitrale à la loi de procédure de leur choix.
 3 Le président du tribunal arbitral peut trancher lui-même certaines questions de
 
 procédure s’il y est autorisé par les parties ou par les autres membres du tribunal.
-
-89
-
-272
-
-Procédure civile
-
 4 Le tribunal arbitral garantit l’égalité entre les parties et leur droit d’être entendues
 
 en procédure contradictoire.
@@ -6801,6 +6798,13 @@ l’assentiment du tribunal arbitral.
 
 des sûretés si les mesures provisionnelles risquent de causer un dommage à la partie
 adverse.
+
+89
+
+272
+
+Procédure civile
+
 4 Le requérant répond du dommage causé par des mesures provisionnelles injusti-
 
 fiées. Toutefois, s’il prouve qu’il les a demandées de bonne foi, le tribunal arbitral
@@ -6830,9 +6834,6 @@ Consorité, cumul d’actions et participation de tiers
 1 La procédure d’arbitrage peut être introduite par ou contre des consorts aux condi-
 
 tions suivantes:
-
-90
-
 a.
 
 toutes les parties sont liées entre elles par une ou plusieurs conventions
@@ -6841,10 +6842,6 @@ d’arbitrage concordantes;
 b.
 
 les prétentions élevées par ou contre elles sont identiques ou connexes.
-
-272
-
-CPC
 
 2 Les prétentions connexes entre les mêmes parties peuvent être jointes dans un
 
@@ -6866,7 +6863,14 @@ de for.
 2 La reconvention est recevable si elle porte sur une prétention couverte par une
 
 convention d’arbitrage concordante.
+
+90
+
+Code de procédure civile
+
 Art. 378
+
+272
 
 Avance de frais
 
@@ -6913,12 +6917,6 @@ en équité si les parties l’y ont autorisé.
 2 A défaut de choix ou d’autorisation, il statue selon le droit qu’une autorité judi-
 
 ciaire aurait appliqué.
-91
-
-272
-
-Procédure civile
-
 Art. 382
 
 Délibération et sentence
@@ -6939,6 +6937,13 @@ Sentences incidentes et partielles
 
 Sauf convention contraire des parties, le tribunal arbitral peut limiter la procédure à
 des questions ou des conclusions déterminées.
+
+91
+
+272
+
+Procédure civile
+
 Art. 384
 
 Contenu de la sentence
@@ -6993,12 +6998,6 @@ Notification et dépôt de la sentence
 l’autorité judiciaire compétente en vertu de l’art. 356, al. 1.
 3 Ce tribunal certifie, à la requête d’une partie, que la sentence est exécutoire.
 
-92
-
-272
-
-CPC
-
 Art. 387
 
 Effets de la sentence
@@ -7027,6 +7026,13 @@ cours de la procédure arbitrale, mais omis dans la sentence.
 
 verte de l’erreur, des passages à interpréter ou des compléments à apporter mais au
 plus tard dans l’année qui suit la notification de la sentence.
+
+92
+
+Code de procédure civile
+
+272
+
 3 La demande ne suspend pas les délais de recours. Si une partie est lésée par le
 
 résultat de cette procédure, elle bénéfice d’un nouveau délai de recours sur ce point.
@@ -7042,7 +7048,7 @@ Art. 389
 Recours au Tribunal fédéral
 
 1 La sentence arbitrale peut faire l’objet d’un recours devant le Tribunal fédéral.
-2 La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral112 sauf
+2 La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral114 sauf
 disposition contraire du présent chapitre.
 
 Art. 390
@@ -7063,17 +7069,6 @@ Subsidiarité
 
 Le recours n’est recevable qu’après épuisement des voies de recours arbitrales
 prévues dans la convention d’arbitrage.
-
-112
-
-RS 173.110
-
-93
-
-272
-
-Procédure civile
-
 Art. 392
 
 Sentences attaquables
@@ -7092,6 +7087,9 @@ Art. 393
 Motifs de recours
 
 Les motifs suivant sont recevables:
+
+114
+
 a.
 
 l’arbitre unique a été irrégulièrement désigné ou le tribunal arbitral irrégulièrement composé;
@@ -7108,6 +7106,14 @@ de se prononcer sur un des chefs de la demande;
 d.
 
 l’égalité des parties ou leur droit d’être entendues en procédure contradictoire n’a pas été respecté;
+
+RS 173.110
+
+93
+
+272
+
+Procédure civile
 
 e.
 
@@ -7145,12 +7151,6 @@ autres en dépendent.
 arbitres sont manifestement excessifs, le Tribunal fédéral ou le tribunal cantonal
 peuvent en fixer le montant.
 
-94
-
-272
-
-CPC
-
 Chapitre 2
 
 Révision
@@ -7164,8 +7164,8 @@ Motifs de révision
 en vertu de l’art. 356, al. 1, la révision d’une sentence entrée en force:
 a.
 
-elle découvre après coup des faits pertinents ou des moyens de preuve
-concluants qu’elle n’a pu invoquer dans la procédure précédente, à l’exclusion des faits ou moyens de preuve postérieurs à la sentence;
+elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente, à l’exclusion
+des faits ou moyens de preuve postérieurs à la sentence;
 
 b.
 
@@ -7178,8 +7178,17 @@ c.
 elle fait valoir que le désistement d’action, l’acquiescement ou la transaction
 judiciaire n’est pas valable.
 
-2 La révision pour violation de la CEDH113 peut être demandée aux conditions
+2 La révision pour violation de la CEDH115 peut être demandée aux conditions
 suivantes:
+115
+
+94
+
+RS 0.101
+
+Code de procédure civile
+
+272
 
 a.
 
@@ -7220,16 +7229,6 @@ renvoyée au tribunal arbitral pour qu’il statue à nouveau.
 
 applicable.
 
-113
-
-RS 0.101
-
-95
-
-272
-
-Procédure civile
-
 Partie 4
 Titre 1
 
@@ -7261,6 +7260,12 @@ fédéral.
 
 d’approuver ces projets.
 
+95
+
+272
+
+Procédure civile
+
 Titre 2
 
 Adaptation de la législation
@@ -7281,7 +7286,7 @@ Titre 3
 Chapitre 1
 
 Dispositions transitoires
-Dispositions transitoires du 19 décembre 2008114
+Dispositions transitoires du 19 décembre 2008116
 
 Art. 404
 
@@ -7293,17 +7298,6 @@ l’ancien droit de procédure jusqu’à la clôture de l’instance.
 2 La compétence à raison du lieu est régie par le nouveau droit. Toutefois, la compé-
 
 tence conférée en application de l’ancien droit est maintenue.
-
-114
-
-96
-
-Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
-
-272
-
-CPC
-
 Art. 405
 
 Recours
@@ -7334,11 +7328,21 @@ nouveau droit.
 3 Le droit en vigueur au moment de la communication de la sentence s’applique aux
 
 voies de recours.
+116
+
+96
+
+Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+
+Code de procédure civile
+
+272
+
 4 Les procédures judiciaires visées à l’art. 356 qui sont pendantes à l’entrée en
 
 vigueur de la présente loi sont régies par l’ancien droit.
 
-Chapitre 2115
+Chapitre 2117
 Disposition transitoire de la modification du 28 septembre 2012
 Art. 407a
 Les actes des procédures en cours accomplis après l’entrée en vigueur de la modification du 28 septembre 2012 sont régis par le nouveau droit.
@@ -7351,11 +7355,14 @@ Art. 408
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 2011116
-L’art. 56 LP117 à l’annexe 1 ch. II 17 n’entre pas en vigueur.
-115
+Date de l’entrée en vigueur: 1er janvier 2011118
+L’art. 56 LP119 à l’annexe 1 ch. II 17 n’entre pas en vigueur.
+
+117
 
 Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293).
+118 ACF du 31 mars 2010
+119 RS 281.1
 
 97
 
@@ -7367,37 +7374,33 @@ Annexe 1
 (art. 402)
 
 Abrogation et modification du droit en vigueur
+
 I. Abrogation du droit en vigueur
-La loi du 24 mars 2000 sur les fors118 est abrogée.
+La loi du 24 mars 2000 sur les fors120 est abrogée.
 
 II. Modification du droit en vigueur
-...119
+...121
 
-116
-117
-118
+120
 
-ACF du 31 mars 2010
-RS 281.1
 [RO 2000 2355, 2004 2617 annexe ch. 3, 2005 5685 annexe ch. 14, 2006 5379
 annexe ch. II 2]
-119 Les mod. peuvent être consultées au RO 2010 1739.
+121 Les mod. peuvent être consultées au RO 2010 1739.
 
 98
 
+Code de procédure civile
+
 272
-
-CPC
-
 Annexe 2
 (art. 403)
 
 Dispositions de coordination
-1. Coordination du code de procédure civile avec la loi
-sur la responsabilité civile en matière nucléaire
+1. Coordination du code de procédure civile avec la loi sur la
+responsabilité civile en matière nucléaire
 Quel que soit l’ordre dans lequel le code de procédure civile du 19 décembre 2008
 (CPC) et la loi du 13 juin 2008 sur la responsabilité civile en matière nucléaire
-(nouvelle LRCN)120 entrent en vigueur, à l’entrée en vigueur de la seconde de ces
+(nouvelle LRCN)122 entrent en vigueur, à l’entrée en vigueur de la seconde de ces
 lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 Art. 5, al. 1, let. e
 1 Le droit cantonal institue la juridiction compétente pour statuer en instance canto-
@@ -7406,7 +7409,7 @@ nale unique sur:
 e.
 
 les litiges relevant de la loi fédérale du 13 juin 2008 sur la responsabilité
-civile en matière nucléaire121;
+civile en matière nucléaire123;
 
 Art. 38a
 
@@ -7423,13 +7426,13 @@ se situe l’installation nucléaire de l’exploitant responsable est impérati
 étroitement lié à l’accident et le plus affecté par ses conséquences est impérativement compétent.
 
 2. Coordination du ch. 19 de l’annexe 1 avec la nouvelle LRCN
-Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN122 entrent en vigueur,
+Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN124 entrent en vigueur,
 à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le ch. 19 de l’annexe 1 CPC est sans objet et la nouvelle LRCN est modifiée
 selon le ch. 20 de l’annexe 1 CPC.
 
-120
-121
 122
+123
+124
 
 RS 732.44; FF 2008 4845
 RS 732.44; FF 2008 4845
@@ -7441,26 +7444,26 @@ RS 732.44; FF 2008 4845
 
 Procédure civile
 
-3. Coordination du code de procédure civile avec la modification
-du CC du 19 décembre 2008 (Protection de l’adulte,
-droit des personnes et droit de la filiation)
+3. Coordination du code de procédure civile avec la modification du CC
+du 19 décembre 2008 (Protection de l’adulte, droit des personnes et
+droit de la filiation)
 Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre
-2008 (Protection de l’adulte, droit des personnes et droit de la filiation)123 entrent
+2008 (Protection de l’adulte, droit des personnes et droit de la filiation)125 entrent
 en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en
 vigueur simultanée, le CPC est modifié comme suit:
-...124
+...126
 
-123
-124
+125
+126
 
 100
 
 RS 210
 Les mod. peuvent être consultées au RO 2010 1739.
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Table des matières
 Partie 1 Dispositions générales
@@ -7527,7 +7530,8 @@ Renonciation aux fors légaux ..................................................
 
 Section 7 Actions fondées sur un acte illicite
 Principe ........................................................................................ Art. 36
-Dommages-intérêts consécutifs à des mesures provisionnelles injustifiées ......................................................................... Art. 37
+Dommages-intérêts consécutifs à des mesures
+provisionnelles injustifiées .......................................................... Art. 37
 Accidents de véhicules à moteur et de bicyclettes....................... Art. 38
 Conclusions civiles ...................................................................... Art. 39
 
@@ -7552,11 +7556,12 @@ Conséquences de l’inobservation des règles de récusation ......... Art. 51
 
 102
 
+Code de procédure civile
+
 272
 
-CPC
-
-Titre 3 Principes de procédure et conditions de recevabilité
+Titre 3 Principes de procédure et conditions de
+recevabilité
 Chapitre 1 Principes de procédure
 Respect des règles de la bonne foi ................................................Art. 52
 Droit d’être entendu ......................................................................Art. 53
@@ -7646,9 +7651,9 @@ Sûretés en garantie des dépens ..............................................
 
 104
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Nature et montant des sûretés .....................................................Art. 100
 Fourniture des avances et des sûretés .........................................Art. 101
@@ -7740,9 +7745,9 @@ Droit à la preuve .............................................................
 Administration des preuves d’office .......................................... Art. 153
 106
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Ordonnances de preuves .............................................................Art. 154
 Administration des preuves ........................................................Art. 155
@@ -7791,7 +7796,8 @@ Authenticité ..................................................................
 
 Procédure civile
 
-Force probante des registres publics et des titres authentiques ............................................................................................ Art. 179
+Force probante des registres publics et des titres
+authentiques ............................................................................... Art. 179
 Production des titres .................................................................. Art. 180
 
 Section 4 Inspection
@@ -7833,9 +7839,9 @@ Tâches de l’autorité de conciliation .......................................
 
 108
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Chapitre 2 Procédure de conciliation
 Introduction ................................................................................Art. 202
@@ -7927,9 +7933,9 @@ Réponse........................................................................
 Moyens de preuve ...................................................................... Art. 254
 110
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Maxime inquisitoire....................................................................Art. 255
 Décision ......................................................................................Art. 256
@@ -8001,8 +8007,8 @@ Section 4 Actions en séparation et en annulation
 du mariage
 ................................................................................................... Art. 294
 
-Titre 7 Procédure applicable aux enfants dans
-les affaires de droit de la famille
+Titre 7 Procédure applicable aux enfants dans les
+affaires de droit de la famille
 Chapitre 1 Dispositions générales
 Principe ...................................................................................... Art. 295
 Maxime inquisitoire et maxime d’office ................................... Art. 296
@@ -8023,9 +8029,9 @@ Compétence ....................................................................
 
 112
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Titre 8 Procédure en matière de partenariat
 enregistré
@@ -8114,9 +8120,9 @@ Décision judiciaire ...........................................................
 
 114
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Partie 3 Arbitrage
 Titre 1 Dispositions générales
@@ -8151,7 +8157,8 @@ Titre 5 Procédure arbitrale
 Litispendance ..............................................................................Art. 372
 Règles générales de procédure ...................................................Art. 373
 Mesures provisionnelles, sûretés et dommages-intérêts .............Art. 374
-Administration des preuves et concours de l’autorité judiciaire ...........................................................................................Art. 375
+Administration des preuves et concours de l’autorité
+judiciaire .....................................................................................Art. 375
 Consorité, cumul d’actions et participation de tiers ...................Art. 376
 Compensation et reconvention ...................................................Art. 377
 Avance de frais ...........................................................................Art. 378
@@ -8171,7 +8178,8 @@ Contenu de la sentence .........................................................
 Accord entre les parties ............................................................. Art. 385
 Notification et dépôt de la sentence ........................................... Art. 386
 Effets de la sentence .................................................................. Art. 387
-Rectification et interprétation de la sentence; sentence additionnelle .................................................................................. Art. 388
+Rectification et interprétation de la sentence; sentence
+additionnelle .............................................................................. Art. 388
 
 Titre 7 Recours contre la sentence
 Chapitre 1 Recours
@@ -8200,9 +8208,9 @@ Dispositions de coordination ...................................................
 
 116
 
-272
+Code de procédure civile
 
-CPC
+272
 
 Titre 3 Dispositions transitoires
 Chapitre 1 Dispositions transitoires de la modification du
