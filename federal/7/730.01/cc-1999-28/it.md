@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordinanza sull'energia del 7 dicembre 1998 (OEn)"
 short: "OEn"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20150601-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sull’energia
 730.01
 
 (OEn)
-del 7 dicembre 1998 (Stato 1° giugno 2015)
+del 7 dicembre 1998 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 capoverso 1 della legge del 26 giugno 19981 sull’energia
@@ -27,7 +27,7 @@ ordina:
 Capitolo 1: Definizioni
 Art. 1
 Nella presente ordinanza i seguenti termini significano:
-a. – e.3 …
+a. ad e.3 …
 f.4
 
 energie rinnovabili: forza idrica, energia solare, geotermia, calore ambientale, energia eolica, energia da biomassa e da scorie di biomassa;
@@ -525,30 +525,26 @@ i nuovi investimenti degli ultimi cinque anni precedenti la messa in esercizio
 corrispondono almeno al 50 per cento degli investimenti necessari per un
 nuovo impianto;
 
-b.
-
-previa deduzione delle limitazioni di produzione, determinate dalle condizioni imposte dalle autorità, viene prodotta almeno altrettanta elettricità che
-in passato; e
-
+b.37 previa deduzione delle limitazioni di produzione, determinate dalle condizioni imposte dalle autorità, viene prodotta almeno una quantità di elettricità
+pari alla media degli ultimi cinque anni di esercizio completi prima del
+1° gennaio 2015; e
 c.
 
 sono trascorsi i due terzi del periodo di utilizzazione previsto dalle appendici 1.1–1.5 come durata della rimunerazione.
 
 2 Si considerano altresì ampliati o rinnovati in misura considerevole gli impianti la
 cui produzione di elettricità o il cui coefficiente di sfruttamento elettrico rapportato
-alla media degli ultimi cinque anni d’esercizio completi viene aumentato prima del
-1° gennaio 2010 secondo le esigenze stabilite nelle appendici 1.1–1.5. Il DATEC
+alla media degli ultimi cinque anni d’esercizio completi prima del 1° gennaio 2015
+viene aumentato secondo le esigenze stabilite nelle appendici 1.1–1.5. Il DATEC
 può ridefinire nelle appendici il giorno di riferimento rilevante per il periodo di
-confronto.
-3 Non sono considerati ampliati o rinnovati in misura considerevole gli impianti
-
-convertiti dai combustibili fossili a quelli rinnovabili senza che vengano effettuati
-nuovi investimenti secondo il capoverso 1 lettera a.
+confronto.38
 
 34
 
 35
 36
+37
+38
 
 8
 
@@ -559,12 +555,20 @@ Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 201
 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
 
 730.01
 
 Energia. O
 
-Art. 3abis37
+3 Non sono considerati ampliati o rinnovati in misura considerevole gli impianti
+
+convertiti dai combustibili fossili a quelli rinnovabili senza che vengano effettuati
+nuovi investimenti secondo il capoverso 1 lettera a.
+Art. 3abis39
 
 Idoneità dell’ubicazione
 
@@ -577,17 +581,17 @@ Sezione 2:
 Rimunerazione, plusvalore ecologico, quantità aggiuntive, procedura
 Art. 3b
 
-Prezzi di costo di impianti di riferimento e rimunerazione38
+Prezzi di costo di impianti di riferimento e rimunerazione40
 
 1 Il calcolo dei prezzi di costo e delle rimunerazioni si basa sugli impianti di riferimento definiti nelle appendici 1.1–1.5.
 1bis Il tasso di rimunerazione per un determinato impianto è fissato in base alle
 modalità vigenti nell’anno di costruzione. Esso non varia per tutta la durata della
 rimunerazione; per impianti secondo le appendici 1.1 e 1.5, esso può variare annualmente in funzione della potenza equivalente o del coefficiente di sfruttamento
 del calore. Sono fatti salvi adeguamenti ai sensi dell’articolo 3e capoverso 5 e
-dell’appendice 1.3 numero 3.3.39
+dell’appendice 1.3 numero 3.3.41
 2 La rimunerazione è calcolata sulla base del tasso di rimunerazione e della quantità
 
-di elettricità da rimunerare secondo l’articolo 2 capoverso 2.40
+di elettricità da rimunerare secondo l’articolo 2 capoverso 2.42
 3 L’anno di costruzione è l’anno dell’effettiva messa in esercizio dell’impianto.
 4 La tecnologia più efficiente è quella che oltre alla massima efficienza tiene conto
 
@@ -596,7 +600,25 @@ produzione dell’energia.
 5 Per gli impianti ibridi, la rimunerazione si calcola in base ai prezzi dei vettori
 energetici impiegati, ponderati proporzionalmente ai rispettivi contenuti energetici.
 
-Art. 3bbis 41
+39
+40
+41
+42
+
+Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4067).
+Introdotto dal n. I dell’O del 17 ago. 2011 (RU 2011 4067). Nuovo testo giusta il n. I
+dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3631).
+Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 611).
+
+9
+
+730.01
+Art. 3bbis 43
+
+Energia in generale
 
 Spese scoperte e prezzo di mercato
 
@@ -606,28 +628,6 @@ stono nella differenza fra i prezzi di costo dei nuovi impianti e il prezzo di m
 2 Il prezzo di mercato determinante per il calcolo delle spese scoperte corrisponde
 
 alla media dei prezzi spot della borsa per l’area di mercato Svizzera. La media viene
-
-37
-38
-39
-40
-41
-
-Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4067).
-Introdotto dal n. I dell’O del 17 ago. 2011 (RU 2011 4067). Nuovo testo giusta il n. I
-dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3631).
-Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 611).
-Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
-
-9
-
-730.01
-
-Energia in generale
-
 calcolata sulla base dei profili orari derivanti dall’immissione nel gruppo di bilancio
 per le energie rinnovabili.
 3 L’UFE calcola e pubblica ogni tre mesi il prezzo di mercato determinante, in base
@@ -644,7 +644,7 @@ responsabili del gruppo di bilancio per le energie rinnovabili le garanzie di or
 registrate.
 2 Il plusvalore ecologico è indennizzato con la rimunerazione.
 
-Art. 3d42
+Art. 3d44
 
 Riduzione annua e durata della rimunerazione
 
@@ -662,7 +662,7 @@ modifiche di cui all’articolo 3b capoverso 1bis.
 rimunerazione anche nel caso in cui l’impianto si trovi in lista d’attesa e non viene
 interrotta. In particolare non viene interrotta nel caso di un’uscita temporanea secondo l’articolo 6 o di una reintegrazione, se il diritto si era estinto in precedenza ai
 sensi dell’articolo 3iquinquies.
-Art. 3e43
+Art. 3e45
 
 Adeguamento della rimunerazione
 
@@ -670,20 +670,14 @@ Adeguamento della rimunerazione
 
 zione secondo le appendici 1.1–1.5 e lo adegua in caso di mutamento considerevole
 delle circostanze.
-2 Esso
 
-prende in considerazione in particolare l’economicità a lungo termine,
-l’evoluzione delle tecnologie, dei prezzi delle fonti di energia primaria, dei canoni
-per i diritti d’acqua, del mercato dei capitali e, per gli impianti di cogenerazione, dei
-prezzi dell’energia per il riscaldamento. L’economicità a lungo termine, misurata in
-funzione delle opportunità di mercato a lungo termine, può essere presa in considerazione mediante correzioni dell’importo della rimunerazione o della sua riduzione
-annua.
-
-42
 43
+44
+45
 
 10
 
+Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
@@ -692,6 +686,15 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 730.01
 
 Energia. O
+
+2 Esso
+
+prende in considerazione in particolare l’economicità a lungo termine,
+l’evoluzione delle tecnologie, dei prezzi delle fonti di energia primaria, dei canoni
+per i diritti d’acqua, del mercato dei capitali e, per gli impianti di cogenerazione, dei
+prezzi dell’energia per il riscaldamento. L’economicità a lungo termine, misurata in
+funzione delle opportunità di mercato a lungo termine, può essere presa in considerazione mediante correzioni dell’importo della rimunerazione o della sua riduzione
+annua.
 
 3 Gli adeguamenti del calcolo dei prezzi di costo e della rimunerazione si applicano
 
@@ -712,7 +715,7 @@ determinanti al momento della messa in esercizio.
 7 Il nuovo tasso di rimunerazione viene abbassato annualmente nella misura della
 
 riduzione solo a partire dall’anno successivo.
-Art. 3f44
+Art. 3f46
 
 Quantità aggiuntive periodiche per gli impianti fotovoltaici
 
@@ -733,6 +736,9 @@ di rete
 1 Chi intende costruire un nuovo impianto notifica il proprio progetto alla società
 
 nazionale di rete. La notifica contiene in particolare:
+
+46
+
 a.
 
 la documentazione prevista nelle appendici 1.1–1.5;
@@ -741,16 +747,6 @@ b.
 
 per i rinnovi e gli ampliamenti di impianti esistenti, le indicazioni di cui
 all’articolo 3a.
-
-2 È considerata data di notifica la data del giorno in cui la notifica completa è conse-
-
-gnata alla Posta svizzera.
-3 La società nazionale di rete esamina se sussistono presumibilmente i requisiti per il
-
-diritto. Esamina inoltre se il progetto, sulla base del prezzo di mercato determinante
-al momento della decisione, si situa entro la progressione ai sensi dell’articolo 7a
-capoverso 2 lettera d della legge oppure nella somma massima dei supplementi ai
-44
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
@@ -761,14 +757,22 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 
 Energia in generale
 
+2 È considerata data di notifica la data del giorno in cui la notifica completa è conse-
+
+gnata alla Posta svizzera.
+3 La società nazionale di rete esamina se sussistono presumibilmente i requisiti per il
+
+diritto. Esamina inoltre se il progetto, sulla base del prezzo di mercato determinante
+al momento della decisione, si situa entro la progressione ai sensi dell’articolo 7a
+capoverso 2 lettera d della legge oppure nella somma massima dei supplementi ai
 sensi dell’articolo 7a capoverso 4 della legge. Essa comunica al richiedente il risultato dell’esame della richiesta mediante decisione. Questa non ha un effetto pregiudiziale per le procedure di autorizzazione e di concessione necessarie per il progetto.
-Questa circostanza va specificata nella decisione.45
+Questa circostanza va specificata nella decisione.47
 4 Se è prevedibile che la somma delle rimunerazioni raggiunga la quantità aggiuntiva
 o la somma massima dei supplementi, l’UFE comunica alla società nazionale di rete
 che non è più autorizzata a emettere decisioni.
-5 a 7 ...46
+5 a 7 ...48
 
-Art. 3gbis47
+Art. 3gbis49
 
 Ordine di presa in considerazione
 
@@ -787,9 +791,9 @@ di rete in quale misura può nuovamente emettere decisioni.
 
 zione:
 
-45
-46
 47
+48
+49
 
 12
 
@@ -803,7 +807,6 @@ b.
 i progetti nella lista d’attesa per le altre tecnologie di produzione nel seguente ordine:
 1. i progetti per i quali, entro il 31 ottobre precedente, è pervenuta una notifica di messa in esercizio o per i quali è stata presentata la notifica dello stato di avanzamento del progetto ovvero, nel caso delle piccole centrali idroelettriche e degli impianti eolici, la seconda notifica dello stato
 di avanzamento del progetto: secondo la data di notifica,
-2. gli altri progetti: secondo la data di notifica.
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
 (RU 2014 611).
@@ -816,8 +819,10 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 
 Energia. O
 
-Art. 3gter48
+2.
+Art. 3gter50
 
+gli altri progetti: secondo la data di notifica.
 Effetti della notifica per gli impianti fotovoltaici
 
 1 Per gli impianti fotovoltaici che al momento della messa in esercizio non superano
@@ -829,7 +834,7 @@ per la rimunerazione unica. Viene corrisposta soltanto una delle due rimunerazio
 
 e una rimunerazione unica, non sono tenuti a esercitare questo diritto di scelta
 (art. 6b cpv. 3) già prima della messa in esercizio dell’impianto.
-Art. 3h49
+Art. 3h51
 
 Obblighi di notifica, messa in esercizio
 
@@ -839,37 +844,34 @@ indicati nelle appendici 1.1–1.5, lo stato di avanzamento del progetto.
 2 Il richiedente è tenuto a mettere in esercizio l’impianto entro i termini indicati nelle
 
 appendici 1.1–1.5 e a notificare alla società nazionale di rete che l’impianto è stato
-messo in esercizio e che è stato rilevato dall’organismo di rilascio.50
+messo in esercizio e che è stato rilevato dall’organismo di rilascio.52
 3bis Il richiedente deve inoltrare la notifica di cui al capoverso 2 al più tardi entro un
 
 mese dalla messa in esercizio. In caso di mancata notifica, fino al momento in cui
 essa non viene presentata ha diritto unicamente alla rimunerazione del prezzo di
-mercato.51
+mercato.53
 3 La società nazionale di rete comunica al richiedente il tasso di rimunerazione
 
 (art. 3b cpv. 1bis).
 4 Se trasferisce l’impianto a un nuovo titolare, il richiedente comunica immediata-
 
 mente tale trasferimento alla società nazionale di rete. In caso di mancata comunicazione, la rimunerazione viene versata al titolare precedente.
-Art. 3hbis 52
+Art. 3hbis 54
 
 Mancato rispetto degli obblighi di notifica e scostamento
 dalle indicazioni contenute nella notifica
 
 1 Il carattere vincolante della decisione decade se:
 
-a.53 il richiedente non rispetta i termini per la notifica dello stato di avanzamento
+a.55 il richiedente non rispetta i termini per la notifica dello stato di avanzamento
 del progetto o della messa in esercizio fissati nelle appendici 1.1–1.5;;
-b.
 
-48
-49
 50
 51
 52
 53
-
-la tecnologia di produzione cambia rispetto alle indicazioni fornite nella notifica;
+54
+55
 
 Originario art. 3gbis. Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014
 (RU 2014 611).
@@ -887,6 +889,10 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 730.01
 
 Energia in generale
+
+b.
+
+la tecnologia di produzione cambia rispetto alle indicazioni fornite nella notifica;
 
 c.
 
@@ -907,7 +913,7 @@ uno di questi motivi un termine (cpv. 1 lett. a) non può essere rispettato, la 
 nazionale di rete può prorogarlo su richiesta.
 2bis Se l’impianto è stato messo in esercizio rispettando i termini previsti e il ritardo
 concerne solo la notifica, la società nazionale di rete può rinunciare alla revoca della
-decisione o annullarla.54
+decisione o annullarla.56
 3 Il DATEC esamina se e in quale misura al momento della messa in esercizio gli
 
 impianti si discostano dalle indicazioni fornite nella notifica.
@@ -924,7 +930,7 @@ I richiedenti di impianti nuovi secondo l’articolo 7a della legge sono tenuti 
 notifica di cui all’articolo 3g capoverso 1. I gestori di rete comunicano ai richiedenti,
 entro 30 giorni, se vi sono, o entro quanto tempo si presume che vi siano, le condizioni tecniche per consentire l’immissione in rete dell’elettricità prodotta con i nuovi
 impianti.
-Art. 3ibis55
+Art. 3ibis57
 
 Versamento della rimunerazione
 
@@ -938,8 +944,8 @@ pro rata nel corso dell’anno. Il saldo è versato nel corso dell’anno succes
 chiesto al produttore il rimborso dell’importo corrispondente oppure tale importo è
 computato nel periodo di pagamento successivo.
 
-54
-55
+56
+57
 
 14
 
@@ -950,7 +956,7 @@ Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2
 
 Energia. O
 
-Art. 3iter56
+Art. 3iter58
 
 Rispetto delle esigenze minime
 
@@ -958,8 +964,8 @@ Rispetto delle esigenze minime
 2 La rimunerazione viene temporaneamente sospesa a chi non rispetta le esigenze
 
 minime. Per il periodo di valutazione in questione, l’impianto viene rimunerato
-retroattivamente al prezzo di mercato (art. 3f cpv. 357). La rimunerazione ottenuta in
-eccesso deve essere restituita.
+retroattivamente al prezzo di mercato (art. 3bbis cpv. 2). La rimunerazione ottenuta
+in eccesso deve essere restituita.59
 3 Se le esigenze minime sono nuovamente soddisfatte, la rimunerazione viene ver-
 
 sata successivamente alla fine dell’anno civile senza interessi.
@@ -974,7 +980,7 @@ soddisfatti.
 
 un intero periodo di valutazione, l’impianto viene rimunerato retroattivamente, per il
 periodo successivo allo scadere del termine, al relativo prezzo di mercato. La rimunerazione ottenuta in eccesso deve essere restituita.
-Art. 3iquater58 Requisiti posti agli impianti ampliati o rinnovati
+Art. 3iquater60 Requisiti posti agli impianti ampliati o rinnovati
 in misura considerevole
 1 Se le esigenze poste agli impianti ampliati o rinnovati in misura considerevole ai
 
@@ -988,37 +994,40 @@ affinché le esigenze vengano nuovamente soddisfatte, si applica per analogia l�
 la società nazionale di rete può continuare a versare la rimunerazione per un periodo
 adeguato; tale periodo può durare al massimo un quinto della durata della rimunerazione. In seguito l’impianto viene rimunerato al prezzo di mercato per il periodo nel
 quale le esigenze non vengono soddisfatte.
-Art. 3iquinquies59
+Art. 3iquinquies61
 
 Estinzione anticipata del diritto alla rimunerazione
 
 1 Il diritto alla rimunerazione si estingue anticipatamente se:
 
-a.
-
-56
-57
 58
 59
+60
+61
 
-le esigenze minime non sono state ripetutamente rispettate e per questo motivo, per tre anni civili consecutivi, l’impianto è stato rimunerato per almeno
-un periodo di valutazione al prezzo di mercato;
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
-Ora: 3bbis cpv. 2.
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 
 15
 
 730.01
-b.
 
 Energia in generale
+
+a.
+
+le esigenze minime non sono state ripetutamente rispettate e per questo motivo, per tre anni civili consecutivi, l’impianto è stato rimunerato per almeno
+un periodo di valutazione al prezzo di mercato;
+
+b.
 
 le esigenze minime non sono rispettate un anno dopo la scadenza del termine
 secondo l’articolo 3iter capoverso 4;
 
-c.60 le esigenze poste agli impianti ampliati o rinnovati in misura considerevole
+c.62 le esigenze poste agli impianti ampliati o rinnovati in misura considerevole
 di cui all’articolo 3a capoverso 1 lettera b o capoverso 2 non vengono rispettate per almeno due dei primi quattro anni civili a partire dalla messa in
 esercizio o dall’emissione della decisione se l’impianto viene messo in esercizio prima dell’emissione della decisione stessa.
 2 La società nazionale di rete revoca la decisione.
@@ -1027,7 +1036,7 @@ nuovamente il proprio impianto, è tenuto a dimostrare, all’atto della notific
 esigenze minime e le esigenze poste agli impianti ampliati o rinnovati in misura
 considerevole possono essere durevolmente rispettate.
 
-Art. 3isexies61
+Art. 3isexies63
 
 Modifiche successive alla messa in esercizio
 
@@ -1046,7 +1055,7 @@ per il fotovoltaico: secondo il valore medio, ponderato in base alla potenza,
 dei tassi di rimunerazione determinanti al momento della prima messa in
 esercizio e della messa in esercizio dell’ampliamento o del rinnovo;
 
-b.62 per altre tecnologie di produzione: secondo il tasso di rimunerazione determinante al momento della prima messa in esercizio in virtù dell’articolo 3b
+b.64 per altre tecnologie di produzione: secondo il tasso di rimunerazione determinante al momento della prima messa in esercizio in virtù dell’articolo 3b
 capoverso 1bis.
 3 La durata della rimunerazione non viene prolungata.
 4 Se un impianto viene ampliato o rinnovato mediante nuovi investimenti e questi
@@ -1055,9 +1064,9 @@ ultimi superano la soglia prevista dall’articolo 3a capoverso 1 lettera a e il
 utilizzazione secondo l’articolo 3a capoverso 1 lettera c, il produttore può scegliere
 se:
 
-60
-61
 62
+63
+64
 
 16
 
@@ -1079,7 +1088,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 Energia. O
 
-Art. 3isepties63 Nuova notifica
+Art. 3isepties65 Nuova notifica
 1 Se il produttore notifica nuovamente il progetto e ottiene una decisione positiva, la
 rimunerazione viene adeguata alla nuova potenza totale. Al riguardo, è rilevante il
 tasso di rimunerazione valido al momento della messa in esercizio dell’ampliamento
@@ -1089,14 +1098,14 @@ o del rinnovo. La durata della rimunerazione ricomincia a decorrere da quel mome
 to viene inserito nella lista d’attesa senza diritto di priorità. Durante la sua permanenza nella lista d’attesa la rimunerazione è calcolata secondo l’articolo 3isexies
 capoverso 2.
 
-Sezione 3: Supplemento secondo l’articolo 15b della legge64
-Art. 3j65
+Sezione 3: Supplemento secondo l’articolo 15b della legge66
+Art. 3j67
 
 Entità, nuova fissazione e riscossione
 
 1 Il supplemento secondo l’articolo 15b capoverso 1 della legge ammonta comples-
 
-sivamente a 1,1 centesimi per kWh.66
+sivamente a 1,3 centesimi per kWh.68
 2 Il DATEC sottopone al Consiglio federale la richiesta di fissare nuovamente il
 
 supplemento se dai calcoli per i singoli tipi di utilizzo emerge un fabbisogno di
@@ -1108,7 +1117,7 @@ della legge occorre tenere conto della quota delle rimunerazioni che presumibilm
 articoli 7a e 28a della legge come pure dei costi di esecuzione.
 3bis Per il calcolo dei costi secondo l’articolo 15b capoverso 1 lettera bbis della legge
 
-occorre tenere conto delle rimunerazioni dovute ai produttori in base agli articoli 7abis e 28d capoverso 4 della legge come pure dei costi di esecuzione.67
+occorre tenere conto delle rimunerazioni dovute ai produttori in base agli articoli 7abis e 28d capoverso 4 della legge come pure dei costi di esecuzione.69
 4 Il calcolo dei costi per i bandi di gara e le perdite derivanti da fideiussioni si basa
 
 sugli articoli 5 e 17c. La percentuale del supplemento destinata all’indennizzo del
@@ -1117,19 +1126,19 @@ detentore di una centrale idroelettrica si basa sull’articolo 17e.
 
 gestori di rete per tutti i tipi di utilizzo secondo il capoverso 1.
 
-63
-64
 65
 66
 67
+68
+69
 
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
-Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015
-(RU 2014 2229).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2279).
 Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2229).
 
 17
@@ -1144,12 +1153,12 @@ Fondo alimentato dai supplementi
 
 1 La società nazionale di rete tiene un conto separato per ciascun tipo di utilizzo del
 
-supplemento.68
+supplemento.70
 2 Le risorse finanziarie disponibili nel Fondo devono essere remunerate a un tasso
 
 d’interesse praticato comunemente sul mercato per gli investimenti esenti da rischio.
 
-Sezione 4:69 Diritto al rimborso del supplemento
+Sezione 4:71 Diritto al rimborso del supplemento
 Art. 3l
 
 Periodo determinante e oggetto del diritto
@@ -1179,15 +1188,15 @@ il grado di efficienza energetica del consumatore finale durante il periodo di
 validità della convenzione resta al di sotto dell’obiettivo di efficienza energetica fissato per l’anno in questione per non più di due anni consecutivi e
 complessivamente per non più della metà degli anni previsti;
 
-b.70 il consumatore finale investe almeno il 20 per cento dell’importo rimborsato
+b.72 il consumatore finale investe almeno il 20 per cento dell’importo rimborsato
 entro tre anni dall’approvazione della domanda di rimborso secondo quanto
 stabilito dalla convenzione sugli obiettivi in ulteriori misure volte ad aumentare l’efficienza energetica, la cui attuazione, senza considerare il rimborso
 del 20 per cento, non sarebbe efficiente sotto il profilo economico; e
 c.
 
-68
-69
 70
+71
+72
 
 18
 
@@ -1312,8 +1321,8 @@ il 30 per cento del supplemento pagato.
 il resto, si applicano le disposizioni delle sezioni 4 e 4a ad eccezione
 dell’articolo 3osexies capoverso 1 secondo periodo.
 
-Sezione 4a:71 Procedura per il rimborso del supplemento
-Art. 3oter 72
+Sezione 4a:73 Procedura per il rimborso del supplemento
+Art. 3oter 74
 
 Domanda di rimborso
 
@@ -1322,9 +1331,9 @@ Domanda di rimborso
 tardi sei mesi dopo la fine dell’anno contabile per il quale si chiede il rimborso.
 2 La domanda deve contenere almeno le indicazioni e i documenti seguenti:
 
-71
-72
 73
+74
+75
 
 20
 
@@ -1334,7 +1343,7 @@ i giustificativi del plusvalore lordo dell’ultimo anno contabile concluso;
 
 b.
 
-l’attestazione da parte di un perito revisore autorizzato ai sensi dell’articolo 4 della legge del 16 dicembre 200573 sui revisori secondo cui il plusvalore lordo è stato calcolato correttamente;
+l’attestazione da parte di un perito revisore autorizzato ai sensi dell’articolo 4 della legge del 16 dicembre 200575 sui revisori secondo cui il plusvalore lordo è stato calcolato correttamente;
 
 c.
 
@@ -1353,7 +1362,7 @@ RS 221.302
 
 Energia. O
 
-Art. 3oquater 74 Plusvalore lordo e costi dell’elettricità
+Art. 3oquater 76 Plusvalore lordo e costi dell’elettricità
 1 Il plusvalore lordo è il valore complessivo dei beni e servizi prodotti nel processo
 di fabbricazione e di fornitura, dedotte tutte le prestazioni preliminari. Gli ammortamenti e i costi di finanziamento non fanno parte delle prestazioni preliminari.
 2 I costi dell’elettricità sono i costi fatturati al consumatore finale per l’utilizzo della
@@ -1364,12 +1373,12 @@ senza supplemento e senza imposta sul valore aggiunto.
 
 determinati sulla base del conto individuale dell’anno contabile concluso sottoposto
 a revisione ordinaria.
-4 Se, ai sensi dell’articolo 962 del Codice delle obbligazioni75 (CO), vi è l’obbligo di
+4 Se, ai sensi dell’articolo 962 del Codice delle obbligazioni77 (CO), vi è l’obbligo di
 
 allestire un conto in base a una norma contabile riconosciuta, il plusvalore lordo
 deve essere determinato sulla base delle «Raccomandazioni relative alla presentazione dei conti» (Swiss GAAP FER) della Fondazione per le raccomandazioni
-relative alla presentazione dei conti76 o sulla base di un’altra norma contabile riconosciuta conformemente all’articolo 1 capoverso 1 dell’ordinanza del 21 novembre
-201277 sulle norme contabili riconosciute.
+relative alla presentazione dei conti78 o sulla base di un’altra norma contabile riconosciuta conformemente all’articolo 1 capoverso 1 dell’ordinanza del 21 novembre
+201279 sulle norme contabili riconosciute.
 5 Le
 
 imprese che non sottostanno agli obblighi di revisione ordinaria ai sensi
@@ -1384,24 +1393,24 @@ Esame della domanda
 1 L’UFE decide in merito al diritto al rimborso di un consumatore finale sulla base
 
 della domanda di rimborso, nonché del rapporto che fornisce le informazioni per
-stabilire il rispetto della convenzione sugli obiettivi.78
+stabilire il rispetto della convenzione sugli obiettivi.80
 2 Se all’UFE non è stato ancora sottoposto alcun rendiconto contenente sufficienti
 
 informazioni sull’anno contabile da esaminare e si prospetta la possibilità che la
 convenzione sugli obiettivi non sia stata rispettata, l’UFE può rinviare la decisione
 fino all’inoltro e alla valutazione del rendiconto successivo.
-Art. 3osexies 79 Versamento annuale
+Art. 3osexies 81 Versamento annuale
 1 Se
 
 l’UFE approva la domanda di rimborso, entro due mesi dall’approvazione
 l’importo del rimborso è versato al consumatore finale, computando eventuali im-
 
-74
-75
 76
 77
 78
 79
+80
+81
 
 Nuovo testo giusta il n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1415).
@@ -1422,7 +1431,7 @@ Energia in generale
 porti versati in virtù dell’articolo 3osepties. In caso di rimborso parziale del supplemento, l’ammontare è calcolato secondo quanto stabilito nell’appendice 5.1.
 2 Sugli importi del rimborso non sono calcolati interessi.
 
-Art. 3osepties 80 Versamento mensile
+Art. 3osepties 82 Versamento mensile
 1 Il consumatore finale può presentare all’UFE una domanda di versamento mensile
 
 per l’anno contabile in corso. Tale domanda vale anche per i successivi anni contabili. Deve contenere le informazioni e i documenti di cui all’articolo 3oter capoverso 2
@@ -1469,12 +1478,12 @@ di cui all’articolo 3k. Se non è raggiunto l’importo minimo di cui all’ar
 capoverso 2 lettera c della legge, l’UFE chiede la restituzione di tutti gli importi
 versati a titolo di rimborso per l’anno contabile in questione e li destina al Fondo di
 cui all’articolo 3k. Esso non esige il versamento di alcun interesse.
-Art. 3oocties 81 Restituzione dei rimborsi ottenuti indebitamente
+Art. 3oocties 83 Restituzione dei rimborsi ottenuti indebitamente
 Se il consumatore finale non rispetta pienamente la convenzione sugli obiettivi,
 l’UFE chiede la restituzione di tutti gli importi versati a titolo di rimborso durante il
 
-80
-81
+82
+83
 
 22
 
@@ -1488,7 +1497,7 @@ Energia. O
 
 periodo di validità della convenzione e li destina al Fondo di cui all’articolo 3k. Esso
 non esige il versamento di alcun interesse.
-Art. 3ononies82 Organizzazioni private
+Art. 3ononies84 Organizzazioni private
 1 L’UFE incarica organizzazioni private idonee in particolare per:
 
 a.
@@ -1511,15 +1520,19 @@ la verifica delle indicazioni e dei documenti di cui all’articolo 3oter capove
 
 private e devono in particolare mettere a loro disposizione tutti i documenti necessari e garantire l’accesso agli impianti durante il normale orario di lavoro.
 
-Sezione 5: Obblighi di notifica, rendiconto, valutazione83
+Sezione 5: Obblighi di notifica, rendiconto, valutazione85
 Art. 3p
 
 Obblighi di notifica
 
-Il responsabile del gruppo di bilancio per le energie rinnovabili deve notificare
+1 Il responsabile del gruppo di bilancio per le energie rinnovabili deve notificare
+
 trimestralmente alla società nazionale di rete segnatamente le quantità di elettricità e
 le rimunerazioni da pagare ai produttori, suddivise per tecnologia di produzione,
 categoria e classe di potenza.
+2 La società nazionale di rete notifica ai gestori di rete le circostanze determinanti ai
+
+fini del ritiro e della rimunerazione dell’elettricità.86
 Art. 3q
 
 Rendiconto
@@ -1529,25 +1542,36 @@ a.
 
 l’amministrazione del Fondo di cui all’articolo 3k;
 
-b.
-
-i dati di cui all’articolo 3p;
-
+b.87 i dati di cui all’articolo 3p capoverso 1;
 c.
+
+84
+85
+86
+87
 
 i costi di esecuzione.
 
-Art. 3r84
+Originario art. 3oocties.
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4067).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
 
-Valutazione
+23
 
-1 L’UFE valuta i dati notificati in base agli articoli 1g e 3p e quelli della notifica, in
+730.01
 
-particolare con riferimento:
+Energia in generale
 
-82
-83
-84
+Art. 3r88
+
+Valutazione e pubblicazione89
+
+1 L’UFE valuta i dati notificati in base agli articoli 1g e 3p capoverso 1 e quelli della
+notifica, in particolare con riferimento:90
 
 a.
 
@@ -1557,17 +1581,6 @@ b.
 
 alla potenza totale e alla produzione annua;
 
-Originario art. 3oocties.
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4067).
-Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
-
-23
-
-730.01
-
-Energia in generale
-
 c.
 
 alle rimunerazioni per classe di prestazione rilevante ai fini della rimunerazione;
@@ -1576,45 +1589,117 @@ d.
 
 alle categorie di produttori e alla loro percentuale delle rimunerazioni versate complessivamente;
 
-e.
-
-ai nomi dei produttori con rimunerazione e all’ubicazione dei loro impianti;
-
+e.91 all’ubicazione degli impianti, alla produzione e alla rimunerazione versata ai
+produttori;
 f.
 
 ai costi di esecuzione.
 
 2 L’UFE può includere nella valutazione anche i progetti in lista d’attesa.
 3 Esso pubblica regolarmente i risultati. Sono esclusi i progetti in lista d’attesa.
-
-Art. 3s85
-
-Informazioni
-
-1 Alle informazioni individuali si applicano le norme sul principio di trasparenza e la
-
-protezione dei dati.
-2 Vengono fornite informazioni in merito ai progetti in lista d’attesa:
+4 Esso pubblica i seguenti dati relativi agli impianti che ricevono una rimunerazione:
 
 a.
 
-ai richiedenti sulla posizione del loro progetto nella lista d’attesa;
+nome del produttore e ubicazione dell’impianto;
 
 b.
 
-ai Cantoni interessati.
+vettore energetico impiegato;
 
+c.
+
+categoria e tipo di impianto;
+
+d.
+
+potenza;
+
+e.
+
+produzione raggiunta;
+
+f.
+
+ammontare della rimunerazione;
+
+g.
+
+data della notifica;
+
+h.
+
+data di messa in esercizio;
+
+i.
+
+durata della rimunerazione.92
+
+5 Nel caso di impianti con una potenza inferiore a 30 kW, la pubblicazione avviene
+
+in forma anonimizzata.93
+
+88
+89
+90
+91
+92
+93
+
+24
+
+Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
+
+730.01
+
+Energia. O
+
+Art. 3s94
+
+Informazioni
+
+1 Alle informazioni individuali si applicano le norme sul principio di trasparenza e
+
+sulla protezione dei dati.
+2 Ai richiedenti possono essere fornite informazioni sulla posizione del loro progetto
+
+nella lista d’attesa.
 3 Ai Cantoni possono essere fornite sia informazioni individuali sia informazioni su
 
-tutti i progetti situati sul loro territorio.
-4 I Cantoni trattano i dati ricevuti in modo confidenziale. In particolare essi non
+tutti i progetti previsti o realizzati situati sul loro territorio, a prescindere dal fatto
+che tali progetti già ricevano una rimunerazione o si trovino sulla lista d’attesa.
+4 Ai Comuni possono essere fornite sia informazioni individuali sia informazioni su
+tutti gli impianti già in esercizio sul loro territorio, a prescindere dal fatto che tali
+impianti già ricevano una rimunerazione o si trovino sulla lista d’attesa.
+5 I Cantoni e i Comuni trattano i dati ricevuti in modo confidenziale. In particolare
 
-possono utilizzarli per la progettazione di impianti che intendono realizzare essi
-stessi, uno dei loro istituti o una società a cui partecipano.
-5 Il rilascio di informazioni è soggetto a un emolumento.
+essi non possono utilizzarli per la progettazione di impianti che devono essere realizzati da:
+a.
+
+essi stessi;
+
+b.
+
+uno dei loro enti; oppure
+
+c.
+
+una società nella quale detengono una partecipazione.
+
+6 Il rilascio di informazioni può essere soggetto a un emolumento.
 
 Sezione 6: Gare pubbliche
-Art. 486
+Art. 495
 
 Bandi di gara
 
@@ -1629,32 +1714,34 @@ apparecchi o delle imprese dell’economia e dei servizi e a raggiungere il più
 4 Sono presi in considerazione unicamente progetti o programmi che in assenza di
 
 contributi non sarebbero realizzati. Il contributo è concesso un’unica volta.
-
-85
-86
-
-24
-
-Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4067).
-
-730.01
-
-Energia. O
-
-Art. 4bis87
+Art. 4bis96
 
 Conduzione e procedura
 
 1 L’UFE fissa ogni anno le priorità della promozione e le condizioni di partecipa-
 
 zione alla procedura di gara. Nel farlo, può escludere singoli settori o applicazioni.
+94
+95
+96
+
+Introdotto dal n. I dell’O del 17 ago. 2011 (RU 2011 4067). Nuovo testo giusta il n. I
+dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4781).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4067).
+Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
+
+25
+
+730.01
+
+Energia in generale
+
 Esso può inoltre limitare il contributo di promozione per singolo progetto o programma ed escludere progetti della Confederazione dalla partecipazione.
 2 Esso può coinvolgere nell’attuazione i Cantoni od organismi privati.
 3 Alla procedura di decisione si applica per analogia l’articolo 3g capoverso 3.
 
-Art. 4ter88
+Art. 4ter97
 
 Attuazione delle misure e versamento
 
@@ -1671,7 +1758,7 @@ intermedio non viene raggiunto, possono essere rifiutati ulteriori contributi.
 3 Il beneficiario di un contributo deve sottoporre all’UFE e agli organismi incaricati
 dell’esecuzione i dati necessari per la verifica del guadagno di efficienza e consentire l’accesso ai relativi impianti.
 
-Art. 4quater89
+Art. 4quater98
 
 Valutazione
 
@@ -1695,7 +1782,7 @@ all’efficienza dei costi (contributi per kWh risparmiato).
 
 2 Esso pubblica i risultati annualmente.
 
-Art. 590
+Art. 599
 
 Supplemento
 
@@ -1703,24 +1790,22 @@ Ai fini del calcolo del supplemento di cui all’articolo 15b capoverso 1 letter
 legge si tiene conto dei probabili costi relativi ai contributi di promozione di progetti
 e dei costi di esecuzione.
 
-87
-88
-89
-90
+97
+98
+99
 
-Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
+26
+
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
 
-25
-
 730.01
 
-Energia in generale
+Energia. O
 
-Capitolo 2b:91
+Capitolo 2b:100
 Uscita dal modello previsto dall’articolo 7a della legge e reintegrazione
 Art. 6
 1I
@@ -1738,7 +1823,7 @@ un anno civile.
 alla società nazionale di rete al più tardi tre mesi prima della fine di un anno civile.
 Quest’ultima comunica al produttore la propria decisione al più tardi due mesi prima
 della fine dell’anno civile. Per il resto, alla procedura si applicano per analogia gli
-articoli 3g, 3gbis e 3h capoverso 3.92
+articoli 3g, 3gbis e 3h capoverso 3.101
 4 Essi comunicano la reintegrazione ai gruppi di bilancio interessati almeno un mese
 
 prima della fine dell’anno civile.
@@ -1747,9 +1832,9 @@ prima della fine dell’anno civile.
 prezzo di costo valido nell’anno di costruzione.
 
 Capitolo 2c:...
-Art. 6a93
+Art. 6a102
 
-Capitolo 2d:94
+Capitolo 2d:103
 Rimunerazione unica per impianti fotovoltaici nuovi di piccole
 dimensioni
 Art. 6b
@@ -1761,28 +1846,23 @@ Aventi diritto e diritto di scelta
 valere il diritto a una rimunerazione unica ai sensi dell’articolo 7abis della legge
 qualora il nuovo impianto o l’impianto ampliato o rinnovato in misura considerevole
 sia stato messo in esercizio dopo il 1° gennaio 2013.
-91
-
-92
-93
-
-94
-
-26
+100
 
 Introdotto dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal
 1° ott. 2011 (RU 2011 4067).
-Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+101 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
-Introdotto dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
+102 Introdotto dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Abrogato dal n. I dell’O del 17 ago. 2011, con effetto dal 1° gen. 2012
 (RU 2011 4067).
-Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
+103 Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
+
+27
 
 730.01
 
-Energia. O
+Energia in generale
 
 2 Possono far valere il diritto a una rimunerazione unica anche i gestori di impianti
 
@@ -1809,8 +1889,8 @@ nerazione unica ai gestori che intendono far valere il diritto a una rimunerazio
 unica e che soddisfano i requisiti previsti.
 4 La società nazionale di rete versa rapidamente la rimunerazione unica; a tal fine la
 
-lista d’attesa (art. 3gbis cpv. 2 e 3) è irrilevante.95
-4bis All’importo della rimunerazione unica non sono applicati interessi.96
+lista d’attesa (art. 3gbis cpv. 2 e 3) è irrilevante.104
+4bis All’importo della rimunerazione unica non sono applicati interessi.105
 5 Eventuali richieste di restituzione si basano su quanto stabilito nell’appendice 1.8.
 
 Art. 6d
@@ -1822,8 +1902,7 @@ Importi della rimunerazione unica e loro adeguamento
 
 nell’articolo 7ater della legge, se:
 
-95
-96
+104
 
 a.
 
@@ -1836,15 +1915,15 @@ nettamente superiori o inferiori.
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
-Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
+105 Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
 
-27
+28
 
 730.01
 
-Energia in generale
+Energia. O
 
-Art. 6e97
+Art. 6e106
 
 Valutazione e informazioni
 
@@ -1858,10 +1937,10 @@ Procedura di omologazione energetica
 
 1 Gli impianti, i veicoli e gli apparecchi prodotti in serie, figuranti nelle appendici,
 
-che consumano notevoli quantità di energia, soggiacciono alla procedura di omologazione energetica.98
+che consumano notevoli quantità di energia, soggiacciono alla procedura di omologazione energetica.107
 2 Il
 
-DATEC può fissare, tenendo conto di norme armonizzate sul piano internazionale, eventualmente di norme nazionali, e dopo aver sentito organismi specializzati riconosciuti:99
+DATEC può fissare, tenendo conto di norme armonizzate sul piano internazionale, eventualmente di norme nazionali, e dopo aver sentito organismi specializzati riconosciuti:108
 a.
 
 i valori di consumo da determinare nei tipi di esercizio pertinenti;
@@ -1889,38 +1968,38 @@ i compiti di controllo spettanti ad autorità federali e cantonali.
 3 I servizi competenti redigono un rapporto (cpv. 2 lett. e) su ogni omologazione
 
 all’attenzione del richiedente.
-Art. 8100
-Art. 9101
+Art. 8109
+Art. 9110
 
-97
-98
+106
+107
 
 Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
 Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2002 181).
-99
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+108 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4709).
-100 Abrogato dal n. I dell’O del 10 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4709).
-101 Abrogato dal n. I dell’O del 24 giu. 2009, con effetto dal 1° gen. 2010 (RU 2009 3473).
+109 Abrogato dal n. I dell’O del 10 nov. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4709).
+110 Abrogato dal n. I dell’O del 24 giu. 2009, con effetto dal 1° gen. 2010 (RU 2009 3473).
 
-28
+29
 
 730.01
 
-Energia. O
+Energia in generale
 
 Art. 10
 
 Esigenze in materia di efficienza energetica nonché
-di commercializzazione e cessione 102
+di commercializzazione e cessione 111
 
 1 Le esigenze in materia di efficienza energetica nonché di commercializzazione e
 
-cessione di impianti e apparecchi sono disciplinate nelle appendici 2.1–2.22. 103
+cessione di impianti e apparecchi sono disciplinate nelle appendici 2.1–2.22. 112
 2 Chi commercializza o cede impianti e apparecchi secondo le appendici designate
 
-nel capoverso 1 deve:104
+nel capoverso 1 deve:113
 a.
 
 poter presentare una dichiarazione di conformità dalla quale risulta che le
@@ -1942,8 +2021,8 @@ caso di fabbricazione in serie, il termine comincia a decorrere dalla fabbricazi
 dell’ultimo esemplare.
 5 Le esigenze in materia di efficienza energetica nonché di commercializzazione e
 
-cessione di cui alle appendici designate nel capoverso 1 si applicano anche a persone che si procurano i relativi impianti e apparecchi per uso proprio professionale.105
-Art. 11106
+cessione di cui alle appendici designate nel capoverso 1 si applicano anche a persone che si procurano i relativi impianti e apparecchi per uso proprio professionale.114
+Art. 11115
 
 Indicazione del consumo specifico di energia ed etichettatura
 
@@ -1951,18 +2030,20 @@ Indicazione del consumo specifico di energia ed etichettatura
 
 all’articolo 7 capoverso 1, soggiacciono alla procedura di omologazione energetica
 deve indicare il relativo consumo specifico di energia nonché altre caratteristiche
-conformemente alle appendici 2.1–3.11.107
+conformemente alle appendici 2.1–3.11.116
 2 Il consumo di energia e di altre risorse nonché i benefici sono indicati in modo
 
 uniforme e comparabile per i modi di funzionamento determinanti. Le esigenze per
 quanto riguarda contenuto, forma e presentazione delle indicazioni (etichettatura)
 sono fissate nelle appendici.
-102
-103
-104
-105
-106
-107
+111
+112
+113
+114
+115
+116
+
+30
 
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3631).
@@ -1977,16 +2058,14 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
 
-29
-
 730.01
 
-Energia in generale
+Energia. O
 
 3 Le indicazioni estere sono riconosciute se sono comparabili con quelle indigene
 (art. 21a cpv. 2).
 
-Capitolo 3a:108 Edifici
+Capitolo 3a:117 Edifici
 Art. 11a
 1 Nell’emanare le disposizioni di cui all’articolo 9 capoverso 3 della legge, i Cantoni
 
@@ -2011,7 +2090,7 @@ gli interventi di risanamento energetico sulle reti di teleriscaldamento su picc
 
 Capitolo 4:
 Promozione, garanzie contro i rischi e indennizzo per le misure
-di risanamento concernenti centrali idroelettriche109
+di risanamento concernenti centrali idroelettriche118
 Sezione 1: Misure
 Art. 12
 
@@ -2022,18 +2101,18 @@ Informazione e consulenza
 nell’elaborazione di pubblicazioni a scopo di informazione e di consulenza ottengono un sostegno. Il sostegno presuppone che gli sforzi corrispondano alla politica
 energetica della Confederazione e dei Cantoni.
 
-108
+117
 
 Introdotto dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
 in vigore dal 1° gen. 2009 (RU 2008 1223).
-109 Nuovo testo giusta il n. 2 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
+118 Nuovo testo giusta il n. 2 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
 
-30
+31
 
 730.01
 
-Energia. O
+Energia in generale
 
 2 In collaborazione con i Cantoni e le organizzazioni private interessate, l’UFE
 
@@ -2046,7 +2125,7 @@ rete (art. 7 cpv. 1 e 2, 7a cpv. 2 e 28a cpv. 1 LEne);
 b.
 
 sulla determinazione delle condizioni di raccordo dei produttori di energia
-secondo gli articoli 7, 7a e 28a della legge.110
+secondo gli articoli 7, 7a e 28a della legge.119
 
 Art. 13
 
@@ -2094,27 +2173,27 @@ Ricerca, sviluppo e dimostrazione
 
 1 La promozione della ricerca fondamentale, della ricerca applicata e dello sviluppo
 
-affine alla ricerca di nuove tecnologie energetiche nel quadro di programmi pluriennali è retta dagli articoli 23–25 della legge federale del 7 ottobre 1983111 sulla ricerca.
+affine alla ricerca di nuove tecnologie energetiche nel quadro di programmi pluriennali è retta dagli articoli 23–25 della legge federale del 7 ottobre 1983120 sulla ricerca.
 2 Gli impianti nonché i progetti pilota e di dimostrazione nel campo dell’energia
 
-possono essere sostenuti, dopo aver sentito il Cantone di ubicazione, se:112
+possono essere sostenuti, dopo aver sentito il Cantone di ubicazione, se:121
 
-110
+119
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2008 1223).
-111 [RU 1984 28, 1992 1027 art. 29, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
+120 [RU 1984 28, 1992 1027 art. 29, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
 2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 4565 n. II
 cpv. 1, 2012 3655. RU 2013 4425 art. 57 cpv. 1 e 2]. Vedi ora la LF del 14 dic. 2012 sulla
 promozione della ricerca e dell’innovazione (RS 420.1).
-112 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+121 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
 
-31
+32
 
 730.01
 
-Energia in generale
+Energia. O
 
 a.
 
@@ -2138,12 +2217,12 @@ i risultati ottenuti sono accessibili al pubblico e resi noti alle cerchie inter
 
 Art. 15
 
-Impiego dell’energia e del calore residuo113
+Impiego dell’energia e del calore residuo122
 
 1 Le misure per favorire l’impiego razionale e parsimonioso dell’energia nonché
 
 l’impiego del calore residuo e delle energie rinnovabili possono beneficiare di un
-sostegno se:114
+sostegno se:123
 a.
 
 sono eseguite nell’ambito di un programma promozionale della Confederazione;
@@ -2177,30 +2256,30 @@ non è redditizia senza sostegno.
 
 3 Il sostegno di misure per lo sfruttamento della forza idrica si limita alle centrali
 
-idroelettriche con una forza dinamica lorda media fino a 10 MW.115
+idroelettriche con una forza dinamica lorda media fino a 10 MW.124
 4 L’impiego di legname a fini energetici beneficia di un sostegno alla preparazione,
 
 all’immagazzinamento e allo sfruttamento di legname di bosco, cascami di legname,
 legname già utilizzato e legname da formazioni arboree non boschive.
 
-113
+122
 
 Nuovo testo giusta il n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1415).
-114 Nuovo testo giusta il n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
+123 Nuovo testo giusta il n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1415).
-115 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
+124 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
 
-32
+33
 
 730.01
 
-Energia. O
+Energia in generale
 
 5 Le misure di sfruttamento del calore residuo da processi chimici beneficiano di un
 sostegno finanziario per tutti gli impianti tecnici necessari, ma non per gli elementi
-di sistema o d’impianto richiesti per il processo stesso.116
+di sistema o d’impianto richiesti per il processo stesso.125
 
 Sezione 2: Contributi finanziari
 Art. 16
@@ -2208,7 +2287,7 @@ Art. 16
 Aiuti finanziari a destinazione vincolata
 
 Gli aiuti finanziari a destinazione vincolata possono essere accordati per le misure
-secondo l’articolo 13 della legge, se il progetto corrisponde alle esigenze dell’articolo 15 e:117
+secondo l’articolo 13 della legge, se il progetto corrisponde alle esigenze dell’articolo 15 e:126
 a.
 
 la sua realizzazione è nell’interesse della Svizzera e di grande importanza
@@ -2218,15 +2297,15 @@ b.
 
 il progetto è situato sul territorio di parecchi Cantoni.
 
-Art. 16a118
+Art. 16a127
 
 Contributi globali per l’informazione e la consulenza, nonché
 per la formazione e il perfezionamento
 
 1 I contributi globali ai programmi cantonali per la promozione dei provvedimenti di
 
-cui all’articolo 11 capoverso 1 della legge sono concessi se il Cantone in questione:119
-a.120 dispone di basi giuridiche per la promozione di almeno un provvedimento di
+cui all’articolo 11 capoverso 1 della legge sono concessi se il Cantone in questione:128
+a.129 dispone di basi giuridiche per la promozione di almeno un provvedimento di
 cui all’articolo 11 capoverso 1 della legge;
 b.
 
@@ -2240,11 +2319,13 @@ non riceve già contributi globali di cui all’articolo 15 della legge per prog
 di cui agli articoli 10 e 11 capoverso 2 della legge possono essere concessi se il
 Cantone in questione:
 
-116
-117
-118
-119
-120
+125
+126
+127
+128
+129
+
+34
 
 a.
 
@@ -2265,14 +2346,13 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
 
-33
-
 730.01
+
+Energia. O
+
 c.
 
-Energia in generale
-
-non riceve già contributi globali di cui all’articolo 15 della legge per programmi che prevedono provvedimenti simili.121
+non riceve già contributi globali di cui all’articolo 15 della legge per programmi che prevedono provvedimenti simili.130
 
 2 Possono essere concessi contributi globali, in particolare per:
 
@@ -2298,7 +2378,7 @@ la consulenza relativa a oggetti e processi e analisi.
 più Cantoni.
 5 I contributi globali non devono superare il credito stanziato dal Cantone.
 
-Art. 16b122
+Art. 16b131
 
 Rimborso di saldi di contributi globali e rendiconto
 
@@ -2324,16 +2404,11 @@ rapporto.
 Art. 17
 
 Contributi globali per l’impiego dell’energia e il recupero
-del calore residuo123
+del calore residuo132
 
 1 Contributi globali possono essere accordati ai programmi dei Cantoni per la pro-
 
-mozione delle misure conformi all’articolo 13 della legge, in particolare per programmi di investimento e di marketing, se il Cantone in questione:124
-
-121
-122
-123
-
+mozione delle misure conformi all’articolo 13 della legge, in particolare per programmi di investimento e di marketing, se il Cantone in questione:133
 a.
 
 possiede basi giuridiche per la promozione di almeno una misura conforme
@@ -2343,30 +2418,33 @@ b.
 
 stanzia un credito finanziario corrispondente; e
 
+130
+131
+132
+
 Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
-124 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+133 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
 
-34
+35
 
 730.01
-
-Energia. O
-
 c.
+
+Energia in generale
 
 non pone condizioni esageratamente severe all’autorizzazione di misure secondo l’articolo 13 della legge.
 
-2 ...125
+2 ...134
 3 Contributi globali possono essere accordati anche a programmi realizzati congiun-
 
-tamente da più Cantoni.126
+tamente da più Cantoni.135
 4 I Cantoni indirizzano all’UFE per il 31 marzo dell’anno seguente al più tardi, un
 
-rapporto sul programma eseguito.127 Danno informazioni appropriate su:
+rapporto sul programma eseguito.136 Danno informazioni appropriate su:
 a.
 
 i risparmi di energia sperati e conseguiti grazie al programma, nonché la
@@ -2388,7 +2466,7 @@ gli importi finanziari non utilizzati e l’eventuale riporto della quota rimane
 
 rapporto.
 
-Sezione 2a:128 Garanzie contro i rischi
+Sezione 2a:137 Garanzie contro i rischi
 Art. 17a
 
 Principio
@@ -2408,23 +2486,23 @@ Procedura, obblighi di notifica
 1 Per ottenere una fideiussione a titolo di garanzia contro i rischi, il richiedente deve
 
 presentare una domanda alla società nazionale di rete.
-125
-126
+134
+135
 
 Abrogato dal n. I dell’O del 7 dic. 2001, con effetto dal 1° gen. 2002 (RU 2002 181).
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
-127 Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
+136 Nuovo testo giusta il n. I dell’O del 7 dic. 2001, in vigore dal 1° gen. 2002
 (RU 2002 181).
-128 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
+137 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 ad eccezione dell’art. 17c cpv. 1, in vigore
 dal 1° mag. 2008 (RU 2008 1223).
 
-35
+36
 
 730.01
 
-Energia in generale
+Energia. O
 
 2 L’UFE incarica un gruppo di esperti di allestire una perizia in merito alla domanda,
 
@@ -2432,12 +2510,12 @@ all’attenzione della società nazionale di rete, e di seguire il progetto. Per
 suoi compiti, il gruppo di esperti può far intervenire altri specialisti.
 3 Le esigenze poste alla domanda, alla procedura, ai compiti del gruppo di esperti e a
 
-un’eventuale restituzione sono definite nell’appendice 1.6.129
+un’eventuale restituzione sono definite nell’appendice 1.6.138
 4 La società nazionale di rete notifica tempestivamente all’UFE le domande di
 concessione di una fideiussione a titolo di garanzia contro i rischi, gli obblighi e le
 perdite risultanti dalle fideiussioni e gli impianti realizzati.
 
-Art. 17c130
+Art. 17c139
 
 Supplemento per le perdite derivanti dalle fideiussioni
 
@@ -2445,38 +2523,36 @@ Ai fini del calcolo del supplemento di cui all’articolo 15b capoverso 1 letter
 legge si tiene conto degli impianti previsti e realizzati per lo sfruttamento della
 geotermia e dei costi di esecuzione.
 
-Sezione 2b:131
+Sezione 2b:140
 Indennizzo per le misure di risanamento concernenti centrali
 idroelettriche
-Art. 17d132
+Art. 17d141
 
 Domanda
 
 1 Il detentore di una centrale idroelettrica può presentare alla competente autorità
 
 cantonale una domanda di rimborso dei costi per le misure di cui all’articolo 83a
-della legge federale del 24 gennaio 1991133 sulla protezione delle acque (LPAc) o
-all’articolo 10 della legge federale del 21 giugno 1991134 sulla pesca (LFSP).
+della legge federale del 24 gennaio 1991142 sulla protezione delle acque (LPAc) o
+all’articolo 10 della legge federale del 21 giugno 1991143 sulla pesca (LFSP).
 2 Tale domanda va inoltrata prima di iniziare i lavori o procedere ad acquisti impor-
 
-tanti (art. 26 cpv. 1 LF del 5 ott. 1990135 sui sussidi, LSu).
+tanti (art. 26 cpv. 1 LF del 5 ott. 1990144 sui sussidi, LSu).
 3 I requisiti della domanda sono disciplinati nell’appendice 1.7 numero 1.
 
-Art. 17dbis 136 Comunicazione e verifica della domanda da parte delle autorità
+Art. 17dbis 145 Comunicazione e verifica della domanda da parte delle autorità
 cantonali
 1 Dopo il ricevimento della domanda, l’autorità cantonale comunica senza indugio
 
 all’Ufficio federale dell’ambiente (UFAM) e alla società nazionale di rete:
-129
-130
-131
-132
-133
-134
-135
-136
-
-36
+138
+139
+140
+141
+142
+143
+144
+145
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
@@ -2491,9 +2567,11 @@ RS 923.0
 RS 616.1
 Introdotto dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1415).
 
+37
+
 730.01
 
-Energia. O
+Energia in generale
 
 a.
 
@@ -2528,7 +2606,7 @@ numeri 2 e 3 e la inoltra corredata del proprio parere all’UFAM.
 
 nazionale di rete. Non appena sono forniti i documenti richiesti a completamento
 della domanda, informa l’UFAM e la società nazionale di rete.
-Art. 17dter 137 Concessione e ammontare presumibile dell’indennizzo
+Art. 17dter 146 Concessione e ammontare presumibile dell’indennizzo
 1 L’UFAM valuta la domanda in base ai criteri di cui all’appendice 1.7 numeri 2 e 3
 
 ed elabora, all’attenzione della società nazionale di rete, una richiesta concordata
@@ -2537,7 +2615,7 @@ dell’indennizzo.
 2 La società nazionale di rete comunica in una decisione al detentore della centrale
 
 idroelettrica se è concesso un indennizzo e la presumibile entità dello stesso.
-Art. 17dquater 138
+Art. 17dquater 147
 
 Piano di pagamento
 
@@ -2547,7 +2625,7 @@ nale di rete elabora un piano di pagamento.
 2 Per l’ordine dei versamenti è determinante la data di inoltro delle domande com-
 
 plete all’autorità cantonale.
-Art. 17dquinquies 139 Riepilogo dei costi
+Art. 17dquinquies 148 Riepilogo dei costi
 1 Una volta attuate le misure, il detentore della centrale idroelettrica trasmette alla
 
 competente autorità cantonale un riepilogo dei costi complessivi computabili effettivamente sostenuti. In caso di misure onerose può trasmettere il riepilogo dopo il
@@ -2556,34 +2634,34 @@ completamento di parte di esse.
 3 L’autorità cantonale esamina il riepilogo dei costi sostenuti ai fini del loro computo
 
 e lo inoltra all’UFAM corredato del proprio parere.
-137
-138
-139
+146
+147
+148
+
+38
 
 Introdotto dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1415).
 Introdotto dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1415).
 Introdotto dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1415).
-
-37
 
 730.01
 
-Energia in generale
+Energia. O
 
 4 L’UFAM verifica il riepilogo dei costi ed elabora, all’attenzione della società
 
 nazionale di rete, una richiesta concordata con l’autorità cantonale relativa
 all’ammontare dell’indennizzo.
-Art. 17dsexies 140
+Art. 17dsexies 149
 
 Decisione relativa all’effettivo ammontare dell’indennizzo
 
 La società nazionale di rete comunica in una decisione al detentore della centrale
 idroelettrica l’ammontare dell’indennizzo che gli è versato, stabilito sulla base dei
 costi computabili.
-Art. 17dsepties 141 Applicazione della LSu
+Art. 17dsepties 150 Applicazione della LSu
 Per il resto si applica il capitolo 3 LSu.
-Art. 17e142
+Art. 17e151
 
 Supplemento per l’indennizzo dei detentori di centrali idroelettriche
 
@@ -2620,11 +2698,6 @@ i costi, con indicazione dei contributi di terzi e di quelli attesi dalla Confed
 
 contenere tutte le indicazioni e i documenti necessari all’esame delle condizioni
 legali, segnatamente:
-
-140
-141
-142
-
 a.
 
 una descrizione del programma di promozione cantonale con l’indicazione
@@ -2632,29 +2705,32 @@ delle corrispondenti basi giuridiche;
 
 b.
 
-l’importo del credito cantonale stanziato o richiesto.143
+l’importo del credito cantonale stanziato o richiesto.152
+
+149
+150
+151
 
 Introdotto dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1415).
 Introdotto dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1415).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
-143 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
+152 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
 
-38
+39
 
 730.01
-
-Energia. O
-
 Art. 19
+
+Energia in generale
 
 Deposito delle richieste e parere dei Cantoni
 
 1 Le richieste di aiuti finanziari a destinazione vincolata vanno presentate all’UFE
 
 almeno tre mesi prima dell’inizio della costruzione, ovvero dell’esecuzione del
-progetto.144
+progetto.153
 2 Le
 
 richieste di contributi globali vanno presentate all’UFE entro il 31 ottobre
@@ -2665,24 +2741,24 @@ dell’anno precedente al più tardi.
 finanziari a destinazione vincolata importanti per i Cantoni dal punto di vista politico o tecnico.
 Art. 20
 
-Valutazione delle domande145
+Valutazione delle domande154
 
 1 L’Ufficio si pronuncia sulle richieste di aiuti finanziari a destinazione vincolata
 
 entro un termine di tre mesi, e sulle richieste di contributi globali entro un termine di
 due mesi, dalla ricezione dei documenti completi. Eccezionalmente questi termini
 possono essere prorogati di un mese o al massimo di due mesi. Non vi è alcuna
-pretesa giuridica ad aiuti finanziari a destinazione vincolata e a contributi globali.146
+pretesa giuridica ad aiuti finanziari a destinazione vincolata e a contributi globali.155
 2 Per valutare le richieste di aiuti finanziari a destinazione vincolata e di contributi
 
-globali, l’UFE può ricorrere a periti.147
-3 ...148
+globali, l’UFE può ricorrere a periti.156
+3 ...157
 4 Nel caso di richieste di aiuti finanziari a destinazione vincolata, l’UFE informa i
 
-Cantoni in merito alla decisione.149
+Cantoni in merito alla decisione.158
 5 Elabora una ricapitolazione dei contributi e versamenti assicurati.
 
-Capitolo 4a:150 Cooperazione internazionale
+Capitolo 4a:159 Cooperazione internazionale
 Art. 20a
 1 Il
 
@@ -2690,13 +2766,15 @@ DATEC è autorizzato, nell’ambito dell’Agenzia internazionale dell’energia
 (AIE) e dell’Agenzia per l’energia nucleare (NEA) dell’Organizzazione per la
 cooperazione e lo sviluppo economico (OCSE), a concludere trattati internazionali
 
-144
-145
-146
-147
-148
-149
-150
+153
+154
+155
+156
+157
+158
+159
+
+40
 
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3683).
@@ -2713,14 +2791,12 @@ Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
 Introdotta dal n. 2 dell’art. 62 cpv. 2 dell’O del 29 nov. 2013 sulla promozione della
 ricerca e dell’innovazione, in vigore dal 1° gen. 2014 (RU 2013 4593).
 
-39
-
 730.01
 
-Energia in generale
+Energia. O
 
 di portata limitata ai sensi dell’articolo 7a capoverso 2 della legge del 21 marzo
-1997151 sull’organizzazione del Governo e dell’Amministrazione in materia di
+1997160 sull’organizzazione del Governo e dell’Amministrazione in materia di
 cooperazione nella ricerca energetica.
 2 Può attribuire questa competenza all’Ufficio federale dell’energia e all’Ispettorato
 federale della sicurezza nucleare.
@@ -2730,7 +2806,7 @@ Art. 21
 
 Esecuzione
 
-1 I Cantoni eseguono l’articolo 11a con il sostegno dell’UFE.152
+1 I Cantoni eseguono l’articolo 11a con il sostegno dell’UFE.161
 2 L’UFE esegue le rimanenti disposizioni della presente ordinanza. Nella misura del
 
 possibile, l’esecuzione degli articoli 7–11 è integrata nelle procedure di omologazione e nelle misure richieste per la commercializzazione degli impianti, dei veicoli e
@@ -2738,7 +2814,7 @@ degli apparecchi. Sono annoverate tra queste ultime segnatamente le disposizioni
 sulle emissioni di gas di scarico degli impianti e dei veicoli.
 3 I Cantoni e l’UFE coordinano l’esecuzione.
 
-Art. 21a153
+Art. 21a162
 
 Organismi di omologazione e di valutazione della conformità
 
@@ -2747,7 +2823,7 @@ Organismi di omologazione e di valutazione della conformità
 rapporti o certificati devono essere:
 a.
 
-accreditati ai sensi dell’ordinanza del 17 giugno 1996154 sull’accreditamento
+accreditati ai sensi dell’ordinanza del 17 giugno 1996163 sull’accreditamento
 e la designazione;
 
 b.
@@ -2762,7 +2838,7 @@ essere autorizzati in altro modo dal diritto federale.
 
 deve dimostrare in maniera credibile che le procedure applicate e la qualifica
 dell’organismo soddisfano le esigenze svizzere (art. 18 cpv. 2 LOTC).
-Art. 22155
+Art. 22164
 
 Controlli successivi e provvedimenti
 
@@ -2771,22 +2847,22 @@ Controlli successivi e provvedimenti
 trasferimento dei costi e gli impianti e apparecchi commercializzati e ceduti corrispondono alle prescrizioni della presente ordinanza. A questo scopo effettua indagini
 a campione ed esamina le indicazioni fondate relative a presunte irregolarità.
 
-151
-152
+160
+161
 
 RS 172.010
 Nuovo testo giusta il n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2008 1223).
-153 Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
-154 RS 946.512
-155 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
+162 Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4709).
+163 RS 946.512
+164 Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
 
-40
+41
 
 730.01
 
-Energia. O
+Energia in generale
 
 2 Esso è in particolare autorizzato a richiedere i documenti e le informazioni neces-
 
@@ -2801,13 +2877,13 @@ lizza o cede impianti o apparecchi non presenta o presenta soltanto in parte i d
 
 sente ordinanza, l’UFE decide le misure adeguate. Può vietare la commercializzazione e la cessione, ordinare il ritiro, il sequestro e la confisca nonché pubblicare le
 misure che ha preso.
-Art. 22a156
+Art. 22a165
 
 Trasmissione di dati alla Direzione generale delle dogane
 
 L’UFE trasmette alla Direzione generale delle dogane i seguenti dati dei produttori
 di energia elettrica da biomassa necessari per l’esecuzione dell’ordinanza del
-20 novembre 1996157 sull’imposizione degli oli minerali:
+20 novembre 1996166 sull’imposizione degli oli minerali:
 a.
 
 dati personali e indirizzi di persone fisiche o giuridiche e associazioni di persone;
@@ -2839,21 +2915,21 @@ Organizzazioni private
 
 zioni private chiamate a collaborare secondo la legge e la presente ordinanza devono
 autofinanziarsi. Nei limiti delle sue competenze d’esecuzione, l’UFE può indennizzare totalmente o parzialmente le spese per determinati compiti convenuti. A tal fine
-si applicano le tariffe dell’Amministrazione federale per il ricorso a esperti e incaricati.158
+si applicano le tariffe dell’Amministrazione federale per il ricorso a esperti e incaricati.167
 
-156
+165
 
 Introdotto dal n. 2 dell’all. all’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4479).
-157 RS 641.611
-158 Nuovo testo giusta il n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
+166 RS 641.611
+167 Nuovo testo giusta il n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
 elettrico, in vigore dal 1° gen. 2009 (RU 2008 1223).
 
-41
+42
 
 730.01
 
-Energia in generale
+Energia. O
 
 2 Il ricorso a organizzazioni private deve procurare vantaggi segnatamente tecnici,
 
@@ -2920,17 +2996,16 @@ zioni private incaricate, non possono essere conseguiti entro il termine stabili
 DATEC, previa diffida scritta senza successo, può denunciare senza preavviso il
 mandato di prestazioni.
 
-42
+43
 
 730.01
-
-Energia. O
-
 Art. 26
+
+Energia in generale
 
 Analisi d’efficacia
 
-1 …159
+1 …168
 2 L’UFE può affidare mandati a terzi, nel quadro dell’analisi d’efficacia delle misure
 
 della legge e delle disposizioni di esecuzione.
@@ -2938,33 +3013,35 @@ della legge e delle disposizioni di esecuzione.
 
 menti necessari a questa analisi.
 
-Capitolo 6: Disposizioni penali160
-Art. 27161
-Art. 28162
+Capitolo 6: Disposizioni penali169
+Art. 27170
+Art. 28171
 
-…163
+…172
 
 È punito secondo l’articolo 28 della legge chiunque, intenzionalmente o per negligenza:
-a.164 commercializza o cede illegalmente impianti e apparecchi (art. 10);
-b.165 in caso di commercializzazione o cessione di veicoli, impianti o apparecchi
+a.173 commercializza o cede illegalmente impianti e apparecchi (art. 10);
+b.174 in caso di commercializzazione o cessione di veicoli, impianti o apparecchi
 non indica o indica in modo incompleto o falso il consumo specifico di
 energia o le altre caratteristiche di cui alle appendici 2.1–3.11 (art. 11);
-c.166 non adempie all’obbligo di etichettatura (art. 1a);
-d.167 non adempie all’obbligo d’informazione (art. 1b);
-e.168 viola le prescrizioni relative alla garanzia di origine (art. 1d);
-f.169 nell’ambito della procedura di notifica e di decisione, fornisce in modo inesatto o incompleto indicazioni essenziali per la valutazione della richiesta
+c.175 non adempie all’obbligo di etichettatura (art. 1a);
+d.176 non adempie all’obbligo d’informazione (art. 1b);
+e.177 viola le prescrizioni relative alla garanzia di origine (art. 1d);
+f.178 nell’ambito della procedura di notifica e di decisione, fornisce in modo inesatto o incompleto indicazioni essenziali per la valutazione della richiesta
 (art. 3g e 17b);
-159
-160
-161
-162
-163
-164
-165
-166
-167
 168
 169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+
+44
 
 Abrogato dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
 con effetto dal 1° gen. 2009 (RU 2008 1223).
@@ -2987,32 +3064,30 @@ in vigore dal 1° gen. 2009(RU 2008 1223).
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
 in vigore dal 1° gen. 2009 (RU 2008 1223).
 
-43
-
 730.01
 
-Energia in generale
+Energia. O
 
-g.170 viola gli obblighi di notifica (art. 1f, 3p e 17b cpv. 4);
-h.171 utilizza etichette, contrassegni, simboli o diciture che possono essere confusi
+g.179 viola gli obblighi di notifica (art. 1f, 3p e 17b cpv. 4);
+h.180 utilizza etichette, contrassegni, simboli o diciture che possono essere confusi
 con l’etichettatura di cui alle appendici 2.1–3.11 (art. 11).
 
-Capitolo 7: Disposizioni finali172
-Art. 28a173
+Capitolo 7: Disposizioni finali181
+Art. 28a182
 
 Modifica delle appendici 1.1–1.6
 
 Il DATEC può adeguare le appendici 1.1–1.6 all’evoluzione della tecnica e
 dell’economia.
-Art. 29174
+Art. 29183
 
 Disposizioni transitorie della modifica del 14 marzo 2008
 
 1 Per quanto concerne i contratti esistenti ai sensi dell’articolo 28a capoverso 1 della
 
 legge, si applicano per analogia gli articoli 1 lettere a–f e h, 2–5 e 5a capoverso 1
-dell’ordinanza sull’energia nella versione del 7 dicembre 1998175 e gli articoli 1d
-capoversi 1, 5 e 6, 1g, 3b capoverso 2, 3k, 3q e 22 della presente ordinanza.176
+dell’ordinanza sull’energia nella versione del 7 dicembre 1998184 e gli articoli 1d
+capoversi 1, 5 e 6, 1g, 3b capoverso 2, 3k, 3q e 22 della presente ordinanza.185
 2 La società nazionale di rete paga trimestralmente ai gestori di rete, per gli impianti
 
 di cui all’articolo 28a capoverso 1 della legge, i costi supplementari di cui
@@ -3030,16 +3105,14 @@ dell’articolo 6 della presente ordinanza.
 
 impianti fotovoltaici:
 
-170
-171
-172
-173
-174
+179
+180
+181
+182
+183
 
-175
-176
-
-44
+184
+185
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
 in vigore dal 1° gen. 2009 (RU 2008 1223).
@@ -3055,9 +3128,11 @@ RU 1999 207
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011
 (RU 2011 4067).
 
+45
+
 730.01
 
-Energia. O
+Energia in generale
 
 a.
 
@@ -3073,19 +3148,19 @@ una quantità aggiuntiva per gli impianti per i quali si presume che possa esser
 l’articolo 3j capoverso 1, l’articolo 5 capoverso 1 e l’articolo 17c capoverso 1 per la
 prima volta nel primo semestre del 2008.
 6 La Commissione dell’energia elettrica di cui all’articolo 21 della legge del
-23 marzo 2007177 sull’approvvigionamento elettrico decide in merito a controversie
+23 marzo 2007186 sull’approvvigionamento elettrico decide in merito a controversie
 relative alle condizioni di raccordo per gli impianti di produzione di energia e ai
 supplementi sui costi di trasporto secondo l’articolo 7 della legge nella versione del
 26 giugno 1998, sulle quali al 1° gennaio 2009 non è stata pronunciata ancora alcuna
 sentenza di primo grado di un’autorità cantonale.
 
-Art. 29a178
+Art. 29a187
 
 Disposizione transitoria della modifica del 4 maggio 2011
 
 Il supplemento sui costi di trasporto delle reti ad alta tensione di cui all’articolo 17e
 è riscosso a partire dal 2012.
-Art. 29b179
+Art. 29b188
 
 Disposizioni transitorie della modifica del 17 agosto 2011
 
@@ -3093,7 +3168,7 @@ Per l’energia elettrica che non è stata immessa in rete secondo l’articolo 
 legge o in base a contratti stipulati tra produttori e gestori di reti nell’ambito della
 fornitura di quantità aggiuntive di cui all’articolo 7b della legge, l’obbligo di registrazione e quello relativo alla garanzia di origine secondo l’articolo 1d capoverso 2
 sono dati soltanto a partire dal 1° gennaio 2013.
-Art. 29c180
+Art. 29c189
 
 Disposizioni transitorie della modifica del 7 marzo 2014
 
@@ -3106,20 +3181,20 @@ previgente fino al momento in cui non saranno in grado di applicare le nuove dis
 rimborso è valutato pro rata temporis: fino al 31 dicembre 2013 secondo le disposizioni previgenti e a partire dal 1° gennaio 2014 secondo le nuove disposizioni. Un
 consumatore finale che intende chiedere il rimborso del supplemento per la parte di
 anno contabile che ricade nel 2014 è tenuto a documentare pro rata temporis quanto
-richiesto nell’articolo 3oter capoverso 2. In deroga all’articolo 3m capoverso 2 se177
-178
+richiesto nell’articolo 3oter capoverso 2. In deroga all’articolo 3m capoverso 2 se186
+187
 
 RS 734.7
 Introdotto dal n. 2 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
-179 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
-180 Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
+188 Introdotto dal n. I dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
+189 Introdotto dal n. I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
 
-45
+46
 
 730.01
 
-Energia in generale
+Energia. O
 
 condo periodo solo la parte dell’anno contabile che ricade nel 2014 deve essere
 compresa nella convenzione sugli obiettivi.
@@ -3144,7 +3219,7 @@ c.
 
 stipuli la convenzione sugli obiettivi entro il 31 marzo 2015.
 
-Art. 29d181
+Art. 29d190
 
 Disposizione transitoria della modifica del 5 novembre 2014
 
@@ -3161,14 +3236,14 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza sull’energia del 22 gennaio 1992182;
+l’ordinanza sull’energia del 22 gennaio 1992191;
 
 b.
 
-l’ordinanza del 18 dicembre 1995183 sulla riduzione del consumo specifico
+l’ordinanza del 18 dicembre 1995192 sulla riduzione del consumo specifico
 di carburante delle automobili;
 
-c.184 l’appendice 3.3 il 31 dicembre 2008.
+c.193 l’appendice 3.3 il 31 dicembre 2008.
 Art. 31
 
 Entrata in vigore
@@ -3178,12 +3253,10 @@ Entrata in vigore
 1999.
 2 L’articolo 17 entra in vigore il 1° gennaio 2000.
 
-181
-182
-183
-184
-
-46
+190
+191
+192
+193
 
 Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
 [RU 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 n. I 64]
@@ -3191,11 +3264,13 @@ Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 20
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
 in vigore dal 1° gen. 2009 (RU 2008 1223).
 
+47
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 1.1185
+Appendice 1.1194
 (art. 3, 3a, 3b, 3d, 3g, 3h e 22 cpv. 2)
 
 Condizioni di raccordo per le piccole centrali idroelettriche
@@ -3208,9 +3283,12 @@ Definizione degli impianti
 In generale
 Piccola centrale idroelettrica: qualsiasi impianto tecnico autonomo per la
 produzione di elettricità in un determinato luogo a partire dalla forza idrica.
-Rientrano in questa categoria segnatamente le dighe, le prese d’acqua, le
-condotte forzate, le turbine, i generatori, i punti di immissione, le stazioni di
-comando.
+Rientrano in questa categoria in particolare le dighe, le prese d’acqua, le
+condotte forzate, le turbine, i generatori, le installazioni necessarie per
+l’immissione in rete, le stazioni di comando. Diverse piccole centrali idroelettriche possono utilizzare lo stesso punto di immissione in rete, se gli
+impianti si servono di acqua proveniente da bacini imbriferi separati, se sono
+stati realizzati indipendentemente l’uno dall’altro e se l’esercizio di ciascuno
+di essi avviene in maniera autonoma.
 Le centrali con utilizzo di acqua di dotazione sono considerate impianti
 autonomi.
 
@@ -3225,8 +3303,8 @@ deve essere almeno del 20 per cento.
 
 1.2.2
 
-Le misure ai sensi dell’articolo 83a LPac186 o i provvedimenti di cui
-all’articolo 10 LFSP187 non sono considerati nuovi investimenti ai sensi
+Le misure ai sensi dell’articolo 83a LPac195 o i provvedimenti di cui
+all’articolo 10 LFSP196 non sono considerati nuovi investimenti ai sensi
 dell’articolo 3a capoverso 1 lettera a.
 
 1.3
@@ -3244,27 +3322,27 @@ Impianti costruiti lungo corsi d’acqua naturali.
 
 2.2.
 
-Categoria 2
-Impianti ubicati lungo sezioni di corsi d’acqua già sfruttate (centrali con
-utilizzo di acqua di dotazione e centrali situate lungo il canale di restituzione) nonché impianti accessori, ad esempio centrali ad acqua potabile, ad
+194
 
-185
+Categoria 2
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010 (RU 2010
 809). Aggiornata dal n. 2 dell’all. all’O del 4 mag. 2011 (RU 2011 1955), dal n. II dell’O
 del 17 ago. 2011 (RU 2011 4067), dal n. I dell’O del DATEC del 27 gen. 2012 (RU 2012
-607), dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3631) e dal n. II cpv. 1 dell’O del
-7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
-186 RS 814.20
-187 RS 923.0
+607), dai n. II cpv. 1 delle O del 23 ott. 2013 (RU 2013 3631), del 7 mar. 2014 (RU 2014
+611) e dal n. II dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4781).
+195 RS 814.20
+196 RS 923.0
 
-47
+48
 
 730.01
 
-Energia in generale
+Energia. O
 
+Impianti ubicati lungo sezioni di corsi d’acqua già sfruttate (centrali con
+utilizzo di acqua di dotazione e centrali situate lungo il canale di restituzione) nonché impianti accessori, ad esempio centrali ad acqua potabile, ad
 acqua di scarico o ad acqua irrigua e centrali che utilizzano l’infrastruttura
 per l’innevamento artificiale o acqua di galleria.
 
@@ -3293,8 +3371,6 @@ dell’impianto, pro rata rispetto alle classi di potenza di cui ai numeri 3.2.2
 3.2.2
 
 3.2.3
-
-3.3
 
 Rimunerazione di base nel caso di una messa in esercizio entro il
 31 dicembre 2013
@@ -3347,16 +3423,16 @@ Categoria 2
 10,9
 6,9
 
+49
+
+730.01
+3.3
+
+Energia in generale
+
 Bonus secondo i livelli di pressione
 Il bonus secondo i livelli di pressione è calcolato sulla base del dislivello
 lordo dell’impianto, pro rata rispetto alle seguenti classi di dislivello:
-
-48
-
-730.01
-
-Energia. O
-
 Classe di dislivello (m) Bonus (cent./kWh)
 Messa in esercizio
 
@@ -3400,7 +3476,9 @@ all’articolo 10 LFSP non sono computabili ai fini del bonus.
 Diritto al bonus per opere idrauliche [%]
 
 Le centrali con utilizzo di acqua di dotazione non hanno diritto al bonus per
-le opere idrauliche.
+le opere idrauliche. Gli impianti accessori con una potenza superiore a
+50 kW hanno diritto al bonus per le opere idrauliche solo fino alla potenza
+equivalente di 50 kW.
 100
 90
 80
@@ -3431,12 +3509,22 @@ le opere idrauliche.
 80
 
 90
-
-100
 
 Quota opere idrauliche sul'investimento complessivo [%]
 
+50
+
+100
+
+730.01
+
+Energia. O
+
 3.4.2
+
+3.4.3
+
+3.5
 
 Bonus per le opere idrauliche secondo le classi di potenza nel caso di una
 messa in esercizio entro il 31 dicembre 2013
@@ -3446,27 +3534,11 @@ Bonus per le opere idrauliche
 (cent./kWh)
 
 ≤10
-
-5,5
-49
-
-730.01
-
-3.4.3
-
-3.5
-
-Energia in generale
-
-Classe di potenza (kW)
-
-Bonus per le opere idrauliche
-(cent./kWh)
-
 ≤50
 ≤300
 >300
 
+5,5
 4
 3
 2,5
@@ -3529,9 +3601,11 @@ La durata della rimunerazione è di:
 a. 25 anni nel caso di una messa in esercizio entro il 31 dicembre 2013;
 b. 20 anni nel caso di una messa in esercizio dopo il 1° gennaio 2014.
 
-50
+51
 
-Energia. O
+730.01
+
+Energia in generale
 
 5
 
@@ -3540,9 +3614,6 @@ Procedura di notifica e di decisione
 5.1
 
 Notifica
-
-730.01
-
 La notifica deve contenere almeno le seguenti indicazioni:
 a. consenso dei proprietari fondiari;
 b. potenza meccanica media lorda:
@@ -3558,6 +3629,7 @@ investimento relativi alle opere idrauliche (condotte forzate incluse);
 j. ubicazione della centrale, delle prese, dei serbatoi e delle restituzioni
 d’acqua;
 k. categoria del produttore.
+
 5.2
 
 Notifiche dello stato di avanzamento del progetto
@@ -3594,13 +3666,13 @@ Dati d’esercizio
 Se l’UFE lo richiede, il gestore dell’impianto deve consentirgli di prendere visione
 dei dati d’esercizio.
 
-51
+52
 
-730.01
+Energia. O
 
 7
 
-Energia in generale
+730.01
 
 Disposizione transitoria relativa alla modifica
 del 23 ottobre 2013
@@ -3609,20 +3681,32 @@ I gestori che mettono in esercizio i loro impianti a partire dal 1° gennaio 201
 tuttavia già prima di questa data hanno ricevuto una decisione positiva sottostanno,
 sia per quanto riguarda la durata sia per il calcolo della rimunerazione, alle condizioni determinanti prima della presente modifica.
 
-52
+8
+
+Disposizione transitoria concernente la modifica
+dell’11 novembre 2015
+
+I gestori di impianti accessori che mettono in esercizio i loro impianti a partire dal
+1° gennaio 2016 e che tuttavia già prima di questa data hanno ricevuto una decisione
+positiva sottostanno, per quanto riguarda la valutazione del diritto al bonus per le
+opere idrauliche, alle condizioni determinanti prima della presente modifica.
+
+53
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 1.2188
+Appendice 1.2197
 (art. 3a, 3b, 3d, 3g, 3h e 22 cpv. 2)
 
 Condizioni di raccordo per gli impianti fotovoltaici
 1
-1.1
 
 Definizione degli impianti
+
+1.1
+
 In generale
 Un impianto fotovoltaico consiste di uno o più campi fotovoltaici, di uno o
 più convertitori e di un punto di immissione. Se diverse unità costituite da
@@ -3667,22 +3751,24 @@ Calcolo della rimunerazione
 
 Rimunerazione per impianti nuovi
 
-188
+197
+
+54
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010
 (RU 2010 809). Aggiornata dai n. II delle O del 10 dic. 2010 (RU 2010 6125), del
 17 ago. 2011 (RU 2011 4067), dai n. I delle O del DATEC del 27 gen. 2012
 (RU 2012 607), del 17 ago. 2012 (RU 2012 4555), dal n. II cpv. 1 dell’O del 23 ott. 2013
-(RU 2013 3631), dal n. II cpv. 1 dell’O del 7 mar. 2014 (RU 2014 611) e dal n. II dell’O
-del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
-
-53
+(RU 2013 3631), dal n. II cpv. 1 dell’O del 7 mar. 2014 (RU 2014 611), dai n. II dell’O
+del 5 nov. 2014 (RU 2014 3683) e dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4781).
 
 730.01
-3.1.1
 
-Energia in generale
+Energia. O
+
+3.1.1
 
 Nel caso di una messa in esercizio entro il 31 dicembre 2013, la rimunerazione per gli impianti nuovi è calcolata come segue:
 Categoria di
@@ -3822,8 +3908,6 @@ di riduzione di cui al n. 4.1 lettera a.
 
 3.1.2
 
-54
-
 Nel caso di una messa in esercizio nel periodo compreso tra il 1° gennaio
 2014 e il 31 marzo 2015, la rimunerazione per gli impianti nuovi è calcolata
 come segue:
@@ -3869,10 +3953,11 @@ integrati
 
 30,4
 25,3
+55
 
 730.01
 
-Energia. O
+Energia in generale
 
 Gli impianti integrati con potenza nominale >100 kW sono considerati
 impianti annessi; per il calcolo della rimunerazione si applica il numero 3.2.
@@ -3880,20 +3965,30 @@ impianti annessi; per il calcolo della rimunerazione si applica il numero 3.2.
 
 Nel caso di una messa in esercizio dal 1° aprile 2015, la rimunerazione per
 gli impianti nuovi è calcolata come segue:
-Categoria di impianto
+Categoria di
+impianto
 
 Classe di potenza
 
 Tasso di rimunerazione
 (cent./kWh)
 Messa in esercizio
+
+annessi/
+isolati
+integrati
+
 1.4.2015–
 30.9.2015
 
-dal
-1.10.2015
+1.10.2015–
+31.3.2016
 
-annessi/isolati
+1.4.2016–
+30.9.2016
+
+dal
+1.10.2016
 
 ≤30 kW
 ≤100 kW
@@ -3910,7 +4005,15 @@ annessi/isolati
 17,6
 17,6
 
-integrati
+19,5
+16,6
+16,4
+16,5
+
+19,0
+15,6
+15,2
+15,3
 
 ≤30 kW
 ≤100 kW
@@ -3920,6 +4023,12 @@ integrati
 
 24,0
 20,1
+
+22,4
+19,1
+
+21,9
+17,9
 
 Gli impianti integrati con potenza nominale >100 kW sono considerati
 impianti annessi; per il calcolo della rimunerazione si applica il numero 3.2.
@@ -3967,11 +4076,11 @@ prima del 1° ottobre 2012 si applicano i tassi di rimunerazione determinanti
 al momento della decisione. Si applica inoltre il tasso di riduzione di cui al
 numero 4.1.
 
-55
+56
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 4
 
@@ -4029,13 +4138,13 @@ Dati d’esercizio
 Se l’UFE lo richiede, il gestore dell’impianto deve consentirgli di prendere visione
 dei dati d’esercizio.
 
-56
+57
 
-Energia. O
+730.01
 
 7
 
-730.01
+Energia in generale
 
 Disposizione transitoria relativa alla modifica
 del 23 ottobre 2013
@@ -4044,13 +4153,13 @@ I gestori che mettono in esercizio i loro impianti a partire dal 1° gennaio 201
 tuttavia già prima di questa data hanno ricevuto una decisione positiva sottostanno,
 sia per quanto riguarda la durata sia per il calcolo della rimunerazione, alle condizioni determinanti prima della presente modifica.
 
-57
+58
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 1.3189
+Appendice 1.3198
 (art. 3a, 3b, 3d, 3g, 3h e 22 cpv. 2)
 
 Condizioni di raccordo per l’energia eolica
@@ -4098,9 +4207,7 @@ Piccoli impianti eolici
 Il tasso di rimunerazione per l’elettricità prodotta da piccoli impianti eolici
 ammonta, per tutta la durata del periodo di rimunerazione, a:
 
-189
-
-58
+198
 
 Messa in esercizio
 
@@ -4121,9 +4228,11 @@ DATEC del 27 gen. 2012 (RU 2012 607), dal n. II cpv. 1 dell’O del 23 ott. 2013
 2013 3631) e dal n. II cpv. 1 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014
 611).
 
+59
+
 730.01
 
-Energia. O
+Energia in generale
 
 3.2
 
@@ -4190,13 +4299,13 @@ scelto, e delle caratteristiche dell’ubicazione di riferimento secondo i numer
 Le caratteristiche dell’ubicazione di riferimento per impianti ubicati al di
 sotto dei 1700 metri di altitudine sul livello del mare sono le seguenti:
 
-59
+60
 
 730.01
 
-3.2.5
+Energia. O
 
-Energia in generale
+3.2.5
 
 Messa in esercizio
 
@@ -4275,13 +4384,13 @@ f. categoria del produttore.
 
 5.2
 
-60
-
 Notifiche dello stato di avanzamento del progetto
 
-Energia. O
+61
 
 730.01
+
+Energia in generale
 
 5.2.1
 
@@ -4327,13 +4436,13 @@ Disposizione transitoria relativa alla modifica del
 Il gestore che prima del 1° gennaio 2010 ha ricevuto per il suo impianto una rimunerazione ai sensi della presente appendice o una decisione positiva deve rilevare la
 produzione netta secondo il numero 3.5 soltanto a partire dal 1° gennaio 2011.
 
-61
+62
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 1.4190
+Appendice 1.4199
 (art. 3a, 3b, 3d, 3g, 3h e 22 cpv. 2)
 
 Condizioni di raccordo per gli impianti geotermici
@@ -4393,9 +4502,7 @@ Impianti ampliati o rinnovati in misura considerevole
 L’aumento della produzione di elettricità giusta l’articolo 3a capoverso 2
 deve essere almeno del 25 per cento, a fronte di un coefficiente di sfruttamento del calore almeno di pari entità.
 
-190
-
-62
+199
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010 (RU 2010
@@ -4403,9 +4510,11 @@ Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamen
 del 23 ott. 2013 (RU 2013 3631) e dal n. II cpv. 1 dell’O del 7 mar. 2014, in vigore dal 1°
 apr. 2014 (RU 2014 611).
 
+63
+
 730.01
 
-Energia. O
+Energia in generale
 
 2
 
@@ -4479,12 +4588,14 @@ a. licenza di costruzione;
 b. parere del gestore di rete in merito alla notifica di cui all’articolo 3i;
 c. possibilità di raccordo per l’energia termica;
 d. eventuali modifiche dei dati di cui al numero 4.1.
-63
 
-730.01
+64
+
+Energia. O
+
 4.3
 
-Energia in generale
+730.01
 
 Notifica della messa in esercizio
 La notifica della messa in esercizio deve essere effettuata al più tardi entro
@@ -4494,7 +4605,7 @@ a. data della messa in esercizio;
 b. modifiche dei dati di cui ai numeri 4.1 e 4.2;
 c. attestazione da parte di Swisstopo che il promotore del progetto ha
 messo a disposizione tutti i geodati per l’elaborazione ai sensi della
-legge federale del 5 ottobre 2007191 sulla geoinformazione.
+legge federale del 5 ottobre 2007200 sulla geoinformazione.
 
 5
 
@@ -4511,17 +4622,17 @@ Disposizione transitoria relativa alla modifica del
 Il gestore che prima del 1° gennaio 2010 ha ricevuto per il suo impianto una rimunerazione ai sensi della presente appendice o una decisione positiva deve rilevare la
 produzione netta secondo il numero 2.2 soltanto a partire dal 1° gennaio 2011.
 
-191
-
-64
+200
 
 RS 510.62
 
+65
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 1.5192
+Appendice 1.5201
 (art. 3a, 3b, 3d, 3g, 3h e 22 cpv. 2)
 
 Condizioni di raccordo per gli impianti a biomassa
@@ -4552,7 +4663,7 @@ Categorie
 Impianti di incenerimento dei rifiuti
 Impianti per termovalorizzazione di rifiuti urbani che provengono dalle
 economie domestiche, dall’artigianato e dall’industria ai sensi dell’articolo 3
-capoverso 1 dell’ordinanza tecnica del 10 dicembre 1990193 sui rifiuti
+capoverso 1 dell’ordinanza tecnica del 10 dicembre 1990202 sui rifiuti
 (OTR).
 
 2.2
@@ -4575,7 +4686,7 @@ determinato luogo a partire dalla biomassa. In genere, il funzionamento degli
 impianti per la produzione di energia a partire dalla biomassa si basa su processi a più stadi. Questi processi comprendono, in particolare:
 a. il ritiro e il pretrattamento di combustibile o substrato;
 
-192
+201
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
 (RU 2008 1223). Nuovo testo giusta il n. I dell’O del DATEC del 2 feb. 2010 (RU 2010
@@ -4583,24 +4694,25 @@ Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamen
 DATEC del 27 gen. 2012 (RU 2012 607) e dal n. II cpv. 1 dell’O del 23 ott. 2013
 (RU 2013 3631), dal n. II cpv. 1 dell’O del 7 mar. 2014 (RU 2014 611) e dal n. II dell’O
 del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
-193 RS 814.600
+202 RS 814.600
 
-65
+66
+
+Energia. O
 
 730.01
 
-Energia in generale
-
 b.
-c.
-d.
-2.5
 
 un primo stadio di conversione (conversione della biomassa in un prodotto intermedio mediante procedimenti termochimici, fisico-chimici o
 biologici);
 un secondo stadio di conversione (conversione del prodotto intermedio
 in elettricità e calore mediante impianto di cogenerazione);
 posttrattamento di sostanze residue e sottoprodotti.
+
+c.
+d.
+2.5
 
 Produzione combinata
 Produzione combinata di elettricità di diversi impianti a biomassa secondo i
@@ -4623,15 +4735,13 @@ di sfruttamento del calore almeno di pari entità.
 Quota rinnovabile
 Il 50 per cento della quantità di energia prodotta è conteggiata come energia
 rinnovabile.
+Esigenze energetiche minime
+Il coefficiente di sfruttamento energetico globale deve soddisfare, al più tardi
+dall’inizio del terzo anno civile completo dopo la messa in esercizio, un valore minimo secondo il diagramma seguente:
+Coefficiente di sfruttamento del calore%
 
 3.3
 
-Esigenze energetiche minime
-
-Coefficiente di sfruttamento del calore%
-
-Il coefficiente di sfruttamento energetico globale deve soddisfare, al più tardi
-dall’inizio del terzo anno civile completo dopo la messa in esercizio, un valore minimo secondo il diagramma seguente:
 70.0
 65.0
 60.0
@@ -4669,11 +4779,11 @@ sfruttamento è l’anno civile completo.
 Calcolo del coefficiente di sfruttamento elettrico: la produzione totale di
 elettricità (dal generatore) viene divisa per la quantità di energia immessa
 
-66
+67
 
 730.01
 
-Energia. O
+Energia in generale
 
 nella caldaia. Il contenuto energetico dei rifiuti viene calcolato a partire dalla
 quantità di vapore e dai parametri del vapore stesso.
@@ -4736,18 +4846,13 @@ a. progetto che illustra se sono soddisfatte le condizioni di cui all’articolo
 b. quantità di combustibile utilizzate;
 c. potenza elettrica installata (kWel);
 
-67
+68
+
+Energia. O
 
 730.01
 
-Energia in generale
-
 d.
-e.
-f.
-g.
-h.
-3.7.2
 
 produzione lorda di elettricità e calore (kWh) prevista, produzione netta
 di elettricità prevista nonché calore sfruttato internamente e esternamente previsto, per anno civile;
@@ -4755,6 +4860,12 @@ data di messa in esercizio prevista;
 ubicazione dell’impianto;
 consenso dei proprietari fondiari;
 categoria del produttore.
+
+e.
+f.
+g.
+h.
+3.7.2
 
 Notifica dello stato di avanzamento del progetto
 La notifica dello stato di avanzamento del progetto deve essere presentata al
@@ -4802,17 +4913,18 @@ rinnovabili.
 4.3
 
 Esigenze energetiche minime
-Valgono le esigenze di cui al numero 3.3.
 
 4.4
 
-68
-
 Esigenze ecologiche minime
+
+Valgono le esigenze di cui al numero 3.3.
+
+69
 
 730.01
 
-Energia. O
+Energia in generale
 
 L’UFE può definire, mediante direttive, esigenze ecologiche minime. Il
 periodo di valutazione è di tre mesi.
@@ -4864,11 +4976,9 @@ Valgono le esigenze di cui al numero 3.7.
 Valgono le esigenze di cui al numero 3.8.
 
 5
-
-Gas di depurazione e gas di discarica
-
 5.1
 
+Gas di depurazione e gas di discarica
 Impianti ampliati o rinnovati in misura considerevole
 L’aumento della produzione di elettricità giusta l’articolo 3a capoverso 2
 deve essere almeno del 25 per cento.
@@ -4880,11 +4990,11 @@ La torre di fermentazione deve essere riscaldata mediante calore residuo.
 Il modulo di cogenerazione deve presentare un rendimento elettrico minimo
 conformemente al seguente diagramma:
 
-69
+70
 
 730.01
 
-Energia in generale
+Energia. O
 
 40
 
@@ -4969,12 +5079,11 @@ Il tasso di rimunerazione ammonta al massimo a 20 cent./kWh.
 5.7
 
 Se gas di depurazione o gas di discarica viene immesso nella rete di distribuzione del gas naturale e utilizzato in altro luogo per la produzione di elettricità, la rimunerazione è calcolata come indicato al numero 6.6.
-
-70
-
-Energia. O
+71
 
 730.01
+
+Energia in generale
 
 5.8
 
@@ -5042,11 +5151,11 @@ Altri impianti a biomassa
 
 Impianti ampliati o rinnovati in misura considerevole
 
-71
+72
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 Gli aumenti di cui all’articolo 3a capoverso 2 ammontano:
 a. nel caso di cicli del vapore:
@@ -5081,11 +5190,11 @@ Il periodo di valutazione è l’anno civile completo.
 a. Cicli del vapore:
 1. I cicli del vapore, in particolare il ciclo Rankine organico, le turbine a vapore e i motori a vapore devono raggiungere un coefficiente di sfruttamento energetico globale minimo secondo il diagramma seguente:
 
-72
+73
 
 730.01
 
-Energia. O
+Energia in generale
 
 Coefficiente di sfruttamento del calore [%]
 
@@ -5150,15 +5259,15 @@ periodo di valutazione è di tre mesi.
 
 6.5
 
+74
+
 Tasso di rimunerazione
 a. Il tasso di rimunerazione è composto di una rimunerazione di base e di
 bonus. Possono essere applicati più bonus.
 
-73
-
 730.01
 
-Energia in generale
+Energia. O
 
 abis. Il tasso di rimunerazione viene fissato per anno civile in base alla potenza equivalente. Questa potenza corrisponde al quoziente fra la produzione netta di energia elettrica in kWh nell’anno civile in questione e
 la somma delle ore del medesimo anno civile, detratte le ore piene prima della messa in esercizio dell’impianto e dopo la sua disattivazione.
@@ -5171,8 +5280,6 @@ di potenza:
 d.
 
 e.
-
-74
 
 Classe di potenza
 
@@ -5217,18 +5324,19 @@ agricoli declassati, e
 2. la quota di cosubstrati non agricoli e piante energetiche non supera
 il 20 per cento (rispetto alla massa fresca).
 
-Energia. O
+75
 
 730.01
 
-f.
+Energia in generale
 
-L’ammontare del bonus agricolo è calcolato sulla base della potenza
-equivalente dell’impianto, pro rata rispetto alle seguenti classi di potenza:
+f.
 
 g.
 h.
 
+L’ammontare del bonus agricolo è calcolato sulla base della potenza
+equivalente dell’impianto, pro rata rispetto alle seguenti classi di potenza:
 Classe di potenza
 
 Bonus agricolo (cent./kWh)
@@ -5286,11 +5394,13 @@ in rete e l’utilizzazione.
 
 Rimunerazione
 Il conteggio della rimunerazione ha luogo alla fine dell’anno civile sulla
-base del tasso di rimunerazione valido per l’anno in questione e dell’elet75
+base del tasso di rimunerazione valido per l’anno in questione e dell’elet-
+
+76
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 tricità rilevata. Vengono effettuati pagamenti parziali preliminari sulla base
 del tasso di rimunerazione dell’anno precedente in caso di impianti che non
@@ -5345,12 +5455,11 @@ b. data della messa in esercizio.
 Dati d’esercizio
 Se l’UFE lo richiede, il gestore dell’impianto deve consentirgli di prendere
 visione dei dati d’esercizio.
-
-76
-
-Energia. O
+77
 
 730.01
+
+Energia in generale
 
 7
 
@@ -5370,13 +5479,12 @@ Per impianti che rientrano nella categoria indicata nel numero 6.3 lettera b
 messi in esercizio entro il 31 dicembre 2013 valgono le esigenze energetiche
 minime fissate nel diritto anteriore se, a causa dell’ubicazione, il rispetto delle nuove esigenze energetiche non dovesse risultare economicamente sostenibile.
 
-77
+78
+
+Energia. O
 
 730.01
-
-Energia in generale
-
-Appendice 1.6194
+Appendice 1.6203
 (art. 17a e 17b)
 
 Garanzia contro i rischi per gli impianti geotermici
@@ -5434,20 +5542,32 @@ La domanda deve fornire informazioni, in particolare, in merito a:
 a. l’ubicazione dell’impianto, le condizioni geologiche e idrogeologiche
 locali e le relative basi;
 
-194
-
-78
+203
 
 Introdotta dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
 (RU 2008 1223). Aggiornata dal n. II dell’O del 17 ago. 2011 (RU 2011 4067), dai n. II
-cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3631) e dell’O del 13 mag. 2015, in vigore dal
-1° giu. 2015 (RU 2015 1415).
+cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3631) e dell’O del 13 mag. 2015, in vigore dal 1°
+giu. 2015 (RU 2015 1415).
 
-Energia. O
+79
 
 730.01
 
+Energia in generale
+
 b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+3.2
+
+80
 
 le proprietà pronosticate dell’acquifero o del serbatoio e le ricerche su
 cui poggiano tali dati;
@@ -5466,17 +5586,6 @@ la prevista forma giuridica e l’identità della società responsabile della
 gestione;
 il finanziamento del progetto nella fase delle perforazioni e delle prove,
 nella fase di ampliamento e nella fase di esercizio;
-
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-3.2
 
 Trattazione delle domande
 a. La società nazionale di rete notifica il ricevimento della domanda
@@ -5499,11 +5608,11 @@ nell’ambito della somma massima delle fideiussioni in corso e delle
 perdite da fideiussioni prevista dall’articolo 15b capoverso 4 della legge.
 f. La società nazionale di rete trasmette al richiedente una decisione di
 massima vincolante in cui comunica se, in caso di parziale successo o
-insuccesso, gli viene concessa una fideiussione, quali scadenze deve ri79
+insuccesso, gli viene concessa una fideiussione, quali scadenze deve ri-
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 g.
 
@@ -5517,7 +5626,7 @@ Esecuzione del progetto e decisione in merito alla fideiussione
 a. L’UFE designa un esperto indipendente quale accompagnatore del progetto.
 abis. Il promotore del progetto mette a disposizione di Swisstopo tutti i
 geodati per l’elaborazione ai sensi della legge federale del 5 ottobre
-2007195 sulla geoinformazione.
+2007204 sulla geoinformazione.
 b. Il promotore del progetto esegue le perforazioni e le prove previste.
 L’accompagnatore del progetto segue il progetto nella fase delle perforazioni e delle prove. Sorveglia le perforazioni, la stimolazione e le
 prove, valuta i risultati delle prove e rende conto al gruppo di esperti.
@@ -5549,21 +5658,21 @@ c. se e in quale misura vengono conseguiti utili.
 
 4.2
 
-La restituzione dell’importo versato in base alla fideiussione è retta dall’articolo 29 della legge del 5 ottobre 1990196 sui sussidi.
+La restituzione dell’importo versato in base alla fideiussione è retta dall’articolo 29 della legge del 5 ottobre 1990205 sui sussidi.
 
-195
-196
-
-80
+204
+205
 
 RS 510.62
 RS 616.1
 
+81
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 1.7197
+Appendice 1.7206
 (art. 17d)
 
 Indennizzo del detentore di una centrale idroelettrica per misure
@@ -5615,8 +5724,8 @@ L’autorità cantonale competente e l’UFAM valutano le domande in relazione a
 seguenti aspetti:
 a.
 
-adempimento dei requisiti di cui agli articoli 39a e 43a LPAc198 nonché 10
-LFSP199;
+adempimento dei requisiti di cui agli articoli 39a e 43a LPAc207 nonché 10
+LFSP208;
 
 b.
 
@@ -5633,23 +5742,21 @@ necessari per l’esecuzione economica e adeguata delle misure di cui agli artic
 correlati alle seguenti misure:
 a. pianificazione e realizzazione di impianti pilota;
 
-197
+206
 
 Introdotta dal n. 2 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
-198 RS 814.20
-199 RS 923.0
+207 RS 814.20
+208 RS 923.0
 
-81
+82
+
+Energia. O
 
 730.01
 
-Energia in generale
-
 b.
 c.
-d.
-e.
 
 acquisizione di terreni;
 pianificazione ed esecuzione delle misure, in particolare la realizzazione degli impianti necessari;
@@ -5657,6 +5764,9 @@ esecuzione del controllo dell’efficacia;
 fino alla scadenza delle concessione: dotazione di acqua necessaria per
 l’esercizio di un impianto che assicuri la libera migrazione dei pesci, a
 condizione che tale acqua non debba essere restituita quale deflusso residuale secondo l’articolo 80 LPAc.
+
+d.
+e.
 
 3.2
 
@@ -5673,13 +5783,13 @@ centrale idroelettrica.
 
 Il DATEC disciplina le modalità di calcolo dei costi computabili delle misure d’esercizio.
 
-82
+83
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 1.8200
+Appendice 1.8209
 (art. 6b–6d)
 
 Rimunerazione unica per impianti fotovoltaici
@@ -5737,7 +5847,9 @@ Messa in esercizio
 
 annessi/isolati
 
-200
+209
+
+84
 
 Contributo di base 1500
 [CHF]
@@ -5769,19 +5881,33 @@ dal
 Introdotta dal n. II cpv. 2 dell’O del 7 mar. 2014 (RU 2014 611). Aggiornato dal n. II
 dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 3683).
 
-83
-
 730.01
 
-Energia in generale
+Energia. O
+
+Categoria
 
 integrati
+
+Messa in esercizio
 
 Contributo di base
 [CHF]
 Contributo legato
 alla potenza
 [CHF/kW]
+
+1.1.2013–
+31.12.2013
+
+1.1.2014–
+31.3.2015
+
+1.4.2015
+30.9.2015
+
+dal
+1.10.2015
 
 2000
 
@@ -5837,8 +5963,8 @@ potenza [CHF/kW] 1850
 integrati
 
 Contributo di base
-3300
 [CHF]
+3300
 Contributo legato alla
 potenza [CHF/kW] 2100
 
@@ -5887,16 +6013,17 @@ Procedura di notifica e di decisione
 4.1
 
 Notifica
-La notifica avviene conformemente all’articolo 3g, senza che sia già necessario compiere una scelta definitiva per la rimunerazione a copertura dei costi per l’immissione in rete di energia elettrica o per la rimunerazione unica.
-Essa si basa sul numero 5.1 dell’appendice 1.2.
+La notifica avviene conformemente all’articolo 3g, senza che sia già necessario compiere una scelta definitiva per la rimunerazione a copertura dei co-
 
-84
-
-Energia. O
-
-4.2
+85
 
 730.01
+
+Energia in generale
+
+sti per l’immissione in rete di energia elettrica o per la rimunerazione unica.
+Essa si basa sul numero 5.1 dell’appendice 1.2.
+4.2
 
 Notifica della messa in esercizio
 La notifica della messa in esercizio deve contenere almeno le indicazioni di
@@ -5952,13 +6079,13 @@ all’articolo 6b capoverso 3 della presente ordinanza o all’articolo 28d capo
 Trascorsi 60 giorni dalla richiesta, se i gestori non hanno risposto si suppone
 che abbiano optato per la rimunerazione a copertura dei costi per l’immissione in rete di energia elettrica e non per la rimunerazione unica.
 
-85
+86
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.1201
+Appendice 2.1210
 (art. 7 cpv. 1, 10 cpv. 1–4, 11 cpv. 1 e 3, 21a cpv. 1 lett. c)
 
 Esigenze per la commercializzazione di scaldacqua, serbatoi di
@@ -5997,9 +6124,7 @@ Esigenze per la commercializzazione
 
 Gli impianti e apparecchi di cui ai numeri 1.1 e 1.2 possono essere commercializzati unicamente se soddisfano i criteri qui appresso:
 
-201
-
-86
+210
 
 Capacità nominale
 in litri a)
@@ -6059,9 +6184,11 @@ Originaria appendice 1.1. Aggiornata dal n. II cpv. 1 dell’O del 9 giu. 2006
 (RU 2006 2411) e dal n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento
 elettrico (RU 2008 1223).
 
+87
+
 730.01
 
-Energia. O
+Energia in generale
 
 Capacità nominale
 in litri a)
@@ -6121,11 +6248,12 @@ b. progetti, disegni e piani di fabbricazione, segnatamente pezzi, sottogruppi d
 c. descrizione e spiegazioni necessarie per la comprensione di detti disegni e piani, nonché funzionamento del prodotto;
 d. lista delle norme eventualmente applicate interamente o parzialmente,
 nonché una descrizione delle soluzioni adottate per soddisfare le esigenze del numero 2;
-87
+
+88
 
 730.01
 
-Energia in generale
+Energia. O
 
 e.
 f.
@@ -6163,23 +6291,23 @@ Disciplinamento transitorio
 
 Gli impianti e apparecchi apparsi sul mercato prima dell’entrata in vigore
 della presente ordinanza devono rispondere alle esigenze e alla procedura di
-ammissione in virtù dell’ordinanza sull’energia del 22 gennaio 1992202.
+ammissione in virtù dell’ordinanza sull’energia del 22 gennaio 1992211.
 
 7.2
 
 L’articolo 10 capoverso 2 non si applica agli impianti e apparecchi menzionati nel numero 1.1 per i quali è stata rilasciata un’ammissione conformemente all’ordinanza sull’energia del 22 gennaio 1992.
 
-202
-
-88
+211
 
 [RU 1992 397, 1993 2366, 1994 1168 1839, 1995 2760, 1996 2243 n. I 64]
 
+89
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.2203
+Appendice 2.2212
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione di
@@ -6217,7 +6345,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi ai sensi del punto 1.1 possono essere commercializzati se il
 loro indice dell’efficienza energetica IEE conformemente agli allegati I, VI,
-VIII e IX del regolamento delegato (UE) n.1060/2010204 è inferiore a 42 e
+VIII e IX del regolamento delegato (UE) n.1060/2010213 è inferiore a 42 e
 inferiore a 33 dal 1° gennaio 2013.
 
 2.2
@@ -6228,25 +6356,25 @@ in acqua è inferiore a 60 litri e il loro indice dell’efficienza energetica I
 conformemente agli allegati I, VI, VIII e IX del regolamento delegato (UE)
 n. 1060/2010 è inferiore a 125 e inferiore a 110 dal 1° luglio 2015.
 
-203
+212
 
 Originaria appendice 1.2. Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 Nuovo testo giusta il n. II dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
-204 Regolamento delegato (UE) n. 1060/2010 della Commissione, del 28 settembre 2010, che
+213 Regolamento delegato (UE) n. 1060/2010 della Commissione, del 28 settembre 2010, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia degli apparecchi di refrigerazione
 per uso domestico, GU L 314 del 30.11.2010, pag. 17.
 
-89
+90
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 2.3
 
 I frigoriferi cantina considerati tali ai sensi del regolamento (CE)
-n. 643/2009205 possono inoltre essere commercializzati se il loro indice di
+n. 643/2009214 possono inoltre essere commercializzati se il loro indice di
 efficienza energetica IEE conformemente agli allegati I, VI, VIII e IX del
 regolamento delegato (UE) n. 1060/2010 è inferiore a 55 a partire dal
 1° gennaio 2013.
@@ -6256,7 +6384,7 @@ regolamento delegato (UE) n. 1060/2010 è inferiore a 55 a partire dal
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo la norma europea EN 153206.
+sono misurati secondo la norma europea EN 153215.
 
 4
 
@@ -6287,9 +6415,6 @@ il fabbricante o il suo rappresentante domiciliato in Svizzera.
 Documenti tecnici
 
 I documenti tecnici devono contenere le indicazioni seguenti:
-
-205
-
 a.
 
 tutti i dati necessari per identificare l’apparecchio in modo univoco;
@@ -6307,24 +6432,25 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misure del consumo di energia effettuate conformemente alla
-norma europea EN 153207 e la relativa classificazione in base agli allegati I,
-II, III, IV, VI, VIII e IX del regolamento delegato (UE) n. 1060/2010208;
+norma europea EN 153216 e la relativa classificazione in base agli allegati I,
+II, III, IV, VI, VIII e IX del regolamento delegato (UE) n. 1060/2010217;
+
+214
 
 Regolamento (CE) n. 643/2009 della Commissione del 22 luglio 2009 recante modalità di
 applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito
 alle specifiche per la progettazione ecocompatibile degli apparecchi di refrigerazione per
 uso domestico (Testo rilevante ai fini del SEE), GU L 191 del 23.7.2009, pag. 53, rettificata tramite rettifica, GU L 226 del 28.8.2009, pag. 23
-206 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+215 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-207 Vedi nota al n. 3.
+216 Vedi nota al n. 3.
 
-90
-
-Energia. O
-
-e.
+91
 
 730.01
+e.
+
+Energia in generale
 
 i rapporti di omologazione allestiti dal fabbricante o i rapporti di omologazione allestiti da terzi.
 
@@ -6363,7 +6489,7 @@ Indicazione del consumo di energia ed etichettatura
 
 L’indicazione del consumo di energia e l’etichettatura, fatta eccezione per il
 contrassegno EU, devono essere conformi agli allegati I, II, III, IV, VI, VIII
-e IX del regolamento delegato (UE) n. 1060/2010209. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
+e IX del regolamento delegato (UE) n. 1060/2010218. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 
 7.2
 
@@ -6377,7 +6503,7 @@ Regolamentazione transitoria
 
 8.1
 
-Gli apparecchi che non soddisfano le esigenze della presente appendice210
+Gli apparecchi che non soddisfano le esigenze della presente appendice219
 valide il 31 dicembre 2011 non possono più essere commercializzati né ceduti.
 
 8.2
@@ -6394,32 +6520,33 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice
 valide a partire dal 1° gennaio 2013 possono essere ceduti non oltre il
 31 dicembre 2014.
 
-208
-209
-210
+217
+218
+219
+
+92
 
 Vedi nota al n. 2.1.
 Vedi nota al n. 2.1.
 RU 2002 181, 2009 3473 6837, 2010 6125
 
-91
+Energia. O
 
-730.01
 8.4
 
-92
-
-Energia in generale
+730.01
 
 Gli apparecchi che non soddisfano le esigenze della presente appendice
 valide a partire dal 1° gennaio 2015 possono essere ceduti non oltre il
 31 dicembre 2017.
 
+93
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.3211
+Appendice 2.3220
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -6443,20 +6570,20 @@ tecnologie per lampade se destinate a uso domestico.
 1.3
 
 Non si applica alle lampade di cui all’articolo 1 lettere a–g del regolamento
-(CE) n. 244/2009212.
+(CE) n. 244/2009221.
 
 2
 
 Esigenze per la commercializzazione
 Le lampade di cui al numero 1.1 possono essere commercializzate se soddisfano le esigenze dell’articolo 13 e degli allegati I e II del regolamento (CE)
-n. 244/2009213.
+n. 244/2009222.
 
 3
 
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche delle lampade designate nel numero 1.1
-sono misurati secondo le pertinenti norme europee EN214.
+sono misurati secondo le pertinenti norme europee EN223.
 
 4
 
@@ -6465,26 +6592,26 @@ Dichiarazione di conformità
 La dichiarazione di conformità deve contenere le indicazioni seguenti:
 a.
 
+220
+
 nome e indirizzo del fabbricante o del suo rappresentante domiciliato in
 Svizzera;
 
-211
-
 Nuovo testo giusta il n. II dell’O del 19 ott. 2011 (RU 2011 4799). Aggiornata dal n. II
 cpv. 1 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3631).
-212 Regolamento (CE) n. 244/2009 della Commissione, del 18 marzo 2009, recante modalità
+221 Regolamento (CE) n. 244/2009 della Commissione, del 18 marzo 2009, recante modalità
 di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle lampade non direzionali per
 uso domestico, GU L 76 del 24.3.2009, pag. 3, modificata l’ultima volta dal regolamento
 (CE) n. 859/2009 della Commissione, GU L 247 del 19.9.2009, pag. 3.
-213 Vedi nota al n. 1.3.
-214 Il testo delle norme EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+222 Vedi nota al n. 1.3.
+223 Il testo delle norme EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-93
+94
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 b.
 
@@ -6570,17 +6697,17 @@ L’indicazione del consumo di energia deve essere conforme all’appendice
 7.2
 
 L’ulteriore etichettatura, fatta eccezione per il contrassegno UE, deve essere
-conforme all’allegato II, numero 3 del regolamento (CE) n. 244/2009215. Gli
+conforme all’allegato II, numero 3 del regolamento (CE) n. 244/2009224. Gli
 
-215
-
-94
+224
 
 Vedi nota al n. 1.3.
 
-Energia. O
+95
 
 730.01
+
+Energia in generale
 
 eventuali contrassegni UE già apposti in conformità alle norme UE possono
 essere mantenuti.
@@ -6596,7 +6723,7 @@ Regolamentazione transitoria
 
 8.1
 
-Le lampade che non soddisfano le esigenze della presente appendice216
+Le lampade che non soddisfano le esigenze della presente appendice225
 valide il 31 dicembre 2011 non possono più essere commercializzate né
 cedute.
 
@@ -6618,17 +6745,17 @@ Le lampade che non soddisfano le esigenze della presente appendice valide
 a partire dal 1° settembre 2016 possono essere cedute non oltre il 31 agosto
 2018.
 
-216
+225
+
+96
 
 RU 2009 3473 6837, 2010 6125
 
-95
-
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.4217
+Appendice 2.4226
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione di
@@ -6651,7 +6778,7 @@ gli apparecchi che possono essere alimentati anche con altre fonti di energia.
 
 Esigenze per la commercializzazione
 
-Gli apparecchi designati al numero 1.1 possono essere commercializzati se soddisfano le esigenze dell’allegato I del regolamento (UE) n. 1015/2010218.
+Gli apparecchi designati al numero 1.1 possono essere commercializzati se soddisfano le esigenze dell’allegato I del regolamento (UE) n. 1015/2010227.
 
 3
 
@@ -6659,16 +6786,13 @@ Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
 sono misurati secondo l’articolo 2 e gli allegati II e III del regolamento (UE)
-n. 1015/2010219 e la norma europea EN 60456220.
+n. 1015/2010228 e la norma europea EN 60456229.
 
 4
 
 Dichiarazione di conformità
 
 La dichiarazione di conformità deve contenere le indicazioni seguenti:
-
-217
-
 a.
 
 nome e indirizzo del fabbricante o del suo rappresentante domiciliato in
@@ -6688,23 +6812,25 @@ d.
 nome e indirizzo della persona che firma la dichiarazione di conformità per
 il fabbricante o il suo rappresentante domiciliato in Svizzera.
 
+226
+
 Originaria appendice 3.1. Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 Nuovo testo giusta il n. II dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
-218 Regolamento (UE) n. 1015/2010 della Commissione, del 10 novembre 2010, recante
+227 Regolamento (UE) n. 1015/2010 della Commissione, del 10 novembre 2010, recante
 modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle lavatrici per uso
 domestico, GU L 293 dell’11.11.2010, pag. 21.
-219 Vedi nota al n. 2.
-220 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+228 Vedi nota al n. 2.
+229 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-96
+97
 
-Energia. O
+730.01
 
 5
 
-730.01
+Energia in generale
 
 Documenti tecnici
 
@@ -6725,10 +6851,10 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misure del consumo di energia e di altre caratteristiche degli
-apparecchi effettuate conformemente alla norma europea EN 60456221,
-all’articolo 2 e agli allegati II e III del regolamento (UE) n. 1015/2010222 e
+apparecchi effettuate conformemente alla norma europea EN 60456230,
+all’articolo 2 e agli allegati II e III del regolamento (UE) n. 1015/2010231 e
 all’articolo 2, nonché agli allegati da I a VII, del regolamento delegato (UE)
-n. 1061/2010223, nonché la relativa classificazione in base a quest’ultimo;
+n. 1061/2010232, nonché la relativa classificazione in base a quest’ultimo;
 
 e.
 
@@ -6768,25 +6894,25 @@ Indicazioni ed etichettatura
 7.1
 
 L’indicazione dell’efficienza energetica e di altre caratteristiche degli apparecchi così come l’etichettatura, fatta eccezione per il contrassegno EU, devono essere conformi all’articolo 2 e agli allegati da I a VII del regolamento
-delegato (UE) n. 1061/2010224. Gli eventuali contrassegni UE già apposti in
+delegato (UE) n. 1061/2010233. Gli eventuali contrassegni UE già apposti in
 conformità alle norme UE possono essere mantenuti.
 
-221
-222
-223
+230
+231
+232
 
 Vedi nota al n. 3.
 Vedi nota al n. 2.
 Regolamento delegato (UE) n. 1061/2010 della Commissione, del 28 settembre 2010, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia delle lavatrici per uso domestico,
 GU L 314 del 30.11.2010, pag. 47.
-224 Vedi nota al n. 5 lett. d.
+233 Vedi nota al n. 5 lett. d.
 
-97
+98
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 7.2
 
@@ -6800,7 +6926,7 @@ Regolamentazione transitoria
 
 8.1
 
-Gli apparecchi che non soddisfano le esigenze della presente appendice225
+Gli apparecchi che non soddisfano le esigenze della presente appendice234
 valide il 31 dicembre 2011 non possono più essere commercializzati né ceduti.
 
 8.2
@@ -6815,17 +6941,17 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice
 valide a partire dal 1° dicembre 2013 possono essere ceduti non oltre il
 30 novembre 2015.
 
-225
-
-98
+234
 
 RU 2009 3473 6837, 2010 6125
 
+99
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.5226
+Appendice 2.5235
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -6849,15 +6975,15 @@ non rientrano nel campo d’applicazione della presente appendice.
 Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se, in base alle
-procedure di omologazione conformemente alla norma europea EN 61121227 e
-all’allegato VII del regolamento delegato (UE) n. 392/2012228, per il ciclo di programma «cotone asciutto» il loro indice di efficienza energetica è inferiore a 42.
+procedure di omologazione conformemente alla norma europea EN 61121236 e
+all’allegato VII del regolamento delegato (UE) n. 392/2012237, per il ciclo di programma «cotone asciutto» il loro indice di efficienza energetica è inferiore a 42.
 
 3
 
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo la norma europea EN 61121229 o un altro metodo di misurazione affidabile, preciso e riproducibile che tiene conto delle tecniche di misurazione
+sono misurati secondo la norma europea EN 61121238 o un altro metodo di misurazione affidabile, preciso e riproducibile che tiene conto delle tecniche di misurazione
 più avanzate e generalmente riconosciute. I valori misurati possono discostarsi al
 massimo del 10 per cento da quelli prescritti.
 
@@ -6868,29 +6994,29 @@ Dichiarazione di conformità
 La dichiarazione di conformità deve contenere le indicazioni seguenti:
 a.
 
+235
+
 nome e indirizzo del fabbricante o del suo rappresentante domiciliato in
 Svizzera;
-
-226
 
 Originaria appendice 3.2. Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 Nuovo testo giusta il n. II dell’O del 19 ott. 2011 (RU 2011 4799). Aggiornata dai n. II
 cpv. 1 delle O del 23 ott. 2013 (RU 2013 3631) e del 25 giu. 2014, in vigore dal
 1° ago. 2014 (RU 2014 2193).
-227 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+236 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
-228 Regolamento delegato (UE) 392/2012 della Commissione, del 1° marzo 2012, che integra
+237 Regolamento delegato (UE) 392/2012 della Commissione, del 1° marzo 2012, che integra
 la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda
 l’etichettatura indicante il consumo d’energia delle asciugabiancheria per uso domestico,
 versione della GU L 123 del 9.5.2012, pag.1.
-229 Vedi nota al n. 2.
+238 Vedi nota al n. 2.
 
-99
+100
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 b.
 
@@ -6928,7 +7054,7 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misure del consumo di energia effettuate conformemente alla
-norma europea EN 61121230 e la relativa classificazione in base al regolamento delegato (UE) n. 392/2012231.
+norma europea EN 61121239 e la relativa classificazione in base al regolamento delegato (UE) n. 392/2012240.
 
 e.
 
@@ -6969,24 +7095,24 @@ Indicazione del consumo di energia ed etichettatura
 
 L’indicazione del consumo di energia e l’etichettatura devono essere conformi, fatta eccezione per il contrassegno UE:
 
-230
-231
-
-100
+239
+240
 
 Vedi nota al n. 3.
 Regolamento delegato (UE) n. 392/2012 della Commissione, del 1° marzo 2012, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia delle asciugabiancheria per uso domestico, GU L 123 del 9.5.2012, pag. 1.
 
+101
+
 730.01
 
-Energia. O
+Energia in generale
 
 a.
 b.
 
-alla direttiva 2010/30/UE232 e
-al regolamento delegato (UE) n. 392/2012233.
+alla direttiva 2010/30/UE241 e
+al regolamento delegato (UE) n. 392/2012242.
 
 Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 7.2
@@ -7009,21 +7135,21 @@ Disposizione transitoria della modifica del 25 giugno 2014
 
 Gli apparecchi che soddisfano le esigenze per la commercializzazione conformemente alle prescrizioni valide fino al 31 luglio 2014 possono essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il 31 luglio 2016.
 
-232
+241
 
 Direttiva 2010/30/UE del Parlamento europeo e del Consiglio del 19 maggio 2010
 concernente l’indicazione del consumo di energia e di altre risorse dei prodotti connessi
 all’energia, mediante l’etichettatura ed informazioni uniformi relative ai prodotti,
 GU L 153 del 18.6.2010, pag. 1.
-233 Vedi nota al n. 5.
+242 Vedi nota al n. 5.
 
-101
+102
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.6234
+Appendice 2.6243
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -7050,15 +7176,15 @@ Esigenze per la commercializzazione
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se consumano
 al massimo 0,93 kWh di energia elettrica per ogni kg di biancheria per un ciclo
 completo di operazione (lavaggio, centrifugazione e asciugatura) con ciclo normale
-«cotone a 60°C» e ciclo di asciugatura «cotone asciutto», conformemente alle definizioni e alla procedura d’omologazione di cui alla direttiva 96/60/CE235 e alla
-norma EN 50229236.
+«cotone a 60°C» e ciclo di asciugatura «cotone asciutto», conformemente alle definizioni e alla procedura d’omologazione di cui alla direttiva 96/60/CE244 e alla
+norma EN 50229245.
 
 3
 
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo la norma europea EN 50229237.
+sono misurati secondo la norma europea EN 50229246.
 
 4
 
@@ -7067,29 +7193,29 @@ Dichiarazione di conformità
 La dichiarazione di conformità deve contenere le indicazioni seguenti:
 a.
 
-234
-
 nome e indirizzo del fabbricante o del suo rappresentante domiciliato in
 Svizzera;
+
+243
 
 Originaria appendice 3.5. Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181).
 Nuovo testo giusta il n. II dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4799).
-235 Direttiva 96/60/CE della Commissione, del 19 settembre 1996, recante modalità
+244 Direttiva 96/60/CE della Commissione, del 19 settembre 1996, recante modalità
 d’applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura
 indicante il consumo di energia delle lavasciuga biancheria domestiche, GU L 266 del
 18.10.1996, pag. 1; modificata l’ultima volta dalla direttiva 2006/80/CE, GU L 362 del
 20.12.2006, pag. 67.
-236 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+245 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-237 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+246 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-102
-
-Energia. O
+103
 
 730.01
+
+Energia in generale
 
 b.
 
@@ -7127,7 +7253,7 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misurazioni del consumo di energia effettuate conformemente
-alla norma europea EN 50229238 e la relativa classificazione in base alla direttiva 96/60/CE239;
+alla norma europea EN 50229247 e la relativa classificazione in base alla direttiva 96/60/CE248;
 
 e.
 
@@ -7160,17 +7286,17 @@ e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
 
-238
+247
 
 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-239 Vedi nota al n. 2.
+248 Vedi nota al n. 2.
 
-103
+104
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 7
 
@@ -7179,8 +7305,8 @@ Indicazioni ed etichettatura
 7.1
 
 L’indicazione del consumo di energia e dell’effetto pulente nonché l’etichettatura devono essere conformi, fatta eccezione per il contrassegno EU:
-a. alla direttiva 2010/30/UE240 e
-b. alla direttiva 96/60/CE241.
+a. alla direttiva 2010/30/UE249 e
+b. alla direttiva 96/60/CE250.
 Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 
 7.2
@@ -7197,21 +7323,21 @@ Disposizione finale
 Gli apparecchi che non soddisfano le esigenze del numero 2 non possono più essere
 commercializzati né ceduti.
 
-240
+249
 
 Direttiva 2010/30/UE del Parlamento europeo e del Consiglio del 19 maggio 2010
 concernente l’indicazione del consumo di energia e di altre risorse dei prodotti connessi
 all’energia, mediante l’etichettatura ed informazioni uniformi relative ai prodotti, GU L
 153 del 18.6.2010, pag. 1.
-241 Vedi nota al n. 2.
+250 Vedi nota al n. 2.
 
-104
+105
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.7242
+Appendice 2.7251
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -7236,10 +7362,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se il loro
 consumo di energia, determinato conformemente all’ articolo 2 e all’allegato II della
-direttiva 2002/40/CE243 e alla norma europea EN 50304244, è inferiore a:
-
-3
-
+direttiva 2002/40/CE252 e alla norma europea EN 50304253, è inferiore a:
 a.
 
 per apparecchi con compartimenti di piccolo volume con volume netto inferiore a 35 litri: 0,60 kWh di energia elettrica;
@@ -7253,34 +7376,36 @@ c.
 per apparecchi con compartimenti di grande volume con volume netto pari o
 superiore a 65 litri: 1,00 kWh di energia elettrica.
 
+3
+
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo la norma europea EN 50229245.
+sono misurati secondo la norma europea EN 50229254.
 
-242
+251
 
 Originaria appendice 3.7. Introdotta dal n. I cpv. 2 dell’O del 19 nov. 2003 (RU 2003
 4747). Nuovo testo giusta il n. II dell’O del 19 ott. 2011 (RU 2011 4799). Aggiorato dal
 n. II cpv. 1 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2193).
-243 Direttiva 2002/40/CE della Commissione, dell’8 maggio 2002, che stabilisce le modalità
+252 Direttiva 2002/40/CE della Commissione, dell’8 maggio 2002, che stabilisce le modalità
 di applicazione della direttiva 92/75/CEE del Consiglio per quanto riguarda l’etichettatura
 indicante il consumo di energia dei forni elettrici per uso domestico, GU L 128 del
 15.5.2002, pag. 45; modificata da ultimo dalla direttiva 2006/80/CE, GU L 362 del
 20.12.2006, pag. 62.
-244 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+253 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
-245 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+254 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-105
+106
 
-730.01
+Energia. O
 
 4
 
-Energia in generale
+730.01
 
 Dichiarazione di conformità
 
@@ -7326,7 +7451,7 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misurazioni del consumo di energia effettuate conformemente
-alla norma europea EN 50229246 e la relativa classificazione in base alla direttiva 96/60/CE247;
+alla norma europea EN 50229255 e la relativa classificazione in base alla direttiva 96/60/CE256;
 
 e.
 
@@ -7359,17 +7484,17 @@ e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
 
-246
+255
 
 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-247 Vedi nota al n. 2.
+256 Vedi nota al n. 2.
 
-106
-
-Energia. O
+107
 
 730.01
+
+Energia in generale
 
 7
 
@@ -7378,8 +7503,8 @@ Indicazioni ed etichettatura
 7.1
 
 L’indicazione del consumo di energia e l’etichettatura devono essere conformi, fatta eccezione per il contrassegno UE:
-a. alla direttiva 2010/30/UE248 e
-b. agli articoli 3 e 4 come pure agli allegati I–VII e VIII, tabella 6 del regolamento delegato (UE) n. 65/2014249.
+a. alla direttiva 2010/30/UE257 e
+b. agli articoli 3 e 4 come pure agli allegati I–VII e VIII, tabella 6 del regolamento delegato (UE) n. 65/2014258.
 Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 
 7.2
@@ -7395,22 +7520,22 @@ Disposizione transitoria della modifica del 25 giugno 2014
 
 Gli apparecchi che soddisfano le esigenze per la commercializzazione conformemente alle prescrizioni valide fino al 31 luglio 2014 possono essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il 31 luglio 2016.
 
-248
+257
 
 Direttiva 2010/30/UE del Parlamento europeo e del Consiglio del 19 maggio 2010
 concernente l’indicazione del consumo di energia e di altre risorse dei prodotti connessi
 all’energia, mediante l’etichettatura ed informazioni uniformi relative ai prodotti,
 GU L 153 del 18.6.2010, pag. 1.
-249 Regolamento delegato (UE) n. 65/2014 della Commissione, del 1° ottobre 2013, che
+258 Regolamento delegato (UE) n. 65/2014 della Commissione, del 1° ottobre 2013, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica dei forni e delle cappe da cucina per uso domestico, versione della GU L 29 del 31.1.2014, pag. 1.
 
-107
+108
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.8250
+Appendice 2.8259
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -7423,14 +7548,14 @@ Campo d’applicazione
 
 1.1
 
-In conformità all’articolo 1 del regolamento (CE) n. 1275/2008251, la presente
+In conformità all’articolo 1 del regolamento (CE) n. 1275/2008260, la presente
 appendice si applica alle apparecchiature elettriche ed elettroniche domestiche e da ufficio prodotte in serie che dipendono dall’energia proveniente
 dalla fonte di alimentazione principale per funzionare come previsto.
 
 1.2
 
 Sono esclusi:
-a. le apparecchiature di tecnologia dell’informazione che non sono conformi alla classe B della norma EN 55022:2006252;
+a. le apparecchiature di tecnologia dell’informazione che non sono conformi alla classe B della norma EN 55022:2006261;
 b. le apparecchiature di tecnologia dell’informazione che sono progettate
 per essere usate con una tensione nominale superiore a 300 volt;
 c. pezzi singoli che non vengono commercializzati su larga scala;
@@ -7438,29 +7563,29 @@ d. apparecchiature elettriche ed elettroniche domestiche o da ufficio commercial
 almeno 550 milliampere;
 e. i computer da tavolo (desktop), i computer da tavolo integrati (desktop
 integrati) e i computer portatili (notebook) conformemente all’articolo 4
-del regolamento (UE) n. 617/2013253.
+del regolamento (UE) n. 617/2013262.
 
-250
+259
 
 Introdotta dal n. II cpv. 3 dell’O del 24 giu. 2009 (RU 2009 3473). Nuovo testo giusta il
 n. II dell’O del 19 ott. 2011 (RU 2011 4799). Aggiorato dal n. II cpv. 1 dell’O del 25 giu.
 2014, in vigore dal 1° ago. 2014 (RU 2014 2193).
-251 Regolamento (CE) n. 1275/2008 della Commissione, del 17 dicembre 2008, recante
+260 Regolamento (CE) n. 1275/2008 della Commissione, del 17 dicembre 2008, recante
 misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio
 per quanto riguarda le specifiche di progettazione ecocompatibile relative al consumo di
 energia elettrica nei modi stand-by e spento e stand-by in rete delle apparecchiature elettriche ed elettroniche domestiche e da ufficio, GU L 339 del 18.12.2008, pag. 45; modificato da ultimo dal regolamento (UE) n. 801/2013, GU L 225 del 23.8.2013, pag. 1.
-252 Il testo delle norme EN e IEC può essere ottenuto presso l’Associazione per
+261 Il testo delle norme EN e IEC può essere ottenuto presso l’Associazione per
 l’elettrotecnica, la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1,
 8320 Fehraltorf.
-253 Regolamento (UE) n. 617/2013 della Commissione, del 26 giugno 2013, recante misure
+262 Regolamento (UE) n. 617/2013 della Commissione, del 26 giugno 2013, recante misure
 di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici,
 versione della GU L 175 del 27.6.2013, pag. 13.
 
-108
-
-Energia. O
+109
 
 730.01
+
+Energia in generale
 
 2
 
@@ -7470,7 +7595,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se
 soddisfano le esigenze dell’articolo 2 e degli allegati I e II del regolamento
-(CE) n. 1275/2008254.
+(CE) n. 1275/2008263.
 
 2.2
 
@@ -7482,8 +7607,8 @@ le esigenze dell’allegato II numero 2 di detto regolamento.
 Procedura d’omologazione energetica
 
 La potenza assorbita e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurate secondo il numero 5 della norma IEC 62087255 della Commissione
-Elettrotecnica Internazionale, la norma EN 62301 o la norma EN 50564256.
+sono misurate secondo il numero 5 della norma IEC 62087264 della Commissione
+Elettrotecnica Internazionale, la norma EN 62301 o la norma EN 50564265.
 
 4
 
@@ -7532,23 +7657,24 @@ d.
 
 i risultati della procedura d’omologazione energetica;
 
-254
-255
+263
+264
 
 Vedi nota al n 1.1.
 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-256 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
+265 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-109
+110
 
-730.01
+Energia. O
+
 e.
 
 6
 
-Energia in generale
+730.01
 
 i rapporti di omologazione allestiti dal fabbricante o i rapporti di omologazione allestiti da terzi.
 
@@ -7556,6 +7682,9 @@ Servizio d’omologazione
 
 L’Ufficio federale riconosce un servizio d’omologazione (art. 21a cpv. 1 lett. c),
 qualora tale servizio:
+
+7
+
 a.
 
 sia privo di qualsiasi legame commerciale, finanziario o di altra natura che
@@ -7577,24 +7706,21 @@ e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
 
-7
-
 Disposizione transitoria della modifica del 25 giugno 2014
 
 Gli apparecchi che soddisfano le esigenze per la commercializzazione conformemente alle prescrizioni valide fino al 31 luglio 2014 possono essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il 31 luglio 2016.
 
-110
+111
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.9257
+Appendice 2.9266
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
 la commercializzazione di set top box con raccordo alla rete
-
 1
 
 Campo d’applicazione
@@ -7606,11 +7732,11 @@ a.
 
 set top box complessi ai sensi del numero 2 del Code of Conduct on Energy
 Efficiency of Digital TV Service Systems (Version 9) della Commissione
-europea del 1° luglio 2013258;
+europea del 1° luglio 2013267;
 
 b.
 
-ricevitori digitali semplici (set top box) ai sensi degli articoli 1 e 2 del regolamento (CE) n. 107/2009259.
+ricevitori digitali semplici (set top box) ai sensi degli articoli 1 e 2 del regolamento (CE) n. 107/2009268.
 
 2
 
@@ -7620,7 +7746,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1 lettera a possono essere commercializzati
 se soddisfano le esigenze del Code of Conduct on Energy Efficiency of Digital TV Service Systems (Version 9) della Commissione europea del
-1° luglio 2013260. In deroga al numero 8.2 del Code of Conduct, i valori dei
+1° luglio 2013269. In deroga al numero 8.2 del Code of Conduct, i valori dei
 tempi per determinare il ciclo di 24 ore (headed) devono essere definiti come segue:
 a. TOn = 4.5 h;
 b. TStandby = 3 x APD-timeout;
@@ -7632,38 +7758,38 @@ Per gli apparecchi di cui al numero 1 lettera a che dispongono di funzionalità
 supplementari sostanziali rispetto a quelle indicate al numero 8 del Code of
 Conduct, l’UFE può, su richiesta motivata, autorizzare un consumo energetico supplementare.
 
-257
+266
 
 Introdotta dal n. II cpv. 3 dell’O del 24 giu. 2009 (RU 2009 3473). Nuovo testo giusta il
 n. II dell’O del 19 ott. 2011 (RU 2011 4799). Aggiornato dal n. II cpv. 1 dell’O del 25
 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2193).
-258 Il Code of Conduct può essere consultato gratuitamente sul sito Internet dell’UFE
+267 Il Code of Conduct può essere consultato gratuitamente sul sito Internet dell’UFE
 all’indirizzo www.ufe.admin.ch > Temi > Efficienza energetica > Apparecchi elettrici >
 Apparecchi elettronici > Elettronica d’intrattenimento
-259 Regolamento (CE) n. 107/2009 della Commissione, del 4 febbraio 2009, recante misure
+268 Regolamento (CE) n. 107/2009 della Commissione, del 4 febbraio 2009, recante misure
 di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per
 quanto riguarda le specifiche per la progettazione ecocompatibile dei ricevitori digitali
 semplici, versione della GU L 36 del 5.2.2009, pag. 8.
-260 Vedi nota al n. 1 lett. a.
+269 Vedi nota al n. 1 lett. a.
 
-111
+112
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 2.3
 
 Gli apparecchi di cui al numero 1 lettera b possono essere commercializzati
 se soddisfano le esigenze dell’allegato I numeri 2–4 e 7 del regolamento
-(CE) n. 107/2009261.
+(CE) n. 107/2009270.
 
 3
 
 Procedura d’omologazione energetica
 
 La potenza assorbita e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurate secondo la norma IEC 62301, la norma IEC 62087262 della Commissione Elettrotecnica Internazionale o la norma EN 50564263.
+sono misurate secondo la norma IEC 62301, la norma IEC 62087271 della Commissione Elettrotecnica Internazionale o la norma EN 50564272.
 
 4
 
@@ -7716,22 +7842,22 @@ e.
 
 i rapporti di omologazione allestiti dal fabbricante o i rapporti di omologazione allestiti da terzi.
 
-261
-262
+270
+271
 
 Vedi nota al n. 1 lett. b.
 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-263 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
+272 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-112
+113
 
-Energia. O
+730.01
 
 6
 
-730.01
+Energia in generale
 
 Servizio d’omologazione
 
@@ -7775,13 +7901,13 @@ Gli apparecchi di cui al numero 1 lettera b che non soddisfano le esigenze
 per la commercializzazione di cui al numero 2.3 possono essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il 31 luglio
 2016.
 
-113
+114
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.10264
+Appendice 2.10273
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -7802,7 +7928,7 @@ d. con 2, 4 o 6 poli.
 
 1.2
 
-Sono esclusi i motori elettrici di cui all’articolo 1 paragrafo 2 del regolamento (CE) n. 640/2009265.
+Sono esclusi i motori elettrici di cui all’articolo 1 paragrafo 2 del regolamento (CE) n. 640/2009274.
 
 2
 
@@ -7811,34 +7937,32 @@ Esigenze per la commercializzazione
 2.1
 
 I motori di cui al numero 1.1 possono essere commercializzati se soddisfano
-almeno le esigenze di cui all’articolo 3 numero 1 e all’allegato I del regolamento (CE) n. 640/2009266.
+almeno le esigenze di cui all’articolo 3 numero 1 e all’allegato I del regolamento (CE) n. 640/2009275.
 
 2.2
 
 Dal 1° gennaio 2015 si applica l’articolo 3 numero 2 del regolamento (CE)
-n. 640/2009267.
+n. 640/2009276.
 
 2.3
 
 Dal 1° gennaio 2017 si applica l’articolo 3 numero 3 del regolamento (CE)
-n. 640/2009268.
+n. 640/2009277.
 
 3
 
 Procedura d’omologazione energetica
 
 Il grado di rendimento e altre caratteristiche dei motori normalizzati designati nel
-numero 1.1 sono misurati secondo la norma IEC 60034-30269 della Commissione
+numero 1.1 sono misurati secondo la norma IEC 60034-30278 della Commissione
 Elettrotecnica Internazionale.
-264
+273
 
-265
+274
 
-266
-267
-268
-
-114
+275
+276
+277
 
 Introdotta dal n. II cpv. 3 dell’O del 24 giu. 2009 (RU 2009 3473). Nuovo testo giusta il
 n. II dell’O del 19 ott. 2011 (RU 2011 4799). Aggiornato dal n. II cpv. 1 dell’O del 25
@@ -7852,11 +7976,13 @@ Vedi nota al n. 1.2.
 Vedi nota al n. 1.2.
 Vedi nota al n. 1.2.
 
-Energia. O
+115
+
+730.01
 
 4
 
-730.01
+Energia in generale
 
 Dichiarazione di conformità
 
@@ -7914,9 +8040,6 @@ Servizio d’omologazione
 
 L’Ufficio federale riconosce un servizio d’omologazione (art. 21a cpv. 1 lett. c),
 qualora tale servizio:
-
-269
-
 a.
 
 sia privo di qualsiasi legame commerciale, finanziario o di altra natura che
@@ -7938,21 +8061,23 @@ e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
 
+278
+
+116
+
 Il testo delle norme IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-115
-
-730.01
+Energia. O
 
 7
 
-Energia in generale
+730.01
 
 Indicazioni ed etichettatura
 
 L’indicazione del grado di rendimento, della classe di efficienza energetica e di altre
-informazioni sul prodotto devono essere conformi all’allegato I, numero 2 del regolamento (CE) n. 640/2009270.
+informazioni sul prodotto devono essere conformi all’allegato I, numero 2 del regolamento (CE) n. 640/2009279.
 
 8
 
@@ -7969,17 +8094,17 @@ commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il
 Gli apparecchi che soddisfano le esigenze per la commercializzazione conformemente alle prescrizioni valide fino al 31 dicembre 2016 possono essere
 ceduti non oltre il 31 dicembre 2018.
 
-270
-
-116
+279
 
 Vedi nota al n. 1.2.
 
+117
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.11271
+Appendice 2.11280
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -8013,35 +8138,35 @@ Esigenze per la commercializzazione
 2.1
 
 Gli apparecchi di cui al punto 1.1 possono essere commercializzati se soddisfano le esigenze dell’articolo 2 e dell’allegato I del regolamento (CE)
-n. 278/2009272.
+n. 278/2009281.
 
 2.2
 
 Dal 1° gennaio 2010 gli apparecchi devono soddisfare le esigenze dell’allegato I numero 1 lettera a del regolamento (CE) n. 278/2009 e dal 1° maggio
 2011 quelle dell’allegato I numero 1 lettera b di detto regolamento.
 
-271
+280
 
 Introdotta dal n. II cpv. 3 dell’O del 24 giu. 2009 (RU 2009 3473). Nuovo testo giusta il
 n. II dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4799).
-272 Regolamento (CE) n. 278/2009 della Commissione, del 6 aprile 2009, recante misure di
+281 Regolamento (CE) n. 278/2009 della Commissione, del 6 aprile 2009, recante misure di
 esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto
 riguarda le specifiche di progettazione ecocompatibile relative al consumo di energia elettrica a vuoto e al rendimento medio in modo attivo per gli alimentatori esterni, GU L 93
 del 7.4.2009, pag. 3.
 
-117
+118
 
-730.01
+Energia. O
 
 3
 
-Energia in generale
+730.01
 
 Procedura d’omologazione energetica
 
 La potenza assorbita e altre caratteristiche degli apparecchi designati nel numero 1.1
-sono misurate secondo la norma IEC 62301273 della Commissione Elettrotecnica
-Internazionale o la norma EN 50564274.
+sono misurate secondo la norma IEC 62301282 della Commissione Elettrotecnica
+Internazionale o la norma EN 50564283.
 
 4
 
@@ -8108,18 +8233,18 @@ b.
 
 disponga di personale sufficientemente istruito e sperimentato;
 
-273
+282
 
 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
-274 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
+283 Il testo della norma IEC può essere ottenuto presso l’Associazione per l’elettrotecnica,
 la tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf.
 
-118
+119
 
-Energia. O
+730.01
 
-7
+Energia in generale
 
 c.
 
@@ -8133,19 +8258,19 @@ e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
 
-730.01
+7
 
 Disposizione finale
 
 Gli apparecchi che non soddisfano le esigenze del numero 2 della presente appendice non possono più essere commercializzati né ceduti.
 
-119
+120
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.12275
+Appendice 2.12284
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -8157,7 +8282,7 @@ Campo d’applicazione
 La presente appendice si applica agli apparecchi televisivi elettrici. Ai sensi della
 presente ordinanza, anche i monitor televisivi sono considerati apparecchi televisivi.
 Per questioni di delimitazione del campo d’applicazione si rimanda agli articoli 1 e 2
-del regolamento (CE) n. 642/2009276.
+del regolamento (CE) n. 642/2009285.
 
 2
 
@@ -8165,7 +8290,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1 possono essere commercializzati se soddisfano le
 esigenze in materia di efficienza energetica dell’allegato I del regolamento (CE)
-n. 642/2009277.
+n. 642/2009286.
 
 3
 
@@ -8173,7 +8298,7 @@ Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche ad esso legate degli apparecchi designati
 al numero 1 vengono determinati in base agli allegati II e III del regolamento (CE)
-n. 642/2009278.
+n. 642/2009287.
 
 4
 
@@ -8199,23 +8324,23 @@ d.
 nome e indirizzo della persona che firma la dichiarazione di conformità per
 il fabbricante o il suo rappresentante domiciliato in Svizzera.
 
-275
-276
+284
+285
 
 Introdotta dal n. III dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4799).
 Regolamento (CE) n. 642/2009 della Commissione, del 22 luglio 2009, recante modalità
 di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei televisori, GU L 191 del
 23.7.2009, pag. 42.
-277 Vedi nota al n. 1.
-278 Vedi nota al n. 1.
+286 Vedi nota al n. 1.
+287 Vedi nota al n. 1.
 
-120
+121
 
-Energia. O
+730.01
 
 5
 
-730.01
+Energia in generale
 
 Documenti tecnici
 
@@ -8236,7 +8361,7 @@ le istruzioni per l’uso;
 
 d.
 
-i risultati delle misurazioni del consumo di energia conformemente al regolamento europeo (CE) n. 642/2009279 e alla relativa classificazione sulla base degli allegato da I a VII del regolamento delegato (CE) n. 1062/2010280;
+i risultati delle misurazioni del consumo di energia conformemente al regolamento europeo (CE) n. 642/2009288 e alla relativa classificazione sulla base degli allegato da I a VII del regolamento delegato (CE) n. 1062/2010289;
 
 e.
 
@@ -8276,7 +8401,7 @@ Indicazioni ed etichettatura
 7.1
 
 L’indicazione del consumo di energia e l’etichettatura, fatta eccezione per il
-contrassegno UE, devono essere conformi agli allegati da I a VII del regolamento (UE) n. 1062/2010281. Gli eventuali contrassegni UE già apposti in
+contrassegno UE, devono essere conformi agli allegati da I a VII del regolamento (UE) n. 1062/2010290. Gli eventuali contrassegni UE già apposti in
 conformità alle norme UE possono essere mantenuti.
 
 7.2
@@ -8284,21 +8409,21 @@ conformità alle norme UE possono essere mantenuti.
 Chiunque commercializza o cede apparecchi televisivi deve provvedere
 affinché l’etichettaEnergia figuri sui modelli d’esposizione, sull’imballaggio
 
-279
-280
+288
+289
 
 Vedi nota al n. 1.
 Regolamento delegato (UE) n. 1062/2010 della Commissione, del 28 settembre 2010,
 che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto
 riguarda l’etichettatura indicante il consumo d’energia dei televisori, GU L 314 del
 30.11.2010, pag. 64.
-281 Vedi nota al n. 5 lett. d.
+290 Vedi nota al n. 5 lett. d.
 
-121
+122
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 e sui documenti di vendita (prospetti, istruzioni per l’uso, offerte in Internet,
 ecc.).
@@ -8311,13 +8436,13 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice possono
 essere commercializzati al massimo fino al 30 giugno 2012 e ceduti non oltre il
 31 dicembre 2013.
 
-122
+123
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.13282
+Appendice 2.13291
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -8328,7 +8453,7 @@ Campo d’applicazione
 
 La presente appendice si applica ai circolatori elettrici senza premistoppa. Per
 questioni di delimitazione del campo d’applicazione si rimanda agli articoli 1 e 2
-del regolamento (CE) n. 641/2009283.
+del regolamento (CE) n. 641/2009292.
 
 2
 
@@ -8337,7 +8462,7 @@ Esigenze per la commercializzazione
 2.1
 
 Gli apparecchi di cui al numero 1 possono essere commercializzati se soddisfano le esigenze in materia di efficienza energetica di cui agli allegati I e II
-del regolamento (CE) n. 641/2009284.
+del regolamento (CE) n. 641/2009293.
 
 2.2
 
@@ -8355,7 +8480,7 @@ Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche ad esso legate degli apparecchi designati
 al numero 1 vengono determinati in base all’allegato II del regolamento (CE)
-n. 641/2009285.
+n. 641/2009294.
 
 4
 
@@ -8371,22 +8496,22 @@ b.
 
 descrizione dell’apparecchio;
 
-282
+291
 
 Introdotta dal n. III dell’O del 19 ott. 2011 (RU 2011 4799). Aggiornata dal n. II cpv. 1
 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2193).
-283 Regolamento (CE) n. 641/2009 della Commissione, del 22 luglio 2009, recante modalità di
+292 Regolamento (CE) n. 641/2009 della Commissione, del 22 luglio 2009, recante modalità di
 applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito
 alle specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti, GU L 191 del 27.3.2009,
 pag. 35; modificato dal regolamento (CE) n. 622/2012, GU L 180 del 12.7.2012, pag. 4.
-284 Vedi nota al n. 1.
-285 Vedi nota al n. 1.
+293 Vedi nota al n. 1.
+294 Vedi nota al n. 1.
 
-123
+124
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 c.
 
@@ -8419,7 +8544,7 @@ le istruzioni per l’uso;
 
 d.
 
-i risultati delle misurazioni del consumo di energia conformemente agli allegati I e II del regolamento europeo (CE) n. 641/2009286;
+i risultati delle misurazioni del consumo di energia conformemente agli allegati I e II del regolamento europeo (CE) n. 641/2009295;
 
 e.
 
@@ -8431,6 +8556,9 @@ Servizio d’omologazione
 
 L’Ufficio federale riconosce un servizio d’omologazione (art. 21a cpv. 1 lett. c),
 qualora tale servizio:
+
+7
+
 a.
 
 sia privo di qualsiasi legame commerciale, finanziario o di altra natura che
@@ -8452,25 +8580,23 @@ e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
 
-7
-
 Indicazione dell’efficienza energetica e informazioni sul
 prodotto
 
 L’indicazione dell’efficienza energetica e di altre informazioni sul prodotto devono
-essere conformi all’allegato I, numero 2, del regolamento (CE) n. 641/2009287.
+essere conformi all’allegato I, numero 2, del regolamento (CE) n. 641/2009296.
 
-286
-287
-
-124
+295
+296
 
 Vedi nota al n. 1.
 Vedi nota al n. 1.
 
-Energia. O
+125
 
 730.01
+
+Energia in generale
 
 8
 
@@ -8488,13 +8614,13 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice
 valide a partire dal 1° agosto 2015 possono essere ceduti non oltre il
 31 luglio 2017.
 
-125
+126
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.14288
+Appendice 2.14297
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -8513,8 +8639,8 @@ apparecchi di illuminazione, anche se integrati in altri prodotti che consumano 
 
 1.2
 
-Si applicano le definizioni conformemente alla direttiva 2009/125/CE289,
-integrate da quelle dell’articolo 2 del regolamento (CE) n. 245/2009290.
+Si applicano le definizioni conformemente alla direttiva 2009/125/CE298,
+integrate da quelle dell’articolo 2 del regolamento (CE) n. 245/2009299.
 
 1.3
 
@@ -8528,7 +8654,7 @@ Esigenze per la commercializzazione
 2.1
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se
-soddisfano le esigenze dell’articolo 2 e degli allegati da I a III del regolamento (CE) n. 245/2009291.
+soddisfano le esigenze dell’articolo 2 e degli allegati da I a III del regolamento (CE) n. 245/2009300.
 
 2.2
 
@@ -8536,29 +8662,29 @@ Dal 1° gennaio 2012 si applicano le prescrizioni della prima fase, dal
 13 aprile 2012 si applicano le prescrizioni della seconda fase e dal 13 aprile
 2017 si applicano le prescrizioni della terza fase.
 
-288
+297
 
 Introdotta dal n. III dell’O del 19 ott. 2011 (RU 2011 4799). Aggiornata dal n. II cpv. 1
 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3631).
-289 Direttiva 2009/125/CE del Parlamento europeo e del Consiglio, del 21 ott. 2009, relativa
+298 Direttiva 2009/125/CE del Parlamento europeo e del Consiglio, del 21 ott. 2009, relativa
 all’istituzione di un quadro per l’elaborazione di specifiche per la progettazione ecocompatibile dei prodotti connessi all’energia (GU L 285 del 31.10.2009, pag. 10) in vigore dal
 20.11.2009.
-290 Regolamento (CE) n. 245/2009 della Commissione, del 18 marzo 2009, recante modalità
+299 Regolamento (CE) n. 245/2009 della Commissione, del 18 marzo 2009, recante modalità
 di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per
 quanto riguarda le specifiche per la progettazione ecocompatibile di lampade fluorescenti
 senza alimentatore integrato, lampade a scarica ad alta intensità e di alimentatori e apparecchi di illuminazione in grado di far funzionare tali lampade, e che abroga la direttiva
 2000/55/CE del Parlamento europeo e del Consiglio, GU L 76 del 24.3.2009, pag. 17,
 modificata l’ultima volta dal regolamento (CE) n. 347/2010 della Commissione, del
 21 aprile 2010 (GU L 104 del 24.4.2010, pag. 20).
-291 Vedi nota al n. 1.2.
+300 Vedi nota al n. 1.2.
 
-126
+127
 
-Energia. O
+730.01
 
 3
 
-730.01
+Energia in generale
 
 Procedura d’omologazione energetica
 
@@ -8638,11 +8764,10 @@ disponga di personale sufficientemente istruito e sperimentato;
 c.
 
 disponga dei locali e dell’apparecchiatura appropriati;
-127
 
-730.01
+128
 
-Energia in generale
+Energia. O
 
 d.
 
@@ -8651,6 +8776,8 @@ gestisca un sistema di documentazione appropriato;
 e.
 
 garantisca che i dati degni di protezione siano tenuti segreti.
+
+730.01
 
 7
 
@@ -8663,7 +8790,7 @@ L’indicazione del consumo di energia deve essere conforme all’appendice 3.3b
 7.2
 
 L’ulteriore etichettatura, fatta eccezione per il contrassegno UE, deve essere
-conforme all’allegato III del regolamento (CE) n. 245/2009292. Gli eventuali
+conforme all’allegato III del regolamento (CE) n. 245/2009301. Gli eventuali
 contrassegni UE già apposti in conformità alle norme UE possono essere
 mantenuti.
 
@@ -8695,17 +8822,17 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice
 valide a partire dal 13 aprile 2017 possono essere ceduti non oltre il
 12 aprile 2019.
 
-292
-
-128
+301
 
 Vedi nota al n. 1.2.
 
+129
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.15293
+Appendice 2.15302
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica
@@ -8739,7 +8866,7 @@ b. i moduli LED commercializzati come parte di apparecchi di illuminazione immes
 
 1.4
 
-Si applicano le definizioni di cui all’articolo 2 e all’allegato II del regolamento (UE) n. 1194/2012294.
+Si applicano le definizioni di cui all’articolo 2 e all’allegato II del regolamento (UE) n. 1194/2012303.
 
 2
 
@@ -8748,7 +8875,7 @@ Esigenze per la commercializzazione
 2.1
 
 Le lampade e gli apparecchi di cui al numero 1.1 possono essere commercializzati se soddisfano le esigenze dell’allegato III del regolamento (UE)
-n. 1194/2012295.
+n. 1194/2012304.
 
 2.2
 
@@ -8758,26 +8885,26 @@ Dal 1° settembre 2014 si applicano le prescrizioni relative alle fasi 1 e 2.
 
 Dal 1° settembre 2016 si applicano inoltre le prescrizioni relative alla fase 3.
 
-293
+302
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-294 Regolamento (UE) n. 1194/2012 della Commissione, del 12 dicembre 2012, recante
+303 Regolamento (UE) n. 1194/2012 della Commissione, del 12 dicembre 2012, recante
 modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle lampade direzionali, delle lampade con diodi a emissione luminosa e delle pertinenti apparecchiature, GU
 L 342 del 14.12.2012, pag. 1
-295 Vedi nota al n. 1.4.
+304 Vedi nota al n. 1.4.
 
-129
+130
 
-730.01
+Energia. O
 
 3
 
-Energia in generale
+730.01
 
 Procedura d’omologazione energetica
 
-Il consumo di energia e altre caratteristiche delle lampade e degli apparecchi designati al numero 1.1 sono misurati secondo la norma europea EN 62560296 e le altre
+Il consumo di energia e altre caratteristiche delle lampade e degli apparecchi designati al numero 1.1 sono misurati secondo la norma europea EN 62560305 e le altre
 norme EN determinanti per le singole lampade e i singoli apparecchi.
 
 4
@@ -8843,22 +8970,22 @@ Indicazione del consumo di energia ed etichettatura
 
 L’indicazione del consumo di energia deve essere conforme all’appendice 3.3bis.
 
-296
-
-130
+305
 
 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
 
-Energia. O
+131
 
 730.01
+
+Energia in generale
 
 6.2
 
 L’ulteriore etichettatura, fatta eccezione per il contrassegno UE, deve essere
-conforme all’allegato III numero 3 del regolamento (UE) n. 1194/2012297.
+conforme all’allegato III numero 3 del regolamento (UE) n. 1194/2012306.
 Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 
 6.3
@@ -8882,17 +9009,17 @@ Le lampade e gli apparecchi che non soddisfano le esigenze della fase 3
 valide a partire dal 1° settembre 2016 conformemente al numero 2 possono
 essere ceduti non oltre il 31 agosto 2018.
 
-297
+306
+
+132
 
 Vedi nota al n. 1.4.
 
-131
-
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.16298
+Appendice 2.16307
 (art. 7 cpv. 1, 10 cpv. 1–4, 11 cpv. 1 e 3, 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica di computer e
@@ -8904,7 +9031,7 @@ Campo d’applicazione
 1.1
 
 La presente appendice si applica ai computer e ai server informatici di cui
-all’articolo 1 paragrafo 2 del regolamento (UE) n. 617/2013299.
+all’articolo 1 paragrafo 2 del regolamento (UE) n. 617/2013308.
 
 1.2
 
@@ -8924,7 +9051,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se
 soddisfano le esigenze dell’allegato II capitoli 1.1, 1.3, 2–7 del regolamento
-(UE) n. 617/2013300 per il tipo di apparecchio corrispondente.
+(UE) n. 617/2013309 per il tipo di apparecchio corrispondente.
 
 2.2
 
@@ -8935,7 +9062,7 @@ Dal 1° gennaio 2016 devono essere adempiute anche le esigenze dell’allegato I
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati e calcolati secondo l’articolo 3 del regolamento (UE) n. 617/2013301.
+sono misurati e calcolati secondo l’articolo 3 del regolamento (UE) n. 617/2013310.
 
 4
 
@@ -8955,25 +9082,24 @@ c.
 
 dichiarazione che l’apparecchio soddisfa le esigenze indicate nel numero 2;
 
-298
+307
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-299 Regolamento (UE) n. 617/2013 della Commissione, del 26 giugno 2013, recante misure
+308 Regolamento (UE) n. 617/2013 della Commissione, del 26 giugno 2013, recante misure
 di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici,
 versione della GU L 175 del 27.6.2013, pag. 13.
-300 Vedi nota al n. 1.
-301 Vedi nota al n. 1.
+309 Vedi nota al n. 1.
+310 Vedi nota al n. 1.
 
-132
+133
 
-Energia. O
-
+730.01
 d.
 
 5
 
-730.01
+Energia in generale
 
 nome e indirizzo della persona che firma la dichiarazione di conformità per
 il fabbricante o il suo rappresentante domiciliato in Svizzera.
@@ -8997,7 +9123,7 @@ le istruzioni per l’uso;
 d.
 
 i risultati dei calcoli e delle misurazioni effettuati conformemente
-all’allegato II del regolamento (UE) n. 617/2013302;
+all’allegato II del regolamento (UE) n. 617/2013311;
 
 e.
 
@@ -9017,17 +9143,17 @@ possono essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non
 Gli apparecchi che non soddisfano le esigenze di cui al numero 2.2 valide a
 partire dal 1° gennaio 2016 possono essere ceduti non oltre il 31 luglio 2017.
 
-302
+311
+
+134
 
 Vedi nota al n. 1.
 
-133
-
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.17303
+Appendice 2.17312
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -9044,7 +9170,7 @@ La presente appendice si applica alle pompe per acqua elettriche con raccordo al
 1.2
 
 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE)
-n. 547/2012304.
+n. 547/2012313.
 
 2
 
@@ -9052,14 +9178,14 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1 possono essere commercializzati se soddisfano le
 esigenze degli allegati II numero 1 lettera b e III del regolamento (UE)
-n. 547/2012305.
+n. 547/2012314.
 
 3
 
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche a esso connesse degli apparecchi designati nel numero 1 sono misurati secondo l’allegato III del regolamento (UE)
-n. 547/2012306.
+n. 547/2012315.
 
 4
 
@@ -9085,23 +9211,23 @@ d.
 nome e indirizzo della persona che firma la dichiarazione di conformità per
 il fabbricante o il suo rappresentante domiciliato in Svizzera.
 
-303
+312
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-304 Regolamento (UE) n. 547/2012 della Commissione, del 25 giugno 2012, recante modalità
+313 Regolamento (UE) n. 547/2012 della Commissione, del 25 giugno 2012, recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
 merito alle specifiche per la progettazione ecocompatibile delle pompe per acqua, versione della GU L 165 del 26.6.2012, pag. 28.
-305 Vedi nota al n. 1.
-306 Vedi nota al n. 1.
+314 Vedi nota al n. 1.
+315 Vedi nota al n. 1.
 
-134
+135
 
-Energia. O
+730.01
 
 5
 
-730.01
+Energia in generale
 
 Documenti tecnici
 
@@ -9122,7 +9248,7 @@ le istruzioni per l’uso;
 
 d.
 
-i risultati delle misurazioni del consumo di energia conformemente agli allegati II e III del regolamento europeo (UE) n. 547/2012307;
+i risultati delle misurazioni del consumo di energia conformemente agli allegati II e III del regolamento europeo (UE) n. 547/2012316;
 
 e.
 
@@ -9134,7 +9260,7 @@ Indicazione del consumo di energia ed etichettatura
 
 6.1.
 
-L’indicazione del consumo di energia e l’etichettatura devono essere conformi all’allegato II numero 3 del regolamento (UE) n. 547/2012308.
+L’indicazione del consumo di energia e l’etichettatura devono essere conformi all’allegato II numero 3 del regolamento (UE) n. 547/2012317.
 
 6.2.
 
@@ -9149,19 +9275,19 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice possono
 essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il
 31 luglio 2016.
 
-307
-308
+316
+317
+
+136
 
 Vedi nota al n. 1.
 Vedi nota al n. 1.
-
-135
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.18309
+Appendice 2.18318
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -9189,7 +9315,10 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se soddisfano
 le esigenze relative al livello di potenza sonora e all’efficienza energetica degli
-allegati I e II del regolamento delegato (UE) n. 206/2012310:
+allegati I e II del regolamento delegato (UE) n. 206/2012319:
+
+3
+
 a.
 
 i condizionatori d’aria conformemente all’allegato I numero 2 lettera b tabella 5 e lettera c;
@@ -9199,32 +9328,30 @@ b.
 i condizionatori d’aria a singolo e a doppio condotto conformemente
 all’allegato I numero 2 lettera a tabella 3 e lettera d.
 
-3
-
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo le norme europee EN 14511 e EN 14825311.
+sono misurati secondo le norme europee EN 14511 e EN 14825320.
 
-309
+318
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-310 Regolamento (UE) n. 206/2012 della Commissione, del 6 marzo 2012, recante modalità
+319 Regolamento (UE) n. 206/2012 della Commissione, del 6 marzo 2012, recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
 merito alle specifiche per la progettazione ecocompatibile dei condizionatori d’aria e dei
 ventilatori, versione della GU L 72 del 10.3.2012, pag. 7.
-311 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+320 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
 
-136
+137
 
-Energia. O
+730.01
 
 4
 
-730.01
+Energia in generale
 
 Dichiarazione di conformità
 
@@ -9253,11 +9380,6 @@ il fabbricante o il suo rappresentante domiciliato in Svizzera.
 Documenti tecnici
 
 I documenti tecnici devono contenere le indicazioni seguenti:
-
-312
-313
-314
-
 a.
 
 tutti i dati necessari per identificare l’apparecchio in modo univoco;
@@ -9275,17 +9397,23 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misurazioni del consumo di energia per i ventilatori conformemente all’allegato I numero 3 lettere a, b ed e del regolamento delegato
-(UE) n. 206/2012312;
+(UE) n. 206/2012321;
 
 e.
 
 i risultati delle misurazioni del consumo di energia per i condizionatori
-d’aria, inclusi i condizionatori d’aria a singolo e a doppio condotto conformemente alle norme europee EN 14511 e EN 14825313 e la relativa classificazione in base agli allegati I‒VII del regolamento delegato (UE)
-n. 626/2011314;
+d’aria, inclusi i condizionatori d’aria a singolo e a doppio condotto conformemente alle norme europee EN 14511 e EN 14825322 e la relativa classificazione in base agli allegati I‒VII del regolamento delegato (UE)
+n. 626/2011323;
 
 f.
 
 i rapporti di omologazione allestiti dal fabbricante o i rapporti di omologazione allestiti da terzi.
+
+321
+322
+323
+
+138
 
 Vedi nota al n. 2.
 Vedi nota al n. 3.
@@ -9293,11 +9421,9 @@ Regolamento delegato (UE) n. 626/2011 della Commissione, del 4 maggio 2011, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia dei condizionatori d’aria, versione
 della GU L 178 del 6.7.2011, pag. 1.
 
-137
+Energia. O
 
 730.01
-
-Energia in generale
 
 6
 
@@ -9306,7 +9432,7 @@ Indicazione del consumo di energia ed etichettatura
 6.1
 
 L’indicazione del consumo di energia e l’etichettatura, fatta eccezione per il
-contrassegno UE, devono essere conformi agli allegati I‒VII del regolamento delegato (UE) n. 626/2011315. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
+contrassegno UE, devono essere conformi agli allegati I‒VII del regolamento delegato (UE) n. 626/2011324. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 
 6.2
 
@@ -9331,17 +9457,17 @@ conformemente alle prescrizioni valide fino al 31 luglio 2014 possono essere
 commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il
 31 luglio 2016.
 
-315
-
-138
+324
 
 Vedi nota al n. 5 lett. e.
 
+139
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.19316
+Appendice 2.19325
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -9357,7 +9483,7 @@ La presente appendice si applica ai ventilatori elettrici a motore la cui potenz
 1.2
 
 Si applicano le definizioni di cui agli articoli 1 e 2 del regolamento (UE)
-n. 327/2011317.
+n. 327/2011326.
 
 2
 
@@ -9365,14 +9491,14 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1 possono essere commercializzati se soddisfano le
 esigenze degli allegati I numero 2 tabella 2 e II del regolamento (UE)
-n. 327/2011318.
+n. 327/2011327.
 
 3
 
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo l’allegato II del regolamento (UE) n. 327/2011319.
+sono misurati secondo l’allegato II del regolamento (UE) n. 327/2011328.
 
 4
 
@@ -9398,26 +9524,26 @@ d.
 nome e indirizzo della persona che firma la dichiarazione di conformità per
 il fabbricante o il suo rappresentante domiciliato in Svizzera.
 
-316
+325
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-317 Regolamento (UE) n. 327/2011 della Commissione, del 30 marzo 2011, recante modalità
+326 Regolamento (UE) n. 327/2011 della Commissione, del 30 marzo 2011, recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
 merito alle specifiche per la progettazione ecocompatibile di ventilatori a motore la cui
 potenza elettrica di ingresso è compresa tra 125 W e 500 kW, versione della GU L 90 del
 6.4.2011, pag. 8; modificato dal regolamento (UE) n. 666/2013, GU L 192 del 13.7.2013,
 pag. 24.
-318 Vedi nota al n. 1.
-319 Vedi nota al n. 1.
+327 Vedi nota al n. 1.
+328 Vedi nota al n. 1.
 
-139
+140
 
-730.01
+Energia. O
 
 5
 
-Energia in generale
+730.01
 
 Documenti tecnici
 
@@ -9438,7 +9564,7 @@ le istruzioni per l’uso;
 
 d.
 
-i risultati delle misurazioni del consumo di energia conformemente agli allegati I e II del regolamento europeo (UE) n. 327/2011320;
+i risultati delle misurazioni del consumo di energia conformemente agli allegati I e II del regolamento europeo (UE) n. 327/2011329;
 
 f.
 
@@ -9450,7 +9576,7 @@ Indicazione del consumo di energia ed etichettatura
 
 6.1
 
-L’indicazione del consumo di energia e l’etichettatura devono essere conformi all’allegato I numero 3 del regolamento (UE) n. 327/2011321.
+L’indicazione del consumo di energia e l’etichettatura devono essere conformi all’allegato I numero 3 del regolamento (UE) n. 327/2011330.
 
 6.2
 
@@ -9466,19 +9592,19 @@ Gli apparecchi che non soddisfano le esigenze della presente appendice possono
 essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il
 31 luglio 2016.
 
-320
-321
-
-140
+329
+330
 
 Vedi nota al n. 1.
 Vedi nota al n. 1.
+
+141
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.20322
+Appendice 2.20331
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e
@@ -9510,7 +9636,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se
 soddisfano le esigenze dell’allegato I numeri 1, 2.1 e 2.2 del regolamento
-(UE) n. 1016/2010323.
+(UE) n. 1016/2010332.
 
 2.2
 
@@ -9524,32 +9650,32 @@ Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel
 numero 1 sono misurati secondo l’articolo 2 e all’allegato II del regolamento
-(UE) n. 1016/2010324 e della norma europea EN 50242325.
+(UE) n. 1016/2010333 e della norma europea EN 50242334.
 
 3.2
 
 Si applicano le tolleranze conformemente all’allegato III del regolamento
 (UE) n. 1016/2010.
 
-322
+331
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-323 Regolamento (UE) n. 1016/2010 della Commissione, del 10 novembre 2010, recante
+332 Regolamento (UE) n. 1016/2010 della Commissione, del 10 novembre 2010, recante
 modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile delle lavastoviglie a
 uso domestico, versione della GU L 293 dell’11.11.2010, pag. 31.
-324 Vedi nota al n. 2.
-325 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+333 Vedi nota al n. 2.
+334 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
 
-141
+142
 
-730.01
+Energia. O
 
 4
 
-Energia in generale
+730.01
 
 Dichiarazione di conformità
 
@@ -9594,10 +9720,10 @@ le istruzioni per l’uso;
 d.
 
 i risultati delle misurazioni del consumo di energia e di altre caratteristiche
-degli apparecchi effettuate conformemente alla norma europea EN 50242326,
-all’articolo 2 e all’allegato II del regolamento (UE) n. 1016/2010327, nonché
+degli apparecchi effettuate conformemente alla norma europea EN 50242335,
+all’articolo 2 e all’allegato II del regolamento (UE) n. 1016/2010336, nonché
 all’articolo 2 e agli allegati I–VII del regolamento delegato (UE)
-n. 1059/2010328;
+n. 1059/2010337;
 
 e.
 
@@ -9615,23 +9741,23 @@ Indicazione del consumo di energia ed etichettatura
 
 L’indicazione del consumo di efficienza e l’etichettatura, fatta eccezione per
 il contrassegno UE, devono essere conformi all’articolo 2 e agli allegati
-I–VII del regolamento delegato (UE) n. 1059/2010329. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
+I–VII del regolamento delegato (UE) n. 1059/2010338. Gli eventuali contrassegni UE già apposti in conformità alle norme UE possono essere mantenuti.
 
-326
-327
-328
+335
+336
+337
 
 Vedi nota al n. 3.
 Vedi nota al n. 2.
 Regolamento delegato (UE) n. 1059/2010 della Commissione, del 28 settembre 2010, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia delle lavastoviglie per uso domestico, versione della GU L 314 del 30.11.2010, pag. 1.
-329 Vedi nota al n. 5 lett. d
+338 Vedi nota al n. 5 lett. d
 
-142
-
-Energia. O
+143
 
 730.01
+
+Energia in generale
 
 6.2
 
@@ -9657,13 +9783,13 @@ conformemente alle prescrizioni valide fino al 31 luglio 2014 possono essere
 commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il
 31 luglio 2016.
 
-143
+144
 
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 2.21330
+Appendice 2.21339
 (art. 7 cpv. 1, 10 cpv. 1–4, 11 cpv. 1 e 3, 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -9687,7 +9813,7 @@ c. gli aspiratori per esterni.
 1.3
 
 Si applicano le definizioni di cui all’articolo 2 del regolamento (UE)
-n. 666/2013331.
+n. 666/2013340.
 
 2
 
@@ -9697,7 +9823,7 @@ Esigenze per la commercializzazione
 
 Gli apparecchi di cui al numero 1.1 possono essere commercializzati se
 soddisfano le esigenze dell’allegato I numero 1 lettera a del regolamento
-(UE) n. 666/2013332.
+(UE) n. 666/2013341.
 
 2.2
 
@@ -9709,26 +9835,26 @@ Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
 sono misurati secondo l’articolo 4 e gli allegati II e III del regolamento (UE)
-n. 666/2013333.
+n. 666/2013342.
 
-330
+339
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-331 Regolamento (UE) n. 666/2013 della Commissione, dell’8 luglio 2013, recante modalità
+340 Regolamento (UE) n. 666/2013 della Commissione, dell’8 luglio 2013, recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
 merito alle specifiche per la progettazione ecocompatibile degli aspirapolvere, versione
 della GU L 192 del 13.7.2013, pag. 24.
-332 Vedi nota al n. 1.
-333 Vedi nota al n. 1.
+341 Vedi nota al n. 1.
+342 Vedi nota al n. 1.
 
-144
+145
 
-Energia. O
+730.01
 
 4
 
-730.01
+Energia in generale
 
 Dichiarazione di conformità
 
@@ -9763,7 +9889,7 @@ tutti i dati necessari per identificare l’apparecchio in modo univoco;
 b.
 
 le informazioni ed eventualmente i disegni riguardanti le principali caratteristiche del modello, in particolare quelli riguardanti gli aspetti di notevole
-importanza per il suo consumo di energia quali le dimensioni, i volumi e altre particolarità, nonché le informazioni di cui all’allegato I numero 2 del regolamento (UE) n. 666/2013334;
+importanza per il suo consumo di energia quali le dimensioni, i volumi e altre particolarità, nonché le informazioni di cui all’allegato I numero 2 del regolamento (UE) n. 666/2013343;
 
 c.
 
@@ -9784,7 +9910,7 @@ Indicazione del consumo di energia ed etichettatura
 6.1
 
 L’indicazione del consumo di energia e l’etichettatura, fatta eccezione per il
-contrassegno UE, devono essere conformi agli allegati I–IV e VI del regolamento delegato (UE) n. 665/2013335. Gli eventuali contrassegni UE già
+contrassegno UE, devono essere conformi agli allegati I–IV e VI del regolamento delegato (UE) n. 665/2013344. Gli eventuali contrassegni UE già
 apposti in conformità alle norme UE possono essere mantenuti.
 
 6.2
@@ -9794,19 +9920,19 @@ provvedere affinché l’etichettaEnergia figuri sui modelli d’esposizione,
 sull’imballaggio e sui documenti di vendita (prospetti, istruzioni per l’uso,
 offerte in Internet ecc.).
 
-334
-335
+343
+344
+
+146
 
 Vedi nota al n. 1.
 Regolamento delegato (UE) n. 665/2013 della Commissione, del 3 maggio 2013, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura indicante il consumo d’energia degli aspirapolvere, versione della
 GU L 192 del 13.7.2013, pag. 1.
 
-145
+Energia. O
 
 730.01
-
-Energia in generale
 
 7
 
@@ -9823,13 +9949,13 @@ Gli apparecchi che non soddisfano le esigenze di cui al numero 2.2 valide a
 partire dal 1° settembre 2017 possono essere commercializzati al massimo
 fino al 31 agosto 2017 e ceduti non oltre il 31 agosto 2019.
 
-146
+147
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 2.22336
+Appendice 2.22345
 (art. 7 cpv. 1 e 2, 10 cpv. 1–4, 11 cpv. 1 e 21a cpv. 1 lett. c)
 
 Esigenze per l’efficienza energetica e la commercializzazione
@@ -9846,7 +9972,7 @@ dell’energia elettrica a 50 Hz e nelle applicazioni industriali.
 
 1.2
 
-Non si applica ai trasformatori di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 548/2014337.
+Non si applica ai trasformatori di cui all’articolo 1 paragrafo 2 del regolamento (UE) n. 548/2014346.
 
 2
 
@@ -9892,22 +10018,22 @@ d.
 nome e indirizzo della persona che firma la dichiarazione di conformità per
 il fabbricante o il suo rappresentante domiciliato in Svizzera.
 
-336
+345
 
 Introdotta dal n. II cpv. 2 dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1415).
-337 Regolamento (UE) n. 548/2014 della Commissione del 21 maggio 2014 recante modalità
+346 Regolamento (UE) n. 548/2014 della Commissione del 21 maggio 2014 recante modalità
 di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio per
 quanto riguarda i trasformatori di potenza piccoli, medi e grandi, versione della GU L 152
 del 22.5.2014, pag. 1.
 
-147
+148
 
-730.01
+Energia. O
 
 5
 
-Energia in generale
+730.01
 
 Documenti tecnici
 
@@ -9959,37 +10085,37 @@ prima del 31 dicembre 2015
 Gli apparecchi che non soddisfano le esigenze di cui al numero 2.2 possono
 essere commercializzati e ceduti fino al 30 giugno 2021.
 
-148
-
-Energia. O
-
-730.01
-Appendici 3.1 e 3.2338
-
-338
-
-Ora: appendici 2.4 e 2.5
-
 149
 
 730.01
 
 Energia in generale
 
-Appendice 3.3339
+Appendici 3.1 e 3.2347
 
-339
+347
 
 150
+
+Ora: appendici 2.4 e 2.5
+
+Energia. O
+
+730.01
+Appendice 3.3348
+
+348
 
 Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Abrogata dall’art. 30
 lett. c qui avanti.
 
+151
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 3.3bis340
+Appendice 3.3bis349
 (art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
 Indicazione del consumo energetico specifico
@@ -10010,7 +10136,7 @@ e. apparecchi di illuminazione commercializzati a utenti finali per l’utilizzo
 
 1.2
 
-Non si applica agli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento delegato (UE) n. 874/2012341.
+Non si applica agli apparecchi di cui all’articolo 1 paragrafo 2 del regolamento delegato (UE) n. 874/2012350.
 
 2
 
@@ -10020,7 +10146,7 @@ Indicazioni ed etichettatura
 
 L’indicazione del consumo di energia e di altre caratteristiche dell’apparecchio nonché l’etichettatura, fatta eccezione per il contrassegno UE, devono
 essere conformi agli allegati I-IV, VI e VII del regolamento delegato (UE)
-n. 874/2012342. Gli eventuali contrassegni UE già apposti in conformità alle
+n. 874/2012351. Gli eventuali contrassegni UE già apposti in conformità alle
 norme UE possono essere mantenuti.
 
 2.2
@@ -10029,27 +10155,27 @@ Chiunque commercializza o cede lampade e apparecchi di illuminazione di
 cui al numero 1 deve provvedere affinché l’etichettaEnergia figuri sui modelli d’esposizione, sull’imballaggio e sui documenti di vendita (prospetto,
 istruzioni per l’uso ecc.).
 
-340
+349
 
 Introdotta dal n. II cpv. 2 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3631).
-341 Regolamento delegato (UE) n. 874/2012 della Commissione, del 12 luglio 2012, che
+350 Regolamento delegato (UE) n. 874/2012 della Commissione, del 12 luglio 2012, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto
 riguarda l’etichettatura indicante il consumo d’energia delle lampade elettriche e delle apparecchiature d’illuminazione, GU L 258 del 26.9.2012, pag. 1.
-342 Vedi nota al n. 1.2.
+351 Vedi nota al n. 1.2.
 
-151
+152
 
-730.01
+Energia. O
 
 3
 
-Energia in generale
+730.01
 
 Procedura d’omologazione energetica
 
 Il consumo di energia e le altre caratteristiche degli apparecchi designati nel numero
-1 sono misurati in conformità al regolamento delegato (UE) n. 874/2012343.
+1 sono misurati in conformità al regolamento delegato (UE) n. 874/2012352.
 
 4
 
@@ -10066,21 +10192,9 @@ all’indicazione del consumo di energia e all’etichettatura applicabili fino 
 
 Gli apparecchi di cui al numero 1 che fino al 31 dicembre 2013 non dovevano rispettare le esigenze di indicazione del consumo di energia e di etichettatura possono essere commercializzati fino al 31 dicembre 2014 e ceduti non oltre il 31 dicembre 2015.
 
-343
-
-152
+352
 
 Vedi nota al n. 1.2.
-
-Energia. O
-
-730.01
-Appendice 3.4344
-
-344
-
-Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Abrogata dal n. II cpv. 3
-dell’O del 25 giu. 2014, con effetto dal 1° ago. 2014 (RU 2014 2193).
 
 153
 
@@ -10088,18 +10202,31 @@ dell’O del 25 giu. 2014, con effetto dal 1° ago. 2014 (RU 2014 2193).
 
 Energia in generale
 
-Appendice 3.5345
+Appendice 3.4353
 
-345
+353
 
 154
 
-Ora: appendice 2.6
+Introdotta dal n. II cpv. 1 dell’O del 7 dic. 2001 (RU 2002 181). Abrogata dal n. II cpv. 3
+dell’O del 25 giu. 2014, con effetto dal 1° ago. 2014 (RU 2014 2193).
 
 Energia. O
 
 730.01
-Appendice 3.6346
+Appendice 3.5354
+
+354
+
+Ora: appendice 2.6
+
+155
+
+730.01
+
+Energia in generale
+
+Appendice 3.6355
 (art. 7 cpv. 1 e 2, 11 cpv. 1 e 2)
 
 Indicazioni relative al consumo di carburante e alle emissioni
@@ -10109,7 +10236,7 @@ di CO2 delle automobili nuove
 Campo d’applicazione
 
 La presente appendice si applica alle automobili nuove fabbricate in serie ai sensi
-dell’articolo 11 capoverso 2 lettera a dell’ordinanza del 19 giugno 1995347 concernente le esigenze tecniche per i veicoli stradali (OETV) che non hanno ancora percorso più di 2000 chilometri.
+dell’articolo 11 capoverso 2 lettera a dell’ordinanza del 19 giugno 1995356 concernente le esigenze tecniche per i veicoli stradali (OETV) che non hanno ancora percorso più di 2000 chilometri.
 
 2
 2.1
@@ -10141,27 +10268,27 @@ c. tipo di cambio, numero delle marce o dei rapporti e modalità di cambio;
 d. peso a vuoto secondo l’articolo 7 capoverso 1 OETV;
 e. classificazione secondo la classe di emissione di gas di scarico EURO
 conformemente alla direttiva 70/220/CEE del Consiglio, del 20 marzo
-1970348, concernente il ravvicinamento delle legislazioni degli Stati
+1970357, concernente il ravvicinamento delle legislazioni degli Stati
 membri relative alle misure da adottare contro l’inquinamento atmosferico con i gas prodotti dai motori ad accensione comandata dei veicoli a
-motore e secondo il regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio, del 20 giugno 2007349, relativo all’omologazione
+motore e secondo il regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio, del 20 giugno 2007358, relativo all’omologazione
 dei veicoli a motore riguardo alle emissioni dai veicoli passeggeri e
 
-346
+355
 
 Introdotta dal n. II cpv. 2 dell’O del 4 set. 2002 (RU 2002 3005). Nuovo testo giusta il n.
 II dell’O del 10 giu. 2011 (RU 2011 3477). Aggiornata dal n. II cpv. 1 dell’O del 23 ott.
 2013, in vigore dal 1° gen. 2014 (RU 2013 3631).
-347 RS 741.41
-348 GU L 76 del 6.4.1970, pag. 1; modificata l’ultima volta dalla direttiva 2006/96/CE,
+356 RS 741.41
+357 GU L 76 del 6.4.1970, pag. 1; modificata l’ultima volta dalla direttiva 2006/96/CE,
 GU L 363 del 20.12.2006, pag. 81.
-349 GU L 171 del 29.6.2007, pag. 1; modificata dal regolamento (CE) n. 595/2009,
+358 GU L 171 del 29.6.2007, pag. 1; modificata dal regolamento (CE) n. 595/2009,
 GU L 188 del 18.07.2009, pag. 1.
 
-155
+156
 
 730.01
 
-Energia in generale
+Energia. O
 
 f.
 g.
@@ -10186,7 +10313,7 @@ nell’ambito dell’approvazione del tipo. Per quanto riguarda i dati rilevati 
 
 Se non vi è alcuna approvazione del tipo o se, nel caso dei motori policarburante, non sono disponibili dati su tutti i carburanti, i dati necessari per le indicazioni da riportare sull’etichettaEnergia devono essere forniti dai servizi
 d’esame competenti secondo l’appendice 2 dell’ordinanza del 19 giugno
-1995350 concernente l’approvazione del tipo di veicoli stradali (OATV).
+1995359 concernente l’approvazione del tipo di veicoli stradali (OATV).
 
 2.2.4
 
@@ -10223,15 +10350,15 @@ corrente (litri, metri cubi o chilowattora) per 100 chilometri.
 Per le automobili non alimentate a benzina, deve essere indicato anche
 l’equivalente benzina per 100 chilometri.
 
-350
-
-156
+359
 
 RS 741.511
 
+157
+
 730.01
 
-Energia. O
+Energia in generale
 
 2.6
 
@@ -10295,6 +10422,8 @@ EE i : efficienza energetica relativa normalizzata del veicolo i.
 
 Ei ' 
 
+158
+
 Ei  E
 
 E
@@ -10313,11 +10442,9 @@ n i 1
  ( Ei  E ) 2
 n i 1
 
-157
-
 730.01
 
-Energia in generale
+Energia. O
 
 EEi ' 
 
@@ -10401,11 +10528,11 @@ di efficienza energetica
 
 Le automobili devono essere classificate nelle categorie di efficienza energetica A–G sulla base della loro efficienza energetica.
 
-158
-
-Energia. O
+159
 
 730.01
+
+Energia in generale
 
 2.9.2
 
@@ -10455,24 +10582,14 @@ CMYK 30X0); D giallo (codice CMYK 00X0); E giallo-arancione (codice CMYK 03X0); 
 
 Le restanti indicazioni sono rappresentate secondo il tipo di veicolo conformemente alle figure 1–6.
 
-159
-
-730.01
-
-Energia in generale
-
-Figura 1
-Veicoli a benzina
-
 160
 
 Energia. O
 
 730.01
-Figura 2
+Figura 1
 
-Veicoli diesel o veicoli che possono essere alimentati
-con gas di petrolio liquefatto (GPL)
+Veicoli a benzina
 
 161
 
@@ -10480,18 +10597,18 @@ con gas di petrolio liquefatto (GPL)
 
 Energia in generale
 
-Figura 3
-Veicoli a gas
+Figura 2
+Veicoli diesel o veicoli che possono essere alimentati
+con gas di petrolio liquefatto (GPL)
 
 162
 
 Energia. O
 
 730.01
-Figura 4
+Figura 3
 
-Veicoli che possono essere alimentati con miscela
-di carburante E85
+Veicoli a gas
 
 163
 
@@ -10499,24 +10616,34 @@ di carburante E85
 
 Energia in generale
 
-Figura 5
-Veicoli a propulsione esclusivamente elettrica
+Figura 4
+Veicoli che possono essere alimentati con miscela
+di carburante E85
 
 164
 
 Energia. O
 
 730.01
-Figura 6
+Figura 5
 
-Veicoli a propulsione parzialmente elettrica e le cui batterie
-possono essere ricaricate mediante la rete elettrica
+Veicoli a propulsione esclusivamente elettrica
 
 165
 
 730.01
 
 Energia in generale
+
+Figura 6
+Veicoli a propulsione parzialmente elettrica e le cui batterie
+possono essere ricaricate mediante la rete elettrica
+
+166
+
+Energia. O
+
+730.01
 
 3.2
 
@@ -10533,13 +10660,7 @@ Figura 7
 
 Veicoli a benzina
 
-166
-
-Energia. O
-
-730.01
 Figura 8
-
 Veicoli diesel o veicoli che possono essere alimentati
 con gas di petrolio liquefatto (GPL)
 
@@ -10547,20 +10668,16 @@ con gas di petrolio liquefatto (GPL)
 
 730.01
 
-Energia in generale
-
-Figura 9
-Veicoli a gas
-
 168
+
+Energia in generale
 
 Energia. O
 
 730.01
-Figura 10
 
-Veicoli che possono essere alimentati con miscela
-di carburante E85
+Figura 9
+Veicoli a gas
 
 169
 
@@ -10568,26 +10685,36 @@ di carburante E85
 
 Energia in generale
 
-Figura 11
-Veicoli a propulsione esclusivamente elettrica
+Figura 10
+Veicoli che possono essere alimentati con miscela
+di carburante E85
 
 170
 
 Energia. O
 
 730.01
+Figura 11
 
-Figura 12
-Veicoli a propulsione parzialmente elettrica e le cui batterie
-possono essere ricaricate mediante la rete elettrica
+Veicoli a propulsione esclusivamente elettrica
 
 171
 
 730.01
 
+Energia in generale
+
+Figura 12
+Veicoli a propulsione parzialmente elettrica e le cui batterie
+possono essere ricaricate mediante la rete elettrica
+
+172
+
+Energia. O
+
 3.3
 
-Energia in generale
+730.01
 
 Forma elettronica
 
@@ -10655,11 +10782,11 @@ dell’etichettaEnergia sulla base dei tipi di veicoli messi in vendita.
 Il DATEC adegua ogni anno, sulla base dei veicoli nuovi immatricolati, la
 media dei valori delle emissioni di CO2 e determina la quota di biocarburanti.
 
-172
-
-Energia. O
+173
 
 730.01
+
+Energia in generale
 
 4.1.3
 
@@ -10704,7 +10831,7 @@ al numero 2.2.1 lettere f–h per tutte le automobili nuove messe in vendita. In
 particolare stila graduatorie secondo i criteri del consumo di energia e delle
 emissioni di CO2. Gli elenchi sono compilati analogamente all’allegato II
 della direttiva 1999/94/CE del Parlamento europeo e del Consiglio, del
-13 dicembre 1999351, relativa alla disponibilità di informazioni sul risparmio
+13 dicembre 1999360, relativa alla disponibilità di informazioni sul risparmio
 di carburante e sulle emissioni di CO2 da fornire ai consumatori per quanto
 riguarda la commercializzazione di autovetture nuove.
 
@@ -10725,33 +10852,22 @@ Chi mette in vendita automobili nuove deve, al più tardi a partire dal 1° genn
 2012, contrassegnarle con l’etichettaEnergia secondo il presente allegato. Fino a
 questa data l’etichettaEnergia può essere strutturata sia conformemente all’allega-
 
-351
-
-GU L 12 del 18.1.2000, p. 16.
-
-173
-
-730.01
-
-Energia in generale
-
-to 3.6 della versione dell’ordinanza del 9 giugno 2006352 sia conformemente al
-presente allegato.
-
-352
+360
 
 174
 
-RU 2006 2411
+GU L 12 del 18.1.2000, p. 16.
 
 Energia. O
 
 730.01
-Appendice 3.7353
 
-353
+to 3.6 della versione dell’ordinanza del 9 giugno 2006361 sia conformemente al
+presente allegato.
 
-Ora: appendice 2.7
+361
+
+RU 2006 2411
 
 175
 
@@ -10759,20 +10875,31 @@ Ora: appendice 2.7
 
 Energia in generale
 
-Appendice 3.8354
+Appendice 3.7362
 
-354
+362
 
 176
+
+Ora: appendice 2.7
+
+Energia. O
+
+730.01
+Appendice 3.8363
+
+363
 
 Introdotta dal n. II cpv. 3 dell’O del 9 giu. 2006 (RU 2006 2411). Abrogata dal n. II
 cpv. 3 dell’O del 25 giu. 2014, con effetto dal 1° ago. 2014 (RU 2014 2193).
 
+177
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 3.9355
+Appendice 3.9364
 (art. 7 cpv. 1 e 2 nonché 11 cpv. 1)
 
 Indicazione del consumo di energia e
@@ -10800,7 +10927,7 @@ Indicazione del consumo di energia ed etichettatura
 
 2.1
 
-L’indicazione del consumo di energia e di altre caratteristiche degli apparecchi deve essere conforme all’Accordo del 28 maggio 2008356 tra l’Associazione settoriale Svizzera per gli apparecchi elettrici per la casa e per l’industria (FEA) e l’UFE sull’impiego di etichette energetiche su macchine da
+L’indicazione del consumo di energia e di altre caratteristiche degli apparecchi deve essere conforme all’Accordo del 28 maggio 2008365 tra l’Associazione settoriale Svizzera per gli apparecchi elettrici per la casa e per l’industria (FEA) e l’UFE sull’impiego di etichette energetiche su macchine da
 caffè.
 
 2.2
@@ -10813,39 +10940,39 @@ l’uso ecc.).
 Procedura d’omologazione energetica
 
 Il consumo di energia e altre caratteristiche degli apparecchi designati nel numero 1
-sono misurati secondo la norma europea EN 50564357 e l’Accordo menzionato al
+sono misurati secondo la norma europea EN 50564366 e l’Accordo menzionato al
 numero 2.1 tra la FEA e l’UFE.
 
-355
+364
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-356 L’Accordo può essere consultato gratuitamente sul sito Internet dell’UFE all’indirizzo
+365 L’Accordo può essere consultato gratuitamente sul sito Internet dell’UFE all’indirizzo
 www.ufe.admin.ch > Temi > Efficienza energetica > Apparecchi elettrici > Elettrodomestici > Macchine da caffè
-357 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
+366 Il testo della norma EN può essere ottenuto presso l’Associazione per l’elettrotecnica, la
 tecnica energetica e l’informatica SEV (electrosuisse), Luppmenstr. 1, 8320 Fehraltorf;
 www.electrosuisse.ch
 
-177
+178
 
-730.01
+Energia. O
 
 4
 
-Energia in generale
+730.01
 
 Disposizione transitoria della modifica del 25 giugno 2014
 
 Gli apparecchi che non soddisfano le esigenze della presente appendice relative
 all’indicazione del consumo di energia e all’etichettatura possono essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il 31 luglio 2016.
 
-178
+179
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 3.10358
+Appendice 3.10367
 (art. 7 cpv. 1 e 11 cpv. 1)
 
 Indicazione della classe di efficienza del carburante e
@@ -10857,7 +10984,7 @@ Campo d’applicazione
 1.1
 
 La presente appendice si applica in conformità all’articolo 2 paragrafo 1 del
-regolamento (CE) n. 1222/2009359 per gli pneumatici di classe C1, C2 e C3.
+regolamento (CE) n. 1222/2009368 per gli pneumatici di classe C1, C2 e C3.
 
 1.2
 
@@ -10867,7 +10994,7 @@ Non si applica agli pneumatici di cui all’articolo 2 paragrafo 2 del regolamen
 
 Si applicano le definizioni di cui all’articolo 3 numero 2 del regolamento
 (CE) n. 1222/2009 e di cui all’articolo 8 del regolamento (CE)
-n. 661/2009360.
+n. 661/2009369.
 
 2
 
@@ -10877,7 +11004,7 @@ Indicazioni ed etichettatura
 
 Chi commercializza o cede pneumatici di classe C1 o C2 deve provvedere
 affinché siano contrassegnati con un’etichetta indicante la categoria di appartenenza rispetto al consumo di carburante, la categoria e il valore misurato del rumore esterno di rotolamento, nonché la categoria di appartenenza rispetto all’aderenza sul bagnato di cui all’allegato I del regolamento (CE)
-n. 1222/2009361.
+n. 1222/2009370.
 
 2.2
 
@@ -10896,23 +11023,23 @@ su un’automobile nuova conformemente al numero 1.1, è tenuto a indicare
 all’acquirente per i diversi pneumatici la categoria relativa al consumo di
 carburante e le altre caratteristiche degli pneumatici di cui all’allegato I del
 
-358
+367
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-359 Regolamento (CE) n. 1222/2009 del Parlamento europeo e del Consiglio, del 25 novembre 2009,sull’etichettatura dei pneumatici in relazione al consumo di carburante e ad altri
+368 Regolamento (CE) n. 1222/2009 del Parlamento europeo e del Consiglio, del 25 novembre 2009,sull’etichettatura dei pneumatici in relazione al consumo di carburante e ad altri
 parametri fondamentali, GU L 342 del 22.12.2009, pag. 46; modificato da ultimo dal regolamento (UE) n. 1235/2011, GU L 317 del 30.11.2011, pag. 17.
-360 Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio
+369 Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio
 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei
 loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del
 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) n. 523/2012 della Commissione del 20 giugno 2012, GU L 160 del 21.6.2012, pag. 8.
-361 Vedi nota al n. 1.1.
+370 Vedi nota al n. 1.1.
 
-179
+180
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 regolamento (CE) n. 1222/2009. Questi dati devono figurare almeno nel materiale tecnico promozionale.
 2.5
@@ -10938,8 +11065,8 @@ n. 1222/2009.
 Procedura d’omologazione energetica
 
 La categoria relativa al consumo di carburante e le altre caratteristiche degli pneumatici di cui al numero 1.1 sono determinate in base alla procedura di prova di cui
-all’allegato I del regolamento (CE) n. 1222/2009362 e al regolamento UNECE
-n. 117363.
+all’allegato I del regolamento (CE) n. 1222/2009371 e al regolamento UNECE
+n. 117372.
 
 4
 
@@ -10949,21 +11076,21 @@ Gli pneumatici che non soddisfano le esigenze della presente appendice possono
 essere commercializzati al massimo fino al 31 dicembre 2014 e ceduti non oltre il
 31 luglio 2017.
 
-362
-363
-
-180
+371
+372
 
 Vedi nota al n. 1.1.
 Regolamento UNECE n. 117 del 6 aprile 2005 sulle condizioni unitarie per
 l’omologazione degli pneumatici per quanto concerne le emissioni sonore prodotte dal rotolamento e/o l’aderenza sul bagnato e/o la resistenza al rotolamento; modificato recentemente dalla serie di modifiche 02 supplemento 4, in vigore dal 13.2.2014 (Add.116
 Rev.3).
 
+181
+
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 3.11364
+Appendice 3.11373
 (art. 7 cpv. 1 e 2 e 11 cpv. 1)
 
 Indicazione del consumo di energia e di altre caratteristiche
@@ -10981,7 +11108,7 @@ Indicazioni ed etichettatura
 
 2.1
 
-L’indicazione del consumo di energia e di altre caratteristiche degli apparecchi, fatta eccezione per il contrassegno UE, deve essere conforme agli allegati I–VII e VIII tabella 6 del regolamento delegato (UE) n. 65/2014365. Gli
+L’indicazione del consumo di energia e di altre caratteristiche degli apparecchi, fatta eccezione per il contrassegno UE, deve essere conforme agli allegati I–VII e VIII tabella 6 del regolamento delegato (UE) n. 65/2014374. Gli
 eventuali contrassegni UE già apposti in conformità alle norme UE possono
 essere mantenuti.
 
@@ -11014,18 +11141,18 @@ Dal 1° gennaio 2016 possono essere commercializzati solo apparecchi con le
 etichette 2, 3 e 4 conformemente all’allegato I numero 2.a) tabella 2 del regolamento delegato (UE) n. 65/2014, apparecchi con l’etichetta 1 possono
 essere ceduti non oltre il 31 dicembre 2017.
 
-364
+373
 
 Introdotta dal n. II cpv. 2 dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2193).
-365 Regolamento delegato (UE) n. 65/2014 della Commissione, del 1° ottobre 2013, che
+374 Regolamento delegato (UE) n. 65/2014 della Commissione, del 1° ottobre 2013, che
 integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica dei forni e delle cappe da cucina per uso domestico, versione della GU L 29 del 31.1.2014, pag. 1.
 
-181
+182
+
+Energia. O
 
 730.01
-
-Energia in generale
 
 4.3
 
@@ -11039,13 +11166,13 @@ Dal 1° gennaio 2020 possono essere commercializzati solo apparecchi con
 l’etichetta 4 conformemente all’allegato I numero 2.a) tabella 2 del regolamento delegato (UE) n. 65/2014, apparecchi con l’etichetta 3 possono essere
 ceduti non oltre il al 31 dicembre 2021.
 
-182
+183
 
 730.01
 
-Energia. O
+Energia in generale
 
-Appendice 4366
+Appendice 4375
 (art. 1c)
 
 Esigenze in materia di etichettatura dell’elettricità
@@ -11092,7 +11219,9 @@ a
 b
 c
 
-366
+375
+
+184
 
 biomassa solida e liquida e biogas
 secondo l’articolo 7a della legge (rimunerazione per l’immissione di energia a
@@ -11103,11 +11232,9 @@ Introdotta dal n. II 2 dell’O del 10 nov. 2004 (RU 2004 4709). Nuovo testo giu
 n. 2 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico (RU 2008 1223).
 Aggiornata dal n. II dell’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011 4067).
 
-183
+Energia. O
 
 730.01
-
-Energia in generale
 
 1.4
 
@@ -11118,7 +11245,7 @@ zero.
 
 La base per l’attribuzione a una categoria è costituita dalla relativa prova, in
 particolare dalla garanzia di origine di cui all’articolo 1d, dalla garanzia di
-origine riconosciuta a livello internazionale come quella di cui all’articolo 15 della direttiva 2009/28/CE367, dal certificato, dallo stato del contatore dell’impianto di produzione o dal contratto. La prova deve poter essere
+origine riconosciuta a livello internazionale come quella di cui all’articolo 15 della direttiva 2009/28/CE376, dal certificato, dallo stato del contatore dell’impianto di produzione o dal contratto. La prova deve poter essere
 presentata nei controlli successivi.
 Tutte le prove disponibili devono essere registrate nella contabilità
 dell’elettricità, ma devono anche essere utilizzate per adempiere l’obbligo di
@@ -11161,16 +11288,16 @@ esteri.
 L’UFE elabora, in collaborazione con le aziende del settore dell’elettricità,
 un supporto d’esecuzione per la contabilità dell’elettricità.
 
-367
-
-184
+376
 
 Direttiva 2009/28/CE del Parlamento europeo e del Consiglio del 23 apr. 2009 sulla
 promozione dell’uso dell’energia da fonti rinnovabili, recante modifica e successiva abrogazione delle direttive 2001/77/CE e 2003/30/CE, GU L 140 del 5.6.2009, p. 16.
 
-Energia. O
+185
 
 730.01
+
+Energia in generale
 
 2
 
@@ -11204,11 +11331,11 @@ cm.
 Se nella tabella il mix del prodotto viene indicato secondo l’articolo 1a
 capoverso 2 (esempio: figura 2), occorre indicare anche la fonte della pubblicazione comune ai sensi dell’articolo 1a capoverso 4.
 
-185
+186
 
 730.01
 
-Energia in generale
+Energia. O
 
 Esempio di tabella per l’etichettatura dell’elettricità in base alle esigenze minime:
 Figura 1
@@ -11270,19 +11397,19 @@ Vettori energetici non omologabili
 Totale
 a
 
-186
-
 100,0 %
+
+72,0 %
 
 Elettricità che beneficia di misure di promozione: 45 % forza idrica,
 7 % energia solare, 20 % energia eolica, 25 % biomassa e scorie da
 biomassa, 3 % geotermia
 
-72,0 %
+187
 
 730.01
 
-Energia. O
+Energia in generale
 
 Esempio di tabella per l’etichettatura dell’elettricità secondo le esigenze
 minime per l’indicazione del mix del prodotto:
@@ -11355,35 +11482,35 @@ Vettori energetici non omologabili
 Totale
 a
 
-100,0 %
+188
 
-98,0 %
+100,0 %
 
 Elettricità che beneficia di misure di promozione: 45 % forza idrica,
 7 % energia solare, 20 % energia eolica, 25 % biomassa e scorie da
 biomassa, 3 % geotermia
 
-187
+98,0 %
+
+Energia. O
+
+730.01
+Appendice 5377
+
+...
+
+377
+
+Introdotta dal n. II cpv. 2 dell’O del 7 mar. 2014 (RU 2014 611). Abrogata dal n. II cpv. 3
+dell’O del 13 mag. 2015, con effetto dal 1° giu. 2015 (RU 2015 1415).
+
+189
 
 730.01
 
 Energia in generale
 
-Appendice 5368
-...
-
-368
-
-188
-
-Introdotta dal n. II cpv. 2 dell’O del 7 mar. 2014 (RU 2014 611). Abrogata dal n. II cpv. 3
-dell’O del 13 mag. 2015, con effetto dal 1° giu. 2015 (RU 2015 1415).
-
-730.01
-
-Energia. O
-
-Appendice 5.1369
+Appendice 5.1378
 (art. 3osexies cpv. 1)
 
 Calcolo dell’ammontare del rimborso in caso di rimborso
@@ -11408,20 +11535,20 @@ P:
 
 S:
 
-369
+378
+
+190
 
 supplemento versato nell’anno contabile in questione
 
 Introdotta dal n. II cpv. 2 dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1415).
 
-189
-
 730.01
 
-Energia in generale
+Energia. O
 
-Appendice 5.2370
+Appendice 5.2379
 (art. 3osepties cpv. 2)
 
 Calcolo degli importi in caso di versamento mensile
@@ -11441,9 +11568,15 @@ rimborso parziale conformemente all’articolo 15bbis capoverso 1 secondo period
 della legge è determinante l’aliquota percentuale di rimborso conformemente
 all’appendice 5.1.
 
-370
-
-190
+379
 
 Introdotta dal n. II cpv. 2 dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015
 (RU 2015 1415).
+
+191
+
+730.01
+
+192
+
+Energia in generale
