@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.12"
 title: "Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls"
 lang: "de"
-version: "2013-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.12/versions/1442/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.12/versions/1549/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3041"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls
 
-Vom 27.06.2000 (Stand 01.04.2013)
+Vom 27.06.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -63,6 +63,8 @@ beschliesst:
 - b. bei einer Vertragsdauer von mehr als 1 und bis zu 3 Monaten: Lohn für 1 Woche (entsprechend 7 Kalendertagen);
 - c. bei einer Vertragsdauer von mehr als 3 und bis zu 14 Monaten: für 3 Monate der volle und für weitere 3 Monate der halbe Lohn;
 - d. bei einer Vertragsdauer von mehr als 14 Monaten: Lohnzahlung gemäss § 3.
+
+<sup>1<sup>bis</sup></sup> Bei lückenlos aufeinanderfolgenden befristeten Verträgen im Geltungsbereich des kantonalen Personalrechts bemisst sich der Anspruch auf Lohnzahlung nach der kumulierten Gesamtdauer der aufeinanderfolgenden befristeten Verträge. \*
 
 <sup>2</sup> Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt den Grundsätzen von Absatz 1.
 
@@ -127,6 +129,8 @@ beschliesst:
 
 <sup>1</sup> Dauert die Arbeitsunfähigkeit länger als 5 Kalendertage, ist ein Arztzeugnis beizubringen, woraus die mutmassliche Dauer der Absenz und der Grad der Arbeitsunfähigkeit hervorgeht.
 
+<sup>1<sup>bis</sup></sup> Bei wiederholten Kurzabsenzen kann ein Arztzeugnis in begründeten Fällen bereits früher verlangt werden. \*
+
 <sup>2</sup> Die Kosten des Arztzeugnisses trägt die Mitarbeiterin oder der Mitarbeiter.
 
 <sup>3</sup> Das Arztzeugnis ist der Anstellungsbehörde einzureichen. Es wird im Personaldossier abgelegt.
@@ -171,6 +175,10 @@ beschliesst:
 
 <sup>1</sup> Im Falle von bei Inkrafttreten dieser Verordnung vorbestehender Arbeitsunfähigkeit infolge Krankheit oder Unfalls wird die Lohnfortzahlungsdauer gemäss § 3 und § 4 ab Beginn der Arbeitsunfähigkeit berechnet.
 
+###### § 19a \* Übergangsbestimmung zu § 4 Absatz 1<sup>bis</sup>
+
+<sup>1</sup> Die Lohnfortzahlungsdauer gemäss § 4 Absatz 1<sup>bis</sup> kommt nicht zur Anwendung, wenn die Arbeitsunfähigkeit infolge Krankheit oder Unfall vor Inkrafttreten dieser Bestimmung eingetreten ist.
+
 ###### § 20 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch diese Verordnung werden aufgehoben:
@@ -195,6 +203,9 @@ GS 33.1289
 | 29.10.2002 | 01.12.2002 | § 3 Abs. 3 | geändert | GS 34.679 |
 | 07.07.2009 | 01.08.2009 | § 3a | eingefügt | GS 36.1164 |
 | 23.04.2013 | 01.04.2013 | § 5a | totalrevidiert | GS 38.114 |
+| 28.06.2016 | 01.01.2016 | § 4 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.025 |
+| 28.06.2016 | 01.01.2016 | § 13 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.025 |
+| 28.06.2016 | 01.01.2016 | § 19a | eingefügt | GS 2016.025 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -206,7 +217,10 @@ GS 33.1289
 | § 3 Abs. 1 | 29.10.2002 | 01.12.2002 | geändert | GS 34.679 |
 | § 3 Abs. 3 | 29.10.2002 | 01.12.2002 | geändert | GS 34.679 |
 | § 3a | 07.07.2009 | 01.08.2009 | eingefügt | GS 36.1164 |
+| § 4 Abs. 1<sup>bis</sup> | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 | § 5a | 23.04.2013 | 01.04.2013 | totalrevidiert | GS 38.114 |
+| § 13 Abs. 1<sup>bis</sup> | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
+| § 19a | 28.06.2016 | 01.01.2016 | eingefügt | GS 2016.025 |
 
 [^1]: SGS 150, GS 32.1008
 [^2]: SR 832.20
