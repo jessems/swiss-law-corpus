@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.120"
 title: "Ausführungsbestimmungen zum Meliorationsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/40236/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245092/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7797"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha da meglieraziun dal
 chantun Grischun
-dals 25-11-2003 (versiun dals 01-11-2009)
+dals 25-11-2003 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 43 da l'ordinaziun executiva tar la lescha da meglieraziun dals
 19 da november 19801)
@@ -38,9 +38,12 @@ cumpetent per l'execuziun e per las garanzias da las contribuziuns per las singu
 etappas da meglieraziuns, e quai independentamain da l'import da las contribuziuns.
 2
 El collia cundiziuns e pretensiuns a las garanzias da contribuziun.
+Art. 3 *
 
 1)
 2)
+
+…
 
 DG 915.110
 CS 913.1, art. 11
@@ -50,27 +53,6 @@ CS 913.1, art. 11
 1
 
 915.120
-Art. 3
-Contribuziun da las vischnancas
-1
-Las vischnancas ston sa participar per mesiras communablas cumplessivas 1) a la
-contribuziun chantunala, e quai correspundentamain a lur forza finanziala sco
-suonda:
-a)
-gruppa 1 (fitg ferma da finanzas): 20 %
-b)
-gruppa 2 (ferma da finanzas): 13 %
-c)
-gruppa 3 (mez ferma da finanzas): 6 %
-d)
-gruppas 4 – 5 (deblas da finanzas e cun dretg da gulivaziun): 0 %
-2
-La procentuala da la participaziun chantunala e communala che vegn fixada per
-etappa vala definitivamain per questa etappa.
-3
-Sche la confederaziun reducescha las contribuziuns sin fundament da la forza
-finanziala d'ina vischnanca, po la regenza desister totalmain u parzialmain d'ina
-participaziun da la vischnanca.
 Art. 3a *
 Termin anticipà per cumenzar cun las lavurs da construcziun
 1
@@ -82,7 +64,7 @@ po vegnir permess in termin anticipà per cumenzar cun las lavurs da construcziu
 Quai decida l'instanza ch'è cumpetenta per garantir la contribuziun.
 
 1.2. PAJAMENTS DA CONTRIBUZIUNS A MESIRAS DA
-MANASCHIS SINGULS2)
+MANASCHIS SINGULS3)
 Art. 4
 Cumpetenza
 1
@@ -94,26 +76,12 @@ El è cumpetent per l'execuziun e per las garanzias da contribuziun per edifizis
 agriculs e per edifizis agriculs da construcziun auta, e quai independentamain da
 l'import da las contribuziuns, sch'i vegnan concedidas mo las contribuziuns
 chantunalas premissas tenor l'artitgel 20 da l'ordinaziun davart las meglieraziuns da
-structura3).
+structura4).
 3
 Davart in eventual import libramain disponibel fin al stgalim suprem previs per la
-concessiun da contribuziuns dal chantun 4) da 30 pertschient po il departament
-disponer mo en il rom da las DEtLFC5).
-1)
-2)
-3)
-4)
-5)
+concessiun da contribuziuns dal chantun 5) da 30 pertschient po il departament
+disponer mo en il rom da las DEtLFC6).
 
-2
-
-CS 913.1, art. 11
-CS 913.1, art. 2
-CS 913.1
-DG 915.100, art. 49
-DG 710.110
-
-915.120
 2. Fond da meglieraziun
 Art. 5
 Ovras simplas
@@ -134,6 +102,19 @@ mesiras per levgiar la cultivaziun;
 f)
 procuraziun da la basa e retschertgas en connex cun meglieraziuns da
 structura.
+3)
+4)
+5)
+6)
+
+2
+
+CS 913.1, art. 2
+CS 913.1
+DG 915.100, art. 49
+DG 710.110
+
+915.120
 Art. 6
 Persunas cun dretg da contribuziuns
 1
@@ -166,9 +147,6 @@ Pajament
 Contribuziuns garantidas vegnan pajadas suenter la finiziun da las lavurs. Tar
 lavurs a lung termin pon vegnir fatgs pajaments parzials.
 
-3
-
-915.120
 3. Ulteriuras disposiziuns *
 Art. 10a *
 Indrizs dal traffic betg motorisà
@@ -183,7 +161,7 @@ Entrada en vigur
 1
 Questas disposiziuns executivas entran en vigur il 1. da schaner 2004.
 
-4
+3
 
 915.120
 
@@ -195,6 +173,9 @@ Conclus
 27-10-2009
 27-10-2009
 27-10-2009
+30-06-2015
+
+4
 
 Entrada en vigur
 01-01-2004
@@ -203,6 +184,7 @@ Entrada en vigur
 01-11-2009
 01-11-2009
 01-11-2009
+01-01-2016
 
 Element
 relasch
@@ -211,6 +193,7 @@ Art. 3a
 Titel 3.
 Art. 10a
 Titel 4.
+Art. 3
 
 Modificaziun
 emprima versiun
@@ -219,28 +202,27 @@ integraziun
 integraziun
 integraziun
 midada
+aboliziun
 
 Publicaziun en la CUL
 2006, 4303
--
-
-5
+2015-021
 
 915.120
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3
 Art. 3a
 Art. 9 al. 1
 Titel 3.
 Art. 10a
 Titel 4.
 
-6
-
 Conclus
 25-11-2003
+30-06-2015
 27-10-2009
 24-10-2006
 27-10-2009
@@ -249,6 +231,7 @@ Conclus
 
 Entrada en vigur
 01-01-2004
+01-01-2016
 01-11-2009
 01-01-2007
 01-11-2009
@@ -257,6 +240,7 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+aboliziun
 integraziun
 midada
 integraziun
@@ -264,5 +248,8 @@ integraziun
 midada
 
 Publicaziun en la CUL
+2015-021
 2006, 4303
 -
+
+5
