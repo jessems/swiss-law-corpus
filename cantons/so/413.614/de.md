@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.614"
 title: "Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/80850/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/80851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16368"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Verordnung über die Gemeindebeiträge
 an die Kosten der progymnasialen und
 gymnasialen Ausbildung während der
 obligatorischen Schulzeit
-Vom 6. Juni 2006 (Stand 1. August 2011)
+Vom 6. Juni 2006 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 23 des Mittelschulgesetzes vom 29. Juni 2005 1) sowie auf
-§ 34 des Volksschulgesetzes vom 14. September 1969 2)
+§ 34 des Volksschulgesetzes vom 14. September 19692)
 beschliesst:
 
 1. Vollzug der Kostenbeteiligung der
@@ -27,32 +27,35 @@ Gemeinden
 Zweck
 1
 Diese Verordnung regelt die Beteiligung (Besoldungs- und Betriebskostenanteil) der Wohnsitzgemeinden an den staatlichen Kosten für den in
-die obligatorische Schulzeit fallenden progymnasialen und gymnasialen
-Unterricht.
+die obligatorische Schulzeit fallenden gymnasialen Unterricht.*
 § 2
 Geltungsbereich
 1
-Gemeindebeiträge sind an die Kosten für den progymnasialen und gymnasialen Unterricht während der obligatorischen Schulzeit an folgenden
-Schulen zu leisten:
+Gemeindebeiträge sind an die Kosten für den gymnasialen Unterricht
+während der obligatorischen Schulzeit an folgenden Schulen zu leisten:*
 a)*
-für das 7. bis 9. Schuljahr an den Kantonsschulen Olten und Solothurn;
-b)
-für das 6. bis 9. Schuljahr an ausserkantonalen Mittelschulen.
+für das 11. Schuljahr an den Kantonsschulen Olten und Solothurn;
+b)* …
+2
+Bei der Verrechnung durch innerkantonale Schulträger gilt das Nettoprinzip.*
 § 3
-Bruttobeitrag der einzelnen Gemeinden
+Nettobeitrag der einzelnen Gemeinden*
 1
-Der Bruttobeitrag der einzelnen Gemeinde errechnet sich nach der Formel: Massgebende Schülerzahl der Gemeinde multipliziert mit dem Schulgeldansatz.
+Der Nettobeitrag der einzelnen Gemeinde errechnet sich nach der Formel: Massgebende Schülerzahl der Gemeinde multipliziert mit dem Schulgeldansatz multipliziert mit dem gemäss § 47 bis des Volksschulgesetzes vom
+30. November 20143) festgelegten Beitragsprozentsatz.*
 § 4
 Massgebende Schülerzahl der Gemeinde
 1
-Massgebend ist die Gesamtzahl der Schüler und Schülerinnen pro Wohnsitzgemeinde, die am ersten, im Regionalen Schulabkommen der Nordwestschweizerischen Erziehungsdirektorenkonferenz festgelegten Stichtag3) eines Schuljahrs den Unterricht nach § 2 besuchen.
+Stichdaten für die Ermittlung der Schüler und Schülerinnen, welche den
+Unterricht nach § 2 besuchen, sind der 15. November und der 15. Mai.*
+
 1)
 2)
 3)
 
 BGS 414.11.
 BGS 413.111.
-Art. 11 RSA 2000: Stichdaten sind der 15. November und der 15 Mai.
+BGS 413.111.
 
 GS 101, 84
 
@@ -63,21 +66,18 @@ GS 101, 84
 Schulgeld
 1
 Das Schulgeld pro Schüler oder Schülerin entspricht dem Schulgeldansatz
-für den gymnasialen Unterricht innerhalb der Schulpflicht gemäss Regionalem Schulabkommen der Nordwestschweizerischen Erziehungsdirektorenkonferenz.
+für den gymnasialen Unterricht innerhalb der Schulpflicht gemäss Regionalem Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007 1).*
 § 6
 Staatsbeitrag
 1
-Vom Bruttobeitrag der Gemeinde ist der Staatsbeitrag in Abzug zu bringen. Die Berechnung des Anteils des Staates richtet sich ausgehend vom
-Bruttobeitrag der Gemeinde gemäss § 3 analog § 6 des Gesetzes über die
-Besoldungen der Lehrkräfte an der Volksschule vom 8. Dezember 1963 1) sowie dem Verteilschlüssel für die Klassifikation der Einwohnergemeinden
-zur Berechnung des staatlichen Anteils an den Lehrerbesoldungskosten
-vom 21. September 19882). Massgebend ist die zu Beginn des Kalenderjahres geltende Klassifikation.
+Der Kanton trägt den gemäss § 47 bis des Volksschulgesetzes vom 14. September 19692) festgelegten Kostenanteil des Schulgeldes.*
 § 7
 Berechnungsperiode und Verrechnung
 1
-Die Berechnung der Bruttogemeindebeiträge erfolgt pro Kalenderjahr.
+Die Berechnung der Nettobeiträge erfolgt pro Kalenderjahr.*
 2
-Die nach Abzug des Staatsbeitrages nach § 6 verbleibenden Gemeindebeiträge werden mit den Kantonsbeiträgen an die Besoldungen der Lehrkräfte an der Volksschule gemäss Gesetz über die Besoldungen der Lehrkräfte an der Volksschule3) im vierten Quartal des entsprechenden Kalenderjahres verrechnet. Kanton und Gemeinden berücksichtigen die Abrechnung in der Rechnung des aktuellen Kalenderjahres.
+Die Abrechnung erfolgt für das laufende Kalenderjahr im vierten Quartal
+basierend auf dem abgeschlossenen Schuljahr.*
 
 2. Übergangs- und Schlussbestimmungen
 § 8
@@ -96,48 +96,174 @@ Publiziert im Amtsblatt vom 7. Januar 2011.
 
 1)
 2)
-3)
 
 2
 
-BGS 126.515.851.1.
-BGS 126.515.855.11.
-BGS 126.515.851.1.
+BGS 411.241.
+BGS 413.111.
 
 413.614
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 31.08.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.08.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 2 Abs. 1, a)
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§ 2 Abs. 2
+§3
+
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 GS Fundstelle
 GS 105, 177
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
 
 3
 
 413.614
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 1 Abs. 1
+§ 2 Abs. 1
 § 2 Abs. 1, a)
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, b)
+§ 2 Abs. 2
+§3
+
+Beschluss
+16.12.2014
+16.12.2014
+31.08.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.08.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 7 Abs. 1
+§ 7 Abs. 2
+
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 4
 
-Beschluss
-31.08.2010
-
-Inkrafttreten
-01.08.2011
-
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 GS Fundstelle
+GS 2014, 70
+GS 2014, 70
 GS 105, 177
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
