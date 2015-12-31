@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "720.31"
 title: "Verordnung über die Strassenbeiträge"
 lang: "de"
-version: "2014-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/720.31/versions/769/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/720.31/versions/1764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13221"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Strassenbeiträge
 
 (Strassenbeitragsverordnung)
 
-vom 29.06.2007 (Stand 01.01.2014)
+vom 29.06.2007 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat entscheidet nach Anhören der betroffenen Einwohnergemeinden über das neue Strassenverzeichnis sowie über die Klassierung und Gewichtung der Strassen.
 
-<sup>2</sup> Das Hoch- und Tiefbauamt führt das Verzeichnis der Gemeindestrassen. Das Amt für Wald und Raumentwicklung führt das Verzeichnis der beitragsberechtigten Strassen der übrigen öffentlich-rechtlichen Körperschaften.
+<sup>2</sup> Das Tiefbauamt[^5] führt das Verzeichnis der Gemeindestrassen. Das Amt für Wald und Landschaft führt das Verzeichnis der beitragsberechtigten Strassen der übrigen öffentlich-rechtlichen Körperschaften.
 
-<sup>3</sup> Die Einwohnergemeinden melden dem Hoch- und Tiefbauamt, die übrigen öffentlich-rechtlichen Körperschaften dem Amt für Wald und Raumentwicklung, bis zum 31. Januar:
+<sup>3</sup> Die Einwohnergemeinden melden dem Tiefbauamt, die übrigen öffentlich-rechtlichen Körperschaften dem Amt für Wald und Landschaft, bis zum 31. Januar:
 
 - a. neue Strassen mit Klassierungsvorschlag;
 - b. Änderungen der Eigentums- und Unterhaltsverhältnisse;
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>5</sup> Für die Bemessung der Beiträge und Anteile im laufenden Jahr sind die am 1. Januar bestehenden Eigentums-, Unterhalts- und Signalisationsverhältnisse massgebend.
 
-<sup>6</sup> Das Hoch- und Tiefbauamt verteilt aufgrund beider Verzeichnisse die zur Verfügung stehenden Mittel und bedient die Gemeinden mit den nachgeführten Verzeichnissen.
+<sup>6</sup> Das Tiefbauamt verteilt aufgrund beider Verzeichnisse die zur Verfügung stehenden Mittel und bedient die Gemeinden mit den nachgeführten Verzeichnissen.
 
 ###### Art. 4 Strassenklassierung und Gewichtung
 
@@ -84,7 +84,7 @@ beschliesst:
 
 ###### Art. 7 Mittel
 
-<sup>1</sup> Verteilt werden die Mittel aus den Mineralölsteuererträgen gemäss Art. 3 der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile[^5].
+<sup>1</sup> Verteilt werden die Mittel aus den Mineralölsteuererträgen gemäss Art. 3 der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile[^6].
 
 <sup>2</sup> Mittel, die der Bund mit den Mineralölsteueranteilen ausschüttet, die aber nicht aus den Mineralölsteuererträgen stammen oder die er als Kompensationszahlungen für andere entfallende Bundesleistungen bezeichnet, werden vor der Verteilung an die Gemeinden in Abzug gebracht.
 
@@ -108,15 +108,11 @@ beschliesst:
 
 ###### Art. 10 Befristung der Geltungsdauer
 
-<sup>1</sup> Sollten an der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile[^6] Änderungen vorgenommen werden, die eine sinngemässe Verteilung der Mittel gemäss der vorliegenden Verordnung über die Strassenbeiträge verunmöglichen, so tritt diese ausser Kraft.
+<sup>1</sup> Sollten an der Verordnung über die Verteilung der nicht werkgebundenen Mineralölsteueranteile[^7] Änderungen vorgenommen werden, die eine sinngemässe Verteilung der Mittel gemäss der vorliegenden Verordnung über die Strassenbeiträge verunmöglichen, so tritt diese ausser Kraft.
 
 <sup>2</sup> Der Regierungsrat bestimmt nach Anhören der Gemeinden den Zeitpunkt des Ausserkrafttretens.
 
-###### Art. 10a \* Kompensation des rückläufigen Kantonsanteils an der Mineralölsteuer
-
-<sup>1</sup> Zur Kompensation des rückläufigen Kantonsanteils an den nicht werkgebundenen Beiträgen aus dem Ertrag der Mineralölsteuer[^7] wird ab 1. Januar 2014 zusätzlich ein jährlicher Kantonsbeitrag von 1 Million Franken zur Verteilung an die beitragsberechtigten Körperschaften zur Verfügung gestellt.
-
-<sup>2</sup> Die Kompensationsleistung wird erbracht bis der Beschluss über das Ergänzungsnetz des Sachplanes Verkehr des Bundes rechtskräftig ist und die damit verbundene Vergrösserung des Hauptstrassennetzes im Kanton Obwalden mit der Aufklassierung der Panoramastrasse (Giswil – Sörenberg) umgesetzt ist, so dass sich die Kompensation in Folge der erwarteten Aufstockung des Mineralölsteueranteils durch das geänderte Verteilkriterium der Hauptstrassenlänge erübrigt.
+###### Art. 10a \* …
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
@@ -132,7 +128,8 @@ Ursprüngliche Fundstelle: OGS 2007, 38, 50 und 83
 
 geändert durch:
 
-- Nachtrag vom 28. Juni 2013 in Kraft seit 1. Januar 2014 (OGS 2013, 33), Botschaft und Entwurf des Regierungsrats vom 6. Mai 2013, Sitzung des Kantonsrats vom 28. Juni 2013 (23.13.02)
+- Nachtrag vom 28. Juni 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 33), Botschaft und Entwurf des Regierungsrats vom 6. Mai 2013, Sitzung des Kantonsrats vom 28. Juni 2013 (23.13.02),
+- Nachtrag vom 2. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 65), Botschaft und Entwurf des Regierungsrats vom 13. Oktober 2015, Sitzung des Kantonsrats vom 2. Dezember 2015 (23.15.06)
 
 OGS 2007, 38
 
@@ -142,6 +139,7 @@ OGS 2007, 38
 |---|---|---|---|---|
 | 29.06.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 38 |
 | 28.06.2013 | 01.01.2014 | Art. 10a | eingefügt | OGS 2013, 33 |
+| 02.12.2015 | 01.01.2016 | Art. 10a | aufgehoben | OGS 2015, 65 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -149,13 +147,14 @@ OGS 2007, 38
 |---|---|---|---|---|
 | Erlass | 29.06.2007 | 01.01.2008 | Erstfassung | OGS 2007, 38 |
 | Art. 10a | 28.06.2013 | 01.01.2014 | eingefügt | OGS 2013, 33 |
+| Art. 10a | 02.12.2015 | 01.01.2016 | aufgehoben | OGS 2015, 65 |
 
 [^1]: GDB 720.3
 [^2]: GDB 771.1
 [^3]: GDB 771.1
 [^4]: GDB 720.3
-[^5]: SR 725.116.25
-[^6]: SR 725.116.25
-[^7]: SR 725.116.2
+[^5]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Januar 2023 angepasst (OGS 2022, 25). Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^6]: Neu: Art. 26 bis 30 Verordnung über die Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr (MinVV; SR 725.116.21)
+[^7]: Neu: Verordnung über die Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr (MinVV;SR 725.116.21)
 [^8]: OGS 1997, 10, OGS 2002, 56
 [^9]: Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 83)
