@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.21"
 title: "Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/855.21-075.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/855.21-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,7 +39,7 @@ Als Wohnheime und andere betreute kollektive Wohnformen im Sinne von Art. 3 Abs.
 - a. Einrichtungen, die intern oder an dezentral ausgelagerten Arbeitsplätzen mehr als fünf in der Mehrzahl invalide Menschen beschäftigen und betreuen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können,
 - b. Betriebe, die mit dem Ziel der Integration auch Arbeitsplätze für invalide Menschen anbieten.
 
-<sup>2</sup> Mit den Beschäftigten werden Einzelarbeitsverträge nach dem Schweizerischem Obligationenrecht abgeschlossen. Die Beschäftigten arbeiten nach geregelten Arbeitszeiten und werden gemäss ihrer Leistung entlöhnt.
+<sup>2</sup> Mit den Beschäftigten werden Einzelarbeitsverträge nach dem Schweizerischen Obligationenrecht abgeschlossen. Die Beschäftigten arbeiten nach geregelten Arbeitszeiten und werden gemäss ihrer Leistung entlöhnt.
 
 ###### § 4 c. Tagesstätten
 
@@ -87,6 +87,16 @@ Mit der Erteilung der Betriebsbewilligung spricht das Kantonale Sozialamt die An
 
 Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtungen abgeschlossenen Leistungsvereinbarungen Vorgaben über die Qualität und Wirtschaftlichkeit der Leistungen und über die Anzahl der zur Verfügung zu stellenden Plätze der Einrichtung.
 
+###### § 11a[^6] Leistungsabgeltung (§ 14 IEG)
+
+<sup>1</sup> Die Abgeltung an die Einrichtungen erfolgt durch Pauschalen. Diese bemessen sich nach
+
+- a. dem individuellen Betreuungsbedarf (IBB) der betreuten Personen,
+- b. dem Grad der Hilflosigkeit dieser Personen gemäss Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^5],
+- c. dem Betreuungsaufwand in vergleichbaren Einrichtungen.
+
+<sup>2</sup> Wurden einer Einrichtung Subventionen an Bauvorhaben gemäss § 15 IEG gewährt, wird die Abgeltung nach Massgabe der eingesparten Abschreibungs- und Kapitalkosten gekürzt.
+
 ###### § 12 Bauvorhaben und Anschaffungen (§ 15 IEG) – a. Genehmigung
 
 <sup>1</sup> Als genehmigungspflichtige Bauvorhaben und Anschaffungen im Sinne von § 15 Abs. 1 IEG gelten Neubauten, Umbauten, Erweiterungsbauten, Instandsetzungen und Anschaffungen, deren Kosten mindestens Fr. 50 000 betragen. Bei Investitionsprojekten unter Fr. 50 000 sind die entsprechenden Richtlinien des Kantonalen Sozialamtes zu beachten.
@@ -99,7 +109,7 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 - b. die Finanzierung des Bauvorhabens oder der Anschaffung sichergestellt ist,
 - c. bei Bauvorhaben der Bau und die Räumlichkeiten den Bedürfnissen der invaliden Menschen entsprechen und einer zweckmässigen und wirtschaftlichen Betriebsführung dienen.
 
-###### § 13[^6] b. Subventionen
+###### § 13[^7] b. Subventionen
 
 <sup>1</sup> Mit der Genehmigung des Bauvorhabens oder der Anschaffung werden die anrechenbaren Ausgaben und die Beitragshöhe durch das Kantonale Sozialamt festgelegt.
 
@@ -144,9 +154,9 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 
 <sup>3</sup> Das Kantonale Sozialamt schliesst mit den Organisationen Leistungsvereinbarungen gemäss § 14 IEG ab.
 
-# E. Transport mobilitätsbehinderter Personen[^7]
+# E. Transport mobilitätsbehinderter Personen[^8]
 
-###### § 16a[^7] Dachorganisation
+###### § 16a[^8] Dachorganisation
 
 <sup>1</sup> Die Umsetzung des Anspruchs auf ergänzende individuelle Transportdienstleistungen für mobilitätsbehinderte Personen wird der Zürcher Stiftung für Behindertentransporte (ProMobil) übertragen.
 
@@ -157,11 +167,11 @@ Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten die mit den Einrichtunge
 - c. die Höhe des Selbstbehalts und den Grenzbetrag pro Fahrt gemäss § 16 d lit. b und c,
 - d. den Kostenanteil an ProMobil gemäss § 22 b Abs. 4 IEG.
 
-###### § 16b[^7] Nachweis der Mobilitätsbehinderung
+###### § 16b[^8] Nachweis der Mobilitätsbehinderung
 
 Das Kantonale Sozialamt regelt das Verfahren zum Nachweis der Mobilitätsbehinderung.
 
-###### § 16c[^7] Einkommens- und Vermögensgrenzen
+###### § 16c[^8] Einkommens- und Vermögensgrenzen
 
 <sup>1</sup> Die Beurteilung der finanziellen Verhältnisse einer mobilitätsbehinderten Person richtet sich nach dem steuerbaren Einkommen
 
@@ -185,7 +195,7 @@ Das Kantonale Sozialamt regelt das Verfahren zum Nachweis der Mobilitätsbehinde
 
 <sup>5</sup> Personen, die bereits vor Erreichen des AHV-Alters anspruchsberechtigt waren, behalten im AHV-Alter die Anspruchsberechtigung gemäss bisherigen Einkommens- und Vermögensgrenzen.
 
-###### § 16d[^7] Beteiligung der anspruchsberechtigten Person an den Kosten
+###### § 16d[^8] Beteiligung der anspruchsberechtigten Person an den Kosten
 
 Der Anteil an den Kosten der Transportdienstleistung, den die anspruchsberechtigte Person selbst tragen muss, setzt sich zusammen aus
 
@@ -193,11 +203,11 @@ Der Anteil an den Kosten der Transportdienstleistung, den die anspruchsberechtig
 - b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese unter dem vereinbarten Grenzbetrag liegen,
 - c. den Kosten, soweit sie den Grenzbetrag übersteigen.
 
-###### § 16e[^7] Beitragsberechtigte Fahrten
+###### § 16e[^8] Beitragsberechtigte Fahrten
 
 Beitragsberechtigt sind Freizeitfahrten von mobilitätsbehinderten Personen, soweit die Transportdienstleistungen unter Beachtung der Voraussetzungen von § 16 f Abs. 1 erbracht werden.
 
-###### § 16f[^7] Anschluss bei ProMobil
+###### § 16f[^8] Anschluss bei ProMobil
 
 <sup>1</sup> Anbieter von Transportdienstleistungen können sich bei ProMobil anschliessen, wenn sie
 
@@ -207,11 +217,17 @@ Beitragsberechtigt sind Freizeitfahrten von mobilitätsbehinderten Personen, sow
 
 <sup>2</sup> ProMobil schliesst mit den Anbietern Leistungsvereinbarungen ab. Diese regeln das Nähere insbesondere über Inhalt und Umfang der Dienstleistungen sowie deren Entschädigung. Sie enthalten zudem Bestimmungen über Sicherheit, Tarife, Qualität und administrative Abläufe.
 
-###### § 16g[^7] Weitere Anbieter
+###### § 16g[^8] Weitere Anbieter
 
 <sup>1</sup> Für Organisationen, die Transportdienstleistungen anbieten und gemäss § 22 b Abs. 5 IEG um Subventionen ersuchen, gelten die Voraussetzungen von § 16 f Abs. 1 lit. a–c sinngemäss.
 
 <sup>2</sup> Das Kantonale Sozialamt regelt das Nähere in Leistungsvereinbarungen.
+
+# Übergangsbestimmung zur Änderung vom 1. Juli 2015
+
+(OS 70, 318)
+
+Die Anpassung der heutigen Leistungsabgeltungen an § 11a erfolgt in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar 2018.
 
 # F. Übergangsbestimmung[^1]
 
@@ -228,5 +244,6 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^3]: LS 855.2.
 [^4]: SR 831.26.
 [^5]: SR 830.1.
-[^6]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
-[^7]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839). In Kraft seit 1. Januar 2012.
+[^6]: Eingefügt durch RRB vom 1. Juli 2015 (OS 70, 318; ABl 2015-07-10). In Kraft seit 1. Januar 2016.
+[^7]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^8]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839). In Kraft seit 1. Januar 2012.
