@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3322"
 title: "REGLEMENT über die Organisation der Regierungs- und der Verwaltungstätigkeit"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/181953/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/181958/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32186"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Organisation der Regierungs- und der Verwaltungstätigkeit
 (Organisationsreglement, ORR)
-(vom 29. August 2007 1 ; Stand am 1. September 2015)
+(vom 29. August 2007 1 ; Stand am 1. Januar 2016)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 3, 4, 10, 11, 38, 43, 49 und 85 der Verordnung vom
@@ -212,21 +212,21 @@ b) das Amt für Tiefbau:
 13
 1 und 3, Abschnitt Ingenbohl-Gumpisch, Kantone Schwyz und Uri
 1
-Für das Ausführungsprojekt Neue Axenstrasse, Etappen 1 und 3, Abschnitt Ingenbohl-Gumpisch, Kantone Schwyz und Uri, sind zuständig, im Rahmen des Budgets
-folgende nicht eindeutig bestimmte Ausgaben zu beschliessen:
+Für das Ausführungsprojekt Neue Axenstrasse, Etappen 1 und 3, Abschnitt Ingenbohl-Gumpisch, Kantone Schwyz und Uri, sind zuständig, im Rahmen des Voranschlags folgende nicht eindeutig bestimmte Ausgaben zu beschliessen:
 -
 
-Die Baudirektion: zu Ausgaben von Fr. 500 000.- pro Einzelgeschäft, das mit Projektierungen, Materiallieferungen oder Bauarbeiten für das Projekt zusammenhängt;
+Die Baudirektion: zu Ausgaben von bis zu 2 000 000 Franken pro Einzelgeschäft,
+das mit Projektierungen, Materiallieferungen oder Bauarbeiten für das Projekt zusammenhängt;
 
 -
 
-Das Amt für Tiefbau: zu Ausgaben von Fr. 200 000.- pro Einzelgeschäft, das mit
-Projektierungen, Materiallieferungen oder Bauarbeiten für das Projekt zusammenhängt.
+Das Amt für Tiefbau: zu Ausgaben von 500 000 Franken pro Einzelgeschäft, das
+mit Projektierungen, Materiallieferungen oder Bauarbeiten für das Projekt zusammenhängt.
 
 2
 
-Diese Bestimmung wird gegenstandslos, sobald die Regierungen der Kantone
-Schwyz und Uri die Schlussrechnungen für das erwähnte Projekt genehmigt haben.
+Diese Bestimmung ersetzt die Übergangsbestimmung vom 29. Juni 2010. Die Bestimmung wird gegenstandslos, sobald die Regierungen der Kantone Schwyz und Uri
+die Schlussrechnungen für das erwähnte Projekt genehmigt haben.
 
 – zur Zusicherung und Auszahlung von Subventionen für den Bau von
 Gemeindestrassen und für den Gewässerunterhalt, jedoch höchstens
@@ -241,8 +241,8 @@ Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 201
 Aufgehoben durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
 13
-Eingefügt durch RRB vom 29. Juni 2010, in Kraft gesetzt auf den 1. Juli 2010
-(AB vom 29. Oktober 2010).
+Fassung gemäss RRB vom 30. August 2016, in Kraft gesetzt auf den 1. September
+2016 (AB vom 16. September 2016).
 
 5
 
@@ -472,7 +472,7 @@ Finanzkontrolle
 
 Finanzkontrolle ist fachlich unabhängig und untersteht administrativ
 der Finanzdirektion.
-2 Sie erfüllt die Aufgaben, die ihr Artikel 48 der Verordnung über den Finanzhaushalt des Kantons Uri 33 überträgt. Namentlich besorgt sie:
+2 Sie erfüllt die Aufgaben, die ihr Artikel 85 33 der Verordnung über den Finanzhaushalt des Kantons Uri 34 überträgt. Namentlich besorgt sie:
 a) die Finanzaufsicht über die Direktionen mit allen Verwaltungsstellen;
 b) die Finanzaufsicht über die staatlichen Anstalten und Betriebe mit eigener Rechnungsführung;
 c) die formelle Finanzaufsicht über die Gemeinden.
@@ -506,18 +506,19 @@ Rechtswirkung nach aussen.
 
 Direktionen
 
-Artikel 18 34
+Artikel 18 35
 
 Landammannamt (LA)
 
 Das Landammannamt ist wie folgt gegliedert:
 a) Standeskanzlei
 1. Abteilung Stabsstelle
-2. Abteilung Administration
 ___________
 33
 
+Redaktionelle Änderung
 RB 3.2111
+35
 Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
 (AB vom 8. April 2011).
 34
@@ -525,6 +526,8 @@ Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
 10
 
 2.3322
+2. Abteilung Administration
+
 Artikel 19
 
 Baudirektion (BD)
@@ -564,31 +567,31 @@ Finanzdirektion (FD)
 Die Finanzdirektion ist wie folgt gegliedert:
 a) Direktionssekretariat
 b) Amt für Finanzen
+11
+
+2.3322
 1. Abteilung Kantonshaushalt
 2. Abteilung Inkasso
 c) Amt für Personal
 1. Abteilung Personal
 2. Abteilung Löhne
-11
-
-2.3322
 d) Amt für Informatik
 e) Amt für Steuern
 1. Abteilung natürliche Personen
 2. Abteilung juristische Personen und Sondersteuern
 3. Abteilung allgemeine Dienste
 4. Abteilung Grundstückschätzungen
-f)… 35
+f) … 36
 Artikel 22
 
 Gesundheits-, Sozial- und Umweltdirektion (GSUD)
 
 Die Gesundheits-, Sozial- und Umweltdirektion ist wie folgt gegliedert:
 a) Direktionssekretariat
-b) Amt für Gesundheit 36
+b) Amt für Gesundheit 37
 1. Abteilung Gesundheitsversorgung
 2. Abteilung Spitäler und Krankenversicherung
-c) Amt für Soziales 37
+c) Amt für Soziales 38
 1. Kindes- und Erwachsenenschutzbehörde
 2. Berufsbeistandschaft
 d) Amt für Umweltschutz
@@ -603,30 +606,27 @@ a) Direktionssekretariat
 b) Amt für Justiz
 1. Abteilung Strafvollzug und Bewährungshilfe
 2. Abteilung Justiz und Handelsregister
-3. Abteilung Bürgerrecht und Zivilstand
-c) Amt für das Grundbuch
-d) Rechts- und Beschwerdedienst 38
-1. Abteilung Rechtsdienst
 ___________
-35
+36
 
 Aufgehoben durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
-36
+37
 Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 11. Januar 2013).
-37
+38
 Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
-38
-Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
-(AB vom 8. April 2011).
 
 12
 
 2.3322
+3. Abteilung Bürgerrecht und Zivilstand
+c) Amt für das Grundbuch
+d) Rechts- und Beschwerdedienst 39
+1. Abteilung Rechtsdienst
 2. Abteilung Beschwerdedienst
-e) Amt für Raumentwicklung 39
+e) Amt für Raumentwicklung 40
 1. Abteilung Raumplanung
 2. Abteilung Natur- und Heimatschutz
 Artikel 24
@@ -635,7 +635,7 @@ Sicherheitsdirektion (SID)
 
 Die Sicherheitsdirektion ist wie folgt gegliedert:
 a) Direktionssekretariat
-b) Amt für Kantonspolizei 40
+b) Amt für Kantonspolizei 41
 1. Abteilung Kommandodienste
 2. Abteilung Kriminalpolizei
 3. Abteilung Bereitschafts- und Verkehrspolizei
@@ -645,47 +645,51 @@ c) Amt für Strassen- und Schiffsverkehr
 2. Abteilung Verkehrszulassung
 3. Abteilung Technik und Schifffahrt
 4. Abteilung Eichstätte
-5. Abteilung Arbeits- und Ruhezeitkontrolle
-6. Kantonale Zentralstelle für wirtschaftliche Landesversorgung 41
-d) Amt für Bevölkerungsschutz und Militär 42
+5. … 42
+6. Kantonale Zentralstelle für wirtschaftliche Landesversorgung 43
+d) Amt für Bevölkerungsschutz und Militär 44
 1. Abteilung Zivilschutz
 2. Abteilung Brandschutz und Schutzbauten
 3. Abteilung Feuerwehrinspektorat
-4. Abteilung Kreiskommando und Wehrpflichtersatz
-5. Abteilung Notorganisation
-6. Abteilung Chemiewehr und Schadenwehr 43
-e) Amt für Forst und Jagd
-1. Abteilung Forst
 ___________
 39
 
+Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
+(AB vom 8. April 2011).
+40
 Fassung gemäss RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Februar 2008
 (AB vom 18. Januar 2008).
-40
+41
 Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
 (AB vom 30. April 2010).
-41
+42
+Aufgehoben durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+43
 Eingefügt gemäss RRB vom 14. Dezember 2010, in Kraft gesetzt auf den
 1. Januar 2011 (AB vom 24. Dezember 2010).
-42
+44
 Fassung gemäss RRB vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 21. Dezember 2007).
-43
-Eingefügt gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
-1. Januar 2015 (AB vom 9. Januar 2015).
 
 13
 
 2.3322
+4. Abteilung Kreiskommando und Wehrpflichtersatz
+5. Abteilung Notorganisation
+6. Abteilung Chemiewehr und Schadenwehr 45
+
+e) Amt für Forst und Jagd
+1. Abteilung Forst
 2. Abteilung Jagd
 3. Abteilung Naturgefahren
-Artikel 25 44
+Artikel 25 46
 
 Volkswirtschaftsdirektion (VD)
 
 Die Volkswirtschaftsdirektion ist wie folgt gegliedert:
 a) Direktionssekretariat
-b) Amt für Wirtschaft und öffentlichen Verkehr 45
+b) Amt für Wirtschaft und öffentlichen Verkehr 47
 1. Abteilung Wirtschaft und Tourismus
 2 Abteilung öffentlicher Verkehr
 c) Amt für Arbeit und Migration
@@ -698,6 +702,22 @@ d) Amt für Landwirtschaft
 1. Abteilung Agrarmassnahmen
 2. Abteilung Betriebsberatung
 3. Abteilung Meliorationen
+
+___________
+45
+
+Eingefügt gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
+1. Januar 2015 (AB vom 9. Januar 2015).
+46
+Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+47
+Fassung gemäss RRB vom16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+
+14
+
+2.3322
 3. Kapitel:
 
 AUFGABEN
@@ -710,21 +730,10 @@ Vorsteherinnen und Vorsteher der Direktionen,
 Artikel 26
 Neben den besonderen Aufgaben nach Artikel 27 ff. erfüllen die Vorsteherinnen und Vorsteher eines Direktionssekretariats, eines Amts oder einer
 Abteilung folgende allgemeine Aufgaben:
+
 a) das Direktionssekretariat:
 – unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei
 der Planung, Organisation und Koordination der Tätigkeit der Direktion sowie bei den Entscheidungen, die der Direktion zustehen
-___________
-44
-
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-45
-Fassung gemäss RRB vom16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-
-14
-
-2.3322
 – sorgt dafür, dass die Planung und die Tätigkeit der Direktion mit jenen der anderen Direktionen und des Regierungsrats koordiniert
 werden
 – nimmt Aufsichtsfunktionen nach den Anordnungen der Direktionsvorsteherin oder des Direktionsvorstehers wahr
@@ -740,6 +749,10 @@ oder der Abteilung
 – die Planung und Organisation des Amts oder der Abteilung
 – die amts- oder abteilungsinterne Information
 – die fachtechnische Information nach aussen
+
+15
+
+2.3322
 2. Abschnitt:
 
 Aufgaben
@@ -749,26 +762,16 @@ Artikel 27
 Landammannamt (LA)
 
 Dem Landammannamt sind folgende Aufgaben zugeteilt:
-a) Standeskanzlei 46
-1. Abteilung Stabsstelle 47
+a) Standeskanzlei
+1. Abteilung Stabsstelle 48
 – Stabsstelle des Regierungsrats und des Landammannamts
 – Rechtskonsulent des Regierungsrats
 – Koordination zwischen Landrat, Regierungsrat und Kantonsverwaltung
 – Informations- und Dokumentationsdienst
 – allgemeine Medienfragen
-– Vorsitz der Direktionssekretären-Konferenz
+– Vorsitz der Generalsekretären-Konferenz 49
 – rechtssatzmässige Umsetzung allgemeiner Organisationsfragen
 der Kantonsverwaltung und des Regierungsrats
-___________
-46
-47
-
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-
-15
-
-2.3322
 – Anlauf-, Koordinations- und Beobachtungsstelle für äussere Angelegenheiten, einschliesslich Europadelegierter
 – Koordination der strategischen und operativen Organisationsentwicklung
 – Anlauf- und Koordinationsstelle für die Gemeinden, Korporationen
@@ -786,6 +789,18 @@ und übrige Drucksachen der Standeskanzlei)
 – Verwaltung des Lotteriefonds
 – Stelle für die Einsichtnahme in die Amtliche und Systematische
 Sammlung des Bundesrechts
+___________
+48
+
+Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+49
+Redaktionelle Änderung gemäss Beschluss Ratsleitung/Redaktionskommission vom
+28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
+
+16
+
+2.3322
 Artikel 28
 
 Baudirektion (BD)
@@ -796,7 +811,7 @@ a) Direktionssekretariat
 – Regelungen von Rechten und Lasten auf Kantonseigentum
 – Betreuung des Archivs
 – Aufgaben nach Artikel 26 dieses Reglements
-b) Amt für Tiefbau 48
+b) Amt für Tiefbau 50
 1. Abteilung Strassen
 – Bewirtschaftung, Infrastruktur und Verkehr
 – Strassenbau
@@ -805,15 +820,6 @@ b) Amt für Tiefbau 48
 – Elektromechanik
 – Verkehr
 – Lärmschutz
-___________
-48
-
-Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 30. November 2007).
-
-16
-
-2.3322
 – Geomatik
 2. Abteilung Betrieb
 – Betrieb der Kantonsstrassen
@@ -828,8 +834,23 @@ Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 200
 – Vollzug der Gesetzgebung über den Wasserbau
 – kantonale Fachstelle für Wasserwirtschaft (ohne Nutzung der
 Wasserkraft)
-– Prävention/Notfallplanung 49
-– Kantonale Fachstelle für Stauanlagen 50
+– Prävention/Notfallplanung 51
+– Kantonale Fachstelle für Stauanlagen 52
+___________
+50
+
+Fassung gemäss RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
+51
+Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+52
+Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+
+17
+
+2.3322
 c) Amt für Energie
 – kantonale Fachstelle für Energiewirtschaft, Nutzung der Wasserkraft sowie der Wärme aus Grundwasser und Untergrund
 – Führung des Katasters der Wasserkraftanlagen und Wärmepumpen
@@ -847,32 +868,37 @@ Ausbau und Unterhalt kantonaler Liegenschaften und Gebäude
 – Bearbeitung der Gebäudeversicherung
 – Fachstelle für die Unterbringung der Kantonsverwaltung
 – Zentralstelle für Büromobiliar der Kantonsverwaltung
-___________
-49
-
-Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-50
-Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-
-17
-
-2.3322
-e) Amt für Betrieb Nationalstrassen 51
+e) Amt für Betrieb Nationalstrassen 53
 – Erfüllung der zwischen der Schweizerischen Eidgenossenschaft
 und dem Kanton Uri geschlossenen Leistungsvereinbarung über
 den betrieblichen Unterhalt, den projektfreien baulichen Unterhalt
 auf den Nationalstrassen und ihren Bestandteilen und den Objekten nach Unterhalts- und Betriebsperimeter der Gebietseinheit XI.
-Artikel 29 52
+Artikel 29 54
 
 Bildungs- und Kulturdirektion (BKD)
 
 Der Bildungs- und Kulturdirektion sind folgende Aufgaben zugeteilt:
-a) Direktionssekretariat
+a) Direktionssekretariat 55
 – Bildungsplanung, Koordination und Statistik
+– Mittelschulbildung (Kontakte zur Kantonalen Mittelschule, EDK
+und BKZ)
 – Höhere Schulen (höhere Fachschulen, Fachhochschulen, Universitäten)
 – Vollzug der Verordnung über den freiwilligen Musikunterricht an
+___________
+53
+
+Eingefügt durch RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 30. November 2007).
+54
+Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
+(AB vom 30. April 2010).
+55
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+
+18
+
+2.3322
 der Volksschule
 – Vollzug der Gesetzgebung über die Stipendien und die Beratung
 in Stipendienfragen
@@ -883,41 +909,44 @@ in Stipendienfragen
 b) Amt für Volksschulen
 – Administration im Volksschulbereich
 – Beaufsichtigung, Beratung und Betreuung der Volksschule
-– Weiterbildung der Lehrpersonen und der Schulleitungen 53
+– Weiterbildung der Lehrpersonen und der Schulleitungen 56
 – Schuldienste, Förderungsmassnahmen und Sonderschulung
 – Schulkoordination und -entwicklung
 – Durchführung der externen Evaluation
 – Ansprechstelle für Integrationsfragen
-c) Amt für Berufsbildung und Mittelschulen
-– Vollzug der Gesetzgebung über die Berufsbildung und die Mittelschule
-– Kontakte zur Kantonalen Mittelschule Uri
-– Beziehungen zu den ausserkantonalen Schulen der Sekundarstu___________
-51
-
-Eingefügt durch RRB vom 30. Oktober 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 30. November 2007).
-52
-Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
-(AB vom 30. April 2010).
-53
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-
-18
-
-2.3322
-fe II und Betreuung der entsprechenden Schulabkommen
+c) Amt für Berufsbildung 57
+– Vollzug der Gesetzgebung über die Berufsbildung
+– Beziehungen zu den ausserkantonalen Berufsfachschulen und
+Betreuung der entsprechenden Schulabkommen
 – Weiterbildung
 d) Amt für Beratungsdienste
-1. Abteilung Schulpsychologischer Dienst 54
+1. Abteilung Schulpsychologischer Dienst 58
 – allgemeine Beratung bei erzieherischen und schulischen Problemen
 – individuelle Abklärungen, Beratungen und Behandlungen
 – Erstberatung für Lehrpersonen und Schulteams
 – Krisenmanagement und Mediation
 – kantonale Fachstelle für Kindesschutz
 – Gutachten für juristische Personen
-2. Abteilung Berufs-, Studien- und Laufbahnberatung 55
+2. Abteilung Berufs-, Studien- und Laufbahnberatung 59
 – Allgemeine Information und Aufklärung über Berufe, Weiterbildung, Studium und Laufbahnfragen
+___________
+56
+
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+57
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+58
+Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 11. Januar 2013).
+59
+Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 11. Januar 2013).
+
+19
+
+2.3322
 – individuelle Beratung in Fragen der beruflichen Aus- und Weiterbildung und der Studienwahl
 – Betrieb des Berufsinformationszentrums
 – Zusammenarbeit mit den Schulen bei der Vorbereitung auf Berufswahl und Studium
@@ -935,18 +964,6 @@ Fachkommissionen
 – Verwaltung des Sport-Fonds
 f) Amt für Staatsarchiv
 – Vorarchivische Unterlagenverwaltung sowie Übernahme, Erschliessung, Archivierung, Verwaltung und Sicherung der Unterlagen der Kantonsverwaltung und der kantonalen Behörden sowie
-___________
-54
-
-Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 11. Januar 2013).
-55
-Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 11. Januar 2013).
-
-19
-
-2.3322
 deren Kommissionen
 – Übernahme, Erschliessung, Archivierung, Verwaltung und Sicherung von angebotenen archivwürdigen nicht staatlichen Unterlagen
 – Betreuung archivischer Sammlungen
@@ -961,7 +978,11 @@ Artikel 30
 Finanzdirektion (FD)
 
 Der Finanzdirektion sind folgende Aufgaben zugeteilt:
-a) Direktionssekretariat 56
+
+20
+
+2.3322
+a) Direktionssekretariat 60
 – Aufgaben nach Artikel 26 dieses Reglements
 1. Abteilung für Finanzfragen/Controlling
 – Beurteilung von Finanzvorlagen
@@ -978,20 +999,10 @@ Haftpflichtversicherungen
 – Vollzug des kantonalen Finanz- und Lastenausgleichs
 – kantonale Fachstelle für Statistik
 – Fachstelle Internes Kontrollsystem
-
-___________
-56
-
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-
-20
-
-2.3322
 b) Amt für Finanzen
-1. Abteilung Finanzhaushalt 57
+1. Abteilung Finanzhaushalt 61
 – Führen der Kantonsbuchhaltung und der Kantonsrechnung
-– Erstellen des Budgets und der Finanzplanung 58
+– Erstellen des Budgets und der Finanzplanung 62
 – Kreditorenbewirtschaftung
 – Führen verschiedener Buchhaltungen
 2. Abteilung Inkasso
@@ -1002,6 +1013,21 @@ c) Amt für Personal
 1. Abteilung Personal
 – Bearbeiten der Grundlagen und Instrumente zur Gewinnung, Führung, Förderung, Entwicklung, Erhaltung und Freistellung des
 Personals
+___________
+60
+
+Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+61
+Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. Dezember 2011).
+62
+Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. Dezember 2011).
+
+21
+
+2.3322
 – Beratung, Unterstützung und Koordination der Verwaltungseinheiten des Kantons in Personalfragen
 – Leitung der verwaltungsinternen Aus- und Weiterbildung
 – Leitung des Lehrlingswesens
@@ -1018,18 +1044,6 @@ d) Amt für Informatik
 – Erstellen des Informatikbudgets und Bearbeitung von Verträgen;
 Entwicklung von IT-Strategien, Methoden und Standards
 – Projektmanagement und Controlling sowie Führung eines ITProjektportfolios, Koordination mit andern Kantonen und Dritten
-___________
-57
-
-Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. Dezember 2011).
-58
-Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. Dezember 2011).
-
-21
-
-2.3322
 im Bereich der gemeinsamen Softwareentwicklung sowie Synergienutzung im gesamten IT-Bereich
 – Netzwerke: Aufbau und Betrieb von Netzwerken, Treffen von ITSicherheitsmassnahmen
 – Installation, Betrieb und Unterhalt von Serversystemen sowie
@@ -1041,45 +1055,34 @@ e) Amt für Steuern
 1. Abteilung natürliche Personen
 – Veranlagung der direkten Steuern der natürlichen Personen
 – Veranlagung der Verrechnungssteuern
-– Repartitionen der direkten Bundessteuern und Inventarisation 59
+– Repartitionen der direkten Bundessteuern und Inventarisation 63
 2. Abteilung juristische Personen und Sondersteuern
 – Veranlagung der direkten Steuern der juristischen Personen
-– Veranlagung der Grundstückgewinnsteuern
-– Veranlagung der Erbschafts- und Schenkungssteuern
-– Sachbearbeitung Quellensteuern 60
-3. Abteilung allgemeine Dienste
-– Kanzlei und Administration
-– Informatik und PC-Support
-– Bezug der direkten Bundessteuern
-– Steuererlass 61
-– Finanzen und Steuerstatistik 62
-4. Abteilung Grundstückschätzungen
-– Bearbeitung der Grundstückschätzungen
-– 63
-
 ___________
-59
+63
 
 Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. Dezember 2011).
-60
-Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. Dezember 2011).
-61
-Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. Dezember 2011).
-62
-Eingefügt durch RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. Dezember 2011).
-63
-Aufgehoben durch RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
 (AB vom 16. Dezember 2011).
 
 22
 
 2.3322
-f)… 64
-Artikel 31 65
+– Veranlagung der Grundstückgewinnsteuern
+– Veranlagung der Erbschafts- und Schenkungssteuern
+– Sachbearbeitung Quellensteuern 64
+3. Abteilung allgemeine Dienste
+– Kanzlei und Administration
+– Informatik und PC-Support
+– Bezug der direkten Bundessteuern
+– Steuererlass 65
+– Finanzen und Steuerstatistik 66
+
+4. Abteilung Grundstückschätzungen
+– Bearbeitung der Grundstückschätzungen
+– … 67
+68
+f)…
+Artikel 31 69
 
 Gesundheits-, Sozial- und Umweltdirektion (GSUD)
 
@@ -1091,7 +1094,31 @@ b) Amt für Gesundheit
 – Bearbeitung allgemeiner Rechtsetzungs- und Vollzugsaufgaben
 im Bereich des Gesundheitswesens
 – Information und Beratung von Öffentlichkeit, Behörden und Kantonsverwaltung im Gesundheitsbereich
-– Leitung und Koordination des Um- und Neubaus des Kantonsspitals Uri
+___________
+64
+
+Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. Dezember 2011).
+65
+Fassung gemäss RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. Dezember 2011).
+66
+Eingefügt durch RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. Dezember 2011).
+67
+Aufgehoben durch RRB vom 6. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 16. Dezember 2011).
+68
+Aufgehoben durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+69
+Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 11. Januar 2013).
+
+23
+
+2.3322
+– … 70
 – Leitung des Koordinierten Sanitätsdienstes (KSD)
 – administrative Verbindungsstelle zu den amtlichen Medizinalpersonen
 1. Abteilung Gesundheitsversorgung
@@ -1109,18 +1136,6 @@ Krankheiten des Menschen
 und -statistik
 – Bearbeitung von Fragen der Suchtbekämpfung sowie Verwaltung
 des Suchtmittelfonds
-___________
-64
-
-Aufgehoben durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-65
-Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 11. Januar 2013).
-
-23
-
-2.3322
 2. Abteilung Spitäler und Krankenversicherung
 – Vollzug der Gesetzgebung über das Kantonsspital Uri
 – Vollzug der Gesetzgebung über die Krankenversicherung
@@ -1128,10 +1143,26 @@ Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 20
 – Prämienverbilligung für die Krankenpflege-Grundversicherung
 – kantonale Durchführungsstelle im Zusammenhang mit der Nichtbezahlung von Krankenkassenprämien
 – administrative Verbindungsstelle zum Kantonsspital Uri
-c) Amt für Soziales 66
+– Vollzug der Gesetzgebung zum elektronischen Patientendossier 71
+c) Amt für Soziales 72
 – Bearbeitung allgemeiner Vollzugsaufgaben im Bereich der Sozialhilfe und Alimentenbevorschussung
 – Aufsicht im Bereich der Sozialhilfe
 – Planung und Koordination der öffentlichen und privaten Angebote
+___________
+70
+
+Aufgehoben durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+71
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+72
+Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+
+24
+
+2.3322
 der Sozialhilfe
 – Vollzug der Gesetzgebung über die Zuständigkeit für die Unterstützung Bedürftiger
 – Koordination der Betreuung und Unterbringung von Asylsuchenden und Flüchtlingen
@@ -1140,39 +1171,45 @@ der Sozialhilfe
 – Aufsicht über die Beratungsstelle der Opferhilfe sowie der Ehe-,
 Familien- und Schwangerschaftsberatung
 – Vollzug der Gesetzgebung über Institutionen der Behindertenhilfe
-d) Amt für Umweltschutz 67
+– Bewilligung und Aufsicht bei Heimen und Dienstleistungen der
+Familienpflege 73
+d) Amt für Umweltschutz 74
 – Bearbeitung allgemeiner Fragen aus dem Bereich des Umweltschutzes und der Nachhaltigkeit
 – Information und Beratung von Öffentlichkeit, Behörden und Kantonsverwaltung im Bereich des Umweltschutzes
 – UVP-Fachstelle
 – kantonale Fachstelle ABC-Schutzdienst (ABCSD)
-– 68
-
-___________
-66
-
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-67
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-68
-Aufgehoben durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
-1. Januar 2015 (AB vom 9. Januar 2015).
-
-24
-
-2.3322
+– … 75
 1. Abteilung Gewässerschutz
 – Vollzug der Gesetzgebung über den Gewässerschutz in den Bereichen Abwasser, Grundwasser, Oberflächengewässer, Tankanlagen sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen
-– Vollzug der Gesetzgebung über den Umweltschutz in den Bereichen Abfall, Sonderabfall, Altlasten, Neobiota und Klimaschutz
-sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen
-– Führung verschiedener Kataster wie Grundwasser-, Wasserversorgungskataster, Kataster der belasteten Standorte sowie verschiedener Verzeichnisse wie das Abfallverzeichnis
+– Vollzug der Gesetzgebung über den Umweltschutz in den Altlasten, Neobiota, Klimaschutz sowie Bearbeitung allgemeiner Fragen
+aus diesen Bereichen 76
+– Führung verschiedener Kataster wie Grundwasser-, Wasserversorgungskataster, Kataster der belasteten Standorte sowie ver___________
+73
+
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+74
+
+Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+75
+Aufgehoben durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
+1. Januar 2015 (AB vom 9. Januar 2015).
+76
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+
+25
+
+2.3322
+schiedener Verzeichnisse wie das Abfallverzeichnis
 – Vollzug der Gesetzgebung über die Trinkwasserversorgung in
 Notlagen
 – Fischereiverwaltung und Vollzug der Gesetzgebung über die Fischerei
 2. Abteilung Immissionsschutz
-– Vollzug der Gesetzgebung über den Umweltschutz in den Bereichen Luftreinhaltung, Lärmschutz, Erschütterungen, nicht ionisierende elektromagnetische Strahlen, Schall und Laserstrahlen,
-Lichtschutz, Bodenschutz, Störfallvorsorge sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen
+– Vollzug der Gesetzgebung über den Umweltschutz in den Bereichen Luftreinhaltung, Lärmschutz, Abfall, Sonderabfall, Erschütterungen, nicht ionisierende elektromagnetische Strahlen, Schall
+und Laserstrahlen, Lichtschutz, Bodenschutz, Störfallvorsorge
+sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen 77
 – Führung verschiedener Kataster wie Risikokataster, Tank- und
 Schadenkataster und Emissionskataster sowie verschiedener
 Verzeichnisse wie das Sonderabfallverzeichnis
@@ -1187,28 +1224,40 @@ Justizdirektion (JD)
 
 Der Justizdirektion sind folgende Aufgaben zugeteilt:
 a) Direktionssekretariat
-– Dienstaufsicht über die Gerichtsverwaltung, die Staats- und Jugendanwaltschaft und die beauftragte Person für Datenschutz 69
+– Dienstaufsicht über die Gerichtsverwaltung, die Staats- und Jugendanwaltschaft und die beauftragte Person für Datenschutz 78
 – administrative Verbindungsstelle zur Lisag
-___________
-69
-
-Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 11. Januar 2013).
-
-25
-
-2.3322
-– administrative Verbindungsstelle zur Gerichts- und Justizverwaltung (Gerichtskanzlei, Konkursamt, Staatsanwaltschaft, Jugendanwaltschaft) 70
+– administrative Verbindungsstelle zur Gerichts- und Justizverwaltung (Gerichtskanzlei, Konkursamt, Staatsanwaltschaft, Jugendanwaltschaft) 79
 – administrative Betreuung der Vermessungsaufsicht
 – Aufgaben nach Artikel 26 dieses Reglements
 b) Amt für Justiz
 1. Abteilung Strafvollzug und Bewährungshilfe
-– Straf- und Massnahmenvollzug bei Erwachsenen
-– Kostenregelung im Straf- und Massnahmenvollzug
-– Betrieb des Straf- und Untersuchungsgefängnisses
-– administrative Betreuung der Bewährungshilfe für Erwachsene
-– kantonale Koordinationsstelle nach der Verordnung über das
-Strafregister (VOSTRA-Verordnung) 71
+___________
+77
+
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+78
+Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 11. Januar 2013).
+79
+Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 11. Januar 2013).
+
+26
+
+2.3322
+–
+–
+–
+–
+–
+
+Straf- und Massnahmenvollzug bei Erwachsenen
+Kostenregelung im Straf- und Massnahmenvollzug
+Betrieb des Straf- und Untersuchungsgefängnisses
+administrative Betreuung der Bewährungshilfe für Erwachsene
+kantonale Koordinationsstelle nach der Verordnung über das
+Strafregister (VOSTRA-Verordnung) 80
 2. Abteilung Justiz und Handelsregister
 – Erteilung der Bewilligungen im Abstimmungswesen
 – Gebührenerlass, -stundung und -abschreibung im Bereich der
@@ -1226,28 +1275,27 @@ nach der Gesetzgebung über die Hilfe an Opfer von Straftaten
 – Bewilligungen zur Eheschliessung oder Eintragung der Partnerschaft an Ausländer
 – Beurkundung des Personenstands
 – Vorbereitung und Durchführung der Eheschliessung und der Eintragung der Partnerschaft
-– Führung des informatisierten Zivilstandsregisters Personenstandregisters Infostar 72
-___________
-70
-
-Fassung gemäss RRB vom 18. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 11. Januar 2013).
-71
-SR 331
-72
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-
-26
-
-2.3322
+– Führung des informatisierten Zivilstandsregisters Personenstandregisters Infostar 81
 – Bearbeitung der im Ausland erfolgten Zivilstandsereignisse
 – Vollzug der Gesetzgebung über die berufliche Vorsorge (kantonale BVG-Aufsichtsbehörde) im Rahmen des Konkordats über die
-Zentralschweizer BVG- und Stiftungsaufsicht 73
+Zentralschweizer BVG- und Stiftungsaufsicht 82
 c) Amt für das Grundbuch
 – Führung des Grundbuchs
 – Führung des Schiffsregisters
-d) Rechts- und Beschwerdedienst 74
+___________
+80
+
+SR 331
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+82
+RB 9.3102
+81
+
+27
+
+2.3322
+d) Rechts- und Beschwerdedienst 83
 1. Abteilung Rechtsdienst
 – Betreuung und Koordination der kantonalen Gesetzgebung
 – Rechtsberatung der Kantonsverwaltung und, soweit es die Hauptaufgaben erlauben, der Gemeinden
@@ -1255,8 +1303,8 @@ d) Rechts- und Beschwerdedienst 74
 – Bearbeitung von Beschwerden zuhanden der Direktion bzw. des
 Regierungsrats
 – Ausarbeitung von Vernehmlassungen des Regierungsrats im Bereich der Verwaltungsrechtspflege
-e) Amt für Raumentwicklung 75
-1. Abteilung Raumplanung 76
+e) Amt für Raumentwicklung 84
+1. Abteilung Raumplanung 85
 – Richtplanung
 – kantonale Fachstelle für Nutzungs- und Sondernutzungspläne
 – kantonale Fachstelle für Bauten ausserhalb der Bauzone
@@ -1265,36 +1313,34 @@ e) Amt für Raumentwicklung 75
 – Bearbeitung allgemeiner Fragen aus dem Bereich der Raumplanung
 – Beratung von Öffentlichkeit, Behörden und Kantonsverwaltung im
 Bereich der Raumplanung
-2. Abteilung Natur- und Heimatschutz 77
+2. Abteilung Natur- und Heimatschutz 86
 – kantonale Fachstelle für den Naturschutz, den Heimatschutz, die
 Denkmalpflege und die Archäologie
 – Vorbereitung der geeigneten Schutz- und Unterhaltsmassnahmen
-___________
-73
-
-RB 9.3102
-Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
-(AB vom 8. April 2011).
-75
-Fassung gemäss RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Februar 2008
-(AB vom 18. Januar 2008).
-76
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-77
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-74
-
-27
-
-2.3322
 – Vorbereitung von Vereinbarungen über die Erhaltung, Nutzung
 und Bewirtschaftung von Natur- und Landschaftsschutzgebieten,
 Naturschutzobjekten und Ausgleichsflächen von nationaler und
 regionaler Bedeutung
 – Beratung der Gemeinden im Bereich des Natur- und Heimatschutzes, der Denkmalpflege, des Ortsbildschutzes und der Archäologie
 – Nachführung des kantonalen Schutzinventars und des Verzeichnisses der Schutzmassnahmen
+___________
+83
+
+Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
+(AB vom 8. April 2011).
+84
+Fassung gemäss RRB vom 8. Januar 2008, in Kraft gesetzt auf den 1. Februar 2008
+(AB vom 18. Januar 2008).
+85
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+86
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+
+28
+
+2.3322
 – Beurteilung von Baugesuchen hinsichtlich Natur- und Heimatschutz, Denkmalpflege, Ortsbildschutz und Archäologie
 – Beurteilung von kommunalen Nutzungs- und Sondernutzungsplänen hinsichtlich Natur- und Heimatschutz, Denkmalpflege, Ortsbildschutz und Archäologie
 – Sicherstellung der Zusammenarbeit mit der kantonalen Fachstelle
@@ -1304,38 +1350,42 @@ für Kulturgüterschutz
 – Sekretariat der Reussdeltakommission
 – Vollzug der Fuss- und Wanderweggesetzgebung
 – kantonale Koordinationsstelle für Bikefragen
+
 Artikel 33
 
 Sicherheitsdirektion (SID)
 
 Der Sicherheitsdirektion sind folgende Aufgaben zugeteilt:
-a) Direktionssekretariat 78
+a) Direktionssekretariat 87
 – Sekretariat der Kommissionen der Sicherheitsdirektion
 – Vollzug der Gesetzgebung über Lotterien, gewerbsmässige Wetten und Spiele
 – Vollzug der Gesetzgebung über Geldspielautomaten und Spiellokale
 – Vollzug der Gesetzgebung über das Skilehrer- und Bergführerwesen
 – Vollzug der Gesetzgebung über das alpine Rettungswesen
-– … 79
-– Unterstützung des Sicherheitsdirektors bei der Kontrolle des kantonalen Vollzugsorgans nach der Verordnung über den Nachrich___________
-78
+– … 88
+– Unterstützung des Sicherheitsdirektors bei der Kontrolle des kantonalen Vollzugsorgans nach der Verordnung über den Nachrichtendienst des Bundes (V-NDB; SR 121.1)
+– Aufgaben nach Artikel 26 dieses Reglements
+b) Amt für Kantonspolizei 89
+___________
+87
 
 Fassung gemäss RRB vom 30. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 17. Dezember 2010).
-79
-Aufhebung gemäss RRB vom 30. Juni 2015, in Kraft gesetzt auf den 1. September 2015
-(AB vom 10. Juli 2015).
+88
+Aufgehoben durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+89
+Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
+(AB vom 30. April 2010).
 
-28
+29
 
 2.3322
-tendienst des Bundes (V-NDB; SR 121.1)
-– Aufgaben nach Artikel 26 dieses Reglements
-b) Amt für Kantonspolizei 80
-1. Abteilung Kommandodienste 81
+1. Abteilung Kommandodienste 90
 – allgemeine Stabsdienste für das Polizeikommando
 – Bearbeiten des Personal-, Organisations-, Ausbildungs- und Informationswesens
 – allgemeine Sekretariatsdienste für die Kantonspolizei
-– Vollzug der Gesetzgebung über Waffenhandel und Sprengstoff
+– … 91
 – Durchführen der Geschwindigkeitsüberwachung
 – Führen des Ordnungsbussenbüros
 – Materialdienst
@@ -1349,84 +1399,103 @@ Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt 
 – Wahrnehmung von sicherheits- und verkehrspolizeilichen Aufgaben in Zusammenarbeit mit der Abteilung Bereitschafts- und Verkehrspolizei
 – Vollzug der Gesetzgebung über die computerunterstützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten
 im Rahmen des Konkordats über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten
-vom 2. April 2009 (ViCLAS-Konkordat) 82
-3. Abteilung Bereitschafts- und Verkehrspolizei 83
+vom 2. April 2009 (ViCLAS-Konkordat) 92
+3. Abteilung Bereitschafts- und Verkehrspolizei 93
 – permanente Gewährleistung der polizeilichen Erst-Intervention
 – Wahrnehmung der sicherheitspolizeilichen Aufgaben
 – Wahrnehmung von kriminalpolizeilichen Aufgaben in Zusammenarbeit mit der Abteilung Kriminalpolizei
-___________
-80
-
-Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
-(AB vom 30. April 2010).
-81
-Fassung gemäss RRB vom 30. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 17. Dezember 2010).
-82
-Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-83
-Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
-(AB vom 8. April 2011).
-
-29
-
-2.3322
 – Regelung, Überwachung und Kontrolle des Strassen- und Schiffsverkehrs
 – Massnahmen zur Verhütung von Verkehrsunfällen, insbesondere
 Verkehrserziehung
-– Bearbeitung von Verkehrsunfällen
-– Mitwirkung bei der Strafrechtspflege
-– Meldestelle für die Anzeige verloren gegangener Tiere 84
-– Hilfeleistung bei Unglücksfällen und Katastrophen
-– Erteilen von Bewilligungen im Sinne von Artikel 67 Absatz 3
-Signalisationsverordnung 85 für Schüler-, Werk- und KadettenVerkehrsdienste sowie für private Verkehrsdienste
-– Erteilen von Bewilligungen im Sinne von Artikel 7 der Verordnung
-über den Strassenverkehr für motor- und radsportliche Veranstaltungen 86
-4. Abteilung Schwerverkehrszentrum 87
-– Erfüllen der zwischen der Schweizerischen Eidgenossenschaft
-und dem Kanton Uri geschlossenen Leistungsvereinbarung über
-den Betrieb des Schwerverkehrszentrums
-– Steuern und Führen des Schwerverkehrs auf dem Areal SVZ inklusive Zufahrt ab Autobahn und Kantonsstrasse
-– Bewirtschaften der Verkehrs- und Parkflächen im SVZ
-– Betreiben des vorgelagerten Warteraums für das Tropfenzählersystem
-– Erfüllen von weiteren Aufgaben im Zusammenhang mit Schwerverkehrskontrollen
-– Vollzug der Chauffeurverordnung 88
-– Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen
-und schweren Personenwagen 89
-– Durchführung von Betriebskontrollen bei Betrieben, die der Gesetzgebung über die Arbeits- und Ruhezeitkontrolle unterstehen
-– Durchführung von Strassenkontrollen bei den berufsmässigen
-Führerinnen und Führern von leichten Personentransportfahrzeugen und schweren Personenwagen über die Einhaltung
-der Vorschriften
 ___________
-84
+90
 
-Art. 720a ZGB; SR 210
-SSV; SR 741.21
-86
+Fassung gemäss RRB vom 30. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 17. Dezember 2010).
+91
+Aufgehoben durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+92
 Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
-87
-Fassung gemäss RRB vom 30. Juni 2015, in Kraft gesetzt auf den 1. September 2015
-(AB vom 10. Juli 2015).
-88
-SR 822.221
-89
-SR 822.222
-85
+93
+Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
+(AB vom 8. April 2011).
 
 30
 
 2.3322
+–
+–
+–
+–
+–
+
+Bearbeitung von Verkehrsunfällen
+Mitwirkung bei der Strafrechtspflege
+Meldestelle für die Anzeige verloren gegangener Tiere 94
+Hilfeleistung bei Unglücksfällen und Katastrophen
+Erteilen von Bewilligungen im Sinne von Artikel 67 Absatz 3
+Signalisationsverordnung 95 für Schüler-, Werk- und KadettenVerkehrsdienste sowie für private Verkehrsdienste
+– Erteilen von Bewilligungen im Sinne von Artikel 7 der Verordnung
+über den Strassenverkehr für motor- und radsportliche Veranstaltungen 96
+– Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung [ARV1]; SR 822.221) 97
+– Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen
+und schweren Personenwagen (ARV2; SR 822.222) 98
+– Vollzug der Verordnung über die Kontrolle des Strassenverkehrs
+(Strassenverkehrskontrollverordnung [SKV]; SR 741.013) 99
+– Vollzug der Gesetzgebung über Waffen, Waffenzubehör und Munition 100
+– Vollzug der Gesetzgebung über explosionsgefährliche Stoffe 101
+4. Abteilung Schwerverkehrszentrum 102 103
+– Erfüllung der zwischen der Schweizerischen Eidgenossenschaft
+und dem Kanton Uri geschlossenen Leistungsvereinbarung über
+den Betrieb des Schwerverkehrszentrums und betreffend Intensivierung der Schwerverkehrskontrollen im Aussendienst und der
+Betriebskontrollen
+___________
+94
+
+Art. 720a ZGB; SR 210
+SSV; SR 741.21
+96
+Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+97
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+98
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+99
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+100
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+101
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+102
+Eingefügt durch RRB vom 19. August 2008, in Kraft gesetzt auf den 1. Januar 2009
+(AB vom 24. Oktober 2008).
+103
+Fassung gemäss RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+95
+
+31
+
+2.3322
+– Erfüllung weiterer Aufgaben im Zusammenhang mit Schwerverkehrskontrollen
 c) Amt für Strassen- und Schiffsverkehr
-1. Abteilung Massnahmen und Bewilligungen 90
+1. Abteilung Massnahmen und Bewilligungen 104
 – Vollzug der Gesetzgebung über den Strassenverkehr
-– Vollzug der Verordnung über das automatisierte Administrativmassnahmen-Register 91
+– Vollzug der Verordnung über das automatisierte Administrativmassnahmen-Register 105
 – Vollzug der Ausführungsbestimmungen zur Gesetzgebung über
 die Luftfahrt
 – Erteilen von Sonderbewilligungen für Ausnahmefahrzeuge und
 -transporte
-– Erteilen von Bewilligungen für die Durchfahrt durch den Gotthardtunnel mit gefährlichen Gütern
+
+– … 106
 – Verfügung von Administrativmassnahmen bei Motorfahrzeugführerinnen und Motorfahrzeugführern sowie Schiffsführerinnen und
 Schiffsführern
 – Erteilen von Bewilligungen für Luftfahrzeuge im Einzelfall oder auf
@@ -1439,33 +1508,32 @@ von Luftfahrzeugen zu Reklame- und Propagandazwecken
 2. Abteilung Verkehrszulassung
 – Vollzug der Gesetzgebung über den Strassenverkehr
 – Vollzug der Gesetzgebung über die Strassenverkehrssteuer
-– Vollzug der Verkehrsversicherungsverordnung 92
-– Vollzug der Verkehrsregelnverordnung 93
+– Vollzug der Verkehrsversicherungsverordnung 107
+– Vollzug der Verkehrsregelnverordnung 108
 – Vollzug der Verordnung über die Zulassung von Personen und
-Fahrzeugen zum Strassenverkehr 94
-– Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe 95
-– Immatrikulation von Fahrzeugen
-– Erteilen von Lernfahr- und Führerausweisen
-– Disposition von Führer-, Fahrzeug-, Schiffsführer- und Schiffsprü___________
-90
+___________
+104
 
 Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
 (AB vom 30. April 2010).
-91
+105
 SR 741.55
-92
+106
+Aufgehoben durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+107
 SR 741.31
-93
+108
 SR 741.11
-94
-SR 741.51
-95
-SR 641.811
 
-31
+32
 
 2.3322
-fungen
+Fahrzeugen zum Strassenverkehr 109
+– Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe 110
+– Immatrikulation von Fahrzeugen
+– Erteilen von Lernfahr- und Führerausweisen
+– Disposition von Führer-, Fahrzeug-, Schiffsführer- und Schiffsprüfungen
 – Führen der zentralen Fahrzeug- und Halterdatei
 – Veranlagung und Inkasso von Verkehrssteuern, Schwerverkehrsabgaben und Gebühren
 – Veranlagung und Inkasso von Schiffssteuern und -gebühren
@@ -1476,9 +1544,9 @@ Schiffsverkehr
 – Vollzug der Gesetzgebung über den Strassenverkehr
 – Vollzug der Gesetzgebung über die Binnenschifffahrt
 – Vollzug der Verordnung über die technischen Anforderungen an
-Strassenfahrzeuge 96
+Strassenfahrzeuge 111
 – Vollzug der Verordnung über technische Anforderungen an
-Transportmotorwagen und deren Anhänger 97
+Transportmotorwagen und deren Anhänger 112
 – Durchführung von Fahrzeugprüfungen
 – Abnahme von theoretischen und praktischen Fahrzeugführer- und
 Schiffsführerprüfungen
@@ -1489,34 +1557,37 @@ Schiffsführerprüfungen
 – Erstellen von Expertisen
 4. Abteilung Eichstätte
 – Vollzug der Verordnung über die Aufgaben und Befugnisse der
-Kantone im Messwesen 98
+Kantone im Messwesen 113
 – Vollzug der Verordnung über die Eich- und Kontrollgebühren im
-Messwesen 99
+Messwesen 114
+___________
+109
+
+SR 741.51
+SR 641.811
+SR 741.41
+112
+SR 741.412
+113
+SR 941.292
+114
+SR 941.298
+110
+111
+
+33
+
+2.3322
 – Eichung (amtliche Prüfung und Stempelung) im zuständigen Eichkreis (Messmittel in Handel und Verkehr sowie Abgasmessgeräte)
 – Nachschau über die Verwendung der Messmittel
 – statistische Kontrollen von Fertigpackungen beim Inverkehrbringer
 – Marktüberwachung von Fertigpackungen, Schankgefässen und
 Massbehältnissen
-
-___________
-96
-
-SR 741.41
-SR 741.412
-98
-SR 941.292
-99
-SR 941.298
-97
-
-32
-
-2.3322
-5. … 100
-6. Kantonale Zentralstelle für wirtschaftliche Landesversorgung 101
+5. … 115
+6. Kantonale Zentralstelle für wirtschaftliche Landesversorgung 116
 – Vollzug der Gesetzgebung über die wirtschaftliche Landesversorgung, soweit nicht eine andere Verwaltungsstelle ausdrücklich
 damit beauftragt ist
-d) Amt für Bevölkerungsschutz und Militär 102
+d) Amt für Bevölkerungsschutz und Militär 117
 – Führen des kantonalen Führungsstabs
 – Übernahme der Gesamteinsatzleitung im Ereignisfall
 – Anordnung von Sofortmassnahmen bei Dringlichkeit
@@ -1529,36 +1600,32 @@ d) Amt für Bevölkerungsschutz und Militär 102
 – Verwaltung, Betrieb und Unterhalt des Zivilschutz-Ausbildungszentrums Erstfeld
 – Beratung in Zivilschutzbelangen
 – Verwaltung, Lagerung, Unterhalt und Instandstellung der historischen kantonalen Kostüme, Flaggen und Fahnen sowie des kantonalen Jugend- und Sportmaterials
-2. Abteilung Brandschutz und Schutzbauten 103
+2. Abteilung Brandschutz und Schutzbauten 118
 – Vollzug der Gesetzgebung über den Brandschutz
 – Beratung im vorsorglichen Brandschutz
 – Vollzug der Gesetzgebung über die öffentlichen und privaten
 Schutzbauten
-3. Abteilung Feuerwehrinspektorat 104
-– Vollzug der Gesetzgebung über den kantonalen Feuerlöschfonds
-– Inspizieren der Feuerwehren sowie deren Aus- und Weiterbildung
-
+3. Abteilung Feuerwehrinspektorat 119
 ___________
-100
+115
 
-Aufgehoben gemäss RRB vom 30. Juni 2015, in Kraft gesetzt auf den 1. September
-2015 (AB vom 10. Juli 2015).
-101
+Aufgehoben durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar
+2016 (AB vom 15. Januar 2016).
+116
 Eingefügt durch RRB vom 14. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 24. Dezember 2010).
-102
+117
 Fassung gemäss RRB vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar
 2008 (AB vom 21. Dezember 2007).
-103
-Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
-(AB vom 30. April 2010).
-104
+118
 Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
 (AB vom 30. April 2010).
 
-33
+34
 
 2.3322
+– Vollzug der Gesetzgebung über den kantonalen Feuerlöschfonds
+– Inspizieren der Feuerwehren sowie deren Aus- und Weiterbildung
 – Koordination und Überwachung der Ausrüstung der Stützpunktund Gemeindefeuerwehren
 – Beratung und Unterstützung der Feuerschutzorgane in der Ausbildung
 – Beratung in Feuerwehrbelangen
@@ -1579,25 +1646,27 @@ die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevöl
 – Vorbereitung, Koordination und Durchführung der Ausbildung des
 kantonalen Führungsstabs und der Gemeindeführungsstäbe sowie der Partnerorganisationen des Bevölkerungsschutzes im Verbund
 – Beratung in Belangen der Notorganisation
-6. Abteilung Chemiewehr und Schadenwehr 105
+6. Abteilung Chemiewehr und Schadenwehr 120
 – Vollzug der Gesetzgebung über die Schadenwehr (Chemie- und
 Schadenwehr, dabei insbesondere die Bewältigung der ABCEinsätze)
 e) Amt für Forst und Jagd
 1. Abteilung Forst
+119
+
+Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
+(AB vom 30. April 2010).
+120
+Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+
+35
+
+2.3322
 – Vollzug der Gesetzgebung über den Wald
 – Erarbeitung und Umsetzung der forstlichen Planung
 – Vorbereitung und Verwirklichung von forstlichen Projekten
 – Beratung der Forstbetriebe der Gemeinden
 – Verwaltung des Kantonswalds
-___________
-105
-
-Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 9. Januar 2015).
-
-34
-
-2.3322
 – Leitung des kantonalen Forstbetriebs
 2. Abteilung Jagd
 – Vollzug der Gesetzgebung über die Jagd
@@ -1610,17 +1679,33 @@ Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2
 deren Aufforstungen
 – Beobachtung, Kartierung und Beurteilung von Naturgefahren sowie Führung des Ereigniskatasters
 – Durchführung von Gletschermessungen
-Artikel 34 106 Volkswirtschaftsdirektion (VD)
+– Führung des Schutzbautenkatasters sowie Kontrolle und Unterhalt der Verbauungswerke 121
+Artikel 34 122 Volkswirtschaftsdirektion (VD)
 Der Volkswirtschaftsdirektion sind folgende Aufgaben zugeteilt:
 a) Direktionssekretariat
 – Aufgaben nach Artikel 26 dieses Reglements
 – NEAT-Koordinationsstelle
-b) Amt für Wirtschaft und öffentlichen Verkehr 107
+b) Amt für Wirtschaft und öffentlichen Verkehr 123
 1. Abteilung Wirtschaft und Tourismus
 – Vollzug des kantonalen Wirtschaftsförderungsgesetzes
 – Vollzug des kantonalen Gesetzes über die Förderung des Tourismus
 – Vollzug des Bundesgesetzes über den Erwerb von Grundstücken
 durch Personen im Ausland
+___________
+121
+
+Eingefügt durch RRB vom 22. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016
+(AB vom 15. Januar 2016).
+122
+Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
+(AB vom 13. Dezember 2013).
+123
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
+1. Januar 2015 (AB vom 9. Januar 2015).
+
+36
+
+2.3322
 – Vollzug des Bundesgesetzes über Regionalpolitik
 – Führen einer kantonalen Fachstelle für die Neue Regionalpolitik
 (NRP)
@@ -1629,18 +1714,6 @@ durch Personen im Ausland
 Verkehrs
 – Vollzug der Gesetzgebung über die Förderung des öffentlichen
 Verkehrs
-___________
-106
-
-Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
-(AB vom 13. Dezember 2013).
-107
-Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
-1. Januar 2015 (AB vom 9. Januar 2015).
-
-35
-
-2.3322
 c) Amt für Arbeit und Migration
 – Vollzug der Gesetzgebung über die Arbeitslosenversicherung
 – Vollzug der Gesetzgebung über die Arbeitsvermittlung und den
@@ -1667,15 +1740,15 @@ von Sprengmitteln und pyrotechnischen Gegenständen
 – Vollzug der Verordnung über die Einführung des freien Personenverkehrs
 3. Abteilung Regionale Arbeitsvermittlung
 – Beratungsstelle für Arbeitgeberinnen oder Arbeitgeber und Stellensuchende
-– regionale Arbeitsvermittlungsstelle gemäss Arbeitslosenversicherungsgesetz
+– regionale Arbeitsvermittlungsstelle gemäss Arbeitslosenversiche37
+
+2.3322
+rungsgesetz
 – Vermittlungsstelle von arbeitsmarktlichen Massnahmen
 4. Abteilung Arbeitslosenkasse
 – Beratungsstelle für alle Entschädigungsarten der Arbeitslosenversicherung
 – öffentliche Arbeitslosenkasse und Zahlstelle für die Arbeitslosen-,
 Kurzarbeits- und Schlechtwetter- sowie Insolvenzentschädigung
-36
-
-2.3322
 5. Abteilung Front Office und Support (FOS)
 – Vollzug der Gesetzgebung über das Gastwirtschaftswesen
 – Vollzug der Gesetzgebung über den Ladenschluss und die Sonntagsruhe
@@ -1705,14 +1778,13 @@ sowie Beiträge an den ökologischen Ausgleich und den landwirtschaftlichen Natu
 – Vollzug des ökologischen Leistungsnachweises, der ökologischen
 Direktzahlungen (ohne ökologischen Ausgleich), des Biolandbaus
 sowie der Öko-Qualitätsverordnung
+38
+
+2.3322
 – kantonale Zentralstelle für Pflanzenschutz
 3. Abteilung Meliorationen
 – Vollzug der Gesetzgebung über Strukturverbesserungen und Betriebshilfe in der Landwirtschaft
 – Vorbereitung und Verwirklichung von Strukturverbesserungsprojekten
-
-37
-
-2.3322
 – Beobachtung, Kartierung und Beurteilung von Naturgefahren im
 Alp- und Weidegebiet
 – Vollzug der Gesetzgebung über die Verbesserung der Wohnverhältnisse im Berggebiet
@@ -1725,7 +1797,7 @@ Artikel 35
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 28. Februar 1983 über die Organisation der Regierungs- und der Verwaltungstätigkeit (Organisationsreglement) 108 wird aufgehoben.
+Das Reglement vom 28. Februar 1983 über die Organisation der Regierungs- und der Verwaltungstätigkeit (Organisationsreglement) 124 wird aufgehoben.
 Artikel 36
 
 Inkrafttreten
@@ -1737,8 +1809,8 @@ Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-108
+124
 
 RB 2.3322
 
-38
+39
