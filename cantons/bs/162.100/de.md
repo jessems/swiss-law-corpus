@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/2712/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/3592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalgesetz
 
-Vom 17. November 1999 (Stand 1. Oktober 2013)
+Vom 17. November 1999 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -285,13 +285,17 @@ beschliesst:
 
 <sup>2</sup> Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist eine Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine zumutbare Umschulung abgelehnt, so kann das Arbeitsverhältnis auch gänzlich aufgehoben werden.
 
-###### § 35 Beendigung des Arbeitsverhältnisses infolge Alter und vorzeitiger Ruhestand \*
+###### § 35 Beendigung des Arbeitsverhältnisses infolge Alter und vorzeitiger Ruhestand
 
-<sup>1</sup> Falls keine anders lautende Abmachung zwischen Arbeitgeber und Arbeitnehmer bzw. Arbeitnehmerin getroffen wurde, endet das Arbeitsverhältnis grundsätzlich am letzten Tag des Monats, in dem die Mitarbeiterin oder der Mitarbeiter das 63. Altersjahr vollendet hat. \*
+<sup>1</sup> Falls keine anders lautende Abmachung zwischen Arbeitgeber und Arbeitnehmerin bzw. Arbeitnehmer getroffen wurde, endet das Arbeitsverhältnis grundsätzlich am letzten Tag des Monats, in dem die Mitarbeiterin oder der Mitarbeiter das 65. Altersjahr vollendet hat.
 
-<sup>2</sup> In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter, welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Die vorzeitige Pensionierung erfolgt zu den Bedingungen, wie wenn die versicherte Person das 63. Altersjahr erreicht hätte. Der Arbeitgeber vergütet der Pensionskasse die Mehrbelastung im Deckungskapital. \*
+<sup>2</sup> Eine vorzeitige Pensionierung ab Alter 58 oder eine aufgeschobene Pensionierung bis Alter 70 sind möglich. Die Pensionierung kann auch in Teilschritten erfolgen.
 
-<sup>3</sup> Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber zwecks Erhöhung der Rentenansprüche gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
+<sup>3</sup> In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter, welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Das Altersguthaben der Mitarbeiterin bzw. des Mitarbeiters ist so zu erhöhen, dass dieselbe Rente resultiert, wie sie im Alter 65 unter Einrechnung eines Zinses von 1% versichert ist. Der Arbeitgeber vergütet der Pensionskasse die hierzu notwendige Einmaleinlage.
+
+<sup>4</sup> Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber zwecks Erhöhung der Rentenansprüche gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
+
+<sup>5</sup> Für Schichtdienstleistende, die nach Wirksamwerden des neuen Pensionskassengesetzes und spätestens 2036 mit Alter 64 oder früher in Pension gehen, leistet der Arbeitgeber eine Einmaleinlage. Diese beträgt 17% des durchschnittlich versicherten Schichtlohns, multipliziert mit den vollen in der PKBS vor dem 1. Januar 2008 zurückgelegten Beitragsjahren. Die Beitragsjahre zählen frühestens ab Alter 25. Der durchschnittliche Schichtlohn bestimmt sich als Summe der seit 1. Januar 2008 von Arbeitgeber auf den Schichtzulagen geleisteten Sparbeiträge, dividiert durch 17% und die Anzahl Jahre seit 1. Januar 2008. Allfällige Besitzstandsleistungen werden bis fünf Jahre nach Wirksamwerden des neuen Pensionskassengesetzes voll in Abzug gebracht, für weitere fünf Jahre mit linear sinkendem Anteil. \*
 
 ###### § 36
 
@@ -407,9 +411,6 @@ KB 20.11.1999
 | 28.06.2007 | 01.01.2008 | § 27 | totalrevidiert | - |
 | 28.06.2007 | 01.01.2008 | § 34 | Titel geändert | - |
 | 28.06.2007 | 01.01.2008 | § 34 Abs. 1 | geändert | - |
-| 28.06.2007 | 01.01.2008 | § 35 | Titel geändert | - |
-| 28.06.2007 | 01.01.2008 | § 35 Abs. 1 | geändert | - |
-| 28.06.2007 | 01.01.2008 | § 35 Abs. 2 | geändert | - |
 | 14.01.2009 | 01.01.2009 | § 13 Abs. 1 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 16 Abs. 3 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 40 Abs. 1 | geändert | - |
@@ -421,6 +422,7 @@ KB 20.11.1999
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 1 | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 3 | aufgehoben | - |
 | 10.04.2013 | 01.10.2013 | § 19a | eingefügt | - |
+| 04.06.2014 | 01.01.2016 | § 35 Abs. 5 | eingefügt | KB 12.06.2014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -437,9 +439,7 @@ KB 20.11.1999
 | § 27 | 28.06.2007 | 01.01.2008 | totalrevidiert | - |
 | § 34 | 28.06.2007 | 01.01.2008 | Titel geändert | - |
 | § 34 Abs. 1 | 28.06.2007 | 01.01.2008 | geändert | - |
-| § 35 | 28.06.2007 | 01.01.2008 | Titel geändert | - |
-| § 35 Abs. 1 | 28.06.2007 | 01.01.2008 | geändert | - |
-| § 35 Abs. 2 | 28.06.2007 | 01.01.2008 | geändert | - |
+| § 35 Abs. 5 | 04.06.2014 | 01.01.2016 | eingefügt | KB 12.06.2014 |
 | § 40 Abs. 1 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 40 Abs. 3 | 18.01.2006 | 01.01.2006 | geändert | - |
 | § 41 Abs. 5 | 18.01.2006 | 01.01.2006 | geändert | - |
