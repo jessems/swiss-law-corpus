@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "256"
 title: "Verordnung über die öffentlichen Beurkundungen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/55737/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/184692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10498"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 256
 Verordnung
 über die öffentlichen Beurkundungen
 (Beurkundungsverordnung, BeurkV)
-vom 24. November 1973 (Stand 1. Juni 2013)
+vom 24. November 1973 (Stand 1. Januar 2016)
 
 Das Obergericht des Kantons Luzern,
 in Vollziehung der §§ 7 Abs. 2, 8 Abs. 2, 15 Abs. 1, 31 Abs. 2, 53 Abs. 3, 54 Abs. 3,
@@ -26,7 +26,7 @@ beschliesst:
 Ernennung zum Notar
 a. Gesuch
 1
-Das Gesuch um Ernennung zum Notar ist dem Kantonsgericht 2 auf einem von der
+Das Gesuch um Ernennung zum Notar ist dem Kantonsgericht2 auf einem von der
 Kantonsgerichtskanzlei zu beziehenden Formular einzureichen.
 2
 
@@ -75,7 +75,7 @@ Weitere Abklärungen bleiben vorbehalten.
 
 b. Beeidigung
 
-Sind die Voraussetzungen nach § 5 des Beurkundungsgesetzes 3 und § 1 der Beurkundungsverordnung erfüllt, so hat der Bewerber vor dem Kantonsgericht den Eid oder das
+Sind die Voraussetzungen nach § 5 des Beurkundungsgesetzes3 und § 1 der Beurkundungsverordnung erfüllt, so hat der Bewerber vor dem Kantonsgericht den Eid oder das
 Gelübde abzulegen.
 1
 
@@ -96,15 +96,12 @@ Ausübung der Beurkundungstätigkeit aufzukommen hat. Die Versicherungspflicht
 ist auf die Fälle beschränkt, in denen der Notar nach Haftungsnormen luzernischen oder schweizerischen Rechts belangt wird. Die Gültigkeit der Versicherung
 darf örtlich nicht eingeschränkt sein. Der Versicherungsschutz hat sich insbesondere auch auf solche Schadenfälle zu beziehen, die während der Versicherungsdauer verursacht, aber erst nach deren Ablauf bekannt und angemeldet werden
 (Nachhaftung).
-b. * Die Versicherungssumme muss mindestens zwei Millionen Franken betragen.
+b. * Die Versicherungssumme muss mindestens zwei Millionen Franken pro Jahr betragen.
 c. * Der Selbstbehalt darf 5% und maximal 5000 Franken nicht übersteigen. Von einer
 Beschränkung des Selbstbehalts kann abgesehen werden, solange gewährleistet
 ist, dass der Versicherer der geschädigten Drittperson eine Ersatzleistung direkt
 ausrichtet, die von einem Selbstbehalt von 5% der Versicherungsentschädigung,
 jedoch höchstens 5000 Franken ausgeht.
-d.
-Die «Besonderen Bedingungen» müssen folgenden Text enthalten: «Der Versicherungsnehmer ermächtigt den Versicherer, das Aussetzen oder Aufhören der
-Versicherung dem Kantonsgericht des Kantons Luzern mitzuteilen.»
 1
 
 3
@@ -115,8 +112,11 @@ Nr. 256
 
 3
 
-2
+d.
 
+Die «Besonderen Bedingungen» müssen folgenden Text enthalten: «Der Versicherungsnehmer ermächtigt den Versicherer, das Aussetzen oder Aufhören der
+Versicherung dem Kantonsgericht des Kantons Luzern mitzuteilen.»
+2
 Das Vorhandensein dieser Voraussetzung ist mit einer Bescheinigung des Versicherers
 (Versicherungsnachweis) zu erbringen.
 
@@ -180,7 +180,6 @@ die Abschriften der Protesturkunden (Art. 1040 Abs. 3, 1098 Abs. 1 und 1128
 OR4);
 b.
 eine Abschrift der übrigen öffentlichen Urkunden, ausgenommen solche, die dauernd bei einem Registeramt bleiben, sowie amtliche Beglaubigungen;
-c. * die Vollmachten von Stellvertretern und andere Belege, wie Zustimmungserklärungen von Ehegatten oder eingetragenen Partnern und behördliche Genehmigungen, soweit sie nicht bei einem Registeramt oder einer anderen Amtsstelle eingereicht werden müssen.
 1
 
 4
@@ -191,8 +190,10 @@ SR 220. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 256
 
-2
+c. *
 
+die Vollmachten von Stellvertretern und andere Belege, wie Zustimmungserklärungen von Ehegatten oder eingetragenen Partnern und behördliche Genehmigungen, soweit sie nicht bei einem Registeramt oder einer anderen Amtsstelle eingereicht werden müssen.
+2
 Die Aktensammlung ist zweckmässig anzulegen, diejenige der Abschriften der Protesturkunden in der Zeitfolge geordnet (Art. 1040 Abs. 3 OR).
 3
 
@@ -253,15 +254,13 @@ a.
 die das Geschäft bezeichnende Überschrift;
 b.
 die Personalien der Parteien, nämlich
-1. * bei natürlichen Personen: Vornamen und Namen (gemäss amtlicher
-Schreibweise), Geburtsdatum, Heimatort, Wohnort und Adresse. Bei
-Rechtsgeschäften des Grundstückverkehrs ist zusätzlich anzugeben, ob die
-Person verheiratet oder nicht verheiratet ist bzw. ob sie in eingetragener
-Partnerschaft lebt,
-2.
-bei Kollektiv- und Kommanditgesellschaften sowie juristischen Personen:
-Firma oder Name, Sitz, Art der Gesellschaft, Geschäftslokal bzw. Domizil,
-handelndes Organ und für dieses handelnde Personen (Vornamen und Namen) sowie Angabe, wie die Vertretungsbefugnis nachgewiesen wurde;
+1. * für natürliche Personen: Namen und Vornamen (gemäss amtlicher Schreibweise), Geburtsdatum, Geschlecht, Wohnort und Adresse, Heimatort oder
+Staatsangehörigkeit. Bei Rechtsgeschäften des Grundstückverkehrs ist zusätzlich anzugeben, ob die Person verheiratet oder nicht verheiratet ist bzw.
+ob sie in eingetragener Partnerschaft lebt,
+2. * für juristische Personen sowie Kollektiv- und Kommanditgesellschaften:
+Firma oder Name, Sitz, Rechtsform, wenn diese nicht aus der Firma oder
+dem Namen hervorgeht, Unternehmens-Identifikationsnummer (UID), Geschäftslokal bzw. Domizil, handelndes Organ und für dieses handelnde Personen (Namen und Vornamen) sowie Angabe, wie die Vertretungsbefugnis
+nachgewiesen wurde;
 c.
 die Personalien des Stellvertreters, nämlich
 1.
@@ -285,16 +284,16 @@ welcher zur Anwendung des ausserordentlichen Verfahrens führte, in der Urkunde 
 Die im Beurkundungsgesetz und in dieser Verordnung enthaltenen Vorschriften über
 die besonderen Verfahren bleiben vorbehalten.
 
+6
+
+Nr. 256
+
 § 11a *
 
 Beilagen
 Beilagen sind Dokumente, die nicht in die öffentliche Urkunde integriert sind, auf die
 aber verwiesen wird. Sie müssen bei der öffentlichen Beurkundung vorliegen und werden nicht vorgelesen.
 1
-
-6
-
-Nr. 256
 
 2
 
@@ -363,10 +362,10 @@ Nr. 256
 § 15
 
 Mängel, die nicht Gültigkeitserfordernisse betreffen
-Fehlen nach vollzogener Beurkundung Angaben, die nach den Vorschriften des Zivilrechtes für die Gültigkeit nicht erforderlich sind (wie über Katasterschatzung, Brandversicherung5, Dienstbarkeiten, Grundlasten, Grundpfandrechte, Vormerkungen, Anmerkungen), oder erweisen sich solche Angaben als unrichtig, so bedarf die Ergänzung oder
+Fehlen nach vollzogener Beurkundung Angaben, die nach den Vorschriften des Zivilrechtes für die Gültigkeit nicht erforderlich sind (wie über Katasterwert, Gebäudeversicherungswert, Dienstbarkeiten, Grundlasten, Grundpfandrechte, Vormerkungen, Anmerkungen), oder erweisen sich solche Angaben als unrichtig, so bedarf die Ergänzung oder
 Änderung einer schriftlichen Erklärung der betroffenen Partei, dass sie davon Kenntnis
 erhalten habe und, sofern die Eintragung in ein Register notwendig ist, dass sie dieser
-trotz der neuen Sachlage zustimme.
+trotz der neuen Sachlage zustimme. *
 1
 
 § 16
@@ -374,61 +373,41 @@ trotz der neuen Sachlage zustimme.
 Mängel registertechnischer Art
 Fehlen nach vollzogener Beurkundung Angaben, welche nur registertechnischer Art
 sind, wie die Angabe des Heimatortes oder des Geburtsdatums oder die Bezeichnung des
-Erwerbstitels, oder erweisen sich solche Angaben als unrichtig, so kann der Notar von
-sich aus auf der öffentlichen Urkunde die entsprechenden Ergänzungen oder Korrekturen am Rande oder im Text oder in einem Nachtrag mit seiner Unterschrift und dem Datum der Vornahme sowie mit Siegel oder Stempel bescheinigen.
+Erwerbsgrundes, oder erweisen sich solche Angaben als unrichtig, so kann der Notar
+von sich aus auf der öffentlichen Urkunde die entsprechenden Ergänzungen oder Korrekturen am Rande oder im Text oder in einem Nachtrag mit seiner Unterschrift und
+dem Datum der Vornahme sowie mit Siegel oder Stempel bescheinigen. *
 1
 
 4 Zusätzliche Vorschriften für Rechtsgeschäfte des
 Grundstückverkehrs
 § 17
 
-Veräusserungsvertrag *
-Das zu veräussernde Grundstück ist mit der Grundstücknummer sowie mit der
-Gemeinde zu bezeichnen, in der es liegt, in der Gemeinde Luzern überdies mit dem
-Ufer (r. U. oder l. U.). *
+Veräusserung *
+Das zu veräussernde Grundstück ist mit der Grundstücknummer sowie mit dem Grundbuch, in welchem es aufgeführt ist, zu bezeichnen, im Grundbuch Luzern überdies mit
+dem Ufer (r. U. oder l. U.). *
 1
 
 2
 
-Der Vertrag hat ferner zu enthalten:
-a.
-die Plannummer, die Ortsbezeichnung, die Fläche und die Beschreibung laut
-Hauptbuchblatt;
-b.
-die Katasterschatzung und gegebenenfalls die Schatzung nach LEG 6 sowie die
-Brandversicherungssumme 7;
-c.
-die Bezeichnung des Erwerbstitels des Veräusserers;
+Die öffentliche Urkunde hat ferner in der Regel einen datierten, vollständigen und aktuellen Grundbuchauszug beziehungsweise ein Gravis-Datenblatt mit folgendem Beschrieb zu enthalten: *
+a. * Plannummer, Ortsbezeichnung, E-Grid, Fläche und Beschreibung laut Hauptbuchblatt;
+b. * Kataster- und Gebäudeversicherungswert;
+c. * Bezeichnung des Erwerbsgrundes des Veräusserers;
 d.
 die Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen und Anmerkungen laut Hauptbuchblatt;
-5
-
-6
-
-7
-
-Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr.
-750), ist der Ausdruck «Brandversicherung» überholt; neue Bezeichnung: «Gebäudeversicherung».
-Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940
-(SR 211.412.12).
-Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977
-(SRL Nr. 750), ist der Ausdruck «Brandversicherungssumme» überholt; neue Bezeichnung: «Gebäudeversicherungssumme».
+e. * die Vertragsbestimmungen, worunter der Zeitpunkt des Beginnes von Nutzen und
+Schaden, sowie, bei entgeltlichen Verträgen, der Preis und die Zahlungsweise.
+3
+Allfällige erst im Tagebuch eingeschriebene Anmeldungen sind bei den nach Absatz 2
+zu machenden Angaben zu berücksichtigen, aber als solche zu bezeichnen.
 
 8
 
 Nr. 256
 
-e.
-
-die Vertragsbestimmungen, worunter den Zeitpunkt des Beginnes von Nutzen und
-Schaden, sowie, bei entgeltlichen Verträgen, den Preis und die Zahlungsweise.
-3
-Allfällige erst im Tagebuch eingeschriebene Anmeldungen sind bei den nach Absatz 2
-zu machenden Angaben zu berücksichtigen, aber als solche zu bezeichnen.
 4
 
-Entspricht die im Hauptbuchblatt enthaltene Beschreibung nicht mehr den tatsächlichen Verhältnissen, so ist dies zu erwähnen; desgleichen, wenn Katasterschatzung oder
-Brandversicherungssumme 8 ausstehen.
+Entspricht die im Hauptbuchblatt enthaltene Beschreibung nicht mehr den tatsächlichen Verhältnissen, so ist dies zu erwähnen; desgleichen, wenn Kataster- oder Gebäudeversicherungswert ausstehen. *
 
 § 18 *
 
@@ -444,7 +423,8 @@ vom Nachführungsgeometer erstellten Mutationsplanes zu beurkunden. *
 2
 
 Soll die abzutrennende Fläche einem andern Grundstück zugeteilt werden, so ist dieses
-Grundstück zu nennen.
+Grundstück ebenfalls aufzuführen. Die Bereinigung der Dienstbarkeiten, Vormerkungen
+und Anmerkungen der betroffenen Grundstücke richtet sich nach § 20. *
 3
 
 Der Mutations- bzw. Vermessungsplan ist von den Urkundsparteien zu unterschreiben
@@ -457,120 +437,82 @@ massgebend.
 
 § 20
 
-Kleine Grundstücke
-Werden unter angrenzenden Grundstücken verschiedener Eigentümer Flächen von je
-nicht mehr als 500 m² abgetauscht oder wird eine Fläche von gleichem Ausmass und einem Wert von nicht mehr als 2000 Franken erworben, so kann die Beurkundung auf Verlangen der Urkundsparteien im abgekürzten Verfahren erfolgen, sofern nicht gleichzeitig
-Dienstbarkeiten, Grundlasten oder Grundpfandrechte errichtet werden.
+Bereinigung von Dienstbarkeiten, Vormerkungen und Anmerkungen *
+Wird bei der Veräusserung von Grundeigentum ein Teil eines Grundstückes abgetrennt
+und einem andern Grundstück zugeteilt, so ist jedes Teilstück (Abgangs- und Zugangsgrundstück) gemäss den Vorschriften von Art. 974a und 974b ZGB5 zu bereinigen. Dasselbe gilt, wenn ein Grundstück geteilt oder Grundstücke vereinigt werden. Gesamtanträge sind nicht zulässig. *
 1
 
 2
 
-Der Vertrag hat zu enthalten:
-a.
-die Grundstücknummer gemäss Plan, gegebenenfalls die Nummer des Grundstückes, von dem die Fläche abgetrennt, und diejenige des Grundstückes, dem sie
-zugeteilt wird;
-b.
-die Fläche gemäss Plan;
-c.
-die Bezeichnung des Erwerbstitels des Veräusserers;
-d.
-die Vertragsbestimmungen, worunter den Zeitpunkt des Überganges von Nutzen
-und Schaden, sowie, beim Kaufvertrag, den Preis und die Zahlungsweise;
+…*
 
-8
-
-Gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr.
-750), ist der Ausdruck «Brandversicherungssumme» überholt; neue Bezeichnung: «Gebäudeversicherungssumme».
-
-Nr. 256
-
-9
-
-e. *
-
-die Erklärung des Erwerbers, dass er vom Grundbuch Kenntnis genommen habe
-und auf besondere Aufführung der Dienstbarkeiten und Grundlasten, Grundpfandrechte, Vormerkungen und Anmerkungen verzichte.
 3
-Der Notar hat die Urkundsparteien auf die Bedeutung der Abkürzung gemäss Absatz 2e
-aufmerksam zu machen und zu bescheinigen, dass dies geschehen ist.
+
+…*
 
 § 21
 
 Übernahme von Grundpfandschulden
 Übernimmt der Erwerber bei der Veräusserung eines Grundstückes die Schuldpflicht
-für auf dem Grundstück haftende Grundpfandrechte, so hat der Notar bei der Anmeldung die Adressen der Grundpfandgläubiger anzugeben.
+für auf dem Grundstück haftende Grundpfandrechte, so hat der Notar bei der Anmeldung die Adressen sämtlicher Grundpfand- und Fahrnispfandgläubiger sowie der Nutzniesser an Grundpfandforderungen anzugeben. *
 1
 
 § 22
 
-Errichtung von Dienstbarkeiten
-Werden in einem Vertrag auf Übertragung von Grundeigentum Dienstbarkeiten errichtet, so muss aus dem Vertrag klar hervorgehen, in welcher Art und in welchem Umfang
-das Grundstück dem Berechtigten dienstbar gemacht werden soll.
+Dienstbarkeiten *
+Werden Dienstbarkeiten errichtet, so hat aus der öffentlichen Urkunde klar hervorzugehen, in welcher Art und in welchem Umfang das Grundstück dem Berechtigten dienstbar
+gemacht werden soll. *
 1
+
+5
+
+SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 256
+
+9
 
 2
 
-Soll sich die Ausübung einer Dienstbarkeit auf eine bestimmte Fläche des belasteten
-oder berechtigten Grundstückes beschränken, so ist anzugeben, auf welche Teile sich die
-Dienstbarkeit bezieht.
+Beschränkt sich die Ausübung einer Dienstbarkeit auf einen Teil des Grundstückes und
+ist die örtliche Lage im Rechtsgrundausweis nicht genügend bestimmbar umschrieben,
+so ist sie in einem Auszug des Planes für das Grundbuch zeichnerisch darzustellen. Dieser ist von den Urkundsparteien zu unterschreiben und vom Notar zu datieren, zu unterschreiben und mit seinem Stempel zu versehen. *
 3
 
-Gegebenenfalls ist die nach Absatz 1 oder 2 vorzunehmende Umschreibung mit einer
-zeichnerischen Darstellung zu ergänzen. Diese ist von den Urkundsparteien zu unterschreiben und vom Notar zu datieren und zu unterschreiben sowie mit seinem Siegel
-oder Stempel zu versehen.
+…*
 
-§ 23
+§ 23 *
 
-In das Grundbuch aufzunehmende Vertragsbestimmungen
-Vertragsbestimmungen, die in das Grundbuch aufgenommen werden sollen, sind eindeutig zu bezeichnen und unter Angabe des belasteten und berechtigten Grundstückes
-anzumelden.
-1
+…
 
-§ 24
+§ 24 *
 
-Bereinigung von Rechten, Vormerkungen und Anmerkungen
-Wird bei der Veräusserung von Grundeigentum ein Teil eines Grundstückes abgetrennt,
-so hat der Notar darauf zu dringen, dass die beschränkten dinglichen Rechte, Vormerkungen und Anmerkungen bereinigt werden.
-1
-
-2
-
-Dasselbe gilt, wenn Grundstücke vereinigt werden.
+…
 
 § 25
 
 Sinngemässe Anwendung bei andern Rechtsgeschäften
-
-Werden Miteigentumsanteile an Grundstücken (Art. 646 ff., Art. 712a ff. ZGB 9) veräussert, soll der Vertrag auch die Angaben über das Grundstück selbst enthalten.
+Werden Miteigentumsanteile an Grundstücken (Art. 646 ff., Art. 712a ff. ZGB) veräussert, soll die öffentliche Urkunde auch die Angaben über das Grundstück selbst enthalten. *
 1
-
-9
-
-SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-10
-
-Nr. 256
 
 2
 
 Werden in das Grundbuch aufgenommene selbständige und dauernde Rechte veräussert
-(Art. 779, 780 ZGB), soll der Vertrag auch die Angaben über das belastete Grundstück
-enthalten.
+(Art. 779, 780 ZGB), soll die öffentliche Urkunde auch die Angaben über das belastete
+Grundstück enthalten. *
 3
 
 Bildet bei der Errichtung einer Stiftung unter Lebenden ein Grundstück Gegenstand
 des der Stiftung zu widmenden Vermögens, so genügt die Angabe der Grundstücknummer, der Beschreibung und der Gesamtsumme der Grundpfandrechte. Wird damit die Errichtung oder Änderung beschränkter dinglicher Rechte verbunden, so sind auch die übrigen Vorschriften über die Übertragung von Grundeigentum sinngemäss anzuwenden.
-Führt ein Ehevertrag (Art. 184 ZGB) oder ein Vermögensvertrag (Art. 25 PartG 10) zur
+Führt ein Ehevertrag (Art. 184 ZGB) oder ein Vermögensvertrag (Art. 25 PartG 6) zur
 Begründung oder Änderung dinglicher Rechte an einem Grundstück, so ist sinngemäss
 nach Absatz 3 vorzugehen. *
 4
 
 § 26 *
+§ 27
 
 …
-
-§ 27
 
 Begründung von Stockwerkeigentum
 Die öffentliche Urkunde über die Begründung von Stockwerkeigentum durch Begründungsvertrag (Art. 712d Abs. 2 Ziff. 1 ZGB) hat zu enthalten:
@@ -578,42 +520,38 @@ a. * die Angaben nach § 17 Abs. 1, Abs. 2a–d, Abs. 3 und 4;
 b.
 gegebenenfalls die Erklärung über die Bildung von Miteigentumsanteilen (Art.
 712d Abs. 2 Ziff. 2 ZGB);
-c.
-die Erklärung der Miteigentümer über die Ausgestaltung ihrer Miteigentumsanteile zu Stockwerkeigentum (Art. 712e ZGB in Verbindung mit Art. 33b Abs. 1
-GBV11);
-d.
-gegebenenfalls die Einräumung des Vorkaufsrechtes nach Art. 712c Abs. 1 ZGB;
-e.
-gegebenenfalls die Einräumung des Einspracherechtes nach Art. 712c Abs. 2
-ZGB;
-f.
-gegebenenfalls die Erklärung, das Stockwerkeigentum werde vor Erstellung des
-Gebäudes begründet (Art. 33c Abs. 2 GBV).
-2
-Die öffentliche Urkunde über die Bildung von Stockwerkeigentum durch Begründungserklärung (Art. 712d Abs. 2 Ziff. 2 ZGB) hat zu enthalten:
-a. * die Angaben nach § 17 Abs. 1, Abs. 2a–d, Abs. 3 und 4;
-b.
-die Erklärung über die Aufteilung in Miteigentumsanteile und die Ausgestaltung
-zu Stockwerkeigentum (Art. 712e ZGB in Verbindung mit Art. 33b Abs. 1 GBV);
-c.
-gegebenenfalls die Einräumung des Vorkaufsrechtes nach Art. 712c Abs. 1 ZGB;
-d.
-gegebenenfalls die Einräumung des Einspracherechtes nach Art. 712c Abs. 2
-ZGB;
-e.
-gegebenenfalls die Erklärung, das Stockwerkeigentum werde vor Errichtung des
-Gebäudes begründet (Art. 33c Abs. 2 GBV).
+c. * die Erklärung der Miteigentümer über die Ausgestaltung ihrer Miteigentumsanteile zu Stockwerkeigentum (Art. 712e ZGB in Verbindung mit Art. 68 Abs. 1
+GBV7);
 1
 
-10
-11
+6
 
 SR 211.231
-V betreffend das Grundbuch vom 22. Februar 1910 (SR 211.432.1). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+10
 
 Nr. 256
 
-11
+d.
+e.
+
+gegebenenfalls die Einräumung des Vorkaufsrechtes nach Art. 712c Abs. 1 ZGB;
+gegebenenfalls die Einräumung des Einspracherechtes nach Art. 712c Abs. 2
+ZGB;
+f. * gegebenenfalls die Erklärung, das Stockwerkeigentum werde vor Erstellung des
+Gebäudes begründet (Art. 69 Abs. 1 GBV).
+2
+Die öffentliche Urkunde über die Bildung von Stockwerkeigentum durch Begründungserklärung (Art. 712d Abs. 2 Ziff. 2 ZGB) hat zu enthalten:
+a. * die Angaben nach § 17 Abs. 1, Abs. 2a–d, Abs. 3 und 4;
+b. * die Erklärung über die Aufteilung in Miteigentumsanteile und die Ausgestaltung
+zu Stockwerkeigentum (Art. 712e ZGB in Verbindung mit Art. 68 Abs. 1 GBV);
+c.
+gegebenenfalls die Einräumung des Vorkaufsrechtes nach Art. 712c Abs. 1 ZGB;
+d.
+gegebenenfalls die Einräumung des Einspracherechtes nach Art. 712c Abs. 2
+ZGB;
+e. * gegebenenfalls die Erklärung, das Stockwerkeigentum werde vor Errichtung des
+Gebäudes begründet (Art. 69 Abs. 1 GBV).
 
 § 28
 
@@ -624,28 +562,35 @@ b.
 die Vereinbarungen über den Inhalt und Umfang des Baurechtes (Art. 779b ZGB);
 c.
 die Vereinbarung über die Dauer des Baurechtes (Art. 779l ZGB);
-d.
-den Antrag auf Aufnahme in das Grundbuch als Dienstbarkeit, gegebenenfalls als
-Grundstück (Art. 779 ZGB, Art. 7 GBV);
-e.
-gegebenenfalls Vereinbarungen über die Höhe der Entschädigung beim Heimfall
+d. * den Antrag auf Aufnahme in das Grundbuch als Dienstbarkeit, gegebenenfalls als
+Grundstück (Art. 779 ZGB, Art. 22 GBV);
+e. * gegebenenfalls Vereinbarungen über die Höhe der Entschädigung beim Heimfall
 und das Verfahren zu ihrer Festsetzung sowie über die Aufhebung der Entschädigungspflicht und über die Wiederherstellung des ursprünglichen Zustandes der
-Liegenschaft (Art. 779e ZGB);
-f.
-gegebenenfalls Vereinbarungen über die Aufhebung oder Abänderung des gesetzlichen Vorkaufsrechtes (Art. 682 Abs. 2 und 3 ZGB);
-g.
-gegebenenfalls die Errichtung eines Pfandrechtes des Grundeigentümers nach Art.
-779i ZGB.
+Liegenschaft (Art. 779d ZGB);
+f. * gegebenenfalls Vereinbarungen über die Aufhebung oder Abänderung des gesetzlichen Vorkaufsrechtes (Art. 681b ZGB);
+g. * gegebenenfalls die Errichtung eines Pfandrechtes des Grundeigentümers nach
+Art. 779i ZGB;
+h. * gegebenenfalls weitere vertragliche Bestimmungen nach Art. 779b Abs. 2 ZGB.
 2
 Sie soll ferner eine allfällige Gegenleistung (Baurechtszins) des Berechtigten enthalten.
 1
 
+7
+
+Grundbuchverordnung vom 23. September 2011 (SR 211.432.1). Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 256
+
+11
+
 § 29
 
-Grundpfanderrichtungsvertrag
-Die öffentliche Urkunde über die Errichtung eines Grundpfandes hat zu enthalten:
+Grundpfandrechte *
+Die öffentliche Urkunde über die Errichtung und Anpassung von Grundpfandrechten
+hat zu enthalten: *
 a. * die Grundpfandart (Grundpfandverschreibung, Schuldbrief) und beim Schuldbrief
-die Schuldbriefart (Register-Schuldbrief, Papier-Schuldbrief) sowie beim Papier-Schuldbrief zusätzlich die Angabe, ob der Pfandtitel auf eine bestimmte Person oder auf den Inhaber lauten soll;
+die Schuldbriefart (Register-Schuldbrief, Papier-Schuldbrief) sowie beim PapierSchuldbrief zusätzlich die Angabe, ob der Pfandtitel auf eine bestimmte Person
+oder auf den Inhaber lauten soll;
 b. * bei der Kapitalhypothek den Forderungsbetrag in fester Summe (Pfandsumme)
 und den Zinsfuss;
 c.
@@ -654,9 +599,8 @@ d. * die Bezeichnung des Pfandgrundstückes mit Angabe der Grundstücks- und der
 Plannummer sowie die Angabe des Grundbuches, in welchem das Grundstück
 liegt; beim Grundbuch Luzern überdies mit dem Ufer (r. U. oder l. U.);
 e. * die Fläche, die Ortsbezeichnung und die Kulturart des Pfandgrundstückes;
-f. * die Katasterschatzung und die Gebäudeversicherungssumme; stehen sie aus, so ist
-dies zu erwähnen;
-g. * der Erwerbsakt und das Erwerbsdatum;
+f. * den Kataster- und den Gebäudeversicherungswert; stehen sie aus, so ist dies zu erwähnen;
+g. * den Erwerbsgrund und das Erwerbsdatum;
 h.
 die Pfandstelle und den Vorgang;
 i. * die Angabe und den Beschrieb allfälliger Stammliegenschaften.
@@ -668,16 +612,12 @@ Die Vorschriften nach Absatz 1 gelten sinngemäss für die Verpfändung eines Mi
 
 …
 
-12
-
-Nr. 256
-
 5 Zusätzliche Vorschriften für weitere Gegenstände
 § 30a *
 
 Urkunde über eine andere Leistung
-Zuständige Urkundsperson gemäss Artikel 350 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 200812 ist grundsätzlich die Urkundsperson, welche die
-Urkunde ausgefertigt hat und das Original aufbewahrt. Ist diese Urkundsperson abwesend, verhindert, nicht mehr tätig oder sprechen andere Gründe dagegen, kann die berechtigte Person den Antrag bei einer anderen Urkundsperson stellen.
+Zuständige Urkundsperson gemäss Artikel 350 Absatz 1 der Schweizerischen Zivilprozessordnung vom 19. Dezember 20088 ist grundsätzlich die Urkundsperson, welche die
+Urkunde ausgefertigt hat und das Original aufbewahrt. Ist diese Urkundsperson abwesend, verhindert, nicht mehr tätig oder sprechen andere Gründe dagegen, kann die berechtigte Person den Antrag bei einer anderen Urkundsperson stellen. *
 1
 
 § 31
@@ -686,6 +626,14 @@ Versammlungsbeschlüsse
 Wo es der Vorsitzende nicht von sich aus tut, soll der Notar darauf dringen, dass die
 Zahl der Versammlungsteilnehmer und der durch sie vertretenen Rechte einwandfrei ermittelt werden.
 1
+
+8
+
+SR 272. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+12
+
+Nr. 256
 
 § 32
 
@@ -717,14 +665,6 @@ gleichartiger Rechtsgeschäfte zwischen den gleichen Urkundsparteien kann der No
 auf das wiederholte Vorlesen gleichlautender Vertragsteile verzichten.
 1
 
-12
-
-SR 272
-
-Nr. 256
-
-13
-
 § 33b *
 
 Rechtsgeschäfte des Grundstückverkehrs
@@ -741,15 +681,19 @@ die grundbuchtechnischen Registerdaten.
 7 Ausfertigung und Registrierung der öffentlichen
 Urkunden
 § 34 *
-1
 
 Ausfertigungen
-Der Vertrag ist beim Grundbuchamt in einfacher Ausfertigung einzureichen.
+Die öffentliche Urkunde ist beim Grundbuchamt in einfacher Ausfertigung einzureichen. *
+1
 
 2
 
 Die Inhaberobligation mit Grundpfandverschreibung darf nur in zwei Exemplaren
 (Grundbuchamt, Gläubiger) ausgefertigt werden.
+
+Nr. 256
+
+13
 
 § 35
 
@@ -773,10 +717,6 @@ Umfasst eine öffentliche Urkunde mehrere Bogen oder Blätter, so sind diese ent
 mit einer Schnur, welche vom Siegel oder von einer mit dem Stempel der Urkundsperson versehenen Oblate festgehalten wird, zu verbinden, oder es sind auf jedem Bogen
 oder Blatt der Stempel und die Unterschrift der Urkundsperson anzubringen.
 1
-
-14
-
-Nr. 256
 
 8 Aufsichtsbehörde
 8.1 Gemeinsame Verfahrensvorschriften
@@ -809,6 +749,10 @@ Beim schriftlichen Verfahren ordnet der Vorsitzende den erforderlichen Rechtssch
 
 Rechtsschriften sind in genügender Zahl für die Aufsichtsbehörde und jede Gegenpartei, mindestens jedoch im Doppel einzureichen.
 
+14
+
+Nr. 256
+
 § 39
 
 Verhandlungen
@@ -837,15 +781,11 @@ f.
 Datum des Entscheides und des Versandes.
 1
 
-Nr. 256
-
-15
-
 § 41 *
 
 Verfahrenskosten
 Für die Verfahrenskosten gelten sinngemäss die Vorschriften der Verordnung über die
-Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung)13.
+Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung)9.
 1
 
 8.2 Erlöschen, Suspendierung und Wiedererteilung der
@@ -870,13 +810,20 @@ unter Darlegung der Gründe zu stellen.
 
 2
 
+9
+
 Die Aufsichtsbehörde entscheidet nach Abklärung des Sachverhaltes.
+
+SRL Nr. 265
+
+Nr. 256
+
+15
 
 § 44
 
 Sinngemässe Anwendung des Verwaltungsrechtspflegegesetzes
-Im übrigen finden für das Verfahren betreffend Erlöschen, Suspendierung und Wiedererteilung der Befugnis die Vorschriften des Verwaltungsrechtspflegegesetzes 14
-sinngemässe Anwendung.
+Im übrigen finden für das Verfahren betreffend Erlöschen, Suspendierung und Wiedererteilung der Befugnis die Vorschriften des Verwaltungsrechtspflegegesetzes 10 sinngemässe Anwendung. *
 1
 
 8.3 Disziplinarsachen
@@ -886,17 +833,6 @@ sinngemässe Anwendung.
 In Disziplinarsachen wird das Verfahren von Amtes wegen oder auf Anzeige oder auf
 Beschwerde hin eingeleitet und von Amtes wegen fortgesetzt, ausgenommen in Fällen
 nach § 20 Abs. 2 des Beurkundungsgesetzes.
-
-13
-14
-
-SRL Nr. 265
-SRL Nr. 40
-
-16
-
-Nr. 256
-
 2
 
 Anzeige und Beschwerde können schriftlich oder mündlich erfolgen. Erweisen sie sich
@@ -910,8 +846,7 @@ Wer sich auf eine blosse Anzeige beschränkt, ist am Verfahren nicht als Partei 
 Beschwerdeführer ist, wer disziplinarische Massnahmen gegen eine Urkundsperson beantragt.
 5
 
-Das Verfahren richtet sich, soweit diese Verordnung nichts anderes vorsieht,
-sinngemäss nach den Vorschriften des Verwaltungsrechtspflegegesetzes 15.
+Das Verfahren richtet sich, soweit diese Verordnung nichts anderes vorsieht, sinngemäss nach den Vorschriften des Verwaltungsrechtspflegegesetzes. *
 
 8.4 Streit über die Vergütung
 § 46
@@ -930,13 +865,20 @@ Beweismittel anzurufen, auf welche sie sich stützen wollen. Geschieht dies nich
 ersten prozessualen Gelegenheit, so können der säumigen Partei die Mehrkosten auferlegt werden.
 
 § 47 *
+10
 
 …
+
+SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+16
+
+Nr. 256
 
 § 48
 
 Sinngemässe Anwendung der Zivilprozessordnung
-Im übrigen finden auf den Streit über die Vergütung die Vorschriften der Zivilprozessordnung16 sinngemässe Anwendung.
+Im übrigen finden auf den Streit über die Vergütung die Vorschriften der Zivilprozessordnung sinngemässe Anwendung. *
 1
 
 8.5 Streit über das Zurückbehaltungsrecht
@@ -947,16 +889,7 @@ Beim Streit über das Zurückbehaltungsrecht ist das Verfahren mit einem schrift
 Rechtsbegehren bei der Aufsichtsbehörde anhängig zu machen.
 2
 
-15
-16
-
 Für die Fortsetzung des Verfahrens gelten sinngemäss die §§ 46–48.
-SRL Nr. 40
-SR 272
-
-Nr. 256
-
-17
 
 8.6 Entschädigung
 § 50
@@ -964,7 +897,7 @@ Nr. 256
 
 Der Präsident, die Mitglieder und die Ersatzleute erhalten für die Teilnahme an Sitzungen sowie für das Aktenstudium und die Berichterstattung die Entschädigung gemäss
 Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September
-200217. *
+200211. *
 2
 
 Die Entschädigung für den Aktuar wird von der Aufsichtsbehörde festgesetzt.
@@ -977,7 +910,15 @@ Die Entschädigungen werden vierteljährlich ausbezahlt.
 § 51
 1
 
+11
+
 Das Kanzlei- und Rechnungswesen wird von der Kantonsgerichtskanzlei besorgt.
+
+SRL Nr. 73a
+
+Nr. 256
+
+17
 
 9 Übergangs- und Schlussbestimmungen
 § 52
@@ -1001,100 +942,144 @@ Bereits bezogene Protokollbücher dürfen weiter verwendet werden.
 
 Aufhebung bisherigen Rechtes
 § 26 der Verordnung des Obergerichtes über die grundbuchlichen Verrichtungen unter
-dem Protokollsystem vom 4. Februar 196418 wird aufgehoben.
+dem Protokollsystem vom 4. Februar 196412 wird aufgehoben.
 1
 
 § 54
 1
 
-17
-18
+12
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
-SRL Nr. 73a
+
 V XVI 793
 
 18
 
 Nr. 256
 
-Übergangsbestimmung der Änderung vom 30. September 1987 (G 1987 275)
-Die Notare haben die Haftpflichtversicherung entsprechend der neu verlangten minimalen Versicherungssumme (zwei Millionen Franken) bis spätestens 30. Juni 1988 anzupassen.
-
-Nr. 256
-
-19
-
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 § 3 Abs. 1, a.
 § 3 Abs. 1, b.
+§ 3 Abs. 1, b.
 § 3 Abs. 1, c.
 § 6 Abs. 1, c.
 § 11 Abs. 1, b., 1.
+§ 11 Abs. 1, b., 1.
+§ 11 Abs. 1, b., 2.
 § 11a
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 17
 § 17
 § 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2, a.
+§ 17 Abs. 2, b.
+§ 17 Abs. 2, c.
+§ 17 Abs. 2, e.
+§ 17 Abs. 4
 § 18
 § 19 Abs. 1
+§ 19 Abs. 2
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
 § 20 Abs. 2, e.
+§ 20 Abs. 3
+§ 21 Abs. 1
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 23
+§ 24
+§ 25 Abs. 1
+§ 25 Abs. 2
 § 25 Abs. 4
 § 26
 § 27 Abs. 1, a.
+§ 27 Abs. 1, c.
+§ 27 Abs. 1, f.
 § 27 Abs. 2, a.
+§ 27 Abs. 2, b.
+§ 27 Abs. 2, e.
 § 28 Abs. 1, a.
+§ 28 Abs. 1, d.
+§ 28 Abs. 1, e.
+§ 28 Abs. 1, f.
+§ 28 Abs. 1, g.
+§ 28 Abs. 1, h.
+§ 29
+§ 29 Abs. 1
 § 29 Abs. 1, a.
 § 29 Abs. 1, b.
 § 29 Abs. 1, d.
 § 29 Abs. 1, e.
 § 29 Abs. 1, f.
-§ 29 Abs. 1, g.
-§ 29 Abs. 1, i.
-§ 30
-§ 30a
-§ 32 Abs. 2
-Titel 6
-§ 33a
-§ 33b
-§ 34
-§ 41
-§ 47
-§ 50 Abs. 1
 
 Beschlussdatum
 24.11.1973
 03.10.2002
 30.09.1987
+12.10.2015
 20.05.2003
 05.10.2006
 05.10.2006
+12.10.2015
+12.10.2015
 19.08.1998
+12.10.2015
+12.10.2015
+28.11.2005
+12.10.2015
+28.11.2005
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
 28.11.2005
 28.11.2005
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
 28.11.2005
-28.11.2005
-28.11.2005
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
 05.10.2006
 23.08.1999
 28.11.2005
+12.10.2015
+12.10.2015
 28.11.2005
+12.10.2015
+12.10.2015
 28.11.2005
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
 18.06.2012
 03.10.2002
-18.06.2012
-18.06.2012
-18.06.2012
-18.06.2012
-18.06.2012
-28.11.2005
-18.06.2012
-19.08.1998
-19.08.1998
-19.08.1998
-19.08.1998
-28.11.2005
 18.06.2012
 18.06.2012
 18.06.2012
@@ -1103,34 +1088,60 @@ Inkrafttreten
 01.01.1974
 01.04.2003
 01.01.1988
+01.01.2016
 01.06.2003
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
 01.09.1998
+01.01.2016
+01.01.2016
+01.01.2006
+01.01.2016
+01.01.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2006
 01.01.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2006
-01.01.2006
-01.01.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.09.1999
 01.01.2006
+01.01.2016
+01.01.2016
 01.01.2006
+01.01.2016
+01.01.2016
 01.01.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.07.2012
 01.04.2003
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.01.2006
-01.07.2012
-01.09.1998
-01.09.1998
-01.09.1998
-01.09.1998
-01.01.2006
 01.07.2012
 01.07.2012
 01.07.2012
@@ -1142,11 +1153,38 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 aufgehoben
@@ -1159,52 +1197,184 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
-aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
 V XVIII 748
 G 2002 510
 G 1987 275
+G 2015 240
 G 2003 185
 G 2006 263
 G 2006 263
+G 2015 240
+G 2015 240
 G 1998 257
+G 2015 240
+G 2015 240
+G 2005 465
+G 2015 240
+G 2005 465
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
 G 2005 465
 G 2005 465
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
 G 2005 465
-G 2005 465
-G 2005 465
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
 G 2006 263
 G 1999 280
 G 2005 465
+G 2015 240
+G 2015 240
 G 2005 465
+G 2015 240
+G 2015 240
 G 2005 465
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
 G 2012 148
 G 2002 510
 G 2012 148
 G 2012 148
 G 2012 148
+
+Nr. 256
+Element
+§ 29 Abs. 1, f.
+§ 29 Abs. 1, g.
+§ 29 Abs. 1, g.
+§ 29 Abs. 1, i.
+§ 30
+§ 30a
+§ 30a Abs. 1
+§ 32 Abs. 2
+Titel 6
+§ 33a
+§ 33b
+§ 34
+§ 34 Abs. 1
+§ 41
+§ 44 Abs. 1
+§ 45 Abs. 5
+§ 47
+§ 48 Abs. 1
+§ 50 Abs. 1
+
+19
+Beschlussdatum
+12.10.2015
+18.06.2012
+12.10.2015
+18.06.2012
+28.11.2005
+18.06.2012
+12.10.2015
+19.08.1998
+19.08.1998
+19.08.1998
+19.08.1998
+28.11.2005
+12.10.2015
+18.06.2012
+12.10.2015
+12.10.2015
+18.06.2012
+12.10.2015
+18.06.2012
+
+Inkrafttreten
+01.01.2016
+01.07.2012
+01.01.2016
+01.07.2012
+01.01.2006
+01.07.2012
+01.01.2016
+01.09.1998
+01.09.1998
+01.09.1998
+01.09.1998
+01.01.2006
+01.01.2016
+01.07.2012
+01.01.2016
+01.01.2016
+01.07.2012
+01.01.2016
+01.07.2012
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+Fundstelle G
+G 2015 240
 G 2012 148
+G 2015 240
 G 2012 148
 G 2005 465
 G 2012 148
+G 2015 240
 G 1998 257
 G 1998 257
 G 1998 257
 G 1998 257
 G 2005 465
+G 2015 240
 G 2012 148
+G 2015 240
+G 2015 240
 G 2012 148
+G 2015 240
 G 2012 148
 
 20
@@ -1247,6 +1417,32 @@ Beschlussdatum
 18.06.2012
 18.06.2012
 18.06.2012
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
 
 Inkrafttreten
 01.01.1974
@@ -1283,6 +1479,32 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1319,6 +1541,32 @@ Titel 6
 § 41
 § 47
 § 50 Abs. 1
+§ 3 Abs. 1, b.
+§ 11 Abs. 1, b., 1.
+§ 11 Abs. 1, b., 2.
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 2, a.
+§ 17 Abs. 2, b.
+§ 17 Abs. 2, c.
+§ 17 Abs. 2, e.
+§ 17 Abs. 4
+§ 19 Abs. 2
+§ 20
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 21 Abs. 1
+§ 22
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 3
+§ 23
+§ 24
+§ 25 Abs. 1
 
 Änderung
 Erstfassung
@@ -1353,6 +1601,32 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 
@@ -1391,3 +1665,136 @@ G 2012 148
 G 2012 148
 G 2012 148
 G 2012 148
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+
+Nr. 256
+Beschlussdatum
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+12.10.2015
+
+21
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 25 Abs. 2
+§ 27 Abs. 1, c.
+§ 27 Abs. 1, f.
+§ 27 Abs. 2, b.
+§ 27 Abs. 2, e.
+§ 28 Abs. 1, d.
+§ 28 Abs. 1, e.
+§ 28 Abs. 1, f.
+§ 28 Abs. 1, g.
+§ 28 Abs. 1, h.
+§ 29
+§ 29 Abs. 1
+§ 29 Abs. 1, f.
+§ 29 Abs. 1, g.
+§ 30a Abs. 1
+§ 34 Abs. 1
+§ 44 Abs. 1
+§ 45 Abs. 5
+§ 48 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
+G 2015 240
