@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "835.1"
 title: "Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO)"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/835.1/versions/4059/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/835.1/versions/4443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16423"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verwaltungskostenbeiträge der Ausgleichskasse des Kantons Solothurn (AKSO)
 
-Vom 30.08.2010 (Stand 01.01.2013)
+Vom 30.08.2010 (Stand 01.01.2016)
 
 Der Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (AKSO) und der Invalidenversicherungs-Stelle des Kantons Solothurn (nachfolgend: Verwaltungsrat)
 
@@ -29,9 +29,9 @@ beschliesst:
 
 ###### § 2\* Verwaltungskostenbeiträge der Arbeitgebenden
 
-<sup>1</sup> Die Verwaltungskostenbeiträge der Arbeitgebenden an die Ausgleichskasse des Kantons Solothurn werden nach Massgabe der beitragspflichtigen Lohnsumme aus dem Vorjahr in Prozenten der massgebenden Versicherungsbeiträge wie folgt bemessen. Bei einer Lohnsumme bis 200'000 Franken beträgt der Beitragsansatz 4.00%. Bei einer Lohnsumme ab 200'001 Franken bis 500'000 Franken beträgt der Beitragsansatz 3.50%. Bei einer Lohnsumme ab 500'001 Franken bis 1’000'000 Franken beträgt der Beitragsansatz 3.00%. Bei einer Lohnsumme ab 1’000'001 Franken bis 2'000'000 Franken beträgt der Beitragsansatz 1.80%. Bei einer Lohnsumme ab 2'000'001 Franken bis 4’000'000 Franken beträgt der Beitragsansatz 1.70%. Bei einer Lohnsumme ab 4'000'001 Franken bis 10'000'000 Franken beträgt der Beitragsansatz 1.60% und bei einer Lohnsumme ab 10'000'001 Franken beträgt der Beitragsansatz 1.45%.\*
+<sup>1</sup> Die Verwaltungskostenbeiträge der Arbeitgebenden an die Ausgleichskasse des Kantons Solothurn werden nach Massgabe der beitragspflichtigen Lohnsumme aus dem Vorjahr in Prozenten der massgebenden Versicherungsbeiträge wie folgt bemessen. Bei einer Lohnsumme bis 200'000 Franken beträgt der Beitragsansatz 4.00%. Bei einer Lohnsumme ab 200'001 Franken bis 500'000 Franken beträgt der Beitragsansatz 3.30%. Bei einer Lohnsumme ab 500'001 Franken bis 1’000'000 Franken beträgt der Beitragsansatz 2.80%. Bei einer Lohnsumme ab 1’000'001 Franken bis 2'000'000 Franken beträgt der Beitragsansatz 1.55%. Bei einer Lohnsumme ab 2'000'001 Franken bis 4’000'000 Franken beträgt der Beitragsansatz 1.45%. Bei einer Lohnsumme ab 4'000'001 Franken bis 10'000'000 Franken beträgt der Beitragsansatz 1.35% und bei einer Lohnsumme ab 10'000'001 Franken beträgt der Beitragsansatz 1.20%.\*
 
-<sup>2</sup> Alle Arbeitgebenden mit einer Lohnsumme ab 2'000'001 Franken erhalten eine Reduktion um 0,25% auf dem Beitragsansatz, wenn sie die Lohnmeldung elektronisch der AKSO übermitteln und dadurch eine automatisierte Weiterverarbeitung möglich ist.\*
+<sup>2</sup> Alle Arbeitgebenden erhalten eine Reduktion um 0.30% auf dem Beitragsansatz, wenn sie die Lohnmeldung elektronisch der AKSO übermitteln und dadurch eine automatisierte Weiterverarbeitung möglich ist.\*
 
 ###### § 3 Verwaltungskostenbeiträge der Selbstständigerwerbenden und der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender\*
 
@@ -64,6 +64,8 @@ GS 105, 173
 | 28.11.2011 | 01.01.2012 | § 3 Abs. 1 | geändert | GS 2011, 64 |
 | 23.11.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 2012, 79 |
 | 23.11.2012 | 01.01.2013 | § 2 Abs. 2 | eingefügt | GS 2012, 79 |
+| 24.08.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | GS 2015, 43 |
+| 24.08.2015 | 01.01.2016 | § 2 Abs. 2 | geändert | GS 2015, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -73,7 +75,9 @@ GS 105, 173
 | § 1 Abs. 1 | 28.11.2011 | 01.01.2012 | geändert | GS 2011, 64 |
 | § 2 | 15.11.2010 | 01.01.2011 | totalrevidiert | - |
 | § 2 Abs. 1 | 23.11.2012 | 01.01.2013 | geändert | GS 2012, 79 |
+| § 2 Abs. 1 | 24.08.2015 | 01.01.2016 | geändert | GS 2015, 43 |
 | § 2 Abs. 2 | 23.11.2012 | 01.01.2013 | eingefügt | GS 2012, 79 |
+| § 2 Abs. 2 | 24.08.2015 | 01.01.2016 | geändert | GS 2015, 43 |
 | § 3 | 28.11.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 64 |
 | § 3 Abs. 1 | 28.11.2011 | 01.01.2012 | geändert | GS 2011, 64 |
 
