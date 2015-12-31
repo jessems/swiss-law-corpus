@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800b"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/2200/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800b/versions/2628/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11631"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Spitalgesetz
 
-vom 22.11.2011 (Stand 01.01.2015)
+vom 22.11.2011 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -118,9 +118,19 @@ beschliesst:
 
 ###### § 15 Entschädigung
 
-<sup>1</sup> Die Mitglieder der Spitalräte erhalten eine jährliche Grundentschädigung von 5000 bis 15 000 Franken, der Präsident oder die Präsidentin erhält eine solche von 20 000 bis 35 000 Franken sowie eine pauschale Entschädigung für Reisespesen bis maximal 3000 Franken. Zudem werden ein Sitzungsgeld von 500 Franken für Spitalratssitzungen und Sitzungen der Ausschüsse sowie eine pauschale Spesenentschädigung von maximal 150 Franken pro Sitzung ausgerichtet.
+<sup>1</sup> Die jährliche Grundentschädigung beträgt: \*
 
-<sup>2</sup> Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
+- a. \* für Mitglieder 8500 bis 20 000 Franken;
+- b. \* für den Präsidenten oder die Präsidentin 20 000 bis 50 000 Franken zuzüglich einer pauschalen Entschädigung für Reisespesen bis maximal 3000 Franken;
+- c. \* für den Vizepräsidenten oder die Vizepräsidentin des Spitalrates des Luzerner Kantonsspitals 22 000 Franken.
+
+Die Höhe der Grundentschädigung wird im Wahlakt festgelegt.
+
+<sup>2</sup> Den Mitgliedern des Spitalrates werden zusätzlich ausgerichtet: \*
+
+- a. \* ein Sitzungsgeld von 600 Franken für Sitzungen des Spitalrates;
+- b. \* eine Entschädigung von 100 bis 200 Franken pro Stunde für Sitzungen der Ausschüsse oder für Zusatzleistungen;
+- c. \* eine Entschädigung der Spesen nach Aufwand oder maximal 150 Franken als Pauschale pro Tag.
 
 ## 3.2 Investitionsplanung
 
@@ -156,12 +166,28 @@ G 2011 340
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | G 2011 340 |
+| § 15 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
+| § 15 Abs. 1, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 1, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 1, c. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | G 2015 371 |
+| § 15 Abs. 2, a. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 2, b. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
+| § 15 Abs. 2, c. | 15.12.2015 | 01.01.2016 | eingefügt | G 2015 371 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.11.2011 | 01.01.2012 | Erlass | Erstfassung | G 2011 340 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1 | geändert | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1, a. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1, b. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 1, c. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2 | geändert | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2, a. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2, b. | eingefügt | G 2015 371 |
+| 15.12.2015 | 01.01.2016 | § 15 Abs. 2, c. | eingefügt | G 2015 371 |
 
 [^1]: SRL Nr. 800a
 [^2]: Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369), wurde in den §§ 1, 6 und 12 die Bezeichnung «Dienststelle Gesundheit» durch «Dienststelle Gesundheit und Sport» ersetzt.
