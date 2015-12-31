@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50309/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.050
 
 Gesetz über die Staatshaftung (SHG)
-Vom 5. Dezember 2006 (Stand 1. Januar 2011)
+Vom 5. Dezember 2006 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 26 und 31 der Kantonsverfassung2),
@@ -24,8 +24,7 @@ Art. 1
 Geltungsbereich
 1
 Diesem Gesetz unterstehen:
-a)
-der Kanton, die Bezirke, Kreise und Gemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften und deren selbstständige Anstalten (Gemeinwesen);
+a) * der Kanton, die Bezirke, Regionen und Gemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften und deren selbstständige Anstalten (Gemeinwesen);
 b)
 die Organe dieser Gemeinwesen;
 c)
@@ -233,6 +232,7 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 
 6
 
@@ -242,6 +242,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 
 Element
 Erlass
@@ -249,6 +250,7 @@ Art. 1 Abs. 3
 Art. 1 Abs. 4
 Art. 11 Abs. 2
 Art. 14 Abs. 2
+Art. 1 Abs. 1, a)
 
 Änderung
 Erstfassung
@@ -256,18 +258,21 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 
 AGS Fundstelle
 2010, 2402
 2010, 2402
 2010, 2402
 2010, 2402
+2015-005
 
 170.050
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, a)
 Art. 1 Abs. 3
 Art. 1 Abs. 4
 Art. 11 Abs. 2
@@ -275,6 +280,7 @@ Art. 14 Abs. 2
 
 Beschluss
 05.12.2006
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
@@ -282,6 +288,7 @@ Beschluss
 
 Inkrafttreten
 01.05.2007
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -290,11 +297,13 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
 
 AGS Fundstelle
+2015-005
 2010, 2402
 2010, 2402
 2010, 2402

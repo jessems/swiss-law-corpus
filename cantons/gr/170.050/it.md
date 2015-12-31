@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50309/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50310/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.050
 
 Legge sulla responsabilità dello Stato (LRS)
-del 5 dicembre 2006 (stato 1 gennaio 2011)
+del 5 dicembre 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 26 e 31 della Costituzione cantonale2);
@@ -24,8 +24,7 @@ Art. 1
 Campo d'applicazione
 1
 Sono soggetti alla presente legge:
-a)
-il Cantone, i distretti, i circoli e i comuni, nonché gli altri enti di diritto pubbli co e i loro istituti autonomi (enti pubblici);
+a) * il Cantone, i distretti, le regioni e i comuni, nonché gli altri enti di diritto pub blico e i loro istituti autonomi (enti pubblici);
 b)
 gli organi di questi enti pubblici;
 c)
@@ -221,6 +220,7 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 
 Entrata in vigore
 01.05.2007
@@ -228,6 +228,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 
 Elemento
 atto normativo
@@ -235,6 +236,7 @@ Art. 1 cpv. 3
 Art. 1 cpv. 4
 Art. 11 cpv. 2
 Art. 14 cpv. 2
+Art. 1 cpv. 1, a)
 
 Cambiamento
 prima versione
@@ -242,12 +244,14 @@ modifica
 introduzione
 introduzione
 modifica
+modifica
 
 Rimando AGS
 2010, 2402
 2010, 2402
 2010, 2402
 2010, 2402
+2015-005
 
 5
 
@@ -256,6 +260,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, a)
 Art. 1 cpv. 3
 Art. 1 cpv. 4
 Art. 11 cpv. 2
@@ -265,6 +270,7 @@ Art. 14 cpv. 2
 
 Decisione
 05.12.2006
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
@@ -272,6 +278,7 @@ Decisione
 
 Entrata in vigore
 01.05.2007
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -280,11 +287,13 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
 introduzione
 introduzione
 modifica
 
 Rimando AGS
+2015-005
 2010, 2402
 2010, 2402
 2010, 2402

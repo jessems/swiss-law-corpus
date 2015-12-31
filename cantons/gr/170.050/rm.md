@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50309/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50310/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.050
 
 Lescha davart la responsabladad dal stadi (LRS)
-dals 05-12-2006 (versiun dals 01-01-2011)
+dals 05-12-2006 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 26 e 31 da la constituziun chantunala 2),
@@ -24,8 +24,7 @@ Art. 1
 Champ d'applicaziun
 1
 A questa lescha èn suttamess:
-a)
-il chantun, ils districts, ils circuls e las vischnancas sco er las ulteriuras
+a) * il chantun, ils districts, las regiuns e las vischnancas sco er las ulteriuras
 corporaziuns da dretg public e lur instituts autonoms (instituziuns publicas);
 b)
 ils organs da questas instituziuns publicas;
@@ -256,6 +255,7 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
 
 6
 
@@ -265,6 +265,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
 
 Element
 relasch
@@ -272,6 +273,7 @@ Art. 1 al. 3
 Art. 1 al. 4
 Art. 11 al. 2
 Art. 14 al. 2
+Art. 1 al. 1, a)
 
 Modificaziun
 emprima versiun
@@ -279,18 +281,21 @@ midada
 integraziun
 integraziun
 midada
+midada
 
 Publicaziun en la CUL
 2010, 2402
 2010, 2402
 2010, 2402
 2010, 2402
+2015-005
 
 170.050
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1, a)
 Art. 1 al. 3
 Art. 1 al. 4
 Art. 11 al. 2
@@ -298,6 +303,7 @@ Art. 14 al. 2
 
 Conclus
 05-12-2006
+13-01-2015
 16-06-2010
 16-06-2010
 16-06-2010
@@ -305,6 +311,7 @@ Conclus
 
 Entrada en vigur
 01-05-2007
+01-01-2016
 01-01-2011
 01-01-2011
 01-01-2011
@@ -313,11 +320,13 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
 integraziun
 integraziun
 midada
 
 Publicaziun en la CUL
+2015-005
 2010, 2402
 2010, 2402
 2010, 2402
