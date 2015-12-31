@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/118624/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/118631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der evangelisch-reformierten
 Kirchgemeinden des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2015)
+vom 06.06.2012 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 108 der Kantonsverfassung 1) und Artikel 8 des Gesetzes
+gestützt auf Artikel 108 der Kantonsverfassung1) und Artikel 8 des Gesetzes
 vom 6. Mai 1945 über die bernischen Landeskirchen (Kirchengesetz, KG) 2) und
 in Berücksichtigung der Übereinkunft vom 23. Dezember 1958/24. September
 1979 zwischen den Ständen Bern und Solothurn betreffend die kirchlichen Verhältnisse in den evangelisch-reformierten Kirchgemeinden des Bucheggberges
@@ -57,17 +57,17 @@ BSG 411.231.91
 12-88
 2)
 
-2
-
 411.21
+
+2
 
 Art. 3
 Beziehung zu den Einwohnergemeindegrenzen
 1
 Soweit dieser Beschluss und ergänzende Erlasse nichts anderes bestimmen,
-fallen die Grenzen der Kirchgemeinden mit jenen der Einwohnergemeinden und
-der gemischten Gemeinden zusammen. Gemeindegrenzbereinigungen gelten
-ohne Weiteres auch für die Kirchgemeinden.
+fallen die Grenzen der Kirchgemeinden mit jenen der Einwohnergemeinden
+und der gemischten Gemeinden zusammen. Gemeindegrenzbereinigungen
+gelten ohne Weiteres auch für die Kirchgemeinden.
 2
 
 Fällt eine Kirchgemeindegrenze nicht mit jener einer Einwohnergemeinde zusammen, gelten die folgenden Bestimmungen:
@@ -75,8 +75,7 @@ a
 b
 
 Durchschneidet die Grenze ein Grundstück, muss sie verlegt werden. Die
-neue Grenze verläuft entweder entlang einer Grundstückgrenze oder einer
-natürlichen Grenze (Bachbett, Weg, Strasse, Eisenbahn).
+neue Grenze verläuft entweder entlang einer Grundstückgrenze oder einer natürlichen Grenze (Bachbett, Weg, Strasse, Eisenbahn).
 Grenzen gemäss Buchstabe a können durch Verfügung der zuständigen
 Stelle der Justiz-, Gemeinde- und Kirchendirektion verlegt werden, wenn
 1. die beteiligten Kirchgemeinden und die unmittelbar betroffenen
@@ -184,7 +183,8 @@ Petit-Val, Rebévelier, Souboz *
 
 Tavannes
 
-Bellelay (Gemeinde Saicourt), Le Fuet (Gemeinde Saicourt), Tavannes
+Bellelay (Gemeinde Saicourt), Le Fuet
+(Gemeinde Saicourt), Tavannes
 
 Tramelan
 
@@ -196,11 +196,12 @@ Villeret
 
 Art. A1-2 Verwaltungsregion Seeland
 1
-Verwaltungskreis Biel/Bienne: Stadt Biel und Einwohnergemeinde Evilard; Gesamtkirchgemeinde Biel, umfassend die Kirchgemeinden:
-
-4
+Verwaltungskreis Biel/Bienne: Stadt Biel und Einwohnergemeinde Evilard;
+Gesamtkirchgemeinde Biel, umfassend die Kirchgemeinden:
 
 411.21
+
+4
 
 Kirchgemeinden
 
@@ -316,7 +317,8 @@ Lyss (ohne Ortschaft Busswil BE) *
 Oberwil bei Büren
 
 Oberwil bei Büren (ferner die solothurnischen
-Gemeinden Schnottwil, Biezwil, Lüterswil, Gossliwil und Bibern)
+Gemeinden Schnottwil, Biezwil, Lüterswil,
+Gossliwil und Bibern)
 
 Radelfingen
 
@@ -324,8 +326,7 @@ Radelfingen
 
 Rapperswil-Bangerten
 
-Bangerten, Rapperswil (BE) (ohne Ortschaft
-Ruppoldsried) *
+Rapperswil (BE) (ohne Ortschaft Ruppoldsried) *
 
 Rüti bei Büren
 
@@ -370,9 +371,9 @@ Aarwangen
 
 Aarwangen, Bannwil, Schwarzhäusern
 
-6
-
 411.21
+
+6
 
 Kirchgemeinden
 
@@ -392,8 +393,8 @@ Huttwil
 
 Herzogenbuchsee
 
-Berken, Bettenhausen, Graben, Heimenhausen,
-Hermiswil, Herzogenbuchsee, Inkwil, Niederönz, Ochlenberg, Thörigen
+Berken, Bettenhausen, Graben, Heimenhausen, Ortschaft Hermiswil der Gemeinde Seeberg, Herzogenbuchsee, Inkwil, Niederönz,
+Ochlenberg, Thörigen *
 
 Langenthal
 
@@ -431,7 +432,7 @@ Einwohnergemeinde Madiswil, Rohrbach, Rohrbachgraben
 
 Seeberg
 
-Seeberg
+Seeberg ohne Ortschaft Hermiswil *
 
 Thunstetten
 
@@ -492,8 +493,7 @@ Dürrenroth
 
 Eggiwil
 
-Eggiwil, ohne die unter Schangnau aufgeführten
-Teilgebiete von Pfaffenmoos und Siehen
+Eggiwil, ohne die unter Schangnau aufgeführten Teilgebiete von Pfaffenmoos und Siehen
 
 Hasle b. Burgdorf
 
@@ -505,12 +505,14 @@ Heimiswil
 
 Hindelbank
 
-Bäriswil (Verwaltungskreis Bern-Mittelland), Hindelbank, Mötschwil
+Bäriswil (Verwaltungskreis Bern-Mittelland),
+Hindelbank, Mötschwil
 
 Kirchberg
 
 Aefligen, Ersigen, Kernenried, Kirchberg,
-Lyssach, Niederösch, Oberösch, Rüdtligen-Alchenflüh, Rüti bei Lyssach
+Lyssach, Rüdtligen-Alchenflüh, Rüti bei
+Lyssach *
 
 Koppigen
 
@@ -538,9 +540,9 @@ Oberburg
 Oberburg und die Exklave Lauterbach der
 Einwohnergemeinde Lützelflüh, ohne Hinterbiembach, aber inkl. Brüschhüsli
 
-8
-
 411.21
+
+8
 
 Kirchgemeinden
 
@@ -576,11 +578,11 @@ ausgenommen den zur Kirchgemeinde Wasen
 gehörenden Teil. Die Grenze gegenüber der
 Kirchgemeinde Wasen zieht sich von der
 Gemeindegrenze Sumiswald-Dürrenroth an der
-nördlichen Ecke des Grundstückes Grundbuchblatt Sumiswald 766 ausschliesslich den Grundstückgrenzen entlang bis an die Gemeindegrenze Sumiswald-Trachselwald. Folgende Grundstücke Grundbuchblätter Sumiswald gehören
-zur Kirchgemeinde Wasen: 766, 63, 522, 466,
-485, 531, 137, 727, 232, 62, 218, 135, 772, 610,
-676, 316, 669, 670, 597, 330, 394, 230, 537,
-284, 1041, 664, 286, 890 und 231.
+nördlichen Ecke des Grundstückes Grundbuchblatt Sumiswald 766 ausschliesslich den Grundstückgrenzen entlang bis an die Gemeindegrenze Sumiswald-Trachselwald. Folgende
+Grundstücke Grundbuchblätter Sumiswald gehören zur Kirchgemeinde Wasen: 766, 63, 522,
+466, 485, 531, 137, 727, 232, 62, 218, 135,
+772, 610, 676, 316, 669, 670, 597, 330, 394,
+230, 537, 284, 1041, 664, 286, 890 und 231.
 
 Trachselwald
 
@@ -592,9 +594,9 @@ Trub (ohne das zur Kirchgemeinde Trubschachen gehörende Gebiet)
 
 Trubschachen
 
-Trubschachen, die Kirchgemeinde Trubschachen umfasst ferner von der Einwohnergemeinde Trub: das Gebiet links der Ilfis, rechts der Ilfis
-das Gebiet Hämelbach-Risisegg, entsprechend
-der von den Kirchgemeinden Trub und Trubschachen im Jahre 1929 festgelegten Grenzen.
+Trubschachen, die Kirchgemeinde Trubschachen umfasst ferner von der Einwohnergemeinde Trub: das Gebiet links der Ilfis, rechts der Ilfis das Gebiet Hämelbach-Risisegg, entsprechend der von den Kirchgemeinden Trub und
+Trubschachen im Jahre 1929 festgelegten
+Grenzen.
 
 Utzenstorf
 
@@ -626,19 +628,20 @@ a
 Kirchgemeinde Bethlehem: Diese umfasst von der Einwohnergemeinde
 Bern das innerhalb nachstehender Grenzen beschriebene Gebiet: Vom
 Wohlensee südlich der Mündung des Burggrabenbaches dem westlichen
-Rand des Bremgartenwaldes der Eymattstrasse und Neuen Murtenstrasse
-folgend bis zur nordöstlichen Ecke der Badeanstalt Weyermannshaus, entlang dieser in südlicher Richtung zur Bahnlinie Bern–Neuenburg, der
+Rand des Bremgartenwaldes der Eymattstrasse und Neuen Murtenstrasse folgend bis zur nordöstlichen Ecke der Badeanstalt Weyermannshaus,
+entlang dieser in südlicher Richtung zur Bahnlinie Bern–Neuenburg, der
 Bahnlinie entlang bis zum östlichen Waldrand Unterholz, diesem in nördlicher Richtung bis Punkt 519 (Landeskarte 1:25 000) und dem Gäbelbach
 in westlicher Richtung folgend bis Grabenmatt, südlich des Grenzsteins
 Nr. 10 an der Gemeindegrenze Frauenkappelen, und schliesslich den
 Grenzen der politischen Gemeinden Frauenkappelen und Wohlen entlang
 bis zur Mündung des Burggrabenbaches.
 
-10
-
 411.21
-
 b
+
+c
+
+10
 
 Kirchgemeinde Bümpliz: Diese umfasst von der Einwohnergemeinde Bern
 das südlich der Bahnlinie Bern–Neuenburg gelegene Gebiet von Bümpliz.
@@ -650,12 +653,11 @@ der mit der Einwohnergemeinde Bern vereinigten früheren Einwohnergemeinde Bümp
 Hohliebe, Hinterer Rehhag, Bottigenmoos, Stägenwald, Matzenriedwald,
 Brucheren, Osthang Hollerengraben, Chline Forst und Riedbach, erreicht
 sie Grabenmatt, südlich des Grenzsteins Nr. 10 an der Gemeindegrenze
-Frauenkappelen. Dann verläuft sie südwärts zum Gäbelbach und folgt diesem in östlicher Richtung bis Punkt 519 sowie dem östlichen Waldrand
+Frauenkappelen. Dann verläuft sie südwärts zum Gäbelbach und folgt
+diesem in östlicher Richtung bis Punkt 519 sowie dem östlichen Waldrand
 Unterholz nach Süden bis zur Bahnlinie Bern–Neuenburg.
 Paroisse de l'Eglise française réformée de Berne: Diese umfasst das Gebiet der Verwaltungskreise Bern-Mittelland, Oberaargau sowie vom Verwaltungskreis Emmental die Kirchgemeinden Bätterkinden, Burgdorf, Dürrenroth, Hasle bei Burgdorf, Heimiswil, Hindelbank, Kirchberg, Koppigen,
 Krauchthal, Oberburg, Utzenstorf und Wynigen.
-
-c
 
 11
 
@@ -672,65 +674,67 @@ Freiburgstrasse 2 + 2a plus Friedbühlstrasse 7, 11 + 36). Vom Inselplatz
 der Mitte der Ziegler- und Schwarzenburgstrasse nach bis zur Gemeindegrenze zwischen Bern und Köniz, derselben entlang bis zur Ecke Könizbergwald/Schalenbodenholz, Punkt 602 (Landeskarte 1:25 000), und
 durch den Könizbergwald der Grenze der mit der Einwohnergemeinde
 Bern vereinigten früheren Einwohnergemeinde Bümpliz folgend bis zur
-Weissensteinstrasse. Anschliessend am Südrand der Weissensteinstrasse, zwischen den Liegenschaften Freiburgstrasse Nrn. 176 und 180 hindurch, südlich der Bahnlinie Bern–Freiburg und der westlichen Marche der
-Liegenschaft BN-Depot entlang, östlich der Badeanstalt Weyermannshaus
-vorbei und an den Bremgartenwald östlich der Einmündung der
+Weissensteinstrasse. Anschliessend am Südrand der Weissensteinstrasse, zwischen den Liegenschaften Freiburgstrasse Nrn. 176 und 180 hindurch, südlich der Bahnlinie Bern–Freiburg und der westlichen Marche
+der Liegenschaft BN-Depot entlang, östlich der Badeanstalt Weyermannshaus vorbei und an den Bremgartenwald östlich der Einmündung der
 Stöckackerstrasse in die Murtenstrasse. Schliesslich folgt sie dem westlichen Rand des Bremgartenwaldes bis in die Wohlenstrasse.
 Kirchgemeinde Heiliggeist: Diese umfasst von der Einwohnergemeinde
-Bern die Quartiere westlich des Waisenhausplatzes und des Kirchenfeldes
-(Sandrain, Friedheim, Weissenbühl, Mattenhof und Villette) mit folgenden
-Grenzen: von der Kirchenfeldbrücke flussaufwärts bis zur Gemeindegrenze Bern/Köniz (Wabern). Dieser folgend in südwestlicher Richtung bis
-Schwarzenburgstrasse. Von da in nordöstlicher Richtung bis zum Eigerplatz und der Mitte der Zieglerstrasse folgend bis zur Einmündung Murtenstrasse Nr. 1 (exkl.). Der Geleiseanlage SBB folgend zur Schützenmatte.
-Von dort in nördlicher Richtung an die Aare (Eisenbahnbrücke) dann flussaufwärts bis zur Häusergruppe Langmauerweg Nr. 110/112 (exkl.) in südlicher Richtung über den Waisenhausplatz zum Parlamentsgebäude (exkl.).
-Von da östlich dem Münzgraben entlang zum Casinoplatz.
+Bern die Quartiere westlich des Waisenhausplatzes und des Kirchenfeldes (Sandrain, Friedheim, Weissenbühl, Mattenhof und Villette) mit folgenden Grenzen: von der Kirchenfeldbrücke flussaufwärts bis zur
+Gemeindegrenze Bern/Köniz (Wabern). Dieser folgend in südwestlicher
+Richtung bis Schwarzenburgstrasse. Von da in nordöstlicher Richtung bis
+zum Eigerplatz und der Mitte der Zieglerstrasse folgend bis zur Einmündung Murtenstrasse Nr. 1 (exkl.). Der Geleiseanlage SBB folgend zur
+Schützenmatte. Von dort in nördlicher Richtung an die Aare (Eisenbahnbrücke) dann flussaufwärts bis zur Häusergruppe Langmauerweg Nr.
+110/112 (exkl.) in südlicher Richtung über den Waisenhausplatz zum Parlamentsgebäude (exkl.). Von da östlich dem Münzgraben entlang zum Casinoplatz.
 
 e
 
-12
+411.21
 f
 
 g
 
 h
 
-411.21
+12
+
 Kirchgemeinde Johannes: Diese umfasst von der Einwohnergemeinde
-Bern das Lorraine-, Spitalacker- und Teile des Breitenrain- und Wylerquartiers. Die Grenze verläuft von einem Punkt etwa 200 m oberhalb des Stauwehrs nordöstlich am letzten Haus der Jurastrasse vorbei, in südöstlicher
-Richtung quer über die Haldenstrasse, zwischen dem Haus Polygonstrasse Nr. 31 und dem Block Nr. 33/35 hindurch zur Polygonbrücke, den SBBLinien entlang, den hintern (westlichen) Marchen der Liegenschaften
-Scheibenstrasse und Stauffacherstrasse entlang, über den Breitenrainplatz und den hintern (südlichen) Marchen der Liegenschaften Militärstrasse und Rodtmattstrasse entlang bis General-Guisan-Platz. Dann folgt sie
-der Papiermühle-, Schänzli- und Sonnenbergstrasse (je Strassenmitte),
-schliesst den Oberweg ein und erreicht über die Rabbentalstrasse (zwischen den Liegenschaften Nrn. 69 und 71 hindurch) und die Mitte der
+Bern das Lorraine-, Spitalacker- und Teile des Breitenrain- und Wylerquartiers. Die Grenze verläuft von einem Punkt etwa 200 m oberhalb des
+Stauwehrs nordöstlich am letzten Haus der Jurastrasse vorbei, in südöstlicher Richtung quer über die Haldenstrasse, zwischen dem Haus Polygonstrasse Nr. 31 und dem Block Nr. 33/35 hindurch zur Polygonbrücke, den
+SBB-Linien entlang, den hintern (westlichen) Marchen der Liegenschaften
+Scheibenstrasse und Stauffacherstrasse entlang, über den Breitenrainplatz und den hintern (südlichen) Marchen der Liegenschaften Militärstrasse und Rodtmattstrasse entlang bis General-Guisan-Platz. Dann folgt
+sie der Papiermühle-, Schänzli- und Sonnenbergstrasse (je Strassenmitte), schliesst den Oberweg ein und erreicht über die Rabbentalstrasse
+(zwischen den Liegenschaften Nrn. 69 und 71 hindurch) und die Mitte der
 Rabbentaltreppe den Altenbergsteg. Schliesslich folgt sie dem Aarelauf
 abwärts bis zum Punkt etwa 200 m oberhalb des Stauwehrs.
 Kirchgemeinde Markus: Diese umfasst von der Einwohnergemeinde Bern
-die Quartiere Breitfeld, Wankdorffeld, Wylergut und Löchligut mit folgenden
-Grenzen: von der Aare der Gemeindegrenze Bern/lttigen entlang zur Papiermühlestrasse, durch diese bis General-Guisan-Platz, Rodtmattstrasse
-(beidseitig), Militärstrasse (beidseitig) bis Breitenrainplatz, Stauffacherstrasse (beidseitig), Scheibenstrasse (beidseitig), den SBB-Linien entlang
-bis Polygonbrücke, zwischen dem Haus Polygonstrasse Nr. 31 und dem
-Block Nr. 33/35 hindurch, in nordwestlicher Richtung quer über die Haldenstrasse und nordöstlich am letzten Haus der Jurastrasse vorbei zu einem Punkt etwa 200 m oberhalb des Stauwehrs und von da dem Aareufer
-entlang flussabwärts bis zur Gemeindegrenze Bern/ lttigen.
+die Quartiere Breitfeld, Wankdorffeld, Wylergut und Löchligut mit folgenden Grenzen: von der Aare der Gemeindegrenze Bern/lttigen entlang zur
+Papiermühlestrasse, durch diese bis General-Guisan-Platz, Rodtmattstrasse (beidseitig), Militärstrasse (beidseitig) bis Breitenrainplatz, Stauffacherstrasse (beidseitig), Scheibenstrasse (beidseitig), den SBB-Linien
+entlang bis Polygonbrücke, zwischen dem Haus Polygonstrasse Nr. 31
+und dem Block Nr. 33/35 hindurch, in nordwestlicher Richtung quer über
+die Haldenstrasse und nordöstlich am letzten Haus der Jurastrasse vorbei
+zu einem Punkt etwa 200 m oberhalb des Stauwehrs und von da dem Aareufer entlang flussabwärts bis zur Gemeindegrenze Bern/ lttigen.
 Kirchgemeinde Matthäus Bern und Bremgarten: Diese umfasst von der
 Einwohnergemeinde Bern das Gebiet nördlich der Studerstrasse mit beidseitiger gradliniger Verlängerung bis zur Aare, die ganze Engehalbinsel
-und die Siedlung stadtwärts der Aare bei der Neubrücke. Sie erstreckt sich
-ferner über das Gebiet der Einwohnergemeinde Bremgarten.
+und die Siedlung stadtwärts der Aare bei der Neubrücke. Sie erstreckt
+sich ferner über das Gebiet der Einwohnergemeinde Bremgarten.
 
 13
 i
 
-k
-
 411.21
 Kirchgemeinde Münster: Diese umfasst von der Einwohnergemeinde Bern
 die Altstadt sowie das Kirchenfeldquartier mit folgenden Grenzen: Nydegggasse inkl. ungerade Nummern, zur Nydeggtreppe, entlang der Junkerngasshalde gradlinig zur Kirchenfeldbrücke. Quer über die Aare zum
-Schwellenmätteli (inkl.). Vom rechten Aareufer gradlinig durch die Mitte der
-Jungfraustrasse, quer über den Thunplatz nach der nordöstlichen Ecke
-des Dählhölzli und dessen östlichem Saum folgend bis an die Aare. Dann
-dem Flusslauf in nördlicher Richtung folgend bis zur Kirchenfeldbrücke.
-Quer über die Aare zum Casinoplatz, dem Münzrain entlang zum Fusse
-des Parlamentsgebäudes (inkl.). Von da in nördlicher Richtung gradlinig
-über den Waisenhausplatz zur Aare an die Häusergruppe Langmauerweg
-Nr. 110/112 (inkl.), anschliessend via Brunngasshalde, Postgasshalde an
-die Nydegggasse.
+Schwellenmätteli (inkl.). Vom rechten Aareufer gradlinig durch die Mitte
+der Jungfraustrasse, quer über den Thunplatz nach der nordöstlichen
+Ecke des Dählhölzli und dessen östlichem Saum folgend bis an die Aare.
+Dann dem Flusslauf in nördlicher Richtung folgend bis zur Kirchenfeldbrücke. Quer über die Aare zum Casinoplatz, dem Münzrain entlang zum
+Fusse des Parlamentsgebäudes (inkl.). Von da in nördlicher Richtung
+gradlinig über den Waisenhausplatz zur Aare an die Häusergruppe Langmauerweg Nr. 110/112 (inkl.), anschliessend via Brunngasshalde, Postgasshalde an die Nydegggasse.
+
+411.21
+k
+
+14
+
 Kirchgemeinde Nydegg: Diese umfasst von der Einwohnergemeinde Bern
 das innerhalb nachstehender Grenzen beschriebene Gebiet: von der Papiermühlestrasse der Gemeindegrenze Bern/lttigen folgend bis zum östlichen Zipfel des Schermenwaldes, dann der Gemeindegrenze Bern/Ostermundigen folgend bis zum südlichen Zipfel des Schosshaldenholzes, dem
 Weg am Waldrand und der südlichen Marche des Jugendwohnheims sowie dem Melchenbühlweg folgend bis zur Höhe Eingang Jugendwohnheim, südlich der Häusergruppe bestehend aus den Liegenschaften
@@ -748,7 +752,7 @@ an dessen westlicher March hoch (unter Ausschluss von Oberweg und
 Sonnenbergstrasse Nrn. 17–21) bis zur Sonnenbergstrassenmitte und
 durch diese, die Schänzli- und Papiermühlestrasse zur Worblaufenstrasse.
 
-14
+15
 l
 
 m
@@ -758,12 +762,13 @@ m
 411.21
 Kirchgemeinde Paulus: Diese umfasst von der Einwohnergemeinde Bern
 das Länggassquartier sowie die Innere Enge und die östliche Hälfte des
-Bremgartenwaldes und wird begrenzt: Im Norden vom Wohlensee ostwärts der Mündung des Burggrabenbaches, von der Aare und von der Studerstrasse mit beidseitiger gradliniger Verlängerung bis zur Aare, im Osten
-ebenfalls durch die Aare, im Süden durch die Bundesbahnlinie und im
-Westen den Geleiseanlagen der SBB folgend bis zur Höhe der Murtenstrasse Nr. 2 (inkl.) und über den Inselplatz zur Murtenstrasse Nr. 1, baulich verbunden mit Freiburgstrasse 2 + 2a und Friedbühlstrasse 7, 11 + 36
+Bremgartenwaldes und wird begrenzt: Im Norden vom Wohlensee ostwärts der Mündung des Burggrabenbaches, von der Aare und von der
+Studerstrasse mit beidseitiger gradliniger Verlängerung bis zur Aare, im
+Osten ebenfalls durch die Aare, im Süden durch die Bundesbahnlinie und
+im Westen den Geleiseanlagen der SBB folgend bis zur Höhe der Murtenstrasse Nr. 2 (inkl.) und über den Inselplatz zur Murtenstrasse Nr. 1, baulich verbunden mit Freiburgstrasse 2 + 2a und Friedbühlstrasse 7, 11 + 36
 (alle inkl.). Westlich der Murtenstrasse vorbei an die Bahnstrasse. Dieser
-südwestlich bis Krematorium (exkl.) folgend. Vom Krematorium zum Güterbahnhof (inkl.), zum Forsthaus (inkl.) und von hier in gerader Linie in die
-Wohlenstrasse und zurück zum Wohlensee.
+südwestlich bis Krematorium (exkl.) folgend. Vom Krematorium zum Güterbahnhof (inkl.), zum Forsthaus (inkl.) und von hier in gerader Linie in
+die Wohlenstrasse und zurück zum Wohlensee.
 Kirchgemeinde Petrus: Diese umfasst von der Einwohnergemeinde Bern
 die Quartiere Brunnadern und Murifeld mit folgenden Grenzlinien: von der
 südlichen Marche der Waisenhausliegenschaft dem Weg am Rand des
@@ -771,16 +776,18 @@ Schosshaldenholzes folgend zur Zollgasse, der Gemeindegrenze
 Bern/Ostermundigen folgend bis Bahnlinie Bern–Thun im Innern Melchenbühl, von hier weg der Gemeindegrenze Bern/Muri folgend über
 Worbstrasse, Egghölzli, Elfenau zur Aare, dem Aarelauf und dem Ostrand
 des Dählhölzliwaldes folgend, durch den Dählenweg, Thunplatz und die
-Jungfraustrasse bis auf die Höhe des Hauses Nr. 36, über die Marche zwi schen den Liegenschaften Alpenstrasse Nrn. 23 und 25, durch die Habsburgstrasse und das Teilstück Seminarstrasse bis Einmündung der Brunnadernstrasse, an der Brunnadernstrasse den hintern Marchen der geraden Hausnummern (nordöstlich) folgend bis Ensingerstrasse Nr. 11, den
-hintern (nordwestlichen) Marchen der Liegenschaften Ensingerstrasse
-Nrn. 11–3 und Muristrasse Nr. 36 folgend, quer über die Muristrasse, südöstlich der Liegenschaft Muristrasse Nr. 21, Längsachse des Egelsees,
-durch die Wysslochsenke, südlich der Häusergruppe bestehend aus den
-Liegenschaften Schosshaldenstrasse 92, 92a und 92b vorbei bis Melchenbühlweg Höhe Eingang der Waisenhäuser, durch das Teilstück Melchenbühlweg und der südlichen Marche der Waisenhausliegenschaft entlang
-bis zum Rand des Schosshaldenholzes.
-
-15
+Jungfraustrasse bis auf die Höhe des Hauses Nr. 36, über die Marche
+zwischen den Liegenschaften Alpenstrasse Nrn. 23 und 25, durch die
+Habsburgstrasse und das Teilstück Seminarstrasse bis Einmündung der
+Brunnadernstrasse, an der Brunnadernstrasse den hintern Marchen der
+geraden Hausnummern (nordöstlich) folgend bis Ensingerstrasse Nr. 11,
+den hintern (nordwestlichen) Marchen der Liegenschaften Ensingerstrasse Nrn. 11–3 und Muristrasse Nr. 36 folgend, quer über die Muristrasse,
+südöstlich der Liegenschaft Muristrasse Nr. 21, Längsachse des Egelsees, durch die Wysslochsenke, südlich der Häusergruppe bestehend aus
+den Liegenschaften Schosshaldenstrasse 92, 92a und 92b vorbei bis Melchenbühlweg Höhe Eingang der Waisenhäuser, durch das Teilstück Melchenbühlweg und der südlichen Marche der Waisenhausliegenschaft entlang bis zum Rand des Schosshaldenholzes.
 
 411.21
+
+16
 
 Kirchgemeinden
 
@@ -794,7 +801,8 @@ Büchslen, Gempenach, Ulmiz sowie Wallenbuch der Einwohnergemeinde Gurmels)
 
 Bernisch und freiburgisch Kerzers
 
-Golaten, Gurbrü, Wileroltigen (zur bernisch-freiburgischen Kirchgemeinde Kerzers gehören ferner die freiburgischen Einwohnergemeinden
+Golaten, Gurbrü, Wileroltigen (zur bernisch-freiburgischen Kirchgemeinde Kerzers gehören
+ferner die freiburgischen Einwohnergemeinden
 Fräschels und Kerzers)
 
 Belp, Belpberg und Toffen
@@ -805,9 +813,11 @@ Bernisch Messen
 
 Ortschaften Etzelkofen und Mülchi der
 Einwohnergemeinde Fraubrunnen Ortschaft
-Ruppoldsried der Einwohnergemeinde Rapperswil BE Ortschaft Scheunen der Einwohnergemeinde Jegenstorf (ohne Oberscheunen) (zur
-bernisch-solothurnischen Kirchgemeinde Messen gehören ferner die solothurnischen
-Gemeinden Messen, Brunnental, Balm bei Messen, Oberramsern und Gächliwil) *
+Ruppoldsried der Einwohnergemeinde Rapperswil BE Ortschaft Scheunen der Einwohnergemeinde Jegenstorf (ohne Oberscheunen)
+(zur bernisch-solothurnischen Kirchgemeinde
+Messen gehören ferner die solothurnischen
+Gemeinden Messen, Brunnental, Balm bei
+Messen, Oberramsern und Gächliwil) *
 
 Biglen
 
@@ -848,7 +858,7 @@ Ittigen
 
 Ittigen
 
-16
+17
 
 411.21
 
@@ -883,7 +893,8 @@ Kriechenwil, Laupen
 
 Limpach
 
-Ortschaften Büren zum Hof, Limpach und Schalunen der Einwohnergemeinde Fraubrunnen *
+Ortschaften Büren zum Hof, Limpach und
+Schalunen der Einwohnergemeinde Fraubrunnen *
 
 Linden
 
@@ -934,17 +945,17 @@ Riggisberg
 
 Riggisberg
 
-Rüeggisberg
-
-Rüeggisberg
-
-17
-
 411.21
+
+18
 
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Rüeggisberg
+
+Rüeggisberg
 
 Rüschegg
 
@@ -1010,20 +1021,20 @@ Blumenstein
 
 Blumenstein, Pohlern
 
-Buchen
-
-Homberg, Horrenbach-Buchen (ohne den Bezirk Inner-Horrenbach, östlich des Hutgrabens,
-der zur Kirchgemeinde Schwarzenegg gehört)
-Dagegen gehört ferner zur Kirchgemeinde Buchen von der Einwohnergemeinde Sigriswil die
-Ortschaft Reust, Teuffenthal (BE)
-
-18
+19
 
 411.21
 
 Kirchgemeinden
 
 Einwohnergemeinden / Gemischte Gemeinden
+
+Buchen
+
+Homberg, Horrenbach-Buchen (ohne den Bezirk Inner-Horrenbach, östlich des Hutgrabens,
+der zur Kirchgemeinde Schwarzenegg gehört)
+Dagegen gehört ferner zur Kirchgemeinde Buchen von der Einwohnergemeinde Sigriswil die
+Ortschaft Reust, Teuffenthal (BE)
 
 Buchholterberg
 
@@ -1071,28 +1082,31 @@ Stadt Thun und Einwohnergemeinde Schwendibach; Gesamtkirchgemeinde
 Thun, umfassend die Kirchgemeinden:
 a
 
-b
-
 Kirchgemeinde Thun-Stadt: Diese umfasst den Stadtkern mit den Aussenquartieren Seefeld, Hohmad, Schönau, Westquartier, Hübeli, Lauenen,
 Blümlimatt, Hofstetten und Ried, angrenzend an die Kirchgemeinden
 Thun-Strättligen, Thun-Lerchenfeld, Thun-Goldiwil-Schwendibach sowie
 an die Einwohnergemeinden Steffisburg und Hilterfingen.
-Kirchgemeinde Thun-Strättligen: Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast, Thalacker, Neufeld, Allmendingen, Buchholz, Schoren und Gwatt,
-angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und ThunLerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg, Amsoldingen und Thierachern.
-
-19
 
 411.21
+b
 
-c
+20
 
+Kirchgemeinde Thun-Strättligen: Diese umfasst das Gebiet der ehemaligen Einwohnergemeinde Strättligen südlich der Linie Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-Leubank-Burger- und Thunerallmend, ferner die Quartiere Scherzligen, Dürrenast, Thalacker, Neufeld, Allmendingen, Buchholz, Schoren und Gwatt,
+angrenzend an den Thunersee, die Kirchgemeinden Thun-Stadt und
+Thun-Lerchenfeld sowie an die Einwohnergemeinden Spiez, Zwieselberg,
+Amsoldingen und Thierachern.
 Kirchgemeinde Lerchenfeld: Diese umfasst das Quartier Lerchenfeld, abgetrennt durch Kleine Allmend und Thuner Allmend, angrenzend an den
 Aarelauf, an die Kirchgemeinden Thun-Stadt und Thun-Strättligen sowie
 an die Einwohnergemeinden Thierachern und Uetendorf.
 Kirchgemeinde Goldiwil-Schwendibach: Diese umfasst Goldiwil ob dem
 Wald (Grüsisbergwald) und das Gebiet der Einwohnergemeinde Schwendibach, angrenzend an die Kirchgemeinde Thun-Stadt sowie an die
 Einwohnergemeinden Steffisburg, Homberg und Heiligenschwendi.
-Paroisse française de Thoune: Diese umfasst die Gebiete der Verwaltungskreise Frutigen-Niedersimmental, Interlaken-Oberhasli, Obersimmental-Saanen und Thun sowie vom Verwaltungskreis Emmental die Kirchgemeinden Affoltern i.E., Eggiwil, Langnau i.E., Lauperswil, Lützelflüh, Röthenbach im Emmental, Rüderswil, Rüegsau, Schangnau, Signau, Sumiswald, Trachselwald, Trub, Trubschachen und Wasen i.E.
+Paroisse française de Thoune: Diese umfasst die Gebiete der Verwaltungskreise Frutigen-Niedersimmental, Interlaken-Oberhasli, Obersimmental-Saanen und Thun sowie vom Verwaltungskreis Emmental die
+Kirchgemeinden Affoltern i.E., Eggiwil, Langnau i.E., Lauperswil, Lützelflüh, Röthenbach im Emmental, Rüderswil, Rüegsau, Schangnau, Signau,
+Sumiswald, Trachselwald, Trub, Trubschachen und Wasen i.E.
+
+c
 
 d
 
@@ -1136,6 +1150,14 @@ Saanen
 
 Saanen
 
+21
+
+411.21
+
+Kirchgemeinden
+
+Einwohnergemeinden / Gemischte Gemeinden
+
 St. Stephan
 
 St. Stephan
@@ -1147,10 +1169,6 @@ Zweisimmen
 3
 
 Verwaltungskreis Frutigen-Niedersimmental:
-
-20
-
-411.21
 
 Kirchgemeinden
 
@@ -1216,6 +1234,11 @@ Brienz
 Brienz (BE), Brienzwiler, Hofstetten bei Brienz,
 Oberried am Brienzersee, Schwanden bei Brienz
 
+411.21
+
+22
+
+Kirchgemeinden
 Gadmen
 
 Ortschaft Gadmen der Einwohnergemeinde Innertkirchen *
@@ -1228,11 +1251,6 @@ Gsteig-Interlaken
 
 Bönigen, Gsteigwiler, Gündlischwand, Interlaken, Iseltwald, Lütschental, Matten bei Interlaken, Saxeten, Wilderswil
 
-21
-
-411.21
-
-Kirchgemeinden
 Guttannen
 
 Guttannen
@@ -1274,7 +1292,7 @@ Die Vizestaatsschreiberin: Aeschmann
 RRB Nr. 1644 vom 21. November 2012:
 Inkraftsetzung auf den 1. Januar 2013
 
-22
+23
 
 411.21
 
@@ -1356,9 +1374,9 @@ geändert
 
 13-97
 
-23
-
 411.21
+
+24
 
 Beschluss
 06.11.2013
@@ -1443,7 +1461,7 @@ geändert
 
 13-97
 
-24
+25
 
 411.21
 
@@ -1545,24 +1563,70 @@ geändert
 
 14-110
 
-25
+411.21
+
+26
+
 Beschluss
 12.11.2014
 
-411.21
 Inkrafttreten
 01.01.2015
 
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
 Element
-Änderung
 Art. A1-1 Abs. 1,
-geändert
 Tabelle, "Sornetan" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-2 Abs. 2,
+Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Seeberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 2,
+Tabelle, "Kirchberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+Änderung
+geändert
 
 BAG-Fundstelle
 14-110
 
-26
+geändert
+
+15-88
+
+geändert
+
+15-88
+
+geändert
+
+15-88
+
+geändert
+
+15-88
+
+27
 
 411.21
 
@@ -1643,7 +1707,7 @@ geändert
 
 13-97
 
-27
+411.21
 Element
 Art. A1-2 Abs. 2,
 Tabelle, "Grossaffoltern" /
@@ -1656,6 +1720,81 @@ Tabelle, "Lyss" /
 "Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-2 Abs. 2,
 Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-2 Abs. 2,
+Tabelle, "Rapperswil-Bangerten" / "Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Herzogenbuchsee" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-3 Abs. 1,
+Tabelle, "Seeberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+
+28
+Beschluss
+06.11.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+geändert
+
+BAG-Fundstelle
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
+29
+Element
+Art. A1-3 Abs. 2,
+Tabelle, "Kirchberg" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-4 Abs. 1
 Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
@@ -1665,66 +1804,6 @@ Art. A1-4 Abs. 2,
 Tabelle, "Bernisch
 Messen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
-
-411.21
-Beschluss
-06.11.2013
-
-Inkrafttreten
-01.01.2014
-
-Änderung
-geändert
-
-BAG-Fundstelle
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-13.11.2013
-06.11.2013
-
-01.01.2014
-01.01.2014
-
-geändert
-geändert
-
-13-100
-13-97
-
-13.11.2013
-
-01.01.2014
-
-geändert
-
-13-100
-
-28
-Element
 Art. A1-4 Abs. 2,
 Tabelle, "Grafenried" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1734,27 +1813,46 @@ Tabelle, "Jegenstorf-Urtenen" /
 Art. A1-4 Abs. 2,
 Tabelle, "Kirchdorf" /
 "Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Limpach" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Münsingen" /
-"Einwohnergemeinden / Gemischte Gemeinden"
-Art. A1-4 Abs. 2,
-Tabelle, "Oberdiessbach" /
-"Einwohnergemeinden / Gemischte Gemeinden"
 
 411.21
 Beschluss
-11.03.2013
+28.10.2015
 
 Inkrafttreten
-01.06.2013
+01.01.2016
 
 Änderung
 geändert
 
 BAG-Fundstelle
+15-88
+
+13.11.2013
+06.11.2013
+
+01.01.2014
+01.01.2014
+
+geändert
+geändert
+
+13-100
+13-97
+
+13.11.2013
+
+01.01.2014
+
+geändert
+
+13-100
+
+11.03.2013
+
+01.06.2013
+
+geändert
+
 13-37
 
 13.11.2013
@@ -1773,32 +1871,17 @@ geändert
 
 13-97
 
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-06.11.2013
-
-01.01.2014
-
-geändert
-
-13-97
-
-29
+411.21
 Element
+Art. A1-4 Abs. 2,
+Tabelle, "Limpach" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Münsingen" /
+"Einwohnergemeinden / Gemischte Gemeinden"
+Art. A1-4 Abs. 2,
+Tabelle, "Oberdiessbach" /
+"Einwohnergemeinden / Gemischte Gemeinden"
 Art. A1-5 Abs. 1a,
 Tabelle, "Amsoldingen" /
 "Einwohnergemeinden / Gemischte Gemeinden"
@@ -1810,7 +1893,7 @@ Tabelle, "Gadmen" / ""
 Art. A1-5 Abs. 4,
 Tabelle, "Innertkirchen" / ""
 
-411.21
+30
 Beschluss
 06.11.2013
 
@@ -1821,6 +1904,30 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
+13-97
+
+06.11.2013
+
+01.01.2014
+
+geändert
+
 13-97
 
 06.11.2013
