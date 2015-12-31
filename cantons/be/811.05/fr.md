@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.05"
 title: "Verordnung über die Kantonale Ethikkommission für die Forschung"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/105816/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/105824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20179"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Commission cantonale d’éthique de la recherche (OCCER)
-du 20.08.2014 (état au 01.09.2014)
+du 20.08.2014 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 54 de la loi fédérale du 30 septembre 2011 relative à la recherche
@@ -39,11 +39,11 @@ prévoyance sociale et est rattachée administrativement à l’Office du
 pharmacien cantonal.
 4
 
-La Direction de la santé publique et de la prévoyance sociale et la commission
-d’éthique concluent, en accord avec la Direction de l’instruction publique, un
-contrat de prestations au sens de l’article 22 de la loi du 20 juin 1995 sur
-l’organisation du Conseil-exécutif et de l’administration (loi d’organisation,
-LOCA)2).
+La Direction de la santé publique et de la prévoyance sociale et la
+commission d’éthique concluent, en accord avec la Direction de l’instruction
+publique, un contrat de prestations au sens de l’article 22 de la loi du 20 juin
+1995 sur l’organisation du Conseil-exécutif et de l’administration (loi
+d’organisation, LOCA)2).
 5
 
 L’organisation et la marche des affaires de la commission d’éthique sont
@@ -59,9 +59,9 @@ RSB 152.01
 14-75
 2)
 
-2
-
 811.05
+
+2
 
 Art. 2
 Composition
@@ -70,8 +70,8 @@ La commission d’éthique se compose d’un président ou d’une présidente, 
 deux vice-présidents ou vice-présidentes et de 27 autres membres au
 maximum remplissant les exigences définies à l’article 2 de l’ordonnance
 fédérale d’organisation du 20 septembre 2013 concernant la loi relative à la
-recherche sur l’être humain (ordonnance d’organisation concernant la LRH, Org
-LRH)3).
+recherche sur l’être humain (ordonnance d’organisation concernant la LRH,
+Org LRH)3).
 2
 
 Au surplus, elle est constituée selon les dispositions de l’article 1 Org LRH.
@@ -79,14 +79,20 @@ Au surplus, elle est constituée selon les dispositions de l’article 1 Org LRH
 Art. 3
 Nomination et période de fonction
 1
-Le Conseil-exécutif nomme les membres de la commission d’éthique sur
-proposition de la Direction de la santé publique et de la prévoyance sociale,
-après consultation de la Direction de l’instruction publique, pour une période de
-fonction de quatre ans.
+Le Conseil-exécutif nomme le président ou la présidente de la commission
+d’éthique sur proposition de la Direction de la santé publique et de la
+prévoyance sociale, après consultation de la Direction de l’instruction publique,
+pour une période de fonction de quatre ans. *
 2
 
+Les autres membres de la commission d’éthique sont nommés par le
+directeur ou la directrice de la santé publique et de la prévoyance sociale,
+après consultation de la Direction de l’instruction publique, pour une durée de
+quatre ans. *
+3
+
 La Faculté de médecine de l’Université de Berne peut proposer quatre
-médecins et la Faculté des sciences humaines un ou une psychologue.
+médecins et la Faculté des sciences humaines un ou une psychologue. *
 Art. 4
 Tâches
 1
@@ -104,11 +110,6 @@ Le secrétariat scientifique de la commission d’éthique se compose d’un
 directeur ou d’une directrice et de collaborateurs et de collaboratrices
 scientifiques remplissant les exigences définies à l’article 3, alinéa 1 Org LRH
 ainsi que de personnel administratif.
-2
-
-Le personnel du secrétariat scientifique est engagé par la Direction de la
-santé publique et de la prévoyance sociale selon les dispositions de la
-législation cantonale sur le personnel.
 
 3)
 
@@ -118,6 +119,11 @@ RS 810.308
 
 811.05
 
+2
+
+Le personnel du secrétariat scientifique est engagé par la Direction de la
+santé publique et de la prévoyance sociale selon les dispositions de la
+législation cantonale sur le personnel.
 3
 
 Le président ou la présidente de la commission d’éthique conduit l’entretien
@@ -163,11 +169,6 @@ Art. 11
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er septembre 2014.
-2
-
-Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO) (publication extraordinaire).
-
 1)
 2)
 3)
@@ -176,10 +177,17 @@ RSB 154.21
 RSB 155.21
 RSB 152.221.121
 
+811.05
+
 4
+
+2
+
+Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
+sur les publications officielles (LPO) (publication extraordinaire).
+
 Berne, le 20 août 2014
 
-811.05
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Auer
@@ -191,10 +199,16 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.08.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Entrée en
 vigueur
 01.09.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -203,14 +217,23 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
 
 première version
+modifié
+modifié
+introduit
 
 14-75
-
-6
+15-90
+15-90
+15-90
 
 811.05
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -218,17 +241,32 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
 
 20.08.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Entrée en
 vigueur
 01.09.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+introduit
 
 14-75
+15-90
+15-90
+15-90

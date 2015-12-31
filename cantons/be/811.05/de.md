@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.05"
 title: "Verordnung über die Kantonale Ethikkommission für die Forschung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/105816/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/105824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20179"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kantonale Ethikkommission für die Forschung (KEKV)
-vom 20.08.2014 (Stand 01.09.2014)
+vom 20.08.2014 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 54 des Bundesgesetzes vom 30. September 2011 über die
@@ -37,12 +37,11 @@ dem Kantonsapothekeramt administrativ zugeordnet.
 4
 
 Die Gesundheits- und Fürsorgedirektion und die KEK Bern schliessen in Absprache mit der Erziehungsdirektion eine Leistungsvereinbarung im Sinne von
-Artikel 22 des Gesetzes vom 20. Juni 1995 über die Organisation des Regie rungsrates und der Verwaltung (Organisationsgesetz, OrG 2)) ab.
+Artikel 22 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 2)) ab.
 5
 
-Organisation und Geschäftsgang der KEK Bern werden in einem Geschäftsreglement geregelt, das durch die Gesundheits- und Fürsorgedirektorin oder den
-Gesundheits- und Fürsorgedirektor nach Konsultation der Erziehungsdirektion
-zu genehmigen ist.
+Organisation und Geschäftsgang der KEK Bern werden in einem Geschäftsreglement geregelt, das durch die Gesundheits- und Fürsorgedirektorin oder
+den Gesundheits- und Fürsorgedirektor nach Konsultation der Erziehungsdirektion zu genehmigen ist.
 Art. 2
 Zusammensetzung
 1
@@ -56,9 +55,9 @@ SR 810.308
 14-75
 2)
 
-2
-
 811.05
+
+2
 
 2
 
@@ -67,13 +66,16 @@ OV-HFG.
 Art. 3
 Wahl, Amtsdauer
 1
-Der Regierungsrat wählt die Mitglieder der KEK Bern auf Antrag der Gesundheits- und Fürsorgedirektion nach Konsultation der Erziehungsdirektion für eine
-Amtsdauer von vier Jahren.
+Der Regierungsrat wählt die Präsidentin oder den Präsidenten der KEK Bern
+auf Antrag der Gesundheits- und Fürsorgedirektion nach Konsultation der Erziehungsdirektion für eine Amtsdauer von vier Jahren. *
 2
+
+Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor wählt die übrigen Mitglieder der KEK Bern nach Konsultation der Erziehungsdirektion für eine Amtsdauer von vier Jahren. *
+3
 
 Der Medizinischen Fakultät der Universität Bern steht ein Vorschlagsrecht für
 vier Ärztinnen und Ärzte, der Philosophisch-humanwissenschaftlichen Fakultät
-eines für eine Psychologin oder einen Psychologen zu.
+eines für eine Psychologin oder einen Psychologen zu. *
 Art. 4
 Aufgaben
 1
@@ -82,8 +84,8 @@ Geschäftsreglement.
 Art. 5
 Entschädigung
 1
-Der Regierungsrat regelt die Entschädigungen für die Mitglieder der KEK Bern
-durch Beschluss.
+Der Regierungsrat regelt die Entschädigungen für die Mitglieder der KEK
+Bern durch Beschluss.
 Art. 6
 Wissenschaftliches Sekretariat
 1
@@ -133,14 +135,16 @@ OrV GEF3)) wird wie folgt geändert:
 Art. 10
 Aufhebung eines Erlasses
 1
-Die Verordnung vom 17. Juni 1998 über Forschungsuntersuchungen am Menschen (Forschungsverordnung, FoV)(BSG 811.05) wird aufgehoben.
+Die Verordnung vom 17. Juni 1998 über Forschungsuntersuchungen am
+Menschen (Forschungsverordnung, FoV)(BSG 811.05) wird aufgehoben.
 Art. 11
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. September 2014 in Kraft.
 2
 
-Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG4)) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
+Januar 1993 (PuG4)) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 20. August 2014
 
@@ -158,25 +162,40 @@ Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
 Der Staatsschreiber: Auer
 
-4
-
 811.05
+
+4
 
 Änderungstabelle - nach Beschluss
 Beschluss
 20.08.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.09.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 14-75
+15-90
+15-90
+15-90
 
 5
 
@@ -185,15 +204,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
 
 Beschluss
 20.08.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.09.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 14-75
+15-90
+15-90
+15-90
