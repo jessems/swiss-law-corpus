@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/37807/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/37808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. August 2015)
+Vom 21. März 2006 (Stand 1. Januar 2016)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -1058,7 +1058,7 @@ Abteilung Kindes- und Erwachsenenschutz
 2.
 Abteilung Soziale Dienste
 2.1. Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
-2.2. Alimenteninkassostelle
+2.2. * Alimentenhilfe
 2.3. Opferberatungsstelle
 2.4. strafrechtliche Mandate
 2.5. zivilrechtliche Mandate
@@ -1679,6 +1679,16 @@ eingefügt
 
 SBE 2015 02
 
+24.06.2015
+
+01.01.2016
+
+Art. A2-5 Abs. 1, c., 2.2.
+
+geändert
+
+SBE 2015 36
+
 02.07.2015
 
 01.08.2015
@@ -2168,6 +2178,16 @@ Art. A2-5 Abs. 1, c., 0.1.
 geändert
 
 SBE 2014 22
+
+Art. A2-5 Abs. 1, c., 2.2.
+
+24.06.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 36
 
 Art. A2-5 Abs. 1, d.
 
