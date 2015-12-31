@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/62711/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/62712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les droits politiques (LDP)
 
 Etat au
 er
-1 novembre 2015
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -981,10 +981,17 @@ peuple ont lieu simultanément dans tout le canton, en principe dans le courant
 du mois de mai.
 4
 
-En cas de fusion de communes, ces élections peuvent être avancées ou
-retardées, pour les communes concernées, de manière à permettre l'entrée en
-fonction des autorités de la nouvelle commune au 1er janvier qui précède ou
-qui suit.
+En cas de processus de fusion de communes, ces élections peuvent être:
+
+– avancées ou retardées, pour les communes concernées par un projet de
+fusion accepté par le peuple, de manière à permettre l'entrée en fonction
+des autorités de la nouvelle commune au 1er janvier qui précède ou qui suit;
+– retardées, pour les communes concernées par un projet de fusion approuvé
+par les Conseils généraux avant la convocation des électeurs pour les
+élections communales générales. Ce report doit permettre l'entrée en
+fonction le 1er janvier qui suit pour les autorités de la nouvelle commune,
+respectivement pour les autorités qui seront élues dans les anciennes
+communes en cas de refus du projet de fusion par le peuple.
 5
 
 Le Conseil d’Etat arrête la date des élections cantonales et des élections
@@ -997,9 +1004,13 @@ a) le canton pour l'élection du Conseil d'Etat, celle des députés au Conseil 
 Etats et celle du Grand Conseil;
 b) la commune pour l'élection du Conseil général et du Conseil communal.
 
-Dénomination des Art. 3943) 1Les partis politiques et groupements d'électeurs peuvent demander
-groupes politiques par écrit à la chancellerie d'Etat l'usage exclusif et durable d'une dénomination
+Dénomination des Art. 3943)
+groupes politiques
 
+1
+
+Les partis politiques et groupements d'électeurs peuvent demander
+par écrit à la chancellerie d'Etat l'usage exclusif et durable d'une dénomination
 pour leurs bulletins électoraux.
 2
 
@@ -1013,21 +1024,15 @@ Armoiries et couleurs des collectivités publiques
 Tirage au sort
 
 Art. 4044)
-
-Affichage
-
-Art. 42 Le Conseil communal met à disposition des panneaux d'affichage où
-chaque parti ou groupement d'électeurs ayant déposé une liste peut placarder
-gratuitement ses affiches pendant toute la période électorale.
-
 Art. 4145) Lorsque la loi prévoit le tirage au sort, l'opération incombe à une
 commission de trois membres au moins désignés par l'autorité qui organise le
 scrutin, sauf dispositions contraires.
 
 41)
 
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 21 février 2007 (FO 2007 N°
-18)
+Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 21 février 2007 (FO 2007 N° 18)
+er
+et L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
 42)
 Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 43)
@@ -1041,6 +1046,12 @@ Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 12
 
 141
+Affichage
+
+Art. 42 Le Conseil communal met à disposition des panneaux d'affichage où
+chaque parti ou groupement d'électeurs ayant déposé une liste peut placarder
+gratuitement ses affiches pendant toute la période électorale.
+
 CHAPITRE 2
 Election du Grand Conseil
 Système électoral
@@ -1099,12 +1110,7 @@ Chaque liste doit contenir la signature manuscrite d'au moins trois électrices
 ou électeurs domiciliés dans le district. La personne dont le nom figure en tête
 des signataires de la liste est considérée comme mandataire et la deuxième
 comme suppléante.
-3
 
-Elle doit comporter au moins deux candidats, lorsque le nombre des sièges à
-pourvoir est compris entre quinze et vingt-quatre, au moins trois candidats
-lorsque le nombre des sièges à pourvoir est compris entre vingt-cinq et trentequatre, au moins quatre candidats lorsqu'il y a trente-cinq sièges ou plus à
-pourvoir.
 46)
 
 Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
@@ -1120,6 +1126,12 @@ Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
 13
 
 141
+3
+
+Elle doit comporter au moins deux candidats, lorsque le nombre des sièges à
+pourvoir est compris entre quinze et vingt-quatre, au moins trois candidats
+lorsque le nombre des sièges à pourvoir est compris entre vingt-cinq et trentequatre, au moins quatre candidats lorsqu'il y a trente-cinq sièges ou plus à
+pourvoir.
 Signatures
 multiples
 
@@ -1195,13 +1207,7 @@ contraires à la loi et les candidatures en surnombre à la fin de la liste.
 Sous réserve des candidatures en surnombre, le mandataire de la liste peut
 remplacer les candidatures biffées par la chancellerie d'Etat au plus tard
 jusqu'au mercredi à midi de la septième semaine qui précède l'élection.
-Publication des
-listes définitives
 
-Art. 5454) La chancellerie d'Etat publie dans la Feuille officielle et sur le site
-Internet de l'Etat les listes définitives pourvues de leur dénomination et du
-numéro d'ordre qu'elle leur attribue, au plus tard le vendredi de la septième
-semaine qui précède l'élection.
 50)
 
 Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
@@ -1218,26 +1224,30 @@ er
 53) Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23
 er
 juin 2015 (FO 2015 N° 27) avec effet au 1 novembre 2015
-54)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
-er
-23 juin 2015 (FO 2015 N° 27) avec effet au 1 novembre 2015
 
 14
 
 141
+Publication des
+listes définitives
+
+Art. 5454) La chancellerie d'Etat publie dans la Feuille officielle et sur le site
+Internet de l'Etat les listes définitives pourvues de leur dénomination et du
+numéro d'ordre qu'elle leur attribue, au plus tard le vendredi de la septième
+semaine qui précède l'élection.
+
 Forme des
 bulletins
 électoraux
 
 Art. 5555)
 
-1
-
 Manière de voter
 
 Art. 5656) 1Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à
 pourvoir dans son collège électoral. Le cumul des suffrages n'est pas admis.
+
+1
 
 Les bulletins électoraux sont imprimés ou manuscrits.
 
@@ -1294,18 +1304,12 @@ Art. 58 1Aucun candidat ne peut recevoir plus d'un suffrage par bulletin. Les
 suffrages supplémentaires sont biffés. Ces derniers comptent comme
 suffrages de liste lorsque le bulletin porte une dénomination ou un numéro
 d'ordre.
-2
+54)
 
-Le nom des candidats en surnombre est biffé, à commencer par les derniers
-inscrits.
-Utilisation de
-plusieurs bulletins
-
-Art. 58a58) 1En cas d'utilisation de plusieurs bulletins, le nombre total des
-candidats pour lesquels l'électeur a voté ne peut être supérieur au nombre de
-sièges à pourvoir dans son collège électoral. A défaut, le vote est nul.
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
+er
+23 juin 2015 (FO 2015 N° 27) avec effet au 1 novembre 2015
 55)
-
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
 (FO 2002 N° 68) avec effet au 1er mars 2003
 56)
@@ -1318,6 +1322,16 @@ Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 15
 
 141
+2
+
+Le nom des candidats en surnombre est biffé, à commencer par les derniers
+inscrits.
+Utilisation de
+plusieurs bulletins
+
+Art. 58a58) 1En cas d'utilisation de plusieurs bulletins, le nombre total des
+candidats pour lesquels l'électeur a voté ne peut être supérieur au nombre de
+sièges à pourvoir dans son collège électoral. A défaut, le vote est nul.
 2
 
 Les suffrages non utilisés sont blancs.
@@ -1364,12 +1378,6 @@ b) le nombre total des suffrages valables (suffrages de liste) de toutes les
 listes est divisé par le nombre plus un des sièges à attribuer. Le nombre
 entier immédiatement supérieur au résultat obtenu constitue le quotient
 électoral;
-c) chaque liste obtient autant de sièges que le nombre de ses suffrages
-contient de fois le quotient électoral;
-d) si tous les sièges ne sont pas répartis, le nombre total des suffrages
-valables de chaque liste est divisé par le nombre plus un des sièges qu'elle
-a déjà obtenus. Un siège est attribué à la liste qui a obtenu le plus fort
-
 58)
 
 er
@@ -1390,6 +1398,11 @@ mai 2006 (FO 2006 N° 42)
 16
 
 141
+c) chaque liste obtient autant de sièges que le nombre de ses suffrages
+contient de fois le quotient électoral;
+d) si tous les sièges ne sont pas répartis, le nombre total des suffrages
+valables de chaque liste est divisé par le nombre plus un des sièges qu'elle
+a déjà obtenus. Un siège est attribué à la liste qui a obtenu le plus fort
 quotient. L'opération est répétée tant qu'il reste des sièges à répartir. En cas
 d'égalité de quotient pour le dernier siège, le sort décide.
 2
@@ -1456,6 +1469,19 @@ Celle qui obtient plus de six sièges a droit à deux député-e-s suppléant-e-
 Art. 63c64) Un ou une député-e suppléant-e peut renoncer à son statut, le
 perdant alors définitivement.
 
+61)
+
+Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+63)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+64)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+62)
+
+17
+
+141
 4. Renvoi
 
 Art. 63d65) Les dispositions des chapitres premier et deux du titre deuxième
@@ -1468,23 +1494,6 @@ législature
 Art. 6466) 1En cas de vacance de siège pendant la législature, le député ou la
 députée qui quitte le Grand Conseil est remplacé-e par le premier ou la
 première des député-e-s suppléant-e-s de la même liste. Si ce dernier ou cette
-61)
-
-Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-63)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-64)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-65)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-66)
-Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
-62)
-
-17
-
-141
 dernière refuse le siège, elle ou il perd définitivement son statut de député-e
 suppléant-e et le ou la député-e suppléant-e qui suit prend sa place.
 2
@@ -1556,6 +1565,21 @@ Toute infraction à cette règle entraîne la nullité des signatures.
 
 Toute signature annulée peut être remplacée dans les quarante-huit heures.
 
+65)
+
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
+67)
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
+er
+23 juin 2015 (FO 2015 N° 27) avec effet au 1 novembre 2015
+68)
+Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
+66)
+
+18
+
+141
 Retrait de
 signature
 
@@ -1567,17 +1591,6 @@ listes
 Art. 72 Les électeurs du canton peuvent prendre connaissance des listes de
 candidats et des noms des signataires auprès de la chancellerie d'Etat.
 
-67)
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du
-er
-23 juin 2015 (FO 2015 N° 27) avec effet au 1 novembre 2015
-68)
-Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
-
-18
-
-141
 Candidature
 déclinée
 
@@ -1651,14 +1664,7 @@ Les seuls bulletins imprimés valables sont ceux qui ont été imprimés par la
 chancellerie d'Etat.
 
 a) imprimé sans modification;
-b) imprimé qu'il a modifié de sa main en:
-– biffant le nom de candidats;
-– inscrivant le nom de candidats d'autres listes;
-c) manuscrit où il a inscrit les noms de candidats.
-2
 
-L'électeur ne peut donner qu'un suffrage à chaque candidat. Les suffrages
-supplémentaires sont biffés.
 69)
 
 er
@@ -1687,6 +1693,14 @@ Introduit par L du 19 juin 2000 (FO 2000 N° 49)
 19
 
 141
+b) imprimé qu'il a modifié de sa main en:
+– biffant le nom de candidats;
+– inscrivant le nom de candidats d'autres listes;
+c) manuscrit où il a inscrit les noms de candidats.
+2
+
+L'électeur ne peut donner qu'un suffrage à chaque candidat. Les suffrages
+supplémentaires sont biffés.
 3
 
 Le suffrage donné à une personne qui n'est pas candidate est nul.
@@ -1743,16 +1757,6 @@ le second tour
 
 Art. 8277) 1Seul-e-s les candidat-e-s ayant obtenu au moins 5% des suffrages
 au premier tour de scrutin peuvent participer au second tour.
-2
-
-La candidature d'une personne qui n'a pas participé au premier tour n'est
-admise que pour remplacer un candidat devenu inéligible entre-temps.
-3
-
-Les candidatures doivent être remises à la chancellerie d'Etat, par le
-mandataire de la liste sur laquelle elles figurent, au plus tard jusqu'au mardi à
-midi qui suit le premier tour. Si elles figurent sur une nouvelle liste, celle-ci doit
-être signée par trois électeurs au moins, conformément aux articles 69 et 70.
 
 74)
 
@@ -1768,6 +1772,16 @@ Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 30 mai 2006 (FO 2006 N° 4
 20
 
 141
+2
+
+La candidature d'une personne qui n'a pas participé au premier tour n'est
+admise que pour remplacer un candidat devenu inéligible entre-temps.
+3
+
+Les candidatures doivent être remises à la chancellerie d'Etat, par le
+mandataire de la liste sur laquelle elles figurent, au plus tard jusqu'au mardi à
+midi qui suit le premier tour. Si elles figurent sur une nouvelle liste, celle-ci doit
+être signée par trois électeurs au moins, conformément aux articles 69 et 70.
 4
 
 Lorsque le nombre des candidats est inférieur au nombre des sièges à
@@ -1833,14 +1847,6 @@ Contenu de la liste Art. 88a81)
 
 Une liste ne peut porter plus de deux noms ni plus d'une fois le
 nom d'une candidate ou d'un candidat.
-2
-
-Chaque liste doit contenir la signature manuscrite d'au moins trois électrices
-ou électeurs domiciliés dans le canton.
-3
-
-La personne dont le nom figure en tête des signataires de la liste est
-considérée comme mandataire et la deuxième comme suppléante.
 
 78)
 
@@ -1860,6 +1866,14 @@ Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
 21
 
 141
+2
+
+Chaque liste doit contenir la signature manuscrite d'au moins trois électrices
+ou électeurs domiciliés dans le canton.
+3
+
+La personne dont le nom figure en tête des signataires de la liste est
+considérée comme mandataire et la deuxième comme suppléante.
 Mise au point des
 listes
 
@@ -1933,13 +1947,7 @@ Renvoi
 Art. 88g87) 1Les articles 47 à 52, 54, 55, 56 alinéa 2 et 57 à 63 sont
 applicables par analogie en cas d’élection selon le système de la
 représentation proportionnelle.
-2
 
-Il en est de même, en cas d'élection à la majorité relative, des articles 77, 78,
-79, 84 et 85.
-Indemnités
-
-Art. 8988)
 82)
 
 er
@@ -1961,15 +1969,18 @@ Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
 86)
 er
 Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
-87)
-er
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
-88)
-Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
 
 22
 
 141
+2
+
+Il en est de même, en cas d'élection à la majorité relative, des articles 77, 78,
+79, 84 et 85.
+Indemnités
+
+Art. 8988)
+
 CHAPITRE 5
 Élections communales
 Composition du
@@ -2023,6 +2034,25 @@ b) système majoritaire à un tour.
 Si une commune veut passer du système proportionnel au système
 majoritaire, la décision du Conseil général est soumise au référendum
 obligatoire.
+
+87)
+
+er
+
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1 mai 2011
+Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
+89)
+Teneur selon L du 28 septembre 1999 (FO 1999 N° 80), L du 31 janvier 2000 (FO 2000 N°
+10) et L du 4 novembre 2003 (FO 2003 N° 87)
+90)
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001
+er
+(FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87)
+88)
+
+23
+
+141
 4
 
 Le système électoral peut être changé jusqu'à la fin du mois de décembre
@@ -2035,20 +2065,7 @@ proportionnelle
 Art. 9291) Les dispositions qui régissent l'élection du Grand Conseil sont
 applicables par analogie à l'élection selon le système de la représentation
 proportionnelle.
-89)
 
-Teneur selon L du 28 septembre 1999 (FO 1999 N° 80), L du 31 janvier 2000 (FO 2000 N°
-10) et L du 4 novembre 2003 (FO 2003 N° 87)
-90)
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001
-er
-(FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87)
-91)
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
-
-23
-
-141
 Système
 majoritaire à un
 tour
@@ -2105,21 +2122,12 @@ Conseil communal
 
 Art. 95a95) 1Le Conseil général fixe le mode d'élection des membres du
 Conseil communal.
-2
 
-L'élection du Conseil communal par le peuple a lieu selon le système de la
-représentation proportionnelle ou le système du scrutin majoritaire à deux
-tours.
-3
-
-Tout changement du mode d'élection des membres du Conseil communal est
-soumis au référendum obligatoire. Le système peut être changé jusqu'à la fin
-du mois de décembre précédant les élections communales, la votation sur cet
-objet devant intervenir au plus tard jusqu'au 31 décembre.
-
-92)
+91)
 
 Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
+93)
 Teneur selon L du 3 décembre 2001 (FO 2001 N° 94), L du 4 septembre 2002 (FO 2002 N°
 er
 er
@@ -2133,11 +2141,22 @@ septembre 1996 (FO 1996 N 75)
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et teneur selon
 L du 4 novembre 2003 (FO 2003 N° 87)
-93)
+92)
 
 24
 
 141
+2
+
+L'élection du Conseil communal par le peuple a lieu selon le système de la
+représentation proportionnelle ou le système du scrutin majoritaire à deux
+tours.
+3
+
+Tout changement du mode d'élection des membres du Conseil communal est
+soumis au référendum obligatoire. Le système peut être changé jusqu'à la fin
+du mois de décembre précédant les élections communales, la votation sur cet
+objet devant intervenir au plus tard jusqu'au 31 décembre.
 Système de la
 représentation
 proportionnelle
@@ -2200,21 +2219,6 @@ l'élection au Conseil général ne bénéficie pas de cette garantie.
 La garantie devient caduque à la fin de la législature au cours de laquelle la
 fusion prend effet. Elle peut toutefois être prolongée par la convention de
 fusion jusqu'à la fin de la législature suivante.
-Attribution des
-sièges garantis
-1. Système de la
-représentation
-proportionnelle
-a) en général
-
-Art. 95g101) 1Si une ancienne commune n'est représentée par aucune des
-personnes élues, c'est la personne qui a obtenu le plus grand nombre de
-suffrages dans cette commune qui est élue. L'article 95h est réservé.
-2
-
-Lors de leur attribution, les sièges garantis sont imputés aux listes
-concernées, la personne élue à ce titre prenant au besoin la place de la
-personne la moins bien élue de la liste. Si cette dernière est la seule
 96)
 
 er
@@ -2230,22 +2234,38 @@ Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 févri
 2007 N° 18)
 100)
 Introduit par L du 30 août 2005 (FO 2005 N° 70)
-101)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
 97)
 
 25
 
 141
-représentante d'une ancienne commune, c'est la personne élue qui la précède
-immédiatement sur la liste qui cède sa place, pour autant que celle-ci ne soit
-pas la seule représentante d'une ancienne commune. L'opération est répétée
-jusqu'à attribution du siège garanti.
+Attribution des
+sièges garantis
+1. Système de la
+représentation
+proportionnelle
+a) en général
+
+Art. 95g101) 1Si une ancienne commune n'est représentée par aucune des
+personnes élues, c'est la personne qui a obtenu le plus grand nombre de
+suffrages dans cette commune qui est élue. L'article 95h est réservé.
+
 b) cas particulier
 
 Art. 95h102) 1La personne qui a obtenu le plus grand nombre de suffrages
 dans l'ancienne commune mais qui est portée sur une liste n'ayant pas obtenu
 de siège est évincée de l'élection.
+
+2
+
+Lors de leur attribution, les sièges garantis sont imputés aux listes
+concernées, la personne élue à ce titre prenant au besoin la place de la
+personne la moins bien élue de la liste. Si cette dernière est la seule
+représentante d'une ancienne commune, c'est la personne élue qui la précède
+immédiatement sur la liste qui cède sa place, pour autant que celle-ci ne soit
+pas la seule représentante d'une ancienne commune. L'opération est répétée
+jusqu'à attribution du siège garanti.
+
 2
 
 Dans ce cas, la personne ayant obtenu le deuxième meilleur résultat dans
@@ -2290,6 +2310,19 @@ siège garanti, il est procédé à une élection complémentaire, conformément
 règles générales de l'article 95 mais également aux règles particulières des
 articles 95g à 95i.
 
+101)
+
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+103)
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+104)
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+102)
+
+26
+
+141
 TITRE III
 Initiative
 CHAPITRE PREMIER
@@ -2299,17 +2332,7 @@ Révision totale
 
 Art. 96 La révision totale de la Constitution peut être demandée par dix mille
 électeurs au moins.
-102)
 
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-104)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-103)
-
-26
-
-141
 Révision partielle
 
 Art. 97105) 1La révision partielle de la Constitution peut être demandée par six
@@ -2360,11 +2383,23 @@ Art. 100 Les listes de signatures de l'initiative doivent être établies par
 commune et contenir les indications suivantes:
 a) la commune politique où les signataires sont inscrits au registre des
 électeurs;
+105)
+106)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 20
+février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+
+27
+
+141
 b) le texte de l'initiative et l'échéance du délai pour son dépôt;
 c) les nom, prénoms et adresse d'au moins cinq membres du comité
 d'initiative;
 d) le texte de l'article 101 de la loi.
-
 Manière de signer
 
 Art. 101107) 1L'électeur doit apposer de sa main lisiblement sur la liste ses
@@ -2373,21 +2408,6 @@ nom, prénoms, date de naissance et adresse, et signer.
 
 Il ne peut signer qu'une fois la même initiative.
 
-105)
-
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 20
-février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-107)
-Teneur selon L du 4 septembre 2007 (FO 2007 N° 68)
-106)
-
-27
-
-141
 3
 
 Celui qui appose une signature autre que la sienne, qui signe pour un tiers ou
@@ -2446,24 +2466,27 @@ heures.
 Signatures nulles
 
 Art. 106 Sont nulles:
+
+107)
+
+28
+
+Teneur selon L du 4 septembre 2007 (FO 2007 N° 68)
+
+141
 a) les signatures qui figurent sur des listes qui ne contiennent pas les
 indications légales;
 b) les signatures qui n'ont pas été données à attester aux Conseils
 communaux dans le délai fixé pour le dépôt de l'initiative;
 c) les signatures qui ont fait l'objet d'un refus d'attestation.
-
 Validation de
 l'initiative
-
-28
 
 Art. 107 1Dès qu'elle est en possession de toutes les listes de signatures
 attestées, la chancellerie d'Etat détermine si l'initiative a recueilli dans le délai
 le nombre prescrit de signatures valables et publie sa décision dans la Feuille
 officielle, en indiquant le nombre de signatures valables et celui des signatures
 nulles.
-
-141
 2
 
 Elle communique aux communes la liste des signatures annulées qui est à la
@@ -2525,6 +2548,18 @@ proposition de rejet et, le cas échéant, d'un contre-projet.
 
 La partie révisée de la Constitution est soumise à la sanction populaire dans
 un délai maximum de six mois à partir de la décision définitive du Grand
+108)
+109)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+
+29
+
+141
 Conseil et doit, pour être acceptée, réunir la majorité absolue des électeurs
 ayant valablement pris part à la votation.
 Traitement de
@@ -2541,21 +2576,6 @@ a) l'approuver et y donner suite. Il rédige alors un texte qu'il adopte dans un
 loi ou un décret;
 b) la soumettre directement au vote du peuple accompagnée ou non d'une
 proposition de rejet et, le cas échéant, d'un contre-projet. En cas
-108)
-
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-110)
-er
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-109)
-
-29
-
-141
 d'acceptation par le peuple, il rédige dans un délai de deux ans un texte
 qu'il adopte dans une loi ou un décret.
 3
@@ -2612,6 +2632,19 @@ même bulletin de vote:
 1. Acceptez-vous l'initiative populaire?
 2. Acceptez-vous le contre-projet du Grand Conseil?
 Question subsidiaire:
+110)
+111)
+
+30
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+er
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
+novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
+
+141
 Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou
 le contre-projet qui doit entrer en vigueur?
 2
@@ -2628,16 +2661,6 @@ Conseil
 Art. 114 Le Conseil d'Etat présente à la prochaine session du Grand Conseil
 un rapport sur le résultat du vote.
 
-111)
-
-30
-
-er
-
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
-novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-
-141
 CHAPITRE 2
 Initiative populaire en matière communale
 Principe et objet
@@ -2689,6 +2712,21 @@ résultats et lorsque l'initiative revêt la forme d'une proposition générale 
 qu'elle est soumise au vote du peuple, le Conseil général a un an pour y
 satisfaire si elle est acceptée.
 
+112)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 28
+mars 2006 (FO 2006 N° 26)
+113)
+Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
+114)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+
+31
+
+141
 CHAPITRE 3115)
 Motion populaire cantonale
 Principe et objet
@@ -2704,29 +2742,6 @@ accompagné d'un projet de loi ou de décret.
 
 Elle peut demander l'urgence.
 
-112)
-
-er
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 28
-mars 2006 (FO 2006 N° 26)
-113)
-Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
-114)
-er
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
-115)
-er
-Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1 avril 2015
-116)
-er
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002; modifié par L
-du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45)
-avec effet au 28 mai 2013
-
-31
-
-141
 Listes de
 signatures
 
@@ -2774,20 +2789,19 @@ Retrait
 Art. 117f121) La motion populaire peut être retirée par sa première ou son
 premier signataire jusqu'à l'ouverture des débats au Grand Conseil par une
 déclaration écrite remise au secrétariat général du Grand Conseil.
-
-CHAPITRE 4122)
-Motion populaire communale
-Principe et objet
-
-Art. 117g123) 1Un nombre d'électrices ou d'électeurs de la commune au moins
-égal au nombre de sièges au Conseil général peut adresser une motion
-populaire au Conseil général.
-
-117)
+115)
 
 er
 
+Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1 avril 2015
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002; modifié par L
+du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45)
+avec effet au 28 mai 2013
+117)
+er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+118)
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 119)
@@ -2798,21 +2812,18 @@ du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 er
 Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et modifié par L
 du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-121)
-er
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et modifié par L
-du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-122)
-er
-Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1 avril 2015
-123)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
-118)
+116)
 
 32
 
 141
+CHAPITRE 4122)
+Motion populaire communale
+Principe et objet
+
+Art. 117g123) 1Un nombre d'électrices ou d'électeurs de la commune au moins
+égal au nombre de sièges au Conseil général peut adresser une motion
+populaire au Conseil général.
 2
 
 La motion populaire est la demande faite au Conseil général d’enjoindre le
@@ -2875,6 +2886,35 @@ motion populaire, celle-ci est acceptée.
 Si un membre du Conseil général ou le Conseil communal combat la motion
 populaire, les débats sont ouverts et le Conseil général se prononce par un
 vote.
+
+121)
+
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et modifié par L
+du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+122)
+er
+Introduit par L du 18 février 2014(FO 2014 N° 11) avec effet au 1 avril 2015
+123)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
+124)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
+125)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
+126)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
+127)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
+
+33
+
+141
 5
 
 En cas d'acceptation de la motion populaire, le Conseil communal y donne
@@ -2885,27 +2925,6 @@ Art. 117l128) La motion populaire peut être retirée par la première personne
 signataire jusqu'à l'ouverture des débats au Conseil général par une
 déclaration écrite adressée à la présidente ou au président.
 
-124)
-
-er
-
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
-126)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
-127)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
-128)
-er
-Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
-125)
-
-33
-
-141
 TITRE IV
 Référendum
 CHAPITRE PREMIER
@@ -2948,33 +2967,36 @@ compter de la publication de l'acte attaqué.
 La chancellerie d'Etat contrôle sans délai que les noms des signataires
 figurent sur le registre des électrices et électeurs au niveau cantonal le jour où
 l'annonce a été déposée.
-3
 
-L'article 120, alinéa 3, est applicable par analogie au dépôt de l'annonce à la
-chancellerie d'Etat.
-Promulgation de la Art. 119b132) Si aucune demande de référendum n'a été annoncée dans le
-loi ou du décret
-délai imparti ou si l'annonce préalable de référendum ne comporte pas cinq
-
-signatures valables d'électrices ou d'électeurs, le Conseil d'Etat pourvoit à la
-promulgation de la loi ou du décret.
-
-129)
+128)
 
 er
 
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 avril 2015
+er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+130)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 131)
 Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-132)
-Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-130)
+129)
 
 34
 
 141
+3
+
+L'article 120, alinéa 3, est applicable par analogie au dépôt de l'annonce à la
+chancellerie d'Etat.
+Promulgation de la Art. 119b132)
+loi ou du décret
+
+Si aucune demande de référendum n'a été annoncée dans le
+délai imparti ou si l'annonce préalable de référendum ne comporte pas cinq
+signatures valables d'électrices ou d'électeurs, le Conseil d'Etat pourvoit à la
+promulgation de la loi ou du décret.
+
 Délai pour la
 demande de
 référendum
@@ -3031,6 +3053,18 @@ signatures valables et celui des signatures nulles.
 
 Elle communique aux communes la liste des signatures annulées qui est à la
 disposition des électeurs.
+
+132)
+133)
+
+Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+er
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 20 février
+2007 (FO 2007 N° 18) avec effet au 15 août 2007
+
+35
+
+141
 Organisation du
 vote populaire
 
@@ -3047,20 +3081,7 @@ publicité objective suffisante. L'avis du comité référendaire doit être exp
 
 Le texte de l'acte soumis au vote populaire est envoyé aux électrices et
 électeurs avec le matériel de vote.
-133)
 
-er
-
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 20 février
-2007 (FO 2007 N° 18) avec effet au 15 août 2007
-134)
-er
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
-novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-
-35
-
-141
 CHAPITRE 2
 Référendum en matière communale
 Section 1: Référendum obligatoire
@@ -3106,6 +3127,22 @@ référendum
 Art. 130136) 1La demande de référendum doit être déposée auprès du Conseil
 communal dans les quarante jours qui suivent la publication de l'acte contesté
 dans la Feuille officielle.
+134)
+
+er
+
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
+novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
+135)
+o
+Teneur selon L du 28 mars 2006 (FO 2006 N 26)
+136)
+o
+Teneur selon L du 28 mars 2006 (FO 2006 N 26)
+
+36
+
+141
 2
 
 Lorsque le délai référendaire expire entre le 15 juillet et le 15 août ou entre le
@@ -3115,18 +3152,6 @@ Renvoi
 Art. 131 Pour le surplus, les dispositions relatives au référendum facultatif
 cantonal sont applicables par analogie.
 
-135)
-136)
-
-36
-
-o
-
-Teneur selon L du 28 mars 2006 (FO 2006 N 26)
-o
-Teneur selon L du 28 mars 2006 (FO 2006 N 26)
-
-141
 CHAPITRE 3
 Référendum en matière intercommunale
 Principe et objet
@@ -3183,13 +3208,6 @@ comptes
 
 Art.°133a141) 1Les partis représentés au Grand Conseil sont tenus de publier
 chaque année dans la Feuille officielle de la République et Canton de
-Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et
-pertes, ou de les déposer à la chancellerie d'Etat.
-2
-
-La publication ou le dépôt des comptes intervient dans la forme où ils ont été
-approuvés par l'organe statutaire compétent.
-
 137)
 
 o
@@ -3205,15 +3223,17 @@ Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
 er
 er
 Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-141)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
 138)
 
 37
 
 141
+Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et
+pertes, ou de les déposer à la chancellerie d'Etat.
+2
+
+La publication ou le dépôt des comptes intervient dans la forme où ils ont été
+approuvés par l'organe statutaire compétent.
 3
 
 La chancellerie d'Etat détermine le plan comptable uniforme selon lequel
@@ -3291,19 +3311,17 @@ l'annonce
 Art. 133h150) 1Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et
 2, doit annoncer à la chancellerie d'Etat les dons ou les promesses de dons de
 5.000 francs et plus qu'il reçoit.
-2
-
-Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et
-adresses des donateurs et donatrices ainsi que les montants donnés ou
-promis-donnés.
-
-142)
+141)
 
 er
 
 er
 
 Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+143)
 er
 er
 Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
@@ -3329,15 +3347,16 @@ Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
 er
 er
 Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-150)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-143)
+142)
 
 38
 
 141
+2
+
+Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et
+adresses des donateurs et donatrices ainsi que les montants donnés ou
+promis-donnés.
 3
 
 Le parti politique peut renoncer à indiquer nominativement sur cette liste la
@@ -3391,6 +3410,37 @@ de personnes
 Art. 133l155) Les articles 133f à 133j sont applicables à ces groupements de
 personnes.
 
+150)
+
+er
+
+er
+
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+152)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+153)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+154)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+155)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+151)
+
+39
+
+141
 CHAPITRE 4156)
 Transparence du financement des candidates et des candidats à
 une élection, des comités d'initiative et des référendaires
@@ -3410,42 +3460,6 @@ de dons de 5000 francs et plus qu'il ou elle reçoit pour financer sa campagne
 Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et
 adresses des donateurs et des donatrices ainsi que les montants donnés ou
 promis-donnés.
-
-151)
-
-er
-
-er
-
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-153)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-154)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-155)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-156)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-157)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-152)
-
-39
-
-141
 3
 
 La candidate ou le candidat peut renoncer à indiquer nominativement sur
@@ -3459,8 +3473,12 @@ Il doit alors indiquer la somme globale ainsi reçue et promise.
 
 L'article 133i est au surplus applicable.
 
-2. Délai d'annonce Art. 133n158) 1L'annonce des dons doit intervenir au plus tard trois semaines
+2. Délai d'annonce Art. 133n158)
 et publication
+
+1
+
+L'annonce des dons doit intervenir au plus tard trois semaines
 avant le jour de l'élection.
 2
 
@@ -3502,8 +3520,12 @@ Ils doivent alors indiquer la somme globale ainsi reçue ou promise.
 
 L'article 133i est au surplus applicable.
 
-2. Délai d'annonce Art. 133p160) 1L'annonce des dons doit intervenir au plus tard trois semaines
+2. Délai d'annonce Art. 133p160)
 et publication
+
+1
+
+L'annonce des dons doit intervenir au plus tard trois semaines
 avant le jour de la votation.
 2
 
@@ -3513,6 +3535,33 @@ moins 9 jours avant le jour de la votation.
 
 Les frais de la publication sont à la charge de l'Etat.
 
+156)
+
+er
+
+er
+
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+158)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+159)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+160)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+157)
+
+40
+
+141
 4
 
 Les listes peuvent être consultées auprès de la chancellerie d'Etat.
@@ -3527,28 +3576,6 @@ demandes de référendum dans le canton et les communes, peuvent être
 portées devant la chancellerie d'Etat:
 – par la voie de la réclamation lorsque les griefs invoqués concernent la
 chancellerie d'Etat;
-158)
-
-er
-
-er
-
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-160)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-161)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-159)
-
-40
-
-141
 – par la voie du recours dans les autres cas.
 2
 
@@ -3614,6 +3641,21 @@ Les élections ou les votations ne peuvent être annulées que s'il est
 vraisemblable que les irrégularités alléguées ont influencé de manière
 déterminante le résultat du scrutin.
 
+161)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+163)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+162)
+
+41
+
+141
 TITRE VI
 Dispositions pénales
 Renvoi
@@ -3636,26 +3678,6 @@ dons;
 c) n'aura pas respecté le délai d'annonce des dons;
 d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A
 de la présente loi ou à ses dispositions d'exécution;
-162)
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-164)
-er
-er
-Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-165)
-er
-er
-Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
-163)
-
-41
-
-141
 sera passible de l'amende jusqu'à 40.000 francs.
 2La tentative et la complicité sont punissables.
 
@@ -3684,23 +3706,21 @@ communes
 Art. 142 La loi sur les communes, du 21 décembre 1964172), est modifiée
 comme il suit:
 Art. 17, al. 2173)
-Art. 20 – Abrogé.
-Art. 21 – Abrogé.
-Art. 143174)
-Art. 144175)
-
-CHAPITRE 2
-Abrogation du droit antérieur
-Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi,
-notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944176),
-et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924177).
-166)
+164)
 
 er
 
 er
 
+Teneur selon L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+er
+er
 Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+166)
+er
+er
+Introduit par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
+167)
 RS 312.0
 168)
 RSN 312.0
@@ -3714,21 +3734,22 @@ er
 Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
 172)
 RSN 171.1
-173)
-Texte inséré dans ladite loi
-174)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
-175)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
-176)
-RLN I 862
-167)
+165)
 
 42
 
 141
+Art. 20 – Abrogé.
+Art. 21 – Abrogé.
+Art. 143174)
+Art. 144175)
+
+CHAPITRE 2
+Abrogation du droit antérieur
+Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi,
+notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944176),
+et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924177).
+
 CHAPITRE 3
 Entrée en vigueur
 Art. 146 1La présente loi ne peut être publiée dans la Feuille officielle et
@@ -3758,15 +3779,25 @@ Disposition transitoire à la modification du 1er octobre 2013180)
 Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'article
 133b est de 2.000 francs par siège au Grand Conseil.
 
-177)
+173)
 
+Texte inséré dans ladite loi
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+175)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+176)
+RLN I 862
+177)
 RLN I 453
+178)
 RLN XI 34, 35, 36
 179)
 RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
 180)
 FO 2013 N° 42
-178)
+174)
 
 43
 
