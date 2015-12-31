@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20151201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des affaires vétérinaires
 916.472
 
 (Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)1
-du 30 octobre 1985 (Etat le 1er décembre 2015)
+du 30 octobre 1985 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi du 16 décembre 2005 sur la protection des animaux2,
@@ -26,24 +26,25 @@ vu l’art. 56 de la loi du 1er juillet 1966 sur les épizooties4,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
 l’administration5,
 vu l’art. 65, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques6,
-vu l’art. 20, al. 4, de la loi fédérale du 16 mars 2012 sur la circulation des espèces
-de faune et de flore protégées7,
-vu l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération suisse et
-la Communauté européenne relatif aux échanges de produits agricoles8,9
+vu l’art. 20, al. 4, de la loi fédérale du 16 mars 2012 sur la circulation
+des espèces de faune et de flore protégées7
+en exécution de l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération
+suisse et la Communauté européenne relatif aux échanges de produits agricoles8
+en exécution de l’Accord du 17 novembre 2010 entre la Confédération suisse et la
+Nouvelle-Zélande sur les mesures sanitaires applicables au commerce d’animaux
+vivants et de produits animaux9,10
 arrête:
 
 Chapitre 1
 
 Dispositions générales
 
-Art. 110
+Art. 111
 
 Champ d’application
 
 La présente ordonnance régit les émoluments pour les décisions et les prestations de
-l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)11
-touchant la santé animale, les denrées alimentaires, la protection des animaux et la
-circulation des espèces de faune et de flore protégées.
+l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)12
 RO 1985 1727
 1
 Tit. introduit par le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système informatique
@@ -64,28 +65,30 @@ RS 453
 8
 RS 0.916.026.81
 9
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
-espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+RS 0.916.443.961.41
 10
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+11
 Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
 espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-11
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
 
 1
 
 916.472
-Art. 212
 
 Production agricole
 
+touchant la santé animale, les denrées alimentaires, la protection des animaux et la
+circulation des espèces de faune et de flore protégées.
+Art. 213
+
 Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)13
+L’ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)14
 s’applique, sauf disposition particulière de la présente ordonnance.
-Art. 314
+Art. 315
 
 Calcul des émoluments
 
@@ -99,44 +102,44 @@ consacré et compte tenu de l’intérêt financier de la personne assujettie.
 3 Le tarif horaire pour les émoluments calculés selon le temps consacré est de
 
 140 francs.
-Art. 415
+Art. 416
 
 Supplément
 
 L’OSAV peut percevoir un supplément pouvant aller jusqu’à 50 % des émoluments
 ordinaires pour les décisions et prestations d’une ampleur extraordinaire, présentant
 des difficultés particulières ou ayant un caractère urgent.
-Art. 516
+Art. 517
 
 Débours
 
-Les débours comprennent, outre les frais énumérés à l’art. 6 OGEmol17:
+Les débours comprennent, outre les frais énumérés à l’art. 6 OGEmol18:
 
 12
+
 13
 14
 15
 16
 17
 18
+19
 
 2
 
 a.
 
 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
-commissions extraparlementaires18;
+commissions extraparlementaires19;
 
 b.
 
 les dépenses occasionnées par l’administration de la preuve, par les expertises scientifiques, par les examens spéciaux ou par la réunion de matériel ou
 de documentation;
 
-c.
-
-les coûts des examens exécutés dans les laboratoires de l’OSAV ou confiés à
-d’autres laboratoires.
-
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
 (RO 2006 2709).
 RS 172.041.1
@@ -152,16 +155,21 @@ l’organisation du gouvernement et de l’administration (RS 172.010.1).
 
 O sur les émoluments de l’OSAV
 
-Art. 619
+c.
 
 916.472
+
+les coûts des examens exécutés dans les laboratoires de l’OSAV ou confiés à
+d’autres laboratoires.
+
+Art. 620
 
 Emoluments perçus pour les visites vétérinaires de frontière
 
 1 Le bureau de douane fixe les émoluments des visites vétérinaires de frontière
 
 (art. 15 à 18) selon les dispositions applicables aux douanes. Les art. 12 et 14
-OGEmol20 ne sont pas applicables.
+OGEmol21 ne sont pas applicables.
 2 Des
 
 émoluments en fonction du temps consacré et les frais de déplacement
@@ -171,7 +179,7 @@ effectuées en dehors des heures d’ouverture ordinaires.
 3 Les émoluments pour la visite vétérinaire de frontière sont perçus pour tout lot
 
 contrôlé, qu’il soit admis à l’importation, refoulé ou contesté d’une autre manière.
-Art. 721
+Art. 722
 
 Perception des émoluments
 
@@ -184,7 +192,7 @@ visite vétérinaire de frontière.
 3 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus contre
 
 remboursement.
-Art. 822
+Art. 823
 
 Voies de droit
 
@@ -195,15 +203,12 @@ dispositions de la procédure administrative fédérale.
 
 (art. 6) et les droits perçus par la douane ou si le recours ne concerne qu’une erreur
 de calcul, la compétence et la procédure sont régies par l’art. 109 de la loi fédérale
-du 1er octobre 1925 sur les douanes23.
-Art. 9 à 1424
+du 1er octobre 1925 sur les douanes24.
 
-19
 20
 21
 22
 23
-
 24
 
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
@@ -218,7 +223,6 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1e
 ch. 2, 1997 2465 app. ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131
 al. 1]. Voir actuellement la loi du 18 mars 2005 sur les douanes (RS 631.0).
-Abrogés par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO 2006 2709).
 
 3
 
@@ -226,8 +230,10 @@ Abrogés par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO
 
 Production agricole
 
+Art. 9 à 1425
+
 Chapitre 2
-Section 125
+Section 126
 
 Tarif des émoluments
 Contrôle lors de l’importation et du transit
@@ -239,7 +245,7 @@ Lots importés
 1 Les émoluments pour les opérations de contrôle des lots effectuées par le Service
 
 vétérinaire de frontière lors de l’importation d’animaux et de produits animaux
-s’élèvent à:26
+s’élèvent à:27
 Fr.
 
 a.
@@ -260,14 +266,76 @@ par lot au-delà de 46 tonnes
 
 676.—
 
+1bis Les émoluments perçus pour le contrôle des lots de produits animaux importés
+
+en provenance de la Nouvelle-Zélande s’élèvent à:
+
+Fr.
+
+a.
+
+par lot jusqu’à 6 tonnes
+
+68,20
+
+b.
+
+par tonne supplémentaire
+
+11,40
+
+c.
+
+par lot jusqu’à 46 tonnes
+
+523,9028
+
+1ter Les
+
+émoluments perçus pour le contrôle des lots de sperme, d’ovules et
+d’embryons en provenance de la Nouvelle-Zélande sont régis par l’al. 1.29
+
 2 Le poids déterminant est le poids brut (masse brute) conformément à la loi du
 
-9 octobre 1986 sur le tarif des douanes27. Les émoluments sont calculés proportionnellement sur la base de calcul «par 100 kg brut».
+9 octobre 1986 sur le tarif des douanes30. Les émoluments sont calculés proportionnellement sur la base de calcul «par 100 kg brut».
 3 Les émoluments pour les contrôles effectués par les organes de contrôle définis à
 
 l’art. 41, al. 1, de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de
-faune et de flore protégées (OCITES)28 lors de l’importation de spécimens
-d’animaux sont fixés aux al. 1 et 2.29
+faune et de flore protégées (OCITES)31 lors de l’importation de spécimens
+d’animaux sont fixés aux al. 1 et 2.32
+25
+26
+27
+28
+
+29
+
+30
+31
+32
+
+4
+
+Abrogés par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO 2006 2709).
+Nouvelle teneur selon le ch. I de l’O du 18 avr. 2007, en vigueur depuis le 1er juil. 2007
+(RO 2007 2785).
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
+espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+Introduit par le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+Introduit par le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+RS 632.10
+RS 453.0
+Introduit par le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des espèces de
+faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+
+O sur les émoluments de l’OSAV
+
+916.472
+
 4 Les émoluments pour les opérations de contrôle des lots effectuées par les organes
 
 de contrôle définis à l’art. 41, al. 1, OCITES lors de l’importation de spécimens de
@@ -280,41 +348,12 @@ et à 30 francs par lot pour le contrôle d’identité et le contrôle physique
 b.
 
 pour les parties de plantes et les produits d’origine végétale: à 60 francs par
-lot.30
+lot.33
 
 5 Si l’émolument pour le contrôle des plantes vivantes visé à l’art. 17 de
-l’ordonnance du 27 octobre 2010 sur la protection des végétaux est perçu au moment de l’importation31, l’émolument visé à l’al. 4, let. a, ne sera pas perçu.32
-
-25
-26
-27
-28
-29
-30
-31
-32
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 18 avr. 2007, en vigueur depuis le 1er juil. 2007
-(RO 2007 2785).
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
-espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-RS 632.10
-RS 453.0
-Introduit par le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des espèces de
-faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-Introduit par le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des espèces de
-faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-RS 916.20
-Introduit par le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des espèces de
-faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-
-O sur les émoluments de l’OSAV
+l’ordonnance du 27 octobre 2010 sur la protection des végétaux est perçu au moment de l’importation34, l’émolument visé à l’al. 4, let. a, ne sera pas perçu.35
 
 Art. 16
-
-916.472
 
 Lots destinés à un Etat membre de l’Union européenne
 
@@ -327,35 +366,15 @@ Lots en transit de pays tiers à pays tiers
 Les émoluments pour les lots transitant de pays tiers à pays tiers sont fixés à
 48 francs par lot; un montant de 32 francs est perçu en sus par quart d’heure et par
 personne chargée du contrôle.
-Art. 17a33
+Art. 17a36
 
-Lots importés ou en transit sans avoir été préannoncés
+Lots destinés à l’importation ou au transit présentés sans notification
+préalable
 
-Un émolument additionnel de 150 francs est prélevé pour les lots qui sont importés
-ou qui transitent sans avoir été préalablement annoncés, contrairement à ce qu’exige
-l’art. 4, let. a de l’ordonnance du 18 avril 2007 concernant l’importation et le transit
-d’animaux par voie aérienne en provenance de pays tiers34 ou l’art. 4, let. a de
-l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits
-animaux par voie aérienne en provenance de pays tiers35.
-Art. 1836
-
-Autorisations et permis
-
-1 L’émolument perçu pour la délivrance d’une autorisation selon l’ordonnance du
-
-28 novembre 2014 concernant l’importation, le transit et l’exportation d’animaux de
-compagnie37 est de 40 francs.
-2 Les émoluments perçus pour la délivrance d’autres autorisations et permis sont
-
-compris dans les tarifs fixés aux art. 15 à 17.
-
-Section 238
-
-Certificats d’exportation
-
-Art. 19
-Le montant des émoluments perçus pour la délivrance des certificats d’exportation
-est de 10 à 60 francs.
+Un émolument supplémentaire de 150 francs est perçu pour le surcroît de travail
+occasionné par les lots importés ou en transit qui n’ont pas fait l’objet d’une notification préalable comme l’exige l’art. 18 de l’ordonnance du 18 novembre 2015
+réglant les échanges d’importation, de transit et d’exportation d’animaux et de
+produits animaux avec les pays tiers37.
 
 33
 34
@@ -363,24 +382,109 @@ est de 10 à 60 francs.
 36
 
 37
-38
 
-Introduit par le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 4193).
-RS 916.443.12
-RS 916.443.13
-Nouvelle teneur selon le ch. II 4 de l’annexe 6 à l’O du 28 nov. 2014 concernant
-l’importation, le transit et l’exportation d’animaux de compagnie, en vigueur depuis le
-29 déc. 2014 (RO 2014 4521).
-RS 916.443.14
-Nouvelle teneur selon le ch. I de l’O du 18 avr. 2007, en vigueur depuis le 1er juil. 2007
-(RO 2007 2785).
+Introduit par le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des espèces de
+faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+RS 916.20
+Introduit par le ch. II 4 de l’annexe à l’O du 4 sept. 2013 sur la circulation des espèces de
+faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+Introduit par le ch. I de l’O du 27 août 2008 (RO 2008 4193). Nouvelle teneur selon le
+ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et
+d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le
+1er janv. 2016 (RO 2015 5201).
+RS 916.443.10
 
 5
 
 916.472
+Art. 17b38
 
 Production agricole
+
+Décision relative aux mesures concernant les lots non conformes
+
+L’OSAV perçoit un émolument de 120 francs pour les décisions de refoulement,
+pour la transformation ou la confiscation des lots destinés à l’importation ou au
+transit.
+Art. 1839
+
+Autorisations et permis
+
+1 L’émolument perçu pour la délivrance d’une autorisation selon l’ordonnance du
+
+28 novembre 2014 concernant l’importation, le transit et l’exportation d’animaux de
+compagnie40 est de 40 francs.
+1bis L’émolument pour l’autorisation visée à l’art. 12 de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation
+d’animaux et de produits animaux avec les pays tiers41 s’élève à 40 francs si le lot,
+conformément à cette autorisation, n’est pas soumis à un contrôle vétérinaire de
+frontière.42
+1ter L’émolument pour l’autorisation visée à l’art. 7 de l’ordonnance du 18 novembre
+
+2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de
+produits animaux avec les États membres de l’UE, l’Islande et la Norvège43 est de
+40 à 100 francs.44
+2 Les émoluments perçus pour la délivrance d’autres autorisations et permis sont
+
+compris dans les tarifs fixés aux art. 15 à 17.
+
+Section 245
+
+Autorisations et certificats d’exportation
+
+Art. 19
+1 Les
+
+émoluments pour les autorisations visées aux art. 52 de l’ordonnance du
+18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation
+d’animaux et de produits animaux avec les pays tiers46 et 27 de l’ordonnance du
+
+38
+
+39
+
+40
+41
+42
+
+43
+44
+
+45
+
+46
+
+6
+
+Introduit par le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+Nouvelle teneur selon le ch. II 4 de l’annexe 6 à l’O du 28 nov. 2014 concernant
+l’importation, le transit et l’exportation d’animaux de compagnie, en vigueur depuis le
+29 déc. 2014 (RO 2014 4521).
+RS 916.443.14
+RS 916.443.10
+Introduit par le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+RS 916.443.11
+Introduit par le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+RS 916.443.10
+
+916.472
+
+O sur les émoluments de l’OSAV
+
+18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation
+d’animaux et de produits avec les États membres de l’UE, l’Islande et la Norvège47
+sont de 40 à 100 francs.
+2 Les émoluments pour les autres autorisations et certificats d’exportation sont de 10
+
+à 60 francs.
 
 Section 3
 Autorisation de systèmes de stabulation et d’aménagements d’étables
@@ -424,122 +528,50 @@ avec ou sans visite d’exploitation
 a.
 
 les débours pour nuitées en cas de visites d’exploitations de plusieurs jours
-d’après le règlement des fonctionnaires (1) du 10 novembre 195939;
+d’après le règlement des fonctionnaires (1) du 10 novembre 195948;
 
 b.
 
 les débours pour matériel;
 
-c. 40 les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23
-avril 2008 sur la protection des animaux41).
+c. 49 les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23
+avril 2008 sur la protection des animaux50).
 
-39
+47
+48
 
-40
+49
 
-41
+50
 
-6
-
+RS 916.443.11
 [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320,
 1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285,
 1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
 1380 1642, 1992 3, 1993 820 annexe ch. 1 1565 art. 13 al. 1 2812, 1994 2 269 364,
 1995 3 3867 annexe ch. 8 5067, 1997 230 299, 1998 726, 2000 419 annexe ch. 1 2953.
 RO 2001 2197 annexe ch. I 2]
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système
-informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011
 (RO 2010 3953).
 RS 455.1
-
-916.472
-
-O sur les émoluments de l’OSAV
-
-Section 3a42 Approbation des plans d’abattoirs
-Art. 20a
-1 L’OSAV perçoit pour l’approbation des plans d’abattoirs les émoluments et dé-
-
-bours suivants:
-
-Fr.
-
-a.
-
-pour l’examen des documents accompagnant les
-demandes de constructions nouvelles, un émolument de
-base de
-
-200.– à 1000.–
-
-b.
-
-pour l’examen des documents accompagnant les
-demandes de transformation, un émolument de base de
-
-100.– à 1000.–
-
-c.
-
-pour l’approbation des plans
-
-100.– à 500.–
-
-2 Un émolument selon le temps consacré et les débours sont perçus pour des conseils
-
-en dehors de la procédure d’approbation.
-
-Section 4
-Contrôles en vue de l’exportation d’animaux et de produits animaux43
-Art. 2144
-Art. 21a45
-
-Prestations de l’OSAV
-
-Pour ses prestations de service, l’OSAV perçoit les émoluments ci-après:
-
-42
-43
-44
-45
-
-Fr.
-
-a.
-
-Vérification de conditions d’exportation et de textes de
-certificats
-
-20.– à 100.–
-
-b.
-
-Légalisation de certificats
-
-10.– à 20.–
-
-c.
-
-Emoluments en fonction du temps consacré pour:
-1. l’examen des plans de construction,
-2. les examens d’ensemble.
-
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes, en
-vigueur depuis le 1er juil. 1995 (RO 1995 1666).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
-Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et
-l’exportation d’animaux et de produits animaux (RO 1988 800). Nouvelle teneur selon le
-ch. I de l’O du 18 avr. 2007, en vigueur depuis 1er juil. 2007 (RO 2007 2785).
 
 7
 
 916.472
 
-Section 546
-
 Production agricole
+
+Section 3a51 …
+Art. 20a
+
+Section 4
+
+…
+
+Art. 2152
+Art. 21a53
+
+Section 554
 
 Contrôle des produits immunologiques
 
@@ -556,6 +588,8 @@ a.
 dans le cas d’une demande de nouvelle
 autorisation d’un produit
 
+entre 1500.– et 10 000.–
+
 b.
 
 dans le cas d’une demande de renouvellement
@@ -564,19 +598,43 @@ modification d’une autorisation existante
 
 entre 200.– et 3000.–
 
+c.
+
 dans le cas du contrôle d’un lot de production
 
 entre 400.– et 3000.–
-
-c.
-
-entre 1500.– et 10 000.–
 
 2 Les débours pour l’acquisition et la détention d’animaux d’expérience sont facturés
 
 à part.
 
-Section 647
+51
+
+52
+53
+
+54
+
+8
+
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes
+(RO 1995 1666). Abrogé par le ch. 5 de l’annexe à l’O du 18 nov. 2015 réglant les
+échanges d’importation, de transit et d’exportation d’animaux et de produits animaux
+avec les pays tiers, avec effet au 1er janv. 2016 (RO 2015 5201).
+Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
+Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et
+l’exportation d’animaux et de produits animaux (RO 1988 800). Abrogé par le ch. 5 de
+l’annexe à l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et
+d’exportation d’animaux et de produits animaux avec les pays tiers, avec effet au
+1er janv. 2016 (RO 2015 5201).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+
+O sur les émoluments de l’OSAV
+
+Section 655
+
+916.472
 
 Laboratoires de diagnostic
 
@@ -588,33 +646,29 @@ Section 7
 
 …
 
-Art. 2448
+Art. 2456
 
-46
-47
-48
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 28 oct. 2015, en vigueur depuis le
-1er déc. 2015 (RO 2015 4255).
-Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
-
-O sur les émoluments de l’OSAV
-
-916.472
-
-Section 849
+Section 857
 Formation qualifiante et examens des organes chargés d’exercer des
-fonctions dans le secteur vétérinaire public50
+fonctions dans le secteur vétérinaire public58
 Art. 24a
 1 Pour la formation qualifiante des organes chargés d’assumer des fonctions dans le
 
 secteur vétérinaire public, l’OSAV perçoit les montants maximaux suivants à titre
-d’émoluments:51
+d’émoluments:59
 Fr.
+
+55
+56
+57
+
+58
+
+59
+
+60
+
+61
 
 a.
 
@@ -634,32 +688,44 @@ formation d’expert officiel
 
 2500.–
 
-d.52 formation d’assistant officiel affecté au contrôle des animaux
+d.60 formation d’assistant officiel affecté au contrôle des animaux
 avant l’abattage et au contrôle des viandes
 
 1000.–
 
-e.53
+e.61
 
 1000.–
 
 formation d’assistant officiel affecté à d’autres tâches
 
-2 Pour l’examen, il perçoit les émoluments suivants:54
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 28 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4255).
+Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
+(RO 1995 1666). Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
+(Formation des personnes travaillant dans le Service vétérinaire public), en vigueur
+depuis le 1er avr. 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
+Introduite par le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des personnes
+travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012
+(RO 2011 5803).
 
-49
+9
 
-50
+916.472
 
-51
+Production agricole
 
-52
-
-53
-
-54
-
-55
+2 Pour l’examen, il perçoit les émoluments suivants:62
 
 Fr.
 
@@ -681,61 +747,26 @@ examen d’expert officiel
 
 600.–
 
-d.55 examen d’assistant officiel affecté au contrôle des animaux
+d.63 examen d’assistant officiel affecté au contrôle des animaux
 avant l’abattage et au contrôle des viandes
 
 400.–
 
-e.56
+e.64 examen d’assistant officiel affecté à d’autres tâches
 
 400.–
-
-examen d’assistant officiel affecté à d’autres tâches
-
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-(RO 1995 1666). Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
-(Formation des personnes travaillant dans le Service vétérinaire public), en vigueur
-depuis le 1er avr. 2007 (RO 2007 561).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-Introduite par le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des personnes
-travaillant dans le Service vétérinaire public), en vigueur depuis le 1er janv. 2012
-(RO 2011 5803).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-
-9
-
-916.472
-
-Production agricole
 
 3 Pour la délivrance du certificat de capacité aux candidats qui ont réussi l’examen,
 
 il prélève un émolument de 50 francs.
 
-Section 957
+Section 965
 Utilisation du système informatique de gestion des expériences
 sur animaux
 Art. 24b
 1 Pour l’utilisation du système informatique de gestion des expériences sur animaux,
 
 l’OSAV prélève les émoluments suivants:
-
-Fr.
-
-a.
 
 établissement de l’autorisation d’exécuter une expérience sur
 200.– à 300.–
@@ -771,17 +802,26 @@ formation qualifiante et de formation continue
 
 e.
 
-2 Si l’OSAV assume des tâches d’un canton qui ne travaille pas avec le système
+62
 
-informatique e-expérimentation animale, l’émolument est deux fois supérieur au
-montant fixé à l’al. 1.
+63
 
-56
+64
 
-57
+65
 
 10
 
+Fr.
+
+a.
+
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
 Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er janv. 2012 (RO 2011 5803).
@@ -791,6 +831,13 @@ gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012
 
 O sur les émoluments de l’OSAV
 
+916.472
+
+2 Si l’OSAV assume des tâches d’un canton qui ne travaille pas avec le système
+
+informatique e-expérimentation animale, l’émolument est deux fois supérieur au
+montant fixé à l’al. 1.
+
 Chapitre 3
 
 Dispositions finales
@@ -799,33 +846,31 @@ Art. 25
 
 Abrogation du droit en vigueur
 
-916.472
-
 Sont abrogés:
 1.
 
-l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral58;
+l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral66;
 
 2.
 
 le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la frontière
 concernant le bétail d’estivage et d’hivernage exporté temporairement en
-République fédérale d’Allemagne ou en Autriche59.
+République fédérale d’Allemagne ou en Autriche67.
 
 Art. 26
 
 Disposition transitoire
 
-L’ordonnance du 13 juin 197760 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 197768 reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
-58
-59
-60
+66
+67
+68
 
 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 [RO 1972 791]
@@ -837,9 +882,9 @@ La présente ordonnance entre en vigueur le 1er janvier 1986.
 
 Production agricole
 
-Annexe61
+Annexe69
 
-61
+69
 
 12
 
