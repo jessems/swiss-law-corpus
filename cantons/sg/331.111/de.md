@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/1845/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/1947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.01.2015)
+vom 12.12.1995 (Stand 01.01.2016)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -118,7 +118,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Ausgenommen sind Personen nach Art. 22 Abs. 2 dieser Verordnung.
 
-###### Art. 12\* Massgebendes Einkommen a) Grundlagen 1. Personen mit zivilrechtlichem Wohnsitz im Kanton aa) Grundsatz
+###### Art. 12\* Massgebendes Einkommen a) Grundlagen 1. ordentlich besteuerte Personen aa) Grundsatz\*
 
 <sup>1</sup> Grundlage für die Berechnung des massgebenden Einkommens bildet das nach kantonalem Steuerrecht[^12] ermittelte Reineinkommen der Steuerperiode des vorletzten Jahres vor dem Bezugsjahr für:\*
 
@@ -162,7 +162,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung aufgenommen und die Erwerbstätigkeit reduziert oder aufgegeben, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet. Vorbehalten bleibt Art. 12 Abs. 3 dieses Erlasses.\*
 
-###### Art. 12<sup>bis</sup>\* 2. quellenbesteuerte Personen mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt im Kanton
+###### Art. 12<sup>bis</sup>\* 2. quellenbesteuerte Personen\*
 
 <sup>1</sup> Als massgebendes Einkommen gilt das der Quellensteuer zugrunde liegende definitive Brutto-Einkommen des vorletzten Jahres.
 
@@ -172,13 +172,9 @@ als Verordnung:[^2]
 
 <sup>4</sup> Die Steuerbehörde stellt die für die Berechnung der Anspruchsberechtigung notwendigen Steuerdaten zur Verfügung.
 
-###### Art. 12<sup>ter</sup>\* 3. Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union\*
+<sup>5</sup> Das für Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet. Massgebend ist der Index nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^18].\*
 
-<sup>1</sup> Als massgebendes Einkommen gilt das der Quellensteuer zu Grunde liegende letzte definitive Brutto-Einkommen der in der Schweiz obligatorisch versicherten Familienangehörigen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union.\*
-
-<sup>2</sup> Das der Quellensteuer zu Grunde liegende letzte definitive Brutto-Einkommen wird zu 75 Prozent angerechnet.
-
-<sup>3</sup> Das ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet. Massgebend ist der vom Bundesamt für Sozialversicherung veröffentlichte Index.[^18]
+###### Art. 12<sup>ter</sup>\* …\*
 
 ###### Art. 12<sup>quater</sup>\* 4. Abweichung des massgebenden Einkommens von der wirtschaftlichen Leistungsfähigkeit
 
@@ -248,7 +244,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Sozialversicherungsanstalt stellt der voraussichtlich anspruchsberechtigten Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlichen Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis 31. Januar ein vorausgefülltes Anmeldeformular zu.\*
 
-<sup>2</sup> Kein Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^26] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
+<sup>2</sup> Kein vorausgefülltes Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^26] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
 
 <sup>3</sup> Personen, die kein vorausgefülltes Anmeldeformular erhalten haben, können ein Anmeldeformular bei der Sozialversicherungsanstalt beziehen.\*
 
@@ -457,6 +453,7 @@ nGS 31–8
 | Art. 11 | geändert | 43–10 | 11.12.2007 | *keine Angabe* |
 | Art. 11, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12 | geändert | 46-6 | 07.12.2010 | *keine Angabe* |
+| Art. 12 | Artikeltitel geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12, Abs. 2, 1. | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
 | Art. 12, Abs. 2, 5<sup>ter</sup> | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
@@ -473,9 +470,12 @@ nGS 31–8
 | Art. 12c, Abs. 2 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
 | Art. 12c, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 12<sup>bis</sup> | geändert | 40-9 | 06.12.2004 | *keine Angabe* |
+| Art. 12<sup>bis</sup> | Artikeltitel geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>bis</sup>, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 12<sup>bis</sup>, Abs. 5 | eingefügt | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>ter</sup> | eingefügt | 37-8 | 04.12.2001 | *keine Angabe* |
 | Art. 12<sup>ter</sup> | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 12<sup>ter</sup> | aufgehoben | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 12<sup>ter</sup>, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12<sup>quater</sup> | eingefügt | 43-10 | 11.12.2007 | *keine Angabe* |
 | Art. 14 | geändert | 45–10 | 08.12.2009 | *keine Angabe* |
@@ -508,6 +508,7 @@ nGS 31–8
 | Art. 22, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
+| Art. 22, Abs. 2 | geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
 | Art. 22, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 4 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22, Abs. 4 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
@@ -674,6 +675,11 @@ nGS 31–8
 | 16.12.2014 | 01.01.2015 | Art. 31, Abs. 1 | geändert | 2015-033 |
 | 16.12.2014 | 01.01.2015 | Art. 31, Abs. 3 | geändert | 2015-033 |
 | 16.12.2014 | 01.01.2015 | Art. 38<sup>quater</sup> | eingefügt | 2015-033 |
+| 11.08.2015 | 01.01.2016 | Art. 12 | Artikeltitel geändert | 2015-083 |
+| 11.08.2015 | 01.01.2016 | Art. 12<sup>bis</sup> | Artikeltitel geändert | 2015-083 |
+| 11.08.2015 | 01.01.2016 | Art. 12<sup>bis</sup>, Abs. 5 | eingefügt | 2015-083 |
+| 11.08.2015 | 01.01.2016 | Art. 12<sup>ter</sup> | aufgehoben | 2015-083 |
+| 11.08.2015 | 01.01.2016 | Art. 22, Abs. 2 | geändert | 2015-083 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
@@ -692,7 +698,7 @@ nGS 31–8
 [^15]: sGS 811.1.
 [^16]: sGS 811.11.
 [^17]: sGS 811.1.
-[^18]: Das Eidgenössische Departement des Innern bestimmt jährlich den Umrechnungsfaktor je Mitgliedstaat der Europäischen Union gestützt auf die entsprechenden Statistiken von internationalen Organisationen.
+[^18]: SR 832.112.51.
 [^19]: sGS 331.11.
 [^20]: SR 836.2.
 [^21]: SR 836.1.
