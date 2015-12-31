@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72007/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/72009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -18,9 +18,7 @@ vom 10. Februar 2009
 
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 18 des Altersbetreuungs- und Pflegegesetzes vom
-1)
-2. Juli 2007 (Gesetz) und auf das Bundesgesetz über die Kran2)
-kenversicherung vom 18. März 1994 (KVG) ,
+2. Juli 2007 1) (Gesetz) und auf das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG) 2),
 verordnet:
 
 I.
@@ -43,8 +41,7 @@ a) Oberaufsicht über die Heime und Organisationen der Hilfe und Departements
 des Innern
 Pflege zu Hause (Art. 2 Abs. 1 des Gesetzes);
 b) Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes, §
-3)
-43 der Medizinalverordnung [MedV] );
+43 der Medizinalverordnung [MedV] 3));
 Amtsblatt 2009, S. 217
 Schaffhauser Rechtsbuch 1997
 
@@ -103,8 +100,7 @@ V zum Altersbetreuungs- und Pflegegesetz
 813.501
 
 hinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs.
-3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfege4)
-setz gelten.
+3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz 4) gelten.
 2 Die Bewilligung wird erteilt, wenn die nachfolgenden räumlichen,
 personellen und betrieblichen Voraussetzungen erfüllt sind.
 3 Die Bewilligung kann befristet und mit Auflagen verbunden werden.
@@ -170,8 +166,7 @@ Arzt, die bzw. der insbesondere folgende Aufgaben wahrnimmt:
 a) Beratung der Heimleitung in medizinisch relevanten Fragen der
 Betriebsführung,
 b) Sicherstellung des ärztlichen Notfalldienstes,
-c) Überwachung der pharmazeutischen Versorgung und der
-Massnahmen zur Qualitätssicherung im Pflegebereich und
+c) Überwachung der pharmazeutischen Versorgung und der Massnahmen zur Qualitätssicherung im Pflegebereich und
 d) Überwachung einer korrekten Deklaration der Pflegebedürftigkeit von Heimbewohnerinnen und -bewohnern gegenüber den
 Sozialversicherungen in Absprache mit der Heimleitung und
 dem Pflegedienst sowie allfälligen weiteren involvierten Ärztinnen und Ärzten.
@@ -248,15 +243,10 @@ Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
-§ 14
 Eintritte in
 Heime ohne
-Leistungs8)
-auftrag
+Leistungsauftrag 8)
 
-8)
-
-1
 Heime, welche Personen aus Gemeinden aufnehmen, mit denen
 sie keinen Vertrag abgeschlossen haben, informieren die zuständige Gemeinde umgehend im Sinne von Art. 10e des Gesetzes. Der
 Meldung ist ein Bericht der zuständigen Spitex-Abklärungsstelle
@@ -274,6 +264,9 @@ der Gemeinde angeboten werden kann.
 Kann einer pflegebedürftigen Person im Sinne von Art. 10e Abs. 4
 des Gesetzes nachträglich ein geeigneter Platz in einem Vertragsheim der Gemeinde angeboten werden, ist eine Karenzfrist von
 mindestens 30 Tagen zu gewähren.
+
+§ 14 8)
+1
 
 § 15
 Koordination mit
@@ -304,9 +297,7 @@ V zum Altersbetreuungs- und Pflegegesetz
 
 nen Wunsch in Erwägung gezogen, gilt § 14 dieser Verordnung
 sinngemäss.
-§ 16
-
-9)
+§ 16 9)
 
 2.
 
@@ -322,14 +313,11 @@ Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen, Schaffhausen, Stetten;
 b) Region Neuhausen:
 Neuhausen am Rheinfall;
 c) Region Klettgau:
-12)
-Beggingen, Beringen, Gächlingen, … , Hallau, Löhningen,
+Beggingen, Beringen, Gächlingen, … 12), Hallau, Löhningen,
 Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen,
 Wilchingen;
-8)
-d) Region Thayngen: Thayngen;
-10)
-e) Region Stein: Buch, Hemishofen, Ramsen, Stein am Rhein.
+d) Region Thayngen: Thayngen; 8)
+e) Region Stein: Buch, Hemishofen, Ramsen, Stein am Rhein. 10)
 2
 Die Gemeinden Buchberg und Rüdlingen gewährleisten die Versorgung durch Anschluss an eine Versorgungsregion gemäss Abs.
 1 oder durch Zusammenarbeit mit Nachbargemeinden des Kantons
@@ -360,8 +348,7 @@ Schaffhauser Rechtsbuch 1997
 V zum Altersbetreuungs- und Pflegegesetz
 
 eines Zweckverbandes oder durch den Abschluss von Verträgen
-5)
-im Sinne von Art. 100 ff. des Gemeindegesetzes geregelt.
+im Sinne von Art. 100 ff. des Gemeindegesetzes 5) geregelt.
 2 Die Regeln der Zusammenarbeit sind so auszugestalten, dass eine effiziente Entscheidfindung, eine sachgerechte periodische
 Überprüfung der Leistungsaufträge und Verträge mit den Leistungserbringern und eine qualifizierte Aufsicht über die operativen
 Aktivitäten gesichert werden können.
@@ -405,8 +392,7 @@ V zum Altersbetreuungs- und Pflegegesetz
 
 813.501
 
-c) Pflege zu Hause: Pflichtleistungen der Krankenversicherer ge6)
-mäss Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV) ,
+c) Pflege zu Hause: Pflichtleistungen der Krankenversicherer gemäss Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV) 6),
 inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen wie Onkologie, Palliativpflege und Kinder;
 d) Hilfe zu Hause: alle erforderlichen hauswirtschaftlichen und sozialbetreuerischen Dienstleistungen, die zur Erhaltung der
 Selbständigkeit und Eigenverantwortung beitragen und die
@@ -436,10 +422,10 @@ c) Frauen vor und nach der Geburt eines Kindes.
 1
 
 § 23
-Professionelle Leistungen werden nur erbracht, soweit die betrof- Grenzen der
-fene Person oder ihr jeweiliges Umfeld die Leistungen nicht erbrin- Hilfe und Pflege
+Professionelle Leistungen werden nur erbracht, soweit die be- Grenzen der
+troffene Person oder ihr jeweiliges Umfeld die Leistungen nicht er- Hilfe und Pflege
 zu Hause
-gen können (Subsidiaritätsprinzip).
+bringen können (Subsidiaritätsprinzip).
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -452,16 +438,14 @@ Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
-2 Leistungen der Hilfe und Pflege zu Hause sind so lange zu
-erbringen, wie dies nach medizinischen, pflegerischen, sozialen
-und wirtschaftlichen Kriterien sinnvoll, notwendig und vertretbar ist.
+2 Leistungen der Hilfe und Pflege zu Hause sind so lange zu erbringen, wie dies nach medizinischen, pflegerischen, sozialen und
+wirtschaftlichen Kriterien sinnvoll, notwendig und vertretbar ist.
 3 Vor Einstellung der Hilfe und Pflege zu Hause ist sicherzustellen,
 dass die betroffene Person anderweitig angemessen betreut wird
 (Überführung in ein Spital oder Heim bei Bedarf). Die Angehörigen
 sowie die Hausärztin bzw. der Hausarzt sind zu informieren.
 4 Kann eine angemessene Anschlussbetreuung der Betroffenen
-anderweitig nicht gesichert werden, ist die Kindes- und Erwachse13)
-nenschutzbehörde zu informieren.
+anderweitig nicht gesichert werden, ist die Kindes- und Erwachsenenschutzbehörde zu informieren. 13)
 
 § 24
 Erreichbarkeit
@@ -490,14 +474,12 @@ Für alle Einwohner einer Versorgungsregion gelten grundsätzlich
 einheitliche Tarife.
 3 Individuelle Taxreduktionen für bestimmte Personengruppen aufgrund von zweckgebundenen Beiträgen privater Vereine sind möglich.
 
-§ 25a
+§ 25a 10)
 Koordination
 mehrerer
 Leistungserbringer
 
 10
-
-10)
 
 1 Bei Patientinnen und Patienten, an deren Betreuung mehrere
 Leistungserbringer beteiligt sind, ist ein hauptverantwortlicher Leistungserbringer zu bezeichnen, der in Absprache mit den anderen
@@ -510,8 +492,7 @@ V zum Altersbetreuungs- und Pflegegesetz
 813.501
 
 a) Bedarfsabklärung und Planung der notwendigen Massnahmen
-im Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungs6)
-verordnung des Bundes (KLV) ;
+im Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungsverordnung des Bundes (KLV) 6);
 b) Koordination der Leistungserbringung inkl. Regelung der Aufgabenteilung der beteiligten Partner;
 c) Erbringung aller erforderlichen Leistungen, für die kein geeigneter Kooperationspartner zur Verfügung steht.
 2 Ist eine Organisation mit Leistungsauftrag der Gemeinde involviert, übernimmt sie in der Regel die Aufgaben gemäss Absatz 1.
@@ -542,8 +523,7 @@ der Stellungnahme des Departementes des Innern.
 § 27
 Heime und Organisationen, die Leistungen im Sinne des KVG Berichtbzw. des AbPG unter Beanspruchung finanzieller Beiträge des erstattung
 Kantons und/oder der Gemeinden erbringen, stellen dem Gesundheitsamt jährlich bis Ende Juni nach dessen Weisungen folgende
-8)
-Unterlagen zu:
+Unterlagen zu: 8)
 a) Betriebsrechnung;
 b) Statistik der erbrachten Leistungen;
 1
@@ -568,7 +548,7 @@ kann in Absprache mit dem Gesundheitsamt zentralisiert über einen Branchenverba
 Stelle erfolgen.
 
 IV. Finanzierung
-§ 28
+§ 28 8)
 Kantons- und
 Gemeindebeiträge 8)
 
@@ -577,16 +557,11 @@ Die Beiträge des Kantons an Leistungserbringer der Altersbetreuung und Pflege w
 2 Die Gemeinden bezeichnen die zuständigen Stellen für die Auszahlung der gesetzlichen Beiträge an Leistungserbringer ohne
 Leistungsauftrag.
 
-§ 29
+§ 29 8)
 Heimtaxen zu
 Lasten der
 Bewohnerinnen
-8)
-und Bewohner
-
-8)
-
-8)
+und Bewohner 8)
 
 1
 In den Taxpauschalen der Heime für Hotellerie und allgemeine
@@ -597,13 +572,11 @@ von Art. 9 Abs. 2 Bst. c des Gesetzes ist im Rahmen der in der
 Kostenrechnung ausgewiesenen Kosten zulässig bis höchsten 40
 Franken pro Aufenthaltstag.
 
-§ 29a
+§ 29a 10)
 Stationäre
 Heimpflege
 
 12
-
-10)
 
 1 Die Pflegeleistungen in Heimen sind aufgrund des Systems BESA
 (Leistungskatalog 2010) zu erfassen.
@@ -615,8 +588,7 @@ Schaffhauser Rechtsbuch 1997
 V zum Altersbetreuungs- und Pflegegesetz
 
 2 Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungs-Richtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes
-11)
-wie folgt festgesetzt (Beträge in Fr. pro Pflegetag):
+wie folgt festgesetzt (Beträge in Fr. pro Pflegetag): 14)
 
 Pflegestufe
 1
@@ -648,7 +620,18 @@ Minuten
 über 220
 
 Anrechenbare Pflegekosten
-11.33.55.77.99.121.143.165.187.209.231.253.-
+11.50
+34.50
+57.50
+80.50
+103.50
+126.50
+149.50
+172.50
+195.50
+218.50
+241.50
+264.50
 
 Beiträge
 Versicherer
@@ -656,7 +639,9 @@ Versicherer
 
 Patientin /
 Patient
-2.15.21.60
+2.50
+16.50
+21.60
 21.60
 21.60
 21.60
@@ -668,19 +653,20 @@ Patient
 21.60
 
 Beitrag
-Gemeinden
-6.40
-19.40
-32.40
-45.40
-58.40
-71.40
-84.40
-97.40
-110.40
-123.40
+Gmeinden
+8.90
+22.90
+36.90
+50,90
+64.90
+78.90
+92.90
+106.90
+120.90
+134.90
 
-3 Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz 2 nicht finanziert werden können, ist die Finanzierungslücke
+3
+Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz 2 nicht finanziert werden können, ist die Finanzierungslücke
 mit Zusatzbeiträgen der auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
 4 Bei Heimen mit ausserordentlich günstigen Betriebskosten können die Gemeindebeiträge an die Pflegekosten durch Beschluss
 der Standortgemeinde um maximal 5 Franken pro Tag unter die
@@ -690,20 +676,18 @@ werden kann.
 5 Für Heime mit Leistungsauftrag des Kantons sowie für zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden die Kantons- bzw. Gemeindebeiträge vom Regierungsrat im Sinne von Art.
 10b Abs. 1 des Gesetzes auf deren Antrag hin separat festgelegt.
 
-10)
-
-§ 29b
+§ 29b 10)
 1 Die Gemeindebeiträge zur Restfinanzierung ambulanter PflegePflege zu
 leistungen gemäss Art. 7 Abs. 2 KLV durch zugelassene Anbieter Hause durch
 ohne
 ohne öffentlichen Leistungsauftrag werden auf deren begründeten Anbieter
 LeistungsAntrag hin durch separaten Beschluss des Regierungsrates festge- auftrag
 legt.
-2 Die Abrechnungen der Leistungserbringer sind den von den
-Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen. Neben den Forderungen an die Gemeinden sind
-Schaffhauser Rechtsbuch 1997
+2
+Die Abrechnungen der Leistungserbringer sind den von den
+Wohngemeinden der Klientinnen bzw. Klienten bezeichneten StelSchaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 13
 
@@ -711,14 +695,18 @@ Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
+len einzureichen. Neben den Forderungen an die Gemeinden sind
 die gegenüber den Versicherern und den Klientinnen bzw. Klienten
 gemäss KVG verrechneten Beiträge differenziert auszuweisen.
-10)
 
 Patientenbeiträge an die
 Pflegekosten
 
-§ 29c
+Gemeindebeiträge an die
+Spitäler
+Schaffhausen 8)
+
+§ 29c 10)
 Sind mehrere Leistungserbringer in die ambulante Pflege einer
 Person involviert, stehen die zulässigen Patientenbeiträge an die
 Pflegekosten in der Regel jenem Leistungserbringer zu, der die
@@ -728,14 +716,7 @@ zu vereinbaren.
 2 Beim Übertritt einer Person von einer stationären PflegeInstitution in eine andere kann der Patientenbeitrag von der abgebenden Institution in Rechnung gestellt werden.
 1
 
-8)
-
-Gemeindebeiträge an die
-Spitäler
-8)
-Schaffhausen
-
-§ 30
+§ 30 8)
 Bei Patientinnen und Patienten in der Zuständigkeit der Gemeinden, die in den Spitälern Schaffhausen gepflegt werden, leisten die
 Gemeinden Beiträge in der Höhe von 120 % der Beiträge gemäss
 § 29a Abs. 1.
@@ -757,19 +738,15 @@ Gemeinden
 
 14
 
-Die anrechenbaren Leistungen der Gemeinden im Sinne von Art.
+1 Die anrechenbaren Leistungen der Gemeinden im Sinne von Art.
 12 Abs. 2 des Gesetzes sowie allfällige Betriebsgewinne und
 Rückzahlungen im Sinne von Art. 12 Abs. 4 des Gesetzes sind in
 den Gemeinderechnungen separat auszuweisen.
 2 Die Rechnungen kommunaler Heime, die als besondere Betriebsrechnungen im Sinne von Art. 75 des Gemeindegesetzes geführt
 werden, sind nach den Normen des Branchenverbandes curaviva
 zu führen.
-3 Die ungetilgten Anlagewerte von Heimen, die über die Investitionsrechnung finanziert wurden (Buchwerte), sind in der Bestandes10)
-rechnung der Gemeinden gesondert auszuweisen.
-4
-Die Abschreibungen und die Zinskosten sind im Rahmen der
-Heimrechnungen auszuweisen. Der angerechnete Zins darf den für
-1
+3
+Die ungetilgten Anlagewerte von Heimen, die über die Investitionsrechnung finanziert wurden (Buchwerte), sind in der Bestandesrechnung der Gemeinden gesondert auszuweisen. 10)
 
 Schaffhauser Rechtsbuch 1997
 
@@ -777,11 +754,11 @@ V zum Altersbetreuungs- und Pflegegesetz
 
 813.501
 
-siebenjährige Bundesobligationen geltenden Satz nicht überstei10)
-gen.
-8)
+4 Die Abschreibungen und die Zinskosten sind im Rahmen der
+Heimrechnungen auszuweisen. Der angerechnete Zins darf den für
+siebenjährige Bundesobligationen geltenden Satz nicht übersteigen. 10)
 
-§ 33
+§ 33 8)
 Einlagen in Fonds für die bauliche Erneuerung kommunaler Heime Fonds8)
 im Sinne von Art. 12 Abs. 5 lit. c des Gesetzes sind anrechenbar Einlagen
 bis maximal Fr. 6'000.-- pro Heimplatz und Jahr bis zu einem maximalen Fondsbestand von Fr. 60'000.-- pro Heimplatz. Bei Heimen, deren Betriebsrechnung einen Verlust ausweist, sind keine
@@ -792,37 +769,32 @@ V. Übergangsbestimmungen
 Die Gemeinden bezeichnen die zuständigen Stellen gemäss § 4 Zuständigkeiten
 dieser Verordnung bis Ende 2009.
 § 35
-1 Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser VerBetriebsbewilligungen
+Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser Ver- Betriebsbewilligungen
 ordnung erteilt wurden, behalten ihre Gültigkeit.
 für Heime
-2 Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung,
+2
+Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung,
 soweit sie die bisherigen Anforderungen übersteigen, sind spätestens Ende 2010 zu erfüllen. Das Departement des Innern kann in
 begründeten Fällen und auf Antrag Ausnahmen genehmigen.
+1
 
 § 36
-1 Die Entwürfe der Versorgungsplanungen sowie die LeistungsaufLeistungsträge und Verträge für Heime sind dem Departement des Innern aufträge und
+Die Entwürfe der Versorgungsplanungen sowie die Leistungsauf- Leistungsträge und Verträge für Heime sind dem Departement des Innern aufträge und
 mit
 vor dem 31. Dezember 2009 zur Prüfung im Sinne vom § 27 Abs. 1 Verträge
 Heimen
 dieser Verordnung einzureichen.
-2
-Das Departement entscheidet über eine allfällige Erstreckung der
+2 Das Departement entscheidet über eine allfällige Erstreckung der
 Frist und über das weitere Vorgehen nach Vorliegen der neuen
 bundesrechtlichen Bestimmungen zur Pflegefinanzierung gemäss
 KVG.
 3 Die Rechnungen der Heime sind spätestens per 1. Januar 2010
 nach den Normen des Branchenverbandes curaviva zu führen.
-
-§ 37
-1 Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis
-VersorgungsEnde 2009 die Entwürfe der Verbandsordnungen bzw. Verträge im regionen der
-Hilfe und Pflege
-Sinne von § 18 dieser Verordnung.
-zu Hause
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 15
 
@@ -830,7 +802,15 @@ Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
-2 Die Entwürfe basieren auf geklärten Grundsätzen insbesondere in
+Versorgungsregionen der
+Hilfe und Pflege
+zu Hause
+
+Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis
+Ende 2009 die Entwürfe der Verbandsordnungen bzw. Verträge im
+Sinne von § 18 dieser Verordnung.
+2
+Die Entwürfe basieren auf geklärten Grundsätzen insbesondere in
 den folgenden Belangen:
 a) Bezeichnung der hauptverantwortlichen Trägerschaften für die
 operative Leistungserbringung im Sinne von § 19 dieser Verordnung;
@@ -844,48 +824,46 @@ zur Prüfung einzureichen. Das Departement nimmt in Absprache
 mit dem Amt für Justiz und Gemeinden vor Ende März 2010 dazu
 Stellung.
 
-8)
+§ 37
 
 Akut- und
-Übergangs8)
-pflege
-
-§ 38
-1 Die Krankenversicherer beteiligen sich nach den für die übrigen
-Pflegeleistungen geltenden Ansätzen an den Kosten der Akut- und
-Übergangspflege, so lange dafür keine speziellen Tarifverträge bestehen.
-2
-Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw.
-Spitalärzten im unmittelbaren Anschluss an stationäre Spitalbehandlungen durch die Pflegeabteilungen der Spitäler Schaffhausen
-sowie durch Organisationen mit Leistungsaufträgen der Gemeinden erbracht werden, bleibt die Einforderung von Patientenbeiträgen an die Pflegekosten während der gesetzlichen Fristen ausgeschlossen (14 Tage bei ambulanter Pflege gemäss Bundesrecht,
-60 Tage bei stationärer Pflege nach kantonalem Recht).
-3 Der Kanton bzw. die Gemeinden finanzieren die Restkosten im
-Rahmen ihrer Zuständigkeiten.
-10)
+Übergangspflege 8)
 
 Pflege zu
 Hause durch
 Anbieter ohne
 Leistungsauftrag
 
-§ 38 a
+16
+
+1
+
+§ 38 8)
+1
+Die Krankenversicherer beteiligen sich nach den für die übrigen
+Pflegeleistungen geltenden Ansätzen an den Kosten der Akut- und
+Übergangspflege, so lange dafür keine speziellen Tarifverträge bestehen.
+2 Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw.
+Spitalärzten im unmittelbaren Anschluss an stationäre Spitalbehandlungen durch die Pflegeabteilungen der Spitäler Schaffhausen
+sowie durch Organisationen mit Leistungsaufträgen der Gemeinden erbracht werden, bleibt die Einforderung von Patientenbeiträgen an die Pflegekosten während der gesetzlichen Fristen ausgeschlossen (14 Tage bei ambulanter Pflege gemäss Bundesrecht,
+60 Tage bei stationärer Pflege nach kantonalem Recht).
+3 Der Kanton bzw. die Gemeinden finanzieren die Restkosten im
+Rahmen ihrer Zuständigkeiten.
+§ 38 a 10)
 Für die Restfinanzierung ambulanter Pflegeleistungen, die durch
 Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden (§
 29b dieser Verordnung), gilt bis zum Vorliegen abweichender Beschlüsse des Regierungsrates der Ansatz gemäss Beschluss vom
 14. Juni 2011 (Fr. 9.60 pro Stunde).
-8)
-
-§ 39
-1 Die Abschreibungen von Investitionsbeiträgen der Gemeinden an
-betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010
-16
-
 Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
 813.501
 
+§ 39 8)
+1
+Die Abschreibungen von Investitionsbeiträgen der Gemeinden an
+betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010
 als anrechenbar anerkannt wurden, bleiben bis zur vollständigen
 Tilgung subventionsberechtigt im Sinne des alten Rechts.
 2 Gesuche um Anerkennung von Investitionsbeiträgen, die von den
@@ -903,35 +881,54 @@ Rechts
 § 41
 1 Diese Verordnung tritt auf den 1. April 2009 in Kraft.
 Inkrafttreten
-2 Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
-1) SHR 813.500.
-2) SR 832.10.
-3) SHR 811.001.
-4) SHR 850.200.
-5) SHR 120.100.
-6) SR 832.112.31.
-7) Amtsblatt 2009, S. 217.
-8) Fassung gemäss RRB vom 15. November 2011, in Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1553).
-9) Aufgehoben durch RRB vom 15. November 2011, in Kraft
-getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1553).
-10) Eingefügt durch RRB vom 15. November 2011, in Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1553).
-11) Fassung gemäss RRB vom 6. November 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1651).
-12) Aufgehoben durch RRB vom 20. November 2012, in Kraft
-getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1729).
-13) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S 1817).
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+10)
+12)
+13)
+
+SHR 813.500.
+SR 832.10.
+SHR 811.001.
+SHR 850.200.
+SHR 120.100.
+SR 832.112.31.
+Amtsblatt 2009, S. 217.
+Fassung gemäss RRB vom 15. November 2011, in Kraft getreten am
+1. Januar 2012 (Amtsblatt 2011, S. 1553).
+Aufgehoben durch RRB vom 15. November 2011, in Kraft getreten
+am 1. Januar 2012 (Amtsblatt 2011, S. 1553).
+Eingefügt durch RRB vom 15. November 2011, in Kraft getreten am
+1. Januar 2012 (Amtsblatt 2011, S. 1553).
+Aufgehoben durch RRB vom 20. November 2012, in Kraft getreten
+am 1. Januar 2013 (Amtsblatt 2012, S. 1729).
+Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S 1817).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 17
 
 813.501
 
-18
-
 V zum Altersbetreuungs- und Pflegegesetz
+
+14) Fassung gemäss RRB vom 24. November 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1650).
+
+18
 
 Schaffhauser Rechtsbuch 1997
