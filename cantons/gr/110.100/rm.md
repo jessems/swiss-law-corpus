@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/50696/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50699/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-03-2014)
+dals 14-09-2003 (versiun dals 01-01-2016)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -61,10 +61,10 @@ Il chantun e las vischnancas sustegnan e prendan las mesiras necessarias per
 mantegnair e per promover la lingua rumantscha e taliana. Els promovan la
 communicaziun ed il barat tranter las cuminanzas linguisticas.
 3
-Las vischnancas ed ils circuls determineschan lur linguas uffizialas e lur linguas da
-scola, e quai en il rom da lur cumpetenza ed en cooperaziun cun il chantun. En quest
-connex respectan ellas la cumposiziun linguistica usitada e resguardan las
-minoritads linguisticas tradiziunalas.
+Las vischnancas determineschan lur linguas uffizialas e lur linguas da scola, e quai
+en il rom da lur cumpetenza ed en cooperaziun cun il chantun. En quest connex
+respectan ellas la cumposiziun linguistica usitada e resguardan las minoritads
+linguisticas tradiziunalas. *
 Art. 4
 Separaziun e limitaziun da las pussanzas
 1
@@ -140,13 +140,9 @@ las commembras ed ils commembers da la regenza;
 3.
 las commembras grischunas ed ils commembers grischuns dal cussegl
 naziunal e dal cussegl dals chantuns;
-4.
-las commembras ed ils commembers da las dretgiras districtualas;
-5.
-las presidentas cirquitalas ed ils presidents cirquitals sco er lur substitutas e
-substituts;
-6.
-las presidentas ed ils presidents da las corporaziuns regiunalas;
+4. * las commembras ed ils commembers da las dretgiras regiunalas;
+5. * …
+6. * …
 7.
 las commembras ed ils commembers da las autoritads communalas a norma
 da la legislaziun;
@@ -251,7 +247,7 @@ tranter 300 000 francs ed 1 milliun francs.
 2
 Il cussegl grond po suttametter al referendum facultativ conclus che pertutgan sia
 cumpetenza definitiva. Conclus davart il pe da taglia, davart il preventiv e davart il
-quint dal stadi sco er affars da giustia ed elecziuns na pon betg vegnir suttamess al
+quint annual sco er affars da giustia ed elecziuns na pon betg vegnir suttamess al
 referendum.
 3
 La dumonda per exequir la votaziun dal pievel sto vegnir fatga entaifer 90 dis
@@ -353,10 +349,10 @@ activitad.
 Art. 26
 Responsabladad dal stadi
 1
-Il chantun, ils districts, ils circuls e las vischnancas sco er las ulteriuras
-corporaziuns da dretg public ed ils instituts autonoms stattan buns,
-independentamain da la culpa, per donns che lur organs e che las persunas ch'èn en
-lur servetsch han chaschunà illegalmain exequind lur activitads da servetsch.
+Il chantun, las regiuns e las vischnancas sco er las ulteriuras corporaziuns da dretg
+public ed ils instituts autonoms stattan buns, independentamain da la culpa, per
+donns che lur organs e che las persunas ch'èn en lur servetsch han chaschunà
+illegalmain exequind lur activitads da servetsch. *
 2
 La lescha po prevair excepziuns sco er ina responsabladad da duaivladad per donns
 chaschunads tras in agir legal.
@@ -370,17 +366,18 @@ Il cussegl grond sa cumpona da 120 commembras e commembers.
 2
 L'elecziun succeda tenor la procedura electorala da maiorz.
 3
-Ils circuls furman ils circuls electorals.
-4
-Ils mandats vegnan repartids sin ils circuls electorals correspundentamain a lur
-populaziun svizra.
+Il chantun è dividì en maximalmain 39 circuls electorals. La lescha regla, a tge
+circul electoral che las vischnancas appartegnan, sco er las consequenzas da fusiuns
+da vischnancas per il dumber dals circuls electorals. *
 7
 
 110.100
+4
+
+Ils mandats vegnan repartids sin ils circuls electorals correspundentamain a lur
+populaziun svizra.
 5
-
 La lescha regla la suppleanza.
-
 Art. 28
 Posiziun da las commembras e dals commembers dal cussegl grond
 1
@@ -433,7 +430,6 @@ l'administraziun chantunala.
 3
 La valaivladad da las leschas po vegnir limitada. Avant che prolungar sto vegnir
 examinada l'efficacitad da las leschas.
-
 8
 
 110.100
@@ -471,7 +467,7 @@ Art. 35
 Finanzas
 1
 Resguardond il plan da finanzas fixescha il cussegl grond il preventiv ed approva il
-quint dal stadi. La lescha po prevair excepziuns. *
+quint annual. La lescha po prevair excepziuns. *
 2
 El fixescha l'autezza da las taglias a norma da la legislaziun fiscala.
 3
@@ -573,7 +569,7 @@ quels pertutgan sia cumpetenza d'ordinaziun, è ella er cumpetenta da concluder 
 Art. 46
 Finanzas
 1
-La regenza fa il plan da finanzas e deliberescha il preventiv sco er il quint dal stadi
+La regenza fa il plan da finanzas e deliberescha il preventiv sco er il quint annual
 per mauns dal cussegl grond.
 Art. 47
 Ulteriuras incumbensas
@@ -821,72 +817,54 @@ na dispona betg autramain.
 3
 En cas d'abus gravants po ina vischnanca vegnir messa sut curatella.
 
-5.2. CIRCULS, DISTRICTS E CORPORAZIUNS REGIUNALAS
+5.2. REGIUNS *
 5.2.1. Divisiun dal territori chantunal
 Art. 68
-Districts e circuls
+Regiuns *
 1
-Il chantun è dividì en ils sequents districts e circuls:
-1.
-Alvra (circuls Alvaschagn, Belfort, Bravuogn e Surses);
-2.
-Bernina (circuls Brusio e Puschlav);
-3.
-Rain posteriur (circuls Avras, Tumleastga, Valragn, Schons e Tusaun);
-4.
-Plaun (circuls Razén e Trin);
-5.
-En (circuls Ramosch, Suot Tasna, Sur Tasna e Val Müstair);
-6.
-Landquart (circuls Tschintg Vitgs e Maiavilla);
-7.
-Malögia (circuls Bergiaglia ed Engiadin'ota);
-8.
-Moesa (circuls Calanca, Mesauc e Roveredo);
-9.
-Plessur (circuls Cuira, Churwalden e Scanvetg);
-10. Partenz/Tavau (circuls Tavau, Jenaz, Claustra, Küblis, Luzein, Schiers e
-Seewis);
-11. Surselva (circuls Cadi, Foppa, Lumnezia, Rueun e Stussavgia).
+Il chantun è dividì en las suandantas regiuns: *
+1. * Alvra;
+2. * Bernina;
+3. * Engiadina bassa/Val Müstair;
+4. * Plaun;
+5. * Landquart;
+6. * Malögia;
+7. * Moesa;
+8. * Plessur;
+9. * Partenz/Tavau;
+10. * Surselva;
+11. * Viamala.
 2
-Cun l'approvaziun dal cussegl grond pon circuls fusiunar entaifer il medem district.
-Art. 69
-Corporaziuns regiunalas
-1
-Las vischnancas s'uneschan a corporaziuns regiunalas per ademplir incumbensas
-regiunalas.
-2
-Las corporaziuns regiunalas ston vegnir cunfinadas uschia, ch'ellas pon ademplir
-lur incumbensas a moda cunvegnenta ed economica.
+La lescha regla, a tge regiun che las vischnancas appartegnan. *
+Art. 69 *
+
+…
 
 5.2.2. Posiziun giuridica ed incumbensas
-Art. 70
-Circuls
-1
-Ils circuls èn corporaziuns dal dretg public chantunal cun atgna persunalitad
-giuridica.
-2
-Els adempleschan las incumbensas che als vegnan surdadas dal chantun u da las
-vischnancas.
-3
-Els furman ils circuls electorals per l'elecziun dal cussegl grond.
-4
-Il chantun promova la fusiun da circuls.
-16
+Art. 70 *
 
-110.100
+…
+
 Art. 71
-Districts
+Regiuns *
 1
-Ils districts èn circuls da dretgira per la giurisdicziun civila e penala.
+Las regiuns èn corporaziuns dal dretg public chantunal ed adempleschan unicamain
+las incumbensas che las vegnan delegadas dal chantun u da las vischnancas. *
 2
-Il status giuridic dals districts sa drizza tenor la lescha.
+L'organisaziun da las regiuns sco er ils dretgs politics sa drizzan tenor la lescha. *
+3
+Las regiuns furman ils circuls da dretgira per las dretgiras regiunalas. *
 Art. 72
 Corporaziuns regiunalas
 1
 Las corporaziuns regiunalas èn corporaziuns dal dretg public chantunal cun atgna
 persunalitad giuridica.
+
+16
+
+110.100
 2
+
 Ellas adempleschan las incumbensas che las vegnan surdadas dal chantun, dals
 circuls u da las vischnancas.
 
@@ -912,13 +890,12 @@ ils dretgs politics.
 Art. 74
 Surveglianza
 1
-En il rom dal dretg chantunal exequescha la regenza la surveglianza dals circuls,
-dals districts e da las corporaziuns regiunalas. Da questa surveglianza è exceptada la
-surveglianza da la giustia.
+En il rom dal dretg chantunal exequescha la regenza la surveglianza da las regiuns.
+Da questa surveglianza è exceptada la surveglianza da la giustia. *
 2
-En il sectur d'incumbensas delegadas da las vischnancas als circuls ed a las
-corporaziuns regiunalas sa restrenscha la surveglianza sin la controlla giuridica,
-uschenavant che la lescha na dispona betg autramain.
+En il sectur d'incumbensas delegadas da las vischnancas a las regiuns sa
+restrenscha la surveglianza a la controlla giuridica, uschenavant che la lescha na
+dispona betg autramain. *
 
 6. Incumbensas publicas
 6.1. EN GENERAL
@@ -927,11 +904,7 @@ Princips
 1
 Il chantun e las vischnancas promovan il bainstar e la segirezza sociala da la
 populaziun, da la famiglia e da las singulas persunas.
-17
-
-110.100
 2
-
 Els s'engaschan per l'egualitad da las schanzas per tuts, spezialmain per l'egualitad
 da dunna ed um.
 3
@@ -939,6 +912,10 @@ Els sustegnan l'iniziativa privata cun bunas cundiziuns da basa.
 4
 Cun ademplir incumbensas publicas sto vegnir schanegiada la basa da viver
 natirala.
+
+17
+
+110.100
 Art. 76
 Cumpetenza e collavuraziun
 1
@@ -946,9 +923,9 @@ Il chantun e las vischnancas adempleschan incumbensas ch'èn d'interess public,
 uschenavant che la purschida privata na tanscha betg. Las incumbensas sa drizzan
 tenor la constituziun e tenor las leschas.
 2
-Il chantun, las corporaziuns regiunalas, ils circuls e las vischnancas coopereschan
-per ademplir las incumbensas publicas. Tenor pussaivladad duai vegnir cuntanschida
-la collavuraziun cun persunas privatas.
+Il chantun, las regiuns e las vischnancas coopereschan per ademplir las
+incumbensas publicas. Tenor pussaivladad duai vegnir cuntanschida la collavuraziun
+cun persunas privatas. *
 Art. 77
 Adempliment decentral da las incumbensas
 1
@@ -978,10 +955,6 @@ Planisaziun dal territori
 Il chantun e las vischnancas prendan en mira ina utilisaziun ed in svilup
 cunvegnent, economic, coordinà e persistent dal territori chantunal. En quest connex
 resguardan els ils basegns dals umans e da l'ambient sco er l'urbanisaziun decentrala.
-
-18
-
-110.100
 Art. 81
 Protecziun da l'ambient sco er protecziun da la natira e da la patria
 1
@@ -991,7 +964,12 @@ eliminar tals eveniments portan las chaschunadras ed ils chaschunaders.
 2
 Il chantun e las vischnancas procuran per il mantegniment e per la protecziun da la
 fauna e da la flora sco er da lur spazis da viver.
+
+18
+
+110.100
 3
+
 Els prendan mesiras per mantegnair e per proteger cuntradas e maletgs da vitgs,
 lieus istorics sco er objects natirals e bains culturals da valur.
 Art. 82
@@ -1034,10 +1012,6 @@ famiglia.
 Els prendan mesiras per limitar tant sco pussaivel il dumber da regulaziuns e la
 chargia administrativa per interpresas, en spezial per las interpresas pitschnas e
 mesaunas (IPM). *
-
-19
-
-110.100
 Art. 85
 Regals e monopols
 1
@@ -1050,7 +1024,12 @@ il regal da chatscha;
 il regal da pestga.
 2
 Il regal da minieras è in dretg da regal da las vischnancas.
+
+19
+
+110.100
 3
+
 Ils dretgs da regals dattan il dretg exclusiv d'utilisaziun. Il chantun respectivamain
 las vischnancas pon profitar sezs da quests dretgs u als surdar a terzas persunas.
 4
@@ -1090,9 +1069,6 @@ Famiglia
 1
 Il chantun e las vischnancas creeschan bunas cundiziuns da basa per famiglias.
 
-20
-
-110.100
 6.6. FURMAZIUN, CULTURA E TEMP LIBER
 Art. 89
 Furmaziun
@@ -1104,7 +1080,12 @@ Il chantun e las vischnancas procuran ch'ils uffants e ch'ils giuvenils survegni
 instrucziun da scola elementara che correspunda a lur capacitads. Cun ina purschida
 da furmaziun adequata promovan els la reintegraziun en la societad d'uffants cun
 impediments.
+
+20
+
+110.100
 3
+
 Il chantun procura per l'instrucziun da scola media, per la scolaziun e per la
 furmaziun supplementara professiunala sco er per l'access a scolas spezialisadas
 superiuras ed a scolas autas. Per quest intent po el manar u sustegnair scolas. El fa
@@ -1143,9 +1124,6 @@ Mintga expensa premetta ina basa legala, in conclus da credit ed ina permissiun 
 pajament.
 4
 Ils custs han da purtar da princip las chaschunadras ed ils chaschunaders.
-21
-
-110.100
 Art. 94
 Cumpetenzas fiscalas
 1
@@ -1154,6 +1132,10 @@ fixadas tras la lescha.
 2
 Las cumpetenzas fiscalas da las baselgias chantunalas e dals cumins-baselgia sa
 drizzan tenor las disposiziuns concernent il stadi e concernent las baselgias.
+
+21
+
+110.100
 Art. 95
 Princips da l'imposiziun da taglia
 1
@@ -1195,10 +1177,6 @@ public.
 3
 Tras la lescha pon ulteriuras cuminanzas religiusas vegnir renconuschidas dal dretg
 public.
-
-22
-
-110.100
 Art. 99
 Autonomia
 1
@@ -1212,8 +1190,14 @@ Ils cumins-baselgia han il dretg da tscherner e da relaschar lur spirituals.
 4
 Il chantun ha la surveglianza suprema da l'utilisaziun legala dals meds finanzials e
 da l'observaziun da l'urden giuridic.
+
+22
+
+110.100
 5
+
 Tras la lescha po el incassar da persunas giuridicas ina taglia da cult.
+
 Art. 100
 Cuminanzas religiusas dal dretg privat
 1
@@ -1248,14 +1232,6 @@ Midadas da la constituziun chantunala dals 2 d'october 1892 che succedan tranter
 conclus dal cussegl grond davart la constituziun e l'entrada en vigur da quella,
 vegnan integradas dal cussegl grond en la nova constituziun chantunala. Il conclus
 correspundent n'è betg suttamess al referendum.
-
-1)
-
-vDG 1 e midadas tenor il register da la CUL
-
-23
-
-110.100
 Art. 103
 Valaivladad limitada dal dretg vertent
 1
@@ -1266,16 +1242,26 @@ La midada da quests decrets sa drizza tenor questa constituziun.
 3
 Fin che las disposiziuns legalas correspundentas entran en vigur, valan vinavant las
 suandantas disposiziuns da la constituziun per il chantun Grischun dals 2 d'october
-1892:1)
+1892:2)
 1.
 artitgel 27 alinea 1 e 2;
+1)
+2)
+
+vDG 1 e midadas tenor il register da la CUL
+Ils texts na vegnan betg citads en quest lieu, mabain pon vegnir consultads en la
+CUL 2003, p. 4002 s. (en tudestg).
+
+23
+
+110.100
 2.
 artitgel 39 alinea 4;
 3.
 artitgel 40 alinea 5 frasas 2 e 3 sco er alinea 6.
 4
 Fin il pli tard ils 31 da december 2008 vala vinavant l'artitgel 38 alinea 2 da la
-constituziun chantunala dal Grischun dals 2 d'october 1892. 2)
+constituziun chantunala dal Grischun dals 2 d'october 1892. 1)
 Art. 104
 Adattaziun da la legislaziun
 1
@@ -1305,21 +1291,7 @@ grischuns dal cussegl dals chantuns vegn prolungada fin ils 25 da november
 2
 Per novas elecziuns e per elecziuns cumplementaras valan las disposiziuns da
 questa constituziun.
-
-1)
-
-2)
-
-24
-
-Ils texts na vegnan betg citads en quest lieu, mabain pon vegnir consultads en la
-CUL 2003, p. 4002 s. (en tudestg).
-Il text na vegn betg cità en quest lieu, mabain po vegnir consultà en la CUL 2003, p. 4002
-(en tudestg).
-
-110.100
 3
-
 Commembras e commembers en uffizi cumplain d'ina autoritad giudiziala
 basegnan fin al decret da disposiziuns legalas respectivas la permissiun da la
 cumissiun da giustia dal cussegl grond per tut exercizi d'ina occupaziun accessorica.
@@ -1333,6 +1305,15 @@ giudiziala restan applitgablas.
 Per la procedura da dretg constituziunal vegnan applitgadas confurm al senn las
 prescripziuns davart la procedura davant la dretgira administrativa fin al decret da
 las disposiziuns legalas correspundentas.
+
+1)
+
+24
+
+Il text na vegn betg cità en quest lieu, mabain po vegnir consultà en la CUL 2003, p. 4002
+(en tudestg).
+
+110.100
 Art. 106
 Dretgs politics
 1
@@ -1364,6 +1345,18 @@ vinavant, e quai fin dus onns suenter che la divisiun dal chantun en regiuns sco
 corporaziuns dal dretg public chantunal è entrada en vigur. La perioda d'uffizi da las
 presidentas e dals presidents sco er da lur suppleantas e da lur suppleants dals
 ulteriurs circuls sa prolunghescha fin al mument da l'aboliziun. *
+2
+Fin la fin da l'onn 2016 furman ils districts ils circuls da dretgira per la
+giurisdicziun civila e penala. Lur posiziun giuridica sa drizza tenor la lescha. *
+3
+A partir dal mument che la divisiun dal chantun en regiuns è entrada en vigur na
+dastgan vegnir delegadas pli naginas incumbensas als circuls ed a las corporaziuns
+regiunalas. *
+4
+La responsabladad dal stadi per ils circuls, per ils districts e per las corporaziuns
+regiunalas sco er lur surveglianza èn garantidas durant lur entira existenza en la
+dimensiun ch'era previsa en la constituziun dal chantun Grischun dals 18 da matg
+2003 / 14 da settember 2003. *
 
 25
 
@@ -1383,6 +1376,39 @@ Conclus
 11-03-2012
 23-09-2012
 03-03-2013
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 
 26
 
@@ -1399,6 +1425,39 @@ Entrada en vigur
 01-01-2013
 01-03-2014
 01-05-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -1413,6 +1472,39 @@ Art. 84 al. 4
 Art. 9 al. 2
 Art. 108 al. 1
 Art. 16 al. 1, 6.
+Art. 3 al. 3
+Art. 11 al. 1, 4.
+Art. 11 al. 1, 5.
+Art. 11 al. 1, 6.
+Art. 26 al. 1
+Art. 27 al. 3
+Titel 5.2.
+Art. 68
+Art. 68 al. 1
+Art. 68 al. 1, 1.
+Art. 68 al. 1, 2.
+Art. 68 al. 1, 3.
+Art. 68 al. 1, 4.
+Art. 68 al. 1, 5.
+Art. 68 al. 1, 6.
+Art. 68 al. 1, 7.
+Art. 68 al. 1, 8.
+Art. 68 al. 1, 9.
+Art. 68 al. 1, 10.
+Art. 68 al. 1, 11.
+Art. 68 al. 2
+Art. 69
+Art. 70
+Art. 71
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 71 al. 3
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 76 al. 2
+Art. 108 al. 2
+Art. 108 al. 3
+Art. 108 al. 4
 
 Modificaziun
 emprima versiun
@@ -1427,59 +1519,229 @@ integraziun
 midada
 integraziun
 aboliziun
+midada
+midada
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+midada
+integraziun
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 
 110.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 3
 Art. 9 al. 2
+Art. 11 al. 1, 4.
+Art. 11 al. 1, 5.
+Art. 11 al. 1, 6.
 Art. 16 al. 1, 6.
 Art. 21 al. 1
 Art. 21 al. 3
+Art. 26 al. 1
+Art. 27 al. 3
 Art. 35 al. 1
 Art. 50 al. 3
 Art. 51a
 Art. 54 al. 1, 3.
 Art. 55 al. 2
+Titel 5.2.
+Art. 68
+Art. 68 al. 1
+Art. 68 al. 1, 1.
+Art. 68 al. 1, 2.
+Art. 68 al. 1, 3.
+Art. 68 al. 1, 4.
+Art. 68 al. 1, 5.
+Art. 68 al. 1, 6.
+Art. 68 al. 1, 7.
+Art. 68 al. 1, 8.
+Art. 68 al. 1, 9.
+Art. 68 al. 1, 10.
+Art. 68 al. 1, 11.
+Art. 68 al. 2
+Art. 69
+Art. 70
+Art. 71
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 71 al. 3
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 76 al. 2
 Art. 84 al. 4
 Art. 108 al. 1
+Art. 108 al. 2
+Art. 108 al. 3
+Art. 108 al. 4
 
 Conclus
 14-09-2003
+13-01-2015
 11-03-2012
+13-01-2015
+13-01-2015
+13-01-2015
 03-03-2013
 26-11-2006
 26-11-2006
+13-01-2015
+13-01-2015
 26-09-2004
 24-09-2006
 26-11-2006
 17-05-2009
 26-11-2006
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 29-01-2012
 23-09-2012
+13-01-2015
+13-01-2015
+13-01-2015
 
 Entrada en vigur
 01-01-2004
+01-01-2016
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
 01-05-2013
 01-01-2007
 01-01-2007
+01-01-2016
+01-01-2016
 01-01-2005
 01-01-2007
 01-01-2007
 01-01-2011
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 29-01-2012
 01-03-2014
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
 aboliziun
+aboliziun
+aboliziun
+midada
+midada
 midada
 midada
 midada
@@ -1487,10 +1749,69 @@ integraziun
 integraziun
 aboliziun
 midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada dal titel
+midada
+midada
+integraziun
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
 integraziun
 integraziun
 
 Publicaziun en la CUL
--
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 
 27

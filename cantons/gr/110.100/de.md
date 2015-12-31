@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/50696/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. März 2014)
+Vom 14. September 2003 (Stand 1. Januar 2016)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -61,9 +61,8 @@ Kanton und Gemeinden unterstützen und ergreifen die erforderlichen Massnahmen
 zur Erhaltung und Förderung der rätoromanischen und der italienischen Sprache. Sie
 fördern die Verständigung und den Austausch zwischen den Sprachgemeinschaften.
 3
-Gemeinden und Kreise bestimmen ihre Amts- und Schulsprachen im Rahmen ihrer
-Zuständigkeiten und im Zusammenwirken mit dem Kanton. Sie achten dabei auf die
-herkömmliche sprachliche Zusammensetzung und nehmen Rücksicht auf die angestammten sprachlichen Minderheiten.
+Die Gemeinden bestimmen ihre Amts- und Schulsprachen im Rahmen ihrer Zu ständigkeiten und im Zusammenwirken mit dem Kanton. Sie achten dabei auf die
+herkömmliche sprachliche Zusammensetzung und nehmen Rücksicht auf die angestammten sprachlichen Minderheiten. *
 Art. 4
 Gewaltenteilung und Gewaltenhemmung
 1
@@ -135,13 +134,9 @@ die Mitglieder des Grossen Rates sowie deren Stellvertreterinnen und Stellvertre
 die Mitglieder der Regierung;
 3.
 die bündnerischen Mitglieder des National- und des Ständerates;
-4.
-die Mitglieder der Bezirksgerichte;
-5.
-die Kreispräsidentinnen und -präsidenten sowie deren Stellvertreterinnen und
-Stellvertreter;
-6.
-die Präsidentinnen und Präsidenten der Regionalverbände;
+4. * die Mitglieder der Regionalgerichte;
+5. * …
+6. * …
 7.
 die Mitglieder der Gemeindebehörden nach Massgabe der Gesetzgebung;
 8.
@@ -233,7 +228,7 @@ Ausgaben zwischen 300 000 und einer Million Franken.
 2
 Der Grosse Rat kann Beschlüsse, die in seine abschliessende Kompetenz fallen,
 dem fakultativen Referendum unterstellen. Nicht referendumsfähig sind Beschlüsse
-über den Steuerfuss, das Budget und die Staatsrechnung sowie Justizgeschäfte und
+über den Steuerfuss, das Budget und die Jahresrechnung sowie Justizgeschäfte und
 Wahlen.
 3
 Das Begehren um Durchführung der Volksabstimmung ist innert 90 Tagen nach der
@@ -292,8 +287,7 @@ hauptamtliche Personal des Kantons dürfen nicht dem Grossen Rat angehören.
 3
 Richterinnen und Richter dürfen nicht gleichzeitig der Regierung oder einer anderen richterlichen Behörde im Kanton angehören.
 4
-Mitglieder der Regierung und die vollamtlichen Mitglieder einer richterlichen
-Behörde dürfen nicht der Bundesversammlung oder dem Bundesgericht angehören.
+Mitglieder der Regierung und die vollamtlichen Mitglieder einer richterlichen Behörde dürfen nicht der Bundesversammlung oder dem Bundesgericht angehören.
 5
 Das Gesetz regelt weitere Fälle der Unvereinbarkeit von Ämtern und Aufgaben,
 den Verwandtenausschluss sowie die Ausnahmen.
@@ -319,7 +313,9 @@ Behörden und Gerichte informieren die Öffentlichkeit regelmässig über ihre T
 Art. 26
 Staatshaftung
 1
-Der Kanton, die Bezirke, Kreise und Gemeinden sowie die übrigen öffentlichrechtlichen Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden für Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben.
+Der Kanton, die Regionen und Gemeinden sowie die übrigen öffentlichrechtlichen
+Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden für
+Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben. *
 2
 Das Gesetz kann Ausnahmen sowie eine Billigkeitshaftung für Schädigungen
 durch rechtmässiges Handeln vorsehen.
@@ -333,7 +329,7 @@ Der Grosse Rat besteht aus 120 Mitgliedern.
 2
 Die Wahl erfolgt nach dem Mehrheitswahlverfahren.
 3
-Die Kreise bilden die Wahlkreise.
+Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zuge hörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise. *
 4
 Die Sitze werden entsprechend der schweizerischen Wohnbevölkerung auf die
 Wahlkreise verteilt.
@@ -343,7 +339,6 @@ Art. 28
 Stellung der Ratsmitglieder
 1
 Die Mitglieder des Grossen Rates beraten und stimmen ohne Instruktionen.
-
 7
 
 110.100
@@ -421,7 +416,7 @@ Art. 35
 Finanzen
 1
 Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das Budget fest und
-genehmigt die Staatsrechnung. Das Gesetz kann Ausnahmen vorsehen. *
+genehmigt die Jahresrechnung. Das Gesetz kann Ausnahmen vorsehen. *
 2
 Er bestimmt die Höhe der Steuern nach Massgabe der Steuergesetzgebung.
 3
@@ -520,7 +515,7 @@ Art. 46
 Finanzen
 1
 Die Regierung erstellt den Finanzplan und verabschiedet das Budget sowie die
-Staatsrechnung zuhanden des Grossen Rates.
+Jahresrechnung zuhanden des Grossen Rates.
 Art. 47
 Weitere Aufgaben
 1
@@ -717,8 +712,7 @@ Die Autonomie der Gemeinden ist gewährleistet. Ihr Umfang wird durch das
 kantonale Recht bestimmt.
 2
 Die Gemeinden sind insbesondere befugt, ihre Organisation zu bestimmen, ihre
-Behörden und Verwaltung einzusetzen sowie ihre finanziellen Angelegenheiten
-selbständig zu ordnen.
+Behörden und Verwaltung einzusetzen sowie ihre finanziellen Angelegenheiten selbständig zu ordnen.
 Art. 66
 Organe
 1
@@ -745,68 +739,44 @@ Bei schwerwiegenden Missständen kann eine Gemeinde unter Kuratel gestellt wer d
 15
 
 110.100
-5.2. KREISE, BEZIRKE UND REGIONALVERBÄNDE
+5.2. REGIONEN *
 5.2.1. Einteilung des Kantonsgebietes
 Art. 68
-Bezirke und Kreise
+Regionen *
 1
-Der Kanton ist in folgende Bezirke und Kreise gegliedert:
-1.
-Albula (Kreise Alvaschein, Belfort, Bergün und Surses);
-2.
-Bernina (Kreise Brusio und Poschiavo);
-3.
-Hinterrhein (Kreise Avers, Domleschg, Rheinwald, Schams und Thusis);
-4.
-Imboden (Kreise Rhäzüns und Trins);
-5.
-Inn (Kreise Ramosch, Suot Tasna, Sur Tasna und Val Müstair);
-6.
-Landquart (Kreise Fünf Dörfer und Maienfeld);
-7.
-Maloja (Kreise Bregaglia und Oberengadin);
-8.
-Moesa (Kreise Calanca, Mesocco und Roveredo);
-9.
-Plessur (Kreise Chur, Churwalden und Schanfigg);
-10. Prättigau/Davos (Kreise Davos, Jenaz, Klosters, Küblis, Luzein, Schiers und
-Seewis);
-11. Surselva (Kreise Disentis, Ilanz, Lumnezia/Lugnez, Ruis und Safien).
+Der Kanton ist in folgende Regionen gegliedert: *
+1. * Albula;
+2. * Bernina;
+3. * Engiadina Bassa/Val Müstair;
+4. * Imboden;
+5. * Landquart;
+6. * Maloja;
+7. * Moesa;
+8. * Plessur;
+9. * Prättigau/Davos;
+10. * Surselva;
+11. * Viamala.
 2
-Mit Genehmigung des Grossen Rates können sich Kreise innerhalb des gleichen
-Bezirkes zusammenschliessen.
-Art. 69
-Regionalverbände
-1
-Die Gemeinden schliessen sich für die Erfüllung regionaler Aufgaben zu Regional verbänden zusammen.
-2
-Regionalverbände sind so abzugrenzen, dass sie ihre Aufgaben zweckmässig und
-wirtschaftlich erfüllen können.
+Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Regionen. *
+Art. 69 *
+
+…
 
 5.2.2. Rechtsstellung und Aufgaben
-Art. 70
-Kreise
-1
-Die Kreise sind Körperschaften des kantonalen öffentlichen Rechts mit eigener
-Rechtspersönlichkeit.
-2
-Sie erfüllen die Aufgaben, die ihnen durch den Kanton oder die Gemeinden übertragen werden.
-3
-Sie bilden die Wahlkreise für die Wahl des Grossen Rates.
-4
-Der Kanton fördert den Zusammenschluss von Kreisen.
+Art. 70 *
+
+…
+
 Art. 71
-Bezirke
+Regionen *
 1
-Die Bezirke sind Gerichtssprengel für die Zivil- und Strafgerichtsbarkeit.
-
-16
-
-110.100
+Die Regionen sind Körperschaften des kantonalen öffentlichen Rechts und erfüllen
+ausschliesslich die Aufgaben, die ihnen durch den Kanton oder die Gemeinden übertragen werden. *
 2
-
-Die Rechtsstellung der Bezirke richtet sich nach dem Gesetz.
-
+Die Organisation der Regionen sowie die politischen Rechte richten sich nach dem
+Gesetz. *
+3
+Die Regionen bilden die Gerichtssprengel für die Regionalgerichte. *
 Art. 72
 Regionalverbände
 1
@@ -816,6 +786,9 @@ eigener Rechtspersönlichkeit.
 Sie erfüllen die Aufgaben, die ihnen durch den Kanton, die Kreise oder die
 Gemeinden übertragen werden.
 
+16
+
+110.100
 5.2.3. Organisation und Aufsicht
 Art. 73
 Organe
@@ -836,11 +809,10 @@ gewährleisten.
 Art. 74
 Aufsicht
 1
-Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Kreise,
-Bezirke und Regionalverbände aus. Davon ausgenommen ist die Justizaufsicht.
+Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regionen aus. Davon ausgenommen ist die Justizaufsicht. *
 2
-Im Bereich von Aufgaben, die den Kreisen und Regionalverbänden von den
-Gemeinden übertragen worden sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch Gesetz etwas anderes bestimmt wird.
+Im Bereich von Aufgaben, die den Regionen von den Gemeinden übertragen wor den sind, beschränkt sich die Aufsicht auf die Rechtskontrolle, soweit nicht durch
+Gesetz etwas anderes bestimmt wird. *
 
 6. Öffentliche Aufgaben
 6.1. ALLGEMEINES
@@ -853,12 +825,7 @@ Bevölkerung, der Familie und der einzelnen Person.
 Sie setzen sich für Chancengleichheit für alle ein, insbesondere für die Gleichstel lung von Frau und Mann.
 3
 Sie unterstützen die private Initiative mit günstigen Rahmenbedingungen.
-
-17
-
-110.100
 4
-
 Bei der Erfüllung öffentlicher Aufgaben sind die natürlichen Lebensgrundlagen zu
 schonen.
 Art. 76
@@ -867,8 +834,11 @@ Zuständigkeit und Zusammenarbeit
 Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Interesse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben richten sich nach Verfassung
 und Gesetz.
 2
-Kanton, Regionalverbände, Kreise und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist soweit als
-möglich anzustreben.
+Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben
+zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben. *
+17
+
+110.100
 Art. 77
 Dezentrale Aufgabenerfüllung
 1
@@ -895,10 +865,6 @@ Raumplanung
 1
 Kanton und Gemeinden streben eine zweckmässige, haushälterische, koordinierte
 und nachhaltige Nutzung und Entwicklung des Kantonsgebietes an. Sie berücksichtigen dabei die Bedürfnisse von Menschen und Umwelt sowie die dezentrale Besiedlung.
-
-18
-
-110.100
 Art. 81
 Umweltschutz sowie Natur- und Heimatschutz
 1
@@ -914,7 +880,11 @@ Art. 82
 Infrastruktur
 1
 Kanton und Gemeinden sorgen für die angemessene Versorgung des Kantonsgebietes bezüglich Wasser und Energie, Verkehrsverbindungen sowie Telekommunikation.
+18
+
+110.100
 2
+
 Sie fördern die sichere, ausreichende und umweltschonende Versorgung mit Energie, deren sparsame und rationelle Verwendung sowie die Nutzung erneuerbarer
 Energien.
 3
@@ -944,10 +914,6 @@ Wiedereingliederung sowie zur Vereinbarkeit von Beruf und Familie.
 Sie treffen Massnahmen, um die Regelungsdichte und administrative Belastung für
 Unternehmen, insbesondere für kleine und mittlere Unternehmen (KMU), so gering
 wie möglich zu halten. *
-
-19
-
-110.100
 Art. 85
 Regale und Monopole
 1
@@ -968,6 +934,9 @@ Der Kanton kann durch Gesetz Monopole begründen und ausüben, wenn es das öffe
 5
 Bestehende Privatrechte bleiben vorbehalten.
 
+19
+
+110.100
 6.5. SOZIALES, GESUNDHEIT UND FAMILIE
 Art. 86
 Integration
@@ -993,22 +962,22 @@ Familie
 1
 Kanton und Gemeinden schaffen günstige Rahmenbedingungen für Familien.
 
-20
-
-110.100
 6.6. BILDUNG, KULTUR UND FREIZEIT
 Art. 89
 Bildung
 1
 Der Unterricht an den öffentlichen Schulen beruht auf einer christlich-humanistischen Grundlage. Er ist konfessionell und politisch neutral und von Toleranz geprägt.
 2
-Kanton und Gemeinden sorgen dafür, dass Kinder und Jugendliche einen ihren
-Fähigkeiten entsprechenden Grundschulunterricht erhalten. Sie fördern durch ein angemessenes Bildungsangebot die Eingliederung von Kindern mit Behinderungen in
-die Gesellschaft.
+Kanton und Gemeinden sorgen dafür, dass Kinder und Jugendliche einen ihren Fähigkeiten entsprechenden Grundschulunterricht erhalten. Sie fördern durch ein angemessenes Bildungsangebot die Eingliederung von Kindern mit Behinderungen in die
+Gesellschaft.
 3
 Der Kanton sorgt für den Mittelschulunterricht, die berufliche Aus- und Weiterbildung sowie den Zugang zu höheren Fachschulen und Hochschulen. Zu diesem
 Zweck kann er Schulen führen oder unterstützen. Er achtet auf ein dezentrales Mittel- und Berufsschulangebot und fördert höhere Fachschulen und Hochschulen im
 Kanton.
+
+20
+
+110.100
 Art. 90
 Kultur und Forschung
 1
@@ -1037,13 +1006,8 @@ Die öffentlichen Mittel sind sparsam, wirtschaftlich und wirksam einzusetzen.
 Der Finanzhaushalt soll unter Berücksichtigung der Wirtschaftsentwicklung mittelfristig ausgeglichen sein.
 3
 Jede Ausgabe setzt eine Rechtsgrundlage, einen Kreditbeschluss und eine Bewilligung für die Zahlung voraus.
-21
-
-110.100
 4
-
 Kosten sind grundsätzlich durch die Verursacher zu tragen.
-
 Art. 94
 Steuerkompetenzen
 1
@@ -1055,12 +1019,18 @@ Art. 95
 Grundsätze der Besteuerung
 1
 Soweit es die Art der Steuer zulässt, sind bei der Ausgestaltung der Steuern die
-Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungsfähigkeit zu beachten.
+Grundsätze der Allgemeinheit, der Gleichheit und der wirtschaftlichen Leistungsfä higkeit zu beachten.
 2
 Die Steuern sind so zu bemessen, dass die wirtschaftlich Schwachen geschont werden, der Leistungswille erhalten bleibt, die Selbstvorsorge gefördert wird und die
 Wettbewerbsfähigkeit gewahrt bleibt.
+
+21
+
+110.100
 3
+
 Die interkommunale Doppelbesteuerung ist untersagt.
+
 Art. 96
 Finanzausgleich
 1
@@ -1084,10 +1054,6 @@ Die evangelisch-reformierte Kirche und die römisch-katholische Kirche sind öff
 Die Evangelisch-reformierte Landeskirche und ihre Kirchgemeinden sowie die Katholische Landeskirche und ihre Kirchgemeinden sind Körperschaften des öffentli chen Rechts.
 3
 Durch Gesetz können weitere Religionsgemeinschaften öffentlichrechtlich anerkannt werden.
-
-22
-
-110.100
 Art. 99
 Autonomie
 1
@@ -1105,6 +1071,9 @@ Religionsgemeinschaften des Privatrechts
 1
 Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht.
 
+22
+
+110.100
 9. Änderung der Kantonsverfassung
 Art. 101
 Total- und Teilrevision
@@ -1128,14 +1097,6 @@ Diese Verfassung tritt auf den 1. Januar 2004 in Kraft.
 Auf diesen Zeitpunkt wird die Verfassung für den Kanton Graubünden vom 2. Oktober 18921) aufgehoben.
 3
 Änderungen der Kantonsverfassung vom 2. Oktober 1892, die zwischen der Beschlussfassung im Grossen Rat über die Verfassung und deren In-Kraft-Treten erfolgen, werden vom Grossen Rat in die neue Kantonsverfassung eingefügt. Der entsprechende Beschluss untersteht nicht dem Referendum.
-
-1)
-
-aRB 1 und Änderungen gemäss Register zur AGS
-
-23
-
-110.100
 Art. 103
 Beschränkte Weitergeltung des bisherigen Rechts
 1
@@ -1145,7 +1106,7 @@ zulässigen Verfahren beschlossen worden sind, bleiben in Kraft.
 Die Änderung dieser Erlasse richtet sich nach dieser Verfassung.
 3
 Bis zum In-Kraft-Treten entsprechender gesetzlicher Bestimmungen gelten folgende Bestimmungen der Verfassung für den Kanton Graubünden vom 2. Oktober 1892
-weiter:1)
+weiter:2)
 1.
 Art. 27 Abs. 1 und 2
 2.
@@ -1154,7 +1115,21 @@ Art. 39 Abs. 4
 Art. 40 Abs. 5 Satz 2 und 3 sowie Abs. 6
 4
 Bis längstens 31. Dezember 2008 gilt Artikel 38 Absatz 2 der Verfassung für den
-Kanton Graubünden vom 2. Oktober 1892 weiter: 2)
+Kanton Graubünden vom 2. Oktober 1892 weiter: 3)
+1)
+2)
+
+3)
+
+aRB 1 und Änderungen gemäss Register zur AGS
+Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
+AGS 2003 S. 4002 f.
+Der Wortlaut wird vorliegend nicht wiedergegeben, sondern findet sich in
+AGS 2003 S. 4003.
+
+23
+
+110.100
 Art. 104
 Anpassung der Gesetzgebung
 1
@@ -1181,20 +1156,7 @@ Vollamtliche Mitglieder einer richterlichen Behörde bedürfen bis zum Erlass en
 Grossen Rates für jegliches Ausüben einer Nebenbeschäftigung. Diese Tätigkeiten
 dürfen die uneingeschränkte Erfüllung der Amtspflichten, die Unabhängigkeit und
 das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine angemessene Reduktion des Arbeitsumfanges oder eine Abgabepflicht der für die Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche Mitglieder einer richterlichen Behörde bleiben anwendbar.
-1)
-
-2)
-
-24
-
-Die Wortlaute werden vorliegend nicht wiedergegeben, sondern finden sich in
-AGS 2003 S. 4002 f.
-Der Wortlaut wird vorliegend nicht wiedergegeben, sondern findet sich in
-AGS 2003 S. 4003.
-
-110.100
 4
-
 Für das verfassungsgerichtliche Verfahren sind bis zum Erlass entsprechender gesetzlicher Bestimmungen die Vorschriften über das Verwaltungsgerichtsverfahren
 sinngemäss anwendbar.
 Art. 106
@@ -1213,7 +1175,11 @@ Art. 107
 Regionalverbände
 1
 Regionale Organisationen der interkommunalen Zusammenarbeit, die beim InKraft-Treten der neuen Verfassung noch keine Regionalverbände im Sinne der Verfassung sind, werden bis 31. Dezember 2006 wie Regionalverbände behandelt.
+24
+
+110.100
 2
+
 Dem Vorstand der Regionalverbände obliegt es, den zuständigen Organen und
 Gemeinden bis 31. Dezember 2004 Vorschläge für die künftige Ausgestaltung eines
 Regionalverbandes zu unterbreiten.
@@ -1223,6 +1189,15 @@ Kreise, Bezirke, Regionalverbände
 Kreise, welche von Gemeinden delegierte Aufgaben wahrnehmen, bestehen bis
 zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen als Körper schaften des kantonalen öffentlichen Rechts weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie deren Stellvertreterinnen und Stellvertreter der übrigen
 Kreise verlängert sich bis zum Aufhebungszeitpunkt. *
+2
+Bis Ende 2016 bilden die Bezirke Gerichtssprengel für die Zivil- und Strafgerichtsbarkeit. Deren Rechtsstellung richtet sich nach dem Gesetz. *
+3
+Ab Inkrafttreten der Einteilung des Kantons in Regionen dürfen den Kreisen und
+Regionalverbänden keine Aufgaben mehr zugewiesen werden. *
+4
+Die Staatshaftung für sowie die Aufsicht über die Kreise, Bezirke und Regionalver bände sind für die gesamte Dauer ihres Bestehens in dem Masse gewährleistet, wie
+dies die Verfassung des Kantons Graubünden vom 18. Mai 2003/14. September
+2003 vorsah. *
 
 25
 
@@ -1242,6 +1217,39 @@ Beschluss
 11.03.2012
 23.09.2012
 03.03.2013
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 26
 
@@ -1258,6 +1266,39 @@ Inkrafttreten
 01.01.2013
 01.03.2014
 01.05.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1272,6 +1313,39 @@ Art. 84 Abs. 4
 Art. 9 Abs. 2
 Art. 108 Abs. 1
 Art. 16 Abs. 1, 6.
+Art. 3 Abs. 3
+Art. 11 Abs. 1, 4.
+Art. 11 Abs. 1, 5.
+Art. 11 Abs. 1, 6.
+Art. 26 Abs. 1
+Art. 27 Abs. 3
+Titel 5.2.
+Art. 68
+Art. 68 Abs. 1
+Art. 68 Abs. 1, 1.
+Art. 68 Abs. 1, 2.
+Art. 68 Abs. 1, 3.
+Art. 68 Abs. 1, 4.
+Art. 68 Abs. 1, 5.
+Art. 68 Abs. 1, 6.
+Art. 68 Abs. 1, 7.
+Art. 68 Abs. 1, 8.
+Art. 68 Abs. 1, 9.
+Art. 68 Abs. 1, 10.
+Art. 68 Abs. 1, 11.
+Art. 68 Abs. 2
+Art. 69
+Art. 70
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
+Art. 71 Abs. 3
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 76 Abs. 2
+Art. 108 Abs. 2
+Art. 108 Abs. 3
+Art. 108 Abs. 4
 
 Änderung
 Erstfassung
@@ -1286,59 +1360,229 @@ eingefügt
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 
 110.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 3
 Art. 9 Abs. 2
+Art. 11 Abs. 1, 4.
+Art. 11 Abs. 1, 5.
+Art. 11 Abs. 1, 6.
 Art. 16 Abs. 1, 6.
 Art. 21 Abs. 1
 Art. 21 Abs. 3
+Art. 26 Abs. 1
+Art. 27 Abs. 3
 Art. 35 Abs. 1
 Art. 50 Abs. 3
 Art. 51a
 Art. 54 Abs. 1, 3.
 Art. 55 Abs. 2
+Titel 5.2.
+Art. 68
+Art. 68 Abs. 1
+Art. 68 Abs. 1, 1.
+Art. 68 Abs. 1, 2.
+Art. 68 Abs. 1, 3.
+Art. 68 Abs. 1, 4.
+Art. 68 Abs. 1, 5.
+Art. 68 Abs. 1, 6.
+Art. 68 Abs. 1, 7.
+Art. 68 Abs. 1, 8.
+Art. 68 Abs. 1, 9.
+Art. 68 Abs. 1, 10.
+Art. 68 Abs. 1, 11.
+Art. 68 Abs. 2
+Art. 69
+Art. 70
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
+Art. 71 Abs. 3
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 76 Abs. 2
 Art. 84 Abs. 4
 Art. 108 Abs. 1
+Art. 108 Abs. 2
+Art. 108 Abs. 3
+Art. 108 Abs. 4
 
 Beschluss
 14.09.2003
+13.01.2015
 11.03.2012
+13.01.2015
+13.01.2015
+13.01.2015
 03.03.2013
 26.11.2006
 26.11.2006
+13.01.2015
+13.01.2015
 26.09.2004
 24.09.2006
 26.11.2006
 17.05.2009
 26.11.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 29.01.2012
 23.09.2012
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.01.2004
+01.01.2016
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 01.05.2013
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2005
 01.01.2007
 01.01.2007
 01.01.2011
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 29.01.2012
 01.03.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1346,10 +1590,69 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
--
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 
 27
