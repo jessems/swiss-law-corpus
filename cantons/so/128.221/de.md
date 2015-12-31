@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "128.221"
 title: "Verordnung über die Ausbildung von Fachpersonen der Amtschreiberei"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/128.221/versions/3620/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/128.221/versions/4420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15729"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Ausbildung von Fachpersonen der Amtschreiberei
 
-Vom 04.07.2005 (Stand 01.01.2006)
+Vom 04.07.2005 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -172,7 +172,7 @@ beschliesst:
 
 ###### § 21 Prüfungskommission
 
-<sup>1</sup> Die Prüfungskommission besteht aus fünf Mitgliedern. Der Regierungsrat wählt nach Anhören der Amtschreiberkonferenz die Mitglieder der Prüfungskommission und bezeichnet den Präsidenten oder die Präsidentin.
+<sup>1</sup> Die Prüfungskommission besteht aus fünf Mitgliedern. Der Regierungsrat wählt nach Anhören des Amtschreiberei-Inspektors oder der Amtschreiberei-Inspektorin die Mitglieder der Prüfungskommission und bezeichnet den Präsidenten oder die Präsidentin.\*
 
 <sup>2</sup> Das Finanzdepartement kann Ersatzleute bezeichnen.
 
@@ -217,12 +217,14 @@ GS 100, 188
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 04.07.2005 | 01.01.2006 | Erlass | Erstfassung | GS 100, 188 |
+| 18.08.2015 | 01.01.2016 | § 21 Abs. 1 | geändert | GS 2015, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2005 | 01.01.2006 | Erstfassung | GS 100, 188 |
+| § 21 Abs. 1 | 18.08.2015 | 01.01.2016 | geändert | GS 2015, 31 |
 
 [^1]: BGS 126.1.
 [^2]: BGS 128.111.
