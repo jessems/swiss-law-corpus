@@ -5,808 +5,442 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Schweizerische Exportrisikoversicherung (Exportrisikoversicherungsgesetz, SERVG)"
 short: "SERVG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2006-284-20160101-de-xml-9.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Schweizerische Exportrisikoversicherung
-
 946.10
+
+Bundesgesetz*<br>*über die Schweizerische Exportrisikoversicherung
 
 (Exportrisikoversicherungsgesetz, SERVG)
-vom 16. Dezember 2005 (Stand am 1. Januar 2013)
+
+vom 16. Dezember 2005 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 100 Absatz 1 und 101 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 24. September 20042,
+
+gestützt auf die Artikel 100 Absatz 1 und 101 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 24. September 2004[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz regelt die Aufgaben, die Leistungen und die Organisation der
-Schweizerischen Exportrisikoversicherung (SERV).
-Art. 2
+Dieses Gesetz regelt die Aufgaben, die Leistungen und die Organisation der Schweizerischen Exportrisikoversicherung (SERV).
 
-Begriffe
+###### Art. 2 Begriffe
 
 In diesem Gesetz bedeuten:
-a.
 
-Versicherungsnehmerin: exportierende Person oder eine von dieser ermächtigte Drittperson, die die Versicherung abschliesst;
+- a. *Versicherungsnehmerin:* exportierende Person oder eine von dieser ermächtigte Drittperson, die die Versicherung abschliesst;
+- b. *Bestellerin:* Person, welche die Bestellung aufgibt und einen diesbezüglichen Vertrag abschliesst;
+- c. *Garantin:* Person, welche die Forderung der Versicherungsnehmerin gegenüber der Bestellerin durch eine Garantie sichert;
+- d. *Schuldnerin:* Bestellerin, Garantin oder andere Person, gegenüber der seitens der Versicherungsnehmerin rechtmässige Forderungen bestehen;
+- e. *Staatliche Schuldnerin:* ausländischer Staat oder andere öffentlich-rechtliche, insbesondere nicht konkursfähige Organisation, gegenüber der seitens der Versicherungsnehmerin rechtmässige Forderungen bestehen;
+- f. *Private Schuldnerin:* natürliche oder juristische Personen, welche nicht unter Buchstabe e fällt und gegenüber der seitens der Versicherungsnehmerin rechtmässige Forderungen bestehen.
 
-b.
+###### Art. 3 Rechtsform
 
-Bestellerin: Person, welche die Bestellung aufgibt und einen diesbezüglichen Vertrag abschliesst;
+<sup>1</sup> Die SERV ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
 
-c.
+<sup>2</sup> Sie ist in ihrer Organisation und ihrer Betriebsführung selbständig und führt eine eigene Rechnung.
 
-Garantin: Person, welche die Forderung der Versicherungsnehmerin gegenüber der Bestellerin durch eine Garantie sichert;
-
-d.
-
-Schuldnerin: Bestellerin, Garantin oder andere Person, gegenüber der seitens
-der Versicherungsnehmerin rechtmässige Forderungen bestehen;
-
-e.
-
-Staatliche Schuldnerin: ausländischer Staat oder andere öffentlich-rechtliche, insbesondere nicht konkursfähige Organisation, gegenüber der seitens
-der Versicherungsnehmerin rechtmässige Forderungen bestehen;
-
-f.
-
-Private Schuldnerin: natürliche oder juristische Personen, welche nicht unter
-Buchstabe e fällt und gegenüber der seitens der Versicherungsnehmerin
-rechtmässige Forderungen bestehen.
-
-AS 2006 1801
-1
-SR 101
-2
-BBl 2004 5795
-
-1
-
-946.10
-
-Aussenhandel
-
-Art. 3
-
-Rechtsform
-
-1 Die SERV ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit.
-2 Sie ist in ihrer Organisation und ihrer Betriebsführung selbständig und führt eine
-
-eigene Rechnung.
-Art. 4
-
-Exportrisikoversicherung
+###### Art. 4 Exportrisikoversicherung
 
 Die SERV bietet eine Versicherung für Exportrisiken nach Massgabe dieses Gesetzes an.
-Art. 5
 
-Ziele
+###### Art. 5 Ziele
 
 Der Bund strebt mit der SERV folgende Ziele an:
-a.
 
-die Schaffung und Erhaltung von Arbeitsplätzen in der Schweiz;
+- a. die Schaffung und Erhaltung von Arbeitsplätzen in der Schweiz;
+- b. die Förderung des Wirtschaftsstandortes Schweiz durch die Erleichterung der Teilnahme der Exportwirtschaft am internationalen Wettbewerb.
 
-b.
+###### Art. 6 Grundsätze der Geschäftspolitik
 
-die Förderung des Wirtschaftsstandortes Schweiz durch die Erleichterung
-der Teilnahme der Exportwirtschaft am internationalen Wettbewerb.
+<sup>1</sup>
 
-Art. 6
+Die SERV:
 
-Grundsätze der Geschäftspolitik
+- a. arbeitet als Versicherung für staatliche und private Risiken eigenwirtschaftlich;
+- b. bewirtschaftet die Risiken für staatliche und private Schuldnerinnen getrennt (Spartenrechnung); der Risikoausgleich kann vorübergehend zwischen den Sparten stattfinden;
+- c. erhebt risikogerechte Prämien im Einzelfall;
+- d. bietet ihre Versicherungen in Ergänzung zur Privatwirtschaft an;
+- e. erbringt international wettbewerbsfähige Dienstleistungen.
 
-1 Die SERV:
+<sup>2</sup> Sie berücksichtigt die Grundsätze der schweizerischen Aussenpolitik.
 
-a.
+###### Art. 7 Abschluss von völkerrechtlichen Verträgen und Vertretung in <br>internationalen Organisationen
 
-arbeitet als Versicherung für staatliche und private Risiken eigenwirtschaftlich;
+<sup>1</sup> Der Bundesrat kann in eigener Zuständigkeit Umschuldungsabkommen über Forderungen der SERV abschliessen.[^3]
 
-b.
+<sup>2</sup> Der Bundesrat kann die SERV ermächtigen, den Bund in internationalen Organisationen und Vereinigungen in Angelegenheiten der Exportrisikoversicherung zu vertreten.
 
-bewirtschaftet die Risiken für staatliche und private Schuldnerinnen getrennt
-(Spartenrechnung); der Risikoausgleich kann vorübergehend zwischen den
-Sparten stattfinden;
+###### Art. 8 Kooperationen und Beteiligungen
 
-c.
+<sup>1</sup> Die SERV kann zur Erfüllung ihrer Aufgaben mit staatlichen oder privaten Organisationen zusammenarbeiten, Gesellschaften gründen oder sich an solchen beteiligen.
 
-erhebt risikogerechte Prämien im Einzelfall;
+<sup>2</sup> Sie kann mit staatlichen und privaten Exportkreditversicherern Rückversicherungen für die Versicherung von Exportgeschäften mit Waren schweizerischen Ursprungs oder einem schweizerischen Wertschöpfungsanteil abschliessen. Dabei kann die Rückversicherung nach Massgabe der Versicherungsleistungen der Erstversicherung gewährt werden, sofern das Geschäft den Zielen dieses Gesetzes und den Grundsätzen der Geschäftspolitik der SERV entspricht.[^4]
 
-d.
+###### Art. 9 Aufgabenübertragung an Dritte
 
-bietet ihre Versicherungen in Ergänzung zur Privatwirtschaft an;
+Die SERV kann Aufgaben im Bereich der Durchführung der Versicherung an Dritte übertragen.
 
-e.
+###### Art. 10 Weitere Aufgaben
 
-erbringt international wettbewerbsfähige Dienstleistungen.
+<sup>1</sup> Der Bundesrat kann der SERV weitere Aufgaben im Bereich der Aussenwirtschaft übertragen.
 
-2 Sie berücksichtigt die Grundsätze der schweizerischen Aussenpolitik.
+<sup>2</sup> Er gilt die Leistungen entsprechend ab.
 
-Art. 7
+# 2. Abschnitt: Abschluss und Abwicklung des Versicherungsgeschäfts
 
-Abschluss von völkerrechtlichen Verträgen und Vertretung in
-internationalen Organisationen
+###### Art. 11 Versicherung
 
-1 Der
+<sup>1</sup> Die SERV versichert Lieferungen und Dienstleistungen ins Ausland (Exportgeschäfte) gegen Rückstände im Zahlungseingang oder gegen andere Verluste aus Forderungen gegenüber staatlichen oder privaten Schuldnerinnen.
 
-Bundesrat kann in eigener Zuständigkeit Umschuldungsabkommen über
-Forderungen der SERV sowie Abkommen über die Rückversicherung abschliessen.
+<sup>2</sup> Der Bundesrat konkretisiert im Rahmen der nachfolgenden Bestimmungen in einer Verordnung den Inhalt, den Abschluss und die Abwicklung des Versicherungsgeschäfts.
 
-2 Der Bundesrat kann die SERV ermächtigen, den Bund in internationalen Organisa-
+###### Art. 12 Versicherbare Risiken
 
-tionen und Vereinigungen in Angelegenheiten der Exportrisikoversicherung zu vertreten.
-Art. 8
+<sup>1</sup>
 
-Kooperationen und Beteiligungen
+Versicherbar sind folgende Risiken:
 
-Die SERV kann zur Erfüllung ihrer Aufgaben mit staatlichen oder privaten Organisationen zusammenarbeiten, Gesellschaften gründen oder sich an solchen beteiligen.
+- a. politische Risiken;
+- b. Transferschwierigkeiten und Zahlungsmoratorien;
+- c. höhere Gewalt;
+- d. das Delkredererisiko, sofern die Versicherungsnehmerin gleichzeitig die Verlustrisiken nach den Buchstaben a–c bei der SERV versichert;
+- e.[^5] Risiken aus Sicherungsgarantien;
+- f. Fremdwährungsrisiken in Versicherungsfällen im Zusammenhang mit Risiken nach den Buchstaben a–e (Fremdwährungseventualrisiko).
 
-2
+<sup>2</sup> Versicherbar sind die Risiken nach Absatz 1 sowohl für den Fall, dass sie sich vor der Lieferung verwirklichen, als auch für den Fall, dass sie sich nach der Lieferung verwirklichen.
 
-Exportrisikoversicherungsgesetz
+###### Art. 13 Voraussetzungen für den Abschluss einer Versicherung
 
-Art. 9
+<sup>1</sup>
 
-946.10
+Eine Versicherung kann abgeschlossen werden, wenn:
 
-Aufgabenübertragung an Dritte
+- a. die Exporteurin in der Schweiz niedergelassen und im Handelsregister eingetragen ist;
+- b. das Exportgeschäft Lieferungen und Dienstleistungen betrifft, die schweizerischen Ursprungs sind oder einen angemessenen schweizerischen Wertschöpfungsanteil enthalten;
+- c. die Bestellerin Sitz oder Wohnsitz im Ausland hat; und
+- d. das zu versichernde Exportgeschäft mit den Grundsätzen der Geschäftspolitik nach Artikel 6 vereinbar ist.
 
-Die SERV kann Aufgaben im Bereich der Durchführung der Versicherung an Dritte
-übertragen.
-Art. 10
+<sup>2</sup>
 
-Weitere Aufgaben
+Eine Versicherung ist ausgeschlossen, wenn:
 
-1 Der Bundesrat kann der SERV weitere Aufgaben im Bereich der Aussenwirtschaft
+- a. die Risikolage die Gewährung der Versicherung verbietet;
+- b. mit dem zu versichernden Exportgeschäft gegen schweizerische oder ausländische Vorschriften verstossen würde; oder
+- c. das zu versichernde Exportgeschäft gegen die völkerrechtlichen Verpflichtungen der Schweiz verstösst.
 
-übertragen.
-2 Er gilt die Leistungen entsprechend ab.
+###### Art. 14 Prämie
 
-2. Abschnitt: Abschluss und Abwicklung des Versicherungsgeschäfts
-Art. 11
+<sup>1</sup> Die SERV verlangt von der Versicherungsnehmerin eine Prämie.
 
-Versicherung
+<sup>2</sup> Die Prämie bemisst sich insbesondere nach den jeweiligen Risiken, der Höhe und der Dauer der Versicherung.
 
-1 Die
+###### Art. 15[^6] Abschluss der Versicherung
 
-SERV versichert Lieferungen und Dienstleistungen ins Ausland (Exportgeschäfte) gegen Rückstände im Zahlungseingang oder gegen andere Verluste aus
-Forderungen gegenüber staatlichen oder privaten Schuldnerinnen.
+<sup>1</sup> Die SERV gewährt die Versicherung in der Regel durch Verfügung. Sie kann einen öffentlich-rechtlichen Vertrag abschliessen, wenn dies der Wahrung ihrer Interessen dient.
 
-2 Der Bundesrat konkretisiert im Rahmen der nachfolgenden Bestimmungen in einer
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Abschluss einer Versicherung.
 
-Verordnung den Inhalt, den Abschluss und die Abwicklung des Versicherungsgeschäfts.
-Art. 12
+<sup>3</sup> Lehnt die SERV den Abschluss einer Versicherung ab, so erlässt sie eine anfechtbare Verfügung.
 
-Versicherbare Risiken
+###### Art. 16 Informations- und Sorgfaltspflicht
 
-1 Versicherbar sind folgende Risiken:
+<sup>1</sup> Wer eine Versicherung abschliessen will oder abgeschlossen hat, muss die zur Beurteilung des Exportgeschäfts sowie zur Abwicklung des Versicherungsgeschäfts nötigen Angaben liefern und sie überprüfen lassen.
 
-a.
+<sup>2</sup> Er muss alle durch die Umstände notwendigen Massnahmen treffen, um einen Verlust zu vermeiden.
 
-politische Risiken;
+###### Art. 17 Versicherungsleistungen
 
-b.
+<sup>1</sup> Wird eine notleidende Forderung oder ein Schaden angemeldet, so leistet die SERV den in der Versicherung festgelegten Anteil am nachgewiesenen Verlust oder Zahlungsrückstand.[^7]
 
-Transferschwierigkeiten und Zahlungsmoratorien;
+<sup>2</sup> Die Versicherungsdeckung beträgt höchstens 95 Prozent des versicherten Betrags. Der Bundesrat legt die Maximalsätze der Versicherungsdeckung nach Risiken und Schuldnerinnen fest.
 
-c.
+###### Art. 18 Leistungsausschluss
 
-höhere Gewalt;
+Versicherungsleistungen sind ausgeschlossen, werden eingestellt oder herabgesetzt, wenn:
 
-d.
+- a. eine Versicherung auf der Grundlage falscher Angaben zustande gekommen ist;
+- b.[^8] die Versicherungsnehmerin gegen die Versicherungsbedingungen verstösst oder Verluste wegen vertragswidrigen Verhaltens gegenüber der Schuldnerin zu vertreten hat;
+- c. die Versicherungsnehmerin Verluste wegen nachträglich getroffenen Vereinbarungen mit der Schuldnerin, die ihre Rechte beschränken oder die Bezahlung der Schuld verhindern oder verzögern, zu vertreten hat.
 
-das Delkredererisiko, sofern die Versicherungsnehmerin gleichzeitig die
-Verlustrisiken nach den Buchstaben a–c bei der SERV versichert;
+###### Art. 19 Versicherungsfall
 
-e.
+<sup>1</sup> Im Versicherungsfall gehen die Not leidende Forderung samt Nebenrechten und das Eigentum an nicht ausgeliefertem Exportgut im Ausmass ihrer Zahlung an die SERV über.
 
-Risiken aus Garantien (Bonds);
+<sup>2</sup> Nach Eintreten des Versicherungsfalls ist die Versicherungsnehmerin verpflichtet, die SERV bei der Eintreibung der Forderung zu unterstützen und nicht ausgeliefertes Exportgut bestmöglich zu verwerten. Sie ist verpflichtet, Zahlungseingänge oder Erlöse anteilsmässig und unaufgefordert der SERV abzuliefern.
 
-f.
+###### Art. 20 Rückerstattungspflicht
 
-Fremdwährungsrisiken in Versicherungsfällen im Zusammenhang mit Risiken nach den Buchstaben a–e (Fremdwährungseventualrisiko).
+<sup>1</sup> Ergibt sich nachträglich, dass die Voraussetzungen für die Ausrichtung der Leistung der SERV nicht vorlagen, so hat die Versicherungsnehmerin den erhaltenen Betrag mit Verzugszins nach Artikel 104 des Obligationenrechts[^9] zurückzuerstatten.
 
-2 Versicherbar sind die Risiken nach Absatz 1 sowohl für den Fall, dass sie sich vor
+<sup>2</sup> Die Versicherungsnehmerin ist auch dann rückerstattungspflichtig, wenn der Betrag einer Drittperson ausbezahlt wurde.
 
-der Lieferung verwirklichen, als auch für den Fall, dass sie sich nach der Lieferung
-verwirklichen.
-Art. 13
+###### Art. 21 Abtretung der Versicherung
 
-Voraussetzungen für den Abschluss einer Versicherung
+Die Versicherungsnehmerin kann die Versicherung mit Zustimmung der SERV zusammen mit ihrer Forderung an einen Dritten abtreten.
 
-1 Eine Versicherung kann abgeschlossen werden, wenn:
+###### Art. 21a[^10] Fabrikationskreditversicherung
 
-a.
+<sup>1</sup> Gewährt ein Finanzinstitut einer Exporteurin einen Kredit zur Finanzierung der Erbringung ihrer im Rahmen des Exportgeschäfts geschuldeten Leistungen, so kann die SERV gegenüber dem Finanzinstitut die Zahlungsverpflichtungen der Exporteurin versichern, sofern das betreffende Exportgeschäft von der SERV versichert ist.
 
-die Exporteurin in der Schweiz niedergelassen und im Handelsregister eingetragen ist;
+<sup>2</sup> Hat die SERV dem Finanzinstitut eine Entschädigung geleistet, so hat ihr die Exporteurin diese in vollem Umfang zuzüglich Zinsen und Kosten zu erstatten.
 
-3
+<sup>3</sup> Im Übrigen sind die Bestimmungen über den Abschluss und die Abwicklung des Versicherungsgeschäfts anwendbar.
 
-946.10
+###### Art. 21b[^11] Garantie
 
-Aussenhandel
+<sup>1</sup> Stellt ein Finanzinstitut eine Sicherungsgarantie im Zusammenhang mit einem von der SERV versicherten Exportgeschäft aus, so kann die SERV dem Finanzinstitut zusichern, dass sie den infolge Beanspruchung dieser Sicherungsgarantie ausbezahlten Betrag auf erstes Anfordern hin bis zum vollen Umfang vergütet, wenn es von der Exporteurin keine Deckung erhält (Bondgarantie).
 
-b.
+<sup>2</sup> Wird für die Finanzierung von Verpflichtungen der Bestellerin aus einem von der SERV versicherten Exportgeschäft ein Kredit aufgenommen und refinanziert ein Dritter den Kredit gegenüber der Kreditgeberin, so kann die SERV dem Dritten zusichern, dass sie den ausstehenden Betrag auf erstes Anfordern hin in vollem Umfang vergütet, wenn die Kreditgeberin oder die Schuldnerin fällige Zahlungen nicht leistet (Refinanzierungsgarantie).
 
-das Exportgeschäft Lieferungen und Dienstleistungen betrifft, die schweizerischen Ursprungs sind oder einen angemessenen schweizerischen Wertschöpfungsanteil enthalten;
+<sup>3</sup> Hat die SERV eine Vergütung geleistet, so hat die Versicherungsnehmerin diese der SERV in vollem Umfang zuzüglich Zinsen und Kosten zu erstatten.
 
-c.
+<sup>4</sup> Im Übrigen sind die Bestimmungen über den Abschluss und die Abwicklung des Versicherungsgeschäfts sinngemäss anwendbar.
 
-die Bestellerin Sitz oder Wohnsitz im Ausland hat; und
+# 3. Abschnitt: Organisation und Personal
 
-d.
+###### Art. 22 Organe
 
-das zu versichernde Exportgeschäft mit den Grundsätzen der Geschäftspolitik nach Artikel 6 vereinbar ist.
+<sup>1</sup>
 
-2 Eine Versicherung ist ausgeschlossen, wenn:
+Die Organe der SERV sind:
 
-a.
+- a. der Verwaltungsrat;
+- b. die Direktorin oder der Direktor;
+- c. die Revisionsstelle.
 
-die Risikolage die Gewährung der Versicherung verbietet;
+<sup>2</sup> Der Verwaltungsrat und die Revisionsstelle werden vom Bundesrat gewählt. Die Mitglieder des Verwaltungsrates werden für vier Jahre gewählt.
 
-b.
+<sup>3</sup> Der Bundesrat kann die von ihm gewählten Organe aus wichtigen Gründen abberufen.
 
-mit dem zu versichernden Exportgeschäft gegen schweizerische oder ausländische Vorschriften verstossen würde; oder
+###### Art. 23 Verantwortlichkeiten
 
-c.
+<sup>1</sup> Für die Verantwortlichkeiten der Mitglieder der Organe der SERV gelten sinngemäss die Bestimmungen des Aktienrechts über die Verantwortlichkeiten (Art. 752–760 des Obligationenrechts[^12]). Das Verantwortlichkeitsgesetz vom 14. März 1958[^13] findet keine Anwendung.
 
-das zu versichernde Exportgeschäft gegen die völkerrechtlichen Verpflichtungen der Schweiz verstösst.
+<sup>2</sup> Streitigkeiten aus der Verantwortlichkeit der Mitglieder der Organe werden durch die Zivilgerichte beurteilt. Der Bund hat in einem solchen Verfahren die Stellung eines Aktionärs und eines Gesellschaftsgläubigers.
 
-Art. 14
+###### Art. 24 Verwaltungsrat
 
-Prämie
+<sup>1</sup> Der Verwaltungsrat setzt sich aus 7–9 Mitgliedern zusammen. Die Sozialpartner sind angemessen zu berücksichtigen.
 
-1 Die SERV verlangt von der Versicherungsnehmerin eine Prämie.
-2 Die Prämie bemisst sich insbesondere nach den jeweiligen Risiken, der Höhe und
+<sup>2</sup> Der Bundesrat bestimmt die Präsidentin oder den Präsidenten.
 
-der Dauer der Versicherung.
-Art. 15
+<sup>3</sup>
 
-Abschluss der Versicherung
+Der Verwaltungsrat:
 
-1 Der Abschluss der Versicherung erfolgt in der Form des öffentlich-rechtlichen
+- a. wählt die Direktorin oder den Direktor;
+- b. erlässt die Geschäftsordnung;
+- c. genehmigt die Geschäftsplanung und das Budget;
+- d. sorgt für die Umsetzung der strategischen Ziele des Bundesrats;
+- e. erstellt die Jahresrechnung und den Geschäftsbericht und veröffentlicht diese nach Genehmigung durch den Bundesrat;
+- f. entscheidet unter Vorbehalt der Kompetenzen des Bundesrates nach Artikel 34 über den Abschluss von Versicherungen;
+- g. erlässt den Prämientarif unter Vorbehalt der Genehmigung durch den Bundesrat;
+- h. erlässt das Personalreglement unter Vorbehalt der Genehmigung durch den Bundesrat;
+- i. legt die Risikopolitik fest;
+- j. erfüllt weitere Aufgaben nach Massgabe der Geschäftsordnung.
 
-Vertrags.
-2 Es besteht kein Rechtsanspruch auf Abschluss des Vertrags.
-3 Lehnt die SERV den Abschluss eines Versicherungsvertrags ab, so erlässt sie eine
+<sup>4</sup> Der Verwaltungsrat kann die Kompetenz zum Abschluss von Versicherungen im Rahmen der jeweils gültigen Risikopolitik an die Direktorin oder den Direktor übertragen.
 
-anfechtbare Verfügung.
-Art. 16
+<sup>5</sup> Für das Honorar der Mitglieder des Verwaltungsrates und die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6*a* Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000[^14] sinngemäss.
 
-Informations- und Sorgfaltspflicht
-
-1 Wer eine Versicherung abschliessen will oder abgeschlossen hat, muss die zur
-
-Beurteilung des Exportgeschäfts sowie zur Abwicklung des Versicherungsgeschäfts
-nötigen Angaben liefern und sie überprüfen lassen.
-2 Er muss alle durch die Umstände notwendigen Massnahmen treffen, um einen
-
-Verlust zu vermeiden.
-Art. 17
-
-Versicherungsleistungen
-
-1 Wird eine Not leidende Forderung oder ein Schaden angemeldet, so leistet die
-
-SERV den im Versicherungsvertrag festgelegten Anteil am nachgewiesenen Verlust
-oder Zahlungsrückstand.
-2 Die Versicherungsdeckung beträgt höchstens 95 Prozent des versicherten Betrags.
-
-Der Bundesrat legt die Maximalsätze der Versicherungsdeckung nach Risiken und
-Schuldnerinnen fest.
-
-4
-
-Exportrisikoversicherungsgesetz
-
-Art. 18
-
-946.10
-
-Leistungsausschluss
-
-Versicherungsleistungen sind ausgeschlossen, werden eingestellt oder herabgesetzt,
-wenn:
-a.
-
-eine Versicherung auf der Grundlage falscher Angaben zustande gekommen
-ist;
-
-b.
-
-die Versicherungsnehmerin gegen den Versicherungsvertrag verstösst oder
-Verluste wegen vertragswidrigen Verhaltens gegenüber der Schuldnerin zu
-vertreten hat;
-
-c.
-
-die Versicherungsnehmerin Verluste wegen nachträglich getroffenen Vereinbarungen mit der Schuldnerin, die ihre Rechte beschränken oder die Bezahlung der Schuld verhindern oder verzögern, zu vertreten hat.
-
-Art. 19
-
-Versicherungsfall
-
-1 Im Versicherungsfall gehen die Not leidende Forderung samt Nebenrechten und
-
-das Eigentum an nicht ausgeliefertem Exportgut im Ausmass ihrer Zahlung an die
-SERV über.
-2 Nach Eintreten des Versicherungsfalls ist die Versicherungsnehmerin verpflichtet,
-
-die SERV bei der Eintreibung der Forderung zu unterstützen und nicht ausgeliefertes
-Exportgut bestmöglich zu verwerten. Sie ist verpflichtet, Zahlungseingänge oder
-Erlöse anteilsmässig und unaufgefordert der SERV abzuliefern.
-Art. 20
-
-Rückerstattungspflicht
-
-1 Ergibt sich nachträglich, dass die Voraussetzungen für die Ausrichtung der Leis-
-
-tung der SERV nicht vorlagen, so hat die Versicherungsnehmerin den erhaltenen
-Betrag mit Verzugszins nach Artikel 104 des Obligationenrechts3 zurückzuerstatten.
-2 Die
-
-Versicherungsnehmerin ist auch dann rückerstattungspflichtig, wenn der
-Betrag einer Drittperson ausbezahlt wurde.
-Art. 21
-
-Abtretung der Versicherung
-
-Die Versicherungsnehmerin kann die Versicherung mit Zustimmung der SERV
-zusammen mit ihrer Forderung an einen Dritten abtreten.
-
-3. Abschnitt: Organisation und Personal
-Art. 22
-
-Organe
-
-1 Die Organe der SERV sind:
-
-3
-
-a.
-
-der Verwaltungsrat;
-
-b.
-
-die Direktorin oder der Direktor;
-
-c.
-
-die Revisionsstelle.
-SR 220
-
-5
-
-946.10
-
-Aussenhandel
-
-2 Der Verwaltungsrat und die Revisionsstelle werden vom Bundesrat gewählt. Die
-
-Mitglieder des Verwaltungsrates werden für vier Jahre gewählt.
-3 Der Bundesrat kann die von ihm gewählten Organe aus wichtigen Gründen abberu-
-
-fen.
-Art. 23
-
-Verantwortlichkeiten
-
-1 Für die Verantwortlichkeiten der Mitglieder der Organe der SERV gelten sinngemäss
-
-die Bestimmungen des Aktienrechts über die Verantwortlichkeiten (Art. 752–760 des
-Obligationenrechts4). Das Verantwortlichkeitsgesetz vom 14. März 19585 findet keine
-Anwendung.
-2 Streitigkeiten aus der Verantwortlichkeit der Mitglieder der Organe werden durch
-
-die Zivilgerichte beurteilt. Der Bund hat in einem solchen Verfahren die Stellung
-eines Aktionärs und eines Gesellschaftsgläubigers.
-Art. 24
-
-Verwaltungsrat
-
-1 Der Verwaltungsrat setzt sich aus 7–9 Mitgliedern zusammen. Die Sozialpartner
-
-sind angemessen zu berücksichtigen.
-2 Der Bundesrat bestimmt die Präsidentin oder den Präsidenten.
-3 Der Verwaltungsrat:
-
-a.
-
-wählt die Direktorin oder den Direktor;
-
-b.
-
-erlässt die Geschäftsordnung;
-
-c.
-
-genehmigt die Geschäftsplanung und das Budget;
-
-d.
-
-sorgt für die Umsetzung der strategischen Ziele des Bundesrats;
-
-e.
-
-erstellt die Jahresrechnung und den Geschäftsbericht und veröffentlicht diese
-nach Genehmigung durch den Bundesrat;
-
-f.
-
-entscheidet unter Vorbehalt der Kompetenzen des Bundesrates nach Artikel 34 über den Abschluss von Versicherungen;
-
-g.
-
-erlässt den Prämientarif unter Vorbehalt der Genehmigung durch den Bundesrat;
-
-h.
-
-erlässt das Personalreglement unter Vorbehalt der Genehmigung durch den
-Bundesrat;
-
-i.
-
-legt die Risikopolitik fest;
-
-j.
-
-erfüllt weitere Aufgaben nach Massgabe der Geschäftsordnung.
-
-4 Der Verwaltungsrat kann die Kompetenz zum Abschluss von Versicherungen im
-
-Rahmen der jeweils gültigen Risikopolitik an die Direktorin oder den Direktor
-übertragen.
-
-4
-5
-
-6
-
-SR 220
-SR 170.32
-
-Exportrisikoversicherungsgesetz
-
-946.10
-
-5 Für das Honorar der Mitglieder des Verwaltungsrates und die weiteren mit diesen
-
-Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 20006 sinngemäss.
-Art. 25
-
-Direktorin oder Direktor
+###### Art. 25 Direktorin oder Direktor
 
 Die Direktorin oder der Direktor:
-a.
 
-ist für die Geschäftsführung verantwortlich, soweit nicht der Verwaltungsrat
-zuständig ist;
+- a. ist für die Geschäftsführung verantwortlich, soweit nicht der Verwaltungsrat zuständig ist;
+- b. organisiert und leitet die SERV;
+- c. stellt das Personal der SERV an;
+- d. vertritt die SERV nach aussen und in den Organisationen nach Artikel 7 Absatz 2.
 
-b.
+###### Art. 26 Revisionsstelle
 
-organisiert und leitet die SERV;
+<sup>1</sup>
 
-c.
+Die Revisionsstelle prüft:
 
-stellt das Personal der SERV an;
+- a. die Rechnungsführung und die Jahresrechnung;
+- b. die vom Verwaltungsrat vorgelegte Darstellung der Eigenwirtschaftlichkeit.
 
-d.
+<sup>2</sup> Sie erstattet dem Verwaltungsrat und dem Bundesrat über das Ergebnis der Prüfung Bericht.
 
-vertritt die SERV nach aussen und in den Organisationen nach Artikel 7 Absatz 2.
+###### Art. 27 Personal
 
-Art. 26
+<sup>1</sup> Das Personal der SERV wird nach Obligationenrecht[^15] angestellt.
 
-Revisionsstelle
+<sup>2</sup> Die SERV berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 des Bundespersonalgesetzes vom 24. März 2000[^16].
 
-1 Die Revisionsstelle prüft:
+<sup>3</sup> Für den Lohn der Direktorin oder des Direktors sowie der Angehörigen des geschäftsleitenden Kaders und des weiteren Personals, das in vergleichbarer Weise entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6*a* Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000 sinngemäss.
 
-a.
+###### Art. 27a[^17] Anzeigepflichten, Anzeigerechte und Schutz
 
-die Rechnungsführung und die Jahresrechnung;
+<sup>1</sup> Die Mitglieder der Organe und das Personal der SERV sind verpflichtet, alle von Amtes wegen zu verfolgenden Verbrechen oder Vergehen, die sie bei ihrer amtlichen Tätigkeit feststellen oder die ihnen gemeldet werden, den Strafverfolgungsbehörden, ihren Vorgesetzten, dem Verwaltungsrat oder der Eidgenössischen Finanzkontrolle anzuzeigen.
 
-b.
+<sup>2</sup> Vorbehalten bleiben Anzeigepflichten aus anderen Bundesgesetzen.
 
-die vom Verwaltungsrat vorgelegte Darstellung der Eigenwirtschaftlichkeit.
+<sup>3</sup> Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168 und 169 der Strafprozessordnung[^18] zur Aussage- oder Zeugnisverweigerung berechtigt sind.
 
-2 Sie erstattet dem Verwaltungsrat und dem Bundesrat über das Ergebnis der Prü-
+<sup>4</sup> Die Mitglieder der Organe und das Personal der SERV sind berechtigt, andere Unregelmässigkeiten, die sie bei ihrer amtlichen Tätigkeit feststellen oder die ihnen gemeldet werden, ihren Vorgesetzten, dem Verwaltungsrat oder der Eidgenössischen Finanzkontrolle zu melden. Wer diese Meldung erhält, klärt den Sachverhalt ab und trifft die notwendigen Massnahmen.
 
-fung Bericht.
-Art. 27
+<sup>5</sup> Wer in guten Treuen eine Anzeige oder Meldung erstattet oder wer als Zeuge oder Zeugin aussagt, darf deswegen nicht in seiner beruflichen Stellung benachteiligt werden.
 
-Personal
+# 4. Abschnitt: Finanzen
 
-1 Das Personal der SERV wird nach Obligationenrecht7 angestellt.
-2 Die SERV berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 des Bundes-
+###### Art. 28 Tresorerie
 
-personalgesetzes vom 24. März 20008.
-3 Für den Lohn der Direktorin oder des Direktors sowie der Angehörigen des ge-
+<sup>1</sup> Der Bund gewährt der SERV zur Sicherstellung ihrer Zahlungsbereitschaft im Rahmen ihrer Aufgabenerfüllung nach den Artikeln 4 und 11 Darlehen zu Marktzinsen.
 
-schäftsleitenden Kaders und des weiteren Personals, das in vergleichbarer Weise
-entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März
-2000 sinngemäss.
+<sup>2</sup> Die SERV legt überschüssige Gelder beim Bund zu Marktzinsen an.
 
-6
-7
-8
+<sup>3</sup> Die Einzelheiten werden in einer Vereinbarung zwischen der SERV und der Eidgenössischen Finanzverwaltung geregelt.
 
-SR 172.220.1
-SR 220
-SR 172.220.1
+###### Art. 29 Rechnungslegung
 
-7
+<sup>1</sup> Die Rechnungslegung der SERV stellt ihre Vermögens-, Finanz- und Ertragslage mit Spartenrechnung dar.
 
-946.10
+<sup>2</sup> Für Versicherungsgeschäfte, welche das Delkredererisiko der privaten Schuldnerinnen abdecken, wird das Ergebnis separat ausgewiesen.
 
-Aussenhandel
+<sup>3</sup> Sie folgt den allgemeinen Grundsätzen der Wesentlichkeit, der Verständlichkeit, der Stetigkeit und der Bruttodarstellung und orientiert sich an allgemein anerkannten Standards.
 
-4. Abschnitt: Finanzen
-Art. 28
+<sup>4</sup> Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Bewertungsregeln sind offen zu legen.
 
-Tresorerie
+<sup>5</sup> Der Bundesrat kann für die SERV Vorschriften zur Rechnungslegung erlassen.
 
-1 Der Bund gewährt der SERV zur Sicherstellung ihrer Zahlungsbereitschaft im
+###### Art. 30 Steuern
 
-Rahmen ihrer Aufgabenerfüllung nach den Artikeln 4 und 11 Darlehen zu Marktzinsen.
-2 Die SERV legt überschüssige Gelder beim Bund zu Marktzinsen an.
-3 Die Einzelheiten werden in einer Vereinbarung zwischen der SERV und der Eid-
+Die SERV ist von der Besteuerung durch Bund, Kantone und Gemeinden befreit. Vorbehalten bleiben folgende Bundessteuern:
 
-genössischen Finanzverwaltung geregelt.
-Art. 29
+- a. die Mehrwertsteuer;
+- b. die Verrechnungssteuer.
 
-Rechnungslegung
+###### Art. 31 Umschuldungen und Restrukturierungen
 
-1 Die Rechnungslegung der SERV stellt ihre Vermögens-, Finanz- und Ertragslage
+<sup>1</sup> Versicherte Forderungen können einschliesslich des nicht versicherten Anteils als Gesamtforderung in Umschuldungen mit staatlichen und in Restrukturierungen mit privaten Schuldnerinnen einbezogen werden.
 
-mit Spartenrechnung dar.
-2 Für Versicherungsgeschäfte, welche das Delkredererisiko der privaten Schuldne-
+<sup>2</sup> Der Anspruch auf Versicherungsleistungen geht dadurch nicht verloren.
 
-rinnen abdecken, wird das Ergebnis separat ausgewiesen.
-3 Sie folgt den allgemeinen Grundsätzen der Wesentlichkeit, der Verständlichkeit,
+<sup>3</sup> Nach einer Umschuldung oder einer Restrukturierung kann die SERV den nicht versicherten Anteil der Versicherungsnehmerinnen gegen Entschädigung übernehmen.
 
-der Stetigkeit und der Bruttodarstellung und orientiert sich an allgemein anerkannten
-Standards.
-4 Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Be-
+<sup>4</sup> Verfolgt der Bund im Rahmen von Umschuldungen und Restrukturierungen Zielsetzungen und Aufgaben, die nicht auf dieses Gesetz abgestützt sind, so sind die dadurch verursachten Kosten der SERV abzugelten.
 
-wertungsregeln sind offen zu legen.
-5 Der Bundesrat kann für die SERV Vorschriften zur Rechnungslegung erlassen.
+<sup>5</sup> Der Bundesrat regelt die Einzelheiten.
 
-Art. 30
+# 5. Abschnitt: Wahrung der Bundesinteressen
 
-Steuern
+###### Art. 32 Aufsicht
 
-Die SERV ist von der Besteuerung durch Bund, Kantone und Gemeinden befreit.
-Vorbehalten bleiben folgende Bundessteuern:
-a.
+<sup>1</sup> Die SERV untersteht der Aufsicht des Bundesrates.
 
-die Mehrwertsteuer;
+<sup>2</sup> Die gesetzlichen Befugnisse der Eidgenössischen Finanzkontrolle sowie die Oberaufsicht des Parlaments bleiben vorbehalten.
 
-b.
+###### Art. 33 Strategische Ziele und Verpflichtungsrahmen
 
-die Verrechnungssteuer.
+<sup>1</sup> Der Bundesrat legt für jeweils vier Jahre die strategischen Ziele der SERV fest und überprüft sie periodisch.
 
-Art. 31
+<sup>2</sup> Er legt den maximalen Umfang der Versicherungsverpflichtungen fest.
 
-Umschuldungen und Restrukturierungen
+###### Art. 34 Versicherungen von besonderer Tragweite
 
-1 Versicherte Forderungen können einschliesslich des nicht versicherten Anteils als
+Der Bundesrat kann der SERV auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)[^19] Anweisungen über die Versicherung eines Exportgeschäfts von besonderer Tragweite erteilen.
 
-Gesamtforderung in Umschuldungen mit staatlichen und in Restrukturierungen mit
-privaten Schuldnerinnen einbezogen werden.
-2 Der Anspruch auf Versicherungsleistungen geht dadurch nicht verloren.
-3 Nach einer Umschuldung oder einer Restrukturierung kann die SERV den nicht ver-
+###### Art. 35 Evaluation
 
-sicherten Anteil der Versicherungsnehmerinnen gegen Entschädigung übernehmen.
-4 Verfolgt der Bund im Rahmen von Umschuldungen und Restrukturierungen Ziel-
+Die SERV und das WBF sorgen dafür, dass die Erreichung der in diesem Gesetz formulierten Ziele und die Einhaltung der Grundsätze der Geschäftspolitik nach Artikel 6 periodisch evaluiert werden.
 
-setzungen und Aufgaben, die nicht auf dieses Gesetz abgestützt sind, so sind die
-dadurch verursachten Kosten der SERV abzugelten.
-5 Der Bundesrat regelt die Einzelheiten.
+# 6. Abschnitt: Strafbestimmungen
 
-8
+###### Art. 36
 
-Exportrisikoversicherungsgesetz
+<sup>1</sup>
 
-946.10
+Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich:[^20]
 
-5. Abschnitt: Wahrung der Bundesinteressen
-Art. 32
+- a. durch unrichtige oder unvollständige Angaben für sich oder eine andere Person den Abschluss einer Versicherung oder die Leistungen einer solchen erwirkt;
+- b. sich durch unrichtige oder unvollständige Angaben der Ablieferungs- oder Rückerstattungspflicht nach den Artikeln 19 Absatz 2 zweiter Satz und 20 entzieht;
+- c. seinen Pflichten zur Vermeidung von Verlusten nach Artikel 16 Absatz 2 nicht nachkommt;
+- d. seinen Pflichten zur Unterstützung der SERV bei der Eintreibung oder zur Verwertung von nicht ausgeliefertem Exportgut nach Artikel 19 Absatz 2 erster Satz nicht nachkommt.
 
-Aufsicht
+<sup>2</sup> Strafbar ist auch die im Ausland begangene Tat.
 
-1 Die SERV untersteht der Aufsicht des Bundesrates.
-2 Die gesetzlichen Befugnisse der Eidgenössischen Finanzkontrolle sowie die Ober-
+<sup>3</sup> Die Strafverfolgung auf Grund der besonderen Bestimmungen des Strafgesetzbuches[^21] bleibt in allen Fällen vorbehalten.
 
-aufsicht des Parlaments bleiben vorbehalten.
-Art. 33
+<sup>4</sup> Die Strafverfolgung obliegt den Kantonen. Sämtliche Urteile und Einstellungsbeschlüsse sind vollständig und unverzüglich der Bundesanwaltschaft mitzuteilen.
 
-Strategische Ziele und Verpflichtungsrahmen
+# 7. Abschnitt: Schlussbestimmungen
 
-1 Der Bundesrat legt für jeweils vier Jahre die strategischen Ziele der SERV fest und
+###### Art. 37 Aufhebung und Änderung bisherigen Rechts
 
-überprüft sie periodisch.
-2 Er legt den maximalen Umfang der Versicherungsverpflichtungen fest.
+<sup>1</sup> Das Bundesgesetz vom 26. September 1958[^22] über die Exportrisikogarantie wird aufgehoben.
 
-Art. 34
+<sup>2</sup> …[^23]
 
-Versicherungen von besonderer Tragweite
+###### Art. 38 Übergangsbestimmungen
 
-Der Bundesrat kann der SERV auf Antrag des Eidgenössischen Departements für
-Wirtschaft, Bildung und Forschung (WBF)9 Anweisungen über die Versicherung
-eines Exportgeschäfts von besonderer Tragweite erteilen.
-Art. 35
+<sup>1</sup> Garantien, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, werden weiterhin auf Grund des Bundesgesetzes vom 26. September 1958[^24] über die Exportrisikogarantie behandelt.
 
-Evaluation
+<sup>2</sup> Absatz 1 gilt auch für Zusicherungen von Garantien, sofern bei der Zusicherung kein Vorbehalt neuen Rechts aufgenommen wurde.
 
-Die SERV und das WBF sorgen dafür, dass die Erreichung der in diesem Gesetz
-formulierten Ziele und die Einhaltung der Grundsätze der Geschäftspolitik nach
-Artikel 6 periodisch evaluiert werden.
+###### Art. 39 Errichtung der SERV
 
-6. Abschnitt: Strafbestimmungen
-Art. 36
-1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätz-
+<sup>1</sup> Die SERV erlangt eigene Rechtspersönlichkeit mit dem Inkrafttreten dieses Gesetzes. Sie tritt an die Stelle des Fonds für die Exportrisikogarantie.
 
-lich:10
+<sup>2</sup> Sie übernimmt die Aktiven und Passiven des Fonds sowie die Rechte und Pflichten der heutigen Exportrisikogarantie (ERG) nach dem Bundesgesetz vom 26. September 1958[^25] über die Exportrisikogarantie.
 
-9
+<sup>3</sup>
 
-10
+Der Bundesrat trifft folgende Vorkehren:
 
-a.
+- a. Er bestimmt den Zeitpunkt der Übertragung der Aktiven und Passiven sowie der Rechte und Pflichten. Die Übertragung und notwendige Einträge erfolgen steuer- und gebührenfrei.
+- b. Er genehmigt das Inventar der zu übernehmenden Passiven, Aktiven, Rechte und Pflichten und allfällige damit verbundene obligatorische Verpflichtungen, Bedingungen und Auflagen.
+- c. Er genehmigt die Eröffnungsbilanz der SERV.
+- d. Er trifft alle weiteren für den Übergang nötigen Vorkehren.
 
-durch unrichtige oder unvollständige Angaben für sich oder eine andere Person den Abschluss einer Versicherung oder die Leistungen einer solchen erwirkt;
+###### Art. 40 Übergang der Arbeitsverhältnisse
 
-b.
+Die Arbeitsverhältnisse der Angestellten der bisherigen Geschäftsstelle der ERG gehen auf den Zeitpunkt des Inkrafttretens dieses Gesetzes auf die SERV über. Vorbehalten bleiben die Ernennung der Direktorin oder des Direktors nach Artikel 24 Absatz 3 Buchstabe a dieses Gesetzes und Artikel 333 des Obligationenrechts[^26].
 
-sich durch unrichtige oder unvollständige Angaben der Ablieferungs- oder
-Rückerstattungspflicht nach den Artikeln 19 Absatz 2 zweiter Satz und 20
-entzieht;
+###### Art. 41[^27]
 
-Ausdruck gemäss Ziff. I 35 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+###### Art. 42 Referendum und Inkrafttreten
 
-9
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-946.10
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Aussenhandel
+Datum des Inkrafttretens:[^28] 1. Januar 2007<br>Art. 3 und 22−27: 1. Juni 2006
 
-c.
-
-seinen Pflichten zur Vermeidung von Verlusten nach Artikel 16 Absatz 2
-nicht nachkommt;
-
-d.
-
-seinen Pflichten zur Unterstützung der SERV bei der Eintreibung oder zur
-Verwertung von nicht ausgeliefertem Exportgut nach Artikel 19 Absatz 2
-erster Satz nicht nachkommt.
-
-2 Strafbar ist auch die im Ausland begangene Tat.
-3 Die Strafverfolgung auf Grund der besonderen Bestimmungen des Strafgesetz-
-
-buches11 bleibt in allen Fällen vorbehalten.
-4 Die Strafverfolgung obliegt den Kantonen. Sämtliche Urteile und Einstellungs-
-
-beschlüsse sind vollständig und unverzüglich der Bundesanwaltschaft mitzuteilen.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 37
-
-Aufhebung und Änderung bisherigen Rechts
-
-1 Das Bundesgesetz vom 26. September 195812 über die Exportrisikogarantie wird
-
-aufgehoben.
-2 …13
-
-Art. 38
-
-Übergangsbestimmungen
-
-1 Garantien, die vor dem Inkrafttreten dieses Gesetzes erteilt wurden, werden wei-
-
-terhin auf Grund des Bundesgesetzes vom 26. September 195814 über die Exportrisikogarantie behandelt.
-2 Absatz 1 gilt auch für Zusicherungen von Garantien, sofern bei der Zusicherung
-
-kein Vorbehalt neuen Rechts aufgenommen wurde.
-Art. 39
-
-Errichtung der SERV
-
-1 Die SERV erlangt eigene Rechtspersönlichkeit mit dem Inkrafttreten dieses Geset-
-
-zes. Sie tritt an die Stelle des Fonds für die Exportrisikogarantie.
-2 Sie übernimmt die Aktiven und Passiven des Fonds sowie die Rechte und Pflichten
-
-der heutigen Exportrisikogarantie (ERG) nach dem Bundesgesetz vom 26. September 195815 über die Exportrisikogarantie.
-3 Der Bundesrat trifft folgende Vorkehren:
-
-a.
-
-11
-12
-13
-14
-15
-
-10
-
-Er bestimmt den Zeitpunkt der Übertragung der Aktiven und Passiven sowie
-der Rechte und Pflichten. Die Übertragung und notwendige Einträge erfolgen steuer- und gebührenfrei.
-SR 311.0
-[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
-Die Änderung kann unter AS 2006 1801 konsultiert werden.
-[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
-[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
-
-Exportrisikoversicherungsgesetz
-
-946.10
-
-b.
-
-Er genehmigt das Inventar der zu übernehmenden Passiven, Aktiven, Rechte
-und Pflichten und allfällige damit verbundene obligatorische Verpflichtungen, Bedingungen und Auflagen.
-
-c.
-
-Er genehmigt die Eröffnungsbilanz der SERV.
-
-d.
-
-Er trifft alle weiteren für den Übergang nötigen Vorkehren.
-
-Art. 40
-
-Übergang der Arbeitsverhältnisse
-
-Die Arbeitsverhältnisse der Angestellten der bisherigen Geschäftsstelle der ERG
-gehen auf den Zeitpunkt des Inkrafttretens dieses Gesetzes auf die SERV über.
-Vorbehalten bleiben die Ernennung der Direktorin oder des Direktors nach Artikel 24 Absatz 3 Buchstabe a dieses Gesetzes und Artikel 333 des Obligationenrechts16.
-Art. 41
-
-Übergangsbestimmung zum Rechtsschutz
-
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200517 wird der
-Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt:
-Die Rekurskommission EVD beurteilt:
-1. als Schiedskommission Streitigkeiten aus Versicherungsverträgen;
-2. Beschwerden gegen Verfügungen über die Verweigerung eines Versicherungsvertrages.
-Art. 42
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens:18 1. Januar 2007
-Art. 3 und 2227: 1. Juni 2006
-
-16
-17
-18
-
-SR 220
-SR 173.32
-BRB vom 12. April 2006
-
-11
-
-946.10
-
-12
-
-Aussenhandel
+[^1]: SR 101
+[^2]: BBl 2004 5795
+[^3]: Fassung gemäss Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^4]: Eingefügt durch Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^5]: Fassung gemäss Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^6]: Fassung gemäss Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^7]: Fassung gemäss Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^8]: Fassung gemäss Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^9]: SR 220
+[^10]: Eingefügt durch Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^11]: Eingefügt durch Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^12]: SR 220
+[^13]: SR 170.32
+[^14]: SR 172.220.1
+[^15]: SR 220
+[^16]: SR 172.220.1
+[^17]: Eingefügt durch Ziff. I des BG vom 12. Dezember 2014, in Kraft seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^18]: SR 312.0
+[^19]: Ausdruck gemäss Ziff. I 35 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Januar 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^20]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR311.0) in der Fassung des BG vom 13. Dezember 2002, in Kraft seit 1. Januar 2007 (AS 2006 3459; BBl 1999 1979).
+[^21]: SR 311.0
+[^22]: [AS 1959 391, 1973 1024,1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
+[^23]: Die Änderung kann unter AS 2006 1801 konsultiert werden.
+[^24]: [AS 1959 391, 1973 1024,1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
+[^25]: [AS 1959 391, 1973 1024,1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444]
+[^26]: SR 220
+[^27]: Aufgehoben durch Ziff. I der V der BVers vom 12. Dezember 2014, mit Wirkung seit 1. Januar 2016 (AS 2015 2217; BBl 2014 4057).
+[^28]: BRB vom 12. April 2006

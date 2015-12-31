@@ -5,850 +5,453 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/284"
 title: "Loi fédérale du 16 décembre 2005 sur l'Assurance suisse contre les risques à l'exportation (LASRE)"
 short: "LASRE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-284-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/284/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-284-20160101-fr-xml-9.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’Assurance suisse contre les risques
-à l’exportation
-
 946.10
+
+Loi fédérale *<br>*sur l’Assurance suisse contre les risques <br>à l’exportation[^1]*
 
 (LASRE)
-du 16 décembre 2005 (Etat le 1er janvier 2013)
+
+du 16 décembre 2005 (État le 1<sup>er</sup> janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 100, al. 1, et 101, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 24 septembre 20042,
+
+vu les art. 100, al. 1, et 101, al. 1, de la Constitution[^2],<br>vu le message du Conseil fédéral du 24 septembre 2004[^3],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+La présente loi régit les tâches, les prestations et l’organisation de l’Assurance suisse contre les risques à l’exportation (ASRE).
 
-Objet
-
-La présente loi régit les tâches, les prestations et l’organisation de l’Assurance suisse
-contre les risques à l’exportation (ASRE).
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Dans la présente loi, les termes ci-après sont définis comme suit:
-a.
 
-preneur d’assurance: exportateur, ou tiers habilité par lui, qui contracte
-l’assurance;
+- a.[^4] *preneur d’assurance:* exportateur, ou tiers habilité par lui, qui conclut l’assurance;
+- b. *auteur de la commande:* personne qui passe la commande et conclut un contrat à cet effet;
+- c. *garant:* personne qui assure, par une garantie, la créance que détient le preneur d’assurance envers l’auteur de la commande;
+- d. *débiteur:* auteur de la commande, garant ou toute autre personne envers laquelle le preneur d’assurance détient des créances en bonne et due forme;
+- e. *débiteur public:* Etat étranger ou autre institution de droit public ne pouvant notamment pas être mise en faillite, envers laquelle le preneur d’assurance détient des créances en bonne et due forme;
+- f. *débiteur privé:* personne physique ou morale ne relevant pas de la let. e et envers laquelle le preneur d’assurance détient des créances en bonne et due forme.
 
-b.
+###### Art. 3 Forme juridique
 
-auteur de la commande: personne qui passe la commande et conclut un
-contrat à cet effet;
+<sup>1</sup> L’ASRE est un établissement de droit public doté de la personnalité juridique.
 
-c.
+<sup>2</sup> Elle est autonome dans son organisation et sa gestion et tient sa propre comptabilité.
 
-garant: personne qui assure, par une garantie, la créance que détient le preneur d’assurance envers l’auteur de la commande;
+###### Art. 4 Assurance contre les risques à l’exportation
 
-d.
+L’ASRE offre une assurance contre les risques à l’exportation dans les limites de la présente loi.
 
-débiteur: auteur de la commande, garant ou toute autre personne envers
-laquelle le preneur d’assurance détient des créances en bonne et due forme;
-
-e.
-
-débiteur public: Etat étranger ou autre institution de droit public ne pouvant
-notamment pas être mise en faillite, envers laquelle le preneur d’assurance
-détient des créances en bonne et due forme;
-
-f.
-
-débiteur privé: personne physique ou morale ne relevant pas de la let. e et
-envers laquelle le preneur d’assurance détient des créances en bonne et due
-forme.
-
-RO 2006 1801
-
-Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-1
-RS 101
-2
-FF 2004 5441
-
-1
-
-946.10
-
-Commerce extérieur
-
-Art. 3
-
-Forme juridique
-
-1 L’ASRE est un établissement de droit public doté de la personnalité juridique.
-2 Elle est autonome dans son organisation et sa gestion et tient sa propre comptabi-
-
-lité.
-Art. 4
-
-Assurance contre les risques à l’exportation
-
-L’ASRE offre une assurance contre les risques à l’exportation dans les limites de la
-présente loi.
-Art. 5
-
-Buts
+###### Art. 5 Buts
 
 La Confédération, par le biais de l’ASRE, entend:
-a.
 
-créer et maintenir des emplois en Suisse;
+- a. créer et maintenir des emplois en Suisse;
+- b. promouvoir la place économique suisse en facilitant la participation de l’économie d’exportation à la concurrence internationale.
 
-b.
+###### Art. 6 Principes
 
-promouvoir la place économique suisse en facilitant la participation de
-l’économie d’exportation à la concurrence internationale.
+<sup>1</sup>
 
-Art. 6
+L’ASRE:
 
-Principes
+- a. est une assurance compétente en matière de risques publics ou privés et travaille de manière à s’autofinancer;
+- b. gère séparément les risques des débiteurs publics et privés (présentation des comptes dans des rubriques distinctes); les risques peuvent temporairement faire l’objet d’une compensation entre les différentes rubriques;
+- c. perçoit, selon les cas, une prime proportionnée au risque;
+- d. offre ses assurances en complément de l’économie privée;
+- e. met à disposition un éventail de prestations compétitives sur le plan international.
 
-1 L’ASRE:
+<sup>2</sup> Elle respecte les principes de la politique étrangère de la Suisse.
 
-a.
+###### Art. 7 Conclusion d’accords de droit international public et représentation dans des organisations internationales
 
-est une assurance compétente en matière de risques publics ou privés et travaille de manière à s’autofinancer;
+<sup>1</sup> Le Conseil fédéral peut conclure, de sa propre autorité, des accords de rééchelonnement de dettes pour des créances détenues par l’ASRE.[^5]
 
-b.
+<sup>2</sup> Il peut autoriser l’ASRE à représenter la Confédération dans des organisations et des associations internationales pour les questions concernant l’assurance contre les risques à l’exportation.
 
-gère séparément les risques des débiteurs publics et privés (présentation des
-comptes dans des rubriques distinctes); les risques peuvent temporairement
-faire l’objet d’une compensation entre les différentes rubriques;
+###### Art. 8 Coopération et participation
 
-c.
+<sup>1</sup> L’ASRE peut, pour l’accomplissement de ses tâches, coopérer avec des organisations publiques ou privées, constituer des sociétés ou prendre une participation dans des sociétés.
 
-perçoit, selon les cas, une prime proportionnée au risque;
+<sup>2</sup> Elle peut conclure des contrats de réassurance avec des organismes publics ou privés d’assurance-crédit à l’exportation pour assurer des opérations d’exportation de marchandises d’origine suisse ou ayant une part de valeur ajoutée suisse. La couverture sous forme de réassurance peut être accordée en fonction des prestations de l’assurance primaire, à condition que l’opération soit conforme aux buts de la présente loi et aux principes de la politique commerciale de l’ASRE.[^6]
 
-d.
+###### Art. 9 Transfert de tâches à des tiers
 
-offre ses assurances en complément de l’économie privée;
+L’ASRE peut confier à des tiers des tâches relevant de la mise en œuvre de l’assurance.
 
-e.
+###### Art. 10 Autres tâches
 
-met à disposition un éventail de prestations compétitives sur le plan international.
+<sup>1</sup> Le Conseil fédéral peut charger l’ASRE d’autres tâches relevant de la politique économique extérieure.
 
-2 Elle respecte les principes de la politique étrangère de la Suisse.
+<sup>2</sup> Il la dédommage pour ces prestations.
 
-Art. 7
+# Section 2 Conclusion et suivi d’une opération d’assurance[^7]
 
-Conclusion d’accords de droit international public et représentation
-dans des organisations internationales
+###### Art. 11 Assurance
 
-1 Le Conseil fédéral peut conclure, de sa propre autorité, des accords de rééchelon-
+<sup>1</sup> L’ASRE assure la livraison de biens et la fourniture de services à l’étranger (opérations d’exportation) contre les arriérés de paiement ou d’autres pertes résultant de créances détenues envers des débiteurs publics ou privés.
 
-nement de dettes pour des créances détenues par l’ASRE ainsi que des accords de
-réassurance.
-2 Il peut autoriser l’ASRE à représenter la Confédération dans des organisations et
+<sup>2</sup> Le Conseil fédéral édicte une ordonnance précisant les détails du contenu, de la conclusion et du suivi de l’opération d’assurance, dans les limites définies par les dispositions ci-après.[^8]
 
-des associations internationales pour les questions concernant l’assurance contre les
-risques à l’exportation.
+###### Art. 12 Risques assurables
 
-2
+<sup>1</sup>
 
-Assurance suisse contre les risques à l’exportation
+Les risques suivants sont assurables:
 
-Art. 8
+- a. risques politiques;
+- b. difficultés de transfert et suspensions de paiement;
+- c. cas de force majeure;
+- d. risque de ducroire, si le preneur d’assurance assure en même temps auprès de l’ASRE les risques de perte mentionnés aux let. a à c;
+- e.[^9] risques résultant de garanties de sûreté;
+- f. risques de pertes sur devises en cas de sinistre lié aux risques mentionnés aux let. a à e (risque monétaire éventuel).
 
-946.10
+<sup>2</sup> Les risques mentionnés à l’al. 1 sont assurables, qu’ils se réalisent avant ou après la livraison.
 
-Coopération et participation
+###### Art. 13 Conditions pour conclure une assurance[^10]
 
-L’ASRE peut, pour l’accomplissement de ses tâches, coopérer avec des organisations publiques ou privées, constituer des sociétés ou prendre une participation dans
-des sociétés.
-Art. 9
+<sup>1</sup>
 
-Transfert de tâches à des tiers
+Une assurance peut être conclue aux conditions suivantes:[^11]
 
-L’ASRE peut confier à des tiers des tâches relevant de la mise en œuvre de
-l’assurance.
-Art. 10
+- a. l’exportateur est établi en Suisse et inscrit au registre du commerce;
+- b. les biens et les services exportés sont d’origine suisse ou comportent une part appropriée de valeur ajoutée suisse;
+- c. l’auteur de la commande a son siège ou son domicile à l’étranger;
+- d. l’opération d’exportation à assurer est compatible avec les principes mentionnés à l’art. 6.
 
-Autres tâches
+<sup>2</sup>
 
-1 Le Conseil fédéral peut charger l’ASRE d’autres tâches relevant de la politique
+Une assurance est exclue dans les cas suivants:
 
-économique extérieure.
-2 Il la dédommage pour ces prestations.
+- a.[^12] les risques interdisent de conclure une assurance;
+- b. l’opération d’exportation à assurer contrevient à des prescriptions légales, suisses ou étrangères;
+- c. l’opération d’exportation à assurer contrevient aux engagements de la Suisse en matière de droit international public.
 
-Section 2
+###### Art. 14 Prime
 
-Conclusion et suivi d’un contrat d’assurance
+<sup>1</sup> L’ASRE perçoit une prime du preneur d’assurance.
 
-Art. 11
+<sup>2</sup> La prime est en particulier fonction des risques, du montant assuré et de la durée de l’assurance.
 
-Assurance
+###### Art. 15[^13] Conclusion de l’assurance
 
-1 L’ASRE assure la livraison de biens et la fourniture de services à l’étranger (opé-
+<sup>1</sup> L’ASRE accorde en principe l’assurance par voie de décision. Elle peut conclure un contrat de droit public lorsque cela sert la sauvegarde de ses intérêts.
 
-rations d’exportation) contre les arriérés de paiement ou d’autres pertes résultant de
-créances détenues envers des débiteurs publics ou privés.
-2 Le Conseil fédéral édicte une ordonnance précisant les détails du contenu, de la
-conclusion et du suivi du contrat d’assurance, dans les limites définies par les dispositions ci-après.
+<sup>2</sup> Il n’existe aucun droit à la conclusion d’une assurance.
 
-Art. 12
+<sup>3</sup> Lorsque l’ASRE refuse de conclure une assurance, elle rend une décision sujette à recours.
 
-Risques assurables
+###### Art. 16 Obligation d’informer et devoir de diligence
 
-1 Les risques suivants sont assurables:
+<sup>1</sup> La personne qui veut conclure ou a conclu une assurance est tenue de fournir et de faire vérifier les renseignements nécessaires à l’estimation de l’opération d’exportation et au suivi de l’opération d’assurance.[^14]
 
-a.
+<sup>2</sup> Il lui incombe de prendre les mesures commandées par les circonstances afin d’éviter une perte.
 
-risques politiques;
+###### Art. 17 Prestations d’assurance
 
-b.
+<sup>1</sup> Si une créance restée en souffrance ou un dommage sont annoncés, l’ASRE acquitte la part fixée dans l’assurance de la perte ou de l’arriéré de paiement prouvés.[^15]
 
-difficultés de transfert et suspensions de paiement;
+<sup>2</sup> La couverture d’assurance s’élève au plus à 95 % du montant assuré. Le Conseil fédéral fixe les taux maximaux de la couverture en fonction des risques et des débiteurs.
 
-c.
-
-cas de force majeure;
-
-d.
-
-risque de ducroire, si le preneur d’assurance assure en même temps auprès
-de l’ASRE les risques de perte mentionnés aux let. a à c;
-
-e.
-
-risques résultant de garanties (bonds);
-
-f.
-
-risques de pertes sur devises en cas de sinistre lié aux risques mentionnés
-aux let. a à e (risque monétaire éventuel).
-
-2 Les risques mentionnés à l’al. 1 sont assurables, qu’ils se réalisent avant ou après
-
-la livraison.
-
-3
-
-946.10
-Art. 13
-
-Commerce extérieur
-
-Conditions pour contracter une assurance
-
-1 Une assurance peut être contractée aux conditions suivantes:
-
-a.
-
-l’exportateur est établi en Suisse et inscrit au registre du commerce;
-
-b.
-
-les biens et les services exportés sont d’origine suisse ou comportent une
-part appropriée de valeur ajoutée suisse;
-
-c.
-
-l’auteur de la commande a son siège ou son domicile à l’étranger;
-
-d.
-
-l’opération d’exportation à assurer est compatible avec les principes mentionnés à l’art. 6.
-
-2 Une assurance est exclue dans les cas suivants:
-
-a.
-
-les risques interdisent de conclure un contrat d’assurance;
-
-b.
-
-l’opération d’exportation à assurer contrevient à des prescriptions légales,
-suisses ou étrangères;
-
-c.
-
-l’opération d’exportation à assurer contrevient aux engagements de la Suisse
-en matière de droit international public.
-
-Art. 14
-
-Prime
-
-1 L’ASRE perçoit une prime du preneur d’assurance.
-2 La prime est en particulier fonction des risques, du montant assuré et de la durée de
-l’assurance.
-
-Art. 15
-
-Conclusion du contrat d’assurance
-
-1 La conclusion du contrat d’assurance se fait sous la forme d’un contrat de droit
-
-public.
-2 Il n’existe aucun droit à la conclusion du contrat.
-3 Lorsque l’ASRE refuse de conclure un contrat d’assurance, elle notifie son refus
-
-dans une décision sujette à recours.
-Art. 16
-
-Obligation d’informer et devoir de diligence
-
-1 La personne qui veut contracter ou a contracté une assurance est tenue de fournir et
-
-de faire vérifier les renseignements nécessaires à l’estimation de l’opération
-d’exportation et au suivi du contrat d’assurance.
-2 Il lui incombe de prendre les mesures commandées par les circonstances afin
-
-d’éviter une perte.
-Art. 17
-1 Si
-
-Prestations d’assurance
-
-une créance restée en souffrance ou un dommage sont annoncés, l’ASRE
-s’acquitte de la part fixée dans le contrat d’assurance de la perte ou de l’arriéré de
-paiement prouvés.
-
-4
-
-Assurance suisse contre les risques à l’exportation
-
-946.10
-
-2 La couverture d’assurance s’élève au plus à 95 % du montant assuré. Le Conseil
-
-fédéral fixe les taux maximaux de la couverture en fonction des risques et des débiteurs.
-Art. 18
-
-Prestations exclues
+###### Art. 18 Prestations exclues
 
 Les prestations d’assurance sont exclues, suspendues ou réduites:
-a.
 
-lorsqu’une assurance a été conclue sur la base de fausses indications;
+- a. lorsqu’une assurance a été conclue sur la base de fausses indications;
+- b.[^16] lorsque le preneur d’assurance enfreint les conditions d’assurance ou qu’il subit des pertes en raison d’un comportement contraire au contrat conclu avec le débiteur;
+- c. lorsque le preneur d’assurance subit des pertes en raison d’accords passés après coup avec le débiteur, qui limitent ses droits ou qui empêchent ou retardent le paiement de la dette.
 
-b.
+###### Art. 19 Sinistre
 
-lorsque le preneur d’assurance enfreint les clauses du contrat d’assurance ou
-qu’il subit des pertes en raison d’un comportement contraire au contrat
-conclu avec le débiteur;
+<sup>1</sup> En cas de sinistre, la créance en souffrance et tous les droits accessoires ainsi que la propriété des biens destinés à l’exportation qui n’auraient pas été livrés sont transférés à l’ASRE proportionnellement au montant versé.
 
-c.
+<sup>2</sup> Après un sinistre, le preneur d’assurance est tenu d’aider l’ASRE à recouvrer la créance et de valoriser au mieux les biens qui n’auraient pas été livrés. Il est tenu de verser à l’ASRE, sans attendre d’y être invité, la part due sur les encaissements et les recettes.
 
-lorsque le preneur d’assurance subit des pertes en raison d’accords passés
-après coup avec le débiteur, qui limitent ses droits ou qui empêchent ou
-retardent le paiement de la dette.
+###### Art. 20 Obligation de rembourser
 
-Art. 19
+<sup>1</sup> S’il s’avère ultérieurement que les conditions justifiant le versement de la prestation de l’ASRE n’étaient pas réunies, le preneur d’assurance doit rembourser la somme reçue, majorée d’un intérêt moratoire calculé conformément à l’art. 104 du code des obligations[^17].
 
-Sinistre
+<sup>2</sup> Cette règle est applicable même si la somme a été versée à un tiers.
 
-1 En cas de sinistre, la créance en souffrance et tous les droits accessoires ainsi que
+###### Art. 21 Cession de l’assurance
 
-la propriété des biens destinés à l’exportation qui n’auraient pas été livrés sont transférés à l’ASRE proportionnellement au montant versé.
-2 Après un sinistre, le preneur d’assurance est tenu d’aider l’ASRE à recouvrer la
+Le preneur d’assurance peut, avec l’accord de l’ASRE, céder l’assurance en même temps que sa créance à un tiers.
 
-créance et de valoriser au mieux les biens qui n’auraient pas été livrés. Il est tenu de
-verser à l’ASRE, sans attendre d’y être invité, la part due sur les encaissements et les
-recettes.
-Art. 20
+###### Art. 21a[^18] Assurance du crédit de fabrication
 
-Obligation de rembourser
+<sup>1</sup> Lorsqu’un établissement financier octroie à un exportateur un crédit pour financer la fourniture des prestations dues par celui-ci dans le cadre de l’opération d’exportation, l’ASRE peut assurer les obligations de paiement de l’exportateur envers l’établissement financier, à condition que l’opération d’exportation soit assurée par elle.
 
-1 S’il s’avère ultérieurement que les conditions justifiant le versement de la presta-
+<sup>2</sup> Lorsque l’ASRE a accordé un dédommagement à l’établissement financier, l’exportateur est tenu de le lui rembourser intégralement, y compris les intérêts et les frais.
 
-tion de l’ASRE n’étaient pas réunies, le preneur d’assurance doit rembourser la
-somme reçue, majorée d’un intérêt moratoire calculé conformément à l’art. 104 du
-code des obligations3.
-2 Cette règle est applicable même si la somme a été versée à un tiers.
+<sup>3</sup> Pour le reste, les dispositions relatives à la conclusion et au suivi d’une opération d’assurance sont applicables.
 
-Art. 21
+###### Art. 21b[^19] Garanties
 
-Cession de l’assurance
+<sup>1</sup> Lorsqu’un établissement financier délivre une garantie de sûreté en lien avec une opération d’exportation assurée par l’ASRE, celle-ci peut garantir à l’établissement financier qu’elle remboursera, à première réquisition et à concurrence du montant total, la somme versée à la suite de l’appel de la garantie de sûreté, si l’établissement financier n’obtient aucune couverture de l’exportateur (garantie de *bonds*).
 
-Le preneur d’assurance peut, avec l’accord de l’ASRE, céder l’assurance en même
-temps que sa créance à un tiers.
+<sup>2</sup> Lorsqu’un crédit est pris pour financer des obligations de l’auteur de la commande dans le cadre d’une opération d’exportation assurée par l’ASRE et qu’un tiers refinance le crédit à l’égard du prêteur, l’ASRE peut garantir au tiers qu’elle remboursera intégralement, à première réquisition, le montant impayé si le prêteur ou le débiteur ne s’acquitte pas des paiements dus (garantie de refinancement).
 
-3
+<sup>3</sup> Lorsque l’ASRE a procédé à un paiement, le preneur d’assurance est tenu de le lui rembourser intégralement, y compris les intérêts et les frais.
 
-RS 220
+<sup>4</sup> Pour le reste, les dispositions relatives à la conclusion et au suivi d’une opération d’assurance sont applicables par analogie.
 
-5
+# Section 3 Organisation et personnel
 
-946.10
+###### Art. 22 Organes
 
-Commerce extérieur
+<sup>1</sup>
 
-Section 3
+Les organes de l’ASRE sont:
 
-Organisation et personnel
+- a. le conseil d’administration;
+- b. le directeur;
+- c. l’organe de révision.
 
-Art. 22
+<sup>2</sup> Le Conseil d’administration et l’organe de révision sont nommés par le Conseil fédéral. Les membres du conseil d’administration sont nommés pour quatre ans.
 
-Organes
+<sup>3</sup> Le Conseil fédéral peut, pour des motifs importants, révoquer les organes nommés par lui.
 
-1 Les organes de l’ASRE sont:
+###### Art. 23 Responsabilité
 
-a.
+<sup>1</sup> Les dispositions du droit de la société anonyme relatives à la responsabilité (art. 752 à 760 du code des obligations[^20]) s’appliquent par analogie à la responsabilité des membres des organes de L’ASRE. La loi du 14 mars 1958 sur la responsabilité[^21] n’est pas applicable.
 
-le conseil d’administration;
+<sup>2</sup> Les litiges concernant la responsabilité des membres des organes de l’ASRE ressortissent aux tribunaux civils. Dans une telle procédure, la Confédération a le statut d’actionnaire et de créancier de la société.
 
-b.
+###### Art. 24 Conseil d’administration
 
-le directeur;
+<sup>1</sup> Le conseil d’administration est composé de sept à neuf membres. Les partenaires sociaux sont pris en compte de manière appropriée.
 
-c.
+<sup>2</sup> Le Conseil fédéral nomme le président.
 
-l’organe de révision.
+<sup>3</sup>
 
-2 Le Conseil d’administration et l’organe de révision sont nommés par le Conseil
+Le conseil d’administration:
 
-fédéral. Les membres du conseil d’administration sont nommés pour quatre ans.
-3 Le Conseil fédéral peut, pour des motifs importants, révoquer les organes nommés
+- a. nomme le directeur;
+- b. édicte le règlement interne;
+- c. approuve la planification et le budget;
+- d. veille à la mise en œuvre des objectifs stratégiques du Conseil fédéral;
+- e. établit les comptes annuels et le rapport de gestion, qu’il publie après approbation par le Conseil fédéral;
+- f.[^22] décide, sous réserve des compétences du Conseil fédéral mentionnées à l’art. 34, de la conclusion d’assurances;
+- g. établit le tarif des primes, qui doit être approuvé par le Conseil fédéral;
+- h. édicte le règlement du personnel, qui doit être approuvé par le Conseil fédéral;
+- i. arrête la politique de risque de l’ASRE;
+- j. remplit les autres tâches prévues par le règlement interne.
 
-par lui.
-Art. 23
+<sup>4</sup> Le conseil d’administration peut déléguer au directeur la compétence de conclure des assurances dans les limites de la politique de risque applicable.[^23]
 
-Responsabilité
+<sup>5</sup> L’art. 6*a*, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération[^24] s’applique par analogie aux honoraires des membres du conseil d’administration et aux autres conditions contractuelles convenues avec eux.
 
-1 Les
-
-dispositions du droit de la société anonyme relatives à la responsabilité
-(art. 752 à 760 du code des obligations4) s’appliquent par analogie à la responsabilité
-des membres des organes de L’ASRE. La loi du 14 mars 1958 sur la responsabilité5
-n’est pas applicable.
-2 Les litiges concernant la responsabilité des membres des organes de l’ASRE res-
-
-sortissent aux tribunaux civils. Dans une telle procédure, la Confédération a le statut
-d’actionnaire et de créancier de la société.
-Art. 24
-
-Conseil d’administration
-
-1 Le conseil d’administration est composé de sept à neuf membres. Les partenaires
-
-sociaux sont pris en compte de manière appropriée.
-2 Le Conseil fédéral nomme le président.
-3 Le conseil d’administration:
-
-4
-5
-
-6
-
-a.
-
-nomme le directeur;
-
-b.
-
-édicte le règlement interne;
-
-c.
-
-approuve la planification et le budget;
-
-d.
-
-veille à la mise en œuvre des objectifs stratégiques du Conseil fédéral;
-
-e.
-
-établit les comptes annuels et le rapport de gestion, qu’il publie après approbation par le Conseil fédéral;
-
-f.
-
-décide, sous réserve des compétences du Conseil fédéral mentionnées à
-l’art. 34 de la conclusion du contrat d’assurances;
-
-g.
-
-établit le tarif des primes, qui doit être approuvé par le Conseil fédéral;
-
-RS 220
-RS 170.32
-
-Assurance suisse contre les risques à l’exportation
-
-946.10
-
-h.
-
-édicte le règlement du personnel, qui doit être approuvé par le Conseil fédéral;
-
-i.
-
-arrête la politique de risque de l’ASRE;
-
-j.
-
-remplit les autres tâches prévues par le règlement interne.
-
-4 Le conseil d’administration peut déléguer au directeur la compétence de conclure
-
-des contrats d’assurance dans les limites de la politique de risque applicable.
-5 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération6
-
-s’applique par analogie aux honoraires des membres du conseil d’administration et
-aux autres conditions contractuelles convenues avec eux.
-Art. 25
-
-Directeur
+###### Art. 25 Directeur
 
 Le directeur:
-a.
 
-est responsable de la direction de l’établissement, dans la mesure où le
-conseil d’administration n’est pas compétent;
+- a. est responsable de la direction de l’établissement, dans la mesure où le conseil d’administration n’est pas compétent;
+- b. organise et dirige l’ASRE;
+- c. engage le personnel de l’ASRE;
+- d. représente l’ASRE dans ses relations avec l’extérieur et dans les organisations au sens de l’art. 7, al. 2.
 
-b.
+###### Art. 26 Organe de révision
 
-organise et dirige l’ASRE;
+<sup>1</sup>
 
-c.
+L’organe de révision vérifie:
 
-engage le personnel de l’ASRE;
+- a. la comptabilité et les comptes annuels;
+- b. la présentation du conseil d’administration relative à la capacité d’autofinancement.
 
-d.
+<sup>2</sup> Il présente un rapport sur le résultat de son examen au conseil d’administration et au Conseil fédéral.
 
-représente l’ASRE dans ses relations avec l’extérieur et dans les organisations au sens de l’art. 7, al. 2.
+###### Art. 27 Personnel
 
-Art. 26
+<sup>1</sup> Le personnel de l’ASRE est engagé conformément aux dispositions pertinentes du code des obligations[^25].
 
-Organe de révision
+<sup>2</sup> L’ASRE applique à sa politique du personnel les art. 4 et 5 de la loi du 24 mars 2000 sur le personnel de la Confédération[^26].
 
-1 L’organe de révision vérifie:
+<sup>3</sup> L’art. 6*a*, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération s’applique par analogie au salaire du directeur, des cadres et du reste du personnel rétribué de manière comparable ainsi qu’aux autres conditions contractuelles convenues avec ces personnes.
 
-a.
+###### Art. 27a[^27] Obligation de dénoncer, droit de dénoncer et protection
 
-la comptabilité et les comptes annuels;
+<sup>1</sup> Les membres des organes et du personnel de l’ASRE sont tenus de dénoncer aux autorités de poursuite pénale, à leurs supérieurs, au conseil d’administration ou au Contrôle fédéral des finances tous les crimes et délits poursuivis d’office dont ils ont connaissance ou qui leur sont signalés dans l’exercice de leur fonction.
 
-b.
+<sup>2</sup> Les obligations de dénoncer prévues par d’autres lois fédérales sont réservées.
 
-la présentation du conseil d’administration relative à la capacité d’autofinancement.
+<sup>3</sup> Les personnes qui ont le droit de refuser de déposer ou de témoigner selon les art. 113, al. 1, 168 et 169 du code de procédure pénale[^28] ne sont pas soumises à l’obligation de dénoncer.
 
-2 Il présente un rapport sur le résultat de son examen au conseil d’administration et
+<sup>4</sup> Les membres des organes et du personnel de l’ASRE ont le droit de signaler à leurs supérieurs, au conseil d’administration ou au Contrôle fédéral des finances les autres irrégularités dont ils ont connaissance ou qui leur sont signalées dans l’exercice de leur fonction. L’autorité concernée établit les faits et prend les mesures nécessaires.
 
-au Conseil fédéral.
-Art. 27
+<sup>5</sup> Nul ne doit subir un désavantage sur le plan professionnel lorsque, de bonne foi, il dénonce une infraction ou annonce une irrégularité, ou lorsqu’il dépose comme témoin.
 
-Personnel
+# Section 4 Finances
 
-1 Le personnel de l’ASRE est engagé conformément aux dispositions pertinentes du
+###### Art. 28 Trésorerie
 
-code des obligations7.
-2 L’ASRE applique à sa politique du personnel les art. 4 et 5 de la loi du 24 mars
+<sup>1</sup> La Confédération octroie à l’ASRE des prêts aux taux d’intérêt du marché pour garantir sa capacité de paiement dans le cadre de la réalisation de ses tâches selon les art. 4 et 11.
 
-2000 sur le personnel de la Confédération8.
-3 L’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération
+<sup>2</sup> L’ASRE place les fonds excédentaires auprès de la Confédération aux taux d’intérêt du marché.
 
-s’applique par analogie au salaire du directeur, des cadres et du reste du personnel
-rétribué de manière comparable ainsi qu’aux autres conditions contractuelles convenues avec ces personnes.
-6
-7
-8
+<sup>3</sup> Les modalités sont réglées dans une convention conclue entre l’ASRE et l’Administration fédérale des finances.
 
-RS 172.220.1
-RS 220
-RS 172.220.1
+###### Art. 29 Etablissement des comptes
 
-7
+<sup>1</sup> Les comptes de l’ASRE sont établis de manière à présenter l’état de la fortune, des finances et des revenus dans des rubriques distinctes.
 
-946.10
+<sup>2</sup> Pour les opérations d’assurance couvrant le risque de ducroire du débiteur privé, les résultats sont présentés séparément.[^29]
 
-Commerce extérieur
+<sup>3</sup> Les comptes sont établis selon les principes de l’importance, de la clarté, de la permanence des méthodes comptables et du produit brut, et se fondent sur les normes généralement reconnues.
 
-Section 4
+<sup>4</sup> Les règles d’inscription au bilan et d’évaluation découlant des principes comptables doivent être exposées.
 
-Finances
+<sup>5</sup> Le Conseil fédéral peut édicter des dispositions concernant l’établissement des comptes de l’ASRE.
 
-Art. 28
+###### Art. 30 Impôts
 
-Trésorerie
+L’ASRE est exonérée des impôts fédéraux, cantonaux et communaux. Sont réservés les impôts fédéraux suivants:
 
-1 La Confédération octroie à l’ASRE des prêts aux taux d’intérêt du marché pour
+- a. la taxe sur la valeur ajoutée;
+- b. l’impôt anticipé.
 
-garantir sa capacité de paiement dans le cadre de la réalisation de ses tâches selon les
-art. 4 et 11.
-2 L’ASRE
+###### Art. 31 Rééchelonnement de dettes et restructurations
 
-place les fonds excédentaires auprès de la Confédération aux taux
-d’intérêt du marché.
+<sup>1</sup> Les créances assurées, y compris la part non assurée, peuvent être incluses en tant que créance totale dans des rééchelonnements de dettes négociés avec des débiteurs publics et dans les restructurations négociées avec des débiteurs privés.
 
-3 Les
+<sup>2</sup> Le droit aux prestations d’assurance ne s’éteint pas de ce fait.
 
-modalités sont réglées dans une convention conclue entre l’ASRE et
-l’Administration fédérale des finances.
-Art. 29
+<sup>3</sup> Après un rééchelonnement ou une restructuration, l’ASRE peut reprendre à son compte, moyennant dédommagement, la part non assurée du preneur d’assurance.
 
-Etablissement des comptes
+<sup>4</sup> Si la Confédération, en cas de rééchelonnement de dettes et de restructuration, poursuit des objectifs et des missions qui ne se fondent pas sur la présente loi, l’ASRE doit être défrayée si cela engendre des coûts.
 
-1 Les comptes de l’ASRE sont établis de manière à présenter l’état de la fortune, des
+<sup>5</sup> Le Conseil fédéral règle les modalités.
 
-finances et des revenus dans des rubriques distinctes.
-2 Pour les contrats d’assurance couvrant le risque de ducroire du débiteur privé, les
+# Section 5 Défense des intérêts de la Confédération
 
-résultats sont présentés séparément.
-3 Les comptes sont établis selon les principes de l’importance, de la clarté, de la
+###### Art. 32 Surveillance
 
-permanence des méthodes comptables et du produit brut, et se fondent sur les normes généralement reconnues.
-4 Les règles d’inscription au bilan et d’évaluation découlant des principes compta-
+<sup>1</sup> L’ASRE est placée sous la surveillance du Conseil fédéral.
 
-bles doivent être exposées.
-5 Le Conseil fédéral peut édicter des dispositions concernant l’établissement des
+<sup>2</sup> Les compétences légales du Contrôle fédéral des finances et la haute surveillance du Parlement sont réservées.
 
-comptes de l’ASRE.
-Art. 30
+###### Art. 33 Objectifs stratégiques et plafond d’engagement
 
-Impôts
+<sup>1</sup> Le Conseil fédéral fixe pour quatre ans les objectifs stratégiques de l’ASRE et les réexamine périodiquement.
 
-L’ASRE est exonérée des impôts fédéraux, cantonaux et communaux. Sont réservés
-les impôts fédéraux suivants:
-a.
+<sup>2</sup> Il détermine le plafond d’engagement de l’assurance.
 
-la taxe sur la valeur ajoutée;
+###### Art. 34 Assurances d’opérations d’exportation particulièrement importantes
 
-b.
+Le Conseil fédéral peut, sur demande du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^30], donner à l’ASRE des directives quant à l’assurance d’une opération d’exportation particulièrement importante.
 
-l’impôt anticipé.
+###### Art. 35 Evaluation
 
-Art. 31
+L’ASRE et le DEFR veillent à ce qu’une évaluation périodique ait lieu pour vérifier que les buts énoncés dans la présente loi sont atteints et que les principes mentionnés à l’art. 6 sont respectés.
 
-Rééchelonnement de dettes et restructurations
+# Section 6 Dispositions pénales
 
-1 Les créances assurées, y compris la part non assurée, peuvent être incluses en tant
+###### Art. 36
 
-que créance totale dans des rééchelonnements de dettes négociés avec des débiteurs
-publics et dans les restructurations négociées avec des débiteurs privés.
-2 Le droit aux prestations d’assurance ne s’éteint pas de ce fait.
-3 Après un rééchelonnement ou une restructuration, l’ASRE peut reprendre à son
-compte, moyennant dédommagement, la part non assurée du preneur d’assurance.
+<sup>1</sup>
 
-8
+Est puni d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^31]
 
-Assurance suisse contre les risques à l’exportation
+- a. obtient, pour lui-même ou pour une autre personne, par des renseignements inexacts ou incomplets, la conclusion d’une assurance ou les prestations d’une assurance;
+- b. se soustrait, par des renseignements inexacts ou incomplets, aux obligations de verser ou de rembourser mentionnées aux art. 19, al. 2, deuxième phrase, et 20;
+- c. contrevient à l’obligation visée à l’art. 16, al. 2, de prendre des mesures afin d’éviter une perte;
+- d. contrevient à l’obligation d’aider l’ASRE à recouvrer la créance et de valoriser au mieux les biens qui n’ont pas été livrés figurant à l’art. 19, al. 2, première phrase.
 
-946.10
+<sup>2</sup> L’acte commis à l’étranger est également punissable.
 
-4 Si la Confédération, en cas de rééchelonnement de dettes et de restructuration,
+<sup>3</sup> La poursuite pénale sur la base des dispositions spéciales du code pénal[^32] est réservée dans tous les cas.
 
-poursuit des objectifs et des missions qui ne se fondent pas sur la présente loi,
-l’ASRE doit être défrayée si cela engendre des coûts.
-5 Le Conseil fédéral règle les modalités.
+<sup>4</sup> La poursuite pénale incombe aux cantons. Tous les jugements et ordonnances de non-lieu doivent être transmis dans leur intégralité et sans délai au Ministère public de la Confédération.
 
-Section 5
+# Section 7 Dispositions finales
 
-Défense des intérêts de la Confédération
+###### Art. 37 Abrogation et modification du droit en vigueur
 
-Art. 32
+<sup>1</sup> La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exportation[^33] est abrogée.
 
-Surveillance
+<sup>2</sup> ...[^34]
 
-1 L’ASRE est placée sous la surveillance du Conseil fédéral.
-2 Les compétences légales du Contrôle fédéral des finances et la haute surveillance
-du Parlement sont réservées.
+###### Art. 38 Dispositions transitoires
 
-Art. 33
+<sup>1</sup> La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exportation[^35] reste applicable aux garanties accordées avant l’entrée en vigueur de la présente loi.
 
-Objectifs stratégiques et plafond d’engagement
+<sup>2</sup> L’al. 1 s’applique également aux promesses de garantie, à condition que celles-ci n’aient pas été accordées sous réserve de dispositions du nouveau droit.
 
-1 Le Conseil fédéral fixe pour quatre ans les objectifs stratégiques de l’ASRE et les
+###### Art. 39 Institution de l’ASRE
 
-réexamine périodiquement.
-2 Il détermine le plafond d’engagement de l’assurance.
+<sup>1</sup> L’ASRE acquiert la personnalité juridique à l’entrée en vigueur de la présente loi. Elle remplace le fonds de garantie contre les risques à l’exportation.
 
-Art. 34
+<sup>2</sup> Elle reprend les actifs et les passifs du fonds ainsi que les droits et obligations du Bureau pour la garantie contre les risques à l’exportation institué par la loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’exportation[^36].
 
-Assurances d’opérations d’exportation particulièrement importantes
+<sup>3</sup>
 
-Le Conseil fédéral peut, sur demande du Département fédéral de l’économie, de la
-formation et de la recherche (DEFR)9, donner à l’ASRE des directives quant à
-l’assurance d’une opération d’exportation particulièrement importante.
-Art. 35
+Le Conseil fédéral prend les dispositions suivantes:
 
-Evaluation
+- a. il décide du moment du transfert des actifs et des passifs ainsi que des droits et obligations; le transfert et les inscriptions nécessaires ne sont pas imposables ni soumis à émolument;
+- b. il approuve la liste des passifs, actifs, droits et obligations à reprendre et des engagements, conditions et charges qui y sont liés;
+- c. il approuve le bilan d’ouverture de l’ASRE;
+- d. il prend toutes les autres mesures nécessaires au transfert.
 
-L’ASRE et le DEFR veillent à ce qu’une évaluation périodique ait lieu pour vérifier
-que les buts énoncés dans la présente loi sont atteints et que les principes mentionnés
-à l’art. 6 sont respectés.
+###### Art. 40 Transfert des rapports de travail
 
-Section 6
+Les rapports de travail des employés du Bureau pour la garantie contre les risques à l’exportation passent à l’ASRE à l’entrée en vigueur de la présente loi. La nomination du directeur est réservée, conformément à l’art. 24, al. 3, let. a, de la présente loi et à l’art. 333 du code des obligations[^37].
 
-Dispositions pénales
+###### Art. 41[^38]
 
-Art. 36
-1 Est puni d’une peine privative de liberté d'un an au plus ou d’une peine pécuniaire
+###### Art. 42 Référendum et entrée en vigueur
 
-quiconque, intentionnellement:10
+<sup>1</sup> La présente loi est sujette au référendum.
 
-9
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-10
+Date de l’entrée en vigueur:[^39] 1<sup>er</sup> janvier 2007<br>Art. 3 et 22 à 27: 1<sup>er</sup> juin 2006
 
-Nouvelle expression selon le ch. I 35 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
-de cette mod. dans tout le texte.
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-
-9
-
-946.10
-
-Commerce extérieur
-
-a.
-
-obtient, pour lui-même ou pour une autre personne, par des renseignements
-inexacts ou incomplets, la conclusion d’une assurance ou les prestations
-d’une assurance;
-
-b.
-
-se soustrait, par des renseignements inexacts ou incomplets, aux obligations
-de verser ou de rembourser mentionnées aux art. 19, al. 2, deuxième phrase,
-et 20;
-
-c.
-
-contrevient à l’obligation visée à l’art. 16, al. 2, de prendre des mesures afin
-d’éviter une perte;
-
-d.
-
-contrevient à l’obligation d’aider l’ASRE à recouvrer la créance et de valoriser au mieux les biens qui n’ont pas été livrés figurant à l’art. 19, al. 2, première phrase.
-
-2 L’acte commis à l’étranger est également punissable.
-3 La poursuite pénale sur la base des dispositions spéciales du code pénal11 est réser-
-
-vée dans tous les cas.
-4 La poursuite pénale incombe aux cantons. Tous les jugements et ordonnances de
-
-non-lieu doivent être transmis dans leur intégralité et sans délai au Ministère public
-de la Confédération.
-
-Section 7
-
-Dispositions finales
-
-Art. 37
-
-Abrogation et modification du droit en vigueur
-
-1 La
-
-loi fédérale du 26 septembre 1958 sur la garantie contre les risques à
-l’exportation12 est abrogée.
-
-2 ...13
-
-Art. 38
-
-Dispositions transitoires
-
-1 La loi fédérale du 26 septembre 1958 sur la garantie contre les risques à l’expor-
-
-tation14 reste applicable aux garanties accordées avant l’entrée en vigueur de la présente loi.
-2 L’al. 1 s’applique également aux promesses de garantie, à condition que celles-ci
-
-n’aient pas été accordées sous réserve de dispositions du nouveau droit.
-Art. 39
-
-Institution de l’ASRE
-
-1 L’ASRE acquiert la personnalité juridique à l’entrée en vigueur de la présente loi.
-
-Elle remplace le fonds de garantie contre les risques à l’exportation.
-
-11
-12
-13
-14
-
-10
-
-RS 311.0
-[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
-La mod. peut être consultée au RO 2006 1801.
-[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
-
-Assurance suisse contre les risques à l’exportation
-
-946.10
-
-2 Elle reprend les actifs et les passifs du fonds ainsi que les droits et obligations du
-Bureau pour la garantie contre les risques à l’exportation institué par la loi fédérale
-du 26 septembre 1958 sur la garantie contre les risques à l’exportation15.
-3 Le Conseil fédéral prend les dispositions suivantes:
-
-a.
-
-il décide du moment du transfert des actifs et des passifs ainsi que des droits
-et obligations; le transfert et les inscriptions nécessaires ne sont pas imposables ni soumis à émolument;
-
-b.
-
-il approuve la liste des passifs, actifs, droits et obligations à reprendre et des
-engagements, conditions et charges qui y sont liés;
-
-c.
-
-il approuve le bilan d’ouverture de l’ASRE;
-
-d.
-
-il prend toutes les autres mesures nécessaires au transfert.
-
-Art. 40
-
-Transfert des rapports de travail
-
-Les rapports de travail des employés du Bureau pour la garantie contre les risques à
-l’exportation passent à l’ASRE à l’entrée en vigueur de la présente loi. La nomination du directeur est réservée, conformément à l’art. 24, al. 3, let. a, de la présente loi
-et à l’art. 333 du code des obligations16.
-Art. 41
-
-Disposition transitoire relative aux voies de droit
-
-Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs,
-jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral17, les voies de droit sont réglées comme suit:
-La commission de recours du DEFR statue:
-1. en tant que commission arbitrale, sur les litiges résultant de contrats
-d’assurance;
-2. sur les recours contre les décisions de refus d’un contrat d’assurance.
-Art. 42
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur:18 1er janvier 2007
-Art. 3 et 22 à 27: 1er juin 2006
-
-15
-16
-17
-18
-
-[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
-RS 220
-RS 173.32
-ACF du 12 avril 2006
-
-11
-
-946.10
-
-12
-
-Commerce extérieur
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2004 5441
+[^4]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^5]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^6]: Introduit par le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^11]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^17]: RS 220
+[^18]: Introduit par le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^19]: Introduit par le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^20]: RS 220
+[^21]: RS 170.32
+[^22]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^23]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^24]: RS 172.220.1
+[^25]: RS 220
+[^26]: RS 172.220.1
+[^27]: Introduit par le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^28]: RS 312.0
+[^29]: Nouvelle teneur selon le ch. I de la LF du 12 décembre 2014, en vigueur depuis le 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^30]: Nouvelle expression selon le ch. I 35 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janvier 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^31]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 décembre 2002, en vigueur depuis le 1er janvier 2007 (RO 2006 3459; FF 1999 1787).
+[^32]: RS 311.0
+[^33]: [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
+[^34]: La mod. peut être consultée au RO 2006 1801.
+[^35]: [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
+[^36]: [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444]
+[^37]: RS 220
+[^38]: Abrogé par le ch. I de la LF du 12 décembre 2014, avec effet au 1er janvier 2016 ( RO 2015 2217; FF 2014 3897).
+[^39]: ACF du 12 avril 2006
