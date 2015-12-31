@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/97645/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/97647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -547,24 +547,54 @@ vorgenommen werden.
 3
 Ein Ausgleich darf nur innerhalb des gleichen Departements vorgenommen
 werden.
+Art. 22ter 8
+
+Kompensationsfonds der Ertragsschwankungen
+
+1
+
+Ein Spezialfonds im Sinne von Artikel 9 des vorliegenden Gesetzes wird für
+die Kompensation der Ertragsschwankungen gebildet, mit dem Zweck, zum
+Ausgleich der Laufenden Rechnung und der Investitionsrechnung beizutragen.
+2
+Der Fonds kann über Steuererträge oder nicht zweckgebundene
+Bundeserträge gespeist werden, insbesondere wenn sie höher als budgetiert
+sind, sowie über aperiodische Erträge, insbesondere jene aus dem Verkauf von
+Staatsvermögen und aus Erbfolgen. Die Speisung des Fonds kann entweder
+bei der Budgeterarbeitung oder beim Rechnungsabschluss erfolgen, insofern
+dies nicht zu einem Finanzierungsfehlbetrag oder zu einem
+Aufwandüberschuss führt.
+3
+Die Entnahmen aus dem Fonds werden beim Rechnungsabschluss bis zur
+maximalen Höhe des Fehlbetrages von Steuererträgen und nicht
+zweckgebundenen Bundeserträgen im Vergleich zum Budget bewilligt. Die
+Entnahmen werden auch bei der Erarbeitung des Budgets bewilligt, wenn
+diese Erträge in einem markanten Rückgang im Vergleich zum letzten Budget
+und zur letzten Rechnung sind.
+4
+Das Fondsvermögen als zweckgebundenes Eigenkapital trägt keine Zinsen.
+Der Fonds darf nicht negativ sein. Sein Guthaben ist auf höchstens 10 Prozent
+der Steuererträge und der nicht zweckgebundenen Bundeserträge begrenzt.
 
 5. Abschnitt:
 Art. 23 4
+1
 
 Integrierte Mehrjahresplanung, Voranschlag,
 Rechnung, Verwaltungsbericht
 
 Integrierte Mehrjahresplanung, Zuständigkeit
 
-1
-
 Der Staatsrat erstellt jedes Jahr für die Dauer von mindestens vier Jahren eine
 integrierte Mehrjahresplanung und unterbreitet diese dem Grossen Rat zur
 Kenntnisnahme. Bei dieser Gelegenheit kann der Grosse Rat dem Staatrat
 sachliche und zeitliche Abänderungsanträge unterbreiten.
-2
-Das erste Jahr der integrierten Mehrjahresplanung deckt sich mit dem
+
+611.1
+- 10 Das erste Jahr der integrierten Mehrjahresplanung deckt sich mit dem
 Voranschlag.
+2
+
 Art. 24 4
 
 Inhalt und Gliederung
@@ -590,12 +620,9 @@ Art. 25
 Voranschlag, Zuständigkeit
 1
 Der Grosse Rat beschliesst jährlich den Voranschlag.
-
-611.1
-- 10 Der Staatsrat legt dem Grossen Rat den Entwurf samt Botschaft auf die
-Novembersession vor.
 2
-
+Der Staatsrat legt dem Grossen Rat den Entwurf samt Botschaft auf die
+Novembersession vor.
 Art. 26 4
 
 Inhalt und Gliederung
@@ -623,20 +650,23 @@ Bei einer Nichtgenehmigung des Voranschlages durch den Grossen Rat ist
 der Staatsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen
 Ausgaben zu tätigen.
 Art. 27 3
+1
 
 Staatsrechnung und Geschäftsbericht, Zuständigkeit
 
-1
-
 Der Staatsrat legt dem Grossen Rat die Staatsrechnung samt Botschaft und
 Geschäftsbericht auf die Junisession des folgenden Jahres vor.
-2
-Der Grosse Rat prüft die Staatsrechnung und den Geschäftsbericht und berät
+
+611.1
+- 11 Der Grosse Rat prüft die Staatsrechnung und den Geschäftsbericht und berät
 über deren Genehmigung.
+2
+
 Art. 28 4
-1
 
 Inhalt und Gliederung
+
+1
 
 Die Staatsrechnung hat den gleichen Aufbau wie der Voranschlag und ist
 nach den gleichen Grundsätzen zu führen.
@@ -660,9 +690,6 @@ f) die funktionelle Gliederung der Ausgaben;
 g) die Controllingberichte, die den Stand der Umsetzung der politischen
 Leistungsaufträge aufzeigen, indem die strategischen und operativen
 Controllingberichte konsolidiert werden.
-
-611.1
-- 11 -
 
 6. Abschnitt:
 Art. 29
@@ -688,10 +715,9 @@ Unter Vorbehalt spezieller gesetzlicher Bestimmungen werden die
 gebundenen Ausgaben durch den Staatsrat beschlossen und mit dem
 Voranschlag genehmigt.
 Art. 30bis 6
+1
 
 Programmvereinbarungen mit dem Bund
-
-1
 
 Die Kompetenz zum Abschluss von Programmvereinbarungen mit dem Bund
 liegt beim Staatsrat, unter Vorbehalt der Genehmigung durch den Grossen Rat
@@ -703,8 +729,9 @@ dessen erneute Zustimmung nicht geändert werden, ausser wenn die mit den
 Änderungen verbundenen finanziellen Auswirkungen weder 10 Prozent der
 ursprünglichen finanziellen Auswirkungen noch den Grenzbetrag gemäss
 Artikel 29 Absatz 2 übersteigen.
-3
-Die dem Grossen Rat nicht unterbreiteten Programmvereinbarungen können
+
+611.1
+- 12 Die dem Grossen Rat nicht unterbreiteten Programmvereinbarungen können
 vom Staatsrat geändert werden, unter Vorbehalt der Genehmigung durch den
 Grossen Rat, wenn der Gesamtbetrag des Bruttoaufwands des Kantons zehn
 Millionen Franken übersteigt.
@@ -714,6 +741,8 @@ Dienststellen delegieren.
 5
 Die Programmvereinbarungen müssen die integrierte Mehrjahresplanung
 einhalten.
+3
+
 Art. 31 3,4 Entscheide
 Der Staatsrat:
 a) erarbeitet den Entwurf des Voranschlages, der Zusatzkredite, der
@@ -723,9 +752,7 @@ b) bestimmt auf der Grundlage des jährlichen Budgets der Laufenden
 Rechnung und der Investitionsrechnung für jede Dienststelle die
 Globalbudgets, geordnet nach politischen Zielen und Produktegruppen;
 c) legt die integrierte Mehrjahresplanung fest und passt diese laufend an;
-
-611.1
-- 12 d) geht die im Voranschlag vorgesehenen Ausgaben-verbindlichkeiten ein,
+d) geht die im Voranschlag vorgesehenen Ausgaben-verbindlichkeiten ein,
 soweit hierfür nicht die einzelnen Departemente zuständig sind;
 e) entscheidet über die vorzeitige Beanspruchung eines Kredites gemäss
 Artikel 21 Absatz 2 und Artikel 22;
@@ -755,22 +782,24 @@ massgebend. Die vom Kanton erhaltenen Subventionen sowie die an Zahlung
 gegebenen Werte und Gegenstände können von der Bruttoausgabe nicht in
 Abzug gebracht werden.
 Art. 32 3
+1
 
 Delegation
-
-1
 
 Der Staatsrat kann die ihm übertragenen Kompetenzen an seine
 Departemente, Dienststellen und Institutionen delegieren.
 2
 Er umschreibt in einer Verordnung die delegierten Kompetenzen und setzt
 die Beträge fest, für welche die einzelnen Departemente, Dienststellen und
-Institutionen im Rahmen des Voranschlags selbständig Verpflichtungen
+
+611.1
+- 13 Institutionen im Rahmen des Voranschlags selbständig Verpflichtungen
 eingehen und Zahlungsanweisungen geben dürfen.
 Art. 33 4
-1
 
 Departemente
+
+1
 
 Die Departemente sind verantwortlich für:
 a) die sparsame und wirtschaftliche Verwendung ihrer Kredite und der ihnen
@@ -784,14 +813,7 @@ e) die Vorbereitung der politischen, strategischen und operativen
 Leistungsaufträge und der entsprechenden Controllingberichte.
 2
 Die Departemente legen die Budgets je Produkt fest.
-
-611.1
-- 13 Art. 34
-
-3,4
-
-Zuständiges Departement
-
+Art. 34 3,4 Zuständiges Departement
 1
 
 Das mit den Finanzen beauftragte Departement leitet die Kantonale
@@ -825,10 +847,15 @@ sowie der Investitionsrechnung.
 Es vertritt den Kanton bei der Eintreibung bestrittener oder zur Abwehr
 vermögensrechtlicher Ansprüche vor Gericht; anderslautende gesetzliche
 Bestimmungen bleiben vorbehalten.
-Art. 34bis 3
-1
+
+611.1
+- 14 Art. 34bis
+
+3,7
 
 Inkasso- und Eintreibungsverfahren
+
+1
 
 Im Falle des Bestreitens einer öffentlichrechtlichen Forderung des Staates
 erlässt das Departement, in dessen Tätigkeitsbereich die Angelegenheit fällt,
@@ -839,9 +866,9 @@ Für die Eintreibung von kantonalen öffentlichrechtlichen Forderungen
 können die mit Inkasso- und Eintreibungsaufgaben beauftragten Organe die
 Steuerdaten einsehen und verwenden, soweit diese zur Erfüllung der
 vorerwähnten Aufgaben notwendig sind. Die Steuerdaten, welche den mit
-dem Inkasso und der Eintreibung beauftragten Organen zur Kenntnis gebracht
-werden, unterliegen dem Amtsgeheimnis gemäss Artikel 12 des
-Beamtengesetzes vom 11. Mai 1983.
+Inkasso und der Eintreibung beauftragten Organen zur Kenntnis gebracht
+werden, unterliegen dem Amtsgeheimnis gemäss Artikel 21 des Gesetzes über
+das Personal des Staates Wallis.
 3
 Im Weiteren erlässt der Staatsrat auf dem Verordnungswege Regeln über das
 Inkasso- und Eintreibungsverfahren von Forderungen (Rechnungsstellung,
@@ -855,9 +882,7 @@ Verzugszins,
 Gebühren,
 Weiterverfolgung der Verlustscheine usw.). Diese Regeln sollen in gerechter
 Weise einerseits der Situation und dem Verhalten der Schuldner, und
-
-611.1
-- 14 andererseits dem öffentlichen Interesse an einer rationellen Bewirtschaftung
+andererseits dem öffentlichen Interesse an einer rationellen Bewirtschaftung
 der Forderungen des Staates Rechnung tragen.
 
 2. Kapitel:
@@ -892,7 +917,9 @@ Bestimmungen betreffend die Gemeindeautonomie.
 2
 Bei Fehlen entsprechender gesetzlicher Bestimmungen ordnet der Staatsrat
 die Kontrolle über die finanziellen Leistungen des Staates.
-Art. 36
+
+611.1
+- 15 Art. 36
 Zweck, Inhalt und Arten der Oberaufsicht und Aufsicht
 1
 Die Oberaufsicht und Aufsicht über die Geschäftsführung besteht in der
@@ -914,9 +941,7 @@ zum Zweck, die richtige Anwendung der im Artikel 3 vorgesehenen
 Grundsätze betreffend die Finanzhaushaltsführung zu prüfen.
 2
 Sie umfasst insbesondere:
-
-611.1
-- 15 a) die Prüfung einzugehender Ausgabenverpflichtungen;
+a) die Prüfung einzugehender Ausgabenverpflichtungen;
 b) die Prüfung der finanziellen Auswirkungen von Entwürfen für Erlasse,
 Beschlüsse und Verträge;
 c) die
@@ -959,15 +984,19 @@ Aufgehoben
 Art. 41 bis 43 2
 Aufgehoben.
 
+611.1
+- 16 -
+
 3. Abschnitt:
 Art. 44
-1
 
 3,4
 
 Die Kontrolle durch das Finanzinspektorat
 
 Finanzinspektorat
+
+1
 
 Das Finanzinspektorat ist das oberste kantonale Verwaltungsorgan der
 Finanzaufsicht und der Kontrolle über die Verwirklichung der
@@ -982,12 +1011,7 @@ Staatsrat ernannt. Das Finanzinspektorat hat alle Kontrollbefugnisse und kann
 jederzeit und ohne Voranzeige von sich aus oder im Auftrag des Staatsrates
 oder der Finanzkommission und der Geschäftsprüfungskommission
 Kontrollen durchführen.
-
-611.1
-- 16 4
-
-Art. 45
-Kontrollaufgaben
+Art. 45 4 Kontrollaufgaben
 Das Finanzinspektorat hat namentlich folgende Aufgaben:
 a) die
 treuhänderische
@@ -1027,13 +1051,16 @@ Art. 48
 Zusammenarbeit mit besonderen Organen
 1
 Die internen Kontrollorgane sind in ihrem Bereich verantwortlich.
-2
-Sie bringen ihre Berichte dem Finanzinspektorat vor der Abgabe an die
+
+611.1
+- 17 Sie bringen ihre Berichte dem Finanzinspektorat vor der Abgabe an die
 Aufsichtsbehörde zur Kenntnis und melden ihm alles, was ihm bei der
 Erfüllung seiner Aufgabe dienen kann.
 3
 Das Finanzinspektorat leitet die Kontrolltätigkeit der internen
 Kontrollorgane.
+2
+
 Art. 49
 Dokumentation und Auskunft
 1
@@ -1048,19 +1075,10 @@ Verlangen alle Unterlagen aus und erteilen ihm alle Auskünfte.
 3
 Sie leiten dem Finanzinspektorat jede Amtshilfe, die für die Erfüllung seiner
 Aufgabe erforderlich ist.
-
-611.1
-- 17 Erfordert ein Kontrollauftrag besondere
-Finanzinspektorat Sachverständige beiziehen.
 4
-
+Erfordert ein Kontrollauftrag besondere Fachkenntnisse, kann das
+Finanzinspektorat Sachverständige beiziehen.
 Art. 50 3
-
-Fachkenntnisse,
-
-kann
-
-das
 
 Bericht
 
@@ -1090,10 +1108,9 @@ von Amtes wegen verfolgt wird, erstattet es sofort dem zuständigen Richter,
 dem Staatsrat und den Präsidenten der Geschäftsprüfungs- und
 Finanzkommission Meldung.
 Art. 51 3
+1
 
 Dienstverhältnis
-
-1
 
 Das Finanzinspektorat verkehrt direkt mit der Finanzkommission und der
 Geschäftsprüfungskommission des Grossen Rates, dem Staatsrat, den
@@ -1102,6 +1119,9 @@ Aufsicht unterstellten Instanzen.
 2
 Es erstattet dem Grossen Rat und dem Staatsrat jährlich Bericht über seine
 Tätigkeit.
+
+611.1
+- 18 -
 
 3. Kapitel:
 
@@ -1122,9 +1142,7 @@ bezeichnen.
 Dies gilt insbesondere für:
 - Artikel 197 und Artikel 219, Absatz 5 des Steuergesetzes vom 10. März
 1976;
-
-611.1
-- 18 - Artikel 1 und 2 des Reglements vom 8. September 1976 betreffend den
+- Artikel 1 und 2 des Reglements vom 8. September 1976 betreffend den
 interkommunalen Finanzausgleich.
 2
 Aufgrund von Artikel 29, Absatz 2 dieses Gesetzes werden insbesondere die
@@ -1156,8 +1174,19 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten den 24. Juni
 1980.
 Der Präsident des Grossen Rates: H. Dirren
 Die Schriftführer: B. Bumann, A. Burrin
+
+611.1
+- 19 -
+
+Powered by TCPDF (www.tcpdf.org)
+
 Titel und Änderungen
-G über die Geschäftsführung und den
+
+Veröffentlichung
+
+Inkrafftreten
+
+Gesetz über die Geschäftsführung und den
 Finanzhaushalt des Kantons und deren
 Kontrolle vom 24. Juni 1980
 1
@@ -1177,45 +1206,55 @@ Art. 39, Abs. 2, 41-43.
 Änderungen vom 15. Dezember 2004: a.: Art.
 40; n.: Art. 15bis - 15quinquies; n.W.: Art. 1,
 3, 3bis, 5, 22 - 24, 26, 28, 31, 33, 34, 44, 45
-
-Veröffentlichung
-GS/VS 1980, 11
-
-Inkrafftreten
-1.5.1981
-
-GS/VS 1992, 43
-
-1.1.1993
-
-GS/VS 1997, 8
-
-1.3.1997
-
-GS/VS 2004, 123
-
-1.12.2004
-
-GS/VS 2005, 45
-
-1.5.2005
-
-611.1
-- 19 5
-
+5
 Änderung vom 10. Mai 2007: n.W.: Art. 22
 6
 Änderung vom 16. Juni 2010: n.: Art. 16bis,
 17bis, 30bis; n.W.: Art. 16, 17, 22, 29, 30,
 31bis
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+7
+Änderung gemäss Art. 71 Ziff. 4 des Gesetzes
+über das Personal des Staates Wallis vom
+19.11.2010
+8
+Änderung vom 16. Dezember 2014 (Dekret
+über die Anwendung der Bestimmungen über
+die Ausgaben- und Schuldenbremse im
+Rahmen des Budgets 2015, Ziff. 3)
 
-Powered by TCPDF (www.tcpdf.org)
+GS/VS 1980, 11
+
+01.05.1981
+
+GS/VS 1992, 43
+
+01.01.1993
+
+GS/VS 1997, 8
+
+01.03.1997
+
+GS/VS 2004, 123
+
+01.12.2004
+
+GS/VS 2005, 45
+
+01.05.2005
 
 Abl. Nr. 24/2007
-
-1.12.2007
-
 Abl. Nr. 28/2010
 
-1.1.2010
+01.12.2007
+01.01.2010
+
+Abl. Nr. 48/2010;
+Abl. Nr. 26/2011
+
+01.07.2011
+
+Abl. Nr. 4/2015;
+Abl. Nr. 18/2015;
+Abl. Nr. 50/2015
+
+01.01.2015
