@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4340/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.11/versions/4444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Staats- und Gemeindesteuern
 
 (Steuergesetz)
 
-Vom 01.12.1985 (Stand 01.01.2015)
+Vom 01.12.1985 (Stand 01.01.2016)
 
 Der Kantonsrat von Solothurn
 
@@ -162,12 +162,12 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, hat jedoch der eine Ehegatte seinen Wohnsitz in einem anderen Kanton oder im Ausland, wird für die Bestimmung des Steuersatzes auf das gesamte Einkommen und Vermögen beider Ehegatten abgestellt. Im übrigen wird der Umfang der Steuerpflicht unter Vorbehalt der Doppelbesteuerungsabkommen nach den Grundsätzen über das Verbot der interkantonalen Doppelbesteuerung abgegrenzt.\*
 
-<sup>2</sup> Einkommen und Vermögen von Kindern unter elterlicher Sorge werden bis zum Beginn des Jahres, in dem sie mündig werden, dem Inhaber der elterlichen Sorge zugerechnet. Steht die elterliche Sorge Eltern, die nicht zusammen veranlagt werden, gemeinsam zu, wird das Einkommen und Vermögen der Kinder jenem Elternteil zugerechnet, der den Kinderabzug nach § 43 Absatz 1 Buchstabe a beanspruchen kann.\*
+<sup>2</sup> Einkommen und Vermögen von Kindern unter elterlicher Sorge werden bis zum Beginn des Jahres, in dem sie volljährig werden, dem Inhaber der elterlichen Sorge zugerechnet. Steht die elterliche Sorge Eltern, die nicht zusammen veranlagt werden, gemeinsam zu, wird das Einkommen und Vermögen der Kinder jenem Elternteil zugerechnet, der den Kinderabzug nach § 43 Absatz 1 Buchstabe a beanspruchen kann.\*
 
 <sup>3</sup> Selbständig besteuert werden
 
 - a) Kinder für Erwerbs- und Ersatzeinkommen sowie für Grundstückgewinne;
-- b) Unmündige, die nicht unter elterlicher Sorge stehen.
+- b)\* Minderjährige, die nicht unter elterlicher Sorge stehen.
 
 ###### § 14<sup>bis</sup>\* 1<sup>bis</sup>. Personen in eingetragener Partnerschaft
 
@@ -219,19 +219,42 @@ beschliesst:
 
 ###### § 20 7. Besteuerung nach dem Aufwand
 
-<sup>1</sup> Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und in der Schweiz keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden Steuerperiode anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten.\*
+<sup>1</sup> Natürliche Personen haben das Recht, anstelle der Einkommens- und Vermögenssteuer eine Steuer nach dem Aufwand zu entrichten, wenn sie\*
 
-<sup>2</sup> Sind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.
+- a)\* nicht das Schweizer Bürgerrecht haben,
+- b)\* erstmals oder nach mindestens zehnjähriger Unterbrechung unbeschränkt steuerpflichtig (§ 8) sind und
+- c)\* in der Schweiz keine Erwerbstätigkeit ausüben.
 
-<sup>3</sup> Die Steuer wird nach dem Aufwand des Steuerpflichtigen und seiner Familie bemessen und nach dem ordentlichen Steuertarif berechnet. Sie muss aber mindestens gleich hoch angesetzt werden wie die nach dem ordentlichen Tarif berechneten Steuern vom schweizerischen Vermögen und vom gesamten Bruttobetrag
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide die Voraussetzungen nach Absatz 1 erfüllen.\*
 
-- a) der Einkünfte aus dem in der Schweiz gelegenen unbeweglichen Vermögen;
-- b)\* der Einkünfte aus dem in der Schweiz angelegten beweglichen Kapitalvermögen mit Einschluss der grundpfändlich gesicherten Forderungen sowie aus der in der Schweiz gelegenen Fahrnis;
-- c) der Einkünfte aus den in der Schweiz verwerteten Urheberrechten, Patenten und ähnlichen Rechten;
-- d) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen;
-- e) der Einkünfte, für die der Steuerpflichtige aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzlich oder teilweise von ausländischen Steuern entlastet wird.
+<sup>3</sup> Die Einkommenssteuer wird nach den jährlichen, in der Bemessungsperiode im In- und Ausland entstandenen Lebenshaltungskosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen bemessen und nach dem ordentlichen Tarif (§ 44 Absatz 1 und 2) berechnet.\*
 
-<sup>4</sup> Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften. Er kann eine von Absatz 3 abweichende Steuerbemessung und Steuerberechnung vorsehen, wenn dies erforderlich ist, um den in den Absätzen 1 und 2 erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen hat.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
+
+<sup>4</sup> Die massgebenden Lebenshaltungskosten betragen\*
+
+- a)\* für Steuerpflichtige mit eigenem Haushalt: das Siebenfache des jährlichen Mietzinses oder des Mietwerts nach § 28;
+- b)\* für die übrigen Steuerpflichtigen: das Dreifache des jährlichen Pensionspreises für Unterkunft und Verpflegung am Ort des Aufenthalts nach § 8;
+- c)\* mindestens jedoch 400 000 Franken.
+
+<sup>5</sup> Die Vermögenssteuer wird nach einem steuerbaren Vermögen bemessen, das mindestens dem Zwanzigfachen der Bemessungsgrundlage von Absatz 3 und 4 entspricht. Sie wird nach dem ordentlichen Tarif (§ 72) berechnet.\*
+
+<sup>6</sup> Die Steuer nach dem Aufwand muss mindestens gleich hoch sein wie die Summe der nach den ordentlichen Tarifen berechneten Einkommens- und Vermögenssteuern vom gesamten Bruttobetrag\*
+
+- a) des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen Einkünften;
+- b) der in der Schweiz gelegenen Fahrnis und von deren Einkünften;
+- c) des in der Schweiz angelegten beweglichen Kapitalvermögens, einschliesslich der grundpfändlich gesicherten Forderungen, und von dessen Einkünften;
+- d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechte und von deren Einkünften;
+- e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen fliessen;
+- f) der Einkünfte, für die die steuerpflichtige Person aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche oder teilweise Entlastung von ausländischen Steuern beansprucht.
+
+<sup>7</sup> Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn die Schweiz diese Einkünfte allein oder mit anderen Einkünften zum Satz des Gesamteinkommens besteuert, so wird die Steuer nicht nur nach den in Absatz 6 bezeichneten Einkünften, sondern auch nach allen aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteilen aus dem Quellenstaat bemessen.\*
+
+<sup>8</sup> Der Regierungsrat erlässt die zur Erhebung der Steuer nach dem Aufwand erforderlichen Vorschriften.\*
 
 ### 2.2.2. Einkommenssteuer
 
@@ -246,6 +269,8 @@ beschliesst:
 ###### § 22 2. Unselbständige Erwerbstätigkeit a) Grundsatz\*
 
 <sup>1</sup> Steuerbar sind alle Einkünfte aus privatrechtlichem oder öffentlich-rechtlichem Arbeitsverhältnis mit Einschluss der Nebeneinkünfte wie Entschädigungen für Sonderleistungen, Tag- und Sitzungsgelder, Provisionen, Zulagen, Dienstalters- und Jubiläumsgeschenke, Gratifikationen, Trinkgelder, Tantiemen, geldwerte Vorteile aus Mitarbeiterbeteiligungen und andere geldwerte Vorteile, soweit sie nicht Auslagenersatz darstellen.\*
+
+<sup>1<sup>bis</sup></sup> Die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, stellen unabhängig von deren Höhe keinen anderen geldwerten Vorteil im Sinne von Absatz 1 dar.\*
 
 <sup>2</sup> …\*
 
@@ -379,7 +404,7 @@ beschliesst:
 - b) einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 - c) Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 - d) Entschädigungen für die Nichtausübung eines Rechts;
-- e)\* Einkünfte aus Lotterien und ähnlichen Veranstaltungen, ausgenommen die Gewinne in Spielbanken gemäss § 32 Buchstabe m.
+- e)\* die einzelnen Gewinne von über 1'000 Franken aus Lotterien und ähnlichen Veranstaltungen, ausgenommen die Gewinne in Spielbanken gemäss § 32 Buchstabe m.
 - f)\* Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung oder Trennung seiner Ehe unter den Voraussetzungen von § 14 Absatz 1 für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
 
 ###### § 32\* II. Steuerfreie Einkünfte
@@ -397,7 +422,7 @@ beschliesst:
 - i) Einkünfte, die aufgrund der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung anfallen;
 - k) Zahlungen für die Deckung von Heilungskosten;
 - l)\* Zahlungen für Sachschäden im beweglichen Privatvermögen;
-- m)\* die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken[^9] erzielten Gewinne.
+- m)\* die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele und Spielbanken[^9] erzielten Gewinne sowie die einzelnen Gewinne bis zu einem Betrag von 1‘000 Franken aus Lotterien und ähnlichen Veranstaltungen.
 
 ###### § 33 III. Ermittlung des Reineinkommens 1. Bei unselbständiger Erwerbstätigkeit
 
@@ -405,10 +430,10 @@ beschliesst:
 
 - a) die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
 - b) die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit;
-- c) die übrigen für die Ausübung des Berufes erforderlichen Kosten;
-- d) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten, nicht jedoch Ausbildungskosten.
+- c)\* die übrigen für die Ausübung des Berufes erforderlichen Kosten; § 41 Absatz 1 Buchstabe p bleibt vorbehalten.
+- d)\* …
 
-<sup>2</sup> Für die Berufskosten gemäss Absatz 1 Buchstaben a - c legt der Regierungsrat Pauschalansätze fest; im Falle von Absatz 1 Buchstaben a und c steht dem Steuerpflichtigen der Nachweis höherer Kosten offen.\*
+<sup>2</sup> Für die Berufskosten gemäss Absatz 1 legt der Regierungsrat Pauschalansätze fest; im Falle von Buchstabe c steht dem Steuerpflichtigen der Nachweis höherer Kosten offen.\*
 
 ###### § 34 2. Bei selbständiger Erwerbstätigkeit a) Im allgemeinen
 
@@ -417,7 +442,8 @@ beschliesst:
 - a) die Abschreibungen, Rückstellungen und Rücklagen nach § 35;
 - b) die eingetretenen und verbuchten Verluste auf Geschäftsvermögen;
 - c) die Zuwendungen an steuerbefreite Einrichtungen der beruflichen Vorsorge zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist.
-- d)\* Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 24 Absatz 5 entfallen.
+- d)\* Zinsen auf Geschäftsschulden sowie Zinsen, die auf Beteiligungen nach § 24 Absatz 5 entfallen;
+- e)\* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>2</sup> Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder ausländische Amtsträger.\*
 
@@ -475,7 +501,11 @@ beschliesst:
   -  an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 90 Absatz 1 Buchstabe i), sowie
   -  an Bund, Kantone, Gemeinden und ihre Anstalten (§ 90 Absatz 1 Buchstaben a-c);
 - m)\* die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Behindertengleichstellungsgesetzes vom 13. Dezember 2002, soweit der Steuerpflichtige die Kosten selber trägt.
-- n)\* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 20'000 Franken an politische Parteien, die im Parteiregister nach Artikel 76a des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^11] eingetragen oder in einem kantonalen Parlament vertreten sind oder in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 % der Stimmen erreicht haben.
+- n)\* die Mitgliederbeiträge und Zuwendungen bis zum Gesamtbetrag von 20'000 Franken an politische Parteien, die im Parteiregister nach Artikel 76a des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^11] eingetragen oder in einem kantonalen Parlament vertreten sind oder in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3% der Stimmen erreicht haben;
+- o)\* von den einzelnen Gewinnen aus Lotterien oder ähnlichen Veranstaltungen (§ 31 Buchstabe e) werden 5%, jedoch höchstens 5‘000 Franken, als Einsatzkosten abgezogen;
+- p)\* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich der Umschulungskosten, bis zum Gesamtbetrag von 12‘000 Franken, sofern
+  -  ein erster Abschluss auf der Sekundarstufe II vorliegt, oder
+  -  das 20. Lebensjahr vollendet ist und es sich nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
 
 <sup>2</sup> Abziehbar sind ferner die Einlagen, Prämien und Beiträge für Lebensversicherungen, Kranken- und Unfallversicherung, die nicht unter Absatz 1 Buchstabe g fallen,\*
 
@@ -507,13 +537,13 @@ Diesen Leistungen sind Zinsen von Sparkapitalien des Steuerpflichtigen und der v
 
 <sup>1</sup> Vom Reineinkommen werden abgezogen\*
 
-- a)\* 6'000 Franken für jedes minderjährige oder in beruflicher Ausbildung stehende Kind, für dessen Unterhalt der Steuerpflichtige sorgen muss. Der Abzug kann nicht beansprucht werden für Kinder, für die der Steuerpflichtige Unterhaltsbeiträge nach § 41 Absatz 1 Buchstabe f leistet. Bei getrennt besteuerten Eltern steht der Abzug dem Elternteil zu, der die elterliche Sorge innehat. Üben sie die elterliche Sorge gemeinsam aus und werden keine Unterhaltsbeiträge nach § 41 Absatz 1 Buchstabe f für das Kind geltend gemacht, wird der Abzug hälftig auf die beiden Eltern aufgeteilt. Ist das Kind mündig, hat derjenige Elternteil Anspruch auf den Abzug, der für den Unterhalt des Kindes überwiegend aufkommt.
+- a)\* 6'000 Franken für jedes minderjährige oder in beruflicher Ausbildung stehende Kind, für dessen Unterhalt der Steuerpflichtige sorgen muss. Der Abzug kann nicht beansprucht werden für Kinder, für die der Steuerpflichtige Unterhaltsbeiträge nach § 41 Absatz 1 Buchstabe f leistet. Bei getrennt besteuerten Eltern steht der Abzug dem Elternteil zu, der die elterliche Sorge innehat. Üben sie die elterliche Sorge gemeinsam aus und werden keine Unterhaltsbeiträge nach § 41 Absatz 1 Buchstabe f für das Kind geltend gemacht, wird der Abzug hälftig auf die beiden Eltern aufgeteilt. Ist das Kind volljährig, hat derjenige Elternteil Anspruch auf den Abzug, der für den Unterhalt des Kindes überwiegend aufkommt.
 - b)\* …
 - c) …
 - d)\* 2'000 Franken für jede erwerbsunfähige oder beschränkt erwerbsfähige und unterstützungsbedürftige Person, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzuges beiträgt. Der Abzug kann nicht beansprucht werden für den Ehegatten und für Kinder, für die ein Abzug nach Buchstabe a oder nach § 41 Absatz 1 Buchstabe f gewährt wird, sowie für Personen mit Wohnsitz im Ausland, für die keine Unterstützungspflicht im Sinne von Artikel 328 ZGB[^12] besteht.
 - e)\* 4'200 Franken für jede dauernd pflegebedürftige Person, die im Haushalt des Steuerpflichtigen lebt. Der Abzug kann nicht beansprucht werden für den Steuerpflichtigen, seinen Ehegatten oder seine Kinder.
 - f) Bis 5'000 Franken für jede selbständig steuerpflichtige Person mit ungenügendem Reineinkommen, die selbst oder deren Ehegatte zum Bezug einer Rente der eidgenössischen Alters- und Hinterlassenen- oder Invalidenversicherung berechtigt ist.
-- g)\* 4'200 Franken für Werkstudenten.
+- g)\* …
 
 <sup>2</sup> Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt. Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden die Sozialabzüge anteil-mässig gewährt; für die Bestimmung des Steuersatzes werden sie voll angerechnet.\*
 
@@ -550,7 +580,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 ###### § 45 2. Teuerung und kalte Progression
 
-<sup>1</sup> Der Regierungsrat passt bei jedem Anstieg der Teuerung um 5% seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung die Tarifstufen in § 44, die allgemeinen Abzüge in § 41 und die Sozialabzüge in § 43 dem Stand des Landesindexes der Konsumentenpreise an.\*
+<sup>1</sup> Der Regierungsrat passt bei jedem Anstieg der Teuerung um 5% seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung die Tarifstufen in § 44, die allgemeinen Abzüge in § 41 und die Sozialabzüge in § 43 sowie den Mindestbetrag in § 20 Absatz 4 dem Stand des Landesindexes der Konsumentenpreise an.\*
 
 <sup>2</sup> Massgebend ist der Indexstand ein Jahr vor Beginn der Steuerperiode, erstmals am 31. Dezember 2008; die Anpassung erfolgt frühestens auf die Steuerperiode 2010.\*
 
@@ -558,7 +588,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 
 <sup>1</sup> Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen oder Kapitalabfindungen bei Beendigung eines Dienstverhältnisses, so wird die Einkommenssteuer unter Berücksichtigung der übrigen Einkünfte und der zulässigen Abzüge zu dem Steuersatz berechnet, der sich ergäbe, wenn anstelle der einmaligen Einkünfte eine entsprechende jährliche Leistung ausgerichtet würde.
 
-###### § 47\* b) Kapitalleistungen, Kapitalzahlungen und Liquidationsgewinne mit Vorsorgecharakter
+###### § 47\* b) Kapitalleistungen und Kapitalzahlungen\*
 
 <sup>1</sup> Von den übrigen Einkünften werden ausgeschieden und gesondert besteuert
 
@@ -839,7 +869,7 @@ Für Einkommen ab 310‘000 Franken beträgt die Steuer 10,50% des gesamten Eink
 - b) 60'000 Franken für die andern Steuerpflichtigen;
 - c)\* 20'000 Franken für jedes Kind und jede erwerbsunfähige oder beschränkt erwerbsfähige Person, für die ein Abzug nach § 43 Absatz 1 Buchstabe a oder d gewährt wird, die Hälfte, wenn der Abzug nach § 43 Absatz 1 Buchstabe a auf die Eltern aufgeteilt wird.
 
-<sup>2</sup> Für Steuerpflichtige mit ungenügendem Reineinkommen und einem Reinvermögen von nicht mehr als 200’000 Franken, die oder deren Ehegatten erwerbsunfähig oder beschränkt erwerbsfähig sind, werden die Sozialabzüge verdoppelt.
+<sup>2</sup> Für Steuerpflichtige mit ungenügendem Reineinkommen und einem Reinvermögen von nicht mehr als 200’000 Franken, die oder deren Ehegatten zum Bezug einer Rente der eidgenössischen Alters- und Hinterlassenen- oder Invalidenversicherung berechtigt sind, werden die Sozialabzüge verdoppelt.\*
 
 <sup>3</sup> Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.\*
 
@@ -1042,7 +1072,8 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 - b)\* die Abschreibungen, Rückstellungen, Verluste, Zuwendungen und Rücklagen im Sinne von §§ 34 und 35;
 - c) a)Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
 - d)\* die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf ihre öffentlichen oder gemeinnützigen Zwecke von der Steuerpflicht befreit sind (§ 90 Absatz 1 Buchstabe i) sowie an Bund, Kantone, Gemeinden und ihre Anstalten (§ 90 Absatz 1 Buchstaben a-c), soweit die Leistungen insgesamt 20% des Reingewinns nicht übersteigen;
-- e)\* die nachgewiesenen und unentgeltlichen Zuwendungen an politische Parteien, die sich im Kanton an den letzten eidgenössischen oder kantonalen Wahlen beteiligt haben, soweit diese Zuwendungen insgesamt 15’000 Franken nicht übersteigen.
+- e)\* die nachgewiesenen und unentgeltlichen Zuwendungen an politische Parteien, die sich im Kanton an den letzten eidgenössischen oder kantonalen Wahlen beteiligt haben, soweit diese Zuwendungen insgesamt 15’000 Franken nicht übersteigen;
+- f)\* die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.
 
 <sup>2</sup> Für Ersatzbeschaffungen gilt § 36. Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 % des Grund- oder Stammkapitals oder mindestens 10 % des Gewinns und der Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens eines Jahres im Besitze der Kapitalgesellschaft oder Genossenschaft war.\*
 
@@ -1099,6 +1130,8 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 <sup>1</sup> Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren können abgezogen werden, soweit sie bei der Berechnung des steuerbaren Reingewinnes dieser Jahre nicht berücksichtigt werden konnten.\*
 
 <sup>2</sup> Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die nicht Kapitaleinlagen nach § 93 Absatz 1 Buchstabe a sind, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden und noch nicht mit Gewinn verrechnet worden sind.
+
+<sup>3</sup> Verluste aus dem gewinnsteuerfreien Bereich können nicht mit Gewinnen der steuerbaren Sparten verrechnet werden. Ebenso ist die Verrechnung ausgeschlossen, wenn eine bisher von der Gewinnsteuerpflicht befreite juristische Person für ihre Gewinne neu ordentlich besteuert wird.\*
 
 ###### § 97\* II. Steuerberechnung 1. Kapitalgesellschaften und Genossenschaften im allgemeinen
 
@@ -1340,13 +1373,13 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Im Ausland wohnhafte Empfänger von Pensionen, Ruhegehältern oder anderen Vergütungen, die sie aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz oder Betriebsstätte im Kanton erhalten, sind für diese Leistungen steuerpflichtig.\*
 
-<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; bei Kapitalleistungen wird sie nach § 47 Absatz 2 berechnet.\*
+<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; bei Kapitalleistungen legt der Regierungsrat einen einheitlichen Tarif fest. Er berücksichtigt dabei § 47 Absatz 2 und die direkte Bundessteuer.\*
 
 ###### § 115<sup>sexies</sup> VI. Empfänger von privatrechtlichen Vorsorgeleistungen
 
 <sup>1</sup> Im Ausland wohnhafte Empfänger von Leistungen aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte im Kanton sind hierfür steuerpflichtig.
 
-<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; bei Kapitalleistungen wird sie nach § 47 Absatz 2 berechnet.\*
+<sup>2</sup> Die Steuer auf periodischen Leistungen beträgt 5% der Bruttoeinkünfte; bei Kapitalleistungen legt der Regierungsrat einen einheitlichen Tarif fest. Er berücksichtigt dabei § 47 Absatz 2 und die direkte Bundessteuer.\*
 
 ###### § 115<sup>septies</sup> VII. Arbeitnehmer bei internationalen Transporten
 
@@ -1392,9 +1425,9 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Für die Veranlagung der natürlichen Personen wird der Kanton in Veranlagungskreise eingeteilt, deren Anzahl und Umfang vom Regierungsrat bestimmt werden.
 
-<sup>2</sup> Für jeden Veranlagungskreis besteht eine Veranlagungsbehörde unter der Leitung des Steuerpräsidenten.
+<sup>2</sup> Für jeden Veranlagungskreis besteht eine Veranlagungsbehörde, der ein Leiter vorsteht.\*
 
-<sup>3</sup> Die Anstellung der Steuerpräsidenten und der Stellvertreter richtet sich nach der Gesetzgebung über das Staatspersonal.\*
+<sup>3</sup> …\*
 
 <sup>4</sup> Die Veranlagungsbehörde veranlagt die Steuern der natürlichen Personen. Den im Gemeindesteuerreglement bezeichneten Behörden der beteiligten Einwohnergemeinden ist auf Begehren Akteneinsicht zu gewähren.
 
@@ -1408,7 +1441,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 <sup>1</sup> Jede Einwohnergemeinde bestellt einen Staatssteuerregisterführer.
 
-<sup>2</sup> Der Staatssteuerregisterführer bereitet nach Weisung des Kantonalen Steueramtes und des Steuerpräsidenten die Veranlagung vor.\*
+<sup>2</sup> Der Staatssteuerregisterführer bereitet nach Weisung des Kantonalen Steueramtes und des Leiters der Veranlagungsbehörde die Veranlagung vor.\*
 
 <sup>3</sup> Der Staatssteuerregisterführer kann der Veranlagungsbehörde Einschätzungsvorschläge unterbreiten.
 
@@ -1493,7 +1526,7 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 
 ###### § 133 III. Vertretung
 
-<sup>1</sup> Kinder werden im Steuerverfahren durch den Inhaber der elterlichen Sorge vertreten, soweit sie nicht selbständig steuerpflichtig sind. Der Vormund vertritt das Mündel.\*
+<sup>1</sup> Kinder werden im Steuerverfahren durch den Inhaber der elterlichen Sorge vertreten, soweit sie nicht selbständig steuerpflichtig sind. Der Vormund vertritt das bevormundete Kind.\*
 
 <sup>2</sup> Der Steuerpflichtige kann sich vor den mit dem Vollzug dieses Gesetzes betrauten Behörden vertreten lassen, soweit seine persönliche Mitwirkung nicht notwendig ist.
 
@@ -1794,6 +1827,8 @@ Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 ###### § 164<sup>bis</sup> VI. Beschwerde an das Bundesgericht\*
 
 <sup>1</sup> Gegen Entscheide des Kantonalen Steuergerichtes können der Steuerpflichtige, das Kantonale Steueramt und die Eidgenössische Steuerverwaltung beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.\*
+
+<sup>1<sup>bis</sup></sup> Die Einwohnergemeinden sind zur Beschwerde berechtigt, wenn sie am Verfahren vor dem Kantonalen Steuergericht teilgenommen haben.\*
 
 <sup>2</sup> Im Verfahren betreffend Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
 
@@ -2336,7 +2371,7 @@ wird mit Busse bestraft.\*
 
 ###### § 218 II. Abgabepflicht
 
-<sup>1</sup> Abgabepflichtig sind die Erben.
+<sup>1</sup> Abgabepflichtig sind die Erben, im Fall von § 217 Absatz 2 die Empfänger.\*
 
 <sup>2</sup> Die Abgabepflicht besteht, wenn
 
@@ -2926,6 +2961,16 @@ Für Einkommen ab 601'898 Franken beträgt die Steuer 11,55% vom gesamten Einkom
 
 <sup>1</sup> § 172<sup>bis</sup> ist auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, nicht anwendbar.
 
+# 10. Übergangsbestimmungen zur Teilrevision 2016\*
+
+###### § 287\* 1. Besteuerung nach dem Aufwand
+
+<sup>1</sup> Für natürliche Personen, die im Zeitpunkt des Inkrafttretens der Änderung von § 20 nach dem Aufwand besteuert wurden, gilt während fünf Jahren weiterhin § 20 des bisherigen Rechts.
+
+###### § 288\* 2. Steuerstrafrecht
+
+<sup>1</sup> Für die Beurteilung von Straftaten, die in Steuerperioden vor Inkrafttreten der Änderung der §§ 198, 200, 201 und 203 begangen wurden, ist das neue Recht anwendbar, sofern dieses milder ist als das in jenen Steuerperioden geltende Recht.
+
 GS 90, 185
 
 # \* Änderungstabelle - Nach Beschluss
@@ -3366,6 +3411,57 @@ GS 90, 185
 | 28.08.2012 | 01.01.2013 | § 214 Abs. 2 | geändert | GS 2012, 51 |
 | 28.08.2012 | 01.01.2013 | § 242 Abs. 2 | eingefügt | GS 2012, 51 |
 | 26.08.2014 | 01.01.2015 | § 73 Abs. 1 | geändert | GS 2014, 33 |
+| 23.06.2015 | 01.01.2016 | § 14 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 14 Abs. 3, b) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 1, a) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 1, b) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 1, c) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 3 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 3, a) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 3, b) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 3, c) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 3, d) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 3, e) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 4 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 4, a) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 4, b) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 4, c) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 5 | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 6 | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 7 | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 20 Abs. 8 | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 22 Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 31 Abs. 1, e) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 32 Abs. 1, m) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 33 Abs. 1, c) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 33 Abs. 1, d) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 33 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 34 Abs. 1, d) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 34 Abs. 1, e) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 41 Abs. 1, n) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 41 Abs. 1, o) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 41 Abs. 1, p) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 43 Abs. 1, a) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 43 Abs. 1, g) | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 45 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 47 | Sachüberschrift geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 71 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 92 Abs. 1, e) | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 92 Abs. 1, f) | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 96 Abs. 3 | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 115<sup>quinquies</sup> Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 115<sup>sexies</sup> Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 121 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 121 Abs. 3 | aufgehoben | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 124 Abs. 2 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 133 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 164<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 218 Abs. 1 | geändert | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | Titel 10. | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 287 | eingefügt | GS 2015, 27 |
+| 23.06.2015 | 01.01.2016 | § 288 | eingefügt | GS 2015, 27 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3393,6 +3489,8 @@ GS 90, 185
 | § 14 Abs. 1 | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 14 Abs. 1<sup>bis</sup> | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | § 14 Abs. 2 | 13.12.2000 | 01.01.2001 | geändert | - |
+| § 14 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 14 Abs. 3, b) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 14<sup>bis</sup> | 28.06.2006 | 01.01.2007 | eingefügt | - |
 | § 15 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 18 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
@@ -3402,9 +3500,29 @@ GS 90, 185
 | § 19 Abs. 2, a) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 19 Abs. 2, c) | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | § 20 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 20 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 20 Abs. 1, a) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 1, b) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 1, c) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 20 Abs. 3 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 20 Abs. 3, a) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
 | § 20 Abs. 3, b) | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 20 Abs. 3, b) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
+| § 20 Abs. 3, c) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
+| § 20 Abs. 3, d) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
+| § 20 Abs. 3, e) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
+| § 20 Abs. 4 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 20 Abs. 4, a) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 4, b) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 4, c) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 5 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 6 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 7 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 20 Abs. 8 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 22 | 28.08.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 51 |
 | § 22 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
+| § 22 Abs. 1<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 22 Abs. 2 | 30.06.1999 | 01.01.2001 | aufgehoben | - |
 | § 22 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 22<sup>bis</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
@@ -3432,6 +3550,7 @@ GS 90, 185
 | § 30 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 30 Abs. 3 | 30.06.1999 | 01.01.2001 | eingefügt | - |
 | § 31 Abs. 1, e) | 13.12.2000 | 01.01.2001 | geändert | - |
+| § 31 Abs. 1, e) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 31 Abs. 1, f) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 32 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 32 Abs. 1, b) | 30.06.1999 | 01.01.2001 | geändert | - |
@@ -3439,9 +3558,15 @@ GS 90, 185
 | § 32 Abs. 1, f) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 32 Abs. 1, l) | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 32 Abs. 1, m) | 13.12.2000 | 01.01.2001 | eingefügt | - |
+| § 32 Abs. 1, m) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 33 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 33 Abs. 1, c) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 33 Abs. 1, d) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
 | § 33 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
+| § 33 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 34 Abs. 1, d) | 30.06.1999 | 01.01.2001 | eingefügt | - |
+| § 34 Abs. 1, d) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 34 Abs. 1, e) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 34 Abs. 2 | 13.12.2000 | 01.01.2001 | eingefügt | - |
 | § 35 Abs. 3 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 36 | 30.06.1999 | 01.01.2001 | totalrevidiert | - |
@@ -3464,24 +3589,31 @@ GS 90, 185
 | § 41 Abs. 1, l) | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 41 Abs. 1, m) | 04.05.2005 | 01.01.2006 | eingefügt | - |
 | § 41 Abs. 1, n) | 17.03.2010 | 01.01.2011 | eingefügt | - |
+| § 41 Abs. 1, n) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 41 Abs. 1, o) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 41 Abs. 1, p) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 41 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 41 Abs. 2, a) | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 41 Abs. 2, b) | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 41 Abs. 4 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 43 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 43 Abs. 1, a) | 17.03.2010 | 01.01.2011 | geändert | - |
+| § 43 Abs. 1, a) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 43 Abs. 1, b) | 21.10.2007 | 01.01.2008 | aufgehoben | - |
 | § 43 Abs. 1, d) | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 43 Abs. 1, e) | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 43 Abs. 1, g) | 22.05.2002 | 01.01.2004 | geändert | - |
+| § 43 Abs. 1, g) | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
 | § 43 Abs. 2 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 44 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
 | § 44 Abs. 3 | 17.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 45 Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 45 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 45 Abs. 2 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 46 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
 | § 46 | 13.12.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 47 | 12.06.1994 | 01.01.1995 | totalrevidiert | - |
+| § 47 | 23.06.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 27 |
 | § 47 Abs. 1, c) | 17.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 47 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
 | § 47 Abs. 5 | 17.03.2010 | 01.01.2011 | aufgehoben | - |
@@ -3535,6 +3667,7 @@ GS 90, 185
 | § 71 Abs. 1, c) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 71 Abs. 1, c) | 13.12.2000 | 01.01.2001 | geändert | - |
 | § 71 Abs. 1, c) | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
+| § 71 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 71 Abs. 3 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 72 | 21.10.2007 | 01.01.2008 | totalrevidiert | - |
 | § 72 Abs. 1 | 21.10.2007 | 01.01.2012 | geändert | GS 102, 221 |
@@ -3579,6 +3712,8 @@ GS 90, 185
 | § 92 Abs. 1, b) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 92 Abs. 1, d) | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 92 Abs. 1, e) | 12.06.1994 | 01.01.1995 | eingefügt | - |
+| § 92 Abs. 1, e) | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
+| § 92 Abs. 1, f) | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 92 Abs. 2 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 92 Abs. 3 | 13.12.2000 | 01.01.2001 | eingefügt | - |
 | § 92<sup>bis</sup> | 17.03.2010 | 01.01.2011 | totalrevidiert | - |
@@ -3590,6 +3725,7 @@ GS 90, 185
 | § 95 Abs. 2<sup>bis</sup> | 30.06.1999 | 01.01.2001 | eingefügt | - |
 | § 95 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 96 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 96 Abs. 3 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 97 | 22.05.2002 | 01.01.2004 | totalrevidiert | - |
 | § 97 Abs. 1 | 21.10.2007 | 01.01.2012 | geändert | GS 102, 221 |
 | § 98 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
@@ -3635,18 +3771,24 @@ GS 90, 185
 | § 115<sup>ter</sup> Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 115<sup>quinquies</sup> Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 115<sup>quinquies</sup> Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
+| § 115<sup>quinquies</sup> Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 115<sup>sexies</sup> Abs. 2 | 04.05.2005 | 01.01.2006 | geändert | - |
+| § 115<sup>sexies</sup> Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 115<sup>octies</sup> | 28.08.2012 | 01.01.2013 | eingefügt | GS 2012, 51 |
 | § 116 Abs. 1 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 119 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 121 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 121 Abs. 3 | 08.11.2000 | 01.08.2001 | geändert | - |
+| § 121 Abs. 3 | 23.06.2015 | 01.01.2016 | aufgehoben | GS 2015, 27 |
 | § 122 | 12.06.1994 | 01.01.1995 | aufgehoben | - |
 | § 124 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
+| § 124 Abs. 2 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 130<sup>bis</sup> | 13.12.2000 | 01.01.2001 | eingefügt | - |
 | § 132 Abs. 1 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 132 Abs. 2 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 132 Abs. 3 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 133 Abs. 1 | 30.06.1999 | 01.01.2001 | geändert | - |
+| § 133 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 133 Abs. 3 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 138 Abs. 1 | 04.05.2005 | 01.01.2006 | geändert | - |
 | § 138 Abs. 2 | 22.05.2002 | 01.01.2004 | geändert | - |
@@ -3682,6 +3824,7 @@ GS 90, 185
 | § 159<sup>bis</sup> | 21.10.2007 | 01.01.2008 | eingefügt | - |
 | § 164<sup>bis</sup> | 21.10.2007 | 01.01.2008 | Sachüberschrift geändert | - |
 | § 164<sup>bis</sup> Abs. 1 | 21.10.2007 | 01.01.2008 | geändert | - |
+| § 164<sup>bis</sup> Abs. 1<sup>bis</sup> | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 | § 164<sup>bis</sup> Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 165 Abs. 1, b) | 30.06.1999 | 01.01.2001 | geändert | - |
 | § 165 Abs. 1, d) | 22.05.2002 | 01.01.2004 | geändert | - |
@@ -3766,6 +3909,7 @@ GS 90, 185
 | § 214 Abs. 2 | 28.08.2012 | 01.01.2013 | geändert | GS 2012, 51 |
 | § 215 Abs. 4 | 21.10.2007 | 01.01.2008 | geändert | - |
 | § 217 Abs. 2 | 17.03.2010 | 01.01.2011 | eingefügt | - |
+| § 218 Abs. 1 | 23.06.2015 | 01.01.2016 | geändert | GS 2015, 27 |
 | § 220 Abs. 1 | 17.03.2010 | 01.01.2011 | geändert | - |
 | § 220 Abs. 3 | 12.06.1994 | 01.01.1995 | geändert | - |
 | § 220 Abs. 4 | 17.03.2010 | 01.01.2011 | geändert | - |
@@ -3805,6 +3949,9 @@ GS 90, 185
 | Titel 8. | 22.05.2002 | 01.01.2004 | eingefügt | - |
 | Titel 9. | 04.05.2005 | 01.01.2006 | eingefügt | - |
 | § 286 | 17.03.2010 | 01.01.2011 | eingefügt | - |
+| Titel 10. | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 287 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
+| § 288 | 23.06.2015 | 01.01.2016 | eingefügt | GS 2015, 27 |
 
 [^1]: Es gilt die Kantonsverfassung vom 8. Juni 1986.
 [^2]: SR 192.12.
