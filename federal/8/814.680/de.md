@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Verordnung vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV)"
 short: "AltlV"
 lang: "de"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20150301-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.680
 
 (Altlasten-Verordnung, AltlV)
-vom 26. August 1998 (Stand am 1. März 2015)
+vom 26. August 1998 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32c Absatz 1 zweiter Satz und 39 Absatz 1 des Umweltschutzgesetzes vom 7. Oktober 19831 (USG),
@@ -211,6 +211,12 @@ b.
 
 die umweltgefährdenden Stoffe beseitigt worden sind.
 
+Art. 6a2
+
+Koordination mit der Richt- und Nutzungsplanung
+
+Die Behörde berücksichtigt den Kataster in ihrer Richt- und Nutzungsplanung.
+
 3. Abschnitt: Überwachungs- und Sanierungsbedürftigkeit
 Art. 7
 
@@ -221,6 +227,17 @@ Voruntersuchung
 bedürftigen Standorte innert angemessener Frist die Durchführung einer Voruntersuchung, die in der Regel aus einer historischen und einer technischen Untersuchung
 besteht. Damit werden die für die Beurteilung der Überwachungs- und Sanierungsbedürftigkeit erforderlichen Angaben (Art. 8) ermittelt und im Hinblick auf die
 Gefährdung der Umwelt bewertet (Gefährdungsabschätzung).
+2
+
+Eingefügt durch Anhang 6 Ziff. 9 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit
+1. Jan. 2016 (AS 2015 5699).
+
+3
+
+814.680
+
+Schutz des ökologischen Gleichgewichts
+
 2 Mit der historischen Untersuchung werden die möglichen Ursachen für die Belas-
 
 tung des Standorts ermittelt, insbesondere:
@@ -228,12 +245,7 @@ a.
 
 die Vorkommnisse und die zeitliche und räumliche Entwicklung der Tätigkeiten am Standort;
 
-3
-
-814.680
 b.
-
-Schutz des ökologischen Gleichgewichts
 
 die Verfahren, nach denen am Standort mit umweltgefährdenden Stoffen
 umgegangen worden ist.
@@ -288,27 +300,24 @@ c.
 
 bei Grundwasser ausserhalb des Gewässerschutzbereichs Au: im Abstrombereich unmittelbar beim Standort die Konzentration von Stoffen, die vom
 Standort stammen, 40 Prozent eines Konzentrationswertes nach Anhang 1
-überschreitet.2
+überschreitet.3
 
 1bis Steht bei einem Standort nach mehrjähriger Überwachung fest, dass aufgrund
 des Verlaufs der Schadstoffkonzentration und der Standorteigenschaften mit grosser
-Wahrscheinlichkeit kein Sanierungsbedarf nach Absatz 2 zu erwarten ist, so ist der
-Standort nicht mehr überwachungsbedürftig.3
 
-2
 3
 
 4
 
 Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 2905).
-Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 2905).
 
 Altlasten-Verordnung
 
 814.680
 
+Wahrscheinlichkeit kein Sanierungsbedarf nach Absatz 2 zu erwarten ist, so ist der
+Standort nicht mehr überwachungsbedürftig.4
 2 Ein belasteter Standort ist hinsichtlich des Schutzes des Grundwassers sanierungs-
 
 bedürftig, wenn:
@@ -316,8 +325,8 @@ a.
 
 bei Grundwasserfassungen, die im öffentlichen Interesse liegen, vom Standort stammende Stoffe festgestellt werden, die Gewässer verunreinigen können;
 
-b.4 bei Grundwasser im Gewässerschutzbereich Au5: im Abstrombereich unmittelbar beim Standort die Konzentration von Stoffen, die vom Standort stammen, die Hälfte eines Konzentrationswerts nach Anhang 1 überschreitet;
-c.6 bei Grundwasser ausserhalb des Gewässerschutzbereichs Au: im Abstrombereich unmittelbar beim Standort die Konzentration von Stoffen, die vom
+b.5 bei Grundwasser im Gewässerschutzbereich Au6: im Abstrombereich unmittelbar beim Standort die Konzentration von Stoffen, die vom Standort stammen, die Hälfte eines Konzentrationswerts nach Anhang 1 überschreitet;
+c.7 bei Grundwasser ausserhalb des Gewässerschutzbereichs Au: im Abstrombereich unmittelbar beim Standort die Konzentration von Stoffen, die vom
 Standort stammen, das Zweifache eines Konzentrationswerts nach Anhang 1
 überschreitet; oder
 d.
@@ -330,7 +339,7 @@ Schutz der oberirdischen Gewässer
 
 1 Ein belasteter Standort ist unter Vorbehalt von Absatz 1bis hinsichtlich des Schut-
 
-zes oberirdischer Gewässer überwachungsbedürftig, wenn:7
+zes oberirdischer Gewässer überwachungsbedürftig, wenn:8
 a.
 
 im Eluat des Materials des Standortes, das auf ein oberirdisches Gewässer
@@ -345,19 +354,17 @@ von Stoffen, die vom Standort stammen, einen Konzentrationswert nach Anhang 1 ü
 1bis Steht bei einem Standort nach mehrjähriger Überwachung fest, dass aufgrund
 des Verlaufs der Schadstoffkonzentration und der Standorteigenschaften mit grosser
 Wahrscheinlichkeit kein Sanierungsbedarf nach Absatz 2 zu erwarten ist, so ist der
-Standort nicht mehr überwachungsbedürftig.8
-2 Ein belasteter Standort ist hinsichtlich des Schutzes oberirdischer Gewässer sanierungsbedürftig, wenn:
-
-a.
+Standort nicht mehr überwachungsbedürftig.9
 
 4
 5
 6
 7
 8
+9
 
-im Wasser, das in ein oberirdisches Gewässer gelangt, die Konzentration
-von Stoffen, die vom Standort stammen, das Zehnfache eines Konzentrationswertes nach Anhang 1 überschreitet; oder
+Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Aug. 2012
+(AS 2012 2905).
 Fassung gemäss Anhang 5 Ziff. 5 der Gewässerschutzverordnung vom 28. Okt. 1998,
 in Kraft seit 1. Jan. 1999 (AS 1998 2863).
 Nach Art. 29 Abs. 1 Bst. a der Gewässerschutzverordnung vom 28. Okt. 1998
@@ -372,9 +379,17 @@ Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Aug. 2012
 5
 
 814.680
-b.
 
 Schutz des ökologischen Gleichgewichts
+
+2 Ein belasteter Standort ist hinsichtlich des Schutzes oberirdischer Gewässer sanierungsbedürftig, wenn:
+
+a.
+
+im Wasser, das in ein oberirdisches Gewässer gelangt, die Konzentration
+von Stoffen, die vom Standort stammen, das Zehnfache eines Konzentrationswertes nach Anhang 1 überschreitet; oder
+
+b.
 
 er nach Absatz 1 Buchstabe a überwachungsbedürftig ist und wegen eines
 ungenügenden Rückhalts oder Abbaus von Stoffen, die vom Standort stammen, eine konkrete Gefahr einer Verunreinigung oberirdischer Gewässer besteht.
@@ -386,7 +401,7 @@ Schutz vor Luftverunreinigungen
 Ein belasteter Standort ist hinsichtlich des Schutzes von Personen vor Luftverunreinigungen sanierungsbedürftig, wenn seine Porenluft einen Konzentrationswert nach
 Anhang 2 überschreitet und die vom Standort ausgehenden Emissionen an Orte
 gelangen, wo sich Personen regelmässig während längerer Zeit aufhalten können.
-Art. 129
+Art. 1210
 
 Schutz vor Belastungen des Bodens
 
@@ -398,7 +413,7 @@ verfügt wurde.
 2 Böden, die nach Absatz 1 nicht sanierungsbedürftig sind, obwohl sie belastete Stand-
 
 orte oder Teile davon sind, und Einwirkungen von belasteten Standorten auf Böden
-werden gemäss der Verordnung vom 1. Juli 199810 über Belastungen des Bodens
+werden gemäss der Verordnung vom 1. Juli 199811 über Belastungen des Bodens
 beurteilt.
 Art. 13
 
@@ -409,14 +424,14 @@ Vorgehen der Behörde
 ein Konzept zur Überwachung erstellt wird und diejenigen Massnahmen getroffen
 werden, mit denen eine konkrete Gefahr schädlicher oder lästiger Einwirkungen
 festgestellt werden kann, bevor sich diese verwirklicht. Die Überwachungsmassnahmen müssen so lange durchgeführt werden, bis nach den Artikeln 9–12 keine
-Überwachungsbedürftigkeit mehr besteht.11
+Überwachungsbedürftigkeit mehr besteht.12
 2 Ist ein belasteter Standort sanierungsbedürftig (Altlast), so verlangt die Behörde,
 
 dass:
 
-9
 10
 11
+12
 
 6
 
@@ -480,7 +495,7 @@ b.
 
 sonst unverhältnismässige Kosten anfallen würden; und
 
-c.12 die Nutzbarkeit von Grundwasser im Gewässerschutzbereich Au gewährleistet ist, oder wenn oberirdische Gewässer, die mit Grundwasser ausserhalb
+c.13 die Nutzbarkeit von Grundwasser im Gewässerschutzbereich Au gewährleistet ist, oder wenn oberirdische Gewässer, die mit Grundwasser ausserhalb
 des Gewässerschutzbereichs Au in Verbindung stehen, die Anforderungen
 der Gewässerschutzgesetzgebung an die Wasserqualität erfüllen.
 3 Bei der Sanierung zum Schutz der oberirdischen Gewässer wird vom Ziel abgewi-
@@ -505,7 +520,7 @@ tigt oder unmittelbar gefährdet ist.
 5 Aufgrund der Detailuntersuchung beurteilt die Behörde die Ziele und die Dring-
 
 lichkeit der Sanierung.
-12
+13
 
 Fassung gemäss Anhang 5 Ziff. 5 der Gewässerschutzverordnung vom 28. Okt. 1998,
 in Kraft seit 1. Jan. 1999 (AS 1998 2863).
@@ -517,7 +532,7 @@ in Kraft seit 1. Jan. 1999 (AS 1998 2863).
 Schutz des ökologischen Gleichgewichts
 
 5. Abschnitt: Sanierung
-Art. 1613
+Art. 1614
 
 Sanierungsmassnahmen
 
@@ -555,7 +570,7 @@ die nach der Sanierung verbleibende Umweltgefährdung;
 d.
 
 die Anteile an der Verursachung der Altlast, wenn der oder die Sanierungspflichtige eine Verfügung über die Kostenverteilung verlangt (Art. 32d
-Abs. 314 USG).
+Abs. 315 USG).
 
 Art. 18
 
@@ -589,13 +604,13 @@ ob die Voraussetzungen zum Abweichen vom Sanierungsziel nach Artikel
 
 2 Gestützt auf die Beurteilung legt sie in einer Verfügung insbesondere fest:
 
-13
 14
+15
 
 8
 
 Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
-Jetzt: Abs. 4
+Siehe heute: Abs. 4
 
 Altlasten-Verordnung
 
@@ -614,7 +629,7 @@ c.
 
 weitere Auflagen und Bedingungen zum Schutz der Umwelt.
 
-Art. 1915
+Art. 1916
 
 Erfolgskontrolle
 
@@ -639,7 +654,7 @@ Dritte verpflichten, wenn diese die Belastung des Standortes durch ihr Verhalten
 verursacht haben.
 
 7. Abschnitt: Schlussbestimmungen
-Art. 2116
+Art. 2117
 
 Vollzug
 
@@ -647,11 +662,11 @@ Vollzug
 
 Bund überträgt. Sie melden dem BAFU jeweils zum Ende des Kalenderjahres die
 Angaben nach den Artikeln 5 Absatz 3 und 6 sowie die Angaben für die sanierten
-Standorte nach Artikel 17.17
+Standorte nach Artikel 17.18
 
-15
 16
 17
+18
 
 Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur Sanierung von Altlasten, in Kraft seit 1. Jan. 2009 (AS 2008 4771).
 Fassung gemäss Ziff. II 16 der V vom 2. Febr. 2000 zum BG über die Koordination und
@@ -665,22 +680,22 @@ Fassung gemäss Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur 
 Schutz des ökologischen Gleichgewichts
 
 1bis Das BAFU wertet die Angaben aus und informiert die Öffentlichkeit regelmässig
-über den Stand der Altlastenbearbeitung.18
+über den Stand der Altlastenbearbeitung.19
 2 Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinba-
 
 rungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes und
 der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten. Verzichten die Bundesbehörden bei der Festlegung
 von Sanierungsmassnahmen auf den Erlass einer Verfügung (Art. 23 Abs. 3), so
-holen sie die Stellungnahme der betroffenen Kantone zu den vorgesehenen Massnahmen ein.19
+holen sie die Stellungnahme der betroffenen Kantone zu den vorgesehenen Massnahmen ein.20
 3 Die Bundesbehörden legen das Vorgehen bei der Einteilung der belasteten Stand-
 
 orte (Art. 5 Abs. 4), der Erstellung der Prioritätenordnung (Art. 5 Abs. 5) und der
-Löschung von Eintragungen im Kataster (Art. 6 Abs. 2) fest.20
+Löschung von Eintragungen im Kataster (Art. 6 Abs. 2) fest.21
 4 Sie informieren die betroffenen Kantone regelmässig über den Inhalt des Katasters
 (Art. 5 und 6). Diese nehmen einen Hinweis auf die entsprechenden belasteten
 Standorte in ihren Kataster auf.
 
-Art. 2221
+Art. 2222
 Art. 23
 
 Zusammenarbeit mit den Betroffenen
@@ -703,10 +718,10 @@ Abweichen von Verfahrensvorschriften
 
 Von dem in dieser Verordnung geregelten Verfahren kann abgewichen werden,
 wenn:
-18
 19
 20
 21
+22
 
 10
 
@@ -748,17 +763,17 @@ Richtlinien
 Bei der Erarbeitung von Richtlinien zur Anwendung dieser Verordnung arbeitet das
 Bundesamt mit den Kantonen und den betroffenen Organisationen der Wirtschaft
 zusammen.
-Art. 25a22
+Art. 25a23
 
 Geoinformation
 
 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200823 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200824 als Fachstelle des Bundes bezeichnet ist.
 Art. 26
 
 Änderung bisherigen Rechts
 
-…24
+…25
 Art. 27
 
 Übergangsbestimmung
@@ -770,9 +785,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-22
 23
 24
+25
 
 Eingefügt durch Anhang 2 Ziff. 11 der V vom 21. Mai 2008 über Geoinformation,
 in Kraft seit 1. Juli 2008 (AS 2008 2809).
@@ -785,7 +800,7 @@ Die Änderung kann unter AS 1998 2261 konsultiert werden.
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 125
+Anhang 126
 (Art. 9 und 10)
 
 Konzentrationswerte für die Beurteilung der Einwirkungen
@@ -821,7 +836,7 @@ rechnen ist. Werden bloss Summenparameter analysiert, so gilt als Beurteilungskr
 
 standorte) Proben aus dem Sickerwasser entnommen werden, können diese als Eluat
 betrachtet werden.
-4 Zur Beurteilung der Einwirkungen leichtflüchtiger Stoffe26 wird das Sickerwasser
+4 Zur Beurteilung der Einwirkungen leichtflüchtiger Stoffe27 wird das Sickerwasser
 als Eluat betrachtet; können keine Sickerwasserproben entnommen werden, wird die
 Sickerwasserkonzentration auf Grund von Messungen der Porenluftkonzentrationen
 berechnet.
@@ -831,9 +846,9 @@ wenn die Unter- oder Überschreitung der Konzentrationswerte im Eluat des Materi
 Herkunft des Materials des Standortes, Summenparameter, ökotoxikologische
 Untersuchungen oder die rechnerische Herleitung aus Gesamtgehalten.
 
-25
-
 26
+
+27
 
 12
 
@@ -892,10 +907,13 @@ Halogenierte Kohlenwasserstoffe
 – Trichlorethen (Tri)*
 – Trichlormethan (Chloroform)*
 – Vinylchlorid*
-– Chlorbenzol
 1
 
+Bestimmungsgrenze
+
 *
+
+Wird nach Absatz 4 beurteilt.
 
 0.01 mg Sb/l
 0.05 mg As/l
@@ -913,6 +931,7 @@ Halogenierte Kohlenwasserstoffe
 0.05 mg CN-/l
 1.5 mg F-/l
 0.1 mg NO2–/l
+
 2 mg/l
 0.2 mg/l
 0.05 mg/l
@@ -931,10 +950,6 @@ Halogenierte Kohlenwasserstoffe
 0.07 mg/l
 0.04 mg/l
 0.1 g/l
-0.7 mg/l
-
-Bestimmungsgrenze
-Wird nach Absatz 4 beurteilt.
 
 13
 
@@ -946,6 +961,7 @@ Stoff
 
 Konzentrationswert
 
+– Chlorbenzol
 – 1,2-Dichlorbenzol
 – 1,3-Dichlorbenzol
 – 1,4-Dichlorbenzol
@@ -984,17 +1000,7 @@ Polycyclische aromatische Kohlenwasserstoffe (PAK)
 – Naphthalin
 – Pyren
 1
-2
 
-*
-
-14
-
-3 mg/l
-3 mg/l
-0.01 mg/l
-0.4 mg/l
-0.1 g/l
 0.01 mg/l
 7 mg/l
 3 mg/l
@@ -1024,10 +1030,25 @@ Polycyclische aromatische Kohlenwasserstoffe (PAK)
 1 mg/l
 1 mg/l2
 
-PCB: die Summe der 6 Einzelisomere 28, 52, 101, 138, 153 und 180 multipliziert mit
-dem Faktor 4,3 darf den Konzentrationswert nicht überschreiten.
+PCB: die Summe der 6 Einzelisomere 28, 52, 101, 138, 153 und 180 multipliziert mit dem Faktor 4,3
+darf den Konzentrationswert nicht überschreiten.
+
+2
+
 In diesen Konzentrationen im Eluat normalerweise nicht feststellbar.
+
+*
+
 Wird nach Absatz 4 beurteilt.
+
+14
+
+0.7 mg/l
+3 mg/l
+3 mg/l
+0.01 mg/l
+0.4 mg/l
+0.1 g/l
 
 Altlasten-Verordnung
 
@@ -1040,7 +1061,7 @@ belasteter Standorte
 1 Für die Beurteilung von Porenluft belasteter Standorte gelten die Konzentrations-
 
 werte der nachfolgenden Tabelle. Verursacht der Standort Emissionen, für die keine
-Konzentrationswerte bestehen, namentlich Gerüche oder Staub, so ist er sanierungsbedürftig, wenn die Emissionen zu übermässigen Immissionen im Sinne der Luftreinhalte-Verordnung vom 16. Dezember 198527 führen können.
+Konzentrationswerte bestehen, namentlich Gerüche oder Staub, so ist er sanierungsbedürftig, wenn die Emissionen zu übermässigen Immissionen im Sinne der Luftreinhalte-Verordnung vom 16. Dezember 198528 führen können.
 2 Für die Probenahmen und die Durchführung der Porenluftanalysen gelten folgende
 
 Anforderungen:
@@ -1063,7 +1084,7 @@ Zusammensetzung und Herkunft des Materials des Standortes.
 
 der Porenluftanalysen.
 
-27
+28
 
 SR 814.318.142.1
 
@@ -1088,62 +1109,62 @@ Schwefelwasserstoff
 
 Organika
 Benzin (aromatenfrei)
-500 ml/m3
 Leichtbenzin (Aromatengehalt 0–10 Vol.-%)
-500 ml/m3
 Methan
-10 000 ml/m3
 Halogenierte Kohlenwasserstoffe
 – Chlorbenzol
-10 ml/m3
 – 1,1-Dichlorethan
-100 ml/m3
 – 1,2-Dichlorethan (EDC)
-5 ml/m3
 – 1,1-Dichlorethen
-2 ml/m3
 – 1,2-Dichlorethene
-200 ml/m3
 – Dichlormethan
-100 ml/m3
 – 1,2-Dichlorpropan
-75 ml/m3
 – 1,1,2,2-Tetrachlorethan
-1 ml/m3
 – Tetrachlorethen (PER)
-50 ml/m3
 – Tetrachlormethan (Tetrachlorkohlenstoff)
-5 ml/m3
 – 1,1,1-Trichlorethan
-200 ml/m3
 – Trichlorethen (TRI)
-50 ml/m3
 – Trichlormethan
-10 ml/m3
 – Vinylchlorid
-2 ml/m3
 Monocyclische aromatische Kohlenwasserstoffe (BTEX)
 – Benzol
-1 ml/m3
 – Toluol
-50 ml/m3
 – Ethylbenzol
-100 ml/m3
 – Xylole
-100 ml/m3
 Polycyclische aromatische Kohlenwasserstoffe (PAK)
 – Benzo(a)pyren
-0.0002 ml/m3
 – Naphthalin
-10 ml/m3
 
 16
 
-814.680
+500 ml/m3
+500 ml/m3
+10 000 ml/m3
+10 ml/m3
+100 ml/m3
+5 ml/m3
+2 ml/m3
+200 ml/m3
+100 ml/m3
+75 ml/m3
+1 ml/m3
+50 ml/m3
+5 ml/m3
+200 ml/m3
+50 ml/m3
+10 ml/m3
+2 ml/m3
+1 ml/m3
+50 ml/m3
+100 ml/m3
+100 ml/m3
+0.0002 ml/m3
+10 ml/m3
 
 Altlasten-Verordnung
 
-Anhang 328
+814.680
+Anhang 329
 (Art. 12 Abs. 1)
 
 Konzentrationswerte für die Beurteilung
@@ -1183,15 +1204,17 @@ Benzo(a)pyren
 
 *
 
-16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren,
-Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen,
-Indeno[1,2,3-c,d]pyren
+29
 
-28
+16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
+Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren,
+Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen,
+Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren
 
 Eingefügt durch Anhang Ziff. II 2 der V vom 26. Sept. 2008 über die Abgabe zur
-Sanierung von Altlasten (AS 2008 4771). Bereinigt gemäss Ziff. II der V vom
-9. Mai 2012, in Kraft seit 1. Aug. 2012 (AS 2012 2905).
+Sanierung von Altlasten (AS 2008 4771). Bereinigt gemäss Ziff. II der V vom 9. Mai
+2012 (AS 2012 2905) und Ziff. I der V vom 14. Jan. 2015, in Kraft seit 1. März 2015
+(AS 2015 317).
 
 17
 
@@ -1202,7 +1225,7 @@ Sanierung von Altlasten (AS 2008 4771). Bereinigt gemäss Ziff. II der V vom
 Schutz des ökologischen Gleichgewichts
 
 Standorte bei Haus- und Familiengärten,
-Kinderspielplätzen und Anlagen auf denen Kinder
+Kinderspielplätzen und Anlagen, auf denen Kinder
 regelmässig spielen
 
 Stoff
@@ -1228,7 +1251,7 @@ Zink
 100 mg CrVI/kg
 1000 mg Cu/kg
 1000 mg Ni/kg
-5 mg Hg/kg
+2 mg Hg/kg
 500 mg Ag/kg
 2000 mg Zn/kg
 
@@ -1251,18 +1274,27 @@ Benzo[a]pyren
 100 mg/kg
 10 mg/kg
 
-7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen,
-1,1,1-Trichlorethan, Trichlorethylen (Tri), Tetrachlorethylen (Per)
-**
-6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180
-***
-C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan,
-multipliziert mit dem Response Faktor von n-Hexan, minus BTEX
-**** 6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
-***** 16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren,
-Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren,
-Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen,
-Indeno[1,2,3-c,d]pyren
 *
+
+7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen, 1,1,1-Trichlorethan, Trichlorethylen (Tri), Tetrachlorethylen (Per)
+
+**
+
+6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180
+
+***
+
+C5- bis C10-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan, multipliziert mit
+dem Response Faktor von n-Hexan, minus BTEX
+
+****
+
+6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol
+
+*****
+
+«16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoran
+then, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[k]fluoranthen,
+Dibenz[a,h]anthracen, Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren
 
 18
