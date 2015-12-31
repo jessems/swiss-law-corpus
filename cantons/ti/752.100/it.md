@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/104027/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/104032/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -333,10 +333,10 @@ a) regola generale
 16
 1Per le prestazioni richieste di cui all’art. 23, cpv. 2, lett. a:
 Art. 30
-a) Tutti i Comuni del Cantone partecipano fino ad un massimo del 25% alla quota netta a carico
-del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è calcolato
+a) Tutti i Comuni del Cantone partecipano fino ad un massimo del 27.5% alla quota netta a
+carico del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è
 17
-sulla base della chiave di riparto fissata per la Comunità tariffale.
+calcolato sulla base della chiave di riparto fissata per la Comunità tariffale.
 b) I Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al
 finanziamento del costo non coperto lordo.
 2Dedotti i contributi federali e/o di terzi, la partecipazione finanziaria dei Comuni sull’onere residuo
@@ -367,7 +367,6 @@ Convenzioni con Cantoni o regioni confinanti
 Art. 33
 reciproco interesse, vengono regolati con apposite Convenzioni, che devono in particolare
 specificare le rispettive partecipazioni finanziarie.
-
 15
 
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU
@@ -376,7 +375,8 @@ Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; preced
 Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU
 2003, 154.
 17
-Lett. modificata dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80.
+Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU
+2009, 80.
 18
 Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 
