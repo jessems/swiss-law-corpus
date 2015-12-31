@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.112"
 title: "Gebührentarif zum Strassengesetz"
 lang: "de"
-version: "2010-02-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.112/versions/492/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.112/versions/1022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2011"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif<br>zum Strassengesetz
 
-vom 19.01.2010 (Stand 01.02.2010)
+vom 19.01.2010 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieser Tarif regelt die Erhebung von Gebühren durch das Departement Bau und Umwelt sowie das Tiefbauamt beim Vollzug der Strassengesetzgebung.
+<sup>1</sup> Dieser Tarif regelt die Erhebung von Gebühren durch das Departement Bau und Volkswirtschaft sowie das Tiefbauamt beim Vollzug der Strassengesetzgebung. \*
 
 ###### Art. 2 Bewilligungsgebühren
 
@@ -71,11 +71,13 @@ Lf. Nr. / Abl. 1149
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 19.01.2010 | 01.02.2010 | Erlass | Erstfassung | 1149 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.01.2010 | 01.02.2010 | Erstfassung | 1149 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: StrG (bGS 731.11)
