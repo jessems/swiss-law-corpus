@@ -1,347 +1,308 @@
 ---
 jurisdiction: "VD"
 number: "814.31.4"
-title: "RÈGLEMENT sur l'organisation des centres de renfort DCH, chimiques et radioactifs et sur la fixation des frais d'intervention et autres mesures y relatives"
+title: "RÈGLEMENT en matière d'organisation et de gestion en cas d'évènements ABC"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121470/fr"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3df6c0cd-e87f-4f55-b263-5829c16860c8/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21953"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 12.02.1997, entrée en vigueur le 12.02.1997 - Etat au 01.01.2007 (en vigueur)
-
 RÈGLEMENT
-814.31.4
-sur l'organisation des centres de renfort DCH, chimiques et radioactifs et sur la fixation
-des frais d'intervention et autres mesures y relatives
-(RDCH)
-du 12 février 1997
+
+en matière d'organisation et de gestion en cas d'évènements ABC
+
+(R-ABC)
+
+du 16 décembre 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi fédérale sur la protection des eaux du 24 janvier 1991 A
-vu la loi fédérale sur la protection de l'environnement du 7 octobre 1983 B
-vu l'ordonnance générale sur la protection des eaux du 19 juin 1972 C
-vu les articles 7, 8 et 9 de la loi cantonale du 17 septembre 1974 sur la protection des eaux contre la pollution D
-vu le préavis du Département des travaux publics, de l'aménagement et des transports E
+vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)[^1]
+
+vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE)[^2]
+
+vu l'ordonnance fédérale du 28 octobre 1998 sur la protection des eaux (OEaux)[^3]
+
+vu l'ordonnance fédérale du 27 février 1991 sur la protection contre les accidents majeurs (OPAM)[^4]
+
+vu la loi cantonale du 2 mars 2010 sur la défense contre l'incendie et de secours (LSDIS)[^5]
+
+vu le règlement cantonal d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours (RLSDIS)[^6]
+
+vu le préavis du Département du territoire et de l'environnement
+
 arrête
 
-Art. 1
-Définition 1
-1
-Au sens du présent règlement, les centres de renfort (centres) préviennent et combattent, notamment, les cas de pollution
-par les hydrocarbures, les produits chimiques et les produits radioactifs.
-Art. 2
-Centres 1
-1
-Le Département de la sécurité et de l'environnement (le département), en accord avec l'Etablissement cantonal d'assurance
-contre l'incendie et les éléments naturels (ECA) désigne les centres parmi les corps de sapeurs pompiers organisés selon la
-loi du 17 novembre 1993 sur le service de défense contre l'incendie et de secours (LSDIS) A.
-Art. 3
-Rayon d'intervention 1
-1
-Le département fixe les rayons d'intervention des centres qui comprennent également les routes nationales, d'entente avec
-l'ECA.
-Art. 4
-Conseillers techniques de l'Etat 1
-1
-Le Service des eaux, sols et assainissement et le Service de l'environnement et de l'énergie désignent, parmi leur
-personnel, les conseillers techniques à disposition des chefs d'intervention des centres.
-Art. 5
-Direction des opérations 1
-1
-Le chef d'intervention dirige les opérations visant à circonscrire l'événement.
-2
-
-Il ordonne les mesures nécessaires et les fait appliquer avec la collaboration des organes de la police et des services
-d'entretien du domaine public.
-3
-
-Il informe sans délai le Centre d'engagement et de transmission de la police cantonale.
-
-4
-
-Il fait appel aux conseillers techniques de l'Etat qui décident des mesures d'assainissement.
-
-Art. 6
-Aide nécessaire 1
-1
-Le chef d'intervention peut faire appel à d'autres corps de sapeurs pompiers. Ceux-ci lui sont subordonnés.
-2
-
-A défaut de matériel adapté, il peut faire appel à des entreprises privées, après avoir obtenu l'accord d'un conseiller
-technique de l'Etat. En cas d'urgence, il peut faire appel à des entreprises privées et informe le conseiller technique de l'Etat.
-Art. 7
-Centre cantonal 1
-1
-Le corps des sapeurs pompiers professionnels de Lausanne intervient comme centre de renfort et d'appui sur l'ensemble du
-canton.
-2
-
-En cas d'engagement important, il assure la coordination de l'engagement des moyens des corps de sapeurs-pompiers
-appelés en renfort.
-Art. 8
-Accords internationaux et intercantonaux
-1
-Les accords internationaux et intercantonaux doivent être respectés et appliqués.
-
-814.31.4
-
-R. centres de renfort DCH
-
-Art. 9
-Equipement 1
-1
-Le département fixe l'équipement nécessaire en véhicules et en matériel, en accord avec l'ECA.
-2
-
-L'Etat établit le plan de renouvellement de l'équipement.
-
-3
-
-L'Etat prend en charge les frais d'équipement et de fonctionnement.
-
-4
-
-L'acquisition et le renouvellement de véhicules, engins ou bateaux pour les centres sont réalisés dans le cadre du compte
-«Véhicules lourds et spéciaux» de l'Administration cantonale.
-5
-
-Les amortissements nécessaires sont prélevés sur le budget ordinaire du département.
-
-Art. 10
-Formation 1
-1
-Le département assure la formation spécifique du personnel des centres, en collaboration avec l'ECA.
-2
-
-Les frais sont pris en charge par l'Etat.
-
-Art. 11
-Plan d'intervention
-1
-Les plans d'intervention, au sens de l'ordonnance sur la protection contre les accidents majeurs A, sont établis par les
-entreprises, à leurs frais, en collaboration avec les centres et les services cantonaux compétents.
-Art. 12
-Frais d'intervention
-1
-Le département recouvre les frais destinés à prévenir ou à maîtriser les effets des matières dangereuses auprès de ceux qui
-sont cause de la menace ou du dommage.
-Art. 13
-Tarif cantonal des frais d'intervention 1
-1
-Le présent tarif détermine le montant des frais des opérations de prévention et d'intervention pour les sinistres impliquant
-des matières dangereuses.
-Intervention Rétablissement et
-maintenance
-a) Main d'oeuvre
-Conseillers techniques de l'Etat
-Fr. 120.-/h
-Sapeurs pompiers professionnels
-Fr. 150.-/h
-Fr. 72.-/h
-de Lausanne
-Sapeurs pompiers des corps de
-Fr. 80.-/h
-Fr. 72.-/h
-Nyon, Riviera et Yverdon
-Sapeurs pompiers d'un autre corps
-Fr. 60.-/h
-Fr. 60.-/h
-Déplacement Travail en stationnaire
-b) Véhicules
-Véhicules légers (<3,5 t)
-Fr. 1.50/km
-Véhicules mi-lourds (<7,5 t)
-Fr. 3.50/km
-Fr. 150.-/h
-Véhicules lourds (>7,5 t)
-Fr. 5.-/km
-Fr. 200.-/h
-Bateaux
-Fr. 250.-/h
-Fr. 250.-/h
-c) Matériel
-Frais pour usure du matériel
-20% des frais de main d'oeuvre, mais au
-utilisé
-minimum Fr. 100.d) Frais administratifs
-5% des frais de main d'oeuvre mais au
-minimum Fr. 100.e) Frais de subsistance
-Fr. 20.- par repas
-2
-
-Le présent tarif ne comprend pas les frais de fournitures diverses, de décontamination, de recherches, d'analyses, ni les
-émoluments administratifs découlant du règlement du 8 janvier 2001 fixant les émoluments en matière administrative A.
-3
-
-Il ne comprend également pas les frais d'intervention de tiers, les frais d'élimination tels que le transport et le traitement
-des déchets et les frais d'assainissement subséquents à l'intervention.
-4
-
-Il ne préjuge pas des montants remboursés par l'ECA.
-
-Art. 13a
-Restitution 1
-1
-Les centres établissent leurs factures sur la base du présent règlement.
-2
-
-Ils restituent au département, pour les véhicules appartenant à l'Etat ou à l'ECA, les montants suivants :
-Déplacement
-Travail en stationnaire
-Véhicules mi-lourds (<7,5 t) Fr. 3.- /km
-Fr. 100.- /h
-Véhicules lourds (>7,5 t)
-Fr. 4.- /km
-Fr. 150.- /h
-Bateaux
-Fr. 200.- /h
-Fr. 200.- /h
-3
-
-Ils restituent également au département la moitié des montants perçus comme frais pour usure du matériel utilisé, au sens
-de l'article 13.
-
-Protection des eaux
-
-814.31.4
-
-4
-
-En cas de contestation sur les créances des factures prévues à l'alinéa premier du présent article, le département instruit et
-rend une décision sur la répartition des frais.
-Art. 14
-Dispositions finales
-1
-Le règlement du 1er mai 1992 sur l'organisation des centres de renfort DCH, chimiques et radioactifs et sur la fixation des
-frais d'intervention et autres mesures y relatives, est abrogé.
-Art. 15
-1
-
-Le Département des travaux publics, de l'aménagement et des transports Aest chargé de l'exécution du présent règlement
-qui entre immédiatement en vigueur.
-
-Tableau des modifications ( RDCH )
-
-814.31.4
-
-en vigueur
-Etat au 01.01.2007
-
-Règlement sur l'organisation des centres de renfort DCH, chimiques
-et radioactifs et sur la fixation des frais d'intervention et autres
-mesures y relatives (RDCH)
-
-814.31.4-01
-
-du 12.02.1997
-
-(RA/FAO 1997 31)
-
-ev le 12.02.1997
-
-(RA/FAO 1997 31)
-
-modif. en
-
-(RA/FAO 15.12.2006)
-
-ev le 01.01.2007
-
-(RA/FAO 15.12.2006)
-
-bloc le 06.12.2006
-Art.
-1
-2
-3
-4
-5
-6
-7
-9
-10
-13
-13a
-
-Alinéa(s)
-
-1
-1
-1,3
-1
-1,4
-1
-1-4
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Tableau des commentaires (RDCH)
-
-814.31.4
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur l'organisation des centres de renfort DCH, chimiques et
-radioactifs et sur la fixation des frais d'intervention et autres mesures y
-relatives (RDCH)
-du 12.02.1997
-Préambule
-Comm. A : Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-Comm. B : Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
-Comm. C : Actuellement ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
-Comm. D : Loi du 17.09.1974 sur la protection des eaux contre la pollution ( RSV 814.31)
-Comm. E : Actuellement Département des infrastructures et des ressources humaines
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours ( RSV 963.15)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Ordonnance du 27.02.1991 sur la protection contre les accidents majeurs (RS 814.012)
-
-Art. 13
-
-lien vers article
-
-Comm. A : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 172.55.1)
-
-Art. 15
-
-lien vers article
-
-Comm. A : Actuellement Département des infrastructures et des ressources humaines
+# Chapitre I But et compétences
+
+## Section I But
+
+###### Art. 1
+
+<sup>1</sup> Le présent règlement a pour but de définir les règles applicables en matière d'organisation et de gestion de la lutte contre les pollutions et les évènements impliquant des hydrocarbures, des produits chimiques ou radioactifs ou d'autres éléments relevant de la sécurité biologique (ci-après : évènements ABC), de fixer les compétences en la matière, ainsi que les règles financières y relatives.
+
+<sup>2</sup> Les dispositions de la législation s'appliquant à la protection de la population sont réservées.
+
+## Section II Compétences
+
+###### Art. 2 Conseil d'Etat
+
+<sup>1</sup> Le Conseil d'Etat définit un standard de sécurité cantonal au sens de l'article 2, alinéa 3, LSDIS[^5] qui fixe les exigences minimales à respecter pour les missions en matière de lutte contre les évènements ABC (ci-après : le standard de sécurité ABC).
+
+<sup>2</sup> Le standard de sécurité ABC définit :
+
+- a. les périmètres des secteurs d'intervention ;
+- b. les missions de lutte contre les évènements ABC ;
+- c. les consignes.
+
+###### Art. 3 Département
+
+<sup>1</sup> Le département en charge de la protection de l'environnement et de la protection des eaux (ci-après : le département)[^7] est compétent en matière de prévention et de lutte contre les évènements ABC.
+
+###### Art. 4 Etablissement d'assurance contre les incendies et les éléments naturels du Canton de Vaud
+
+<sup>1</sup> L'Etablissement d'assurance contre les incendies et les éléments naturels du Canton de Vaud (ci-après : ECA) exerce toute tâche déléguée par le département, notamment en lien avec l'organisation opérationnelle de la lutte contre les évènements ABC.
+
+###### Art. 5 Services de défense incendie et de secours
+
+<sup>1</sup> Les services de défense incendie et de secours (ci-après : SDIS) exercent leurs missions conformément à la formation qu'ils ont reçue en matière de lutte contre les évènements ABC.
+
+<sup>2</sup> Les missions de base en matière de lutte contre les évènements ABC sont exercées par les SDIS dont les sites opérationnels des détachements de premier secours sont désignés à cette fin.
+
+<sup>3</sup> Les missions spécifiques en matière de lutte contre les évènements ABC sont exercées par les SDIS dont les sites opérationnels des détachements de premier secours sont désignés à cette fin.
+
+<sup>4</sup> Certaines missions particulières sont attribuées au SDIS Lausanne pour tout le territoire cantonal. Celui-ci exerce en outre les missions de renfort ou d'appui sur l'ensemble du territoire cantonal.
+
+###### Art. 6 Organes de coordination[^8]
+
+<sup>1</sup> La commission consultative en matière de défense incendie et de secours au sens de l'article 5 LSDIS[^5] doit également être consultée en matière de lutte contre les évènements ABC.
+
+<sup>2</sup> Une commission SDIS-ABC est constituée par le service en charge de la lutte contre les évènements ABC du département et l'ECA. Elle se réunit tant que de besoin.
+
+# Chapitre II Organisation administrative
+
+###### Art. 7 Tâches du département
+
+<sup>1</sup> Le département, en accord avec l'ECA :
+
+- a. désigne les sites opérationnels des détachements de premier secours des SDIS auxquels les missions de lutte contre les évènements ABC sont attribuées ;
+- b. détermine l'équipement, le matériel, les véhicules et les engins (ci-après : moyens) mis à disposition des SDIS, en fonction des principes et des objectifs de protection fixés par le standard de sécurité ABC ;
+- c. fixe les périmètres des secteurs d'intervention ;
+- d. fixe les consignes d'intervention et les directives ;
+- e. détermine les entreprises et les établissements tenus d'organiser un service de défense interne en matière de lutte contre les évènements ABC et contrôle le respect des dispositions fédérales en la matière.
+
+###### Art. 8 Tâches de la commission SDIS-ABC[^9]
+
+<sup>1</sup> La commission SDIS-ABC :
+
+- a. définit les orientations stratégiques de l'activité dans le domaine des évènements ABC du canton et assure le contrôle de leur mise en œuvre ;
+- b. assure la coordination entre la mission de lutte contre les évènements ABC et les missions de défense contre l'incendie et de secours ;
+- c. propose l'organisation générale en matière de lutte contre les évènements ABC ;
+- d. planifie et supervise l'utilisation des ressources financières ;
+- e. planifie l'acquisition, l'entretien et le renouvellement des moyens mis à disposition des SDIS ;
+- f. désigne les groupes de travail nécessaires ;
+- g. fait toute proposition qu'elle juge utile au département et à l'ECA.
+
+###### Art. 9 Tâches déléguées par le Conseil d'Etat à l'ECA
+
+<sup>1</sup> Le Conseil d'Etat délègue à l'ECA les tâches suivantes, en matière de lutte contre les évènements ABC :
+
+- a. l'organisation, le contrôle et le suivi de la formation des SDIS ;
+- b. l'acquisition, l'entretien et le renouvellement des moyens mis à disposition des SDIS ;
+- c. le contrôle de l'état de préparation et de l'exercice de la mission des SDIS, en particulier le respect des consignes d'intervention ;
+- d. le contrôle de l'état de préparation et de l'exercice de la mission des services de défense interne chargés de la lutte contre les évènements ABC, en particulier le respect des consignes d'intervention ;
+- e. la gestion des subventions accordées par le canton ;
+- f. l'encaissement et la gestion des fonds accordés par la Confédération ;
+- g. la mise sur pied des moyens d'intervention.
+
+###### Art. 10 Devoir des SDIS
+
+<sup>1</sup> Les SDIS désignés conformément à l'article 7 répondent de la mission de lutte contre les évènements ABC à l'ECA.
+
+<sup>2</sup> Ils appliquent dans ce cadre les dispositions contenues dans le règlement d'application de la loi du 2 mars 2010 sur le service de défense contre l'incendie et de secours (RLSDIS)[^6] et les directives de l'ECA.
+
+# Chapitre III Organisation opérationnelle
+
+###### Art. 11 Exigences minimales
+
+<sup>1</sup> Les exigences minimales à respecter pour les missions de lutte contre les évènements ABC sont fixées dans le standard de sécurité ABC.
+
+###### Art. 12 Conseillers techniques du département
+
+<sup>1</sup> Le département désigne des conseillers techniques en matière de lutte contre les évènements ABC, qui peuvent être amenés à collaborer à toute intervention.
+
+<sup>2</sup> Il prend les mesures nécessaires pour que les conseillers techniques se tiennent à disposition des chefs d'intervention et puissent être mis sur pied rapidement par l'intermédiaire du Centre de traitement des alarmes (ci-après : CTA).
+
+###### Art. 13 Conduite des interventions[^10]
+
+<sup>1</sup> Les interventions sont conduites par le chef d'intervention du SDIS désigné pour lutter contre les évènements ABC, en fonction de la mission à accomplir et du territoire sur lequel se produit l'évènement.
+
+<sup>2</sup> Le chef d'intervention peut faire appel aux conseillers techniques du département. Ceux-ci peuvent décider des mesures d'assainissement.
+
+<sup>3</sup> La conduite de l'intervention peut être prise en charge par un membre du SDIS Lausanne ou un membre de l'Inspectorat cantonal de l'ECA si les circonstances l'exigent.
+
+<sup>4</sup> Pour le surplus, l'intervention est conduite conformément à l'article 32 RLSDIS.
+
+###### Art. 14 Collaboration
+
+<sup>1</sup> Les SDIS désignés pour lutter contre les évènements ABC peuvent être appelés à intervenir en renfort ou en remplacement, hors de leur périmètre d'intervention, y compris hors du canton.
+
+<sup>2</sup> Les autres SDIS peuvent également être appelés à intervenir en renfort. Cas échéant, leur intervention est prise en charge au tarif fixé pour les missions de lutte contre les évènements ABC.
+
+###### Art. 15 Moyens
+
+<sup>1</sup> Les SDIS engagent les moyens de base mis à disposition pour les missions de lutte contre le feu et de secours, ainsi que les moyens particuliers à la lutte contre les évènements ABC mis à disposition par l'ECA ou le département.
+
+<sup>2</sup> Pour le surplus, l'article 21 RLSDIS[^6] est applicable.
+
+###### Art. 16 Engagement de moyens privés[^11]
+
+<sup>1</sup> Le chef d'intervention peut faire appel aux services d'entreprises privées en cas de besoin non couvert par les ressources des SDIS, notamment pour ce qui concerne le matériel. Cas échéant, il formule une demande par l'intermédiaire du CTA.
+
+<sup>2</sup> Il sollicite l'accord préalable du conseiller technique du département, sauf en cas d'urgence.
+
+###### Art. 17 Formation et exercices
+
+<sup>1</sup> Le nombre minimum d'heures d'exercices est fixé d'entente entre le département et l'ECA. Pour le surplus, les règles du RLSDIS en matière de formation et d'exercices s'appliquent.
+
+<sup>2</sup> Le département participe à la formation cantonale des sapeurs-pompiers, notamment en s'associant à l'élaboration des formations et en déléguant des experts comme formateurs.
+
+###### Art. 18 Plan d'intervention
+
+<sup>1</sup> Les entreprises établissent des plans d'intervention, au sens de l'ordonnance sur la protection contre les accidents majeurs[^4] , en collaboration avec le département, l'ECA et les SDIS compétents, conformément aux standards de l'ECA.
+
+<sup>2</sup> Ces plans d'intervention sont établis aux frais des entreprises.
+
+# Chapitre IV Financement
+
+###### Art. 19 Lutte contre les évènements ABC
+
+<sup>1</sup> Le département prend en charge les frais liés à la mission de lutte contre les évènements ABC, telle qu'elle est définie dans la loi[^12] .
+
+###### Art. 20 Moyens
+
+<sup>1</sup> Des fonds ou moyens de financement fédéraux, cantonaux ou privés peuvent être affectés au financement de la lutte contre les évènements ABC.
+
+<sup>2</sup> Les frais d'acquisition et de renouvellement des véhicules et des bateaux sont prélevés sur le compte "Véhicules lourds et spéciaux" de l'administration cantonale.
+
+# Chapitre V Frais d'intervention
+
+###### Art. 21 Recouvrement des frais d'intervention, d'assainissement et des autres mesures
+
+<sup>1</sup> Le département collecte toute information utile pour arrêter les frais d'intervention, d'assainissement et des autres mesures à recouvrer conformément à l'article 22b LSDIS[^5] .
+
+<sup>2</sup> Il peut déléguer la facturation de ces frais à un tiers.
+
+###### Art. 22 Tarif[^13]
+
+<sup>1</sup> Les frais d'intervention et de rétablissement des SDIS, ainsi que ceux des conseillers techniques du département et des collaborateurs de l'ECA qui participent à l'intervention, sont facturés comme suit :
+
+- a. Sapeurs-pompiers et personnel
+  - 1. sapeur-pompier du SDIS Lausanne : Fr. 170.00 par heure ;
+  - 2. autre sapeur-pompier : Fr. 100.00 par heure ;
+  - 3. personnel du département et de l'ECA : Fr. 170.00 par heure.
+- b. Véhicules et engins
+  - 1. véhicule léger (< 3,5 t) : Fr. 1.50 par kilomètre ;
+  - 2. véhicule lourd (> 3,5 t) : Fr. 5.00 par kilomètre, Fr. 200.00 par heure de travail en stationnaire ;
+  - 3. bateau : Fr. 250.00 par heure d'utilisation.
+- c. Repas, frais de subsistance : Fr. 25.00 par repas servi aux personnes engagées.
+
+<sup>2</sup> Les montants horaires prévus ci-dessus incluent les frais relatifs à l'état de préparation, aux sapeurs-pompiers volontaires alarmés et non-engagés, et au traitement administratif des interventions effectué par le SDIS. Les effectifs sapeurs-pompiers pris en compte correspondent aux effectifs recommandés selon la directive cantonale sur les consignes d'intervention à l'intention des SDIS.
+
+<sup>3</sup> Des frais d'usure du matériel et d'autres frais sont facturés en sus, à hauteur de 20 % des frais de sapeurs-pompiers et de personnel au sens de l'alinéa 1, lettre a, mais au minimum Fr. 100.00 et au maximum Fr. 1000.00 par intervention.
+
+<sup>4</sup> Des frais pour le traitement administratif du dossier par le département sont facturés en sus, à hauteur de 5 % des frais d'intervention et de rétablissement, mais au minimum Fr. 100.00 et au maximum Fr. 500.00 par intervention.
+
+<sup>5</sup> Sont encore facturés en sus, les frais de fournitures diverses, de décontamination, de traitement et d'élimination des déchets, de recherche et d'analyse, les frais d'intervention de tiers ainsi que les frais d'assainissement subséquents à l'intervention.
+
+###### Art. 23 Déclenchement intempestif d'un système d'alarme
+
+<sup>1</sup> Les frais d'intervention ou de mise sur pied résultant du déclenchement intempestif d'un système de détection automatique ABC sont facturés comme suit :
+
+Fr. 1'700.00 par alarme en cas d'intervention ou de mise sur pied du SDIS Lausanne ;
+
+Fr. 1'000.00 par alarme en cas d'intervention ou de mise sur pied d'un autre SDIS.
+
+<sup>2</sup> Les montants précités sont mis à la charge du propriétaire ou de l'exploitant des locaux protégés et recouvrés par le département conformément à l'article 22b, alinéa 1, LSDIS[^5] .
+
+# Chapitre VI Subventions aux SDIS
+
+###### Art. 24 Formation et exercices des SDIS[^14]
+
+<sup>1</sup> Les montants alloués conformément à l'article 22a LSDIS[^5] pour la formation et les exercices font l'objet d'une directive établie conjointement par le département et l'ECA.
+
+<sup>2</sup> Les montants versés par participant aux exercices doivent être compris dans les limites suivantes :
+
+- a. de Fr. 65.00 à 70.00 de l'heure pour le SDIS Lausanne ;
+- b. de Fr. 20.00 à 25.00 de l'heure pour les autres SDIS.
+
+###### Art. 25 Formation cantonale des membres des SDIS
+
+<sup>1</sup> Un montant forfaitaire de Fr. 240.00 par participant est versé par jour de formation cantonale.
+
+<sup>2</sup> Chaque participant à un cours exigeant une formation théorique préalable et individuelle perçoit pour celle-ci un montant forfaitaire unique de :
+
+- a. Fr. 25.00 pour les cours de moins d'un jour ;
+- b. Fr. 50.00 pour les cours d'un jour et plus.
+
+<sup>3</sup> Les montants mentionnés ci-dessus sont versés aux SDIS.
+
+###### Art. 26 Fonctionnement
+
+<sup>1</sup> Les montants alloués aux SDIS conformément à l'article 22a LSDIS[^5] pour couvrir les frais d'intervention et de rétablissement, s'établissent comme suit :
+
+- a. pour les sapeurs-pompiers, la totalité de ce qui peut être facturé au sens de l'article 22, alinéa 1, lettres a et c ;
+- b. pour les véhicules et engins :
+  - 1. véhicule propriété du SDIS : Fr. 1.50 par kilomètre ;
+  - 2. véhicule propriété du département ou de l'ECA :
+
+    Fr. 1.00 par kilomètre
+
+    Fr. 50.00 par heure de travail en stationnaire ;
+
+  - 3. bateau : Fr. 50.00 par heure d'utilisation.
+- c. pour les frais d'usure du matériel et les autres frais, la moitié de ce qui peut être facturé au sens de l'article 22, alinéa 3.
+
+###### Art. 27 Equipement[^15]
+
+<sup>1</sup> Les montants alloués conformément à l'article 22a LSDIS[^5] pour les frais d'entretien et d'entreposage de l'équipement, du matériel, des véhicules et des engins font l'objet d'une directive établie conjointement par le département et l'ECA.
+
+<sup>2</sup> Ces montants sont déterminés en fonction des moyens alloués aux SDIS. Ils sont compris dans les limites suivantes :
+
+- a. de Fr. 2'000.00 à 25'000.00 par an pour les frais d'entreposage de l'équipement, du matériel et des véhicules ;
+- b. de Fr. 500.00 à 4'500.00 par an pour les frais d'entretien de l'équipement et du matériel ;
+- c. de Fr. 800.00 à 1'500.00 par an et par véhicule pour les frais d'entretien des véhicules et des bateaux.
+
+###### Art. 28 Solde
+
+<sup>1</sup> Les SDIS versent aux sapeurs-pompiers une solde calculée au minimum conformément aux principes fixés dans le règlement du 15 janvier 2014 sur la participation aux frais du service de défense contre l'incendie et de secours (RPFSDIS).
+
+<sup>2</sup> Le cas des sapeurs-pompiers salariés au sens de l'article 17, alinéa 2, LSDIS est réservé.
+
+# Chapitre VII Dispositions finales
+
+###### Art. 29 Abrogation
+
+<sup>1</sup> Le règlement du 12 février 1997 sur l'organisation des centres de renfort DCH, chimiques et radioactifs et sur la fixation des frais d'intervention et autres mesures y relatives (RDCH) est abrogé.
+
+###### Art. 30 Exécution
+
+<sup>1</sup> Le Département du territoire et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2016.
+
+[^1]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
+[^2]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
+[^3]: Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
+[^4]: Ordonnance du 27.02.1991 sur la protection contre les accidents majeurs (RS 814.012)
+[^5]: Loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15)
+[^6]: Règlement du 15.12.2010 d'application de la loi du 02.03.2010 sur le service de défense contre l'incendie et de secours (BLV 963.15.1)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 2; entrée en vigueur au 01.01.2025)
+[^9]: Historique: Modif. 1 du 15.01.2025 (Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
+[^10]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 2; entrée en vigueur au 01.01.2025)
+[^11]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 2; entrée en vigueur au 01.01.2025)
+[^12]: Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[^13]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 1, a, 1; entrée en vigueur au 01.01.2025; Modification Al. 3; entrée en vigueur au 01.01.2025)
+[^14]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 2, a-b; entrée en vigueur au 01.01.2025)
+[^15]: Historique: Modif. 1 du 15.01.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 2, a-b; entrée en vigueur au 01.01.2025)
