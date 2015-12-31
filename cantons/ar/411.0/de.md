@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.0"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/7973/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/191403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2186"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Gesetz
 über Schule und Bildung
 (Schulgesetz)
-vom 24. September 2000 (Stand 1. Januar 2015)
+vom 24. September 2000 (Stand 1. Januar 2016)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
-gestützt auf Art. 36-38 der Verfassung des Kantons Appenzell A.Rh. vom
-1)
-30. April 1995 ,
+gestützt auf Art. 36-38 der Verfassung des Kantons Appenzell A.Rh. vom 30.
+April 19951),
 beschliessen:
 
 I. Allgemeine Bestimmungen
@@ -37,7 +36,6 @@ Volksschule im Kanton. *
 
 Im weiteren regelt es bei ausserkantonalen Einrichtungen im Schul- und
 Bildungswesen die Mitträgerschaft und die Beitragsleistungen.
-
 3
 
 …*
@@ -81,16 +79,14 @@ Art. 3
 
 Als öffentliche Schulen gelten die von Gemeinden, von Gemeindeverbänden, vom Kanton oder aufgrund interkantonaler Vereinbarungen geführten
 Schulen.
-
 2
 
 Als private Schulen gelten alle nicht öffentlichen Schulen.
 
 3
 
-Jeder Person steht es frei, entweder die öffentlichen und die von der öffentlichen Hand unterstützten Schulen oder auf eigene Kosten Privatschulen
-1)
-zu besuchen.
+Jeder Person steht es frei, entweder die öffentlichen und die von der öffentlichen Hand unterstützten Schulen oder auf eigene Kosten Privatschulen zu
+besuchen.1)
 
 II. Trägerschaft der Schulen
 Art. 4
@@ -103,22 +99,16 @@ Gemeinden
 
 Die Gemeinden sind Träger der Kindergärten, der Primarschulen und der
 Schulen der Sekundarstufe I.
-
 2
 
-Sie führen diese nach den Grundsätzen der Wirksamkeit und Wirtschaft2)
-lichkeit selbständig oder durch Vereinbarung oder Bildung eines Zweckverbandes mit andern Gemeinden zusammen.
-
+Sie führen diese nach den Grundsätzen der Wirksamkeit und Wirtschaftlichkeit2) selbständig oder durch Vereinbarung oder Bildung eines Zweckverbandes mit andern Gemeinden zusammen.
 3
 
 Die Gemeinden können mit privaten Schulen Zusammenarbeitsverträge
 abschliessen.
-
 4
 
-3)
-
-Der Regierungsrat kann Gemeinden zur Zusammenarbeit verpflichten.
+Der Regierungsrat kann Gemeinden zur Zusammenarbeit verpflichten.3)
 
 Art. 5
 
@@ -127,7 +117,6 @@ Kanton
 1
 
 Der Kanton ist Träger von Schulen der Sekundarstufe II und der Tertiärstufe. Er kann anstelle der Gemeinden auch Schulen der Volksschulstufe führen.
-
 2
 
 …*
@@ -161,17 +150,15 @@ Private Schulen, häuslicher Unterricht
 1
 
 Wer eine private Schule führt, braucht eine Bewilligung des Departements
-Bildung. Sie wird erteilt, wenn die Schule alle Anforderungen erfüllt, welche
-an öffentliche Schulen gestellt werden.
+Bildung und Kultur. Sie wird erteilt, wenn die Schule alle Anforderungen erfüllt, welche an öffentliche Schulen gestellt werden. *
 2
 
 Der häusliche Unterricht anstelle des Unterrichts in öffentlichen oder privaten Schulen bedarf während der Dauer der obligatorischen Schulzeit einer
-Bewilligung des Departements Bildung.
-
+Bewilligung des Departements Bildung und Kultur. *
 3
 
 Private Schulen sowie der häusliche Unterricht unterstehen der Aufsicht
-des Departements Bildung.
+des Departements Bildung und Kultur. *
 
 III. Schul- und Bildungsangebote
 Art. 7
@@ -184,7 +171,6 @@ a) Gliederung
 1
 
 Die Volksschulstufe umfasst den Kindergarten, die Primarstufe, die Sekundarstufe I sowie besondere Organisationsformen zur Förderung von Lernenden mit Lernschwierigkeiten oder besonderen Begabungen.
-
 Art. 8
 1
 
@@ -200,7 +186,8 @@ Kinder.
 3
 
 Die Gemeinden ermöglichen während zwei Jahren vor dem Eintritt in die
-Primarstufe den Besuch des Kindergartens. Der Besuch während eines Jahres ist für alle Kinder obligatorisch.
+Primarstufe den Besuch des Kindergartens. Der Besuch während eines
+Jahres ist für alle Kinder obligatorisch.
 
 3
 
@@ -226,14 +213,12 @@ d) Sekundarstufe I
 1
 
 Die Sekundarstufe I vertieft und erweitert die Grundausbildung, bereitet auf
-das Berufsleben vor und ermöglicht den dazu befähigten Lernenden den
-Anschluss an weiterführende Schulen.
+das Berufsleben vor und ermöglicht den dazu befähigten Lernenden den Anschluss an weiterführende Schulen.
 2
 
 Sie schliesst an die sechste Primarklasse an und dauert zwei bis drei Jahre. *
 Art. 10a * Förderangebote und Sonderschulung
 a) Grundsätze
-
 1
 
 Gemeinden und Kanton fördern Lernende mit besonderen Bildungsbedürfnissen. Die Gemeinden sind erstverantwortlich für die Fördermassnahmen
@@ -243,7 +228,6 @@ Massnahmen.
 
 Die Massnahmen und Angebote für Lernende mit besonderem Förderbedarf und mit besonderen Bildungsbedürfnissen sind auf die soziale, schulische, berufliche und gesellschaftliche Teilhabe ausgerichtet. Förderung,
 Therapie und Sonderschulung ist Teil der Bildungsverantwortung der Volksschule.
-
 3
 
 Die Förderangebote der Gemeinden sind hauptsächlich integrativ ausgerichtet, sie können aber auch in speziell gebildeten Lerngruppen (u.a. Einschulungsjahr oder Einführungsklasse) durchgeführt werden.
@@ -254,15 +238,14 @@ Die Sonderschulung kann integrativ in Regelklassen oder in Sonderschulen erfolge
 
 Förderangebote und Sonderschulung können als Einzelmassnahme umgesetzt werden.
 Art. 11
-
 1
 
 b) Förderangebote der Gemeinden
 
-Die Gemeinden sorgen für notwendige Förderangebote an Lernende, die
-in den Regelklassen der Volksschule Schul- oder Lernschwierigkeiten haben
+Die Gemeinden sorgen für notwendige Förderangebote an Lernende, die in
+den Regelklassen der Volksschule Schul- oder Lernschwierigkeiten haben
 oder zu weitergehenden Leistungen fähig sind. *
-2
+2–3
 
 4
 
@@ -270,26 +253,20 @@ oder zu weitergehenden Leistungen fähig sind. *
 
 Ausserrhodische Gesetzessammlung
 
-3
-
 411.0
-
-…*
 
 4
 
 Die Erziehungsberechtigten können an den Kosten der Förderangebote
-beteiligt werden, sofern sie Abklärungen, Massnahmen oder Dienstleistungen wünschen, welche über das vom Departement Bildung festgelegte Basisangebot hinausgehen. *
+beteiligt werden, sofern sie Abklärungen, Massnahmen oder Dienstleistungen wünschen, welche über das vom Departement Bildung und Kultur festgelegte Basisangebot hinausgehen. *
 5
 
 Der Regierungsrat regelt die Einzelheiten. *
 
 Art. 11a * c) Massnahmen des Kantons
-1)
-
 1
 
-Für Lernende, welche mit den Förderangeboten in den Gemeinden wegen ihren besonderen Bildungsbedürfnissen nicht ausreichend unterstützt
+Für Lernende, welche mit den Förderangeboten in den Gemeinden 1) wegen ihren besonderen Bildungsbedürfnissen nicht ausreichend unterstützt
 werden können, sorgt der Kanton für weitergehende Massnahmen. Diese
 umfassen insbesondere:
 a)
@@ -302,8 +279,7 @@ f)
 g)
 h)
 
-den Sonderschulunterricht in einer Sonderschule oder integrativ in
-einer Klasse der Regelschule und die damit verbundenen notwendigen
+den Sonderschulunterricht in einer Sonderschule oder integrativ in einer Klasse der Regelschule und die damit verbundenen notwendigen
 pädagogisch-therapeutischen Massnahmen;
 die Abgabe von behinderungsbedingten Hilfsmitteln für die Sonderschulung;
 der behinderungsbedingte Transport für die Sonderschulung;
@@ -319,8 +295,8 @@ Unterstützung der Gemeinden in schulischen Krisensituationen.
 
 Der Kanton gewährleistet die Sonderschulung und die heilpädagogische
 Früherziehung. Falls der Kanton keine eigenen Angebote führt, schliesst das
-Departement Bildung mit anerkannten Dritten Leistungsvereinbarungen ab.
-Diese regeln mindestens die Leistungen, die Qualitätssicherung, die finanzielle Abgeltung sowie die Aufsicht durch den Kanton.
+Departement Bildung und Kultur mit anerkannten Dritten Leistungsvereinbarungen ab. Diese regeln mindestens die Leistungen, die Qualitätssicherung,
+die finanzielle Abgeltung sowie die Aufsicht durch den Kanton. *
 
 1)
 
@@ -335,8 +311,8 @@ Ausserrhodische Gesetzessammlung
 Art. 11b * d) Angebote des Kantons
 1
 
-Der Kanton führt einen pädagogisch-therapeutischen sowie einen schulpsychologischen Dienst. Er kann weitere Angebote wie Sonderschulen, heilpädagogische Früherziehung, schulische Sozialarbeit, alternative Bildungsangebote für Lernende mit besonderen Begabungen oder Verhaltensweisen,
-Krisenintervention oder Erziehungsberatung führen.
+Der Kanton führt einen pädagogisch-therapeutischen sowie einen schulpsychologischen Dienst. Er kann weitere Angebote wie Sonderschulen,
+heilpädagogische Früherziehung, schulische Sozialarbeit, alternative Bildungsangebote für Lernende mit besonderen Begabungen oder Verhaltensweisen, Krisenintervention oder Erziehungsberatung führen.
 2
 
 Der Regierungsrat regelt die Einzelheiten.
@@ -353,9 +329,7 @@ Massnahmen sowie ein Kostgeld, wenn der oder die Lernende wegen der
 Sonderschulung nicht zu Hause verpflegt werden kann. *
 2
 
-Das Departement Bildung ordnet Massnahmen der Sonderschulung auf
-der Grundlage von Anträgen und Empfehlungen von Sachverständigen an
-und leistet eine Kostengutsprache. Die Gemeinden und die Erziehungsberechtigten sind anzuhören. *
+Das Departement Bildung und Kultur ordnet Massnahmen der Sonderschulung auf der Grundlage von Anträgen und Empfehlungen von Sachverständigen an und leistet eine Kostengutsprache. Die Gemeinden und die Erziehungsberechtigten sind anzuhören. *
 3
 
 …*
@@ -365,14 +339,13 @@ und leistet eine Kostengutsprache. Die Gemeinden und die Erziehungsberechtigten 
 Der Regierungsrat stellt durch Vereinbarungen sicher, dass Lernende aus
 Appenzell Ausserrhoden auch Zugang zu ausserkantonalen Sonderschulen
 haben. *
-
 5
 
 …*
 
 6
 
-Das Departement Bildung erlässt ein Sonderschulkonzept. *
+Das Departement Bildung und Kultur erlässt ein Sonderschulkonzept. *
 
 7
 
@@ -381,28 +354,26 @@ Der Regierungsrat regelt die Einzelheiten. *
 Art. 12a * f) Aufsicht und Bewilligung
 1
 
-Das Departement Bildung übt die Aufsicht über die Sonderschulung aus.
-
+Das Departement Bildung und Kultur übt die Aufsicht über die Sonderschulung aus. *
 2
 
-Institutionen, welche Sonderschulungen anbieten, bedürfen einer Betriebsbewilligung des Departements Bildung. Eine Bewilligung wird erteilt, wenn
-die Institution insbesondere:
+Institutionen, welche Sonderschulungen anbieten, bedürfen einer Betriebsbewilligung des Departements Bildung und Kultur. Eine Bewilligung wird erteilt, wenn die Institution insbesondere: *
 a)
-b)
 
 6
 
 über eine geeignete Leitung mit der erforderlichen Ausbildung verfügt;
-über qualifiziertes Personal in genügender Anzahl verfügt;
 
 Ausserrhodische Gesetzessammlung
 
+b)
 c)
 d)
 e)
 
 411.0
 
+über qualifiziertes Personal in genügender Anzahl verfügt;
 über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt;
 zweckmässig organisiert und geführt wird;
 eine gesicherte Finanzierung belegen kann.
@@ -413,25 +384,15 @@ Die Bewilligung kann mit Auflagen oder Bedingungen versehen werden.
 
 4
 
-Das Departement Bildung regelt die Einzelheiten.
+Das Departement Bildung und Kultur regelt die Einzelheiten. *
 
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
+Art. 13–15 *
 Art. 16
+1
+
+…
 
 Musikschulen
-
-1
 
 Gemeinden oder Gemeindeverbände können Musikschulen führen.
 
@@ -451,7 +412,6 @@ Schuleintritt
 Kinder, die vor dem durch den Kantonsrat festgesetzten Stichtag das fünfte
 bzw. sechste Altersjahr zurückgelegt haben, treten auf Beginn des nächsten
 Schuljahres in den Kindergarten bzw. in die Primarstufe ein.
-
 2
 
 Der Gemeinderat kann einzelnen Kindern den Aufschub oder die Vorverlegung des Eintritts bewilligen; der Kantonsrat regelt die Einzelheiten.
@@ -460,11 +420,15 @@ Der Gemeinderat kann einzelnen Kindern den Aufschub oder die Vorverlegung des Ei
 Massnahmen des Kantons nach Art. 11a können schon vor dem Eintritt in
 den Kindergarten bzw. in die Primarstufe angeordnet werden. *
 Art. 19
-1
 
 Schulaustritt
 
+1
+
 Die obligatorische Volksschulzeit dauert nach dem Kindergarten acht Jahre.
+2
+
+Jedes Kind hat das Recht, die Volksschule nach dem Kindergarten während neun Jahren zu besuchen. *
 
 7
 
@@ -472,9 +436,6 @@ Die obligatorische Volksschulzeit dauert nach dem Kindergarten acht Jahre.
 
 Ausserrhodische Gesetzessammlung
 
-2
-
-Jedes Kind hat das Recht, die Volksschule nach dem Kindergarten während neun Jahren zu besuchen. *
 3
 
 Der Gemeinderat kann aus wichtigen Gründen den Übertritt in ein freiwilliges Schuljahr ablehnen oder den Schulaustritt nach dem Besuch des achten
@@ -490,7 +451,6 @@ Schulort
 
 Die Schulpflicht ist in der Gemeinde zu erfüllen, in der sich Lernende ständig aufhalten. Auf Antrag der Erziehungsberechtigten kann der Gemeinderat
 in begründeten Fällen Ausnahmen bewilligen.
-
 2
 
 Mehrere Gemeinden können den Schulort abweichend durch Vereinbarung
@@ -501,68 +461,59 @@ In Konfliktfällen kann der Regierungsrat gemeindeübergreifende Schulkreise fü
 Abs. 4 festlegen.
 4
 
-Gemeinden, deren Schulen von Kindern aus andern kantonalen und ausserkantonalen Gemeinden sowie aus Heimen und Grossfamilien in der Gemeinde besucht werden, können von den entlasteten Gemeinden Beiträge
-erheben.
+Gemeinden, deren Schulen von Kindern aus andern kantonalen und ausserkantonalen Gemeinden sowie aus Heimen und Grossfamilien in der
+Gemeinde besucht werden, können von den entlasteten Gemeinden Beiträge erheben.
 Art. 21
-
-Kostentragung
-
 1
 
 Der Besuch der öffentlichen Volksschulen ist unentgeltlich. *
 
-2
-
-…*
-
-3
-
-…*
-
-4
-
-…*
-
-5
+2–5
 
 …*
 
 Art. 22
 1
 
-Die Lernenden haben Anspruch auf Unterricht und Erziehung, die:
-
-a)
 b)
-8
-
-Unterricht und Erziehung
+c)
 
 ganzheitlich auf der Grundlage des aktuellen Wissensstandes erfolgen;
 sich an zeitgemässen Unterrichts- und Lernformen orientieren;
-
-Ausserrhodische Gesetzessammlung
-
-c)
-2
-
-411.0
-
 ihre individuellen Lernvoraussetzungen berücksichtigen.
 
 Die Lernenden haben:
 
 a)
 b)
-c)
+
+8
+
+Unterricht und Erziehung
+
+Die Lernenden haben Anspruch auf Unterricht und Erziehung, die:
+
+a)
+
+2
+
+Kostentragung
 
 den Unterricht und die Schulveranstaltungen zu besuchen;
 altersgemäss Verantwortung für den eigenen Lernprozess und Mitverantwortung für denjenigen der Lerngemeinschaft zu tragen;
+
+Ausserrhodische Gesetzessammlung
+
+c)
+
+411.0
+
 die Schul- und Hausordnung einzuhalten.
 
 3
 
-Gegen Lernende, deren Verhalten zu Beanstandungen Anlass gibt, können erzieherisch sinnvolle Disziplinarmassnahmen angeordnet werden.
+Gegen Lernende, deren Verhalten zu Beanstandungen Anlass gibt, können
+erzieherisch sinnvolle Disziplinarmassnahmen angeordnet werden.
 4
 
 Die Lernenden wirken bei der Gestaltung der Schule mit und haben Anspruch auf angemessene Informationen über schulische Fragen.
@@ -572,17 +523,19 @@ Beurteilung
 
 1
 
-Die Leistungen und das Verhalten der Lernenden werden regelmässig
-beurteilt und mittels Zielvereinbarungen festgehalten. *
-
+Die Leistungen und das Verhalten der Lernenden werden regelmässig beurteilt und mittels Zielvereinbarungen festgehalten. *
 2
 
 Ab der 4. Klasse werden die Leistungen zusätzlich mit Noten beurteilt. *
 
 3
 
-Das Departement Bildung regelt die Art der Beurteilung; diese bedarf der
-Genehmigung durch den Regierungsrat. *
+Das Departement Bildung und Kultur regelt die Art der Beurteilung; diese
+bedarf der Genehmigung durch den Regierungsrat. *
+4
+
+Ab der 4. Klasse werden jährlich Leistungsvergleiche durchgeführt. *
+
 Art. 24
 
 Ausbildungsbeiträge
@@ -604,27 +557,26 @@ Berufsauftrag, Pflichten
 Die Lehrenden sind beauftragt, die ihnen anvertrauten Lernenden entsprechend den Zielsetzungen dieses Gesetzes auszubilden und zu erziehen. Sie
 erfüllen diese Aufgabe in Zusammenarbeit mit den Schulinstanzen und den
 Erziehungsberechtigten.
-
 2
 
 Die Hauptaufgaben der Lehrenden sind:
 
 a)
-
-den Unterricht planen, vorbereiten, organisieren, durchführen und
-auswerten;
-9
-
-411.0
 b)
 c)
 
-Ausserrhodische Gesetzessammlung
-
-sich an der Gestaltung, Organisation und Weiterentwicklung der Schule beteiligen;
+den Unterricht planen, vorbereiten, organisieren, durchführen und
+auswerten;
+sich an der Gestaltung, Organisation und Weiterentwicklung der
+Schule beteiligen;
 sich ständig weiterbilden.
 
+9
+
+411.0
 Art. 26 *
+
+Ausserrhodische Gesetzessammlung
 
 Arbeitszeit
 
@@ -647,7 +599,6 @@ Sie haben Anspruch auf ein jährliches Mitarbeitergespräch.
 3
 
 Lehrende können sich durch die pädagogischen Fachstellen beraten lassen.
-
 Art. 28
 
 Zulassung zum Schuldienst
@@ -671,35 +622,33 @@ Anstellungsbedingungen
 1
 
 Der Kantonsrat erlässt für die Lehrenden an den öffentlichen Volksschulen
-für die Besoldung und die übrigen Anstellungsbedingungen eine Anstel1)
-lungsverordnung . Soweit dieses Gesetz und die Anstellungsverordnung
+für die Besoldung und die übrigen Anstellungsbedingungen eine Anstellungsverordnung1). Soweit dieses Gesetz und die Anstellungsverordnung
 keine Bestimmungen enthalten, regeln die Schulträger die Anstellungsbedingungen selber.
 2
 
 Für einzelne Lehrende kann aufgrund einer Beurteilung ihrer Leistungen
 und Funktionen geringfügig von der ordentlichen Besoldung abgewichen
 werden.
-
-1)
-
-10
-
-Anstellungsverordnung Volksschule (bGS 412.21)
-
-Ausserrhodische Gesetzessammlung
-
-411.0
-
 3
 
 Die Besoldung der Lehrenden an den kantonalen Schulen richtet sich nach
-1)
-der Besoldungsverordnung , ausser sie unterrichten an Schulen gemäss
+der Besoldungsverordnung2), ausser sie unterrichten an Schulen gemäss
 Art. 5 Abs. 1 Satz 2. Die Höhe wird vom Regierungsrat festgelegt.
+
+1)
+2)
+
+Anstellungsverordnung Volksschule (bGS 412.21)
+BVO (bGS 142.211)
+
+10
+
+Ausserrhodische Gesetzessammlung
 
 VI. Die Erziehungsberechtigten
 Art. 31
 
+411.0
 (6.)
 
 Erziehungsberechtigte
@@ -715,10 +664,10 @@ Zusammenarbeit
 
 Erziehungsberechtigte und Schule arbeiten in Ausbildung und Erziehung
 zusammen.
-
 2
 
-Erziehungsberechtigte sind für die Erziehung, die Schule für die Ausbildung erstverantwortlich.
+Erziehungsberechtigte sind für die Erziehung, die Schule für die Ausbildung
+erstverantwortlich.
 Art. 33
 
 Pflichten
@@ -727,11 +676,9 @@ Pflichten
 
 Die Erziehungsberechtigten sind verpflichtet, ihre Kinder regelmässig zur
 Schule zu schicken.
-
 2
 
 Aus wichtigen Gründen können Lernende vorübergehend ganz oder teilweise vom Unterricht befreit werden.
-
 3
 
 Wer vorsätzlich oder fahrlässig Lernende ohne Bewilligung vom Unterricht
@@ -744,7 +691,6 @@ Rechte
 1
 
 Die Erziehungsberechtigten werden regelmässig über die schulische Entwicklung und das Verhalten ihrer Kinder informiert.
-
 2
 
 Sie haben das Recht auf Schulbesuche.
@@ -753,10 +699,6 @@ Sie haben das Recht auf Schulbesuche.
 
 Die Erziehungsberechtigten können ihre Kinder für maximal vier Halbtage
 pro Schuljahr vom Unterricht dispensieren lassen.
-
-1)
-
-BVO (bGS 142.211)
 
 11
 
@@ -773,8 +715,8 @@ Führung und Organisation
 
 1
 
-Zur Führung und Organisation der Schulen legt der Regierungsrat im Sinne der Entwicklung der Schulqualität Rahmenbedingungen fest.
-
+Zur Führung und Organisation der Schulen legt der Regierungsrat im Sinne
+der Entwicklung der Schulqualität Rahmenbedingungen fest.
 2
 
 Die Gemeinden führen die Volksschulen im pädagogischen, organisatorischen und finanziellen Bereich.
@@ -784,8 +726,8 @@ Zur Erfüllung dieser Aufgabe setzen die Gemeinden allein oder zusammen
 mit andern Gemeinden Schulleitungen ein.
 4
 
-Das Departement Bildung führt in den Gemeinden periodisch eine Qualitätsprüfung der Volksschulen durch. Es erstattet dem Regierungsrat regelmässig Bericht.
-
+Das Departement Bildung und Kultur führt in den Gemeinden periodisch
+eine Qualitätsprüfung der Volksschulen durch. Es erstattet dem Regierungsrat regelmässig Bericht. *
 5
 
 Führung und Organisation der kantonalen Schulen werden auf dem Verordnungsweg geregelt.
@@ -797,7 +739,6 @@ Lehrpläne
 
 Der Regierungsrat erlässt für alle Schulen verbindliche Lehrpläne, die sich
 nach den Bildungszielen dieses Gesetzes richten.
-
 2
 
 Die Lehrpläne sind insbesondere so zu gestalten, dass:
@@ -814,8 +755,7 @@ Lehrmittel
 
 1
 
-Das Departement Bildung bestimmt für die Volksschule verbindliche und
-empfohlene Lehrmittel.
+Das Departement Bildung und Kultur bestimmt für die Volksschule verbindliche und empfohlene Lehrmittel. *
 Art. 38
 
 Dauer des Schuljahres, Ferien
@@ -826,7 +766,7 @@ Der Kantonsrat bestimmt die Anzahl der jährlichen Unterrichtswochen.
 
 2
 
-Das Departement Bildung erlässt die Ferienregelung.
+Das Departement Bildung und Kultur erlässt die Ferienregelung. *
 
 12
 
@@ -842,9 +782,7 @@ a) Grundsatz
 1
 
 Zur allgemeinen Aufgabenerfüllung in den Schulen, zur Unterstützung der
-Schulträger sowie zur Sicherstellung individueller Bedürfnisse der Lernenden
-führt der Kanton Fachstellen und er kann besondere Angebote festlegen.
-
+Schulträger sowie zur Sicherstellung individueller Bedürfnisse der Lernenden führt der Kanton Fachstellen und er kann besondere Angebote festlegen.
 2
 
 Er kann diese Aufgaben privaten Organisationen übertragen oder solche
@@ -855,7 +793,6 @@ Die Inanspruchnahme der Fachstellen ist im Rahmen des vom Kantonsrat
 festgelegten Grundangebots kostenlos. Für weitere Dienstleistungen können
 Kostenbeiträge verlangt werden.
 Art. 40
-
 1
 
 b) Pädagogische Fachstellen
@@ -899,7 +836,6 @@ Schulbauten und Einrichtungen
 1
 
 Die Schulträger sorgen für Bereitstellung, Ausrüstung, Betrieb und Unterhalt der Schulanlagen.
-
 13
 
 411.0
@@ -925,23 +861,24 @@ a) Öffentliche Volksschulen
 
 Der Kanton leistet den Gemeinden an die Betriebskosten der Volksschulen
 Beiträge aufgrund der Anzahl zu unterrichtender Lernenden.
-
 2
 
 In diesen Betriebskosten sind die Aufwendungen für die Infrastruktur, die
-Schulleitungen, die Lehrenden, die Lehrmittel und den Schulbesuch von
-Lernenden in andern Gemeinden enthalten.
-
+Schulleitungen, die Lehrenden, die Lehrmittel und den Schulbesuch von Lernenden in andern Gemeinden enthalten.
 3
 
 Der Kantonsbeitrag je Lernenden beträgt: *
 
-a) * Fr. 2'360.– für das Jahr 2015;
-b) * Fr. 2'230.– für das Jahr 2016;
-c) * Fr. 2'100.– für das Jahr 2017.
+a) *
+b) *
+c) *
+
+Fr. 2'360.– für das Jahr 2015;
+Fr. 2'230.– für das Jahr 2016;
+Fr. 2'100.– für das Jahr 2017.
+
 Ab 2018 wird der Kantonsbeitrag jährlich um den Prozentwert angepasst,
-den der Regierungsrat gemäss der Kompetenzregelung in der Anstellungs1)
-verordnung Volksschule für die Anpassung der Besoldungen an der Volksschule für das Vorjahr festgelegt hat.
+den der Regierungsrat gemäss der Kompetenzregelung in der Anstellungsverordnung Volksschule1) für die Anpassung der Besoldungen an der Volksschule für das Vorjahr festgelegt hat.
 3bis
 
 Entstehen durch die Änderung der rechtlichen Grundlagen erhebliche
@@ -966,12 +903,12 @@ a)
 
 1)
 
-14
-
 an Privatschulen, wenn sie dem öffentlichen Interesse entsprechen
 und dem Gemeinwesen erhebliche Schullasten abnehmen;
 
 bGS 412.21
+
+14
 
 Ausserrhodische Gesetzessammlung
 
@@ -997,20 +934,18 @@ Erziehungsberechtigten haben im Rahmen des Grundangebots keine Beiträge zu leis
 
 Die Kosten für die Massnahmen nach Art. 11b übernimmt der Kanton nach
 Abzug allfälliger Leistungen von Dritten. Die Transportkosten für den Besuch
-des Sonderschulunterrichts und der heilpädagogischen Früherziehung werden vom Kanton getragen, wenn diese im Zusammenhang mit der Behinderung stehen. Die Erziehungsberechtigten leisten in stationären oder teilstationären Einrichtungen ein Kostgeld. Das Departement Bildung legt die Höhe
-fest. Im Übrigen haben die Erziehungsberechtigten keine Beiträge zu übernehmen.
+des Sonderschulunterrichts und der heilpädagogischen Früherziehung werden vom Kanton getragen, wenn diese im Zusammenhang mit der Behinderung stehen. Die Erziehungsberechtigten leisten in stationären oder teilstationären Einrichtungen ein Kostgeld. Das Departement Bildung und Kultur
+legt die Höhe fest. Im Übrigen haben die Erziehungsberechtigten keine Beiträge zu übernehmen. *
 3
 
 Der Kanton leistet auf der Grundlage von Leistungsvereinbarungen Beiträge an Sonderschuleinrichtungen und alternative Bildungsangebote. Beiträge
 werden in der Regel als Leistungspauschalen ausgerichtet.
-
 4
 
 An den Kosten der Massnahmen zur Sonderschulung beteiligen sich die
 Gemeinden im Umfang von etwa 50 Prozent. Die Gemeinden richten dem
 Kanton für Lernende, für welche der Kanton die Platzierung in einer Sonderschule anordnet, einen jährlichen Pauschalbeitrag aus. Der Regierungsrat
 legt die Höhe fest. *
-
 5
 
 Bei integrierter Sonderschulung in einer Klasse der Regelschule beteiligen
@@ -1064,26 +999,21 @@ a) Volksschulkommission
 
 1
 
-Die Volksschulkommission unterstützt das Departement Bildung im Bereiche der Planung, Koordination, Entwicklung und Qualitätssicherung der
-Schulen der Volksschulstufe.
-
+Die Volksschulkommission unterstützt das Departement Bildung und Kultur
+im Bereiche der Planung, Koordination, Entwicklung und Qualitätssicherung
+der Schulen der Volksschulstufe. *
 2
 
 Die Volksschulkommission arbeitet mit den Gemeinden eng zusammen.
 Sie kann für einzelne Bereiche Subkommissionen einsetzen.
-
 3
 
 Sie besteht aus mindestens fünf Mitgliedern und wird durch den Regierungsrat gewählt. Die Lehrenden an den Volksschulen sind darin vertreten.
-Art. 49 *
-
-…
-
-Art. 50 *
-
-…
+Art. 49–50 *
 
 16
+
+…
 
 Ausserrhodische Gesetzessammlung
 
@@ -1091,12 +1021,12 @@ Art. 51
 
 411.0
 
-d) Departement Bildung
+d) Departement Bildung und Kultur *
 
 1
 
-Das Departement Bildung leitet das gesamte Volksschulwesen des Kantons. *
-
+Das Departement Bildung und Kultur leitet das gesamte Volksschulwesen
+des Kantons. *
 2
 
 Es erfüllt die Aufgaben, die ihm durch dieses Gesetz, die Verordnungen
@@ -1109,7 +1039,6 @@ e) Regierungsrat
 
 Der Regierungsrat übt die Aufsicht über das Volksschulwesen im Kanton
 aus. *
-
 2
 
 Er nimmt alle Aufgaben wahr, für die er durch dieses Gesetz oder die Verordnungen als zuständig erklärt wird.
@@ -1134,9 +1063,8 @@ Art. 54
 (11.)
 
 Weiterzug von Verfügungen
-1)
 
-Es gilt das Gesetz über die Verwaltungsrechtspflege .
+Es gilt das Gesetz über die Verwaltungsrechtspflege1).
 
 2
 
@@ -1144,7 +1072,7 @@ Es gilt das Gesetz über die Verwaltungsrechtspflege .
 3
 
 Über Beurteilungen der Lernenden und deren schulische Folgen entscheidet in den Schulen der Gemeinden der Gemeinderat, in den kantonalen
-Schulen das Departement Bildung abschliessend.
+Schulen das Departement Bildung und Kultur abschliessend. *
 4
 
 Rekursentscheide über das Ergebnis von Prüfungen sowie über die Beurteilung von Lernenden können nicht an das Verwaltungsgericht weitergezogen werden.
@@ -1166,9 +1094,7 @@ Art. 55
 
 Inkrafttreten, Aufhebung bisherigen Rechts
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
-
-1)
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.1)
 
 2
 
@@ -1185,21 +1111,16 @@ Die nachstehenden Erlasse werden aufgehoben:
 5.
 6.
 
-2)
-
-Schulgesetz vom 26. April 1981 ;
-3)
-Verordnung zum Schulgesetz vom 7. Dezember 1981 ;
+Schulgesetz vom 26. April 19812);
+Verordnung zum Schulgesetz vom 7. Dezember 19813);
 Verordnung über die pädagogisch-therapeutischen Dienste vom 16.
-4)
-Juni 1986 ;
-Verordnung über die Besoldung der Lehrer an den Schulen der Ge5)
-meinden vom 15. März 1982 ;
-6)
-Verordnung über die Kantonsschule in Trogen vom 21. Februar 1983 ;
-Verordnung über die Beiträge des Kantons und der Gemeinden für die
-7)
-Sonderschulung behinderter Kinder vom 9. Dezember 1985 .
+Juni 19864);
+Verordnung über die Besoldung der Lehrer an den Schulen der
+Gemeinden vom 15. März 19825);
+Verordnung über die Kantonsschule in Trogen vom 21. Februar
+19836);
+Verordnung über die Beiträge des Kantons und der Gemeinden für
+die Sonderschulung behinderter Kinder vom 9. Dezember 19857).
 
 Art. 56
 
@@ -1291,6 +1212,7 @@ Beschluss
 17.05.2009
 17.05.2009
 17.05.2009
+17.05.2009
 24.03.2014
 24.03.2014
 24.03.2014
@@ -1302,7 +1224,6 @@ Beschluss
 24.03.2014
 24.03.2014
 24.03.2014
-16.06.2014
 16.06.2014
 16.06.2014
 
@@ -1344,7 +1265,7 @@ Inkrafttreten
 01.08.2009
 01.08.2009
 01.08.2009
-01.01.2015
+01.08.2010
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1395,6 +1316,7 @@ Art. 50
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
+Art. 23 Abs. 4
 Art. 1 Abs. 1
 Art. 13
 Art. 15
@@ -1408,7 +1330,6 @@ Art. 51 Abs. 1
 Art. 52 Abs. 1
 Art. 45 Abs. 3
 Art. 45 Abs. 3, a)
-Art. 45 Abs. 3, b)
 
 Änderung
 totalrevidiert
@@ -1446,19 +1367,19 @@ aufgehoben
 geändert
 geändert
 eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 
 Lf. Nr. / Abl.
@@ -1497,6 +1418,7 @@ Lf. Nr. / Abl.
 1117
 1117
 1117
+1117
 1271 / 2014, S. 351
 1271 / 2014, S. 351
 1271 / 2014, S. 351
@@ -1508,7 +1430,6 @@ Lf. Nr. / Abl.
 1271 / 2014, S. 351
 1271 / 2014, S. 351
 1271 / 2014, S. 351
-1266 / 2014, S. 688
 1266 / 2014, S. 688
 1266 / 2014, S. 688
 
@@ -1518,27 +1439,127 @@ Beschluss
 16.06.2014
 16.06.2014
 16.06.2014
+16.06.2014
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
 Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
+Art. 45 Abs. 3, b)
 Art. 45 Abs. 3, c)
 Art. 46a Abs. 4
 Art. 46a Abs. 5
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 11 Abs. 4
+Art. 11a Abs. 2
+Art. 12 Abs. 2
+Art. 12 Abs. 6
+Art. 12a Abs. 1
+Art. 12a Abs. 2
+Art. 12a Abs. 4
+Art. 23 Abs. 3
+Art. 35 Abs. 4
+Art. 37 Abs. 1
+Art. 38 Abs. 2
+Art. 46a Abs. 2
+Art. 48 Abs. 1
+Art. 51
+Art. 51 Abs. 1
+Art. 54 Abs. 3
 
 Änderung
 eingefügt
+eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 
 411.0
 Lf. Nr. / Abl.
 1266 / 2014, S. 688
 1266 / 2014, S. 688
 1266 / 2014, S. 688
+1266 / 2014, S. 688
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 21
 
@@ -1551,23 +1572,33 @@ Element
 Art. 1 Abs. 1
 Art. 1 Abs. 3
 Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
 Art. 10 Abs. 2
 Art. 10a
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11 Abs. 4
+Art. 11 Abs. 4
 Art. 11 Abs. 5
 Art. 11a
+Art. 11a Abs. 2
 Art. 11b
 Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 12 Abs. 5
 Art. 12 Abs. 6
+Art. 12 Abs. 6
 Art. 12 Abs. 7
 Art. 12a
+Art. 12a Abs. 1
+Art. 12a Abs. 2
+Art. 12a Abs. 4
 Art. 13
 Art. 14
 Art. 15
@@ -1583,7 +1614,222 @@ Art. 21 Abs. 5
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
+Art. 23 Abs. 3
+Art. 23 Abs. 4
 Art. 26
+Art. 35 Abs. 4
+
+22
+
+Beschluss
+24.03.2014
+24.09.2007
+24.09.2007
+11.05.2015
+11.05.2015
+11.05.2015
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+11.05.2015
+24.09.2007
+24.09.2007
+11.05.2015
+11.05.2015
+11.05.2015
+24.03.2014
+24.09.2007
+24.03.2014
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.03.2014
+24.03.2014
+24.03.2014
+24.03.2014
+24.09.2007
+17.05.2009
+17.05.2009
+17.05.2009
+11.05.2015
+17.05.2009
+24.10.2005
+11.05.2015
+
+Inkrafttreten
+01.01.2015
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2008
+01.01.2015
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2008
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2016
+01.08.2010
+01.01.2008
+01.01.2016
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+geändert
+
+Lf. Nr. / Abl.
+1271 / 2014, S. 351
+1053 / 2007, S. 992
+1053 / 2007, S. 992
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1053 / 2007, S. 992
+1053 / 2007, S. 992
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1287 / 2015, S. 588
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1287 / 2015, S. 588
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1287 / 2015, S. 588
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1287 / 2015, S. 588
+1015 / 2007. S. 996
+1015 / 2007. S. 996
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1271 / 2014, S. 351
+1053 / 2007, S. 992
+1271 / 2014, S. 351
+1053 / 2007, S. 992
+1015 / 2007. S. 996
+1053 / 2007, S. 992
+1053 / 2007, S. 992
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1271 / 2014, S. 351
+1053 / 2007, S. 992
+1117
+1117
+1117
+1287 / 2015, S. 588
+1117
+1033
+1287 / 2015, S. 588
+
+Ausserrhodische Gesetzessammlung
+
+Element
+Art. 37 Abs. 1
+Art. 38 Abs. 2
 Art. 41
 Art. 45 Abs. 3
 Art. 45 Abs. 3
@@ -1594,242 +1840,117 @@ Art. 45 Abs. 3bis
 Art. 45 Abs. 4
 Art. 46 Abs. 1
 Art. 46a
+Art. 46a Abs. 2
 Art. 46a Abs. 4
 Art. 46a Abs. 5
+Art. 48 Abs. 1
 Art. 49
-
-22
-
-Beschluss
-24.03.2014
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.03.2014
-24.09.2007
-24.03.2014
-24.09.2007
-24.09.2007
-24.09.2007
-24.09.2007
-24.03.2014
-24.03.2014
-24.03.2014
-24.03.2014
-24.09.2007
-17.05.2009
-17.05.2009
-17.05.2009
-24.10.2005
-24.09.2007
-24.09.2007
-16.06.2014
-16.06.2014
-16.06.2014
-16.06.2014
-24.09.2007
-24.09.2007
-24.03.2014
-24.09.2007
-16.06.2014
-16.06.2014
-24.03.2014
-
-Inkrafttreten
-01.01.2015
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2008
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2008
-01.01.2008
-01.01.2015
-01.01.2008
-01.01.2015
-01.01.2015
-01.01.2015
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-
-Lf. Nr. / Abl.
-1271 / 2014, S. 351
-1053 / 2007, S. 992
-1053 / 2007, S. 992
-1053 / 2007, S. 992
-1053 / 2007, S. 992
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1271 / 2014, S. 351
-1053 / 2007, S. 992
-1271 / 2014, S. 351
-1053 / 2007, S. 992
-1015 / 2007. S. 996
-1053 / 2007, S. 992
-1053 / 2007, S. 992
-1271 / 2014, S. 351
-1271 / 2014, S. 351
-1271 / 2014, S. 351
-1271 / 2014, S. 351
-1053 / 2007, S. 992
-1117
-1117
-1117
-1033
-1053 / 2007, S. 992
-1015 / 2007. S. 996
-1266 / 2014, S. 688
-1266 / 2014, S. 688
-1266 / 2014, S. 688
-1266 / 2014, S. 688
-1015 / 2007. S. 996
-1015 / 2007. S. 996
-1271 / 2014, S. 351
-1015 / 2007. S. 996
-1266 / 2014, S. 688
-1266 / 2014, S. 688
-1271 / 2014, S. 351
-
-Ausserrhodische Gesetzessammlung
-
-Element
 Art. 50
+Art. 51
+Art. 51 Abs. 1
 Art. 51 Abs. 1
 Art. 52 Abs. 1
+Art. 54 Abs. 3
 
 Beschluss
+11.05.2015
+11.05.2015
+24.09.2007
+24.09.2007
+16.06.2014
+16.06.2014
+16.06.2014
+16.06.2014
+24.09.2007
 24.09.2007
 24.03.2014
+24.09.2007
+11.05.2015
+16.06.2014
+16.06.2014
+11.05.2015
 24.03.2014
+24.09.2007
+11.05.2015
+24.03.2014
+11.05.2015
+24.03.2014
+11.05.2015
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2008
 01.01.2008
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2008
+01.01.2008
+01.01.2015
+01.01.2008
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2015
+01.01.2008
+01.01.2016
+01.01.2015
+01.01.2016
+01.01.2015
+01.01.2016
 
 Änderung
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 
 411.0
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1053 / 2007, S. 992
+1015 / 2007. S. 996
+1266 / 2014, S. 688
+1266 / 2014, S. 688
+1266 / 2014, S. 688
+1266 / 2014, S. 688
+1015 / 2007. S. 996
+1015 / 2007. S. 996
 1271 / 2014, S. 351
+1015 / 2007. S. 996
+1287 / 2015, S. 588
+1266 / 2014, S. 688
+1266 / 2014, S. 688
+1287 / 2015, S. 588
 1271 / 2014, S. 351
+1053 / 2007, S. 992
+1287 / 2015, S. 588
+1271 / 2014, S. 351
+1287 / 2015, S. 588
+1271 / 2014, S. 351
+1287 / 2015, S. 588
 
 23
