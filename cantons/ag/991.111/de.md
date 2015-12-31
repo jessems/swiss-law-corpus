@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3160/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/3163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug des Strassenverkehrsrechtes
 (Strassenverkehrsverordnung, SVV)
-Vom 12. November 1984 (Stand 1. Januar 2012)
+Vom 12. November 1984 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 2, 5 Abs. 2, 8 Abs. 1 sowie 10 Abs. 2 und 3 des Gesetzes
@@ -25,9 +25,10 @@ beschliesst:
 1. Allgemeines
 § 1
 Inhalt
-1
 Diese Verordnung regelt den Vollzug der Bundesvorschriften über den Strassenverkehr und des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom
 6. März 1984.
+1
+
 § 1a * Personenbezeichnungen
 1
 Die in dieser Verordnung verwendeten Personenbezeichnungen beziehen sich auf
@@ -48,7 +49,6 @@ AGS Bd. 11 S. 405
 
 § 2
 Bezeichnungen
-1
 Es werden folgende Abkürzungen verwendet:
 a)
 SVG für Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 1);
@@ -70,15 +70,17 @@ Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 
 h) * SDR für Verordnung über die Beförderung gefährlicher Güter auf der Strasse
 vom 17. April 1985 8);
 i) * GGBV für Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung) vom 15. Juni 2001 9).
+1
 
 2. Zuständigkeiten
 2.1. Departement Volkswirtschaft und Inneres *
 § 3
 Strassenverkehrsamt
 1
-Das Strassenverkehrsamt ist zuständig für den Vollzug des Strassenverkehrsrechtes, soweit nicht ausdrücklich eine andere Behörde als zuständig erklärt
-wird.
-
+Das Strassenverkehrsamt ist zuständig für den Vollzug des Strassenverkehrsrechtes, soweit nicht ausdrücklich eine andere Behörde als zuständig erklärt wird.
+2
+Das Strassenverkehrsamt gibt die Kontrollschilder ab. Es kann besonders begehrte
+Kontrollschilder öffentlich versteigern. *
 1)
 2)
 3)
@@ -102,11 +104,6 @@ SR 741.621 vom 29. November 2002
 SR 741.622
 
 991.111
-2
-
-Das Strassenverkehrsamt gibt die Kontrollschilder ab. Es kann besonders begehrte
-Kontrollschilder öffentlich versteigern. *
-
 § 4
 Polizeikommando
 Das Polizeikommando ist zuständig für
@@ -157,7 +154,6 @@ q) * …
 2.2. Departement Bau, Verkehr und Umwelt *
 § 6*
 Departement Bau, Verkehr und Umwelt *
-1
 Das Departement Bau, Verkehr und Umwelt ist zuständig für *
 a) * die in die kantonale Zuständigkeit fallenden Verkehrsanordnungen, Signalisationen, inklusive sämtlicher Wegweisungen und Markierungen auf Kantonsstrassen gemäss § 1 des Gesetzes über den Vollzug des Strassenverkehrsrechtes 1);
 b)
@@ -168,6 +164,7 @@ Strassenreklamen auf Gemeindestrassen und privaten Strassen;
 d) * die Anschaffung, das Aufstellen, den Unterhalt und die Erneuerung der Signale und Markierungen auf Kantonsstrassen;
 e)
 die Bewilligung zum Aufbruch von Kantonsstrassen und zur Ablage von Materialien.
+1
 
 2.2bis. Departement Gesundheit und Soziales *
 § 6a * Kantonales Laboratorium 2)
@@ -179,7 +176,6 @@ Abs. 2quinquies SDR 4).
 2.3. Gemeinden
 § 7
 Gemeinderat
-1
 Der Gemeinderat ist zuständig für:
 a)
 die Verkehrsanordnungen, Signalisationen und Markierungen auf Gemeindestrassen sowie privaten Strassen gemäss § 1 GVS;
@@ -191,6 +187,8 @@ die Bewilligung für die Verwendung von Motorfahrzeugen und Motorfahrrädern abs
 d)
 die Bewilligung für das Abstellen von Fahrzeugen ohne Kontrollschilder auf
 Gemeindestrassen gemäss Art. 20 Abs. 2 VRV;
+1
+
 1)
 2)
 3)
@@ -228,8 +226,8 @@ Kontrollermächtigung auch für den Ausserortsbereich erteilt werden. Die
 Gemeinden melden periodisch die vorgesehenen Kontrollen. Die Kantonspolizei überwacht und koordiniert den Vollzug.
 § 7bis * Einwohnerkontrolle
 1
-Die Einwohnerkontrollen prüfen die Identität der Gesuchstellerinnen und Gesuchsteller für einen Lernfahr- oder Führerausweis im Sinne von Art. 11 Abs. 1 und
-3 VZV, kleben deren Passfoto auf die Gesuchsunterlagen und leiten diese an das
+Die Einwohnerkontrollen prüfen die Identität der Gesuchstellerinnen und Gesuchsteller für einen Lernfahr- oder Führerausweis im Sinne von Art. 11 Abs. 1 und 3
+VZV, kleben deren Passfoto auf die Gesuchsunterlagen und leiten diese an das
 Strassenverkehrsamt weiter.
 2
 Sie erheben dafür eine Gebühr gemäss § 15 Abs. 1 lit. h GGebD.
@@ -264,22 +262,20 @@ Verkehrsanordnungen, die wesentliche Auswirkungen auf Kantonsstrassen haben
 können, bedürfen der Zustimmung des Departements Bau, Verkehr und Umwelt. *
 § 9*
 Zentrale Kartei
+1
 Das Departement Bau, Verkehr und Umwelt führt über Verkehrsanordnungen im
 Kanton eine zentrale Kartei.
-
-1
-
 § 10
 Meldungen der Gemeinden
+1
 Die Gemeinden melden Verkehrsanordnungen, die gemäss Art. 107 SSV veröffentlicht werden müssen, vor der Publikation dem Departement Bau, Verkehr und
 Umwelt. *
 2
 Bewilligungen für motorsportliche Veranstaltungen abseits öffentlicher Strassen
 sind jeweils auch dem Polizeikommando zuzustellen.
-1
-
 § 11
 Veröffentlichung
+1
 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Veröffentlichung. Sie trägt die Kosten mit Ausnahme der Kosten bei Verkehrsanordnungen für private Ein- und Ausfahrten, die nach dem Verursacherprinzip zu verrechnen
 sind. *
 2
@@ -293,15 +289,16 @@ Fristenlauf massgebende Datum der Veröffentlichung im kantonalen Amtsblatt hinz
 5
 Den von einem Fahr- oder Parkierungsverbot direkt betroffenen Grundeigentümern
 ist die Publikation rechtzeitig anzuzeigen, sofern dies ohne übermässige Verzögerung oder Erschwerung des Verfahrens möglich ist.
-1
 
 6
 
 991.111
 § 12
 Ausnahmen
-1
 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Bewilligung von Ausnahmen im Sinne von Art. 17 Abs. 1 SSV.
+
+1
+
 § 13 * Beratung
 Dem Departement Bau, Verkehr und Umwelt obliegt die Beratung der Gemeinden
 und Privaten. *
@@ -316,12 +313,13 @@ und Fr. 190.–. Die Auslagen richten sich nach der Verordnung über Spesen, Sit
 
 4. Strassenreklamen
 § 14 * Zustimmung des Departements Bau, Verkehr und Umwelt *
-1
-Gesuche für Strassenreklamen im Bereiche von Kantonsstrassen und Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss § 3 des Gesetzes über
-den Vollzug des Strassenverkehrsrechtes sind vom Gemeinderat samt den erforderlichen Unterlagen dem Departement Bau, Verkehr und Umwelt zur Zustimmung weiterzuleiten.
+Gesuche für Strassenreklamen im Bereiche von Kantonsstrassen und Gemeindestrassen im Verzweigungsbereich mit Kantonsstrassen gemäss § 3 des Gesetzes
+über den Vollzug des Strassenverkehrsrechtes sind vom Gemeinderat samt den erforderlichen Unterlagen dem Departement Bau, Verkehr und Umwelt zur Zustimmung weiterzuleiten.
 2
 Im Bereiche der Strassen nach Absatz 1 befinden sich Strassenreklamen, die der
 Fahrzeugführer auf Kantonsstrassen wahrnehmen kann.
+1
+
 § 14a * Ausnahmen von der Bewilligungspflicht
 1
 Temporäre Strassenreklamen, die baurechtlich bewilligungsfrei sind, sind auch
@@ -330,20 +328,10 @@ strassenverkehrsrechtlich nicht bewilligungspflichtig.
 5. Zulassung von Veteranenfahrzeugen *
 § 15 * Wechselkontrollschilder für Veteranenfahrzeuge
 1
-Ein
-Wechselschild
-oder
-Wechselschilderpaar
-20 Veteranenfahrzeuge erteilt.
+Ein Wechselschild oder Wechselschilderpaar wird für maximal 20 Veteranenfahrzeuge erteilt.
 § 16 *
 
 1)
-
-wird
-
-für
-
-maximal
 
 …
 
@@ -364,7 +352,6 @@ SAR 165.171
 Spezialuntersuchungen
 § 19
 Arten von Vertrauensärztinnen und Vertrauensärzten *
-1
 Vertrauensärztinnen und Vertrauensärzte der Stufe 1 führen die periodischen verkehrsmedizinischen Kontrolluntersuchungen von Personen über 70 Jahren durch, die
 über einen Führerausweis der 3. Gruppe gemäss Anhang 1 zur VZV verfügen. *
 a) * …
@@ -374,7 +361,10 @@ c) * …
 Vertrauensärztinnen und Vertrauensärzte der Stufe 2 führen sämtliche vertrauensärztlichen Untersuchungen im Sinne der VZV durch. *
 3
 …*
+1
+
 § 19a * Weiterbildung
+1
 Die Weiterbildung der Vertrauensärztinnen und Vertrauensärzte umfasst die für die
 Beurteilung der Fahreignung erforderlichen Teilgebiete aus insbesondere folgenden
 Themenbereichen: Strassenverkehrsrecht (medizinische Mindestanforderungen,
@@ -389,38 +379,36 @@ vier Stunden.
 4
 Die Weiterbildung der Vertrauensärztinnen und Vertrauensärzte wird vom Strassenverkehrsamt unter der fachlichen Aufsicht des Kantonsspitals Aarau, des Kantonsspitals Baden, der Psychiatrischen Dienste Aargau oder von anderen geeigneten
 medizinischen Institutionen durchgeführt.
-1
+5
+Von der Erfüllung der Weiterbildungsvoraussetzungen für die Stufe 1 kann abgesehen werden, wenn Ärztinnen und Ärzte gegenüber dem Strassenverkehrsamt bestätigen, dass sie über die Kenntnisse und Fähigkeiten gemäss Anhang 2 verfügen. *
 
+8
+
+991.111
 § 19b * Ernennung
 Das Strassenverkehrsamt ernennt die Vertrauensärztinnen und Vertrauensärzte
 gemäss der VZV. Es bezeichnet die weiteren für die verkehrspsychologischen und
 verkehrsmedizinischen Eignungsuntersuchungen zuständigen Fachstellen oder
 Fachpersonen.
-
-1
-
-8
-
-991.111
 2
-
 Voraussetzungen für die Ernennung zur Vertrauensärztin oder zum Vertrauensarzt
 sind:
 a)
 Berufsausübungsbewilligung im Sinne der kantonalen Gesundheitsgesetzgebung,
-b)
-abgeschlossene Weiterbildung für die entsprechende Stufe,
+b) * abgeschlossene Weiterbildung für die entsprechende Stufe oder für die Stufe 1
+Bestätigung gemäss § 19a Abs. 5,
 c)
 zweckmässige Räumlichkeiten und medizinische Ausrüstung, um die Untersuchungen fachgerecht durchführen zu können.
 3
 Die Liste der Vertrauensärztinnen und Vertrauensärzte wird vom Strassenverkehrsamt veröffentlicht.
-§ 19c * Aufsicht über die vertrauensärztliche Tätigkeit
-Das Strassenverkehrsamt kann die vertrauensärztliche Tätigkeit jederzeit einer
-Überprüfung unterziehen.
-
 1
 
+§ 19c * Aufsicht über die vertrauensärztliche Tätigkeit
+1
+Das Strassenverkehrsamt kann die vertrauensärztliche Tätigkeit jederzeit einer
+Überprüfung unterziehen.
 § 19d * Ende der vertrauensärztlichen Tätigkeit
+1
 Die vertrauensärztliche Tätigkeit endet
 a)
 mit dem Rücktritt der Vertrauensärztin oder des Vertrauensarztes,
@@ -430,10 +418,8 @@ der Ernennungsvoraussetzungen, bei nicht besuchter Weiterbildung oder aus
 anderen triftigen Gründen,
 c)
 auf Ende des Jahres, in dem das 70. Altersjahr vollendet ist.
-
-1
-
 § 19e * Mitwirkungs- und Meldepflichten
+1
 Die zu untersuchende Person ist verpflichtet, Auskunft darüber zu erteilen, ob und
 mit welchem Ergebnis sie zum gleichen Zweck schon von einer anderen Ärztin oder
 einem anderen Arzt untersucht worden ist. Sie hat die Namen und Adressen der
@@ -447,27 +433,22 @@ bei denen die Eignung zum sicheren Führen von Motorfahrzeugen wegen körperlich
 4
 Fallen die Voraussetzungen für die Ernennung nachträglich weg, benachrichtigt die
 Vertrauensärztin oder der Vertrauensarzt umgehend das Strassenverkehrsamt.
-1
-
-§ 19f * Untersuchungskosten
-Die Kosten für die vertrauensärztlichen Untersuchungen sowie für allfällig notwendige Zusatzaufwendungen sind von der untersuchten Person zu tragen.
-
-1
-
 9
 
 991.111
+§ 19f * Untersuchungskosten
+1
+Die Kosten für die vertrauensärztlichen Untersuchungen sowie für allfällig notwendige Zusatzaufwendungen sind von der untersuchten Person zu tragen.
 2
-
 Kostenabrechnungen erfolgen zwischen Vertrauensärztin oder Vertrauensarzt und
 untersuchter Person entsprechend den geltenden Arzttarifen.
 
 7. Verkehrsunterricht für fehlbare Fahrzeuglenker
 § 20
 Anordnung
-1
 Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, Verkehrsunterricht anordnen, insbesondere wegen Nichtbeherrschens des Fahrzeuges und wegen Fahrens
 in angetrunkenem Zustand (Art. 40 und 41 VZV).
+1
 
 7bis. Weitergabe von Daten *
 § 20a * Zugriff auf Daten des Strassenverkehrsamtes
@@ -489,22 +470,22 @@ der Motorfahrzeughaftpflichtversicherung zugelassen sind, für deren eigene Vers
 zur Kontrolle der In- und Ausserverkehrsetzungen von Fahrzeugen im elektronischen Abrufverfahren Lesezugriff auf die Daten gemäss den Ziffern 1, 2 und 4 des
 Anhangs gewähren. *
 
+10
+
+991.111
 8. Übergangs- und Schlussbestimmungen
 § 21
 Übergangsbestimmung
 1
 Die beim Inkrafttreten dieser Verordnung hängigen Verfahren werden nach altem
 Recht durchgeführt.
-
-10
-
-991.111
 § 22 * Weisungen
 1
 Das Departement Volkswirtschaft und Inneres und das Departement Bau, Verkehr
 und Umwelt können für den Vollzug der Strassenverkehrsvorschriften interne Weisungen erlassen, insbesondere für die Ausnahmen von der Bewilligungspflicht gemäss § 3 Abs. 1 GVS, die Verkehrsanordnungen, Signalisationen und Markierungen.
 § 23
 Änderung geltenden Rechts *
+1
 Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
 8. November 1982 1) wird wie folgt ergänzt:
 Text im betreffenden Erlass eingefügt.
@@ -515,29 +496,11 @@ Text im betreffenden Erlass eingefügt. *
 3
 Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt. *
-1
-
-§ 24
-Aufhebung bisherigen Rechts
-Es sind aufgehoben:
-a)
-die Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und
-Fahrradverkehr vom 12. Dezember 1932 4), ausgenommen § 29 Abs. 2;
-b)
-die Verordnung über die Einführung des Verkehrsunterrichtes für Fahrzeugführer vom 13. März 1978 5);
-c) * die Vollziehungsverordnung zur bundesrätlichen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 17. August
-1981 6).
-
-1
 
 1)
 
 2)
 3)
-
-4)
-5)
-6)
 
 AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 S. 118;
 1999 S. 42, 77; 2000 S. 73, 273; 2001 S. 20, 83, 111; 2002 S. 402; 2003 S. 69, 238, 240;
@@ -546,13 +509,22 @@ AGS Bd. 10 S. 734; Bd. 11 S. 412; 1995 S. 75, 109, 1996 S. 79; 1997 S. 69; 1998 
 AGS 1996 S. 114; 1998 S. 317 (SAR 661.135)
 AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381
 (SAR 301.151)
-aufgehoben (AGS 1996 S. 356)
-AGS Bd. 9 S. 554
-AGS Bd. 10 S. 413
 
 11
 
 991.111
+
+§ 24
+Aufhebung bisherigen Rechts
+Es sind aufgehoben:
+a)
+die Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und
+Fahrradverkehr vom 12. Dezember 1932 1), ausgenommen § 29 Abs. 2;
+b)
+die Verordnung über die Einführung des Verkehrsunterrichtes für Fahrzeugführer vom 13. März 1978 2);
+c) * die Vollziehungsverordnung zur bundesrätlichen Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 17. August
+1981 3).
+1
 
 § 25
 Inkrafttreten
@@ -568,7 +540,15 @@ LAREIDA
 Staatsschreiber
 SIEBER
 
+1)
+2)
+3)
+
 12
+
+aufgehoben (AGS 1996 S. 356)
+AGS Bd. 9 S. 554
+AGS Bd. 10 S. 413
 
 991.111
 
@@ -914,6 +894,9 @@ Beschluss
 22.12.2010
 22.12.2010
 22.12.2010
+11.11.2015
+11.11.2015
+11.11.2015
 
 14
 
@@ -935,6 +918,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 14
@@ -954,10 +940,13 @@ Element
 § 19d
 § 19e
 § 19f
+§ 19a Abs. 5
+§ 19b Abs. 2, lit. b)
+Anhang 2
 
 Änderung
+Titel geändert
 totalrevidiert
-Titel geändert
 eingefügt
 geändert
 Titel geändert
@@ -972,6 +961,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -992,6 +984,9 @@ AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
+AGS 2015/6-26
+AGS 2015/6-26
+AGS 2015/6-26
 
 991.111
 
@@ -1324,7 +1319,9 @@ Element
 § 19 Abs. 2
 § 19 Abs. 3
 § 19a
+§ 19a Abs. 5
 § 19b
+§ 19b Abs. 2, lit. b)
 § 19c
 § 19d
 § 19e
@@ -1337,6 +1334,7 @@ Titel 7bis.
 § 23 Abs. 2
 § 23 Abs. 3
 § 24 Abs. 1, lit. c)
+Anhang 2
 
 16
 
@@ -1345,7 +1343,9 @@ Beschluss
 22.12.2010
 22.12.2010
 22.12.2010
+11.11.2015
 22.12.2010
+11.11.2015
 22.12.2010
 22.12.2010
 22.12.2010
@@ -1358,13 +1358,16 @@ Beschluss
 18.11.1998
 20.02.2002
 07.08.1989
+11.11.2015
 
 Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
 01.01.2012
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1377,6 +1380,7 @@ Inkrafttreten
 01.01.1999
 01.04.2002
 01.10.1989
+01.01.2016
 
 Änderung
 aufgehoben
@@ -1384,6 +1388,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1396,13 +1402,16 @@ Titel geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
+AGS 2015/6-26
 AGS 2011/5-1
+AGS 2015/6-26
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
@@ -1415,6 +1424,7 @@ AGS 1998 S. 327
 AGS 1998 S. 327
 AGS 2002 S. 69
 AGS Bd. 13 S. 89
+AGS 2015/6-26
 
 Anhang
 
@@ -1536,3 +1546,64 @@ Versicherungspolice-Nummer
 Wechselschild-Bezeichnung
 
 Anhang
+
+991.111
+Anhang 2 1) (Stand 1. Januar 2016)
+
+Anforderungen gemäss § 19a Abs. 5
+Anforderungen an Ärztinnen und Ärzte der Stufe 1
+Ärztinnen und Ärzte, die verkehrsmedizinische Kontrolluntersuchungen von über
+70-Jährigen durchführen, müssen über folgende Kenntnisse und Fähigkeiten
+verfügen:
+a.
+
+b.
+c.
+
+d.
+e.
+
+f.
+
+g.
+
+h.
+i.
+
+Kenntnis und Verständnis der für die verkehrsmedizinischen
+Kontrolluntersuchungen relevanten rechtlichen Grundlagen (SVG 1, SKV 2,
+VRV 3, VZV 4, kantonale Ausführungsbestimmungen);
+Kenntnis der administrativen Abläufe zwischen der kantonalen Behörde und
+der untersuchenden Ärztin oder dem untersuchenden Arzt;
+Kenntnis der Indikationen für verkehrsmedizinische Abklärungen,
+Zusatzuntersuchungen und ärztlich begleitete Kontrollfahrten sowie des
+diesbezüglichen Vorgehens;
+Kenntnis des Untersuchungsgangs;
+Fähigkeit zur Beurteilung der Fahreignung gemäss den medizinischen
+Mindestanforderungen in den einzelnen Diagnosegruppen sowie Erkennen
+eines Konsums problematischer Substanzen;
+Kenntnis der verkehrsrelevanten Einschränkungen und Erkrankungen bei über
+70-Jährigen und Fähigkeit, die Fahreignung, insbesondere bei Vorliegen von
+kognitiven Defiziten, zu beurteilen;
+Kenntnis der verschiedenen medizinischen Richtlinien der Fachgesellschaften
+(z. B. Richtlinien bezüglich Fahreignung bei Diabetes mellitus der
+Schweizerischen Gesellschaft für Endokrinologie und Diabetologie) und
+Fähigkeit, diese anzuwenden;
+Kenntnis der Auflagen, welche die kantonale Behörde verfügen kann;
+Fähigkeit, die Informationen richtig den kantonalen Behörden zu übermitteln.
+
+1
+
+SR 741.01
+SR 741.013
+3
+SR 741.11
+4
+SR 741.51
+2
+
+1)
+
+Anhang 2 zur Verordnung über den Vollzug des Strassenverkehrsrechtes (Strassenverkehrsverordnung, SVV) vom 12. November 1984 (SAR 991.111)
+
+1
