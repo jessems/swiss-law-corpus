@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.512"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.512/versions/1107/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.512/versions/1494/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über soziale Einrichtungen
 
 (SEV)
 
-Vom 16. November 2010 (Stand 1. Januar 2013)
+Vom 16. November 2010 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -216,6 +216,8 @@ beschliesst:
 
 <sup>1</sup> Die zuständige Gemeinde begründet die Notwendigkeit des Aufenthalts in der Einrichtung, in dem sie die Problemstellung, bisherige Massnahmen sowie Zielsetzung der angezeigten Massnahme darlegt.
 
+<sup>2</sup> Nicht als Personen mit besonderen Betreuungsbedürfnissen im Sinne von § 4 Abs. 1 Bst. b SEG gelten Personen mit suchtbedingten Störungen. \*
+
 ###### § 28 Eignung, Qualität und Wirtschaftlichkeit einer ausserkantonalen Einrichtung
 
 <sup>1</sup> Eine individuelle Kostenübernahmegarantie für den Aufenthalt in einer Einrichtung, die nicht in den Geltungsbereich der IVSE[^15] fällt, wird gewährt, wenn:
@@ -263,6 +265,7 @@ GS 30, 691
 | 16.11.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 691 |
 | 27.11.2012 | 01.01.2013 | § 14 Abs. 1 | geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 22 Abs. 1 | geändert | GS 31, 687 |
+| 25.08.2015 | 01.01.2016 | § 27 Abs. 2 | eingefügt | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,6 +274,7 @@ GS 30, 691
 | Erlass | 16.11.2010 | 01.01.2011 | Erstfassung | GS 30, 691 |
 | § 14 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 22 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 27 Abs. 2 | 25.08.2015 | 01.01.2016 | eingefügt | GS 2015/055 |
 
 [^1]: BGS 111.1
 [^2]: BGS 861.5
