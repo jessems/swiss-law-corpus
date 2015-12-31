@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/50244/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50248/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 28-08-2013)
+dals 08-12-2005 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -25,22 +25,18 @@ concluda:
 Art. 1
 Basa da la repartiziun
 1
-Per reparter ils mandats dal cussegl grond sin ils circuls è decisiv il dumber da la
-populaziun svizra dals circuls sin basa da la statistica federala da l'effectiv annual da
-la populaziun che vegn mintgamai publitgada l'onn avant las elecziuns cirquitalas.
-Art. 2
-Procedura da repartiziun
-1
-Ils 120 mandats dal cussegl grond vegnan repartids sin ils circuls tenor la
-suandanta procedura:
-a)
-Repartiziun anticipada:
-1.
-Il dumber da la populaziun svizra dal chantun vegn dividì tras 120. La
-proxima cifra entira pli auta sur il resultat furma l'emprima cifra da
-repartiziun. Mintga circul che dispona d'in dumber pli pitschen che
-questa cifra survegn in mandat; quest circul na vegn betg pli tratg en
-consideraziun per l'ulteriura repartiziun.
+Per reparter ils mandats dal cussegl grond sin ils circuls electorals è decisiv il
+dumber da la populaziun svizra dals circuls electorals sin basa da la statistica
+federala da l'effectiv annual da la populaziun che vegn mintgamai publitgada l'onn
+avant las elecziuns. *
+2
+L'attribuziun da las vischnancas als circuls electorals è reglada en l'agiunta. *
+3
+A tge circul electoral che vischnancas che fusiuneschan appartegnan, sto vegnir
+reglà en la cunvegna da fusiun. Sch'igl ha motivs relevants che s’opponan a questa
+regulaziun u sche las vischnancas na chattan betg in'enclegientscha, decida la
+regenza definitivamain. Sche dapli ch'ina regiun è pertutgada, ston questas regiuns
+vegnir consultadas l'emprim. *
 
 1)
 2)
@@ -53,39 +49,46 @@ DG 110.100
 1
 
 170.100
-2.
-
-b)
-c)
-
-Il dumber da la populaziun svizra dals circuls restants vegn dividì tras il
-dumber dals mandats che n'èn betg anc vegnids repartids. La proxima
-cifra entira pli auta sur il resultat furma la segunda cifra da repartiziun.
-Mintga circul che dispona d'in dumber pli pitschen che questa cifra
-survegn in mandat; quest circul na vegn betg pli tratg en consideraziun
-per l'ulteriura repartiziun.
-3.
-Questa procedura vegn repetida fin ch'ils circuls restants cuntanschan
-l'ultima cifra da repartiziun.
-Repartiziun principala: Mintga circul restant survegn tants mandats sco quai
-che l'ultima cifra da repartiziun è cuntegnida en ses dumber da la populaziun.
-Repartiziun restanta: Ils mandats restants vegnan repartids sin ils circuls cun
-las cifras restantas las pli grondas. Sche plirs circuls cuntanschan la medema
-cifra restanta, vegnan els eliminads tenor la successiun dals rests ils pli
-pitschens che resultan suenter la divisiun da lur dumber da la populaziun tras
-l'emprima cifra da repartiziun. Sche er quests rests en eguals, decida la sort.
-
+Art. 2
+Procedura da repartiziun
+1
+Ils 120 mandats dal cussegl grond vegnan repartids sin ils circuls electorals tenor la
+suandanta procedura: *
+a)
+Repartiziun anticipada:
+1. * Il dumber da la populaziun svizra dal chantun vegn dividì tras 120. La
+proxima cifra entira pli auta sur il resultat furma l'emprima cifra da
+repartiziun. Mintga circul electoral che dispona d'in dumber pli pitschen
+che questa cifra survegn in mandat; quest circul na vegn betg pli tratg
+en consideraziun per l'ulteriura repartiziun.
+2. * Il dumber da la populaziun svizra dals circuls electorals restants vegn
+dividì tras il dumber dals mandats che n'èn betg anc vegnids repartids.
+La proxima cifra entira pli auta sur il resultat furma la segunda cifra da
+repartiziun. Mintga circul electoral che dispona d'in dumber pli pitschen
+che questa cifra survegn in mandat; quest circul na vegn betg pli tratg
+en consideraziun per l'ulteriura repartiziun.
+3. * Questa procedura vegn repetida fin ch'ils circuls electorals restants
+cuntanschan l'ultima cifra da repartiziun.
+b) * Repartiziun principala: Mintga circul electoral restant survegn tants mandats
+sco quai che l'ultima cifra da repartiziun è cuntegnida en ses dumber da la
+populaziun.
+c) * Repartiziun restanta: Ils mandats restants vegnan repartids sin ils circuls
+electorals cun las cifras restantas las pli grondas. Sche plirs circuls electorals
+cuntanschan la medema cifra restanta, vegnan els eliminads tenor la
+successiun dals rests ils pli pitschens che resultan suenter la divisiun da lur
+dumber da la populaziun tras l'emprima cifra da repartiziun. Sche er quests
+rests en eguals, decida la sort.
 Art. 3
 Communicaziun
 1
-Avant las elecziuns cirquitalas publitgescha la regenza en il fegl uffizial dal
-chantun il dumber da las commembras e dals commembers dal cussegl grond che
-ston vegnir elegids en mintga circul.
+Avant las elecziuns publitgescha la regenza mintgamai en il fegl uffizial dal
+chantun Grischun il dumber da las commembras e dals commembers dal cussegl
+grond che ston vegnir elegids en mintga circul electoral. *
 Art. 4
 Suppleantas e suppleants
 1
-Mintga circul elegia tantas suppleantas e tants suppleants sco quai ch'el ha d'eleger
-commembras e commembers dal cussegl grond, sin il pli dentant diesch.
+Mintga circul electoral elegia tantas suppleantas e tants suppleants sco quai ch'el ha
+d'eleger commembras e commembers dal cussegl grond, sin il pli dentant diesch. *
 Art. 5
 Recurs electorals
 1
@@ -96,7 +99,11 @@ cumissiun per giustia e segirezza.
 2
 Quella suttametta ina proposta da decisiun motivada al cussegl grond en sia
 emprima sesida.
+2
+
+170.100
 3
+
 Ils deputads contestads dastgan far part da la sesida fin che las fatschentas da
 recurs èn liquidadas tras il cussegl grond. Tar il tractament ston ellas ed els prender
 recusaziun.
@@ -108,13 +115,6 @@ Il cussegl grond sa raduna a las sessiuns fixadas en l'urden da gestiun 1).
 Ulteriuras sessiuns han lieu, sch'il cussegl grond u sche la conferenza da las
 presidentas e dals presidents las decidan u sche almain 20 commembras u
 commembers dal cussegl grond las pretendan.
-1)
-
-2
-
-DG 170.140
-
-170.100
 Art. 7 *
 Cumenzament da la perioda d'uffizi
 1
@@ -153,6 +153,13 @@ presidenta u il president dal cussegl grond encunter posteriuramain il sarament 
 l'empermischun d'uffizi. *
 3
 …*
+1)
+
+DG 170.140
+
+3
+
+170.100
 Art. 11
 
 Indicaziuns davart las activitads da las commembras e dals
@@ -169,12 +176,7 @@ instituts e fundaziuns dal dretg public u dal dretg privat;
 c)
 funcziuns permanentas da direcziun e da cussegliaziun per gruppas d'interess
 grischunas, svizras ed internaziunalas.
-
-3
-
-170.100
 2
-
 Las midadas vegnan registradas dal secretariat dal cussegl grond al cumenzament
 da mintga onn d'uffizi. Il register davart las activitads da las commembras e dals
 commembers dal cussegl grond è public.
@@ -206,6 +208,9 @@ vicepresident dal cussegl grond èn impedids, vegn il presidi surpiglià da la
 commembra preschenta ch'è stada sco ultima la presidenta dal cussegl grond u dal
 commember preschent ch'è stà sco ultim il president dal cussegl grond.
 
+4
+
+170.100
 2.2. CONFERENZA DA LAS PRESIDENTAS E DALS
 PRESIDENTS
 Art. 14
@@ -219,10 +224,6 @@ suppleants.
 2
 La chanceliera u il chancelier e la manadra u il manader dal secretariat dal cussegl
 grond prendan part da las sesidas cun vuschs consultativas.
-
-4
-
-170.100
 Art. 15
 Posiziun
 1
@@ -252,6 +253,10 @@ curtamain da quai.
 3
 En lur champ da cumpetenza ston ellas vegnir participadas a la negoziaziun da
 contracts impurtants interchantunals ed internaziunals.
+
+5
+
+170.100
 Art. 18
 Cumissiuns permanentas
 1
@@ -269,10 +274,6 @@ quatter onns.
 4
 Per las presidentas e per ils presidents da las cumissiuns importa la perioda d'uffizi
 per regla dus onns. Las cumissiuns permanentas sa constitueschan sezzas. *
-
-5
-
-170.100
 Art. 19
 Cumissiuns temporaras
 1
@@ -306,6 +307,10 @@ Art. 22
 Chanzlia chantunala
 1
 La chanzlia chantunala è il post da stab general dal cussegl grond.
+
+6
+
+170.100
 Art. 23
 Secretariat dal cussegl grond
 1
@@ -314,11 +319,8 @@ a singulas commembras u a singuls commembers dal cussegl grond per
 l'adempliment da lur lavur parlamentara.
 Art. 24 *
 
-6
-
 …
 
-170.100
 2.6. INDEMNISAZIUN DA LAS COMMEMBRAS E DALS
 COMMEMBERS DAL CUSSEGL GROND E DA LAS
 FRACZIUNS
@@ -350,6 +352,9 @@ Sche l'infurmaziun u sche l'invista da las actas vegn refusada dal tuttafatg u p
 part, decida la conferenza da las presidentas e dals presidents suenter avair consultà
 a bucca la commembra u il commember dal cussegl grond e la regenza.
 
+7
+
+170.100
 3.2. CUMISSIUNS
 Art. 27
 
@@ -361,12 +366,7 @@ procurar las infurmaziuns cunvegnentas e da prender invista da las actas uffizia
 necessarias suenter avair consultà la regenza, las autoritads giudizialas supremas u
 las cumissiuns da surveglianza per las notaras e per ils notars e per las advocatas e
 per ils advocats.
-
-7
-
-170.100
 2
-
 Ils dretgs d'infurmaziun e da controlla ch'existan tenor questa part envers las
 dretgiras ed envers las cumissiuns da surveglianza per las notaras e per ils notars e
 per las advocatas e per ils advocats sa refereschan en mintga cas mo a dumondas da
@@ -410,6 +410,10 @@ Art. 30
 La cumissiun da gestiun è autorisada da pretender actas da la regenza e da prender
 invista da tut las actas chantunalas, sche quellas èn impurtantas per ademplir sias
 incumbensas.
+
+8
+
+170.100
 Art. 31
 3. infurmaziuns e rapports
 1
@@ -422,11 +426,7 @@ collavuraturs.
 Suenter avair orientà ordavant la scheffa u il schef dal departament cumpetent po la
 cumissiun da gestiun er ir directamain tar ils posts da servetsch e tar las interpresas
 publicas dal chantun per infurmaziuns utilas.
-8
-
-170.100
 3
-
 Per fatschentas spezialas po la cumissiun da gestiun pretender da la regenza e da
 las singulas scheffas u dals singuls schefs dals departaments rapports e posiziuns en
 scrit.
@@ -467,7 +467,12 @@ clamar las presidentas u ils presidents a las tractativas e dumandar ellas u els
 davart ils rapports da gestiun;
 c)
 pretender l'extradiziun d'actas e prender invista da tut las actas;
+
+9
+
+170.100
 d)
+
 far inspecziuns, e quai per regla suenter avair orientà la presidenta cumpetenta
 u il president cumpetent;
 e)
@@ -478,10 +483,6 @@ presidenta cumpetenta u il president cumpetent.
 2
 Las presidentas u ils presidents ston dar a la cumissiun per giustia e segirezza tut ils
 scleriments ch'èn necessaris per ch'ella possia ademplir sia incumbensa.
-
-9
-
-170.100
 Art. 35
 Cumissiun d'inquisiziun parlamentara
 1
@@ -524,12 +525,6 @@ spezial.
 2
 Sch'ina cumissiun insista suenter la decisiun da l'autoritad sin ses giavisch che las
 actas vegnian extradidas, ston las actas vegnir assegnadas ad ella.
-Art. 38
-3. visavi la cumissiun d'inquisiziun parlamentara
-1
-Ina liberaziun dal secret d'uffizi croda, sche la cumissiun d'inquisiziun
-parlamentara giavischa scleriments e l'extradiziun da las actas sco er sch'ella fa
-interrogaziuns.
 
 1)
 
@@ -538,6 +533,13 @@ interrogaziuns.
 DG 320.000
 
 170.100
+Art. 38
+3. visavi la cumissiun d'inquisiziun parlamentara
+1
+Ina liberaziun dal secret d'uffizi croda, sche la cumissiun d'inquisiziun
+parlamentara giavischa scleriments e l'extradiziun da las actas sco er sch'ella fa
+interrogaziuns.
+
 4. Urden general da procedura
 Art. 39
 Convocaziun
@@ -581,19 +583,18 @@ a)
 stattan – en il senn da l'urden da recusaziun general – en ina relaziun cun ina
 persuna, da la quala la funcziun uffiziala u la lavur speziala vegn examinada u
 giuditgada;
+11
+
+170.100
 b)
+
 appartegnan a l'organ d'ina instituziun ch'è suttamessa a la surveglianza
 suprema dal cussegl grond en tut las fatschentas che pertutgan questa
 instituziun.
 3
 L'urden da recusaziun per las commembras e per ils commembers dal cussegl
 grond vegn applitgà er per la protocollista u per il protocollist.
-
-11
-
-170.100
 4
-
 Davart dumondas da recusaziun decidan il cussegl grond e las cumissiuns cun
 exclusiun da las persunas pertutgadas.
 Art. 44
@@ -635,6 +636,10 @@ Incumbensa
 L'incumbensa envida la regenza:
 a)
 da sustegnair il cussegl grond tar l'execuziun d'atgnas cumpetenzas;
+
+12
+
+170.100
 b)
 da prender sezza mesiras.
 L'incumbensa tenor la litera a ha l'effect d'ina instrucziun, quella tenor la litera b
@@ -642,10 +647,6 @@ l'effect d'ina directiva.
 2
 Cumissiuns, fracziuns u almain 20 commembras u commembers dal cussegl grond
 pon inoltrar ina incumbensa.
-
-12
-
-170.100
 Art. 48
 Dumonda
 1
@@ -688,12 +689,6 @@ commembras ed als commembers dal cussegl grond.
 2
 En connex cun l'adossament dals custs da stampa po il cussegl grond conceder en
 cas spezials ina reducziun dals custs fin a la mesadad a quint dal chantun.
-Art. 54
-Decisiun
-1
-Il cussegl grond decida suenter avair consultà l'expertisa da la cumissiun sin basa
-da las actas.
-
 1)
 
 DG 370.100
@@ -701,6 +696,11 @@ DG 370.100
 13
 
 170.100
+Art. 54
+Decisiun
+1
+Il cussegl grond decida suenter avair consultà l'expertisa da la cumissiun sin basa
+da las actas.
 Art. 55
 Custs
 1
@@ -743,7 +743,6 @@ Elecziuns en cumissiuns dal cussegl grond èn exceptadas dal princip da l'eleczi
 en scrit e da l'elecziun secreta. Per quellas vala la votaziun averta, premess ch'i n'èn
 betg avant maun pli bleras propostas electoralas che mandats che ston vegnir
 occupads.
-
 1)
 2)
 
@@ -954,6 +953,18 @@ Conclus
 18-04-2012
 18-04-2012
 23-04-2013
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 
 Entrada en vigur
 01-08-2006
@@ -977,6 +988,18 @@ Entrada en vigur
 01-08-2012
 01-08-2012
 28-08-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -1000,6 +1023,18 @@ Art. 18 al. 4
 Art. 72
 Art. 72 al. 2
 Art. 44a
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 3
+Art. 2 al. 1
+Art. 2 al. 1, a), 1.
+Art. 2 al. 1, a), 2.
+Art. 2 al. 1, a), 3.
+Art. 2 al. 1, b)
+Art. 2 al. 1, c)
+Art. 3 al. 1
+Art. 4 al. 1
+Agiunta 1
 
 Modificaziun
 emprima versiun
@@ -1023,12 +1058,35 @@ midada
 midada dal titel
 integraziun
 integraziun
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2006, 4571
 2006, 3309
 2006, 3309
--
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 19
 
@@ -1037,6 +1095,17 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 1 al. 3
+Art. 2 al. 1
+Art. 2 al. 1, a), 1.
+Art. 2 al. 1, a), 2.
+Art. 2 al. 1, a), 3.
+Art. 2 al. 1, b)
+Art. 2 al. 1, c)
+Art. 3 al. 1
+Art. 4 al. 1
 Art. 7
 Art. 10 al. 1
 Art. 10 al. 2
@@ -1057,11 +1126,23 @@ Art. 63
 Art. 64
 Art. 72
 Art. 72 al. 2
+Agiunta 1
 
 20
 
 Conclus
 08-12-2005
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 18-04-2012
 18-04-2012
 18-04-2012
@@ -1082,9 +1163,21 @@ Conclus
 17-10-2006
 18-04-2012
 18-04-2012
+13-01-2015
 
 Entrada en vigur
 01-08-2006
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-08-2012
 01-08-2012
 01-08-2012
@@ -1105,9 +1198,21 @@ Entrada en vigur
 01-05-2007
 01-08-2012
 01-08-2012
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 revisiun totala
 midada
 midada
@@ -1127,10 +1232,125 @@ integraziun
 revisiun totala
 midada dal titel
 midada dal titel
+integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2006, 4571
 2006, 3309
 2006, 3309
--
+2015-005
+
+170.100-A1
+
+Agiunta 1: Art. 1 al. 2
+(versiun dal 1. da schaner 2016)
+Las vischnancas èn attribuidas als circuls electorals sco suonda:
+Circul electoral
+Alvaschagn
+Avras
+Belfort
+Bravuogn
+Bregaglia
+Brusio
+Calanca
+Cuira
+Churwalden
+Tavau
+Cadi
+Tumleastga
+Tschintg Vitgs
+Foppa
+Jenaz
+Claustra
+Küblis
+Lumnezia
+Luzein
+Maiavilla
+Mesauc
+Engiadin'ota
+
+Puschlav
+Ramosch
+Razén
+Valragn
+
+Vischnancas
+Alvra, Mut, Vaz
+Avras
+Lantsch, Schmitten
+Bravuogn, Filisur
+Bregaglia
+Brusio
+Buseno, Calanca, Castaneda, Rossa,
+Sta. Maria i.C.
+Cuira
+Churwalden, Tschiertschen-Praden
+Tavau
+Breil, Medel (Lucmagn), Mustér,
+Sumvitg, Trun, Tujetsch
+Farschno, Giuvaulta, Scharàns, Seglias,
+Tumleastga
+Haldenstein, Landquart, Trimmis, Vaz
+sut, Zizers
+Falera, Glion, Laax, Sagogn, Schluein,
+Sursaissa Mundaun
+Fideris, Furna, Jenaz
+Claustra-Serneus
+Cunter en il Partenz, Küblis
+Lumnezia, Val S. Pieder
+Luzein
+Fläsch, Jenins, Maiavilla, Malans
+Lostallo, Mesauc, Soazza
+Bever, Schlarigna, Madulain, Puntraschigna, La Punt-Chamues-ch, Samedan,
+San Murezzan, S-chanf, Segl, Silvaplauna, Zuoz
+Puschlav
+Samignun, Valsot
+Domat, Panaduz, Razén
+Nufenen, Spleia, Sufers, Valragn
+1
+
+170.100-A1
+Roveredo
+Rueun
+Stussavgia
+Schons
+Scanvetg
+Schiers
+Seewis
+Suot Tasna
+Sur Tasna
+Surses
+Tusaun
+Trin
+Val Müstair
+
+2
+
+Cama, Grono, Leggia, Roveredo, San
+Vittore, Verdabbio
+Andiast, Vuorz
+Val Stussavgia
+Andeer, Casti-Vargistagn, Donat, Farera,
+Lon, Maton, Runtgaglia, Ziràn-Reschen
+Arosa, Maladers
+Grüsch, Schiers
+Seewis
+Scuol
+Zernez
+Surses
+Cazas, Flearda, Masagn, Tschappina,
+Tusaun, Urmagn
+Favugn, Flem, Trin, Tumein
+Val Müstair
