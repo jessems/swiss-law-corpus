@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/130374/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/130377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -32,15 +32,15 @@ eine Lehrtätigkeit im Rahmen der Volksschulgesetzgebung ausüben.18
 sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Personalgesetz
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
 Bestimmungen.
-§ 3.17 1 Die für das Bildungswesen zuständige Direktion teilt den Stellenplan
-Schulpflegen auf Grund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass
-der kantonale Schülerdurchschnitt pro Vollzeiteinheit, einschliesslich
-des Unterrichts in Handarbeit und Hauswirtschaft, auf der Primarstufe
-höchstens 16,4 Schülerinnen und Schüler beträgt, auf der Sekundarstufe höchstens 15,1 Schülerinnen und Schüler. Änderungen der Strukturen der Volksschule und der Lektionentafel werden bei der Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion
-kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
-Die Verordnung regelt die Zuteilungsberechnung.
+§ 3. 1 Die für das Bildungswesen zuständige Direktion teilt den Stellenplan
+Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen
+in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der
+kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,9 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
+Strukturen der Volksschule und der Lektionentafel werden bei der
+Festlegung der Zahl der Vollzeiteinheiten berücksichtigt. Die Direktion kann besondere Verhältnisse einer Schulgemeinde berücksichtigen.
+Die Verordnung regelt die Zuteilungsberechnung.26
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 1
 
@@ -123,7 +123,7 @@ Einschreiten
 person aufheben. Vorbehalten bleibt § 10 Abs. 1.
 2 Sie ist befugt, an Stelle der Schulpflegen11 zu handeln, wenn diese
 ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 3
 
@@ -220,7 +220,7 @@ der Schulleitung
 1. Allgemeines
 Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
 die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 5
 
@@ -303,7 +303,7 @@ Direktion die Vikarinnen und Vikare ab.
 3 Es werden nach Möglichkeit Vikarinnen und Vikare eingesetzt,
 die gemäss den gesetzlichen Bestimmungen über die Lehrerbildung
 zum Schuldienst zugelassen sind.
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 7
 
@@ -406,7 +406,7 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. Januar 2014.
 2
 
-1. 7. 15 - 89
+1. 1. 16 - 91
 
 9
 
@@ -430,5 +430,7 @@ seit 1. August 2015.
 25 Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
 an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. August 2015.
+26 Fassung gemäss G vom 30. Juni 2014 (OS 70, 314; ABl 2013-06-07). In Kraft
+seit 1. Januar 2016.
 
 10
