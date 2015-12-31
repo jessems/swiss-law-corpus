@@ -1,623 +1,439 @@
 ---
 jurisdiction: "GR"
 number: "730.220"
-title: "Ausführungsbestimmungen zum Gesetz über den interkommunalen Finanzausgleich"
+title: "Verordnung über den Finanzausgleich"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/51552/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51555/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9768"
 format: "pdf"
 ---
 
 730.220
 
-Disposizioni di attuazione della legge sul conguaglio
-finanziario intercomunale (Disp. LCF)
-del 29 novembre 1993 (stato 1 dicembre 2012)
+Ordinanza sulla perequazione finanziaria (OPF)
+del 30 giugno 2015 (stato 1 gennaio 2016)
 
-emanate dal Governo il 29 novembre 1993
-in base all'art. 14 dell'ordinanza d'esecuzione del Gran Consiglio della legge sul conguaglio finanziario del 3 marzo 19931)
+emanata dal Governo il 30 giugno 2015
+visto l'art. 45 cpv. 1 della Costituzione cantonale1)
 
-1. Conguaglio finanziario diretto
-1.1. ACQUISIZIONE DEI MEZZI
+1. Disposizioni generali
 Art. 1
-Diritto d'imposta
+Competenza
 1
-Se il comune vuol far valere nei confronti di un soggetto d'imposta ai sensi
-dell'articolo 5 della legge sul conguaglio finanziario un diritto d'imposta nuovo rispetto a quello del periodo precedente, esso lo notifica entro 6 mesi al revisorato
-dell'Amministrazione cantonale delle imposte.
+L'Ufficio per i comuni (Ufficio) è competente per l'esecuzione della perequazione
+finanziaria, per quanto non sia stata stabilita una competenza particolare.
 2
-Un nuovo diritto d'imposta può sorgere a causa del trasferimento della sede o del
-luogo dell'effettiva direzione aziendale nonché a causa dell'apertura di un nuovo stabilimento d'impresa o dell'acquisto di un immobile sul territorio comunale.
+I servizi che gestiscono dati relativi alla perequazione finanziaria provvedono affinché i dati necessari vengano messi a disposizione in maniera tempestiva e affinché
+tali informazioni siano complete e corrette.
+Art. 2
+Compiti dell'Ufficio
+1
+L'Ufficio coordina i lavori con i servizi che gestiscono dati relativi alla perequazione finanziaria. Elabora le basi decisionali per il Dipartimento e per il Governo.
+2
+Esso procede al versamento dei contributi. Sono esclusi i contributi della perequa zione dell'aggravio geotopografico e degli oneri scolastici in base al parametro quota
+degli allievi nonché i contributi della perequazione degli oneri in ambito sociale.
+Fattura ai comuni finanziariamente forti i contributi di finanziamento per la perequa zione delle risorse.
 3
-Se la notifica del diritto d'imposta non viene fatta entro 6 mesi dal suo verificarsi, il
-diritto del comune alle quote comunali conteggiate definitivamente dell'imposta supplementare viene meno.
-Art. 2 *
-Tasso d'imposta computabile
-1
-L'Ufficio per i comuni (Ufficio) verifica nel quadro del riscontro dei conti annuali
-dei comuni e del calcolo della capacità finanziaria se vi è motivo di rivedere il tasso
-fiscale e ne fa rapporto al Governo.
-2
-Il Governo decide se deve aver luogo una verifica e ne incarica l'Ufficio.
+Esso verifica l'efficacia della perequazione finanziaria e redige il rapporto sull'efficacia. Incarica i comuni di inoltrare i dati comunali necessari e informa questi ultimi
+in forma adeguata in merito al funzionamento e agli effetti della perequazione finanziaria.
+4
+Esso promuove aggregazioni di comuni e prepara decisioni per contributi promozionali.
 
 1)
 
-CSC 730.210
+CSC 110.100
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 730.220
-1.2. IMPIEGO DEI MEZZI
-1.2.1. Presupposti
 Art. 3
-Imposte
+Anni di perequazione e di calcolo
 1
-I comuni che richiedono contributi di conguaglio secondo l'articolo 16 capoverso 4,
-gli articoli 18 e 19 della legge devono riscuotere almeno le seguenti imposte: *
-a) * un'imposta sul reddito e sulla sostanza pari almeno al 120 percento dell'imposta cantonale semplice,
-b) * …
-c) * …
-d) * un'imposta sulle successioni e sulle donazioni con le seguenti aliquote mini me:
-1.
-4 percento per eredi e beneficiari della stirpe dei genitori, nonché per il
-concubino
-2.
-7 percento per eredi e beneficiari della stirpe dei nonni
-3.
-15 percento per tutti gli altri beneficiari;
-e) * un'imposta sugli immobili pari almeno all'1 permille del valore fiscale senza
-deduzione dei debiti;
-f) * un'imposta sul trapasso di proprietà pari almeno all'1 percento.
+L'anno di perequazione è l'anno di esecuzione per la perequazione delle risorse e la
+compensazione degli oneri. Nell'anno di perequazione vengono versati i contributi di
+dotazione per la perequazione delle risorse (PR) nonché i contributi per la perequazione dell'aggravio geotopografico e degli oneri scolastici (PAG), mentre i contributi
+di finanziamento devono essere versati alla PR. I contributi per la perequazione degli
+oneri in ambito sociale (PAS) vengono versati l'anno successivo.
 2
-I comuni che fanno valere un diritto a contributi per opere pubbliche, devono aver
-applicato in media negli ultimi tre anni un tasso fiscale comunale pari almeno al 120
-percento dell'imposta cantonale semplice.
+Gli anni di calcolo sono gli anni che fungono da base per il rilevamento dei dati. Le
+risorse determinanti si basano sulla media degli ultimi due anni disponibili, incluse
+le aggiunte. I dati determinanti alla data di riferimento si basano sull'ultimo rileva mento disponibile.
 3
-I comuni con diritto a conguaglio del fabbisogno straordinario devono riscuotere
-un'imposta sul reddito e sulla sostanza pari almeno al 130 percento dell'imposta cantonale semplice, un'imposta sugli immobili del 2 permille del valore fiscale della sostanza, nonché un'imposta sul trapasso di proprietà del 2 percento. *
+Nel caso di aggregazioni di comuni che entrano in vigore a gennaio di un anno di
+perequazione, le basi di calcolo dei comuni interessati vengono aggregate.
 Art. 4
-Compensi
+Scadenze
 1
-I comuni che richiedono contributi di conguaglio devono riscuotere adeguati contributi per spese che tornano utili in misura particolare a singole categorie della proprietà privata. *
+Il Governo stabilisce il potenziale di risorse, l'indice delle risorse, i contributi di finanziamento e di dotazione per la PR nonché i contributi per la PAG entro la fine di
+agosto dell'anno precedente l'anno di perequazione e li comunica ai comuni.
 2
-Le tasse di allacciamento e d'uso degli impianti di approvvigionamento e smaltimento devono di regolo coprire le spese.
+I contributi per la PR e per la PAG, la cui erogazione è di competenza dell'Ufficio,
+vengono versati in due rate di pari importo con scadenza il 20 giugno e il 20 dicembre. Se tale valuta dovesse cadere su un fine settimana, la scadenza si intende spostata al lunedì successivo. Di norma, le fatture per gli importi di finanziamento relativi
+alla PR devono essere recapitate ai comuni interessati due mesi prima della scadenza.
 3
-Se non è possibile una riscossione che copre le spese, le aliquote applicate non possono tuttavia essere inferiori a quelle di solito in uso nei comuni grigioni di una certa
-grandezza.
-4
-Sono considerati compensi pretendibili le aliquote massime che vengono applicate
-nei comuni grigioni di una certa grandezza.
-
-2
-
-730.220
+La domanda dei comuni relativa a un contributo dalla PAS deve essere presentata
+entro fine aprile dell'anno successivo all'anno di perequazione.
 Art. 5
-Principi del bilancio
+Diritto di presa in visione
 1
-I comuni che richiedono contributi di conguaglio devono gestire le proprie finanze,
-secondo i principi della legalità, dell'equilibrio delle finanze, della parsimonia,
-dell'economicità e del finanziamento secondo causalità. *
-2
-Le spese che non rientrano nella sfera dei compiti del comune politico non sono
-consentite.
-3
-L'Ufficio può stabilire nel dettaglio d'intesa con il Dipartimento delle finanze e dei
-comuni (Dipartimento) i principi in direttive a parte. *
+Su richiesta, i comuni possono prendere completa visione delle basi di calcolo per
+loro determinanti.
 Art. 6
-Altri oneri e altre condizioni
+Dati di base
 1
-I comuni che richiedono contributi di conguaglio, devono presentare all'Ufficio al
-più tardi entro fine novembre di ogni anno, un programma degli investimenti pluriennale secondo le direttive dell'Ufficio. *
-2
-Alla garanzia di contributi alle spese per opere pubbliche possono essere vincolate
-ulteriori condizioni, segnatamente per quanto riguarda il finanziamento mediante
-contributi e tasse.
-3
-I comuni con diritto a conguaglio del fabbisogno straordinario necessitano
-dell'approvazione dell'Ufficio per nuove spese superiori a 10 000 franchi, modifiche
-di leggi e regolamenti comunali, stipulazioni di contratti di grande importanza finanziaria, come pure l'adesione ad associazioni e organizzazioni con permanente partecipazione alle spese. Essi devono gestire l'amministrazione e in modo particolare tenere la contabilità secondo le istruzioni dell'Ufficio. *
-
-1.2.2. Contributi
-Art. 7
-Conguaglio della capacità fiscale
-1
-L'Ufficio accerta la capacità fiscale relativa dei comuni, calcola annualmente i con tributi di conguaglio e presenta le relative proposte. *
-2
-Il Governo comunica entro metà settembre di ogni anno ai comuni i contributi di
-conguaglio da esso stabiliti. *
-3
-All'atto di accertare i contributi si verifica pure se le aliquote per il conguaglio ai
-sensi dell'articolo 4 capoverso 3 dell'ordinanza devono essere adeguate e se in singoli casi vi sono motivi per negare o decurtare i contributi.
-4
-I contributi vengono ridotti o non vengono più versati del tutto, se un comune
-avente diritto non adempie per nulla o solo in parte i presupposti.
-Art. 8
-Contributi a opere pubbliche
-1
-Le domande di contributo a opere pubbliche devono essere presentate con la documentazione necessaria prima dell'inizio dei lavori. *
-2
-L'Ufficio esegue i rilevamenti necessari. *
-
-3
-
-730.220
-3
-
-Viene verificato se la necessità degli investimenti è dimostrata, se vengono fornite
-prestazioni proprie esigibili e se gli investimenti sono accettabili dal punto di vista
-finanziario. La soglia di esigibilità per i compensi aumenta se comuni comparabili
-dispongono di importi superiori. *
-4
-L'aliquota per contributi alle spese computabili di opere pubbliche comporta: *
+Le seguenti basi statistiche sono prese a riferimento per la determinazione dei singoli parametri (fra parentesi: servizio competente per la fornitura dei dati):
 a)
-40 percento per i comuni aventi diritto al conguaglio con un tasso fiscale pari
-almeno al 130 percento dell'imposta cantonale semplice;
+imposte sul reddito e sulla sostanza delle persone fisiche 3 e 4 anni prima
+dell'anno di perequazione (Amministrazione delle imposte);
 b)
-30 percento per i comuni aventi diritto al conguaglio con un tasso fiscale infe riore al 130 percento, ma almeno pari al 120 percento dell'imposta cantonale
-semplice.
-5
-Se un comune modifica il proprio tasso fiscale, cambia pure l'aliquota di contributo
-alle spese che si verificano nel relativo anno. *
-Art. 9
-Conguaglio del fabbisogno straordinario
-1
-Per il conguaglio del fabbisogno straordinario fanno stato in modo particolare i seguenti criteri: *
-a)
-un indebitamento particolarmente elevato o il vigente disequilibrio del bilancio;
-b)
-oneri speciali straordinari al cui verificarsi il comune non ha alcuna influenza;
+imposte sugli utili e sul capitale delle persone giuridiche 3 e 4 anni prima
+dell'anno di perequazione (Amministrazione delle imposte);
 c)
-un fabbisogno elevato di ammortamento in seguito a investimenti necessari;
-d) * …
+imposte alla fonte 3 e 4 anni prima dell'anno di perequazione (Amministrazione delle imposte);
+d)
+imposte sul plusvalore da liquidazione e sul dispendio 3 e 4 anni prima
+dell'anno di perequazione (Amministrazione delle imposte);
 2
-L'Ufficio esamina annualmente in base alla situazione finanziaria del comune, se e
-in quale misura occorrono contributi supplementari per il conguaglio del fabbisogno
-straordinario e presenta al Governo una relativa proposta. *
-Art. 10 *
-Assegnazione dei contributi
-1
-L'assegnazione annuale dei contributi di conguaglio finanziario ai sensi dell'artico lo 15 della legge e dell'articolo 3 dell'ordinanza avviene ad opera del Governo su
-proposta del Dipartimento.
-2
-L'Ufficio fa rapporto al Dipartimento sui conteggi avvenuti e sul fabbisogno di
-mezzi per le differenti categorie di contributo.
-3
-I conteggi per le opere pubbliche devono essere presentati all'Ufficio di volta in
-volta entro fine settembre.
-Art. 11
-Versamento dei contributi
-1
-Il versamento dei contributi avviene di regola una volta all'anno, al più tardi per il
-31 dicembre.
 
+730.220
+e)
+
+imposte fondiarie e imposte sugli immobili delle persone fisiche e giuridiche
+con aliquota dell'1,5 per mille 3 e 4 anni prima dell'anno di perequazione
+(Amministrazione delle imposte);
+f)
+canoni d'acqua 2 e 3 anni prima dell'anno di perequazione (Ufficio dell'energia
+e dei trasporti);
+g)
+indennizzi per le perdite nell'utilizzazione delle forze idriche 2 e 3 anni prima
+dell'anno di perequazione (Ufficio dell'energia e dei trasporti);
+h)
+popolazione residente permanente media con domicilio principale, incluse
+persone ammesse provvisoriamente e richiedenti l'asilo con una durata complessiva di permanenza in Svizzera di almeno dodici mesi secondo la statistica
+federale dello stato annuale della popolazione – STATPOP alla fine del terzo
+anno prima dell'anno di perequazione (Ufficio dell'economia e del turismo);
+i)
+numero di contribuenti alla fine del terzo anno prima dell'anno di perequazione (Amministrazione delle imposte);
+j)
+numero di allievi della scuola dell'infanzia e della scuola popolare secondo la
+statistica federale degli allievi e del liceo inferiore suddivisi per luogo di domicilio e sede scolastica per l'ultimo anno scolastico concluso prima dell'anno
+di perequazione (Ufficio per la scuola popolare e lo sport);
+k)
+superficie complessiva al netto della superficie di corsi d'acqua e acque stagnanti e dell'ulteriore superficie non produttiva secondo la statistica della superficie dell'Ufficio federale di statistica (Ufficio dell'economia e del turismo);
+l)
+statistica federale riguardo al numero di abitanti in insediamenti sparsi alla
+fine del terzo anno precedente l'anno di perequazione (Ufficio per l'agricoltura
+e la geoinformazione; centrale SIG);
+m) classificazione delle strade comunali secondo l'Ufficio federale di topografia
+(Ufficio per l'agricoltura e la geoinformazione; Centrale SIG);
+n)
+lunghezza della strada cantonale all'interno dell'abitato (Ufficio tecnico).
+2
+I dati devono essere rettificati in maniera tale da corrispondere ai parametri di rife rimento definiti dalla perequazione finanziaria. Elementi non pertinenti devono essere eliminati, errori palesi devono essere corretti. Le relative rettifiche devono essere
+documentate in maniera tale da garantire che le modifiche siano comprensibili anche
+per terzi.
+3
+Sono determinanti gli ultimi dati disponibili alla fine di marzo.
+4
+I servizi che gestiscono dati per il calcolo del potenziale di risorse e la PAG forniscono all'Ufficio le informazioni necessarie per ciascun comune e in totale entro la
+fine di aprile.
+Art. 7
+Condizioni straordinarie
+1
+Nei casi in cui i dati di base portino a un risultato evidentemente iniquo, il Governo
+può, sentito il comune, procedere a delle correzioni. Queste ultime devono essere
+documentate in maniera opportuna. È necessario garantire la comprensibilità.
+
+3
+
+730.220
+Art. 8
+Divieto di compensazione
+1
+Le prestazioni risultanti dalla perequazione finanziaria non possono essere compensate fra loro, nemmeno con crediti derivanti da altro titolo giuridico.
+
+2. Perequazione delle risorse (PR)
+Art. 9
+Calcolo dei contributi
+1
+I contributi di finanziamento relativi alla PR e i contributi di dotazione relativi alla
+PR vengono calcolati annualmente nell'anno precedente all'anno di perequazione in
+base alle aliquote da richiedere al Gran Consiglio.
+2
+Per i comuni con un indice delle risorse compreso tra 40 e 100 punti si procede a
+una perequazione con effetto progressivo. La tariffa per la progressione deve essere
+stabilita in modo tale che l'aliquota di perequazione aumenti gradualmente con un
+indice delle risorse in diminuzione.
+
+3. Compensazione degli oneri
+3.1. PEREQUAZIONE DELL'AGGRAVIO GEOTOPOGRAFICO E
+DEGLI ONERI SCOLASTICI (PAG)
+Art. 10
+Parametri
+1
+Al fine di determinare gli oneri straordinari dovuti a struttura d'insediamento, superficie e topografia nonché quota degli allievi, tre parametri vengono utilizzati quali indicatori degli oneri.
+2
+Il parametro struttura d'insediamento rileva da una parte il numero di abitanti per
+comune che vivono in insediamenti sparsi con un massimo di 25, 50, 100 e 200 abitanti, d'altra parte la superficie produttiva per abitante. A entrambi gli indicatori viene attribuita la stessa ponderazione.
+3
+Il parametro lunghezza delle strade rileva per ciascun comune categorie di costi
+con costi standard per la conservazione del valore e per l'esercizio per chilometro e
+anno, con distinzione tra strade comunali, strade di quartiere e strade cantonali
+all'interno dell'abitato. Per ciascun comune vengono determinati i costi standard per
+abitante.
+4
+Il parametro quota degli allievi viene calcolato in base al numero di allievi della
+scuola popolare, inclusi gli allievi del liceo inferiore, per abitante.
+Art. 11
+Determinazione dei valori dell'indice
+1
+I parametri rilevanti ai fini della ripartizione di mezzi PAG vengono convertiti in
+indici in modo tale che il relativo indice per tutti i comuni sia pari a 100 punti.
 4
 
 730.220
-1.2.3. Quota per le spese di amministrazione a favore dell'Ufficio
-per i comuni
-Art. 11a *
+2
 
-Quota per le spese di amministrazione a favore dell'Ufficio per i comuni
+I sottoindicatori vengono resi comparabili tramite una standardizzazione. Ai fini
+della standardizzazione, i valori dell'indice superiori a 200 punti vengono computati
+come segue:
+a)
+valori dell'indice da 200 a 300 punti
+75 per cento;
+b)
+valori dell'indice da 300 a 400 punti
+50 per cento;
+c)
+valori dell'indice da 400 a 500 punti
+25 per cento;
+d)
+valori dell'indice oltre 500 punti
+0 per cento.
+3
+L'indice complessivo corrisponde alla somma degli indici parziali dei tre sottoindici.
+Art. 12
+Calcolo del contributo
 1
-Per l'attuazione del conguaglio finanziario viene prelevata annualmente una quota
-per le spese di amministrazione a favore dell'Ufficio pari a 500 000 franchi forfetari
-a carico del finanziamento speciale perequazione finanziaria.
-
-1.2.4. Vigilanza, consulenza e controllo1) *
-Art. 12 *
-Vigilanza e consulenza
-1
-L'Ufficio vigila sul bilancio dei comuni aventi diritto a conguaglio finanziario e
-consiglia quest'ultimi in questioni amministrative fondamentali.
+L'indice complessivo per comune costituisce il punto di partenza per la determinazione del contributo di perequazione. Risulta determinante il valore dell'indice che
+supera i 300 punti. L'eccedenza viene ponderata per il numero di abitanti. Ai fini della ripartizione dei mezzi PAG tra i comuni viene preso a riferimento un valore corrispondente al 10 per cento del potenziale di risorse moltiplicato per l'indice delle risorse di ciascun comune.
+2
+Se un contributo PAG risulta da una quota di allievi superiore alla media, il contributo agli oneri scolastici è calcolato in misura proporzionale alla quota in cui il sottoindice quota di allievi contribuisce all'eccedenza dell'indice complessivo.
 Art. 13
-Esame del diritto a conguaglio
+PAG in caso di aggregazione di comuni
 1
-Le domande di riconoscimento del diritto a conguaglio per contributi a opere pubbliche o per contributi del fabbisogno straordinario devono essere presentate al Governo.
-2
-L'Ufficio esamina le domande, esegue i necessari rilevamenti e fa una proposta
-all'attenzione del Governo. *
-3
-Se in base alla situazione finanziaria un comune non dipende più da contributi o se
-non adempie più oppure solo in parte le condizioni, l'Ufficio presenta un rapporto e
-una proposta all'attenzione del Governo. *
+Se un'aggregazione di comuni comporta una perdita sostanziale di mezzi PAG, il
+Governo può concedere un contributo PAG per un periodo massimo pari a dieci
+anni, per quanto la perdita non sia stata indennizzata con il contributo promozionale
+versato una tantum. Il contributo annuale corrisponde al massimo all'importo complessivo per i comuni interessati dall'aggregazione nell'anno della garanzia del contributo. È fatto salvo il versamento di un importo superiore in seguito al nuovo cal colo ordinario.
+
+3.2. PEREQUAZIONE DEGLI ONERI IN AMBITO SOCIALE
+(PAS)
 Art. 14
-Controllo regolare
+Domanda
 1
-I conti annuali dei comuni aventi diritto a conguaglio vengono riveduti ampiamente
-dall'Ufficio. *
+Un comune che richiede un contributo di perequazione presenta una domanda
+all'Ufficio cantonale del servizio sociale entro la fine di aprile dell'anno successivo.
 2
-In caso di necessità possono essere effettuati ulteriori accertamenti.
-3
-L'Ufficio effettua annualmente una revisione dei conti in quei comuni che avanza no una pretesa di conguaglio del fabbisogno straordinario. *
-
-2. Conguaglio finanziario indiretto
-Art. 15 *
-Calcolo della capacità finanziaria
-1
-L'Ufficio esegue i calcoli e procura la documentazione necessaria presso gli uffici
-cantonali competenti. Questi ultimi sono responsabili dell'esattezza delle indicazioni.
-1)
-
-Introduzione giusta DG del 17 feb. 2004; entra in vigore il 1° mar. 2004
+Il comune è tenuto a fornire prova delle spese e dei ricavi determinanti nonché
+dell'ammontare del contributo di perequazione secondo quanto disposto dall'Ufficio
+cantonale del servizio sociale.
 
 5
 
 730.220
-Art. 16
-Verifica della classificazione della capacità finanziaria
-1
-Se in un comune subentra una situazione evidentemente speciale che richiede una
-verifica della vigente classificazione della capacità finanziaria, può essere presentata
-al Governo una domanda motivata al più tardi un anno prima dell'inizio del prossi mo periodo di capacità finanziaria. *
-2
-L'Ufficio esamina la domanda e presenta una proposta. Se vi sono dubbi per quanto
-riguarda la conformità del tasso d'imposta comunale ai sensi dell'articolo 9 capoverso 2 della legge sul conguaglio finanziario 1), la verifica viene effettuata d'ufficio. *
 3
-Una classificazione straordinaria diviene effettiva solo a partire dal prossimo periodo di capacità finanziaria. In caso di aggregazioni di comuni, il Governo stabilisce la
-classificazione nel quadro del sussidio promozionale. *
-4
-I comuni che giusta decreto del Governo hanno diritto al conguaglio del fabbisogno straordinario, vengono assegnati senza eccezione al gruppo di capacità finanziaria cinque. *
 
-3. Disposizioni transitorie e finali
-Art. 17 *
-Disposizioni transitorie
+Alla domanda devono essere allegati un corrispondente estratto dal conto annuale
+nonché una dichiarazione di completezza. Se a fine aprile il conto annuale non è ancora disponibile, l'estratto e la dichiarazione di completezza devono essere inoltrati
+entro il termine concesso dall'Ufficio cantonale del servizio sociale.
+Art. 15
+Valori di calcolo determinanti
 1
-I comuni che hanno diritto al conguaglio del fabbisogno straordinario devono soddisfare le condizioni minime conformemente all'articolo 3 entro la fine del 2011, in
-caso contrario il diritto viene a cadere.
+Sono determinanti le uscite effettive dovute a prestazioni assistenziali e ad anticipi
+di alimenti dell'anno precedente secondo quanto previsto dalla legge.
+2
+Diritti a rimborsi della Confederazione, di altri Cantoni o di terzi derivanti da pre stazioni assistenziali, anticipi di alimenti e dall'obbligo di sostegno tra parenti non ché a prestazioni assicurative devono essere fatti valere dai comuni. Relative entrate
+devono essere compensate con le spese determinanti.
+3
+Il potenziale di risorse determinante corrisponde a quello stabilito dal Governo per
+la perequazione delle risorse dell'anno precedente.
+Art. 16
+Competenze e versamento
+1
+Le spese nette comprovate dal comune richiedente nonché il contributo di perequazione vengono verificati dall'Ufficio cantonale del servizio sociale con riguardo alla
+loro computabilità facendo riferimento ad aspetti di rischio. Entro la fine di giugno
+l'Ufficio del servizio sociale recapita all'Ufficio per i comuni la documentazione con
+il diritto ai contributi dei comuni.
+2
+Il Governo stabilisce il contributo di perequazione entro la fine di agosto.
+3
+Contributi di perequazione inferiori a 500 franchi non vengono versati.
+
+3.3. COMPENSAZIONE INDIVIDUALE DEI CASI DI RIGORE
+PER ONERI SPECIALI (CCR)
+Art. 17
+Domanda
+1
+Un comune può presentare una domanda di contributo CCR all'Ufficio in qualsiasi
+momento.
+2
+La domanda deve contenere tutte le informazioni e i documenti necessari per l'esa me. Deve comprovare nel dettaglio gli oneri straordinari e non influenzabili, l'alterazione duratura dell'equilibrio della gestione finanziaria nonché l'esaurimento delle
+misure di autoaiuto che si possono ragionevolmente esigere.
 Art. 18
-Entrata in vigore, abrogazione
+Concessione dei contributi e competenza
 1
-Le presenti disposizioni di attuazione entrano in vigore il 1° gennaio 1994 e sostituiscono quelle del 5 giugno 1990.
-
-1)
+Di norma, il contributo CCR viene concesso quale contributo una tantum. Esso
+deve essere stabilito in maniera tale da rappresentare uno sgravio efficace e duraturo
+per il comune.
 
 6
 
-CSC 730.200
+730.220
+2
+
+L'Ufficio esamina la domanda ed esegue gli accertamenti necessari. In particolare,
+esamina la sostenibilità dell'utilizzo del contributo.
+3
+Nei singoli casi il Governo decide in merito alla concessione di contributi nonché
+alla durata e al grado della vigilanza finanziaria particolare. È fatta salva la conces sione del credito necessario da parte del Gran Consiglio.
+
+4. Efficacia
+Art. 19
+Rapporto sull'efficacia
+1
+Il Governo sottopone periodicamente al Gran Consiglio un rapporto sull'esecuzione
+e sull'efficacia della perequazione finanziaria. Il rapporto mostra gli effetti degli
+strumenti della perequazione finanziaria.
+2
+Con riferimento al periodo analizzato, il rapporto informa in particolare riguardo:
+a)
+alla variazione nella ripartizione dei compiti pubblici tra Cantone e comuni
+nonché alle ripercussioni da ciò derivanti sul margine di manovra e sulle fi nanze dei comuni;
+b)
+all'evoluzione delle risorse dei comuni e dell'onere che deriva dall'adempimento dei compiti necessari;
+c)
+agli effetti della perequazione finanziaria sulle strutture comunali;
+d)
+al raggiungimento degli obiettivi della perequazione finanziaria, in particolare
+riguardo all'evoluzione delle differenze di carico fiscale;
+e)
+all'idoneità delle basi di calcolo per il rilevamento della capacità finanziaria e
+degli oneri straordinari nonché all'adeguatezza della dotazione dei fondi di perequazione;
+f)
+alla volatilità annuale dei contributi di perequazione nonché alle domande per
+contributi CCR accolte e respinte;
+g)
+alla necessità di adeguare le basi giuridiche.
+3
+Il rapporto corredato da eventuali proposte di misure può essere sottoposto al Gran
+Consiglio separatamente oppure nel quadro del messaggio relativo al preventivo o
+nel quadro del conto annuale.
+
+5. Regime transitorio
+Art. 20
+Perequazione limitata nel tempo
+1
+Il calcolo, la determinazione, la comunicazione e il versamento della perequazione
+limitata a cinque anni avvengono annualmente in analogia a quanto accade per i contributi di dotazione per la perequazione delle risorse.
+2
+Il contributo corrisponde al massimo all'onere supplementare secondo il bilancio
+globale PF allegato alla presente ordinanza. L'attribuzione dei comuni ai due gruppi
+di perequazione avviene secondo quanto indicato nell'allegato alla legge sulla perequazione finanziaria.
+7
+
+730.220
+Art. 21
+Contributi di perequazione finanziaria a opere pubbliche
+1
+Per i conteggi dei contributi di perequazione finanziaria a opere pubbliche dei comuni è determinante il diritto al contributo (gruppo di capacità finanziaria, tasso fi scale) nel 2015. Il diritto alle prestazioni si limita agli investimenti realizzati e conteggiati entro la fine del 2020.
+2
+I comuni devono presentare i conteggi entro fine settembre per il termine di conteggio del 20 dicembre.
+3
+In caso di aggregazioni di comuni è determinante il diritto al contributo nell'anno
+precedente l'entrata in vigore dell'aggregazione. A fine 2020 il diritto ai contributi di
+perequazione finanziaria per opere pubbliche ancora esistente in relazione ad aggre gazioni di comuni sarà calcolato e saldato con un contributo una tantum scontato.
+Art. 22
+Conteggio PAS per il quarto trimestre 2015
+1
+Le spese nette soggette a perequazione degli oneri in ambito sociale nonché il contributo di perequazione per l'ultimo periodo di conteggio prima dell'entrata in vigore
+della riforma PF che va dal 1° ottobre 2015 al 31 dicembre 2015 vengono stabilite
+dall'Ufficio cantonale del servizio sociale secondo quanto previsto dal diritto previ gente e compensate entro la fine di giugno 2016. Il potenziale di risorse determinante ai fini del calcolo del contributo di perequazione corrisponde al 25 per cento del
+potenziale di risorse 2016.
+
+8
 
 730.220
 
 Tabella modifiche - Secondo decisione
 Decisione
-29.11.1993
-17.02.2004
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-25.09.2012
+30.06.2015
 
 Entrata in vigore
-01.01.1994
-01.03.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.12.2012
+01.01.2016
 
 Elemento
 atto normativo
-Titolo 1.2.4.
-Art. 2
-Art. 3 cpv. 1, b)
-Art. 4 cpv. 1
-Art. 5 cpv. 1
-Art. 5 cpv. 3
-Art. 6 cpv. 3
-Art. 8 cpv. 1
-Art. 9 cpv. 1
-Art. 9 cpv. 1, d)
-Art. 9 cpv. 2
-Art. 10
-Art. 13 cpv. 2
-Art. 13 cpv. 3
-Art. 14 cpv. 1
-Art. 14 cpv. 3
-Art. 15
-Art. 16 cpv. 2
-Art. 3 cpv. 1
-Art. 3 cpv. 1, a)
-Art. 3 cpv. 1, c)
-Art. 3 cpv. 1, d)
-Art. 3 cpv. 1, e)
-Art. 3 cpv. 1, f)
-Art. 3 cpv. 3
-Art. 6 cpv. 1
-Art. 7 cpv. 1
-Art. 7 cpv. 2
-Art. 8 cpv. 2
-Art. 8 cpv. 3
-Art. 8 cpv. 4
-Art. 8 cpv. 5
-Art. 12
-Art. 16 cpv. 1
-Art. 16 cpv. 3
-Art. 16 cpv. 4
-Art. 17
-Art. 11a
 
 Cambiamento
 prima versione
-introduzione
-revisione totale
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-modifica
-revisione totale
-modifica
-modifica
-modifica
-modifica
-revisione totale
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-revisione totale
-modifica
-modifica
-introduzione
-revisione totale
-revisione totale
 
 Rimando AGS
--
+2015-021
 
-7
+9
 
 730.220
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 2
-Art. 3 cpv. 1
-Art. 3 cpv. 1, a)
-Art. 3 cpv. 1, b)
-Art. 3 cpv. 1, c)
-Art. 3 cpv. 1, d)
-Art. 3 cpv. 1, e)
-Art. 3 cpv. 1, f)
-Art. 3 cpv. 3
-Art. 4 cpv. 1
-Art. 5 cpv. 1
-Art. 5 cpv. 3
-Art. 6 cpv. 1
-Art. 6 cpv. 3
-Art. 7 cpv. 1
-Art. 7 cpv. 2
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 8 cpv. 3
-Art. 8 cpv. 4
-Art. 8 cpv. 5
-Art. 9 cpv. 1
-Art. 9 cpv. 1, d)
-Art. 9 cpv. 2
-Art. 10
-Art. 11a
-Titolo 1.2.4.
-Art. 12
-Art. 13 cpv. 2
-Art. 13 cpv. 3
-Art. 14 cpv. 1
-Art. 14 cpv. 3
-Art. 15
-Art. 16 cpv. 1
-Art. 16 cpv. 2
-Art. 16 cpv. 3
-Art. 16 cpv. 4
-Art. 17
 
-8
+10
 
 Decisione
-29.11.1993
-03.10.2006
-23.11.2010
-23.11.2010
-03.10.2006
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-03.10.2006
-03.10.2006
-03.10.2006
-23.11.2010
-03.10.2006
-23.11.2010
-23.11.2010
-03.10.2006
-23.11.2010
-23.11.2010
-23.11.2010
-23.11.2010
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-25.09.2012
-17.02.2004
-23.11.2010
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-03.10.2006
-23.11.2010
-03.10.2006
-23.11.2010
-23.11.2010
-23.11.2010
+30.06.2015
 
 Entrata in vigore
-01.01.1994
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.12.2012
-01.03.2004
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
+01.01.2016
 
 Cambiamento
 prima versione
-revisione totale
-modifica
-modifica
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-modifica
-abrogazione
-modifica
-revisione totale
-revisione totale
-introduzione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-revisione totale
-modifica
-modifica
-modifica
-introduzione
-revisione totale
 
 Rimando AGS
--
+2015-021
+
+730.220-A1
+
+Appendice 1: perequazione limitata nel tempo (art. 20)
+(Stato 1 gennaio 2016)
+
+1
+La presente appendice si basa sul bilancio globale PF in base alla legge mantello
+sulla riforma PF decisa dal Gran Consiglio il 5 dicembre 2013.
+2
+La perequazione limitata nel tempo per i comuni indicati nell'appendice alla legge
+sulla perequazione finanziaria corrisponde al massimo all'onere supplementare dovuto all'introduzione della riforma PF secondo il bilancio globale PF. I seguenti
+importi risultano determinanti:
+
+Fideris
+Küblis
+Masein
+Rhäzüns
+Sagogn
+Schmitten
+Trun
+Verdabbio
+
+fr. 62 485.–
+fr. 470 541.–
+fr. 140 220.–
+fr. 451 245.–
+fr. 142 454.–
+fr. 67 651.–
+fr. 793 694.–
+fr. 60 042.–
+
+1
