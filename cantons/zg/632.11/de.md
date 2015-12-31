@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/1383/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/1519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Steuergesetz
 
-Vom 30. Januar 2001 (Stand 1. Januar 2015)
+Vom 30. Januar 2001 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1 und 233 des Steuergesetzes vom 25. Mai 2000[^1], \*
+gestützt auf §§ 7 Abs. 4, 14 Abs. 3, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1 und 233 des Steuergesetzes vom 25. Mai 2000[^1], \*
 
 beschliesst:
 
@@ -56,14 +56,14 @@ beschliesst:
 
 ###### § 4 Besteuerung nach dem Aufwand
 
-<sup>1</sup> Die Steuer nach dem Aufwand wird nach den jährlichen, in der Bemessungsperiode entstandenen Lebenshaltungskosten der Steuerpflichtigen und der von ihnen unterhaltenen, in der Schweiz lebenden Personen ermittelt. Vorbehältlich eines nach § 14 Abs. 3 StG höheren Steuerbetrages berechnet sich die Steuer mindestens auf
+<sup>1</sup> Die Festlegung des dem Aufwand entsprechenden steuerbaren Einkommens richtet sich sinngemäss nach der Verordnung über die Besteuerung nach dem Aufwand bei der direkten Bundessteuer (SR 642.123). \*
 
-- a) dem Fünffachen des Mietzinses oder des Mietwertes der eigenen Wohnung bei eigener Haushaltsführung;
-- b) dem Doppelten des Pensionspreises für Unterkunft und Verpflegung in den übrigen Fällen.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Bei der Berechnung der nach § 14 Abs. 3 StG massgebenden Steuer können die Kosten für den privaten Liegenschaftsunterhalt und gewöhnliche Vermögensverwaltungskosten für Vermögen mit hieraus fliessenden steuerbaren Einkünften in Abzug gebracht werden. Andere Abzüge und Sozialabzüge sind nicht zulässig.
+<sup>2</sup> Die Steuer, die an die Stelle der Einkommenssteuer tritt, bemisst sich mindestens nach einem steuerbaren Einkommen von 500'000 Franken (§ 14 Abs. 3 Bst. a Steuergesetz). \*
 
-<sup>3</sup> Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn der Kanton diese Einkünfte allein oder mit andern Einkünften zum Satz des Gesamteinkommens besteuert, so muss die steuerpflichtige Person zusätzlich zu den in § 14 Abs. 3 StG bezeichneten Einkünften alle aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteile aus dem Quellenstaat unter Progressionsvorbehalt versteuern. Abziehbar sind nur die in Abs. 2 aufgeführten Kosten.
+<sup>3</sup> … \*
 
 ###### § 5 Kapitalgewinne aus selbstständiger Erwerbstätigkeit
 
@@ -73,7 +73,7 @@ beschliesst:
 
 ###### § 6 Eigenmietwert – Allgemein
 
-<sup>1</sup> Der Eigenmietwert ist unter Berücksichtigung der Förderung von Eigentumsbildung und Selbstvorsorge auf mindestens 60 Prozent des Marktmietwertes festzulegen.
+<sup>1</sup> Der Eigenmietwert und der Mietwert für das unentgeltliche Nutzungsrecht zum Eigengebrauch sind unter Berücksichtigung der Förderung von Eigentumsbildung und Selbstvorsorge auf mindestens 60 Prozent des Marktmietwertes festzulegen. \*
 
 <sup>2</sup> Der Marktmietwert entspricht einer Verzinsung des Verkehrswertes von 5 Prozent, soweit nicht unter Berücksichtigung besonderer Verhältnisse, von Vergleichsobjekten oder einer aktuellen Schätzung der Liegenschaftsschätzungskommission eine Anpassung vorzunehmen ist.
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>1</sup> Als steuerfreie Einkünfte gelten auch Renten der Militärversicherung, die vor dem 1. Januar 1994 zu laufen begannen oder fällig wurden.
 
-<sup>2</sup> Der Sold der Milizfeuerwehrleute ist bis zum Betrag von jährlich 5000 Franken steuerfrei für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt. \*
+<sup>2</sup> … \*
 
 ###### § 10 Berufsauslagen
 
@@ -181,11 +181,7 @@ beschliesst:
 
 <sup>2</sup> Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen insbesondere motorisierte Verkehrsmittel, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt, oder die ein erhebliches Wertzuwachspotenzial enthalten.
 
-###### § 19<sup>bis</sup> \* Mitarbeiterbeteiligungen
-
-<sup>1</sup> Echte Mitarbeiterbeteiligungen, ohne gesperrte oder nicht börsenkotierte Mitarbeiteroptionen, unterliegen zum Verkehrswert der Vermögenssteuer. Allfällige Sperrfristen sind in Anwendung von Art. 7d Abs. 2 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG; SR 642.14) zu berücksichtigen.
-
-<sup>2</sup> Gesperrte oder nicht börsenkotierte Mitarbeiteroptionen sowie unechte Mitarbeiterbeteiligungen sind bei Zuteilung ohne Steuerwert zu deklarieren.
+###### § 19<sup>bis</sup> \* …
 
 ###### § 20 Grundstücke
 
@@ -199,9 +195,7 @@ beschliesst:
 
 <sup>2</sup> Bei der Bewertung bestrittener oder nachweisbar unsicherer Rechte und Forderungen ist dem Grad der Verlustwahrscheinlichkeit Rechnung zu tragen.
 
-###### § 22 Vermögensbemessung bei Aufwandbesteuerung
-
-<sup>1</sup> Das steuerbare Vermögen entspricht in der Regel mindestens dem bei der Einkommenssteuer zugrunde gelegten und mit 5 Prozent kapitalisierten Aufwand gemäss § 14 Abs. 3 StG.
+###### § 22 \* …
 
 # 2. Juristische Personen
 
@@ -278,11 +272,7 @@ beschliesst:
 
 <sup>1</sup> Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, erfolgt der Übergang von der einen zur anderen Besteuerungsart entsprechend den bundesrechtlichen Vorschriften. Bereits bezahlte Quellen- oder ordentliche Steuern werden zinslos angerechnet.
 
-###### § 31<sup>bis</sup> \* Empfänger von Mitarbeiterbeteiligungen
-
-<sup>1</sup> Personen, die während eines Teils der Zeitspanne zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz hatten und die im Zeitpunkt des Zuflusses der geldwerten Vorteile aus diesen Mitarbeiteroptionen im Ausland wohnhaft sind, werden für diese geldwerten Vorteile anteilsmässig im Verhältnis zwischen der gesamten zu der in der Schweiz verbrachten Zeitspanne quellensteuerpflichtig. Die steuerbare Leistung entspricht dem Verkehrswert der Aktie bei Ausübung vermindert um den Ausübungspreis.
-
-<sup>2</sup> Die Steuer beträgt 15 Prozent des geldwerten Vorteils.
+###### § 31<sup>bis</sup> \* …
 
 ###### § 32 Steuerbezug
 
@@ -328,7 +318,7 @@ beschliesst:
 
 ###### § 36 Skonto
 
-<sup>1</sup> Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 1 Prozent. \*
+<sup>1</sup> Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 0 Prozent. \*
 
 <sup>2</sup> Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
 
@@ -338,7 +328,7 @@ beschliesst:
 
 <sup>1</sup> Irrtümlich oder aufgrund einer provisorischen, definitiven oder angefochtenen Veranlagung zu viel bezahlte Steuern werden im Ausmass des zuviel bezahlten Betrages vom Tage der Einzahlung an verzinst.
 
-<sup>2</sup> Sofern kein Anspruch auf den Skonto (§ 38) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst.
+<sup>2</sup> Sofern kein Anspruch auf den Skonto (§ 36) oder ein Anspruch auf Verzinsung gemäss Abs. 1 besteht, werden im Steuerjahr geleistete Zahlungen oder zur Verrechnung stehende Guthaben der steuerpflichtigen Person verzinst. \*
 
 <sup>3</sup> Unterbleibt gemäss Abs. 2 auf Begehren der steuerpflichtigen Person die Rückerstattung eines Steuerguthabens und ist an die Steuer des Folgejahres anzurechnen, wird dieses Steuerguthaben höchstens im Ausmass des Betrages der Jahressteuer verzinst.
 
@@ -520,6 +510,19 @@ GS 27, 1
 | 19.08.2014 | 01.01.2015 | Ingress | geändert | GS 2014/045 |
 | 19.08.2014 | 01.01.2015 | § 9 Abs. 2 | eingefügt | GS 2014/045 |
 | 25.11.2014 | 01.01.2015 | § 36 Abs. 1 | geändert | GS 2014/061 |
+| 15.12.2015 | 01.01.2016 | Ingress | geändert | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 4 Abs. 1, a) | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 4 Abs. 1, b) | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 4 Abs. 2 | geändert | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 4 Abs. 3 | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 9 Abs. 2 | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 19<sup>bis</sup> | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 22 | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 31<sup>bis</sup> | aufgehoben | GS 2015/070 |
+| 15.12.2015 | 01.01.2016 | § 36 Abs. 1 | geändert | GS 2015/069 |
+| 15.12.2015 | 01.01.2016 | § 37 Abs. 2 | geändert | GS 2015/069 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -527,8 +530,16 @@ GS 27, 1
 |---|---|---|---|---|
 | Erlass | 30.01.2001 | 01.01.2001 | Erstfassung | GS 27, 1 |
 | Ingress | 19.08.2014 | 01.01.2015 | geändert | GS 2014/045 |
+| Ingress | 15.12.2015 | 01.01.2016 | geändert | GS 2015/070 |
 | § 2 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 4 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/070 |
+| § 4 Abs. 1, a) | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
+| § 4 Abs. 1, b) | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
+| § 4 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/070 |
+| § 4 Abs. 3 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
+| § 6 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/070 |
 | § 9 Abs. 2 | 19.08.2014 | 01.01.2015 | eingefügt | GS 2014/045 |
+| § 9 Abs. 2 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 11 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 13 Abs. 3, a) | 01.12.2009 | 01.01.2010 | aufgehoben | GS 30, 341 |
 | § 14 Abs. 1 | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
@@ -549,9 +560,14 @@ GS 27, 1
 | § 18<sup>bis</sup> Abs. 3 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 30, 791 |
 | § 18<sup>bis</sup> Abs. 4 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 30, 791 |
 | § 19<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
+| § 19<sup>bis</sup> | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
+| § 22 | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 26 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 31<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
+| § 31<sup>bis</sup> | 15.12.2015 | 01.01.2016 | aufgehoben | GS 2015/070 |
 | § 36 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | GS 2014/061 |
+| § 36 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/069 |
+| § 37 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/069 |
 | § 47<sup>bis</sup> | 09.12.2008 | 01.01.2009 | eingefügt | GS 29, 1029 |
 | § 56 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 56 | 07.12.2010 | 01.01.2011 | wieder in Kraft | GS 30, 791 |
