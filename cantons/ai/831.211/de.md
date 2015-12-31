@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "831.211"
 title: "Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-09-16"
-source: "https://www.lexfind.ch/tolv/5608/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/5610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1484"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 1
 
 831.211
@@ -25,46 +25,58 @@ beschliesst:
 
 l. Leistungen
 Art. 13
-1Bei Aufenthalt in Institutionen der Gesundheitsversorgung werden an die nach Ab-
+1
 
-zug der Leistungen der Krankenversicherer verbleibenden Heimtaxen höchstens
-folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
-bei einem Betreuungsaufwand der Stufe 0 des Bewohner*-Einstufungs- und
-Abrechnungs-Systems (BESA) bis zu 200 Prozent;
-b) bei einem Betreuungsaufwand gemäss BESA-Stufe 1 bis zu 240 Prozent;
-c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2 bis zu 250 Prozent;
-d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3 bis zu 260 Prozent;
-e) bei einem Betreuungsaufwand gemäss BESA-Stufe 4 bis zu 280 Prozent;
-f) bei einem Betreuungsaufwand gemäss BESA-Stufe 5 bis zu 290 Prozent;
-g) bei einem Betreuungsaufwand gemäss BESA-Stufe 6 bis zu 300 Prozent;
-h) bei einem Betreuungsaufwand gemäss BESA-Stufe 7 bis zu 310 Prozent;
-i) bei einem Betreuungsaufwand gemäss BESA-Stufe 8 bis zu 320 Prozent
-j) bei einem Betreuungsaufwand gemäss BESA-Stufe 9 bis zu 330 Prozent;
-k) bei einem Betreuungsaufwand gemäss BESA-Stufe 10 bis zu 340 Prozent;
-l) bei einem Betreuungsaufwand gemäss BESA-Stufe 11 bis zu 350 Prozent;
-m) bei einem Betreuungsaufwand gemäss BESA-Stufe 12 bis zu 360 Prozent.
-a)
-
+Bei einem Aufenthalt in Institutionen der Gesundheitsversorgung werden an die
+nach Abzug der Leistungen der Krankenversicherer verbleibenden Heimtaxen
+höchstens folgende Prozentsätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
+a) bei einem Betreuungsaufwand der Stufe 0 des Bewohner*-Einstufungsund Abrechnungs-Systems (BESA)
+bis zu 239 Prozent;
+b) bei einem Betreuungsaufwand gemäss BESA-Stufe 1
+bis zu 256 Prozent;
+c) bei einem Betreuungsaufwand gemäss BESA-Stufe 2
+bis zu 290 Prozent;
+d) bei einem Betreuungsaufwand gemäss BESA-Stufe 3
+bis zu 314 Prozent;
+e) bei einem Betreuungsaufwand gemäss BESA-Stufe 4
+bis zu 327 Prozent;
+f) bei einem Betreuungsaufwand gemäss BESA-Stufe 5
+bis zu 338 Prozent;
+g) bei einem Betreuungsaufwand gemäss BESA-Stufe 6
+bis zu 348 Prozent;
+h) bei einem Betreuungsaufwand gemäss BESA-Stufe 7
+bis zu 352 Prozent;
+i) bei einem Betreuungsaufwand gemäss BESA-Stufe 8
+bis zu 352 Prozent;
+j) bei einem Betreuungsaufwand gemäss BESA-Stufe 9
+bis zu 352 Prozent;
+k) bei einem Betreuungsaufwand gemäss BESA-Stufe 10
+bis zu 348 Prozent;
+l) bei einem Betreuungsaufwand gemäss BESA-Stufe 11
+bis zu 327 Prozent;
+m) bei einem Betreuungsaufwand gemäss BESA-Stufe 12
+bis zu 314 Prozent.
 2Bei einem Betreuungsaufwand gemäss BESA-Stufe 0 bis und mit 6 wird von einem
 
 Aufenthalt in einem Altersheim, ab BESA-Stufe 7 von einem Aufenthalt in einem
 Pflegeheim ausgegangen. Bei Institutionen, die das BESA-System nicht anwenden,
-bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung
-der BESA-Richtlinien.
-1 Mit Revisionen vom 15. November 2011 und 16. September 2014.
+
+1 Mit Revisionen vom 15. November 2011, 16. September 2014 und 15. Dezember 2015.
 2 Ingress abgeändert durch StKB vom 16. September 2014.
-3 Abgeändert durch StKB vom 15. November 2011 (Inkrafttreten: 1. Januar 2012).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+3 Abgeändert durch StKB vom 15. November 2011 (Inkrafttreten: 1. Januar 2012). Abgeändert
+(Abs. 1) durch StKB vom 15. Dezember 2015 (Inkrafttreten: 1. Januar 2016).
 
 Begrenzung der
 Heim- und Spitaltaxen
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 
 831.211
 
 2
 
+bestimmt die AHV-Ausgleichskasse die Einstufung in sinngemässer Anwendung
+der BESA-Richtlinien.
 3Bei Aufenthalt in einem Invalidenwohnheim werden höchstens folgende Prozent-
 
 sätze des allgemeinen Lebensbedarfs für Alleinstehende vergütet:
@@ -76,7 +88,6 @@ d) bei schwerer Hilflosigkeit bis zu 480 Prozent.
 
 Begrenzung der Heimtaxen Leistungen der Sozialhilfe beanspruchen müssten,
 können im Einzelfall und auf begründetes Gesuch hin zusätzliche Ergänzungsleistungen vergütet werden.
-
 II. Krankheits- und Behinderungskosten
 
 Art. 2
@@ -113,14 +124,15 @@ Beschlusses abgezogen. Der Ansatz nach Art. 14 Abs. 3 ELG darf jedoch nicht
 unterschritten werden.
 3Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskos-
 
-ten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von
-den ausgewiesenen Kosten abgezogen.
+ten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung ange-
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 3
 
 831.211
 
+rechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von
+den ausgewiesenen Kosten abgezogen.
 4Bei Anwendung von Art. 14 Abs. 5 ELG gelten die Abs. 2 und 3 dieses Artikels
 
 sinngemäss.
@@ -179,7 +191,7 @@ Fr. 3'000.—, so ist der AHV-Ausgleichskasse vor der Behandlung ein Kostenvoran
 
 Zahnbehandlungskosten
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 
 831.211
 
@@ -237,7 +249,7 @@ fentlicher oder gemeinnütziger Träger entsprechen.
 bis höchstens Fr. 4'800.— pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche:
 a) nicht im gleichen Haushalt lebt oder
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 5
 
 b)
@@ -304,22 +316,21 @@ einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind.
 2Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen
 
 medizinischen Behandlungsort. Vergütet werden die Kosten, die den Preisen der
+öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die
 
 Transportkosten
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 
 831.211
 
 6
 
-öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. Ist die
 versicherte Person wegen ihrer Behinderung auf die Benützung eines andern
 Transportmittels angewiesen, so werden diese Kosten vergütet.
 3Tagesstrukturen nach Art. 15 dieses Beschlusses sind den medizinischen Behand-
 
 lungsorten im Sinne von Abs. 2 dieses Artikels gleichgestellt.
-
 III. Hilfsmittel und Hilfsgeräte
 
 Art. 17
@@ -355,22 +366,22 @@ Hilfsmittels einfach und zweckmässig ist.
 6Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstra-
 
 iningskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+Art. 18
+Abklärung
 
-Gesetzessammlung Appenzell I. Rh. – September 2014
+1Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
+
+sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheini-
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 7
 
 831.211
 
-Art. 18
-1Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder des-
-
-Abklärung
-
-sen Ausführung einfach und zweckmässig ist, hat der Versicherte die Bescheinigung eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
+gung eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
 2Die Kosten für die Abklärungen gelten als Kosten im Sinne von Art. 14 Abs. 1 lit. f
 
 ELG.
-
 IV. Organisation
 
 Art. 19
@@ -394,7 +405,6 @@ die Vereinbarung mit der AHV-Ausgleichskasse über die Deckung der Verwaltungsko
 3Die Revisionsstelle der Ausgleichskasse ist zugleich Revisionsstelle für den Be-
 
 reich Ergänzungsleistungen.
-
 V. Schlussbestimmung
 
 Art. 21
