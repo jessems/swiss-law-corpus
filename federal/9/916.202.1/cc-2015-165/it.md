@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/165"
 title: "Ordinanza dell'UFAG del 13 marzo 2015 concernente le misure fitosanitarie a carattere temporaneo (OMFT)"
 short: "OMFT"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20150701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente le misure fitosanitarie a carattere temporaneo
 (OMFT)
-del 13 marzo 2015 (Stato 1° luglio 2015)
+del 13 marzo 2015 (Stato 1° gennaio 2016)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 12 capoverso 1 e 52 capoverso 6 dell’ordinanza del 27 ottobre 20101
@@ -1784,8 +1784,8 @@ di fumigazione effettuato prima dell’esportazione.
 Le ispezioni sui fiori recisi di Orchidaceae sono effettuate conformemente
 alle disposizioni di cui all’articolo 18 OPV.
 
-Aggiornato dal n. I dell’O dell’UFAG del 12 giu. 2015, in vigore dal 1° lug. 2015
-(RU 2015 2009).
+Aggiornato dai n. I delle O dell’UFAG del 12 giu. 2015 (RU 2015 2009) e del 14 dic.
+2015, in vigore dal 1° gen. 2016 (RU 2015 5801).
 
 Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
@@ -2030,6 +2030,12 @@ un elenco aggiornato di tutte le zone delimitate definite conformemente al parag
 VI, la loro descrizione, informazioni circa la loro posizione, mappe che ne indicano i
 confini nonché le misure che hanno adottato o intendono adottare.
 
+39
+
+916.202.1
+
+Produzione agricola
+
 Appendice della sezione 3
 I.
 Esigenze particolari relative all’importazione di piante
@@ -2042,12 +2048,6 @@ Ferme restando le disposizioni dell’allegato 3 parte A numeri 9, 9.2 e 18
 OPV e all’allegato 4 parte A sezione I numeri 14, 15, 17, 18, 19.2, 20, 22.1,
 22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 e 46 OPV, le piante
 specificate originarie di Stati terzi diversi dalla Cina, dove A. chinensis è
-39
-
-916.202.1
-
-Produzione agricola
-
 notoriamente presente devono essere scortate dal certificato fitosanitario di
 cui all’allegato 7 e all’articolo 11 OPV attestante alla voce «Dichiarazione
 supplementare» che:
@@ -2074,36 +2074,37 @@ sottoposta annualmente a ispezioni ufficiali per il rilevamento
 di A. chinensis, effettuate a intervalli opportuni. Nel caso in
 cui si riscontrino tracce di A. chinensis, vengono immediatamente adottate misure di eradicazione per ristabilire una
 zona cuscinetto indenne, e
-iv) in cui, immediatamente prima dell’esportazione, le piante sono state oggetto di un’ispezione ufficiale approfondita per rilevare
-l’eventuale presenza di A. chinensis, in particolare nelle radici e
-nel fusto delle piante. Detta ispezione comprende un campionamento distruttivo mirato. Le dimensioni del campione sottoposto a
-ispezione devono essere tali da permettere almeno il rilevamento
-dell’1 per cento dell’infestazione con un livello di affidabilità del
-99 per cento; oppure
-c. le piante sono state coltivate a partire da portinnesti che soddisfano i
-requisiti di cui alla lettera b, innestati con marze che:
+
 19
-
-20
-
-40
 
 La norma ISPM n. 4 « Requirements for the establishment of pest free areas» (versione
 del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
 Standard Setting > Adopted Standards.
 La norma ISPM n. 10 «Requirements for the establishment of pest free places of production and pest free production sites» (versione del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
+20
+
+40
+
 Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
-i)
-ii)
+c.
+
 2.
 
 916.202.1
 
-all’atto dell’esportazione avevano un diametro inferiore o uguale a
+iv) in cui, immediatamente prima dell’esportazione, le piante sono state oggetto di un’ispezione ufficiale approfondita per rilevare
+l’eventuale presenza di A. chinensis, in particolare nelle radici e
+nel fusto delle piante. Detta ispezione comprende un campionamento distruttivo mirato. Le dimensioni del campione sottoposto a
+ispezione devono essere tali da permettere almeno il rilevamento
+dell’1 per cento dell’infestazione con un livello di affidabilità del
+99 per cento; oppure
+le piante sono state coltivate a partire da portinnesti che soddisfano i
+requisiti di cui alla lettera b, innestati con marze che:
+i) all’atto dell’esportazione avevano un diametro inferiore o uguale a
 1 cm nel loro punto di massimo spessore, e
-sono oggetto di un’ispezione conformemente alla lettera b
+ii) sono oggetto di un’ispezione conformemente alla lettera b
 punto iv.
 
 Le piante specificate importate conformemente al punto 1 sono oggetto di
@@ -2129,10 +2130,6 @@ la protezione dei vegetali e situato in una zona ritenuta esente da A. chinensis
 n. 421 e n. 1022. Il nome della zona indenne va indicato alla voce «Luogo d’origine»; oppure
 b. le piante sono state coltivate, per un periodo di almeno due anni prima
 di essere esportate o, nel caso di piante di età inferiore ai due anni, per
-tutto il loro ciclo di vita in un luogo di produzione esente da
-A. chinensis ai sensi delle norme ISPM n. 423 e n. 1024:
-i) che è registrato e controllato dall’organismo nazionale cinese per
-la protezione dei vegetali, e
 
 21
 
@@ -2140,31 +2137,24 @@ La norma ISPM n. 4 « Requirements for the establishment of pest free areas» (v
 del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
 Standard Setting > Adopted Standards.
 La norma ISPM n. 10 «Requirements for the establishment of pest free places of production and pest free production sites» (versione del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
-La norma ISPM n. 4 «Requirements for the establishment of pest free areas» (versione del
-15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
-Standard Setting > Adopted Standards.
-La norma ISPM n. 10 «Requirements for the establishment of pest free places of production and pest free production sites» (versione del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
 22
-
-23
-
-24
 
 41
 
 916.202.1
 
-Produzione agricola
-
-ii)
-
 c.
 
 d.
-2.
 
-che è stato oggetto di almeno due ispezioni ufficiali annuali approfondite per rilevare eventuali tracce di A. chinensis, effettuate a intervalli opportuni, nelle quali non ne è stata rilevata la presenza, e
+Produzione agricola
+
+tutto il loro ciclo di vita in un luogo di produzione esente da
+A. chinensis ai sensi delle norme ISPM n. 423 e n. 1024:
+i) che è registrato e controllato dall’organismo nazionale cinese per
+la protezione dei vegetali, e
+ii) che è stato oggetto di almeno due ispezioni ufficiali annuali approfondite per rilevare eventuali tracce di A. chinensis, effettuate a intervalli opportuni, nelle quali non ne è stata rilevata la presenza, e
 iii) dove le piante sono state coltivate in un sito:
 – in cui esiste una protezione fisica totale per impedire
 l’introduzione di A. chinensis, oppure
@@ -2188,6 +2178,8 @@ ii) sono state oggetto di un’ispezione conformemente alla lettera b
 punto iv;
 il numero di registrazione del luogo di produzione.
 
+2.
+
 Le piante specificate importate conformemente al punto 1 sono oggetto di
 un’ispezione approfondita al punto d’entrata o in un altro luogo idoneo ai
 sensi dell’articolo 15 OPV. I metodi di controllo applicati, compreso il campionamento distruttivo mirato su ciascuna partita, assicurano il rilevamento
@@ -2195,11 +2187,24 @@ di eventuali tracce di A. chinensis, in particolare nelle radici e nel fusto del
 piante. Le dimensioni del campione sottoposto a ispezione devono essere tali
 da permettere almeno il rilevamento dell’1 per cento dell’infestazione con
 un livello di affidabilità del 99 per cento.
-Il campionamento distruttivo summenzionato va effettuato al livello definito
-nella tabella seguente:
+
+23
+
+La norma ISPM n. 4 «Requirements for the establishment of pest free areas» (versione del
+15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards.
+La norma ISPM n. 10 «Requirements for the establishment of pest free places of production and pest free production sites» (versione del 15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
+
+24
 
 42
 
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+Il campionamento distruttivo summenzionato va effettuato al livello definito
+nella tabella seguente:
 Numero di piante nella partita
 
 Livello di campionamento distruttivo
@@ -2212,10 +2217,6 @@ Livello di campionamento distruttivo
 > 4500
 
 450
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
 
 II.
 
@@ -2250,13 +2251,6 @@ almeno il rilevamento dell’1 per cento dell’infestazione con un
 livello di affidabilità del 99 per cento, e
 iii) situato in una zona delimitata in cui le piante sono state coltivate in
 un sito:
-– in cui esiste una protezione fisica totale per impedire l’introduzione di A. chinensis, oppure
-– in cui si applicano adeguati trattamenti preventivi o in cui il
-campionamento distruttivo mirato è effettuato su ciascuna
-partita di piante specificate al livello stabilito nella tabella di
-cui al paragrafo I parte B punto 2 e, in ogni caso, che è sottoposto annualmente a ispezioni ufficiali per il rilevamento di
-A. chinensis in un raggio di almeno 1 km intorno al sito, effettuate a intervalli opportuni, nelle quali non sono stati rilevati
-né la presenza di A. chinensis né i suoi sintomi; oppure
 25
 
 26
@@ -2276,8 +2270,17 @@ pag. 38.
 
 Produzione agricola
 
+–
+
 c.
 
+in cui esiste una protezione fisica totale per impedire l’introduzione di A. chinensis, oppure
+– in cui si applicano adeguati trattamenti preventivi o in cui il
+campionamento distruttivo mirato è effettuato su ciascuna
+partita di piante specificate al livello stabilito nella tabella di
+cui al paragrafo I parte B punto 2 e, in ogni caso, che è sottoposto annualmente a ispezioni ufficiali per il rilevamento di
+A. chinensis in un raggio di almeno 1 km intorno al sito, effettuate a intervalli opportuni, nelle quali non sono stati rilevati
+né la presenza di A. chinensis né i suoi sintomi; oppure
 le piante consistono in portinnesti che soddisfano i requisiti di cui alle
 lettere a e b e sono state innestate con marze non coltivate in queste
 condizioni, purché il loro diametro non superi 1 cm nel suo punto di
@@ -2311,12 +2314,7 @@ della zona infestata.
 
 La delimitazione esatta delle zone è basata su principi scientifici validi, che
 tengono conto della biologia di A. chinensis, del livello d’infestazione, della
-particolare distribuzione delle piante ospiti nell’area interessata e delle indicazioni sulla presenza di A. chinensis. Nei casi in cui l’organismo ufficiale
-competente conclude che è possibile eradicare A. chinensis, tenendo conto
-delle circostanze in cui si è verificato il focolaio, dei risultati di un’indagine
-specifica o dell’applicazione immediata di misure di eradicazione, è possibile ridurre il raggio della zona cuscinetto a una distanza non inferiore a 1 km
-oltre i confini della zona infestata. Qualora l’eradicazione di A. chinensis
-non sia più possibile, il raggio non può essere ridotto al di sotto di 2 km.
+particolare distribuzione delle piante ospiti nell’area interessata e delle indi-
 
 27
 
@@ -2331,6 +2329,12 @@ Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
+cazioni sulla presenza di A. chinensis. Nei casi in cui l’organismo ufficiale
+competente conclude che è possibile eradicare A. chinensis, tenendo conto
+delle circostanze in cui si è verificato il focolaio, dei risultati di un’indagine
+specifica o dell’applicazione immediata di misure di eradicazione, è possibile ridurre il raggio della zona cuscinetto a una distanza non inferiore a 1 km
+oltre i confini della zona infestata. Qualora l’eradicazione di A. chinensis
+non sia più possibile, il raggio non può essere ridotto al di sotto di 2 km.
 3.
 
 Se la presenza di A. chinensis è accertata al di fuori della zona infestata, i
@@ -2371,21 +2375,25 @@ escludere la possibilità che esso si diffonda;
 b. monitoraggio per un periodo di tempo pari ad almeno un ciclo di vita di
 A. chinensis, più un anno, ovvero almeno quattro anni consecutivi, nel
 raggio di almeno 1 km intorno alle piante infestate o al luogo dove è
-stato rilevato l’organismo specificato; almeno per il primo anno il
-monitoraggio deve essere regolare e intensivo;
-c. distruzione di tutto il materiale vegetale infestato;
-d. individuazione dell’origine dell’infestazione e, per quanto possibile,
-delle piante a essa associate, esaminando, anche tramite campionamento distruttivo mirato, ciascun sintomo d’infestazione;
-e. attività di sensibilizzazione sulla minaccia rappresentata dall’organismo
-nocivo;
+
 45
 
 916.202.1
 
-Produzione agricola
-
+c.
+d.
+e.
 f.
 
+Produzione agricola
+
+stato rilevato l’organismo specificato; almeno per il primo anno il
+monitoraggio deve essere regolare e intensivo;
+distruzione di tutto il materiale vegetale infestato;
+individuazione dell’origine dell’infestazione e, per quanto possibile,
+delle piante a essa associate, esaminando, anche tramite campionamento distruttivo mirato, ciascun sintomo d’infestazione;
+attività di sensibilizzazione sulla minaccia rappresentata dall’organismo
+nocivo;
 qualunque altra misura in grado di contribuire all’eradicazione di
 A. chinensis, tenendo conto della norma ISPM n. 928 e adottando un approccio integrato secondo i principi stabiliti nella norma ISPM n. 1429.
 
@@ -2412,13 +2420,6 @@ per verificare se presentano segni d’infestazione; in casi eccezionali in
 cui l’organismo ufficiale competente stabilisca che non è opportuno
 procedere agli abbattimenti sopra citati, si procede all’esame individuale e dettagliato di tutte le piante specificate che si trovano nel raggio in
 questione, ma che non devono essere abbattute, per verificare se presentano segni d’infestazione, nonché all’applicazione, ove opportuno, di
-misure volte a impedire la diffusione di A. chinensis a partire da queste
-piante;
-c. rimozione, esame e distruzione delle piante abbattute, conformemente
-alle lettere a e b, nonché delle loro radici, prendendo tutte le precauzioni necessarie per evitare la diffusione di A. chinensis durante e dopo
-l’abbattimento;
-d. prevenzione di qualunque trasferimento di materiale potenzialmente
-infestato al di fuori della zona delimitata;
 
 28
 
@@ -2435,6 +2436,9 @@ www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
 Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
+c.
+
+d.
 e.
 f.
 g.
@@ -2448,6 +2452,13 @@ k.
 
 916.202.1
 
+misure volte a impedire la diffusione di A. chinensis a partire da queste
+piante;
+rimozione, esame e distruzione delle piante abbattute, conformemente
+alle lettere a e b, nonché delle loro radici, prendendo tutte le precauzioni necessarie per evitare la diffusione di A. chinensis durante e dopo
+l’abbattimento;
+prevenzione di qualunque trasferimento di materiale potenzialmente
+infestato al di fuori della zona delimitata;
 individuazione della fonte d’infestazione e, per quanto possibile, delle
 piante a essa associate, esaminando, anche tramite campionamento
 distruttivo mirato, ciascun sintomo d’infestazione;
@@ -2475,13 +2486,6 @@ al paragrafo VII.
 Qualora i risultati delle indagini di cui al paragrafo V, svolte in un periodo di
 tempo superiore a quattro anni consecutivi, confermino la presenza di A.
 chinensis in una zona e qualora vi siano prove che A. chinensis non può più
-essere eradicato, l’organismo ufficiale competente, d’intesa con il SFF, può
-limitarsi ad adottare misure volte al contenimento di A. chinensis nella zona
-in questione. Dette misure includono almeno i seguenti interventi:
-a. abbattimento delle piante infestate e di quelle che presentano sintomi
-causati da A. chinensis, nonché rimozione completa delle radici. Le
-attività di abbattimento devono iniziare immediatamente, tuttavia qualora le piante infestate siano trovate al di fuori del periodo in cui
-A. chinensis è volatile, l’abbattimento e la rimozione devono avvenire
 
 30
 
@@ -2498,51 +2502,44 @@ www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
 916.202.1
 
-b.
-c.
-d.
-e.
-
-f.
-
-g.
-
-h.
-
-i.
-
 Produzione agricola
 
+essere eradicato, l’organismo ufficiale competente, d’intesa con il SFF, può
+limitarsi ad adottare misure volte al contenimento di A. chinensis nella zona
+in questione. Dette misure includono almeno i seguenti interventi:
+a. abbattimento delle piante infestate e di quelle che presentano sintomi
+causati da A. chinensis, nonché rimozione completa delle radici. Le
+attività di abbattimento devono iniziare immediatamente, tuttavia qualora le piante infestate siano trovate al di fuori del periodo in cui
+A. chinensis è volatile, l’abbattimento e la rimozione devono avvenire
 prima dell’inizio del successivo periodo di volatilità; in casi eccezionali
 in cui l’organismo ufficiale competente stabilisca che non è opportuno
 procedere agli abbattimenti sopra citati, è consentita l’applicazione di
 misure di eradicazione alternative in grado di garantire lo stesso livello
 di protezione dalla diffusione di A. chinensis; le ragioni che hanno portato a una tale decisione e la descrizione delle misure vanno notificate
 al SFF nel rapporto di cui al paragrafo VII;
-rimozione, esame e distruzione delle piante abbattute e delle loro radici,
+b. rimozione, esame e distruzione delle piante abbattute e delle loro radici,
 prendendo tutte le precauzioni necessarie per evitare la diffusione di
 A. chinensis dopo l’abbattimento;
-prevenzione di qualunque trasferimento di materiale potenzialmente
+c. prevenzione di qualunque trasferimento di materiale potenzialmente
 infestato al di fuori della zona delimitata;
-ove opportuno, sostituzione delle piante specificate con altre piante;
-divieto di piantare nuove piante specificate all’aria aperta in una zona
+d. ove opportuno, sostituzione delle piante specificate con altre piante;
+e. divieto di piantare nuove piante specificate all’aria aperta in una zona
 infestata di cui al paragrafo III parte A punto 1 lettera a della presente
 appendice, eccetto che per i luoghi di produzione di cui al paragrafo II
 punto 2;
-monitoraggio intensivo della presenza di A. chinensis tramite ispezioni
+f. monitoraggio intensivo della presenza di A. chinensis tramite ispezioni
 annuali, effettuate in momenti opportuni sulle piante ospiti, compreso,
 ove opportuno, un campionamento distruttivo mirato; il numero di
 campioni va indicato nel rapporto di cui al paragrafo VII;
-attività di sensibilizzazione sulla minaccia rappresentata da A. chinensis, nonché sulle misure adottate per impedirne l’introduzione e la diffusione, comprese le condizioni relative alla messa in commercio di
+g. attività di sensibilizzazione sulla minaccia rappresentata da A. chinensis, nonché sulle misure adottate per impedirne l’introduzione e la diffusione, comprese le condizioni relative alla messa in commercio di
 piante specificate dalla zona delimitata conformemente al paragrafo VI;
-se necessario, misure specifiche per affrontare qualsiasi specificità o
+h. se necessario, misure specifiche per affrontare qualsiasi specificità o
 complicazione che può essere ragionevolmente ritenuta in grado di pregiudicare, impedire o ritardare il contenimento, in particolare l’attuazione delle misure relative all’accessibilità e all’eliminazione di tutte le
 piante infestate o sospette di essere infestate, indipendentemente dalla
 loro ubicazione, dal fatto che siano di proprietà pubblica o privata o
 dalla persona o ente che ne è responsabile;
-qualunque altra misura in grado di contribuire al contenimento di
+i. qualunque altra misura in grado di contribuire al contenimento di
 A. chinensis.
-
 Le misure di cui alle lettere a–i sono descritte nel rapporto conformemente al paragrafo VII.
 
 48
@@ -3441,10 +3438,716 @@ Spartium junceum L.
 Vinca
 Westringia fruticosa (Willd.) Druce
 
+Sezione 5
+Anoplophora glabripennis (Motschulsky)
+I
+Definizioni
+Ai fini della presente sezione, s’intende per:
+a.
+
+piante specificate: piante destinate all’impianto, il cui fusto ha un diametro
+uguale o superiore a 1 cm, nel punto più spesso, ad eccezione delle sementi,
+di Acer spp., Aesculus spp., Alnus spp., Betula spp., Carpinus spp., Cercidiphyllum spp., Corylus spp., Fagus spp., Fraxinus spp., Koelreuteria spp.,
+Platanus spp., Populus spp., Salix spp., Tilia spp. e Ulmus spp.;
+
+b.
+
+legname specificato: legname ottenuto in tutto o in parte dalle piante specificate, che soddisfi i seguenti criteri:
+i) si tratta di legno, escluso il materiale da imballaggio di legno, compreso
+il legname che non ha conservato la superficie rotonda naturale, e
 65
 
 916.202.1
+ii)
+
+Produzione agricola
+
+figura tra le seguenti descrizioni:
+Codice NC
+
+4401.1020
+4401.2200
+ex
+
+4401.3900
+
+ex
+
+4403.1090
+4403.9200
+
+ex
+
+4403.99
+
+ex
+
+4404.2000
+4406
+4407.92
+
+4407.93
+4407.95
+
+ex
+
+4407.99
+
+9406.0010
+
+36
 
 66
 
+Descrizione
+
+Legna da ardere in tondelli, ceppi, ramaglie, fascine o in
+forme simili
+Legno, diverso da quello di conifere, in piccole placche o
+in particelle
+Altri avanzi e cascami di legno, non agglomerati in forma
+di ceppi, mattonelle, palline o in forme simili
+Legno grezzo, anche scortecciato, privato dell’alburno o
+squadrato, trattato con tinte, vernici, creosoto o altri agenti
+di conservazione
+Legno di faggio (Fagus spp.) grezzo, anche scortecciato,
+privato dell’alburno o squadrato
+Legno grezzo diverso da quello di conifere, anche scortecciato, privato dell’alburno o squadrato
+Pali spaccati; pioli e picchetti di legno diverso da quello
+di conifere, appuntiti, non segati per il lungo
+Traverse di legno per strade ferrate o simili
+Legno di faggio (Fagus spp.), segato o tagliato per il
+lungo, tranciato o sfogliato, anche piallato, levigato o
+incollato con giunture di testa, di spessore superiore a
+6 mm
+Legno di acero (Acer spp.), segato o tagliato per il lungo,
+tranciato o sfogliato, anche piallato, levigato o incollato
+con giunture di testa, di spessore superiore a 6 mm
+Legno di frassino (Fraxinus spp.), segato o tagliato per il
+lungo, tranciato o sfogliato, anche piallato, levigato o
+incollato con giunture di testa, di spessore superiore a 6
+mm
+Legno diverso da quello di conifere, segato o tagliato per il
+lungo, tranciato o sfogliato, anche piallato, levigato o
+incollato con giunture di testa, di spessore superiore a 6
+mm
+Costruzioni prefabbricate in legno
+
+c.
+
+materiale da imballaggio di legno specificato: materiale da imballaggio
+ottenuto in tutto o in parte dalle piante specificate;
+
+d.
+
+luogo di produzione: luogo di produzione come definito nella norma internazionale per le misure fitosanitarie n. 536 della FAO (detta di seguito
+ISPM);
+
+e.
+
+organismo specificato: Anoplophora glabripennis (Motschulsky);
+
+f.
+
+piante ospiti: piante appartenenti alle specie elencate nell’appendice 1.
+
+La norma ISPM n. 5 «Glossary of phytosanitary terms» (versione del 25.6.2015) può
+essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards.
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+II
+Importazione delle piante specificate
+1 Ferme restando le disposizioni degli articoli 9 capoversi 1 e 4, 15 capoversi 1 e 6 e
+
+16 capoversi 1 e 2 OPV, le piante specificate importate da Stati terzi, dove
+l’organismo specificato è notoriamente presente, possono essere importate in Svizzera solo se:
+a.
+
+sono conformi alle prescrizioni specifiche relative all’importazione di cui
+all’appendice II sezione 1 parte A numero 1;
+
+b.
+
+al loro ingresso in Svizzera o eventualmente al loro punto d’entrata nell’UE
+sono state controllate rispettivamente dal SFF o dall’organismo ufficiale
+competente conformemente all’appendice II sezione 1 parte A numero 2 per
+verificare la presenza dell’organismo specificato e non viene riscontrata alcuna traccia di tale organismo.
+
+2 Le piante specificate originarie delle zone delimitate all’interno dell’UE in con-
+
+formità all’articolo 7 della decisione di esecuzione 2015/893/UE37 o ivi introdotte
+possono essere importate in Svizzera solo se soddisfano le condizioni previste
+all’articolo 4 della decisione di esecuzione 2015/893/UE e sono accompagnate da un
+passaporto fitosanitario CE conformemente alla direttiva 92/105/CEE38.
+III
+Importazione di legname specificato e di materiale da imballaggio di legno specificato
+1 Ferme restando le disposizioni degli articoli 9 capoversi 1 e 4, 15 capoversi 1 e 6 e
+
+16 capoversi 1 e 2 OPV, il legname specificato importato da Stati terzi, dove
+l’organismo specificato è notoriamente presente, può essere importato in Svizzera
+solo se:
+
+37
+
+38
+
+a.
+
+è conforme alle prescrizioni specifiche relative all’importazione di cui
+all’appendice II sezione 1 parte B numeri 1 e 2;
+
+b.
+
+all’ingresso in Svizzera o eventualmente al punto d’entrata nell’UE è stato
+controllato rispettivamente dal SFF o dall’organismo ufficiale competente
+conformemente all’appendice II sezione 1 parte B numero 3 per verificare la
+presenza dell’organismo specificato e non viene riscontrata alcuna traccia di
+tale organismo.
+
+Decisione di esecuzione 2015/893/UE della Commissione del 9 giugno 2015 relativa alle
+misure atte a impedire l’introduzione e la diffusione nell’Unione di Anoplophora glabripennis (Motschulsky), versione GU L 146 del 11.6.2015, pag. 16.
+Direttiva 92/105/CEE della Commissione del 3 dicembre 1992 relativa ad una limitata
+uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della Comunità e che stabilisce le procedure
+per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell'8.1.1993, pag. 22; modificata da ultimo dalla direttiva 2005/17/CE, GU
+L 57 del 3.3.2005, pag. 23.
+
+67
+
+916.202.1
+
 Produzione agricola
+
+2 Il legname specificato, eccetto quello in forma di piccole placche, particelle, tru-
+
+cioli, avanzi e cascami, originario delle zone delimitate all’interno dell’UE in conformità all’articolo 7 della decisione di esecuzione 2015/893/UE39 o il legname
+specificato che conserva in tutto o in parte la sua superficie rotonda, non originario
+di dette zone, ma ivi introdotto, può essere importato in Svizzera solo se soddisfa le
+condizioni previste all’articolo 5 della decisione di esecuzione 2015/893/UE ed è
+accompagnato da un passaporto fitosanitario CE conformemente alla direttiva
+92/105/CEE40.
+3 Il materiale da imballaggio di legno specificato originario delle zone delimitate
+
+all’interno dell’UE in conformità all’articolo 7 della decisione di esecuzione
+2015/893/UE, può essere importato in Svizzera solo se:
+a.
+
+è stato sottoposto a uno dei trattamenti approvati di cui all’allegato I della
+norma internazionale per le misure fitosanitarie n. 1541 della FAO relativa
+alla regolamentazione del materiale da imballaggio in legno negli scambi
+internazionali; e
+
+b.
+
+è contrassegnato da un marchio come indicato nell’allegato II della norma
+internazionale, che segnala che il materiale da imballaggio di legno specificato è stato sottoposto a un trattamento fitosanitario approvato in conformità
+a tale norma.
+
+IV
+Spostamenti di piante specificate
+1 Le piante specificate originarie delle zone delimitate di cui al paragrafo VII posso-
+
+no essere spostate all’interno della Svizzera solo se soddisfano le condizioni previste
+nell’appendice II sezione 2 parte A numero 1.
+2 Le piante specificate coltivate al di fuori di zone delimitate, ma ivi introdotte,
+
+possono essere spostate all’interno della Svizzera solo se soddisfano le condizioni
+previste nell’appendice II sezione 2 parte A numero 2.
+3 Le piante specificate importate a norma del paragrafo II da Stati terzi nei quali
+
+l’organismo specificato è notoriamente presente possono essere spostate all’interno
+della Svizzera solo se soddisfano le condizioni previste nell’appendice II sezione 2
+parte A numero 3.
+
+39
+40
+41
+
+68
+
+Cfr. nota a piè di pagina relativa all’allegato 3 sezione 5 paragrafo II capoverso 2.
+Cfr. nota a piè di pagina relativa all’allegato 3 sezione 5 paragrafo II capoverso 2.
+La norma ISPM n. 15 «Regulation of wood packaging material in international trade»
+(versione del 15.11.2013) può essere consultata gratuitamente su www.ippc.int > Core
+Activities > Standard Setting > Adopted Standards.
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+V
+Spostamenti di legname specificato e di materiale da imballaggio di legno specificato
+1 Ferme restando le disposizioni degli articoli 9 capoversi 1 e 4, 15 capoverso 1 e 16
+
+capoversi 1 e 2 OPV, il legname specificato originario delle zone delimitate di cui al
+paragrafo VII può essere spostato all’interno della Svizzera solo se soddisfa le
+condizioni previste nell’appendice II sezione 2 parte B numeri 1, 2 e 3.
+2 Il legname specificato che conserva in tutto o in parte la superficie rotonda natu-
+
+rale, non originario delle zone delimitate, ma ivi introdotto, può essere spostato
+all’interno della Svizzera solo se soddisfa le condizioni previste nell’appendice II
+sezione 2 parte B numeri 1 e 3.
+3 Il materiale da imballaggio di legno specificato, originario delle zone delimitate di
+
+cui al paragrafo VII può essere spostato all’interno della Svizzera solo se soddisfa le
+condizioni previste nell’appendice II sezione 2 parte C.
+VI
+Ispezioni dell’organismo specificato
+1 I servizi competenti dei Cantoni effettuano ispezioni ufficiali annuali per rilevare
+
+l’eventuale presenza dell’organismo specificato e individuare eventuali indizi di
+infestazione da parte di detto organismo sulle piante ospiti nel loro territorio.
+2 Essi notificano i risultati di dette ispezioni al SFF entro il 31 dicembre di ogni
+
+anno.
+VII
+Zone delimitate
+1 Se i risultati delle ispezioni di cui al paragrafo VI capoverso 1 confermano la
+
+presenza dell’organismo specificato in una determinata zona, o se si rilevano indizi
+della presenza di tale organismo nocivo con altri mezzi, conformemente all’appendice III parte A numero 1, il Cantone interessato definisce senza indugio una zona
+delimitata, che comprende la zona infestata, la zona focolaio e una zona cuscinetto.
+2 Qualora siano soddisfatte le condizioni di cui all’appendice III parte B numero 1
+non si devono stabilire zone delimitate conformemente al capoverso 1; i Cantoni
+adottano le misure di cui all’appendice III parte B numero 2.
+3 Nelle zone delimitate i Cantoni adottano le misure necessarie di cui all’articolo 42
+capoversi 1–2, 4 e 6 OPV.
+
+VIII
+Relazione sulle misure
+1 Entro il 31 dicembre di ogni anno i Cantoni interessati trasmettono al SFF una
+
+relazione contenente un elenco aggiornato di tutte le zone delimitate istituite a
+69
+
+916.202.1
+
+Produzione agricola
+
+norma del paragrafo VII, nonché la loro descrizione, informazioni circa la loro
+posizione, mappe che ne indicano i confini e le misure che hanno adottato o intendono adottare.
+2 Qualora un Cantone decida di non definire una zona delimitata conformemente al
+paragrafo VII capoverso 2, ne informa immediatamente il SFF e gli trasmette un
+rapporto, che deve specificare i dati e i motivi che giustificano tale decisione.
+3 Qualora un Cantone intenda attuare misure di contenimento anziché misure di
+
+eradicazione, informa immediatamente il SFF, indicandone le ragioni.
+
+Appendice I alla sezione 5
+Specie di piante ospiti di cui al paragrafo I lettera f
+Acer spp.
+Aesculus spp.
+Albizia spp.
+Alnus spp.
+Betula spp.
+Buddleja spp.
+Carpinus spp.
+Celtis spp.
+Cercidiphyllum spp.
+Corylus spp.
+Elaeagnus spp.
+Fagus spp.
+Fraxinus spp.
+Hibiscus spp.
+Koelreuteria spp.
+Malus spp.
+Melia spp.
+Morus spp.
+Platanus spp.
+Populus spp.
+Prunus spp.
+Pyrus spp.
+Quercus rubra
+Robinia spp.
+70
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+Salix spp.
+Sophora spp.
+Sorbus spp.
+Tilia spp.
+Ulmus spp.
+
+Appendice II alla sezione 5
+1. Prescrizioni specifiche relative all’importazione
+Parte A
+Piante specificate
+1.
+
+Le piante specificate originarie di Stati terzi nei quali l’organismo specificato è notoriamente presente devono essere accompagnate da un certificato
+fitosanitario di cui all’allegato 7 e all’articolo 11 OPV, attestante alla voce
+«Dichiarazione supplementare» che:
+a. le piante sono state coltivate per tutto il loro ciclo di vita in un luogo di
+produzione registrato e controllato dall’organismo nazionale per la protezione dei vegetali del Paese di origine e situate in una zona ritenuta
+indenne da organismi nocivi da detto organismo conformemente alle
+pertinenti norme internazionali per le misure fitosanitarie. Il nome della
+zona indenne da organismi nocivi va indicato alla voce «Luogo
+d’origine»; oppure
+b. le piante sono state coltivate, per un periodo di almeno due anni prima
+di essere esportate o, nel caso di piante di età inferiore ai due anni, per
+tutto il loro ciclo di vita in un luogo di produzione esente dall’organismo specificato ai sensi delle pertinenti norme internazionali per le
+misure fitosanitarie; e
+i) che è registrato e controllato dall’organismo nazionale per la protezione dei vegetali nel Paese di origine, e
+ii) che è stato sottoposto ad almeno due ispezioni ufficiali annuali
+approfondite per rilevare eventuali tracce dell’organismo specificato, effettuate a intervalli opportuni, nelle quali non ne è stata
+rilevata la presenza, e
+iii) dove le piante sono state coltivate in un sito,
+– in cui esiste una protezione fisica totale per impedire l’introduzione dell’organismo specificato, oppure
+– in cui si applicano opportuni trattamenti preventivi e che è
+circondato da una zona cuscinetto con un raggio di almeno 2
+km sottoposta annualmente a ispezioni ufficiali per il rilevamento di tracce o della presenza dell’organismo specificato,
+effettuate a intervalli opportuni. Nel caso in cui si riscontrino
+tracce dell’organismo specificato, vengono immediatamente
+adottate misure di eradicazione per ristabilire una zona cuscinetto indenne, e
+71
+
+916.202.1
+
+Produzione agricola
+
+iv) in cui, immediatamente prima dell’esportazione, le piante sono state oggetto di un’ispezione ufficiale approfondita per rilevare
+l’eventuale presenza dell’organismo specificato, in particolare nel
+fusto e nei rami delle piante. Detta ispezione comprende un campionamento distruttivo mirato. Se le partite comprendono piante
+originarie di siti che, al momento della loro produzione, erano
+situati in una zona cuscinetto in cui erano state rilevate la presenza
+o tracce dell’organismo specificato, è effettuato un campionamento distruttivo delle piante di tale partita al livello definito nella
+tabella seguente:
+
+c.
+
+2.
+
+Numero di piante nella partita
+
+Livello di campionamento distruttivo (numero di piante da tagliare)
+
+1–4500
+
+10 % delle dimensioni della partita
+
+> 4500
+
+450
+
+oppure
+le piante sono state coltivate a partire da portinnesti che soddisfano i
+requisiti di cui alla lettera b, innestati con marze che:
+i) all’atto dell’esportazione avevano un diametro inferiore o uguale a
+1 cm nel loro punto di massimo spessore,
+ii) sono oggetto di un’ispezione conformemente alla lettera b punto
+iv.
+
+Le piante specificate importate conformemente al numero 1 sono oggetto di
+un’ispezione ufficiale approfondita al punto d’entrata o in un altro luogo
+idoneo ai sensi dell’articolo 15 capoverso 6 OPV. I metodi di controllo
+applicati assicurano il rilevamento di eventuali tracce dell’organismo specificato, in particolare nel fusto e nei rami delle piante. Detta ispezione comprende un campionamento distruttivo mirato, se del caso.
+
+Parte B
+Legname specificato
+1.
+
+72
+
+Il legname specificato, eccetto quello in forma di piccole placche, particelle,
+trucioli, avanzi e cascami, originario di Stati terzi nei quali l’organismo specificato è notoriamente presente deve essere accompagnato da un certificato
+di cui all’allegato 7 e all’articolo 11 OPV, attestante alla voce «Dichiarazione supplementare» che:
+a. il legname è originario di zone riconosciute indenni da organismi nocivi, istituite dall’organismo nazionale per la protezione dei vegetali del
+Paese d’origine conformemente alle pertinenti norme internazionali per
+le misure fitosanitarie, notoriamente indenni dall’organismo specificato.
+Il nome della zona indenne da organismi nocivi va indicato alla voce
+«Luogo d’origine»; oppure
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+b.
+
+916.202.1
+
+il legname è stato scortecciato e sottoposto a un trattamento termico
+adeguato durante il quale è stata raggiunta una temperatura minima di
+56 °C per un periodo di almeno 30 minuti senza interruzioni nell’intero
+profilo del legname (compresa la parte più interna); questo è evidenziato dall’applicazione del marchio «HT» sul legname o sull’eventuale
+imballaggio, conformemente agli usi correnti.
+
+2.
+
+Il legname specificato in forma di piccole placche, particelle, trucioli, avanzi
+e cascami originario di Paesi terzi nei quali l’organismo specificato è notoriamente presente deve essere accompagnato da un certificato fitosanitario di
+cui all’allegato 7 e all’articolo 11 OPV, attestante alla voce «Dichiarazione
+supplementare» che:
+a. il legname è originario di zone riconosciute indenni da organismi nocivi, istituite dall’organismo nazionale per la protezione dei vegetali del
+Paese d’origine conformemente alle pertinenti norme internazionali per
+le misure fitosanitarie, notoriamente indenni dall’organismo specificato.
+Il nome della zona indenne da organismi nocivi va indicato alla rubrica
+«Luogo d’origine»; oppure
+b. il legname è stato scortecciato e sottoposto a un trattamento termico
+adeguato durante il quale è stata raggiunta una temperatura minima di
+56 °C per un periodo di almeno 30 minuti senza interruzioni nell’intero
+profilo del legname (compresa la parte più interna); oppure
+c. il legname è stato lavorato in pezzi di dimensioni non superiori a 2,5 cm
+di spessore e larghezza.
+
+3.
+
+Il legname specificato importato conformemente ai numeri 1 e 2 è oggetto di
+un’ispezione ufficiale approfondita al punto d’entrata o in un altro luogo
+idoneo ai sensi dell’articolo 15 capoverso 6 OPV.
+
+2. Condizioni per gli spostamenti
+Parte A
+Piante specificate
+1.
+
+Le piante specificate originarie di zone delimitate possono essere spostate
+all’interno della Svizzera solo se accompagnate da un passaporto fitosanitario redatto e rilasciato conformemente all’articolo 34 OPV e se sono state
+coltivate per un periodo di almeno due anni prima dello spostamento o, nel
+caso di piante di età inferiore ai due anni, se sono state coltivate per tutto il
+loro ciclo di vita in un’azienda di produzione:
+a. che è registrata in conformità all’articolo 29 OPV; e
+b. che è stata sottoposta ad almeno due ispezioni ufficiali annuali approfondite per rilevare eventuali tracce dell’organismo specificato, effettuate a intervalli opportuni, nelle quali non ne è stata rilevata la presenza; se del caso, tali ispezioni comprendono il campionamento mirato
+distruttivo dei fusti e dei rami delle piante; e
+c. dove le piante sono state coltivate in un sito:
+73
+
+916.202.1
+
+Produzione agricola
+
+i)
+ii)
+
+in cui esiste una protezione fisica totale per impedire l’introduzione dell’organismo specificato, oppure
+in cui si applicano opportuni trattamenti preventivi o in cui il campionamento distruttivo mirato è effettuato su ciascuna partita di
+piante specificate prima dello spostamento al livello stabilito nella
+tabella seguente e, in ogni caso, che è sottoposta annualmente a
+ispezioni ufficiali per il rilevamento della presenza o di tracce
+dell’organismo specificato in un raggio di almeno 1 km intorno al
+sito, durante le quali non è stata rilevata la presenza dell’organismo specificato, né sue tracce.
+Numero di piante per partita
+
+Livello di campionamento distruttivo (numero di piante da tagliare)
+
+1–4500
+
+10 % delle dimensioni della partita
+
+> 4500
+
+450
+
+I portinnesti che soddisfano i requisiti del punto i della presente lettera
+possono essere innestati con marze non coltivate in queste condizioni,
+purché il loro diametro non superi 1 cm nel loro punto di massimo
+spessore.
+2.
+
+Le piante specificate non originarie delle zone delimitate, ma introdotte in
+un luogo di produzione situato in una di queste zone, possono essere spostate
+all’interno della Svizzera a condizione che detto luogo di produzione sia
+conforme ai requisiti di cui al numero 1 lettera c e solo se accompagnate da
+un passaporto fitosanitario redatto e rilasciato conformemente all’articolo 34
+OPV.
+
+3.
+
+Le piante specificate importate a norma della sezione 1 parte A da Stati terzi
+nei quali l’organismo specificato è notoriamente presente possono essere
+spostate all’interno della Svizzera solo se accompagnate da un passaporto
+fitosanitario redatto e rilasciato conformemente all’articolo 34 OPV.
+
+Parte B
+Legname specificato
+1.
+
+74
+
+Il legname specificato, eccetto quello in forma di piccole placche, particelle,
+trucioli, avanzi e cascami di legno, originario di zone delimitate o il legname
+specificato che conserva in tutto o in parte la sua superficie rotonda, non originario di dette zone, ma ivi introdotto, può essere spostato all’interno della
+Svizzera solo se accompagnato da un passaporto fitosanitario redatto e
+rilasciato conformemente all’articolo 34 OPV. Tale passaporto fitosanitario
+è rilasciato solo se il legname in questione soddisfa tutte le condizioni
+seguenti:
+a. è scortecciato; e
+b. è stato sottoposto a un trattamento termico adeguato durante il quale è
+stata raggiunta una temperatura minima di 56 °C per un periodo di
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+almeno 30 minuti senza interruzioni nell’intero profilo del legname
+(compresa la parte più interna). Questo è evidenziato dall’applicazione
+del marchio «HT» sul legname o sull’eventuale imballaggio, conformemente agli usi correnti.
+2.
+
+Il legname specificato in forma di piccole placche, particelle, trucioli, avanzi
+e cascami di legno originario di zone delimitate può essere spostato
+all’interno della Svizzera solo se accompagnato da un passaporto fitosanitario redatto e rilasciato conformemente all’articolo 34 OPV e se:
+a. è stato scortecciato e sottoposto a un trattamento termico adeguato
+durante il quale è stata raggiunta una temperatura minima di 56 °C per
+un periodo di almeno 30 minuti senza interruzioni nell’intero profilo del
+legname (compresa la parte più interna); oppure
+b. è stato lavorato in pezzi di dimensioni non superiori a 2,5 cm di spessore e larghezza.
+
+3.
+
+Nei casi di cui ai numeri 1 o 2, qualora non siano disponibili impianti di
+trattamento o di trasformazione nella zona delimitata, il legname specificato
+può essere spostato sotto controllo ufficiale e in ambiente chiuso, in modo da
+garantire che l’organismo specificato non possa diffondersi, fino al più vicino impianto al di fuori della zona delimitata al fine di effettuare immediatamente il trattamento o la trasformazione conformemente a tali punti.
+I materiali di scarto derivanti dall’adempimento dei numeri 1 e 2 devono
+essere smaltiti in modo da garantire che l’organismo specificato non possa
+diffondersi al di fuori di una zona delimitata.
+L’organismo ufficiale competente effettua al momento opportuno un monitoraggio intensivo per verificare la presenza dell’organismo specificato tramite ispezioni sulle piante ospiti entro un raggio di almeno 1 km dal suddetto impianto di trattamento o di trasformazione.
+
+Parte C
+Materiale da imballaggio di legno specificato
+1.
+
+42
+
+Il materiale da imballaggio di legno specificato originario di zone delimitate
+può essere spostato all’interno della Svizzera solo se:
+a. è stato sottoposto a uno dei trattamenti approvati di cui all’allegato I
+della norma internazionale per le misure fitosanitarie n. 1542 della FAO
+relativa alla regolamentazione del materiale da imballaggio in legno
+negli scambi internazionali; e
+b. è contrassegnato da un marchio come indicato nell’allegato II della
+norma internazionale, che segnala che il materiale da imballaggio di
+legno specificato è stato sottoposto a un trattamento fitosanitario approvato in conformità a tale norma.
+La norma ISPM n. 15 «Regulation of wood packaging material in international trade»
+(versione del 15.11.2013) può essere consultata gratuitamente su www.ippc.int > Core
+Activities > Standard Setting > Adopted Standards.
+
+75
+
+916.202.1
+
+Produzione agricola
+
+2.
+
+Qualora non siano disponibili impianti di trattamento nella zona delimitata,
+il materiale da imballaggio di legno specificato può essere spostato sotto
+controllo ufficiale e in ambiente chiuso, in modo da garantire che l’organismo specificato non possa diffondersi, fino al più vicino impianto al di
+fuori della zona delimitata al fine di effettuare immediatamente il trattamento e la marchiatura conformemente al numero 1 lettere a e b.
+
+3.
+
+I materiali di scarto derivanti dall’adempimento del presente numero devono
+essere smaltiti in modo da garantire che l’organismo specificato non possa
+diffondersi al di fuori di una zona delimitata.
+
+4.
+
+L’organismo ufficiale competente effettua al momento opportuno un monitoraggio intensivo per verificare la presenza dell’organismo specificato tramite ispezioni sulle piante ospiti entro un raggio di almeno 1 km dall’impianto di trattamento.
+
+Appendice III alla sezione 5
+Parte A
+Definizione delle zone delimitate
+1.
+
+Le zone delimitate sono costituite da:
+a. una zona infestata dove la presenza dell’organismo specificato è stata
+accertata e comprendente tutte le piante che presentano sintomi causati
+dall’organismo nocivo; e
+b. una zona focolaio, con un raggio di almeno 200 m e al massimo 500 m
+al di là del confine della zona infestata; e
+c. una zona cuscinetto, che include la zona focolaio, con un raggio di
+almeno 2 km al di là del confine della zona infestata.
+
+2.
+
+La delimitazione esatta delle zone è basata su principi scientifici validi, sulla
+biologia dell’organismo specificato, sul livello d’infestazione, sull’esatta distribuzione delle piante ospiti nell’area interessata e sulle prove dell’insediamento dell’organismo nocivo. Nei casi in cui l’organismo ufficiale competente concluda che è possibile eradicare l’organismo nocivo, tenendo conto delle circostanze in cui si è verificato il focolaio, dei risultati di
+un’indagine specifica o dell’applicazione immediata di misure di eradicazione, è possibile ridurre il raggio della zona cuscinetto a una distanza non
+inferiore a 1 km al di là del confine della zona infestata. Qualora l’eradicazione dell’organismo nocivo non sia più possibile, il raggio non può essere
+ridotto al di sotto di 2 km.
+
+3.
+
+Se la presenza dell’organismo specificato è accertata al di fuori della zona
+infestata, i confini della zona infestata, della zona focolaio e della zona
+cuscinetto vanno riveduti e modificati di conseguenza.
+
+4.
+
+Qualora, in base alle ispezioni di cui al paragrafo VI capoverso 1 e al monitoraggio, l’organismo specificato non sia rilevato in una zona delimitata per
+un periodo pari ad almeno un ciclo di vita, più un altro anno, ma in ogni caso
+non inferiore a quattro anni consecutivi, è possibile revocare la delimitazione
+
+76
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+della zona. La durata esatta di un ciclo di vita dipende dalle prove a disposizione per la zona in questione o per un’area dal clima simile.
+5.
+
+È possibile revocare la delimitazione della zona nei casi in cui, a seguito di
+ulteriori ispezioni, sono soddisfatte le condizioni di cui all’appendice III parte B numero 1.
+
+Parte B
+Condizioni in cui non è necessaria la definizione di zone delimitate
+1.
+
+Conformemente al paragrafo VII capoverso 2 non si deve definire una zona
+delimitata a norma del paragrafo VII capoverso 1 se sono soddisfatte le
+seguenti condizioni:
+a. vi sono prove che l’organismo specificato è stato introdotto nella zona
+dove si trovano le piante o il legname su cui è stato rilevato e vi è motivo di credere che tali piante o tale legname fossero infestati prima di
+essere introdotti nella zona in questione, o che si tratti di un rilevamento
+isolato, immediatamente associato a una pianta o a un legname specificati o no, o che presumibilmente non porterà a un insediamento; e
+b. è stato accertato che non vi è alcun insediamento dell’organismo specificato e che la diffusione e la riproduzione dell’organismo nocivo non è
+possibile data la sua biologia e in base ai risultati di un’indagine specifica e di misure di eradicazione che possono comprendere l’abbattimento e la distruzione precauzionali di piante specificate, dopo che
+queste sono state esaminate.
+
+2.
+
+Qualora siano rispettate le condizioni di cui al numero 1, non si deve definire una zona delimitata, a condizione che il Cantone adotti le misure seguenti:
+a. misure immediate per garantire la rapida eradicazione dell’organismo
+specificato ed escludere la possibilità che esso si diffonda;
+b. monitoraggio per un periodo di tempo pari ad almeno un ciclo di vita
+dell’organismo specificato più un anno, ovvero almeno quattro anni
+consecutivi, nel raggio di almeno 1 km intorno alle piante infestate o al
+luogo dove è stato rilevato l’organismo nocivo; almeno per il primo
+anno il monitoraggio deve essere regolare e intensivo;
+c. distruzione di tutto il materiale vegetale o del legname infestato;
+d. individuazione dell’origine dell’infestazione e, per quanto possibile,
+delle piante o del legname a essa associati, esaminando, anche tramite
+campionamento distruttivo mirato, ciascun sintomo d’infestazione;
+e. attività di sensibilizzazione per aumentare la consapevolezza del pubblico sulla minaccia rappresentata dall’organismo nocivo;
+f. qualunque altra misura in grado di contribuire all’eradicazione dell’organismo specificato, tenendo conto della norma ISPM n. 943 e adot-
+
+43
+
+La norma ISPM n. 9 «Guidelines for pest eradication programmes» (versione del
+15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards.
+
+77
+
+916.202.1
+
+Produzione agricola
+
+tando un approccio integrato secondo i principi stabiliti nella norma
+ISPM n. 1444.
+Le misure di cui alle lettere a–f sono descritte in un rapporto conformemente
+al paragrafo VIII.
+
+44
+
+78
+
+La norma ISPM n. 14 «The use of integrated measures in a systems approach for pest risk
+management» (versione dell’8.1.2014) può essere consultata gratuitamente su
+www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
