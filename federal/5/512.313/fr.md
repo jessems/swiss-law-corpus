@@ -4,928 +4,379 @@ sr: "512.313"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/3"
 title: "Ordonnance du DDPS du 11 décembre 2003 sur les officiers fédéraux de tir et les commissions cantonales de tir (Ordonnance sur les officiers de tir)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-3-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/3/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-3-20160101-fr-xml-1.xml"
+format: "akn"
 ---
-
-Ordonnance du DDPS
-sur les officiers fédéraux de tir et les commissions
-cantonales de tir
 
 512.313
 
-(Ordonnance sur les officiers de tir) 1
-du 11 décembre 2003 (Etat le 1er janvier 2012)
+Ordonnance du DDPS<br>sur les officiers fédéraux de tir et les commissions<br>cantonales de tir
 
-Le Département fédéral de la défense, de la protection de la population et des sports
-(DDPS),
-en accord avec le Département fédéral des finances,
-vu les art. 30, 32, al. 4, 40, al. 1, let. b, et 55 de l’ordonnance du 5 décembre 2003
-sur le tir2,
+(Ordonnance sur les officiers de tir) **[^1]**
+
+du 11 décembre 2003 (Etat le 1<sup>er</sup> janvier 2016)
+
+Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),<br>en accord avec le Département fédéral des finances,
+
+vu les art. 30, 32, al. 4, 40, al. 1, let. b, et 55 de l’ordonnance du 5 décembre 2003 sur le tir[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Champ d’application
+###### Art. 1 Champ d’application
 
 La présente ordonnance s’applique:
-a.3 aux officiers fédéraux de tir (OFT);
-b.
 
-aux commissions cantonales de tir.
+- a.[^3] aux officiers fédéraux de tir (OFT);
+- b. aux commissions cantonales de tir.
 
-Art. 2
-
-Arrondissements fédéraux de tir
+###### Art. 2 Arrondissements fédéraux de tir
 
 Les arrondissements fédéraux de tir sont fixés dans l’annexe.
 
-Chapitre 2
+# Chapitre 2 Officiers fédéraux de tir[^4]
 
-Officiers fédéraux de tir4
+###### Art. 3[^5] Période administrative et durée du mandat
 
-Art. 35
+<sup>1</sup> Les OFT sont nommés pour une période administrative de quatre ans et la durée de leur mandat se limite à 12 ans. Dans des cas dûment motivés, le chef de l’armée peut prolonger la durée du mandat à 16 ans.
 
-Période administrative et durée du mandat
+<sup>2</sup> Les OFT peuvent exercer leur activité jusqu’à la fin de l’année au cours de laquelle ils atteignent l’âge de 70 ans.
 
-1 Les OFT sont nommés pour une période administrative de quatre ans et la durée de
+###### Art. 4 Introduction et attributions générales
 
-leur mandat se limite à 12 ans. Dans des cas dûment motivés, le chef de l’armée peut
-prolonger la durée du mandat à 16 ans.
-RO 2004 55
-1
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-2
-RS 512.31
-3
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-4
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-5
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
+<sup>1</sup> L’OFT est introduit et instruit dans son activité par le Groupement Défense et par l’expert fédéral des installations de tir.
 
-1
+<sup>2</sup> L’OFT se charge de manière autonome de toutes les questions et demandes qui lui parviennent en raison de ses compétences. Lorsque la compétence relève du Groupement Défense, de l’expert fédéral des installations de tir ou de l’autorité militaire cantonale, l’OFT fait sa demande en conséquence.
 
-512.313
+<sup>3</sup> Le Groupement Défense peut charger l’OFT de tâches particulières.
 
-Instruction
+###### Art. 5 Participation dans des commissions de l’État et dans des commissions civiles
 
-2 Les OFT peuvent exercer leur activité jusqu’à la fin de l’année au cours de laquelle
+<sup>1</sup>
 
-ils atteignent l’âge de 70 ans.
+Sur demande, l’OFT défend les intérêts de la Confédération dans le domaine du tir hors du service, notamment dans les organismes spécialisés suivants:
 
-...6
-Art. 4
+- a. dans les commissions cantonales et communales ainsi que dans les organes de surveillance;
+- b. dans l’assemblée des délégués de la FST;
+- c. dans l’assemblée des délégués de l’Assurance-accidents des sociétés suisses de tir;
+- d. dans l’assemblée des délégués des sous-organisations de la FST en activité dans son arrondissement.
 
-Introduction et attributions générales
+<sup>2</sup> Les activités exercées selon l’al. 1 du présent article sont indemnisées annuellement pendant dix demi-jours au maximum.
 
-1 L’OFT est introduit et instruit dans son activité par le Groupement Défense et par
+###### Art. 6 Rapport d’instruction
 
-l’expert fédéral des installations de tir.
-2 L’OFT se charge de manière autonome de toutes les questions et demandes qui lui
+<sup>1</sup> L’OFT organise un rapport d’instruction chaque année, avant le début des exercices de tir, avec les présidents des commissions cantonales placées sous sa surveillance. A l’occasion de ce rapport, il fixe notamment pour l’année les accents en matière de contrôle.
 
-parviennent en raison de ses compétences. Lorsque la compétence relève du Groupement Défense, de l’expert fédéral des installations de tir ou de l’autorité militaire
-cantonale, l’OFT fait sa demande en conséquence.
-3 Le Groupement Défense peut charger l’OFT de tâches particulières.
+<sup>2</sup> l’OFT peut organiser périodiquement un rapport d’instruction avec tous les présidents des commissions cantonales de tir placées sous sa surveillance ainsi qu’avec les membres desdites commissions. Le cas échéant, les rapports figurant à l’al. 1 et à l’art. 16, al. 1, sont annulés.[^6]
 
-Art. 5
+<sup>3</sup> Avant le rapport d’instruction, l’OFT instruit les nouveaux présidents des commissions cantonales de tir et leur remet les documents relatifs à leur fonction.
 
-Participation dans des commissions de l’État et dans des
-commissions civiles
+<sup>4</sup> Il peut assister, à titre de conseiller, aux rapports d’instruction de ses présidents.
 
-1 Sur demande, l’OFT défend les intérêts de la Confédération dans le domaine du tir
+###### Art. 7 Cours de tir
 
-hors du service, notamment dans les organismes spécialisés suivants:
-a.
+Les tâches de l’OFT relatives aux cours du tir hors du service sont réglées dans l’ordonnance du DDPS du 11 décembre 2003 sur les cours de tir[^7].
 
-dans les commissions cantonales et communales ainsi que dans les organes
-de surveillance;
+###### Art. 8 Contrôles d’exercices de tir et du tir en campagne
 
-b.
+<sup>1</sup> Au vu des rapports des commissions cantonales de tir, l’OFT ordonne au besoin d’effectuer des contrôles subséquents d’exercices de tir de la société de tir en question. Ces contrôles subséquents sont effectués par le président responsable de la commission cantonale de tir ou par l’OFT en personne.
 
-dans l’assemblée des délégués de la FST;
+<sup>2</sup> L’OFT peut dans son arrondissement, également contrôler le tir en campagne avec la collaboration de la FST et des autorités militaires cantonales.
 
-c.
+###### Art. 9 Contrôle des installations de tir
 
-dans l’assemblée des délégués de l’Assurance-accidents des sociétés suisses
-de tir;
+<sup>1</sup> Conformément à l’ordonnance du 27 mars 1991 sur les installations de tir pour le tir hors du service[^8], l’OFT surveille dans son arrondissement, les installations de tir des communes et des sociétés de tir reconnues. Il veille au respect des prescriptions.
 
-d.
+<sup>2</sup> Il conseille les cantons, les communes et les sociétés de tir dans toutes les questions relatives aux nouvelles constructions, aux agrandissements et aux transformations.
 
-dans l’assemblée des délégués des sous-organisations de la FST en activité
-dans son arrondissement.
+<sup>3</sup> Se fondant sur les rapports des commissions cantonales de tir, l’OFT vérifie les installations défectueuses et ordonne les améliorations nécessaires.
 
-2 Les activités exercées selon l’al. 1 du présent article sont indemnisées annuellement pendant dix demi-jours au maximum.
+###### Art. 10 Rapport annuel
 
-Art. 6
+<sup>1</sup> L’OFT présente chaque année au Groupement Défense un rapport annuel d’activité des commissions de son arrondissement.
 
-Rapport d’instruction
+<sup>2</sup> Des rapports spéciaux doivent être établis pour les cours de tir.
 
-1 L’OFT organise un rapport d’instruction chaque année, avant le début des exerci-
+<sup>3</sup> Le Groupement Défense fixe les délais et les objets à traiter dans le rapport.
 
-ces de tir, avec les présidents des commissions cantonales placées sous sa surveillance. A l’occasion de ce rapport, il fixe notamment pour l’année les accents en
-matière de contrôle.
-2 l’OFT peut organiser périodiquement un rapport d’instruction avec tous les prési-
+###### Art. 11[^9] Conférences des OFT
 
-dents des commissions cantonales de tir placées sous sa surveillance ainsi qu’avec
+<sup>1</sup> Les OFT sont convoqués une fois par année en Conférence fédérale de tir avant le début des exercices de tir. C’est le commandant des Forces terrestres qui nomme le président. Les délibérations sont consignées dans un procès-verbal. Ce document doit être envoyé aux OFT et aux commissions cantonales de tir.
 
-6
+<sup>2</sup> Des spécialistes militaires ou civils ainsi que des représentants de l’administration et de la Fédération sportive suisse de tir (FST) peuvent être convoqués, au besoin, aux conférences des OFT; ils ont voix consultative.
 
-2
+<sup>3</sup> A l’issue des exercices de tir, le Groupement Défense peut convoquer annuellement les OFT à une conférence sur les exigences techniques dans le domaine du tir hors du service. Le cas échéant, cette conférence est préparée et dirigée par l’expert fédéral des installations de tir.
 
-Abrogé par le ch. I de l’O du 16 déc. 2011, avec effet au 1er janv. 2012
-(RO 2011 6479).
+# Chapitre 3 Commissions cantonales de tir
 
-Ordonnance sur les officiers de tir
+## Section 1 Dispositions générales
 
-512.313
+###### Art. 12 Commissions cantonales de tir
 
-les membres desdites commissions. Le cas échéant, les rapports figurant à l’al. 1 et à
-l’art. 16, al. 1, sont annulés.7
-3 Avant le rapport d’instruction, l’OFT instruit les nouveaux présidents des commis-
+<sup>1</sup> Les commissions cantonales de tir relèvent sur le plan technique de l’OFT de l’arrondissement de tir en question.
 
-sions cantonales de tir et leur remet les documents relatifs à leur fonction.
-4 Il peut assister, à titre de conseiller, aux rapports d’instruction de ses présidents.
+<sup>2</sup> Elles surveillent et conseillent les arrondissements cantonaux de tir qui leur sont attribués. Elles se composent d’un président et d’un certain nombre de membres. Le nombre de membres dépend du nombre de sociétés de tir subordonnées.
 
-Art. 7
+<sup>3</sup> L’OFT responsable peut proposer à l’autorité militaire cantonale de révoquer le président et les membres d’une commission cantonale de tir en raison de lacunes au plan technique, au niveau de l’organisation ou de la communication. Le Groupement Défense doit en être informé immédiatement.
 
-Cours de tir
+###### Art. 13 Période administrative, mandat et limitation du mandat
 
-Les tâches de l’OFT relatives aux cours du tir hors du service sont réglées dans
-l’ordonnance du DDPS du 11 décembre 2003 sur les cours de tir8.
-Art. 8
+<sup>1</sup> Le président et les membres des commissions cantonales de tir sont nommés pour une période de trois ans au moins.
 
-Contrôles d’exercices de tir et du tir en campagne
+<sup>2</sup> Par ailleurs le mandat et l’âge limite sont régis par la réglementation des cantons respectifs.
 
-1 Au vu des rapports des commissions cantonales de tir, l’OFT ordonne au besoin
+###### Art. 14 Eligibilité
 
-d’effectuer des contrôles subséquents d’exercices de tir de la société de tir en question. Ces contrôles subséquents sont effectués par le président responsable de la
-commission cantonale de tir ou par l’OFT en personne.
-2 L’OFT peut dans son arrondissement, également contrôler le tir en campagne avec
+Peut être nommé membre d’une commission cantonale de tir tout citoyen suisse qui est membre d’une société de tir reconnue.
 
-la collaboration de la FST et des autorités militaires cantonales.
-Art. 9
+## Section 2 Tâches de la présidence
 
-Contrôle des installations de tir
+###### Art. 15 Tâches
 
-1 Conformément à l’ordonnance du 27 mars 1991 sur les installations de tir pour le
+<sup>1</sup> Les présidents des commissions cantonales de tir coordonnent et surveillent l’activité des membres de la commission. Ils répondent de la stricte observation des prescriptions dans l’arrondissement cantonal de tir.
 
-tir hors du service9, l’OFT surveille dans son arrondissement, les installations de tir
-des communes et des sociétés de tir reconnues. Il veille au respect des prescriptions.
-2 Il conseille les cantons, les communes et les sociétés de tir dans toutes les questions relatives aux nouvelles constructions, aux agrandissements et aux transformations.
-3 Se fondant sur les rapports des commissions cantonales de tir, l’OFT vérifie les
+<sup>2</sup> Ils se chargent de manière autonome de toutes les questions et demandes qui leur parviennent en raison de leurs compétences. Lorsque la compétence est impartie à l’OFT ou à l’autorité militaire cantonale, ils font leur demande en conséquence.
 
-installations défectueuses et ordonne les améliorations nécessaires.
-Art. 10
+<sup>3</sup> L’OFT peut charger le président de la commission de tâches particulières après entente avec le Groupement Défense.
 
-Rapport annuel
+###### Art. 16 Rapport d’instruction
 
-1 L’OFT présente chaque année au Groupement Défense un rapport annuel d’activité
+<sup>1</sup> Avant le début des exercices de tir, les présidents des commissions cantonales de tir organisent chaque année un rapport d’instruction avec les membres de leur commission. L’art. 6, al. 2, de la présente ordonnance est réservé.
 
-des commissions de son arrondissement.
-2 Des rapports spéciaux doivent être établis pour les cours de tir.
-3 Le Groupement Défense fixe les délais et les objets à traiter dans le rapport.
+<sup>2</sup> Avant le rapport d’instruction, ils mettent les nouveaux membres de la commission au courant de leur tâche et leur remettent les documents relatifs à leur fonction.
 
-7
-8
-9
+<sup>3</sup> Ils peuvent assister, à titre de conseiller, aux rapports d’instruction des membres de leur commission.
 
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-RS 512.312
-[RO 1991 1292, 1996 396. RO 2004 4881 art. 30]. Voir actuellement l’O du 15 nov. 2004
-sur les installations de tir (RS 510.512).
+<sup>4</sup> A la fin des exercices de tir, ils peuvent inviter les membres de leur commission à un rapport de fin d’année.
 
-3
+###### Art. 17 Contrôle des tirs
 
-512.313
-Art. 1110
+<sup>1</sup> Lorsque des lacunes sont constatées dans les tirs, les présidents de commission transmettent le rapport dans les plus brefs délais à l’OFT afin qu’il détermine la suite de la procédure.
 
-Instruction
+<sup>2</sup> L’organisation et le contrôle des exercices précédant le tir en campagne et des concours de tir des jeunes tireurs relèvent exclusivement de la compétence de la FST.
 
-Conférences des OFT
+###### Art. 18 Cours de tir
 
-1 Les OFT sont convoqués une fois par année en Conférence fédérale de tir avant le
+L’OFT peut charger le président d’une commission cantonale de tir de préparer et de diriger des cours de tir.
 
-début des exercices de tir. C’est le commandant des Forces terrestres qui nomme le
-président. Les délibérations sont consignées dans un procès-verbal. Ce document
-doit être envoyé aux OFT et aux commissions cantonales de tir.
-2 Des spécialistes militaires ou civils ainsi que des représentants de l’administration
-et de la Fédération sportive suisse de tir (FST) peuvent être convoqués, au besoin,
-aux conférences des OFT; ils ont voix consultative.
-3 A l’issue des exercices de tir, le Groupement Défense peut convoquer annuelle-
+###### Art. 19[^10] Contrôle des rapports de tir
 
-ment les OFT à une conférence sur les exigences techniques dans le domaine du tir
-hors du service. Le cas échéant, cette conférence est préparée et dirigée par l’expert
-fédéral des installations de tir.
+<sup>1</sup> Le président d’une commission contrôle, dans le système de l’Administration de la Fédération et des sociétés (AFS), les rapports de tir qui lui sont adressés par les membres de sa commission et demande, au besoin, les feuilles de stand pour un contrôle complémentaire.
 
-Chapitre 3
-Section 1
+<sup>2</sup> Le président de la commission doit contresigner, dans le système de l’AFS, les rapports de tir, les commandes de munitions et les listes des restés, ceci à l’attention du Groupement Défense et des autorités militaires cantonales compétentes.
 
-Commissions cantonales de tir
-Dispositions générales
+###### Art. 20 Rapport annuel
 
-Art. 12
+Les présidents envoient chaque année à l’OFT un rapport annuel sur l’activité de leur commission.
 
-Commissions cantonales de tir
+###### Art. 21 Assemblées d’associations
 
-1 Les commissions cantonales de tir relèvent sur le plan technique de l’OFT de
+Les présidents de commission cantonale peuvent représenter une fois par année leur arrondissement à une assemblée de délégués de la société cantonale des tireurs ou de la société régionale ou de district ayant lieu dans leur arrondissement.
 
-l’arrondissement de tir en question.
-2 Elles surveillent et conseillent les arrondissements cantonaux de tir qui leur sont
+## Section 3 Tâches des membres de la commission
 
-attribués. Elles se composent d’un président et d’un certain nombre de membres. Le
-nombre de membres dépend du nombre de sociétés de tir subordonnées.
-3 L’OFT responsable peut proposer à l’autorité militaire cantonale de révoquer le
+###### Art. 22 Tâches
 
-président et les membres d’une commission cantonale de tir en raison de lacunes au
-plan technique, au niveau de l’organisation ou de la communication. Le Groupement
-Défense doit en être informé immédiatement.
-Art. 13
+<sup>1</sup> Le membre d’une commission cantonale de tir veille à ce que les sociétés placées sous sa surveillance soient bien administrées, surveille leurs tirs et l’entretien de leurs installations. Il surveille notamment le développement des constructions aux abords des places de tir et fait rapport par la voie hiérarchique lorsque l’usage de ces installations est compromis.
 
-Période administrative, mandat et limitation du mandat
+<sup>2</sup> Il examine toutes les demandes qui lui sont soumises et les transmet, avec sa prise de position, immédiatement au président de sa commission.
 
-1 Le président et les membres des commissions cantonales de tir sont nommés pour
+<sup>3</sup> L’OFT peut charger un membre d’une commission de tâches particulières après entente avec le Groupement Défense.
 
-une période de trois ans au moins.
-2 Par ailleurs le mandat et l’âge limite sont régis par la réglementation des cantons
+###### Art. 23 Rapport d’instruction et encadrement des organes de société
 
-respectifs.
-Art. 14
+<sup>1</sup> Le membre d’une commission tient chaque année avant le début des exercices de tir un rapport d’instruction avec les sociétés de tir placées sous sa surveillance.
 
-Éligibilité
+<sup>2</sup> Ce rapport est destiné particulièrement à préparer à leurs tâches les nouveaux organes de sociétés. Le membre d’une commission conseille toutes les sociétés de tir pendant toute l’année également.
 
-Peut être nommé membre d’une commission cantonale de tir tout citoyen suisse qui
-est membre d’une société de tir reconnue.
+<sup>3</sup> A la fin des exercices de tir, le membre d’une commission peut réunir en une séance d’instruction spéciale les organes de sociétés chargés d’établir les rapports de tir. Le membre de la commission peut porter en compte pour cette activité une demi-indemnité journalière au plus.
 
-10
+###### Art. 24 Cours de tir
 
-4
+<sup>1</sup> Le membre d’une commission peut être tenu de collaborer dans des cours de tir en remplacement du président de la commission, en qualité de commandant de cours, d’instructeur de tir, d’aide instructeur ou de secrétaire.
 
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
+<sup>2</sup> Lorsqu’il n’y a pas suffisamment de membres de commissions cantonales pour collaborer dans des cours de tir, on peut faire appel à des secrétaires ou à des aides-instructeurs provenant de sociétés de tir.
 
-Ordonnance sur les officiers de tir
+###### Art. 25 Surveillance des tirs
 
-Section 2
+<sup>1</sup>
 
-Tâches de la présidence
+Le membre d’une commission de tir doit contrôler une fois par année auprès des sociétés de tir placées sous sa surveillance les exercices de tir suivants:
 
-Art. 15
+- a. pour les sociétés de tir au fusil, le programme obligatoire et un exercice de tir du cours pour jeunes tireurs;
+- b. pour les sociétés de tir au pistolet, un programme obligatoire.
 
-Tâches
+<sup>2</sup> Le contrôle doit s’étendre non seulement aux détails de l’organisation des tirs, mais également aux aménagements et aux conditions à l’intérieur et aux abords de la place de tir. Les points à contrôler, fixés chaque année par le Groupement Défense, sont notamment déterminants.
 
-512.313
+###### Art. 26 Rapport de contrôle de tir
 
-1 Les
+Le membre d’une commission dresse, pour chaque tir qu’il a surveillé, un rapport de contrôle standard. Le Groupement Défense met à sa disposition un formulaire spécifique.
 
-présidents des commissions cantonales de tir coordonnent et surveillent
-l’activité des membres de la commission. Ils répondent de la stricte observation des
-prescriptions dans l’arrondissement cantonal de tir.
+###### Art. 27[^11] Vérification des rapports de tir
 
-2 Ils se chargent de manière autonome de toutes les questions et demandes qui leur
-parviennent en raison de leurs compétences. Lorsque la compétence est impartie à
-l’OFT ou à l’autorité militaire cantonale, ils font leur demande en conséquence.
-3 L’OFT peut charger le président de la commission de tâches particulières après
+Le membre d’une commission vérifie et corrige les feuilles de stand et les rapports de tir des sociétés de tir placées sous sa surveillance. Il contresigne les rapports de tir dans le système de l’AFS et les transmet au président de sa commission.
 
-entente avec le Groupement Défense.
-Art. 16
+# Chapitre 4 Dispositions générales
 
-Rapport d’instruction
+###### Art. 28[^12] Fonctions exercées dans des associations
 
-1 Avant le début des exercices de tir, les présidents des commissions cantonales de
+Les OFT et les membres des commissions cantonales de tir ne peuvent accepter une nomination au sein d’un organe d’une association de tir hors du service qu’avec l’assentiment du Groupement Défense.
 
-tir organisent chaque année un rapport d’instruction avec les membres de leur commission. L’art. 6, al. 2, de la présente ordonnance est réservé.
-2 Avant le rapport d’instruction, ils mettent les nouveaux membres de la commission
+###### Art. 29[^13] Délais
 
-au courant de leur tâche et leur remettent les documents relatifs à leur fonction.
-3 Ils peuvent assister, à titre de conseiller, aux rapports d’instruction des membres de
+Les délais qui doivent être respectés par les OFT et les commissions cantonales de tir sont fixés par le Groupement Défense avant la saison de tir, au moyen d’une liste officielle des délais.
 
-leur commission.
-4 A la fin des exercices de tir, ils peuvent inviter les membres de leur commission à
+###### Art. 30[^14] Instruction
 
-un rapport de fin d’année.
-Art. 17
+Le Groupement Défense veille à ce que les OFT et les membres des commissions cantonales de tir reçoivent une formation et un perfectionnement qui correspondent à leur fonction.
 
-Contrôle des tirs
+###### Art. 31[^15] Publication de documents officiels
 
-1 Lorsque des lacunes sont constatées dans les tirs, les présidents de commission
+Les OFT et les membres des commissions cantonales de tir ne peuvent publier des documents ou rapports concernant leur activité qu’avec l’autorisation du Groupement Défense.
 
-transmettent le rapport dans les plus brefs délais à l’OFT afin qu’il détermine la suite
-de la procédure.
-2 L’organisation et le contrôle des exercices précédant le tir en campagne et des
+###### Art. 32[^16] Indemnités
 
-concours de tir des jeunes tireurs relèvent exclusivement de la compétence de la
-FST.
-Art. 18
+<sup>1</sup> Les indemnités versées aux ESO et aux commissions cantonales de tir sont fixées dans l’annexe 2. Elles doivent être validées dans le système de l’AFS au moyen d’un décompte des indemnités.
 
-Cours de tir
+<sup>2</sup> Les originaux des pièces justificatives et des quittances doivent être adressés par la voie hiérarchique au Groupement Défense.
 
-L’OFT peut charger le président d’une commission cantonale de tir de préparer et de
-diriger des cours de tir.
-Art. 1911
+###### Art. 33[^17] Obligation de verser une cotisation à l’AVS et de déclarer le revenu
 
-Contrôle des rapports de tir
+<sup>1</sup> L’obligation de verser une cotisation à l’assurance-vieillesse et survivants et de déclarer le revenu pour l’impôt découle des prescriptions légales. Le Groupement Défense est tenu de renseigner l’Administration fédérale des contributions et la Caisse fédérale de compensation sur les prestations financières allouées aux émetteurs de factures.
 
-1 Le président d’une commission contrôle, dans le système de l’Administration de la
+<sup>2</sup> Lors du versement des indemnités, tous les émetteurs de factures reçoivent une attestation de paiement.
 
-Fédération et des sociétés (AFS), les rapports de tir qui lui sont adressés par les
-11
+<sup>3</sup> Les OFT, les présidents de commission et les membres des commissions cantonales de tir nouvellement nommés doivent s’annoncer sans délai au Groupement Défense pour l’ouverture de leur compte individuel auprès de la Caisse fédérale de compensation.
 
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
+###### Art. 34[^18] Documentation et matériel
 
-5
+<sup>1</sup> La Confédération procure gratuitement aux OFT et aux membres des commissions cantonales de tir la documentation et le matériel nécessaire à l’instruction.
 
-512.313
+<sup>2</sup> Le Groupement Défense indemnise les OFT, contre quittance, pour leurs frais d’envoi. A cet effet, les membres des commissions cantonales de tir s’adressent aux autorités militaires cantonales compétentes.
 
-Instruction
+# Chapitre 5 Dispositions finales
 
-membres de sa commission et demande, au besoin, les feuilles de stand pour un
-contrôle complémentaire.
-2 Le président de la commission doit contresigner, dans le système de l’AFS, les
-
-rapports de tir, les commandes de munitions et les listes des restés, ceci à l’attention
-du Groupement Défense et des autorités militaires cantonales compétentes.
-Art. 20
-
-Rapport annuel
-
-Les présidents envoient chaque année à l’OFT un rapport annuel sur l’activité de
-leur commission.
-Art. 21
-
-Assemblées d’associations
-
-Les présidents de commission cantonale peuvent représenter une fois par année leur
-arrondissement à une assemblée de délégués de la société cantonale des tireurs ou de
-la société régionale ou de district ayant lieu dans leur arrondissement.
-
-Section 3
-
-Tâches des membres de la commission
-
-Art. 22
-
-Tâches
-
-1 Le membre d’une commission cantonale de tir veille à ce que les sociétés placées
-
-sous sa surveillance soient bien administrées, surveille leurs tirs et l’entretien de
-leurs installations. Il surveille notamment le développement des constructions aux
-abords des places de tir et fait rapport par la voie hiérarchique lorsque l’usage de ces
-installations est compromis.
-2 Il examine toutes les demandes qui lui sont soumises et les transmet, avec sa prise
-de position, immédiatement au président de sa commission.
-3 L’OFT peut charger un membre d’une commission de tâches particulières après
-
-entente avec le Groupement Défense.
-Art. 23
-
-Rapport d’instruction et encadrement des organes de société
-
-1 Le membre d’une commission tient chaque année avant le début des exercices de
-
-tir un rapport d’instruction avec les sociétés de tir placées sous sa surveillance.
-2 Ce rapport est destiné particulièrement à préparer à leurs tâches les nouveaux
-
-organes de sociétés. Le membre d’une commission conseille toutes les sociétés de tir
-pendant toute l’année également.
-3 A la fin des exercices de tir, le membre d’une commission peut réunir en une
-
-séance d’instruction spéciale les organes de sociétés chargés d’établir les rapports de
-tir. Le membre de la commission peut porter en compte pour cette activité une demiindemnité journalière au plus.
-
-6
-
-Ordonnance sur les officiers de tir
-
-Art. 24
-
-512.313
-
-Cours de tir
-
-1 Le membre d’une commission peut être tenu de collaborer dans des cours de tir en
-
-remplacement du président de la commission, en qualité de commandant de cours,
-d’instructeur de tir, d’aide instructeur ou de secrétaire.
-2 Lorsqu’il n’y a pas suffisamment de membres de commissions cantonales pour
-
-collaborer dans des cours de tir, on peut faire appel à des secrétaires ou à des aidesinstructeurs provenant de sociétés de tir.
-Art. 25
-
-Surveillance des tirs
-
-1 Le membre d’une commission de tir doit contrôler une fois par année auprès des
-
-sociétés de tir placées sous sa surveillance les exercices de tir suivants:
-a.
-
-pour les sociétés de tir au fusil, le programme obligatoire et un exercice de
-tir du cours pour jeunes tireurs;
-
-b.
-
-pour les sociétés de tir au pistolet, un programme obligatoire.
-
-2 Le contrôle doit s’étendre non seulement aux détails de l’organisation des tirs, mais
-
-également aux aménagements et aux conditions à l’intérieur et aux abords de la
-place de tir. Les points à contrôler, fixés chaque année par le Groupement Défense,
-sont notamment déterminants.
-Art. 26
-
-Rapport de contrôle de tir
-
-Le membre d’une commission dresse, pour chaque tir qu’il a surveillé, un rapport de
-contrôle standard. Le Groupement Défense met à sa disposition un formulaire spécifique.
-Art. 2712
-
-Vérification des rapports de tir
-
-Le membre d’une commission vérifie et corrige les feuilles de stand et les rapports
-de tir des sociétés de tir placées sous sa surveillance. Il contresigne les rapports de tir
-dans le système de l’AFS et les transmet au président de sa commission.
-
-Chapitre 4
-
-Dispositions générales
-
-Art. 2813
-
-Fonctions exercées dans des associations
-
-Les OFT et les membres des commissions cantonales de tir ne peuvent accepter une
-nomination au sein d’un organe d’une association de tir hors du service qu’avec
-l’assentiment du Groupement Défense.
-
-12
-13
-
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-
-7
-
-512.313
-Art. 2914
-
-Instruction
-
-Délais
-
-Les délais qui doivent être respectés par les OFT et les commissions cantonales de
-tir sont fixés par le Groupement Défense avant la saison de tir, au moyen d’une liste
-officielle des délais.
-Art. 3015
-
-Instruction
-
-Le Groupement Défense veille à ce que les OFT et les membres des commissions
-cantonales de tir reçoivent une formation et un perfectionnement qui correspondent à
-leur fonction.
-Art. 3116
-
-Publication de documents officiels
-
-Les OFT et les membres des commissions cantonales de tir ne peuvent publier des
-documents ou rapports concernant leur activité qu’avec l’autorisation du Groupement Défense.
-Art. 3217
-
-Indemnités
-
-1 Les indemnités versées aux ESO et aux commissions cantonales de tir sont fixées
-
-dans l’annexe 2. Elles doivent être validées dans le système de l’AFS au moyen d’un
-décompte des indemnités.
-2 Les originaux des pièces justificatives et des quittances doivent être adressés par la
-voie hiérarchique au Groupement Défense.
-
-Art. 3318
-
-Obligation de verser une cotisation à l’AVS et de déclarer le revenu
-
-1 L’obligation de verser une cotisation à l’assurance-vieillesse et survivants et de
-
-déclarer le revenu pour l’impôt découle des prescriptions légales. Le Groupement
-Défense est tenu de renseigner l’Administration fédérale des contributions et la
-Caisse fédérale de compensation sur les prestations financières allouées aux émetteurs de factures.
-2 Lors du versement des indemnités, tous les émetteurs de factures reçoivent une
-attestation de paiement.
-3 Les OFT, les présidents de commission et les membres des commissions cantonales de tir nouvellement nommés doivent s’annoncer sans délai au Groupement
-
-14
-15
-16
-17
-18
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-
-Ordonnance sur les officiers de tir
-
-512.313
-
-Défense pour l’ouverture de leur compte individuel auprès de la Caisse fédérale de
-compensation.
-Art. 3419
-
-Documentation et matériel
-
-1 La Confédération procure gratuitement aux OFT et aux membres des commissions
-
-cantonales de tir la documentation et le matériel nécessaire à l’instruction.
-2 Le Groupement Défense indemnise les OFT, contre quittance, pour leurs frais
-
-d’envoi. A cet effet, les membres des commissions cantonales de tir s’adressent aux
-autorités militaires cantonales compétentes.
-
-Chapitre 5
-
-Dispositions finales
-
-Art. 35
-
-Exécution
+###### Art. 35 Exécution
 
 Le Groupement Défense est chargé de l’exécution de la présente ordonnance.
-Art. 36
 
-Abrogation du droit en vigueur
+###### Art. 36 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS du 2 décembre 1974 sur les attributions et les indemnités
-des commissions de tir20 est abrogée.
-Art. 37
+L’ordonnance du DDPS du 2 décembre 1974 sur les attributions et les indemnités des commissions de tir[^19] est abrogée.
 
-Entrée en vigueur
+###### Art. 37 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2004.
-
-19
-20
-
-Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-Non publiée au RO.
-
-9
-
-512.313
-
-Instruction
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 
 Annexe 1
+
 (art. 2)
 
-Arrondissements fédéraux de tir
-Arron- Cantons
-dissements
+# Arrondissements fédéraux de tir
+
+| Arrondissements | Cantons | Régions, districts |
+|---|---|---|
+| 1 | GE, VD | VD: Nyon, Morges, Ouest Lausannois |
+| 2 | VD | Lausanne, Aigle, Broye-Vully, Gros-de Vaud, Jura-Nord vaudois, Lavaux-Oron, Riviera-Pays-d’Enhaut |
+| 3 | VS | Bas-Valais |
+| 4 | VS | Oberwallis |
+| 5 | FR |  |
+| 6 | BE | Moutier, Courtelary et La Neuveville |
+| 7 | BE | Seeland et Mittelland |
+| 8 | BE | Oberaargau et Emmental |
+| 9 | BE | Oberland |
+| 10 | BS, BL |  |
+| 11 | SO |  |
+| 12 | LU |  |
+| 13 | AG |  |
+| 14 | ZH | Zurich, Affoltern, Horgen, Meilen, Hinwil, Uster et Dietikon |
+| 15 | SH, ZH | ZH: Pfäffikon, Winterthour, Andelfingen, Bülach et Dielsdorf |
+| 16 | UR, SZ, OW, NW, ZG |  |
+| 17 | TI, GR | GR: Moesa |
+| 18 | TG, SG | SG: Alttoggenburg, Gossau, Untertoggenburg, Wil, Rorschach, St-Gall, Unterrheintal et Oberrheintal |
+| 19 | GL, AR, AI, SG | SG: Gaster, See, Sargans, Werdenberg, Neutoggenburg et Obertoggenburg |
+| 20 | GR | sans Moesa |
+| 21 | NE |  |
+| 22 | JU |  |
+
+Annexe 2
 
-Régions, districts
-
-1
-
-GE, VD
-
-VD: Nyon, Rolle, Aubonne, Morges, Cossonay, Orbe et
-La Vallée
-
-2
-
-VD
-
-Grandson, Yverdon, Avenches, Payerne, Moudon, Lausanne,
-Échallens, Lavaux, Oron, Vevey, Aigle et Pays-d’Enhaut
-
-3
-
-VS
-
-Bas-Valais
-
-4
-
-VS
-
-Oberwallis
-
-5
-
-FR
-
-6
-
-BE
-
-Moutier, Courtelary et La Neuveville
-
-7
-
-BE
-
-Seeland et Mittelland
-
-8
-
-BE
-
-Oberaargau et Emmental
-
-9
-
-BE
-
-Oberland
-
-10
-
-BS, BL
-
-11
-
-SO
-
-12
-
-LU
-
-13
-
-AG (Ouest) Aarau, Lenzburg, Kulm, Laufenburg, Rheinfelden et Zofingen
-
-14
-
-ZH
-
-Zurich, Affoltern, Horgen, Meilen, Hinwil, Uster et Dietikon
-
-15
-
-SH, ZH
-
-ZH: Pfäffikon, Winterthour, Andelfingen, Bülach et Dielsdorf
-
-16
-
-UR, SZ,
-OW, NW,
-ZG
-
-17
-
-TI, GR
-
-GR: Moesa
-
-18
-
-TG, SG
-
-SG: Alttoggenburg, Gossau, Untertoggenburg, Wil, Rorschach,
-St-Gall, Unterrheintal et Oberrheintal
-
-19
-
-GL, AR, AI, SG: Gaster, See, Sargans, Werdenberg, Neutoggenburg et
-SG
-Obertoggenburg
-
-20
-
-GR
-
-21
-
-NE
-
-22
-
-JU
-
-23
-
-AG (Est)
-
-10
-
-sans Moesa
-
-Baden, Bremgarten, Muri, Brugg et Zurzach
-
-512.313
-
-Ordonnance sur les officiers de tir
-
-Annexe 221
 (art. 32)
 
-Indemnités des OFT et des commissions cantonales de tir
-1
+# Indemnités des OFT et des commissions cantonales de tir
 
-Indemnités journalières
+## 1 Indemnités journalières
 
-1.1
+- 1.1
+  Pour le contrôle des exercices de tir et des installations de tir, la participation aux cours de tir et aux séances et à d’autres activités semblables conformément à la présente ordonnance, les indemnités journalières suivantes sont allouées:
+  - a. 200 francs aux OFT;
+  - b. 170 francs aux présidents des commissions cantonales de tir;
+  - c. 140 francs aux membres des commissions cantonales de tir.
+- 1.2 L’indemnité est réduite de moitié lorsque l’activité des présidents et des membres des commissions cantonales de tir est limitée à une matinée (jusqu’à 12 h.), un après-midi (jusqu’à 18 h.) ou un soir. L’activité s’étendant à différentes phases du jour et durant plus de six heures (voyage compris) donne droit à une indemnité entière.
+- 1.3 L’indemnité est réduite de moitié lorsque l’activité des OFT dure moins de trois heures par jour (voyage compris).
+- 1.4 Le temps consacré à l’activité est calculé du départ du lieu de travail ou de domicile jusqu’au retour.
+- 1.5
+  Pour les travaux généraux de bureau, l’examen de dossiers, la rédaction de rapports et d’expertises, la préparation de séances, la vérification des rapports de tir, le contrôle des munitions, etc. (y c. frais de bureau, de téléphone, de télcopie, de photocopies, etc.), il est possible de faire valoir au maximum les indemnités journalières suivantes sur présentation d’une pièce justificative:
+  - a. pour les OFT: 8 indemnités journalières;
+  - b. pour les présidents des commissions cantonales de tir: 5 indemnités journalières;
+  - c. pour les membres des commissions cantonales de tir: 2 indemnités journalières.
+- 1.6 Pour la préparation et la clôture des cours pour moniteurs et des cours de répétition pour moniteurs de tir et moniteurs de tir de jeunes tireurs, il est possible de faire valoir une demi-indemnité journalière au maximum par cours.
+- 1.7 Le Groupement Défense peut autoriser le versement supplémentaire d’une indemnité journalière par an au maximum aux OFT en charge d’arrondissements de tir dans lesquels sont parlées deux langues nationales, pour faire réaliser des traductions externes.
+- 1.8 Les indemnités journalières prévues au ch. 1.5 peuvent être réduites ou supprimées lorsque les travaux administratifs sont mal effectués ou les délais ne sont pas respectés (art. 53 de l’ordonnance du 5 décembre 2003 sur le tir).
 
-Pour le contrôle des exercices de tir et des installations de tir, la participation
-aux cours de tir et aux séances et à d’autres activités semblables conformément à la présente ordonnance, les indemnités journalières suivantes sont
-allouées:
-a. 200 francs aux OFT;
-b. 170 francs aux présidents des commissions cantonales de tir;
-c. 140 francs aux membres des commissions cantonales de tir.
+## 2 Indemnité pour le contrôle des feuilles de stand
 
-1.2
+- 2.1
+  L’indemnité est de 30 centimes pour chaque feuille de stand contrôlée, soit:
+  - a. les feuilles de stand pour armes à feu portatives (programme obligatoire et tir en campagne);
+  - b. les feuilles de stand pour armes à feu de poing (programme obligatoire à 25 et à 50 m, et tir en campagne pour pistolet);
+  - c. les feuilles de stand pour les jeunes tireurs.
+- 2.2 Aucune indemnité n’est versée pour les feuilles de stand mal vérifiées.
 
-L’indemnité est réduite de moitié lorsque l’activité des présidents et des
-membres des commissions cantonales de tir est limitée à une matinée (jusqu’à 12 h.), un après-midi (jusqu’à 18 h.) ou un soir. L’activité s’étendant à
-différentes phases du jour et durant plus de six heures (voyage compris)
-donne droit à une indemnité entière.
+## 3 Indemnité pour les repas, les nuitées et les transports
 
-1.3
+- 3.1
+  Les frais supplémentaires pour les repas qui doivent être pris en dehors du lieu de travail ou de domicile sont indemnisés sous une forme forfaitaire, à savoir:
+  - a. pour le petit-déjeuner: 14 francs si le départ a lieu avant 6 heures;
+  - b. 27 fr. 50 par jour pour le repas de midi;
+  - c. 27 fr. 50 par jour pour le souper.
+- Si l’activité des présidents et des membres des commissions cantonales de tir est limitée à une matinée (jusqu’à 12 h.), un après-midi (jusqu’à 18 h.) ou un soir, aucun indemnité n’est versée pour le repas de midi ou le souper. L’activité s’étendant à deux phases du jour et durant plus de six heures (voyage compris) donne droit à une indemnité pour le repas de midi ou le souper.
+- 3.2 Les frais de logement locaux effectifs, mais au maximum 150 francs (petit-déjeuner inclus), sont remboursés (contre présentation d’une facture) pour les nuits passées hors du domicile pour raisons de service. Est considérée comme norme indicative le prix des hôtels de catégorie moyenne. Pour les nuitées chez l’habitant (petit-déjeuner inclus), un montant de 50 francs au maximum est accordé.
+- 3.3
+  Pour les voyages de service, il faut en principe utiliser les transports publics. Les billets de 1<sup>re</sup> classe sont remboursés. Il est permis d’utiliser un véhicule privé pour des voyages de service si cela permet d’économiser beaucoup de frais ou de temps. L’indemnité kilométrique se fonde sur l’art. 46 de l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération[^20] et s’élève, pour le trajet le plus direct entre le lieu de départ et le lieu d’engagement, à:
+  - a. 70 centimes par kilomètre pour une voiture;
+  - b. 30 centimes par kilomètre pour une motocyclette ou un scooter.
 
-L’indemnité est réduite de moitié lorsque l’activité des OFT dure moins de
-trois heures par jour (voyage compris).
+## 4 Indemnités pour les travaux de secrétariat et pour l’aide à l’instruction provenant des sociétés de tir
 
-1.4
+- 4.1 Les secrétaires ou les aides-instructeurs provenant des sociétés de tir qui sont engagés au lieu des membres à part entière des commissions cantonales de tir reçoivent une indemnité journalière équivalant à celle touchée par un membre d’une commission cantonale de tir pour toute activité durant six heures au moins (voyage compris). L’indemnité est réduite de moitié si la durée de leur activité (voyage compris) est inférieure à six heures.
+- 4.2 Ils ont droit également aux autres indemnités fixées dans les dispositions applicables aux membres des commissions cantonales de tir.
+- 4.3 Une indemnité journalière au plus est payée pour les travaux de secrétariat même si le cours dure plusieurs jours.
 
-Le temps consacré à l’activité est calculé du départ du lieu de travail ou de
-domicile jusqu’au retour.
+## 5 Commissaires en service militaire ou en service de la Confédération
 
-1.5
+- 5.1 Les commissaires qui sont en service militaire et reçoivent la solde n’ont pas droit aux indemnités mentionnées aux ch. 1 et 3 de l’appendice. Ils sont considérés comme détachés de leur unité, de leur corps de troupe ou de leur Grande Unité et reçoivent les indemnités conformément aux prescriptions de l’armée.
+- 5.2 Les commissaires qui sont en service de la Confédération et qui prennent un congé payé pour l’exercice de leur fonction n’ont pas droit à une indemnité journalière.
 
-Pour les travaux généraux de bureau, l’examen de dossiers, la rédaction de
-rapports et d’expertises, la préparation et les travaux de clôture des cours, la
-préparation de séances, la vérification des rapports de tir, le contrôle des
-munitions, etc. (frais de bureau, de téléphone, de fax et de photocopies compris), les nombres maximaux d’indemnités journalières qu’il est possible de
-faire valoir sur présentation d’une pièce justificative sont les suivants:
-a. pour les OFT: 8 indemnités journalières;
-b. pour les présidents des commissions cantonales de tir: 5 indemnités
-journalières;
-c. pour les membres des commissions cantonales de tir: 2 indemnités
-journalières.
-
-1.6
-
-Le Groupement Défense peut autoriser en plus le versement d’une indemnité
-journalière au maximum aux OFT situés dans des arrondissements de tir
-dans lesquels sont parlées deux langues nationales, pour faire appel à des
-traducteurs externes.
-
-21
-
-Nouvelle teneur selon le ch. II de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6479).
-
-11
-
-512.313
-1.7
-
-2
-
-Instruction
-
-Lorsque le travail est mal fait ou lorsque les délais ne sont pas respectés, les
-nombres d’indemnités journalières indiqués au ch. 1.5 peuvent être réduits
-(art. 53 de l’ordonnance sur le tir).
-
-Indemnité pour le contrôle des feuilles de stand
-
-2.1
-
-L’indemnité est de 30 centimes pour chaque feuille de stand contrôlée, soit:
-a. les feuilles de stand pour armes à feu portatives (programme obligatoire
-et tir en campagne);
-b. les feuilles de stand pour armes à feu de poing (programme obligatoire
-à 25 et à 50 m, et tir en campagne pour pistolet);
-c. les feuilles de stand pour les jeunes tireurs.
-
-2.2
-
-Aucune indemnité n’est versée pour les feuilles de stand mal vérifiées.
-
-3
-
-Indemnité pour les repas, les nuitées et les transports
-
-3.1
-
-Les frais supplémentaires pour les repas qui doivent être pris en dehors du
-lieu de travail ou de domicile sont indemnisés sous une forme forfaitaire, à
-savoir:
-a. pour le petit-déjeuner: 14 francs si le départ a lieu avant 6 heures;
-b. 27 fr. 50 par jour pour le repas de midi;
-c. 27 fr. 50 par jour pour le souper.
-Si l’activité des présidents et des membres des commissions cantonales de tir
-est limitée à une matinée (jusqu’à 12 h.), un après-midi (jusqu’à 18 h.) ou un
-soir, aucun indemnité n’est versée pour le repas de midi ou le souper.
-L’activité s’étendant à deux phases du jour et durant plus de six heures
-(voyage compris) donne droit à une indemnité pour le repas de midi ou le
-souper.
-
-3.2
-
-Les frais de logement locaux effectifs, mais au maximum 150 francs (petitdéjeuner inclus), sont remboursés (contre présentation d’une facture) pour
-les nuits passées hors du domicile pour raisons de service. Est considérée
-comme norme indicative le prix des hôtels de catégorie moyenne. Pour les
-nuitées chez l’habitant (petit-déjeuner inclus), un montant de 50 francs au
-maximum est accordé.
-
-3.3
-
-Pour les voyages de service, il faut en principe utiliser les transports publics.
-Les billets de 1re classe sont remboursés. Il est permis d’utiliser un véhicule
-privé pour des voyages de service si cela permet d’économiser beaucoup de
-frais ou de temps. L’indemnité kilométrique se fonde sur l’art. 46 de
-l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le
-personnel de la Confédération22 et s’élève, pour le trajet le plus direct entre
-le lieu de départ et le lieu d’engagement, à:
-
-22
-
-12
-
-RS 172.220.111.31
-
-Ordonnance sur les officiers de tir
-
-a.
-b.
-
-4
-
-512.313
-
-70 centimes par kilomètre pour une voiture;
-30 centimes par kilomètre pour une motocyclette ou un scooter.
-
-Indemnités pour les travaux de secrétariat et pour l’aide
-à l’instruction provenant des sociétés de tir
-
-4.1
-
-Les secrétaires ou les aides-instructeurs provenant des sociétés de tir qui sont
-engagés au lieu des membres à part entière des commissions cantonales de
-tir reçoivent une indemnité journalière équivalant à celle touchée par un
-membre d’une commission cantonale de tir pour toute activité durant six
-heures au moins (voyage compris). L’indemnité est réduite de moitié si la
-durée de leur activité (voyage compris) est inférieure à six heures.
-
-4.2
-
-Ils ont droit également aux autres indemnités fixées dans les dispositions
-applicables aux membres des commissions cantonales de tir.
-
-4.3
-
-Une indemnité journalière au plus est payée pour les travaux de secrétariat
-même si le cours dure plusieurs jours.
-
-5
-
-Commissaires en service militaire ou en service
-de la Confédération
-
-5.1
-
-Les commissaires qui sont en service militaire et reçoivent la solde n’ont pas
-droit aux indemnités mentionnées aux ch. 1 et 3 de l’appendice. Ils sont
-considérés comme détachés de leur unité, de leur corps de troupe ou de leur
-Grande Unité et reçoivent les indemnités conformément aux prescriptions de
-l’armée.
-
-5.2
-
-Les commissaires qui sont en service de la Confédération et qui prennent un
-congé payé pour l’exercice de leur fonction n’ont pas droit à une indemnité
-journalière.
-
-13
-
-512.313
-
-14
-
-Instruction
+[^1]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^2]: RS 512.31
+[^3]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^7]: RS 512.312
+[^8]: [RO 1991 1292, 1996 396. RO 2004 4881 art. 30]. Voir actuellement l’O du 15 nov. 2004 sur les installations de tir (RS 510.512).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6479).
+[^19]: Non publiée au RO.
+[^20]: RS 172.220.111.31
