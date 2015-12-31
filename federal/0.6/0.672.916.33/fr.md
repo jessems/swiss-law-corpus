@@ -4,8 +4,8 @@ sr: "0.672.916.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/17"
 title: "Accord du 13 avril 2012 entre la Confédération suisse et la République d'Autriche concernant la coopération en matière de fiscalité et de marchés financiers (avec annexe, acte final et procès-verbal)"
 lang: "fr"
-version: "2013-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20130205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20130205-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/17/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-17-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 13 avril 2012
 Approuvé par l’Assemblée fédérale le 15 juin 20122
 Entré en vigueur par échange de notes le 1er janvier 2013
 
-(Etat le 1er janvier 2013)
+(Etat le 1er janvier 2016)
 
 La Confédération suisse
 et
@@ -36,7 +36,9 @@ considérant l’étroite collaboration existant d’ores et déjà en matière 
 sont convenues des dispositions suivantes:
 
 Partie 1
+
 Dispositions générales
+
 Art. 1
 
 Objet et but
@@ -138,7 +140,8 @@ et les établissements stables de sociétés étrangères qui, à titre régulie
 paiement, dans le cadre de leur activité.
 Aux fins de la partie 3 du présent Accord, les personnes qui paient directement des dividendes ou des intérêts à leurs associés ou créditeurs ne sont pas
 considérées comme des agents payeurs, pour autant que la somme annuelle
-des dividendes et des intérêts payés ne dépasse pas 1 million de francs suisses;
+des dividendes et des intérêts payés ne dépasse pas 1 million de francs
+suisses;
 f)
 
 le terme «avoirs» désigne les avoirs déposés auprès d’agents payeurs suisses
@@ -202,9 +205,8 @@ ou d’un compte-joint est une personne concernée, les avoirs doivent lui être
 attribués. Cette règle ne s’applique pas si l’agent payeur suisse peut déterminer tous les bénéficiaires effectifs; dans ce cas, il convient de répartir les
 avoirs en fonction du nombre de cocontractants («par tête») et d’établir le
 décompte en conséquence, à moins que l’agent payeur suisse n’ait été informé, documents à l’appui, d’une autre clé de répartition; dès lors qu’au
-moins un des associés dans une société de personnes est une personne
-concernée, les dispositions du présent alinéa concernant la relation collective
-et le compte-joint s’appliquent par analogie;
+moins un des associés dans une société de personnes est une personne concernée, les dispositions du présent alinéa concernant la relation collective et
+le compte-joint s’appliquent par analogie;
 
 4
 
@@ -260,7 +262,8 @@ déclarent être résidentes d’un Etat autre que la République d’Autriche o
 sur la base d’un certificat de résidence fiscale délivré par l’autorité compétente de
 l’Etat dans lequel la personne physique déclare être résidente. A défaut de production de ce certificat, il est considéré que la résidence est située en République
 d’Autriche.
-2. Aux fins de la partie 2 du présent Accord, le lieu de domicile à la date de référence 2 est déterminant. Le lieu de domicile est déterminé selon les principes de l’al. 1.
+2. Aux fins de la partie 2 du présent Accord, le lieu de domicile à la date de référence 2 est déterminant. Le lieu de domicile est déterminé selon les principes de
+l’al. 1.
 
 6
 
@@ -283,8 +286,7 @@ Information de la personne concernée par l’agent payeur suisse
 les agents payeurs suisses informent les titulaires de comptes et de dépôts du contenu de l’accord ainsi que des droits et des obligations qui en découlent pour la personne concernée.
 2. Si une personne concernée ouvre une relation d’affaires auprès d’un agent payeur
 suisse entre la date d’entrée en vigueur du présent Accord et la date de référence 3,
-l’information selon l’al. 1 est fournie, assortie d’un renvoi à l’art. 6, lors de la
-conclusion du contrat.
+l’information selon l’al. 1 est fournie, assortie d’un renvoi à l’art. 6, lors de la conclusion du contrat.
 Art. 5
 
 Droits et obligations de la personne concernée
@@ -433,7 +435,8 @@ si C10 est supérieur à 1,2 * C8, Cd équivaut au plus élevé des montants sui
 – 1,2 * C8, ou
 – C8, plus la somme:
 (i) des entrées de capitaux entre la date de référence 2 et l’entrée en
-vigueur du présent Accord qui compensent les sorties entre les dates de référence 1 et 2; et
+vigueur du présent Accord qui compensent les sorties entre les
+dates de référence 1 et 2; et
 (ii) des plus-values réalisées entre la date de référence 2 et l’entrée en
 vigueur du présent Accord sur les avoirs en compte ou en dépôt à
 la date de référence 2; on entend par plus-values les revenus et
@@ -499,8 +502,7 @@ l’al. 2.
 concernée transmet à l’autorité compétente suisse les données suivantes:
 a)
 
-l’identité (nom et date de naissance) et lieu de domicile de la personne
-concernée;
+l’identité (nom et date de naissance) et lieu de domicile de la personne concernée;
 9
 
 0.672.916.33
@@ -544,9 +546,9 @@ Poursuite de délits fiscaux en cas de déclaration volontaire
 violation de l’obligation de dénoncer, de déclarer ou de dire la vérité a entraîné une
 réduction d’impôt, la déclaration volontaire est considérée, à partir du moment où
 l’autorisation écrite selon l’art. 9, al. 1, a été donnée, comme une dénonciation
-spontanée conforme au § 29, al. 1, 1re phrase, FinStrG en ce qui concerne les comptes ou les dépôts déclarés. Les conséquences juridiques sont réglées au § 29 FinStrG;
-les faits significatifs pour la constatation de la réduction doivent être déclarés par la
-personne concernée dans un délai raisonnable fixé par l’autorité compétente autrichienne.
+spontanée conforme au § 29, al. 1, 1re phrase, FinStrG en ce qui concerne les
+comptes ou les dépôts déclarés. Les conséquences juridiques sont réglées au § 29
+FinStrG; les faits significatifs pour la constatation de la réduction doivent être déclarés par la personne concernée dans un délai raisonnable fixé par l’autorité compétente autrichienne.
 2. Les suites juridiques mentionnées à l’al. 1 ne prennent pas effet:
 
 10
@@ -709,7 +711,16 @@ gains en capital.
 
 Sont également soumis à l’impôt les compensations ou avantages accordés en lieu et
 place des revenus mentionnés aux let. a à d.
-2. Le débiteur de l’impôt selon l’al. 1 est la personne concernée. Le taux d’imposition est de 25 %.
+2. Le débiteur de l’impôt selon l’al. 1 est la personne concernée. Le taux d’imposition est de:
+a)
+
+pour les revenus visés à l’al. 1, let. a, issus de placements et autres créances
+non titrisées auprès d’agents payeurs suisses: 25 %;
+
+b)
+
+pour tous les autres revenus visés à l’al. 1: 27,5 %.7
+
 3. Dès lors que les revenus mentionnés à l’al. 1 ont été soumis à l’impôt, l’impôt
 autrichien sur les revenus est considéré comme acquitté, avec effet libératoire, pour
 autant que la loi autrichienne concernant l’impôt sur les revenus (Einkommensteuergesetz) prévoie un tel effet pour ces revenus.
@@ -720,25 +731,29 @@ Modification des taux d’imposition
 1. L’autorité compétente autrichienne communique par écrit à l’autorité compétente
 suisse toute modification des taux d’imposition dans le droit autrichien qui concernent les revenus imposés selon la partie 3 du présent Accord.
 2. Les taux d’imposition modifiés dans le droit autrichien après la signature du
-présent Accord s’appliquent simultanément à l’imposition des revenus correspondants soumis au présent Accord, pour autant que l’autorité compétente suisse n’ait
-pas communiqué par écrit, dans un délai de 30 jours après réception de la communication de l’autorité compétente autrichienne, que la modification de taux ne sera pas
-exécutée dans le cadre de l’application du présent Accord. L’autorité compétente
-suisse publie sans délai toute modification des taux d’imposition et veille à ce que
-les agents payeurs suisses en soient informés.
+présent Accord s’appliquent simultanément à l’imposition des revenus correspon7
+
+Nouvelle teneur selon la mod. approuvée par le CF le 12 août 2015, en vigueur depuis le
+1er janv. 2016 (RO 2016 4291).
 
 13
 
 0.672.916.33
-Art. 19
 
 Double imposition
+
+dants soumis au présent Accord, pour autant que l’autorité compétente suisse n’ait
+pas communiqué par écrit, dans un délai de 30 jours après réception de la communication de l’autorité compétente autrichienne, que la modification de taux ne sera pas
+exécutée dans le cadre de l’application du présent Accord. L’autorité compétente
+suisse publie sans délai toute modification des taux d’imposition et veille à ce que
+les agents payeurs suisses en soient informés.
+Art. 19
 
 Relation avec d’autres impôts
 
 1. Le prélèvement de l’impôt anticipé suisse selon la LIA reste inchangé. L’agent
 payeur suisse peut demander, en son nom propre et pour le compte de la personne
-concernée, le remboursement intégral ou partiel de l’impôt, pour autant que la
-convention de double imposition entre la Suisse et la République d’Autriche prévoie
+concernée, le remboursement intégral ou partiel de l’impôt, pour autant que la convention de double imposition entre la Suisse et la République d’Autriche prévoie
 cette possibilité. L’impôt anticipé non récupérable (impôt résiduel) selon la convention de double imposition est imputé sur l’impôt selon l’art. 17, al. 1 et 2. Cette
 imputation ne doit toutefois pas dépasser le montant de l’impôt selon l’art. 17, al. 1
 et 2.
@@ -761,6 +776,9 @@ Déclaration volontaire
 payeur effectue une déclaration en lieu et place du prélèvement de l’impôt sur les
 revenus mentionnés à l’art. 17, al. 1.
 2. La déclaration comprend les informations suivantes:
+
+14
+
 a)
 
 l’identité (nom et date de naissance) et le lieu de domicile de la personne
@@ -784,26 +802,23 @@ e)
 
 l’année fiscale concernée;
 
-f)
+Coopération en matière de fiscalité et de marchés financiers.
+Ac. avec l’Autriche
 
-le montant total des revenus positifs et négatifs obtenus pour l’année concernée et calculés selon l’art. 22, ou le montant total des revenus selon l’art. 17,
-al. 1, let. a à d.
+f)
 
 Art. 21
 
+0.672.916.33
+
+le montant total des revenus positifs et négatifs obtenus pour l’année concernée et calculés selon l’art. 22, ou le montant total des revenus selon l’art. 17,
+al. 1, let. a à d.
 Imposition dans le cadre de la procédure de taxation en
 République d’Autriche
 
 L’impôt prélevé selon l’art. 17, al. 1 et 2, est considéré comme un impôt sur les
 revenus de capitaux selon le § 93 EStG prélevé en République d’Autriche.
-14
-
-Coopération en matière de fiscalité et de marchés financiers.
-Ac. avec l’Autriche
-
 Art. 22
-
-0.672.916.33
 
 Base de calcul
 
@@ -848,21 +863,19 @@ prix d’acquisition est calculé selon la méthode du coût moyen pondéré.
 En cas d’acquisition d’avoirs avant le 1er avril 2012, le prix d’acquisition est égal à la valeur de marché des avoirs au 1er avril 2012. Si les
 valeurs de marché ne sont pas disponibles, l’impôt est prélevé à hauteur
 de 30 % du produit de la cession,
-(ii) si, en cas d’acquisition d’avoirs après le 31 mars 2012, les données historiques permettant de calculer le prix d’acquisition ou la date d’acquisition ne sont pas disponibles, l’impôt est prélevé à hauteur de 30 % du
-produit de la cession,
-(iii) si la personne concernée transfère des avoirs sur un compte ou un dépôt
-d’un tiers, l’opération est considérée comme une cession.
-
-2. Les revenus négatifs au sens de l’art. 17, al. 1 sont compensés par des revenus
-positifs réalisés au cours de la même année civile auprès du même agent payeur
-suisse. A la demande de la personne concernée, l’agent payeur suisse fournit une
-
 15
 
 0.672.916.33
 
 Double imposition
 
+(ii) si, en cas d’acquisition d’avoirs après le 31 mars 2012, les données historiques permettant de calculer le prix d’acquisition ou la date d’acquisition ne sont pas disponibles, l’impôt est prélevé à hauteur de 30 % du
+produit de la cession,
+(iii) si la personne concernée transfère des avoirs sur un compte ou un dépôt
+d’un tiers, l’opération est considérée comme une cession.
+2. Les revenus négatifs au sens de l’art. 17, al. 1 sont compensés par des revenus
+positifs réalisés au cours de la même année civile auprès du même agent payeur
+suisse. A la demande de la personne concernée, l’agent payeur suisse fournit une
 attestation concernant le montant des pertes résiduelles à la fin d’une année civile,
 conformément au modèle prédéfini.
 Art. 23
@@ -878,9 +891,8 @@ a)
 (i)
 
 les intérêts versés ou crédités sur un compte qui se rapportent à des
-créances de toute nature, y compris les intérêts payés sur des dépôts fiduciaires par des agents payeurs suisses au profit de la personne
-concernée, assorties ou non de garanties hypothécaires ou d’une clause
-de participation aux bénéfices du débiteur (intérêts résultant de droits de
+créances de toute nature, y compris les intérêts payés sur des dépôts fiduciaires par des agents payeurs suisses au profit de la personne concernée, assorties ou non de garanties hypothécaires ou d’une clause de
+participation aux bénéfices du débiteur (intérêts résultant de droits de
 jouissance). Cela inclut notamment les revenus des fonds publics et des
 obligations d’emprunts, y compris les primes et lots attachés à ceux-ci,
 mais exclut les intérêts de prêts entre personnes physiques n’agissant
@@ -910,19 +922,21 @@ d)
 
 les revenus réalisés lors de la cession, du remboursement ou du rachat de
 parts dans les entités suivantes:
-(i) des organismes de placement collectif domiciliés dans un Etat membre
-de l’Union européenne,
-(ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
-(iii) des organismes de placement collectif établis en dehors du territoire de
-l’Union européenne et de la Suisse,
-(iv) des fonds de placement suisses.
 
 Coopération en matière de fiscalité et de marchés financiers.
 Ac. avec l’Autriche
 
 0.672.916.33
 
+(i)
+
+des organismes de placement collectif domiciliés dans un Etat membre
+de l’Union européenne,
+(ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
+(iii) des organismes de placement collectif établis en dehors du territoire de
+l’Union européenne et de la Suisse,
+(iv) des fonds de placement suisses.
 2. Lorsqu’un agent payeur suisse ne dispose d’aucun élément concernant la part des
 revenus provenant de paiements d’intérêts, le montant global des revenus est considéré comme des revenus d’intérêts dans les cas déterminés à l’al. 1, let. c et d.
 Art. 24
@@ -961,7 +975,12 @@ ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui 
 l’Union européenne et de la Suisse,
 (iv) des fonds de placement suisses.
 
+17
+
+0.672.916.33
 Art. 25
+
+Double imposition
 
 Définition des autres revenus
 
@@ -971,12 +990,6 @@ a)
 les paiements assimilés à des intérêts au sens de l’art. 23, al. 1, let. a, et à des
 dividendes au sens de l’art. 24, let. a, encaissés en relation avec des instruments financiers dérivés, des prêts de valeurs mobilières, des opérations Repo, des swaps et des transactions similaires, ainsi que les autres frais et
 commissions encaissés lors de ces transactions;
-
-17
-
-0.672.916.33
-
-Double imposition
 
 b)
 
@@ -1022,19 +1035,21 @@ b)
 
 les gains en capital directs ou réalisés par l’intermédiaire d’une entité visée à
 l’art. 4, al. 2, de la directive, distribués ou thésaurisés par:
-(i) des organismes de placement collectif domiciliés dans un Etat membre
-de l’Union européenne,
-(ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
-ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
-(iii) des organismes de placement collectif établis en dehors du territoire de
-l’Union européenne et de la Suisse,
-(iv) des fonds de placement suisses,
 
 Coopération en matière de fiscalité et de marchés financiers.
 Ac. avec l’Autriche
 
 0.672.916.33
 
+(i)
+
+des organismes de placement collectif domiciliés dans un Etat membre
+de l’Union européenne,
+(ii) des entités domiciliées dans un Etat membre de l’Union européenne qui
+ont recours à l’option prévue à l’art. 4, al. 3, de la directive, et qui en informent l’agent payeur suisse,
+(iii) des organismes de placement collectif établis en dehors du territoire de
+l’Union européenne et de la Suisse,
+(iv) des fonds de placement suisses,
 les gains en capital thésaurisés ne sont soumis à l’impôt qu’à hauteur de
 60 %;
 c)
@@ -1070,7 +1085,12 @@ au plus tard dans les trois mois qui suivent la fin de l’année fiscale de la 
 Celle-ci transmet automatiquement les données à l’autorité compétente autrichienne
 une fois par an, au plus tard dans les six mois qui suivent la fin de l’année fiscale de
 la Suisse.
+19
+
+0.672.916.33
 Art. 28
+
+Double imposition
 
 Attestation de l’agent payeur suisse
 
@@ -1079,20 +1099,14 @@ Attestation de l’agent payeur suisse
 Cette attestation doit être établie selon le modèle prédéfini.
 2. La République d’Autriche accepte les attestations délivrées par les agents payeurs
 suisses selon l’al. 1 comme attestations à des fins fiscales.
-19
-
-0.672.916.33
 Art. 29
-
-Double imposition
 
 Transfert d’avoirs et changement de résidence
 
 1 Si la personne concernée transfère des avoirs placés auprès d’un agent payeur
 suisse sur un compte ou un dépôt d’un autre agent payeur suisse, l’agent payeur qui
-transfère les avoirs doit communiquer à celui qui les reçoit toutes les données
-concernant ces avoirs qui sont déterminantes pour la définition de la base de calcul.
-Il en va de même en cas de transfert d’avoirs effectué depuis ou sur un compte ou un
+transfère les avoirs doit communiquer à celui qui les reçoit toutes les données concernant ces avoirs qui sont déterminantes pour la définition de la base de calcul. Il en
+va de même en cas de transfert d’avoirs effectué depuis ou sur un compte ou un
 dépôt d’un agent payeur autrichien.
 2. Si la personne concernée transfère des avoirs placés auprès d’un agent payeur
 suisse sur un compte ou un dépôt d’un agent payeur étranger ou si elle communique
@@ -1121,15 +1135,6 @@ cas d’espèce concret.
 Accord, des déclarations ou des renseignements inexacts au détriment du droit
 d’imposition de la République d’Autriche, l’autorité compétente autrichienne le
 communique à l’autorité compétente suisse.
-
-Partie 4
-Dispositions finales
-Art. 31
-
-Mesures de réciprocité de la part de la République d’Autriche
-
-En vue de garantir l’imposition des revenus de capitaux réalisés par des personnes
-résidant en Suisse auprès d’agents payeurs établis en République d’Autriche, la
 20
 
 Coopération en matière de fiscalité et de marchés financiers.
@@ -1137,6 +1142,16 @@ Ac. avec l’Autriche
 
 0.672.916.33
 
+Partie 4
+
+Dispositions finales
+
+Art. 31
+
+Mesures de réciprocité de la part de la République d’Autriche
+
+En vue de garantir l’imposition des revenus de capitaux réalisés par des personnes
+résidant en Suisse auprès d’agents payeurs établis en République d’Autriche, la
 Suisse peut demander à la République d’Autriche d’introduire des mesures correspondantes dans le cadre de la réciprocité fondamentale du présent Accord. Ces
 mesures doivent être similaires à celles qui sont adoptées par la République
 d’Autriche à l’égard d’autres Etats. Les modalités de mise en œuvre feront l’objet
@@ -1172,17 +1187,18 @@ suisses. Ces contrôles ont pour objet de vérifier si les agents payeurs suisse
 2. Elle effectue des contrôles en relation avec la partie 2 du présent Accord dans un
 délai de trois ans après l’entrée en vigueur du présent Accord. Les contrôles sont
 effectués auprès d’un échantillon représentatif des agents payeurs suisses.
-3. Les contrôles en relation avec la partie 3 du présent Accord sont effectués régulièrement.
-4. L’autorité compétente suisse informe l’autorité compétente autrichienne, au
-moyen d’un rapport récapitulatif, des résultats et des principales constatations découlant des contrôles effectués l’année précédente conformément au présent article.
-Le rapport peut être publié.
 
 21
 
 0.672.916.33
-Art. 35
 
 Double imposition
+
+3. Les contrôles en relation avec la partie 3 du présent Accord sont effectués régulièrement.
+4. L’autorité compétente suisse informe l’autorité compétente autrichienne, au
+moyen d’un rapport récapitulatif, des résultats et des principales constatations découlant des contrôles effectués l’année précédente conformément au présent article.
+Le rapport peut être publié.
+Art. 35
 
 Consultation
 
@@ -1201,8 +1217,7 @@ Art. 36
 Commission mixte
 
 1. Lors de l’entrée en vigueur du présent Accord, les Etats contractants mettent en
-place une commission mixte paritaire, formée de représentants des deux Etats
-contractants.
+place une commission mixte paritaire, formée de représentants des deux Etats contractants.
 2. La commission mixte fixe la forme et le contenu des attestations prévues par le
 présent Accord.
 3. En sus des tâches qui lui sont attribuées dans d’autres dispositions du présent
@@ -1232,6 +1247,13 @@ Art. 38
 Annexe
 
 L’annexe I fait partie intégrante du présent Accord.
+22
+
+0.672.916.33
+
+Coopération en matière de fiscalité et de marchés financiers.
+Ac. avec l’Autriche
+
 Art. 39
 
 Entrée en vigueur
@@ -1240,14 +1262,6 @@ Entrée en vigueur
 l’accomplissement des procédures nécessaires selon leur droit interne pour l’entrée
 en vigueur du présent Accord. L’accord entre en vigueur le 1er janvier de l’année
 civile suivant la date de réception de la dernière notification.
-
-22
-
-0.672.916.33
-
-Coopération en matière de fiscalité et de marchés financiers.
-Ac. avec l’Autriche
-
 2. En relation avec la partie 3 du présent Accord, seuls les paiements effectués après
 la date d’entrée en vigueur du présent Accord sont pris en compte.
 Art. 40
@@ -1298,8 +1312,8 @@ Annexe I
 
 Calcul du montant du paiement unique
  2 
-n
 2  C 9 '  C 10 '    
+n
  1  n
  C   C    
 Cd 
@@ -1313,14 +1327,14 @@ P  max   3  d
 10
 2
 
-
  
+
 
 
 
 t min  C d
-
 
+
 
 Où
 C9’ = Cd + Cd · r
@@ -1405,51 +1419,76 @@ tous les montants indiqués dans cette annexe sont en euros.
 Coopération en matière de fiscalité et de marchés financiers.
 Ac. avec l’Autriche
 
-0.672.916.33
-
 P
-P’
-t
-cf
-cf’
-Cd
-n
 
 Paiement unique
-Paiement unique augmenté
-Taux d’imposition (30 %)
-Charge fiscale
-Charge fiscale augmentée
-Capital déterminant
-Nombre d’années de la relation bancaire avant le 31.12.2010,
-0≤n≤8
-C
-Montant du capital à la fin de l’année d’ouverture de la relation
-bancaire. Pour les relations bancaires ouvertes avant le 01.01.2003,
-le montant du capital au 31.12.2002 est déterminant.
-i
-Année i, 1 ≤ i ≤ 10, l’année 1 débutant le 01.01.2003
-Ci
-Montant du capital à la fin de l’année i
-C8
-Montant du capital à la fin de la 8e année (31.12.2010)
-C10
-Montant du capital à la fin de la 10e année (31.12.2012)
-C9’, C10’
-Capital fictif à la fin de la 9e année (31.12.2011), ou de la 10e année
-(31.12.2012)
-r
-Rendement (3 % par an)
-tmin
-Taux d’imposition minimum (15 %)
-Reversements Entrées de capitaux des années 9 et 10 qui compensent les sorties
-des années 1 à 8
 
-25
+P’
+
+Paiement unique augmenté
 
 0.672.916.33
 
-Double imposition
+t
+
+Taux d’imposition (30 %)
+
+cf
+
+Charge fiscale
+
+cf’
+
+Charge fiscale augmentée
+
+Cd
+
+Capital déterminant
+
+n
+
+Nombre d’années de la relation bancaire avant le 31.12.2010,
+0≤n≤8
+
+C
+
+Montant du capital à la fin de l’année d’ouverture de la relation
+bancaire. Pour les relations bancaires ouvertes avant le
+01.01.2003, le montant du capital au 31.12.2002 est déterminant.
+
+i
+
+Année i, 1 ≤ i ≤ 10, l’année 1 débutant le 01.01.2003
+
+Ci
+
+Montant du capital à la fin de l’année i
+
+C8
+
+Montant du capital à la fin de la 8e année (31.12.2010)
+
+C10
+
+Montant du capital à la fin de la 10e année (31.12.2012)
+
+C9’, C10’
+
+Capital fictif à la fin de la 9e année (31.12.2011), ou de la
+10e année (31.12.2012)
+
+r
+
+Rendement (3 % par an)
+
+tmin
+
+Taux d’imposition minimum (15 %)
+
+Reversements
+
+Entrées de capitaux des années 9 et 10 qui compensent les sorties
+des années 1 à 8
 
 Acte final
 
@@ -1470,6 +1509,11 @@ la partie 3 du présent Accord
 
 Déclaration commune des Etats contractants relative à la prise de mesures
 réciproques par la République d’Autriche
+25
+
+0.672.916.33
+
+Double imposition
 
 4.
 
@@ -1523,8 +1567,7 @@ tableau de concordance visant à soutenir la mise en œuvre du présent Accord. 
 outre, ils déclarent que les agents payeurs suisses qui rencontreraient des difficultés
 considérables lors de l’application du tableau de concordance austro-suisse au cours
 de la première année suivant l’entrée en vigueur du présent Accord, pourront recourir à bon droit, jusqu’au 31 décembre 2013, au tableau de concordance germanosuisse en lieu et place du tableau de concordance austro-suisse (cf. annexe II de
-l’accord entre la Confédération suisse et la République fédérale d’Allemagne
-concernant la coopération en matière de fiscalité et de marchés financiers du
+l’accord entre la Confédération suisse et la République fédérale d’Allemagne concernant la coopération en matière de fiscalité et de marchés financiers du
 21 septembre 2011). Il en va de même pour la détermination de la base de calcul
 applicable aux gains en capital, notamment pour la prise en compte des frais accessoires d’acquisition selon l’art. 22, al. 1, et des dépenses ayant un rapport matériel
 direct avec la cession, ainsi que pour l’imposition de gains en capital thésaurisés
@@ -1545,15 +1588,14 @@ en matière de fiscalité des revenus de l’épargne envers des Etats tiers.
 
 Double imposition
 
-Déclaration commune des Etats contractants relative à l’effet de
-la déclaration volontaire selon l’art. 10 du présent Accord
+Déclaration commune des Etats contractants relative à l’effet de la
+déclaration volontaire selon l’art. 10 du présent Accord
 Les Etats contractants déclarent que:
 1.
 
 l’effet de la déclaration volontaire, qui correspond à une dénonciation spontanée, convenu à l’art. 10 de l’accord entre la Confédération suisse et la République d’Autriche concernant la coopération en matière de fiscalité et de
-marchés financiers, répond aux conditions énoncées au § 29, al. 2,
-FinStrG si les faits significatifs pour le calcul de la réduction d’impôt ont été
-intégralement déclarés; et
+marchés financiers, répond aux conditions énoncées au § 29, al. 2, FinStrG
+si les faits significatifs pour le calcul de la réduction d’impôt ont été intégralement déclarés; et
 
 2.
 
@@ -1561,8 +1603,8 @@ que le délai fixé par le § 29, al. 2, FinStrG pour l’acquittement des monta
 dus ne commence à courir qu’à partir du moment où l’autorité compétente
 autrichienne communique cette dette.
 
-Déclaration de la Confédération suisse relative à la mise en œuvre de
-la partie 2 du présent Accord
+Déclaration de la Confédération suisse relative à la mise en œuvre de la
+partie 2 du présent Accord
 A l’occasion de la signature de l’accord entre la Confédération suisse et la République d’Autriche concernant la coopération en matière de fiscalité et de marchés
 financiers, le gouvernement de la Confédération suisse déclare qu’il s’attend à ce
 que la plus grande partie des paiements uniques soient versés à la République
@@ -1631,17 +1673,17 @@ marchés financiers, FMA) sera simplifiée et limitée dans le temps. La commerc
 
 L’ouverture d’un compte auprès d’une banque suisse par des clients autrichiens sera facilitée de la manière suivante:
 1.1 les banques suisses peuvent ouvrir un compte pour un client autrichien
-sans que la présence physique de ce dernier en Suisse ne soit nécessaire, ceci aussi bien si le client agit spontanément sans avoir été
-contacté par la banque suisse que si la banque a pris l’initiative dans le
+sans que la présence physique de ce dernier en Suisse ne soit nécessaire, ceci aussi bien si le client agit spontanément sans avoir été contacté par la banque suisse que si la banque a pris l’initiative dans le
 cadre défini au ch. 2;
-1.2 pour qu’une banque suisse puisse ouvrir le compte d’un client autrichien qui lui a été proposé par un intermédiaire autrichien rémunéré, elle n’aura plus besoin d’acquérir une concession autrichienne (autorisation/licence) délivrée par la FMA.
+1.2 pour qu’une banque suisse puisse ouvrir le compte d’un client autrichien qui lui a été proposé par un intermédiaire autrichien rémunéré,
+elle n’aura plus besoin d’acquérir une concession autrichienne (autorisation/licence) délivrée par la FMA.
 
 2.
 
 La fourniture de prestations de service transfrontières en Autriche par des
 banques suisses est rendue possible. Celles-ci peuvent aussi offrir à des
-clients autrichiens dans leur pays des informations et des prestations de
-conseil. Le conseil est autorisé dans la mesure où il n’exige pas la concession spéciale également requise pour les banques autrichiennes.
+clients autrichiens dans leur pays des informations et des prestations de conseil. Le conseil est autorisé dans la mesure où il n’exige pas la concession
+spéciale également requise pour les banques autrichiennes.
 
 3.
 
@@ -1649,9 +1691,14 @@ La procédure d’octroi de concession par la FMA (autorisation/licence) aux
 banques suisses en Autriche sera simplifiée et limitée dans le temps de la
 manière suivante:
 a) pour fournir leurs prestations en Autriche, les banques suisses recevront
-une concession qui s’étend à l’ensemble de leur offre (licence de banque universelle);
+une concession qui s’étend à l’ensemble de leur offre (licence de
+banque universelle);
 b) un délai de trois mois à compter du dépôt de la demande et de la réception du dossier complet est imparti à la FMA pour statuer sur l’octroi de
 la concession. La FMA devra justifier séparément tout retard.
+
+4.
+
+Il est reconnu que les bases légales des fonds en valeurs mobilières autrichiens et suisses sont conformes au cadre juridique européen (conformité
 
 30
 
@@ -1660,12 +1707,8 @@ Ac. avec l’Autriche
 
 0.672.916.33
 
-4.
-
-Il est reconnu que les bases légales des fonds en valeurs mobilières autrichiens et suisses sont conformes au cadre juridique européen (conformité
 OPCVM). La commercialisation des placements de capitaux autrichiens en
 Suisse et de tels placements suisses en Autriche est ainsi autorisée.
-
 5.
 
 Les autorités de surveillance régleront dans une convention les questions
