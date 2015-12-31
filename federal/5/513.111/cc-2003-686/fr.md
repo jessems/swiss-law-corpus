@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordonnance du DDPS du 28 novembre 2003 sur l'organisation de l'armée (OOA-DDPS)"
 short: "OOA-DDPS"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.111
 
 (OOA-DDPS)
-du 28 novembre 2003 (Etat le 1er janvier 2014)
+du 28 novembre 2003 (Etat le 1er janvier 2016)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -25,6 +25,7 @@ sur l’organisation de l’armée (OOrgA)1,
 vu les art. 2, al. 2 et 3, 4, al. 4, et 7 de l’ordonnance du 26 novembre 2003
 sur l’organisation de l’armée (OOA)2,
 arrête:
+
 Art. 1
 
 Articulation des corps de troupes et des formations
@@ -59,11 +60,7 @@ f.
 
 la région d’où, dans la mesure du possible, doivent provenir les militaires.
 
-Art. 2
-
-Tableaux d’effectif réglementaire
-
-Les tableaux d’effectif réglementaire sont fixés dans l’appendice 2.
+Art. 24
 Art. 3
 
 Subordinations particulières
@@ -79,6 +76,9 @@ RS 513.11
 3
 Abrogée par le ch. I de l’O du DDPS du 1er déc. 2008, avec effet au 1er janv. 2009
 (RO 2008 6451).
+4
+Abrogé par le ch. I de l’O du DDPS du 5 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 4915).
 
 1
 
@@ -90,7 +90,7 @@ Organisation de l’armée
 Exécution
 
 1 Le chef de l’armée est chargé de l’exécution de la présente ordonnance.
-2 Il fixe la signature des corps de troupe et des formations.4
+2 Il fixe la signature des corps de troupe et des formations.5
 
 Art. 5
 
@@ -99,12 +99,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du DDPS du 19 décembre 1994 sur l’organisation de l’armée5;
+l’ordonnance du DDPS du 19 décembre 1994 sur l’organisation de l’armée6;
 
 b.
 
 l’ordonnance du DDPS du 9 décembre 1994 concernant l’état-major de
-l’armée6.
+l’armée7.
 
 Art. 6
 
@@ -112,9 +112,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-4
 5
 6
+7
 
 2
 
@@ -127,20 +127,21 @@ Non publiée au RO.
 Organisation de l’armée. O du DDPS
 
 513.111
-Appendices 1 et 27
+Appendice 18
 (art. 1 et 2)
-Appendice 38
+Appendice 29
+Appendice 310
 (art. 3)
 
-7
-
 8
+9
+10
 
-Ces appendices et leurs mod. ne sont publiés ni au RO ni au RS (voir RO 2004 5385,
-2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197, 2012 6987,
-2013 4467).
-Cet appendice et leurs mod. ne sont publiés ni au RO ni au RS (voir RO 2004 5385,
-2011 6197).
+Cet app. n’est pas publié au RO (RO 2004 5385, 2005 5445, 2007 81 5255, 2008 6451,
+2009 6501, 2010 6103, 2011 6197, 2012 6987, 2013 4467).
+Abrogé par le ch. II de l’O du DDPS du 5 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 4915).
+Cet app. n’est pas publié au RO (RO 2004 5385, 2011 6197).
 
 3
 
