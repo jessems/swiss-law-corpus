@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.52"
 title: "Interkantonale Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/114892/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/114897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Interkantonale Vereinbarung
 für Soziale Einrichtungen
 (IVSE)
-Vom 13. Dezember 2002 (Stand 1. Januar 2008)
+Vom 13. Dezember 2002 (Stand 1. Januar 2016)
 
 In Anbetracht dessen,
 – dass soziale Einrichtungen Kindern, Jugendlichen und Erwachsenen mit
@@ -133,8 +133,7 @@ oder die Schülerin aufhält.
 Art. 6
 Vollzug
 1
-Die SODK ist solange federführende Konferenz bis die Organe geschaffen
-sind.
+Die SODK ist solange federführende Konferenz, bis die Organe geschaffen sind. *
 2
 Die VK gewährleistet den Vollzug der IVSE.
 3
@@ -348,7 +347,7 @@ Methode
 Die Leistungsabgeltung kann sowohl durch Methode D (Defizitdeckung)
 als auch Methode P (Pauschalen) erfolgen.
 2
-Besteht zwischen dem Trägerkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung.
+Besteht zwischen dem Standortkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung. *
 3
 Die Vereinbarungskantone streben den Übergang von der Methode D zur
 Methode P an. Der Vorstand VK fördert diesen Prozess im Rahmen von
@@ -452,8 +451,8 @@ und meldet diese Angaben dem Zentralsekretariat der SODK. *
 861.52
 2
 
-Fallen nicht alle Abteilungen einer Einrichtung unter die IVSE, so bezeichnet der Standortkanton ausdrücklich jene Abteilungen, auf welche die
-IVSE Anwendung finden soll. *
+Fallen nicht alle Abteilungen einer Einrichtung unter die IVSE, so bezeichnet der Standortkanton ausdrücklich jene Abteilungen, auf welche die IVSE
+Anwendung finden soll. *
 Art. 32
 Liste
 1
@@ -466,7 +465,8 @@ Die Verbindungsstellen melden alle Mutationen umgehend dem Zentralsekretariat de
 4.2. Qualität und Wirtschaftlichkeit
 Art. 33
 1
-Die Standortkantone gewährleisten in den dieser Vereinbarung unterstellten Einrichtungen einen therapeutisch, pädagogisch und wirtschaftlich einwandfreien Betrieb. *
+Die Standortkantone gewährleisten in den dieser Vereinbarung unterstellten Einrichtungen einen therapeutisch, pädagogisch und wirtschaftlich
+einwandfreien Betrieb. *
 2
 Der Vorstand VK erlässt Rahmenrichtlinien zu den Qualitätsanforderungen.
 
@@ -591,8 +591,11 @@ Die Vereinbarungskantone reichen innerhalb von sechs Monaten nach dem
 Beitritt ihre gemäss Artikel 2 und 23 angepasste und bereinigte Liste der
 Einrichtungen dem Sekretariat der SODK ein.
 
-Der vorliegende Text wurde von der Plenarversammlung SODK in Basel
-am 20. September 2002 genehmigt.
+Der vorliegende Text wurde von der Vereinbarungskonferenz am 14. September 2007 in Lausanne genehmigt und dem Bund, der Schweizerischen
+Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
+(GDK), der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und
+-direktoren (KKJPD), der Konferenz der kantonalen Erziehungsdirektorinnen und - direktoren (EDK) sowie der Konferenz der Kantonsregierungen
+(KdK) zur Kenntnis gebracht.
 
 15
 
@@ -795,22 +798,32 @@ GS 29, 1053
 Beschluss
 14.09.2007
 14.09.2007
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
 
 Element
 Art. 40 Abs. 3
 Art. 42 Abs. 2
+Art. 6 Abs. 1
+Art. 23 Abs. 2
 
 Änderung
 eingefügt
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 1053
 GS 29, 1053
+GS 2015/067
+GS 2015/067
 
 17
 
@@ -832,10 +845,12 @@ Art. 3
 Art. 4 Abs. 1, d)
 Art. 4 Abs. 1, e)
 Art. 5
+Art. 6 Abs. 1
 Art. 17 Abs. 3
 Art. 19 Abs. 1
 Art. 19 Abs. 2
 Art. 20 Abs. 1
+Art. 23 Abs. 2
 Art. 24 Abs. 1bis
 Art. 24 Abs. 1ter
 Art. 24 Abs. 1quater
@@ -852,8 +867,6 @@ Art. 33 Abs. 1
 Art. 34 Abs. 1
 Titel 5.
 Art. 35
-Art. 35bis
-Art. 35ter
 
 18
 
@@ -872,12 +885,12 @@ Beschluss
 14.09.2007
 14.09.2007
 14.09.2007
+15.12.2015
 14.09.2007
 14.09.2007
 14.09.2007
 14.09.2007
-14.09.2007
-14.09.2007
+15.12.2015
 14.09.2007
 14.09.2007
 14.09.2007
@@ -910,12 +923,12 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2008
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -948,7 +961,9 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -968,8 +983,6 @@ geändert
 geändert
 geändert
 totalrevidiert
-eingefügt
-eingefügt
 
 GS Fundstelle
 GS 28, 909
@@ -986,12 +999,12 @@ GS 29, 1053
 GS 29, 1053
 GS 29, 1053
 GS 29, 1053
+GS 2015/067
 GS 29, 1053
 GS 29, 1053
 GS 29, 1053
 GS 29, 1053
-GS 29, 1053
-GS 29, 1053
+GS 2015/067
 GS 29, 1053
 GS 29, 1053
 GS 29, 1053
@@ -1011,22 +1024,32 @@ GS 29, 1053
 
 861.52
 Element
+Art. 35bis
+Art. 35ter
 Art. 40 Abs. 3
 Art. 42 Abs. 2
 
 Beschluss
 14.09.2007
 14.09.2007
+14.09.2007
+14.09.2007
 
 Inkrafttreten
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2008
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
+GS 29, 1053
+GS 29, 1053
 GS 29, 1053
 GS 29, 1053
 
