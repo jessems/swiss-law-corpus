@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "it"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/49587/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49592/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Legge sui comuni del Cantone dei Grigioni
-del 28 aprile 1974 (stato 1 febbraio 2015)
+del 28 aprile 1974 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 28 aprile 19741)
 
@@ -20,7 +20,8 @@ accettata dal Popolo il 28 aprile 19741)
 Art. 1 *
 I. Campo di applicazione e settore contemplato
 1
-Alla presente legge sottostanno i comuni politici, i comuni patriziali e le corporazioni regionali e comunali.
+Alla presente legge sottostanno i comuni politici, i comuni patriziali, le regioni e le
+corporazioni di comuni. *
 2
 Essa disciplina in sostanza i principi dell'organizzazione, dell'ordinamento finanziario, della collaborazione intercomunale, dell'aggregazione di comuni e della vigi lanza cantonale.
 Art. 2 *
@@ -124,12 +125,11 @@ Art. 9
 a) Comuni senza parlamento comunale *
 1
 Nei comuni senza parlamento comunale non possono essere sottratte all'assemblea
-comunale o alla votazione per urna le seguenti competenze:
+comunale o alla votazione per urna le seguenti competenze: *
 a) * l'elezione del municipio (della sovrastanza) e della commissione della gestione;
 b)
 l'accettazione e la modifica dello statuto e delle leggi comunali, fatta eccezione delle relative disposizioni di esecuzione;
-c)
-l'approvazione del preventivo e del conto d'esercizio, nonché la determinazione del tasso delle imposte;
+c) * l'approvazione del preventivo e del conto d'esercizio, nonché la determinazione del tasso delle imposte;
 d)
 l'accensione di nuovi prestiti obbligazionari e la prestazione di fideiussioni;
 e) * l'acquisizione, l'alienazione e la costituzione in pegno di proprietà fondiarie,
@@ -137,14 +137,13 @@ così come la concessione e il riscatto di servitù e di oneri fondiari; per dis
 misure nel quadro della politica fondiaria e delle aree edificabili dei comuni
 può essere dichiarato(a) competente il municipio (la sovrastanza);
 f) * il rilascio e la modifica sostanziale di concessioni di sfruttamento idrico, la costituzione di altri speciali diritti di congodimento e l'esercizio del diritto di riversione ai sensi della legislazione sul diritto delle acque; 1)
-g)
-l'autorizzazione di spese e stanziamenti che non sono previsti dal preventivo e
+g) * l'autorizzazione di spese e stanziamenti che non sono previsti dal preventivo e
 che sorpassano le competenze finanziarie di altri organi;
 h)
 la concessione di mutui, se questi sorpassano le competenze finanziarie del
 municipio (della sovrastanza) e non rientrano nella sfera dell'impiego prestabilito di fondi finanziari da parte della competente autorità;
-i) * la decisione sulla creazione di una corporazione comunale o regionale o sulla
-relativa adesione;
+i) * la decisione sulla creazione di una corporazione di comuni o sulla relativa
+adesione;
 k) * la decisione relativa all'aggregazione con altri comuni.
 
 1)
@@ -168,12 +167,12 @@ l'autorizzazione di spese che superano un importo da stabilire nella legislazion
 d) * il rilascio e la modifica sostanziale di concessioni di sfruttamento idrico, la costituzione di altri speciali diritti di congodimento con una durata di oltre 30
 anni, nonché l'esercizio del diritto di riversione nel quadro della legislazione
 sul diritto delle acque;1)
-e) * la decisione sulla creazione di una corporazione comunale o regionale o sulla
-relativa adesione;
+e) * la decisione sulla creazione di una corporazione di comuni o sulla relativa
+adesione;
 f) * la decisione relativa all'aggregazione con altri comuni.
 2
 Leggi comunali, preventivo, tasso d'imposta e rendiconto annuale, nonché gli affari
-secondo l'articolo 9 lettera e vanno sottoposti a referendum facoltativo o obbligatorio.
+secondo l'articolo 9 lettera e vanno sottoposti a referendum facoltativo o obbligatorio. *
 Art. 11
 3. Diritti politici
 1
@@ -349,7 +348,7 @@ Il bilancio deve essere collocato su basi solide mediante riserve secondo il pia
 ammortamento. *
 Art. 30
 
-IV. Patrimonio di con godimento
+IV. Patrimonio di congodimento
 1. Scopo e diritto di congodimento
 1
 Il patrimonio di congodimento del comune è destinato, a seconda delle condizioni
@@ -500,9 +499,8 @@ I comuni sono obbligati a tenere una contabilità per tutta la loro gestione fin
 2
 La contabilità viene gestita secondo le norme riconosciute per le gestioni finanziarie pubbliche. Per i comuni politici valgono le prescrizioni della legge cantonale sulla gestione finanziaria, in assenza di disposizioni cantonali divergenti. *
 3
-Per le organizzazioni regionali e le corporazione di comuni, nonché per i comuni
-patriziali le prescrizioni della legge cantonale sulla gestione finanziaria valgono per
-analogia, per quanto non vi siano disposizioni speciali. *
+Per le regioni e le corporazioni di comuni, nonché per i comuni patriziali le prescrizioni della legge cantonale sulla gestione finanziaria fanno stato per analogia, per
+quanto non vi siano disposizioni speciali. *
 4
 Entro un anno dalla chiusura dell'esercizio il rendiconto comunale, approvato
 dall'assemblea comunale o dal parlamento comunale, deve essere trasmesso al Dipartimento unitamente al rapporto della commissione della gestione. *
@@ -512,7 +510,7 @@ Art. 50 *
 I. Principio, forme e diritto applicabile *
 1
 Per il disbrigo di determinati compiti i comuni possono unirsi come segue:
-a) * come corporazione regionale;
+a) * …
 b) * come corporazione di comuni;
 c)
 come unione di comuni senza personalità giuridica;
@@ -521,9 +519,10 @@ come istituto comune;
 e)
 come unione di comuni di diritto privato.
 2
-I comuni possono delegare determinati compiti al circolo.
+I comuni possono delegare determinati compiti alla regione. *
 3
-I compiti di importanza regionale devono essere svolti da una corporazione regionale. *
+…*
+
 10
 
 175.050
@@ -531,22 +530,21 @@ I compiti di importanza regionale devono essere svolti da una corporazione regio
 
 …*
 Le norme della presente legge sono applicabili per analogia alle forme delle unioni
-di comuni.
+di comuni, per quanto non vi siano disposizioni speciali. *
 5
 
 Art. 51 *
 
-II. Unioni di comuni con personalità giuridica
-1. Disposizioni comuni
-a) Nozione e costituzione
+II. Corporazioni di comuni
+1. Nozione e costituzione *
 1
-Le corporazioni regionali e comunali sono enti di diritto pubblico.
+Le corporazioni di comuni sono enti di diritto pubblico. *
 2
 Esse acquistano personalità giuridica dopo l'accettazione dello statuto da parte dei
 comuni associati con l'approvazione del Governo, alla quale è soggetta anche ogni
 modifica successiva. La decisione del Governo è definitiva. *
 Art. 52 *
-b) Statuto
+2. Statuto *
 1
 Lo statuto contiene disposizioni su:
 a)
@@ -573,27 +571,22 @@ per la data dell'aggregazione, nonché l'impiego del patrimonio e l'estinzione
 dei debiti;
 k)
 il diritto di iniziativa dei comuni e degli aventi diritto di voto;
-l)
-il referendum dei comuni e degli aventi diritto di voto contro decisioni
-dell'assemblea regionale o dei delegati, in particolare quelle che sorpassano le
-sue competenze finanziarie.
+l) * il referendum dei comuni e degli aventi diritto di voto contro decisioni
+dell'assemblea dei delegati, in particolare quelle che sorpassano le sue competenze finanziarie.
 2
 Lo statuto può inoltre contenere ulteriori prescrizioni per l'adempimento degli scopi della corporazione.
 Art. 53 *
-c) Competenze non trasferibili degli aventi diritto di voto
+3. Competenze non trasferibili degli aventi diritto di voto *
 1
 Le seguenti competenze non possono essere sottratte alla totalità degli aventi diritto
-di voto:
+di voto: *
 a)
 l'emanazione dello statuto che necessita dell'approvazione di tutti i comuni;
+
 11
 
 175.050
-b)
-
-la modifica dello statuto per la quale, in riferimento allo scopo della corporazione ed ai compiti della stessa, è necessaria per la corporazione comunale
-l'approvazione di tutti i comuni, per la corporazione regionale l'approvazione
-della maggioranza dei votanti e la maggioranza dei comuni associati;
+b) * la modifica dello statuto per la quale, in riferimento allo scopo della corporazione e ai compiti della stessa, è necessaria l'approvazione di tutti i comuni;
 c)
 decisioni sulle spese il cui ammontare sorpassa le competenze finanziarie di
 altri organi; lo statuto può anche prevedere il referendum facoltativo.
@@ -603,20 +596,20 @@ facoltativo.
 3
 Per altri atti normativi e decisioni lo statuto può prevedere una procedura diversa.
 Art. 54 *
-d) Posizione giuridica
+4. Posizione giuridica *
 1
-Le corporazioni regionali e comunali subentrano nell'assunzione dei compiti loro
-assegnati al posto del Cantone o del circolo rispettivamente ai comuni loro associati
-ed hanno, in quest'ambito, i loro diritti e doveri incluso il diritto di riscuotere tasse e
-contributi e di richiedere eventuali sussidi.
+Le corporazioni di comuni subentrano nell'assunzione dei compiti loro assegnati al
+posto del Cantone o dei comuni loro associati e hanno, in quest'ambito, i loro diritti
+e doveri incluso il diritto di riscuotere tasse e contributi e di richiedere eventuali sus sidi. *
 2
 Esse emanano gli atti normativi generali e astratti necessari per l'adempimento dei
 compiti e stipulano i contratti necessari.
 Art. 55 *
-e) Decisione di adesione
+5. Decisione di adesione *
 1
-Se l'assolvimento dei compiti pubblici attribuiti ad una corporazione regionale o
-comunale è possibile soltanto mediante la partecipazione di comuni che non vi hanno aderito, il Governo può decretare la loro adesione se due terzi dei comuni già appartengono alla corporazione.
+Se l'assolvimento dei compiti pubblici attribuiti ad una corporazione di comuni è
+possibile soltanto mediante la partecipazione di comuni che non vi hanno aderito, il
+Governo può decretare la loro adesione se due terzi dei comuni necessari all'assolvi mento di questi compiti già appartengono alla corporazione. *
 2
 Parimenti il Governo può decretare l'adesione di un comune, se questa viene rifiutata dalla corporazione senza motivi sufficienti.
 3
@@ -624,81 +617,264 @@ La corporazione e i comuni compartecipanti devono essere sentiti preventivamente
 4
 La decisione di adesione del Governo è definitiva. *
 Art. 56 *
-f) Rendiconto annuale e rapporto di gestione
+6. Conto annuale e rapporto di gestione *
 1
-Le corporazioni regionali e comunali devono ogni anno rendere conto dell'intera
-gestione finanziaria e presentare un rapporto di gestione sulla propria attività.
+Le corporazioni di comuni devono ogni anno rendere conto dell'intera gestione finanziaria e presentare un rapporto di gestione sulla propria attività. *
 2
-Il preventivo, il rendiconto e il rapporto di gestione devono essere esposti pubblicamente.
+Il preventivo, il conto annuale e il rapporto di gestione devono essere esposti pub blicamente. *
 3
-Entro un anno dalla chiusura dell'esercizio il rendiconto annuale e il rapporto di ge stione devono essere trasmessi al Dipartimento.
+Entro un anno dalla chiusura dell'esercizio il conto annuale e il rapporto di gestione
+devono essere trasmessi al Dipartimento. *
 Art. 57 *
 
-2. Corporazioni regionali
-a) Appartenenza, delimitazione
-1
-Ogni comune deve essere associato ad una corporazione regionale. Fanno eccezione i comuni che assolvono autonomamente i compiti regionali.
+…
+
+Art. 58 *
+
+…
+
+Art. 59 *
+
+…
 
 12
 
 175.050
-2
-
-Affinché possa assolvere i propri compiti in maniera confacente allo scopo e in
-modo razionale, una corporazione regionale va delimitata tra l'altro a seconda del
-numero dei comuni e dei loro abitanti e dell'estensione territoriale, tenendo conto
-delle condizioni locali ed economiche.
-3
-In casi eccezionali, per l'adempimento di determinati compiti un comune può aderire ad un'altra corporazione regionale con i diritti ed i doveri che si limitano a questa
-sfera dei compiti.
-Art. 58 *
-b) Collaborazione e integrazione di organizzazioni già esistenti
-1
-Lo statuto disciplina la collaborazione con altre corporazioni regionali e i dettagli
-in riferimento all'integrazione di unioni di comuni e di altri enti preposti a compiti
-pubblici.
-2
-Gli statuti di corporazioni differenti devono eventualmente venire coordinati.
-Art. 59 *
-c) Organizzazione
-1
-Gli organi ordinari della corporazione sono:
-a)
-la totalità degli abitanti della corporazione aventi diritto di voto;
-b)
-l'assemblea regionale;
-c)
-il presidente della regione;
-d)
-il consiglio di direzione regionale;
-e)
-la commissione della gestione.
-2
-All'assemblea regionale prendono parte almeno i sindaci del territorio della corporazione o un altro membro del municipio (della sovrastanza).
-3
-Al posto dell'assemblea regionale può subentrare un parlamento regionale costituito a libera scelta da tutti gli abitanti aventi diritto di voto della corporazione. Lo sta tuto disciplina le modalità di elezione.
-4
-Lo statuto può prevedere l'elezione del consiglio di direzione regionale da parte
-della totalità degli abitanti della corporazione aventi diritto di voto.
-5
-Per l'elezione negli organi della corporazione si deve tenere adeguatamente conto
-dei diversi territori parziali.
 Art. 60 *
 III. Unioni di comuni senza personalità giuridica
 1
 Per le unioni di comuni senza personalità giuridica sono applicabili, alla stregua di
 diritto pubblico sussidiario, le disposizioni sui relativi rapporti di diritto civile.
 Art. 61 *
-IV. Circoli
-1
-Lo statuto del circolo disciplina la composizione del consiglio di circolo.
+
+…
+
 Art. 62 *
 
 …
 
+Art. 62' *
+
+IV. Regioni
+1. Principio
+1
+Le regioni servono all'adempimento efficace di compiti dei comuni aderenti.
+2
+Inoltre, assumono i compiti loro delegati dal Cantone a norma della legislazione
+speciale.
+3
+Le decisioni delle regioni sono vincolanti.
+Art. 62a *
+2. Posizione giuridica
+1
+In misura dei compiti loro delegati, le regioni subentrano al posto dei comuni in
+questione, rispettivamente del Cantone, incluso il diritto di riscuotere tasse e contributi e di richiedere eventuali sussidi.
+Art. 62b *
+3. Trasferimento dei compiti
+1
+La delega di compiti dai comuni alla regione avviene tramite accordo di prestazioni. Essa impegna esclusivamente i comuni interessati. La competenza si conforma
+alle rispettive competenze finanziarie.
+2
+La regione e i comuni disciplinano le condizioni per tornare a occuparsi di un compito delegato.
+Art. 62c *
+4. Collaborazione con altre regioni
+1
+Le regioni possono adempiere in comune i compiti loro delegati. In assenza di una
+soluzione consensuale, la regione più grande per numero di abitanti è responsabile
+per la corrispondente organizzazione e per questo deve essere adeguatamente indennizzata.
+2
+I dettagli vanno disciplinati tramite accordo di prestazioni.
+3
+In caso di compiti sovraregionali, la regione può fare capo o consultare la regione
+confinante o singoli comuni. I comuni o le regioni cui si è fatto capo o che sono stati
+consultati non hanno diritto di voto.
+Art. 62d *
+5. Organizzazione
+1
+Gli organi della regione sono:
+a)
+la totalità degli abitanti della regione aventi diritto di voto;
 13
 
 175.050
+b)
+la conferenza dei sindaci;
+c)
+il comitato regionale;
+d)
+la commissione della gestione.
+2
+Laddove le circostanze lo giustificano, è possibile rinunciare alla nomina di un comitato regionale.
+3
+Nelle regioni senza comitato regionale, i compiti di quest'ultimo vengono assunti
+dalla conferenza dei sindaci o da questa delegati al segretariato, se si tratta di una
+mera attività amministrativa.
+Art. 62e *
+6. Totalità degli abitanti della regione aventi diritto di voto
+1
+La totalità degli abitanti della regione aventi diritto di voto costituisce l'organo supremo della regione.
+2
+Ad esso competono in particolare i seguenti compiti:
+a)
+emanazione e modifica dello statuto nel quale è tra l'altro disciplinato il diritto
+del personale valido per i collaboratori;
+b)
+decisione su progetti contro i quali è riuscito il referendum facoltativo;
+c)
+decisione su progetti e affari che la conferenza dei sindaci ha presentato per la
+decisione;
+d)
+decisioni in merito a iniziative nel quadro del settore di competenza;
+e)
+decisione su spese che superano le competenze di altri organi; lo statuto può
+anche prevedere il referendum facoltativo.
+3
+Le modifiche dello statuto relative allo scopo e ai compiti della regione necessitano
+del consenso della maggioranza dei comuni.
+4
+Per altri atti normativi e altre decisioni è necessaria la maggioranza dei votanti.
+Art. 62f *
+
+7. Conferenza dei sindaci
+a) Composizione, diritto di impartire istruzioni
+1
+La conferenza dei sindaci è costituita dai sindaci dei comuni della regione o da altri
+membri del municipio. In caso di impedimento possono essere rappresentati da un
+altro membro del municipio.
+2
+Nelle regioni con meno di cinque comuni, si aggiunge almeno un altro membro del
+municipio. Il voto viene espresso dal sindaco oppure, nel caso in cui egli non faccia
+parte della conferenza dei sindaci, da un altro membro del municipio.
+3
+Il municipio può impartire istruzioni vincolanti al rappresentante del comune.
+4
+La conferenza dei sindaci designa un presidente e il suo vice scegliendo tra i propri
+membri.
+Art. 62g *
+b) Compiti
+1
+Alla conferenza dei sindaci competono essenzialmente i seguenti compiti:
+a)
+nomina del comitato regionale, se non si rinuncia alla costituzione dello stesso;
+14
+
+175.050
+b)
+c)
+
+nomina della commissione della gestione;
+emanazione di prescrizioni d'esecuzione per l'adempimento dei compiti delegati;
+d)
+approvazione del preventivo, del conto annuale e dei crediti d'impegno;
+e)
+decisione in merito a spese liberamente determinabili, uniche e ricorrenti conformemente alla regolamentazione prevista dallo statuto della regione.
+2
+Alla conferenza dei sindaci spettano inoltre tutte le competenze che il diritto federale o cantonale oppure il diritto della regione non attribuiscono a un altro organo.
+Art. 62h *
+c) Presa delle decisioni, forza di voto
+1
+Ogni conferenza dei sindaci regolarmente convocata può deliberare validamente.
+2
+In caso di nomine e votazioni decide la maggioranza dei voti rappresentati. In caso
+di parità di voti in caso di nomine decide la sorte, in caso di votazioni l'oggetto è
+considerato respinto.
+3
+In caso di nomine e votazioni, ogni comune fino a mille abitanti dispone di un
+voto. Il comune riceve un voto supplementare per ogni ulteriore insieme di mille
+abitanti o sua frazione. Un singolo comune non può disporre di più voti rispetto alla
+totalità degli altri comuni.
+4
+Se una regione viene ripetutamente bloccata nella decisione in merito a una questione che va assolutamente disciplinata, può chiedere aiuto al Governo. Un'eventuale decisione del Governo è definitiva.
+Art. 62i *
+
+8. Comitato regionale
+a) Composizione
+1
+La conferenza dei sindaci nomina un comitato regionale scegliendo tra i propri
+membri, se non si rinuncia alla costituzione di un tale comitato.
+2
+Di norma, un solo membro di uno stesso comune siede nel comitato regionale.
+3
+Il presidente della conferenza dei sindaci siede d'ufficio nel comitato regionale e lo
+dirige.
+Art. 62k *
+b) Compiti
+1
+Il comitato regionale è l'autorità amministrativa della regione. Gli competono essenzialmente i seguenti compiti:
+a)
+nomina del segretariato, del rimanente personale del segretariato e dell'ulteriore personale della regione secondo lo statuto;
+b)
+rappresentanza della regione verso l'esterno;
+c)
+preparazione degli affari a destinazione della conferenza dei sindaci, con corrispondente proposta.
+2
+Lo statuto della regione disciplina gli ulteriori compiti del comitato regionale.
+
+15
+
+175.050
+Art. 62l *
+c) Presa delle decisioni
+1
+Il comitato regionale è in numero legale se è presente la maggioranza dei membri.
+2
+Le decisioni vengono prese per alzata di mano. Ogni membro è tenuto a esprimere
+il proprio voto, fatta salva la presenza di motivi di ricusa.
+3
+In caso di parità di voti in caso di nomine decide la sorte, in caso di votazioni decide il presidente.
+Art. 62m *
+9. Commissione della gestione
+1
+La commissione della gestione è composta da tre membri delle commissioni della
+gestione dei comuni della regione; non più di un membro può provenire dalla stessa
+commissione della gestione.
+2
+Il periodo di carica è di quattro anni. La funzione può essere esercitata per al massimo 12 anni.
+3
+La commissione della gestione, al più tardi dopo la chiusura dell'esercizio annuale,
+verifica la contabilità e la gestione della regione a destinazione della conferenza dei
+sindaci. Il rapporto di verifica va pubblicato in forma adeguata nei comuni della regione.
+4
+In accordo con il comitato regionale, la revisione dei conti può essere delegata a
+esperti privati.
+Art. 62n *
+10. Diritti politici
+1
+I diritti politici della totalità degli abitanti della regione aventi diritto di voto sono
+garantiti.
+2
+Almeno un decimo degli abitanti della regione aventi diritto di voto oppure un
+quarto dei comuni nel territorio regionale può richiedere la votazione in merito a un
+affare che rientra nella sua competenza.
+3
+Almeno un decimo degli abitanti della regione aventi diritto di voto può richiedere
+una votazione in merito alle decisioni della conferenza dei sindaci soggette a referendum.
+4
+La procedura si conforma in via sussidiaria alle disposizioni della legge sui diritti
+politici nel Cantone dei Grigioni.
+Art. 62o *
+
+11. Finanze
+a) Conto annuale e rapporto di gestione
+1
+La regione deve ogni anno, entro fine giugno, rendere conto dell'intera gestione finanziaria e presentare un rapporto di gestione sulla propria attività. Il rapporto di ge stione è accessibile al pubblico.
+2
+Dopo la chiusura dell'esercizio il conto annuale e il rapporto di gestione devono essere trasmessi al Dipartimento.
+
+16
+
+175.050
+Art. 62p *
+b) Finanziamento, contributi dei comuni, responsabilità
+1
+Nello statuto della regione vengono disciplinati il finanziamento della regione e i
+contributi dei comuni, così come la responsabilità dei comuni per obbligazioni assunte dalla regione.
+Art. 62q *
+12. Vigilanza
+1
+Lo statuto della regione, come pure ogni modifica successiva vanno sottoposti per
+approvazione al Governo, che ne esamina la legittimità e l'opportunità.
+
 7. Affidamento all'esterno di compiti comunali *
 Art. 63 *
 
@@ -744,7 +920,9 @@ Art. 69 *
 Art. 70 *
 
 …
+17
 
+175.050
 Art. 71
 2. Forme e stato giuridico
 1
@@ -754,12 +932,7 @@ Esse possono cionondimeno costituire degli enti (corporazioni) di diritto pubbli
 ai sensi della presente legge. *
 3
 In via eccezionale le frazioni possono essere costituite anche quali enti territoria li. *
-
-14
-
-175.050
 4
-
 Le proprietà comprovatamente di spettanza di una frazione e la personalità giuridi ca ad essa connessa vengono riconosciute.
 Art. 72 *
 3. Vigilanza
@@ -795,6 +968,9 @@ per risoluzione concorde del comune e della frazione;
 b) * da parte del Governo, su richiesta del municipio (della sovrastanza) o della
 frazione; la decisione del Governo è definitiva.
 
+18
+
+175.050
 8. Comune patriziale e corporazioni patriziali1)
 Art. 77
 
@@ -802,15 +978,7 @@ I. Comune patriziale
 1. Stato giuridico
 1
 Il comune patriziale è una corporazione di diritto pubblico.
-1)
-
-Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
-
-15
-
-175.050
 2
-
 Al comune patriziale sono applicabili per analogia le disposizioni contenute nella
 presente legge sui comuni per quanto questa sezione non stabilisca norme speciali.
 3
@@ -848,6 +1016,14 @@ membri del comune patriziale. *
 3
 Ad eccezione dell'articolo 89 capoverso 3 non è permesso trasferire il patrimonio a
 soggetti giuridici diversi dal comune politico. *
+
+1)
+
+Cfr. l'art. 40 cpv. 9 Cost., CSC 110.100
+
+19
+
+175.050
 Art. 80
 4. Congodimento dei lotti patriziali
 1
@@ -856,10 +1032,6 @@ membri del comune patriziale. *
 2
 Il ricavo delle vendite di lotti patriziali va di regola assegnato a un fondo di riserva
 che dovrà essere impiegato in primo luogo per procurare un compenso in natura.
-
-16
-
-175.050
 Art. 81
 5. Competenze
 1
@@ -899,6 +1071,9 @@ Esse sono obbligate, analogamente al comune e al comune patriziale, ad ammini st
 di somme di denaro fra i membri, siano esse proventi di capitali oppure ricavi di
 vendite di proprietà fondiarie o di altri valori patrimoniali, è vietata così come è vietata ai comuni patriziali.
 
+20
+
+175.050
 9. Confini comunali e aggregazione di comuni politici *
 Art. 83
 
@@ -909,15 +1084,7 @@ I comuni devono tracciare i confini del loro territorio e provvedere alla loro d
 2
 Ogni comune, su richiesta del comune limitrofo, è obbligato a prestare la propria
 collaborazione a tale scopo.
-1)
-
-Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catastale e la terminazione, CSC 217.250
-
-17
-
-175.050
 3
-
 Se un comune non adempie al suddetto obbligo, la fissazione dei confini comunali,
 se la medesima è determinata da motivi importanti, avverrà ad opera del Governo.
 La decisione del Governo è definitiva. *
@@ -953,19 +1120,17 @@ La cittadinanza si orienta al comune politico. *
 3
 Se nel corso di un'aggregazione dei comuni politici i comuni patriziali si sciolgono,
 il patrimonio patriziale può essere trasferito a consorzi patriziali. *
-Art. 90 *
-4. Appartenenza a circoli ed a corporazioni regionali
-1
-Nel caso di un'aggregazione di comuni che causa un cambiamento nella suddivisione territoriale dei circoli e delle corporazioni regionali, devono essere sentiti preventivamente i circoli interessati rispettivamente le corporazioni regionali interessate.
-2
-Se non vi si oppongono motivi importanti è determinante per il nuovo comune rispettivamente per il comune divenuto più grande in virtù dell'aggregazione, l'appartenenza al circolo rispettivamente alla regione avuta fino ad allora da quel comune
-che conta il maggior numero di abitanti.
-3
-Se non si giunge ad un accordo, il Governo decide in via definitiva.
+1)
 
-18
+Cfr. gli art. 26 sgg. dell'ordinanza del Gran Consiglio sulla misurazione catastale e la terminazione, CSC 217.250
+
+21
 
 175.050
+Art. 90 *
+
+…
+
 Art. 91 *
 5. Convenzione
 1
@@ -1011,14 +1176,15 @@ Art. 95 *
 I. Principio
 1
 Il Governo esercita ai sensi della Costituzione cantonale la vigilanza sui comuni e
-sugli organi della collaborazione intercomunale.
-2
-Le decisioni del Governo ai sensi di questo capoverso sono definitive, fatta salve le
-decisioni ai sensi dell'articolo 100 capoverso 1. *
+sugli organi della collaborazione intercomunale, nonché sulle regioni. *
 
-19
+22
 
 175.050
+2
+
+Le decisioni del Governo ai sensi di questo capoverso sono definitive, fatta salve le
+decisioni ai sensi dell'articolo 100 capoverso 1. *
 Art. 96
 
 II. Poteri particolari di vigilanza
@@ -1034,7 +1200,9 @@ promulgazioni comunali.1)
 4
 L'approvazione non esclude l'impugnazione di una nuova norma in via di ricorso.
 Art. 97 *
+
 2. Vigilanza sulle finanze
+a) Principio *
 1
 Il Governo delega al Dipartimento la vigilanza sulla gestione finanziaria dei comuni.
 2
@@ -1044,11 +1212,49 @@ osservati i principi degli articoli 29, 39 e segg. e 49 della presente legge.
 Qualora non vengano osservati i principi di una gestione finanziaria regolare, il Di partimento competente ordina gli accertamenti necessari e chiede al Governo di
 adottare i provvedimenti opportuni.
 4
-Per i comuni con conguaglio finanziario il Governo può richiedere ulteriori requisiti.
+…*
+Art. 97a *
+b) Fattispecie
+1
+L'organo di vigilanza interviene in particolare qualora si dovessero verificare le seguenti fattispecie:
+a)
+l'indebitamento ha raggiunto un valore critico o va in questa direzione;
+b)
+viene presentato un disavanzo di bilancio o è da temere un tale risultato a causa della tendenza negativa nell'autofinanziamento;
+c)
+i principi della gestione finanziaria e della presentazione dei conti vengono disattesi in misura considerevole.
+2
+I comuni che pianificano uscite uniche o ricorrenti oppure rinunce a entrate che po trebbero portare l'indebitamento a valori critici devono notificarle previamente
+all'organo di vigilanza.
+Art. 97b *
+c) Vigilanza finanziaria particolare
+1
+A seconda dell'esito di un accertamento della situazione finanziaria, il Governo può
+assoggettare un comune, un comune patriziale, una regione o una corporazione di
+comuni a una vigilanza finanziaria particolare.
+1)
+
+Cfr. specialmente gli art. 42 e 77 della presente legge
+
+23
+
+175.050
+2
+
+L'assoggettamento avviene in tre livelli di intervento diversi:
+a)
+consulenza e assistenza;
+b)
+assistenza con competenze di intervento ampliate dell'organo di vigilanza,
+compresa l'approvazione di decisioni di ampia portata finanziaria;
+c)
+curatela.
+3
+Il Governo stabilisce i criteri, nonché le misure dei singoli livelli di intervento.
 Art. 98
 3. Curatela, premesse, effetti
 1
-Se non viene dato seguito alle ingiunzioni governative o se le condizioni e gli impegni fissati sulla base della legge sul conguaglio finanziario intercomunale 2) si rivelano insufficienti, il Governo può sottoporre un comune a curatela temporanea.
+Se non viene dato seguito alle ingiunzioni governative o se le condizioni e gli impegni fissati sulla base della legge sul conguaglio finanziario intercomunale 1) si rivelano insufficienti, il Governo può sottoporre un comune a curatela temporanea.
 2
 Il Governo può limitare la curatela anche a determinati settori dell'amministrazione
 comunale o all'esercizio delle competenze di singole autorità comunali. *
@@ -1065,18 +1271,7 @@ Art. 99
 Il Governo può designare un commissario governativo per esercitare singole misu re di controllo, risolvere controversie in via bonaria, ripristinare l'ordine pubblico
 turbato, chiarire una fattispecie contestata, nonché assistere e consigliare le autorità
 comunali nella sistemazione di questioni difficili.
-
-1)
-2)
-
-20
-
-Cfr. specialmente gli art. 42 e 77 della presente legge
-CSC 730.200
-
-175.050
 2
-
 Se nel singolo caso un'autorità comunale non delibera validamente o se non è in
 grado di agire, il commissario governativo può prendere una decisione in vece
 dell'autorità comunale. *
@@ -1086,7 +1281,7 @@ Art. 100
 5. Sanzioni
 1
 Il Governo può emanare le sue ingiunzioni a autorità comunali sotto comminatoria
-dei disposti penali previsti dall'articolo 292 CP1).
+dei disposti penali previsti dall'articolo 292 CP2).
 2
 Nei casi di grave violazione dei doveri d'ufficio o di reiterato rifiuto di dare seguito
 a ingiunzioni delle autorità cantonali di vigilanza spetta al Governo il diritto di de cretare, nei confronti di membri di autorità comunali, la destituzione dalla carica.
@@ -1095,7 +1290,17 @@ III. Aiuto per la esecutorietà di atti
 1
 Se necessario e su loro richiesta, il Cantone presta ai comuni il proprio aiuto per
 atti esecutori.
+1)
+2)
+
+24
+
+CSC 730.200
+RS 311.0
+
+175.050
 2
+
 In particolare possono essere messi a disposizione dei comuni gli organi cantonali
 di polizia. *
 
@@ -1118,25 +1323,7 @@ Art. 103
 II. Separazione della proprietà
 1
 La separazione della proprietà, sufficientemente deducibile da un punto di vista legale, pertinente al comune patriziale secondo l'articolo 79 deve essere intrapresa entro dieci anni dall'entrata in vigore della presente legge.
-1)
-2)
-3)
-4)
-5)
-6)
-
-RS 311.0
-CSC 130.200
-PDG, 26
-RC 1958, 86 (§§ 2 e 3)
-PDG, 137 (per la LICC vedi CSC 210.100)
-RC 1962, 186; (per la LEDP vedi CSC 150.100)
-
-21
-
-175.050
 2
-
 La proprietà non riconosciuta al comune patriziale entro questo termine appartiene
 al comune politico.
 3
@@ -1150,9 +1337,25 @@ III. Disposizioni transitorie relative alla revisione parziale del
 1
 I circoli devono disciplinare nello statuto la composizione del consiglio di circolo
 entro due anni dall'entrata in vigore della presente legge.
-Art. 103b * Corporazioni patriziali
+Art. 103b * IV. Corporazioni patriziali *
 1
 Le corporazioni patriziali esistenti sottostanno alle disposizioni dell'articolo 82.
+
+2)
+3)
+4)
+5)
+6)
+
+CSC 130.200
+PDG, 26
+RC 1958, 86 (§§ 2 e 3)
+PDG, 137 (per la LICC vedi CSC 210.100)
+RC 1962, 186; (per la LEDP vedi CSC 150.100)
+
+25
+
+175.050
 Art. 103c *
 
 V. Disposizioni transitorie relative alla revisione parziale del 23 aprile 2014 concernenti le corporazioni regionali
@@ -1175,12 +1378,7 @@ Art. 103e * 3. Lavori di scioglimento
 1
 Gli ultimi organi della corporazione regionale sono responsabili oltre la data dello
 scioglimento per una conclusione regolare dei lavori di scioglimento. Sono autorizzati e tenuti a procedere agli atti giuridici necessari a tale scopo e a fornire spiegazioni.
-
-22
-
-175.050
 2
-
 I conti dell'ultimo anno delle corporazioni regionali che sono state sciolte vengono
 approvati dalla regione corrispondente o dalla regione alla quale è stata attribuita la
 maggior parte del territorio dei comuni della ex corporazione regionale. I conti della
@@ -1193,7 +1391,12 @@ Art. 103g * 5. Strumenti di lavoro, mobilio e fondi
 1
 Le corporazioni regionali cedono senza dovere indennizzo alcuno alla regione gli
 strumenti di lavoro necessari disponibili al momento del trasferimento e di cui la regione ha bisogno, il mobilio necessario, nonché i fondi necessari e i diritti reali limitati. L'iscrizione nel registro fondiario avviene senza la riscossione di tasse su notificazione da parte della regione.
+
+26
+
+175.050
 2
+
 Se la corporazione regionale e la regione non giungono a un'intesa per quanto riguarda l'attribuzione di fondi e di diritti reali limitati, decide il Governo in via defi nitiva.
 Art. 103h * 6. Regione
 1
@@ -1205,7 +1408,7 @@ Lo statuto va emanato a norma dell'articolo 62e.
 Lo statuto va inoltrato per approvazione al Governo al più tardi un mese prima
 dell'entrata in vigore della suddivisione del Cantone in regioni.
 Art. 104
-IV. Entrata in vigore *
+VI. Entrata in vigore *
 1
 Il Governo stabilisce la data dell'entrata in vigore. 1)
 
@@ -1213,7 +1416,7 @@ Il Governo stabilisce la data dell'entrata in vigore. 1)
 
 Entrata in vigore il 1° luglio 1974 giusta DG 10 giugno 1974
 
-23
+27
 
 175.050
 
@@ -1281,7 +1484,7 @@ Decisione
 07.12.2005
 07.12.2005
 
-24
+28
 
 Entrata in vigore
 01.07.1974
@@ -1759,7 +1962,7 @@ Rimando AGS
 2006, 3310
 2006, 3310
 
-25
+29
 
 175.050
 Decisione
@@ -1792,6 +1995,36 @@ Decisione
 14.02.2012
 14.02.2012
 14.02.2012
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1800,7 +2033,7 @@ Decisione
 13.01.2015
 13.01.2015
 
-26
+30
 
 Entrata in vigore
 01.01.2007
@@ -1832,13 +2065,43 @@ Entrata in vigore
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.02.2015
-01.02.2015
-01.02.2015
-01.02.2015
-01.02.2015
-01.02.2015
-01.02.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 Art. 93 cpv. 4
@@ -1870,13 +2133,43 @@ Art. 89 cpv. 1
 Art. 89 cpv. 2
 Art. 89 cpv. 3
 Art. 103b
+Art. 97
+Art. 97 cpv. 4
+Art. 97a
+Art. 97b
+Art. 1 cpv. 1
+Art. 9 cpv. 1
+Art. 9 cpv. 1, c)
+Art. 9 cpv. 1, g)
+Art. 9 cpv. 1, i)
+Art. 10 cpv. 1
+Art. 10 cpv. 1, e)
+Art. 10 cpv. 2
+Art. 49 cpv. 3
+Art. 50 cpv. 1, a)
+Art. 50 cpv. 2
+Art. 50 cpv. 3
+Art. 50 cpv. 5
+Art. 51
+Art. 51 cpv. 1
+Art. 52
 Art. 52 cpv. 1, i)
-Art. 103c
-Art. 103d
-Art. 103e
-Art. 103f
-Art. 103g
-Art. 103h
+Art. 52 cpv. 1, l)
+Art. 53
+Art. 53 cpv. 1
+Art. 53 cpv. 1, b)
+Art. 54
+Art. 54 cpv. 1
+Art. 55
+Art. 55 cpv. 1
+Art. 56
+Art. 56 cpv. 1
+Art. 56 cpv. 2
+Art. 56 cpv. 3
+Art. 57
+Art. 58
+Art. 59
+Art. 61
 
 Cambiamento
 introduzione
@@ -1908,13 +2201,43 @@ modifica
 modifica
 introduzione
 introduzione
+modifica titolo
+abrogazione
+introduzione
+introduzione
 modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
 2006, 3310
@@ -1925,6 +2248,10 @@ Rimando AGS
 2010, 2402
 2010, 2402
 2010, 2550
+2014-031
+2014-031
+2014-031
+2014-031
 2015-005
 2015-005
 2015-005
@@ -1932,6 +2259,180 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+175.050
+Decisione
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.02.2015
+01.01.2016
+
+Elemento
+Art. 62'
+Art. 62a
+Art. 62b
+Art. 62c
+Art. 62d
+Art. 62e
+Art. 62f
+Art. 62g
+Art. 62h
+Art. 62i
+Art. 62k
+Art. 62l
+Art. 62m
+Art. 62n
+Art. 62o
+Art. 62p
+Art. 62q
+Art. 90
+Art. 95 cpv. 1
+Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
+Art. 104
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica
+modifica titolo
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica titolo
+
+Rimando AGS
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+31
 
 175.050
 
@@ -1939,6 +2440,7 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1
+Art. 1 cpv. 1
 Art. 2
 Art. 3
 Art. 4
@@ -1952,18 +2454,25 @@ Art. 6
 Art. 7
 Art. 8
 Art. 9
+Art. 9 cpv. 1
 Art. 9 cpv. 1, a)
+Art. 9 cpv. 1, c)
 Art. 9 cpv. 1, e)
 Art. 9 cpv. 1, f)
+Art. 9 cpv. 1, g)
+Art. 9 cpv. 1, i)
 Art. 9 cpv. 1, i)
 Art. 9 cpv. 1, k)
 Art. 10
+Art. 10 cpv. 1
 Art. 10 cpv. 1
 Art. 10 cpv. 1, a)
 Art. 10 cpv. 1, b)
 Art. 10 cpv. 1, d)
 Art. 10 cpv. 1, e)
+Art. 10 cpv. 1, e)
 Art. 10 cpv. 1, f)
+Art. 10 cpv. 2
 Art. 11 cpv. 1
 Art. 11 cpv. 3
 Art. 12 cpv. 1
@@ -1990,18 +2499,13 @@ Art. 36 cpv. 1
 Art. 37
 Art. 38 cpv. 2
 Art. 39 cpv. 1
-Art. 39 cpv. 2
-Art. 39 cpv. 3
-Art. 39 cpv. 4
-Art. 40
-Art. 41 cpv. 2
-Art. 42
-Art. 43
-Art. 44
+
+32
 
 Decisione
 28.04.1974
 07.12.2005
+13.01.2015
 07.12.2005
 07.12.2005
 07.12.2005
@@ -2015,18 +2519,25 @@ Decisione
 07.12.2005
 07.12.2005
 07.12.2005
+13.01.2015
 07.12.2005
+13.01.2015
 07.12.2005
 12.03.1995
+13.01.2015
+07.12.2005
+13.01.2015
 07.12.2005
 07.12.2005
 07.12.2005
-07.12.2005
+13.01.2015
 07.12.2005
 26.11.2000
 12.03.1995
 07.12.2005
+13.01.2015
 07.12.2005
+13.01.2015
 07.12.2005
 07.12.2005
 07.12.2005
@@ -2053,18 +2564,11 @@ Decisione
 26.11.2000
 26.11.2000
 26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-31.08.2006
-31.08.2006
-31.08.2006
 
 Entrata in vigore
 01.07.1974
 01.07.2006
+01.01.2016
 01.07.2006
 01.07.2006
 01.07.2006
@@ -2078,18 +2582,25 @@ Entrata in vigore
 01.07.2006
 01.07.2006
 01.07.2006
+01.01.2016
 01.07.2006
+01.01.2016
 01.07.2006
 01.07.1995
+01.01.2016
+01.07.2006
+01.01.2016
 01.07.2006
 01.07.2006
 01.07.2006
-01.07.2006
+01.01.2016
 01.07.2006
 01.01.2001
 01.07.1995
 01.07.2006
+01.01.2016
 01.07.2006
+01.01.2016
 01.07.2006
 01.07.2006
 01.07.2006
@@ -2116,18 +2627,11 @@ Entrata in vigore
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2009
-01.01.2009
-01.01.2009
 
 Cambiamento
 prima versione
 revisione totale
+modifica
 revisione totale
 revisione totale
 abrogazione
@@ -2144,15 +2648,22 @@ modifica titolo
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
 introduzione
+modifica
 introduzione
 modifica titolo
 modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
+modifica
 introduzione
+modifica
 modifica
 introduzione
 modifica
@@ -2179,26 +2690,32 @@ modifica
 abrogazione
 modifica
 modifica
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
 
 Rimando AGS
+2015-005
 2010, 2402
 2010, 2402
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2010, 2550
 2006, 3310
 -
 
-27
-
 175.050
 Elemento
+Art. 39 cpv. 2
+Art. 39 cpv. 3
+Art. 39 cpv. 4
+Art. 40
+Art. 41 cpv. 2
+Art. 42
+Art. 43
+Art. 44
 Art. 44a
 Art. 45
 Art. 46
@@ -2207,28 +2724,312 @@ Art. 48
 Art. 49 cpv. 1
 Art. 49 cpv. 2
 Art. 49 cpv. 3
+Art. 49 cpv. 3
 Art. 49 cpv. 4
 Art. 50
 Art. 50
 Art. 50 cpv. 1, a)
+Art. 50 cpv. 1, a)
 Art. 50 cpv. 1, b)
+Art. 50 cpv. 2
+Art. 50 cpv. 3
 Art. 50 cpv. 3
 Art. 50 cpv. 4
+Art. 50 cpv. 5
 Art. 51
+Art. 51
+Art. 51 cpv. 1
 Art. 51 cpv. 2
 Art. 52
+Art. 52
 Art. 52 cpv. 1, i)
+Art. 52 cpv. 1, l)
 Art. 53
+Art. 53
+Art. 53 cpv. 1
+Art. 53 cpv. 1, b)
 Art. 54
+Art. 54
+Art. 54 cpv. 1
 Art. 55
+Art. 55
+Art. 55 cpv. 1
 Art. 55 cpv. 4
 Art. 56
+Art. 56
+Art. 56 cpv. 1
+Art. 56 cpv. 2
+Art. 56 cpv. 3
+Art. 57
 Art. 57
 Art. 58
+Art. 58
+Art. 59
 Art. 59
 Art. 60
 Art. 61
+Art. 61
 Art. 62
+Art. 62'
+Art. 62a
+Art. 62b
+Art. 62c
+
+Decisione
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+31.08.2006
+31.08.2006
+31.08.2006
+31.08.2006
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+19.10.2011
+19.10.2011
+13.01.2015
+19.10.2011
+26.11.2000
+07.12.2005
+07.12.2005
+13.01.2015
+07.12.2005
+13.01.2015
+07.12.2005
+13.01.2015
+14.02.2012
+13.01.2015
+07.12.2005
+13.01.2015
+13.01.2015
+31.08.2006
+07.12.2005
+13.01.2015
+13.01.2015
+13.01.2015
+07.12.2005
+13.01.2015
+13.01.2015
+13.01.2015
+07.12.2005
+13.01.2015
+13.01.2015
+07.12.2005
+13.01.2015
+13.01.2015
+31.08.2006
+07.12.2005
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+07.12.2005
+13.01.2015
+07.12.2005
+13.01.2015
+07.12.2005
+13.01.2015
+07.12.2005
+31.08.2006
+13.01.2015
+26.11.2000
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+
+Entrata in vigore
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2001
+01.07.2006
+01.07.2006
+01.01.2016
+01.07.2006
+01.01.2016
+01.07.2006
+01.01.2016
+01.07.2012
+01.01.2016
+01.07.2006
+01.01.2016
+01.01.2016
+01.01.2007
+01.07.2006
+01.01.2016
+01.02.2015
+01.01.2016
+01.07.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.07.2006
+01.01.2016
+01.01.2016
+01.07.2006
+01.01.2016
+01.01.2016
+01.01.2007
+01.07.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.07.2006
+01.01.2016
+01.07.2006
+01.01.2016
+01.07.2006
+01.01.2016
+01.07.2006
+01.01.2007
+01.01.2016
+01.01.2001
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Cambiamento
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+introduzione
+revisione totale
+modifica titolo
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+modifica
+revisione totale
+modifica titolo
+modifica
+modifica
+revisione totale
+modifica titolo
+modifica
+modifica
+revisione totale
+modifica titolo
+modifica
+modifica
+revisione totale
+modifica titolo
+modifica
+revisione totale
+modifica titolo
+modifica
+introduzione
+revisione totale
+modifica titolo
+modifica
+modifica
+modifica
+revisione totale
+abrogazione
+revisione totale
+abrogazione
+revisione totale
+abrogazione
+revisione totale
+revisione totale
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+
+Rimando AGS
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+33
+
+175.050
+Elemento
+Art. 62d
+Art. 62e
+Art. 62f
+Art. 62g
+Art. 62h
+Art. 62i
+Art. 62k
+Art. 62l
+Art. 62m
+Art. 62n
+Art. 62o
+Art. 62p
+Art. 62q
 Titolo 7.
 Art. 63
 Art. 64
@@ -2265,229 +3066,11 @@ Art. 83 cpv. 3
 Art. 85
 Art. 87
 Art. 88
-
-28
-
-Decisione
-31.08.2006
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-19.10.2011
-19.10.2011
-19.10.2011
-26.11.2000
-07.12.2005
-07.12.2005
-07.12.2005
-07.12.2005
-14.02.2012
-07.12.2005
-31.08.2006
-07.12.2005
-13.01.2015
-07.12.2005
-07.12.2005
-07.12.2005
-31.08.2006
-07.12.2005
-07.12.2005
-07.12.2005
-07.12.2005
-07.12.2005
-31.08.2006
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-26.11.2000
-31.08.2006
-31.08.2006
-07.12.2005
-14.02.2012
-14.02.2012
-14.02.2012
-14.02.2012
-12.06.1994
-14.02.2012
-14.02.2012
-14.02.2012
-14.02.2012
-07.12.2005
-07.12.2005
-19.10.2011
-14.02.2012
-14.02.2012
-07.12.2005
-31.08.2006
-26.11.2000
-07.12.2005
-31.08.2006
-
-Entrata in vigore
-01.01.2009
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2001
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2012
-01.07.2006
-01.01.2007
-01.07.2006
-01.02.2015
-01.07.2006
-01.07.2006
-01.07.2006
-01.01.2007
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.07.2006
-01.01.2007
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2007
-01.01.2007
-01.07.2006
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-12.06.1994
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2006
-01.07.2006
-01.01.2013
-01.07.2012
-01.07.2012
-01.07.2006
-01.01.2007
-01.01.2001
-01.07.2006
-01.01.2007
-
-Cambiamento
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-introduzione
-revisione totale
-modifica titolo
-modifica
-modifica
-introduzione
-abrogazione
-revisione totale
-modifica
-revisione totale
-modifica
-revisione totale
-revisione totale
-revisione totale
-introduzione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-modifica
-revisione totale
-revisione totale
-revisione totale
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-modifica
-revisione totale
-modifica
-abrogazione
-revisione totale
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-introduzione
-introduzione
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-abrogazione
-revisione totale
-revisione totale
-
-Rimando AGS
-2006, 3310
-2015-005
-2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
-
-175.050
-Elemento
 Art. 89
 Art. 89 cpv. 1
 Art. 89 cpv. 2
 Art. 89 cpv. 3
+Art. 90
 Art. 90
 Art. 91
 Art. 91 cpv. 1
@@ -2499,34 +3082,66 @@ Art. 94
 Art. 94 cpv. 3
 Titolo 10.
 Art. 95
-Art. 95 cpv. 2
-Art. 96 cpv. 1
-Art. 96 cpv. 2
-Art. 97
-Art. 98 cpv. 2
-Art. 98 cpv. 3
-Art. 98 cpv. 4
-Art. 98 cpv. 5
-Art. 99 cpv. 2
-Art. 99 cpv. 3
-Art. 101 cpv. 2
-Art. 103 cpv. 3
-Art. 103a
-Art. 103b
-Art. 103c
-Art. 103d
-Art. 103e
-Art. 103f
-Art. 103g
-Art. 103h
-Art. 104
+Art. 95 cpv. 1
+
+34
 
 Decisione
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+26.11.2000
+31.08.2006
+31.08.2006
+07.12.2005
+14.02.2012
+14.02.2012
+14.02.2012
+14.02.2012
+12.06.1994
+14.02.2012
+14.02.2012
+14.02.2012
+14.02.2012
+07.12.2005
+07.12.2005
+19.10.2011
+14.02.2012
+14.02.2012
+07.12.2005
+31.08.2006
+26.11.2000
+07.12.2005
+31.08.2006
 26.11.2000
 14.02.2012
 14.02.2012
 14.02.2012
 07.12.2005
+13.01.2015
 26.11.2000
 07.12.2005
 31.08.2006
@@ -2537,10 +3152,207 @@ Decisione
 31.08.2006
 07.12.2005
 07.12.2005
+13.01.2015
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2007
+01.01.2007
+01.07.2006
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+12.06.1994
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2006
+01.07.2006
+01.01.2013
+01.07.2012
+01.07.2012
+01.07.2006
+01.01.2007
+01.01.2001
+01.07.2006
+01.01.2007
+01.01.2001
+01.07.2012
+01.07.2012
+01.07.2012
+01.07.2006
+01.01.2016
+01.01.2001
+01.07.2006
+01.01.2007
+01.07.2011
+01.07.2006
+01.01.2007
+01.07.2006
+01.01.2007
+01.07.2006
+01.07.2006
+01.01.2016
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+revisione totale
+revisione totale
+revisione totale
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+revisione totale
+modifica
+abrogazione
+revisione totale
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+revisione totale
+revisione totale
+revisione totale
+modifica
+modifica
+introduzione
+revisione totale
+abrogazione
+revisione totale
+modifica
+modifica
+revisione totale
+revisione totale
+introduzione
+revisione totale
+introduzione
+modifica
+revisione totale
+modifica
+
+Rimando AGS
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2006, 3310
+2006, 3310
+2006, 3310
+2015-005
+2006, 3310
+2006, 3310
+2006, 3310
+2015-005
+
+175.050
+Elemento
+Art. 95 cpv. 2
+Art. 96 cpv. 1
+Art. 96 cpv. 2
+Art. 97
+Art. 97
+Art. 97 cpv. 4
+Art. 97a
+Art. 97b
+Art. 98 cpv. 2
+Art. 98 cpv. 3
+Art. 98 cpv. 4
+Art. 98 cpv. 5
+Art. 99 cpv. 2
+Art. 99 cpv. 3
+Art. 101 cpv. 2
+Art. 103 cpv. 3
+Art. 103a
+Art. 103b
+Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
+Art. 104
+Art. 104
+
+Decisione
 31.08.2006
 07.12.2005
 26.11.2000
 07.12.2005
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 07.12.2005
 07.12.2005
 07.12.2005
@@ -2557,28 +3369,19 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+13.01.2015
 31.08.2006
+13.01.2015
 
 Entrata in vigore
-01.01.2001
-01.07.2012
-01.07.2012
-01.07.2012
-01.07.2006
-01.01.2001
-01.07.2006
-01.01.2007
-01.07.2011
-01.07.2006
-01.01.2007
-01.07.2006
-01.01.2007
-01.07.2006
-01.07.2006
 01.01.2007
 01.07.2006
 01.01.2001
 01.07.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.07.2006
 01.07.2006
 01.07.2006
@@ -2589,6 +3392,7 @@ Entrata in vigore
 12.06.1994
 01.01.2007
 01.07.2012
+01.01.2016
 01.02.2015
 01.02.2015
 01.02.2015
@@ -2596,37 +3400,28 @@ Entrata in vigore
 01.02.2015
 01.02.2015
 01.01.2007
+01.01.2016
 
 Cambiamento
-revisione totale
-modifica
-modifica
-introduzione
-revisione totale
-revisione totale
-modifica
-modifica
-revisione totale
-revisione totale
-introduzione
-revisione totale
-introduzione
-modifica
-revisione totale
 introduzione
 modifica
 abrogazione
 revisione totale
-modifica
-modifica
+modifica titolo
+abrogazione
 introduzione
 introduzione
 modifica
+modifica
+introduzione
+introduzione
+modifica
 introduzione
 modifica
 introduzione
 introduzione
 introduzione
+modifica titolo
 introduzione
 introduzione
 introduzione
@@ -2634,12 +3429,14 @@ introduzione
 introduzione
 introduzione
 modifica titolo
+modifica titolo
 
 Rimando AGS
 2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3311
 2015-005
 2015-005
@@ -2647,6 +3444,8 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2015-005
 2006, 3311
+2015-005
 
-29
+35
