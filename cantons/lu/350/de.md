@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "350"
 title: "Gesetz über die Luzerner Polizei"
 lang: "de"
-version: "2013-10-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/350/versions/2574/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/350/versions/2580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Luzerner Polizei
 
 (PolG)
 
-vom 27.01.1998 (Stand 01.10.2013)
+vom 27.01.1998 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -383,16 +383,34 @@ einen Rechtsbeistand bestellen, wenn gegen sie wegen einer Handlung, die sie in 
 
 # 7 Gebühren
 
-###### § 32
+###### § 32 Grundsätze \*
 
 <sup>1</sup> Die Luzerner Polizei erhebt Gebühren gemäss den Bestimmungen des Gebührengesetzes vom 14. September 1993[^12].
 
-<sup>2</sup> Insbesondere kann sie
+<sup>2</sup> Insbesondere kann sie ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, der Verursacherin oder dem Verursacher in Rechnung stellen, namentlich wenn diese Aufwendungen vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen. \*
 
-- a. für ihre Aufwendungen bei Grossveranstaltungen, die einen aufwendigen Ordnungsdienst, Verkehrsmassnahmen oder Polizeischutz erfordern, von den Veranstalterinnen und Veranstaltern eine Gebühr erheben und
-- b. ausserordentliche Aufwendungen, die bei einem Polizeieinsatz entstehen, namentlich wenn sie vorsätzlich oder grobfahrlässig verursacht werden oder wenn sie in überwiegend privatem Interesse liegen, der Verursacherin oder dem Verursacher in Rechnung stellen.
+- a. \* …
+- b. \* …
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
+
+###### § 32a \* Kostenersatz bei Veranstaltungen
+
+<sup>1</sup> Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter die Kosten des Polizeieinsatzes in Rechnung.
+
+<sup>2</sup> Bei Veranstaltungen mit ganz oder teilweise ideellem Zweck stellt die Luzerner Polizei im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des ideellen Zwecks reduzierte Kosten in Rechnung. Bei Kundgebungen wird unter Vorbehalt von § 32b auf die Rechnungstellung verzichtet.
+
+<sup>3</sup> Der Regierungsrat bestimmt in der Verordnung die Anzahl Einsatzstunden, die im Rahmen der polizeilichen Grundversorgung unentgeltlich erbracht werden.
+
+###### § 32b \* Kostenersatz bei Veranstaltungen mit Gewaltausübung
+
+<sup>1</sup> Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wurde, können dem Veranstalter und den an der Gewaltausübung beteiligten Personen zusätzlich zum Kostenersatz nach § 32a die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung in Rechnung gestellt werden.
+
+<sup>2</sup> Die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung werden zu höchstens 40 Prozent auf den Veranstalter und zu 60 Prozent auf die an der Gewaltausübung beteiligten Personen aufgeteilt.
+
+<sup>3</sup> Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Je nach Einhaltung der Bewilligungsauflagen ist der vom Veranstalter zu tragende Anteil zu reduzieren. Dem Veranstalter können höchstens 30 000 Franken in Rechnung gestellt werden.
+
+<sup>4</sup> Der Anteil, der von den an der Gewaltausübung beteiligten Personen zu tragen ist, wird zu gleichen Teilen auf die einzelnen Personen aufgeteilt. Einer einzelnen Person können höchstens 30 000 Franken in Rechnung gestellt werden.
 
 # 8 Schlussbestimmungen
 
@@ -441,6 +459,12 @@ K 1998 262 | G 1998 233
 | § 25 Abs. 2 | 28.04.2008 | 08.02.2009 | geändert | G 2009 19 |
 | § 31 Abs. 2 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 31 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+| § 32 | 22.06.2015 | 01.01.2016 | Titel geändert | G 2015 229 |
+| § 32 Abs. 2 | 22.06.2015 | 01.01.2016 | geändert | G 2015 229 |
+| § 32 Abs. 2, a. | 22.06.2015 | 01.01.2016 | aufgehoben | G 2015 229 |
+| § 32 Abs. 2, b. | 22.06.2015 | 01.01.2016 | aufgehoben | G 2015 229 |
+| § 32a | 22.06.2015 | 01.01.2016 | eingefügt | G 2015 229 |
+| § 32b | 22.06.2015 | 01.01.2016 | eingefügt | G 2015 229 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -471,6 +495,12 @@ K 1998 262 | G 1998 233
 | 13.12.2011 | 01.01.2013 | § 17 | geändert | G 2012 45 |
 | 17.06.2013 | 01.10.2013 | § 15a | eingefügt | G 2013 341 |
 | 17.06.2013 | 01.10.2013 | § 15b | eingefügt | G 2013 341 |
+| 22.06.2015 | 01.01.2016 | § 32 | Titel geändert | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32 Abs. 2 | geändert | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32 Abs. 2, a. | aufgehoben | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32 Abs. 2, b. | aufgehoben | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32a | eingefügt | G 2015 229 |
+| 22.06.2015 | 01.01.2016 | § 32b | eingefügt | G 2015 229 |
 
 [^1]: GR 1997 876
 [^2]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde im Titel sowie in den §§ 1–5, 8–11, 15–17, 19–21, 23-28, 31 und 32 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
