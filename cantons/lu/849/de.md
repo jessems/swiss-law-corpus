@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "849"
 title: "Verordnung über das Halten von Hunden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/58514/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/58515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11061"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 849
 Verordnung
 über das Halten von Hunden
-vom 10. Dezember 1973 (Stand 1. Januar 2014)
+vom 10. Dezember 1973 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gesetz über das Halten von Hunden vom 23. Oktober 1973 1,
@@ -162,15 +162,16 @@ Massnahmen gemäss § 7a Absatz 2 können auch in Strafverfahren angeordnet werd
 § 7c *
 
 Registrierung der Hunde
-Die mit der Kennzeichnung erhobenen Daten werden durch die Animal Identity Service AG (Anis) in einer Datenbank erfasst. Sie sind der Anis von den kennzeichnenden
-Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert.
+Die mit der Kennzeichnung erhobenen Daten werden durch die Identitas AG (Identitas)
+in einer zentralen Datenbank erfasst. Sie sind der Identitas von den kennzeichnenden
+Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert. *
 1
 
 § 7d *
 
 Meldepflicht
-Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Anis Adress- und Handänderungen innert zehn Tagen zu melden.
-Ebenso müssen sie den Tod eines Hundes melden.
+Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Identitas Adress- und Handänderungen innert zehn Tagen zu melden.
+Ebenso müssen sie den Tod eines Hundes melden. *
 1
 
 2
@@ -260,7 +261,9 @@ Erlass
 § 7b
 Titel 2
 § 7c
+§ 7c Abs. 1
 § 7d
+§ 7d Abs. 1
 §8
 §9
 § 10 Abs. 1, e.
@@ -283,7 +286,9 @@ Beschlussdatum
 04.12.2001
 01.12.2006
 01.12.2006
+10.11.2015
 01.12.2006
+10.11.2015
 01.12.2006
 01.12.2006
 01.12.2006
@@ -306,7 +311,9 @@ Inkrafttreten
 01.01.2002
 01.01.2007
 01.01.2007
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -329,7 +336,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -352,7 +361,9 @@ G 2006 373
 G 2001 476
 G 2006 373
 G 2006 373
+G 2015 319
 G 2006 373
+G 2015 319
 G 2006 373
 G 2006 373
 G 2006 373
@@ -386,6 +397,8 @@ Beschlussdatum
 01.12.2006
 01.12.2006
 01.12.2006
+10.11.2015
+10.11.2015
 
 Inkrafttreten
 01.01.1974
@@ -409,6 +422,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -432,6 +447,8 @@ Titel 2
 § 10 Abs. 1, e.
 § 10 Abs. 1, f.
 § 11
+§ 7c Abs. 1
+§ 7d Abs. 1
 
 Änderung
 Erstfassung
@@ -452,6 +469,8 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -478,3 +497,5 @@ G 2006 373
 G 2006 373
 G 2006 373
 G 2006 373
+G 2015 319
+G 2015 319
