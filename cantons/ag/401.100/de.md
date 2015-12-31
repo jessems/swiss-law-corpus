@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2079/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2015)
+Vom 17.03.1981 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -171,6 +171,12 @@ beschliesst:
 ###### § 15 \* Besondere schulische Bedürfnisse
 
 <sup>1</sup> Für Kinder, die den Anforderungen einer 1. Primarklasse voraussichtlich noch nicht zu genügen vermögen und für die ein Unterricht gemäss Absatz 2 oder eine Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden. \*
+
+<sup>1<sup>bis</sup></sup> Für Asyl suchende Kinder und Jugendliche in kantonalen Grossunterkünften sind vor Ort in der Regel altersgemischte Abteilungen zu bilden. \*
+
+<sup>1<sup>ter</sup></sup> Asyl suchende Kinder und Jugendliche ausserhalb von Grossunterkünften werden während der ersten Monate ihres Aufenthalts in Einschulungsvorbereitungskursen auf den Übertritt in Regelklassen vorbereitet. \*
+
+<sup>1<sup>quater</sup></sup> Der Kanton übernimmt die Finanzierung der erforderlichen Infrastruktur, des Personals und der Schulleitung gemäss den Absätzen 1<sup>bis</sup> und 1<sup>ter</sup>. Er unterstützt die Standortgemeinden besonders in fachlichen und organisatorischen Fragen. \*
 
 <sup>2</sup> Schülerinnen und Schüler, die insbesondere infolge von Lernschwierigkeiten dem ordentlichen Unterricht nicht zu folgen vermögen und für die eine Sonderschulung nicht angezeigt ist, sind im Kindergarten mit heilpädagogischer Unterstützung und an Primarschule und Oberstufe in Kleinklassen oder mit heilpädagogischer Unterstützung in tragfähigen Regelklassen zu fördern. \*
 
@@ -1154,6 +1160,9 @@ Bd. 10 S. 529
 | 20.11.2013 | 01.08.2014 | § 15a | eingefügt | 2014/3-06 |
 | 02.07.2014 | 01.08.2015 | § 13b | eingefügt | 2015/2-02 |
 | 02.07.2014 | 01.08.2014 | § 57a Abs. 1 | geändert | 2014/4-12 |
+| 05.05.2015 | 01.01.2016 | § 15 Abs. 1<sup>bis</sup> | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 15 Abs. 1<sup>ter</sup> | eingefügt | 2015/6-02 |
+| 05.05.2015 | 01.01.2016 | § 15 Abs. 1<sup>quater</sup> | eingefügt | 2015/6-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1207,6 +1216,9 @@ Bd. 10 S. 529
 | § 14a | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 15 | 17.03.1998 | 01.10.2000 | totalrevidiert | 1998 S. 175, 2000 S. 111 |
 | § 15 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 15 Abs. 1<sup>bis</sup> | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 15 Abs. 1<sup>ter</sup> | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
+| § 15 Abs. 1<sup>quater</sup> | 05.05.2015 | 01.01.2016 | eingefügt | 2015/6-02 |
 | § 15 Abs. 2 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 131 |
 | § 15 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 15 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
