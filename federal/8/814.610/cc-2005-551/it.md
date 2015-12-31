@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/551"
 title: "Ordinanza del 22 giugno 2005 sul traffico di rifiuti (OTRif)"
 short: "OTRif"
 lang: "it"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-551-20140501-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-551-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul traffico di rifiuti
 814.610
 
 (OTRif)
-del 22 giugno 2005 (Stato 1° maggio 2014)
+del 22 giugno 2005 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30b capoverso 1, 30f capoversi 1–3, 30g capoverso 1,
@@ -65,6 +65,11 @@ b.
 
 per le acque di scarico che possono essere rilasciate nella canalizzazione;
 
+c.
+
+per i rifiuti radioattivi che sottostanno alla legislazione sulla radioprotezione
+o a quella sull’energia nucleare;
+
 RU 2005 4199
 1
 RS 814.01
@@ -79,12 +84,8 @@ Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 
 1
 
 814.610
-c.
 
 Protezione dell’equilibrio ecologico
-
-per i rifiuti radioattivi che sottostanno alla legislazione sulla radioprotezione
-o a quella sull’energia nucleare;
 
 d.5 per i sottoprodotti di origine animale secondo l’ordinanza del 23 giugno
 20046 concernente l’eliminazione dei sottoprodotti di origine animale.
@@ -113,16 +114,6 @@ elenco dei metodi di smaltimento. A tal fine, tiene conto degli elenchi dei rifi
 dei metodi di smaltimento della Comunità europea9 e della Convenzione di Basilea.10
 2 Nell’elenco dei rifiuti designa quali:
 
-5
-6
-7
-8
-9
-
-10
-
-2
-
 a.
 
 rifiuti speciali: i rifiuti il cui smaltimento rispettoso dell’ambiente richiede, a
@@ -134,6 +125,22 @@ b.
 altri rifiuti soggetti a controllo: i rifiuti il cui smaltimento rispettoso
 dell’ambiente richiede, a causa della loro composizione o delle loro proprietà fisico-chimiche o biologiche, un numero limitato di specifiche misure
 tecnico-organizzative, anche per quanto riguarda il traffico in Svizzera.
+
+Art. 3
+
+Definizioni
+
+1 Sono considerate aziende fornitrici le imprese e i servizi di autorità che conse-
+
+gnano i loro rifiuti ad altre unità locali o a terzi. Le imprese di smaltimento che tra5
+6
+7
+8
+9
+
+10
+
+2
 
 Introdotta dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
 [RU 2004 3079, 2005 4199 all. 3 n. II 9, 2006 5217 all. n. 6, 2007 2711 n. II 2, 2008 1189
@@ -154,17 +161,9 @@ Nuovo testo giusta il n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 201
 
 Traffico di rifiuti. O
 
-Art. 3
-
 814.610
 
-Definizioni
-
-1 Sono considerate aziende fornitrici le imprese e i servizi di autorità che conse-
-
-gnano i loro rifiuti ad altre unità locali o a terzi. Le imprese di smaltimento che trasferiscono i rifiuti ad altre unità locali o a terzi ai fini dello smaltimento sono considerate anch’esse aziende fornitrici. Non sono considerate aziende fornitrici le
-aziende e i relativi servizi di autorità che si limitano a trasportare rifiuti per conto di
-terzi.
+sferiscono i rifiuti ad altre unità locali o a terzi ai fini dello smaltimento sono considerate anch’esse aziende fornitrici. Non sono considerate aziende fornitrici le aziende e i relativi servizi di autorità che si limitano a trasportare rifiuti per conto di terzi.
 2 Sono considerate imprese di smaltimento le imprese che prendono in consegna i
 
 rifiuti ai fini dello smaltimento nonché i posti di raccolta gestiti dai Cantoni o dai
@@ -222,19 +221,21 @@ b.
 c.
 
 non aumenta il carico ambientale.
+
+4 Le imprese di smaltimento possono miscelare o diluire rifiuti speciali ai fini della
+
+consegna se ciò non avviene allo scopo di assoggettare i rifiuti a prescrizioni meno
+severe riducendo il tenore di sostanze nocive.
+
 3
 
 814.610
 
 Protezione dell’equilibrio ecologico
 
-4 Le imprese di smaltimento possono miscelare o diluire rifiuti speciali ai fini della
-
-consegna se ciò non avviene allo scopo di assoggettare i rifiuti a prescrizioni meno
-severe riducendo il tenore di sostanze nocive.
 5 Per la miscelazione e la diluizione di altri rifiuti soggetti a controllo si applicano le
 
-prescrizioni dell’ordinanza tecnica del 10 dicembre 199011 sui rifiuti.
+prescrizioni dell’ordinanza del 4 dicembre 201511 sui rifiuti.12
 Art. 6
 
 Moduli di accompagnamento per rifiuti speciali
@@ -264,7 +265,7 @@ destinati al deposito intermedio presso un’altra unità locale della stessa
 impresa se si tratta di prodotti che l’impresa fornisce nella vendita al minuto
 e riprende come rifiuti dalle economie domestiche;
 
-d.12 raccolti presso aziende fornitrici e avviati allo smaltimento su incarico del
+d.13 raccolti presso aziende fornitrici e avviati allo smaltimento su incarico del
 Cantone se si tratta di prodotti che le imprese forniscono nella vendita al
 minuto e riprendono come rifiuti dalle economie domestiche;
 e.
@@ -284,19 +285,16 @@ Etichettatura dei rifiuti speciali
 1 Le aziende fornitrici devono apporre sugli imballaggi adibiti al trasporto di rifiuti
 
 speciali le seguenti indicazioni:
-a.
+
 11
 12
+13
 
 4
 
+a.
+
 le diciture «rifiuti speciali», «déchets spéciaux» e «Sonderabfälle»;
-
-RS 814.600
-Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
-(RU 2014 193).
-
-Traffico di rifiuti. O
 
 b.
 
@@ -305,6 +303,13 @@ il codice o la designazione dei rifiuti secondo l’elenco dei rifiuti;
 c.
 
 il numero del modulo di accompagnamento.
+RS 814.600
+Nuovo testo giusta il n. 8 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
+Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
+(RU 2014 193).
+
+Traffico di rifiuti. O
 
 814.610
 
@@ -331,7 +336,7 @@ rifiuti soggetti a controllo;
 b.
 
 le imprese che ricevono esclusivamente pile o accumulatori che sono tenute
-a riprendere secondo l’allegato 2.15 dell’ordinanza del 18 maggio 200513
+a riprendere secondo l’allegato 2.15 dell’ordinanza del 18 maggio 200514
 sulla riduzione dei rischi inerenti ai prodotti chimici e che si limitano a depositare in modo provvisorio tali pile o accumulatori;
 
 c.
@@ -358,7 +363,7 @@ Domanda d’autorizzazione
 
 La domanda d’autorizzazione deve comprendere indicazioni:
 
-13
+14
 
 a.
 
@@ -414,7 +419,7 @@ l’impiego di determinati impianti e infrastrutture nonché il ricorso a person
 anni.
 4 L’autorità cantonale invia senza indugio una copia dell’autorizzazione all’Ufficio
 
-federale dell’ambiente (UFAM).14
+federale dell’ambiente (UFAM).15
 Art. 11
 
 Controllo al momento della ricezione di rifiuti speciali
@@ -439,17 +444,17 @@ indicazioni richieste secondo l’allegato 1; d’intesa con l’azienda fornitr
 
 smaltimento può ricevere i rifiuti anche presso la sede dell’azienda fornitrice se si
 tratta di rifiuti di produzione di composizione nota e invariata, generati regolarmente
-preso detta sede.15
+preso detta sede.16
 4 Se constata che non è autorizzata a ricevere i rifiuti speciali o che i rifiuti non
 
 corrispondono alle indicazioni riportate sui moduli di accompagnamento, l’impresa
 di smaltimento rispedisce i rifiuti all’azienda fornitrice o, d’intesa con tale azienda,
 si occupa della loro consegna a un terzo autorizzato. In caso di pericolo per
-l’ambiente, informa l’autorità cantonale.16
+l’ambiente, informa l’autorità cantonale.17
 
-14
 15
 16
+17
 
 6
 
@@ -461,7 +466,7 @@ Introdotto dal n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2
 
 Traffico di rifiuti. O
 
-Art. 1217
+Art. 1218
 
 814.610
 
@@ -536,7 +541,7 @@ i rifiuti sono etichettati secondo le prescrizioni dell’articolo 7.
 
 compilare i moduli di accompagnamento con le indicazioni richieste
 secondo l’allegato 1.
-17
+18
 
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6259).
@@ -562,7 +567,7 @@ Art. 14
 1 L’esportazione di rifiuti secondo la Convenzione di Basilea è consentita soltanto
 
 verso Stati che:
-a.18 sono membri dell’OCSE o dell’UE; e
+a.19 sono membri dell’OCSE o dell’UE; e
 b.
 
 sono Parti alla Convenzione di Basilea o con i quali è stato concluso un
@@ -574,8 +579,8 @@ da Stati che sono Parti alla Convenzione stessa o con i quali è stato concluso 
 accordo secondo l’articolo 11 della Convenzione di Basilea.
 3 Sono considerati rifiuti secondo la Convenzione di Basilea:
 
-18
 19
+20
 
 8
 
@@ -595,7 +600,7 @@ Basilea e presentano una proprietà pericolosa secondo l’allegato III di
 tale Convenzione,
 2. sono rifiuti secondo l’allegato II o l’allegato VIII della Convenzione di
 Basilea,
-3.19 sono rifiuti secondo la lista ambra dei rifiuti della decisione del Consiglio dell’OCSE.
+3.20 sono rifiuti secondo la lista ambra dei rifiuti della decisione del Consiglio dell’OCSE.
 
 Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
 (RU 2014 193).
@@ -611,7 +616,7 @@ Art. 15
 
 Obbligo d’autorizzazione
 
-1 Chi esporta rifiuti necessita di un’autorizzazione dell’UFAM20. Una copia di tale
+1 Chi esporta rifiuti necessita di un’autorizzazione dell’UFAM21. Una copia di tale
 
 autorizzazione va presentata alla dogana svizzera al passaggio del confine.
 2 Non necessita di un’autorizzazione chi esporta rifiuti:
@@ -630,7 +635,7 @@ b.
 
 in uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti
 esportati per verificare le possibilità tecniche di smaltimento; è consentita
-soltanto l’esportazione della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.21
+soltanto l’esportazione della quantità di campioni necessaria e i singoli campioni non possono superare 25 kg.22
 
 3 Il DATEC stabilisce in un’ordinanza i metodi di smaltimento che vengono consi-
 
@@ -640,20 +645,20 @@ derati come riciclaggio; a tal fine si basa sulla Convenzione di Basilea.
 può effettuare un’esportazione non soggetta ad autorizzazione
 secondo il capoverso 2 soltanto se si è previamente procurato i documenti dai quali
 risulta che il riciclaggio previsto è rispettoso dell’ambiente. L’esportatore deve conservare i documenti per almeno un anno a decorrere dalla data d’esportazione.
-Art. 1622
+Art. 1623
 
 Domanda
 
 1 La domanda di autorizzazione all’esportazione deve includere la documentazione
 
 seguente:
-a.23 la prova che sono soddisfatte le condizioni per l’autorizzazione all’esportazione di cui all’articolo 17 lettere a–f;
-
-20
+a.24 la prova che sono soddisfatte le condizioni per l’autorizzazione all’esportazione di cui all’articolo 17 lettere a–f;
 
 21
+
 22
 23
+24
 
 b.
 
@@ -691,7 +696,7 @@ Stati di transito.
 4 L’UFAM informa della ricezione della domanda il Cantone in cui si trovano i
 
 rifiuti notificati per l’esportazione.
-Art. 1724
+Art. 1725
 
 Condizioni per l’autorizzazione all’esportazione
 
@@ -704,14 +709,14 @@ b.
 
 lo smaltimento è rispettoso dell’ambiente e corrisponde allo stato della tecnica;
 
-c.
-
-lo smaltimento di rifiuti urbani, scorie dell’incenerimento dei rifiuti urbani,
-rifiuti provenienti dalla manutenzione pubblica delle strade e dagli impianti
-pubblici di depurazione delle acque di scarico nonché rifiuti edili combustibili non selezionati non è possibile in Svizzera oppure l’esportazione dei
-rifiuti è prevista nell’ambito di una collaborazione regionale transfrontaliera
-disciplinata contrattualmente;
-
+c.26 lo smaltimento dei rifiuti indicati qui di seguito non è possibile in Svizzera
+oppure ne è prevista l’esportazione nell’ambito di una collaborazione regionale transfrontaliera disciplinata contrattualmente:
+1. rifiuti urbani e rifiuti di composizione analoga provenienti da imprese,
+2. scorie provenienti da impianti in cui vengono inceneriti rifiuti urbani o
+rifiuti di composizione analoga,
+3. rifiuti provenienti dalla manutenzione pubblica delle strade e dagli
+impianti pubblici di depurazione delle acque di scarico,
+4. rifiuti edili combustibili non selezionati;
 d.
 
 i rifiuti non sono esportati per essere conferiti in discarica; è eccettuata
@@ -727,31 +732,33 @@ e.
 sono stati rilasciati i consensi dello Stato importatore e degli Stati di transito
 necessari secondo la Convenzione di Basilea e la decisione OCSE;
 
-f.25 è fornita una sufficiente garanzia finanziaria secondo l’articolo 20.
+f.27 è fornita una sufficiente garanzia finanziaria secondo l’articolo 20.
+
+25
+26
+27
+
+10
+
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+Nuovo testo giusta il n. 8 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
+Introdotta dal n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
+
+Traffico di rifiuti. O
+
 Art. 18
+
+814.610
 
 Limitazione della durata delle autorizzazioni
 
 1 L’UFAM rilascia l’autorizzazione per un periodo massimo di un anno.
 2 Se l’impresa di smaltimento con sede nello Stato importatore dispone di un con-
 
-senso preliminare di importazione secondo il capitolo II D cifra 2 caso 2 della deci-
-
-24
-25
-
-10
-
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-Introdotta dal n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014 (RU 2014 193).
-
-Traffico di rifiuti. O
-
-814.610
-
-sione del Consiglio dell’OCSE, l’UFAM può rilasciare l’autorizzazione per un
-periodo massimo di tre anni.26
+senso preliminare di importazione secondo il capitolo II D cifra 2 caso 2 della decisione del Consiglio dell’OCSE, l’UFAM può rilasciare l’autorizzazione per un
+periodo massimo di tre anni.28
 Art. 19
 
 Termini di disbrigo e informazione del Cantone interessato
@@ -769,7 +776,7 @@ decisione al più tardi entro cinque giorni dalla ricezione del parere dello Sta
 3 L’UFAM invia una copia della decisione al Cantone in cui si trovano i rifiuti noti-
 
 ficati per l’esportazione.
-Art. 2027
+Art. 2029
 
 Garanzia finanziaria
 
@@ -801,17 +808,9 @@ dell’autorizzazione e per i successivi 360 giorni. L’UFAM svincola la garanz
 finanziaria su richiesta dell’esportatore se quest’ultimo, attraverso la prova dello
 smaltimento secondo l’allegato 2 numero 1 lettera e, dimostra che lo smaltimento
 dei rifiuti all’estero ha avuto luogo.
-Art. 21
 
-Obbligo di informazione
-
-Se un esportatore viene a conoscenza che lo smaltimento dei rifiuti da lui esportati
-non può essere eseguito conformemente all’autorizzazione rilasciatagli o che detto
-smaltimento subirà un ritardo importante, deve informare senza indugio l’UFAM di
-tale fatto.
-
-26
-27
+28
+29
 
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6259).
@@ -821,8 +820,16 @@ Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 201
 11
 
 814.610
+Art. 21
 
 Protezione dell’equilibrio ecologico
+
+Obbligo di informazione
+
+Se un esportatore viene a conoscenza che lo smaltimento dei rifiuti da lui esportati
+non può essere eseguito conformemente all’autorizzazione rilasciatagli o che detto
+smaltimento subirà un ritardo importante, deve informare senza indugio l’UFAM di
+tale fatto.
 
 Sezione 3: Importazione
 Art. 22
@@ -849,13 +856,18 @@ b.
 da uno Stato membro dell’OCSE o dell’UE se si tratta di campioni di rifiuti
 importati per verificare le possibilità tecniche di smaltimento; è consentita
 soltanto l’importazione della quantità di campioni necessaria e i singoli
-campioni non possono superare 25 kg.28
+campioni non possono superare 25 kg.30
 
-Art. 2329
+Art. 2331
 
 Condizioni per il rilascio del consenso
 
 1 L’UFAM rilascia il consenso all’importazione se:
+
+30
+31
+
+12
 
 a.
 
@@ -878,6 +890,15 @@ d.
 l’importazione dei rifiuti non è contraria alla pianificazione cantonale dei
 rifiuti;
 
+Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
+(RU 2014 193).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+
+Traffico di rifiuti. O
+
+814.610
+
 e.
 
 l’impresa di smaltimento dispone delle autorizzazioni corrispondenti;
@@ -893,21 +914,7 @@ l’impresa di smaltimento secondo l’allegato 2.
 
 2 L’UFAM chiede preliminarmente il parere dei Cantoni interessati.
 
-28
-29
-
-12
-
-Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
-(RU 2014 193).
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-
-Traffico di rifiuti. O
-
-Art. 2430
-
-814.610
+Art. 2432
 
 Limitazione della durata del consenso
 
@@ -952,10 +959,7 @@ Art. 28
 Dichiarazione attestante lo smaltimento
 
 Nel modulo di accompagnamento l’impresa di smaltimento deve attestare all’esportatore, alle autorità competenti dello Stato esportatore e degli Stati di transito nonché
-all’UFAM entro 30 giorni dalla fine dello smaltimento, e comunque al più tardi entro un anno dal conferimento dei rifiuti, che lo smaltimento di tali rifiuti è avvenuto
-in modo rispettoso dell’ambiente.
-
-30
+all’UFAM entro 30 giorni dalla fine dello smaltimento, e comunque al più tardi en32
 
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6259).
@@ -966,6 +970,9 @@ Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 
 
 Protezione dell’equilibrio ecologico
 
+tro un anno dal conferimento dei rifiuti, che lo smaltimento di tali rifiuti è avvenuto
+in modo rispettoso dell’ambiente.
+
 Sezione 4: Transito
 Art. 29
 
@@ -974,7 +981,7 @@ Controllo al momento del transito
 1 I rifiuti possono transitare dalla Svizzera soltanto se il transito è stato notificato
 
 all’UFAM e se questi non lo ha vietato entro 30 giorni dalla conferma dell’avvenuta
-ricezione del modulo di notifica da parte dell’autorità competente dello Stato importatore.31
+ricezione del modulo di notifica da parte dell’autorità competente dello Stato importatore.33
 1bis Non è necessaria nessuna notifica per il transito di rifiuti destinati al riciclaggio:
 
 a.
@@ -983,7 +990,7 @@ secondo la lista verde dei rifiuti della decisione del Consiglio dell’OCSE; e
 
 b.
 
-secondo l’allegato IX della Convenzione di Basilea.32
+secondo l’allegato IX della Convenzione di Basilea.34
 
 2 L’UFAM conferma all’esportatore e alle autorità competenti all’estero, entro tre
 
@@ -1015,38 +1022,36 @@ Moduli di notifica e di accompagnamento
 
 relativi moduli di notifica e di accompagnamento internazionali previsti dai seguenti
 atti normativi:
-a.
 
-Convenzione di Basilea;
-
-b.33 allegato 8 della decisione del Consiglio dell’OCSE; o
-c.34 allegato I A e I B del regolamento (CE) n. 1013/200635.
-31
-32
 33
 34
 35
 
 14
 
+a.
+
+Convenzione di Basilea;
+
+b.35
+
+allegato 8 della decisione del Consiglio dell’OCSE; o
+
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6259).
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
 Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6259).
-Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
-(RU 2014 193).
-Regolamento (CE) n. 1013/2006 del Parlamento europeo e del Consiglio, del
-14 giu. 2006, relativo alle spedizioni di rifiuti, GU L 190 del 12.7.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 255/2013, GU L 79 del 21.03.2013, pag. 19.
 
 Traffico di rifiuti. O
 
 814.610
 
+c.36 allegato I A e I B del regolamento (CE) n. 1013/200637.
 2 L’UFAM mette a disposizione in una banca dati elettronica i moduli di notifica e
 
 di accompagnamento della Convenzione di Basilea e della decisione del Consiglio
-dell’OCSE.36
+dell’OCSE.38
 3 Chi esporta rifiuti deve:
 
 a.
@@ -1097,8 +1102,29 @@ o il transito di rifiuti non devono essere notificati all’UFAM.
 
 2 o l’articolo 22 capoverso 2 deve allegarvi il modulo debitamente compilato di cui
 all’allegato VII del regolamento (CE) n. 1013/2006 sempre che i rifiuti pesino oltre
-20 kg.37
+20 kg.39
+
+36
+37
+
+38
+39
+
+Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
+(RU 2014 193).
+Regolamento (CE) n. 1013/2006 del Parlamento europeo e del Consiglio, del
+14 giu. 2006, relativo alle spedizioni di rifiuti, GU L 190 del 12.7.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 255/2013, GU L 79 del 21.03.2013, pag. 19.
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
+(RU 2014 193).
+
+15
+
+814.610
 Art. 32
+
+Protezione dell’equilibrio ecologico
 
 Etichettatura dei rifiuti speciali
 
@@ -1109,20 +1135,6 @@ nel Paese d’origine, in lingua italiana, francese, tedesca o inglese.
 2 I rifiuti speciali che vengono esportati devono essere etichettati secondo l’artico-
 
 lo 7 per il trasporto in territorio svizzero.
-36
-37
-
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 1° mag. 2014
-(RU 2014 193).
-
-15
-
-814.610
-
-Protezione dell’equilibrio ecologico
-
 3 La responsabilità dell’etichettatura incombe:
 
 a.
@@ -1177,6 +1189,13 @@ In caso di traffico illecito
 
 l’esportatore il cui comportamento al momento dell’esportazione dei rifiuti è considerato un traffico illecito secondo l’articolo 9 paragrafo 1 della Convenzione di
 Basilea a riprendere i rifiuti.
+
+16
+
+Traffico di rifiuti. O
+
+814.610
+
 2 L’UFAM dispone la ripresa dei rifiuti al più tardi 30 giorni dopo la ricezione della
 
 segnalazione completa o entro un termine più lungo concordato tra le autorità interessate.
@@ -1188,13 +1207,7 @@ all’estero in modo rispettoso dell’ambiente.
 
 un anno dopo che è venuto a conoscenza dell’esportazione contraria alle prescrizioni
 e non più di dieci anni dopo tale esportazione.
-16
-
-Traffico di rifiuti. O
-
 Art. 35
-
-814.610
 
 Segnalazione
 
@@ -1240,7 +1253,13 @@ Esecuzione da parte dei Cantoni e della Confederazione
 
 L’esecuzione della presente ordinanza compete ai Cantoni, salvo che detta ordinanza
 non la deleghi alla Confederazione.
+
+17
+
+814.610
 Art. 38
+
+Protezione dell’equilibrio ecologico
 
 Coordinamento tra le autorità federali
 
@@ -1250,13 +1269,7 @@ il consenso di diverse autorità federali, queste ultime coordinano le loro proc
 2 In questi casi l’UFAM può rilasciare un’autorizzazione o un consenso secondo la
 
 presente ordinanza soltanto previa autorizzazione o consenso dell’altra autorità federale.
-
-17
-
-814.610
-Art. 3938
-
-Protezione dell’equilibrio ecologico
+Art. 3940
 
 Aiuti all’esecuzione
 
@@ -1275,11 +1288,11 @@ un’autorizzazione.
 loro regione adempiano ai loro obblighi di notifica.
 3 Forniscono sostegno agli uffici doganali nell’ambito del prelievo e dell’analisi di
 
-campioni di rifiuti.39
+campioni di rifiuti.41
 4 Se è prevista la ripresa dei rifiuti secondo la presente ordinanza, i Cantoni compe-
 
 tenti secondo il capoverso 5 provvedono allo smaltimento dei rifiuti rispettoso
-dell’ambiente.40
+dell’ambiente.42
 5 La competenza per lo smaltimento dei rifiuti spetta:
 
 a.
@@ -1288,7 +1301,7 @@ al Cantone da cui provengono i rifiuti;
 
 b.
 
-al Cantone in cui ha sede il detentore dei rifiuti se l’origine dei rifiuti è sconosciuta o se i rifiuti provengono da più Cantoni, oppure al Cantone di confine se il detentore ha sede all’estero.41
+al Cantone in cui ha sede il detentore dei rifiuti se l’origine dei rifiuti è sconosciuta o se i rifiuti provengono da più Cantoni, oppure al Cantone di confine se il detentore ha sede all’estero.43
 
 Art. 41
 
@@ -1300,13 +1313,24 @@ i dati relativi all’esportazione di rifiuti speciali.
 2 Per ogni esportazione di rifiuti speciali l’UFAM registra nella banca dati i seguenti
 
 dati:
-
-38
-39
 40
 41
+42
+43
 
 18
+
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
+
+Traffico di rifiuti. O
+
+814.610
 
 a.
 
@@ -1328,17 +1352,6 @@ il metodo di smaltimento utilizzato;
 e.
 
 il numero del modulo di accompagnamento.
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6259).
-
-Traffico di rifiuti. O
-
-814.610
 
 3 I Cantoni hanno accesso ai dati che li riguardano.
 
@@ -1402,23 +1415,16 @@ b.
 all’esportazione o all’importazione di rifiuti in assenza dell’autorizzazione o
 del consenso dell’UFAM necessari secondo la presente ordinanza.
 
-3 Se si oppongono all’esportazione, all’importazione o al transito di rifiuti, gli uffici
-doganali informano l’UFAM. Questi decide in merito alla ripresa o al respingimento
-dei rifiuti.42
-4 …43
-
-42
-43
-
-Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6259).
-Abrogato dal n. I dell’O del 11 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6259).
-
 19
 
 814.610
 
 Protezione dell’equilibrio ecologico
+
+3 Se si oppongono all’esportazione, all’importazione o al transito di rifiuti, gli uffici
+doganali informano l’UFAM. Questi decide in merito alla ripresa o al respingimento
+dei rifiuti.44
+4 …45
 
 Capitolo 5: Disposizioni finali
 Art. 44
@@ -1436,11 +1442,11 @@ ordinanza rimangono valide fino alla loro scadenza:
 a.
 
 le autorizzazioni secondo l’articolo 16 dell’ordinanza del 12 novembre
-198644 sul traffico dei rifiuti speciali;
+198646 sul traffico dei rifiuti speciali;
 
 b.
 
-le autorizzazioni secondo l’articolo 7 dell’ordinanza del 14 gennaio 199845
+le autorizzazioni secondo l’articolo 7 dell’ordinanza del 14 gennaio 199847
 concernente la restituzione, la ripresa e lo smaltimento degli apparecchi elettrici ed elettronici.
 
 2 Le autorizzazioni per l’esportazione di rifiuti rilasciate dall’UFAM prima dell’entrata in vigore della presente ordinanza rimangono valide fino alla loro scadenza,
@@ -1459,16 +1465,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 44
 45
+46
+47
 
 20
 
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6259).
+Abrogato dal n. I dell’O del 11 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6259).
 [RU 1987 55, 2005 2695 n. II 12]
 RS 814.620
 
-814.610
-
 Traffico di rifiuti. O
 
+814.610
 Allegato 1
 (art. 6 cpv. 1, 11 cpv. 2, 13 cpv. 1 e 2)
 
@@ -1545,7 +1555,7 @@ successivamente.
 
 1.7
 
-L’UFAM stabilisce la forma dei moduli di accompagnamento46.
+L’UFAM stabilisce la forma dei moduli di accompagnamento48.
 
 2
 
@@ -1585,7 +1595,7 @@ Sui moduli di accompagnamento collettivi vanno riportate le seguenti indicazioni
 3. la data del trasporto,
 4. il nome e l’indirizzo del trasportatore,
 
-46
+48
 
 22
 
@@ -1716,14 +1726,14 @@ Allegato 3
 
 Abrogazione e modifica del diritto previgente
 I
-L’ordinanza del 12 novembre 198647 sul traffico dei rifiuti speciali (OTRS) è abrogata.
+L’ordinanza del 12 novembre 198649 sul traffico dei rifiuti speciali (OTRS) è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-…48
+…50
 
-47
-48
+49
+50
 
 [RU 1987 55, 1991 196 art. 47 n. 1 1981 n. II 1, 1992 1749 n. II 5, 1995 5505 n. II 1,
 1996 903, 2005 2695 n. II 12]
