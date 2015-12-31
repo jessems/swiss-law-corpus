@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.125.2.1"
 title: "RÈGLEMENT fixant les émoluments perçus par le Service de la viticulture et la Commission de dégustation des vins d'appellation d'origine contrôlée"
 lang: "fr"
-version: "1996-03-06"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7a84c909-2ea2-4998-9245-da722d7fac7d/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/916.125.2.1?id=6bac955a-774d-4ede-a420-8770a95fd382"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22965"
 format: "portal-html"
 ---
@@ -21,17 +21,17 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 18 décembre 1934 chargeant le Conseil d'Etat de fixer, par voie d'arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d'Etat ou de ses départements[^1]
 
-vu l'article 19, alinéas 1 et 3, du règlement du 28 juin 1995 sur les appellations d'origine contrôlées des vins vaudois
+vu l'article 19, alinéas 1 et 3, du règlement du 28 juin 1995 sur les appellations d'origine contrôlées des vins vaudois[^2]
 
-vu le règlement du 3 juillet 1995 du Département de l'agriculture, de l'industrie et du commerce sur l'organisation et le fonctionnement de la Commission de dégustation des vins d'appellation d'origine contrôlée[^2]
+vu le règlement du 3 juillet 1995 du Département de l'agriculture, de l'industrie et du commerce sur l'organisation et le fonctionnement de la Commission de dégustation des vins d'appellation d'origine contrôlée
 
-vu les préavis du Département de l'agriculture, de l'industrie et du commerce et du Département de l'intérieur et de la santé publique
+vu les préavis du Département de l'agriculture, de l'industrie et du commerce et du Département de l'intérieur et de la santé publique[^3]
 
 arrête
 
-###### Art. 1[^3]
+###### Art. 1[^4]
 
-<sup>1</sup> Le Service de la viticulture perçoit des émoluments auprès des fournisseurs responsables dont les vins sont examinés par la Commission de dégustation des vins d'appellation d'origine contrôlée (ci-après : la commission).
+<sup>1</sup> Le service en charge de la viticulture perçoit des émoluments auprès des fournisseurs responsables dont les vins sont examinés par la Commission de dégustation des vins d'appellation d'origine contrôlée (ci-après : la commission).
 
 ###### Art. 2
 
@@ -52,7 +52,7 @@ arrête
 <sup>1</sup> Le Département de l'agriculture, de l'industrie et du commerce est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 [^1]: Loi du 18.12.1934 chargeant le Conseil d’Etat de fixer, par voie d’arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (BLV 172.55)
-[^2]: Non publié au RSV
-[^3]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^4]: Voir l'organigramme de l'Etat de Vaud
-[^5]: Règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
+[^2]: Règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^5]: Non publié au RSV
