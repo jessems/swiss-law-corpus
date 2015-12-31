@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.325"
 title: "Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48090/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242160/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9052"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Disposiziuns executivas tar l'ordinaziun executiva dal
 cussegl grond tar la lescha federala davart las materias
 explosivas dals 25 da mars 1977 (DER tar la lescha davart
 las materias explosivas)
-dals 20-12-1982 (versiun dals 01-01-2011)
+dals 20-12-1982 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 13 da l'ordinaziun executiva dal cussegl grond dals 28 da
-settember 1982 tar la lescha davart las materias explosivas 1)
+settember 1982 tar la lescha davart las materias explosivas1)
 relaschadas da la regenza ils 20 da december 1982
 
 1. Cumpetenza
@@ -33,21 +33,18 @@ na stattan a disposiziun naginas organisaziuns correspundentas. El maina ina
 glista davart talas organisaziuns;
 b)
 conceda permissiuns da vendita tenor ils artitgels 17 e 18 da l'ordinaziun
-davart las materias explosivas 2). Dumondas ston vegnir inoltradas a la polizia
+davart las materias explosivas2). Dumondas ston vegnir inoltradas a la polizia
 chantunala;
 c)
 reparta las permissiuns da vendita ed ils magasins da materias explosivas als
 suandantas secturs:
-1.
-sectur 1: districts: Alvra, Mantogna, Plaun, Oberlandquart, Plessur,
-Unterlandquart, Rain posteriur = 2 magasins per la vendita da materias
+1. * sectur 1: regiuns Alvra, Plaun, Partenz/Tavau, Plessur, Landquart,
+Viamala = 2 magasins per la vendita da materias explosivas;
+2. * sectur 2: regiun Surselva = 1 magasin per la vendita da materias
 explosivas;
-2.
-sectur 2: districts: Glogn, Rain anteriur = 1 magasin per la vendita da
-materias explosivas;
-3.
-sectur 3: districts: En, Malögia, Val Müstair = 2 magasins per la vendita
-da materias explosivas;
+3. * sectur 3: regiuns Engiadina bassa/Val Müstair, Malögia = 2 magasins
+per la vendita da materias explosivas;
+
 1)
 2)
 
@@ -59,12 +56,11 @@ CS 941.411
 1
 
 350.325
-4.
+4. *
 
-sectur 4: district: Moesa = 1 magasin per la vendita da materias
+sectur 4: regiun Moesa = 1 magasin per la vendita da materias
 explosivas;
-5.
-sectur 5: district: Bernina = 1 magasin per la vendita da materias
+5. * sectur 5: regiun Bernina = 1 magasin per la vendita da materias
 explosivas;
 d) * decida davart l'utilisaziun da materias explosivas ch'èn vegnidas confiscadas
 en moda administrativa. El po delegar questa incumbensa a la polizia
@@ -159,12 +155,12 @@ Controllas spezialas
 1
 Sche la purtadra u sch'il purtader da la permissiun ha dà in motiv giustifitgà a
 controllas spezialas, pon vegnir mess a quint 50 fin 200 francs per questas
-controllas1).
+controllas3).
 
 4. Procedura
 Art. 9 *
 
-1)
+3)
 
 …
 
@@ -180,9 +176,9 @@ Entrada en vigur
 Questas disposiziuns executivas entran en vigur ensemen cun l'ordinaziun
 executiva dal cussegl grond tar la lescha federala davart las materias explosivas
 (OECG tar la lescha federala davart las materias explosivas) dals 25 da mars 1977 e
-tar l'ordinaziun davart las materias explosivas dals 26 da mars 1980 2).
+tar l'ordinaziun davart las materias explosivas dals 26 da mars 19804).
 
-2)
+4)
 
 4
 
@@ -202,6 +198,11 @@ Conclus
 24-10-2006
 24-10-2006
 21-12-2010
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
 
 Entrada en vigur
 24-03-1983
@@ -214,6 +215,11 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -226,6 +232,11 @@ Art. 7
 Art. 1
 Art. 2
 Art. 9
+Art. 1 al. 1, c), 1.
+Art. 1 al. 1, c), 2.
+Art. 1 al. 1, c), 3.
+Art. 1 al. 1, c), 4.
+Art. 1 al. 1, c), 5.
 
 Modificaziun
 emprima versiun
@@ -238,11 +249,21 @@ aboliziun
 midada dal titel
 revisiun totala
 aboliziun
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 4284
 2006, 4284
 2010, 4814
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 
 5
 
@@ -253,6 +274,11 @@ Element
 relasch
 Art. 1
 Art. 1 al. 1
+Art. 1 al. 1, c), 1.
+Art. 1 al. 1, c), 2.
+Art. 1 al. 1, c), 3.
+Art. 1 al. 1, c), 4.
+Art. 1 al. 1, c), 5.
 Art. 1 al. 1, d)
 Art. 2
 Art. 4
@@ -267,6 +293,11 @@ Conclus
 20-12-1982
 24-10-2006
 27-10-1998
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
 27-10-1998
 24-10-2006
 27-10-1998
@@ -279,6 +310,11 @@ Entrada en vigur
 24-03-1983
 01-01-2007
 01-12-1998
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-12-1998
 01-01-2007
 01-12-1998
@@ -292,6 +328,11 @@ emprima versiun
 midada dal titel
 midada
 midada
+midada
+midada
+midada
+midada
+midada
 revisiun totala
 revisiun totala
 aboliziun
@@ -301,5 +342,10 @@ aboliziun
 
 Publicaziun en la CUL
 2006, 4284
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2006, 4284
 2010, 4814

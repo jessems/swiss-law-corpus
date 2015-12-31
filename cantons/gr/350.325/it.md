@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.325"
 title: "Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48090/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242160/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9052"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Disposizioni di attuazione dell'ordinanza d'esecuzione del
 Gran Consiglio della legge federale sugli esplosivi del 25
 marzo 1977 (Disp. della legge sugli esplosivi)
-del 20 dicembre 1982 (stato 1 gennaio 2011)
+del 20 dicembre 1982 (stato 1 gennaio 2016)
 
 emanate dal Governo il 20 dicembre 1982
 giusta l'art. 13 dell'ordinanza d'esecuzione del Gran Consiglio del 28 settembre 1982
@@ -34,19 +34,14 @@ rilascia le autorizzazioni di vendita di cui agli articoli 17 e 18 del'ordinanza
 sugli esplosivi.3) Le domande devono essere inoltrate alla Polizia cantonale;
 c)
 assegna le autorizzazioni di vendita e i depositi di esplosivi ai seguenti settori:
-1.
-Settore 1: Distretti: Albula, Heinzenberg, Imboden, Oberlandquart,
-Plessur, Unterlandquart, Hinterrhein = 2 depositivi di vendita di esplosivi
-2.
-Settore 2: Distretti: Glenner, Vorderrhein = 1 deposito di vendita di
-esplosivi
-3.
-Settore 3: Inn, Maloggia, Valle Monastero = 2 depositi di vendita di
-esplosivi
-4.
-Settore 4: Distretto: Moesa = 1 deposito di vendita di esplosivi
-5.
-Settore 5: Distretto: Bernina = 1 deposito di vendita di esplosivi;
+1. * Settore 1: regioni Albula, Imboden, Prättigau/Davos, Plessur, Landquart, Viamala = 2 depositi di vendita di esplosivi;
+2. * Settore 2: regione Surselva = 1 deposito di vendita di esplosivi;
+3. * Settore 3: regioni Engiadina Bassa/Val Müstair, Maloja = 2 depositi di
+vendita di esplosivi;
+4. * Settore 4: regione Moesa = 1 deposito di vendita di esplosivi;
+5. * Settore 5: regione Bernina = 1 deposito di vendita di esplosivi;
+d) * decide sull'uso di esplosivi amministrativamente assicurati. Esso può delegare
+questo compito alla Polizia cantonale.
 
 1)
 2)
@@ -61,8 +56,6 @@ RS 941.411
 1
 
 350.325
-d) * decide sull'uso di esplosivi amministrativamente assicurati. Esso può delegare
-questo compito alla Polizia cantonale.
 Art. 2 *
 Dipartimento delle finanze e dei comuni
 1
@@ -99,7 +92,7 @@ rilascia i certificati che attestano che il richiedente è persona degna di fede
 k)
 tiene gli schedari occorrenti
 l)
-revoca permessi di acquisto di esplosivi e sequestra permessi d'uso all'atten zione del Dipartimento;
+revoca permessi di acquisto di esplosivi e sequestra permessi d'uso all'attenzione del Dipartimento;
 m) può, nel caso che l'autorizzazione venga a mancare, garantire gli esplosivi a
 disposizione e quelli insufficientemente protetti o custoditi;
 n)
@@ -110,15 +103,14 @@ d'arte;
 o)
 rilascia autorizzazioni per la vendita di polvere da sparo sciolta da parte di privati, riservato il consenso dell'Intendenza federale del materiale di guerra.
 
-2
-
-350.325
 2. Disposizioni speciali
 Art. 4 *
 Vendita a bambini
 1
 È vietata la vendita di qualsiasi tipo di fuoco d'artificio ai bambini in età prescolastica.
+2
 
+350.325
 3. Tasse
 Art. 5 *
 
@@ -135,7 +127,7 @@ Art. 7 *
 Art. 8
 Controlli speciali
 1
-Per controlli speciali, per i quali il titolare dell'autorizzazione ha fornito un giustifi cato motivo, possono essere messi in conto da 50 a 200 franchi1).
+Per controlli speciali, per i quali il titolare dell'autorizzazione ha fornito un giustificato motivo, possono essere messi in conto da 50 a 200 franchi4).
 
 4. Procedura
 Art. 9 *
@@ -149,10 +141,10 @@ Entrata in vigore
 Le presenti disposizioni di attuazione entrano in vigore insieme con l'ordinanza
 d'esecuzione del Gran Consiglio della legge federale sugli esplosivi (OE della legge
 sugli esplosivi) del 25 marzo 1977 e dell'ordinanza sugli esplosivi del 26 marzo
-19802).
+19805).
 
-1)
-2)
+4)
+5)
 
 CSC 350.000
 Vedi CSC 350.320; vedi nota all'art. 14
@@ -173,6 +165,11 @@ Decisione
 24.10.2006
 24.10.2006
 21.12.2010
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 4
 
@@ -187,6 +184,11 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -199,6 +201,11 @@ Art. 7
 Art. 1
 Art. 2
 Art. 9
+Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, c), 2.
+Art. 1 cpv. 1, c), 3.
+Art. 1 cpv. 1, c), 4.
+Art. 1 cpv. 1, c), 5.
 
 Cambiamento
 prima versione
@@ -211,11 +218,21 @@ abrogazione
 modifica titolo
 revisione totale
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 4284
 2006, 4284
 2010, 4814
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 
 350.325
 
@@ -224,6 +241,11 @@ Elemento
 atto normativo
 Art. 1
 Art. 1 cpv. 1
+Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, c), 2.
+Art. 1 cpv. 1, c), 3.
+Art. 1 cpv. 1, c), 4.
+Art. 1 cpv. 1, c), 5.
 Art. 1 cpv. 1, d)
 Art. 2
 Art. 4
@@ -236,6 +258,11 @@ Decisione
 20.12.1982
 24.10.2006
 27.10.1998
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 27.10.1998
 24.10.2006
 27.10.1998
@@ -248,6 +275,11 @@ Entrata in vigore
 24.03.1983
 01.01.2007
 01.12.1998
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.12.1998
 01.01.2007
 01.12.1998
@@ -261,6 +293,11 @@ prima versione
 modifica titolo
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 revisione totale
 revisione totale
 abrogazione
@@ -270,6 +307,11 @@ abrogazione
 
 Rimando AGS
 2006, 4284
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2006, 4284
 2010, 4814
 
