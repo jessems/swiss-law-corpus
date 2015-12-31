@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "524.2"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "1999-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/524.2/versions/382/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/524.2/versions/1006/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2087"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition
 
-vom 05.01.1999 (Stand 01.01.1999)
+vom 05.01.1999 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 ###### Art. 3 Verwaltungsrechtspflege
 
-<sup>1</sup> Gegen Verfügungen des Polizeikommandos kann innert 20 Tagen Rekurs beim Departement Sicherheit und Justiz erhoben werden. Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über das Verwaltungsverfahren[^7].
+<sup>1</sup> Gegen Verfügungen des Polizeikommandos kann innert 20 Tagen Rekurs beim Departement Inneres und Sicherheit erhoben werden. Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über das Verwaltungsverfahren[^7]. \*
 
-<sup>2</sup> Gegen Verfügungen des Departements Sicherheit und Justiz kann innert 30 Tagen Beschwerde beim Verwaltungsgericht eingereicht werden[^8].
+<sup>2</sup> Gegen Verfügungen des Departements Inneres und Sicherheit kann innert 30 Tagen Beschwerde beim Obergericht eingereicht werden[^8]. \*
 
 ###### Art. 4 Aufhebung geltenden Rechts
 
@@ -52,12 +52,16 @@ Lf. Nr. / Abl. 703
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 05.01.1999 | 01.01.1999 | Erlass | Erstfassung | 703 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 05.01.1999 | 01.01.1999 | Erstfassung | 703 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Waffengesetz (WG; SR 514.54)
 [^2]: KV (bGS 111.1)
