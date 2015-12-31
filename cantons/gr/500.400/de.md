@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.400"
 title: "Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/45719/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8534"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über öffentliche Schutzimpfungen gegen
 übertragbare Krankheiten (Impfgesetz)
-Vom 13. Oktober 1957 (Stand 1. Dezember 2012)
+Vom 13. Oktober 1957 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 13. Oktober 19571)
 Art. 1
@@ -31,7 +31,8 @@ Art. 3
 1
 Die öffentlichen Impfungen werden als Reihenimpfungen organisiert.
 2
-Das Sanitätsdepartement bestimmt das Impfprogramm. Es bezeichnet im Einvernehmen mit den Gemeinden die Impfärzte und die Impforte.
+Das Departement für Justiz, Sicherheit und Gesundheit bestimmt das Impfprogramm. Es bezeichnet im Einvernehmen mit den Gemeinden die Impfärzte und die
+Impforte.
 3
 Die Gemeinden haben die nötigen Massnahmen zur Durchführung von öffentlichen
 Impfungen zu treffen. Es kann ihnen insbesondere die Führung von Impflisten, die
@@ -40,11 +41,7 @@ Art. 4
 Private Impfungen
 1
 Private Impfungen werden von diesem Gesetz nicht berührt.
-Art. 5
-Tuberkulose-Impfung
-1
-Der Kanton trägt die Kosten des öffentlichen Impfverfahrens gegen die Tuberkulose. Er kann die Impfwilligen zur Entrichtung eines Beitrages an die Durchleuchtung
-verhalten.
+
 1)
 
 B vom 18. April 1957, 141; GRP 1957, 125 und 130
@@ -54,11 +51,15 @@ B vom 18. April 1957, 141; GRP 1957, 125 und 130
 1
 
 500.400
+Art. 5
+Tuberkulose-Impfung
+1
+Der Kanton trägt die Kosten des öffentlichen Impfverfahrens gegen die Tuberkulose. Er kann die Impfwilligen zur Entrichtung eines Beitrages an die Durchleuchtung
+verhalten.
 2
-
 Die Durchführung von öffentlichen Impfungen gegen die Tuberkulose obliegt in
-der Regel dem schulärztlichen Dienst der Gemeinden 1). Das Sanitätsdepartement
-kann sie den anerkannten Organisationen der Tuberkulosefürsorge übertragen.
+der Regel dem schulärztlichen Dienst der Gemeinden 1). Das Departement für Justiz,
+Sicherheit und Gesundheit kann sie den anerkannten Organisationen der Tuberkulosefürsorge übertragen.
 Art. 6
 
 Öffentliche Polio-Impfung
@@ -85,16 +86,14 @@ Art. 9
 Private Polioimpfung
 1
 Um die privaten Impfungen gegen die Kinderlähmung ausserhalb des für öffentliche Reihenimpfungen geltenden Impfprogramms zu fördern, kann die Regierung
-den Impfstoff verbilligen. Das Sanitätsdepartement gibt den Impfstoff an die in
-Graubünden praktizierenden Ärzte ab. Es setzt die Bedingungen der Abgabe fest 3).
+den Impfstoff verbilligen. Das Departement für Justiz, Sicherheit und Gesundheit
+gibt den Impfstoff an die in Graubünden praktizierenden Ärzte ab. Es setzt die Be dingungen der Abgabe fest3).
 Art. 10
 Pocken-Impfung
 1
 Der Kanton organisiert öffentliche Schutzimpfungen gegen die Pocken. Er trägt die
-dabei entstehenden Kosten. Die Durchführung dieser Impfungen besorgen die Bezirksärzte.
-2
-Die Regierung kann nötigenfalls die Impfung gegen die Pocken für die Bevölkerung des ganzen Kantons oder einzelner Gebiete obligatorisch erklären.
-
+dabei entstehenden Kosten. Die Durchführung dieser Impfungen besorgen die
+Amtsärzte. *
 1)
 2)
 3)
@@ -103,10 +102,12 @@ Die Regierung kann nötigenfalls die Impfung gegen die Pocken für die Bevölker
 
 Vgl. dazu Regulativ der Regierung für den schulärztlichen Dienst, BR 421.750
 Vgl. dazu BrV über Bundesbeiträge nach Epidemiengesetz, SR 818.161.1
-Vgl. dazu Verfügung des Sanitätsdepartements über die Abgabe von Impfstoff gegen die
-epidemische Kinderlähmung, KA 1958, 238
+Vgl. dazu Verfügung des Departements für Justiz, Sicherheit und Gesundheit über die Abgabe von Impfstoff gegen die epidemische Kinderlähmung, KA 1958, 238
 
 500.400
+2
+
+Die Regierung kann nötigenfalls die Impfung gegen die Pocken für die Bevölkerung des ganzen Kantons oder einzelner Gebiete obligatorisch erklären.
 Art. 11
 Andere Impfungen
 1
@@ -149,23 +150,27 @@ AGS X, 295
 Beschluss
 13.10.1957
 19.10.2011
+13.01.2015
 
 4
 
 Inkrafttreten
 01.01.1958
 01.12.2012
+01.01.2016
 
 Element
 Erlass
 Art. 2
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
 totalrevidiert
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 500.400
 
@@ -173,20 +178,24 @@ AGS Fundstelle
 Element
 Erlass
 Art. 2
+Art. 10 Abs. 1
 
 Beschluss
 13.10.1957
 19.10.2011
+13.01.2015
 
 Inkrafttreten
 01.01.1958
 01.12.2012
+01.01.2016
 
 Änderung
 Erstfassung
 totalrevidiert
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 5
