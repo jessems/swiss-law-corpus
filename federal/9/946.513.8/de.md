@@ -5,18 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2015-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151116-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.513.8
 Verordnung
-über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren
-Überwachung auf dem Markt
+über das Inverkehrbringen von nach ausländischen
+technischen Vorschriften hergestellten Produkten und
+über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 16. November 2015)
+vom 19. Mai 2010 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -376,7 +377,7 @@ und, bei unvollständiger oder fehlender Harmonisierung in der EU, den
 technischen Vorschriften eines Mitgliedstaats der EU oder des EWR entspricht;
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
@@ -439,7 +440,7 @@ die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben
 199740.
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 232.11
 SR 910.12
 
@@ -734,12 +735,13 @@ gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderu
 1quinquies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlän-
 
 gert.49
+1sexies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2017 verlängert.50
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
 Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199850.
+199851.
 
 Art. 20
 
@@ -753,6 +755,7 @@ Inkrafttreten
 48
 49
 50
+51
 
 12
 
@@ -764,6 +767,8 @@ Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6809).
 Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3669).
+Eingefügt durch Ziff. I der V vom 29. Juni 2016, in Kraft seit 1. Jan. 2016
+(AS 2016 2701).
 SR 730.01
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
@@ -774,9 +779,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…51
+…52
 
-51
+52
 
 Die Änd. können unter AS 2010 2631 konsultiert werden.
 

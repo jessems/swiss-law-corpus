@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2015-11-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151116-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères et la
 surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 16 novembre 2015)
+du 19 mai 2010 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -62,10 +62,14 @@ a.
 
 les produits suivants qui sont traités avec des produits chimiques ou qui en
 contiennent:
+1. les peintures et les vernis contenant du plomb ainsi que les produits traités avec ces peintures et vernis (annexe 2.8 de l’O du 18 mai 2005 sur
+la réduction des risques liés aux produits chimiques, ORRChim2),
 
 RO 2010 2631
 1
 RS 946.51
+2
+RS 814.81
 
 1
 
@@ -73,10 +77,8 @@ RS 946.51
 
 Commerce extérieur
 
-1.
+2.
 
-les peintures et les vernis contenant du plomb ainsi que les produits traités avec ces peintures et vernis (annexe 2.8 de l’O du 18 mai 2005 sur
-la réduction des risques liés aux produits chimiques, ORRChim2),
 les peintures et les vernis, les mastics, les textiles, les matières plastiques et les caoutchoucs contenant des paraffines chlorées à chaînes
 courtes interdites conformément à l’annexe 1.2 ORRChim,
 les substances et les préparations dangereuses dont l’étiquette ne fait
@@ -93,7 +95,6 @@ des constituants difficilement dégradables (agents complexants) visés
 aux annexes 2.1, ch. 2, al. 1, let. a à d, et 2.2, ch. 2, al. 1, let. a et b,
 ORRChim;
 
-2.
 3.3
 
 4.
@@ -102,13 +103,13 @@ ORRChim;
 
 b.
 
-2
 3
 4
 5
 6
 7
 8
+9
 
 2
 
@@ -126,27 +127,24 @@ l’imposition du tabac7, en relation avec l’art. 31 de l’ordonnance du
 14 octobre 2009 sur l’imposition du tabac8, le prix de vente au détail en
 francs suisses, ni la raison sociale ou le numéro de revers du fabricant
 en Suisse ou de l’importateur,
+4. les produits du tabac et les produits contenant des succédanés de tabac
+destinés à être fumés dont l’emballage ne comporte pas les illustrations
+complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
+l’ordonnance du 27 octobre 2004 sur le tabac9, en relation avec
 
-RS 814.81
-Nouvelle teneur selon le ch. 9 de l’annexe 6 à l’O du 5 juin 2015 sur les produits
-chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+Nouvelle teneur selon le ch. 9 de l’annexe 6 à l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 RS 813.11
 RS 817.022.110
 RS 680.11
 RS 641.31
 RS 641.311
+RS 817.06
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
-4.
-
-les produits du tabac et les produits contenant des succédanés de tabac
-destinés à être fumés dont l’emballage ne comporte pas les illustrations
-complétant les mises en garde, comme le prévoit l’art. 12, al. 5, de
-l’ordonnance du 27 octobre 2004 sur le tabac9, en relation avec
 l’ordonnance du DFI du 10 décembre 2007 concernant les mises en
 garde combinées sur les produits du tabac10,
 5.11 …
@@ -173,47 +171,37 @@ de ladite ordonnance,
 provenant de lapins domestiques élevés selon un mode d’élevage non
 admis en Suisse et qui ne sont pas assortis d’une déclaration conforme
 aux art. 2, 3 et 5 OAgrD;
+c.
 
-9
 10
 11
 12
 13
 14
 15
+16
 
-RS 817.06
+les autres produits suivants:
+1. les textiles qui ne satisfont pas aux exigences en matière d’inflammabilité et de combustibilité des produits textiles formulées aux art. 16
+à 20 de l’ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain16,
+
 RS 817.064
 Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 5821).
 RS 916.51
 RS 817.022.51
 RS 817.02
 RS 817.022.104
+RS 817.023.41
 
 3
 
 946.513.8
-c.
-
-16
-17
-18
-19
-20
-21
-
-22
-23
-24
-
-4
 
 Commerce extérieur
 
-les autres produits suivants:
-1. les textiles qui ne satisfont pas aux exigences en matière d’inflammabilité et de combustibilité des produits textiles formulées aux art. 16
-à 20 de l’ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec le corps humain16,
-2. les infrastructures ferroviaires et les véhicules de chemins de fer non
+2.
+
+les infrastructures ferroviaires et les véhicules de chemins de fer non
 conformes aux prescriptions techniques suisses pertinentes en matière
 de sécurité telles qu’elles sont prévues par:
 – la loi fédérale du 20 décembre 1957 sur les chemins de fer17
@@ -240,27 +228,42 @@ de brûleurs atmosphériques pour huile ou gaz
 – les installations de combustion à bois ou à charbon; les deux dernières conditions de la phrase introductive ne s’appliquent pas à
 ces installations, dans la mesure où les États membres de l’Espace
 économique européen peuvent édicter des prescriptions nationales
-RS 817.023.41
+relatives aux émissions et au rendement divergentes du règlement
+(UE) 2015/118525,
+
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+4
+
 RS 742.101
 RS 742.141.1
 RS 742.141.11
 RS 734.0
-[RO 1995 1024, 1997 1008 annexe ch. 5 1016 annexe 5, 1998 54 annexe ch. 6,
-2000 741 art. 10 ch. 1 762 ch. II 5, 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2
-ch. I]
+[RO 1995 1024, 1997 1008 annexe ch. 5 1016 annexe 5, 1998 54 annexe ch. 6, 2000 741
+art. 10 ch. 1 762 ch. II 5, 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2 ch. I]
 Nouvelle teneur selon le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
 (RO 2015 4171).
 RS 814.318.142.1
 RS 933.0
+Règlement (UE) 2015/1185 de la Commission du 24 avril 2015 portant application de la
+directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés à combustible solide. Nouvelle teneur selon JO L 193 du 21.7.2015, p. 1.
 
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
 946.513.8
 
-relatives aux émissions et au rendement divergentes du règlement
-(UE) 2015/118525,
-4. les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
+4.
+
+les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux
 précieux26 qui ne sont pas conformes aux prescriptions concernant les
 titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
 5.27 les appareils suivants qui ne respectent pas les prescriptions techniques
@@ -284,9 +287,10 @@ satisfont pas aux exigences énoncées à l’annexe 4, ch. 3, OPair,
 l’ordonnance du 7 décembre 2012 sur la déclaration des fourrures et des
 produits de la pelleterie34 qui ne respectent pas les art. 3 à 7 de ladite
 ordonnance,
-
-25
-
+9.35 les compteurs d’électricité autres que les compteurs d’énergie active,
+pour lesquels le Département fédéral de justice et police a édicté des
+prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les
+instruments de mesure36, notamment les compteurs pour la mesure de
 26
 27
 28
@@ -296,9 +300,9 @@ ordonnance,
 32
 33
 34
+35
+36
 
-Règlement (UE) 2015/1185 de la Commission du 24 avril 2015 portant application de la
-directive 2009/125/CE du Parlement européen et du Conseil en ce qui concerne les exigences d’écoconception applicables aux dispositifs de chauffage décentralisés à combustible solide. Nouvelle teneur selon JO L 193 du 21.7.2015, p. 1.
 RS 941.31
 Nouvelle teneur selon le ch. III de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
 (RO 2014 2193).
@@ -312,6 +316,9 @@ RS 814.318.142.1
 Introduit par l’art. 13 de l’O du 7 déc. 2012 sur la déclaration des fourrures, en vigueur
 depuis le 1er mars 2013 (RO 2013 579).
 RS 944.022
+Introduit par le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 3121).
+RS 941.210
 
 5
 
@@ -319,10 +326,6 @@ RS 944.022
 
 Commerce extérieur
 
-9.35 les compteurs d’électricité autres que les compteurs d’énergie active,
-pour lesquels le Département fédéral de justice et police a édicté des
-prescriptions selon l’art. 33 de l’ordonnance du 15 février 2006 sur les
-instruments de mesure36, notamment les compteurs pour la mesure de
 l’énergie réactive, la mesure de la puissance ou l’établissement de la
 courbe de charge,
 10.37les granulés et les briquettes de bois à l’état naturel dans la mesure où
@@ -373,30 +376,14 @@ pour le marché domestique.
 
 2 La demande contient:
 
-a.
-
-35
-36
 37
 38
 
 6
 
+a.
+
 le nom et l’adresse du requérant et une adresse de notification en Suisse;
-
-Introduit par le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015
-(RO 2015 3121).
-RS 941.210
-Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
-(RO 2015 4171).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-O sur la mise sur le marché de produits fabriqués selon
-des prescriptions étrangères
-
-946.513.8
 
 b.
 
@@ -411,6 +398,17 @@ d.
 
 les indications concernant les dispositions du droit suisse qui ne sont pas
 respectées;
+
+Introduit par le ch. III de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
+(RO 2015 4171).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+O sur la mise sur le marché de produits fabriqués selon
+des prescriptions étrangères
+
+946.513.8
 
 e.
 
@@ -453,19 +451,6 @@ Information sur le produit
 1 L’OSAV vérifie que l’échantillon d’emballage muni de son étiquette est conforme
 
 aux exigences en matière d’information sur le produit prévues à l’art. 16e LETC.
-
-39
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-7
-
-946.513.8
-
-Commerce extérieur
-
 2 Lorsque
 
 l’information sur le produit satisfait aux exigences prévues à l’al. 1,
@@ -473,6 +458,18 @@ l’OSAV ne peut exiger la modification de l’information sur le produit, déno
 spécifique incluse, que si, à défaut, la denrée alimentaire mettrait en danger la sécurité ou la santé des personnes.
 
 3 Sont réservées:
+
+39
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+7
+
+946.513.8
+
+Commerce extérieur
 
 a.
 
@@ -530,6 +527,12 @@ denrée alimentaire est fabriquée en Suisse.
 
 peut différer de la dénomination spécifique que le droit suisse utilise pour désigner
 la denrée alimentaire correspondante.
+Art. 9
+
+Effets de la décision de portée générale
+
+La décision de portée générale s’applique aux denrées alimentaires similaires:
+a.
 
 40
 41
@@ -537,6 +540,9 @@ la denrée alimentaire correspondante.
 
 8
 
+provenant d’un Etat membre de l’UE ou de l’EEE, si ces denrées:
+1. correspondent à la description de la denrée alimentaire figurant dans la
+décision de portée générale,
 RS 232.11
 RS 910.12
 RS 172.021
@@ -544,24 +550,16 @@ RS 172.021
 O sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères
 
-Art. 9
+2.
+3.
+b.
 
 946.513.8
 
-Effets de la décision de portée générale
-
-La décision de portée générale s’applique aux denrées alimentaires similaires:
-a.
-
-provenant d’un Etat membre de l’UE ou de l’EEE, si ces denrées:
-1. correspondent à la description de la denrée alimentaire figurant dans la
-décision de portée générale,
-2. satisfont aux prescriptions techniques qui font l’objet de la décision de
+satisfont aux prescriptions techniques qui font l’objet de la décision de
 portée générale, et
-3. sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
+sont légalement sur le marché de l’Etat membre de l’UE ou de l’EEE
 auquel les prescriptions se réfèrent;
-
-b.
 
 provenant de Suisse, si ces denrées:
 1. correspondent à la description de la denrée alimentaire figurant dans la
@@ -590,12 +588,6 @@ Autorisations exclues pour certains produits agricoles
 1 Aucune autorisation prévue à l’art. 16c LETC n’est délivrée aux producteurs en
 
 Suisse pour les produits agricoles suivants:
-
-43
-44
-45
-46
-
 a.
 
 les produits agricoles et les denrées alimentaires qui en sont issues désignés
@@ -610,6 +602,18 @@ c.
 
 les produits et les denrées alimentaires désignés conformément à l’ordonnance du 22 septembre 1997 sur l’agriculture biologique46.
 
+Art. 11
+
+Emolument
+
+L’OSAV perçoit un émolument forfaitaire de 500 francs pour le traitement d’une
+demande d’autorisation.
+
+43
+44
+45
+46
+
 Introduit par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5821).
 RS 910.19
@@ -619,14 +623,8 @@ RS 910.18
 9
 
 946.513.8
-Art. 11
 
 Commerce extérieur
-
-Emolument
-
-L’OSAV perçoit un émolument forfaitaire de 500 francs pour le traitement d’une
-demande d’autorisation.
 
 Section 4
 
@@ -678,6 +676,10 @@ générale.
 2 L’autorité fédérale se prononce dans les deux mois sur les mesures demandées par
 
 l’organe d’exécution cantonal.
+3 Si des soupçons sérieux donnent à penser qu’un danger grave et immédiat menace
+
+un intérêt public au sens de l’art. 4, al. 4, let. a à e, LETC, les organes d’exécution
+cantonaux prennent des mesures provisionnelles. Ils en informent sans délai l’autorité fédérale compétente.
 
 10
 
@@ -686,9 +688,6 @@ des prescriptions étrangères
 
 946.513.8
 
-3 Si des soupçons sérieux donnent à penser qu’un danger grave et immédiat menace
-un intérêt public au sens de l’art. 4, al. 4, let. a à e, LETC, les organes d’exécution
-cantonaux prennent des mesures provisionnelles. Ils en informent sans délai l’autorité fédérale compétente.
 4 Les mesures provisionnelles prises par un organe d’exécution cantonal sont appli-
 
 cables jusqu’au jour où la décision de l’autorité fédérale compétente est rendue, mais
@@ -751,12 +750,7 @@ aux produits frappés d’une interdiction d’importer.
 2 Le SECO tient à jour la liste visée à l’art. 31, al. 2, let. a, LETC.
 3 L’OSAV tient à jour la liste visée à l’art. 31, al. 2, let. b, LETC.
 
-11
-
-946.513.8
 Art. 17
-
-Commerce extérieur
 
 Adaptation de l’art. 2
 
@@ -766,7 +760,12 @@ Art. 18
 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
+11
+
+946.513.8
 Art. 19
+
+Commerce extérieur
 
 Dispositions transitoires
 
@@ -777,10 +776,11 @@ conformément à l’art. 16a, al. 1, LETC sont régies par les prescriptions de
 1ter La durée d’application de l’al. 1 est prolongée jusqu’au 31 décembre 2012.48
 1quater La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2013.49
 1quinquies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2015.50
+1sexies La durée de validité de l’al. 1 est prolongée jusqu’au 31 décembre 2017.51
 2 Jusqu’au 30 juin 2011, les exigences relatives à l’efficacité énergétique des mo-
 
 teurs électriques standard alimentés par le secteur d’une puissance nominale oscillant entre 0,75 kW et 375 kW sont celles fixées aux art. 7, 10 et 11 ainsi qu’à
-l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie51.
+l’appendice 2.10 de l’ordonnance du 7 décembre 1998 sur l’énergie52.
 Art. 20
 
 Entrée en vigueur
@@ -793,6 +793,7 @@ Entrée en vigueur
 49
 50
 51
+52
 
 12
 
@@ -804,6 +805,8 @@ Introduit par le ch. II de l’O du 30 nov. 2012, en vigueur depuis le 1er janv.
 (RO 2012 6809).
 Introduit par le ch. III de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3669).
+Introduit par le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er janv. 2016
+(RO 2016 2701).
 RS 730.01
 
 O sur la mise sur le marché de produits fabriqués selon
@@ -815,9 +818,9 @@ Annexe
 (art. 18)
 
 Modification du droit en vigueur
-…52
+…53
 
-52
+53
 
 Les mod. peuvent être consultées au RO 2010 2631.
 
