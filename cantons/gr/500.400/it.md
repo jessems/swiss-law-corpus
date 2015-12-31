@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.400"
 title: "Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/45719/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45723/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8534"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulle vaccinazioni pubbliche per la profilassi delle
 malattie contagiose (Legge sulle vaccinazioni)
-del 13 ottobre 1957 (stato 1 dicembre 2012)
+del 13 ottobre 1957 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 13 ottobre 19571)
 Art. 1
@@ -30,8 +30,8 @@ Vaccinazioni pubbliche
 1
 Le vaccinazioni pubbliche vanno effettuate in serie.
 2
-Il Dipartimento d'igiene fissa il programma di vaccinazione e designa d'intesa coi
-comuni i medici competenti e il luogo.
+Il Dipartimento di giustizia, sicurezza e sanità fissa il programma di vaccinazione e
+designa d'intesa coi comuni i medici competenti e il luogo.
 3
 I comuni devono prendere i necessari provvedimenti per l'effettuazione delle vaccinazioni pubbliche. In ispecie essi possono essere incaricati di compilare le liste di
 vaccinazione, di mettere a disposizione locali, aiuti, materiale sanitario e simili, di
@@ -58,7 +58,7 @@ M 18 apr. 1957, 141; PGC 1957, 125 e 130
 2
 
 Le vaccinazioni pubbliche contro la tubercolosi vanno di regola organizzate dal
-servizio medico scolastico dei comuni. 1) Il Dipartimento d'igiene può incaricarne organizzazioni riconosciute dalla previdenza antitubercolare.
+servizio medico scolastico dei comuni. 1) Il Dipartimento di giustizia, sicurezza e sanità può incaricarne organizzazioni riconosciute dalla previdenza antitubercolare.
 Art. 6
 
 Vaccinazione pubblica contro la poliomielite
@@ -84,13 +84,12 @@ Art. 9
 Vaccinazione privata contro la poliomielite
 1
 Per promuovere la vaccinazione contro la poliomielite all'infuori del programma di
-vaccinazione in serie il Governo può ridurre il prezzo del vaccino. Il Dipartimento
-distribuisce il vaccino ai medici che esercitano nei Grigioni. Esso fissa le condizioni
-di distribuzione.3)
+vaccinazione in serie il Governo può ridurre il prezzo del vaccino. Il Dipartimento di
+giustizia, sicurezza e sanità distribuisce il vaccino ai medici che esercitano nei Gri gioni. Esso fissa le condizioni di distribuzione.3)
 Art. 10
 Vaccinazione antivaiolosa
 1
-Il Cantone organizza vaccinazioni pubbliche per la profilassi del vaiolo e ne sop porta le spese. Queste vaccinazioni vengono effettuate dai medici distrettuali.
+Il Cantone organizza vaccinazioni pubbliche per la profilassi del vaiolo e ne sop porta le spese. Queste vaccinazioni vengono effettuate dai medici delegati. *
 2
 Se necessario, il Governo può dichiarare obbligatoria per la popolazione di tutto il
 Cantone o di singole regioni la vaccinazione antivaiolosa.
@@ -108,7 +107,7 @@ Il Governo è competente a ordinare vaccinazioni profilattiche anche per altre m
 Cfr. l'ordinanza governativa sul servizio medico scolastico, CSC 421.750
 Cfr. l'ordinanza federale concernente i sussidi federali previsti dalla LF sulle epidemie, RS
 818.161.1
-Cfr. la disposizione del Dipartimento d'igiene sulla consegna di vaccino contro la poliomie lite epidemica, FU 1958, 238 (non tradotto)
+Cfr. la disposizione del Dipartimento di giustizia, sicurezza e sanità sulla consegna di vaccino contro la poliomielite epidemica, FU 1958, 238 (non tradotto)
 
 500.400
 Art. 12
@@ -144,23 +143,27 @@ Tabella modifiche - Secondo decisione
 Decisione
 13.10.1957
 19.10.2011
+13.01.2015
 
 4
 
 Entrata in vigore
 01.01.1958
 01.12.2012
+01.01.2016
 
 Elemento
 atto normativo
 Art. 2
+Art. 10 cpv. 1
 
 Cambiamento
 prima versione
 revisione totale
+modifica
 
 Rimando AGS
--
+2015-005
 
 500.400
 
@@ -168,20 +171,24 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 2
+Art. 10 cpv. 1
 
 Decisione
 13.10.1957
 19.10.2011
+13.01.2015
 
 Entrata in vigore
 01.01.1958
 01.12.2012
+01.01.2016
 
 Cambiamento
 prima versione
 revisione totale
+modifica
 
 Rimando AGS
--
+2015-005
 
 5
