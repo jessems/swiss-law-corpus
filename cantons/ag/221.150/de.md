@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/3924/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/3925/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Verfahrenskosten (Verfahrenskostendekret, VKD)
-Vom 24. November 1987 (Stand 1. Januar 2015)
+Vom 24. November 1987 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
@@ -168,7 +168,7 @@ Erfordert das Verfahren ausserordentliche Aufwendungen, kann der Grundansatz
 um bis zu 50 % erhöht, bei nur geringen Aufwendungen um bis zu 50 % vermindert
 werden.
 4
-In nicht vermögensrechtlichen Streitsachen beträgt die Entscheidgebühr Fr. 200.–
+In nicht vermögensrechtlichen Streitsachen beträgt die Entscheidgebühr Fr. 500.–
 bis Fr. 10'000.–. *
 5
 Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche
@@ -181,16 +181,14 @@ Ansprüche zu beurteilen, so gilt der höhere der beiden Gebührenrahmen.
 6
 
 Die Festsetzung familienrechtlicher Unterhalts- und Unterstützungsbeiträge sowie
-partnerschaftsrechtlicher Unterhaltsbeiträge gelten als nicht vermögensrechtliche
-Streitsachen. Für güterrechtliche Ansprüche gelten dagegen die Absätze 1, 3 und
-5. *
+partnerschaftsrechtlicher Unterhaltsbeiträge gelten ebenso wie der Vorsorgeausgleich bei Scheidung und bei Auflösung der eingetragenen Partnerschaft als nicht
+vermögensrechtliche Streitsachen. Für güterrechtliche Ansprüche gelten dagegen die
+Absätze 1, 3 und 5. *
 § 8*
 3. Summarisches Verfahren *
 1
 Die Entscheidgebühr für die Durchführung des summarischen Verfahrens beträgt
-Fr. 200.– bis Fr. 12'000.–. In familienrechtlichen Streitsachen und in Verfahren gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare
-(Partnerschaftsgesetz, PartG) vom 18. Juni 2004 1) beträgt sie Fr. 50.– bis
-Fr. 1'500.–. *
+Fr. 500.– bis Fr. 12'000.–. *
 § 9
 
 …
@@ -198,11 +196,11 @@ Fr. 1'500.–. *
 § 10 * 4. Revision
 Die Entscheidgebühr für die Behandlung eines Revisionsgesuches beträgt Fr. 200.–
 bis Fr. 10'000.–.
+
 1
 
 § 11
 5. Rechtsmittelverfahren
-1
 Die Entscheidgebühr für das Berufungsverfahren und das Beschwerdeverfahren
 vor dem Obergericht bemisst sich unter Vorbehalt von Absatz 1bis nach den für das
 erstinstanzliche Verfahren geltenden Vorschriften.
@@ -215,6 +213,8 @@ Entscheid beträgt Fr. 200.– bis Fr. 1'800.–. *
 3
 Die Entscheidgebühr für das Beschwerdeverfahren gegen ein Schiedsgerichtsurteil
 beträgt Fr. 200.– bis Fr. 10'000.–. *
+1
+
 § 12 * 6. Urteilserläuterung und -berichtigung
 1
 Für das Verfahren der Urteilserläuterung und -berichtigung kann eine Entscheidgebühr von Fr. 200.– bis Fr. 1'000.– erhoben werden, sofern das Gesuch abgewiesen
@@ -223,43 +223,35 @@ wird. Wird das Gesuch gutgeheissen, so wird keine Gebühr erhoben.
 7. Gerichtskosten, Kürzung und Verzicht
 Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es gegenstandslos oder durch Klagerückzug oder -anerkennung oder durch Vergleich beendet
 wird, kann auf die Erhebung von Gerichtskosten ganz oder teilweise verzichtet werden. *
-
-1
-
-1)
-
-4
-
-SR 211.231
-
-221.150
 2
-
 Dies gilt auch in familienrechtlichen Verfahren und in Verfahren gemäss PartG,
 wenn eine Vereinbarung genehmigt wird. *
 3
 Wenn das Urteil nicht begründet werden muss, reduzieren sich die Entscheidgebühren um 25 %.
-§ 14 * 8. Nichtstreitige Rechtssachen
 1
-Für Zivilsachen, die nicht in einem in der Zivilprozessordnung vorgesehenen Verfahren erledigt werden, beträgt die Entscheidgebühr Fr. 50.– bis Fr. 1'800.–.
+
+4
+
+221.150
+§ 14 * 8. Nichtstreitige Rechtssachen
+Für Zivilsachen, die nicht in einem in der Zivilprozessordnung vorgesehenen Verfahren erledigt werden, beträgt die Entscheidgebühr Fr. 300.– bis Fr. 2'500.–. *
 2
 Vorbehalten bleiben folgende Gebührenansätze:
-a)
-Behandlung von öffentlichen Inventaren:
-Fr. 78.– bis Fr. 1'950.–
+a) * Behandlung von öffentlichen Inventaren:
+Fr. 200.– bis Fr. 2'000.–
 b) * Hinterlegung, Wiederaushändigung oder Übermittlung
 an eine andere Behörde einer letztwilligen Verfügung,
 eines Erbvertrages, eines Vorsorgeauftrages oder einer
 Patientenverfügung einmalig:
-Fr. 39.–
-c)
-gerichtliche Aufzeichnung einer letztwilligen Verfügung:
-Fr. 39.– bis Fr. 130.–
+Fr. 50.–
+c) * gerichtliche Aufzeichnung einer letztwilligen Verfügung:
+Fr. 100.– bis Fr. 300.–
 d) * Ausstellung eines Handlungsfähigkeitszeugnisses:
-Fr. 20.–
+Fr. 40.–
 3
 Bei einfachen Entscheiden und Vorkehren kann im Kindes- und Erwachsenenschutzrecht ganz oder teilweise auf die Erhebung einer Entscheidgebühr verzichtet
 werden. *
+1
 
 2.1.2. Strafsachen
 § 15 * 1. Strafbefehlsverfahren und Anklagen *
@@ -288,18 +280,17 @@ für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
 3
 Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen
 Fr. 30.– bis Fr. 150.–. *
+§ 16 * 2. Verfahren vor Zwangsmassnahmengericht *
+1
+Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr von
+Fr. 100.– bis Fr. 500.– erheben. *
 
 5
 
 221.150
-§ 16 * 2. Verfahren vor Zwangsmassnahmengericht *
-Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr von
-Fr. 50.– bis Fr. 500.– erheben. *
-1
-
 § 17 * 3. Verfahren vor Bezirksgericht *
-1
-Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem Bezirksgericht beträgt Fr. 150.– bis Fr. 6'500.–. *
+Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem
+Bezirksgericht beträgt Fr. 300.– bis Fr. 20'000.–. *
 2
 Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
 a)
@@ -317,43 +308,47 @@ in der Nacht (Einsatzbeginn ab 20.00 Uhr): Fr. 520.–
 c)
 für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
 3
-Im Jugendstrafverfahren beträgt die Gebühr Fr. 40.– bis Fr. 400.–. *
-§ 18 * 4. Verfahren vor Obergericht
+Im Jugendstrafverfahren beträgt die Gebühr Fr. 200.– bis Fr. 5'000.–. *
 1
+
+§ 18 * 4. Verfahren vor Obergericht
 Die Gerichtsgebühr für das Berufungsverfahren und das Beschwerdeverfahren
-beträgt Fr. 65.– bis Fr. 10'420.–, im Jugendstrafverfahren Fr. 52.– bis Fr. 520.–.
+beträgt Fr. 200.– bis Fr. 20'000.–, im Jugendstrafverfahren Fr. 200.– bis Fr. 2'500.–
+.*
 2
 …*
+1
+
 § 19 * 5. Verkürztes Verfahren
 1
 Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn die Einsprache gegen einen Strafbefehl oder ein Rechtsmittel zurückgezogen wird, kann die
-Gerichtsgebühr bis auf Fr. 26.– gesenkt werden.
+Gerichtsgebühr bis auf Fr. 200.– gesenkt werden. *
 § 20 * 6. Entscheide nach der Urteilsfällung
-Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 39.– bis
-Fr. 650.–.
+Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 200.– bis
+Fr. 20'000.–. *
 1
 
 § 21 * 7. Revisionsverfahren *
-Wird ein Revisionsgesuch abgewiesen, so beträgt die Gerichtsgebühr Fr. 65.– bis
-Fr. 1'300.–, im Jugendstrafverfahren Fr. 26.– bis Fr. 390.–. *
 1
+Wird ein Revisionsgesuch abgewiesen, beträgt die Gerichtsgebühr Fr. 150.– bis
+Fr. 10'000.–, im Jugendstrafverfahren Fr. 100.– bis Fr. 800.–. *
 
 6
 
 221.150
+
 2.1.3. Verwaltungsrechtspflege
 § 22
 1. Gebührenrahmen
 1
 In der Verwaltungsrechtspflege betragen die Staatsgebühren: *
-a)
-in den Beschwerdeverfahren vor Verwaltungsbehörden: Fr. 26.– bis
-Fr. 3'910.–
-b) * für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 26.– bis Fr. 6'510.–
-c)
-für das Verfahren vor dem Verwaltungsgericht sowie für das sozialversicherungsrechtliche Schiedsgerichtsverfahren: Fr. 26.– bis Fr. 10'420.–
-d) * für das Verfahren vor dem Verwaltungsgericht in ausländerrechtlichen Angelegenheiten: Fr. 26.– bis Fr. 6'510.–
-e) * für das Verfahren vor dem Versicherungsgericht: Fr. 100.– bis Fr. 1'000.–
+a) * in den Beschwerdeverfahren vor Verwaltungsbehörden: Fr. 200.– bis
+Fr. 5'000.–
+b) * für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 200.– bis
+Fr.15'000.–
+c) * für das Verfahren vor dem Verwaltungsgericht sowie für das sozialversicherungsrechtliche Schiedsgerichtsverfahren: Fr. 500.– bis Fr. 30'000.–
+d) * …
+e) * für das Verfahren vor dem Versicherungsgericht: Fr. 200.– bis Fr. 1'000.–
 2
 Das Verwaltungsgericht kann in den bei ihm hängigen Fällen die von der Vorinstanz festgesetzten Gebühren reduzieren. *
 § 23
@@ -365,7 +360,7 @@ Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es ohne Sac
 § 24
 Gebührenerhebung
 Für das aufsichtsrechtliche Verfahren kann bei mutwilliger Anzeige oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder Anordnung einer
-Massnahme eine Gebühr von Fr. 100.– bis Fr. 1'500.– erhoben werden. *
+Massnahme eine Gebühr von Fr. 200.– bis Fr. 2'000.– erhoben werden. *
 2
 …
 1
@@ -379,24 +374,21 @@ Kanzleigebühr erhoben.
 2
 Gebührenpflichtig sind die Originalausfertigung für die entscheidende Behörde
 sowie je eine Kopie für jede Partei, die Vertreter und die Vorinstanz bei Rechtsmittelverfahren, ferner die Umschläge für den Versand als Gerichtsurkunde.
-3
-Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
 1
-
-1)
-
-Verordnung über die Kanzleigebühren vom 14. Oktober 1991 (SAR 661.113)
 
 7
 
 221.150
+3
+
+Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
+
 § 26
 2. Für andere Verrichtungen
+1
 Für die Erstellung von Abschriften, Auszügen, Duplikaten, Kopien sowie für aufwendige Nachforschungen in Registern, Akten usw. wird eine Kanzleigebühr erhoben.
 2
-Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
-1
-
+Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 2).
 § 27
 3. Verzicht auf die Kanzleigebühr
 1
@@ -420,26 +412,28 @@ a) * für die Zeitversäumnis einschliesslich der Reisezeit: Fr. 13.– pro Stun
 b) * für nachgewiesenen Lohn- oder Verdienstausfall kann an Stelle der Entschädigung gemäss lit. a eine solche von bis zu Fr. 65.– pro Stunde ausgerichtet
 werden;
 c)
-eine Spesenentschädigung nach den für Dienstreisen des Staatspersonals geltenden Bestimmungen 2).
+eine Spesenentschädigung nach den für Dienstreisen des Staatspersonals geltenden Bestimmungen 3).
 2
 Auskunftspersonen erhalten eine Entschädigung nach denselben Ansätzen, in besonderen Fällen kann davon abgesehen werden.
 1
 
+1)
+2)
+3)
+
+8
+
+Verordnung über die Kanzleigebühren vom 14. Oktober 1991 (SAR 661.113)
+Verordnung über die Kanzleigebühren vom 14. Oktober 1991 (SAR 661.113)
+SAR 165.170; SAR 165.171
+
+221.150
 § 30
 3. Entschädigung der Sachverständigen und Dolmetscher
 Die entscheidende Behörde bestimmt die Entschädigung der Sachverständigen und
 Übersetzerinnen und Übersetzer.
 1
 
-1)
-2)
-
-8
-
-Verordnung über die Kanzleigebühren vom 14. Oktober 1991 (SAR 661.113)
-SAR 165.170; SAR 165.171
-
-221.150
 3. …
 § 31
 
@@ -463,8 +457,8 @@ Der Regierungsrat kann die frankenmässig festgesetzten Beträge durch Verordnun
 § 34
 2. Aufhebung bisherigen Rechts
 1
-Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Dekret über die Gebühren in Zivil- und Strafsachen und die Entschädigung der Parteien, Zeugen und Sachverständigen vom
-9. Januar 1968 1), sowie das Dekret über die Gebühren und Entschädigungen in den
+Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Dekret über die Gebühren in Zivil- und Strafsachen und die Entschädigung der Parteien, Zeugen und Sachverständigen vom 9.
+Januar 1968 1), sowie das Dekret über die Gebühren und Entschädigungen in den
 Verfahren gemäss Gesetz über die Verwaltungsrechtspflege vom 14. Oktober
 1969 2).
 § 35
@@ -472,9 +466,6 @@ Verfahren gemäss Gesetz über die Verwaltungsrechtspflege vom 14. Oktober
 1
 Für Verfahren, die nach altem Verfahrensrecht durchgeführt werden, gelten die
 bisherigen Bestimmungen dieses Dekretes.
-2
-…
-
 1)
 2)
 
@@ -484,12 +475,15 @@ AGS Bd. 7 S. 350; Bd. 8 S. 70
 9
 
 221.150
+2
+
+…
+
 § 36
 4. Inkrafttreten
+1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt zusammen mit
 dem Zivilrechtspflegegesetz vom 18. Dezember 1984 in Kraft.
-
-1
 
 Aarau, den 24. November 1987
 
@@ -567,6 +561,11 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
 
 Inkrafttreten
 01.08.1997
@@ -626,6 +625,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 22 Abs. 2
@@ -685,6 +689,11 @@ Element
 Titel 4.
 § 32 Abs. 1
 § 32 Abs. 2
+§ 7 Abs. 4
+§ 7 Abs. 6
+§ 8 Abs. 1
+§ 14 Abs. 1
+§ 14 Abs. 2, lit. a)
 
 Änderung
 geändert
@@ -744,6 +753,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 1997 S. 162
@@ -803,8 +817,106 @@ AGS 2014/6-20
 AGS 2014/6-20
 AGS 2014/6-20
 AGS 2014/6-20
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
 
 11
+
+221.150
+Beschluss
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+08.12.2015
+
+12
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 14 Abs. 2, lit. b)
+§ 14 Abs. 2, lit. c)
+§ 14 Abs. 2, lit. d)
+§ 16 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 3
+§ 18 Abs. 1
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 21 Abs. 1
+§ 22 Abs. 1, lit. a)
+§ 22 Abs. 1, lit. b)
+§ 22 Abs. 1, lit. c)
+§ 22 Abs. 1, lit. d)
+§ 22 Abs. 1, lit. e)
+§ 24 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2015/6-32
 
 221.150
 
@@ -818,9 +930,12 @@ Element
 §7
 § 7 Abs. 1
 § 7 Abs. 4
+§ 7 Abs. 4
+§ 7 Abs. 6
 § 7 Abs. 6
 §8
 §8
+§ 8 Abs. 1
 § 8 Abs. 1
 § 10
 § 11 Abs. 2
@@ -829,7 +944,12 @@ Element
 § 13 Abs. 1
 § 13 Abs. 2
 § 14
+§ 14 Abs. 1
+§ 14 Abs. 2, lit. a)
 § 14 Abs. 2, lit. b)
+§ 14 Abs. 2, lit. b)
+§ 14 Abs. 2, lit. c)
+§ 14 Abs. 2, lit. d)
 § 14 Abs. 2, lit. d)
 § 14 Abs. 3
 § 15
@@ -840,35 +960,30 @@ Element
 § 16
 § 16
 § 16 Abs. 1
+§ 16 Abs. 1
 § 17
 § 17
 § 17
+§ 17 Abs. 1
 § 17 Abs. 1
 § 17 Abs. 1
 § 17 Abs. 3
+§ 17 Abs. 3
 § 18
+§ 18 Abs. 1
 § 18 Abs. 2
 § 19
+§ 19 Abs. 1
 § 20
+§ 20 Abs. 1
 § 21
 § 21
 § 21 Abs. 1
+§ 21 Abs. 1
 § 22 Abs. 1
+§ 22 Abs. 1, lit. a)
 § 22 Abs. 1, lit. b)
-§ 22 Abs. 1, lit. d)
-§ 22 Abs. 1, lit. e)
-§ 22 Abs. 2
-§ 22 Abs. 2
-§ 24 Abs. 1
-§ 24 Abs. 1
-§ 29 Abs. 1, lit. a)
-§ 29 Abs. 1, lit. b)
-Titel 4.
-§ 32
-§ 32 Abs. 1
-§ 32 Abs. 2
-
-12
+§ 22 Abs. 1, lit. b)
 
 Beschluss
 10.11.1998
@@ -879,10 +994,13 @@ Beschluss
 06.12.2011
 20.11.2002
 20.11.2002
+08.12.2015
 14.11.2006
+08.12.2015
 14.11.2006
 06.12.2011
 06.12.2011
+08.12.2015
 20.11.2002
 20.11.2002
 20.11.2002
@@ -890,8 +1008,13 @@ Beschluss
 20.11.2002
 14.11.2006
 20.11.2002
+08.12.2015
+08.12.2015
 06.12.2011
+08.12.2015
+08.12.2015
 06.12.2011
+08.12.2015
 06.12.2011
 20.11.2002
 25.11.2014
@@ -901,33 +1024,30 @@ Beschluss
 20.11.2002
 16.03.2010
 16.03.2010
+08.12.2015
 20.11.2002
 16.03.2010
 06.12.2011
 16.03.2010
 25.11.2014
+08.12.2015
 25.11.2014
+08.12.2015
 20.11.2002
+08.12.2015
 16.03.2010
 20.11.2002
+08.12.2015
 20.11.2002
-20.11.2002
-06.12.2011
-06.12.2011
-20.11.2002
-06.12.2011
-06.12.2011
-06.12.2011
-14.01.1997
-06.12.2011
+08.12.2015
 20.11.2002
 06.12.2011
+06.12.2011
+08.12.2015
 20.11.2002
-20.11.2002
-25.11.2014
-20.11.2002
-25.11.2014
-25.11.2014
+08.12.2015
+06.12.2011
+08.12.2015
 
 Inkrafttreten
 01.01.1999
@@ -938,10 +1058,13 @@ Inkrafttreten
 01.01.2013
 01.01.2003
 01.01.2003
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2007
 01.01.2013
 01.01.2013
+01.01.2016
 01.01.2003
 01.01.2003
 01.01.2003
@@ -949,8 +1072,13 @@ Inkrafttreten
 01.01.2003
 01.01.2007
 01.01.2003
+01.01.2016
+01.01.2016
 01.01.2013
+01.01.2016
+01.01.2016
 01.01.2013
+01.01.2016
 01.01.2013
 01.01.2003
 01.01.2015
@@ -960,33 +1088,30 @@ Inkrafttreten
 01.01.2003
 01.01.2011
 01.01.2011
+01.01.2016
 01.01.2003
 01.01.2011
 01.01.2013
 01.01.2011
 01.01.2015
+01.01.2016
 01.01.2015
+01.01.2016
 01.01.2003
+01.01.2016
 01.01.2011
 01.01.2003
+01.01.2016
 01.01.2003
-01.01.2003
-01.01.2013
-01.01.2013
-01.01.2003
-01.01.2013
-01.01.2013
-01.01.2013
-01.08.1997
-01.01.2013
+01.01.2016
 01.01.2003
 01.01.2013
+01.01.2013
+01.01.2016
 01.01.2003
-01.01.2003
-01.01.2015
-01.01.2003
-01.01.2015
-01.01.2015
+01.01.2016
+01.01.2013
+01.01.2016
 
 Änderung
 eingefügt
@@ -998,41 +1123,187 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
 Titel geändert
 geändert
-totalrevidiert
-geändert
 geändert
 totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
-eingefügt
-totalrevidiert
-Titel geändert
 geändert
 eingefügt
+totalrevidiert
+Titel geändert
+geändert
+eingefügt
 geändert
 totalrevidiert
 Titel geändert
 geändert
+geändert
 totalrevidiert
 Titel geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
+geändert
 aufgehoben
 totalrevidiert
+geändert
 totalrevidiert
+geändert
 totalrevidiert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 1998 S. 265
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2015/6-32
+AGS 2006 S. 248
+AGS 2015/6-32
+AGS 2006 S. 249
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2015/6-32
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2006 S. 249
+AGS 2002 S. 442
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2012/6-4
+AGS 2015/6-32
+AGS 2015/6-32
+AGS 2012/6-4
+AGS 2015/6-32
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2014/6-20
+AGS 2014/6-20
+AGS 2014/6-20
+AGS 2014/6-20
+AGS 2002 S. 442
+AGS 2010/5-8
+AGS 2010/5-8
+AGS 2015/6-32
+AGS 2002 S. 442
+AGS 2010/5-8
+AGS 2012/6-4
+AGS 2010/5-8
+AGS 2014/6-20
+AGS 2015/6-32
+AGS 2014/6-20
+AGS 2015/6-32
+AGS 2002 S. 442
+AGS 2015/6-32
+AGS 2010/5-8
+AGS 2002 S. 442
+AGS 2015/6-32
+AGS 2002 S. 442
+AGS 2015/6-32
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2015/6-32
+AGS 2002 S. 442
+AGS 2015/6-32
+AGS 2012/6-4
+AGS 2015/6-32
+
+13
+
+221.150
+Element
+§ 22 Abs. 1, lit. c)
+§ 22 Abs. 1, lit. d)
+§ 22 Abs. 1, lit. d)
+§ 22 Abs. 1, lit. e)
+§ 22 Abs. 1, lit. e)
+§ 22 Abs. 2
+§ 22 Abs. 2
+§ 24 Abs. 1
+§ 24 Abs. 1
+§ 24 Abs. 1
+§ 29 Abs. 1, lit. a)
+§ 29 Abs. 1, lit. b)
+Titel 4.
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 2
+
+14
+
+Beschluss
+08.12.2015
+06.12.2011
+08.12.2015
+06.12.2011
+08.12.2015
+14.01.1997
+06.12.2011
+20.11.2002
+06.12.2011
+08.12.2015
+20.11.2002
+20.11.2002
+25.11.2014
+20.11.2002
+25.11.2014
+25.11.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2013
+01.01.2016
+01.01.2013
+01.01.2016
+01.08.1997
+01.01.2013
+01.01.2003
+01.01.2013
+01.01.2016
+01.01.2003
+01.01.2003
+01.01.2015
+01.01.2003
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1048,57 +1319,16 @@ geändert
 eingefügt
 
 AGS Fundstelle
-AGS 1998 S. 265
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2002 S. 442
+AGS 2015/6-32
 AGS 2012/6-4
+AGS 2015/6-32
 AGS 2012/6-4
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2006 S. 248
-AGS 2006 S. 249
-AGS 2012/6-4
-AGS 2012/6-4
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2006 S. 249
-AGS 2002 S. 442
-AGS 2012/6-4
-AGS 2012/6-4
-AGS 2012/6-4
-AGS 2002 S. 442
-AGS 2014/6-20
-AGS 2014/6-20
-AGS 2014/6-20
-AGS 2014/6-20
-AGS 2002 S. 442
-AGS 2010/5-8
-AGS 2010/5-8
-AGS 2002 S. 442
-AGS 2010/5-8
-AGS 2012/6-4
-AGS 2010/5-8
-AGS 2014/6-20
-AGS 2014/6-20
-AGS 2002 S. 442
-AGS 2010/5-8
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2002 S. 442
-AGS 2012/6-4
-AGS 2012/6-4
-AGS 2002 S. 442
-AGS 2012/6-4
-AGS 2012/6-4
-AGS 2012/6-4
+AGS 2015/6-32
 AGS 1997 S. 162
 AGS 2012/6-4
 AGS 2002 S. 442
 AGS 2012/6-4
+AGS 2015/6-32
 AGS 2002 S. 442
 AGS 2002 S. 442
 AGS 2014/6-20
