@@ -4,37 +4,345 @@ sr: "412.101.220.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/763"
 title: "Verordnung des SBFI vom 3. November 2008 über die berufliche Grundbildung Mechanikpraktikerin/Mechanikpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-763-20150301-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/763/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2008-763-20160101-de-xml.xml"
+format: "akn"
 ---
 
-Verordnung des SBFI1
-über die berufliche Grundbildung
-Mechanikpraktikerin/Mechanikpraktiker
-mit eidgenössischem Berufsattest (EBA)2
-
 412.101.220.87
 
-vom 3. November 2008 (Stand am 1. März 2015)
+Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Mechanikpraktikerin/Mechanikpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-Inkrafttreten: 1. Januar 2009
+vom 3. November 2008 (Stand am 1. Januar 2016)
 
-1
+| 45906 | Mechanikpraktikerin EBA/Mechanikpraktiker EBA Praticienne en mécanique AFP/Praticien en mécanique AFP Aiuto meccanica CFP/Aiuto meccanico CFP |
+|---|---|
 
-2
+Das Staatssekretariat für Bildung. Forschung und Innovation (SBFI), <br>im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO),
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-Diese Verordnung und ihre Änd. werden in der AS nicht veröffentlicht (AS 2008 5491,
-2015 617). Sie kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, bezogen werden.
-Der Text erscheint im Internet unter www.sbfi.admin.ch > Themen > Berufsbildung >
-Berufsverzeichnis > Berufliche Grundbildung
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG), <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV) <br>und auf Artikel 4 Absatz 4 der Verordnung 5 vom 28. September 2007[^4] zum <br>Arbeitsgesetz (ArGV 5),
 
-1
+verordnet:
 
-412.101.220.87
+# 1. Abschnitt: Gegenstand und Dauer
 
-2
+###### Art. 1 Berufsbezeichnung und Berufsbild
 
-Berufsbildung
+<sup>1</sup> Die Berufsbezeichnung ist Mechanikpraktikerin EBA oder Mechanikpraktiker EBA.
+
+<sup>2</sup> Mechanikpraktikerinnen EBA und Mechanikpraktiker EBA arbeiten im Maschinenbau, in der Metallbearbeitung und im Anlagen- und Apparatebau. Sie führen einfachere Arbeiten in der Fertigung aus und verstehen mit Handwerkzeugen, technischen Einrichtungen sowie Mess- und Prüfmitteln umzugehen. Sie wirken mit bei Arbeitsprozessen wie in der Montage, Instandhaltung oder Wartung von Maschinen und Anlagen. Sie führen die Arbeiten unter Berücksichtigung der Energie- und Ressourceneffizienz aus.[^5]
+
+Mechanikpraktikerinnen EBA und Mechanikpraktiker EBA realisieren ihre Aufträge unter Anleitung systematisch, effizient und weitgehend selbstständig. Sie sind es auch gewohnt im Team zu arbeiten. Sie beachten die Grundsätze der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes.
+
+###### Art. 2 Dauer und Beginn
+
+<sup>1</sup> Die berufliche Grundbildung dauert 2 Jahre.
+
+<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+
+# 2. Abschnitt: Ziele und Anforderungen
+
+###### Art. 3 Ziele und Anforderungen
+
+<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach Artikel 4 beschrieben.
+
+<sup>2</sup> Zur Ausübung der Handlungskompetenzen sind Ressourcen gemäss Artikel 5 notwendig.
+
+###### Art. 4 Handlungskompetenzen
+
+<sup>1</sup>
+
+Die Basisausbildung umfasst folgende Handlungskompetenz:
+
+- b.1 Werkstücke manuell fertigen.
+
+<sup>2</sup> Der Aufbau der Handlungskompetenz der Basisausbildung ist für alle Lernenden verbindlich.
+
+<sup>3</sup> Ergänzungsausbildung, die zur spezifischen Vorbereitung auf die Schwerpunktausbildung dient und deren Umfang und Inhalt vom Lehrbetrieb gewählt wird.
+
+<sup>4</sup>
+
+Die Schwerpunktausbildung umfasst folgende Handlungskompetenzen:
+
+- s.1 Werkstücke mit konventionellen Drehmaschinen nach Vorgaben drehen;
+- s.2 Werkstücke mit konventionellen Fräsmaschinen nach Vorgaben fräsen;
+- s.3 Werkstücke mit Hilfe der Stanztechnik herstellen;
+- s.4 Bleche und Profile bearbeiten;
+- s.5 Werkstücke schweissen;
+- s.6 Produktionsanlagen führen;
+- s.7 Werkstücke und Bauelemente zu Baugruppen montieren und die Funktion prüfen;
+- s.8 Instandhaltungs- und Wartungsarbeiten ausführen;
+- s.9 Elektrische Geräte und Bauelemente montieren und verdrahten;[^6]
+- s.10 Elektronische Komponenten herstellen;<sup>6</sup>
+- s.11 Werkstücke aus Glas oder ähnlichen Werkstoffen bearbeiten;[^7]
+- s.12 Décolltageteile mit konventionellen Fertigungsverfahren fertigen;[^8]
+- s.13 Décolltageteile mit CNC-Fertigungsverfahren fertigen.[^9]
+
+<sup>5</sup> In der Schwerpunktausbildung baut jede lernende Person eine Handlungskompetenz auf.
+
+###### Art. 5 Ressourcen
+
+<sup>1</sup> Ressourcen sind Kenntnisse, Fähigkeiten und Haltungen, die für den Aufbau der Handlungskompetenzen von Bedeutung sind. Die Ressourcen werden zu fachlichen, methodischen und sozialen Ressourcen gebündelt.
+
+<sup>2</sup> Beim Aufbau der Ressourcen arbeiten alle Lernorte eng zusammen und koordinieren ihre Beiträge.
+
+# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+
+###### Art. 6
+
+<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+
+<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+
+<sup>3</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5[^10] können die Lernenden entsprechend ihrem Ausbildungsstand für die nachfolgend aufgeführten Arbeiten herangezogen werden: für die Bedienung und den Unterhalt von Betriebseinrichtungen, wie Maschinen, Antrieben und Transporteinrichtungen, und für die Handhabung von Werkzeugen, die mit einer erheblichen Unfallgefahr verbunden sind, sowie für die Bedienung und den Unterhalt von Druckbehältern mit gesundheitsschädlichem, brand- oder explosionsgefährlichem Inhalt. Voraussetzung dafür ist eine dem erhöhten gesundheitlichen Risiko angepasste verstärkte Ausbildung, Anleitung und Überwachung.
+
+# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+
+###### Art. 7 Anteile der Lernorte
+
+<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.
+
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 24 und höchstens 36 Tage zu je 8 Stunden und finden im ersten Bildungsjahr statt.
+
+###### Art. 8 Unterrichtssprache
+
+<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulorts.
+
+<sup>2</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+
+# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+
+###### Art. 9 Bildungsplan[^11]
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von den verantwortlichen Organisationen der Arbeitswelt erlassen und vom SBFI genehmigt wird.
+
+<sup>2</sup>
+
+Der Bildungsplan hat folgenden Inhalt:
+
+- a. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeits-sicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden;
+- b. er bestimmt die Ressourcen, welche für den Aufbau der Handlungskompetenzen notwendig sind;
+- c. er beinhaltet die Lektionentafel der Berufsfachschule;
+- d. er beinhaltet die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
+- e. er bezieht die Handlungskompetenzen konsistent auf das Qualifikationsverfahren und beschreibt dessen System.
+
+<sup>3</sup>
+
+Dem Bildungsplan angefügt sind:
+
+- a. das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung (mit Angabe der Bezugsquelle);
+- b. die begleitenden Massnahmen zur Arbeitssicherheit und zum Gesundheitsschutz.
+
+###### Art. 10 Allgemeinbildung
+
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^12] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+
+# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+
+###### Art. 11 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+
+- a. Polymechanikerin EFZ/Polymechaniker EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+- b. gelernte Polymechanikerin/gelernter Polymechaniker mit eidgenössischem Fähigkeitszeugnis und mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
+- c. Produktionsmechanikerin EFZ/Produktionsmechaniker EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- d. gelernte Mechapraktikerin/gelernter Mechapraktiker mit eidgenössischem Fähigkeitszeugnis und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- e. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Mechanikpraktikerin EBA/des Mechanikpraktikers EBA und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- f. einschlägiger Abschluss auf der Tertiärstufe und mindestens 2 Jahre berufliche Praxis im Lehrgebiet.
+
+###### Art. 12[^13] Höchstzahl der Lernenden
+
+<sup>1</sup> Betriebe, welche eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
+
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleich-wertige Qualifikation verfügt.
+
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
+
+<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+# 7. Abschnitt: Lern- und Leistungsdokumentation
+
+###### Art. 13 Im Betrieb
+
+<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+
+<sup>2–3</sup> …[^14]
+
+###### Art. 13a[^15] Bildungsbericht
+
+<sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
+
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
+
+<sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+
+<sup>4</sup> Werden die Ziele der vereinbarten Massnahmen nicht erreicht oder ist der Ausbildungserfolg gefährdet, teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
+
+###### Art. 14 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+
+###### Art. 15 Im überbetrieblichen Kurs
+
+<sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen.
+
+<sup>2</sup> Diese Kompetenznachweise werden in Noten ausgedrückt und fliessen ein in die Berechnung der Erfahrungsnote überbetriebliche Kurse nach Artikel 18 Absatz 4.
+
+# 8. Abschnitt: Qualifikationsverfahren
+
+###### Art. 16 Zulassung zum Qualifikationsverfahren
+
+<sup>1</sup>
+
+Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+
+- a. nach den Bestimmungen dieser Verordnung;
+- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+- c. ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
+
+<sup>2</sup> Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der Mechanikpraktikerin EBA/des Mechanikpraktikers EBA erworben worden sein.
+
+###### Art. 17 Gegenstand, Umfang und Durchführung <br>des Qualifikationsverfahrens
+
+<sup>1</sup> Im Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen und Ressourcen nach den Artikeln 4–5 erworben worden sind.
+
+<sup>2</sup>
+
+In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+
+- a. Praktische Arbeit im Umfang von 16–40 Stunden als individuelle praktische Arbeit (IPA). Die Prüfung umfasst eine Handlungskompetenz der Schwerpunktausbildung. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation, die Unterlagen der überbetrieblichen Kurse und die Fachliteratur dürfen als Hilfsmittel verwendet werden.
+- b. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^16] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+
+###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
+
+<sup>1</sup> Das Qualifikationsverfahren ist bestanden, wenn die Gesamtnote 4.0 oder höher erreicht wird.
+
+<sup>2</sup>
+
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus den Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der Erfahrungsnoten. Dabei gilt folgende Gewichtung:
+
+- a. praktische Arbeit: 40 %;
+- b. Allgemeinbildung: 20 %;
+- c. Erfahrungsnote berufskundlicher Unterricht: 20 %;
+- d. Erfahrungsnote überbetriebliche Kurse: 20 %.
+
+<sup>3</sup> Die Erfahrungsnote berufskundlicher Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.[^17]
+
+<sup>4</sup> Die Erfahrungsnote überbetriebliche Kurse ist das auf eine ganze oder halbe Note gerundete Mittel der Kompetenznachweise der überbetrieblichen Kurse.
+
+###### Art. 19 Wiederholungen
+
+<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+
+<sup>2</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+<sup>3</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Werden die überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+
+###### Art. 20 Spezialfall
+
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und das Qualifikationsverfahren nach dieser Verordnung absolviert, so entfallen die Erfahrungsnoten berufskundlicher Unterricht und überbetriebliche Kurse.
+
+<sup>2</sup>
+
+Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+
+- a. praktische Arbeit: 70 %;
+- b. Allgemeinbildung: 30 %.
+
+# 9. Abschnitt: Ausweise und Titel
+
+###### Art. 21
+
+<sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest EBA.
+
+<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Mechanikpraktikerin EBA» oder «Mechanikpraktiker EBA» zu führen.[^18]
+
+<sup>3</sup>
+
+Im Notenausweis werden aufgeführt:
+
+- a. die Gesamtnote;
+- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie die Erfahrungsnoten.
+
+# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität für die Grundbildungen der Maschinen-, Elektro- und Metallindustrie
+
+###### Art. 22[^19]
+
+<sup>1</sup>
+
+Die Schweizerische Kommission für Berufsentwicklung und Qualität für die Grundbildungen der Maschinen-, Elektro- und Metallindustrie setzt sich zusammen aus:
+
+- a. 10 bis 12 Vertreterinnen oder Vertretern der Arbeitgeberschaft;
+- b. 3 bis 4 Vertreterinnen oder Vertretern der Arbeitnehmerschaft;
+- c. 3 bis 4 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+- d. je mindestens eine Vertreterin oder ein Vertreter des Bundes und der Kantone.
+
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^20]. Sie konstituiert sich selbst.
+
+<sup>4</sup>
+
+Die Kommission hat insbesondere folgende Aufgaben:
+
+- a. Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+- b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
+- c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
+- d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungs-leistungen.
+- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.
+
+# 11. Abschnitt: Schlussbestimmungen
+
+###### Art. 22a[^21] Aufhebung bisherigen Rechts
+
+Die Genehmigungen werden widerrufen für:
+
+- a. den Bildungsplan vom 8. November 2008 für Mechanikpraktikerin EBA oder Mechanikpraktiker EBA;
+- b. das Qualifikationsprofil vom 4. August 2011 für Mechanikpraktikerin EBA oder Mechanikpraktiker EBA;
+- c. die Bestehensregeln vom 4. August 2011 für Mechanikpraktikerin EBA oder Mechanikpraktiker EBA.
+
+###### Art. 23 Übergangsbestimmungen
+
+Die Inhaberinnen und Inhaber eines kantonalen Anlehrausweises, welcher zwischen 2003 und 2010 im Rahmen der Pilotprojekte «Maschinenbaupraktiker/in» oder «Mechanikpraktiker/in» abgegeben wird, erhalten vom kantonalen Amt für Berufsbildung ab 2011 auf Antrag das eidgenössische Berufsattest «Mechanikpraktikerin EBA/Mechanikpraktiker EBA».
+
+###### Art. 23a[^22] Übergangsbestimmungen zur Änderung vom 9. November 2015
+
+<sup>1</sup> Die Änderung vom 9. November 2015 gilt für alle Lernenden, die ihre Bildung als Mechanikpraktikerin EBA oder Mechanikpraktiker EBA nach dem 1. Januar 2016 begonnen haben.
+
+<sup>2</sup> Die Änderung vom 9. November 2015 gilt für andere Qualifikationsverfahren gemäss Artikel 33 BBG und Artikel 31 BBV für Mechanikpraktikerin EBA oder Mechanikpraktiker EBA ab dem 1. Januar 2018.
+
+###### Art. 24 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+
+<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21) treten am 1. Januar 2011 in Kraft.
+
+<sup>3</sup> Die Änderung vom 23. Januar 2015 tritt am 1. März 2015 in Kraft.[^23]
+
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^2]: SR 412.10
+[^3]: SR 412.101
+[^4]: SR 822.115
+[^5]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^6]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
+[^7]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^8]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^9]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^10]: SR 822.115.2
+[^11]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^12]: SR 412.101.241
+[^13]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^14]: Aufgehoben am 9. November 2015, in Kraft seit 1. Januar 2016
+[^15]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^16]: SR 412.101.241
+[^17]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^18]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^19]: Fassung vom 9. November 2015, in Kraft seit 1. Januar 2016
+[^20]: SR 172.31
+[^21]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^22]: Eingefügt am 9. November 2015, in Kraft seit 1. Januar 2016
+[^23]: Eingefügt am 23. Januar 2015, in Kraft ab 1. März 2015
