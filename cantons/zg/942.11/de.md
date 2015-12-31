@@ -3,88 +3,114 @@ jurisdiction: "ZG"
 number: "942.11"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.11/versions/320/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.11/versions/1430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20774"
 format: "lexwork"
 ---
 
 942.11
 
-Vollziehungsverordnung zum Bundesgesetz über das Messwesen
+Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen
 
-Vom 5. April 1982 (Stand 1. Januar 1999)
+Vom 26. Mai 2015 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 13 des Bundesgesetzes über das Messwesen vom 9. Juni 1977[^1] und die Bestimmungen der Verordnung über Aufgaben und Befugnisse der Kantone im Messwesen vom 25. Juni 1980[^2],
+gestützt auf Art. 16 Absatz 1 und Art. 17 des Bundesgesetzes über das Messwesen (Messgesetz, MessG) vom 17. Juni 2011[^1], Art. 2 bis 10 der Verordnung über die Zuständigkeiten im Messwesen (ZMessV) vom 7. Dezember 2012[^2], Art. 6 Abs. 3 der Verordnung über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV) vom 23. November 2005[^3] sowie § 47 Abs. 1 Bst. d der Kantonsverfassung vom 31. Januar 1894[^4],
 
 beschliesst:
 
-###### § 1 Aufsichtsbehörde
-
-<sup>1</sup> Die Aufsicht über den Vollzug des Bundesgesetzes über das Messwesen und der Vollzugsvorschriften des Bundes obliegt der Sicherheitsdirektion. \*
-
-###### § 2 Eichmeister
-
-<sup>1</sup> Der Regierungsrat wählt für die Dauer einer Amtsperiode einen Eichmeister. Der Eichmeister vollzieht die vom Bund erlassenen Vorschriften über das Messwesen.
-
-###### § 3 Eichkreis
+###### § 1 Eichkreis
 
 <sup>1</sup> Der Kanton bildet einen einzigen Eichkreis.
 
-###### § 4 Eichstätte
+###### § 2 Vollzugsorgane
 
-<sup>1</sup> Dem Eichmeister wird vom Kanton ein geeignetes Lokal als Eichstätte zur Verfügung gestellt.
+<sup>1</sup> Das Eichamt ist die kantonale Fachstelle für den Vollzug der Bundesgesetzgebung über das Messwesen.
 
-###### § 5 Nachschau
+<sup>2</sup> Das Eichamt ist dem Direktionssekretariat der Sicherheitsdirektion angegliedert.
 
-<sup>1</sup> Der Eichmeister führt periodisch die allgemeine Nachschau gemäss den Weisungen des Eidgenössischen Amtes für Messwesen durch.
+<sup>3</sup> Die Eichmeisterin oder der Eichmeister leitet das Eichamt und vollzieht die dem Kanton obliegenden Aufgaben im Messwesen.
 
-###### § 6 Deklarationsverordnung
+###### § 3 Aufsichtsbehörde
 
-<sup>1</sup> Der Eichmeister kontrolliert die Packungen und Behältnisse mit vorverpackten Gütern gemäss den Vorschriften der Verordnung über verbindliche Angaben im Handel und Verkehr mit messbaren Gütern (Deklarationsverordnung)[^3].
+<sup>1</sup> Die Sicherheitsdirektion übt die Aufsicht über die Vollzugstätigkeit des Eichamtes aus.
 
-###### § 7 Öffentliche Waagen
+<sup>2</sup> Das Eichamt hat der Aufsichtsbehörde jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
 
-<sup>1</sup> Der Eichmeister führt ein Verzeichnis über die öffentlichen Waagen und Waagmeister.
+###### § 4 Zusammenarbeit
 
-###### § 8 Gebühren und Entschädigungen
+<sup>1</sup> Der Regierungsrat kann die Zusammenarbeit im Messwesen mit anderen Kantonen mittels Verwaltungsvereinbarungen regeln.
 
-<sup>1</sup> Für die amtliche Eichung und Stempelung der Messmittel werden die in der eidgenössischen Verordnung über Eichgebühren[^4] enthaltenen Gebühren sowie die nach Art. 4 der erwähnten Verordnung vom Regierungsrat festgesetzten Entschädigungsansätze erhoben.
+###### § 5 Gebühren und Auslagenentschädigungen
 
-###### § 9 Strafbestimmungen
+<sup>1</sup> Das Eichamt erhebt für seine Tätigkeit die Eich- und Kontrollgebühren gemäss Eichgebührenverordnung[^5].
 
-<sup>1</sup> Widerhandlungen gegen die Vorschriften über das Messwesen werden nach den bundesrechtlichen Strafbestimmungen geahndet.
+<sup>2</sup> Zusätzlich erhebt das Eichamt folgende Auslagenentschädigungen:
 
-###### § 10 Rechtsschutz
+- a) Transport der Messmittel zur Eichung von Waagen:
+  -  Wägebereich bis 20 kg: Fr. 15.–
+  -  Wägebereich über 20 kg bis 50 kg: Fr. 25.–
+  -  Wägebereich über 50 kg bis 100 kg: Fr. 35.–
+  -  Wägebereich über 100 kg bis 200 kg: Fr. 45.–
+  -  Wägebereich über 200 kg bis 500 kg: Fr. 55.–
+  -  Wägebereich über 500 kg bis 1000 kg: Fr. 75.–
+  -  Wägebereich über 1000 kg bis 2000 kg: Fr. 105.–
+  -  Wägebereich über 2000 kg bis 3000 kg: Fr. 140.–
+- b) Eichlastenzug:
+  -  bis 2000 kg: Fr. 110.–
+  -  über 2000 kg bis 5000 kg: Fr. 160.–
+  -  über 5000 kg bis 7500 kg: Fr. 240.–
+  -  über 7500 kg bis 10'000 kg: Fr. 320.–
+  -  über 10'000 kg bis 15'000 kg: Fr. 400.–
+  -  über 15'000 kg bis 20'000 kg: Fr. 450.–
+  -  über 20'000 kg bis 25'000 kg: Fr. 500.–
+  -  über 25'000 kg bis 30'000 kg: Fr. 540.–
+  -  über 30'000 kg bis 40'000 kg: Fr. 590.–
+  -  über 40'000 kg bis 50'000 kg: Fr. 680.–
+  -  über 50'000 kg bis 60'000 kg: Fr. 800.–
+  -  über 60'000 kg bis 80'000 kg: Fr. 870.–
+  -  zusätzlich Fahrspesen des Eichamts pro Kunde: Fr. 35.–
+- c) Eichung von Durchlaufzählern bei Tanksäulen:
+  -  Transport der Messmittel: Fr. 35.–
+  -  Messmittel pro Zapfhahn: Fr. 5.–
+- d) Eichung von Abgasprüfgeräten:
+  -  Auslagenpauschale für Abgasmessgerät pro Standort: Fr. 30.–
+  -  Referenz- und Kalibriergas: Fr. 40.–
+  -  Auslagenpauschale für Graufiltermessgerät: Fr. 30.–
+- e) Eichbestätigungen an Drittkantone: Fr. 15.–
+- f) Eich- und Prüfzertifikate: Fr. 30.– je Seite
+- g) Sämtliche anderen Eichungen und Verrichtungen durch das Eichamt werden wie folgt nach Aufwand verrechnet:
+  -  Einsatz von Motorfahrzeugen: Fr. 2.– pro km
+  -  Einsatz von Motorfahrzeugen und Anhänger: Fr. 2.50 pro km
+  -  Zeitaufwand: Fr. 123.– pro Stunde
+  -  Barauslagen, nach effektivem Aufwand
+- h) Für Wartezeit, welche die Eichmeisterin oder der Eichmeister weder verursacht hat noch nutzen kann, ist eine Entschädigung gemäss Buchstabe g Ziffer 3 geschuldet.
 
-<sup>1</sup> Gegen Verfügungen des Eichmeisters kann erstinstanzlich beim Regierungsrat, zweitinstanzlich beim Verwaltungsgericht Beschwerde erhoben werden. Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz.
+<sup>3</sup> Die Sicherheitsdirektion kann die Auslagenentschädigungen gemäss Absatz 2 jeweils auf den nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder seit der letzten Anpassung 5 Prozent oder mehr beträgt.
 
-###### § 11 Inkrafttreten
+###### § 6 Rechtsschutz
 
-<sup>1</sup> Diese Verordnung tritt sofort in Kraft. Sie ist im Amtsblatt zu veröffentlichen.
+<sup>1</sup> Der Rechtsschutz richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 1. April 1976[^6].
 
-<sup>2</sup> Gleichzeitig wird die Vollziehungsverordnung zum Bundesgesetz über Mass und Gewicht vom 20. Dezember 1930[^5] aufgehoben.
-
-GS 22, 237
+GS 2015/015
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 05.04.1982 | 05.04.1982 | Erlass | Erstfassung | GS 22, 237 |
-| 22.12.1998 | 01.01.1999 | § 1 Abs. 1 | geändert | GS 26, 191 |
+| 26.05.2015 | 01.01.2016 | Erlass | Erstfassung | GS 2015/015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 05.04.1982 | 05.04.1982 | Erstfassung | GS 22, 237 |
-| § 1 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| Erlass | 26.05.2015 | 01.01.2016 | Erstfassung | GS 2015/015 |
 
-[^1]: SR 941.220
-[^2]: SR 941.292
-[^3]: SR 941.281
-[^4]: SR 941.298.1
-[^5]: GS 12, 557
+[^1]: SR 941.20
+[^2]: SR 941.206
+[^3]: SR 941.298.1
+[^4]: BGS 111.1
+[^5]: SR 941.298.1
+[^6]: BGS 162.1
