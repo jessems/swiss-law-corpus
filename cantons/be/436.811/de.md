@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/113793/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/113807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Verordnung
 über die Berner Fachhochschule (Fachhochschulverordnung, FaV)
-vom 05.05.2004 (Stand 01.08.2015)
+vom 05.05.2004 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 57 Absatz 2 und 3 des Gesetzes vom 19. Juni 2003 über die
-Berner Fachhochschule (FaG1)),
+gestützt auf Artikel 57 Absatz 2 und 3 des Gesetzes vom 19. Juni 2003 über
+die Berner Fachhochschule (FaG)1),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 
@@ -67,9 +67,9 @@ BSG 435.411
 * Änderungstabellen am Schluss des Erlasses
 04-30
 
-2
-
 436.811
+
+2
 
 3
 
@@ -108,7 +108,9 @@ Art. 4
 Forschungs-, Entwicklungs- und Dienstleistungsverträge
 1
 Verträge mit Dritten über Forschung, Entwicklung und Dienstleistung mit einer
-Gesamtsumme über 250'000 Franken pro Jahr (inkl. Investitionen und Betriebskosten) sind von der Rektorin oder dem Rektor zu genehmigen. Die Genehmigung trägt der Wissenschaftsfreiheit Rechnung. *
+Gesamtsumme über 250'000 Franken pro Jahr (inkl. Investitionen und
+Betriebskosten) sind von der Rektorin oder dem Rektor zu genehmigen. Die
+Genehmigung trägt der Wissenschaftsfreiheit Rechnung. *
 2
 
 Die übrigen Verträge mit Dritten sind der Rektorin oder dem Rektor zur Kenntnis zu bringen. *
@@ -146,13 +148,13 @@ mit Dritten über Patentrechte, Urheberrechte und verwandte Schutzrechte.
 Art. 6
 Information über Forschung und Entwicklung
 1
-Forschungs- und Entwicklungserkenntnisse bleiben bis zum Zeitpunkt, zu dem
-die Ergebnisse der Öffentlichkeit, namentlich durch Publikation, zugänglich gemacht werden, grundsätzlich vertraulich. Eine vorherige Einsichtnahme durch
-Dritte setzt die Zustimmung der oder des für das Projekt Verantwortlichen voraus.
+Forschungs- und Entwicklungserkenntnisse bleiben bis zum Zeitpunkt, zu
+dem die Ergebnisse der Öffentlichkeit, namentlich durch Publikation, zugänglich gemacht werden, grundsätzlich vertraulich. Eine vorherige Einsichtnahme
+durch Dritte setzt die Zustimmung der oder des für das Projekt Verantwortlichen voraus.
 2
 
-Die Berner Fachhochschule und die Departemente sorgen dafür, dass die Ergebnisse von Forschung und Entwicklung der Öffentlichkeit zugänglich gemacht
-werden, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
+Die Berner Fachhochschule und die Departemente sorgen dafür, dass die Ergebnisse von Forschung und Entwicklung der Öffentlichkeit zugänglich gemacht werden, soweit nicht überwiegende öffentliche oder private Interessen
+entgegenstehen.
 Art. 7
 Evaluation und Qualitätsentwicklung
 1
@@ -174,9 +176,9 @@ Die Berner Fachhochschule setzt sich in ihrem Bereich für die Verwirklichung
 der tatsächlichen Gleichstellung und der Chancengleichheit von Frauen und
 Männern ein.
 
-4
-
 436.811
+
+4
 
 2
 
@@ -240,8 +242,7 @@ Mitarbeiterinnen und Mitarbeiter des Rektorats sowie
 c
 die Departementsleiterin oder der Departementsleiter für die Mitarbeiterinnen und Mitarbeiter des Departements.
 2
-Die Befugnisse der Rektorin oder des Rektors sowie der Departementsleiterinnen und Departementsleiter können im Statut an die ihnen direkt unterstellten
-Organisationseinheiten übertragen werden. *
+Die Befugnisse der Rektorin oder des Rektors sowie der Departementsleiterinnen und Departementsleiter können im Statut an die ihnen direkt unterstellten Organisationseinheiten übertragen werden. *
 Art. 14
 2. Gehaltseinstufung
 1
@@ -249,8 +250,8 @@ Der Schulrat legt das Anfangsgehalt der Rektorin oder des Rektors sowie der
 Departementsleiterinnen und Departementsleiter im Rahmen der Personalgesetzgebung fest. *
 2
 
-Die Rektorin oder der Rektor legt das Anfangsgehalt der übrigen Mitarbeiterinnen und Mitarbeiter auf Antrag des zuständigen Departements im Rahmen der
-Personalgesetzgebung fest.
+Die Rektorin oder der Rektor legt das Anfangsgehalt der übrigen Mitarbeiterinnen und Mitarbeiter auf Antrag des zuständigen Departements im Rahmen
+der Personalgesetzgebung fest.
 Art. 14a * Befristung
 1
 Soweit Lehrbeauftragte, Assistentinnen und Assistenten sowie durch Drittmittel finanzierte wissenschaftliche Mitarbeiterinnen und Mitarbeiter befristet angestellt werden, gilt Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (Personalgesetz, PG)1) nicht.
@@ -260,9 +261,7 @@ Dozentinnen und Dozenten sind von der Arbeitszeiterfassungsowie den Regelungen b
 2
 
 Die stimmberechtigten Mitglieder der Fachhochschulleitung sind von der
-Arbeitszeiterfassung sowie den Regelungen betreffend die finanzielle Abgeltung
-von Ferien- und Zeitguthaben gemäss Personalgesetzgebung ausgenommen
-und führen kein Langzeitkonto.
+Arbeitszeiterfassung sowie den Regelungen betreffend die finanzielle Abgeltung von Ferien- und Zeitguthaben gemäss Personalgesetzgebung ausgenommen und führen kein Langzeitkonto.
 Art. 15 *
 Nebenbeschäftigungen *
 1
@@ -270,16 +269,16 @@ Die Nebenbeschäftigungen innerhalb des Fachgebiets von Dozentinnen und
 Dozenten richten sich nach dieser Verordnung. *
 2
 
-Die Nebenbeschäftigungen ausserhalb des Fachgebiets von Dozentinnen und
-Dozenten sowie die Nebenbeschäftigungen der übrigen Mitarbeiterinnen und
-Mitarbeiter richten sich nach der Personalgesetzgebung.
+Die Nebenbeschäftigungen ausserhalb des Fachgebiets von Dozentinnen
+und Dozenten sowie die Nebenbeschäftigungen der übrigen Mitarbeiterinnen
+und Mitarbeiter richten sich nach der Personalgesetzgebung.
 1)
 
 BSG 153.01
 
-6
-
 436.811
+
+6
 
 Art. 15a * Funktionsbezeichnung
 1
@@ -313,13 +312,15 @@ Art. 16 *
 Art. 17
 Auflösung des Anstellungsverhältnisses
 1
-Die Anstellungsbehörde sowie die Dozentinnen und Dozenten können das Anstellungsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auf
-das Ende eines Semesters auflösen. Im gegenseitigen Einvernehmen kann von
-Termin und Frist abgewichen werden. *
+Die Anstellungsbehörde sowie die Dozentinnen und Dozenten können das
+Anstellungsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten
+auf das Ende eines Semesters auflösen. Im gegenseitigen Einvernehmen kann
+von Termin und Frist abgewichen werden. *
 Art. 18
 Ferien
 1
-Dozentinnen und Dozenten beziehen ihre Ferien in der Regel während der unterrichtsfreien Zeit.
+Dozentinnen und Dozenten beziehen ihre Ferien in der Regel während der
+unterrichtsfreien Zeit.
 Art. 19
 Zeitpunkt des Rücktritts
 1
@@ -382,16 +383,18 @@ Unter Einhaltung einer Ankündigungsfrist von 30 Tagen kann der Einsatz innerhal
 3
 
 Massgebend für die Bestimmungen über den Beschäftigungsgrad in der Personalgesetzgebung und in der Gesetzgebung über die Berner Fachhochschule
-ist grundsätzlich der durchschnittliche tatsächliche Beschäftigungsgrad der letzten fünf Jahre.
-
-8
+ist grundsätzlich der durchschnittliche tatsächliche Beschäftigungsgrad der
+letzten fünf Jahre.
 
 436.811
+
+8
 
 4
 
 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie
-Tage und auf Weiterbildung gilt der aktuelle tatsächliche Beschäftigungsgrad innerhalb der Bandbreite. *
+Tage und auf Weiterbildung gilt der aktuelle tatsächliche Beschäftigungsgrad
+innerhalb der Bandbreite. *
 Art. 22b * Finanzielle Abgeltung von Zeitguthaben *
 1
 Die Rektorin oder der Rektor kann auf Antrag der zuständigen Departementsleitein oder des zuständigen Departementsleiters die finanzielle Abgeltung von
@@ -423,8 +426,8 @@ Funktionszulage zwischen 2000 und 20'000 Franken. *
 3
 
 Umfang der Entlastung und Höhe der Funktionszulage regelt der Schulrat in
-einem Reglement, welches der Erziehungsdirektion und der Finanzdirektion zur
-Kenntnis zu bringen ist.
+einem Reglement, welches der Erziehungsdirektion und der Finanzdirektion
+zur Kenntnis zu bringen ist.
 Art. 25
 
 Forschungs- und Bildungsurlaube
@@ -489,9 +492,9 @@ Muss ein Forschungs- und Bildungsurlaub aus einem wichtigen Grund verschoben wer
 Muss ein Forschungs- und Bildungsurlaub aus einem wichtigen Grund vorverschoben werden, wird die Zeitdauer bis zum nächstfolgenden Forschungs- und
 Bildungsurlaub entsprechend verlängert.
 
-10
-
 436.811
+
+10
 
 Art. 29
 5. Rückzahlungsverpflichtung
@@ -583,9 +586,10 @@ für Lehrveranstaltungen vertreten zu lassen.
 Art. 34
 5. Selbstdeklaration
 1
-Dozentinnen und Dozenten mit einem Beschäftigungsgrad ab 80 Prozent melden der Rektorin oder dem Rektor jährlich in Form einer Selbstdeklaration ihre
-Nebenbeschäftigungen, die dafür aufgewendete Zeit, die Erträge daraus sowie
-die dafür beanspruchte Infrastruktur der Berner Fachhochschule.
+Dozentinnen und Dozenten mit einem Beschäftigungsgrad ab 80 Prozent
+melden der Rektorin oder dem Rektor jährlich in Form einer Selbstdeklaration
+ihre Nebenbeschäftigungen, die dafür aufgewendete Zeit, die Erträge daraus
+sowie die dafür beanspruchte Infrastruktur der Berner Fachhochschule.
 2
 
 Die Rektorin oder der Rektor erstellt jährlich einen konsolidierten Bericht über
@@ -600,9 +604,9 @@ Art. 35
 1
 Die Versicherung von Risiken aus Nebenbeschäftigungen ist Sache der Dozentinnen und Dozenten.
 
-12
-
 436.811
+
+12
 
 Art. 36
 7. Entschädigung und Infrastruktur
@@ -688,8 +692,8 @@ kann die Anstellungsbehörde eine Verlängerung der Anstellungsdauer um
 höchstens zwei Jahre bewilligen. *
 3
 
-Assistentinnen und Assistenten beziehen ihre Ferien in der Regel während der
-unterrichtsfreien Zeit.
+Assistentinnen und Assistenten beziehen ihre Ferien in der Regel während
+der unterrichtsfreien Zeit.
 4
 
 Das Anstellungsverhältnis kann beidseitig unter Einhaltung folgender Kündigungsfristen jeweils auf Ende eines Monats aufgelöst werden:
@@ -709,15 +713,16 @@ mit.
 
 Die Dauer der Anstellung ist in der Regel nicht befristet.
 
-14
-
 436.811
+
+14
 
 3.2.7 Hilfsassistentinnen und Hilfsassistenten
 Art. 42
 1
-Hilfsassistentinnen und Hilfsassistenten unterstützen die Dozentinnen und Dozenten bei der Erfüllung deren Aufgaben, wirken mit in der Projektarbeit oder
-betreuen selbständig bestimmte Aufgabenbereiche.
+Hilfsassistentinnen und Hilfsassistenten unterstützen die Dozentinnen und
+Dozenten bei der Erfüllung deren Aufgaben, wirken mit in der Projektarbeit
+oder betreuen selbständig bestimmte Aufgabenbereiche.
 2
 
 Die Anstellung als Hilfsassistentin oder als Hilfsassistent setzt voraus
@@ -827,14 +832,14 @@ Aufnahmeprüfung *
 
 SR 831.40
 
-16
-
 436.811
+
+16
 
 3
 
-Die gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe vorgesehenen Aufnahmeprüfungen werden durch die Berner Fachhochschule zusammen mit der kantonalen Berufsmaturitätskommission in deutscher oder
-französischer Sprache durchgeführt. *
+Die gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe vorgesehenen Aufnahmeprüfungen werden durch die Berner Fachhochschule zusammen mit der kantonalen Berufsmaturitätskommission in deutscher
+oder französischer Sprache durchgeführt. *
 4
 
 Der Schulrat regelt das Verfahren der Aufnahmeprüfung in einem Reglement,
@@ -846,8 +851,7 @@ Art. 54 *
 Art. 55 *
 Eignungsabklärung *
 1
-Der Schulrat regelt Inhalt und Verfahren der gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe notwendigen Eignungsabklärungen
-in einem Reglement, das von der Erziehungsdirektion zu genehmigen ist.
+Der Schulrat regelt Inhalt und Verfahren der gemäss Bundesrecht für die Zulassung zum Studium auf der Bachelorstufe notwendigen Eignungsabklärungen in einem Reglement, das von der Erziehungsdirektion zu genehmigen ist.
 Art. 56 *
 Anerkennung von Studienleistungen *
 1
@@ -900,8 +904,8 @@ Die Zulassungsbeschränkung ist für jedes Studienjahr neu anzuordnen.
 Art. 59
 2. Massnahmen
 1
-In Departementen, Fachbereichen und Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar
-sind, um den Bewerberinnen und Bewerbern den Zugang zum Studium zu ermöglichen. *
+In Departementen, Fachbereichen und Studiengängen, die von Zulassungsbeschränkungen bedroht sind, sind alle Möglichkeiten auszuschöpfen, die finanziell tragbar und für die Gewährleistung der Ausbildungsqualität verantwortbar sind, um den Bewerberinnen und Bewerbern den Zugang zum Studium zu
+ermöglichen. *
 Art. 60
 3. Immatrikulation bei Zulassungsbeschränkungen
 1
@@ -913,8 +917,7 @@ Die Eignungsabklärung erfolgt durch fachbezogene Eignungsprüfungen vor
 dem oder während des Studiums.
 3
 
-Die Eignungsabklärung und das Verfahren werden fachlich durch die Departemente vorgegeben und durch die Fachhochschulleitung koordiniert. Auf deren
-Antrag erlässt der Schulrat ein Reglement, welches von der Erziehungsdirektion genehmigt wird.
+Die Eignungsabklärung und das Verfahren werden fachlich durch die Departemente vorgegeben und durch die Fachhochschulleitung koordiniert. Auf deren Antrag erlässt der Schulrat ein Reglement, welches von der Erziehungsdirektion genehmigt wird.
 
 3.3.3 … *
 Art. 61
@@ -922,9 +925,9 @@ Zulassung nach endgültigem Ausschluss *
 1
 Nach dem endgültigen Ausschluss gemäss Artikel 25 FaG von einer Fachhochschule wird nach Ablauf von zwei Jahren zum gleichen Studiengang zugelassen, wer eine Berufstätigkeit von zwei Jahren auf dem Fachgebiet des Studiengangs nachweisen kann. Die Erfüllung der übrigen Zulassungsvoraussetzungen bleibt vorbehalten. *
 
-18
-
 436.811
+
+18
 
 3.3.4 Rahmenreglement für Kompetenznachweise *
 Art. 62
@@ -951,31 +954,23 @@ Der Schulrat gibt sich ein Geschäftsreglement.
 Art. 65 *
 Entschädigung
 1
-Das Taggeld der stimmberechtigten Schulratsmitglieder, die nicht Mitarbeiterinnen oder Mitarbeiter der Berner Fachhochschule sind, beträgt 250 Franken
-pro Sitzung.
-2
-
-Es werden zusätzlich jährlich folgende Pauschalentschädigungen ausgerichtet:
+Folgende Entschädigungen werden jährlich ausgerichtet:
 a
 b
-c*
+c
+d
 
-12'000 Franken für die Präsidentin oder den Präsidenten,
-6000 Franken für die Vizepräsidentin oder den Vizepräsidenten,
-4000 Franken für die übrigen stimmberechtigten Mitglieder des Schulratsausschusses, die nicht Mitarbeiterinnen oder Mitarbeiter der Berner Fachhochschule sind,
-d * 2400 Franken für die übrigen stimmberechtigten Mitglieder des Schulrats,
-die nicht Mitarbeiterinnen oder Mitarbeiter der Berner Fachhochschule
+25'000 Franken für die Präsidentin oder den Präsidenten,
+20'000 Franken für die Vizepräsidentin oder den Vizepräsidenten,
+15'000 Franken für die übrigen stimmberechtigten Mitglieder des Schulrats mit einer erhöhten zeitlichen Belastung, die nicht Mitarbeiterinnen und
+Mitarbeiter der Berner Fachhochschule sind,
+5000 Franken für die übrigen stimmberechtigten Mitglieder des Schulrats,
+die nicht Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule
 sind.
-3
-…*
 
 19
 
 436.811
-
-4
-
-Im Übrigen gilt die Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen 1).
 
 4.3 Studienjahr
 Art. 66
@@ -1008,14 +1003,6 @@ Bundes.
 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen, die
 Berner Fachhochschule diejenige der betroffenen Organisationseinheiten sicher.
 
-1)
-
-BSG 152.256
-
-20
-
-436.811
-
 5.1a Leistungsauftrag *
 Art. 68 *
 1
@@ -1024,6 +1011,11 @@ Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum v
 
 Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit
 mit der Berner Fachhochschule.
+
+436.811
+
+20
+
 3
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 69e
@@ -1034,7 +1026,8 @@ Zur Beurteilung der Zielerreichung werden im Leistungsauftrag Indikatoren
 und Sollwerte festgelegt.
 5
 
-Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
+Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen
+Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
 
 5.1b Berichterstattung *
 5.1b.1 Geschäftsbericht *
@@ -1056,11 +1049,6 @@ Ereignisse im Berichtsjahr.
 Art. 69b * Jahresrechnung
 1
 Die Jahresrechnung der Berner Fachhochschule besteht aus Bilanz, Erfolgsrechnung, Geldflussrechnung und einem Anhang.
-
-21
-
-436.811
-
 2
 
 Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben des Rechnungslegungsstandards der Finanzbuchhaltung gemäss Artikel
@@ -1074,10 +1062,15 @@ der Erziehungsdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebene
 Die Erziehungsdirektion legt die Jahresrechnung dem Regierungsrat mit dem
 Bericht der Finanzkontrolle zur Genehmigung vor.
 
+21
+
+436.811
+
 5.1b.2 Leistungsbericht und Zwischenberichte *
 Art. 69c *
 1
-Die Berner Fachhochschule legt der Erziehungsdirektion jährlich einen Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags vor.
+Die Berner Fachhochschule legt der Erziehungsdirektion jährlich einen Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags
+vor.
 2
 
 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
@@ -1094,8 +1087,7 @@ Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung d
 Grundlage des Gesprächs bildet die Berichterstattung der Berner Fachhochschule.
 4
 
-Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts jährlich
-Bericht über ihre Beurteilung des Standes der Zielerreichung.
+Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung.
 5
 
 Der Regierungsrat führt mit der Berner Fachhochschule in der Regel jährlich
@@ -1103,10 +1095,6 @@ ein Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
 6
 
 Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
-
-22
-
-436.811
 
 5.1d Finanzierung *
 Art. 69e * Jährlicher Kantonsbeitrag
@@ -1120,16 +1108,23 @@ a
 b
 c
 d
-e
 
 Anzahl der Studierenden,
 gesamtschweizerische Durchschnittskosten der Fachbereiche,
 Zielerreichung des Leistungsauftrags,
 personalrechtliche und gehaltsmässige Vorgaben des Kantons,
+
+436.811
+
+22
+
+e
+
 Jahresrechnung der Berner Fachhochschule.
-3
 Die Rückzahlung oder Erhöhung eines beschlossenen Kantonsbeitrags bei
 der Erzielung von Überschüssen oder Unterdeckungen ist ausgeschlossen.
+3
+
 Art. 69f * Weitere finanzielle Mittel
 1
 Die Berner Fachhochschule finanziert sich über den jährlichen Kantonsbeitrag
@@ -1157,16 +1152,7 @@ Die Betriebsbuchhaltung entspricht dem Kostenrechnungsmodell für Fachhochschule
 SBFI.
 4
 
-1)
-
 Stichtag des Abschlusses ist der 31. Dezember.
-
-Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
-SWISS GAAP FER zu beziehen bei: http://www. verlagskv.ch (Webshop)
-
-23
-
-436.811
 
 5
 
@@ -1186,6 +1172,15 @@ zu erbringenden Leistungen sowie über ihre Rechte und Pflichten ab.
 Art. 69i * Versicherungsmanagement
 1
 Der Kanton stellt die Versicherungen der Berner Fachhochschule sicher.
+1)
+
+Swiss Generally Accepted Accounting Principles Fachempfehlungen zur Rechnungslegung
+SWISS GAAP FER zu beziehen bei: http://www.verlagskv.ch (Webshop)
+
+23
+
+436.811
+
 2
 
 Das Versicherungsmanagement der Berner Fachhochschule erfolgt durch die
@@ -1217,11 +1212,6 @@ Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkons
 
 Das Amt für Hochschulen prüft die Entwicklungsplanung und beantragt dem
 Amt für Grundstücke und Gebäude die Bereitstellung der notwendigen räumlichen Infrastruktur.
-
-24
-
-436.811
-
 4
 
 Die Berner Fachhochschule teilt dem Amt für Hochschulen sowie dem Amt für
@@ -1242,10 +1232,13 @@ Die Gebühr für die Anmeldung zu einem Studiengang beträgt 100 Franken. *
 
 Die Immatrikulationsgebühr beträgt 100 Franken.
 
+436.811
+
+24
+
 3
 
-Führt die Anmeldung zur Immatrikulation, wird die Anmeldegebühr als Immatrikulationsgebühr angerechnet. Bei mehreren Anmeldungen werden die übrigen
-Anmeldegebühren nicht zurückerstattet. *
+Führt die Anmeldung zur Immatrikulation, wird die Anmeldegebühr als Immatrikulationsgebühr angerechnet. Bei mehreren Anmeldungen werden die übrigen Anmeldegebühren nicht zurückerstattet. *
 Art. 71
 Aufnahmeprüfung
 1
@@ -1260,8 +1253,8 @@ Wird die Aufnahmeprüfung erfolgreich abgelegt, wird die Einschreibegebühr
 an die Prüfungsgebühr angerechnet.
 Art. 71a * Gebühr für Eignungsabklärung
 1
-Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt für
-die Studienanwärterinnen und Studienanwärter
+Die Gebühr für die Eignungsabklärung vor Aufnahme des Studiums beträgt
+für die Studienanwärterinnen und Studienanwärter
 a
 b*
 
@@ -1277,14 +1270,6 @@ pro Semester. *
 
 Für Studierende aus Kantonen, mit denen keine interkantonale Vereinbarung
 besteht, richtet sich die Gebühr nach dem Tarif der Interkantonalen Fachhochschulvereinbarung1).
-1)
-
-GRB vom 23.11.2004 über den Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2003, BSG 439.21
-
-25
-
-436.811
-
 3
 
 Bei Abbruch des Studiums werden in der Regel keine Gebühren zurückerstattet. Über Ausnahmen entscheidet die Departementsleiterin oder der Departementsleiter. *
@@ -1296,6 +1281,15 @@ Fotokopien, welche den Studierenden des Bachelor- und Masterstudiums abgegeben w
 
 Die Rektorin oder der Rektor legt die Materialpauschale pro Studiengang in
 Weisungen fest.
+
+1)
+
+GRB vom 23.11.2004 über den Beitritt des Kt. Bern zur interkantonalen Fachhochschulvereinbarung vom 12. 6. 2003, BSG 439.21
+
+25
+
+436.811
+
 Art. 72b * Beurlaubungsgebühr1)
 1
 Die Beurlaubungsgebühr beträgt 100 Franken pro Semester.
@@ -1325,17 +1319,9 @@ Departementsleiterin oder der Departementsleiter. *
 Art. 75 *
 Verwaltungsgebühr
 1
-Für besondere Leistungen ausserhalb des ordentlichen Immatrikulations- oder
-Beurlaubungsverfahrens, namentlich für das Erstellen von Duplikaten und
+Für besondere Leistungen ausserhalb des ordentlichen Immatrikulationsoder Beurlaubungsverfahrens, namentlich für das Erstellen von Duplikaten und
 Übersetzungen, wird eine Gebühr von höchstens 100 Franken erhoben.
-1)
-
-bisheriger Artikel 72a, geändert am 6.05.2015
-
-26
 2
-
-436.811
 
 Die Rektorin oder der Rektor legt die Gebühren in Weisungen fest.
 
@@ -1345,11 +1331,19 @@ Kursgebühren
 Für den Besuch von Weiterbildungsveranstaltungen der Berner Fachhochschule sind Kursgebühren zu erheben.
 2
 
-Die Kursgebühren sind grundsätzlich kostendeckend und marktgerecht festzulegen, wobei auch die nicht direkt anfallenden Kosten zu berücksichtigen sind.
+Die Kursgebühren sind grundsätzlich kostendeckend und marktgerecht festzulegen, wobei auch die nicht direkt anfallenden Kosten zu berücksichtigen
+sind.
 3
 
-Die oder der Verantwortliche der Weiterbildungsveranstaltung legt die Kursgebühren in Absprache mit der Departementsleiterin oder dem Departementsleiter
-fest.
+Die oder der Verantwortliche der Weiterbildungsveranstaltung legt die Kursgebühren in Absprache mit der Departementsleiterin oder dem Departementsleiter fest.
+1)
+
+bisheriger Artikel 72a, geändert am 6.05.2015
+
+436.811
+
+26
+
 Art. 77
 Fachhörerinnen und Fachhörer
 1
@@ -1372,10 +1366,6 @@ der im Statut bezeichneten sozialen und kulturellen sowie Sporteinrichtungen. *
 Die Studentinnen und Studenten entrichten pro Semester eine Abgabe von 24
 Franken für die im Statut bezeichneten sozialen, kulturellen sowie Sporteinrichtungen.
 
-27
-
-436.811
-
 5.3a Legate und unselbstständige Stiftungen *
 Art. 79a *
 1
@@ -1393,9 +1383,18 @@ eine juristische Ausbildung verfügt und nicht der Berner Fachhochschule angehö
 Die weiteren Mitglieder setzen sich zusammen aus
 
 a*
-b*
+1)
 
 zwei Dozentinnen oder Dozenten,
+
+BSG 435.411
+
+27
+
+436.811
+
+b*
+
 einer Assistentin, einem Assistenten, einer wissenschaftlichen Mitarbeiterin oder einem wissenschaftlichen Mitarbeiter und
 c
 einer Studentin oder einem Studenten.
@@ -1423,20 +1422,13 @@ Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmenglei
 4
 
 Sie oder er bezeichnet die beizuziehenden Fachreferentinnen und Fachreferenten.
-1)
-
-BSG 435.411
-
-28
-
-436.811
-
 Art. 82
 Reglement
 1
-Der Schulrat erlässt ein Reglement über die Rekurskommission, das durch die
-Erziehungsdirektion zu genehmigen ist. Dieses regelt insbesondere die Arbeitsweise der Rekurskommission und die Entschädigung der Präsidentin oder des
-Präsidenten sowie der weiteren Mitglieder.
+Der Schulrat erlässt ein Reglement über die Rekurskommission, das durch
+die Erziehungsdirektion zu genehmigen ist. Dieses regelt insbesondere die
+Arbeitsweise der Rekurskommission und die Entschädigung der Präsidentin
+oder des Präsidenten sowie der weiteren Mitglieder.
 Art. 82a * Disziplinarrecht
 1
 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen
@@ -1446,23 +1438,28 @@ die Hausordnungen, die Studienreglemente oder während ihres Studiums gegen Verb
 Ein Verstoss gegen den Grundsatz der Lauterkeit der Wissenschaft liegt vor,
 wenn Studierende *
 a
+b
 
 Forschungsergebnisse Dritter ohne Angabe der Quellen verwenden und
 damit als eigene ausgeben,
-b
 Forschungsergebnisse durch bewusst tatsachenwidrige Darstellung der
 Forschungsabläufe fälschen oder
+
+436.811
+
+28
+
 c
+
 in anderer Weise gegen die Regeln guter wissenschaftlicher Praxis verstossen.
 3
 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den
-Grundsatz der Lauterkeit der Wissenschaft kann die Leiterin oder der Leiter des
-zuständigen Departements der fehlbaren Person einen Verweis erteilen.
+Grundsatz der Lauterkeit der Wissenschaft kann die Leiterin oder der Leiter
+des zuständigen Departements der fehlbaren Person einen Verweis erteilen.
 4
 
-Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung
-oder gegen den Grundsatz der Lauterkeit der Wissenschaft kann die Rektorin
-oder der Rektor
+Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft kann die
+Rektorin oder der Rektor
 a
 
 den Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner Einrichtungen der Berner Fachhochschule für die Dauer
@@ -1477,10 +1474,6 @@ administrative oder organisatorische Massnahmen treffen. *
 6
 
 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von Titeln, bleiben vorbehalten.
-
-29
-
-436.811
 
 7 Übergangs- und Schlussbestimmungen
 Art. 83
@@ -1499,13 +1492,21 @@ Art. 84
 1
 Folgende Erlasse werden geändert:
 1.
+1)
+
+Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)1):
+Aufgehoben durch Personalgesetz vom 16.9.2004; BSG 153.01, jetzt Personalverordnung vom
+
+29
+
+436.811
+
 2.
 3.
 
-Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)1):
-Verordnung vom 26. Juni 1996 über das Gehalt (GehV) 2):
+Verordnung vom 26. Juni 1996 über das Gehalt (GehV) 1):
 Verordnung vom 21. Dezember 1994 über die Anstellung der Lehrkräfte
-(LAV3)):
+(LAV2)):
 
 Art. 85
 Aufhebung eines Erlasses
@@ -1525,22 +1526,6 @@ Entschädigung des Präsidenten des Schulrates;
 2003 in Sachen Einstufung der Nebenfachdozentinnen und Nebenfachdozenten an der Hochschule für Musik und Theater.
 2
 Alle Bestimmungen in weiteren Beschlüssen, die zu dieser Verordnung in Widerspruch stehen, sind aufgehoben.
-1)
-
-2)
-
-3)
-
-Aufgehoben durch Personalgesetz vom 16.9.2004; BSG 153.01, jetzt Personalverordnung vom
-18. 5. 2005; BSG 153.011.1
-Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom
-18.5.2005; BSG 153.011.1
-Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
-
-30
-
-436.811
-
 Art. 87
 Inkrafttreten
 1
@@ -1549,8 +1534,7 @@ Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
 Artikel 22 (Arbeitszeit) und 72 Absatz 1 (Studiengebühr Diplomstudium) treten
 am 1. September 2004 in Kraft. Artikel 67 und 110 Absatz 1 der Verordnung
-vom 13. Januar 1999 über die Berner Fachhochschule gelten bis am 31. August
-2004.
+vom 13. Januar 1999 über die Berner Fachhochschule gelten bis am 31. August 2004.
 3
 
 Artikel 24, Artikel 84 Ziffer 2 Anhang I und Ziffer 3 sowie Artikel 86 Absatz 1
@@ -1561,6 +1545,19 @@ Art. T1-1 *
 1
 Über Gesuche für die Ausübung einer bewilligungspflichtigen Nebenbeschäftigung von Dozentinnen und Dozenten, die vor dem 1. Juni 2008 eingereicht
 wurden, entscheidet die Erziehungsdirektion.
+1)
+
+2)
+
+18. 5. 2005; BSG 153.011.1
+Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung
+vom 18.5.2005; BSG 153.011.1
+Aufgehoben durch V vom 28.3.2007 über die Anstellung der Lehrkräfte, BSG 430.251.0
+
+436.811
+
+30
+
 2
 
 Zeitguthaben, die vor dem 1. Juni 2008 entstanden sind, können gemäss Artikel 22b finanziell abgegolten werden.
@@ -1571,28 +1568,23 @@ Der Schulrat nimmt die Befugnis gemäss Artikel 49 Absatz 2 erstmals im Hinblick
 T2 Übergangsbestimmungen der Änderung vom 09.11.2011 *
 Art. T2-1 *
 1
-Die Gebühren gemäss Artikel 72 werden erstmals für das Frühjahressemester
-2012 nach dem neuen Tarif erhoben.
+Die Gebühren gemäss Artikel 72 werden erstmals für das Frühjahressemester 2012 nach dem neuen Tarif erhoben.
 
 T3 Übergangsbestimmungen der Änderung vom 30.10.2013 *
 Art. T3-1 *
 1
-Befristete Lehraufträge, die vor dem 1. Januar 2014 erteilt worden sind, laufen
-nach bisherigem Recht aus.
+Befristete Lehraufträge, die vor dem 1. Januar 2014 erteilt worden sind, laufen nach bisherigem Recht aus.
 2
 
 Die Änderung von Artikel 70 Absatz 1 und 3 FaV findet erstmals für Anmeldungen für das Herbstsemester 2014/15 Anwendung.
-
-31
-
-436.811
 
 T4 Übergangsbestimmungen der Änderung vom 6.05.2015 *
 Art. T4-1 *
 1
 Die bestehenden Guthaben des Langzeitkontos sind von den Dozentinnen
-und Dozenten sowie von den stimmberechtigten Mitgliedernder Fachhochschulleitung innert fünf Jahren seit Inkrafttreten dieser Änderung auszugleichen oder
-finanziell abzugelten. Die finanzielle Abgeltung kann auf Wunsch gestaffelt erfolgen.
+und Dozenten sowie von den stimmberechtigten Mitgliedernder Fachhochschulleitung innert fünf Jahren seit Inkrafttreten dieser Änderung auszugleichen
+oder finanziell abzugelten. Die finanzielle Abgeltung kann auf Wunsch gestaffelt
+erfolgen.
 
 A1 … *
 A2 … *
@@ -1602,7 +1594,7 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-32
+31
 
 436.811
 
@@ -1827,7 +1819,7 @@ BAG-Fundstelle
 08-36
 08-36
 
-33
+436.811
 Beschluss
 12.03.2008
 12.03.2008
@@ -1875,7 +1867,7 @@ Beschluss
 25.05.2011
 25.05.2011
 
-436.811
+32
 Inkrafttreten
 01.06.2008
 01.06.2008
@@ -2064,7 +2056,7 @@ BAG-Fundstelle
 11-49
 11-49
 
-34
+33
 Beschluss
 25.05.2011
 25.05.2011
@@ -2301,7 +2293,7 @@ BAG-Fundstelle
 13-94
 13-94
 
-35
+436.811
 Beschluss
 30.10.2013
 30.10.2013
@@ -2349,7 +2341,7 @@ Beschluss
 30.10.2013
 30.10.2013
 
-436.811
+34
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -2410,9 +2402,7 @@ Art. 46
 Art. 56a Abs. 2
 Art. 58 Abs. 3
 Art. 61 Abs. 1
-Art. 65 Abs. 2, c
-Art. 65 Abs. 2, d
-Art. 65 Abs. 3
+Art. 65
 Titel 5
 Titel 5.1
 Art. 67
@@ -2443,6 +2433,8 @@ Art. 71a Abs. 1, b
 Art. 74
 Art. 75
 Art. 82a Abs. 2
+Art. 82a Abs. 5
+Titel T3
 
 Änderung
 geändert
@@ -2459,16 +2451,14 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
 geändert
 geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2489,6 +2479,8 @@ geändert
 geändert
 Titel geändert
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -2538,11 +2530,10 @@ BAG-Fundstelle
 13-94
 13-94
 
-36
+35
 Beschluss
 30.10.2013
-30.10.2013
-30.10.2013
+06.05.2015
 06.05.2015
 06.05.2015
 06.05.2015
@@ -2567,8 +2558,6 @@ Beschluss
 436.811
 Inkrafttreten
 01.01.2014
-01.01.2014
-01.01.2014
 01.08.2015
 01.08.2015
 01.08.2015
@@ -2581,6 +2570,7 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2016
 01.08.2015
 01.08.2015
 01.08.2015
@@ -2591,8 +2581,6 @@ Inkrafttreten
 01.08.2015
 
 Element
-Art. 82a Abs. 5
-Titel T3
 Art. T3-1
 Art. 1a Abs. 5
 Art. 1a Abs. 6
@@ -2606,6 +2594,7 @@ Art. 22b Abs. 1
 Art. 22b Abs. 1, b
 Art. 22b Abs. 1, c
 Art. 61 Abs. 1
+Art. 65
 Art. 66 Abs. 1
 Art. 66 Abs. 2
 Art. 72a
@@ -2616,8 +2605,6 @@ Titel T4
 Art. T4-1
 
 Änderung
-eingefügt
-eingefügt
 eingefügt
 geändert
 geändert
@@ -2630,6 +2617,7 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2642,8 +2630,6 @@ eingefügt
 
 BAG-Fundstelle
 13-94
-13-94
-13-94
 15-41
 15-41
 15-41
@@ -2664,10 +2650,11 @@ BAG-Fundstelle
 15-41
 15-41
 15-41
-
-37
+15-41
 
 436.811
+
+36
 
 Änderungstabelle - nach Artikel
 Element
@@ -2890,7 +2877,7 @@ BAG-Fundstelle
 06-100
 08-36
 
-38
+37
 Element
 Art. 22b
 Art. 22b
@@ -3127,7 +3114,7 @@ BAG-Fundstelle
 06-78
 06-78
 
-39
+436.811
 Element
 Art. 50 Abs. 1
 Art. 51
@@ -3165,17 +3152,17 @@ Titel 3.3.4
 Art. 62 Abs. 1
 Art. 65
 Art. 65
-Art. 65 Abs. 2, c
-Art. 65 Abs. 2, d
-Art. 65 Abs. 3
+Art. 65
+Art. 65
 Art. 66 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 2
 Art. 66 Abs. 2
 Art. 66 Abs. 3
 Titel 5
+Titel 5.1
 
-436.811
+38
 Beschluss
 12.03.2008
 28.06.2006
@@ -3214,13 +3201,13 @@ Beschluss
 13.04.2005
 28.06.2006
 30.10.2013
-30.10.2013
-30.10.2013
-28.06.2006
 06.05.2015
 28.06.2006
 06.05.2015
 28.06.2006
+06.05.2015
+28.06.2006
+30.10.2013
 30.10.2013
 
 Inkrafttreten
@@ -3261,13 +3248,13 @@ Inkrafttreten
 01.09.2005
 01.09.2006
 01.01.2014
-01.01.2014
-01.01.2014
+01.01.2016
 01.08.2007
 01.08.2015
 01.08.2007
 01.08.2015
 01.09.2006
+01.01.2014
 01.01.2014
 
 Änderung
@@ -3309,7 +3296,7 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -3355,18 +3342,17 @@ BAG-Fundstelle
 05-34
 06-78
 13-94
-13-94
-13-94
-06-78
 15-41
 06-78
 15-41
 06-78
+15-41
+06-78
+13-94
 13-94
 
-40
+39
 Element
-Titel 5.1
 Art. 67
 Titel 5.1a
 Art. 68
@@ -3411,10 +3397,10 @@ Art. 74 Abs. 3
 Art. 75
 Art. 75
 Art. 77 Abs. 1
+Art. 78
 
 436.811
 Beschluss
-30.10.2013
 30.10.2013
 30.10.2013
 28.06.2006
@@ -3459,9 +3445,9 @@ Beschluss
 30.10.2013
 06.05.2015
 25.05.2011
+25.05.2011
 
 Inkrafttreten
-01.01.2014
 01.01.2014
 01.01.2014
 01.09.2006
@@ -3506,9 +3492,9 @@ Inkrafttreten
 01.01.2014
 01.08.2015
 01.08.2011
+01.08.2011
 
 Änderung
-geändert
 geändert
 eingefügt
 geändert
@@ -3553,9 +3539,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
+Titel geändert
 
 BAG-Fundstelle
-13-94
 13-94
 13-94
 06-78
@@ -3600,10 +3586,10 @@ BAG-Fundstelle
 13-94
 15-41
 11-49
+11-49
 
-41
+436.811
 Element
-Art. 78
 Art. 78 Abs. 1
 Art. 79
 Art. 79 Abs. 1
@@ -3627,9 +3613,8 @@ Titel A1
 Titel A1
 Titel A2
 
-436.811
+40
 Beschluss
-25.05.2011
 25.05.2011
 13.04.2005
 25.05.2011
@@ -3655,7 +3640,6 @@ Beschluss
 
 Inkrafttreten
 01.08.2011
-01.08.2011
 01.09.2005
 01.08.2011
 01.06.2008
@@ -3679,7 +3663,6 @@ Inkrafttreten
 01.06.2008
 
 Änderung
-Titel geändert
 geändert
 geändert
 geändert
@@ -3704,7 +3687,6 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
-11-49
 11-49
 05-34
 11-49
