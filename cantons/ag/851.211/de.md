@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/265/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/267/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,14 +12,13 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Januar 2013)
+Vom 28. August 2002 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 4, 19 Abs. 1 und 5, 20 Abs. 2,
-24, 27 Abs. 1 lit. d, 31 Abs. 3, 33 lit. d, 41b und 63 des Gesetzes über die öffentliche
-Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG)
-vom 6. März 2001 1) und § 13 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
-1985 2), *
+gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1bis und 4, 19 Abs. 1 und 5, 19b
+Abs. 1, 20 Abs. 2, 24, 27 Abs. 1 lit. d, 31 Abs. 3, 33 lit. d, 41b, 51 Abs. 4 und 63
+des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfeund Präventionsgesetz, SPG) vom 6. März 2001 1) und § 13 Abs. 2 des Gesetzes
+über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -71,11 +70,12 @@ Verordnung auch mit künftigen Leistungen verrechnet werden.
 2. Sozialhilfe
 § 3
 Existenzsicherung und soziales Existenzminimum (§ 4 SPG)
-1
 Die Existenzsicherung gewährleistet Ernährung, Kleidung, Obdach und medizinische Grundversorgung.
 2
 Das soziale Existenzminimum gewährleistet zudem die Teilhabe am Sozial- und
 Arbeitsleben nach den individuellen Verhältnissen.
+1
+
 § 4
 Anspruch und Subsidiarität (§ 5 SPG)
 1
@@ -118,6 +118,7 @@ erhältlich, hat die zuständige Gemeinde die nötige Hilfe zu erbringen.
 Die Gemeinden sind verpflichtet, Unterhalts- und Verwandtenunterstützungsansprüche im Rahmen der Richtlinien des Regierungsrates geltend zu machen.
 § 7
 Immaterielle Hilfe (§ 8 SPG)
+1
 Immaterielle Hilfe bezweckt die Behebung einer persönlichen Notlage, beugt einer
 Sozialhilfeabhängigkeit vor oder ergänzt die materielle Hilfe. Wer immaterieller
 Hilfe bedarf, kann um diese bei der zuständigen Gemeinde nachsuchen. Die immaterielle Hilfe ist unabhängig von einem Gesuch um materielle Hilfe.
@@ -125,8 +126,6 @@ Hilfe bedarf, kann um diese bei der zuständigen Gemeinde nachsuchen. Die immate
 Immaterielle Hilfsmassnahmen richten sich nach der Problemlage der um Hilfe
 nachsuchenden Person. Sie erfolgen niederschwellig und im Einvernehmen mit ihr.
 Vorbehalten bleiben Auflagen und Weisungen im Zusammenhang mit einem Gesuch um materielle Hilfe.
-1
-
 § 8
 Materielle Hilfe (§ 9 SPG); Gesuch und Gegenstand
 1
@@ -207,6 +206,7 @@ e) * Kinder in Wohn- und Lebensgemeinschaften werden bei der Mietzinsberechnung 
 Der Regierungsrat bestimmt, welche weiteren Pauschalregelungen eingeführt werden.
 § 11
 Eigene Mittel (§ 11 SPG); Begriffe
+1
 Einkünfte sind alle geldwerten Leistungen, insbesondere Einkommen inklusive
 13. Monatslohn, Gratifikationen und einmalige Zulagen, Versicherungsansprüche,
 Renten, Unterhaltsbeiträge, Verwandtenunterstützungsbeiträge und ähnliches.
@@ -223,7 +223,6 @@ Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1) enthalten
 4
 Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
 pro Unterstützungseinheit im Sinne von § 32 Abs. 1 dieser Verordnung.
-1
 
 1)
 
@@ -313,6 +312,7 @@ Die vom Kanton mittels Leistungsvereinbarungen anerkannten Institutionen der
 Suchtberatung und des Suchtmittelentzugs gelten als andere Fachstellen im Sinne
 von § 14 Abs. 4 SPG.
 § 17 * Zuständigkeiten
+1
 Zum Abschluss der Leistungsvereinbarung gemäss § 15 Abs. 1 SPG ist das Departement Gesundheit und Soziales zuständig.
 2
 Das Departement Gesundheit und Soziales entzieht die Bewilligung, wenn eine
@@ -323,78 +323,84 @@ Das Departement Gesundheit und Soziales führt eine Liste der anerkannten Therap
 4
 Zuständig für die Anerkennung im Einzelfalls gemäss § 15 Abs. 4 SPG ist das
 Departement Gesundheit und Soziales.
-1
 
 7
 
 851.211
-§ 18
+§ 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den
+Zuständigkeiten gemäss § 17a SPG
+1
+Von der Zuständigkeit des Kantons gemäss § 17a Abs. 1 SPG kann im Einzelfall abgewichen werden, insbesondere
+a)
+zur Zusammenführung von Familienmitgliedern mit unterschiedlichem Aufenthaltsstatus,
+b)
+wenn der Aufenthalt in der Gemeinde aus schulischen Gründen angezeigt ist.
+2
+Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzelfall abgewichen werden, insbesondere
+a)
+wenn der Bund dem Kanton Personen zuweist, die bereits ein Aufenthaltsrecht haben,
+b)
+bei Personen, für welche die Unterbringung und Betreuung durch den Kanton
+aufgrund von in der Person liegenden Gründen zweckmässig ist.
+§ 17b * Aufnahmepflicht
+1
+Die Aufnahmequote wird jeweils jährlich aufgrund der veröffentlichten Daten von
+Statistik Aargau festgelegt.
+2
+An die Aufnahmequote angerechnet werden auch Personen, die gestützt auf § 17a
+Abs. 1 in der betreffenden Gemeinde untergebracht sind.
+3
+Bei der gemeinsamen Erfüllung der Aufnahmepflicht durch mehrere Gemeinden
+können nur die in die Zuständigkeit der Gemeinden fallenden Personen unter Berücksichtigung der §§ 17a Abs. 1 und 17c Abs. 4 angerechnet werden.
+§ 17c * Zuweisung
+1
+Der Kantonale Sozialdienst sorgt regelmässig dafür, dass die Gemeinden die zur
+Erfüllung ihrer Aufgaben erforderlichen Informationen erhalten. Dazu gehören insbesondere Prognosen über die Anzahl aufzunehmender Personen.
+2
+Mit der Zuweisung wird der Gemeinde eine Vorlaufzeit von mindestens 30 Tagen
+eingeräumt.
+3
+Die Zuweisungen erfolgen grundsätzlich mit Wirkung für ein Quartal. Bei Vorliegen wichtiger Gründe, insbesondere hohem Zuweisungsbedarf, können Zuweisungen auch innerhalb eines Quartals erfolgen.
+4
+In Ausnahmefällen, insbesondere zur Unterbringung von Familien oder auf ausdrücklichen Wunsch der Gemeinde, können Zuweisungen auch über der Aufnahmequote erfolgen. Die Gemeinde ist vorgängig anzuhören.
+§ 17d * Kostenpauschale für Ersatzvornahmen
+1
+Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 110.– pro Person und Tag.
 
-Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
+8
+
+851.211
+§ 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
 1
 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
 Verpflegung:
 a)
-für Erwachsene sowie Jugendliche ab vollendetem 16.
-Altersjahr
-Fr. 9.–
-b) * für Kinder ab vollendetem 6. bis zum vollendeten 16.
-Altersjahr
-Fr. 8.–
+für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 9.–
+b)
+für Kinder ab vollendetem 6. bis zum vollendeten 16. Altersjahr Fr. 8.–
 c)
-für Kinder bis zum vollendeten 6. Altersjahr
-Fr. 5.–
+für Kinder bis zum vollendeten 6. Altersjahr Fr. 5.–
 2
 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
-hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag. *
-2bis
-Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet. *
+hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 3
-Verpflegungsgeld und Taschengeld werden für die Zukunft und in der Regel wöchentlich ausgerichtet. Rückwirkende Zahlungen sind ausgeschlossen.
+Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld von Fr. 60.– pro Quartal und Person ausgerichtet.
 4
+Verpflegungsgeld und Taschengeld werden für die Zukunft und in der Regel wöchentlich ausgerichtet. Rückwirkende Zahlungen sind ausgeschlossen.
+5
 Liegen Kürzungsgründe gemäss Art. 83 des Asylgesetzes (AsylG) vom 26. Juni
 1998 1) vor, darf Erwachsenen neben dem Entzug des Taschengeldes das Verpflegungsgeld soweit gekürzt werden, dass mindestens Fr. 7.50 ausbezahlt werden.
-5
-Unterkunftskosten, Krankheitskosten gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 2) und weitere Aufwändungen werden
-direkt abgerechnet. *
 6
+Unterkunftskosten, Krankheitskosten gemäss dem Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 2) und weitere Aufwändungen werden
+direkt abgerechnet.
+7
 Eigene Mittel, insbesondere Einkünfte aus Erwerbstätigkeit, sind gemäss den Bundesvorschriften anzurechnen.
-§ 18a * Unterbringung; Verteilschlüssel und Entschädigung (§§ 18 und 19 SPG)
+§ 17f * Sonderbestimmungen
 1
-Die Gemeinden haben pro Einwohnerin oder Einwohner 0,025 Plätze bereitzustellen.
+Die Versicherung gemäss KVG wird vom Kanton sichergestellt (Bewirtschaftung
+und Kostenübernahme).
 2
-Für die von ihnen betreuten Personen erhalten die Gemeinden folgende Abgeltung
-pro Person und Tag:
-a)
-für die Verpflegung und das Taschengeld die Ansätze gemäss § 18 Abs. 1 und
-2,
-b)
-für die Kosten für den weiteren Lebensunterhalt
-Fr. 7.50
-c)
-für die Kosten der Unterbringung
-Fr. 9.–
-d)
-für die Betreuungskosten
-Fr. 5.–
-3
-Der Betrag gemäss Absatz 2 lit. d wird nicht ausgerichtet für Personen mit rechtskräftig abgewiesenem Asylgesuch, die sich seit über sieben Jahren in der Schweiz
-aufhalten und vorläufig aufgenommen sind.
-
-1)
-2)
-
-8
-
-SR 142.31
-SR 832.10
-
-851.211
-§ 18b * Sonderbestimmungen
-Die Versicherung nach KVG wird vom Kanton sichergestellt (Bewirtschaftung und
-Kostenübernahme).
-2
-Der Kantonale Sozialdienst vergütet folgende situationsbedingten Leistungen:
+Der Kantonale Sozialdienst vergütet folgende situationsbedingte Leistungen:
 a)
 Zahnarztkosten für schmerzstillende Zahnbehandlungen,
 b)
@@ -406,15 +412,22 @@ für die vom Kanton angebotenen Deutschkurse,
 3.
 zur Arbeitssuche und bei Erwerbstätigkeit für den Arbeitsweg.
 c)
-für allgemeine Erwerbsunkosten wird eine Pauschale gemäss § 21 Abs. 1–
-1quater gewährt.
+für allgemeine Erwerbsunkosten wird eine Pauschale gemäss § 21
+Abs. 1–1quater gewährt.
 3
-Für folgende situationsbedingte Leistungen ist beim Kantonalen Sozialdienst vorgängig ein schriftliches Gesuch um Kostengutsprache einzureichen:
-a)
-einfache und zweckmässige Zahnbehandlungen, Brillen und andere medizinische Hilfsmittel,
-b)
-sozialpädagogische Familienbegleitung.
+Für weitere situationsbedingte Leistungen ist beim Kantonalen Sozialdienst vorgängig ein schriftliches Gesuch um Kostengutsprache einzureichen.
+
+1)
+2)
+
+SR 142.31
+SR 832.10
+
+9
+
+851.211
 4
+
 Der Kanton trägt die Kosten für
 a)
 vom zuständigen Organ beschlossene Heimunterbringungen, soweit sie nicht
@@ -423,34 +436,72 @@ b)
 Elternbeiträge gemäss § 54 Abs. 1 der Verordnung über die Einrichtungen für
 Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsverordnung)
 vom 8. November 2006 1).
-1
+5
+Der Kanton übernimmt für Personen in kantonalen Unterkünften
+a)
+die Gemeindebeiträge gemäss § 53 Abs. 1 und 4bis der Betreuungsverordnung,
+b)
+die Restkosten der stationären Pflege gemäss den Bestimmungen der Pflegegesetzgebung,
+c)
+die Kosten der Mütter- und Väterberatung gemäss der zwischen dem Kantonalen Sozialdienst und der jeweiligen Trägerschaft der Mütter- und Väterberatungsstelle abgeschlossenen Vereinbarung.
 
-§ 18c * Abrechnungsmodalitäten und Höhe der Ersatzabgabe (§ 19 SPG)
-Auf der Basis der vorhandenen Erfahrungszahlen und den voraussehbaren Entwicklungen über die in den Gemeinden zu platzierenden Personen legt der Kantonale Sozialdienst jeweils per Anfang eines Quartals die Aufnahmequote als Richtgrösse fest. Er berücksichtigt dabei eine angemessene Auslastung der kantonalen Unterkünfte, indem er für die Berechnung der Aufnahmequote nur diejenige Zahl an Personen einsetzt, die auch tatsächlich in Gemeinden zugewiesen werden sollen.
+§ 17g * Entschädigung der Gemeinden
+Für die von ihnen betreuten Personen erhalten die Gemeinden folgende Abgeltung
+pro Person und Tag:
+a)
+für die Verpflegung und das Taschengeld die Ansätze gemäss § 17e Abs. 1
+und 2,
+b)
+für die Kosten für den weiteren Lebensunterhalt Fr. 7.50,
+c)
+für die Kosten der Unterbringung Fr. 9.–,
+d)
+für die Betreuungskosten Fr. 5.–.
 2
-Per Ende eines Quartals errechnet der Kantonale Sozialdienst die Aufnahmequote
-anhand der effektiven Zahlen. Aus der Gegenüberstellung der so errechneten Aufnahmequote und der effektiven Erfüllung der Aufnahmepflicht ergibt sich die allenfalls zu leistende Ersatzabgabe.
-3
-Personen in kantonalen Unterkünften werden der Standortgemeinde in Bezug auf
-die Erfüllung der Aufnahmequote angerechnet.
-4
-Die Ersatzabgabe pro nicht aufgenommene Person beträgt Fr. 10.– pro Tag. *
+Der Betrag gemäss Absatz 1 lit. d wird nicht ausgerichtet für Personen mit rechtskräftig abgewiesenem Asylgesuch, die sich seit über sieben Jahren in der Schweiz
+aufhalten und vorläufig aufgenommen sind.
 1
 
-§ 19
+§ 17h * Betrieb der kantonalen Unterkünfte
 1
-…*
+Der Kantonale Sozialdienst sorgt für den ordnungsgemässen Betrieb der kantonalen Unterkünfte. Er erlässt nach Massgabe der untergebrachten Zielgruppen die
+Hausordnungen und ordnet Sanktionen gemäss § 17i an.
+2
+Er kann mittels Leistungsvereinbarung Dritte damit beauftragen.
+3
+Werden Dritte mit der Durchführung von Personen- und Effektenkontrollen beauftragt, müssen diese die Vorschriften über private Sicherheitsdienstleistungen erfüllen.
+
 1)
 
-Zahlungen
+10
 
 SAR 428.511
 
-9
-
 851.211
-2
 
+§ 17i * Sanktionen
+Sanktionen bei Widerhandlungen gegen die Hausordnung oder Anordnungen im
+Einzelfall sind:
+a)
+Entzug des Taschengelds,
+b)
+Kürzung des Verpflegungsgelds gemäss § 17e Abs. 5,
+c)
+Tagesauszahlung der Unterstützung.
+1
+
+§ 18 *
+
+…
+
+§ 18a * …
+§ 18b * …
+§ 18c * …
+§ 19
+Zahlungen
+1
+…*
+2
 Für den Zahlungsverkehr gelten die Bundesvorschriften; die zuständige kantonale
 Stelle ist der Kantonale Sozialdienst.
 § 19a * Ausreisepflichtige Personen; Nothilfe
@@ -472,7 +523,12 @@ Daktyloskopie. Hievon kann nur abgesehen werden, wenn eine Person nicht handlung
 § 19c * Verfahren
 1
 Das Nothilfegesuch ist schriftlich beim Kantonalen Sozialdienst einzureichen. *
+
+11
+
+851.211
 2
+
 Wird das Gesuch bei einer unzuständigen kantonalen oder kommunalen Stelle
 eingereicht, so verweist diese die gesuchstellende Person an den Kantonalen Sozialdienst. Für nicht durch den Kantonalen Sozialdienst ausgerichtete Nothilfe leistet
 der Kanton keine Abgeltung.
@@ -488,15 +544,7 @@ Er trägt dabei den besonderen Bedürfnissen von Minderjährigen, die sich ohne
 gleichzeitige Anwesenheit einer Inhaberin oder eines Inhabers der elterlichen Sorge
 im Kanton aufhalten, angemessen Rechnung. Von diesem Grundsatz kann abgewichen werden, wenn von der Billigung des Aufenthalts in der Schweiz durch die Inhaberin oder den Inhaber der elterlichen Sorge ausgegangen werden kann oder wenn
 berechtigte Zweifel an der Altersangabe bestehen.
-1)
-
-10
-
-SR 142.31
-
-851.211
 3
-
 Der Kantonale Sozialdienst sorgt insbesondere für die Gewährung der medizinischen Notversorgung und veranlasst die Zuweisung in die geeignete medizinische
 Einrichtung. Er prüft den Abschluss einer Krankenversicherung.
 § 19e * Zusammenarbeit, Datenerhebung
@@ -518,7 +566,16 @@ Voraussetzungen, Umfang und Ausnahmen
 1
 Bessere wirtschaftliche Verhältnisse liegen vor, wenn Vermögen vorhanden ist,
 Vermögen gebildet wird oder Vermögen gebildet werden könnte.
+
+1)
+
+12
+
+SR 142.31
+
+851.211
 2
+
 Ein Vermögensfreibetrag von Fr. 5'000.– für eine Person, jedoch höchstens
 Fr. 15'000.– für eine Unterstützungseinheit im Sinne von § 32 Abs. 1 dieser Verordnung ist zu gewähren. Bei Leistungen aus Genugtuung und Integritätsentschädigungen ist eine Rückerstattung nur soweit zulässig, als die in Art. 11 Abs. 1 lit. c ELG
 enthaltenen Vermögensfreigrenzen überschritten werden. *
@@ -534,13 +591,8 @@ Die an Minderjährige und Volljährige in Ausbildung bis zum vollendeten
 4.1. Massnahmen zur wirtschaftlichen Verselbstständigung
 § 21
 Pauschale für allgemeine Erwerbsunkosten *
-1
 Die Pauschale für allgemeine Erwerbsunkosten wird nach Massgabe des Arbeitspensums gewährt. Bei einer Vollzeitbeschäftigung beträgt sie Fr. 300.– pro Monat. *
-11
-
-851.211
 1bis
-
 Die Pauschale für allgemeine Erwerbsunkosten von Lehrlingen sowie von Mittelschülerinnen und Mittelschülern beträgt Fr. 150.– pro Monat. *
 1ter
 Die Pauschale für allgemeine Erwerbsunkosten von Personen, die an einem Beschäftigungsprogramm teilnehmen, wird nach Massgabe des Arbeitspensums gewährt. Bei einer Vollzeitbeschäftigung beträgt sie Fr. 150.– pro Monat. *
@@ -555,9 +607,14 @@ sowie die Arbeitseinsätze im Straf- und Massnahmenvollzug.
 …*
 4
 …*
-§ 21a * …
-§ 21b * Beiträge für die Betreuung Angehöriger
 1
+
+§ 21a * …
+
+13
+
+851.211
+§ 21b * Beiträge für die Betreuung Angehöriger
 Die Ausrichtung von monatlichen Beiträgen für die Betreuung pflegebedürftiger
 naher Angehöriger unterstützter Personen ist beschränkt auf Grosseltern, Eltern und
 Geschwister der betreuenden Person und ihres Ehepartners beziehungsweise ihrer
@@ -573,23 +630,20 @@ gekoppelt und entspricht in der Höhe der maximalen einfachen Waisenrente nach
 der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung.
 4
 Der Beitrag wird bei der Unterstützung nicht angerechnet.
+1
 
 4.2. Elternschaftsbeihilfe
 § 22
 Anspruchsberechtigung; Einkünfte und Grenzbeträge (§ 27 SPG)
-1
 Für die Berechnung der voraussichtlichen Halbjahreseinkünfte gilt § 11 sinngemäss.
-
-12
-
-851.211
 2
-
 Für die Berechnung des Grenzbetrags für die Halbjahreseinkünfte gelten die jeweils gültigen Ansätze gemäss Art. 10 Abs. 1 ELG. Für Kinder gilt jedoch durchwegs der Ansatz des Ergänzungsleistungsgesetzes für den Lebensbedarf ab dem
 dritten Kind. *
 3
 Der Grenzbetrag für das Vermögen ist überschritten, wenn steuerbares Vermögen
 vorhanden ist.
+1
+
 § 23
 Verfahren (§ 28 SPG)
 1
@@ -602,6 +656,11 @@ c)
 Angaben zu den familiären und persönlichen Verhältnissen der Anspruchsberechtigten;
 d)
 Angaben über die Betreuungssituation des Kindes.
+
+14
+
+851.211
+
 § 24
 Härtefall (§ 28 SPG)
 1
@@ -628,9 +687,6 @@ Information (§ 29 SPG)
 1
 Der Kantonale Sozialdienst stellt den Gemeinden das für die generelle und individuelle Information zweckdienliche Informationsmaterial zur Verfügung.
 
-13
-
-851.211
 4.3. Inkassohilfe
 § 26
 Kostenbeteiligung und Gebühr (§ 31 SPG)
@@ -646,59 +702,52 @@ geringfügig, kann die Gebühr angemessen reduziert werden. *
 3
 Die Kosten des betreibungsrechtlichen Verfahrens sind von der unterhaltsbeitragsberechtigten Person zu tragen.
 
+15
+
+851.211
 4.4. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 27
 Anspruchsberechtigung; Grenzbeträge (§ 33 SPG) *
-1
 Anspruch auf Bevorschussung von Unterhaltsbeiträgen besteht, wenn sowohl das
 Reinvermögen gemäss steuerrechtlichen Vorgaben als auch die voraussichtlichen
 Jahreseinkünfte unter den folgenden Grenzbeträgen liegen: *
 a)
 Beim nicht unterhaltsbeitragspflichtigen, allein stehenden Elternteil:
-1.
-Reinvermögen: Fr. 51'844.– zuzüglich Fr. 10'369.– für jedes unterhaltsberechtigte Kind
-2.
-Voraussichtliche Jahreseinkünfte: Fr. 40'629.– zuzüglich Fr. 10'691.–
+1. * Reinvermögen: Fr. 50'747.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind
+2. * Voraussichtliche Jahreseinkünfte: Fr. 39'770.– zuzüglich Fr. 10'465.–
 für jedes unterhaltsberechtigte Kind
-b)
-Beim nicht unterhaltsbeitragspflichtigen, verheirateten oder in einer stabilen
-eheähnlichen Beziehung im Sinne von § 12 Abs. 2 lebenden Elternteil und
-seinem Eheteil bzw. seiner Partnerin oder seinem Partner:
-1.
-Reinvermögen: Fr. 103'689.– zuzüglich Fr. 10'369.– für jedes unterhaltsberechtigte Kind, Fr. 10'369.– für jedes Kind des Eheteils bzw. der
-Partnerin oder des Partners, wenn es unter dessen oder deren Obhut
-steht
-2.
-Voraussichtliche Jahreseinkünfte: Fr. 56'651.– zuzüglich Fr. 10'691.–
-für jedes unterhaltsberechtigte Kind, Fr. 10'691.– für jedes Kind des
-Eheteils bzw. der Partnerin oder des Partners, wenn es unter dessen oder
-deren Obhut steht, oder bei geleisteten Unterhaltszahlungen
-
-14
-
-851.211
+b) * Beim nicht unterhaltsbeitragspflichtigen, verheirateten oder in einer stabilen
+eheähnlichen Beziehung gemäss § 12 Abs. 2 lebenden Elternteil und seinem
+Eheteil beziehungsweise seiner Partnerin oder seinem Partner:
+1. * Reinvermögen: Fr. 101'496.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind, Fr. 10'150.– für jedes Kind des Eheteils beziehungsweise der Partnerin oder des Partners, wenn es unter dessen oder
+deren Obhut steht
+2. * Voraussichtliche Jahreseinkünfte: Fr. 55'468.– zuzüglich Fr. 10'465.–
+für jedes unterhaltsberechtigte Kind, Fr. 10'465.– für jedes Kind des
+Eheteils beziehungsweise der Partnerin oder des Partners, wenn es unter
+dessen oder deren Obhut steht, oder bei geleisteten Unterhaltszahlungen
 c)
-
 Beim nicht unterhaltsbeitragspflichtigen, in Wohn- und Wirtschaftsgemeinschaft lebenden Elternteil:
-1.
-Reinvermögen: Fr. 51'844.– zuzüglich Fr. 10'369.– für jedes unterhaltsberechtigte Kind
-2.
-Voraussichtliche Jahreseinkünfte: Fr. 32'076.– zuzüglich Fr. 10'691.–
+1. * Reinvermögen: Fr. 50'747.– zuzüglich Fr. 10'150.– für jedes unterhaltsberechtigte Kind
+2. * Voraussichtliche Jahreseinkünfte: Fr. 31'397.– zuzüglich Fr. 10'465.–
 für jedes unterhaltsberechtigte Kind
 d) * Beim minderjährigen Kind, wenn es nicht im Haushalt des obhutsberechtigten
 Elternteils wohnt, sowie beim volljährigen Kind, wenn es nicht bei einem Elternteil wohnt:
-1.
-Reinvermögen: Fr. 20'738.–
-2.
-Voraussichtliche Jahreseinkünfte: Fr. 16'038.–
+1. * Reinvermögen: Fr. 20'299.–
+2. * Voraussichtliche Jahreseinkünfte: Fr. 15'699.–
 2
 …*
 3
-Die Grenzbeträge gemäss Absatz 1 beruhen auf einem Indexstand der Konsumentenpreise des Bundesamtes für Statistik von 104,0 Punkten (Stand September 2008;
+Die Grenzbeträge gemäss Absatz 1 beruhen auf einem Indexstand der Konsumentenpreise des Bundesamtes für Statistik von 101,8 Punkten (Stand September 2015;
 Basis Dezember 2005 = 100,0 Punkte). Sie verändern sich per 1. Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der Konsumentenpreise
-des laufenden Jahres, sofern diese mindestens 1 % beträgt. Grundlage für die Berechnung bildet der September-Index des laufenden Jahres. Das Departement Gesundheit und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge
+des laufenden Jahres, wenn diese mindestens 1 % beträgt. Grundlage für die Berechnung bildet der September-Index des laufenden Jahres. Das Departement Gesundheit und Soziales teilt den Gemeinden jeweils die massgebenden Grenzbeträge
 mit. *
+1
+
+16
+
+851.211
 4
+
 Zu den Jahreseinkünften gehören namentlich das Erwerbseinkommen abzüglich
 geleisteter Sozialversicherungsbeiträge des Elternteils, des Eheteils und des Kindes,
 Kinderzulagen, Leistungen von privaten und öffentlich-rechtlichen Versicherungen
@@ -720,14 +769,8 @@ Höhe der Bevorschussung (§ 35 SPG)
 Grenzbetrag und den Jahreseinkünften.
 2
 Im Übrigen gelten für die Teilbevorschussung die §§ 32–38 SPG sinngemäss.
-
-15
-
-851.211
-
 § 29
 Verfahren (§ 36 SPG)
-1
 Das Gesuch um Bevorschussung erfolgt schriftlich und muss sämtliche zur Bemessung der Leistungen erforderlichen Angaben über die persönlichen und wirtschaftlichen Verhältnisse samt den dazu gehörigen Unterlagen enthalten. Der Kantonale
 Sozialdienst stellt den Gemeinden hierzu ein entsprechendes Formular zur Verfügung. Dem Gesuch sind zwingend beizulegen:
 a)
@@ -750,7 +793,13 @@ Vertretung beziehungsweise das volljährige Kind zu stellen. *
 Die Gemeinde teilt dem unterhaltsbeitragspflichtigen Elternteil schriftlich den
 Übergang des Forderungsrechts auf die Gemeinde mit und hält ihn zur Zahlung der
 bevorschussten Unterhaltsbeiträge an die Gemeinde an.
+1
+
+17
+
+851.211
 4
+
 Die Auszahlung der Bevorschussung erfolgt an die gesetzliche Vertretung beziehungsweise das volljährige Kind. Bei Vorliegen besonderer Umstände kann die
 Auszahlung ausnahmsweise direkt an das minderjährige Kind oder an Dritte erfolgen. *
 5
@@ -769,13 +818,7 @@ Von der Rückerstattungspflicht sind nebst den Programmkosten auch die Sozialver
 Sozialhilfe ausgenommen.
 § 30a * Einarbeitungszuschüsse; Dauer und Höhe, Modalitäten (§ 41b SPG)
 Einarbeitungszuschüsse werden für längstens sechs Monate ausgerichtet, in begründeten Ausnahmefällen für längstens zwölf Monate.
-1
-
-16
-
-851.211
 2
-
 Die Einarbeitungszuschüsse betragen für den 1. und 2. Monat maximal 60 %, für
 den 3. und 4. Monat maximal 40 % und ab dem 5. Monat maximal 20 % des Bruttolohns.
 3
@@ -788,7 +831,13 @@ Einarbeitungszuschüsse werden an Arbeitgebende ausbezahlt. Diese entrichten den
 Arbeitnehmenden von Anfang an einen branchen- und marktüblichen Lohn. Einarbeitungszuschüsse werden nur für unbefristet abgeschlossene Arbeitsverträge gewährt.
 6
 Einarbeitungszuschüsse sind nicht rückerstattungspflichtig.
+1
+
+18
+
+851.211
 7
+
 Der Kantonale Sozialdienst und die Gemeinden führen eine Statistik über die von
 ihnen ausgerichteten Einarbeitungszuschüsse. Die Gemeinden melden Einarbeitungszuschüsse, welche nicht in Zusammenarbeit mit dem Kanton gemäss Absatz 4
 ausgerichtet wurden, dem Kantonalen Sozialdienst auf dem von ihm zur Verfügung
@@ -797,10 +846,12 @@ gestellten Formular.
 5. Behörden
 § 31
 Auskunft und Aktenherausgabe (§ 46 SPG)
-1
 Mit der Auskunftserteilung im Rahmen der Amtshilfe können die entsprechenden
 Unterlagen in Kopie herausgegeben werden.
+1
+
 § 31a * Kanton; Aufgaben der Gemeinden (§ 42 Abs. 3 SPG)
+1
 Der Kantonale Sozialdienst übernimmt im Auftrag und auf Gesuch einer Gemeinde
 a)
 die Prüfung und Geltendmachung von Ansprüchen aus Verwandtenunterstützungspflicht gemäss § 7 SPG,
@@ -811,13 +862,7 @@ c) * im Rahmen des Aussendiensts die Sachverhaltsabklärung vor Ort bei Sozialhi
 2
 Der Kantonale Sozialdienst übernimmt diese Tätigkeiten nach Massgabe seiner
 Ressourcen. Er kann über den Zeitpunkt der Übernahme bestimmen.
-1
-
-17
-
-851.211
 3
-
 Der Kantonale Sozialdienst schliesst mit der Gemeinde, welche einen entsprechenden Auftrag erteilt, eine Leistungsvereinbarung gegen kostendeckende Entschädigung ab.
 
 6. Kostentragung und Kostenteilung
@@ -830,6 +875,10 @@ Wohn- und Lebensgemeinschaft sowie Einzelpersonen im Haushalt einer Unterstützu
 2
 Für die Berechnung der Nettoaufwändungen ist bei den eingegangenen Zahlungen
 der Zeitpunkt der Leistungserbringung nicht massgebend.
+
+19
+
+851.211
 § 33
 Kantonsbeitrag; Verfahren (§ 50 SPG)
 1
@@ -855,12 +904,7 @@ Abgeltungen leistet. *
 Für die vom Kanton gemäss § 51 Abs. 1 lit. b, c und d SPG voll zu vergütenden
 Sozialhilfekosten stellen die Gemeinden dem Kantonalen Sozialdienst vierteljährlich
 innert 60 Tagen nach Quartalsende Rechnung. Die in diese Rechnung aufgenommenen Fälle gelten nicht als Fälle im Sinne von § 47 Abs. 3 lit. a SPG.
-
-18
-
-851.211
 3
-
 Die Gemeinde ist verpflichtet, jene Fälle, in denen der Kanton die Kosten trägt,
 dem Kantonalen Sozialdienst umgehend zu melden. Dieser stellt für die Meldung
 ein entsprechendes Formular zur Verfügung. Meldepflichtig sind insbesondere geleistete Unterstützungen an:
@@ -869,16 +913,24 @@ Personen ohne Unterstützungswohnsitz;
 b)
 Personen, die in den Anwendungsbereich des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)
 vom 24. Juni 1977 1) oder internationaler Abkommen fallen.
-
 § 35
 
-Kantonsbeteiligung an Institutionen der Tagesbetreuung von Kindern
-(§ 51 SPG) *
+Kantonsbeteiligung an Institutionen der Tagesbetreuung von Kindern (§ 51
+SPG) *
 1
 Die Kostenbeteiligung des Kantons gemäss § 51 Abs. 2 SPG setzt voraus, dass die
 Leistungsvereinbarung sich an schweizerischen oder kantonalen Qualitätsstandards
 ausrichtet.
+
+1)
+
+20
+
+SR 851.1
+
+851.211
 2
+
 Die angemessene Beteiligung der Gemeinde an den Betriebskosten von Einrichtungen beinhaltet einen mindestens dem Kantonsbeitrag entsprechenden Geldbetrag.
 Naturalleistungen sind in Geldwerte umzurechnen. Bei der Beteiligung mehrerer
 Gemeinden gilt die Beitragshöhe gesamthaft.
@@ -907,18 +959,11 @@ Im Fall einer Überdeckung wird der Kantonsbeitrag entsprechend reduziert.
 Gesuche sind dem Kantonalen Sozialdienst einzureichen. Dieser entscheidet nach
 Vorliegen der definitiven Jahresrechnung über den effektiven Kantonsbeitrag. Zuviel geleistete Beiträge sind zurückzuzahlen. *
 
-1)
-
-SR 851.1
-
-19
-
-851.211
 7. Weitere Bestimmungen
 § 36
 
-Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention
-(§ 54 SPG)
+Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention (§ 54
+SPG)
 1
 Betriebsbeiträge des Kantons an ambulante private Institutionen der Sozialhilfe
 und der sozialen Prävention erfolgen subsidiär.
@@ -937,7 +982,9 @@ Gesuche sind dem Kantonalen Sozialdienst einzureichen.
 § 37 *
 
 …
+21
 
+851.211
 § 38 *
 
 …
@@ -962,7 +1009,7 @@ Streitigkeiten zwischen Kanton und Gemeinde im Bereich des Kostenersatzes;
 f)
 Zuweisungen gemäss § 5 Abs. 4 dieser Verordnung.
 g) * Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der
-§§ 18a–18c.
+§§ 17a–17i.
 2
 …*
 3
@@ -971,10 +1018,6 @@ g) * Streitigkeiten zwischen Kanton und Gemeinde im Vollzugsbereich der
 1
 Zuständiges Departement gemäss § 58 Abs. 1 SPG ist das Departement Gesundheit
 und Soziales.
-
-20
-
-851.211
 § 40
 Mitteilungspflicht (§ 58 SPG) *
 1
@@ -991,7 +1034,12 @@ Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandten
 den §§ 7 beziehungsweise 20 ff. SPG. Die Zuständigkeit liegt beim Kantonalen
 Sozialdienst. Die Gemeinde, welche Zahlungen erhält, auf die der Kanton Anspruch
 hat, meldet diese dem Kanton.
+
+22
+
+851.211
 2
+
 Nach Ablauf der Übergangsfrist von 5 Jahren übergibt der Kantonale Sozialdienst
 die Akten der jeweils zuständigen Gemeinde. Verfahren, in denen der Kantonale
 Sozialdienst im Zeitpunkt des Übergangs bereits verfügt hat beziehungsweise die
@@ -1001,8 +1049,15 @@ Sozialdienst zu Ende betreut.
 1
 Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch
 vor dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
+§ 41b * Übergangsrecht der Änderung vom 4. November 2015
+Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
+Gemeinde untergebrachten Personen bleiben weiterhin in deren Zuständigkeit, auch
+wenn die Gemeinde damit mehr Personen unterbringt, als sie gemäss Aufnahmequote verpflichtet ist. In diesem Fall werden keine neuen Zuweisungen vorgenommen.
+1
+
 § 42
 Aufhebung bisherigen Rechts (§ 61 SPG)
+1
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a)
 die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April
@@ -1010,25 +1065,27 @@ die Verordnung zum Sozialhilfegesetz (Sozialhilfeverordnung) vom 18. April
 b)
 die Vollziehungsverordnung zum Gesetz über die unentgeltliche Geburtshilfe
 und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom 26. Juni 1947 2).
+§ 43
+Änderung bisherigen Rechts (§ 61 SPG)
+Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 3) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
 1
 
 1)
 
 2)
+3)
 
 AGS Bd. 11 S. 29; Bd. 12 S. 16, 157; Bd. 13 S. 426; Bd. 14 S. 91, 219, 539, 662; 1996
 S. 51, 73; 1998 S. 367; 2000 S. 30, 314, 2002 S. 7 (SAR 851.111)
 AGS Bd. 3 S. 536, Bd. 5 S. 332; Bd. 6 S. 315. 697; Bd. 7 S. 401
+AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
+S. 70 (SAR 301.151)
 
-21
+23
 
 851.211
 
-§ 43
-Änderung bisherigen Rechts (§ 61 SPG)
-1
-Die Verordnung über die Gebühren auf dem Gebiete des Gesundheits- und Zivilschutzwesens vom 10. Juni 1991 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 § 44
 Publikation und Inkrafttreten
 1
@@ -1042,12 +1099,7 @@ HASLER
 Staatsschreiber
 PFIRTER
 
-1)
-
-22
-
-AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381, 2002
-S. 70 (SAR 301.151)
+24
 
 851.211
 
@@ -1372,7 +1424,7 @@ AGS 2011/3-36
 AGS 2011/3-36
 AGS 2011/3-36
 
-23
+25
 
 851.211
 Beschluss
@@ -1390,8 +1442,34 @@ Beschluss
 29.08.2012
 29.08.2012
 29.08.2012
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
 
-24
+26
 
 Inkrafttreten
 01.07.2011
@@ -1408,6 +1486,32 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 37
@@ -1424,6 +1528,32 @@ Element
 § 39 Abs. 2
 § 39a
 § 40 Abs. 2
+Ingress
+§ 17a
+§ 17b
+§ 17c
+§ 17d
+§ 17e
+§ 17f
+§ 17g
+§ 17h
+§ 17i
+§ 18
+§ 18a
+§ 18b
+§ 18c
+§ 39 Abs. 1, lit. g)
+§ 41b
+§ 27 Abs. 1, lit. a), 1.
+§ 27 Abs. 1, lit. a), 2.
+§ 27 Abs. 1, lit. b)
+§ 27 Abs. 1, lit. b), 1.
+§ 27 Abs. 1, lit. b), 2.
+§ 27 Abs. 1, lit. c), 1.
+§ 27 Abs. 1, lit. c), 2.
+§ 27 Abs. 1, lit. d), 1.
+§ 27 Abs. 1, lit. d), 2.
+§ 27 Abs. 3
 
 Änderung
 aufgehoben
@@ -1439,6 +1569,32 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -1456,11 +1612,38 @@ AGS 2012/6-7
 AGS 2012/6-12
 AGS 2012/6-12
 AGS 2012/6-12
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
 
 851.211
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 Ingress
 Ingress
 § 1 Abs. 4
@@ -1471,12 +1654,25 @@ Ingress
 § 11 Abs. 3
 § 12 Abs. 2, lit. a)
 § 17
+§ 17a
+§ 17b
+§ 17c
+§ 17d
+§ 17e
+§ 17f
+§ 17g
+§ 17h
+§ 17i
+§ 18
 § 18 Abs. 1, lit. b)
 § 18 Abs. 2
 § 18 Abs. 2bis
 § 18 Abs. 5
 § 18a
+§ 18a
 § 18b
+§ 18b
+§ 18c
 § 18c
 § 18c Abs. 4
 § 19 Abs. 1
@@ -1507,26 +1703,13 @@ Ingress
 § 26 Abs. 2
 § 27
 § 27 Abs. 1
-§ 27 Abs. 1, lit. d)
-§ 27 Abs. 2
-§ 27 Abs. 3
-§ 27 Abs. 4
-§ 27 Abs. 6
-§ 29 Abs. 2
-§ 29 Abs. 4
-§ 30a
-§ 31a
-§ 31a Abs. 1, lit. c)
-§ 32 Abs. 1
-§ 34 Abs. 1
-§ 35
-§ 35 Abs. 4, lit. c)
-§ 35 Abs. 5bis
-§ 35 Abs. 7
+§ 27 Abs. 1, lit. a), 1.
+§ 27 Abs. 1, lit. a), 2.
 
 Beschluss
 07.05.2008
 25.05.2011
+04.11.2015
 21.05.2008
 13.10.2004
 22.11.2006
@@ -1535,13 +1718,26 @@ Beschluss
 26.11.2008
 07.05.2008
 10.08.2005
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 07.05.2008
 07.05.2008
 07.05.2008
 07.05.2008
 07.05.2008
+04.11.2015
 07.05.2008
+04.11.2015
 07.05.2008
+04.11.2015
 16.11.2011
 07.05.2008
 07.05.2008
@@ -1571,26 +1767,13 @@ Beschluss
 26.11.2008
 22.11.2006
 26.11.2008
-30.05.2012
-22.11.2006
-26.11.2008
-25.05.2011
-30.05.2012
-30.05.2012
-30.05.2012
-25.05.2011
-25.05.2011
-16.11.2011
-30.05.2012
-07.05.2008
-24.11.2004
-24.11.2004
-24.11.2004
-24.11.2004
+02.12.2015
+02.12.2015
 
 Inkrafttreten
 01.07.2008
 01.07.2011
+01.01.2016
 01.01.2009
 01.01.2005
 01.01.2007
@@ -1599,13 +1782,26 @@ Inkrafttreten
 01.01.2009
 01.07.2008
 01.09.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.07.2008
 01.07.2008
 01.07.2008
 01.07.2008
 01.07.2008
+01.01.2016
 01.07.2008
+01.01.2016
 01.07.2008
+01.01.2016
 01.01.2012
 01.07.2008
 01.07.2008
@@ -1635,41 +1831,41 @@ Inkrafttreten
 01.01.2009
 01.01.2007
 01.01.2009
-01.01.2013
-01.01.2007
-01.01.2009
-01.07.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.07.2011
-01.07.2011
-01.01.2012
-01.01.2013
-01.07.2008
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
+01.01.2016
+01.01.2016
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 geändert
 geändert
 totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 totalrevidiert
+aufgehoben
 geändert
 aufgehoben
 totalrevidiert
@@ -1700,25 +1896,12 @@ geändert
 Titel geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
 geändert
 
 AGS Fundstelle
 AGS 2008 S. 137
 AGS 2011/3-36
+AGS 2015/6-23
 AGS 2008 S. 470
 AGS 2004 S. 287
 AGS 2006 S. 306
@@ -1727,13 +1910,26 @@ AGS 2008 S. 137
 AGS 2008 S. 572
 AGS 2008 S. 137
 AGS 2005 S. 447
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
+AGS 2015/6-23
 AGS 2008 S. 137
 AGS 2008 S. 137
 AGS 2008 S. 137
 AGS 2008 S. 137
 AGS 2008 S. 137
+AGS 2015/6-23
 AGS 2008 S. 137
+AGS 2015/6-23
 AGS 2008 S. 137
+AGS 2015/6-23
 AGS 2011/6-28
 AGS 2008 S. 137
 AGS 2008 S. 137
@@ -1763,9 +1959,194 @@ AGS 2006 S. 306
 AGS 2008 S. 572
 AGS 2006 S. 306
 AGS 2008 S. 572
+AGS 2015/6-31
+AGS 2015/6-31
+
+27
+
+851.211
+Element
+§ 27 Abs. 1, lit. b)
+§ 27 Abs. 1, lit. b), 1.
+§ 27 Abs. 1, lit. b), 2.
+§ 27 Abs. 1, lit. c), 1.
+§ 27 Abs. 1, lit. c), 2.
+§ 27 Abs. 1, lit. d)
+§ 27 Abs. 1, lit. d), 1.
+§ 27 Abs. 1, lit. d), 2.
+§ 27 Abs. 2
+§ 27 Abs. 3
+§ 27 Abs. 3
+§ 27 Abs. 4
+§ 27 Abs. 6
+§ 29 Abs. 2
+§ 29 Abs. 4
+§ 30a
+§ 31a
+§ 31a Abs. 1, lit. c)
+§ 32 Abs. 1
+§ 34 Abs. 1
+§ 35
+§ 35 Abs. 4, lit. c)
+§ 35 Abs. 5bis
+§ 35 Abs. 7
+§ 36 Abs. 2, lit. b)
+§ 36 Abs. 3
+§ 37
+§ 37
+§ 38
+§ 39 Abs. 1, lit. g)
+§ 39 Abs. 1, lit. g)
+§ 39 Abs. 2
+§ 39 Abs. 3
+§ 39a
+§ 40
+§ 40 Abs. 1
+§ 40 Abs. 2
+§ 40 Abs. 2
+§ 41a
+§ 41b
+
+28
+
+Beschluss
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+02.12.2015
+30.05.2012
+02.12.2015
+02.12.2015
+22.11.2006
+26.11.2008
+02.12.2015
+25.05.2011
+30.05.2012
+30.05.2012
+30.05.2012
+25.05.2011
+25.05.2011
+16.11.2011
+30.05.2012
+07.05.2008
+24.11.2004
+24.11.2004
+24.11.2004
+24.11.2004
+25.05.2011
+10.08.2005
+08.11.2006
+25.05.2011
+25.05.2011
+07.05.2008
+04.11.2015
+29.08.2012
+26.09.2008
+29.08.2012
+21.05.2008
+21.05.2008
+10.08.2005
+29.08.2012
+04.08.2004
+04.11.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2007
+01.01.2009
+01.01.2016
+01.07.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2011
+01.07.2011
+01.01.2012
+01.01.2013
+01.07.2008
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.07.2011
+01.09.2005
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2008
+01.01.2016
+01.01.2013
+01.07.2008
+01.01.2013
+01.01.2009
+01.01.2009
+01.09.2005
+01.01.2013
+01.09.2004
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
+AGS 2015/6-31
 AGS 2012/6-7
+AGS 2015/6-31
+AGS 2015/6-31
 AGS 2006 S. 306
 AGS 2008 S. 572
+AGS 2015/6-31
 AGS 2011/3-36
 AGS 2012/6-7
 AGS 2012/6-7
@@ -1779,83 +2160,13 @@ AGS 2004 S. 340
 AGS 2004 S. 340
 AGS 2004 S. 340
 AGS 2004 S. 340
-
-25
-
-851.211
-Element
-§ 36 Abs. 2, lit. b)
-§ 36 Abs. 3
-§ 37
-§ 37
-§ 38
-§ 39 Abs. 1, lit. g)
-§ 39 Abs. 2
-§ 39 Abs. 3
-§ 39a
-§ 40
-§ 40 Abs. 1
-§ 40 Abs. 2
-§ 40 Abs. 2
-§ 41a
-
-26
-
-Beschluss
-25.05.2011
-10.08.2005
-08.11.2006
-25.05.2011
-25.05.2011
-07.05.2008
-29.08.2012
-26.09.2008
-29.08.2012
-21.05.2008
-21.05.2008
-10.08.2005
-29.08.2012
-04.08.2004
-
-Inkrafttreten
-01.07.2011
-01.09.2005
-01.01.2007
-01.07.2011
-01.07.2011
-01.07.2008
-01.01.2013
-01.07.2008
-01.01.2013
-01.01.2009
-01.01.2009
-01.09.2005
-01.01.2013
-01.09.2004
-
-Änderung
-aufgehoben
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-
-AGS Fundstelle
 AGS 2011/3-36
 AGS 2005 S. 447
 AGS 2006 S. 215
 AGS 2011/3-36
 AGS 2011/3-36
 AGS 2008 S. 137
+AGS 2015/6-23
 AGS 2012/6-12
 AGS 2008 S. 86
 AGS 2012/6-12
@@ -1864,6 +2175,7 @@ AGS 2008 S. 470
 AGS 2005 S. 448
 AGS 2012/6-12
 AGS 2004 S. 106
+AGS 2015/6-23
 
 Anhang
 
