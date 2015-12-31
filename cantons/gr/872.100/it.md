@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/40827/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/40833/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 872.100
 
 Legge sui trasporti pubblici nel Cantone dei Grigioni (LTP)
-del 7 marzo 1993 (stato 1 dicembre 2012)
+del 7 marzo 1993 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 7 marzo 19931)
 in base all'art 42bis della Costituzione cantonale2)
@@ -147,9 +147,8 @@ costi non coperti dell'infrastruttura di base e complementare nonché delle form
 
 Se le prestazioni giusta il capoverso 1 non vengono cofinanziate dalla Confederazione, il Cantone, se l'interesse pubblico di uno o più comuni lo richiede, può compartecipare ai costi scoperti. *
 3
-Giusta il capoverso 2 i sussidi del Cantone ammontano dal 20 percento al 55 percento e vengono commisurati al numero degli abitanti e alla capacità finanziaria dei
-comuni interessati. Ciò vale anche per la quota dei comuni, ove questi non accordino
-alcun'altra chiave di ripartizione.
+I sussidi del Cantone giusta il capoverso 2 ammontano al 20 per cento. La quota
+dei comuni viene commisurata al numero di abitanti, ove questi non abbiano concordato nessun'altra chiave di ripartizione. *
 Art. 16
 Sussidi dei comuni
 1
@@ -192,21 +191,18 @@ g)
 partecipazione ai sussidi federali;
 h)
 misure che oltrepassano i confini;
-
+i)
+altre misure che agevolano l'uso dei mezzi pubblici di trasporto o che promuovono la scelta di questo genere di mezzi.
 4
 
 872.100
-i)
-
-altre misure che agevolano l'uso dei mezzi pubblici di trasporto o che promuovono la scelta di questo genere di mezzi.
-
 Art. 20
 
 Prolungamento di linee esistenti e introduzione di nuove linee; particolari forme d'esercizio
 1
 Durante l'esercizio sperimentale del prolungamento di linee esistenti e l'introduzione di nuove linee oppure di particolari forme d'esercizio il Cantone si assume una
-quota parte del 20 -55 percento dei disavanzi d'esercizio. La commisurazione dei
-sussidi del Cantone e dei comuni si conforma all'articolo 15 capoverso 3.
+quota parte del 20 per cento dei disavanzi d'esercizio. La commisurazione dei sussidi
+del Cantone e dei comuni si conforma all'articolo 15 capoverso 3. *
 2
 In caso di particolari forme d'esercizio secondo l'articolo 14, il Cantone può assumersi per l'esercizio sperimentale l'intero disavanzo.
 3
@@ -240,19 +236,17 @@ Art. 24
 2. Costi computabili
 1
 Sono considerati costi computabili nel caso di unioni tariffarie le spese amministrative e il conto scoperto causati alle imprese affiliate dall'adesione all'unione tariffa ria.
-
-5
-
-872.100
 Art. 25
 3. Sussidi Cantonali
 1
 Nel quadro del concetto cantonale il Cantone si assume il 50 percento dei costi
 computabili per unioni tariffarie in virtù dell'articolo 24.
+5
+
+872.100
 2
-Per la commisurazione dei sussidi comunali sono particolarmente determinanti il
-numero degli abitanti e la capacità finanziaria, per quanto i comuni non concordino
-un'altra chiave di ripartizione.
+
+Per la commisurazione dei sussidi comunali è particolarmente determinante il numero degli abitanti, per quanto i comuni non concordino un'altra chiave di ripartizione. *
 3
 Il Cantone e i comuni regolano l'indennizzo in convenzioni con le imprese pubbli che di trasporto.
 Art. 26
@@ -290,16 +284,15 @@ mediante nuove misure viene migliorato notevolmente l'uso dei trasporti e
 b)
 i beneficiari dei sussidi e altri interessati alle misure apportano un'adeguata
 prestazione propria.
-
-6
-
-872.100
 Art. 30 *
 Partecipazione ai sussidi federali
 1
 Se la Confederazione versa sussidi per l'incremento dei trasporti pubblici o per il
 miglioramento dell'infrastruttura di trasporto nelle città e negli agglomerati, il Can tone può partecipare ai costi, per quanto il diritto federale presupponga prestazioni
 del Cantone o dei comuni.
+6
+
+872.100
 Art. 31
 Misure oltrepassanti i confini
 1
@@ -317,7 +310,8 @@ Diritto di essere consultato e cooperazione
 Il Cantone si assicura all'atto di concedere sussidi un adeguato diritto di essere consultato in seno agli organi di sorveglianza delle imprese di trasporto sussidiate o un
 relativo controllo sull'impiego dei sussidi erogati.
 2
-I comuni e le organizzazioni per la pianificazione regionale cooperano nell'elaborazione del concetto e nella preparazione di misure per l'incremento dei trasporti regionali e interregionali.
+I comuni e le regioni cooperano nell'elaborazione del concetto e nella preparazione
+di misure per l'incremento dei trasporti regionali e interregionali. *
 Art. 33
 Finanziamento
 1
@@ -478,6 +472,10 @@ Decisione
 18.04.2007
 15.06.2011
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.1994
@@ -492,6 +490,10 @@ Entrata in vigore
 01.01.2008
 31.10.2011
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -506,6 +508,10 @@ Art. 36 cpv. 2
 Art. 38
 Art. 40
 Art. 35 cpv. 1
+Art. 15 cpv. 3
+Art. 20 cpv. 1
+Art. 25 cpv. 2
+Art. 32 cpv. 2
 
 Cambiamento
 prima versione
@@ -520,6 +526,10 @@ modifica
 abrogazione
 revisione totale
 modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 3327
@@ -531,7 +541,10 @@ Rimando AGS
 2007, 1629
 2007, 1629
 2007, 1629
--
+2014-031
+2014-031
+2014-031
+2014-031
 
 11
 
@@ -542,8 +555,12 @@ Elemento
 atto normativo
 Art. 6
 Art. 15 cpv. 2
+Art. 15 cpv. 3
+Art. 20 cpv. 1
+Art. 25 cpv. 2
 Art. 27
 Art. 30
+Art. 32 cpv. 2
 Art. 34 cpv. 1
 Art. 34 cpv. 2
 Art. 35 cpv. 1
@@ -558,8 +575,12 @@ Decisione
 07.03.1993
 18.04.2007
 18.04.2007
+18.11.2014
+18.11.2014
+18.11.2014
 18.04.2007
 18.04.2007
+18.11.2014
 18.04.2007
 18.04.2007
 19.10.2011
@@ -572,8 +593,12 @@ Entrata in vigore
 01.01.1994
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
+01.01.2016
 01.01.2008
 01.01.2008
 01.12.2012
@@ -586,8 +611,12 @@ Cambiamento
 prima versione
 abrogazione
 modifica
+modifica
+modifica
+modifica
 revisione totale
 revisione totale
+modifica
 abrogazione
 modifica
 modifica
@@ -599,8 +628,12 @@ revisione totale
 Rimando AGS
 2007, 1629
 2007, 1629
+2014-031
+2014-031
+2014-031
 2007, 1629
 2007, 1629
+2014-031
 2007, 1629
 2007, 1629
 2007, 1629
