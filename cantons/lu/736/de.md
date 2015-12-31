@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/2418/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/2617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.01.2014)
+vom 29.10.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -512,8 +512,8 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 - i. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis 1,5 m Höhe ab massgebendem Terrain, welche nicht mehr als 150 m³ umfassen, innerhalb der Bauzonen,
 - j. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m² Grundfläche, Werkzeugtruhen, einzelne Automaten,
 - k. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat,
-- l. das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden.
-- m. das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Unterabsätze d und e der Reklameverordnung vom 3. Juni 1997[^23] keiner Bewilligung bedürfen.
+- l. \* das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich beeinträchtigt werden,
+- m. \* das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und Abstimmungen, die gemäss § 6 Absätze 1d und e sowie 2 der Reklameverordnung vom 3. Juni 1997[^23] keiner Bewilligung bedürfen.
 
 ## 5.2 Baubewilligungsverfahren
 
@@ -796,12 +796,16 @@ G 2013 523
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.10.2013 | 01.01.2014 | Erstfassung | G 2013 523 |
+| § 54 Abs. 2, l. | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
+| § 54 Abs. 2, m. | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 29.10.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 523 |
+| 24.11.2015 | 01.01.2016 | § 54 Abs. 2, l. | geändert | G 2015 346 |
+| 24.11.2015 | 01.01.2016 | § 54 Abs. 2, m. | geändert | G 2015 346 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
