@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "935.450"
 title: "Gesetz über das Lotteriewesen"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/39703/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/39708/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7741"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 935.450
 
 Legge sulle lotterie
-del 24 aprile 2006 (stato 1 gennaio 2011)
+del 24 aprile 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti la legge federale concernente le lotterie e le scommesse professionalmente organizzate dell'8 giugno 19232) e l'art. 31 cpv. 1 della Costituzione cantonale3);
@@ -61,8 +61,7 @@ Art. 3
 Autorità competenti per il rilascio delle autorizzazioni e per l'esecuzione
 1
 L'autorizzazione viene rilasciata:
-a)
-dal competente ufficio di circolo per le lotterie di intrattenimento;
+a) * dal competente comune per le lotterie di intrattenimento;
 b)
 dal servizio competente per gli altri tipi di lotterie.
 2
@@ -143,7 +142,8 @@ la menzione: Lotteria autorizzata da ... del Cantone dei Grigioni.
 Art. 9
 Estrazione
 1
-L'estrazione deve avvenire in pubblico alla presenza del presidente di circolo competente, di un notaio o del notaio di circolo.
+L'estrazione deve avvenire in pubblico alla presenza della persona designata dal
+municipio del comune competente, di un notaio o del notaio regionale. *
 2
 Entro 14 giorni dall'estrazione il pubblico ufficiale cooperante invia il processo
 verbale delle operazioni di estrazione, da lui redatto, all'autorità competente per il ri lascio delle autorizzazioni unitamente alla lista di estrazione.
@@ -331,7 +331,7 @@ In caso di gravi contravvenzioni e di recidiva, l'autorizzazione accordata deve 
 Art. 25 *
 Trasmissione di decisioni e autorizzazioni
 1
-Le autorità penali e gli uffici di circolo devono inoltrare spontaneamente le decisioni e le autorizzazioni concernenti lotterie al servizio competente.
+Le autorità penali e i comuni devono inoltrare spontaneamente le decisioni e le au torizzazioni concernenti lotterie al servizio competente. *
 Art. 26
 Direttive
 1
@@ -362,6 +362,9 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
+13.01.2015
+13.01.2015
 
 8
 
@@ -371,6 +374,9 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -378,6 +384,9 @@ Art. 4 cpv. 2
 Art. 23 cpv. 1
 Art. 23 cpv. 2
 Art. 25
+Art. 3 cpv. 1, a)
+Art. 9 cpv. 1
+Art. 25 cpv. 1
 
 Cambiamento
 prima versione
@@ -385,48 +394,69 @@ modifica
 modifica
 abrogazione
 revisione totale
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 3331
 2010, 2415
 2010, 2415
 2010, 2415
+2015-008
+2015-008
+2015-008
 
 935.450
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 1, a)
 Art. 4 cpv. 2
+Art. 9 cpv. 1
 Art. 23 cpv. 1
 Art. 23 cpv. 2
 Art. 25
+Art. 25 cpv. 1
 
 Decisione
 24.04.2006
+13.01.2015
 31.08.2006
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 
 Entrata in vigore
 22.08.2006
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
+modifica
 abrogazione
 revisione totale
+modifica
 
 Rimando AGS
+2015-008
 2006, 3331
+2015-008
 2010, 2415
 2010, 2415
 2010, 2415
+2015-008
 
 9
