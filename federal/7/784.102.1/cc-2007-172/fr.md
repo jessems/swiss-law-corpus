@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OGC)"
 short: "OGC"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 784.102.1
 
 (OGC)
-du 9 mars 2007 (Etat le 1er janvier 2015)
+du 9 mars 2007 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 13a, al. 3, 22, al. 3, 24, al. 1bis et 2, 26, al. 2, 32a, 34, al. 1ter, 59, al. 3,
@@ -121,10 +121,9 @@ Assignation des fréquences
 
 radiocommunication aux fins de son utilisation au moyen d’une installation de
 radiocommunication selon des conditions spécifiées.
-2 L’OFCOM, l’organe militaire compétent et l’Office fédéral de l’aviation civile
-assignent aux utilisateurs les fréquences dans les bandes de fréquences qui sont de
-leur compétence, sur la base du plan d’attribution des fréquences et des plans
-d’allotissement des fréquences.
+2 A l’exception des fréquences situées dans les bandes de fréquences à usage mili-
+
+taire, l’OFCOM assigne aux utilisateurs les fréquences sur la base du plan d’attribution des fréquences et des plans d’allotissement des fréquences.7
 3 S’agissant des bandes de fréquences attribuées en commun à l’armée et au secteur
 
 civil, l’OFCOM assigne les différentes fréquences aux utilisateurs civils, après
@@ -134,6 +133,7 @@ des fréquences et aux plans d’allotissement des fréquences.
 4
 5
 6
+7
 
 2
 
@@ -141,10 +141,12 @@ RS 0.784.403.1
 www.ofcom.admin.ch
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5841).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4425).
 
 Gestion des fréquences et concessions de radiocommunication. O
 
-Art. 67
+Art. 68
 
 784.102.1
 
@@ -175,7 +177,7 @@ Exceptions
 
 1 Est exceptée du régime de la concession l’utilisation des fréquences:
 
-a.8 dans certaines bandes de fréquences de la classe de fréquences B;
+a.9 dans certaines bandes de fréquences de la classe de fréquences B;
 b.
 
 avec des installations de radiocommunication de faible puissance dans certaines bandes de fréquences;
@@ -191,16 +193,16 @@ d.
 avec des installations de radiocommunication utilisées exclusivement pour
 les appels d’urgence sur les fréquences qui leur sont assignées;
 
-e.9 avec de pures installations réceptrices de radiocommunication non fixes et
+e.10 avec de pures installations réceptrices de radiocommunication non fixes et
 avec de pures installations réceptrices de radiocommunication fixes ne
 nécessitant pas de coordination des fréquences;
-f.10 avec des installations terminales de télécommunication utilisées dans le
+f.11 avec des installations terminales de télécommunication utilisées dans le
 cadre de services de télécommunication.
 
-7
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7085).
@@ -217,12 +219,12 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er
 
 Télécommunications
 
-g.11 avec des installations de radiocommunication émettant sous le contrôle d’un
+g.12 avec des installations de radiocommunication émettant sous le contrôle d’un
 réseau sur des fréquences concessionnées, les fréquences utilisées en mode
 direct (DMO) étant exclues.
 2 L’OFCOM édicte les prescriptions techniques et administratives. Il définit notam-
 
-ment les bandes de fréquences exceptées du régime de la concession.12
+ment les bandes de fréquences exceptées du régime de la concession.13
 Art. 9
 
 Vérification
@@ -243,7 +245,7 @@ Identification des émissions
 1 A l’exception de celles qui sont exemptées du régime de la concession en vertu de
 
 l’art. 22, al. 2 et 3, LTC, toute émission doit pouvoir être identifiée aux fins du
-contrôle technique ou de la garantie des fonctions du système. Les émissions comportant une identification fausse ou prêtant à confusion sont interdites.13
+contrôle technique ou de la garantie des fonctions du système. Les émissions comportant une identification fausse ou prêtant à confusion sont interdites.14
 2 Si le concessionnaire n’effectue pas ses communications radio en clair, ou s’il
 
 transmet des données ou de la parole en mode numérique, l’autorité concédante fixe
@@ -252,23 +254,23 @@ au cas par cas la manière de procéder à l’identification.
 
 moyens disproportionnés, l’autorité concédante peut exiger de connaître la teneur
 des communications radio.
-4 L’OFCOM peut édicter des prescriptions techniques et administratives.14
+4 L’OFCOM peut édicter des prescriptions techniques et administratives.15
 
-Art. 10a15
+Art. 10a16
 
-Conditions pour la mise en place et l’exploitation d’installations
-de radiocommunication
+Conditions pour la mise en place et l’exploitation d’installations de
+radiocommunication
 
 1 Les installations de radiocommunication ne peuvent être mises en place et exploi-
 
 tées que si elles respectent les prescriptions techniques d’interface applicables au
-sens de l’art. 3, al. 1, de l’ordonnance du 14 juin 2002 sur les installations de télécommunication16.
-11
+sens de l’art. 3, al. 1, de l’ordonnance du 14 juin 2002 sur les installations de télécommunication17.
 12
 13
 14
 15
 16
+17
 
 4
 
@@ -301,12 +303,12 @@ Utilisation d’installations de radiocommunication
 
 capacité, seules les personnes qui détiennent un tel certificat peuvent utiliser
 l’installation. Les installations de radiocommunication maritimes, rhénanes et aéronautiques, peuvent également être utilisées par d’autre personnes si elles les utilisent
-sous le contrôle et la responsabilité du détenteur du certificat.17
+sous le contrôle et la responsabilité du détenteur du certificat.18
 2 Le concessionnaire ne peut utiliser l’installation de radiocommunication que pour
 ses propres besoins et doit éviter que des personnes non autorisées l’utilisent. Est
 assimilée à l’usage propre la co-utilisation d’une installation de radiocommunication
 fixe par plusieurs concessionnaires sans relation client entre eux dans le domaine des
-télécommunications.18
+télécommunications.19
 3 L’installation du concessionnaire peut également être utilisée par:
 
 a.
@@ -321,7 +323,7 @@ l’utilisation de l’installation serve la réalisation du but social;
 c.
 
 les personnes qui effectuent des contrôles de fonctionnement dans le but de
-la réparer.19
+la réparer.20
 
 Art. 12
 
@@ -330,7 +332,7 @@ Utilisation d’installations de radiocommunication à bord d’aéronefs
 1 Les installations de radiocommunication qui ne sont pas exclusivement prévues
 
 pour les radiocommunications aéronautiques ou pour le système de correspondance
-publique mobile à partir de ou vers des aéronefs au sens du règlement des radiocommunications du 17 novembre 199520, ne peuvent en principe pas être utilisées à
+publique mobile à partir de ou vers des aéronefs au sens du règlement des radiocommunications du 17 novembre 199521, ne peuvent en principe pas être utilisées à
 bord d’un aéronef.
 2 L’OFCOM détermine les exceptions.
 
@@ -340,10 +342,10 @@ Perturbations des télécommunications ou de la radiodiffusion
 
 1 Sur demande, l’OFCOM tente de découvrir la cause d’une perturbation.
 
-17
 18
 19
 20
+21
 
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6569).
@@ -361,7 +363,7 @@ Télécommunications
 
 2 L’OFCOM décide des mesures à prendre afin de mettre fin à la perturbation ainsi
 
-que le cas échéant de la répartition des frais afférents à ces mesures.21
+que le cas échéant de la répartition des frais afférents à ces mesures.22
 2bis L’exploitant de l’installation perturbée doit prendre lui-même les mesures néces-
 
 saires si la cause de la perturbation réside dans le fait que cette installation:
@@ -376,22 +378,15 @@ aux bonnes pratiques d’ingénierie; ou
 
 c.
 
-n’a pas été utilisée conformément aux prescriptions en vigueur.22
+n’a pas été utilisée conformément aux prescriptions en vigueur.23
 
 3 L’OFCOM prélève un émolument pour les frais engendrés par la recherche auprès
 
-de l’exploitant de l’installation perturbée ou perturbatrice si la cause de la perturbation réside dans l’un des faits mentionnés à l’al. 2bis.23
+de l’exploitant de l’installation perturbée ou perturbatrice si la cause de la perturbation réside dans l’un des faits mentionnés à l’al. 2bis.24
 4 L’exploitant de l’installation doit accorder gratuitement à l’OFCOM l’accès aux
 
 installations et lui fournir les informations nécessaires.
-Art. 1424
-
-Devoir d’annonce pour les balises de détresse personnelles
-
-Les balises de détresse personnelles (personal location beacon, PLB) qui émettent
-dans la bande de fréquences de 406,0 à 406,1 MHz doivent être annoncées à
-l’OFCOM, qui enregistrera les données nécessaires auprès du Centre de recherche et
-de sauvetage suisse.
+Art. 1425
 
 Chapitre 4
 Section 1
@@ -416,10 +411,13 @@ auprès de l’autorité concédante dans la forme prescrite par celle-ci.
 
 et des conditions d’octroi de la concession et à la définition du contenu de cette
 dernière. Il peut être invité à désigner un responsable technique.
-21
+2bis Les requérants établis à l’étranger doivent indiquer une adresse de correspondance en Suisse à laquelle les communications, les citations et les décisions notamment peuvent leur être valablement notifiées.26
+
 22
 23
 24
+25
+26
 
 6
 
@@ -429,14 +427,14 @@ Introduit par le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2
 (RO 2014 4171).
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4171).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5841).
+Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4425).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6569).
 
 Gestion des fréquences et concessions de radiocommunication. O
 
 784.102.1
 
-2bis Les requérants établis à l’étranger doivent indiquer une adresse de correspondance en Suisse à laquelle les communications, les citations et les décisions notamment peuvent leur être valablement notifiées.25
 3 Le requérant ne peut pas utiliser le spectre des fréquences avant que la concession
 
 ne lui soit octroyée.
@@ -455,7 +453,7 @@ cation.
 3 Le concessionnaire ne peut modifier les caractéristiques qu’avec l’autorisation de
 
 l’autorité concédante.
-Art. 1826
+Art. 1827
 
 Retrait, révocation, suspension, charges
 
@@ -488,20 +486,6 @@ Renouvellement et prolongation de la concession
 un appel d’offres public ne se justifie pas au sens de l’art. 24, al. 1, LTC.
 2 La concession peut prévoir une prolongation ou un renouvellement automatiques.
 
-25
-26
-
-Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6569).
-Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6569).
-
-7
-
-784.102.1
-
-Télécommunications
-
 Section 2
 
 Mise au concours de concessions de radiocommunication
@@ -514,6 +498,17 @@ Conditions formelles
 
 fédérale avec l’indication du délai de dépôt des offres. Les documents relatifs à
 l’appel d’offres indiquent les critères d’adjudication ainsi que leur pondération.
+27
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6569).
+
+7
+
+784.102.1
+
+Télécommunications
+
 2 Si l’offre est incomplète ou lacunaire, l’autorité concédante peut fixer un délai pour
 
 la rectifier.
@@ -567,18 +562,17 @@ des émoluments perçus pour l’appel d’offres et l’octroi de la concession
 
 vue de garantir le paiement du montant proposé. Le montant de l’adjudication est
 payable en une fois, aussitôt après l’octroi de la concession. Il ne peut faire l’objet
+d’un remboursement si la concession est restreinte, suspendue, révoquée, retirée ou
+restituée avant son échéance.
+3 L’art. 22, al. 3 et 4, est applicable par analogie.
 
 8
 
 Gestion des fréquences et concessions de radiocommunication. O
 
-784.102.1
-
-d’un remboursement si la concession est restreinte, suspendue, révoquée, retirée ou
-restituée avant son échéance.
-3 L’art. 22, al. 3 et 4, est applicable par analogie.
-
 Art. 24
+
+784.102.1
 
 Modification, suspension et interruption de la procédure
 d’appel d’offres
@@ -607,7 +601,7 @@ ou à un membre que la collectivité désignera, sans mise au concours, lorsque:
 a.
 
 sur la base de l’art. 47 de l’ordonnance du 9 mars 2007 sur la radio et la
-télévision27 la capacité de transmission disponible prévue est de:
+télévision28 la capacité de transmission disponible prévue est de:
 1. au moins 75 % pour la diffusion de programmes avec et sans droits
 d’accès,
 2. au moins 50 % pour la diffusion de programmes assortis d’un droit
@@ -623,17 +617,7 @@ assortis de droits d’accès.
 
 communication selon l’art. 25 seront en règle générale attribuées par une mise au
 concours.
-
-27
-
-RS 784.401
-
-9
-
-784.102.1
 Art. 27
-
-Télécommunications
 
 Transmission
 
@@ -641,7 +625,17 @@ Si le titulaire d’une concession de radiocommunication au sens de l’art. 25 
 la concession ou n’est pas en mesure de remplir son obligation d’exploiter, l’autorité
 concédante peut, après avoir consulté les diffuseurs de programmes à accès garanti
 directement concernés, attribuer la concession à l’un d’entre eux.
+
+28
+
+RS 784.401
+
+9
+
+784.102.1
 Art. 28
+
+Télécommunications
 
 Durée
 
@@ -655,10 +649,10 @@ minimum jusqu’à l’échéance des concessions y relatives octroyées aux dif
 
 l’art. 27 se termine avec l’octroi ordinaire renouvelé de cette concession, mais au
 plus tard à l’échéance de la durée initiale de la concession.
-Art. 28a28
+Art. 28a29
 
-Prescriptions particulières pour l’utilisation numérique
-des fréquences OUC
+Prescriptions particulières pour l’utilisation numérique des
+fréquences OUC
 
 1 Sous réserve de la disponibilité des fréquences, le diffuseur d’un programme de
 
@@ -692,8 +686,14 @@ de services de télécommunication en mode numérique.
 
 concédante règle les détails concernant l’utilisation numérique des
 fréquences OUC dans les concessions de radiocommunication.
+Art. 29
 
-28
+Reprise du signal du programme
+
+En cas de diffusion numérique, le concessionnaire de radiocommunication reprend
+le signal du programme à accès garanti au point d’interconnexion des signaux (multiplexeur).
+
+29
 
 10
 
@@ -702,22 +702,15 @@ Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2
 
 Gestion des fréquences et concessions de radiocommunication. O
 
-Art. 29
-
-784.102.1
-
-Reprise du signal du programme
-
-En cas de diffusion numérique, le concessionnaire de radiocommunication reprend
-le signal du programme à accès garanti au point d’interconnexion des signaux (multiplexeur).
-
 Section 4
 
 Radioamateur
 
-Art. 3029
+Art. 3030
 
 Concession de radioamateur
+
+784.102.1
 
 1 La concession de radioamateur CEPT ainsi que les concessions de radioamateur 1
 
@@ -759,18 +752,7 @@ pour la concession de radioamateur 3:
 3 La concession autorisant l’utilisation d’une installation de radiocommunication
 
 non desservie n’est octroyée qu’à des associations de radioamateurs.
-
-29
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 7085).
-
-11
-
-784.102.1
 Art. 32
-
-Télécommunications
 
 Bandes de fréquences et adjonction à l’indicatif d’appel
 
@@ -783,6 +765,18 @@ Utilisation de l’installation de radiocommunication
 1 Le titulaire d’une concession de radioamateur ne peut utiliser son installation de
 
 radiocommunication que pour transmettre des informations de nature technique
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 7085).
+
+11
+
+784.102.1
+
+Télécommunications
+
 portant sur des essais d’émission et de réception ainsi que pour des communications
 personnelles et des communications en cas de détresse.
 2 Ne sont pas admises en particulier:
@@ -835,14 +829,7 @@ Art. 35
 Enregistrements des communications radio
 
 L’autorité concédante peut exiger du concessionnaire qu’il effectue des enregistrements de ses communications radio.
-
-12
-
-Gestion des fréquences et concessions de radiocommunication. O
-
 Art. 36
-
-784.102.1
 
 Installations de radiocommunication d’une association
 de radioamateurs
@@ -850,7 +837,13 @@ de radioamateurs
 Toute personne qui souhaite utiliser les installations de radiocommunication d’une
 association de radioamateurs doit être titulaire du certificat de capacité approprié.
 
-Section 530
+12
+
+Gestion des fréquences et concessions de radiocommunication. O
+
+Section 531
+
+784.102.1
 
 Présentations d’installations de radiocommunication
 
@@ -870,12 +863,12 @@ Concession d’essai de radiocommunication
 
 certaines fréquences pour développer, tester et présenter des nouvelles technologies,
 des nouvelles offres ou des installations de radiocommunication non conformes aux
-prescriptions.31
+prescriptions.32
 2 L’essai et l’obligation d’établir un rapport sont précisés dans la concession.
 3 Les essais de radiocommunication sont autorisés uniquement dans le cadre fixé par
 
 l’autorité concédante. Celle-ci limite notamment la durée des essais et les lieux où
-ils se déroulent.32
+ils se déroulent.33
 4 Une concession d’essai de radiocommunication ne peut être octroyée que si les
 
 ressources en fréquences requises sont disponibles et si l’essai n’entrave pas
@@ -890,33 +883,37 @@ qui n’est pas chef technique doit engager un chef technique pour surveiller le
 de radiocommunication.
 2 Sont reconnus comme chefs techniques:
 
-a.
-30
 31
 32
+33
+34
+
+a.
 
 les ingénieurs EPF, HES ou ETS diplômés en électrotechnique;
+
+b.
+
+les ingénieurs-électriciens qui sont inscrits dans le registre A ou B de la
+Fondation des registres suisses des ingénieurs, des architectes et des techniciens34;
+
+c.
+
+les physiciens diplômés d’une haute école ou d’une université suisses.
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6569).
 Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6569).
 Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4171).
+Fondation des registres suisses des ingénieurs, des architectes et des techniciens,
+Weinbergstrasse 47, 8006 Zurich
 
 13
 
 784.102.1
 
 Télécommunications
-
-b.
-
-les ingénieurs-électriciens qui sont inscrits dans le registre A ou B de la
-Fondation des registres suisses des ingénieurs, des architectes et des techniciens33;
-
-c.
-
-les physiciens diplômés d’une haute école ou d’une université suisses.
 
 3 L’OFCOM peut, dans certains cas particuliers, reconnaître comme chefs tech-
 
@@ -927,11 +924,11 @@ Section 7
 
 …
 
-Art. 40 à 4234
+Art. 40 à 4235
 
 Section 8
-Installations de radiocommunication maritimes,
-rhénanes ou aéronautiques
+Installations de radiocommunication maritimes, rhénanes
+ou aéronautiques
 Art. 43
 
 Principes d’utilisation des installations de radiocommunication
@@ -939,30 +936,36 @@ maritimes, rhénanes ou aéronautiques
 
 1 L’utilisation d’installations de radiocommunication à bord d’un navire est régie par
 
-le règlement des radiocommunications du 17 novembre 199535.
+le règlement des radiocommunications du 17 novembre 199536.
 2 L’utilisation d’installations de radiocommunication à bord d’un bateau naviguant
 
 sur le Rhin est régie par le règlement des radiocommunications du 17 novembre
-1995, l’arrangement régional du 18 avril 2012 relatif au service de radiocommunications sur les voies de navigation intérieure36 et le manuel des radiocommunications
-de la navigation intérieure37.38
+1995, l’arrangement régional du 18 avril 2012 relatif au service de radiocommunications sur les voies de navigation intérieure37 et le manuel des radiocommunications
+de la navigation intérieure38.39
 3 L’utilisation d’installations de radiocommunication aéronautiques est régie par le
 règlement des radiocommunications du 17 novembre 1995, les prescriptions de
-l’Organisation de l’aviation civile internationale (OACI)39 et la Publication suisse
-d’information aéronautique (AIP)40.
-33
-34
+l’Organisation de l’aviation civile internationale (OACI)40 et la Publication suisse
+d’information aéronautique (AIP)41.
+
+Art. 44
+
+Utilisation d’installations de radiocommunication à bord d’un navire
+
+Toute personne qui veut utiliser une installation de radiocommunication à bord d’un
+navire soumis aux dispositions de la Convention internationale du 1er novembre
+1974 pour la sauvegarde de la vie humaine en mer42 (SOLAS; Safety of Life at Sea)
 35
 36
-
 37
+
 38
 39
 40
+41
+42
 
 14
 
-Fondation des registres suisses des ingénieurs, des architectes et des techniciens,
-Weinbergstrasse 47, 8006 Zurich
 Abrogés par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6569).
 RS 0.784.403.1
 Le texte de l’arrangement peut peut être obtenu contre paiement auprès de l’Office fédéral
@@ -976,19 +979,13 @@ Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er
 (RO 2014 4171).
 Disponible auprès de l’Office fédéral de l’aviation civile, Maulbeerstrasse 9, 3003 Berne
 Disponible auprès de l’Office fédéral de l’aviation civile, Maulbeerstrasse 9, 3003 Berne
+RS 0.747.363.33
 
 Gestion des fréquences et concessions de radiocommunication. O
 
-Art. 44
-
 784.102.1
 
-Utilisation d’installations de radiocommunication à bord d’un navire
-
-Toute personne qui veut utiliser une installation de radiocommunication à bord d’un
-navire soumis aux dispositions de la Convention internationale du 1er novembre
-1974 pour la sauvegarde de la vie humaine en mer41 (SOLAS; Safety of Life at Sea)
-doit être titulaire de l’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 199542:
+doit être titulaire de l’un des certificats de capacité suivants, établis selon le règlement des radiocommunications du 17 novembre 199543:
 a.
 
 le certificat d’électronicien en radiocommunications de 1re classe;
@@ -1013,7 +1010,7 @@ Bateaux de plaisance équipés d’installations SMDSM
 Toute personne qui veut utiliser une installation de radiocommunication pour le
 système mondial de détresse et de sécurité en mer SMDSM (Global Maritime Distress and Safety System) sur une embarcation destinée à la navigation de plaisance
 doit être titulaire d’un des certificats de capacité suivants établis selon le règlement
-des radiocommunications du 17 novembre 199543:
+des radiocommunications du 17 novembre 199544:
 a.
 
 l’un des certificats mentionnés à l’art. 44;
@@ -1035,12 +1032,11 @@ Bateaux de plaisance dépourvus d’installations SMDSM
 Toute personne qui veut utiliser une installation de radiocommunication à bord
 d’une embarcation destinée à la navigation de plaisance qui n’est pas équipée du
 système mondial de détresse et de sécurité en mer SMDSM (Global Maritime Distress and Safety System) doit être titulaire d’un des certificats de capacité suivants
-établis selon le règlement des radiocommunications du 17 novembre 199544:
+établis selon le règlement des radiocommunications du 17 novembre 199545:
 
-41
-42
 43
 44
+45
 
 a.
 
@@ -1058,7 +1054,6 @@ d.
 
 le certificat restreint de radiotéléphoniste du service maritime mobile (valable à bord d’un yacht).
 
-RS 0.747.363.33
 RS 0.784.403.1
 RS 0.784.403.1
 RS 0.784.403.1
@@ -1066,12 +1061,12 @@ RS 0.784.403.1
 15
 
 784.102.1
-Art. 46a45
+Art. 46a46
 
 Télécommunications
 
-Utilisation d’une installation de radiocommunication
-portable maritime avec DSC
+Utilisation d’une installation de radiocommunication portable
+maritime avec DSC
 
 Toute personne qui veut utiliser une installation de radiocommunication portable
 maritime avec appel sélectif numérique (digital selective calling, DSC) doit être
@@ -1091,7 +1086,7 @@ l’un des certificats mentionnés aux art. 44, 45 ou 46;
 b.
 
 le certificat de radiotéléphoniste OUC, établi selon la Convention régionale
-sur les radiocommunications de la navigation intérieure46;
+sur les radiocommunications de la navigation intérieure47;
 
 c.
 
@@ -1100,16 +1095,16 @@ régional relatif au service radiotéléphonique rhénan.
 
 Art. 48
 
-Utilisation d’installations de radiocommunication
-à bord d’un aéronef
+Utilisation d’installations de radiocommunication à bord
+d’un aéronef
 
 L’Office fédéral de l’aviation civile détermine les certificats de capacité nécessaires
 pour utiliser des installations de radiocommunication aéronautiques. Il est compétent
 pour reconnaître les certificats de radiocommunication aéronautiques.
 
 Chapitre 5
-Installations de télécommunication perturbatrices et de systèmes
-de localisation et de surveillance
+Installations de télécommunication perturbatrices et de systèmes de
+localisation et de surveillance
 Section 1
 Autorisation d’exploitation
 Art. 49
@@ -1118,16 +1113,16 @@ Caractère obligatoire et retrait de l’autorisation
 
 1 Les installations de télécommunication visées à l’art. 6, al. 4, de l’ordonnance du
 
-14 juin 2002 sur les installations de télécommunication (OIT)47 ne peuvent être
+14 juin 2002 sur les installations de télécommunication (OIT)48 ne peuvent être
 mises en service, mises en place et exploitées que si une autorisation a été délivrée
 par l’OFCOM.
 2 En cas de non-respect de ladite autorisation, l’OFCOM peut retirer celle-ci sans
 
 dédommagement.
 
-45
 46
 47
+48
 
 16
 
@@ -1185,8 +1180,8 @@ Installations de télécommunication perturbatrices fixes
 
 Art. 52
 
-Procédures d’autorisation pour l’utilisation d’installations
-de télécommunication perturbatrices fixes
+Procédures d’autorisation pour l’utilisation d’installations de
+télécommunication perturbatrices fixes
 
 1 L’OFCOM n’octroie une autorisation temporaire pour l’exploitation à titre d’essai
 
@@ -1214,9 +1209,9 @@ leur mode d’exécution, leur déroulement, leurs résultats, ainsi que sur leu
 leur fin.
 Art. 54
 
-Suppression des perturbations dues à des installations
-de télécommunication perturbatrices fixes et à des systèmes
-de localisation et de surveillance
+Suppression des perturbations dues à des installations de
+télécommunication perturbatrices fixes et à des systèmes de
+localisation et de surveillance
 
 Les perturbations signalées au centre de contact mentionné à l’art. 50, al. 2, doivent
 être éliminées sans retard. S’il n’est pas possible de remédier à la perturbation en
@@ -1309,7 +1304,7 @@ Art. 60
 Abrogation du droit en vigueur
 
 L’ordonnance du 6 octobre 1997 sur la gestion des fréquences et les concessions de
-radiocommunication48 est abrogée.
+radiocommunication49 est abrogée.
 Art. 61
 
 Concessions octroyées sous le régime de l’ancien droit
@@ -1337,7 +1332,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-48
+49
 
 [RO 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
 
