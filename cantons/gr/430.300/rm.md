@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/51603/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242188/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun davart la finanziaziun dal deficit da las
 instituziuns da la furmaziun professiunala e da purschidas
 da furmaziun cuntinuanta * (ordinaziun da deficit)
-dals 05-02-2008 (versiun dals 01-01-2015)
+dals 05-02-2008 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 da la constituziun chantunala1),
 relaschada da la regenza ils 5 da favrer 2008
@@ -84,7 +84,7 @@ Art. 7 *
 Valitaziuns da la facultad ed amortisaziuns
 1
 Las valitaziuns da la facultad e las amortisaziuns ston vegnir fatgas tenor las
-disposiziuns da la legislaziun da las finanzas 1) sco er tenor las disposiziuns da dretg
+disposiziuns da la legislaziun da las finanzas 2) sco er tenor las disposiziuns da dretg
 spezial.
 Art. 8
 Grondezzas da las classas
@@ -98,7 +98,7 @@ pedagogic e sche quai è organisatoricamain pussaivel – er metter ensemen per 
 dal tuttafatg classas da professiuns parentadas e/u da differents onns d'emprendissadi
 e da differents secturs spezials.
 
-1)
+2)
 
 2
 
@@ -184,35 +184,10 @@ l'uffizi.
 
 2. Repartiziun da las contribuziuns da gestiun sin las
 vischnancas
-Art. 15
-Repartiziun da las contribuziuns da gestiun da las vischnancas
-1
-Las contribuziuns che las vischnancas ston pajar al deficit da gestiun da purschidas
-transitoricas, da scolas professiunalas spezialisadas e da la scola professiunala
-d'hotellaria dal Grischun vegnan repartidas – resguardond la forza finanziala en
-relaziun cun il dumber d'abitantas e d'abitants – sco suonda sin las vischnancas:
-a)
-gruppa da forza finanziala 5: per mintga abitant/-a 1 part
-b)
-gruppa da forza finanziala 4: per mintga abitant/-a 1,5 parts
-c)
-gruppa da forza finanziala 3: per mintga abitant/-a 2 parts
-d)
-gruppa da forza finanziala 2: per mintga abitant/-a 2,5 parts
-e)
-gruppa da forza finanziala 1: per mintga abitant/-a 3 parts
-2
-Sco basa dal dumber d'abitantas e d'abitants da las vischnancas serva l'ultima
-statistica federala disponibla dal stadi annual da la populaziun (ESPOP). Decisiva
-per calcular las parts è la classificaziun tenor la gruppa da forza finanziala l'onn da
-gestiun da las scolas.
-3
-En il decurs da l'emprim quartal pretenda il departament da las vischnancas
-pajaments anticipads da maximalmain 80 pertschient dals custs restants probabels.
+Art. 15 *
 
-4
+…
 
-430.300
 3. Disposiziuns finalas
 Art. 16
 Aboliziun dal dretg vertent
@@ -220,26 +195,28 @@ Aboliziun dal dretg vertent
 Ils suandants relaschs vegnan abolids:
 1.
 directivas per manar las scolas da las instituziuns da furmaziun professiunala
-en il chantun Grischun dals 19 da december 1995 (DG 430.025)1);
+en il chantun Grischun dals 19 da december 1995 (DG 430.025)3);
 2.
 ordinaziun per subvenziunar las instituziuns da la furmaziun professiunala en
-il chantun Grischun, cun agiuntas, dals 19 da december 1995 (DG 430.400) 2).
+il chantun Grischun, cun agiuntas, dals 19 da december 1995 (DG 430.400)4).
 Art. 17
-
-Midada dal dretg vertent3)
-
-Art. 18
-Entrada en vigur
-1
-Questa ordinaziun entra en vigur retroactivamain per il 1. da schaner 2008.
-
-1)
-2)
 3)
+4)
+5)
+
+4
+
+Midada dal dretg vertent5)
 
 CUL 1995, 3532 e CUL 1998, 4203
 CUL 1995, 3520; CUL 1998, 4458; CUL 199, 4543 e CUL 2001, FUC 4210
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+430.300
+Art. 18
+Entrada en vigur
+1
+Questa ordinaziun entra en vigur retroactivamain per il 1. da schaner 2008.
 
 5
 
@@ -251,6 +228,7 @@ Conclus
 25-09-2012
 18-12-2012
 28-10-2014
+30-06-2015
 
 6
 
@@ -259,21 +237,24 @@ Entrada en vigur
 01-12-2012
 01-08-2013
 01-01-2015
+01-01-2016
 
 Element
 relasch
 Art. 7
 Art. 9
 titel dal relasch
+Art. 15
 
 Modificaziun
 emprima versiun
 revisiun totala
 revisiun totala
 midada
+aboliziun
 
 Publicaziun en la CUL
--
+2015-021
 
 430.300
 
@@ -283,27 +264,31 @@ relasch
 titel dal relasch
 Art. 7
 Art. 9
+Art. 15
 
 Conclus
 05-02-2008
 28-10-2014
 25-09-2012
 18-12-2012
+30-06-2015
 
 Entrada en vigur
 01-01-2008
 01-01-2015
 01-12-2012
 01-08-2013
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
 revisiun totala
+aboliziun
 
 Publicaziun en la CUL
--
+2015-021
 
 7
 

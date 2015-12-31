@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/51603/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242188/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung über die Defizitfinanzierung der Institutionen
 der Berufsbildung und weiterführender
 Bildungsangebote * (Defizitverordnung)
-Vom 5. Februar 2008 (Stand 1. Januar 2015)
+Vom 5. Februar 2008 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 5. Februar 2008
@@ -28,7 +28,8 @@ Anspruch auf Übernahme des Defizits haben.
 Art. 2
 Rahmenkontrakt
 1
-Mit dem Rahmenkontrakt wird der Trägerschaft einer Institution ein Leistungsauftrag erteilt, welcher zu Beiträgen der öffentlichen Hand gemäss Gesetz über die Berufsbildung und weiterführende Bildungsangebote berechtigt.
+Mit dem Rahmenkontrakt wird der Trägerschaft einer Institution ein Leistungsauftrag erteilt, welcher zu Beiträgen der öffentlichen Hand gemäss Gesetz über die
+Berufsbildung und weiterführende Bildungsangebote berechtigt.
 Art. 3
 Jahreskontrakt
 1
@@ -38,8 +39,9 @@ Art. 4
 Gesuch um Beiträge
 1
 Gesuche um Beiträge sind schriftlich unter Beilage eines Vorschlags für eine Leistungsvereinbarung auf den vorgegebenen Formularen und mit allen notwendigen
-Unterlagen dem Amt einzureichen, welches gemäss der Verordnung über die Berufsbildung und weiterführende Bildungsangebote für den betroffenen Bereich zuständig
-ist.
+Unterlagen dem Amt einzureichen, welches gemäss der Verordnung über die
+Berufsbildung und weiterführende Bildungsangebote für den betroffenen Bereich
+zuständig ist.
 1)
 
 BR 110.100
@@ -70,7 +72,7 @@ Aufgabengebiet und die Ausbildungsanforderungen einzureichen.
 Art. 7 *
 Vermögensbewertungen und Abschreibungen
 1
-Vermögensbewertungen und Abschreibungen sind nach den Bestimmungen der Finanzhaushaltsgesetzgebung1) sowie der spezialgesetzlichen Bestimmungen vorzunehmen.
+Vermögensbewertungen und Abschreibungen sind nach den Bestimmungen der Finanzhaushaltsgesetzgebung2) sowie der spezialgesetzlichen Bestimmungen vorzunehmen.
 Art. 8
 Klassengrössen
 1
@@ -78,7 +80,7 @@ Es sind Klassengrössen von 22 bis 24 Lernenden anzustreben.
 2
 Zur Erreichung wirtschaftlicher Klassengrössen sollen die Berufsfachschulen, sofern pädagogisch verantwortbar und organisatorisch möglich, auch Klassen verwandter Berufe und, beziehungsweise oder, verschiedener Lehrjahre und Fachrichtungen teilweise oder ganz zusammenlegen.
 3
-Das Amt kann das Führen von Klassen und Gruppen unter zehn Lernenden auf begründetes Gesuch hin bewilligen. Gesuche sind mindestens zehn Tage vor Schuljahresbeginn dem Amt einzureichen.
+Das Amt kann das Führen von Klassen und Gruppen unter zehn Lernenden auf be gründetes Gesuch hin bewilligen. Gesuche sind mindestens zehn Tage vor Schuljahresbeginn dem Amt einzureichen.
 Art. 9 *
 Anrechenbare Kosten
 1
@@ -86,7 +88,7 @@ Die für die Anrechnung massgebenden Höchstgehälter werden im Anhang dieser
 Verordnung festgelegt. Für die Anrechnung weiterer Personalaufwendungen inklusive Sozialleistungen gelten die kantonalen personalrechtlichen Bestimmungen sowie
 die weiteren, auf die Bündner Kantonsschule angewandten Regelungen sinngemäss.
 
-1)
+2)
 
 2
 
@@ -100,8 +102,8 @@ auf Antrag der Institution nach Anhörung des kantonalen Personalamtes.
 3
 Als Lehrmittel anrechenbar sind die für die Stoffvermittlung eingesetzten Unterrichtsmittel, die nicht für die Lernenden bestimmt sind und im Eigentum der Bildungsinstitution bleiben.
 4
-Für die Benutzung des Schul- und Unterrichtsraumes schliessen die Schulträger schaften entsprechende Mietverträge ab, sofern die Räumlichkeiten nicht ihr
-Eigentum sind. Die Mietverträge sind vor dem Abschluss dem Departement zur Ge nehmigung zu unterbreiten. Die genehmigten Mietkosten sind anrechenbar.
+Für die Benutzung des Schul- und Unterrichtsraumes schliessen die Schulträgerschaften entsprechende Mietverträge ab, sofern die Räumlichkeiten nicht ihr
+Eigentum sind. Die Mietverträge sind vor dem Abschluss dem Departement zur Genehmigung zu unterbreiten. Die genehmigten Mietkosten sind anrechenbar.
 5
 Die übrigen anrechenbaren Kosten werden durch das Departement im Jahreskontrakt festgehalten.
 Art. 10
@@ -119,8 +121,7 @@ Gunsten der Trägerschaft ausgeschieden.
 Art. 12
 Anrechenbares Betriebsdefizit
 1
-Das anrechenbare Betriebsdefizit berechnet sich wie folgt: Anrechenbarer Aufwand
-des Schul- beziehungsweise Studienbetriebs, abzüglich anrechenbarer Erträge.
+Das anrechenbare Betriebsdefizit berechnet sich wie folgt: Anrechenbarer Aufwand des Schul- beziehungsweise Studienbetriebs, abzüglich anrechenbarer Erträge.
 Art. 13
 Ausserkantonale Lernende
 1
@@ -144,28 +145,9 @@ Baubeiträge
 Gesuche um Baubeiträge sind dem Amt einzureichen.
 
 2. Aufteilung von Betriebsbeiträgen auf Gemeinden
-Art. 15
-Aufteilung von Betriebsbeiträgen von Gemeinden
-1
-Die Beiträge von Gemeinden an das Betriebsdefizit von Brückenangeboten, Berufsfachschulen und der Gastgewerblichen Fachschule Graubünden werden in
-Berücksichtigung der Finanzkraft im Verhältnis zur Einwohnerzahl wie folgt auf die
-Gemeinden aufgeteilt:
-a)
-Finanzkraftgruppe 5: pro Einwohner 1 Anteil
-b)
-Finanzkraftgruppe 4: pro Einwohner 1,5 Anteile
-c)
-Finanzkraftgruppe 3: pro Einwohner 2 Anteile
-d)
-Finanzkraftgruppe 2: pro Einwohner 2,5 Anteile
-e)
-Finanzkraftgruppe 1: pro Einwohner 3 Anteile
-2
-Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte verfügbare
-eidgenössische Statistik des jährlichen Bevölkerungsstandes (ESPOP). Massgebend
-für die Berechnung der Anteile ist die Finanzkraftgruppeneinteilung im Rechnungsjahr der Schulen.
-3
-Das Departement fordert von den Gemeinden im Laufe des ersten Quartals Vorschüsse im Umfang von höchstens 80 Prozent der voraussichtlichen Restkosten ein.
+Art. 15 *
+
+…
 
 3. Schlussbestimmungen
 Art. 16
@@ -174,22 +156,22 @@ Aufhebung bisherigen Rechts
 Die nachfolgenden Erlasse werden aufgehoben:
 1.
 Weisungen betreffend die Schulführung der Institutionen der Berufsbildung
-im Kanton Graubünden vom 19. Dezember 1995 (BR 430.025)1);
+im Kanton Graubünden vom 19. Dezember 1995 (BR 430.025)3);
 2.
 Verordnung über die Subventionierung der Institutionen der Berufsbildung im
-Kanton Graubünden, mit Anhängen, vom 19. Dezember 1995 (BR 430.400)2).
+Kanton Graubünden, mit Anhängen, vom 19. Dezember 1995 (BR 430.400)4).
 Art. 17
 
-Änderung bisherigen Rechts3)
+Änderung bisherigen Rechts5)
 
 Art. 18
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 
-1)
-2)
 3)
+4)
+5)
 
 4
 
@@ -205,27 +187,31 @@ Beschluss
 25.09.2012
 18.12.2012
 28.10.2014
+30.06.2015
 
 Inkrafttreten
 01.01.2008
 01.12.2012
 01.08.2013
 01.01.2015
+01.01.2016
 
 Element
 Erlass
 Art. 7
 Art. 9
 Erlasstitel
+Art. 15
 
 Änderung
 Erstfassung
 totalrevidiert
 totalrevidiert
 geändert
+aufgehoben
 
 AGS Fundstelle
--
+2015-021
 
 5
 
@@ -237,6 +223,7 @@ Erlass
 Erlasstitel
 Art. 7
 Art. 9
+Art. 15
 
 6
 
@@ -245,21 +232,24 @@ Beschluss
 28.10.2014
 25.09.2012
 18.12.2012
+30.06.2015
 
 Inkrafttreten
 01.01.2008
 01.01.2015
 01.12.2012
 01.08.2013
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
 totalrevidiert
+aufgehoben
 
 AGS Fundstelle
--
+2015-021
 
 430.300-A1
 
