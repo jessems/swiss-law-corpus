@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20150701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,12 @@ sulle autorizzazioni nel settore dei medicamenti
 812.212.1
 
 (Ordinanza sull’autorizzazione dei medicamenti, OAMed)1
-del 17 ottobre 2001 (Stato 1° luglio 2015)
+del 17 ottobre 2001 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4 capoverso 2, 5 capoverso 2, 7 capoverso 2, 18 capoverso 3 lettera a, capoverso 5, 20 capoversi 2 e 3, 29 capoverso 2, 35 capoverso 2, 37 capoverso 3, 38 capoversi 2 e 3, 40 capoverso 2 lettera b, 41, 60 e 82 capoverso 2
+visti gli articoli 4 capoverso 2, 5 capoverso 2, 7 capoverso 2, 18 capoverso 3
+lettera a, capoverso 5, 20 capoversi 2 e 3, 29 capoverso 2, 35 capoverso 2, 37
+capoverso 3, 38 capoversi 2 e 3, 40 capoverso 2 lettera b, 41, 60 e 82 capoverso 2
 della legge del 15 dicembre 20002 sugli agenti terapeutici (LATer);
 in esecuzione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
 al commercio,
@@ -777,11 +779,11 @@ allo stato della scienza e della tecnica.
 3 L’Istituto può precisare requisiti e dettagli tecnici riguardo all’esecuzione dei test e
 
 dei procedimenti relativi ai test.
-4 Nell’effettuare test sul sangue o sui suoi derivati labili per trasfusioni o per la fab-
+4 Nell’effettuare test sul sangue o sui suoi derivati labili per trasfusioni o per la
 
-bricazione di medicamenti devono essere rispettate le norme della Buona prassi di
-cui all’allegato 1 dell’ordinanza del 26 giugno 199622 concernente i laboratori di
-microbiologia e sierologia.
+fabbricazione di medicamenti devono essere rispettate le norme della buona prassi di
+cui all’allegato 1 dell’ordinanza del 29 aprile 201522 concernente i laboratori di
+microbiologia.23
 Art. 20
 
 Procedura in caso di esito positivo del test
@@ -806,9 +808,11 @@ gnata da un’offerta di consulenza e assistenza.
 
 21
 22
+23
 
 Abrogato dal n. I 2 dell’O del 18 ago. 2004, con effetto dal 1° set. 2004 (RU 2004 4037).
-RS 818.123.1
+RS 818.101.32
+Nuovo testo giusta l’art. 27 n. 2 dell’O del 29 apr. 2015 concernente i laboratori di microbiologia, in vigore dal 1° gen. 2016 (RU 2015 1497).
 
 11
 
@@ -822,7 +826,7 @@ Caratterizzazione
 1 Il sangue, i suoi derivati labili e i relativi campioni devono essere caratterizzati
 
 conformemente alle regole della Buona prassi di fabbricazione (GMP) e della Buona
-Prassi di cui all’allegato 1 dell’ordinanza del 26 giugno 199623 concernente i laboratori di microbiologia e sierologia.
+Prassi di cui all’allegato 1 dell’ordinanza del 26 giugno 199624 concernente i laboratori di microbiologia e sierologia.
 2 In caso di trasfusione autologa l’etichetta deve inoltre indicare il nome del dona-
 
 tore ed essere firmata da quest’ultimo immediatamente prima del prelievo.
@@ -875,7 +879,7 @@ Rossa Svizzera, a quest’ultimo.
 
 una volta scaduto il termine di conservazione.
 
-23
+24
 
 12
 
@@ -1041,7 +1045,7 @@ in situazioni di urgenza medica o per trasfusione autologa; oppure
 
 b.
 
-non destinati a essere impiegati sull’uomo.24
+non destinati a essere impiegati sull’uomo.25
 
 Art. 33
 
@@ -1090,7 +1094,7 @@ Procedura
 all’Istituto, corredata della necessaria documentazione.
 2 L’autorizzazione è valida un mese.
 
-24
+25
 
 Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004
 (RU 2004 4037).
@@ -1106,7 +1110,7 @@ Sostanze terapeutiche
 doganale al momento dell’importazione.
 4 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
 
-e la spedisce all’Istituto.25
+e la spedisce all’Istituto.26
 5 Le spedizioni di medicamenti senza l’autorizzazione per l’importazione singola di
 
 cui all’articolo 32 capoverso 1 sono respinte alla frontiera, con notifica all’Istituto.
@@ -1117,15 +1121,15 @@ veterinario
 
 1 La richiesta d’importazione singola di medicamenti immunologici per uso veteri-
 
-nario va indirizzata all’Ufficio federale della sicurezza alimentare e di veterinaria26
+nario va indirizzata all’Ufficio federale della sicurezza alimentare e di veterinaria27
 conformemente all’articolo 34 capoverso 1.
 2 Il richiedente deve fare in modo che l’autorizzazione sia presentata all’ufficio
-doganale al momento dell’importazione.27
+doganale al momento dell’importazione.28
 3 Al momento dell’imposizione doganale l’ufficio doganale oblitera l’autorizzazione
 
-e la spedisce all’Istituto di virologia e di immunologia28 dell’Ufficio federale della
-sicurezza alimentare e di veterinaria.29
-Art. 3630
+e la spedisce all’Istituto di virologia e di immunologia29 dell’Ufficio federale della
+sicurezza alimentare e di veterinaria.30
+Art. 3631
 
 Importazione di medicamenti pronti per l’uso non omologati
 
@@ -1150,15 +1154,15 @@ Svizzera, un operatore sanitario necessita di un’autorizzazione dell’Istitut
 singolo caso. L’autorizzazione è rilasciata per il trattamento di un determinato
 paziente.
 
-25
 26
-
 27
 
 28
 
 29
+
 30
+31
 
 16
 
@@ -1185,31 +1189,31 @@ O sull’autorizzazione dei medicamenti
 3 Un operatore sanitario che dispone di un’autorizzazione per il commercio al detta-
 
 glio rilasciata dal Cantone competente può importare senza autorizzazione piccole
-quantità di tali medicamenti per uso umano, sempre che:31
+quantità di tali medicamenti per uso umano, sempre che:32
 a.
 
 il medicamento sia destinato a un determinato paziente o a casi urgenti;
 
-b.32
+b.33
 
 il medicamento in questione sia omologato da un Paese con un sistema di
 omologazione riconosciuto equivalente dall’Istituto o un turista necessiti di
 un medicamento omologato nel proprio Paese di domicilio; e
 
-c.33 …
-d.34 in relazione al medicamento in questione:
+c.34 …
+d.35 in relazione al medicamento in questione:
 1. in Svizzera non sia omologato alcun medicamento utilizzabile in alternativa,
 2. in Svizzera sia omologato ma non disponibile in commercio un medicamento utilizzabile in alternativa, oppure
 3. non sia opportuno cambiare la medicazione.
 3bis Nelle farmacie ospedaliere, l’operatore sanitario che detiene la responsabilità
-farmaceutica può importare senza autorizzazione piccole quantità di tali medicamenti per uso umano per l’approvvigionamento della propria clientela se sono soddisfatte le condizioni di cui al capoverso 3 lettere b–d.35
+farmaceutica può importare senza autorizzazione piccole quantità di tali medicamenti per uso umano per l’approvvigionamento della propria clientela se sono soddisfatte le condizioni di cui al capoverso 3 lettere b–d.36
 4 L’operatore sanitario che importa il medicamento verifica le condizioni menziona-
 
 te e le iscrive in un registro.
 5 L’importazione di medicamenti secondo l’articolo 32 capoverso 1, di medicamenti
 
 che contengono organismi geneticamente modificati e di medicinali radiofarmaceutici necessita sempre di un’autorizzazione.
-6 L’importazione di medicamenti per animali da parte di operatori sanitari è disciplinata dall’articolo 7 dell’ordinanza del 18 agosto 200436 sui medicamenti per uso
+6 L’importazione di medicamenti per animali da parte di operatori sanitari è disciplinata dall’articolo 7 dell’ordinanza del 18 agosto 200437 sui medicamenti per uso
 veterinario.
 
 Art. 37
@@ -1218,12 +1222,12 @@ Transito
 
 Il transito di medicamenti pericolosi per la salute è vietato.
 
-31
 32
 33
 34
 35
 36
+37
 
 Nuovo testo giusta il n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010
 (RU 2010 4031).
@@ -1318,7 +1322,7 @@ d.
 
 prelevare campioni di medicamenti, materie prime, prodotti intermedi, materiali di imballaggio o utilizzati nella produzione;
 
-e.37 adottare le misure immediate necessarie.
+e.38 adottare le misure immediate necessarie.
 Art. 44
 
 Direttive relative al sistema d’ispezione svizzero
@@ -1361,7 +1365,7 @@ Collaborazione con le autorità doganali
 
 1 L’imposizione doganale all’atto dell’importazione, dell’esportazione e del transito
 
-è retta dalle disposizioni della legislazione doganale.38
+è retta dalle disposizioni della legislazione doganale.39
 2 Le autorità doganali possono fornire all’Istituto informazioni sull’importazione,
 
 sull’esportazione e sul transito di medicamenti.
@@ -1369,8 +1373,8 @@ sull’esportazione e sul transito di medicamenti.
 
 chiarimenti e di raccogliere campioni.
 
-37
 38
+39
 
 Introdotta dal n. I 2 dell’O del 18 ago. 2004, in vigore dal 1° set. 2004 (RU 2004 4037).
 Nuovo testo giusta il n. 40 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
@@ -1382,7 +1386,7 @@ Nuovo testo giusta il n. 40 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 
 Sostanze terapeutiche
 
-Sezione 3:39 Protezione dei dati e informazione del pubblico
+Sezione 3:40 Protezione dei dati e informazione del pubblico
 Art. 46a
 
 Trattamento di dati personali
@@ -1402,7 +1406,7 @@ b.
 i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 esaminare domande di autorizzazione, segnatamente quando si tratta di valutare se un responsabile tecnico è adatto a questo compito specifico.
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199240 sulla prote-
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199241 sulla prote-
 
 zione dei dati.
 Art. 46b
@@ -1437,7 +1441,7 @@ nanza ai più recenti sviluppi a livello internazionale o nel campo della tecnic
 2 Esso procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio,
 
 d’intesa con il Dipartimento federale dell’economia, della formazione e della
-ricerca41.
+ricerca42.
 Art. 48
 
 Disposizioni transitorie
@@ -1446,9 +1450,9 @@ Disposizioni transitorie
 
 fiche di autorizzazioni della Confederazione o di un Cantone che rimangono valide
 in base all’articolo 95 capoverso 5 LATer.
-39
 40
 41
+42
 
 20
 
@@ -1474,14 +1478,14 @@ pria attività finché l’Istituto non li riconosce formalmente.
 5 L’Istituto può concedere ai servizi di ispezione un termine massimo di cinque anni
 
 per soddisfare i requisiti previsti dagli articoli 38 e 39.
-Art. 48a42
+Art. 48a43
 
 Disposizione transitoria concernente gli espianti standardizzati
 
 Chi ha già iniziato un’attività con espianti standardizzati soggetta all’obbligo d’autorizzazione, deve presentare all’Istituto la domanda per il rilascio dell’autorizzazione
 entro il 31 dicembre 2007. Può proseguire l’esercizio della sua attività fino alla
 decisione dell’Istituto.
-Art. 48b43
+Art. 48b44
 
 Disposizione transitoria della modifica dell’8 settembre 2010
 
@@ -1497,8 +1501,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002
 
-42
 43
+44
 
 Introdotto dal n. 1 dell’all. 7 all’ O del 16 mar. 2007 sui trapianti, in vigore dal
 1° lug. 2007 (RU 2007 1961).
@@ -1510,7 +1514,7 @@ Introdotto dal n. I dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU
 
 Sostanze terapeutiche
 
-Allegato 144
+Allegato 145
 (art. 4 cpv. 2, 15 cpv. 1 lett. c)
 
 Norme internazionali della Buona prassi di fabbricazione
@@ -1518,13 +1522,12 @@ Norme internazionali della Buona prassi di fabbricazione
 GMP) sono applicabili le seguenti disposizioni:
 a.
 
-Direttiva 2003/94/CE della Commissione, dell’8 ottobre 2003, che stabilisce
-i principi e le linee direttrici delle buone prassi di fabbricazione relative ai
-medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione45;
+Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200346, che stabilisce i principi e le linee direttrici delle buone prassi di fabbricazione relative
+ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
 
 b.
 
-Direttiva 91/412/CEE della Commissione del 23 luglio 199146 che stabilisce
+Direttiva 91/412/CEE della Commissione del 23 luglio 199147 che stabilisce
 i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali
 veterinari;
 
@@ -1532,31 +1535,30 @@ c.
 
 Guida per la buona prassi di fabbricazione, medicinali per uso umano e
 medicamenti per uso veterinario della Commissione Europea (EudraLex,
-volume 4)47;
+volume 4)48;
 
 d.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197048 per il riconoscimento reciproco delle ispezioni
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197049 per il riconoscimento reciproco delle ispezioni
 concernenti la fabbricazione di prodotti farmaceutici.
 
 2. …
-3. Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del Consiglio del 26 marzo 199049 che stabilisce le condizioni di preparazione, di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
+3. Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del Consiglio del 26 marzo 199050 che stabilisce le condizioni di preparazione, di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
 
-44
 45
 46
 47
-
 48
 
 49
+
+50
 
 22
 
 Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell’O del DFI
 del 7 lug. 2006, in vigore dal 1° ago. 2006 (RU 2006 2945).
-GU L 262 del 14.10.2003, pag. 22. Il testo di questa direttiva può essere consultato
-all’indirizzo Internet http://ec.europa.eu/health/documents/eudralex/vol-4/index_en.htm
+GU L 262 del 14.10.2003, pag. 22.
 GU L 228 del 17.8.1991, pag. 70.
 Il testo di questa guida può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.o consultato all’indirizzo
 Internet: http://ec.europa.eu/atoz_en.htm
@@ -1568,7 +1570,7 @@ GU L 092 del 7.4.1990, pag. 42.
 O sull’autorizzazione dei medicamenti
 
 812.212.1
-Allegato 1a50
+Allegato 1a51
 (art. 6 cpv. 3)
 
 Norme della Buona prassi di fabbricazione di medicamenti
@@ -1577,7 +1579,7 @@ Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice,
 GMP) di medicamenti in piccole quantità sono applicabili le disposizioni dei
 capitoli 20.1. e 20.2. della Pharmacopoea Helvetica (Ph. Helv.).
 
-50
+51
 
 Introdotto dal n. II dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (RU 2010 4031).
 
@@ -1587,7 +1589,7 @@ Introdotto dal n. II dell’O dell’8 set. 2010, in vigore dal 1° ott. 2010 (R
 
 Sostanze terapeutiche
 
-Allegato 1b51
+Allegato 1b52
 (art. 6 cpv. 1)
 
 Analisi dei rischi per la fabbricazione di medicamenti di cui
@@ -1652,7 +1654,7 @@ a.
 
 b.
 
-51
+52
 
 24
 
@@ -1755,8 +1757,6 @@ Per classificare il rischio di un principio attivo sono valutati almeno i seguen
 criteri: cancerogenicità, mutagenicità, tossicità ambientale, rischio di allergie,
 margine terapeutico, unità di dosaggio, stabilità (luce, ossigeno, temperatura,
 variazione del ph), qualità farmaceutica (conformità alla farmacopea).
-Fattore
-
 4. Processo di fabbricazione
 a.
 
@@ -1793,8 +1793,6 @@ Travaso di medicamenti non sterili
 812.212.1
 
 Sostanze terapeutiche
-
-Fattore
 
 5. Rapporto quantitativo: medicamenti fabbricati per conto terzi –
 medicamenti fabbricati per la dispensazione alla propria clientela
@@ -1835,7 +1833,7 @@ Esclusivamente per la propria clientela
 
 O sull’autorizzazione dei medicamenti
 
-Allegato 252
+Allegato 253
 (art. 9 cpv. 2)
 
 Norme internazionali della Buona prassi di distribuzione
@@ -1844,25 +1842,25 @@ Quali principi della Buona prassi di distribuzione (Good Distribution Practice; 
 sono applicabili le seguenti disposizioni:
 a.
 
-linee guida della Commissione europea, del 5 novembre 201353, sulle buone
+linee guida della Commissione europea, del 5 novembre 201354, sulle buone
 pratiche di distribuzione dei medicinali per uso umano;
 
 b.
 
-disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, parte II54;
+disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, parte II55;
 
 c.
 
-disposizioni particolari per i mangimi medicati: direttiva 90/167/CEE55.
+disposizioni particolari per i mangimi medicati: direttiva 90/167/CEE56.
 
 2. Disposizione transitoria della modifica del 10 giugno 2015
 I medicamenti possono essere distribuiti secondo il diritto anteriore fino al
 1° gennaio 2016.
 
-52
 53
 54
 55
+56
 
 Nuovo testo giusta il n. II dell’O del DFI del 10 giu. 2015, in vigore dal
 1° lug. 2015 (RU 2015 1901).
@@ -1884,10 +1882,10 @@ Allegato 3
 
 Raccomandazioni per la valutazione dell’idoneità a donare
 il sangue
-Raccomandazione del Consiglio d’Europa del 12 ottobre 199556 (inclusi allegati) per
+Raccomandazione del Consiglio d’Europa del 12 ottobre 199557 (inclusi allegati) per
 la fabbricazione, l’impiego e la garanzia della qualità di componenti del sangue.
 
-56
+57
 
 28
 
