@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/53612/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/53614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. Februar 2015)
+vom 2. Juli 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -90,16 +90,9 @@ Angebote.
 
 Sie trifft alle Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
 
-§ 4
+§ 4*
 
-Koordinationsgruppe Aufnahmeprüfungen
-Die Koordinationsgruppe Aufnahmeprüfungen besteht aus fünf bis zehn Mitgliedern,
-die von der Dienststelle Berufs- und Weiterbildung eingesetzt werden.
-1
-
-2
-
-Sie ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahmeprüfungen in die Berufsmaturitätsangebote. Die Dienststelle Berufs- und Weiterbildung kann ihr weitere Aufgaben übertragen.
+…
 
 § 5
 
@@ -120,13 +113,13 @@ Notenkonferenz
 Die Notenkonferenz setzt sich aus den Fachlehrpersonen einer Klasse eines Berufsmaturitätsangebotes zusammen. Die Schulleitung bestimmt die Leitung der Notenkonferenz.
 1
 
-Nr. 444
-
-3
-
 2
 
 Sie legt am Ende jedes Semesters die Fachnoten fest und entscheidet über die Promotion. Die Leitung der Notenkonferenz hat den Stichentscheid.
+
+Nr. 444
+
+3
 
 § 7
 
@@ -192,16 +185,16 @@ ungenügend
 schwach
 sehr schwach
 
-4
-
-Nr. 444
-
 § 11
 
 Verhaltensbeurteilung
 Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit folgenden
 ganzen Noten beurteilt:
 1
+
+4
+
+Nr. 444
 
 Note
 
@@ -229,7 +222,7 @@ Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekun
 3
 
 Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem
-eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme gilt als Probezeit.
+eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme in ein schulisch organisiertes Angebot gilt als Probezeit. *
 4
 
 Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer
@@ -256,17 +249,16 @@ Mathematik voraus.
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen
 setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht voraus.
-
-Nr. 444
-
-5
-
 3
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
 4
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
+
+Nr. 444
+
+5
 
 § 13a *
 
@@ -308,22 +300,26 @@ die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesam
 c.
 nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
 2
-Freifächer zählen nicht für die Promotion. Im Übrigen legt die Schulleitung im Einvernehmen mit der Dienststelle Berufs- und Weiterbildung die Promotionsfächer fest.
+…*
 1
 
 3
 
-Wer ein schulisch organisiertes Angebot besucht und in einem Semester nach einer provisorischen Promotion die Bedingungen der definitiven Promotion nicht erfüllt, kann
-einmal ein Schuljahr wiederholen oder muss die Schule verlassen. Über den Umfang der
-Wiederholung entscheidet die Schulleitung.
+Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
+die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal das Schuljahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den
+Umfang der Wiederholung entscheidet die Schulleitung. *
+3bis
+
+Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
+Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die
+Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen. *
+4
+
+Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
 6
 
 Nr. 444
-
-4
-
-Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
 § 16
 
@@ -375,10 +371,6 @@ Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach e
 Jahr statt.
 1
 
-Nr. 444
-
-7
-
 § 20
 
 Unredlichkeiten
@@ -386,6 +378,10 @@ Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesond
 durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der
 Schulleitung als nicht bestanden erklärt werden.
 1
+
+Nr. 444
+
+7
 
 2
 
@@ -431,15 +427,7 @@ Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentsche
 12. September 20052 schriftlich und begründet Beschwerde geführt werden.
 3
 
-2
-
 Die Beschwerdefrist beträgt 20 Tage.
-
-SRL Nr. 430
-
-8
-
-Nr. 444
 
 § 23
 
@@ -448,6 +436,16 @@ Aufhebung eines Erlasses
 Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 3 wird
 aufgehoben.
 1
+
+2
+3
+
+SRL Nr. 430
+G 2006 143 (SRL Nr. 444)
+
+8
+
+Nr. 444
 
 § 24
 
@@ -465,7 +463,6 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 § 25
 1
 
-3
 4
 
 5
@@ -474,7 +471,6 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 Inkrafttreten
 Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
-G 2006 143 (SRL Nr. 444)
 Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über
 die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie
 wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs
@@ -489,23 +485,48 @@ Nr. 444
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§4
+§ 12 Abs. 3
 § 13a
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 3bis
 
 Beschlussdatum
 02.07.2013
+10.11.2015
+10.11.2015
 06.01.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
 Inkrafttreten
 01.08.2013
+01.01.2016
+01.01.2016
 01.02.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
 eingefügt
 
 Fundstelle G
 G 2013 296
+G 2015 315
+G 2015 315
 G 2015 22
+G 2015 315
+G 2015 315
+G 2015 315
 
 10
 
@@ -515,19 +536,44 @@ Nr. 444
 Beschlussdatum
 02.07.2013
 06.01.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
 Inkrafttreten
 01.08.2013
 01.02.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
 § 13a
+§4
+§ 12 Abs. 3
+§ 15 Abs. 2
+§ 15 Abs. 3
+§ 15 Abs. 3bis
 
 Änderung
 Erstfassung
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
 
 Fundstelle G
 G 2013 296
 G 2015 22
+G 2015 315
+G 2015 315
+G 2015 315
+G 2015 315
+G 2015 315
