@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.25"
 title: "Reglement über den Studiengang Sekundarstufe II der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2010-11-13"
-source: "https://www.lexfind.ch/tolv/181217/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/181225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32130"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement über den Studiengang Sekundarstufe II der
 Pädagogischen Hochschule Thurgau
-vom 27. Februar 2009 (Stand 13. November 2010)
+vom 27. Februar 2009 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -30,16 +30,15 @@ des Bachelor- bzw. des Grundstudiums.
 Zwischenabschluss einer Fachhochschule erforderlich.
 3 Das Fachstudium hat den fachspezifischen Erfordernissen hinsichtlich der Umsetzung an Maturitätsschulen zu genügen.
 4 Einzelheiten, insbesondere das Verfahren zur Anerkennung fachwissenschaftlicher
-Studienleistungen, sind in entsprechenden Richtlinien der Schulleitung zu regeln.
+Studienleistungen, sind in entsprechenden Richtlinien der Hochschulleitung zu regeln. *
 § 3
 Fachwissenschaftlicher Abschluss
-1 Vor der Diplomierung muss das Fachstudium abgeschlossen sein.
-2 Wird das Lehrdiplom in genau einem Fach erworben, muss das betreffende Fach
-im Fachstudium als Hauptfach bzw. Master abgeschlossen worden sein.
-3 Wird das Lehrdiplom in zwei oder mehr Fächern erworben, muss das Erstfach im
-Fachstudium als Hauptfach bzw. Major und die weiteren Fächer mindestens als
-Nebenfach bzw. Minor im Umfang von mindestens 60 ECTS-Credits abgeschlossen
-worden sein.
+1 Vor der Diplomierung muss das Fachstudium auf Masterstufe abgeschlossen sein. *
+2 Der Erwerb des Lehrdiploms in genau einem Fach setzt eine fachwissenschaftliche
+Ausbildung im betreffenden Fach im Umfang von mindestens 120 ECTS-Credits
+voraus. *
+3 Der Erwerb des Lehrdiploms in zwei oder mehr Fächern setzt eine fachwissen schaftliche Ausbildung im Erstfach im Umfang von mindestens 120 ECTS-Credits
+voraus, in den weiteren Fächern im Umfang von mindestens je 90 ECTS-Credits. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -50,8 +49,8 @@ worden sein.
 Reglement Studiengang Sekundarstufe ll
 
 Für das Lehrdiplom in Wirtschaft und Recht müssen die drei Bereiche Volkswirt schaftslehre, Betriebswirtschaftslehre und Recht studiert worden sein: einer dieser
-Studienbereiche im Rahmen eines Hauptfachs, einer im Rahmen eines Nebenfachs
-im Umfang von mindestens 60 ECTS-Credits und einer als Zusatzbereich mit mindestens 30 ECTS-Credits.
+Studienbereiche im Umfang von mindestens 120 ECTS-Credits, einer im Umfang
+von mindestens 60 ECTS-Credits und einer im Umfang von mindestens 30 ECTSCredits. *
 4
 
 § 4
@@ -62,8 +61,7 @@ wenn seit Abschluss des Fachstudiums lange Zeit verstrichen ist.
 Fach.
 § 5
 Lehrdiplomfächer
-1 Die Schulleitung legt das Fächerangebot fest, in welchem ein Lehrdiplom erlangt
-werden kann.
+1 Die Hochschulleitung legt das Fächerangebot fest, in welchem ein Lehrdiplom erlangt werden kann. *
 2 In der Regel wird ein Lehrdiplom für ein oder zwei Fächer erworben, in Ausnahmefällen für weitere Fächer.
 § 6
 Anmeldung
@@ -72,13 +70,7 @@ Anmeldung
 § 7
 Aufnahmebeschränkung
 1 Die Zahl der zu Studium oder Aufnahmeverfahren zugelassenen Personen mit
-Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Schulrat festgelegt.
-§ 8
-Wartefrist
-1 Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
-oder Praktika endgültig vom Weiterstudium ausgeschlossen wurde, kann frühestens
-nach einer zweijährigen Wartefrist zum Studium an der Pädagogischen Hochschule
-Thurgau zugelassen werden.
+Wohnsitz im Ausland ist beschränkt. Sie wird jährlich vom Hochschulrat festgelegt. *
 
 2
 
@@ -86,15 +78,18 @@ Reglement Studiengang Sekundarstufe ll
 
 414.25
 
-Erfolgte ein Ausschluss aufgrund des Nichtbestehens von Prüfungen oder Praktika,
+§ 8
+Wartefrist
+1 Wer an einer anderen Pädagogischen Hochschule oder anerkannten Lehrerbildungsinstitution infolge Nichteignung zum Beruf, einer strafrechtlichen Verurteilung, eines disziplinarrechtlichen Vergehens oder Nichtbestehens von Prüfungen
+oder Praktika endgültig vom Weiterstudium ausgeschlossen wurde, kann frühestens
+nach einer zweijährigen Wartefrist zum Studium an der Pädagogischen Hochschule
+Thurgau zugelassen werden.
+2 Erfolgte ein Ausschluss aufgrund des Nichtbestehens von Prüfungen oder Praktika,
 so ist eine Zulassung zum Studium vor Ablauf der Wartefrist möglich, wenn der Student oder die Studentin nachweist, dass die Anforderungen, die zum Nichtbestehen
 geführt haben, nicht Bestandteil des Studiengangs sind, für den die Zulassung beantragt wird.
-2
-
 § 9
 Abweichungen
-1 Die Schulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines
-Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen.
+1 Die Hochschulleitung kann aus wichtigen Gründen ausnahmsweise zugunsten eines Kandidaten oder einer Kandidatin von den Aufnahmebestimmungen abweichen. *
 § 10
 Gaststudierende, Hörerinnen und Hörer
 1 Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden.
@@ -111,17 +106,19 @@ Anrechnung bestehender Lehrdiplome
 Lehrbefähigung für Maturitätsschulen erwerben wollen, durchlaufen ein individuelles Anrechnungsverfahren, worin frühere erziehungswissenschaftlich-didaktische
 Studienleistungen an Universitäten bzw. an anderen Pädagogischen Hochschulen
 und Berufserfahrungen überprüft und gegebenenfalls angerechnet werden.
-2 Das Anrechnungsverfahren wird vom Leiter oder der Leiterin des Studiengangs Sekundarstufe II durchgeführt.
-3 Über die Gleichwertigkeit einer Studienleistung entscheidet der Prorektor oder die
-Prorektorin Lehre.
-4 Einzelheiten, insbesondere das Anrechnungsverfahren, sind in entsprechenden
-Richtlinien der Schulleitung zu regeln.
 
 3
 
 414.25
 
 Reglement Studiengang Sekundarstufe ll
+
+Das Anrechnungsverfahren wird vom Leiter oder der Leiterin des Studiengangs Sekundarstufe II durchgeführt.
+3 Über die Gleichwertigkeit einer Studienleistung entscheidet der Prorektor oder die
+Prorektorin Lehre.
+4 Einzelheiten, insbesondere das Anrechnungsverfahren, sind in entsprechenden
+Richtlinien der Hochschulleitung zu regeln. *
+2
 
 2. Eignungsabklärung
 § 13
@@ -159,15 +156,16 @@ Studentin schriftlich mit.
 betreffenden Teilbereichen Auflagen zur Verbesserung anordnen, wenn Aussicht auf
 genügende Entwicklung besteht. Allfällige Kosten gehen zu Lasten des Studenten
 oder der Studentin.
-§ 15
-Ausschluss
-1 Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefun den, ordnet die Schulleitung den Ausschluss vom Studiengang an.
 
 4
 
 Reglement Studiengang Sekundarstufe ll
 
 414.25
+
+§ 15
+Ausschluss
+1 Besteht keine Aussicht auf genügende Entwicklung in den betreffenden Teilbereichen oder hat trotz angeordneter Auflagen keine genügende Entwicklung stattgefun den, ordnet die Hochschulleitung den Ausschluss vom Studiengang an. *
 
 3. Leistungsnachweis
 § 16
@@ -176,8 +174,7 @@ Leistungsnachweise
 Ausbildungsmodul oder mehreren Modulen feststellt und belegt.
 2 Leistungsnachweise werden vom zuständigen Dozenten oder der zuständigen Dozentin durchgeführt.
 3 Der Prorektor oder die Prorektorin Lehre kann den Zusammenzug von Leistungsnachweisen mehrerer Lehrveranstaltungen für die Qualifikation anordnen. Die
-Schulleitung regelt die Verrechnung der Qualifikationen der Leistungsnachweise zu
-einer zusammenfassenden Qualifikation durch Richtlinien.
+Hochschulleitung regelt die Verrechnung der Qualifikationen der Leistungsnachweise zu einer zusammenfassenden Qualifikation durch Richtlinien. *
 4 Der Prorektor oder die Prorektorin Lehre kann bei nachgewiesener genügender
 Leistungsfähigkeit von Leistungsnachweisen befreien. Er oder sie setzt die Qualifikation aufgrund der nachgewiesenen Leistungsfähigkeit fest.
 5 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile
@@ -203,7 +200,14 @@ praktische Arbeit;
 Leistungsbeurteilung
 1 Der zuständige Dozent oder die zuständige Dozentin beurteilt die Leistung entweder anhand der Bewertungsskala des Europäischen Systems zur Anrechnung von
 Studienleistungen (ECTS) oder mit den Prädikaten „erfüllt“ und „nicht erfüllt“.
-2 Der Prorektor oder die Prorektorin Lehre bestimmt, wann die Skala und wann die
+
+5
+
+414.25
+
+Reglement Studiengang Sekundarstufe ll
+
+Der Prorektor oder die Prorektorin Lehre bestimmt, wann die Skala und wann die
 Beurteilung durch Prädikate zur Anwendung gelangt.
 3 Die Skala sieht folgende Noten vor:
 1.
@@ -214,13 +218,6 @@ B: sehr gut;
 C: gut;
 4.
 D: befriedigend;
-
-5
-
-414.25
-
-Reglement Studiengang Sekundarstufe ll
-
 5.
 E: ausreichend;
 6.
@@ -228,6 +225,8 @@ FX: nicht bestanden (Verbesserung erforderlich);
 7.
 F: nicht bestanden (erhebliche Verbesserung erforderlich).
 4 Bei Verwendung der Skala gilt ein Leistungsnachweis als erfüllt, wenn er mindestens mit der Note E beurteilt wurde.
+2
+
 § 19
 Nichterfüllen des Leistungsnachweises
 1 Ein nicht erfüllter zusammengefasster oder Einzelleistungsnachweis kann in der
@@ -239,7 +238,7 @@ wiederholt werden.
 gleichzeitig Auflagen oder andere Massnahmen anordnen.
 § 20
 Endgültiges Nichterfüllen
-1 Wird der Leistungsnachweis auch nach wiederholtem Modul nicht erfüllt oder erweisen sich die angeordneten Massnahmen als nicht wirksam, ordnet die Schulleitung den Ausschluss an.
+1 Wird der Leistungsnachweis auch nach wiederholtem Modul nicht erfüllt oder erweisen sich die angeordneten Massnahmen als nicht wirksam, ordnet die Hochschulleitung den Ausschluss an. *
 § 21
 Leistungsnachweise als Voraussetzung für das weitere Studium
 1 Der Prorektor oder die Prorektorin Lehre kann bestimmen, welche Leistungsnachweise erfüllt sein müssen, damit eine weiterführende Lehrveranstaltung besucht werden kann.
@@ -248,22 +247,20 @@ Anerkennung von Ausbildungsteilen
 1 Der Prorektor oder die Prorektorin Lehre entscheidet über die Anerkennung von
 Ausbildungsteilen, die an anderen Hochschulen erbracht wurden.
 
-4. Diplomierung
-§ 23
-Bestehen
-1 Der Studiengang ist bestanden, wenn die Leistungsnachweise sämtlicher vorgeschriebener Module und Praktika bestanden sind.
-
 6
 
 Reglement Studiengang Sekundarstufe ll
 
 414.25
 
+4. Diplomierung
+§ 23
+Bestehen
+1 Der Studiengang ist bestanden, wenn die Leistungsnachweise sämtlicher vorgeschriebener Module und Praktika bestanden sind.
 § 24
 Diplom
 1 Das Lehrdiplom enthält die Daten gemäss Artikel 12 des Reglementes über die Anerkennung der Lehrdiplome für Maturitätsschulen der EDK sowie:
-1.
-die Bezeichnung „Pädagogische Hochschule Thurgau in Zusam-menarbeit mit
+1. * die Bezeichnung „Pädagogische Hochschule Thurgau in Zusammenarbeit mit
 der Universität Konstanz“;
 2.
 bei Absolvieren des entsprechenden Moduls den Vermerk „Zusatzqualifikation in Berufspädagogik“;
@@ -294,22 +291,87 @@ Reglement Studiengang Sekundarstufe ll
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 2 Abs. 4
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 5 Abs. 1
+§ 7 Abs. 1
+§ 9 Abs. 1
+§ 12 Abs. 4
+§ 15 Abs. 1
+§ 16 Abs. 3
 § 17 Abs. 1, 7.
+§ 20 Abs. 1
+§ 24 Abs. 1, 1.
 
 8
 
 Beschluss
 27.02.2009
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
+07.09.2015
 22.10.2010
+07.09.2015
+07.09.2015
 
 Inkrafttreten
 06.06.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 13.11.2010
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
 
 Amtsblatt
 ABl. 23/2009
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
+40/2015
 45/2010
+40/2015
+40/2015
