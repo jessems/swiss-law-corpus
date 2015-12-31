@@ -3,528 +3,307 @@ jurisdiction: "NW"
 number: "613.111_Anhang"
 title: "Kaminfegertarif (Anhang: Tarifanhang)"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/65193/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/65198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12613"
 format: "pdf"
 ---
 
-613.111_Anhang TARIFANHANG
+Anhang 613.111
+
+Kaminfegertarif
+
+TARIFANHANG
 1.
 
 Zentralheizung
 (inkl. Kamin und Verbindungswegen bis zu 3m Länge)
-
 Leistung in kW
+
+30.1
+40.1
+50.1
+60.1
+70.1
+80.1
+90.1
+100.1
+150.1
+200.1
+250.1
+300.1
+350.1
+400.1
+450.1
+500.1
+600.1
+700.1
+800.1
+900.1
+
+bis
+30.0
+40.0
+50.0
+60.0
+70.0
+80.0
+90.0
+100.0
+150.0
+200.0
+250.0
+300.0
+350.0
+400.0
+450.0
+500.0
+600.0
+700.0
+800.0
+900.0
+- 1000.0
 
 Leistung in kcal/h
 Vorgabezeit
 ca.(kW=860 kcal/h)
 
-bis
-
-25 800
-
-bis
-
-30.0
-
-30.1
-
--
-
-40.0
-
-25 801
-
--
-
-34 400
-
-60
-
-40.1
-
--
-
-50.0
-
-34 401
-
--
-
-43 000
-
-65
-
-50.1
-
--
-
-60.0
-
-43 001
-
--
-
-51 600
-
-70
-
-60.1
-
--
-
-70.0
-
-51 601
-
--
-
-60 200
-
-75
-
-70.1
-
--
-
-80.0
-
-60 201
-
--
-
-68 800
-
-80
-
-80.1
-
--
-
-90.0
-
-68 801
-
--
-
-77 400
-
-85
-
-90.1
-
--
-
-100.0
-
-77 401
-
--
-
-86 000
-
-90
-
-50
-
--
-
-129 000
-
-110
-
-100.1
-
--
-
-150.0
-
-86 001
-
-150.1
-
--
-
-200.0
-
-129 001
-
--
-
-172 000
-
-125
-
-200.1
-
--
-
-250.0
-
-172 001
-
--
-
-215 000
-
-140
-
-250.1
-
--
-
-300.0
-
-215 001
-
--
-
-258 000
-
-155
-
-300.1
-
--
-
-350.0
-
-258 001
-
--
-
-301 000
-
-170
-
-350.1
-
--
-
-400.0
-
-301 001
-
--
-
-344 000
-
-180
-
-400.1
-
--
-
-450.0
-
-344 001
-
--
-
-387 000
-
-190
-
-450.1
-
--
-
-500.0
-
-387 001
-
--
-
-430 000
-
-200
-
-500.1
-
--
-
-600.0
-
-430 001
-
--
-
-516 000
-
-210
-
-600.1
-
--
-
-700.0
-
-516 001
-
--
-
-602 000
-
-220
-
-700.1
-
--
-
-800.0
-
-602 001
-
--
-
-688 000
-
-230
-
-800.1
-
--
-
-900.0
-
-688 001
-
--
-
-774 000
-
-240
-
-900.1
-
--
-
-1000.0
-
-774 001
-
--
-
-860 000
-
-250
-
-Anlagen mit einer Leistung von über 1000
-kW
-1.2
-
 in Minuten
 
-nach Aufwand
+bis 25 800
+25 801 - 34 400
+34 401 - 43 000
+43 001 - 51 600
+51 601 - 60 200
+60 201 - 68 800
+68 801 - 77 400
+77 401 - 86 000
+86 001 - 129 000
+129 001 - 172 000
+172 001 - 215 000
+215 001 - 258 000
+258 001 - 301 000
+301 001 - 344 000
+344 001 - 387 000
+387 001 - 430 000
+430 001 - 516 000
+516 001 - 602 000
+602 001 - 688 000
+688 001 - 774 000
+774 001 - 860 000
+
+50
+60
+65
+70
+75
+80
+85
+90
+110
+125
+140
+155
+170
+180
+190
+200
+210
+220
+230
+240
+250
+
+Anlagen mit einer Leistung von über 1000 kW
+1.2
 
 Zuschlag für Verbrennungshilfen und Einbauen
 bis 5
-
-in der Heizungsvorgabezeit inbegriffen
-
 ab 6
-
-1/10 Heizungsvorgabezeit
 
 1.3
 
+nach Aufwand
+
+in der Heizungsvorgabezeit inbegriffen
+1/10 Heizungsvorgabezeit
+
 Reinigung von Filteranlagen
+
+Stand: 1. Januar 2016
 
 nach Aufwand
 
+5
+
+613.111 Anhang
 2.
 
-Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei Züge
+Kaminfegertarif
+
+Kochherd-, Kachel- und Backofenzentralheizungen,
+inkl. drei Züge
+452
+552
 
 bis 20 kW (17200 kcal/h)
-
-45 2
-
-ab 20.1 kW (17201 kcal/h
-
-55 2
-
+ab 20.1 kW (17201 kcal/h)
 Zuschlag für jeden weiteren Zug
-
-4
-
 (2 Züge unter je 50 cm gelten als 1 Zug)
 Zuschlag für Bratöfen
-
-4
-
 3.
 
-Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und ähnliche Anlagen
-
-Grundansatz inkl. ein Zug
-
-12 2
-
-Zuschlag für jeden weiteren Zug
-
+4
 4
 
+Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und ähnliche
+Anlagen
+122
+
+Grundansatz inkl. ein Zug
+Zuschlag für jeden weiteren Zug
 (2 Züge unter je 50 cm gelten als 1 Zug)
 Zuschlag je Aufsatz
 4.
 
+4
 6
 
 Lochherde
-
 Grundansatz inkl. 3 Kochlöcher
-
-10
-
 Zuschlag für jedes weitere Kochloch
-
-4
-
-(als ein Kochloch gelten auch Bratöfen, aushebbare und
-eingebaute Schiffe und Kochplatten)
+(als ein Kochloch gelten auch Bratöfen,
+aushebbare und eingebaute Schiffe und Kochplatten)
 Zuschlag für Warmwasser- und Boilereinbauten
+
 5.
+
+7.
+
+6
 
 4
 
 Plattenherde
-
 bis 30 dm2 Herdoberfläche
-
-18 2
-
 Zuschlag für weitere 10 dm2 je
-
-4
-
 Zuschlag für Warmwasser und Boilereinbauten
-
-4
-
 Zuschlag für Bratöfen
-
-4
 
 6.
 
-Oelöfen
+10
+4
 
+182
+4
+4
+4
+
+Ölöfen
 bis 10.0 kW (8600 kcal/h), 1 Brenner
-
-20
-
 ab 10.1 (8601 kcal/h), 1 Brenner
-
-25
-
 Zuschlag für Ein- und Ausbau elektr. Zündung
-
-5
-
 Verbrennungsluftventilator
 
+20
+25
+5
 10
 
-7.
-
-Cheminées, Rauchkammern, Rauchküchen und ähnliche Anlagen
-
-8.
-
-Kamine und Verbindungswege
+Cheminées, Rauchkammern, Rauchküchen
+und ähnliche Anlagen
 
 nach Aufwand
 
-Bei Zentralheizungen (Ziffer 1) sind Kontrolle und Reinigung der Kamine und bis 3 m lange Verbindungswege in der
-entsprechenden Objekttaxe eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen
-speziellen Zentralheizungen (Ziffer 2) und Einzelfeuerstellen (Ziffer 3-7) werden Kontrolle und Reinigung des Kamins und
-von über 3 m langen Verbindungswegen separat berechnet.
+Kaminfegertarif
+
+8.
+
+Anhang 613.111
+
+Kamine und Verbindungswege
+Bei Zentralheizungen (Ziffer 1) sind Kontrolle und Reinigung der
+Kamine und bis 3 m lange Verbindungswege in der entsprechenden Objekttaxe eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziffer 2) und Einzelfeuerstellen (Ziffer 3-7) werden Kontrolle
+und Reinigung des Kamins und von über 3 m langen Verbindungswegen separat berechnet.
+
 8.1
 
 Kamine
-
 bis 9.00 m Länge
-
-12
-
 9.01-15.00 m Länge
-
-16
-
 15.01 und mehr m Länge
-
-20
 
 8.2
 
 Steigbare Kamine
-
 Kamine, die zur Reinigung innen bestiegen
 werden müssen
+
 8.3
 
-Ausbrennen
+12
+16
+20
 
 nach Aufwand
+
+Ausbrennen
 nach Aufwand
 
 8.4
 
 Verbindungswege
-
 3.00-5.00 m Länge
-
-6 2
-
+62
 5.01-8.00 m Länge
-
 10
-
 8.01 und mehr m Länge
-
 nach Aufwand
-
 (für die Berechnung gelten zwei Winkel als 1 m Länge)
+
 9.
 
 Gasfeuerungen
-
 Feuerungs- und Rauchabzugsanlagen
+
 10.
 
 nach Aufwand
 
 Gewerbliche Feuerungsanlagen
-
 Nicht der Raumheizung dienend, in gewerblichen,
 industriellen und ähnlichen Betrieben
+nach Aufwand
+
 11.
 
 Kontrollarbeiten
+
+nach Aufwand
 
 12.
 
 Grundtaxe
 
+172
+
+Stand: 1. Januar 2016
+
+7
+
+613.111 Anhang
 13.
 
+Kaminfegertarif
+
 Reinigung mit alkalischen Hilfsmitteln
-
-nach Aufwand
-
-nach Aufwand
-
-17 2
-
-Die Mehrkosten dürfen ca. 50 % der Kosten der mechanischen Reinigung ohne Grundtaxe betragen. In den Kosten sind
-der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
-Stundenansatz (ohne Mehrwertsteuer) 2
+Die Mehrkosten dürfen ca. 50 % der Kosten der mechanischen
+Reinigung ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand, das Material und die Entsorgungskosten eingeschlossen.
 
 14.
 
+Stundenansatz (ohne Mehrwertsteuer)3
 Zeitaufwand
 
 Meister/Geselle
@@ -533,27 +312,26 @@ Auszubildende
 
 1 Minute
 
-Fr. 1.278
+Fr. 1.320
 
-Fr. 0.55
+Fr. 0.667
 
 60 Minuten
 
-Fr. 76.70
+Fr. 79.200
 
-Fr. 33.00
+Fr. 40.000
 
-Zeitaufwand
-
-Meister/Geselle
-
-Auszubildende
-
-Endnoten
+____________________
 1
 
-Fassung gemäss Regierungsratsbeschluss vom 27. September 2005, A 2005, 1484; in Kraft seit 1. Oktober 2005
-
+Fassung gemäss Regierungsratsbeschluss vom 27. September 2005, A 2005, 1484; in
+Kraft seit 1. Oktober 2005
 2
+Fassung gemäss Regierungsratsbeschluss vom 16. September 2008, A 2008, 1897; in
+Kraft seit 1. Oktober 2008
+3
+Fassung gemäss Regierungsratsbeschluss vom 22. September 2015, A 2015, 1534; in
+Kraft seit 1. Januar 2016
 
-Fassung gemäss Regierungsratsbeschluss vom 16. September 2008, A 2008, 1897; in Kraft seit 1. Oktober 2008
+8
