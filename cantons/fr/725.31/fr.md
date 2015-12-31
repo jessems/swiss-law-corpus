@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/30144/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/30146/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Art. 4
 
 Enregistrement
 a) Banque de données
-Les chiens sont enregistrés dans la banque de données ANIS.
+Les chiens sont enregistrés dans la banque de données AMICUS.
 Art. 5
 
 b) Contenu de la banque de données
@@ -762,7 +762,7 @@ l’objet d’une transaction.
 2 La redevance proportionnelle est fixée provisoirement sur la base du
 nombre de transactions déclarées dans la demande de patente. La fixation
 définitive du montant de cette redevance peut être effectuée sur la base des
-données enregistrées dans la banque de données ANIS.
+données enregistrées dans la banque de données AMICUS.
 3 Dans leur règlement, les communes peuvent prévoir des redevances fixes
 ou proportionnelles inférieures à celles qui sont prévues à l’alinéa 1 du
 présent article.
