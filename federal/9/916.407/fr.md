@@ -4,8 +4,8 @@ sr: "916.407"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/743"
 title: "Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/743/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-743-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ les frais d’élimination des sous-produits animaux
 
 916.407
 
-du 10 novembre 2004 (Etat le 1er janvier 2014)
+du 10 novembre 2004 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 45a, al. 3, et 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,2
 arrête:
+
 Art. 1
 
 Contributions
@@ -52,11 +53,6 @@ a.
 lorsque la banque de données sur le trafic des animaux a reçu la notification
 de la naissance de l’animal;
 
-b.
-
-lorsque la banque de données sur le trafic des animaux a reçu la notification
-de l’abattage de l’animal et lorsqu’au moment de la notification de l’abattage:
-
 RO 2004 4925
 1
 RS 916.40
@@ -82,14 +78,15 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 1
 
 916.407
-1.
-2.
+b.
 
 Production agricole
 
-la notification de la naissance est enregistrée dans la banque de données
+lorsque la banque de données sur le trafic des animaux a reçu la notification
+de l’abattage de l’animal et lorsqu’au moment de la notification de l’abattage:
+1. la notification de la naissance est enregistrée dans la banque de données
 sur le trafic des animaux, et que
-le statut de l’historique de l’animal est «OK» ou «provisoirement OK»
+2. le statut de l’historique de l’animal est «OK» ou «provisoirement OK»
 conformément à l’art. 3, al. 1bis, de l’ordonnance du 26 octobre 2011
 sur la BDTA8.
 
@@ -121,20 +118,12 @@ Versement des contributions et compensation
 1 L’exploitant de la banque de données sur le trafic des animaux établit un décompte
 
 et verse les contributions. Il peut compenser au moyen de ces contributions les
-émoluments dus par les exploitations en vertu de l’ordonnance du 16 juin 2006
-concernant les émoluments liés au trafic des animaux11.
+émoluments dus par les exploitations en vertu de l’ordonnance du 28 octobre 2015
+concernant les émoluments liés au trafic des animaux11.12
 2 Au moment de leur virement, les contributions destinées aux abattoirs font l’objet
 
 d’une déduction égale aux taxes qu’ils doivent percevoir à l’abattage conformément
-à l’art. 38a de l’ordonnance du 27 juin 1995 sur les épizooties12.13
-Art. 4
-
-Voies de droit
-
-1 Quiconque conteste le décompte des contributions ou des taxes perçues à l’abat-
-
-tage peut, dans un délai de 30 jours, demander à l’Office fédéral de l’agriculture de
-rendre une décision.14
+à l’art. 38a de l’ordonnance du 27 juin 1995 sur les épizooties13.14
 
 8
 9
@@ -151,21 +140,29 @@ RS 916.441.22
 Nouvelle teneur selon le ch. III de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5475).
 RS 916.404.2
+Nouvelle teneur selon l’art. 7 al. 2 de l’O du 28 oct. 2015 relative aux émoluments liés au
+trafic des animaux, en vigueur depuis le 1er janv. 2016 (RO 2015 4577).
 RS 916.401
 Introduit par le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 947).
-Nouvelle teneur selon le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 947).
 
 Allocation de contributions pour payer les frais d’élimination
 des sous-produits animaux. O
 
+Art. 4
+
 916.407
 
+Voies de droit
+
+1 Quiconque conteste le décompte des contributions ou des taxes perçues à l’abat-
+
+tage peut, dans un délai de 30 jours, demander à l’Office fédéral de l’agriculture de
+rendre une décision.15
 2 La décision est sujette à recours conformément aux dispositions générales de la
 
-procédure fédérale.15
-3 …16
+procédure fédérale.16
+3 …17
 
 Art. 5
 
@@ -185,7 +182,10 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 15
 16
+17
 
+Nouvelle teneur selon le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 947).
 Nouvelle teneur selon le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure
 fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 Abrogé par le ch. II 103 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
