@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/1936/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/1937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Schulgeld
-Vom 16. Dezember 1985 (Stand 1. Januar 2014)
+Vom 16. Dezember 1985 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 52 Abs. 4 und § 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1),
@@ -63,16 +63,18 @@ für die betreffende Schulabteilung (Absatz 3) multipliziert.
 b)
 Die sich aus dem Produkt von litera a ergebenden Kosten für eine Schulabteilung werden mit der Anzahl Abteilungen der betreffenden Schulstufe multipliziert.
 c) * Die sich aus dem Produkt von litera b ergebenden Anlagekosten vermindern
-sich um 10 % für die Standortgunst und den im Basisjahr massgebenden Subventionssatz für Schulbauten der Gemeinden.
-d)
-Von den sich aus litera c ergebenden Nettoanlagekosten wird der Annuitätsanteil bei einem Zinssatz der Kantonalbank für Gemeindedarlehen im November
-des Basisjahres und einer Laufzeit von 40 Jahren errechnet.
+sich um 10 % für die Standortgunst.
+d) * Von den sich aus litera c ergebenden Nettoanlagekosten wird der Annuitätsanteil bei einem Zinssatz der Kantonalbank für Gemeindedarlehen im November
+des Basisjahres und einer Laufzeit von 35 Jahren errechnet.
 e)
 Der Annuitätsanteil geteilt durch die Anzahl Schüler der in Betracht fallenden
 Schulabteilungen ergibt den Anlagekostenanteil des Schulgeldes.
 2
-Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit für Schulbauten, die im Basisjahr in Betrieb genommen worden sind, beträgt Fr. 360'000.–.
-Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens um 30 % (Altersentwertung). *
+Der Wert der für die Schulgeldberechnung massgebenden Kosteneinheit für Schulbauten, die im Basisjahr in Betrieb genommen worden sind, beträgt Fr. 454'680.–.
+Erhöht oder senkt sich der Zürcher Baukostenindex (Stand per 1. April 2014: 126.3
+Punkte, Basis April 1998) um jeweils 10 %, verändert sich der Wert der Kosteneinheit entsprechend. Für Schulanlagen, die vor dem Basisjahr in Betrieb genommen
+worden sind, vermindert sich der Wert für jedes Jahr um 1.5 %, höchstens um 30 %
+(Altersentwertung). *
 3
 Die Schulabteilungen weisen folgende Kosteneinheiten auf: *
 a)
@@ -82,32 +84,30 @@ b)
 Oberstufe der Volksschule
 4.3 Kosteneinheiten
 3bis
-Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist anteilmässig zu kürzen, wenn einzelne Schulräume nicht vorhanden oder kleiner sind oder die Voraussetzungen für die Subventionierung gemäss der Verordnung über Errichtung, Benützung und Subventionierung der Schulbauten (Schulbauverordnung) vom 25. Oktober 1995 1) nicht erfüllen. *
+Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist angemessen zu kürzen,
+wenn einzelne Schulräume nicht vorhanden oder nicht bedürfnisgerecht sind. *
 4
 Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
-
+5
+Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss
+Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein,
+als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der In vestitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung)
+vom 19. September 2012 1). Entsprechende Einnahmen sind in Abzug zu bringen,
+und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. *
 1)
 
 2
 
-AGS 1995 S. 197; aufgehoben (AGS 2005 S. 668)
+SAR 617.113
 
 403.151
-5
-
-Die unter den Investitionsbegriff fallenden Ausgaben für Schulanlagen in den letzten 20 Jahren werden zusätzlich als Anlagekosten mit einem Annuitätsanteil gemäss
-Absatz 1 lit. d berücksichtigt. Die Anlagekosten dürfen gesamthaft nicht höher sein,
-als wenn die Schulanlage im Basisjahr in Betrieb genommen worden wäre. Der Investitionsbegriff bestimmt sich gemäss den §§ 5 und 17 der Verordnung über den
-Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung)
-vom 19. September 2012 2). Entsprechende Einnahmen sind in Abzug zu bringen,
-und zwar im Jahr der Entstehung der zur Hauptsache angefallenen Ausgaben. *
 § 5
 1
-Der Betriebskostenanteil berechnet sich aus dem um 10 % für die Standortgunst
-verminderten Nettoaufwand, geteilt durch die Anzahl Schüler aller oder der betreffenden Schulstufen. *
+Der Betriebskostenanteil berechnet sich aus dem Nettoaufwand, geteilt durch die
+Anzahl Schülerinnen und Schüler aller oder der betreffenden Schulstufen. *
 2
 Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die
-Schulverwaltung, abzüglich der Staatsbeiträge, der Rückerstattungen und der Elternund anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. *
+Schulverwaltung, abzüglich der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder, Benützungsgebühren und Abschreibungen. *
 § 5a *
 1
 Der Gemeindeanteil an den Kosten des Personalaufwands für Lehrpersonen und
@@ -124,14 +124,6 @@ Können sich die Beteiligten über die Tragung des Schulgelds, über dessen Höh
 oder in Bezug auf den Anteil der Kosten für den Personalaufwand über die Berechnungsweise und den Stichtag nicht einigen, entscheidet hierüber in erster Instanz das
 Departement Bildung, Kultur und Sport. Dieser Entscheid ist an den Regierungsrat
 weiterziehbar. *
-
-2)
-
-SAR 617.113
-
-3
-
-403.151
 § 7
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1986 in Kraft.
@@ -144,7 +136,7 @@ HUBER
 Staatsschreiber
 SIEBER
 
-4
+3
 
 403.151
 
@@ -167,6 +159,14 @@ Beschluss
 19.09.2012
 19.09.2012
 05.12.2012
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+18.03.2015
+
+4
 
 Inkrafttreten
 01.01.1989
@@ -186,6 +186,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 1 Abs. 3
@@ -205,6 +211,12 @@ Element
 § 4 Abs. 5
 § 5 Abs. 2
 § 5 Abs. 2
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. d)
+§ 4 Abs. 2
+§ 4 Abs. 3bis
+§ 5 Abs. 1
+§ 5 Abs. 2
 
 Änderung
 aufgehoben
@@ -218,6 +230,12 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -243,8 +261,12 @@ AGS 2013/7-3
 AGS 2013/7-3
 AGS 2013/7-3
 AGS 2013/1-17
-
-5
+AGS 2015/5-1
+AGS 2015/5-1
+AGS 2015/5-1
+AGS 2015/5-1
+AGS 2015/5-1
+AGS 2015/5-1
 
 403.151
 
@@ -256,19 +278,23 @@ Element
 § 3 Abs. 1
 § 3 Abs. 1
 § 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. d)
+§ 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3bis
 § 4 Abs. 3bis
 § 4 Abs. 5
 § 4 Abs. 5
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 5 Abs. 2
 § 5 Abs. 2
 § 5a
 §6
 § 6 Abs. 2
-
-6
 
 Beschluss
 16.11.2005
@@ -277,14 +303,20 @@ Beschluss
 08.04.1998
 19.09.2012
 08.04.1998
+18.03.2015
+18.03.2015
+08.04.1998
+18.03.2015
 08.04.1998
 08.04.1998
-08.04.1998
+18.03.2015
 26.02.1990
 19.09.2012
 08.04.1998
+18.03.2015
 19.09.2012
 05.12.2012
+18.03.2015
 16.11.2005
 19.12.1988
 21.05.2008
@@ -296,14 +328,20 @@ Inkrafttreten
 30.06.1998
 01.01.2014
 30.06.1998
+01.01.2016
+01.01.2016
+30.06.1998
+01.01.2016
 30.06.1998
 30.06.1998
-30.06.1998
+01.01.2016
 01.01.1990
 01.01.2014
 30.06.1998
+01.01.2016
 01.01.2014
 01.08.2013
+01.01.2016
 01.01.2006
 01.01.1989
 01.01.2009
@@ -317,8 +355,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -334,14 +378,22 @@ AGS 2013/7-3
 AGS 1998 S. 155
 AGS 2013/7-3
 AGS 1998 S.155
+AGS 2015/5-1
+AGS 2015/5-1
 AGS 1998 S.155
+AGS 2015/5-1
 AGS 1998 S.155
 AGS 1998 S. 155
+AGS 2015/5-1
 AGS Bd. 13 S. 233
 AGS 2013/7-3
 AGS 1998 S. 155
+AGS 2015/5-1
 AGS 2013/7-3
 AGS 2013/1-17
+AGS 2015/5-1
 AGS 2005 S. 697
 AGS Bd. 12 S. 731
 AGS 2008 S. 463
+
+5
