@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.110"
 title: "Dekret über die Schuldienste"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.110/versions/1728/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.110/versions/2145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/79"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Schuldienste \*
 
-Vom 29.04.1986 (Stand 01.07.2009)
+Vom 29.04.1986 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -27,9 +27,11 @@ beschliesst:
 
 ###### § 1 \* Kern- und Zusatzleistungen
 
-<sup>1</sup> Die in diesem Dekret genannten Kernleistungen werden im Leistungsauftrag näher definiert. Sie werden unentgeltlich erbracht.
+<sup>1</sup> Die in diesem Dekret genannten Kernleistungen werden im Leistungsauftrag näher definiert. Ein Grundangebot an Kernleistungen wird unentgeltlich erbracht. \*
 
-<sup>2</sup> Zusatzleistungen haben einen inhaltlichen, strukturellen oder thematischen Zusammenhang mit den Kernleistungen der Beratungsdienste. Sie sind kostenpflichtig.
+<sup>2</sup> Zusatzleistungen haben einen inhaltlichen, strukturellen oder thematischen Zusammenhang mit den Kernleistungen der Beratungsdienste. Sie sind zu Vollkosten deckenden Preisen anzubieten, soweit sie nicht gegenüber dem Kanton erbracht werden. \*
+
+<sup>3</sup> In sozialen Härtefällen kann das Departement auf Gesuch hin von der Kostenpflicht ganz oder teilweise befreien. \*
 
 ###### § 2 \* Freiwilligkeit
 
@@ -108,6 +110,8 @@ beschliesst:
 - b) präventive Informations- und Aufklärungsarbeit sowie Information von Institutionen und Behörden als Ansprechpartner in Fragen zu Bildung, Beruf und Arbeit;
 - c) interinstitutionelle Zusammenarbeit, insbesondere im Erwerbslosenbereich.
 
+<sup>1<sup>bis</sup></sup> Das unentgeltliche Grundangebot bei Einzelberatungen beschränkt sich auf Jugendliche und Erwachsene bis zum vollendeten 25. Altersjahr sowie auf Personen ohne abgeschlossene Erstausbildung. \*
+
 <sup>2</sup> Die Kernleistungen in der schul- und jugendpsychologischen Beratung an der Sekundarstufe II sind bezogen auf Fragen zu Lern- und Leistungsbesonderheiten sowie auf psychische oder psychosoziale Schwierigkeiten, die sich im Umfeld einer Ausbildung oder Arbeitsstelle manifestieren oder sich darauf auswirken. Sie umfassen:
 
 - a) Einzelfall- und gruppenorientierte Beratung sowie klientenbezogene Beurteilungen, Behandlungen und Begleitungen;
@@ -115,8 +119,10 @@ beschliesst:
 
 <sup>3</sup> Die Kernleistungen in der Beratung von Lehrpersonen und Mitgliedern von Schulleitungen sind bezogen auf die Bewältigung von Schwierigkeiten, die im Berufsfeld der genannten Zielgruppen auftreten oder sich darauf auswirken. Sie umfassen:
 
-- a) Einzelfall- und gruppenorientierte Beratung sowie Behandlung und Begleitung umfassen;
+- a) \* Einzelfallorientierte Beratung;
 - b) Beratung in Konflikt- und Krisensituationen und präventive Aufklärungsarbeit.
+
+<sup>4</sup> Das unentgeltliche Grundangebot in der Beratung ist auf drei Beratungssitzungen à maximal 90 Minuten pro Leistungsbezügerin beziehungsweise Leistungsbezüger pro drei Jahre begrenzt. \*
 
 ###### § 9 \* Angestrebte Wirkungen
 
@@ -271,6 +277,12 @@ Bd. 12 S. 581
 | 22.02.2005 | 01.01.2006 | § 9a | eingefügt | 2005 S. 583 |
 | 08.01.2008 | 01.07.2009 | § 3 Abs. 3 | eingefügt | 2009 S. 103 |
 | 08.01.2008 | 01.07.2009 | § 10 Abs. 2 | eingefügt | 2009 S. 103 |
+| 25.11.2014 | 01.01.2016 | § 1 Abs. 1 | geändert | 2014/6-21 |
+| 25.11.2014 | 01.01.2016 | § 1 Abs. 2 | geändert | 2014/6-21 |
+| 25.11.2014 | 01.01.2016 | § 1 Abs. 3 | eingefügt | 2014/6-21 |
+| 25.11.2014 | 01.01.2016 | § 8 Abs. 1<sup>bis</sup> | eingefügt | 2014/6-21 |
+| 25.11.2014 | 01.01.2016 | § 8 Abs. 3, lit. a) | geändert | 2014/6-21 |
+| 25.11.2014 | 01.01.2016 | § 8 Abs. 4 | eingefügt | 2014/6-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -280,6 +292,9 @@ Bd. 12 S. 581
 | Erlasstitel | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 579 |
 | Titel 1. | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 579 |
 | § 1 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 580 |
+| § 1 Abs. 1 | 25.11.2014 | 01.01.2016 | geändert | 2014/6-21 |
+| § 1 Abs. 2 | 25.11.2014 | 01.01.2016 | geändert | 2014/6-21 |
+| § 1 Abs. 3 | 25.11.2014 | 01.01.2016 | eingefügt | 2014/6-21 |
 | § 2 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 580 |
 | § 3 Abs. 3 | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 103 |
 | § 3a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 580 |
@@ -291,6 +306,9 @@ Bd. 12 S. 581
 | Titel 1.3. | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 582 |
 | § 7 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 582 |
 | § 8 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 582 |
+| § 8 Abs. 1<sup>bis</sup> | 25.11.2014 | 01.01.2016 | eingefügt | 2014/6-21 |
+| § 8 Abs. 3, lit. a) | 25.11.2014 | 01.01.2016 | geändert | 2014/6-21 |
+| § 8 Abs. 4 | 25.11.2014 | 01.01.2016 | eingefügt | 2014/6-21 |
 | § 9 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 583 |
 | § 9a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 583 |
 | § 10 Abs. 2 | 08.01.2008 | 01.07.2009 | eingefügt | 2009 S. 103 |
