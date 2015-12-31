@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Legge federale del 6 ottobre 2006 concernente il fondo infrastrutturale per il traffico d'agglomerato, la rete delle strade nazionali, nonché le strade principali nelle regioni di montagna e nelle regioni periferiche (Legge sul fondo infrastrutturale, LFIT)"
 short: "LFIT"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20130101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,13 +19,14 @@ d’agglomerato, la rete delle strade nazionali,
 nonché le strade principali nelle regioni di montagna
 e nelle regioni periferiche
 (Legge sul fondo infrastrutturale, LFIT)
-del 6 ottobre 2006 (Stato 1° gennaio 2013)
+del 6 ottobre 2006 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 86 capoverso 3 e 173 capoverso 2 della Costituzione federale
 (Cost.)1;
 visto il messaggio del Consiglio federale del 2 dicembre 20052,
 decreta:
+
 Art. 1
 
 Fondo
@@ -77,7 +78,7 @@ FF 2006 701
 
 725.13
 
-Lavori pubblici
+Strade e altre vie di trasporto e comunicazione
 
 b.3 mediante il trasferimento di 850 milioni di franchi dagli accantonamenti per
 il finanziamento speciale del traffico stradale, quale versamento unico nel
@@ -141,7 +142,7 @@ RS 641.71
 Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° lug. 2011
 (RU 2011 1753; FF 2010 2973 2985).
 
-Legge sul fondo infrastrutturale
+L sul fondo infrastrutturale
 
 725.13
 
@@ -210,7 +211,7 @@ RS 725.116.2
 
 725.13
 
-Lavori pubblici
+Strade e altre vie di trasporto e comunicazione
 
 6 Gli investimenti per le infrastrutture ferroviarie destinate al traffico d’agglomerato
 
@@ -243,52 +244,60 @@ Procedura di prelievo
 
 L’Assemblea federale stanzia ogni anno con il preventivo, mediante decreto federale
 separato, i crediti di preventivo relativi al finanziamento dei compiti secondo l’articolo 1 capoverso 2.
-Art. 11
+Art. 1110
 
 Contabilità del fondo
 
-1 La contabilità del fondo si compone del conto economico e del bilancio.
-2 Il conto economico contempla:
+1 La contabilità del fondo si compone del conto economico, del bilancio e del conto
 
-9
-
-4
+degli investimenti.
+2 Il conto economico contempla almeno:
 
 a.
 
-come ricavi;
-1. i versamenti di cui all’articolo 2,
-2. l’attivazione delle strade nazionali in costruzione di cui all’articolo 1
-capoverso 2 lettere a e b,
-3. l’attivazione dei mutui per progetti ferroviari concernenti il traffico
-negli agglomerati;
+come ricavi, i versamenti di cui all’articolo 2;
 
 b.
 
 come spese:
-1. i prelievi per il finanziamento dei compiti di cui all’articolo 1 capoverso 2,
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-
-Legge sul fondo infrastrutturale
-
-2.
-
-725.13
-
-la rettificazione di valore delle strade nazionali in costruzione e dei
-mutui per progetti ferroviari concernenti il traffico negli agglomerati.10
+1. il finanziamento dei compiti secondo l’articolo 1 capoverso 2, sempre
+che non rientrino nelle uscite non attivabili di cui al capoverso 4,
+2. la rettificazione di valore delle strade nazionali in costruzione e dei
+mutui per progetti ferroviari concernenti il traffico negli agglomerati.
 
 3 Il bilancio contempla:
 
 a.
+9
+10
 
-tra gli attivi: la sostanza circolante e la sostanza fissa;
+4
+
+tra gli attivi, la sostanza circolante e la sostanza fissa;
+Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Nuovo testo giusta il n. 3 dell’all. alla LF del 19 giu. 2015 (Ottimizzazione del Nuovo
+modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+
+L sul fondo infrastrutturale
 
 b.
 
-tra i passivi: il capitale di terzi e il capitale proprio.11
+725.13
+
+tra i passivi, il capitale di terzi e il capitale proprio.
+
+4 Il conto degli investimenti contempla almeno:
+
+a.
+
+le strade nazionali in costruzione di cui all’articolo 1 capoverso 2 lettere a
+e b;
+
+b.
+
+la concessione di mutui per progetti ferroviari concernenti il traffico negli
+agglomerati.
 
 Art. 12
 
@@ -321,7 +330,7 @@ montagna e nelle regioni periferiche. È applicabile l’articolo 8.
 2 Se dal 2008 la TTPCP non viene aumentata o viene aumentata solo parzialmente, i
 mezzi mancanti sono versati dal fondo infrastrutturale. Il Consiglio federale può
 aumentare di conseguenza il credito complessivo di cui all’articolo 3.
-3 A partire dall’entrata in vigore della legge federale del 6 ottobre 200612 che emana
+3 A partire dall’entrata in vigore della legge federale del 6 ottobre 200611 che emana
 
 e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e
 della ripartizione dei compiti tra Confederazione e Cantoni (NPC), nel calcolo dei
@@ -331,14 +340,9 @@ fattori.
 4 Il mantenimento del sostrato qualitativo dell’infrastruttura ferroviaria nelle regioni
 
 di montagna e nelle regioni periferiche è garantito con gli strumenti di finanziamento previsti dalla legislazione sulle ferrovie.
-10
-11
-12
 
-Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
+11
+
 Entra in vigore il 1° gen. 2008 (RU 2007 5779).
 
 5
@@ -346,7 +350,7 @@ Entra in vigore il 1° gen. 2008 (RU 2007 5779).
 725.13
 Art. 15
 
-Lavori pubblici
+Strade e altre vie di trasporto e comunicazione
 
 Finanziamento degli investimenti già effettuati
 
@@ -361,9 +365,9 @@ Art. 17
 
 Coordinamento con l’entrata in vigore della NPC
 
-Se la NPC13 non entra in vigore al più tardi contemporaneamente alla presente
+Se la NPC12 non entra in vigore al più tardi contemporaneamente alla presente
 legge, con l’entrata in vigore di quest’ultima sono messe in vigore conformemente
-all’allegato le nuove disposizioni della legge federale del 22 marzo 198514 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
+all’allegato le nuove disposizioni della legge federale del 22 marzo 198513 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata.
 Art. 18
 
 Referendum ed entrata in vigore
@@ -371,28 +375,28 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 200815
+Data dell'entrata in vigore: 1° gennaio 200814
 
+12
 13
 14
-15
 
 6
 
 RS 2007 5779
 RS 725.116.2
-DCF del 7 nov. 2007
+DCF del 7 nov. 2007.
 
-Legge sul fondo infrastrutturale
+L sul fondo infrastrutturale
 
 725.13
 Allegato
 (art. 17)
 
 Modifica del diritto vigente
-...16
+...15
 
-16
+15
 
 La mod. può essere consultata alla RU 2007 6017.
 
@@ -402,4 +406,4 @@ La mod. può essere consultata alla RU 2007 6017.
 
 8
 
-Lavori pubblici
+Strade e altre vie di trasporto e comunicazione

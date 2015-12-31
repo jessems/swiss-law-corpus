@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Bundesgesetz vom 6. Oktober 2006 über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen (Infrastrukturfondsgesetz, IFG)"
 short: "IFG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20130101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Bundesgesetz
 Agglomerationsverkehr, das Nationalstrassennetz
 sowie Hauptstrassen in Berggebieten und Randregionen
 (Infrastrukturfondsgesetz, IFG)
-vom 6. Oktober 2006 (Stand am 1. Januar 2013)
+vom 6. Oktober 2006 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 86 Absatz 3 und 173 Absatz 2 der Bundesverfassung (BV)1,
 nach Einsicht in die Botschaft des Bundesrates vom 2. Dezember 20052,
 beschliesst:
+
 Art. 1
 
 Fonds
@@ -76,7 +77,7 @@ Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft seit 1. Juli 2011
 
 725.13
 
-Öffentliche Werke
+Verkehrswege
 
 c.4 jährlich mit dem Voranschlag aus einem von der Bundesversammlung
 zugewiesenen Teil der Reinerträge nach Artikel 86 Absatz 3 der BV;
@@ -219,9 +220,10 @@ SR 725.116.2
 3
 
 725.13
-Art. 8
 
-Öffentliche Werke
+Verkehrswege
+
+Art. 8
 
 Hauptstrassen in Berggebieten und Randregionen
 
@@ -244,36 +246,30 @@ Entnahmeverfahren
 Die Bundesversammlung bewilligt jährlich mit dem Voranschlag in einem separaten
 Bundesbeschluss die Voranschlagskredite für die Finanzierung der Aufgaben nach
 Artikel 1 Absatz 2.
-Art. 11
+Art. 1110
 
 Fondsrechnung
 
-1 Der Fonds besteht aus einer Erfolgsrechnung und einer Bilanz.
-2 Die Erfolgsrechnung weist aus:
+1 Die
+
+Fondsrechnung besteht aus einer Erfolgsrechnung, einer Bilanz und einer
+Investitionsrechnung.
+
+2 Die Erfolgsrechnung weist mindestens aus:
 
 a.
 
-als Ertrag:
-1. die Einlagen nach Artikel 2,
-2. die Aktivierung der Nationalstrassen im Bau nach Artikel 1 Absatz 2
-Buchstaben a und b,
-3. die Aktivierung der Darlehen für Schienenprojekte des Agglomerationsverkehrs;
+als Ertrag die Einlagen nach Artikel 2;
 
 b.
 
 als Aufwand:
-1. die Entnahmen für die Finanzierung der Aufgaben nach Artikel 1
-Absatz 2,
+1. die Finanzierung der Aufgaben nach Artikel 1 Absatz 2, soweit sie
+nicht als aktivierbare Ausgaben unter Absatz 4 fallen,
 2. die Wertberichtigung der Nationalstrassen im Bau und der Darlehen für
-Schienenprojekte des Agglomerationsverkehrs.10
+Schienenprojekte des Agglomerationsverkehrs.
 
 3 Die Bilanz weist aus:
-
-9
-10
-11
-
-4
 
 a.
 
@@ -281,14 +277,26 @@ unter den Aktiven: das Umlauf- und das Anlagevermögen;
 
 b.
 
-unter den Passiven: das Fremd- und das Eigenkapital.11
+unter den Passiven: das Fremd- und das Eigenkapital.
+
+4 Die Investitionsrechnung weist mindestens aus:
+
+9
+10
+
+4
+
+a.
+
+die Nationalstrassen im Bau nach Artikel 1 Absatz 2 Buchstaben a und b;
+
+b.
+
+die Gewährung der Darlehen für Schienenprojekte des Agglomerationsverkehrs.
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5003; BBl 2009 7207).
-Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5003; BBl 2009 7207).
-Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5003; BBl 2009 7207).
+Fassung gemss Anhang Ziff. 3 des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
 
 Infrastrukturfondsgesetz
 
@@ -325,7 +333,7 @@ die Vorgaben von Artikel 8.
 
 Mittel aus dem Infrastrukturfonds finanziert. Der Bundesrat kann den Gesamtkredit
 nach Artikel 3 entsprechend erhöhen.
-3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 200612 über die Schaffung
+3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 200611 über die Schaffung
 und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der
 Aufgabenteilung zwischen Bund und Kantonen (NFA) gewichtet der Bundesrat bei
 der Bemessung der Globalbeiträge für Hauptstrassen den Faktor Höhenlage und
@@ -345,7 +353,7 @@ Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-12
+11
 
 Dieses BG tritt am 1. Jan. 2008 in Kraft (AS 2007 5779).
 
@@ -354,12 +362,12 @@ Dieses BG tritt am 1. Jan. 2008 in Kraft (AS 2007 5779).
 725.13
 Art. 17
 
-Öffentliche Werke
+Verkehrswege
 
 Koordination des Inkrafttretens
 
-Tritt die NFA13 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März
-198514 über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang
+Tritt die NFA12 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März
+198513 über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang
 in Kraft gesetzt.
 Art. 18
 
@@ -368,11 +376,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200815
+Datum des Inkrafttretens: 1. Januar 200814
 
+12
 13
 14
-15
 
 6
 
@@ -387,9 +395,9 @@ Anhang
 (Art. 17)
 
 Änderung bisherigen Rechts
-…16
+…15
 
-16
+15
 
 Die Änderung kann unter AS 2007 6017 konsultiert werden.
 
@@ -399,4 +407,4 @@ Die Änderung kann unter AS 2007 6017 konsultiert werden.
 
 8
 
-Öffentliche Werke
+Verkehrswege
