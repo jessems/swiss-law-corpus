@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "548.11"
 title: "Verordnung zum Gesetz über die Erhebung einer Gasttaxe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/16912/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/16913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3895"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die Erhebung einer Gasttaxe
 (Gasttaxenverordnung)
-Vom 17. Dezember 2013 (Stand 1. Januar 2014)
+Vom 17. Dezember 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
@@ -88,6 +88,11 @@ die Rehabilitation in Kurbetrieben, für Patientinnen und Patienten mit ärztlic
 Mischbetriebe müssen die Zuordnung der Gäste zu nicht erhebungspflichtigen Betriebsteilen im Einzelfall belegen können.
 3
 Im Zweifelsfall kann von der zuständigen Direktion eine entsprechende Feststellungsverfügung verlangt werden.
+§ 5 bis *
+Befreiung von der Gasttaxe
+1
+Angehörige der Armee, des Zivilschutzes und der Feuerwehr sind bei der
+dienstlichen Einquartierung von der Bezahlung der Gasttaxe befreit
 § 6
 Schadenersatz
 1
@@ -98,10 +103,6 @@ Beherbergungsbetrieb dieser Pflicht nicht nach, so wird er schadenersatzpflichti
 Kontrolle
 1
 Die zuständige Direktion kann Kontrollen direkt bei den Beherbergungsbetrieben vornehmen oder solche in Auftrag geben.
-§ 8
-Daten- und Aktenaufbewahrungspflicht
-1
-Die Beherbergungsbetriebe haben alle im Zusammenhang mit der Gasttaxengesetzgebung zu führenden Daten und Akten mindestens 10 Jahre aufzubewahren.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -111,6 +112,10 @@ GS 38.0344
 
 548.11
 
+§ 8
+Daten- und Aktenaufbewahrungspflicht
+1
+Die Beherbergungsbetriebe haben alle im Zusammenhang mit der Gasttaxengesetzgebung zu führenden Daten und Akten mindestens 10 Jahre aufzubewahren.
 § 9
 Ermessensveranlagung
 1
@@ -166,6 +171,16 @@ Erstfassung
 
 GS 38.0344
 
+08.12.2015
+
+01.01.2016
+
+§ 5bis
+
+eingefügt
+
+GS 2015.085
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0344
@@ -194,6 +209,16 @@ Erlass
 Erstfassung
 
 GS 38.0344
+
+§ 5bis
+
+08.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.085
 
 * Änderungstabellen am Schluss des Erlasses
 
