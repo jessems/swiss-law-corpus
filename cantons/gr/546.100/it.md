@@ -3,259 +3,166 @@ jurisdiction: "GR"
 number: "546.100"
 title: "Gesetz über die öffentliche Sozialhilfe im Kanton Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/44572/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/263171/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8283"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-546.100
+Legge sull'assistenza sociale pubblica nel Cantone dei Grigioni (Legge sull'assistenza sociale)
 
-Legge sull'assistenza sociale pubblica nel Cantone dei
-Grigioni (Legge sull'assistenza sociale)
-del 7 dicembre 1986 (stato 1 gennaio 2013)
+del 7 dicembre 1986 (stato 1 gennaio 2016)
 
-accettata dal Popolo il 7 dicembre 19861)
+accettata dal Popolo il 7 dicembre 1986[^1]
 
-1. Generalità
-Art. 1
-Scopo
-1
-La legge disciplina i servizi sociali pubblici e l'assistenza sociale. Essa promuove
-inoltre l'assistenza sociale privata.
-2
-L'assistenza sociale pubblica ha per obiettivo quello di assecondare l'autoaiuto e
-promuovere l'autoresponsabilità.
-Art. 2
-Sfera di validità
-1
-Ai servizi sociali pubblici possono far capo le persone di tutte le età e le famiglie
-bisognose di aiuto.
-2
-I servizi sociali pubblici si propongono di prevenire l'insorgere di situazioni difficili consigliando, assistendo, intermediando prestazioni di servizio e offrendo aiuto
-specifico, come pure di eliminare o mitigare le situazioni d'emergenza e le loro cau se.
-3
-L'assistenza sociale viene prestata fino a quando la situazione non si sia stabilizzata.
-Art. 3
-Genere dell'assistenza sociale
-1
-L'assistenza sociale comprende l'aiuto personale e materiale. L'aiuto viene prestato
-per quanto possibile in collaborazione con chi lo cerca. Esso si conforma alle particolarità e necessità individuali nonché alle condizioni locali. Esso tiene conto delle
-prestazioni di terzi e di istituzioni di utilità pubblica, come pure dei sussidi previsti
-dalla legge.
+# 1. Generalità
 
-1)
+###### Art. 1 Scopo
 
-M 21 ott. 1985, 555; PGC 1986/87, 235
+<sup>1</sup> La legge disciplina i servizi sociali pubblici e l'assistenza sociale. Essa promuove inoltre l'assistenza sociale privata.
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>2</sup> L'assistenza sociale pubblica ha per obiettivo quello di assecondare l'autoaiuto e promuovere l'autoresponsabilità.
 
-1
+###### Art. 2 Sfera di validità
 
-546.100
-2
+<sup>1</sup> Ai servizi sociali pubblici possono far capo le persone di tutte le età e le famiglie bisognose di aiuto.
 
-Le persone nel bisogno vengono assistite in base alla legge sull'assistenza alle persone nel bisogno.
+<sup>2</sup> I servizi sociali pubblici si propongono di prevenire l'insorgere di situazioni difficili consigliando, assistendo, intermediando prestazioni di servizio e offrendo aiuto specifico, come pure di eliminare o mitigare le situazioni d'emergenza e le loro cause.
 
-2. Organizzazione
-Art. 4
-Principio
-1
-Il Cantone svolge i compiti dell'assistenza sociale che gli vengono affidati esplicitamente dalla presente legge.
-2
-L'assistenza sociale materiale è compito dei comuni. Il Cantone vi partecipa giusta
-la legge cantonale sull'assistenza alle persone nel bisogno. 1)
-Art. 5
-Organizzatori dell'assistenza sociale
-1
-L'assistenza sociale viene prestata dai servizi sociali privati, da quelli comunali oppure in mancanza di quest'ultimi da quelli del Cantone. I diversi servizi collaborano
-nell'adempimento dei loro compiti.
-Art. 6
-Servizi sociali comunali
-1
-I comuni possono attendere da soli ai servizi sociali ai sensi degli articoli 2 e 3 della presente legge.
-2
-Essi sono tenuti a informare il dipartimento competente almeno due anni prima di
-assumersi i servizi sociali. Il passaggio dei servizi sociali al comune avviene per fine
-anno.
-Art. 7
-Sussidi cantonali
-1
-Il Cantone versa dei sussidi annui ai servizi sociali comunali, se:
-a)
-il comprensorio contiguo di regola comprende almeno 7500 abitanti e
-b)
-i servizi sociali propri dei comuni fanno svolgere tutti i compiti dell'assistenza
-sociale pubblica da assistenti sociali diplomati.
-2
-Il sussidio cantonale pro capite della popolazione residente nel comprensorio corrisponde alla media delle spese sostenute dal Cantone per tutti i servizi sociali regio nali, arrotondata per difetto al prossimo franco intero, al massimo comunque fino
-alla copertura della spesa del comune.
-Art. 8
-Assistenza sociale privata
-1
-Il Cantone può accordare dei sussidi all'assistenza sociale di organizzazioni private
-oppure fornire altri aiuti a tal fine.
+<sup>3</sup> L'assistenza sociale viene prestata fino a quando la situazione non si sia stabilizzata.
 
-1)
+###### Art. 3 Genere dell'assistenza sociale
 
-2
+<sup>1</sup> L'assistenza sociale comprende l'aiuto personale e materiale. L'aiuto viene prestato per quanto possibile in collaborazione con chi lo cerca. Esso si conforma alle particolarità e necessità individuali nonché alle condizioni locali. Esso tiene conto delle prestazioni di terzi e di istituzioni di utilità pubblica, come pure dei sussidi previsti dalla legge.
 
-CSC 546.250
+<sup>2</sup> Le persone nel bisogno vengono assistite in base alla legge sull'assistenza alle persone nel bisogno.
 
-546.100
-Art. 9
-Servizio sociale cantonale
-1
-Il servizio sociale cantonale si compone:
-a)
-dell'Ufficio cantonale del servizio sociale;
-b)
-dei servizi sociali regionali;
-c) * …
-Art. 10
-Ufficio cantonale del servizio sociale
-1
-L'Ufficio cantonale del servizio sociale svolge la funzione di direzione centrale.
-Esso sbriga le questioni settoriali nel campo dell'assistenza sociale coordinando
-l'aiuto personale e materiale.
-2
-Esso adempie segnatamente i compiti nei seguenti settori:
-a)
-del Servizio cantonale di assistenza;
-b)
-del Servizio per il coordinamento delle misure di assistenza agli anziani;
-c)
-degli affiliati;
-d)
-del controllo degli asili infantili;
-e)
-della consulenza, anche tecnica-specifica, degli assistenti sociali;
-f)
-della formazione, dell'aggiornamento e del perfezionamento professionale del
-personale dei servizi sociali;
-g) * …
-h)
-dell'organizzazione di compiti assistenziali straordinari.
-Art. 11
-Servizi sociali regionali
-1
-I servizi sociali regionali vengono organizzati dal Governo per quanto possibile per
-valle, tenendo conto del numero degli abitanti, della raggiungibilità e delle condizio ni particolari. Se la situazione lo consente, essi vengono strutturati sotto forma di
-servizi sociali polivalenti e raggruppati in locali d'ufficio in comune.
-2
-I servizi sociali regionali collaborano con le autorità di protezione dei minori e degli adulti e gli uffici dei curatori professionali. *
-Art. 12 *
+# 2. Organizzazione
 
-…
+###### Art. 4 Principio
 
-3. Disposizioni complementari
-Art. 13
-Obbligo di mantenere il segreto
-1
-Le persone operanti nei servizi sociali pubblici sono tenute a mantenere il segreto.
-Art. 14
-Edizione di atti
-1
-I servizi sociali pubblici allestiscono pratiche riservate all'uso interno e non sottoposte all'obbligo di revisione.
+<sup>1</sup> Il Cantone svolge i compiti dell'assistenza sociale che gli vengono affidati esplicitamente dalla presente legge.
 
-3
+<sup>2</sup> L'assistenza sociale materiale è compito dei comuni. Il Cantone vi partecipa giusta la legge cantonale sull'assistenza alle persone nel bisogno.[^2]
 
-546.100
-2
+###### Art. 5 Organizzatori dell'assistenza sociale
 
-L'informazione delle autorità, dei tribunali e delle istituzioni avviene nell'ambito
-delle relative disposizioni legali, di regola presentando i rispettivi rapporti.
+<sup>1</sup> L'assistenza sociale viene prestata dai servizi sociali privati, da quelli comunali oppure, in mancanza di quest'ultimi, da quelli del Cantone. I diversi servizi collaborano nell'adempimento dei loro compiti. \*
 
-4. Disposizioni finali
-Art. 15
-Esecuzione
-1
-Il Governo emana le necessarie disposizioni di attuazione. 1)
-Art. 16
-Entrata in vigore
-1
-Il Governo stabilisce la data dell'entrata in vigore della presente legge. 2)
-2
-A tal data vengono abrogati tutti gli atti legislativi in contraddizione con essa, so prattutto la legge sui provvedimenti pro alcoolici dell'11 aprile 1920. 3)
+<sup>2</sup> I servizi sociali adempiono i loro compiti con personale specializzato. \*
 
-1)
-2)
-3)
+###### Art. 6 Servizi sociali comunali
 
-4
+<sup>1</sup> I comuni possono attendere da soli ai servizi sociali ai sensi degli articoli 2 e 3 della presente legge.
 
-CSC 546.210
-Dichiarata in vigore per il 1° gen. 1987 con DG 15 dic. 1986
-PDG, 542; RC 1971, 111
+<sup>2</sup> Essi sono tenuti a informare il dipartimento competente almeno due anni prima di assumersi i servizi sociali. Il passaggio dei servizi sociali al comune avviene per fine anno.
 
-546.100
+###### Art. 7 Costi dei servizi sociali cantonali \*
+
+<sup>1</sup> I costi annui dei servizi sociali cantonali vengono ripartiti tra i comuni del rispettivo servizio in rapporto al numero di abitanti. I costi per la direzione e per i servizi specializzati dell'Ufficio degli affari sociali sono a carico del Cantone. \*
+
+- a) \*…
+- b) \*…
+
+<sup>2</sup> Il Cantone allestisce per i suoi servizi sociali un calcolo dei costi e delle prestazioni trasparente e comprensibile. La base per la fatturazione dei costi ai comuni è costituita dai costi dell'anno precedente. \*
+
+###### Art. 8 Assistenza sociale privata
+
+<sup>1</sup> Il Cantone può accordare dei sussidi all'assistenza sociale di organizzazioni private oppure fornire altri aiuti a tal fine.
+
+###### Art. 9 \*…
+
+###### Art. 10 Ufficio degli affari sociali
+
+<sup>1</sup> L'Ufficio degli affari sociali svolge la funzione di direzione centrale. Esso sbriga le questioni settoriali nel campo dell'assistenza sociale coordinando l'aiuto personale e materiale.
+
+<sup>2</sup> Esso adempie segnatamente i compiti nei seguenti settori:
+
+- a) del Servizio cantonale di assistenza;
+- b) del Servizio per il coordinamento delle misure di assistenza agli anziani;
+- c) degli affiliati;
+- d) del controllo degli asili infantili;
+- e) della consulenza, anche tecnica-specifica, degli assistenti sociali;
+- f) della formazione, dell'aggiornamento e del perfezionamento professionale del personale dei servizi sociali;
+- g) \*…
+- h) dell'organizzazione di compiti assistenziali straordinari.
+
+###### Art. 11 Servizi sociali cantonali \*
+
+<sup>1</sup> I servizi sociali cantonali vengono organizzati dal Governo per quanto possibile per valle, tenendo conto del numero degli abitanti, della raggiungibilità e delle condizioni particolari. Se la situazione lo consente, essi vengono strutturati sotto forma di servizi sociali polivalenti e raggruppati in locali d'ufficio in comune. \*
+
+<sup>2</sup> I servizi sociali cantonali collaborano con le autorità di protezione dei minori e degli adulti e gli uffici dei curatori professionali. \*
+
+###### Art. 12 \*…
+
+# 3. Disposizioni complementari
+
+###### Art. 13 Obbligo di mantenere il segreto
+
+<sup>1</sup> Le persone operanti nei servizi sociali pubblici sono tenute a mantenere il segreto.
+
+###### Art. 14 Edizione di atti
+
+<sup>1</sup> I servizi sociali pubblici allestiscono pratiche riservate all'uso interno e non sottoposte all'obbligo di revisione.
+
+<sup>2</sup> L'informazione delle autorità, dei tribunali e delle istituzioni avviene nell'ambito delle relative disposizioni legali, di regola presentando i rispettivi rapporti.
+
+# 4. Disposizioni finali
+
+###### Art. 15 Esecuzione
+
+<sup>1</sup> Il Governo emana le necessarie disposizioni di attuazione.[^3]
+
+###### Art. 16 Entrata in vigore
+
+<sup>1</sup> Il Governo stabilisce la data dell'entrata in vigore della presente legge.[^4]
+
+<sup>2</sup> A tal data vengono abrogati tutti gli atti legislativi in contraddizione con essa, soprattutto la legge sui provvedimenti pro alcoolici dell'11 aprile 1920.[^5]
 
 Tabella modifiche - Secondo decisione
-Decisione
-07.12.1986
-15.06.2006
-15.06.2006
-15.06.2006
-07.12.2011
 
-Entrata in vigore
-01.01.1987
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2013
-
-Elemento
-atto normativo
-Art. 9 cpv. 1, c)
-Art. 10 cpv. 2, g)
-Art. 12
-Art. 11 cpv. 2
-
-Cambiamento
-prima versione
-abrogazione
-abrogazione
-abrogazione
-modifica
-
-Rimando AGS
--
-
-5
-
-546.100
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 07.12.1986 | 01.01.1987 | atto normativo | prima versione | - |
+| 15.06.2006 | 01.01.2007 | Art. 9 cpv. 1, c) | abrogazione | - |
+| 15.06.2006 | 01.01.2007 | Art. 10 cpv. 2, g) | abrogazione | - |
+| 15.06.2006 | 01.01.2007 | Art. 12 | abrogazione | - |
+| 07.12.2011 | 01.01.2013 | Art. 11 cpv. 2 | modifica | - |
+| 18.11.2014 | 01.01.2016 | Art. 5 cpv. 1 | modifica | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 5 cpv. 2 | introduzione | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 7 | modifica titolo | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 7 cpv. 1 | modifica | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 7 cpv. 1, a) | abrogazione | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 7 cpv. 1, b) | abrogazione | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 7 cpv. 2 | modifica | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 9 | abrogazione | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 | modifica titolo | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 cpv. 1 | modifica | 2014-031 |
+| 18.11.2014 | 01.01.2016 | Art. 11 cpv. 2 | modifica | 2014-031 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 9 cpv. 1, c)
-Art. 10 cpv. 2, g)
-Art. 11 cpv. 2
-Art. 12
 
-6
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 07.12.1986 | 01.01.1987 | prima versione | - |
+| Art. 5 cpv. 1 | 18.11.2014 | 01.01.2016 | modifica | 2014-031 |
+| Art. 5 cpv. 2 | 18.11.2014 | 01.01.2016 | introduzione | 2014-031 |
+| Art. 7 | 18.11.2014 | 01.01.2016 | modifica titolo | 2014-031 |
+| Art. 7 cpv. 1 | 18.11.2014 | 01.01.2016 | modifica | 2014-031 |
+| Art. 7 cpv. 1, a) | 18.11.2014 | 01.01.2016 | abrogazione | 2014-031 |
+| Art. 7 cpv. 1, b) | 18.11.2014 | 01.01.2016 | abrogazione | 2014-031 |
+| Art. 7 cpv. 2 | 18.11.2014 | 01.01.2016 | modifica | 2014-031 |
+| Art. 9 | 18.11.2014 | 01.01.2016 | abrogazione | 2014-031 |
+| Art. 9 cpv. 1, c) | 15.06.2006 | 01.01.2007 | abrogazione | - |
+| Art. 10 cpv. 2, g) | 15.06.2006 | 01.01.2007 | abrogazione | - |
+| Art. 11 | 18.11.2014 | 01.01.2016 | modifica titolo | 2014-031 |
+| Art. 11 cpv. 1 | 18.11.2014 | 01.01.2016 | modifica | 2014-031 |
+| Art. 11 cpv. 2 | 07.12.2011 | 01.01.2013 | modifica | - |
+| Art. 11 cpv. 2 | 18.11.2014 | 01.01.2016 | modifica | 2014-031 |
+| Art. 12 | 15.06.2006 | 01.01.2007 | abrogazione | - |
 
-Decisione
-07.12.1986
-15.06.2006
-15.06.2006
-07.12.2011
-15.06.2006
-
-Entrata in vigore
-01.01.1987
-01.01.2007
-01.01.2007
-01.01.2013
-01.01.2007
-
-Cambiamento
-prima versione
-abrogazione
-abrogazione
-modifica
-abrogazione
-
-Rimando AGS
--
+[^1]: M 21 ott. 1985, 555; PGC 1986/87, 235
+[^2]: CSC 546.250
+[^3]: CSC 546.210
+[^4]: Dichiarata in vigore per il 1° gen. 1987 con DG 15 dic. 1986
+[^5]: PDG, 542; RC 1971, 111
