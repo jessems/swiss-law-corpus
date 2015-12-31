@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.1"
 title: "Gesetz über die Raumplanung und das Baurecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/856/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/721.1/versions/1014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2122"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das Baurecht
 
 (Baugesetz)
 
-vom 12.05.2003 (Stand 01.01.2011)
+vom 12.05.2003 (Stand 01.01.2016)
 
 Die Stimmberechtigten des Kantons Appenzell A.Rh.,
 
@@ -56,7 +56,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 <sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht über die Raumplanung und die Anwendung des öffentlichen Baurechts[^3].
 
-<sup>2</sup> Das Departement Bau und Umwelt fördert und überwacht den Vollzug dieses Gesetzes und erfüllt im Übrigen alle Aufgaben, die nicht anderen Behörden oder Stellen übertragen sind. Es kann zur korrekten, einheitlichen Gesetzesanwendung behördenverbindliche Weisungen erlassen. Der kantonale Baukoordinationsdienst (BKD) sorgt für die Koordination der erstinstanzlichen Verfahren. Er ist dafür besorgt, dass die beteiligten Ämter und Fachstellen ihren Aufgaben zeitgerecht nachkommen.
+<sup>2</sup> Das Departement Bau und Volkswirtschaft fördert und überwacht den Vollzug dieses Gesetzes und erfüllt im Übrigen alle Aufgaben, die nicht anderen Behörden oder Stellen übertragen sind. Es kann zur korrekten, einheitlichen Gesetzesanwendung behördenverbindliche Weisungen erlassen. Der kantonale Baukoordinationsdienst (BKD) sorgt für die Koordination der erstinstanzlichen Verfahren. Er ist dafür besorgt, dass die beteiligten Ämter und Fachstellen ihren Aufgaben zeitgerecht nachkommen. \*
 
 <sup>3</sup> Die Gemeinden erfüllen die Funktion der örtlichen Planungs-, Baubewilligungs- und Baukontrollbehörden.
 
@@ -127,7 +127,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 ###### Art. 10 Erfolgskontrolle
 
-<sup>1</sup> Das Departement Bau und Umwelt überprüft die im Richtplan vorgesehenen Massnahmen und Prozesse regelmässig in Hinsicht auf ihre zeitliche und inhaltliche Verwirklichung.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft überprüft die im Richtplan vorgesehenen Massnahmen und Prozesse regelmässig in Hinsicht auf ihre zeitliche und inhaltliche Verwirklichung. \*
 
 ###### Art. 10a \* Verkehrsinfrastrukturen in Agglomerationen
 
@@ -139,7 +139,7 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 ###### Art. 11
 
-<sup>1</sup> Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Umwelt kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen) sowie zur Erstellung von Deponien (Deponiezonen) ausscheiden.
+<sup>1</sup> Soweit kantonale oder regionale Interessen es erfordern, kann das Departement Bau und Volkswirtschaft kantonale Nutzungszonen zur längerfristigen Festlegung von Abbaugebieten für Rohmaterialien (Abbauzonen) sowie zur Erstellung von Deponien (Deponiezonen) ausscheiden. \*
 
 <sup>2</sup> In kantonalen Nutzungszonen besteht Sondernutzungsplanpflicht. Die Sondernutzungspläne regeln in Abbauzonen mindestens den Abbau, die Erschliessung sowie die Grundzüge der Endgestaltung; in Deponiezonen enthalten sie mindestens Aussagen über den Deponietyp nach der technischen Verordnung über Abfälle[^8], das Deponie- oder Ablagerungsvolumen, die Etappierung, die Endgestaltung des Geländes sowie die Erschliessung.
 
@@ -165,15 +165,15 @@ Die Interessen der Bevölkerung und der Wirtschaft, inklusive der Landwirtschaft
 
 <sup>2</sup> Zur Vornahme von Einzelanpassungen als förmliche Planänderungen ist der Regierungsrat zuständig. Er kann dabei die Mitwirkung auf die betroffenen Gemeinden, Planungsträger und Interessenverbände beschränken.
 
-<sup>3</sup> Änderungen, welche sich im Rahmen der bestehenden Richtplananweisungen bewegen, gelten als Fortschreibungen. Die damit verbundenen technischen Nachträge werden vom Departement Bau und Umwelt vorgenommen. Alle aufgelaufenen Nachträge werden jährlich öffentlich bekannt gemacht.
+<sup>3</sup> Änderungen, welche sich im Rahmen der bestehenden Richtplananweisungen bewegen, gelten als Fortschreibungen. Die damit verbundenen technischen Nachträge werden vom Departement Bau und Volkswirtschaft vorgenommen. Alle aufgelaufenen Nachträge werden jährlich öffentlich bekannt gemacht. \*
 
 ###### Art. 14 Erlass und Änderung kantonaler Nutzungspläne
 
-<sup>1</sup> Die kantonalen Nutzungspläne werden nach Anhörung des Gemeinderates der betroffenen Gemeinde durch das Departement Bau und Umwelt erlassen. Sie sind nach dem Beschluss während 30 Tagen in der betreffenden Gemeinde öffentlich aufzulegen. Die Auflage ist im kantonalen Amtsblatt bekannt zu machen.
+<sup>1</sup> Die kantonalen Nutzungspläne werden nach Anhörung des Gemeinderates der betroffenen Gemeinde durch das Departement Bau und Volkswirtschaft erlassen. Sie sind nach dem Beschluss während 30 Tagen in der betreffenden Gemeinde öffentlich aufzulegen. Die Auflage ist im kantonalen Amtsblatt bekannt zu machen. \*
 
-<sup>2</sup> Innerhalb der Auflagefrist können Berechtigte gemäss Art. 111 sowie der Gemeinderat beim Departement Bau und Umwelt Einsprache erheben. Die Einsprachen werden vom Departement Bau und Umwelt soweit als möglich auf dem Wege der Verständigung erledigt. Über unerledigt gebliebene Einsprachen entscheidet das Departement Bau und Umwelt.
+<sup>2</sup> Innerhalb der Auflagefrist können Berechtigte gemäss Art. 111 sowie der Gemeinderat beim Departement Bau und Volkswirtschaft Einsprache erheben. Die Einsprachen werden vom Departement Bau und Volkswirtschaft soweit als möglich auf dem Wege der Verständigung erledigt. Über unerledigt gebliebene Einsprachen entscheidet das Departement Bau und Volkswirtschaft. \*
 
-<sup>3</sup> Die kantonalen Nutzungspläne sind vom Regierungsrat zu genehmigen. Gegen Einspracheentscheide des Departements Bau und Umwelt kann innert 20 Tagen beim Regierungsrat rekurriert werden. Für das Einspracheverfahren gilt im Übrigen Art. 47 analog. Über den Genehmigungsantrag und allfällige Rekurse entscheidet der Regierungsrat in einem Beschluss.
+<sup>3</sup> Die kantonalen Nutzungspläne sind vom Regierungsrat zu genehmigen. Gegen Einspracheentscheide des Departements Bau und Volkswirtschaft kann innert 20 Tagen beim Regierungsrat rekurriert werden. Für das Einspracheverfahren gilt im Übrigen Art. 47 analog. Über den Genehmigungsantrag und allfällige Rekurse entscheidet der Regierungsrat in einem Beschluss. \*
 
 <sup>4</sup> Die Voraussetzungen und das Verfahren zur Änderung kantonaler Nutzungspläne richten sich sinngemäss nach den Art. 51 und 52. Das Inkrafttreten bestimmt sich nach Art. 50.
 
@@ -536,7 +536,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Der Gemeinderichtplan ist in der Regel 10 Jahre nach Inkrafttreten gesamthaft zu überprüfen und wenn nötig zu überarbeiten. Das Verfahren entspricht demjenigen zum Erlass des Plans.
 
-<sup>2</sup> Zur Vornahme von Einzelanpassungen als förmliche Planänderungen ist der Gemeinderat zuständig. Er teilt solche Anpassungen dem Departement Bau und Umwelt mit.
+<sup>2</sup> Zur Vornahme von Einzelanpassungen als förmliche Planänderungen ist der Gemeinderat zuständig. Er teilt solche Anpassungen dem Departement Bau und Volkswirtschaft mit. \*
 
 <sup>3</sup> Änderungen, welche sich im Rahmen der bestehenden Richtplananweisungen bewegen, gelten als Fortschreibungen. Die damit verbundenen technischen Nachträge werden vom Gemeinderat vorgenommen. Diese Nachträge werden jährlich öffentlich bekannt gemacht.
 
@@ -544,7 +544,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 45 Vorprüfung
 
-<sup>1</sup> Baureglemente und Zonenpläne sind dem Departement Bau und Umwelt, Sondernutzungspläne dem kantonalen Planungsamt vor der öffentlichen Auflage zur Vorprüfung einzureichen.
+<sup>1</sup> Baureglemente und Zonenpläne sind dem Departement Bau und Volkswirtschaft, Sondernutzungspläne dem kantonalen Planungsamt vor der öffentlichen Auflage zur Vorprüfung einzureichen. \*
 
 ###### Art. 46 Öffentliche Auflage
 
@@ -558,7 +558,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Erfüllt die Einsprache die formellen Voraussetzungen, so versucht der Gemeinderat, sich mit der Einsprecherin oder dem Einsprecher zu verständigen. Falls die Verständigung wesentliche Änderungen zur Folge hat, ist die öffentliche Auflage zu wiederholen.
 
-<sup>2</sup> Kann die Einsprache nicht gütlich erledigt werden, entscheidet der Gemeinderat darüber gleichzeitig mit seinem Beschluss zum Erlass des Plans bzw. des Reglements. Er eröffnet der Einsprecherin oder dem Einsprecher seinen begründeten Einspracheentscheid unter Einräumung einer Frist von 20 Tagen ab Erhalt des Einspracheentscheids, innert welcher beim Regierungsrat, respektive in Bezug auf Sondernutzungspläne beim Departement Bau und Umwelt, Rekurs angemeldet werden kann.
+<sup>2</sup> Kann die Einsprache nicht gütlich erledigt werden, entscheidet der Gemeinderat darüber gleichzeitig mit seinem Beschluss zum Erlass des Plans bzw. des Reglements. Er eröffnet der Einsprecherin oder dem Einsprecher seinen begründeten Einspracheentscheid unter Einräumung einer Frist von 20 Tagen ab Erhalt des Einspracheentscheids, innert welcher beim Regierungsrat, respektive in Bezug auf Sondernutzungspläne beim Departement Bau und Volkswirtschaft, Rekurs angemeldet werden kann. \*
 
 <sup>3</sup> Mit der Rekursanmeldung sind Anträge zu stellen.
 
@@ -570,15 +570,15 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 49 Rechtsschutz und Genehmigung
 
-<sup>1</sup> Der Regierungsrat, bzw. bei Sondernutzungsplänen das Departement Bau und Umwelt, setzen nach Art. 47 Rekurrierenden eine angemessene Frist zur Begründung des angemeldeten Rekurses. Die Rekursinstanz entscheidet über den Rekurs zusammen mit dem Beschluss über die Genehmigung. Zum Rekurs ist nur legitimiert, wer am Einspracheverfahren teilgenommen hat.
+<sup>1</sup> Der Regierungsrat, bzw. bei Sondernutzungsplänen das Departement Bau und Volkswirtschaft, setzen nach Art. 47 Rekurrierenden eine angemessene Frist zur Begründung des angemeldeten Rekurses. Die Rekursinstanz entscheidet über den Rekurs zusammen mit dem Beschluss über die Genehmigung. Zum Rekurs ist nur legitimiert, wer am Einspracheverfahren teilgenommen hat. \*
 
-<sup>2</sup> Baureglemente und Zonenpläne sind dem Regierungsrat, Sondernutzungspläne dem Departement Bau und Umwelt zur Genehmigung zu unterbreiten. Diese wird erteilt, wenn der Plan bzw. das Reglement den gesetzlichen Vorschriften und der übergeordneten Planung entspricht und nicht als unzweckmässig erscheint.
+<sup>2</sup> Baureglemente und Zonenpläne sind dem Regierungsrat, Sondernutzungspläne dem Departement Bau und Volkswirtschaft zur Genehmigung zu unterbreiten. Diese wird erteilt, wenn der Plan bzw. das Reglement den gesetzlichen Vorschriften und der übergeordneten Planung entspricht und nicht als unzweckmässig erscheint. \*
 
 ###### Art. 50 Inkrafttreten
 
 <sup>1</sup> Nutzungspläne und Baureglemente treten nach Eintritt der Rechtskraft des Genehmigungsentscheides in Kraft.
 
-<sup>2</sup> Werden nur einzelne Teile von Zonenplänen mit Rekurs angefochten, kann der Regierungsrat auf Antrag des Gemeinderates und nach Absprache mit dem Verwaltungsgericht die unangefochtenen Teile in Kraft setzen, soweit sich diese nicht auf bestrittene Bereiche auswirken.
+<sup>2</sup> Werden nur einzelne Teile von Zonenplänen mit Rekurs angefochten, kann der Regierungsrat auf Antrag des Gemeinderates und nach Absprache mit dem Obergericht die unangefochtenen Teile in Kraft setzen, soweit sich diese nicht auf bestrittene Bereiche auswirken.
 
 ###### Art. 51 Überprüfung und Änderungen
 
@@ -590,7 +590,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>1</sup> Geringfügige Änderungen können an Zonenplänen und Sondernutzungsplänen ohne öffentliche Auflage vorgenommen werden, wenn die von ihnen direkt betroffenen Grundeigentümerinnen und Grundeigentümer und die Mehrheit der Eigentümerinnen und Eigentümer der angrenzenden Grundstücke sich mit ihnen einverstanden erklärt haben. Nicht zustimmende Grundeigentümerinnen und Grundeigentümer werden unter Ansetzung der Einsprachefrist von 30 Tagen angeschrieben.
 
-<sup>2</sup> Geringfügige Änderungen an Nutzungsplänen werden durch den Gemeinderat erlassen. Sie unterstehen weder dem fakultativen noch dem obligatorischen Referendum und bedürfen der Genehmigung des Departements Bau und Umwelt.
+<sup>2</sup> Geringfügige Änderungen an Nutzungsplänen werden durch den Gemeinderat erlassen. Sie unterstehen weder dem fakultativen noch dem obligatorischen Referendum und bedürfen der Genehmigung des Departements Bau und Volkswirtschaft. \*
 
 <sup>3</sup> Änderungen an Nutzungsplänen gelten als geringfügig, wenn
 
@@ -623,7 +623,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 <sup>1</sup> Zuständig für den Erlass von Planungszonen ist:
 
 - a) der Gemeinderat, wenn die Planungszone aufgrund der kommunalen Planung erforderlich ist;
-- b) das Departement Bau und Umwelt, wenn die Planungszone aufgrund der kantonalen Planung erforderlich ist.
+- b) \* das Departement Bau und Volkswirtschaft, wenn die Planungszone aufgrund der kantonalen Planung erforderlich ist.
 
 <sup>2</sup> Planungszonen werden für die Dauer von höchstens drei Jahren erlassen. Aus wichtigen Gründen kann die Geltungsdauer durch die erlassende Behördeum längstens zwei weitere Jahre verlängert werden. Werden Pläne oder Reglemente nach Art. 54 Abs. 1 während der Geltungsdauer der Planungszone öffentlich aufgelegt, so verlängert sich die Wirksamkeit der Planungszone bis zum Inkrafttreten der zugrunde liegenden Pläne oder Reglemente.
 
@@ -637,9 +637,9 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 56
 
-<sup>1</sup> Zum Zeitpunkt des Inkrafttretens dieses Gesetzes eingezontes, noch unüberbautes Bauland ist innert 10 Jahren ab Inkrafttreten zu überbauen. Für spätere Neueinzonungen beginnt diese Frist mit der Rechtskraft der Zonenplanänderung zu laufen. Das Departement Bau und Umwelt kann auf Antrag des Gemeinderates diese Frist in begründeten Fällen verlängern.
+<sup>1</sup> Zum Zeitpunkt des Inkrafttretens dieses Gesetzes eingezontes, noch unüberbautes Bauland ist innert 10 Jahren ab Inkrafttreten zu überbauen. Für spätere Neueinzonungen beginnt diese Frist mit der Rechtskraft der Zonenplanänderung zu laufen. Das Departement Bau und Volkswirtschaft kann auf Antrag des Gemeinderates diese Frist in begründeten Fällen verlängern. \*
 
-<sup>2</sup> Das jeweilige Datum des Inkrafttretens der Einzonungen ist im Zonenplan anzugeben. Die Gemeinde ist für die entsprechende Nachführung besorgt und orientiert das Departement Bau und Umwelt zu Ende jedes Kalenderjahres über Parzellen, bei welchen die Frist abgelaufen ist, ohne dass überbaut worden wäre.
+<sup>2</sup> Das jeweilige Datum des Inkrafttretens der Einzonungen ist im Zonenplan anzugeben. Die Gemeinde ist für die entsprechende Nachführung besorgt und orientiert das Departement Bau und Volkswirtschaft zu Ende jedes Kalenderjahres über Parzellen, bei welchen die Frist abgelaufen ist, ohne dass überbaut worden wäre. \*
 
 <sup>3</sup> Bauland gilt im Sinne dieser Bestimmung als überbaut, wenn es innerhalb der gesetzten Frist vollständig erschlossen ist und vor Ablauf der in Abs. 1 genannten Frist mit den Bauarbeiten zur Überbauung begonnen wird.
 
@@ -746,7 +746,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 <sup>2</sup> Der Gemeinderat verfügt nach Anhörung aller Betroffenen auf Gesuch derjenigen Grundeigentümerinnen oder Grundeigentümer hin, welche das Recht beanspruchen wollen.
 
-<sup>3</sup> Belastete Grundeigentümerinnen und Grundeigentümer sind zu entschädigen. Kommt eine Einigung über die Entschädigung nicht zustande, wird diese durch das Verwaltungsgericht nach Rechtskraft der Ermächtigungsverfügung festgesetzt.
+<sup>3</sup> Belastete Grundeigentümerinnen und Grundeigentümer sind zu entschädigen. Kommt eine Einigung über die Entschädigung nicht zustande, wird diese durch das Obergericht nach Rechtskraft der Ermächtigungsverfügung festgesetzt.
 
 ###### Art. 67 Neuerschliessung über benachbarte Grundstücke
 
@@ -783,7 +783,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 71 Verfahren
 
-<sup>1</sup> Der Umlegungsperimeter wird durch den Gemeinderat bestimmt. Eigentümerinnen und Eigentümer von Grundstücken, die innerhalb des Perimeters oder unmittelbar daran angrenzend liegen, können innert der Auflagefrist von 30 Tagen beim Departement Bau und Umwelt Rekurs erheben. Sobald über allfällige Rekurse rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. Bleibt der Perimeter unangefochten, erklärt der Gemeinderat die Baulandumlegung als beschlossen.
+<sup>1</sup> Der Umlegungsperimeter wird durch den Gemeinderat bestimmt. Eigentümerinnen und Eigentümer von Grundstücken, die innerhalb des Perimeters oder unmittelbar daran angrenzend liegen, können innert der Auflagefrist von 30 Tagen beim Departement Bau und Volkswirtschaft Rekurs erheben. Sobald über allfällige Rekurse rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. Bleibt der Perimeter unangefochten, erklärt der Gemeinderat die Baulandumlegung als beschlossen. \*
 
 <sup>2</sup> Alle Eigentümerinnen und Eigentümer von Grundstücken, die innerhalb des rechtskräftigen Perimeters liegen, sind zur Teilnahme an der Baulandumlegung verpflichtet. Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.
 
@@ -797,7 +797,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 - f) massgebender Wert;
 - g) Bereinigung der Rechte und Lasten;
 - h) Erstellung und Auflage des Neuzuteilungsplans;
-- i) Genehmigung durch des Departements Bau und Umwelt und Eintrag im Grundbuch;
+- i) \* Genehmigung durch des Departements Bau und Volkswirtschaft und Eintrag im Grundbuch;
 - j) Ausgleichszahlungen und Umlegungskosten;
 - k) Baulandumlegung nach Vereinbarung.
 
@@ -856,7 +856,7 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 78 Verfahren
 
-<sup>1</sup> Das Verfahren um Festsetzung der Entschädigung kann erst nach Abschluss des Verfahrens um Erlass der entschädigungsbegründenden Massnahme in Gang gesetzt werden. Über die Höhe der Entschädigung entscheidet das Verwaltungsgericht im Klageverfahren.
+<sup>1</sup> Das Verfahren um Festsetzung der Entschädigung kann erst nach Abschluss des Verfahrens um Erlass der entschädigungsbegründenden Massnahme in Gang gesetzt werden. Über die Höhe der Entschädigung entscheidet das Obergericht im Klageverfahren.
 
 <sup>2</sup> Für die Bemessung der Entschädigung gilt der Zeitpunkt des Inkrafttretens der eigentumsbeschränkenden Massnahme; die Verzinsung läuft von der schriftlichen Geltendmachung des Anspruchs aus materieller Enteignung an.
 
@@ -972,13 +972,13 @@ Der Regierungsrat legt die aufgeführten Begriffsdefinitionen und einheitliche M
 
 ###### Art. 88 Verfahren
 
-<sup>1</sup> Kantonale Schutzzonenpläne und Schutzverordnungen werden vom Departement Bau und Umwelt erlassen und sind vom Regierungsrat zu genehmigen. Das Verfahren zum Erlass und zur Änderung richtet sich nach Art. 14.
+<sup>1</sup> Kantonale Schutzzonenpläne und Schutzverordnungen werden vom Departement Bau und Volkswirtschaft erlassen und sind vom Regierungsrat zu genehmigen. Das Verfahren zum Erlass und zur Änderung richtet sich nach Art. 14. \*
 
-<sup>2</sup> Kommunale Schutzverordnungen werden vom Gemeinderat erlassen und sind vom Departement Bau und Umwelt zu genehmigen. Das Verfahren zum Erlass richtet sichim Übrigen nach den Art. 45–49, jenes zur Änderung nach den Art. 51 und 52.
+<sup>2</sup> Kommunale Schutzverordnungen werden vom Gemeinderat erlassen und sind vom Departement Bau und Volkswirtschaft zu genehmigen. Das Verfahren zum Erlass richtet sich im Übrigen nach den Art. 45–49, jenes zur Änderung nach den Art. 51 und 52. \*
 
 <sup>3</sup> Die Schutzzonenpläne und -verordnungen werden mit ihrer Auflage rechtswirksam. Geschützte Kulturobjekte sind im Grundbuch anzumerken.
 
-<sup>4</sup> Zuständig zum Erlass von Einzelverfügungen und dem Abschluss von Vereinbarungen gemäss Art. 80 sind der Gemeinderat bzw. das Departement Bau und Umwelt.
+<sup>4</sup> Zuständig zum Erlass von Einzelverfügungen und dem Abschluss von Vereinbarungen gemäss Art. 80 sind der Gemeinderat bzw. das Departement Bau und Volkswirtschaft. \*
 
 ###### Art. 89 Ausführungsbestimmungen
 
@@ -1106,7 +1106,7 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 
 ###### Art. 98 Koordinationspflicht
 
-<sup>1</sup> Der Umfang der Pflicht zur materiellen Koordination von Rechtsakten (Verfügungen, Mitberichten, Einspracheentscheiden usw.), welche in Zusammenhangmit der Errichtung oder Änderung von Bauten und Anlagen erforderlich sind, bestimmt sich nach Art. 25a RPG.
+<sup>1</sup> Der Umfang der Pflicht zur materiellen Koordination von Rechtsakten (Verfügungen, Mitberichten, Einspracheentscheiden usw.), welche in Zusammenhang mit der Errichtung oder Änderung von Bauten und Anlagen erforderlich sind, bestimmt sich nach Art. 25a RPG.
 
 <sup>2</sup> Nicht der Koordinationspflicht gemäss Abs. 1 unterstehen Rechtsakte, die
 
@@ -1238,10 +1238,10 @@ Ausserhalb des Anwendungsbereichs der Direktzahlungsverordnung werden Grundbeitr
 <sup>1</sup> Gegen Verfügungen und Beschlüsse, die in Anwendung dieses Gesetzes und der Ausführungserlasse ergehen, kann innert 20 Tagen wie folgt Rekurs erhoben werden:
 
 - a) gegen Verfügungen der Gemeindebaubehörden an den Gemeinderat, sofern mit dem kommunalen Entscheid nicht gleichzeitig kantonale Verfügungen zu eröffnen sind;
-- b) gegen Verfügungen der Gemeindebaubehörden an das Departement Bau und Umwelt, sofern mit dem kommunalen Entscheid gleichzeitig mindestens eine kantonale Verfügung zu eröffnen ist;
-- c) gegen Beschlüsse der Gemeinderäte an das Departement Bau und Umwelt;
-- d) gegen Verfügungen von Ämtern und Fachstellen des Departements Bau und Umwelt an das Departement Bau und Umwelt;
-- e) gegen Verfügungen von nicht dem Departement Bau und Umwelt unterstehenden kantonalen Ämtern an das Departement Bau und Umwelt, sofern die angefochtenen Verfügungen im Sinne von Art.98 koordinationspflichtig sind.
+- b) \* gegen Verfügungen der Gemeindebaubehörden an das Departement Bau und Volkswirtschaft, sofern mit dem kommunalen Entscheid gleichzeitig mindestens eine kantonale Verfügung zu eröffnen ist;
+- c) \* gegen Beschlüsse der Gemeinderäte an das Departement Bau und Volkswirtschaft;
+- d) \* gegen Verfügungen von Ämtern und Fachstellen des Departements Bau und Volkswirtschaft an das Departement Bau und Volkswirtschaft;
+- e) \* gegen Verfügungen von nicht dem Departement Bau und Volkswirtschaft unterstehenden kantonalen Ämtern an das Departement Bau und Volkswirtschaft, sofern die angefochtenen Verfügungen im Sinne von Art. 98 koordinationspflichtig sind.
 
 <sup>2</sup> Gegen Anordnungen in Richtplänen kann erst im Rahmen der Nutzungsplanung rekurriert werden.
 
@@ -1399,14 +1399,64 @@ Lf. Nr. / Abl. 841
 | 24.09.2007 | 01.01.2008 | Art. 80 Abs. 6 | eingefügt | 1016 / 2007, S. 995 |
 | 26.10.2009 | 01.02.2010 | Art. 10a | eingefügt | 1132 / 2009, S. 1426 |
 | 13.09.2010 | 01.01.2011 | Art. 122 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 44 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 45 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 47 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 49 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 49 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 52 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 55 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 56 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 56 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 71 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 71 Abs. 3, i) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 88 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 88 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 88 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, d) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 110 Abs. 1, e) | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 12.05.2003 | 01.01.2004 | Erstfassung | 841 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 10a | 26.10.2009 | 01.02.2010 | eingefügt | 1132 / 2009, S. 1426 |
+| Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 44 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 45 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 47 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 49 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 49 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 52 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 55 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 56 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 56 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 71 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 71 Abs. 3, i) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 80 Abs. 6 | 24.09.2007 | 01.01.2008 | eingefügt | 1016 / 2007, S. 995 |
+| Art. 88 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 88 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 88 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 110 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 110 Abs. 1, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 110 Abs. 1, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 110 Abs. 1, e) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 122 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
 [^1]: RPG (SR 700)
