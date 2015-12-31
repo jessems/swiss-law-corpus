@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/92534/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/92538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung
-vom 11. Dezember 2007 (Stand 1. Januar 2015)
+vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -110,23 +110,20 @@ Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
 Spitalschulung und spezielle Unterstützungsangebote 6).
 § 6
 Maximal anrechenbare Tagestaxe *
-1 Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens
-folgende Tagestaxen für Hotellerie und Betreuung vergütet: *
+1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von
+Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu
+leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau
+geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages
+der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. *
+1 Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim
+werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: *
 1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
 Fr. 205.–
 2. * andere Pflegefamilie:
+Fr. 85.–
+3. * …
+4. * von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
 Fr. 120.–
-3. * Alters- und Pflegeheim ohne Pflegeeinstufung:
-Fr. 135.–
-4. * von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot: Fr.
-120.–
-5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
-Fr. 135.–
-6. * Heim oder Spital bei Pflegebedürftigkeit nach Artikel 7a Absatz 3 Buchstaben
-a bis l Krankenpflege-Leistungsverordnung (KLV), die den Pflegestufen 1 bis
-12 entsprechen:
-6.1. * Pflegestufen 1-2:
-Fr. 170.–
 1)
 2)
 3)
@@ -147,20 +144,18 @@ SR 211.222.338
 
 RRV Ergänzungsleistungen zur AHV/IV
 
-6.2. * Pflegestufen 3-4:
-Fr. 175.–
-6.3. * Pflegestufen 5-6:
-Fr. 185.–
-6.4. * Pflegestufen 7-12:
-Fr. 210.–
+5. *
+
+Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
+Fr. 135.–
+6. * …
 7. * Frauen-/Männerhaus
 7.1. * volljährige Person:
 Fr. 135.–
 7.2. * zusätzlich pro minderjähriges Kind:
 Fr. 45.–
-2 Bestandteil der maximalen Tagestaxe gemäss Absatz 1 Ziffer 6 bilden die Leistun gen der Hotellerie und Betreuung sowie der Eigenanteil der versicherten Person an
-die Pflege. Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig
-nicht angerechnet. *
+2 Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die
+Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. *
 § 7
 Kuraufenthalte
 1 Kosten für ärztlich angeordnete Erholungskuren werden nur vergütet, wenn die
@@ -179,6 +174,10 @@ Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Ver
 § 9
 Spitexorganisationen
 1 Kosten von nach Artikel 51 KVV2) anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
+§ 9a *
+Eigenanteil an ambulante Pflegeleistungen
+1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
+des Krankenversicherers verbleibenden Kosten.
 
 1)
 2)
@@ -192,10 +191,6 @@ RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
-§ 9a *
-Eigenanteil an ambulante Pflegeleistungen
-1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
-des Krankenversicherers verbleibenden Kosten.
 § 10
 Direkt angestelltes Personal
 1 Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder
@@ -284,7 +279,8 @@ wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von d
 Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag
 nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
 2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten
-zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
+zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
+angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
 von den Kosten abgezogen.
 3 Bei Anwendung von Artikel 14 Absatz 5 ELG gelten die Absätze 1 und 2 sinngemäss.
 
@@ -378,14 +374,19 @@ Erlass
 § 5a Abs. 2
 § 5b
 §6
+§ 6 Abs. 1a
+§ 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 1, 1.
 § 6 Abs. 1, 2.
+§ 6 Abs. 1, 2.
+§ 6 Abs. 1, 3.
 § 6 Abs. 1, 3.
 § 6 Abs. 1, 4.
 § 6 Abs. 1, 5.
 § 6 Abs. 1, 6.
 § 6 Abs. 1, 6.
+§ 6 Abs. 1, 6.
 § 6 Abs. 1, 6.,
 6.1.
 § 6 Abs. 1, 6.,
@@ -400,11 +401,6 @@ Erlass
 6.3.
 § 6 Abs. 1, 6.,
 6.4.
-§ 6 Abs. 1, 6.,
-6.4.
-§ 6 Abs. 1, 7.
-§ 6 Abs. 1, 7.,
-7.1.
 
 Beschluss
 11.12.2007
@@ -422,14 +418,19 @@ Beschluss
 03.12.2013
 28.10.2014
 28.10.2014
+10.11.2015
 27.11.2012
+10.11.2015
+14.12.2010
+14.12.2010
+10.11.2015
+27.11.2012
+10.11.2015
+14.12.2010
 14.12.2010
 14.12.2010
 27.11.2012
-14.12.2010
-14.12.2010
-14.12.2010
-27.11.2012
+10.11.2015
 14.12.2010
 
 Inkrafttreten
@@ -448,14 +449,19 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2013
+01.01.2016
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2013
+01.01.2016
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
+01.01.2016
 01.01.2011
 
 Änderung
@@ -474,14 +480,19 @@ geändert
 geändert
 eingefügt
 Titel geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 eingefügt
 
 Amtsblatt
@@ -500,14 +511,19 @@ ABl. 50/2007
 49/2013
 44/2014
 44/2014
+46/2015
 48/2012
+46/2015
+50/2010
+50/2010
+46/2015
+48/2012
+46/2015
+50/2010
 50/2010
 50/2010
 48/2012
-50/2010
-50/2010
-50/2010
-48/2012
+46/2015
 50/2010
 
 27.11.2012
@@ -556,34 +572,20 @@ geändert
 
 eingefügt
 
-50/2010
-
-27.11.2012
-
-01.01.2013
-
-geändert
-
-48/2012
-
-14.12.2010
-14.12.2010
-
-01.01.2011
-01.01.2011
-
-eingefügt
-eingefügt
-
-50/2010
 50/2010
 
 9
 
 831.31
 Element
+§ 6 Abs. 1, 6.,
+6.4.
+§ 6 Abs. 1, 7.
+§ 6 Abs. 1, 7.,
+7.1.
 § 6 Abs. 1, 7.,
 7.2.
+§ 6 Abs. 2
 § 6 Abs. 2
 § 7 Abs. 3
 § 9a
@@ -605,18 +607,39 @@ Element
 RRV Ergänzungsleistungen zur AHV/IV
 
 Beschluss
-14.12.2010
+27.11.2012
 
 Inkrafttreten
-01.01.2011
+01.01.2013
 
 Änderung
-eingefügt
+geändert
 
 Amtsblatt
+48/2012
+
+14.12.2010
+14.12.2010
+
+01.01.2011
+01.01.2011
+
+eingefügt
+eingefügt
+
+50/2010
+50/2010
+
+14.12.2010
+
+01.01.2011
+
+eingefügt
+
 50/2010
 
 27.11.2012
+10.11.2015
 14.12.2010
 27.11.2012
 27.11.2012
@@ -633,6 +656,7 @@ Amtsblatt
 14.12.2010
 
 01.01.2013
+01.01.2016
 01.01.2011
 01.01.2013
 01.01.2013
@@ -649,6 +673,7 @@ Amtsblatt
 01.01.2011
 
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -665,6 +690,7 @@ geändert
 geändert
 
 48/2012
+46/2015
 50/2010
 48/2012
 48/2012
