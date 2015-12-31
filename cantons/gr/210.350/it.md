@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49156/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49161/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
 format: "pdf"
 ---
 
 210.350
 
-Ordinanza sul notariato
-del 26 aprile 2005 (stato 1 gennaio 2007)
+Ordinanza sul notariato * (ONot)
+del 26 aprile 2005 (stato 1 gennaio 2016)
 
 emanata dal Governo il 26 aprile 2005
 visto l'art. 50 della legge sul notariato1)
@@ -59,6 +59,30 @@ CSC 210.300
 Per la valutazione globale finale viene attribuito lo stesso peso ai voti medi
 dell'esame scritto e ai voti dell'esame orale. Supera l'esame di notariato chi raggiun ge un voto medio di almeno 4 in entrambi gli esami.
 
+1a. Condizioni per la nomina di notai regionali *
+Art. 3a *
+Idoneità personale
+1
+L'idoneità personale dei notai regionali sussiste se questi ultimi:
+a)
+adempiono alle condizioni di cui all'articolo 16 capoverso 4 della legge sul
+notariato1);
+b)
+godono dell'esercizio dei diritti civili;
+c)
+non hanno subito condanne penali pronunciate per fatti incompatibili con
+l'attività di notaio regionale, salvo che tali condanne non figurino più negli
+estratti del casellario giudiziale destinati a privati;
+d)
+non sono gravati da attestati di carenza di beni.
+Art. 3b *
+Idoneità professionale
+1
+L'idoneità professionale dei notai regionali sussiste se questi ultimi dispongono di
+un diploma riconosciuto in diritto o in ambito fiduciario.
+2
+In casi eccezionali motivati è possibile derogare al requisito di un diploma riconosciuto, se è dimostrata una pluriennale attività pratica nel settore del notariato.
+
 2. Assunzione della funzione
 Art. 4
 Domanda di rilascio della patente
@@ -74,19 +98,24 @@ estratto del casellario giudiziale centrale;
 d)
 ricevuta del versamento della tassa di patente.
 Art. 5
-
 Tasse
-
 1
+Vengono riscosse le tasse seguenti: *
+a) * per l'esame
+b) * per la stesura del certificato di capacità
+c) * per la patente
 
-a)
-b)
-c)
+1)
 
-La tassa per l'esame ammonta a fr. 1 000.–
-Per la stesura del certificato di capacità si riscuotono fr. 200.–
-La tassa di patente ammonta a fr. 1 000.–
+2
 
+CSC 210.300
+
+fr. 1000. –
+fr. 200. –
+fr. 1000. –
+
+210.350
 Art. 6
 Modello di firma
 1
@@ -104,20 +133,16 @@ per incarichi e consegne.
 Art. 8
 Assicurazione di responsabilità civile
 1
-La somma garantita ammonta per ogni notaio ad almeno 5 000 000 di franchi per
-sinistro.
+La somma garantita ammonta per ogni notaio ad almeno 10 000 000 di franchi per
+sinistro. Per i notai degli uffici del registro fondiario, la somma garantita è da intendersi per circondario del registro fondiario e sinistro. *
 2
-Nei limiti del contratto concluso con il Cantone i notai con patente e gli ufficiali
-del registro fondiario sono liberi di scegliere un'assicurazione con una somma di garanzia più elevata. I circoli devono stipulare i loro contratti di assicurazione di modo
-che anche i notai di circolo siano liberi di scegliere una somma di garanzia più ele vata.
-2
-
-210.350
+Nei limiti del contratto stipulato dal Cantone i notai possono scegliere un'assicurazione con una somma garantita più elevata. Una somma garantita più elevata va
+scelta in ogni caso, se il campo d'attività del notaio presenta un elevato potenziale di
+danno. *
 3
-
-I notai con patente ed i circondari del registro fondiario devono sostenere proporzionalmente le spese ad essi risultanti per l'assicurazione stipulata con il Cantone. La
-fatturazione annuale avviene tramite il Dipartimento competente. I circoli possono
-addebitare le spese per le loro assicurazioni ai notai di circolo.
+I notai con patente, i notai regionali, nonché i circondari del registro fondiario devono sostenere autonomamente e in misura proporzionale la loro quota delle spese
+per l'assicurazione stipulata dal Cantone. La fatturazione annuale viene effettuata
+dall'Amministrazione delle finanze. *
 
 3. Verbali
 Art. 9
@@ -136,13 +161,17 @@ Nel libro verbali A vengono subito iscritte tutte le legalizzazioni effettuate i
 cronologico con:
 a)
 numero di registro progressivo;
+3
+
+210.350
 b)
-data della legalizzazione (anno, mese, giorno);
 c)
-cognome, nome e domicilio del richiedente;
 d)
-oggetto della legalizzazione;
 e)
+
+data della legalizzazione (anno, mese, giorno);
+cognome, nome e domicilio del richiedente;
+oggetto della legalizzazione;
 in caso di legalizzazione della firma: cognome, nome e domicilio della persona interessata;
 f)
 tassa di legalizzazione.
@@ -167,12 +196,7 @@ sono contenuti nell'atto stesso.
 2
 Il libro verbali B deve essere completato con un registro separato contenente i nomi
 delle parti richiedenti l'atto
-
 3
-
-210.350
-3
-
 Il documento recante la formula di documentazione pubblica deve essere munito
 della lettera del libro, dell'annata e del numero.
 
@@ -193,6 +217,10 @@ Il notaio deve prendere in consegna e custodire ordinatamente gli originali e le
 Sono considerati documenti giustificativi i documenti che sono stati presentati per
 singole documentazioni pubbliche e che non sono allegati (ad es. procure, estratti del
 registro, attestazioni, autorizzazioni di autorità o uffici).
+
+4
+
+210.350
 Art. 14
 Luogo e durata
 1
@@ -213,16 +241,13 @@ se un altro notaio con patente riprende tutto il materiale soggetto all'obbligo 
 In ogni caso deve essere redatto un verbale di consegna e inviato alla Commissione
 notarile.
 Art. 16
-Notai di circolo
+Notai regionali *
 1
-I notai di circolo o i loro eredi devono depositare, in presenza del presidente di cir colo, tutto il materiale soggetto all'obbligo di custodia presso l'ufficio di circolo op pure consegnarlo al successore.
-4
-
-210.350
+I notai regionali o i loro eredi devono depositare tutto il materiale soggetto
+all'obbligo di custodia presso la relativa regione oppure consegnarlo al successore, in
+presenza di un membro della Commissione notarile. *
 2
-
 Si applica per analogia l'articolo 15 capoverso 3.
-
 Art. 17
 Ufficiali del registro fondiario
 1
@@ -239,6 +264,10 @@ Se le parti intendono apportare modifiche o correzioni all'atto loro sottoposto,
 pubblica.
 2
 Il notaio deve munire ogni modifica del suo timbro, della firma e della data.
+
+5
+
+210.350
 Art. 19
 Eliminazione di vizi non concernenti elementi essenziali dell'atto
 1
@@ -263,12 +292,7 @@ La Commissione notarile fattura ai notai le ispezioni a seconda del dispendio.
 2
 Il dispendio fatturato della persona incaricata dell'ispezione ammonta a 150 franchi
 all'ora.
-
-5
-
-210.350
 3
-
 Vi si aggiungono eventuali spese in contanti e spese della persona incaricata
 dell'ispezione.
 Art. 21a *
@@ -286,29 +310,35 @@ metà della diaria.
 2
 Il Governo può versare al presidente della Commissione notarile un'indennità di
 presidenza a seconda della spesa di quest'ultimo.
+
+6
+
+210.350
 3
-Per il resto si applicano per analogia le disposizioni dell'ordinanza per i dipendenti
-in servizio parziale del Cantone dei Grigioni.
+
+Per il resto si applicano per analogia le disposizioni dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni 1). *
 
 8. Disposizioni finali
 Art. 23
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente2)
 
 Art. 24
 Abrogazione del diritto previgente, entrata in vigore
 1
-La presente ordinanza è posta in vigore 2) dal Governo.
+La presente ordinanza è posta in vigore 3) dal Governo.
 2
 A questa data vengono abrogate le disposizioni di attuazione dell'ordinanza sul notariato del 3 aprile 1959.
 
 1)
 2)
+3)
 
-6
-
+CSC 170.420
 Le modifiche del diritto previgente non vengono indicate.
 Posta in vigore il 1° mag. 2005 con DG del 26 apr. 2005
+
+7
 
 210.350
 
@@ -316,44 +346,182 @@ Tabella modifiche - Secondo decisione
 Decisione
 26.04.2005
 12.12.2006
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+
+8
 
 Entrata in vigore
 01.05.2005
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
 Art. 21a
+titolo dell'atto normativo
+Titolo 1a.
+Art. 3a
+Art. 3b
+Art. 5 cpv. 1
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 5 cpv. 1, c)
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 8 cpv. 3
+Art. 16
+Art. 16 cpv. 1
+Art. 22 cpv. 3
 
 Cambiamento
 prima versione
 introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
 
 Rimando AGS
--
-
-7
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
 
 210.350
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+titolo dell'atto normativo
+Titolo 1a.
+Art. 3a
+Art. 3b
+Art. 5 cpv. 1
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 5 cpv. 1, c)
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 8 cpv. 3
+Art. 16
+Art. 16 cpv. 1
 Art. 21a
-
-8
+Art. 22 cpv. 3
 
 Decisione
 26.04.2005
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 12.12.2006
+01.12.2015
 
 Entrata in vigore
 01.05.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
 
 Cambiamento
 prima versione
+modifica
 introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica
 
 Rimando AGS
--
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+
+9
