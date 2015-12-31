@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "514.21"
 title: "Allgemeinverbindlicherklärung der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli 2004"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/71597/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/71600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14167"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Allgemeinverbindlicherklärung der überarbeiteten Fassung vom
 1. Januar 2011 des Gesamtarbeitsvertrags für die TankstellenShops des Kantons St.Gallen vom 1. Juli 2004
-vom 11. Oktober 2011 (Stand 1. Januar 2014)
+vom 11. Oktober 2011 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 19561
@@ -26,7 +26,7 @@ Gegenstand
 
 Die Allgemeinverbindlicherklärung der im Amtsblatt (ABl 2011, 2029 ff.) fett gedruckten Bestimmungen der überarbeiteten Fassung vom 1. Januar 2011 des Gesamtarbeitsvertrags für die Tankstellen-Shops des Kantons St.Gallen vom 1. Juli
 20043 (im Folgenden GAV-TS-2011) wird unter Hinweis auf das entsprechende, im
-Amtsblatt veröffentlichte Gesuch (ABl 2013, 2105) verlängert.*
+Amtsblatt veröffentlichte Gesuch (ABl 2015, 2793 f.) verlängert.*
 1
 
 Ziff. 2
@@ -51,7 +51,7 @@ SR 221.215.311.
 Vom Eidgenössischen Volkswirtschaftsdepartement (EVD) genehmigt am 4. November
 2011; im Amtsblatt des Kantons St.Gallen veröffentlicht am 21. November 2011, ABl 2011,
 3123 (vgl. dazu auch ABl 2011, 2029 ff.); in Vollzug ab 1. Dezember 2011 bis 31. Dezember
-2015.
+2017.
 sGS 514.211.
 
 nGS 46–115
@@ -83,7 +83,7 @@ Ziff. 4
 Geltungsdauer
 
 Antragsgemäss gilt die Verlängerung der Allgemeinverbindlicherklärung vom
-1. Januar 2014 bis 31. Dezember 2015. Der Beschluss der Regierung 4 tritt nach der
+1. Januar 2016 bis 31. Dezember 2017. Der Beschluss der Regierung 4 tritt nach der
 Genehmigung durch den Bund und der anschliessenden Veröffentlichung im
 Amtsblatt am ersten Tag des auf die Veröffentlichung folgenden Monats in Kraft
 (Art. 12 Abs. 2 AVEG).5*
@@ -95,8 +95,8 @@ Amtsblatt am ersten Tag des auf die Veröffentlichung folgenden Monats in Kraft
 2
 
 RRB 2013/632.
-Vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) genehmigt am 20. November 2013; im Amtsblatt des Kantons St.Gallen veröffentlicht am 2. Dezember 2013, ABl 2013, 3317 (vgl. dazu auch ABl 2011, 2029 ff.); in Vollzug ab 1. Januar 2013
-bis 31. Dezember 2015.
+Vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) genehmigt am 17. November 2015; im Amtsblatt des Kantons St.Gallen veröffentlicht am 21. Dezember 2015, ABl 2015, 3799 f. (vgl. dazu auch ABl 2011, 2029 ff.); in Vollzug ab 1. Januar
+2016 bis 31. Dezember 2017.
 
 514.21
 
@@ -104,51 +104,71 @@ bis 31. Dezember 2015.
 Bestimmung
 Erlass
 Ziff. 1, Abs. 1
+Ziff. 1, Abs. 1
+Ziff. 4, Abs. 1
 Ziff. 4, Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 46–115
 2014-019
+2016-026
 2014-019
+2016-026
 
 Erlassdatum
 11.10.2011
 29.10.2013
+17.11.2015
 29.10.2013
+17.11.2015
 
 Vollzugsbeginn
 01.12.2011
 01.01.2014
+01.01.2016
 01.01.2014
+01.01.2016
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 46–115
 2014-019
 2014-019
+2016-026
+2016-026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 11.10.2011
 29.10.2013
 29.10.2013
+17.11.2015
+17.11.2015
 
 Vollzugsbeginn
 01.12.2011
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
 
 Bestimmung
 Erlass
+Ziff. 1, Abs. 1
+Ziff. 4, Abs. 1
 Ziff. 1, Abs. 1
 Ziff. 4, Abs. 1
 
