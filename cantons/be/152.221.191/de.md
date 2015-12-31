@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/126676/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/126682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und
 Energiedirektion (Organisationsverordnung BVE; OrV BVE)
-vom 18.10.1995 (Stand 01.01.2015)
+vom 18.10.1995 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 33 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -100,6 +100,7 @@ Bergwerkkommission,
 d
 Energiefachkommission,
 e* …
+e1 * Kommission für Geoinformation,
 f * Nomenklaturkommission.
 2
 Der Regierungsrat und die Bau-, Verkehrs- und Energiedirektion können weitere, nichtständige beratende Kommissionen einsetzen.
@@ -247,7 +248,7 @@ g*
 h*
 i*
 
-erfüllt die dem Kanton durch die eidgenössische und kantonale Vermessungsgesetzgebung übertragenen Aufgaben;
+erfüllt die dem Kanton durch die eidgenössische und kantonale Geoinformationsgesetzgebung übertragenen Aufgaben;
 koordiniert und führt die der Direktion obliegenden Aufgaben der Baulandumlegung und Grenzregulierung durch;
 leitet, überwacht und verifiziert die Arbeiten der amtlichen Vermessung
 und koordiniert diese mit den andern Vermessungsvorhaben;
@@ -255,8 +256,7 @@ beschafft geographische Grundlagedaten und unterstützt die übrigen Ämter in d
 unterstützt andere Stellen der Kantonsverwaltung bei vermessungstechnischen Fragen;
 hat die Aufsicht im Vermessungswesen;
 berät, unterstützt und koordiniert die Direktionen und die Staatskanzlei hinsichtlich der Geoinformation und erlässt die notwendigen fachlichen Weisungen;
-leitet die direktionsübergreifenden Koordinationsgremien im Bereich der
-Geoinformation;
+hat die Aufsicht über den Leitungskataster;
 ist zuständig für die Festlegung der geografischen Namen der amtlichen
 Vermessung;
 
@@ -580,8 +580,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -661,27 +661,42 @@ Beschluss
 29.10.2014
 05.11.2014
 05.11.2014
+11.11.2015
+11.11.2015
+11.11.2015
 
 152.221.191
 Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Anhang 1
 Art. 1 Abs. 1, m
 Art. 14 Abs. 1, f
+Art. 3 Abs. 1, e1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, h
 
 Änderung
 Inhalt geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 14-100
 14-109
 14-109
+15-95
+15-95
+15-95
 
 12
 
@@ -701,6 +716,7 @@ Art. 2 Abs. 1, e
 Art. 2 Abs. 1, g
 Art. 2 Abs. 1, h
 Art. 3 Abs. 1, e
+Art. 3 Abs. 1, e1
 Art. 3 Abs. 1, f
 Art. 4 Abs. 4
 Art. 6
@@ -712,7 +728,9 @@ Art. 8
 Art. 9
 Art. 9
 Art. 9 Abs. 1, a
+Art. 9 Abs. 1, a
 Art. 9 Abs. 1, g
+Art. 9 Abs. 1, h
 Art. 9 Abs. 1, h
 Art. 9 Abs. 1, i
 Art. 9 Abs. 1, k
@@ -728,9 +746,6 @@ Art. 12 Abs. 1, h
 Art. 13
 Art. 14 Abs. 1, a
 Art. 14 Abs. 1, c
-Art. 14 Abs. 1, d
-Art. 14 Abs. 1, f
-Art. 15
 
 Beschluss
 18.10.1995
@@ -745,6 +760,7 @@ Beschluss
 29.10.2014
 20.10.2004
 23.01.2013
+11.11.2015
 15.09.2010
 10.11.1999
 02.07.1997
@@ -756,8 +772,10 @@ Beschluss
 26.01.2005
 26.01.2005
 26.01.2011
+11.11.2015
 26.01.2005
 26.01.2005
+11.11.2015
 15.09.2010
 15.09.2010
 15.09.2010
@@ -772,9 +790,6 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
-05.11.2014
-26.10.2005
 
 Inkrafttreten
 01.01.1996
@@ -789,6 +804,7 @@ Inkrafttreten
 01.01.2015
 01.01.2005
 01.04.2013
+01.01.2016
 01.01.2011
 01.02.2000
 01.01.1998
@@ -800,8 +816,10 @@ Inkrafttreten
 01.04.2005
 01.04.2005
 01.04.2011
+01.01.2016
 01.04.2005
 01.04.2005
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -816,9 +834,6 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2006
 
 Änderung
 Erstfassung
@@ -834,17 +849,20 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 aufgehoben
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -859,9 +877,6 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-aufgehoben
-eingefügt
 geändert
 
 BAG-Fundstelle
@@ -877,6 +892,7 @@ BAG-Fundstelle
 14-100
 04-86
 13-10
+15-95
 10-70
 00-1
 97-54
@@ -888,8 +904,10 @@ BAG-Fundstelle
 05-11
 05-11
 05-11
+15-95
 05-11
 05-11
+15-95
 10-70
 10-70
 10-70
@@ -904,33 +922,45 @@ BAG-Fundstelle
 14-100
 14-100
 14-100
-14-100
-14-109
-05-129
 
 13
 Element
+Art. 14 Abs. 1, d
+Art. 14 Abs. 1, f
+Art. 15
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
 Anhang 1
 
 152.221.191
 Beschluss
+29.10.2014
+05.11.2014
+26.10.2005
 02.07.1997
 29.10.2008
 29.10.2014
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2006
 01.01.1998
 01.01.2009
 01.01.2015
 
 Änderung
+aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-100
+14-109
+05-129
 97-54
 08-125
 14-100
