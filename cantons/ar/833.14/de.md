@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.14"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.14/versions/866/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.14/versions/1065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Bundesgesetzes über die Krankenversicherung
 
 (EG zum KVG)
 
-vom 14.09.2009 (Stand 01.01.2015)
+vom 14.09.2009 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement vollzieht die Bundesgesetzgebung über die Krankenversicherung, soweit nicht andere Stellen zuständig sind.
 
-<sup>2</sup> Das Departement Gesundheit übt die Aufsicht über den Vollzug dieses Gesetzes aus.
+<sup>2</sup> Das Departement Gesundheit und Soziales übt die Aufsicht über den Vollzug dieses Gesetzes aus. \*
 
 ###### Art. 6 d) Ausgleichskasse
 
@@ -296,12 +296,14 @@ Lf. Nr. / Abl. 1126
 | 13.09.2010 | 01.01.2011 | Art. 27 Abs. 2 | geändert | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 27 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
 | 16.06.2014 | 01.01.2015 | Art. 11 Abs. 2 | geändert | 1266 / 2014, S. 688 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 14.09.2009 | 01.01.2010 | Erstfassung | 1126 |
+| Art. 5 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 11 Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 27 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 | Art. 27 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
