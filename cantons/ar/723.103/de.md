@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "723.103"
 title: "Verordnung über die Gebühren für Geodaten"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/9554/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/244504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2668"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren für Geodaten
-vom 23. Oktober 2012 (Stand 1. November 2012)
+vom 23. Oktober 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 15 Abs. 4 des kantonale Geoinformationsgesetz vom 26.
@@ -82,16 +82,16 @@ d)
 e)
 2
 
+Die Gebühren können detailliert oder als Pauschalen abgerechnet werden.
+
+Art. 4
+1
+
 der Grundgebühr (G);
 den Rabatten (R);
 dem Zuschlag oder der Reduktion für die gewerbliche Nutzung (GN);
 den Bereitstellungskosten (B);
 den Transportkosten (T).
-
-Die Gebühren können detailliert oder als Pauschalen abgerechnet werden.
-
-Art. 4
-1
 
 Berechnung der Gebühr
 
@@ -124,7 +124,7 @@ a) Georeferenzdaten
 
 1
 
-Die Grundgebühr für die im Anhang 1 und 2 der kantonalen Geoinformationsverordnung1) als Georeferenzdaten bezeichneten Geobasisdatensätze berechnet sich für Vektordaten, Rasterdaten und Punkte nach folgender
+Die Grundgebühr für die im Anhang 1 und 2 der kantonalen Geoinformationsverordnung2) als Georeferenzdaten bezeichneten Geobasisdatensätze berechnet sich für Vektordaten, Rasterdaten und Punkte nach folgender
 Formel: G = Z_I-III x IE x M^0.75. Dabei bedeuten:
 a)
 b)
@@ -140,7 +140,7 @@ b) Übrige Geobasisdatensätze
 
 1
 
-Für die übrigen Geobasisdatensätze gemäss Anhang 1 und 2 der kantonalen Geoinformationsverordnung2) gelten die pauschalen Grundgebühren gemäss Anhang Ziff. 1.3, für 3-D-Daten Ziff. 1.4.
+Für die übrigen Geobasisdatensätze gemäss Anhang 1 und 2 der kantonalen Geoinformationsverordnung3) gelten die pauschalen Grundgebühren gemäss Anhang Ziff. 1.3, für 3-D-Daten Ziff. 1.4.
 Art. 8
 
 c) Zusammengesetzte Produkte
@@ -169,12 +169,12 @@ als auch für die gewerbliche Nutzung abgeschlossen werden.
 
 Die Gebühr wird jährlich in Rechnung gestellt.
 
-1)
-
-kGeoIV (bGS 723.101)
-kGeoIV (bGS 723.101)
-
 2)
+
+kGeoIV (bGS 723.101)
+kGeoIV (bGS 723.101)
+
+3)
 
 3
 
@@ -195,7 +195,8 @@ a)
 b)
 
 Kategorie 1: normale gewerbliche Nutzung gemäss Anhang Ziff. 3;
-Kategorie 2: vertraglich zu regelnde gewerbliche Nutzung gemäss Anhang Ziff. 3.
+Kategorie 2: vertraglich zu regelnde gewerbliche Nutzung gemäss
+Anhang Ziff. 3.
 
 2
 
@@ -219,7 +220,9 @@ b)
 
 nicht netzgebundene Bereitstellung (offline) in analoger oder digitaler
 Form: eine Pauschale gemäss Anhang Ziff. 4.1;
-netzgebundene Bereitstellung (online) in digitaler Form: eine Pauschale für jede eingegangene Bestellung oder Maximalwert pro Jahr für jeden Anschluss gemäss Anhang Ziff. 4.2.
+netzgebundene Bereitstellung (online) in digitaler Form: eine
+Pauschale für jede eingegangene Bestellung oder Maximalwert pro
+Jahr für jeden Anschluss gemäss Anhang Ziff. 4.2.
 
 3
 
@@ -315,11 +318,11 @@ d)
 
 Verwendung für das Erstellen, Nachführen und Verwalten der amtlichen Vermessung;
 Veröffentlichung zur amtlichen Erläuterung von Wahl- und Abstimmungsvorlagen auf Bundes-, Kantons- und Gemeindeebene;
-Verwendung für hoheitliche Aufgaben von Behörden des Bundes, von
-Kanton oder der Gemeinde;
+Verwendung für hoheitliche Aufgaben von Behörden des Bundes,
+von Kanton oder der Gemeinde;
 Verwendung zum Eigengebrauch für rein wissenschaftliche Zwecke,
-insbesondere in Forschungsarbeiten und in qualifizierten Arbeiten wie
-Diplom- und Masterarbeiten sowie Dissertationen.
+insbesondere in Forschungsarbeiten und in qualifizierten Arbeiten
+wie Diplom- und Masterarbeiten sowie Dissertationen.
 
 2
 
@@ -345,11 +348,11 @@ c)
 
 6
 
-öffentliche Bildungsinstitutionen des Bundes, der Kantone und der Gemeinden: für den Eigengebrauch;
+öffentliche Bildungsinstitutionen des Bundes, der Kantone und der
+Gemeinden: für den Eigengebrauch;
 Forschungsinstitutionen des Bundes und der Kantone: für den Eigengebrauch;
 steuerbefreite schweizerische gemeinnützige Organisationen gemäss
-der schweizerischen Zertifizierungsstelle (ZEWO): für alle Nutzungen,
-ausser für die Weitergabe an Dritte.
+der schweizerischen Zertifizierungsstelle (ZEWO): für alle Nutzungen, ausser für die Weitergabe an Dritte.
 
 Ausserrhodische Gesetzessammlung
 
@@ -551,8 +554,7 @@ Zuschlag > 25 %
 resp. elektronische Medien (CD, DVD etc.)
 - Verwendung im Internet, Pixelzahl: unbegrenzt
 Zuschlag > 25 %
-- Erhebliche Umarbeitung oder Filterung der DaReduktion bis 90 %
-ten
+- Erhebliche Umarbeitung oder Filterung der Daten Reduktion bis 90 %
 Die Zuschläge und die Reduktion werden kumuliert.
 
 Anhang Gebührenverordnung (Gebührentarif)
@@ -628,7 +630,7 @@ s. Ziff. 5.2.2
 Anhang Gebührenverordnung (Gebührentarif)
 
 4.5 Personelle Aufwendungen
-Die Stundenansätze richten sich nach der jeweiligen Weisung des Departements Bau und Umwelt über die Honorierung der Leistungen im Planungsbereich und den folgenden Kategorien:
+Die Stundenansätze richten sich nach der jeweiligen Weisung des Departements Bau und Volkswirtschaft über die Honorierung der Leistungen im Planungsbereich und den folgenden Kategorien:
 
 Leitende Funktion
 Sachbearbeitung
@@ -757,8 +759,8 @@ b) Nachträgliche Beglaubigung, Einwilligung oder Verfügung zur Vernichtung
 Fr.
 Nachträgliche Beglaubigung (inkl. Beglaubigungsgebühr)
 nach Aufwand
-400.00
 Nachträgliche Erteilung der Einwilligung (Art. 33 Abs. 1
+400.00
 2
 GeoIV )
 Erlass einer Verfügung zur Vernichtung oder Einziehung
