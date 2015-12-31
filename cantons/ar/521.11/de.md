@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2010-12-14"
-source: "https://www.lexfind.ch/tolv/7635/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/191402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2095"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Polizeigesetz *
 (Polizeiverordnung, PolV)
-vom 10. Dezember 2002 (Stand 14. Dezember 2010)
+vom 10. Dezember 2002 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 43 des Polizeigesetzes vom 13. Mai 2002,1)
@@ -32,11 +32,11 @@ Art. 1
 
 Gliederung
 
-Die Kantonspolizei ist in Abteilungen und Fachbereiche unterteilt.
+Die Kantonspolizei ist in Abteilungen unterteilt.
 
 2
 
-Die Abteilungen und Fachbereiche stehen unter der Leitung von Polizeioffizierinnen oder -offizieren; diese bilden den Kommando-Führungsstab, welcher unter der Leitung der Polizeikommandantin oder des Polizeikommandanten steht.
+Die Abteilungen stehen unter der Leitung von Polizeioffizierinnen oder -offizieren; diese bilden den Kommando-Führungsstab, welcher unter der Leitung der Polizeikommandantin oder des Polizeikommandanten steht.
 3
 
 Die Abteilungen können in Dienststellen und Polizeiposten unterteilt werden.
@@ -46,14 +46,14 @@ Informationspflicht
 
 1
 
-Die Polizeikommandantin oder der Polizeikommandant hat das Departement Sicherheit und Justiz in geeigneter Form über die Aufgabenerfüllung
-und die Bewältigung von Ereignissen zu informieren.
+Die Polizeikommandantin oder der Polizeikommandant hat das Departement Inneres und Sicherheit in geeigneter Form über die Aufgabenerfüllung
+und die Bewältigung von Ereignissen zu informieren. *
 
 1)
 
 bGS 521.1
 * vgl. Änderungstabelle am Schluss des Erlasses
-806
+Lf. Nr. / Abl. 806
 
 1
 
@@ -78,7 +78,7 @@ Aufgaben
 1
 
 Die Kantonspolizei erfüllt die ihr vom Gesetz, vom Regierungsrat oder vom
-Departement Sicherheit und Justiz zugewiesenen Aufgaben.
+Departement Inneres und Sicherheit zugewiesenen Aufgaben. *
 Art. 5
 
 Dienstbetrieb
@@ -105,12 +105,12 @@ Art. 7
 
 Standorte
 
-Das Polizeikommando befindet sich in Trogen.
+Das Polizeikommando befindet sich in Herisau.
 
 2
 
-In Herisau, Teufen und Heiden befinden sich Regionalposten, welche
-durch weitere Posten ergänzt werden können. *
+In Herisau, Teufen und Heiden befinden sich Regionalposten, welche durch
+weitere Posten ergänzt werden können. *
 3
 
 Die Gemeinden verpflichten sich, der Kantonspolizei bei Bedarf ausreichende und geeignete Arbeitsräume gegen angemessene Entschädigung
@@ -188,7 +188,7 @@ Rückerstattung der Ausbildungskosten
 
 1
 
-Polizeiangehörige, die während der Polizeischule oder im Verlauf der ersten fünf Jahre nach Abschluss der Polizeischule freiwillig aus der Kanntonspolizei austreten, oder Polizeiangehörige, denen in dieser Zeit fristlos gekündigt wird aus Gründen, die sie zu vertreten haben, haben dem Kanton die
+Polizeiangehörige, die während der Polizeischule oder im Verlauf der ersten fünf Jahre nach Abschluss der Polizeischule freiwillig aus der Kantonspolizei austreten, oder Polizeiangehörige, denen in dieser Zeit fristlos gekündigt wird aus Gründen, die sie zu vertreten haben, haben dem Kanton die
 Ausbildungskosten zurückzuerstatten. *
 1bis
 
@@ -255,7 +255,8 @@ c)
 unmittelbar aufgrund eines Alarms, der bei der Kantonspolizei nach
 Drücken einer Alarm-Taste im überwachten Bereich eingeht;
 auf Veranlassung einer Dienst habenden Person, wenn ein anderweitiger Alarm eingeht, der den überwachten Bereich betrifft;
-auf Anweisung des Pikettoffiziers, wenn aufgrund der polizeilichen Lagebeurteilung die Annahme gerechtfertigt ist, dass im überwachten
+auf Anweisung des Pikettoffiziers, wenn aufgrund der polizeilichen
+Lagebeurteilung die Annahme gerechtfertigt ist, dass im überwachten
 Bereich eine besondere Gefährdungssituation besteht.
 
 3
@@ -266,7 +267,6 @@ Art. 12b * Nachträgliche Einsichtnahme in gespeicherte Videoaufnahmen
 1
 
 In gespeicherte Videoaufnahmen wird im Übrigen nur auf Anweisung des
-zuständigen Verhörrichters bzw. der zuständigen Verhörrichterin oder des
 Staatsanwaltes bzw. der Staatsanwältin Einsicht genommen.
 Art. 12c * Potokollierung
 1
@@ -334,14 +334,14 @@ Bei dieser Aufgabenbearbeitung sind die Polizeiangehörigen direkt der Polizeiko
 3
 
 Die Kantonspolizei erfüllt ihren Staatsschutzauftrag gemäss Weisungen
-des Departements Sicherheit und Justiz und führt eine Geschäftskontrolle
-über die eingegangenen und erledigten Aufträge oder Anfragen.
+des Departements Inneres und Sicherheit und führt eine Geschäftskontrolle
+über die eingegangenen und erledigten Aufträge oder Anfragen. *
 Art. 14
 1
 
 Informationspflicht
 
-Die Polizeikommandantin oder der Polizeikommandant informiert das Departement Sicherheit und Justiz über die Aufgabenerfüllung im Staatsschutzbereich.
+Die Polizeikommandantin oder der Polizeikommandant informiert das Departement Inneres und Sicherheit über die Aufgabenerfüllung im Staatsschutzbereich. *
 
 1)
 
@@ -364,8 +364,9 @@ Dienstpflicht
 
 1
 
-Die Polizeiangehörigen erfüllen ihren Dienst nach bestem Wissen und Gewissen. Sie haben auch dann tätig zu werden, wenn damit Gefahren für die
-eigene Person verbunden sind, es sei denn, dass das Ausmass der Gefahren in keinem angemessenen Verhältnis steht.
+Die Polizeiangehörigen erfüllen ihren Dienst nach bestem Wissen und
+Gewissen. Sie haben auch dann tätig zu werden, wenn damit Gefahren für
+die eigene Person verbunden sind, es sei denn, dass das Ausmass der Gefahren in keinem angemessenen Verhältnis steht.
 2
 
 Der Gefahrenabwehr ist grundsätzlich Vorrang vor der Strafverfolgung zu
@@ -403,8 +404,7 @@ Pikettdienst- Leistungen herangezogen werden.
 3
 
 Sie haben in der Regel das vom Polizeikommando zur Verfügung gestellte
-Kommunikationsmittel zu tragen. Einzelheiten und Ausnahmen von der
-Tragpflicht regelt das Polizeikommando in einer Dienstvorschrift.
+Kommunikationsmittel zu tragen. Einzelheiten und Ausnahmen von der Tragpflicht regelt das Polizeikommando in einer Dienstvorschrift.
 
 7
 
@@ -421,8 +421,8 @@ Die Arbeitszeit richtet sich nach der Dienstplanung sowie nach besonderen
 Weisungen.
 2
 
-Das Polizeikommando kann in Absprache mit dem Departement Sicherheit
-und Justiz Teilzeitarbeit bewilligen.
+Das Polizeikommando kann in Absprache mit dem Departement Inneres
+und Sicherheit Teilzeitarbeit bewilligen. *
 Art. 19 *
 
 …
@@ -520,7 +520,7 @@ Wohnsitz
 
 1
 
-Das Departement Sicherheit und Justiz kann Ausnahmen von der gesetzlichen Wohnsitzpflicht bewilligen, wenn
+Das Departement Inneres und Sicherheit kann Ausnahmen von der gesetzlichen Wohnsitzpflicht bewilligen, wenn *
 a)
 
 1)
@@ -538,8 +538,9 @@ b)
 
 Ausserrhodische Gesetzessammlung
 
-die Fahrzeit mit einem Motorfahrzeug vom ersuchten Wohnort zum zugeteilten Dienstort nicht über 20 Minuten beträgt oder innerhalb des
-Kantons liegt.
+die Fahrzeit mit einem Motorfahrzeug vom ersuchten Wohnort zum
+zugeteilten Dienstort nicht über 20 Minuten beträgt oder innerhalb
+des Kantons liegt.
 
 2
 
@@ -592,30 +593,37 @@ Die Kantonspolizei hat folgende Dienstgrade:
 a)
 1)
 
-10
-
 Dienstgrade
 
 Polizeioffizierin / Polizeioffizier
 
 REIS (bGS 142.211.1)
 
+10
+
 (2.2.)
 
 Ausserrhodische Gesetzessammlung
 
+b) *
+c) *
+d)
+e) *
+f) *
+g) *
+h)
+
 521.11
 
-b) * Polizei-Adjutantin / Polizei-Adjutant (Adj)
-c) * Polizei-Feldweibelin / Polizei-Feldweibel (Fw)
-d)
+Polizei-Adjutantin / Polizei-Adjutant (Adj)
+Polizei-Feldweibelin / Polizei-Feldweibel (Fw)
 Polizei-Wachtmeisterin 1 und 2/Polizei-Wachtmeister 1 und 2 (Wm 1
 und Wm 2)
-e) * Polizei-Korporalin / Polizei-Korporal (Kpl)
-f) * Polizei-Gefreite (Gfr)
-g) * Polizistin / Polizist (Pol)
-h)
+Polizei-Korporalin / Polizei-Korporal (Kpl)
+Polizei-Gefreite (Gfr)
+Polizistin / Polizist (Pol)
 Polizeiaspirantin / Polizeiaspirant
+
 Art. 29
 
 Begriff und Zuständigkeit
@@ -626,7 +634,7 @@ Als Beförderung im Polizeidienst gilt der Aufstieg in einen höheren Dienstgrad
 2
 
 Beförderungen bis und mit Polizei-Adjutantin oder Polizei-Adjutant nimmt
-das Departement Sicherheit und Justiz vor, darüber der Regierungsrat. *
+das Departement Inneres und Sicherheit vor, darüber der Regierungsrat. *
 3
 
 Beförderungstermin ist in der Regel der 1. Januar.
@@ -655,31 +663,43 @@ Dienstjahre
 
 Für Beförderungen sind folgende Dienstjahre eine weitere Voraussetzung:
 
-a) * Polizistin / Polizist: Erfolgreicher Abschluss der Polizeischule
-b) * Polizei-Gefreite: 4 Jahre nach Abschluss der Polizeischule
-c) * Polizei-Korporalin / Polizei-Korporal: 3 Jahre seit der Beförderung zur
+a) *
+b) *
+c) *
+d) *
+
+Polizistin / Polizist: Erfolgreicher Abschluss der Polizeischule
+Polizei-Gefreite: 4 Jahre nach Abschluss der Polizeischule
+Polizei-Korporalin / Polizei-Korporal: 3 Jahre seit der Beförderung zur
 oder zum Polizei-Gefreiten
-d) * Polizei-Wachtmeisterin 2 / Polizei-Wachtmeister 2: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
+Polizei-Wachtmeisterin 2 / Polizei-Wachtmeister 2: 4 Jahre seit der
+Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
 
 11
 
 521.11
+e) *
+f) *
+g) *
 
 Ausserrhodische Gesetzessammlung
 
-e) * Polizei-Wachtmeisterin 1 / Polizei-Wachtmeister 1: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
-f) * Polizei-Feldweibelin/Polizei-Feldweibel: 4 Jahre seit der Beförderung
-zur Polizei-Wachtmeisterin 1 / zum PolizeiWachtmeister 1
-g) * Polizei-Adjutantin / Polizei-Adjutant 2 Jahre seit der Beförderung zur
+Polizei-Wachtmeisterin 1 / Polizei-Wachtmeister 1: 4 Jahre seit der
+Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
+Polizei-Feldweibelin/Polizei-Feldweibel: 4 Jahre seit der Beförderung
+zur Polizei-Wachtmeisterin 1 / zum Polizei- Wachtmeister 1
+Polizei-Adjutantin / Polizei-Adjutant 2 Jahre seit der Beförderung zur
 Polizei-Feldweibelin/zum Polizei-Feldweibel
+
 2
 
 Bei Führungsfunktionen und beim Vorliegen ausserordentlicher Leistungen
-kann das Departement Sicherheit und Justiz die für Beförderungsschritte
+kann das Departement Inneres und Sicherheit die für Beförderungsschritte
 vorgesehenen Dienstjahre kürzen. *
 3
 
-Bei der Übernahme einer Führungsposition kann das Departement Sicherheit und Justiz die direkte Beförderung in den dafür vorgesehenen Grad vornehmen.
+Bei der Übernahme einer Führungsposition kann das Departement Inneres
+und Sicherheit die direkte Beförderung in den dafür vorgesehenen Grad vornehmen. *
 Art. 32 *
 
 Funktionen
@@ -699,10 +719,15 @@ Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu hö
 2
 
 Zu Polizei-Feldweibelinnen oder Polizei-Feldweibeln können ernannt werden:
-a) * die Stellvertreterin oder der Stellvertreter der Regionenchefs bzw. der
+a) *
+b) *
+c) *
+
+die Stellvertreterin oder der Stellvertreter der Regionenchefs bzw. der
 Dienstchefs;
-b) * Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu höheren Graden erlaubt.
-c) * …
+Polizeiangehörige, welche eine Funktion bekleiden, die eine Beförderung zu höheren Graden erlaubt.
+…
+
 2bis
 
 Polizeiangehörige mit Spezialaufgaben erhalten zusätzlich die Bezeichnung „mit besonderen Aufgaben“ (mbA). *
@@ -710,20 +735,26 @@ Polizeiangehörige mit Spezialaufgaben erhalten zusätzlich die Bezeichnung „m
 
 Zu Polizei-Adjutantinnen oder Polizei-Adjutanten können ernannt werden:
 
-a) * die Chefin oder der Chef der Regionalpolizeiposten;
-b) * die Chefin oder der Chef eines Dienstes;
+a) *
+b) *
 
 12
 
-Ausserrhodische Gesetzessammlung
+die Chefin oder der Chef der Regionalpolizeiposten;
+die Chefin oder der Chef eines Dienstes;
 
-521.11
+Ausserrhodische Gesetzessammlung
 
 c) *
 
-Offizier-Stellvertreter oder die Chefin bzw. der Chef Stabsdienste. Diese erhalten zusätzlich die Bezeichnung „ mit besonderen Aufgaben“
-(mbA).
-d) * …
+d) *
+
+521.11
+
+Offizier-Stellvertreter oder die Chefin bzw. der Chef Stabsdienste.
+Diese erhalten zusätzlich die Bezeichnung „ mit besonderen Aufgaben“ (mbA).
+…
+
 Art. 33
 
 Offizierinnen oder Offiziere
@@ -734,61 +765,15 @@ Die Beförderung zur Polizei-Offizierin oder zum Polizei-Offizier setzt in der
 Regel die Führung einer Abteilung, eines Dienstleistungszentrums oder die
 Funktion einer Chefin / eines Chefs Support und Personelles voraus. *
 III. Besoldung und Entschädigungen
-Art. 34 *
+Art. 34–44 *
 
 …
-
-Art. 35 *
-
-…
-
-Art. 36 *
-
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44 *
-
-…
-
-(2.3.)
-
-13
-
-521.11
-
-Ausserrhodische Gesetzessammlung
 
 IV. Diensthundewesen
 Art. 45
 1
+
+(2.3.)
 
 (2.4.)
 
@@ -822,31 +807,30 @@ Finanzielle Beiträge
 
 Für Diensthunde wird ein jährliches Futtergeld ausgerichtet.
 
+13
+
+521.11
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Das Polizeikommando beteiligt sich an den Kosten für die Anschaffung von
 Polizeihunden, für bauliche Einrichtungen im Zusammenhang mit der Hundehaltung sowie für tierärztliche Besuche.
 3
 
-Die Höhe der Beiträge bestimmt das Departement Sicherheit und Justiz.
-
+Die Höhe der Beiträge bestimmt das Departement Inneres und Sicherheit. *
 4
 
 Das Polizeikommando kann die Entrichtung dieser Beiträge vom erfolgreichen Abschluss anerkannter jährlicher Prüfungen abhängig machen.
 Art. 48
-1
 
 Versicherung
 
+1
+
 Es besteht eine Haftpflichtversicherung des Kantons für Diensthunde. Eine
 allfällige Zusatzversicherung wird vom Polizeikommando bezahlt.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-521.11
-
 V. Disziplinarwesen
 Art. 49
 1
@@ -878,32 +862,30 @@ Verfahren
 Für die vorgesehenen Massnahmen sind zuständig:
 
 a)
-b)
+b) *
 c)
 
 die Polizeikommandantin oder der Polizeikommandant für den schriftlichen Verweis und die Versetzung im Dienst;
-das Departement Sicherheit und Justiz zusätzlich für die vorübergehende Einstellung im Dienst und für die disziplinarische Entlassung;
+das Departement Inneres und Sicherheit zusätzlich für die vorübergehende Einstellung im Dienst und für die disziplinarische Entlassung;
 der Regierungsrat für die disziplinarische Entlassung, soweit sie fristlos erfolgt.
 
 2
 
 Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege1).
+1)
+
+VRPG (bGS 143.1)
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+521.11
+
 3
 
 Rekurse haben keine aufschiebende Wirkung. Die Rekursbehörde kann
 eine gegenteilige Verfügung treffen2).
-
-1)
-2)
-
-VRPG (bGS 143.1)
-Art. 36 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (bGS 143.1)
-
-15
-
-521.11
-
-Ausserrhodische Gesetzessammlung
 
 3. Abschnitt: Weitere Bestimmungen
 I. Gebühren
@@ -927,46 +909,58 @@ Häusliche Gewalt
 
 Häusliche Gewalt liegt insbesondere vor, wenn Personen innerhalb einer
 bestehenden oder aufgelösten familiären, ehelichen oder partnerschaftlichen
-Beziehung physische, psychische oder sexuelle Gewalt ausüben oder androhen.
+Beziehung physische, psychische oder sexuelle Gewalt ausüben oder
+androhen.
 2
 
 Die Kriterien für den Entscheid einer Wegweisung, eines Rückkehr-, eines
 Annäherungs- oder eines Kontaktverbotes sind: *
 a)
-
-Mitbewohnerinnen und Mitbewohner sind ernsthaft gefährdet; sie wurden verbal, psychisch, physisch oder sexuell konkret bedroht;
 b)
-wiederholte Interventionen ohne vorgängige Wegweisung; jeder Fall ist
-in Berücksichtigung der Kriterien und unter Miteinbezug früherer Vorfälle neu zu beurteilen;
+
 c)
+
+d) *
+
+2)
+3)
+
+Mitbewohnerinnen und Mitbewohner sind ernsthaft gefährdet; sie
+wurden verbal, psychisch, physisch oder sexuell konkret bedroht;
+wiederholte Interventionen ohne vorgängige Wegweisung; jeder Fall
+ist in Berücksichtigung der Kriterien und unter Miteinbezug früherer
+Vorfälle neu zu beurteilen;
 der Zustand der auszuweisenden Person ist für die Mitbewohnerin
-oder den Mitbewohner aufgrund von Gewalttätigkeit, Aggressivität, Unberechenbarkeit, massiver Drohung gegen die Gesundheit, das Leben
-und oder die sexuelle Integrität nicht zumutbar.
-d) * die nachstellende Person verfolgt den davon betroffenen Menschen
-fortgesetzt, belästigt oder bedroht ihn und versetzt ihn so in Angst und
-Schrecken (Stalking).
+oder den Mitbewohner aufgrund von Gewalttätigkeit, Aggressivität,
+Unberechenbarkeit, massiver Drohung gegen die Gesundheit, das
+Leben und oder die sexuelle Integrität nicht zumutbar.
+die nachstellende Person verfolgt den davon betroffenen Menschen
+fortgesetzt, belästigt oder bedroht ihn und versetzt ihn so in Angst
+und Schrecken (Stalking).
+
+Art. 36 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (bGS 143.1)
+bGS 521.13
+
+15
+
+521.11
+
+Ausserrhodische Gesetzessammlung
+
 3
 
 Wenn die Kriterien erfüllt sind, wird die Gewalt ausübende oder gewaltbereite Person weggewiesen aus:
 a)
 b)
-3)
 
-16
-
-dem gemeinsam benutzten Wohnraum, ungeachtet der Miet- oder Eigentumsverhältnisse;
+dem gemeinsam benutzten Wohnraum, ungeachtet der Miet- oder
+Eigentumsverhältnisse;
 dem Wohnraum der gewaltbetroffenen Person.
-
-bGS 521.13
-
-Ausserrhodische Gesetzessammlung
-
-521.11
 
 4
 
-Das Polizeikommando ist in Zusammenarbeit mit dem Departement Sicherheit und Justiz für die Bereitstellung der Informationsunterlagen an die
-Betroffenen verantwortlich.
+Das Polizeikommando ist in Zusammenarbeit mit dem Departement Inneres und Sicherheit für die Bereitstellung der Informationsunterlagen an die
+Betroffenen verantwortlich. *
 5
 
 Der Notfallzettel wird vom Polizeikommando bereitgestellt und aktualisiert.
@@ -991,19 +985,30 @@ deren räumliche Nähe sucht;
 unter Verwendung von Kommunikationsmitteln oder über Dritte Kontakt herzustellen versucht;
 unter missbräuchlicher Verwendung von Daten Bestellungen von Waren oder Dienstleistungen aufgibt;
 sie mit der Verletzung von Leib und Leben, körperlicher Unversehrtheit, Gesundheit oder Freiheit ihrer selbst oder einer ihr nahestehenden Person bedroht, oder
-eine andere vergleichbare Handlung vornimmt und dadurch ihre Lebensgestaltung schwerwiegend beeinträchtigt.
+eine andere vergleichbare Handlung vornimmt und dadurch ihre
+Lebensgestaltung schwerwiegend beeinträchtigt.
 
 III. Gefahrenabwehr durch Private
 Art. 53
+1
 
 (3.3.)
 
 Grossveranstaltungen
 
-1
+Das Polizeikommando verfügt bei Grossveranstaltungen die gemäss
+Strassenverkehrsgesetz1) und den dazugehörenden Ausführungsbestimmungen notwendigen Verkehrsanordnungen und -beschränkungen.
 
-Das Polizeikommando verfügt bei Grossveranstaltungen die gemäss Strassenverkehrsgesetz1) und den dazugehörenden Ausführungsbestimmungen
-notwendigen Verkehrsanordnungen und -beschränkungen.
+1)
+
+SR 741.01
+
+16
+
+Ausserrhodische Gesetzessammlung
+
+521.11
+
 2
 
 Die Veranstalter haben rechtzeitig und mit der notwendigen Begründung
@@ -1011,19 +1016,7 @@ ein entsprechendes Gesuch zu stellen.
 3
 
 Das Erteilen der Bewilligung kann von der Gewährleistung eines angemessenen Ordnungs- und Sicherheitsdienstes abhängig gemacht werden2)
-
-1)
-2)
-
-SR 741.01
-Vgl. Art. 37 Polizeigesetz (bGS 521.1)
-
-17
-
-521.11
 Art. 54
-
-Ausserrhodische Gesetzessammlung
 
 Uniformen und ähnliche Erkennungszeichen
 
@@ -1039,9 +1032,8 @@ IV. Sicherheitskommission
 Art. 55
 1
 
-Für die Bereiche Polizei, Armee, Bevölkerungsschutz und Feuerwehr beruft das Departement Sicherheit und Justiz eine aus Vertreterinnen oder
-Vertretern von Kanton und Gemeinden sowie Mitgliedern des Kantonalen
-Führungsstabes und Fachspezialistinnen oder Fachspezialisten zusammengesetzte Sicherheitskommission.
+Für die Bereiche Polizei, Armee, Bevölkerungsschutz und Feuerwehr beruft
+das Departement Inneres und Sicherheit eine aus Vertreterinnen oder Vertretern von Kanton und Gemeinden sowie Mitgliedern des Kantonalen Führungsstabes und Fachspezialistinnen oder Fachspezialisten zusammengesetzte Sicherheitskommission. *
 2
 
 Die Kommission hat Beratungsfunktion, jedoch keine Weisungsbefugnis.
@@ -1057,624 +1049,410 @@ Dienstvorschriften
 
 Die Polizeikommandantin oder der Polizeikommandant erlässt die erforderlichen Dienstvorschriften.
 Art. 57
-1
-
-18
 
 Inkrafttreten
 
+1
+
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-Ausserrhodische Gesetzessammlung
+2)
+
+Vgl. Art. 37 Polizeigesetz (bGS 521.1)
+
+17
 
 521.11
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+
+18
 
 Inkrafttreten
 01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
 
 Element
 Art. 19
-
-Änderung
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 34
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 35
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 36
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 37
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 38
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 39
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 40
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 41
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 42
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 43
-
-aufgehoben
-
-30.10.2006
-
-01.01.2008
-
 Art. 44
-
-aufgehoben
-
-02.03.2010
-
-15.03.2010
-
 Erlasstitel
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 5 Abs. 3
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 7 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 7a
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
 Art. 9 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 11 Abs. 1
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-Art. 11 Abs. 1bis eingefügt
-
-02.03.2010
-
-15.03.2010
-
+Art. 11 Abs. 1bis
 Art. 12a
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
 Art. 12b
-
-eingefügt
-
-Lf. Nr. / Abl.
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-
-19
-
-521.11
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Element
 Art. 12c
-
-Änderung
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
 Art. 12d
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
 Art. 12e
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
 Art. 16 Abs. 1
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 20 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 23 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 23a
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
 Art. 26 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-Art. 28 Abs. 1,
-b)
-Art. 28 Abs. 1,
-c)
-Art. 28 Abs. 1,
-e)
-Art. 28 Abs. 1,
-f)
-Art. 28 Abs. 1,
-g)
+Art. 28 Abs. 1, b)
+Art. 28 Abs. 1, c)
+Art. 28 Abs. 1, e)
+Art. 28 Abs. 1, f)
+Art. 28 Abs. 1, g)
 Art. 29 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-02.03.2010
-
-15.03.2010
-
-Art. 31 Abs. 1,
-a)
-Art. 31 Abs. 1,
-b)
-Art. 31 Abs. 1,
-c)
-Art. 31 Abs. 1,
-d)
-Art. 31 Abs. 1,
-e)
-Art. 31 Abs. 1,
-f)
-Art. 31 Abs. 1,
-g)
+Art. 31 Abs. 1, a)
+Art. 31 Abs. 1, b)
+Art. 31 Abs. 1, c)
+Art. 31 Abs. 1, d)
+Art. 31 Abs. 1, e)
+Art. 31 Abs. 1, f)
+Art. 31 Abs. 1, g)
 Art. 31 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
 Art. 32
-
-totalrevidiert
-
-20
-
-geändert
-geändert
-geändert
-geändert
-geändert
-
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Element
 Art. 33 Abs. 1
-
-Änderung
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Titel 3.2.
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
 Art. 52 Abs. 2
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-Art. 52 Abs. 2,
-d)
+Art. 52 Abs. 2, d)
 Art. 52 Abs. 6
 
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
 02.03.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
+Inkrafttreten
 15.03.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
+Element
 Art. 52a
-
-eingefügt
-
-14.12.2010
-
-14.12.2010
-
 Art. 32 Abs. 1
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-Art. 32 Abs. 2,
-a)
-Art. 32 Abs. 2,
-b)
-Art. 32 Abs. 2,
-c)
+Art. 32 Abs. 2, a)
+Art. 32 Abs. 2, b)
+Art. 32 Abs. 2, c)
 Art. 32 Abs. 2bis
+Art. 32 Abs. 3, a)
+Art. 32 Abs. 3, b)
+Art. 32 Abs. 3, c)
+Art. 32 Abs. 3, d)
+Art. 2 Abs. 1
+Art. 4 Abs. 1
+Art. 13 Abs. 3
+Art. 14 Abs. 1
+Art. 18 Abs. 2
+Art. 24 Abs. 1
+Art. 29 Abs. 2
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 47 Abs. 3
+Art. 50 Abs. 1, b)
+Art. 52 Abs. 4
+Art. 55 Abs. 1
 
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-14.12.2010
-
-Art. 32 Abs. 3,
-a)
-Art. 32 Abs. 3,
-b)
-Art. 32 Abs. 3,
-c)
-Art. 32 Abs. 3,
-d)
-
+Änderung
 eingefügt
-
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
-
+geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 521.11
 Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
+1145 / 2010, S. 261
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
-21
+19
 
 521.11
 
@@ -1683,623 +1461,387 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
-
-Beschluss
-02.03.2010
-
-Inkrafttreten
-15.03.2010
-
-Änderung
-geändert
-
+Art. 2 Abs. 1
+Art. 4 Abs. 1
 Art. 5 Abs. 3
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
 Art. 7 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
 Art. 7a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
 Art. 9 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
+Art. 11 Abs. 1
+Art. 11 Abs. 1bis
 Art. 12a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
 Art. 12b
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
 Art. 12c
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
 Art. 12d
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
 Art. 12e
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
+Art. 13 Abs. 3
+Art. 14 Abs. 1
 Art. 16 Abs. 1
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
+Art. 18 Abs. 2
 Art. 19
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
 Art. 20 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
 Art. 23 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
 Art. 23a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
+Art. 24 Abs. 1
 Art. 26 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 28 Abs. 1,
-b)
-Art. 28 Abs. 1,
-c)
-Art. 28 Abs. 1,
-e)
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 11 Abs. 1
-Art. 11 Abs. 1
-
-22
-
-bis
-
-Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1032 / 2006, S.
-978
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-
-Ausserrhodische Gesetzessammlung
-
-Element
-Art. 28 Abs. 1,
-f)
-Art. 28 Abs. 1,
-g)
+Art. 28 Abs. 1, b)
+Art. 28 Abs. 1, c)
+Art. 28 Abs. 1, e)
+Art. 28 Abs. 1, f)
+Art. 28 Abs. 1, g)
 Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 31 Abs. 1, a)
+Art. 31 Abs. 1, b)
+Art. 31 Abs. 1, c)
+Art. 31 Abs. 1, d)
+Art. 31 Abs. 1, e)
+Art. 31 Abs. 1, f)
+Art. 31 Abs. 1, g)
+Art. 31 Abs. 2
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 2, a)
+Art. 32 Abs. 2, b)
+Art. 32 Abs. 2, c)
+Art. 32 Abs. 2bis
+Art. 32 Abs. 3, a)
+Art. 32 Abs. 3, b)
+
+20
 
 Beschluss
 02.03.2010
+11.05.2015
+11.05.2015
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+11.05.2015
+11.05.2015
+02.03.2010
+11.05.2015
+30.10.2006
+02.03.2010
+02.03.2010
+02.03.2010
+11.05.2015
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+11.05.2015
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+02.03.2010
+11.05.2015
+11.05.2015
+02.03.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
 
 Inkrafttreten
 15.03.2010
+01.01.2016
+01.01.2016
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+01.01.2016
+01.01.2016
+15.03.2010
+01.01.2016
+01.01.2008
+15.03.2010
+15.03.2010
+15.03.2010
+01.01.2016
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+01.01.2016
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+15.03.2010
+01.01.2016
+01.01.2016
+15.03.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
 
 Änderung
 geändert
-
-02.03.2010
-
-15.03.2010
-
 geändert
-
-02.03.2010
-
-15.03.2010
-
 geändert
-
-Art. 31 Abs. 1,
-a)
-Art. 31 Abs. 1,
-b)
-Art. 31 Abs. 1,
-c)
-Art. 31 Abs. 1,
-d)
-Art. 31 Abs. 1,
-e)
-Art. 31 Abs. 1,
-f)
-Art. 31 Abs. 1,
-g)
-Art. 31 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
 geändert
-
-02.03.2010
-
-15.03.2010
-
 geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 32
-
-02.03.2010
-
-15.03.2010
-
-totalrevidiert
-
-Art. 32 Abs. 1
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-Art. 32 Abs. 2,
-a)
-Art. 32 Abs. 2,
-b)
-Art. 32 Abs. 2,
-c)
-Art. 32 Abs. 2bis
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-geändert
-
-14.12.2010
-
-14.12.2010
-
-aufgehoben
-
-14.12.2010
-
-14.12.2010
-
 eingefügt
-
-Art. 32 Abs. 3,
-a)
-Art. 32 Abs. 3,
-b)
-Art. 32 Abs. 3,
-c)
-Art. 32 Abs. 3,
-d)
-Art. 33 Abs. 1
-
-14.12.2010
-
-14.12.2010
-
 geändert
-
-14.12.2010
-
-14.12.2010
-
 geändert
-
-14.12.2010
-
-14.12.2010
-
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
-
-14.12.2010
-
-14.12.2010
-
+geändert
+geändert
+geändert
 aufgehoben
-
-02.03.2010
-
-15.03.2010
-
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 geändert
 
-Art. 34
-
-30.10.2006
-
-01.01.2008
-
-aufgehoben
-
-521.11
 Lf. Nr. / Abl.
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1182 / 2010, S.
-1548
-1145 / 2010, S.
-261
-1032 / 2006, S.
-978
-
-23
-
-521.11
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1032 / 2006, S. 978
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 32 Abs. 3, c)
+Art. 32 Abs. 3, d)
+Art. 33 Abs. 1
+Art. 34
 Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44
+Art. 47 Abs. 3
+Art. 50 Abs. 1, b)
+Titel 3.2.
+Art. 52 Abs. 2
+Art. 52 Abs. 2, d)
+Art. 52 Abs. 4
+Art. 52 Abs. 6
+Art. 52a
+Art. 55 Abs. 1
 
 Beschluss
+14.12.2010
+14.12.2010
+02.03.2010
 30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+30.10.2006
+11.05.2015
+11.05.2015
+02.03.2010
+02.03.2010
+02.03.2010
+11.05.2015
+02.03.2010
+02.03.2010
+11.05.2015
 
 Inkrafttreten
+14.12.2010
+14.12.2010
+15.03.2010
 01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2016
+15.03.2010
+15.03.2010
+15.03.2010
+01.01.2016
+15.03.2010
+15.03.2010
+01.01.2016
 
 Änderung
+geändert
 aufgehoben
-
-Art. 36
-
-30.10.2006
-
-01.01.2008
-
+geändert
 aufgehoben
-
-Art. 37
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 38
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 39
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 40
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 41
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 42
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 43
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Art. 44
-
-30.10.2006
-
-01.01.2008
-
 aufgehoben
-
-Titel 3.2.
-
-02.03.2010
-
-15.03.2010
-
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 geändert
 
-Art. 52 Abs. 2
-
-02.03.2010
-
-15.03.2010
-
-geändert
-
-Art. 52 Abs. 2,
-d)
-Art. 52 Abs. 6
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-Art. 52a
-
-02.03.2010
-
-15.03.2010
-
-eingefügt
-
-24
-
+521.11
 Lf. Nr. / Abl.
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1032 / 2006, S.
-978
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
-1145 / 2010, S.
-261
+1182 / 2010, S. 1548
+1182 / 2010, S. 1548
+1145 / 2010, S. 261
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1032 / 2006, S. 978
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+1145 / 2010, S. 261
+1145 / 2010, S. 261
+1287 / 2015, S. 588
+
+21
