@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Loi fédérale du 23 juin 2006 sur les professions médicales universitaires (Loi sur les professions médicales, LPMéd)"
 short: "LPMéd"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les professions médicales universitaires
 811.11
 
 (Loi sur les professions médicales, LPMéd)
-du 23 juin 2006 (Etat le 1er janvier 2015)
+du 23 juin 2006 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 95, al. 1, de la Constitution1,
@@ -175,11 +175,9 @@ c.
 
 de communiquer, de manière adéquate et en fonction de l’objectif à atteindre, avec les patients et les autres personnes concernées;
 
-d.
-
-d’assumer leurs responsabilités dans le domaine de la santé et au sein de la
-collectivité de manière conforme aux spécificités de leur profession;
-
+d.3 d’assumer leurs responsabilités dans le domaine de la santé, notamment dans
+le domaine des soins médicaux de base, et au sein de la société de manière
+conforme aux spécificités de leur profession;
 e.
 
 d’exercer les tâches d’organisation et de gestion qui leur incombent dans le
@@ -223,6 +221,9 @@ Connaissances, aptitudes et capacités
 1 A la fin de leur formation universitaire, les personnes qui suivent une filière
 
 d’études doivent posséder les connaissances, les aptitudes et les capacités suivantes:
+
+3
+
 a.
 
 disposer des bases scientifiques nécessaires pour prendre des mesures préventives, diagnostiques, thérapeutiques, palliatives et de réhabilitation;
@@ -235,16 +236,18 @@ c.
 
 savoir reconnaître et évaluer les facteurs de maintien de la santé et en tenir
 compte dans leur activité professionnelle;
-
-d.
-
-être capables de conseiller, de suivre et de soigner leurs patients en collaboration avec des membres d’autres professions;
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
 
 3
 
 811.11
 
 Professions médicales
+
+d.
+
+être capables de conseiller, de suivre et de soigner leurs patients en collaboration avec des membres d’autres professions;
 
 e.
 
@@ -278,8 +281,9 @@ Art. 7
 
 Compétences sociales et développement de la personnalité
 
-Les programmes de formation doivent concourir au développement de la personnalité et des compétences sociales des étudiants afin qu’ils puissent faire face aux
-exigences professionnelles futures. Ils doivent en particulier permettre aux étudiants:
+Les filières d’études doivent concourir au développement de la personnalité et des
+compétences sociales des étudiants afin qu’ils puissent faire face aux exigences
+professionnelles futures. Elles doivent en particulier permettre aux étudiants:4
 a.
 
 de reconnaître et de respecter les limites de l’activité médicale ainsi que
@@ -303,28 +307,29 @@ Art. 8
 Médecine humaine, médecine dentaire et chiropratique
 
 Les personnes ayant terminé leurs études de médecine humaine, de médecine dentaire ou de chiropratique doivent:
+a.
 
 4
 
-a.
+4
 
 connaître les structures et les mécanismes fonctionnels de base du corps
 humain nécessaires à l’exercice de leur profession, du niveau moléculaire à
 celui de l’organisme, dans toutes les phases d’évolution et à tous les stades
 compris entre la santé et la maladie;
-
-b.
-
-maîtriser, dans leur champ d’activité professionnel, le diagnostic et le traitement des troubles de la santé et des maladies fréquents ainsi que des affections qui nécessitent une intervention d’urgence;
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
 
 L sur les professions médicales
 
+b.
+
 811.11
 
-c.
+maîtriser, dans leur champ d’activité professionnel, le diagnostic et le traitement des troubles de la santé et des maladies fréquents ainsi que des affections qui nécessitent une intervention d’urgence;
 
-être capables de prescrire les médicaments de façon professionnelle, respectueuse de l’environnement et économique;
-
+c.5 être capables d’utiliser les produits thérapeuthiques de façon professionnelle,
+respectueuse de l’environnement et économique;
 d.
 
 reconnaître les signes cliniques importants relevant des domaines professionnels voisins et adapter leur activité aux problèmes plus importants dont
@@ -342,10 +347,8 @@ particulier les facteurs et les conséquences de nature physique, psychique,
 sociale, juridique, économique, culturelle et écologique, et en tenir compte
 dans la résolution des problèmes de santé aux niveaux individuel et collectif;
 
-g.
-
-comprendre les patients en tant qu’individus ainsi que dans leur environnement social et accéder à leurs requêtes ainsi qu’à celles de leurs proches;
-
+g.6 comprendre les patients en tant qu’individus et dans leur environnement
+social et répondre à leurs préoccupations ainsi qu’à celles de leurs proches;
 h.
 
 œuvrer en faveur de la santé humaine en donnant des conseils et en prenant
@@ -357,8 +360,16 @@ i.
 respecter la dignité et l’autonomie des personnes concernées, connaître les
 principes de base de l’éthique, être familiarisées avec les différents problèmes éthiques qui se posent dans leur profession et se laisser guider, dans
 leurs activités professionnelle et scientifique, par des principes éthiques
-visant le bien des êtres humains.
+visant le bien des êtres humains;
 
+j.7
+
+posséder des connaissances appropriées sur les méthodes et les démarches
+thérapeutiques de la médecine complémentaire;
+
+k.8 être familiarisées avec les tâches des différents professionnels du domaine
+des soins médicaux de base et connaître le rôle central et la fonction des
+médecins de famille.
 Art. 9
 
 Pharmacie
@@ -366,18 +377,36 @@ Pharmacie
 Les personnes ayant terminé leurs études de pharmacie doivent:
 a.
 
-connaître et comprendre notamment les bases scientifiques et les dispositions légales concernant la fabrication, la remise et la distribution de médicaments et d’adjuvants pharmaceutiques, l’établissement de la documentation y relative ainsi que leur élimination;
+5
+6
+7
+8
 
+connaître et comprendre notamment les bases scientifiques et les dispositions légales concernant la fabrication, la remise et la distribution de médi-
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+
+5
+
+811.11
+
+Professions médicales
+
+caments et d’adjuvants pharmaceutiques, l’établissement de la documentation y relative ainsi que leur élimination;
 b.
 
 comprendre les interactions entre les médicaments et leur environnement;
 
-c.
-
-posséder des connaissances étendues sur le recours aux médicaments et aux
-dispositifs médicaux importants, ainsi que sur leurs effets, leur utilisation et
-leurs risques;
-
+c.9 posséder des connaissances complètes sur le recours aux médicaments et aux
+dispositifs médicaux importants pour leur profession, ainsi que sur leurs
+effets, leur utilisation et leurs risques;
 d.
 
 connaître les thérapies non médicamenteuses les plus importantes pour l’être
@@ -389,32 +418,55 @@ e.
 d’autres professions de la santé et contribuer avec ces derniers à conseiller
 les patients sur les questions de santé;
 
-f.
-
-contribuer à la promotion et au maintien de la santé ainsi qu’à la prévention
-des maladies;
-
-5
-
-811.11
+f.10 contribuer à la promotion et au maintien de la santé ainsi qu’à la prévention
+des maladies et acquérir les compétences correspondantes, notamment dans
+le domaine des vaccinations;
 g.
-
-Art. 10
-
-Professions médicales
 
 respecter la dignité et l’autonomie des personnes concernées, connaître les
 principes de base de l’éthique, être familiarisées avec les différents problèmes éthiques qui se posent en médecine, particulièrement dans la thérapie
 médicamenteuse, et se laisser guider, dans leurs activités professionnelle et
-scientifique, par des principes éthiques visant le bien des êtres humains.
+scientifique, par des principes éthiques visant le bien des êtres humains;
+
+h.11 être familiarisées avec les tâches des différents professionnels dans le
+domaine des soins médicaux de base;
+i.12 connaître et comprendre notamment les principes et les bases professionnelles concernant la fabrication, la remise, la distribution, la documentation
+et l’élimination des médicaments de la médecine complémentaire, mais aussi
+les dispositions légales en la matière;
+j.13 posséder des connaissances de base appropriées en matière de diagnostic et
+de traitement des troubles de la santé et des maladies qui surviennent fréquemment.
+Art. 10
+
 Médecine vétérinaire
 
 Les personnes ayant terminé leurs études de médecine vétérinaire doivent:
 a.
 
-connaître les structures et les mécanismes fonctionnels de base de l’organisme animal nécessaires à l’exercice de leur profession, du niveau moléculaire à celui de l’organisme, dans toutes les phases d’évolution et à tous les
-stades compris entre la santé et la maladie;
+9
+10
+11
+12
+13
 
+6
+
+connaître les structures et les mécanismes fonctionnels de base de l’organisme animal nécessaires à l’exercice de leur profession, du niveau molécuNouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+
+L sur les professions médicales
+
+811.11
+
+laire à celui de l’organisme, dans toutes les phases d’évolution et à tous les
+stades compris entre la santé et la maladie;
 b.
 
 posséder les connaissances de base sur le comportement des animaux, qu’ils
@@ -453,8 +505,10 @@ interprétations;
 h.
 
 respecter l’intégrité des organismes vivants et connaître les conflits potentiels entre les différents besoins de l’animal, de l’être humain, de la société et
-de l’environnement, mais aussi être en mesure d’appliquer leurs connaissances en étant conscientes de leurs responsabilités.
+de l’environnement, mais aussi être en mesure d’appliquer leurs connaissances en étant conscientes de leurs responsabilités;
 
+i.14 posséder des connaissances appropriées sur les méthodes et les démarches
+thérapeutiques de la médecine complémentaire.
 Art. 11
 
 Objectifs de la formation à d’autres professions médicales
@@ -463,9 +517,16 @@ Si un diplôme fédéral est créé pour une autre profession en vertu de l’ar
 Conseil fédéral fixe les objectifs de la formation qui mène à l’obtention de ce
 diplôme.
 
-6
+14
 
-L sur les professions médicales
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+
+7
+
+811.11
+
+Professions médicales
 
 Section 3
 
@@ -474,8 +535,6 @@ Examen fédéral et diplômes
 Art. 12
 
 Admission
-
-811.11
 
 1 Les conditions d’admission à l’examen fédéral sont les suivantes:
 
@@ -506,7 +565,7 @@ sur la liste établie par le Département fédéral de l’intérieur (départem
 3 Après avoir consulté la Commission des professions médicales et le Conseil des
 
 hautes écoles, le Conseil fédéral détermine le nombre de crédits d’études visés à
-l’al. 2, let. a.3
+l’al. 2, let. a.15
 Art. 13
 
 Règlement d’examen
@@ -537,7 +596,9 @@ Examen fédéral
 1 La formation universitaire s’achève par la réussite de l’examen fédéral.
 2 L’examen fédéral doit permettre de déterminer si les étudiants:
 
-3
+15
+
+8
 
 a.
 
@@ -552,13 +613,11 @@ Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l�
 et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
 FF 2009 4067).
 
-7
-
-811.11
-
-Professions médicales
+L sur les professions médicales
 
 Art. 15
+
+811.11
 
 Reconnaissance de diplômes étrangers
 
@@ -599,8 +658,6 @@ capacités, compétences sociales et comportements acquis lors de la formation u
 leur activité professionnelle sous leur propre responsabilité dans le domaine considéré.
 2 Elle doit notamment les rendre aptes à:
 
-8
-
 a.
 
 poser des diagnostics sûrs et à prescrire ou à effectuer les thérapies adéquates;
@@ -623,9 +680,19 @@ e.
 prendre des mesures visant au maintien et à la promotion de la santé ainsi
 qu’à la prévention;
 
-f.
+f.16 utiliser de manière efficace, appropriée et économique les moyens qui sont à
+leur disposition;
 
-utiliser de manière économique les moyens qui sont à leur disposition;
+16
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+
+9
+
+811.11
+
+Professions médicales
 
 g.
 
@@ -633,14 +700,18 @@ collaborer avec leur collègues en Suisse et à l’étranger, avec les membres
 d’autres professions de la santé et avec les autorités compétentes en matière
 de santé publique;
 
-L sur les professions médicales
-
 h.
 
-811.11
+continuer de se former pendant toute la durée de leur activité professionnelle;
 
-continuer de se former pendant toute la durée de leur activité professionnelle.
+i.17 comprendre les tâches des différents professionnels dans le domaine des
+soins médicaux de base et leurs interactions, y compris le rôle de pilotage de
+la médecine de famille, et à remplir leurs tâches dans ce domaine conformément aux spécificités de leur profession.
+3 Les médecins actifs dans les soins médicaux de base doivent acquérir leurs con-
 
+naissances, aptitudes et capacités spécifiques à la médecine de famille au cours de la
+formation postgrade correspondante dans le domaine de la médecine de famille,
+partiellement sous forme d’assistanat au cabinet.18
 Art. 18
 
 Durée
@@ -668,6 +739,20 @@ ditée dans leur domaine.
 
 à une association professionnelle.
 
+17
+18
+
+10
+
+Introduite par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+
+L sur les professions médicales
+
+811.11
+
 Section 3
 Octroi des titres postgrades et reconnaissance de titres
 postgrades étrangers
@@ -691,17 +776,7 @@ postgrade fédéral correspondant.
 3 La reconnaissance de titres postgrades étrangers relève de la compétence de la
 
 Commission des professions médicales.
-9
-
-811.11
-
-Professions médicales
-
-4 La Commission des professions médicales, si elle ne reconnaît pas un titre post-
-
-grade étranger, fixe les conditions de l’obtention du titre fédéral correspondant après
-avoir entendu les organisations responsables de la filière de formation postgrade
-concernée.
+4 …19
 
 Chapitre 5
 Accréditation des filières d’études et des filières de formation postgrade
@@ -725,9 +800,23 @@ Accréditation obligatoire
 
 1 Toute filière d’études menant à l’obtention d’un diplôme fédéral doit être accrédi-
 
-tée conformément à la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)4 et conformément à la présente loi. Chaque filière ne
+tée conformément à la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)20 et conformément à la présente loi. Chaque filière ne
+
+19
+20
+
+Abrogé par le ch. I de la LF du 20 mars 2015, avec effet au 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+RS 414.20
+
+11
+
+811.11
+
+Professions médicales
+
 donne lieu qu’à une seule procédure d’accréditation. Celle-ci est conforme à l’art. 32
-LEHE.5
+LEHE.21
 2 Les filières de formation postgrade menant à l’obtention d’un titre fédéral doivent
 
 être accréditées conformément à la présente loi.
@@ -736,37 +825,14 @@ Section 2
 
 Critères d’accréditation
 
-Art. 246
+Art. 2422
 
 Filières d’études
 
 1 Une filière d’études menant à l’obtention d’un diplôme fédéral est accréditée si elle
 
-répond, outre à l’exigence d’accréditation prévue à l’art. 31 LEHE7, aux critères
+répond, outre à l’exigence d’accréditation prévue à l’art. 31 LEHE23, aux critères
 suivants:
-
-4
-5
-
-6
-
-7
-
-10
-
-RS 414.20
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-RS 414.20
-
-L sur les professions médicales
-
-811.11
-
 a.
 
 permettre aux étudiants d’atteindre les objectifs de la formation à la profession médicale universitaire qu’ils ont choisie;
@@ -787,6 +853,15 @@ Filières de formation postgrade
 1 Une filière de formation postgrade devant mener à l’obtention d’un titre postgrade
 
 fédéral est accréditée aux conditions suivantes:
+
+21
+
+22
+
+23
+
+12
+
 a.
 
 elle est sous la responsabilité d’une association professionnelle nationale ou
@@ -812,6 +887,18 @@ objectifs visés à l’art. 17;
 f.
 
 elle comprend tant une formation pratique qu’un enseignement théorique;
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+RS 414.20
+
+L sur les professions médicales
+
+811.11
 
 g.
 
@@ -841,14 +928,8 @@ critère d’accréditation visé à l’al. 1, let. b.
 
 prévues pour chaque profession médicale universitaire.
 
-11
-
-811.11
-
-Professions médicales
-
 Section 3
-Procédure d’accréditation des filières de formation postgrade8
+Procédure d’accréditation des filières de formation postgrade24
 Art. 26
 
 Demande et autoévaluation
@@ -856,7 +937,7 @@ Demande et autoévaluation
 1 L’organisation
 
 responsable d’une filière de formation postgrade adresse une
-demande d’accréditation à l’instance d’accréditation (art. 47, al. 2).9
+demande d’accréditation à l’instance d’accréditation (art. 47, al. 2).25
 
 2 Elle joint à sa demande un rapport qui atteste le respect des critères d’accréditation.
 
@@ -866,7 +947,7 @@ Evaluation externe
 
 1 L’organe d’accréditation (art. 48, al. 2) institue des commissions d’experts char-
 
-gées de contrôler les filières de formation postgrade.10
+gées de contrôler les filières de formation postgrade.26
 2 Les
 
 commissions d’experts se composent de spécialistes suisses et étrangers
@@ -878,9 +959,31 @@ complètent le rapport d’autoévaluation des requérants par leurs propres
 analyses.
 
 4 Elles soumettent une requête d’accréditation motivée à l’organe d’accréditation.
-5 L’organe d’accréditation peut, après avoir consulté la Commission des professions
 
-médicales:
+24
+
+25
+
+26
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+
+13
+
+811.11
+
+Professions médicales
+
+5 L’organe d’accréditation peut:27
+
 a.
 
 renvoyer la requête d’accréditation à la commission d’experts pour un traitement plus approfondi;
@@ -900,23 +1003,54 @@ Décision d’accréditation
 sion des professions médicales.
 2 Elle peut assortir l’accréditation de charges.
 
-Art. 29
+Art. 2928
 
 Durée de validité
 
-La durée de validité de l’accréditation est de sept ans au plus.
+1 La durée de validité de l’accréditation des filières d’études est régie par la loi du
 
-8
+30 septembre 2011 sur l’encouragement et la coordination des hautes écoles29.
+2 La durée de validité de l’accréditation des filières de formation postgrade est de
 
-9
+sept ans au plus.
+Art. 30
 
-10
+Charges et révocation
 
-12
+1 Si l’accréditation est assortie de charges, l’organisation responsable de la filière de
 
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
+formation postgrade doit prouver l’exécution des charges dans le délai fixé par la
+décision d’accréditation.30
+2 Si les charges ne sont exécutées que partiellement, l’instance d’accréditation peut
+
+en imposer de nouvelles.
+3 Si
+
+l’inexécution des charges met gravement en cause le respect des critères
+d’accréditation, l’instance d’accréditation peut révoquer l’accréditation à la requête
+de l’organe d’accréditation.
+Art. 3131
+
+Modification d’une filière de formation postgrade accréditée
+
+1 Toute modification matérielle d’une filière de formation postgrade accréditée doit
+
+être portée à la connaissance de l’instance d’accréditation.32
+
+27
+28
+29
+30
+
+31
+
+14
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+RS 414.20
 Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
 et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
 FF 2009 4067).
@@ -926,88 +1060,37 @@ FF 2009 4067).
 
 L sur les professions médicales
 
-Art. 30
-
 811.11
 
-Charges et révocation
-
-1 Si l’accréditation est assortie de charges, l’organisation responsable de la filière de
-
-formation postgrade doit prouver l’exécution des charges dans le délai fixé par la
-décision d’accréditation.11
-2 Si les charges ne sont exécutées que partiellement, l’instance d’accréditation peut
-
-en imposer de nouvelles.
-3 Si
-
-l’inexécution des charges met gravement en cause le respect des critères
-d’accréditation, l’instance d’accréditation peut révoquer l’accréditation à la requête
-de l’organe d’accréditation.
-Art. 3112
-
-Modification d’une filière de formation postgrade accréditée
-
-1 Toute modification fondamentale du contenu ou de l’organisation d’une filière de
-
-formation postgrade accréditée doit être portée à la connaissance de l’instance
-d’accréditation.
 2 Si la modification ne respecte pas les critères d’accréditation, l’instance d’accrédi-
 
 tation peut imposer des charges.
+Art. 31a33
+
+Obligation de renseigner
+
+Les organisations responsables de la formation postgrade sont tenues de fournir
+gratuitement à l’instance d’accréditation, sur sa demande, tous les renseignements,
+rapports et documents dont elle a besoin pour l’exercice de ses tâches de surveillance.
 
 Section 3a
 
-Financement de l’accréditation13
+Financement de l’accréditation34
 
 Art. 32
 
-…14
+…35
 
 1 L’accréditation
 
 des filières d’études est financée conformément à l’art. 35
 
-LEHE15.16
+LEHE36.37
 2 L’accréditation des filières de formation postgrade est financée par des émolu-
 
 ments.
 
-11
-
-12
-
-13
-
-14
-
-15
-16
-
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-Introduit par le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement et la
-coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-Abrogé par le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement et la
-coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-RS 414.20
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-
-13
-
-811.11
-
 Section 4
-
-Professions médicales
 
 Liste des filières d’études étrangères reconnues
 
@@ -1021,6 +1104,36 @@ inscrites sur la liste si ces filières ont été soumises à une procédure d�
 qui garantit que la formation répond aux exigences de qualité fixées dans la présente
 loi.
 3 Le Conseil fédéral règle le contrôle périodique des filières d’études reconnues.
+
+32
+33
+34
+
+35
+
+36
+37
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5081; FF 2013 5583).
+Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+Introduit par le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement et la
+coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+Abrogé par le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement et la
+coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+RS 414.20
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+
+15
+
+811.11
+
+Professions médicales
 
 Chapitre 6
 
@@ -1038,41 +1151,21 @@ Obligation de s’annoncer
 
 1 Les titulaires de qualifications professionnelles étrangères qui peuvent se prévaloir
 
-de l’annexe III de l’accord du 21 juin 199917 entre la Confédération suisse d’une
+de l’annexe III de l’accord du 21 juin 199938 entre la Confédération suisse d’une
 part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre
 circulation des personnes, ou de l’annexe K de la Convention du 4 janvier
-1960instituant l’Association européenne de libre-échange (AELE)18 peuvent exercer sans autorisation une profession médicale universitaire à titre indépendant et en
+1960instituant l’Association européenne de libre-échange (AELE)39 peuvent exercer sans autorisation une profession médicale universitaire à titre indépendant et en
 qualité de prestataires de services. Ils doivent s’annoncer selon la procédure instaurée par la loi fédérale du 14 décembre 2012 portant sur l’obligation des prestataires
-de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications19. L’autorité cantonale
-compétente inscrit la déclaration au registre.20
+de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications40. L’autorité cantonale
+compétente inscrit la déclaration au registre.41
 2 Les titulaires d’une autorisation cantonale ont le droit d’exercer leur profession
 
 médicale à titre indépendant dans un autre canton, pendant 90 jours au plus par
 année civile, sans devoir requérir une autorisation de ce canton. Les restrictions et
 les charges liées à leur autorisation s’appliquent aussi à cette activité. Ces personnes
-
-17
-18
-19
-20
-
-14
-
-RS 0.142.112.681
-RS 0.632.31
-RS 935.01
-Nouvelle teneur selon l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2417; FF 2012 4103).
-
-L sur les professions médicales
-
-811.11
-
 doivent s’annoncer auprès de l’autorité cantonale compétente. Celle-ci inscrit
-l’annonce au registre.21
-3 …22
+l’annonce au registre.42
+3 …43
 
 Art. 36
 
@@ -1082,9 +1175,40 @@ Conditions requises pour l’octroi de l’autorisation
 
 a.
 
+38
+39
+40
+41
+
+42
+
+43
+
+16
+
 est titulaire du diplôme fédéral correspondant;
 
+RS 0.142.112.681
+RS 0.632.31
+RS 935.01
+Nouvelle teneur selon l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des
+prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
+professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
+1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+Phrase introduite par l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des
+prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
+professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
+1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+Abrogé par l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des prestataires
+de services de déclarer leurs qualifications professionnelles dans le cadre des professions
+réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
+(RO 2013 2417; FF 2012 4103).
+
+L sur les professions médicales
+
 b.
+
+811.11
 
 est digne de confiance et présente, tant physiquement que psychiquement,
 les garanties nécessaires à un exercice irréprochable de la profession.
@@ -1124,25 +1248,6 @@ Retrait de l’autorisation
 L’autorisation est retirée si les conditions de l’octroi ne sont plus remplies ou si
 l’autorité compétente constate, sur la base d’événements survenus après l’octroi de
 l’autorisation, que celle-ci n’aurait pas dû être délivrée.
-21
-
-22
-
-Phrase introduite par l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des
-prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
-professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
-1er sept. 2013 (RO 2013 2417; FF 2012 4103).
-Abrogé par l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des prestataires
-de services de déclarer leurs qualifications professionnelles dans le cadre des professions
-réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
-(RO 2013 2417; FF 2012 4103).
-
-15
-
-811.11
-
-Professions médicales
-
 Art. 39
 
 Dénomination professionnelle
@@ -1164,6 +1269,12 @@ limites des compétences qu’elles ont acquises dans le cadre de leur formation
 b.
 
 approfondir, développer et améliorer leurs connaissances, aptitudes et capacités professionnelles par une formation continue;
+
+17
+
+811.11
+
+Professions médicales
 
 c.
 
@@ -1213,14 +1324,7 @@ Assistance administrative
 Les autorités judiciaires et les autorités administratives annoncent sans retard à
 l’autorité de surveillance de leur canton les faits susceptibles de constituer une
 violation des devoirs professionnels.
-
-16
-
-L sur les professions médicales
-
 Art. 43
-
-811.11
 
 Mesures disciplinaires
 
@@ -1256,6 +1360,12 @@ peuvent être prononcées les mesures disciplinaires visées à l’al. 1, let. 
 3 L’amende peut être prononcée en plus de l’interdiction de pratiquer à titre indé-
 
 pendant.
+18
+
+L sur les professions médicales
+
+811.11
+
 4 Pendant
 
 la procédure disciplinaire, l’autorité de surveillance peut restreindre
@@ -1292,13 +1402,6 @@ une interruption du délai de prescription.
 3 La poursuite disciplinaire se prescrit dans tous les cas par dix ans à compter de la
 
 commission des faits incriminés.
-
-17
-
-811.11
-
-Professions médicales
-
 4 Si la violation des devoirs professionnels constitue un acte réprimé par le droit
 
 pénal, le délai de prescription plus long prévu par le droit pénal s’applique.
@@ -1319,18 +1422,33 @@ Instance d’accréditation
 
 1 L’accréditation des filières d’études menant à l’obtention d’un diplôme fédéral
 
-relève du Conseil suisse d’accréditation visé à l’art. 21 LEHE23.24
+relève du Conseil suisse d’accréditation visé à l’art. 21 LEHE44.45
+
+44
+45
+
+RS 414.20
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+
+19
+
+811.11
+
+Professions médicales
+
 2 L’accréditation des filières de formation postgrade menant à l’obtention d’un titre
 
 postgrade fédéral relève de la compétence du département.
-Art. 4825
+Art. 4846
 
 Organe d’accréditation
 
 1 L’examen des demandes d’accréditation déposées par des hautes écoles universi-
 
 taires relève de la compétence de l’Agence suisse d’accréditation et d’assurance de
-la qualité visée à l’art. 22 LEHE26; il relève de la compétence d’une institution
+la qualité visée à l’art. 22 LEHE47; il relève de la compétence d’une institution
 d’accréditation internationalement reconnue lorsque l’institution à accréditer en fait
 la demande auprès de l’instance d’accréditation.
 2 Le Conseil fédéral désigne l’organe chargé d’examiner les demandes d’accrédita-
@@ -1354,28 +1472,6 @@ nomme les membres.
 
 2 Il veille à une représentation appropriée de la Confédération, des cantons, des
 hautes écoles universitaires et des milieux professionnels concernés.
-23
-24
-
-25
-
-26
-
-18
-
-RS 414.20
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-RS 414.20
-
-L sur les professions médicales
-
-811.11
-
 3 La Commission des professions médicales se compose d’une direction ainsi que
 
 d’une section «formation universitaire» et d’une section «formation postgrade». Elle
@@ -1390,13 +1486,31 @@ Tâches
 1 La Commission des professions médicales a les tâches et les compétences sui-
 
 vantes:
-a.27 conseiller l’organe d’accréditation, le Conseil fédéral, le département et le
+a.48 conseiller l’organe d’accréditation, le Conseil fédéral, le département et le
 Conseil des hautes écoles sur les questions touchant à la formation universitaire et à la formation postgrade;
 b.
+46
+
+47
+48
+
+20
 
 rendre des avis sur les requêtes d’accréditation dans les domaines de la formation universitaire et de la formation postgrade;
 
-c.28 rédiger régulièrement des rapports destinés au département et au Conseil des
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+RS 414.20
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+
+L sur les professions médicales
+
+811.11
+
+c.49 rédiger régulièrement des rapports destinés au département et au Conseil des
 hautes écoles;
 d.
 
@@ -1430,31 +1544,11 @@ nécessaires à l’octroi d’une autorisation de pratiquer.
 3 Le registre contient les données nécessaires pour atteindre les buts visés à l’al. 2.
 
 En font aussi partie les données sensibles au sens de l’art. 3, let. c, de la loi fédérale
-du 19 juin 1992 sur la protection des données29.
-27
-
-28
-
-29
-
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
-et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-RS 235.1
-
-19
-
-811.11
-
-Professions médicales
-
+du 19 juin 1992 sur la protection des données50.
 4 Le registre contient notamment les informations nécessaires aux cantons et aux
 
 organes fédéraux dans le cadre de l’application de la loi fédérale du 18 mars 1994
-sur l’assurance-maladie30.
+sur l’assurance-maladie51.
 5 Le Conseil fédéral édicte des dispositions sur les données personnelles contenues
 
 dans le registre et les modalités de leur traitement.
@@ -1469,6 +1563,24 @@ modification de l’autorisation, notamment toute restriction à l’exercice de
 2 Les organisations responsables d’une filière de formation postgrade annoncent tout
 
 octroi d’un titre postgrade fédéral.
+
+49
+
+50
+51
+
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement
+et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+RS 235.1
+RS 832.10
+
+21
+
+811.11
+
+Professions médicales
+
 Art. 53
 
 Communication de données
@@ -1496,14 +1608,6 @@ plétée, dix ans après la levée de ladite interdiction, par la mention «radi
 la personne en question a 80 ans ou qu’une autorité annonce son décès. Les données
 peuvent ensuite être utilisées à des fins statistiques sous une forme anonyme.
 
-30
-
-20
-
-RS 832.10
-
-L sur les professions médicales
-
 Chapitre 8
 Section 1
 
@@ -1515,9 +1619,11 @@ Art. 55
 Décisions des organisations responsables des filières de
 formation postgrade
 
-811.11
+1 Les
 
-Les organisations responsables des filières de formation postgrade accréditées prennent, en se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative31, des décisions sur:
+organisations responsables des filières de formation postgrade accréditées
+prennent, en se conformant à la loi fédérale du 20 décembre 1968 sur la procédure
+administrative52, des décisions sur:
 a.
 
 la validation de périodes de formation postgrade;
@@ -1538,13 +1644,30 @@ e.
 
 la reconnaissance d’établissements de formation postgrade.
 
+2 Sur demande du requérant, elles prennent une décision concernant l’admission
+
+dans une filière de formation postgrade accréditée.53
+
+52
+53
+
+22
+
+RS 172.021
+Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5081; FF 2013 5583).
+
+L sur les professions médicales
+
 Art. 56
+
+811.11
 
 Modalités de la consultation des dossiers d’examen
 
 Afin de garantir la confidentialité des épreuves d’examen dans les professions médicales, la remise des dossiers d’examen peut être refusée, la production de copies ou
 de doubles interdite et la durée de la consultation des dossiers restreinte.
-Art. 5732
+Art. 5754
 
 Section 2
 
@@ -1552,10 +1675,6 @@ Dispositions pénales
 
 Art. 58
 Est punie d’une amende toute personne:
-
-31
-32
-
 a.
 
 qui prétend être titulaire d’un diplôme ou d’un titre postgrade régi par la présente loi alors qu’elle ne l’a pas obtenu régulièrement;
@@ -1563,17 +1682,6 @@ qui prétend être titulaire d’un diplôme ou d’un titre postgrade régi par
 b.
 
 qui utilise une dénomination faisant croire à tort qu’elle a terminé une formation universitaire ou une formation postgrade régie par la présente loi.
-
-RS 172.021
-Abrogé par le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement et la
-coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;
-FF 2009 4067).
-
-21
-
-811.11
-
-Professions médicales
 
 Chapitre 9
 Section 1
@@ -1597,7 +1705,22 @@ Section 2
 Abrogation du droit en vigueur
 
 Art. 61
-La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse33 est abrogée.
+La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse55 est abrogée.
+
+54
+
+55
+
+Abrogé par le ch. II 6 de l’annexe à la LF du 30 sept. 2011 sur l’encouragement et la
+coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;
+FF 2009 4067).
+[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
+
+23
+
+811.11
+
+Professions médicales
 
 Section 3
 
@@ -1632,18 +1755,7 @@ quatre ans après l’entrée en vigueur de la présente loi.
 6 Le premier examen fédéral organisé selon la présente loi pour la chiropratique aura
 
 lieu un an après l’entrée en vigueur de la présente loi.
-
-33
-
-22
-
-[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
-
-L sur les professions médicales
-
 Art. 63
-
-811.11
 
 Accréditation de filières d’études après l’entrée en vigueur
 de la présente loi
@@ -1673,6 +1785,12 @@ Titres postgrades fédéraux
 1 Les titulaires d’un diplôme fédéral de médecin qui, le 1er juin 2002, étaient au
 
 bénéfice d’une autorisation cantonale de pratiquer à titre indépendant restent autorisés à exercer leur profession à titre indépendant sur tout le territoire suisse sans titre
+24
+
+L sur les professions médicales
+
+811.11
+
 postgrade fédéral. Ceux qui n’avaient pas obtenu de titre postgrade avant cette date
 obtiennent un titre correspondant à leur formation postgrade pratique et théorique.
 2 Le Conseil fédéral règle les modalités.
@@ -1703,13 +1821,7 @@ prononcée pour des actes antérieurs à l’entrée en vigueur de la présente 
 constituent une violation du devoir professionnel visé à l’art. 40, let. a, si cette
 mesure répond à un motif impérieux de santé publique.
 
-23
-
-811.11
-
 Section 4
-
-Professions médicales
 
 Référendum et entrée en vigueur
 
@@ -1717,11 +1829,17 @@ Art. 68
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur34: 1er septembre 2007
+Date de l’entrée en vigueur56: 1er septembre 2007
 Art. 35 et 51 à 54: 1er septembre 2008
 
-34
-
-24
+56
 
 ACF du 27 juin 2007
+
+25
+
+811.11
+
+26
+
+Professions médicales
