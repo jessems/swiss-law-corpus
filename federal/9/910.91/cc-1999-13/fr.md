@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Ordonnance du 7 décembre 1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation (Ordonnance sur la terminologie agricole, OTerm)"
 short: "OTerm"
 lang: "fr"
-version: "2014-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20140408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20140408-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des formes d’exploitation
 910.91
 
 (Ordonnance sur la terminologie agricole, OTerm)
-du 7 décembre 1998 (Etat le 1er janvier 2014)
+du 7 décembre 1998 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,2
@@ -57,7 +57,8 @@ assume ainsi le risque commercial.4
 2 Lorsqu’un exploitant gère plusieurs unités de production, celles-ci sont considérées
 
 comme une exploitation.
-
+Lorsque des époux non séparés, des concubins non séparés ou des personnes liées
+par un partenariat enregistré non séparées gèrent plusieurs unités de production, ces
 RO 1999 62
 1
 RS 910.1
@@ -77,32 +78,33 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 Promotion de l’agriculture en général
 
-3 Lorsque des époux non séparés, des concubins non séparés ou des personnes liées
-
-par un partenariat enregistré non séparées gèrent plusieurs unités de production, ces
-dernières forment une seule exploitation.5
+dernières forment une seule exploitation. Sont exceptées les entreprises agricoles qui
+constituent un bien propre de l’un des deux membres de la communauté et qui
+continuent à être exploitées de manière autonome et indépendante d’autres exploitations selon l’art. 6.5
 4 Le producteur de denrées visées au titre 2 de la LAgr, est réputé exploitant.
 
 Art. 36
 
 Unité de main-d’œuvre standard
 
-1 L’unité de main-d’œuvre standard (UMOS) sert à saisir les besoins en travail de
+1 L’unité de main d’œuvre standard (UMOS) sert à mesurer la taille d’une exploita-
 
-toute l’exploitation à l’aide de facteurs standardisés.
-2 Les unités de main-d’œuvre standard sont calculées selon les facteurs suivants:
+tion au moyen de facteurs standardisés basés sur des données d’économie du travail.
+2 Les facteurs suivants s’appliquent au calcul du nombre d’UMOS par exploitation:
 
 a.
 
-surface agricole utile, SAU (art. 14)
-1. SAU sans les cultures spéciales (art. 15)
-0.028 UMOS par ha
-2. cultures spéciales sans les surfaces viticoles en 0.30 UMOS par ha
-forte pente et en terrasses
-3. surfaces viticoles en forte pente et en terrasses 1.00 UMOS par ha
-
 b.
 
+c.
+
+surfaces
+1. surface agricole utile (SAU) sans les cultures
+spéciales (art. 15)
+2. cultures spéciales sans les surfaces viticoles
+en pente et en terrasses
+3. surfaces viticoles en pente et en terrasses
+(plus de 30 % de déclivité naturelle)
 animaux de rente (art. 27)
 1. vaches laitières, brebis laitières et chèvres
 laitières
@@ -110,48 +112,41 @@ laitières
 de plus de 25 kg et porcelets sevrés
 3. porcs d’élevage
 4. autres animaux de rente
-
-c.
-
 suppléments
-1. terrains en pente dans la région de montagne
-et des collines (18 à 35 % de déclivité)
-2. terrains en forte pente dans la région de
-montagne et des collines (plus de 35 %
-de déclivité)
+1. terrains en pente dans la région de montagne et
+des collines (18 à 35 % de déclivité)
+2. terrains en forte pente dans la région de montagne et des collines (plus de 35 % de déclivité)
 3. culture biologique
-4.
 
-arbres fruitiers haute-tige
+0,022 UMOS par ha
+0,323 UMOS par ha
+1,077 UMOS par ha
 
-0.043 UMOS par UGB
-0.007 UMOS par UGB
-0.04 UMOS par UGB
-0.03 UMOS par UGB
-0.015 UMOS par ha
-0.03 UMOS par ha
-facteurs let. a majorés
-de 20 %
-0.001 UMOS par arbre
+0,039 UMOS par UGB
+0,008 UMOS par UGB
+0,032 UMOS par UGB
+0,027 UMOS par UGB
+0,015 UMOS par ha
+0,03 UMOS par ha
 
+facteurs let. a
+majorés de 20 %
+4. arbres fruitiers haute-tige
+0,001 UMOS par arbre
 3 Le calcul des suppléments visés à l’al. 2, let. c, ne tient compte que des surfaces
-
 donnant droit aux paiements directs respectifs. Le calcul du supplément pour les
 arbres fruitiers haute-tige visés à l’al. 2, let. c, ch. 4, ne tient compte que des arbres
-pour lesquels des contributions à la biodiversité pour la qualité du niveau I sont
-versées.7
-
+pour lesquels des contributions à la biodiversité pour le niveau de qualité I sont
+versées.
 5
 6
-7
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3901).
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
-Introduit par l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3901).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
 
 O sur la terminologie agricole
 
@@ -193,7 +188,7 @@ b.
 
 comprend une ou plusieurs unités de production;
 
-c.8 est autonome sur les plans juridique, économique, organisationnel et financier et est indépendante d’autres exploitations;9
+c.7 est autonome sur les plans juridique, économique, organisationnel et financier et est indépendante d’autres exploitations;8
 d.
 
 dispose de son propre résultat d’exploitation; et
@@ -216,14 +211,14 @@ dans lequel sont occupées une ou plusieurs personnes; et
 
 c.
 
-qui comprend une ou plusieurs unités d’élevage au sens de l’art. 11.10
+qui comprend une ou plusieurs unités d’élevage au sens de l’art. 11.9
 
 2bis En dérogation à l’al. 2, est considéré comme unité de production le local de stabulation que l’exploitant d’une entreprise agricole reconnue prend à bail ou loue
 auprès d’un tiers:
 
+7
 8
 9
-10
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
@@ -242,10 +237,10 @@ Promotion de l’agriculture en général
 si le bailleur ou le loueur ne détient plus d’animaux de la catégorie pour
 laquelle le local de stabulation est utilisé;
 
-b.11 si les prestations écologiques requises visées aux art. 11 à 25 de l’ordonnance du 23 octobre 2013 sur les paiements directs versés dans l’agriculture
-(OPD)12 sont fournies; et
-c.13 si les dispositions de l’ordonnance du 23 octobre 2013 sur les effectifs
-maximums14, de l’OPD, de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique15 et d’autres actes dans le domaine agricole sont respectées.16
+b.10 si les prestations écologiques requises visées aux art. 11 à 25 de l’ordonnance du 23 octobre 2013 sur les paiements directs versés dans l’agriculture
+(OPD)11 sont fournies; et
+c.12 si les dispositions de l’ordonnance du 23 octobre 2013 sur les effectifs
+maximums13, de l’OPD, de l’ordonnance du 22 septembre 1997 sur l’agriculture biologique14 et d’autres actes dans le domaine agricole sont respectées.15
 3 On considère comme centre d’exploitation d’une entreprise comprenant plus d’une
 
 unité de production le lieu où se trouve le bâtiment principal ou celui où s’exercent
@@ -258,16 +253,16 @@ l’exploitant ne peut prendre de décisions concernant la gestion de son
 exploitation, indépendamment des exploitants d’autres entreprises agricoles
 au sens de l’al. 1;
 
-b.17 l’exploitant d’une autre entreprise agricole au sens de l’al. 1, ou ses associés,
+b.16 l’exploitant d’une autre entreprise agricole au sens de l’al. 1, ou ses associés,
 sociétaires, actionnaires ou représentants, détiennent une part de 25 % ou
 plus du capital propre ou du capital total de l’exploitation; ou
 c.
 
 les travaux à effectuer dans l’exploitation sont exécutés en majeure partie par
 d’autres exploitations sans qu’une communauté au sens des art. 10 ou 12 soit
-reconnue.18
+reconnue.17
 
-Art. 719
+Art. 718
 Art. 8
 
 Exploitation de pâturages communautaires
@@ -275,6 +270,7 @@ Exploitation de pâturages communautaires
 Par exploitation de pâturages communautaires, on entend une entreprise agricole
 qui:
 
+10
 11
 12
 13
@@ -283,7 +279,6 @@ qui:
 16
 17
 18
-19
 
 4
 
@@ -318,7 +313,7 @@ c.
 
 comprend des bâtiments ou des installations se prêtant au pacage; et
 
-d.20 est gérée par une collectivité de droit public, une collectivité exploitant les
+d.19 est gérée par une collectivité de droit public, une collectivité exploitant les
 terrains de la commune ou une société de personnes.
 Art. 9
 
@@ -342,7 +337,7 @@ d.
 
 comprend des bâtiments ou des installations nécessaires à l’estivage;
 
-e.21 est exploitée durant l’estivage; et
+e.20 est exploitée durant l’estivage; et
 f.
 
 ne dépend pas d’autres exploitations d’estivage.
@@ -367,8 +362,8 @@ b.
 les exploitations ont été gérées de manière autonome pendant les trois
 années précédant le regroupement en communauté;
 
-c.22 avant de constituer la communauté, chaque exploitation atteint la charge de
-travail minimale de 0,25 UMOS;
+c.21 avant de constituer la communauté, chaque exploitation atteint la charge de
+travail minimale de 0,20 UMOS;
 d.
 
 les exploitations mettent à la disposition de la communauté leurs terres
@@ -379,21 +374,21 @@ e.
 la communauté acquiert la propriété de tout l’effectif d’animaux de rente et
 du cheptel mort des exploitations;
 
-f.23 il existe un contrat écrit portant sur la communauté d’exploitation qui montre
+f.22 il existe un contrat écrit portant sur la communauté d’exploitation qui montre
 que les membres gèrent la communauté d’exploitation pour leur compte et à
 leurs risques et périls, et en assument ainsi le risque commercial;
 
+19
 20
 21
 22
-23
 
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3813).
 Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002
 (RO 2002 1378).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3901).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
@@ -433,18 +428,18 @@ exploitation ou à une autre communauté d’exploitation.
 
 tations qui ont été affermées par parcelles en vertu d’une autorisation accordée selon
 l’art. 31, al. 2, let. e, de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole
-(LBFA)24 ou qui, avant le regroupement, faisaient déjà partie d’une communauté
+(LBFA)23 ou qui, avant le regroupement, faisaient déjà partie d’une communauté
 d’exploitation.
 4 La communauté d’exploitation est considérée comme une seule exploitation.
 
-Art. 1125
+Art. 1124
 
 Unité d’élevage
 
 1 Par unité d’élevage on entend des étables et des installations (sans les abris dans les
 
 pâturages) destinées à la garde régulière d’animaux sur l’unité de production ainsi
-que dans l’exploitation d’estivage ou de pâturages communautaires.26
+que dans l’exploitation d’estivage ou de pâturages communautaires.25
 2 Une unité d’élevage comprend:
 
 a.
@@ -457,7 +452,7 @@ b.
 
 pour les exploitations d’estivage et de pâturages communautaires, les étables
 et les installations des exploitations, indépendamment de la distance les
-séparant du centre.27
+séparant du centre.26
 
 3 Dans certains cas, les cantons peuvent décider que des étables et des installations
 
@@ -465,16 +460,16 @@ font partie de l’unité d’élevage, quand bien même leur éloignement par r
 centre de l’unité d’élevage est supérieur à celui mentionné à l’al. 2, let. a.
 4 Si, dans une unité de production, des étables et des installations sont situées sur le
 
-territoire de plusieurs cantons, une unité d’élevage est située dans chacun des can24
+territoire de plusieurs cantons, une unité d’élevage est située dans chacun des can23
+24
 25
 26
-27
 
 6
 
 RS 221.213.2
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le
-1er juil. 2011 (RO 2011 2381).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2381).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
@@ -486,7 +481,7 @@ O sur la terminologie agricole
 
 tons, en dérogation à l’al. 2. Les cantons concernés peuvent décider qu’il n’existe
 qu’une unité d’élevage.
-Art. 11a28
+Art. 11a27
 
 Détenteurs d’animaux
 
@@ -495,12 +490,12 @@ a.
 
 les exploitants au sens de l’art. 2, qui élèvent des animaux;
 
-b.29
+b.28
 
 les exploitants d’exploitations d’estivage et de pâturages communautaires,
 qui élèvent des animaux.
 
-Art. 1230
+Art. 1229
 
 Communauté partielle d’exploitation
 
@@ -543,13 +538,13 @@ la communauté a désigné un membre chargé de la représenter.
 2 En dérogation à l’al. 1, let. b, le délai de trois ans n’est pas valable pour les exploi-
 
 tations qui ont été affermées par parcelles en vertu d’une autorisation accordée selon
-l’art. 31, al. 2, let. e, LBFA31 ou qui, avant la collaboration, faisaient déjà partie
+l’art. 31, al. 2, let. e, LBFA30 ou qui, avant la collaboration, faisaient déjà partie
 d’une communauté d’exploitation.
 
+27
 28
 29
 30
-31
 
 Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2381).
@@ -565,7 +560,7 @@ RS 221.213.2
 
 Promotion de l’agriculture en général
 
-Section 2a32
+Section 2a31
 Prestations pour la production agricole et activités proches
 de l’agriculture
 Art. 12a
@@ -598,17 +593,19 @@ Surfaces
 
 Art. 13
 
-Surface de l’exploitation (SE)
+Surface de l’exploitation32
 
-La surface de l’exploitation comprend:
+La surface de l’exploitation (SE) comprend:33
 a.
 
 la surface agricole utile;
 
-b.33 la forêt (hormis les surfaces pacagères des pâturages boisés) et les autres surfaces boisées;
+b.34 la forêt (hormis les surfaces pacagères des pâturages boisés) et les autres surfaces boisées;
 
+31
 32
 33
+34
 
 8
 
@@ -625,24 +622,28 @@ e.
 
 les surfaces non agricoles telles que les gravières et les carrières ainsi que les
 cours et les plans d’eau.
-
 Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
 O sur la terminologie agricole
 
-Art. 14
+Art. 1435
 
 910.91
 
-Surface agricole utile (SAU)
+Surface agricole utile
 
-1 Par surface agricole utile, on entend la superficie d’une exploitation qui est affectée
+1 Par surface agricole utile (SAU), on entend la superficie d’une exploitation qui est
 
-à la production végétale, à l’exclusion des surfaces d’estivage (art. 24), dont
-l’exploitant dispose pendant toute l’année. La surface agricole utile comprend:
+affectée à la production végétale, à l’exclusion des surfaces d’estivage (art. 24), dont
+l’exploitant dispose pendant toute l’année et qui est exclusivement exploitée à partir
+de l’exploitation (art. 6). La surface agricole utile comprend:
 a.
 
 les terres assolées;
@@ -666,19 +667,20 @@ les surfaces cultivées toute l’année sous abri (serres, tunnels, châssis);
 f.
 
 les surfaces sur lesquelles se trouvent des haies, des bosquets et des berges
-boisées qui, conformément à la loi du 4 octobre 1991 sur les forêts34, ne font
+boisées qui, conformément à la loi du 4 octobre 1991 sur les forêts36, ne font
 pas partie de celle-ci.
 
-g.35 …
-2 Ne font pas partie de la surface agricole utile les surfaces à litière qui:
+2 Ne font pas partie de la surface agricole utile:
 
 a.
 
-sont situées dans la région d’estivage; ou
+les surfaces à litière qui sont situées dans la région d’estivage ou qui font
+partie d’exploitations d’estivage ou d’exploitations de pâturages communautaires;
 
 b.
 
-font partie d’exploitations d’estivage ou d’exploitations de pâturages communautaires.36
+les surfaces herbagères permanentes (art. 19) qui sont exploitées par une
+exploitation d’estivage ou d’exploitations de pâturages communautaires.
 
 Art. 15
 
@@ -697,7 +699,6 @@ Exclusion de surfaces de la surface agricole utile
 
 1 Ne sont pas reconnues comme surfaces agricoles utiles:
 
-34
 35
 36
 37
@@ -715,11 +716,9 @@ c.
 
 les surfaces situées dans une zone à bâtir, légalisée après le 31 décembre
 2013;
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
 RS 921.0
-Introduite par le ch. I de l’O du 9 juin 2006 (RO 2006 2493). Abrogée par le ch. I de
-l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3901).
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4873).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3901).
 
@@ -1134,7 +1133,7 @@ Reconnaissance des formes d’exploitations (art. 6 à 9),
 des communautés d’exploitation (art. 10) et des communautés
 partielles d’exploitation (art. 12)
 
-1 Les exploitations à partir d’une charge minimale en travail de 0,25 UMOS, les
+1 Les exploitations à partir d’une charge minimale en travail de 0,20 UMOS, les
 
 exploitations de pâturages communautaires et d’estivage, ainsi que les communautés
 d’exploitation et les communautés partielles d’exploitation doivent être reconnues
@@ -1181,8 +1180,8 @@ Anciennement avant l’art. 30. Nouvelle teneur selon le ch. I de l’O du 26 no
 en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4873).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3901).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4525).
 RS 211.412.11
 Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 2493).
@@ -1307,8 +1306,8 @@ Exécution
 Art. 3469
 Art. 34a70
 
-Disposition transitoire concernant la modification
-du 26 novembre 2003
+Disposition transitoire concernant la modification du
+26 novembre 2003
 
 Les communautés d’élevage reconnues jusqu’au 31 décembre 2003 sont assimilées
 aux communautés partielles d’exploitation selon l’art. 12.
@@ -1340,8 +1339,7 @@ Promotion de l’agriculture en général
 Annexe71
 (art. 27, al. 1)
 
-Coefficients de conversion des animaux en unités
-de gros bétail
+Coefficients de conversion des animaux en unités de gros bétail
 Coefficient
 par animal
 
@@ -1398,16 +1396,14 @@ Moutons
 3.1
 3.2
 3.3
+3.4
 
 Brebis traites
 Autres moutons de plus d’un an
-Agneaux de moins d’un an (compris dans le coefficient
-des brebis)
-Agneaux de pâturage (engraissement) de moins de six mois,
-non imputables aux mères (engraissement à l’année d’agneaux
-sur pâturage)
-
-3.4
+Agneaux de moins d’un an (compris dans le coefficient des brebis)
+Agneaux de pâturage (engraissement) de moins de six mois, non
+imputables aux mères (engraissement à l’année d’agneaux sur
+pâturage)
 
 4.
 
@@ -1421,8 +1417,8 @@ Chèvres traites
 Autres chèvres de plus d’un an
 Chevreaux de moins d’un an (compris dans le coefficient
 des chèvres)
-Chèvres naines: garde d’animaux de rente (effectifs
-importants, à des fins lucratives)
+Chèvres naines de plus d’un an: garde d’animaux de rente
+(effectifs importants, à des fins lucratives)
 
 4.4
 
@@ -1446,14 +1442,13 @@ importants, à des fins lucratives)
 0,17
 0,00
 0,03
-
 0,20
 0,17
 0,00
 0,085
 
-Nouvelle teneur selon le ch. II de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3901).
+Nouvelle teneur selon le ch. II de l’O du 23 oct. 2013 (RO 2013 3901). Mise à jour selon
+le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 1753).
 
 O sur la terminologie agricole
 
@@ -1489,10 +1484,10 @@ Lapins
 
 6.1
 
-Lapines reproductrices (= lapines avec 4 mises bas par an,
-au moins) dès la 1re mise bas, y compris les jeunes lapins jusqu’au
-début de l’engraissement ou jusqu’au moment où il sont utilisés
-pour le renouvellement (âge: 35 jours, environ)
+Lapines reproductrices (= lapines avec 4 mises bas par an, au moins)
+dès la 1re mise bas, y compris les jeunes lapins jusqu’au début de
+l’engraissement ou jusqu’au moment où il sont utilisés pour le
+renouvellement (âge: 35 jours, environ)
 Jeunes animaux (engraissement ou renouvellement),
 âge: 35 à 100 jours (5 rotations par place et par année)
 
@@ -1506,10 +1501,10 @@ Porcs
 Truies allaitantes (durée de l’allaitement: 4 à 8 semaines;
 5,7 à 10,4 rotations par place)
 Porcelets allaités (inclus dans le coefficient des truies)
-Truies non allaitantes de plus de six mois (env. 3 rotations
-par place)
+Truies non allaitantes de plus de six mois (env. 3 rotations par place)
 Verrats
-Porcelets sevrés (sortis de la porcherie dès 25 kg env., 8 à 12 rotations par place ou sortis de la porcherie dès 35 kg env.,
+Porcelets sevrés (sortis de la porcherie dès 25 kg env.,
+8 à 12 rotations par place ou sortis de la porcherie dès 35 kg env.,
 6 à 8 rotations par place)
 Porcs de renouvellement et porcs à l’engrais (env. 3 rotations
 par place)
@@ -1543,7 +1538,7 @@ Autruches de plus de treize mois
 8.7
 8.8
 
-0,80
+1,00
 0,40
 0,10
 0,20
@@ -1551,8 +1546,8 @@ Autruches de plus de treize mois
 0,11
 0,11
 0,07
-0,034
 
+0,034
 0,011
 
 0,55
@@ -1561,7 +1556,6 @@ Autruches de plus de treize mois
 0,25
 0,06
 0,17
-
 0,01
 0,004
 0,004
