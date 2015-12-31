@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.211"
 title: "Verordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/112637/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/112643/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20864"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Gesetz über den Feuerschutz
-Vom 21. März 1995 (Stand 1. Dezember 2009)
+Vom 21. März 1995 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1), § 5 Abs. 3, § 19,
@@ -71,21 +71,19 @@ Ausbildung und den Erwerb eines entsprechenden Zertifikats der VKF voraus.
 § 4*
 Kontrollen
 1
-Die gemeindliche Feuerschau kontrolliert:
-a) alle zwei Jahre
-1.
-Wohnbauten ab der Hochhausgrenze,
-2.
-Industrie-, Gewerbe- und Verwaltungsbauten,
-3.
-Landwirtschaftsbauten,
-4.
-Parkhäuser und Einstellräume mit mehr als 20 Autoabstellplätzen.
-b) alle Jahre Bauten mit grosser Personenbelegung wie Krankenhäuser,
-Heime, kollektive Asylunterkünfte, Vollzugsanstalten, Schulbauten,
-Beherbergungsbetriebe, Gastgewerbebetriebe, Einkaufszentren.
+Die gemeindliche Feuerschau kontrolliert alle fünf Jahre: *
+1. * Bauten und Anlagen mit Räumen mit grosser Personenbelegung
+2. * Beherbergungsbetriebe
+3. * Wohnbauten ab der Hochhausgrenze
+4. * Parkings
+5. * Industrie- und Gewerbebauten
+6. * Verwaltungs-, Büro- und Schulbauten
+a) * …
+b) * …
 2
-Wohnbauten bis zur Hochhausgrenze kontrolliert die gemeindliche Feuerschau stichprobenweise.
+Aus besonderem Anlass können die Feuerschutzorgane jederzeit sowohl
+kontrollpflichtige als auch nicht kontrollpflichtige Bauten und Anlagen
+überprüfen. *
 3
 Bei nicht kontrollpflichtigen Bauten sorgt die Eigentümerschaft für die
 Einhaltung der Brandschutzvorschriften.
@@ -439,40 +437,45 @@ Beschluss
 21.03.1995
 12.12.2000
 12.12.2000
+12.12.2000
+12.12.2000
+12.12.2000
+11.12.2007
+11.12.2007
+11.12.2007
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
+10.11.2009
 
 Inkrafttreten
 01.04.1995
 01.01.2001
 01.01.2001
-
-12.12.2000
-
 01.01.2001
-
-12.12.2000
-12.12.2000
-11.12.2007
-11.12.2007
-11.12.2007
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-10.11.2009
-
 01.01.2001
 01.01.2001
 01.01.2008
@@ -496,15 +499,12 @@ Inkrafttreten
 01.12.2009
 01.12.2009
 01.12.2009
-
-10.11.2009
-
 01.12.2009
-
-10.11.2009
-10.11.2009
-10.11.2009
-
+01.12.2009
+01.12.2009
+01.12.2009
+01.12.2009
+01.12.2009
 01.12.2009
 01.12.2009
 01.12.2009
@@ -512,10 +512,8 @@ Inkrafttreten
 Element
 Erlass
 § 14
-§ 15 Abs. 1,
-c)
-§ 15 Abs. 1,
-d)
+§ 15 Abs. 1, c)
+§ 15 Abs. 1, d)
 § 15 Abs. 2
 § 24 Abs. 3
 § 22
@@ -538,28 +536,22 @@ Titel 1.3.bis
 § 11
 § 12
 § 13
-§ 15 Abs. 1,
-a)
-§ 15 Abs. 1,
-b)
+§ 15 Abs. 1, a)
+§ 15 Abs. 1, b)
 § 16
 § 17
 § 21 Abs. 1
+§ 24 Abs. 1, a)
+§ 24 Abs. 1, b)
+§ 24 Abs. 1, c)
+§ 25
+§ 25 Abs. 1
 
 Änderung
 Erstfassung
 totalrevidiert
 aufgehoben
-
-GS Fundstelle
-GS 25, 65
-GS 26, 893
-GS 26, 893
-
 aufgehoben
-
-GS 26, 893
-
 geändert
 geändert
 totalrevidiert
@@ -583,39 +575,50 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-
-GS 26, 893
-GS 26, 893
-GS 29, 553
-GS 29, 553
-GS 29, 553
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-
 geändert
-
-GS 30, 321
-
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
+GS Fundstelle
+GS 25, 65
+GS 26, 893
+GS 26, 893
+GS 26, 893
+GS 26, 893
+GS 26, 893
+GS 29, 553
+GS 29, 553
+GS 29, 553
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
 GS 30, 321
 GS 30, 321
 GS 30, 321
@@ -623,63 +626,72 @@ GS 30, 321
 11
 
 722.211
+Beschluss
+10.11.2009
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
 
 12
 
-Beschluss
-10.11.2009
-
 Inkrafttreten
 01.12.2009
-
-10.11.2009
-
-01.12.2009
-
-10.11.2009
-
-01.12.2009
-
-10.11.2009
-10.11.2009
-10.11.2009
-
-01.12.2009
-01.12.2009
-01.12.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
-§ 24 Abs. 1,
-a)
-§ 24 Abs. 1,
-b)
-§ 24 Abs. 1,
-c)
-§ 25
-§ 25 Abs. 1
 § 26 Abs. 1
+§ 4 Abs. 1
+§ 4 Abs. 1, 1.
+§ 4 Abs. 1, 2.
+§ 4 Abs. 1, 3.
+§ 4 Abs. 1, 4.
+§ 4 Abs. 1, 5.
+§ 4 Abs. 1, 6.
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 2
 
 Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 geändert
 
 GS Fundstelle
 GS 30, 321
-
-geändert
-
-GS 30, 321
-
-geändert
-
-GS 30, 321
-
-Titel geändert
-geändert
-geändert
-
-GS 30, 321
-GS 30, 321
-GS 30, 321
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
 
 722.211
 
@@ -691,6 +703,16 @@ Erlass
 § 2bis
 §3
 §4
+§ 4 Abs. 1
+§ 4 Abs. 1, 1.
+§ 4 Abs. 1, 2.
+§ 4 Abs. 1, 3.
+§ 4 Abs. 1, 4.
+§ 4 Abs. 1, 5.
+§ 4 Abs. 1, 6.
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 2
 §5
 Titel 1.3.
 § 6 Abs. 1
@@ -711,16 +733,6 @@ Titel 1.3.bis
 § 15 Abs. 2
 § 16
 § 17
-§ 21 Abs. 1
-§ 22
-§ 24 Abs. 1, a)
-§ 24 Abs. 1, b)
-§ 24 Abs. 1, c)
-§ 24 Abs. 2
-§ 24 Abs. 3
-§ 24 Abs. 4
-§ 25
-§ 25 Abs. 1
 
 Beschluss
 21.03.1995
@@ -729,6 +741,16 @@ Beschluss
 10.11.2009
 10.11.2009
 10.11.2009
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
+15.09.2015
 10.11.2009
 10.11.2009
 10.11.2009
@@ -747,16 +769,6 @@ Beschluss
 12.12.2000
 12.12.2000
 12.12.2000
-10.11.2009
-10.11.2009
-10.11.2009
-11.12.2007
-10.11.2009
-10.11.2009
-10.11.2009
-11.12.2007
-12.12.2000
-11.12.2007
 10.11.2009
 10.11.2009
 
@@ -767,6 +779,16 @@ Inkrafttreten
 01.12.2009
 01.12.2009
 01.12.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.12.2009
 01.12.2009
 01.12.2009
@@ -785,16 +807,6 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2001
-01.12.2009
-01.12.2009
-01.12.2009
-01.01.2008
-01.12.2009
-01.12.2009
-01.12.2009
-01.01.2008
-01.01.2001
-01.01.2008
 01.12.2009
 01.12.2009
 
@@ -805,6 +817,16 @@ totalrevidiert
 eingefügt
 totalrevidiert
 totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
@@ -825,6 +847,90 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+
+GS Fundstelle
+GS 25, 65
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 2015/047
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 26, 893
+GS 30, 321
+GS 30, 321
+GS 26, 893
+GS 26, 893
+GS 26, 893
+GS 30, 321
+GS 30, 321
+
+13
+
+722.211
+Element
+§ 21 Abs. 1
+§ 22
+§ 24 Abs. 1, a)
+§ 24 Abs. 1, b)
+§ 24 Abs. 1, c)
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 24 Abs. 4
+§ 25
+§ 25 Abs. 1
+§ 26 Abs. 1
+
+14
+
+Beschluss
+10.11.2009
+11.12.2007
+10.11.2009
+10.11.2009
+10.11.2009
+11.12.2007
+12.12.2000
+11.12.2007
+10.11.2009
+10.11.2009
+10.11.2009
+
+Inkrafttreten
+01.12.2009
+01.01.2008
+01.12.2009
+01.12.2009
+01.12.2009
+01.01.2008
+01.01.2001
+01.01.2008
+01.12.2009
+01.12.2009
+01.12.2009
+
+Änderung
 geändert
 totalrevidiert
 geändert
@@ -835,61 +941,17 @@ geändert
 geändert
 Titel geändert
 geändert
-
-GS Fundstelle
-GS 25, 65
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 26, 893
-GS 30, 321
-GS 30, 321
-GS 26, 893
-GS 26, 893
-GS 26, 893
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 29, 553
-GS 30, 321
-GS 30, 321
-GS 30, 321
-GS 29, 553
-GS 26, 893
-GS 29, 553
-GS 30, 321
-GS 30, 321
-
-13
-
-722.211
-Element
-§ 26 Abs. 1
-
-14
-
-Beschluss
-10.11.2009
-
-Inkrafttreten
-01.12.2009
-
-Änderung
 geändert
 
 GS Fundstelle
+GS 30, 321
+GS 29, 553
+GS 30, 321
+GS 30, 321
+GS 30, 321
+GS 29, 553
+GS 26, 893
+GS 29, 553
+GS 30, 321
+GS 30, 321
 GS 30, 321
