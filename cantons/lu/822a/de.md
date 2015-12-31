@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61745/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11662"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822a
 Personalreglement
 für die Luzerner Psychiatrie
-vom 22. November 2007 (Stand 1. Januar 2015)
+vom 22. November 2007 (Stand 1. Januar 2016)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -30,6 +30,32 @@ Psychiatrie.
 
 Insoweit dieses Reglement keine Bestimmungen enthält, ist das Personalrecht des
 Kantons Luzern anzuwenden. Ausgenommen von der Anwendung sind gemäss Spitalgesetz § 30, die §§ 3, 42, 43 und 69 des Personalgesetzes vom 26. Juni 20012.
+3
+
+Die Luzerner Psychiatrie untersteht dem Bundesgesetz über die Arbeit in Industrie,
+Gewerbe und Handel (Arbeitsgesetz) vom 13. März 19643. Auf Angestellte, die eine höhere leitende Tätigkeit ausüben, ist das Arbeitsgesetz mit Ausnahme der Vorschriften
+über den Gesundheitsschutz nicht anwendbar. *
+4
+
+Das Arbeitsgesetz und die dazu gehörigen Verordnungen gelten, sofern dieses Reglement oder das Personalrecht des Kantons Luzern keine oder eine für die Angestellten
+ungünstigere Regelung enthalten. *
+
+1
+2
+3
+
+*
+
+SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 822.11
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2007 620
+
+2
+
+Nr. 822a
 
 2 Personalpolitik
 § 2
@@ -39,21 +65,7 @@ Die Personalpolitik orientiert sich am Leistungsauftrag der Luzerner Psychiatrie
 den Anforderungen an die Qualität und die Wirtschaftlichkeit, den Bedürfnissen der Mitarbeitenden und am Arbeitsmarkt.
 1
 
-1
 2
-
-*
-
-SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 2007 620
-
-2
-2
-
-Nr. 822a
 
 Die folgenden Grundsätze der Personalpolitik sind massgebend für die Gestaltung der
 Führung und der Zusammenarbeit in der Luzerner Psychiatrie:
@@ -61,7 +73,8 @@ a.
 Die Überzeugung der Luzerner Psychiatrie ist: Es sind die Menschen, die mit ihren Leistungen die Luzerner Psychiatrie und ihren Erfolg ausmachen.
 b.
 Die Mitarbeitenden der Luzerner Psychiatrie sind eigenverantwortliche Persönlichkeiten, die selbständig mitdenken, im Sinne der Luzerner Psychiatrie handeln
-und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr.
+und eine hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum
+und nehmen ihre Verantwortung wahr.
 c.
 Die Luzerner Psychiatrie ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet.
 So können kompetente Mitarbeitende gewonnen und erhalten werden.
@@ -88,7 +101,13 @@ k.
 Die Luzerner Psychiatrie unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit.
 l.
 Die Luzerner Psychiatrie sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen.
+
+Nr. 822a
+
+3
+
 m.
+
 Mitarbeitenden, die die Luzerner Psychiatrie verlassen, wird dieselbe Wertschätzung entgegengebracht, die sie bis dahin erfahren haben.
 n.
 Die Luzerner Psychiatrie pflegt mit dem Personal ein sozialpartnerschaftliches
@@ -96,10 +115,6 @@ Verhältnis.
 Die Umsetzung dieser Grundsätze ist Aufgabe aller Vorgesetzten und Mitarbeitenden.
 Der Spitalrat, die Direktorin oder der Direktor und die Geschäftsleitung überwachen die
 Einhaltung.
-
-Nr. 822a
-
-3
 
 3 Arbeitsverhältnis
 § 3
@@ -141,60 +156,15 @@ Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältn
 wegen Arbeitsunfähigkeit und beim Altersrücktritt, besteht ein anteilsmässiger Anspruch
 auf das Dienstaltersgeschenk.
 
-§ 5
-1
-
-Personalhilfsfonds
-Die Luzerner Psychiatrie führt einen Personalhilfsfonds.
-
-2
-
-Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur Deckung schwerwiegender materieller Schäden finanzielle Leistungen gewährt werden.
-
-§ 6
-
-Führung des Personalhilfsfonds
-Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit
-sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht
-geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Spitalrat bestimmt jährlich
-die Anteile.
-1
-
-4
-
-Nr. 822a
-
-2
-
-Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese
-besteht aus je einer Vertretung des Personaldienstes und der Personalkommission sowie
-einer Vertretung des zuständigen Bereichs.
-3
-
-Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
-um Leistungen bis 10 000 Franken entscheidet die Leitung des Personaldienstes, bis
-50 000 Franken die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat. Die Entscheide werden vom Personaldienst vollzogen.
-
-§ 7
-
-Leistungen des Personalhilfsfonds
-Unter den Voraussetzungen des § 5 dieses Reglements, können den Angestellten oder
-den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden.
-Die Kombination beider Leistungsarten ist möglich.
-1
-
-2
-
-Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs,
-nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den
-persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach
-den zukünftigen Erwerbsmöglichkeiten.
-
-§ 7a *
+§ 4a *
 1
 
 Ordentlicher Ferienanspruch und Ferienbezug
 Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
+
+4
+
+Nr. 822a
 
 Massgebendes Alter:
 
@@ -215,7 +185,7 @@ Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
 
 Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
 
-§ 7b *
+§ 4b *
 
 Arbeitsfreie Tage
 Arbeitsfrei sind:
@@ -225,16 +195,12 @@ b.
 Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
 1
 
-§ 7c *
+§ 4c *
 
 Arbeitszeitsaldo
 Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen
 der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
 1
-
-Nr. 822a
-
-5
 
 2
 
@@ -242,10 +208,95 @@ Der positive Arbeitszeitsaldo darf Ende Jahr 75 Stunden nicht überschreiten. Ei
 In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
 3
 
-Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten.
+Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In begründeten Fällen kann die Direktorin oder der Direktor Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
 
-In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit den
-Angestellten unbesoldeten Urlaub bewilligen.
+§ 4d *
+
+Überstunden
+Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder bei
+Schichtbetrieb auf Anordnung der vorgesetzten Person oder mit nachträglicher Bewilligung innert Monatsfrist, über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
+Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
+1
+
+2
+
+Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das
+betrieblich möglich ist. In begründeten Fällen ist auch eine Vergütung der Überstunden
+möglich, die ohne Zuschlag geleistet wird.
+3
+
+Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
+
+Nr. 822a
+
+5
+
+§ 5
+1
+
+Personalhilfsfonds
+Die Luzerner Psychiatrie führt einen Personalhilfsfonds.
+
+2
+
+Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur Deckung schwerwiegender materieller Schäden finanzielle Leistungen gewährt werden.
+3
+
+Die Direktorin oder der Direktor kann ausserhalb des Personalhilfsfonds finanzielle
+Leistungen für ausgewiesene nicht gedeckte Kosten von Polizei- und Strafverfahren
+gewähren, die im Zusammenhang mit ihrer Tätigkeit bei der Luzerner Psychiatrie stehen. *
+
+§ 6
+
+Führung des Personalhilfsfonds
+Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit
+sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht
+geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Spitalrat bestimmt jährlich
+die Anteile.
+1
+
+2
+
+Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese
+besteht aus je einer Vertretung des Personalmanagements und der Personalkommission
+sowie einer Vertretung des zuständigen Bereichs. *
+3
+
+Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
+um Leistungen bis 10 000 Franken entscheidet die Leitung des Personalmanagements,
+bis 50 000 die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat.
+Die Entscheide werden vom Personalmanagement vollzogen. *
+
+§ 7
+
+Leistungen des Personalhilfsfonds
+Unter den Voraussetzungen des § 5 dieses Reglements, können den Angestellten oder
+den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden.
+Die Kombination beider Leistungsarten ist möglich.
+1
+
+2
+
+Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs,
+nach der wirtschaftlichen Lage der Gesuchstellerin oder des Gesuchstellers, nach den
+persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach
+den zukünftigen Erwerbsmöglichkeiten.
+
+§ 7a *
+
+…
+
+§ 7b *
+
+…
+
+§ 7c *
+
+…
+
+6
+
+Nr. 822a
 
 5 Verschiedene Bestimmungen
 § 8
@@ -270,6 +321,23 @@ Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die
 Besondere Versicherung für leitende Angestellte
 Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
 
+§ 10a *
+
+Krankentaggeldversicherung
+Die Direktorin oder der Direktor kann für die Lohnfortzahlung bei Krankheit eine
+Krankentaggeldversicherung abschliessen.
+1
+
+§ 10b *
+
+Anerkennung
+Die Direktorin oder der Direktor kann den Angestellten bei ausserordentlichem Engagement oder Erfolg eine Anerkennung in Form von Naturalleistungen im Wert von maximal 500 Franken gewähren.
+1
+
+2
+
+Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
 6 Zuständigkeit
 § 11
 
@@ -280,17 +348,15 @@ Spitalrat auf Antrag der Direktorin oder des Direktors.
 
 2
 
-Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist die Direktorin oder
-der Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst delegieren.
-
-6
+Für die Anstellung und Entlassung aller übrigen Mitarbeiter ist die Direktorin oder der
+Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personalmanagement delegieren. *
 
 Nr. 822a
 
 § 12
 
 Übrige Personalentscheide
-Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Personaldienst delegieren.
+Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an das Personalmanagement delegieren. *
 1
 
 7 Sonderbestimmungen
@@ -307,54 +373,141 @@ Für das ärztliche Personal gelten im Weiteren die Bestimmungen gemäss Anhang.
 Inkrafttreten
 Das Personalreglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
-Nr. 822a
-
 7
+
+8
+
+Nr. 822a
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 4a
+§ 4b
+§ 4c
+§ 4d
+§ 5 Abs. 3
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 7a
 § 7a
 § 7b
+§ 7b
 § 7c
+§ 7c
+§ 10a
+§ 10b
+§ 11 Abs. 2
+§ 12 Abs. 1
+Anhang 1
 Anhang 1
 Anhang 1
 
 Beschlussdatum
 22.11.2007
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
 21.11.2013
+12.11.2015
 21.11.2013
+12.11.2015
 21.11.2013
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
 13.11.2014
 18.12.2014
+12.11.2015
 
 Inkrafttreten
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2014
+01.01.2016
 01.01.2014
+01.01.2016
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
+01.01.2016
 
 Änderung
 Erstfassung
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
 G 2007 620
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
 G 2013 592
+G 2015 324
 G 2013 592
+G 2015 324
 G 2013 592
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
 G 2014 386
 G 2015 14
-
-8
+G 2015 324
 
 Nr. 822a
+
+9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -364,6 +517,23 @@ Beschlussdatum
 21.11.2013
 13.11.2014
 18.12.2014
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
+12.11.2015
 
 Inkrafttreten
 01.01.2008
@@ -372,6 +542,23 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -379,6 +566,23 @@ Erlass
 § 7b
 § 7c
 Anhang 1
+Anhang 1
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 4a
+§ 4b
+§ 4c
+§ 4d
+§ 5 Abs. 3
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 7a
+§ 7b
+§ 7c
+§ 10a
+§ 10b
+§ 11 Abs. 2
+§ 12 Abs. 1
 Anhang 1
 
 Änderung
@@ -388,6 +592,23 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+Inhalt geändert
 
 Fundstelle G
 G 2007 620
@@ -396,12 +617,29 @@ G 2013 592
 G 2013 592
 G 2014 386
 G 2015 14
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
+G 2015 324
 
 Nr. 822a-A1
 
 1
 Anhang 1
-(Stand 01.01.2015)
+(Stand 01.01.2016)
 
 Sonderbestimmungen für Ärztinnen und Ärzte
 A. Chef-, Co-Chef- und Leitende Ärztinnen und Ärzte
@@ -736,21 +974,20 @@ Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit er
 Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung der
 Luzerner Psychiatrie privatärztliche Leistungen zu erbringen. Die Bewilligung kann
 sachlich und zeitlich eingeschränkt werden.
-3
-
-Die privatärztliche Tätigkeit erstreckt sich auf
 
 Nr. 822a-A1
 
 9
 
+3
+
+Die privatärztliche Tätigkeit erstreckt sich auf
 a. die stationäre Behandlung von Patientinnen und Patienten der I. und II. Klasse der
 Privatabteilung,
 b. die ambulante Behandlung von Patientinnen und Patienten der privaten Sprechstunde, der Konsilien und konsiliarischen Beratungen,
 c. die Erstattung von Gutachten.
 Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit.
 4
-
 Die Bewilligungsinhaberinnen und -inhaber haben die privatärztliche Tätigkeit in den
 Räumen, mit den Einrichtungen und dem Personal ihres Zuständigkeitsbereiches auszuüben. Vorbehalten bleiben Konsilien und konsiliarische Beratungen.
 5
@@ -770,17 +1007,15 @@ Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalge
 wird in der Regel durch Wahl und deren Annahme begründet.
 
 2
-Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf
-von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
+
+Das Arbeitsverhältnis ist in der Regel unbefristet und kann in ein befristetes Arbeitsverhältnis umgewandelt werden.
 3
 
-In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung
-oder Umgestaltung.
+…
 
 4
-Das Arbeitsverhältnis kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag
-begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Vergütungen,
-der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses vom Personalreglement und vom Personalgesetz abweichen.
+
+…
 
 10
 
@@ -797,14 +1032,14 @@ Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vo
 
 2.3 Einreihung und Lohnfestlegung
 1
-Die Funktion Oberärztin/Oberarzt wird der Funktionskette «Leitung spezialisierter
+Die Funktion Oberärztin/Oberarzt wird der Funktionskette «Führung spezialisierter
 Fachbereich» zugeordnet.
 2
 
 Der Lohn wird unter Berücksichtigung des Anforderungsprofils der Stelle, der anrechenbaren Erfahrung aus bisherigen Tätigkeiten und des internen Quervergleichs festgelegt.
 3
 
-Die Vergütungen für Pikettdienst gemäss § 19 Absatz 4 der Besoldungsverordnung
+Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie für Pikettdienst
 können auch in pauschaler Form entrichtet werden.
 
 2.4 Zulage
@@ -820,6 +1055,7 @@ Besoldungsverordnung für das Staatspersonal fest.
 Kann aufgrund der Beschäftigungsdauer keine Beurteilung vorgenommen werden,
 setzt die Direktorin oder der Direktor die Lohnveränderung innerhalb der Lohnklasse
 nach der Entwicklung der nutzbaren Erfahrung fest.
+
 3
 4
 
@@ -830,21 +1066,17 @@ Nr. 822a-A1
 
 11
 
-2.6 Vergütungen
-Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme
-von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung.
+2.6 …
 
 2.7 Arbeitszeit
 1
 
 Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 5 und der Besoldungsverordnung für das Staatspersonal, sofern nichts anderes geregelt ist.
 2
-Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
-Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro
-Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird. Die
-Direktorin oder der Direktor kann bezüglich Arbeitszeit Sonderbestimmungen erlassen.
+Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 48 Stunden.
+Die Direktorin oder der Direktor kann bezüglich der Arbeitszeit Sonderbestimmungen
+erlassen.
 3
-
 Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die
 Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
 4
@@ -893,7 +1125,8 @@ eines Spitalfacharztes beizulegen.
 
 2.2 Besoldung
 Die Besoldung der Spitalfachärztinnen und -ärzte richtet sich nach den Funktionsketten
-«Spezialisierte Fachbearbeitung» und «Leitung spezialisierter Fachbereich» des Anhangs 1 der Besoldungsverordnung für das Staatspersonal.
+«Hochspezialisierte Fachberatung» des Anhangs 1 der Besoldungsverordnung für das
+Staatspersonal.
 
 2.3 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Die Spitalfachärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der
@@ -945,26 +1178,17 @@ Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
 
 Nr. 822a-A1
 
-2.5 Vergütungen
-1
-
-Die Vergütungen richten sich nach den zwingenden Vorschriften des Arbeitsgesetzes.
-Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme
-von § 16 Absätze 2 und 3 sowie § 19 Absätze 1 und 2 nicht zur Anwendung.
-2
-
-Arbeitsbereitschaft in der Klinik gilt als Arbeitszeit. Die Wahlbehörde kann im Wahlbeschluss festlegen, dass für arbeitsfreie Zeit ab einer halben Stunde bei Arbeitsbereitschaft in der Klinik der Lohn um einen bestimmten Prozentsatz reduziert wird, höchstens aber um 30 Prozent.
+2.5 …
 
 2.6 Arbeits- und Ruhezeit
 1
 
-Die Arbeits- und Ruhezeiten sowie die Pikettdienstregelungen richten sich nach den
-Bestimmungen des Arbeitsgesetzes.
+…
 
 2
 
-Die Direktorin / der Direktor legt die Soll-Arbeitszeit bereichsweise zwischen 42 und
-50 Stunden pro Woche fest.
+Die Direktorin oder der Direktor legt die Soll-Arbeitszeit bereichsweise zwischen 42
+und 50 Stunden pro Woche fest.
 3
 Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche
 unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
