@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.52"
 title: "Interkantonale Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.52/versions/530/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.52/versions/1513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21096"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung<br>für Soziale Einrichtungen
 
 (IVSE)
 
-Vom 13. Dezember 2002 (Stand 1. Januar 2008)
+Vom 13. Dezember 2002 (Stand 1. Januar 2016)
 
 In Anbetracht dessen,
 
@@ -96,7 +96,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 ###### Art. 6 Vollzug
 
-<sup>1</sup> Die SODK ist solange federführende Konferenz bis die Organe geschaffen sind.
+<sup>1</sup> Die SODK ist solange federführende Konferenz, bis die Organe geschaffen sind. \*
 
 <sup>2</sup> Die VK gewährleistet den Vollzug der IVSE.
 
@@ -263,7 +263,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>1</sup> Die Leistungsabgeltung kann sowohl durch Methode D (Defizitdeckung) als auch Methode P (Pauschalen) erfolgen.
 
-<sup>2</sup> Besteht zwischen dem Trägerkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung.
+<sup>2</sup> Besteht zwischen dem Standortkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung. \*
 
 <sup>3</sup> Die Vereinbarungskantone streben den Übergang von der Methode D zur Methode P an. Der Vorstand VK fördert diesen Prozess im Rahmen von Art. 1 Absatz 2.
 
@@ -439,7 +439,7 @@ beschliessen die Kantone, gestützt auf den Vorschlag der Konferenz der kantonal
 
 <sup>2</sup> Die Vereinbarungskantone reichen innerhalb von sechs Monaten nach dem Beitritt ihre gemäss Artikel 2 und 23 angepasste und bereinigte Liste der Einrichtungen dem Sekretariat der SODK ein.
 
-Der vorliegende Text wurde von der Plenarversammlung SODK in Basel am 20. September 2002 genehmigt.
+Der vorliegende Text wurde von der Vereinbarungskonferenz am 14. September 2007 in Lausanne genehmigt und dem Bund, der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK), der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD), der Konferenz der kantonalen Erziehungsdirektorinnen und - direktoren (EDK) sowie der Konferenz der Kantonsregierungen (KdK) zur Kenntnis gebracht.
 
 GS 28, 909
 
@@ -485,6 +485,8 @@ GS 28, 909
 | 14.09.2007 | 01.01.2008 | Art. 35<sup>ter</sup> | eingefügt | GS 29, 1053 |
 | 14.09.2007 | 01.01.2008 | Art. 40 Abs. 3 | eingefügt | GS 29, 1053 |
 | 14.09.2007 | 01.01.2008 | Art. 42 Abs. 2 | eingefügt | GS 29, 1053 |
+| 15.12.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | GS 2015/067 |
+| 15.12.2015 | 01.01.2016 | Art. 23 Abs. 2 | geändert | GS 2015/067 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -504,10 +506,12 @@ GS 28, 909
 | Art. 4 Abs. 1, d) | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 4 Abs. 1, e) | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 5 | 14.09.2007 | 01.01.2008 | totalrevidiert | GS 29, 1053 |
+| Art. 6 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/067 |
 | Art. 17 Abs. 3 | 14.09.2007 | 01.01.2008 | aufgehoben | GS 29, 1053 |
 | Art. 19 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 19 Abs. 2 | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
 | Art. 20 Abs. 1 | 14.09.2007 | 01.01.2008 | geändert | GS 29, 1053 |
+| Art. 23 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | GS 2015/067 |
 | Art. 24 Abs. 1<sup>bis</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
 | Art. 24 Abs. 1<sup>ter</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
 | Art. 24 Abs. 1<sup>quater</sup> | 14.09.2007 | 01.01.2008 | eingefügt | GS 29, 1053 |
