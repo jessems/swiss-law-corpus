@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/7/1"
 title: "Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/38157/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/38159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7506"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ III B/7/1
 Verordnung mit Gebührentarif zum Schweizerischen
 Zivilgesetzbuch und zum Schweizerischen
 Obligationenrecht *
-Vom 16. Februar 1949 (Stand 1. März 2013)
+Vom 16. Februar 1949 (Stand 1. Januar 2016)
 
 (Erlassen vom Landrat am 16. Februar 1949)
 (Genehmigt vom Bundesrat am 6. April 1949)
@@ -276,7 +276,8 @@ vor dem Jahre 1912 entstanden und deshalb zur Gültigkeit der Aufnahme in
 das Grundbuch bedürfen, unter Beilage der entsprechenden altrechtlichen
 Urkunden in beglaubigter Abschrift bzw. Fotokopie oder mit der Angabe,
 dass es sich um alte Übung handle. Die Frist hiefür beträgt sechs Monate. In
-begründeten Fällen kann das Grundbuchamt eine Fristverlängerung gewähren.
+begründeten Fällen kann das Grundbuchamt eine Fristverlängerung
+gewähren.
 
 1)
 
@@ -537,7 +538,9 @@ Fusion 100–500 Franken
 4.1. Spaltung und Vermögensübertragung nach Fusionsgesetz: 1
 Promille des Erwerbpreises oder des allfälligen höheren Steuerwerts 100–5000 Franken (mindestens bis maximal)
 5
-Eintragung einer Änderung im Grundeigentum, die nach ehelichem Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen Steuerwertes, mindestens aber 100 Franken
+Eintragung einer Änderung im Grundeigentum, die nach ehelichem
+Güterrecht eintritt (Art. 665 Abs. 3 ZGB): 3 Promille des anteiligen
+Steuerwertes, mindestens aber 100 Franken
 6
 Erwerb von Grundeigentum infolge Sacheinlage/Sachübernahme:
 5 Promille des Buchwertes; mindestens aber 100 Franken
@@ -547,7 +550,7 @@ einer Gemeinschaft zur gesamten Hand: Gebühr gemäss Nr. 1 bezogen auf die anwa
 100 Franken
 8
 Grenzänderungen, Teilung oder Vereinigung von Grundstücken (bei
-Eigentumsübertragungen gilt Nr. 1) 1000 Franken
+Eigentumsübertragungen gilt Nr. 1) 100 Franken
 9
 Begründung, Änderung oder Aufhebung von gewöhnlichem und subjektiv-dinglichem Miteigentum durch den Eigentümer je Stammgrundstück 100 Franken
 10 Begründung, Änderung oder Aufhebung von Stockwerkeigentum, je
@@ -578,7 +581,7 @@ Pfandrecht 20 Franken
 
 10
 
-14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher aufgehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
+14, 16, 17 geändert, 18 bisher aufgehoben, 19–24 bisher zu 18–23, 25 bisher auf gehoben, 26 bisher zu 24; neue Nrn. 23 und 24 zudem geändert (per 01.01.2012)
 
 III B/7/1
 Eintragung einer leeren Pfandstelle oder eines vorbehaltenen Vorgangs 20 Franken
@@ -649,7 +652,8 @@ Die Gebühren können ganz oder teilweise erlassen werden, wo besondere
 Umstände dies rechtfertigen, namentlich wenn der Gebührenpflichtige sich
 in einer Notlage befindet oder die Bezahlung der Gebühr für ihn eine grosse
 Härte bedeuten würde. Das Gesuch um Gebührenerlass muss schriftlich
-beim Departement Volkswirtschaft und Inneres eingereicht werden, das darüber entscheidet.
+beim Departement Volkswirtschaft und Inneres eingereicht werden, das
+darüber entscheidet.
 38
 
 Art. 42 *
@@ -681,10 +685,8 @@ Die Staatskanzlei und andere kantonale Verwaltungsstellen erheben von
 Privaten, Gemeinden oder Korporationen zuhanden der Staatskasse folgende Gebühren: *
 1.
 für die Ausstellung einer Apostille für geschäftliche Zwecke 25 Franken;
-2.
-für die Ausstellung einer Apostille für private Zwecke 15 Franken;
-3.
-für die Genehmigung von Statuten bis 100 Franken;
+2. * für die Ausstellung einer Apostille für private Zwecke 20 Franken;
+3. * ……
 12
 
 III B/7/1
@@ -1308,6 +1310,26 @@ eingefügt
 
 SBE 2013 08
 
+30.09.2015
+
+01.01.2016
+
+Art. 45 Abs. 1, 2.
+
+geändert
+
+SBE 2015 42
+
+30.09.2015
+
+01.01.2016
+
+Art. 45 Abs. 1, 3.
+
+aufgehoben
+
+SBE 2015 42
+
 15
 
 III B/7/1
@@ -1905,5 +1927,25 @@ Art. 45 Abs. 1
 geändert
 
 SBE IX/6 285
+
+Art. 45 Abs. 1, 2.
+
+30.09.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 42
+
+Art. 45 Abs. 1, 3.
+
+30.09.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 42
 
 17
