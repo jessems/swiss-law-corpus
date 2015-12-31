@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/2570/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/2583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.07.2014)
+vom 13.09.2005 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -374,7 +374,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten.
 
-<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 1989[^9].
+<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 2015[^9]. \*
 
 <sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.
 
@@ -626,6 +626,7 @@ K 2005 2263 | G 2005 445
 | § 44 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | G 2010 276 |
 | § 46 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 46 Abs. 1 | 09.12.2013 | 01.07.2014 | geändert | G 2014 25 |
+| § 46 Abs. 3 | 16.03.2015 | 01.01.2016 | geändert | G 2015 253 |
 | Titel 6 | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | Titel 6.1 | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 53a | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
@@ -668,6 +669,7 @@ K 2005 2263 | G 2005 445
 | 08.11.2010 | 01.02.2011 | § 8 | geändert | G 2011 25 |
 | 12.09.2011 | 01.01.2012 | § 3 Abs. 3 | eingefügt | G 2011 290 |
 | 09.12.2013 | 01.07.2014 | § 46 Abs. 1 | geändert | G 2014 25 |
+| 16.03.2015 | 01.01.2016 | § 46 Abs. 3 | geändert | G 2015 253 |
 
 [^1]: GR 2005 1069
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
@@ -677,7 +679,7 @@ K 2005 2263 | G 2005 445
 [^6]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^7]: SRL Nr. 867 (G 2010 276)
 [^8]: SRL Nr. 804a
-[^9]: SRL Nr. 892
+[^9]: G 2015 253 (SRL Nr. 892)
 [^10]: SRL Nr. 26
 [^11]: SRL Nr. 25
 [^12]: SRL Nr. 28a
