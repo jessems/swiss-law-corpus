@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "625.31"
 title: "Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/847/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/625.31/versions/918/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2425"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
-vom 06.04.2004 (Stand 01.01.2014)
+vom 06.04.2004 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -23,14 +23,9 @@ verordnet:
 
 ###### Art. 1 Kantonale Behörde für die Wehrpflichtersatzabgabe
 
-<sup>1</sup> Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist das Amt für Militär und Bevölkerungsschutz. Es wird durch die Sektionschefinnen und Sektionschefs unterstützt.
+<sup>1</sup> Zuständig für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe ist das Amt für Militär und Bevölkerungsschutz. \*
 
-###### Art. 2 Sektionschefinnen und Sektionschefs
-
-<sup>1</sup> Die Sektionschefinnen und Sektionschefs sind insbesondere zuständig für:
-
-- a) Meldung von Zuzug und Wegzug von Ersatzpflichtigen;
-- b) Mithilfe beim Bezug und Erlass.
+###### Art. 2 \* …
 
 ###### Art. 3 Kantonale Steuerverwaltung
 
@@ -60,12 +55,16 @@ Lf. Nr. / Abl. 864
 | 07.05.2013 | 01.06.2013 | Art. 4 Abs. 1 | geändert | 1252 / 2013, S. 554 |
 | 07.05.2013 | 01.06.2013 | Art. 5 | aufgehoben | 1252 / 2013, S. 554 |
 | 07.01.2014 | 01.01.2014 | Art. 4a | eingefügt | 1265 / 2014, S. 6 |
+| 24.11.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1293 / 2015, S. 1348 |
+| 24.11.2015 | 01.01.2016 | Art. 2 | aufgehoben | 1293 / 2015, S. 1348 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 06.04.2004 | 06.04.2004 | Erstfassung | 864 |
+| Art. 1 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | 1293 / 2015, S. 1348 |
+| Art. 2 | 24.11.2015 | 01.01.2016 | aufgehoben | 1293 / 2015, S. 1348 |
 | Art. 4 Abs. 1 | 07.05.2013 | 01.06.2013 | geändert | 1252 / 2013, S. 554 |
 | Art. 4a | 07.01.2014 | 01.01.2014 | eingefügt | 1265 / 2014, S. 6 |
 | Art. 5 | 07.05.2013 | 01.06.2013 | aufgehoben | 1252 / 2013, S. 554 |
