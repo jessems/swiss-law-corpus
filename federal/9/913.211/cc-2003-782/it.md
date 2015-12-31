@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordinanza dell'UFAG del 26 novembre 2003 concernente gli aiuti agli investimenti e le misure sociali collaterali nell'agricoltura (OIMSC)"
 short: "OIMSC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20140101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG
 concernente gli aiuti agli investimenti e le misure sociali
 collaterali nell’agricoltura
 (OIMSC)
-del 26 novembre 2003 (Stato 1° gennaio 2014)
+del 26 novembre 2003 (Stato 1° gennaio 2016)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 3 capoverso 2, 3a capoverso 2, 10 capoverso 1, 16a capoverso 3,
@@ -120,7 +120,6 @@ capoverso 1 OMSt.
 
 nità analoghe) si applica la somma degli importi massimi di cui ai capoversi 1 e 2
 per ogni azienda partecipante alla comunità, calcolando le UBG computabili e
-
 4
 5
 6
@@ -155,10 +154,7 @@ b.
 
 la comunità dispone di un volume di lavoro minimo espresso in USM secondo l’articolo 3 OMSt;
 
-c.
-
-ciascun socio gestisce un’azienda avente diritto ai contributi secondo il capitolo 2 dell’ordinanza del 7 dicembre 19987 sui pagamenti diretti;
-
+c.7 ciascun socio gestisce un’azienda che adempie le esigenze di cui agli articoli 3, 4 e 12–34 dell’ordinanza del 23 ottobre 20138 sui pagamenti diretti;
 d.
 
 viene concluso un contratto di collaborazione la cui durata minima corrisponde a 20 anni in caso di sostegno mediante contributi e alla durata del
@@ -169,7 +165,7 @@ e.
 
 in caso di dimissioni da parte di un socio prima della scadenza del termine di
 cui alla lettera d, la superficie e le possibilità di produzione prese in considerazione nel programma delle disposizioni computabile secondo l’articolo 10
-OMSt sono cedute ai soci restanti.8
+OMSt sono cedute ai soci restanti.9
 
 2 La cessione della superficie e delle possibilità di produzione richiesta al capover-
 
@@ -191,12 +187,15 @@ gli aiuti agli investimenti sono rimborsati proporzionalmente.
 
 maggiorati ed è stato superato il sostegno individuale secondo l’articolo 6 capoverso
 1, in caso di dimissioni anticipate da parte di un socio, gli aiuti agli investimenti
-vanno rimborsati proporzionalmente.9
+vanno rimborsati proporzionalmente.10
 
 7
 8
 9
+10
 
+Nuovo testo giusta il n. I dell’O dell’UFAG del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4531).
 RS 910.13
 Nuovo testo giusta il n. I dell’O dell’UFAG del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6201).
@@ -209,7 +208,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 14 nov. 2007, in vigore dal 
 
 Miglioramenti strutturali nell’agricoltura
 
-Sezione 3a:10 Iniziative collettive di produttori
+Sezione 3a:11 Iniziative collettive di produttori
 Art. 7a
 
 Concessione del contributo
@@ -261,7 +260,7 @@ Art. 8
 Se non sono comprovati costi di acquisizione maggiori, sono determinanti i valori
 per il computo dell’utile giusta l’allegato 5.
 
-10
+11
 
 4
 
@@ -340,7 +339,7 @@ Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFAG del 7 dicembre 199811 concernente la graduazione delle
+L’ordinanza dell’UFAG del 7 dicembre 199812 concernente la graduazione delle
 aliquote forfettarie per gli aiuti agli investimenti è abrogata.
 Art. 13
 
@@ -348,7 +347,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-11
+12
 
 6
 
@@ -357,113 +356,111 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 913.211
-Allegato 112
+Allegato 113
 (art. 1)
 
 Calcolo delle unità standard di manodopera
-1. Per determinare la grandezza dell’impresa secondo le unità standard di manodopera (USM) si applicano i coefficienti menzionati nell’articolo 3 dell’ordinanza del
-7 dicembre 199813 sulla terminologia agricola.
-2. A completamento del numero 1 occorre tener conto dei seguenti supplementi e
-coefficienti:
+1. Per calcolare il numero di unità standard di manodopera per azienda si applicano
+i coefficienti menzionati nell’articolo 3 dell’ordinanza del 7 dicembre 199814 sulla
+terminologia agricola.
+2. A completamento del numero 1 si applicano i seguenti coefficienti:
 a.
 
-vacche da latte in un'azienda d’estivazione
+vacche da latte in un’azienda d’estivazione
 
-0,015 USM/
+0,016 USM/
 carico normale
 
 b.
 
-altri animali da reddito in un'azienda d’estivazione
+altri animali da reddito in un’azienda d’estivazione
 
-0,010 USM/
+0,011 USM/
 carico normale
 
 c.
 
 patate
 
-0,045 USM/ha
+0,039 USM/ha
 
 d.
 
 bacche, piante medicinali e aromatiche
 
-0,300 USM/ha
+0,323 USM/ha
 
 e.
 
 vigna con torchiatura in proprio
 
-0,300 USM/ha
+0,323 USM/ha
 
 f.
 
 serra con fondamenta fisse
 
-0,900 USM/ha
+0,969 USM/ha
 
 g.
 
 tunnel o letti di forzatura
 
-0,450 USM/ha
+0,485 USM/ha
 
 h.
 
 produzione di funghi in tunnel o edifici
 
-0,060 USM/ara
+0,065 USM/ara
 
 i.
 
 produzione di funghi prataioli in edifici
 
-0,250 USM/ara
+0,269 USM/ara
 
 j.
 
 produzione di cicoria belga in edifici
 
-0,250 USM/ara
+0,269 USM/ara
 
 k.
 
 produzione di germogli in edifici
 
-1,000 USM/ara
+1,077 USM/ara
 
 l.
 
-ortoflorovivaismo esercitato a titolo professionale:
-serra con fondamenta fisse o tunnel per piante
-in recipiente (vaso)
+ortoflorovivaismo esercitato a titolo professionale: serra con fondamenta fisse o tunnel per piante in recipiente
+(vaso)
 
-2,400 USM/ha
+2,585 USM/ha
 
 m. coltura di alberi di Natale
 
-0,045 USM/ha
+0,048 USM/ha
 
 n.
 
-0,012 USM/ha
+0,013 USM/ha
 
 foresta di proprietà dell’azienda
 
-3. Gli animali propri o di terzi secondo il numero 2 lettere a e b custoditi in aziende
-d’estivazione possono essere computati soltanto se l’azienda d’estivazione facente
-parte dell’azienda è gestita a proprio rischio e pericolo.
-4. Il supplemento per la lavorazione, lo stoccaggio e la vendita di prodotti agricoli di
-produzione propria avvenuti nell’azienda produttrice in impianti già esistenti è
-calcolato in USM in base al lavoro effettivo.
-5. Per le colture dell’ortoflorovivaismo a titolo professionale sono applicabili per
-analogia i coefficienti USM e i supplementi di cui ai numeri 1 e 2.
-12
-13
+3. Per le colture di cui al capoverso 2 lettere f, g e l, è computabile l’intera superficie degli edifici.
+4. Per le colture di cui al capoverso 2 lettere h–k, come superficie di riferimento si
+utilizza la superficie dei letti (superficie di substrato, superficie di coltivazione) o,
+per i blocchi, cilindri e contenitori di substrato tridimensionali, il rispettivo piano di
+appoggio, spazi intermedi compresi (aree di passaggio escluse). In installazioni a più
+piani (scaffali) si sommano le superfici dei ripiani.
 
-Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFAG del 23 ott. 2013, in vigore dal
-1° gen. 2014 (RU 2013 3919).
+13
+14
+
+Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFAG del 28 ott. 2015, in vigore dal
+1° gen. 2016 (RU 2015 4531).
 RS 910.91
 
 7
@@ -472,12 +469,22 @@ RS 910.91
 
 Miglioramenti strutturali nell’agricoltura
 
-6. Per le serre e i tunnel è computabile l’intera superficie degli edifici (n. 2 lett. f, g e
-l). Per la produzione di funghi, funghi prataioli, cicoria belga e germogli in edifici,
-come superficie di riferimento si utilizza la superficie dei letti (superficie di substrato, superficie di coltivazione) o, per i blocchi, cilindri e contenitori di substrato
-tridimensionali, il rispettivo piano di appoggio, spazi intermedi compresi (aree di
-passaggio escluse). In installazioni a più piani (scaffali) si sommano pertanto le
-superfici dei ripiani (n. 2 lett. h–k).
+5. Gli animali propri o di terzi secondo il capoverso 2 lettere a e b custoditi in
+aziende d’estivazione possono essere computati soltanto se l’azienda d’estivazione
+facente parte dell’azienda è gestita a proprio rischio e pericolo.
+6. Per la lavorazione, lo stoccaggio e la vendita di prodotti agricoli di produzione
+propria effettuati nell’azienda produttrice, in impianti autorizzati, è concesso un
+supplemento di 0,05 USM ogni 10 000 franchi di prestazione lorda. La prestazione
+lorda deve essere indicata nella contabilità finanziaria.
+7. Per le attività affini all’agricoltura secondo l’articolo 12b dell’ordinanza sulla
+terminologia agricola, in impianti autorizzati, è concesso un supplemento di 0,05
+USM ogni 10 000 franchi di prestazione lorda. La prestazione lorda deve essere
+indicata nella contabilità finanziaria. Il supplemento è computato fino al massimo a
+0,4 USM.
+8. Sono concessi supplementi secondo il capoverso 7 solo se l’azienda raggiunge
+una grandezza di almeno 0,8 USM con le attività di cui ai capoversi 1–6.
+9. Per le colture dell’ortoflorovivaismo esercitato a titolo professionale i coefficienti
+USM di cui ai capoversi 1–4 si applicano per analogia.
 
 8
 
@@ -644,7 +651,7 @@ articoli 80 capoverso 2 e 89 capoverso 2 LAgr (RS 910.1)
 
 Miglioramenti strutturali nell’agricoltura
 
-Allegato 314
+Allegato 315
 (art. 3)
 
 Costi aventi diritto ai contributi per il ripristino periodico di
@@ -693,7 +700,7 @@ materiale idoneo per lo strato portante e/o di usura non disponibile in prossimi
 
 Le difficoltà sono elevate se sono dati almeno tre dei criteri indicati di seguito:
 
-14
+15
 
 10
 
@@ -703,8 +710,7 @@ portanza del sottosuolo esigua (indice CBR medio <5 %);
 
 –
 
-gran parte del sottosuolo è soggetta a scoscendimenti o assestamenti
-(«Flysch»);
+gran parte del sottosuolo è soggetta a scoscendimenti o assestamenti («Flysch»);
 
 –
 
@@ -726,8 +732,9 @@ Nuovo testo giusta il n. II dell’O dell’UFAG del 14 nov. 2007, in vigore dal
 Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 913.211
-Allegato 415
-(art. 5)
+
+Allegato 416
+(art. 5 e 6 cpv. 1)
 
 Graduazione delle aliquote forfettarie per gli aiuti agli
 investimenti
@@ -736,7 +743,7 @@ Unità standard di manodopera (USM)
 
 Importo forfettario in franchi
 
-0,75–0,99
+0,60–0,99
 1,00–1,24
 1,25–1,49
 1,50–1,74
@@ -755,7 +762,6 @@ Importo forfettario in franchi
 4,75–4,99
 5,00
 
-90 000
 100 000
 110 000
 120 000
@@ -773,22 +779,24 @@ Importo forfettario in franchi
 240 000
 250 000
 260 000
+270 000
 
 Le USM vengono calcolate in virtù dell’articolo 3 dell’ordinanza del 7 dicembre
-199816 sulla terminologia agricola, nonché dell’allegato 1.
-Un aiuto iniziale al di sotto di 1,25 USM è accordato unicamente nelle regioni di cui
+199817 sulla terminologia agricola, nonché dell’allegato 1.
+Un aiuto iniziale al di sotto di 1,0 USM è accordato unicamente nelle regioni di cui
 all’articolo 3a capoverso 1 OMSt.
 In caso di ripresa di un’azienda nel quadro di una comunità aziendale o comunità
 aziendale settoriale riconosciuta, l’aiuto iniziale è calcolato proporzionalmente alla
 quota di partecipazione dell’azienda alla comunità.
 
-15
-
 16
 
+17
+
 Nuovo testo giusta il n. II dell’O c del 14 nov. 2007 (RU 2007 6201). Aggiornato dal n. I
-cpv. 2 dell’O dell’UFAG del 25 mag. 2011 (RU 2011 2391) e dal n. II dell’O dell’UFAG
-del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3919).
+cpv. 2 dell’O dell’UFAG del 25 mag. 2011 (RU 2011 2391), dai n. II delle O dell’UFAG
+del 23 ott. 2013 (RU 2013 3919) e del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015
+4531).
 RS 910.91
 
 11
@@ -816,12 +824,6 @@ cento dei costi di costruzione in base alle offerte, ma al massimo all’importo
 Se il risanamento avviene a tappe, il credito totale d’investimento per le abitazioni
 (saldo di precedenti risanamenti e nuovo credito d’investimento) non può superare
 l’importo forfettario massimo per azienda riportato nella tabella.
-
-12
-
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
-
-913.211
 
 III. Aiuti agli investimenti per edifici di economia rurale per animali
 che consumano foraggio grezzo
@@ -908,6 +910,24 @@ UBG
 
 2 400
 
+12
+
+913.211
+
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
+
+Elemento
+
+Contributo federale in franchi per unità
+Unità
+
+Zona collinare
+e zona
+di montagna I
+
+Zone di montagna
+II–IV
+
 Fienile/silo
 
 m3
@@ -932,12 +952,6 @@ m2
 25,00
 
 35,00
-
-13
-
-913.211
-
-Miglioramenti strutturali nell’agricoltura
 
 2. Crediti d’investimento
 Elemento
@@ -1005,10 +1019,7 @@ Impianto per il deposito di
 concimi aziendali
 Rimessa
 
-3. Disposizioni comuni per i contributi e i crediti d’investimento:
-
-14
-
+3. Disposizioni comuni per i contributi e i crediti d’investimento
 a.
 
 In caso di costruzione di singoli elementi e di trasformazioni, la somma dei
@@ -1035,118 +1046,87 @@ e.
 Per il rinnovo del sostegno a edifici o elementi va applicata una deduzione in
 base al patrimonio edilizio ancora utilizzabile (art. 19 cpv. 5 e 46 cpv. 6
 OMSt). Dall’aiuto massimo agli investimenti vanno dedotti almeno il resto
+
+13
+
+913.211
+
+Miglioramenti strutturali nell’agricoltura
+
 del credito d’investimento per questi provvedimenti e il contributo federale
 pro rata temporis secondo l’articolo 37 capoverso 6 lettera b OMSt.
-
 f.
 
 Le stalle per conigli sono sostenute con le stesse aliquote applicate agli edifici di economia rurale per animali che consumano foraggio grezzo.
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
-
-913.211
-
 IV. Aiuti agli investimenti per edifici alpestri
 Elemento, parte dell’edificio, unità
 
-Contributo federale in franchi
+Contributo federale Credito d’investiin franchi
+mento in franchi
 
-Credito
-d’investimento
-in franchi
-
-Azienda
-d’estivazione
-con 50 carichi
-normali al
-massimo
-
-Azienda
-d’estivazione
-con oltre 50
-carichi normali
-
-Importo massimo per UBG (somma
-degli elementi)
-
-2 600
+Importo massimo per UBG (somma degli elementi)
 
 2 600
 
 5 000
 
-Capanna alpestre (parte abitativa);
-bestiame giovane e fino a 59 vacche
-
-20 000
+Capanna alpestre (parte abitativa); bestiame
+giovane e fino a 59 vacche
 
 21 100
 
 55 000
 
-Capanna alpestre (parte abitativa);
-a partire da 60 vacche
-
-30 000
+Capanna alpestre (parte abitativa); a partire da
+60 vacche
 
 31 650
 
 80 000
 
-Locali e impianti per la fabbricazione
-e lo stoccaggio del formaggio, per
-vacca da latte
-
-600
+Locali e impianti per la fabbricazione e lo
+stoccaggio del formaggio, per vacca da latte
 
 640
 
 1 750
 
-Stalla, compreso l’impianto per il
-deposito di concimi aziendali
-per UBG
-
-600
+Stalla, compreso l’impianto per il deposito di
+concimi aziendali per UBG
 
 640
 
 2 000
 
-Porcile, compreso l’impianto per il
-deposito di concimi aziendali per
-posta di suini da ingrasso (PSI)
-
-180
+Porcile, compreso l’impianto per il deposito di
+concimi aziendali per posta di suini da ingrasso (PSI)
 
 190
 
 450
 
-Prima posta di mungitura e stand di
-mungitura mobile anziché nuova
-stalla, per vacca da latte
-
-220
+Prima posta di mungitura e stand di mungitura
+mobile anziché nuova stalla, per vacca da latte
 
 240
 
 800
 
-A partire dalla seconda posta di
-mungitura anziché nuova stalla, per
-vacca da latte
-
-60
+A partire dalla seconda posta di mungitura anziché
+nuova stalla, per vacca da latte
 
 70
 
 200
 
-Disposizioni comuni per contributi e crediti d’investimento:
+Disposizioni comuni per contributi e crediti d’investimento
+
+14
+
 a.
 
-Per sostenere finanziariamente locali ed impianti per la fabbricazione e lo
+Per sostenere finanziariamente locali e impianti per la fabbricazione e lo
 stoccaggio del formaggio deve essere garantito a lungo termine un diritto di
 fornitura per almeno 900 kg di latte per vacca da latte.
 
@@ -1155,17 +1135,17 @@ b.
 Per vacca da latte viene sostenuta finanziariamente al massimo una posta di
 suini da ingrasso.
 
-15
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 913.211
-
-Miglioramenti strutturali nell’agricoltura
 
 V Crediti d’investimento per edifici di economia rurale per suini
 e pollame
 Nuovi edifici compresi il deposito di foraggi e l’impianto per il deposito
 di concimi aziendali
 Specie animale
+
+Unità
 
 Credito d’investimento
 per unità in franchi
@@ -1208,15 +1188,13 @@ UBG
 
 5700
 
-16
-
-Unità
+15
 
 913.211
 
-Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
+Miglioramenti strutturali nell’agricoltura
 
-Allegato 517
+Allegato 518
 (art. 8)
 
 Rimborso in caso di alienazione con utile
@@ -1259,17 +1237,16 @@ l’art. 7 OMSt)
 
 Per le aziende agricole intere si applica il valore di reddito moltiplicato per 2,5.
 
-17
+18
+
+16
 
 Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFAG del 23 ott. 2013, in vigore dal
 1° gen. 2014 (RU 2013 3919).
 
-17
+Aiuti agli investimenti e misure sociali collaterali nell’agricoltura. O dell’UFAG
 
 913.211
-
-Miglioramenti strutturali nell’agricoltura
-
 Allegato 6
 (art. 10)
 
@@ -1313,4 +1290,10 @@ approvvigionamento idrico ed elettrico nella regione di
 montagna: numero di allacciamenti determinante per il
 dimensionamento.
 
+17
+
+913.211
+
 18
+
+Miglioramenti strutturali nell’agricoltura

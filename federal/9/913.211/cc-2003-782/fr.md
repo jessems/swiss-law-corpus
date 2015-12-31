@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordonnance de l'OFAG du 26 novembre 2003 sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture (OIMAS)"
 short: "OIMAS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’accompagnement social dans l’agriculture
 913.211
 
 (OIMAS)
-du 26 novembre 2003 (Etat le 1er janvier 2014)
+du 26 novembre 2003 (Etat le 1er janvier 2016)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 3, al. 2, 3a, al. 2, 10, al. 1, 16a, al. 3, 19, al. 4, 19e, al. 3, 39, al. 1, let. e,
@@ -60,6 +60,7 @@ l’embuissonnement et la surface boisée sont en augmentation.
 
 montagne et des collines, si le nombre d’habitant nécessaire au maintien des structures sociales et d’une communauté villageoise n’est pas assuré à long terme. La
 menace est évaluée d’après la matrice à l’annexe 2.
+
 RO 2003 5381
 1
 RS 913.1
@@ -135,7 +136,8 @@ Introduit par le ch. I de l’O de l’OFAG du 23 oct. 2013, en vigueur depuis l
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6201).
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
 913.211
 
@@ -164,11 +166,9 @@ b.
 la communauté exige au moins un besoin en UMOS conforme à l’art. 3
 OAS;
 
-c.
-
-chaque associé gère une exploitation qui donne droit à des contributions
-conformément au chap. 2 de l’ordonnance du 7 décembre 1998 sur les paiements directs7;
-
+c.7 chaque associé gère une exploitation qui remplit les exigences mentionnées
+aux art. 3, 4 et 12 à 34 de l’ordonnance du 23 octobre 2013 sur les paiements
+directs8;
 d.
 
 un contrat de collaboration est conclu dont la durée minimale est de 20 ans
@@ -180,7 +180,7 @@ e.
 en cas de sortie de la communauté avant l’échéance du délai mentionné à la
 let. d, les terres et les droits de production pris en compte dans le programme
 déterminant de répartition des volumes visé à l’art. 10 OAS sont cédés aux
-associés restants.8
+associés restants.9
 
 2 La cession de terres et de droits de production exigée à l’al. 1, let. e, n’est pas
 
@@ -201,15 +201,14 @@ si les aides à l’investissement sont remboursées proportionnellement.
 3 Si des aides à l’investissement plus élevées ont été allouées en vertu de l’art. 6,
 
 al. 2, et si l’aide par exploitation visée à l’art. 6, al. 1 a été dépassée, les aides à
-l’investissement doivent être remboursées proportionnellement en cas de sortie
-anticipée d’un associé.9
+
 7
 8
 9
 
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 28 oct. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4531).
 RS 910.13
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6201).
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6201).
 
@@ -219,7 +218,10 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur 
 
 Améliorations structurelles dans l’agriculture
 
-Section 3a10 Initiatives collectives de producteurs
+l’investissement doivent être remboursées proportionnellement en cas de sortie
+anticipée d’un associé.10
+
+Section 3a11 Initiatives collectives de producteurs
 Art. 7a
 
 Octroi des contributions
@@ -257,9 +259,9 @@ Art. 7b
 
 Versements
 
-1 Le canton peut déposer auprès de l’OFAG une demande d’acompte et une deman-
+1 Le canton peut déposer auprès de l’OFAG une demande d’acompte et une de-
 
-de de versement final par initiative. Le montant minimum par acompte s’élève à
+mande de versement final par initiative. Le montant minimum par acompte s’élève à
 10 000 francs, mais au maximum à 80 % de la contribution totale approuvée.
 2 Les frais accumulés doivent être prouvés au moment du dépôt des demandes
 
@@ -273,15 +275,18 @@ Section 4: Restitution en cas d’aliénation avec profit
 Art. 8
 Les valeurs d’imputation mentionnées à l’annexe 5 sont déterminantes pour le calcul
 du profit, à moins que des coûts de revient supérieurs soient attestés.
-
 10
+11
 
 4
 
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6201).
 Introduite par le ch. I de l’O de l’OFAG du 23 oct. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 3919).
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
 913.211
 
@@ -359,130 +364,131 @@ Art. 12
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OFAG du 7 décembre 1998 sur l’échelonnement des taux forfaitaires de l’aide à l’investissement11 est abrogée.
+L’ordonnance de l’OFAG du 7 décembre 1998 sur l’échelonnement des taux forfaitaires de l’aide à l’investissement12 est abrogée.
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-11
+12
 
 6
 
 [RO 1998 3114, 2000 238, 2001 3545]
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
 913.211
-Annexe 112
+
+Annexe 113
 (art. 1)
 
-Calcul des unités de main d’œuvre standard pour
-les branches d’exploitation spéciales
+Calcul des unités de main d’œuvre standard
 1. Les facteurs mentionnés à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la
-terminologie agricole13 sont déterminants pour fixer la taille de l’entreprise selon les
-unités de main-d’œuvre standard (UMOS).
-2. En complément du ch. 1, il convient de prendre en compte les suppléments et
-facteurs ci-après:
+terminologie agricole14 sont déterminants pour fixer la taille de l’entreprise selon les
+unités de main-d’œuvre standard.
+2. En complément du ch. 1, les facteurs suivants s’appliquent:
 a.
 
 vaches laitières dans une exploitation d’estivage
 
-0,015 UMOS/
+0,016 UMOS/
 pâquier normal
 
 b.
 
-autres animaux de rente dans une exploitation
-d’estivage
+autres animaux de rente dans une exploitation d’estivage
 
-0,010 UMOS/
+0,011 UMOS/
 pâquier normal
 
 c.
 
 pommes de terre
 
-0,045 UMOS/ha
+0,039 UMOS/ha
 
 d.
 
 petits fruits et baies, plantes médicinales et aromatiques
 
-0,300 UMOS/ha
+0,323 UMOS/ha
 
 e.
 
 viticulture avec vinification
 
-0,300 UMOS/ha
+0,323 UMOS/ha
 
 f.
 
 serres reposant sur des fondations permanentes
 
-0,900 UMOS/ha
+0,969 UMOS/ha
 
 g.
 
 tunnels ou châssis
 
-0,450 UMOS/ha
+0,485 UMOS/ha
 
 h.
 
-production de champignons dans des tunnels
-ou des bâtiments
+production de champignons dans des tunnels ou des
+bâtiments
 
-0,060 UMOS/are
+0,065 UMOS/are
 
 i.
 
 production de champignons de Paris dans des bâtiments
 
-0,250 UMOS/are
+0,269 UMOS/are
 
 j.
 
-production chicorée Witloof dans des bâtiments
+production de chicorée Witloof dans des bâtiments
 
-0,250 UMOS/are
+0,269 UMOS/are
 
 k.
 
-production de pousses de légumes et de salade
-dans des bâtiments
+production de pousses de légumes et de salade dans
+des bâtiments
 
-1,000 UMOS/are
-
-horticulture productrice: serres reposant sur
-des fondations en dur et tunnels pour plantes
-en récipients (pots)
-
-2,400 UMOS/ha
+1,077 UMOS/are
 
 l.
 
+horticulture productrice: serres reposant sur des
+fondations en dur et tunnels pour plantes en récipients
+(pots)
+
+2,585 UMOS/ha
+
 m. cultures d’arbres de Noël
 
-0,045 UMOS/ha
+0,048 UMOS/ha
 
 n.
 
-0,012 UMOS/ha
+0,013 UMOS/ha
 
 forêt faisant partie de l’exploitation
 
-3. Les animaux visés au ch. 2, let. a et b, détenus en propre ou appartenant à des tiers
-et qui sont gardés dans des exploitations d’estivage ne sont imputables que si
-l’exploitation d’estivage faisant partie de l’entreprise agricole est gérée pour le
-compte et aux risques et périls de l’exploitant.
-12
+3. En ce qui concerne les cultures visées au ch. 2, let. f, g et 1, la surface totale des
+installations est imputable.
+4. En ce qui concerne les cultures visées au ch. 2, let. h à k, la surface de référence
+correspond à la surface de la couche (surface du substrat, surface de production) ou
+pour la production au moyen de blocs, de cylindres ou de bacs tridimensionnels, à la
+surface au sol de ces équipements, espaces intermédiaires inclus (sans les couloirs de
 13
+14
 
-Nouvelle teneur selon le II al. 1 de l’O de l’OFAG du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3919).
+Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFAG du 28 oct. 2015, en vigueur depuis
+le 1er janv. 2016 (RO 2015 4531).
 RS 910.91
 
 7
@@ -491,22 +497,30 @@ RS 910.91
 
 Améliorations structurelles dans l’agriculture
 
-4. Le supplément pour la transformation, le stockage et la vente dans des installations existantes de produits issus de la propre production agricole se calcule en
-UMOS selon le travail effectif.
-5. Les facteurs UMOS et les suppléments visés aux ch. 1 et 2 s’appliquent par analogie aux cultures de l’horticulture productrice.
-6. En ce qui concerne les serres et les tunnels, la surface totale des installations est
-imputable (ch. 2, let. f, g et l). Pour la production de champignons, de champignons
-de Paris, de chicorée Witloof et de pousses de légumes dans des bâtiments, la surface de référence correspond à la surface de la couche (surface du substrat, surface
-de production) ou pour la production au moyen de blocs, de cylindres ou de bacs
-tridimensionnels, à la surface au sol de ces équipements, espaces intermédiaires
-inclus (sans les couloirs de circulation). Lorsqu’il s’agit d’installations à plusieurs
-étages (étagères), les surfaces sont additionnées (ch. 2, let. h à k).
+circulation). Lorsqu’il s’agit d’installations à plusieurs étages (étagères), les surfaces
+sont additionnées.
+5. Les animaux visés au ch. 2, let. a et b, détenus en propre ou appartenant à des
+tiers et qui sont gardés dans des exploitations d’estivage ne sont imputables que si
+l’exploitation d’estivage faisant partie de l’entreprise agricole est gérée pour le
+compte et aux risques et périls de l’exploitant.
+6. Un supplément de 0,05 UMOS par 10 000 francs de prestation brute est accordé
+pour la transformation, le stockage et la vente dans des installations autorisées,
+propres à l’exploitation, de produits issus de la propre production agricole. La prestation brute doit figurer dans la comptabilité financière.
+7. Un supplément de 0,05 UMOS par 10 000 francs de prestation brute est accordé
+pour l’exercice, dans des installations autorisées, d’activités proches de l’agriculture
+au sens de l’art. 12b OTerm. La prestation brute doit figurer dans la comptabilité
+financière. Le supplément est plafonné à 0,4 UMOS.
+8. Le supplément visé au ch. 7 n’est accordé que si l’exploitation atteint la taille
+d’au moins 0,8 UMOS du fait de ses activités visées aux ch. 1 à 6.
+9. Pour les cultures de l’horticulture productrice, les facteurs UMOS visés aux ch. 1
+à 4 s’appliquent par analogie.
 
 8
 
-913.211
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+913.211
 
 Annexe 2
 (art. 2)
@@ -692,7 +706,7 @@ Points
 
 Améliorations structurelles dans l’agriculture
 
-Annexe 314
+Annexe 315
 (art. 3)
 
 Frais donnant droit aux contributions pour la remise en état
@@ -744,7 +758,7 @@ non disponibles à proximité du chemin.
 Le degré de difficulté technique est réputé élevé si au moins trois des critères
 ci-après sont remplis:
 
-14
+15
 
 10
 
@@ -775,12 +789,13 @@ disponibles uniquement en dehors de la région, d’où frais de transport
 Nouvelle teneur selon le ch. II de l’O de l’OFAG du 14 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6201).
 
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
+
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
-
-Annexe 415
-(art. 5)
+Annexe 416
+(art. 5 et 6, al. 1)
 
 Echelonnement des taux forfaitaires applicables aux aides
 à l’investissement
@@ -789,7 +804,7 @@ Unités de main-d’œuvre standard (UMOS)
 
 Forfaits en francs
 
-0,75–0,99
+0,60–0,99
 1,00–1,24
 1,25–1,49
 1,50–1,74
@@ -808,7 +823,6 @@ Forfaits en francs
 4,75–4,99
 5,00
 
-90 000
 100 000
 110 000
 120 000
@@ -826,23 +840,24 @@ Forfaits en francs
 240 000
 250 000
 260 000
+270 000
 
 Les UMOS sont calculées conformément à l’art. 3 de l’ordonnance du 7 décembre
-1998 sur la terminologie agricole16 et selon l’annexe 1.
-Une aide initiale inférieure à 1,25 UMOS n’est octroyée que dans les régions visées
-à l’art. 3a, al. 1, OAS.
+1998 sur la terminologie agricole17 et selon l’annexe 1.
+Une aide initiale inférieure à 1,0 UMOS n’est octroyée que dans les régions visées à
+l’art. 3a, al. 1, OAS.
 Lorsqu’une exploitation participant à une communauté d’exploitation ou à une
-communauté partielle d’exploitation reconnues est reprise, l’aide initiale est calculée
+communauté partielle d’exploitation reconnue est reprise, l’aide initiale est calculée
 au prorata de la participation de l’exploitation à la communauté.
-
-15
 
 16
 
+17
+
 Nouvelle teneur selon le ch. II de l’O de l’OFAG du 14 nov. 2007 (RO 2007 6201). Mise
-à jour selon le ch. I al. 2 de l’O de l’OFAG du 25 mai 2011 (RO 2011 2391) et le
-ch. II al. 2 de l’O de l’OFAG du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3919).
+à jour selon le ch. I al. 2 de l’O de l’OFAG du 25 mai 2011 (RO 2011 2391), le
+ch. II al. 2 des O de l’OFAG du 23 oct. 2013 (RO 2013 3919) et du 28 oct. 2015,
+en vigueur depuis le 1er janv. 2016 (RO 2015 4531).
 RS 910.91
 
 11
@@ -877,7 +892,8 @@ le tableau.
 
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
 III Aides à l’investissement accordées pour les bâtiments d’exploitation
 destinés aux animaux consommant des fourrages grossiers
@@ -1059,7 +1075,7 @@ Fosse à purin et fumière
 Remise
 
 3 Dispositions s’appliquant aux contributions et aux crédits
-d’investissements:
+d’investissements
 
 14
 
@@ -1100,7 +1116,8 @@ Les clapiers sont soutenus avec les mêmes taux que ceux qui sont appliqués
 aux bâtiments d’économie destinés aux animaux de rente consommant des
 fourrages grossiers.
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
 913.211
 
@@ -1109,99 +1126,66 @@ Elément, partie de bâtiment, unité
 
 Contribution fédérale en francs
 
-Crédit
-d’investissement
-en francs
+Crédit d’investissement en francs
 
-Exploitation
-d’estivage jusqu’à
-50 pâquiers
-normaux
-
-Exploitations
-d’estivage de plus
-de 50 pâquiers
-normaux
-
-Montant maximum par UGB (somme
-des éléments)
-
-2 600
+Montant maximum par UGB (somme des éléments)
 
 2 600
 
 5 000
 
-Chalet d’alpage (habitation);
-jeune bétail et 59 vaches au max.
-
-20 000
+Chalet d’alpage (habitation); jeune bétail et
+59 vaches au max.
 
 21 100
 
 55 000
 
-Chalet d’alpage (habitation);
-dès 60 vaches
-
-30 000
+Chalet d’alpage (habitation); dès 60 vaches
 
 31 650
 
 80 000
 
-Locaux et installations destinés à la
-fabrication et au stockage de fromage,
-par vache laitière
-
-600
+Locaux et installations destinés à la fabrication et
+au stockage de fromage, par vache laitière
 
 640
 
 1 750
 
-Etable, y compris fosse à purin et
-fumière, par UGB
-
-600
+Etable, y compris fosse à purin et fumière, par UGB
 
 640
 
 2 000
 
-Porcherie, y compris fosse à purin et
-fumière, par place de porc à l’engrais
-(PPE)
-
-180
+Porcherie, y compris fosse à purin et fumière,
+par place de porc à l’engrais (PPE)
 
 190
 
 450
 
-Première place de traite et stalle
-de traite mobile, au lieu d’une étable,
-par vache laitière
-
-220
+Première place de traite et stalle de traite mobile,
+au lieu d’une étable, par vache laitière
 
 240
 
 800
 
-Dès la deuxième place de traite, au
-lieu d’une étable, par vache laitière
-
-60
+Dès la deuxième place de traite, au lieu
+d’une étable, par vache laitière
 
 70
 
 200
 
-Dispositions s’appliquant aux contributions et aux crédits d’investissements:
+Dispositions s’appliquant aux contributions et aux crédits d’investissements
 a.
 
-Un soutien pour les locaux et installations servant à la fabrication et au stockage de fromage peut être accordé à condition que par vache laitière, un
+Un soutien pour les locaux et installations servant à la fabrication et au
+stockage de fromage peut être accordé à condition que, par vache laitière, un
 droit de livraison d’au moins 900 kg soit assuré à long terme.
 
 b.
@@ -1209,22 +1193,10 @@ b.
 Une aide est allouée au maximum pour une place de porc à l’engrais par
 vache laitière.
 
-c.
-
-Pour évaluer si une amélioration structurelle d’une exploitation d’estivage
-doit être considérée comme mesure individuelle ou comme mesure communautaire, les pâquiers normaux des exploitations d’estivage concernées peuvent être additionnés pour autant que la mesure qui doit être soutenue fasse
-partie d’un concept global.
-
-15
-
-913.211
-
-Améliorations structurelles dans l’agriculture
-
 V Crédits d’investissements accordés pour les bâtiments d’exploitation
 destinés aux porcs et à la volaille
-Construction de l’étable, des locaux destinés au stockage des fourrages,
-de la fosse à purin et de la fumière
+Construction de l’étable, des locaux destinés au stockage des fourrages, de la
+fosse à purin et de la fumière
 Espèce
 
 Unité
@@ -1252,6 +1224,21 @@ UGB
 
 3200
 
+15
+
+913.211
+
+Améliorations structurelles dans l’agriculture
+
+Espèce
+
+Unité
+
+Crédit d’investissement Crédit d’investissement,
+par unité en francs
+y compris supplément SST,
+par unité en francs
+
 Poules pondeuses
 
 UGB
@@ -1273,9 +1260,10 @@ UGB
 
 913.211
 
-Aides à l’investissement et mesures d’accompagnement social. O de l’OFAG
+Aides à l’investissement et mesures d’accompagnement social dans l’agriculture.
+O de l’OFAG
 
-Annexe 517
+Annexe 518
 (art. 8)
 
 Remboursement en cas d’aliénation avec profit
@@ -1295,16 +1283,17 @@ bénéficié d’une aide à l’investissement
 deux fois et demie la valeur de
 rendement
 
-Bâtiments agricoles (nouvelles constructions) ayant bénéficié d’une aide
-à l’investissement
+Bâtiments agricoles (nouvelles
+constructions) ayant bénéficié d’une
+aide à l’investissement
 
 Frais de construction déduction faite de
 la contribution de la Confédération et
 du canton
 
 Bâtiments agricoles (transformations)
-ayant en partie bénéficié d’une aide
-à l’investissement
+ayant en partie bénéficié d’une aide à
+l’investissement
 
 deux fois et demie la valeur de rendement avant l’investissement, plus frais
 de construction, moins la contribution
@@ -1320,7 +1309,7 @@ de la fortune épurée selon l’art. 7 OAS)
 Pour une entreprise agricole entière, il faut compter deux fois et demie la valeur de
 rendement.
 
-17
+18
 
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFAG du 23 oct. 2013, en vigueur depuis
 le 1er janv. 2014 (RO 2013 3919).

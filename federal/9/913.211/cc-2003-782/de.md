@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Verordnung des BLW vom 26. November 2003 über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)"
 short: "IBLV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20140101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-782-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über Investitionshilfen und soziale Begleitmassnahmen
 in der Landwirtschaft
 (IBLV)
-vom 26. November 2003 (Stand am 1. Januar 2014)
+vom 26. November 2003 (Stand am 1. Januar 2016)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 3 Absatz 2, 3a Absatz 2, 10 Absatz 1, 16a Absatz 3, 19
@@ -58,6 +58,7 @@ Zunahme der Verbuschung und der Waldfläche.
 
 ist gefährdet, wenn die Einwohnerzahl, die es braucht, um ein soziales Gefüge und
 eine dörfliche Gemeinschaft aufrechtzuerhalten, längerfristig nicht mehr sichergestellt ist. Die Beurteilung der Gefährdung erfolgt nach der Matrix in Anhang 2.
+
 AS 2003 5381
 1
 SR 913.1
@@ -125,7 +126,8 @@ Eingefügt durch Ziff. I der V des BLW vom 23. Okt. 2013, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6201).
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
 913.211
 
@@ -150,11 +152,8 @@ b.
 die Gemeinschaft mindestens über einen Arbeitsbedarf an SAK nach Artikel
 3 SVV verfügt;
 
-c.
-
-jeder Teilhaber und jede Teilhaberin einen Betrieb bewirtschaftet, der nach
-dem 2. Kapitel der Direktzahlungsverordnung vom 7. Dezember 19987 beitragsberechtigt ist;
-
+c.7 jeder Teilhaber und jede Teilhaberin einen Betrieb bewirtschaftet, der die
+Voraussetzungen nach den Artikeln 3 und 4 sowie 12–34 der Direktzahlungsverordnung vom 23. Oktober 20138 erfüllt;
 d.
 
 ein Zusammenarbeitsvertrag abgeschlossen wird, dessen Mindestdauer bei
@@ -167,7 +166,7 @@ e.
 bei einem allfälligen Austritt aus der Gemeinschaft vor Ablauf der Frist nach
 Buchstabe d das im anrechenbaren Raumprogramm nach Artikel 10 SVV
 berücksichtigte Land und die Produktionsrechte den verbleibenden Partnern
-oder Partnerinnen überlassen wird.8
+oder Partnerinnen überlassen wird.9
 
 2 Die Überlassung von Land und Produktionsrechten nach Absatz 1 Buchstabe e
 
@@ -188,12 +187,15 @@ die Investitionshilfen anteilsmässig zurückbezahlt werden.
 3 Wurden gestützt auf Artikel 6 Absatz 2 erhöhte Investitionshilfen ausgerichtet und
 
 wurde die einzelbetriebliche Unterstützung nach Artikel 6 Absatz 1 überschritten, so
-müssen bei einem vorzeitigen Austritt eines Partners oder einer Partnerin die Investitionshilfen anteilsmässig zurückbezahlt werden.9
+müssen bei einem vorzeitigen Austritt eines Partners oder einer Partnerin die Investitionshilfen anteilsmässig zurückbezahlt werden.10
 
 7
 8
 9
+10
 
+Fassung gemäss Ziff. I der V des BLW vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4531).
 SR 910.13
 Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6201).
@@ -206,7 +208,7 @@ Fassung gemäss Ziff. I der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2
 
 Landwirtschaftliche Strukturverbesserungen
 
-3a. Abschnitt:10
+3a. Abschnitt:11
 Gemeinschaftliche Initiativen von Produzenten und Produzentinnen
 Art. 7a
 
@@ -258,14 +260,15 @@ einzureichen. Es muss einen Bericht über die Zielerreichung enthalten.
 Art. 8
 Sofern keine höheren Gestehungskosten ausgewiesen werden, sind die Anrechnungswerte für die Gewinnberechnung nach Anhang 5 massgebend.
 
-10
+11
 
 4
 
 Eingefügt durch Ziff. I der V des BLW vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3919).
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
 913.211
 
@@ -337,14 +340,14 @@ Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BLW vom 7. Dezember 199811 über die Abstufung der pauschalen Ansätze für Investitionshilfen wird aufgehoben.
+Die Verordnung des BLW vom 7. Dezember 199812 über die Abstufung der pauschalen Ansätze für Investitionshilfen wird aufgehoben.
 Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-11
+12
 
 6
 
@@ -352,81 +355,81 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 913.211
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
-Anhang 112
+Anhang 113
 (Art. 1)
 
-Berechnung der Standardarbeitskräfte
-1. Für die Festlegung der Betriebsgrösse nach Standardarbeitskräften (SAK) gelten
-die Faktoren von Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom
-7. Dezember 199813.
-2. Ergänzend zu Ziffer 1 sind folgende Zuschläge und Faktoren zu berücksichtigen:
+Berechnung der Standardarbeitskräfte (SAK)
+1. Für die Berechnung des Umfangs an Standardarbeitskräften je Betrieb gelten die
+Faktoren nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199814.
+2. Ergänzend zu Ziffer 1 gelten folgende Faktoren:
 a.
 
 Milchkühe auf Sömmerungsbetrieb
 
-0,015 SAK/Normalstoss
+0,016 SAK/Normalstoss
 
 b.
 
 andere Nutztiere auf Sömmerungsbetrieb
 
-0,010 SAK/Normalstoss
+0,011 SAK/Normalstoss
 
 c.
 
 Kartoffeln
 
-0,045 SAK/ha
+0,039 SAK/ha
 
 d.
 
 Beeren, Heil- und Gewürzpflanzen
 
-0,300 SAK/ha
+0,323 SAK/ha
 
 e.
 
 Rebbau mit eigener Kelterei
 
-0,300 SAK/ha
+0,323 SAK/ha
 
 f.
 
 Gewächshaus mit festen Fundamenten
 
-0,900 SAK/ha
+0,969 SAK/ha
 
 g.
 
 Hochtunnel oder Treibbeet
 
-0,450 SAK/ha
+0,485 SAK/ha
 
 h.
 
 Pilzproduktion in Hochtunnel oder Gebäuden
 
-0,060 SAK/Are
+0,065 SAK/Are
 
 i.
 
 Champignonproduktion in Gebäuden
 
-0,250 SAK/Are
+0,269 SAK/Are
 
 j.
 
 Brüsselerproduktion in Gebäuden
 
-0,250 SAK/Are
+0,269 SAK/Are
 
 k.
 
 Sprossenproduktion in Gebäuden
 
-1,000 SAK/Are
+1,077 SAK/Are
 
 l.
 
@@ -434,29 +437,31 @@ produzierender Gartenbau: Gewächshaus
 mit festen Fundamenten oder Hochtunnel
 für Pflanzen in Behältern
 
-2,400 SAK/ha
+2,585 SAK/ha
 
 m. Christbaumkulturen
 
-0,045 SAK/ha
+0,048 SAK/ha
 
 n.
 
-0,012 SAK/ha
+0,013 SAK/ha
 
 betriebseigener Wald
 
-3. Auf Sömmerungsbetrieben können eigene und fremde Tiere nach Ziffer 2 Buchstaben a und b nur dann angerechnet werden, wenn der zum Betrieb gehörende
+3. Bei Kulturen nach Ziffer 2 Buchstaben f, g und l ist die gesamte Gebäudefläche
+anrechenbar.
+4. Bei Kulturen nach Ziffer 2 Buchstaben h–k wird als Bezugsfläche die Beetfläche
+(Substratfläche, Anzuchtfläche) beziehungsweise bei dreidimensionalen Substratblöcken, -zylindern oder -behältern deren Standfläche inklusive Zwischenräume
+(ohne Verkehrsflächen) verwendet. In mehrstöckigen Anlagen, wie Regalen, werden
+entsprechend die Etagenflächen summiert.
+5. Auf Sömmerungsbetrieben können eigene und fremde Tiere nach Ziffer 2 Buchstaben a und b nur dann angerechnet werden, wenn der zum Betrieb gehörende
 Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.
-4. Für die Aufbereitung, die Lagerung und den Verkauf selbstproduzierter landwirtschaftlicher Erzeugnisse auf dem Produktionsbetrieb in bereits bestehenden Anlagen
-bemisst sich der Zuschlag in SAK nach dem effektiven Arbeitsaufwand.
-5. Für Kulturen des produzierenden Gartenbaus sind die SAK-Faktoren und
-Zuschläge nach den Ziffern 1 und 2 sinngemäss anwendbar.
-6. Bei Gewächshäusern und Hochtunneln ist die gesamte Gebäudefläche anrechenbar (Ziff. 2 Bst. f, g und l). Bei der Pilz-, Champignon-, Brüsseler- und Sprossen12
 13
+14
 
-Fassung gemäss Ziff. II Abs. 1 der V des BLW vom 23. Okt. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 3919).
+Fassung gemäss Ziff. II Abs. 1 der V des BLW vom 28. Okt. 2015, in Kraft seit
+1. Jan. 2016 (AS 2015 4531).
 SR 910.91
 
 7
@@ -465,16 +470,22 @@ SR 910.91
 
 Landwirtschaftliche Strukturverbesserungen
 
-produktion in Gebäuden wird als Bezugsfläche die Beetfläche (Substratfläche,
-Anzuchtfläche) beziehungsweise bei dreidimensionalen Substratblöcken, -zylindern
-oder -behältern deren Standfläche inklusive Zwischenräume (ohne Verkehrsflächen)
-verwendet. In mehrstöckigen Anlagen (Regale) werden entsprechend die Etagenflächen summiert (Ziff. 2 Bst. h–k).
+6. Für die Aufbereitung, die Lagerung und den Verkauf selbstproduzierter landwirtschaftlicher Erzeugnisse auf dem Produktionsbetrieb in bewilligten Anlagen wird
+ein Zuschlag von 0,05 SAK pro 10 000 Franken Rohleistung gewährt. Die Rohleistung muss in der Finanzbuchhaltung ausgewiesen sein.
+7. Für landwirtschaftsnahe Tätigkeiten nach Artikel 12b der Landwirtschaftlichen
+Begriffsverordnung in bewilligten Anlagen wird ein Zuschlag von 0,05 SAK pro
+10 000 Franken Rohleistung gewährt. Die Rohleistung muss in der Finanzbuchhaltung ausgewiesen sein. Der Zuschlag wird bis maximal 0,4 SAK angerechnet.
+8. Zuschläge nach Ziffer 7 werden nur gewährt, wenn der Betrieb aus Tätigkeiten
+nach den Ziffern 1–6 eine Betriebsgrösse von mindestens 0,8 SAK erreicht.
+9. Für Kulturen des produzierenden Gartenbaus sind die SAK-Faktoren nach den
+Ziffern 1–4 sinngemäss anwendbar.
 
 8
 
 913.211
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
 Anhang 2
 (Art. 2)
@@ -503,49 +514,53 @@ Prozent der
 letzten 10 Jahre
 
 > 70
-1
 
 60–70
-2
 
 < 60
-3
 
 1
+
+2
+
+3
 
 <2
-1
 
 2–5
-2
 
 >5
-3
+
+1
 
 2
+
+3
 
 Anzahl Einwohner
 
 > 1 000
-1
 
 500–1 000 < 500
-2
-3
 
 1
+
+2
 
 Häufigkeit der
 Verbindungen
 pro Tag
 
 >12
-1
 
 6–12
-2
 
 <6
+
+1
+
+2
+
 3
 
 1
@@ -564,39 +579,28 @@ möglich
 eingeschränkt
 3
 
+2
+
 <3
-1
-<5
-1
 
 3–6
-2
-5–10
-2
 
 >6
+
+1
+<5
+
+2
+5–10
+
 3
 > 10
-3
-
-< 15
-1
-
-15–20
-2
-
-> 20
-3
-
-1
 
 1
 
 2
 
 3
-
-2
 
 Rückläufige
 Bevölkerungszahl der
@@ -627,9 +631,37 @@ km
 
 km
 
+3
+
+< 15
+
+15–20
+
+> 20
+
+1
+
+2
+
+3
+
+1
+
+2
+
+3
+
 Gewicht
 
 Punkte
+
+1
+
+2
+
+1
+
+1
 
 2
 
@@ -639,9 +671,9 @@ Punkte
 
 Total Punkte (maximale Punktzahl = 39)
 Minimal notwendige Punktzahl für die Unterstützung eines Betriebes nach
-Artikel 80 Absatz 2 und 89 Absatz 2 LwG14
+Artikel 80 Absatz 2 und 89 Absatz 2 LwG15
 
-14
+15
 
 26
 
@@ -653,7 +685,7 @@ SR 910.1
 
 Landwirtschaftliche Strukturverbesserungen
 
-Anhang 315
+Anhang 316
 (Art. 3)
 
 Beitragsberechtigte Kosten für die
@@ -701,12 +733,11 @@ Geeignetes Material für Trag- und/oder Deckschicht nicht in Wegnähe vorhanden.
 
 Grosse technische Schwierigkeiten liegen vor, wenn mindestens drei der folgenden
 Kriterien erfüllt sind:
+–
 
-15
+16
 
 10
-
-–
 
 Untergrund mit geringer Tragfähigkeit (CBR im Mittel <5 %);
 
@@ -730,11 +761,12 @@ Geeignetes Material für Trag- und/oder Deckschicht nur ausserhalb der Region vo
 Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6201).
 
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
+
 913.211
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
-
-Anhang 416
+Anhang 417
 (Art. 5 und 6 Abs. 1)
 
 Abstufung der pauschalen Ansätze für Investitionshilfen
@@ -743,7 +775,7 @@ Standardarbeitskräfte (SAK)
 
 Pauschalen in Franken
 
-0,75–0,99
+0,60–0,99
 1,00–1,24
 1,25–1,49
 1,50–1,74
@@ -762,7 +794,6 @@ Pauschalen in Franken
 4,75–4,99
 5,00
 
-90 000
 100 000
 110 000
 120 000
@@ -780,21 +811,23 @@ Pauschalen in Franken
 240 000
 250 000
 260 000
+270 000
 
-Die SAK werden nach Artikel 3 der landwirtschaftlichen Begriffsverordnung vom
-7. Dezember 19983 sowie nach Anhang 1 berechnet.
-Eine Starthilfe unter 1,25 SAK wird nur in Gebieten nach Artikel 3a Absatz 1 SVV
+Die SAK werden nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom
+7. Dezember 199818 sowie nach Anhang 1 berechnet.
+Eine Starthilfe unter 1,0 SAK wird nur in Gebieten nach Artikel 3a Absatz 1 SVV
 gewährt.
 Bei einer Übernahme eines Betriebes innerhalb einer anerkannten Betriebs- oder
 Betriebszweiggemeinschaft berechnet sich die Starthilfe im Verhältnis der Beteiligung des Betriebes an der Gemeinschaft.
 
-16
+17
 
-3
+18
 
 Fassung gemäss Ziff. II der V des BLW vom 14. Nov. 2007 (AS 2007 6201). Bereinigt
 gemäss Ziff. I Abs. 2 der V des BLW vom 25. Mai 2011 (AS 2011 2391) und II Abs. 2
-der V des BLW vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3919).
+der V des BLW vom 23. Okt. 2013 (AS 2013 3919) und vom 28. Okt. 2015, in Kraft seit
+1. Jan. 2016 (AS 2015 4531).
 SR 910.91
 
 11
@@ -879,14 +912,14 @@ GVE
 
 3 650
 
-Stall
-
 Sockelbetrag
 
 5 000
 
 7 000
 
+Bau einzelner Elemente
+Stall
 Stall ohne BTS
 
 GVE
@@ -927,13 +960,12 @@ m2
 
 35,00
 
-Bau einzelner Elemente
-
 12
 
 913.211
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
 2. Investitionskredite
 Element
@@ -995,7 +1027,7 @@ Heu- und Siloraum
 Hofdüngeranlage
 Remise
 
-3. Gemeinsame Bestimmungen für Beiträge und Investitionskredite:
+3. Gemeinsame Bestimmungen für Beiträge und Investitionskredite
 a.
 
 Beim Bau einzelner Elemente und bei Umbauten darf die Summe der Teilbeträge nicht höher sein als die Pauschale für den Neubau eines Ökonomiegebäudes.
@@ -1033,30 +1065,20 @@ Landwirtschaftliche Strukturverbesserungen
 IV. Investitionshilfen für Alpgebäude
 Element, Gebäudeteil, Einheit
 
-Bundesbeitrag in Franken
+Bundesbeitrag
+in Franken
 
 Investitionskredit
 in Franken
-
-Sömmerungsbetrieb bis 50
-Normalstösse
-
-Sömmerungsbetrieb mit mehr als
-50 Normalstösse
 
 Höchstbetrag je GVE
 (Summe der Elemente)
 
 2 600
 
-2 600
-
 5 000
 
-Alphütte (Wohnteil);
-Jungvieh und bis 59 Kühe
-
-20 000
+Alphütte (Wohnteil); Jungvieh und bis 59 Kühe
 
 21 100
 
@@ -1064,61 +1086,43 @@ Jungvieh und bis 59 Kühe
 
 Alphütte (Wohnteil); ab 60 Kühe
 
-30 000
-
 31 650
 
 80 000
 
-Räume und Einrichtungen für die
-Käsefabrikation und -lagerung pro
-Milchkuh
-
-600
+Räume und Einrichtungen für die Käsefabrikation
+und -lagerung pro Milchkuh
 
 640
 
 1 750
 
-Stall, inklusive Hofdüngeranlage pro
-GVE
-
-600
+Stall, inklusive Hofdüngeranlage pro GVE
 
 640
 
 2 000
 
-Schweinestall, inklusive Hofdüngeranlage pro Mastschweineplatz (MSP)
-
-180
+Schweinestall, inklusive Hofdüngeranlage
+pro Mastschweineplatz (MSP)
 
 190
 
 450
 
-1. Melkplatz und mobiler Melkstand
-anstelle Stallbau pro Milchkuh
-
-220
+1. Melkplatz und mobiler Melkstand anstelle Stallbau pro Milchkuh
 
 240
 
 800
 
-Ab 2. Melkplatz anstelle Stallbau pro
-Milchkuh
-
-60
+Ab 2. Melkplatz anstelle Stallbau pro Milchkuh
 
 70
 
 200
 
 Gemeinsame Bestimmungen für Beiträge und Investitionskredite
-
-14
-
 a.
 
 Für die Unterstützung von Räumen und Einrichtungen für die Käsefabrikation und -lagerung müssen pro Milchkuh mindestens 900 kg Milchlieferrecht
@@ -1127,15 +1131,6 @@ langfristig gesichert sein.
 b.
 
 Pro Milchkuh wird höchstens ein Mastschweineplatz unterstützt.
-
-c.
-
-Bei der Beurteilung, ob eine Strukturverbesserung für einen Sömmerungsbetrieb als einzelbetriebliche oder gemeinschaftliche Massnahme gilt, können die Normalstösse von mehreren betroffenen Sömmerungsbetrieben
-addiert werden, sofern die zu unterstützende Massnahme in einem Gesamtkonzept enthalten ist.
-
-913.211
-
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
 
 V. Investitionskredite für Ökonomiegebäude
 für Schweine und Geflügel
@@ -1186,13 +1181,14 @@ GVE
 
 5700
 
-15
+14
 
 913.211
 
-Landwirtschaftliche Strukturverbesserungen
+Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft.
+V des BLW
 
-Anhang 517
+Anhang 519
 (Art. 8)
 
 Rückerstattung bei der gewinnbringenden Veräusserung
@@ -1233,16 +1229,17 @@ Artikel 7 SVV)
 
 Für ganze landwirtschaftliche Gewerbe gilt der zweieinhalbfache Ertragswert.
 
-17
-
-16
+19
 
 Fassung gemäss Ziff. II Abs. 1 der V des BLW vom 23. Okt. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 3919).
 
-Investitionshilfen und soziale Begleitmassnahmen. V des BLW
+15
 
 913.211
+
+Landwirtschaftliche Strukturverbesserungen
+
 Anhang 6
 (Art. 10)
 
@@ -1284,14 +1281,8 @@ mittlere Bestossung der beteiligten Betriebe.
 
 Anschluss
 
+16
+
 Wasser- und Elektrizitätsversorgungen im Berggebiet:
 Anzahl Anschlüsse, welche der Dimensionierung
 zu Grunde liegt.
-
-17
-
-913.211
-
-18
-
-Landwirtschaftliche Strukturverbesserungen
