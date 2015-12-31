@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "de"
-version: "2015-07-03"
-source: "https://www.lexfind.ch/tolv/96816/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/96818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -1107,22 +1107,8 @@ Gemeindereglemente
 Im Rahmen der Bundesgesetzgebung und Artikel 61 des vorliegenden
 Gesetzes sind die Gemeinden befugt, die Gesetzgebung über das
 Übertretungsstrafrecht zu erlassen.
-Art. 61
-Strassenprostitution
-1
-Die Strassenprostitution ist an folgenden Orten untersagt:
-a) in Strassen mit überwiegendem Wohncharakter;
-b) an Haltestellen öffentlicher Verkehrsmittel während deren Betriebszeiten;
-c) in öffentlich zugänglichen Pärken und deren unmittelbaren Umgebung;
-d) in der Umgebung von Kultstätten, Schulen und Spitälern.
-2
-Die Gemeinden können in ihrem Polizeireglement unter anderem Ort, Zeit
-und Art der Ausübung der Prostitution regeln und Bestimmungen über die
-Verhinderung lästiger Begleiterscheinungen aufstellen.
-3
-Widerhandlungen gegen diese Bestimmungen werden gemäss der
-Strafdrohung von Artikel 199 des Strafgesetzbuches bestraft. Das
-Polizeigericht ist hierfür zuständig.
+Art. 61 7 Strassenprostitution
+Aufgehoben.
 
 6. Kapitel:
 
@@ -1147,9 +1133,7 @@ Art. 64
 Übergangsregelung
 Die Bestimmungen des vorliegenden Gesetzes, welche die Zuständigkeiten
 der Gerichts- und Verwaltungsbehörden regeln, finden für den Vollzug der
-
-311.1
-- 20 unter altem Recht ergangenen Strafurteile Anwendung.
+unter altem Recht ergangenen Strafurteile Anwendung.
 Art. 65
 Änderung bisherigen Rechts
 1. Das Gesetz über die Gerichtsbehörden vom 27. Juni 2000 wird wie folgt
@@ -1164,7 +1148,9 @@ das
 Einführungsgesetz
 zur
 Schweizerischen Strafprozessordnung (EGStPO) vom 11. Februar 2009;
-SGS/VS 312.0)
+
+311.1
+- 20 SGS/VS 312.0)
 3. Das
 Gesetz
 über
@@ -1213,9 +1199,7 @@ für bedingte Entlassung vom 26. März 1997;
 e) das Reglement zur Beurteilung der Gemeingefährlichkeit von Straftätern
 vom 9. April 1997;
 f) das Reglement über die Schutzaufsicht vom 14. Oktober 1992;
-
-311.1
-- 21 g) die Ausführungsverordnung zur Verordnung 3 zum Schweizerischen
+g) die Ausführungsverordnung zur Verordnung 3 zum Schweizerischen
 Strafgesetzbuch über die gemeinnützige Arbeit vom 18. August 1999
 (VGA);
 2
@@ -1229,7 +1213,9 @@ Gesetzes und erlässt die notwendigen Vollziehungsbestimmungen.
 Bis zum Inkrafttreten der im vorliegenden Gesetz vorgesehenen
 Verordnungen und Reglemente bleiben die vom Staatsrat in Vollziehung des
 Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 16. Mai 1990
-erlassenen Verordnungen und Reglemente, soweit sie den vorgenannten
+
+311.1
+- 21 erlassenen Verordnungen und Reglemente, soweit sie den vorgenannten
 Bestimmungen nicht widersprechen, in Kraft.
 Art. 69
 Volksabstimmung
@@ -1264,6 +1250,21 @@ Verfolgung und Beurteilung von
 Übertretungen des kantonalen und
 kommunalen Rechts und die Verhängung von
 Ordnungsbussen vom 13.09.2012
+4
+Fassung gemäss Dekret vom 13.12.2012
+(gültig längstens bis zum 31.12.2017)
+5
+Änderung vom 13. November 2014
+6
+
+7
+
+Änderung vom 12. März 2015
+
+Änderung (Gesetz über die Prostitution (GPr)
+vom 12. März 2015, Art. 34)
+
+Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 2006, 25;
@@ -1282,21 +1283,6 @@ Abl. Nr. 39/2012
 
 1.01.2013
 
-1.03.2009
-
-311.1
-- 22 4
-
-Fassung gemäss Dekret vom 13.12.2012
-(gültig längstens bis zum 31.12.2017)
-5
-Änderung vom 13. November 2014
-6
-
-Powered by TCPDF (www.tcpdf.org)
-
-Änderung vom 12. März 2015
-
 Abl. Nr. 51/2012
 
 1.01.2013
@@ -1307,4 +1293,12 @@ Abl. Nr. 14/2015;
 Abl. Nr. 27/2015
 
 01.01.2015
+
+Abl. Nr. 14/2015;
+Abl. Nr. 40/2015
+
+01.01.2016
+
+1.03.2009
+
 03.07.2015
