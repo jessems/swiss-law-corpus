@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47712/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47719/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinaziun tar la lescha da scola (ordinaziun da scola)
-dals 25-09-2012 (versiun dals 01-01-2015)
+dals 25-09-2012 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 97 da la lescha
 davart las scolas popularas dal chantun Grischun (lescha da scola) 2)
@@ -755,18 +755,9 @@ svilup dal salari analogamain al dretg chantunal da persunal.
 421.010
 6. Finanziaziun da las scolas
 6.1. PRINCIP
-Art. 62
-Tariffas da la forza finanziala
-1
-Per eruir las contribuziuns chantunalas a corporaziuns da vischnancas vegn la forza
-finanziala da las vischnancas participadas valitada proporziunalmain a lur dumber
-d'abitantas e d'abitants.
-2
-Sco basa dal dumber d'abitantas e d'abitants da las vischnancas serva l'ultima
-statistica federala disponibla dal stadi annual da la populaziun (STATPOP).
-3
-La basa statistica per eruir las taxas da contribuziun decisivas per las corporaziuns
-da vischnancas u per ils circuls vegnan actualisadas mintga 2 onns.
+Art. 62 *
+
+…
 
 6.2. CONTRIBUZIUNS DAL CHANTUN E DA LAS
 INSTITUZIUNS RESPONSABLAS PER LA SCOLA
@@ -778,6 +769,14 @@ responsablas per la scola cun almain in pajament a quint e cun in pajament final
 onn da scola. Decisivs èn las scolaras ed ils scolars che vegnan instruids da
 l'instituziun responsabla per la scola il di da referenza da la dumbraziun da las
 scolaras e dals scolars.
+2
+La pauschala da la gulivaziun da las grevezzas geografic-topograficas e da scola
+sin basa dal factur "quota da scolaras e scolars" vegn pajada en duas ratas tuttina
+grondas. Sch'ina vischnanca n'ha betg in'atgna scola e sch'ella fa part a medem temp
+da passa in consorzi da scola, vegn la contribuziun pajada a quel consorzi che
+survegn la pli gronda pauschala per la scola regulara. Il consorzi da scola che
+survegn questa contribuziun sto metter a quint la contribuziun a la vischnanca
+correspundenta. *
 Art. 64
 Pauschala per la direcziun da la scola
 1
@@ -820,9 +819,9 @@ Art. 66
 2. calculaziun
 1
 Las tariffas da partenza da las pauschalas supplementaras per scolas pitschnas
-importan per il stgalim primar maximalmain 12 000 francs e per il stgalim
-secundar I maximalmain 3000 francs. Decisiv è il dumber total da scolaras e da
-scolars al lieu da scola.
+importan per il stgalim primar maximalmain 4000 francs e per il stgalim secundar I
+maximalmain 1000 francs. Decisiv è il dumber total da scolaras e scolars al lieu da
+scola. *
 2
 Il product or dal dumber da scolaras e da scolars multiplitgà cun la tariffa da
 partenza respectiva tenor l'alinea 1 sa reducescha linearmain cun il dumber da
@@ -855,10 +854,10 @@ custs dal curs;
 b)
 custs da la substituziun.
 2
-Las tariffas da partenza per calcular las contribuziuns als custs da la substituziun
-correspundan a 138 pertschient da la salarisaziun iniziala d'ina persuna d'instrucziun
-da la categoria da persunas d'instrucziun respectiva. Ellas ston vegnir multiplitgadas
-cun la procentuala da la classa da forza finanziala da la vischnanca.
+Las contribuziuns als custs da la substituziun correspundan a 28 pertschient da la
+salarisaziun iniziala d'ina persuna d'instrucziun da la categoria da persunas
+d'instrucziun respectiva. *
+
 16
 
 421.010
@@ -883,11 +882,19 @@ Art. 70
 L'uffizi po colliar il pajament da las contribuziuns cun la cundiziun che la
 furmaziun supplementara vegnia terminada cun success.
 Art. 71
-Contribuziuns als custs da transport
+Pauschalas per transports da scolaras e scolars *
 1
-Il chantun sa participescha als custs da transport per la via da scola. Betg
-imputabels n'èn ils custs da transport per viadis durant il temp da scola tranter
-differents lieus da scola.
+Il chantun conceda contribuziuns pauschalas a las instituziuns responsablas per la
+scola per vias da scola da scolaras e scolars da passa 2 kilometers. *
+2
+Sco via da scola vala la distanza tranter il lieu da domicil da las scolaras e dals
+scolars ed il lieu da scola. L'uffizi fixescha la distanza tranter ils lieus
+correspundents che po vegnir imputada. Decisiv è il register dals lieus da l'uffizi
+federal da statistica. La basa furma l'enquista dal dumber da scolaras e scolars e dal
+lieu da domicil che vegn fatga mintgamai il settember. *
+3
+Per in onn da scola e per mintga scolara u scolar importa la pauschala 65 francs per
+kilometer viadi da scola simpel imputabel. *
 
 7. Instanzas
 Art. 72
@@ -907,6 +914,10 @@ da la furmaziun supplementara e dal management da conflicts.
 L'uffizi relascha directivas davart l'organisaziun, davart las obligaziuns e davart las
 incumbensas e divida il territori chantunal en districts d'inspecturat, resguardond en
 quest connex las regiuns linguisticas.
+
+17
+
+421.010
 Art. 73
 Servetsch psicologic da scola, incumbensas
 1
@@ -918,11 +929,7 @@ svilup e d'educaziun.
 Il servetsch psicologic da scola fa scleriments e cussegliaziuns en cas da problems
 d'emprender, da prestaziun, da cumportament e da svilup sco er en cas da dumondas
 da la carriera da furmaziun d'uffants e da giuvenils.
-17
-
-421.010
 3
-
 Ultra da l'agid en il cas singul cooperescha il servetsch psicologic da scola tar la
 prevenziun da problems da scola, da svilup e d'educaziun.
 4
@@ -972,7 +979,11 @@ ordinaziun davart la procedura d'admissiun al stgalim superiur da la scola
 populara (ordinaziun d'admissiun) dals 17 da zercladur 1996;
 m) ordinaziun davart il subvenziunament da stabiliments da scola e da sport da
 scola (ordinaziun davart la construcziun da scolas) dals 29 da zercladur 2010;
+18
+
+421.010
 n)
+
 ordinaziun davart il perfecziunament e la furmaziun supplementara da las
 persunas d'instrucziun da las scolas popularas e scolinas dals 27 d'october
 1998;
@@ -982,12 +993,7 @@ d'october 1998;
 p)
 ordinaziun davart las prestaziuns d'assicuranza per scolaras e scolars e per
 persunas d'instrucziun dals 20 da matg 1975;
-
-18
-
-421.010
 q)
-
 ordinaziun davart la promoziun linguistica d'uffants da lingua estra en las
 scolinas e las scolas popularas dal chantun Grischun dals 25 da zercladur
 1996;
@@ -1010,23 +1016,63 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 25-09-2012
 16-12-2014
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 
 20
 
 Entrada en vigur
 01-08-2013
 01-01-2015
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
 Art. 34 al. 1
+Art. 62
+Art. 63 al. 2
+Art. 66 al. 1
+Art. 69 al. 2
+Art. 71
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 71 al. 3
 
 Modificaziun
 emprima versiun
 midada
+aboliziun
+integraziun
+midada
+midada
+midada dal titel
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2014-037
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 421.010
 
@@ -1034,20 +1080,60 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 34 al. 1
+Art. 62
+Art. 63 al. 2
+Art. 66 al. 1
+Art. 69 al. 2
+Art. 71
+Art. 71 al. 1
+Art. 71 al. 2
+Art. 71 al. 3
 
 Conclus
 25-09-2012
 16-12-2014
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 
 Entrada en vigur
 01-08-2013
 01-01-2015
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+aboliziun
+integraziun
+midada
+midada
+midada dal titel
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2014-037
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 21
