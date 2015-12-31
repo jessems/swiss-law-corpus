@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/122461/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/122467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,17 +15,18 @@ format: "pdf"
 
 Beschluss des Regierungsrates betreffend die amtliche Schreibweise der
 Gemeindenamen
-vom 07.02.1956 (Stand 01.01.2015)
+vom 07.02.1956 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf den Bundesratsbeschluss vom 5. Februar 1954 über die Orts-,
-Gemeinde- und Stationsnamen 1) und das von der Bundeskanzlei herausgegebene amtliche Gemeindeverzeichnis der Schweiz von 1954,
+Gemeinde- und Stationsnamen1) und das von der Bundeskanzlei herausgegebene amtliche Gemeindeverzeichnis der Schweiz von 1954,
 auf Antrag der Baudirektion,
 beschliesst:
 Art. 1
 1
-Für die Schreibweise der Gemeindenamen im amtlichen Verkehr sowie für alle
-Veröffentlichungen ist das amtliche Gemeindeverzeichnis der Schweiz verbindlich. In Botschaften, Berichten usw., dürfen als Gemeindenamen jene Übersetzungen verwendet werden, die in der Sprache des Textes üblich sind.
+Für die Schreibweise der Gemeindenamen im amtlichen Verkehr sowie für
+alle Veröffentlichungen ist das amtliche Gemeindeverzeichnis der Schweiz verbindlich. In Botschaften, Berichten usw., dürfen als Gemeindenamen jene
+Übersetzungen verwendet werden, die in der Sprache des Textes üblich sind.
 Art. 2
 1
 Die Schreibweise der politischen Gemeinden ist sinngemäss für die Namen
@@ -39,18 +40,17 @@ Art. 4
 1
 Gemeindenamen, die für eine politische Gemeinde nur einmal vorkommen,
 ausserdem aber noch als Ortsbezeichnungen gebraucht werden, haben einen
-für den Postverkehr bestimmten Zusatz erhalten, der keinen Namensbestandteil bildet. Er ist in kleiner Schrift in eckiger Klammer unter dem Gemeindenamen vermerkt, z. B.: Bangerten2)
+für den Postverkehr bestimmten Zusatz erhalten, der keinen Namensbestandteil bildet. Er ist in kleiner Schrift in eckiger Klammer unter dem Gemeindenamen vermerkt, z.B.: Radelfingen [Radelfingen bei Aarberg] *
+
 1)
 
 Aufgehoben durch BRB vom 30. 12. 1970 über Orts-, Gemeinde- und Stationsnamen
-Bangerten bei Dieterswil
 * Änderungstabellen am Schluss des Erlasses
 1956 d 9 | f 10
-2)
-
-2
 
 172.121
+
+2
 
 Art. 5
 1
@@ -63,7 +63,7 @@ c
 d*
 e*
 
-f
+f*
 
 g*
 
@@ -78,25 +78,25 @@ Amtsbezirk Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
 bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau, Obersteckholz, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach [Rohrbach
 bei Huttwil], Rohrbachgraben, Rütschelen, Schwarzhäusern, Thunstetten,
 Ursenbach, Wynau.
-Amtsbezirk Bern: Bern, Bolligen, Bremgarten bei Bern, Ittigen, Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen, Vechigen,
-Wohlen bei Bern, Zollikofen.
+Amtsbezirk Bern: Bern, Bolligen, Bremgarten bei Bern, Ittigen, Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen.
 Amtsbezirk Biel: Biel/Bienne, Evilard f.
-Amtsbezirk Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried, Meinisberg, Oberwil bei Büren, Pieterlen, Rüti bei Büren, Wengi [Wengi bei
-Büren].
+Amtsbezirk Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
+Meinisberg, Oberwil bei Büren, Pieterlen, Rüti bei Büren, Wengi [Wengi
+bei Büren].
 Amtsbezirk Burgdorf: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
-Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil, Niederösch, Oberburg, Oberösch, Rüdtligen-Alchenflüh, Rumendingen, Rüti
-bei Lyssach, Willadingen, Wynigen.
+Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen,
+Wynigen.
 Amtsbezirk Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
 f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte,, Renan (BE)
 f., Romont (BE) f., Saint-Imier f., Sauge., Sonceboz-Sombeval f., Sonvilier
 f., Tramelan f., Villeret f.
-Amtsbezirk Erlach: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen, Ins,
-Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
-Amtsbezirk Fraubrunnen: Bangerten [Bangerten bei Dieterswil], Bätterkinden, Deisswil bei Münchenbuchsee, Diemerswil, Fraubrunnen, Jegenstorf,
-Iffwil, Mattstetten, Moosseedorf, Münchenbuchsee, Urtenen-Schönbühl,
-Utzenstorf , Wiggiswil, Wiler bei Utzenstorf, Zielebach, ZuzwiI (BE).
-Amtsbezirk Frutigen: Adelboden, Aeschi bei Spiez, Frutigen, Kandergrund,
-Kandersteg, Krattigen, Reichenbach im Kandertal.
+Amtsbezirk Erlach: Brüttelen, Erlach, Finsterhennen, Gals, Gampelen,
+Ins, Lüscherz, Müntschemier, Siselen [Siselen (BE)], Treiten, Tschugg, Vinelz.
+Amtsbezirk Fraubrunnen: Bätterkinden, Deisswil bei Münchenbuchsee,
+Diemerswil, Fraubrunnen, Jegenstorf, Iffwil, Mattstetten, Moosseedorf,
+Münchenbuchsee, Urtenen-Schönbühl, Utzenstorf , Wiggiswil, Wiler bei
+Utzenstorf, Zielebach, ZuzwiI (BE).
+Amtsbezirk Frutigen: Adelboden, Aeschi bei Spiez, Frutigen, Kandergrund, Kandersteg, Krattigen, Reichenbach im Kandertal.
 
 3
 l
@@ -123,7 +123,8 @@ Petit-Val,, Rebévelier f., Reconvilier f., Roches (BE) f., Saicourt f., Saules
 q * Amtsbezirk Neuenstadt: La Neuveville f., Nods f., Plateau de Diesse.
 r * Amtsbezirk Nidau: Aegerten, Bellmund, Brügg [Brügg bei Biel], Bühl [Bühl
 bei Aarberg], Epsach, Hagneck, Hermrigen, Jens, Ipsach, Ligerz, Merzligen, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau,
-Studen (BE), Sutz-Lattrigen, Täuffelen, Twann-Tüscherz, Walperswil, Worben.
+Studen (BE), Sutz-Lattrigen, Täuffelen, Twann-Tüscherz, Walperswil,
+Worben.
 s * Amtsbezirk Niedersimmental: Därstetten, Diemtigen, Erlenbach im Simmental, Oberwil im Simmental, Reutigen, Spiez, Wimmis.
 t * Amtsbezirk Oberhasli: Guttannen, Hasliberg, Innertkirchen, Meiringen,
 Schattenhalb.
@@ -134,30 +135,26 @@ Amtsbezirk Saanen: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * Amtsbezirk Schwarzenburg: Guggisberg, Rüschegg, Schwarzenburg.
 
-4
-
 172.121
+
+4
 
 x*
 
 Amtsbezirk Seftigen: Belp, Burgistein, Gelterfingen, Gerzensee, Gurzelen,
 Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Kirchenthurnen, Lohnstorf,
 Mühledorf (BE) [Mühledorf bei Kirchdorf], Mühlethurnen, Niedermuhlern,
-Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen,
-Uttigen, Wald (BE), Wattenwil.
+Noflen [Noflen (BE)], Riggisberg, Rüeggisberg, Rümligen, Seftigen, Toffen, Uttigen, Wald (BE), Wattenwil.
 y
 Amtsbezirk Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 z * Amtsbezirk Thun: Amsoldingen, Blumenstein, Buchholterberg, Eriz, Fahrni
-[Fahrni bei Thun], Forst-Längenbühl , Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen am
-Thunersee, Oberlangenegg, Pohlern, Schwendibach, Sigriswil, Steffisburg,
-Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern,
+[Fahrni bei Thun], Forst-Längenbühl , Heiligenschwendi, Heimberg, Hilterfingen, Homberg [Homberg bei Thun], Horrenbach-Buchen, Oberhofen
+am Thunersee, Oberlangenegg, Pohlern, Schwendibach, Sigriswil, Steffisburg, Stocken-Höfen, Teuffenthal (BE) [Teuffenthal bei Thun], Thierachern,
 Thun, Uebeschi, Uetendorf, Unterlangenegg, Wachseldorn, Zwieselberg.
 aa Amtsbezirk Trachselwald: Affoltern im Emmental, Dürrenroth, Eriswil, Huttwil, Lützelflüh, Rüegsau, Sumiswald, Trachselwald, Walterswil (BE),
 Wyssachen.
 ab * Amtsbezirk Wangen: Attiswil, Berken, Bettenhausen, Farnern, Graben,
-Heimenhausen, Hermiswil, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil
-bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried,
-Wiedlisbach, Wolfisberg.
+Heimenhausen, Herzogenbuchsee, Inkwil, Niederbipp, Niederönz, Oberbipp, Ochlenberg, Rumisberg, Seeberg, Thörigen, Walliswil bei Niederbipp, Walliswil bei Wangen, Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg.
 Art. 6
 1
 Stempel mit nicht übereinstimmenden Gemeindenamen sind bis Ende 1956
@@ -219,6 +216,8 @@ Beschluss
 13.11.2013
 12.11.2014
 12.11.2014
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 07.02.1956
@@ -261,6 +260,8 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -303,9 +304,13 @@ Art. 5 Abs. 1, z
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, g
 Art. 5 Abs. 1, p
+Art. 4 Abs. 1
+Art. 5 Abs. 1, f
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -387,14 +392,39 @@ GS 1993
 13-101
 14-111
 14-111
+15-89
+15-89
+
+172.121
+Beschluss
+28.10.2015
+28.10.2015
 
 6
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Element
+Art. 5 Abs. 1, i
+Art. 5 Abs. 1, ab
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
+15-89
+15-89
+
+7
 
 172.121
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
 Art. 5 Abs. 1, a
 Art. 5 Abs. 1, b
 Art. 5 Abs. 1, b
@@ -403,8 +433,10 @@ Art. 5 Abs. 1, b
 Art. 5 Abs. 1, d
 Art. 5 Abs. 1, d
 Art. 5 Abs. 1, e
+Art. 5 Abs. 1, f
 Art. 5 Abs. 1, g
 Art. 5 Abs. 1, g
+Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
 Art. 5 Abs. 1, i
@@ -433,10 +465,10 @@ Art. 5 Abs. 1, z
 Art. 5 Abs. 1, z
 Art. 5 Abs. 1, ab
 Art. 5 Abs. 1, ab
-Art. 5 Abs. 1, ab
 
 Beschluss
 07.02.1956
+28.10.2015
 07.11.2012
 01.11.2006
 11.11.2009
@@ -445,6 +477,7 @@ Beschluss
 15.12.2004
 22.12.2010
 22.12.2010
+28.10.2015
 06.11.2013
 12.11.2014
 12.12.2001
@@ -452,6 +485,7 @@ Beschluss
 07.11.2012
 06.11.2013
 13.11.2013
+28.10.2015
 19.05.1993
 14.01.2004
 01.11.2006
@@ -475,10 +509,10 @@ Beschluss
 06.11.2013
 24.10.2007
 15.10.2008
-01.12.2010
 
 Inkrafttreten
 07.02.1956
+01.01.2016
 01.01.2013
 01.01.2007
 01.01.2010
@@ -487,6 +521,7 @@ Inkrafttreten
 01.01.2005
 01.01.2011
 01.01.2011
+01.01.2016
 01.01.2014
 01.01.2015
 25.02.2002
@@ -494,6 +529,7 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2016
 01.01.1993
 01.01.2004
 01.01.2007
@@ -517,7 +553,6 @@ Inkrafttreten
 01.01.2014
 01.01.2008
 01.01.2009
-01.01.2011
 
 Änderung
 Erstfassung
@@ -560,9 +595,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
 1956 d 9 | f 10
+15-89
 12-104
 06–126
 09-143
@@ -571,6 +609,7 @@ BAG-Fundstelle
 05-26
 11-7
 11-7
+15-89
 13-98
 14-111
 02-05
@@ -578,6 +617,7 @@ BAG-Fundstelle
 12-104
 13-98
 13-101
+15-89
 GS 1993
 04–7
 06–126
@@ -601,4 +641,25 @@ GS 1993
 13-98
 07-132
 08-116
+
+172.121
+Element
+Art. 5 Abs. 1, ab
+Art. 5 Abs. 1, ab
+
+8
+Beschluss
+01.12.2010
+28.10.2015
+
+Inkrafttreten
+01.01.2011
+01.01.2016
+
+Änderung
+geändert
+geändert
+
+BAG-Fundstelle
 10-106
+15-89
