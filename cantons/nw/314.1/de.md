@@ -3,635 +3,338 @@ jurisdiction: "NW"
 number: "314.1"
 title: "Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66192/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/314.1/versions/801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12842"
-format: "pdf"
+format: "lexwork"
 ---
 
-314.1 Gesetz über die kantonale Mittelschule (Mittelschulgesetz)
-vom 7. Februar 2007 1
+314.1
+
+Gesetz<br>über die kantonale Mittelschule
+
+(Mittelschulgesetz)
+
+vom 07.02.2007 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
+
 gestützt auf Art. 17 und 60 der Kantonsverfassung,
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Kanton führt in Stans unter dem Namen Kollegium St. Fidelis eine kantonale Mittelschule.
 
-Der Kanton führt in Stans unter dem Namen Kollegium St. Fidelis eine kantonale Mittelschule.
-Art. 2
+###### Art. 2 Zweck
 
-Zweck
+<sup>1</sup> Die Mittelschule vermittelt begabten und lernwilligen Jugendlichen eine umfassende Allgemein- und Persönlichkeitsbildung als Vorbereitung auf das Studium an einer Universität, einer Hochschule oder einer Fachhochschule.
 
-1 Die Mittelschule vermittelt begabten und lernwilligen Jugendlichen eine umfassende Allgemein- und
-Persönlichkeitsbildung als Vorbereitung auf das Studium an einer Universität, einer Hochschule oder einer
-Fachhochschule.
-2 Sie erfüllt die Voraussetzungen für die Anerkennung des Maturitätsausweises gemäss dem Reglement der
-Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen
-Maturitätsausweisen (Maturitäts-Anerkennungsreglement, MAR) 2 .
-3 Sie führt Weiterbildungsangebote für Erwachsene und trägt mit eigenen Veranstaltungen oder als Veranstaltungsort
-zum kulturellen Leben Nidwaldens bei.
+<sup>2</sup> Sie erfüllt die Voraussetzungen für die Anerkennung des Maturitätsausweises gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsreglement, MAR)[^1].
 
-Art. 3
+<sup>3</sup> Sie führt Weiterbildungsangebote für Erwachsene und trägt mit eigenen Veranstaltungen oder als Veranstaltungsort zum kulturellen Leben Nidwaldens bei.
 
-Unentgeltlichkeit
+###### Art. 3 Unentgeltlichkeit
 
-1 Der obligatorische Unterricht ist unentgeltlich.
-2 Die Eltern tragen die Kosten für Lehrmittel und Schulmaterial (Anschaffungspreise), die Reisespesen für den
-Schulbesuch, die Kosten von Exkursionen sowie die Kosten für einen obligatorischen Sprachaufenthalt.
-3 Die Eltern von Schülerinnen und Schülern erhalten während der ersten drei Schuljahre Beiträge an die
-Ausbildungskosten, wenn sie für diese nicht aufkommen können. Die Bemessung der Beiträge richtet sich sinngemäss
-nach der Stipendiengesetzgebung 3 .
-4 Für die Maturitätsprüfungen wird eine Gebühr erhoben.
+<sup>1</sup> Der obligatorische Unterricht ist unentgeltlich.
 
-II.
+<sup>2</sup> Die Eltern tragen die Kosten für Lehrmittel und Schulmaterial (Anschaffungspreise), die Reisespesen für den Schulbesuch, die Kosten von Exkursionen sowie die Kosten für einen obligatorischen Sprachaufenthalt.
 
-ORGANISATION
+<sup>3</sup> Die Eltern von Schülerinnen und Schülern erhalten während der ersten drei Schuljahre Beiträge an die Ausbildungskosten, wenn sie für diese nicht aufkommen können. Die Bemessung der Beiträge richtet sich sinngemäss nach der Stipendiengesetzgebung[^2].
 
-Art. 4
+<sup>4</sup> Für die Maturitätsprüfungen wird eine Gebühr erhoben.
 
-Regierungsrat
+# 2 Organisation
 
-1 Dem Regierungsrat obliegt die Überwachung des Vollzugs der Mittelschulgesetzgebung.
-2 Er ist zuständig für:
+###### Art. 4 Regierungsrat
 
-1.
+<sup>1</sup> Dem Regierungsrat obliegt die Überwachung des Vollzugs der Mittelschulgesetzgebung.
 
-die Wahl des Mittelschulrats;
+<sup>2</sup> Er ist zuständig für:
 
-2.
+- 1. die Wahl des Mittelschulrats;
+- 2. die Wahl der Amtsleiterin oder des Amtsleiters;
+- 3. die Erfüllung der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
-die Wahl der Amtsleiterin oder des Amtsleiters;
+###### Art. 5 Direktion
 
-3.
+<sup>1</sup> Die Direktion ist zuständig für:
 
-die Erfüllung der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
+- 1. die Wahl der Maturitätskommission und deren Präsidentin oder Präsidenten;
+- 2. die Wahl der Rektorin oder des Rektors;
+- 3. die Festlegung der Mindestanforderungen für das Qualitätskonzept;
+- 4. die Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
-Art. 5
+###### Art. 6 Mittelschulrat 1. Zusammensetzung
 
-Direktion
+<sup>1</sup> Der Mittelschulrat besteht aus sechs bis acht Mitgliedern sowie der Vorsteherin oder dem Vorsteher der Direktion als Präsidentin oder Präsident. Mindestens die Hälfte der Mitglieder müssen dem Landrat angehören. Die Leiterin oder der Leiter des Amtes sowie die Rektorin oder der Rektor nehmen an den Sitzungen des Mittelschulrats mit beratender Stimme teil.
 
-Die Direktion ist zuständig für:
-1.
+###### Art. 7 2. Aufgaben
 
-die Wahl der Maturitätskommission und deren Präsidentin oder Präsidenten;
+<sup>1</sup> Der Mittelschulrat übt die unmittelbare Aufsicht über die Mittelschule aus; er ist für alle Massnahmen, Verfügungen und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz übertragen sind.
 
-2.
+<sup>2</sup> Er ist zuständig für:
 
-die Wahl der Rektorin oder des Rektors;
+- 1. die Genehmigung der Lehrpläne und der Stundentafel zuhanden der Schweizerischen Maturitätskommission;
+- 2. die Genehmigung des Schwerpunkt- und Ergänzungsfach-Angebots im Rahmen des Maturitäts-Anerkennungsreglements[^3];
+- 3. die Genehmigung des Qualitätsleitbilds;
+- 4. die Genehmigung des Qualitätskonzepts sowie die Aufsicht über dessen Umsetzung;
+- 5. die Genehmigung des Konzepts zur Beurteilung der Lehrpersonen;
+- 6. die Anordnung von externen Qualitätsevaluationen;
+- 7. die Genehmigung des Voranschlages und der Jahresrechnung zuhanden des Regierungsrats;
+- 8. die Genehmigung der jährlichen Berichterstattung über die Mittelschule zuhanden des Regierungsrats;
+- 9. die Mitwirkung bei der Wahl und der Beurteilung der Rektorin oder des Rektors;
+- 10. die Wahl der Fachberaterinnen und Fachberater;
+- 11. die Mitwirkung bei der Wahl der Maturitätskommission;
+- 12. die vorübergehende Wegweisung vom Unterricht aus disziplinarischen Gründen bis höchstens vier Wochen;
+- 13. den fristlosen Ausschluss von der Mittelschule oder den Ausschluss binnen einer bestimmten Frist vom Unterricht aus disziplinarischen Gründen;
+- 14. die Erfüllung der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
-3.
+<sup>3</sup> Die Mitglieder des Mittelschulrats sind berechtigt, den Unterricht jederzeit im Sinne des Qualitätsmanagements zu besuchen.
 
-die Festlegung der Mindestanforderungen für das Qualitätskonzept;
+<sup>4</sup> Das Sekretariat wird vom Amt geführt.
 
-4.
+###### Art. 8 Amt für Berufsbildung und Mittelschule
 
-die Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
+<sup>1</sup> Das Amt für Berufsbildung und Mittelschule (Amt) bereitet die Geschäfte des Mittelschulrats unter Mitwirkung der Schulleitung vor.
 
-Art. 6
+<sup>2</sup> Das Amt ist ausserdem zuständig für:
 
-Mittelschulrat
-1. Zusammensetzung
+- 1. die Beurteilung der Rektorin oder des Rektors;
+- 2. die Wahl der Prorektorinnen oder der Prorektoren;
+- 3. die Genehmigung der obligatorischen Lehrmittel für die 1. und 2. Klasse;
+- 4. die Ausstellung der Maturitätszeugnisse;
+- 5. die Zusammenarbeit mit regionalen und schweizerischen Gremien;
+- 6. die Gewährung von Beiträgen an die Ausbildungskosten von bedürftigen Schülerinnen und Schülern während der ersten drei Schuljahre;
+- 7. die Erfüllung der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
-1 Der Mittelschulrat besteht aus sechs bis acht Mitgliedern sowie der Vorsteherin oder dem Vorsteher der Direktion als
+###### Art. 9 Schulleitung 1. Allgemeines
 
-Präsidentin oder Präsident. Mindestens die Hälfte der Mitglieder müssen dem Landrat angehören. Die Leiterin oder der
-Leiter des Amtes sowie die Rektorin oder der Rektor nehmen an den Sitzungen des Mittelschulrats mit beratender
-Stimme teil.
-Art. 7
+<sup>1</sup> Die Schulleitung ist das operative Führungsorgan und leitet die Schule.
 
-2. Aufgaben
+<sup>2</sup> Die Schulleitung besteht aus der Rektorin oder dem Rektor und den Prorektorinnen oder den Prorektoren.
 
-1 Der Mittelschulrat übt die unmittelbare Aufsicht über die Mittelschule aus; er ist für alle Massnahmen, Verfügungen
-und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz übertragen sind.
-2 Er ist zuständig für:
+###### Art. 10 2. Aufgaben
 
-1.
+<sup>1</sup> Die Aufgaben der Schulleitung werden von der Rektorin oder dem Rektor wahrgenommen; die Prorektorinnen oder Prorektoren erfüllen die ihnen übertragenen Aufgaben.
 
-die Genehmigung der Lehrpläne und der Stundentafel zuhanden der Schweizerischen Maturitätskommission;
+<sup>2</sup> Die Schulleitung ist zuständig für:
 
-2.
+- 1. die Aufnahme von Schülerinnen und Schülern;
+- 2. die Organisation und Überwachung des Unterrichts;
+- 3. die Organisation der Maturitätsprüfung;
+- 4. die Festlegung der Stundenpläne;
+- 5. die Orientierung der Eltern über den Schulbetrieb;
+- 6. die Anstellung der Lehrpersonen sowie des übrigen Schulpersonals;
+- 7. die Übertragung von zusätzlichen Aufgaben an Lehrpersonen;
+- 8. die Beurteilung der Prorektorinnen oder der Prorektoren;
+- 9. die Qualitätssicherung und ‑entwicklung;
+- 10. die Vorbereitung des Konzepts zur Beurteilung der Lehrpersonen zuhanden des Mittelschulrats;
+- 11. die Beurteilung der Lehrpersonen;
+- 12. die Weiterbildung der Lehrpersonen;
+- 13. das Weiterbildungsangebot für Erwachsene;
+- 14. die Verabschiedung der Lehrpläne und der Stundentafel zuhanden des Mittelschulrats;
+- 15. die Verabschiedung des Schwerpunkt- und Ergänzungsfach-Angebots zuhanden des Mittelschulrats;
+- 16. die Vorbereitung des Voranschlages und der Jahresrechnung zuhanden des Mittelschulrats;
+- 17. die jährliche Berichterstattung über die Mittelschule zuhanden des Mittelschulrats;
+- 18. die Leitung der Verwaltung und die Führung des Hauspersonals;
+- 19. das Verpflegungsangebot;
+- 20. die Öffentlichkeitsarbeit sowie die Vertretung der Mittelschule nach aussen;
+- 21. die Disziplinarmassnahmen gemäss Art. 25 Abs. 2;
+- 22. die Einberufung und Leitung der Lehrerkonferenz;
+- 23. die Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
-die Genehmigung des Schwerpunkt- und Ergänzungsfach-Angebots im Rahmen des MaturitätsAnerkennungsreglements 2 ;
+###### Art. 11 Lehrerkonferenz
 
-3.
+<sup>1</sup> Die Lehrerkonferenz setzt sich aus den Mitgliedern der Schulleitung, den Hauptlehrpersonen und den Lehrbeauftragten zusammen. Ein Mitglied der Schulleitung führt den Vorsitz.
 
-die Genehmigung des Qualitätsleitbilds;
+<sup>2</sup> Sie ist zuständig für:
 
-4.
+- 1. die definitive oder provisorische Beförderung sowie die Rückversetzung von Schülerinnen und Schülern;
+- 2. die Wahl der obligatorischen Lehrmittel für die 3. bis 6. Klasse;
+- 3. die Verabschiedung der obligatorischen Lehrmittel für die 1. und 2. Klasse zuhanden des Amtes;
+- 4. die Bestimmung der anzubietenden Wahlpflichtfächer;
+- 5. die Regelung der institutionalisierten Mitwirkung der Schülerinnen und Schüler gemäss Art. 24 Abs. 2;
+- 6. die Mitwirkung in allen Fragen des Ausbildungsangebots und der Qualitätsentwicklung;
+- 7. Anträge an die Schulleitung in Fragen des Unterrichts und der Schulorganisation;
+- 8. die Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
-die Genehmigung des Qualitätskonzepts sowie die Aufsicht über dessen Umsetzung;
+###### Art. 12 Maturitätskommission
 
-5.
+<sup>1</sup> Die Maturitätskommission besteht aus sieben bis elf Mitgliedern. Die Rektorin oder der Rektor nimmt an den Sitzungen mit beratender Stimme teil.
 
-die Genehmigung des Konzepts zur Beurteilung der Lehrpersonen;
+<sup>2</sup> Sie überwacht insbesondere mit ihrer Expertentätigkeit die ordnungsgemässe Durchführung der Maturitätsprüfungen. Sie entscheidet über das Bestehen der Maturitätsprüfung.
 
-6.
+<sup>3</sup> Das Sekretariat wird von der Mittelschule geführt.
 
-die Anordnung von externen Qualitätsevaluationen;
+# 3 Schulbetrieb
 
-7.
+###### Art. 13 Dauer
 
-die Genehmigung des Voranschlages und der Jahresrechnung zuhanden des Regierungsrats;
+<sup>1</sup> Das Unterrichtsangebot an der Mittelschule umfasst sechs Jahre.
 
-8.
+###### Art. 14 Religions- und Ethikunterricht
 
-die Genehmigung der jährlichen Berichterstattung über die Mittelschule zuhanden des Regierungsrats;
+<sup>1</sup> Der Religions- und Ethikunterricht ist in die Stundentafel integriert.
 
-9.
+<sup>2</sup> Die Religionslehrpersonen werden in Absprache mit den öffentlichrechtlich anerkannten Kirchen angestellt.
 
-die Mitwirkung bei der Wahl und der Beurteilung der Rektorin oder des Rektors;
+###### Art. 15 Studien- und Berufsberatung
 
-10.
+<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf Information, Dokumentation und Beratung in schulischen Fragen sowie im Bereich der Studien- und Berufswahl.
 
-die Wahl der Fachberaterinnen und Fachberater;
+###### Art. 16 Schulärztlicher und schulzahnärztlicher Dienst
 
-11.
+<sup>1</sup> Zur Überwachung der Gesundheit der Schülerinnen und Schüler können obligatorische ärztliche und zahnärztliche Untersuchungen durchgeführt werden.
 
-die Mitwirkung bei der Wahl der Maturitätskommission;
+###### Art. 17 Qualitätssicherung und ‑entwicklung
 
-12.
+<sup>1</sup> Die Qualität der Mittelschule ist zu sichern, zu entwickeln und regelmässig zu überprüfen.
 
-die vorübergehende Wegweisung vom Unterricht aus disziplinarischen Gründen bis höchstens vier Wochen;
+<sup>2</sup> Für die Qualitätssicherung und ‑entwicklung ist die Schulleitung verantwortlich. Sie legt dem Mittelschulrat das Qualitätsleitbild und das schulinterne Qualitätskonzept zur Genehmigung vor und erstattet ihm Bericht über durchgeführte Massnahmen der Qualitätssicherung sowie über deren Ergebnisse.
 
-13.
+<sup>3</sup> Dem Mittelschulrat obliegt die Aufsicht über die Umsetzung des Qualitätskonzepts. Er kann externe Überprüfungen anordnen und dafür ausserkantonale Institutionen beiziehen. Bei bedeutenden Qualitätsmängeln hält er die Schulleitung zu entsprechenden Massnahmen an.
 
-den fristlosen Ausschluss von der Mittelschule oder den Ausschluss binnen einer bestimmten Frist vom Unterricht
-aus disziplinarischen Gründen;
+<sup>4</sup> Die Direktion legt Mindestanforderungen für das Qualitätskonzept fest.
 
-14.
+###### Art. 18 Fachberatung
 
-die Erfüllung der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
+<sup>1</sup> Der Unterricht an der Mittelschule wird durch Fachberaterinnen und Fachberater begleitet.
 
-3 Die Mitglieder des Mittelschulrats sind berechtigt, den Unterricht jederzeit im Sinne des Qualitätsmanagements zu
-besuchen.
-4 Das Sekretariat wird vom Amt geführt.
+<sup>2</sup> Die Fachberaterinnen und Fachberater unterstützen die Lehrpersonen bei fach- und berufswissenschaftlichen Fragen.
 
-Art. 8
+###### Art. 19 Verpflegungsangebot
 
-Amt für Berufsbildung und Mittelschule
+<sup>1</sup> Die Mittelschule sorgt für ein Verpflegungsangebot.
 
-1 Das Amt für Berufsbildung und Mittelschule (Amt) bereitet die Geschäfte des Mittelschulrats unter Mitwirkung der
-Schulleitung vor.
-2 Das Amt ist ausserdem zuständig für:
+###### Art. 20 Zusammenarbeit mit den Eltern
 
-1.
+<sup>1</sup> Die Schulleitung und die Lehrpersonen pflegen die Zusammenarbeit mit den Eltern und informieren sie über den Unterricht und den Ausbildungsstand der Schülerinnen und Schüler.
 
-die Beurteilung der Rektorin oder des Rektors;
+# 4 Schülerinnen und Schüler
 
-2.
+###### Art. 21 Aufnahme
 
-die Wahl der Prorektorinnen oder der Prorektoren;
+<sup>1</sup> Voraussetzung für den Eintritt in die Mittelschule ist die Absolvierung der Primarschule, der Nachweis der erforderlichen Fähigkeiten und die notwendige Lernbereitschaft, um dem Unterricht an der Mittelschule folgen zu können; ein Übertritt von der Orientierungsschule an die Mittelschule ist möglich.
 
-3.
+<sup>2</sup> Der Regierungsrat regelt das Aufnahme- beziehungsweise Übertrittsverfahren in einer Vollzugsverordnung.
 
-die Genehmigung der obligatorischen Lehrmittel für die 1. und 2. Klasse;
+###### Art. 22 Schulbesuch
 
-4.
+<sup>1</sup> Die Schülerinnen und Schüler sind verpflichtet, die Schule zu besuchen und die Schulordnung einzuhalten.
 
-die Ausstellung der Maturitätszeugnisse;
+<sup>2</sup> Der Regierungsrat regelt in der Vollzugsverordnung das Absenzenwesen, die Dispensation und die Abmeldung aus religiösen Gründen.
 
-5.
+###### Art. 23 Zeugnis
 
-die Zusammenarbeit mit regionalen und schweizerischen Gremien;
+<sup>1</sup> Die Schülerinnen und Schüler erhalten am Ende jedes Semesters ein Zeugnis über Schulbesuch, Leistungen und Verhalten.
 
-6.
+###### Art. 24 Mitwirkung
 
-die Gewährung von Beiträgen an die Ausbildungskosten von bedürftigen Schülerinnen und Schülern während der
-ersten drei Schuljahre;
+<sup>1</sup> Jede Schülerin und jeder Schüler hat das Recht, der Schulleitung Anfragen, Anregungen oder Beanstandungen in Schulangelegenheiten einzureichen.
 
-7.
+<sup>2</sup> Die Lehrerkonferenz regelt die institutionalisierte Mitwirkung der Schülerinnen und Schüler.
 
-die Erfüllung der weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
+###### Art. 25 Disziplin
 
-Art. 9
+<sup>1</sup> Die Lehrperson sorgt für Disziplin in der Schule. Verstösse erledigt sie selbstständig durch die Anordnung erzieherisch sinnvoller Massnahmen. Körperstrafen sind untersagt.
 
-Schulleitung
-1. Allgemeines
+<sup>2</sup> Können disziplinarische Schwierigkeiten nicht in der Klasse gelöst werden, kann die Schulleitung folgende Massnahmen ergreifen:
 
-1 Die Schulleitung ist das operative Führungsorgan und leitet die Schule.
-2 Die Schulleitung besteht aus der Rektorin oder dem Rektor und den Prorektorinnen oder den Prorektoren.
+- 1. Aussprache;
+- 2. schriftlicher Verweis;
+- 3. Versetzung in eine andere Klasse.
 
-Art. 10
+<sup>3</sup> Der Mittelschulrat kann auf Antrag der Schulleitung folgende Massnahmen ergreifen:
 
-2. Aufgaben
+- 1. vorübergehende Wegweisung vom Unterricht bis höchstens vier Wochen;
+- 2. fristloser Ausschluss von der Mittelschule oder Ausschluss binnen bestimmter Frist.
 
-1 Die Aufgaben der Schulleitung werden von der Rektorin oder dem Rektor wahrgenommen; die Prorektorinnen oder
-Prorektoren erfüllen die ihnen übertragenen Aufgaben.
-2 Die Schulleitung ist zuständig für:
+<sup>4</sup> … \*
 
-1.
+<sup>5</sup> Der Ausschluss kann nur verfügt werden, wenn dieser vorher in einem schriftlichen Verweis für den Fall angedroht wurde, dass die Schülerin oder der Schüler binnen einer bestimmten Frist die Vorschriften wieder schwer verletzt.
 
-die Aufnahme von Schülerinnen und Schülern;
+###### Art. 26 Ausschluss
 
-2.
+<sup>1</sup> Als disziplinarische Ausschlussgründe gelten:
 
-die Organisation und Überwachung des Unterrichts;
+- 1. schwere Tätlichkeit im Bereich der Mittelschule;
+- 2. andere schwerwiegende Disziplinarverstösse;
+- 3. Verurteilung wegen eines schweren Vergehens oder Verbrechens.
 
-3.
+# 5 Rechtsschutz und Strafbestimmungen
 
-die Organisation der Maturitätsprüfung;
+###### Art. 27 \* Einsprache
 
-4.
+<sup>1</sup> Gegen erstinstanzliche Entscheide kann binnen 20 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
 
-die Festlegung der Stundenpläne;
+###### Art. 28 \* …
 
-5.
+###### Art. 29 Strafbestimmung
 
-die Orientierung der Eltern über den Schulbetrieb;
+<sup>1</sup> Wer innerhalb der obligatorischen Schulzeit vorsätzlich gegen Art. 22 dieses Gesetzes oder dessen Ausführungsbestimmungen verstösst, wird mit Busse bis zu Fr. 5'000.– bestraft.
 
-6.
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz[^4] und der Schweizerischen Strafprozessordnung (StPO)[^5]. \*
 
-die Anstellung der Lehrpersonen sowie des übrigen Schulpersonals;
+# 6 Übergangs- und Schlussbestimmungen
 
-7.
+###### Art. 30 Vollzug
 
-die Übertragung von zusätzlichen Aufgaben an Lehrpersonen;
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-8.
+<sup>2</sup> Er erlässt in Vollzugsverordnungen insbesondere:
 
-die Beurteilung der Prorektorinnen oder der Prorektoren;
+- 1. Bestimmungen über das Aufnahme- beziehungsweise Übertrittsverfahren;
+- 2. Bestimmungen über die Maturitätsprüfungen an der kantonalen Mittelschule.
 
-9.
+###### Art. 31 Umbenennung
 
-die Qualitätssicherung und -entwicklung;
+<sup>1</sup> Die Staatskanzlei wird ermächtigt, bei der Nachführung der Nidwaldner Gesetzessammlung in den jeweiligen Gesetzen, Verordnungen und Reglementen den Begriff «Amt für Berufsbildung» durch «Amt für Berufsbildung und Mittelschule» zu ersetzen.
 
-10.
+###### Art. 32 Aufhebung bisherigen Rechts
 
-die Vorbereitung des Konzepts zur Beurteilung der Lehrpersonen zuhanden des Mittelschulrats;
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 26. April 1987 über die kantonale Mittelschule (Mittelschulgesetz)[^6], die Vollziehungsverordnung zum Gesetz über die kantonale Mittelschule vom 28. Oktober 1987 (Mittelschulverordnung)[^7] und der Landratsbeschluss vom 6. Juli 1988 über die Führung einer Mensa an der kantonalen Mittelschule[^8].
 
-11.
+<sup>2</sup> Alle gestützt auf das bisherige Mittelschulgesetz[^9] und die bisherige Mittelschulverordnung[^10] von der Mittelschulkommission, der Lehrerkonferenz, der Rektoratskommission sowie der Schulleitung erlassenen Reglemente, Beschlüsse, Regelungen und weiteren Ausführungsbestimmungen bleiben bis zum Erlass neuer Bestimmungen in Kraft.
 
-die Beurteilung der Lehrpersonen;
+###### Art. 33 Inkrafttreten
 
-12.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-die Weiterbildung der Lehrpersonen;
-
-13.
-
-das Weiterbildungsangebot für Erwachsene;
-
-14.
-
-die Verabschiedung der Lehrpläne und der Stundentafel zuhanden des Mittelschulrats;
-
-15.
-
-die Verabschiedung des Schwerpunkt- und Ergänzungsfach-Angebots zuhanden des Mittelschulrats;
-
-16.
-
-die Vorbereitung des Voranschlages und der Jahresrechnung zuhanden des Mittelschulrats;
-
-17.
-
-die jährliche Berichterstattung über die Mittelschule zuhanden des Mittelschulrats;
-
-18.
-
-die Leitung der Verwaltung und die Führung des Hauspersonals;
-
-19.
-
-das Verpflegungsangebot;
-
-20.
-
-die Öffentlichkeitsarbeit sowie die Vertretung der Mittelschule nach aussen;
-
-21.
-
-die Disziplinarmassnahmen gemäss Art. 25 Abs. 2 ;
-
-22.
-
-die Einberufung und Leitung der Lehrerkonferenz;
-
-23.
-
-die Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
-
-Art. 11
-
-Lehrerkonferenz
-
-1 Die Lehrerkonferenz setzt sich aus den Mitgliedern der Schulleitung, den Hauptlehrpersonen und den
-Lehrbeauftragten zusammen. Ein Mitglied der Schulleitung führt den Vorsitz.
-2 Sie ist zuständig für:
-
-1.
-
-die definitive oder provisorische Beförderung sowie die Rückversetzung von Schülerinnen und Schülern;
-
-2.
-
-die Wahl der obligatorischen Lehrmittel für die 3. bis 6. Klasse;
-
-3.
-
-die Verabschiedung der obligatorischen Lehrmittel für die 1. und 2. Klasse zuhanden des Amtes;
-
-4.
-
-die Bestimmung der anzubietenden Wahlpflichtfächer;
-
-5.
-
-die Regelung der institutionalisierten Mitwirkung der Schülerinnen und Schüler gemäss Art. 24 Abs. 2 ;
-
-6.
-
-die Mitwirkung in allen Fragen des Ausbildungsangebots und der Qualitätsentwicklung;
-
-7.
-
-Anträge an die Schulleitung in Fragen des Unterrichts und der Schulorganisation;
-
-8.
-
-die Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
-
-Art. 12
-
-Maturitätskommission
-
-1 Die Maturitätskommission besteht aus sieben bis elf Mitgliedern. Die Rektorin oder der Rektor nimmt an den
-Sitzungen mit beratender Stimme teil.
-2 Sie überwacht insbesondere mit ihrer Expertentätigkeit die ordnungsgemässe Durchführung der Maturitätsprüfungen.
-Sie entscheidet über das Bestehen der Maturitätsprüfung.
-3 Das Sekretariat wird von der Mittelschule geführt.
-
-III.
-
-SCHULBETRIEB
-
-Art. 13
-
-Dauer
-
-1 Das Unterrichtsangebot an der Mittelschule umfasst sechs Jahre.
-
-Art. 14
-
-Religions- und Ethikunterricht
-
-1 Der Religions- und Ethikunterricht ist in die Stundentafel integriert.
-2 Die Religionslehrpersonen werden in Absprache mit den öffentlichrechtlich anerkannten Kirchen angestellt.
-
-Art. 15
-
-Studien- und Berufsberatung
-
-Die Schülerinnen und Schüler haben Anspruch auf Information, Dokumentation und Beratung in schulischen Fragen
-sowie im Bereich der Studien- und Berufswahl.
-Art. 16
-
-Schulärztlicher und schulzahnärztlicher Dienst
-
-Zur Überwachung der Gesundheit der Schülerinnen und Schüler können obligatorische ärztliche und zahnärztliche
-Untersuchungen durchgeführt werden.
-Art. 17
-
-Qualitätssicherung und -entwicklung
-
-1 Die Qualität der Mittelschule ist zu sichern, zu entwickeln und regelmässig zu überprüfen.
-2 Für die Qualitätssicherung und -entwicklung ist die Schulleitung verantwortlich. Sie legt dem Mittelschulrat das
-Qualitätsleitbild und das schulinterne Qualitätskonzept zur Genehmigung vor und erstattet ihm Bericht über
-durchgeführte Massnahmen der Qualitätssicherung sowie über deren Ergebnisse.
-3 Dem Mittelschulrat obliegt die Aufsicht über die Umsetzung des Qualitätskonzepts. Er kann externe Überprüfungen
-anordnen und dafür ausserkantonale Institutionen beiziehen. Bei bedeutenden Qualitätsmängeln hält er die Schulleitung
-zu entsprechenden Massnahmen an.
-4 Die Direktion legt Mindestanforderungen für das Qualitätskonzept fest.
-
-Art. 18
-
-Fachberatung
-
-1 Der Unterricht an der Mittelschule wird durch Fachberaterinnen und Fachberater begleitet.
-2 Die Fachberaterinnen und Fachberater unterstützen die Lehrpersonen bei fach- und berufswissenschaftlichen
-Fragen.
-
-Art. 19
-
-Verpflegungsangebot
-
-Die Mittelschule sorgt für ein Verpflegungsangebot.
-Art. 20
-
-Zusammenarbeit mit den Eltern
-
-Die Schulleitung und die Lehrpersonen pflegen die Zusammenarbeit mit den Eltern und informieren sie über den
-Unterricht und den Ausbildungsstand der Schülerinnen und Schüler.
-IV.
-
-SCHÜLERINNEN UND SCHÜLER
-
-Art. 21
-
-Aufnahme
-
-Art. 21
-
-Aufnahme
-
-1 Voraussetzung für den Eintritt in die Mittelschule ist die Absolvierung der Primarschule, der Nachweis der
-erforderlichen Fähigkeiten und die notwendige Lernbereitschaft, um dem Unterricht an der Mittelschule folgen zu
-können; ein Übertritt von der Orientierungsschule an die Mittelschule ist möglich.
-2 Der Regierungsrat regelt das Aufnahme- beziehungsweise Übertrittsverfahren in einer Vollzugsverordnung.
-
-Art. 22
-
-Schulbesuch
-
-1 Die Schülerinnen und Schüler sind verpflichtet, die Schule zu besuchen und die Schulordnung einzuhalten.
-2 Der Regierungsrat regelt in der Vollzugsverordnung das Absenzenwesen, die Dispensation und die Abmeldung aus
-religiösen Gründen.
-
-Art. 23
-
-Zeugnis
-
-Die Schülerinnen und Schüler erhalten am Ende jedes Semesters ein Zeugnis über Schulbesuch, Leistungen und
-Verhalten.
-Art. 24
-
-Mitwirkung
-
-1 Jede Schülerin und jeder Schüler hat das Recht, der Schulleitung Anfragen, Anregungen oder Beanstandungen in
-Schulangelegenheiten einzureichen.
-2 Die Lehrerkonferenz regelt die institutionalisierte Mitwirkung der Schülerinnen und Schüler.
-
-Art. 25
-
-Disziplin
-
-1 Die Lehrperson sorgt für Disziplin in der Schule. Verstösse erledigt sie selbstständig durch die Anordnung
-erzieherisch sinnvoller Massnahmen. Körperstrafen sind untersagt.
-2 Können disziplinarische Schwierigkeiten nicht in der Klasse gelöst werden, kann die Schulleitung folgende
-Massnahmen ergreifen:
-
-1.
-
-Aussprache;
-
-2.
-
-schriftlicher Verweis;
-
-3.
-
-Versetzung in eine andere Klasse.
-3 Der Mittelschulrat kann auf Antrag der Schulleitung folgende Massnahmen ergreifen:
-
-1.
-
-vorübergehende Wegweisung vom Unterricht bis höchstens vier Wochen;
-
-2.
-
-fristloser Ausschluss von der Mittelschule oder Ausschluss binnen bestimmter Frist.
-
-4 Disziplinarmassnahmen gemäss Abs. 2 können beim Mittelschulrat angefochten werden. Dieser entscheidet
-endgültig.
-5 Der Ausschluss kann nur verfügt werden, wenn dieser vorher in einem schriftlichen Verweis für den Fall angedroht
-wurde, dass die Schülerin oder der Schüler binnen einer bestimmten Frist die Vorschriften wieder schwer verletzt.
-
-Art. 26
-
-Ausschluss
-
-Als disziplinarische Ausschlussgründe gelten:
-1.
-
-schwere Tätlichkeit im Bereich der Mittelschule;
-
-2.
-
-andere schwerwiegende Disziplinarverstösse;
-
-3.
-
-Verurteilung wegen eines schweren Vergehens oder Verbrechens.
-
-V.
-
-RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
-
-Art. 27
-
-Rechtsmittel
-1. Verwaltungsbeschwerde
-
-1 Entscheide über die Aufnahme, Zeugnisse, die Beförderung sowie die Rückversetzung können binnen 20 Tagen
-nach erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden. Entscheide der Direktion über
-Zeugnisse sind endgültig.
-
-2 Alle übrigen Verfügungen und Entscheide gemäss Art. 6 – 12 können binnen 20 Tagen nach erfolgter Zustellung mit
-Beschwerde beim Regierungsrat angefochten werden. Entscheide des Regierungsrates über Disziplinarmassnahmen
-gemäss Art. 25 Abs. 3 Ziff. 1 sind endgültig.
-
-Art. 28
-
-2. Verwaltungsgerichtsbeschwerde
-
-Verfügungen und Entscheide der Direktion sowie des Regierungsrates können binnen 20 Tagen nach erfolgter
-Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-Art. 29
-
-Strafbestimmung
-
-1 Wer innerhalb der obligatorischen Schulzeit vorsätzlich gegen Art. 22 dieses Gesetzes oder dessen
-Ausführungsbestimmungen verstösst, wird mit Busse bis zu Fr. 5'000.– bestraft.
-2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 4 und der Schweizerischen Strafprozessordnung
-
-(StPO) 9 . 10
-VI.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 30
-
-Vollzug
-
-1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-2 Er erlässt in Vollzugsverordnungen insbesondere:
-
-1.
-
-Bestimmungen über das Aufnahme- beziehungsweise Übertrittsverfahren;
-
-2.
-
-Bestimmungen über die Maturitätsprüfungen an der kantonalen Mittelschule.
-
-Art. 31
-
-Umbenennung
-
-Die Staatskanzlei wird ermächtigt, bei der Nachführung der Nidwaldner Gesetzessammlung in den jeweiligen Gesetzen,
-Verordnungen und Reglementen den Begriff "Amt für Berufsbildung" durch "Amt für Berufsbildung und Mittelschule" zu
-ersetzen.
-Art. 32
-
-Aufhebung bisherigen Rechts
-
-1 Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom
-26. April 1987 über die kantonale Mittelschule (Mittelschulgesetz) 6 , die Vollziehungsverordnung zum Gesetz über die
-kantonale Mittelschule vom 28. Oktober 1987 (Mittelschulverordnung) 7 und der Landratsbeschluss vom 6. Juli 1988
-über die Führung einer Mensa an der kantonalen Mittelschule 8 .
-2 Alle gestützt auf das bisherige Mittelschulgesetz 6 und die bisherige Mittelschulverordnung 7 von der
-
-Mittelschulkommission, der Lehrerkonferenz, der Rektoratskommission sowie der Schulleitung erlassenen Reglemente,
-Beschlüsse, Regelungen und weiteren Ausführungsbestimmungen bleiben bis zum Erlass neuer Bestimmungen in Kraft.
-Art. 33
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt auf den 1. August 2007 in Kraft.
-
-Endnoten
-1
+<sup>2</sup> Es tritt auf den 1. August 2007 in Kraft.
 
 A 2007, 263, 595
 
-2
+# Änderungstabelle - Nach Beschluss
 
-www.edk.ch/dyn/11670.php
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.02.2007 | 01.08.2007 | Erlass | Erstfassung | A 2007, 263, 595 |
+| 09.06.2010 | 01.01.2011 | Art. 29 Abs. 2 | geändert | A 2010, 1031, 1575 |
+| 27.05.2015 | 01.01.2016 | Art. 25 Abs. 4 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 27 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 28 | aufgehoben | A 2015, 881, 1338 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-NG 311.4; 311.41
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.02.2007 | 01.08.2007 | Erstfassung | A 2007, 263, 595 |
+| Art. 25 Abs. 4 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 27 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 28 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 29 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 
-4
-
-NG 261.1
-
-5
-
-NG 263.1
-
-6
-
-A 1987, 647
-
-7
-
-A 1987, 1367
-
-8
-
-A 1988, 1365; NG 314.113
-
-9
-
-SR 312.0
-
-10
-
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+[^1]: https://edudoc.ch/record/38066/files/Verw_Vereinbar_d.pdf
+[^2]: NG 311.4; 311.41
+[^3]: https://edudoc.ch/record/38066/files/Verw_Vereinbar_d.pdf
+[^4]: NG 261.1
+[^5]: SR 312.0
+[^6]: A 1987, 647
+[^7]: A 1987, 1367
+[^8]: A 1988, 1365; NG 314.113
+[^9]: A 1987, 647
+[^10]: A 1987, 1367
