@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20151201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-366-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les préparations dangereuses
 813.11
 
 (Ordonnance sur les produits chimiques, OChim)
-du 5 juin 2015 (Etat le 1er décembre 2015)
+du 5 juin 2015 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1, vu les
@@ -3161,12 +3161,12 @@ La présente ordonnance entre en vigueur le 1er juillet 2015.
 
 O sur les produits chimiques
 
-Annexe 1
+Annexe 168
 (art. 2, al. 4, 5 et 6)
 
 Equivalences d’expressions et droit applicable
 1
-Afin d’interpréter correctement les expressions figurant dans le règlement UEREACH68, le règlement UE-CLP69 et la directive 75/324/CEE70 auxquels renvoie la
+Afin d’interpréter correctement les expressions figurant dans le règlement UEREACH69, le règlement UE-CLP70 et la directive 75/324/CEE71 auxquels renvoie la
 présente ordonnance, on tiendra compte des équivalences suivantes:
 UE
 
@@ -3240,7 +3240,10 @@ Tox Info Suisse (Art. 79)
 68
 69
 70
+71
 
+Mise à jour selon le ch. 3 de l’annexe 6 à l’O du 4 déc. 2015 sur les déchets, en vigueur
+depuis le 1er janv. 2016 (RO 2015 5699).
 Voir note relative à l’art. 2, al. 4.
 Voir note relative à l’art. 2, al. 4.
 Voir note relative à l’art. 2, al. 4.
@@ -3337,10 +3340,10 @@ Droit suisse
 loi fédérale du 16 décembre 2005 sur la
 directive 86/609/CEE du Conseil du
 24 novembre 1986 concernant le
-protection des animaux71
+protection des animaux72
 rapprochement des dispositions
 législatives, réglementaires et
-administratives des États membres
+administratives des Etats membres
 relatives à la protection des animaux
 utilisés à des fins expérimentales ou à
 d’autres fins scientifiques, JO L 358 du
@@ -3348,7 +3351,7 @@ d’autres fins scientifiques, JO L 358 du
 ordonnance du 18 mai 2005 sur les
 règlement (UE) no 528/2012 du
 Parlement européen et du Conseil du
-produits biocides72
+produits biocides73
 22 mai 2012 concernant la mise à
 disposition sur le marché et l’utilisation
 des produits biocides, JO L 167 du
@@ -3356,7 +3359,7 @@ des produits biocides, JO L 167 du
 ordonnance du 12 mai 2010 sur les
 règlement (CE) no 1107/2009 du
 Parlement européen et du Conseil du
-produits phytosanitaires73
+produits phytosanitaires74
 21 octobre 2009 concernant la mise sur
 le marché des produits
 phytopharmaceutiques et abrogeant les
@@ -3378,7 +3381,7 @@ des agents chimiques, JO L 188 du
 
 art. 50, al. 3, de l’ordonnance du
 19 décembre 1983 sur la prévention des
-accidents74
+accidents75
 
 législation sur la protection des travailleurs
 directive 98/24/CE du Conseil du
@@ -3388,10 +3391,10 @@ contre les risques liés à des agents
 chimiques sur le lieu de travail, JO L 131
 du 5.5.1998, p. 11
 
-71
 72
 73
 74
+75
 
 RS 455
 RS 813.12
@@ -3419,12 +3422,12 @@ limites nationales d’exposition
 professionnelle
 
 liste de la CNA sur les valeurs limites
-d’exposition aux postes de travail75
+d’exposition aux postes de travail76
 
 directive 89/686/CEE du Conseil, du
 ordonnance du 19 mai 2010 sur la sécurité
 21 décembre 1989, concernant le
-des produits76
+des produits77
 rapprochement des législations des États
 membres relatives aux équipements de
 protection individuelle, JO L 399 du
@@ -3435,10 +3438,9 @@ européen et du Conseil du
 et abrogeant certaines directives,
 JO L 312 du 22.11.2008, p. 3
 
-ordonnance du 10 décembre 1990 sur le
-traitement des déchets77 et ordonnance du
-22 juin 2005 sur le mouvement des
-déchets78
+Ordonnance du 4 décembre 2015 sur les
+déchets78 et ordonnance du 22 juin 2005
+sur les mouvements de déchets79
 
 règlement (CE) no 1005/2009 du
 Parlement européen et du Conseil du
@@ -3446,7 +3448,7 @@ Parlement européen et du Conseil du
 substances qui appauvrissent la couche
 d’ozone, JO L 286 du 31.10.2009, p. 1
 
-annexe 1.4 ORRChim79
+annexe 1.4 ORRChim80
 
 règlement (CE) no 850/2004 du
 Parlement européen et du Conseil du
@@ -3458,18 +3460,18 @@ directive 79/117/CEE, JO L 158 du
 annexes 1.1, 1.9 et 1.16 ORRChim
 
 règlement (UE) no 649/2012 du
-ordonnance PIC du 10 novembre 200480
+ordonnance PIC du 10 novembre 200481
 Parlement européen et du Conseil du
 4 juillet 2012 concernant les exportations
 et importations de produits chimiques
 dangereux, JO L 201 du 27.7.2012, p. 60
-75
-
 76
+
 77
 78
 79
 80
+81
 
 48
 
@@ -3492,7 +3494,7 @@ Droit suisse
 
 ordonnance du 27 février 1991 sur les
 directive 2012/18/UE du Parlement
-européen et du Conseil du 4 juillet 2012 accidents majeurs81
+européen et du Conseil du 4 juillet 2012 accidents majeurs82
 concernant la maîtrise des dangers liés
 aux accidents majeurs impliquant des
 substances dangereuses, modifiant puis
@@ -3506,7 +3508,7 @@ mesure et abrogeant la directive
 71/354/CEE, JO L 39 du 15.2.1980, p.
 40
 
-loi du 17 juin 2011 sur la métrologie82 et
+loi du 17 juin 2011 sur la métrologie83 et
 ordonnances y afférentes dans le domaine
 des poids et mesures
 
@@ -3517,8 +3519,8 @@ JO L 104 du 8.4.2004, p. 1
 
 annexes 2.1 et 2.2 ORRChim
 
-81
 82
+83
 
 RS 814.012
 RS 941.20
@@ -3529,7 +3531,7 @@ RS 941.20
 
 Produits chimiques
 
-Annexe 283
+Annexe 284
 (art. 2, al. 5, 3, 6, al. 2 et 4, 14, al. 1, let. b, 20, al. 1, 43, al. 1, et 84, let. a)
 
 Liste des exigences techniques déterminantes
@@ -3538,7 +3540,7 @@ Liste des exigences techniques déterminantes
 Exigences techniques pour la classification, l’étiquetage et
 l’emballage des substances et des préparations
 
-Les annexes I à VII du règlement UE-CLP84 s’appliquent pour la classification,
+Les annexes I à VII du règlement UE-CLP85 s’appliquent pour la classification,
 l’étiquetage et l’emballage des substances et des préparations.
 
 2
@@ -3549,32 +3551,32 @@ des préparations
 Les essais visant à déterminer les propriétés des substances et des préparations
 doivent être réalisés:
 
-83
 84
-
 85
 
 86
 
 87
 
+88
+
 50
 
 a.
 
-selon les méthodes d’essai définies dans le règlement (CE) no 440/200885;
+selon les méthodes d’essai définies dans le règlement (CE) no 440/200886;
 ou
 
 b.
 
 selon les Lignes directrices de l’OCDE pour les essais de produits chimiques
 (OCDE Guidelines for the Testings of Chemicals) dans leur version du 28
-juillet 201586, ou
+juillet 201587, ou
 
 c
 
 selon les méthodes d’essai du manuel d’épreuves et de critères des Nations
-Unies concernant les recommandations relatives au transport des marchandises dangereuses87.
+Unies concernant les recommandations relatives au transport des marchandises dangereuses88.
 
 Mise à jour selon le ch. I de l’O de l’OFSP du 2 nov. 2015, en vigueur depuis le
 1er déc. 2015 (RO 2015 4429).
@@ -3603,7 +3605,7 @@ O sur les produits chimiques
 Exigences relatives à la fiche de données de sécurité
 
 3.1 La fiche de données de sécurité doit satisfaire aux exigences de l’annexe II du
-règlement UE-REACH88.
+règlement UE-REACH89.
 3.2 Les équivalences de l’annexe 1 doivent être prises en considération pour les
 informations à fournir selon l’annexe II, sections 1, 7, 8, 13 et 15, du règlement UEREACH.
 
@@ -3612,11 +3614,11 @@ informations à fournir selon l’annexe II, sections 1, 7, 8, 13 et 15, du règ
 Dispositions transitoires
 
 4.1 Les préparations, emballées et étiquetées avant l’entrée en vigueur de la présente ordonnance qui ne remplissent pas les exigences du règlement (UE)
-no 286/201189 (2e adaptation du règlement UE-CLP au progrès technique [ATP]),
+no 286/201190 (2e adaptation du règlement UE-CLP au progrès technique [ATP]),
 peuvent être remises jusqu’au 31 mai 2017.
 4.2 Les substances et les préparations, emballées et étiquetées avant l’entrée en
-vigueur de la présente ordonnance, qui ne remplissent pas les exigences du règlement (UE) no 487/201390 [4è ATP] et de l’annexe I du règlement (UE)
-no 944/201391 [5è ATP], peuvent être remises comme suit:
+vigueur de la présente ordonnance, qui ne remplissent pas les exigences du règlement (UE) no 487/201391 [4è ATP] et de l’annexe I du règlement (UE)
+no 944/201392 [5è ATP], peuvent être remises comme suit:
 a.
 
 les substances: jusqu’au 30 novembre 2016;
@@ -3630,13 +3632,13 @@ préparations qui en contiennent, dont la classification et l’étiquetage ne r
 pas les exigences du règlement (UE) no 944/2013, peuvent être remises jusqu’au
 31 mars 2016.
 
-88
-
 89
 
 90
 
 91
+
+92
 
 Règlement (CE) n° 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
@@ -3664,22 +3666,22 @@ des substances et des mélanges, version du JO L 261 du 3.10.2013, p. 1.
 
 Produits chimiques
 
-4.4 Les substances qui sont listées dans le règlement (UE) no 605/201492 [6è ATP]
+4.4 Les substances qui sont listées dans le règlement (UE) no 605/201493 [6è ATP]
 ainsi que les préparations qui en contiennent, dont la classification et l’étiquetage ne
 remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au
 31 décembre 2015.
 4.5 Les détergents textile liquides destinés aux utilisateurs privés et conditionnés en
 emballages solubles, qui ne remplissent pas les exigences du règlement (UE)
-no 1297/201493 peuvent être remis jusqu’au 31 décembre 2015.
+no 1297/201494 peuvent être remis jusqu’au 31 décembre 2015.
 
 5
 
 Dispositions transitoires de la modification du 2 novembre 2015
 
 5.1 Les substances et les préparations dont l’étiquetage allemand ne remplit pas les
-exigences du règlement UE-CLP selon le rectificatif du 10 avril 201594, peuvent être
+exigences du règlement UE-CLP selon le rectificatif du 10 avril 201595, peuvent être
 remises jusqu'au 10 octobre 2016.
-5.2 Les substances qui sont listées dans le règlement (UE) 2015/122195 (7e ATP),
+5.2 Les substances qui sont listées dans le règlement (UE) 2015/122196 (7e ATP),
 ainsi que les préparations qui en contiennent, dont la classification et l’étiquetage ne
 remplissent pas les exigences dudit règlement, peuvent être remises jusqu’au
 31 décembre 2016.
@@ -3688,13 +3690,13 @@ sécurité a été établie selon l’ancien droit avant l’entrée en vigueur 
 du 2 novembre 2015, une fiche de données de sécurité conforme à l’annexe II du
 règlement UE-REACH doit être établie au plus tard d’ici au 1er juin 2017.
 
-92
-
 93
 
 94
 
 95
+
+96
 
 52
 
@@ -3719,7 +3721,7 @@ progrès scientifique et technique, version du JO L 197 du 25.7.2015, p. 10.
 
 O sur les produits chimiques
 
-Annexe 396
+Annexe 397
 (art. 70, al. 1, et 84, let. b)
 
 Liste des substances extrêmement préoccupantes («liste des substances candidates»)
@@ -3743,7 +3745,7 @@ triglyme)
 1,2-Diethoxyethane
 1,2-dimethoxyethane; ethylene glycol dimethyl
 ether (EGDME)
-96
+97
 
 53
 
@@ -5078,11 +5080,11 @@ Identification de la substance
 
 Il y a lieu de fournir les informations suivantes sur la substance:
 
-97
+98
 
 a.
 
-les données conformément à l’annexe VI, section 2, du règlement UEREACH97;
+les données conformément à l’annexe VI, section 2, du règlement UEREACH98;
 
 b.
 
@@ -5142,7 +5144,7 @@ Il y a lieu d’indiquer:
 a.
 
 la classification de la substance conformément à l’art. 6, al. 1, pour toutes les
-classes et catégories de danger du règlement UE-CLP98; si aucune classification n’est donnée pour une classe de danger ou une différenciation d’une
+classes et catégories de danger du règlement UE-CLP99; si aucune classification n’est donnée pour une classe de danger ou une différenciation d’une
 classe de danger, il convient d’en indiquer les raisons;
 
 b.
@@ -5162,7 +5164,7 @@ Il y a lieu d’indiquer les informations suivantes, qui doivent être cohérent
 celles figurant sur la fiche de données de sécurité, dans le cas où celle-ci est requise
 selon l’art. 19:
 
-98
+99
 
 68
 
@@ -5354,9 +5356,9 @@ Substances et préparations des groupes 1 et 2
 1.1
 
 Substances et préparations étiquetées selon le règlement
-UE-CLP99
+UE-CLP100
 Groupe 1
-H300100: Mortel en cas d’ingestion, ou
+H300101: Mortel en cas d’ingestion, ou
 
 a.
 
@@ -5370,7 +5372,7 @@ b.
 
 c.
 
-Substances et préparations selon l’annexe 1.10 ORRChim101 étiquetées avec:
+Substances et préparations selon l’annexe 1.10 ORRChim102 étiquetées avec:
 H340: Peut induire des anomalies génétiques, ou
 H350: Peut provoquer le cancer (par inhalation), ou
 H360: Peut nuire à la fertilité ou au fœtus
@@ -5396,9 +5398,9 @@ suite d’expositions répétées ou d’une exposition prolongée.
 
 en relation avec
 
-99
 100
 101
+102
 
 Voir note relative à l’art. 2, al. 4.
 Le numéro de la phrase H n’a pas besoin de figurer sur l’étiquette.
@@ -5446,7 +5448,7 @@ toxique.
 Substances et préparations qui ne sont pas encore étiquetées
 selon le règlement UE-CLP
 Groupe 1
-R28102: Très toxique en cas d’ingestion, ou
+R28103: Très toxique en cas d’ingestion, ou
 
 a.
 
@@ -5458,7 +5460,7 @@ combinaison des phrases R ci-dessus.
 
 b.
 
-102
+103
 
 72
 
@@ -5538,9 +5540,9 @@ Annexe 6
 (art. 92)
 
 Modification d’autres actes
-…103
+…104
 
-103
+104
 
 74
 
