@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49205/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49206/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.300
 
 Lescha davart il notariat
-dals 18-10-2004 (versiun dals 01-01-2008)
+dals 18-10-2004 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala1),
@@ -23,29 +23,23 @@ concluda:
 Art. 1
 Persunas da notariat
 1
-Sco persunas da notariat en il senn da questa lescha valan:
+Sco persunas da notariat en il senn da questa lescha valan: *
 a)
 notaras patentadas e notars patentads;
-b)
-notaras cirquitalas e notars cirquitals;
+b) * notaras regiunalas e notars regiunals;
 c)
 administraturas ed administraturs dal register funsil sco er lur substitutas e lur
 substituts.
 2
-Il titel "notara u notar" dastga mo vegnir purtà d'ina persuna da notariat patentada
-ed il titel "notara cirquitala u notar cirquital" dastga mo vegnir purtà d'ina persuna da
-notariat ch'è vegnida elegida dal cussegl cirquital e ch'è en uffizi.
+Il titel "notara" u "notar" dastga mo vegnir purtà d'ina persuna da notariat patentada
+ed il titel "notara regiunala" u "notar regiunal" dastga mo vegnir purtà d'ina persuna
+da notariat ch'è vegnida elegida da la regenza e ch'è en uffizi. *
 Art. 2
 Cumpetenza per documentaziuns
 1
 Notaras patentadas e notars patentads èn cumpetents per tut las documentaziuns
 uffizialas. Ellas ed els pratitgeschan lur activitad sin tut il territori chantunal.
-2
-Notaras cirquitalas e notars cirquitals èn cumpetents per las documentaziuns che
-resultan en lur circul, quai vul dir per acts giuridics davart bains immobigliars che sa
-chattan totalmain e parzialmain en lur circul, e per autras fatschentas, sche almain
-ina part contrahenta viva u è domiciliada en il circul. Ellas ed els pratitgeschan lur
-activitad en lur circul.
+
 1)
 2)
 
@@ -57,8 +51,16 @@ pagina 671
 1
 
 210.300
-3
+2
 
+Notaras regiunalas e notars regiunals èn cumpetents per las documentaziuns che
+resultan en lur territori da cumpetenza local, quai vul dir per acts giuridics davart
+bains immobigliars che sa chattan totalmain e parzialmain en lur territori da
+cumpetenza, e per autras fatschentas, sche almain ina part contrahenta viva u è
+domiciliada en il territori da cumpetenza. Ellas ed els pratitgeschan lur activitad en
+lur territori da cumpetenza. Il territori da cumpetenza resulta dal conclus electoral da
+la regenza. *
+3
 Administraturas ed administraturs dal register funsil èn cumpetents per
 documentaziuns d'acts giuridics che concernan bains immobigliars da lur circul da
 register funsil. Sche quellas fatschentas èn colliadas cun talas dal dretg da persunas,
@@ -76,8 +78,8 @@ Cumpetenza per legalisaziuns
 Notaras patentadas e notars patentads èn cumpetents per tut las legalisaziuns en tut
 il territori dal chantun.
 2
-Notaras cirquitalas e notars cirquitals èn cumpetents per tut las legalisaziuns en lur
-circul.
+Notaras regiunalas e notars regiunals èn cumpetents per tut las legalisaziuns en lur
+territori da cumpetenza. *
 3
 Las administraturas ed ils administraturs dal register funsil èn cumpetents per tut
 las legalisaziuns en lur circul da register funsil. Resalvadas èn las attestaziuns
@@ -95,17 +97,20 @@ La dretgira chantunala e la dretgira administrativa elegian communablamain ina
 cumissiun da notariat da tschintg commembras e commembers e da trais substitutas
 e substituts per ina perioda d'uffizi da quatter onns.
 2
-A la cumissiun da notariat appartegnan per regla:
-a)
-ina notara patentada u in notar patentà, ina notara cirquitala u in notar cirquital
-en uffizi ed ina administratura dal register funsil patentada u in administratur
-dal register funsil patentà;
+A la cumissiun da notariat appartegnan per regla: *
+a) * ina notara patentada u in notar patentà, ina notara regiunala u in notar regiunal
+ed in'administratura u in administratur dal register funsil patentà;
 b)
 trais titularas u titulars da l'attest grischun da qualificaziun per persunas da
 notariat;
 c)
 ina commembra u in commember d'ina dretgira chantunala.
+
+2
+
+210.300
 3
+
 La cumissiun da notariat sa constituescha sezza. Ella po eleger in secretariat ed ina
 actuara u in actuar.
 4
@@ -116,10 +121,6 @@ Art. 5
 1
 La cumissiun da notariat è l'autoritad da surveglianza da tut ils fatgs da notariat.
 2
-
-210.300
-2
-
 Ella ha cunzunt l'incumbensa da:
 a)
 exequir ils examens, conceder l'attest da qualificaziun e da saramentar las
@@ -173,9 +174,8 @@ Art. 8
 Incumpatibilitad
 1
 Funcziunar sco persuna da notariat na dastga betg, tgi:
-a)
-che ha ina funcziun cumplaina tar la confederaziun, tar il chantun, tar ina
-corporaziun regiunala, tar in district u tar ina vischnanca;
+a) * che ha ina funcziun cumplaina tar la confederaziun, tar il chantun, tar ina
+regiun u tar ina vischnanca;
 b)
 ch'è engaschà tar ina interpresa suttamessa a la lescha federala davart las
 bancas1) u ch'è participà essenzialmain ad ina tala.
@@ -274,13 +274,17 @@ c)
 tras ina mesira disciplinara da la cumissiun da notariat tenor
 l'artitgel 46 alinea 1.
 
-3. Notaras cirquitalas e notars cirquitals
+3. Notaras regiunalas e notars regiunals *
 Art. 16
-Elecziun
+Proposta *
 1
-Mintga cussegl cirquital elegia ina u duas notaras cirquitalas u in u dus notars
-cirquitals per ina perioda d'uffizi da quatter onns.
-
+La cumissiun regiunala po suttametter a la regenza ina proposta per l'elecziun d'ina
+notara regiunala u d'in notar regiunal per in tschert territori da cumpetenza. *
+2
+Il territori da cumpetenza sto vegnir circumscrit exactamain en la proposta. *
+3
+La cumissiun regiunala sto cumprovar che la persuna proponida ha las
+qualificaziuns professiunalas e persunalas. *
 1)
 
 CS 311.0
@@ -288,33 +292,49 @@ CS 311.0
 5
 
 210.300
-2
+4
 
-Elegiblas èn sulettamain persunas che adempleschan las pretensiuns da
-l'artitgel 12 literas b fin e, e che san las linguas uffizialas da lur circul. Per regla
-duain vegnir elegids notaras patentadas e notars patentads che han lur lieu da
-domicil u lur domicil da fatschenta en il circul respectiv.
+Elegiblas èn mo persunas che adempleschan las pretensiuns da l'artitgel 12 literas b
+fin e, e che san la lingua uffiziala dal territori da cumpetenza respectiv. *
+Art. 16a *
+Elecziun
+1
+Tut tenor basegn elegia la regenza ina fin trais notaras regiunalas u notars regiunals
+per in tschert territori da cumpetenza entaifer ina regiun.
+2
+L'elecziun vegn fatga per ina perioda d'uffizi da 4 onns. En cas d'ina vacanza vegn
+l'elecziun fatga per il rest da la perioda d'uffizi currenta.
 3
-L'elecziun ch'il cussegl cirquital ha fatg vegn communitgada da l'uffizi cirquital en
-scrit a la persuna elegida ed a la cumissiun da notariat.
+La regenza communitgescha ses conclus en scrit a la cumissiun regiunala ed a la
+cumissiun da notariat. Il conclus sto plinavant vegnir publitgà en moda adequata.
+Art. 16b *
+Indemnisaziun
+1
+Las notaras regiunalas ed ils notars regiunals vegnan indemnisads sur las taxas
+tenor l'ordinaziun davart las taxas da notariat1).
+2
+Sche la notara regiunala u il notar regiunal è elegì a medem temp sco
+administratura u administratur dal register funsil, vegn ella u el indemnisà sur il
+circul da register funsil. Las taxas per ils acts uffizials da las notaras regiunalas e
+dals notars regiunals van als circuls da register funsil.
 Art. 17
 Entrada en uffizi ed obligaziuns
 1
-La notara cirquitala u il notar cirquital vegn saramentà da la presidenta cirquitala u
-dal president cirquital. L'artitgel 13 alinea 1 è applitgabel confurm al senn.
+La notara regiunala u il notar regiunal vegn saramentà da la presidenta u dal
+president da la cumissiun da notariat. L'artitgel 13 alinea 1 è applitgabel confurm al
+senn. *
 2
-Suenter la saramentaziun procura la presidenta cirquitala u il president cirquital che
-l'uffizi vegnia surdà en moda ordinada. Da la surdada sto vegnir fatg in protocol che
-sto vegnir tramess a la cumissiun da notariat.
+Suenter la saramentaziun surdat la presidenta u il president da la cumissiun da
+notariat il conclus da patentaziun, il bul ed il sigil. *
 3
 La cumissiun da notariat organisescha periodicamain curs da scolaziun per notaras
-cirquitalas e per notars cirquitals. La frequentaziun da quests curs è obligatorica per
-tut las notaras cirquitalas e per tut ils notars cirquitals che n'èn betg notaras
-patentadas u notars patentads.
+regiunalas e per notars regiunals. La frequentaziun da quests curs è obligatorica per
+tut las notaras regiunalas e per tut ils notars regiunals che n'èn betg notaras
+patentadas u notars patentads. *
 Art. 18
 Finiziun da l'uffizi
 1
-L'uffizi da notara cirquitala u da notar cirquital finescha:
+L'uffizi da notara regiunala u da notar regiunal finescha: *
 a)
 tras la renunzia u tras la mort da la titulara u dal titular;
 b)
@@ -323,13 +343,21 @@ c)
 tras la retratga da la legitimaziun da notariat applitgond l'artitgel 15 confurm
 al senn.
 2
-L'uffizi cirquital communitgescha a la cumissiun da notariat en scrit ils cas da
-l'alinea 1 litera a e b.
+Il departament communitgescha a la cumissiun da notariat en scrit ils cas da
+l'alinea 1 literas a e b. *
 3
 En ils cas da l'alinea 1 litera c communitgescha la cumissiun da notariat ses conclus
-d'introducziun e sias decisiuns a l'uffizi cirquital.
+d'introducziun e sias decisiuns a la regenza ed a la regiun respectiva. *
+1)
+
+6
+
+DG 210.370
+
+210.300
 4
-Tar la finiziun da l'uffizi ston vegnir consegnadas las actas a l'uffizi cirquital.
+
+Tar la finiziun da l'uffizi ston las actas vegnir consegnadas a la regiun respectiva. *
 
 4. Administraturas ed administraturs dal register funsil
 Art. 19
@@ -344,10 +372,6 @@ L'artitgel 13 alinea 1 è applitgabel confurm al senn.
 3
 L'inspecturat chantunal dal register funsil communitgescha l'elecziun a la
 cumissiun da notariat.
-
-6
-
-210.300
 Art. 20
 Finiziun da l'uffizi
 1
@@ -378,6 +402,10 @@ ina realisaziun a temp è difficila per ella e po vegnir garantida en autra moda
 b)
 in pajament anticipà dals custs ch'ella ha pretendì e ch'è giustifitgà na vegn
 betg prestà.
+
+7
+
+210.300
 Art. 22
 Recusaziun
 1
@@ -404,12 +432,7 @@ e)
 sch'igl existan autras circumstanzas che motiveschan in interess indirect u
 direct da la persuna da notariat a la fatschenta da documentaziun u che na
 garanteschan betg in'administraziun objectiva da l'uffizi.
-
-7
-
-210.300
 2
-
 Per far valair u per contestar in motiv da recusaziun valan las disposiziuns da
 procedura da la lescha davart l'organisaziun giudiziala 1) confurm al senn. *
 Art. 23
@@ -435,6 +458,14 @@ Ella ha da retschertgar las imaginaziuns e las intenziuns da las persunas
 pertutgadas, d'instruir ellas davart il cuntegn vesaivel e davart l'impurtanza da la
 fatschenta sco er da s'engaschar per eliminar cuntradicziuns ed intschertezzas. Ella
 na dastga betg influenzar la libra decisiun da las persunas pertutgadas.
+
+1)
+
+8
+
+DG 173.000
+
+210.300
 Art. 25
 Registraziun ed archivaziun da las actas
 1
@@ -457,14 +488,6 @@ la data, sia suttascripziun e ses bul.
 3
 La furmla da legalisaziun è permessa en mintga lingua che la persuna da notariat sa
 suffizientamain.
-
-1)
-
-8
-
-DG 173.000
-
-210.300
 Art. 27
 Suttascripziun, segn a maun
 1
@@ -497,7 +520,9 @@ Cun la legalisaziun attesta la persuna da notariat, cura e tras tgi ch'in docume
 vegnì preschentà ad ella.
 2
 Dal rest valan l'artitgel 27 alinea 2 e l'artitgel 28 alinea 3.
+9
 
+210.300
 7. Documentaziuns
 Art. 30
 Substituziun d'ina partida
@@ -514,10 +539,6 @@ Creditura ipotecara u creditur ipotecar sco partida
 Per tut las fatschentas da dretg ipotecar che n'obligheschan betg la creditura u il
 creditur, po ella u el declerar ordavant en furma simpla scritta ch'ella u ch'el saja
 d'accord cun il cuntegn dal document public.
-
-9
-
-210.300
 Art. 32
 Identitad e voluntad da las partidas
 1
@@ -550,6 +571,10 @@ notariat, sco er ch'il document public saja vegnì suttascrit da las partidas.
 2
 A questa furmla da documentaziun agiunta la persuna da notariat l'indicaziun dal
 lieu, la data, sia suttascripziun e ses bul.
+
+10
+
+210.300
 Art. 35
 Documentaziun da conclus
 1
@@ -575,10 +600,6 @@ suttascripziun e ses bul.
 4
 Ella è autorisada d'elavurar e da suttascriver il document public pir suenter la
 radunanza u suenter la sesida.
-
-10
-
-210.300
 Art. 36
 Autras documentaziuns da fatgs
 1
@@ -613,7 +634,12 @@ Lingua
 1
 Il document public è permess en mintga lingua che la persuna da notariat sa
 suffizientamain.
+
+11
+
+210.300
 2
+
 La persuna da notariat engascha a quint da la partida respectiva ina translatura
 fidada u in translatur fidà, sche la partida na chapescha betg bain avunda la lingua
 che vegn duvrada en il document public u sch'il document vegn scrit en ina lingua
@@ -635,12 +661,7 @@ segn a maun, ha la persuna da notariat da menziunar il motiv en la furmla da
 documentaziun.
 2
 Sch'ina partida è surda, sto ella leger sezza il document public.
-
-11
-
-210.300
 3
-
 Sch'ina partida è mitta, sto ella confermar cun sia suttascripziun sin il document
 public che quel correspundia a sia voluntad.
 4
@@ -673,6 +694,10 @@ l'indicaziun dal lieu, la data u la suttascripziun da la persuna da notariat man
 en la furmla da documentaziun.
 2
 Resalvadas restan prescripziuns dal dretg federal.
+
+12
+
+210.300
 Art. 41
 Midadas da documents
 1
@@ -689,9 +714,6 @@ midadas autras indicaziuns che n'èn betg obligatoricas en connex cun ina
 documentaziun, basegna quai ina decleraziun da consentiment en scrit da la partida
 pertutgada ed ina communicaziun a tut las partidas contrahentas.
 
-12
-
-210.300
 8. Responsabladad
 Art. 42
 Dretg penal
@@ -706,17 +728,16 @@ stat buna respectivamain bun: *
 1.
 il chantun tar persunas da notariat patentadas sco er tar administraturas e tar
 administraturs dal register funsil;
-2.
-il circul tar notaras cirquitalas e tar notars cirquitals;
+2. * il chantun tar notaras regiunalas e tar notars regiunals;
 3.
 la vischnanca tar chanzlistas communalas e tar chanzlists communals.
 2
 Dal rest sa drizza la responsabladad da dretg patrimonial tenor las disposiziuns da
 la lescha chantunala davart la responsabladad dal stadi 2). *
 3
-Il chantun ed ils circuls s'assicureschan cunter pretensiuns d'indemnisaziun che
-vegnan fatgas valair cunter els pervia da l'activitad notariala da las persunas da
-notariat. Lur responsabladad persunala na vegn betg conassicurada. *
+Il chantun s'assicurescha cunter pretensiuns d'indemnisaziun che vegnan fatgas
+valair envers el pervia da l'activitad notariala da las persunas da notariat. La
+responsabladad persunala da las persunas da notariat vegn cunassicurada. *
 4
 En l'ordinaziun executiva 3) fixescha la regenza las pretensiuns minimalas decisivas
 per l'assicuranza da tut las persunas da notariat.
@@ -725,6 +746,18 @@ Annunzia
 1
 Mintgina e mintgin è legitimà d'annunziar a la cumissiun da notariat violaziuns da
 l'obligaziun d'uffizi da persunas da notariat.
+
+1)
+2)
+3)
+
+CS 311.0
+DG 170.050
+DG 210.350
+
+13
+
+210.300
 Art. 45
 Responsabladad disciplinara
 1
@@ -745,19 +778,7 @@ d)
 la retratga permanenta da la patenta u la destituziun da l'uffizi.
 2
 Singulas mesiras disciplinaras pon vegnir colliadas ina cun l'autra.
-1)
-2)
-3)
-
-CS 311.0
-DG 170.050
-DG 210.350
-
-13
-
-210.300
 3
-
 La cumissiun da notariat resguarda cunzunt la grevezza da la violaziun da
 l'obligaziun d'uffizi e da la periclitaziun che vegn chaschunada tras quai sco er la
 culpa da la persuna da notariat e l'administraziun da ses uffizi fin ussa.
@@ -777,9 +798,9 @@ surannaziun pli lung, il qual è previs dal dretg penal.
 Art. 48
 Purtar nunautorisadamain il titel e pratitgar l'activitad da notariat
 1
-Tgi che porta nunautorisadamain il titel "notara u notar" u "notara cirquitala u notar
-cirquital" u tgi che pratitgescha l'activitad da notariat, vegn chastià da la cumissiun
-da notariat cun ina multa fin 5000 francs.
+Tgi che porta nunautorisadamain il titel "notara" u "notar" ubain "notara regiunala
+u "notar regiunal" u tgi che pratitgescha nunautorisadamain l'activitad da notariat,
+vegn chastià da la cumissiun da notariat cun ina multa fin 5 000 francs. *
 
 9. Disposiziuns finalas
 Art. 49
@@ -791,6 +812,10 @@ notariat. Ellas importan en il cas singul maximalmain 30 000 francs, vegnan
 calculadas tenor ils custs e tenor la difficultad da la chaussa e ston vegnir pajadas
 ubain da las retschavidras u dals retschaviders da las prestaziuns ubain da las
 persunas pertutgadas.
+
+14
+
+210.300
 Art. 50
 Relaschs executivs
 1
@@ -800,28 +825,37 @@ Art. 51
 
 Midada dal dretg vertent1)
 
+Art. 51a *
+Disposiziuns transitoricas
+1
+Cun l'aboliziun dal notariat cirquital ston las notaras cirquitalas ed ils notars
+cirquitals deponer tar la regiun respectiva tut las chaussas che ston vegnir tegnidas
+en salv; quai en preschientscha d'ina commembra u d'in commember da la cumissiun
+da notariat.
+2
+Da questa obligaziun poi vegnir desistì, sch'ina notara regiunala u in notar regiunal
+surpiglia sez l'incumbensa da tegnair en salv tut las chaussas che ston vegnir
+tegnidas en salv.
+3
+En mintga cas stoi vegnir fatg in protocol da surdada che sto vegnir consegnà a la
+cumissiun da notariat.
 Art. 52
 Referendum, entrada en vigur, dretg transitoric
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
 La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
-1)
-2)
-
-14
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
-Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
-inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
-
-210.300
 3
-
 Per proceduras pendentas davant la cumissiun da notariat sto vegnir applitgà il
 dretg nov. Exceptadas da quai èn proceduras disciplinaras, uschenavant ch'il dretg
 vegl è pli favuraivel per las persunas pertutgadas.
 
+1)
+2)
+
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
 per il 1. da schaner 2005.
 
 15
@@ -838,6 +872,33 @@ Conclus
 05-12-2006
 06-12-2006
 06-12-2006
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 
 16
 
@@ -850,6 +911,33 @@ Entrada en vigur
 01-05-2007
 01-04-2007
 01-04-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -860,6 +948,33 @@ Art. 43 al. 2
 Art. 43 al. 3
 Art. 2 al. 3
 Art. 22 al. 1, a)
+Art. 1 al. 1
+Art. 1 al. 1, b)
+Art. 1 al. 2
+Art. 2 al. 2
+Art. 3 al. 2
+Art. 4 al. 2
+Art. 4 al. 2, a)
+Art. 8 al. 1, a)
+Titel 3.
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16a
+Art. 16b
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 43 al. 1, 2.
+Art. 43 al. 3
+Art. 48 al. 1
+Art. 51a
 
 Modificaziun
 emprima versiun
@@ -870,61 +985,249 @@ midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2006, 3312
 2006, 4572
 2006, 4885
 2006, 4885
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
 
 210.300
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
+Art. 1 al. 1, b)
+Art. 1 al. 2
+Art. 2 al. 2
 Art. 2 al. 3
+Art. 3 al. 2
+Art. 4 al. 2
+Art. 4 al. 2, a)
+Art. 8 al. 1, a)
 Art. 9
+Titel 3.
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 16a
+Art. 16b
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
 Art. 22 al. 1, a)
 Art. 22 al. 2
 Art. 43 al. 1
+Art. 43 al. 1, 2.
 Art. 43 al. 2
 Art. 43 al. 3
+Art. 43 al. 3
+Art. 48 al. 1
+Art. 51a
 
 Conclus
 18-10-2004
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+06-12-2006
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+31-08-2006
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 06-12-2006
 31-08-2006
-06-12-2006
-31-08-2006
+05-12-2006
+13-01-2015
 05-12-2006
 05-12-2006
-05-12-2006
+13-01-2015
+13-01-2015
+13-01-2015
 
 Entrada en vigur
 01-01-2005
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-04-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-04-2007
 01-01-2008
 01-05-2007
+01-01-2016
 01-05-2007
 01-05-2007
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 revisiun totala
 midada
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
 midada
 midada
 midada
 midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
+2015-006
+2015-006
+2015-006
+2015-006
 2006, 4885
+2015-006
+2015-006
+2015-006
+2015-006
 2006, 3312
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
 2006, 4885
 2006, 4572
--
+2015-006
+2015-006
+2015-006
+2015-006
 
 17

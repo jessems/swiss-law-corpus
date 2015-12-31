@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/49205/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49206/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.300
 
 Legge sul notariato
-del 18 ottobre 2004 (stato 1 gennaio 2008)
+del 18 ottobre 2004 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale1),
@@ -23,27 +23,23 @@ decide:
 Art. 1
 Notaie e notai
 1
-Sono considerati notaie e notai ai sensi della presente legge
+Sono considerati notaie e notai ai sensi della presente legge: *
 a)
 notaie e notai con patente,
-b)
-notaie e notai di circolo,
+b) * notaie regionali e notai regionali,
 c)
 ufficiali del registro fondiario e loro supplenti,
 2
-Sono autorizzati ad usare il titolo di “notaia o notaio” soltanto notaie e notai con
-patente ed il titolo di “notaia o notaio di circolo” soltanto notaie e notai in carica
-eletti dal consiglio di circolo.
+Sono autorizzati ad usare il titolo di "notaia" rispettivamente "notaio" soltanto notaie e notai con patente e il titolo di "notaia regionale" rispettivamente "notaio regionale" soltanto notaie e notai in carica eletti dal Governo. *
 Art. 2
 Competenza per documentazioni pubbliche
 1
 Le notaie ed i notai con patente sono competenti per tutte le documentazioni pub bliche. Essi esercitano la propria attività su tutto il territorio cantonale.
 2
-Le notaie ed i notai di circolo sono competenti per le documentazioni pubbliche nel
-loro circolo, vale a dire per negozi giuridici riguardanti fondi che si trovano total mente o parzialmente nel loro circolo e per altri negozi nella misura in cui almeno
-una delle parti richiedenti l'atto sia residente oppure abbia la propria sede nel circolo.
-Esercitano le proprie funzioni nel loro circolo.
-
+Le notaie regionali e i notai regionali sono competenti per le documentazioni pubbliche nel loro settore di competenza territoriale, vale a dire per negozi giuridici riguardanti fondi che si trovano totalmente o parzialmente nel loro settore di competenza e per altri negozi nella misura in cui almeno una delle parti richiedenti l'atto
+sia residente oppure abbia la propria sede nel settore di competenza. Esercitano le
+proprie funzioni nel loro settore di competenza. Il settore di competenza territoriale
+risulta dalla decisione di nomina del Governo. *
 1)
 2)
 
@@ -67,8 +63,8 @@ Competenza per legalizzazioni
 Le notaie ed i notai con patente sono competenti per tutte le legalizzazioni in tutto
 il territorio cantonale.
 2
-Le notaie ed i notai di circolo sono competenti per tutte le legalizzazioni nel loro
-circolo.
+Le notaie regionali e i notai regionali sono competenti per tutte le legalizzazioni nel
+loro settore di competenza. *
 3
 Le e gli ufficiali del registro fondiario sono competenti per tutte le legalizzazioni
 nel loro circondario del registro fondiario. Restano riservati i certificati d'identità ufficiali secondo il diritto federale.
@@ -81,9 +77,8 @@ Commissione notarile
 1
 Il Tribunale cantonale e il Tribunale amministrativo nominano insieme una Commissione notarile composta di cinque membri e tre supplenti, per un periodo di carica di quattro anni.
 2
-Della Commissione notarile fanno parte di regola
-a)
-una notaia o un notaio con patente, una notaia o un notaio di circolo in carica
+Della Commissione notarile fanno parte di regola: *
+a) * una notaia o un notaio con patente, una notaia regionale o un notaio regionale
 e una o un ufficiale del registro fondiario con patente;
 b)
 tre titolari del certificato grigionese di capacità per notaie e notai;
@@ -150,9 +145,7 @@ Art. 8
 Incompatibilità
 1
 Non può ricoprire la carica di notaia o notaio chi:
-a)
-ha un impiego a tempo pieno o lavora a titolo principale al servizio della Confederazione, del Cantone, di una corporazione regionale, di un distretto o di un
-comune;
+a) * ha un impiego a tempo pieno o lavora a titolo principale al servizio della Confederazione, del Cantone, di una regione o di un comune;
 b)
 è impiegato oppure partecipa in modo importante ad una ditta assoggettata
 alla legge federale sulle banche.
@@ -235,27 +228,30 @@ caso di cui all'articolo 14 capoverso 2 e la notaia o il notaio non intende rinu
 c)
 per sanzione disciplinare della Commissione notarile in virtù dell'articolo 46 capoverso 1.
 
-3. Notaie e notai di circolo
+3. Notaie regionali e notai regionali *
 Art. 16
+Richiesta *
+1
+Il comitato regionale di una corrispondente regione può presentare al Governo una
+richiesta per la nomina di una notaia regionale o di un notaio regionale per un deter minato settore di competenza territoriale. *
+2
+Il settore di competenza territoriale va definito esattamente nella richiesta. *
+3
+Il comitato regionale deve dimostrare l'idoneità professionale e personale della persona proposta. *
+4
+Possono essere nominate soltanto persone che soddisfano le condizioni di cui
+all'articolo 12 lettere b – e che padroneggiano inoltre la lingua ufficiale del corrispondente settore di competenza. *
+Art. 16a *
 Nomina
 1
-Ciascun consiglio di circolo nomina uno o due notaie o notai di circolo per un periodo di carica di quattro anni.
+A seconda della necessità, il Governo nomina tra uno e tre notaie regionali o notai
+regionali per un determinato settore di competenza territoriale all'interno di una regione.
 2
-Sono eleggibili solamente le persone che adempiono ai presupposti di cui all'articolo 12 lettere b – e e padroneggiano le lingue ufficiali del loro circolo. Di regola de vono essere nominati le notaie e i notai con patente che sono domiciliati nel relativo
-circolo o che vi hanno la loro sede commerciale.
+La nomina prevede una durata della carica di quattro anni. In caso di vacanza, la
+nomina avviene per la durata residua del periodo amministrativo in corso.
 3
-L'ufficio di circolo comunica per iscritto alla persona nominata e alla Commissione
-notarile la nomina operata dal consiglio di circolo.
-Art. 17
-Assunzione del mandato e doveri
-1
-La notaia o il notaio di circolo presta giuramento dinanzi alla presidente o al presi dente di circolo. L'articolo 13 capoverso 1 è applicabile per analogia.
-2
-Dopo il giuramento la presidente o il presidente di circolo provvede ad una conse gna regolare del mandato. Al riguardo deve essere steso un verbale e trasmesso alla
-Commissione notarile.
-3
-La Commissione notarile tiene corsi periodici di formazione per notaie e notai di
-circolo. La frequenza di questi corsi è obbligatoria per tutte le notaie e per tutti i notai di circolo che non sono in possesso della patente.
+Il Governo comunica per iscritto la propria decisione al comitato regionale e alla
+Commissione notarile. La decisione deve inoltre essere pubblicata in forma adeguata.
 
 1)
 
@@ -264,10 +260,28 @@ RS 311.0
 5
 
 210.300
+Art. 16b *
+Indennizzo
+1
+Le notaie regionali e i notai regionali vengono indennizzati tramite le tasse confor memente all'ordinanza sulle tasse notarili.
+2
+Se la notaia regionale o il notaio regionale è al contempo nominata o nominato ufficiale del registro fondiario, l'indennizzo avviene tramite i circondari del registro
+fondiario. Le tasse per le operazioni d'ufficio delle notaie regionali e dei notai regionali spettano ai circondari del registro fondiario.
+Art. 17
+Assunzione del mandato e doveri
+1
+La notaia regionale o il notaio regionale presta giuramento dinanzi alla presidente o
+al presidente della Commissione notarile. L'articolo 13 capoverso 1 è applicabile per
+analogia. *
+2
+Dopo il giuramento, la presidente o il presidente della Commissione notarile consegna il decreto di rilascio della patente, il timbro e il sigillo. *
+3
+La Commissione notarile tiene corsi periodici di formazione per notaie regionali e
+notai regionali. La frequenza di questi corsi è obbligatoria per tutte le notaie regionali e per tutti i notai regionali che non sono in possesso della patente. *
 Art. 18
 Cessazione del mandato
 1
-Il mandato della notaia o del notaio di circolo cessa:
+Il mandato della notaia regionale o del notaio regionale cessa: *
 a)
 per rinuncia o decesso della o del titolare;
 b)
@@ -276,13 +290,11 @@ c)
 per revoca dell'abilitazione all'esercizio della professione di notaio o notaia
 applicando per analogia l'articolo 15.
 2
-L'ufficio di circolo comunica per iscritto alla Commissione notarile i casi di cui al
-capoverso 1 lettere a e b.
+Il Dipartimento comunica per iscritto alla Commissione notarile i casi di cui al capoverso 1 lettere a e b. *
 3
-Nei casi di cui al capoverso 1 lettera c la Commissione notarile comunica all'ufficio
-di circolo i suoi decreti d'avvio e le sue decisioni.
+Nei casi di cui al capoverso 1 lettera c la Commissione notarile comunica al Governo e alla regione in questione i suoi decreti d'avvio e le sue decisioni. *
 4
-Al termine del mandato gli atti devono essere consegnati all'ufficio di circolo.
+Al termine del mandato gli atti devono essere consegnati alla regione in questione. *
 
 4. Ufficiali del registro fondiario
 Art. 19
@@ -294,7 +306,12 @@ ai sensi dell'articolo 1 capoversi 1 e 2.
 L'ufficiale del registro fondiario presta giuramento quale notaia o notaio dinanzi
 all'Ispettore cantonale del registro fondiario. L'articolo 13 capoverso 1 è applicabile
 per analogia.
+
+6
+
+210.300
 3
+
 L'Ispettorato cantonale del registro fondiario comunica la nomina alla Commissione notarile.
 Art. 20
 Cessazione del mandato
@@ -322,13 +339,8 @@ si deve procedere a un negozio illegale, immorale o impossibile.
 La notaia o il notaio può rifiutare un negozio notarile se:
 a)
 è difficile attuare un disbrigo tempestivo che può essere garantito altrimenti;
-6
-
-210.300
 b)
-
 non viene versato un anticipo sui costi come giustificato e preteso.
-
 Art. 22
 Ricusa
 1
@@ -348,7 +360,12 @@ per via di un rapporto di affiliazione o di dipendenza;
 e)
 esistono altre circostanze che motivano un interesse diretto o indiretto della
 notaia o del notaio alla documentazione pubblica oppure sono tali da non garantire più un esercizio oggettivo delle funzioni.
+
+7
+
+210.300
 2
+
 Per invocare o contestare un motivo di ricusa fanno stato per analogia le disposizioni procedurali della legge sull'organizzazione giudiziaria 1). *
 Art. 23
 Immediatezza
@@ -370,14 +387,6 @@ Provvede all'osservanza della buona fede.
 3
 Deve accertare le idee e le intenzioni degli interessati, istruirli sul contenuto e sulla
 probabile portata del negozio, nonché cercare di eliminare contraddizioni o incertezze. Non può influenzare la libera decisione degli interessati.
-
-1)
-
-CSC 173.000
-
-7
-
-210.300
 Art. 25
 Registrazione e conservazione degli atti
 1
@@ -398,6 +407,14 @@ sua firma ed il suo timbro.
 3
 La formula di legalizzazione è ammessa in una lingua qualsiasi che la notaia o il
 notaio padroneggia a sufficienza.
+
+1)
+
+8
+
+CSC 173.000
+
+210.300
 Art. 27
 Firma, segno a mano
 1
@@ -426,9 +443,6 @@ sottoposto un documento.
 2
 Per il resto fanno stato l'articolo 27 capoverso 2 e l'articolo 28 capoverso 3.
 
-8
-
-210.300
 7. Documentazioni pubbliche
 Art. 30
 Rappresentanza di una parte
@@ -449,7 +463,11 @@ Identità e volontà delle parti
 1
 La notaia o il notaio deve accertarsi dell'identità delle parti comparenti e annotare il
 risultato nella formula di documentazione pubblica.
+9
+
+210.300
 2
+
 Se la notaia o il notaio ritiene non capace d'intendere una persona, che deve fare
 una dichiarazione giuridicamente rilevante, si deve astenere dal collaborare. In caso
 di dubbio può procedere alla documentazione pubblica, aggiungendo alla relativa
@@ -473,10 +491,6 @@ o del notaio, alla fine dell'atto pubblico, che questo è stato portato a conosc
 stato sottoscritto da esse.
 2
 La notaia o il notaio aggiunge ad ogni formula di documentazione pubblica il luogo, la data, la sua firma ed il suo timbro.
-
-9
-
-210.300
 Art. 35
 Documentazione pubblica di deliberazioni
 1
@@ -502,7 +516,12 @@ Altre documentazioni pubbliche
 1
 La notaia o il notaio deve indicare, quale atto pubblico, la procedura o lo stato da
 documentare pubblicamente nel modo più preciso possibile in un verbale.
+
+10
+
+210.300
 2
+
 Il verbale deve contenere almeno:
 a)
 il nome della committente o del committente e il negozio notarile;
@@ -528,12 +547,7 @@ Art. 38
 Lingua
 1
 L'atto pubblico è ammesso in una lingua qualsiasi che la notaia o il notaio padroneggia a sufficienza.
-
-10
-
-210.300
 2
-
 La notaia o il notaio ricorre ad una traduttrice risp. ad un traduttore di fiducia a spese della relativa parte, se la parte non capisce a sufficienza la lingua utilizzata
 nell'atto pubblico o se l'atto pubblico viene steso in una lingua straniera o non usuale
 nel Cantone e se la notaia stessa o il notaio stesso non è in grado di tradurre in modo
@@ -559,7 +573,12 @@ Se una delle parti è muta, essa è tenuta a confermare apponendo la propria fir
 sull'atto pubblico che quest'ultimo corrisponde alla sua volontà.
 4
 Se una delle parti è sordomuta, fanno stato cumulativamente i capoversi 2 e 3.
+
+11
+
+210.300
 5
+
 Se una delle parti è cieca, prima della sottoscrizione deve dichiarare esplicitamente
 alla notaia o al notaio di aver capito esattamente il contenuto dell'atto pubblico che
 le è stato letto.
@@ -583,10 +602,6 @@ nella formula di documentazione pubblica mancano l'indicazione del luogo, la
 data o la firma della notaia o del notaio.
 2
 Restano riservate le prescrizioni del diritto federale.
-
-11
-
-210.300
 Art. 41
 Modifiche di atti
 1
@@ -606,23 +621,29 @@ Art. 42
 Diritto penale
 1
 La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero1).
+
+1)
+
+12
+
+RS 311.0
+
+210.300
 Art. 43
 Risarcimento danni
 1
 Per danni causati illecitamente nell'ambito di un'attività notarile risponde: *
 1.
 il Cantone per notai con patente e per gli ufficiali del registro fondiario;
-2.
-il circolo per i notai di circolo;
+2. * il Cantone per le notaie regionali e i notai regionali;
 3.
 il comune per i segretari comunali.
 2
 Per il resto, la responsabilità di diritto patrimoniale si conforma alle disposizioni
 della legge cantonale sulla responsabilità dello Stato. *
 3
-Il Cantone e i circoli si assicurano contro pretese di risarcimento danni sollevate
-nei loro confronti a causa dell'attività dei notai. Viene coassicurata la responsabilità
-personale di questi ultimi. *
+Il Cantone si assicura contro pretese di risarcimento danni sollevate nei suoi con fronti a causa dell'attività dei notai. Viene coassicurata la responsabilità personale
+dei notai. *
 4
 Il Governo fissa nell'ordinanza d'esecuzione 2) le esigenze minime per l'assicurazione, determinanti per tutte le notaie e tutti i notai.
 Art. 44
@@ -634,15 +655,6 @@ Responsabilità disciplinare
 1
 Chi in qualità di notaia o di notaio viola colpevolmente i doveri d'ufficio o infrange
 la reputazione dei notai, viene punito con sanzioni disciplinari.
-1)
-2)
-
-12
-
-RS 311.0
-CSC 210.350
-
-210.300
 Art. 46
 Misure disciplinari
 1
@@ -670,14 +682,25 @@ Il termine viene interrotto da ogni atto d'istruzione dell'autorità di vigilanz
 3
 L'azione disciplinare si prescrive in ogni caso cinque anni dopo il verificarsi del
 caso contestato.
+
+2)
+
+CSC 210.350
+
+13
+
+210.300
 4
+
 Se la violazione dei doveri d'ufficio costituisce un'azione passibile di pena, fa stato
 il termine di prescrizione più lungo previsto dal diritto penale.
 Art. 48
 Uso illecito del titolo ed esercizio illegale dell'attività di notaio
 1
-Chi si fregia illecitamente del titolo di "notaia o notaio" oppure di "notaia o notaio
-di circolo" oppure esercita illegalmente l'attività di notaia o notaio, viene punito dalla Commissione notarile con una multa fino a 5'000 franchi.
+Chi si fregia illecitamente del titolo di "notaia" rispettivamente "notaio" oppure di
+"notaia regionale" rispettivamente "notaio regionale" oppure esercita illegalmente
+l'attività di notaia o notaio, viene punito dalla Commissione notarile con una multa
+fino a 5 000 franchi. *
 
 9. Disposizioni finali
 Art. 49
@@ -690,24 +713,25 @@ Art. 50
 Atti normativi di esecuzione
 1
 Il Governo emana le necessarie disposizioni esecutive e su richiesta della Commissione notarile un regolamento d'esame.
-
-13
-
-210.300
 Art. 51
 
 Modifica del diritto previgente1)
 
+Art. 51a *
+Disposizioni transitorie
+1
+Con l'abrogazione del notariato di circolo, le notaie e i notai di circolo devono depositare presso la regione in questione, alla presenza di un membro della Commissione notarile, tutto ciò che è soggetto all'obbligo di conservazione.
+2
+Si può prescindere da questo atto, se una notaia regionale o un notaio regionale rileva, allo scopo di conservarlo, tutto ciò che è soggetto all'obbligo di deposito.
+3
+In ogni caso deve essere redatto un verbale di consegna e inviato alla Commissione
+notarile.
 Art. 52
 Referendum, entrata in vigore, diritto transitorio
 1
 La presente legge è soggetta a referendum facoltativo.
 2
 Il Governo stabilisce l'entrata in vigore 2) della presente legge.
-3
-Alle procedure in sospeso dinanzi alla Commissione notarile deve essere applicato
-il nuovo diritto. Fanno eccezione le procedure disciplinari, se il vecchio diritto risulta più favorevole per gli interessati.
-
 1)
 2)
 
@@ -716,6 +740,14 @@ il nuovo diritto. Fanno eccezione le procedure disciplinari, se il vecchio dirit
 Le modifiche del diritto previgente non vengono indicate.
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore con DG del
 1° feb. 2005 con effetto retroattivo al 1° gen. 2005.
+
+210.300
+3
+
+Alle procedure in sospeso dinanzi alla Commissione notarile deve essere applicato
+il nuovo diritto. Fanno eccezione le procedure disciplinari, se il vecchio diritto risulta più favorevole per gli interessati.
+
+15
 
 210.300
 
@@ -729,6 +761,35 @@ Decisione
 05.12.2006
 06.12.2006
 06.12.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+
+16
 
 Entrata in vigore
 01.01.2005
@@ -739,6 +800,33 @@ Entrata in vigore
 01.05.2007
 01.04.2007
 01.04.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -749,6 +837,33 @@ Art. 43 cpv. 2
 Art. 43 cpv. 3
 Art. 2 cpv. 3
 Art. 22 cpv. 1, a)
+Art. 1 cpv. 1
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 2
+Art. 2 cpv. 2
+Art. 3 cpv. 2
+Art. 4 cpv. 2
+Art. 4 cpv. 2, a)
+Art. 8 cpv. 1, a)
+Titolo 3.
+Art. 16
+Art. 16 cpv. 1
+Art. 16 cpv. 2
+Art. 16 cpv. 3
+Art. 16 cpv. 4
+Art. 16a
+Art. 16b
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 3
+Art. 18 cpv. 4
+Art. 43 cpv. 1, 2.
+Art. 43 cpv. 3
+Art. 48 cpv. 1
+Art. 51a
 
 Cambiamento
 prima versione
@@ -759,63 +874,249 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2006, 3312
 2006, 4572
 2006, 4885
 2006, 4885
-
-15
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
 
 210.300
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 2
+Art. 2 cpv. 2
 Art. 2 cpv. 3
+Art. 3 cpv. 2
+Art. 4 cpv. 2
+Art. 4 cpv. 2, a)
+Art. 8 cpv. 1, a)
 Art. 9
+Titolo 3.
+Art. 16
+Art. 16 cpv. 1
+Art. 16 cpv. 2
+Art. 16 cpv. 3
+Art. 16 cpv. 4
+Art. 16a
+Art. 16b
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 3
+Art. 18 cpv. 4
 Art. 22 cpv. 1, a)
 Art. 22 cpv. 2
 Art. 43 cpv. 1
+Art. 43 cpv. 1, 2.
 Art. 43 cpv. 2
 Art. 43 cpv. 3
-
-16
+Art. 43 cpv. 3
+Art. 48 cpv. 1
+Art. 51a
 
 Decisione
 18.10.2004
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+06.12.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 06.12.2006
 31.08.2006
-06.12.2006
-31.08.2006
+05.12.2006
+13.01.2015
 05.12.2006
 05.12.2006
-05.12.2006
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.01.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2007
 01.01.2008
 01.05.2007
+01.01.2016
 01.05.2007
 01.05.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 revisione totale
 modifica
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
+2015-006
+2015-006
+2015-006
+2015-006
 2006, 4885
+2015-006
+2015-006
+2015-006
+2015-006
 2006, 3312
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
+2015-006
 2006, 4885
 2006, 4572
--
+2015-006
+2015-006
+2015-006
+2015-006
+
+17
