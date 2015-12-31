@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.250"
 title: "Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39342/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245114/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7711"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Legge sulla costruzione di abitazioni a scopo sociale e sul
 miglioramento delle condizioni d'abitazione nella regione di
 montagna
-del 10 marzo 1985 (stato 1 gennaio 2007)
+del 10 marzo 1985 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 10 marzo 19851)
 
@@ -70,19 +70,19 @@ terzi
 I singoli contributi possono essere accordati a titolo di complemento a quelli della
 Confederazione oppure, se la stessa non ne versa, come aiuto indipendente.
 2
-Il Governo nei limiti del preventivo cantonale annuo decide in via definitiva l'asse gnazione di contributi del Cantone ai sensi dell'articolo 3 della presente legge. *
+Il Governo nei limiti del preventivo cantonale annuo decide in via definitiva l'assegnazione di contributi del Cantone ai sensi dell'articolo 3 della presente legge. *
 3
 Il contributo cantonale presuppone l'assegnazione di un aiuto da parte del comune
-o di terzi.
+o di terzi. Questo non vale in caso di miglioramenti delle condizioni d'abitazione
+nella regione di montagna. *
 4
-Il Gran Consiglio fissa il contributo di terzi e del comune nei limiti della capacità
-finanziaria.
+Il Gran Consiglio fissa il contributo di terzi e del comune. *
 Art. 5
 Finanziamento
 1
-Le spese risultanti al Cantone dalla presente legge devono essere finanziate me diante mezzi generali dello Stato.
+Le spese risultanti al Cantone dalla presente legge devono essere finanziate mediante mezzi generali dello Stato.
 2
-L'ordinanza d'esecuzione1) fissa l'importo massimo annuo dei contributi del Cantone ai sensi dell'articolo 3 della presente legge.
+L'ordinanza d'esecuzione2) fissa l'importo massimo annuo dei contributi del Cantone ai sensi dell'articolo 3 della presente legge.
 Art. 6
 Organizzazioni di utilità pubblica
 1
@@ -97,12 +97,11 @@ Le residenze secondarie e le abitazioni di vacanza sono escluse da contributi ai
 Art. 8
 Divieto di alienazione e di sottrazione alla destinazione
 1
-Per gli oggetti di abitazione per i quali vengono pretesi dei contributi giusta la presente legge, può essere stabilito un divieto di alienazione e di sottrazione alla destinazione limitato a un massimo di 25 anni. In tal caso un passaggio di proprietà è subordinato al consenso del Cantone e del comune di ubicazione oppure di terzi che
-ancora vi partecipano.
+Per gli oggetti di abitazione per i quali vengono pretesi dei contributi giusta la presente legge, può essere stabilito un divieto di alienazione e di sottrazione alla destinazione limitato a un massimo di 25 anni. In tal caso un passaggio di proprietà è subordinato al consenso dell'autorità, delle istituzioni o delle persone che hanno versato dei contributi. *
 2
 L'approvazione deve essere accordata se il nuovo proprietario nel contratto d'assunzione s'impegna ad assumersi senza riserve gli oneri e le condizioni collegati all'aiuto nella costruzione di abitazioni.
 
-1)
+2)
 
 2
 
@@ -140,7 +139,7 @@ Ipoteca legale
 1
 Per le pretese di restituzione ai sensi dell'articolo 11 della presente legge sussiste
 un'ipoteca legale degli enti di diritto pubblico giusta l'articolo 836 del codice civile
-svizzero,1) preceduta dagli oneri iscritti.
+svizzero,3) preceduta dagli oneri iscritti.
 2
 L'ipoteca deve essere iscritta nel registro fondiario.
 Art. 13
@@ -149,7 +148,7 @@ Menzioni nel registro fondiario
 I diritti di acquisto e di prelazione, i divieti di sottrazione alla destinazione e di
 alienazione, come pure altri oneri e altre condizioni devono essere menzionati nel registro fondiario quali restrizioni di diritto pubblico della proprietà.
 
-1)
+3)
 
 RS 210
 
@@ -161,16 +160,16 @@ Art. 14
 Entrata in vigore
 1
 La presente legge viene dichiarata in vigore dal Governo dopo la sua accettazione
-da parte del Popolo.1)
+da parte del Popolo.4)
 Art. 15
 Ordinanza d'esecuzione
 1
-Il Gran Consiglio emana un'ordinanza d'esecuzione. 2)
+Il Gran Consiglio emana un'ordinanza d'esecuzione.5)
 Art. 16
 Abrogazioni
 1
 Con l'entrata in vigore della presente legge viene abrogata la legge del 6 giugno
-19713) concernente il miglioramento delle condizioni d'abitazione nelle regioni di
+19716) concernente il miglioramento delle condizioni d'abitazione nelle regioni di
 montagna del Cantone dei Grigioni.
 Art. 17
 Disposizioni transitorie
@@ -178,9 +177,9 @@ Disposizioni transitorie
 Le domande presentate prima dell'entrata in vigore della presente legge devono essere evase giusta il diritto precedente, per quanto non venga presentata una domanda
 complementare.
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 4
 
@@ -194,21 +193,36 @@ Tabella modifiche - Secondo decisione
 Decisione
 10.03.1985
 31.08.2006
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.1986
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
 Art. 4 cpv. 2
+Art. 4 cpv. 3
+Art. 4 cpv. 4
+Art. 8 cpv. 1
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 3332
+2014-031
+2014-031
+2014-031
 
 5
 
@@ -218,20 +232,35 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 4 cpv. 2
+Art. 4 cpv. 3
+Art. 4 cpv. 4
+Art. 8 cpv. 1
 
 6
 
 Decisione
 10.03.1985
 31.08.2006
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.1986
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 3332
+2014-031
+2014-031
+2014-031
