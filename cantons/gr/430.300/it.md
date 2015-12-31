@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/51603/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242188/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza sul finanziamento del disavanzo delle istituzioni
 della formazione professionale e delle offerte di formazione
 continua * (Ordinanza sul disavanzo)
-del 5 febbraio 2008 (stato 1 gennaio 2015)
+del 5 febbraio 2008 (stato 1 gennaio 2016)
 
 emanata dal Governo il 5 febbraio 2008
 visto l'art. 45 della Costituzione cantonale1)
@@ -38,7 +38,7 @@ Nel contratto annuale vengono convenute le norme valide per l'anno d'esercizio s
 Art. 4
 Domanda di sussidi
 1
-Le domande di sussidi vanno inoltrate per iscritto all'ufficio che secondo l'ordinan za sulla formazione professionale e sulle offerte di formazione continua è competente per il settore in questione, allegando una proposta di accordo di prestazioni su mo dulo apposito e tutta la documentazione necessaria.
+Le domande di sussidi vanno inoltrate per iscritto all'ufficio che secondo l'ordinanza sulla formazione professionale e sulle offerte di formazione continua è competente per il settore in questione, allegando una proposta di accordo di prestazioni su modulo apposito e tutta la documentazione necessaria.
 
 1)
 
@@ -67,22 +67,22 @@ particolare la domanda di sussidio, gli elenchi degli apprendisti e delle classi
 orari delle lezioni.
 2
 Per tutti gli impiegati della scuola, vanno anche inoltrati gli organici, il genere e il
-numero di impieghi computabili, il quadro salariale, il volume di impiego, il mansio nario e i requisiti di formazione.
+numero di impieghi computabili, il quadro salariale, il volume di impiego, il mansionario e i requisiti di formazione.
 Art. 7 *
 Valutazione della sostanza e ammortamenti
 1
-Le valutazioni della sostanza e gli ammortamenti vanno effettuati secondo le disposizioni della legislazione sulla gestione finanziaria 1), nonché secondo le disposizioni
+Le valutazioni della sostanza e gli ammortamenti vanno effettuati secondo le disposizioni della legislazione sulla gestione finanziaria 2), nonché secondo le disposizioni
 di leggi speciali.
 Art. 8
 Dimensioni delle classi
 1
 Si deve mirare ad avere classi di 22 - 24 apprendisti.
 2
-Se sostenibile dal punto di vista pedagogico e possibile dal punto di vista organiz zativo, per ottenere classi di dimensioni economiche le scuole professionali di base
-devono unire parzialmente o totalmente anche classi di professioni affini e, rispetti vamente o, di diversi anni di apprendistato e specializzazioni.
+Se sostenibile dal punto di vista pedagogico e possibile dal punto di vista organizzativo, per ottenere classi di dimensioni economiche le scuole professionali di base
+devono unire parzialmente o totalmente anche classi di professioni affini e, rispettivamente o, di diversi anni di apprendistato e specializzazioni.
 3
-Su richiesta motivata, l'Ufficio può autorizzare la gestione di classi e gruppi di
-meno di dieci apprendisti. Le domande vanno inoltrate all'Ufficio almeno dieci giorni prima dell'inizio dell'anno scolastico.
+Su richiesta motivata, l'Ufficio può autorizzare la gestione di classi e gruppi di meno di dieci apprendisti. Le domande vanno inoltrate all'Ufficio almeno dieci giorni
+prima dell'inizio dell'anno scolastico.
 Art. 9 *
 Spese computabili
 1
@@ -91,7 +91,7 @@ presente ordinanza. Per il riconoscimento di altre spese per il personale, inclu
 prestazioni sociali, fanno stato per analogia le disposizioni dell'ordinanza cantonale
 sul personale, nonché le altre regolamentazioni applicate alla Scuola cantonale grigione.
 
-1)
+2)
 
 2
 
@@ -100,7 +100,7 @@ CSC 710.100, 710.110 e 710.200
 430.300
 2
 
-In merito al riconoscimento dal punto di vista del diritto a contributi di un'attribu zione soggettiva a una classe superiore o inferiore ai sensi della legislazione cantonale sul personale decide il Dipartimento su richiesta dell'istituto, dopo aver sentito
+In merito al riconoscimento dal punto di vista del diritto a contributi di un'attribuzione soggettiva a una classe superiore o inferiore ai sensi della legislazione cantonale sul personale decide il Dipartimento su richiesta dell'istituto, dopo aver sentito
 l'Ufficio cantonale del personale.
 3
 Sono computabili quale materiale didattico i mezzi d'insegnamento utilizzati per
@@ -138,7 +138,7 @@ formazione.
 2
 Gli apprendisti provenienti da Cantoni con i quali non esiste un accordo sui reciproci contributi alle spese di formazione, rispettivamente i quali non rilasciano una
 garanzia di assunzione delle spese, pagano una tassa scolastica conformemente alla
-rispettiva aliquota del vigente Accordo intercantonale sui contributi alle spese di for mazione, più eventuali tasse scolastiche e per i corsi.
+rispettiva aliquota del vigente Accordo intercantonale sui contributi alle spese di formazione, più eventuali tasse scolastiche e per i corsi.
 
 3
 
@@ -155,27 +155,9 @@ Sussidi edilizi
 Le domande per sussidi edilizi vanno inoltrate all'Ufficio.
 
 2. Ripartizione dei sussidi d'esercizio tra i comuni
-Art. 15
-Ripartizione dei sussidi d'esercizio dei comuni
-1
-I sussidi dei comuni al disavanzo d'esercizio di formazioni transitorie, scuole professionali di base e della Scuola specializzata per l'industria alberghiera dei Grigioni
-vengono distribuiti come segue tra i comuni, in considerazione della capacità finan ziaria e in rapporto al numero di abitanti:
-a)
-Gruppo di capacità finanziaria 5: per abitante 1 quota
-b)
-Gruppo di capacità finanziaria 4: per abitante 1,5 quote
-c)
-Gruppo di capacità finanziaria 3: per abitante 2 quote
-d)
-Gruppo di capacità finanziaria 2: per abitante 2,5 quote
-e)
-Gruppo di capacità finanziaria 1: per abitante 3 quote
-2
-Quale base per il numero di abitanti dei comuni vale l'ultima statistica federale dello stato annuale della popolazione (ESPOP) disponibile. Per il calcolo delle quote è
-determinante l'attribuzione al gruppo di capacità finanziaria nell'anno d'esercizio delle scuole.
-3
-Nel corso del primo trimestre, il Dipartimento richiede ai comuni anticipi pari al
-massimo all'80 per cento delle spese residue presunte.
+Art. 15 *
+
+…
 
 3. Disposizioni finali
 Art. 16
@@ -185,23 +167,14 @@ I seguenti atti normativi sono abrogati:
 1.
 Istruzioni concernenti la gestione scolastica delle istituzioni della formazione
 professionale nel Cantone dei Grigioni del 19 dicembre 1995 (CSC
-430.025)1);
+430.025)3);
 2.
 Ordinanza sul sovvenzionamento di istituzioni della formazione professionale
 nel Cantone dei Grigioni, con appendici, del 19 dicembre 1995 (CSC
-430.400)2).
-1)
-2)
-
-4
-
-AGS 1995, 3532 e AGS 1998, 4203
-AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 e AGS 2001, FUC 4210
-
-430.300
+430.400)4).
 Art. 17
 
-Modifica del diritto previgente3)
+Modifica del diritto previgente5)
 
 Art. 18
 Entrata in vigore
@@ -209,10 +182,14 @@ Entrata in vigore
 La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2008.
 
 3)
+4)
+5)
 
+4
+
+AGS 1995, 3532 e AGS 1998, 4203
+AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 e AGS 2001, FUC 4210
 Le modifiche del diritto previgente non vengono indicate.
-
-5
 
 430.300
 
@@ -222,29 +199,33 @@ Decisione
 25.09.2012
 18.12.2012
 28.10.2014
-
-6
+30.06.2015
 
 Entrata in vigore
 01.01.2008
 01.12.2012
 01.08.2013
 01.01.2015
+01.01.2016
 
 Elemento
 atto normativo
 Art. 7
 Art. 9
 titolo dell'atto normativo
+Art. 15
 
 Cambiamento
 prima versione
 revisione totale
 revisione totale
 modifica
+abrogazione
 
 Rimando AGS
--
+2015-021
+
+5
 
 430.300
 
@@ -254,29 +235,33 @@ atto normativo
 titolo dell'atto normativo
 Art. 7
 Art. 9
+Art. 15
+
+6
 
 Decisione
 05.02.2008
 28.10.2014
 25.09.2012
 18.12.2012
+30.06.2015
 
 Entrata in vigore
 01.01.2008
 01.01.2015
 01.12.2012
 01.08.2013
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
 revisione totale
 revisione totale
+abrogazione
 
 Rimando AGS
--
-
-7
+2015-021
 
 430.300-A1
 
