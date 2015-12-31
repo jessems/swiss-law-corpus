@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "371.112"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/1706/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/2179/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1458"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Bestattungswesen
 
 (Bestattungsverordnung)
 
-Vom 11.11.2009 (Stand 01.01.2013)
+Vom 11.11.2009 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GschG) vom 24. Januar 1991[^1], Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998[^2], Art. 36 der Zivilstandsverordnung (ZStV) vom 28. April 2004[^3], Art. 38 Abs. 2 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970[^4], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5] und § 47 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^6], \*
+gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GschG) vom 24. Januar 1991[^1], Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998[^2], Art. 36 der Zivilstandsverordnung (ZStV) vom 28. April 2004[^3], Art. 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^4], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5] und § 47 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^6], \*
 
 beschliesst:
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### § 10c \* Ausstellung von Leichenpässen
 
-<sup>1</sup> Die gemäss Art. 16 Abs. 3 der Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland vom 17. Juni 1974[^7] zu bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene ist das Zivilstandsamt Wettingen zuständig.
+<sup>1</sup> Die gemäss Art. 70 Abs. 1 der Verordnung über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)[^7] vom 29. April 2015 zu bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene ist das Zivilstandsamt Wettingen zuständig. \*
 
 <sup>2</sup> Leichenpässe werden nur für im Kanton Aargau verstorbene Personen ausgestellt. Für Personen mit letztem Wohnsitz im Kanton Aargau, die ausserkantonal in der Schweiz verstorben sind, kann ein Leichenpass ausgestellt werden, wenn eine in Pflicht genommene Bestatterin oder ein in Pflicht genommener Bestatter das Einsargungs- und Versiegelungsprotokoll erstellt; zuständig ist das Zivilstandsamt am letzten Wohnsitz im Kanton Aargau.
 
@@ -172,6 +172,8 @@ Dr. Grünenfelder
 | 14.11.2012 | 01.01.2013 | § 10a | eingefügt | 2012/7-33 |
 | 14.11.2012 | 01.01.2013 | § 10b | eingefügt | 2012/7-33 |
 | 14.11.2012 | 01.01.2013 | § 10c | eingefügt | 2012/7-33 |
+| 25.10.2015 | 01.01.2016 | Ingress | geändert | 2015/6-20 |
+| 25.10.2015 | 01.01.2016 | § 10c Abs. 1 | geändert | 2015/6-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -179,10 +181,12 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
 | Ingress | 14.11.2012 | 01.01.2013 | geändert | 2012/7-33 |
+| Ingress | 25.10.2015 | 01.01.2016 | geändert | 2015/6-20 |
 | Titel 4<sup>bis</sup>. | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
 | § 10a | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
 | § 10b | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
 | § 10c | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
+| § 10c Abs. 1 | 25.10.2015 | 01.01.2016 | geändert | 2015/6-20 |
 
 [^1]: SR 814.20
 [^2]: SR 814.201
@@ -190,4 +194,4 @@ Dr. Grünenfelder
 [^4]: SR 818.101
 [^5]: SAR 271.200
 [^6]: SAR 301.100
-[^7]: SR 818.61
+[^7]: SR 818.101.1
