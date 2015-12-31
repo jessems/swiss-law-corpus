@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.14"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6655/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Einführung des Bundesgesetzes
 über die Krankenversicherung
 (EG zum KVG)
-vom 14. September 2009 (Stand 1. Januar 2015)
+vom 14. September 2009 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung1),
@@ -146,7 +146,8 @@ Das zuständige Departement vollzieht die Bundesgesetzgebung über die
 Krankenversicherung, soweit nicht andere Stellen zuständig sind.
 2
 
-Das Departement Gesundheit übt die Aufsicht über den Vollzug dieses Gesetzes aus.
+Das Departement Gesundheit und Soziales übt die Aufsicht über den
+Vollzug dieses Gesetzes aus. *
 Art. 6
 
 d) Ausgleichskasse
@@ -413,7 +414,21 @@ Das massgebende Einkommen entspricht dem quellensteuerpflichtigen Einkommen.
 3
 
 Das quellensteuerpflichtige Einkommen wird in die Kaufkraft des Wohnsitzstaates umgerechnet. Massgebend ist der vom Bund jährlich bestimmte Umrechnungsfaktor je Mitgliedstaat der Europäischen Union, für Island und Norwegen.2)
+
+1)
+
+V des EDI über die Durchschnittsprämie in der Krankenversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
+2)
+V des EDI über die Preisniveauindizes und die Minimalprämien für den Anspruch der
+Prämienverbilligung in der Europäischen Gemeinschaft, in Island oder Norwegen
+(SR 832.112.51)
+
+7
+
+833.14
 Art. 19
+
+Ausserrhodische Gesetzessammlung
 
 Massgebendes Einkommen
 
@@ -423,31 +438,13 @@ Das massgebende Einkommen entspricht dem steuerbaren Einkommen
 nach der letzten rechtskräftigen ausserrhodischen Steuerveranlagung,
 1.
 
+2.
+
 zuzüglich:
 a)
 der Beiträge an die Säule 3a von Personen, die einer Vorsorgeeinrichtung nach Art. 80 des Bundesgesetzes über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge3) angehören;
-
-1)
-
-V des EDI über die Durchschnittsprämie in der Krankenversicherung für die Berechnung der Ergänzungsleistungen (SR 831.309.1)
-V des EDI über die Preisniveauindizes und die Minimalprämien für den Anspruch der
-Prämienverbilligung in der Europäischen Gemeinschaft, in Island oder Norwegen
-(SR 832.112.51)
-3)
-BVG (SR 831.40)
-2)
-
-7
-
-833.14
-
-Ausserrhodische Gesetzessammlung
-
+Alters-, Hinterlassenen- und Invalidenvorsorge1) angehören;
 b)
-
-2.
-
 des vom Regierungsrat festgelegten Betrages an die Säule 3a
 von Personen, die keiner Vorsorgeeinrichtung nach Art. 80 BVG
 angehören;
@@ -456,9 +453,9 @@ der vom Regierungsrat festgelegten Einkaufsbeiträge an Einrichtungen der berufl
 d)
 des vom Regierungsrat festgelegten Liegenschaftsaufwandes;
 e)
-der Einkünfte gemäss Bundesgesetz gegen die Schwarzarbeit1);
+der Einkünfte gemäss Bundesgesetz gegen die Schwarzarbeit2);
 f)
-der Vorjahresverluste nach Art. 33 Abs. 1 des Steuergesetzes2);
+der Vorjahresverluste nach Art. 33 Abs. 1 des Steuergesetzes3);
 g)
 des vom Regierungsrat festgelegten Prozentsatzes des steuerbaren Vermögens.
 abzüglich Fr. 5 500.- je Kind oder in Ausbildung stehender Person bis
@@ -481,6 +478,21 @@ Art. 20
 
 Weicht das massgebende Einkommen wesentlich von dem der Berechnung der Prämienverbilligung zugrundeliegenden Einkommen ab, kann innert sechs Monaten nach Rechtskraft der ausserrhodischen Steuerveranlagung ein Antrag auf Nachvergütung gestellt oder von Amtes wegen eine
 Rückerstattung eingeleitet werden.
+
+1)
+2)
+3)
+
+8
+
+BVG (SR 831.40)
+BGSA (SR 822.41)
+StG (bGS 621.11)
+
+Ausserrhodische Gesetzessammlung
+
+833.14
+
 2
 
 Die Ausgleichskasse berechnet das massgebende Einkommen auf Antrag
@@ -496,19 +508,7 @@ zurückerstattet.
 2
 
 Die Ausgleichskasse fordert Prämienverbilligungen, die zu Unrecht ausgerichtet worden sind, spätestens nach fünf Jahren seit der Auszahlung zurück.
-1)
-2)
-
-8
-
-BGSA (SR 822.41)
-StG (bGS 621.11)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 22
-
-833.14
 
 Verwirkung des Anspruchs
 
@@ -552,6 +552,16 @@ Das zuständige Departement, die Ausgleichskasse und die Versicherer
 vereinbaren das Verfahren der Auszahlung durch Verträge. Kommt ein Vertrag nicht zustande, legt der Regierungsrat nach Anhören der Beteiligten das
 Verfahren der Auszahlung fest.
 
+1)
+
+Art. 66 KVG
+
+9
+
+833.14
+
+Ausserrhodische Gesetzessammlung
+
 IV. Rechtspflege
 Art. 25
 
@@ -567,16 +577,7 @@ Versicherungspflicht kommt keine aufschiebende Wirkung zu.
 
 Das Einspracheverfahren ist kostenlos.
 
-1)
-
-Art. 66 KVG
-
-9
-
-833.14
 Art. 26
-
-Ausserrhodische Gesetzessammlung
 
 Rekurs
 
@@ -610,7 +611,18 @@ Partei aus ihrer Berufsgruppe zu bezeichnenden, fachkundigen Schiedsperson zusam
 Unterlässt es eine Partei, fristgerecht eine Schiedsperson zu bezeichnen,
 welche diesen Anforderungen entspricht, so wird eine solche vom Direktor
 des Departements Gesundheit ernannt. *
+
+1)
+
+10
+
+VRPG (bGS 143.1)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 28
+
+833.14
 
 Verfahren
 
@@ -630,21 +642,8 @@ Art. 29
 
 Bei Inkrafttreten dieses Gesetzes hängige Gesuche um Prämienverbilligung und hängige Beschwerden gegen Einspracheentscheide werden nach
 neuem Recht beurteilt.
-
-1)
-2)
-
-10
-
-VRPG (bGS 143.1)
-bGS 234.3
-
-Ausserrhodische Gesetzessammlung
-
 Art. 30
 1
-
-833.14
 
 Aufhebung bisherigen Rechts
 
@@ -668,8 +667,9 @@ Dieses Gesetz untersteht dem fakultativen Referendum.3).
 
 Der Regierungsrat bestimmt das Inkrafttreten.4).
 
-1)
+2)
 
+bGS 234.3
 bGS 833.14 (lf. Nr. 591)
 bGS 833.112 (lf. Nr. 1066)
 3)
@@ -677,6 +677,7 @@ Die Referendumsfrist ist am 17. November 2009 unbenützt abgelaufen (Abl. 2009,
 S. 1667)
 4)
 1. Januar 2010 (RRB vom 15. Dezember 2009, Abl. 2009; S. 1667)
+1)
 2)
 
 11
@@ -690,6 +691,7 @@ Beschluss
 13.09.2010
 13.09.2010
 16.06.2014
+11.05.2015
 
 12
 
@@ -697,13 +699,16 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2015
+01.01.2016
 
 Element
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 11 Abs. 2
+Art. 5 Abs. 2
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -712,6 +717,7 @@ Lf. Nr. / Abl.
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
 1266 / 2014, S. 688
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -719,16 +725,19 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 5 Abs. 2
 Art. 11 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 
 Beschluss
+11.05.2015
 16.06.2014
 13.09.2010
 13.09.2010
 
 Inkrafttreten
+01.01.2016
 01.01.2015
 01.01.2011
 01.01.2011
@@ -737,8 +746,10 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
 1266 / 2014, S. 688
 1173 / 2010, S. 1124
 1173 / 2010, S. 1124
