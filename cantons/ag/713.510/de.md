@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.510"
 title: "Dekret über die Beiträge an die Raumplanung"
 lang: "de"
-version: "2011-12-26"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/1358/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/2197/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1018"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dekret<br>über die Beiträge an die Raumplanung
 
-Vom 15.11.1994 (Stand 26.12.2011)
+Vom 15.11.1994 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf die §§ 12, 13 Abs. 3 und 40 Abs. 6 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
+gestützt auf die §§ 12, 13 Abs. 3, 40 Abs. 6 und 54a Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
 
 beschliesst:
 
@@ -42,9 +42,9 @@ beschliesst:
 
 <sup>5</sup> Der kantonale Grundkostenbeitrag je regionalem Planungsverband darf nicht höher sein als die durch den Verband selbst aufgebrachten Mittel. Andernfalls wird der kantonale Beitrag zu Gunsten der übrigen Verbände entsprechend reduziert.
 
-###### § 2 Beiträge an kommunale Nutzungsplanungen
+###### § 2 Beiträge an kommunale Planungen \*
 
-<sup>1</sup> Der Kanton gewährt einen Beitrag von 17 % an die allgemeine Nutzungsplanung (Zonenplanung). Ebenso kann er Gestaltungsplanungen von übergeordnetem Interesse unterstützen.
+<sup>1</sup> Der Kanton gewährt einen Beitrag von 5 % an die Erarbeitung des Kommunalen Gesamtplans Verkehr. \*
 
 <sup>2</sup> Er gewährt einen Beitrag von 50 % an die allgemeine Nutzungsplanung, wenn diese aufgrund eines beabsichtigten oder durchgeführten Gemeindezusammenschlusses neu erstellt wird. \*
 
@@ -65,6 +65,8 @@ beschliesst:
 <sup>1</sup> Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt 8 Tage nach der Publikation in Kraft.
 
 <sup>2</sup> Es findet nur Anwendung auf Gesuche, die ab diesem Zeitpunkt eingereicht werden.
+
+<sup>2<sup>bis</sup></sup> Für Gesuche um Beiträge an kommunale Planungen gemäss § 2 Abs. 1, die vor dem 1. Januar 2016 eingereicht worden sind, gilt bisheriges Recht. \*
 
 <sup>3</sup> Es werden aufgehoben:
 
@@ -95,6 +97,10 @@ Bd. 14 S. 701
 | 08.11.2011 | 26.12.2011 | Ingress | geändert | 2011/6-20 |
 | 08.11.2011 | 26.12.2011 | § 2a | eingefügt | 2011/6-20 |
 | 08.11.2011 | 26.12.2011 | § 3 Abs. 1 | geändert | 2011/6-20 |
+| 08.12.2015 | 01.01.2016 | Ingress | geändert | 2015/6-34 |
+| 08.12.2015 | 01.01.2016 | § 2 | Titel geändert | 2015/6-34 |
+| 08.12.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | 2015/6-34 |
+| 08.12.2015 | 01.01.2016 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-34 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -102,10 +108,14 @@ Bd. 14 S. 701
 |---|---|---|---|---|
 | Erlass | 15.11.1994 | 27.12.1994 | Erstfassung | Bd. 14 S. 701 |
 | Ingress | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
+| Ingress | 08.12.2015 | 01.01.2016 | geändert | 2015/6-34 |
 | § 1 | 24.11.1998 | 01.01.2000 | totalrevidiert | 1998 S. 269 |
+| § 2 | 08.12.2015 | 01.01.2016 | Titel geändert | 2015/6-34 |
+| § 2 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | 2015/6-34 |
 | § 2 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | 2009 S. 276 |
 | § 2a | 08.11.2011 | 26.12.2011 | eingefügt | 2011/6-20 |
 | § 3 Abs. 1 | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
+| § 4 Abs. 2<sup>bis</sup> | 08.12.2015 | 01.01.2016 | eingefügt | 2015/6-34 |
 
 [^1]: SAR 713.100
 [^2]: AGS Bd. 6 S. 69
