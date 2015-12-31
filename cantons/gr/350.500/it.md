@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51985/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51988/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'esecuzione giudiziaria nel Cantone dei Grigioni
 (LEG)
-del 27 agosto 2009 (stato 1 gennaio 2013)
+del 27 agosto 2009 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale 2); visto il messaggio del Governo del
@@ -120,10 +120,10 @@ Cantone.
 Art. 7 *
 Assunzione delle spese
 1
-Le spese dell'esecuzione delle pene detentive sono a carico del Cantone.
+Le spese dell'esecuzione delle pene detentive e delle misure penali sono a carico
+del Cantone, per quanto non siano gli interessati o terzi ad assumersi le spese. *
 2
-Le spese d'esecuzione di misure sono a carico del comune nel quale gli interessati
-avevano l'ultimo domicilio o l'ultima dimora, per quanto non siano terzi ad assumer si le spese.
+…*
 3
 Il tribunale giudicante o l'Ufficio possono obbligare i condannati in buone condizioni finanziarie a partecipare alle spese d'esecuzione.
 Art. 8
@@ -783,6 +783,8 @@ Decisione
 16.06.2010
 07.12.2011
 07.12.2011
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.2010
@@ -797,6 +799,8 @@ Entrata in vigore
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -811,6 +815,8 @@ Art. 18
 Art. 20 cpv. 2
 Art. 13 cpv. 1, i)
 Art. 17 cpv. 4
+Art. 7 cpv. 1
+Art. 7 cpv. 2
 
 Cambiamento
 prima versione
@@ -825,6 +831,8 @@ revisione totale
 modifica
 modifica
 modifica
+modifica
+abrogazione
 
 Rimando AGS
 2010, 2403
@@ -835,7 +843,8 @@ Rimando AGS
 2010, 2403
 2010, 2403
 2010, 2403
--
+2014-031
+2014-031
 
 17
 
@@ -847,6 +856,8 @@ atto normativo
 Art. 5 cpv. 3
 Art. 5 cpv. 4
 Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 2
 Art. 13 cpv. 1, c)
 Art. 13 cpv. 1, i)
 Art. 16
@@ -863,6 +874,8 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+18.11.2014
+18.11.2014
 16.06.2010
 07.12.2011
 16.06.2010
@@ -877,6 +890,8 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2013
 01.01.2011
@@ -892,6 +907,8 @@ modifica
 introduzione
 revisione totale
 modifica
+abrogazione
+modifica
 modifica
 revisione totale
 modifica
@@ -904,6 +921,8 @@ Rimando AGS
 2010, 2403
 2010, 2403
 2010, 2403
+2014-031
+2014-031
 2010, 2403
 2010, 2403
 2010, 2403

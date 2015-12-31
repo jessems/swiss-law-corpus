@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51985/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51988/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'execuziun giudiziala en il chantun
 Grischun (lescha davart l'execuziun giudiziala; LExeG)
-dals 27-08-2009 (versiun dals 01-01-2013)
+dals 27-08-2009 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -142,12 +142,11 @@ d'ina utilisaziun croda al chantun.
 Art. 7 *
 Adossament dals custs
 1
-Ils custs da l'execuziun dals chastis che priveschan da la libertad van a quint dal
-chantun.
+Ils custs d'execuziun da chastis da retenziun e da mesiras penalas van a quint dal
+chantun, nun che las persunas pertutgadas u che terzas persunas surpiglian il
+pajament. *
 2
-Ils custs da l'execuziun da mesiras van a quint da la vischnanca, en la quala las
-persunas pertutgadas avevan lur ultim domicil u lur ultima dimora, uschenavant che
-betg las persunas pertutgadas u terzas persunas na stattan bunas per il pajament.
+…*
 3
 Persunas sentenziadas en bunas relaziuns finanzialas pon vegnir obligadas da la
 dretgira sentenzianta u da l'uffizi da sa participar als custs d'execuziun.
@@ -170,15 +169,14 @@ l'externat sco er da l'alloschi e da la lavur en l'externat;
 c)
 surpiglia ils custs da las contribuziuns per assicuranzas socialas e per
 assicuranzas da malsauns sco er las franschisas e las resalvas persunalas;
-
+d)
+surpiglia ils custs per mesiras spezialas da la furmaziun supplementara e per il
+repatriament, uschenavant che quai è pussaivel e raschunaivel per ella;
 3
 
 350.500
-d)
 e)
 
-surpiglia ils custs per mesiras spezialas da la furmaziun supplementara e per il
-repatriament, uschenavant che quai è pussaivel e raschunaivel per ella;
 surpiglia ils custs da tractaments ambulants ch'èn vegnids ordinads
 giudizialmain u uffizialmain, nun che quests custs vegnian surpigliads da
 terzas persunas u da la vischnanca, en la quala la persuna pertutgada aveva ses
@@ -231,7 +229,7 @@ Instituziuns da l'execuziun da chastis e da mesiras
 Il chantun maina las instituziuns ch'èn necessarias per exequir ils chastis che
 priveschan da la libertad e las mesiras. Il cussegl grond procura en atgna cumpetenza
 per la construcziun e per il mantegniment da questas instituziuns tenor las
-prescripziuns dal cudesch penal2) e da las cunvegnas interchantunalas.
+prescripziuns dal cudesch penal3) e da las cunvegnas interchantunalas.
 2
 La regenza fa las cunvegnas necessarias cun auters chantuns en il rom da la
 planisaziun interchantunala d'instituziuns per il cundiever da las atgnas instituziuns e
@@ -273,7 +271,7 @@ Lur dretgs constituziunals e legals dastgan vegnir restrenschids mo uschenavant,
 che la privaziun da la libertad e che la vita cuminaivla en l'instituziun d'execuziun
 pretendan quai.
 
-2)
+3)
 
 CS 311.0
 
@@ -943,6 +941,8 @@ Conclus
 16-06-2010
 07-12-2011
 07-12-2011
+18-11-2014
+18-11-2014
 
 18
 
@@ -959,6 +959,8 @@ Entrada en vigur
 01-01-2011
 01-01-2013
 01-01-2013
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -973,6 +975,8 @@ Art. 18
 Art. 20 al. 2
 Art. 13 al. 1, i)
 Art. 17 al. 4
+Art. 7 al. 1
+Art. 7 al. 2
 
 Modificaziun
 emprima versiun
@@ -987,6 +991,8 @@ revisiun totala
 midada
 midada
 midada
+midada
+aboliziun
 
 Publicaziun en la CUL
 2010, 2403
@@ -997,7 +1003,8 @@ Publicaziun en la CUL
 2010, 2403
 2010, 2403
 2010, 2403
--
+2014-031
+2014-031
 
 350.500
 
@@ -1007,6 +1014,8 @@ relasch
 Art. 5 al. 3
 Art. 5 al. 4
 Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
 Art. 13 al. 1, c)
 Art. 13 al. 1, i)
 Art. 16
@@ -1021,6 +1030,8 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+18-11-2014
+18-11-2014
 16-06-2010
 07-12-2011
 16-06-2010
@@ -1035,6 +1046,8 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
+01-01-2016
 01-01-2011
 01-01-2013
 01-01-2011
@@ -1050,6 +1063,8 @@ midada
 integraziun
 revisiun totala
 midada
+aboliziun
+midada
 midada
 revisiun totala
 midada
@@ -1062,6 +1077,8 @@ Publicaziun en la CUL
 2010, 2403
 2010, 2403
 2010, 2403
+2014-031
+2014-031
 2010, 2403
 2010, 2403
 2010, 2403
