@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "213.121"
 title: "Gesetz über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/213.121/versions/607/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/213.121/versions/979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2264"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über d
 
 (EG zum BewG)
 
-vom 26.04.1987 (Stand 01.01.2011)
+vom 26.04.1987 (Stand 01.01.2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -38,13 +38,13 @@ beschliesst:
 
 ###### Art. 2 Bewilligungsbehörde (Art. 15 Abs. 1 lit. a BewG)
 
-<sup>1</sup> Das Departement Volks- und Landwirtschaft entscheidet über die Bewilligungspflicht, die Bewilligung und den Widerruf einer Bewilligung oder Auflage.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft entscheidet über die Bewilligungspflicht, die Bewilligung und den Widerruf einer Bewilligung oder Auflage. \*
 
 ###### Art. 3 Beschwerdeberechtigte Behörde (Art. 15 Abs. 1 lit. b BewG)
 
 <sup>1</sup> Als beschwerdeberechtigte Behörde, die auch den Widerruf einer Bewilligung verlangen kann, wird der Obergerichtspräsident bezeichnet.
 
-<sup>2</sup> Das Departement Sicherheit und Justiz kann die Einleitung eines Strafverfahrens verlangen und auf Beseitigung des rechtswidrigen Zustandes klagen.
+<sup>2</sup> Das Departement Inneres und Sicherheit kann die Einleitung eines Strafverfahrens verlangen und auf Beseitigung des rechtswidrigen Zustandes klagen. \*
 
 ###### Art. 4 Beschwerdeinstanz (Art. 15 Abs. 1 lit. c BewG)
 
@@ -54,7 +54,7 @@ beschliesst:
 
 ###### Art. 5 Gesuche (Art. 17 BewG)
 
-<sup>1</sup> Gesuche um Bewilligung oder um Abklärung der Bewilligungspflicht sind schriftlich und begründet dem Departement Volks- und Landwirtschaft einzureichen. Dieses ist berechtigt, weitere Unterlagen zu verlangen und die erforderlichen Erhebungen durchzuführen. \*
+<sup>1</sup> Gesuche um Bewilligung oder um Abklärung der Bewilligungspflicht sind schriftlich und begründet dem Departement Bau und Volkswirtschaft einzureichen. Dieses ist berechtigt, weitere Unterlagen zu verlangen und die erforderlichen Erhebungen durchzuführen. \*
 
 <sup>2</sup> … \*
 
@@ -100,6 +100,9 @@ Lf. Nr. / Abl. 251
 | 23.05.2005 | 01.02.2006 | Art. 5 Abs. 3 | geändert | 920 / 2005, S. 134 |
 | 23.05.2005 | 01.02.2006 | Art. 5 Abs. 4 | geändert | 920 / 2005, S. 134 |
 | 13.09.2010 | 01.01.2011 | Art. 7 Abs. 1 | geändert | 1173 / 2010, S. 1124 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -108,7 +111,10 @@ Lf. Nr. / Abl. 251
 | Erlass | 26.04.1987 | 01.01.1988 | Erstfassung | 251 |
 | Art. 1 Abs. 1, 1. | 23.05.2005 | 01.02.2006 | aufgehoben | 920 / 2005, S. 134 |
 | Art. 1 Abs. 2 | 23.05.2005 | 01.02.2006 | eingefügt | 920 / 2005, S. 134 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 1 | 23.05.2005 | 01.02.2006 | geändert | 920 / 2005, S. 134 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 2 | 23.05.2005 | 01.02.2006 | aufgehoben | 920 / 2005, S. 134 |
 | Art. 5 Abs. 3 | 23.05.2005 | 01.02.2006 | geändert | 920 / 2005, S. 134 |
 | Art. 5 Abs. 4 | 23.05.2005 | 01.02.2006 | geändert | 920 / 2005, S. 134 |
