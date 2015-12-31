@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.111"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82796/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/82798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16775"
 format: "pdf-layout"
 ---
@@ -81,7 +81,7 @@ Der Regierungsrat erlässt auf Antrag des Erziehungsrats ein Rahmenkonzept zur Q
 | b) Freifächer (eine bis drei Lektionen) | Fr. 50.-- bis Fr. 200.--, |
 | c) Spezialunterrichtsangebote | je nach Aufwand. |
 
-###### § 9 Prüfungsgebühren
+###### § 9[^3] Prüfungsgebühren
 
 <sup>1</sup> Die Gebühren für die Abschlussprüfungen an allen Mittelschulen werden wie folgt festgelegt:
 
@@ -90,7 +90,7 @@ Der Regierungsrat erlässt auf Antrag des Erziehungsrats ein Rahmenkonzept zur Q
 | b) Fachmittelschulausweis | Fr. 200.--, |
 | c) Fachmaturitätsprüfung | Fr. 200.--. |
 
-<sup>2</sup> Die Mittelschulen haben 70 % der Prüfungsgebühren vor Beginn der Prüfungen der kantonalen Finanzverwaltung zu überweisen, unter gleichzeitiger Information des Bildungsdepartements.
+<sup>2</sup> Die Mittelschulen haben 70 % der Prüfungsgebühren vor Beginn der Prüfungen dem Amt für Finanzen zu überweisen, unter gleichzeitiger Information des Bildungsdepartements.
 
 <sup>3</sup> Die Gebühr für eine ausserordentliche Aufnahmeprüfung oder für den Aufwand, der entsteht, wenn sich jemand während der Aufnahmeprüfung zurückzieht oder nach derselben auf den Mittelschuleintritt verzichtet, beträgt Fr. 100.--.
 
@@ -102,15 +102,16 @@ Die kantonalen Mittelschulen haben die Kursgebühren für fakultative Unterricht
 
 ###### § 11 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) vom 1. Oktober 1973[^3] aufgehoben.
+Mit dem Inkrafttreten dieses Beschlusses wird der Regierungsratsbeschluss über den Vollzug der Gesetzgebung über die Mittelschulen (Mittelschulstatut) vom 1. Oktober 1973[^4] aufgehoben.
 
 ###### § 12 Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.[^4]
+<sup>1</sup> Dieser Beschluss tritt rückwirkend auf den 1. August 2009 in Kraft.[^5]
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 22-73 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60h).
 [^2]: SRSZ 623.110.
-[^3]: GS 16-339.
-[^4]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^3]: Abs. 2 in der Fassung vom 9. Dezember 2015.
+[^4]: GS 16-339.
+[^5]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
