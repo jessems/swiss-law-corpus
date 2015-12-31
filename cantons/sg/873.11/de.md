@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1810/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/1987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-vom 18.09.2001 (Stand 01.11.2014)
+vom 18.09.2001 (Stand 01.01.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -27,15 +27,15 @@ als Verordnung:[^2]
 
 ###### Art. 1 Sitz
 
-<sup>1</sup> Sitz der Gebäudeversicherungsanstalt ist die politische Gemeinde St.Gallen.
+<sup>1</sup> Sitz der Gebäudeversicherung ist die politische Gemeinde St.Gallen.\*
 
 ###### Art. 2 Organe a) Verwaltung
 
 <sup>1</sup> Die Verwaltung besorgt alle Geschäfte, die nicht einem anderen Organ zugewiesen sind.
 
-<sup>2</sup> Der Verwaltung steht eine Direktion vor. Sie vertritt die Anstalt nach aussen, soweit Gesetz, Verordnung und Geschäftsreglement nichts anderes bestimmen.
+<sup>2</sup> Der Verwaltung steht die Direktion vor. Sie vertritt die Gebäudeversicherung nach aussen, soweit Gesetz, Verordnung und Geschäftsreglement nichts anderes bestimmen.\*
 
-<sup>3</sup> Für das Personal der Anstalt gelten die Vorschriften des Staatsverwaltungsgesetzes vom 16. Juni 1994.[^3]
+<sup>3</sup> Für das Personal der Gebäudeversicherung gelten die Vorschriften des Personalgesetzes vom 25. Januar 2011.[^3]\*
 
 ###### Art. 3 b) Verwaltungskommssion
 
@@ -53,16 +53,11 @@ als Verordnung:[^2]
 
 <sup>2</sup> Sie bestimmt die Entschädigungen der Mitglieder der Verwaltungskommission.
 
-###### Art. 6 Entschädigung an Staat und Gemeinden a) Grundsatz
+###### Art. 6 Entschädigung an Staat und Gemeinden\*
 
-<sup>1</sup> Die Anstalt entschädigt den Staat und die politischen Gemeinden für die Tätigkeit, welche diese nach der Gesetzgebung über die Gebäudeversicherung ausüben.
+<sup>1</sup> Die Gebäudeversicherung entschädigt den Staat und die politischen Gemeinden für die Tätigkeit, welche diese nach der Gesetzgebung über die Gebäudeversicherung ausüben.\*
 
-###### Art. 7 b) Festlegung
-
-<sup>1</sup> Es legen fest:
-
-- a) die Regierung die Ansätze für die Pauschalentschädigung der politischen Gemeinden für die Mitwirkung bei der Grundstückschätzung;
-- b) die Verwaltungskommission die Ansätze für die Entschädigung der politischen Gemeinden für die Mitwirkung in der Gebäudeversicherung.
+###### Art. 7\* …
 
 ###### Art. 8 Geschäftsjahr
 
@@ -70,11 +65,21 @@ als Verordnung:[^2]
 
 ###### Art. 9\* …
 
+###### Art. 9<sup>bis</sup>\* Verkehr zwischen Gebäudeversicherung und Versichertem
+
+<sup>1</sup> Ansprechpartner als Versicherter für die Geschäfte der Gebäudeversicherung ist der zum Zeitpunkt des Geschäfts im Grundbuch eingetragene Eigentümer.
+
+<sup>2</sup> Der Eigentümer kann sich vertreten lassen. Er bezeichnet die Vertretung gegenüber der Gebäudeversicherung und meldet ihr einen Wechsel.
+
+<sup>3</sup> Sind mehrere Personen im Grundbuch als Eigentümer eingetragen, so bezeichnen sie eine Vertretung. Unterbleibt dies, bestimmt die Gebäudeversicherung eine Vertretung.
+
 # (2.) II. Versicherungspflicht
 
 ###### Art. 10 Gebäude
 
-<sup>1</sup> Gebäude ist jede auf Dauer angelegte nichtbewegliche Baute, die gedeckten und begehbaren Raum beinhaltet. Ausgenommen sind Strassen- und Eisenbahnunterführungen, Tunnels, Stollen und ähnliche Bauten, gedeckte Holzbrücken und Foliengewächshäuser, jedoch nicht gebäudeähnliche Einbauten in solchen Anlagen.
+<sup>1</sup> Gebäude ist jede auf Dauer angelegte nichtbewegliche Baute, die ein festes Dach aufweist und begehbaren Raum beinhaltet.\*
+
+<sup>1<sup>bis</sup></sup> Nicht versichert sind Strassen- und Eisenbahnunterführungen, Tunnels, Stollen und ähnliche Bauten, gedeckte Holzbrücken und Foliengewächshäuser. Gebäudeähnliche Einbauten in solchen Anlagen werden versichert, wenn sie die Voraussetzungen nach Abs. 1 dieser Bestimmung erfüllen. Vorbehalten bleiben Art. 14 bis 16 dieses Erlasses.\*
 
 <sup>2</sup> Als Gebäude gelten auch in Ausführung befindliche Bauten.
 
@@ -84,14 +89,16 @@ als Verordnung:[^2]
 
 - a) Einrichtungen, die ihrer Art nach Teil des Gebäudes sind oder zu seiner Grundausstattung gehören;
 - b) andere Einrichtungen baulicher Art, die eine dem Gebäude ähnliche Dauerhaftigkeit aufweisen und so im Gebäude eingebaut, eingemauert oder untermauert sind, dass sie ohne erhebliche Werteinbusse oder ohne wesentliche Gebäudebeschädigung nicht entfernt werden können. Die blosse Befestigung gilt nicht als Einbau;
-- c) Solarenergieanlagen, die auf dem oder am Gebäude angebracht sind.
+- c)\* Solarenergieanlagen, die auf dem oder am Gebäude angebracht sind. Ausgenommen sind Solarenergieanlagen, die:
+  -  nicht integrierender Bestandteil der Gebäudehülle sind und
+  -  mit einer Dienstbarkeit errichtet oder im Grundbuch vorgemerkt sind.
 
 <sup>2</sup> Nicht mit dem Gebäude versichert werden:
 
 - 1. besondere bauliche Vorrichtungen zur Verstärkung des Baugrundes;
 - 2. bauliche Anlagen ausserhalb des Gebäudes, soweit sie nicht mit ihm verbunden sind oder nicht zu seiner Grundausstattung gehören.
 
-<sup>3</sup> Die Verwaltungskommission erlässt ergänzende Vorschriften über die Abgrenzung von mit dem Gebäude versicherten und mit diesem nicht versicherten Gebäudeteilen.
+<sup>3</sup> Der Verwaltungsrat erlässt ergänzende Vorschriften über die Abgrenzung von mit dem Gebäude versicherten und mit diesem nicht versicherten Gebäudeteilen.\*
 
 ###### Art. 12\* b) in gewerblichen und industriellen Gebäuden
 
@@ -105,30 +112,25 @@ als Verordnung:[^2]
 
 ###### Art. 14 b) Kleingebäude
 
-<sup>1</sup> Gebäude mit einem Neuwert unter Fr. 20 000.– sind nicht versicherungspflichtig.
+<sup>1</sup> Gebäude mit einem Neuwert unter Fr. 30 000.– sind nicht versicherungspflichtig.\*
 
 ###### Art. 15 Freiwillige Versicherung
 
-<sup>1</sup> Gebäude mit einem Neuwert unter Fr. 20 000.– werden auf Verlangen versichert.
+<sup>1</sup> Gebäude mit einem Neuwert unter Fr. 30 000.– werden auf Verlangen versichert.\*
 
-###### Art. 16 Ausschluss von der Versicherung a) Voraussetzung
+###### Art. 16 Ausschluss von der Versicherung\*
 
-<sup>1</sup> Gebäude und Gebäudeteile werden von der Versicherung nur gegen jene Ereignisse ausgenommen, durch die sie aussergewöhnlich gefährdet sind.
+<sup>1</sup> Gebäude oder Gebäudeteile werden von der Versicherung nur gegen jene Gefahren oder Ereignisse ausgenommen, durch die sie aussergewöhnlich gefährdet sind.\*
 
-###### Art. 17 b) Zuständigkeit
+<sup>2</sup> Grundpfandberechtigten und dem zuständigem Grundbuchamt wird der Ausschluss mitgeteilt.\*
 
-<sup>1</sup> Zuständig für den Ausschluss ist:
+###### Art. 17\* …
 
-- a) bis zu einem Versicherungswert von Fr. 100 000.– die Verwaltung;
-- b) über einem Versicherungswert über Fr. 100 000.– die Verwaltungskommission.
+###### Art. 18 Wiederaufnahme in die Versicherung\*
 
-<sup>2</sup> Grundpfandberechtigten und zuständigem Grundbuchamt wird der Ausschluss mitgeteilt.
+<sup>1</sup> Sind Gebäude oder Gebäudeteile nicht mehr aussergewöhnlich gefährdet, werden sie wieder in die Versicherungsdeckung aufgenommen.\*
 
-###### Art. 18 c) Wiederaufnahme
-
-<sup>1</sup> Sind Gebäude und Gebäudeteile nicht mehr aussergewöhnlich gefährdet, werden sie wieder in die Versicherungsdeckung aufgenommen.
-
-<sup>2</sup> Zuständig für die Wiederaufnahme ist die Verwaltung.
+<sup>2</sup> …\*
 
 <sup>3</sup> Grundpfandberechtigten und dem zuständigen Grundbuchamt wird die Wiederaufnahme mitgeteilt.
 
@@ -141,11 +143,12 @@ als Verordnung:[^2]
 - a) die rechtsgültige Schätzung den Minderwert des Gebäudes, einschliesslich der Gebäudeteile als Ganzes mit mehr als 50 Prozent des Neuwertes festgelegt hat;
 - b) sich Versicherte nachweisbar vor Eintritt eines Schadens zum Abbruch des Gebäudes entschlossen haben;
 - c) der Ausschluss von der Neuwertversicherung verfügt wurde;
-- d) Versicherte glaubhaft machen, dass ein Gebäude nach einem Schadenfall nicht wiederhergestellt würde.
+- d)\* Versicherte glaubhaft machen, dass ein Gebäude nach einem Schadenfall nicht wiederhergestellt würde;
+- e)\* der Versicherungswert in gegenseitigem Einvernehmen festgelegt worden ist.[^5]
 
 ###### Art. 20 Bauzeitversicherung a) Pflicht
 
-<sup>1</sup> Neubauten mit einem Wert von wenigstens Fr. 20 000.– und bauliche Wertvermehrungen an bestehenden Gebäuden von wenigstens Fr. 30 000.– werden zum steigenden Wert versichert. Der Bauzeitversicherung unterliegen auch geringere bauliche Wertvermehrungen, wenn sie mehr als 10 Prozent des Neuwertes des Gebäudes, wenigstens aber Fr. 20 000.– betragen.
+<sup>1</sup> Neubauten mit einem Wert von wenigstens Fr. 30 000.– und bauliche Wertvermehrungen an bestehenden Gebäuden von wenigstens Fr. 30 000.– werden zum Wert versichert, der dem Baufortschritt entspricht. \*
 
 <sup>2</sup> Bauliche Wertvermehrungen, die nicht unter die Versicherungspflicht fallen, werden auf Verlangen versichert.
 
@@ -160,25 +163,33 @@ als Verordnung:[^2]
 <sup>1</sup> Gebäude dürfen privat versichert werden:
 
 - a) gegen Risiken, die nicht der Versicherungspflicht unterliegen;
-- b) für Werte, welche die Anstalt nicht deckt.
+- b)\* für Werte, welche die Gebäudeversicherung nicht deckt.
 
 <sup>2</sup> Angebliche Mehrwerte, die auf abweichenden Auffassungen über die Schätzungsregeln und die Schätzung beruhen, dürfen nicht privat versichert werden.
 
-<sup>3</sup> Wird ein ausgeschlossenes oder bisher nicht versichertes Gebäude wieder oder neu in die kantonale Gebäudeversicherung aufgenommen, fallen gleichartige private Versicherungen dahin.
+<sup>3</sup> Wird ein ausgeschlossenes oder bisher nicht versichertes Gebäude oder ein entsprechender Gebäudeteil wieder oder neu in die Gebäudeversicherung aufgenommen, fallen gleichartige private Versicherungen dahin.\*
 
 ###### Art. 23 Festlegung der Versicherungswerte a) Gebäudeschätzung
 
-<sup>1</sup> Die Versicherungswerte werden mit einer hoheitlichen Gebäudeschätzung festgelegt. Organisation und Verfahren richten sich nach der Gesetzgebung über die Durchführung der Grundstückschätzung.[^5]
+<sup>1</sup> Die Versicherungswerte werden mit einer Gebäudeschätzung festgelegt. Organisation und Verfahren richten sich nach der Gesetzgebung über die Durchführung der Grundstückschätzung.[^6]\*
 
 ###### Art. 24 b) Verfahren
 
-<sup>1</sup> Stellen Versicherte nicht innert Monatsfrist nach Bauvollendung ein Schätzungsbegehren, leitet das Grundbuchamt das Schätzungsverfahren[^6] ein.
+<sup>1</sup> Stellen Versicherte nicht innert Monatsfrist nach Bauvollendung ein Schätzungsbegehren, leitet das Grundbuchamt das Schätzungsverfahren[^7] ein.
 
 <sup>2</sup> Das Gebäude ist vollendet, wenn es bezogen ist oder beziehbar wäre.
 
-###### Art. 25 Änderung der Versicherungswerte a) bei Teilabbruch oder Teilschaden
+###### Art. 24<sup>bis</sup>\* c) Festlegung in gegenseitigem Einvernehmen
 
-<sup>1</sup> Die Verwaltung setzt Neuwerte oder Zeitwerte verhältnismässig herab, wenn sich der entsprechende Wert des Gebäudes infolge Teilabbruchs oder Teilschadens um mehr als einen Zehntel vermindert hat.
+<sup>1</sup> In besonderen Fällen, namentlich bei historischen Gebäuden, kann die Verwaltung mit dem Versicherten einen Versicherungswert vereinbaren, der von dem in der Gebäudeschätzung ermittelten Wert abweicht.
+
+<sup>2</sup> Er gilt bis zur nächsten Gebäudeschätzung und kann in gegenseitigem Einvernehmen verlängert werden.
+
+<sup>3</sup> Die laufende Anpassung an die Entwicklung der Baukosten richtet sich nach Art. 27 dieses Erlasses.
+
+###### Art. 25 Änderung der Versicherungswerte a) bei Teilschaden\*
+
+<sup>1</sup> Die Verwaltung setzt Neuwerte oder Zeitwerte verhältnismässig herab, wenn sich der entsprechende Wert des Gebäudes infolge Teilschadens um mehr als einen Zehntel vermindert hat.\*
 
 ###### Art. 26 b) bei Wertvermehrung
 
@@ -186,19 +197,17 @@ als Verordnung:[^2]
 
 ###### Art. 27 c) bei Änderung der Baukosten
 
-<sup>1</sup> Die Verwaltung beobachtet die Baukostenentwicklung. Sie kann sich auf allgemeine Indexerhebungen stützen.
+<sup>1</sup> …\*
 
-<sup>2</sup> Neuwerte und Zeitwerte werden für alle versicherten Gebäude veränderten Baukosten angepasst, wenn die im Folgejahr zu erwartenden Baukosten von der letzten Anpassung um rund 5 Prozent abweichen.
+<sup>2</sup> Die Verwaltung passt Neuwerte und Zeitwerte für alle versicherten Gebäude der Entwicklung der Baukosten an.\*
 
-<sup>3</sup> Haben sich die Baukosten im Zeitpunkt eines Schadenereignisses seit der letzten allgemeinen Anpassung der Neu- und Zeitwerte um mehr als 5 Prozent verändert, passt die Verwaltungskommission die Versicherungswerte im Einzelfall entsprechend an.
+<sup>3</sup> …\*
 
-<sup>4</sup> Der Beschluss über eine allgemeine Anpassung wird im kantonalen Amtsblatt veröffentlicht. Neue Werte werden den Versicherten mit der jährlichen Prämienrechnung oder mit der Schadenanerkennung mitgeteilt.
+<sup>3<sup>bis</sup></sup> Massgeblich ist der vom Bundesamt für Statistik publizierte Baupreisindex (Hochbau) für die Grossregion Ostschweiz. Die jährliche Anpassung bezieht sich auf das Kalenderjahr und richtet sich nach dem Indexstand vom April des Vorjahres.\*
 
-###### Art. 28 Versicherungskataster
+<sup>4</sup> Der massgebliche Indexstand und der bisherige Verlauf werden von der Gebäudeversicherung publiziert. Die Änderung der Versicherungswerte wird den Versicherten mit der jährlichen Prämienrechnung mitgeteilt.\*
 
-<sup>1</sup> Die Verwaltung führt über die versicherten Gebäude ein Kataster.
-
-<sup>2</sup> Das Grundbuchamt meldet der Verwaltung laufend Eigentumswechsel und Adressänderungen.
+###### Art. 28\* …
 
 ###### Art. 29 Nummerierung der Gebäude
 
@@ -212,27 +221,65 @@ als Verordnung:[^2]
 
 ###### Art. 31 Überwachung
 
-<sup>1</sup> Das Grundbuchamt überwacht für die Anstalt die Einhaltung der Versicherungspflicht.
+<sup>1</sup> Das Grundbuchamt überwacht für die Gebäudeversicherung die Einhaltung der Versicherungspflicht. Es meldet der Verwaltung insbesondere laufend Eigentumswechsel und Adressänderungen.\*
 
-<sup>2</sup> Die Baupolizeibehörde meldet dem Grundbuchamt erteilte Baubewilligungen.
+<sup>2</sup> Die zuständige Behörde meldet dem Grundbuchamt erteilte Baubewilligungen und nach dem Meldeverfahren errichtete Solarenergieanlagen.[^8]\*
 
-###### Art. 32 Schadenverhütung
+# (2<sup>bis</sup>) IIbis. Verhütung von Elementarschäden\*
 
-<sup>1</sup> Zum ordnungsgemässen Gebäudeunterhalt gehören einfache Schutzvorkehren gegen versicherte Elementargefahren.
+###### Art. 32 Schadenverhütung a) allgemeine Obliegenheiten des Versicherten\*
+
+<sup>1</sup> Um über einen uneingeschränkten Versicherungsschutz zu verfügen, ist der Versicherte verpflichtet, zur Verhütung von Elementarschäden Folgendes vorzukehren:\*
+
+- a)\* Gebäude und Gebäudeteile so zu bauen, dass sie gegen Elementarschadengefahren angemessen geschützt sind;
+- b)\* Gebäude und Gebäudeteile auf ihre Verletzlichkeit gegenüber Elementarschadengefahren periodisch zu überprüfen und sie ordnungsgemäss zu unterhalten;
+- c)\* besondere Schutzmassnahmen zu ergreifen, wenn ein Gebäude aufgrund seines Standortes oder seiner Einbettung in die Umgebung einer erhöhten Elementarschadengefahr ausgesetzt ist.
+
+<sup>2</sup> Der Versicherte trifft die Massnahmen nach Abs. 1 dieser Bestimmung, wenn sie verhältnismässig und zumutbar sind.\*
+
+<sup>3</sup> Eine Massnahme ist verhältnismässig, wenn der Nutzen, der dadurch entsteht, dass künftige Schäden verhindert werden, grösser ist als ihre Kosten. Sie ist zumutbar, wenn:\*
+
+- a) sie technisch und rechtlich durchführbar ist;
+- b) die Kosten der Massnahme in einem vertretbaren Verhältnis zum Versicherungswert des Gebäudes stehen;
+- c) die Nutzung oder die Erscheinung des Gebäudes dadurch nicht stark beeinträchtigt werden;
+- d) der Schutz des Gebäudes nicht durch besondere Schutzmassnahmen der öffentlichen Hand, die bereits in Planung oder in Umsetzung sind, ebenso gut gewährleistet werden kann.
+
+###### Art. 32<sup>bis</sup>\* b) von der Gebäudeversicherung verlangte Schutzmassnahmen
+
+<sup>1</sup> Verlangt die Gebäudeversicherung nach einem Schadenfall, dass bestimmte Schutzmassnahmen ergriffen werden, entsprechen diese wenigstens den Schutzzielen nach Art. 32<sup>quater</sup> dieses Erlasses.
+
+<sup>2</sup> Vorbehalten bleibt, dass solche Massnahmen verhältnismässig und zumutbar sind. Die Beurteilung von Verhältnismässigkeit und Zumutbarkeit richtet sich nach Art. 32 dieses Erlasses.
+
+###### Art. 32<sup>ter</sup>\* Anforderungen an die Widerstandsfähigkeit und den Schutz von Gebäuden a) Mindestanforderungen
+
+<sup>1</sup> Die Gebäudeversicherung richtet im Schadenfall eine Versicherungsleistung nur aus, wenn Gebäude und Gebäudeteile die folgenden Mindestanforderungen an die Widerstandsfähigkeit gegenüber Elementarschadengefahren erfüllen:
+
+- a) im Fall von Sturmwind: unverletzlich gegenüber einer Windgeschwindigkeit von bis zu 63 km/h im Zehnminutenmittel oder gegenüber einzelnen Böenspitzen von bis zu 100 km/h;
+- b) im Fall von Hagel: unverletzlich gegenüber Hagelkörnern mit einem Durchmesser von bis zu einem Zentimeter (HW 1);
+- c) im Fall von Schneedruck: unverletzlich bis zu einer Last, die fünfzig Prozent der nach den anerkannten Regeln der Baukunde gestellten Anforderungen entspricht.
+
+###### Art. 32<sup>quater</sup>\* b) Schutzziele
+
+<sup>1</sup> Für einen uneingeschränkten Versicherungsschutz weisen Gebäude und Gebäudeteile wenigstens folgende Widerstandsfähigkeit gegenüber Elementarschadengefahren auf und erreichen besondere Schutzmassnahmen wenigstens folgendes Schutzniveau:
+
+- a) im Fall von Sturmwind: Erfüllung der nach den anerkannten Regeln der Baukunde gestellten Anforderungen;
+- b) im Fall von Hagel: unverletzlich gegenüber Hagelkörnern mit einem Durchmesser von bis zu drei Zentimetern (HW 3);
+- c) im Fall von Schneedruck: Erfüllung der nach den anerkannten Regeln der Baukunde gestellten Anforderungen;
+- d) im Fall von Hochwasser und Überschwemmungen: Schutz bis zu einem Ereignis mit einer Wiederkehrperiode von hundert Jahren.
 
 # (3.) III. Prämien
 
 ###### Art. 33 Gebäudeklassen
 
-<sup>1</sup> Für die Grundprämien gelten:
+<sup>1</sup> Die Festlegung der Prämien erfolgt für folgende Gebäudeklassen:\*
 
-- a) Gebäudeklasse 1 für Gebäude in nichtbrennbarer Bauweise mit Feuerwiderstand 60 Minuten in Bezug auf senkrechte Tragkonstruktion, Umfassungswände und Decken bis über dem obersten Geschoss;
+- a)\* Gebäudeklasse 1 für Gebäude in nichtbrennbarer Bauweise in Bezug auf senkrechte Tragkonstruktion, Umfassungswände und Decken bis über dem obersten Geschoss;
 - b) Gebäudeklasse 2 für Gebäude mit senkrechter Tragkonstruktion in unverkleidetem Stahl und für Gebäude, deren senkrechte Tragkonstruktion oder deren Umfassungswände über Terrain zu weniger als zu einem Drittel brennbar sind;
 - c) Gebäudeklasse 3 für Gebäude, deren senkrechte Tragkonstruktion oder deren Umfassungswände über Terrain zu mehr als einem Drittel brennbar ausgeführt sind.
 
-<sup>2</sup> Die Gebäudeklassen sind für die Festlegung der Grundprämien massgeblich.
+<sup>2</sup> …\*
 
-<sup>3</sup> Brennbarkeitsgrad und Feuerwiderstand werden von den geltenden Brandschutzvorschriften bestimmt.
+<sup>3</sup> …\*
 
 ###### Art. 34 Aneinander gebaute Gebäude
 
@@ -240,47 +287,33 @@ als Verordnung:[^2]
 
 <sup>2</sup> Besteht eine Brandmauer, werden aneinander gebaute Gebäude unabhängig voneinander klassiert.
 
-###### Art. 35 Risikobewertung
-
-<sup>1</sup> Für erhöhte Brand- und Elementarrisiken legt die Verwaltungskommission in einer Tarifordnung Zuschlagsprämien fest.
-
-<sup>2</sup> Die Risikobewertung erfolgt, wenn:
-
-- a) ein Gebäude erstmals oder neu geschätzt wird;
-- b) eine dafür wesentliche Nutzungsänderung gemeldet wird;
-- c) die Verwaltung dafür Bedarf erkennt.
-
-<sup>3</sup> Für die Dauer der Bauzeitversicherung wird eine Zuschlagsprämie für Neu- und Umbauten zum vollen Ansatz erhoben. Die Bauzeitversicherungssumme entspricht bei Umbauten der Differenz zwischen dem neu geschätzten und dem bisherigen Versicherungswert.
+###### Art. 35\* …
 
 ###### Art. 36 Prämienansatz bei teilweisem Ausschluss
 
-<sup>1</sup> Für Gebäude, die von der Versicherung gegen einzelne Ereignisse ausgeschlossen sind, wird die volle Prämie erhoben.
+<sup>1</sup> Für Gebäude, die von der Versicherung gegen einzelne Gefahren oder Ereignisse ganz oder teilweise ausgeschlossen sind, wird die volle Prämie erhoben.\*
 
-<sup>2</sup> Für Risiken, die von der Versicherung ausgenommen sind, werden keine Zuschlagsprämien berechnet.
+<sup>2</sup> …\*
 
-<sup>3</sup> Für versicherte Gebäude, die zum Abbruch bestimmt sind, wird die Grundprämie von der Hälfte des Zeitwertes erhoben. Massgebend ist der Zeitpunkt, in dem die Versicherten der Verwaltung den Entschluss zum Abbruch anzeigen.
+<sup>3</sup> Für versicherte Gebäude, die zum Abbruch bestimmt sind, wird die Prämie von der Hälfte des Zeitwertes erhoben. Massgebend ist der Zeitpunkt, in dem die Versicherten der Verwaltung den Entschluss zum Abbruch anzeigen.\*
 
 ###### Art. 37 Rabatte
 
-<sup>1</sup> Prämienrabatte können gewährt werden, wenn die Rechnung, nach der Gewährleistung der ordentlichen Verpflichtungen und nach einer angemessenen Dotierung der Reserven, einen Überschuss aufweist.
+<sup>1</sup> Prämienrabatte können gewährt werden, wenn die Rechnung, nach der Gewährleistung der ordentlichen Verpflichtungen und nach einer angemessenen Dotierung des risikotragenden Kapitals einen Überschuss aufweist.\*
 
 <sup>2</sup> Sie werden allen Versicherten wenigstens einer Gebäudeklasse gewährt.
 
-<sup>3</sup> Sie werden nach der Gesamtprämie bemessen und mit der folgenden ordentlichen Jahresprämie verrechnet.
+<sup>3</sup> Sie werden mit der folgenden ordentlichen Jahresprämie verrechnet.\*
 
 ###### Art. 38 Bezug a) Zeitpunkt
 
 <sup>1</sup> Die Verwaltung stellt die ordentlichen Jahresprämien im ersten Quartal des Kalenderjahres in Rechnung.
 
-<sup>2</sup> Über die infolge von Wert- oder Risikoveränderungen neu festgesetzten Prämien wird nach der Schätzung oder Tarifierung abgerechnet.
+<sup>2</sup> Müssen die Prämien infolge Schätzung oder anderer nach diesem Erlass möglicher Anpassungen während des Jahres neu festgesetzt werden, wird zu diesem Zeitpunkt über die Differenz abgerechnet.\*
 
-<sup>3</sup> Prämien für die Bauzeitversicherung werden nach der Schätzung abgerechnet. Die Verwaltung kann vor der Schätzung provisorische Prämienrechnungen stellen.
+<sup>3</sup> Prämien für die Bauzeitversicherung werden nach der Schätzung abgerechnet. Die Bauzeitversicherungssumme entspricht bei Umbauten der Differenz zwischen dem neu geschätzten und dem bisherigen Versicherungswert. Die Verwaltung kann vor der Schätzung provisorische Prämienrechnungen stellen.\*
 
-###### Art. 39 b) Rechnungstellung für mehrere Rechtspersonen
-
-<sup>1</sup> Gehört das Gebäude mehreren Rechtspersonen, bezeichnen diese für die Rechnungstellung eine gemeinsame Vertretung.
-
-<sup>2</sup> Wird keine gemeinsame Vertretung bezeichnet, bestimmt die Verwaltung, wem Rechnung gestellt wird.
+###### Art. 39\* …
 
 ###### Art. 40 c) Fälligkeit
 
@@ -288,27 +321,33 @@ als Verordnung:[^2]
 
 ###### Art. 41 d) Zahlungsfristen
 
-<sup>1</sup> Die Zahlungsfrist beträgt einen Monat.
+<sup>1</sup> Die Zahlungsfrist beträgt dreissig Tage.\*
 
-<sup>2</sup> Wer die Zahlungsfrist versäumt, wird unter Ansetzung einer Frist von 14 Tagen gemahnt.
+<sup>2</sup> Wer die Zahlungsfrist versäumt, wird gemahnt.\*
 
-<sup>3</sup> Vom Tag der Mahnung an werden Verzugszins und Unkostenersatz verlangt.
+<sup>3</sup> Vom Tag der Mahnung an können Verzugszins und Unkostenersatz verlangt werden.\*
 
 ###### Art. 42 e) Zahlungserleichterungen
 
-<sup>1</sup> Bei unverschuldeten Zahlungsschwierigkeiten kann die Verwaltung Prämien stunden oder andere Zahlungserleichterungen gewähren.
+<sup>1</sup> Bei begründeten Zahlungsschwierigkeiten kann die Verwaltung Prämien stunden oder andere Zahlungserleichterungen gewähren.\*
 
 ###### Art. 43 f) Nachforderung und Rückerstattung
 
-<sup>1</sup> Die Anstalt fordert entgangene Prämien nach.
+<sup>1</sup> Die Gebäudeversicherung fordert entgangene Prämien nach. Ausgenommen sind Kleinbeträge.\*
 
-<sup>2</sup> Sie erstattet zu Unrecht bezogene Prämien zurück.
+<sup>2</sup> Sie erstattet zu Unrecht bezogene Prämien zurück. Ausgenommen sind Kleinbeträge.\*
 
 <sup>3</sup> Nachgefordert oder zurückerstattet werden höchstens die Prämien für das laufende Jahr und die vier vorausgehenden Jahre. Ein Zins wird nicht berechnet.
 
-###### Art. 44 Zuweisungen an Reserven
+###### Art. 43<sup>bis</sup>\* g) Ausscheidung der Prämienforderung bei Eigentümerwechsel
 
-<sup>1</sup> Zuweisungen an Reserven[^7] werden, soweit sie durch den Zuwachs des Versicherungskapitals bedingt sind, in der Betriebsrechnung als Aufwendungen ausgewiesen.
+<sup>1</sup> Bei einem Eigentümerwechsel werden die zu viel bezahlten Prämien der bisherigen Eigentümerschaft bis zum letzten Tag des dem Grundbucheintrag vorangehenden Monats zurückerstattet. Die neue Eigentümerschaft schuldet die Prämie ab Beginn des Monats, in dem der Grundbucheintrag erfolgt. Nicht ausgeschieden werden Kleinbeträge.
+
+<sup>2</sup> Wenn die bisherige und die neue Eigentümerschaft auf eine Ausscheidung der Prämienforderung ausdrücklich verzichten, kann die Gebäudeversicherung die Prämienrückerstattung und die Prämiennachforderung für das Jahr des Grundbucheintrags unterlassen.
+
+<sup>3</sup> Im Fall einer Bauzeitversicherung wird die Prämie ungeachtet allfälliger früherer Handänderungen vollständig durch den zum Zeitpunkt der Abrechnung der Bauzeitversicherungsprämie im Grundbuch eingetragenen Eigentümer geschuldet.
+
+###### Art. 44\* …
 
 # (4.) IV. Versicherungsleistungen
 
@@ -328,11 +367,11 @@ als Verordnung:[^2]
 
 ###### Art. 47 Zurechnung zum versicherten Ereignis
 
-<sup>1</sup> Geht der Gebäudeschaden überwiegend auf das versicherte Ereignis zurück, wird er ihm voll zugerechnet.
+<sup>1</sup> Ein Gebäudeschaden wird dem versicherten Ereignis zugerechnet, wenn er nicht im Wesentlichen auf andere Ursachen zurückzuführen ist.\*
 
-<sup>2</sup> Geht der Gebäudeschaden ganz oder überwiegend auf andere Ereignisse zurück, wird er nicht entschädigt. Nicht vergütet werden insbesondere Schäden, die auf fortgesetztes Einwirken zurückgehen oder die nicht auf eine plötzliche, aussergewöhnlich heftige Einwirkung zurückzuführen sind, wie Schäden zufolge schlechten Baugrundes, ungenügender Fundamente, fehlerhafter Konstruktion, verwahrlosten Zustandes, eingedrungenen Schnee- und Regenwassers sowie Schäden durch Grundwasser oder Kanalisationsrückstau und Schäden aus periodischen Hochwasserständen.
+<sup>2</sup> Nicht vergütet werden insbesondere Schäden, die auf fortgesetztes Einwirken zurückgehen oder die nicht auf eine plötzliche, aussergewöhnlich heftige Einwirkung zurückzuführen sind, wie Schäden zufolge schlechten Baugrundes, ungenügender Fundamente, fehlerhafter Konstruktion oder verwahrlosten Zustandes.\*
 
-<sup>3</sup> Geht der Gebäudeschaden weder überwiegend auf das versicherte Ereignis noch überwiegend auf andere Ereignisse zurück, wird er dem versicherten Ereignis anteilmässig zugerechnet.
+<sup>3</sup> Ebenfalls nicht entschädigt werden Schäden, die durch eingedrungenes Schnee- oder Regenwasser, durch Grundwasser oder Kanalisationsrückstau sowie durch regelmässig wiederkehrende Hochwasserstände verursacht worden sind.\*
 
 ###### Art. 48 Bestimmungsgemässe Einwirkung
 
@@ -344,7 +383,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Ein Totalschaden liegt vor, wenn das Gebäude ganz zerstört ist oder vorhandene Überreste weder für den Wiederaufbau noch für andere Zwecke verwendet werden können.
 
-<sup>2</sup> Unterliegt das Gebäude der Neuwertversicherung, entspricht der Schaden dem Neuwert. Unterliegt es der Zeitwertversicherung, ist der Zeitwert massgebend.
+<sup>2</sup> Unterliegt das Gebäude der Neuwertversicherung, entspricht der Schaden dem Neuwert. Unterliegt es der Zeitwertversicherung, ist der Zeitwert massgebend. Wurde der Versicherungswert in gegenseitigem Einvernehmen festgelegt, ist dieser Wert massgebend.\*
 
 ###### Art. 50 Teilschaden
 
@@ -352,21 +391,24 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Wiederherstellungskosten werden nach ortsüblichen Ansätzen zur Zeit der Schadenermittlung bestimmt. Mehrkosten zufolge Beschleunigung der Wiederherstellung aus betrieblichen Gründen werden nicht berücksichtigt.
 
-<sup>3</sup> Unterliegt das Gebäude nicht der Neuwertversicherung, wird der Betrag abgezogen, der dem Minderwert entspricht.
+<sup>3</sup> Unterliegt das Gebäude der Zeitwertversicherung, wird der Betrag abgezogen, der dem anteiligen Minderwert entspricht.\*
 
-###### Art. 51 Verkehrswertschaden
+###### Art. 51 Verkehrswertentschädigung\*
 
-<sup>1</sup> Ist ein Gebäude mehr als zur Hälfte zerstört oder beträgt die Schadensumme mehr als Fr. 150 000.–-, wird der Verkehrswertschaden entschädigt.
+<sup>1</sup> Ist ein Gebäude mehr als zur Hälfte zerstört oder beträgt die Schadensumme mehr als Fr. 150 000.–-, wird der anteilige, bei der Gebäudeschätzung festgelegte Verkehrswert entschädigt.\*
 
-<sup>2</sup> Die Anstalt eröffnet gleichzeitig mit der Schadenanerkennung den bei der Gebäudeeinschätzung festgelegten Verkehrswert.
+<sup>2</sup> …\*
 
 ###### Art. 52 Bleibender Minderwert
 
-<sup>1</sup> Ein bleibender Minderwert für einen beschädigten oder zerstörten Gebäudeteil wird auf der Differenz zwischen Neuwert und Zeitwert ermittelt.
+<sup>1</sup> Die Höhe der Minderwertentschädigung ist abhängig vom Grad der Beschädigung eines Gebäudeteils und davon, wie gut einsehbar der beschädigte Gebäudeteil ist.\*
 
-<sup>2</sup> Er wird pauschal entschädigt.
+<sup>2</sup> Die Minderwertentschädigung:\*
 
-<sup>3</sup> Tritt vor der nächsten ordentlichen Gebäudeschätzung ein Schaden ein, wird die Minderwertentschädigung an die Versicherungsleistung angerechnet.
+- a)\* beträgt höchstens 40 Prozent der Versicherungsleistung, die im Fall der Wiederherstellung anfallen würde;
+- b)\* wird pauschal entschädigt.
+
+<sup>3</sup> Erleidet der mit einer Minderwertentschädigung abgegoltene Gebäudeteil einen weiteren Schaden, kann die Minderwertentschädigung an die Versicherungsleistung angerechnet werden.\*
 
 ###### Art. 53 Schaden an Abbruchbauten
 
@@ -378,21 +420,23 @@ als Verordnung:[^2]
 
 ###### Art. 54 Pflichtselbstbehalt
 
-<sup>1</sup> Der Pflichtselbstbehalt beträgt Fr. 300.– je Versicherungsfall.
+<sup>1</sup> Der Pflichtselbstbehalt beträgt Fr. 200.– je Versicherungsfall.\*
 
-<sup>2</sup> Erfasst ein Schadenereignis mehrere Gebäude gleicher Eigentümerschaft, wird der Pflichtselbstbehalt einmal berechnet.
+<sup>2</sup> …\*
 
-###### Art. 55 Individuelle Selbstbehalte
+###### Art. 55 Wahlselbstbehalt\*
 
-<sup>1</sup> Es können individuelle Selbstbehalte je Gebäude gewählt werden, ausgenommen für Bauzeitversicherungen. Der individuelle Selbstbehalt gilt sowohl für Brandschäden als auch für Elementarschäden.
+<sup>1</sup> Ein Wahlselbstbehalt gilt sowohl für Brandschäden als auch für Elementarschäden.\*
 
-<sup>2</sup> Je nach dem versicherte Gebäudewert betragen die individuellen Selbstbehalte Fr. 5000.–, Fr. 10 000.–, Fr. 20 000.–, Fr. 50 000.– oder Fr. 100 000.–, höchstens jedoch 2 Prozent des versicherten Gebäudewertes.
+<sup>2</sup> Je nach dem versicherten Gebäudewert beträgt der Wahlselbstbehalt Fr. 5000.–, Fr. 10 000.–, Fr. 20 000.–, Fr. 50 000.– oder Fr. 100 000.–, höchstens jedoch 2 Prozent des versicherten Gebäudewertes.\*
 
-<sup>3</sup> Der individuelle Selbstbehalt kann geändert werden:
+<sup>3</sup> Der Wahlselbstbehalt kann geändert werden:\*
 
 - a) auf Jahresanfang;
 - b) bei einer Neueinschätzung;
 - c) beim Eigentumswechsel.
+
+<sup>4</sup> Für Bauzeitversicherungen ist kein Wahlselbstbehalt zulässig.\*
 
 ## (4.4.) 4. Auszahlungsvoraussetzungen
 
@@ -405,25 +449,21 @@ als Verordnung:[^2]
 - a) mit der Wiederherstellung begonnen wurde;
 - b) sein Volumen 90 Prozent des ursprünglichen Ausmasses nicht erreicht.
 
-<sup>3</sup> Wird das Gebäude innert dreier Jahre wiederhergestellt, haben Grundpfandberechtigte die Versicherungssumme der Eigentümerschaft zu überlassen.[^8] Die Versicherungssumme wird nach dem Baufortschritt ausbezahlt.
+<sup>3</sup> Wird das Gebäude innert dreier Jahre wiederhergestellt, haben Grundpfandberechtigte die Versicherungssumme der Eigentümerschaft zu überlassen.[^9] Die Versicherungssumme wird nach dem Baufortschritt ausbezahlt.
 
 ###### Art. 57 Nichtwiederherstellung
 
 <sup>1</sup> Wird ein Gebäudeschaden nicht behoben, beschränkt sich die Versicherungsleistung auf den Verkehrswert.
 
-<sup>2</sup> Wird ein Gebäudeschaden nur teilweise behoben, wird die Versicherungsleistung für das nicht wiederhergestellte Volumen nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^9] bemessen.
+<sup>2</sup> Wird ein Gebäudeschaden nur teilweise behoben, wird die Versicherungsleistung für das nicht wiederhergestellte Volumen nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^10] bemessen.
 
-###### Art. 58 Zusatzentschädigung bei Nichtwiederaufbau
-
-<sup>1</sup> Erscheint die gesetzliche Versicherungsleistung als ungenügend, bestimmt die Verwaltungskommission, ob ein Härtefall nach Art. 37<sup>bis</sup> Abs. 1 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^10] vorliegt.
-
-<sup>2</sup> Sie entscheidet über die Höhe der Versicherungsleistung.
+###### Art. 58\* …
 
 ###### Art. 59 Zweckentfremdung
 
-<sup>1</sup> Ein Gebäude ist für einen anderen Zweck wiederhergestellt, wenn es für eine andere Nutzung baulich wesentlich anders gestaltet wurde. Die Versicherungsleistung beschränkt sich auf den Verkehrswert.
+<sup>1</sup> Ein Gebäude ist für einen anderen Zweck wiederhergestellt, wenn es in einem wesentlichen Umfang auf eine andere Nutzung ausgerichtet ist oder das Gebäudevolumen wesentlich verändert wurde. Die Versicherungsleistung beschränkt sich auf den Verkehrswert.\*
 
-<sup>2</sup> Wird das Gebäudevolumen zu mehr als 10 Prozent, höchstens aber zu 50 Prozent in anderer Bauweise oder in wesentlich anderer Gestaltung wiederaufgebaut, gilt es als teilweise zweckentfremdet. Die Versicherungsleistung für das zweckentfremdete Gebäudevolumen wird nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^11] bemessen.
+<sup>2</sup> Die Versicherungsleistung für ein teilweise zweckentfremdetes Gebäudevolumen wird nach Art. 37 Abs. 3 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^11] bemessen.\*
 
 ###### Art. 60 Vorteilsanrechnung
 
@@ -431,50 +471,52 @@ als Verordnung:[^2]
 
 <sup>2</sup> Berücksichtigt werden nur wirtschaftliche Vorteile.
 
-<sup>3</sup> Eine Verlegung auf dem gleichen Gemeindegebiet gilt nicht als Wiederaufbau an einem anderen Ort.
+<sup>3</sup> In begründeten Ausnahmefällen kann die Verwaltung die Versicherungsleistung für den Wiederaufbau an einem anderen Ort gewähren.\*
 
-###### Art. 61 Schadenverhütungs-, Abbruchs- und Räumungskosten
+###### Art. 61 Schadenminderungs-, Abbruchs- und Räumungskosten\*
 
-<sup>1</sup> Dienen Massnahmen zur Schadenverhütung oder zur Schadenminderung auch anderen Zwecken als dem Schutz von Gebäuden, übernimmt die Anstalt die Kosten anteilsmässig nach ihrem Interesse.
+<sup>1</sup> Dienen Massnahmen zur Schadenminderung auch anderen Zwecken als dem Schutz von Gebäuden, übernimmt die Gebäudeversicherung die Kosten anteilsmässig nach ihrem Interesse.\*
 
 <sup>2</sup> Die Kosten von Abbrucharbeiten, die nicht unmittelbar durch ein Schadenereignis bedingt sind, werden nicht ersetzt.
 
 ## (4.5.) Schadenermittlung
 
-###### Art. 62 Zuständigkeit a) Verwaltung
+###### Art. 62 Zuständigkeit a) Gebäudeversicherung\*
 
-<sup>1</sup> Die Verwaltung veranlasst nach Eingang einer Brand- oder Elementarschadenmeldung unverzüglich die Schadenermittlung vor Ort.
+<sup>1</sup> Die Gebäudeversicherung besichtigt nach Eingang einer Brand- oder Elementarschadenmeldung den Schaden vor Ort und ermittelt anschliessend so rasch wie möglich die Schadenhöhe.\*
 
-<sup>2</sup> Diese erfolgt durch Fachschätzer im Beisein der Eigentümerschaft. Über das Schadenausmass wird ein Ermittlungsprotokoll erstellt.
+<sup>2</sup> …\*
+
+<sup>3</sup> Im Fall eines Massenereignisses kann sie auf eine Besichtigung vor Ort verzichten, wenn sie auf anderem Weg zu verlässlichen Angaben über Art und Höhe des Schadens gelangt sowie die Versicherungsleistung gering ist.\*
 
 ###### Art. 63 b) Staatsanwaltschaft
 
-<sup>1</sup> Die Staatsanwaltschaft ermittelt die Schadenursache.
+<sup>1</sup> Die Staatsanwaltschaft ermittelt die Schadenursache. Wird sie nicht von sich aus tätig, kann die Gebäudeversicherung in Brandfällen und bei Explosionen eine Ursachenermittlung veranlassen.\*
 
-<sup>2</sup> Sie teilt der Verwaltung so rasch als möglich mit:
+<sup>2</sup> Die Staatsanwaltschaft teilt der Gebäudeversicherung so rasch als möglich mit:\*
 
 - a) das Untersuchungsergebnis über die Schadenursache;
 - b) die Eröffnung eines Strafverfahrens.
 
-<sup>3</sup> Staatsanwaltschaft und Anstalt vereinbaren die Einzelheiten.
+<sup>3</sup> Staatsanwaltschaft und Gebäudeversicherung vereinbaren die Einzelheiten.\*
 
 ###### Art. 64 Ausstand
 
 <sup>1</sup> Die Ausstandspflicht richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.[^12]
 
-<sup>2</sup> Fachschätzer, die mit den Versicherten oder deren Beauftragten vor der Schadenermittlung über einen Wiederherstellungsauftrag verhandelt haben, treten für die Schadenermittlung in Ausstand.
+<sup>2</sup> …\*
 
 ###### Art. 65 Veränderungsverbot
 
-<sup>1</sup> Veränderungen am Schadenobjekt dürfen nur vorgenommen werden, soweit sie durch die Anstalt im Einvernehmen mit der Staatsanwaltschaft gestattet werden.
+<sup>1</sup> Veränderungen am Schadenobjekt dürfen nur vorgenommen werden, soweit sie durch die Gebäudeversicherung gestattet werden. Sie stimmt sich bei Bedarf mit der Staatsanwaltschaft ab.\*
 
-<sup>2</sup> Unaufschiebbare Veränderungen sind auch ohne Bewilligung zulässig. Darüber ist die Anstalt unverzüglich zu benachrichtigen.
+<sup>2</sup> Unaufschiebbare Veränderungen sind auch ohne Bewilligung zulässig. Darüber ist die Gebäudeversicherung unverzüglich zu benachrichtigen.\*
 
-<sup>3</sup> Die Einhaltung des Veränderungsverbotes wird durch die Anstalt überprüft.
+<sup>3</sup> …\*
 
 ###### Art. 66 Sicherungsmassnahmen
 
-<sup>1</sup> Die Verwaltung ordnet Sicherungsmassnahmen und die Räumung des Schadenplatzes an.
+<sup>1</sup> Die Verwaltung kann Sicherungsmassnahmen und die Räumung des Schadenplatzes anordnen.\*
 
 <sup>2</sup> Versicherte werden angehört.
 
@@ -484,7 +526,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Ergebnis der Schadenermittlung ist Grundlage für die Ausrichtung von Versicherungsleistungen. Die Verwaltung erlässt eine Anerkennungsverfügung.
 
-<sup>2</sup> Besteht begründeter Verdacht, Versicherte hätten den Schaden vorsätzlich oder grobfahrlässig herbeigeführt[^13], wird die Anerkennungsverfügung bis zum Abschluss der Untersuchung nicht oder unter Vorbehalt erlassen.
+<sup>2</sup> Besteht in Brandfällen oder bei Explosionen begründeter Verdacht, Versicherte hätten den Schaden vorsätzlich oder grobfahrlässig herbeigeführt[^13], wird die Anerkennungsverfügung bis zum Abschluss der Untersuchung nach Art. 45 des Gesetzes über die Gebäudeversicherung vom 26. Dezember 1960[^14] nicht oder unter Vorbehalt erlassen.\*
 
 ###### Art. 68 Auszahlung a) allgemein
 
@@ -500,21 +542,17 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Versicherungsleistung für Kleinschäden kann ausbezahlt werden, wenn die Verfügung über die Versicherungsleistung rechtskräftig ist.
 
-###### Art. 70 c) Nichtwiederherstellung
-
-<sup>1</sup> Erfolgt keine Wiederherstellung, wird die Versicherungsleistung ausbezahlt, nachdem der Schadenplatz geräumt ist.
-
-<sup>2</sup> Der Schadenplatz ist geräumt, wenn die Überreste entfernt und allfällige Gruben ausgefüllt sind und der Platz geebnet sowie gesäubert ist.
+###### Art. 70\* …
 
 ###### Art. 71 d) Frist
 
 <sup>1</sup> Sind die Voraussetzungen für die Auszahlung erfüllt, wird die Entschädigung spätestens innert Monatsfrist geleistet.
 
-<sup>2</sup> Bei Verzug entrichtet die Anstalt einen Zins von 5 Prozent.
+<sup>2</sup> Bei Verzug entrichtet die Gebäudeversicherung einen Zins von 5 Prozent.\*
 
 ###### Art. 72 e) Verfahren
 
-<sup>1</sup> Verkehrswertentschädigungen nach Art. 51 und Zusatzentschädigungen nach Art. 58 dieser Verordnung zahlt die Anstalt über das Grundbuchamt aus.
+<sup>1</sup> Verkehrswertentschädigungen nach Art. 51 und Zusatzentschädigungen nach Art. 58 dieser Verordnung zahlt die Gebäudeversicherung über das Grundbuchamt aus.\*
 
 <sup>2</sup> Andere Entschädigungen zahlt die Verwaltung aus.
 
@@ -522,25 +560,43 @@ als Verordnung:[^2]
 
 ###### Art. 73 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung vom 28. Dezember 1960[^14] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung vom 28. Dezember 1960[^15] wird aufgehoben.
 
-###### Art. 74 Übergangsbestimmungen a) Gebäudeteile
+###### Art. 74\* …
 
-<sup>1</sup> Einrichtungen, die bisher mit dem Gebäude versichert waren, nach dieser Verordnung jedoch nicht mehr unter die Versicherungspflicht fallen, bleiben längstens zwei Monate, nachdem eine neue Gebäudeschätzung rechtskräftig geworden ist, mit dem Gebäude versichert.
-
-<sup>2</sup> Versicherte erhalten mit der Eröffnung einer neuen Schätzung Mitteilung.
-
-###### Art. 75 b) Risikobewertung
-
-<sup>1</sup> Bis zur Festlegung von Zuschlagsprämien für erhöhte Brand- und Elementarrisiken nach Art. 36 dieser Verordnung bleiben die bisherigen Grundlagen zu den Zuschlagsprämientarifen A und B für erhöhte Brandrisiken[^15] massgebend.
+###### Art. 75\* …
 
 ###### Art. 76 Vollzugsbeginn
 
 <sup>1</sup> Diese Verordnung wird ab 1. Januar 2002 angewendet.
 
-###### Art. 77\* Übergangsbestimmung des II. Nachtrags vom 28. Oktober 2014[^16]
+###### Art. 77\* …
 
-<sup>1</sup> Die Verwaltung der Liegenschaften im Anlagevermögen der Gebäudeversicherungsanstalt wird bis am 31. Dezember 2014 durch das Finanzdepartement besorgt.
+###### Art. 78\* Übergangsbestimmungen des III. Nachtrags vom 10. November 2015[^16] a) vor Vollzugsbeginn eingetretene Schäden
+
+<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen der Verordnung zum Gesetz über die Gebäudeversicherung vom 18. September 2001[^17] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
+
+###### Art. 79\* b) Gebäudebegriff
+
+<sup>1</sup> Aufgrund des geänderten Gebäudebegriffs nach Art. 10 dieses Erlasses neu versicherte Gebäude werden bei der nächsten Schätzung in den Versicherungsbestand aufgenommen. Es kann eine Neuschätzung verlangt werden.
+
+###### Art. 80\* c) Solarenergieanlagen
+
+<sup>1</sup> Bereits bestehende Solarenergieanlagen bleiben bis zur nächsten Schätzung mit dem Gebäude versichert. Es kann eine Neuschätzung verlangt werden.
+
+###### Art. 81\* d) minimaler Versicherungswert
+
+<sup>1</sup> Gebäude mit einem Versicherungswert von weniger als Fr. 30 000.– bleiben bis zur nächsten Schätzung versichert. Es kann eine Neuschätzung verlangt werden.
+
+<sup>2</sup> Gebäude, die vor Vollzugsbeginn dieses Erlasses freiwillig versichert worden sind, bleiben versichert.
+
+###### Art. 82\* e) Versicherungswerte für das Jahr 2016
+
+<sup>1</sup> Für das Jahr 2016 werden die für das Vorjahr geltenden Versicherungswerte unverändert übernommen. Sie werden dem Indexstand vom April 2015 gleichgesetzt und bilden die Basis für weitere Anpassungen nach Art. 27 dieses Erlasses.
+
+###### Art. 83\* f) Verhältnismässigkeit und Zumutbarkeit von Schutzmassnahmen bei bestehenden Gebäuden
+
+<sup>1</sup> Bei Gebäuden, die bei Vollzugsbeginn dieses Erlasses bereits bestehen, kommt in Bezug auf die Verhältnismässigkeit und Zumutbarkeit von Massnahmen zur Verhütung von Elementarschäden im Sinn von Art. 32 dieses Erlasses ein weniger strenger Massstab zur Anwendung als bei Gebäuden, die später errichtet werden.
 
 nGS 36–94
 
@@ -549,10 +605,132 @@ nGS 36–94
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 36–94 | 18.09.2001 | 01.01.2002 |
+| Art. 1, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 2, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 2, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 6 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 6, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 7 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 9 | aufgehoben | 2015-016 | 28.10.2014 | 01.11.2014 |
+| Art. 9<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 10, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 10, Abs. 1<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 11 | geändert | 46–118 | 23.11.2010 | *keine Angabe* |
+| Art. 11, Abs. 1, c) | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 11, Abs. 1, c), 1. | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 11, Abs. 1, c), 2. | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 11, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 12 | geändert | 46–118 | 23.11.2010 | *keine Angabe* |
+| Art. 14, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 15, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 16 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 16, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 16, Abs. 2 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 17 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 18 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 18, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 18, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 19, Abs. 2, d) | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 19, Abs. 2, e) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 20, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 22, Abs. 1, b) | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 22, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 23, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 24<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 25 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 25, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 27, Abs. 1 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 27, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 27, Abs. 3 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 27, Abs. 3<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 27, Abs. 4 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 28 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 31, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 31, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Gliederungstitel 2<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32, Abs. 1, a) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32, Abs. 1, b) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32, Abs. 1, c) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32, Abs. 2 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32, Abs. 3 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32<sup>ter</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 32<sup>quater</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 33, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 33, Abs. 1, a) | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 33, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 33, Abs. 3 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 35 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 36, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 36, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 36, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 37, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 37, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 38, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 38, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 39 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 41, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 41, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 41, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 42, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 43, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 43, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 43<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 44 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 47, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 47, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 47, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 49, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 50, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 51 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 51, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 51, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 52, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 52, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 52, Abs. 2, a) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 52, Abs. 2, b) | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 52, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 54, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 54, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 55, Abs. 4 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 58 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 59, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 59, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 60, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 61 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 61, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 62 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 62, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 62, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 62, Abs. 3 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 63, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 63, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 63, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 64, Abs. 2 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 65, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 65, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 65, Abs. 3 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 66, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 67, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 70 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 71, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 72, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 74 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 75 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 77 | eingefügt | 2015-016 | 28.10.2014 | 01.11.2014 |
+| Art. 77 | aufgehoben | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 78 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 79 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 80 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 81 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 82 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 83 | eingefügt | 2016-021 | 10.11.2015 | 01.01.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -563,20 +741,143 @@ nGS 36–94
 | 23.11.2010 | *keine Angabe* | Art. 12 | geändert | 46–118 |
 | 28.10.2014 | 01.11.2014 | Art. 9 | aufgehoben | 2015-016 |
 | 28.10.2014 | 01.11.2014 | Art. 77 | eingefügt | 2015-016 |
+| 10.11.2015 | 01.01.2016 | Art. 1, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 2, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 2, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 6 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 6, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 7 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 9<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 10, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 10, Abs. 1<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 11, Abs. 1, c) | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 11, Abs. 1, c), 1. | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 11, Abs. 1, c), 2. | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 11, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 14, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 15, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 16 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 16, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 16, Abs. 2 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 17 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 18 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 18, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 18, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 19, Abs. 2, d) | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 19, Abs. 2, e) | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 20, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 22, Abs. 1, b) | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 22, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 23, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 24<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 25 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 25, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 27, Abs. 1 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 27, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 27, Abs. 3 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 27, Abs. 3<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 27, Abs. 4 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 28 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 31, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 31, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Gliederungstitel 2<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32, Abs. 1, a) | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32, Abs. 1, b) | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32, Abs. 1, c) | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32, Abs. 2 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32, Abs. 3 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32<sup>ter</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 32<sup>quater</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 33, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 33, Abs. 1, a) | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 33, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 33, Abs. 3 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 35 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 36, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 36, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 36, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 37, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 37, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 38, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 38, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 39 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 41, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 41, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 41, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 42, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 43, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 43, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 43<sup>bis</sup> | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 44 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 47, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 47, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 47, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 49, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 50, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 51 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 51, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 51, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 52, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 52, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 52, Abs. 2, a) | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 52, Abs. 2, b) | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 52, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 54, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 54, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 55 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 55, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 55, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 55, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 55, Abs. 4 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 58 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 59, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 59, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 60, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 61 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 61, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 62 | Artikeltitel geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 62, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 62, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 62, Abs. 3 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 63, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 63, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 63, Abs. 3 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 64, Abs. 2 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 65, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 65, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 65, Abs. 3 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 66, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 67, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 70 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 71, Abs. 2 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 72, Abs. 1 | geändert | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 74 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 75 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 77 | aufgehoben | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 78 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 79 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 80 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 81 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 82 | eingefügt | 2016-021 |
+| 10.11.2015 | 01.01.2016 | Art. 83 | eingefügt | 2016-021 |
 
 [^1]: sGS 873.1.
 [^2]: In Vollzug ab 1. Januar 2002.
-[^3]: sGS 140.1
+[^3]: sGS 143.1
 [^4]: V über die Finanzkontrolle, sGS 831.3
-[^5]: sGS 814.1 und 814.11.
-[^6]: Art. 6 Abs. 2 lit. d VGS, sGS 814.11.
-[^7]: Art. 30 GVG, sGS 873.1.
-[^8]: Vgl. Art. 822 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^9]: sGS 873.1.
+[^5]: Art. 14Abs. 6 GVG, sGS. 873.1.
+[^6]: sGS 814.1 und 814.11.
+[^7]: Art. 6 Abs. 2 lit. d VGS, sGS 814.11.
+[^8]: Art. 18a RPG, SR 700.
+[^9]: Vgl. Art. 822 Abs. 2 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
 [^10]: sGS 873.1.
 [^11]: sGS 873.1.
 [^12]: sGS 951.1.
 [^13]: Art. 33 GVG, sGS 873.1.
-[^14]: nGS 22–65 (sGS 873.11).
-[^15]: Anhang 1 der VV zum GVG vom 28. Dezember 1960, nGS 22–65 (sGS 873.11).
-[^16]: nGS 2015-016.
+[^14]: sGS 873.1.
+[^15]: nGS 22–65 (sGS 873.11).
+[^16]: nGS 2016-021.
+[^17]: sGS 873.11.
