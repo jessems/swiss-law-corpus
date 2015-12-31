@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "849"
 title: "Verordnung über das Halten von Hunden"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/849/versions/2384/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/849/versions/2633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Halten von Hunden
 
-vom 10.12.1973 (Stand 01.01.2014)
+vom 10.12.1973 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -93,11 +93,11 @@ beschliesst:
 
 ###### § 7c \* Registrierung der Hunde
 
-<sup>1</sup> Die mit der Kennzeichnung erhobenen Daten werden durch die Animal Identity Service AG (Anis) in einer Datenbank erfasst. Sie sind der Anis von den kennzeichnenden Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert.
+<sup>1</sup> Die mit der Kennzeichnung erhobenen Daten werden durch die Identitas AG (Identitas) in einer zentralen Datenbank erfasst. Sie sind der Identitas von den kennzeichnenden Tierärztinnen und Tierärzten innert zehn Tagen zu melden und werden von dieser registriert. \*
 
 ###### § 7d \* Meldepflicht
 
-<sup>1</sup> Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Anis Adress- und Handänderungen innert zehn Tagen zu melden. Ebenso müssen sie den Tod eines Hundes melden.
+<sup>1</sup> Halterinnen und Halter, die einen Hund erwerben oder für länger als drei Monate übernehmen, haben der Identitas Adress- und Handänderungen innert zehn Tagen zu melden. Ebenso müssen sie den Tod eines Hundes melden. \*
 
 # 3 Abgaben
 
@@ -155,7 +155,9 @@ V XVIII 795
 | § 7b | 04.12.2001 | 01.01.2002 | eingefügt | G 2001 476 |
 | Titel 2 | 01.12.2006 | 01.01.2007 | eingefügt | G 2006 373 |
 | § 7c | 01.12.2006 | 01.01.2007 | eingefügt | G 2006 373 |
+| § 7c Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | G 2015 319 |
 | § 7d | 01.12.2006 | 01.01.2007 | eingefügt | G 2006 373 |
+| § 7d Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | G 2015 319 |
 | § 8 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 9 | 01.12.2006 | 01.01.2007 | aufgehoben | G 2006 373 |
 | § 10 Abs. 1, e. | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
@@ -187,6 +189,8 @@ V XVIII 795
 | 01.12.2006 | 01.01.2007 | § 10 Abs. 1, e. | geändert | G 2006 373 |
 | 01.12.2006 | 01.01.2007 | § 10 Abs. 1, f. | geändert | G 2006 373 |
 | 01.12.2006 | 01.01.2007 | § 11 | geändert | G 2006 373 |
+| 10.11.2015 | 01.01.2016 | § 7c Abs. 1 | geändert | G 2015 319 |
+| 10.11.2015 | 01.01.2016 | § 7d Abs. 1 | geändert | G 2015 319 |
 
 [^1]: SRL Nr. 848
 [^2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in § 7a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
