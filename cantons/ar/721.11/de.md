@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/8950/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/8951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 2. Dezember 2003 (Stand 1. August 2011)
+vom 2. Dezember 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf das Gesetz vom 12. Mai 2003 über die Raumplanung und das
@@ -32,8 +32,7 @@ Ausnützungsziffer
 
 1
 
-Die Ausnützungsziffer (AZ) ist die Verhältniszahl zwischen der anrechenbaren Bruttogeschossfläche (BGF) der Gebäude und der anrechenbaren
-Landfläche (LF).
+Die Ausnützungsziffer (AZ) ist die Verhältniszahl zwischen der anrechenbaren Bruttogeschossfläche (BGF) der Gebäude und der anrechenbaren Landfläche (LF).
 2
 
 Zur anrechenbaren Bruttogeschossfläche zählen alle für das Wohnen oder
@@ -51,9 +50,8 @@ Gewerberäume ohne Arbeitsplätze, insbesondere Lagerräume.
 1)
 
 Baugesetz (bGS 721.1)
-
 * vgl. Änderungstabelle am Schluss des Erlasses
-852
+Lf. Nr. / Abl. 852
 
 1
 
@@ -98,14 +96,16 @@ Baumassenziffer
 Die Baumassenziffer (BMZ) ist die Verhältniszahl zwischen der oberirdischen Baumasse (BM) und der anrechenbaren Landfläche (LF).
 2
 
-Als oberirdische Baumasse gilt das gesamte Bauvolumen über dem gewachsenen Terrain sowie das durch Abgrabungen des gewachsenen Bodens zusätzlich in Erscheinung tretende Bauvolumen. Bei Terrainveränderungen, die durch den Bau von Strassenerschliessungsanlagen zwingend
+Als oberirdische Baumasse gilt das gesamte Bauvolumen über dem
+gewachsenen Terrain sowie das durch Abgrabungen des gewachsenen Bodens zusätzlich in Erscheinung tretende Bauvolumen. Bei Terrainveränderungen, die durch den Bau von Strassenerschliessungsanlagen zwingend
 notwendig sind, kann der projektierte oder erstellte neue Terrainverlauf als
 gewachsener Boden angenommen werden.
 3
 
 Ebenfalls als Baumasse zu berücksichtigen sind Anbauten gemäss
 Art. 11 Abs. 1. Nicht hinzuzurechnen sind dagegen Nebenbauten gemäss
-Art. 11 Abs. 2, nicht beheizbare Wintergärten und Veranden, alle mindestens dreiseitig offenen Bauteile wie Vordächer und Balkone sowie die Konstruktionsstärke der Aussenwand und des Daches. *
+Art. 11 Abs. 2, nicht beheizbare Wintergärten und Veranden, alle mindestens
+dreiseitig offenen Bauteile wie Vordächer und Balkone sowie die Konstruktionsstärke der Aussenwand und des Daches. *
 4
 
 2
@@ -437,9 +437,7 @@ Ablagerungen und Aufschichtungen
 
 1
 
-Die gleiche Vorschrift wie für die unterirdischen Bauten gilt auch für Ablagerungen und Aufschichtungen von Baumaterialien, Heu, Streue, Holz und
-dergleichen bis zu einer Höhe von 1,20 m; überschreiten sie diese Höhe,
-vergrössert sich der Abstand um die Mehrhöhe.
+Die gleiche Vorschrift wie für die unterirdischen Bauten gilt auch für Ablagerungen und Aufschichtungen von Baumaterialien, Heu, Streue, Holz und dergleichen bis zu einer Höhe von 1,20 m; überschreiten sie diese Höhe, vergrössert sich der Abstand um die Mehrhöhe.
 
 2. Kapitel: Landumlegung und Grenzbereinigung
 Art. 20
@@ -473,8 +471,9 @@ Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können
 sie eine Baulandumlegung nach Vereinbarung1) durchführen.
 3
 
-Kommt nach dem Einleitungsbeschluss weder eine Umlegung nach Vereinbarung noch die Bestellung eines Vollzugsorgans gemäss Abs. 1 zustande, so kann der Gemeinderat die Durchführung von Amtes wegen anordnen.
-Er beauftragt in diesem Falle eine oder mehrere Personen mit den Aufgaben
+Kommt nach dem Einleitungsbeschluss weder eine Umlegung nach Vereinbarung noch die Bestellung eines Vollzugsorgans gemäss Abs. 1 zustande,
+so kann der Gemeinderat die Durchführung von Amtes wegen anordnen. Er
+beauftragt in diesem Falle eine oder mehrere Personen mit den Aufgaben
 des Vollzugsorgans. Die beteiligten Grundeigentümerinnen und Grundeigentümer sind dazu anzuhören.
 Art. 22
 
@@ -610,15 +609,17 @@ Genehmigung und Eintrag im Grundbuch
 1
 
 Der Neuzuteilungsplan mit den bereinigten Rechten und Lasten bedarf zu
-seiner Gültigkeit der Genehmigung durch das Departement Bau und Umwelt, welches gleichzeitig über mittels Rekurs angefochtene Einspracheentscheide des Gemeinderates entscheidet.
+seiner Gültigkeit der Genehmigung durch das Departement Bau und Volkswirtschaft, welches gleichzeitig über mittels Rekurs angefochtene Einspracheentscheide des Gemeinderates entscheidet. *
 2
 
-Das Departement Bau und Umwelt prüft bei der Genehmigung insbesondere, ob das Baulandumlegungsverfahren korrekt durchgeführt wurde, ob sich
-der Neuzuteilungsplan auf eine rechtskräftige Nutzungsplanung abzustützen
-vermag und zweckmässig ausgestaltet ist, und ob eine vollständige Bereinigung der Rechte und Lasten vorliegt.
+Das Departement Bau und Volkswirtschaft prüft bei der Genehmigung insbesondere, ob das Baulandumlegungsverfahren korrekt durchgeführt wurde,
+ob sich der Neuzuteilungsplan auf eine rechtskräftige Nutzungsplanung
+abzustützen vermag und zweckmässig ausgestaltet ist, und ob eine vollständige Bereinigung der Rechte und Lasten vorliegt. *
 3
 
-Auf Antrag der Vollzugskommission kann das Departement Bau und Umwelt eine Teilgenehmigung aussprechen, wenn die betreffenden Grundstücke in einem Gebiet liegen, welches durch hängige Rechtsmittel nicht berührt wird.
+Auf Antrag der Vollzugskommission kann das Departement Bau und Volkswirtschaft eine Teilgenehmigung aussprechen, wenn die betreffenden
+Grundstücke in einem Gebiet liegen, welches durch hängige Rechtsmittel
+nicht berührt wird. *
 4
 
 Der genehmigte, rechtskräftige Neuzuteilungsplan bildet den Rechtsgrundausweis für die Eintragung des neuen Besitzstandes ins Grundbuch.
@@ -626,9 +627,10 @@ Der genehmigte, rechtskräftige Neuzuteilungsplan bildet den Rechtsgrundausweis 
 11
 
 721.11
-Art. 29
 
 Ausserrhodische Gesetzessammlung
+
+Art. 29
 
 Ausgleichszahlungen und Umlegungskosten
 
@@ -652,7 +654,7 @@ Gläubigerin oder an einen anderen Gläubiger abgetreten werden.
 5
 
 Die Betroffenen können innert der Auflagefrist bei der Vollzugskommission
-Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Verwaltungsgericht.
+Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Obergericht.
 Art. 30
 
 Baulandumlegung nach Vereinbarung
@@ -663,16 +665,16 @@ Baulandumlegungen können auch durch privatrechtliche Vereinbarung eingeleitet u
 2
 
 Die beteiligten Grundeigentümerinnen und Grundeigentümer teilen den
-Umlegungsperimeter dem Gemeinderat und dem Departement Bau und Umwelt mit. Diese geben ihnen die im öffentlichen Interesse einzuhaltenden
-Rahmenbedingungen bekannt.
+Umlegungsperimeter dem Gemeinderat und dem Departement Bau und
+Volkswirtschaft mit. Diese geben ihnen die im öffentlichen Interesse einzuhaltenden Rahmenbedingungen bekannt. *
 3
 
 Es sind die öffentlich-rechtlichen Vorschriften über die Erstellung des Neuzuteilungsplans, die Ausscheidung der Flächen für den Gemeinbedarf, die
 Bereinigung der Rechte und Lasten sowie die nutzungsplanungsrechtlichen
 Bestimmungen des Baugesetzes einzuhalten. Die öffentliche Auflage des
 Neuzuteilungsplans entfällt. Privatrechtlich vereinbarte Baulandumlegungen
-bedürfen einer Bewilligung des Departements Bau und Umwelt. Art. 28 ist
-sinngemäss anwendbar.
+bedürfen einer Bewilligung des Departements Bau und Volkswirtschaft.
+Art. 28 ist sinngemäss anwendbar. *
 
 12
 
@@ -716,7 +718,8 @@ Kommunale Schutzzonenplanung
 
 1
 
-Mit der kommunalen Schutzzonenplanung (Zonenplan Schutz) können Eigentumsbeschränkungen wie Bauverbote, Abbruchverbote und Baubeschränkungen sowie Vorschriften und Leistungspflichten zur Nutzung, Bewirtschaftung, Bepflanzung, den Zutritt und den Unterhalt erlassen werden.
+Mit der kommunalen Schutzzonenplanung (Zonenplan Schutz) können
+Eigentumsbeschränkungen wie Bauverbote, Abbruchverbote und Baubeschränkungen sowie Vorschriften und Leistungspflichten zur Nutzung, Bewirtschaftung, Bepflanzung, den Zutritt und den Unterhalt erlassen werden.
 Art. 33
 
 Kantonale und kommunale Schutzverordnungen
@@ -765,7 +768,8 @@ Fachstellen
 
 1
 
-Das Departement Bau und Umwelt bezeichnet eine Fachstelle für Naturund Landschaftsschutz2).
+Das Departement Bau und Volkswirtschaft bezeichnet eine Fachstelle für
+Natur- und Landschaftsschutz2). *
 Art. 37
 
 Zuständigkeiten
@@ -848,9 +852,9 @@ Ausserrhodische Gesetzessammlung
 2
 
 Betreffen Vorhaben nur Teile einer bestehenden Baute oder Anlage, sind
-sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren
-Auswirkungen auf die Umwelt erheblich sind. Die Bewilligungspflicht erstreckt sich grundsätzlich auch auf provisorische oder mit dem Baugrund
-nicht fest verbundene Bauten und Anlagen.
+sie ebenfalls bewilligungspflichtig, sofern sie baupolizeilich oder in ihren Auswirkungen auf die Umwelt erheblich sind. Die Bewilligungspflicht erstreckt
+sich grundsätzlich auch auf provisorische oder mit dem Baugrund nicht fest
+verbundene Bauten und Anlagen.
 3
 
 Häusergruppen und Weiler1) sind hinsichtlich der Baubewilligungspflicht
@@ -881,14 +885,16 @@ ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
 e) * Mauern und geschlossene Einfriedungen, welche eine Höhe von
 1,20 m nicht überschreiten, ausserhalb der Bauzone nur Natursteinmauern aus kleinformatigen Steinen bis 1,20 m Höhe;
 f)
-ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung)
-bis zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens
-200 m² innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
+ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung) bis
+zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens 200 m²
+innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
 g)
 das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen:
 1.
 auf bestehenden, rechtmässig erstellten Abstellflächen während
-der Nichtbetriebszeit, sofern ausreichend Abstellplätze für Motorfahrzeuge verbleiben;
+der Nichtbetriebszeit, sofern ausreichend Abstellplätze für
+Motorfahrzeuge verbleiben;
+
 1)
 
 16
@@ -920,8 +926,9 @@ Fläche von 1,50 m²; an Kulturobjekten und in Ortsbildern von nationaler Bedeut
 Fahnenstangen, Verkehrssignale, Strassentafeln, Strassenbeleuchtungseinrichtungen, Vermessungszeichen, einzelne Pfähle
 und Stangen, Messeinrichtungen, Schaltkästen, Hydranten und
 dergleichen;
-Gartenschwimmbecken, welche nur für eine begrenzte Dauer des Jahres aufgestellt bleiben, nicht fest mit dem Erdboden verbunden sind
-und keiner bewilligungspflichtigen Terrainveränderung bedürfen;
+Gartenschwimmbecken, welche nur für eine begrenzte Dauer des
+Jahres aufgestellt bleiben, nicht fest mit dem Erdboden verbunden
+sind und keiner bewilligungspflichtigen Terrainveränderung bedürfen;
 kleinere Anlagen der Garten- und Aussenraumgestaltung im ortsüblichen Rahmen, wie Gartenwege, Treppen, Brunnen, kleine Teiche,
 Sandkästen, Gartencheminées, Planschbecken, Kinderspielgeräte,
 künstlerische Plastiken.
@@ -987,7 +994,9 @@ Projektänderungen
 
 1
 
-Von den genehmigten Baugesuchsplänen darf nur mit Zustimmung der Gemeindebaubehörde, der betroffenen Einsprechenden und im Anwendungsbereich von Art. 100 Abs. 1 Baugesetz des Baukoordinationsdienstes abgewichen werden.
+Von den genehmigten Baugesuchsplänen darf nur mit Zustimmung der
+Gemeindebaubehörde, der betroffenen Einsprechenden und im Anwendungsbereich von Art. 100 Abs. 1 Baugesetz des Baukoordinationsdienstes
+abgewichen werden.
 2
 
 Für erhebliche Abweichungen ist ein neues Baugesuch einzureichen.
@@ -1107,9 +1116,7 @@ zu enthalten, welche zur sachgemässen Beurteilung des Vorhabens notwendig sind.
 2
 
 Das amtliche Formular ist von den Gemeinden zur Verfügung zu stellen.
-Das Departement Bau und Umwelt kann Weisungen über die einheitliche
-Gestaltung und den Inhalt der Formulare sowie die Verwendung einheitlicher
-Checklisten und Entscheidvorlagen erlassen.
+Das Departement Bau und Volkswirtschaft kann Weisungen über die einheitliche Gestaltung und den Inhalt der Formulare sowie die Verwendung einheitlicher Checklisten und Entscheidvorlagen erlassen. *
 
 20
 
@@ -1137,43 +1144,39 @@ f)
 g)
 h)
 
+i)
+
 Gesuchsformular unter Beilage der im Einzelnen erforderlichen rechnerischen Nachweise (Ausnützungsziffer usw.);
 Situationsplan, aus dem die genaue Lage des Grundstückes sowie
 Lage und Masse des Vorhabens und der Erschliessungs- und Entsorgungsanlagen ersichtlich sind. Ein Exemplar ist auf einer beglaubigten
 Kopie des gültigen Grundbuchplanes zu erstellen; bei Vorhaben gemäss Art. 44 und 45 genügt eine Fotokopie des gültigen Grundbuchplanes;
-Grundrissplan aller Geschosse in der Regel im Massstab 1:100 mit
-Angabe der technischen Anlagen (Feuerstätten usw.), der Zweckbestimmung der einzelnen Räume, der Boden- und Fensterflächen sowie
-der Hauptaussenmasse; in einem Plan ist die Umgebungsgestaltung
-einschliesslich Terrainveränderungen, Mauern, Parkplätze, Wege,
-Spielplätze, Freizeitanlagen usw. darzustellen; der Umgebungsplan
-hat sich innerhalb der Bauzone auf das ganze Baugrundstück zu erstrecken;
+Grundrissplan aller Geschosse in der Regel im Massstab 1:100 mit Angabe der technischen Anlagen (Feuerstätten usw.), der Zweckbestimmung der einzelnen Räume, der Boden- und Fensterflächen sowie der
+Hauptaussenmasse; in einem Plan ist die Umgebungsgestaltung einschliesslich Terrainveränderungen, Mauern, Parkplätze, Wege, Spielplätze, Freizeitanlagen usw. darzustellen; der Umgebungsplan hat sich
+innerhalb der Bauzone auf das ganze Baugrundstück zu erstrecken;
 Schnitt- und Fassadenpläne in der Regel im Massstab 1:100 mit Angabe der Höhenkoten, des gewachsenen und gestalteten Terrains bis an
-die Grundstücksgrenzen sowie des massgeblichen Höhenbezugspunktes (in Meereshöhe oder Höhendifferenz zu gesichertem Fixpunkt). In Ortsbildschutzzonen
-sind die Nachbarbauten in den Fassadenplänen ebenfalls darzustellen;
+die Grundstücksgrenzen sowie des massgeblichen Höhenbezugspunktes (in Meereshöhe oder Höhendifferenz zu gesichertem Fixpunkt). In Ortsbildschutzzonen sind die Nachbarbauten in den Fassadenplänen ebenfalls darzustellen;
 Baubeschrieb, soweit die beabsichtigte Ausführung aus den Plänen
 nicht ersichtlich ist;
 besondere Kanalisationseingabe mit Angabe von Leitungsdurchmesser, -gefälle und -material sowie unter Beilage der im kommunalen Abwasserreglement geforderten Unterlagen;
 Schutzraumeingabe nach gesetzlichen Vorschriften;
 Projekt und Beschrieb für Heizungs- und Energieerzeugungsanlagen
-sowie für Tankanlagen für die Lagerung von umweltgefährdenden
-Stoffen, soweit diese Vorhaben nicht Gegenstand nachfolgender, eigener Bewilligungsverfahren bilden;
+sowie für Tankanlagen für die Lagerung von umweltgefährdenden Stoffen, soweit diese Vorhaben nicht Gegenstand nachfolgender, eigener
+Bewilligungsverfahren bilden;
+Anschlussgesuche für Wasser- und Energieversorgung.
+
 21
 
 721.11
-i)
 
 Ausserrhodische Gesetzessammlung
 
-Anschlussgesuche für Wasser- und Energieversorgung.
-
 2
 
-Bei allen Fassadenänderungen (z.B. Einbau von Fenstern, Türen, Vorplatzüberdachungen usw.) ist die ganze Fassade samt den beabsichtigten
-Änderungen darzustellen.
+Bei allen Fassadenänderungen (z.B. Einbau von Fenstern, Türen, Vorplatzüberdachungen usw.) ist die ganze Fassade samt den beabsichtigten Änderungen darzustellen.
 3
 
-Bei Vorhaben mit erheblichen Terrainveränderungen, insbesondere bei Deponien und Kiesgruben, sind Höhenkurvenpläne und aussagekräftige Längsund Querschnitte für den Zustand vor Inangriffnahme und nach Abschluss
-des Vorhabens sowie gegebenenfalls ein Etappierungsplan einzureichen.
+Bei Vorhaben mit erheblichen Terrainveränderungen, insbesondere bei Deponien und Kiesgruben, sind Höhenkurvenpläne und aussagekräftige
+Längs- und Querschnitte für den Zustand vor Inangriffnahme und nach Abschluss des Vorhabens sowie gegebenenfalls ein Etappierungsplan einzureichen.
 4
 
 Falls die Beurteilung eines Gesuches es erfordert, können die Bewilligungs- und Koordinationsbehörden von der Gesuchstellerin oder dem Gesuchsteller weitere Unterlagen wie Modelle, Perspektiven, Schattendiagramme oder Fotos verlangen. Zur Verfahrensbeschleunigung können die Bewilligungs- und Koordinationsbehörden die Einreichung zusätzlicher Gesuchssätze verlangen.
@@ -1279,7 +1282,8 @@ Mit der Ausführung bewilligungspflichtiger Bauvorhaben darf erst begonnen
 werden, wenn die Baubewilligung und die nach anderen Gesetzen erforderlichen Bewilligungen rechtskräftig erteilt sind sowie über allfällige Einsprachen rechtskräftig entschieden ist.
 2
 
-Vorbehalten bleibt ein von allen zuständigen Behörden gestatteter vorzeitiger Baubeginn, welcher jedoch keinesfalls vor Ablauf der Einsprachefrist gewährt werden kann.
+Vorbehalten bleibt ein von allen zuständigen Behörden gestatteter vorzeitiger Baubeginn, welcher jedoch keinesfalls vor Ablauf der Einsprachefrist
+gewährt werden kann.
 3
 
 Die Bewilligungsinstanzen können für unbestrittene Bestandteile des Baugesuches Teilbaubewilligungen aussprechen, soweit damit die nicht bewilligten Bestandteile nicht präjudiziert werden.
@@ -1359,8 +1363,8 @@ Durchführung des Meldeverfahrens
 
 1
 
-Im Meldeverfahren entfallen die Pflicht zur Visierung sowie die Anzeige
-und die öffentliche Auflage. Das Vorhaben darf ausgeführt werden, wenn die
+Im Meldeverfahren entfallen die Pflicht zur Visierung sowie die Anzeige und
+die öffentliche Auflage. Das Vorhaben darf ausgeführt werden, wenn die
 Gemeindebaubehörde nicht innert 20 Tagen seit Eingang der Baumeldung
 der Bauherrschaft schriftlich mitteilt, dass
 a)
@@ -1439,8 +1443,8 @@ Art. 61
 
 Gemeinden, welche von der Möglichkeit der Entscheideröffnung durch den
 Baukoordinationsdienst (Art. 105 Abs. 2 Baugesetz) Gebrauch machen
-möchten, teilen dies dem Departement Bau und Umwelt jeweils per 31. Juli
-mit Wirkung für das folgende Kalenderjahr mit.
+möchten, teilen dies dem Departement Bau und Volkswirtschaft jeweils per
+31. Juli mit Wirkung für das folgende Kalenderjahr mit. *
 
 26
 
@@ -1530,77 +1534,93 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.07.2011
+05.07.2011
+05.07.2011
+05.07.2011
 
 Inkrafttreten
 01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+
+05.07.2011
+05.07.2011
+05.07.2011
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 1 Abs. 2
+Art. 2 Abs. 3
+Art. 39 Abs. 2, e)
+Art. 39 Abs. 2, h),
+3.
+Art. 39 Abs. 3, a)
+Art. 39 Abs. 3, d)
+Art. 39 Abs. 3, f)
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 36 Abs. 1
+Art. 46 Abs. 2
+Art. 61 Abs. 1
 
 Änderung
-geändert
-
-05.07.2011
-
-01.08.2011
-
-Art. 2 Abs. 3
-
-geändert
-
-05.07.2011
-
-01.08.2011
-
-geändert
-
-05.07.2011
-
-01.08.2011
-
-05.07.2011
-
-01.08.2011
-
-05.07.2011
-
-01.08.2011
-
-05.07.2011
-
-01.08.2011
-
-Art. 39 Abs. 2,
-e)
-Art. 39 Abs. 2,
-h), 3.
-Art. 39 Abs. 3,
-a)
-Art. 39 Abs. 3,
-d)
-Art. 39 Abs. 3,
-f)
-
 geändert
 geändert
 geändert
 geändert
 
 Lf. Nr. / Abl.
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
+1193/2011, 804
+1193/2011, 804
+1193/2011, 804
+1193/2011, 804
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+1193/2011, 804
+1193/2011, 804
+1193/2011, 804
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 29
 
@@ -1611,82 +1631,95 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 1 Abs. 2
+Art. 2 Abs. 3
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 36 Abs. 1
+Art. 39 Abs. 2, e)
+Art. 39 Abs. 2, h),
+3.
+Art. 39 Abs. 3, a)
+Art. 39 Abs. 3, d)
+Art. 39 Abs. 3, f)
+Art. 46 Abs. 2
+Art. 61 Abs. 1
+
+30
 
 Beschluss
+05.07.2011
+05.07.2011
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+05.07.2011
 05.07.2011
 
 Inkrafttreten
 01.08.2011
+01.08.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.08.2011
+01.08.2011
 
 Änderung
 geändert
-
-Art. 2 Abs. 3
-
-05.07.2011
-
-01.08.2011
-
 geändert
-
-Art. 39 Abs. 2,
-e)
-Art. 39 Abs. 2,
-h), 3.
-Art. 39 Abs. 3,
-a)
-Art. 39 Abs. 3,
-d)
-Art. 39 Abs. 3,
-f)
-
-05.07.2011
-
-01.08.2011
-
 geändert
-
-05.07.2011
-
-01.08.2011
-
 geändert
-
-05.07.2011
-
-01.08.2011
-
 geändert
-
-05.07.2011
-
-01.08.2011
-
 geändert
-
-05.07.2011
-
-01.08.2011
-
 geändert
-
-30
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
-1193/Abl.
-2001, 804
+1193/2011, 804
+1193/2011, 804
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1193/2011, 804
+1193/2011, 804
+
+05.07.2011
+05.07.2011
+05.07.2011
+11.05.2015
+11.05.2015
+
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2016
+01.01.2016
+
+geändert
+geändert
+geändert
+geändert
+geändert
+
+1193/2011, 804
+1193/2011, 804
+1193/2011, 804
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 1
 
