@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "631.21"
-title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2014 und 2015"
+title: "Beschluss des Kantonsrates über die Festsetzung des Steuerfusses für die Jahre 2016 und 2017"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/124247/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/124249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22321"
 format: "pdf"
 ---
@@ -12,14 +12,15 @@ format: "pdf"
 631.21
 Beschluss des Kantonsrates
 über die Festsetzung des Steuerfusses
-für die Jahre 2014 und 2015
-(vom 16. Dezember 2013)1
+für die Jahre 2016 und 2017
+(vom 14. Dezember 2015)1
 Der Kantonsrat,
-nach Einsichtnahme in die Anträge des Regierungsrates vom 18. September 20132 und der Finanzkommission vom 21. November 20133,
+nach Einsichtnahme in die Anträge des Regierungsrates vom 15. September 20152 und der Finanzkommission vom 19. November 20153,
 beschliesst:
-Der Steuerfuss für die Jahre 2014 und 2015 wird auf 100% der einfachen Staatssteuer festgesetzt.
+Der Steuerfuss für die Jahre 2016 und 2017 wird auf 100% der einfachen Staatssteuer festgesetzt.
 
 Frühere Steuerfüsse:
+2014 und 2015 100%
 2012 und 2013 100%
 2010 und 2011 100%
 2008 und 2009 100%
@@ -30,6 +31,7 @@ Frühere Steuerfüsse:
 1994 bis 1996 108%
 1991 bis 1993 108%
 
+(OS 69, 1)
 (OS 67, 1)
 (OS 65, 8)
 (OS 62, 599)
@@ -42,11 +44,11 @@ Frühere Steuerfüsse:
 
 1
 
-OS 69, 1.
-ABl 2013-09-27.
-3 ABl 2013-11-29.
+OS 71, 1.
+ABl 2015-09-25.
+3 ABl 2015-11-27.
 2
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 1
