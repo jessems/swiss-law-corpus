@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1645/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Personalwesen
 
 (Personalgesetz)
 
-Vom 05.05.2002 (Stand 01.09.2014)
+Vom 05.05.2002 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -300,19 +300,24 @@ Vom 05.05.2002 (Stand 01.09.2014)
 
 ###### Art. 43 Altersrücktritt
 
-<sup>1</sup> Angestellte können sich ab Erreichen des 60. Altersjahres vorzeitig und ab Erreichen des 63. Altersjahres ordentlich, unter Einhaltung einer sechsmonatigen Kündigungsfrist, pensionieren lassen.
+<sup>1</sup> Angestellte können sich ab Erreichen des 60. Altersjahres vorzeitig, unter Einhaltung einer sechsmonatigen Kündigungsfrist, pensionieren lassen. \*
 
-<sup>2</sup> Während der Zeitdauer des vorzeitigen Altersrücktritts haben sie nach Erreichen von mindestens 20 Dienstjahren beim Kanton Anspruch auf eine Rente im Umfang von 90 Prozent der maximalen einfachen AHV-Altersrente. Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
+<sup>2</sup> … \*
 
-<sup>3</sup> In finanziellen Härtefällen kann, zusätzlich zur Rente, wie sie gemäss Absatz 2 zur Auszahlung gelangt, die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die Pensionskasse ganz oder teilweise ausgeglichen werden.
+<sup>3</sup> Bei vorzeitiger Pensionierung kann in finanziellen Härtefällen: \*
 
-<sup>4</sup> Die in Absatz 2 aufgeführten Leistungen werden gekürzt, soweit das Gesamteinkommen aufgrund von Ansprüchen gegenüber Dritten oder aus einem Ersatzerwerb zusammen mit Leistungen aus Renten und Vorsorge mehr als 90 Prozent des früheren Einkommens beträgt.
+- a. \* die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung durch entgangene Prämienzahlungen mittels Einlage des Kantons in die Pensionskasse ganz oder teilweise ausgeglichen werden;
+- b. \* bis zur Erreichung des ordentlichen gesetzlichen AHV-Alters eine Übergangsrente im Umfang von 80 Prozent der maximalen einfachen AHV-Altersrente bezahlt werden. Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
+
+<sup>4</sup> Die in Absatz 3 aufgeführten Leistungen werden gekürzt, soweit das Gesamteinkommen aufgrund von Ansprüchen gegenüber Dritten oder aus einem Ersatzerwerb zusammen mit Leistungen aus Renten und Vorsorge mehr als 90 Prozent des früheren Einkommens beträgt. \*
 
 ###### Art. 44 Versetzung in den Ruhestand
 
 <sup>1</sup> Wenn sachliche Gründe es erfordern, können Angestellte ausnahmsweise ab dem 60. Altersjahr unter Einhaltung einer sechsmonatigen Kündigungsfrist in den Ruhestand versetzt werden.
 
-<sup>2</sup> Zusätzlich zur Rente, wie sie gemäss Artikel 43 Absatz 2 zur Auszahlung gelangt, wird die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die Pensionskasse ausgeglichen.
+<sup>2</sup> Die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung durch entgangene Prämienzahlungen wird mittels Einlage des Kantons in die Pensionskasse ausgeglichen. \*
+
+<sup>3</sup> In finanziellen Härtefällen kann eine Rente gemäss Artikel 43 Absatz 3 Buchstabe b gewährt werden. \*
 
 ###### Art. 45 Beendigung infolge Erreichen des AHV-Alters
 
@@ -455,6 +460,14 @@ SBE VIII/4 238
 | 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, g. | eingefügt | SBE 2013 19 |
 | 05.05.2013 | 25.06.2014 | Art. 28 Abs. 1, h. | eingefügt | SBE 2013 19 |
 | 04.05.2014 | 01.09.2014 | Art. 26 Abs. 2 | eingefügt | SBE 2014 41 |
+| 03.05.2015 | 01.01.2016 | Art. 43 Abs. 1 | geändert | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 43 Abs. 2 | aufgehoben | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 43 Abs. 3 | geändert | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 43 Abs. 3, a. | eingefügt | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 43 Abs. 3, b. | eingefügt | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 43 Abs. 4 | geändert | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 44 Abs. 2 | geändert | SBE 2015 34 |
+| 03.05.2015 | 01.01.2016 | Art. 44 Abs. 3 | eingefügt | SBE 2015 34 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -483,6 +496,14 @@ SBE VIII/4 238
 | Art. 28 Abs. 1, g. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
 | Art. 28 Abs. 1, h. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
 | Art. 33 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
+| Art. 43 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
+| Art. 43 Abs. 2 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 34 |
+| Art. 43 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
+| Art. 43 Abs. 3, a. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
+| Art. 43 Abs. 3, b. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
+| Art. 43 Abs. 4 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
+| Art. 44 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
+| Art. 44 Abs. 3 | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
 | Art. 50 Abs. 2 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
 | Art. 56 Abs. 1 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
 
