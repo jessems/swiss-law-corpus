@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48317/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/48318/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge d'applicazione del Codice di diritto processuale
 penale svizzero (LACPP)
-del 16 giugno 2010 (stato 1 gennaio 2013)
+del 16 giugno 2010 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2),
@@ -133,7 +133,7 @@ La Procura dei minorenni rappresenta una sezione della Procura pubblica ed è di
 La Procura pubblica ha la propria sede a Coira e gestisce degli uffici esterni decen tralizzati.
 4
 Il Governo disciplina i dettagli organizzativi e le ubicazioni degli uffici esterni in
-un'ordinanza1). Esso può strutturare la Procura pubblica in sezioni, gestite di regola
+un'ordinanza2). Esso può strutturare la Procura pubblica in sezioni, gestite di regola
 da capi procuratori pubblici.
 Art. 8
 Effettivo
@@ -153,7 +153,7 @@ Requisiti per l'assunzione
 I procuratori pubblici e i magistrati dei minorenni devono disporre delle attitudini
 personali e professionali necessarie, di una formazione conclusa in giurisprudenza,
 nonché di regola della patente di avvocato.
-1)
+2)
 
 CSC 350.110
 
@@ -466,8 +466,7 @@ Esperti ufficiali
 1
 Sono considerati in modo particolare esperti ufficiali o incaricati permanentemente
 ai sensi del Codice di procedura penale2).
-a)
-i medici distrettuali;
+a) * i medici delegati;
 b)
 il Servizio medico-legale dei Servizi psichiatrici dei Grigioni;
 c)
@@ -790,23 +789,27 @@ Tabella modifiche - Secondo decisione
 Decisione
 16.06.2010
 07.12.2011
+13.01.2015
 
 16
 
 Entrata in vigore
 01.01.2011
 01.01.2013
+01.01.2016
 
 Elemento
 atto normativo
 Art. 27
+Art. 34 cpv. 1, a)
 
 Cambiamento
 prima versione
 revisione totale
+modifica
 
 Rimando AGS
--
+2015-005
 
 350.100
 
@@ -814,20 +817,24 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 27
+Art. 34 cpv. 1, a)
 
 Decisione
 16.06.2010
 07.12.2011
+13.01.2015
 
 Entrata in vigore
 01.01.2011
 01.01.2013
+01.01.2016
 
 Cambiamento
 prima versione
 revisione totale
+modifica
 
 Rimando AGS
--
+2015-005
 
 17
