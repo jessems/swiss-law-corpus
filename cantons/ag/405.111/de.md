@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/1781/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/2180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste \*
 
-Vom 25.04.1988 (Stand 01.08.2013)
+Vom 25.04.1988 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -200,9 +200,9 @@ beschliesst:
 
 ###### § 31 \* Epidemien, Massnahmen
 
-<sup>1</sup> Der Schularzt veranlasst nach Rücksprache mit dem Amtsarzt die vorgeschriebenen Massnahmen gegen übertragbare Krankheiten gemäss Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970[^5].
+<sup>1</sup> Der Schularzt veranlasst nach Rücksprache mit dem Amtsarzt die vorgeschriebenen Massnahmen gegen übertragbare Krankheiten gemäss Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^5]. \*
 
-<sup>2</sup> Der Amtsarzt ist befugt, zur Epidemienbekämpfung an den Schulen prophylaktische Impfungen und Untersuchungen anzuordnen.
+<sup>2</sup> … \*
 
 ###### § 32 Tuberkulose
 
@@ -464,6 +464,8 @@ Bd. 12 S. 587
 | 05.12.2012 | 01.08.2013 | § 15b | Titel geändert | 2013/1-17 |
 | 05.12.2012 | 01.08.2013 | § 15b Abs. 1 | geändert | 2013/1-17 |
 | 05.12.2012 | 01.08.2013 | § 15b Abs. 2 | geändert | 2013/1-17 |
+| 25.10.2015 | 01.01.2016 | § 31 Abs. 1 | geändert | 2015/6-20 |
+| 25.10.2015 | 01.01.2016 | § 31 Abs. 2 | aufgehoben | 2015/6-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -518,6 +520,8 @@ Bd. 12 S. 587
 | § 28 | 24.03.2010 | 01.08.2010 | aufgehoben | 2010 S. 83 |
 | § 29 | 24.03.2010 | 01.08.2010 | totalrevidiert | 2010 S. 83 |
 | § 31 | 11.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 418 |
+| § 31 Abs. 1 | 25.10.2015 | 01.01.2016 | geändert | 2015/6-20 |
+| § 31 Abs. 2 | 25.10.2015 | 01.01.2016 | aufgehoben | 2015/6-20 |
 | § 33 | 24.03.2010 | 01.08.2010 | totalrevidiert | 2010 S. 83 |
 | § 36 | 24.03.2010 | 01.08.2010 | aufgehoben | 2010 S. 83 |
 | § 36 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 418 |
