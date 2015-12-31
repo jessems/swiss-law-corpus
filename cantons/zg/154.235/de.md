@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.235"
 title: "Verordnung über die Lohneinreihungen von Lehrpersonen an den Gymnasien, an der Wirtschaftsmittelschule, an der Fachmittelschule und an den Brückenangeboten"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/101366/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19757"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Lohneinreihungen von Lehrpersonen an den
 Gymnasien, an der Wirtschaftsmittelschule, an der
 Fachmittelschule und an den Brückenangeboten
-Vom 13. Mai 2008 (Stand 1. August 2008)
+Vom 13. Mai 2008 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 1 Abs. 3, § 44 Abs. 1, § 47 Abs. 2 und § 48 des Personalgesetzes vom 1. September 19941),
@@ -102,6 +102,9 @@ und Stufenanstiege, wenn nachstehende Voraussetzungen erfüllt sind:
 a) Der Aufstieg innerhalb der Gehaltsklassen erfolgt in einjährigen Stufen jeweils auf Beginn eines Kalenderjahres.
 b) Steht ein Gehaltsanstieg im Sinne von § 1 Bst. a und § 2 Bst. a an,
 wird die Zahl der angerechneten Stufen jeweils um eine reduziert.
+2
+Der erste Stufenanstieg erfolgt frühestens auf Beginn des Kalenderjahres
+nach dem erfüllten ersten Dienstjahr. *
 § 5
 Aufhebung bisherigen Rechts
 1
@@ -124,37 +127,47 @@ GS 28, 435
 Änderungstabelle - Nach Beschluss
 Beschluss
 13.05.2008
+25.08.2015
 
 4
 
 Inkrafttreten
 01.08.2008
+01.01.2016
 
 Element
 Erlass
+§ 4 Abs. 2
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 29, 729
+GS 2015/055
 
 154.235
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 4 Abs. 2
 
 Beschluss
 13.05.2008
+25.08.2015
 
 Inkrafttreten
 01.08.2008
+01.01.2016
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 29, 729
+GS 2015/055
 
 5
