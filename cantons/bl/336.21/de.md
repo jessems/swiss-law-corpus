@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "336.21"
 title: "Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/336.21/versions/1411/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/336.21/versions/1426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2738"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 13.12.1994 (Stand 01.01.2012)
+Vom 13.12.1994 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -69,9 +69,9 @@ beschliesst:
 
 ###### § 8 Inventurbehörde
 
-<sup>1</sup> Für die Errichtung des Inventars und die Siegelung beim Tode eines Steuerpflichtigen nach den Artikeln 154–159 des Bundesgesetzes vom 14. Dezember 1990[^4] über die direkte Bundessteuer sind die Bezirksschreibereien zuständig.
+<sup>1</sup> Für die Errichtung des Inventars und die Siegelung beim Tode eines Steuerpflichtigen nach den Artikeln 154 – 159 des Bundesgesetzes vom 14. Dezember 1990[^4] über die direkte Bundessteuer ist die Zivilrechtsverwaltung zuständig. \*
 
-<sup>2</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht eine weitergehende Regelung enthält, nach § 62 des Gesetzes vom 30. Mai 1911[^5] über die Einführung des Zivilgesetzbuches (EG ZGB).
+<sup>2</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht eine weitergehende Regelung enthält, nach den §§ 108 ff. des Gesetzes vom 16. November 2006[^5] über die Einführung des Zivilgesetzbuches (EG ZGB). \*
 
 # 4 Bezug und Sicherung der Steuer
 
@@ -89,11 +89,11 @@ beschliesst:
 
 ###### § 11 Erlass
 
-<sup>1</sup> Über Gesuche um Erlass der direkten Bundessteuer entscheidet, soweit die kantonale Behörde zuständig ist, die Finanz- und Kirchendirektion.
+<sup>1</sup> Über Gesuche um Erlass der direkten Bundessteuer entscheidet die kantonale Taxations- und Erlasskommission. \*
 
-<sup>2</sup> Der Vorsteher der Finanz- und Kirchendirektion vertritt die kantonale Verwaltung für die direkte Bundessteuer in der Eidgenössischen Erlasskommission. Er kann den Leiter der Erlassabteilung der Finanz- und Kirchendirektion dazu ganz oder teilweise ermächtigen.
+<sup>2</sup> Als kantonale Beschwerdeinstanzen gegen Entscheide der Taxations- und Erlasskommission über einen Erlass der direkten Bundessteuer amten das Steuergericht als 1. Instanz sowie das Kantonsgericht als 2. Instanz. Das Verfahren vor diesen Behörden richtet sich nach demjenigen für Entscheide über den Erlass der Staatssteuer. \*
 
-<sup>3</sup> Als kantonale Beschwerdeinstanzen gegen Entscheide der Finanz- und Kirchendirektion über einen Erlass der direkten Bundessteuer amten der Regierungsrat als erste Instanz sowie das Kantonsgericht als zweite Instanz. Das Verfahren vor diesen Behörden richtet sich nach demjenigen für Entscheide über den Erlass der Staatssteuer. \*
+<sup>3</sup> … \*
 
 ###### § 12 Löschung im Handelsregister
 
@@ -138,6 +138,11 @@ GS 31.872
 | 14.02.2006 | 01.03.2006 | § 7 Abs. 1 | geändert | GS 35.898 |
 | 16.09.2008 | 01.01.2009 | § 11 Abs. 3 | eingefügt | GS 36.772 |
 | 08.11.2011 | 01.01.2012 | § 15 | totalrevidiert | mit GS 37.681 |
+| 08.12.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2015.066 |
+| 08.12.2015 | 01.01.2016 | § 8 Abs. 2 | geändert | GS 2015.066 |
+| 08.12.2015 | 01.01.2016 | § 11 Abs. 1 | geändert | GS 2015.066 |
+| 08.12.2015 | 01.01.2016 | § 11 Abs. 2 | geändert | GS 2015.066 |
+| 08.12.2015 | 01.01.2016 | § 11 Abs. 3 | aufgehoben | GS 2015.066 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -150,7 +155,12 @@ GS 31.872
 | § 4 | 14.02.2006 | 01.03.2006 | totalrevidiert | GS 35.898 |
 | § 5 | 14.02.2006 | 01.03.2006 | totalrevidiert | GS 35.898 |
 | § 7 Abs. 1 | 14.02.2006 | 01.03.2006 | geändert | GS 35.898 |
+| § 8 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.066 |
+| § 8 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.066 |
+| § 11 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.066 |
+| § 11 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | GS 2015.066 |
 | § 11 Abs. 3 | 16.09.2008 | 01.01.2009 | eingefügt | GS 36.772 |
+| § 11 Abs. 3 | 08.12.2015 | 01.01.2016 | aufgehoben | GS 2015.066 |
 | § 15 | 08.11.2011 | 01.01.2012 | totalrevidiert | mit GS 37.681 |
 
 [^1]: SR 642.11
