@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.21"
 title: "Verordnung des Regierungsrates über die Pauschalierung der besonderen Berufsauslagen bei unselbständiger Erwerbstätigkeit"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.21/versions/2347/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.21/versions/2348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18447"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Pauschalierung der besonderen Berufsauslagen bei unselbständiger Erwerbstätigkeit
 
-vom 24.11.1992 (Stand 01.01.2009)
+vom 24.11.1992 (Stand 01.01.2016)
 
 # 1. Berufsauslagen
 
@@ -24,10 +24,10 @@ vom 24.11.1992 (Stand 01.01.2009)
 - 1. \* bei Benützung öffentlicher Verkehrsmittel: die tatsächlichen Kosten;
 - 2. \* bei Benützung eines Fahrrades oder eines Motorfahrrades mit gelbem Kontrollschild: bis Fr. 700.– im Jahr;
 - 3. \* bei Benützung eines Motorrades oder eines Privatautos: der Betrag, den der Steuerpflichtige bei Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen nicht zugemutet werden, ist pro Fahrkilometer ein Abzug bis Fr. –.40 für Motorräder mit weissem Kontrollschild und für Autos gemäss jährlicher Kilometerleistung wie folgt zulässig:
-  -  bis 5 000 km
-  -  von 5 001 bis 10 000 km
-  -  von 10 001 bis 15 000 km
-  -  über 15 000 km
+  -  bis 3 000 km
+  -  von 3 001 bis 5 000 km
+  -  über 5 000 km
+  -  …
 
 <sup>2</sup> Für die Hin- und Rückfahrt über Mittag können jedoch zusammen höchstens die in § 2 Absatz 2 genannten Beträge berechnet werden.
 
@@ -93,6 +93,10 @@ vom 24.11.1992 (Stand 01.01.2009)
 | § 1 Abs. 1, 1. | 02.12.2008 | 01.01.2009 | geändert | 49/2008 |
 | § 1 Abs. 1, 2. | 02.12.2008 | 01.01.2009 | geändert | 49/2008 |
 | § 1 Abs. 1, 3. | 01.12.2008 | 01.01.2009 | geändert | 49/2008 |
+| § 1 Abs. 1, 3., a. | 27.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 1 Abs. 1, 3., b. | 27.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 1 Abs. 1, 3., c. | 27.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 1 Abs. 1, 3., d. | 27.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
 | § 2 Abs. 2 | 20.02.2007 | 01.01.2007 | geändert | 8/2007 |
 | § 3 Abs. 4 | 20.02.2007 | 01.01.2007 | eingefügt | 8/2007 |
 | § 4 | 18.10.1994 | 01.01.1995 | geändert | 42/1994 |
