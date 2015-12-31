@@ -5,17 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordinanza del 18 giugno 2010 sulla comunicazione per via elettronica nell'ambito di procedimenti civili e penali nonché di procedure d'esecuzione e fallimento (OCE-PCPE)"
 short: "OCE-PCPE"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20130701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-272.1
 Ordinanza
 sulla comunicazione per via elettronica
-nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento
+nell’ambito di procedimenti civili e penali nonché di
+procedure d’esecuzione e fallimento
+
+272.1
+
 (OCE-PCPE)1
-del 18 giugno 2010 (Stato 1° luglio 2013)
+del 18 giugno 2010 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 130 capoverso 2, 139 capoverso 2 e 400 capoverso 1
@@ -141,7 +144,7 @@ Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° lug. 201
 RS 172.041.1
 
 Comunicazione per via elettronica nell’ambito di procedimenti civili
-e penali nonché di procedure d’esecuzione e fallimento
+e penali nonché di procedure d’esecuzione e fallimento. O
 
 Sezione 2:
 
@@ -276,7 +279,7 @@ elettronica le decisioni e le sentenze che sono state loro notificate in altro m
 4
 
 Comunicazione per via elettronica nell’ambito di procedimenti civili
-e penali nonché di procedure d’esecuzione e fallimento
+e penali nonché di procedure d’esecuzione e fallimento. O
 
 272.1
 
@@ -351,11 +354,16 @@ Procedura civile
 2 I riconoscimenti provvisori secondo il capoverso 1 nonché quelli secondo il diritto
 
 anteriore sono validi fino alla decisione definitiva, ma al massimo fino al
-31 dicembre 2015.
+31 dicembre 2016.10
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
+10
+
 6
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5565).
