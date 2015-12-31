@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/29034/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/29041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -508,8 +508,8 @@ c) le service compétent en matière d’impôt sur les successions et les
 donations 2) (ci-après : le Service) ;
 d) le service chargé de l’encaissement 3).
 1) Actuellement : Direction des finances.
-2) Actuellement : Service des impôts sur les successions et les donations.
-3) Actuellement : Service financier cantonal.
+2) Actuellement : Service cantonal des contributions.
+3) Actuellement : Service cantonal des contributions.
 
 Art. 28
 
@@ -738,8 +738,8 @@ Art. 45
 
 Recours
 a) Décisions sujettes à recours
-Les décisions sur réclamation peuvent faire l’objet d’un recours au Tribunal
-cantonal.
+Les décisions sur réclamation et les décisions concernant la remise peuvent
+faire l’objet d’un recours au Tribunal cantonal.
 Art. 46
 
 b) Procédure
@@ -872,8 +872,8 @@ autre raison, se trouve dans une situation telle que le paiement aurait pour
 elle des conséquences trop dures.
 2 La demande en remise doit être écrite, motivée et accompagnée des
 preuves nécessaires.
-3 La Direction statue à titre définitif, au besoin après avoir requis le préavis
-de la commune créancière des centimes additionnels.
+3 La Direction statue, au besoin après avoir requis le préavis de la commune
+créancière des centimes additionnels.
 4 La demande en remise ne suspend pas le délai de réclamation.
 Art. 57
 
