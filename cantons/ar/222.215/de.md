@@ -3,33 +3,93 @@ jurisdiction: "AR"
 number: "222.215"
 title: "Verordnung zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/186936/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/222.215/versions/980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2248"
-format: "pdf"
+format: "lexwork"
 ---
-
-515
-
-Ausserrhodische Gesetzessammlung
 
 222.215
 
-Verordnung
-zum Bundesgesetz vom 28. September 1956
-über die Allgemeinverbindlicherklärung
-von Gesamtarbeitsverträgen
-Änderung vom 24. Oktober 1994
-Der Kantonsrat des Kantons Appenzell A.Rh.
-beschliesst:
+Verordnung<br>zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 
-I.
-Die Verordnung vom 25. März 1957 zum Bundesgesetz vom 28. September
-1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
-wird wie folgt geändert:
-Art. 5
-Verfügungen der Volkswirtschaftsdirektion können innert 20 Tagen mit Rekurs an den Regierungsrat weitergezogen werden. Dessen Rekursentscheide
-und Verfügungen sind mit Beschwerde beim Verwaltungsgericht anfechtbar.
+vom 25.03.1957 (Stand 01.01.2016)
 
-II.
-Die geänderte Bestimmung tritt am 1. Januar 1995 in Kraft.
+Der Kantonsrat des Kantons Appenzell A.Rh.,
+
+gestützt auf Art. 20 Abs. 1 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^1] sowie auf Art. 48 Abs. 4 der Kantonsverfassung[^2],
+
+verordnet:
+
+###### Art. 1
+
+<sup>1</sup> Das Departement Bau und Volkswirtschaft sorgt in Verbindung mit dem kantonalen Arbeitsamt für die korrekte Erfüllung der Aufgaben, die den kantonalen Behörden im Zusammenhang mit der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen überbunden sind. \*
+
+###### Art. 2
+
+<sup>1</sup> Dem kantonalen Arbeitsamt obliegen insbesondere:
+
+- 1. \* die Publikation der Anträge auf Allgemeinverbindlicherklärung im Sinne von Art. 9 Abs. 1 BG unter Festsetzung der Einsprachefrist im Einvernehmen mit dem Departement Bau und Volkswirtschaft ;
+- 2. die Einholung der Vernehmlassung der Vertragsparteien zu Einsprachen (Art. 10 Abs. 2 BG);
+- 3. die Veröffentlichung der Allgemeinverbindlicherklärung sowie der Ausserkraftsetzung der Allgemeinverbindlichkeit gemäss Art. 14 BG;
+- 4. der Vollzug der Kostenverfügungen (Art. 6 und 15 BG).
+
+###### Art. 3
+
+<sup>1</sup> Dem Departement Bau und Volkswirtschaft sind als Spezialfunktionen übertragen: \*
+
+- 1. Begutachtung aller in die Kompetenz des Regierungsrates fallenden Fragen, soweit es sich nicht um Rekursbegehren handelt;
+- 2. Entgegennahme der Anträge auf Allgemeinverbindlicherklärung und Fristansetzung zur Ergänzung der Eingaben (Art. 8 BG);
+- 3. allfällige Beiziehung eines unabhängigen Fachmannes gemäss Art. 11 BG,
+- 4. Erlass von Kostenverfügungen im Sinne von Art. 15 BG.
+
+<sup>2</sup> Das Departement Bau und Volkswirtschaft ist berechtigt, sowohl die Einsetzung unabhängiger Kontrollorgane (Art. 6 BG) als auch die Durchführung des Verfahrens der Allgemeinverbindlicherklärung (Art. 15 BG) von der Leistung ausreichender Kostenvorschüsse abhängig zu machen. \*
+
+###### Art. 4
+
+<sup>1</sup> Der Regierungsrat beschliesst über:
+
+- 1. die Allgemeinverbindlicherklärung (Art. 7 BG);
+- 2. den Geltungsbereich der Allgemeinverbindlichkeit, sofern sich darüber nachträglich Zweifel ergeben (Art. 12 Abs. 4 BG);
+- 3. die allfällige Bestellung eines Sachverständigenausschusses zur Begutachtung der Anträge auf Allgemeinverbindlicherklärung (Art. 11 BG);
+- 4. die ganze oder teilweise Ausserkraftsetzung der Allgemeinverbindlichkeit (Art. 17 und 18 BG);
+- 5. die Bezeichnung der für die Aufsicht zuständigen Instanz, wenn Bestimmungen über die Ausgleichskasse oder andere Einrichtungen im Sinne von Art. 323<sup>ter</sup> Abs. 1 lit. b des Obligationenrechts[^3] allgemeinverbindlich erklärt werden (Art. 5 Abs. 2 BG);
+
+###### Art. 5
+
+<sup>1</sup> Verfügungen des Departements Bau und Volkswirtschaft können innert 20 Tagen mit Rekurs an den Regierungsrat weitergezogen werden. Dessen Rekursentscheide und Verfügungen sind mit Beschwerde beim Obergericht anfechtbar. \*
+
+###### Art. 6
+
+<sup>1</sup> Diese Verordnung tritt mit ihrem Erlass durch den Kantonsrat[^4] in Kraft.
+
+Lf. Nr. / Abl. aGS III/290
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 25.03.1957 | 25.03.1957 | Erlass | Erstfassung | aGS III/290 |
+| 24.10.1994 | 01.01.1995 | Art. 5 Abs. 1 | geändert | 515 / 1994, S. 887 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1, 1. | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 25.03.1957 | 25.03.1957 | Erstfassung | aGS III/290 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 2 Abs. 1, 1. | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 24.10.1994 | 01.01.1995 | geändert | 515 / 1994, S. 887 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+
+[^1]: SR 221.215.311
+[^2]: KV (bGS 111.1)
+[^3]: Heute Art. 357b Abs. 1 lit. b OR (SR 220)
+[^4]: 25. März 1957
