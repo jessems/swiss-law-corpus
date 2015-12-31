@@ -3,162 +3,154 @@ jurisdiction: "GR"
 number: "520.100"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "it"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/45143/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/263153/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8412"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-520.100
+Legge sui giorni di riposo pubblici (Legge sui giorni di riposo)
 
-Legge sui giorni di riposo pubblici (Legge sui giorni di
-riposo)
-del 22 settembre 1985 (stato 1 gennaio 1986)
+del 22 settembre 1985 (stato 1 gennaio 2016)
 
-accettata dal Popolo il 22 settembre 19851)
-Art. 1
-Campo di validità
-1
-La presente legge stabilisce i giorni di riposo pubblici e regola la protezione della
-quiete pubblica in questi giorni.
-2
-Restano riservate norme divergenti e complementari nella legislazione federale e
-cantonale.
-Art. 2
-Giorni di riposo pubblici, feste grandi
-1
-Sono considerati giorni di riposo pubblici:
-a)
-le domeniche;
-b)
-le feste di Capodanno, Venerdì Santo, Lunedì di Pasqua, Ascensione, Lunedì
-di Pentecoste, Natale e Santo Stefano.
-2
-Sono considerate feste grandi il Venerdì Santo, la Domenica di Pasqua, la Domenica di Pentecoste, la Festa federale di preghiera e il Giorno di Natale.
-Art. 3
-Giorni di riposo locali
-1
-Le competenti autorità comunali sono autorizzate a designare per il loro territorio
-comunale altre feste confessionali quali giorni di riposo locali.
-Art. 4
+accettata dal Popolo il 22 settembre 1985[^1]
 
-Salvaguardia della quiete pubblica
-a) In generale
-1
-Nei giorni di riposo pubblici sono vietate tutte le attività atte a disturbare la quiete e
-la dignità proprie di questi giorni oppure il culto divino o a offendere i sentimenti religiosi altrui, segnatamente:
-a)
-manifestazioni, lavori e attività causanti rumore o connessi con altre immis sioni di disturbo, soprattutto nelle vicinanze delle chiese durante i culti divini;
-b)
-lavori di costruzione, scavo e simili;
-1)
+###### Art. 1 Campo di validità
 
-M 11 feb. 1985, 17; PGC 1985/86, 143
+<sup>1</sup> La presente legge stabilisce i giorni di riposo pubblici e regola la protezione della quiete pubblica in questi giorni.
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>2</sup> Restano riservate norme divergenti e complementari nella legislazione federale e cantonale.
 
-1
+###### Art. 2 Giorni di riposo pubblici, feste grandi
 
-520.100
-c)
-lavori nei campi e nei boschi con riserva dell'articolo 6 lettera b;
-d)
-la vendita ambulante.
-2
-Il capoverso 1 vale per analogia anche per altri giorni di riposo locali ai sensi
-dell'articolo 3.
-Art. 5
-b) Nelle feste grandi
-1
-Nelle feste grandi sono inoltre vietati:
-a)
-gli spettacoli;
-b)
-le rappresentazioni teatrali;
-c)
-i balli pubblici;
-d)
-gli esercizi di tiro;
-e)
-le manifestazioni sportive.
-Art. 6
-Eccezioni
-1
-Nei giorni di riposo pubblici sono consentiti specialmente:
-a)
-i lavori necessari in stabilimenti e imprese che dipendono da un esercizio inin terrotto;
-b)
-i lavori agricoli dipendenti dalle condizioni atmosferiche, per quanto vi sia pericolo di deprezzamento o di rovina del raccolto;
-c)
-i servizi e i lavori, per quanto necessari al mantenimento dell'offerta turistica;
-d)
-i soccorsi.
-Art. 7
-Orari di apertura dei negozi
-1
-Resta riservata ai comuni la regolamentazione a norma di legge degli orari di apertura dei negozi.
-Art. 8
-Esecuzione
-1
-L'esecuzione della legge è compito dei comuni.
-2
-I comuni possono emanare altre norme restrittive su attività e manifestazioni che
-minacciano di disturbare la quiete sul loro territorio nei giorni di riposo pubblici.
-3
-Le competenti autorità comunali puniscono le contravvenzioni mediante multe; in
-casi lievi esse possono pronunciare un ammonimento.
-Art. 9
-Entrata in vigore
-1
-Il Governo fissa la data dell'entrata in vigore 1) della presente legge.
-2
-La nuova legge sostituisce la legge sui giorni di riposo pubblici del 13 ottobre
-1918.2)
+<sup>1</sup> Sono considerati giorni di riposo pubblici:
 
-1)
-2)
+- a) le domeniche;
+- b) le feste di Capodanno, Venerdì Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, Natale e Santo Stefano.
 
-2
+<sup>2</sup> Sono considerate feste grandi il Venerdì Santo, la Domenica di Pasqua, la Domenica di Pentecoste, la Festa federale di preghiera e il Giorno di Natale.
 
-Dichiarata in vigore per il 1° gen. 1986 con DG 2435/85
-PDG, 502
+###### Art. 3 Giorni di riposo locali
 
-520.100
+<sup>1</sup> Le competenti autorità comunali sono autorizzate a designare per il loro territorio comunale altre feste confessionali quali giorni di riposo locali.
+
+###### Art. 4 Tutela della quiete pubblica \*
+
+<sup>1</sup> Nei giorni di riposo pubblici sono vietate tutte le attività che disturbano la quiete e la dignità proprie di questi giorni oppure il culto divino o che offendono i sentimenti religiosi altrui. \*
+
+- a) \*…
+- b) \*…
+- c) \*…
+- d) \*…
+
+<sup>2</sup> Nei giorni di riposo pubblici sono consentiti segnatamente: \*
+
+- a) \* i lavori necessari in imprese che dipendono da un esercizio ininterrotto;
+- b) \* i lavori agricoli dipendenti dalle condizioni atmosferiche, per quanto vi sia pericolo di deprezzamento o di rovina del raccolto;
+- c) \* i servizi e i lavori necessari al mantenimento dell'offerta turistica;
+- d) \* i soccorsi.
+
+<sup>3</sup> I capoversi 1 e 2 valgono per analogia anche per giorni di riposo locali conformemente all'articolo 3. \*
+
+###### Art. 5 Manifestazioni 1. nei giorni di riposo pubblici, fatta eccezione per le feste grandi \*
+
+<sup>1</sup> Le manifestazioni a favore della salute, dello svago, dello sport, della cultura o dell'intrattenimento sono autorizzate se non sono contrarie allo scopo della presente legge. \*
+
+- a) \*…
+- b) \*…
+- c) \*…
+- d) \*…
+- e) \*…
+
+###### Art. 6 2. nelle feste grandi \*
+
+<sup>1</sup> I comuni autorizzano manifestazioni a favore della salute, dello svago, dello sport, della cultura o dell'intrattenimento nelle feste grandi, se non sono contrarie al senso della festa grande. \*
+
+- a) \*…
+- b) \*…
+- c) \*…
+- d) \*…
+
+###### Art. 7 Orari di apertura dei negozi
+
+<sup>1</sup> Resta riservata ai comuni la regolamentazione a norma di legge degli orari di apertura dei negozi.
+
+###### Art. 8 Esecuzione
+
+<sup>1</sup> L'esecuzione della legge è compito dei comuni.
+
+<sup>2</sup> I comuni possono emanare altre norme restrittive su attività e manifestazioni che minacciano di disturbare la quiete sul loro territorio nei giorni di riposo pubblici.
+
+<sup>3</sup> Le competenti autorità comunali puniscono le contravvenzioni mediante multe; in casi lievi esse possono pronunciare un ammonimento.
+
+###### Art. 9 Entrata in vigore
+
+<sup>1</sup> Il Governo fissa la data dell'entrata in vigore[^2] della presente legge.
+
+<sup>2</sup> La nuova legge sostituisce la legge sui giorni di riposo pubblici del 13 ottobre 1918.[^3]
 
 Tabella modifiche - Secondo decisione
-Decisione
-22.09.1985
 
-Entrata in vigore
-01.01.1986
-
-Elemento
-atto normativo
-
-Cambiamento
-prima versione
-
-Rimando AGS
--
-
-3
-
-520.100
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 22.09.1985 | 01.01.1986 | atto normativo | prima versione | - |
+| 18.08.2015 | 01.01.2016 | Art. 4 | modifica titolo | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 1 | modifica | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 1, a) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 1, b) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 1, c) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 1, d) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 2 | modifica | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 2, a) | introduzione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 2, b) | introduzione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 2, c) | introduzione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 2, d) | introduzione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 4 cpv. 3 | introduzione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 | modifica titolo | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 cpv. 1 | modifica | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 cpv. 1, a) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 cpv. 1, b) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 cpv. 1, c) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 cpv. 1, d) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 5 cpv. 1, e) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 6 | modifica titolo | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 6 cpv. 1 | modifica | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 6 cpv. 1, a) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 6 cpv. 1, b) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 6 cpv. 1, c) | abrogazione | 2015-032 |
+| 18.08.2015 | 01.01.2016 | Art. 6 cpv. 1, d) | abrogazione | 2015-032 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
 
-4
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 22.09.1985 | 01.01.1986 | prima versione | - |
+| Art. 4 | 18.08.2015 | 01.01.2016 | modifica titolo | 2015-032 |
+| Art. 4 cpv. 1 | 18.08.2015 | 01.01.2016 | modifica | 2015-032 |
+| Art. 4 cpv. 1, a) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 4 cpv. 1, b) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 4 cpv. 1, c) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 4 cpv. 1, d) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 4 cpv. 2 | 18.08.2015 | 01.01.2016 | modifica | 2015-032 |
+| Art. 4 cpv. 2, a) | 18.08.2015 | 01.01.2016 | introduzione | 2015-032 |
+| Art. 4 cpv. 2, b) | 18.08.2015 | 01.01.2016 | introduzione | 2015-032 |
+| Art. 4 cpv. 2, c) | 18.08.2015 | 01.01.2016 | introduzione | 2015-032 |
+| Art. 4 cpv. 2, d) | 18.08.2015 | 01.01.2016 | introduzione | 2015-032 |
+| Art. 4 cpv. 3 | 18.08.2015 | 01.01.2016 | introduzione | 2015-032 |
+| Art. 5 | 18.08.2015 | 01.01.2016 | modifica titolo | 2015-032 |
+| Art. 5 cpv. 1 | 18.08.2015 | 01.01.2016 | modifica | 2015-032 |
+| Art. 5 cpv. 1, a) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 5 cpv. 1, b) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 5 cpv. 1, c) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 5 cpv. 1, d) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 5 cpv. 1, e) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 6 | 18.08.2015 | 01.01.2016 | modifica titolo | 2015-032 |
+| Art. 6 cpv. 1 | 18.08.2015 | 01.01.2016 | modifica | 2015-032 |
+| Art. 6 cpv. 1, a) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 6 cpv. 1, b) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 6 cpv. 1, c) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
+| Art. 6 cpv. 1, d) | 18.08.2015 | 01.01.2016 | abrogazione | 2015-032 |
 
-Decisione
-22.09.1985
-
-Entrata in vigore
-01.01.1986
-
-Cambiamento
-prima versione
-
-Rimando AGS
--
+[^1]: M 11 feb. 1985, 17; PGC 1985/86, 143
+[^2]: Dichiarata in vigore per il 1° gen. 1986 con DG 2435/85
+[^3]: PDG, 502
