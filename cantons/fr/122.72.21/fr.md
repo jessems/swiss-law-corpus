@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/20995/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20996/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -977,10 +977,13 @@ Ecoles professionnelles (EPAI, EPAC,
 22–24
 25
 27–29
-13–14
+15
 15
 17
-13–14
+
+m
+
+15
 17–19
 16
 
