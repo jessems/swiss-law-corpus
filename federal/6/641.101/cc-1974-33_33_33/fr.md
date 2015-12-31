@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Ordonnance du 3 décembre 1973 sur les droits de timbre (OT)"
 short: "OT"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les droits de timbre
 641.101
 
 (OT)
-du 3 décembre 1973 (Etat le 1er janvier 2015)
+du 3 décembre 1973 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 22, let. a, et 54 de la loi fédérale du 27 juin 1973
@@ -57,6 +57,7 @@ timbre de négociation.
 ou par des moyens analogues, la consultation de toutes les opérations et sommes
 essentielles du point de vue fiscal, depuis la pièce comptable originale jusqu’aux
 comptes annuels et relevés d’impôt, doit être garantie.
+
 RO 1974 33
 1
 RS 641.10
@@ -136,7 +137,7 @@ gages, des cautionnements, des garanties ou des assurances de cautionnement, con
 
 2
 
-Droit de timbre. O
+Droits de timbre. O
 
 641.101
 
@@ -268,14 +269,14 @@ Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5073).
 Abrogés par le ch. I de l’O du 28 oct. 1992, avec effet au 1er avr. 1993 (RO 1993 228).
 
-Droit de timbre. O
+Droits de timbre. O
 
 Art. 10
 
 641.101
 
-Versements supplémentaires; transfert de la majorité des droits
-de participation
+Versements supplémentaires; transfert de la majorité des droits de
+participation
 
 1 Toute société anonyme, société en commandite par actions ou société à responsabi-
 
@@ -298,8 +299,8 @@ le bilan ayant servi de base au transfert.
 22
 
 Droit sur les bons de jouissance de sociétés anonymes,
-sociétés en commandite par actions et sociétés
-à responsabilité limitée
+sociétés en commandite par actions et sociétés à
+responsabilité limitée
 
 Art. 1116
 1 Toute société anonyme, société en commandite par actions ou société à responsabi-
@@ -399,7 +400,7 @@ Nouvelle teneur selon le ch. I 1 de l'O du 18 juin 2010, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 15 fév. 2012, en vigueur depuis le 1er mars 2012
 (RO 2012 791).
 
-Droit de timbre. O
+Droits de timbre. O
 
 641.101
 
@@ -424,11 +425,6 @@ importants pour le sursis ou la remise; si le requérant ne satisfait pas à cet
 
 contributions concernant le sursis à la perception ou la remise des droits de timbre
 est régi par les dispositions générales de la procédure fédérale.23
-
-26
-
-…
-
 Art. 17a et 17b 24
 
 3
@@ -442,8 +438,10 @@ Début de l’assujettissement au droit
 1 L’assujettissement au droit du commerçant de titres commence au début de l’acti-
 
 vité commerciale.
+2 Les sociétés, les institutions de prévoyance professionnelle et de prévoyance liée
 
-22
+ainsi que les pouvoirs publics mentionnés à l’art. 13, al. 3, let. d et f de la loi sont
+assujettis au droit six mois après l’expiration de l’exercice au cours duquel les conditions prévues par cette disposition se sont réalisées. Les titres dont la gérance fidu22
 23
 
 24
@@ -465,10 +463,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 1992, en vigueur depuis le 1e
 
 Impôts
 
-2 Les sociétés, les institutions de prévoyance professionnelle et de prévoyance liée
-
-ainsi que les pouvoirs publics mentionnés à l’art. 13, al. 3, let. d et f de la loi sont
-assujettis au droit six mois après l’expiration de l’exercice au cours duquel les conditions prévues par cette disposition se sont réalisées. Les titres dont la gérance fiduciaire est prouvée ne sont pas des actifs au sens de cette disposition en tant qu’ils
+ciaire est prouvée ne sont pas des actifs au sens de cette disposition en tant qu’ils
 figurent séparément dans le bilan à présenter à l’Administration fédérale des contributions.26
 Art. 19
 
@@ -521,18 +516,21 @@ nature de l’opération;
 
 nombre ou valeur nominale des titres;
 
-Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
-(RO 2006 2349).
-
-Droit de timbre. O
-
 4.
-
-641.101
 
 désignation des titres;
 
-5.27 cours des titres, monnaie et cours de conversion pour les monnaies étrangères;
+5.27
+
+cours des titres, monnaie et cours de conversion pour les monnaies étrangères;
+
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2349).
+
+Droits de timbre. O
+
+641.101
+
 6.28 nom, domicile, Etat de résidence et numéro du commerçant de titres du vendeur et de l’acheteur;
 7.
 
@@ -567,8 +565,11 @@ la fin de chaque trimestre, page par page ou jour par jour.31
 
 dans un classeur ou reliées, elles seront conservées pendant cinq ans après l’expiration de l’année civile au cours de laquelle la dernière inscription a été faite. Elles
 peuvent également être conservées sous forme électronique si les conditions énumérées à l’art. 2 sont remplies.32
+8 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi
 
-27
+ne sont pas obligés d’inscrire au registre les opérations effectuées avec des banques
+suisses au sens de la loi fédérale sur les banques ni les opérations effectuées avec des
+commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi, à condi27
 28
 29
 30
@@ -594,11 +595,7 @@ Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er
 
 Impôts
 
-8 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi
-
-ne sont pas obligés d’inscrire au registre les opérations effectuées avec des banques
-suisses au sens de la loi fédérale sur les banques ni les opérations effectuées avec des
-commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi, à condition qu’ils n’aient pas justifié de leur qualité de commerçant de titres lors de la
+tion qu’ils n’aient pas justifié de leur qualité de commerçant de titres lors de la
 conclusion de ces opérations.33
 Art. 22
 
@@ -626,11 +623,12 @@ Art. 2334
 
 Décompte entre commerçants de titres
 
-1 Les banques au sens de la loi fédérale du 8 novembre 1934 sur les banques et les
+1 Les banques au sens de la loi du 8 novembre 1934 sur les banques35, la Banque
 
-caisses d’épargne35, la Banque nationale suisse et les centrales d’émission de lettres
-de gage sont considérées comme des commerçants de titres enregistrés sans qu’elles
-aient à justifier de cette qualité.
+nationale suisse, les contreparties centrales au sens de la loi du 19 juin 2015 sur
+l’infrastructure des marchés financiers36 et les centrales d’émission de lettres de
+gage sont considérées comme des commerçants de titres enregistrés sans qu’elles
+aient à justifier de cette qualité.37
 2 Tous les autres commerçants de titres doivent justifier de leur qualité de commer-
 
 çant de titres enregistré par une déclaration à leurs contractants, sur formule officielle (carte). Ils doivent numéroter les cartes et les inscrire sur une liste spéciale
@@ -638,7 +636,7 @@ aient à justifier de cette qualité.
 qu’ils tiendront à la disposition de l’Administration fédérale des contributions.
 3 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 2, d et f de la loi,
 
-peuvent s’abstenir de justifier de leur qualité de commerçant de titres dans les relations commerciales qu’ils entretiennent avec des banques suisses et des commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi (art. 21, al. 8).36
+peuvent s’abstenir de justifier de leur qualité de commerçant de titres dans les relations commerciales qu’ils entretiennent avec des banques suisses et des commerçants suisses de titres au sens de l’art. 13, al. 3, let. b, ch. 1 de la loi (art. 21, al. 8).38
 4 Le contribuable doit tenir à la disposition de l’Administration fédérale des contri-
 
 butions les cartes qui lui ont été remises, classées dans l’ordre des numéros attribués
@@ -647,6 +645,8 @@ aux commerçants de titres.
 34
 35
 36
+37
+38
 
 10
 
@@ -655,10 +655,13 @@ de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006 (RO 2006 2349).
 Nouvelle teneur selon le ch. I. de l’O du 28 oct. 1992, en vigueur depuis le 1er avr. 1993
 (RO 1993 228). Voir aussi l’al. 2 des disp. fin. de cette mod. à la fin du texte.
 RS 952.0
+RS 958.1
+Nouvelle teneur selon le ch. 7 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
 (RO 2006 2349).
 
-Droit de timbre. O
+Droits de timbre. O
 
 Art. 24
 
@@ -692,27 +695,26 @@ effet.
 
 ou les pouvoirs publics rendent vraisemblable que, bientôt, ils rempliront de nouveau les conditions posées par l’art. 13, al. 3, let. d et f de la loi, ils peuvent, à leur
 demande, rester volontairement enregistrés en qualité de commerçants de titres, mais
-au maximum pendant deux ans.37
+au maximum pendant deux ans.39
 4 L’intéressé doit, pour la date de radiation de son enregistrement en tant que commerçant de titres, révoquer au moyen d’une formule officielle toutes les déclarations
 qu’il avait remises; il en informera l’Administration fédérale des contributions et lui
-enverra la liste mentionnée à l’art. 23, al. 2.38
+enverra la liste mentionnée à l’art. 23, al. 2.40
 5 Le relevé définitif sera adressé et les droits payés à l’Administration fédérale des
 
 contributions dans les trente jours suivant la radiation de l’enregistrement en tant que
 commerçant de titres.
-Art. 25a39
+Art. 25a41
 
 Stock commercial du commerçant de titres professionnel
 
 1 Les banques et les sociétés financières à caractère bancaire au sens de la loi fédé-
 
-rale du 8 novembre 1934 sur les banques et les caisses d’épargne40, ainsi que la Banque nationale suisse, sont des commerçants de titres professionnels au sens de
-l’art. 14, al. 3, de la loi.
+rale du 8 novembre 1934 sur les banques et les caisses d’épargne42, la Banque nationale suisse et les contreparties centrales au sens de la loi du 19 juin 2015 sur
 
-37
-38
 39
 40
+41
+42
 
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
 (RO 2006 2349).
@@ -728,6 +730,7 @@ RS 952.0
 
 Impôts
 
+l’infrastructure des marchés financiers43 sont des commerçants de titres professionnels au sens de l’art. 14, al. 3, de la loi.44
 2 Les commerçants de titres mentionnés à l’art. 13, al. 3, let. b, ch. 1, de la loi ne
 
 peuvent prétendre à l’exonération du stock commercial que s’ils ont apporté la
@@ -742,11 +745,11 @@ stock commercial de la Banque nationale.
 
 a.
 
-que le commerçant de titres a fait figurer au bilan à leur prix d’achat, conformément à l’art. 665 du code des obligations41;
+que le commerçant de titres a fait figurer au bilan à leur prix d’achat, conformément à l’art. 665 du code des obligations45;
 
-b.42 qui constituent des participations permanentes au sens des dispositions
+b.46 qui constituent des participations permanentes au sens des dispositions
 d’exécution de la FINMA fondées sur l’art. 42 de l’ordonnance du 30 avril
-2014 sur les banques43;
+2014 sur les banques47;
 c.
 
 qui ne sont pas librement et en tout temps négociables parce que, par exemple:
@@ -761,6 +764,15 @@ qui sont pris ferme par le commerçant de titres lors d’une émission.
 5 Le commerçant de titres professionnel doit acquitter pour lui-même la moitié du
 
 droit de négociation lorsqu’il transfère:
+
+43
+44
+45
+46
+47
+
+12
+
 a.
 
 des titres acquis sans droit de négociation du stock commercial dans un autre
@@ -770,6 +782,16 @@ b.
 
 des titres d’un autre stock dans le stock commercial.
 
+RS 958.1
+Nouvelle teneur selon le ch. 7 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+RS 220
+Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+RS 952.02
+
+Droits de timbre. O
+
 4
 
 Droit de timbre sur les primes d’assurance
@@ -778,27 +800,13 @@ Art. 26
 
 Déclaration de la qualité de contribuable
 
+641.101
+
 1 Les assureurs soumis à la surveillance de la Confédération, ainsi que les assureurs
 
 suisses ayant un statut de droit public doivent s’annoncer spontanément à l’Administration fédérale des contributions avant de pratiquer l’assurance. Les assureurs qui
 n’exploitent que des assurances dont les primes sont exemptées du droit (art. 22 de
 la loi) ne sont pas astreints à la déclaration.
-
-41
-42
-43
-
-12
-
-RS 220
-Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-RS 952.02
-
-Droit de timbre. O
-
-641.101
-
 2 La déclaration indiquera: le nom (raison sociale) et le siège de l’entreprise, ainsi
 
 que toutes les succursales en Suisse qui remplissent les conditions de l’assujettissement au droit (art. 21 s. de la loi), l’exercice comptable, le début de l’activité et les
@@ -813,7 +821,7 @@ droit s’annoncera spontanément à l’Administration fédérale des contribut
 la conclusion du contrat. La déclaration indiquera le nom et l’adresse du preneur
 d’assurance, la branche d’assurance, l’assureur étranger et la date d’échéance de la
 prime.
-Art. 26a44
+Art. 26a48
 
 Assurance sur la vie susceptible de rachat
 
@@ -825,7 +833,7 @@ l’assurance décès vie entière et l’assurance de rentes avec restitution d
 2 Lorsqu’un contrat combine une assurance susceptible de rachat et une assurance
 
 non susceptible de rachat, seule est soumise au droit de timbre la prime de l’assurance susceptible de rachat qui est indiquée séparément dans le contrat.
-Art. 26b45
+Art. 26b49
 
 Versement périodique des primes
 
@@ -833,6 +841,10 @@ Versement périodique des primes
 
 paiement des primes est périodique au sens de l’art. 22, let. a, de la loi, les assurances qui sont financées par des primes annuelles d’un montant pratiquement égal,
 réparties sur toute la durée du contrat. Tombent aussi dans cette catégorie:
+
+48
+49
+
 a.
 
 les assurances dont les primes croissent régulièrement;
@@ -840,6 +852,17 @@ les assurances dont les primes croissent régulièrement;
 b.
 
 les assurances dont les primes sont indexées;
+
+Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
+(RO 1998 961).
+Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
+(RO 1998 961).
+
+13
+
+641.101
+
+Impôts
 
 c.
 
@@ -856,24 +879,9 @@ les assurances décès vie entière à durée réduite du paiement des primes.
 particulier:
 a.
 
-44
-45
-
 lorsque la durée du contrat est inférieure à cinq ans ou
 
-Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
-(RO 1998 961).
-Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
-(RO 1998 961).
-
-13
-
-641.101
 b.
-
-Art. 27
-
-Impôts
 
 lorsque, en dépit du paiement périodique des primes convenu par contrat, il
 n’y a pas eu paiement de cinq primes annuelles durant les cinq premières
@@ -881,6 +889,9 @@ années de la durée du contrat, à moins:
 1. que l’obligation de payer les primes n’ait cessé en raison du décès ou de
 l’invalidité de la personne assurée ou
 2. que la valeur de règlement (valeur de rachat, y compris les participations aux excédents) ne soit inférieure à la somme des primes payées.
+
+Art. 27
+
 Assurance de corps de véhicule
 
 1 Est considérée comme assurance de corps de véhicule au sens des art. 22, let. k, et
@@ -905,22 +916,14 @@ font l’objet de taux différents. Lorsque la facture de prime d’assurance in
 créances qui relèvent d’obligations légales d’un canton ou de la Confédération et qui
 ne font pas partie de la prime d’assurance, elles doivent être indiquées et nommées
 de façon univoque et séparée; lorsque cette exigence n’est pas remplie le droit de
-timbre est dû sur le montant total.46
+timbre est dû sur le montant total.50
 2 Si une assurance est entreprise en commun par plusieurs assureurs (coassurance),
 
 chaque assureur doit payer le droit selon l’al. 1 pour la partie de la prime qui le
 concerne. Toutefois, si tous les participants au contrat de coassurance sont des assureurs soumis à la surveillance de la Confédération ou des assureurs suisses de droit
-public, l’apériteur de la coassurance doit acquitter la totalité du droit.47
-3 Dans les trente jours suivant l’expiration de chaque trimestre, le preneur d’assu-
-
-rance suisse assujetti au droit (art. 25, 2e phrase, de la loi) doit le payer spontanément à l’Administration fédérale des contributions, au moyen d’une formule officielle, pour les primes versées pendant cette période.
-4 Pour
-
-éviter des complications disproportionnées, l’Administration fédérale des
-contributions peut permettre ou instituer une procédure d’acquittement du droit dérogeant aux al. 1 et 3.
-
-46
-47
+public, l’apériteur de la coassurance doit acquitter la totalité du droit.51
+50
+51
 
 14
 
@@ -929,16 +932,24 @@ Nouvelle teneur selon le ch. I 1 de l’O du 15 oct. 2008, en vigueur depuis le
 Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er juil. 2006
 (RO 2006 2349).
 
-Droit de timbre. O
-
-5
+Droits de timbre. O
 
 641.101
 
+3 Dans les trente jours suivant l’expiration de chaque trimestre, le preneur d’assu-
+
+rance suisse assujetti au droit (art. 25, 2e phrase, de la loi) doit le payer spontanément à l’Administration fédérale des contributions, au moyen d’une formule officielle, pour les primes versées pendant cette période.
+4 Pour
+
+éviter des complications disproportionnées, l’Administration fédérale des
+contributions peut permettre ou instituer une procédure d’acquittement du droit dérogeant aux al. 1 et 3.
+
+5
+
 Dispositions transitoires
 
-Art. 29 et 3048
-Art. 30a49
+Art. 29 et 3052
+Art. 30a53
 
 Assurances sur la vie
 
@@ -958,33 +969,25 @@ dès le 1er juillet 1974:
 –
 
 l’ordonnance d’exécution des lois fédérales concernant les droits de timbre,
-du 7 juin 192850, à l’exception des art. 75 à 83;
+du 7 juin 192854, à l’exception des art. 75 à 83;
 
 –
 
 l’ordonnance d’exécution de la loi fédérale du 24 juin 1937 complétant et
 modifiant la législation fédérale sur les droits de timbre, du 1er octobre
-193751;
+193755;
 
 dès le 1er janvier 1975:
 –
 
-les art. 75 à 83 de l’ordonnance d’exécution des lois fédérales concernant les
-droits de timbre, du 7 juin 192852.
-
-Art. 32
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur:
-le 1er juillet 1974, pour les art. 1 à 25 et 29 à 31;
-le 1er janvier 1975, pour les art. 26 à 28.
-
-48
-49
-50
-51
 52
+53
+54
+55
+56
+
+les art. 75 à 83 de l’ordonnance d’exécution des lois fédérales concernant les
+droits de timbre, du 7 juin 192856.
 
 Abrogés par le ch. I de l’O du 24 mai 2006, avec effet au 1er juil. 2006 (RO 2006 2349).
 Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 1998
@@ -992,16 +995,23 @@ Introduit par le ch. I de l’O du 9 mars 1998, en vigueur depuis le 1er avr. 19
 [RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1, 1966 385 art. 71
 al. 1 1749]
 [RS 6 173; RO 1954 1167 ch. II 1202]
-[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1,
-1966 385 art. 71 al. 1 1749]
+[RS 6 136; RO 1954 1167 ch. I, 1958 371 disp. trans. art. 7 al. 1, 1966 385 art. 71
+al. 1 1749]
 
 15
 
 641.101
+Art. 32
 
 Impôts
 
-Dispositions finales de la modification du 28 octobre 199253
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur:
+le 1er juillet 1974, pour les art. 1 à 25 et 29 à 31;
+le 1er janvier 1975, pour les art. 26 à 28.
+
+Dispositions finales de la modification du 28 octobre 199257
 1 Les déclarations relatives à la qualité de commerçant de titres qui ont été remises
 
 avant l’entrée en vigueur de la présente modification ne sont plus valables à partir du
@@ -1010,7 +1020,7 @@ avant l’entrée en vigueur de la présente modification ne sont plus valables 
 
 l’art. 23, al. 1, le commerçant de titres ne peut considérer comme commerçants de
 titres que les contreparties qui lui prouvent qu’elles ont été enregistrées en tant que
-contribuables, conformément à la modification du 4 octobre 199154 de la loi.
+contribuables, conformément à la modification du 4 octobre 199158 de la loi.
 3 Pour
 
 les sociétés mentionnées à l’art. 13, al. 3, let. d, de la loi, l’obligation
@@ -1018,13 +1028,13 @@ d’acquitter le droit de négociation commence le 1er avril 1993, pour autant q
 dernier bilan établi avant le 30 septembre 1992 ou à cette date, se compose pour plus
 de 10 millions de francs de documents imposables.
 
-Disposition transitoire de la modification du 18 juin 201055
+Disposition transitoire de la modification du 18 juin 201059
 Les dispositions modifiées s’appliquent aux prestations imposables échéant après le
 31 juillet 2010.
 
-53
-54
-55
+57
+58
+59
 
 16
 

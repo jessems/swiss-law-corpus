@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/33_33_33"
 title: "Ordinanza del 3 dicembre 1973 concernente le tasse di bollo (OTB)"
 short: "OTB"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/33_33_33/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-33_33_33-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le tasse di bollo
 641.101
 
 (OTB)
-del 3 dicembre 1973 (Stato 1° gennaio 2015)
+del 3 dicembre 1973 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 22 lettera a nonché 54 della legge federale del 27 giugno 19731
@@ -53,6 +53,7 @@ analogia le disposizioni dell’ordinanza del 24 aprile 20025 sui libri di comme
 mezzi simili, tutte le operazioni e le cifre essenziali dal punto di vista fiscale devono
 essere garantite dal giustificativo originale fino al conto annuale e al rendiconto
 d’imposta.
+
 RU 1973 33
 1
 RS 641.10
@@ -407,11 +408,6 @@ questo obbligo, la richiesta è respinta.
 
 buzioni concernenti la dilazione o il condono di tasse sono retti dalle disposizioni
 generali concernenti l’organizzazione giudiziaria.23
-
-26
-
-...
-
 Art. 17a e 17b 24
 
 3
@@ -432,6 +428,17 @@ sono soggetti alla tassa sei mesi dopo la fine dell’esercizio contabile durant
 le condizioni ivi menzionate si sono verificate. I titoli la cui amministrazione fiduciaria è dimostrata, non sono considerati attivi nel senso di tale disposizione purché
 siano esposti separatamente nel bilancio da inoltrare all’Amministrazione federale
 delle contribuzioni.26
+Art. 19
+
+Dichiarazione come contribuente
+
+1 Il negoziatore di titoli è tenuto a dichiararsi spontaneamente all’Amministrazione
+
+federale delle contribuzioni prima dell’inizio dell’obbligo fiscale (art. 18).
+2 Nella
+
+dichiarazione si devono indicare: il nome (la ditta sociale) e la sede
+dell’azienda nonché di tutte le succursali in Svizzera che soddisfano le condizioni
 
 23
 
@@ -451,23 +458,12 @@ Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 200
 7
 
 641.101
-Art. 19
 
 Imposte
 
-Dichiarazione come contribuente
-
-1 Il negoziatore di titoli è tenuto a dichiararsi spontaneamente all’Amministrazione
-
-federale delle contribuzioni prima dell’inizio dell’obbligo fiscale (art. 18).
-2 Nella
-
-dichiarazione si devono indicare: il nome (la ditta sociale) e la sede
-dell’azienda nonché di tutte le succursali in Svizzera che soddisfano le condizioni
 dell’obbligo fiscale o, se trattasi di persona giuridica o di società commerciale senza
 personalità giuridica con sede statutaria all’estero, la ditta sociale e il luogo della
 sede principale nonché l’indirizzo della succursale in Svizzera; il periodo dell’esercizio contabile; la data d’inizio dell’obbligo fiscale. Alla dichiarazione si devono allegare i documenti necessari al controllo dell’obbligo fiscale (statuto, bilanci, deliberazioni concernenti aumenti di capitale, ecc.).
-
 3 Le modificazioni che subentrano dopo l’inizio dell’obbligo fiscale, concernenti i
 
 fatti da dichiarare o i documenti da inoltrare conformemente al capoverso 2, in particolare l’apertura di nuove succursali, devono essere dichiarate spontaneamente
@@ -506,20 +502,29 @@ Numero o valore nominale dei titoli
 
 Designazione dei titoli
 
-5.27 Corso dei titoli, valuta e cambio per le valute estere
+5.27
+
+Corso dei titoli, valuta e cambio per le valute estere
+
 6.28 Nome, domicilio, Stato di domicilio e numero di negoziatore di titoli del
 venditore e del compratore;
 7.
-
-27
-28
-
-8
 
 Controvalore in valuta svizzera:
 a. negoziazioni soggette alla tassa:
 aa. titoli svizzeri
 bb. titoli esteri,
+b. negoziazioni non soggette alla tassa.
+
+3 Tutti i negozi devono essere iscritti nel registro entro tre giorni dalla loro conclu-
+
+sione o dalla ricezione del rendiconto, sempreché non siano esenti dalla tassa in virtù
+dell’articolo 14 capoverso 1 lettere a, b o d–g della legge. Se lo domanda, l’Am-
+
+27
+28
+
+8
 
 Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° apr. 1993 (RU 1993 228).
 Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006
@@ -529,14 +534,7 @@ Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 200
 
 Tasse di bollo. O
 
-b.
-
-negoziazioni non soggette alla tassa.
-
-3 Tutti i negozi devono essere iscritti nel registro entro tre giorni dalla loro conclu-
-
-sione o dalla ricezione del rendiconto, sempreché non siano esenti dalla tassa in virtù
-dell’articolo 14 capoverso 1 lettere a, b o d–g della legge. Se lo domanda, l’Amministrazione federale delle contribuzioni deve poter avere accesso, per il loro
+ministrazione federale delle contribuzioni deve poter avere accesso, per il loro
 controllo, ai dati delle operazioni che non devono essere iscritte nel registro.29
 4 A meno che non si tratti di una semplice operazione di compra o di vendita, tutti i
 
@@ -568,12 +566,6 @@ Iscrizione del controvalore
 
 1 Come controvalore (art. 16 cpv. 1 L) si può iscrivere nel registro:
 
-29
-30
-31
-32
-33
-
 a.
 
 il corso dei titoli negoziati, indicato nel rendiconto, compreso il bonifico per
@@ -582,6 +574,18 @@ interessi correnti o per cedole non ancora staccate;
 b.
 
 oppure l’ammontare finale del rendiconto.
+
+2 Il modo d’iscrizione può essere modificato soltanto all’inizio di un esercizio conta-
+
+bile.
+3 Un controvalore espresso in valuta estera dev’essere convertito e iscritto in franchi
+
+svizzeri (art. 28 L).
+29
+30
+31
+32
+33
 
 Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006
 (RU 2006 2349).
@@ -599,12 +603,6 @@ del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2349).
 
 Imposte
 
-2 Il modo d’iscrizione può essere modificato soltanto all’inizio di un esercizio conta-
-
-bile.
-3 Un controvalore espresso in valuta estera dev’essere convertito e iscritto in franchi
-
-svizzeri (art. 28 L).
 4 Trattandosi di titoli svizzeri ed esteri legati in modo tale da non poter essere nego-
 
 ziati separatamente, l’intero controvalore è da iscrivere nella rubrica «Titoli svizzeri».
@@ -614,7 +612,10 @@ Conteggio tra negoziatori di titoli
 
 1 Le banche nel senso della legge federale dell’8 novembre 193435 sulle banche e le
 
-casse di risparmio, la Banca nazionale svizzera e le centrali di emissione di obbligazioni fondiarie sono considerate, senza speciale prova, negoziatori di titoli registrati.
+casse di risparmio, la Banca nazionale svizzera, le controparti centrali ai sensi della
+legge del 19 giugno 201536 sull’infrastruttura finanziaria e le centrali di emissione di
+obbligazioni fondiarie sono considerate, senza speciale prova, negoziatori di titoli
+registrati.37
 2 Tutti gli altri negoziatori di titoli devono provare ai loro contraenti, tramite dichiarazione su modulo ufficiale (carta), di essere negoziatori di titoli registrati. Essi
 devono numerare le carte rilasciate, iscriverle in una speciale distinta (con il nome e
 l’indirizzo del destinatario, la data del rilascio, il numero progressivo) e tenerle a
@@ -622,7 +623,7 @@ disposizione dell’Amministrazione federale delle contribuzioni.
 3 I negoziatori di titoli secondo l’articolo 13 capoverso 3 lettera b numero 2 e lettere
 
 d ed f della legge possono rinunciare a provare la loro qualità di negoziatore di titoli
-nelle relazioni d’affari con le banche svizzere nonché con negoziatori di titoli svizzeri giusta l’articolo 13 capoverso 3 lettera b numero 1 della legge (art. 21 cpv. 8).36
+nelle relazioni d’affari con le banche svizzere nonché con negoziatori di titoli svizzeri giusta l’articolo 13 capoverso 3 lettera b numero 1 della legge (art. 21 cpv. 8).38
 4 Il contribuente deve tenere a disposizione dell’Amministrazione federale delle con-
 
 tribuzioni le carte a lui rilasciate, ordinate in base al numero di negoziatore di titoli.
@@ -639,22 +640,6 @@ periodo (art. 15 cpv. 1 e 2 L).
 2 Onde evitare complicazioni sproporzionate, l’Amministrazione federale delle contribuzioni può permettere o istituire una procedura di riscossione differente da quella
 del capoverso 1.
 
-34
-35
-36
-
-10
-
-Nuovo testo giusta il n. I dell’O del 28 ott. 1993, in vigore dal 1° apr. 1993 (RU 1992 228).
-Per il cpv. 1 vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-RS 952.0
-Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006
-(RU 2006 2349).
-
-641.101
-
-Tasse di bollo. O
-
 Art. 25
 
 Fine dell’obbligo fiscale
@@ -662,6 +647,26 @@ Fine dell’obbligo fiscale
 1 Chi vuole abbandonare l’attività commerciale o ritiene di non più essere negozia-
 
 tore di titoli nel senso della legge deve darne immediata comunicazione all’Amministrazione federale delle contribuzioni.
+34
+35
+36
+37
+38
+
+10
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 1993, in vigore dal 1° apr. 1993 (RU 1992 228).
+RS 952.0
+RS 958.1
+Nuovo testo giusta il n. 7 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5413).
+Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006
+(RU 2006 2349).
+
+641.101
+
+Tasse di bollo. O
+
 2 L’Amministrazione federale delle contribuzioni decide, d’ufficio o sulla base della
 
 comunicazione, se e in qual momento cessa l’obbligo fiscale, e fissa la data a partire
@@ -670,24 +675,26 @@ dalla quale la radiazione dal registro del negoziatore di titoli prende effetto.
 
 poteri pubblici dimostrano che probabilmente soddisferanno di nuovo alle condizioni dell’articolo 13 capoverso 3 lettere d ed f della legge, essi possono, su propria
 richiesta, restare volontariamente iscritti nel registro come negoziatori di titoli, al
-massimo però per la durata di due anni.37
+massimo però per la durata di due anni.39
 4 L’interessato deve, per la data della radiazione della sua registrazione quale nego-
 
 ziatore di titoli e mediante modulo ufficiale, revocare tutte le dichiarazioni da lui
 rilasciate, comunicare la revoca all’Amministrazione federale delle contribuzioni e
-spedirle la distinta di cui all’articolo 23 capoverso 2.38
+spedirle la distinta di cui all’articolo 23 capoverso 2.40
 5 Il rendiconto definitivo è da indicare e le tasse sono da pagare all’Amministrazione
 federale delle contribuzioni entro 30 giorni dalla radiazione della registrazione quale
 negoziatore di titoli.
 
-Art. 25a39
+Art. 25a41
 
 Stock commerciale del negoziatore professionale
 
-1 Le banche e le società finanziarie di carattere bancario nel senso della legge fede-
+1 Le banche e le società finanziarie di carattere bancario nel senso della legge federa-
 
-rale dell’8 novembre 193440 sulle banche e le casse di risparmio come pure la Banca
-nazionale svizzera sono negoziatori professionali ai sensi dell’articolo 14 capoverso 3 della legge.
+le dell’8 novembre 193442 sulle banche e le casse di risparmio, la Banca nazionale
+svizzera e le controparti centrali ai sensi della legge del 19 giugno 201543
+sull’infrastruttura finanziaria sono negoziatori professionali ai sensi dell’articolo 14
+capoverso 3 della legge.44
 2 I negoziatori di titoli secondo l’articolo 13 capoverso 3 lettera b numero 1 della
 
 legge possono esigere l’esonerazione dello stock commerciale solamente se hanno
@@ -701,18 +708,24 @@ commerciale della Banca nazionale svizzera.
 
 a.
 
-37
-38
 39
 40
 41
+42
+43
+44
+45
 
-il negoziatore di titoli, sulla base dell’articolo 665 del Codice delle obbligazioni41, ha fatto iscrivere a bilancio al loro prezzo d’acquisto;
+il negoziatore di titoli, sulla base dell’articolo 665 del Codice delle obbligazioni45, ha fatto iscrivere a bilancio al loro prezzo d’acquisto;
+
 Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006
 (RU 2006 2349).
 Nuovo testo giusta il n. I dell’O del 28 ott. 1992, in vigore dal 1° apr. 1993 (RU 1993 228).
 Introdotto dal n. I dell’O del 28 ott. 1992, in vigore dal 1° apr. 1993 (RU 1993 228).
 RS 952.0
+RS 958.1
+Nuovo testo giusta il n. 7 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5413).
 RS 220
 
 11
@@ -721,7 +734,7 @@ RS 220
 
 Imposte
 
-b.42 costituiscono partecipazioni durevoli ai sensi delle disposizioni di esecuzione della FINMA fondate sull’articolo 42 dell’ordinanza del 30 aprile 201443
+b.46 costituiscono partecipazioni durevoli ai sensi delle disposizioni di esecuzione della FINMA fondate sull’articolo 42 dell’ordinanza del 30 aprile 201447
 sulle banche;
 c.
 
@@ -771,8 +784,8 @@ Confederazione, deve dichiararsi spontaneamente all’Amministrazione federale
 delle contribuzioni dopo la conclusione del contratto. La dichiarazione deve indicare
 il nome e l’indirizzo del contraente d’assicurazione, il ramo d’assicurazione, l’assicuratore straniero e la data di scadenza del premio.
 
-42
-43
+46
+47
 
 12
 
@@ -784,7 +797,7 @@ RS 952.02
 
 Tasse di bollo. O
 
-Art. 26a44
+Art. 26a48
 
 Assicurazione sulla vita riscattabile
 
@@ -795,7 +808,7 @@ intera e l’assicurazione di rendita con garanzia di restituzione del premio.
 2 Se un’assicurazione riscattabile e una non riscattabile sono abbinate in un con-
 
 tratto, soggiace alla tassa unicamente il premio dichiarato separatamente per l’assicurazione riscattabile.
-Art. 26b45
+Art. 26b49
 
 Pagamento periodico dei premi
 
@@ -849,8 +862,8 @@ rischio di furto del veicolo.
 
 memente all’articolo 22 lettera k della legge, se il peso dell’aeromobile è superiore a
 5700 chilogrammi.
-44
-45
+48
+49
 
 Introdotto dal n. I dell’O del 9 mar. 1998, in vigore dal 1° apr. 1998 (RU 1998 961).
 Introdotto dal n. I dell’O del 9 mar. 1998, in vigore dal 1° apr. 1998 (RU 1998 961).
@@ -872,14 +885,14 @@ termine di 30 giorni dalla scadenza di ogni trimestre dell’esercizio contabile
 premi incassati durante detto periodo (art. 23 L); nel rendiconto deve figurare separatamente l’ammontare dei premi per i differenti rami di assicurazione. La ripartizione a seconda dei rami di assicurazione si estende pure alle assicurazioni combinate, nella misura in cui gli elementi che compongono il premio siano oggetto di
 differenti aliquote di tassa. Se, sulla base di disposizioni legali di un Cantone o della
 Confederazione, nel conteggio dei premi sono inclusi crediti non destinati al pagamento di un premio d’assicurazione, questi devono essere designati in modo chiaro e
-riportati separatamente; in caso contrario, la tassa è dovuta sull’importo totale.46
+riportati separatamente; in caso contrario, la tassa è dovuta sull’importo totale.50
 
 2 Se un’assicurazione è assunta in comune da più assicuratori (coassicurazione),
 
 ognuno di essi deve pagare la tassa, conformemente al capoverso 1, per la parte di
 premio che lo concerne. Tuttavia, se tutti i partecipanti al contratto di coassicurazione sono assicuratori sottoposti alla vigilanza della Confederazione o assicuratori
 svizzeri di diritto pubblico, l’assicuratore responsabile dalla coassicurazione deve
-versare la totalità della tassa.47
+versare la totalità della tassa.51
 3 Il contraente d’assicurazione svizzero soggetto alla tassa (art. 25 per. 2 L) è tenuto
 a pagarla spontaneamente all’Amministrazione federale delle contribuzioni, nel termine di 30 giorni dalla scadenza di ogni trimestre e sulla base di un modulo ufficiale, per i premi versati durante detto periodo.
 4 Onde evitare complicazioni sproporzionate, l’Amministrazione federale delle contribuzioni può permettere o istituire una procedura d’incasso della tassa differente
@@ -889,17 +902,17 @@ dai capoversi 1 e 3.
 
 Disposizioni transitorie
 
-Art. 29 e 3048
-Art. 30a49
+Art. 29 e 3052
+Art. 30a53
 
 Assicurazioni sulla vita
 
 La tassa sui premi per l’assicurazione sulla vita riscattabile è prelevata sulle assicurazioni che iniziano dopo il 31 marzo 1998.
 
-46
-47
-48
-49
+50
+51
+52
+53
 
 14
 
@@ -926,18 +939,18 @@ Sono abrogati:
 al 1° luglio 1974:
 –
 
-l’ordinanza del 7 giugno 192850 per l’esecuzione delle leggi federali concernenti le tasse di bollo, esclusi gli articoli 75 a 83;
+l’ordinanza del 7 giugno 192854 per l’esecuzione delle leggi federali concernenti le tasse di bollo, esclusi gli articoli 75 a 83;
 
 –
 
-l’ordinanza del 1° ottobre 193751 per l’esecuzione della legge federale del
+l’ordinanza del 1° ottobre 193755 per l’esecuzione della legge federale del
 24 giugno 1937 che completa e modifica la legislazione federale sulle tasse
 di bollo;
 
 al 1° gennaio 1975:
 –
 
-gli articoli 75 a 83 dell’ordinanza del 7 giugno 192852 per l’esecuzione delle
+gli articoli 75 a 83 dell’ordinanza del 7 giugno 192856 per l’esecuzione delle
 leggi federali concernenti le tasse di bollo.
 
 Art. 32
@@ -948,7 +961,7 @@ La presente ordinanza entra in vigore:
 il 1° luglio 1974, per gli articoli 1 a 25 e 29 a 31;
 il 1° gennaio 1975, per gli articoli 26 a 28.
 
-Disposizioni finali della modifica del 28 ottobre 199253
+Disposizioni finali della modifica del 28 ottobre 199257
 1 Le
 
 dichiarazioni concernenti la qualità di negoziatore di titoli emesse prima
@@ -959,13 +972,16 @@ dell’entrata in vigore della presente modifica non sono più valide a contare 
 
 ticolo 23 capoverso 1, il negoziatore di titoli può considerare negoziatori di titoli
 solamente i contraenti che gli provano di essere contribuenti secondo la modifica del
-4 ottobre 199154 della legge sulle tasse di bollo.
+4 ottobre 199158 della legge sulle tasse di bollo.
+3 Per le società di cui all’articolo 13 capoverso 3 lettera d della legge, l’obbligo di
 
-50
-51
-52
-53
+versare la tassa di negoziazione comincia il 1° aprile 1993 se l’ultimo bilancio, allestito non oltre il 30 settembre 1992, espone documenti imponibili per oltre 10 milioni di franchi.
+
 54
+55
+56
+57
+58
 
 [CS 6 138; RU 1954 1067 n. I, 1958 375 disp. trans. art. 7 cpv. 1, 1966 384 art. 71
 cpv. 1 1732]
@@ -981,15 +997,11 @@ RU 1993 222
 
 Imposte
 
-3 Per le società di cui all’articolo 13 capoverso 3 lettera d della legge, l’obbligo di
-
-versare la tassa di negoziazione comincia il 1° aprile 1993 se l’ultimo bilancio, allestito non oltre il 30 settembre 1992, espone documenti imponibili per oltre 10 milioni di franchi.
-
-Disposizione transitoria della modifica del 18 giugno 201055
+Disposizione transitoria della modifica del 18 giugno 201059
 Le disposizioni modificate sono applicabili alle prestazioni imponibili che scadono
 dopo il 31 luglio 2010.
 
-55
+59
 
 16
 
