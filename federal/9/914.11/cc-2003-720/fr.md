@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Ordonnance du 26 novembre 2003 sur les mesures d'accompagnement social dans l'agriculture (OMAS)"
 short: "OMAS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’agriculture
 914.11
 
 (OMAS)
-du 26 novembre 2003 (Etat le 1er janvier 2014)
+du 26 novembre 2003 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 79, al. 2, 80, al. 2 et 3, 81, al. 1, 86a, al. 2, et 177, al. 1,
@@ -57,10 +57,9 @@ Art. 2
 
 Besoin en travail exigé
 
-1 Les prêts au titre de l’aide aux exploitations, visés à l’art. 1, al. 1, let. b, ne sont
+1 Les prêts au titre de l’aide aux exploitations ne sont versés que si l’exploitation
 
-versés que si l’exploitation exige le travail d’au moins 1,25 unité de main-d’œuvre
-standard (UMOS).4
+exige le travail d’au moins 1,0 unité de main-d’œuvre standard (UMOS).4
 2 En complément à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la terminologie
 
 agricole5, l’Office fédéral de l’agriculture (OFAG) peut fixer des facteurs supplé-
@@ -74,8 +73,8 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 3
 Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6211).
 4
-Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6353).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4537).
 5
 RS 910.91
 
@@ -87,15 +86,10 @@ Crédit agricole
 
 mentaires pour le calcul des unités de main-d’œuvre standard dans des branches de
 production spéciales.6
-3 Ne sont pas prises en compte pour le calcul du besoin en travail:
-
-a.7 les surfaces agricoles utiles situées à plus de 15 km de distance par la route
-du centre d’exploitation;
-b.
+3 …7
 
 Art. 3
 
-les mesures destinées à une diversification des activités dans le secteur agricole et dans les branches connexes, visées à l’art. 106, al. 1, let. c, LAgr.
 Besoin en travail exigé dans les régions menacées
 
 1 Dans les régions de la région de montagne et des collines où l’exploitation agricole
@@ -133,6 +127,10 @@ une formation équivalente dans une profession agricole spécialisée.13
 3 S’agissant des requérants mariés, il suffit qu’un des conjoints remplisse les condi-
 
 tions mentionnées à l’al. 2.
+4 La gestion d’une exploitation avec succès pendant au moins trois ans, preuve à
+
+l’appui, est assimilée aux qualifications visées à l’al. 2.14
+
 6
 7
 8
@@ -141,13 +139,13 @@ tions mentionnées à l’al. 2.
 11
 12
 13
+14
 
 2
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3927).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3927).
+Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4537).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3927).
 Nouvelle expression selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le
@@ -158,14 +156,13 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 RS 412.10
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 887).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
 
-Mesures d’accompagnement social. O
+Mesures d’accompagnement social dans l’agriculture. O
 
 914.11
 
-4 La gestion d’une exploitation avec succès pendant au moins trois ans, preuve à
-
-l’appui, est assimilée aux qualifications visées à l’al. 2.14
 5 S’agissant des exploitants d’une exploitation située dans une région visée à l’art. 3,
 
 al. 1, une formation professionnelle initiale dans une autre profession sanctionnée
@@ -208,15 +205,14 @@ al. 1, let. b, ne peut être accordé qu’au terme d’un délai d’attente de
 3 Les dettes coûtant intérêt ne doivent pas dépasser le double et demie de la valeur
 
 de rendement avant la conversion de dettes.
-14
+4 La dernière conversion de dettes doit remonter à au moins dix ans.
+
 15
 16
 17
 18
 19
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 887).
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 887).
 RS 642.11
@@ -231,8 +227,6 @@ Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 
 914.11
 
 Crédit agricole
-
-4 La dernière conversion de dettes doit remonter à au moins dix ans.
 
 Art. 6a20
 
@@ -282,20 +276,28 @@ doit pas dépasser, par exploitation, les montants suivants:
 Francs
 
 a.
-b.
 
 dans la zone de plaine
-dans la zone des collines et dans la région de montagne
-
-Art. 824
 
 800 000
+
+b.
+
+dans la zone des collines et dans la région de montagne
+
 700 000.23
+
+Art. 824
 
 Montant des prêts destinés à la conversion de dettes
 
 Les prêts accordés en vertu de l’art. 1, al. 1, let. b, peuvent servir à convertir des
 dettes coûtant intérêt jusqu’à concurrence de 50 % de la valeur de rendement.
+Art. 9
+
+Demandes, examen des demandes et décision
+
+1 Les demandes de prêts doivent être adressées au canton.
 
 20
 21
@@ -315,15 +317,10 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6353).
 
-Mesures d’accompagnement social. O
-
-Art. 9
+Mesures d’accompagnement social dans l’agriculture. O
 
 914.11
 
-Demandes, examen des demandes et décision
-
-1 Les demandes de prêts doivent être adressées au canton.
 2 Le canton examine la demande, évalue si la mesure prévue est nécessaire, décide
 
 de l’octroi de l’aide et fixe les conditions et les charges au cas par cas. Il peut renoncer à l’octroi de prêts inférieurs à 20 000 francs.
@@ -372,6 +369,7 @@ relative à l’octroi d’un prêt. La décision cantonale sert d’attestation
 3 Le canton peut compenser les remboursements annuels avec les prestations de la
 
 Confédération versées à l’emprunteur.27
+
 25
 26
 27
@@ -473,7 +471,7 @@ Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6211).
 
-Mesures d’accompagnement social. O
+Mesures d’accompagnement social dans l’agriculture. O
 
 914.11
 
@@ -574,8 +572,8 @@ encore versés.37
 
 Art. 1838
 
-Délai de résiliation pour la demande de restitution
-des fonds fédéraux
+Délai de résiliation pour la demande de restitution des
+fonds fédéraux
 
 Le délai de résiliation pour les fonds fédéraux à restituer est fixé à trois mois.
 
@@ -644,7 +642,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6211).
 RS 211.412.11
 
-Mesures d’accompagnement social. O
+Mesures d’accompagnement social dans l’agriculture. O
 
 d.
 
@@ -818,7 +816,7 @@ mière fois six mois après le début de la reconversion professionnelle.
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
 (RO 2006 887).
 
-Mesures d’accompagnement social. O
+Mesures d’accompagnement social dans l’agriculture. O
 
 914.11
 
@@ -899,9 +897,9 @@ Entrée en vigueur
 1 Sous réserve de l’al. 2, la présente ordonnance entre en vigueur le 1er janvier 2004.
 2 La section 2 (art. 19 à 30) entre en vigueur le 1er janvier 2004 et reste applicable
 jusqu’au 31 décembre 2015.52
-3 La durée de validité de la section 2 (art. 19 à 30) est prolongée jusqu’au 31 décem-
+3 La durée de validité de la section 2 (art. 19 à 30) est prolongée jusqu’au 31 dé-
 
-bre 2019.53
+cembre 2019.53
 
 50
 51
