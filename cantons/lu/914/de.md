@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "914"
 title: "Richtlinien für die Unterstützung von Strukturverbesserungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/914/versions/2682/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/914/versions/2767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10858"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Richtlinien<br>für die Unterstützung von Strukturverbesserungen
 
-vom 22.10.2002 (Stand 01.01.2013)
+vom 22.10.2002 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -89,58 +89,34 @@ beschliesst:
 
 # 3 Einzelbetriebliche Massnahmen und Werke
 
-## 3.1 Ökonomiegebäude für raufutterverzehrende Nutztiere
+## 3.1 … \*
 
-###### § 12 Betriebsgrössen
+###### § 12 Rechtsverweis \*
 
-<sup>1</sup> Der Bau und der Umbau von Ökonomiegebäuden für raufutterverzehrende Nutztiere können unterstützt werden, wenn die Bewirtschaftung des Betriebs mindestens folgende Anzahl Standard-Arbeitskräfte erfordert:
+<sup>1</sup> Für die Unterstützung von einzelbetrieblichen Massnahmen ist sinngemäss die eidgenössische Strukturverbesserungsverordnung vom 7. Dezember 1998[^5] anwendbar. \*
 
-- a. Haupterwerbsbetrieb: 2,0 Standard-Arbeitskräfte
-- b. Nebenerwerbsbetrieb: 1,5 Standard-Arbeitskräfte
+- a. \* …
+- b. \* …
 
-<sup>2</sup> Die Zahl der Standard-Arbeitskräfte wird aufgrund der Verhältnisse nach der Investition gemäss den Bestimmungen der Verordnung über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen vom 7. Dezember 1998[^5] berechnet. Sömmerungsweiden werden mit 0,01 Standard-Arbeitskräften pro Hektare, fremdes Sömmerungsvieh wird mit 0,01 Standard-Arbeitskräften pro Normalstoss und Wald mit 0,015 Standard-Arbeitskräften pro Hektare angerechnet.
+<sup>2</sup> … \*
 
-<sup>3</sup> Auf Betrieben, deren Bewirtschaftung weniger als 2,0 beziehungsweise 1,5 Standard-Arbeitskräfte erfordert, können kostengünstige Umbauten mit Agrarkrediten unterstützt werden. Als kostengünstig gelten Umbauten, wenn deren Investitionskosten 50 Prozent der anrechenbaren Neubaukosten nicht übersteigen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Auf Zu- und Nebenerwerbsbetrieben können Investitionen von über 150 000 Franken nur unterstützt werden, wenn der Gesuchsteller oder die Gesuchstellerin ein Betriebsentwicklungskonzept und eine Strukturanalyse der Nachbarbetriebe vorlegt, die zeigen, dass die Investition dem angestrebten Strukturwandel in der Landwirtschaft nicht zuwiderläuft.
+<sup>4</sup> … \*
 
-###### § 13 Überbetriebliche Zusammenarbeit
+###### § 13 \* …
 
-<sup>1</sup> Vor der Unterstützung des Baus oder Umbaus von Ökonomiegebäuden für raufutterverzehrende Nutztiere sind kostengünstigere überbetriebliche Zusammenarbeitsformen zu prüfen.
+###### § 14 \* …
 
-<sup>2</sup> Für Betriebsgemeinschaften müssen Verträge mit einer Laufzeit von mindestens 15 Jahren vorliegen.
+###### § 15 \* …
 
-###### § 14 Pachtland
+###### § 16 \* …
 
-<sup>1</sup> Pachtland kann einem Betrieb bei der Berechnung der Standard-Arbeitskräfte angerechnet werden, wenn Pachtverträge mit folgenden Mindestlaufzeiten vorliegen:
+###### § 17 \* …
 
-| Anteil Pachtland an der landwirtschaftlichen Nutzfläche | Mindestlaufzeit |
-|---|---|
-| bis 30 Prozent | 6 Jahre |
-| über 30 bis 50 Prozent | 9 Jahre |
-| über 50 Prozent | 12 Jahre |
+## 3.2 … \*
 
-###### § 15 Anrechenbares Raumprogramm
-
-<sup>1</sup> Für die Berechnung des anrechenbaren Raumprogramms werden nur Landflächen im ortsüblichen Bewirtschaftungsbereich, das heisst bis zu einer Bewirtschaftungsdistanz von maximal 10 Kilometern berücksichtigt. Land in der Bauzone wird nicht angerechnet.
-
-###### § 16 Tierhaltungssysteme
-
-<sup>1</sup> Grundsätzlich werden nur der Bau oder der Umbau von besonders tierfreundlichen Stallhaltungssystemen unterstützt. Für die Unterstützung von Anbindeställen hat die Gesuchstellerin oder der Gesuchsteller besondere Gründe, wie beispielsweise erheblich tiefere Kosten, nachzuweisen.
-
-###### § 17 Gesamtkosten
-
-<sup>1</sup> Die Gesamtkosten für den Bau oder den Umbau von Ökonomiegebäuden für raufutterverzehrende Nutztiere dürfen den Luzerner Baukostenindex für Scheunen nicht übersteigen. Allfällige Zusatzkosten für die Erfüllung von Auflagen des Natur- und Landschaftsschutzes müssen separat ausgewiesen werden. Bei Umbauten werden die bestehenden Gebäudeteile nicht angerechnet.
-
-<sup>2</sup> Bei höher gelegenen Gebäuden kann wegen grösserer Schneelasten ein Zuschlag bis 10 Prozent gemacht werden.
-
-## 3.2 Erschliessungen
-
-###### § 18
-
-<sup>1</sup> Erschliessungen von Einzelbetrieben können unterstützt werden, wenn die Bewirtschaftung eines Betriebs mindestens 1,0 Standard-Arbeitskräfte erfordert und der Gesuchsteller oder die Gesuchstellerin ein Betriebsentwicklungskonzept und eine Strukturanalyse der Nachbarbetriebe vorlegt, die zeigen, dass die Investition dem angestrebten Strukturwandel in der Landwirtschaft nicht zuwiderläuft.
-
-<sup>2</sup> Im Übrigen gelten die §§ 12 Absatz 2, 13 und 14 sinngemäss.
+###### § 18 \* …
 
 # 4 Schlussbestimmungen
 
@@ -160,6 +136,21 @@ G 2002 487
 | § 4a | 30.11.2007 | 01.01.2008 | eingefügt | G 2007 435 |
 | § 6 | 30.11.2007 | 01.01.2008 | geändert | G 2007 435 |
 | § 8 | 23.03.2004 | 01.04.2004 | geändert | G 2004 254 |
+| Titel 3.1 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 12 | 16.02.2016 | 01.01.2016 | Titel geändert | G 2016 5 |
+| § 12 Abs. 1 | 16.02.2016 | 01.01.2016 | geändert | G 2016 5 |
+| § 12 Abs. 1, a. | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 12 Abs. 1, b. | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 12 Abs. 2 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 12 Abs. 3 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 12 Abs. 4 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 13 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 14 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 15 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 16 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 17 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| Titel 3.2 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
+| § 18 | 16.02.2016 | 01.01.2016 | aufgehoben | G 2016 5 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -171,9 +162,24 @@ G 2002 487
 | 30.11.2007 | 01.01.2008 | § 4 | geändert | G 2007 435 |
 | 30.11.2007 | 01.01.2008 | § 4a | eingefügt | G 2007 435 |
 | 30.11.2007 | 01.01.2008 | § 6 | geändert | G 2007 435 |
+| 16.02.2016 | 01.01.2016 | Titel 3.1 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 | Titel geändert | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 Abs. 1 | geändert | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 Abs. 1, a. | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 Abs. 1, b. | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 Abs. 2 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 Abs. 3 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 12 Abs. 4 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 13 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 14 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 15 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 16 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 17 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | Titel 3.2 | aufgehoben | G 2016 5 |
+| 16.02.2016 | 01.01.2016 | § 18 | aufgehoben | G 2016 5 |
 
 [^1]: SRL Nr. 902
 [^2]: SRL Nr. 903
 [^3]: SRL Nr. 945
 [^4]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
-[^5]: SR 910.91
+[^5]: SR 913.1
