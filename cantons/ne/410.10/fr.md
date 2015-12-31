@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/56573/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/56578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'organisation scolaire (LOS)
 
 Etat au
 er
-1 août 2014
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -119,7 +119,7 @@ scolarité
 obligatoire
 
 Art. 412) La scolarité obligatoire est gratuite pour les enfants qui fréquentent
-une école publique au sens des articles 25.
+une école publique au sens de l’article 25.
 
 Laïcité de
 l'enseignement
@@ -521,35 +521,19 @@ fonctions et titres
 légaux
 
 Art. 3633) Le département détermine les titres requis pour la nomination à un
-poste de directeur ou de membre du personnel enseignant:
-a) pour l'enseignement primaire:
-– le diplôme délivré par la Haute école pédagogique des cantons de
-Berne, du Jura et de Neuchâtel (HEP-BEJUNE) (- 2 à + 6);
-– le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
-– les brevets spéciaux délivrés par le Conseil d'Etat;
-33)
+poste de directeur ou de membre du personnel enseignant.
+Art. 3734)
 
-6
+33)
 
 Teneur selon L du 21 juin 2000 (FO 2000 N° 49) et L du 25 janvier 2011 (FO 2011 N° 5)
 avec effet au début de l'année scolaire 2011-2012
+34)
+Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+
+6
 
 410.10
-– les titres jugés équivalents;
-b) pour l'enseignement secondaire:
-–
-–
-–
-–
-–
-
-le diplôme délivré par la HEP-BEJUNE (+ 7 à + 12);
-le certificat d'aptitudes pédagogiques décerné par le Conseil d'Etat;
-le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
-les brevets spéciaux délivrés par le Conseil d'Etat;
-les titres jugés équivalents.
-
-Art. 3734)
 Exigences et
 équivalence
 
@@ -607,26 +591,6 @@ Il tient compte de la personnalité de chacun d'eux.
 
 D. Formation et perfectionnement
 Art. 4338)
-
-34)
-
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-36)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-37)
-er
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-38)
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-35)
-
-7
-
-410.10
 Perfectionnement
 professionnel
 
@@ -642,7 +606,29 @@ Dispositions financières et systèmes de gestion
 Principe
 
 Art. 4541) 1L'Etat contribue aux dépenses des communes en accordant une
-subvention (indemnité) à leurs écoles des cycles 1, 2 et 3.
+subvention à leurs écoles des cycles 1, 2 et 3.
+35)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+er
+2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+36)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+37)
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+38)
+Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+39)
+Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
+40)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+
+7
+
+410.10
 2
 
 L'Etat assume seul les dépenses relatives:
@@ -679,25 +665,6 @@ Art. 46 La responsabilité financière inhérente aux charges d'enseignement
 appartient aux communes qui bénéficient des subventions de l'Etat.
 Art. 47 L'Etat ni les communes ne subventionnent l'enseignement privé.
 
-39)
-
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-41)
-Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
-er
-N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
-début de l'année scolaire 2011-2012
-42)
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45) et modifié par L du 18 février 2014 (FO
-er
-2014 N° 11) avec effet au 1 août 2014
-40)
-
-8
-
-410.10
 Subventionnement des
 traitements
 a) Règle
@@ -710,19 +677,34 @@ L'Etat prend en charge au titre de subvention cantonale:
 
 a) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux membres du corps enseignant;
-b) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
-sociales à charge de l'employeur, servis aux directeurs pour leurs heures
-d'enseignement, et les 25% du traitement inhérent à leurs tâches
-administratives;
+b) abrogée;
 c) les 37% des prestations dues par les communes à la Caisse de pensions
-de l'Etat pour les directeurs et les membres du personnel enseignant des
-établissements communaux d'enseignement public.
+de l'Etat pour les membres du personnel enseignant des établissements
+communaux d'enseignement public.
 2
 
 Le présent article ne s'applique pas aux cotisations et autres contributions
 dues par l'employeur à la Caisse cantonale de remplacement du personnel des
 établissements d'enseignement public qui font l'objet d'autres lois.
 Art. 4944)
+41)
+
+Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
+er
+N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
+début de l'année scolaire 2011-2012
+42)
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45) et modifié par L du 18 février 2014 (FO
+er
+2014 N° 11) avec effet au 1 août 2014
+43)
+Teneur selon L du 17 août 1999 (FO 1999 N° 66) et L du 3 décembre 2015 (FO 2015 N° 50)
+er
+avec effet au 1 janvier 2016
+
+8
+
+410.10
 c) Réserve
 
 Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
@@ -739,66 +721,23 @@ Jeunesse et
 remplacés aux frais des communes.
 sport
 Subventionnement Art. 5246)
-des constructions scolaires,
+des constructions
 a) Règle
-
-1
-
-L'Etat verse aux communes pour la construction des bâtiments
-des salles de gymnastique, pour les améliorations ou
-transformations importantes apportées à ces bâtiments, pour l'aménagement
-de terrains de sport et de jeux à l'usage des écoles une subvention de 20%
-des dépenses reconnues nécessaires et subventionnables par l'Etat, après
-approbation des plans et devis établis par les autorités communales.
-a) Abrogé
-b) Abrogé
-2
-
-Les dépenses d'entretien ne sont pas subventionnées.
-
-3
-
-Les locaux et terrains destinés à plusieurs usages sont admis à la subvention
-dans une mesure correspondant à l'importance des services scolaires.
 b) Location de
 locaux
 
-Art. 53 Lorsqu'une commune est autorisée à loger temporairement des
-classes dans des locaux loués à des tiers, ou à utiliser de tels locaux à des fins
-scolaires, l'Etat participe au paiement du loyer.
+Art. 5347)
 
-Subventionnement Art. 5447)
+Subventionnement Art. 5448)
 du matériel et du
 mobilier
-
-43)
-
-Teneur selon L du 17 août 1999 (FO 1999 N° 66)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-45)
-er
-Teneur selon L du 1 février 1999 (FO 1999 N° 12)
-46)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-47)
-er
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-44)
-
-9
-
-410.10
-SubventionneArt. 5548) Lorsque des dépenses de transports d'élèves des sept premières
+SubventionneArt. 5549)
 ment des
-années de la scolarité obligatoire résultent de mesures d'organisation, l'Etat
 transports d'élèves
-
-accorde aux communes une subvention de 50%.
-
 Limites et
+Art. 56 Le Conseil d'Etat fixe les limites et les modalités de subventionnement
 modalités
 
-Art. 56 Le Conseil d'Etat fixe les limites et les modalités de subventionnement
 pour l'application des articles 48 à 55.
 
 Réduction de la
@@ -818,21 +757,49 @@ traitements du
 personnel
 enseignant
 
-Art. 58a49) 1Sur l'ensemble du canton, la gestion des traitements du personnel
+Art. 58a50) 1Sur l'ensemble du canton, la gestion des traitements du personnel
 enseignant est réalisée à partir d'un système informatique unique et identique
 à celui utilisé par l'Etat.
 2
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
-données (LCPD), du 30 septembre 200850), des données introduites par les
+données (LCPD), du 30 septembre 200851), des données introduites par les
 centres régionaux.
 Gestion
 administrative des
 écoles
 
-Art. 58b51) 1Sur l'ensemble du canton, la gestion administrative et la
+Art. 58b52) 1Sur l'ensemble du canton, la gestion administrative et la
 planification scolaire des écoles sont réalisées à partir du système
 d'information mis à disposition par l'Etat.
+
+44)
+
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+er
+Teneur selon L du 1 février 1999 (FO 1999 N° 12)
+46)
+er
+Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+47)
+er
+Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+48)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+49)
+er
+Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+50)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+51)
+RSN 150.30
+45)
+
+9
+
+410.10
 2
 
 Les développements et les processus d'utilisation du système d'information
@@ -864,25 +831,8 @@ Sont réservées les conventions avec d'autres cantons.
 
 Frais effectifs
 
-Art. 6052 1Les frais effectifs sont ceux qui demeurent à la charge de la
+Art. 6053 1Les frais effectifs sont ceux qui demeurent à la charge de la
 commune siège de l'école après déduction de toutes recettes et subventions.
-48)
-
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-49)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-50)
-RSN 150.30
-51)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-
-10
-
-410.10
 2
 
 Le Conseil d'Etat détermine le mode de calcul.
@@ -894,7 +844,7 @@ Sont réservées les conventions entre communes.
 Participation des
 parents
 
-Art. 6153) 1La commune de domicile peut demander aux parents qui envoient
+Art. 6154) 1La commune de domicile peut demander aux parents qui envoient
 leurs enfants dans une autre école du même genre le remboursement partiel
 de la contribution dont elle s'est acquittée en vertu de l'article 59.
 2
@@ -915,51 +865,56 @@ des articles 16 et 17.
 
 Le Conseil d'Etat détermine la date d'entrée en vigueur des dispositions
 relatives à l'orientation (art. 16 et 17).
-Art. 6354)
-Art. 6455)
-Art. 6556)
-Art. 6657) Les maîtres porteurs de brevets d'enseignement ou du certificat
+Subventionnement Art. 62a55) 1Les projets terminés peuvent faire
+des constructions subvention définitive jusqu'au 30 novembre 2018.
+
+l'objet d'une demande de
+
+2
+
+Les projets répondant à des besoins reconnus avant le 31 décembre 2016
+peuvent faire l'objet d'une demande de subvention provisoire jusqu'au 30 juin
+2017.
+
+52)
+
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+er
+2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+53)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+54)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+55)
+er
+Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+
+10
+
+410.10
+3
+
+Le Conseil d'Etat arrête par voie réglementaire les modalités de l'abandon du
+subventionnement des constructions.
+Art. 6356)
+Art. 6457)
+Art. 6558)
+Art. 6659) Les maîtres porteurs de brevets d'enseignement ou du certificat
 pédagogique obtenus selon des dispositions légales abrogées restent au
 bénéfice des droits acquis.
 Abrogation
 
 Art. 67 Sont abrogées, à partir de la mise en vigueur de la présente loi,
 toutes dispositions contraires, notamment:
-a) la loi sur l'enseignement primaire, du 18 novembre 190858);
-b) la loi sur l'enseignement secondaire, du 22 avril 191959), à l'exception des
+a) la loi sur l'enseignement primaire, du 18 novembre 190860);
+b) la loi sur l'enseignement secondaire, du 22 avril 191961), à l'exception des
 articles 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 58,
 alinéa 2, et 60a, qui concernent les gymnases cantonaux et communaux;
 c) la loi instituant une neuvième année de scolarité obligatoire, du 11 octobre
-194360);
-d) la loi concernant l'orientation scolaire, du 21 décembre 198361).
-
-52)
-
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-53)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-54)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-55)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-56)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-57)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-58)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-59)
-RLN I 123
-60)
-RLN I 825
-61)
-RLN X 174
-
-11
-
-410.10
+194362);
+d) la loi concernant l'orientation scolaire, du 21 décembre 198363).
 Art. 68
 
 1
@@ -975,32 +930,53 @@ effet au 1er janvier 1985, sous réserve des articles 16 et 17. Le Conseil d'Eta
 déterminera la date d'entrée en vigueur des dispositions relatives à l'orientation
 (art. 16 et 17).
 
-Disposition finale à la modification du 26 mars 199162)
+Disposition finale à la modification du 26 mars 199164)
 Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
 fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
 l'article 48 qui entrera en vigueur le 1er janvier 1992.
 
-Disposition finale à la modification du 21 juin 200063)
+56)
+
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+58)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
+59)
+Teneur selon L du 26 mars 1991 (RLN XV 454)
+60)
+RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+61)
+RLN I 123
+62)
+RLN I 825
+63)
+RLN X 174
+64)
+RLN XV 454
+57)
+
+11
+
+410.10
+Disposition finale à la modification du 21 juin 200065)
 L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
 des lois fédérales du concordat intercantonal créant une Haute école
 pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
 Disposition finale à la modification liée à la rénovation du cycle 3, années
-9, 10 et 11 de la scolarité obligatoire (dès la rentrée scolaire 2015-2016)64)
+9, 10 et 11 de la scolarité obligatoire (dès la rentrée scolaire 2015-2016)66)
 L'ancien droit prévoyant l'enseignement par sections reste applicable aux
 classes ayant débuté leur neuvième année avant la rentrée scolaire 20152016. Le Conseil d'Etat règlemente l'intégration dans le nouveau système à
 niveaux des élèves qui prolongent leur scolarité notamment pour cause de
 redoublement ou de congé de longue durée.
 
-62)
-
-RLN XV 454
-FO 2000 N° 49
-64)
-FO 2014 N° 11
-63)
+65)
+66)
 
 12
+
+FO 2000 N° 49
+FO 2014 N° 11
 
 410.10
 TABLE DES MATIERES
@@ -1137,11 +1113,10 @@ b) Abrogé .....................................................................
 c) Réserve .....................................................................................
 d) Service militaire, protection civile, Jeunesse et sport .................
 Subventionnement des constructions .............................................
-a) Règle .........................................................................................
-b) Location de locaux .....................................................................
-Subventionnement du matériel et du mobilier ................................
-Subventionnement des transports d'élèves de l'enseignement primaire
-.......................................................................................................
+a) Abrogé .......................................................................................
+b) Abrogé........................................................................................
+Abrogé ............................................................................................
+Abrogé ...........................................................................................
 Limites et modalités .......................................................................
 Réduction de la subvention ............................................................
 Plan comptable ..............................................................................
@@ -1175,11 +1150,21 @@ Participation des parents ......................................................
 CHAPITRE 7
 Dispositions transitoires et finales
 Entrée en vigueur ...........................................................................
+Subventionnement des constructions .............................................
+Abrogé ...........................................................................................
+Abrogé ...........................................................................................
+Abrogé ...........................................................................................
+Abrogé ...........................................................................................
 Abrogation .....................................................................................
 Promulgation ..................................................................................
 
 14
 
-62 et 66
+62
+62a
+63
+64
+65
+66
 67
 68
