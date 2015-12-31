@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/174471/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -15,350 +15,760 @@ Loi sur l’instruction publique
 C 1 10
 
 Tableau historique
-du 6 novembre 1940
-(Entrée en vigueur : 14 décembre 1940)
+du 17 septembre 2015
+(Entrée en vigueur : 1 er janvier 2016)
 
-Le GRAND CONSEIL de la République et canton de Genève
+Le GRAND CONSEIL de la République et canton de Genève,
+vu les articles 48a, 62, 197, chiffre 2, de la Constitution fédérale, du 18 avril 1999;
+vu l’accord intercantonal sur l’harmonisation de la scolarité obligatoire (HarmoS), du 14 juin 2007 (ci-après : l’accord HarmoS);
+vu la convention scolaire romande, du 21 juin 2007 (ci-après : la convention scolaire romande);
+vu l’accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, du 25 octobre 2007;
+vu les articles 24 et 193 à 199 de la constitution de la République et canton de Genève, du 14 octobre 2012,
 décrète ce qui suit :
 
-Titre I Dispositions générales
-Chapitre I Autorités
-Art. 1 Département compétent (59)
-La direction et l’administration de l’instruction publique appartiennent au Conseil d’Etat et, sous la surveillance de ce corps, au département chargé de l’instruction publique (ci-après :
-département).(21)
-Art. 2 Dispositions d’exécution(59)
-1 Le Conseil d’Etat édicte tous les règlements nécessaires à l’application de la présente loi et des prescriptions sur la discipline des mineurs.
-2 La délégation des articles 121, alinéa 2, 122, alinéa 2, 123, alinéa 1, 126A, alinéa 2, 128, 129A, alinéa 1, est fixée par règlement. (109)
-Art. 2A (75) Egalité entre homme et femme
-Au sens de la présente loi et conformément au principe constitutionnel de l’égalité des sexes, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou
-la femme.
-Art. 3 Droit de regard (59)
-1 Les députés au Grand Conseil peuvent, en tout temps, être autorisés à visiter les établissements d’instruction publique.
-2 Il en est de même des membres des autorités municipales pour les écoles primaires de leur commune.
-
-Chapitre IA(147)
-[Art. 3A, 3B, 3C] (147)
-
-Chapitre II Enseignement public
-Art. 4 (59) Objectifs de l’école publique
-L’enseignement public a pour but, dans le respect de la personnalité de chacun :
-a) de donner à chaque élève le moyen d’acquérir les meilleures connaissances dans la perspective de ses activités futures et de chercher à susciter chez lui le désir permanent
-d’apprendre et de se former;
-b) d’aider chaque élève à développer de manière équilibrée sa personnalité, sa créativité ainsi que ses aptitudes intellectuelles, manuelles, physiques et artistiques;
-c) de veiller à respecter, dans la mesure des conditions requises, les choix de formation des élèves; (93)
-d) de préparer chacun à participer à la vie sociale, culturelle, civique, politique et économique du pays, en affermissant le sens des responsabilités, la faculté de discernement et
-l’indépendance de jugement; (93)
-e) de rendre chaque élève progressivement conscient de son appartenance au monde qui l’entoure, en éveillant en lui le respect d’autrui, l’esprit de solidarité et de coopération
-et l’attachement aux objectifs du développement durable;(93)
-f) de tendre à corriger les inégalités de chance de réussite scolaire des élèves dès les premières années de l'école. (133)
-Art. 4A (70) Intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés (116)
-1 Au sens des dispositions de l’article 4 et de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008, l’enseignement
-public pourvoit à leur intégration totale ou partielle.(116)
-2 Chaque enfant et jeune à besoins éducatifs particuliers ou handicapé sera intégré dans la structure d’enseignement ou de formation la plus adaptée à ses besoins et visant à la plus
-grande autonomie à sa majorité, tout en répondant aux besoins de tous les élèves ou apprentis de la classe. (116)
-3 Le département peut solliciter à cet effet toute collaboration utile, au sens de l’article 5.
-[Art. 4B, 4C] (121)
-Art. 5 (59) Relations avec la famille
-1 L’école publique complète l’action éducative de la famille en relation étroite avec elle. Elle peut également solliciter des collaborations diverses de la part des milieux culturels,
-économiques, politiques et sociaux.
-2 L’autorité scolaire encourage la participation active des maîtres, des élèves et de leurs parents aux responsabilités scolaires.
-Art. 6 (59) Respect des convictions politiques et confessionnelles
-L’enseignement public garantit le respect des convictions politiques et confessionnelles des élèves et des parents.
-Art. 6A (71) Recyclage et formation continue des enseignants
-But
-
-1 Le recyclage et la formation continue visent à permettre aux enseignants de s’acquitter au mieux de leur mission auprès des élèves, telle qu’elle est définie à l’article 4.
-Définitions
-
-2 Le recyclage est une formation obligatoire découlant de changements importants de programmes, de méthodes ou de moyens d’enseignement.
-3 La formation continue est facultative. Elle procède d’un approfondissement de la formation de base ou spécialisée, par l’acquisition de connaissances dans les domaines
-pédagogique, scientifique et culturel.
-Organisation et responsabilités
-
-4 Le département et les directions prennent les mesures nécessaires au recyclage ou propres à encourager la formation continue; ils s’assurent que ces activités se déroulent sans
-perturber l’enseignement.
-5 Les enseignants veillent à leur formation continue.
-Dépenses
-
-6 Les dépenses affectées au recyclage et à la formation continue des enseignants sont prises en charge par l'Etat. (139)
-Art. 7 (133) Degrés d'enseignement
+Chapitre I Dispositions générales
+Art. 1 Champ d’application
+1 La présente loi régit l’instruction obligatoire, soit la scolarité et la formation obligatoires jusqu’à l’âge de la majorité pour l’enseignement public et privé.
+2 Elle régit également l’intégration et l’instruction des enfants et des jeunes à besoins éducatifs particuliers ou handicapés de la naissance à l’âge de 20 ans révolus.
+3 Elle s’applique aux degrés primaire et secondaire I (scolarité obligatoire) et aux degrés secondaire II et tertiaire ne relevant pas des hautes écoles (ci‑après : degré tertiaire B) dans
+les établissements de l’instruction publique.
+4 Elle s’applique également aux membres du corps enseignant primaire, secondaire et tertiaire B de l’instruction publique.
+Art. 2 Objet de la loi
+La présente loi a pour objet de définir les objectifs généraux de l’instruction publique. A ce titre, elle régit en particulier :
+a) les compétences des autorités;
+b) les finalités et les objectifs de l’instruction publique;
+c) les soutiens et aménagements scolaires;
+d) la pédagogie spécialisée;
+e) les principes généraux de la scolarité obligatoire et des voies de formations générales et professionnelles du secondaire II;
+f) les dispositions relatives aux degrés primaire, secondaire I, secondaire II et tertiaire B;
+g) les principes généraux régissant l’enseignement privé;
+h) la formation continue des adultes;
+i) les dispositions propres aux élèves;
+j) les principes généraux en matière de personnel enseignant.
+Art. 3 Terminologie
+1 Au sens de la présente loi, toute désignation de fonction, de statut, de grade ou de titre s’applique indifféremment aux femmes et aux hommes.
+2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
+Art. 4 Degrés d’enseignement
 1 L’instruction publique comprend :
 a) le degré primaire, composé du cycle élémentaire et du cycle moyen;
-b) le degré secondaire I;
-c) le degré secondaire II;
-d) le degré tertiaire, soit :
-1° le tertiaire regroupant les hautes écoles genevoises régies par des législations spécifiques,
-2° le tertiaire ne relevant pas des hautes écoles, régi par la présente loi. (136)
-2 Le degré primaire et le degré secondaire I constituent la scolarité obligatoire.
-3 Le degré tertiaire regroupant les hautes écoles genevoises comprend l’Université de Genève, régie par la loi sur l’université, du 13 juin 2008, les Hautes écoles spécialisées, régies
-par la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (142), ainsi que l’Institut de hautes études internationales et du développement, institution
-universitaire reconnue par la Confédération, conformément à la loi fédérale sur l’aide aux universités et la coopération dans le domaine des hautes écoles, du 8 octobre 1999. (136)
+b) le degré secondaire I, soit le cycle d’orientation;
+c) le degré secondaire II :
+1° formation générale,
+2° formation professionnelle;
+d) le degré tertiaire A, regroupant les hautes écoles genevoises régies par des dispositions spécifiques;
+e) le degré tertiaire B, qui est régi, outre par la présente loi, par des dispositions spécifiques;
+f) le degré quaternaire, qui relève de la loi sur la formation continue des adultes, du 18 mai 2000.
+2 Le degré tertiaire A regroupant les hautes écoles genevoises comprend :
+a) l’Université de Genève, régie par la loi sur l’université, du 13 juin 2008;
+b) la Haute école spécialisée HES-SO Genève, régie par la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013;
+c) l’Institut de hautes études internationales et du développement, institution universitaire reconnue par la Confédération, conformément à la loi fédérale sur l’aide aux universités
+et la coopération dans le domaine des hautes écoles, du 8 octobre 1999.
+3 Le degré tertiaire B regroupe les formations professionnelles supérieures menant à un diplôme supérieur reconnu par la Confédération (ES) et celles préparant aux examens
+professionnels fédéraux et examens professionnels fédéraux supérieurs.
 
-Art. 7A (112) Fréquentation scolaire obligatoire
-La participation aux cours est obligatoire, sous réserve des absences admises pour motifs valables.
-Art. 7B (133) Elèves en difficultés
-Les élèves qui éprouvent des difficultés scolaires particulières aux degrés primaire, secondaire I et secondaire II font l'objet d'un suivi pédagogique adapté à leurs besoins.
-Art. 7C (119) Expérience et innovation pédagogique
-1 Pour prendre en compte les transformations sociales, l’évolution des savoirs et les progrès scientifiques, notamment dans les domaines de la didactique et de la pédagogie, le
-département encourage l’expérience et l’innovation pédagogique. L’expérience est limitée dans le temps et l’espace. L’innovation est durable et généralisée, à des degrés divers.
-2 Un projet d’expérience ou d’innovation pédagogique doit faire l’objet d’une information aux parents et aux élèves. Il peut être proposé notamment :
-a) par une ou plusieurs directions générales en concertation avec les partenaires concernés;
-b) par un établissement, en accord avec sa direction générale, après concertation en son sein sous forme de projet d’établissement et dans les limites d’un plan d’études-cadre.
-3 Toute expérience ou innovation pédagogique fait l’objet d’une évaluation.
-4 Lorsqu’un projet d’expérience ou d’innovation pédagogique déroge aux dispositions réglementaires, l’accord préalable du Conseil d’Etat est requis. Ce dernier fixe par règlement le
-but, le contenu, le champ d’application, la durée, ainsi que les modalités et le contenu de l’évaluation du projet d’innovation.
-Art. 7D (119) Développement de la collaboration entre écoles
-1 Le département encourage, à tous les niveaux, dans le respect des exigences de chaque enseignement et des titres délivrés, la collaboration entre écoles du canton.
-2 Cette collaboration peut se développer dans le cadre de régions géographiques, en impliquant une synergie entre les degrés d'enseignement primaire, secondaire et tertiaire, entre
-les filières d'enseignement à l'intérieur d'un même degré, entre les écoles d'une même filière.(133)
-3 Cette collaboration a pour but :
-a) de renforcer la cohérence du cursus des élèves à travers le degré primaire, le degré secondaire I, le degré secondaire II et le degré tertiaire;
-b) de favoriser les échanges, en particulier entre filières de formation générale et professionnelle;
-c) de faciliter le passage des élèves entre filières de formation, compte tenu de leur orientation scolaire et professionnelle;
-d) de regrouper certaines activités dans un cadre géographique régional.
+Chapitre II Compétences des autorités
+Art. 5 Compétences du Grand Conseil
+Les députés peuvent visiter un établissement scolaire après autorisation du département de l’instruction publique, de la culture et du sport (ci-après : département).
+Art. 6 Compétences du Conseil d’Etat
+1 Le Conseil d’Etat est chargé d’édicter tous les règlements d’application de la présente loi.
+2 Il rend compte régulièrement au Grand Conseil du fonctionnement du système scolaire.
+3 En matière de coordination intercantonale, il peut déléguer au département le suivi de certains objets.
+Art. 7 Compétences du département
+1 Le conseiller d’Etat chargé du département définit les objectifs stratégiques en matière d’enseignement et assure la conduite générale de l’instruction publique au sens de la présente
+loi.
+2 Le département encourage et planifie, dans les secteurs publics et privés, les mesures d’éducation précoce et de pédagogie spécialisées; celles-ci favorisent l’intégration des enfants
+et des jeunes à besoins éducatifs particuliers ou handicapés (ci-après : bénéficiaires) dans le préscolaire, l’enseignement obligatoire et l’enseignement secondaire II, ainsi que dans la
+formation professionnelle.
+3 Il encourage et soutient des actions ayant pour but de réduire, voire de supprimer, les obstacles limitant ou excluant l’intégration des bénéficiaires. Il soutient le financement de
+travaux de transformations architecturales visant à rendre les établissements scolaires ou de formation accessibles aux bénéficiaires en sus de ceux qui doivent être effectués en vertu
+de l’article 109 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+4 Il encourage l’expression des bénéficiaires et soutient les initiatives visant à intégrer ces derniers dans les activités socioculturelles.
+5 Il détermine les conditions nécessaires et accrédite les institutions et prestataires d’exercice public ou privé qui dispensent des mesures de pédagogie spécialisée.
+6 Il veille à la coordination entre la mission d’instruction et d’éducation de l’école et le développement des activités culturelles et sportives pour la jeunesse en référence aux lois sur la
+culture et sur le sport.
+7 Il assure la prévention, la promotion de la santé et la protection des enfants et des jeunes, conformément à la loi ad hoc.
+8 Il veille à la coordination notamment avec les autres départements et les communes, en particulier en matière de sécurité, d’infrastructures, de prévention et de surveillance de la
+santé des élèves ainsi que d’insertion scolaire et professionnelle des jeunes et des adultes.
+9 Dans le respect des exigences de chaque enseignement et des titres délivrés, le département veille à la collaboration entre écoles, degrés et filières, dans le but de :
+a) faciliter le passage des élèves entre filières de formation, compte tenu de leur orientation scolaire et professionnelle;
+b) regrouper certaines activités et ressources.
+10 Cette collaboration peut se développer dans le cadre de régions géographiques, en impliquant une synergie entre les degrés d’enseignement primaire, secondaire et tertiaire B,
+entre les filières d’enseignement à l’intérieur d’un même degré et entre les écoles d’une même filière.
+11 Le département, conformément à ses besoins, confie à une institution du tertiaire A la formation initiale des enseignants.
+Art. 8 Compétences des communes concernant le degré primaire
+1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela.
+2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du
+sport, pour tous les élèves du degré primaire.
 
-(133)
+3 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
+4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments.
+5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les
+bâtiments.
+6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
+a) à l’enseignement officiel, régulier et spécialisé;
+b) aux activités organisées dans le cadre de l’accueil parascolaire, au sens des articles 108 et suivants de la présente loi;
+c) aux enseignements délégués, soit les cours d’enseignements artistiques délégués au sens de la présente loi et les cours de langues et de culture d’origine.
+7 Chaque commune gère, pour le surplus, ses locaux scolaires, le cas échéant en collaboration avec le département.
+8 Les autorités communales doivent tout leur concours au département, en veillant à l’observation des prescriptions relatives à l’enseignement obligatoire, au bon état des locaux et du
+matériel, à l’horaire scolaire, au bien-être des enfants et à la discipline extérieure des élèves. Elles doivent en particulier signaler au département toutes les infractions aux lois et
+règlements.
+9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département.
+Art. 9 Commissions consultatives
+1 Le département peut constituer des commissions consultatives.
+2 Le champ d’activités, la composition et le mode de fonctionnement de ces commissions sont fixés par voie réglementaire.
 
-Art. 7E(130) Personne morale
-Chaque établissement scolaire constitue une personne morale capable de recevoir des dons ou des legs, avec l’autorisation du Conseil d’Etat.
-Art. 8 Période scolaire (59)
-1 L’année scolaire primaire et secondaire s’étend, dans la règle, sur quarante semaines d’études, de septembre à fin juin.
-2 Pendant la scolarité obligatoire, la semaine scolaire comprend 5 jours, du lundi au vendredi, dont une demi-journée de congé le mercredi après-midi, à l’exception du cycle
-élémentaire du degré primaire qui comprend une journée de congé le mercredi. Dans ce cycle, le département prend les mesures nécessaires pour renforcer l’apprentissage de la
-lecture et le soutien scolaire.(131)
-3 Pour le surplus, le département fixe les dates d’ouverture et de clôture des études, les horaires, la durée des leçons, les vacances et, d’une façon générale, tout ce qui concerne
-l’activité scolaire, compte tenu des périodes d’enseignement hebdomadaires découlant du Plan d’études romand.(131)
-4 Pendant la première année du cycle élémentaire du degré primaire, le département peut autoriser un élève à fréquenter l’école uniquement le matin, sur demande des parents et
-sous leur responsabilité, pour tout ou partie de l’année scolaire.(131)
+Chapitre III Finalités et objectifs de l’école publique
+Art. 10 Finalités de l’école
+1 L’école publique a pour buts, dans le respect de la personnalité de chacun :
+a) de donner à chaque élève le moyen d’acquérir les meilleures connaissances et compétences dans la perspective de ses activités futures et de chercher à susciter chez lui le
+désir permanent d’apprendre et de se former;
+b) d’aider chaque élève à développer de manière équilibrée sa personnalité, sa créativité ainsi que ses aptitudes intellectuelles, manuelles, physiques et artistiques;
+c) de veiller à respecter, dans la mesure des conditions requises, les choix de formation des élèves;
+d) de préparer chacun à participer à la vie sociale, culturelle, civique, politique et économique du pays, en affermissant le sens des responsabilités, la faculté de discernement et
+l’indépendance de jugement;
+e) de rendre chaque élève progressivement conscient de son appartenance au monde qui l’entoure, en éveillant en lui le respect d’autrui, la tolérance à la différence, l’esprit de
+solidarité et de coopération et l’attachement aux objectifs du développement durable;
+f) de tendre à corriger les inégalités de chance de réussite scolaire des élèves dès les premières années de l’école.
+2 L’école publique, dans le respect de ses finalités, de ses objectifs et des principes de l’école inclusive, tient compte des situations et des besoins particuliers de chaque élève qui,
+pour des motifs avérés, n’est pas en mesure, momentanément ou durablement, de suivre l’enseignement régulier. Des solutions intégratives sont préférées aux solutions séparatives
+dans le respect du bien-être et des possibilités de développement de chaque élève, en tenant compte de l’environnement et de l’organisation scolaire.
+Art. 11 Respect des convictions politiques et religieuses
+1 L’enseignement public garantit le respect des convictions politiques et religieuses des élèves et des parents.
+2 A cet égard, toute forme de propagande politique et religieuse est interdite auprès des élèves.
+3 Les enseignants ne doivent pas porter de signe extérieur ostensible révélant une appartenance à une religion ou à un mouvement politique ou religieux.
+Art. 12 Egalité
+Le département sensibilise à l’égalité entre filles et garçons et la promeut, notamment en matière d’information et d’orientation scolaires et professionnelles.
+Art. 13 Relations avec la famille
+1 L’école publique complète l’action éducative de la famille en relation étroite avec elle. Elle peut également solliciter des collaborations diverses de la part des milieux culturels,
+associatifs, économiques, politiques et sociaux.
+2 Les parents d’élèves mineurs sont entendus avant toute décision importante concernant leur enfant.
+3 L’autorité scolaire encourage la participation active des maîtres, des élèves et de leurs parents aux responsabilités scolaires.
+4 A cette fin et dans le but de renforcer la cohérence générale de l’action éducative menée en faveur des élèves, le département favorise la concertation avec la famille et les autres
+partenaires de l’école.
+Art. 14 Réseau d’enseignement prioritaire
+En vue de favoriser la cohésion sociale, conformément à la loi relative à la politique de cohésion sociale en milieu urbain, du 19 avril 2012, et de tendre à corriger les inégalités de
+chance de réussite scolaire au sens de l’article 10 de la présente loi, le département instaure un réseau d’enseignement prioritaire au sein de la scolarité obligatoire.
+Art. 15 Objectifs de la scolarité obligatoire
+Principes généraux
 
-Chapitre IIA(145) Assurance-accidents des élèves
-Art. 8A (41) Obligation
-1 Les élèves des degrés primaire, secondaire I et II et tertiaire ne relevant pas des hautes écoles doivent, s’ils ne sont pas assurés en vertu de la loi fédérale sur l’assurance-accidents,
-du 20 mars 1981, être assurés contre les accidents survenant pendant les activités scolaires ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent
-et pour en revenir.(145)
-2 A cet effet, le Conseil d’Etat conclut une police d’assurance collective pour couvrir les frais de guérison et les indemnités en cas de décès ou d’invalidité.
-3 Les modalités d’application sont fixées par un règlement.
-4 L’assurance est obligatoire et la prime est à la charge de l’Etat. (145)
+1 La scolarité obligatoire est harmonisée avec celle des autres cantons dans le respect de l’accord HarmoS et de la convention scolaire romande.
+2 Chaque élève acquiert la formation de base qui lui permet d’accéder directement aux filières de formation professionnelle ou de formation générale des degrés secondaire II et
+tertiaire B.
+3 Les objectifs d’apprentissage par domaine et discipline sont définis dans un plan d’études intercantonal, dit « plan d’études romand », soit les domaines des langues, des
+mathématiques et des sciences de la nature, des sciences humaines et sociales, des arts, et du domaine « corps et mouvement ». Le plan d’études romand comprend également la
+formation générale qui vise à faire acquérir des compétences sociales dans la formation de base.
+Politique des langues
 
-Chapitre III Instruction obligatoire
-Art. 9 (133) Principe(43)
-Tous les enfants habitant le canton de Genève doivent recevoir, dans les écoles publiques ou privées, ou à domicile, une instruction conforme aux prescriptions de la présente loi et au
-programme général établi par le département conformément à l’accord HarmoS et à la convention scolaire romande, du 21 juin 2007.
-Art. 10 Surveillance (43)
-Le département, avec le concours des autorités et services cantonaux et municipaux, veille à l’observation des dispositions de la présente loi relatives à la scolarité obligatoire. (22)
-Art. 11(133) Age d'admission à l'école
-1 La scolarité est obligatoire pour les enfants dès l'âge de 4 ans révolus au 31 juillet.
-2 L'âge d'entrée à l'école obligatoire ne peut être avancé.
-3 Le Conseil d’Etat définit dans le règlement les conditions auxquelles une dispense d’âge peut être accordée à des enfants qui, arrivés au terme de la première année du cycle
-élémentaire, sont jugés aptes du point de vue scolaire, psychologique et médical à fréquenter une classe destinée normalement à des élèves plus âgés.
-4 Sur demande des parents et sous leur responsabilité, le département peut, exceptionnellement et pour de justes motifs, retarder d'une année scolaire l'entrée d'un élève à l'école
-obligatoire.
-Art. 11A(133) Durée de la scolarité obligatoire
-1 La scolarité obligatoire comprend 11 années scolaires complètes.
-2 En règle générale, les enfants achèvent leur scolarité obligatoire à la fin de l'année scolaire au cours de laquelle ils ont atteint l'âge de 15 ans révolus.
-3 Le temps nécessaire, à titre individuel, pour parcourir les différents degrés de la scolarité obligatoire dépend du développement personnel de chaque élève.
-Art. 11B(133) Objectifs de la scolarité obligatoire
-1 Au cours de la scolarité obligatoire, chaque élève acquiert la formation de base qui lui permet d’accéder aux filières de formation professionnelle ou de formation générale du degré
-secondaire II, cette formation comprenant en particulier les domaines définis par l’accord HarmoS et le plan d’études romand.
-2 L’évaluation des élèves se fait en conformité des instruments définis par l’accord HarmoS et la convention scolaire romande, du 21 juin 2007.
-Art. 12(112) Instruction conforme (43)
-Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus, sur demande de l'autorité compétente, de justifier que lesdits enfants reçoivent l'instruction fixée par la loi.
-Art. 13 Contraventions
-1 Ces personnes, si elles contreviennent à la présente loi ou à ses règlements, seront punies de l'amende. (107)
-2 Les contrevenants aux prescriptions sur l'enseignement professionnel, y compris l'abus d'un titre, sont passibles des peines prévues par la loi fédérale sur la formation
-professionnelle.(107)
-3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (107)
-4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (120)
+4 Les dispositions suivantes sont applicables en matière de politique des langues :
+a) l’allemand est enseigné dès la 5 e année primaire;
+b) l’anglais est enseigné dès la 7 e année primaire;
+c) une offre appropriée d’enseignement facultatif de l’italien est proposée durant la scolarité obligatoire;
+d) le département soutient les cours de langue et de culture d’origine organisés par les pays et les différentes communautés linguistiques dans le respect de la neutralité
+religieuse et politique.
+Art. 16 Objectifs du degré secondaire II
+1 Les objectifs des filières de formation générale et des voies de formation professionnelle permettent aux élèves d’approfondir et d’élargir les connaissances et les compétences
+acquises au terme de la scolarité obligatoire en vue de l’obtention d’un certificat reconnu garantissant l’accès aux filières de formation des degrés tertiaires A et B ou à la vie
+professionnelle.
+2 Le département prend toutes les mesures facilitant le changement de filières ou de voies de formation professionnelle, notamment par la validation des acquis de formation. A ce titre,
+il applique les recommandations et pratiques définies par la politique fédérale en matière de validation des acquis de formation.
+Art. 17 Objectifs du degré tertiaire B
+Les objectifs du degré tertiaire B permettent aux élèves d’approfondir et de compléter des connaissances et des compétences professionnelles en vue de l’obtention d’un diplôme ES,
+d’un diplôme professionnel supérieur ou d’un brevet reconnus par la Confédération.
+Art. 18 Evaluation du système scolaire – Buts
+1 Le système scolaire fait l’objet d’une évaluation régulière qui contribue à sa qualité.
+2 Pour l’enseignement obligatoire, cette évaluation a pour but de vérifier la performance du système scolaire en relation avec les standards nationaux de formation. L’évaluation du
+système s’effectue notamment au moyen des tests nationaux de référence au terme de chaque cycle de la scolarité obligatoire.
+3 Pour les degrés secondaire II et tertiaire B, le département développe la qualité telle que définie dans la législation intercantonale et cantonale concernant les filières générales et la
+législation fédérale dans le domaine de la formation professionnelle.
+Art. 19 Evaluation commune des acquis des élèves de l’enseignement obligatoire
+1 L’évaluation individuelle des acquis des élèves s’effectue notamment par des épreuves communes cantonales ou intercantonales romandes en référence au plan d’études romand.
+2 Cette évaluation commune a pour buts :
+a) de mettre à la disposition des enseignants des repères extérieurs à la classe permettant d’harmoniser les pratiques d’enseignement;
+b) de mettre à la disposition des établissements des repères extérieurs permettant d’évaluer leurs résultats;
+c) d’harmoniser les exigences de l’enseignement et les pratiques d’évaluation des acquis des élèves dans le canton.
+3 Les épreuves communes sont élaborées par le département ou par la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin. Le département
+détermine les classes et les disciplines concernées par ces épreuves communes. Il fixe les modalités de passation des épreuves, de communication de leurs résultats et de leur prise en
+compte dans les procédures de décisions concernant les élèves.
 
-Chapitre IV Enseignement privé
-Art. 14(49) Liberté d’enseignement
+Art. 20 Indicateurs
+Le département, en collaboration avec les directions générales, les directeurs d’établissements et l’entité chargée d’évaluation et de recherche en éducation, met en place un dispositif
+d’évaluation à l’aide d’indicateurs quantitatifs et qualitatifs permettant l’observation, l’analyse, la régulation et la recherche sur le système scolaire.
+Art. 21 Recherche
+1 Le département favorise les travaux de recherche en éducation visant à améliorer et à développer la qualité de l’enseignement et à contribuer au monitorage national du système
+d’éducation. Les directions générales collaborent notamment avec les organismes publics et privés chargés de recherche dans le domaine de la formation.
+2 A cette fin et d’entente avec les directions générales, le département peut autoriser l’accès des chercheurs à des élèves, après information des parents des élèves mineurs et sous
+réserve d’un refus de leur part, à des enseignants, à des classes ou à des établissements scolaires, dans le respect de la sphère privée et pour autant que les objectifs de recherche
+soient compatibles avec les intérêts de l’école. Le travail des élèves ne doit pas en être perturbé.
+3 Les résultats de la recherche sont diffusés, notamment aux enseignants afin qu’ils puissent être pris en compte dans les pratiques professionnelles.
+4 Lorsqu’une recherche implique le traitement de données relevant de la sphère médicale, elle s’effectue conformément aux articles 61 à 64 de la loi sur la santé, du 7 avril 2006.
+Art. 22 Evaluation et suivi du système éducatif genevois
+1 L’entité chargée d’évaluation et de recherche en éducation contribue à l’évaluation et au suivi du système éducatif genevois.
+2 Le règlement d’application fixe les missions de l’entité du département chargée d’évaluation et de recherche en éducation.
+Art. 23 Développement et innovation
+1 Pour prendre en compte les transformations sociales, l’évolution des savoirs et les progrès scientifiques, le département favorise les innovations pédagogiques visant à améliorer et à
+développer la qualité de l’enseignement.
+2 Tout projet ou innovation pédagogique d’envergure qui implique un établissement scolaire dans son ensemble est inscrit dans le projet d’établissement qui est soumis aux partenaires
+du département, tel que prévu à l’article 13 de la présente loi, ainsi qu’à une autorisation préalable et à une évaluation par le département.
+3 Lorsqu’un projet ou une innovation pédagogique déroge aux dispositions réglementaires, l’accord préalable du Conseil d’Etat est requis.
 
-1 La liberté d’enseignement est garantie à tous les Suisses, sous réserve des dispositions prescrites par les lois et règlements dans l’intérêt de l’ordre public, des bonnes mœurs et de
-l’hygiène.
-2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une autorisation d’enseigner délivrée par le département. Cette autorisation, délivrée après un examen ou sur la production
-d’un diplôme reconnu suffisant, est révocable en tout temps. Le règlement fixe les conditions de l’autorisation.(126)
-3 Les dispositions relatives aux autorisations de séjour et de travail sont réservées.
-Art. 14A(49) Ecole privée : autorisation préalable
-1 L’exploitation d’une école privée, pour quelque enseignement que ce soit, ainsi que l’organisation de cours par correspondance doivent faire l’objet d’une autorisation préalable du
+Chapitre IV Soutiens et aménagements scolaires
+Art. 24 Généralités
+1 En référence aux finalités de l’école publique décrites à l’article 10, le département met en place, dans chaque degré d’enseignement, des mesures intégrées à l’horaire régulier et
+complémentaires de soutien ainsi que des aménagements du parcours scolaire qui peuvent revêtir différentes modalités, destinées en priorité :
+a) aux élèves dont la progression ou la réussite scolaire risquent d’être compromises en raison de grandes difficultés d’apprentissage ou d’un manque d’aménagements
+spécifiques;
+b) aux élèves allophones arrivés dans le canton depuis moins de 2 ans;
+c) aux élèves dont les performances intellectuelles, sportives ou artistiques sont attestées par des organismes officiels reconnus par l’Etat.
+2 Les plans d’études constituent la référence commune à tous les élèves qui fréquentent l’école, quels que soient leurs besoins particuliers.
+Art. 25 Elèves en grandes difficultés d’apprentissage
+Afin de soutenir et d’encadrer les élèves en grandes difficultés d’apprentissage, le département délivre des prestations complémentaires d’enseignement et prend des mesures
+d’organisation adaptées à l’âge des élèves. Ce soutien et cet encadrement peuvent prendre la forme de différents dispositifs ou aménagements, tels que l’adaptation des effectifs de
+classe, les appuis scolaires, les études surveillées, le tutorat, les classes ateliers ou encore les classes relais.
+Art. 26 Elèves allophones
+Afin de permettre aux élèves allophones d’acquérir en priorité des connaissances et compétences suffisantes en français, le département délivre des prestations complémentaires
+d’enseignement dans cette discipline et prend les mesures d’organisation adaptées selon les degrés d’enseignement, telles que les cours complémentaires de français ou des classes
+d’accueil.
+Art. 27 Elèves à haut potentiel intellectuel, sportif ou artistique
+Afin de permettre aux élèves dont les performances intellectuelles, sportives ou artistiques sont attestées par des organismes officiels reconnus par l’Etat de bénéficier d’aménagements
+de leur parcours scolaire, le département prend les mesures d’organisation adaptées selon les degrés d’enseignement, telles que l’adaptation de la durée de sa scolarisation ou
+l’admission en classe Sport-Art-Etudes.
+
+Chapitre V Pédagogie spécialisée
+Art. 28 Généralités
+1 En référence aux principes de l’école inclusive mentionnés à l’article 10, alinéa 2, de la présente loi et à l’accord intercantonal sur la collaboration dans le domaine de la pédagogie
+spécialisée, du 25 octobre 2007, le département met en place les mesures de pédagogie spécialisée destinées aux enfants et aux jeunes à besoins éducatifs particuliers ou
+handicapés.
+2 Les plans d’études constituent la référence commune à tous les élèves qui fréquentent l’école, quels que soient leurs besoins particuliers.
+Art. 29 Définition
+1 Est considéré comme enfant et jeune à besoins éducatifs particuliers celui qui présente une altération des fonctions mentales, sensorielles, langagières ou physiques entravant ses
+capacités d’autonomie et d’adaptation dans un environnement ordinaire. Le contexte est pris en compte lors de l’évaluation visant à déterminer des besoins éducatifs particuliers.
+2 Est considéré comme handicapé tout enfant et jeune dans l’incapacité d’assumer par lui-même tout ou partie des nécessités d’une vie individuelle ou sociale normale, du fait d’une
+déficience congénitale ou non, entraînant des limites de capacité physique, mentale, psychique ou sensorielle.
+3 Les critères cliniques du handicap et des besoins éducatifs particuliers ainsi que la liste des infirmités congénitales reconnues sont détaillés par règlement.
+Art. 30 Ayants droit
+De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui ont leur domicile dans le canton ont droit à des prestations de pédagogie spécialisée s’il est établi qu’ils sont
+entravés dans leurs possibilités de développement et de formation au point qu’ils ne pourront pas ou ne peuvent plus suivre l’enseignement régulier sans soutien spécifique, ou
+lorsqu’un autre besoin éducatif particulier a été constaté.
+Art. 31 Autorité compétente
+1 L’Etat désigne l’autorité compétente chargée de l’octroi des prestations définies par la présente loi.
+2 L’autorité compétente désigne les prestataires de service. Elle évalue périodiquement les écoles spéciales, les structures de jour ou à caractère résidentiel de pédagogie spécialisée.
+3 La détermination des besoins de pédagogie spécialisée se fait dans le cadre d’une procédure d’évaluation standardisée, confiée par l’autorité compétente à des structures
+d’évaluation reconnues.
+4 Les critères d’octroi des prestations individuelles sont définis par voie réglementaire.
+5 L’autorité compétente statue sur les demandes et attribue les prestations.
+6 La pertinence des prestations attribuées est réexaminée périodiquement, en concertation avec les parents.
+Art. 32 Principes
+1 Le principe de gratuité prévaut dans le domaine de la pédagogie spécialisée. Est réservée la participation financière des parents pour les repas et la prise en charge dans les
+structures de jour ou à caractère résidentiel.
+2 Les parents sont associés à la procédure de décision relative à l’attribution des mesures de pédagogie spécialisée
+3 Chaque bénéficiaire des mesures de pédagogie spécialisée est intégré dans la structure d’enseignement ou de formation la plus adaptée à ses besoins et visant à la plus grande
+autonomie à sa majorité, tout en répondant aux besoins de tous les élèves ou apprentis de la classe.
+4 Le passage des bénéficiaires d’un établissement d’enseignement régulier à un établissement d’enseignement spécialisé, et réciproquement, est facilité.
+Art. 33 Prestations de pédagogie spécialisée
+1 Les prestations comprennent :
+a) le conseil, le soutien, l’éducation précoce spécialisée, la logopédie et la psychomotricité;
+b) des mesures de pédagogie spécialisée dans un établissement d’enseignement régulier ou spécialisé;
+c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée.
+2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres
+moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie.
+3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente.
+Art. 34 Signalement précoce et information
+
+Afin de garantir les meilleures chances d’autonomie à la majorité :
+a) toutes les personnes responsables de la prise en charge d’un enfant ou d’un jeune, quel que soit son âge, sont tenues d’informer les parents du handicap qu’elles observent
+dans le cadre de leur fonction;
+b) les parents d’un enfant ou d’un jeune à besoins éducatifs particuliers ou handicapé le signalent à l’autorité compétente le plus rapidement possible, afin qu’une évaluation des
+besoins de l’enfant ou du jeune puisse être effectuée et que des mesures d’intégration préscolaire, scolaire ou professionnelle puissent être mises en place;
+c) en l’absence de signalement précoce, il incombe aux autorités scolaires d’informer l’autorité compétente et de décider des mesures transitoires;
+d) lorsque l’enfant atteint l’âge de scolarité obligatoire, les parents l’inscrivent à l’école conformément aux dispositions de la présente loi.
+Art. 35 Voies de recours
+Les décisions en matière de pédagogie spécialisée prises par les autorités du département peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice,
+dans un délai de 30 jours à compter de leur notification.
+Art. 36 Concept cantonal
+Le département veille à l’élaboration d’un concept cantonal pour la pédagogie spécialisée, en référence à l’article 7, alinéa 1, de l’accord intercantonal sur la collaboration dans le
+domaine de la pédagogie spécialisée, du 25 octobre 2007.
+
+Chapitre VI Instruction obligatoire
+Art. 37 Obligation d’instruction
+Scolarité obligatoire
+
+1 Tous les enfants et jeunes en âge de scolarité obligatoire et habitant le canton de Genève doivent recevoir, dans les écoles publiques ou privées, ou à domicile, une instruction
+conforme aux prescriptions de la présente loi et au programme général établi par le département conformément à l’accord HarmoS et à la convention scolaire romande.
+Formation obligatoire
+
+2 Afin d’assurer le développement des compétences sociales des élèves, un enseignement dispensé exclusivement à distance n’est pas autorisé.
+3 Les jeunes habitant le canton de Genève ont l’obligation jusqu’à l’âge de la majorité au moins d’être inscrits à une formation.
+4 Il peut s’agir d’une formation qualifiante ou préqualifiante du degré secondaire II.
+5 Le département est l’autorité compétente pour valider la formation obligatoire.
+6 Les modalités d’application sont fixées par voie réglementaire.
+Art. 38 Surveillance de l’obligation d’instruction
+1 Le département, avec le concours des services concernés, veille à l’observation de l’obligation d’instruction, telle que définie à l’article 1.
+2 Les parents sont tenus, sur demande du département, de justifier que leurs enfants, jusqu’à l’âge de la majorité, reçoivent l’instruction obligatoire fixée par la loi.
+Art. 39 Contraventions
+1 Les parents, s’ils contreviennent à la présente loi ou à ses règlements, seront punis de l’amende.
+2 Le département prononce l’amende. Il peut déléguer cette compétence à l’un de ses services.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.
+
+Chapitre VII Enseignement privé
+Art. 40 Liberté d’enseignement
+1 La liberté d’enseignement est garantie sous réserve du respect de l’ordre public, des bonnes mœurs et des objectifs généraux fixés à l’article 10, alinéa 1.
+2 Les dispositions relatives aux autorisations de séjour et de travail sont réservées.
+Art. 41 Autorisation préalable ou accréditation
+1 L’exploitation d’une école privée, pour quelque enseignement que ce soit, hormis celui de degré tertiaire relevant des hautes écoles, doit faire l’objet d’une autorisation préalable du
 département.
-2 Cette autorisation, qui n’est accordée que si l’enseignement projeté et les conditions dans lesquelles il doit être donné ne sont pas contraires à l’ordre public, aux bonnes moeurs et à
-l’hygiène, est révocable en tout temps.
-3 Le règlement fixe la procédure et les conditions de l’autorisation.
-Art. 15(49) Instruction obligatoire
-1 Le département vérifie en tout temps que l’instruction obligatoire dans les écoles privées est conforme aux dispositions légales et réglementaires.
-2 L’enseignement obligatoire, lorsqu’il a lieu à domicile, est également contrôlé.
-3 Si le département constate que l’instruction donnée dans une école privée ou à domicile est insuffisante, il prend les mesures qui s’imposent; il met notamment en demeure les
-parents ou les tuteurs des enfants de les envoyer dans une autre école ou de les confier à d’autres professeurs.
-Art. 15A(107) Sanctions pénales
+2 Cette autorisation, qui n’est accordée que si l’enseignement projeté et les conditions dans lesquelles il doit être donné ne sont pas contraires à l’ordre public, aux bonnes mœurs et à
+l’hygiène, ainsi qu’aux principes fixés à l’article 10, est révocable en tout temps.
+3 La procédure et les conditions de l’autorisation sont fixées par voie réglementaire.
+4 L’accréditation des écoles spécialisées privées subventionnées est régie par la présente loi.
+Art. 42 Accréditation des hautes écoles privées
+1 Toute haute école privée doit avoir obtenu préalablement une accréditation, conformément à la loi fédérale sur l’encouragement des hautes écoles et la coordination dans le domaine
+suisse des hautes écoles, du 30 septembre 2011, pour avoir le droit à l’appellation d’« université », de « haute école spécialisée » ou de « haute école pédagogique », y compris dans
+ses formes composées ou dérivées, telles que « institut universitaire » ou « institut de niveau haute école spécialisée ».
+2 Le département vérifie qu’aucune école sise sur le territoire de la République et canton de Genève n’usurpe le droit à l’appellation définie ci-avant. Si tel devait être le cas, il prononce
+une amende conformément à l’article 45 de la présente loi.
+Art. 43 Instruction obligatoire – Surveillance
+1 Le département vérifie en tout temps que l’instruction obligatoire dans les écoles privées ou à domicile est conforme aux dispositions légales et réglementaires.
+2 Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser un nombre suffisant de cours en français, permettant aux élèves d’être
+intégrés dans la société locale.
+3 Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de scolarisation à domicile, les renseignements et les documents nécessaires et
+charger un de ses représentants de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves.
+4 Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il prend les mesures destinées à garantir le droit à l’éducation de l’élève; il
+met notamment en demeure les parents de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école publique.
+Art. 44 Formation obligatoire
+Les écoles privées délivrant une formation qualifiante ou pré-qualifiante du degré secondaire II débouchant sur une certification doivent communiquer annuellement au département la
+liste des élèves mineurs domiciliés à Genève et inscrits en leur sein, et la liste des élèves auxquels elles ont délivré un certificat reconnu ainsi que le type de certificat délivré.
+Art. 45 Sanctions pénales
 1 Les contrevenants aux dispositions du présent chapitre ou de son règlement d’application seront punis de l’amende.
-2 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (120)
+2 Le département prononce l’amende; il peut déléguer cette compétence à l’un de ses services.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.
 
-Chapitre V Enseignements divers
-Art. 16(118) Enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre
-1 L'Etat est garant de l'accès, le plus large possible, à un enseignement de base (non professionnel) de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de
-la danse et du théâtre.
-2 A cet effet, le département délègue à des écoles ou instituts non rattachés à lui et à but non lucratif, sous la réserve de leur accréditation par le département, la réalisation d'une
-mission d'enseignement de base, soit au Conservatoire de musique de Genève, à l'Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu'à d'autres entités.
-3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée.
-Confédération des écoles genevoises de musique (CEGM)
+Chapitre VIII Dispositions générales communes aux degrés primaire et secondaires I et II et tertiaire B
+Art. 46 Année scolaire
+1 L’enseignement est dispensé durant 38 semaines et demie au moins, y compris le temps nécessaire aux examens.
+2 Le département fixe, d’une façon générale, tout ce qui concerne l’activité scolaire en référence aux plans d’études, à l’exception des dates des vacances scolaires qui sont fixées par
+le Conseil d’Etat.
+Art. 47 Période scolaire
+1 Pendant la scolarité obligatoire, la semaine scolaire comprend 5 jours, du lundi au vendredi, dont une demi-journée de congé le mercredi après-midi, à l’exception du cycle
+élémentaire du degré primaire qui comprend une journée de congé le mercredi. Dans ce cycle, le département prend les mesures nécessaires pour renforcer l’apprentissage de la
+lecture et le soutien scolaire.
+2 Pendant les degrés secondaire II et tertiaire B, la semaine scolaire comprend, en principe, 5 jours.
+Art. 48 Fréquentation des cours et congé
+1 La participation aux cours est obligatoire.
+2 Les règlements fixent les modalités des congés individuels ou collectifs pouvant être accordés aux élèves.
+Art. 49 Grilles horaires
+1 Le département fixe les grilles horaires. Celles-ci indiquent le temps d’enseignement qui doit être consacré aux domaines et aux disciplines du plan d’études durant l’année scolaire.
 
-4 Les écoles de musique accréditées s'associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la
-réalisation d'une palette d'enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d'équité et de continuité. Dans ce cadre, elle veille à corriger
-les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l'articulation des enseignements de base avec la formation professionnelle subséquente en
-hautes écoles. De plus, elle veille à l'organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement
-avec l'école publique dans la recherche d'une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d'une part, et dans les établissements scolaires
-publics, d'autre part. A cet effet, elle est mise au bénéfice d'une convention d'objectifs pluriannuels.
-Enseignement professionnel en hautes écoles
+2 Les grilles horaires ont un caractère contraignant.
+Art. 50 Effectifs des classes et des cours
+1 L’effectif des classes et des cours est fixé par voie réglementaire.
+2 Il est adapté à l’âge des élèves et aux divers degrés et cycles d’enseignement.
+3 Il tient également compte du nombre d’élèves ayant des besoins éducatifs particuliers ou handicapés intégrés dans les classes, eu égard à l’encadrement que nécessite leur
+présence.
+4 Dans le degré secondaire II, un établissement scolaire peut accueillir, pour des raisons d’organisation, des élèves de différents degrés ainsi que des formations de nature différente,
+générale et/ou professionnelle.
+Art. 51 Frais d’écolage
+1 Dans les établissements des degrés primaire et secondaire I, il n’y a pas de frais d’écolage, sauf exceptions prévues dans une convention intercantonale.
+2 Dans les établissements des degrés secondaire II et tertiaire B, il n’y a pas de frais d’écolage, sous réserve de l’alinéa 3.
+3 Des frais d’écolage correspondant au montant maximum prévu à titre de participation financière des cantons signataires d’une convention intercantonale pour la filière considérée, ou,
+à défaut, d’un montant ne dépassant pas le 80% du coût moyen annuel de la formation, peuvent être perçus auprès de l’élève majeur ou des parents de l’élève mineur par le
+département pour admettre, dans les limites des places disponibles, des élèves auxquels ni une loi cantonale ou fédérale, ni une convention intercantonale, voire internationale, ne
+reconnaît un droit à être admis. Les montants des frais d’écolage, ainsi que l’instance seule habilitée à autoriser ces admissions, sont définis par voie réglementaire.
+Art. 52 Taxes scolaires
+Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au paiement d’une taxe scolaire annuelle forfaitaire de 1 000 F correspondant aux frais administratifs liés à leur
+inscription dans une filière. Les catégories d’élèves astreints au paiement de la taxe scolaire sont fixées par voie réglementaire.
+Art. 53 Frais à la charge des élèves
+1 Les fournitures et le matériel scolaires mis à disposition des élèves de l’enseignement obligatoire sont gratuits, sous réserve de l’alinéa 2.
+2 Un émolument, dont le montant est fixé par le département en fonction du prix des fournitures du matériel considéré, peut être perçu en contrepartie de la valeur des fournitures et du
+matériel scolaire mis à disposition des élèves des établissements secondaires I et II ainsi que tertiaire B.
+3 Une participation financière des élèves peut être demandée pour les frais de transport, d’hébergement et de repas, et pour le coût des billets permettant d’assister à une manifestation
+culturelle ou sportive, lors de sorties scolaires.
+4 Un émolument pour l’établissement d’attestations particulières et de duplicatas peut être fixé par règlement du Conseil d’Etat.
+5 Une participation aux frais d’inscription est demandée dans certaines filières du degré tertiaire B aux candidats et candidates qui se présentent au concours d’admission. Le montant
+est fixé par voie réglementaire.
+Art. 54 Fonds scolaires
+1 Chaque établissement de l’enseignement primaire, secondaire I et II ainsi que tertiaire B peut disposer d’un fonds scolaire.
+2 Au degré secondaire II, ces fonds sont alimentés notamment par une somme forfaitaire versée annuellement par chaque élève.
+3 Un règlement interne, approuvé par la direction des finances du département, fixe les modalités relatives à l’ouverture, l’alimentation, l’utilisation, la gestion et le contrôle de ces fonds.
 
-5 Demeurent réservées :
-a) les dispositions de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (142), relatives à la formation professionnelle en Haute école de
-musique;
-b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la
-formation professionnelle des comédiens et metteurs en scène.(147)
-Art. 16A(101) Utilisation des nouvelles technologies de l’information et de la communication dans les écoles
-1 L'utilisation des nouvelles technologies de l'information et de la communication et leurs accès dans les écoles font l'objet d'objectifs généraux et de directives du département.
-2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et le contrôle de l'utilisation des nouvelles technologies de l'information et de la
-communication par les élèves.
-3 Dans ce but, il actualise régulièrement les directives destinées aux enseignants et aux élèves et met en place des outils pour éviter des dérives d'utilisation des nouvelles technologies
-de l'information et de la communication et notamment l'accès à des sites Internet sans rapport avec l'activité scolaire.
-4 Il organise des actions de formation pour les enseignants, de prévention pour les élèves, et d'information pour les parents.
-Art. 17 Education physique et civique (47)
-Le département peut organiser des cours pour la préparation physique et civique de la jeunesse.
-Art. 18(21) Enseignement religieux(47)
-L’enseignement religieux donné dans les locaux scolaires est facultatif. Il est assuré exclusivement par les ecclésiastiques des deux cultes. Son horaire est soumis à l’approbation du
-département, qui veille à faciliter son organisation. Cet enseignement, de même que celui qui est destiné aux catéchumènes, ne doit pas empiéter sur les heures de l’enseignement
-ordinaire.
-Art. 19(21) Cours agricoles (47)
-Le département de l’environnement, des transports et de l’agriculture (141) peut organiser des cours agricoles.
-Art. 20(47) Education routière
-1 L'éducation routière est enseignée pendant la scolarité obligatoire. (133)
-2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d’usagers de la route et
-des associations de parents.
-Art. 20A(147)
+Chapitre IX Scolarité obligatoire – Généralités
+Art. 55 Admission à l’école
+1 La scolarité est obligatoire pour les enfants dès l’âge de 4 ans révolus au 31 juillet.
+2 Sur demande des parents et sous leur responsabilité, le département peut, exceptionnellement et pour de justes motifs, retarder d’une année scolaire l’entrée d’un élève à l’école
+obligatoire.
+3 Pendant la première année du cycle élémentaire du degré primaire, le département peut autoriser un élève à fréquenter l’école uniquement le matin, sur demande des parents et
+sous leur responsabilité, pour tout ou partie de l’année scolaire.
+4 Le Conseil d’Etat définit dans un règlement les conditions auxquelles une dispense d’âge peut être accordée à des enfants qui, ayant accompli au moins la première année du cycle
+élémentaire, sont jugés aptes du point de vue scolaire, psychologique et médical à fréquenter une classe destinée normalement à des élèves plus âgés.
+Art. 56 Durée de la scolarisation
+1 La scolarité obligatoire comprend 11 années scolaires complètes.
+2 En règle générale, les enfants achèvent leur scolarité obligatoire à la fin de l’année scolaire au cours de laquelle ils ont atteint l’âge de 15 ans révolus.
+3 Le temps nécessaire, à titre individuel, pour parcourir les différents degrés de la scolarité obligatoire dépend du développement personnel de chaque élève.
+4 L’autorité scolaire peut accorder à un élève, au cours de sa scolarité, l’autorisation d’être admis dans l’année de scolarité immédiatement supérieure à celle qu’il devrait suivre.
+Art. 57 Conditions d’admission
+1 Tout enfant, dès l’âge de 4 ans révolus au 31 juillet, doit être inscrit à l’école dans les 3 jours qui suivent son arrivée à Genève.
+2 Toutefois, les enfants qui sont de passage dans le canton ne peuvent être inscrits à l’école publique que si leur séjour dépasse la durée de 3 mois.
+3 Lorsqu’un élève venant d’une école privée, d’une scolarisation à domicile ou d’une école extérieure au canton arrive dans un établissement en cours de scolarité obligatoire, il est
+admis en principe dans le degré et le type de classe qui correspondent à son âge. Un examen et un temps d’essai peuvent lui être imposés.
+Art. 58 Lieu de scolarisation
+1 Sous réserve des alinéas 2 à 5, les élèves sont scolarisés dans l’établissement correspondant au secteur de recrutement du lieu de domicile ou à défaut du lieu de résidence des
+parents.
+2 Si les élèves de ce secteur de recrutement sont en nombre insuffisant ou sont trop nombreux pour l’organisation rationnelle de l’enseignement, le département peut les affecter dans
+une autre école. Cette affectation n’est pas sujette à recours.
+3 Après avoir entendu les parents concernés, la ou les directions des établissements concernés peuvent transférer un élève dans une autre classe ou un autre établissement, en cours
+d’année ou pour l’année scolaire suivante, lorsque le bon déroulement de la scolarité de l’élève et/ou le bon fonctionnement de la classe ou de l’établissement le commande.
+4 Pour les élèves qui sont inscrits dans un dispositif spécifique, tel que les classes et institutions de l’enseignement spécialisé ou les classes Sport-Art-Etudes, notamment, des
+exceptions au lieu de scolarisation peuvent être prévues par voie réglementaire. Cette affectation n’est pas sujette à recours.
+5 Enfin, le département peut, à titre exceptionnel, accorder des dérogations, notamment en cas de changement de domicile, de manière à permettre à l’élève de terminer l’année
+scolaire dans la classe où il l’a commencée.
 
-Chapitre VI(117) Sanctions, conseil de discipline
-et éloignement momentané
-Art. 20B(117) Sanctions
-1 L'élève qui ne se conforme pas aux instructions des membres du personnel de l'établissement ou des autorités scolaires, qui perturbe l'enseignement ou toute autre activité organisée
-par ou placée sous la responsabilité de l'école, qui viole de toute autre manière les dispositions légales ou réglementaires, notamment en agressant physiquement ou verbalement une
-personne appartenant à la communauté scolaire et/ou en portant atteinte à ses biens ou à ceux de l'établissement, fait l'objet d'interventions pédagogiques et/ou de sanctions
-disciplinaires proportionnées à la faute commise.
-Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise hors périmètre de l'établissement scolaire et en dehors d'une activité organisée par
-ou placée sous la responsabilité de l'école, peut également fonder une sanction disciplinaire.
-Au besoin les autorités scolaires se coordonnent avec les autres services ou autorités compétents.
-2 Dans l'enseignement obligatoire, le renvoi temporaire de l'école est admis uniquement s'il est assorti d'un travail scolaire à fournir à domicile, accompagné au besoin de mesures
-éducatives adéquates et d'un encadrement complémentaire ou subsidiaire utile à l'accomplissement de son travail.
-En cas de renvois répétés, les autorités scolaires du degré secondaire I peuvent décider d'un encadrement scolaire différent de celui de la classe, lorsque le comportement de l'élève et
-l'intérêt prépondérant de l'école le commandent. Les parents ou les représentants légaux sont associés à cette démarche qui vise à éviter une rupture dans la formation. (133)
-3 Dans l'enseignement postobligatoire (secondaire II et tertiaire non HES), la sanction la plus grave est le renvoi d'une filière de formation à plein temps pour 3 ans au plus et/ou
-l'exclusion pour 1 année au plus de toute filière à plein temps d'une école ou d'un centre de formation professionnelle.
-4 Sous réserve de l'article 20C de la présente loi, le Conseil d'Etat désigne par règlement les autorités scolaires compétentes en matière de sanction. Il fixe les sanctions moins graves
-que celles qui relèvent du conseil de discipline, ainsi que les modalités d'application. Les interventions pédagogiques de la maîtresse ou du maître ne constituent pas des décisions
-pouvant faire l'objet d'un recours.
+Chapitre X Degré primaire
+Section 1 Direction d’établissement scolaire
+Art. 59 Directeurs d’établissement
+Les directeurs d’établissement consacrent une partie de leur temps de travail à l’enseignement.
 
-5 Le règlement précise également les conditions d'une suspension provisoire, désigne l'autorité habilitée à prendre cette mesure dans l'attente du prononcé d'une sanction disciplinaire
-et prévoit les mesures d'accompagnement y relatives.
-Art. 20C(117) Conseil de discipline de l’école publique
-1 Il est institué un conseil de discipline qui prononce les renvois excédant 20 jours scolaires d'affilée dans le degré secondaire I et 30 jours scolaires d’affilée dans le degré secondaire II
-et le degré tertiaire ne relevant pas des hautes écoles.(133)
-2 Le conseil de discipline est constitué d'une présidente ou d'un président au bénéfice d'une formation juridique complète, soit avocat ou juge.
-3 Lorsqu'il statue à l'encontre d'un élève mineur, il est en outre composé, pour le niveau d'enseignement concerné de :
-a) 2 représentants de l'autorité scolaire dont un représentant de la direction générale;
-b) 1 membre représentant le corps enseignant;
-c) 1 membre représentant les parents d'élèves.
-4 Lorsqu'il statue à l'encontre d'un élève majeur, il est en outre composé de :
-a) 2 représentants de l'autorité scolaire dont un représentant de la direction générale;
-b) 1 membre représentant le corps enseignant;
-c) 1 membre représentant les élèves majeurs.
-5 Lorsqu'une situation identique concerne au moins un élève mineur et un ou plusieurs élèves majeurs, un membre représentant les parents d'élèves fait partie du conseil.
-6 Les membres du conseil de discipline ainsi qu'un suppléant au moins pour chacun d'eux sont désignés par le Conseil d'Etat pour 3 ans. La désignation des représentantes ou
-représentants du corps enseignant, des parents et des élèves majeurs intervient sur proposition des associations représentatives d'enseignants, de parents et d'élèves reconnues par le
-département.
-7 Le conseil de discipline est saisi par le secrétaire général du département ou son représentant.
-8 La procédure fait pour le surplus l'objet d'un règlement interne au conseil de discipline.
-Art. 20D(117) Eloignement momentané de l’école – Enseignement obligatoire
-En cas d'urgence et lorsque, indépendamment de toute violation d'une disposition légale ou réglementaire, la sécurité ou la santé d'un ou plusieurs élèves ou l'intérêt prépondérant de
-l'école l'exige, la direction de l'établissement ou l'autorité habilitée par le règlement, en étroite coordination avec la direction générale, peut en tout temps éloigner un élève de l'école,
-momentanément et avec effet immédiat. L'éloignement ne doit pas dépasser 2 semaines scolaires.
-Art. 20E (117) Mesures d'accompagnement – Responsabilité de l'autorité scolaire
-L’autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l’éloignement momentané de l’élève, avec la
-contribution des services de l’office de l’enfance et de la jeunesse (137) et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les
-représentants légaux.
-
-Chapitre VII(117) Voies de recours des élèves et étudiants
-Art. 20F(117) Recours hiérarchique
-1 Le Conseil d'Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves et étudiants de l'enseignement public. (115)
-2 La même compétence appartient à l’organe supérieur des établissements d’enseignement autonomes en ce qui concerne les décisions affectant les élèves et étudiants de ces
-établissements.
-[Art. 20G, 20H] (117)
-Art. 20I(138) Université et Haute école spécialisée de Suisse occidentale – Genève
-Les dispositions du présent chapitre ne sont pas applicables à l’université ni à la Haute école spécialisée de Suisse occidentale – Genève.
-
-Chapitre VIII(117) Réseaux de proximité
-Art. 20J (117)
-1 Le département encourage la création et le développement de réseaux de proximité.
-2 Un réseau de proximité de l’enseignement regroupe des enseignants et des élèves d’un ou de plusieurs établissements, ainsi que des personnes physiques ou morales et des
-représentants de collectivités publiques. Les participants au réseau résident dans un espace de proximité.
-3 Le réseau de proximité se forme de sa propre initiative.
-4 Le réseau de proximité entreprend des actions de formation et de développement civique, communautaire et culturel auxquelles participent ou qu’initient élèves ou enseignants
-intéressés.
-5 Le réseau vise en particulier à créer un partenariat éducatif entre des acteurs divers et établissements scolaires privés ou publics.
-Il représente une contribution à l’éducation citoyenne, par l’organisation notamment :
-a) d’activités culturelles, humanitaires et sportives;
-b) d’échanges entre élèves d’établissements différents;
-c) de manifestations et de rencontres (contacts, conférences, etc.) entre élèves et représentants de diverses catégories socioprofessionnelles.
-Au bout de 5 ans, le réseau de proximité fait l’objet d’une évaluation.
-
-Titre II(133) Degré primaire
-Chapitre I Généralités
-Art. 21(133) Cycle élémentaire et cycle moyen
-Le degré primaire dure 8 ans et comprend deux cycles d'une durée de 4 ans chacun, à savoir :
+Section 2 Organisation
+Art. 60 Durée et cycles
+Le degré primaire dure 8 ans et comprend 2 cycles d’une durée de 4 ans chacun, à savoir :
 a) le cycle élémentaire (années 1 à 4);
 b) le cycle moyen (années 5 à 8).
-Art. 22(133) Moyens d’enseignement
-1 L'instruction et la fourniture du matériel scolaire sont gratuites au degré primaire.
+Art. 61 Programme d’études par année scolaire et moyens d’enseignement
+1 Les programmes d’études par année et trimestre scolaires et, d’une façon générale, la planification et les détails de l’enseignement sont fixés par voie réglementaire, conformément
+au plan d’études romand adopté par les cantons parties à la convention scolaire romande.
 2 Les moyens d’enseignement sont coordonnés avec les cantons romands.
-Art. 23(133) Programmes d’étude
-1 Les programmes d’étude et, d’une façon générale, les détails de l’enseignement, sont fixés par le règlement, conformément au plan d’études romand adopté par les cantons parties à
-la convention scolaire romande, du 21 juin 2007.
-2 L’allemand est enseigné dès la 5 e année du degré primaire et l’anglais dès la 7 e année du degré primaire.
-[Art. 24, 25] (133)
-Art. 26(133) But
-Au degré primaire, l’enseignement a pour but d’assurer le développement physique, intellectuel et moral des écoliers. Il leur donne les connaissances élémentaires dont ils ont besoin
-pour des études ultérieures et dans la vie pratique, dans le respect du plan d’études romand adopté par les cantons parties à la convention scolaire romande, du 21 juin 2007.
-Art. 27(133) Durée individuelle du degré primaire et évaluation
-1 Le passage d'une année à l'autre n'est pas automatique, dès la 3 e année primaire.
-2 Les conditions de promotion annuelle des élèves sont déterminées, dès l’entrée au cycle moyen, par une évaluation continue, chiffrée (de 1 à 6) et certificative.
-3 Les normes de promotion et les conditions d'admission des élèves sont fixées par le règlement.
-Art. 27A(65) Fête des promotions
-1 Les autorités communales organisent, en collaboration avec le département, le corps enseignant et les parents, la Fête des promotions à la fin de l’année scolaire. La fête doit
-respecter un caractère d’absolue neutralité politique et confessionnelle.
 
+Section 3 Evaluation
+Art. 62 Durée individuelle du degré primaire et évaluation
+1 Dès la 3 e année primaire, le passage d’une année à l’autre n’est pas automatique.
+
+2 Les conditions de promotion annuelle des élèves sont déterminées, dès l’entrée au cycle moyen, par une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum), et certificative.
+Le seuil de suffisance est fixé à 4.
+3 Les connaissances et compétences scolaires de chaque élève font l’objet d’une évaluation.
+Art. 63 Epreuves communes
+1 Des épreuves communes cantonales ou intercantonales sont organisées par le département à la fin de la 4 e année, de la 6 e année et de la 8 e année primaire.
+2 Les modalités sont fixées par voie réglementaire.
+
+Section 4 Soutien
+Art. 64 Soutien pédagogique et études surveillées
+En fonction des besoins des élèves, les établissements organisent des mesures adaptées de soutien pédagogique et des études surveillées. Elles constituent des prestations
+complémentaires visant la réussite et le maintien de l’élève dans sa classe.
+
+Section 5 Promotion et redoublement
+Art. 65 Conditions
+1 Les normes de promotion, de promotion par tolérance, d’admission par dérogation et de redoublement des élèves sont fixées par voie réglementaire.
+2 La promotion par tolérance et l’admission par dérogation sont assorties de mesures d’accompagnement.
+
+Section 6 Cérémonie de fin d’année
+Art. 66 Fête des promotions
+1 Les autorités communales organisent, en collaboration avec le département, le corps enseignant et les parents, la Fête des promotions. La fête doit respecter un caractère d’absolue
+neutralité politique et confessionnelle.
 2 Lors de cette fête, il est remis un souvenir d’égale valeur à tous les élèves qui franchissent une étape importante de leur scolarité. Ce souvenir est offert par l’autorité communale ou, à
 défaut, par le département.
 3 Les communes, les fondations, les associations et les particuliers peuvent attribuer des prix spéciaux, selon les critères fixés par le département, et avec son accord.
 
-Chapitre II(133) Animation parascolaire
-Art. 28(82) Groupement pour l’animation parascolaire
-1 Le canton et les communes intéressées constituent un groupement pour l’animation parascolaire.
+Chapitre XI Degré secondaire I
+Section 1 Organisation et admission
+Art. 67 Durée
+Le degré secondaire I (cycle d’orientation) dure 3 ans. Il comprend les 9 e , 10 e et 11e années de la scolarité obligatoire.
+Art. 68 Programme d’études et moyens d’enseignement
+1 Les programmes d’études par année et trimestre scolaires et, d’une façon générale, la planification et les détails de l’enseignement sont fixés par voie réglementaire, conformément
+au plan d’études romand adopté par les cantons parties à la convention scolaire romande.
+2 Les moyens d’enseignement sont coordonnés avec les cantons romands.
+Art. 69 Structure
+1 Tous les établissements du cycle d’orientation ont la même structure.
+2 La première année les élèves sont répartis en 3 regroupements, aux niveaux déterminés, sur la base des acquis certifiés à l’issue du degré primaire. Dans chaque regroupement,
+l’élève approfondit et développe ses connaissances et ses compétences pour s’orienter dans l’une des 3 sections des 2 années suivantes en fonction de ses choix et de ses résultats.
+3 Les deuxième et troisième années comprennent les sections suivantes :
+a) communication et technologie (CT) : orientation certificats fédéraux de capacité, hormis celui de commerce, maturité professionnelle après obtention du certificat fédéral de
+capacité; attestation fédérale;
+b) langues vivantes et communication (LC) : orientation certificat de culture générale et maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux
+de capacité et maturité professionnelle après obtention du certificat fédéral de capacité;
+c) littéraire-scientifique avec profil latin ou langues vivantes ou sciences (LS) : orientation maturité gymnasiale; maturité professionnelle intégrée; certificat de culture générale et
+maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité professionnelle après obtention du certificat fédéral de
+capacité.
+Art. 70 Enseignements
+1 L’enseignement dispensé dans les établissements du cycle d’orientation doit préparer les élèves à leur formation scolaire et professionnelle subséquente.
+2 Au cours de la première année, les mêmes disciplines sont enseignées dans les 3 regroupements.
+3 L’enseignement dispensé dans les 3 sections des deuxième et troisième années du cycle d’orientation se répartit entre disciplines communes aux 3 sections et disciplines spécifiques
+à chacune d’entre elles.
+4 Les disciplines principales de chacun des regroupements et de chacune des sections sont celles dont le total des moyennes annuelles entre dans les conditions de promotion.
+Art. 71 Effectifs
+En sus des dispositions prévues à l’article 50, les effectifs des classes doivent permettre les réorientations.
+Art. 72 Admission des élèves des écoles primaires
+1 Les élèves promus du degré primaire sont répartis dans les 3 regroupements en fonction des résultats qu’ils ont obtenus.
+2 Les élèves non promus du degré primaire et qui sont admis par dérogation au cycle d’orientation sont répartis au cas par cas dans un regroupement ou une classe répondant à des
+besoins pédagogiques spécifiques.
+
+Section 2 Evaluation
+Art. 73 Objectifs
+Les connaissances et compétences scolaires de chaque élève font l’objet d’une évaluation.
+Art. 74 Notes et moyennes
+1 Le travail des élèves fait l’objet d’une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum). Le seuil de suffisance est fixé à 4. La note 0 est réservée à la fraude.
+2 L’évaluation est certificative à la fin de chacune des 3 périodes de l’année scolaire.
+3 La moyenne annuelle de chaque discipline notée, le total des moyennes annuelles des disciplines principales et la moyenne générale de l’ensemble des disciplines entrent dans les
+conditions de promotion.
+Art. 75 Epreuves communes
+1 Des épreuves communes cantonales ou intercantonales sont organisées par le département.
+2 Les résultats des épreuves communes entrent dans les moyennes annuelles.
+3 Les modalités sont fixées par voie réglementaire.
+
+Section 3 Orientation, soutien, aides et passerelles
+Art. 76 Orientation
+1 L’orientation des élèves est continue au cours des 3 années du cycle d’orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la
+première année, l’observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l’élève et ses parents.
+2 Une réorientation de l’élève d’un regroupement à un autre ou d’une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par
+règlement.
+3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l’établissement et regroupant les maîtresses
+et maîtres qui enseignent aux élèves concernés et, en principe, également les membres de l’équipe médico-psycho-sociale qui les connaissent.
+4 Les décisions d’orientation, y compris le redoublement, sont prises par la directrice ou le directeur de l’établissement après consultation du conseil d’orientation et des parents de
+l’élève.
+
+Art. 77 Soutien pédagogique et passerelles
+1 Les mesures de soutien pédagogique régulier organisées dans chaque établissement constituent des prestations complémentaires visant la réussite et le maintien de l’élève dans un
+regroupement ou une section.
+2 Les passerelles organisées dans chaque établissement constituent des prestations complémentaires visant à soutenir l’effort fourni par l’élève pour son passage ou son maintien dans
+un regroupement ou une section à la suite d’une réorientation ou d’un redoublement promotionnel.
+3 En troisième année, les mesures de soutien et les passerelles peuvent permettre à des élèves, ayant fait le choix des sections « LC » ou « CT » et ayant un intérêt et des capacités
+certifiées pour les mathématiques ou pour les langues vivantes, de suivre des cours d’un niveau supérieur en fonction d’un projet de formation établi à partir d’un bilan de compétences.
+4 Des dispositifs ciblés de suivi pédagogique différencié (notamment relais ou tutorat individuel) sont organisés de manière temporaire, en collaboration avec l’équipe médico-psychosociale de l’établissement, pour les élèves en grandes difficultés qui ne parviennent pas à se maintenir dans les classes ordinaires, cela afin de les remobiliser et d’éviter une rupture
+scolaire.
+5 Les ressources financières spécifiques attribuées aux établissements du cycle d’orientation pour l’organisation des dispositifs de soutien pédagogique et de passerelles sont
+clairement identifiées. Dans le respect des objectifs figurant à l’article 10, l’allocation de ces ressources par la direction générale tient compte de la situation sociale particulière des
+établissements.
+6 Les dispositifs mis en place font l’objet d’une régulation et d’une évaluation par la direction générale.
+Art. 78 Aide psychologique et socio-éducative
+1 Afin de favoriser la scolarisation de tous les élèves, l’orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels
+qualifiés dont l’action est coordonnée par la direction générale en collaboration avec l’office de l’enfance et de la jeunesse et l’office médico-pédagogique.
+2 Ces aides contribuent en outre à l’orientation des élèves et à la prévention en matière de difficultés liées à l’adolescence.
+3 Chaque établissement du cycle d’orientation est doté du nombre de professionnels qualifiés nécessaires à l’accomplissement des tâches d’aide psychologique et socio-éducative liées
+à l’apprentissage et à l’orientation des élèves.
+Art. 79 Orientation scolaire et professionnelle
+1 L’office pour l’orientation, la formation professionnelle et continue assure, par la mise à disposition de conseillers en orientation en nombre suffisant, des permanences à destination
+des élèves pour toutes les questions relatives à leur projet d’études ou de formation.
+2 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la présentation aux élèves des professions et des débouchés.
+
+Section 4 Promotion et redoublement
+Art. 80 Conditions
+1 Dans le cadre fixé par l’article 74, les conditions de promotion à la fin de chaque année du cycle d’orientation et les tolérances par rapport à ces conditions sont définies par
+règlement.
+2 Les normes d’admission dans chacune des sections de l’année suivante sont définies par règlement, sous réserve des dispositions suivantes :
+a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu’il n’ait pas déjà redoublé une année au cycle
+d’orientation;
+b) un élève qui ne remplit pas les conditions de promotion peut être admis, au degré suivant, dans une section dont il remplit les normes d’admission;
+c) un élève qui ne remplit pas les conditions de promotion peut demander à redoubler son année.
+3 Un élève ne peut redoubler qu’une fois au cours des 3 années du cycle d’orientation, à condition qu’il n’atteigne pas l’âge de 18 ans au cours de la dernière année.
+
+Section 5 Transition entre le cycle d’orientation et le degré secondaire II
+Art. 81 Elèves promus
+1 Tout élève promu de la dernière année du cycle d’orientation a un accès direct à une filière du degré secondaire II.
+2 Les élèves promus de la section « CT » ont accès directement aux filières du degré secondaire II conduisant :
+a) aux certificats fédéraux de capacité. L’admission aux écoles de métiers est conditionnée à la réussite du concours d’entrée et limitée aux places disponibles;
+b) au dispositif de transition du degré secondaire II conduisant aux filières professionnelles ou aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
+3 Les élèves promus de la section « CT » ont par ailleurs accès, par un dispositif de transition, aux filières du degré secondaire II conduisant au certificat de culture générale.
+4 Les élèves promus de la section « LC » ont accès directement aux filières du degré secondaire II conduisant :
+a) au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps profil B (CFCi-B);
+b) au certificat du centre de formation professionnelle commerciale plein temps profil E (CFCi-E) sous conditions;
+c) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers et des places disponibles.
+5 Les élèves promus de la section « LS » ont accès directement aux filières du degré secondaire II conduisant :
+a) à la maturité gymnasiale ou à la maturité professionnelle intégrée;
+b) au certificat de culture générale;
+c) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers et des places disponibles.
+6 Aux conditions fixées par le règlement du degré secondaire II, un bilan certificatif de fin de dernière année du cycle d’orientation avec des résultats supérieurs à la promotion peut
+donner accès directement à une filière plus exigeante du degré secondaire II.
+Art. 82 Elèves non promus
+1 Aux conditions fixées par le règlement du degré secondaire II et s’ils ne redoublent pas, les élèves non promus de la dernière année du cycle d’orientation de la section « CT » ont
+accès :
+a) au dispositif de transition du degré secondaire II conduisant aux filières professionnelles;
+b) aux attestations fédérales ou cantonales de formation professionnelle en 2 ans;
+c) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers et des places disponibles.
+2 Aux conditions fixées par le règlement du degré secondaire II et s’ils ne redoublent pas, les élèves non promus de la dernière année du cycle d’orientation de la section « LC » ont
+accès :
+a) au dispositif de transition du degré secondaire II conduisant au certificat de culture générale;
+b) au dispositif de transition conduisant aux filières professionnelles;
+c) aux attestations fédérales ou cantonales de formation professionnelle en 2 ans;
+d) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers et des places disponibles.
+3 Aux conditions fixées par le règlement du degré secondaire II et s’ils ne redoublent pas, les élèves non promus de la dernière année du cycle d’orientation de la section « LS » ont
+accès :
+a) aux filières du degré secondaire II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
+b) au dispositif de transition du degré secondaire II conduisant au certificat de culture générale.
+
+Section 6 Cérémonie de fin de scolarité
+Art. 83 Cérémonie de fin de scolarité
+Au terme de la scolarité obligatoire, une cérémonie est organisée dans chaque établissement du cycle d’orientation afin de remettre les attestations de fin de scolarité obligatoire.
+
+Chapitre XII Degré secondaire II
+Art. 84 Définition
+1 Le degré secondaire II est composé :
+a) des établissements scolaires du collège de Genève, du collège pour adultes, de l’école de culture générale et de l’école de culture générale pour adultes;
+b) du centre de la transition professionnelle et du service de l’accueil du degré secondaire II;
+c) des centres de formation professionnelles;
+d) des passerelles conduisant aux filières supérieures ou tertiaires.
+2 Les établissements scolaires du collège de Genève et de l’école de culture générale et les centres de formation professionnelle dispensent à tous les jeunes gens soumis à
+l’obligation de formation, conformément à l’article 37, l’enseignement leur permettant d’acquérir une première certification reconnue de formation professionnelle ou d’enseignement
+général.
+3 Le collège pour adultes et l’école de culture générale pour adultes dispensent l’enseignement permettant aux personnes ayant interrompu leurs études de les reprendre et d’acquérir
+une certification reconnue, ou de compléter leur formation initiale en vue d’accéder à une formation tertiaire.
+4 Le centre de la transition professionnelle et le service de l’accueil du degré secondaire II dispensent les compléments d’enseignement nécessaires à l’admission des jeunes gens
+soumis à l’obligation d’instruction et de formation, selon l’article 37, dans une filière ou une voie de formation menant à une première certification reconnue. Ces compléments
+d’enseignement peuvent également être dispensés dans des centres de formation professionnelle et des établissements scolaires de l’enseignement général.
+5 Les centres de formation professionnelle, les établissements scolaires, le service de l’accueil du degré secondaire II et le centre de la transition professionnelle peuvent accueillir les
+
+jeunes gens non soumis à l’obligation de formation et ayant entre 18 et 20 ans.
+6 La formation professionnelle duale ne connaît pas de limite d’âge.
+Art. 85 Condition d’admission, de promotion et d’obtention des titres
+1 Les conditions d’admission, de promotion et d’obtention des titres sont fixées par voie réglementaire.
+2 La répétition d’une année scolaire ne constitue pas un droit. Les conditions de son autorisation sont fixées par voie réglementaire.
+Art. 86 Dispositifs de suivi et d’encadrement des élèves en difficulté
+1 Pour les filières de formation générale, la direction générale de l’enseignement secondaire II assure la coordination des dispositifs de suivi et d’encadrement des élèves en difficulté,
+en collaboration avec les autres entités du département impliquées dans ces procédures.
+2 Pour les voies de formation professionnelle en 2, 3 ou 4 ans, l’office pour l’orientation, la formation professionnelle et continue prend, en concertation avec les écoles professionnelles
+et les parties au contrat, toutes les mesures nécessaires au suivi et à l’encadrement des jeunes gens en vue d’assurer le succès de leur formation.
+
+Section 1 Filières de formation générale
+Sous-section 1 Formation gymnasiale
+Art. 87 Collège de Genève – Objectif et durée
+Le collège de Genève dispense la formation de culture générale permettant aux élèves d’obtenir, à l’issue des 4 années correspondant aux douzième, treizième, quatorzième et
+quinzième années de scolarité, la maturité gymnasiale, conformément à l’ordonnance du Conseil fédéral/règlement de la Conférence suisse des directeurs cantonaux de l’instruction
+publique sur la reconnaissance des certificats de maturité gymnasiale, des 16 janvier/15 février 1995.
+Art. 88 Collège de Genève – Coordination
+1 La coordination du collège de Genève est confiée à la conférence des directeurs d’établissement. Ceux-ci désignent, pour une année, un président qui est rééligible et qui reçoit une
+indemnité. La conférence veille en particulier à garantir l’égalité de traitement des élèves entre établissements et régions.
+2 Les établissements du collège de Genève peuvent être regroupés en régions.
+Art. 89 Collège pour adultes – Objectif et organisation
+1 Le collège pour adultes dispense une formation initiale et complémentaire.
+2 Il est destiné à des personnes qui veulent soit entreprendre ou reprendre des études gymnasiales, soit, après une première formation, acquérir la formation complémentaire
+nécessaire pour pouvoir suivre des études universitaires ou certaines formations professionnelles au niveau tertiaire, conformément à l’ordonnance du Conseil fédéral/règlement de la
+Conférence suisse des directeurs cantonaux de l’instruction publique sur la reconnaissance des certificats de maturité gymnasiale, des 16 janvier/15 février 1995.
+Art. 90 Collège pour adultes – Coordination
+Le directeur du collège pour adultes est membre de la conférence des directeurs du collège de Genève.
+
+Sous-section 2 Ecole de culture générale
+Art. 91 Objectif et durée
+1 L’école de culture générale dispense la formation de culture générale et une option de nature préprofessionnelle permettant aux élèves d’obtenir, à l’issue des 3 années
+correspondant aux douzième, treizième et quatorzième années de scolarité, le certificat de culture générale, conformément au règlement de la Conférence suisse des directeurs
+cantonaux de l’instruction publique concernant la reconnaissance des certificats délivrés par les écoles de culture générale, du 12 juin 2003.
+2 L’école de culture générale délivre une maturité spécialisée dans certaines orientations en référence aux articles 17 et 18 du règlement de la Conférence suisse des directeurs
+cantonaux de l’instruction publique concernant la reconnaissance des certificats délivrés par les écoles de culture générale, du 12 juin 2003, reconnue sur le plan fédéral.
+Art. 92 Coordination
+La coordination de l’école de culture générale est confiée à la conférence des directeurs d’établissement. Ceux-ci désignent, pour une année, un président qui est rééligible et qui reçoit
+une indemnité. La conférence des directeurs d’établissement veille en particulier à garantir l’égalité de traitement des élèves.
+
+Section 2 Voies de formation professionnelle
+Art. 93 Objectif
+1 Les centres de formation professionnelle offrent :
+a) aux personnes en formation en entreprise, l’enseignement professionnel et général;
+b) aux personnes en formation en écoles de métiers, la formation pratique, d’une part, et les enseignements professionnel et général, d’autre part.
+2 Ils peuvent offrir également l’enseignement professionnel, théorique et pratique, notamment aux titulaires du certificat de maturité gymnasiale, du certificat de maturité spécialisée ou
+du certificat de l’école de culture générale, permettant l’accès aux formations HES.
+Art. 94 Coordination
+1 La coordination des centres de formation professionnelle est confiée à la conférence des directeurs de centres. Ceux-ci désignent, pour une année, un président qui est rééligible et
+qui reçoit une indemnité. La conférence des directeurs de centres veille en particulier à garantir l’égalité de traitement des élèves.
+2 La coordination des établissements du centre de formation professionnelle commerce est confiée à la conférence des directeurs d’établissements. Ceux-ci désignent, pour une année,
+un président qui est rééligible et qui reçoit une indemnité. La conférence des directeurs d’établissements veille en particulier à garantir l’égalité de traitement des élèves.
+Art. 95 Promotion de la formation professionnelle
+1 L’Etat fait la promotion de la formation professionnelle, en collaboration avec les partenaires et les associations professionnels concernés. Il veille à la création des places de
+formation correspondant aux besoins, en encourageant la prospection et la création de places d’apprentissage en entreprise; si l’offre est insuffisante ou si la préparation à l’accès à des
+formations professionnelles supérieures et à des formations relevant de la Haute école spécialisée de Suisse occidentale – Genève (HES-SO Genève) le rendent nécessaire, il peut
+créer des places de formation en école à plein-temps.
+2 Le nombre de places dans les formations professionnelles initiales à plein temps des centres de formation professionnelle et dans les filières de formation supérieure à plein temps
+est limité.
+3 Pour ces formations, l’admission de candidats et candidates est déterminée en fonction des résultats scolaires. Outre ces résultats, lorsque le nombre de candidats dépasse le
+nombre de places disponibles, l’admission s’effectue en fonction des résultats scolaires pertinents, d’épreuves communes ou de tests d’aptitude et par concours. Les détails sont fixés
+par règlement.
+4 Les dispositions des alinéas 1 à 3 peuvent s’appliquer aux classes de transition professionnelle ainsi qu’aux classes préparatoires ou aux passerelles donnant accès aux formations
+HES.
+Art. 96 Travaux des personnes en formation
+1 Les travaux, les œuvres littéraires ou artistiques, les inventions et les dessins et modèles industriels réalisés par les élèves dans le cadre de l’enseignement sont propriété de l’élève.
+2 Les travaux, les œuvres littéraires ou artistiques, les inventions et les dessins et modèles industriels réalisés par les élèves dans le cadre d’un mandat de recherche confié à leur
+école sont propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de développement avec d’autres
+écoles, institutions, associations ou entreprises.
+3 Les recettes perçues par le canton en relation avec les travaux d’étudiants au sens de l’alinéa 2 entrent dans les ressources de l’école concernée, le bénéfice étant réparti comme
+suit : un tiers est versé dans les recettes de l’Etat et le solde est versé à parts égales dans des fonds de l’école.
+4 A titre exceptionnel, le département peut déroger à la règle fixée à l’alinéa 2 et concéder à un élève la propriété de ses travaux.
+Art. 97 Commissions de formation professionnelle
+Une commission de formation professionnelle est instituée par centre conformément à l’article 78 de la loi sur la formation professionnelle, du 15 juin 2007.
+Art. 98 Internat du centre de formation professionnelle nature et environnement
+1 Dans les limites des places disponibles, les personnes en formation du centre de formation professionnelle nature et environnement ont la possibilité de prendre leurs repas au centre
+et d’être logées à l’internat de ce dernier.
+2 Les critères d’admission à l’internat, les prix de la nourriture et du logement sont fixés par voie réglementaire.
+
+Section 3 Classes d’accueil et centres de transition scolaire et professionnelle
+Art. 99 Principe
+Les classes d’accueil et les centres de transition scolaire et professionnelle sont destinés aux jeunes gens de 15 à 20 ans qui poursuivent leur formation. Elles dépendent de la direction
+générale du degré secondaire II.
+
+Art. 100 Classes d’accueil
+1 Les classes d’accueil sont destinées aux jeunes gens allophones de 15 à 20 ans révolus qui poursuivent leur formation dans le degré secondaire II, général ou professionnel, dès la
+douzième année.
+2 Elles ont pour but d’assurer l’acquisition du français, des connaissances générales et de faciliter l’insertion sociale et culturelle.
+Art. 101 Centres de transition scolaire et professionnelle
+1 L’enseignement dispensé dans les centres de transition scolaire et professionnelle est en principe destiné aux jeunes gens libérés de la scolarité obligatoire après le degré secondaire
+I, qui ne réunissent pas les conditions pour accéder à une filière de formation générale ou à une formation professionnelle initiale. Les jeunes gens au bénéfice des mesures
+préparatoires prévues aux articles 6 à 8 de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, y sont admis.
+2 Cet enseignement doit leur permettre d’atteindre les prérequis exigés à l’entrée dans les formations citées à l’alinéa 1 en vue de l’obtention d’une certification du degré secondaire II.
+Art. 102 Bilan
+L’application des dispositions de la présente section fait l’objet d’un bilan du département une fois par législature sous forme d’un rapport du Conseil d’Etat soumis au Grand Conseil.
+
+Chapitre XIII Degré tertiaire B
+Art. 103 Filière de formation du degré tertiaire B
+Les filières de formation du degré tertiaire B sont confiées aux centres de formation professionnelle.
+
+Chapitre XIV Formation continue des adultes
+Art. 104 Rôle du département et d’autres départements
+1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
+2 Demeurent réservées les compétences dévolues au département de la sécurité et de l’économie, en application de la loi sur la formation professionnelle, du 15 juin 2007.
+Art. 105 Financement
+Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être perçus.
+
+Chapitre XV Enseignements divers
+Art. 106 Enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre
+1 L’Etat est garant de l’accès le plus large possible à un enseignement de base non professionnel de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la
+danse et du théâtre.
+2 Le département peut déléguer à des écoles ou instituts à but non lucratif qu’il accrédite la réalisation d’une mission d’enseignement de base, soit au Conservatoire de musique de
+Genève, à l’Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu’à d’autres entités.
+3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée.
+Confédération des écoles genevoises de musique (CEGM)
+
+4 Les écoles de musique accréditées s’associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la
+réalisation d’une palette d’enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d’équité et de continuité. Dans ce cadre, elle veille à corriger
+les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l’articulation des enseignements de base avec la formation professionnelle subséquente en
+hautes écoles. De plus, elle veille à l’organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement
+avec l’école publique dans la recherche d’une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d’une part, et dans les établissements scolaires
+publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention d’objectifs pluriannuels.
+Enseignement professionnel en hautes écoles
+
+5 Demeurent réservées :
+a) les dispositions de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013, relatives à la formation professionnelle en Haute école de musique;
+b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la
+formation professionnelle des comédiens et metteurs en scène.
+Art. 107 Utilisation des médias, images et technologies de l’information et de la communication dans les écoles
+1 L’utilisation des médias, images et technologies de l’information et de la communication (MITIC) et leurs accès dans les écoles sont réglés dans des directives du département.
+2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et son évolution, le contrôle et la valorisation de l’utilisation des médias, images et
+technologies de l’information et de la communication par les élèves.
+3 Dans ce but, il actualise régulièrement les directives destinées aux enseignants et aux élèves et met en place des outils pour favoriser l’utilisation pédagogique des médias, images et
+technologies de l’information et de la communication et pour éviter des dérives, notamment l’accès à des sites et des réseaux Internet sans rapport avec l’activité scolaire.
+4 Il organise des actions d’accompagnement au changement et de formation pour les enseignants, de formation et de prévention pour les élèves, et d’information pour les parents ainsi
+que de prospective pour l’usage pédagogique des médias, images et technologie de l’information et de la communication.
+
+Chapitre XVI Animation parascolaire
+Art. 108 Groupement pour l’animation parascolaire
+1 Le canton et les communes intéressées constituent un groupement pour l’animation parascolaire (ci-après : groupement).
 2 L’arrêté du Conseil d’Etat agréant la constitution du groupement confère à ce dernier le caractère de corporation de droit public.
-Art. 29(133) Définition
-1 Le groupement pour l'animation parascolaire prend en charge les élèves du degré primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi,
-l'après-midi et selon les besoins du matin.
-2 Les activités parascolaires de l'après-midi sont destinées aux élèves des 5 premières années au moins de l'école primaire.
-Art. 30(82) Mission
-1 Le groupement pour l’animation parascolaire a une mission éducative complémentaire à celles de la famille, de l’école et des activités périscolaires.
+Art. 109 Définition
+1 Le groupement prend en charge les élèves du degré primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi, l’après-midi et selon les
+besoins du matin.
+2 Les activités parascolaires de l’après-midi sont destinées aux élèves des 5 premières années au moins de l’école primaire.
+Art. 110 Mission
+1 Le groupement a une mission éducative complémentaire à celles de la famille, de l’école et des activités périscolaires.
 2 Les activités parascolaires contribuent au développement harmonieux des enfants dans un cadre sécurisant. Elles jouent ainsi un rôle de prévention et d’intégration par un
 encadrement de qualité.
-Art. 31(82) Organisation
-1 Les articles 51 à 60 de la loi sur l’administration des communes, du 13 avril 1984, s’appliquent par analogie, l’Etat étant membre du groupement. (89)
+Art. 111 Organisation
+1 Les articles 51 à 60 de la loi sur l’administration des communes, du 13 avril 1984, s’appliquent par analogie, l’Etat étant membre du groupement.
 2 Les organes du groupement sont :
 a) le conseil, organe suprême du groupement, responsable de sa politique générale;
 b) le comité, responsable de la gestion administrative et financière du groupement ainsi que du maintien de la qualité de la prise en charge sur le plan éducatif;
 c) la direction en la personne d’un directeur général ou d’une directrice générale.
-3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion. (89)
-Art. 32(82) Dispositions relatives au statut du personnel
+3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion.
+Art. 112 Dispositions relatives au statut du personnel
 1 Le groupement constitue l’employeur unique du personnel parascolaire qui est régi par un statut qui lui est propre.
 2 L’organe exécutif du groupement est notamment compétent pour prendre les décisions suivantes :
 a) suspension de l’augmentation annuelle en cas de prestations insuffisantes;
@@ -367,637 +777,324 @@ c) licenciement pour justes motifs et pour prestations insuffisantes;
 d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
 droit d’être entendu avant toute décision.
-4 L’article 107 de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement. (146)
-Art. 33(82) Participation financière de l’Etat et des communes
-1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d'animation et de fonctionnement du groupement. (139)
+4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement.
+Art. 113 Participation financière de l’Etat et des communes
+1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d’animation et de fonctionnement du groupement.
+
 2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des
 familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante.
 3 Les contributions des communes sont réparties entre elles selon un principe de solidarité défini par le groupement.
-4 Dès 2008, les communes accroissent leur participation aux frais d'animation et de fonctionnement du groupement de 50% à 90%, l'Etat réduisant simultanément sa propre
-participation de 50% à 10%.(111)
+4 Dès 2008, les communes accroissent leur participation aux frais d’animation et de fonctionnement du groupement de 50% à 90%, l’Etat réduisant simultanément sa propre
+participation de 50% à 10%.
 5 Le budget annuel du groupement prévoit le montant destiné aux cuisines et restaurants scolaires.
 
-Chapitre III(133) Rôle et charges des communes
-Section 1 Dispositions générales
-Art. 34(133) Répartition des rôles
-Chaque commune doit avoir au moins une école du degré primaire. Le Conseil d'Etat peut autoriser plusieurs communes à s'associer pour cela. Quand les élèves d'une commune sont
-en nombre insuffisant pour l'organisation rationnelle de l'enseignement, le département peut les envoyer à une autre école.
-Art. 35(133) Affectation des élèves
-Les élèves du degré primaire doivent, dans la règle, fréquenter l’école de leur commune ou de leur quartier. Exceptionnellement, le département peut autoriser leur inscription dans une
-école plus rapprochée.
-Art. 36 Infrastructures et mobilier (133)
-1 Les communes doivent fournir les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement et à la gymnastique.
-2 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
-3 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments.
-Art. 37 Charges(133)
-Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les
-bâtiments.
-Art. 38 Utilisation des locaux (133)
-Les salles d’école sont strictement réservées à l’enseignement officiel, sauf autorisation du département sur préavis de la commune.
-Art. 39 Autres obligations(133)
-1 Les autorités communales doivent tout leur concours au département, en veillant à l’observation des prescriptions relatives à l’enseignement obligatoire, au bon état des locaux et du
-matériel, à l’horaire scolaire, à l’état sanitaire et moral des enfants et à la discipline extérieure des élèves.
-2 Elles doivent signaler au département toutes les infractions aux lois et règlements.
+Chapitre XVII Dispositions propres aux élèves
+Art. 114 Droits des élèves
+1 Chaque élève a droit, dans le cadre scolaire, à une protection particulière de son intégrité physique et psychique et au respect de sa dignité.
+2 L’élève est entendu avant toute décision le concernant. Son avis est pris en considération en tenant compte de son âge et de son degré de maturité.
+3 L’élève est informé des règles à appliquer, des comportements attendus et des sanctions encourues en cas d’infraction.
+4 Il peut prendre part aux instances participatives de son établissement.
+Art. 115 Devoirs des élèves
+1 Les élèves manifestent, dans leurs propos et dans leur comportement, du respect à l’égard des représentants de l’autorité scolaire, soit des membres du corps enseignant, du
+personnel administratif et technique et de la direction de l’établissement, ainsi que de leurs camarades.
+2 Tout acte de violence, sous toutes ses formes, commis par des élèves dans ou hors cadre scolaire à l’encontre des représentants de l’autorité scolaire et de leurs biens est interdit. Il
+en va de même de tout acte de violence commis par des élèves à l’encontre de leurs camarades.
+3 Les élèves se conforment aux ordres et instructions donnés par tout représentant de l’autorité scolaire.
+4 Ils sont tenus de se rendre en classe selon les horaires établis.
+5 Ils portent une tenue vestimentaire correcte et adaptée au cadre scolaire.
+6 Ils prennent soin des locaux et du matériel mis à leur disposition.
+7 Sous réserve de l’autorisation formelle de l’enseignant, l’usage de tout support électronique privé est interdit.
+Art. 116 Données personnelles des élèves
+1 Le département recueille les données personnelles des élèves nécessaires à l’accomplissement de ses tâches légales, notamment au contrôle de l’obligation scolaire, au suivi de la
+scolarité de l’élève, au pilotage du système scolaire, à l’établissement de statistiques ou à des fins de recherches scientifiques.
+2 Le département peut en particulier traiter les données personnelles suivantes :
+a) identité complète de l’élève ainsi que de ses parents;
+b) moyens de contacter les parents de l’élève;
+c) attribution de l’élève à un degré et à une classe;
+d) évaluation du travail de l’élève et mesures de soutien pédagogique;
+e) mesures liées au comportement de l’élève, en particulier les absences et les arrivées tardives;
+f) sanctions disciplinaires;
+g) besoins particuliers de l’élève, notamment en matière d’enseignement spécialisé;
+h) données relatives à la santé de l’élève.
+3 Le département, soit pour lui l’entité chargée de la recherche en éducation, la direction des systèmes d’information et l’office pour l’orientation, la formation professionnelle et
+continue, est habilité à récolter et utiliser le numéro d’assuré au sens de l’article 50c de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, dans
+l’accomplissement de ses tâches légales.
+Art. 117 Assurance-accidents
+1 Les élèves des degrés primaire, secondaire I et II et tertiaire B doivent, s’ils ne sont pas assurés en vertu de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, être assurés
+contre les accidents survenant pendant les activités scolaires ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir.
+2 A cet effet, le Conseil d’Etat conclut une police d’assurance collective pour couvrir les frais de guérison et les indemnités en cas de décès ou d’invalidité.
+3 Les modalités d’application sont fixées par un règlement.
+4 L’assurance est obligatoire et la prime est à la charge de l’Etat.
+Art. 118 Sanctions
+1 L’élève qui ne se conforme pas aux instructions des représentants de l’autorité scolaire, qui perturbe l’enseignement ou toute autre activité organisée par ou placée sous la
+responsabilité de l’école, qui viole de toute autre manière les dispositions légales ou réglementaires, fait l’objet d’interventions pédagogiques et/ou de sanctions disciplinaires
+proportionnées à la faute commise.
+2 Une agression contre un représentant de l’autorité scolaire ou une atteinte à ses biens, commise hors périmètre de l’établissement scolaire et en dehors d’une activité organisée par
+ou placée sous la responsabilité de l’école, peut également fonder une sanction disciplinaire. Au besoin, les autorités scolaires se coordonnent avec les autres services ou autorités
+compétents.
+3 Dans l’enseignement obligatoire, le renvoi temporaire de l’école est admis uniquement s’il est assorti d’un travail scolaire à fournir à domicile, accompagné au besoin de mesures
+éducatives adéquates et d’un encadrement complémentaire ou subsidiaire utile à l’accomplissement de son travail.
+4 En cas de renvois répétés, les autorités scolaires du degré secondaire I peuvent décider d’un encadrement scolaire différent de celui de la classe, lorsque le comportement de l’élève
+et l’intérêt prépondérant de l’école le commandent. Les parents ou les représentants légaux sont associés à cette démarche qui vise à éviter une rupture dans la formation.
+5 Dans l’enseignement secondaire II et tertiaire B, la sanction la plus grave est le renvoi d’une filière de formation à plein temps pour 3 ans au plus et/ou l’exclusion pour 1 année au
+plus de toute filière à plein temps d’une école ou d’un centre de formation professionnelle.
+6 Sous réserve de l’article 119, le Conseil d’Etat désigne par règlement les autorités scolaires compétentes en matière de sanction. Il fixe les sanctions moins graves que celles qui
+relèvent du conseil de discipline, ainsi que les modalités d’application. Les interventions pédagogiques de la maîtresse ou du maître ne constituent pas des décisions pouvant faire
+l’objet d’un recours.
+7 Le règlement précise également les conditions d’une suspension provisoire, désigne l’autorité habilitée à prendre cette mesure dans l’attente du prononcé d’une sanction disciplinaire
+et prévoit les mesures d’accompagnement y relatives.
+Art. 119 Conseil de discipline de l’école publique
+1 Il est institué un conseil de discipline qui prononce les renvois excédant 20 jours scolaires d’affilée dans le degré secondaire I et 30 jours scolaires d’affilée dans le degré secondaire II
+et le degré tertiaire B.
+2 Le conseil de discipline comprend un président au bénéfice d’une formation juridique complète, soit avocat ou juge.
+3 Lorsqu’il statue à l’encontre d’un élève mineur, il est en outre composé, pour le niveau d’enseignement concerné de :
+a) deux représentants de l’autorité scolaire dont un représentant de la direction générale;
+b) un membre représentant le corps enseignant;
+c) un membre représentant les parents d’élèves.
+4 Lorsqu’il statue à l’encontre d’un élève majeur, il est en outre composé de :
+a) deux représentants de l’autorité scolaire dont un représentant de la direction générale;
+b) un membre représentant le corps enseignant;
+c) un membre représentant les élèves majeurs.
+5 Lorsqu’une situation identique concerne au moins un élève mineur et un ou plusieurs élèves majeurs, un membre représentant les parents d’élèves fait partie du conseil.
+6 Les membres du conseil de discipline ainsi qu’un suppléant au moins pour chacun d’eux sont désignés par le Conseil d’Etat pour 3 ans. La désignation des représentantes ou
+représentants du corps enseignant, des parents et des élèves majeurs intervient sur proposition des associations représentatives d’enseignants, de parents et d’élèves reconnues par le
+département.
+7 Le conseil de discipline est saisi par le secrétaire général du département ou son représentant.
+8 La procédure fait pour le surplus l’objet d’un règlement interne au conseil de discipline.
+Art. 120 Eloignement momentané de l’école – Enseignement obligatoire
+En cas d’urgence et lorsque, indépendamment de toute violation d’une disposition légale ou réglementaire, la sécurité ou la santé d’un ou plusieurs élèves ou l’intérêt prépondérant de
+l’école l’exige, la direction de l’établissement ou l’autorité habilitée par le règlement, en étroite coordination avec la direction générale, peut en tout temps éloigner un élève de l’école,
+momentanément et avec effet immédiat. L’éloignement ne doit pas dépasser 2 semaines scolaires.
+Art. 121 Recours hiérarchique
+1 Le Conseil d’Etat peut prévoir un recours hiérarchique contre les décisions affectant les élèves de l’enseignement public.
+2 La même compétence appartient à l’organe supérieur des établissements visés par l’article 106 en ce qui concerne les décisions affectant les élèves de ces établissements.
 
-Section 2 Dispositions spéciales aux communes rurales
-Art. 40(23)
-1 Les communes rurales doivent fournir dans le bâtiment scolaire un appartement convenable destiné à l’instituteur.
-2 L’instituteur est, en règle générale, tenu d’occuper cet appartement. Le loyer en est fixé et touché par la commune. A défaut d’accord entre les parties, le loyer est fixé par 3 experts.
-Art. 41
-Une allocation peut exceptionnellement être accordée aux communes rurales pour l’achat de mobilier scolaire ou pour des réparations immobilières importantes.
-Art. 42(23)
-Art. 43(5)
-
-Titre III(133) Enseignement secondaire I et II et enseignement tertiaire ne relevant pas des hautes écoles
-
-Chapitre I Généralités(53)
-Art. 44(133) Objectifs
-1 Le degré secondaire I vise à développer l’ouverture d’esprit, la faculté de discernement, l’autonomie, la solidarité, toutes compétences qui contribuent à l’éducation citoyenne. A
-l’articulation entre le degré primaire et le degré secondaire II, il assure un équilibre dans le développement des différentes aptitudes (intellectuelles, manuelles, physiques et artistiques)
-des adolescents, qui leur permet de trouver du sens dans leurs apprentissages et leur donne progressivement les éléments de choix pour leur parcours de formation.
-Les savoirs et compétences scolaires font l’objet d’une validation utile à l’orientation permettant à chaque élève l’accès à un enseignement du degré secondaire II.
-2 Le degré secondaire II assure un enseignement général et professionnel. Dans la continuité des objectifs du degré secondaire I, il permet aux élèves d'approfondir et d'élargir les
-savoirs et les compétences acquis pendant la scolarité obligatoire. Il dispense une formation de culture générale solide et complète, doublée, dans les écoles professionnelles, d'une
-formation théorique et pratique spécialisée. Les certificats délivrés au degré secondaire II garantissent l'accès aux filières de formation du degré tertiaire ou à la vie professionnelle. Le
-degré secondaire II prend des mesures facilitant, cas échéant, le changement de filières en cours de formation et l'accès aux formations tertiaires ne relevant pas des hautes écoles.
-3 Le degré tertiaire ne relevant pas des hautes écoles assure un enseignement permettant d'acquérir les qualifications indispensables à l'exercice d'une activité professionnelle
-complexe ou impliquant des responsabilités élevées.
-Art. 44A(112) Degré secondaire (133)
-1 Le degré secondaire est organisé comme suit : (133)
-a) degré secondaire I : cycle d'orientation; (133)
-b) degré secondaire II : (133)
-1° formation générale :
-– le collège de Genève et le collège pour adultes,
-– l'école de culture générale et l'école de culture générale pour adultes;
-2° formation professionnelle :
-L'enseignement professionnel est dispensé dans les centres de formation professionnelle :
-– le centre de formation professionnelle – arts appliqués,
-– le centre de formation professionnelle – commerce,
-– le centre de formation professionnelle – construction,
-– le centre de formation professionnelle – services et hôtellerie/
-restauration,
-– le centre de formation professionnelle – nature et environnement,
-– le centre de formation professionnelle – santé et social,
-– le centre de formation professionnelle – technique.
-2 Avec l’accord préalable de la conseillère ou du conseiller d’Etat chargé du département, un établissement scolaire peut accueillir des formations de nature différente, générale et/ou
-professionnelle.
-Art. 44B(112) Enseignement tertiaire ne relevant pas des hautes écoles
-L'enseignement tertiaire ne relevant pas des hautes écoles est dispensé dans les écoles supérieures au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002,
-rattachées aux centres de formation professionnelle.
-Art. 45(133) Direction générale
-La direction du degré secondaire II et du degré tertiaire ne relevant pas des hautes écoles organisé par le département est placée sous la responsabilité d'un directeur général ou d’une
-directrice générale dont le mandat est fixé dans un cahier des charges.
-Art. 46(130)
-Art. 47(133) Conditions d'admission, de promotion et d'obtention des titres
-1 Les conditions d'admission, de promotion et, aux degrés secondaire II et tertiaire, d’obtention des titres, sont fixées ou précisées par voie réglementaire.
-2 La répétition d'une année scolaire ne constitue pas un droit au degré secondaire II et au degré tertiaire ne relevant pas des hautes écoles; pour le degré secondaire I, l’article 54D est
-applicable. Les conditions de son autorisation sont fixées par règlement.
-Art. 48(53) Certificats annuels
-Les établissements peuvent décerner un certificat aux élèves qui le méritent.
-Art. 49 Préparation aux titres des degrés secondaire II et tertiaire ne relevant pas des hautes écoles (133)
-1 Les établissements de formation générale du degré secondaire II offrent l'enseignement leur permettant de délivrer les certificats suivants : (133)
-a) certificat de maturité gymnasiale pour le collège de Genève et le collège pour adultes;
-b) certificat de culture générale et certificat de maturité spécialisée pour l'école de culture générale et l'école de culture générale pour adultes.
-2 Les centres de formation professionnelle offrent la formation scolaire (générale et spécifique à la profession) et, dans les écoles de métiers au sens de la loi fédérale sur la formation
-professionnelle, du 13 décembre 2002, la pratique professionnelle et la formation scolaire, permettant d'obtenir les attestations et certificats suivants :
-a) attestation fédérale de formation et attestation cantonale de formation au sens de la loi cantonale sur la formation professionnelle, du 15 juin 2007;
-b) certificat fédéral de capacité;
-c) certificat fédéral de maturité professionnelle délivré par les centres.
-3 Les centres de formation professionnelle peuvent délivrer des diplômes d’école supérieure au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Ils
-peuvent également assurer des cours préparatoires à un examen professionnel fédéral ou professionnel fédéral supérieur conduisant à un brevet ou à un diplôme. Ils peuvent être
-autorisés par voie réglementaire à offrir des formations reconnues par le canton conduisant à l'obtention d'un brevet cantonal.
-Art. 49A(112)
-Art. 50(53) Taxes
-1 Les taxes scolaires sont fixées par règlements.
-2 Toutefois, il n’y a en principe pas de taxes :
-a) dans les établissements du degré secondaire I; (133)
-b) les conditions d'exonération pour les élèves qui suivent des formations du niveau secondaire II et des formations professionnelles supérieures sont définies dans le règlement
-de l'enseignement secondaire, du 14 octobre 1998; (123)
-c) dans les établissements qui dispensent un enseignement dans le cadre de la formation professionnelle initiale au sens de la loi fédérale sur la formation professionnelle, du 13
-décembre 2002.(103)
-3 Une taxe correspondant au montant maximum prévu à titre de participation financière des cantons signataires d'une convention intercantonale pour la filière considérée, ou, à défaut,
-d'un montant ne dépassant pas le 80% du coût moyen annuel de la formation, peut être perçue auprès d'une institution par le département pour admettre, dans les limites des places
-disponibles, des élèves auxquels ni une loi cantonale ou fédérale, ni une convention intercantonale, voire internationale, ne reconnaît un droit à être admis. Le règlement détermine les
-montants des taxes d'écolage, ainsi que l'instance seule habilitée à autoriser ces admissions.(112)
-Art. 51(133) Fournitures
-1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements du degré secondaire.
-2 Le montant des émoluments est fixé par le département en fonction du prix des fournitures du matériel considéré.
-3 Toutefois, les fournitures et le matériel scolaire, à l'exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les
-établissements du degré secondaire I.
-4 Il peut être demandé à l’inscription dans les établissements du degré secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
-5 Les moyens d’enseignement sont coordonnés avec les cantons romands.
-
-Chapitre II(133) Degré secondaire I – Cycle d'orientation
-Section 1(119) Organisation et admission
-Art. 52(133) Durée et plan d’études
-Les établissements du cycle d’orientation dispensent un enseignement de culture générale conformément au plan d’études romand durant les 9 e , 10 e et 11e années de la scolarité
-
-obligatoire.
-Art. 52A(119) Direction
-1 La direction du cycle d'orientation est confiée à un directeur général.
-2 Chaque établissement est placé sous la responsabilité d'un directeur.
-Art. 53(119) Structure
-1 Tous les établissements du cycle d'orientation ont la même structure.
-2 La première année les élèves sont répartis en 3 regroupements, aux niveaux déterminés, sur la base des acquis certifiés à l'issue de l'enseignement primaire.
-Dans chaque regroupement, l’élève approfonditet développe ses connaissances et ses compétences pour s'orienter dans l'une des 3 sections des 2 années suivantes en fonction de
-ses choix et de ses résultats.
-3 Les deuxième et troisième années comprennent les sections suivantes :
-a) communication et technologie (CT) : orientation certificats fédéraux de capacité, hormis celui de commerce, maturité professionnelle après obtention du certificat fédéral de
-capacité, attestation fédérale;
-b) langues vivantes et communication (LC) : orientation certificat de culture générale et maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux
-de capacité et maturité professionnelle après obtention du certificat fédéral de capacité;
-c) littéraire-scientifique avec profil latin ou langues vivantes ou sciences (LS) : orientation maturité gymnasiale; maturité professionnelle intégrée; certificat de culture générale et
-maturité spécialisée; certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité professionnelle après obtention du certificat fédéral de
-capacité.
-Art. 53A(119) Enseignements
-1 L'enseignement dispensé dans les établissements du cycle d'orientation est exigeant pour tous les élèves afin de les préparer à leur formation scolaire et professionnelle
-subséquente.
-2 Au cours de la première année, les mêmes disciplines sont enseignées dans les 3 regroupements.
-3 L'enseignement dispensé dans les 3 sections des deuxième et troisième années du cycle d'orientation se répartit entre disciplines communes aux 3 sections et disciplines spécifiques
-à chacune d'entre elles.
-4 Les disciplines principales de chacun des regroupements et de chacune des sections sont celles dont le total des moyennes annuelles entre dans les conditions de promotion.
-Art. 53B(119) Classes répondant à des besoins pédagogiques spécifiques
-1 Les classes d'accueil reçoivent des élèves non francophones, afin qu'ils acquièrent les connaissances suffisantes pour intégrer dans les meilleurs délais une classe ordinaire du cycle
-d'orientation.
-2 Les classes « sport-art-études »(144) reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des
-organismes officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art.
-3 Les classes-ateliers reçoivent les élèves en grande difficulté scolaire qui, dans la fin de leur scolarité obligatoire, ont besoin d’un programme spécifique et d’un encadrement approprié
-pour compléter leur bagage scolaire en lien avec un projet professionnel.
-Art. 53C(119) Effectifs
-1 Les effectifs des classes doivent tenir compte des besoins des élèves et permettre les réorientations.
-2 Le règlement en fixe les limites.
-Art. 53D(133) Admission des élèves des écoles primaires
-1 Les élèves promus du degré primaire sont répartis dans les 3 regroupements en fonction des résultats qu’ils ont obtenus.
-2 Les élèves non promus du degré primaire et qui sont admis par dérogation au cycle d’orientation sont répartis au cas par cas dans un regroupement ou une classe répondant à des
-besoins pédagogiques spécifiques.
-
-Section 2(119) Evaluation
-Art. 53E (119) Objectifs
-Les connaissances et compétences scolaires de chaque élève font l'objet d'une évaluation utile à sa progression et à son orientation.
-Art. 53F(119) Notes et moyennes
-1 Le travail des élèves fait l'objet d'une évaluation continue, chiffrée de 6 (maximum) à 1 (minimum). Le seuil de suffisance est fixé à 4. La note 0 est réservée à la fraude.
-2 L'évaluation est certificative à la fin de chacune des 3 périodes de l'année scolaire.
-3 La moyenne annuelle de chaque discipline notée, le total des moyennes annuelles des disciplines principales, la moyenne générale de l'ensemble des disciplines, entrent dans les
-conditions de promotion.
-Art. 53G(119) Epreuves communes
-1 Des épreuves communes sont organisées dans chacune des 3 années du cycle d'orientation.
-2 Les résultats des épreuves communes entrent dans les moyennes annuelles.
-
-Section 3(119) Orientation, soutien, aides et passerelles
-Art. 54(119) Orientation
-1 L'orientation des élèves est continue au cours des 3 années du cycle d'orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la
-première année, l'observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l'élève et ses parents ou ses
-responsables légaux.
-2 Une réorientation de l'élève d'un regroupement à un autre ou d'une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par le
-règlement.
-3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l'établissement et regroupant les maîtresses
-et maîtres qui enseignent aux élèves concernés et, en principe, également les membres de l’équipe médico-psycho-sociale qui les connaissent.
-4 Les décisions d'orientation, y compris le redoublement, sont prises par la directrice ou le directeur de l'établissement après consultation du conseil d'orientation et des responsables
-légaux de l'élève.
-Art. 54A(119) Soutien pédagogique et passerelles
-1 Les mesures de soutien pédagogique régulier organisées dans chaque établissement constituent des prestations complémentaires visant la réussite et le maintien de l'élève dans un
-regroupement ou une section.
-2 Les passerelles organisées dans chaque établissement constituent des prestations complémentaires visant à soutenir l'effort fourni par l'élève pour son passage ou son maintien dans
-un regroupement ou une section à la suite d'une réorientation ou d'un redoublement promotionnel.
-3 En troisième année, les mesures de soutien et les passerelles peuvent permettre à des élèves, ayant fait le choix des sections « LC » ou « CT » et ayant un intérêt et des capacités
-certifiées pour les mathématiques ou pour les langues vivantes, de suivre des cours d'un niveau supérieur en fonction d'un projet de formation établi à partir d'un bilan de compétences.
-4 Des dispositifs ciblés de suivi pédagogique différencié (notamment relais ou tutorat individuel) sont organisés de manière temporaire, en collaboration avec l'équipe médico-psychosociale de l'établissement, pour les élèves en grandes difficultés qui ne parviennent pas à se maintenir dans les classes ordinaires, cela afin de les remobiliser et d'éviter une rupture
-scolaire.
-5 Les ressources financières spécifiques attribuées aux établissements du cycle d'orientation pour l'organisation des dispositifs de soutien pédagogique et de passerelles sont
-clairement identifiées. Dans le respect des objectifs figurant à l'article 4 de la présente loi, l'allocation de ces ressources par la direction générale tient compte de la situation sociale
-particulière des établissements.
-Les dispositifs mis en place font l'objet d'une régulation et d'une évaluation par la direction générale.
-Art. 54B(119) Aide psychologique et socio-éducative
-1 Afin de favoriser la scolarisation de tous les élèves, l’orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels
-qualifiés dont l’action est coordonnée par la direction générale en collaboration avec l’office de l’enfance et de la jeunesse(137).
-2 Ces aides contribuent en outre à l'orientation des élèves et à la prévention en matière de difficultés liées à l'adolescence.
-
-3 Chaque établissement du cycle d'orientation est doté du nombre de professionnels qualifiés nécessaires à l'accomplissement des tâches d'aide psychologique et socio-éducative liées
-à l'apprentissage et à l'orientation des élèves.
-Art. 54C(119) Orientation scolaire et professionnelle
-L'office pour l'orientation, la formation professionnelle et continue assure, par la mise à disposition de conseillers et conseillères en orientation en nombre suffisant, des permanences à
-destination des élèves pour toutes les questions relatives à leur projet d'études ou de formation.
-
-Section 4(119) Promotion et redoublement
-Art. 54D(119) Conditions
-1 Dans le cadre fixé par l'article 53F, les conditions de promotion à la fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le
-règlement.
-2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
-a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu'il n'ait pas déjà redoublé une année au cycle
-d'orientation;
-b) un élève qui ne remplit pas les conditions de promotion peut être admis, au degré suivant, dans une section dont il remplit les normes d'admission;
-c) un élève qui ne remplit pas les conditions de promotion peut demander à redoubler son année.
-3 Un élève ne peut redoubler qu'une fois au cours des 3 années du cycle d'orientation, à condition qu'il n'atteigne pas l'âge de 18 ans au cours de la dernière année du cycle
-d'orientation.
-
-Section 5(133) Transition entre le cycle d'orientation et le degré secondaire II
-Art. 55(133) Elèves promus
-1 Tout élève promu de la dernière année du cycle d'orientation a un accès direct à une filière du degré secondaire II.
-2 Les élèves promus de la section « CT » ont accès directement aux filières du degré secondaire II conduisant :
-a) aux certificats fédéraux de capacité hormis, en principe, celui de commerce. L'admission aux écoles de métiers est conditionnée à la réussite du concours d'entrée et limitée
-aux places disponibles;
-b) au dispositif de transition du degré secondaire II conduisant aux filières professionnelles ou aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
-3 Les élèves promus de la section « CT » ont par ailleurs accès, par un dispositif de transition, aux filières du degré secondaire II conduisant au certificat de culture générale ou du
-centre de formation professionnelle commerciale plein temps.
-4 Les élèves promus de la section « LC » ont accès directement aux filières du degré secondaire II conduisant :
-a) au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
-b) aux certificats fédéraux de capacité sous réserve de la réussite du concours d'entrée aux écoles de métiers et des places disponibles.
-5 Les élèves promus de la section « LS » ont accès directement aux filières du degré secondaire II conduisant :
-a) à la maturité gymnasiale ou à la maturité professionnelle intégrée;
-b) au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
-c) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d'entrée aux écoles de métiers et des places disponibles.
-6 Aux conditions fixées par le règlement du degré secondaire II, un bilan certificatif de fin de dernière année du cycle d'orientation avec des résultats supérieurs à la promotion peut
-donner accès directement à une filière plus exigeante du degré secondaire II.
-Art. 55A(133) Elèves non promus
-1 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « CT » ont
-accès :
-a) au dispositif de transition du degré secondaire II conduisant aux filières professionnelles;
-b) aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
-2 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LC » ont
-accès :
-a) au dispositif de transition du degré secondaire II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
-b) au dispositif de transition conduisant aux filières professionnelles;
-c) exceptionnellement aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
-3 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LS » ont
-accès :
-a) aux filières du degré secondaire II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
-b) au dispositif de transition du degré secondaire II conduisant à ces filières.
-
-Chapitre III(133) Degré secondaire II
-Section 1(112) Formation générale
-Sous-section 1(112) Collège de Genève
-Art. 56(93) Définition, formation et organisation
-1 Le collège de Genève est une école de formation générale au sens de l'article 44A. (112)
-2 Il dispense la formation gymnasiale permettant aux élèves d’acquérir durant 4 années, correspondant aux douzième, treizième, quatorzième et quinzième années de scolarité, la
-culture générale nécessaire à l’entrée dans une haute école universitaire, conformément à l’ordonnance fédérale/règlement de la Conférence suisse des directeurs cantonaux de
-l’instruction publique sur la reconnaissance des certificats de maturité gymnasiale, du 15 janvier/25 février 1995.(133)
-3 Les établissements du collège de Genève peuvent être regroupés en régions. Un règlement en précise le cadre d’organisation et la délégation de compétences. (112)
-Art. 57(93) Direction
-1 La direction de chaque établissement scolaire est en principe confiée à un directeur.
-2 La direction générale du collège de Genève est confiée au collège des directeurs d’établissement. Ceux-ci désignent, pour une année, un président qui est rééligible. Ils veillent en
-particulier à garantir l’égalité de traitement des élèves entre établissements et régions.
-[Art. 58, 59] (93)
-
-Sous-section 2(112) Collège pour adultes
-Art. 60(93) Définition, formation et organisation
-1 Le collège pour adultes assure une fonction de formation continue.
-2 Il dispense la formation gymnasiale permettant aux personnes ayant interrompu leurs études de les reprendre et d'acquérir en 2, 3 ou 4 ans la culture générale nécessaire à l'entrée
-dans une haute école universitaire, conformément à l'ordonnance fédérale/règlement de la Conférence suisse des directeurs cantonaux de l'instruction publique sur la reconnaissance
-des certificats de maturité gymnasiale, du 15 janvier/25 février 1995. (112)
-3 L’horaire des cours tient compte des obligations professionnelles des élèves.
-Art. 61(93)
-Art. 62(93) Direction
-Le collège pour adultes est placé sous la responsabilité d’un directeur. Celui-ci est membre du collège des directeurs du collège de Genève.
-
-Sous-section 3(112) Ecole de culture générale
-Art. 63(112) Définition, formation et organisation
-1 L’école de culture générale est une école de formation générale au sens de l’article 44A.
-
-2 Elle dispense une formation de culture générale et une option de nature professionnelle permettant aux élèves d’acquérir, durant les douzième, treizième et quatorzième années de
-scolarité, la culture générale nécessaire pour pouvoir suivre des formations professionnelles du degrétertiaire dans les 4 orientations suivantes : arts, communication, santé, socioéducatif, conformément au règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique concernant la reconnaissance des certificats délivrés par les écoles de
-culture générale, du 12 juin 2003.(133)
-[Art. 64, 65] (112)
-Art. 66(112) Direction
-La direction de chaque établissement scolaire est en principe confiée à un directeur ou à une directrice.
-
-Section 2(112) Formation professionnelle
-Sous-section 1(112) Centres de formation professionnelle
-Art. 67(112) Définition, formation et organisation
-1 Les centres de formation professionnelle énumérés à l’article 44A offrent :
-a) aux personnes en formation en entreprise, l'enseignement professionnel et général;
-b) aux personnes en formation en écoles de métiers, la formation pratique, d'une part, et l'enseignement professionnel et général, d'autre part.
-2 Les centres peuvent offrir également l'enseignement professionnel, théorique et pratique, notamment aux titulaires du certificat de maturité gymnasiale, du certificat de maturité
-spécialisée ou du certificat de l'école de culture générale, permettant l’accès aux formations HES.
-Art. 68(112) Places de formation disponibles en école à plein temps
-1 Pour les formations en école de métiers ou en école supérieure (à plein temps), au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, le nombre de
-candidats et candidates admis est déterminé notamment en fonction des places de formations disponibles.
-2 Afin de promouvoir les formations professionnelles, l'Etat veille à la création des places de formation correspondant aux besoins, en particulier dans les cas où de telles offres en
-entreprise sont insuffisantes ou lorsque la préparation à l'accès à des formations professionnelles supérieures et en haute école spécialisée (HES) le rendent nécessaire.
-3 Pour ces formations, le nombre de candidats et candidates admis est déterminé notamment en fonction du niveau des compétences et connaissances indispensables à l'entrée en
-formation. En complément des conditions normales, l'admission peut s'effectuer en fonction des résultats scolaires pertinents, d'épreuves ou de tests d'aptitude et par concours lorsque
-le nombre de candidats ou candidates dépasse le nombre de places disponibles. Le règlement en fixe le détail.
-4 Les alinéas 1 à 3 peuvent s'appliquer aux classes préparatoires et d'insertion permettant l'accès aux centres de formation professionnelle, ainsi qu'aux classes préparatoires donnant
-accès aux formations HES.
-Art. 69(112) Travaux des personnes en formation
-Les dispositions de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998, relatives aux travaux des étudiants HES, s’appliquent par analogie aux personnes en formation
-dans les centres de formation professionnelle.
-Art. 69A(112)
-Art. 70(112) Commissions de formation professionnelle
-Une commission de formation professionnelle est instituée par pôle conformément à l'article 78 de la loi cantonale sur la formation professionnelle, du 15 juin 2007.
-Art. 71(112) Développement de la qualité
-Chaque centre de formation professionnelle développe la qualité telle qu’elle est définie dans la législation fédérale et cantonale sur la formation professionnelle.
-Art. 71A(112)
-Art. 72(112) Internat du centre de formation professionnelle – nature et environnement
-1 Dans les limites des places disponibles, les personnes en formation du centre ont la possibilité d'être nourries au centre et logées à l'internat de ce dernier. Lorsque le nombre de
-demandeurs dépasse le nombre de places disponibles à l'internat, l'admission s'effectue selon la distance du domicile, l'âge de la personne en formation et des contraintes financières
-et familiales des parents. L'organe compétent pour décider l'admission à l'internat est désigné par règlement.
-2 Le centre, d'entente avec l'organe compétent désigné par règlement, fixe les prix de nourriture et de logement.
-[Art. 73, 73A, 73B, 73C, 73D, 74, 74A, 74B] (112)
-Art. 74C(110)
-
-Chapitre IV(112) Classes d'accueil et classes d'insertion scolaire et professionnelle
-Art. 74D(133) Principe
-Les classes d'accueil et les classes d'insertion scolaire et professionnelle dépendent de la direction générale du degré secondaire II. Celle-ci organise et coordonne les classes d'accueil
-et les classes d'insertion scolaire et professionnelle destinées aux jeunes filles et jeunes gens de 15 à 20 ans qui ont la volonté de poursuivre leur formation.
-Art. 74E (95) Classes d’accueil
-1 Les classes d’accueil sont destinées aux jeunes filles et jeunes gens non francophones qui désirent poursuivre leur formation dans le degré secondaire II, général ou professionnel,
-dès la douzième année.(133)
-2 Elles ont pour but de dispenser un enseignement intensif du français, d’assurer l’acquisition des connaissances générales et de faciliter l’insertion sociale.
-Art. 74F(103) Classes d'insertion scolaire et professionnelle
-1 Les classes d'insertion scolaire et professionnelle sont en principe destinées aux jeunes filles et aux jeunes gens libérés de la scolarité obligatoire après le cycle d'orientation, qui
-désirent poursuivre une formation scolaire ou professionnelle certifiée ou attestée, mais qui ont des lacunes scolaires empêchant leur admission immédiate dans le degré secondaire
-II.(133)
-2 Ces classes proposent une mise à niveau des connaissances attendues à la fin de la scolarité obligatoire et l'acquisition d'attitudes face à la formation ainsi que d'aptitudes
-professionnelles en atelier ou lors de stages prolongés en entreprise.
-3 Ces classes préparent particulièrement les jeunes à intégrer une formation professionnelle initiale menant en priorité à un certificat fédéral de capacité ou à une attestation fédérale de
-formation professionnelle, selon la loi fédérale sur la formation professionnelle, du 13 décembre 2002.
-Art. 74G(147)
-Art. 74H(103) Bilan
-L’application des dispositions du présent chapitre fait l’objet d’un bilan du département une fois par législature sous forme d’un rapport du Conseil d’Etat soumis au Grand Conseil.
-[Art. 75, 76, 77, 78, 78A, 79, 79A, 80, 81, 82, 83, 84, 85, 86, 87] (112)
-
-Titre IV(76) Formation continue des adultes
-Chapitre I(76) Généralités
-Art. 88(76) Rôle du département
-Le département concourt à la formation continue.
-Art. 89(76) Définition
-La formation continue se définit comme l’ensemble des mesures dont peuvent bénéficier, tout au long de leur existence et dans une perspective d’épanouissement et de responsabilité
-civique, les personnes désireuses d’améliorer leur niveau de formation, de développer leur culture générale ou leurs qualifications professionnelles.
-
-Art. 90(76) Organisation
-1 Le département organise l’enseignement complémentaire nécessaire.
-2 Demeurent réservées les compétences dévolues au département de la sécurité et de l’économie (143) en application de la loi cantonale sur la formation professionnelle, du 15 juin
-2007.(110)
-Art. 91(76) Financement
-Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être perçus.
-[Art. 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119] (52)
-
-Titre V Fonctionnaires de l’instruction publique
-Chapitre I Généralités
-Art. 120 Fonctionnaires(40)
-1 Les fonctionnaires de l’instruction publique doivent observer dans leur attitude la dignité qui correspond aux responsabilités leur incombant vis-à-vis du pays.
-2 Les fonctionnaires doivent être laïques. Il ne peut être dérogé à cette disposition que pour le corps enseignant universitaire.
-Art. 120A(97) Secret de fonction
-1 Les membres du personnel de l’instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
-mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(128), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+Chapitre XVIII Personnel enseignant de l’instruction publique
+Art. 122 Composition et statut du corps enseignant
+Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les caractéristiques de chaque catégorie des membres du personnel enseignant par voie réglementaire.
+Art. 123 Attitude générale
+1 Les membres du personnel enseignant doivent observer dans leur attitude la dignité qui correspond aux missions, notamment d’éducation et d’instruction, qui leur incombent.
+2 Ils sont tenus au respect de l’intérêt de l’Etat et doivent s’abstenir de tout ce qui peut lui porter préjudice.
+3 Ils doivent respecter la laïcité.
+4 Ils doivent être laïques et ne doivent pas exercer une fonction ecclésiastique ou un rôle religieux prépondérant au sein d’une religion ou d’un mouvement religieux.
+Art. 124 Secret de fonction
+1 Les membres du personnel enseignant sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où
+la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (132)
-5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat
-chargé du département.
-Art. 120B(109) Protection de la personnalité
-1 Il est veillé à la protection de la personnalité des fonctionnaires de l'instruction publique, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
+4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.
+5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du
+département.
+Art. 125 Protection de la personnalité
+1 Il est veillé à la protection de la personnalité des membres du personnel enseignant, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
-Art. 121 (109) Domicile
-1 Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l'intérêt public le
-commande, notamment quand l'éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
+Art. 126 Domicile
+1 Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l’intérêt public le
+commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
-Art. 122 Nomination
-1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98)
-2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence
-à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109)
-3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de
-surcroît une année après l'obtention du titre professionnel requis.(122)
-4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement
-primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un
-baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire. (122)
-5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio
-européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(122)
-6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (122)
-7 Les enseignantes et les enseignants ainsi que les collaboratrices et les collaborateurs de l’enseignement et de la recherche de la Haute école spécialisée de Suisse occidentale –
-Genève sont engagés suivant les catégories et pour les périodes définies par règlement.(138)
-Art. 123 (98) Engagement (109)
-1 Le Conseil d’Etat engage les membres du corps enseignant. Pour les membres du corps enseignant non nommés ou non stabilisés, il peut déléguer cette compétence aux directions
-d’établissement scolaire agissant d’entente avec le service du personnel compétent du département.(109)
-2 Jusqu'à la nomination, le cas échéant la stabilisation, l'engagement des membres du corps enseignant porte sur une année scolaire ou sur une durée inférieure dûment précisée.
-Art. 124 (109) Affectation(40)
-1 La nomination ou la stabilisation d'un fonctionnaire fixe le traitement et les augmentations, mais ne limite pas le droit du département de lui confier une fonction ou un enseignement
-dans une autre école ou un autre niveau d'enseignement que celui pour lequel il a été nommé ou stabilisé.
-2 Un changement d'affectation ne peut entraîner de diminution de traitement.
-3 Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la résiliation des rapports de service au sens de l'article 129A.
-Art. 124A(22) Participation à des jurys (40)
-Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des jurys d’examen ou de concours, ils sont tenus d’y assister, à moins d’une autorisation spéciale.
-Art. 125 (54)
-Art. 126 (98)
-Art. 126A(98) Non-renouvellement et résiliation des rapports de services – corps enseignant non nommé ou non stabilisé (109)
-1 Pour les membres du corps enseignant non nommés ou non stabilisés, les conditions de non-renouvellement de l'engagement ainsi que les conditions de résiliation des rapports de
-service au cours de l'année scolaire sont fixées par règlement du Conseil d'Etat.(109)
-2 Le Conseil d'Etat peut déléguer la compétence de non-renouvellement aux directions d'établissement scolaire agissant d'entente avec le service du personnel compétent du
-département. Le Conseil d'Etat peut déléguer la compétence de résilier les rapports de service au cours de l'année scolaire à la conseillère ou au conseiller d'Etat chargé du
-département agissant d'entente avec l'office du personnel de l'Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d'entente
-avec le service du personnel compétent du département.(109)
-3 Le contrat de remplacement cesse dès qu'il arrive à échéance; il est toutefois révocable en tout temps par les deux parties avec effet immédiat. (109)
-Art. 127 (140) Retraite
+Art. 127 Perfectionnement professionnel
+But
+
+1 Le perfectionnement professionnel vise à permettre aux membres du corps enseignant de s’acquitter au mieux de leur mission auprès des élèves, telle qu’elle est définie à l’article 10.
+Il peut être obligatoire ou volontaire.
+Définitions
+
+2 Le perfectionnement professionnel est obligatoire lorsque des changements importants sont apportés aux plans d’études, aux programmes, aux méthodes ou aux moyens
+d’enseignement.
+3 Le perfectionnement professionnel volontaire vise l’approfondissement de la formation de base ou spécialisée par l’acquisition de connaissances dans les domaines pédagogiques,
+scientifiques et culturels.
+Organisation et responsabilités
+
+4 Le département prend les mesures nécessaires au perfectionnement professionnel obligatoire et encourage le perfectionnement professionnel volontaire; il s’assure que ces activités
+se déroulent sans perturber l’enseignement.
+5 Les membres du corps enseignant veillent au maintien et au développement de leurs compétences.
+6 Les dépenses affectées au perfectionnement professionnel des enseignants sont prises en charge par l’Etat.
+Art. 128 Activités extérieures rémunérées
+1 Les membres du corps enseignant à charge complète ne peuvent exercer aucune activité rémunérée sans autorisation de l’employeur.
+2 Les membres du corps enseignant à temps partiel peuvent exercer une autre activité rémunérée à condition qu’elle ne soit pas incompatible avec leur fonction ou ne porte pas
+préjudice à l’accomplissement des devoirs de service.
+3 Les modalités sont fixées par voie réglementaire.
+Art. 129 Nomination
+Généralités
+
+1 Le Conseil d’Etat est l’autorité de nomination. Il peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.
+2 En principe, la nomination intervient après 2 années passées au service du département en qualité de chargé d’enseignement. Lorsque la formation professionnelle initiale est
+acquise en emploi, elle intervient 1 année après l’obtention du titre professionnel requis. La nomination est subordonnée à l’obtention des titres requis et à un préavis positif du ou des
+directeurs sur la qualité des prestations et sur l’attitude générale de l’enseignant, à la production des extraits de casiers judiciaires et du certificat de bonne vie et mœurs ainsi qu’être
+occupé à 50% au moins, sauf dans des situations particulières justifiées.
+Primaire
+
+3 Dans l’enseignement primaire, la nomination du maître généraliste est subordonnée à l’obtention d’un baccalauréat universitaire (bachelor) et d’un certificat complémentaire –
+mention enseignement primaire – de l’institution du degré tertiaire A chargée de la formation des enseignants ou d’une formation jugée équivalente par la Conférence suisse des
+directeurs cantonaux de l’instruction publique. Les titulaires d’un baccalauréat obtenu dans une haute école d’un autre canton ne sont pas astreints à une formation complémentaire. La
+nomination du maître de disciplines artistiques ou sportives est subordonnée à l’obtention d’un baccalauréat délivré par une haute école ou un titre jugé équivalent et d’une formation
+pédagogique complémentaire.
+4 Le Conseil d’Etat fixe, dans un règlement, les critères d’admission à la formation initiale, en particulier les niveaux d’exigence à la maîtrise des langues, en référence au portfolio
+européen des langues et à la politique des langues fixée par l’accord HarmoS.
+5 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience.
+Secondaire
+
+6 Dans l’enseignement secondaire I et II général, la nomination est subordonnée, pour les enseignants formés à Genève, à l’obtention d’une maîtrise universitaire (master) ainsi qu’à
+l’obtention d’un titre d’enseignement reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique. La nomination des enseignants n’ayant pas été formés à
+Genève est subordonnée à l’obtention d’un titre d’enseignement reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique.
+7 Dans les centres de formation professionnelle, la nomination est subordonnée à l’obtention d’un titre d’enseignement conforme à la loi fédérale sur la formation professionnelle, du 13
+décembre 2002. Une commission, dont la composition est fixée par voie réglementaire, préavise la nomination. Le département peut, même après le préavis, instituer un concours
+entre les candidats ou certains d’entre eux.
+Enseignement spécialisé
+
+8 Dans l’enseignement spécialisé, la nomination est subordonnée à l’obtention d’un master en pédagogie spécialisée, orientation enseignement spécialisé, d’un brevet ou d’un titre
+d’une haute école pédagogique, d’un brevet genevois d’aptitude à l’enseignement primaire décerné jusqu’en 1995 ou d’un titre d’enseignement spécialisé reconnu par la Conférence
+suisse des directeurs cantonaux de l’instruction publique.
+HES-SO Genève
+
+9 Les enseignantes et les enseignants ainsi que les collaboratrices et les collaborateurs de l’enseignement et de la recherche de la Haute école spécialisée de Suisse occidentale –
+Genève sont engagés suivant les catégories et pour les périodes définies par règlement.
+Art. 130 Missions complémentaires
+1 Les membres du corps enseignant peuvent se voir confier, avec leur accord, par le directeur général ou par le directeur d’établissement, des missions complémentaires pour une
+période dont la durée maximale est déterminée, le cas échéant renouvelable. Une période d’essai peut être prévue.
+2 La mission complémentaire de maître de classe ou de groupe dans l’enseignement secondaire I et II peut être imposée en fonction des besoins des établissements.
+3 Les missions complémentaires sont décrites dans un cahier des charges spécifique.
+4 Elles peuvent donner lieu au versement d’une indemnité fixée par règlement.
+5 L’une ou l’autre des parties peut mettre fin à la mission complémentaire durant le temps d’essai moyennant le respect d’un délai de 7 jours, et au-delà moyennant le respect d’un
+délai de 3 mois pour la fin d’un mois.
+6 Le directeur général ou le directeur d’établissement du degré d’enseignement auquel est rattaché le membre du corps enseignant est compétent pour décider de mettre un terme
+avant son échéance à la mission complémentaire confiée à l’enseignant s’il y a motif fondé. Tel est le cas lorsque la continuation de l’exercice de la mission n’est plus compatible avec
+le bon fonctionnement de l’institution, soit notamment en raison de :
+a) l’insuffisance des prestations;
+b) l’inaptitude à remplir les exigences de la mission;
+
+c) le non-respect des devoirs généraux de la fonction;
+d) la disparition durable d’un motif de la mission.
+7 En cas de résiliation des rapports de service du membre du corps enseignant, la mission complémentaire qui lui est confiée est automatiquement résiliée par le même acte.
+Art. 131 Engagement
+1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations
+alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps
+enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002. Il peut déléguer cette compétence aux directions générales.
+2 Le Conseil d’Etat fixe les conditions d’engagement.
+Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé
+1 Le nombre de places de stage et leur attribution sont déterminés par le département.
+2 Les stages doivent répondre aux exigences de formation fixées par l’institution du degré tertiaire A chargée de la formation des enseignants et le département. La formation des
+étudiants doit permettre une forte articulation entre connaissances théoriques et expériences pratiques.
+Art. 133 Stages en responsabilité dans l’enseignement secondaire et tertiaire B
+1 Le nombre de places de stage et leur attribution sont déterminés par le département.
+2 Les stages, en particulier les stages en responsabilité rémunérés, doivent avoir lieu dans l’enseignement public et répondre aux exigences de formation fixées par l’institution du degré
+tertiaire A chargée de la formation des enseignants et le département. La formation des étudiants doit permettre une forte articulation entre connaissances théoriques et expériences
+pratiques.
+Art. 134 Affectation
+1 La nomination d’un membre du personnel enseignant s’effectue dans l’ensemble de l’enseignement primaire ou de l’enseignement secondaire ou de l’enseignement spécialisé. La
+nomination ne limite toutefois pas le droit du département de lui confier un enseignement dans un autre degré, dans une autre école ou dans un autre domaine d’enseignement que
+celui pour lequel il a été nommé.
+2 L’affectation d’un membre du personnel enseignant dans les différents établissements dépend des besoins du département.
+3 Un changement d’affectation ne peut entraîner de diminution de traitement.
+4 Sont réservés les cas individuels de changement d’affectation intervenant comme alternative à la résiliation des rapports de service au sens de l’article 141.
+Art. 135 Qualité des prestations
+Chaque membre du personnel enseignant fait l’objet d’une appréciation, sous la forme d’un entretien d’évaluation et de développement, qui porte notamment sur :
+a) les capacités du titulaire et la qualité du travail effectué;
+b) le maintien et le développement des compétences du titulaire;
+c) les objectifs à atteindre et les dispositions à prendre pour la période à venir.
+Art. 136 Résiliation des rapports de service – Corps enseignant non nommé
+1 Pour les membres du corps enseignant non nommés, les conditions de résiliation des rapports de service avec préavis ou avec effet immédiat sont fixées par voie réglementaire.
+2 Le Conseil d’Etat peut déléguer la compétence de résiliation aux directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent du
+département. Le Conseil d’Etat peut déléguer la compétence de résilier les rapports de service avec effet immédiat au conseiller d’Etat chargé du département agissant d’entente avec
+l’office du personnel de l’Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d’entente avec le service des ressources
+humaines compétent du département.
+Art. 137 Limite d’âge
 1 La limite d’âge est fixée à 65 ans pour les enseignants.
 2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire.
-3 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit, sous réserve de l’alinéa 2, abandonner la ou les fonctions où la limite
-est atteinte.
-4 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total.
-Art. 127A(124)
-
-Afin de conserver la collaboration d'un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d'Etat peut autoriser, dans des cas
-exceptionnels, la cessation des rapports de service au-delà de l'âge limite, mais pas au-delà de 67 ans.
-Art. 128 (109) Retraite d’office (40)
-1 Le Conseil d'Etat peut mettre d'office à la retraite un fonctionnaire qui, pour raisons de santé, n'est plus capable de donner convenablement son enseignement. Il peut déléguer cette
-compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat.
-2 Pour les membres du personnel non nommés ou non stabilisés, le Conseil d'Etat peut autoriser la sous-délégation de cette compétence en faveur des directions d'établissement
-scolaire agissant d'entente avec le service du personnel compétent du département.
-Art. 129 (109) Suppression d'un poste
-1 Lorsque pour des motifs de réorganisation ou de restructuration d'un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel
-enseignant nommé ou stabilisé est supprimé, le Conseil d'Etat peut résilier les rapports de service.
-2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel enseignant un autre poste correspondant à ses capacités.
+Art. 138 Rapports de service au-delà de la limite d’âge
+Afin de conserver la collaboration d’un membre de son personnel enseignant difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat peut autoriser, dans des
+cas exceptionnels, la prolongation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans. L’enseignant qui a atteint la limite d’âge de 67 ans peut rester en fonction
+jusqu’à la fin de l’année scolaire.
+Art. 139 Invalidité
+1 Le Conseil d’Etat peut mettre fin aux rapports de service lorsqu’un fonctionnaire n’est plus en mesure, pour des raisons de santé ou d’invalidité, de remplir les devoirs de sa fonction.
+2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser l’intéressé dans l’administration.
+3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le Conseil d’Etat, la caisse de prévoyance et l’intéressé, doit être constatée à
+la suite d’un examen médical approfondi pratiqué par le médecin-conseil de l’Etat, en collaboration avec le médecin de la caisse de prévoyance et le ou les médecins traitants.
+Art. 140 Suppression d’un poste – Corps enseignant nommé
+1 Lorsque pour des motifs de réorganisation ou de restructuration d’un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel
+enseignant est supprimé, le Conseil d’Etat peut résilier les rapports de service.
+2 Une telle résiliation ne peut intervenir que s’il se révèle impossible de confier au membre du personnel enseignant un autre poste correspondant à ses capacités.
 3 Le membre du personnel enseignant est entendu.
 4 En cas de résiliation, le membre du personnel enseignant reçoit une indemnité égale à 6 fois son dernier traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de
-base par année passée au service de l'Etat ou de l'établissement, une année entamée comptant comme une année entière. Le nombre de mois d'indemnités versées ne peut excéder
-le nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
-5 Le délai de résiliation est de 4 mois pour la fin d'un mois.
-6 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
+base par année passée au service de l’Etat ou de l’établissement, une année entamée comptant comme une année entière. Le nombre de mois d’indemnités versées ne peut excéder
+le nombre de mois restant à courir jusqu’à l’âge légal de retraite de l’intéressé.
+5 Le délai de résiliation est de 4 mois pour la fin d’un mois.
+6 Aucune indemnité n’est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
 ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
-établissements publics médicaux(128), du 4 décembre 1997.
-Art. 129A(109) Résiliation des rapports de service pour motif fondé
-1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller
-d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée.
-2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein
-del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement.
-3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
-a) l'insuffisance des prestations;
-b) l'inaptitude à remplir les exigences du poste;
-c) la disparition durable d'un motif d'engagement.
-4 Le délai de résiliation est de 3 mois pour la fin d'un mois.
-5 Lorsque l'intérêt des élèves l'exige, la conseillère ou le conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
-provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
-Art. 130 (109) Sanctions disciplinaires
-1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
-suivantes dans l'ordre croissant de gravité :
+établissements publics médicaux, du 4 décembre 1997.
+Art. 141 Résiliation des rapports de service pour motif fondé – Corps enseignant nommé
+1 Le Conseil d’Etat peut, pour motif fondé, résilier les rapports de service d’un membre du corps enseignant. Il peut déléguer cette compétence au conseiller d’Etat chargé du
+département agissant d’entente avec l’office du personnel de l’Etat. La décision est motivée.
+2 L’autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein
+de l’administration cantonale correspond aux capacités de l’intéressé. Les modalités sont définies par règlement.
+3 Il y a motif fondé lorsque la continuation des rapports de service n’est plus compatible avec le bon fonctionnement de l’administration scolaire, soit notamment en raison de :
+a) l’insuffisance des prestations;
+b) l’inaptitude à remplir les exigences du poste;
+c) la disparition durable d’un motif d’engagement.
+4 Le délai de résiliation est de 3 mois pour la fin d’un mois.
+5 Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat peut prendre des mesures provisoires et en
+particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
+Art. 142 Sanctions disciplinaires
+1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l’objet des sanctions
+suivantes dans l’ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
-2° la suspension d'augmentation de traitement pendant une durée déterminée,
-3° la réduction du traitement à l'intérieur de la classe de fonction;
-c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé :
-4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
+b) prononcées par le conseiller d’Etat chargé du département :
+1° la suspension d’augmentation de traitement pendant une durée déterminée,
+2° la réduction du traitement à l’intérieur de la classe de fonction;
+c) prononcés par le Conseil d’Etat à l’encontre d’un membre du personnel enseignant nommé :
+1° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et
 personnelles requises pour occuper le nouveau poste,
-5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
-2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
-3 mois pour la fin d'un mois.
-Art. 130A(109) Procédure pour sanctions disciplinaires
-1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
-2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
-visées à l'article 130, alinéa 1, lettre c.
-3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
-4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
-que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
-5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport.
-6 Le Conseil d'Etat statue à bref délai.
+2° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
+2 Lorsqu’il prononce la révocation, le Conseil d’Etat peut stipuler que celle-ci déploie un effet immédiat si l’intérêt public le commande, en dérogation au délai de résiliation ordinaire de
+3 mois pour la fin d’un mois.
+
+Art. 143 Procédure pour sanctions disciplinaires
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (article 18 et suivants).
+2 Le Conseil d’Etat peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
+visées à l’article 142, alinéa 1, lettre c.
+3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix.
+4 L’enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n’est procédé qu’à une seule audience au cours de laquelle
+les parties, ainsi que d’éventuels témoins, sont entendus. Les parties doivent communiquer d’emblée à l’enquêteur tous les moyens de preuve dont elles requièrent l’administration.
+5 Une fois l’enquête achevée, l’intéressé peut s’exprimer par écrit dans les 30 jours qui suivent la communication du rapport.
+6 Le Conseil d’Etat statue à bref délai.
 7 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service ou de fonction et en tout cas par 5 ans après la dernière violation. La
-prescription est suspendue, le cas échéant, pendant la durée de l'enquête administrative.
-Art. 130B(109) Suspension provisoire pour enquête
+prescription est suspendue, le cas échéant, pendant la durée de l’enquête administrative.
+Art. 144 Suspension provisoire pour enquête
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre
 provisoirement le membre du personnel auquel une faute, de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat.
-4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
-devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.(109)
-Art. 131 (115) Recours
-Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
-Art. 131A(148) Recours contre une décision de résiliation des rapports de service
+4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
+devoirs de service ou de fonction peut cependant agir rétroactivement au jour d’ouverture de l’enquête administrative.
+Art. 145 Coordination avec d’autres procédures administrative, civile et pénale
+1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
+2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
+dispositions des articles 142 et 143.
+Art. 146 Recours
+Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
+Art. 147 (1) Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration
 1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité
 compétente la réintégration.
 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité
 compétente la réintégration.
 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être
-inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est en période d’épreuve, l’indemnité ne peut
-être supérieure à 6 mois.
-Art. 132 (135)
+inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être
+supérieure à 6 mois.
 
-Chapitre II Fonctionnaires de l’enseignement primaire
-Section 1(85) Exigences à l’engagement et formation
-Art. 133 (85)
-Art. 134 (122) Engagement
-1 Les candidats et candidates à un poste d'enseignant ou d'enseignante dans l'enseignement primaire doivent répondre aux exigences fixées dans le règlement concernant la
-reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire, adopté le 10 juin 1999 par la Conférence suisse des
+Chapitre XIX Dispositions finales et transitoires
+Art. 148 Clause abrogatoire
+Sont abrogées :
+a) la loi sur l’instruction publique, du 6 novembre 1940;
+b) la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008.
+Art. 149 Entrée en vigueur
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+Art. 150 Dispositions transitoires
+Disposition transitoire relative à l’âge de la retraite pour l’enseignement primaire (art. 168 de la loi sur l’instruction publique, du 6 novembre 1940)
 
-directeurs de l'instruction publique.
-2 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée adopté le 12 juin 2008 par la
-Conférence suisse des directeurs de l'instruction publique est exigé des enseignants et enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou
-handicapés.
-Art. 134A(122) Stages dans l'enseignement primaire
-1 Les stages doivent répondre aux exigences de formation fixées par l'université et le département.
-2 L'enseignement primaire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l'université et le département, les places de stages prévues
-dans le cursus de formation de l'enseignement primaire afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le
-nombre de places de stages est fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement primaire.
-3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants primaires dépasse le nombre de places de stages disponibles, l'université choisit les candidats
-qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se
-représenter dans le cadre d'une procédure d'admission ultérieure.
-Art. 134B(122) Procédure de reconnaissance et de validation d'acquis
-L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences
-professionnelles. Dans cette perspective, les stages linguistiques sont valorisés.
-
-Section 2 Corps enseignant
-Art. 135 (122) Composition du corps enseignant
-Le Conseil d’Etat fixe la composition du corps enseignant primaire par voie réglementaire.
-Art. 135A(85) Pénurie
-Au cas où sévirait une pénurie d’institutrices et d’instituteurs, le Conseil d’Etat est autorisé à stabiliser dans leurs fonctions certaines catégories du personnel enseignant suppléant à des
-conditions et selon des modalités déterminées par un règlement.
-Art. 136 (71)
-Art. 137
-Le département peut utiliser comme remplaçants les fonctionnaires qui ne sont pas titulaires de classe.
-Art. 138
-Lorsqu’un poste est vacant, le département ouvre pendant 2 semaines au moins une inscription entre les membres du corps enseignant. Si aucune candidature n’est enregistrée, le
-département peut désigner d’office le titulaire.
-Art. 139 (127)
-Art. 140
-Le Conseil d’Etat a toujours le droit de permuter sans indemnité un fonctionnaire d’une commune dans une autre. Il en avise préalablement les communes intéressées.
-Art. 141 (108)
-Art. 142
-Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir les fonctions de secrétaire de commune ni exercer une industrie ou un commerce quelconque.
-
-Section 3 Direction des écoles
-Art. 143 (133) Direction générale
-La directrice générale ou le directeur général de l’enseignement primaire assure la direction générale des établissements scolaires primaires.
-Art. 144 (133) Direction d’établissement scolaire
-Dans chaque établissement, le département désigne une directrice ou un directeur.
-[Art. 145, 145A, 146, 147, 148, 149, 150, 151, 152](56)
-
-Chapitre III Fonctionnaires de l’enseignement secondaire
-Section 1(91) Titres et formations professionnelles
-Art. 153 (122) Exigences de titres et d’expérience professionnelle
-Enseignement général et enseignement d'une discipline spéciale
-
-1 Les candidats et candidates à un poste d'enseignant ou d'enseignante d'enseignement général et d'éducation physique doivent être titulaires d'un master et du diplôme
-d'enseignement requis par :
-a) le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998, et
-b) le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adoptés par la
-Conférence suisse des directeurs cantonaux de l'instruction publique.
-2 Les candidats et candidates à un poste d'enseignant ou d'enseignante qui enseignent une discipline spéciale (en particulier l'économie familiale, les travaux manuels) doivent être
-titulaires d'un diplôme professionnel, du diplôme de culture générale et du diplôme d'enseignement requis par le règlement mentionné à l’alinéa 1, lettre b.
-3 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée, adopté le 12 juin 2008 par la
-Conférence suisse des directeurs de l'instruction publique, est exigé des enseignants et des enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou
-handicapés.
-Enseignements professionnels
-
-4 Les candidats et les candidates à un poste d’enseignant ou d’enseignante d'enseignement professionnel doivent être titulaires d'un titre professionnel requis reconnu (ingénieur EPF,
-ingénieur HES, maîtrise fédérale ou autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un autre titre jugé équivalent), d'une expérience professionnelle
-et d'un diplôme ou d'un certificat de formation pédagogique, méthodologique et didactique délivré par l'Institut fédéral des hautes études en formation professionnelle, conformément à la
-législation fédérale sur la formation professionnelle.
-Art. 154 (122) Stages en responsabilité dans l'enseignement secondaire
-et tertiaire ne relevant pas des hautes écoles
-1 Les stages en responsabilité rémunérés doivent répondre aux exigences de formation fixées par l'université et le département.
-2 L'enseignement secondaire obligatoire et postobligatoire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l’université et le département,
-des places de stages afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de places de stages est
-fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement secondaire obligatoire et postobligatoire.
-3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants secondaires dépasse le nombre de places de stages disponibles, l'université choisit les
-candidats qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se
-représenter dans le cadre d'une procédure d'admission ultérieure.
-Art. 154A(122) Procédure de reconnaissance et de validation d'acquis
-L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences
-professionnelles.
-Art. 155
-1 Lorsque le département envisage une nomination, il ouvre une inscription de 15 jours au moins.
-2 Une commission de 5 membres nommés par le département préavise sur les titres des candidats. Elle comprend entre autres le directeur et un représentant du corps enseignant
-secondaire. Au centre de Lullier, la commission de préavis est constituée par la commission consultative. (87)
-3 Le département peut, même après le préavis, instituer un concours entre les candidats ou certains d’entre eux.
-
-Section 2 Corps enseignant
-Art. 156 (122) Composition du corps enseignant secondaire et tertiaire
-ne relevant pas des hautes écoles
-Le Conseil d’Etat fixe la composition du corps enseignant secondaire par voie réglementaire.
-[Art. 157, 157A, 158, 159, 160] (56)
-
-Section 3 Directions
-Art. 161
-1 Chaque école secondaire et professionnelle a un directeur ou une directrice dont le traitement est fixé par la loi concernant le traitement et les diverses prestations alloués aux
-membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (128), du 21 décembre 1973. Les sections d’une école peuvent être placées sous l’autorité de
-doyens.(58)
-2 Le Conseil d’Etat peut, suivant les nécessités administratives et pédagogiques, modifier le nombre des directeurs et des doyens, notamment en groupant ou en divisant des
-directions, ou en créant des sous-directions.
-Art. 162
-Les sous-directeurs et les doyens des écoles ou sections d’école sont nommés pour 4 ans. (16) Ils reçoivent une indemnité qui est fixée par le Conseil d’Etat.
-Art. 163
-La direction de chaque école est pourvue du personnel administratif nécessaire.
-
-Titre VI(36) Dispositions finales et transitoires
-Chapitre I Clause abrogatoire
-Art. 164
-Toutes les dispositions contraires à la présente loi sont abrogées.
-
-Chapitre II Dispositions transitoires
-Art. 165 (84)
-1 Les candidats entrés aux études pédagogiques avant le 1 er septembre 1992 et qui obtiennent le brevet d’aptitude à l’enseignement sont alors chargés de diriger une classe.
-Modifications du 17 mai 2009
-
-2 Les élèves ayant commencé le cycle d’orientation avant l’entrée en vigueur des articles 52 à 55A sont soumis aux dispositions antérieures, sauf si, lorsqu'ils redoublent, ils rejoignent
-une volée d'élèves régis par la présente loi. (119)
-Art. 166 (112) Titres professionnels délivrés
-Les titres professionnels sont délivrés selon l'ancienne loi fédérale sur la formation professionnelle, du 19 avril 1978, et l'accord intercantonal sur la reconnaissance des diplômes de
-fins d'études, du 18 février 1993, jusqu'à l'entrée en vigueur dans les divers pôles des ordonnances fédérales sur la formation professionnelle prises en application de la loi fédérale sur
-la formation professionnelle, du 13 décembre 2002.
-Art. 167 (133) Disposition transitoire relative à la mise en œuvre de l’accord HarmoS et de la convention scolaire romande
-Le Conseil d’Etat fixe le calendrier de mise en œuvre du plan d’études romand de manière à ce qu’il soit entièrement entré en vigueur à la rentrée 2015 au plus tard.
-Art. 168 (140) Disposition transitoire relative à l’âge de la retraite pour l’enseignement primaire
 1 Les pensions complémentaires en cours de versement en faveur des enseignants du primaire à la retraite à la date de l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur
-issue de la loi 11308, du 20 décembre 2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2e et 3 e phrases, 3, 4 et 5 dans sa teneur du 23 mars 2013. Il en est
+issue de la loi 11308, du 20 décembre 2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2e et 3 e phrases, 3, 4 et 5, dans sa teneur du 23 mars 2013. Il en est
 de même des pensions complémentaires différées en faveur d’enseignants du primaire au bénéfice de prestations du plan d’encouragement à la retraite anticipée (PLEND) à la date de
 l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre 2013.
 2 Les prestations qui seront versées en vertu dudit article excluent le versement de prestations dues selon la loi sur la rente-pont AVS, du 3 octobre 2013, et notamment, selon l’article
@@ -1007,399 +1104,21 @@ RSG
 
 Intitulé
 
-Date
-Entrée en
-d'adoption vigueur
-
 C 1 10
 
 L sur l’instruction publique
 
-06.11.1940 14.12.1940
+Date d'adoption
 
-Modifications :
-1. n.t. : 21, 24, 25, 27, chap. IV du titre II (28-29), 40, 42, 57/1, 59, 61/1, 63/1, 73, 127/1a, 135, 139, 143, 144/1, 147, 148/1, 149, 152/2
-2. n.t. : 81/2
-3. n.t. : 49/1
-4. n. : chap. I bis du titre I (3bis-3quater)
-5. a. : 43
-6. n.t. : 52-53
-7. n.t. : 107-108
-8. n. : 88bis; n.t. : 83, 95, 96/2, 117
-9. n.t. : 135, 145-147, 152
-10. n.t. : 44, 48, 69;
-n. : chap. VIIbis du titre III (72bis-72quinquies)
-11. n. : chap. VIIter du titre III (72sexties-72septies);
-n.t. : 69 phr. 1;
-a. : 69/e
-12. n. : (d. : 44/h >> 44/i) 44/h; n.t. : 44/a
-13. n.t. : 49
-14. n. : 157bis; n.t. : 125/1, 157
-15. n. : 165; n.t. : 145-146, 152; a. : 147
-16. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1, 162
-17. n. : 91bis-91quinquies, 166-167;
-n.t. : 85, 91, 92, 106, 125/3
-18. n.t. : 3quater/1, 54, 72/3, 72quinquies/3, 72septies, 78/1
-19. n.t. : 61-62
-20. n.t. : 69
-21. n.t. : 1, 16, 18-19, 52, 59, 73/3, 122, 130, 155/2;
-a. : 20, 123
-Création du RSG
-22. n. : 24bis, 27bis-27ter, 124bis; n.t. : 10
-23. n. : 168;
-n.t. : 21/2, 29/2-3, 40, 148/1;
-a. : 42, 148/2, 149
-24. a. : 72, 72quinquies, 72septies
-25. n. : 169; n.t. : 157/a
-26. n.t. : 108
-27. n. : 72, 72quinquies
-28. n. : (d. : 11/3 >> 11/4) 11/3; n.t. : 11/1-2
-29. n. : 88ter; n.t. : 83
-30. n.t. : 91, 125, 146, 148, 150, 152, 156, 157/a-c, 157/e-f, 166/2;
-a. : 91quinquies;
-n. : 170;
-n.t. : 91bis, 145, 151, 157/d, 157/g, 159, 167/2
-31. a. : 24bis, 27bis ( d. : 27ter >> 27bis)
-32. n.t. : 145
-33. n. : 135A; n.t. : 146/1-2, 156-157, 157A
-34. n. : chap. V A du titre III (66A-66B);
-n.t. : 44
-35. n. : 145A; n.t. : 135/2, 146/3-5
-36. n. : (d. : chap. IV du titre V >> titre VI) titre VI, 171;
-n.t. : 81/1e;
-a. : 86
-37. n. : 118A, notes (95, 100-101, 109,
-111-112, 119);
-n.t. : 96-99, 110, 118
-38. n.t. : 91/1, 125, 145, 145A, 146/1-4, 148, 151/1, 157, 165, 166/2
+Entrée en vigueur
 
-02.05.1945 10.06.1945
-06.07.1946 15.08.1946
-09.11.1946 17.12.1946
-18.01.1947 26.02.1947
-25.06.1949 04.08.1949
-25.06.1949 04.08.1949
-16.12.1950 24.01.1951
-04.04.1952 14.05.1952
-08.10.1955 01.01.1956
-25.02.1956 05.04.1956
-12.01.1957 20.02.1957
+17.09.2015
 
-07.06.1957 19.07.1957
-29.06.1957 01.09.1957
-26.10.1957 06.12.1957
-26.10.1957 01.01.1958
-09.12.1957 01.12.1957
-09.12.1957 17.01.1958
-16.05.1958 23.05.1958
-05.07.1958 15.08.1958
-05.07.1958 15.08.1958
-15.11.1958 01.04.1959
+01.01.2016
 
-18.02.1959 01.04.1959
-22.05.1959 03.07.1959
+16.10.2015
 
-04.07.1959 14.08.1959
-13.11.1959 01.01.1960
-01.07.1960 12.08.1960
-15.07.1960 26.08.1960
-14.01.1961 01.07.1961
-27.01.1961 10.03.1961
-20.10.1961 01.05.1961
+19.12.2015
 
-01.09.1961
-20.10.1961 01.12.1961
-08.09.1962 01.01.1963
-22.05.1964 01.01.1964
-19.06.1964 31.07.1964
-20.11.1964 01.01.1964
-12.12.1964 22.01.1965
-
-26.06.1965 15.10.1964
-
-25.02.1966 01.01.1966
-
-39. n. : titre IV A (119A-119S);
-13.09.1966 01.09.1967
-a. : 50, 52-56, 107-108, 117 phr. 3
-40. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175;
-28.06.1968 01.09.1968
-n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d;
-a. : 95/2 (d. : 95/3 >> 95/2), 112
-41. n. : chap. II A du titre I, 8A; a. : 51
-20.12.1968 01.09.1968
-42. n. : 63/2b-d;
-15.03.1969 20.05.1969
-n.t. : 11/3-4, 13/2, 44/g, 44/i-k, 48/d-e, 49, 58/1, 60/2, 62/1, 64, 67, chap. VII du
-titre III, 69, 70/1, 72/1-2, 72A,
-chap. VIIB du titre III, 72E, 73/1, 73/3, 74,
-119C/1a 4°-5°, 119K/1a 3°, 119K/1b 2°;
-a. : 66 (d. : 66A-66B >> 66-66A)
-43. n.t. : notes (9-10, 12, 45-47, 57-62, 64-65, 66A, 68, 71, 72B-72D, 73/1-3, 74, 75-79)
-18.04.1969 21.05.1969
-44. n. : 98A; n.t. : 96/1-3, 98
-27.09.1969 04.10.1969
-45. n.t. : 94/1, 94A, 94B/1, 94C/1-2, 125, 145, 146/1-4, 148, 151/1, 157, 165
-30.01.1970 01.01.1970
-46. n.t. : 119R (note), 119R/1-2;
-29.05.1970 21.06.1971
-a. : 119Q, 119R/3, 119S
-47. n. : notes (16-19), 20, 20A
-12.03.1971 24.04.1971
-48. n.t. : 145, 145A, 146, 148, 151/1, 157
-04.06.1971 01.01.1971
-49. n. : 14A, 15A; n.t. : 14, 15
-18.06.1971 31.07.1971
-50. n. : 119C/6;
-08.09.1972 01.09.1972
-n.t. : 119C/2e, 119F/1;
-a. : 119G/2-3
-51. a. : titre IV A (119A-119P, 119R/1-2)
-25.05.1973 01.09.1973
-52. a. : titre IV (80-119), 125 in fine, 127/1d, 166-167, 169, 171-175
-26.05.1973 01.10.1973
-53. n. : 69A, 71A, 73A-73C, 74A-74B, 79A;
-05.10.1973 01.11.1973
-n.t. : 21-23, 27, titre III, chap. 1 du titre III (44-51), chap. II du titre III (52-55), chap. III du titre III (56-59), chap. IV du titre III (60-62), chap. V du titre III (63-66), chap. VI du titre
-III (67-68), chap. VII du titre III (69, 70-71, 72), chap. VIII du titre III, 73, chap. IX du titre III, 74, chap. X du titre III (75-79), 127/1a, 135/1b, 143/1;
-a. : chap. IV du titre II (28-29), 160, 168;
-d.t. : 176
-54. n.t. : 152/d, 161/1; a. : 125
-21.12.1973 01.01.1974
-55. n. : 160;
-25.10.1974 01.01.1974
-n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1
-56. a. : section 4 du chap. II du titre V (145-152), 157, 157A, 158-160, 165, 170
-27.06.1975 01.07.1975
-
-57. n. : 156/h; n.t. : 156/g
-19.03.1976 01.05.1976
-58. n.t. : 161/1
-23.06.1977 01.01.1977
-59. n.t. : notes (1-3, 3bis, 3ter, 3quater, 7-8), 4, 5-6
-23.06.1977 06.08.1977
-60. n.t. : 49/e, 69/2, 69A/a-b, 72/1-3, 156/b
-19.01.1978 01.09.1977
-61. n. : 61/f
-09.03.1979 21.04.1979
-62. n.t. : 27A
-26.04.1979 03.07.1979
-63. a. : 176
-14.09.1979 27.10.1979
-64. n.t. : 135A
-07.05.1981 20.06.1981
-65. n.t. : 27A
-10.05.1981 30.05.1981
-66. n. : (d. : 44/b 6°-8° >> 44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G),
-14.05.1982 31.03.1982
-(d. : 76/2 >> 76/3) 76/2;
-n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1
-67. n. : 71B; n.t. : 66, 74B
-21.06.1985 01.09.1985
-68. n.t. : 131/4
-12.09.1985 01.01.1986
-69. n.t. : 51
-19.09.1986 15.11.1986
-70. n. : 4A-4C
-16.10.1986 13.12.1986
-71. n. : 6A; a. : 45/1d, 136
-18.06.1987 15.08.1987
-72. n.t. : 3A/1, 3B, 3C/3
-18.06.1987 15.08.1987
-73. n.t. : 20A/2h
-18.06.1987 15.08.1987
-74. n. : 44/b 10°, 49/1j, chap. XI du titre III (80-87), 156/i-j;
-15.10.1987 12.12.1987
-n.t. : 45/1 phr. 1
-75. n. : 2A; n.t. : 3B/2
-12.11.1987 09.01.1988
-76. n. : titre IV, chap. I du titre IV (88-91);
-22.01.1988 19.03.1988
-a. : 16
-77. n.t. : chap. IV du titre III, 60-62
-18.02.1988 16.04.1988
-78. n. : 16
-05.10.1989 02.12.1989
-79. n.t. : dénomination du département (19, 76/1 phr. 1, 76/2)
-25.01.1990 24.03.1990
-80. n.t. : 51/3
-18.12.1992 01.09.1992
-81. n.t. : 131
-25.03.1994 02.06.1994
-82. n. : chap. IV du titre II, 28-29;
-25.03.1994 01.09.1994
-n.t. : 30-33;
-a. : chap. V du titre II
-83. n.t. : dénomination du département (20A/2e, 19, 76/1-2)
-28.04.1994 25.06.1994
-84. n. : 165; n.t. : 134
-16.06.1994 06.08.1994
-85. n. : 134A;
-14.12.1995 10.02.1996
-n.t. : section 1 du chap. II du titre V,
-134, 135, 135A;
-a. : 133
-86. n. : 74C;
-01.03.1996 26.08.1996
-n.t. : 44/b 6°, 49, chap. IX du titre III, 74, 74A-74B;
-a. : 44/b 7°, chap. VIIA du titre III (72A-72G)
-87. n. : 73D, 78A;
-19.03.1998 16.05.1998
-n.t. : 44/b 9°, 69, 69A, 70-71, 72, 73,
-73A-73C, chap. X du titre III, 75-78,
-155/2 phr.3;
-a. : 71A/2, 71B
-88. n.t. : 54
-26.06.1998 22.08.1998
-89. n. : chap. VI du titre I, 20B-20E, 32/4;
-11.06.1999 01.01.2000
-n.t. : 30/1, 30/3, 131/1
-90. n.t. : 11/3
-13.04.2000 10.06.2000
-91. n.t. : section 1 du chap. III du titre V,
-13.04.2000 10.06.2000
-153-154
-92. n. : 129A, 130A, 131/5;
-27.10.2000 21.12.2000
-n.t. : 130, 131/1 phr. 1;
-a. : 120/3-5
-93. n. : (d. : 4/c-e >> 4/d-f) 4/c, 7A, 7B, 44A-44B, 49A;
-23.03.2001 19.05.2001
-n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a;
-a. : 58-59, 61
-94. n. : chap. VIA, 20F
-05.04.2001 02.06.2001
-95. n. : chap. IXA du titre III, 74D-74H
-16.02.2001 27.08.2001
-96. n.t. : 80/1-2, 81
-11.05.2001 01.09.2001
-97. n. : 120A
-05.10.2001 01.03.2002
-98. n. : (d. : 122/3 >> 122/4) 122/3, 123, 126A, 131/6-7;
-13.12.2002 01.01.2003
-n.t. : 122/1-2;
-a. : 126
-99. n. : (d. : 127/3-4 >> 127/4-5) 127/3
-13.12.2002 01.01.2003
-100. n. : (d. : 16/6-10 >> 16/7-11) 16/6;
-26.06.2003 01.08.2004
-n.t. : 16/4-5, 16/7, 16/9
-101. n. : 16A
-12.03.2004 15.05.2004
-102. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5;
-11.06.2004 24.08.2004
-a. : 44A/b 10°, 49/1b 9°
-103. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H
-19.11.2004 20.05.2005
-104. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90)
-28.02.2006 28.02.2006
-105. n.t. : 81
-07.04.2006 01.09.2006
-106. n.t. : 27
-24.09.2006 27.08.2007
-107. n. : 13/3-4; n.t. : 13/1-2, 15A
-17.11.2006 27.01.2007
-108. a. : 121, 141
-01.12.2006 30.01.2007
-109. n. : 2/2, 120B, 121,
-23.03.2007 31.05.2007
-(d. : 126A/2 >> 126A/3) 126A/2,
-(d. : 130A >> 130B) 130A, 131A;
-n.t. : 122/2, 122/3, 123 (note), 123/1, 124, 126A (note), 126A/1, 128, 129, 129A, 130, 130B/4, 131/1 phr. 1, 131/5
-110. n.t. : 66, 90/2; a. : 72/3, 73D/c, 74C
-15.06.2007 01.01.2008
-111. n.t. : 33/4
-13.12.2007 12.02.2008
-112. n. : (d. : 7A-7B >> 7B-7C) 7A, 50/3, section 1 du chap. III du titre III, sous-section 1 de la section 1 du chap. III du titre III (56-57), sous-section 2 de la section 1 du chap. 25.01.2008 08.04.2008
-III du titre III (60-62), sous-section 3 de la section 1 du chap. III du titre III (63-66), section 2 du chap. III du titre III, sous-section 1 de la section 2 du chap. III du titre III (67-72),
-chap. IV du titre III (74D-74H), 166;
-n.t. : 11/2, 12, titre III, 44/2, 44/3, 44A, 44B, 45, 46/1, 47, 49, chap. II du titre III, chap. III du titre III, 56/1, 60/2, 63, 66, 67, 68, 69, 70, 71, 72;
-a. : 11/4, 49A, 56/3 ( d. : 56/4 >> 56/3), chap. IV du titre III, chap. V du titre III, 64, 65, chap. VI du titre III, chap. VII du titre III, 69A, 71A, chap. VIII du titre III, 73, 73A, 73B, 73C,
-73D, chap. IX du titre III, 74, 74A, 74B, chap. IXA du titre III, chap. X du titre III, 75, 76, 77, 78, 78A, 79, 79A, chap. XI du titre III, 80, 81, 82, 83, 84, 85, 86, 87
-113. n.t. : 16/5; a. : 16/4
-22.05.2008 01.01.2009
-114. n.t. : 7/c
-13.06.2008 17.03.2009
-115. n.t. : 20B/1, 131, 131A; a. : 20C, 20D
-18.09.2008 01.01.2009
-116. n.t. : 4A (note), 4A/1, 4A/2
-14.11.2008 01.01.2010
-117. n. : (d. : chap. VI-VIA du titre I >> chap. VII-VIII du titre I) chap. VI du titre I, ( d. : 20B-20F >> 20F-20J) 20B, 20C, 20D, 20E
-05.12.2008 30.08.2010
-118. n.t. : 16
-13.03.2009 09.06.2010
-119. n. : (d. : 7B-7C >> 7C-7D) 7B, section 1 du chap. II du titre III, 52A, 53A, 53B, 53C, 53D, section 2 du chap. II du titre III, 53E, 53F, 53G, section 3 du chap. II du titre III, 17.05.2009 01.09.2010
-54A, 54B, 54C, section 4 du chap. II du titre III, 54D, section 5 du chap. II du titre III, 55A, 165/2;
-n.t. : 52, 53, 54, 55
-
-120. n.t. : 13/4, 15A/3
-121. a. : rectification selon 216A/3a, B 1 01 (4B, 4C)
-122. n. : 122/5, 122/6, 134B, 154A;
-n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
-123. n.t. : 50/2b
-124. n. : 127A
-
-27.08.2009 01.01.2011
-04.12.2009 01.01.2010
-17.12.2009 16.02.2010
-
-125. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2)
-126. n.t. : 14/2
-127. n. : 20A/4;
-n.t. : 3B/2b, 3C (note);
-a. : 3C/1 (d. : 3C/2-5 >> 3C/1-4), 139
-128. n.t. : rectification selon 7C/1, B 2 05 (120A/1, 129/6, 161/1)
-129. n.t. : rectification selon 7C/1, B 2 05 (131A (note), 131A/1, 131A/2, 131A/3)
-130. n. : 7E; n.t. : 3B/2b, 143, 144; a. : 46
-131. n. : 8/4; n.t. : 8/2, 8/3
-132. n.t. : 120A/4
-133. n. : 11A, 11B, 36 (note), 37 (note), 38 (note), 39 (note), 167;
-n.t. : 3A/1, 3B, 4/f, 7, 7B, 7D/2, 7D/3a, 8A/1, 9, 11, 20/1, 20A/2, 20B/2 phr. 2, 20C/1, titre II, 21, 22, 23, 26, 27, 29, 34, 35, titre III, 44, 44A (note), 44A/1 phr. 1, 44A/1a,
-44A/1b phr. 1, 45, 47, 49 (note), 49/1 phr. 1, 50/2a, 51, chap. II du titre III, 52, 53D, section 5 du chap. II du titre III, 55, 55A, chap. III du titre III, 56/2, 63/2, 74D, 74E/1, 74F/1,
-143, 144;
-a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du titre II >> chap. II et III du titre II), 25
-134. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e)
-135. n.t. : 127; a. : 132
-136. n. : 7/3; n.t. : 7/1
-137. n.t. : rectification selon 7C/1, B 2 05 (20E, 54B/1)
-138. n. : 122/7; n.t. : 20I
-139. n.t. : 6A/6, 33/1
-140. n. : 168; n.t. : 127
-141. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 90/2)
-142. n.t. : rectification selon 7C/1, B 2 05 (7/3, 16/6a)
-143. n.t. : rectification selon 7C/1, B 2 05 (90/2)
-144. n.t. : rectification selon 7C/1, B 2 05 (53B/2)
-145. n.t. : chap. IIA du titre I, 8A/1, 8A/4
-146. n.t. : 32/4
-147. a. : chap. IA du titre I, 3A, 3B, 3C, 16/5 ( d. : 16/6 >> 16/5), 20A, 74G
-148. n.t. : 131A
-
-18.05.2010 18.05.2010
-02.07.2010 31.08.2010
-02.07.2010 31.08.2010
-
-17.12.2009 01.06.2012
-07.05.2010 06.07.2010
-
-31.08.2010 31.08.2010
-01.01.2011 01.01.2011
-15.04.2011 01.07.2011
-26.05.2011 25.08.2014
-27.05.2011 27.09.2011
-10.06.2011 29.08.2011
-
-03.09.2012 03.09.2012
-14.09.2012 23.03.2013
-26.04.2013 22.06.2013
-03.06.2013 03.06.2013
-29.08.2013 01.04.2014
-04.10.2013 01.01.2014
-20.12.2013 01.01.2014
-15.02.2014 15.02.2014
-01.04.2014 01.04.2014
-01.09.2014 01.09.2014
-15.02.2015 15.02.2015
-19.02.2015 18.04.2015
-24.09.2015 21.11.2015
-15.10.2015 19.12.2015
-16.10.2015 19.12.2015
+Modification :
+1. n.t. : 147
