@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/875/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PG)
 
-vom 24.10.2005 (Stand 01.01.2015)
+vom 24.10.2005 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -104,9 +104,10 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat ist zuständig für Anstellung und Kündigung:
 
 - a) der Leitung der Departementssekretariate;
-- b) der Leitung der Organisationseinheiten;[^4]
+- b) \* der Leitung der den Departementsvorsteherinnen oder Departementsvorstehern unmittelbar unterstellten Organisationseinheiten;[^4]
+- b<sup>bis</sup>) \* der Leitung der der Ratschreiberin oder dem Ratschreiber unmittelbar unterstellten Organisationseinheiten;
 - c) der Leitung der Betriebe und Anstalten;
-- d) der Leitung und der Angestellten der Stabsstelle Controlling.
+- d) \* …
 
 <sup>2</sup> Die Gerichtspräsidentinnen und Gerichtspräsidenten sind zuständig für Anstellung und Kündigung des gesamten Gerichtspersonals.
 
@@ -582,7 +583,7 @@ beschliesst:
 
 ###### Art. 61 Pikettdienst und ausserordentliche Arbeitszeit
 
-<sup>1</sup> Sofern es die Verhältnisse erfordern, kann die vorgesetze Stelle Angestellte:
+<sup>1</sup> Sofern es die Verhältnisse erfordern, kann die vorgesetzte Stelle Angestellte:
 
 - a) zur Leistung von Pikettdienst verpflichten. Pikettdienst wird als Präsenz- oder Bereitschaftsdienst geleistet;
 - b) auch ausserhalb der ordentlichen Arbeitszeit, namentlich während der Nacht oder an Sonn- und Feiertagen, zur Arbeit verpflichten.
@@ -595,7 +596,7 @@ beschliesst:
 
 <sup>1</sup> Angestellte sind zur Leistung von Überstunden verpflichtet, sofern diese notwendig und zumutbar sind.
 
-<sup>2</sup> Überstunden sind nur auf Anweisung der vorgesetzen Stelle zu leisten. Überstunden, die ausnahmsweise ohne ausdrückliche Anweisung geleistet wurden, sind der vorgesetzten Stelle umgehend zu melden, welche über die Anrechnung entscheidet.
+<sup>2</sup> Überstunden sind nur auf Anweisung der vorgesetzten Stelle zu leisten. Überstunden, die ausnahmsweise ohne ausdrückliche Anweisung geleistet wurden, sind der vorgesetzten Stelle umgehend zu melden, welche über die Anrechnung entscheidet.
 
 <sup>3</sup> Anrechenbare Überstunden sind mit Freizeit von gleicher Dauer zu kompensieren. In Ausnahmefällen kann der Arbeitgeber eine Auszahlung zum ordentlichen Stundenlohn anordnen.
 
@@ -673,7 +674,7 @@ beschliesst:
 
 <sup>1</sup> Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, erlässt der Arbeitgeber eine Verfügung.
 
-<sup>2</sup> Beim Verwaltungsgericht können mit Beschwerde angefochten werden:
+<sup>2</sup> Beim Obergericht können mit Beschwerde angefochten werden:
 
 - a) Verfügungen des Kantonsrates nach Art. 10;
 - b) Verfügungen der Gerichtspräsidentinnen und Gerichtspräsidenten;
@@ -772,6 +773,9 @@ Lf. Nr. / Abl. 936
 | 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2 | geändert | 1271 / 2014, S. 351 |
 | 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2, a) | eingefügt | 1271 / 2014, S. 351 |
 | 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2, b) | eingefügt | 1271 / 2014, S. 351 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1, b<sup>bis</sup>) | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1, d) | aufgehoben | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -779,6 +783,9 @@ Lf. Nr. / Abl. 936
 |---|---|---|---|---|
 | Erlass | 24.10.2005 | 01.01.2008 | Erstfassung | 936 |
 | Art. 2 Abs. 1 | 04.06.2012 | 01.01.2013 | geändert | 1223 / 2012, S. 724 |
+| Art. 9 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1, b<sup>bis</sup>) | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1, d) | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
 | Art. 38 Abs. 1 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
 | Art. 38 Abs. 2 | 10.06.2013 | 01.01.2014 | geändert | 1246 / 2013, S. 697 |
 | Art. 38 Abs. 3 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
@@ -812,7 +819,7 @@ Lf. Nr. / Abl. 936
 [^20]: bGS 146.1
 [^21]: VRPG (bGS 143.1)
 [^22]: SR 220
-[^23]: GestG (SR 272)
+[^23]: Heute: Schweizerische Zivilprozessverordnung (ZPO; SR 272)
 [^24]: GlG (SR 151.1)
 [^25]: BVO (bGS 142.211)
 [^26]: bGS 142.213
