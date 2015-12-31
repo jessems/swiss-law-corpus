@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40284/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.100
 
 Meliorationsgesetz des Kantons Graubünden
-Vom 5. April 1981 (Stand 1. Januar 2008)
+Vom 5. April 1981 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 5. April 19811)
 
@@ -45,7 +45,7 @@ Bei der Durchführung von Meliorationen ist den allgemeinen Interessen der Umwel
 
 1)
 
-B vom 30. Juni 1980, 169; GRP 1980/81; 205 (1. Lesung); GRP 1980/81, 449, 456 (2. Lesung)
+B vom 30. Juni 1980, 169; GRP 1980/81; 205 (1. Lesung); GRP 1980/81, 449, 456 (2. Le sung)
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,7 +64,7 @@ Beizugsgebiet
 Das Beizugsgebiet umfasst die Gesamtheit der in ein Meliorationsunternehmen
 einbezogenen Grundstücke.
 2
-Dieses hat sich in der Regel über ein natürlich oder wirtschaftlich abgegrenztes Ge biet zu erstrecken, das sich für die landwirtschaftliche Nutzung eignet oder dieser
+Dieses hat sich in der Regel über ein natürlich oder wirtschaftlich abgegrenztes Gebiet zu erstrecken, das sich für die landwirtschaftliche Nutzung eignet oder dieser
 dient.
 Art. 6 *
 Zuständigkeit zur Festlegung des Beizugsgebietes
@@ -121,8 +121,10 @@ Landwirtschaftsgesetzes ist die Regierung, soweit dieses Gesetz nichts anderes b
 Meliorationswesen oder das übergeordnete Recht keine anderen Rechtsmittel vorsehen.
 2
 Die vom Bund und Kanton unterstützten Meliorationen unterstehen während der
-Ausführung und nach der Vollendung der Aufsicht des zuständigen kantonalen Amtes. Entscheide des Amtes können an das Departement und an die Regierung weitergezogen werden. Der Entscheid der Regierung ist endgültig. Vorbehalten bleiben andere Rechtsmittel nach dem übergeordneten Recht und den Bestimmungen über das
-Meliorationswesen.
+Ausführung und nach der Vollendung der Aufsicht des zuständigen kantonalen
+Amtes. Entscheide des Amtes können an das Departement und an die Regierung
+weitergezogen werden. Der Entscheid der Regierung ist endgültig. Vorbehalten bleiben andere Rechtsmittel nach dem übergeordneten Recht und den Bestimmungen
+über das Meliorationswesen.
 
 2. Güterzusammenlegung
 2.1. ALLGEMEINES
@@ -134,14 +136,14 @@ a)
 der rationellen Verwendung des Bodens in der Land- und Forstwirtschaft;
 b)
 der Entflechtung von Nutzungen im Rahmen der Gesamtumlegung gemäss
-kantonalem Raumplanungsgesetz;1)
+kantonalem Raumplanungsgesetz;2)
 c)
 den Massnahmen der Orts-, Regional- und Landesplanung, wenn Strassen,
 Kanal- und Bahnbauten sowie andere Werke die landwirtschaftliche Bodennutzung beeinträchtigen;
 d)
 der Vorbereitung für die Einführung des Eidgenössischen Grundbuches.
 
-1)
+2)
 
 BR 801.100
 
@@ -151,7 +153,7 @@ BR 801.100
 2
 
 Güterzusammenlegungen sollen ausser der Arrondierung der Grundstücke und den
-Weganlagen auch weitere Verbesserungen von gemeinschaftlichem Interesse umfassen, die notwendig sind, um die Ertragsfähigkeit des Bodens zu erhalten oder zu er höhen oder seine Bewirtschaftung zu erleichtern, oder die zur rationellen Einteilung
+Weganlagen auch weitere Verbesserungen von gemeinschaftlichem Interesse umfassen, die notwendig sind, um die Ertragsfähigkeit des Bodens zu erhalten oder zu erhöhen oder seine Bewirtschaftung zu erleichtern, oder die zur rationellen Einteilung
 des neuen Bestandes beitragen (Gesamtmelioration).
 Art. 13
 Verhältnis zur Raumplanung
@@ -221,12 +223,10 @@ Art. 20
 Umlegungsbann
 1
 Nach der Einleitung einer Güterzusammenlegung kann die mit der Durchführung
-betraute Instanz für das ganze Beizugsgebiet oder Teile davon einen Umlegungsbann
-beschliessen. Dieser ist im Kantonsamtsblatt und auf ortsübliche Weise bekanntzugeben.
+betraute Instanz für das ganze Beizugsgebiet oder Teile davon einen Umlegungsbann beschliessen. Dieser ist im Kantonsamtsblatt und auf ortsübliche Weise bekanntzugeben.
 2
-Während des Umlegungsbannes dürfen ohne Zustimmung der mit der Durchführung betrauten Instanz keine rechtlichen oder tatsächlichen Veränderungen über
-die Grundstücke getroffen werden, welche die Zusammenlegung beeinträchtigen
-können.
+Während des Umlegungsbannes dürfen ohne Zustimmung der mit der Durchführung betrauten Instanz keine rechtlichen oder tatsächlichen Veränderungen über die
+Grundstücke getroffen werden, welche die Zusammenlegung beeinträchtigen können.
 3
 Verfügungsbeschränkungen sind im Grundbuch anzumerken.
 Art. 21
@@ -244,9 +244,7 @@ Eigentumsnachweis
 Eigentümer von nicht im Grundbuch aufgenommenen Grundstücken haben den
 Eigentumsnachweis auf eigene Kosten zu erbringen.
 2
-Das Ersitzungsverfahren kann, sofern geeignete Unterlagen vorhanden sind, für
-alle nicht im Grundbuch aufgenommenen Grundstücke gemeinsam durchgeführt
-werden.
+Das Ersitzungsverfahren kann, sofern geeignete Unterlagen vorhanden sind, für alle nicht im Grundbuch aufgenommenen Grundstücke gemeinsam durchgeführt werden.
 3
 Streitigkeiten, welche den Bestand und Umfang des Eigentums an den einbezogenen Grundstücken betreffen, sind auf den Zivilweg zu verweisen.
 Art. 23
@@ -254,7 +252,7 @@ Bewertung
 1
 Die Bewertung der Grundstücke erfolgt nach Massgabe der im alten Bestand gegebenen Nutzungsmöglichkeiten. Zu berücksichtigen sind insbesondere die Ertragsfähigkeit, die Lage und die Beschaffenheit der Grundstücke.
 2
-In der Bauzone ist auf den Verkehrswert abzustellen, der nach Enteignungs grundsätzen zu ermitteln ist.
+In der Bauzone ist auf den Verkehrswert abzustellen, der nach Enteignungsgrundsätzen zu ermitteln ist.
 3
 Gebäude, Bäume, Quellen, Rebkulturen und dergleichen sind separat zu bewerten.
 4
@@ -262,7 +260,7 @@ Die Bewertung wird durch die Schätzungskommission vorgenommen.
 Art. 24
 Verbindlichkeit der Bewertung
 1
-Nach Ablauf der Einsprachefrist wird die Bewertung für die Beteiligten grundsätz lich verbindlich und kann bei der Neuzuteilung nicht mehr angefochten werden.
+Nach Ablauf der Einsprachefrist wird die Bewertung für die Beteiligten grundsätzlich verbindlich und kann bei der Neuzuteilung nicht mehr angefochten werden.
 Art. 25
 Abzug für gemeinschaftliche Anlagen
 1
@@ -309,17 +307,17 @@ Art. 29
 Ausnahmen vom Realersatzprinzip
 1
 Lässt sich ein voller Realersatz nicht bewerkstelligen und muss der betroffene
-Eigentümer eine Minderzuteilung in Kauf nehmen, so ist diese nach dem Verkehrs wert zu bemessen.
+Eigentümer eine Minderzuteilung in Kauf nehmen, so ist diese nach dem Verkehrswert zu bemessen.
 2
 Analog ist bei Mehrzuteilungen zu verfahren.
 Art. 30
 Behandlung von Bauland
 1
 Wird von einer Güterzusammenlegung auch Bauland erfasst, muss dieses nach den
-Grundsätzen einer Baulandumlegung im Sinne des kantonalen Raumplanungsgesetzes1) umgelegt werden. Landwirtschaftliche Interessen sind dabei nach Möglichkeit
+Grundsätzen einer Baulandumlegung im Sinne des kantonalen Raumplanungsgesetzes3) umgelegt werden. Landwirtschaftliche Interessen sind dabei nach Möglichkeit
 zu berücksichtigen.
 
-1)
+3)
 
 BR 801.100
 
@@ -343,7 +341,7 @@ sämtliche beschränkten dinglichen Rechte des alten Bestandes unter.
 Art. 33
 Kostenverteilung
 1
-Die nicht durch Beiträge gedeckten Kosten sind auf die beteiligten Grundeigentümer im Verhältnis des ihnen aus dem Unternehmen erwachsenen Nutzens zu vertei len.
+Die nicht durch Beiträge gedeckten Kosten sind auf die beteiligten Grundeigentümer im Verhältnis des ihnen aus dem Unternehmen erwachsenen Nutzens zu verteilen.
 2
 Dritte können ebenfalls zu Beitragsleistungen herangezogen werden, sofern und
 soweit ihnen aus dem Unternehmen ein besonderer Vorteil erwächst.
@@ -399,8 +397,8 @@ die Neuzuteilung;
 e)
 der Kostenverteiler.
 2
-Die Auflagen gemäss Litera a–e sind im Kantonsamtsblatt und auf ortsübliche Weise, versehen mit einer Rechtsmittelbelehrung, den betroffenen Grundeigentümern
-bekanntzugeben.
+Die Auflagen gemäss Litera a–e sind im Kantonsamtsblatt und auf ortsübliche
+Weise, versehen mit einer Rechtsmittelbelehrung, den betroffenen Grundeigentümern bekanntzugeben.
 Art. 39
 Einspracheverfahren
 1
@@ -411,8 +409,8 @@ zuzustellen. Daraufhin führt die Schätzungskommission, allenfalls in Verbindun
 mit einem Augenschein, eine mündliche Verhandlung durch, an welcher die Parteien
 ihre Standpunkte nochmals darlegen können. *
 2
-Die Schätzungskommission sucht die Parteien gütlich zu einigen und macht entsprechende Vergleichsvorschläge. Die Ergebnisse dieser Vergleichsbemühungen sind
-schriftlich festzuhalten und von den Parteien unterschriftlich anzuerkennen.
+Die Schätzungskommission sucht die Parteien gütlich zu einigen und macht entsprechende Vergleichsvorschläge. Die Ergebnisse dieser Vergleichsbemühungen
+sind schriftlich festzuhalten und von den Parteien unterschriftlich anzuerkennen.
 3
 Die verfügende Behörde kann im Rahmen des Einspracheverfahrens ohne weitere
 Begründung ihre Verfügung entweder bestätigen oder diese aufheben bzw. ändern.
@@ -425,7 +423,8 @@ anzuhören; nötigenfalls ist ein neues Auflageverfahren durchzuführen.
 915.100
 5
 
-Soweit keine Einsprache erfolgt, werden die Verfügungen bzw. die aufgelegten Akten für die Einzelnen verbindlich.
+Soweit keine Einsprache erfolgt, werden die Verfügungen bzw. die aufgelegten
+Akten für die Einzelnen verbindlich.
 Art. 40
 Einspracheentscheid
 1
@@ -563,15 +562,14 @@ Höhe der Kantonsbeiträge
 1
 Der Kanton richtet Beiträge bis zu höchstens 40 Prozent, an Güterzusammenlegungen bis zu höchstens 50 Prozent der subventionsberechtigten Kosten aus. *
 2
-Die Regierung entscheidet über die Beitragshöhe endgültig. An die Beitragszusicherungen kann sie Bedingungen und Auflagen knüpfen. Bei gemeinschaftlichen
-Unternehmen macht sie der betreffenden Gemeinde die Auflage, dass sie einen ihrer
-Finanzkraft entsprechenden Teil an den Beitrag des Kantons leistet.
+Die Regierung entscheidet über die Beitragshöhe endgültig. An die Beitragszusicherungen kann sie Bedingungen und Auflagen knüpfen. *
 Art. 50
 Meliorationsfonds
 1
 Zur Durchführung schwer finanzierbarer Meliorationen wird ein Meliorationsfonds
 errichtet. Beiträge aus dem Meliorationsfonds können zudem für einfache Werke mit
 geringerem Kostenaufwand ausgerichtet werden, auch wenn keine ordentlichen Beiträge geleistet werden.
+
 12
 
 915.100
@@ -610,22 +608,22 @@ Art. 53
 Inkraftsetzung
 1
 Dieses Gesetz wird nach seiner Annahme durch das Volk und der Genehmigung
-durch den Bundesrat1) von der Regierung in Kraft gesetzt.2)
+durch den Bundesrat4) von der Regierung in Kraft gesetzt.5)
 Art. 54
 Grossrätliche Verordnung
 1
-Der Grosse Rat erlässt eine Vollziehungsverordnung. 3) Er kann die Regierung zum
-Erlass der notwendigen Ausführungsbestimmungen ermächtigen. 4)
+Der Grosse Rat erlässt eine Vollziehungsverordnung. 6) Er kann die Regierung zum
+Erlass der notwendigen Ausführungsbestimmungen ermächtigen.7)
 Art. 55
 Aufhebung des bisherigen Rechts
 1
-Das Meliorationsgesetz vom 7. April 19575) wird aufgehoben.
+Das Meliorationsgesetz vom 7. April 19578) wird aufgehoben.
 
-1)
-2)
-3)
 4)
 5)
+6)
+7)
+8)
 
 Vom Bundesrat genehmigt am 3. Juni 1981
 mit RB vom 15. Juni 1981 auf den 1. Juli 1981 in Kraft gesetzt
@@ -647,7 +645,7 @@ a)
 bestimmte Vorschriften der Abschnitte 1. bis 3. dieses Gesetzes anwendbar erklären;
 b)
 für Meliorationen, die von den Grundeigentümern nach dem 31. Dezember
-1976 beschlossen worden sind, die Abschnitte 1. bis 3. dieses Gesetzes in vol lem Umfange anwendbar erklären.
+1976 beschlossen worden sind, die Abschnitte 1. bis 3. dieses Gesetzes in vollem Umfange anwendbar erklären.
 3
 Die Statuten bestehender Unternehmen sind innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes dem Departement des Innern und der Volkswirtschaft zur Prüfung einzureichen.
 
@@ -682,6 +680,7 @@ Beschluss
 31.08.2006
 18.04.2007
 18.04.2007
+18.11.2014
 
 Inkrafttreten
 01.07.1981
@@ -709,6 +708,7 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.01.2008
+01.01.2016
 
 Element
 Erlass
@@ -736,6 +736,7 @@ Art. 44 Abs. 3
 Art. 44quater Abs. 3
 Art. 49 Abs. 1
 Art. 50bis
+Art. 49 Abs. 2
 
 Änderung
 Erstfassung
@@ -763,6 +764,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 
 AGS Fundstelle
 1995, 3412
@@ -779,7 +781,7 @@ AGS Fundstelle
 2006, 3330
 2006, 3330
 2006, 3330
--
+2014-031
 
 15
 
@@ -810,6 +812,7 @@ Art. 44quater
 Art. 44quater Abs. 3
 Art. 44quinquies
 Art. 49 Abs. 1
+Art. 49 Abs. 2
 Art. 50 Abs. 3
 Art. 50bis
 
@@ -839,6 +842,7 @@ Beschluss
 31.08.2006
 06.06.1993
 18.04.2007
+18.11.2014
 20.10.1998
 18.04.2007
 
@@ -866,6 +870,7 @@ Inkrafttreten
 01.01.2007
 01.07.1993
 01.01.2008
+01.01.2016
 01.11.1998
 01.01.2008
 
@@ -893,6 +898,7 @@ eingefügt
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
 
@@ -911,4 +917,5 @@ AGS Fundstelle
 2006, 3330
 2006, 3330
 2006, 3330
+2014-031
 -
