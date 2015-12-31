@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/78571/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/78573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "pdf"
 ---
 
 131.1
 Gemeindegesetz (GG)
-Vom 16. Februar 1992 (Stand 1. Januar 2015)
+Vom 16. Februar 1992 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 24, 25, 27 Ziffer 4, 45-57 und 145 der Verfassung
@@ -156,10 +156,9 @@ II. Einberufung der Organe
 A. Einberufungsgründe
 1
 Die Gemeindeversammlung ist einzuberufen, so oft es die Geschäfte erfordern, mindestens jedoch zweimal im Jahr:
-a)
-um den Voranschlag für das folgende Jahr zu beschliessen;
-b)
-um die Rechnung des vergangenen Jahres zu beschliessen.
+a)*
+um das Budget für das folgende Jahr zu beschliessen;
+b)* um die Jahresrechnung des vergangenen Jahres zu beschliessen.
 § 20
 B. Anordnung der Einberufung
 1
@@ -539,10 +538,10 @@ a)
 Sie erlässt und ändert die Gemeindeordnung und die übrigen rechtsetzenden Gemeindereglemente einschliesslich der Dienst- und Gehaltsordnung für das Gemeindepersonal;
 b)
 Sie beschliesst:
-1.
-den Voranschlag und den Steuerfuss;
-2.
-die Rechnung;
+1.*
+das Budget und den Steuerfuss;
+2.*
+die Jahresrechnung;
 3.
 Geschäfte, deren Auswirkungen einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen (insbesondere
 Ausgaben, Nachtragskredite, Eigentumsübertragungen, Einräumung beschränkter dinglicher Rechte, Verpflichtungen
@@ -604,7 +603,8 @@ Vorbehalten bleibt die Behandlung dringlich erklärter Motionen und Postulate.*
 IV. Versammlungsleitung
 1
 Der Gemeindepräsident oder die Gemeindepräsidentin sorgt für Ruhe
-und Ordnung und ist berechtigt, Personen, welche die Verhandlungen stören, wegzuweisen.
+und Ordnung und ist berechtigt, Personen, welche die Verhandlungen
+stören, wegzuweisen.
 2
 Wer mit einer verhandlungsleitenden Verfügung nicht einverstanden ist,
 hat sich sogleich bei der Gemeindeversammlung zu beschweren, die unverzüglich entscheidet.
@@ -693,7 +693,8 @@ frei wird.
 § 69
 3. Mitgliedschaft im Kirchgemeinderat
 1
-Umfasst eine Kirchgemeinde die Konfessionsangehörigen mehrerer Einwohnergemeinden, so kann in der Gemeindeordnung das Kirchgemeindegebiet in mehrere Wahlkreise aufgeteilt werden.
+Umfasst eine Kirchgemeinde die Konfessionsangehörigen mehrerer
+Einwohnergemeinden, so kann in der Gemeindeordnung das Kirchgemeindegebiet in mehrere Wahlkreise aufgeteilt werden.
 2
 In jedem Wahlkreis sind mindestens 1 Mitglied und 1 Ersatzmitglied zu
 wählen.
@@ -924,8 +925,8 @@ Wahlen;
 h)
 Entscheide in Beschwerdenangelegenheiten.
 2
-In der Gemeindeordnung kann der jährliche Voranschlag, mit Ausnahme
-des Teilbeschlusses über den Steuerfuss, dem fakultativen Referendum entzogen werden.
+In der Gemeindeordnung kann das jährliche Budget, mit Ausnahme des
+Teilbeschlusses über den Steuerfuss, dem fakultativen Referendum entzogen werden.*
 § 88
 III. Grundsatzabstimmung und Konsultativabstimmung
 1
@@ -1132,10 +1133,12 @@ In Gemeinden, die das Ressortsystem eingeführt haben, sind die Ressortleiter un
 Jede Gemeinde wählt eine Rechnungsprüfungskommission. Mindestens
 ein Sitz ist mit einer für die Rechnungsprüfung befähigten Person zu besetzen.
 2
-Wenn der Aufwand der Laufenden Rechnung 2 Millionen Franken übersteigt, muss die Rechnungsprüfungskommission mit Personen mit besonderer fachlicher Qualifikation besetzt werden.
+Wenn der Aufwand der Erfolgsrechnung 2 Millionen Franken übersteigt,
+muss die Rechnungsprüfungskommission mit Personen mit besonderer
+fachlicher Qualifikation besetzt werden.*
 3
 In der Gemeindeordnung kann festgelegt werden, dass eine von der
-Gemeindeversammlung oder vom Gemeindeparlament bestimmte aussenstehende Kontrollstelle mitwirkt oder anstelle der Rechnungsprüfungskommission eingesetzt wird.
+Gemeindeversammlung oder vom Gemeindeparlament bestimmte aussenstehende Revisionsstelle mitwirkt oder anstelle der Rechnungsprüfungskommission eingesetzt wird.*
 19
 
 131.1
@@ -1401,8 +1404,8 @@ b)
 ist insbesondere verantwortlich, dass
 1.
 das Vermögen der Gemeinde und das ihr anvertraute Vermögen zweckmässig verwaltet werden;
-2.
-der Voranschlag entworfen und die Rechnung geführt werden.
+2.*
+das Budget entworfen und die Jahresrechnung geführt werden.
 3
 Der Gemeinderat regelt die Unterschriftsberechtigung.
 4
@@ -1432,12 +1435,21 @@ Rechnungswesens
 § 134
 
 I. Gemeindevermögen
-1. Verwendung und Verwaltung
+1. Definition, Verwendung und Verwaltung*
 1
-Das Gemeindevermögen ist für öffentliche Aufgaben zu verwenden.
+Das Gemeindevermögen besteht aus dem Finanz- und Verwaltungsvermögen:*
+a)*
+Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden
+können.
+b)* Das Verwaltungsvermögen umfasst jene Vermögenswerte, die der
+öffentlichen Aufgabenerfüllung dienen.
+c)*
+Das Departement legt die Kriterien über die Zuordnung der Vermögenswerte zum Finanz- und Verwaltungsvermögen fest.
 2
-Es ist so zu verwalten, dass sein Bestand nicht gefährdet ist.
+Es ist für öffentliche Aufgaben zu verwenden.*
 3
+Es ist so zu verwalten, dass sein Bestand nicht gefährdet ist.*
+4
 In Bürgergemeinden sind das Eigenkapital, das Vermögen und die Erträge
 für die verfassungsmässigen Aufgaben, hauptsächlich aber für forstliche
 Zwecke zu verwenden.*
@@ -1446,97 +1458,129 @@ Zwecke zu verwenden.*
 Das Gemeindevermögen, sowie das Vermögen der Unternehmen und Anstalten der Gemeinde ist, soweit es nicht für den laufenden Betrieb verwendet wird, ertragbringend anzulegen.
 2
 Das Anlagerisiko ist angemessen und zweckmässig zu verteilen.
-§ 136 II. Führung des Finanzhaushaltes
+§ 135bis* 3. Internes Kontrollsystem
 1
-Der Finanzhaushalt der Gemeinde ist gesetzmässig, sparsam und wirtschaftlich zu führen.
-§ 137 III. Rechnungswesen, Rechnungsprüfung und Finanzkontrolle
-1
-Das Rechnungswesen vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über den Finanzhaushalt.
-2
-Zu diesem Zweck erstellen die Gemeinden:
-a)
-einen Finanzplan;
-b)
-den Voranschlag und die Jahresrechnung nach dem vom Departement festgelegten Rechnungsmodell.
-3
-Sie gewährleisten die Rechnungsprüfung und Finanzkontrolle.
+Das interne Kontrollsystem umfasst regulatorische, organisatorische und
+technische Massnahmen.
 
 25
 
 131.1
+2
+
+Der Gemeinderat trifft die notwendigen Massnahmen, um das Vermögen
+zu schützen, die zweckmässige Verwendung der Mittel sicherzustellen,
+Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern sowie
+die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
+3
+Er berücksichtigt dabei die Risikolage, das Kosten-/Nutzenverhältnis und
+die Gemeindegrösse.
+§ 136 II. Führung des Finanzhaushaltes
+1
+Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Dringlichkeit,
+der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung und
+des Verbots der Zweckbindung von Steuern.*
+2
+Weist die Bilanz einen Bilanzfehlbetrag auf, ist dieser spätestens innerhalb von 5 Jahren seit der erstmaligen Entstehung abzutragen.*
+3
+Die Zunahme des Fremdkapitals ist zu begrenzen. Der Selbstfinanzierungsgrad der Nettoinvestitionen muss im Budget mindestens 80 Prozent
+betragen, wenn der Nettoverschuldungsquotient der letzten Jahresrechnung einen bestimmten vom Departement festgelegten Prozentsatz übersteigt.*
+4
+Das Departement kann in besonderen Fällen Ausnahmen bewilligen.*
+§ 137 III. Rechnungslegung, Rechnungsprüfung und Finanzkontrolle*
+1
+Die Rechnungslegung vermittelt eine klare, vollständige und wahrheitsgetreue Übersicht über den Finanzhaushalt.*
+2
+Zu diesem Zweck erstellen die Gemeinden:
+a)
+einen Finanzplan;
+b)*
+das Budget und die Jahresrechnung nach dem vom Departement
+festgelegten Rechnungslegungsmodell.
+3
+Sie gewährleisten die Rechnungsprüfung und Finanzkontrolle.
+
 6.2. Finanzplan
 § 138
 1
-Der Gemeinderat beschliesst periodisch den Finanzplan.
+Der Gemeinderat beschliesst jährlich den Finanzplan.*
 2
-In der Gemeindeordnung kann vorgesehen werden, dass der Gemeinderat den Finanzplan für Behörden und Verwaltung verbindlich erklären
-kann.
+Der Finanzplan zeigt mindestens die Erfolgsrechnung, die Investitionsrechnung, die Bilanz sowie die Entwicklung der Finanzkennzahlen auf.*
 
-6.3. Voranschlag
+6.3. Budget*
 § 139 I. Erstellung
 1
-Der Gemeinderat legt den Voranschlag für das nächste Rechnungsjahr im
-laufenden Jahr der Gemeindeversammlung oder dem Gemeindeparlament
-vor.
+Der Gemeinderat legt das Budget für das nächste Rechnungsjahr im laufenden Jahr der Gemeindeversammlung oder dem Gemeindeparlament
+vor.*
+
+26
+
+131.1
 § 140
 
 II. Inhalt
 1. Allgemeines
 1
-Der Voranschlag enthält den mutmasslichen Aufwand und Ertrag, sowie
-die geplanten Investitionen des Finanzhaushaltes der Gemeinde.
+Das Budget enthält:*
+a)*
+die bewilligten Aufwände (Budgetkredite) und geschätzten Erträge
+in der Erfolgsrechnung;
+b)* die bewilligten Ausgaben (Investitionskredite) und geschätzten Einnahmen in der Investitionsrechnung;
+c)*
+Jahrestranchen der bewilligten Verpflichtungskredite.
 2
-Für Gemeindeunternehmen werden besondere Voranschläge erstellt.
+Für Gemeindeunternehmen werden eigene Budgets erstellt.*
 § 141 2. Gebundene Ausgaben
 1
 Mit Gesetz, Verordnung, Gemeindereglement, Gemeindebeschluss oder
-Urteil festgelegte oder bestimmbare Einnahmen und Ausgaben sind entsprechend in den Voranschlag aufzunehmen.
+Urteil festgelegte oder bestimmbare Einnahmen und Ausgaben sind entsprechend in das Budget aufzunehmen.*
 2
 Sollen gebundene Ausgaben oder Einnahmen aufgehoben werden, sind
 die entsprechenden Gemeindereglemente oder Gemeindebeschlüsse unter
 einem besonderen Traktandum aufzuheben oder zu ändern.
 § 142 3. Neue Ausgaben
 1
-Bevor über den Voranschlag beschlossen wird, sind nicht gebundene einmalige und jährlich wiederkehrende Ausgaben, die einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen, vom zuständigen Organ
-unter einem besonderen Traktandum zu beschliessen.
+Bevor über das Budget beschlossen wird, sind nicht gebundene einmalige
+und jährlich wiederkehrende Ausgaben, die einen in der Gemeindeordnung zu bestimmenden Betrag übersteigen, vom zuständigen Organ unter
+einem besonderen Traktandum zu beschliessen.*
 2
-Die übrigen nicht gebundenen Ausgaben können in den Voranschlag aufgenommen und gleichzeitig mit der Schlussabstimmung über den Voranschlag beschlossen werden.
+Die übrigen nicht gebundenen Ausgaben können in das Budget aufgenommen und gleichzeitig mit der Schlussabstimmung über das Budget beschlossen werden.*
 § 143 4. Ausgabenfinanzierung
 1
-Mit dem Voranschlag ist festzulegen, wie die Ausgaben finanziert werden.
+Mit dem Budget ist festzulegen, wie die Ausgaben finanziert werden.*
 § 144 5. Steuerfuss
 1
-Im Voranschlag ist der Steuerfuss für das nächste Jahr festzusetzen.
+Im Budget ist der Steuerfuss für das nächste Jahr festzusetzen.*
 2
 Der Steuerfuss ist so zu bemessen, dass der voraussichtliche Steuerertrag
-mit dem übrigen Ertrag mittelfristig den Aufwand der laufenden Rechnung einschliesslich der notwendigen Abschreibungen finanziert.
-26
-
-131.1
-§ 145 III. Verbindlichkeit
+mit dem übrigen Ertrag mittelfristig den Aufwand der laufenden Jahres rechnung einschliesslich der notwendigen Abschreibungen finanziert.*
+§ 145 III. Budgetkredit: Verbindlichkeit*
 1
-Die im Voranschlag festgesetzten Ausgabenkredite sind in ihrer Höhe und
-in ihrem Zweck für alle Gemeindebehörden verbindlich.
+Die im Budget festgesetzten Ausgabenkredite sind in ihrer Höhe und in
+ihrem Zweck für alle Gemeindebehörden verbindlich.*
 2
 Sie ermächtigen die Gemeindeorgane, die entsprechenden finanziellen
 Verpflichtungen einzugehen.
 3
-Die mit dem Voranschlag bewilligten Projekte sind in der Regel im vorgesehenen Rechnungsjahr auszuführen oder auszulösen.
+Die mit dem Budget bewilligten Projekte sind in der Regel im vorgesehenen Rechnungsjahr auszuführen oder auszulösen.*
 § 146 IV. Nachtragskredit
 1
-Reicht der Voranschlagskredit nicht aus, um die vorgesehenen Aufgaben
-zu erfüllen, oder enthält der Voranschlag keinen entsprechenden Kredit,
-ist vor der Mehrausgabe ein Nachtragskredit einzuholen.
+Reicht der Budgetkredit nicht aus, um die vorgesehenen Aufgaben zu erfüllen, oder enthält das Budget keinen entsprechenden Kredit, ist vor der
+Mehrausgabe ein Nachtragskredit einzuholen.*
+
+27
+
+131.1
 2
+
 Der Gemeinderat kann einen dringlichen Nachtragskredit bewilligen,
 wenn die Mehrausgabe nicht voraussehbar war, notwendig und unaufschiebbar ist, selbst wenn die Nachtragskreditkompetenz bei der Gemeindeversammlung oder dem Gemeindeparlament liegt. Der dringliche Nachtragskredit ist der Gemeindeversammlung oder dem Gemeindeparlament
 zur Kenntnis zu bringen.
-§ 146bis* V. Wirkungsorientierte Verwaltungsführung
+§ 146bis*V. Wirkungsorientierte Verwaltungsführung
 1
 Gemeinden können in der Gemeindeordnung ihre Verwaltung oder Teilbereiche davon auf die Grundsätze der wirkungsorientierten Verwaltungsführung ausrichten.
 2
-Die Einführung von Globalbudgets ist vom Departement des Innern zu
-genehmigen.
+Die Einführung von Globalbudgets ist vom Departement zu genehmigen.*
 3
 Im Rahmen der Globalbudgets sind die Gemeinden für die Beschlussfassung nicht an die Budgetprinzipien der Bruttodarstellung und der Spezifikation gebunden.
 4
@@ -1561,66 +1605,113 @@ Die übrigen kantonalen Vorschriften, insbesondere jene des Finanzhaushaltsrecht
 6.4. Jahresrechnung
 § 147 I. Pflicht zur Rechnungsführung
 1
-Die Gemeinden legen über den gesamten Finanzhaushalt Rechnung ab.
+Die Gemeinden legen über den gesamten Finanzhaushalt eine Jahresrechnung ab.*
 2
 Rechnungsperiode ist das Kalenderjahr.
-
-27
+3
+Die Buchführung folgt den Grundsätzen ordnungsgemässer Buchführung.
+Namentlich sind zu beachten:*
+a)
+die vollständige, wahrheitsgetreue und systematische Erfassung der
+Geschäftsvorfälle und Sachverhalte;
+b)
+der Belegnachweis für die einzelnen Buchungsvorgänge;
+c)
+die Nachprüfbarkeit.
+4
+Die Rechnungslegung richtet sich nach folgenden zusätzlichen Grundsätzen:*
+a)
+sie muss verständlich sein;
+b)
+sie muss vorsichtig sein;
+c)
+sie muss verlässlich sein;
+d)
+sie muss das Wesentliche enthalten;
+28
 
 131.1
+e)
+f)
+
+es sind bei der Darstellung und der Bewertung stets die gleichen
+Massstäbe zu verwenden;
+Aktiven und Passiven sowie Aufwand und Ertrag dürfen nicht miteinander verrechnet werden.
+
 § 148
 
 II. Gliederung
 1. Allgemeines
 1
-Die Jahresrechnung gliedert sich in Verwaltungsrechnung und Bestandesrechnung.
+Die Jahresrechnung enthält die folgenden Elemente:*
+a)*
+Bilanz;
+b)* Erfolgsrechnung;
+c)*
+Investitionsrechnung;
+d)* Geldflussrechnung;
+e)*
+Anhang.
 2
-Für Gemeindeunternehmen werden getrennte Jahresrechnungen geführt.
-§ 149 2. Verwaltungs- und Bestandesrechnung
+Für selbständige Gemeindeunternehmen sind eigene Jahresrechnungen
+zu führen.*
+§ 149 2. Bilanz, Erfolgs-, Investitions- und Geldflussrechnung*
 1
-Die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und der Investitionsrechnung.
+In der Bilanz werden die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände einander gegenübergestellt.*
 2
-Die Bestandesrechnung enthält die Vermögenswerte und allenfalls den
-Bilanzfehlbetrag sowie die Verpflichtungen und das Eigenkapital.
-§ 150 3. Ergänzung
+Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände aus. Sie zeigt das betriebliche, finanzielle und ausserordentliche Ergebnis auf.*
+3
+Die Investitionsrechnung umfasst Ausgaben mit einer mehrjährigen Nutzungsdauer, die als Verwaltungsvermögen aktiviert werden sowie die damit zusammenhängenden Einnahmen, die passiviert werden.*
+4
+Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der Geldmittel. Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), aus Investitionstätigkeit (Investitionsrechnung) und aus Finanzierungstätigkeit gestuft dar.*
+§ 150 3. Anhang*
 1
-Die Jahresrechnung ist zu ergänzen mit:
-a)
-der Verpflichtungskreditkontrolle;
-b)
-der Artengliederung;
-c)
-den Rechnungen über die Zuwendungen Dritter;
-d)
-der Nachtragskreditkontrolle.
+Der Anhang zur Jahresrechnung enthält:*
+a)*
+das angewendete Rechnungslegungswerk und begründete Abweichungen;
+b)* die Rechnungslegungsgrundsätze und die wesentlichen Grundsätze
+zur Bilanzierung und Bewertung;
+c)*
+das Verzeichnis der Kapitalanlagen und Wertschriften;
+d)* den Anlagespiegel und das Liegenschaftsverzeichnis zum Finanzvermögen;
+e)*
+den Beteiligungsspiegel;
+f)*
+die Brandversicherungswerte der Sachanlagen;
+g)* Angaben über ausgegebene Anleihensobligationen;
+h)* den Rückstellungsspiegel;
+i)*
+den Eigenkapitalnachweis;
+j)*
+den Gewährleistungsspiegel / die Eventualverpflichtungen;
+k)*
+die Verpflichtungen für Rückzahlungen von Bevorschussungen;
+l)*
+die nicht bilanzierten Leasingverpflichtungen;
+m)* die Sonderrechnungen;
+n)* die ergänzende Sachgruppengliederung bei Leitgemeinden;
+29
+
+131.1
+o)*
+die Nachtragskreditkontrolle;
+p)*
+die Verpflichtungskreditkontrolle;
+q)*
+die Finanzkennzahlen.
 2
-Zusätzlich zur Bilanz aufzuführen sind:*
-a)
-der Gesamtbetrag von Bürgschaften, Garantieverpflichtungen und
-Pfandbestellungen zugunsten Dritter;
-b)
-Verpflichtungen für Rückzahlungen von Bevorschussungen bei
-Erschliessungen;
-c)
-der Gesamtbetrag der nichtbilanzierten Leasingverpflichtungen;
-d)
-die Brandversicherungswerte der Sachanlagen des Finanz- und Verwaltungsvermögens;
-e)
-die Beträge, Zinssätze und Fälligkeiten der von der Gemeinde ausgegebenen Anleihensobligationen;
-f)
-Angaben über Gegenstand und Betrag von Aufwertungen im Finanzvermögen;
-g)
-Angaben bei wesentlichen Änderungen in der Rechnungslegung;
-h)
-Angaben über wesentliche Beteiligungen an Unternehmen.
+…*
 § 151
 
 III. Zweckgebundene Mittel
 1. Spezialfinanzierungen und Zuwendungen Dritter
 1
-Spezialfinanzierungen sind durch Gesetz oder Gemeindebeschluss zweckbestimmte Mittel, die dazu dienen, eine öffentliche Aufgabe zu erfüllen.
+Spezialfinanzierungen sind durch Gesetz oder Gemeindebeschluss zweckgebundene Mittel, die dazu dienen, eine öffentliche Aufgabe zu erfüllen.*
 2
 Zuwendungen Dritter, wie Stiftungen, Schenkungen, Erbschaften oder Legate, und ihre Erträge sind bestimmungsgemäss zu verwenden.
+3
+Die Rechnungen von unselbständigen Gemeindeanstalten sind in den
+Jahresrechnungen der Gemeinden als Spezialfinanzierungen zu führen.*
 § 152 2. Zweckentfremdung
 1
 Sind finanzielle Mittel gesetzlich zweckgebunden oder wurden sie von
@@ -1631,27 +1722,67 @@ b)
 das Vermögen nicht bestimmungsgemäss zu vermindern;
 c)
 den Zweck zu ändern.
-28
-
-131.1
 2
-
 Zuwendungen in zivilrechtlicher Form dürfen zudem nur nach den zivilrechtlichen Vorschriften zu anderen Zwecken verwendet werden.
+§ 152bis*3. Vorfinanzierungen
+1
+Vorfinanzierungen können zur Finanzierung bevorstehender Investitionen gebildet werden. Der Zweck einer Vorfinanzierung muss genau bestimmt sein. Die Laufzeit von Vorfinanzierungen ist befristet. Sie sind für
+die linearen Abschreibungen des Vorhabens zu verwenden. Sie stellen
+Eigenkapital dar.
 § 153
 
-IV. Abschreibungen
-1. Finanzvermögen
+IV. Bewertungsgrundsätze und Abschreibungen
+1. Bewertung des Finanzvermögens*
 1
-Das Finanzvermögen ist nach kaufmännischen Grundsätzen zu bilanzieren und abzuschreiben.
-§ 154 2. Verwaltungsvermögen
-1
-Das Verwaltungsvermögen ist vom jeweiligen Restbuchwert abzuschreiben.
+Das Finanzvermögen wird bei seiner erstmaligen Bilanzierung zum Anschaffungs- oder Herstellungswert bilanziert. Entstehen der Gemeinde keine Kosten, wird es zum Verkehrswert im Zeitpunkt des Zugangs bilanziert.*
 2
-Der Abschreibungssatz beträgt mindestens 8%.
+Das Finanzvermögen wird periodisch neu bewertet und zum Verkehrswert am Bilanzierungsstichtag in der Bilanz geführt.*
 3
-Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen zu bewerten.
+Die Neubewertung gemäss den Richtlinien des Departementes erfolgt:*
+a)
+bei Sachanlagen alle fünf Jahre;
+b)
+jährlich bei allen anderen Vermögenswerten.
 4
-Das Departement kann in besonderen Fällen Ausnahmen bewilligen.
+Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlusten zu berichtigen.*
+
+30
+
+131.1
+§ 153bis* 2. Neubewertungsreserve
+1
+Die Neubewertungsreserve bezweckt, Wertverminderungen aus der periodischen Neubewertung von Finanzvermögen oder dauerhaft eingetretenen Wertverminderungen und Verluste des Finanzvermögens aufzufangen,
+damit diese nicht zu übermässigen Schwankungen in der Erfolgsrechnung
+führen.
+2
+Entnahmen aus der Neubewertungsreserve sind nur im Umfang eines Verlustes bei der Neubewertung des Finanzvermögens gemäss § 153 Absatz 3
+oder der Berichtigung gemäss § 153 Absatz 4 zulässig.
+§ 154 3. Bewertung und Abschreibung des Verwaltungsvermögens*
+1
+Verwaltungsvermögen wird zum Anschaffungs- oder Herstellungswert bilanziert. Entstehen der Gemeinde keine Kosten, wird es zum Verkehrswert
+im Zeitpunkt des Zugangs bilanziert. Es wird je Anlagekategorie linear
+nach der Nutzungsdauer abgeschrieben. Die Anlagekategorien und die
+Nutzungsdauer werden vom Departement vorgegeben.*
+2
+Die Bilanzwerte sind bei eingetretenen dauerhaften Wertverminderungen oder Verlusten sofort zu berichtigen.*
+3
+Darlehen und Beteiligungen werden nur abgeschrieben, wenn dauerhafte Wertverminderungen oder Verluste eingetreten sind.*
+4
+…*
+§ 154bis* 4. Zusätzliche Abschreibungen
+1
+Zusätzliche Abschreibungen können vorgenommen werden, wenn im
+entsprechenden Rechnungsjahr:
+a)
+in der Erfolgsrechnung auf Stufe des operativen Ergebnisses ein Ertragsüberschuss ausgewiesen wird und
+b)
+die planmässigen Abschreibungen kleiner als die Nettoinvestitionen
+sind.
+2
+Bei gebührenfinanzierten Spezialfinanzierungen sind keine zusätzlichen
+Abschreibungen zulässig.
+3
+Die zusätzlichen Abschreibungen entsprechen der Differenz Nettoinvestitionen zu planmässigen Abschreibungen, höchstens aber dem Ertragsüberschuss.
 
 6.5. Rechnungsprüfung und Finanzkontrolle
 § 155 I. Rechnungsjahr
@@ -1665,7 +1796,12 @@ allfällige Mängel zu beheben sind.
 Die Rechnungsprüfungskommission prüft nach dem vom Departement
 festgelegten Revisionsmodell, ob die Rechnung richtig und vollständig ist
 und ob den Vorschriften über den Finanzhaushalt nachgelebt wurde.
+
+31
+
+131.1
 2
+
 Die Rechnungsprüfungskommission erstattet der Gemeindeversammlung
 oder dem Gemeindeparlament schriftlich Bericht und beantragt, ob die
 Jahresrechnung mit oder ohne Einschränkung zu beschliessen oder zurückzuweisen sei.
@@ -1683,9 +1819,6 @@ Revisionsbericht sind dem Gemeindeamt bis zum 31. Juli einzureichen.
 5
 Mangelhafte oder nicht ordnungsgemäss erstellte Jahresrechnungen genehmigt das Gemeindeamt nicht. Sie sind von der Gemeinde zu korrigieren.
 
-29
-
-131.1
 7. Unternehmen
 7.1. …*
 § 158* I. Ausgestaltung
@@ -1719,15 +1852,20 @@ Die Ausgliederung und die Auslagerung öffentlicher Aufgaben sind in einem recht
 Das Reglement
 a)
 legt die Form des Unternehmens und die Kapitalbeteiligung fest;
+32
+
+131.1
 b)
-bestimmt die Grundsätze der Organisation;
 c)
-sichert die Mitwirkungsrechte der Stimmberechtigten;
 d)
+e)
+
+bestimmt die Grundsätze der Organisation;
+sichert die Mitwirkungsrechte der Stimmberechtigten;
 kann zur Erhebung von Beiträgen oder Gebühren ermächtigen; in
 diesem Fall sind die Grundsätze der Tarifgestaltung zu regeln;
-e)
 bestimmt, inwieweit die Unternehmen den Vorschriften über den Finanzhaushalt der Gemeinden unterstehen.
+
 § 160 III. Ertragsüberschüsse
 1
 Ertragsüberschüsse können dem allgemeinen Gemeindehaushalt zugewiesen werden, nachdem zuvor die ordentlichen Abschreibungen vorgenommen und die notwendigen Reserven angelegt worden sind.
@@ -1737,10 +1875,6 @@ Aufwandüberschüsse werden vom Unternehmen getragen.
 2
 Zuschüsse aus dem allgemeinen Gemeindehaushalt sind zulässig, wenn
 sie dazu dienen, unzumutbare Beiträge oder Gebühren zu vermeiden.
-
-30
-
-131.1
 § 162* V. Verantwortung und Aufsicht
 1
 Die Gemeinden gewährleisten in jedem Fall, dass ihre öffentlichen Aufgaben erfüllt werden.
@@ -1772,6 +1906,9 @@ Der Gemeinderat überprüft, ob die Vorgaben eingehalten werden.
 4
 Werden die Vorgaben nicht erreicht, ist die Leistungsvereinbarung anzupassen oder aufzulösen. Vorbehalten bleiben vertraglich festgelegte Sanktionen.
 
+33
+
+131.1
 8. Zusammenarbeit der Gemeinden
 8.1. Allgemeines
 § 164 I. Formen der Zusammenarbeit
@@ -1788,12 +1925,7 @@ bestimmte Aufgaben einer Gemeinde an eine andere zu übertragen, sofern es mit d
 vereinbar oder im Gesetz vorgesehen ist;
 c)
 sich gemeinsam an öffentlichen, gemischtwirtschaftlichen oder privaten Unternehmungen und Körperschaften beteiligen.
-
-31
-
-131.1
 2
-
 Beteiligen sich nur solothurnische Gemeinden und andere solothurnische
 öffentlich-rechtliche Körperschaften an Unternehmen, sind diese in der Regel öffentlich-rechtlich zu organisieren.*
 § 165 II. Zusammenarbeit kantonaler und ausserkantonaler Gemeinden
@@ -1822,19 +1954,24 @@ Der Zweckverband kann die ordentliche Organisationsform mit Zweckverbandsversamm
 Die Zweckverbandsstatuten haben:
 a)
 die angeschlossenen Gemeinden zu nennen;
+34
+
+131.1
 b)
-Namen, Sitz, Zweck und Aufgaben des Verbandes zu bezeichnen;
 c)
-die politischen Rechte der Stimmberechtigten auszugestalten;
 d)
-die Organisation und Befugnisse der Verbandsorgane festzulegen;
 e)
-die finanziellen Mittel auszuweisen und festzuhalten, wie die finanziellen Lasten auf die Verbandsgemeinden verteilt werden;
 f)
+g)
+
+Namen, Sitz, Zweck und Aufgaben des Verbandes zu bezeichnen;
+die politischen Rechte der Stimmberechtigten auszugestalten;
+die Organisation und Befugnisse der Verbandsorgane festzulegen;
+die finanziellen Mittel auszuweisen und festzuhalten, wie die finanziellen Lasten auf die Verbandsgemeinden verteilt werden;
 die Rechte und Pflichten der Verbandsgemeinden sowie die Ein- und
 Austrittsbedingungen zu bestimmen;
-g)
 die Liquidation zu regeln.
+
 § 169 IV. Politische Rechte der Stimmberechtigten
 1
 Den Stimmberechtigten stehen mit Ausnahme der obligatorischen Urnenwahlen und -abstimmungen die gleichen politischen Rechte zu wie in den
@@ -1843,11 +1980,7 @@ a)
 im Zweckverband mit Zweckverbandsversammlung wie in der ordentlichen Gemeindeorganisation;
 b)
 im Zweckverband mit Delegiertenversammlung wie in der ausserordentlichen Gemeindeorganisation.
-32
-
-131.1
 2
-
 In den Statuten kann zusätzlich vorgesehen werden, dass über bestimmte
 Beschlüsse und Wahlen an der Urne zu befinden ist.
 3
@@ -1887,12 +2020,17 @@ die Behörden:
 die Delegiertenversammlung anstelle der Zweckverbandsversammlung;
 2.
 der Vorstand;
-3.
-die Rechnungsprüfungskommission oder Kontrollstelle;
+3.*
+die Rechnungsprüfungskommission oder Revisionsstelle;
+35
+
+131.1
+c)
+
 4.
 die Kommissionen;
-c)
 die Behördemitglieder, Beamten, Beamtinnen und Angestellten.
+
 § 172
 
 2. Zweckverbandsversammlung und Delegiertenversammlung
@@ -1909,9 +2047,6 @@ Kontrollstelle und den Präsidenten oder die Präsidentin.
 § 173 b) Konstituierung
 1
 Die Zweckverbandsversammlung oder die Delegiertenversammlung konstituiert sich selbst.
-33
-
-131.1
 § 174 B. Zweckverbandsversammlung im besonderen
 1
 Die Zweckverbandsversammlung besteht aus den jeweils anwesenden
@@ -1941,6 +2076,9 @@ Die Organe können nichtständige Kommissionen einsetzen.
 1
 Auf die Behördemitglieder, Beamten, Beamtinnen und Angestellten der
 Zweckverbände sind die Bestimmungen des fünften Titels sinngemäss anzuwenden.
+36
+
+131.1
 § 180 VII. Finanzhaushalt
 1
 Soweit in den Statuten vorgesehen, kann der Zweckverband in rechtsetzenden Reglementen festlegen, dass er:
@@ -1949,18 +2087,14 @@ von den Benützern oder Benützerinnen seiner Einrichtungen Beiträge und Gebüh
 b)
 von den Verbandsgemeinden Beiträge einzieht.
 2
-Der Voranschlag des Zweckverbandes ist den Verbandsgemeinden bis
-zum 31. Oktober einzureichen.
+Das Budget des Zweckverbandes ist den Verbandsgemeinden bis zum
+31. Oktober einzureichen.*
 § 181* …
 § 182 IX. Haftung für die Schulden des Verbandes
 1
 Für die Schulden haftet das Verbandsvermögen.
 2
 In den Statuten kann eine Nachschusspflicht der Verbandsgemeinden vorgesehen werden.
-
-34
-
-131.1
 § 183 X. Auflösung des Verbandes
 1
 Der Zweckverband kann aufgelöst werden, wenn es:
@@ -1996,7 +2130,11 @@ I. Ordentliche Gemeindeorganisation
 1
 Die Bürgergemeindeversammlung kann auf Beginn einer Amtsperiode
 alle oder einzelne Behörden der Einwohnergemeinde desselben Gemeindegebietes als Behörden der Bürgergemeinde anerkennen.
+37
+
+131.1
 2
+
 Sie kann allen oder einzelnen Beamten, Beamtinnen und Angestellten
 der Einwohnergemeinde die ihren Funktionen entsprechenden Aufgaben
 der Bürgergemeinde übertragen.
@@ -2011,10 +2149,6 @@ Die Anerkennung gilt, wenn die Einwohnergemeindeversammlung zustimmt.
 2
 Sie bleibt solange in Kraft, bis eine der Gemeindeversammlungen ihren
 Beschluss auf Ende einer Amtsperiode wieder aufhebt.
-
-35
-
-131.1
 § 189 II. Ausserordentliche Gemeindeorganisation
 1
 In Gemeinden mit ausserordentlicher Gemeindeorganisation entscheidet
@@ -2035,10 +2169,18 @@ jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet wer
 Auf dem gleichen Gemeindegebiet ist die Ausrichtung des Beitrags nur
 einmalig möglich.
 3
-Sofern im konkreten Fall Beiträge nach Absatz 1 ausgerichtet werden,
-kann an strukturell schwache Einwohnergemeinden im Sinne der Gesetzgebung über den direkten Finanzausgleich1) bei Gemeindezusammenschlüssen mit Einwohnergemeinden ein zusätzlicher Förderbeitrag
-ausgerichtet werden. Der Förderbeitrag setzt sich aus zusätzlichen 100
+Strukturell schwache Einwohnergemeinden, im Sinne der Gesetzgebung
+über den Finanz- und Lastenausgleich der Einwohnergemeinden 1), erhalten
+bei Gemeindezusammenschlüssen mit Einwohnergemeinden einen zusätzlichen Förderbeitrag. Der Förderbeitrag setzt sich aus zusätzlichen 100
 Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.*
+
+1)
+
+38
+
+BGS 131.73; 131.731.
+
+131.1
 § 191
 
 II. Abtrennung von Gemeindegebiet und Bildung neuer Gemeinden
@@ -2055,14 +2197,6 @@ einer besonderen Abstimmung darüber zu befinden, ob sie das abzutrennende Gebie
 Die Abtrennung kommt zustande, wenn die Mehrheit der auf dem abzutrennenden Gebiet einer Gemeinde wohnenden Stimmenden und die
 Mehrheit der Stimmenden dieser Gemeinde in einer weiteren Abstimmung
 zustimmen.
-
-1)
-
-36
-
-BGS 131.71; 131.721.
-
-131.1
 § 192 2. Kirchgemeinde
 1
 Besteht auf einem bestimmten Teil des Kantonsgebietes keine Kirchgemeinde, kann die Mehrheit der in diesem Gebiet wohnenden stimmberechtigten Konfessionsangehörigen beschliessen, eine neue Kirchgemeinde
@@ -2093,7 +2227,9 @@ und der Bürgergemeinde in getrennten Urnenabstimmungen beschliessen.
 Das Trennungsverfahren ist vom Regierungsrat anzuordnen, wenn die
 Stimmberechtigten der Einwohnergemeinde oder der Bürgergemeinde es
 in einer Urnenabstimmung verlangen und dafür wichtige Gründe vorliegen.
+39
 
+131.1
 10. Beschwerderecht
 10.1. Gemeindeinternes Beschwerderecht
 § 197* I. Beschwerdeorgan
@@ -2102,11 +2238,7 @@ Gegen Verfügungen und Beschlüsse von Angestellten, Beamten oder Beamtinnen, Ko
 kann beim Gemeinderat Beschwerde erhoben werden.
 2
 In der Gemeindeordnung kann anstelle des Gemeinderates die Gemeinderatskommission oder eine besondere Kommission als letzte Beschwerdeinstanz der Gemeinde eingesetzt werden.
-37
-
-131.1
 3
-
 Wo es das übergeordnete Recht nicht verlangt, kann in der Gemeindeordnung oder in einem anderen rechtsetzenden Reglement auf ein gemeindeinternes Verfahren ganz verzichtet werden.
 § 198* II. Legitimation
 1
@@ -2137,7 +2269,12 @@ Beschlüsse über Nichtwiederwahlen, die nicht von der Gemeindeversammlung, vom 
 b)
 gegen die Kündigung definitiver Anstellungsverhältnisse und die
 Entlassung aus wichtigen Gründen;
+
+40
+
+131.1
 c)
+
 gegen Beschlüsse über Rechtsansprüche aus dem Bundesgesetz über
 die Gleichstellung von Frau und Mann vom 24. März 1995;
 d)
@@ -2147,17 +2284,13 @@ gegen Disziplinarmassnahmen;
 f)*
 Beschlüsse, welche im Einzelfall gestützt auf öffentliches Recht Rechte oder Pflichten einer Person hoheitlich, einseitig und verbindlich
 festlegen;
-g)*
-Beschlüsse, welche die politischen Rechte der Stimmberechtigten
+g)* Beschlüsse, welche die politischen Rechte der Stimmberechtigten
 verletzen können.
 2
 Gegen die Verfügung des Departementes ist die Verwaltungsgerichtsbeschwerde zulässig.
 3
 Der Rechtsschutz der Lehrkräfte an den Volksschulen richtet sich nach der
 Gesetzgebung über das Staatspersonal.*
-38
-
-131.1
 § 201 III. Beschwerden gegen interkommunale Organisationen
 1
 Die Beschlüsse der Zweckverbände und der übrigen der Zusammenarbeit
@@ -2190,6 +2323,13 @@ die verletzten Vorschriften eingehalten werden müssen, damit gesetzlich gültig
 b)
 mit der Verletzung der Vorschriften die Beschlussfassung wesentlich
 beeinflusst wurde oder im betreffenden Fall wesentlich hätte beeinflusst werden können.
+1)
+
+BGS 124.11.
+
+41
+
+131.1
 § 205 IV. Vorbehaltenes Recht
 1
 Die Vorschriften der Spezialgesetzgebung bleiben vorbehalten.
@@ -2206,13 +2346,6 @@ b)
 der Kantonsrat;
 c)
 weitere in der Gesetzgebung vorgesehene Organe.
-1)
-
-BGS 124.11.
-
-39
-
-131.1
 § 207
 
 II. Aufsicht und Beratung
@@ -2249,6 +2382,10 @@ nicht genehmigt.
 2
 Offensichtliche Rechtswidrigkeiten sind vom Amtes wegen zu beheben,
 falls der rechtlich erlaubte Wille des rechtsetzenden Gemeindeorgans dadurch nicht verändert wird.
+
+42
+
+131.1
 § 211
 
 IV. Aufsichtsrechtliches Verfahren
@@ -2265,15 +2402,12 @@ Die Kosten der Untersuchung können dem Beschwerdeführer, der Beschwerdeführer
 1
 Bestätigt die Untersuchung Missstände, fordert der Regierungsrat die
 Gemeinde auf, die Mängel zu beheben.
-40
-
-131.1
 2
-
 Behebt die Gemeinde die Mängel nicht, so kann der Regierungsrat selbst
 die erforderlichen Anordnungen treffen oder die entsprechenden Massnahmen durchführen.
 3
-Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf Kosten der Gemeinde durch.*
+Wenn es eine Gemeinde pflichtwidrig unterlässt, gegen Behördemitglieder, Beamte, Beamtinnen oder Angestellte, die ihre Amtspflichten verletzen oder sich als unfähig erweisen, das Disziplinar- oder Administrativverfahren durchzuführen, so führt es der Regierungsrat anstelle und auf
+Kosten der Gemeinde durch.*
 § 212bis* 2a. Sanierungsbeitrag
 1
 An sanierungsbedürftige Gemeinden kann ein einmaliger Unterstützungsbeitrag zum Abbau des Bilanzfehlbetrages ausgerichtet werden.
@@ -2300,6 +2434,9 @@ besorgt.
 Der Regierungsrat kann solche Gemeinden einer anderen Gemeindeart
 desselben Gemeindegebietes oder einer Nachbargemeinde mit deren Zustimmung unterstellen. Dabei üben die Behörden, Beamten, Beamtinnen
 und Angestellten der verwaltenden Gemeinde die entsprechenden Funktionen für die unterstellte Gemeinde aus.
+43
+
+131.1
 § 215 V. Staatsaufsicht über interkommunale Organisationen
 1
 Die Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden
@@ -2307,25 +2444,80 @@ dienenden öffentlich-rechtlichen Organisationen unterstehen wie die
 Gemeinden der Staatsaufsicht.
 
 12. Schlussbestimmungen
+12.1. Änderung und Aufhebung bisherigen Rechts*
 § 216 I. Änderung bisherigen Rechts
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
-41
-
-131.1
 § 217 II. Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes ist das Gemeindegesetz vom 27.
 März 19491) aufgehoben.
-§ 217bis*IIbis.Übergangsbestimmung zur Teilrevision vom 28. Juni 2006
+
+12.2. Übergangsbestimmung zur Teilrevision vom 28. Juni
+2006*
+§ 217bis*Übergangsbestimmung zur Teilrevision vom 28. Juni 2006*
 1
 Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 28. Juni 2006 an.
-§ 218 III. Vollzugsverordnungen
+
+12.3. Übergangsbestimmungen zur Teilrevision vom 5.
+November 2014*
+§ 217ter*I. Neubewertung Finanzvermögen
+1. Grundsätze
+1
+Das Finanzvermögen und das Fremdkapital werden bei der Einführung
+von HRM2 neu bewertet.
+2
+Die Neubewertung richtet sich nach den Richtlinien des Departements.
+§ 217quater* 2. Neubewertungsreserve und Auflösung
+1
+Der Neubewertungssaldo wird in die Neubewertungsreserve eingelegt.
+2
+Entnahmen aus der Neubewertungsreserve sind im Umfang eines Verlustes bei der Neubewertung des Finanzvermögens gemäss § 153 Absatz 3
+und 4 in den ersten fünf Jahren nach Einführung von HRM2 in der Gemeinde zulässig.
+3
+Entnahmen aus der Neubewertungsreserve sind vorzunehmen, wenn Finanzvermögen, das bei Einführung von HRM2 aufgewertet wurde, veräussert wird.
+1)
+
+44
+
+GS 78 Beilage nach 67; GS 85, 1090.
+
+131.1
+4
+
+Die Neubewertungsreserve wird ab dem sechsten Jahr nach Einführung
+von HRM2 in der Gemeinde linear innerhalb von fünf Jahren zu Gunsten
+des Bilanzüberschusses aufgelöst.
+§ 217quinquies*
+II. Abschreibung des bisherigen Verwaltungsvermögens
+1
+Das bei den Gemeinden im Zeitpunkt der Einführung von HRM2 vorhandene bisherige Verwaltungsvermögen ist während 10 Jahren linear
+abzuschreiben.
+2
+Gemeinden, für welche ein hoher Restbestand des Verwaltungsvermögens (Steuerhaushalt oder Spezialfinanzierungen) eine besondere Härte
+bedeutet, können beim Departement um eine Erstreckung der 10-jährigen
+Abschreibungsdauer ersuchen.
+3
+Der Entscheid des Departements kann analog der §§ 199 ff. innert 10 Tagen seit der schriftlichen Mitteilung beim Verwaltungsgericht mit Beschwerde angefochten werden.
+§ 217sexies* III. Anpassung der Gemeindevorschriften
+1
+Die Gemeinden passen ihre Vorschriften innert zwei Jahren seit Inkrafttreten der Teilrevision vom 5. November 2014 an.
+§ 217septies* IV. Weitergeltung des bisherigen Rechts für Bürger- und Kirchgemeinden
+1
+Für die Bürger- und Kirchgemeinden gelten die bisherigen Bestimmungen
+(Stand 1. Januar 2010) des sechsten Titels dieses Gesetzes weiterhin.
+2
+Der Regierungsrat bestimmt den Zeitpunkt, ab welchem die neuen Bestimmungen des sechsten Titels dieses Gesetzes auch für die Bürger- und
+Kirchgemeinden gelten.
+
+12.4. Vollzug*
+§ 218 Vollzugsverordnungen*
 1
 Der Regierungsrat kann eine Vollzugsverordnung und eine Verordnung
 über den Finanzhaushalt der Gemeinden erlassen.
-§ 219 IV. Inkrafttreten
+
+12.5. Inkrafttreten*
+§ 219 Inkrafttreten*
 1
 Dieses Gesetz unterliegt dem obligatorischen Referendum. Der Regierungsrat bestimmt das Inkrafttreten.
 2
@@ -2334,11 +2526,7 @@ in ihrem Amt, bis die verfassungsmässige Amtsdauer abgelaufen ist. Neuwahlen un
 Inkrafttreten am 1. Juli 1992.
 Publiziert als Beilage zum Amtsblatt vom 10. April 1992.
 
-1)
-
-42
-
-GS 78 Beilage nach 67; GS 85, 1090.
+45
 
 131.1
 * Änderungstabelle - Nach Beschluss
@@ -2456,13 +2644,11 @@ Element
 26.01.2005
 26.01.2005
 26.01.2005
-26.01.2005
 
 01.06.2005
 01.06.2005
 01.06.2005
 01.11.2005
-01.06.2005
 01.06.2005
 01.06.2005
 01.06.2005
@@ -2496,7 +2682,8 @@ Element
 § 146bis
 § 150 Abs. 2
 § 156
-Titel 7.1.
+
+46
 
 Änderung
 totalrevidiert
@@ -2548,12 +2735,9 @@ totalrevidiert
 eingefügt
 geändert
 totalrevidiert
-aufgehoben
 
 GS Fundstelle
 -
-
-43
 
 131.1
 Beschluss
@@ -2581,6 +2765,7 @@ Beschluss
 26.01.2005
 26.01.2005
 26.01.2005
+26.01.2005
 28.06.2006
 28.06.2006
 28.06.2006
@@ -2595,8 +2780,7 @@ Beschluss
 09.03.2010
 05.11.2014
 05.11.2014
-
-44
+05.11.2014
 
 Inkrafttreten
 01.06.2005
@@ -2623,6 +2807,7 @@ Inkrafttreten
 01.06.2005
 01.06.2005
 01.06.2005
+01.06.2005
 01.01.2007
 01.01.2007
 01.01.2007
@@ -2635,10 +2820,40 @@ Inkrafttreten
 01.01.2009
 01.01.2010
 01.01.2010
-01.01.2015
-01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+
+05.11.2014
+
+01.01.2016
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+05.11.2014
+
+01.01.2016
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
+Titel 7.1.
 § 158
 § 159
 § 162
@@ -2675,10 +2890,21 @@ Titel 7.2.
 § 209 Abs. 3
 § 190bis Abs. 3
 § 212bis
-§ 190bis Abs. 1
-§ 190bis Abs. 3
+§ 19 Abs. 1, a)
+§ 19 Abs. 1, b)
+§ 56 Abs. 1, b),
+1.
+§ 56 Abs. 1, b),
+2.
+§ 87 Abs. 2
+§ 103 Abs. 2
+§ 103 Abs. 3
+§ 132 Abs. 2,
+b), 2.
+§ 134
 
 Änderung
+aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -2715,12 +2941,624 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+geändert
+
+GS 2014, 61
+
+geändert
+geändert
+geändert
+geändert
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+Sachüberschrift
+geändert
+§ 134 Abs. 1
+geändert
+§ 134 Abs. 1, a) eingefügt
+§ 134 Abs. 1, b) eingefügt
+§ 134 Abs. 1, c) eingefügt
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+47
+
+131.1
+Beschluss
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 134 Abs. 2
+§ 134 Abs. 3
+§ 134 Abs. 4
+§ 135bis
+§ 136 Abs. 1
+§ 136 Abs. 2
+§ 136 Abs. 3
+§ 136 Abs. 4
+§ 137
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 137 Abs. 1
+§ 137 Abs. 2, b)
+§ 138 Abs. 1
+§ 138 Abs. 2
+Titel 6.3.
+§ 139 Abs. 1
+§ 140 Abs. 1
+§ 140 Abs. 1, a)
+§ 140 Abs. 1, b)
+§ 140 Abs. 1, c)
+§ 140 Abs. 2
+§ 141 Abs. 1
+§ 142 Abs. 1
+§ 142 Abs. 2
+§ 143 Abs. 1
+§ 144 Abs. 1
+§ 144 Abs. 2
+§ 145
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 145 Abs. 1
+§ 145 Abs. 3
+§ 146 Abs. 1
+§ 146bis Abs. 2
+§ 147 Abs. 1
+§ 147 Abs. 3
+§ 147 Abs. 4
+§ 148 Abs. 1
+§ 148 Abs. 1, a)
+§ 148 Abs. 1, b)
+§ 148 Abs. 1, c)
+§ 148 Abs. 1, d)
+§ 148 Abs. 1, e)
+§ 148 Abs. 2
+§ 149
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 149 Abs. 1
+§ 149 Abs. 2
+§ 149 Abs. 3
+§ 149 Abs. 4
+§ 150
+
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+
+§ 150 Abs. 1
+§ 150 Abs. 1, a)
+
+48
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+131.1
+Beschluss
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 150 Abs. 1, b)
+§ 150 Abs. 1, c)
+§ 150 Abs. 1, d)
+§ 150 Abs. 1, e)
+§ 150 Abs. 1, f)
+§ 150 Abs. 1, g)
+§ 150 Abs. 1, h)
+§ 150 Abs. 1, i)
+§ 150 Abs. 1, j)
+§ 150 Abs. 1, k)
+§ 150 Abs. 1, l)
+§ 150 Abs. 1,
+m)
+§ 150 Abs. 1, n)
+§ 150 Abs. 1, o)
+§ 150 Abs. 1, p)
+§ 150 Abs. 1, q)
+§ 150 Abs. 2
+§ 151 Abs. 1
+§ 151 Abs. 3
+§ 152bis
+§ 153
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 153 Abs. 1
+§ 153 Abs. 2
+§ 153 Abs. 3
+§ 153 Abs. 4
+§ 153bis
+§ 154
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 154 Abs. 1
+§ 154 Abs. 2
+§ 154 Abs. 3
+§ 154 Abs. 4
+§ 154bis
+§ 171 Abs. 1,
+b), 3.
+§ 180 Abs. 2
+§ 190bis Abs. 1
+§ 190bis Abs. 3
+Titel 12.1.
+Titel 12.2.
+§ 217bis
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Titel 12.3.
+§ 217ter
+§ 217quater
+§ 217quinquies
+§ 217sexies
+§ 217septies
+Titel 12.4.
+§ 218
+
+05.11.2014
+
+01.01.2016
+
+Titel 12.5.
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+
+GS 2014, 61
 GS 2014, 62
 GS 2014, 62
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+49
+
+131.1
+Beschluss
+05.11.2014
+
+Inkrafttreten
+01.01.2016
+
+Element
+§ 219
+
+30.11.2014
+
+01.01.2016
+
+§ 190bis Abs. 3
+
+50
+
+Änderung
+GS Fundstelle
+Sachüberschrift GS 2014, 61
+geändert
+geändert
+GS 2014, 67
 
 131.1
 * Änderungstabelle - Nach Artikel
@@ -2737,6 +3575,8 @@ Element
 § 14
 § 15
 § 17 Abs. 2
+§ 19 Abs. 1, a)
+§ 19 Abs. 1, b)
 § 23 Abs. 1, b)
 § 32 Abs. 3
 § 35
@@ -2745,6 +3585,10 @@ Element
 § 54 Abs. 1, c)
 § 54 Abs. 1, d)
 § 54 Abs. 1, e)
+§ 56 Abs. 1, b),
+1.
+§ 56 Abs. 1, b),
+2.
 § 56 Abs. 1, f)
 § 58 Abs. 3
 § 58 Abs. 4
@@ -2763,6 +3607,8 @@ Beschluss
 06.07.1993
 06.07.1993
 26.01.2005
+05.11.2014
+05.11.2014
 26.01.2005
 26.01.2005
 26.01.2005
@@ -2771,10 +3617,7 @@ Beschluss
 26.01.2005
 26.01.2005
 26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
+05.11.2014
 
 Inkrafttreten
 01.06.2005
@@ -2789,6 +3632,8 @@ Inkrafttreten
 01.01.1994
 01.01.1994
 01.06.2005
+01.01.2016
+01.01.2016
 01.06.2005
 01.06.2005
 01.06.2005
@@ -2797,88 +3642,7 @@ Inkrafttreten
 01.11.2005
 01.06.2005
 01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-
-§ 71 Abs. 1
-§ 72
-§ 83 Abs. 1
-§ 89 Abs. 1, d)
-§ 89 Abs. 1, e)
-§ 89 Abs. 1, f)
-§ 103
-§ 104
-§ 105
-§ 106
-§ 107
-§ 112 Abs. 1, b)
-§ 113 Abs. 1, a)
-§ 114
-§ 117 Abs. 1, a)
-§ 117 Abs. 3
-§ 117 Abs. 4
-§ 119
-§ 120
-§ 133
-§ 134 Abs. 3
-§ 146bis
-§ 150 Abs. 2
-§ 156
-Titel 7.1.
-
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-28.06.2006
-28.06.2006
-28.06.2006
-28.06.2006
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-08.11.2000
-29.01.1995
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-
-01.06.2005
-01.06.2005
-01.06.2005
-01.11.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
-01.08.2001
-01.01.1996
-01.06.2005
-01.06.2005
-01.06.2005
-01.06.2005
+01.01.2016
 
 Änderung
 totalrevidiert
@@ -2894,6 +3658,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 eingefügt
 totalrevidiert
 aufgehoben
@@ -2901,6 +3667,93 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+
+GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+05.11.2014
+
+01.01.2016
+
+geändert
+
+GS 2014, 61
+
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+
+-
+
+§ 71 Abs. 1
+§ 72
+§ 83 Abs. 1
+§ 87 Abs. 2
+§ 89 Abs. 1, d)
+§ 89 Abs. 1, e)
+§ 89 Abs. 1, f)
+§ 103
+§ 103 Abs. 2
+§ 103 Abs. 3
+§ 104
+§ 105
+§ 106
+§ 107
+§ 112 Abs. 1, b)
+§ 113 Abs. 1, a)
+§ 114
+§ 117 Abs. 1, a)
+§ 117 Abs. 3
+
+26.01.2005
+26.01.2005
+26.01.2005
+05.11.2014
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+05.11.2014
+05.11.2014
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+28.06.2006
+28.06.2006
+28.06.2006
+28.06.2006
+26.01.2005
+
+01.06.2005
+01.06.2005
+01.06.2005
+01.01.2016
+01.11.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.01.2016
+01.01.2016
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.06.2005
+
 eingefügt
 geändert
 eingefügt
@@ -2911,8 +3764,11 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 totalrevidiert
+geändert
+geändert
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -2922,25 +3778,563 @@ geändert
 totalrevidiert
 geändert
 eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-aufgehoben
 
-GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
 -
 
-45
+51
 
 131.1
 Element
+§ 117 Abs. 4
+§ 119
+§ 120
+§ 132 Abs. 2,
+b), 2.
+§ 133
+§ 134
+
+Beschluss
+26.01.2005
+26.01.2005
+26.01.2005
+05.11.2014
+
+Inkrafttreten
+01.06.2005
+01.06.2005
+01.06.2005
+01.01.2016
+
+Änderung
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+
+GS Fundstelle
+GS 2014, 61
+
+08.11.2000
+05.11.2014
+
+01.08.2001
+01.01.2016
+
+GS 2014, 61
+
+§ 134 Abs. 1
+§ 134 Abs. 1, a)
+§ 134 Abs. 1, b)
+§ 134 Abs. 1, c)
+§ 134 Abs. 2
+§ 134 Abs. 3
+§ 134 Abs. 3
+§ 134 Abs. 4
+§ 135bis
+§ 136 Abs. 1
+§ 136 Abs. 2
+§ 136 Abs. 3
+§ 136 Abs. 4
+§ 137
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+29.01.1995
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.1996
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 137 Abs. 1
+§ 137 Abs. 2, b)
+§ 138 Abs. 1
+§ 138 Abs. 2
+Titel 6.3.
+§ 139 Abs. 1
+§ 140 Abs. 1
+§ 140 Abs. 1, a)
+§ 140 Abs. 1, b)
+§ 140 Abs. 1, c)
+§ 140 Abs. 2
+§ 141 Abs. 1
+§ 142 Abs. 1
+§ 142 Abs. 2
+§ 143 Abs. 1
+§ 144 Abs. 1
+§ 144 Abs. 2
+§ 145
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 145 Abs. 1
+§ 145 Abs. 3
+§ 146 Abs. 1
+§ 146bis
+§ 146bis Abs. 2
+§ 147 Abs. 1
+§ 147 Abs. 3
+§ 147 Abs. 4
+§ 148 Abs. 1
+§ 148 Abs. 1, a)
+§ 148 Abs. 1, b)
+
+05.11.2014
+05.11.2014
+05.11.2014
+26.01.2005
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+52
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+131.1
+Element
+§ 148 Abs. 1, c)
+§ 148 Abs. 1, d)
+§ 148 Abs. 1, e)
+§ 148 Abs. 2
+§ 149
+
+Beschluss
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 149 Abs. 1
+§ 149 Abs. 2
+§ 149 Abs. 3
+§ 149 Abs. 4
+§ 150
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 150 Abs. 1
+§ 150 Abs. 1, a)
+§ 150 Abs. 1, b)
+§ 150 Abs. 1, c)
+§ 150 Abs. 1, d)
+§ 150 Abs. 1, e)
+§ 150 Abs. 1, f)
+§ 150 Abs. 1, g)
+§ 150 Abs. 1, h)
+§ 150 Abs. 1, i)
+§ 150 Abs. 1, j)
+§ 150 Abs. 1, k)
+§ 150 Abs. 1, l)
+§ 150 Abs. 1,
+m)
+§ 150 Abs. 1, n)
+§ 150 Abs. 1, o)
+§ 150 Abs. 1, p)
+§ 150 Abs. 1, q)
+§ 150 Abs. 2
+§ 150 Abs. 2
+§ 151 Abs. 1
+§ 151 Abs. 3
+§ 152bis
+§ 153
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+26.01.2005
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 153 Abs. 1
+§ 153 Abs. 2
+§ 153 Abs. 3
+§ 153 Abs. 4
+§ 153bis
+§ 154
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+§ 154 Abs. 1
+§ 154 Abs. 2
+§ 154 Abs. 3
+§ 154 Abs. 4
+§ 154bis
+§ 156
+Titel 7.1.
 § 158
 § 159
+
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.06.2005
+01.06.2005
+01.06.2005
+01.06.2005
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+-
+
+53
+
+131.1
+Element
 § 162
 Titel 7.2.
 § 163
@@ -2948,13 +4342,17 @@ Titel 7.2.
 § 164 Abs. 2
 § 165 Abs. 2
 § 170 Abs. 1
+§ 171 Abs. 1,
+b), 3.
 § 175 Abs. 3
 § 176
+§ 180 Abs. 2
 § 181
 § 183 Abs. 2
 § 185
 § 190bis
 § 190bis Abs. 1
+§ 190bis Abs. 3
 § 190bis Abs. 3
 § 190bis Abs. 3
 § 193
@@ -2974,25 +4372,7 @@ Beschluss
 26.01.2005
 26.01.2005
 26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
 05.11.2014
-09.03.2010
-05.11.2014
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-26.01.2005
-29.10.2008
-29.10.2008
-04.05.1997
 
 Inkrafttreten
 01.06.2005
@@ -3002,10 +4382,44 @@ Inkrafttreten
 01.06.2005
 01.06.2005
 01.06.2005
+01.01.2016
+
+Änderung
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2014, 61
+
+26.01.2005
+26.01.2005
+05.11.2014
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+05.11.2014
+09.03.2010
+05.11.2014
+30.11.2014
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+26.01.2005
+29.10.2008
+29.10.2008
+04.05.1997
+
 01.06.2005
 01.06.2005
-01.06.2005
-01.06.2005
+01.01.2016
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3013,6 +4427,7 @@ Inkrafttreten
 01.01.2015
 01.01.2010
 01.01.2015
+01.01.2016
 01.06.2005
 01.06.2005
 01.06.2005
@@ -3021,6 +4436,12 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.07.1997
+
+GS 2014, 61
+GS 2014, 62
+GS 2014, 62
+GS 2014, 67
+-
 
 § 200 Abs. 1
 § 200 Abs. 1, f)
@@ -3032,6 +4453,9 @@ Inkrafttreten
 § 212 Abs. 3
 § 212bis
 § 213 Abs. 1
+Titel 12.1.
+Titel 12.2.
+§ 217bis
 § 217bis
 
 26.01.2005
@@ -3044,7 +4468,10 @@ Inkrafttreten
 26.01.2005
 09.03.2010
 26.01.2005
+05.11.2014
+05.11.2014
 28.06.2006
+05.11.2014
 
 01.06.2005
 01.01.2009
@@ -3056,28 +4483,48 @@ Inkrafttreten
 01.06.2005
 01.01.2010
 01.06.2005
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
 
-46
+Titel 12.3.
+§ 217ter
+§ 217quater
+§ 217quinquies
+§ 217sexies
+§ 217septies
+Titel 12.4.
+§ 218
 
-Änderung
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+eingefügt
 totalrevidiert
-totalrevidiert
-totalrevidiert
+geändert
 aufgehoben
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
 eingefügt
 totalrevidiert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 totalrevidiert
 geändert
@@ -3099,8 +4546,52 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
 
+54
+
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+GS 2014, 61
+
+131.1
+Element
+Titel 12.5.
+§ 219
+
+Beschluss
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Änderung
 GS Fundstelle
-GS 2014, 62
-GS 2014, 62
--
+eingefügt
+GS 2014, 61
+Sachüberschrift GS 2014, 61
+geändert
+
+55
