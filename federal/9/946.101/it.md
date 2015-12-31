@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordinanza del 25 ottobre 2006 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (OARE)"
 short: "OARE"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20130101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro i rischi delle esportazioni
 946.101
 
 (OARE)1
-del 25 ottobre 2006 (Stato 1° gennaio 2013)
+del 25 ottobre 2006 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11 capoverso 2, 17 capoverso 2, 29 capoverso 5 e 31 capoverso 5
@@ -39,24 +39,25 @@ b.
 
 la fornitura di merci e apparecchi all’estero nel quadro di esportazioni.
 
-Art. 2
-
-Riassicurazione
-
-Nell’ambito della propria attività, l’ASRE può stipulare contratti di riassicurazione.
-Art. 3
+Art. 23
+Art. 34
 
 Origine svizzera o quota di valore aggiunto svizzero
 
-1 Una merce è reputata di origine svizzera se è stata ottenuta o fabbricata interamen-
+1 Una merce è di origine svizzera se è stata totalmente ottenuta o fabbricata sul
 
-te o se ha subito sufficienti lavorazioni o trasformazioni secondo gli articoli 9–16
-dell’ordinanza del 9 aprile 20083 sull’attestazione dell’origine non preferenziale
-delle merci.4
-2 Se una merce non è di origine svizzera, la quota minima di valore aggiunto svizze-
+territorio interno, o se ivi è stata oggetto di lavorazioni o trasformazioni sufficienti,
+conformemente agli articoli 9–16 dell’ordinanza del 9 aprile 20085 sull’attestazione
+dell’origine non preferenziale delle merci.
+2 Se la merce non è di origine svizzera, la quota di valore aggiunto svizzero è pari ad
 
-ro è pari al 50 per cento del valore della commessa di esportazione. In casi eccezionali, l’ASRE può stipulare un’assicurazione, su domanda motivata, anche se la quota
-di valore aggiunto minima non viene raggiunta.
+almeno il 50 per cento della parte del valore della commessa coperta dall’ASRE. A
+questo proposito si intende:
+a.
+
+per valore aggiunto svizzero, la differenza tra il valore della commessa del
+contratto d’esportazione e il valore delle forniture complementari estere
+nonché delle forniture di subappaltatori esteri o prestazioni estere;
 
 RU 2006 4403
 1
@@ -64,44 +65,95 @@ RU 2007 1071
 2
 RS 946.10
 3
-RS 946.31
+Abrogato dal n. I dell’O del 12 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2221).
 4
-Nuovo testo giusta il n. 3 dell’all. all’O del 9 apr. 2008 sull’attestazione dell’origine non
-preferenziale delle merci, in vigore dal 1° mag. 2008 (RU 2008 1833).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+5
+RS 946.31
 
 1
 
 946.101
+b.
 
-Commercio con l'estero
+Commercio con l’estero
 
-3 Per valore aggiunto s’intende la differenza tra il valore della commessa del contrat-
+per parte del valore della commessa coperta dall’ASRE, la differenza tra il
+valore della commessa e gli importi che l’ASRE non assicura o fa riassicurare; se l’ASRE assicura l’esportazione soltanto contro i rischi precedenti la
+fornitura, i prezzi di costo per i quali è stata chiesta l’assicurazione sono
+considerati parte del valore della commessa coperta dall’ASRE.
 
-to di esportazione e le forniture complementari estere nonché le forniture di subappaltatori esteri o prestazioni estere.
-Art. 4
+3 L’ASRE può accordare l’assicurazione anche se la quota di valore aggiunto sviz-
+
+zero è inferiore al 50 per cento a condizione che ciò corrisponda ai suoi obiettivi
+secondo l’articolo 5 LARE e ai principi alla base della sua politica secondo l’articolo 6 LARE. A tal fine l’ASRE tiene conto in particolare degli aspetti seguenti:
+a.
+
+il valore aggiunto svizzero prodotto in relazione a prestazioni rilevanti ai fini
+del buon esito dell’esportazione, come la fabbricazione di componenti chiave, la ricerca e lo sviluppo o le prestazioni di ingegneria, progettazione e
+servizi è sufficientemente importante;
+
+b.
+
+la quota di valore aggiunto svizzero del fatturato globale dell’esportatore
+realizzato con le esportazioni in un determinato arco di tempo è adeguata;
+
+c.
+
+la quota media di valore aggiunto svizzero di tutte le esportazioni di un
+esportatore assicurate dall’ASRE ed effettuate in un determinato arco di
+tempo è adeguata;
+
+d.
+
+sono esportati prodotti di nuova concezione o aperti nuovi mercati.
+
+Art. 46
 
 Saggio di garanzia massimo
 
 1 Il saggio di garanzia massimo è pari al 95 per cento dell’importo assicurato.
-2 …5
-2bis …6
-3 Lo stipulante non può acquistare percentuali di garanzia.
+2 Per l’assicurazione del credito di fabbricazione il saggio di garanzia è pari al mas-
+
+simo all’80 per cento. In casi eccezionali e dietro richiesta motivata, l’ASRE può
+aumentare il saggio di garanzia fino al 95 per cento.
+3 Per la garanzia su bond il saggio di garanzia è pari al massimo al 90 per cento. In
+
+casi eccezionali e dietro richiesta motivata, l’ASRE può aumentare il saggio di
+garanzia fino a coprire l’importo totale.
+4 Per il resto, lo stipulante non può acquistare percentuali di garanzia.
 
 Art. 5
 
 Sussidiarietà
 
-1 L’ASRE non assicura rischi negoziabili.
-2 Può assicurare rischi negoziabili se lo stipulante non dispone di sufficienti offerte
+1 L’ASRE non assicura rischi assicurabili sul mercato.7
+2 Può assicurare rischi assicurabili sul mercato se lo stipulante non dispone di suffi-
 
-assicurative.
-3 La
+cienti offerte assicurative.8
 
-distinzione tra rischi negoziabili e non negoziabili si ispira alla prassi
-dell’Unione europea.
+6
+7
+8
+
+2
+
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+
+Assicurazione svizzera contro i rischi delle esportazioni. O
+
+946.101
+
+3 La distinzione tra rischi assicurabili sul mercato e rischi non assicurabili sul mercato si ispira alla prassi dell’Unione europea.9
 4 L’ASRE pubblica i criteri di distinzione.
 
-Sezione 2: Procedura di domanda e di verifica
+Sezione 2: Procedura di proposta e di verifica10
 Art. 6
 
 Proposta di assicurazione
@@ -130,30 +182,13 @@ importanti delle circostanze di fatto e della situazione giuridica, stipulerà l
 
 di massima concernente l’assicurazione ha una durata limitata.
 L’ASRE può prolungarlo su richiesta.
-
-5
-6
-
-2
-
-Non applicabile dal 1° mag. 2009 sino al 31 dic. 2015 (n. II delle mod. del 22 apr. 2009 e
-del 12 ott. 2011 - RU 2009 1625, 2011 4601
-Introdotto dal n. I dell’O del 22 apr. 2009 (RU 2009 1625). Abrogato dal n. I dell’O del
-12 ott. 2011, con effetto dal 1° nov. 2011 (RU 2011 4601).
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
 Art. 8
-
-946.101
 
 Obbligo di informazione e di diligenza
 
 Il proponente è tenuto:
-a.
-
-a fornire all’ASRE tutte le informazioni rilevanti per l’assicurazione, in particolare indicazioni riguardanti la corruzione e gli aspetti ambientali;
-
+a.11 a fornire all’ASRE tutte le informazioni rilevanti per l’assicurazione, in particolare indicazioni riguardanti la corruzione, gli aspetti ambientali e i diritti
+umani;
 b.
 
 a esporre i fatti in modo completo ed esatto e a comunicare senza indugio
@@ -169,35 +204,56 @@ proponente.
 2 Se lo ritiene necessario per la valutazione del rischio o per l’esame dell’innocuità,
 
 può chiedere che il proponente procuri a sue spese informazioni o una perizia.
+9
+10
+11
+
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+
+3
+
+946.101
+
+Commercio con l’estero
+
 3 Può addossare al proponente una parte o la totalità delle spese incorse per le basi
 
 decisionali da essa procurate.
 
 Sezione 3: Stipulazione dell’assicurazione
-Art. 10
+Art. 1012
 
-Conclusione del contratto di assicurazione
+Conclusione dell’assicurazione
 
-1 L’ASRE
+1 L’ASRE decide in merito alla conclusione dell’assicurazione non appena è conclu-
 
-decide in merito alla conclusione del contratto di assicurazione non
-appena è conclusa la procedura di proposta ed esame e il proponente ha comunicato
-per scritto di aver concluso il negozio di base (esportazione oppure operazione di
-finanziamento ivi connessa). In fondati casi eccezionali, l’ASRE può decidere prima
-che sia stato concluso il negozio di base.
+sa la procedura di proposta ed esame e il proponente ha comunicato per scritto di
+aver concluso l’esportazione oppure l’operazione di finanziamento ivi connessa
+(negozio di base). In fondati casi eccezionali l’ASRE può decidere in merito alla
+conclusione dell’assicurazione prima che sia stato concluso il negozio di base.
+2 Nella decisione l’ASRE può escludere dall’assicurazione determinati rischi, limi-
 
-2 Nella decisione in merito alla proposta, l’ASRE può escludere dall’assicurazione
+tare l’estensione dell’assicurazione oppure assoggettare l’assicurazione a oneri o
+condizioni.
+3 Se l’ASRE conclude l’assicurazione mediante contratto di diritto pubblico vale
 
-determinati rischi o limitare l’estensione dell’assicurazione.
-3 L’ASRE conferma l’accettazione della proposta di assicurazione emettendo una
+quanto segue:
+a.
 
-dichiarazione di accettazione scritta e inviando il contratto di assicurazione allo
-stipulante.
-4 Se l’ASRE ha derogato dalla proposta o ha assoggettato l’assicurazione a oneri o
+l’assicurazione è considerata conclusa all’atto dell’invio allo stipulante del
+contratto d’assicurazione firmato;
 
-condizioni, lo stipulante è tenuto a confermare l’accettazione da parte sua entro il
-termine fissato dall’ASRE. Scaduto infruttuoso il termine impartito, la dichiarazione
-dell’ASRE non è più vincolante.
+b.
+
+se l’ASRE si discosta dalla proposta o assoggetta l’assicurazione a oneri o
+condizioni, l’assicurazione è considerata conclusa all’atto della dichiarazione di accettazione da parte dello stipulante del contratto d’assicurazione
+inviatogli dall’ASRE; l’ASRE fissa un termine per la dichiarazione d’accettazione.
+
 Art. 11
 
 Esame dei contratti
@@ -208,29 +264,38 @@ di base assicurato soltanto in fondati casi eccezionali.
 2 Lo stipulante sopporta i rischi legati a eventuali carenze del contratto relativo al
 
 negozio di base (rischio documentale), al diritto applicabile e al foro prorogato.
-
-3
-
-946.101
-Art. 12
-
-Commercio con l'estero
+Art. 1213
 
 Valuta
 
-1 Il contratto di assicurazione è stipulato in franchi svizzeri.
-2 Dietro richiesta, può essere stipulato in una valuta estera. L’ASRE definisce le
+1 L’assicurazione è stipulata in franchi svizzeri.
+2 Dietro richiesta può essere stipulata in una valuta estera. L’ASRE definisce le
 
 valute estere ammesse e i presupposti.
-Art. 13
 
-Contenuto del contratto di assicurazione
+12
+13
 
-1 Il contratto di assicurazione si basa sulle indicazioni fornite per scritto dallo stipu-
+4
 
-lante nell’ambito della procedura di proposta. Tali indicazioni costituiscono parte
-integrante del contratto di assicurazione.
-2 Il contratto di assicurazione specifica in particolare:
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+
+Assicurazione svizzera contro i rischi delle esportazioni. O
+
+Art. 1314
+
+946.101
+
+Contenuto dell’assicurazione
+
+1 L’assicurazione si basa sulle indicazioni fornite per scritto dallo stipulante nell’am-
+
+bito della procedura di proposta. Esse costituiscono parte integrante dell’assicurazione.
+2 La decisione o il contratto di diritto pubblico contiene in particolare le indicazioni
+seguenti:
 
 a.
 
@@ -250,7 +315,7 @@ il periodo durante il quale l’assicurazione risponde;
 
 e.
 
-l’ammontare massimo della responsabilità;
+l’ammontare massimo;
 
 f.
 
@@ -262,36 +327,29 @@ le condizioni di indennizzo;
 
 h.
 
-i tassi di copertura;
+i saggi di garanzia;
 
 i.
 
 gli obblighi dello stipulante e le conseguenze della loro violazione.
 
-3 L’ASRE definisce le condizioni generali di contratto applicabili ai propri prodotti
+3 L’ASRE definisce le condizioni generali di contratto applicabili alle proprie assi-
 
-assicurativi. Le condizioni generali costituiscono parte integrante del contratto.
-4 Nel contratto può essere
+curazioni. Esse costituiscono parte integrante della decisione o del contratto di
+diritto pubblico.
+4 L’ASRE può obbligare lo stipulante a vigilare per mezzo di misure speciali sul
 
-previsto l’obbligo per lo stipulante di istituire speciali
-misure di sorveglianza per il negozio assicurato e di informare in merito all’andamento del negozio.
-Art. 14
+negozio assicurato e a informare in merito al suo andamento.
+Art. 1415
 
 Cambiamenti di circostanze
 
 1 Lo stipulante deve comunicare senza indugio all’ASRE i cambiamenti importanti
 
-delle basi su cui poggia il contratto di assicurazione.
-2 Se il contratto di assicurazione deve essere rettificato o adeguato, l’articolo 10
+delle basi su cui poggia l’assicurazione.
+2 Se un’assicurazione conclusa mediante contratto di diritto pubblico deve essere
 
-capoversi 3 e 4 si applica per analogia. I dettagli sono definiti nelle condizioni
-generali di contratto.
-
-4
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
-946.101
+modificata, l’articolo 10 capoverso 3 si applica per analogia.
 
 Sezione 4: Premi
 Art. 15
@@ -302,10 +360,23 @@ Premi secondo il dispendio e premi assicurativi
 
 a.
 
+14
+15
+
 premi secondo il dispendio in pagamento del lavoro di verifica connesso alle
 proposte di assicurazione;
 
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+
+5
+
+946.101
 b.
+
+Commercio con l’estero
 
 premi assicurativi come controprestazione del rischio assicurato.
 
@@ -321,7 +392,7 @@ dell’OCSE e del principio di autonomia finanziaria.
 2 In particolare, la tariffa precisa principi applicabili, tipi di premio, ammontare,
 
 supplementi, sconti, incasso e rimborso dei premi.
-3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)7
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)16
 
 approva la tariffa dei premi dell’ASRE dopo aver sentito il parere del Dipartimento
 federale delle finanze (DFF).
@@ -339,12 +410,17 @@ perente.
 
 o a ridurne le proporzioni, l’ASRE può assicurare retroattivamente ulteriori rischi, in
 particolare interessi supplementari.
-4 Per il resto, i diritti e gli obblighi delle parti contraenti in caso di sinistro sono
+4 Per il resto, i diritti e gli obblighi dell’ASRE e dello stipulante sono definiti nei
 
-definiti nel limite del possibile nelle condizioni generali di contratto e, a titolo complementare, nel contratto individuale di assicurazione. Sono definiti segnatamente
-gli elementi seguenti:
+limiti del possibile nelle condizioni generali di contratto e, a titolo complementare,
+nelle condizioni particolari di contratto; sono definiti segnatamente gli elementi
+seguenti:17
 
-7
+16
+
+17
+
+6
 
 a.
 
@@ -353,16 +429,6 @@ i presupposti del verificarsi di un sinistro;
 b.
 
 la procedura di indennizzo;
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-
-5
-
-946.101
-
-Commercio con l'estero
 
 c.
 
@@ -379,6 +445,15 @@ le competenze e gli obblighi relativi all’esercizio dei diritti;
 f.
 
 i diritti dell’ASRE relativi all’incasso di crediti assicurati in caso di conversione del debito e di ristrutturazione.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2221).
+
+Assicurazione svizzera contro i rischi delle esportazioni. O
+
+946.101
 
 Sezione 6: Organizzazione dell’ASRE
 Art. 18
@@ -391,7 +466,7 @@ cialistiche necessarie per la nomina nel consiglio d’amministrazione.
 2 Nel nominare i membri del consiglio d’amministrazione, il Consiglio federale tiene
 conto del profilo dei requisiti e veglia affinché gli interessi della Confederazione
 siano adeguatamente rappresentati.
-3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19968 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
+3 ...18
 
 Art. 19
 
@@ -412,17 +487,6 @@ Disposizioni d’esecuzione del regolamento del personale
 
 Il consiglio d’amministrazione può emanare disposizioni d’esecuzione per il regolamento del personale.
 
-8
-
-6
-
-[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l'O del 25 nov.
-1998 sull'organizzazione del Governo e dell'Amministrazione (RS 172.010.1).
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
-946.101
-
 Sezione 7: Finanze
 Art. 21
 
@@ -442,7 +506,16 @@ evento verificatosi nel passato.
 futuro vengono coperti dal capitale proprio. I principi applicabili alla determinazione
 del capitale proprio necessario a garantire all’ASRE una capacità di rischio duratura
 e il relativo calcolo sono esposti nell’allegato del conto annuale.
+18
+
+Abrogato dal n. I dell’O del 12 giu. 2015, con effetto dal 1° gen. 2016 (RU 2015 2221).
+
+7
+
+946.101
 Art. 22
+
+Commercio con l’estero
 
 Operazioni assicurative a copertura del rischio del credere
 
@@ -475,13 +548,6 @@ svizzera.
 liberato dai debiti oltre quanto giustificato in base a una stima realistica della sua
 solvibilità. L’ASRE viene consultata prima di decidere in merito al trattamento
 debitorio.
-
-7
-
-946.101
-
-Commercio con l'estero
-
 3 L’indennizzo è ripartito tra l’ASRE e gli stipulanti in proporzione alle loro quote
 
 dei crediti coinvolti nel trattamento debitorio.
@@ -503,6 +569,13 @@ Limite degli impegni
 1 Il limite di impegno previsto per l’ASRE dall’articolo 33 capoverso 2 LARE viene
 
 periodicamente riesaminato e in caso di bisogno adeguato.
+
+8
+
+Assicurazione svizzera contro i rischi delle esportazioni. O
+
+946.101
+
 2 Il consiglio d’amministrazione informa tempestivamente circa la necessità di un
 
 adeguamento del limite di impegno.
@@ -532,53 +605,60 @@ Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
 
-9
-10
-
-8
+19
+20
+21
+22
+23
+24
 
 1.
 
-ordinanza del 15 giugno 19989 sulla garanzia dei rischi delle esportazioni;
+ordinanza del 15 giugno 199819 sulla garanzia dei rischi delle esportazioni;
 
 2.
 
-ordinanza del DFE del 18 novembre 200210 sulla quota minima di valore
+ordinanza del DFE del 18 novembre 200220 sulla quota minima di valore
 aggiunto svizzero per le garanzie dei rischi delle esportazioni;
-
-[RU 1998 1624, 2000 187 art. 21 n. 10]
-[RU 2002 4347]
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
-946.101
 
 3.
 
-ordinanza del DFE del 1° dicembre 199811 sulla designazione di valute per
+ordinanza del DFE del 1° dicembre 199821 sulla designazione di valute per
 una garanzia supplementare di operazioni in valuta estera;
 
 4.
 
-ordinanza del DFE del 19 agosto 200212 concernente la classificazione dei
+ordinanza del DFE del 19 agosto 200222 concernente la classificazione dei
 Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni;
 
 5.
 
-ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di tasse
+ordinanza del DFE dell’8 marzo 199923 concernente la riscossione di tasse
 per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche;
 
 6.
 
-ordinanza del DFE dell’8 marzo 199914 concernente la riscossione di una
+ordinanza del DFE dell’8 marzo 199924 concernente la riscossione di una
 tassa minima per le garanzie dei rischi delle esportazioni.
 
+[RU 1998 1624, 2000 187 art. 21 n. 10]
+[RU 2002 4347]
+[RU 1999 617]
+[RU 2002 2782, 2004 1269]
+[RU 1999 1542]
+[RU 1999 1543]
+
+9
+
+946.101
 Art. 30
+
+Commercio con l’estero
 
 Modifica del diritto previgente
 
-...15
+...25
 Art. 31
 
 Disposizioni transitorie
@@ -592,7 +672,7 @@ all’ASRE. L’ASRE può accordare aumenti del valore della commessa e altre mo
 il regime del diritto previgente e la cui validità non è ancora scaduta al momento
 dell’entrata in vigore della LARE, contratti di assicurazione di portata corrispondente alle assicurazioni date, sempre che le circostanze non abbiano subito cambiamenti
 importanti. L’ASRE tratta tali contratti secondo la legge federale del 26 settembre
-195816 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
+195826 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
 chieda che sia concluso un contratto conformemente al nuovo diritto.
 Art. 32
 
@@ -609,26 +689,13 @@ Art. 33
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
-11
-12
-13
-14
-15
-16
 
-[RU 1999 617]
-[RU 2002 2782, 2004 1269]
-[RU 1999 1542]
-[RU 1999 1543]
+25
+26
+
+10
+
 Le mod. possono essere consultate alla RU 2006 4403 e 4703.
 [RU 1959 385, 1973 1024, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
 RU 2006 1801 art. 37 cpv. 1]. Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i
 rischi delle esportazioni (RS 946.10).
-
-9
-
-946.101
-
-10
-
-Commercio con l'estero
