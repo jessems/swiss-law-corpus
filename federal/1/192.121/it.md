@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/861"
 title: "Ordinanza del 7 dicembre 2007 relativa alla legge federale sui privilegi, le immunità e le facilitazioni, nonché sugli aiuti finanziari accordati dalla Svizzera quale Stato ospite (Ordinanza sullo Stato ospite, OSOsp)"
 short: "OSOsp"
 lang: "it"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20130715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20130715-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/861/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-861-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sui privilegi, le immunità
 e le facilitazioni, nonché sugli aiuti finanziari accordati
 dalla Svizzera quale Stato ospite*
 (Ordinanza sullo Stato ospite, OSOsp)
-del 7 dicembre 2007 (Stato 15 luglio 2013)
+del 7 dicembre 2007 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 33 della legge del 22 giugno 20071 sullo Stato ospite (LSO),
@@ -58,6 +58,7 @@ Definizione di missione permanente o altra rappresentanza presso
 organizzazioni intergovernative
 
 Per missione permanente o altra rappresentanza presso organizzazioni intergovernative si intendono segnatamente:
+
 RU 2007 6657
 *
 I termini che designano le persone s’applicano parimenti alle donne ed agli uomini.
@@ -144,7 +145,7 @@ RS 0.191.01
 RS 0.191.02
 RS 0.191.2
 
-Ordinanza sullo Stato ospite
+O sullo Stato ospite
 
 192.121
 
@@ -299,7 +300,7 @@ il DFAE e il beneficiario istituzionale interessato, conformemente agli usi dipl
 
 4
 
-Ordinanza sullo Stato ospite
+O sullo Stato ospite
 
 Art. 10
 
@@ -427,8 +428,8 @@ l’esenzione dalle imposte dirette sugli stipendi, le rimunerazioni e le indenn
 
 b.
 
-l’esenzione dalle imposte sulle prestazioni in capitale dovute loro per qualsiasi motivo da una cassa pensioni o da un’istituzione di previdenza sociale, al
-momento del loro versamento; per contro non beneficiano dell’esenzione i
+l’esenzione dalle imposte sulle prestazioni in capitale dovute loro per qualsiasi motivo da una cassa pensioni o da un’istituzione di previdenza sociale,
+al momento del loro versamento; per contro non beneficiano dell’esenzione i
 redditi di capitali versati, il patrimonio costituito da tali capitali, nonché le
 rendite e le pensioni che l’organizzazione internazionale quasi intergovernativa paga agli ex-membri del suo personale;
 
@@ -461,7 +462,7 @@ in funzione delle condizioni di ogni singolo caso.
 
 6
 
-Ordinanza sullo Stato ospite
+O sullo Stato ospite
 
 Art. 15
 
@@ -502,26 +503,34 @@ e, se richiesto, di un visto.
 2 La domanda di entrata in funzione è inviata al DFAE dal beneficiario istituzionale
 interessato.
 
-Art. 17
+Art. 1714
 
 Condizioni di soggiorno
 
-1 Il DFAE rilascia una carta di legittimazione ai membri del personale dei beneficiari
-
-istituzionali stabiliti in Svizzera che beneficiano di privilegi e immunità e alle persone autorizzate ad accompagnarli. Determina le condizioni di rilascio e i diversi tipi
-di carte di legittimazione.
-2 La competente autorità cantonale di polizia degli stranieri rilascia una carta di
-
-soggiorno di diritto ordinario conformemente alla legislazione vigente alle persone
-chiamate in veste ufficiale che beneficiano soltanto di esenzioni fiscali e alle persone
-autorizzate ad accompagnarle.
+1 Il DFAE rilascia una carta di legittimazione alle persone seguenti:
 
 12
 13
 
+14
+
+a.
+
+ai membri del personale dei beneficiari istituzionali stabiliti in Svizzera che
+beneficiano di privilegi e immunità e alle persone autorizzate ad accompagnarli;
+
+b.
+
+ai membri del personale dei beneficiari istituzionali stabiliti in Svizzera che
+non beneficiano di immunità e alle persone autorizzate ad accompagnarli se
+al beneficiario istituzionale è stata accordata l’esenzione dalle prescrizioni in
+materia di soggiorno in Svizzera ai sensi dell’articolo 3 capoverso 1 lettera i
+
 RS 192.126
 Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
 lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5063).
 
 7
 
@@ -529,15 +538,19 @@ lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità 
 
 Organizzazioni internazionali
 
+LSO e se le persone interessate non hanno la cittadinanza svizzera e non
+sono, al momento dell’impiego, titolari di un permesso di dimora, di un
+permesso di domicilio o di un permesso per frontalieri in corso di validità.
+2 Il DFAE determina le altre condizioni di rilascio e i diversi tipi di carte di legittimazione.
 3 La carta di legittimazione del DFAE serve da carta di soggiorno in Svizzera, attesta
 
-i privilegi e le immunità di cui beneficia il suo titolare ed esenta quest’ultimo
-dall’obbligo del visto per la durata delle sue funzioni.
+gli eventuali privilegi e immunità di cui beneficia il suo titolare ed esenta
+quest’ultimo dall’obbligo del visto per la durata delle sue funzioni.
 4 Le persone beneficiarie titolari di una carta di legittimazione del DFAE che non
 
 hanno la cittadinanza svizzera sono esenti dall’obbligo di annunciarsi alle autorità
 cantonali competenti in materia di controllo degli abitanti. Esse possono nondimeno
-annunciarsi volontariamente.14
+annunciarsi volontariamente.
 Art. 18
 
 Condizioni di lavoro
@@ -567,7 +580,19 @@ del personale del beneficiario istituzionale non sottostanno a detta legislazion
 svizzera, il beneficiario istituzionale determina le modalità di protezione sociale
 applicabili al suo personale conformemente al diritto internazionale e attua il suo
 regime di assicurazioni sociali.
+
+15
+
+8
+
+Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
+lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+
+O sullo Stato ospite
+
 Art. 20
+
+192.121
 
 Persone autorizzate ad accompagnare
 
@@ -578,20 +603,7 @@ godono degli stessi privilegi, immunità e facilitazioni del titolare principale
 accompagnano, se vivono in comunione domestica con lo stesso:
 a.
 
-14
-15
-
-8
-
 il coniuge del titolare principale;
-Nuovo testo giusta il n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013
-(RU 2013 2107).
-Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
-lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
-
-Ordinanza sullo Stato ospite
-
-192.121
 
 b.
 
@@ -655,17 +667,38 @@ f.
 altre persone che sono interamente a carico del titolare principale, a titolo
 eccezionale, se non possono essere affidate a terzi nel loro Stato d’origine
 (casi di forza maggiore).
-
 9
 
 192.121
 
 Organizzazioni internazionali
 
+2bis Un’esenzione dall’obbligo di comunione domestica con il titolare principale può
+essere accordata:
+
+a.
+
+alle persone di cui al capoverso 1 lettere d ed e, e capoverso 2 lettere c e d:
+se hanno il loro domicilio all’estero a fini di studio;
+
+b.
+
+alle persone di cui ai capoversi 1 e 2: su richiesta del beneficiario istituzionale interessato e per la durata massima di un anno, se il titolare principale impiegato da un beneficiario istituzionale ai sensi dell’articolo 2 capoverso 1
+lettere a, b e i LSO si reca, per ragioni professionali, in un luogo d’impiego
+in cui la presenza continua della famiglia non è possibile o non è auspicabile
+per ragioni di sicurezza e se per tale ragione la famiglia deve rinunciare a
+una comunione domestica;
+
+c.
+
+alle persone di cui al capoverso 1 lettere a e b: se è in corso un’azione di divorzio, un’azione di separazione, una procedura a tutela dell’unione coniugale o un’azione di scioglimento giudiziale dell’unione domestica registrata
+del titolare principale; in tale periodo la comunione domestica non è più necessaria neppure per i figli secondo il capoverso 1 lettere d ed e, se la persona di cui al capoverso 1 lettere a e b ne ha la custodia, né per i figli secondo
+il capoverso 2 lettere c e d; sono fatte salve le disposizioni previste dal diritto svizzero in materia fiscale.16
+
 3 I domestici privati possono essere autorizzati dal DFAE ad accompagnare il titola-
 
-re principale se adempiono le condizioni previste nell’ordinanza del 6 giugno 201116
-sui domestici privati.17
+re principale se adempiono le condizioni previste nell’ordinanza del 6 giugno 201117
+sui domestici privati.18
 4 Le domande volte ad autorizzare le persone menzionate nel presente articolo ad
 
 accompagnare il titolare principale devono essere presentate prima dell’entrata in
@@ -684,7 +717,26 @@ ufficiale
 
 in linea di principio, esercitare le loro funzioni ufficiali a tempo pieno. Sono fatte
 salve le disposizioni speciali applicabili ai consoli onorari in virtù della Convenzione
-di Vienna del 24 aprile 196318 sulle relazioni consolari e quelle che si applicano alle
+di Vienna del 24 aprile 196319 sulle relazioni consolari e quelle che si applicano alle
+
+16
+17
+18
+
+19
+
+10
+
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5063).
+RS 192.126
+Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
+lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
+RS 0.191.02
+
+O sullo Stato ospite
+
+192.121
+
 persone le cui funzioni sono limitate a un mandato particolare, quali gli avvocati che
 partecipano ai procedimenti davanti ai tribunali internazionali o ai tribunali arbitrali.
 2 Le persone chiamate in veste ufficiale possono, a titolo eccezionale, essere autoriz-
@@ -701,27 +753,39 @@ commerciale.
 
 non beneficia di nessun privilegio o immunità in relazione a tale attività. Essa non
 beneficia segnatamente dell’immunità di giurisdizione penale, civile o amministrativa e dell’immunità di esecuzione se si tratta di una causa concernente l’attività
-lucrativa accessoria. La persona chiamata in veste ufficiale sottostà al diritto svizzero per quanto concerne l’attività lucrativa accessoria; essa sottostà in particolare alla
-legislazione svizzera sulla sicurezza sociale e i redditi dell’attività lucrativa accessoria sono imponibili in Svizzera, fatte salve le disposizioni contrarie di convenzioni
-bilaterali di doppia imposizione o di convenzioni di sicurezza sociale.
+lucrativa accessoria.20
+5 La persona chiamata in veste ufficiale sottostà al diritto svizzero per quanto con-
 
-16
-17
+cerne l’attività lucrativa accessoria; essa sottostà in particolare, per tale attività, e
+fatte salve le disposizioni contrarie di convenzioni di sicurezza sociale, alla legislazione svizzera relativa:
+a.
 
-18
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
 
-10
+b.
 
-RS 192.126
-Nuovo testo giusta l’all. all’O del 6 giu. 2011 sulle condizioni di entrata, di soggiorno e di
-lavoro dei domestici privati delle persone beneficiarie di privilegi, immunità e facilitazioni, in vigore dal 1° lug. 2011 (RU 2011 2425).
-RS 0.191.02
+all’assicurazione contro gli infortuni;
 
-Ordinanza sullo Stato ospite
+c.
 
+alle indennità di perdita di guadagno;
+
+d.
+
+agli assegni familiari;
+
+e.
+
+all’assicurazione contro la disoccupazione; e
+
+f.
+
+all’assicurazione maternità.21
+
+6 I redditi dell’attività lucrativa accessoria sono imponibili in Svizzera, fatte salve le
+
+disposizioni contrarie di convenzioni bilaterali di doppia imposizione.22
 Art. 22
-
-192.121
 
 Accesso facilitato al mercato del lavoro delle persone autorizzate ad
 accompagnare il titolare principale
@@ -733,7 +797,21 @@ vivono in comunione domestica con esso:
 
 a.
 
+20
+21
+22
+
 il coniuge del titolare principale ai sensi dell’articolo 20 capoverso 1 lettera a;
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5063).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5063).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5063).
+
+11
+
+192.121
+
+Organizzazioni internazionali
 
 b.
 
@@ -777,19 +855,51 @@ titolare del permesso Ci ha ottenuto dalle competenti autorità le necessarie au
 4 Le persone di cui al capoverso 1 che esercitano un’attività lucrativa in Svizzera
 
 sottostanno, per tale attività, al diritto svizzero. Non beneficiano in particolare di
-nessun privilegio o immunità, sottostanno alla legislazione svizzera sulla sicurezza
-sociale e i redditi dell’attività lucrativa sono imponibili in Svizzera, fatte salve le
+nessun privilegio o immunità nel quadro di questa attività.23
+5 Fatte salve le disposizioni contrarie di convenzioni di sicurezza sociale, sottostanno
+alla legislazione svizzera relativa:
 
-11
+23
+
+12
+
+a.
+
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
+
+b.
+
+all’assicurazione contro gli infortuni;
+
+c.
+
+alle indennità di perdita di guadagno;
+
+d.
+
+agli assegni familiari;
+
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5063).
+
+O sullo Stato ospite
+
+e.
+
+all’assicurazione contro la disoccupazione; e
+
+f.
+
+all’assicurazione maternità.24
 
 192.121
 
-Organizzazioni internazionali
+6 I redditi dell’attività lucrativa accessoria sono imponibili in Svizzera, fatte salve le
 
-disposizioni contrarie di convenzioni bilaterali di doppia imposizione o di convenzioni di sicurezza sociale.
-5 Il DFAE disciplina le altre modalità di attuazione d’intesa con l’Ufficio federale
+disposizioni contrarie di convenzioni bilaterali di doppia imposizione.25
+7 Per il resto il DFAE disciplina le modalità di attuazione d’intesa con la Segreteria
 
-della migrazione.
+di Stato della migrazione.26
 
 Capitolo 4:
 Modalità di conferimento dei privilegi, delle immunità e delle
@@ -833,7 +943,9 @@ seguenti, alle persone chiamate in veste ufficiale presso gli stessi e alle pers
 autorizzate ad accompagnare queste ultime mediante la conclusione di un accordo
 tra il Consiglio federale e il beneficiario istituzionale:
 
-12
+24
+25
+26
 
 a.
 
@@ -842,6 +954,17 @@ le organizzazioni intergovernative;
 b.
 
 le istituzioni internazionali;
+
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5063).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5063).
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5063).
+
+13
+
+192.121
+
+Organizzazioni internazionali
 
 c.
 
@@ -858,10 +981,6 @@ i tribunali internazionali;
 f.
 
 i tribunali arbitrali.
-
-Ordinanza sullo Stato ospite
-
-192.121
 
 3 I privilegi, le immunità e le facilitazioni sono accordati ai beneficiari istituzionali
 
@@ -923,15 +1042,15 @@ norma, superare 200 m2.
 4 Il DFAE può stabilire condizioni per l’acquisto di un fondo. Può segnatamente
 
 esigere la reciprocità se l’acquisto è effettuato da uno Stato estero per le necessità
-ufficiali della sua missione diplomatica, dei suoi posti consolari o delle sue missioni
-permanenti presso organizzazioni intergovernative in Svizzera.
+14
 
-13
+O sullo Stato ospite
 
 192.121
-Art. 26
 
-Organizzazioni internazionali
+ufficiali della sua missione diplomatica, dei suoi posti consolari o delle sue missioni
+permanenti presso organizzazioni intergovernative in Svizzera.
+Art. 26
 
 Decisione
 
@@ -985,19 +1104,19 @@ Capitolo 7: Organizzazioni internazionali non governative
 Art. 29
 L’organizzazione internazionale non governativa (OING) che desidera beneficiare
 delle misure previste dalla legislazione federale, in particolare delle esenzioni fiscali
-menzionate nella legge federale del 14 dicembre 199019 sull’imposta federale diretta
-e delle facilitazioni in materia di impiego di personale straniero previste dalla legislazione svizzera, deve adempiere le condizioni poste dalla legge applicabile e
-indirizzare la sua domanda all’autorità competente designata dalla legge applicabile.
-
-19
-
-14
+menzionate nella legge federale del 14 dicembre 199027 sull’imposta federale diretta
+27
 
 RS 642.11
 
-Ordinanza sullo Stato ospite
+15
 
 192.121
+
+Organizzazioni internazionali
+
+e delle facilitazioni in materia di impiego di personale straniero previste dalla legislazione svizzera, deve adempiere le condizioni poste dalla legge applicabile e
+indirizzare la sua domanda all’autorità competente designata dalla legge applicabile.
 
 Capitolo 8: Competenze del DFAE
 Art. 30
@@ -1049,6 +1168,12 @@ all’estero di beneficiare degli stessi privilegi, immunità e facilitazioni ac
 
 2 Il DFAE regola la ripartizione interna delle competenze.
 
+16
+
+O sullo Stato ospite
+
+192.121
+
 Capitolo 9: Disposizioni finali
 Art. 31
 
@@ -1061,7 +1186,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-15
+17
 
 192.121
 
@@ -1072,10 +1197,10 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…20
+…28
 
-20
+28
 
-16
+18
 
 Le mod. possono essere consultate alla RU 2007 6657.
