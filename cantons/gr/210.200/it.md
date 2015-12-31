@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49250/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49251/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9292"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.200
 
 Legge d'introduzione al Codice svizzero delle obbligazioni1)
-del 20 ottobre 2004 (stato 1 gennaio 2011)
+del 20 ottobre 2004 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
@@ -70,13 +70,13 @@ Garanzia nel commercio del bestiame
 La o il presidente del tribunale distrettuale nella cui giurisdizione si trova l'animale,
 è competente per la conduzione della procedura preliminare.
 2
-Per il resto la procedura si conforma alle prescrizioni della Confederazione, del Codice di procedura civile1) e della legislazione cantonale d'applicazione 2). *
+Per il resto la procedura si conforma alle prescrizioni della Confederazione, del Codice di procedura civile2) e della legislazione cantonale d'applicazione 3). *
 Art. 6 *
 
 Incanto pubblico
 1. Direttore ufficiale
 1
-L'incanto pubblico deve essere diretto dal presidente di circolo oppure da un dipendente del circolo da lui designato.
+L'incanto pubblico deve essere diretto dal presidente della regione oppure da un dipendente della regione da lui designato. *
 2
 Chi dirige l'incanto nomina una persona idonea per la tenuta del verbale.
 Art. 6a *
@@ -94,8 +94,8 @@ deve dare lettura delle condizioni d'asta prima dell'inizio dell'incanto.
 2
 Durante l'incanto, le condizioni d'asta devono essere esposte affinché tutti ne possano prendere visione.
 3
-L'Ufficio di circolo è competente per la comunicazione all'ufficiale del registro
-fondiario dell'aggiudicazione dell'incanto di un fondo (art. 235 cpv. 2).
+La regione è competente per la comunicazione all'ufficiale del registro fondiario
+dell'aggiudicazione dell'incanto di un fondo (art. 235 cpv. 2). *
 Art. 6c *
 4. Verbale
 1
@@ -108,8 +108,8 @@ l'oggetto venduto;
 nome di chi ha venduto;
 4.
 le condizioni d'asta;
-1)
 2)
+3)
 
 2
 
@@ -125,7 +125,7 @@ nome dell'acquirente.
 In caso di incanti di fondi l'acquirente deve aggiungere di proprio pugno il proprio
 nome.
 3
-Il verbale dell'incanto va sottoscritto dal direttore d'asta e dal verbalista e poi depo sitato presso l'ufficio di circolo.
+Il verbale dell'incanto va sottoscritto dal direttore d'asta e dal verbalista e poi depo sitato presso la regione. *
 Art. 6d *
 5. Ulteriori disposizioni
 1
@@ -140,10 +140,8 @@ Donazione
 di donazione dopo la morte del donatore (art. 246 cpv. 2):
 1.
 la sovrastanza comunale, se l'onere è di interesse pubblico del comune;
-2.
-il consiglio di circolo, se l'onere è di interesse pubblico del circolo;
-3.
-il Governo, se l'onere è nell'interesse di più comuni, di più circoli o del Cantone.
+2. * il comitato regionale o la conferenza dei sindaci, se l'onere è di interesse pub blico della regione;
+3. * il Governo, se l'onere è nell'interesse di più comuni, di più regioni o del Cantone.
 Art. 8 *
 Locazione e affitto
 1
@@ -282,6 +280,11 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 6
 
@@ -305,6 +308,11 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -326,6 +334,11 @@ Art. 8
 Art. 14b cpv. 2
 Art. 14e cpv. 2
 Art. 14f
+Art. 6 cpv. 1
+Art. 6b cpv. 3
+Art. 6c cpv. 3
+Art. 7 cpv. 1, 2.
+Art. 7 cpv. 1, 3.
 
 Cambiamento
 prima versione
@@ -347,6 +360,11 @@ revisione totale
 modifica
 abrogazione
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2010, 2488
@@ -361,6 +379,11 @@ Rimando AGS
 2010, 2488
 2010, 2488
 2010, 2488
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 210.200
 
@@ -372,10 +395,15 @@ Art. 2
 Art. 3
 Art. 5 cpv. 2
 Art. 6
+Art. 6 cpv. 1
 Art. 6a
 Art. 6b
+Art. 6b cpv. 3
 Art. 6c
+Art. 6c cpv. 3
 Art. 6d
+Art. 7 cpv. 1, 2.
+Art. 7 cpv. 1, 3.
 Art. 8
 Art. 14a
 Art. 14b
@@ -393,10 +421,15 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 16.06.2010
 16.06.2010
+13.01.2015
 16.06.2010
+13.01.2015
 16.06.2010
+13.01.2015
+13.01.2015
 16.06.2010
 16.02.2010
 16.02.2010
@@ -414,10 +447,15 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 01.01.2011
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
+01.01.2016
 01.01.2011
 01.09.2010
 01.09.2010
@@ -435,10 +473,15 @@ abrogazione
 abrogazione
 modifica
 revisione totale
+modifica
 introduzione
 introduzione
+modifica
 introduzione
+modifica
 introduzione
+modifica
+modifica
 revisione totale
 introduzione
 introduzione
@@ -455,10 +498,15 @@ Rimando AGS
 2010, 2488
 2010, 2488
 2010, 2488
+2015-005
 2010, 2488
 2010, 2488
+2015-005
 2010, 2488
+2015-005
 2010, 2488
+2015-005
+2015-005
 2010, 2488
 2010, 2488
 2010, 2488
