@@ -4,8 +4,8 @@ sr: "813.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 lang: "en"
-version: "2015-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20151117/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20151117-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,6 +20,7 @@ Biocidal Products
 of 18 May 2005 (Status as of 1 September 2015)
 
 Please note: this translation does not yet include the amendments of 01.01.2016
+Please note: this translation does not yet include the amendments of 01.02.2016
 
 The Swiss Federal Council,
 based on the Chemicals Act of 15 December 20001 (ChemA),
@@ -45,8 +46,6 @@ a Member State of the European Union (EU) or the European Free
 Trade Association (EFTA) and of Union authorisations, and including
 parallel trade in biocidal products,
 2. the authorisation procedures,
-3. the protection and use of owners’ data from previous applications for
-the benefit of subsequent applicants,
 
 AS 2005 2821
 1
@@ -67,9 +66,12 @@ Amended by No I of the Ordinance of 20 June 2014, in force since 15 July 2014
 
 Chemicals
 
+3.
 4.
 b.
 
+the protection and use of owners’ data from previous applications for
+the benefit of subsequent applicants,
 classification, packaging, labelling and the safety data sheet;
 
 particular aspects of the handling of biocidal products and treated articles.
@@ -126,8 +128,7 @@ international treaties
 
 1 Where it is empowered to do so under this Ordinance, the Federal Department of
 
-Home Affairs (FDHA), in consultation with the Federal Department of the Environment, Transport, Energy and Communications (DETEC) and the Federal Department of Economic Affairs, Education and Research (EAER), shall make changes
-6
+Home Affairs (FDHA), in consultation with the Federal Department of the Envi6
 7
 8
 9
@@ -150,6 +151,7 @@ Biocidal Products Ordinance
 
 813.12
 
+ronment, Transport, Energy and Communications (DETEC) and the Federal Department of Economic Affairs, Education and Research (EAER), shall make changes
 to provisions of this Ordinance concerning the authorisation and placing on the
 market of biocidal products in order to take scientific and technical progress into
 account.
@@ -199,10 +201,6 @@ b.
 product type means one of the categories of biocidal products specified in
 Annex 10;
 
-c.
-
-manufacturer means any natural or legal person who, by way of profession
-or trade, manufactures or extracts substances or preparations.
 Regulation (EU) No 528/2012 of the European Parliament and of the Council of 22 May
 2012 concerning the making available on the market and use of biocidal products,
 OJ L 167 of 27 June 2012, p. 1; last amended by Regulation (EU) No 334/2014, OJ L 103
@@ -216,8 +214,12 @@ Amended by No I of the Ordinance of 20 June 2014, in force since 15 July 2014
 3
 
 813.12
+c.
 
 Chemicals
+
+manufacturer means any natural or legal person who, by way of profession
+or trade, manufactures or extracts substances or preparations.
 
 2 In addition, in this Ordinance:
 
@@ -272,11 +274,11 @@ by Regulation (EU) No 519/2012, OJ L 159 of 20 June 2012, p. 1.
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
-1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30 December
-2006, p. 1; last amended by Regulation (EU) No 474/2014, OJ L 136 of 9 May 2014, p.
-19.
+1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Direc-
 
 Biocidal Products Ordinance
+
+22
 
 813.12
 
@@ -342,10 +344,9 @@ l.
 
 Union authorisation means an authorisation granted by the European Commission for the placing on the market of a biocidal product in the territory of
 the EU;
-
-m. nanomaterial means a natural or manufactured active substance or nonactive substance containing particles, in an unbound state or as an aggregate
-22
-
+tives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30 December
+2006, p. 1; last amended by Regulation (EU) No 474/2014, OJ L 136 of 9 May 2014, p.
+19.
 See footnote to Art. 1b para. 3.
 
 5
@@ -354,6 +355,7 @@ See footnote to Art. 1b para. 3.
 
 Chemicals
 
+m. nanomaterial means a natural or manufactured active substance or nonactive substance containing particles, in an unbound state or as an aggregate
 or as an agglomerate and where, for 50% or more of the particles in the
 number size distribution, one or more external dimensions are in the size
 range 1–100 nm; fullerenes, graphene flakes and single-wall carbon nanotubes with one or more external dimensions below 1 nm are deemed to be
@@ -4470,8 +4472,8 @@ CAS No: 67375-30-8
 
 Aluminium phosphide
 Aluminium
-EC no.: 244-088-0
 phosphide
+EC no.: 244-088-0
 releasing phos- CAS no.: 20859-73-8
 phine
 
