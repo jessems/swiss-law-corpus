@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.200"
 title: "Gesetz über die Gemeinde- und Kirchensteuern"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51168/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.200
 
 Legge sulle imposte comunali e di culto (LImpCC)
-del 31 agosto 2006 (stato 1 gennaio 2013)
+del 31 agosto 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visti gli art. 31 e 94 della Costituzione cantonale2),
@@ -208,8 +208,7 @@ b)
 il Cantone ed i suoi istituti dipendenti;
 c)
 gli istituti autonomi cantonali per fondi destinati direttamente a scopi pubblici;
-d)
-il distretto, il circolo, il comune (con i suoi istituti) e il comune patriziale per
+d) * il distretto, la regione, il comune (con i suoi istituti) e il comune patriziale per
 fondi nel proprio territorio;
 e)
 le Chiese riconosciute dallo Stato ed i loro comuni parrocchiali, nonché le
@@ -525,6 +524,7 @@ Decisione
 31.08.2012
 31.08.2012
 31.08.2012
+13.01.2015
 
 Entrata in vigore
 01.01.2007
@@ -532,6 +532,7 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 
 Elemento
 atto normativo
@@ -539,6 +540,7 @@ Art. 4 cpv. 5
 Art. 8 cpv. 2, b)
 Art. 9 cpv. 1, b)
 Art. 21 cpv. 4
+Art. 11 cpv. 1, d)
 
 Cambiamento
 prima versione
@@ -546,9 +548,10 @@ introduzione
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
--
+2015-005
 
 11
 
@@ -560,6 +563,7 @@ atto normativo
 Art. 4 cpv. 5
 Art. 8 cpv. 2, b)
 Art. 9 cpv. 1, b)
+Art. 11 cpv. 1, d)
 Art. 21 cpv. 4
 
 12
@@ -569,6 +573,7 @@ Decisione
 31.08.2012
 31.08.2012
 31.08.2012
+13.01.2015
 31.08.2012
 
 Entrata in vigore
@@ -576,6 +581,7 @@ Entrata in vigore
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 01.01.2013
 
 Cambiamento
@@ -584,6 +590,8 @@ introduzione
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
+2015-005
 -
