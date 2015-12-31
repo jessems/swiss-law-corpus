@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/117317/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/117326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.111
 
 Naturschutzverordnung (NSchV)
-vom 10.11.1993 (Stand 01.07.2012)
+vom 10.11.1993 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992 1) und
@@ -26,9 +26,7 @@ beschliesst:
 1 Erläuterung von Begriffen
 Art. 1
 1
-Die wichtigsten im Naturschutzgesetz3) und in dieser Verordnung verwendeten
-Begriffe werden im rechtlich nicht bindenden Anhang 3 zu dieser Verordnung
-erläutert.
+Die wichtigsten im Naturschutzgesetz3) und in dieser Verordnung verwendeten Begriffe werden im rechtlich nicht bindenden Anhang 3 zu dieser Verordnung erläutert.
 
 2 Schutz von Biotopen und Objekten
 2.1 Allgemeines
@@ -64,9 +62,9 @@ BSG 426.11
 1993 d 653 | f 684
 2)
 
-2
-
 426.111
+
+2
 
 2
 
@@ -129,7 +127,6 @@ Geschützte Gebiete sind als solche zu markieren.
 2)
 
 Die ANF erlässt die erforderlichen Weisungen. *
-
 Aufgehoben durch Strassenverkehrsverordnung vom 20. 10. 2004, BSG 761.111
 BSG 767.1
 
@@ -188,14 +185,13 @@ an besonderen Orientierungsversammlungen diese Unterlagen zur Diskussion gestell
 Im Rahmen der Mitwirkung können Einwendungen erhoben und Anregungen
 unterbreitet werden. Sie sind der Volkswirtschaftsdirektion in Form des Gesprächs-, des Versammlungsprotokolls oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Die Gesprächsprotokolle sind nicht öffentlich. *
 
-4
-
 426.111
 
 4
 
-Vorbehalten bleiben die Verhandlungen über die Zustimmung zur Unterschutzstellung oder einen Vertragsabschluss sowie über allfällige Entschädigungen
-und Abgeltungen.
+4
+
+Vorbehalten bleiben die Verhandlungen über die Zustimmung zur Unterschutzstellung oder einen Vertragsabschluss sowie über allfällige Entschädigungen und Abgeltungen.
 Art. 9
 Publikationen *
 1
@@ -212,8 +208,10 @@ Beginn und Ende der Auflagefrist sowie
 d
 die Möglichkeit zur Einsprache und der Kreis der Einspracheberechtigten.
 2
-Der Schutzbeschluss nach Artikel 40 des Gesetzes ist im Amtsblatt und im
-amtlichen Anzeiger zu veröffentlichen. *
+Der Hinweis auf den Schutzbeschluss nach Artikel 40 des Gesetzes ist unter
+Angabe der Gebietsbezeichnung oder der Parzellennummern im Amtsblatt und
+im amtlichen Anzeiger zu veröffentlichen. Die ausführliche Publikation erfolgt
+im Internet auf der Homepage der ANF. *
 Art. 10
 Verzeichnis der Naturschutzgebiete und -objekte
 1
@@ -221,8 +219,8 @@ Die ANF führt ein öffentlich zugängliches Verzeichnis der geschützten Gebiet
 von nationaler, regionaler und lokaler Bedeutung sowie der Objekte von nationaler und regionaler Bedeutung. *
 2
 
-Die Gemeinden melden ihre Unterschutzstellungen der ANF und stellen ihr die
-verlangten Unterlagen zur Verfügung. *
+Die Gemeinden melden ihre Unterschutzstellungen der ANF und stellen ihr
+die verlangten Unterlagen zur Verfügung. *
 
 2.3 Besondere Schutzzonen
 Art. 11
@@ -239,14 +237,14 @@ Gewässer
 1
 Fliessgewässer dürfen nicht eingedolt oder überdeckt werden, nach Möglichkeit sind ihre natürlichen Läufe beizubehalten und eingedolte oder überdeckte
 Gewässer freizulegen.
-2
-
-Gewässerverbauungen und -korrekturen sind möglichst naturnah auszuführen.
 
 5
 
 426.111
 
+2
+
+Gewässerverbauungen und -korrekturen sind möglichst naturnah auszuführen.
 3
 
 Das Nähere regeln das Bundesgesetz über den Schutz der Gewässer 1), das
@@ -286,11 +284,7 @@ Pflege der Hecken und Feldgehölze
 1
 Eine dem Schutzzweck entsprechende Pflege und Nutzung von Hecken und
 Feldgehölzen, insbesondere das periodische Auslichten, ist gestattet.
-2
 
-Innerhalb von drei Jahren darf höchstens die Hälfte einer Hecke oder eines
-Feldgehölzes auf den Stock gesetzt werden, der gleiche Abschnitt jedoch frühestens wieder nach fünf Jahren. Grössere Bäume sind so lange wie möglich zu
-erhalten.
 1)
 2)
 3)
@@ -299,21 +293,27 @@ SR 814.20
 SR 923.0
 BSG 751.11
 
-6
-
 426.111
 
+6
+
+2
+
+Innerhalb von drei Jahren darf höchstens die Hälfte einer Hecke oder eines
+Feldgehölzes auf den Stock gesetzt werden, der gleiche Abschnitt jedoch frühestens wieder nach fünf Jahren. Grössere Bäume sind so lange wie möglich
+zu erhalten.
 Art. 17
 Pflege der Ufervegetation
 1
-Für die Pflege der uferbegleitenden Gehölze gelten sinngemäss die Vorschriften für die Pflege von Hecken und Feldgehölzen. Die übrige Ufervegetation einschliesslich Auen sind so zu pflegen, dass sie als Biotope erhalten bleiben und
-ihren Artenreichtum beibehalten.
+Für die Pflege der uferbegleitenden Gehölze gelten sinngemäss die Vorschriften für die Pflege von Hecken und Feldgehölzen. Die übrige Ufervegetation
+einschliesslich Auen sind so zu pflegen, dass sie als Biotope erhalten bleiben
+und ihren Artenreichtum beibehalten.
 Art. 18
 Abbrennen
 1
 Das Abbrennen von Böschungen, Feldrainen und Weiden ist verboten.
 
-3 Artenschutz
+3 Artenvielfalt *
 3.1 Schutz der einheimischen Pflanzen
 Art. 19
 Unbedingt geschützte Blüten- und Farnpflanzen
@@ -388,22 +388,24 @@ Die ANF kann Ausnahmen zu wissenschaftlichen oder pädagogischen
 Zwecken bewilligen. *
 4
 
-Sonderbewilligungen dürfen nicht erteilt werden, wenn der Fortbestand der Art
-in der betreffenden Gegend bedroht ist oder wenn keine Gewähr für das Einhalten der Auflagen und Bedingungen besteht.
+Sonderbewilligungen dürfen nicht erteilt werden, wenn der Fortbestand der
+Art in der betreffenden Gegend bedroht ist oder wenn keine Gewähr für das
+Einhalten der Auflagen und Bedingungen besteht.
 5
 
 Keiner Sonderbewilligung bedarf das Graben von bis zu 100 kg Wurzeln des
 gelben Enzians pro Person und Saison.
 
-8
-
-426.111
-
 3.3 Schutz der einheimischen Tiere
 Art. 25
 Geschützte Tierarten
 1
-Zusätzlich zu den durch die Jagdgesetzgebung erfassten Säugetieren und Vögeln gelten die in Anhang 2 aufgeführten Tierarten als geschützt.
+Die in Anhang 2 aufgeführten Tierarten gelten als geschützt. *
+
+426.111
+
+8
+
 Art. 26
 Inhalt des Schutzes
 1
@@ -416,7 +418,8 @@ d
 zu fangen, zu verletzen oder zu töten;
 ihre Eier, Larven, Puppen sowie ihre Nester zu beschädigen oder wegzunehmen;
 ihre Brutstätten oder bevorzugten Aufenthaltsorte zu stören oder zu beschädigen;
-lebend oder tot mitzuführen, zu versenden, anzubieten, auszuführen, anderen zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei
+lebend oder tot mitzuführen, zu versenden, anzubieten, auszuführen,
+anderen zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei
 solchen Handlungen mitzuwirken; dies gilt auch für die Eier, Larven, Puppen und Nester dieser Tiere.
 
 Art. 27
@@ -428,9 +431,9 @@ Lehrzwecken bewilligen. Die Bewilligung kann örtlich und zeitlich beschränkt
 werden. *
 2
 
-Es kann für technische Eingriffe in Brutstätten oder bevorzugte Aufenthaltsorte
-Ausnahmebewilligungen erteilen, wenn die Eingriffe standortgebunden sind und
-einem überwiegenden Bedürfnis entsprechen. Die Verursacherin bzw. der Verursacher ist zu verpflichten, die erforderlichen Schutz-, Ersatz- oder Wiederherstellungsmassnahmen zu treffen.
+Es kann für technische Eingriffe in Brutstätten oder bevorzugte Aufenthaltsorte Ausnahmebewilligungen erteilen, wenn die Eingriffe standortgebunden sind
+und einem überwiegenden Bedürfnis entsprechen. Die Verursacherin bzw. der
+Verursacher ist zu verpflichten, die erforderlichen Schutz-, Ersatz- oder Wiederherstellungsmassnahmen zu treffen.
 3
 
 Der ANF ist die vorübergehende Pflegehaltung von geschwächten oder kranken geschützten Tieren umgehend zu melden. Dauert die Haltung länger als
@@ -438,24 +441,25 @@ fünf Tage oder werden regelmässig Tiere gepflegt, ist eine Halte- und Pflegebe
 4
 
 Vorbehalten bleiben die besonderen Bestimmungen der Gesetzgebung über
-Jagd, Wild- und Vogelschutz.
-
-9
-
-426.111
-
+Jagd, Tier-, Wild- und Vogelschutz. *
 Art. 28
 Bewilligung für Lehrkräfte
 1
-Den Lehrkräften an öffentlichen und privaten Schulen sowie Fachstudentinnen
-und Fachstudenten der Biologie ist es unter den in Absatz 2 genannten Bedingungen gestattet, zu Unterrichts- und Studienzwecken ohne besondere Bewilligung
+Den Lehrkräften an öffentlichen und privaten Schulen sowie Fachstudentinnen und Fachstudenten der Biologie ist es unter den in Absatz 2 genannten
+Bedingungen gestattet, zu Unterrichts- und Studienzwecken ohne besondere
+Bewilligung
 a
+b
 
 einzelne Amphibien und geschützte Insekten zu fangen und vorübergehend zu halten sowie
-b
 eine geringe Menge von Amphibienlaich zu entnehmen.
+
+9
 2
+
+426.111
 Die Befreiung von der Bewilligungspflicht gilt nur, sofern
+
 a
 
 durch den Fang und die Entnahme der Bestand am betreffenden Fundort
@@ -472,6 +476,14 @@ Gezüchtete oder eingeführte Tiere
 Auf Tiere, Eier, Larven oder Puppen, die nachweisbar aus Zuchtbetrieben
 oder aus Gebieten stammen, in denen sie nicht geschützt sind, finden die
 Schutzbestimmungen nach Artikel 26 keine Anwendung.
+
+3.4 Förderung *
+Art. 29a *
+1
+Die ANF fördert die Artenvielfalt unter besonderer Berücksichtigung der gefährdeten Arten.
+2
+
+Sie trägt dabei den Erkenntnissen Rechnung, die der Liste der National Prioritären Arten zugrunde liegen.
 
 4 Verschiedene Bestimmungen
 Art. 30
@@ -491,15 +503,15 @@ Feststellung der Schützwürdigkeit
 Die Person, welche einen Eingriff in ein Biotop vornehmen will, das Gemeinwesen oder die Beschwerdeberechtigten können dessen Schutzwürdigkeit
 durch die zuständige Behörde (Artikel 43 des Gesetzes) beurteilen lassen.
 
-10
-
 426.111
+
+10
 
 2
 
 Erweist sich das Biotop als schutzwürdig und wird der Person aus diesem
-Grunde das Vorhaben untersagt oder die Verweigerung der dafür erforderlichen
-Bewilligung in Aussicht gestellt, so kann sie ihre Rechte im Bewilligungsverfahren geltend machen oder, wenn keines durchgeführt wird, die vorläufige Unterschutzstellung im Sinne von Artikel 44 des Gesetzes verlangen.
+Grunde das Vorhaben untersagt oder die Verweigerung der dafür erforderlichen Bewilligung in Aussicht gestellt, so kann sie ihre Rechte im Bewilligungsverfahren geltend machen oder, wenn keines durchgeführt wird, die vorläufige
+Unterschutzstellung im Sinne von Artikel 44 des Gesetzes verlangen.
 3
 
 Falls erforderlich, verfügt die zuständige Behörde vorläufige Sicherungs- und
@@ -517,9 +529,9 @@ Sie berücksichtigen insbesondere bei der Erteilung von Bewilligungen und bei
 der Mitberichterstattung zu landschaftswirksamen Massnahmen auch die Belange des Naturschutzes.
 3
 
-Als kantonale Fachstelle unterstützt und berät die ANF die anderen Stellen der
-Verwaltung, weist sie auf die Belange des Naturschutzes hin und sorgt für den
-notwendigen Informationsfluss. *
+Als kantonale Fachstelle unterstützt und berät die ANF die anderen Stellen
+der Verwaltung, weist sie auf die Belange des Naturschutzes hin und sorgt für
+den notwendigen Informationsfluss. *
 Art. 33
 Förderung des Naturschutzes
 1
@@ -548,34 +560,36 @@ Gebieten und Objekten von lokaler Bedeutung nebst Musterinventaren Anleitungen f
 426.111
 
 Art. 35
-Fachkommission Naturschutz
+Fachkommission Biodiversität *
 1
-Der Regierungsrat wählt für die Amtsdauer von vier Jahren eine Fachkommission Naturschutz von höchstens elf Mitgliedern und bezeichnet den Präsidenten
-oder die Präsidentin. Die Kommission besteht aus Fachleuten, die sich mit Fragen des Naturschutzes befassen. Die Universität Bern und gesamtkantonale
-Schutzorganisationen müssen angemessen vertreten sein.
+Die Volkswirtschaftsdirektion wählt für eine Amtsdauer von vier Jahren eine
+Fachkommission Biodiversität mit höchstens elf Mitgliedern und bezeichnet die
+Präsidentin oder den Präsidenten. Die Kommission besteht aus verwaltungsexternen Fachleuten, die sich mit Fragen der Biodiversität befassen. *
 2
 
-Die Fachkommission Naturschutz nimmt aus fachlicher Sicht zuhanden der
-Volkswirtschaftsdirektion Stellung zu grundsätzlichen Fragen des Naturschutzes von gesamtkantonaler Bedeutung.
+Die Fachkommission Biodiversität nimmt aus fachlicher Sicht zuhanden des
+Amts für Landwirtschaft und Natur Stellung zu Vollzugsfragen von kantonaler
+Bedeutung betreffend Naturschutz, Agrarökologie und Landschaftsqualität. *
 3
 
-Sie befasst sich mit der Früherkennung von Gefährdungen und der langfristigen Erfolgskontrolle des Naturschutzes. Sie kann der ANF diesbezüglich Konzepte und Programme vorschlagen und steht ihr bei deren Umsetzung beratend
-zur Seite. *
+Je eine Vertretung der ANF und des Inforama nehmen an den Sitzungen mit
+beratender Stimme teil. Die Fachkommission kann weitere verwaltungsinterne
+Fachleute beiziehen. *
 4
 
-Die Kommission bezeichnet das Mitglied, welches das Sekretariat besorgt.
-Die Kosten für die Administration trägt der Staat.
+Die ANF führt das Sekretariat. *
+
 5
 
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Taggelder und Reiseentschädigung der Mitglieder staatlicher
-Kommissionen.
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigung der Mitglieder staatlicher Kommissionen1). *
 Art. 36
 Beiträge an Organisationen
 1
 Unterstützungsbeiträge an Organisationen, die im Interesse des Naturschutzes tätig sind, können im Rahmen der vorhandenen Kredite ausgerichtet werden, falls
 a
 
-sich die Ziele der Organisation an jenen der Naturschutzgesetzgebung orientieren;
+sich die Ziele der Organisation an jenen der Naturschutzgesetzgebung
+orientieren;
 b
 die Organisation im Kanton Bern beheimatet ist und über die nötigen
 Strukturen verfügt;
@@ -584,20 +598,33 @@ Personen mit dem nötigen Fachwissen der Organisation angehören.
 2
 Dem Beitragsgesuch an die ANF sind die Statuten der Organisation, die Personen in der Geschäftsleitung sowie eine Zusammenstellung der Aktivitäten im
 Interesse des Naturschutzes während der beiden letzten Jahre beizulegen. *
+Art. 36a * Behandlung von Fundstücken
+1
+Naturwissenschaftlich bedeutsame Fundstücke sind dem Naturhistorischen
+Museum der Burgergemeinde Bern zur Dokumentation vorzuweisen. Der endgültige Entscheid über die Behandlung dieser Objekte obliegt der ANF.
+
+1)
+
+BSG 152.256
+
+426.111
+
+12
+
+2
+
+Die angemessene Vergütung im Sinne von Artikel 724 des Schweizerischen
+Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) 1) ist bei Meteoriten insbesondere abhängig von der Masse des Fundstücks und kann im gegenseitigen Einvernehmen in der Überlassung eines Teils der Fundmasse bestehen.
 Art. 37
 Dauerwirkung und Erfolgskontrolle
 1
 Die Naturschutzarbeit bemüht sich um möglichst frühzeitige Erkennung von
-Gefährdungen sowie um möglichst langfristige Wirkung der zu treffenden Massnahmen.
-
-12
-
-426.111
-
+Gefährdungen sowie um möglichst langfristige Wirkung der zu treffenden
+Massnahmen.
 2
 
-Ziele und Wirkungen der Naturschutzarbeit sind periodisch zu überprüfen; falls
-nötig, sind die Ziele und Massnahmen den neuen Gegebenheiten und Erkenntnissen anzupassen.
+Ziele und Wirkungen der Naturschutzarbeit sind periodisch zu überprüfen;
+falls nötig, sind die Ziele und Massnahmen den neuen Gegebenheiten und Erkenntnissen anzupassen.
 
 5 Schlussbestimmungen
 Art. 38
@@ -610,6 +637,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
 Bern, 10. November 1993
+
+1)
+
+SR 210
 
 Im Namen des Regierungsrates
 Der Vizepräsident: Annoni
@@ -659,6 +690,10 @@ Beschluss
 06.06.2012
 06.06.2012
 06.06.2012
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 Inkrafttreten
 01.01.1994
@@ -699,6 +734,10 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -739,6 +778,10 @@ Art. 33 Abs. 1
 Art. 34 Abs. 1
 Art. 35 Abs. 3
 Art. 36 Abs. 2
+Art. 9 Abs. 2
+Titel 3
+Art. 25 Abs. 1
+Art. 27 Abs. 4
 
 Änderung
 Erstfassung
@@ -770,6 +813,10 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -819,8 +866,79 @@ BAG-Fundstelle
 12-50
 12-50
 12-50
+15-97
+15-97
+15-97
+15-97
+
+426.111
+Beschluss
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 14
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Titel 3.4
+Art. 29a
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 36a
+Anhang 1
+Anhang 2
+
+Änderung
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+15-97
+
+15
 
 426.111
 
@@ -837,10 +955,12 @@ Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 2
+Art. 9 Abs. 2
 Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 13 Abs. 3
 Art. 15 Abs. 1
+Titel 3
 Art. 21 Abs. 2
 Art. 22 Abs. 1
 Art. 22 Abs. 2
@@ -852,8 +972,12 @@ Art. 23 Abs. 3
 Art. 24 Abs. 1
 Art. 24 Abs. 3
 Art. 24 Abs. 3
+Art. 25 Abs. 1
 Art. 27 Abs. 1
 Art. 27 Abs. 3
+Art. 27 Abs. 4
+Titel 3.4
+Art. 29a
 Art. 30 Abs. 1, a
 Art. 32 Abs. 3
 Art. 33 Abs. 1
@@ -861,9 +985,7 @@ Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 33 Abs. 1
 Art. 34 Abs. 1
-Art. 35 Abs. 3
-Art. 36 Abs. 2
-Anhang 1
+Art. 35
 
 Beschluss
 10.11.1993
@@ -877,10 +999,12 @@ Beschluss
 24.01.1996
 24.01.1996
 25.08.2010
+11.11.2015
 06.06.2012
 06.06.2012
 06.06.2012
 24.01.1996
+11.11.2015
 24.01.1996
 24.01.1996
 24.01.1996
@@ -892,8 +1016,12 @@ Beschluss
 06.06.2012
 24.01.1996
 06.06.2012
+11.11.2015
 06.06.2012
 06.06.2012
+11.11.2015
+11.11.2015
+11.11.2015
 26.02.2003
 06.06.2012
 11.12.1996
@@ -901,9 +1029,7 @@ Beschluss
 22.11.2003
 06.06.2012
 06.06.2012
-06.06.2012
-06.06.2012
-24.01.1996
+11.11.2015
 
 Inkrafttreten
 01.01.1994
@@ -917,10 +1043,12 @@ Inkrafttreten
 01.04.1996
 01.04.1996
 01.11.2010
+01.01.2016
 01.07.2012
 01.07.2012
 01.07.2012
 01.04.1996
+01.01.2016
 01.04.1996
 01.04.1996
 01.04.1996
@@ -932,8 +1060,12 @@ Inkrafttreten
 01.07.2012
 01.04.1996
 01.07.2012
+01.01.2016
 01.07.2012
 01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.05.2003
 01.07.2012
 01.01.1998
@@ -941,9 +1073,7 @@ Inkrafttreten
 01.01.2004
 01.07.2012
 01.07.2012
-01.07.2012
-01.07.2012
-01.04.1996
+01.01.2016
 
 Änderung
 Erstfassung
@@ -956,6 +1086,8 @@ geändert
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -976,6 +1108,8 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -983,7 +1117,7 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
+Titel geändert
 
 BAG-Fundstelle
 1993 d 653 | f 684
@@ -997,10 +1131,12 @@ BAG-Fundstelle
 96-23
 96-23
 10-68
+15-97
 12-50
 12-50
 12-50
 96-23
+15-97
 96-23
 96-23
 96-23
@@ -1012,8 +1148,12 @@ BAG-Fundstelle
 12-50
 96-23
 12-50
+15-97
 12-50
 12-50
+15-97
+15-97
+15-97
 03-29
 12-50
 97-11
@@ -1021,36 +1161,88 @@ BAG-Fundstelle
 03-97
 12-50
 12-50
+15-97
+
+426.111
+Element
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 36 Abs. 2
+Art. 36a
+Anhang 1
+Anhang 1
+Anhang 2
+
+16
+Beschluss
+11.11.2015
+11.11.2015
+06.06.2012
+11.11.2015
+11.11.2015
+11.11.2015
+06.06.2012
+11.11.2015
+24.01.1996
+11.11.2015
+11.11.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.07.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.07.2012
+01.01.2016
+01.04.1996
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+15-97
+15-97
 12-50
+15-97
+15-97
+15-97
 12-50
+15-97
 96-23
+15-97
+15-97
 
 1
 
 426.111-A1
 
-Anhang 1: Geschützte Blüten- und Farnpflanzen
-(Stand 01.04.1996)
+Anhang 1
+zu den Artikeln 19 Absatz 1 und 20 Absatz 1
 
-1.1 Im ganzen Kanton unbedingt geschützte Arten (Art. 19, Abs. 1)
-Die mit * bezeichneten Arten sind in der ganzen Schweiz bundesrechtlich geschützt (Verordnung vom 16. 1. 1991 über den Natur- und Heimatschutz SR
-451.1, Art. 20, Abs. 1)
-Anhang
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-
+(Stand 01.01.2016)
+Geschützte Blüten- und Farnpflanzen
+1.1 Im ganzen Kanton unbedingt geschützte Arten (Art. 19 Abs. 1)
+Geschützt sind die Pflanzen gemäss Artikel 20 Absatz 1 i.V.m. Anhang 2 der eidgenös1
+sischen Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)
+sowie zusätzlich die nachfolgend bezeichneten:
 Nr.
 1
 2
@@ -1066,483 +1258,393 @@ Nr.
 12
 13
 14
-
-Deutscher Name
-Hirschzunge
-Weisse Seerose
-Gelbe Seerose, Teichrose
-Alpen-Akelei
-Alpenrebe
-Hoher Rittersporn
-Westlicher Alpenmohn
-Strauss-Steinbrech
-Sonnentau, alle Arten
-Speierling
-Alpen-Mannstreu
-Lorbeer-Seidelbast
-Alpen-Seidelbast
-Flaumiger Seidelbast, Fluhröschen
-
-1.1
-
 15
-
-Pyrenäen-Löffelkraut
-
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-1.1
-
 16
 17
 18
 19
 20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
 
-Mannsschild, alle Arten
+1
+
+Deutscher Name
+Alpen-Waldrebe, Alpenrebe
+Strauss-Steinbrech
+Lorbeer-Seidelbast
+Pyrenäen-Löffelkraut
 Siebenstern
-Alpenveilchen, Zyklamen
+Europäisches Alpenveilchen, Zyklamen
 Wasserfeder
-Grenobler Nelke
-Kartäuser-Nelke
-Pracht-Nelke
+Gewöhnliche Kartäuser-Nelke
 Echtes Tausendgüldenkraut
 Kleines Tausendgüldenkraut
 Getüpfelter Enzian
-Lungen-Enzian
 Aufgeblasener Enzian
-Himmelsherold
-Berg-Drachenkopf
 Berg-Aster
 Gold-Aster
 Edelweiss
+Alpen-Bergscharte
+Österreicher Schwarzwurzel
+Echtes Pfeilkraut
+Schopfige Traubenhyazinthe
+Federgras
+
+SR 451.1
 
 Wissenschaftlicher Name
-Phyllitis scolopendrium *
-Nymphaea alba *
-Nuphar lutea *
-Aquilegia alpina *
 Clematis alpina
-Delphinium elatum *
-Papaver occidentale * (P. alpinum ssp.)
-Saxifraga halleri (S. cotyledon)
-Drosera, alle Arten
-Sorbus domestica *
-Eryngium alpinum *
+Saxifraga cotyledon
 Daphne laureola
-Daphne alpina *
-Daphne cneorum *
-Cochlearia pyrenaica (C. officinalis ssp.
-alpina)
-Androsace *, alle Arten
+Cochlearia pyrenaica
 Trientalis europaea
 Cyclamen purpurascens
 Hottonia palustris
-Dianthus gratianopolitanus *
-Dianthus carthusianorum
-Dianthus superbus *
+Dianthus carthusianorum s.l.
 Centaurium erythraea
 Centaurium pulchellum
 Gentiana punctata
-Gentiana pneumonanthe *
 Gentiana utriculosa
-Eritrichium nanum *
-Dracocephalum ruyschiana *
 Aster amellus
 Aster linosyris
 Leontopodium alpinum
+Stemmacantha rhapontica s.l.
+Scorzonera austriaca
+Sagittaria sagittifolia
+Muscari comosum
+Stipa pennata agg.
 
 2
 
 426.111-A1
 
-1.1
-1.1
-
-33
-34
-
-1.1
-
-35
-
-1.1
-1.1
-1.1
-
-36
-37
-38
-
-1.1
-
-39
-
-1.1
-1.1
-1.1
-1.1
-1.1
-
-40
-41
-42
-43
-44
-
-1.1
-
-45
-
-1.1
-1.1
-1.1
-1.1
-
-46
-47
-48
-49
-
-Echte Edelraute, Berg-Wermut
-Schwarze Edelraute
-Bergscharte,
-Riesen-Flockenblume
-Österreichische Schwarzwurzel
-Pfeilkraut
-Kleiner Rohrkolben
-Weisse Trichterlilie,
-Paradieslilie
-Türkenbund
-Feuerlilie
-Schachblume
-Schopfige Bisamhyazinthe
-Weinberg-Tulpe
-Sommerglöckchen,
-Sommer-Knotenblume
-Gelbe Schwertlilie
-Sibirische Schwertlilie
-Orchideen (Knabenkräuter), alle Arten
-Federgras
-
-Artemisia mutellina *
-Artemisia genipi *
-Rhaponticum scariosum
-Scorzonera austriaca
-Sagittaria sagittifolia
-Typha minima
-Paradisea liliastrum *
-Lilium martagon *
-Lilium bulbiferum *
-Fritillaria meleagris *
-Muscari comosum
-Tulipa sylvestris *
-Leucojum aestivum *
-Iris pseudacorus *
-Iris sibirica *
-Orchidaceae *, alle Arten
-Stipa pennata
-
-1.2 Bedingt geschützte Arten (Art. 20)
-Pflücken von 5 Stück gestattet, sofern die Art im betreffenden Gebiet häufig ist
-Anhang
-1.2
-1.2
-1.2
-1.2
-1.2
-
+1.2 Im ganzen Kanton bedingt geschützte Arten (Art. 20 Abs. 1)
 Nr.
-50
-51
-52
-53
-54
-
-1.2
-
-55
-
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
-
-56
-57
-58
-59
-60
-61
-
-1.2
-
-62
-
-1.2
-
-63
-
-1.2
-
-64
-
-1.2
-
-65
 
 Deutscher Name
-Gemeine Akelei
-Dunkle Akelei
-Narzissenblütige Anemone
-Schwefel-Anemone
-Weisse Alpen-Anemone
-Frühlings-Anemone,
-Frühlings- Küchenschelle,
-Pelz-Anemone
-Leberblümchen
-Stechpalme
-Fingerblättrige Zahnwurz
-Fiederblättrige Zahnwurz
-Flühblümchen, Aurikel
-Rote Felsen-Primel
-Fieberklee,
-Bitterklee
-Moorenzian
-Enzian, alle Arten ausser Gelber Enzian und
-soweit nicht unbedingt geschützt
-Enzian, alle Arten
 
 Wissenschaftlicher Name
+
+1
+
+Gemeine Akelei
+
 Aquilegia vulgaris
+
+2
+
+Dunkle Akelei
+
 Aquilegia atrata
-Anemone narcissiflora
-Pulsatilla apiifolia (P. sulphurea)
-Pulsatilla alpina
-Pulsatilla vernalis
-Hepatica nobilis
-Ilex aquifolium
-Dentaria pentaphylla
-Dentaria heptaphylla
-Primula auricula
-Primula hirsuta
-Menyanthes trifoliata
-Swertia perennis
-Gentiana, alle Arten ausser Gentiana lutea
-und soweit nicht unbedingt geschützt
-Gentianella, alle Arten
 
 3
-1.2
-1.2
-1.2
-1.2
-1.2
-1.2
 
-426.111-A1
-66
-67
-68
-69
-70
-71
+Narzissenblütige Anemone, Narzissen-
 
-1.2
+Anemone narcissiflora
 
-72
+Windröschen
+4
 
-1.2
-1.2
+Alpen-Anemone
 
-73
-74
+Pulsatilla alpina s.l.
 
-1.2
+5
 
-75
+Frühlings-Anemone
 
-1.2
+Pulsatilla vernalis
 
-76
+6
 
-1.2
+Leberblümchen
 
-77
+Hepatica nobilis
 
-1.2
+7
 
-78
+Stechpalme
 
-1.2
+Ilex aquifolium
 
-79
+8
 
-Grossblütiger Fingerhut
-Alpen-Aster
-Arnika, Wohlverleih
-Silberdistel
-Astlose Graslilie
-Ästige Graslilie
-Bisamhyazinthen,
-ausgenommen Schopfige Bisamhyazinthe
-Maiglöckchen, Meierysli
-Zweiblättriger Blaustern
-Allermannsharnisch,
-Nünhemlere
-Schneeglöckchen (wildwachsend)
-Märzenglöckchen,
-Grosses Schneeglöckchen (wildwachsend)
-Wollgras, alle Arten
-Rohrkolben,
-Kanonenputzer,
-ausgenommen Kleiner Rohrkolben
+Fingerblättrige Zahnwurz
+
+Cardamine pentaphyllos
+
+9
+
+Fiederblättrige Zahnwurz
+
+Cardamine heptaphylla
+
+10
+
+Flühblümchen, Aurikel
+
+Primula auricula
+
+11
+
+Rote Felsen-Primel
+
+Primula hirsuta
+
+12
+
+Fieberklee
+
+Menyanthes trifoliata
+
+13
+
+Moorenzian
+
+Swertia perennis
+
+14
+
+Enzian, alle Arten ausgenommen Gelber
+
+Gentiana, alle Arten ausgenommen Gentiana lutea und soweit
+
+Enzian und soweit nicht unbedingt ge-
+
+nicht unbedingt geschützt
+
+schützt
+15
+
+Grossblütiger Fingerhut, Blassgelber
 
 Digitalis grandiflora
+
+Fingerhut
+16
+
+Alpen-Aster
+
 Aster alpinus
+
+17
+
+Arnika, Wohlverleih
+
 Arnica montana
-Carlina acaulis
+
+18
+
+Silberdistel
+
+Carlina acaulis ssp. caulescens
+
+19
+
+Astlose Graslilie
+
 Anthericum liliago
+
+20
+
+Ästige Graslilie
+
 Anthericum ramosum
-Muscari, alle Arten ausser Muscari comosum
+
+21
+
+Traubenhyazinthen, alle Arten ausge-
+
+Muscari, alle Arten ausgenommen Muscari comosum
+
+nommen Schopfige Traubenhyazinthe
+22
+
+Maiglöckchen, Meierisli
+
 Convallaria majalis
+
+23
+
+Zweiblättriger Blaustern
+
 Scilla bifolia
+
+24
+
+Allermannsharnisch
+
 Allium victorialis
+
+3
+
+426.111-A1
+
+Nr.
+
+Deutscher Name
+
+Wissenschaftlicher Name
+
+25
+
+Schneeglöckchen (wildwachsend)
+
 Galanthus nivalis
+
+26
+
+Märzenglöckchen, Grosses Schnee-
+
 Leucojum vernum
-Eriophorum, alle Arten
-Typha, alle Arten ausser Typha minima
+
+glöckchen (wildwachsend)
+27
+
+28
+
+Wollgras, alle Arten ausgenommen Zier-
+
+Eriophorum, alle Arten ausgenommen Eriophorum gracile Roth
+
+liches Wollgras (geschützt durch NHV)
+
+(geschützt durch NHV)
+
+Rohrkolben, alle Arten ausgenommen
+
+Typha, alle Arten ausgenommen Typha minima
+
+Zwerg-Rohrkolben und Shuttleworths
+
+und Typha shuttleworthii (geschützt durch NHV)
+
+Rohrkolben (geschützt durch NHV)
 
 1
 
 426.111-A2
 
-Anhang 2: Geschützte Tierarten (Art. 25)
-(Stand 01.01.1994)
+Anhang 2
+zu Artikel 25
 
-Die mit * bezeichneten Arten sind in der ganzen Schweiz bundesrechtlich geschützt (Verordnung über den Natur- und Heimatschutz vom 16. 1. 1991, Art.
-20, Abs. 2)
+(Stand 01.01.2016)
 
-A.
+Geschützte Tierarten
+2.1 Geschützt sind die Tierarten gemäss Artikel 20 Absatz 2 i.V.m. Anhang 3 NHV sowie
+zusätzlich die nachfolgend bezeichneten:
+1
 
-Wirbeltiere
+Schläfer
 
-1. Zusätzlich zu den in der Jagdgesetzgebung geschützten Säugetieren sind geschützt:
-Schläfer (einschliesslich Haselmaus), Fledermäuse * (alle Arten), Igel *, Spitzmäuse
-(alle Arten);
-2. Der Schutz der Vogelarten ist durch die Jagdgesetzgebung geregelt;
-3. alle Kriechtiere * (Schlangen, Eidechsen, Blindschleichen, Schildkröten);
-4. alle Lurche * (Frösche, Unken, Kröten, Salamander, Molche);
-5. der Schutz der Fische, Rundmäuler und Krebse ist durch die Fischereigesetzgebung
-geregelt.
+Gliridae, sp.
 
-B.
-
-Wirbellose Tiere
-
-1. Insekten
-Rote Waldameise * (Artengruppe)
-Hirschkäfer *
-Erdböckchen *
-Gottesanbeterin *
-alle Libellen *
-Schmetterlingshaft *
-Tagfalter, folgende Arten:
-Apollo *
-Schwarzer Apollo *
-Schwalbenschwanz *
-Segelfalter *
-Aurorafalter *
-Landkärtchen *
-Hochmoorgelbling *
-Grosser Schillerfalter *
-Kleiner Eisvogel *
-Kaisermantel *
-C-Falter *
-Sudetischer Mohrenfalter *
-Trauermantel *
-
-Formica (rufa, aquilonia, lugubris, polyctena, pratensis, truncorum)
-Lucanus cervus
-Dorcardion fuliginator
-Mantis religiosa
-Odonata
-Ascalaphus sp.
-Lepidoptera, folgende Arten:
-Parnassius apollo
-Parnassius mnemosyne
-Papilio machaon
-Iphiclides podalirius
-Anthocharis cardamines
-Araschnia levana
-Colias palaeno
-Apatura iris
-Limenitis camilla
-Argynnis paphia
-Polygonia c-album
-Erebia sudetica
-Nymphalis antiopa
-
+(alle Arten, einschliesslich Haselmaus)
 2
-Grosser Fuchs *
-Hochmoor-Perlmutterfalter *
-Moorwiesenvögelchen *
-Waldwiesenvögelchen *
-Felsenfalter *
-Kurzschwänziger Bläuling *
-Kleiner Moorbläuling *
-Schwarzgefleckter Bläuling *
-Grosser Moorbläuling *
-Dunkler Moorbläuling *
-Skabiosenscheckenfalter *
-Grosser Feuerfalter *
 
-426.111-A2
-Nymphalis polychloros
-Boloria aquilonaris
-Coenonympha oedippus
-Coenonympha hero
-Chazara briseis
-Everes argiades
-Maculinea alcon
-Maculinea arion
-Maculinea teleius
-Maculinea nausithous
-Eurodryas aurinia
-Lycaena dispar
+Spitzmäuse (alle Arten)
 
-2. Weichtiere
+Soricidae, sp.
+
+3
+
+Igel
+
+Erinaceus europaeus L.
+
+4
+
 Weinbergschnecke
 
 Helix pomatia
+
+5
+
+Libellen (alle Arten)
+
+Odonata, alle Arten
+
+6
+
+Schwalbenschwanz
+
+Papilio machaon
+
+7
+
+Segelfalter
+
+Iphiclides podalirius
+
+8
+
+Aurorafalter
+
+Anthocharis cardamines
+
+9
+
+Landkärtchen
+
+Araschnia levana
+
+10
+
+Hochmoorgelbling
+
+Colias palaeno
+
+11
+
+Grosser Schillerfalter
+
+Apatura iris
+
+12
+
+Kleiner Eisvogel
+
+Limenitis camilla
+
+13
+
+Kaisermantel
+
+Argynnis paphia
+
+14
+
+C-Falter
+
+Polygonia c-album
+
+15
+
+Trauermantel
+
+Nymphalis antiopa
+
+16
+
+Grosser Fuchs
+
+Nymphalis polychloros
+
+17
+
+Hochmoorperlmutterfalter
+
+Boloria aquilonaris
+
+18
+
+Kurzschwänziger Bläuling
+
+Cupido argiades
+
+2.2 Vorbehalten bleiben
+a der Schutz der Säugetiere und Vögel durch die Jagdgesetzgebung,
+b der Schutz der Fische, Rundmäuler und Krebse durch die Fischereigesetzgebung.
 
 1
 
