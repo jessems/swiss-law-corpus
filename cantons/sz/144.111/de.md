@@ -1,342 +1,641 @@
 ---
 jurisdiction: "SZ"
 number: "144.111"
-title: "Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt"
+title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2014-04-15"
-source: "https://www.lexfind.ch/tolv/81814/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/81819/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt (FHV)[^1]
+# Verordnung über den kantonalen Finanzhaushalt (FHV)[^1]
 
-(Vom 23. Dezember 1986)
+(Vom 9. Dezember 2015)
 
-Der Regierungsrat das Kantons Schwyz,
+Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 40 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 22. Oktober 1986,[^2]
+gestützt auf §§ 5 Abs. 2, 22 Abs. 2, 35 Abs. 2, 47 Abs. 2, 48, 49 Abs. 1, 50, 52 Abs. 2, 57 Abs. 2 sowie 60 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt (FHG),[^2]
 
 beschliesst:
 
-# I. Verwaltungsrechnung
+# I. Allgemeine Bestimmungen
 
-###### § 1 Gliederung
+###### § 1 1. Gegenstand und Geltungsbereich
 
-<sup>1</sup> Voranschlag und Rechnung werden nach Institutionen, nach Arten und nach Aufgaben gegliedert.
+<sup>1</sup> Diese Verordnung vollzieht und ergänzt die gesetzlichen Regelungen über die Steuerung der Finanzen und Leistungen, die Ausgaben und deren Bewilligung sowie die Rechnungslegung.
 
-<sup>2</sup> Die institutionelle Gliederung unterteilt den Haushalt nach Departementen, Ämtern, Anstalten und Dienststellen.
+<sup>2</sup> Für die kantonalen Gerichte gilt die Verordnung sinngemäss, soweit sie der Umsetzung von § 46a des Justizgesetzes vom 18. November 2009[^3] dient.
 
-<sup>3</sup> Der Kontenrahmen gliedert den Haushalt nach Arten. Die Finanzverwaltung führt den Kontenplan.
+###### § 2 2. Weisungen
 
-<sup>4</sup> Die funktionale Gliederung unterteilt den Haushalt nach Aufgabenbereichen. Sie wird von der Finanzverwaltung statistisch erstellt.
+<sup>1</sup> Der Regierungsrat erlässt jährlich Weisungen über die Erstellung des Aufgaben- und Finanzplans sowie des Jahresberichts.
 
-###### § 2 Laufende Rechnung
+<sup>2</sup> Der Regierungsrat erlässt Weisungen über die Steuerung von Finanzen und Leistungen, die Ausgaben und deren Bewilligung sowie die Rechnungslegung.
 
-<sup>1</sup> Die Laufende Rechnung enthält den Aufwand und den Ertrag des Rechnungsjahres.
+###### § 3 3. Verwaltungseinheiten
 
-<sup>2</sup> Der Aufwand setzt sich zusammen aus:
+<sup>1</sup> Verwaltungseinheiten im Sinne des Gesetzes sind die Staatskanzlei, Ämter und Departementssekretariate.
 
-- a) Personalaufwand;
-- b) Sachaufwand;
-- c) Passivzinsen;
-- d) Abschreibungen;
-- e) Anteilen und Beiträgen ohne Zweckbindung;
-- f) Entschädigungen an Gemeinwesen;
-- g) eigenen Beiträgen;
-- h) durchlaufenden Beiträgen;
-- i) Einlagen in Spezialfinanzierungen und Spezialfonds;
-- k) internen Verrechnungen.
+<sup>2</sup> Für Teile von Verwaltungseinheiten können Leistungsauftrag und Globalbudget gesondert ausgewiesen werden.
 
-<sup>2</sup> Der Ertrag setzt sich zusammen aus:
+###### § 4 4. Grundsätze der Haushaltführung
 
-- a) Steuern;
-- b) Regalien und Konzessionen;
-- c) Vermögenserträgen;
-- d) Entgelten;
-- e) Anteilen und Beiträgen ohne Zweckbindung;
-- f) Rückerstattungen von Gemeinwesen;
-- g) Beiträgen für eigene Rechnung;
-- h) durchlaufenden Beiträgen;
-- i) Entnahmen aus Spezialfinanzierungen und Spezialfonds;
-- k) internen Verrechnungen.
+Im Sinne von § 3 FHG bedeuten:
 
-###### § 3 Abschreibungen
+- a) Gesetzmässigkeit: Jede Ausgabe bedarf einer Grundlage in einem kompetenzgemäss erlassenen Rechtssatz;
+- b) Sparsamkeit: Ausgaben und Aufwände sind nur vorzunehmen, wenn sie sich als tragbar und notwendig erweisen;
+- c) Wirtschaftlichkeit: Bei der Aufgabenerfüllung ist jene Variante zu wählen, bei der mit dem geringsten Mitteleinsatz die gesteckten Ziele mit guter Qualität erreicht werden können;
+- d) Haushaltsgleichgewicht: Bei Anträgen zu Erlassen und Beschlüssen sind die finanziellen Auswirkungen auf den Voranschlag und Finanzplan darzustellen; für Mehraufwand ist eine Gegenfinanzierung auszuarbeiten und zu beschliessen;
+- e) Verursacherfinanzierung: Die Nutzniesser besonderer Leistungen und die Verursacher besonderer Kosten haben diese zu tragen;
+- f) Vorteilsabgeltung: Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende Beiträge einzufordern, deren Höhe die Kosten nicht übersteigen darf;
+- g) Leistungs- und Wirkungsorientierung: Die staatliche Tätigkeit ist im Rahmen der vorhandenen Ressourcen auf eine möglichst hohe Leistung und Wirkung auszurichten;
+- h) Ordnungsgemässe Rechnungslegung: Die Rechnungslegungsgrundsätze werden befolgt und Abweichungen ausgewiesen.
 
-<sup>1</sup> Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens betragen:
+# II. Steuerung
 
-- a) bei den Mobilien und Investitionsbeiträgen 25 Prozent;
-- b) bei den übrigen Sachgütern 10 Prozent.
+## A. Im Allgemeinen
 
-<sup>2</sup> Die Abschreibungen der Darlehen und Beteiligungen des Verwaltungsvermögens richten sich nach § 12, diejenigen der Vorräte nach § 11 Abs. 1 Bst. e.
+###### § 5 1. Risikobewirtschaftung
 
-###### § 4 Interne Zinsen
+<sup>1</sup> Der Regierungsrat sorgt für eine angemessene Risikobewirtschaftung.
 
-Der Zinssatz auf Verpflichtungen und Vorschüssen der Spezialfinanzierungen und Spezialfonds wird vom Regierungsrat mit den Budgetrichtlinien festgelegt.
+<sup>2</sup> Das Finanzdepartement koordiniert die Umsetzung der Risikobewirtschaftung und die Berichterstattung im Rahmen des Jahresberichts sowie den Abschluss von Versicherungsverträgen.
 
-###### § 5 Investitionsrechnung
+<sup>3</sup> Die Departemente und Verwaltungseinheiten bewirtschaften die Risiken in ihrem Zuständigkeitsbereich.
 
-<sup>1</sup> Die Investitionsrechnung erfasst die Ausgaben und Einnahmen zur Schaffung oder Auflösung von Verwaltungsvermögen.
+###### § 6 2. Beteiligungscontrolling – a) Gegenstand
 
-<sup>2</sup> Investitionsausgaben sind insbesondere:
+<sup>1</sup> Das Beteiligungscontrolling bezieht sich auf Beteiligungen des Kantons an öffentlich-rechtlichen und privatrechtlichen Körperschaften und Anstalten.
 
-- a) der Erwerb, die Erstellung und die Verbesserung von Vermögenswerten, die eine mehrjährige neue, erweiterte oder wesentlich verlängerte Nutzung ermöglichen;
-- b) die Ausrichtung von Investitionsbeiträgen für die Schaffung oder Verbesserung von Vermögenswerten;
-- c) die Gewährung von Darlehen und der Erwerb von Beteiligungen im Rahmen der öffentlichen Aufgabenerfüllung.
+<sup>2</sup> Instrumente des Beteiligungscontrollings sind insbesondere:
 
-<sup>3</sup> Investitionseinnahmen sind:
+- a) Eigentümerstrategien;
+- b) Berichterstattung im Rahmen des Jahresberichts.
 
-- a) der Abgang von Sachgütern des Verwaltungsvermögens;
-- b) Nutzungsabgaben und Vorteilsentgelte;
-- c) die Rückzahlung von Darlehen und Beteiligungen;
-- d) die Rückerstattung für Sachgüter und von Investitionsbeiträgen;
-- e) die eingehenden Investitionsbeiträge.
+###### § 7 b) Zuständigkeiten
 
-###### § 6 Investitionen
+<sup>1</sup> Die nach §§ 2 ff. der Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^4] zuständigen Departemente besorgen den direkten Verkehr mit den Körperschaften und Anstalten, an denen der Kanton beteiligt ist.
 
-<sup>1</sup> Investitionen bis Fr. 100 000.- im Einzelfall werden der Laufenden Rechnung, darüberliegende der Investitionsrechnung belastet.
+<sup>2</sup> Das Finanzdepartement koordiniert den Einsatz der Instrumente des Beteiligungscontrollings.
 
-<sup>2</sup> Vorbehalten bleiben besondere Regelungen für Anstalten, die interkantonal geführt werden.
+###### § 8 3. Beitragscontrolling – a) Gegenstand
 
-###### § 7 Investitionsbeiträge
+<sup>1</sup> Das Beitragscontrolling erfasst die Ausrichtung von Beiträgen durch den Kanton.
 
-<sup>1</sup> Investitionsbeiträge sind in jedem Fall der Investitionsrechnung zu belasten.
+<sup>2</sup> Erbracht werden Beiträge an Dritte nach Massgabe der Gesetzgebung:
 
-<sup>2</sup> Darlehen des Verwaltungsvermögens werden als Investitionsbeiträge verbucht, wenn nur eine bedingte Rückerstattungspflicht besteht.
+- a) zur Förderung und Erhaltung einer vom Empfänger frei gewählten Aufgabe im öffentlichen Interesse (Finanzhilfen);
+- b) zum Ausgleich oder zur Minderung von finanziellen Lasten, welche sich aus der Erfüllung übertragener kantonaler Aufgaben ergeben (Abgeltungen).
 
-<sup>3</sup> Beteiligungen des Verwaltungsvermögens werden als Investitionsbeiträge verbucht, wenn sie keinen Ertrag abwerfen.
+<sup>3</sup> Instrumente des Beitragscontrollings sind insbesondere:
 
-###### § 8 Rechnungsabschluss
+- a) Erfassung der Beiträge inklusive der dazugehörigen Grundlagen (gesetzliche Grundlage, Verfügung, Leistungsvereinbarung) in einer einheitlichen Datenbank;
+- b) Erfassung der Leistungskontrolle und der Beitragsabrechnungen der zuständigen Verwaltungseinheiten;
+- c) Berichterstattung mit Beteiligungsspiegel im Rahmen des Jahresberichts.
 
-Beim Abschluss der Verwaltungsrechnung sind folgende Salden auszuweisen:
+###### § 9 b) Zuständigkeiten
 
-- a) Laufende Rechnung: Ertrags- und Aufwandüberschuss;
-- b) Investitionsrechnung:
-  - - Nettoinvestitionen;
-  - - Finanzierungsfehlbetrag oder -überschuss;
-  - - Kapitalveränderung.
+<sup>1</sup> Die zuständigen Departemente besorgen den direkten Verkehr mit den Beitragsempfängern.
 
-# II. Bestandesrechnung
+<sup>2</sup> Das Finanzdepartement vollzieht das Beitragscontrolling unter Einbezug der zuständigen Departemente und kann im Sinne einer einheitlichen Vorgehensweise Empfehlungen zur Ausgestaltung von Leistungsvereinbarungen machen.
 
-###### § 9 Bilanz
+###### § 10 c) Form
 
-<sup>1</sup> Der Aufbau der Bestandesrechnung richtet sich nach dem Kontenrahmen für die Aktiven und Passiven. Die Finanzverwaltung eröffnet die erforderlichen Konten.
+<sup>1</sup> Beiträge werden in der Regel durch Verfügung gewährt.
 
-<sup>2</sup> Die Aktiven setzen sich zusammen aus:
+<sup>2</sup> Sie können durch öffentlich-rechtlichen Vertrag zugesichert oder ausgerichtet werden, wenn das Gesetz die Vertragsform nicht ausschliesst und damit die Aufgabenerfüllung sichergestellt werden kann.
 
-- a) dem Finanzvermögen:
-  - - flüssige Mittel;
-  - - Guthaben;
-  - - Anlagen;
-  - - transitorische Aktiven.
-- b) dem Verwaltungsvermögen:
-  - - Sachgüter;
-  - - Darlehen und Beteiligungen;
-  - - Investitionsbeiträge;
-  - - übrige aktivierte Ausgaben.
-- c) Spezialfinanzierungen:
-  - - Vorschüsse für Spezialfinanzierungen.
-- d) dem Bilanzfehlbetrag.
+## B. Haushaltgleichgewicht
 
-<sup>3</sup> Die Passiven setzen sich zusammen aus:
+###### § 11 1. Mittelfristigkeit
 
-- a) dem Fremdkapital:
-  - - laufende Verpflichtungen;
-  - - kurzfristige Schulden;
-  - - mittel- und langfristige Schulden;
-  - - Verpflichtungen für Sonderrechnungen;
-  - - Rückstellungen;
-  - - transitorische Passiven.
-- b) Spezialfinanzierungen / Spezialfonds:
-  - - Verpflichtungen für Spezialfinanzierungen und Spezialfonds.
-- c) dem Eigenkapital.
+<sup>1</sup> Die Mittelfristigkeit gemäss § 6 Abs. 1 FHG umfasst einen Zeitraum von acht Jahren.
 
-###### § 10 Anlagen des Finanzvermögens
+<sup>2</sup> Für die finanzpolitische Steuerung massgebend sind:
 
-Die Anlagen des Finanzvermögens umfassen die festverzinslichen Wertpapiere, Darlehen, Beteiligungen, Liegenschaften und Materialien, die der Kanton als Kapitalanlage oder zum Zweck der Vorratshaltung erworben hat und die ohne Beeinträchtigung der Aufgabenerfüllung veräussert werden können.
+- a) die drei zurückliegenden Rechnungsjahre;
+- b) das laufende Rechnungsjahr;
+- c) die vier auf das laufende Rechnungsjahr folgenden Planjahre.
 
-###### § 11 Bewertung des Finanzvemögens
+###### § 12 2. Schwankungsreserve
 
-<sup>1</sup> Das Finanzvermögen wird wie folgt bewertet:
+Nicht in die Schwankungsreserve gemäss § 7 Abs. 1 FHG eingerechnet wird das Eigenkapital der Sonderrechnungen.
 
-- a) flüssige Mittel und Guthaben: Nominalwert;
-- b) festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken: Nominalwert; bei Gefährdung der Kapitalrückzahlung ist die Bewertung dem Risiko anzupassen;
-- c) Aktien und Anteilscheine: Jahresschlusskurs der Börse; Titel ohne Handel werden zum Ertragswert bei einem Zinsfuss von 5 Prozent kapitalisiert; zur Vermeidung ständiger oder übermässiger Bewertungsschwankungen kann die Finanzverwaltung die Bewertung abweichend vom Jahresschlusskurs festsetzen;
-- d) Liegenschaften: Anschaffungswert;
-- e) Vorräte: Anschaffungswert.
+###### § 13 3. Steuerertrag
 
-<sup>2</sup> Allfällige Wertberichtigungen sind über die Laufende Rechnung zu verbuchen.
+Nicht zum Ertrag der einfachen Einkommens- und Vermögenssteuern von natürlichen Personen im Sinne von § 7 Abs. 1 FHG zählen:
 
-###### § 12 Bewertung des Verwaltungsvermögens
+- a) der Ertrag der Quellensteuer für natürliche Personen gemäss §§ 87 ff. des Steuergesetzes vom 9. Februar 2000 (StG);[^5]
+- b) die Nachsteuern gemäss §§ 175 ff. StG.
 
-<sup>1</sup> Die Bewertung des Verwaltungsvermögens ergibt sich aus der Aktivierung der Investitionsausgaben sowie der Passivierung der Investitionseinnahmen und Abschreibungen.
+## C. Aufgaben- und Finanzplan
 
-<sup>2</sup> Darlehen und Beteiligungen des Verwaltungsvermögens werden bei angemessener Rendite zum Nominalwert bewertet. Wird kein oder ein bescheidener Ertrag erzielt, werden sie auf den Erinnerungsfranken abgeschrieben.
+###### § 14 1. Gliederung
 
-###### § 13 Bewertung der Passiven
+Die Gliederung des Voranschlags und der Finanzplanjahre richtet sich nach dem Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der kantonalen Finanzdirektoren nach Massgabe von Anhang 2.
 
-Die Passiven werden zum Nominalwert bewertet.
+###### § 15 2. Leistungsunabhängiger Aufwand und Ertrag
 
-# III. Verpflichtungskredite
+Der Regierungsrat bezeichnet in den jährlichen Weisungen über die Erstellung des Aufgaben- und Finanzplans den leistungsunabhängigen Aufwand und Ertrag.
 
-###### § 14 Berechnung
+###### § 16 3. Leistungsauftrag
 
-Das für die Vorbereitung eines Verpflichtungskredits zuständige Departement ist für die sorgfältige Kostenberechnung auf dem letztbekannten Preisstand verantwortlich. Für Unsicherheiten wird eine offene Reserve in die Kostenberechnung aufgenommen.
+<sup>1</sup> Die Departemente, die Staatskanzlei, die Gerichte, der Datenschutzbeauftragte und die Finanzkontrolle reichen dem Finanzdepartement ihre Anträge bzw. Leistungsaufträge zuhanden des Aufgaben- und Finanzplanes ein.
 
-###### § 15 Sacheinheit
+<sup>2</sup> Der Regierungsrat:
 
-Im Verpflichtungskredit sind alle Aufwendungen einzustellen, die von der unmittelbaren Projektierung des geplanten Objektes bis zu dessen betriebsfähigem Gebrauch anfallen. Dazu gehören die Projektierungskosten, der Landerwerb oder die Übertragung der Liegenschaften vom Finanz- ins Verwaltungsvermögen, die Baukosten einschliesslich der Kosten für Provisorien und der für den sachgemässen Gebrauch erforderlichen Ausstattungen.
+- a) prüft die Anträge der Departemente bzw. deren Verwaltungseinheiten und der Staatskanzlei, entscheidet abschliessend über deren Inhalt und erteilt die Leistungsaufträge;
+- b) integriert die Leistungsaufträge der Gerichte, des Datenschutzbeauftragten und der Finanzkontrolle in den Aufgaben- und Finanzplan.
 
-###### § 16 Vorlagen
+###### § 17 4. Unerlässliche Ausgaben
 
-Die Vorlagen für Verpflichtungskredite sind dem Kantonsrat zusammen mit erläuternden Berichten zu unterbreiten, die über die verschiedenen Aufwendungen im Rahmen des Verpflichtungskredites, die Beiträge und Leistungen Dritter sowie die Folgekosten Aufschluss erteilen.
+Unerlässliche Ausgaben im Sinne von § 17 Abs. 2 FHG sind insbesondere:
 
-###### § 17[^3] Teuerungsbedingte Mehrkosten
+- a) Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung vakanter Stellen;
+- b) Ausgaben, für die aufgrund von § 19 FHG eine Kreditüberschreitung bewilligt werden könnte;
+- c) weitere Ausgaben, ohne deren Tätigung gegen den Grundsatz der wirtschaftlichen Haushaltführung oder den Grundsatz von Treu und Glauben verstossen würde.
 
-<sup>1</sup> Die teuerungsbedingten Mehrkosten während der Ausführung eines Objektes werden genau ermittelt.
+###### § 18 5. Nachtragskredit und Kreditüberschreitung – a) Begehren
 
-<sup>2</sup> Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergabe aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit zwischen der Arbeitsvergabe und der Abrechnung werden mit den Unternehmern und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen getroffen und in die Berechnung übernommen.
+Das Begehren für einen Nachtragskredit oder eine Kreditüberschreitung enthält:
 
-###### § 18 Zusatzkredit
+- a) die Ursachen des erhöhten Bedarfs;
+- b) die geprüften und vorgenommenen Kompensationen innerhalb des Voranschlagskredits;
+- c) die geprüften und vorgenommenen Veränderungen des Leistungsauftrags.
 
-<sup>1</sup> Sobald sich zeigt, dass ein Verpflichtungskredit zuzüglich der teuerungsbedingten Mehrkosten nicht ausreicht, hat das für die Abwicklung des Vorhabens zuständige Departement dem Regierungsrat Antrag zu stellen, beim Kantonsrat einen Zusatzkredit einzuholen.
+###### § 19 b) Verfahren
 
-<sup>2</sup> Ein Zusatzkredit ist grundsätzlich vor dem Eingehen neuer Verpflichtungen einzuholen. Ist das Einholen eines Zusatzkredites vor dem Eingehen neuer Verpflichtungen mit bedeutenden nachteiligen Folgen verbunden, kann der Regierungsrat ausnahmsweise unter Kenntnisgabe an die Staatswirtschaftskommission die Fortführung der Arbeiten bewilligen, bevor der Kantonsrat einen Zusatzkredit gesprochen hat.
+<sup>1</sup> Das Finanzdepartement fasst die Nachtragskredit- und Kreditüberschreitungsbegehren der Departemente und der Staatskanzlei zusammen und legt sie dem Regierungsrat mit seiner Stellungnahme vor.
 
-###### § 19 Kontrolle
+<sup>2</sup> Über Kreditüberschreitungen befindet der Regierungsrat bei Bedarf einzeln oder mit Sammelbeschlüssen. Nachtragskredite unterbreitet er dem Kantonsrat in der Regel in Sammelvorlagen.
 
-<sup>1</sup> Das für die Abwicklung eines Vorhabens zuständige Departement führt über die bereits eingegangenen und die künftigen Verpflichtungen im Rahmen eines Verpflichtungskredits Kontrolle. Es erstellt dazu regelmässig Endkostenschätzungen.
+<sup>3</sup> Über Kreditüberschreitungen der Gerichte befinden die Gerichte selbständig. Nachtragskredite der Gerichte unterbreitet der Regierungsrat unverändert dem Kantonsrat.
 
-<sup>2</sup> Die Finanzverwaltung führt das Verzeichnis der beanspruchten und noch verfügbaren Verpflichtungskredite, das zusammen mit dem Voranschlag und der Rechnung veröffentlicht wird.
+<sup>4</sup> Nachtragskredite der Finanzkontrolle und des Datenschutzbeauftragten unterbreitet der Regierungsrat unverändert dem Kantonsrat.
 
-###### § 20 Abrechnung
+###### § 20 6. Kreditsperre
 
-<sup>1</sup> Ein Verpflichtungskredit wird abgerechnet, sobald das Vorhaben ausgeführt ist und die Beiträge Dritter zur Hauptsache eingegangen sind.
+<sup>1</sup> Der Regierungsrat nutzt beim Vollzug des Aufgaben- und Finanzplans die sich bietenden Sparmöglichkeiten.
 
-<sup>2</sup> Das für die Abwicklung des Vorhabens zuständige Departement legt die erstellte und von der Finanzkontrolle geprüfte Abrechnung dem Regierungsrat zur Genehmigung vor.
+<sup>2</sup> Er kann bereits bewilligte Voranschlagskredite ganz oder teilweise sperren.
 
-# IV. Finanzplan und Voranschlag
+<sup>3</sup> Gesetzliche Ansprüche und im Einzelfall rechtskräftig zugesicherte Leistungen bleiben vorbehalten.
 
-###### § 21 Richtlinien
+###### § 21 7. Steuerungsentscheid Personalaufwand
 
-<sup>1</sup> Das Finanzdepartement stellt dem Regierungsrat Antrag für die Finanzplan- und Budgetrichtlinien.
+Über die Verwendung von geplantem Personalaufwand für andere Aufwandarten beschliesst der Regierungsrat.
 
-<sup>2</sup> Die Richtlinien enthalten die Weisungen hinsichtlich der zeitlich und sachlich koordinierten Eingaben der Departemente für den Finanzplan und den Voranschlag an das Finanzdepartement und der dafür erforderlichen Begründungen.
+## D. Steuerung und Controlling auf Verwaltungsebene
 
-###### § 22 Prüfung
+###### § 22 1. Kreditkontrolle
 
-Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan und den Voranschlag und bereinigt die Entwürfe zusammen mit den zuständigen Departementen zu Handen des Regierungsrates.
+<sup>1</sup> Die Verwaltungseinheiten verfügen vorbehältlich der Kompetenzen vorgesetzter Behörden und Stellen über die Voranschlagskredite.
 
-###### § 23[^4] Nachkreditbegehren
+<sup>2</sup> Zur Überwachung der Voranschlagskredite führen sie eine Kreditkontrolle.
 
-<sup>1</sup> Die Departemente reichen dem Finanzdepartement die mit einer Begründung versehenen Nachkreditbegehren ein, sobald sie feststellen, dass für eine notwendige Ausgabe kein Voranschlagskredit verfügbar ist oder ein Voranschlagskredit nicht ausreicht.
+###### § 23 2. Kosten- und Leistungsrechnung
 
-<sup>2</sup> Das Finanzdepartement prüft die Nachkreditbegehren und unterbreitet dem Regierungsrat im Frühling und im Herbst Sammelvorlagen, mit denen beim Kantonsrat Nachkredite eingeholt werden.
+Die Verwaltungseinheiten gemäss Anhang 3 führen eine Kosten- und Leistungsrechnung.
 
-<sup>3</sup> Das Finanzdepartement bringt der Staatswirtschaftskommission Ausgaben zur Kenntnis, welche die Voranschlagskredite übersteigen, für die aber beim Kantonsrat keine Nachkredite eingeholt werden müssen.
+###### § 24 3. Leistungsaufträge
 
-###### § 24[^5] Ausgabenkompetenzen
+Die Verwaltungseinheiten überprüfen laufend die Erfüllung der Leistungsaufträge und ergreifen oder beantragen Massnahmen, falls die Erfüllung gefährdet ist.
 
-<sup>1</sup> Über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite entscheiden:
+# III. Ausgaben
 
-- a) der Regierungsrat: Beschlüsse des Regierungsrates bleiben vorbehalten für:
-  - – Verträge, die den Erwerb von Grundstücken, die Miete und Pacht zum Gegenstand haben;
-  - – die Vergabe von Arbeiten und Lieferungen über Fr. 50 000.--;
-  - – die Vergabe von Projektaufträgen, Beratungsdienstleistungen, Gutachten oder Studien über Fr. 10 000.--;
-  - – die Zusicherung von Investitionsbeiträgen;
-  - – Ehrenkosten über Fr. 5000.--;
-  - – Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung ausdrücklich dem Regierungsrat vorbehalten sind.
-- b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergabe von Arbeiten und Lieferungen sowie bei der Anwendung von Absatz 2 müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden, sofern der Auftragswert über Fr. 10 000.-- liegt. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergaben mit niedrigerem Auftragswert vorbehalten.
-- c) die Gerichte: Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
+###### § 25 1. Arten
 
-<sup>2</sup> Projektaufträge, Beratungsdienstleistungen, Gutachten oder Studien können die Departemente bis Fr. 50 000.-- vergeben, wenn:
+Die Ausgaben werden beschlossen für:
 
-- a) sich der Auftrag auf ein Projekt bezieht, welches mit einem Verpflichtungskredit bewilligt wurde oder
-- b) der Auftrag zur Gefahrenabwehr sofort notwendig ist.
+- a) Einzelvorhaben (einmalig und wiederkehrend);
+- b) in einem Programm zusammengefasste Einzelvorhaben;
+- c) Projektierungen.
 
-<sup>3</sup> Vorbehalten bleiben gesetzlich zwingende Ausgabekompetenzen der rechtsanwendenden Behörden wie namentlich die Strafverfolgungs- und Strafvollzugsbehörden sowie die Kindes- und Erwachsenenschutzbehörden.
+###### § 26 2. Rechtsgrundlage
 
-<sup>4</sup> Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
+Eine Rechtsgrundlage im Sinne von § 27 Abs. 1 FHG besteht, wenn:
 
-# V. Anweisungsverfahren
+- a) ein kompetenzgemäss erlassener Rechtssatz die Ausgabe vorsieht;
+- b) in einem referendumspflichtigen Kantonsratsbeschluss die Ausgabe bewilligt wurde;
+- c) ein Gerichtsentscheid oder ein gerichtlicher Vergleich den Kanton zur Zahlung verpflichtet;
+- d) eine Ausgabe zur Gefahrenabwehr oder zur Schadensbehebung unaufschiebbar erforderlich ist.
 
-###### § 25[^6] Anweisung
+###### § 27 3. Einheit der Materie
 
-<sup>1</sup> Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg zu vermerken. Der elektronische Beleg ist der Papierform gleichgestellt.
+Ausgaben, die in einem sachlichen und zeitlichen Zusammenhang stehen oder sich gegenseitig bedingen, werden in dieselbe Ausgabenbewilligung aufgenommen.
 
-<sup>2</sup> Die Departementsvorsteher bezeichnen die Anweisungsberechtigten unter Kenntnisgabe an das Finanzdepartement und an die Finanzkontrolle.
+###### § 28 4. Berechnung der Ausgabenhöhe
 
-<sup>3</sup> Der Anweisungsberechtigte überzeugt sich vor der Anweisung der Zahlung oder Verrechnung, dass die Belege materiell, formell und rechnerisch in Ordnung befunden worden sind.
+<sup>1</sup> In der Berechnung der Ausgabenhöhe ist der gesamte einmalige und wiederkehrende Aufwand zu berücksichtigen, der von der konkreten Projektierung des geplanten Vorhabens bis zu dessen betriebsfähigem Gebrauch anfällt.
 
-<sup>4</sup> Der Anweisungsberechtigte darf keine Buchungen oder Zahlungen vornehmen. Zahlungsanweisungen für sich selbst sind unzulässig. Wo personelle Verhältnisse diese Trennung nicht gestatten, kann das Finanzdepartement Ausnahmen bewilligen.
+<sup>2</sup> Dazu gehört insbesondere der Projektierungsaufwand, der Landerwerb, die Materialbeschaffung oder die Übertragung von Vermögenswerten vom Finanz- ins Verwaltungsvermögen, die Erstellungskosten einschliesslich der Kosten für Provisorien und der für den sachgemässen Gebrauch erforderlichen Ausstattungen.
 
-###### § 26 Prüfung
+<sup>3</sup> Sind Teile des geplanten Vorhabens schon früher bewilligt worden, müssen sie nicht erneut bewilligt werden.
 
-<sup>1</sup> Vor der Bestätigung der materiellen Richtigkeit eines Belegs wird geprüft, ob die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig erfolgt ist. Geprüft wird auch der verrechnete Preis sowie die Berechtigung von Zuschlägen und Abzügen. Bei Zahlungen ohne Gegenleistung erfolgt die materielle Prüfung aufgrund der Rechtsgrundlagen.
+###### § 29 5. Bestimmung der Zuständigkeit für die Ausgabenbewilligung
 
-<sup>2</sup> Vor der Bestätigung der formellen Richtigkeit wird geprüft, ob die Belege ordnungsgemäss erstellt sind.
+<sup>1</sup> Basis für die Bestimmung der Zuständigkeit für die Ausgabenbewilligung ist die Berechnung der Ausgabenhöhe.
 
-<sup>3</sup> Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
+<sup>2</sup> Jährlich wiederkehrender Aufwand wird mit der effektiven Anzahl Wiederholungen oder maximal Faktor zehn multipliziert und zum einmaligen Aufwand hinzugerechnet.
 
-###### § 27[^7] Kontrolle
+<sup>3</sup> Früher bewilligter Aufwand ist einzurechnen.
 
-<sup>1</sup> Die materielle, formelle und rechnerische Richtigkeit eines Belegs wird vom Anweisungsberechtigten auf dem Beleg mit einem Visum bestätigt.
+###### § 30 6. Antragsstellung
 
-<sup>2</sup> Die Departementsvorsteher können generell oder in besonderen Fällen verlangen, dass ihnen die Belege zum Endvisum vorgelegt werden.
+<sup>1</sup> Der Antrag an den Regierungsrat enthält:
 
-<sup>3</sup> Die Belege über Löhne und Spesen sind dem Personalamt, alle andern Belege der Finanzverwaltung zum Vollzug zuzustellen.
+- a) die genaue Umschreibung des Vorhabens;
+- b) die Berechnung der Ausgabenhöhe;
+- c) die Bestimmung der Zuständigkeit für die Ausgabenbewilligung;
+- d) die Folgekosten;
+- e) die Rechtsgrundlage;
+- f) die beanspruchten Voranschlagskonti;
+- g) die Auswirkung auf den Finanzplan;
+- h) weitere Angaben bei Bedarf.
 
-<sup>4</sup> Finanzverwaltung und Personalamt prüfen die Ordnungsmässigkeit der Belege, insbesondere auf:
+<sup>2</sup> Das Finanzdepartement ist rechtzeitig zum Mitbericht einzuladen.
 
-- a) Kontierung;
-- b) Vollständigkeit;
-- c) Unterschriften der Anweisungsberechtigten;
-- d) Einhaltung der Zahlungsmodalitäten (Skonto, Währung usw.).
+###### § 31 7. Zuständigkeiten für die Ausgabenbewilligung – a) Im Allgemeinen
 
-<sup>5</sup> Nicht ordnungsgemäss erstellte Belege sind an die zahlungsanweisende Stelle zur Korrektur zurückzuweisen.
+<sup>1</sup> Die Departemente und die Staatskanzlei beschliessen in ihrem Zuständigkeitsbereich über Ausgaben bis einmalig Fr. 1 000 000.-- oder jährlich wiederkehrend Fr. 100 000.--. Sie können den ihnen unterstellten Verwaltungseinheiten ihre Kompetenzen ganz oder teilweise übertragen.
 
-# VI. Zahlungsverkehr
+<sup>2</sup> Spezialgesetzliche Ausgabekompetenzen sind vorbehalten.
 
-###### § 28 Zuständigkeit
+###### § 32 b) Erwerb von Grundstücken
 
-<sup>1</sup> Die Finanzverwaltung besorgt den Zahlungsverkehr.
+Das Baudepartement ist zuständig für die Bewilligung von Ausgaben im Zusammenhang mit dem Erwerb von Grundstücken bis zu einer einmaligen Höhe von Fr. 10 000.--.
 
-<sup>2</sup> Der Vorsteher des Finanzdepartements kann bestimmte Dienststellen zur Errichtung eigener Kassenstellen ermächtigen. Die zuständigen Departementsvorsteher bezeichnen die verantwortlichen Kassenführer.
+###### § 33 8. Form der Ausgabenbewilligung
 
-###### § 29 Bargeld, Postcheck- und Bankkonten
+<sup>1</sup> Die Departemente und Verwaltungseinheiten bewilligen die Ausgaben ab einmalig Fr. 100 000.-- oder jährlich wiederkehrend Fr. 10 000.-- schriftlich.
 
-<sup>1</sup> Der Zahlungsverkehr ist soweit als möglich bargeldlos durch Postcheck-, Bank- oder Verrechnungsanweisungen zu vollziehen.
+<sup>2</sup> Die übrigen Ausgaben werden mit der Zahlungsanweisung bewilligt.
 
-<sup>2</sup> Die Eröffnung neuer Postcheck- und Bankrechnungen bedarf der Zustimmung des Vorstehers des Finanzdepartements.
+###### § 34 9. Informationspflicht
 
-<sup>3</sup> Über Postcheck- und Bankguthaben darf nur mit Doppelunterschrift verfügt werden. Die Zeichnungsberechtigten werden durch Beschluss des Regierungsrates bestimmt.
+Der Regierungsrat legt im Rahmen des Jahresberichts seine Beschlüsse über folgende notwendige Ausgaben offen:
 
-<sup>4</sup> Bargeldbestände und Guthaben auf Postcheck- und Bankkonten sind möglichst klein zu halten. Entbehrliche Mittel sind ohne Verzug der Finanzverwaltung zu überweisen.
+- a) einmalige Ausgaben über Fr. 1 000 000.--;
+- b) jährlich wiederkehrende Ausgaben über Fr. 100 000.--.
 
-###### § 30 Aufbewahrung
+###### § 35 10. Verwendung
+
+Der Regierungsrat entscheidet über die Verwendung einzelner untrennbarer Bestandteile einer vom Kantonsrat bewilligten Ausgabe, soweit diese übersteigen:
+
+- a) einmalige Ausgaben über Fr. 1 000 000.--;
+- b) jährlich wiederkehrende Ausgaben über Fr. 100 000.--.
+
+###### § 36 11. Ausgabenkontrolle
+
+Die Kontrolle über die Einhaltung der Ausgabenbewilligungen obliegt den durch die Bewilligung ermächtigten Verwaltungseinheiten.
+
+###### § 37 12. Rechenschaftsablage – a) Ausgabenbewilligungen des Kantonsrats
+
+<sup>1</sup> Das Amt für Finanzen führt ein Verzeichnis der vom Kantonsrat bewilligten Ausgaben, die noch nicht abgerechnet worden sind.
+
+<sup>2</sup> Der Status der vom Kantonsrat bewilligten Ausgaben wird im Jahresbericht aufgeführt.
+
+<sup>3</sup> Nicht beanspruchte Ausgabenbewilligungen sind abzurechnen.
+
+###### § 38 b) Weitere Ausgabenbewilligungen
+
+Die Departemente und Verwaltungseinheiten rechnen die übrigen Ausgaben im Rahmen des Zahlungsanweisungsverfahrens ab.
+
+# IV. Rechnungslegung
+
+## A. Jahresrechnung
+
+###### § 39 1. Anwendbare Normen
+
+Für die Rechnungslegung gelten die dem harmonisierten Rechnungslegungsmodell der Konferenz der kantonalen Finanzdirektoren zu Grunde liegenden Fachempfehlungen gemäss Anhang 1.
+
+###### § 40 2. Gliederung
+
+Die Gliederung der Jahresrechnung richtet sich nach dem Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der kantonalen Finanzdirektoren nach Massgabe von Anhang 2.
+
+###### § 41 3. Anhang der Jahresrechnung – a) Eventualverbindlichkeiten
+
+Eventualverbindlichkeiten ab dem Betrag von Fr. 2 000 000.-- sind im Anhang der Jahresrechnung auszuweisen.
+
+###### § 42 b) Ausweis über die Spezialfonds
+
+Der Ausweis über die Spezialfonds enthält die Bezeichnung und den Zweck des Fonds, den Finanzbestand zu Beginn und am Ende der Periode sowie dessen Aufwand und Ertrag gegliedert nach kumulierten Aufwand- und Ertragsarten.
+
+## B. Bilanzierung und Bewertung
+
+###### § 43 1. Aktivierungs- und Passivierungsgrenzen
+
+<sup>1</sup> Investitionen bis zu Fr. 100 000.-- werden als Aufwand der Erfolgsrechnung, darüber liegende als Ausgabe der Investitionsrechnung belastet.
+
+<sup>2</sup> Rückstellungen sind ab einem Betrag von Fr. 2 000 000.-- zu passivieren.
+
+<sup>3</sup> Das Finanzdepartement prüft die Bildung von Rückstellungen mittels einer Umfrage bei den Departementen und der Staatskanzlei.
+
+###### § 44 2. Sachanlagen im Finanzvermögen
+
+Die Buchwerte der Sachanlagen im Finanzvermögen werden alle fünf Jahre überprüft und bei Bedarf neu bewertet. Zudem ist die Zuordnung zum Finanzvermögen zu prüfen.
+
+###### § 45 3. Anlagekategorien, Abschreibungssätze und Nutzungsdauer
+
+<sup>1</sup> Die Anlagen im Verwaltungsvermögen werden jährlich zu folgenden Sätzen auf dem Restbuchwert abgeschrieben:
+
+| a) | Investitionen der Spezialfinanzierung Strassenwesen | 100% |
+|---|---|---|
+| b) | übrige Verkehrswege, Wasserbauten und Tiefbauten | 10% |
+| c) | Hochbauten | 10% |
+| d) | Mobilien | 40% |
+| e) | immaterielle Anlagen | 40% |
+
+<sup>2</sup> Die Anlagen im Verwaltungsvermögen werden während der folgenden Anzahl Jahre abgeschrieben und im letzten Jahr vollständig wertberichtigt:
+
+| a) Investitionen der Spezialfinanzierung Strassenwesen | 0 Jahre |
+|---|---|
+| b) übrige Verkehrswege, Wasserbauten und Tiefbauten | 40 Jahre |
+| c) Hochbauten | 40 Jahre |
+| d) Mobilien | 5 Jahre |
+| e) immaterielle Anlagen | 5 Jahre |
+
+<sup>3</sup> Investitionsausgaben werden fortlaufend per Jahresende aktiviert und planmässig abgeschrieben.
+
+<sup>4</sup> Grundstücke für Hochbauten und Waldungen im Verwaltungsvermögen werden nicht abgeschrieben.
+
+###### § 46 4. Zusätzliche Abschreibungen
+
+<sup>1</sup> Zusätzliche Abschreibungen sind zulässig, wenn sie im Voranschlag enthalten sind.
+
+<sup>2</sup> In den Voranschlag aufgenommen werden dürfen zusätzliche Abschreibungen, sofern im Aufgaben- und Finanzplan für die Folgejahre überdurchschnittlich hohe Investitionen enthalten sind.
+
+## C. Buchführung
+
+###### § 47 1. Gegenstand
+
+Die Buchführung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
+
+###### § 48 2. Inventar
+
+Die Verwaltungseinheiten führen Wert- und Sachinventare gemäss den Weisungen des Regierungsrats.
+
+###### § 49 3. Aufbewahrung
 
 <sup>1</sup> Bargeld, Wertschriften und andere Wertgegenstände sind möglichst feuer- und diebstahlsicher zu verwahren.
 
-<sup>2</sup> Die Kassenbestände dürfen nicht unter gemeinsamem Verschluss mit privaten Werten aufbewahrt werden.
+<sup>2</sup> Belege sind zusammen mit der Buchhaltung während zehn Jahren aufzubewahren. Vorbehalten bleiben weitergehende Vorschriften in der Spezialgesetzgebung.
 
-# VII. Schlussbestimmungen
+<sup>3</sup> Die Aufbewahrung kann elektronisch erfolgen, wenn die Sicherheit vor Verlust und Beschädigung, die Integrität, die Authentizität und die Verfügbarkeit sichergestellt sind.
 
-###### § 31 Aufhebung bisherigen Rechts
+## D. Sonderrechnungen
 
-Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^8] wird aufgehoben.
+###### § 50 1. Buchführung Spezialfinanzierungen
 
-###### § 32
+Der Spezialfinanzierung sind alle direkten und wesentlichen indirekten Aufwände und die Investitionsausgaben zu belasten sowie alle Erträge und die Einnahmen gutzuschreiben.
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+###### § 51 2. Interne Zinsen
 
-<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^9]
+Der Zinssatz auf Verpflichtungen und Vorschüssen der Spezialfinanzierung und Spezialfonds wird durch den Regierungsrat im Rahmen der Weisungen zum Aufgaben- und Finanzplan festgelegt.
 
-[^1]: GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130), vom 9. Februar 2010 (GS 22-93), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 1. April 2014 (GS 24-2).
+# V. Zahlungsanweisung, Zahlungsverkehr und Liquiditätsbewirtschaftung
+
+## A. Zahlungsanweisung
+
+###### § 52 1. Begriff
+
+Eine Anweisung stellt den Auftrag für eine Buchung zulasten oder zugunsten eines Kontos der Erfolgsrechnung, der Investitionsrechnung oder Bilanz dar.
+
+###### § 53 2. Form
+
+<sup>1</sup> Die Anweisung bedarf eines Belegs mit einer Unterschrift für die materielle Prüfung, einer Unterschrift für die formelle Prüfung und einer Unterschrift für die Anweisung.
+
+<sup>2</sup> Die drei Unterschriften müssen von mindestens zwei Personen stammen. Wer mit der Anweisung begünstigt wird, darf die Unterschrift für die Anweisung nicht selbst erteilen.
+
+<sup>3</sup> Die Anweisung mittels Beschluss des Regierungsrats gilt ohne Unterschriften als vollständig. Sie enthält die Kontonummer, die Kostenstelle, den Endbetrag und das Valutadatum.
+
+###### § 54 3. Prüfung
+
+<sup>1</sup> Mit der Unterschrift für die materielle Prüfung wird die Richtigkeit der Buchung bestätigt bezüglich:
+
+- a) Lieferung der Güter und Erbringung der Dienstleistungen an den Kanton;
+- b) Übereinstimmung mit dem Auftrag (Offerte);
+- c) Übereinstimmung mit den Rechtsgrundlagen im Fall von Zahlungen ohne Gegenleistungen;
+- d) korrekter Berechnung des Endbetrags inklusive Abzug allfälliger Rabatte und Skonti;
+- e) Richtigkeit der Kontierung und eines allfälligen Buchungstexts;
+- f) ausreichendem Voranschlagskredit und vorliegender Ausgabenbewilligung.
+
+<sup>2</sup> Mit der Unterschrift für die formelle Prüfung wird bestätigt, dass die Belege ordnungsgemäss erstellt und die für die Anweisung erforderlichen Angaben vollständig und korrekt sind.
+
+<sup>3</sup> Mit der Unterschrift für die Anweisung wird bestätigt, dass die Prüfung der materiellen und formellen Richtigkeit durch die sachkundigen Personen erfolgt ist und keine Kenntnis von einer strafbaren Handlung besteht.
+
+###### § 55 4. Aufsicht
+
+Die Departementsvorsteher und der Staatsschreiber bezeichnen die Anweisungsberechtigten der ihnen unterstellten Verwaltungseinheiten.
+
+## B. Zahlungsverkehr
+
+###### § 56 1. Zuständigkeit
+
+<sup>1</sup> Das Amt für Finanzen besorgt den Zahlungsverkehr, die Führung von Kassen, Post- und Bankkonten sowie die Verwaltung der Verfügungsberechtigungen.
+
+<sup>2</sup> Der Vorsteher des Finanzdepartements kann Verwaltungseinheiten schriftlich zur Besorgung von spezifischen Teilen des Zahlungsverkehrs und zur Führung von Kassen sowie Post- und Bankkonten ermächtigen, soweit dies einem effizienten Geschäftsablauf dient.
+
+###### § 57 2. Kassen, Post- und Bankkonten
+
+<sup>1</sup> Kassenbestände sind täglich abzustimmen und unter sicherem Verschluss getrennt von anderen Vermögenswerten aufzubewahren.
+
+<sup>2</sup> Über Post- und Bankkonten darf nur mit Doppelunterschrift verfügt werden. Der Vorsteher des Finanzdepartements erteilt die Zeichnungsberechtigungen.
+
+<sup>3</sup> Die Verfügungsberechtigung des Amts für Finanzen und die Abbildung in der Buchhaltung sind zu gewährleisten.
+
+###### § 58 3. Bewirtschaftung und Bewertung von offenen Forderungen
+
+<sup>1</sup> Das Finanzdepartement sorgt für eine einheitliche Bewertung und Bewirtschaftung von offenen Forderungen und Verlustscheine des Kantons.
+
+<sup>2</sup> Verlustscheine werden katalogisiert und nach Massgabe ihrer Höhe, der Art des Schuldners sowie des Verjährungsdatums bewirtschaftet.
+
+## C. Elektronische Belege und Unterschriften
+
+###### § 59
+
+Elektronische Belege und elektronische Unterschriften sind den schriftlichen gleichgesetzt, sofern:
+
+- a) die Identifizierung, Authentisierung und Autorisierung der Personen, welche die Genehmigung erteilt und die Freigabe bewilligt, gewährleistet ist;
+- b) die Genehmigung und die Freigabe protokolliert wird und
+- c) die Integrität der Daten über erfasste Belege und der dokumentierten Genehmigungsvorgänge sichergestellt ist.
+
+## D. Liquiditätsbewirtschaftung
+
+###### § 60
+
+<sup>1</sup> Die unmittelbar verfügbare Liquidität richtet sich an einem Zielwert von fünf Prozent des liquiditätswirksamen Bruttoaufwands der Erfolgsrechnung und der Investitionsrechnung gemäss Voranschlag aus.
+
+<sup>2</sup> Das Amt für Finanzen entscheidet über die Aufnahme und die Anlage von Geldern mit Laufzeit von unter zwei Jahren im Rahmen des absehbaren Liquiditätsverlaufs und der Marktverhältnisse.
+
+<sup>3</sup> Zeigt die Simulation des Liquiditätsverlaufs unter Berücksichtigung der gesetzlichen Zielsetzungen und des aktuellen Aufgaben- und Finanzplans langfristig einen Überschuss oder eine Unterversorgung an Liquidität, so unterbreitet das Finanzdepartement dem Regierungsrat Bewirtschaftungsmassnahmen zur Genehmigung. Es beachtet dabei die Fristenkongruenz und Marktverhältnisse.
+
+# VI. Schlussbestimmungen
+
+###### § 61 1. Aufhebung bisherigen Rechts
+
+Mit Inkrafttreten dieser Verordnung wird die Vollzugsverordnung zum Gesetz über den kantonalen Finanzhaushalt vom 23. Dezember 1986[^6] aufgehoben.
+
+###### § 62 2. Änderung bisherigen Rechts
+
+Die nachstehenden Erlasse werden wie folgt geändert:
+
+# a) Verordnung über den Fonds zur Förderung der Kultur vom 25. Juni 1996[^7]
+
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^8] beschliesst:
+
+§ 1 Abs. 1
+
+<sup>1</sup> Es besteht ein „Fonds zur Förderung der Kultur“ (Kulturfonds) als Spezialfonds im Sinne von § 44 FHG.
+
+# b) Verordnung über den Fonds zur Förderung des Sports vom 29. November 1994[^9]
+
+Ingress Der Regierungsrat des Kantons Schwyz, gestützt auf § 44 Abs. 3 des Gesetzes über den kantonalen Finanzhaushalt vom 20. November 2013 (FHG),[^10] beschliesst:
+
+§ 1 Abs. 1
+
+<sup>1</sup> Es besteht ein „Fonds zur Förderung des Sports“ als Spezialfonds im Sinne von § 44 des Gesetzes über den kantonalen Finanzhaushalt.
+
+# c) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^11]
+
+Ersatz von Ausdrücken In § 14 Bst. b wird der Ausdruck „Finanzverwaltung“ durch „Amt für Finanzen“ ersetzt.
+
+# d) Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer vom 20. Dezember 1994[^12]
+
+Ersatz von Ausdrücken In §§ 1, 4 Ziff. 2, 7 Normüberschrift und Einleitungssatz sowie 9 Abs. 1 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
+
+# e) Steuerbezugsverordnung vom 19. Dezember 2000[^13]
+
+Ersatz von Ausdrücken In §§ 5 Abs. 2 und 6 Abs. 3 wird der Ausdruck „Finanzverwaltung“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
+
+# f) Grundstückgewinnsteuerverordnung (GGStV) vom 29. Mai 2001[^14]
+
+Ersatz von Ausdrücken In §§ 13 Abs. 3, 20, 26 Abs. 1 und 2, 27 Abs. 1 sowie 28 Abs. 1 und 2 werden die Ausdrücke „Kantonale Finanzverwaltung“ und „Finanzverwaltung des Kantons Schwyz“ mit entsprechenden grammatikalischen Anpassungen durch „Amt für Finanzen“ ersetzt.
+
+# g) Verordnung zum Enteignungsgesetz vom 30. Dezember 2010[^15]
+
+Ersatz von Ausdrücken In § 21 wird der Ausdruck „Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
+
+# h) Mittelschulverordnung (MSV) vom 11. August 2009[^16]
+
+Ersatz von Ausdrücken In § 9 Abs. 2 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
+
+# i) Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport vom 4. August 1975[^17]
+
+Ersatz von Ausdrücken In § 4 wird der Ausdruck „Kantonale Finanzverwaltung“ mit entsprechender grammatikalischer Anpassung durch „Amt für Finanzen“ ersetzt.
+
+###### § 63 3. Publikation, Inkrafttreten
+
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+<sup>2</sup> Sie tritt am 1. Januar 2016 in Kraft.[^18]
+
+# Anhang 1
+
+Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (§ 39):
+
+| Nr. | Fachempfehlung | Gültige Version | Abweichung |
+|---|---|---|---|
+| 1 | Elemente des Rechnungsmodells | 25.01.2008 |  |
+| 2 | Grundsätze | 25.01.2008 |  |
+| 3 | Kontenrahmen und funktionale Gliederung | 25.01.2008 | Investitionsbeiträge werden nicht in der Bilanz aktiviert und über eine definierte Nutzungsdauer abgeschrieben. Die Investitionsbeiträge werden im Jahr der Ausrichtung direkt über die Erfolgsrechnung verbucht. Einkommen- und Vermögenssteuern sowie Ertrags- und Kapitalsteuern werden nicht getrennt ausgewiesen. |
+| 4 | Erfolgsrechnung | 25.01.2008 |  |
+| 5 | Aktive und passive Rechnungsabgrenzung | 25.01.2008 |  |
+| 6 | Wertberichtigungen | 25.01.2008 |  |
+| 7 | Steuererträge | 25.01.2008 | In den Steuerteilbereichen Direkte Bundessteuern, Quellensteuern, Verrechnungssteuern und Steuern auf Lotteriegewinnen wird das Kassaprinzip angewendet. |
+| 8 | Spezialfinanzierungen und Vorfinanzierung | 25.01.2008 | Aufwände und Erträge bzw. Ausgaben und Einnahmen der Spezialfonds werden ausserhalb der Erfolgs- und Investitionsrechnung erfasst. Der Ausweis erfolgt im Anhang zur Jahresrechnung in komprimierter Form. |
+| 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 | Für künftige Arbeitgeber-Sanierungsbeiträge im Fall einer Unterdeckung an die Pensionskasse des Kantons Schwyz gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 2014[^19] werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanierungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
+| 10 | Investitionsrechnung | 25.01.2008 |  |
+| 11 | Bilanz | 25.01.2008 |  |
+| 12 | Anlagegüter und Anlagebuchhaltung | 25.01.2008 | Investitionen der Spezialfinanzierung Strassenwesen werden im Jahr der Aktivierung zu 100% abgeschrieben. |
+| 13 | Konsolidierte Betrachtungsweise | 25.01.2008 |  |
+| 14 | Geldflussrechnung | 25.01.2008 |  |
+| 15 | Eigenkapitalnachweis | 25.01.2008 |  |
+| 16 | Anhang zur Jahresrechnung | 25.01.2008 |  |
+| 17 | Finanzpolitische Zielgrössen und Instrumente | 25.01.2008 |  |
+| 18 | Finanzkennzahlen | 25.01.2013 |  |
+| 19 | Vorgehen beim Übergang zu HRM2 | 25.01.2008 |  |
+| 21 | Finanzinstrumente | 25.01.2013 |  |
+
+# Anhang 2
+
+Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell der Konferenz der kantonalen Finanzdirektoren (§ 40):
+
+- 1. Bilanz
+
+| 1 | Aktiven | 2 | Passiven |
+|---|---|---|---|
+| 10 | Finanzvermögen | 20 | Fremdkapital |
+| 100 | Flüssige Mittel und kurzfristige Geldanlagen | 200 | Laufende Verbindlichkeiten |
+| 101 | Forderungen | 201 | Kurzfristige Finanzverbindlichkeiten |
+| 102 | Kurzfristige Finanzanlagen | 204 | Passive Rechnungsabgrenzung |
+| 104 | Aktive Rechnungsabgrenzungen | 205 | Kurzfristige Rückstellungen |
+| 106 | Vorräte und angefangene Arbeiten | 206 | Langfristige Finanzverbindlichkeiten |
+| 107 | Finanzanlagen | 208 | Langfristige Rückstellungen |
+| 108 | Sachanlagen FV | 209 | Verbindlichkeiten gegenüber Spezialfinanzierungen und Fonds im Fremdkapital |
+| 109 | Forderungen gegenüber Spezialfinanzierungen Fonds im Fremdkapital | und |  |
+| 14 | Verwaltungsvermögen | 29 | Eigenkapital |
+| 140 | Sachanlagen VV | 290 | Verpflichtungen (+) bzw. Vorschüsse (-) gegenüber Spezialfinanzierungen |
+| 142 | Immaterielle Anlagen | 291 | Fonds |
+| 144 | Darlehen | 296 | Neubewertungsreserve Finanzvermögen |
+| 145 | Beteiligungen, Grundkapitalien | 298 | Übriges Eigenkapital |
+| 148 | Kumulierte zusätzliche Abschreibungen | 299 | Bilanzüberschuss/-fehlbertrag |
+
+- 2. Erfolgsrechnung
+
+| 3 | Aufwand | 4 | Ertrag |
+|---|---|---|---|
+| 30 | Personalaufwand | 40 | Fiskalertrag |
+| 31 | Sach- und übriger Betriebsaufwand | 41 | Regalien und Konzessionen |
+| 33 | Abschreibungen Verwaltungsvermögen | 42 | Entgelte |
+| 34 | Finanzaufwand | 43 | Verschiedene Erträge |
+
+| 35 | Einlagen in Fonds und Spezialfinanzierungen | 44 | Finanzertrag |
+|---|---|---|---|
+| 36 | Transferaufwand | 45 | Entnahmen aus Fonds und Spezialfinanzierungen |
+| 37 | Durchlaufende Beiträge | 46 | Transferertrag |
+| 38 | Ausserordentlicher Aufwand | 47 | Durchlaufende Beiträge |
+| 39 | Interne Verrechnungen | 48 | Ausserordentlicher Ertrag |
+|  |  | 49 | Interne Verrechnungen |
+
+  - 3. Investitionsrechnung
+
+| 5 | Investitionsausgaben | 6 | Investitionseinnahmen |
+|---|---|---|---|
+| 50 | Sachanlagen | 60 | Übertragung von Sachanlagen in das Finanzvermögen |
+| 51 | Investitionen auf Rechnung Dritter | 61 | Rückerstattungen |
+| 52 | Immaterielle Anlagen | 62 | Abgang immaterieller Anlagen |
+| 54 | Darlehen | 63 | Investitionsbeiträge für eigene Rechnung |
+| 55 | Beteiligungen und Grundkapitalien | 64 | Rückzahlung von Darlehen |
+| 58 | Ausserordentliche Investitionen | 65 | Übertragung von Beteiligungen |
+| 59 | Übertrag an Bilanz | 68 | Ausserordentliche Investitionseinnahmen |
+|  |  | 69 | Übertrag an Bilanz |
+
+# Anhang 3
+
+Kosten- und Leistungsrechnungen der Verwaltungseinheiten (§ 23):
+
+| Verwaltungseinheit | Bereich |
+|---|---|
+| Keine |  |
+
+[^1]: GS 24-60.
 [^2]: SRSZ 144.110.
-[^3]: Abs. 2 in der Fassung vom 1. April 2014.
-[^4]: Abs. 2 in der Fassung vom 1. April 2014.
-[^5]: Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 neu eingefügt am 1. April 2014.
-[^6]: Abs. 1 in der Fassung vom 1. April 2014.
-[^7]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
-[^8]: GS 16-364, 16-857.
-[^9]: Änderungen vom 12. Juni 2007 am 1. Juli 2007 (Abl 2007 1090), vom 9. Februar 2010 am 1. März 2010 (Abl 2010 386), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 1. April 2014 am 15. April 2014 (Abl 2014 802) in Kraft getreten.
+[^3]: SRSZ 231.110.
+[^4]: SRSZ 143.111.
+[^5]: SRSZ 172.200.
+[^6]: GS 17-633.
+[^7]: SRSZ 671.111.
+[^8]: SRSZ 144.110.
+[^9]: SRSZ 681.211.
+[^10]: SRSZ 144.110.
+[^11]: SRSZ 143.111.
+[^12]: SRSZ 171.111.
+[^13]: SRSZ 172.212.
+[^14]: SRSZ 172.213.
+[^15]: SRSZ 470.111.
+[^16]: SRSZ 623.111.
+[^17]: SRSZ 681.111.
+[^18]: Abl 2015 2849.
+[^19]: SRSZ 145.210.
