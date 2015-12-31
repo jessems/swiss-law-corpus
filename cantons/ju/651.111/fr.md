@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2015"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2016"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/50669/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2015
-du 11 novembre 2014
+financière pour l'année 2016
+du 10 novembre 2015
 Le Gouvernement de la République et Canton du Jura,
-vu la loi du 20 octobre 2004 concernant la péréquation financière1),
+vu la loi du 20 octobre 2004 concernant la péréquation financière 1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
 arrête :
 
@@ -48,15 +48,15 @@ d) Indice des ressources
 
 :
 
-2'685.86 CHF/habitant
+2'797.90 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
 
 e) Indice des ressources de début de
-zone neutre (xn1 ou yn1, si xn1=yn1)
+zone neutre (xn1 ou yn1, si xn1=yn1) 
 f) Indice des ressources donnant
-accès à la dotation minimale (xd1)
+accès à la dotation minimale (xd1) 
 g) Indice des ressources après
 dotation minimale (yd1)
 h) Coefficient progressif d'alimentation
@@ -82,7 +82,7 @@ Q générale moyenne
 
 :
 
-80
+78
 
 :
 :
@@ -90,8 +90,8 @@ Q générale moyenne
 :
 
 0.100
-0.480
-450
+0.430
+500
 100
 
 :
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.29 (arrondi)
-2.29 (arrondi)
+1.28 (arrondi)
+2.28 (arrondi)
 1
 0.75
-2.29 (arrondi)
+2.28 (arrondi)
 1
 
 651.111
@@ -115,8 +115,8 @@ a
 b
 :
 
-0.3846 (arrondi)
-55.3846 (arrondi)
+0.4615 (arrondi)
+48.4615 (arrondi)
 
 Coefficient de
 transfert de la
@@ -150,21 +150,24 @@ Montant S répa à répartir en matière de
 charges structurelles topographiques
 liées à la surface par habitant
 
-b) de déneigement
-
 :
-
-structurelles
 
 CHF 150'000
 
 Surfaces par commune S com et par
 habitant S com hab
+
 :
-Surface moyenne par habitant S com hab :
 
 Selon tableau en annexe3)
-1,17 ha/hab
+
+b) de déneigement
+
+structurelles
+
+Surface moyenne par habitant S com hab :
+
+1,16 ha/hab
 
 Coefficient de compensation ks
 
@@ -232,33 +235,6 @@ Porrentruy, montant à compenser
 b) Utilisation par
 la population
 
-District de Delémont
-Bibliothèque de la Ville
-Ludothèque
-Piscines couverte et plein air
-District de Porrentruy
-Bibliothèque municipale
-Bibliothèque municipale des
-jeunes
-Centre de la jeunesse
-Ludothèque municipale
-Piscine de plein air
-c) Isochrones
-
-Valeurs des isochrones
-
-d) Répartition
-pour le district
-de Delémont
-
-District de Delémont
-
-e) Répartition
-pour le district
-de Porrentruy
-
-CHF 880'311
-CHF 202'869
 Communes
 de la couronne
 
@@ -300,23 +276,23 @@ du district
 
 :
 
-10 minutes
-15 minutes
-20 minutes
+ 10 minutes
+ 15 minutes
+ 20 minutes
 
-Communes de la couronne
-
-:
-
-Isochrone 10 minutes
+ Communes de la couronne
 
 :
 
-Isochrone 15 minutes
+ Isochrone 10 minutes
 
 :
 
-Isochrone 20 minutes
+ Isochrone 15 minutes
+
+:
+
+ Isochrone 20 minutes
 
 :
 
@@ -330,12 +306,40 @@ Movelier, Pleigne, Rebeuvelier,
 Vellerat.
 Saulcy.
 
+District de Delémont
+ Bibliothèque de la Ville
+ Ludothèque
+ Piscines couverte et plein air
 District de Porrentruy
-Communes de la couronne
+ Bibliothèque municipale
+ Bibliothèque municipale des
+jeunes
+ Centre de la jeunesse
+ Ludothèque municipale
+ Piscine de plein air
+c) Isochrones
+
+Valeurs des isochrones
+
+d) Répartition
+pour le district
+de Delémont
+
+District de Delémont
+
+e) Répartition
+pour le district
+de Porrentruy
+
+CHF 903'581
+CHF 239'183
+
+District de Porrentruy
+ Communes de la couronne
 
 :
 
-Isochrone 10 minutes
+ Isochrone 10 minutes
 
 :
 
@@ -348,11 +352,11 @@ Vendlincourt.
 3
 
 651.111
-Isochrone 15 minutes
+ Isochrone 15 minutes
 
 :
 
-Isochrone 20 minutes
+ Isochrone 20 minutes
 
 :
 
@@ -378,19 +382,19 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 19 novembre 2013 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2014 est
+Art. 7 L'arrêté du Gouvernement du 11 novembre 2014 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2015 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2015.
-Delémont, le 11 novembre 2014
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2016.
+Delémont, le 10 novembre 2015
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
+Le président : Michel Thentz
 Le chancelier : Jean-Christophe Kübler
 
 1)
@@ -400,6 +404,6 @@ Le chancelier : Jean-Christophe Kübler
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2014, n° 44, p. 891-892
+se trouve dans le Journal officiel 2015, n° 41, p. 848-850
 
 4
