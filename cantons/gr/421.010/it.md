@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47712/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47719/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinanza relativa alla legge scolastica
-del 25 settembre 2012 (stato 1 gennaio 2015)
+del 25 settembre 2012 (stato 1 gennaio 2016)
 
 emanata dal Governo il 25 settembre 2012
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 97 della legge per le scuole
@@ -642,16 +642,9 @@ Gli enti scolastici possono anche stabilire per lo sviluppo degli stipendi una r
 
 6. Finanziamento delle scuole
 6.1. PRINCIPIO
-Art. 62
-Indici di capacità finanziaria
-1
-Per la determinazione dei sussidi cantonali alle corporazioni di comuni viene ponderata la capacità finanziaria dei comuni interessati in proporzione al numero dei
-loro abitanti.
-2
-Quale base per il numero di abitanti dei comuni vale l'ultima statistica federale dello stato annuale della popolazione (STATPOP) disponibile.
-3
-Le basi statistiche per la determinazione delle aliquote di sussidio determinanti per
-le corporazioni di comuni vengono aggiornate ogni due anni.
+Art. 62 *
+
+…
 
 6.2. CONTRIBUTI DEL CANTONE E DEGLI ENTI SCOLASTICI
 Art. 63
@@ -659,6 +652,11 @@ Versamento delle forfetarie per la scuola regolare
 1
 Il Cantone versa agli enti scolastici le forfetarie per la scuola regolare per anno sco lastico con almeno un pagamento in acconto e un pagamento a saldo. È determinante
 il numero di allievi che gli enti scolastici contano il giorno di riferimento del censi mento degli allievi.
+2
+La forfetaria dalla perequazione dell'aggravio geotopografico e degli oneri scolastici versata in base al parametro quota degli allievi viene versata in due rate di pari
+importo. Se un comune non gestisce una propria scuola ed è al contempo affiliato a
+più di una corporazione scolastica, il contributo viene versato alla corporazione scolastica che riceve la più alta forfetaria per scuola regolare. La corporazione scolasti ca che riceve il contributo lo deve accreditare al comune corrispondente. *
+
 14
 
 421.010
@@ -694,8 +692,7 @@ Art. 66
 2. Calcolo
 1
 Le aliquote di base delle forfetarie supplementari per le piccole scuole ammontano
-per il grado elementare al massimo a 12 000 franchi e per il grado secondario I al
-massimo a 3000 franchi. È determinante il numero complessivo di allievi per ubicazione.
+per il grado elementare al massimo a 4000 franchi e per il grado secondario I al massimo a 1000 franchi. È determinante il numero complessivo di allievi per ubicazione. *
 2
 Il prodotto risultante dalla moltiplicazione del numero di allievi per la rispettiva
 aliquota di base conformemente al capoverso 1 si riduce in modo lineare con
@@ -730,7 +727,8 @@ costi per i corsi;
 b)
 costi per la supplenza.
 2
-Le aliquote di base per il calcolo dei contributi ai costi per le supplenze corrispon dono al 138 per cento dello stipendio iniziale di un insegnante della categoria corri spondente. Esse vanno moltiplicate per la percentuale della classe di capacità finan ziaria del comune.
+I contributi ai costi per le supplenze corrispondono al 28 per cento dello stipendio
+iniziale di un insegnante della categoria corrispondente. *
 3
 Gli enti scolastici si assumono le seguenti spese:
 a)
@@ -748,10 +746,16 @@ Art. 70
 L'Ufficio può vincolare il versamento dei contributi alla positiva conclusione del
 perfezionamento professionale.
 Art. 71
-Contributi ai costi di trasporto
+Forfetarie per i trasporti di allievi *
 1
-Il Cantone partecipa ai costi di trasporto per il tragitto casa – scuola. Non sono
-computabili i costi di trasporto per coprire il tragitto tra diverse ubicazioni scolastiche durante l'orario scolastico.
+Il Cantone concede agli enti scolastici contributi forfetari per tragitti casa-scuola
+degli allievi di oltre due chilometri. *
+2
+Il tragitto casa-scuola corrisponde alla distanza tra il luogo di domicilio degli allie vi e la sede scolastica. L'Ufficio stabilisce la distanza computabile tra le località in
+questione. Fa stato l'elenco delle località dell'Ufficio federale di statistica. La base è
+costituita dalla rilevazione del numero di allievi e dei luoghi di domicilio a settembre. *
+3
+La forfetaria ammonta a 65 franchi per allievo e anno scolastico per ogni chilometro di tragitto computabile casa-scuola in una sola direzione. *
 
 16
 
@@ -863,21 +867,61 @@ Tabella modifiche - Secondo decisione
 Decisione
 25.09.2012
 16.12.2014
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 Entrata in vigore
 01.08.2013
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
 Art. 34 cpv. 1
+Art. 62
+Art. 63 cpv. 2
+Art. 66 cpv. 1
+Art. 69 cpv. 2
+Art. 71
+Art. 71 cpv. 1
+Art. 71 cpv. 2
+Art. 71 cpv. 3
 
 Cambiamento
 prima versione
 modifica
+abrogazione
+introduzione
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2014-037
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 19
 
@@ -887,20 +931,60 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 34 cpv. 1
+Art. 62
+Art. 63 cpv. 2
+Art. 66 cpv. 1
+Art. 69 cpv. 2
+Art. 71
+Art. 71 cpv. 1
+Art. 71 cpv. 2
+Art. 71 cpv. 3
 
 20
 
 Decisione
 25.09.2012
 16.12.2014
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 Entrata in vigore
 01.08.2013
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+abrogazione
+introduzione
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2014-037
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021

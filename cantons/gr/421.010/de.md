@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47712/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Verordnung zum Schulgesetz (Schulverordnung)
-Vom 25. September 2012 (Stand 1. Januar 2015)
+Vom 25. September 2012 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
 Volksschulen des Kantons Graubünden (Schulgesetz) 2)
@@ -634,23 +634,15 @@ je 1 Prozent der ersten Lohnstufe.
 Die Schulträgerschaften können auch eine Regelung betreffend Lohnentwicklung
 analog dem kantonalen Personalrecht festlegen.
 
-14
-
-421.010
 6. Finanzierung der Schulen
 6.1. GRUNDSATZ
-Art. 62
-Finanzkraftsätze
-1
-Für die Ermittlung der Kantonsbeiträge an Gemeindeverbände wird die Finanzkraft
-der beteiligten Gemeinden proportional zur Einwohnerzahl gewichtet.
-2
-Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte verfügbare
-eidgenössische Statistik des jährlichen Bevölkerungsstandes (STATPOP).
-3
-Die statistischen Grundlagen für die Ermittlung der für die Gemeindeverbände
-massgebenden Beitragssätze werden alle zwei Jahre aktualisiert.
+Art. 62 *
 
+14
+
+…
+
+421.010
 6.2. BEITRÄGE DES KANTONS UND DER
 SCHULTRÄGERSCHAFTEN
 Art. 63
@@ -659,6 +651,11 @@ Art. 63
 Der Kanton überweist die Regelschulpauschalen den Schulträgerschaften pro
 Schuljahr mit mindestens einer Akontozahlung und einer Schlusszahlung. Massgebend sind die Schülerinnen und Schüler, welche die Schulträgerschaften am Stichtag
 der Schülerzahlerhebung unterrichten.
+2
+Die Pauschale aus dem Gebirgs- und Schullastenausgleich aufgrund der Masszahl
+Schülerquote wird in zwei gleich grossen Raten ausbezahlt. Führt eine Gemeinde
+keine eigene Schule und ist zugleich an mehr als einem Schulverband angeschlossen, so wird der Beitrag an jenen Schulverband ausgerichtet, der die höchste Regel schulpauschale erhält. Der beitragsempfangende Schulverband hat den Beitrag der
+entsprechenden Gemeinde anzurechnen. *
 Art. 64
 Schulleitungspauschale
 1
@@ -681,22 +678,21 @@ a)
 er sich ausserhalb eines geschlossenen Siedlungsgebietes oder in peripherer
 Lage befindet und sich in angemessener Nähe kein anderer Standort mit der
 gleichen Schulsprache und -stufe befindet;
-
-15
-
-421.010
 b)
-
 oder das Einzugsgebiet sehr weitläufig ist und die Mehrheit der Schülerinnen
 und Schüler einen langen Schulweg hat.
 3
 Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelege nen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
 Vorjahres.
+
+15
+
+421.010
 Art. 66
 2. Berechnung
 1
 Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen maximal für
-die Primarstufe 12 000 Franken und für die Sekundarstufe I 3000 Franken. Massgebend ist die Gesamtschülerzahl pro Standort.
+die Primarstufe 4000 Franken und für die Sekundarstufe I 1000 Franken. Massgebend ist die Gesamtschülerzahl pro Standort. *
 2
 Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz
 gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
@@ -721,7 +717,8 @@ Kurskosten;
 b)
 Kosten für die Stellvertretung.
 2
-Die Ausgangssätze zur Berechnung der Beiträge an die Kosten für die Stellvertretungen entsprechen 138 Prozent der Anfangsbesoldung einer Lehrperson der entsprechenden Lehrpersonenkategorie. Sie sind mit dem Prozentsatz der Finanzkraftklasse der Gemeinde zu multiplizieren.
+Die Beiträge an die Kosten für die Stellvertretungen entsprechen 28 Prozent der
+Anfangsbesoldung einer Lehrperson der entsprechenden Lehrpersonenkategorie. *
 3
 Die Schulträgerschaften kommen für folgende Kosten auf:
 a)
@@ -732,11 +729,7 @@ gemäss einem vom Departement festzulegenden Ansatz.
 4
 Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die Kosten
 für Kursunterlagen.
-16
-
-421.010
 5
-
 Obligatorische Weiterbildungskurse fallen in der Regel mindestens zur Hälfte in
 die unterrichtsfreie Zeit. Die Dauer der Stellvertretung wird durch das Departement
 festgelegt.
@@ -744,10 +737,23 @@ Art. 70
 2. Voraussetzungen für Beitragsausrichtung
 1
 Das Amt kann die Ausrichtung der Beiträge vom erfolgreichen Abschluss der Weiterbildung abhängig machen.
+
+16
+
+421.010
 Art. 71
-Beiträge an Transportkosten
+Pauschalen für Schülertransporte *
 1
-Der Kanton beteiligt sich an den Transportkosten für den Schulweg. Nicht anrechenbar sind die Transportkosten für Wege während der Schulzeit zwischen verschiedenen Schulstandorten.
+Der Kanton gewährt den Schulträgerschaften für Schulwege von Schülerinnen und
+Schülern von mehr als zwei Kilometern Pauschalbeiträge. *
+2
+Als Schulweg gilt die Entfernung zwischen dem Wohnort der Schülerinnen und
+Schüler und dem Schulstandort. Das Amt legt die anrechenbare Entfernung zwischen den betreffenden Orten fest. Massgebend ist das Ortschaftenverzeichnis des
+Bundesamtes für Statistik. Grundlage bildet die Schülerzahl- und Wohnortserhebung
+jeweils im September. *
+3
+Die Pauschale beträgt für ein Schuljahr pro Schülerin und Schüler 65 Franken pro
+Kilometer anrechenbarer einfacher Schulweg. *
 
 7. Instanzen
 Art. 72
@@ -850,21 +856,61 @@ Diese Verordnung tritt auf den 1. August 2013 in Kraft.
 Beschluss
 25.09.2012
 16.12.2014
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 Inkrafttreten
 01.08.2013
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
 Art. 34 Abs. 1
+Art. 62
+Art. 63 Abs. 2
+Art. 66 Abs. 1
+Art. 69 Abs. 2
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
+Art. 71 Abs. 3
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2014-037
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 19
 
@@ -874,20 +920,60 @@ AGS Fundstelle
 Element
 Erlass
 Art. 34 Abs. 1
+Art. 62
+Art. 63 Abs. 2
+Art. 66 Abs. 1
+Art. 69 Abs. 2
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
+Art. 71 Abs. 3
 
 20
 
 Beschluss
 25.09.2012
 16.12.2014
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 Inkrafttreten
 01.08.2013
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2014-037
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
