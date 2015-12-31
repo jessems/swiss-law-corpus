@@ -3,217 +3,144 @@ jurisdiction: "NW"
 number: "863.1"
 title: "Gesetz über die Märkte und das Reisendengewerbe"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/63323/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/863.1/versions/677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12067"
-format: "pdf"
+format: "lexwork"
 ---
 
-863.1 Gesetz über die Märkte und das Reisendengewerbe (Markt- und Reisendengesetz, MRG 10 )
-vom 1. Juni 2005 1
+863.1
+
+Gesetz<br>über die Märkte und das Reisendengewerbe \*
+
+(Markt- und Reisendengesetz, MRG)
+
+vom 01.06.2005 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. März 2001 über das
-Gewerbe der Reisenden 2 ,
+
+gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. März 2001 über das Gewerbe der Reisenden[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt das kantonale Marktrecht und den Vollzug der Bundesgesetzgebung über das Gewerbe der Reisenden.
 
-Dieses Gesetz regelt das kantonale Marktrecht und den Vollzug der Bundesgesetzgebung über das Gewerbe der
-Reisenden.
-II.
+# 2 Märkte
 
-MÄRKTE
+###### Art. 2 Begriff
 
-Art. 2
+<sup>1</sup> Als Markt im Sinne dieses Gesetzes gilt jede zeitlich und örtlich begrenzte, öffentliche Veranstaltung, an der mehrere Personen Waren, Tiere oder Dienstleistungen ausserhalb ständiger Verkaufsräume zur Bestellung oder zum Kauf anbieten.
 
-Begriff
+<sup>2</sup> Messen und Ausstellungen im Sinne des Bundesgesetzes[^2] gelten als Markt.
 
-1 Als Markt im Sinne dieses Gesetzes gilt jede zeitlich und örtlich begrenzte, öffentliche Veranstaltung, an der mehrere
-Personen Waren, Tiere oder Dienstleistungen ausserhalb ständiger Verkaufsräume zur Bestellung oder zum Kauf
-anbieten.
-2 Messen und Ausstellungen im Sinne des Bundesgesetzes 2 gelten als Markt.
+###### Art. 3 Bewilligungspflicht
 
-Art. 3
+<sup>1</sup> Wer einen Markt durchführen will, benötigt dafür die Bewilligung der Gemeinde.
 
-Bewilligungspflicht
+<sup>2</sup> Die Gemeinde kann Märkte selber durchführen.
 
-1 Wer einen Markt durchführen will, benötigt dafür die Bewilligung der Gemeinde.
-2 Die Gemeinde kann Märkte selber durchführen.
+###### Art. 4 Marktaufsicht
 
-Art. 4
+<sup>1</sup> Gemeinden, die einen Markt bewilligen oder durchführen, sind auf eigene Kosten zur Ausübung der Marktaufsicht verpflichtet, insbesondere zur Aufsicht über den Marktverkehr, die aufgeführten Waren sowie die Anbieterinnen und Anbieter.
 
-Marktaufsicht
+###### Art. 5 Marktreglement, Gebühren
 
-Gemeinden, die einen Markt bewilligen oder durchführen, sind auf eigene Kosten zur Ausübung der Marktaufsicht
-verpflichtet, insbesondere zur Aufsicht über den Marktverkehr, die aufgeführten Waren sowie die Anbieterinnen und
-Anbieter.
-Art. 5
+<sup>1</sup> Die Gemeinden können in einem Marktreglement weitere Vorschriften erlassen und die zu leistenden Gebühren festsetzen.
 
-Marktreglement, Gebühren
+###### Art. 6 Marktsperrre, Wegweisung
 
-Die Gemeinden können in einem Marktreglement weitere Vorschriften erlassen und die zu leistenden Gebühren
-festsetzen.
-Art. 6
+<sup>1</sup> Die Gemeinden sind befugt, Anbieterinnen und Anbieter, die den Marktvorschriften wiederholt zuwidergehandelt haben, auf unbestimmte Zeit vom Markt auszuschliessen.
 
-Marktsperrre, Wegweisung
+<sup>2</sup> Wer sich den Anordnungen der Marktaufsicht nicht fügt, kann von ihr vom Markt weggewiesen werden.
 
-1 Die Gemeinden sind befugt, Anbieterinnen und Anbieter, die den Marktvorschriften wiederholt zuwidergehandelt
-haben, auf unbestimmte Zeit vom Markt auszuschliessen.
-2 Wer sich den Anordnungen der Marktaufsicht nicht fügt, kann von ihr vom Markt weggewiesen werden.
+# 3 Gewerbe der Reisenden
 
-III.
+###### Art. 7 Zuständigkeit
 
-GEWERBE DER REISENDEN
+<sup>1</sup> Kantonale Behörde für den Vollzug des Bundesgesetzes über das Gewerbe der Reisenden ist das zuständige Amt. Es trifft alle Massnahmen und Entscheide, die nicht einer anderen Instanz übertragen sind.
 
-Art. 7
+<sup>2</sup> Das Amt informiert die gesuchstellenden Personen über sämtliche weiteren administrativen Auflagen, die sie bei der Ausübung ihres Berufes beachten müssen.
 
-Zuständigkeit
+###### Art. 8 Ausübungszeiten
 
-1 Kantonale Behörde für den Vollzug des Bundesgesetzes über das Gewerbe der Reisenden ist das zuständige Amt.
-Es trifft alle Massnahmen und Entscheide, die nicht einer anderen Instanz übertragen sind.
-2 Das Amt informiert die gesuchstellenden Personen über sämtliche weiteren administrativen Auflagen, die sie bei der
-Ausübung ihres Berufes beachten müssen.
+<sup>1</sup> An den öffentlichen Ruhetagen ist die Ausübung des bewilligungspflichtigen Reisendengewerbes untersagt; davon ausgenommen sind:
 
-Art. 8
+- 1. Märkte;
+- 2. das Betreiben eines Schaustellergewerbes oder eines Zirkus;
+- 3. der Verkauf von Getränken, genussfertigen Speisen und Blumen;
+- 4. der Verkauf von Waren aller Art in Verbindung mit einem besonderen Anlass.
 
-Ausübungszeiten
+<sup>2</sup> Die Ausübung des Reisendengewerbes durch das ungerufene Aufsuchen privater Haushalte ist an Werktagen von 9.00 Uhr bis 19.00 Uhr erlaubt.
 
-1 An den öffentlichen Ruhetagen ist die Ausübung des bewilligungspflichtigen Reisendengewerbes untersagt; davon
-ausgenommen sind:
+###### Art. 9 Benützung öffentlichen oder privaten Grundes
 
-1.
+<sup>1</sup> Die Bewilligung und die Bewilligungsfreiheit für ein Reisendengewerbe begründen keinen Anspruch, öffentlichen Grund über den Gemeingebrauch hinaus oder fremden privaten Grund zu benützen.
 
-Märkte;
+<sup>2</sup> Die Bewilligung für den Sondergebrauch an öffentlichen Wegen, Strassen und Plätzen richtet sich nach der Planungs- und Baugesetzgebung[^3] sowie der Strassengesetzgebung[^4]. \*
 
-2.
+###### Art. 10 Aufsicht
 
-das Betreiben eines Schaustellergewerbes oder eines Zirkus;
+<sup>1</sup> Kanton und Gemeinden überwachen das Reisendengewerbe.
 
-3.
+<sup>2</sup> Die kontrollierenden Organe sind berechtigt, bewilligungspflichtige oder bewilligungsfreie Reisendengewerbebetriebe zu betreten sowie Warenlager und Geschäftsunterlagen zu prüfen.
 
-der Verkauf von Getränken, genussfertigen Speisen und Blumen;
+<sup>3</sup> Die Verantwortlichen sind verpflichtet, über ihr Gewerbe alle erforderlichen Auskünfte zu erteilen.
 
-4.
+# 4 Rechtsschutz
 
-der Verkauf von Waren aller Art in Verbindung mit einem besonderen Anlass.
+###### Art. 11 \* …
 
-2 Die Ausübung des Reisendengewerbes durch das ungerufene Aufsuchen privater Haushalte ist an Werktagen von
-9.00 Uhr bis 19.00 Uhr erlaubt.
+# 5 Schlussbestimmungen
 
-Art. 9
+###### Art. 12 Vollzug
 
-Benützung öffentlichen oder privaten Grundes
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-1 Die Bewilligung und die Bewilligungsfreiheit für ein Reisendengewerbe begründen keinen Anspruch, öffentlichen
-Grund über den Gemeingebrauch hinaus oder fremden privaten Grund zu benützen.
-2 Die Bewilligung für den Sondergebrauch an öffentlichen Wegen, Strassen und Plätzen richtet sich nach der
-Planungs- und Baugesetzgebung 4 sowie der Strassengesetzgebung 5 . 10
+###### Art. 13 Aufhebung bisherigen Rechts
 
-Art. 10
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Aufsicht
+- 1. Gesetz vom 24. April 1938 betreffend den Hausierverkehr, das Verfahren bei Ausverkäufen und die Bekämpfung unlauteren Geschäftsgebarens[^5];
+- 2. Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz)[^6];
+- 3. Verordnung vom 26. Februar 1949 betreffend die Ausverkäufe und die Ausnahmeverkäufe[^7];
+- 4. Verordnung vom 7. Oktober 1857 über den Marktverkehr[^8].
 
-1 Kanton und Gemeinden überwachen das Reisendengewerbe.
-2 Die kontrollierenden Organe sind berechtigt, bewilligungspflichtige oder bewilligungsfreie Reisendengewerbebetriebe
-zu betreten sowie Warenlager und Geschäftsunterlagen zu prüfen.
-3 Die Verantwortlichen sind verpflichtet, über ihr Gewerbe alle erforderlichen Auskünfte zu erteilen.
+###### Art. 14 Inkrafttreten
 
-IV.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-RECHTSSCHUTZ
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^9] fest.
 
-Art. 11
+A 2005, 840, 1258
 
-Beschwerde
+# Änderungstabelle - Nach Beschluss
 
-1 Verfügungen des zuständigen Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei der
-zuständigen Direktion angefochten werden.
-2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung
-beim Regierungsrat angefochten werden.
-3 Beschwerdeentscheide der zuständigen Direktion sowie Verfügungen und Beschwerdeentscheide des
-Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht
-angefochten werden.
-
-V.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 12
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 13
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1.
-
-Gesetz vom 24. April 1938 betreffend den Hausierverkehr, das Verfahren bei Ausverkäufen und die Bekämpfung
-unlauteren Geschäftsgebarens 6 ;
-
-2.
-
-Gesetz vom 25. April 1976 über Handel, Gewerbe und Industrie (Gewerbegesetz) 7 ;
-
-3.
-
-Verordnung vom 26. Februar 1949 betreffend die Ausverkäufe und die Ausnahmeverkäufe 8 ;
-
-4.
-
-Verordnung vom 7. Oktober 1857 über den Marktverkehr 9 .
-
-Art. 14
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-
-Endnoten
-1
-
-A 2005, 840, 1258; Datum des Inkrafttretens: 1. September 2005
-
-2
-
-SR 943.1
-
-3
-
-NG 921.1
-
-4
-
-NG 611.1
-
-5
-
-NG 622.1
-
-6
-
-A 1938, 328; 1940, 390; 1958, 403
-
-7
-
-A 1976, 556; A 1987, 673 (nicht in Kraft getreten)
-
-8
-
-A 1949, 129
-
-9
-
-A 1857, 259; GB 1890, Bd. 1, 259
-
-10
-
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.06.2005 | 01.09.2005 | Erlass | Erstfassung | A 2005, 840, 1258 |
+| 21.05.2014 | 01.01.2015 | Erlasstitel | geändert | A 2014, 874, 2227, 2228 |
+| 21.05.2014 | 01.01.2015 | Art. 9 Abs. 2 | geändert | A 2014, 874, 2227, 2228 |
+| 27.05.2015 | 01.01.2016 | Art. 11 | aufgehoben | A 2015, 881, 1338 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.06.2005 | 01.09.2005 | Erstfassung | A 2005, 840, 1258 |
+| Erlasstitel | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 9 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 11 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+
+[^1]: SR 943.1
+[^2]: SR 943.1
+[^3]: NG 611.1
+[^4]: NG 622.1
+[^5]: A 1938, 328; 1940, 390; 1958, 403
+[^6]: A 1976, 556; A 1987, 673 (nicht in Kraft getreten)
+[^7]: A 1949, 129
+[^8]: A 1857, 259; GB 1890, Bd. 1, 259
+[^9]: Datum des Inkrafttretens: 1. September 2005
