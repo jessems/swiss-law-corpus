@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.100"
 title: "Strassengesetz des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/41897/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/247293/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7951"
 format: "pdf"
 ---
@@ -12,36 +12,37 @@ format: "pdf"
 807.100
 
 Legge stradale del Cantone dei Grigioni (LStra)
-del 1 settembre 2005 (stato 1 gennaio 2013)
+del 1 settembre 2005 (stato 1 gennaio 2016)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
-visto l'art. 61 della legge federale sulle strade nazionali 2) e l'art. 82 della Costituzione
+Il Gran Consiglio del Cantone dei Grigioni1),
+visto l'art. 61 della legge federale sulle strade nazionali2) e l'art. 82 della Costituzione
 del Cantone dei Grigioni3);
 visto il messaggio del Governo del 12 aprile 20054),
 decide:
 
 1. Disposizioni generali
 Art. 1
-Campo di applicazione e principi
+Campo d'applicazione *
 1
-La presente legge disciplina la progettazione, la costruzione, la manutenzione, l'utilizzo e il finanziamento delle strade cantonali e dei sentieri nel Cantone dei Grigioni.
+La presente legge disciplina la progettazione, la costruzione, la manutenzione, l'utilizzo e il finanziamento delle strade cantonali, nonché le competenze e i compiti in
+relazione al traffico non motorizzato. *
 2
-La progettazione, la costruzione, la manutenzione e la gestione delle strade cantonali e delle sue installazioni tecniche devono essere eseguite secondo i principi della
-continuità.
+Essa si applica in via sussidiaria alle strade nazionali. *
 3
+…*
+4
+…*
+Art. 2
+Principi *
+1
+La progettazione, la costruzione e la manutenzione delle strade cantonali e delle loro installazioni tecniche devono essere eseguite secondo i principi della durevolezza,
+della sicurezza, dell'economicità e del rispetto dell'ambiente. *
+2
 Il coordinamento delle strade cantonali con gli altri compiti d'incidenza territoriale
 dei comuni, del Cantone e della Confederazione avviene nella procedura cantonale
-di allestimento del piano direttore.
-4
-La presente legge si applica in via sussidiaria alle strade nazionali.
-Art. 2
-Competenze
-1
-Il Governo esercita l'alta vigilanza sulle strade cantonali.
-2
-Il Governo è autorizzato a stipulare accordi di prestazione con la Confederazione
-per l'esecuzione della manutenzione d'esercizio ed edilizia, non legata a progetti,
-delle strade nazionali, nonché per altri compiti in questo settore. *
+di allestimento del piano direttore. *
+3
+…*
 1)
 2)
 3)
@@ -57,123 +58,131 @@ Pagina 321
 1
 
 807.100
-3
+4
 
-Il Dipartimento vigila sulla progettazione, sulla costruzione, sulla manutenzione e
-sulla polizia delle costruzioni stradali. *
+…*
+
+Art. 3
+Competenze *
+1
+Il Governo esercita l'alta vigilanza sulle strade cantonali. *
+2
+Esso può stipulare accordi di prestazioni con la Confederazione per disciplinare
+compiti nel settore delle strade nazionali. *
+3
+Il Dipartimento vigila sulla progettazione, sulla costruzione e sulla manutenzione
+delle strade cantonali, nonché sulla polizia delle costruzioni stradali. *
 4
 L'Ufficio tecnico cantonale (Ufficio tecnico) è subordinato al Dipartimento quale
-servizio specializzato per le strade. *
-Art. 3
-Categorie di strade e sentieri
-1
-Le strade si suddividono in strade nazionali, cantonali e comunali, nonché in strade
-private di uso pubblico.
-2
-I sentieri si suddividono in piste ciclabili, piste per cavalli, marciapiedi, percorsi
-pedonali e sentieri escursionistici.
+servizio specializzato per le strade, il traffico non motorizzato e le opere idrauliche. *
 Art. 4
-Strada
-1
-Fanno parte della strada:
-a)
-tutte le superfici per la circolazione in movimento e in sosta;
-b)
-tutte le costruzioni e gli impianti all'interno e all'esterno della sede stradale necessari alla strutturazione tecnica, all'uso conforme alla destinazione e alla sicurezza della strada o alla protezione dei dintorni.
-Art. 5
-Strade cantonali
+Strade cantonali *
 1
 Le strade principali e le strade di collegamento sono considerate strade cantonali.
-Esse sono di proprietà e sotto la sovranità del Cantone.
+Esse sono di proprietà e sotto la sovranità del Cantone. *
+a) * …
+b) * …
 2
-Sono strade principali gli impianti designati dal Governo, in particolare quelli per il
-traffico di transito interregionale.
+Sono strade principali gli impianti designati come tali dal Governo, in particolare
+quelli per il traffico interregionale. *
 3
-Sono strade di collegamento tutte le altre strade cantonali.
+Sono strade di collegamento tutte le altre strade cantonali. *
+Art. 5
+Elementi della strada cantonale *
+1
+Fanno parte della strada cantonale: *
+a) * tutte le superfici per la circolazione in movimento, ivi incluse le corsie ciclabili;
+b) * tutte le costruzioni e gli impianti all'interno e all'esterno della sede stradale necessari alla strutturazione tecnica, all'uso conforme alla destinazione e alla sicurezza della strada o alla protezione dei dintorni, tuttavia non le costruzioni e
+gli impianti di terzi.
+2
+Gli elementi della strada cantonale sono di proprietà del Cantone, salvo che non
+siano costituiti diritti differenti. *
+3
+…*
 Art. 6
 Traffico non motorizzato
 1
 Il traffico non motorizzato comprende in particolare il traffico pedonale e l'escursionismo, nonché gli spostamenti in bicicletta e con altri mezzi.
 2
-Il Cantone coordina la pianificazione e la costruzione degli impianti di interesse
-cantonale. Il Governo stabilisce le rispettive reti stradali dopo aver sentito i comuni e
-le regioni.
+Il Governo stabilisce le reti stradali in collaborazione con i comuni e le regioni. *
 3
-Il Cantone provvede, insieme ai comuni, alla segnaletica degli impianti di interesse
-cantonale.
-4
 I comuni provvedono alla progettazione, alla costruzione e alla manutenzione degli
-impianti.
+impianti, fatti salvi gli obblighi cantonali. L'Ufficio tecnico coordina la progettazione, la costruzione e la segnaletica. *
+
+2
+
+807.100
+4
+
+Il Cantone può fungere da committente in caso di impianti lungo strade cantonali
+che servono a sgravare queste ultime. *
 5
 I comuni provvedono affinché gli impianti possano essere utilizzati possibilmente
 senza pericolo e affinché sia garantito l'accesso al pubblico.
 6
 Per questioni inerenti il traffico non motorizzato il Cantone e i comuni possono avvalersi di organizzazioni professionali private e affidare a queste ultime singoli incarichi per via contrattuale.
 7
-Il Governo può designare un servizio specializzato per il traffico non motorizzato.
-2
-
-807.100
+…*
 Art. 7
-Diritto ad una strada cantonale
+
+Diritto a una strada cantonale
+1. Principi *
 1
-Il Cantone collega ogni comune con una strada cantonale.
+Il Cantone collega ogni comune con una strada cantonale, se non è disponibile un
+collegamento con una strada nazionale equivalente. *
 2
-Se in seguito a un'aggregazione un comune diventa frazione di un nuovo comune,
-il suo diritto a un collegamento permane per il precedente insediamento principale. *
+Lo stesso diritto vale anche per il collegamento di una frazione di un comune se essa conta almeno 30 persone con domicilio permanente. *
 3
-Lo stesso diritto vale anche per il collegamento di una frazione di un comune se
-essa conta almeno 30 persone con domicilio permanente. *
-4
 Per frazione si intende un gruppo di case chiaramente isolato dall'insediamento
 principale del comune, sviluppatosi nel corso del tempo, o un insediamento sparso
 lungo un collegamento principale comune. *
+4
+Il diritto di un comune a disporre di un collegamento è dato fino alla fine dell'insediamento principale, quello per una frazione fino al punto entro il quale la strada ga rantisce il collegamento della maggioranza delle e degli abitanti della frazione. *
 5
-Il collegamento ad una strada cantonale arriva per un comune fino alla fine
-dell'insediamento principale e per una frazione fino al punto entro il quale viene ga rantito il collegamento della maggioranza delle e degli abitanti della frazione. *
+Se in seguito a un'aggregazione un comune diventa frazione di un nuovo comune,
+il suo diritto a un collegamento permane per il precedente insediamento principale. *
 6
-In caso di realizzazione di una circonvallazione locale il comune deve rilevare il
-collegamento esistente. Esso ha diritto ad un unico collegamento cantonale fino
-all'inizio della località, che viene stabilito dal Governo dopo aver sentito il comu ne. *
+In caso di realizzazione di una circonvallazione locale cantonale, il comune deve
+rilevare il collegamento esistente. Esso ha diritto ad un unico collegamento cantonale fino all'inizio della località, che viene stabilito dal Governo dopo aver sentito il
+comune. *
 7
 Il collegamento consiste di principio in una strada transitabile per veicoli a motore.
 In via eccezionale possono essere previste altre soluzioni, in particolare funivie. *
 Art. 8
-Riconoscimento
+2. Inserimento nella rete di strade cantonali *
 1
-Il riconoscimento quale strada cantonale presuppone l'esistenza del diritto ad un
-collegamento cantonale disciplinato nell'articolo 7.
+L'inserimento di una strada nella rete di strade cantonali presuppone l'esistenza del
+diritto a un collegamento cantonale disciplinato nell'articolo 7. *
 2
-Il numero minimo di abitanti secondo l'articolo 7 capoverso 3 deve essere comprovato per tre anni consecutivi.
+Il numero minimo di abitanti secondo l'articolo 7 capoverso 2 deve essere dimostrato per tre anni consecutivi. *
 3
 La strada viene rilevata dal Cantone nello stato in cui si trova. Il comune non ha diritto ad un indennizzo.
 4
-Il riconoscimento avviene ad opera del Governo.
+L'inserimento avviene ad opera del Governo. Il Cantone rileva la strada in proprietà. *
+
+3
+
+807.100
 Art. 9
-Disconoscimento
+3. Esclusione dalla rete delle strade cantonali *
 1
-Il disconoscimento di una strada cantonale presuppone che sia venuto meno il diritto ad un collegamento cantonale secondo l'articolo 7 o che la strada abbia perso il
-suo scopo quale strada cantonale.
+Se il diritto a un collegamento cantonale conformemente all'articolo 7 viene meno
+oppure se la strada ha perso il suo scopo di strada cantonale, essa viene esclusa dalla
+rete delle strade cantonali. *
 2
-Per tre anni consecutivi il numero di abitanti deve essere inferiore al numero minimo stabilito nell'articolo 7 capoverso 3. *
+Per tre anni consecutivi il numero di abitanti deve essere inferiore al numero minimo stabilito nell'articolo 7 capoverso 2. *
 3
 La strada deve essere rilevata dal comune nello stato in cui si trova. Il Cantone non
 ha diritto ad un indennizzo.
 4
-Nel caso in cui il numero minimo di abitanti secondo l'articolo 7 capoverso 3 non
-venga raggiunto, si rinuncia al disconoscimento se ciò comporterebbe un aggravio
-sproporzionato per il comune. *
+…*
 5
-Nell'ambito di fusioni comunali, il Governo può stabilire contrattualmente il collegamento cantonale.
-3
-
-807.100
+Nell'ambito di fusioni comunali, il Governo può stabilire contrattualmente il collegamento cantonale. *
 6
-
-Il disconoscimento avviene ad opera del Governo, dopo aver sentito il comune.
-
+L'esclusione avviene ad opera del Governo, dopo aver sentito il comune. La strada
+viene ceduta in proprietà al comune. *
 Art. 10
-Autorizzazione di un altro collegamento
+4. Autorizzazione di un altro collegamento *
 1
 Se in un comune o in una frazione gli interessi al collegamento e quelli della circo lazione subiscono un radicale mutamento, può in cambio venire autorizzato un altro
 collegamento cantonale.
@@ -181,7 +190,8 @@ collegamento cantonale.
 Se il precedente collegamento si estende al territorio di più comuni, questi devono
 rilevare la proprietà dei tratti stradali situati sul loro territorio.
 3
-L'autorizzazione di un altro collegamento cantonale avviene ad opera del Governo.
+L'autorizzazione di un altro collegamento cantonale avviene ad opera del Governo,
+dopo aver sentito il comune. *
 
 2. Utilizzo delle strade
 Art. 11
@@ -195,14 +205,18 @@ per la sicurezza e per la protezione degli utenti della strada, della strada ste
 Art. 12
 Uso pubblico accresciuto, utilizzo eccezionale
 1
-Qualsiasi utilizzo delle strade cantonali che eccede l'uso pubblico necessita di
-un'autorizzazione dell'Ufficio tecnico.
+Qualsiasi utilizzo della sede stradale o degli impianti accessori di strade nazionali
+che eccede l'uso pubblico necessita di un'autorizzazione dell'Ufficio tecnico. *
 2
-Una concessione del Governo è necessaria per utilizzi della strada particolarmente
-intensi a lungo termine.
+Una concessione del Governo è necessaria per utilizzi della sede stradale o degli
+impianti accessori di strade nazionali particolarmente intensi a lungo termine. *
 3
 I titolari di un'autorizzazione o di una concessione devono rimborsare tutte le spese
-risultanti al Cantone da un utilizzo della strada. Essi possono essere obbligati ad anticipi e prestazioni di garanzia.
+risultanti al Cantone da un utilizzo della sede stradale o degli impianti accessori di
+strade nazionali. Essi possono essere obbligati ad anticipi e prestazioni di garanzia. *
+4
+
+807.100
 Art. 13
 Messa in pericolo e responsabilità
 1
@@ -214,12 +228,7 @@ Deviazioni del traffico
 1
 Per deviazioni del traffico in seguito a chiusure di strade cantonali, nonché per il
 traffico di cantiere verso queste ultime devono essere messe a disposizione le necessarie strade comunali e private.
-
-4
-
-807.100
 2
-
 Il Cantone si assume le spese per le misure necessarie alla sicurezza della circolazione, nonché le spese di manutenzione manifestamente causate dall'aumento del
 traffico.
 
@@ -232,11 +241,10 @@ della tecnica di costruzione e di circolazione e in considerazione dell'utilizza
 attesa, nel modo più rispettoso dell'ambiente ed economico possibile, ed in modo da
 integrarsi bene con le costruzioni circostanti e nel paesaggio.
 2
-Le strade cantonali si orientano in linea di principio al traffico. Si deve tenere adeguatamente conto delle esigenze dei trasporti pubblici, dei pedoni, dei ciclisti e delle
-persone portatrici di handicap.
+Le strade cantonali si orientano in linea di principio al traffico. D'intesa con i comuni interessati si deve tenere adeguatamente conto delle esigenze dei trasporti pubblici, dei pedoni, dei ciclisti e delle persone portatrici di handicap. *
 3
 Per la zona interna all'abitato di strade cantonali, il Governo emana direttive per
-misure di moderazione del traffico. Si deve avere riguardo per la funzione della strada e la situazione locale.
+misure di moderazione del traffico. Tenendo conto della loro funzione e della situazione locale, si distingue tra strade orientate al traffico e strade orientate all'insediamento. *
 Art. 16
 Zone riservate
 1
@@ -248,116 +256,128 @@ I comuni possono consentire progetti di costruzione all'interno di zone riservat
 soltanto con l'autorizzazione del Dipartimento. L'autorizzazione viene rilasciata se il
 progetto di costruzione non ostacola oppure non rincara la costruzione stradale.
 3
-Le zone riservate perdono la loro validità con la notificazione del progetto d'esposi zione, al più tardi però dopo tre anni dalla loro pubblicazione. Per motivi importanti
+Le zone riservate perdono la loro validità con la notificazione del progetto d'esposizione, al più tardi però dopo tre anni dalla loro pubblicazione. Per motivi importanti
 detto termine può venire prorogato al massimo di due anni. La proroga del termine
 deve essere resa pubblica ai sensi del capoverso 1.
-Art. 17
-Linee di arretramento
-1
-Nel progetto di esposizione possono essere stabilite delle linee di arretramento.
-Esse servono a mantenere liberi spazi in superficie o sottoterra lungo le strade cantonali, in particolare per la sicurezza della circolazione, per la protezione della salute e
-in vista del futuro ampliamento delle strade.
-2
-Se i comuni stabiliscono delle linee di arretramento o di allineamento nell'area di
-strade cantonali, essi devono prima concordarle con l'Ufficio tecnico.
-
 5
 
 807.100
+Art. 17
+
+Linee di arretramento
+1. Scopo e carattere vincolante *
+1
+Nel progetto di esposizione possono essere stabilite delle linee di arretramento. Esse servono a mantenere liberi spazi in superficie o sottoterra lungo le strade cantonali, in particolare per la sicurezza della circolazione, per la protezione della salute e in
+vista del futuro ampliamento delle strade.
+2
+Se i comuni stabiliscono delle linee di arretramento o di allineamento nell'area di
+strade cantonali, essi devono prima concordarle con l'Ufficio tecnico. Nei confronti
+di strade cantonali sono vincolanti unicamente linee di arretramento e di allineamento approvate dal Cantone. *
 Art. 18
-Autorizzazioni d'eccezione
+2. Autorizzazioni d'eccezione *
 1
 Possono essere autorizzate eccezioni al rispetto delle linee di arretramento se non
 vengono lesi interessi pubblici.
 2
-Le autorizzazioni d'eccezione possono essere provviste di una clausola sul plusva lore o di eliminazione.
+Le autorizzazioni d'eccezione possono essere provviste di una clausola sul plusvalore o di eliminazione.
 Art. 19
-Progetto di esposizione
+
+Progetto d'esposizione
+1. Elementi *
 1
 Il Governo stabilisce le componenti necessarie per i progetti d'esposizione relativi a
 strade cantonali.
 Art. 20
-Esposizione pubblica
+2. Esposizione pubblica *
 1
-Il Dipartimento pubblica per 30 giorni il progetto d'esposizione nei comuni interessati.
+Il Dipartimento espone pubblicamente per 30 giorni nei comuni interessati il progetto d'esposizione, le domande per altre autorizzazioni che necessitano di coordinamento nonché un eventuale rapporto d'impatto ambientale. Gli uffici interessati vengono ascoltati nel quadro di una procedura di corapporto. *
 2
 L'esposizione deve essere pubblicata nel Foglio ufficiale cantonale e contemporaneamente dai comuni secondo i loro mezzi usuali di pubblicazione.
 3
-Durante l'esposizione pubblica, con il picchettamento, devono essere resi visibili i
-livelli dell'asse stradale e le linee di arretramento.
+Per quanto possibile, durante l'esposizione pubblica devono essere resi visibili con
+il picchettamento nel terreno l'asse stradale ed eventuali linee di arretramento. L'asse
+stradale deve essere demarcato con l'indicazione della differenza di livelli tra il terreno esistente e quello progettato. *
 4
 Su richiesta degli interessati, opere d'arte, edifici e modifiche importanti del terreno
 vengono indicate per quanto possibile mediante modine.
-Art. 21
-Restrizione della facoltà di disporre, obbligo di notifica
-1
-A partire dal giorno in cui viene resa pubblica l'esposizione, in una procedura semplificata dopo la comunicazione scritta, i progetti di costruzione previsti nell'area in teressata dal progetto necessitano di un'autorizzazione del Dipartimento. Questa viene rilasciata se il progetto di costruzione non ostacola l'acquisto dei terreni o l'esecu zione del progetto.
-2
-I comuni devono notificare per iscritto all'Ufficio tecnico relativi progetti di costruzione.
-Art. 22
-Legittimazione a presentare opposizione
-1
-Oltre al comune interessato è legittimato a presentare opposizione chi è interessato
-dal progetto d'esposizione e chi è in grado di far valere un interesse degno di protezione.
-Art. 23
-Termine e oggetto dell'opposizione
-1
-Le opposizioni devono essere presentate al Dipartimento per iscritto, entro il termi ne di esposizione di 30 giorni, con una breve motivazione.
-2
-Si possono far valere:
-a)
-obiezioni al progetto d'esposizione, nonché ad un'eventuale espropriazione e
-la sua estensione;
+
 6
 
 807.100
-b)
+Art. 21
+3. Restrizione della facoltà di disporre, obbligo di notifica *
+1
+A partire dal giorno in cui viene resa pubblica l'esposizione, in una procedura semplificata dopo la comunicazione scritta, i progetti di costruzione previsti nell'area interessata dal progetto necessitano di un'autorizzazione del Dipartimento. Questa viene rilasciata se il progetto di costruzione non ostacola l'acquisto dei terreni o l'esecu zione del progetto.
+2
+I comuni devono notificare per iscritto all'Ufficio tecnico relativi progetti di costruzione.
+Art. 22
 
+Opposizioni
+1. Legittimazione a presentare opposizione *
+1
+Oltre al comune interessato, è legittimato a presentare opposizione chiunque sia interessato dal progetto d'esposizione e possa far valere un interesse degno di protezione o chiunque vi sia autorizzato in base al diritto federale. *
+Art. 23
+2. Termine e contenuto dell'opposizione *
+1
+Le opposizioni devono essere presentate al Dipartimento per iscritto, entro il termine di esposizione di 30 giorni, con una breve motivazione.
+2
+Si possono far valere:
+a) * obiezioni al progetto d'esposizione e alle relative domande per ulteriori autorizzazioni, nonché a una prevista espropriazione e alla sua estensione;
+b)
 richieste di indennizzo, in particolare pretese per diritti rivendicati e altre pretese che scaturiscono dalla legge cantonale sulle espropriazioni.
 3
 I diritti che non sono riportati nell'elenco dei diritti da acquisire e che sono interessati dal progetto, possono essere annunciati fino al termine dell'udienza di conciliazione nella procedura di acquisto dei terreni.
+4
+Chi non presenta opposizione, è escluso dal seguito della procedura. *
 Art. 24
-Evasione delle opposizioni e approvazione del progetto
+3. Evasione delle opposizioni e approvazione del progetto *
 1
-Il Governo decide sulle opposizioni contro il progetto e sull'approvazione del progetto d'esposizione.
+Il Governo decide sulle opposizioni contro il progetto e sull'approvazione del progetto d'esposizione in un decreto coordinato e di norma rilascia contemporaneamente le altre autorizzazioni necessarie. Autorizzazioni e piani basati sul diritto comunale non sono necessari. *
 2
 L'evasione delle richieste di indennizzo avviene in sede di procedura di acquisto
 dei terreni secondo le disposizioni del diritto cantonale sulle espropriazioni.
+3
+L'approvazione del progetto si estingue se i lavori di costruzione non vengono iniziati entro dieci anni dal passaggio in giudicato. *
+
+7
+
+807.100
 Art. 25
 Modifica del progetto
 1
-Se la decisione di approvazione del Governo comporta un completamento o una
-modifica sostanziale del progetto di esposizione, deve essere fatta una nuova esposizione.
+Se dalle opposizioni e dalle prese di posizione risultano adeguamenti di poco conto
+del progetto, l'approvazione del progetto può essere vincolata a condizioni. In caso
+di completamenti o modifiche più sostanziali si deve procedere a una nuova esposizione, se non è applicabile la procedura semplificata. *
 2
 Se dopo la decisione di approvazione si rendono necessarie modifiche sostanziali
-del progetto, deve essere applicata la stessa procedura.
+del progetto, la modifica del progetto va esposta pubblicamente, se non è applicabile
+la procedura semplificata. *
 Art. 26
 Procedura semplificata
 1
-In caso di progetti limitati territorialmente o modifiche di progetto limitate territorialmente che interessano un numero esiguo e chiaramente identificabile di proprietari dei fondi, non toccano interessi di terzi degni di protezione e non hanno conseguenze per lo spazio e l'ambiente, si può rinunciare all'esposizione pubblica.
+In caso di progetti o modifiche di progetto limitati territorialmente che interessano
+un numero esiguo e chiaramente identificabile di proprietari fondiari, non toccano
+interessi di terzi degni di protezione e non hanno conseguenze rilevanti per il territorio e l'ambiente, si può svolgere la procedura semplificata. In casi dubbi viene svolta
+la procedura ordinaria. *
 2
-In tali casi l'Ufficio tecnico comunica per iscritto il progetto o la modifica del pro getto ai proprietari dei fondi, nonché a terzi interessati che entro 30 giorni possono
-prendere visione della documentazione relativa al progetto presso l'Ufficio tecnico e
-presentare opposizione.
+Nella procedura semplificata viene meno l'esposizione pubblica. L'Ufficio tecnico
+rende noto il progetto o la modifica del progetto al comune, ai proprietari fondiari e
+a terzi interessati. Qualora questi non diano il loro consenso scritto, viene loro con cesso un termine d'opposizione di 30 giorni. *
 3
-Il comune deve essere informato del progetto o della modifica del progetto.
+Gli interessati possono prendere visione della documentazione relativa al progetto
+durante il periodo d'opposizione. Fanno stato per analogia le disposizioni sulla procedura d'opposizione e sugli effetti dell'approvazione del progetto. *
 4
-Per la procedura di opposizione e la procedura di approvazione si applicano per
-analogia gli articoli 22, 23, 24 e 27.
+Se un progetto esposto pubblicamente viene modificato in procedura semplificata
+prima della decisione di approvazione, esso viene presentato al Governo per approvazione insieme alle corrispondenti modifiche. *
 5
-L'approvazione del progetto viene meno se tutti i proprietari dei fondi rinunciano
-all'opposizione e dichiarano per iscritto il loro consenso al progetto rispettivamente
-alla modifica del progetto.
+Se in caso di progetti limitati territorialmente sono dati i consensi conformemente
+al capoverso 2, non è necessaria l'approvazione del progetto da parte del Governo. *
 Art. 27
 Effetto dell'approvazione del progetto
 1
 Una volta approvato, il progetto di esposizione è vincolante per chiunque.
 2
 Esso include la facoltà di applicare il diritto di espropriazione.
-
-7
-
-807.100
 Art. 28
 Revoca del progetto, obbligo di rilevamento
 1
@@ -367,25 +387,24 @@ Le revoche di progetti devono essere rese pubbliche.
 3
 Dopo cinque anni dall'approvazione, al più tardi però dopo sette anni dalla pubblicazione del progetto di esposizione, i proprietari dei fondi possono pretendere che il
 Cantone acquisti il terreno e acquisisca altri diritti necessari, a meno che il progetto
-non venga revocato.
+non venga revocato. *
+
+8
+
+807.100
 Art. 29
-
 Acquisto dei terreni, compenso in natura
-
 1
-
-I diritti reali su fondi, necessari per la costruzione, la manutenzione e la gestione delle strade cantonali, nonché altri diritti vengono acquisiti in base alle disposizioni del
-diritto sull'espropriazione e sulla pianificazione territoriale.
+I diritti reali su fondi necessari per la costruzione e la manutenzione delle strade
+cantonali, nonché altri diritti vengono acquisiti in base alle disposizioni del diritto
+sull'espropriazione e sulla pianificazione territoriale. *
 2
 Qualora strade, sentieri, accessi carrabili o pedonali debbano essere modificati,
 spostati oppure soppressi, il Cantone provvede per quanto possibile ad un adeguato
 compenso in natura.
-Art. 30
-Ampliamento anticipato
-1
-Con il consenso del Governo i comuni possono anticipare senza interessi le spese
-per misure edilizie concernenti le strade cantonali, se comprovano la necessità del
-progetto.
+Art. 30 *
+
+…
 
 4. Manutenzione
 Art. 31
@@ -400,22 +419,17 @@ La manutenzione d'esercizio comprende tutti i lavori necessari alla permanente
 prontezza operativa e alla sicurezza della strada, in particolare il servizio invernale, i
 lavori di pulizia, di controllo, di manutenzione e di cura, nonché l'apertura e la preparazione delle strade dopo eventi straordinari.
 Art. 32
-Delega ai comuni
+Competenza *
 1
-L'Ufficio tecnico può delegare totalmente o parzialmente ai comuni la manutenzione di singoli tratti di strade cantonali.
+Il Cantone è competente per la manutenzione delle strade cantonali. *
 2
-I dettagli, in particolare il contenuto e l'estensione delle prestazioni, nonché l'inden nizzo, devono essere disciplinati contrattualmente.
-8
+L'Ufficio tecnico può delegare totalmente o parzialmente ai comuni la manutenzione di singoli tratti di strade cantonali. *
+3
+I dettagli, in particolare il contenuto e l'estensione delle prestazioni, nonché l'indennizzo, devono essere disciplinati contrattualmente. *
+Art. 33 *
 
-807.100
-Art. 33
-Tratto interno all'abitato
-1
-Per tratto interno all'abitato si intende la sezione della strada cantonale compresa
-tra i cartelli di località.
-2
-In assenza di cartelli di località, quale limite della zona interna all'abitato vale l'inizio della zona con abitazioni sparse. In questo caso l'inizio e la fine del tratto interno
-all'abitato vengono stabiliti dal Dipartimento.
+…
+
 Art. 34
 Chiusura e apertura in inverno
 1
@@ -423,28 +437,34 @@ Il Governo designa le strade cantonali che devono essere chiuse in inverno.
 2
 Il Dipartimento decide il momento della chiusura e della riapertura di questi tratti.
 3
-Il Governo può autorizzare terzi a mantenere aperte strade cantonali, purché essi
-garantiscano una manutenzione e un esercizio ineccepibili, nonché una sicurezza
-sufficiente della circolazione.
+Il Governo può autorizzare terzi a mantenere aperte strade cantonali con chiusura
+invernale, purché essi garantiscano una manutenzione ineccepibile dal punto di vista
+specialistico e tecnico, nonché una sicurezza sufficiente della circolazione. *
+
+9
+
+807.100
 Art. 35
 Servizio invernale
 1
 Il Cantone provvede allo sgombero della neve sulle strade cantonali all'interno e
 all'esterno dell'abitato.
 2
-Sui tratti interni all'abitato competono ai comuni:
-a)
-il servizio di spargimento del sale e di rimozione del ghiaietto dalla strada e
-accanto ad essa;
-b)
-la rimozione e lo smaltimento della neve e del ghiaccio che risultano dallo
-sgombero.
+Il Dipartimento decide in merito al tipo di sgombero della neve per le strade cantonali. Per lo sgombero all'interno dell'abitato vanno sentiti i comuni interessati. *
+a) * …
+b) * …
 3
-Dietro indennizzo il Cantone può assumere per i comuni il servizio di spargimento
-sui tratti interni all'abitato.
+Sui tratti interni all'abitato competono ai comuni: *
+a) * il servizio di spargimento del sale e di rimozione del ghiaietto dalla strada e
+accanto ad essa;
+b) * la rimozione e lo smaltimento della neve e del ghiaccio che risultano dallo
+sgombero.
 4
+Dietro indennizzo il Cantone può assumere per i comuni il servizio di spargimento
+sui tratti interni all'abitato. *
+5
 Lo sgombero degli accessi carrabili e pedonali pubblici alle strade cantonali
-all'interno e all'esterno dell'abitato compete ai comuni.
+all'interno e all'esterno dell'abitato compete ai comuni. *
 Art. 36
 Pulizia della carreggiata, isole spartitraffico
 1
@@ -453,32 +473,53 @@ strade cantonali. Dietro indennizzo il Cantone può assumere questo compito.
 2
 I comuni devono provvedere alla manutenzione delle superfici delle isole spartitraffico all'interno dell'abitato, in particolare di quelle vicine a rotonde.
 Art. 37
-Lotta contro i danni
-1
-Per la lotta antincendio, nonché per la difesa dalla fuoriuscita di idrocarburi e di sostanze chimiche su strade cantonali possono essere create delle basi.
-2
-Le spese per le misure volte alla lotta contro i danni possono essere addebitate a chi
-le causa.
 
-9
+Difesa da sinistri e pericoli
+1. Lotta contro i sinistri *
+1
+Le prestazioni di aiuto in caso di sinistri sulla rete di strade cantonali si conforma
+alla legislazione in materia di protezione antincendio. *
+2
+Chi cagiona un intervento per la lotta contro i danni e per la loro eliminazione, se
+ne assume di principio i costi. *
+Art. 37a *
+2. Eventi naturali e altri pericoli
+1
+Per prevenire un danno incombente o crescente in relazione a eventi naturali o in
+caso di altri influssi nocivi o pericolosi sulle strade cantonali, l'Ufficio tecnico è autorizzato ad accedere alla proprietà fondiaria di terzi e ad allontanare senza indugio
+la fonte di pericolo.
+Art. 37b *
+3. Taglio di alberi per motivi di sicurezza e cura di alberi e boschi
+1
+In linea di principio, è l'Ufficio tecnico a essere responsabile della preventiva cura
+del bosco lungo le strade cantonali al fine di garantire la sicurezza delle strade e una
+visuale libera. È esclusa la cura dei boschi di protezione.
+
+10
 
 807.100
-Art. 38
-Posa della segnaletica e demarcazione
-1
-La posa della segnaletica e la demarcazione sulle strade cantonali, nonché lungo le
-stesse competono al Cantone.
 2
-Le spese per l'installazione e la manutenzione della segnaletica e delle demarcazioni all'interno dell'abitato sono a carico del Cantone e dei comuni in misura dei rispet tivi interessi. Il Cantone si assume da solo queste spese per i cartelli di località e per
-quelli indicanti lo stato della strada.
+
+L'Ufficio tecnico esegue le necessarie misure di manutenzione e si assume i costi
+corrispondenti, eventuali ricavi dalla vendita del legno spettano al Cantone.
 3
-Le spese di energia elettrica per la segnaletica all'interno dell'abitato sono a carico
-dei comuni.
+Se devono essere abbattuti degli alberi, per quanto possibile occorre informare preventivamente i proprietari fondiari.
+Art. 38
+Segnaletica stradale *
+1
+La segnaletica stradale comprende i segnali e le demarcazioni quali mezzi tecnici
+per la gestione del traffico. *
+2
+La realizzazione e la manutenzione della segnaletica sulle strade cantonali e le corsie per pedoni e ciclisti competono al Cantone. La prima posa di segnaletica di zone
+per la moderazione del traffico compete ai comuni. *
+3
+Il Governo disciplina la ripartizione dei costi tra Cantone e comuni in ragione del
+rispettivo grado di interesse. *
 Art. 39
 Illuminazione
 1
 L'installazione e la manutenzione dell'illuminazione delle strade cantonali interne
-all'abitato competono ai comuni.
+all'abitato competono ai comuni. Lo stesso vale per l'illuminazione di strisce pedonali all'interno e al di fuori dell'abitato. *
 2
 Se il Cantone installa delle illuminazioni stradali fuori dall'abitato, gli compete anche la loro manutenzione.
 Art. 40
@@ -508,21 +549,21 @@ Il Cantone preleva il materiale grezzo da ubicazioni adatte il più vicino possi
 luogo di utilizzo.
 4
 In situazioni di necessità il diritto di prelievo del Cantone prevale su diritti di utilizzo speciale di terzi.
+11
+
+807.100
 Art. 42
 Impianti di protezione
 1
-Il Cantone è autorizzato a provvedere alla costruzione, alla manutenzione e alla gestione all'esterno della sede stradale delle costruzioni e degli impianti necessari alla
-protezione della strada cantonale e dei suoi dintorni.
-10
-
-807.100
+Il Cantone è autorizzato a provvedere alla costruzione e alla manutenzione all'esterno della sede stradale delle costruzioni e degli impianti necessari alla protezione della strada cantonale e dei suoi dintorni. *
 2
-
 In caso di pericolo immediato per la strada cantonale, i suoi utenti o per i suoi din torni, le costruzioni e gli impianti possono venire realizzati senza esposizione del
 progetto.
 3
 Se dagli impianti all'interno e all'esterno della sede stradale risultano vantaggi a terzi, questi possono venire obbligati a versare dei contributi alle spese di costruzione e
 di manutenzione.
+4
+Proventi conseguiti grazie agli impianti vanno suddivisi secondo la chiave di ripartizione dei costi per lavori di manutenzione conformemente al capoverso 3. *
 
 5. Strada e area confinante
 Art. 43
@@ -544,83 +585,121 @@ Per la realizzazione di percorsi di deviazione, sentieri d'accesso e installazio
 nonché per depositi di materiale e simili, i fondi appartenenti a terzi possono essere
 utilizzati temporaneamente dietro indennizzo.
 3
-Per la progettazione, nonché per la costruzione e la manutenzione delle strade cantonali devono essere tollerate, di regola senza indennizzo, le necessarie azioni preparatorie, come sopralluoghi, rilievi topografici, sondaggi, picchettamenti e misurazioni.
+Per la progettazione e per la costruzione delle strade cantonali devono essere tollerate, di regola senza indennizzo, le necessarie azioni preparatorie. Lo stesso vale per
+l'occupazione di fondi di terzi associata a lavori di manutenzione. *
 4
-I fondi confinanti possono essere utilizzati per le installazioni necessarie alla gestione e alla sicurezza della circolazione. Si deve tenere conto degli interessi legitti mi degli interessati.
-Art. 45
-Costruzioni ed impianti lungo le strade cantonali
-1
-Per la realizzazione, nonché per trasformazioni o modifiche di utilizzazione sostanziali di costruzioni ed impianti lungo le strade cantonali devono essere osservate distanze adeguate. Il Governo disciplina i dettagli.
-2
-Per costruzioni ed impianti si intendono in particolare edifici del soprassuolo e del
-sottosuolo, costruzioni mobili, muri, accessi carrabili e pedonali, parcheggi, stazioni
-di benzina, cavalcavia e sottopassaggi, dispositivi di segnalazione e per il trasporto,
-depositi e considerevoli modifiche del terreno.
+I fondi confinanti possono essere utilizzati per le installazioni necessarie alla gestione e alla sicurezza della circolazione. Si deve tenere conto degli interessi legittimi degli interessati.
+5
+Nel caso di lavori di cui ai capoversi da 2 a 4, occorre per quanto possibile informare preventivamente i proprietari fondiari. *
 
-11
+12
 
 807.100
+Art. 44a *
+Costruzioni e impianti in, su e sopra strade cantonali
+1
+Modifiche da parte di terzi alla strada cantonale o a suoi elementi richiedono
+un'autorizzazione dell'Ufficio tecnico, in particolare la realizzazione o l'adeguamento delle costruzioni e degli impianti seguenti:
+a)
+nodi di traffico, incluse corsie di preselezione;
+b)
+impianti per il traffico non motorizzato;
+c)
+misure edilizie di moderazione del traffico;
+d)
+posti di parcheggio, piazzole di fermata;
+e)
+configurazione di superfici stradali;
+f)
+condotte;
+g)
+cavalcavia e sottopassaggi nonché isole pedonali;
+h)
+corsie per i bus.
+2
+I costi per la realizzazione, la modifica, il rinnovo e la manutenzione di costruzioni
+e impianti conformemente al capoverso 1, nonché di altri impianti per l'incrocio sono di principio a carico di chi li cagiona.
+3
+I richiedenti possono essere obbligati a utilizzare condutture libere e altri elementi
+della strada. L'utilizzo va adeguatamente indennizzato.
+Art. 45
+
+Costruzioni, impianti e piantagioni lungo le strade cantonali
+1. Principio *
+1
+Per la realizzazione, nonché per trasformazioni o modifiche di utilizzazione sostanziali di costruzioni ed impianti lungo le strade cantonali devono essere osservate distanze adeguate. Lo stesso vale per la piantagione di alberi e arbusti. *
+2
+Per costruzioni e impianti si intendono in particolare edifici del soprassuolo e del
+sottosuolo, costruzioni mobili, muri, strade, marciapiedi e ciclopiste, condotte, parcheggi, stazioni di benzina, cavalcavia e sottopassaggi, dispositivi di segnalazione e
+per il trasporto, depositi e considerevoli modifiche del terreno. *
 Art. 46
-Adeguamento di costruzioni ed impianti esistenti
+2. Adeguamento di costruzioni e impianti esistenti *
 1
 Costruzioni ed impianti costruiti in conformità alla legge che non rispettano più le
 distanze prescritte, possono essere mantenuti e rinnovati, nonché subire trasformazioni o modifiche dell'utilizzazione irrilevanti.
 2
-Se queste costruzioni ed impianti subiscono trasformazioni o modifiche dell'utilizzazione sostanziali, devono essere arretrati insieme ad eventuali costruzioni annesse
-fino alla distanza prescritta.
+Se queste costruzioni e impianti subiscono trasformazioni o modifiche dell'utilizzazione sostanziali oppure la loro sostanza edificata viene prevalentemente sostituita
+nel quadro di un rinnovo, devono essere arretrati insieme a eventuali costruzioni annesse fino alla distanza prescritta. *
 3
 Non possono più venire ricostruiti nello stesso posto dopo la loro demolizione o la
 loro distruzione.
+
+13
+
+807.100
 Art. 47
-Autorizzazioni d'eccezione
+3. Diritti di costruzione a distanza ridotta *
 1
-Il Dipartimento può autorizzare eccezioni al rispetto delle distanze prescritte. Le
-eccezioni sono possibili in modo particolare nel caso di località ad architettura chiusa, di salvaguardia di pregevoli parti di un luogo, di altre condizioni particolari o in
-casi di rigore, qualora non compromettano la sicurezza della circolazione.
+Il Dipartimento può autorizzare eccezioni al rispetto delle distanze prescritte. I diritti di costruzione a distanza ridotta sono possibili in modo particolare nel caso di
+località ad architettura chiusa, di salvaguardia di pregevoli parti di un luogo, di altre
+condizioni particolari o in casi di rigore, qualora non compromettano la sicurezza
+della circolazione. *
 2
-Le autorizzazioni d'eccezione possono essere provviste di una clausola sul plusva lore o di eliminazione.
+L'autorizzazione di un diritto di costruzione a distanza ridotta può essere provvista
+di una clausola sul plusvalore o di eliminazione. *
 Art. 48
-Requisiti edilizi
+4. Requisiti edilizi *
 1
 Le costruzioni e gli impianti lungo le strade cantonali devono essere costruiti e
 mantenuti in modo da resistere alle immissioni della strada, nonché al traffico e alla
 manutenzione della stessa.
 2
-Nella misura in cui la sicurezza della circolazione lo richieda, può essere pretesa
-dietro indennizzo dai proprietari dei fondi confinanti l'adeguamento o la rimozione
-di costruzioni, impianti e piantagioni costruiti rispettivamente realizzati in base al
-vecchio diritto.
+Nella misura in cui la sicurezza della circolazione lo richieda, può essere preteso
+dai proprietari dei fondi confinanti l'adeguamento o la rimozione di costruzioni, impianti e piantagioni. *
+3
+Se la realizzazione delle costruzioni, degli impianti e delle piantagioni è stata approvata senza riserve oppure è avvenuta in un momento in cui non vi erano prescrizioni sulla distanza o queste erano differenti, l'adeguamento o la rimozione pretesi
+devono essere indennizzati. *
 Art. 49
-Lavori di adeguamento
+5. Lavori di adeguamento *
 1
 Se le strade cantonali subiscono modifiche edilizie, il Cantone deve eseguire a sue
 spese gli adeguamenti necessari ai fondi confinanti.
 2
 Se modifiche edilizie sui fondi confinanti causano adeguamenti alla strada cantonale, i costi devono essere sostenuti dai proprietari di questi fondi.
 Art. 50
-Divieto di causare danni
+6. Divieto di causare danni *
 1
 Le costruzioni, gli impianti e le piantagioni lungo le strade cantonali devono essere
-mantenuti e curati in modo da non causare pregiudizi o pericoli per queste strade ed i
-suoi utenti.
+realizzati, mantenuti e curati in modo da non causare pregiudizi o pericoli per queste
+strade e i loro utenti. *
 2
 Chi causa un danno deve prendere i provvedimenti necessari alla sua eliminazione.
 Art. 51
+
 Raccordo alla strada cantonale
+1. Principio *
 1
 Un raccordo alla strada cantonale deve collegare un'area la più estesa possibile.
-12
-
-807.100
 2
-
 Nella misura in cui l'impianto lo consenta, si deve tollerare il coutilizzo del raccordo da parte di terzi dietro adeguato indennizzo.
 3
 Se la sicurezza della circolazione lo esige, si deve pretendere dai proprietari dei
-fondi interessati l'adozione a proprie spese di misure relative all'ubicazione, al tipo e
-alla configurazione del raccordo.
+fondi interessati l'adozione a proprie spese di misure relative all'ubicazione del raccordo, al tipo e alla configurazione del nodo di traffico. *
+14
+
+807.100
 Art. 52
-Autorizzazione di raccordi
+2. Autorizzazione di raccordi *
 1
 La realizzazione e la modifica di accessi pedonali e carrabili alle strade cantonali
 necessitano, oltre che della licenza edilizia, di un'autorizzazione dell'Ufficio tecnico.
@@ -633,13 +712,14 @@ di urbanizzazione.
 4
 L'autorizzazione deve essere negata se il raccordo compromette notevolmente la sicurezza della circolazione della strada cantonale.
 Art. 53
-Obbligo di adeguamento
+3. Obbligo di adeguamento *
 1
 Se un raccordo esistente alla strada cantonale deve sopportare molto più traffico in
 seguito a nuove costruzioni o modifiche dell'utilizzazione, il Cantone può pretendere
-dai proprietari dei fondi interessati che essi adeguino il raccordo alle mutate condizioni a proprie spese.
+dai proprietari dei fondi interessati che essi adeguino il nodo di traffico alle mutate
+condizioni a proprie spese. *
 Art. 54
-Limitazione e soppressione
+4. Limitazione e soppressione *
 1
 Il Dipartimento può limitare o sopprimere raccordi alle strade cantonali.
 2
@@ -656,29 +736,29 @@ devono essere sentite le parti interessate.
 Art. 55
 Finanziamento speciale, competenze, limitazioni
 1
-I costi ed i ricavi del Cantone per il settore stradale vengono contabilizzati nel con to stradale il quale viene tenuto come finanziamento speciale ai sensi della legge sul la gestione finanziaria.
+I costi ed i ricavi del Cantone per il settore stradale vengono contabilizzati nel conto stradale il quale viene tenuto come finanziamento speciale ai sensi della legge sulla gestione finanziaria.
 2
 Il Gran Consiglio decide di propria competenza le spese annuali nell'ambito del
 conto stradale.
-
-13
-
-807.100
 3
-
 Esso stabilisce con il preventivo il sussidio ordinario dai fondi pubblici destinato al
 conto stradale. Questo sussidio ammonta almeno al 25 e al massimo al 75 percento
 delle imposte sulla circolazione. In caso di chiusura positiva del conto economico, il
 Gran Consiglio può concedere sussidi supplementari per ridurre il debito stradale. *
 4
-Il debito stradale è limitato a 250 milioni di franchi.
+Il debito stradale è limitato a 250 milioni di franchi e il patrimonio stradale a
+100 milioni di franchi. *
+
+15
+
+807.100
 Art. 56
 Entrate
 1
 Le spese del conto stradale vengono finanziate segnatamente mediante:
 a) * sussidi e quote vincolate allo scopo provenienti da ricavi della Confederazione, inclusa l'intera quota alla tassa sul traffico pesante commisurata alle prestazioni (TTPCP);
-b) * tasse di circolazione, nonché altri tributi, dedotte le spese per l'Ufficio della
-circolazione e per i compiti della Polizia cantonale legati alla circolazione;
+b) * tasse di circolazione, nonché altri tributi e multe disciplinari, dedotte le spese
+per l'Ufficio della circolazione e per i compiti della Polizia cantonale legati alla circolazione;
 c)
 sussidi ordinari e straordinari provenienti da fondi pubblici.
 Art. 57 *
@@ -686,71 +766,91 @@ Art. 57 *
 …
 
 Art. 58
+
 Sussidi cantonali
+1. Principio *
 1
-Il Cantone può versare sussidi tra il 5 e il 75 percento alle spese computabili:
-a)
-per la costruzione e la segnaletica di impianti del traffico non motorizzato
-(senza marciapiedi), se corrispondono alle direttive del Governo;
-b)
-per la costruzione e la segnaletica di marciapiedi, qualora si tratti di impianti
-lungo strade cantonali;
+Il Cantone può versare sussidi tra il 5 e il 50 per cento alle spese computabili: *
+a) * per la costruzione di impianti del traffico non motorizzato nonché per la realizzazione e la manutenzione della relativa segnaletica (senza marciapiedi);
+b) * …
 c)
 per organizzazioni professionali private per l'adempimento dei compiti loro
 assegnati nell'ambito del traffico non motorizzato;
 d)
 per la costruzione di aree di fermata dei mezzi pubblici lungo strade cantonali;
-e)
-per la costruzione di condotte di scarico che servono anche al deflusso
-dell'acqua delle strade cantonali;
-f)
-per la costruzione e la sistemazione di arginature di torrenti, drenaggi, rimboschimenti, ripari antivalanghe e altri impianti anch'essi necessari all'integrità e
-alla sicurezza delle strade cantonali;
-g)
-per l'apertura invernale delle strade cantonali da parte di terzi;
-h)
-per basi per la lotta antincendio e la difesa dalla fuoriuscita di idrocarburi e di
-sostanze chimiche su strade cantonali.
+e) * per la costruzione e il rinnovo di condotte di scarico che servono anche al deflusso dell'acqua delle strade cantonali;
+f) * per la costruzione, la modifica, nonché la manutenzione edilizia e la manutenzione d'esercizio straordinaria di arginature di torrenti, drenaggi, rimboschimenti, ripari antivalanghe, camere di ritenuta e altri impianti anch'essi necessari all'integrità e alla sicurezza delle strade cantonali;
+g) * per l'apertura invernale delle strade cantonali da parte di terzi.
+h) * …
 2
 Il Governo fissa l'importo dei sussidi tenendo conto degli interessi del Cantone e
-della capacità finanziaria dei comuni.
+dei comuni. *
 3
 Se prevale l'interesse del Cantone alla realizzazione di un impianto, il Governo può
-aumentare nel singolo caso i sussidi conformemente al capoverso 1.
-Art. 59
-Contributi dei comuni
-1
-I comuni versano contributi tra il 40 e il 70 percento per la costruzione e la manu tenzione della pavimentazione delle strade cantonali all'interno dell'abitato.
-14
+aumentare i sussidi conformemente al capoverso 1. *
+4
+I sussidi secondo il capoverso 1 possono venire adeguatamente ridotti, se le spese
+per le quali vengono versati sono dovute a una manutenzione inadeguata. *
+Art. 59 *
+
+16
+
+…
 
 807.100
-2
+Art. 59a *
 
-Il Governo fissa l'importo dei contributi tenendo conto degli interessi del Cantone e
-della capacità finanziaria dei comuni.
+2. Contributi destinati a corpi pompieri dei centri di soccorso per il
+soccorso stradale
+1
+Per l'equipaggiamento e la formazione di corpi pompieri dei centri di soccorso per
+il soccorso stradale, il Cantone può versare contributi fino a concorrenza
+dell'80 per cento dei costi computabili.
+2
+Se l'equipaggiamento e la formazione di corpi pompieri dei centri di soccorso servono esclusivamente per il soccorso stradale su strade cantonali, i contributi possono
+essere aumentati fino al 100 per cento dei costi computabili.
 Art. 60
 Mezzi dal fondo di bonifica fondiaria
 1
-In relazione ad altri miglioramenti strutturali, la costruzione di strade di collega mento può essere cofinanziata con mezzi dal fondo di bonifica fondiaria.
+In relazione ad altri miglioramenti strutturali, la costruzione di strade di collegamento può essere cofinanziata con mezzi dal fondo di bonifica fondiaria.
 Art. 61
+
 Tasse
+1. Autorizzazioni *
 1
-Il Cantone riscuote tasse da 50 a 25 000 franchi per:
-a)
-utilizzazioni della strada cantonale che eccedono l'uso pubblico;
+Il Cantone riscuote tasse fino a 25 000 franchi per: *
+a) * utilizzazioni della sede stradale o degli impianti accessori di strade nazionali
+che eccedono l'uso pubblico;
 b)
 autorizzazioni di costruzioni ed impianti sulla sede stradale, nonché all'interno
 di zone riservate, di linee di arretramento, di aree di progetto e delle distanze
 dalla strada;
 c)
 autorizzazioni di accessi pedonali e carrabili;
-d)
-autorizzazioni di pubblicità stradale;
+d) * autorizzazioni di pubblicità stradale;
 e) * …
+f) * autorizzazioni per piante in caso di mancato rispetto della distanza delle piante.
 2
 Nel calcolo delle tasse si deve tenere conto del vantaggio economico legato
-all'autorizzazione, dell'estensione, nonché della durata e dell'intensità dell'utilizza zione, dell'interesse di chi è soggetto alla tassa e degli svantaggi derivanti alla strada.
+all'autorizzazione, dell'estensione, nonché della durata e dell'intensità dell'utilizzazione, dell'interesse di chi è soggetto alla tassa e degli svantaggi derivanti alla strada.
+Art. 61a *
+2. Concessioni
+1
+Il Cantone ha il diritto di riscuotere tasse per il rilascio, la modifica e il trasferimento di concessioni.
+2
+L'ammontare delle tasse di concessione si orienta in particolare:
+a)
+al valore venale del fondo;
+b)
+all'entità della superficie utilizzata;
+c)
+al tipo di utilizzazione e ai vantaggi che ne risultano per il concessionario;
+d)
+alla limitazione dell'uso pubblico risultante dall'uso particolare.
 
+17
+
+807.100
 7. Procedura e protezione giuridica
 Art. 62
 Disposizioni penali
@@ -760,7 +860,7 @@ e decisioni basate su di essa, è punito con una multa fino a 40 000 franchi.
 2
 Nei casi di lieve entità si può prescindere da una pena.
 3
-Al posto di una persona giuridica, di una società in nome collettivo o in accoman dita, di una ditta individuale o di una collettività senza personalità giuridica sono punibili le persone fisiche che hanno agito o avrebbero dovuto agire al loro posto. La
+Al posto di una persona giuridica, di una società in nome collettivo o in accomandita, di una ditta individuale o di una collettività senza personalità giuridica sono punibili le persone fisiche che hanno agito o avrebbero dovuto agire al loro posto. La
 persona giuridica, la società o la collettività risponde solidalmente per le multe e le
 spese.
 4
@@ -773,12 +873,7 @@ normativi e decisioni basate su di essa, i responsabili possono essere obbligati
 2
 In caso di mancato adempimento da parte dei responsabili il ripristino dello stato
 legale viene ordinato ed eseguito a spese di questi ultimi.
-
-15
-
-807.100
 3
-
 Le decisioni emanate in caso di pericolo incombente per la strada e la circolazione
 diventano subito esecutive.
 4
@@ -792,28 +887,37 @@ Art. 65
 Abrogazione del diritto previgente
 1
 Con l'emanazione della presente legge viene abrogata la legge stradale del Cantone
-dei Grigioni del 10 marzo 19851).
+dei Grigioni del 10 marzo 19855).
 Art. 66
 Disposizioni transitorie
 1
-Per procedure pendenti al momento dall'entrata in vigore della presente legge si applica il nuovo diritto.
+I contributi dei comuni alle pavimentazioni all'interno dell'abitato devono essere
+versati solo per lavori eseguiti fino all'entrata in vigore della legge mantello sulla riforma PF. *
 2
-Per le strade cantonali esistenti al momento dell'entrata in vigore della presente legge che collegano frazioni di comuni, un adeguamento della fine delle strade cantonali secondo l'articolo 7 capoverso 5 avviene soltanto se il tratto da disconoscere è lungo almeno 500 m.
+Le domande di contributo dei comuni per marciapiedi lungo strade cantonali vengono trattate secondo il diritto vigente al momento in cui sono pervenute. *
+5)
+
+18
+
+AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
+
+807.100
+3
+
+Per le altre procedure pendenti al momento dell'entrata in vigore della presente legge vale il nuovo diritto. *
 Art. 67
 Entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce l'entrata in vigore 2) della presente legge.
+Il Governo stabilisce l'entrata in vigore6) della presente legge.
 
-1)
-2)
+6)
 
-16
-
-AGS 1985, 1440, AGS 1998, 4156 e AGS 2005, FUC 850
 Il termine di referendum è scaduto inutilizzato il 7 dic. 2005. Posta in vigore per il 1° gen.
 2006 con DG del 20 dic. 2005.
+
+19
 
 807.100
 
@@ -839,6 +943,49 @@ Decisione
 16.02.2011
 19.10.2011
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+
+20
 
 Entrata in vigore
 01.01.2006
@@ -861,6 +1008,47 @@ Entrata in vigore
 01.07.2011
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -883,6 +1071,47 @@ Art. 9 cpv. 2
 Art. 9 cpv. 4
 Art. 55 cpv. 3
 Art. 56 cpv. 1, a)
+Art. 9 cpv. 4
+Art. 15 cpv. 2
+Art. 45 cpv. 2
+Art. 58 cpv. 1
+Art. 58 cpv. 1, b)
+Art. 58 cpv. 2
+Art. 59
+Art. 66 cpv. 1
+Art. 66 cpv. 2
+Art. 66 cpv. 3
+Art. 1
+Art. 1 cpv. 1
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 1 cpv. 4
+Art. 2
+Art. 2 cpv. 1
+Art. 2 cpv. 2
+Art. 2 cpv. 3
+Art. 2 cpv. 4
+Art. 3
+Art. 3 cpv. 1
+Art. 3 cpv. 2
+Art. 3 cpv. 3
+Art. 3 cpv. 4
+Art. 4
+Art. 4 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 2
+Art. 4 cpv. 3
+Art. 5
+Art. 5 cpv. 1
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 5 cpv. 2
+Art. 5 cpv. 3
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 6 cpv. 4
+Art. 6 cpv. 7
 
 Cambiamento
 prima versione
@@ -905,111 +1134,1587 @@ modifica
 modifica
 modifica
 modifica
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
 
 Rimando AGS
 2006, 3324
 2006, 3324
 2010, 2411
 2010, 2411
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 
-17
+807.100
+Decisione
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elemento
+Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 2
+Art. 7 cpv. 3
+Art. 7 cpv. 4
+Art. 7 cpv. 5
+Art. 7 cpv. 6
+Art. 8
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 8 cpv. 4
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
+Art. 9 cpv. 5
+Art. 9 cpv. 6
+Art. 10
+Art. 10 cpv. 3
+Art. 12 cpv. 1
+Art. 12 cpv. 2
+Art. 12 cpv. 3
+Art. 15 cpv. 3
+Art. 17
+Art. 17 cpv. 2
+Art. 18
+Art. 19
+Art. 20
+Art. 20 cpv. 1
+Art. 20 cpv. 3
+Art. 21
+Art. 22
+Art. 22 cpv. 1
+Art. 23
+Art. 23 cpv. 2, a)
+Art. 23 cpv. 4
+Art. 24
+Art. 24 cpv. 1
+Art. 24 cpv. 3
+Art. 25 cpv. 1
+Art. 25 cpv. 2
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 26 cpv. 3
+Art. 26 cpv. 4
+Art. 26 cpv. 5
+Art. 28 cpv. 3
+Art. 29 cpv. 1
+Art. 30
+Art. 32
+Art. 32 cpv. 1
+Art. 32 cpv. 2
+Art. 32 cpv. 3
+Art. 33
+Art. 34 cpv. 3
+Art. 35 cpv. 2
+Art. 35 cpv. 2, a)
+Art. 35 cpv. 2, b)
+Art. 35 cpv. 3
+Art. 35 cpv. 3, a)
+Art. 35 cpv. 3, b)
+Art. 35 cpv. 4
+Art. 35 cpv. 5
+Art. 37
+Art. 37 cpv. 1
+Art. 37 cpv. 2
+Art. 37a
+
+Cambiamento
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+abrogazione
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+introduzione
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+introduzione
+
+Rimando AGS
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+
+21
+
+807.100
+Decisione
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+
+22
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elemento
+Art. 37b
+Art. 38
+Art. 38 cpv. 1
+Art. 38 cpv. 2
+Art. 38 cpv. 3
+Art. 39 cpv. 1
+Art. 42 cpv. 1
+Art. 42 cpv. 4
+Art. 44 cpv. 3
+Art. 44 cpv. 5
+Art. 44a
+Art. 45
+Art. 45 cpv. 1
+Art. 46
+Art. 46 cpv. 2
+Art. 47
+Art. 47 cpv. 1
+Art. 47 cpv. 2
+Art. 48
+Art. 48 cpv. 2
+Art. 48 cpv. 3
+Art. 49
+Art. 50
+Art. 50 cpv. 1
+Art. 51
+Art. 51 cpv. 3
+Art. 52
+Art. 53
+Art. 53 cpv. 1
+Art. 54
+Art. 55 cpv. 3
+Art. 55 cpv. 4
+Art. 56 cpv. 1, b)
+Art. 58
+Art. 58 cpv. 1, a)
+Art. 58 cpv. 1, e)
+Art. 58 cpv. 1, f)
+Art. 58 cpv. 1, g)
+Art. 58 cpv. 1, h)
+Art. 58 cpv. 3
+Art. 58 cpv. 4
+Art. 59a
+Art. 61
+Art. 61 cpv. 1
+Art. 61 cpv. 1, a)
+Art. 61 cpv. 1, d)
+Art. 61 cpv. 1, f)
+Art. 61a
+
+Cambiamento
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+introduzione
+
+Rimando AGS
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 
 807.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1
+Art. 1 cpv. 1
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 1 cpv. 4
+Art. 2
+Art. 2 cpv. 1
+Art. 2 cpv. 2
 Art. 2 cpv. 2
 Art. 2 cpv. 3
+Art. 2 cpv. 3
 Art. 2 cpv. 4
+Art. 2 cpv. 4
+Art. 3
+Art. 3 cpv. 1
+Art. 3 cpv. 2
+Art. 3 cpv. 3
+Art. 3 cpv. 4
+Art. 4
+Art. 4 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 2
+Art. 4 cpv. 3
+Art. 5
+Art. 5 cpv. 1
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 5 cpv. 2
+Art. 5 cpv. 3
+Art. 6 cpv. 2
+Art. 6 cpv. 3
+Art. 6 cpv. 4
+Art. 6 cpv. 7
+Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 2
 Art. 7 cpv. 2
 Art. 7 cpv. 3
+Art. 7 cpv. 3
+Art. 7 cpv. 4
 Art. 7 cpv. 4
 Art. 7 cpv. 5
+Art. 7 cpv. 5
+Art. 7 cpv. 6
 Art. 7 cpv. 6
 Art. 7 cpv. 7
+Art. 8
+Art. 8 cpv. 1
+Art. 8 cpv. 2
+Art. 8 cpv. 4
+Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 2
 Art. 9 cpv. 2
 Art. 9 cpv. 4
-Art. 55 cpv. 3
-Art. 56 cpv. 1, a)
-Art. 56 cpv. 1, b)
-Art. 57
-Art. 61 cpv. 1, e)
-Art. 62 cpv. 4
-Art. 63 cpv. 4
-Art. 64
-
-18
+Art. 9 cpv. 4
+Art. 9 cpv. 5
+Art. 9 cpv. 6
+Art. 10
 
 Decisione
 01.09.2005
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 18.04.2007
+07.12.2015
 18.04.2007
+07.12.2015
 18.04.2007
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 16.02.2011
+07.12.2015
 16.02.2011
+07.12.2015
 16.02.2011
+07.12.2015
 16.02.2011
+07.12.2015
 16.02.2011
+07.12.2015
 16.02.2011
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 16.02.2011
+07.12.2015
 16.02.2011
-19.10.2011
-19.10.2011
-16.06.2010
-11.06.2008
-11.06.2008
-16.06.2010
-31.08.2006
-31.08.2006
+18.11.2014
+07.12.2015
+07.12.2015
+07.12.2015
 
 Entrata in vigore
 01.01.2006
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
+01.01.2016
 01.01.2008
+01.01.2016
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.07.2011
+01.01.2016
 01.07.2011
+01.01.2016
 01.07.2011
+01.01.2016
 01.07.2011
+01.01.2016
 01.07.2011
+01.01.2016
 01.07.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.07.2011
+01.01.2016
 01.07.2011
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2007
-01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+abrogazione
+modifica titolo
 modifica
 modifica
 introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
 modifica
 modifica
 introduzione
+modifica titolo
 modifica
+modifica
+modifica
+modifica titolo
 modifica
 modifica
 modifica
 modifica
 abrogazione
-abrogazione
 modifica
 modifica
-abrogazione
+modifica titolo
 
 Rimando AGS
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2014-031
+2015-046
+2015-046
+2015-046
+
+23
+
+807.100
+Elemento
+Art. 10 cpv. 3
+Art. 12 cpv. 1
+Art. 12 cpv. 2
+Art. 12 cpv. 3
+Art. 15 cpv. 2
+Art. 15 cpv. 3
+Art. 17
+Art. 17 cpv. 2
+Art. 18
+Art. 19
+Art. 20
+Art. 20 cpv. 1
+Art. 20 cpv. 3
+Art. 21
+Art. 22
+Art. 22 cpv. 1
+Art. 23
+Art. 23 cpv. 2, a)
+Art. 23 cpv. 4
+Art. 24
+Art. 24 cpv. 1
+Art. 24 cpv. 3
+Art. 25 cpv. 1
+Art. 25 cpv. 2
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 26 cpv. 3
+Art. 26 cpv. 4
+Art. 26 cpv. 5
+Art. 28 cpv. 3
+Art. 29 cpv. 1
+Art. 30
+Art. 32
+Art. 32 cpv. 1
+Art. 32 cpv. 2
+Art. 32 cpv. 3
+Art. 33
+Art. 34 cpv. 3
+Art. 35 cpv. 2
+Art. 35 cpv. 2, a)
+Art. 35 cpv. 2, b)
+Art. 35 cpv. 3
+Art. 35 cpv. 3, a)
+Art. 35 cpv. 3, b)
+Art. 35 cpv. 4
+Art. 35 cpv. 5
+Art. 37
+Art. 37 cpv. 1
+Art. 37 cpv. 2
+Art. 37a
+Art. 37b
+Art. 38
+Art. 38 cpv. 1
+Art. 38 cpv. 2
+Art. 38 cpv. 3
+Art. 39 cpv. 1
+Art. 42 cpv. 1
+Art. 42 cpv. 4
+Art. 44 cpv. 3
+Art. 44 cpv. 5
+Art. 44a
+Art. 45
+Art. 45 cpv. 1
+Art. 45 cpv. 2
+Art. 46
+Art. 46 cpv. 2
+
+24
+
+Decisione
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+18.11.2014
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+18.11.2014
+07.12.2015
+07.12.2015
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Cambiamento
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+abrogazione
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+introduzione
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+
+Rimando AGS
+2015-046
+2015-046
+2015-046
+2015-046
+2014-031
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2014-031
+2015-046
+2015-046
+
+807.100
+Elemento
+Art. 47
+Art. 47 cpv. 1
+Art. 47 cpv. 2
+Art. 48
+Art. 48 cpv. 2
+Art. 48 cpv. 3
+Art. 49
+Art. 50
+Art. 50 cpv. 1
+Art. 51
+Art. 51 cpv. 3
+Art. 52
+Art. 53
+Art. 53 cpv. 1
+Art. 54
+Art. 55 cpv. 3
+Art. 55 cpv. 3
+Art. 55 cpv. 4
+Art. 56 cpv. 1, a)
+Art. 56 cpv. 1, b)
+Art. 56 cpv. 1, b)
+Art. 57
+Art. 58
+Art. 58 cpv. 1
+Art. 58 cpv. 1, a)
+Art. 58 cpv. 1, b)
+Art. 58 cpv. 1, e)
+Art. 58 cpv. 1, f)
+Art. 58 cpv. 1, g)
+Art. 58 cpv. 1, h)
+Art. 58 cpv. 2
+Art. 58 cpv. 3
+Art. 58 cpv. 4
+Art. 59
+Art. 59a
+Art. 61
+Art. 61 cpv. 1
+Art. 61 cpv. 1, a)
+Art. 61 cpv. 1, d)
+Art. 61 cpv. 1, e)
+Art. 61 cpv. 1, f)
+Art. 61a
+Art. 62 cpv. 4
+Art. 63 cpv. 4
+Art. 64
+Art. 66 cpv. 1
+Art. 66 cpv. 2
+Art. 66 cpv. 3
+
+Decisione
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+19.10.2011
+07.12.2015
+07.12.2015
+19.10.2011
+16.06.2010
+07.12.2015
+11.06.2008
+07.12.2015
+18.11.2014
+07.12.2015
+18.11.2014
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+18.11.2014
+07.12.2015
+07.12.2015
+18.11.2014
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+11.06.2008
+07.12.2015
+07.12.2015
+16.06.2010
+31.08.2006
+31.08.2006
+18.11.2014
+18.11.2014
+18.11.2014
+
+Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2013
+01.01.2011
+01.01.2016
+01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2009
+01.01.2016
+01.01.2016
+01.01.2011
+01.01.2007
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+
+Cambiamento
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+modifica
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+
+Rimando AGS
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 2010, 2411
+2015-046
+2015-046
+2014-031
+2015-046
+2014-031
+2015-046
+2015-046
+2015-046
+2015-046
+2014-031
+2015-046
+2015-046
+2014-031
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 2010, 2411
 2006, 3324
 2006, 3324
+2014-031
+2014-031
+2014-031
+
+25
