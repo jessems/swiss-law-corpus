@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/312/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/1495/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdverordnung)
 
-Vom 21. Mai 1991 (Stand 1. Januar 2012)
+Vom 21. Mai 1991 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -321,7 +321,7 @@ beschliesst:
 
 <sup>2</sup> Wildschadenverhütungsmassnahmen im Wald sind nur beitragsberechtigt, wenn sie vom Amt für Wald und Wild angeordnet worden sind. \*
 
-<sup>3</sup> Bei Massnahmen, die Kosten von mutmasslich über Fr. 2000.– verursachen, ist das Beitragsgesuch im Voraus einzureichen.
+<sup>3</sup> Beitragsgesuche für Wildschadenverhütungsmassnahmen sind dem Amt für Wald und Wild zuhanden der Jahresplanung Waldmanagement im Voraus einzureichen. \*
 
 ###### § 38 Wildschadenvergütung
 
@@ -524,6 +524,7 @@ GS 23, 825
 | 08.03.2011 | 01.01.2012 | § 39 Abs. 2 | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 39 Abs. 3 | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 42 Abs. 1 | geändert | GS 31, 71 |
+| 25.08.2015 | 01.01.2016 | § 37 Abs. 3 | geändert | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -608,6 +609,7 @@ GS 23, 825
 | § 37 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 37 Abs. 2 | 23.02.1999 | 01.04.1999 | geändert | GS 26, 327 |
 | § 37 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 37 Abs. 3 | 25.08.2015 | 01.01.2016 | geändert | GS 2015/055 |
 | § 38 Abs. 2 | 07.09.1994 | 07.09.1994 | geändert | GS 24, 473 |
 | § 39 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
 | § 39 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
