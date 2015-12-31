@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Ordonnance du 19 novembre 2003 sur l'élimination des inégalités frappant les personnes handicapées (Ordonnance sur l'égalité pour les handicapés, OHand)"
 short: "OHand"
 lang: "fr"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20100601-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les personnes handicapées
 151.31
 
 (Ordonnance sur l’égalité pour les handicapés, OHand)
-du 19 novembre 2003 (Etat le 1er juin 2010)
+du 19 novembre 2003 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 2002 sur l’égalité pour les handicapés (LHand)1,
@@ -35,7 +35,8 @@ Objet
 
 a.
 
-l’organisation du Bureau fédéral de l’égalité pour les personnes handicapées;
+l’organisation du Bureau fédéral de l’égalité pour les personnes handicapées
+(BFEH);
 
 b.
 
@@ -84,7 +85,7 @@ RS 151.34
 
 151.31
 
-Droits fondamentaux
+Egalité
 
 b.
 
@@ -126,11 +127,10 @@ Art. 3
 Tâches
 (art. 19 LHand)
 
-1 Le Bureau fédéral de l’égalité pour les personnes handicapées (Bureau de l’égalité
+1 Le BFEH est compétent pour l’exécution des tâches fédérales concernant l’égalité
 
-pour les handicapés, BFEH) est compétent pour l’exécution des tâches fédérales
-concernant l’égalité pour les personnes handicapées, dans la mesure où ces tâches ne
-relèvent pas de la compétence d’une autre unité administrative fédérale.
+pour les personnes handicapées, dans la mesure où ces tâches ne relèvent pas de la
+compétence d’une autre unité administrative fédérale.
 2 Il favorise l’égalité entre les personnes handicapées et les personnes non handica-
 
 pées dans les espaces publics et s’engage en faveur d’une politique propre à éliminer
@@ -159,7 +159,7 @@ e.
 
 il traite les questions d’égalité aux niveaux national et international;
 
-Egalité pour les handicapés - O
+O sur l’égalité pour les handicapés
 
 151.31
 
@@ -196,8 +196,7 @@ Art. 4
 Organisation
 (art. 19 LHand)
 
-Le Bureau de l’égalité pour les handicapés est subordonné au Secrétariat général du
-DFI.
+Le BFEH est subordonné au Secrétariat général du DFI.
 
 Section 3
 Exercice des droits subjectifs et principe de la proportionnalité
@@ -228,23 +227,21 @@ qui sont mentionnées à l’annexe 1.
 
 2 Les requêtes visant à obtenir le statut d’organisation qualifiée pour agir ou pour
 
-recourir doivent être adressées au Bureau de l’égalité pour les handicapés. Elles
-contiennent les documents nécessaires à la vérification des conditions énumérées à
-l’al. 1, let. a à c.
+recourir doivent être adressées au BFEH. Elles contiennent les documents nécessaires à la vérification des conditions énumérées à l’al. 1, let. a à c.
 3 Si une organisation qualifiée pour agir ou pour recourir modifie son but statutaire,
 
-sa forme juridique ou son nom, elle doit l’annoncer sans tarder au Bureau de
-l’égalité pour les handicapés.
+sa forme juridique ou son nom, elle doit l’annoncer sans tarder au BFEH.
+4 Le BFEH contrôle périodiquement si les organisations mentionnées à l’annexe 1
+
+remplissent les conditions requises pour disposer de la qualité pour agir ou pour
+recourir. Si une de ces organisations ne remplit plus ces conditions, le DFI propose
+au Conseil fédéral de modifier l’annexe 1 en conséquence.
 
 3
 
 151.31
 
-Droits fondamentaux
-
-4 Le Bureau de l’égalité pour les handicapés contrôle périodiquement si les organisations mentionnées à l’annexe 1 remplissent les conditions requises pour disposer
-de la qualité pour agir ou pour recourir. Si une de ces organisations ne remplit plus
-ces conditions, le DFI propose au Conseil fédéral de modifier l’annexe 1 en conséquence.
+Egalité
 
 Art. 6
 
@@ -276,12 +273,12 @@ protection de l’environnement, de la nature ou du patrimoine et des monuments
 a.
 
 de l’importance de la construction ou de l’installation du point de vue de la
-protection de l’environnement, de la nature ou du patrimoine et des monuments, et
+protection de l’environnement, de la nature ou du patrimoine et des monuments; et
 
 b.
 
 de la mesure dans laquelle les adaptations requises:
-1. portent atteinte à l’environnement;
+1. portent atteinte à l’environnement,
 2. portent atteinte à la substance, à la structure et à l’aspect de la construction ou de l’installation du point de vue de la protection de la nature ou
 du patrimoine et des monuments.
 
@@ -298,18 +295,23 @@ se calcule sur la base de la valeur d’assurance qu’avait le bâtiment avant 
 été projetés indépendamment des mesures à prendre spécialement pour les personnes
 handicapées.
 
-4
-
-Egalité pour les handicapés - O
-
-151.31
-
 Section 4
 Prescriptions en matière de constructions de la Confédération
 (art. 15, al. 2, LHand)
 
 Art. 8
 1 La norme SIA 500 «Constructions sans obstacles» est déterminante pour: 3
+
+3
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
+
+O sur l’égalité pour les handicapés
+
+151.31
 
 a. 4 les unités administratives visées à l’art. 8 de l’ordonnance du 5 décembre
 2008 concernant la gestion de l’immobilier et la logistique de la Confédération5;
@@ -341,29 +343,6 @@ titulaires d’une concession fédérale prennent les mesures architecturales et
 2 En particulier, elles équipent leurs automates de dispositifs adéquats pour que les
 
 personnes handicapées puissent les utiliser.
-
-3
-4
-5
-6
-7
-8
-
-Nouvelle teneur selon le ch. I de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
-Nouvelle teneur selon le ch. I de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
-RS 172.010.21
-RS 616.1
-RS 151.34
-RS 172.010
-
-5
-
-151.31
-
-Droits fondamentaux
-
 3 Elles assurent l’assistance nécessaire aux personnes handicapées qui, en raison de
 
 la nature de leur handicap, ne peuvent procéder aux démarches ou aux opérations
@@ -377,9 +356,31 @@ Prestations sur Internet
 1 L’information et les prestations de communication ou de transaction proposées sur
 
 Internet doivent être accessibles aux personnes handicapées de la parole, de l’ouïe,
-de la vue ou handicapées moteur. A cet effet, les sites doivent être aménagés
-conformément aux standards informatiques internationaux, notamment aux directives régissant l’accessibilité des pages Internet, édictées par le Consortium World
-Wide Web (W3C) et, subsidiairement, aux standards nationaux.
+de la vue ou handicapées moteur. A cet effet, les sites doivent être aménagés conformément aux standards informatiques internationaux, notamment aux directives
+
+4
+5
+6
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
+RS 172.010.21
+RS 616.1
+RS 151.34
+RS 172.010
+RS 151.34
+
+5
+
+151.31
+
+Egalité
+
+régissant l’accessibilité des pages Internet, édictées par le Consortium World Wide
+Web (W3C) et, subsidiairement, aux standards nationaux.
 2 Les unités administratives et organes suivants adoptent les directives nécessaires:
 
 a.
@@ -400,27 +401,12 @@ Art. 11
 
 Mesures spéciales pour les personnes handicapées de la parole,
 de l’ouïe ou de la vue
+
 (art. 14, al. 1, LHand)
 
 Les unités administratives, organisations et entreprises selon l’art. 2 LOGA12 prennent, sur demande d’une personne handicapée de la parole, de l’ouïe ou de la vue,
 les mesures nécessaires pour que les responsables du dossier de cette personne puissent communiquer avec elle. Ces mesures doivent être prises dans un délai qui
 tienne compte de l’urgence du cas et des circonstances.
-
-9
-10
-11
-12
-
-6
-
-RS 151.34
-RS 172.010.58
-RS 172.010
-RS 172.010
-
-Egalité pour les handicapés - O
-
-151.31
 
 Section 6
 Mesures dans le domaine du personnel de la Confédération
@@ -433,6 +419,13 @@ Adaptation de l’environnement professionnel
 1 L’employeur prend les mesures nécessaires pour adapter l’environnement profes-
 
 sionnel aux besoins de ses employés handicapés, notamment en aménageant:
+
+10
+11
+12
+
+6
+
 a.
 
 les locaux de travail;
@@ -452,6 +445,14 @@ les possibilités de perfectionnement professionnel;
 e.
 
 le plan de carrière.
+[RO 2003 3687, 2007 3401 art. 22, al. 2, 2010 635 annexe, ch. 2, 2011 4491. RO 2011
+6093 art. 29, al. 1]. Actuellement: O du 9 déc. 2011 (RS 172.010.58).
+RS 172.010
+RS 172.010
+
+O sur l’égalité pour les handicapés
+
+151.31
 
 2 Il prend les mesures nécessaires pour aménager ses réseaux informatiques internes
 
@@ -490,13 +491,6 @@ de l’ouïe ou de la vue
 1 La Confédération peut octroyer des aides financières aux cantons qui, dans le cadre
 
 de l’enseignement de base:
-
-7
-
-151.31
-
-Droits fondamentaux
-
 a.
 
 prennent les mesures personnelles et organisationnelles nécessaires pour que
@@ -524,7 +518,12 @@ avec les personnes handicapées de la parole, de l’ouïe ou de la vue.
 
 3 Les aides sont affectées à des programmes limités dans le temps.
 
+7
+
+151.31
 Art. 17
+
+Egalité
 
 Programmes en faveur de l’intégration des personnes handicapées
 (art. 16, al. 3, LHand)
@@ -574,9 +573,6 @@ Projets pilotes destinés à favoriser l’intégration professionnelle
 1 La Confédération peut affecter des aides financières en particulier à des projets
 
 limités dans le temps:
-
-8
-
 a.
 
 qui permettent d’intégrer des personnes handicapées dans des processus de
@@ -592,11 +588,7 @@ c.
 qui favorisent, dans les entreprises, le développement de postes de travail
 adaptés aux personnes handicapées;
 
-Egalité pour les handicapés - O
-
 d.
-
-151.31
 
 qui permettent d’expérimenter des formes de collaboration entre les personnes handicapées et les personnes non handicapées.
 
@@ -621,14 +613,21 @@ Contribution propre
 Les aides financières au sens de la présente ordonnance ne sont versées que si les
 cantons, collectivités ou organisations responsables apportent aux programmes ou
 projets en cause la contribution qu’on peut attendre d’eux.
+
+8
+
+O sur l’égalité pour les handicapés
+
 Art. 20
+
+151.31
 
 Dépôt des requêtes
 
 1 Les requêtes d’aide financière au sens de la présente ordonnance doivent être
 
-déposées auprès du Bureau de l’égalité pour les handicapés.
-2 Le Bureau de l’égalité pour les handicapés fixe les délais de dépôt annuels. 13
+déposées auprès du BFEH.
+2 Le BFEH fixe les délais de dépôt annuels.13
 3 Sont joints à la requête:
 
 a.
@@ -664,25 +663,15 @@ Art. 21
 
 Examen des requêtes
 
-1 Le Bureau de l’égalité pour les handicapés examine les requêtes d’aide financière.
+1 Le BFEH examine les requêtes d’aide financière. Il peut faire appel à des spécia-
 
-Il peut faire appel à des spécialistes.
+listes.
 2 Il accorde une attention particulière aux projets tenant compte des besoins spécifi-
 
 ques des femmes handicapées.
 3 Il peut exiger que les projets soient adaptés ou coordonnés avec d’autres.
 
-13
-
-Nouvelle teneur selon le ch. I de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
-
-9
-
-151.31
 Art. 22
-
-Droits fondamentaux
 
 Fixation du montant des aides financières
 
@@ -697,26 +686,35 @@ Art. 23
 
 Décision
 
-Le DFI est compétent pour allouer les aides financières. Il peut déléguer cette compétence au Bureau de l’égalité pour les handicapés.
+Le DFI est compétent pour allouer les aides financières. Il peut déléguer cette compétence au BFEH.
 Art. 24
 
 Supervision et établissement du rapport
 
-1 Le Bureau de l’égalité pour les handicapés supervise l’exécution du projet.
-2 Le requérant renseigne régulièrement le Bureau de l’égalité pour les handicapés sur
+1 Le BFEH supervise l’exécution du projet.
 
-le déroulement du projet et établit à son intention un rapport final, au plus tard trois
-mois après l’achèvement des travaux.
-3 Le Bureau de l’égalité pour les handicapés édicte des instructions relatives à l’éta-
+13
 
-blissement du rapport.
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
+
+9
+
+151.31
+
+Egalité
+
+2 Le requérant renseigne régulièrement le BFEH sur le déroulement du projet et
+
+établit à son intention un rapport final, au plus tard trois mois après l’achèvement
+des travaux.
+3 Le BFEH édicte des instructions relatives à l’établissement du rapport.
+
 Art. 25
 
 Evaluation du projet
 
-1 Le Bureau de l’égalité pour les handicapés examine l’évaluation du projet effec-
-
-tuée par le requérant.
+1 Le BFEH examine l’évaluation du projet effectuée par le requérant.
 2 Il peut faire appel à des spécialistes.
 
 Section 8
@@ -736,7 +734,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 10
 
-Egalité pour les handicapés - O
+O sur l’égalité pour les handicapés
 
 151.31
 Annexe 114
@@ -744,42 +742,71 @@ Annexe 114
 
 Liste des organisations qualifiées pour agir ou pour recourir
 1.
+
+AGILE.CH Les organisations de personnes avec handicap
+
 2.
+
+Federazione Ticinese Integrazione Andicap
+
 3.
+
+pro audito schweiz
+
 4.
+
+Pro Infirmis
+
 5.
+
+Procap
+
 6.
+
+Inclusion Handicap
+
 7.
+
+Association suisse des paraplégiques (ASP)
+
 8.
+
+Fédération suisse des aveugles et malvoyants (FSA)
+
 9.
+
+Union suisse des aveugles Entraide des aveugles et des malvoyants (USA)
+
 10.
+
+Union centrale suisse pour le bien des aveugles (UCBA)
+
 11.
+
+Association suisse pour organisations de sourds et malentendants (Sonos)
+
 12.
 
-Entraide Suisse Handcap (AGILE)
-Federazione ticinese integrazione andicap (FTIA)
-pro audito schweiz
-PRO INFIRMIS
-Procap
-Integration Handicap – Fédération suisse pour l’intégration des handicapés
-Association suisse des paraplégiques (ASP)
-Fédération suisse des aveugles et des malvoyants (FSA)
-Union suisse des aveugles Entraide des aveugles et des malvoyants (USA)
-Union central suisse pour le bien des aveugles (UCBA)
-Association suisse pour organisations de sourds et malentendants (Sonos)
-Fondation en faveur d’un environnement architectural adapté aux
-handicapés
+Fondation en faveur d’un environnement construit adapté aux handicapés
+
+13.
+
+Fédération Suisse des Sourds (SGB-FSS)
+
+14.
+
+insieme Fédération suisse des associations de parents de personnes mentalement handicapées
 
 14
 
-Nouvelle teneur selon le ch. II de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 1737).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5561).
 
 11
 
 151.31
 
-Droits fondamentaux
+Egalité
 
 Annexe 2
 (art. 26)
@@ -792,4 +819,4 @@ Les ordonnances suivantes sont modifiées comme suit:
 
 12
 
-Les modifications peuvent être consultées au RO 2003 4501.
+Les mod. peuvent être consultées au RO 2003 4501.
