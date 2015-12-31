@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2015-03-28"
-source: "https://www.lexfind.ch/tolv/175951/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/175953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Art. 1 (35) Champ d’application
 1 La présente loi concerne la rémunération des membres du personnel de l’Etat de Genève, y compris :
 a) le personnel du pouvoir judiciaire;
 b) le personnel des établissements publics médicaux;
-c) les fonctions qui relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse
-occidentale – Genève, du 29 août 2013;(40)
+c) les fonctions qui relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de
+Suisse occidentale – Genève, du 29 août 2013; (45)
 d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
 e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
@@ -728,9 +728,8 @@ c) classe 6 à 8 :
 d) classe 9 à 33 : 1,00% du traitement minimum.
 L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour les positions 4 à 11, l'augmentation est fixée à 2,65 fois l'augmentation de base.
 3 Le traitement maximum de chaque fonction est atteint par 22 augmentations annuelles successives.
-4 Le calcul du droit à une annuité supplémentaire s'établit au 1 er janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1 er septembre de
-chaque année dès 2010) et du corps enseignant universitaire (1er août de chaque année). Les fractions d'année ne sont pas prises en compte dans le calcul du droit à une annuité
-supplémentaire.
+4 Le calcul d’une annuité supplémentaire s'établit au 1 er janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1 er septembre de chaque
+année dès 2010) et du corps enseignant universitaire (1er août de chaque année). Les fractions d'année ne sont pas prises en compte. (46)
 5 Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue normalement pour leur fonction; ces
 derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier ainsi des annuités supplémentaires.
 Art. 3 Traitements « hors classes »
@@ -771,8 +770,8 @@ Rémunérations complémentaires
 ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement.
 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 Art. 10(2) Droit au traitement
-
 1 Le droit au traitement prend naissance le jour de l’entrée en fonctions et s’éteint le jour de la cessation des rapports de service.
+
 2 Le traitement est payé en 13 mensualités égales. (29)
 Art. 11(7) Traitement initial
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction.
@@ -781,10 +780,11 @@ personne candidate, des années consacrées à l’éducation des enfants, de l�
 antérieure à l’engagement. (19)
 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
-Art. 12(2) Augmentations annuelles
-1 Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est
-rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.(7)
-2 Demeurent réservés les cas où l’autorité d’engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
+Art. 12(46) Augmentations annuelles
+1 Le Conseil d’Etat peut accorder chaque année aux membres du personnel, tout ou partie de l’augmentation annuelle prévue par l’échelle des traitements. Il tient compte de la
+situation économique et budgétaire.
+2 L’augmentation annuelle est perçue par le membre du personnel après 6 mois au moins d’activité dans sa fonction, jusqu’au moment où le maximum de la classe dans laquelle est
+rangée sa fonction est atteint.
 Art. 13(2) Promotions
 1 Les promotions, soit les mutations à une nouvelle fonction de classe supérieure à celle exercée jusqu’alors se font compte tenu des exigences de la nouvelle fonction et de son rang
 hiérarchique.
@@ -922,9 +922,7 @@ b) les maîtres principaux chargés d’un groupe de classes;
 c) les doyens des écoles ou sections d’école,
 ainsi que les maîtresses et maîtres chargés de toute autre activité spéciale.
 
-Titre V(40) Corps enseignant universitaire
-et de la Haute école spécialisée de
-Suisse occidentale – Genève
+Titre V(40) Corps enseignant universitaire et de la Haute école spécialisée de Suisse occidentale – Genève
 Art. 38(28)
 Art. 39(28) Compétences du Conseil d’Etat et de l’université
 1 L’université fixe dans le règlement sur le personnel le traitement du corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche.
@@ -934,8 +932,8 @@ universitaires.
 membres de la communauté universitaire qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités.
 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer
 ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
-
 Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève
+
 1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et
 collaborateurs de l’enseignement et de la recherche.
 2 La Haute école spécialisée de Suisse occidentale – Genève fixe, dans le règlement interne sur le personnel et selon l’importance des responsabilités assumées, les indemnités
@@ -983,6 +981,64 @@ vigueur
 21.12.1973
 
 01.01.1974
+
+1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32;
+n.t. : 1/1-2
+2. Restructuration de la loi en titres et renumérotation des articles de la loi;
+n. : (d. : 15 >> 25) 15, 38-41, 43-45;
+n.t. : intitulé de la loi, 1, ( d. : 6-14 >> 5‑13), 14, ( d. : 16-27 >> 26-37) 16-24,
+(d. : 28 >> 42), ( d. : 32 >> 46)
+3. n.t. : 26
+4. n.t. : 2/1, 14/1
+5. n. : 47; n.t. : 39/1, 40-41
+6. n. : 2A; n.t. : 2
+7. n.t. : 5, 11, 12/1
+8. n.t. : 41/1f-g
+9. a. : 6/2
+10. n.t. : 2/1, 14/1
+11. n.t. : 39/4, 40, 41/1a
+12. n.t. : 30/b; a. : 31
+13. n. : 16/3, 20/3;
+n.t. : 2/3, 16/2, 20/1;
+a. : 2A
+14. n.t. : chap. II du titre II, 14/1;
+a. : 14/3 (d. : 14/4 >> 14/3)
+15. n. : 14/4-8, 14A;
+n.t. : chap. II du titre II, 14/1-3
+16. n.t. : 2/3, 16/2
+17. n.t. : 2/3, 16/2
+18. n.t. : 2/3, 45; a. : 42, 46
+19. n. : 17/3-4; n.t. : 11/2, 17/2
+20. n. : (d. : 1/2 >> 1/3) 1/2
+21. n. : 25/5; n.t. : 25/2-4
+22. n.t. : 2/1, 14/3
+23. n.t. : 14/2
+24. n.t. : 1
+25. n.t. : 38/1, 39/5, 40
+26. n.t. : 22
+27. a. : 26, 27, 28, 29, 30/b, 30/c, 30/f;
+a. : 30/a, 30/e, 32, 33, 34, 35, 36
+28. n.t. : 39;
+a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 47
+29. n. : 23A, 44/5, 46;
+n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1;
+a. : 17/4, 19
+30. n.t. : 21
+31. n.t. : intitulé de la loi, 1/1, 6
+32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1
+33. n.t. : 1
+34. n.t. : rectification selon 7C/1, B 2 05 (25/1)
+35. n.t. : rectification selon 216A/3a, B 1 01 (1)
+36. n. : 46/5; n.t. : 14/2
+37. n.t. : 16/1
+38. n.t. : 24/1
+39. a. : 14A, 46/4
+40. n. : 40; n.t. : 1/1c, titre V
+41. n.t. : 23
+42. n.t. : 9/3
+43. n.t. : 3/2
+44. n. : 23B; a. : 23A
+45. n.t. : 1/1c
 
 27.06.1975
 
@@ -1072,6 +1128,7 @@ vigueur
 04.10.2013
 23.01.2015
 29.01.2015
+17.09.2015
 
 25.08.2009
 01.06.2010
@@ -1088,61 +1145,12 @@ vigueur
 01.01.2014
 21.03.2015
 28.03.2015
+01.01.2016
+
+46. n.t. : 2/4, 12
+
+17.12.2015
+
+01.01.2016
 
 Modifications :
-1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32;
-n.t. : 1/1-2
-2. Restructuration de la loi en titres et renumérotation des articles de la loi;
-n. : (d. : 15 >> 25) 15, 38-41, 43-45;
-n.t. : intitulé de la loi, 1, ( d. : 6-14 >> 5‑13), 14, ( d. : 16-27 >> 26-37) 16-24,
-(d. : 28 >> 42), ( d. : 32 >> 46)
-3. n.t. : 26
-4. n.t. : 2/1, 14/1
-5. n. : 47; n.t. : 39/1, 40-41
-6. n. : 2A; n.t. : 2
-7. n.t. : 5, 11, 12/1
-8. n.t. : 41/1f-g
-9. a. : 6/2
-10. n.t. : 2/1, 14/1
-11. n.t. : 39/4, 40, 41/1a
-12. n.t. : 30/b; a. : 31
-13. n. : 16/3, 20/3;
-n.t. : 2/3, 16/2, 20/1;
-a. : 2A
-14. n.t. : chap. II du titre II, 14/1;
-a. : 14/3 (d. : 14/4 >> 14/3)
-15. n. : 14/4-8, 14A;
-n.t. : chap. II du titre II, 14/1-3
-16. n.t. : 2/3, 16/2
-17. n.t. : 2/3, 16/2
-18. n.t. : 2/3, 45; a. : 42, 46
-19. n. : 17/3-4; n.t. : 11/2, 17/2
-20. n. : (d. : 1/2 >> 1/3) 1/2
-21. n. : 25/5; n.t. : 25/2-4
-22. n.t. : 2/1, 14/3
-23. n.t. : 14/2
-24. n.t. : 1
-25. n.t. : 38/1, 39/5, 40
-26. n.t. : 22
-27. a. : 26, 27, 28, 29, 30/b, 30/c, 30/f;
-a. : 30/a, 30/e, 32, 33, 34, 35, 36
-28. n.t. : 39;
-a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 47
-29. n. : 23A, 44/5, 46;
-n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1;
-a. : 17/4, 19
-30. n.t. : 21
-31. n.t. : intitulé de la loi, 1/1, 6
-32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1
-33. n.t. : 1
-34. n.t. : rectification selon 7C/1, B 2 05 (25/1)
-35. n.t. : rectification selon 216A/3a, B 1 01 (1)
-36. n. : 46/5; n.t. : 14/2
-37. n.t. : 16/1
-38. n.t. : 24/1
-39. a. : 14A, 46/4
-40. n. : 40; n.t. : 1/1c, titre V
-41. n.t. : 23
-42. n.t. : 9/3
-43. n.t. : 3/2
-44. n. : 23B; a. : 23A
