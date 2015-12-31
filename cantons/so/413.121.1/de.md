@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/4194/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/4448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Volksschulgesetz
 
-Vom 05.05.1970 (Stand 01.08.2013)
+Vom 05.05.1970 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -23,13 +23,13 @@ beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
-###### § 1 Lehrmittel und Schulmaterialien G § 7
+###### § 1 Unentgeltliche Lehrmittel und Schulmaterialien\*
 
-<sup>1</sup> Unter den Begriff der Lehrmittel und Schulmaterialien fallen:
+<sup>1</sup> Der Schulträger stellt unentgeltlich zur Verfügung:\*
 
-- a)\* allgemeine Lehrmittel, Apparate, Gruppenausrüstungen sowie technische Unterrichtshilfen;
-- b) individuelle Lehrmittel und Werkzeuge für die Schüler;
-- c) Verbrauchsmaterial.
+- a)\* die allgemeinen Lehrmittel, Apparate, Gruppenausrüstungen sowie technischen Unterrichtshilfen;
+- b)\* die individuellen Lehrmittel und Werkzeuge für die Schüler;
+- c)\* sowie das Verbrauchsmaterial.
 
 ###### § 2\* …
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>3</sup> Die Herbst-, Winter-, Frühlings- und Sommerferien sind so zu bemessen, dass das Schuljahr mindestens 38 Unterrichtswochen umfasst.\*
 
-<sup>4</sup> Die Frühlingsferien dauern mindestens zwei Wochen. Sie müssen ganz im April liegen.\*
+<sup>4</sup> Die Frühlingsferien dauern mindestens zwei Wochen.\*
 
 ###### § 7\* Bildungsplan\*
 
@@ -98,9 +98,9 @@ beschliesst:
 
 <sup>1</sup> Der Religionsunterricht soll so angesetzt werden, dass dadurch keine vermeidbaren Zwischenstunden entstehen.
 
-###### § 13<sup>bis</sup>\* Fachliche Leistungsvereinbarung G § 5<sup>bis</sup> 1. Inhalt und Dauer
+###### § 13<sup>bis</sup>\* Fachliche Leistungsvereinbarung 1. Inhalt und Dauer\*
 
-<sup>1</sup> Die fachliche Leistungsvereinbarung umschreibt das gesamte Volksschulangebot der Schulgemeinde, die zu erbringenden Leistungen, die damit verbundenen finanziellen Mittel (Pensenbewilligung), die Verantwortlichkeiten sowie die Mitwirkungs- und Kontrollrechte der Trägerschaft.\*
+<sup>1</sup> Die fachliche Leistungsvereinbarung umschreibt das gesamte Volksschulangebot des kommunalen Schulträgers, die zu erbringenden Leistungen, die damit verbundenen finanziellen Mittel (Pensenbewilligung), die Verantwortlichkeiten sowie die Mitwirkungs- und Kontrollrechte der Trägerschaft.\*
 
 <sup>2</sup> Die fachliche Leistungsvereinbarung kann für maximal drei Jahre abgeschlossen werden.
 
@@ -110,7 +110,7 @@ beschliesst:
 - a<sup>bis</sup>)\* das Angebot der speziellen Förderung gemäss § 36 des Volksschulgesetzes vom 14. September 1969[^2];
 - b)\* das fakultative Bildungsangebot (Wahlpflichtbereich).
 
-<sup>4</sup> Das kommunale Volksschulangebot richtet sich nach den speziellen Bedürfnissen der Schulgemeinde und beinhaltet:\*
+<sup>4</sup> Das kommunale Volksschulangebot richtet sich nach den speziellen Bedürfnissen des kommunalen Schulträgers und beinhaltet:\*
 
 - a)\* …
 - b)\* …
@@ -119,13 +119,17 @@ beschliesst:
 - e)\* …
 - f) den zusätzlichen Unterricht für Blockzeitenmodelle/Tagesschulen;
 - g)\* das Freifachangebot;
-- h)\* das Angebot der speziellen Förderung im Kindergarten gemäss § 36 Absatz 3 des Volksschulgesetzes vom 14. September 1969[^3].
+- h)\* …
 
 ###### § 13<sup>ter</sup>\* 2. Staatsbeiträge, Terminierung und Einzelheiten
 
-<sup>1</sup> Für das kantonale Bildungsangebot nach § 13<sup>bis</sup> Absatz 3 sowie das kommunale Angebot nach § 13<sup>bis</sup> Absatz 4 Buchstabe h leistet der Kanton Staatsbeiträge.\*
+<sup>1</sup> …\*
 
-<sup>2</sup> Die Unterrichtspensen pro Schulgemeinde werden für jedes Schuljahr durch die kantonale Aufsichtsbehörde bis spätestens 15. Januar namens des Departements festgelegt.
+<sup>1<sup>bis</sup></sup> Der Regierungsrat bestimmt die Bruttowerte pro Schulart für die Grund- und Lektionenpauschalen sowie die Wertzuschüsse als individuelle Leistungen im ersten Halbjahr vor dem Geltungsjahr.\*
+
+<sup>1<sup>ter</sup></sup> Die kommunalen Schulträger reichen ihre Planung der kantonalen Aufsichtsbehörde bis zum 15. November vor dem nächsten Schuljahr zur Bewilligung der Grundpauschalen ein. Für zusätzliche Lektionenpauschalen, wie Deutsch als Zweitsprache, gilt der 31. August des laufenden Schuljahrs als Stichtag.\*
+
+<sup>2</sup> Die Unterrichtspensen pro Schulträger werden für jedes Schuljahr durch die kantonale Aufsichtsbehörde bis spätestens 15. Januar namens des Departements festgelegt. Sie bilden die Grundlage für die Akontozahlungen der Staatsbeiträge.\*
 
 <sup>3</sup> Die kantonale Aufsichtsbehörde fertigt die Leistungsvereinbarungen bis 31. März nach dem Prinzip der Chancengerechtigkeit aus. Das Zwischenreporting (ohne Rechungswesen) der kommunalen Aufsichtsbehörde ist bis am 31. August, das Jahresreporting bis am 31. Januar im Folgejahr an die kantonale Aufsichtsbehörde einzureichen.
 
@@ -169,6 +173,16 @@ beschliesst:
 
 <sup>4</sup> Die externe Schulevaluationsstelle erstattet dem Departement jeweils per 31. Juli einen zusammenfassenden und qualitativen Bericht mit Empfehlungen zur Qualitätsentwicklung.
 
+###### § 13<sup>octies</sup>\* Staatsbeitragszahlungen und Abrechnungen
+
+<sup>1</sup> Für die ersten drei Quartale des Geltungsjahrs werden pro Quartal je ein Viertel der nach § 13<sup>ter</sup> Absatz 2 bewilligten Planungswerte ausgerichtet.
+
+<sup>2</sup> Die bis Ende des laufenden Schuljahrs (31. Juli) bewilligten Grund- und Lektionenpauschalen bilden die Grundlage für die auszurichtenden Staatsbeiträge. Die Gesuche sind im Geltungsjahr spätestens bis zum 31. August dem Volksschulamt einzureichen.
+
+<sup>3</sup> Das Volksschulamt eröffnet dem Schulträger per 30. September des Geltungsjahrs die Staatsbeitragsabrechnung.
+
+<sup>4</sup> Die Auszahlung des Restanspruchs für das Geltungsjahr erfolgt im vierten Quartal.
+
 ###### § 14\* …
 
 ###### § 14<sup>bis</sup>\* …
@@ -189,9 +203,9 @@ beschliesst:
 
 ###### § 14<sup>decies</sup>\* Einsatz von Schulassistenten und Schulhilfen\*
 
-<sup>1</sup> Die kantonale Aufsichtsbehörde entscheidet über den Einsatz von Schulassistenten in der Regelschule und in Sonderschulen sowie über den Einsatz von Schulhilfen bei sonderpädagogischem Bedarf.\*
+<sup>1</sup> Die kantonale Aufsichtsbehörde entscheidet im Einzelfall über den Einsatz von Schulassistenten bei sonderpädagogischem Bedarf\*
 
-<sup>2</sup> Schulassistenten sind Lehrpersonen gemäss dem Gesamtarbeitsvertrag vom 25. Oktober 2004[^4].\*
+<sup>2</sup> Schulassistenten sind Lehrpersonen gemäss dem Gesamtarbeitsvertrag vom 25. Oktober 2004[^3].\*
 
 <sup>3</sup> Die Schulhilfe hat keinen Lehrauftrag. Sie entlastet die Lehrperson, indem sie\*
 
@@ -199,19 +213,13 @@ beschliesst:
 - b) angeleitete, begleitende Betreuung von Kindern mit Behinderungen (wie Hilfestellungen, Mobilitätsunterstützung, Hygienemassnahmen) wahrnimmt;
 - c) die Lehrperson mit Handreichungen unterstützt.
 
-<sup>4</sup> Die Anstellung der Schulhilfen erfolgt gemäss den kommunalen Rechtsgrundlagen der Standortgemeinde beziehungsweise des Schulträgers. Die Besoldungskosten werden gemäss den Regelungen für den sonderpädagogischen Bereich abgerechnet.\*
+<sup>4</sup> Die Anstellung kommunaler Schulhilfen erfolgt gemäss den kommunalen Rechtsgrundlagen der Standortgemeinde beziehungsweise des Schulträgers. Die Besoldungskosten werden gemäss den Regelungen für den sonderpädagogischen Bereich abgerechnet.\*
 
-###### § 14<sup>undecies</sup>\* Subventionskürzungen
+###### § 14<sup>undecies</sup>\* …
 
-<sup>1</sup> Werden die Bestimmungen über die Schülerzahlen nicht eingehalten, indem beispielsweise die von der zuständigen kommunalen Stelle im Pensenbewilligungsprozess gemeldeten Schülerzahlen nachweislich nicht den tatsächlichen Schülerzahlen entsprechen, oder werden die im Pensenbewilligungsprozess definierten Fristen nicht eingehalten, so wird für das betreffende Kalenderjahr der Staatsbeitrag ausgesetzt. Die Einwohnergemeinde wird unter diesen Umständen rückzahlungspflichtig. Der rückzahlungspflichtige Betrag kann mit dem Staatsbeitrag der Folgejahre verrechnet werden.
+###### § 15\* …
 
-###### § 15\* Zeitpunkt für Einreichung von Gesuchen
-
-<sup>1</sup> Gesuche um Änderung im Bestand der Schulen sind spätestens acht Monate vor Beginn des Schuljahres einzureichen. Für Sonderschulen und den Einsatz von Schulhilfen gelten zusätzlich die Weisungen der kantonalen Aufsichtsbehörde.\*
-
-###### § 16\* Generelle Projekte für Schulräume und -anlagen G § 14
-
-<sup>1</sup> Die generellen Projekte sind vor der Beschlussfassung durch die Schulgemeinden der kantonalen Aufsichtsbehörde zu unterbreiten.
+###### § 16\* …
 
 ###### § 16<sup>bis</sup>\* Schulpsychologischer Dienst 1. Organisation
 
@@ -225,7 +233,7 @@ beschliesst:
 
 <sup>1</sup> Der SPD ist hauptsächlich für Volksschüler, aber auch für Mittel- und Berufsschüler in der beruflichen Grundbildung bei Lern- und Leistungsbesonderheiten sowie bei psychischen oder psychosozialen Schwierigkeiten, die sich im schulischen Umfeld manifestieren oder sich darauf auswirken, tätig.
 
-<sup>2</sup> Er begutachtet Kinder ab Geburt bezüglich sonderpädagogischen Massnahmen; er zieht zur Abklärung wenn nötig andere Fachstellen bei[^5].
+<sup>2</sup> Er begutachtet Kinder ab Geburt bezüglich sonderpädagogischen Massnahmen; er zieht zur Abklärung wenn nötig andere Fachstellen bei[^4].
 
 <sup>3</sup> Er kann für die psychologische Intervention und erste Hilfestellungen nach traumatisierenden Ereignissen auch auf der Sekundarstufe II beigezogen werden.
 
@@ -249,16 +257,23 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten des SPD.
 
-###### § 17 Staatsbeiträge an Musikunterricht 1. Voraussetzungen G § 17
+###### § 17 Staatsbeiträge an kommunale Musikschulen\*
 
-<sup>1</sup> Staatsbeiträge an die Besoldungen für den Musikunterricht werden unter folgenden Voraussetzungen gewährt:
+<sup>1</sup> Staatsbeiträge an die Besoldungen für den freiwilligen kommunalen Musikunterricht werden unter folgenden Voraussetzungen gewährt:\*
 
 - a) der Musiklehrer muss vom Kanton anerkannte Diplome oder Ausweise besitzen;
-- b) der Unterricht muss in der Regel in Gruppen erteilt werden.
+- b)\* der Unterricht muss in der Regel in Gruppen erteilt werden;
+- c)\* die Pensenplanung und Bewilligung erfolgt gemäss § 13<sup>ter</sup>;
+- d)\* die Abrechnung erfolgt gemäss § 13<sup>octies</sup>.
 
-###### § 18 2. Berechnung
+###### § 18 Berechnung der Staatsbeiträge an kommunale Musikschulen\*
 
-<sup>1</sup> Die Berechnung des Staatsbeitrages erfolgt nach der Klassifikation für Lehrerbesoldungen.
+<sup>1</sup> Der Kanton entrichtet Nettobeiträge an die folgenden Bruttopauschalen:\*
+
+- a)\* Fachbelegung pro Musikschüler 640 Franken;
+- b)\* Leitungspauschale 80 Franken.
+
+<sup>2</sup> Die staatlichen Nettobeiträge errechnen sich in Anwendung von § 47<sup>bis</sup> Absatz 4 des Volksschulgesetzes vom 14. September 1969[^5].\*
 
 ###### § 18<sup>bis</sup>\* …
 
@@ -362,11 +377,7 @@ beschliesst:
 
 ###### § 28<sup>bis</sup>\* …
 
-###### § 29 4. Lokale schulfreie Tage und Werktags-Gottesdienst
-
-<sup>1</sup> …\*
-
-<sup>2</sup> Die kommunale Aufsichtsbehörde trifft für lokale schulfreie Tage gemäss GAV die entsprechenden Massnahmen im Einvernehmen mit der kantonalen Aufsichtsbehörde.\*
+###### § 29\* …
 
 ###### § 30\* …
 
@@ -437,9 +448,7 @@ beschliesst:
 
 ###### § 47\* …
 
-###### § 48\* Dispensation vom neunten Schuljahr G § 35
-
-<sup>1</sup> Gesuche um Dispensation sind vor Ende des achten Schuljahres dem Schulleiter zuhanden der kantonalen Aufsichtsbehörde einzureichen.
+###### § 48\* …
 
 ###### § 49\* …
 
@@ -457,57 +466,31 @@ beschliesst:
 
 <sup>1</sup> Die Verträge von Schulgemeinden oder die Statuten von Zweckverbänden sind vor der Beschlussfassung durch die Schulgemeinde der kantonalen Aufsichtsbehörde zur Vorprüfung vorzulegen.\*
 
-<sup>2</sup> Nach der Beschlussfassung genehmigt die kantonale Aufsichtsbehörde die Verträge und die Statutenänderungen namens des Departementes.\*
+<sup>2</sup> …\*
 
 ###### § 52 Schulgeld\*
 
 <sup>1</sup> Für Schüler aus Gemeinden, die keine eigene Schule haben oder eine Schulart nicht führen und keinem entsprechenden Schulkreis angehören, hat die Wohngemeinde an den Schulort ein jährliches Schulgeld zu bezahlen.\*
 
-<sup>2</sup> Für die Errechnung dieses Schulgeldes können neben einem Anteil an den Besoldungskosten der Lehrpersonen die verbleibenden Restkosten angemessen einbezogen werden.\*
+<sup>2</sup> Bei der Verrechnung durch innerkantonale Schulträger gilt das Nettoprinzip. Der Nettobeitrag einer Gemeinde errechnet sich nach der Formel: Massgebende Schülerzahl der Gemeinde multipliziert mit der Grundpauschale der entsprechenden Schulart multipliziert mit dem Beitragsprozentsatz gemäss § 47<sup>bis</sup> Absatz 4 des Volksschulgesetzes vom 14. September 1969[^6].\*
+
+<sup>2<sup>bis</sup></sup> Die Verrechnung der verbleibenden Restkosten regeln die betroffenen Gemeinden unter sich.\*
 
 <sup>3</sup> Stichtag für die Ermittlung der Schülerzahl ist der 15. November.\*
 
-<sup>4</sup> Das Schulgeld für die Sekundarschule P richtet sich nach § 54, dasjenige für Talentförderklassen nach § 54<sup>bis</sup>.\*
+<sup>4</sup> …\*
 
-###### § 53\* Subventionsberechtigte Schulgeldanteile\*
+###### § 53\* …\*
 
-<sup>1</sup> Von einem Schulgeld nach § 52 ist ausschliesslich der Besoldungskostenanteil, jedoch nur bis zu den folgenden Höchstbeträgen (massgebend ist der Index für die Besoldungen des Staatspersonals: 117.1463 Punkte; Stand 2011) pro Schuljahr und Schüler subventionsberechtigt:\*
+###### § 53<sup>bis</sup>\* …\*
 
-- a)\* Primarschule
-- b)\* Ober- und Sekundarschule
-- c)\* Bezirksschule
-- d)\* Kleinklassen, Sek K und Auffangklassen
-- e)\* Sekundarschule B und E
-- f)\* fakultatives nachobligatorisches Schuljahr
-- g)\* Kindergarten
+###### § 54\* …\*
 
-<sup>2</sup> …\*
-
-<sup>3</sup> Die subventionsberechtigten Höchstbeträge werden im gleichen Umfang der Teuerungsentwicklung angepasst, wie sich die Lehrerbesoldungen infolge Anpassung an die Teuerungsentwicklung verändern.\*
-
-<sup>4</sup> Die kantonale Aufsichtsbehörde teilt den Einwohnergemeinden und den Schulkreisen die subventionsberechtigten Höchstbeträge jeweils bis Ende August mit. Einwohnergemeinden und Schulkreise haben bis spätestens 31. Januar des nachfolgenden Jahres für die Besoldungskostenanteile Rechnung zu stellen.\*
-
-###### § 53<sup>bis</sup> Sonderregelung für einzelne Gemeinden\*
-
-<sup>1</sup> Erwachsen einer Schulgemeinde durch die Bezahlung von Schulgeldern an andere Gemeinden während mehrerer Jahre wesentliche Mehrkosten, so kann das Departement die Höchstbeträge der subventionsberechtigten Besoldungskostenanteile nach § 53 Absatz 1 im Einzelfall angemessen erhöhen.\*
-
-###### § 54\* Schulgeld für die Sekundarschule P\*
-
-<sup>1</sup> Das Schulgeld für die Sekundarschule P deckt den Betriebs- und Besoldungskostenanteil pro Schüler ab.\*
-
-<sup>2</sup> Das Schulgeld pro Schüler entspricht dem Schulgeldansatz 'Gymnasialer Unterricht innerhalb der Schulpflicht' des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007[^6].\*
-
-<sup>3</sup> Das Schulgeld wird nach Massgabe der Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit vom 6. Juni 2006[^7] subventioniert.\*
-
-###### § 54<sup>bis</sup>\* Schulgeld für Talentförderklassen
-
-<sup>1</sup> Das Schulgeld für Talentförderklassen deckt den Betriebs- und Besoldungskostenanteil pro Schüler ab.
-
-<sup>2</sup> Das Schulgeld pro Schüler entspricht dem Schulgeldansatz 'Angebote für besonders Begabte' des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007[^8].
+###### § 54<sup>bis</sup>\* …
 
 ###### § 55 Ausbildungskosten von Kindern in Heimen
 
-<sup>1</sup> An die Ausbildungskosten von Kindern und Jugendlichen, die aus einem Heim oder aus einer Anstalt die öffentliche Schule am Aufenthaltsort besuchen, haben die entlasteten Schulgemeinden Beiträge nach den §§ 52 und 53 zu leisten.
+<sup>1</sup> An die Ausbildungskosten von Kindern und Jugendlichen, die aus einem Heim oder aus einer Institution die öffentliche Schule am Aufenthaltsort besuchen, haben die entlasteten Schulträger Beiträge nach § 52 zu leisten.\*
 
 ###### § 56\* Sonderregelung für einzelne Schüler G § 46
 
@@ -519,35 +502,17 @@ beschliesst:
 
 <sup>2</sup> Die Eltern haben Gesuche für den auswärtigen Schulbesuch schriftlich und begründet beim Schulleiter einzureichen. Dieser leitet das Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde weiter.
 
-<sup>3</sup> Die kantonale Aufsichtsbehörde entscheidet namens des Departementes. Sie kann spezialisierte Fachdienste für die Gesuchsbearbeitung beiziehen.
+<sup>3</sup> …\*
 
-<sup>4</sup> Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines Quartiers einer Gemeinde, hat die zuständige kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde um eine generelle Bewilligung nachzusuchen. Diese entscheidet namens des Departementes.
+<sup>4</sup> Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines Quartiers einer Gemeinde oder liegen schulorganisatorische Gründe vor, kann die zuständige kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde um eine generelle Bewilligung nachsuchen.\*
 
-###### § 56<sup>bis</sup>\* Tragung des Schulgeldes
+<sup>5</sup> Die Verrechnung des Schulgelds richtet sich nach § 52 Absatz 2.\*
 
-<sup>1</sup> Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departementes auch darüber, wer für ein allfälliges Schulgeld aufzukommen hat.
+###### § 56<sup>bis</sup>\* …
 
-<sup>2</sup> Schulgelder für bewilligte inner- oder ausserkantonale Schulbesuche werden subventioniert.
+###### § 57\* …
 
-<sup>3</sup> Die Höhe des subventionsberechtigten Schulgeldes richtet sich:\*
-
-- a)\* für innerkantonale Schulbesuche: grundsätzlich nach § 53;
-- b)\* für den Besuch von innerkantonalen Talentförderklassen und für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007[^9].
-
-###### § 57 Unkostenbeitrag aus besonderen Gründen. 1. Voraussetzungen G §§ 46 ff.
-
-<sup>1</sup> Wird die Bewilligung zum auswärtigen Schulbesuch wegen eines wesentlich kürzeren, weniger beschwerlichen oder weniger gefährlichen Weges, wegen des Geschäftsdomizils der Eltern in einer andern Gemeinde oder aus andern Gründen erteilt, ist von der entlasteten Schulgemeinde des Schülers jährlich nur ein Unkostenbeitrag zu entrichten:\*
-
-- a) für das erste bis sechste Schuljahr
-- b) für das siebente bis neunte Schuljahr
-
-<sup>2</sup> Wird aus den gleichen Gründen eine Schule oder Schulart ausserhalb des Kantons besucht und übersteigt das zu entrichtende Schulgeld den unter Absatz 1 festgelegten, innerhalb des Kantons gültigen Unkostenbeitrag, leistet der Staat der Schulgemeinde an den Differenzbetrag gleich wie an Besoldungskostenanteile einen Beitrag nach Klassifikation zur Berechnung der Staatsanteile an den Lehrerbesoldungen.
-
-<sup>3</sup> Für die Berechnung der Materialkosten für den Arbeitsschul-Unterricht und den Hauswirtschaftsschul-Unterricht gilt § 52 Absatz 2.\*
-
-###### § 58 2. Sonderregelung
-
-<sup>1</sup> Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden wesentliche Mehrkosten, kann der Regierungsrat eine besondere Regelung treffen.
+###### § 58\* …
 
 ###### § 59\* Unverhältnismässig weiter oder beschwerlicher Weg
 
@@ -590,27 +555,13 @@ beschliesst:
 
 <sup>1</sup> In Gemeinden mit mehreren Schulleitern ist die Anstellung zu koordinieren.
 
-###### § 62\* Ausschreibung freier Lehrerstellen G § 55
+###### § 62\* …
 
-<sup>1</sup> Die Ausschreibung von freien Lehrerstellen sowie von Teilpensen erfolgt auf Antrag des Schulleiters durch die kantonale Aufsichtsbehörde im Schulblatt und in anderer geeigneter Weise.\*
-
-<sup>2</sup> Die Gemeinden können freie Lehrerstellen zusätzlich ausschreiben.
-
-###### § 63\* Prüfung des Schulbestandes vor Besetzung freier Lehrerstellen G §§ 12, 13 und 55
-
-<sup>1</sup> Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung prüft die kantonale Aufsichtsbehörde, ob
-
-- a) die frei gewordene Lehrerstelle weiterzuführen ist;
-- b) die frei gewordene Lehrerstelle zu befristen ist;
-- c) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten ist.
+###### § 63\* …
 
 ###### § 64\* …
 
-###### § 65\* Mitteilung der Anstellungen\*
-
-<sup>1</sup> Der Schulleiter hat der kantonalen Aufsichtsbehörde die erfolgten Anstellungen und Anstellungsveränderungen der Lehrpersonen mitzuteilen.\*
-
-<sup>2</sup> …\*
+###### § 65\* …\*
 
 ###### § 66 Administrative Pflichten der Lehrer\*
 
@@ -642,11 +593,11 @@ beschliesst:
 
 ###### § 73<sup>quater</sup>\* Weiterbildungskosten\*
 
-<sup>1</sup> Die Kosten der Weiterbildung der Lehrer und der Kindergärtnerinnen sind vom Kanton, von den Einwohnergemeinden als Arbeitgeberinnen und den Lehrern und Kindergärtnerinnen aufzubringen.
+<sup>1</sup> Die Kosten der Weiterbildung der Lehrer sind vom Kanton, von den Gemeinden als Arbeitgeberinnen und den Lehrern aufzubringen.\*
 
-<sup>2</sup> Die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richtet sich nach den Bestimmungen des GAV. Soweit der GAV die anteilsmässige Auferlegung der Kosten auf den Lehrer bzw. die Kindergärtnerin unter Berücksichtigung des Interessengrades vorsieht, legt die kantonale Aufsichtsbehörde den Kostenanteil des Lehrers bzw. der Kindergärtnerin fest.
+<sup>2</sup> Die Kostenbeteiligung der Lehrer richtet sich nach den Bestimmungen des GAV. Soweit der GAV die anteilsmässige Auferlegung der Kosten auf den Lehrer unter Berücksichtigung des Interessengrades vorsieht, legt die kantonale Aufsichtsbehörde den Kostenanteil des Lehrers fest.\*
 
-<sup>3</sup> Kanton und Schulgemeinden bzw. Schulträger leisten je einen hälftigen Beitrag der nach Abzug der Kostenbeteiligung der Lehrer und Kindergärtnerinnen verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4 und 5 werden vorbehalten.
+<sup>3</sup> Kanton bzw. Schulträger leisten je einen hälftigen Beitrag der nach Abzug der Kostenbeteiligung der Lehrer verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4 und 5 werden vorbehalten.\*
 
 <sup>4</sup> Die Kosten für Weiterbildungskurse und –veranstaltungen, deren Besuch die kantonale Aufsichtsbehörde als obligatorisch erklärt, werden vom Kanton getragen.
 
@@ -654,9 +605,7 @@ beschliesst:
 
 ###### § 73<sup>quinquies</sup>\* …
 
-###### § 73<sup>sexies</sup>\* Leistungsauftrag
-
-<sup>1</sup> Das kantonale Weiterbildungsangebot für die Lehrer und Kindergärtnerinnen wird durch den Leistungsauftrag an die Pädagogische Fachhochschule festgelegt.
+###### § 73<sup>sexies</sup>\* …
 
 ###### § 74\* …
 
@@ -720,15 +669,21 @@ beschliesst:
 
 ###### § 97<sup>bis</sup>\* …
 
-###### § 97<sup>ter</sup>\* Übergangsregelung der Revision vom 3. Mai 2011
+###### § 97<sup>ter</sup>\* …
 
-<sup>1</sup> Die Überführung der alten in die neue Struktur der Sekundarstufe I erfolgt für alle Anforderungsniveaus der Sekundarschule gestaffelt. Das neue Recht gilt
+## 7.2 Übergangsregelung der Gesetzesänderung vom 30. November 2014\*
 
-- a) für die erste Klasse der Sekundarschule
-- b) für die zweite Klasse der Sekundarschule
-- c) für die dritte Klasse der Sekundarschule
+###### § 97<sup>quater</sup>\* Altrechtlich rückwirkende Staatsbeitragsforderungen
 
-<sup>2</sup> Für die Klassen der alten Struktur gelten bis zum 31. Juli 2013 die bisherigen §§ 36-47 und 54 weiter.
+<sup>1</sup> Altrechliche und rückwirkende Staatsbeitragsforderungen für die Kalenderjahre 2011-2015 sind bis 30. Juni 2016 dem Volksschulamt als Antrag einzureichen.
+
+<sup>2</sup> Ab dem 1. Juli 2016 entfällt der Anspruch auf altrechliche Staatsbeiträge.
+
+###### § 97<sup>quinquies</sup>\* Auflösung und Überführung des Klassifikationsfonds
+
+<sup>1</sup> Die Abrechnung sämtlicher altrechtlichen Staatsbeiträge erfolgt bis spätestens 1. Dezember 2016.
+
+<sup>2</sup> Der für die Ausrichtung der altrechtlichen Staatsbeiträge benötigte Klassifikationsfonds wird per 31. Dezember 2016 in den Finanz- und Lastenausgleichsfonds gemäss § 21 des Gesetzes über den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und Lastenausgleichsgesetz, FILAG EG) vom 30. November 2014[^7] überführt.
 
 ###### § 98 Aufhebung bisheriger Vorschriften
 
@@ -1028,13 +983,76 @@ GS 85, 46
 | 14.05.2013 | 01.08.2013 | § 54<sup>bis</sup> | eingefügt | GS 2013, 14 |
 | 14.05.2013 | 01.08.2013 | § 56<sup>bis</sup> Abs. 3, a) | geändert | GS 2013, 14 |
 | 14.05.2013 | 01.08.2013 | § 56<sup>bis</sup> Abs. 3, b) | geändert | GS 2013, 14 |
+| 16.12.2014 | 01.01.2016 | § 1 | Sachüberschrift geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 1 Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 1 Abs. 1, a) | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 1 Abs. 1, b) | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 1 Abs. 1, c) | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 6 Abs. 4 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>bis</sup> | Sachüberschrift geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>bis</sup> Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>bis</sup> Abs. 4 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>bis</sup> Abs. 4, h) | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>ter</sup> Abs. 1 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>ter</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>ter</sup> Abs. 1<sup>ter</sup> | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>ter</sup> Abs. 2 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 13<sup>octies</sup> | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 14<sup>decies</sup> Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 14<sup>decies</sup> Abs. 4 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 14<sup>undecies</sup> | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 15 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 16 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 17 | Sachüberschrift geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 17 Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 17 Abs. 1, b) | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 17 Abs. 1, c) | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 17 Abs. 1, d) | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 18 | Sachüberschrift geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 18 Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 18 Abs. 1, a) | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 18 Abs. 1, b) | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 18 Abs. 2 | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 29 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 48 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 51 Abs. 2 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 52 Abs. 2 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 52 Abs. 2<sup>bis</sup> | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 52 Abs. 4 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 53 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 53<sup>bis</sup> | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 54 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 54<sup>bis</sup> | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 55 Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 56 Abs. 3 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 56 Abs. 4 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 56 Abs. 5 | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 56<sup>bis</sup> | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 57 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 58 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 62 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 63 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 65 | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 73<sup>quater</sup> Abs. 1 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 73<sup>quater</sup> Abs. 2 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 73<sup>quater</sup> Abs. 3 | geändert | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 73<sup>sexies</sup> | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 97<sup>ter</sup> | aufgehoben | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | Titel 7.2 | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 97<sup>quater</sup> | eingefügt | GS 2014, 70 |
+| 16.12.2014 | 01.01.2016 | § 97<sup>quinquies</sup> | eingefügt | GS 2014, 70 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.1970 | 15.04.1970 | Erstfassung | GS 85, 46 |
+| § 1 | 16.12.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 70 |
+| § 1 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 1 Abs. 1, a) | 04.04.2006 | 01.08.2006 | geändert | - |
+| § 1 Abs. 1, a) | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 1 Abs. 1, b) | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 1 Abs. 1, c) | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 2 | 27.10.1987 | 12.11.1987 | aufgehoben | - |
 | § 3 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 3 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
@@ -1048,6 +1066,7 @@ GS 85, 46
 | § 6 | 07.09.2010 | 01.01.2011 | totalrevidiert | - |
 | § 6 Abs. 3 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 6 Abs. 4 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
+| § 6 Abs. 4 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 7 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 7 | 29.11.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 62 |
 | § 7 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
@@ -1063,11 +1082,14 @@ GS 85, 46
 | § 12 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 13 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 13<sup>bis</sup> | 04.04.2006 | 01.08.2006 | eingefügt | - |
+| § 13<sup>bis</sup> | 16.12.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 70 |
 | § 13<sup>bis</sup> Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 13<sup>bis</sup> Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 13<sup>bis</sup> Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13<sup>bis</sup> Abs. 3, a<sup>bis</sup>) | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 3, b) | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 13<sup>bis</sup> Abs. 4 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 13<sup>bis</sup> Abs. 4, a) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4, b) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4, c) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
@@ -1075,14 +1097,20 @@ GS 85, 46
 | § 13<sup>bis</sup> Abs. 4, e) | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4, g) | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 13<sup>bis</sup> Abs. 4, h) | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
+| § 13<sup>bis</sup> Abs. 4, h) | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 13<sup>ter</sup> | 04.04.2006 | 01.08.2006 | eingefügt | - |
 | § 13<sup>ter</sup> Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 13<sup>ter</sup> Abs. 1 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
+| § 13<sup>ter</sup> Abs. 1<sup>bis</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 13<sup>ter</sup> Abs. 1<sup>ter</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 13<sup>ter</sup> Abs. 2 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 13<sup>quater</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
 | § 13<sup>quater</sup> Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13<sup>quater</sup> Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13<sup>quinquies</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
 | § 13<sup>sexies</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
 | § 13<sup>septies</sup> | 20.04.2010 | 01.08.2010 | eingefügt | - |
+| § 13<sup>octies</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 14 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 14<sup>bis</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 14<sup>ter</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
@@ -1095,18 +1123,33 @@ GS 85, 46
 | § 14<sup>decies</sup> | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 14<sup>decies</sup> | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 14<sup>decies</sup> Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 14<sup>decies</sup> Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 14<sup>decies</sup> Abs. 2 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 14<sup>decies</sup> Abs. 3 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 14<sup>decies</sup> Abs. 4 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
+| § 14<sup>decies</sup> Abs. 4 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 14<sup>undecies</sup> | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 14<sup>undecies</sup> | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 15 | 07.09.2010 | 01.01.2011 | totalrevidiert | - |
+| § 15 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 15 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 16 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 16 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 16<sup>bis</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 16<sup>ter</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 16<sup>quater</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 16<sup>quinquies</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
 | § 16<sup>sexies</sup> | 29.11.2011 | 01.08.2012 | eingefügt | GS 2011, 62 |
+| § 17 | 16.12.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 70 |
+| § 17 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 17 Abs. 1, b) | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 17 Abs. 1, c) | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 17 Abs. 1, d) | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 18 | 16.12.2014 | 01.01.2016 | Sachüberschrift geändert | GS 2014, 70 |
+| § 18 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 18 Abs. 1, a) | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 18 Abs. 1, b) | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 18 Abs. 2 | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 18<sup>bis</sup> | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 19 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 19<sup>bis</sup> | 04.07.2000 | 01.08.2000 | aufgehoben | - |
@@ -1163,6 +1206,7 @@ GS 85, 46
 | § 28<sup>bis</sup> | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 28<sup>bis</sup> | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 28<sup>bis</sup> Abs. 1, b) | 31.03.2009 | 01.06.2009 | geändert | - |
+| § 29 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 29 Abs. 1 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 29 Abs. 2 | 04.04.2006 | 01.08.2006 | geändert | - |
 | § 30 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
@@ -1196,6 +1240,7 @@ GS 85, 46
 | § 46 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 47 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 48 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 48 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 49 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 49<sup>bis</sup> | 14.05.2013 | 01.08.2013 | eingefügt | GS 2013, 14 |
 | § 50 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
@@ -1203,15 +1248,20 @@ GS 85, 46
 | § 51 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 51 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 51 Abs. 2 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
+| § 51 Abs. 2 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 52 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 52 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 52 Abs. 2 | 04.04.2006 | 01.08.2006 | geändert | - |
 | § 52 Abs. 2 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 52 Abs. 2 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 52 Abs. 2<sup>bis</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 52 Abs. 3 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 52 Abs. 4 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 52 Abs. 4 | 14.05.2013 | 01.08.2013 | geändert | GS 2013, 14 |
+| § 52 Abs. 4 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 53 | 18.10.1983 | 16.04.1985 | totalrevidiert | - |
 | § 53 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
+| § 53 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 53 Abs. 1 | 04.04.2006 | 01.08.2006 | geändert | - |
 | § 53 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 53 Abs. 1, a) | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
@@ -1228,32 +1278,45 @@ GS 85, 46
 | § 53 Abs. 4 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 53<sup>bis</sup> | 04.04.2006 | 01.08.2006 | Sachüberschrift geändert | - |
 | § 53<sup>bis</sup> | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
+| § 53<sup>bis</sup> | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 53<sup>bis</sup> Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 54 | 06.06.2006 | 01.01.2007 | totalrevidiert | - |
 | § 54 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
+| § 54 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 54 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 54 Abs. 2 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 54 Abs. 3 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 54<sup>bis</sup> | 14.05.2013 | 01.08.2013 | eingefügt | GS 2013, 14 |
+| § 54<sup>bis</sup> | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
+| § 55 Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 56 | 18.12.2007 | 01.01.2008 | totalrevidiert | - |
+| § 56 Abs. 3 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
+| § 56 Abs. 4 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 56 Abs. 5 | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 56<sup>bis</sup> | 18.12.2007 | 01.01.2009 | totalrevidiert | - |
+| § 56<sup>bis</sup> | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 56<sup>bis</sup> Abs. 3 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 56<sup>bis</sup> Abs. 3, a) | 14.05.2013 | 01.08.2013 | geändert | GS 2013, 14 |
 | § 56<sup>bis</sup> Abs. 3, b) | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 56<sup>bis</sup> Abs. 3, b) | 14.05.2013 | 01.08.2013 | geändert | GS 2013, 14 |
+| § 57 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 57 Abs. 1 | 18.10.1983 | 16.04.1985 | geändert | - |
 | § 57 Abs. 3 | 30.10.1973 | 02.11.1973 | geändert | - |
+| § 58 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 59 | 18.12.2007 | 01.01.2009 | totalrevidiert | - |
 | § 59<sup>bis</sup> | 18.12.2007 | 01.01.2009 | eingefügt | - |
 | § 59<sup>ter</sup> | 18.12.2007 | 01.01.2009 | eingefügt | - |
 | § 60 | 18.12.2007 | 01.01.2009 | aufgehoben | - |
 | § 61 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 62 | 27.03.2001 | 01.08.2001 | totalrevidiert | - |
+| § 62 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 62 Abs. 1 | 04.04.2006 | 01.08.2006 | geändert | - |
 | § 63 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
+| § 63 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 64 | 27.03.2001 | 01.08.2001 | aufgehoben | - |
 | § 65 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 65 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
+| § 65 | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 65 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 65 Abs. 2 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 66 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
@@ -1272,9 +1335,13 @@ GS 85, 46
 | § 73<sup>ter</sup> | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 73<sup>quater</sup> | 12.12.2005 | 01.01.2007 | eingefügt | - |
 | § 73<sup>quater</sup> | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
+| § 73<sup>quater</sup> Abs. 1 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 73<sup>quater</sup> Abs. 2 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
+| § 73<sup>quater</sup> Abs. 3 | 16.12.2014 | 01.01.2016 | geändert | GS 2014, 70 |
 | § 73<sup>quinquies</sup> | 12.12.2005 | 01.01.2007 | eingefügt | - |
 | § 73<sup>quinquies</sup> | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 73<sup>sexies</sup> | 12.12.2005 | 01.01.2007 | eingefügt | - |
+| § 73<sup>sexies</sup> | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
 | § 74 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 75 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 76 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
@@ -1304,14 +1371,16 @@ GS 85, 46
 | § 97 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 97<sup>bis</sup> | 22.12.1998 | 01.01.1999 | aufgehoben | - |
 | § 97<sup>ter</sup> | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
+| § 97<sup>ter</sup> | 16.12.2014 | 01.01.2016 | aufgehoben | GS 2014, 70 |
+| Titel 7.2 | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 97<sup>quater</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
+| § 97<sup>quinquies</sup> | 16.12.2014 | 01.01.2016 | eingefügt | GS 2014, 70 |
 | § 99 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 
 [^1]: BGS 413.111.
 [^2]: BGS 413.111.
-[^3]: BGS 413.111.
-[^4]: BGS 126.3.
-[^5]: Fassung gemäss RRB Nr. 2012/505 vom 6. März 2012.
-[^6]: BGS 411.241.
-[^7]: BGS 413.614.
-[^8]: BGS 411.241.
-[^9]: BGS 411.241.
+[^3]: BGS 126.3.
+[^4]: Fassung gemäss RRB Nr. 2012/505 vom 6. März 2012.
+[^5]: BGS 111.1.
+[^6]: BGS 413.111.
+[^7]: BGS 131.73.
