@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "214.1"
 title: "Gesetz über das Grundbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/67259/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/67260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13105"
 format: "pdf"
 ---
@@ -122,8 +122,8 @@ Art. 11
 Kantonales Grundbuch
 
 1 Bis zur Einführung des eidgenössischen Grundbuches kommt die Grundbuchwirkung im Sinne von Art. 48 des
-Schlusstitels zum ZGB 4 in bezug auf Begründung, Abänderung oder Löschung der dinglichen Rechte an Grundstücken
-der Eintragung in das altrechtliche Grundbuch zu.
+Schlusstitels zum ZGB 4 in Bezug auf Begründung, Abänderung oder Löschung der dinglichen Rechte an
+Grundstücken der Eintragung in das altrechtliche Grundbuch zu.
 2 Die Bestimmungen der eidgenössischen Grundbuchverordnung 5 , insbesondere die Vorschriften über das
 
 Tagebuch, sind sinngemäss anwendbar.
@@ -154,7 +154,7 @@ Art. 14
 
 1 Der Bereinigungsbeamte hat das Bereinigungsverfahren gemäss den einschlägigen Gesetzen und Verordnungen
 sowie den Weisungen und Instruktionen der Aufsichtsorgane durchzuführen.
-2 Er kann hiezu die Mithilfe des Grundbuchgeometers sowie des Grundbuchverwalters beanspruchen.
+2 Er kann hierzu die Mithilfe des Grundbuchgeometers sowie des Grundbuchverwalters beanspruchen.
 3 Gegen die Verfügung des Bereinigungsbeamten kann binnen zehn Tagen Beschwerde geführt werden.
 
 Art. 15
@@ -174,12 +174,19 @@ b) Entscheidung
 1 Im Verfahren nach Art. 15 Abs. 2 hat die Bereinigungskommission vorerst eine gütliche Einigung unter den Parteien
 anzustreben.
 2 Ist dies nicht möglich, hat sie über den Streitgegenstand einen Entscheid zu fällen und den Parteien hierüber
-schriftliche Mitteilung zu machen mit der Anzeige, dass der Entscheid endgültig sei, wenn er nicht binnen 30 Tagen
+schriftliche Mitteilung zu machen mit der Anzeige, dass der Entscheid endgültig sei, wenn nicht binnen 30 Tagen Klage
 
-durch Klage vor dem ordentlichen Richter angefochten werde; eine Verhandlung vor dem Friedensrichter ist nicht
-erforderlich.
-3 Das Verfahren vor der Bereinigungskommission ist formlos und wird durch ein Reglement des Regierungsrates
-angeordnet; die Bereinigungskommission erhebt für ihre Entscheidungen keine Gebühren.
+beim Zivilgericht erhoben werde; eine Verhandlung vor der Schlichtungsbehörde ist nicht erforderlich. 15
+3 Das Verfahren vor der Bereinigungskommission ist formlos; die Bereinigungskommission erhebt für ihre
+Entscheidungen keine Gebühren. 15
+
+Art. 16a
+
+3. Verwaltungsgericht 15
+
+1 Gegen Beschwerdeentscheide der Bereinigungskommission gemäss Art. 15 Abs. 1 kann Beschwerde beim
+Verwaltungsgericht erhoben werden.
+2 Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz 16 .
 
 Art. 17
 
@@ -220,7 +227,6 @@ Art. 21
 Anpassung alter Rechte an das Grundbuchrecht
 
 1 Unter der Herrschaft des kantonalen Rechtes entstandene dingliche Rechte, die nach ZGB 4 nicht mehr begründet
-
 werden können, sind in eine eintragungsfähige Form überzuführen.
 2 Ist dies nicht möglich, sind sie im Grundbuch anzumerken oder abzulösen.
 3 Die alten Reallasten, wie Zehnten und Bodenzinse, sind im Bereinigungsverfahren abzulösen, sofern sie nicht in
@@ -252,7 +258,6 @@ Art. 24
 Inkraftsetzung des Grundbuches
 
 1 Der Regierungsrat setzt nach Abschluss des Bereinigungsverfahrens und der Anlegung des Grundbuches den
-
 Zeitpunkt der Inkraftsetzung für die betreffende Gemeinde fest; er hat diesen Beschluss öffentlich bekannt zu machen 8 .
 2 Sofern die Verhältnisse dies rechtfertigen, kann das Grundbuch auch für einzelne Gemeindeteile in Kraft erklärt
 werden.
@@ -314,8 +319,8 @@ betreffend die Anlage eines Grundbuches und die Gültenbereinigung vom 22. Novem
 Regierungsrates betreffend Gülten- und Versicherungsformular vom 11. Februar 1891 und die Bestimmungen von § 158
 bis § 166, § 171 bis § 173 des Einführungsgesetzes zum Zivilgesetzbuch 6 vom 30. April 1911.
 2 Nach Einführung des eidgenössischen Grundbuches im ganzen Kanton treten das Hypothekargesetz vom 29. April
-
 1900 7 und § 150 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch 6 vom 30. April 1911 ausser Kraft.
+
 Art. 29
 
 Inkraftsetzung
@@ -380,3 +385,12 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
 vom Bund genehmigt am 25. Mai 2012
+
+15
+
+Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit 1. Januar 2016, vom Bund
+genehmigt am 9. Dezember 2015
+
+16
+
+NG 265.1
