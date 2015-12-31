@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.4"
 title: "Loi sur l'Etablissement hospitalier multisite cantonal"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/56196/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/56197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10580"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'Etablissement hospitalier multisite cantonal (LEHM)
 
 Etat au
-1er juin 2013
+er
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
@@ -50,9 +51,9 @@ Sous réserve des dispositions de l’article 53, il déploie ses activités sur
 sites suivants:
 1. l’Hôpital de La Chaux-de-Fonds, à La Chaux-de-Fonds, site principal;
 2. l’Hôpital Pourtalès, à Neuchâtel, site principal;
-3. l’Hôpital du Val-de-Travers, à Couvet;
-4. l’Hôpital du Val-de-Ruz, à Landeyeux;
-5. l’Hôpital du Locle, au Locle;
+3. abrogé;
+4. abrogé;
+5. abrogé;
 6. l’Hôpital de la Béroche, à Saint-Aubin-Sauges;
 7. l’Hôpital La Chrysalide, à La Chaux-de-Fonds.
 3
@@ -71,7 +72,6 @@ Buts
 Art. 3 L'EHM a pour buts de:
 a) diriger et gérer les hôpitaux publics de soins physiques sur leur site
 d'implantation;
-
 o
 
 FO 2004 N 96
@@ -81,7 +81,9 @@ RSN 101
 RSN 800.1
 3)
 er
-Teneur selon L du 26 mars 2013 (FO 2013 N° 15) avec effet au 1 juin 2013
+Teneur selon L du 26 mars 2013 (FO 2013 N° 15) avec effet au 1 juin 2013 et L du 3
+er
+novembre 2015 (FO 2015 N° 46) avec effet au 1 janvier 2016
 4)
 er
 Introduit par L du 26 mars 2013 (FO 2013 N° 15) avec effet au 1 juin 2013
@@ -461,79 +463,37 @@ CHAPITRE 5
 Conseil des hôpitaux
 Statuts
 
-Art. 36 Le Conseil des hôpitaux est une commission consultative permanente
-du Conseil d'Etat.
+Art. 3610)
 
 Nomination
 
-Art. 37 Le Conseil des hôpitaux est nommé par le Conseil d'Etat au début de
-chaque période de législature.
+Art. 3711)
 
 Composition
 
-Art. 38 1Le Conseil des hôpitaux se compose de quinze membres
-représentant les diverses régions, les propriétaires des hôpitaux qui ont adhéré
-à l'EHM, les professions hospitalières, les assureurs-maladie, les forces
-politiques du canton et les cliniques au sens de l'article 97, alinéa 2, de la loi
-de santé.
-2
-
-Il se constitue lui-même.
+Art. 3812)
 
 Participant-e-s
 avec voix
 consultative
-
-Art. 39 1La conseillère ou le conseiller d'Etat en charge de la santé publique,
-le président ou la présidente du Conseil d'administration, le directeur ou la
-directrice générale et le chef ou la cheffe du service de la santé publique
-assistent de droit aux séances du Conseil des hôpitaux, avec voix consultative.
-2
-
-Le Conseil des hôpitaux peut faire appel à des experts externes.
-
 Organisation
 
-Art. 40 1Le Conseil des hôpitaux détermine son organisation par un
-règlement.
-2
+Art. 3913)
 
-Il se réunit aussi souvent que nécessaire.
-
-3
-
-Il rend ses préavis à la majorité simple des membres présents.
-
-4
-
-Il peut déléguer ses compétences à des commissions pour étudier des
-questions particulières, notamment techniques.
 Missions
 
-Art. 41 1Le Conseil des hôpitaux est consulté sur les choix stratégiques
-élaborés par le Conseil d'Etat en matière:
-a) de politique hospitalière;
-b) de suppression ou de création de sites hospitaliers;
-c) d'attribution ou de suppression de missions sur un site.
-2
+Art. 4115)
 
-Il propose au Conseil d'Etat les mesures qui lui paraissent nécessaires pour le
-bon fonctionnement de l'EHM.
 Préavis
 
-Art. 42 1Les préavis du Conseil des hôpitaux sont mentionnés dans les
-décisions du Conseil d'Etat.
-2
-
-Si le Conseil d'Etat s'en écarte, il doit s'en expliquer.
+Art. 4216)
 
 Indemnités
 
-Art. 43 Le Conseil d'Etat fixe les indemnités de présence, de déplacement et
-de subsistance des membres du Conseil des hôpitaux.
-7
+Art. 4317)
 
-802.4
+Art. 4014)
+
 CHAPITRE 6
 Dispositions financières
 Principe
@@ -550,7 +510,50 @@ prestations hospitalières sont versées à l'EHM.
 Etendue des
 subventions
 
-Art. 4610) Le subventionnement global annuel de l'EHM comprend:
+Art. 4618) Le subventionnement global annuel de l'EHM comprend:
+
+10)
+
+er
+
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+11)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+12)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+13)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+14)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+15)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+16)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+17)
+er
+Abrogé par L du 29 septembre 2015 (RSN 800.1; FO 2015 N° 42) avec effet au 1
+décembre 2015
+18)
+er
+Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
+2012
+
+7
+
+802.4
 a) le coût de la part cantonale au financement des prestations hospitalières
 réalisées par l'EHM, conformément à son mandat;
 b) le coût de la part cantonale au financement des prestations hospitalières
@@ -560,8 +563,7 @@ dans un hôpital non répertorié au sens de l'article 41, alinéa 3 LAMal, pour
 raisons médicales;
 c) le coût des prestations d'intérêt général au sens de l'article 49, alinéa 3
 LAMal, fournies par l'EHM, conformément à son mandat.
-Art. 4711)
-
+Art. 4719)
 Paiement des
 indemnités
 
@@ -582,7 +584,7 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 5012) Les principes généraux suivants doivent prévaloir dans le cadre des
+Art. 5020) Les principes généraux suivants doivent prévaloir dans le cadre des
 négociations, à savoir:
 a) le personnel des institutions est repris par l'EHM sur la base de la
 convention collective de travail CCT Santé 21 de droit public;
@@ -590,26 +592,11 @@ b) le personnel des institutions repris doit être affilié à une caisse de pen
 le transfert est défini et géré par l'Etat;
 c) les biens mobiliers et immobiliers afférents au secteur hospitalier des
 institutions sont seuls loués ou vendus à l'EHM;
-10)
-
-er
-
-Teneur selon L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
-2012
-11)
-er
-Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
-2012
-12)
-Teneur selon L du 21 février 2006 (FO 2006 N° 18)
-
-8
-
-802.4
 d) les valeurs des biens vendus à l'EHM ne doivent pas excéder leur valeur au
 bilan;
 e) les institutions gardent la propriété de l'ensemble de leur patrimoine
 extrahospitalier.
+
 Durée des
 négociations et
 conciliation
@@ -630,6 +617,18 @@ conciliation ou pour procéder à un arbitrage.
 
 Le Conseil d'Etat détermine de cas en cas les modalités de son intervention.
 
+19)
+
+er
+
+Abrogé par L du 27 septembre 2011 (RSN 800.1; FO 2011 N° 41) avec effet au 1 janvier
+2012
+20)
+Teneur selon L du 21 février 2006 (FO 2006 N° 18)
+
+8
+
+802.4
 Exonération fiscale Art. 52
 
 Les transferts immobiliers résultant de l'intégration des hôpitaux de
@@ -678,26 +677,34 @@ Les dispositions de l'article 53, alinéas 2 et 3, sont au surplus applicables.
 Section 4: Modification du droit antérieur
 Loi de santé
 
-Art. 57 La loi de santé (LS), du 6 février 199513), est modifiée comme suit:
-Art. 9, al. 2, let. g (nouvelle)14)
-13)
-14)
+Art. 57 La loi de santé (LS), du 6 février 199521), est modifiée comme suit:
+Art. 9, al. 2, let. g (nouvelle)22)
+Art. 16, al. 3, let. c - Abrogée
+Art. 17a (nouveau)23)
+Titre précédant l'article 97
+Section 4: Hôpitaux et cliniques24)
+Art. 9825)
+Art. 9926)
+Art. 101 - Abrogé
+Art. 101a - Abrogé
+
+21)
 
 RSN 800.1
 Texte inséré dans ladite L
+23)
+Texte inséré dans ladite L
+24)
+Texte inséré dans ladite L
+25)
+Texte inséré dans ladite L
+26)
+Texte inséré dans ladite L
+22)
 
 9
 
 802.4
-Art. 16, al. 3, let. c - Abrogée
-Art. 17a (nouveau)15)
-Titre précédant l'article 97
-Section 4: Hôpitaux et cliniques16)
-Art. 9817)
-Art. 9918)
-Art. 101 - Abrogé
-Art. 101a - Abrogé
-
 Section 5: Référendum facultatif, promulgation et entrée en vigueur
 Référendum
 facultatif
@@ -722,16 +729,6 @@ non.
 Loi promulguée par arrêté du Conseil d'Etat du 24 août 2005. L'entrée en
 vigueur est immédiate.
 
-15)
-
-Texte inséré dans ladite L
-Texte inséré dans ladite L
-17)
-Texte inséré dans ladite L
-18)
-Texte inséré dans ladite L
-16)
-
 10
 
 802.4
@@ -746,7 +743,7 @@ Raison sociale et statut .......................................................
 1
 Siège et sites ...................................................................................
 2
-Implantation du site femme-mère-enfant ..........................................
+Implantation du site femme-mère-enfant...........................................
 2a
 Buts .................................................................................................
 3
@@ -770,7 +767,7 @@ CHAPITRE 2
 Autorités supérieures
 Autorités supérieures .......................................................................
 11
-Grand Conseil .................................................................................
+Grand Conseil ..................................................................................
 12
 Conseil d'Etat ..................................................................................
 13
@@ -833,30 +830,30 @@ Qualité de l'organe de révision ..............................................
 33
 Missions ..........................................................................................
 34
-Missions complémentaires ..............................................................
+Missions complémentaires ...............................................................
 35
 
 CHAPITRE 5
 
 Conseil des hôpitaux
-Statuts .............................................................................................
+Abrogé ..............................................................................................
 36
 11
 
 802.4
-Nomination ......................................................................................
+Abrogé ..............................................................................................
 37
-Composition ....................................................................................
+Abrogé ..............................................................................................
 38
-Participant-e-s avec voix consultative ..............................................
+Abrogé ..............................................................................................
 39
-Organisation ....................................................................................
+Abrogé ..............................................................................................
 40
-Missions ..........................................................................................
+Abrogé .............................................................................................
 41
-Préavis ............................................................................................
+Abrogé ..............................................................................................
 42
-Indemnités .......................................................................................
+Abrogé ..............................................................................................
 43
 
 12
