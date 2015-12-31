@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "843"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/58653/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/58655/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11086"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Bundesgesetz über Lebensmittel und
 Gebrauchsgegenstände
 (kantonale Lebensmittelverordnung)
-vom 5. Dezember 1995 (Stand 1. Januar 2014)
+vom 5. Dezember 1995 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992 1, Artikel 21 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 19972, Artikel 34 Absatz 1 der Bio-Verordnung vom 22. September 19973, Artikel 13 der Berg- und Alp-Verordnung vom
@@ -89,7 +89,7 @@ Für besondere Kontrollen kann der Kantonschemiker oder die Kantonschemikerin we
 
 3
 
-Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über den Vollzug der Lebensmittelgesetzgebung vom 23. November 20058 erfüllen. *
+Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über die Vollzugspersonen im Lebensmittelbereich vom 9. November 20118 erfüllen. *
 
 § 5
 
@@ -108,7 +108,7 @@ auch andere Laboratorien beauftragen.
 9
 
 SRL Nr. 844
-SR 817.025.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+SR 817.042
 Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
 den §§ 5, 8, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen»
 durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
@@ -135,62 +135,44 @@ sorgt für deren Aus- und Weiterbildung. *
 
 2
 
-Er oder sie leitet die Prüfungskommission für Lebensmittelkontrolleure und -kontrolleurinnen gemäss Artikel 50 der Verordnung über den Vollzug der Lebensmittelgesetzgebung und bestimmt deren Mitglieder. *
+…*
 
 § 7
+
+Lebensmittelinspektoren und -inspektorinnen sowie Lebensmittelkontrolleure und -kontrolleurinnen *
 1
-
-Lebensmittelinspektoren und -inspektorinnen
-Die Lebensmittelinspektoren und -inspektorinnen werden vom Regierungsrat gewählt.
-
+Die Lebensmittelinspektoren und -inspektorinnen sowie die Lebensmittelkontrolleure
+und -kontrolleurinnen kontrollieren die Betriebe in ihrem Zuständigkeitsbereich regelmässig und risikobasiert gemäss den eidgenössischen Vorschriften und den Weisungen
+der Dienststelle Lebensmittelkontrolle und Verbraucherschutz. *
 2
 
-Neben den vom Gesetz übertragenen Aufgaben überwachen und unterstützen sie die
-Tätigkeit der Lebensmittelkontrolleure und -kontrolleurinnen.
-
-§ 8
-
-Lebensmittelkontrolleure und -kontrolleurinnen
-Die Lebensmittelkontrolleure und -kontrolleurinnen kontrollieren in der Regel einmal
-pro Jahr alle gewerblichen Betriebe in ihrem Zuständigkeitsbereich gemäss den eidgenössischen Vorschriften und den Weisungen der Dienststelle Lebensmittelkontrolle und
-Verbraucherschutz.
-1
-
-2
-
-... *
-
-3
-
 …*
 
-4
+§ 8*
 
-…*
-
-5
-
-…*
+…
 
 § 9
-1
-2
 
 Gemeinden
 
+1
+
 …*
 
+2
+
 Für die Kontrolle von Pilzen zum Eigengebrauch können die Gemeinden Pilzkontrolleure und -kontrolleurinnen einsetzen.
-
-4
-
-Nr. 843
 
 § 10
 
 Untersuchungshandlungen
 Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei.
 1
+
+4
+
+Nr. 843
 
 3 Entschädigungen
 § 11
@@ -225,8 +207,7 @@ wie beispielsweise Fotografien und erweiterte Abklärungen, beträgt der Stunden
 4
 
 Die Gebührenhöhe für Laboruntersuchungen bemisst sich nach dem vom Verband der
-Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Danach hat ein Aufwandpunkt einen Wert von Fr. 2.10 (Stand: 1. Januar 2006). Der Wert der Aufwandpunkte
-wird jährlich dem Landesindex der Konsumentenpreise angepasst.
+Kantonschemiker der Schweiz erarbeiteten Gebührentarif. Der Wert eines Aufwandpunktes beträgt Fr. 2.20. *
 5
 
 Daneben können folgende Gebühren anfallen:
@@ -315,15 +296,22 @@ Erlass
 Ingress
 § 1 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3
 § 5 Abs. 4
 § 6 Abs. 1
 § 6 Abs. 2
+§ 6 Abs. 2
+§7
+§ 7 Abs. 1
+§ 7 Abs. 2
+§8
 § 8 Abs. 2
 § 8 Abs. 3
 § 8 Abs. 4
 § 8 Abs. 5
 § 9 Abs. 1
 § 12
+§ 12 Abs. 4
 § 13
 
 Beschlussdatum
@@ -331,15 +319,22 @@ Beschlussdatum
 24.04.2007
 24.04.2007
 24.04.2007
+10.11.2015
 21.03.2000
 18.01.2011
 24.04.2007
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 24.04.2007
 24.04.2007
 24.04.2007
 24.04.2007
 24.04.2007
 24.04.2007
+10.11.2015
 24.04.2007
 
 Inkrafttreten
@@ -347,15 +342,22 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
 01.04.2000
 01.02.2011
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2016
 01.01.2008
 
 Änderung
@@ -363,14 +365,21 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 aufgehoben
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 
@@ -379,15 +388,22 @@ G 1995 477
 G 2007 48
 G 2007 48
 G 2007 48
+G 2015 317
 G 2000 166
 G 2011 34
 G 2007 48
+G 2015 317
+G 2015 317
+G 2015 317
+G 2015 317
+G 2015 317
 G 2007 48
 G 2007 48
 G 2007 48
 G 2007 48
 G 2007 48
 G 2007 48
+G 2015 317
 G 2007 48
 
 Nr. 843
@@ -410,6 +426,13 @@ Beschlussdatum
 24.04.2007
 24.04.2007
 18.01.2011
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
 Inkrafttreten
 01.01.1996
@@ -426,6 +449,13 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.02.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -442,6 +472,13 @@ Ingress
 § 12
 § 13
 § 6 Abs. 1
+§ 4 Abs. 3
+§ 6 Abs. 2
+§7
+§ 7 Abs. 1
+§ 7 Abs. 2
+§8
+§ 12 Abs. 4
 
 Änderung
 Erstfassung
@@ -457,6 +494,13 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 
 Fundstelle G
@@ -474,3 +518,10 @@ G 2007 48
 G 2007 48
 G 2007 48
 G 2011 34
+G 2015 317
+G 2015 317
+G 2015 317
+G 2015 317
+G 2015 317
+G 2015 317
+G 2015 317
