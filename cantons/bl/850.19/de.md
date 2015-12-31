@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14231/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/14232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 850.19
 
 Kantonale Asylverordnung (kAV)
-Vom 16. Oktober 2007 (Stand 1. Januar 2014)
+Vom 16. Oktober 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft sowie auf die §§ 6 Absatz 3 und 32 Absatz 3 des Gesetzes vom
@@ -245,7 +245,7 @@ Gesuch weiter. *
 § 16
 Herabsetzung
 1
-Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 1/5 der Unterstützungen gemäss den §§ 8 - 10 herabgesetzt werden.
+Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens um 30% der Unterstützungen gemäss den §§ 8 und 9 herabgesetzt werden. Im Übrigen gelten die Bestimmungen der §§ 17a und 18 der Sozialhilfeverordnung1) sinngemäss. *
 § 17
 Überprüfung von Arztzeugnissen durch den Vertrauensarzt
 1
@@ -260,9 +260,8 @@ Krankenversicherung der unterstützten oder gesuchstellenden Person übernommen 
 Art und Höhe
 1
 Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung *
-a.
-der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal
-mit CHF 36.50 pro Person und Tag,
+a. * der bedürftigen Personen gemäss § 1 Buchstaben a, b und c pauschal
+mit CHF 37.50 pro Person und Tag,
 b.
 der bedürftigen Personen gemäss § 1 Buchstaben d und e pauschal mit
 CHF 30 pro Person und Tag.
@@ -272,15 +271,13 @@ a.
 für die Prämien pauschal in der Höhe der regionalen Durchschnittsprämie
 für Erwachsene, junge Erwachsene und Kinder pro Person und Tag;
 b.
-für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995 1) über die
+für die Franchisen und Selbstbehalte pauschal nach Massgabe von Artikel 103 Absätze 1 bzw. 2 der Verordnung vom 27. Juni 1995 2) über die
 Krankenversicherung (KVV) für die Altersguppe pro Person und Tag.
 2
 Von den Beträgen gemäss Absatz 1 werden die an die Unterstützung angerechneten Einkünfte abgezogen.
-3
-Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind
-a. * durch die Förderungsprogramme und Beschäftigungen, in der doppelten
-Höhe gemäss § 25b Absatz 2 Buchstaben a bzw. b der Sozialhilfeverordnung;
-1) SR 832.102
+
+1) SGS 850.11, GS 34.0262
+2) SR 832.102
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -290,7 +287,13 @@ GS 36.0303
 
 850.19
 
-abis. * durch die Anreizbeiträge;
+3
+
+Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind
+a. * durch die Förderungsprogramme und Beschäftigungen, in der doppelten
+Höhe gemäss § 25b Absatz 2 Buchstaben a bzw. b der Sozialhilfeverordnung;
+bis *
+a . durch die Anreizbeiträge;
 b.
 durch die Unterstützungen an die Aufwendungen für Zahnbehandlungen
 gemäss § 14 Absätze 1 und 2;
@@ -304,9 +307,7 @@ Dauer
 Der Kanton richtet die Entschädigungen wie folgt aus:
 a.
 für Personen gemäss § 1 Buchstabe a längstens bis zum Tag der Wegweisung,
-*
-b.
-für Personen gemäss § 1 Buchstabe b diejenigen gemäss § 18 Absatz 1 Buchstabe a, Absatz 1bis sowie Absatz 3 Buchstaben b und c
+b. * für Personen gemäss § 1 Buchstabe b diejenigen gemäss § 18 Absatz 1 Buchstabe a, Absatz 1bis sowie Absatz 3 Buchstaben b und c
 längstens während 7 Jahren seit Einreise in die Schweiz,
 c.
 für Personen gemäss § 1 Buchstabe b diejenige gemäss § 4 Absatz 2
@@ -329,10 +330,6 @@ geändert: ...2)
 Aufhebung bisherigen Rechts
 1
 Die Kantonale Asylverordnung (kAV) vom 20. Februar 2001 3) wird aufgehoben.
-§ 22
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 1) SGS 850.11, GS 34.262
 2) GS 36.308
@@ -342,9 +339,22 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 GS 36.0303
 
+7
+
 850.19
 
-7
+§ 22
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0303
+
+850.19
+
+8
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -497,13 +507,33 @@ eingefügt
 
 GS 38.290
 
+24.11.2015
+
+01.01.2016
+
+§ 16 Abs. 1
+
+geändert
+
+GS 2015.072
+
+24.11.2015
+
+01.01.2016
+
+§ 18 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.072
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
 
 850.19
 
-8
+9
 
 Änderungstabelle - Nach Artikel
 Element
@@ -606,6 +636,16 @@ geändert
 
 GS 36.1106
 
+§ 16 Abs. 1
+
+24.11.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.072
+
 § 18 Abs. 1
 
 05.07.2011
@@ -615,6 +655,16 @@ GS 36.1106
 geändert
 
 GS 37.605
+
+§ 18 Abs. 1, lit. a.
+
+24.11.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.072
 
 § 18 Abs. 1 bis
 
