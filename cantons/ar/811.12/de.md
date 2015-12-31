@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.12"
 title: "Verordnung über die öffentlichen Bäder"
 lang: "de"
-version: "2003-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.12/versions/345/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.12/versions/1041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1935"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die öffentlichen Bäder
 
 (Bäderverordnung)
 
-vom 17.02.2003 (Stand 01.03.2003)
+vom 17.02.2003 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -45,7 +45,7 @@ verordnet:
 
 ###### Art. 5 Technische, hygienische und betriebliche Vorschriften und Richtlinien
 
-<sup>1</sup> Das Departement Gesundheit legt die technischen, hygienischen und betrieblichen Normen in einer Richtlinie fest. Es stützt sich dabei auf die aktuellen Ausgaben anerkannter Normen. Diese Normen können allenfalls ergänzt werden.
+<sup>1</sup> Das Departement Gesundheit und Soziales legt die technischen, hygienischen und betrieblichen Normen in einer Richtlinie fest. Es stützt sich dabei auf die aktuellen Ausgaben anerkannter Normen. Diese Normen können allenfalls ergänzt werden. \*
 
 <sup>2</sup> Das Badewasser der Bäder sowie die Raumluft der Hallenbäder müssen die festgelegten Anforderungen erfüllen.
 
@@ -93,9 +93,9 @@ verordnet:
 
 ###### Art. 11 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen des Amtes für Lebensmittelkontrolle kann innert 20 Tagen Rekurs beim Departement Gesundheit erhoben werden.
+<sup>1</sup> Gegen Verfügungen des Amtes für Lebensmittelkontrolle kann innert 20 Tagen Rekurs beim Departement Gesundheit und Soziales erhoben werden. \*
 
-<sup>2</sup> Gegen Rekursentscheide des Departements Gesundheit kann innert 30 Tagen Beschwerde an das Verwaltungsgericht erhoben werden.
+<sup>2</sup> Gegen Rekursentscheide des Departements Gesundheit und Soziales kann innert 30 Tagen Beschwerde an das Obergericht erhoben werden. \*
 
 ###### Art. 12 Inkrafttreten
 
@@ -108,12 +108,18 @@ Lf. Nr. / Abl. 827
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 17.02.2003 | 01.03.2003 | Erlass | Erstfassung | 827 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 17.02.2003 | 01.03.2003 | Erstfassung | 827 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Epidemiengesetz (SR 818.101)
 [^2]: Gesundheitsgesetz (bGS 811.1)
