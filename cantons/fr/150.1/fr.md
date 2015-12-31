@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/27382/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/27385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "pdf"
 ---
@@ -1576,13 +1576,19 @@ Les commissions suivantes connaissent des recours dans les cas prévus par
 la loi :
 a) la Commission de recours de l’Université ;
 b) la Commission de recours en matière d’améliorations foncières ;
-c) la Commission de recours en matière de nouvelles mensurations
-parcellaires.
-Art. 118 Epuisement des voies préalables
+c) la Commission de recours en matière de premier relevé.
+Art. 118
+
+Epuisement des voies préalables
+
 Le recours auprès d’une autorité supérieure n’est recevable qu’après
 épuisement des voies préalables de réclamation ou de recours.
-Art. 119 Recours direct à l’autorité supérieure
+Art. 119
+
+Recours direct à l’autorité supérieure
+
 1 Lorsqu’une autorité qui, si elle était saisie d’un recours, ne statuerait pas
+
 définitivement, a prescrit, dans un cas d’espèce, à une autorité inférieure de
 prendre une décision déterminée ou lui a donné des instructions sur le
 contenu d’une décision, le recours doit être interjeté auprès de l’autorité de
@@ -1593,12 +1599,8 @@ pouvoir d’examen que l’autorité inférieure non saisie.
 3 Les instructions données par une autorité de recours lorsque celle-ci statue
 sur l’affaire et la renvoie à l’autorité inférieure ne sont pas assimilées à des
 instructions au sens de l’alinéa 1.
-Art. 120
-
-Recours contre les décisions incidentes
-
+Art. 120 Recours contre les décisions incidentes
 1 Les décisions incidentes sont susceptibles d’un recours séparé lorsqu’elles
-
 concernent la compétence, la récusation, la langue de la procédure, l’effet
 suspensif et l’assistance judiciaire gratuite.
 31
@@ -1931,10 +1933,12 @@ judiciaire et de fixation des listes de frais des défenseurs désignés.
 5 Afin de pouvoir contrôler périodiquement si les conditions d’un tel
 remboursement sont remplies, le service chargé des relations avec le
 Pouvoir judiciaire peut accéder, par voie d’appel, aux données du service
-cantonal chargé des impôts directs et aux données des offices de poursuite,
-sous réserve de l’observation des règles découlant de la protection des
-données. Le Conseil d’Etat en fixe les modalités par voie de règlement.
+cantonal chargé des impôts directs 2) et aux données des offices de
+poursuite, sous réserve de l’observation des règles découlant de la
+protection des données. Le Conseil d’Etat en fixe les modalités par voie de
+règlement.
 1) Actuellement : Service de la justice.
+2) Actuellement : Service cantonal des contributions.
 
 Art. 145c Voies de droit
 Les décisions sont sujettes à réclamation ou à recours conformément aux
