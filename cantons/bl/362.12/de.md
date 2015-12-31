@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362.12"
 title: "Verordnung über die Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9570/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2669"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Prämienverbilligung in der
 Krankenpflegeversicherung
 (Prämienverbilligungsverordnung, PVV)
-Vom 12. November 2002 (Stand 1. Januar 2015)
+Vom 12. November 2002 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2 Absatz 1, 8 Absatz 4, 8a Absatz 2, 9 Absatz 5 Buchstabe b, 11 Absatz 3, 13 Absatz 2 sowie 15 Absatz 1 des Einführungsgesetzes
@@ -68,11 +68,9 @@ Personen alle Rechtshandlungen für die Geltendmachung der Prämienverbilligung 
 Richtprämie (§ 8a Abs. 2 EG KVG)
 1
 Die Richtprämie beträgt: *
-a. * CHF 215 im Monat für Erwachsene,
-b.
-CHF 195 im Monat für jugendliche Erwachsene,
-c.
-CHF 125 im Monat für Kinder.
+a. * CHF 200 im Monat für Erwachsene,
+b. * CHF 180 im Monat für jugendliche Erwachsene,
+c. * CHF 110 im Monat für Kinder.
 2
 Bei Änderungen der Richtprämien informiert der Regierungsrat die zuständige
 Kommission des Landrates.
@@ -879,6 +877,36 @@ eingefügt
 
 GS 2014.101
 
+27.10.2015
+
+01.01.2016
+
+§ 5 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.061
+
+27.10.2015
+
+01.01.2016
+
+§ 5 Abs. 1, lit. b.
+
+geändert
+
+GS 2015.061
+
+27.10.2015
+
+01.01.2016
+
+§ 5 Abs. 1, lit. c.
+
+geändert
+
+GS 2015.061
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0694
@@ -947,6 +975,36 @@ GS 36.1213
 geändert
 
 GS 2014.101
+
+§ 5 Abs. 1, lit. a.
+
+27.10.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.061
+
+§ 5 Abs. 1, lit. b.
+
+27.10.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.061
+
+§ 5 Abs. 1, lit. c.
+
+27.10.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.061
 
 § 6 Abs. 2
 
@@ -1248,6 +1306,23 @@ geändert
 
 GS 37.775
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0694
+
+362.12
+
+12
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 17 Abs. 1
 
 21.12.2004
@@ -1277,23 +1352,6 @@ GS 2014.101
 geändert
 
 GS 37.775
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0694
-
-362.12
-
-12
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18 Abs. 4bis
 
