@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "742.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2011-10-29"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/742.11/versions/944/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/742.11/versions/2229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17689"
 format: "lexwork"
 ---
@@ -13,51 +13,55 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Förderung des öffentlichen Verkehrs
 
-vom 28.03.1989 (Stand 29.10.2011)
+(FöVV)
+
+vom 15.12.2015 (Stand 01.01.2016)
 
 # 1. Zuständigkeit
 
-###### § 1 \* Departement
+###### § 1 Departement
 
-<sup>1</sup> Das Departement für Inneres und Volkswirtschaft leitet und beaufsichtigt den Vollzug des Gesetzes über die Förderung des öffentlichen Verkehrs[^1].
+<sup>1</sup> Das Departement für Inneres und Volkswirtschaft leitet und beaufsichtigt den Vollzug des Gesetzes über die Förderung des öffentlichen Verkehrs.
 
-###### § 2 \* Abteilung
+###### § 2 Abteilung
 
 <sup>1</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug der Abteilung Öffentlicher Verkehr/Tourismus.
 
 # 2. Begriffe
 
-###### § 3 Öffentlicher Verkehr
+###### § 3 Öffentlicher Personenverkehr
 
-<sup>1</sup> Unter den öffentlichen Verkehr fallen alle Verkehrsmittel, die nach ihrer Zweckbestimmung von jedermann gegen Bezahlung oder unentgeltlich benützt werden können und in der Regel nach einem Fahrplan verkehren.
+<sup>1</sup> Der öffentliche Personenverkehr umfasst alle Verkehrsverbindungen, die nach ihrer Zweckbestimmung von jedermann gegen Bezahlung oder unentgeltlich benützt werden können und in der Regel nach einem Fahrplan verkehren.
 
 ###### § 4 Personenfernverkehr
 
-<sup>1</sup> Personenfernverkehr umfasst öffentliche Verkehrsverbindungen mit Intercity- oder Schnellzügen.
+<sup>1</sup> Der Personenfernverkehr umfasst die öffentlichen Verkehrsverbindungen zwischen Zentren, die in der Regel eigenwirtschaftlich betrieben werden.
 
-###### § 5 \* Regionaler Personenverkehr
+###### § 5 Regionaler Personenverkehr
 
-<sup>1</sup> Regionaler Personenverkehr umfasst öffentliche Verkehrsverbindungen zwischen mindestens zwei Politischen Gemeinden oder zwei Siedlungsgebieten einer Politischen Gemeinde.
+<sup>1</sup> Der regionale Personenverkehr umfasst die öffentlichen Verkehrsverbindungen zwischen mindestens zwei Gemeinden oder zwei Siedlungsgebieten einer Gemeinde.
 
-###### § 6 \* Ortsverkehr
+###### § 6 Ortsverkehr
 
-<sup>1</sup> Ortsverkehr umfasst öffentliche Verkehrsverbindungen innerhalb eines Siedlungsgebietes einer Politischen Gemeinde.
+<sup>1</sup> Der Ortsverkehr umfasst die öffentlichen Verkehrsverbindungen innerhalb eines Siedlungsgebietes einer Gemeinde.
 
-###### § 7 Güterverkehr
+###### § 7 Schienengüterverkehr
 
-<sup>1</sup> Güterverkehr umfasst den Transport von Gütern auf der Schiene sowie den kombinierten Verkehr auf Schiene oder Fähre.
+<sup>1</sup> Der Schienengüterverkehr umfasst den Transport von Gütern auf der Schiene, einschliesslich des Güterumschlags.
+
+<sup>2</sup> Der Transport von Fahrzeugen auf Fähren wird dem Schienengüterverkehr gleichgestellt.
 
 ###### § 8 Touristischer Verkehr
 
-<sup>1</sup> Touristischer Verkehr umfasst öffentliche Verkehrsverbindungen, die überwiegend dem Ausflugsverkehr dienen und meist nur saisonal betrieben werden.
+<sup>1</sup> Der touristische Verkehr umfasst die öffentlichen Verkehrsverbindungen, die überwiegend dem Ausflugsverkehr dienen und in der Regel saisonal betrieben werden.
 
-# 3. Förderungsmassnahmen
+# 3. Fördermassnahmen
 
 ## 3.1. Allgemeines
 
 ###### § 9 Bedarfsgerechte Massnahmen
 
-<sup>1</sup> Bei den Förderungsmassnahmen sind das gesamte Verkehrsaufkommen und die raumplanerischen Zielsetzungen zu berücksichtigen.
+<sup>1</sup> Die Massnahmen haben das Verkehrsaufkommen und die Wirtschaftlichkeit zu berücksichtigen.
 
 ###### § 10 Verkehrsmittelgerechte Massnahmen
 
@@ -65,124 +69,103 @@ vom 28.03.1989 (Stand 29.10.2011)
 
 ###### § 11 Umweltgerechte Massnahmen
 
-<sup>1</sup> Die Unternehmungen haben dem neuesten Stand der Umwelttechnik Rechnung zu tragen, soweit dies verhältnismässig ist.
+<sup>1</sup> Die Massnahmen sind auf den neuesten Stand der Umwelttechnik auszurichten, soweit dies verhältnismässig und wirtschaftlich zumutbar ist.
 
-###### § 12 Koordination
+###### § 12 Anhörung der Gemeinden
 
-<sup>1</sup> Die Gemeinden stimmen die Fahrpläne des Ortsverkehrs auf jene des übrigen Personenverkehrs ab.
+<sup>1</sup> Den Gemeinden sind vorgängig zur Anhörung zu unterbreiten:
+
+- 1. Massnahmen, die eine finanzielle Beteiligung der Gemeinden gemäss § 12 des Gesetzes auslösen;
+- 2. Konzept für den regionalen Personenverkehr;
+- 3. Fahrplankonzepte bei grösseren Angebotsänderungen;
+- 4. Fahrpläne im Rahmen des ordentlichen Fahrplanverfahrens des Bundes.
 
 ###### § 13 Rechnungsjahr
 
 <sup>1</sup> Das Rechnungsjahr entspricht dem Kalenderjahr. In begründeten Fällen können Abweichungen bewilligt werden.
 
-## 3.2. Verträge über Verkehrsleistungen
+## 3.2. Angebotsvereinbarungen
 
-###### § 14 Inhalt
+###### § 14 Konzept für den regionalen Personenverkehr
 
-<sup>1</sup> In den Verträgen über die zu erbringenden Verkehrsleistungen werden das Liniennetz, die Haltepunkte, das Fahrplanangebot, die einzusetzenden Verkehrsmittel, das Platzangebot, die Tarife, die Abgeltungsentschädigung, die Rechnungsablage, die Verkehrszählungen, die Einsichtnahme in Betrieb und Rechnung, die Kündigungsfrist sowie gegebenenfalls weitere Auflagen und Bedingungen geregelt.
+<sup>1</sup> Der Regierungsrat legt die geplante Entwicklung des regionalen Personenverkehrs in einem Konzept dar.
 
-<sup>2</sup> Die Unternehmungen haben die Leistungen wirtschaftlich zu erbringen und mögliche gewinnbringende Nebengeschäfte, die im Zusammenhang mit ihrem öffentlichen Verkehrsangebot liegen, zu nutzen.
+<sup>2</sup> Das Konzept konkretisiert die Anforderungen an den öffentlichen Verkehr gemäss § 1 des Gesetzes. Es berücksichtigt die Ergebnisse der Erfolgskontrolle des geltenden Konzeptes.
 
-<sup>3</sup> Die Verträge werden in der Regel für zwei Jahre abgeschlossen.
+<sup>3</sup> Es ist in der Regel alle sechs Jahre zu erneuern.
 
-###### § 15 Abgeltungsentschädigungen
+###### § 15 Offert- und Bestellverfahren, Inhalt
 
-<sup>1</sup> Die Unternehmungen erstellen zur Festlegung der Abgeltungsentschädigung eine Planrechnung.
+<sup>1</sup> Das Offert- und Bestellverfahren sowie der Inhalt der Angebotsvereinbarungen richten sich nach der Verordnung des Bundesrates über die Abgeltung des regionalen Personenverkehrs[^1].
 
-<sup>2</sup> Die maximale Höhe der Abgeltungsentschädigung wird zum voraus festgelegt. Die Auszahlung erfolgt vor Ablauf der Abgeltungsperiode in der Regel in zwei Raten. \*
+<sup>2</sup> Beim Abschluss von Angebotsvereinbarungen für den Personenfernverkehr, den Schienengüterverkehr und den touristischen Verkehr sowie bei der Leistung von Beiträgen an Verkehrsmittel im Sinne von § 4 Abs. 3 des Gesetzes gilt die Verordnung des Bundesrates über die Abgeltung des regionalen Personenverkehrs sinngemäss.
 
-###### § 16 \* Kürzung der Abgeltungsentschädigung
+## 3.3. Infrastrukturbeiträge
 
-<sup>1</sup> Die Abgeltungsentschädigung kann gekürzt werden, wenn:
+###### § 16 Verfahren
 
-- 1. eine Unternehmung sich unwirtschaftlich verhält;
-- 2. der Deckungsbeitrag an die Infrastruktur aus den nicht abgeltungsberechtigten Sparten des Schienenverkehrs ungenügend ist.
+<sup>1</sup> Beitragsgesuche sind vor Inangriffnahme eines Vorhabens bei der Abteilung einzureichen.
 
-###### § 17 \* Anhörung der Politischen Gemeinden
+<sup>2</sup> Dem Gesuch sind Projektbeschrieb, Baupläne, Kostenvoranschlag und Angaben über die Finanzierung beizulegen.
 
-<sup>1</sup> Die Abteilung unterbreitet den Politischen Gemeinden die Fahrplanprojekte der Unternehmungen im Rahmen des ordentlichen Fahrplanverfahrens zur Stellungnahme.
-
-<sup>2</sup> Grössere Angebotsänderungen unterbreitet sie den betroffenen Politischen Gemeinden bereits in der Konzeptphase.
-
-## 3.3. Investitionsbeiträge
-
-###### § 18 \* Verfahren
-
-<sup>1</sup> Beitragsgesuche sind vor Inangriffnahme eines Vorhabens bei der Abteilung einzureichen. Dem Gesuch sind Projektbeschrieb, Baupläne, Kostenvoranschlag und Angaben über die Finanzierung beizulegen.
-
-###### § 19 Auflagen und Bedingungen, Teilzahlungen
+###### § 17 Auflagen und Bedingungen, Teilzahlungen
 
 <sup>1</sup> Die Beiträge können an Auflagen und Bedingungen geknüpft werden.
 
-<sup>2</sup> Teilzahlungen sind nach dem Stand der Arbeiten möglich.
+<sup>2</sup> Werden Auflagen oder Bedingungen nicht eingehalten, können Beiträge ganz oder teilweise verweigert oder bereits ausbezahlte Beiträge ganz oder teilweise zurückgefordert werden.
+
+<sup>3</sup> Teilzahlungen sind nach dem Stand der Arbeiten möglich.
 
 ## 3.4. Ortsverkehr
 
-###### § 20 Beitragsgesuche
+###### § 18 Koordination
 
-<sup>1</sup> Beitragsgesuche sind zusammen mit dem Budget und den Tarifbestimmungen bis Ende April des Rechnungsjahres bei der Abteilung einzureichen. \*
+<sup>1</sup> Die Gemeinden stimmen das Angebot des Ortsverkehrs auf das übrige Personenverkehrsangebot ab.
 
-<sup>2</sup> Die Beiträge werden nach Prüfung der Jahresrechnung ausbezahlt. Teilzahlungen bis zu 80 Prozent der zu erwartenden Beiträge können während des Rechnungsjahres geleistet werden.
+###### § 19 Kantonsbeiträge
+
+<sup>1</sup> Als ungedeckte Betriebskosten werden maximal 60 Prozent des anrechenbaren Betriebsaufwandes anerkannt.
+
+<sup>2</sup> Beitragsgesuche sind zusammen mit dem Budget und den Tarifbestimmungen bis Ende April und die Jahresrechnung bis Ende Juni des darauf folgenden Jahres bei der Abteilung einzureichen.
+
+<sup>3</sup> Die Beiträge werden nach Prüfung der Jahresrechnung ausbezahlt. Es können bereits vorgängig Teilzahlungen bis zu 80 Prozent der zu erwartenden Beiträge geleistet werden.
 
 # 4. Beiträge der Gemeinden
 
-###### § 21 Beiträge an regionalen Personenverkehr
+###### § 20 Beiträge nach Verteilschlüssel
 
-<sup>1</sup> Beiträge gemäss § 13 Absatz 1 des Gesetzes[^2] werden auf die Politischen Gemeinden verteilt, in denen Einwohner innerhalb einer Gehdistanz von 2000 m bis zur nächsten Bahnhaltestelle oder innerhalb einer Gehdistanz von 1000 m bis zu nächsten Bushaltestelle des regionalen Personenverkehrs wohnen. \*
+<sup>1</sup> Beiträge gemäss § 12 Abs. 1 des Gesetzes werden nach einem Schlüssel auf die Gemeinden verteilt, in denen Einwohnerinnen und Einwohner innerhalb einer Gehdistanz von 2'000 m bis zur nächsten Bahnhaltestelle oder innerhalb einer Gehdistanz von 1'000 m bis zur nächsten Bushaltestelle wohnen.
 
-<sup>2</sup> Für die Berechnung der auf die Gemeinden fallenden Anteile sind die Aufwendungen des Kantons pro Kalenderjahr massgebend.
+<sup>2</sup> Der Verteilschlüssel berechnet sich gemäss § 13 Abs. 1 des Gesetzes.
 
-###### § 22 Beiträge an Investitionen
+<sup>3</sup> Die Beiträge werden den Gemeinden jährlich in Rechnung gestellt. Massgebend sind die Aufwendungen des Kantons pro Rechnungsjahr abzüglich des Beitrags an den regionalen Personenverkehr aus dem Kantonsanteil an der leistungsabhängigen Schwerverkehrsabgabe gemäss § 15 der Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt[^2].
 
-<sup>1</sup> Die Politischen Gemeinden haben sich im Sinne von § 13 Absatz 2 des Gesetzes an den kantonalen Investitionsbeiträgen für folgende Anlagen und Einrichtungen zu beteiligen: \*
+###### § 21 Beiträge nach dem Umfang der Vorteile
 
-- 1. \* Bau und Erneuerung von Bahnstationen und -haltestellen sowie Bau und Erneuerung von Bushaltestellen an Knotenpunkten des öffentlichen Verkehrs;
-- 2. Parkierungsanlagen für Velos, Mofas, Motorräder und Autos;
-- 3. \* Anschlussgeleise und dazugehörige Umschlagseinrichtungen für den Güterverkehr;
-- 4. Einrichtungen für den kombinierten Güterverkehr auf Schiene oder Fähre;
-- 5. Schiffsanlegestellen.
+<sup>1</sup> Beiträge gemäss § 12 Abs. 2 des Gesetzes werden gemäss § 13 Abs. 2 des Gesetzes nach dem Umfang der Vorteile festgelegt.
 
-# 5. Personenbeförderungsregal \*
+<sup>2</sup> Bei der Festlegung des Umfangs der Vorteile werden unter anderem die Nutzungsintensität, die Standortattraktivität und Umweltschutzanliegen berücksichtigt.
 
-###### § 23 \* Aufsichts- und Bewilligungsbehörde
+# 5. Personenbeförderungsregal
 
-<sup>1</sup> Das Departement für Inneres und Volkswirtschaft ist Aufsichts- und Bewilligungsbehörde gemäss Artikel 36 der Verordnung über die Personenbeförderung[^3].
+###### § 22 Aufsichts- und Bewilligungsbehörde
 
-###### § 23a \* Kantonale Bewilligungen
+<sup>1</sup> Das Departement ist Aufsichts- und Bewilligungsbehörde gemäss Art. 36 der Verordnung des Bundesrates über die Personenbeförderung[^3].
+
+###### § 23 Kantonale Bewilligungen
 
 <sup>1</sup> Für die Bewilligungspflicht sowie für Erteilung, Erneuerung, Übertragung, Änderung, Verzicht, Widerruf und Dauer von kantonalen Bewilligungen gelten die bundesrechtlichen Bestimmungen.
 
-# 6. Schlussbestimmung \*
+*Diese Verordnung und das Gesetz vom 1. Juli 2015 über die Förderung des öffentlichen Verkehrs treten auf den 1. Januar 2016 in Kraft*.
 
-###### § 24 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt auf den 1. April 1989 in Kraft.
-
-keine Angabe
+51/2015
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 28.03.1989 | 01.04.1989 | Erstfassung | keine Angabe |
-| § 1 | 26.02.1991 | 01.01.1991 | geändert | 9/1991 |
-| § 2 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 5 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 6 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 15 Abs. 2 | 01.07.1997 | 01.08.1997 | geändert | 26/1997 |
-| § 16 | 01.07.1997 | 01.08.1997 | geändert | 26/1997 |
-| § 17 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 18 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 20 Abs. 1 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 21 Abs. 1 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 22 Abs. 1 | 09.04.2002 | 01.05.2002 | geändert | 15/2002 |
-| § 22 Abs. 1, 1. | 01.07.1997 | 01.08.1997 | geändert | 26/1997 |
-| § 22 Abs. 1, 3. | 01.07.1997 | 01.08.1997 | geändert | 26/1997 |
-| Titel 5. | 01.07.1997 | 01.08.1997 | eingefügt | 26/1997 |
-| § 23 | 25.10.2011 | 29.10.2011 | geändert | 43/2011 |
-| § 23a | 01.07.1997 | 01.08.1997 | eingefügt | 26/1997 |
-| Titel 6. | 01.07.1997 | 01.08.1997 | eingefügt | 26/1997 |
+| Erlass | 15.12.2015 | 01.01.2016 | Erstfassung | 51/2015 |
 
-[^1]: 742.1
-[^2]: 742.1
+[^1]: SR 745.16
+[^2]: RB 611.11
 [^3]: SR 745.11
