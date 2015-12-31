@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.113"
 title: "Verordnung über die Arbeitszeit des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74727/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/74729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14814"
 format: "pdf"
 ---
@@ -221,7 +221,7 @@ Vollzeitbeschäftigte bekannt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 5
 
@@ -277,7 +277,7 @@ Stelle erforderlich
 Grenzen hinaus grundsätzlich möglich, verlangen jedoch zwingend
 ein Gespräch zwischen der vorgesetzten Stelle und Mitarbeiterinnen und Mitarbeitern betreffend Abbau der Plus- oder Minusstunden.
 
-4. Abschnitt Zeiterfassung und Abwesenheiten
+4. Abschnitt: Zeiterfassung und Abwesenheiten
 § 12
 Abwesenheiten
 
@@ -285,7 +285,10 @@ Abwesenheiten
 
 1
 Persönliche Verrichtungen gelten grundsätzlich nicht als Arbeitszeit.
-2 Ärztliche und zahnärztliche Konsultationen sowie ärztlich verordnete Therapien gelten bis maximal 2.5 Stunden pro Monat als Arbeitszeit. Sie sind wenn immer möglich ausserhalb der Ansprechzeiten zu legen. Bei Teilzeitbeschäftigten ist der Beschäftigungsgrad massgebend.
+2
+… 2)
+3 Folgende Abwesenheiten gelten als Arbeitszeit: Ferien, bezahlter
+Urlaub, Kurzurlaub gemäss § 40 der Personalverordnung, Krankheit, Unfall, Militärdienst, Zivildienst und andere bezahlte Dienstpflichten gemäss § 45 der Personalverordnung.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -293,10 +296,7 @@ Arbeitszeitverordnung
 
 180.113
 
-3 Folgende Abwesenheiten gelten als Arbeitszeit: Ferien, bezahlter
-Urlaub, Kurzurlaub gemäss § 40 der Personalverordnung, Krankheit, Unfall, Militärdienst, Zivildienst und andere bezahlte Dienstpflichten gemäss § 45 der Personalverordnung.
-4
-Für diese Abwesenheiten ist die Arbeitszeit jeweils auf Grund der
+4 Für diese Abwesenheiten ist die Arbeitszeit jeweils auf Grund der
 täglichen Sollarbeitszeit zu erfassen. Bei Krankheit wird die geplante Arbeitszeit erfasst. Wenn durch ärztliches Zeugnis der Beschäftigungsgrad reduziert wird, darf die Summe der für Abwesenheiten
 gutgeschriebenen sowie der geleisteten Arbeitszeit pro Woche die
 wöchentliche Sollarbeitszeit nicht übersteigen.
@@ -306,23 +306,32 @@ einschliesslich Reisezeit sind mit der effektiven Zeit, jedoch im Maximum mit de
 erlassen.
 
 § 13
-1
-Die Erfassung der Arbeitszeit erfolgt in der Regel mit technischen Zeiterfassung
+1 Die Erfassung der Arbeitszeit erfolgt in der Regel mit technischen
+Zeiterfassung
 Mitteln. Wo dies aus organisatorischen oder wirtschaftlichen Grün- und individuelden nicht möglich oder sinnvoll ist, ist eine manuelle Zeiterfassung les Arbeitszeitkonto
 zulässig.
-2 Zu erfassen sind jeder Arbeitsbeginn und jedes Arbeitsende sowie Arbeitsunterbrüche mit Ausnahme bezahlter Pausen. Dienstliche und andere bezahlte Abwesenheiten, an Samstagen, Sonnund Feiertagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung der vorgesetzten Stelle auf den Arbeitszeitsaldo angerechnet werden.
-3 Für alle Mitarbeiterinnen und Mitarbeiter wird ein individuelles Arbeitszeitkonto geführt. Die Information der Mitarbeiterinnen und
+2
+Zu erfassen sind jeder Arbeitsbeginn und jedes Arbeitsende sowie Arbeitsunterbrüche mit Ausnahme bezahlter Pausen. Dienstliche und andere bezahlte Abwesenheiten, an Samstagen, Sonnund Feiertagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung der vorgesetzten Stelle auf den Arbeitszeitsaldo angerechnet werden.
+3
+Für alle Mitarbeiterinnen und Mitarbeiter wird ein individuelles Arbeitszeitkonto geführt. Die Information der Mitarbeiterinnen und
 Mitarbeiter über den Stand des Arbeitszeitkontos ist sicherzustellen.
-4
-Korrekturen in der Zeiterfassung müssen von der vorgesetzten
+4 Korrekturen in der Zeiterfassung müssen von der vorgesetzten
 Stelle genehmigt werden.
-5 Missbräuche bei der Zeiterfassung werden geahndet. Angeordnet
+5
+Missbräuche bei der Zeiterfassung werden geahndet. Angeordnet
 werden können insbesondere Einschränkungen bei der Arbeitszeitgestaltung und Massnahmen nach Art. 41 des Personalgesetzes.
 6 Der zuständige Personaldienst kann Einblick nehmen in das Arbeitszeitkonto.
 
+§ 14
+1 Geeignete Dienststellen können mit Zustimmung des zuständigen
+LeistungsDepartementes oder des Obergerichtes eine Zeit- und Leistungser- erfassung
+fassung führen.
+2
+Das Finanzdepartement kann dazu Richtlinien erlassen.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 7
 
@@ -330,33 +339,23 @@ Schaffhauser Rechtsbuch 1997
 
 Arbeitszeitverordnung
 
-Leistungserfassung
-
-Geeignete Dienststellen können mit Zustimmung des zuständigen
-Departementes oder des Obergerichtes eine Zeit- und Leistungserfassung führen.
-2 Das Finanzdepartement kann dazu Richtlinien erlassen.
-
-§ 14
-1
-
 5. Abschnitt: Überstunden
 § 15
 Definition der
 Überstundenarbeit
 
+1
 Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern mit
 flexibler Arbeitszeit die
 a) über den nicht übertragbaren Zeitsaldo hinaus angeordnete Arbeitszeit;
 b) an Samstagen, Sonntagen, Feiertagen gemäss § 33 der Personalverordnung und vom Regierungsrat beschlossenen Vorholtagen und an den übrigen Tagen zwischen 20.00 Uhr und
 06.00 Uhr angeordnete Arbeitszeit.
-2
-Nicht als Überstundenarbeit im Sinne von Abs. 1 gelten insbesondere
+2 Nicht als Überstundenarbeit im Sinne von Abs. 1 gelten insbesondere
 a) Mehrzeitleistungen im Rahmen der flexiblen Arbeitszeitvarianten;
 b) die im Einvernehmen mit der vorgesetzten Stelle freiwillig an
 den betreffenden Tagen oder Zeiten geleistete Arbeit.
 3 Vorbehalten bleiben besondere Regelungen, insbesondere für
 Dienststellen, Abteilungen oder Funktionen, welche aus betrieblichen Gründen regelmässig Arbeit ausserhalb der ordentlichen Zeiten leisten.
-1
 
 § 16
 Anordnung
@@ -371,9 +370,9 @@ Abgeltung
 8
 
 1 Über Leistung und Kompensation von Überstunden führt die vorgesetzte Stelle Kontrolle. Überstundenarbeit wird bei der Zeiterfassung separat ausgewiesen.
-2
-Überstunden sind grundsätzlich durch Freizeit von gleicher Dauer
-zu kompensieren. Die Kompensation und ausnahmsweise Ent-
+2 Überstunden sind grundsätzlich durch Freizeit von gleicher Dauer
+zu kompensieren. Die Kompensation und ausnahmsweise Entschädigung richtet sich nach § 34 der Personalverordnung, soweit
+nichts anderes geregelt ist.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -381,11 +380,9 @@ Arbeitszeitverordnung
 
 180.113
 
-schädigung richtet sich nach § 34 der Personalverordnung, soweit
-nichts anderes geregelt ist.
-
 6. Abschnitt: Schlussbestimmungen
 § 18
+1
 Mit dem Inkrafttreten dieser Verordnung werden alle mit ihr in Wi- Aufhebung
 derspruch stehenden Bestimmungen aufgehoben, insbesondere bisherigen
 Rechts und
@@ -398,28 +395,18 @@ eine neue Regelung abgelöst werden.
 Arbeitszeit nutzen, gelten die entsprechenden Bestimmungen dieser Verordnung. Der bestehende Gleitzeitsaldo wird übertragen.
 4 Der Entscheid über die Einführung der Jahresarbeitszeit richtet
 sich nach § 2 Abs. 3.
-1
 
 § 19
 1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 Inkrafttreten
-1)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
 1) Amtsblatt 2010, S. 1759.
+2) Aufgehoben durch RRB vom 8. September 2015, in Kraft getreten am 1. Januar 2016 (Amtsblatt 2015, S. 1279).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 9
-
-180.113
-
-10
-
-Arbeitszeitverordnung
-
-Schaffhauser Rechtsbuch 1997
