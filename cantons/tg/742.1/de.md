@@ -3,199 +3,155 @@ jurisdiction: "TG"
 number: "742.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/87928/de"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/742.1/versions/2228/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17822"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.1
 
 Gesetz über die Förderung des öffentlichen Verkehrs
-vom 21. September 1988 (Stand 1. Januar 2002)
 
-1. Allgemeines
-§ 1
-Grundsatz
-1 Kanton und Ortsgemeinden fördern unter Berücksichtigung volks- und betriebswirtschaftlicher Gesichtspunkte den öffentlichen Verkehr mit dem Zweck,
-1.
-eine vermehrte Benützung der öffentlichen Verkehrsmittel zu erreichen,
-2.
-allen Gemeinden angemessene Entwicklungschancen zu ermöglichen,
-3.
-zwischen Gemeinden und Zentren attraktive Verbindungen sicherzustellen.
-2 Die Förderungsmassnahmen müssen bedarfs-, verkehrsmittel- und umweltgerecht
-sein.
-§ 2
-Zusammenarbeit
-1 Kanton und Ortsgemeinden koordinieren ihre Massnahmen für den öffentlichen
-und privaten Verkehr.
-2 Sie arbeiten mit dem Bund, den Nachbargebieten und den Anbietern öffentlicher
-Verkehrsleistungen (Unternehmungen) zusammen.
+(FöVG)
 
-2. Förderungsmassnahmen
-§ 3
-Beteiligung an Massnahmen des Bundes
-1 Der Kanton beteiligt sich unter Wahrung der kantonalen Interessen an den Massnahmen des Bundes zur Förderung des öffentlichen Verkehrs.
-§ 4
-Leistungsangebot, Verträge
-1 Der Kanton bestimmt mit dem Bund nach Anhören der Gemeinden das Angebot im
-regionalen Personenverkehr. Er kann weitere Leistungen festlegen.
-2 Er schliesst mit den Unternehmungen Verträge über die zu erbringenden Verkehrs leistungen ab.
-3 Sofern ein vorrangiges kantonales Interesse besteht, kann er auch für den Güterverkehr und den touristischen Verkehr Verträge abschliessen.
+vom 01.07.2015 (Stand 01.01.2016)
 
-* Änderungstabelle am Schluss des Erlasses
+# 1. Allgemeines
 
-1
+###### § 1 Grundsatz
 
-742.1
+<sup>1</sup> Kanton und Gemeinden fördern unter Berücksichtigung volks- und betriebswirtschaftlicher Gesichtspunkte den öffentlichen Personenverkehr und den Schienengüterverkehr mit dem Zweck,
 
-G Förderung des öffentlichen Verkehrs (FöVG)
+- 1. eine vermehrte Benützung der öffentlichen Verkehrsmittel zu erreichen,
+- 2. alle Gemeinden mit einer angemessenen Grundversorgung zu erschliessen,
+- 3. die raumplanerisch und volkswirtschaftlich erwünschte Entwicklung der Regionen und Gemeinden zu unterstützen.
 
-Die Ortsgemeinden oder weitere Interessierte können mit Unternehmungen Verträge über zusätzliche Verkehrsleistungen abschliessen.
-4
+<sup>2</sup> Die Fördermassnahmen müssen bedarfs-, verkehrsmittel- und umweltgerecht sein.
 
-§ 5
-Abgeltung gemeinwirtschaftlicher Leistungen
-1 Die Auftraggeber haben den Unternehmungen für das vereinbarte Angebot die Differenz zwischen erzielbaren Erträgen und erwarteten Kosten abzugelten.
-§ 6
-Investitionsbeiträge des Kantons
-1 Der Kanton kann Investitionsbeiträge an Infrastrukturaufwendungen für den regionalen Personenverkehr leisten.
-2 Er kann Beiträge an Parkierungsanlagen für Velos, Mofas, Motorräder oder Autos
-bei den Übergangsstellen zwischen öffentlichem und privatem Verkehr ausrichten.
-3 Sofern ein vorrangiges kantonales Interesse besteht, kann er auch Investitionsbeiträge für den Personenfernverkehr, den Güterverkehr oder den touristischen Verkehr
-gewähren.
-§ 7
-Beteiligung, eigene Betriebe
-1 Kanton oder Ortsgemeinden können sich an Unternehmungen beteiligen oder solche selber führen.
-§ 8
-Tarif- oder Verkehrsverbunde
-1 Der Kanton fördert die Zusammenarbeit zwischen den Unternehmungen.
-2 Der Kanton, die Ortsgemeinden oder weitere Interessierte können Tarif- oder Verkehrsverbunde unterstützen oder sich an solchen beteiligen.
-§ 9
-Weitere Tarifmassnahmen
-1 Der Kanton, die Ortsgemeinden oder weitere Interessierte können zusätzliche Tarifmassnahmen treffen.
-2 Die Auftraggeber haben den Unternehmungen die dadurch entstehenden Einnahmenausfälle zu entschädigen.
-§ 10
-Information
-1 Der Kanton kann Information zugunsten des öffentlichen Verkehrs betreiben oder
-sich an solchen Massnahmen beteiligen.
-§ 11
-Ortsverkehr
-1 Der Ortsverkehr fällt in die Zuständigkeit der Ortsgemeinden.
-2 Der Kanton leistet Beiträge bis zu 25 Prozent der ungedeckten Betriebskosten.
+###### § 2 Zusammenarbeit
 
-2
+<sup>1</sup> Kanton und Gemeinden koordinieren ihre Massnahmen für den öffentlichen Verkehr, den motorisierten Individualverkehr und den Langsamverkehr.
 
-G Förderung des öffentlichen Verkehrs (FöVG)
+<sup>2</sup> Sie arbeiten mit dem Bund, den Nachbargebieten und den Anbieterinnen und Anbietern öffentlicher Verkehrsleistungen (Unternehmen) zusammen.
 
-742.1
+<sup>3</sup> Bei Massnahmen, die eine finanzielle Beteiligung der Gemeinden auslösen, findet vorgängig eine Anhörung der Gemeinden statt.
 
-3. Finanzierung
-§ 12
-Beiträge des Kantons
-1 Die Beiträge des Kantons bestehen in:
-1.
-Abgeltungsentschädigungen;
-2.
-Beiträgen à fonds perdu;
-3.
-verzinslichen oder zinslosen Darlehen;
-4.
-Beteiligungen am Eigenkapital;
-5.
-Eigenleistungen.
-§ 13
-Beiträge der Gemeinden
-1 Die durch eine öffentliche Verkehrsverbindung erschlossenen Gemeinden haben
-zusammen einen Drittel an die Aufwendungen zu leisten, welche dem Kanton erwachsen aus: *
-1.
-Deckung von Betriebsdefiziten im regionalen Personenverkehr;
-2.
-Abgeltung gemeinwirtschaftlicher Leistungen im regionalen Personenverkehr;
-3.
-Beteiligungen an Tarif- oder Verkehrsverbunden;
-4.
-weiteren Tarifmassnahmen.
-2 Sofern den Gemeinden aus dem Bau oder der Erneuerung von standortgebundenen
-Anlagen oder Einrichtungen Vorteile erwachsen, haben sie sich mit 5 bis 50 Prozent
-an den kantonalen Investitionsbeiträgen zu beteiligen.
-§ 14
-Bemessung der Gemeindebeiträge
-1 Die Beiträge gemäss § 13 Absatz 1 werden je zur Hälfte nach dem Verkehrsangebot und der Zahl der Einwohner im dadurch erschlossenen Gebiet festgelegt. Die
-Berechnung wird alle zwei Jahre veränderten Verhältnissen angepasst.
-2 Die Beiträge gemäss § 13 Absatz 2 werden nach dem Umfang der Vorteile und der
-Steuerkraft festgelegt.
-§ 15
-Beiträge Dritter
-1 Förderungsmassnahmen des Kantons, aus denen Nachbargebiete oder weitere Interessierte Nutzen ziehen, setzen in der Regel entsprechende Beiträge der Begünstigten voraus.
+# 2. Fördermassnahmen
 
-3
+###### § 3 Beteiligung an Massnahmen des Bundes
 
-742.1
+<sup>1</sup> Der Kanton beteiligt sich unter Wahrung der kantonalen Interessen an den Massnahmen des Bundes.
 
-G Förderung des öffentlichen Verkehrs (FöVG)
+###### § 4 Angebotsvereinbarungen
 
-4. Zuständigkeit
-§ 16
-Grosser Rat, Volk
-1 Für Beschlüsse über Investitionsbeiträge, Beteiligungen an Unternehmungen, Informationsmassnahmen und Ortsverkehr ist unter Vorbehalt der Finanzkompetenzen
-des Regierungsrates gemäss diesem Gesetz der Grosse Rat zuständig. Neue einmalige Ausgaben von mehr als 1 000 000 Franken und neue jährlich wiederkehrende
-Ausgaben von mehr als 200 000 Franken für solche Förderungsmassnahmen unterliegen dem fakultativen, neue einmalige Ausgaben über 3 000 000 Franken sowie
-neue jährlich wiederkehrende Ausgaben über 600 000 Franken dem obligatorischen
-Referendum.
-§ 17
-Grosser Rat
-1 Der Grosse Rat befindet abschliessend über die Beteiligung des Kantons an Tarifoder Verkehrsverbunden sowie über weitere Tarifmassnahmen, soweit nicht der Regierungsrat zuständig ist.
-§ 18
-Regierungsrat
-1 Der Regierungsrat ist abschliessend zuständig für Verträge über Verkehrsleistungen
-sowie für den Entscheid über die Deckung von Betriebsdefiziten.
-2 Er beschliesst über alle weiteren Förderungsmassnahmen dieses Gesetzes, die neue
-einmalige Ausgaben bis zu 100 000 Franken oder neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken zur Folge haben.
-§ 19
-Departement
-1 Das zuständige Departement des Regierungsrates legt die Gemeindebeiträge gemäss § 14 fest.
+<sup>1</sup> Der Kanton legt aufgrund der Bundesbestimmungen das Angebot im regionalen Personenverkehr fest. Er kann weitere Leistungen vereinbaren.
 
-5. Schlussbestimmungen
-§ 20
+<sup>2</sup> Er schliesst mit den Unternehmen Angebotsvereinbarungen im regionalen Personenverkehr über die zu erbringenden Verkehrsleistungen ab.
 
-...1)
+<sup>3</sup> Sofern ein vorrangiges kantonales Interesse besteht, kann er auch für den Personenfernverkehr, den Schienengüterverkehr und den touristischen Verkehr Angebotsvereinbarungen abschliessen sowie Beiträge an Verkehrsmittel leisten.
 
-§ 21
-Inkrafttreten
-1 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat
-festzusetzenden Zeitpunkt in Kraft 2).
-1)
-2)
+<sup>4</sup> Die Gemeinden oder weitere Interessierte können mit Unternehmen Angebotsvereinbarungen über zusätzliche Verkehrsleistungen abschliessen.
 
-4
+<sup>5</sup> Den Unternehmen ist für die vereinbarte Leistung die Differenz zwischen erzielbaren Erträgen und erwarteten Kosten abzugelten.
 
-Aufhebung bisherigen Rechtes, ABl. 1988, Seite 1459.
-In Kraft gesetzt auf den 1. April 1989.
+###### § 5 Infrastrukturbeiträge
 
-742.1
+<sup>1</sup> Der Kanton leistet nach Art. 57 des Eisenbahngesetzes des Bundes[^1] seinen Beitrag in den Bahninfrastrukturfonds.
 
-G Förderung des öffentlichen Verkehrs (FöVG)
+<sup>2</sup> Er kann darüber hinaus weitere Beiträge an den Ausbau der Bahninfrastruktur leisten oder vom Bund beschlossene Infrastrukturmassnahmen vorfinanzieren.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-§ 13 Abs. 1
+<sup>3</sup> Er kann Beiträge an Haltestellen regionaler Buslinien und an Buspriorisierungsmassnahmen, sofern sie nicht Bestandteil von Kantonsstrassen sind, sowie an Parkierungsanlagen für Autos bei Bahnhaltestellen ausrichten. Für bedarfsgerechte Abstellplätze für Velos, Mofas und Motorräder an den Haltestellen des öffentlichen Verkehrs sorgen die Gemeinden.
 
-Beschluss
-21.09.1988
-04.07.2001
+<sup>4</sup> Sofern ein vorrangiges kantonales Interesse besteht, kann er auch Beiträge für den Schienengüterverkehr oder den touristischen Verkehr gewähren.
 
-Inkrafttreten
-01.04.1989
-01.01.2002
+###### § 6 Beteiligung, eigene Betriebe
 
-Änderung
-Erstfassung
+<sup>1</sup> Kanton oder Gemeinden können sich an Unternehmen beteiligen oder solche selber führen.
 
-Amtsblatt
-ABl. 39/1988
-28/2001
+###### § 7 Tarif- oder Verkehrsverbunde
 
-5
+<sup>1</sup> Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen.
+
+<sup>2</sup> Der Kanton, die Gemeinden oder weitere Interessierte können Tarif- oder Verkehrsverbunde unterstützen oder sich an solchen beteiligen.
+
+###### § 8 Weitere Tarifmassnahmen
+
+<sup>1</sup> Der Kanton, die Gemeinden oder weitere Interessierte können zusätzliche Tarifmassnahmen treffen.
+
+<sup>2</sup> Die Auftraggeberinnen und Auftraggeber haben den Unternehmen die dadurch entstehenden Einnahmenausfälle zu entschädigen.
+
+###### § 9 Information
+
+<sup>1</sup> Der Kanton kann für die Information zugunsten des öffentlichen Personenverkehrs und des Schienengüterverkehrs Massnahmen ergreifen oder sich an solchen beteiligen.
+
+###### § 10 Ortsverkehr
+
+<sup>1</sup> Der Ortsverkehr fällt in die Zuständigkeit der Gemeinden.
+
+<sup>2</sup> Der Kanton leistet einen Beitrag von 15 bis 25 Prozent der ungedeckten Betriebskosten.
+
+# 3. Finanzierung
+
+###### § 11 Beiträge des Kantons
+
+<sup>1</sup> Die Beiträge des Kantons umfassen:
+
+- 1. Abgeltungen;
+- 2. Beiträge à fonds perdu;
+- 3. verzinsliche oder zinslose Darlehen;
+- 4. Beteiligungen am Eigenkapital;
+- 5. Eigenleistungen.
+
+###### § 12 Beiträge der Gemeinden
+
+<sup>1</sup> Die durch eine öffentliche Personenverkehrsverbindung erschlossenen Gemeinden haben zusammen einen Drittel an die Aufwendungen zu leisten, welche dem Kanton erwachsen aus:
+
+- 1. Angebotsvereinbarungen im regionalen Personenverkehr (§ 4 Abs. 2) und Personenfernverkehr (§ 4 Abs. 3);
+- 2. seinem Beitrag in den Bahninfrastrukturfonds des Bundes (§ 5 Abs. 1);
+- 3. Beteiligungen an Tarif- oder Verkehrsverbunden (§ 7);
+- 4. weiteren Tarifmassnahmen (§ 8).
+
+<sup>2</sup> Sofern den Gemeinden aus den Angebotsvereinbarungen für den Schienengüterverkehr und den touristischen Verkehr, den Beiträgen an Verkehrsmittel sowie dem Bau oder der Erneuerung von standortgebundenen Anlagen oder Einrichtungen Vorteile erwachsen, haben sie sich mit 30 bis 50 Prozent an den kantonalen Beiträgen zu beteiligen.
+
+###### § 13 Bemessung der Gemeindebeiträge
+
+<sup>1</sup> Die Beiträge gemäss § 12 Abs. 1 werden je zur Hälfte nach dem Verkehrsangebot und der Zahl der Einwohnerinnen und Einwohner im dadurch erschlossenen Gebiet festgelegt. Die Berechnung wird alle zwei Jahre veränderten Verhältnissen angepasst.
+
+<sup>2</sup> Die Beiträge gemäss § 12 Abs. 2 werden nach dem Umfang der Vorteile festgelegt.
+
+###### § 14 Beiträge Dritter
+
+<sup>1</sup> Fördermassnahmen des Kantons, aus denen Nachbargebiete oder weitere Interessierte Nutzen ziehen, setzen in der Regel entsprechende Beiträge der Begünstigten voraus.
+
+# 4. Zuständigkeit
+
+###### § 15 Grosser Rat, Volk
+
+<sup>1</sup> Für Beschlüsse über Infrastrukturbeiträge, Beteiligungen an Unternehmen, Informationsmassnahmen und Beiträge an den Ortsverkehr ist unter Vorbehalt der Finanzkompetenzen des Regierungsrates gemäss § 45 der Kantonsverfassung[^2] und des Volkes gemäss § 23 der Kantonsverfassung der Grosse Rat zuständig.
+
+<sup>2</sup> Der Grosse Rat entscheidet abschliessend über Beiträge an Verkehrsmittel und die Beteiligung des Kantons an Tarif- oder Verkehrsverbunden sowie über weitere kantonale Tarifmassnahmen, soweit nicht der Regierungsrat gemäss § 45 der Kantonsverfassung zuständig ist.
+
+###### § 16 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat ist abschliessend zuständig für Angebotsvereinbarungen und für die Vorfinanzierung von Infrastrukturmassnahmen, welche vom Bund beschlossen worden sind.
+
+<sup>2</sup> Er beschliesst über alle weiteren Fördermassnahmen dieses Gesetzes im Rahmen seiner Finanzkompetenzen gemäss § 45 der Kantonsverfassung.
+
+###### § 17 Departement
+
+<sup>1</sup> Das zuständige Departement des Regierungsrates legt die Gemeindebeiträge gemäss § 13 dieses Gesetzes fest.
+
+*Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3]*
+
+28/2015
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 01.07.2015 | 01.01.2016 | Erstfassung | 28/2015 |
+
+[^1]: SR 742.101
+[^2]: RB 101
+[^3]: In Kraft gesetzt auf den 1. Januar 2016.
