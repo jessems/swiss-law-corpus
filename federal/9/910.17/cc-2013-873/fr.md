@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières dans la production végétale et sur le supplément pour les céréales (Ordonnance sur les contributions à des cultures particulières, OCCP)"
 short: "OCCP"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production végétale
 910.17
 
 (Ordonnance sur les contributions à des cultures particulières, OCCP)
-du 23 octobre 2013. (Etat le 1er janvier 2015)
+du 23 octobre 2013. (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 54, al. 2, 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998
@@ -200,7 +200,7 @@ fourragères:
 d. pour le soja:
 e. pour les féveroles, les pois protéagineux et les lupins destinés à
 l’affouragement (et les mélanges visés à l’art. 4, al. 2):
-f. pour les betteraves sucrières destinées à la fabrication de sucre:
+f.7 pour les betteraves sucrières destinées à la fabrication de sucre:
 Art. 6
 
 700
@@ -208,7 +208,7 @@ Art. 6
 1000
 1000
 1000
-1600
+1800
 
 Surfaces exploitées par tradition
 
@@ -217,22 +217,24 @@ Surfaces exploitées par tradition
 zone limitrophe étrangère sont identiques à ceux qui sont appliqués en Suisse.
 2 Les paiements directs de l’Union européenne (UE) octroyés en vertu du règlement
 
-(CE) no 73/20097 pour des surfaces exploitées par tradition dans la zone limitrophe
+(CE) no 73/20098 pour des surfaces exploitées par tradition dans la zone limitrophe
 étrangère sont soustraits des contributions à des cultures particulières, dans la
 mesure où ils ne sont pas déduits des paiements directs conformément à l’art. 54,
-al. 2, OPD8.
-
+al. 2, OPD9.
 6
 7
-
 8
+
+9
 
 Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2015
 (RO 2015 1745).
+Nouvelle teneur selon le ch. I de l’O du 20 avr. 2016, en vigueur depuis le 1er janv. 2016
+(RO 2016 1273).
 R (CE) no 73/2009 du Conseil du 19 janv. 2009 établissant des règles communes pour les
 régimes de soutien direct dans le cadre de la politique agricole commune et établissant
-certains régimes de soutien en faveur des agriculteurs et modifiant les R (CE) no
-1290/2005, (CE) no 247/2006, (CE) no 378/2007 et abrogeant le R (CE) no 1782/2003,
+certains régimes de soutien en faveur des agriculteurs et modifiant les R (CE)
+no 1290/2005, (CE) no 247/2006, (CE) no 378/2007 et abrogeant le R (CE) no 1782/2003,
 JO L 30 du 19.1.2009, p. 16; modifié en dernier lieu par le règlement (UE) no 517/2013,
 JO L 158 du 10.6.2013, p. 1.
 RS 910.13
@@ -259,7 +261,7 @@ Demandes
 2 La demande doit être déposée à l’autorité désignée par le canton de domicile ou
 
 dans le cas de personnes morales, à l’autorité désignée par le canton d’établissement
-par l’exploitant d’une exploitation au sens de l’art. 6 OTerm9 ou d’une communauté
+par l’exploitant d’une exploitation au sens de l’art. 6 OTerm10 ou d’une communauté
 d’exploitation au sens de l’art. 10 OTerm, qui exploite l’entreprise le 31 janvier.
 3 La demande doit comprendre notamment les indications suivantes:
 
@@ -271,7 +273,7 @@ b.
 
 les données sur l’exploitation et les structures d’exploitation prévues pour le
 1er mai, selon l’ordonnance du 23 octobre 2013 sur les systèmes
-d’information dans le domaine de l’agriculture10;
+d’information dans le domaine de l’agriculture11;
 
 c.
 
@@ -301,7 +303,7 @@ b.
 
 si les demandes qui sont déposées électroniquement peuvent être munies
 d’une signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
-19 décembre 2003 sur la signature électronique11.
+19 décembre 2003 sur la signature électronique12.
 
 Art. 8
 
@@ -312,9 +314,9 @@ Délais de dépôt des demandes et échéances
 demande de contributions à des cultures particulières doit être adressée à
 l’autorité désignée par le canton compétent entre le 15 janvier et le 28 février.
 
-9
 10
 11
+12
 
 4
 
@@ -339,7 +341,7 @@ après le dépôt de la demande, l’exploitant doit l’annoncer par écrit à 
 d’exploitation.
 1bis Si l’exploitant n’est pas en mesure de remplir les exigences relatives aux contri-
 
-butions à des cultures particulières qu’il a demandées, il doit le signaler immédiatement au service cantonal compétent.12
+butions à des cultures particulières qu’il a demandées, il doit le signaler immédiatement au service cantonal compétent.13
 2 Les
 
 changements de surfaces et de cultures principales intervenus après coup
@@ -386,7 +388,7 @@ données doivent correspondre aux versements selon les al. 1 et 2.
 4 L’OFAG contrôle les listes de versement établies par le canton et lui verse le
 
 montant total.
-12
+13
 
 Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3963).
@@ -418,7 +420,7 @@ Principe
 tation et apprécie l’état des cultures avant la récolte.
 2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles13.
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles14.
 3 Les contrôles sont en partie effectués sans préavis.
 
 Art. 15
@@ -459,7 +461,7 @@ l’art. 165d de la loi du 29 avril 1998 sur l’agriculture.
 
 contrôles effectués sur son territoire et sur son activité de surveillance.
 
-13
+14
 
 6
 
@@ -471,7 +473,7 @@ Section 5
 
 Sanctions administratives
 
-Art. 1814
+Art. 1815
 
 Réduction et refus des contributions
 
@@ -481,7 +483,7 @@ Réduction et refus des contributions
 2 Ils établissent un rapport annuel relatif aux décisions de réduction ou de refus de
 
 contributions qu’ils ont prises. L’enregistrement complet dans le système d’information pour les données de contrôles visées à l’art. 165d LAgr tient lieu de rapport.
-Art. 1915
+Art. 1916
 
 Force majeure
 
@@ -512,7 +514,7 @@ surface de l’exploitation.
 où ils ont été constatés.
 4 Les cantons règlent la procédure.
 
-Art. 20 à 2416
+Art. 20 à 2417
 
 Section 6
 
@@ -527,9 +529,9 @@ Exécution
 pas aux cantons.
 2 Il surveille l’exécution dans les cantons.
 
-14
 15
 16
+17
 
 Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3963).
@@ -546,7 +548,7 @@ Promotion de l’agriculture en général
 
 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs17 est
+L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs18 est
 abrogée.
 Art. 27
 
@@ -554,7 +556,7 @@ Dispositions transitoires
 
 1 Les dispositions de l’ordonnance du 7 décembre 1998 sur les contributions à la
 
-culture des champs18 s’appliquent pour les délais des relevés de données et les jours
+culture des champs19 s’appliquent pour les délais des relevés de données et les jours
 de référence en 2014.
 2 En ce qui concerne les sociétés de personnes qui ont obtenu en 2013 des contribu-
 
@@ -566,8 +568,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-17
 18
+19
 
 8
 
@@ -580,7 +582,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 O sur les contributions à des cultures particulières
 
-Annexe19
+Annexe20
 (art. 18, al. 1)
 
 Réduction des contributions à des cultures particulières
@@ -633,7 +635,7 @@ réductions de 25 % au maximum. Il notifie ces décisions à l’OFAG.
 Si les infractions ont lieu de manière intentionnelle ou répétée, les cantons
 peuvent refuser le versement des contributions pendant cinq ans au maximum.
 
-19
+20
 
 Introduite par le ch. II de l’O du 29 oct. 2014 (RO 2014 3963). Mise à jour selon le ch. II
 de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2015 (RO 2015 1745).
@@ -651,7 +653,7 @@ Réduction des contributions
 2.1
 
 Les dispositions selon l’annexe 8, ch. 2.2.1 à 2.2.6 de l’ordonnance du
-23 octobre 2013 sur les paiements directs (OPD)20 s’appliquent pour autant
+23 octobre 2013 sur les paiements directs (OPD)21 s’appliquent pour autant
 que les réductions ne concernent pas ou pas complètement les paiements directs. Si le nombre de points selon l’annexe 8, ch. 2.2 ou 2.3, OPD est de
 110 ou plus, aucune contribution aux cultures particulières n’est versée.
 
@@ -708,7 +710,7 @@ Manquement relatif au point de contrôle
 a. Cultures donnant droit à
 des contributions aux cultures particulières
 
-20
+21
 
 10
 
