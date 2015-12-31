@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45454/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz über die Förderung der Krankenpflege und der
 Betreuung von betagten und pflegebedürftigen Personen *
 (Krankenpflegegesetz)
-Vom 2. Dezember 1979 (Stand 1. Januar 2014)
+Vom 2. Dezember 1979 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 2. Dezember 19791)
 
@@ -859,70 +859,22 @@ g) * die von der Regierung festgelegte Anzahl Ausbildungsplätze für Gesundheit
 17
 
 506.000
-10. Beiträge an die Dienste der Mütter- und Väterberatung *
+10. … *
 Art. 31g *
-Zuständigkeit
-1
-Die Gemeinden sorgen für ein ausreichendes Angebot an Diensten der Mütter- und
-Väterberatung.
-2
-Die Absätze 2 und 3 von Artikel 20 gelten sinngemäss.
+
+…
+
 Art. 31h *
-Beiträge
-1
-Der Kanton und die Gemeinden gewähren den Diensten der Mütter- und Väterberatung mit einem kommunalen Leistungsauftrag Beiträge an die zu erbringenden Leistungen.
-2
-Die zu erbringenden Leistungen sind:
-a)
-Beratung bei der Pflege und Betreuung von Säuglingen und Kleinkindern;
-b)
-Durchführung von Elternbildungskursen.
-3
-Der Kanton und die Gemeinden gewähren den Diensten für jedes am 31. Dezember
-des Vorjahres in Chur oder im Bündner Rheintal wohnhafte Kind im ersten Lebensjahr einen Pauschalbeitrag von 180 Franken beziehungsweise von 360 Franken und
-für jedes am 31. Dezember des Vorjahres in den übrigen Regionen wohnhafte Kind
-im ersten Lebensjahr einen Pauschalbeitrag von 250 Franken beziehungsweise von
-500 Franken. Die Regierung kann den Beitrag der Teuerung anpassen.
-4
-Beitragspflichtig ist die Gemeinde des Wohnsitzes des Kindes.
-5
-Leistungen gemäss Absatz 2 sind für die anspruchsberechtigten Personengruppen
-kostenlos.
+
+…
+
 Art. 31i *
-Anspruch auf Leistungen
-1
-Anspruch auf Leistungen gemäss Artikel 31g Absatz 2 haben:
-a)
-werdende Eltern;
-b)
-Eltern von Säuglingen und Kindern bis zum vollendeten dritten Lebensjahr;
-c)
-elternvertretende Bezugspersonen von Säuglingen und Kindern bis zum
-vollendeten dritten Lebensjahr.
+
+…
+
 Art. 31k *
-Beitragskürzung
-1
-Die Beiträge des Kantons können um 5 bis 30 Prozent gekürzt werden, wenn:
-a)
-die Leistungen nicht gemäss den von der Regierung vorgegebenen Anforderungen an die Strukturqualität erbracht werden;
-b)
-die Kosten und Leistungsdaten unvollständig, fehlerhaft oder verspätet eingereicht werden;
-c)
-anspruchsberechtigten Personen Leistungen vorenthalten werden;
-d)
-Leistungen den anspruchsberechtigten Personengruppen in Rechnung gestellt
-werden;
 
-18
-
-506.000
-e)
-f)
-
-die Beiträge des Kantons und der Gemeinden zu einer Überschreitung der
-gemäss Vorgabe der Regierung maximal zulässigen Reserven führen;
-die von der Regierung erlassenen Vorschriften über die Betriebsführung und
-Rechnungslegung nicht eingehalten werden.
+…
 
 Art. 31bis *
 
@@ -951,8 +903,11 @@ Beteiligung wird von der Regierung festgelegt. Der festgelegte Betrag ist vom Sp
 in Rechnung zu stellen und an die Koordinationsstelle weiterzuleiten. *
 Art. 35 *
 
+18
+
 …
 
+506.000
 Art. 36 *
 Transportdienste, Bewilligung
 1
@@ -960,11 +915,7 @@ Die öffentlichen Spitäler sind in ihrer Region für einen leistungsfähigen No
 2
 Der Notfall- und Krankentransport ausserhalb der Strasse und die Ortung, Rettung
 und Bergung von sich in Gefahr befindenden Personen obliegt den von der Regierung anerkannten privaten und öffentlichen Institutionen des Rettungswesens.
-19
-
-506.000
 3
-
 Der gewerbsmässige Transport von Kranken und Verunfallten bedarf einer Bewilligung.
 Art. 37 *
 
@@ -1001,6 +952,10 @@ Krankentransportes auf der Strasse uneinbringlich, so gehen diese zu Lasten der
 Betriebsrechnung des Spitals der betreffenden Spitalregion.
 2
 Der Kanton kann uneinbringliche Kosten von Such-, Bergungs- und Rettungsaktionen der übrigen beteiligten Organisationen übernehmen.
+
+19
+
+506.000
 Art. 43 *
 
 …
@@ -1008,11 +963,8 @@ Art. 43 *
 12.a Institutionen für Kinder- und Jugendpsychiatrie *
 Art. 44 *
 
-20
-
 …
 
-506.000
 Art. 45 *
 
 …
@@ -1049,8 +1001,15 @@ gemäss Artikel 11 Absatz 3 werden sie zu 100 Prozent angerechnet. Die zeitliche
 Beschränkung gemäss Absatz 1 findet nicht Anwendung.
 Art. 49b *
 
+1)
+
+20
+
 …
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+506.000
 Art. 49c *
 3. Alters- und Pflegeheime und Pflegegruppen
 1
@@ -1060,15 +1019,8 @@ nach In-Kraft-Treten der Teilrevision eine Abrechnung eingereicht wird. Während
 eines Rechtsmittelverfahrens steht diese Frist still.
 Art. 49d *
 
-1)
-
 …
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-21
-
-506.000
 Art. 49e *
 1
 An Bauprojekte, welche vor Inkrafttreten der Teilrevision eine definitive Beitragszusicherung der Regierung erhalten haben, werden Investitionsbeiträge nach bisherigem Recht ausgerichtet.
@@ -1089,6 +1041,19 @@ Kantonsspital Graubünden
 Die Regierung stellt sicher, dass bei den von ihr gewählten Stiftungsratsmitgliedern
 der Stiftung „Kantonsspital Graubünden“ beide Geschlechter vertreten sind.
 
+1)
+
+2)
+
+Mit RB vom 10. Dezember 1979 auf den 1. Januar 1980 in Kraft gesetzt; zur Teilrevision
+vom 24. September 1989, die auf den 1. Januar 1990 in Kraft gesetzt wurde, gehört folgende Übergangsbestimmung: Die Teilrevision wird nach der Annahme durch das Volk von der
+Regierung in Kraft gesetzt. Für Projekte, die nach dem 31. Dezember 1985 angemeldet
+worden sind und keine Bundesbeiträge mehr erhalten, gilt der revidierte Art. 20 Abs. 2, sofern die Projekte zum Zeitpunkt der Inkraftsetzung dieser Bestimmung noch nicht abgeschlossen sind.
+AGS 1964, 537
+
+21
+
+506.000
 12. … *
 Art. 52 *
 
@@ -1099,20 +1064,6 @@ Im ersten Jahr nach dem Inkrafttreten der Teilrevision gelten die Leistungen
 gemäss Artikel 6a Absatz 2 im bisherigen Rahmen als beitragsberechtigt.
 2
 Die Aufteilung des vom Grossen Rat festgelegten Gesamtkredits für gemeinwirtschaftliche Leistungen auf die einzelnen Spitäler erfolgt im ersten Jahr nach dem In krafttreten der Teilrevision gemäss dem von der Regierung im Jahr 2011 angewen deten Schlüssel.
-
-1)
-
-2)
-
-22
-
-Mit RB vom 10. Dezember 1979 auf den 1. Januar 1980 in Kraft gesetzt; zur Teilrevision
-vom 24. September 1989, die auf den 1. Januar 1990 in Kraft gesetzt wurde, gehört folgende Übergangsbestimmung: Die Teilrevision wird nach der Annahme durch das Volk von der
-Regierung in Kraft gesetzt. Für Projekte, die nach dem 31. Dezember 1985 angemeldet
-worden sind und keine Bundesbeiträge mehr erhalten, gilt der revidierte Art. 20 Abs. 2, sofern die Projekte zum Zeitpunkt der Inkraftsetzung dieser Bestimmung noch nicht abgeschlossen sind.
-AGS 1964, 537
-
-506.000
 Art. 53 *
 2. Ausgleich der Investitionsbeiträge an Spitäler
 1
@@ -1129,11 +1080,11 @@ Art. 54 *
 
 1)
 
+22
+
 Übergangsbestimmungen zur Teilrevision vom 31. August 20121)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-23
 
 506.000
 
@@ -1201,8 +1152,6 @@ Beschluss
 27.08.2010
 27.08.2010
 
-24
-
 Inkrafttreten
 01.01.1980
 01.01.1990
@@ -1395,6 +1344,8 @@ eingefügt
 AGS Fundstelle
 -
 
+23
+
 506.000
 Beschluss
 27.08.2010
@@ -1463,6 +1414,8 @@ Beschluss
 16.06.2011
 31.08.2012
 31.08.2012
+
+24
 
 Inkrafttreten
 01.01.2011
@@ -1671,8 +1624,6 @@ geändert
 AGS Fundstelle
 -
 
-25
-
 506.000
 Beschluss
 31.08.2012
@@ -1716,8 +1667,11 @@ Beschluss
 31.08.2012
 28.08.2013
 28.08.2013
-
-26
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.01.2013
@@ -1761,6 +1715,11 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 5 Abs. 1, a)
@@ -1804,6 +1763,11 @@ Art. 52
 Art. 54
 Titel 7.
 Art. 28
+Titel 10.
+Art. 31g
+Art. 31h
+Art. 31i
+Art. 31k
 
 Änderung
 geändert
@@ -1847,9 +1811,20 @@ Titel geändert
 eingefügt
 geändert
 totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+
+25
 
 506.000
 
@@ -1916,6 +1891,8 @@ Art. 18 Abs. 4
 Art. 18a
 Art. 18b
 Art. 18c
+
+26
 
 Beschluss
 02.12.1979
@@ -2109,8 +2086,6 @@ totalrevidiert
 AGS Fundstelle
 -
 
-27
-
 506.000
 Element
 Art. 18d
@@ -2177,10 +2152,8 @@ Art. 31f Abs. 1, e)
 Art. 31f Abs. 1, f)
 Art. 31f Abs. 1, g)
 Titel 10.
+Titel 10.
 Art. 31g
-Art. 31h
-
-28
 
 Beschluss
 16.06.2011
@@ -2247,7 +2220,7 @@ Beschluss
 27.08.2010
 27.08.2010
 31.08.2012
-27.08.2010
+18.11.2014
 27.08.2010
 
 Inkrafttreten
@@ -2315,7 +2288,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2013
-01.01.2011
+01.01.2016
 01.01.2011
 
 Änderung
@@ -2383,15 +2356,23 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
+aufgehoben
 eingefügt
 
 AGS Fundstelle
+2014-031
 -
+
+27
 
 506.000
 Element
+Art. 31g
+Art. 31h
+Art. 31h
 Art. 31i
+Art. 31i
+Art. 31k
 Art. 31k
 Art. 31bis
 Titel 11.
@@ -2433,9 +2414,16 @@ Art. 52
 Art. 53
 Art. 54
 
+28
+
 Beschluss
+18.11.2014
 27.08.2010
+18.11.2014
 27.08.2010
+18.11.2014
+27.08.2010
+18.11.2014
 13.06.2007
 31.08.2012
 28.09.1997
@@ -2477,8 +2465,13 @@ Beschluss
 31.08.2012
 
 Inkrafttreten
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
+01.01.2011
+01.01.2016
 01.01.2008
 01.01.2013
 01.01.1998
@@ -2520,8 +2513,13 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 aufgehoben
 geändert
 totalrevidiert
@@ -2563,6 +2561,8 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2014-031
+2014-031
+2014-031
+2014-031
 -
-
-29

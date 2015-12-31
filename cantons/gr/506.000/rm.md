@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.000"
 title: "Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45454/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45456/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8466"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Lescha per promover la tgira da persunas malsaunas e
 l'assistenza da persunas attempadas e da persunas che
 basegnan tgira * (lescha per promover la tgira da persunas
 malsaunas)
-dals 02-12-1979 (versiun dals 01-01-2014)
+dals 02-12-1979 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 2 da december 19791)
 
@@ -1030,80 +1030,23 @@ relaschà na vegnan betg observadas;
 g) * il dumber fixà da la regenza per plazzas da scolaziun per professiuns dals
 fatgs da sanadad e socials na vegn betg mess a disposiziun.
 
-10. Contribuziuns als servetschs da la cussegliaziun per mammas
-e per babs *
+10. … *
 Art. 31g *
-Cumpetenza
-1
-Las vischnancas procuran per ina purschida suffizienta da servetschs da la
-cussegliaziun per mammas e per babs.
-2
-L'artitgel 20 alineas 2 e 3 vala confurm al senn.
+
+…
+
 Art. 31h *
-Contribuziuns
-1
-Als servetschs da la cussegliaziun per mammas e per babs che han ina incarica da
-prestaziun communala concedan il chantun e las vischnancas contribuziuns a las
-prestaziuns che ston vegnir furnidas.
-2
-Las prestaziuns che ston vegnir furnidas èn:
-a)
-la cussegliaziun per la tgira ed assistenza da poppins e d'uffants pitschens;
-b)
-la realisaziun da curs da furmaziun per geniturs.
-3
-Per mintga uffant che ha abità ils 31 da december da l'onn precedent a Cuira ed en
-la Val dal Rain grischuna concedan il chantun e las vischnancas als servetschs ina
-contribuziun pauschala da 180 francs respectivamain da 360 francs per l'emprim onn
-da vita da quest uffant. Per mintga uffant che ha abità ils 31 da december da l'onn
-precedent en las ulteriuras regiuns concedan il chantun e las vischnancas als
-servetschs ina contribuziun pauschala da 250 francs respectivamain da 500 francs
-per l'emprim onn da vita da quest uffant. La regenza po adattar questa contribuziun a
-la chareschia.
 
-18
-
-506.000
-4
-
-Obligada da pajar questas contribuziuns è la vischnanca da domicil da l'uffant.
-Las prestaziuns tenor l'alinea 2 èn gratuitas per las gruppas da persunas che han il
-dretg da survegnir questas prestaziuns.
-5
+…
 
 Art. 31i *
-Dretg da survegnir prestaziuns
-1
-Il dretg da survegnir prestaziuns tenor l'artitgel 31g alinea 2 han:
-a)
-geniturs vegnints;
-b)
-geniturs da poppins e d'uffants fin ch'il terz onn da vegliadetgna è cumplenì;
-c)
-persunas da referiment che remplazzan ils geniturs da poppins e d'uffants fin
-ch'il terz onn da vegliadetgna è cumplenì.
+
+…
+
 Art. 31k *
-Reducziun da las contribuziuns
-1
-Las contribuziuns dal chantun pon vegnir reducidas per 5 fin 30 pertschient, sche:
-a)
-las prestaziuns na vegnan betg furnidas tenor las pretensiuns a la qualitad da la
-structura che la regenza ha fixà;
-b)
-ils custs e las datas da las prestaziuns vegnan inoltrads en moda incumpletta,
-incorrecta u memia tard;
-c)
-prestaziuns vegnan refusadas a persunas che han il dretg da survegnir talas;
-d)
-prestaziuns vegnan messas a quint a gruppas da persunas che han il dretg da
-survegnir talas;
-e)
-las contribuziuns dal chantun e da las vischnancas chaschunan che las
-reservas, ch'èn maximalmain permessas tenor las directivas da la regenza,
-vegnan surpassadas;
-f)
-las prescripziuns davart la gestiun e davart la contabilitad che la regenza ha
-relaschà na vegnan betg observadas.
+
+…
+
 Art. 31bis *
 
 …
@@ -1116,14 +1059,14 @@ Cun coordinar, cun survegliar e cun conceder contribuziuns ad organisaziuns ed a
 persunas ch'èn activas en ils servetschs da salvament garantescha il chantun che
 persunas disgraziadas, malsaunas u en privel vegnian salvadas en moda uschè
 optimala e svelta sco pussaivel.
+
+18
+
+506.000
 Art. 33 *
 Concept da salvament
 1
 La regenza relascha in concept davart l'organisaziun dal servetsch da salvament.
-
-19
-
-506.000
 Art. 34 *
 Coordinaziun
 1
@@ -1175,13 +1118,13 @@ La regenza po approvar l'access da regiuns d'ospital ad in post da coordinaziun
 extrachantunal, sche quai para d'esser cunvegnent per ademplir la finamira dal
 servetsch da salvament en il chantun. Ils custs correspundents van a quint dal
 chantun.
-Art. 39 *
+19
 
-20
+506.000
+Art. 39 *
 
 …
 
-506.000
 Art. 40 *
 Indemnisaziun da disponibladad
 1
@@ -1236,9 +1179,9 @@ Art. 49 *
 
 1)
 
-Las midadas dal dretg vertent na vegnan betg inditgadas.
+20
 
-21
+Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 506.000
 Art. 49a *
@@ -1288,8 +1231,6 @@ Art. 51 *
 
 2)
 
-22
-
 …
 
 messa en vigur cun CR dals 10 da december 1979 per il 1. da schaner 1980; tar la revisiun
@@ -1300,6 +1241,8 @@ parziala suenter l'acceptaziun tras il pievel. Per projects ch'èn vegnids annun
 l'art. 20 al. 2 revedì, sch'ils projects n'èn anc betg terminads il mument da l'entrada en vigur
 da questa disposiziun.
 CUL 1964, 537
+
+21
 
 506.000
 Art. 51a *
@@ -1347,12 +1290,12 @@ Art. 54 *
 
 1)
 
+22
+
 Disposiziuns transitoricas tar la revisiun parziala dals 31 d'avust
 20121)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
-
-23
 
 506.000
 
@@ -1420,8 +1363,6 @@ Conclus
 27-08-2010
 27-08-2010
 
-24
-
 Entrada en vigur
 01-01-1980
 01-01-1990
@@ -1614,6 +1555,8 @@ integraziun
 Publicaziun en la CUL
 -
 
+23
+
 506.000
 Conclus
 27-08-2010
@@ -1682,6 +1625,8 @@ Conclus
 16-06-2011
 31-08-2012
 31-08-2012
+
+24
 
 Entrada en vigur
 01-01-2011
@@ -1890,8 +1835,6 @@ midada
 Publicaziun en la CUL
 -
 
-25
-
 506.000
 Conclus
 31-08-2012
@@ -1935,8 +1878,11 @@ Conclus
 31-08-2012
 28-08-2013
 28-08-2013
-
-26
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 
 Entrada en vigur
 01-01-2013
@@ -1980,6 +1926,11 @@ Entrada en vigur
 01-01-2013
 01-01-2014
 01-01-2014
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 Art. 5 al. 1, a)
@@ -2023,6 +1974,11 @@ Art. 52
 Art. 54
 Titel 7.
 Art. 28
+Titel 10.
+Art. 31g
+Art. 31h
+Art. 31i
+Art. 31k
 
 Modificaziun
 midada
@@ -2066,9 +2022,20 @@ midada dal titel
 integraziun
 midada
 revisiun totala
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+
+25
 
 506.000
 
@@ -2135,6 +2102,8 @@ Art. 18 al. 4
 Art. 18a
 Art. 18b
 Art. 18c
+
+26
 
 Conclus
 02-12-1979
@@ -2328,8 +2297,6 @@ revisiun totala
 Publicaziun en la CUL
 -
 
-27
-
 506.000
 Element
 Art. 18d
@@ -2396,10 +2363,8 @@ Art. 31f al. 1, e)
 Art. 31f al. 1, f)
 Art. 31f al. 1, g)
 Titel 10.
+Titel 10.
 Art. 31g
-Art. 31h
-
-28
 
 Conclus
 16-06-2011
@@ -2466,7 +2431,7 @@ Conclus
 27-08-2010
 27-08-2010
 31-08-2012
-27-08-2010
+18-11-2014
 27-08-2010
 
 Entrada en vigur
@@ -2534,7 +2499,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2013
-01-01-2011
+01-01-2016
 01-01-2011
 
 Modificaziun
@@ -2602,15 +2567,23 @@ midada
 integraziun
 integraziun
 midada
-integraziun
+aboliziun
 integraziun
 
 Publicaziun en la CUL
+2014-031
 -
+
+27
 
 506.000
 Element
+Art. 31g
+Art. 31h
+Art. 31h
 Art. 31i
+Art. 31i
+Art. 31k
 Art. 31k
 Art. 31bis
 Titel 11.
@@ -2652,9 +2625,16 @@ Art. 52
 Art. 53
 Art. 54
 
+28
+
 Conclus
+18-11-2014
 27-08-2010
+18-11-2014
 27-08-2010
+18-11-2014
+27-08-2010
+18-11-2014
 13-06-2007
 31-08-2012
 28-09-1997
@@ -2696,8 +2676,13 @@ Conclus
 31-08-2012
 
 Entrada en vigur
+01-01-2016
 01-01-2011
+01-01-2016
 01-01-2011
+01-01-2016
+01-01-2011
+01-01-2016
 01-01-2008
 01-01-2013
 01-01-1998
@@ -2739,8 +2724,13 @@ Entrada en vigur
 01-01-2013
 
 Modificaziun
+aboliziun
 integraziun
+aboliziun
 integraziun
+aboliziun
+integraziun
+aboliziun
 aboliziun
 midada
 revisiun totala
@@ -2782,6 +2772,8 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2014-031
+2014-031
+2014-031
+2014-031
 -
-
-29
