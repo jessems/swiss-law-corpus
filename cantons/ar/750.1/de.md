@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/863/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/1027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (kEnG)
 
-vom 24.09.2001 (Stand 01.01.2015)
+vom 24.09.2001 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -83,9 +83,9 @@ beschliesst:
 
 ###### Art. 4 Aufsicht
 
-<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht und dem Departement Bau und Umwelt die Aufsicht über den Vollzug der bundesrechtlichen und kantonalen Energiegesetzgebung.
+<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht und dem Departement Bau und Volkswirtschaft die Aufsicht über den Vollzug der bundesrechtlichen und kantonalen Energiegesetzgebung. \*
 
-<sup>2</sup> Das Departement Bau und Umwelt kann Weisungen erlassen.
+<sup>2</sup> Das Departement Bau und Volkswirtschaft kann Weisungen erlassen. \*
 
 ###### Art. 5 Vollzug
 
@@ -109,7 +109,7 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug können die zuständigen Behörden öffentlich-rechtliche Körperschaften, Private oder private Organisationen beiziehen und diesen namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft periodisch deren Tätigkeit.
 
-<sup>2</sup> Der Beizug von öffentlich-rechtlichen Körperschaften, Privaten oder privaten Organisationen durch das Amt für Umwelt bedarf der Genehmigung durch das Departement Bau und Umwelt.
+<sup>2</sup> Der Beizug von öffentlich-rechtlichen Körperschaften, Privaten oder privaten Organisationen durch das Amt für Umwelt bedarf der Genehmigung durch das Departement Bau und Volkswirtschaft. \*
 
 <sup>3</sup> Der Regierungsrat kann ein System der privaten Kontrolle einrichten, durch welches Dritte befugt werden, durch ihre Unterschrift auf dem Nachweis oder durch einen Bericht zu bestätigen, dass die massgebenden Bestimmungen beim Projekt (Projektkontrolle) und bei der Ausführung (Ausführungskontrolle) eingehalten wurden.
 
@@ -219,11 +219,11 @@ beschliesst:
 
 ###### Art. 12f \* Grossverbraucher
 
-<sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh können vom Departement Bau und Umwelt verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren.
+<sup>1</sup> Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh können vom Departement Bau und Volkswirtschaft verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren. \*
 
-<sup>2</sup> Abs. 1 gilt nicht für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe Verbrauchsziele einzuhalten, welche das Departement Bau und Umwelt für die Entwicklung des Energieverbrauchs vorgibt. In diesem Fall können Grossverbraucher von der Einhaltung von Vorschriften nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten.
+<sup>2</sup> Abs. 1 gilt nicht für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe Verbrauchsziele einzuhalten, welche das Departement Bau und Volkswirtschaft für die Entwicklung des Energieverbrauchs vorgibt. In diesem Fall können Grossverbraucher von der Einhaltung von Vorschriften nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten. \*
 
-<sup>3</sup> Das Departement Bau und Umwelt schliesst Vereinbarungen nach Abs. 2 ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+<sup>3</sup> Das Departement Bau und Volkswirtschaft schliesst Vereinbarungen nach Abs. 2 ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten werden. \*
 
 ###### Art. 12g \* Gebäudeenergieausweis
 
@@ -247,7 +247,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Umwelt informiert und berät die Öffentlichkeit sowie die Behörden über die Sicherstellung einer wirtschaftlichen und umweltverträglichen Energieversorgung, die Möglichkeiten einer sparsamen und rationellen Energieverwendung sowie über die Nutzung erneuerbarer Energien.
 
-<sup>2</sup> Es kann gemäss den Weisungen des Departements Bau und Umwelt private Fachleute oder Organisationen zur Mitarbeit beiziehen.
+<sup>2</sup> Es kann gemäss den Weisungen des Departements Bau und Volkswirtschaft private Fachleute oder Organisationen zur Mitarbeit beiziehen. \*
 
 ###### Art. 18 Förderprogramme
 
@@ -261,7 +261,7 @@ beschliesst:
 
 Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektive nach der absetzbaren Energiemenge. Die Beitragshöhe kann zur Vereinfachung aufgrund von Flächen oder der installierten Leistung bestimmt werden.
 
-<sup>2</sup> Das Departement Bau und Umwelt erarbeitet die Förderprogramme. Der Regierungsrat beschliesst die Förderprogramme und entscheidet über Förderleistungen im Einzelfall. \*
+<sup>2</sup> Das Departement Bau und Volkswirtschaft erarbeitet die Förderprogramme. Der Regierungsrat beschliesst die Förderprogramme und entscheidet über Förderleistungen im Einzelfall. \*
 
 <sup>3</sup> Auf Förderleistungen besteht kein Anspruch.
 
@@ -287,9 +287,9 @@ Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektiv
 
 ###### Art. 20 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen des Amtes für Umweltschutz und der Gemeinderäte kann an das Departement Bau und Umwelt rekurriert werden. Gegen Rechtsmittelentscheide des Departements Bau und Umwelt kann Beschwerde an das Verwaltungsgericht erhoben werden.
+<sup>1</sup> Gegen Verfügungen des Amtes für Umwelt und der Gemeinderäte kann an das Departement Bau und Volkswirtschaft rekurriert werden. Gegen Rechtsmittelentscheide des Departements Bau und Volkswirtschaft kann Beschwerde an das Obergericht erhoben werden. \*
 
-<sup>2</sup> Gegen erstinstanzliche Verfügungen des Departements Bau und Umwelt kann an den Regierungsrat rekurriert werden.
+<sup>2</sup> Gegen erstinstanzliche Verfügungen des Departements Bau und Volkswirtschaft kann an den Regierungsrat rekurriert werden. \*
 
 ###### Art. 21 Gebühren
 
@@ -382,6 +382,16 @@ Lf. Nr. / Abl. 761
 | 21.02.2011 | 01.01.2012 | Art. 23 Abs. 1 | geändert | 1196 / 2011, S. 248 |
 | 16.06.2014 | 01.01.2015 | Art. 18a Abs. 2 | geändert | 1266 / 2014, S. 688 |
 | 16.06.2014 | 01.01.2015 | Art. 18a Abs. 3 | geändert | 1266 / 2014, S. 688 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12f Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12f Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12f Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 17 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 18 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 20 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -391,6 +401,8 @@ Lf. Nr. / Abl. 761
 | Art. 3 | 21.02.2011 | 01.01.2012 | Titel geändert | 1196 / 2011, S. 248 |
 | Art. 3a | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 3b | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 5 Abs. 1, a) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 5 Abs. 1, b) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
@@ -400,6 +412,7 @@ Lf. Nr. / Abl. 761
 | Art. 5 Abs. 1, f) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 5 Abs. 1, g) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 6 | 26.06.2006 | 01.10.2006 | Titel geändert | 943 / 2006, S. 122 |
+| Art. 6 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 6 Abs. 4 | 26.06.2006 | 01.10.2006 | eingefügt | 943 / 2006, S. 122 |
 | Titel 2. | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 9 | 21.02.2011 | 01.01.2012 | Titel geändert | 1196 / 2011, S. 248 |
@@ -426,10 +439,14 @@ Lf. Nr. / Abl. 761
 | Art. 12e | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Titel 2c. | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 12f | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 12f Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12f Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12f Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12g | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 13 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
 | Art. 15 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
 | Art. 16 | 21.02.2011 | 01.01.2012 | aufgehoben | 1196 / 2011, S. 248 |
+| Art. 17 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 18 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 18 Abs. 1, a) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 18 Abs. 1, b) | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
@@ -437,9 +454,12 @@ Lf. Nr. / Abl. 761
 | Art. 18 Abs. 1, d) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 18 Abs. 1, e) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 18 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
+| Art. 18 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 18a | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 18a Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 18a Abs. 3 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 20 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 20 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 23 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 25 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
