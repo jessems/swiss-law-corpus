@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "VIII D/13/2"
-title: "Vollziehungsverordnung zum kantonalen Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
+title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-09-23"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1705/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/1852/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ VIII D/13/2
 
 Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
 
-Vom 27.11.2007 (Stand 23.09.2014)
+(Ergänzungsleistungsverordnung, ELV)
+
+Vom 27.11.2007 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -23,15 +25,19 @@ verordnet:
 
 # 1. Leistungen bei stationärer Betreuung
 
-###### Art. 1 \* Begrenzung der Kosten in der stationären Altersbetreuung
+###### Art. 1 \* Begrenzung der Kosten stationärer Betreuung \*
 
-<sup>1</sup> Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. Über die Begründetheit allfälliger Taxerhöhungen entscheidet das Departement.
+<sup>1</sup> Bei Aufenthalt in einem Alters- oder Pflegeheim gelangen höchstens die Ansätze gemäss Anhang 1 zur Anrechnung. \*
+
+<sup>2</sup> Bei Aufenthalt von Kindern und Jugendlichen in Pflegefamilien oder Pflegeplätzen gelangen inner- sowie ausserkantonal höchstens die Tagestaxen gemäss Anhang 1 zur Anrechnung. \*
+
+<sup>3</sup> Über Taxerhöhungen entscheidet jeweils das Departement. \*
 
 ###### Art. 2 Persönliche Auslagen für Heimbewohner
 
 <sup>1</sup> Bei Aufenthalt in einem Alters-, Pflege- oder Invalidenheim werden als Beiträge pro Jahr für persönliche Auslagen 5448 Franken anerkannt. \*
 
-<sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget). \*
+<sup>2</sup> Für Kinder und Jugendliche werden die persönlichen Auslagen gemäss Anhang 1 bis maximal 5448 Franken pro Jahr bedarfsgerecht festgesetzt (Nebenkostenbudget). \*
 
 # 2. Krankheits- und Behinderungskosten
 
@@ -229,13 +235,13 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-# A1. Anhang 1: Maximal tägliche EL-Leistungen
+# A1. Anhang 1: Maximale EL-Beiträge \*
 
-###### Art. A1-1 \*
+###### Art. A1-1 \* Stationäre Betreuung in Alters- und Pflegeheimen \*
 
 <sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
 
-- a. Pension
+- a. \* Pension
 - b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
 - c. KLV (Pflege)
   -  Stufe 1
@@ -245,9 +251,29 @@ verordnet:
 
 <sup>2</sup> Dabei gilt:
 
-- 1. Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag (90.55 Fr.). Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
-- 2. Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (Stand 8/12 99,0 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als 5 Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
+- 1. \* Bei der Berechnung der EL werden grundsätzlich diejenigen plausibilisierten Pensionstaxen übernommen, die im jeweiligen Heim im Jahr 2005 Gültigkeit hatten, jedoch höchstens bis zum Maximalbetrag (92.85 Fr.). Spätere Taxerhöhungen bis zum Maximalbeitrag sind nur massgebend, soweit sie vom Departement als begründet erachtet wurden.
+- 2. \* Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
 - 3. Beiträge an die berechtigten Pflegekosten werden nur ausgerichtet, soweit die Krankenversichererbeiträge diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG). Als berechtigt gelten die effektiven Pflegekosten bis zum Maximalwert von 0.84 Franken je Pflegeminute.
+
+###### Art. A1-2 \* Betreuung von Kindern und Jugendlichen
+
+<sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
+
+- a. bei Pflegefamilien
+- b. bei Fachpflegefamilien
+- c. bei SOS- und Kontaktpflegeplätzen
+
+<sup>2</sup> Die persönlichen Auslagen pro Monat betragen bei Aufenthalt in Pflege- und Fachpflegefamilien:
+
+- a. bis zum 12. Altersjahr
+- b. ab dem 12. Altersjahr
+
+<sup>3</sup> Bei Aufenthalt in SOS- und Kontaktpflegeplätzen betragen die persönlichen Auslagen gemäss separatem Nebenkostenbudget:
+
+- a. bis zum 12. Altersjahr
+- b. ab dem 12. Altersjahr
+
+<sup>4</sup> Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege werden pauschal 30 Tage vergütet.
 
 # A2. Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (Art. 20 Abs. 1)
 
@@ -344,6 +370,18 @@ SBE X/6 414
 | 03.07.2014 | 01.01.2014 | Art. 16 Abs. 4 | geändert | SBE 2014 32 |
 | 23.09.2014 | 23.09.2014 | Erlasstitel | geändert | SBE 2014 63 |
 | 23.09.2014 | 23.09.2014 | Ingress | geändert | SBE 2014 63 |
+| 01.12.2015 | 01.01.2016 | Erlasstitel | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 | Sachüberschrift geänd. | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 Abs. 2 | eingefügt | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 1 Abs. 3 | eingefügt | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. 2 Abs. 2 | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Titel A1. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 | Sachüberschrift geänd. | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 1, a. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 2, 1. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-1 Abs. 2, 2. | geändert | SBE 2015 58 |
+| 01.12.2015 | 01.01.2016 | Art. A1-2 | eingefügt | SBE 2015 58 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -352,8 +390,13 @@ SBE X/6 414
 | Erlass | 27.11.2007 | 01.01.2008 | Erstfassung | SBE X/6 414 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Erlasstitel | 23.09.2014 | 23.09.2014 | geändert | SBE 2014 63 |
+| Erlasstitel | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Ingress | 23.09.2014 | 23.09.2014 | geändert | SBE 2014 63 |
 | Art. 1 | 27.05.2008 | 01.07.2008 | totalrevidiert | SBE X/7 524 |
+| Art. 1 | 01.12.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 58 |
+| Art. 1 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. 1 Abs. 2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
+| Art. 1 Abs. 3 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 | Art. 2 Abs. 1 | 23.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
 | Art. 2 Abs. 1, a. | 24.11.2009 | 01.01.2010 | geändert | SBE XI/4 286 |
 | Art. 2 Abs. 1, a. | 07.12.2010 | 01.01.2011 | geändert | SBE XI/8 523 |
@@ -364,6 +407,7 @@ SBE X/6 414
 | Art. 2 Abs. 1, b. | 24.01.2012 | 01.01.2012 | geändert | SBE XII/4 231 |
 | Art. 2 Abs. 1, b. | 23.10.2012 | 01.01.2013 | aufgehoben | SBE XII/5 |
 | Art. 2 Abs. 2 | 29.10.2013 | 01.01.2014 | eingefügt | SBE 2013 39 |
+| Art. 2 Abs. 2 | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. 4 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | SBE XI/8 523 |
 | Art. 5 Abs. 1 | 15.11.2011 | 01.01.2012 | geändert | SBE XII/3 207 |
 | Art. 5 Abs. 2 | 15.11.2011 | 01.01.2012 | geändert | SBE XII/3 207 |
@@ -396,11 +440,17 @@ SBE X/6 414
 | Art. 17 Abs. 4 | 07.12.2010 | 01.01.2011 | eingefügt | SBE XI/8 523 |
 | Art. 18 | 07.12.2010 | 01.01.2011 | totalrevidiert | SBE XI/8 523 |
 | Art. 21 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | SBE XI/8 523 |
+| Titel A1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 | 27.05.2008 | 01.07.2008 | totalrevidiert | SBE X/7 524 |
 | Art. A1-1 | 16.12.2008 | 01.01.2009 | totalrevidiert | SBE XI/1 63 |
 | Art. A1-1 | 24.11.2009 | 01.01.2010 | totalrevidiert | SBE XI/4 286 |
 | Art. A1-1 | 15.11.2011 | 01.01.2012 | totalrevidiert | SBE XII/3 207 |
 | Art. A1-1 | 24.01.2012 | 01.01.2012 | totalrevidiert | SBE XII/4 231 |
 | Art. A1-1 | 23.10.2012 | 01.01.2013 | totalrevidiert | SBE XII/5 |
+| Art. A1-1 | 01.12.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 58 |
+| Art. A1-1 Abs. 1, a. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. A1-1 Abs. 2, 1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. A1-1 Abs. 2, 2. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
+| Art. A1-2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 
 [^1]: GS VIII D/13/1
