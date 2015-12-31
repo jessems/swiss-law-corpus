@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/712"
 title: "Verordnung vom 23. Oktober 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL)"
 short: "VKKL"
 lang: "de"
-version: "2014-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20140423/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20140423-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/712/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-712-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ auf Landwirtschaftsbetrieben
 910.15
 
 (VKKL)
-vom 23. Oktober 2013 (Stand am 1. Januar 2014)
+vom 23. Oktober 2013 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 20051,
@@ -27,6 +27,7 @@ die Artikel 177 und 181 Absatz 1bis des Landwirtschaftsgesetzes
 vom 29. April 19984
 und auf Artikel 53 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19665,
 verordnet:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -94,7 +95,7 @@ SR 814.201
 
 910.15
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
 h.
 
@@ -146,8 +147,7 @@ Bewirtschafters nicht erforderlich ist;
 b.
 
 Grundkontrollen der folgenden Direktzahlungsarten:
-1. Biodiversitätsbeiträge für die Qualität der Stufen II und III sowie für
-die Vernetzung,
+1.16 Biodiversitätsbeiträge der Qualitätsstufe II und für die Vernetzung,
 2. Landschaftsqualitätsbeitrag,
 3. Ressourceneffizienzbeiträge.
 
@@ -158,12 +158,15 @@ beiträge sind unangemeldet durchzuführen.
 13
 14
 15
+16
 
 2
 
 SR 910.13
 SR 910.17
 SR 916.310
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4517).
 
 Koordination der Kontrollen auf Landwirtschaftsbetrieben. V
 
@@ -202,13 +205,15 @@ nicht kontrolliert werden konnten.
 
 Absatz 1 werden Kontrollen auf nach dem Zufallsprinzip ausgewählten Betrieben
 durchgeführt.
-3 Für die Biodiversitätsbeiträge für die Qualität der Stufen II und III werden jährlich
+3 Für die Biodiversitätsbeiträge
 
-bei mindestens 1 Prozent der angemeldeten Betriebe Kontrollen nach den Absätzen 1 und 2 durchgeführt. Dabei wird die Einhaltung der Bewirtschaftungsauflagen
-auf einer Auswahl der angemeldeten Flächen überprüft.
+der Qualitätsstufe II werden jährlich bei mindestens
+1 Prozent der angemeldeten Betriebe Kontrollen nach den Absätzen 1 und 2 durchgeführt. Dabei wird die Einhaltung der Bewirtschaftungsauflagen auf einer Auswahl
+der angemeldeten Flächen überprüft.17
+
 4 Bei Betrieben, deren Produkte gemäss der Bio-Verordnung vom 22. September
 
-199716 zertifiziert werden, muss bei der Festlegung der Grundkontrollen nach Artikel 3 und der zusätzlichen Kontrollen nach den Absätzen 1 und 2 zusätzlich Artikel 30 der Bio-Verordnung berücksichtigt werden.
+199718 zertifiziert werden, muss bei der Festlegung der Grundkontrollen nach Artikel 3 und der zusätzlichen Kontrollen nach den Absätzen 1 und 2 zusätzlich Artikel 30 der Bio-Verordnung berücksichtigt werden.
 Art. 5
 
 Regelung für kleine Betriebe sowie für Fisch- und Bienenhaltungen
@@ -226,29 +231,28 @@ zugsbehörde oder eine privatrechtliche Stelle Kontrollen durch, so ist die Zusa
 Vertrag zu regeln. Die kantonale Vollzugsbehörde hat die Einhaltung der Vertragsbestimmungen zu überwachen und sicherzustellen, dass die Vorgaben des Bundes
 zur Durchführung der Kontrollen eingehalten werden.
 
-16
+17
+18
 
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4517).
 SR 910.18
 
 3
 
 910.15
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
 2 Privatrechtliche Stellen müssen gestützt auf die Akkreditierungs- und Bezeich-
 
-nungsverordnung vom 17. Juni 199617 nach der Norm «SN EN ISO/IEC 17020
-Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»18 akkreditiert sein. Dies gilt nicht für die Kontrolle der Flächendaten, der Einzelkulturbeiträge sowie der folgenden Direktzahlungsarten:
+nungsverordnung vom 17. Juni 199619 nach der Norm «SN EN ISO/IEC 17020
+Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»20 akkreditiert sein. Dies gilt nicht für die Kontrolle der Flächendaten, der Einzelkulturbeiträge sowie der folgenden Direktzahlungsarten:
 a.
 
 Beitrag für die extensive Produktion von Getreide, Sonnenblumen, Leguminosen und Raps;
 
-b.
-
-Biodiversitätsbeiträge für die Qualität der Stufen II und III sowie für die
-Vernetzung;
-
+b. 21 Biodiversitätsbeiträge der Qualitätsstufe II und für die Vernetzung;
 c.
 
 Landschaftsqualitätsbeitrag;
@@ -257,12 +261,7 @@ d.
 
 Ressourceneffizienzbeiträge.
 
-3 Kontrollen der für den Beitrag für biologische Landwirtschaft spezifischen Anfor-
-
-derungen müssen von einer akkreditierten Zertifizierungsstelle nach den Artikeln 28
-und 29 der Bio-Verordnung vom 22. September 199719 durchgeführt werden. Dies
-gilt auch für die Kontrollen auf Betrieben mit einem Beitrag für biologische Landwirtschaft, deren Produkte jedoch nicht gemäss der Bio-Verordnung zertifiziert
-werden.
+3 … 22
 4 Massgebend sind zudem allfällige weitere Bestimmungen zur Akkreditierung in
 
 den für den jeweiligen Bereich relevanten rechtlichen Grundlagen.
@@ -296,33 +295,36 @@ wann sie die Kontrollen durchführen muss.
 4 Die Kontrollkoordinationsstelle führt eine Liste der Vollzugsbehörden und ihrer
 
 Zuständigkeitsbereiche.
+Art. 8
 
-17
-18
+Aufgaben des Bundes
+
+Das Bundesamt für Landwirtschaft überwacht den Vollzug dieser Verordnung in
+Zusammenarbeit mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen, dem Bundesamt für Umwelt und der Bundeseinheit für die Lebensmittelkette.
 19
+20
+21
+22
 
 4
 
 SR 946.512
 Die aufgeführte Norm kann eingesehen und bezogen werden bei der Schweizerischen
 Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-SR 910.18
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4517).
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4517).
 
 Koordination der Kontrollen auf Landwirtschaftsbetrieben. V
 
-Art. 8
+Art. 9
 
 910.15
 
-Aufgaben des Bundes
-
-Das Bundesamt für Landwirtschaft überwacht den Vollzug dieser Verordnung in
-Zusammenarbeit mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen, dem Bundesamt für Umwelt und der Bundeseinheit für die Lebensmittelkette.
-Art. 9
-
 Aufhebung und Änderung anderer Erlasse
 
-1 Die Kontrollkoordinationsverordnung vom 26. Oktober 201120 wird aufgehoben.
+1 Die Kontrollkoordinationsverordnung vom 26. Oktober 201123 wird aufgehoben.
 2 Die Änderung anderer Erlasse wird in Anhang 3 geregelt.
 
 Art. 10
@@ -331,7 +333,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
-20
+23
 
 [AS 2011 5297, 2012 6407 Anhang 2 Ziff. 1]
 
@@ -339,9 +341,9 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 910.15
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
-Anhang 1
+Anhang 124
 (Art. 2 Abs. 1 und 3 Abs. 1)
 
 Bereiche, die Grundkontrollen unterzogen werden,
@@ -359,7 +361,7 @@ betrieben
 Primärproduktion
 
 Verordnung vom 23. November
-200521 über die Primärproduktion
+200525 über die Primärproduktion
 
 4
 
@@ -380,7 +382,7 @@ Milchproduktion
 
 Verordnung über die Primärproduktion
 Milchprüfungsverordnung vom
-20. Oktober 201022
+20. Oktober 201026
 
 4
 
@@ -389,7 +391,7 @@ Milchprüfungsverordnung vom
 1.4 Tierarzneimittel
 
 Tierarzneimittelverordnung vom
-18. August 200423
+18. August 200427
 
 4
 
@@ -398,7 +400,7 @@ Tierarzneimittelverordnung vom
 1.5 Tiergesundheit und Tierseuchen
 
 Tierseuchenverordnung vom
-27. Juni 199524
+27. Juni 199528
 
 4
 
@@ -407,9 +409,9 @@ Tierseuchenverordnung vom
 1.6 Tierverkehr und Rindviehbestände*
 
 TVD-Verordnung vom
-26. Oktober 201125
+26. Oktober 201129
 Direktzahlungsverordnung vom
-23. Oktober 201326 (DZV)
+23. Oktober 201330 (DZV)
 
 4
 
@@ -422,26 +424,29 @@ Bedingung für Beiträge zur
 Erhaltung der Freibergerrasse)
 
 Tierschutzverordnung vom
-23. April 200827
+23. April 200831
 DZV
 Tierzuchtverordnung vom
-31. Oktober 201228
+31. Oktober 201232
 
 4
 
 8
 
-21
-22
-23
 24
 25
 26
 27
 28
+29
+30
+31
+32
 
 6
 
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4517).
 SR 916.020
 SR 916.351.0
 SR 812.212.27
@@ -471,7 +476,7 @@ und flüssiges Gärgut nach
 Art. 28 Abs. 2 Bst. b)
 
 Gewässerschutzverordnung
-vom 28. Oktober 199829
+vom 28. Oktober 199833
 
 4
 
@@ -537,15 +542,6 @@ DZV
 
 8
 
-3.7 Biodiversitätsbeiträge:
-Qualität der Stufe III*
-
-DZV
-
-8
-
-–
-
 3.8 Biodiversitätsbeiträge:
 Vernetzung*
 
@@ -593,7 +589,9 @@ DZV
 
 –
 
-29
+3.7 …
+
+33
 
 SR 814.201
 
@@ -603,7 +601,7 @@ SR 814.201
 
 Bereich
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
 Verordnung
 
@@ -650,7 +648,7 @@ DZV
 3.17 Einzelkulturbeiträge*
 
 Einzelkulturbeitragsverordnung
-vom 23. Oktober 201330
+vom 23. Oktober 201334
 
 4
 
@@ -658,7 +656,7 @@ vom 23. Oktober 201330
 
 * Siehe Anweisungen zu den Grundkontrollen in Anhang 2.
 
-30
+34
 
 8
 
@@ -668,7 +666,7 @@ SR 910.17
 
 Koordination der Kontrollen auf Landwirtschaftsbetrieben. V
 
-Anhang 2
+Anhang 235
 (Art. 2 Abs. 2)
 
 Anweisungen zu den Grundkontrollen der Tierbestände,
@@ -696,32 +694,47 @@ umfasst alle oder einen Teil der für diesen Beitrag angemeldeten Flächen.
 3. Grundkontrollen der Biodiversitätsförderflächen (BFF)
 3.1 BFF mit Qualitätsbeitrag der Stufe I: Die Einhaltung der Bedingungen und
 Bewirtschaftungsauflagen ist vor Ort zu überprüfen. Die Überprüfung erfolgt auf
-einer Auswahl von Flächen für jeden BFF-Typ nach Artikel 52 der Direktzahlungsverordnung vom 23. Oktober 201331.
+einer Auswahl von Flächen für jeden BFF-Typ nach Artikel 52 der Direktzahlungsverordnung vom 23. Oktober 201336.
 3.2 BFF mit Qualitätsbeitrag der Stufe II: Die Qualität aller für diesen Beitrag
 angemeldeten Flächen ist vor Ort zu beurteilen.
-3.3 BFF mit Qualitätsbeitrag der Stufe III: Die Qualität aller für diesen Beitrag
-angemeldeten Flächen ist vor Ort zu beurteilen.
-3.4 BFF mit Vernetzungsbeitrag: Die Einhaltung der Bedingungen und Bewirtschaftungsauflagen ist vor Ort zu überprüfen. Die Überprüfung erfolgt auf allen für
-diesen Beitrag angemeldeten Flächen.
-31
+3.3 …
 
+35
+36
+
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4517).
 SR 910.13
 
 9
 
 910.15
 
-Landwirtschaft
+Förderung der Landwirtschaft im Allgemeinen
 
+3.4 BFF mit Vernetzungsbeitrag: Die Einhaltung der Bedingungen und Bewirtschaftungsauflagen ist vor Ort zu überprüfen. Die Überprüfung erfolgt auf allen für
+diesen Beitrag angemeldeten Flächen.
+
+10
+
+Koordination der Kontrollen auf Landwirtschaftsbetrieben. V
+
+910.15
 Anhang 3
 (Art. 9 Abs. 2)
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…32
+…37
 
-32
-
-10
+37
 
 Die Änderungen können unter AS 2013 3867 konsultiert werden.
+
+11
+
+910.15
+
+12
+
+Förderung der Landwirtschaft im Allgemeinen
