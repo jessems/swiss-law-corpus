@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/181190/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/181191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
 
 312.11 Vollzugsverordnung zum Gesetz über die Volksschule (Volksschulverordnung, VSV) 24
-vom 1. Juli 2003 1
+vom 01. Juli 2003 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 76 des Gesetzes vom 17. April 2002
 über die Volksschule (Volksschulgesetz) 2 und von Art. 26 des Gesetzes vom 17. April 2002 über das Bildungswesen
@@ -351,11 +351,7 @@ Fach / Klasse
 
 3.
 
-4.
-
 1.
-
-1
 
 1
 
@@ -380,42 +376,35 @@ Sprachen:
 
 4
 
-4
-
 5.5
 
 5.5
 
 5.5
-
-5.5
-
-3
-
-3
 
 – Englisch
+
+3
+
 – Französisch
 4.
 
 Mathematik
 
-5.5
-
-5.5
-
-5.5
-
-5.5
-
 5.
 
 Gestalten / Musik / Bewegung
-}6
+– Bildnerisches Gestalten
+
+5.5
+
+5.5
+
+5.5
 
 }6
 
-2
+}6
 
 2
 
@@ -423,19 +412,11 @@ Gestalten / Musik / Bewegung
 
 2
 
-2
-
 – Technisches Gestalten
 
 2
 
-2
-
-– Bildnerisches Gestalten
-
 – Sport
-
-3
 
 3
 
@@ -451,11 +432,7 @@ Lektionen je Woche
 
 28
 
-28
-
 zusätzliche individuelle Förderung gemäss § 28 maximal
-
-2
 
 2
 
@@ -466,8 +443,6 @@ zusätzliche individuelle Förderung gemäss § 28 maximal
 zusätzliche konfessioneller Religionsunterricht gemäss § 10 maximal
 
 1
-
-2
 
 2
 
@@ -544,109 +519,119 @@ Fachbereich
 
 2. Klasse
 
-3. Klasse
-
 Pflichtfach
 
 Pflichtfach
 
-– Lebenskunde, Beruf und Wirtschaft,
-Klassenstunde
+Wahlfach
+
+Mensch und Umwelt
+
+2.
+
+–
+
+Lebenskunde, Beruf und Wirtschaft, Klassenstunde
 
 2
 
 2
 
-2
+–
 
-– Geographie, Geschichte und Naturlehre
+Geographie, Geschichte und Naturlehre
 
 6
 
 5
 
-6
+–
 
-Wahlfach
+Hauswirtschaft
 
-Pflichtfach
+–
 
-Mensch und Umwelt
+Tastaturschreiben
 
-– Hauswirtschaft
-– Tastaturschreiben
+–
+
+Informatik
 
 4
 1
-
-– Informatik
-2.
-
 1
 
 Sprachen:
-– Deutsch
 
-4
-
-4
-
-4
-
-– Französisch
-
-3
-
-A: 3
-
-B: 3*
-
-A: 3
-
-– Englisch
-
-3
-
-A: 3
-
-B: 3*
-
-A: 3
-
-– Italienisch
 3.
+
+–
+
+Deutsch
+
+4
+
+4
+
+–
+
+Französisch
+
+3
+
+A: 3
+
+B: 3*
+
+–
+
+Englisch
+
+3
+
+A: 3
+
+B: 3*
+
+–
+
+Italienisch
 
 Gestalten, Musik und Sport
 
 4.
 
-– Musik
+–
+
+Musik
 
 1
 
 2**
 
-– Bildnerisches Gestalten
+–
+
+Bildnerisches Gestalten
 
 2
 
 2**
 
-– Technisches Gestalten
+–
+
+Technisches Gestalten
 
 3
 
 2
 
-– Sport
+–
+
+Sport
 
 3
 
 3***
-
-3***
-
-5
 
 5
 
@@ -658,28 +643,28 @@ A: 31
 
 A: 2
 
-A: 26
-
 B: 33
 
 B: 28
 
 B: 5
 
-B: 20
-
 2
 
 2
 
 Mathematik
-– Mathematik
-– Technisches Zeichnen
+–
+
+Mathematik
+
+–
+
+Technisches Zeichnen
 
 minimale Unterrichtszeit
 
-konfessioneller Religionsunterricht gemäss § 10,
-zusätzlich bis zu
+konfessioneller Religionsunterricht gemäss § 10, zusätzlich bis zu
 *
 
 Wahlpflicht gemäss § 34 Abs. 1
@@ -692,11 +677,9 @@ Wahlpflicht gemäss § 34 Abs. 2
 
 Anrechnung zusätzlicher Sportangebote gemäss § 35a
 
-A/B:
+A / B:
 
 Unterricht in Stammklasse oder Niveaugruppe A beziehungsweise B
-
-2
 
 § 33
 
@@ -908,8 +891,8 @@ Schulweg
 
 1 Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche Verkehrsmittel.
 2 Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides
-
 gemäss Art. 68 Abs. 2 des Volksschulgesetzes 2 den Transport.
+
 III. 24
 A.
 
@@ -984,6 +967,7 @@ Verstärkte sonderpädagogische Massnahmen
 
 1 Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist
 aufgrund der Ermittlung des individuellen Bedarfs über die Anordnung verstärkter sonderpädagogischer Massnahmen zu
+
 entscheiden.
 2 Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
 
@@ -1038,8 +1022,7 @@ Sonderpädagogische Massnahmen
 Heilpädagogische Früherziehung
 1. Angebot
 
-1 In der Heilpädagogischen Früherziehung werden Kinder mit Behinderungen, Entwicklungsstörungen und –
-gefährdungen ab Geburt bis längstens zwei Jahre nach dem Schuleintritt mittels Abklärungen, präventiver und
+1 In der Heilpädagogischen Früherziehung werden Kinder mit Behinderungen, Entwicklungsstörungen und gefährdungen ab Geburt bis längstens zwei Jahre nach dem Schuleintritt mittels Abklärungen, präventiver und
 erzieherischer Unterstützung sowie angemessener Förderung im familiären Kontext behandelt.
 2 Als besondere Therapien werden Logopädie und Psychomotorik angeboten.
 
@@ -1124,7 +1107,7 @@ des Schluckens.
 
 2. Psychomotorik
 
-1 In der Psychomotorik werden psychomotorische Entwicklungsauffälligkeiten, -störungen oder –behinderungen
+1 In der Psychomotorik werden psychomotorische Entwicklungsauffälligkeiten, -störungen oder -behinderungen
 diagnostiziert.
 2 Gestützt auf die Diagnose werden die entsprechenden Massnahmen geplant, durchgeführt und ausgewertet.
 3 Psychomotorik findet einzeln oder in Kleingruppen statt.
@@ -1154,8 +1137,8 @@ Heilpädagogik, Therapie (Logopädie und Psychomotorik) und persönliche Assiste
 1 Die persönliche Assistenz übernimmt Betreuungsaufgaben, die notwendig sind, um der oder dem Lernenden mit
 einer Behinderung die Teilnahme am Unterricht zu ermöglichen. Diese Betreuungsaufgaben umfassen je nach
 persönlichem Bedarf unterrichtsbegleitende, unterstützende oder pflegerische Tätigkeiten.
-
 2 Art und Umfang der persönlichen Assistenz werden im Rahmen des Abklärungsverfahrens festgelegt.
+
 3 Die persönliche Assistenz wird durch Personen ausgeführt, die über die notwendigen Voraussetzungen für ihre
 Tätigkeit verfügen. Sie wird von der Gemeinde angestellt. Die Kosten trägt der Kanton.
 4 Lektionen für die persönliche Assistenz werden bei der Berechnung von verstärkten Massnahmen als halbe
@@ -1248,8 +1231,8 @@ Beurteilung des Arbeits- und Sozialverhaltens 28
 1 Im Arbeitsverhalten werden die Lernziele "selbständig arbeiten", "sorgfältig arbeiten", "sich aktiv am Unterricht
 beteiligen" und "eigene Fähigkeiten realistisch einschätzen" beurteilt.
 2 Im Sozialverhalten werden die Lernziele "mit anderen Zusammenarbeiten", "konstruktiv mit Kritik umgehen",
-
 "respektvoll mit anderen umgehen" und "Regeln einhalten" beurteilt.
+
 3 Die Lernziele im Arbeits- und Sozialverhalten werden mit den Prädikaten "vollumfänglich erfüllt", "mehrheitlich erfüllt",
 "teilweise erfüllt" und "nicht erfüllt" beurteilt.
 4 Die Beurteilung der Schülerinnen und Schüler im Arbeits- und Sozialverhalten erfolgt durch die Klassenlehrperson.
@@ -1299,6 +1282,7 @@ der Promotionsentscheid;
 9.
 
 die Stammklasse und das Niveau der betreffenden Fächer in der Orientierungsschule. 28
+4 Gegen den Promotionsentscheid kann bei der Schulbehörde Einsprache erhoben werden. 30
 
 § 42
 
@@ -1313,7 +1297,6 @@ Einsichtnahme ins Zeugnis
 
 1 Das Zeugnis ist von den Eltern einzusehen, zu unterschreiben und der Klassenlehrperson zurückzugeben.
 2 Die Eltern bestätigen mit ihrer Unterschrift die Einsichtnahme ins Zeugnis, die Teilnahme am Standortgespräch oder
-
 die Kenntnisnahme eines schriftlichen Lernberichts. Eine weitere Bedeutung kommt der Unterschrift nicht zu. 28
 3 Wird die Unterschrift von den Eltern verweigert, ist dies von der Lehrperson mit "Unterschrift verweigert" im Zeugnis
 zu vermerken.
@@ -1341,26 +1324,25 @@ erfolgt mit den Ziffern 6 bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5)
 
 sehr gut
 
-4
-
-genügend
-
-2
-
-schwach
-
 5
 
 gut
+
+4
+
+genügend
 
 3
 
 ungenügend
 
+2
+
+schwach
+
 1
 
 sehr schwach
-
 3 Die Beurteilung des Arbeits- und Sozialverhaltens richtet sich nach § 40.
 
 § 47
@@ -1368,7 +1350,6 @@ sehr schwach
 Fächer ohne Noten
 
 1 Im Zeugnis der Primarschule werden für das Fach Ethik und Religion sowie den konfessionellen Religionsunterricht
-
 keine Beurteilungen ausgewiesen. 28
 2 Im Zeugnis der Orientierungsschule werden für das Fach Lebenskunde / Berufswahl und Wirtschaft sowie den
 konfessionellen Religionsunterricht keine Noten ausgewiesen.
@@ -1409,6 +1390,7 @@ während des Schuljahres, Fremdsprachigkeit, den Besuch des Deutschunterrichts f
 Absenzen
 
 1 In der Primarschule werden entschuldigte und unentschuldigte Absenzen in Anzahl Halbtagen eingetragen. Längere
+
 Abwesenheiten werden in der Rubrik "Bemerkungen" begründet. 28
 2 In der Orientierungsschule werden entschuldigte Absenzen in Anzahl Halbtagen eingetragen, unentschuldigte
 Absenzen in Anzahl Lektionen.
@@ -1426,6 +1408,7 @@ Grundsatz
 
 1 Massgebend für die Promotion ist die Beurteilung der Leistungen in den Promotionsbereichen.
 2 Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes 2 bereitet die Klassenlehrperson vor.
+
 3 Die Klassenlehrperson trägt den Promotionsentscheid am Ende des Schuljahres ins Zeugnis ein.
 
 § 54
@@ -1521,6 +1504,7 @@ Niveau B versetzt.
 Schülerinnen und Schüler, die gemäss § 77 eine integrative Förderung erhalten oder die durch Deutschunterricht für
 Fremdsprachige gefördert werden und die Voraussetzungen für die Promotion nicht erfüllen, können durch Entscheid der
 Klassenlehrperson und der Schulleitung dennoch promovieren.
+
 § 60
 
 Gemeinsame Bestimmungen
@@ -1537,7 +1521,8 @@ Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einverneh
 
 3. Nichtpromotion
 
-1 Wer die Voraussetzung für die Promotion nach § 55 und § 58 nicht erfüllt, wiederholt die Klasse.
+1 Wer die Voraussetzung für die Promotion gemäss § 55 und § 58 nicht erfüllt, wiederholt die Klasse; vorbehalten
+bleiben Ausnahmen gemäss § 56 und § 59. 30
 2 Die 6. Klasse der Primarschule kann nur mit Bewilligung der Schulbehörde wiederholt werden. Eine Wiederholung
 kann bewilligt werden, wenn besondere Umstände, insbesondere längere Krankheit der Schülerin oder des Schülers,
 Zuzug aus anderen Schulverhältnissen oder Fremdsprachigkeit, vorliegen.
@@ -1623,7 +1608,6 @@ berücksichtigen.
 Privatschulen
 
 Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule besucht haben, richtet sich das Verfahren
-
 sinngemäss nach § 63–82.
 2.
 
@@ -1680,7 +1664,6 @@ Orientierungsschule übertreten.
 Zuweisung zu den Stammklassen der Kooperativen Orientierungsschule
 
 1 Für den Eintritt in die Stammklasse A ist in den drei Leistungsbereichen Deutsch mündlich, Deutsch schriftlich sowie
-
 Mensch und Umwelt im Durchschnitt der beiden massgebenden Semesterzeugnisse die Note 4.8 erforderlich. 27
 2 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in die Stammklasse B ein. Vorbehalten bleibt §
 
@@ -1708,26 +1691,34 @@ Die Lehrperson teilt den Eltern ihre Zuweisungsempfehlung schriftlich mit. Der T
 Anmeldung durch die Eltern
 
 Die Eltern melden ihr Kind bis zum Termin gemäss Zeitplan der Übertrittskommission für den von ihnen gewünschten
-
 Schultyp an. Die Anmeldungen werden von der Lehrperson entgegen genommen und an die Schulleitung weitergeleitet.
 § 80
 
 Verfahren bei Uneinigkeit
-1. Unterschiedliche Anmeldung
+1. Einleitung des Verfahrens 30
 
-1 Wenn die Eltern ihr Kind für einen anderen Schultyp anmelden als für den von der Lehrperson empfohlenen
-(Integrierte beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder
-Stammklassenunterschied), wird die Anmeldung von der Schulleitung an das Amt für Volksschulen zuhanden der
-kantonalen Übertrittskommission weitergeleitet.
-2 Der Anmeldung sind die Kopien der Zeugnisse der letzten drei Schuljahre sowie ein Bericht der Lehrperson
+1 Die Anmeldung wird von der Schulleitung an das Amt für Volksschulen zuhanden der kantonalen
+Übertrittskommission weitergeleitet, wenn:
+
+1.
+
+die Eltern ihr Kind für einen anderen Schultyp anmelden als für den von der Lehrperson empfohlenen (Integrierte
+beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder Stammklassenunterschied); oder
+
+2.
+
+die Schulleitung mit der Zuweisungsempfehlung der Lehrperson und der Anmeldung der Eltern nicht einverstanden
+ist.
+
+2 Der Übertrittskommission sind die Kopien der Zeugnisse der letzten drei Schuljahre sowie ein Bericht der Lehrperson
 beizulegen.
 
 § 81
 
 2. kantonale Übertrittskommission
 
-1 Die Übertrittskommission stellt aufgrund der Anhörung der Eltern und der Lehrperson sowie aufgrund eigener
-Abklärungen der Schulleitung einen Zuweisungsantrag.
+1 Die Übertrittskommission stellt der Schulbehörde nach Anhörung der Eltern, der Lehrperson und der Schulleitung
+sowie aufgrund eigener Abklärungen einen Zuweisungsantrag. 30
 2 Die Übertrittskommission kann
 
 1.
@@ -1788,6 +1779,7 @@ Rückmeldegespräche
 Gegen Ende des 1. Semesters führen die Lehrpersonen der 1. Klasse der Orientierungsschule mit den im
 vorangegangenen Schuljahr unterrichtenden Lehrpersonen ein Gespräch über die schulische Entwicklung der
 Schülerinnen und Schüler.
+
 D.
 § 85
 
@@ -1804,7 +1796,6 @@ Wechsel in einem Fach vom Niveau B ins Niveau A
 1. Voraussetzungen
 
 Voraussetzung für ein Gesuch auf probeweisen Wechsel sind gute bis sehr gute Leistungen im betreffenden Fach im
-
 Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
 § 87
 
@@ -1813,15 +1804,16 @@ Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im L
 1 Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats
 November, beim Zeugnistermin im Januar sowie am Ende des Schuljahres mündlich gestellt werden.
 2 Über das Gesuch entscheidet die Klassenlehrperson nach Absprache mit den betroffenen Lehrpersonen.
-3 Wird der probeweise Wechsel abgelehnt, können die Eltern binnen 20 Tagen nach erfolgter Zustellung des
-Entscheides Beschwerde bei der Schulbehörde erheben.
+3 Wird der probeweise Wechsel abgelehnt, können die Eltern Einsprache bei der Schulbehörde erheben. 30
 
-§ 88
+§ 88 30
 
-3. Probezeit
+3. Probezeit und Entscheid
 
 1 Die Probezeit dauert acht bis zehn Schulwochen.
 2 Sie ist bestanden, wenn die Leistungen im Niveau A genügend sind.
+3 Die Schulleitung entscheidet über den Wechsel. 30
+4 Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben werden. 30
 
 § 89
 
@@ -1833,7 +1825,8 @@ Schüler und Lehrperson ein Wechsel ins Niveau B erfolgen. Das Einverständnis d
 Werden in dieser Zeit mindestens genügende Leistungen erbracht, verbleibt die Schülerin oder der Schüler im Niveau A.
 3 Ein Wechsel vom Niveau A ins Niveau B findet statt, wenn in der Bewährungsphase keine genügenden Leistungen
 erzielt wurden oder im nächsten Semesterzeugnis erneut keine genügende Note erreicht wurde.
-4 Der Wechsel von Niveau A ins Niveau B wird von der Schulleitung verfügt und den Eltern schriftlich mitgeteilt.
+4 Die Schulleitung entscheidet über den Wechsel. 30
+5 Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben werden. 30
 
 § 90
 
@@ -1888,11 +1881,10 @@ die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Theme
 verantwortungsvollen Gesundheitsverhaltens in allen Lebensbereichen;
 
 2. 18
+3.
 
 das rechtzeitige Erkennen von gesundheitlichen Problemen durch Untersuchungen des allgemeinen
 Gesundheitszustandes sowie der Zähne;
-
-3.
 
 die Durchführung vorbeugender Massnahmen.
 
@@ -1975,9 +1967,10 @@ Gesundheitsförderung und Prävention mit;
 
 führen Reihenimpfungen gemäss § 125 durch;
 
+bilden sich weiter. 18
+
 6.
 
-bilden sich weiter. 18
 3 Therapeutische Massnahmen gehören nicht zum Arbeitsbereich des schulärztlichen Dienstes.
 
 § 120
@@ -2003,7 +1996,6 @@ organisiert oder vermittelt Weiterbildungsveranstaltungen für die schulärztlic
 Mitwirkung der Lehrpersonen
 
 1 Die Lehrpersonen wirken bei der Organisation und Durchführung von schulärztlichen Massnahmen mit.
-
 2 Sie haben insbesondere:
 
 1.
@@ -2089,7 +2081,6 @@ der Klassenlehrperson während einer Doppellektion eine Gesundheitsberatung durc
 dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher Probleme oder persönlicher
 Fragen.
 3 Sie erhalten einen Gutschein für das Individualgespräch.
-
 4 Der Gutschein kann von der Schülerin oder dem Schüler spätestens bis zum 30. Juni eingelöst werden.
 
 § 124
@@ -2163,27 +2154,27 @@ Bezeichnung
 Aufgabe 18
 
 Der schulzahnärztliche Dienst führt während der obligatorischen Kindergarten- und Schulzeit jährlich bei allen
+
 Schülerinnen und Schülern eine Detailuntersuchung durch.
 § 131
 
 Schulzahnpflegeheft
 
 Die Ergebnisse der Zahnuntersuchung werden in das Schulzahnpflegeheft eingetragen.
-§ 132
-
 Verzicht auf die Untersuchung 18
+
+§ 132
 
 Auf die jährliche schulzahnärztliche Untersuchung kann verzichtet werden, wenn der Schüler oder die Schülerin im
 laufenden Schuljahr in zahnärztlicher Behandlung ist. Die Eltern haben die individuelle zahnärztliche Untersuchung
 durch den Privatzahnarzt nachzuweisen und den Verzicht schriftlich zu bestätigen.
-§ 132a
-
 Kontrolle 18
+
+§ 132a
 
 1 Die Schulzahnärztin oder der Schulzahnarzt meldet der Klassenlehrperson vernachlässigte Fälle.
 2 Die Klassenlehrperson kontrolliert anhand des Schulzahnpflegehefts, ob die Schülerinnen und Schüler mit einem
 festgestellten Zahnschaden behandelt worden sind.
-
 3 Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner Behandlung zugeführt haben, werden von der
 Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im
 Zahnpflegeheft hingewiesen.
@@ -2250,6 +2241,7 @@ Tarife 18
 1 Die Vergütung einer halbstündigen ärztlichen Untersuchung im 1. Schuljahr über das Gutschein-System beträgt je
 Schülerin oder Schüler 89 Franken.
 2 Die Vergütung für die klassenweise schulärztliche Gesundheitsberatung im 9. Schuljahr im Umfang einer
+
 Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrperson beträgt 400 Franken.
 3 Die Vergütung eines ärztlichen Individualgesprächs im 9. Schuljahr über das Gutschein-System beträgt 65 Franken.
 4 Für die Durchführung von Reihenimpfungen gelten die zwischen dem Zentralschweizer Krankenversicherer-Verband
@@ -2280,7 +2272,6 @@ Reihenuntersuchung in der Praxis
 je Schülerin bzw. Schüler: 6 TP.
 
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif nach Zeitaufwand verrechnet. 18
-
 3 Der Wert eines Taxpunktes beträgt Fr. 3.10. 18
 
 VII.
@@ -2319,19 +2310,19 @@ Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
 Entscheide über den Wechsel der Stammklasse und des Niveaus in der Orientierungsschule mit Wirkung für das
 Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den Paragraphen 85–92.
-Stundentafel 20
-
 § 144a
 
-§ 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr 2007/08 für die 6. Klasse.
-Ärztliche Untersuchung im 1. Schuljahr 18
+Stundentafel 20
 
+§ 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr 2007/08 für die 6. Klasse.
 § 144b
 
-Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–122c wird erst wirksam ab dem Schuljahr 2006/07.
-Übergangsbestimmung zur Änderung vom 27. Mai 2014 29
+Ärztliche Untersuchung im 1. Schuljahr 18
 
+Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–122c wird erst wirksam ab dem Schuljahr 2006/07.
 § 144c
+
+Übergangsbestimmung zur Änderung vom 27. Mai 2014 29
 
 Für die 1. bis 4. Klasse beträgt die wöchentliche Unterrichtszeit in den Fächern Deutsch und Mathematik bis zum Ende
 des Schuljahres 2015/2016 je 5 Lektionen.
@@ -2350,7 +2341,7 @@ das Reglement vom 13. Mai 1997 über die schulärztlichen und schulzahnärztlich
 
 3.
 
-das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und –lehrer
+das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und -lehrer
 11 ;
 
 4.
@@ -2491,3 +2482,7 @@ Fassung gemäss Regierungsratsbeschluss vom 28. Februar 2012, A 2012, 371; in Kr
 29
 
 Fassung gemäss Regierungsratsbeschluss vom 27. Mai 2014, A 2014, 1004; in Kraft seit 1. August 2015
+
+30
+
+Fassung gemäss Regierungsratsbeschluss vom 3. November 2015; A 2015, 1771, in Kraft seit 1. Januar 2016
