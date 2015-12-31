@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/58192/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/58194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11006"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 880
 Gesetz
 über die Einführung des Bundesgesetzes über die
 Alters- und Hinterlassenenversicherung
-vom 7. September 1992 (Stand 1. Juni 2013)
+vom 7. September 1992 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 19461,
@@ -379,9 +379,12 @@ Vor Erlass der Mindestbeiträge ist gemäss Artikel 11 Absatz 2 AHVG der Gemeind
 am Wohnsitz der Versicherten anzuhören.
 1
 
+2
+
+Die Gemeinde am Wohnsitz der Versicherten trägt die Hälfte der erlassenen Mindestbeiträge. *
+
 3…*
 § 23 *
-
 7
 8
 
@@ -443,6 +446,7 @@ Erlass
 § 6 Abs. 1
 § 12 Abs. 1
 § 15 Abs. 1
+§ 22 Abs. 2
 Titel 3
 § 23
 
@@ -451,6 +455,7 @@ Beschlussdatum
 26.06.2001
 10.09.2012
 26.06.2001
+01.12.2014
 10.09.2007
 10.09.2007
 
@@ -459,6 +464,7 @@ Inkrafttreten
 01.01.2003
 01.01.2013
 01.01.2003
+01.01.2016
 01.01.2008
 01.01.2008
 
@@ -467,6 +473,7 @@ Erstfassung
 geändert
 geändert
 geändert
+eingefügt
 aufgehoben
 aufgehoben
 
@@ -475,6 +482,7 @@ K 1992 2005 | G 1992 309
 G 2002 305
 G 2012 247
 G 2002 305
+G 2015 68
 G 2007 342
 G 2007 342
 
@@ -490,6 +498,7 @@ Beschlussdatum
 10.09.2007
 10.09.2007
 10.09.2012
+01.12.2014
 
 Inkrafttreten
 01.01.1993
@@ -498,6 +507,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2013
+01.01.2016
 
 Element
 Erlass
@@ -506,6 +516,7 @@ Erlass
 Titel 3
 § 23
 § 12 Abs. 1
+§ 22 Abs. 2
 
 Änderung
 Erstfassung
@@ -514,6 +525,7 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 
 Fundstelle G
 K 1992 2005 | G 1992 309
@@ -522,3 +534,4 @@ G 2002 305
 G 2007 342
 G 2007 342
 G 2012 247
+G 2015 68
