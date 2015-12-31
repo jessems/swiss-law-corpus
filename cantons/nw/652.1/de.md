@@ -3,474 +3,399 @@ jurisdiction: "NW"
 number: "652.1"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/64813/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/652.1/versions/1075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12494"
-format: "pdf"
+format: "lexwork"
 ---
 
-652.1 Gesetz über die Förderung des öffentlichen Verkehrs (Verkehrsgesetz, ÖVG) 8
-vom 29. Januar 1997 1
+652.1
+
+Gesetz<br>über die Förderung des öffentlichen Verkehrs \*
+
+(Verkehrsgesetz, ÖVG)
+
+vom 29.01.1997 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Eisenbahngesetzes vom 20. Dezember 1957
-(EBG) 2 , 8
+
+gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Eisenbahngesetzes vom 20. Dezember 1957 (EBG)[^1], des Bundesgesetzes vom 20. März 2009 über die Personenbeförderung (Personenbeförderungsgesetz, PBG)[^2] und des Bundesgesetzes vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)[^3], \*
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz regelt die Förderung des regionalen öffentlichen Verkehrs durch Kanton und Gemeinden.
 
-Dieses Gesetz regelt die Förderung des regionalen öffentlichen Verkehrs durch Kanton und Gemeinden.
-Art. 2
+###### Art. 2 Zweck, Ziel
 
-Zweck, Ziel
+<sup>1</sup> Die Förderung des öffentlichen Verkehrs verfolgt folgende Zielsetzungen:
 
-Die Förderung des öffentlichen Verkehrs verfolgt folgende Zielsetzungen:
-1.
+- 1. Sicherstellung des Anschlusses des Kantonsgebietes an das Netz der Schweizerischen Bundesbahnen;
+- 2. Anschluss aller Gemeinden an ein öffentliches Verkehrsmittel;
+- 3. Verbesserung der Koordination zwischen dem öffentlichen Verkehr und dem Individualverkehr;
+- 4. Schaffung von Anreizen zur vermehrten Benützung der öffentlichen Verkehrsmittel;
+- 5. Abstimmung des öffentlichen Verkehrs auf die Raumplanung.
 
-Sicherstellung des Anschlusses des Kantonsgebietes an das Netz der Schweizerischen Bundesbahnen;
+###### Art. 3 Öffentlicher Verkehr
 
-2.
+<sup>1</sup> Öffentlicher Verkehr dient der Erschliessung ganzjährig bewohnter Siedlungen mit Verkehrsmitteln, die von allen benützt werden können und die nach einem öffentlichen Fahrplan oder auf Abruf verkehren.
 
-Anschluss aller Gemeinden an ein öffentliches Verkehrsmittel;
+###### Art. 4 Ortsverkehr
 
-3.
+<sup>1</sup> Die Förderung des Ortsverkehrs ist Sache der im Einzugsgebiet liegenden Gemeinden. \*
 
-Verbesserung der Koordination zwischen dem öffentlichen Verkehr und dem Individualverkehr;
+<sup>2</sup> Auf Begehren einer oder mehrerer Gemeinden kann der Regierungsrat Gemeinden verpflichten, beim Aufbau, beim Betrieb und bei der Finanzierung eines Ortsverkehrs entsprechend ihrem Interesse mitzuwirken.
 
-4.
+<sup>3</sup> Gemeinden des Einzugsgebietes, die eine Mitwirkung anbieten, müssen berücksichtigt werden.
 
-Schaffung von Anreizen zur vermehrten Benützung der öffentlichen Verkehrsmittel;
+###### Art. 5 Koordination
 
-5.
+<sup>1</sup> Die zuständige Direktion ist die Koordinationsstelle für den öffentlichen Verkehr.
 
-Abstimmung des öffentlichen Verkehrs auf die Raumplanung.
+<sup>2</sup> Sie führt jährlich mindestens eine Verkehrskonferenz durch, an der neben Fahrplanfragen auch mögliche Massnahmen zur Attraktivierung des öffentlichen Verkehrs besprochen werden.
 
-Art. 3
+<sup>3</sup> Kontakte zwischen Transportunternehmungen und Gemeinden sind grundsätzlich über die zuständige Direktion abzuwickeln; vorbehalten sind jene Bereiche, die in der alleinigen Zuständigkeit der Gemeinden liegen.
 
-Öffentlicher Verkehr
+###### Art. 6 Beteiligung von Kanton und Gemeinden an Transportunternehmungen
 
-Öffentlicher Verkehr dient der Erschliessung ganzjährig bewohnter Siedlungen mit Verkehrsmitteln, die von allen benützt
-werden können und die nach einem öffentlichen Fahrplan oder auf Abruf verkehren.
-Art. 4
+<sup>1</sup> Kanton und Gemeinden sind berechtigt, Transportunternehmungen zu eröffnen, zu übernehmen oder sich an solchen zu beteiligen.
 
-Ortsverkehr
+<sup>2</sup> Für den Kanton kann eine Beschlussfassung im Sinne von Absatz 1 durch einen dem fakultativen Referendum unterliegenden Landratsbeschluss erfolgen.
 
-1 Die Förderung des Ortsverkehrs gemäss Art. 4 der Abgeltungsverordnung (ADFV) 3 ist Sache der im Einzugsgebiet
-liegenden Gemeinden.
-2 Auf Begehren einer oder mehrerer Gemeinden kann der Regierungsrat Gemeinden verpflichten, beim Aufbau, beim
-Betrieb und bei der Finanzierung eines Ortsverkehrs entsprechend ihrem Interesse mitzuwirken.
-3 Gemeinden des Einzugsgebietes, die eine Mitwirkung anbieten, müssen berücksichtigt werden.
+<sup>3</sup> Der Landrat kann dabei Gemeinden zur Übernahme von angemessenen Anteilen verpflichten, sofern sie im Einzugsgebiet von Verkehrslinien dieser Transportunternehmung liegen; den Gemeinden ist in einem solchen Fall eine angemessene Mitwirkung in der Verwaltung und Kontrolle einzuräumen. \*
 
-Art. 5
+###### Art. 6a \* Personenbeförderung mit Bewilligungspflicht 1. Zuständigkeit
 
-Koordination
+<sup>1</sup> Die Direktion ist die kantonale Aufsichtsbehörde.
 
-1 Die zuständige Direktion ist die Koordinationsstelle für den öffentlichen Verkehr.
-2 Sie führt jährlich mindestens eine Verkehrskonferenz durch, an der neben Fahrplanfragen auch mögliche
-Massnahmen zur Attraktivierung des öffentlichen Verkehrs besprochen werden.
-3 Kontakte zwischen Transportunternehmungen und Gemeinden sind grundsätzlich über die zuständige Direktion
-abzuwickeln; vorbehalten sind jene Bereiche, die in der alleinigen Zuständigkeit der Gemeinden liegen.
+<sup>2</sup> Bewilligungen für die Beförderung von Personen gemäss Art. 7 der Verordnung über die Personenbeförderung (VPB)[^4] werden durch die Direktion erteilt.
 
-Art. 6
+###### Art. 6b \* 2. Gesuch
 
-Beteiligung von Kanton und Gemeinden an Transportunternehmungen
+<sup>1</sup> Gesuche um Erteilung, Erneuerung, Übertragung oder Änderung von Bewilligungen sind spätestens drei Monate vor dem Zeitpunkt, an dem die Fahrten aufgenommen werden sollen, in dreifacher Ausfertigung der Direktion einzureichen.
 
-1 Kanton und Gemeinden sind berechtigt, Transportunternehmungen zu eröffnen, zu übernehmen oder sich an solchen
-zu beteiligen.
-2 Für den Kanton kann eine Beschlussfassung im Sinne von Absatz 1 durch einen dem fakultativen Referendum
-unterliegenden Landratsbeschluss erfolgen.
-3 Der Landrat kann dabei Gemeinden zur Übernahme von angemessenen Anteilen verpflichten, sofern sie im
-Einzugsgebiet von Linien dieser Transportunternehmung liegen; den Gemeinden ist in einem solchen Fall eine
-angemessene Mitwirkung in der Verwaltung und Kontrolle einzuräumen.
+<sup>2</sup> Das Gesuch hat zu enthalten:
 
-II.
+- 1. den Namen, den Vornamen und die Wohnadresse oder die Firma, den Sitz und die Adresse der Gesuchstellerin oder des Gesuchstellers;
+- 2. die vorgesehenen Fahrstrecken mit Bezeichnung der Haltestellen und Angabe der Entfernungen sowie eine topographische Karte, auf der Strecke und Haltestellen eingezeichnet sind;
+- 3. die Bezeichnung der zum Einsatz vorgesehenen Fahrzeuge;
+- 4. den Zeitpunkt der vorgesehenen Betriebsaufnahme sowie die Bewilligungsdauer; und
+- 5. den Fahrplan und den Tarif.
 
-FESTLEGUNG DES VERKEHRSANGEBOTES UND ABGELTUNG DER UNGEDECKTEN KOSTEN
+# 2 Festlegung des Verkehrsangebotes und Abgeltung der ungedeckten Kosten
 
-A.
+## 2.1 Festlegung der Verkehrslinien und des Verkehrsangebotes \*
 
-Festlegung und Abgeltung gemäss Eisenbahngesetz
+###### Art. 7 Bestellverfahren
 
-Art. 7
+<sup>1</sup> Das Bestellverfahren erfolgt gemäss den bundesrechtlichen Vorschriften.
 
-Festlegung des Verkehrsangebotes
+<sup>2</sup> Der Regierungsrat kann Transportleistungen, die nicht nur von einem bestimmten Transportunternehmen erbracht werden können, periodisch zur freien Konkurrenz ausschreiben.
 
-1 Der Regierungsrat ist zuständig für die Festlegung des Verkehrsangebotes und der Abgeltung für die einzelnen
-Sparten, welche aufgrund von Planrechnungen der Unternehmen im voraus von Bund, beteiligten Kantonen und
-Transportunternehmungen in einer Vereinbarung verbindlich festgelegt werden.
-2 Das Bestellverfahren erfolgt gemäss den bundesrechtlichen Vorschriften. Der Regierungsrat kann
-Transportleistungen, die nicht nur von einer bestimmten Transportunternehmung erbracht werden können, periodisch zur
-freien Konkurrenz ausschreiben.
-3 Die Gemeinden sind im Rahmen des Bestellverfahrens anzuhören. Der Regierungsrat kann andere Betroffene oder
-interessierte Organisationen anhören.
+<sup>3</sup> Die Gemeinden sind im Rahmen des Bestellverfahrens anzuhören. Der Regierungsrat kann andere Betroffene oder interessierte Organisationen anhören.
 
-Art. 8
+###### Art. 8 Kantonale Schwellenwerte
 
-Bericht des Regierungsrates
+<sup>1</sup> Für die Verkehrslinien und das Verkehrsangebot gelten allgemein gültige Schwellenwerte; diese legen fest, welche Minimalvorgaben bei einer bestimmten Anzahl Kurspaare zu erreichen sind.
 
-1 Der Regierungsrat hat dem Landrat für die Gewährung des Rahmenkredites einen Bericht zu unterbreiten; dieser
-bildet in Ergänzung der gesetzlichen Bestimmungen die Entscheidungsgrundlage zur Festlegung des
-Verkehrsangebotes.
-2 Der Bericht gibt Aufschluss über das bestehende Angebot, über die mittelfristige Nachfrage- und
-Angebotsentwicklung, die geplanten Angebotsänderungen in den nächsten zwei oder drei Fahrplanperioden und gibt
-Auskunft über die erforderlichen Massnahmen und finanziellen Mittel. Zudem gibt der Bericht Auskunft über die
-Entwicklung des Gesamtverkehrs sowie die Abstimmung von Individualverkehr, öffentlichem Verkehr und Raumplanung.
+<sup>2</sup> Für folgende Indikatoren bestehen kantonale Schwellenwerte:
 
-Art. 9
+- 1. Kostendeckungsgrad; und
+- 2. Angebotseffizienz.
 
-Tarifausgleich
+<sup>3</sup> Der Landrat legt die kantonalen Schwellenwerte für mindestens vier Jahre und in der Regel gleichzeitig mit dem Rahmenkredit gemäss Art. 19 fest.
 
-Der Regierungsrat ist zuständig, im Rahmen des Bestellverfahrens im Einvernehmen mit dem Bund und den
-Transportunternehmungen festzulegen, ob den Einheimischen vergünstigte Tarife gemäss Art. 9 der
-Abgeltungsverordnung 3 angeboten werden.
-Art. 10
+###### Art. 9 Festlegung 1. ordentliche Verkehrslinien
 
-Abgeltung 7
+<sup>1</sup> Der Landrat legt jeweils gleichzeitig mit dem Rahmenkredit gemäss Art. 19 die Verkehrslinien fest.
 
-Der Kanton gilt den Transportunternehmungen die laut Planrechnungen ungedeckten Kosten des bestellten
-Verkehrsangebotes gemäss den bundesrechtlichen Bestimmungen ab.
-B.
+<sup>2</sup> Er kann die Bestellung einer kantonalen Verkehrslinie von einer anteilsmässigen Mitfinanzierung durch die betroffenen Gemeinden abhängig machen.
 
-Weitere kantonale Verkehrsangebote
+###### Art. 10 2. Versuchslinien
 
-Art. 11
+<sup>1</sup> Der Landrat kann Verkehrslinien bezeichnen, die während einer Versuchsphase von vier Jahren geführt werden.
 
-Zusätzliche Verkehrslinien
-1. Festlegung
+<sup>2</sup> Er hat dabei die Funktion der Verkehrslinie, das Nachfragepotential, die Siedlungsstruktur, die tatsächliche Benutzung der Verkehrslinie sowie die Wirtschaftlichkeit zu berücksichtigen.
 
-1 Das Angebot des regionalen öffentlichen Verkehrs ergibt sich grundsätzlich aus den bundesrechtlichen
-Bestimmungen. Der Landrat kann zusätzliche Linien für die Erschliessung ganzjährig bewohnter, gemäss Bundesrecht
-nicht zu erschliessender Siedlungen bezeichnen.
-2 Der Landrat berücksichtigt dabei die Funktion der Linie, das Nachfragepotential, die Siedlungsstruktur, die
-tatsächliche Benutzung der Linie sowie die Wirtschaftlichkeit.
-3 Mit der Festlegung der Linie hat der Landrat den bis zur definitiven Einführung erforderlichen Objektkredit zu
-beschliessen; wobei er nicht an die verfassungsmässigen Finanzkompetenzen gebunden ist.
-4 Der Regierungsrat bestellt eine angemessene Grunderschliessung.
+<sup>3</sup> Mit der Festlegung der Verkehrslinie hat der Landrat den erforderlichen Verpflichtungskredit für die Versuchsphase zu beschliessen, wobei er nicht an die verfassungsmässige Finanzkompetenz gebunden ist.
 
-Art. 12
+<sup>4</sup> Nach Ablauf von vier Jahren richtet sich die Festlegung der Verkehrslinie nach Art. 9.
 
-2. Kostendeckungsgrad
+###### Art. 11 3. Verkehrsangebot
 
-1 Der Landrat bestimmt bei der Festlegung der Linie den zu erreichenden minimalen Kostendeckungsgrad. Wird dieser
-unterschritten, sind andere Betriebsformen zu prüfen, das Angebot einzuschränken oder die Linie einzustellen.
-2 Der Kostendeckungsgrad einer Linie entspricht dem prozentualen Anteil der anrechenbaren Markterlöse gemessen
-an den anrechenbaren Vollkosten.
-3 Der Landrat kann eine Beobachtungsfrist von längstens vier Jahren ansetzen, während der mit geeigneten
-Massnahmen versucht werden soll, den minimalen Kostendeckungsgrad zu erreichen.
+<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Kredite und unter Berücksichtigung der festgelegten Verkehrslinien sowie der kantonalen Schwellenwerte gemäss Art. 8 für die Festlegung des Verkehrsangebotes zuständig.
 
-Art. 13
+<sup>2</sup> Er kann auf den Verkehrslinien des mit dem Bund gemeinsam bestellten Angebots weitere Verkehrsangebote, insbesondere zusätzliche Kurse, bestellen.
 
-Zusätzliche Verkehrsangebote
-1. des Kantons
+<sup>3</sup> Das Verkehrsangebot ist je Fahrplanperiode festzulegen.
 
-1 Der Regierungsrat kann auf den Linien des mit dem Bund gemeinsam bestellten Angebots weitere
-Verkehrsangebote, insbesondere zusätzliche Kurse, nach Anhörung der Gemeinden bestellen.
-2 Der Regierungsrat bestimmt bei der Bestellung des Angebots den zu erreichenden Kostendeckungsgrad; er orientiert
+###### Art. 12 4. kommunale Verkehrslinien oder Verkehrsangebote
 
-sich dabei am Kostendeckungsgrad der betroffenen Linie.
-Art. 14
+<sup>1</sup> Die Gemeinden können beim Kanton die Bestellung zusätzlicher Verkehrslinien oder Verkehrsangebote verlangen, sofern sie sich zur vollständigen Tragung der Zusatzkosten verpflichten.
 
-2. der Gemeinden
+###### Art. 13 Massnahmen zur Erreichung der Schwellenwerte 1. Überprüfung der Schwellenwerte
 
-Die Gemeinden können zusätzliche Verkehrsangebote bestellen. Sie schliessen darüber eigene Vereinbarungen mit den
-Transportunternehmungen ab. Die abzugeltenden Kosten sind von den Gemeinden alleine zu tragen.
-Art. 15
+<sup>1</sup> Der Regierungsrat hat die Einhaltung der kantonalen Schwellenwerte jährlich zu überprüfen. Die Überprüfung hat vor der Festlegung des Verkehrsangebotes zu erfolgen.
 
-Tarif- und Verkehrsverbund
+<sup>2</sup> Bei Versuchslinien gemäss Art. 10 erfolgt die Überprüfung der kantonalen Schwellenwerte erstmals nach drei Jahren.
 
-1 Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen des öffentlichen Verkehrs.
-2 Der Regierungsrat kann alle Unternehmen des öffentlichen Verkehrs, die aufgrund dieses Gesetzes Abgeltungen von
-Kanton und Gemeinden erhalten, zur Zusammenarbeit in Form eines Tarif- oder Verkehrsverbundes verpflichten.
-3 Der Kanton kann sich an Tarif- und Verkehrsverbunden beteiligen und ihnen Beiträge ausrichten.
+###### Art. 14 2. Massnahmen
 
-C.
+<sup>1</sup> Wird bei einer Verkehrslinie mindestens ein kantonaler Schwellenwerte nicht erreicht, hat der Regierungsrat bei der Festlegung des Verkehrsangebotes und nach Anhörung der Gemeinden Massnahmen zur Erreichung der kantonalen Schwellenwerte zu ergreifen.
 
-Finanzierung
+<sup>2</sup> Der Regierungsrat hat dem Landrat die Kürzung des Rahmenkredits gemäss Art. 19 und die Streichung der Verkehrslinie zu beantragen, wenn bei einer Verkehrslinie:
 
-Art. 16
+- 1. binnen vier Jahren zweimal in Folge beide kantonalen Schwellenwerte nicht erreicht wurden; und
+- 2. im letzten Jahr beide kantonalen Schwellenwerte nicht erreicht wurden.
 
-Verfügbare Mittel
+###### Art. 15 Ausschreibungsplanung
 
-1 Der Landrat ist zuständig, die erforderlichen Rahmenkredite zu bewilligen. Er ist nicht an die verfassungsmässigen
-Finanzkompetenzen gebunden.
-2 Die Rahmenkredite sind in der Regel für eine Periode von vier Jahren festzulegen. Sie umfassen die Mittel für:
+<sup>1</sup> Die Direktion erarbeitet gemäss Art. 27 der Verordnung über die Abgeltung des regionalen Personenverkehrs (ARPV)[^5] in Abstimmung mit den betroffenen Kantonen zuhanden des Bundes eine Ausschreibungsplanung.
 
-1.
+## 2.2 Abgeltung und Tarif- oder Verkehrsverbund \*
 
-die Abgeltung gemäss Bundesrecht;
+###### Art. 16 Abgeltung
 
-2.
+<sup>1</sup> Der Regierungsrat ist zuständig für die Festlegung der Abgeltung für die einzelnen Sparten, die aufgrund von Planrechnungen der Unternehmen im Voraus von Bund, beteiligten Kantonen und Transportunternehmen in einer Angebotsvereinbarung verbindlich festgelegt werden.
 
-die definitiv eingeführten zusätzlichen Verkehrslinien;
+###### Art. 17 Tarifausgleich
 
-3.
+<sup>1</sup> Der Regierungsrat ist zuständig, im Rahmen des Bestellverfahrens im Einvernehmen mit dem Bund und den Transportunternehmen festzulegen, ob den Einheimischen vergünstigte Tarife gemäss Art. 10 ARPV[^6] angeboten werden.
 
-die zusätzlichen Verkehrsangebote des Kantons;
+###### Art. 18 Tarif- oder Verkehrsverbund
 
-4.
+<sup>1</sup> Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen des öffentlichen Verkehrs.
 
-die Tarif- und Verkehrsverbunde.
+<sup>2</sup> Der Regierungsrat kann Unternehmen des öffentlichen Verkehrs, die aufgrund dieses Gesetzes Abgeltungen von Kanton und Gemeinden erhalten, zur Zusammenarbeit in Form eines Tarif- oder Verkehrsverbundes verpflichten.
 
-Art. 17
+<sup>3</sup> Der Kanton kann sich an Tarif- und Verkehrsverbunden beteiligen und ihnen Beiträge ausrichten.
 
-Kostentragung 7
+## 2.3 Finanzierung \*
 
-Die Abgeltungen für die ungedeckten Kosten des Verkehrsangebotes, unter Vorbehalt der von den betroffenen
-Gemeinden alleine zu bezahlenden Abgeltungen gemäss Art. 14, sind vom Kanton zu bezahlen.
-Art. 18
+###### Art. 19 Verfügbare Mittel
 
-... 7
+<sup>1</sup> Der Landrat ist zuständig, die erforderlichen Rahmenkredite zu bewilligen. Er ist nicht an die verfassungsmässige Finanzkompetenz gebunden.
 
-Art. 19
+<sup>2</sup> Die Rahmenkredite umfassen die Mittel für:
 
-... 7
+- 1. die Abgeltung für Verkehrslinien gemäss Bundesrecht;
+- 2. die Verkehrslinien und Verkehrsangebote des Kantons;
+- 3. die Tarif- und Verkehrsverbunde.
 
-III.
+<sup>3</sup> Die Verkehrslinien und Verkehrsangebote gemäss Art. 10 und 12 sind nicht vom Rahmenkredit erfasst.
 
-INVESTITIONSHILFE
+###### Art. 20 Bericht des Regierungsrats
 
-A.
+<sup>1</sup> Der Regierungsrat hat dem Landrat für die Gewährung des Rahmenkredits einen Bericht zu unterbreiten; dieser bildet in Ergänzung der gesetzlichen Bestimmungen die Entscheidungsgrundlage zur Festlegung der Verkehrslinien.
 
-Darlehen und Finanzhilfen gemäss Eisenbahngesetz
+<sup>2</sup> Der Bericht gibt Aufschluss über:
 
-Art. 20
+- 1. das bestehende Verkehrsangebot;
+- 2. die Wirtschaftlichkeit, insbesondere die Einhaltung der kantonalen Schwellenwerte;
+- 3. die mittelfristige Nachfrage- und Angebotsentwicklung sowie die geplanten Angebotsänderungen in den nächsten zwei oder drei Fahrplanperioden;
+- 4. die erforderlichen Massnahmen und finanziellen Mittel; und
+- 5. die Entwicklung des Gesamtverkehrs sowie die Abstimmung von Individualverkehr, öffentlichem Verkehr und Raumplanung.
 
-Grundsatz
+###### Art. 21 Kostentragung
 
-Der Kanton gewährt den Transportunternehmungen finanzielle Hilfe, sofern sie auf Kantonsgebiet während des ganzen
-Jahres eine wichtige öffentliche Verkehrsaufgabe erfüllen und aufgrund des schweizerischen Eisenbahngesetzes durch
-den Bund finanziell unterstützt werden.
-Art. 21
+<sup>1</sup> Die Abgeltungen für die ungedeckten Kosten des Verkehrsangebotes sind vom Kanton zu bezahlen; vorbehalten bleibt die Kostentragungspflicht der Gemeinden gemäss Art. 12.
 
-Umfang
+# 3 Investitionshilfe
 
-1 Die kantonale Hilfe im Sinne von Art. 20 wird aufgrund der Art. 56 und 57 des Eisenbahngesetzes 2 für technische
-Verbesserungen sowie für die Umstellung des Betriebes gewährt.
-2 Die Höhe der kantonalen Hilfe wird in allen Fällen durch den Landrat festgesetzt; er ist unter Vorbehalt des
-fakultativen Referendums nicht an die verfassungsmässigen Finanzkompetenzen gebunden. Bundesrechtliche
-Vorschriften bleiben vorbehalten.
+## 3.1 Beitrag gemäss Eisenbahngesetz \*
 
-Art. 22
+###### Art. 22 Finanzierung und Ausbau der Bahninfrastruktur
 
-Form
+<sup>1</sup> Der Kanton leistet jährlich eine Einlage in den Bahninfrastrukturfonds des Bundes gemäss Eisenbahngesetz (EBG)[^7].
 
-Der Landrat bestimmt die Form der kantonalen Hilfe (Aktien, à fonds perdu-Beiträge, Darlehen mit oder ohne
-Pfandsicherheit, bedingt rückzahlbare Beiträge usw.); diese hat sich in der Regel nach der Form der Bundeshilfe zu
-richten.
-Art. 23
+###### Art. 23–28 \* …
 
-Bedingungen
+## 3.2 Weitere Investitionsbeiträge
 
-1 Die an die Hilfe des Bundes geknüpften Bedingungen gelten sinngemäss auch für die Hilfe des Kantons.
+###### Art. 28a \* Beiträge gemäss Behindertengleichstellungsgesetz
 
-2 Der Landrat kann die kantonale Hilfe darüber hinaus von zusätzlichen Bedingungen abhängig machen.
+<sup>1</sup> Der Kanton und die Gemeinden leisten Finanzhilfen gemäss Art. 23 des Behindertengleichstellungsgesetzes[^8].
 
-Art. 24
+###### Art. 29 \* Kantonale Verkehrslinien
 
-Auszahlung
+<sup>1</sup> Der Kanton kann den Transportunternehmen, die kantonale Verkehrslinien betreiben, finanzielle Hilfe für Investitionen gewähren.
 
-Die kantonale Hilfe ist nach dem Stand der Arbeiten im Rahmen der im Voranschlag enthaltenen Mittel und im
-Einvernehmen mit den Bundesbehörden auszubezahlen.
-Art. 25
+<sup>2</sup> Die Finanzierungsformen richten sich sinngemäss nach dem EBG[^9]; der Regierungsrat schliesst mit den Transportunternehmen im Rahmen der bewilligten Kredite Leistungsvereinbarungen ab.
 
-Mitwirkung anderer Kantone
+<sup>3</sup> Können sich der Regierungsrat und ein Transportunternehmen nicht auf den Abschluss oder über die Anwendung einer Leistungsvereinbarung einigen, entscheidet der Regierungsrat mittels Verfügung.
 
-Für Verkehrsunternehmen gemäss Art. 20, deren Linien das Gebiet verschiedener Kantone berühren, ist die kantonale
-Hilfe davon abhängig zu machen, ob die betroffenen Kantone entsprechend ihren Interessen an das Unternehmen
-Beiträge leisten.
-Art. 26
+###### Art. 30 \* Ergänzende Infrastrukturen der Bahn
 
-Mitspracherecht
+<sup>1</sup> An bauliche Einrichtungen und Investitionen der Bahn, die vorwiegend der Förderung des kantonalen Regionalverkehrs dienen und die nicht oder nur teilweise aus dem Bahninfrastrukturfonds des Bundes finanziert werden, kann der Landrat Beiträge beschliessen.
 
-Der Landrat hat bei der Gewährung kantonaler Hilfe ein angemessenes Mitspracherecht des Kantons in der Verwaltung
-und Kontrolle des unterstützten Unternehmens zu sichern.
-Art. 27
+###### Art. 30a \* Stationsneubauten von Eisenbahnen
 
-Vereinbarungen
+<sup>1</sup> Bei Stationsneubauten von Eisenbahnen gehen 50 Prozent der kantonalen Leistungen zu Lasten der Standortgemeinde.
 
-Die zwischen Bund und Kanton einerseits und dem Verkehrsunternehmen anderseits abzuschliessende Vereinbarung
-über Art und Umfang der Hilfe sowie über die daran geknüpften Bedingungen ist nach erfolgter Genehmigung durch den
-Landrat vom Regierungsrat zu unterzeichnen.
-Art. 28
+###### Art. 30b \* Fahrradparkplätze bei Bahnstationen
 
-Kostentragung 8
+<sup>1</sup> Die Kosten für die Erstellung von Fahrradparkplätzen bei Bahnstationen, die nicht durch Dritte getragen werden, gehen je zur Hälfte zu Lasten des Kantons und der Standortgemeinde.
 
-1 Der Kanton übernimmt die auf den Kanton entfallenden Leistungen gemäss Art. 56 und 57 EBG 2 .
-2 Bei Stationsneubauten sowie Unter- und Überführungen gehen 50 Prozent der kantonalen Leistungen zu Lasten der
-Standortgemeinde.
+###### Art. 31 Bauliche Anlagen für Buslinien
 
-B.
+<sup>1</sup> Das Bewilligungsverfahren für die Erstellung von Haltebuchten, Haltestellen und Wartehäuschen richtet sich nach der Bau-[^10] und Strassengesetzgebung[^11].
 
-Weitere Investitionsbeiträge 8
+<sup>2</sup> Die Kosten für die Erstellung von Haltebuchten und Haltestellen an Kantonsstrassen ausserorts sind vom Kanton, an Kantonsstrassen innerorts sowie an Gemeindestrassen von der Gemeinde zu tragen.
 
-Art. 28a
+<sup>3</sup> Im Zusammenhang mit grösseren Überbauungen, gestützt auf einen Gestaltungsplan, kann die Erstellung von Haltebuchten und Haltestellen an Kantons- oder Gemeindestrassen im Rahmen des Baubewilligungsverfahrens der Bauherrschaft überbunden werden.
 
-Beiträge gemäss Behindertengleichstellungsgesetz 8
+<sup>4</sup> Die Kosten für die Erstellung von Wartehäuschen sind von der Gemeinde zu tragen.
 
-Der Kanton und die Gemeinden leisten Finanzhilfen gemäss Art. 23 des Behindertengleichstellungsgesetzes 9 .
-Art. 29
+## 3.3 Aufhebung oder Sicherung von Bahnübergängen \*
 
-Zusätzliche Verkehrslinien
+###### Art. 31a \* Kantonsbeitrag
 
-1 Der Kanton kann den Transportunternehmungen, welche zusätzliche Verkehrslinien gemäss Art. 11 betreiben,
-finanzielle Hilfe für Investitionen gewähren.
-2 Die Voraussetzungen und Bestimmungen betreffend Darlehen und Finanzhilfen gemäss Eisenbahngesetz sind
-sinngemäss anwendbar.
+<sup>1</sup> Der Kanton richtet im Rahmen von Sanierungsprogrammen Beiträge an die Aufhebung oder Sicherung von Bahnübergängen aus.
 
-Art. 30
+<sup>2</sup> Der Kantonsbeitrag beträgt 50 Prozent der anrechenbaren Bau- und Unterhaltskosten.
 
-SBB-Anlagen
+<sup>3</sup> Bei der Aufhebung von Bahnübergängen zahlt der Kanton eine einmalige Entschädigung von insgesamt Fr. 3'000 bis Fr. 10'000 je Bahnübergang.
 
-1 An bauliche Einrichtungen und Investitionen der Schweizerischen Bundesbahnen, die vorwiegend der Förderung des
-Regionalverkehrs auf dem Gebiet des Kantons dienen, kann der Kanton Beiträge leisten.
-2 Diese sind von angemessenen Leistungen des Bundes und der Nachbarkantone abhängig zu machen und können
-mit weiteren Bedingungen verbunden werden.
-3 Der Landrat fasst einen dem fakultativen Referendum unterliegenden Landratsbeschluss.
+###### Art. 31b \* Sanierungsprogramm
 
-Art. 31
+<sup>1</sup> Die Direktion klärt bei den Gemeinden und den Transportunternehmungen ab, in welchem Umfang Aufhebungen oder Sicherungen von Bahnübergängen vorgesehen sind, und erstellt ein Sanierungsprogramm für mehrere Jahre.
 
-Bauliche Anlagen für Buslinien
+<sup>2</sup> Der Landrat genehmigt das Sanierungsprogramm und beschliesst den Rahmenkredit. Er ist dabei nicht an seine verfassungsmässigen Finanzkompetenzen gebunden.
 
-1 Das Bewilligungsverfahren für die Erstellung von Haltebuchten, Haltestellen und Wartehäuschen richtet sich nach der
-Bau- 4 und Strassengesetzgebung 5 .
-2 Die Kosten für die Erstellung von Haltebuchten und Haltestellen an Kantonsstrassen ausserorts sind vom Kanton, an
-Kantonsstrassen innerorts sowie an Gemeindestrassen von der Gemeinde zu tragen.
-3 Im Zusammenhang mit grösseren Überbauungen, gestützt auf einen Gestaltungsplan, kann die Erstellung von
-Haltebuchten und Haltestellen an Kantons- oder Gemeindestrassen im Rahmen des Baubewilligungsverfahrens der
-Bauherrschaft überbunden werden.
-4 Die Kosten für die Erstellung von Wartehäuschen sind von der Gemeinde zu tragen.
+###### Art. 31c \* Anrechenbare Kosten
 
-C.
+<sup>1</sup> Anrechenbar sind jene Kosten, die mit der Massnahme in direktem Zusammenhang stehen.
 
-Aufhebung oder Sicherung von Bahnübergängen 8
+<sup>2</sup> Ist bei der Aufhebung eines Bahnübergangs die Verlegung einer Strasse erforderlich, kann ein Teil der Kosten angerechnet werden.
 
-Art. 31a
+<sup>3</sup> Nicht anrechenbar sind:
 
-Kantonsbeitrag 8
+- 1. die Kosten für Studien und Projekte, mit Ausnahme des Bauprojektes;
+- 2. die Kosten für besondere Massnahmen, die auf Begehren Beteiligter getroffen werden und für das Vorhaben nicht unbedingt notwendig sind, wobei der technische Fortschritt und die üblichen Standards angemessen einzubeziehen sind;
+- 3. Entschädigungen an Behörden und Kommissionen sowie die Kosten der Beschaffung und Verzinsung von Baukrediten.
 
-1 Der Kanton richtet im Rahmen von Sanierungsprogrammen Beiträge an die Aufhebung oder Sicherung von
-Bahnübergängen aus.
-2 Der Kantonsbeitrag beträgt 50 Prozent der anrechenbaren Bau- und Unterhaltskosten.
-3 Bei der Aufhebung von Bahnübergängen zahlt der Kanton eine einmalige Entschädigung von insgesamt Fr. 3'000 bis
-Fr. 10‘000 je Bahnübergang.
+<sup>4</sup> Die Direktion bestimmt im Einzelfall die anrechenbaren Kosten.
 
-Art. 31b
+###### Art. 31d \* Aufteilung der Restkosten
 
-Sanierungsprogramm 8
+<sup>1</sup> Die anrechenbaren Kosten werden nach Abzug des Kantonsbeitrages gemäss Art. 26 EBG[^12] aufgeteilt.
 
-1 Die Direktion klärt bei den Gemeinden und den Transportunternehmungen ab, in welchem Umfang Aufhebungen
-oder Sicherungen von Bahnübergängen vorgesehen sind, und erstellt ein Sanierungsprogramm für mehrere Jahre.
-2 Der Landrat genehmigt das Sanierungsprogramm und beschliesst den Rahmenkredit. Er ist dabei nicht an seine
-verfassungsmässigen Finanzkompetenzen gebunden.
+<sup>2</sup> Die Restkosten werden in der Regel zu 70 Prozent auf die Bahn und zu 30 Prozent auf die Träger der Strassenbaulast gemäss Strassengesetz[^13] aufgeteilt.
 
-Art. 31c
+<sup>3</sup> Bei Privatstrassen trägt die Gemeinde den Anteil der Strasse an den Restkosten.
 
-Anrechenbare Kosten 8
+###### Art. 31e \* Projektierung
 
-1 Anrechenbar sind jene Kosten, die mit der Massnahme in direktem Zusammenhang stehen.
-2 Ist bei der Aufhebung eines Bahnübergangs die Verlegung einer Strasse erforderlich, kann ein Teil der Kosten
-angerechnet werden.
-3 Nicht anrechenbar sind:
+<sup>1</sup> Die Projektierung wird unter der Leitung der Transportunternehmung gemeinsam mit den Trägern der Strassenbaulast und der Direktion durchgeführt.
 
-1.
+<sup>2</sup> Bahnübergänge sind aufzuheben, sofern die notwendigen Erschliessungen mit verhältnismässigem Aufwand anderweitig sichergestellt werden können.
 
-die Kosten für Studien und Projekte, mit Ausnahme des Bauprojektes;
+# 4 Vollzug und Schlussbestimmung
 
-2.
+###### Art. 32 \* Vollzug
 
-die Kosten für besondere Massnahmen, die auf Begehren Beteiligter getroffen werden und für das Vorhaben nicht
-unbedingt notwendig sind, wobei der technische Fortschritt und die üblichen Standards angemessen
-einzubeziehen sind;
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-3.
+<sup>2</sup> Die Direktion vollzieht dieses Gesetz, soweit nicht andere Instanzen als zuständig erklärt werden.
 
-Entschädigungen an Behörden und Kommissionen sowie die Kosten der Beschaffung und Verzinsung von
-Baukrediten.
-4 Die Direktion bestimmt im Einzelfall die anrechenbaren Kosten.
+###### Art. 32a \* Übergangsbestimmung der Änderung vom 11. März 2009
 
-Art. 31d
+<sup>1</sup> Die Bestimmungen der Art. 31a–31e betreffend die Aufhebung und Sicherung von Bahnübergängen gelten für alle Bahnübergänge, deren Sanierung nach dem 1. November 2008 ausgeführt wird.
 
-Aufteilung der Restkosten 8
+###### Art. 33 Referendum und Inkrafttreten
 
-1 Die anrechenbaren Kosten werden nach Abzug des Kantonsbeitrages gemäss Art. 26 EBG 2 aufgeteilt.
-2 Die Restkosten werden in der Regel zu 70 Prozent auf die Bahn und zu 30 Prozent auf die Träger der
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-Strassenbaulast gemäss Strassengesetz 5 aufgeteilt.
-3 Bei Privatstrassen trägt die Gemeinde den Anteil der Strasse an den Restkosten.
+<sup>2</sup> Es tritt rückwirkend auf den 1. Januar 1997 in Kraft.
 
-Art. 31e
+<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 26. April 1987 über die Förderung des öffentlichen Verkehrs (Verkehrsgesetz)[^14].
 
-Projektierung 8
+A 1997, 155, 626
 
-1 Die Projektierung wird unter der Leitung der Transportunternehmung gemeinsam mit den Trägern der
-Strassenbaulast und der Direktion durchgeführt.
-2 Bahnübergänge sind aufzuheben, sofern die notwendigen Erschliessungen mit verhältnismässigem Aufwand
-anderweitig sichergestellt werden können.
+# Änderungstabelle - Nach Beschluss
 
-IV.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.01.1997 | 01.01.1997 | Erlass | Erstfassung | A 1997, 155, 626 |
+| 11.03.2009 | 01.06.2009 | Erlasstitel | geändert | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 28a | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Titel 3.3 | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 31a | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 31b | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 31c | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 31d | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 31e | eingefügt | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 32 | totalrevidiert | A 2009, 397, 948 |
+| 11.03.2009 | 01.06.2009 | Art. 32a | eingefügt | A 2009, 397, 948 |
+| 23.09.2015 | 01.01.2016 | Ingress | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 6 Abs. 3 | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 6a | eingefügt | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 6b | eingefügt | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Titel 2.1 | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Titel 2.2 | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Titel 2.3 | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Titel 3.1 | geändert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 23 | aufgehoben | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 24 | aufgehoben | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 25 | aufgehoben | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 26 | aufgehoben | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 27 | aufgehoben | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 28 | aufgehoben | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 29 | totalrevidiert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 30 | totalrevidiert | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 30a | eingefügt | A 2015, 1505, 2102 |
+| 23.09.2015 | 01.01.2016 | Art. 30b | eingefügt | A 2015, 1505, 2102 |
 
-VOLLZUG UND SCHLUSSBESTIMMUNG
+# Änderungstabelle - Nach Artikel
 
-Art. 32
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.01.1997 | 01.01.1997 | Erstfassung | A 1997, 155, 626 |
+| Erlasstitel | 11.03.2009 | 01.06.2009 | geändert | A 2009, 397, 948 |
+| Ingress | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Art. 4 Abs. 1 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Art. 6 Abs. 3 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Art. 6a | 23.09.2015 | 01.01.2016 | eingefügt | A 2015, 1505, 2102 |
+| Art. 6b | 23.09.2015 | 01.01.2016 | eingefügt | A 2015, 1505, 2102 |
+| Titel 2.1 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Titel 2.2 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Titel 2.3 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Titel 3.1 | 23.09.2015 | 01.01.2016 | geändert | A 2015, 1505, 2102 |
+| Art. 23 | 23.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1505, 2102 |
+| Art. 24 | 23.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1505, 2102 |
+| Art. 25 | 23.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1505, 2102 |
+| Art. 26 | 23.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1505, 2102 |
+| Art. 27 | 23.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1505, 2102 |
+| Art. 28 | 23.09.2015 | 01.01.2016 | aufgehoben | A 2015, 1505, 2102 |
+| Art. 28a | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 29 | 23.09.2015 | 01.01.2016 | totalrevidiert | A 2015, 1505, 2102 |
+| Art. 30 | 23.09.2015 | 01.01.2016 | totalrevidiert | A 2015, 1505, 2102 |
+| Art. 30a | 23.09.2015 | 01.01.2016 | eingefügt | A 2015, 1505, 2102 |
+| Art. 30b | 23.09.2015 | 01.01.2016 | eingefügt | A 2015, 1505, 2102 |
+| Titel 3.3 | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 31a | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 31b | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 31c | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 31d | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 31e | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
+| Art. 32 | 11.03.2009 | 01.06.2009 | totalrevidiert | A 2009, 397, 948 |
+| Art. 32a | 11.03.2009 | 01.06.2009 | eingefügt | A 2009, 397, 948 |
 
-Vollzug 8
-
-1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-2 Die Direktion vollzieht dieses Gesetz, soweit nicht andere Instanzen als zuständig erklärt werden.
-
-Art. 32a
-
-Übergangsbestimmung der Änderung vom 11. März 2009 8
-
-Die Bestimmungen der Art. 31a–31e betreffend die Aufhebung und Sicherung von Bahnübergängen gelten für alle
-Bahnübergänge, deren Sanierung nach dem 1. November 2008 ausgeführt wird.
-Art. 33
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen und in die
-Gesetzessammlung aufzunehmen.
-2 Es tritt rückwirkend auf den 1. Januar 1997 in Kraft.
-3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 26. April
-1987 über die Förderung des öffentlichen Verkehrs (Verkehrsgesetz) 6 .
-
-Endnoten
-1
-
-A 1997, 155, 626; in Kraft seit 1. Januar 1997
-
-2
-
-SR 742.101
-
-3
-
-SR 742.101.1
-
-4
-
-NG 611.1
-
-5
-
-NG 622.1
-
-6
-
-A 1987, 683
-
-7
-
-Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1023, 1530; in Kraft seit 1. Januar 1999
-
-8
-
-Fassung gemäss Landratsbeschluss vom 11. März 2009, A 2009, 397, 948; in Kraft seit 1. Juni 2009
-
-9
-
-SR 151.3
+[^1]: SR 742.101
+[^2]: SR 745.1
+[^3]: SR 151.3
+[^4]: NG 745.11
+[^5]: SR 745.16
+[^6]: SR 745.16
+[^7]: SR 742.101
+[^8]: SR 151.3
+[^9]: SR 742.101
+[^10]: NG 611.1
+[^11]: NG 622.1
+[^12]: SR 742.101
+[^13]: NG 622.1
+[^14]: A 1987, 683
