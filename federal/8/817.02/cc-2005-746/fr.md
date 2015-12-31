@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/746"
 title: "Ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2014-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20140715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20140715-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/746/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-746-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.02
 
 (ODAlOUs)
-du 23 novembre 2005 (Etat le 15 juillet 2014)
+du 23 novembre 2005 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires (LDAl)1,
@@ -637,8 +637,8 @@ dans le cas des produits soumis à autorisation: la mention à des fins publicit
 
 Art. 11
 
-Restrictions s’appliquant à la remise des boissons alcooliques
-et à la publicité qui s’y rapporte
+Restrictions s’appliquant à la remise des boissons alcooliques et à la
+publicité qui s’y rapporte
 
 1 Les boissons alcooliques ne doivent pas être remises aux enfants ni aux jeunes de
 moins de 16 ans. Les dispositions de la législation sur l’alcool sont réservées.
@@ -691,8 +691,8 @@ Denrées alimentaires et objets usuels
 
 Art. 11a33
 
-Limitation de la publicité concernant les préparations
-pour nourrissons
+Limitation de la publicité concernant les préparations pour
+nourrissons
 
 1 La publicité pour les préparations pour nourrissons doit être limitée aux publica-
 
@@ -891,8 +891,8 @@ Procédés technologiques
 
 Art. 19
 
-Procédés d’augmentation de la durée de conservation et
-de la sécurité hygiénique et microbiologique
+Procédés d’augmentation de la durée de conservation et de la
+sécurité hygiénique et microbiologique
 
 1 Les denrées alimentaires qui s’y prêtent peuvent être soumises à des procédés
 
@@ -2024,8 +2024,8 @@ existant, que son activité est conforme à ce guide des bonnes pratiques.
 
 Art. 54
 
-Remise de denrées alimentaires et d’objets usuels présentant
-un danger pour la santé humaine
+Remise de denrées alimentaires et d’objets usuels présentant un
+danger pour la santé humaine
 
 1 Si la personne responsable constate ou a des raisons de supposer que des denrées
 
@@ -2428,8 +2428,8 @@ Denrées alimentaires et objets usuels. O
 817.02
 
 Chapitre 6
-Importation, transit et exportation des denrées alimentaires
-et des objets usuels
+Importation, transit et exportation des denrées alimentaires et des
+objets usuels
 Art. 67
 
 Placement sous régime douanier84
@@ -2444,8 +2444,9 @@ de grande consommation ou dans un dépôt franc sous douane est assimilé à
 l’importation.85
 3 Les bureaux de douane procèdent aux contrôles nécessaires. La répartition des
 
-compétences stipulée par l’ordonnance du 18 avril 2007 concernant l’importation, le
-transit et l’exportation d’animaux et de produits animaux (OITE)86 est réservée.87
+compétences visée par l’ordonnance du 18 novembre 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les
+pays tiers86 est réservée.87
 4 Dans le cadre de leur activité de contrôle, les bureaux de douane peuvent demander
 le concours des autorités cantonales d’exécution.
 
@@ -2475,22 +2476,21 @@ art. 13 ou 14 LDAl sont interdits d’exportation.90
 85
 86
 87
+
 88
 89
-90
 
 Nouvelle teneur selon le ch. 47 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 47 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 RS 916.443.10
-Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
-(RO 2008 789).
+Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 18 nov. 2015 réglant les échanges
+d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays
+tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
 Nouvelle teneur selon le ch. I de l’O du 7 mars 2008, en vigueur depuis le 1er avr. 2008
 (RO 2008 789).
 Abrogés par le ch. I de l’O du 7 mars 2008, avec effet au 1er avr. 2008 (RO 2008 789).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4909).
 
 33
 
@@ -2556,11 +2556,13 @@ ayant donné lieu à contestation.
 3 Les autorités fédérales ainsi que, dans la mesure où elles accordent la réciprocité,
 
 les autorités communales et les autorités cantonales sont exonérées de tout émolument lorsqu’elles sollicitent des prestations en leur propre faveur.
-
+90
 91
 
 34
 
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4909).
 Nouvelle teneur selon le ch. 47 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
@@ -2935,15 +2937,66 @@ B. Emoluments perçus pour l’octroi d’une autorisation
 Francs
 
 1
+
+Denrées alimentaires
+
 1.1
+
+Denrées alimentaires visées à l’art. 5, al. 1
+Appréciation, attribution de la dénomination spécifique et
+autorisation
+
+200 à 3 500
+
 1.2
+
+Tests de marché visé à l’art. 7
+
+200 à 2 500
+
 1.3
+
+Traitement des denrées alimentaires visé à l’art. 20
+
+300 à 50 000
+
 1.4
 
+Autorisation de nouvelles adjonctions visées à l’art. 20,
+al. 10, de l’ordonnance du DFI du 23 novembre 2005 sur les
+aliments spéciaux106 Examen de la composition, autorisation
+de mise sur le marché; appréciation et autorisation de la publicité
+
+200 à 6 000
+
 1.5
+
+Autorisation visée à l’art. 22, al. 1
+
+200 à 50 000
+
 1.6
+
+Autorisation visée à l’art. 6, al. 5, de l’ordonnance du DFI du
+23 novembre 2005 sur l’eau potable, l’eau de source et l’eau
+minérale107
+
+200 à 6 000
+
 1.7
+
+Autorisation visée à l’art. 7 de l’ordonnance du DFI du
+23 novembre 2005 sur l’addition de substances essentielles
+ou physiologiquement utiles aux denrées alimentaires108
+
+200 à 6 000
+
 1.8
+
+Autorisations visées à l’art. 7, al. 2, de l’ordonnance du DFI
+du 23 novembre 2005 sur les boissons alcooliques109
+
+200 à 3 500
 
 105
 106
@@ -2953,37 +3006,6 @@ Francs
 
 40
 
-Denrées alimentaires
-Denrées alimentaires visées à l’art. 5, al. 1
-Appréciation, attribution de la dénomination spécifique
-et autorisation
-Tests de marché visé à l’art. 7
-Traitement des denrées alimentaires visé à l’art. 20
-Autorisation de nouvelles adjonctions visées à l’art. 20, al. 10,
-de l’ordonnance du DFI du 23 novembre 2005 sur les aliments
-spéciaux106
-Examen de la composition, autorisation de mise sur le marché;
-appréciation et autorisation de la publicité
-Autorisation visée à l’art. 22, al. 1
-Autorisation visée à l’art. 6, al. 5, de l’ordonnance du DFI du
-23 novembre 2005 sur l’eau potable, l’eau de source et l’eau
-minérale107
-Autorisation visée à l’art. 7 de l’ordonnance du DFI du
-23 novembre 2005 sur l’addition de substances essentielles
-ou physiologiquement utiles aux denrées alimentaires108
-Autorisations visées à l’art. 7, al. 2, de l’ordonnance du DFI
-du 23 novembre 2005 sur les boissons alcooliques109
-
-200 à 3 500
-200 à 2 500
-300 à 50 000
-200 à 6 000
-
-200 à 50 000
-200 à 6 000
-200 à 6 000
-200 à 3 500
-
 Nouvelle teneur selon le ch. II de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3669).
 RS 817.022.104
@@ -2991,50 +3013,67 @@ RS 817.022.102
 RS 817.022.32
 RS 817.022.110
 
-817.02
-
 Denrées alimentaires et objets usuels. O
+
+817.02
 
 Francs
 
 2
-2.1
-
-2.2
-
-3
-3.1
-3.2
-3.3
 
 Additifs
+
+2.1
+
 Nouvel additif:
 Etude de la documentation du point de vue de la nécessité
-technologique, du champ d’application, de la toxicologie
-et des méthodes d’analyse; détermination d’une concentration
+technologique, du champ d’application, de la toxicologie et
+des méthodes d’analyse; détermination d’une concentration
 maximale
-Nouveau champ d’application:
-Etude de la documentation du point de vue de la nécessité
-technologique et des méthodes d’analyse
-Objets usuels
-Autorisation des tests de marché visés à l’art. 32, al. 1
-Autorisation de substances ou de produits visés aux art. 8,
-al. 1, 10, al. 1, 17, al. 1, et 21, al. 3, de l’ordonnance du DFI
-du 23 novembre 2005 sur les objets et matériaux110
-Autorisation d’un gaz propulseur pour générateurs d’aérosols
 
 200 à 6 000
 
+2.2
+
+Nouveau champ d’application:
+Etude de la documentation du point de vue de la nécessité
+technologique et des méthodes d’analyse
+
 300 à 3 500
 
+3
+
+Objets usuels
+
+3.1
+
+Autorisation des tests de marché visés à l’art. 32, al. 1
+
 300 à 3 000
+
+3.2
+
+Autorisation de substances ou de produits visés aux art. 8,
+al. 1, 10, al. 1, 17, al. 1, et 21, al. 3, de l’ordonnance du DFI
+du 23 novembre 2005 sur les objets et matériaux110
+
 300 à 2 500
+
+3.3
+
+Autorisation d’un gaz propulseur pour générateurs d’aérosols
+
 300 à 3 000
 
 C. Emoluments perçus pour les examens
 Francs
 
 1
+
+Diplôme fédéral de chimiste des denrées alimentaires
+Délivrance du diplôme selon l’art. 6 de l’ordonnance du
+9 novembre 2011 sur la formation et l’examen des personnes
+chargées de l’exécution de la législation sur les denrées alimentaires (OExaDAl)111
 
 2
 
@@ -3043,17 +3082,12 @@ Francs
 110
 111
 
-Diplôme fédéral de chimiste des denrées alimentaires
-Délivrance du diplôme selon l’art. 6 de l’ordonnance du
-9 novembre 2011 sur la formation et l’examen des personnes
-chargées de l’exécution de la législation sur les denrées
-alimentaires (OExaDAl)111
 Diplôme fédéral d’inspecteur des denrées alimentaires
 a. examen de diplôme selon l’art. 14 OExaDAl
 b. délivrance du diplôme selon l’art. 20 OExaDAl
 Diplôme fédéral de contrôleur des denrées alimentaires
-a. examen théorique de l’examen de diplôme selon l’art. 27
-OExaDAl
+a. examen théorique de l’examen de diplôme selon
+l’art. 27 OExaDAl
 b. délivrance du diplôme selon l’art. 33 OExaDAl
 
 50
