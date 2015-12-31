@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/186"
 title: "Bundesgesetz vom 22. Dezember 1999 über die Währung und die Zahlungsmittel (WZG)"
 short: "WZG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20070101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/186/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-186-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 941.10
 
 (WZG)
-vom 22. Dezember 1999 (Stand am 1. Januar 2007)
+vom 22. Dezember 1999 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 122 Absatz 1 und 123 Absatz 1 der Bundesverfassung1,
@@ -73,7 +73,7 @@ BBl 1999 7258
 
 941.10
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2. Abschnitt: Münzordnung
 Art. 4
@@ -93,6 +93,29 @@ deren Nennwert im Einvernehmen mit der Schweizerischen Nationalbank fest.
 5 Er ordnet den Münzwechsel durch öffentliche Kassen des Bundes und die Aus-
 
 scheidung beschädigter, unansehnlicher und gefälschter Münzen.
+Art. 4a3
+
+Gewerbliche Leistungen
+
+1 Die Eidgenössische Münzstätte kann Dritten gewerbliche Leistungen erbringen,
+
+wenn diese Leistungen:
+a.
+
+mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+
+b.
+
+die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+
+c.
+
+keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
+
+2 Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrech-
+
+nung zu mindestens kostendeckenden Preisen zu erbringen. Das zuständige Departement kann für bestimmte Leistungen Ausnahmen zulassen, wenn dadurch die
+Privatwirtschaft nicht konkurrenziert wird.
 Art. 5
 
 Münzverkehr
@@ -114,8 +137,18 @@ Gedenk- und Anlagemünzen
 
 Umlaufmünzen in besonderen Qualitäten sowie Gedenk- und Anlagemünzen prägen.
 Diese Münzen können über dem Nennwert abgegeben werden.
-2 Das zuständige Departement3 bestimmt die Nennwerte, Bilder und Eigenschaften
 
+3
+
+2
+
+Eingefügt durch Anhang Ziff. 5 des BG vom 19. Juni 2015 (Optimierung Neues Rechnungsmodell), in Kraft seit 1. Jan. 2016 (AS 2015 4009; BBl 2014 9329).
+
+Währung und Zahlungsmittel. BG
+
+941.10
+
+2 Das zuständige Departement4 bestimmt die Nennwerte, Bilder und Eigenschaften
 der Gedenk- und Anlagemünzen. Es entscheidet, welche Gedenk- und Anlagemünzen zu prägen, auszugeben und ausser Kurs zu setzen sind.
 
 3. Abschnitt: Notenordnung
@@ -129,17 +162,6 @@ aus. Sie bestimmt deren Nennwerte und Gestaltung.
 2 Sie nimmt die nicht benötigten Noten unbeschränkt gegen Vergütung des Nenn-
 
 werts zurück.
-
-3
-
-2
-
-Zur Zeit Eidgenössisches Finanzdepartement
-
-Währung und die Zahlungsmittel
-
-941.10
-
 3 Die Nationalbank zieht abgenützte und beschädigte Noten aus dem Umlauf zurück.
 4 Die Nationalbank kann zur Gewährleistung der Bargeldversorgung Vorschriften
 
@@ -171,30 +193,28 @@ umzutauschen.
 
 fällt an den Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden.
 
-4. Abschnitt: Sichtguthaben bei der Schweizerischen Nationalbank
-Art. 10
-Die Nationalbank legt die Bedingungen, unter denen Träger des Zahlungsverkehrs
-bei ihr auf Franken lautende Sichtguthaben unterhalten können, gestützt auf das
-Nationalbankgesetz vom 23. Dezember 19534 fest.
-
 4
 
-[AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144
-Anhang Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute das BG
-vom 3. Okt. 2003 (SR 951.11).
+Zur Zeit das Eidgenössisches Finanzdepartement
 
 3
 
 941.10
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+4. Abschnitt: Sichtguthaben bei der Schweizerischen Nationalbank
+Art. 10
+Die Nationalbank legt die Bedingungen, unter denen Träger des Zahlungsverkehrs
+bei ihr auf Franken lautende Sichtguthaben unterhalten können, gestützt auf das
+Nationalbankgesetz vom 23. Dezember 19535 fest.
 
 5. Abschnitt: Strafbestimmung
 Art. 11
 1 Wer entgegen den Vorschriften von Artikel 99 der Bundesverfassung und dieses
 
 Gesetzes auf Schweizerfranken lautende Münzen oder Banknoten ausgibt oder in
-Umlauf setzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.5
+Umlauf setzt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.6
 2 Die Widerhandlungen unterliegen der Bundesgerichtsbarkeit.
 
 6. Abschnitt: Referendum und Inkrafttreten
@@ -202,68 +222,38 @@ Art. 12
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 20006
+Datum des Inkrafttretens: 1. Mai 20007
 
 5
+
 6
+7
 
 4
 
+[AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144
+Anhang Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute das BG
+vom 3. Okt. 2003 (SR 951.11).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-BRB vom 12. April 2000 (AS 2000 1147)
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+BRB vom 12. April 2000
 
-Währung und die Zahlungsmittel
+Währung und Zahlungsmittel. BG
 
 941.10
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Das Bundesgesetz vom 18. Dezember 19707 über das Münzwesen
-wird aufgehoben.
-2. Das Obligationenrecht8 wird wie folgt geändert:
-Art. 84
-...
+1. –4. …8
 
-3. Das Strafgesetzbuch9 wird wie folgt geändert:
-Ingress
-...
-Art. 243
-...
-Art. 244 Abs. 1
-...
-Art. 249
-...
-Art. 327
-Aufgehoben
-
-7
 8
-9
 
-[AS 1971 360, 1997 2755]
-SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2000 1144 konsultiert werden.
 
 5
 
 941.10
 
-4. Das Nationalbankgesetz vom 23. Dezember 195310
-wird wie folgt geändert:
-Ingress
-...
-III. Kapitel (Art. 17–24)
-Aufgehoben
-Art. 63 Ziff. 2 Bst. d–f
-Aufgehoben
-Art. 64 und 65
-Aufgehoben
-
-10
-
 6
 
-SR 951.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
