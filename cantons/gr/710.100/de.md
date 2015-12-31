@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/43719/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/43721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den Finanzhaushalt des Kantons Graubünden
 (Finanzhaushaltsgesetz; FHG)
-Vom 19. Oktober 2011 (Stand 31. Dezember 2015)
+Vom 19. Oktober 2011 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -32,7 +32,7 @@ kantonale Arbeitslosenkasse gelten die Vorgaben über die Führung des Finanzhau
 Für die politischen Gemeinden gilt das Gesetz, soweit nicht abweichende kantonale
 Bestimmungen gelten oder das Gesetz ausdrücklich kantonale Tatbestände regelt.
 4
-Für die Regional- und Gemeindeverbände sowie die Bürgergemeinden gilt das Gesetz sinngemäss, soweit nicht besondere Bestimmungen gelten.
+Für die Regionen und Gemeindeverbände sowie die Bürgergemeinden gilt das Gesetz sinngemäss, soweit nicht besondere Bestimmungen gelten. *
 Art. 2
 Finanz- und Verwaltungsvermögen
 1
@@ -65,8 +65,7 @@ Einnahmen, Ausgaben und Anlagen
 Einnahmen sind Zahlungen Dritter, die das Finanzvermögen vermehren oder zur
 Finanzierung von Verwaltungsvermögen geleistet werden.
 2
-Ausgaben sind Zahlungen an Dritte, die das Finanzvermögen vermindern, oder
-Leistungen, die Finanzvermögen zur Erfüllung öffentlicher Aufgaben binden.
+Eine Ausgabe ist die Bindung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben. *
 3
 Eine Anlage ist ein Finanzvorgang, mit dem ein frei realisierbarer Wert beschafft
 wird.
@@ -280,8 +279,7 @@ b)
 für jährliche Mehrausgaben bis 20 Prozent eines Verpflichtungskredites;
 c)
 für Mehrausgaben, soweit sie durch sachbezogene Mehreinnahmen oder Minderausgaben im gleichen Rechnungsjahr ausgeglichen werden;
-d)
-für Kreditumlagerungen innerhalb der Ausbaukredite der einzelnen Strassenkategorien.
+d) * für Kreditumlagerungen innerhalb der Ausbaukredite der einzelnen Strassenkategorien sowie zwischen gleich lautenden Beitragskonten der Erfolgsrechnung und der Investitionsrechnung.
 Art. 22
 Spezialfinanzierungen
 1
@@ -511,7 +509,7 @@ werden Beiträge grundsätzlich durch Verfügung der zuständigen Instanz gewäh
 
 Die Beiträge können soweit zweckmässig auch durch einen öffentlich-rechtlichen
 Vertrag gewährt und mit einem Leistungsauftrag verbunden werden. Solche Verträge
-müssen eine Kündigungsklausel enthalten.
+müssen eine Kündigungsklausel enthalten oder befristet sein. *
 Art. 41
 Lineare Beitragskürzungen
 1
@@ -593,11 +591,10 @@ Beiträge. Vorbehalten bleiben längere gesetzliche Verjährungsfristen.
 Art. 47
 Zusicherung und Auszahlung
 1
-Beiträge dürfen nur im Rahmen des Budgets zugesichert werden. Dabei sind
-Dringlichkeit und Bedeutung der Vorhaben zu berücksichtigen.
+Beiträge dürfen nur soweit zugesichert werden, als ihre Ablösung im Rahmen des
+Budgets und des Finanzplans gewährleistet ist. Dabei sind Dringlichkeit und Bedeutung der Vorhaben zu berücksichtigen. *
 2
-Sofern nach Gesetz oder Verordnung ausdrücklich die Regierung für die Beitragsgewährung zuständig ist, kann sie diese Kompetenz für geringfügige Beiträge an die
-Departemente oder Dienststellen übertragen.
+…*
 3
 Die Regierung bestimmt die minimale Beitragshöhe pro Empfänger und Bereich
 und legt die weiteren Abwicklungsmodalitäten fest.
@@ -658,6 +655,12 @@ Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 3662 ff.
 13
 
 710.100
+Art. 53b *
+Auflösung von Beitragsrückstellungen
+1
+Die Auflösung der erfolgten Rückstellungen aufgrund von Beitragszusicherungen
+wird im Zeitpunkt des Inkrafttretens der Teilrevision von Artikel 47 Absatz 1 direkt
+dem Eigenkapital gutgeschrieben.
 Art. 54
 Übergangsfrist für die Gemeinden
 1
@@ -697,6 +700,13 @@ Beschluss
 19.10.2011
 04.12.2012
 04.12.2012
+13.01.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 15.12.2015
 15.12.2015
 
@@ -704,24 +714,52 @@ Inkrafttreten
 01.12.2012
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
 
 Element
 Erlass
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 1 Abs. 4
+Art. 3 Abs. 2
+Art. 21 Abs. 1, d)
 Art. 25 Abs. 3
+Art. 40 Abs. 2
+Art. 47 Abs. 1
+Art. 47 Abs. 2
 Art. 53a
+Art. 53b
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-005
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
 2015-049
 2015-049
 
@@ -732,34 +770,69 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 4
+Art. 3 Abs. 2
+Art. 21 Abs. 1, d)
 Art. 25 Abs. 3
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 40 Abs. 2
+Art. 47 Abs. 1
+Art. 47 Abs. 2
 Art. 53a
+Art. 53b
 
 16
 
 Beschluss
 19.10.2011
+13.01.2015
+15.12.2015
+15.12.2015
 15.12.2015
 04.12.2012
 04.12.2012
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 15.12.2015
 
 Inkrafttreten
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-005
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
 2015-049
 2015-049

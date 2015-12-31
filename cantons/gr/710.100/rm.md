@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/43719/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/43721/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha da finanzas dal chantun Grischun (lescha da
 finanzas; LFC)
-dals 19-10-2011 (versiun dals 31-12-2015)
+dals 19-10-2011 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2), suenter avair gì invista da
@@ -35,9 +35,9 @@ Per las vischnancas politicas vala questa lescha, uschenavant ch'i na valan betg
 disposiziuns chantunalas divergentas u uschenavant che questa lescha na regla betg
 expressivamain causals chantunals.
 4
-Per las corporaziuns regiunalas e per las corporaziuns da vischnancas sco er per las
-vischnancas burgaisas vala questa lescha confurm al senn, nun ch'i valian
-disposiziuns spezialas.
+Per las regiuns e per las corporaziuns da vischnancas sco er per las vischnancas
+burgaisas vala questa lescha confurm al senn, nun ch'i valian disposiziuns
+spezialas. *
 Art. 2
 Facultad finanziala ed administrativa
 1
@@ -70,8 +70,8 @@ Entradas, expensas ed investiziuns
 Entradas èn pajaments da terzas persunas che augmentan la facultad finanziala u
 che vegnan prestads per finanziar la facultad administrativa.
 2
-Expensas èn pajaments a terzas persunas che reduceschan la facultad finanziala u
-prestaziuns che lian la facultad finanziala per ademplir incumbensas publicas.
+In'expensa è l'utilisaziun da facultad finanziala cun l'intent d'ademplir incumbensas
+publicas. *
 3
 Ina investiziun è in process finanzial, cun il qual vegn creada ina valur ch'è
 realisabla libramain.
@@ -309,9 +309,9 @@ c)
 per expensas supplementaras, uschenavant ch'ellas vegnan gulivadas il medem
 onn da gestiun tras entradas supplementaras u tras expensas pli pitschnas che
 sa refereschan a la medema chaussa;
-d)
-per spustaments da credits entaifer ils credits da renovaziun da las singulas
-categorias da vias.
+d) * per spustaments da credits entaifer ils credits da renovaziun da las singulas
+categorias da vias sco er tranter contos da contribuziuns dal medem num dal
+quint economic e dal quint d'investiziun.
 Art. 22
 Finanziaziuns spezialas
 1
@@ -350,7 +350,6 @@ da la facultad, da las finanzas e dal retgav.
 Per instituziuns che survegnan contribuziuns da gestiun considerablas po
 l'executiva fixar ils princips da rendaquint che vegnan renconuschids en general e
 che valan per ellas.
-
 6
 
 710.100
@@ -585,7 +584,7 @@ tras in conclus u tras ina disposiziun da l'instanza cumpetenta.
 2
 Sche quai è cunvegnent, pon las contribuziuns er vegnir concedidas tras in contract
 da dretg public e vegnir cumbinadas cun ina incarica da prestaziun. Tals contracts
-ston cuntegnair ina clausula da desditga.
+ston cuntegnair ina clausula da desditga u avair ina durada limitada. *
 Art. 41
 Reducziuns linearas da contribuziuns
 1
@@ -683,19 +682,18 @@ in auter intent u che n'èn betg vegnidas duvradas ston vegnir restituidas cun t
 La restituziun po vegnir fatga valair entaifer 1 onn dapi la constataziun. Il dretg da
 pretender la restituziun surannescha 20 onns suenter il pajament da las
 contribuziuns. Resalvads restan termins legals da surannaziun pli lungs.
-Art. 47
-Garanzia e pajament
-1
-Contribuziuns dastgan vegnir garantidas mo en il rom dal budget. En quest connex
-ston vegnir resguardadas l'urgenza e l'impurtanza dals projects.
+
 12
 
 710.100
+Art. 47
+Garanzia e pajament
+1
+Contribuziuns dastgan vegnir garantidas mo, per quant che lur amortisaziun è
+garantida en il rom dal preventiv e dal plan da finanzas. En quest connex ston vegnir
+resguardadas l'urgenza e l'impurtanza dals projects. *
 2
-
-Uschenavant che la regenza è expressivamain cumpetenta tras lescha u tras
-ordinaziun per conceder contribuziuns, po ella surdar questa cumpetenza per
-pitschnas contribuziuns als departaments u als posts da servetsch.
+…*
 3
 La regenza fixescha l'import minimal da la contribuziun per retschavidra u per
 retschavider e per sectur e fixescha las ulteriuras modalitads d'execuziun.
@@ -732,12 +730,6 @@ Ils transferiments da valurs da la facultad finanziala en la facultad administra
 ch'èn necessaris suenter che questa lescha è entrada en vigur, vegnan fatgs sur la
 bilantscha senza ulteriura procedura da permissiun d'expensas. Resalvà resta per il
 chantun l'artitgel 16 cifra 4 da la constituziun chantunala.
-Art. 53
-Nova valitaziun da la bilantscha
-1
-Il mument che questa lescha entra en vigur vegnan valitadas da nov la facultad
-finanziala, las retenziuns, las posiziuns transitoricas e la facultad administrativa dal
-chantun, cun excepziun da las contribuziuns d'investiziun e da las vias.
 
 1)
 2)
@@ -748,8 +740,13 @@ L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2011, p. 3662 ss.
 13
 
 710.100
+Art. 53
+Nova valitaziun da la bilantscha
+1
+Il mument che questa lescha entra en vigur vegnan valitadas da nov la facultad
+finanziala, las retenziuns, las posiziuns transitoricas e la facultad administrativa dal
+chantun, cun excepziun da las contribuziuns d'investiziun e da las vias.
 2
-
 Gudogns da revalitaziun or da la facultad finanziala ed administrativa sco er
 gudogns e perditas or da la nova valitaziun da las retenziuns e da las posiziuns
 transitoricas vegnan attribuids u indebitads directamain a l'agen chapital.
@@ -761,6 +758,12 @@ Incumbensa dal princip da la limitaziun da taglia
 La dissoluziun da la cudeschaziun transitorica activa pervia dal princip da la
 limitaziun da taglia vegn messa a quint directamain a l'agen chapital durant l'onn da
 l'entrada en vigur da la revisiun parziala da l'artitgel 25 alinea 3.
+Art. 53b *
+Dissoluziun da retenziuns da contribuziuns
+1
+La dissoluziun da las retenziuns fatgas pervia da garanzias da survegnir
+contribuziuns vegn messa a quint directamain a l'agen chapital il mument da
+l'entrada en vigur da la revisiun parziala da l'artitgel 47 alinea 1.
 Art. 54
 Termin transitoric per las vischnancas
 1
@@ -786,7 +789,6 @@ Referendum ed entrada en vigur
 Questa lescha è suttamessa al referendum facultativ 1).
 2
 La regenza fixescha il termin da l'entrada en vigur da questa lescha 2).
-
 1)
 
 2)
@@ -805,6 +807,13 @@ Conclus
 19-10-2011
 04-12-2012
 04-12-2012
+13-01-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
 15-12-2015
 15-12-2015
 
@@ -812,24 +821,52 @@ Entrada en vigur
 01-12-2012
 01-01-2013
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
 31-12-2015
+01-01-2016
+01-01-2016
+01-01-2016
 31-12-2015
+01-01-2016
 
 Element
 relasch
 Art. 38 al. 1
 Art. 38 al. 2
+Art. 1 al. 4
+Art. 3 al. 2
+Art. 21 al. 1, d)
 Art. 25 al. 3
+Art. 40 al. 2
+Art. 47 al. 1
+Art. 47 al. 2
 Art. 53a
+Art. 53b
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada
+midada
+midada
 aboliziun
+midada
+midada
+aboliziun
+integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-005
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
 2015-049
 2015-049
 
@@ -840,34 +877,69 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 4
+Art. 3 al. 2
+Art. 21 al. 1, d)
 Art. 25 al. 3
 Art. 38 al. 1
 Art. 38 al. 2
+Art. 40 al. 2
+Art. 47 al. 1
+Art. 47 al. 2
 Art. 53a
+Art. 53b
 
 16
 
 Conclus
 19-10-2011
+13-01-2015
+15-12-2015
+15-12-2015
 15-12-2015
 04-12-2012
 04-12-2012
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
 15-12-2015
 
 Entrada en vigur
 01-12-2012
+01-01-2016
+01-01-2016
+01-01-2016
 31-12-2015
 01-01-2013
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
 31-12-2015
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
+midada
+midada
 aboliziun
 midada
 midada
+midada
+midada
+aboliziun
+integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-005
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
 2015-049
 2015-049
