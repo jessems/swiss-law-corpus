@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "915.13.1"
 title: "ARRÊTÉ instituant un Fonds d'encouragement en faveur des écoles d'agriculture de Marcelin et de Grange-Verney, de l'Ecole ménagère rurale, de l'Ecole de fromagerie et d'industrie laitière de Moudon et de l'Ecole professionnelle supérieure technico-agricole de Marcelin"
 lang: "fr"
-version: "2000-12-18"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e535f566-f956-4afd-965f-ad0061b72522/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/915.13.1?id=62902ab5-8b71-403f-80a3-35a18b9bcd8d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20010"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle[^1]
 
-vu le préavis du Département de l'économie
+vu le préavis du Département de l'économie[^2]
 
 arrête
 
@@ -51,9 +51,9 @@ arrête
 
 <sup>1</sup> Le capital de base est constitué de la dotation initiale et des revenus accumulés à ce jour par les éléments constituant du fonds (voir art. 2). Toutefois, il est fixé à Fr. 150'000.-. Sa partie excédentaire par rapport à ce montant, de même que les intérêts produits annuellement, servent au financement des actions décidées.
 
-###### Art. 5[^2]
+###### Art. 5[^3]
 
-<sup>1</sup> La direction des écoles concernées soumet ses propositions d'engagement de dépenses, conformes au but défini à l'article 3, au Service de l'agriculture qui a pouvoir de décision quant au bien-fondé des demandes.
+<sup>1</sup> La direction des écoles concernées soumet ses propositions d'engagement de dépenses, conformes au but défini à l'article 3, au service en charge de l'agriculture qui a pouvoir de décision quant au bien-fondé des demandes.
 
 ###### Art. 6
 
@@ -64,5 +64,5 @@ arrête
 <sup>1</sup> Le Département de l'économie est chargé de l'exécution du présent arrêté qui entre immédiatement en vigueur.
 
 [^1]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[^2]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^3]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
