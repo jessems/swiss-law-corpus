@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Verordnung vom 28. September 2007 über die Gebühren des Bundesamtes für Zivilluftfahrt (GebV-BAZL)"
 short: "GebV-BAZL"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-720-20140901-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-720-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für Zivilluftfahrt
 748.112.11
 
 (GebV-BAZL)
-vom 28. September 2007 (Stand am 1. September 2014)
+vom 28. September 2007 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 Absatz 3 des Luftfahrtgesetzes vom 21. Dezember 19481
@@ -37,31 +37,33 @@ das Bundesamt für Zivilluftfahrt (BAZL) erlässt beziehungsweise erbringt gest�
 auf:
 a.
 
-die Verordnung (EG) Nr. 1702/20032;
+die schweizerische Luftfahrtgesetzgebung;
 
 b.
 
-die Verordnung (EG) Nr. 2042/20033;
+die gemäss Anhang des Abkommens vom 21. Juni 19992 zwischen der
+Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
+über den Luftverkehr durch die Schweiz übernommenen Rechtsakte der
+Europäischen Union.3
 
-c.
+2 Diese Verordnung ist nicht anwendbar auf die Erhebung von Gebühren für Verfü-
 
-die schweizerische Luftfahrtgesetzgebung.4
+gungen und Dienstleistungen, welche die Europäische Agentur für Flugsicherheit
+(EASA) oder in ihrem Auftrag das BAZL (Art. 14 Abs. 1 und Art. 17) direkt erlässt
+beziehungsweise erbringt.4
+3 Erbringt eine ausländische Behörde auf Begehren des BAZL eine Dienstleistung
+
+im Ausland zugunsten eines schweizerischen Unternehmens, so hat dieses die dafür
+anfallenden Gebühren vollumfänglich zu tragen.
 
 AS 2007 5101
 1
 SR 748.0
 2
-Verordnung (EG) Nr. 1702/2003 der Kommission vom 24. Sept. 2003 zur Festlegung der
-Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die
-Zulassung von Entwicklungs- und Herstellungsbetrieben, in der für die Schweiz jeweils
-verbindlichen Fassung gemäss Anhang Ziff. 3 des Abk. vom 21. Juni 1999 zwischen der
-Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68).
+SR 0.748.127.192.68
 3
-Verordnung (EG) Nr. 2042/2003 der Kommission vom 20. Nov. 2003 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen,
-Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und
-Personen, die diese Tätigkeiten ausführen. in der für die Schweiz jeweils verbindlichen
-Fassung gemäss Anhang Ziff. 3 des Abk. vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr
-(SR 0.748.127.192.68).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 4
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
@@ -69,23 +71,13 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 1
 
 748.112.11
+Art. 2
 
 Luftfahrt
 
-2 Diese Verordnung ist nicht anwendbar auf die Erhebung von Gebühren für Verfü-
-
-gungen und Dienstleistungen, welche die Europäische Agentur für Flugsicherheit
-(EASA) oder in ihrem Auftrag das BAZL (Art. 14 Abs. 1 und Art. 17) direkt erlässt
-beziehungsweise erbringt.5
-3 Erbringt eine ausländische Behörde auf Begehren des BAZL eine Dienstleistung
-
-im Ausland zugunsten eines schweizerischen Unternehmens, so hat dieses die dafür
-anfallenden Gebühren vollumfänglich zu tragen.
-Art. 2
-
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besonderen Regelungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20046 (AllgGebV).
+Soweit diese Verordnung keine besonderen Regelungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20045 (AllgGebV).
 Art. 3
 
 Gebührenpflicht
@@ -119,7 +111,14 @@ gebührenpflichtigen Person sowie des öffentlichen Interesses eine Gebühr erm�
 oder erlassen werden.
 4 Das BAZL kann Bundesstellen von den Gebühren befreien, wenn sie die Dienst-
 
-leistung für sich selbst in Anspruch nehmen.7
+leistung für sich selbst in Anspruch nehmen.6
+Art. 67
+
+Zuschlag
+
+Für Verfügungen oder Dienstleistungen, die einen ausserordentlichen Verwaltungsaufwand erfordern oder die auf Gesuch hin oder aus Verschulden der gebührenpflichtigen Person dringlich oder ausserhalb der üblichen Arbeitszeit verrichtet
+werden, können Zuschläge bis zu 50 Prozent der Gebühr, mindestens aber von 100
+Franken, erhoben werden.
 
 5
 6
@@ -127,23 +126,17 @@ leistung für sich selbst in Anspruch nehmen.7
 
 2
 
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
 SR 172.041.1
 Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 
 Gebühren des Bundesamtes für Zivilluftfahrt. V
 
-Art. 6
+Art. 7
 
 748.112.11
-
-Zuschlag
-
-Für Verfügungen oder Dienstleistungen, die einen ausserordentlichen Verwaltungsaufwand erfordern oder die auf Gesuch hin oder aus Verschulden der gebührenpflichtigen Person dringlich oder ausserhalb der üblichen Arbeitszeit verrichtet
-werden, können Zuschläge bis zu 50 Prozent der Gebühr erhoben werden.
-Art. 7
 
 Ablehnung oder Rückzug eines Gesuchs, Wiederholung
 oder Verhinderung einer Prüfung
@@ -174,15 +167,10 @@ Art. 9
 Auslagen
 
 Als Auslagen gelten über die Kosten nach Artikel 6 AllgGebV8 hinaus:
+a.9 …
 
 8
 9
-
-a.
-
-Taggelder, Entschädigungen und Vergütungen nach der Verordnung vom
-12. Dezember 19969 über die Taggelder und Vergütungen der Mitglieder
-ausserparlamentarischer Kommissionen;
 
 b.
 
@@ -192,16 +180,6 @@ Untersuchungen oder die Beschaffung von Unterlagen oder Material verursacht werd
 c.
 
 Kosten, die durch Evaluationen und Stellungnahmen von Gemeinde-, Kantons- oder Bundesinstanzen beim Vollzug des Luftfahrtrechts entstehen;
-
-SR 172.041.1
-[AS 1997 167. AS 2009 6137 Ziff. II 2]. Siehe heute: die Art. 8l-8t der Regierungs- und
-Verwaltungsorganisationsverordnung vom 25. Nov. 1998 (SR 172.010.1).
-
-3
-
-748.112.11
-
-Luftfahrt
 
 d.
 
@@ -221,12 +199,20 @@ g.
 
 Kosten, die durch den Einsatz von Programmen zur elektronischen Datenverarbeitung verursacht werden, sowie Infrastrukturkosten;
 
-h.
+SR 172.041.1
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4411).
 
-Kosten für die Anfertigung und Abgabe von Vervielfältigungen, insbesondere von Fotokopien.
+3
+
+748.112.11
+h.
 
 Art. 10
 
+Luftfahrt
+
+Kosten für die Anfertigung und Abgabe von Vervielfältigungen, insbesondere von Fotokopien.
 Voranschlag
 
 1 Die gebührenpflichtige Person kann Auskunft über die voraussichtlichen Gebühren
@@ -269,18 +255,11 @@ Gebührenverfügung
 1 Das BAZL verfügt die Gebühr, die Auslagen, die Zahlungsart und die Zahlungs-
 
 frist in der Regel unmittelbar nachdem es die Dienstleistung erbracht oder die Verfügung erlassen hat.
-2 Erstreckt sich eine Dienstleistung über mehrere Jahre, so kann das BAZL eine oder
+2 Erstreckt sich eine Dienstleistung über einen längeren Zeitraum oder umfasst sie
 
-mehrere Zwischengebühren erheben. Diese sind nach Erreichen klar festgelegter
-
-4
-
-748.112.11
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
-
-Teilziele zu entrichten. Die Summe der Zwischengebühren darf die Maximalgebühr
-für die gesamte Dienstleistung nicht übersteigen.
+mehrere Teilleistungen, so kann das BAZL eine oder mehrere Teilgebühren erheben.
+Die Summe der Teilgebühren darf eine allfällige Maximalgebühr für die gesamte
+Dienstleistung nicht übersteigen.10
 
 2. Abschnitt: Luftfahrtgeräte
 Art. 14
@@ -288,12 +267,21 @@ Art. 14
 Musterzulassungen
 
 1 Es werden direkt von der EASA erhoben:
+10
+
+4
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+748.112.11
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
 
 a.
 
 die Gebühren für Musterprüfungen zur Erteilung von Musterzulassungen,
-eingeschränkten Musterzulassungen oder ergänzenden Musterzulassungen
-im Sinne der Verordnung (EG) Nr. 1702/200310 11;
+eingeschränkten Musterzulassungen oder ergänzenden Musterzulassungen;
 
 b.
 
@@ -301,30 +289,21 @@ die Gebühren für die Genehmigung von Änderungen und Reparaturen;
 
 c.
 
-die Jahresgebühren für Inhaber von Musterzulassungen oder von eingeschränkten Musterzulassungen im Sinne der Verordnung (EG) Nr.
-1702/2003.
+die Jahresgebühren für Inhaber von Musterzulassungen oder von eingeschränkten Musterzulassungen.11
 
 2 Für Musterzulassungen, für andere Zulassungen und für Prüfungen für Luftfahr-
 
-zeuge, die nicht in den Geltungsbereich der Verordnung (EG) Nr. 1592/200212
-fallen, werden die Gebühren vom BAZL erhoben und nach Zeitaufwand innerhalb
-der folgenden Gebührenrahmen bemessen:13
-
-a.
-
-10
-11
-12
-
-13
-
-für Musterzulassungen von Eigenbauluftfahrzeugen mit motorischem Antrieb
-
+zeuge, die nicht in die Kompetenz der EASA fallen, werden die Gebühren vom
+BAZL erhoben und nach Zeitaufwand bemessen. Für sie gelten die folgenden Gebührenrahmen:12
 Minimalgebühr
 Fr.
 
 Maximalgebühr
 Fr.
+
+a.
+
+für Musterzulassungen von Eigenbauluftfahrzeugen mit motorischem Antrieb
 
 2 000.–
 
@@ -332,8 +311,8 @@ Fr.
 
 b.
 
-für Musterzulassungen von Eigenbausegelflugzeugen (mit oder ohne motorischen Antrieb) und Eigenbauballonen
-
+für Musterzulassungen von Eigenbausegelflugzeugen (mit oder ohne motorischen Antrieb)
+und Eigenbauballonen
 1 000.–
 
 5 000.–
@@ -355,35 +334,10 @@ Propellern
 
 150 000.–
 
-Minimalgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
-Verweis gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Verordnung (EG) Nr. 1592/2002 des Europäischen Parlaments und des Rates vom 15. Juli 2002 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung
-einer Europäischen Agentur für Flugsicherheit, in der für die Schweiz jeweils verbindlichen Fassung gemäss Anhang Ziff. 3 des Abk. vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr
-(SR 0.748.127.192.68).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-
-5
-
-748.112.11
-
-Luftfahrt
-
-e.14 für ergänzende Musterzulassungen und grosse
+e.13 für ergänzende Musterzulassungen und grosse
 Reparaturen von Luftfahrzeugen, Triebwerken
 und Propellern sowie für die Zulassungen von
 Luftfahrzeugteilen und Ausrüstungen
-f.
-
-für die Genehmigungsprüfungen von kleinen
-Änderungen und kleinen Reparaturen
 
 200.–
 
@@ -392,6 +346,11 @@ für die Genehmigungsprüfungen von kleinen
 200.–
 
 20 000.–
+
+f.
+
+für die Genehmigungsprüfungen von kleinen
+Änderungen und kleinen Reparaturen
 
 3 Für die Prüfung anderer Luftfahrtgeräte oder Simulatoren wird die Gebühr nach
 
@@ -406,18 +365,22 @@ Lufttüchtigkeitsprüfungen
 für Prüfungen für die Ausfuhr eines Luftfahrzeugs und für Nachbau- und Nachbauteilprüfungen werden die Gebühren nach Zeitaufwand innerhalb der folgenden
 Gebührenrahmen bemessen:
 
-a.15 für Flugzeuge mit einem Abfluggewicht von
-höchstens 5700 kg und für einmotorige Hubschrauber
-b.
+11
+12
+13
 
-für Flugzeuge mit einem Abfluggewicht über
-5700 kg und für mehrmotorige Hubschrauber
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
 
-c.16 für Segelflugzeuge und Ballone
-d.
+5
 
-für andere Luftfahrzeuge, nicht eingebaute
-Motoren, Propeller und weitere Ausrüstungsgegenstände
+748.112.11
+
+Luftfahrt
 
 Minimalgebühr
 Fr.
@@ -425,13 +388,21 @@ Fr.
 Maximalgebühr
 Fr.
 
+a.14 für Flugzeuge mit einem Abfluggewicht von
+höchstens 5700 kg und für einmotorige Hubschrauber
+
 360.–
 
 8 000.–
 
+b.15 für Flugzeuge mit einem Abfluggewicht über
+5700 kg und für mehrmotorige Hubschrauber
+
 1000.–
 
-10 000.–
+30 000.–
+
+c.16 für Segelflugzeuge und Ballone
 
 200.–
 
@@ -440,6 +411,11 @@ Fr.
 300.–
 
 2 000.–
+
+d.
+
+für andere Luftfahrzeuge, nicht eingebaute
+Motoren, Propeller und weitere Ausrüstungsgegenstände
 
 2 Für
 
@@ -451,25 +427,7 @@ zu 20 Prozent der Maximalgebühr erhoben werden.
 
 Gründen, für die der Halter des Luftfahrtgerätes überwiegend verantwortlich ist,
 nicht durchgeführt oder nicht abgeschlossen werden, so kann eine Gebühr nach Zeitaufwand erhoben und die Rückerstattung der verursachten Kosten verlangt werden.
-
-14
-15
-16
-
-6
-
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
-
 Art. 16
-
-748.112.11
 
 Luftfahrzeugregister
 
@@ -484,23 +442,40 @@ für die Reservation eines Eintragungszeichens im Luftfahrzeugregister
 
 b.
 
+c.
+
+14
+15
+16
+
+6
+
 für die Eintragung:
 1. eines Segelflugzeuges, Motorseglers oder Ballons
 2. eines Luftfahrzeuges mit einem Abfluggewicht von
 höchstens 5700 kg oder eines einmotorigen Hubschraubers
 3. eines Luftfahrzeuges mit einem Abfluggewicht über 5700 kg
 oder eines mehrmotorigen Hubschraubers
+für die Ausstellung und die Erneuerung eines Lufttüchtigkeitsfolgezeugnisses oder Prüfbestätigung
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
 
 110.–
 300.–
 400.–
 600.–
-
-c.
-
-für die Ausstellung und die Erneuerung eines Lufttüchtigkeitsfolgezeugnisses oder Prüfbestätigung
-
 110.–
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
+748.112.11
+
+Fr.
 
 d.
 
@@ -535,20 +510,6 @@ bemessen.18
 7 Für die laufenden Aufsichtstätigkeiten eines im Luftfahrzeugregister eingetragenen
 
 Luftfahrzeugs wird am Anfang jedes Kalenderjahres folgende Jahresgebühr erhoben:
-
-17
-18
-
-SR 748.01
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-
-7
-
-748.112.11
-
-Luftfahrt
-
 Fr.
 
 a.
@@ -574,22 +535,49 @@ c.
 8 Bei Hinterlegung der Bordpapiere während eines ganzen Kalenderjahres und im
 
 Falle eine Löschung eines Luftfahrzeuges innerhalb der ersten 6 Monate eines Kalenderjahres wird die Hälfte der in Absatz 7 aufgeführten Gebühr erhoben.19
-Art. 17
+9 Bei
+
+der Eintragung eines Luftfahrzeugs innerhalb der ersten 6 Monate eines
+Kalenderjahres wird die Hälfte der in Absatz 7 bestimmten Gebühr erhoben. Bei der
+
+17
+18
+19
+
+SR 748.01
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+
+7
+
+748.112.11
+
+Luftfahrt
+
+Eintragung nach den ersten 6 Monaten eines Kalenderjahres wird auf die Erhebung
+einer Gebühr verzichtet.20
+Art. 1721
 
 Luftfahrzeug-Entwicklungsbetrieb und Nachweis
 der Entwicklungsbefähigung
 
-Für die Genehmigung eines Entwicklungsbetriebs und für die Aufsicht darüber sowie für die Zertifizierung der Entwicklungsbefähigung durch alternative Verfahren
-im Sinne der Verordnung (EG) Nr. 1702/200320 werden Gebühren direkt von der
-EASA erhoben.
+1 Für die Genehmigung eines Entwicklungsbetriebs und für die Aufsicht darüber
+
+sowie für die Zertifizierung der Entwicklungsbefähigung durch alternative Verfahren werden Gebühren direkt von der EASA erhoben.
+2 Für die Anerkennung und laufende Aufsicht von Entwicklungsbetrieben, welche
+
+Luftfahrzeuge, Triebwerke, Propeller und Luftfahrzeugteile entwickeln, die nicht in
+die Kompetenz der EASA fallen, werden die Gebühren nach Zeitaufwand vom
+BAZL erhoben.
 Art. 18
 
 Luftfahrzeug-Herstellungsbetrieb
 
-1 Für die Genehmigung eines Herstellungsbetriebs im Sinne der Verordnung (EG)
+1 Für die Genehmigung eines Herstellungsbetriebs werden die Gebühren nach Zeit-
 
-Nr. 1702/200321 oder der schweizerischen Gesetzgebung werden die Gebühren nach
-Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:22
+aufwand innerhalb der folgenden Gebührenrahmen bemessen:22
 Minimalgebühr
 Fr.
 
@@ -597,11 +585,36 @@ a.
 
 für die Erteilung
 
-b.23 für die Erweiterung, Änderung oder Erneuerung
+Maximalgebühr
+Fr.
+
+2000.–
+
+150 000.–
+
+b.23 für die Erweiterung oder Änderung
+
+200.–
+
+150 000.–
+
 c.24 für die laufende Aufsicht (pro Dienstleistung)
 
+200.–
+
+50 000.–
+
 d.25 für ausserordentliche Inspektionen
-19
+
+200.–
+
+50 000.–
+
+2 Die Bearbeitung des Gesuchs um Genehmigung des Betriebshandbuchs und die
+
+Prüfung des Betriebs sind in der Gebühr inbegriffen.
+3 Eine Gebühr nach Zeitaufwand ohne Gebührenrahmen wird erhoben für:
+
 20
 21
 22
@@ -611,39 +624,22 @@ d.25 für ausserordentliche Inspektionen
 
 8
 
-Maximalgebühr
-Fr.
+a.
 
-2000.–
+Sondergenehmigungen und Ausnahmebewilligungen;
 
-150 000.–
+b.
 
-200.–
+die Bewilligung der Herstellung ohne Genehmigung als Herstellungsbetrieb.
 
-50 000.–
-
-200.–
-
-50 000.–
-
-Minimalgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
-200.–
-
-50 000.–
-
-Eingefügt durch Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
@@ -653,64 +649,54 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 
 Gebühren des Bundesamtes für Zivilluftfahrt. V
 
-2 Die Bearbeitung des Gesuchs um Genehmigung des Betriebshandbuchs und die
-
-Prüfung des Betriebs sind in der Gebühr inbegriffen.
-3 Eine Gebühr nach Zeitaufwand ohne Gebührenrahmen wird erhoben für:
-
-a.
-
-Sondergenehmigungen und Ausnahmebewilligungen;
-
-b.
-
-die Bewilligung der Herstellung ohne Genehmigung als Herstellungsbetrieb.
-
 Art. 19
 
 Instandhaltungsbetriebe
 
-1 Für die Genehmigung eines Instandhaltungsbetriebs im Sinne von Anhang I Unter-
+1 Für die Genehmigung eines Instandhaltungsbetriebs werden die Gebühren nach
 
-abschnitt F und von Anhang II der Verordnung (EG) Nr. 2042/200326 oder im Sinne
-der schweizerischen Gesetzgebung werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:27
+Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:26
 Minimalgebühr
+Fr.
+
+Maximalgebühr
 Fr.
 
 a.
 
 für die Erteilung
 
-Maximalgebühr
-Fr.
-
 2000.–
 
 150 000.–
 
-b.28 für die Erweiterung, Änderung oder Erneuerung
+b.27
+
+für die Erweiterung oder Änderung
+
+200.–
+
+150 000.–
+
+c.28 für die laufende Aufsicht (pro Dienstleistung)
 
 200.–
 
 50 000.–
 
-c.29 für die laufende Aufsicht (pro Dienstleistung)
+d.29
 
 200.–
 
 50 000.–
-
-200.–
-
-50 000.–
-
-d.30
 
 für ausserordentliche Inspektionen
 
-2 Die Bearbeitung des Gesuchs um Genehmigung des Betriebshandbuchs und die
+2 Die
 
-Betriebsprüfung sind in der Gebühr inbegriffen.
+Bearbeitung des Gesuchs um Genehmigung des Betriebshandbuchs, die
+Betriebsprüfung und die Zusatzaufwände für die Beaufsichtigung von Drittstaatenzulassungen sind in der Gebühr inbegriffen.30
+
 3 Eine Gebühr nach Zeitaufwand ohne Gebührenrahmen wird erhoben für:
 
 a.
@@ -727,21 +713,60 @@ Unternehmen zur Führung der Aufrechterhaltung der Lufttüchtigkeit
 
 1 Für die Genehmigung eines Unternehmens zur Führung der Aufrechterhaltung
 
-der Lufttüchtigkeit gemäss Anhang I Unterabschnitt G der Verordnung (EG)
+der Lufttüchtigkeit werden die Gebühren nach Zeitaufwand innerhalb der folgenden
+Gebührenrahmen bemessen:31
 
-26
 27
 28
 29
 30
+31
+32
+33
 
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. b.
+Maximalgebühr
+Fr.
+
+a.
+
+für die Erteilung
+
+2000.–
+
+50 000.–
+
+b.32
+
+für die Erweiterung oder Änderung
+
+200.–
+
+50 000.–
+
+200.–
+
+20 000.–
+
+c.33 für die laufende Aufsicht (pro Dienstleistung)
+26
+
+Minimalgebühr
+Fr.
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
 
@@ -751,41 +776,17 @@ Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 
 Luftfahrt
 
-Nr. 2042/200331 werden die Gebühren nach Zeitaufwand innerhalb der folgenden
-Gebührenrahmen bemessen:32
+d.34 für ausserordentliche Inspektionen
+
 Minimalgebühr
 Fr.
-
-a.
-
-für die Erteilung
 
 Maximalgebühr
 Fr.
 
-2000.–
-
-50 000.–
-
-b.33 für die Erweiterung, Änderung oder Erneuerung
-
 200.–
 
 20 000.–
-
-c.34 für die laufende Aufsicht (pro Dienstleistung)
-
-200.–
-
-20 000.–
-
-d.35
-
-200.–
-
-20 000.–
-
-für ausserordentliche Inspektionen
 
 2 Die Bearbeitung des Gesuchs um Genehmigung des Handbuchs für die Führung
 
@@ -796,57 +797,30 @@ Gebühr inbegriffen.
 Zeitaufwand ohne Gebührenrahmen bemessen.
 4 Für die Ermächtigung eines Unternehmens zur Führung der Aufrechterhaltung der
 
-Lufttüchtigkeit, Bescheinigungen über die Prüfung der Lufttüchtigkeit im Sinne von
-Anhang I Unterabschnitt I der Verordnung (EG) Nr. 2042/2003 auszustellen, werden
-die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:36
-
-a.
-
-für die Erteilung
-
-b.37 für die Erweiterung oder Erneuerung
-
-31
-32
-33
-34
-35
-36
-37
-
-10
-
+Lufttüchtigkeit, Bescheinigungen über die Prüfung der Lufttüchtigkeit auszustellen,
+werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen
+bemessen:35
 Minimalgebühr
 Fr.
 
 Maximalgebühr
 Fr.
 
+a.
+
+für die Erteilung
+
 1000.–
 
 30 000.–
 
+b.36
+
+für die Erweiterung
+
 200.–
 
-10 000.–
-
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. b.
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
-
-748.112.11
+30 000.–
 
 3. Abschnitt: Luftfahrzeugbuch
 Art. 21
@@ -870,7 +844,25 @@ Streichung
 
 Die Gebühr für die Streichung eines Luftfahrzeuges im Luftfahrzeugbuch beträgt
 20 Prozent der für die Aufnahme erhobenen Gebühr.
+
+34
+35
+36
+
+10
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
 Art. 24
+
+748.112.11
 
 Begründung und Erhöhung von Pfandrechten
 
@@ -906,16 +898,11 @@ Gebühr von 85 Franken erhoben.
 2 Für eine Bescheinigung über eine aus dem Luftfahrzeugbuch ersichtliche Tatsache
 
 wird eine Gebühr von 50 Franken erhoben.
-11
-
-748.112.11
-
-Luftfahrt
 
 4. Abschnitt:
 Luftfahrtpersonal, freigabeberechtigtes Personal und
 Flugsicherungspersonal
-Art. 29
+Art. 2937
 
 Prüfungen des Flugpersonals
 
@@ -925,38 +912,94 @@ Fr.
 
 a.
 
-b.
-
-c.
-
-d.
-
-12
+37
 
 Bordradiotelefonistinnen und -telefonisten
 1. selbstständiger Ausweis (VFR)
 – theoretische Prüfung
+
+100.–
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+11
+
+748.112.11
+
+Luftfahrt
+
+Fr.
+
+2.
+3.
+
+b.
+
+c.
+
 – praktische Prüfung
-2. Erweiterung des Pilotenausweises (VFR/IFR)
+Erweiterung des Pilotenausweises (VFR/IFR)
 – theoretische Prüfung
 – praktische Prüfung
-Beschränkter Privatpilotenausweis RPPL(A)
+Sprachprüfungen (Language Proficiency Check)
+– für Level 4, Erst-, Verlängerungs- und Erneuerungsprüfung in Prüfungszentrum
+– für Level 4, Verlängerungs- und Erneuerungsprüfung
+kombiniert mit Flug
+– für Level 5/6, Erst-, Verlängerungs- und Erneuerungsprüfung in Prüfungszentrum
+– für Level 6, informelle Überprüfung der Sprechfertigkeit bei Muttersprachlern
+
+beschränkter Privatpilotenausweis RPPL(A) sowie LAPL(A) und
+LAPL(H)
 1. vollständige theoretische Prüfung
 2. theoretische Teilprüfung (pro Teilprüfung)
-3. Flugprüfung (Skill Test) für einmotorige Flugzeuge SE,
+3.38 Flugprüfung (Skill Test) für einmotorige Flugzeuge SE,
 für Ecolight-Flugzeuge oder für Motorsegler TMG
 Privatpiloten/Privatpilotinnen PPL(A), PPL(H)
 1. vollständige theoretische Prüfung
 2. theoretische Teilprüfung (pro Teilprüfung)
-3. Flugprüfung (Skill Test) für einmotorige Flugzeuge oder
+3.39 Flugprüfung (Skill Test) für einmotorige Flugzeuge oder
 Hubschrauber SE, für Ecolight-Flugzeuge oder für Motorsegler TMG
-4. Flugprüfung (Skill Test) für mehrmotorige Flugzeuge oder
+4.40 Flugprüfung (Skill Test) für mehrmotorige Flugzeuge oder
 Hubschrauber ME
 
-100.–
+d.
+
+Berufspiloten/Berufspilotinnen, CPL(A), CPL(H)
+1. vollständige theoretische Prüfung
+2. theoretische Teilprüfung (pro Teilprüfung)
+3.41 Flugprüfung für einmotorige Luftfahrzeuge
+4.42 Flugprüfung für mehrmotorige Luftfahrzeuge
+
+e.43 Multi-Crew Pilot Licence MPL, Flugprüfung
+f.
+
+38
+39
+40
+41
+42
+43
+
+12
+
+Linienpiloten/Linienpilotinnen ATPL(A), ATPL(H)
+1. vollständige theoretische Prüfung
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+
 100.–
 75.–
 100.–
+175.–
+75.–
+250.–
+150.–
+
 200.–
 100.–
 250.–
@@ -964,34 +1007,11 @@ Hubschrauber ME
 100.–
 350.–
 400.–
-
-Berufspiloten/Berufspilotinnen, einschliesslich beschränkter
-Berufspilotenausweis CPL(A), CPL(H)
-1. vollständige theoretische Prüfung
-2. theoretische Teilprüfung (pro Teilprüfung)
-3. Flugprüfung für einmotorige Flugzeuge
-4. Flugprüfung für mehrmotorige Flugzeuge
-
 400.–
 200.–
 400.–
 450.–
-
-e.
-
-Multipilot Licence MPL, Flugprüfung
-
 1250.–
-
-f.
-
-Linienpiloten/Linienpilotinnen ATPL(A), ATPL(H)
-1. vollständige theoretische Prüfung
-2. theoretische Teilprüfung (pro Teilprüfung)
-3. Flugprüfung
-
-800.–
-400.–
 800.–
 
 Gebühren des Bundesamtes für Zivilluftfahrt. V
@@ -1000,51 +1020,52 @@ Gebühren des Bundesamtes für Zivilluftfahrt. V
 
 Fr.
 
-g.
-
-h.
-
-i.
-
-Klassen- und Musterberechtigung (Proficiency Check und
+2. theoretische Teilprüfung (pro Teilprüfung)
+3.44 Flugprüfung
+g.45 Klassen- und Musterberechtigung (Proficiency Check und
 Skill Test)
-1. Klassen- und Musterprüfung (Proficiency Check)
-für einmotorige Flugzeuge und Hubschrauber SE,
-für Ecolight-Flugzeuge oder für Motorsegler TMG
+1. Klassen- und Musterprüfung (Proficiency Check) für
+einmotorige Flugzeuge und Hubschrauber SE, für EcolightFlugzeuge oder für Motorsegler TMG
 2. Klassen- und Musterprüfung (Skill Test) für einmotorige
 Flugzeuge und Hubschrauber SE, für Ecolight-Flugzeuge
 oder für Motorsegler TMG
-3. Klassen- und Musterprüfung (Proficiency Check und
-Skill Test) für mehrmotorige Flugzeuge oder Hubschrauber
-ME mit Einpersonenbesatzung
+3. Klassen- und Musterprüfung (Proficiency Check und Skill
+Test) für mehrmotorige Flugzeuge oder Hubschrauber ME
+mit Einpersonenbesatzung
 4. Flugprüfung für Flugzeuge oder Hubschrauber mit
 Mehrpersonenbesatzung
-5. Flug mit Prüfer/Prüferin (JAR-FCL 1.245(b)(2)), pro Flug
+5. Flug mit Prüfer/Prüferin, pro Flug
+h.
+
+i.49
+
+44
+45
+46
+47
+48
+49
+
 Instrumentenflug (Flugzeug und Hubschrauber)
 1. vollständige theoretische Erstprüfung
 2. theoretische Erstprüfung in Teilen (pro Teilprüfung)
-3. Erstflugprüfung
-4. für regelmässige Kontrollflüge für Klassen- oder Typenberechtigungen mit Erneuerung des Ausweises für den
+3.46 Erstflugprüfung
+4.47 für regelmässige Kontrollflüge für Klassen- oder Typenberechtigungen mit Erneuerung des Ausweises für den
 Instrumentenflug (IR Proficiency Check)
-– für einmotorige Flugzeuge oder Hubschrauber
-mit Einpersonenbesatzung
-– für mehrmotorige Flugzeuge oder Hubschrauber
-mit Einpersonenbesatzung
+– für einmotorige Flugzeuge oder Hubschrauber mit
+Einpersonenbesatzung
+– für mehrmotorige Flugzeuge oder Hubschrauber mit
+Einpersonenbesatzung
 – für Flugzeuge oder Hubschrauber mit Mehrpersonenbesatzung
-5. Prüfung auf Simulator oder entsprechendem Übungsgerät
+5.48 Prüfung auf Simulator oder entsprechendem Übungsgerät
 unter Aufsicht eines/einer Sachverständigen des BAZL
 Prüfungen zur Erweiterung des Motorpiloten- und Hubschrauberausweises
-1. für Kunstflug (Flugzeug)
-2. für Landungen im Gebirge (Flugzeuge und Hubschrauber)
-3. für Abflüge bei Boden- oder Hochnebel (Hubschrauber)
-4. für Fluglehrerbefähigungen FI T(A), FI T(H), FI(A),
-FI(H),CRI(A), STI(A), STI(H), MCCI(A), MCCI(H),
-IMOU(A), IMOU(H), IACR(A)
-– Einweisungsprüfung
-– Erneuerung oder Verlängerung (Proficiency Check)
-5. für Fluglehrerbefähigungen IRI(A), IRI(H)
-– Einweisungsprüfung
-– Erneuerung oder Verlängerung (Proficiency Check)
+1. für Landungen im Gebirge (Flugzeuge und Hubschrauber,
+Skill Test oder Proficiency Check)
+2. für Abflüge bei Boden- oder Hochnebel (Hubschrauber)
+
+400.–
+800.–
 
 150.–
 200.–
@@ -1060,14 +1081,16 @@ IMOU(A), IMOU(H), IACR(A)
 700.–
 350.–
 
-200.–
 500.–
 350.–
 
-400.–
-300.–
-500.–
-250.–
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+
 13
 
 748.112.11
@@ -1076,7 +1099,10 @@ Luftfahrt
 
 Fr.
 
-6.
+3.
+
+4.
+5.
 
 j.
 
@@ -1086,9 +1112,17 @@ l.
 
 14
 
+für Fluglehrerbefähigungen, soweit nicht nachstehend
+speziell geregelt
+– Einweisungsprüfung (Initial Assessment of Competence
+AoC)
+– Erneuerung oder Verlängerung (AOC)
+für Fluglehrerbefähigungen IRI(A), IRI(H)
+– Einweisungsprüfung (AoC)
+– Erneuerung oder Verlängerung (AoC)
 für Fluglehrerbefähigungen TRI(A), TRI(H), SFI(A), SFI(H)
-– Einweisungsprüfung
-– Erneuerung oder Verlängerung (Proficiency Check)
+– Einweisungsprüfung (AoC)
+– Erneuerung oder Verlängerung (AoC)
 
 Fluglehrerkurs (Flugzeug)
 1. Fluglehrer/in für Grundausbildung FI(A)
@@ -1101,35 +1135,30 @@ Fluglehrerkurs (Flugzeug)
 – Grundkurs
 5. Fluglehrer/in für Landungen im Gebirge
 – Zulassungsprüfung
-– Grundkurs
+– Vollständiger Grundkurs
+– Teil-Grundkurs: nach Anteil am vollständigen Grundkurs (höchstens)
 6. Kunstfluglehrer/in
 – Zulassungsprüfung
 – Grundkurs
-7. Erweiterung FI auf FII
-Fluglehrerkurs (Hubschrauber)
-1. Fluglehrer/in PPL(H)
-– Zulassungsprüfung Theorie
-– Zulassungsprüfung Flug
+Fluglehrerkurse (Hubschrauber)
+1. Fluglehrer/in für Grundausbildung FI(H)
+– Zulassungsprüfung
 – Grundkurs
-2. Refresher
-3. Fluglehrer/in CPL(H)
-4. Fluglehrer/in für Landungen im Gebirge
-Segelfliegerausweis
+2. Erweiterung FI auf Instrumentenflug (IR)
+3. Refresher
+4. Fluglehrer/in IRI(H)
+– Zulassungsprüfung
+– Grundkurs
+5. Fluglehrer/in für Landungen im Gebirge
+– Zulassungsprüfung
+– Grundkurs
+Segelfliegerausweise SPL, LAPL(S)
 1. Segelfliegerausweis
-– vollständige theoretische Prüfung
-– theoretische Teilprüfung (pro Teilprüfung)
-– Flugprüfung
-2. Erweiterung für Kunstflug
-3. Erweiterung für Instrumentenflug (Wolkenflug)
-– theoretische Prüfung
-– Flugprüfung
-4. Segelfluglehrer/in
-– vollständige theoretische Prüfung
-– theoretische Teilprüfung (pro Teilprüfung)
-– Flugprüfung
-– Grundkurs
-– Weiterbildung
 
+400.–
+300.–
+500.–
+250.–
 600.–
 500.–
 
@@ -1141,28 +1170,18 @@ Segelfliegerausweis
 3300.–
 350.–
 1000.–
+1000.–
 350.–
 1000.–
-800.–
 
-400.–
 400.–
 3500.–
+1100.–
 2000.–
+600.–
+4000.–
+400.–
 2000.–
-2000.–
-
-150.–
-75.–
-250.–
-150.–
-100.–
-150.–
-250.–
-125.–
-250.–
-1000.–
-500.–
 
 Gebühren des Bundesamtes für Zivilluftfahrt. V
 
@@ -1170,31 +1189,165 @@ Gebühren des Bundesamtes für Zivilluftfahrt. V
 
 Fr.
 
-m. Ballonfahrerausweis
-1. Ballonfahrerausweis
 – vollständige theoretische Prüfung
 – theoretische Teilprüfung (pro Teilprüfung)
-– Flugprüfung
-2. Ballonfahrlehrer/in
+–50 Flugprüfung (Skill Test)
+2. Erweiterung für Instrumentenflug (Wolkenflug)
+– theoretische Prüfung
+–51 Flugprüfung
+3.52 Erweiterung für gewerbsmässige Flüge, Flugprüfung
+(Proficiency Check)
+4. Segelfluglehrer/in
 – vollständige theoretische Prüfung
 – theoretische Teilprüfung (pro Teilprüfung)
+–53 Flugprüfung
 – Grundkurs
+– Weiterbildung
+m. Ballonfahrerausweise BPL, LAPL(B)
+1. Ballonfahrerausweise
+– vollständige theoretische Prüfung
+– theoretische Teilprüfung (pro Teilprüfung)
+–54 Flugprüfung (Skill Test)
+2.55 Erweiterung für gewerbsmässige Flüge, Flugprüfung
+(Proficiency Check)
+3. Ballonfahrlehrer/in
+– vollständige theoretische Prüfung
+– theoretische Teilprüfung (pro Teilprüfung)
+–56 Grundkurs
 n.
 
 Hängegleiter-Pilotenausweis (Kat. Delta und Gleitschirm)
 1. theoretische Prüfung
 2. Flugprüfung
 
-Art. 30
+Art. 29a57
 
 200.–
 100.–
+250.–
+100.–
+150.–
+250.–
+250.–
+125.–
+250.–
+1000.–
+500.–
+
+200.–
+100.–
+450.–
 450.–
 250.–
 125.–
 300.–
 125.–
 125.–
+
+Berechtigung als Prüfungsexperte oder Prüfungsexpertin
+
+1 Für
+
+die Bearbeitung eines Gesuches um die Erteilung einer Berechtigung als
+Prüfungsexperte oder Prüfungsexpertin oder für das Verfahren auf Entzug einer
+solchen Berechtigung wird eine Gebühr nach Zeitaufwand innerhalb eines Gebührenrahmens von 100 bis 5000 Franken bemessen.
+
+50
+51
+52
+53
+54
+55
+56
+57
+
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+In Kraft bis zum 31. Dez. 2018.
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+15
+
+748.112.11
+
+Luftfahrt
+
+2 Für die Instruktion und die laufende Überwachung eines Prüfungsexperten oder
+
+einer Prüfungsexpertin wird eine Gebühr nach Zeitaufwand innerhalb eines Gebührenrahmens von 100 bis 40 000 Franken pro Jahr und Experte oder Expertin bemessen.
+Art. 29b58
+
+Firmeneigene Prüfungsorganisation
+
+1 Für
+
+Prüfungen, die im Rahmen einer vom BAZL genehmigten firmeneigenen
+Prüfungsorganisation (Company-Examiner) durchgeführt werden, erhebt das BAZL
+von der Firma eine Gebühr für die Aufsicht über die Prüfungsorganisation nach
+Zeitaufwand, innerhalb eines Gebührenrahmens von 200 bis 40 000 Franken pro
+Jahr.
+
+2 Die Prüfungsgebühren nach Artikel 29 entfallen, wenn die Firma für die Entschä-
+
+digung der Experten und Expertinnen aufkommt.
+Art. 29c59
+
+Flugmedizinische Sachverständige und flugmedizinische Zentren
+
+1 Für
+
+die Ernennung und Einführung eines flugmedizinischen Sachverständigen
+(Aero Medical Examiner, AME) wird eine Gebühr von 5000 Franken erhoben.
+
+2 Für die Zulassung und Überwachung eines flugmedizinischen Zentrums (Aero
+
+Medical Center, AeMC) wird eine Gebühr nach Zeitaufwand innerhalb eines Gebührenrahmens von 100 bis 40 000 Franken pro Dienstleistung bemessen.
+3 Das BAZL kann die Gebühren nach den Absätzen 1 und 2 ganz oder teilweise
+
+erlassen, soweit die Ernennung und Einführung eines AME oder die Zulassung und
+der Betrieb eines AeMC im Interesse des BAZL liegen oder für das BAZL nur mit
+geringem Aufwand verbunden sind.
+Art. 29d60
+
+Einschränkung, Suspendierung oder Entzug
+
+Für die Einschränkung, die Suspendierung oder den Entzug von flugmedizinischen
+Berechtigungen wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand bemessen.
+Art. 29e61
+
+Übertragung flugmedizinischer Dossiers vom oder ins Ausland
+
+Für die Übertragung der flugmedizinischen Unterlagen des Inhabers oder der Inhaberin eines flugmedizinischen Zeugnisses von einer ausländischen Behörde an das
+BAZL oder vom BAZL an eine ausländische Behörde wird vom Inhaber oder der
+
+58
+59
+60
+61
+
+16
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
+748.112.11
+
+Inhaberin des Zeugnisses eine Gebühr ohne Gebührenrahmen nach Zeitaufwand
+erhoben.
+Art. 30
 
 Ausweise des Flugpersonals
 
@@ -1205,31 +1358,20 @@ Fr.
 
 a.
 
-b.
-
-c.
-d.
-e.
-f.
-g.
-
 für die Bearbeitung eines Gesuch um Erstausstellung
 1. eines Berufsausweises
 2. eines Nichtberufsausweises
 3. eines Ausweises für autonome Bordradiotelefonistinnen
 und -telefonisten
+
+b.
+
 für die Bearbeitung eines Gesuchs um Erneuerung, Verlängerung
 oder Erweiterung
 1. eines Berufsausweises
 2. eines Nichtberufsausweises
 3. einer Typen- oder Klassenberechtigung in einem Berufsausweis
 4. einer Typen- oder Klassenberechtigung in einem Nichtberufsausweis
-für das Ausstellen eines Duplikats
-für das Ausstellen einer Sonderbewilligung
-für das Umschreiben eines ausländischen Ausweises
-(ausgenommen JAR)
-für die Übertragung eines JAR-Ausweises
-für die Kontrolle des Flugbuchs
 
 125.–
 100.–
@@ -1238,23 +1380,54 @@ für die Kontrolle des Flugbuchs
 80.–
 50.–
 80.–
+
+c.
+
+für das Ausstellen eines Duplikats
+
 50.–
 50.–
+
+d.
+
+für das Ausstellen einer Sonderbewilligung
+
 600.–
+
+e.62 für die Konvertierung, Übertragung, Anerkennung oder Validierung eines ausländischen Ausweises
+1. für Nichtberufspiloten
+2. für Berufspiloten
+f.63 für die Konvertierung von einer Strecken-Instrumentenflugberechtigung (EIR) oder von einem kompetenzbasierten modularen IR(A)-Lehrgang (CB IR) aus Nicht-Easa-Staaten
+g.
+
+für die Kontrolle des Flugbuchs
+
+230.–
 600.–
-100.–
+
+140.–
 25.–
 
-15
+2 Für die Bearbeitung eines Gesuchs um Ausstellung oder Erneuerung einer Aner-
+
+kennung ausländischer Pilotenausweise für den Betrieb eines in der Schweiz einge-
+
+62
+63
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+17
 
 748.112.11
 
 Luftfahrt
 
-2 Für die Bearbeitung eines Gesuchs um Ausstellung oder Erneuerung einer Aner-
-
-kennung ausländischer Pilotenausweise für den Betrieb eines in der Schweiz eingetragenen Luftfahrzeugs («Certificate of Validation») wird eine Gebühr von
-230 Franken erhoben.38
+tragenen Luftfahrzeugs («Certificate of Validation») wird eine Gebühr von
+230 Franken erhoben.64
 3 Für jede Handlung zur Verwaltung des Dossiers kann eine Gebühr nach Zeitauf-
 
 wand erhoben werden. Es gilt ein Höchstbetrag von 120 Franken.
@@ -1289,16 +1462,10 @@ Art. 32
 
 Prüfungen für freigabeberechtigtes Personal
 
-Für Prüfungen und erweiterte Prüfungen für freigabeberechtigtes Personal gemäss
-Anhang III der Verordnung (EG) Nr. 2042/200339 40 oder gemäss der schweizerischen Gesetzgebung werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
+Für Prüfungen und erweiterte Prüfungen für freigabeberechtigtes Personal werden
+die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:65
 Minimalgebühr
 Fr.
-
-38
-39
-40
-
-16
 
 Maximalgebühr
 Fr.
@@ -1319,29 +1486,39 @@ praktische Prüfung
 
 500.–
 
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. b.
-Verweis gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
-
 Art. 33
-
-748.112.11
 
 Ausweise für freigabeberechtigtes Personal
 
-1 Für die Ausweise des freigabeberechtigten Personals gemäss Anhang III der Ver-
+1 Für die Ausweise des freigabeberechtigten Personals werden folgende Gebühren
 
-ordnung (EG) Nr. 2042/200341 oder gemäss der schweizerischen Gesetzgebung
-werden folgende Gebühren erhoben:
+erhoben:66
 Fr.
 
 a.
 
+64
+65
+66
+
+18
+
 für die Bearbeitung eines Erstausstellungsgesuchs
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+400.–
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
+748.112.11
+
+Fr.
 
 b.
 
@@ -1350,11 +1527,9 @@ für die Bearbeitung eines Erneuerungs- oder Erweiterungsgesuchs
 2. Erweiterung für einen weiteren Luftfahrzeugtyp oder
 eine weitere Kategorie
 
-c.
+c.67 für das Ausstellen eines Ausweises, einer sonstigen Bewilligung
+oder eines Duplikats
 
-für das Ausstellen eines Ausweises oder Duplikats
-
-400.–
 100.–
 50.–
 50.–
@@ -1362,6 +1537,15 @@ für das Ausstellen eines Ausweises oder Duplikats
 2 Für jede Handlung zur Verwaltung des Dossiers kann eine Gebühr nach Zeitauf-
 
 wand erhoben werden. Es gilt ein Höchstbetrag von 120 Franken.
+3 Für die Genehmigung von Luftfahrzeugtypenkursen ausserhalb von Ausbildungs-
+
+einrichtungen für freigabeberechtigtes Personal kann eine Gebühr nach Zeitaufwand
+erhoben werden; es gilt ein Höchstbetrag von 360 Franken.68
+4 Für die Bearbeitung eines Gesuchs für eine sonstige Bewilligung, die zur Durch-
+
+führung und Bescheinigung von spezifischen Instandhaltungsarbeiten berechtigt,
+kann eine Gebühr nach Zeitaufwand erhoben werden; es gilt ein Höchstbetrag von
+600 Franken.69
 Art. 34
 
 Ausweise für Flugsicherungspersonal
@@ -1370,20 +1554,18 @@ Ausweise für Flugsicherungspersonal
 Fr.
 
 a.
+b.
+c.
 
 für die Bearbeitung eines Erstausstellungsgesuchs sowie
 das Ausstellen des Ausweises
 
 125.–
 
-b.
-
 für die Bearbeitung eines Erneuerung- und Erweiterungsgesuchs
 einschliesslich das Ausstellen des Ausweises
 
 50.–
-
-c.
 
 für das Ausstellen eines Duplikats
 
@@ -1399,6 +1581,24 @@ Kursteilnahmegebühr
 1 Für die vom BAZL durchgeführten Kurse werden kostendeckende Teilnahme-
 
 gebühren erhoben.
+
+67
+68
+69
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+19
+
+748.112.11
+
+Luftfahrt
+
 2 Die Teilnahmegebühren können je nach dem öffentlichen Interesse an der Durch-
 
 führung des Kurses ermässigt werden.
@@ -1408,15 +1608,6 @@ Sonstige Prüfungen und Ausweise
 
 Für sonstige Prüfungen und Ausweise werden die Gebühren nach Zeitaufwand
 innerhalb eines Gebührenrahmens von 50 bis 600 Franken bemessen.
-41
-
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. b.
-
-17
-
-748.112.11
-
-Luftfahrt
 
 5. Abschnitt:
 Öffentliche Flugveranstaltungen und luftpolizeiliche Bewilligungen
@@ -1426,7 +1617,7 @@ Art. 37
 
 1 Für die Bewilligung einer öffentlichen Flugveranstaltung ist eine Grundgebühr von
 
-400 Franken zu bezahlen.42
+400 Franken zu bezahlen.70
 2 Für die Bearbeitung des Gesuchs und für die Überwachung der Veranstaltung wird
 
 zudem eine Gebühr nach Zeitaufwand erhoben. Dafür gilt ein Höchstbetrag von
@@ -1441,14 +1632,8 @@ die Erteilung luftpolizeilicher Bewilligungen werden folgende Gebühren
 erhoben:
 Fr.
 
-a.
-
-Bewilligung für Hängegleiter, Drachen, Drachenfallschirme,
-Fesselballone sowie unbemannte Luftfahrzeuge (Art. 14 der
-V vom 24. Nov. 199443 über Luftfahrzeuge besonderer
-Kategorien), je nach Zeitaufwand
-50.– bis 700.–
-
+a.71 Bewilligung für Hängegleiter, Drachen, Drachenfallschirme, Fesselballone sowie unbemannte Luftfahrzeuge (Art. 14 und 18 Abs.
+1 Bst. b der V vom 24. Nov. 199472 über Luftfahrzeuge besonderer Kategorien), je nach Zeitaufwand
 b.
 
 Bewilligung zur Beförderung bedingt zugelassener Güter
@@ -1459,45 +1644,39 @@ mit Luftfahrzeugen (Art. 14 Abs. 3 LFG)
 c.
 
 Bewilligung zum Abwurf von Gegenständen oder Stoffen aus
-Luftfahrzeugen (Art. 13 Abs. 1 der V vom 4. Mai 198144 über die
+Luftfahrzeugen (Art. 13 Abs. 1 der V vom 4. Mai 198173 über die
 Verkehrsregeln für Luftfahrzeuge [VVR])
 
 300.–
 
+Bewilligung für den Einsatz oder das Abschiessen
+von Flugkörpern (Art. 23 Abs. 3 LFV74)
+
+400.–
+
 d.
 
-Bewilligung für den Einsatz oder das Abschiessen
-von Flugkörpern (Art. 23 Abs. 3 LFV45)
+70
+71
+72
+73
 
-400.–
+74
 
-e.46 Bewilligung von Flügen mit Unterschreitung der Mindestflughöhe (Art. 44 Abs. 2 Bst. f VVR)
-1. für gewerbsmässige Flüge
-2. für nichtgewerbsmässige Flüge
+20
 
-400.–
-250.–
-
-f.47 Bewilligung für Aussenlandungen
-
-42
-43
-44
-45
-46
-47
-
-18
+50.– bis
+5 000.–
 
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5413).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 SR 748.941
-SR 748.121.11
+[AS 1981 1066, 1985 1908 Ziff. II, 1989 560, 1992 548, 1993 1377, 1994 3076 Art. 22
+Ziff. 1, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153. AS 2015 1643
+Art. 32 Abs. 1]. Siehe heute: die V vom 20. Mai 2015 (SR 748.121.11).
 SR 748.01
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Anhang Ziff. 4 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
-seit 1. Sept. 2014 (AS 2014 1339).
 
 Gebühren des Bundesamtes für Zivilluftfahrt. V
 
@@ -1505,25 +1684,32 @@ Gebühren des Bundesamtes für Zivilluftfahrt. V
 
 Fr.
 
+e.75 Bewilligung von Flügen mit Unterschreitung der Mindestflughöhe (Art. 44 Abs. 2 Bst. f VVR)
+1. für gewerbsmässige Flüge
+2. für nichtgewerbsmässige Flüge
+f.76 Bewilligung für Aussenlandungen
 1. mit Flugzeugen, Tragschraubern, Luftschiffen sowie
 motorisierten Luftfahrzeugen, die nicht im schweizerischen
 Luftfahrzeugregister eingetragen sind (Art. 6 Abs. 1 der
-Aussenlandeverordnung vom 14. Mai 201448 [AuLaV])
+Aussenlandeverordnung vom 14. Mai 201477 [AuLaV])
 2. auf öffentlichen Gewässern (Art. 6 Abs. 2 AuLaV)
 3. oberhalb von 2000 m über Meer für die Ausbildung von
-Personen, die im Dienste von Rettungsorganisationen oder der
-Polizei stehen (Art. 36 AuLaV)
+Personen, die im Dienste von Rettungsorganisationen oder
+der Polizei stehen (Art. 36 AuLaV)
+
+400.–
+250.–
 
 500.–
 500.–
 0.–
 
-g.49 Bewilligung für Aussenlandungen oberhalb von 1100 m über
+g.78 Bewilligung für Aussenlandungen oberhalb von 1100 m über
 Meer ausserhalb von bezeichneten Gebirgslandeplätzen bei
 Personentransporten zu touristischen oder sportlichen Zwecken
 (Art. 26 AuLaV)
 nach Zeitaufwand innerhalb eines Gebührenrahmens von: 100.– bis 5 000.–
-h.50 Bewilligung
+h.79 Bewilligung
 1. für mehrtägige Grossanlässe von internationaler Bedeutung
 (Art. 16 Abs. 3, Art. 29 und Art. 39 Abs. 4 AuLaV)
 2. für Abweichungen von den Voraussetzungen nach Artikel 8
@@ -1535,57 +1721,141 @@ AuLaV)
 nach Zeitaufwand innerhalb eines Gebührenrahmens von: 100.– bis 50 000.–
 i.
 
+75
+76
+77
+78
+79
+
 Ausnahmebewilligung für Werkflüge und andere Sonderfälle
 (Art. 2b Abs. 2 LFV)
 
 300.–
 
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+Fassung gemäss Anhang Ziff. 4 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+SR 748.132.3
+Fassung gemäss Anhang Ziff. 4 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+Fassung gemäss Anhang Ziff. 4 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
+seit 1. Sept. 2014 (AS 2014 1339).
+
+21
+
+748.112.11
+
+Luftfahrt
+
+Fr.
+
 j.
+
+k.80
 
 Bewilligung für die Benützung des schweizerischen Luftraums
 für Luftfahrzeuge der Sonderkategorie, die im Ausland eingetragen sind (Art. 2 Abs. 1 Bst. e LFG)
 
 150.–
 
-Bewilligung für die Bezeichnung als reglementierter Beauftragter
-oder als reglementiertes Postunternehmen (Art. 2 Bst. h oder j
-der V des UVEK vom 31. März 199351 über Sicherheitsmassnahmen im Luftverkehr)
+…
 
 150.–
-
-k.
 
 2 Für sonstige luftpolizeiliche Bewilligungen werden die Gebühren nach Zeitauf-
 
 wand innerhalb eines Gebührenrahmens von 50 bis 600 Franken bemessen.
 
-48
-49
-50
-51
+6. Abschnitt:
+Betrieb technisch komplizierter Luftfahrzeuge und gewerbsmässiger
+Betrieb technisch nicht komplizierter Luftfahrzeuge81
+Art. 3982
 
-SR 748.132.3
-Fassung gemäss Anhang Ziff. 4 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
-seit 1. Sept. 2014 (AS 2014 1339).
-Fassung gemäss Anhang Ziff. 4 der Aussenlandeverordnung vom 14. Mai 2014, in Kraft
-seit 1. Sept. 2014 (AS 2014 1339).
-[AS 1993 1382, 1999 2458, 2005 663 1021. AS 2009 3699 Art. 14]. Siehe heute: die V
-des UVEK vom 20. Juli 2009 (SR 748.122).
+Geltungsbereich
 
-19
+Die Bestimmungen dieses Abschnitts gelten für:
+a.
 
-748.112.11
+den gewerbsmässigen und nicht gewerbsmässigen Betrieb technisch komplizierter Luftfahrzeuge;
 
-Luftfahrt
+b.
 
-6. Abschnitt: Gewerbsmässige Flugunternehmen und -betriebe
-Art. 39
+den gewerbsmässigen Betrieb technisch nicht komplizierter Luftfahrzeuge.
 
-Luftverkehrsbetreiberzeugnis (Air Operator Certificate)
+Art. 4083
+
+Luftverkehrsbetreiberzeugnis, Betriebshandbuch,
+Flugbetriebshandbuch und andere betriebliche Dokumente und
+Systeme
 
 1 Für
 
-ein Luftverkehrsbetreiberzeugnis werden die Gebühren nach Zeitaufwand
+ein Luftverkehrsbetreiberzeugnis (AOC), ein Betriebshandbuch (OM), ein
+Flugbetriebshandbuch (FOM) oder andere betriebliche Dokumente und Systeme
+werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen
+bemessen:
+
+80
+81
+82
+83
+
+22
+
+Minimalgebühr
+Fr.
+
+Maximalgebühr
+Fr.
+
+a.
+
+für die Ersterteilung oder Erstgenehmigung
+
+600.–
+
+250 000.–
+
+b.
+
+für die Genehmigung jeder Änderung oder
+Erneuerung, die Einschränkung oder den Entzug 200.–
+
+250 000.–
+
+c.
+
+für die laufende Aufsicht (pro Dienstleistung)
+
+20 000.–
+
+100.–
+
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+748.112.11
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
+2 Für Sondergenehmigungen, Zusatz- und Ausnahmebewilligungen sowie alle ande-
+
+ren Genehmigungen, Prüfungen oder Bewilligungen sowie deren Änderung, Einschränkung oder Entzug wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand
+erhoben.
+Art. 4184
+Art. 4285
+
+Betriebsbewilligung
+
+Für eine Betriebsbewilligung für ein Unternehmen, das gewerbsmässig Personen
+oder Güter mit Luftfahrzeugen befördert, werden die Gebühren nach Zeitaufwand
 innerhalb der folgenden Gebührenrahmen bemessen:
 Minimalgebühr
 Fr.
@@ -1595,106 +1865,25 @@ Fr.
 
 a.
 
-für die Erteilung
-
-600.–
-
-250 000.–
-
-b.
-
-für die Änderung oder Erneuerung
-
-300.–
-
-50 000.–
-
-c.
-
-für die betriebliche Aufsicht
-(pro Dienstleistung)
-
-300.–
-
-20 000.–
-
-2 Für Sondergenehmigungen und Ausnahmebewilligungen wird eine Gebühr ohne
-
-Gebührenrahmen nach Zeitaufwand bemessen.
-Art. 40
-
-Zusatzbewilligung
-
-Für Zusatzbewilligungen werden die Gebühren nach Luftfahrzeugtyp und nach
-Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
-Minimalgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
-a.
-
-für die Erteilung
-
-300.–
-
-20 000.–
-
-b.
-
-für die Änderung oder Verlängerung
-
-250.–
-
-20 000.–
-
-Art. 41
-
-Andere gewerbsmässige Bewilligungen und Prüfungen
-
-Für alle anderen gewerbsmässigen Bewilligungen und Prüfungen werden die Gebühren nach Zeitaufwand innerhalb eines Gebührenrahmens von 150 bis 10 000 Franken bemessen.
-Art. 42
-
-Betriebsbewilligung
-
-1 Für eine Betriebsbewilligung für ein Unternehmen, das gewerbsmässig Personen
-
-oder Güter befördert, werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
-
-20
-
-Minimalgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
-a.
-
-für die Erteilung
-
-1000.–
-
-20 000.–
-
-b.
-
-für die Änderung oder Verlängerung
+für die Ersterteilung oder den Entzug
 
 500.–
 
+20 000.–
+
+b.
+
+für die Änderung
+
+200.–
+
 10 000.–
-
-748.112.11
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
 
 c.
 
 für die laufende Aufsicht (pro Dienstleistung)
 
-300.–
+100.–
 
 10 000.–
 
@@ -1702,71 +1891,11 @@ d.
 
 für ausserordentliche Inspektionen
 
-300.–
+100.–
 
 10 000.–
 
-2 Für
-
-die Bearbeitung eines Gesuchs um Erteilung einer Genehmigung eines
-Betriebshandbuchs oder einer Änderung des Handbuchs werden die Gebühren nach
-Zeitaufwand innerhalb eines Gebührenrahmens von 150 bis 10 000 Franken bemessen.
-
-3 Für eine Betriebsbewilligung für ein Ballonfahrtunternehmen, das gewerbsmässig
-
-Personen befördert, werden die Gebühren nach Zeitaufwand innerhalb der folgenden
-Gebührenrahmen bemessen:
-Minimalgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
-a.
-
-für die Erteilung
-
-500.–
-
-10 000.–
-
-b.
-
-für die Änderung oder Verlängerung
-
-200.–
-
-2 000.–
-
-c.
-
-für die laufende Aufsicht (pro Dienstleistung)
-
-200.–
-
-2 000.–
-
-d.
-
-für ausserordentliche Inspektionen
-
-200.–
-
-2 000.–
-
-4 Für den Entzug einer Betriebsbewilligung wird eine Gebühr nach Zeitaufwand
-
-innerhalb eines Gebührenrahmens von 180 bis 3000 Franken bemessen.
-5 Für Sondergenehmigungen und Ausnahmebewilligungen wird eine Gebühr nach
-
-Zeitaufwand ohne Gebührenrahmen bemessen.
-Art. 43
-
-Ausnahmebewilligungen und Einzelbewilligungen
-
-Für alle anderen Bewilligungen im Sinne der Artikel 103 Absätze 3 und 4, 104
-Absatz 1 und 105 LFV52 wird eine Gebühr nach Zeitaufwand innerhalb eines
-Gebührenrahmens von 600 bis 6000 Franken bemessen.
+Art. 4386
 Art. 44
 
 Streckenkonzession
@@ -1774,35 +1903,51 @@ Streckenkonzession
 Für die Bearbeitung eines Gesuchs um Erteilung, Erneuerung oder Änderung einer
 Streckenkonzession wird eine Gebühr nach Zeitaufwand innerhalb eines Gebührenrahmens von 500 bis 10 000 Franken bemessen.
 
-52
+7. Abschnitt:87
+Nicht gewerbsmässiger Betrieb technisch nicht komplizierter
+Luftfahrzeuge
+Art. 45
 
-SR 748.01
+Bewilligung
 
-21
+1 Für eine Bewilligung, Bestätigung oder betriebliche Prüfung für nicht gewerbs-
+
+mässige Operationen mit technisch nicht komplizierten Luftfahrzeugen sowie für
+84
+85
+86
+87
+
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+
+23
 
 748.112.11
 
 Luftfahrt
 
-7. Abschnitt: Nichtgewerbsmässige Operationen
-Art. 45
+deren Änderung, Einschränkung oder Entzug wird eine Gebühr nach Zeitaufwand
+innerhalb eines Gebührenrahmens von 100 bis 40 000 Franken erhoben.
+2 Für die laufende Aufsicht wird eine Gebühr ohne Gebührenrahmen nach Zeitauf-
 
-Bewilligung
-
-1 Für eine Bewilligung für nichtgewerbsmässige Operationen wird eine Gebühr nach
-
-Zeitaufwand innerhalb eines Gebührenrahmens von 500 bis 10 000 Franken bemessen.
-2 Für die Betriebsaufsicht wird eine Gebühr nach Zeitaufwand erhoben.
+wand erhoben.
 
 8. Abschnitt: Ausbildungseinrichtungen
-Art. 46
+Art. 4688
 
 Für Flugpersonal
 
-1 Für
+1 Für die Zertifizierung oder Bewilligung von Ausbildungsbetrieben oder syntheti-
 
-eine Betriebsbewilligung für Ausbildungseinrichtungen für Flugpersonal,
-einschliesslich des Gesuchs um Genehmigung des Betriebs, des Ausbildungsprogramms und des Schulreglements, werden die Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
+schen Ausbildungsgeräten oder -systemen für Flugpersonal werden die Gebühren
+nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
 Minimalgebühr
 Fr.
 
@@ -1811,102 +1956,54 @@ Fr.
 
 a.
 
-für eine Motor- oder Hubschrauberflugschule
+für die Ersterteilung oder Erstgenehmigung
 
-1000.–
+600.–
 
-20 000.–
-
-b.
-
-für eine Segelflugschule
-
-1000.–
-
-3 000.–
-
-c.
-
-für eine Ballonfahrtschule
-
-1000.–
-
-3 000.–
-
-2 Für
-
-die Verlängerung oder Änderung der Bewilligung beträgt die Gebühr die
-Hälfte des nach Absatz 1 erhobenen Betrags.
-
-3 Für die Bearbeitung von Gesuchen um Genehmigung einer Änderung eines Schul-
-
-reglements oder eines Schulprogramms sowie für die laufende Aufsicht werden die
-Gebühren nach Zeitaufwand innerhalb der folgenden Gebührenrahmen bemessen:
-Minimalgebühr
-Fr.
-
-Maximalgebühr
-Fr.
-
-a.
-
-für die Änderung eines Schulreglements
-
-150.–
-
-2 000.–
+250 000.–
 
 b.
 
-für die Genehmigung eines Schulprogramms
+für die Genehmigung jeder Änderung, die
+Einschränkung oder den Entzug
 
-500.–
+200.–
 
-10 000.–
-
-c.
+250 000.–
 
 für die laufende Aufsicht (pro Dienstleistung)
 
 300.–
 
-10 000.–
+20 000.–
 
-d.
+c.
+2 Für
 
-für ausserordentliche Inspektionen
-
-300.–
-
-10 000.–
-
-4 Für Sondergenehmigungen und Ausnahmebewilligungen wird eine Gebühr nach
-
-Zeitaufwand ohne Gebührenrahmen bemessen.
-
-22
-
-748.112.11
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
-
+Sondergenehmigungen, Zusatz- und Ausnahmebewilligungen sowie alle
+anderen Genehmigungen, Prüfungen oder Bewilligungen sowie deren Änderung,
+Einschränkung oder Entzug wird eine Gebühr ohne Gebührenrahmen nach Zeitaufwand erhoben.
 Art. 47
 
 Für Instandhaltungspersonal
 
 1 Für die Genehmigung einer Ausbildungseinrichtung für Instandhaltungspersonal
 
-im Sinne von Anhang IV der Verordnung (EG) Nr. 2042/200353 einschliesslich des
-Gesuchs um Genehmigung der Einrichtung, des Ausbildungsprogramms und des
-Schulreglements werden die Gebühren nach Zeitaufwand innerhalb der folgenden
-Gebührenrahmen bemessen:54
+einschliesslich des Gesuchs um Genehmigung der Einrichtung, des Ausbildungsprogramms und des Schulreglements werden die Gebühren nach Zeitaufwand innerhalb
+der folgenden Gebührenrahmen bemessen:89
+Minimalgebühr
+Fr.
 
 a.
 
-für die Erteilung
+88
+89
+90
+91
 
-Minimalgebühr
-Fr.
+24
+
+für die Erteilung
 
 Maximalgebühr
 Fr.
@@ -1915,25 +2012,36 @@ Fr.
 
 100 000.–
 
-b.55 für die Erweiterung, Änderung oder Erneuerung
+b.90 für die Erweiterung oder Änderung
+
+200.–
+
+100 000.–
+
+c.91 für die laufende Aufsicht (pro Dienstleistung)
 
 200.–
 
 50 000.–
 
-c.56 für die laufende Aufsicht (pro Dienstleistung)
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+
+748.112.11
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
+d.92 für ausserordentliche Inspektionen
 
 200.–
 
 50 000.–
-
-200.–
-
-50 000.–
-
-d.57
-
-für ausserordentliche Inspektionen
 
 2 Die Bearbeitung des Gesuchs um Genehmigung des Betriebshandbuchs und die
 
@@ -1954,13 +2062,6 @@ Art. 48
 Begriff
 
 Zur Infrastruktur der Luftfahrt im Sinne dieser Verordnung gehören folgende Anlagen:
-
-53
-54
-55
-56
-57
-
 a.
 
 Flughäfen;
@@ -1976,25 +2077,10 @@ Hubschrauber-Flugfelder;
 d.
 
 Militärflugplätze, soweit diese für eine zivile Mitbenützung im Sinne von
-Artikel 30 der Verordnung vom 23. November 199458 über die Infrastruktur
+Artikel 30 der Verordnung vom 23. November 199493 über die Infrastruktur
 der Luftfahrt (VIL) offen stehen;
 
-Siehe Fussnote zu Art. 1 Abs. 1 Bst. b.
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5413).
-
-23
-
-748.112.11
 e.
-
-Luftfahrt
 
 Flugsicherungsanlagen.
 
@@ -2008,25 +2094,29 @@ innerhalb der folgenden Gebührenrahmen bemessen:
 Minimalgebühr
 Fr.
 
+92
+93
+
 Maximalgebühr
 Fr.
 
-für die Erteilung, Erneuerung, Änderung,
-Übertragung oder den Entzug einer Betriebskonzession
+a.
 
+für die Erteilung, Erneuerung, Änderung, Übertragung oder den Entzug einer Betriebskonzession
 500.–
 
 200 000.–
 
+b.
+
 für die Erteilung, Änderung, Übertragung
 oder den Entzug einer Betriebsbewilligung
 
-500.–
-
 100 000.–
 
-für die Genehmigung oder Änderung eines
-Betriebsreglements
+c.
+
+für die Genehmigung oder Änderung eines Betriebsreglements
 
 500.–
 
@@ -2040,21 +2130,29 @@ für die Plangenehmigung
 
 200 000.–
 
+500.–
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5413).
+SR 748.131.1
+
+25
+
+748.112.11
+
+Luftfahrt
+
 e.
 
-für die Erstellung eines Lärmbelastungskatasters
-
-250.–
-
-150 000.–
+für die Erstellung eines Lärmbelastungskatasters 250.–
 
 f.
 
-für die Festlegung von Projektierungszonen
-und Baulinien
-
+für die Festlegung von Projektierungszonen und
+Baulinien
 200.–
 
+150 000.–
 50 000.–
 
 g.
@@ -2067,17 +2165,11 @@ für die Pläne der Sicherheitszone
 
 h.
 
-für Bauten, die nicht dem Plangenehmigungsverfahren im Sinne von Artikel 28 VIL59
-unterstehen
+für Bauten, die nicht dem Plangenehmigungsverfahren im Sinne von Artikel 28 VIL94 unterstehen
 
 200.–
 
 10 000.–
-
-a.
-
-b.
-c.
 
 2 Für die Bearbeitung eines Gesuchs um eine Projektgenehmigung nach flugtechni-
 
@@ -2093,19 +2185,7 @@ grossen administrativen Aufwand verursachen, wird eine Gebühr nach Zeitaufwand
 erhoben.
 2 Die gesuchstellende Person muss im Voraus über die Gebühr unterrichtet werden.
 
-58
-59
-
-24
-
-SR 748.131.1
-SR 748.131.1
-
-Gebühren des Bundesamtes für Zivilluftfahrt. V
-
 Art. 51
-
-748.112.11
 
 Aufsicht
 
@@ -2118,7 +2198,7 @@ Art. 52
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. September 198960 über die Gebühren des Bundesamtes für
+Die Verordnung vom 25. September 198995 über die Gebühren des Bundesamtes für
 Zivilluftfahrt wird aufgehoben.
 Art. 53
 
@@ -2126,21 +2206,42 @@ Art. 53
 
 Die Gebühren für Verwaltungshandlungen, die beim Inkrafttreten dieser Verordnung
 angefangen, aber noch nicht abgeschlossen sind, richten sich nach bisherigem Recht.
+
+94
+95
+
+26
+
+SR 748.131.1
+[AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695
+Ziff. II 5]
+
+Gebühren des Bundesamtes für Zivilluftfahrt. V
+
+Art. 53a96
+
+748.112.11
+
+Übergangsbestimmung zur Änderung vom 28. Oktober 2015
+
+Die Gebühren für Verwaltungshandlungen, die beim Inkrafttreten der Änderung
+vom 28. Oktober 2015 angefangen, aber noch nicht abgeschlossen sind, richten sich
+nach bisherigem Recht.
 Art. 54
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-60
+96
 
-[AS 1989 2216, 1993 2749, 1995 5219, 1997 2779 Ziff. II 53, 2003 1195, 2005 2695
-Ziff. II 5]
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4411).
 
-25
+27
 
 748.112.11
 
-26
+28
 
 Luftfahrt
