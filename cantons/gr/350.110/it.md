@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/52242/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52244/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza della legge d'applicazione del Codice di diritto
 processuale penale svizzero (OLACPP)
-del 21 dicembre 2010 (stato 1 gennaio 2014)
+del 21 dicembre 2010 (stato 1 gennaio 2016)
 
 emanata dal Governo il 21 dicembre 2010
 visti l'art. 45 cpv. 1 della Costituzione cantonale1), nonché l'art. 7 cpv. 4,
@@ -231,8 +231,7 @@ Art. 10
 2. Settori specifici
 1
 Il riconoscimento quali periti ufficiali o incaricati permanentemente vale per i settori seguenti:
-a)
-medici distrettuali:
+a) * medici delegati:
 1.
 semplice accertamento di decessi dovuti a cause sospette o ignote (ispezione del cadavere).
 b)
@@ -432,23 +431,27 @@ Tabella modifiche - Secondo decisione
 Decisione
 21.12.2010
 26.11.2013
+23.06.2015
 
 8
 
 Entrata in vigore
 01.01.2011
 01.01.2014
+01.01.2016
 
 Elemento
 atto normativo
 Art. 2 cpv. 2
+Art. 10 cpv. 1, a)
 
 Cambiamento
 prima versione
 modifica
+modifica
 
 Rimando AGS
--
+2015-019
 
 350.110
 
@@ -456,20 +459,24 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 2 cpv. 2
+Art. 10 cpv. 1, a)
 
 Decisione
 21.12.2010
 26.11.2013
+23.06.2015
 
 Entrata in vigore
 01.01.2011
 01.01.2014
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+modifica
 
 Rimando AGS
--
+2015-019
 
 9
