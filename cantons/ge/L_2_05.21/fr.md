@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d'assainissement des eaux"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/174762/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -20,7 +20,9 @@ du 26 novembre 2014
 (Entrée en vigueur : 1 er janvier 2015)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 84 et suivants de la loi sur les eaux, du 5 juillet 1961,
+vu l'article 60b de la loi fédérale sur la protection des eaux, du 24 janvier 1991;
+vu l'ordonnance fédérale sur la protection des eaux, du 28 octobre 1998;
+vu les articles 84 et suivants de la loi sur les eaux, du 5 juillet 1961, (1)
 arrête :
 
 Chapitre I Dispositions générales
@@ -39,7 +41,10 @@ Chapitre II Taxe annuelle d’épuration
 Art. 3 Mode de calcul de la taxe annuelle d’épuration
 1 La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants applicables figurent dans le
 tableau suivant :
-Consommation d'eau [m3 /an] Calcul de la taxe d'épuration
+Consommation d'eau [m3 /an]
+
+Calcul de la taxe d'épuration
+
 0 à 100
 
 260 F/an
@@ -53,9 +58,11 @@ Consommation d'eau [m3 /an] Calcul de la taxe d'épuration
 1 172 F/an + 1,73 F par m 3 supérieur à 500 m 3
 
 5 000 à 20 000
-> 20 000
 
 8 957 F/an + 1,48 F par m 3 supérieur à 5 000 m 3
+
+> 20 000
+
 31 157 F/an + 1,31 F par m3 supérieur à 20 000 m 3
 
 2 Toutefois, pour les entreprises artisanales et industrielles, la taxe annuelle d’épuration peut être majorée par le département jusqu’à concurrence de 10 fois le montant de base, dans
@@ -63,6 +70,10 @@ les cas où les eaux usées de l’entreprise ne répondent pas aux exigences de
 polluante particulièrement élevée.
 3 Le département statue sur le montant de la taxe annuelle d'épuration perçue auprès des immeubles non raccordés au réseau de distribution d’eau potable au sens de l’article 2,
 alinéa 1.
+Art. 3A (1) Taxe fédérale sur les eaux usées
+En application de l'article 60b de la loi fédérale sur la protection des eaux, du 24 janvier 1991, et des articles 51a et suivants de l’ordonnance fédérale sur la protection des eaux, du 28
+octobre 1998, qui instaurent une taxe pour financer l'indemnisation des mesures destinées à éliminer les composés traces organiques, la taxe annuelle d'épuration est majorée de 11
+centimes par m3 .
 Art. 4 Exonération
 1 Ne sont pas soumises à une taxe annuelle d’épuration pour autant que leur débit soit mesuré par un compteur fixe faisant l’objet d’un relevé séparé du distributeur :
 a) les eaux destinées à l’arrosage agricole, à celui des parcs et promenades publics et lieux assimilés;
@@ -97,11 +108,11 @@ cours d’eau récepteurs.
 eaux pluviales :
 a) est réduite de 50% pour les cas correspondant à l’alinéa 2;
 b) est réduite de 90% pour les cas correspondant à l’alinéa 3.
+
 5 Lorsque les mesures de gestion des eaux pluviales sont prises de manière volontaire en l’absence de contraintes fixées par le département, la composante eaux pluviales peut être
 réduite jusqu’à concurrence de 90% si les eaux sont récupérées pour l’arrosage, pour l’alimentation des installations sanitaires ou pour un usage industriel. Il en est de même si les
 mesures prises sont listées à l’article 5 du règlement d’application de la loi sur la biodiversité, du 8 mai 2013. Le département statue sur les taux d’abattement accordés.
 6 En cas de réalisation de toitures végétalisées respectant la norme 312 de la Société suisse des ingénieurs et des architectes (SIA), un abattement supplémentaire de 50% est accordé
-
 sur la composante eaux pluviales correspondant à la surface de toiture.
 7 Les surfaces maraîchères et agricoles du projet dont les eaux de ruissellement sont destinées à l’irrigation ne sont pas prises en compte dans le calcul du montant de la composante
 eaux pluviales.
@@ -131,7 +142,10 @@ Chapitre IV Taxe annuelle d'utilisation du réseau secondaire
 Art. 12 Mode de calcul de la taxe
 1 La taxe annuelle d’utilisation du réseau secondaire est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants
 applicables figurent dans le tableau suivant :
-Consommation d'eau [m3 /an] Calcul de la taxe annuelle d'utilisation
+Consommation d'eau [m3 /an]
+
+Calcul de la taxe annuelle d'utilisation
+
 0 à 100
 
 44 F/an
@@ -179,10 +193,17 @@ L 2 05.21
 
 R relatif aux taxes d’assainissement des eaux
 
-Modification : néant
-
 Date d'adoption
-26.11.2014
 
 Entrée en vigueur
+
+26.11.2014
+
 01.01.2015
+
+02.12.2015
+
+01.01.2016
+
+Modifications :
+1. n. : 3A; n.t. : cons.
