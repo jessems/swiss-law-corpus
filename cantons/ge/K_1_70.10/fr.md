@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/174198/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci
 vu l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985 (ci‑après : OPair);
 vu l'ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986 (ci-après : OPB);
 vu l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, du 28 février 2007 (ci-après : l'ordonnance son et laser);
-vu la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987;
+vu la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015; (20)
 vu les articles 18 et 19 de la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : la loi cantonale);
 vu le règlement concernant la tranquillité publique, du 8 août 1956;
 vu le règlement sur les chantiers, du 30 juillet 1958, (12)
@@ -45,8 +45,8 @@ Art. 2 Principes
 Art. 3 (12) Définitions
 1 Sont considérées comme nouvelles les installations fixes qui ont été autorisées après le 1 er janvier 1985 ainsi que les installations fixes notablement modifiées ou les constructions
 dont l'affectation a changé après cette date.
-2 Sont des établissements publics les établissements voués à la restauration et au débit de boissons qui entrent dans les catégories mentionnées aux articles 16 et 17 de la loi sur la
-restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
+2 Sont des établissements publics les établissements voués à la restauration et au débit de boissons qui entrent dans les catégories mentionnées à l'article 5 de la loi sur la
+restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015.(20)
 3 Les limitations des émissions, l'assainissement, les valeurs limites d'exposition et les locaux dont l'usage est sensible au bruit sont définis à l'article 2 OPB.
 Art. 4 (12) Service de l’air, du bruit et des rayonnements non ionisants (13)
 1 Le service de l’air, du bruit et des rayonnements non ionisants (13) (ci-après : service spécialisé) est le service spécialisé en matière de protection contre le bruit, les vibrations et les
@@ -95,8 +95,8 @@ la commune concernée sont associés aux travaux de la commission. Pour le surpl
 5 Les membres de la commission émettent des préavis sectoriels portant sur la conformité du projet au plan d'assainissement du bruit routier. Ces préavis sont retranscrits dans un
 préavis de synthèse, conformément à l'alinéa 2, lettre e. Les membres de la commission s'assurent de la cohérence de leurs préavis sectoriels avec les préavis émis notamment dans
 le cadre des procédures d'autorisation de construire ou d'approbation des plans auxquelles les projets doivent ultérieurement être soumis.(12)
-Art. 7 Commission de suivi et de coordination relative aux établissements publics
 
+Art. 7 Commission de suivi et de coordination relative aux établissements publics
 1 Le Conseil d'Etat institue une commission interdépartementale chargée du suivi de la protection contre le bruit des établissements publics.
 2 Cette commission est chargée :
 a) de coordonner les décisions des autorités en matière d'octroi d'autorisations de construire, d'exploiter et de diffuser de la musique dans des établissements nouveaux ou
@@ -169,18 +169,18 @@ cadre d'une demande d'autorisation de construire préalable.
 6 Le département chargé des constructions requiert un préavis du service spécialisé au sens de l'article 3, alinéa 3, de la loi sur les constructions et les installations diverses, du 14
 avril 1988, avant de statuer sur la demande d'autorisation de construire.
 Art. 15A(15) Protection contre le bruit produit par les établissements publics
-1 Le département chargé de l'application de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, requiert un préavis du service spécialisé avant de
-statuer sur une demande d'autorisation d'animation musicale ou de spectacle dans un établissement public, au sens des articles 62 et 63 de la loi sur la restauration, le débit de
-boissons et l'hébergement, du 17 décembre 1987. S'agissant du renouvellement d'une autorisation pour animation musicale existante, le préavis ne sera requis par ledit département ou
-la commission de suivi et de coordination relative aux établissements publics qu'en cas de doutes sur le respect des exigences légales ou de plaintes.
+1 Le département chargé de l'application de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, requiert un préavis du service
+spécialisé avant de statuer sur une demande d'autorisation d'animation musicale ou de spectacle dans un établissement public, au sens des articles 36 et 37 de la loi sur la restauration,
+le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015. L'article 20 de ladite loi ainsi que l'article 35 du règlement d'exécution de la loi sur la restauration, le débit de
+boissons, l'hébergement et le divertissement, du 28 octobre 2015, sont applicables pour le surplus.(20)
 2 Dans le cadre de sa mission de suivi et de contrôle des installations fixes, le service spécialisé rend notamment les décisions ordonnant un assainissement. L'élaboration et la
 réalisation des projets d'assainissement incombent au détenteur de l'installation.
 3 Les contrôles d'exposition du public aux nuisances sonores, au sens de l'ordonnance son et laser, dans les établissements publics définis à l'article 3, alinéa 2, sont effectués par la
 gendarmerie, qui fait procéder aux expertises nécessaires. Ces expertises peuvent être confiées au service spécialisé.
 
 Chapitre V Appareils et machines mobiles
-Art. 16 Protection contre le bruit des machines mobiles
 
+Art. 16 Protection contre le bruit des machines mobiles
 1 L’office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
 chantiers.(18)
 2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
@@ -287,8 +287,10 @@ vigueur
 05.11.2014
 
 17.12.2014
+28.10.2015
 
 01.01.2015
+01.01.2016
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -322,3 +324,4 @@ a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
 18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
 n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 19. n.t. : 7/3
+20. n.t. : 5°cons., 3/2, 15A/1
