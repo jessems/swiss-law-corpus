@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "521.931"
 title: "Verwaltungsreglement \"Winkelried-Fonds\""
 lang: "de"
-version: "2015-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/521.931/versions/4414/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/521.931/versions/4511/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15998"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verwaltungsreglement "Winkelried-Fonds"
 
-Vom 11.04.2000 (Stand 01.10.2015)
+Vom 11.04.2000 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -114,13 +114,13 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Die Verwaltung und Aufsicht über den Winkelried-Fonds führt das Departement des Innern. Verwaltungs- und Auszahlungsstelle ist das Amt für soziale Sicherheit.\*
+<sup>1</sup> Die Verwaltung und Aufsicht über den Winkelried-Fonds führt das Departement des Innern. Dieses ist auch Verwaltungs- und Auszahlungsstelle.\*
 
 ## 1.8. Gesuch
 
 ###### § 9
 
-<sup>1</sup> Das Gesuch ist schriftlich und begründet beim Amt für soziale Sicherheit einzureichen.\*
+<sup>1</sup> Das Gesuch ist schriftlich oder elektronisch und begründet beim Departement des Innern einzureichen.\*
 
 <sup>2</sup> Das Gesuch hat Angaben zu erhalten über:
 
@@ -136,7 +136,7 @@ beschliesst:
 - j) Finanzierung (Eigenleistungen, Reserven, Fremdleistungen);
 - k) Gemeinnützigkeit.
 
-<sup>3</sup> Gesuchsformulare können beim Amt für soziale Sicherheit bezogen werden.\*
+<sup>3</sup> Gesuchsformulare können beim Departement des Innern bezogen werden.\*
 
 ## 1.9. Zusicherung und Auszahlung
 
@@ -144,7 +144,7 @@ beschliesst:
 
 <sup>1</sup> Die finanziellen Leistungen werden aufgrund der Gesuchsunterlagen und des eingereichten Voranschlages provisorisch zugesichert.
 
-<sup>2</sup> Die Leistung wird vom Amt für soziale Sicherheit definitiv festgelegt und ausbezahlt, wenn\*
+<sup>2</sup> Die Leistung wird vom Departement des Innern definitiv festgelegt und ausbezahlt, wenn\*
 
 - a) die Finanzierung weitgehend sichergestellt ist;
 - b) die Schlussabrechnung vorliegt.
@@ -186,6 +186,10 @@ GS 95, 120
 | 18.12.2012 | 01.01.2013 | § 9 Abs. 3 | geändert | GS 2012, 89 |
 | 18.12.2012 | 01.01.2013 | § 10 Abs. 2 | geändert | GS 2012, 89 |
 | 25.08.2015 | 01.10.2015 | § 7 Abs. 1 | geändert | GS 2015, 32 |
+| 01.03.2016 | 01.01.2016 | § 8 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 9 Abs. 3 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 10 Abs. 2 | geändert | GS 2016, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -197,6 +201,10 @@ GS 95, 120
 | § 2 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 2012, 89 |
 | § 7 Abs. 1 | 25.08.2015 | 01.10.2015 | geändert | GS 2015, 32 |
 | § 8 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 2012, 89 |
+| § 8 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
 | § 9 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | GS 2012, 89 |
+| § 9 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
 | § 9 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | GS 2012, 89 |
+| § 9 Abs. 3 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
 | § 10 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | GS 2012, 89 |
+| § 10 Abs. 2 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
