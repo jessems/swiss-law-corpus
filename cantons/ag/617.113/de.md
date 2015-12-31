@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "617.113"
 title: "Verordnung über den Finanzhaushalt der Gemeinden und Gemeindeverbände"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/6380/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1695"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Finanzhaushalt der Gemeinden und
 Gemeindeverbände (Finanzverordnung, FiV)
-Vom 19. September 2012 (Stand 1. Januar 2014)
+Vom 19. September 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 94e und 118 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 1) und § 19 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 2),
@@ -23,8 +23,9 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
-1
 Diese Verordnung gilt für die Einwohner- und Ortsbürgergemeinden sowie sinngemäss für Gemeindeverbände.
+1
+
 § 2
 Zuständigkeiten
 1
@@ -146,7 +147,6 @@ Zuständigkeiten und Kompetenzen.
 2. Gesamtsteuerung des Haushalts
 § 7
 Aufgaben- und Finanzplanung
-1
 Die Aufgaben- und Finanzplanung hat folgende Elemente zu enthalten:
 a)
 den Planaufwand und -ertrag für die Aufgabengebiete der Gemeinde,
@@ -159,6 +159,9 @@ d)
 die Finanzierungsmöglichkeiten,
 e)
 die Entwicklung der Kennzahlen der Nettoschuld I je Einwohner, des Eigenkapitaldeckungsgrades und des Selbstfinanzierungsgrades.
+
+1
+
 § 8
 Bewertungsgrundsätze des Finanzvermögens
 Der Verkehrswert von Liegenschaften wird mit dem Ertragswert ermittelt. Der
@@ -365,8 +368,10 @@ Bei Gemeindeverbänden gelten die kumulierten Steuererträge der beteiligten Gem
 4. Rechnungslegung
 § 20
 Abschreibungen
-1
 Die Abschreibungssätze der verschiedenen Anlagekategorien des Verwaltungsvermögens sind in Anhang 1 geregelt.
+
+1
+
 § 21
 Steuerabgrenzung
 Die durch die Gemeinden zu veranlagenden und zu beziehenden Kantons-, Gemeinde- und Kirchensteuern werden mit der Rechnungsstellung Soll gestellt.
@@ -450,7 +455,6 @@ Die Datensätze zum Rechnungsabschluss sind bis 20. März nach Ablauf des Rechnu
 7. Übergangs- und Schlussbestimmungen
 § 28
 Bewertung des Verwaltungsvermögens bei Übergang zu HRM2
-1
 Falls die massgebenden Werte nicht oder nur mit unverhältnismässigem Aufwand
 ermittelt werden können, gelten folgende Regeln:
 a)
@@ -462,6 +466,8 @@ zu 50 % ihres aktuellen Verkehrswerts bewertet. Dieser leitet sich aus den
 Bewertungsgrundsätzen für Grundstücke des Finanzvermögens gemäss § 8 ab,
 c)
 Waldungen werden mit einem Franken pro Quadratmeter bewertet.
+1
+
 § 29
 Inkrafttreten
 1
@@ -478,7 +484,47 @@ GRÜNENFELDER
 9
 
 617.113
-Anhang 1 1 (Stand 1. Januar 2014)
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+01.07.2015
+
+10
+
+Inkrafttreten
+01.01.2016
+
+Element
+Anhang 01
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2015/5-2
+
+617.113
+
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 01
+
+Beschluss
+01.07.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2015/5-2
+
+11
+
+617.113
+Anhang 1 1 (Stand 1. Januar 2016)
 
 Anlagekategorien und Abschreibungsdauer (§ 20 Abs. 1 FiV)
 Kategorie
@@ -510,37 +556,54 @@ Kanal-/Leitungsnetze, Gewässerbauten
 50
 
 5
-6
-7
-8
-9
 
 Installationen, Einbauten,
-Mieterausbauten
-bei Gebäuden
-Abfallanlagen (Installationen,
-Einbauten)
+Mieterausbauten bei Gebäuden
+
+10
+
+6
+
+Abfallanlagen (Installationen, Einbauten) 40
+
+7
+
 Mobilien, Ausstattungen, allgemeine
 Fahrzeuge
-Spezialfahrzeuge (Feuerwehr,
-Strassenreinigung)
+
+5
+
+8
+
+Spezialfahrzeuge (Strassenreinigung)
+
+15
+
+Kleintanklöschfahrzeug, Kommandofahrzeug, Strassenrettungsfahrzeug
+Schweres und überschweres
+8b Pikettfahrzeug, schweres Schlauchverlegefahrzeug, Wechselladefahrzeug
+8a
+
+15
+25
+
+8c andere Feuerwehrfahrzeuge
+
+20
+
+9
+
+5
+
 Immaterielle Anlagen
 
 Orts-, Regionalplanungen, übrige
 10
 Planungen
-Informatik- und
-11
-Kommunikationssysteme
 
 10
-40
-5
-15
-5
-10
-3
 
+11 Informatik- und Kommunikationssysteme 3
 12 Investitionsbeiträge
 
 nach Nutzungsdauer des Objektes
@@ -565,9 +628,9 @@ Spezial- und nicht in vorstehende
 Kategorien einzuordnende Fälle
 
 Festlegung durch Departement
-Volkswirtschaftund Inneres
+Volkswirtschaft und Inneres
 
 Anhang 1 zur Verordnung über den Finanzhaushalt der Gemeinden und Gemeindeverbände
-(Finanzverordnung, FiV) vom 19. September 2012 (SAR 617.113) (AGS 2013/7-3)
+(Finanzverordnung, FiV) vom 19. September 2012 (SAR 617.113)
 
 1
