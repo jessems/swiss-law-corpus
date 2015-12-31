@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/97312/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/97314/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Adopté le 07.07.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2010 (en vigueur)
+Adopté le 07.07.2004, entrée en vigueur le 01.01.2005 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 sur les émoluments perçus par le Service des automobiles et de la navigation
@@ -43,28 +43,22 @@ Principe 7
 1
 Les émoluments sont calculés selon le principe de la couverture des frais et de l'équivalence. Ils sont en francs suisses.
 2
-
 Le terme de véhicules inclut les bateaux.
-
 Art. 3
 Encaissement et frais 7
 1
 Les émoluments sont payés en général sur facture mais peuvent être réclamés d'avance, comptant, ou contre
 remboursement.
 2
-
 Le délai de paiement des factures est de 30 jours. Des frais sont prélevés pour les rappels. Les frais de poursuite sont à la
 charge de l'administré.
 3
-
 Les décisions fondées sur le présent règlement sont assimilées à un jugement exécutoire conformément à l'article 80 de la
 loi fédérale sur la poursuite pour dettes et la faillite A.
 4
-
 Les frais inhérents aux remboursements et contre remboursements sont facturés à l'administré. Les frais postaux peuvent
 être mis à la charge de l'administré.
 5
-
 Le service peut accorder des réductions aux administrés qui font leur demande par correspondance ou lors de
 circonstances particulières. En cas de demande incomplète ou erronée nécessitant un complément d'information, le rabais
 ne sera pas octroyé.
@@ -84,8 +78,7 @@ a. Etablissement d'un premier permis d'élève (sauf pour les catégories BE, 30
 b. Etablissement d'un permis d'élève pour les catégories BE, CE, DE ainsi 30.que pour les sous-catégories C1E, D1E ou d'un deuxième permis d'élève
 lors de l'établissement simultané de deux permis d'élève
 c. Duplicata d'un permis d'élève
-30.d. Modification d'éléments qui nécessitent une prolongation ou le
-30.remplacement du permis d'élève (sauf modification d'adresse)
+30.d. Modification d'éléments qui nécessitent une prolongation ou le 30.remplacement du permis d'élève (sauf modification d'adresse)
 e. Examen de la demande d'échange d'un permis de conduire étranger
 50.f. Etablissement d'un permis de conduire format carte de crédit (ci-après : 45.PCC)
 g. Modifications d'éléments qui nécessitent l'établissement d'un nouveau 45.PCC
@@ -96,109 +89,87 @@ k. Etablissement d'un permis international
 30.l. Formateur des apprentis conducteurs de camoins :
 - Traitement des dossiers de candidature
 30.. - Etablissement de l'autorisation de former des apprentis
-50.-
-
-Impôts et taxes de circulation
-
-Art. 5
-Permis de circulation 5, 6, 7
+50.Art. 5
+Permis de circulation 5, 6, 7, 8
 1
 Les émoluments pour les permis de circulation sont les suivants :
 a. Etablissement d'un permis de circulation lors d'une immatriculation
-45.b. Etablissement d'un nouveau permis de circulation suite à la
-25.modification d'un élément (sauf adresse)
-c. Adjonction ou retrait d'une inscription sous la rubrique " Décisions
-25.de l'autorité "
+45.b. Etablissement d'un nouveau permis de circulation suite à la 25.modification d'un élément (sauf adresse)
+c. Adjonction ou retrait d'une inscription sous la rubrique " Décisions de 25.l'autorité "
 d. Changement d'assurance
 25.e. Etablissement d'un duplicata du permis de circulation
 20.f. ...
 g. Véhicule de remplacement
-1.
-Etablissement d'une autorisation individuelle valable 30 jours
-60.2.
-...
-3.
-Autorisation générale pour véhicule de remplacement appelé à 350.remplacer un groupe de dix véhicules légers ou cinq véhicules
+1. Etablissement d'une autorisation individuelle valable 30 jours
+60.2. ...
+3. Autorisation générale pour véhicule de remplacement appelé à 350.remplacer un groupe de dix véhicules légers ou cinq véhicules
 lourds au moins, pour une période d'une année
 h. Permis à court terme
-Le prix est établi sur la base de la durée du permis et de la
-prime d’assurance responsabilité civile (RC). L’assurance responsabilité
-civile obligatoire couvre les personnes assurées pour les dégâts matériels et
-les lésions corporelles qu’elles pourraient causer à des tiers avec un véhicule
-assuré.
-1.
-Voitures automobiles légères
-a)
-24 heures
+Le prix est établi sur la base de la durée du permis et de la prime d’assurance
+responsabilité civile (RC). L’assurance responsabilité civile obligatoire couvre
+les personnes assurées pour les dégâts matériels et les lésions corporelles
+qu’elles pourraient causer à des tiers avec un véhicule assuré.
+1. Voitures automobiles légères
+a) 24 heures
 77.Assurance RC
-13.b)
-48 heures
+9.b) 48 heures
 80.Assurance RC
-20.c)
-72 heures
+16.c) 72 heures
 85.Assurance RC
-25.d)
-96 heures
+23.d) 96 heures
 91.Assurance RC
-29.2.
-Motocycles
-a)
-24 heures
+30.2. Motocycles
+a) 24 heures
 80.Assurance RC
-10.b)
+7.-
+
+Impôts et taxes de circulation
+
+b)
+
 48 heures
 84.Assurance RC
-16.c)
-72 heures
+13.c) 72 heures
 90.Assurance RC
-20.d)
-96 heures
+19.d) 96 heures
 97.Assurance RC
-23.3.
-Voitures automobiles lourdes
-a)
-24 heures
+25.3. Voitures automobiles lourdes
+a) 24 heures
 99.Assurance RC
-21.b)
-48 heures
+15.b) 48 heures
 98.Assurance RC
-32.c)
-72 heures
+25.c) 72 heures
 100.Assurance RC
-40.d)
-96 heures
+35.d) 96 heures
 104.Assurance RC
-46.4.
-Remorques
-a)
-24 heures
-65.b)
-...
-5.
-Voitures automobiles à usage agricole
-a)
-24 heures
+45.4. Remorques
+a) 24 heures
+65.b) ...
+5. Voitures automobiles à usage agricole
+a) 24 heures
 81.Assurance RC
-9.b)
-48 heures
+7.b) 48 heures
 87.Assurance RC
-13.c)
-72 heures
+10.c) 72 heures
 94.Assurance RC
-16.d)
-96 heures
+13.d) 96 heures
 101.Assurance RC
-19.6.
-Dépôt de garantie
-200.7.
-Restitution tardive des plaques, soit 24 heures après le délai,
-30.par 24 heures
-i. Prolongation d'un permis pour plaques provisoires pour le
-25.même véhicule, avant l'échéance de validité, par véhicule
+16.6. Dépôt de garantie
+200.7. Restitution tardive des plaques, soit 24 heures après le délai, 30.par 24 heures
+i. Prolongation d'un permis pour plaques provisoires pour le 25.même véhicule, avant l'échéance de validité, par véhicule
 j. Permis de circulation collectifs (plaques professionnelles)
-1.
-Enquête complète pour dossier d'attribution, de mutations ou
-400.d'actualisation
+1. Enquête complète pour dossier d'attribution, de mutations ou 400.d'actualisation
+2. Enquête partielle pour dossier d'attribution, de mutations ou 200.d'actualisation
+k. Etablissement d'un permis de circulation pour cyclomoteur (y.c. 60.prime d'assurance RC et vignette)
+l. Renouvellement de l'assurance RC cyclomoteur (y.c. vignette)
+30.m. Etablissement d'un duplicata du permis de circulation cyclomoteur
+20.n. Remplacement de la vignette pour cyclomoteurs en cas de perte ou de 5.vol
+o. Véhicules destinés à l'exportation
+1. Prime d'assurance RC valable pour le mois en cours :
+a) Immatriculation établie avant le 15 du mois
+119.b) Immatriculation établie dès le 16 du mois
+56.2. Prime d'assurance RC valable pour le mois en cours et le mois suivant :
+a) Immatriculation établie dans les 4 derniers jours du mois en 133.cours
 
 741.15.1
 
@@ -206,32 +177,16 @@ Enquête complète pour dossier d'attribution, de mutations ou
 
 R. émoluments Service des automobiles
 
-2.
-
-Enquête partielle pour dossier d'attribution, de mutations ou
-d'actualisation
-k. Etablissement d'un permis de circulation pour cyclomoteur (y.c.
-prime d'assurance RC et vignette)
-l. Renouvellement de l'assurance RC cyclomoteur (y.c. vignette)
-m. Etablissement d'un duplicata du permis de circulation cyclomoteur
-n. Remplacement de la vignette pour cyclomoteurs en cas de perte ou
-de vol
-
-200.70.40.20.5.-
-
 Art. 6
 Permis de navigation 7
 1
 Les émoluments pour les permis de navigation sont les suivants :
 a.
-Etablissement d'un permis de navigation lors de la première
-110.immatriculation d'un bateau équipé d'un moteur
-abis. Etablissement d'un permis de navigation lors de la première
-60.immatriculation d'un bateau sans moteur ou sur la base d'un permis
+Etablissement d'un permis de navigation lors de la première 110.immatriculation d'un bateau équipé d'un moteur
+abis. Etablissement d'un permis de navigation lors de la première 60.immatriculation d'un bateau sans moteur ou sur la base d'un permis
 de navigation suisse existant
 b.
-Etablissement d'un nouveau permis de navigation suite à la
-25.modification d'un élément (sauf adresse)
+Etablissement d'un nouveau permis de navigation suite à la 25.modification d'un élément (sauf adresse)
 c.
 Adjonction ou retrait d'une inscription sous la rubrique " Décisions 25.de l'autorité "
 d.
@@ -248,9 +203,8 @@ i.
 ...
 j.
 Permis de navigation collectifs (plaques professionnelles)
-1. Enquête complète pour dossier d'attribution, de mutations ou 400.d'actualisation
-2. Enquête partielle pour dossier d'attribution, de mutations ou
-200.d'actualisation
+1. Enquête complète pour dossier d'attribution, de mutations ou400.d'actualisation
+2. Enquête partielle pour dossier d'attribution, de mutations ou 200.d'actualisation
 
 Chapitre III
 
@@ -262,29 +216,20 @@ Rendez-vous non honoré 6
 L’émolument reste dû en cas de non présentation à un rendez-vous d’examen de conduite (théorique ou pratique) pour
 véhicule automobile ou bateau ou à un contrôle de véhicule.
 2
-
 Il en est de même si le rendez-vous est annulé hors du délai imparti.
-
 3
-
 Un report de rendez-vous est considéré comme une annulation.
-
 4
-
 L'émolument n'est pas facturé dans les cas suivants :
-a.
-
-b.
-
-Examen de conduite pour véhicule automobile ou bateau
-– Lorsque l'annulation du rendez-vous est annoncée en respectant un délai de 5 jours ouvrables (lundi vendredi) ;
+a. Examen de conduite pour véhicule automobile ou bateau
+– Lorsque l'annulation du rendez-vous est annoncée en respectant un délai de 5 jours ouvrables (lundi - vendredi) ;
 – En cas de maladie ou accident sur présentation d'un certificat médical.
-Contrôle de véhicule
+b. Contrôle de véhicule
 – Lorsque l'annulation du rendez-vous est annoncée en respectant le délai suivant :
-– 3 jours ouvrables (lundi - vendredi) pour les contrôles de véhicules dans les centres de contrôle
-(halles techniques) ;
-– 1 mois (calendrier) pour les contrôles de véhicules hors des centres (contrôles itinérants), y compris
-pour les bateaux.
+– 3 jours ouvrables (lundi - vendredi) pour les contrôles de véhicules dans les centres de contrôle (halles
+techniques) ;
+– 1 mois (calendrier) pour les contrôles de véhicules hors des centres (contrôles itinérants), y compris pour les
+bateaux.
 
 Impôts et taxes de circulation
 
@@ -298,7 +243,13 @@ a. Théoriques toutes catégories
 1. Collectif
 40.2. Individuel (90 minutes)
 190.3. ...
-4. Catégories C et D (module de théorie
+4. Catégories
+C
+et
+D
+(module
+de
+théorie
 50.complémentaire : 60 minutes)
 5. Catégories C, D, C1 et D1(module OACP : 90 minutes)
 60.6. Bateaux (60 minutes)
@@ -320,11 +271,9 @@ Contrôles de véhicules 5, 6, 7
 1
 Les contrôles techniques sont facturés conformément à l'Annexe I au présent règlement.
 1bis
-
 La facturation des contrôles techniques s’effectue au coût horaire pour les entreprises de louage ou écoles de navigation
 détentrices d’au moins six bateaux (contrôles groupés).
 2
-
 Les émoluments des autres prestations en relation avec les contrôles techniques sont les suivants :
 a. Mesure du bruit au passage
 1. De motocycles et véhicules légers
@@ -342,7 +291,13 @@ OFROU), majoration de 50 % par réception par type
 15.e. Pesée hors contrôle
 30.f. ...
 g. Mesure de la surface vélique
-30.Art. 10
+30.-
+
+741.15.1
+
+R. émoluments Service des automobiles
+
+Art. 10
 Contrôles de véhicules - Modifications techniques 6
 1
 Les émoluments relatifs aux modifications techniques sur des véhicules sont les suivants :
@@ -357,19 +312,12 @@ a. Dispositif d'attelage
 1. Diminution du poids total
 30.2. Augmentation du poids total sans contrôle et essais
 60.3. Augmentation du poids total avec contrôle et essais
-160.c. Validation de l'attestation Association des services automobiles (asa)
-20.pour jantes
+160.c. Validation de l'attestation Association des services automobiles (asa) 20.pour jantes
 d. Autres modifications techniques
 1. Contrôles, selon article 38, lettre a
-2. Préavis technique, si nécessaire, sur dossier de modifications,
-40.émolument de base
+2. Préavis technique, si nécessaire, sur dossier de modifications, 40.émolument de base
 3. Etude d'un dossier complexe, si nécessaire, émolument
 complémentaire selon le temps consacré, selon article 38, lettre a
-
-741.15.1
-
-R. émoluments Service des automobiles
-
 Art. 11
 Contrôles de véhicules - Délégations 5, 6, 7
 1
@@ -377,33 +325,25 @@ Les émoluments liés aux délégations de compétences sont les suivants :
 1. Contrôle individuel des véhicules légers et des bateux réceptionnés
 a.
 Délivrance de l'autorisation du contrôle garage
-Travail administratif
-Etablissement de l'autorisation, par entreprise ou par mécanicien
-contrôleur
+60.Travail administratif
+40.Etablissement de l'autorisation, par entreprise ou par mécanicien 10.contrôleur
 b.
 Renouvellement ou modifications apportées à une autorisation
 Travail administratif
-Etablissement de l'autorisation, par entreprise ou par mécanicien
-contrôleur
+20.Etablissement de l'autorisation, par entreprise ou par mécanicien 10.contrôleur
 c.
 Visite locale de l'entreprise
-d.
+130.d.
 Cours d'instruction / cours d'instruction complémentaire (par participant)
-2. Contrôle du freinage en charge de véhicules immatriculés
+40.2. Contrôle du freinage en charge de véhicules immatriculés
 a.
-Enquête complète en vue de l'attribution d'une nouvelle autorisation,
-contrôle des équipements (visite locale comprise)
+Enquête complète en vue de l'attribution d'une nouvelle autorisation, 320.contrôle des équipements (visite locale comprise)
 b.
 Enquête partielle en vue de la modification de raison sociale ou de
 l'autorisation existante :
 Avec visite locale
-Sans visite locale
-
-60.40.10.20.10.130.40.320.-
-
-170.40.-
-
-Art. 12
+170.Sans visite locale
+40.Art. 12
 Importations individuelles
 1
 Les émoluments liés aux préavis techniques sur dossier d'immatriculation sont les suivants :
@@ -414,16 +354,19 @@ a. Véhicule léger
 b. Véhicule lourd
 1. Préavis technique d'un dossier, émolument de base
 60.2. Etude d'un dossier complexe, selon article 38, lettre a
+
+Impôts et taxes de circulation
+
+741.15.1
+
 Art. 13
 Autorisations techniques 5
 1
 Les émoluments pour l'établissement d'une attestation sont les suivants (par cas) :
 a. ...
 b. ...
-c. Etablissement d'une attestation pour autorisation de la Conférence
-30.Européenne des Ministres de Transport (CEMT)
-d. Etablissement d'une attestation pour augmentation de la vitesse des
-60.autocars sur autoroutes allemandes
+c. Etablissement d'une attestation pour autorisation de la Conférence 30.Européenne des Ministres de Transport (CEMT)
+d. Etablissement d'une attestation pour augmentation de la vitesse des 60.autocars sur autoroutes allemandes
 
 Chapitre IV
 
@@ -435,21 +378,13 @@ Principe
 Les émoluments pour les autorisations spéciales se composent d'un émolument de base pour l'établissement de
 l'autorisation et d'un émolument pour l'autorisation selon les articles 15 à 21.
 2
-
-L'émolument de base pour l'établissement de l'autorisation est de : 20.-
-
-3
-
+L'émolument de base pour l'établissement de l'autorisation est de : 20.3
 En cas d'annulation d'une autorisation spéciale avant le transport, l'émolument d'établissement de l'autorisation reste dû.
-
 4
-
 Lorsque deux mesures différentes (poids et dimensions) entrent en considération, l'émolument le plus élevé est pris en
 compte.
 5
-
 En cas de dépôt de plaques ou d'annulation du permis de circulation, l'émolument encaissé n'est pas remboursé.
-
 Art. 15
 Circulation de nuit
 1
@@ -464,13 +399,7 @@ a.
 9 mois
 200.e.
 1 an (année civile)
-240.-
-
-Impôts et taxes de circulation
-
-741.15.1
-
-Art. 16
+240.Art. 16
 Circulation le dimanche et jours fériés
 1
 Les émoluments pour l'autorisation de circuler le dimanche et jours fériés, pour un véhicule ou un train routier sont les
@@ -504,8 +433,12 @@ véhicule :
 60.3) 1 an (année civile)
 120.b. Autorisation spéciale pour véhicule immatriculé sous plaques brunes
 1) Pour véhicule immatriculé dans le canton, valable 1 année civile
-20.2) Pour véhicule immatriculé dans un autre canton, valable 6 mois
-80.(saisonnière)
+20.2) Pour véhicule immatriculé dans un autre canton, valable 6 mois 80.(saisonnière)
+
+741.15.1
+
+R. émoluments Service des automobiles
+
 Art. 19
 Transports spéciaux
 1
@@ -544,23 +477,17 @@ a. Par course (selon les émoluments prévus sous transports)
 Autres 5
 1
 Les émoluments pour les autres types d'autorisations spéciales sont les suivants :
-a. Autorisation de circuler valable une année civile pour véhicule de
-20.collection
+a. Autorisation de circuler valable une année civile pour véhicule de 20.collection
 b. Utilisation industrielle d'un véhicule agricole (art. 90 OCR) A
 1)
 Unique
 40.2)
 Saisonnière
-80.c. Remorquage de containers, sur un parcours déterminé, par véhicule
-120.tracteur, valable 1 année civile
+80.c. Remorquage de containers, sur un parcours déterminé, par véhicule 120.tracteur, valable 1 année civile
 d. Pour les cas d'autorisations spéciales non-cités, l'émolument peut être 500.fixé jusqu'à concurrence de
-
-741.15.1
 Art. 22 4
 
 Chapitre V
-
-R. émoluments Service des automobiles
 
 …
 
@@ -572,8 +499,7 @@ Avertissement et retrait du droit de conduire 5, 6
 Les mesures administratives entraîneront la perception des émoluments suivants :
 a. Avertissement
 120.b. Retrait du permis ou interdiction de conduire
-200.c. Supplément en cas de saisie provisoire du permis de conduire ou
-50.interdiction provisoire de conduire
+200.c. Supplément en cas de saisie provisoire du permis de conduire ou 50.interdiction provisoire de conduire
 d. Supplément pour obtention de la sentence pénale
 50.e. Retrait du permis ou interdiction de conduire à titre préventif
 100.f. Retrait du permis ou interdiction de conduire pour motif médical
@@ -592,7 +518,13 @@ a.
 Avertissement
 120.b.
 Retrait de l'autorisation
-200.Art. 26
+200.-
+
+741.15.1
+
+Impôts et taxes de circulation
+
+Art. 26
 Divers 5, 7
 1
 Sont en outre prélevés les émoluments suivants :
@@ -606,7 +538,9 @@ transmission de pièces, etc.)
 e. Prolongation d'un délai d'attente
 f. Copie certifiée conforme
 
-200.150.50.à 200.150.25.-
+200.150.-
+
+50.à 200.150.25.-
 
 Art. 27
 Frais
@@ -633,13 +567,13 @@ Lorsqu'un séquestre n'a pu être exécuté, l'annonce dans le
 système de recherche informatisé de police (ci-après : RIPOL)
 est facturée
 
-200.1'000.20.-
-
-Impôts et taxes de circulation
-
 Chapitre VI
 
-741.15.1
+200.-
+
+1'000.-
+
+20.-
 
 Plaques
 
@@ -654,8 +588,7 @@ a. Pour véhicules munis de deux plaques
 20.e. Remplacement de plaque en cas de vol ou de perte, par plaque
 30.f. Plaque adhésive pour bateau
 30.g. En cas de perte ou de vol de plaques, l'annonce à RIPOL est facturée
-20.h. Commande de plaques urgentes (livraison dans les 7 jours) en
-20.supplément
+20.h. Commande de plaques urgentes (livraison dans les 7 jours) en 20.supplément
 Art. 30
 Plaques à combinaison particulière - Définition 6
 1
@@ -669,33 +602,29 @@ b. un numéro supérieur à 99'999 si la combinaison de chiffres présente l'une
 – trois groupes identiques de 2 chiffres différents
 – deux groupes identiques de 3 chiffres différents
 – 6 chiffres dans un ordre croissant ou décroissant
-c. un numéro sur demande spéciale de l'usager, mais ne correspondant pas à la définition de l'article 30, lettre a ou
-b
+c. un numéro sur demande spéciale de l'usager, mais ne correspondant pas à la définition de l'article 30, lettre a ou b
 2
-
 Les dispositions relatives aux plaques à combinaison particulière (art. 30 à 33) ne s'appliquent pas aux plaques de couleurs
 (art. 82, al. 1, let. b à f de l'Ordonnance réglant l'admission à la circulation routière - OAC A).
+
+741.15.1
+
+R. émoluments Service des automobiles
+
 Art. 31
 Plaques à combinaison particulière - Conditions 3, 7
 1
 Les conditions ci-dessous régissent la détention de plaques d'immatriculation à combinaison particulière de chiffres :
-a.
-b.
-
-c.
-d.
-
-L'immatriculation d'un véhicule de la catégorie correspondante doit avoir lieu dans les 365 jours suivant la
+a. L'immatriculation d'un véhicule de la catégorie correspondante doit avoir lieu dans les 365 jours suivant la
 délivrance des plaques. Passé ce délai, l'acquéreur perd tout droit sur lesdites plaques : ces dernières seraient à
 nouveau mises en vente et il ne peut prétendre à aucune indemnité.
-En cas de perte ou de vol, le détenteur doit reprendre un nouveau jeu de plaques au tarif applicable des plaques
-ordinaires, soit fixé par l'article 32 pour des plaques à combinaison particulière de chiffres. Le jeu de plaques
-perdu ou volé peut toutefois lui être restitué contre l'émolument ordinaire de reprise de plaques à l'échéance du
-délai légal d'attente.
-Lors de la cession de plaques à combinaison particulière de chiffres, l'émolument prévu par l'article 32 n'est pas
+b. En cas de perte ou de vol, le détenteur doit reprendre un nouveau jeu de plaques au tarif applicable des plaques
+ordinaires, soit fixé par l'article 32 pour des plaques à combinaison particulière de chiffres. Le jeu de plaques perdu
+ou volé peut toutefois lui être restitué contre l'émolument ordinaire de reprise de plaques à l'échéance du délai légal
+d'attente.
+c. Lors de la cession de plaques à combinaison particulière de chiffres, l'émolument prévu par l'article 32 n'est pas
 perçu.
-Le détenteur qui restitue définitivement les plaques n'obtient aucune indemnité.
-
+d. Le détenteur qui restitue définitivement les plaques n'obtient aucune indemnité.
 Art. 32
 Plaques à combinaison particulière - Emoluments 2, 3
 1
@@ -731,20 +660,13 @@ numéros sur demande spéciale de l'usager, mais ne
 200.correspondant pas à la définition de l'article 30, lettres
 a) ou b) ni à une date
 2
-
 Les plaques peuvent être vendues aux enchères à des prix supérieurs.
-
-741.15.1
-
-R. émoluments Service des automobiles
-
 Art. 33
 Dépôt et reprise de plaques 3, 5, 6, 7
 1
 Les plaques de contrôle déposées ne restent à la disposition du détenteur que durant un an avant leur destruction, à
 l'exception des plaques de cyclomoteurs qui sont détruites sans délai.
 1bis
-
 De manière générale, la cession de plaques est autorisée ; pour les plaques définies à l’article 30, la cession est autorisée
 uniquement :
 a. entre époux ou personnes liées par un partenariat enregistré ;
@@ -763,7 +685,11 @@ Plaque perdue 5
 1
 L’émolument pour plaque perdue ou retrouvée à la charge du détenteur s'élève à : 20.-
 
+Impôts et taxes de circulation
+
 Chapitre VII
+
+741.15.1
 
 Moniteurs et écoles de conduite
 
@@ -794,13 +720,8 @@ Art. 36
 Renseignements 5
 1
 Les renseignements à des tiers sont facturés selon les émoluments suivants :
-a.
-b.
-c.
-
-Renseignements sur l'identité du détenteur et de l'assureur d'un numéro de plaque, par identité : 20.Le service peut conclure des contrats sous forme forfaitaire avec les gros consommateurs.
-Autres renseignements, selon article 38, lettre a
-
+a. Renseignements sur l'identité du détenteur et de l'assureur d'un numéro de plaque, par identité : 20.b. Le service peut conclure des contrats sous forme forfaitaire avec les gros consommateurs.
+c. Autres renseignements, selon article 38, lettre a
 Art. 37
 Sociétés de location
 1
@@ -810,44 +731,38 @@ Art. 38
 Tâches particulières 5
 1
 Les prestations suivantes sont facturées :
-a.
-b.
-
-Tâches, études de dossiers ou travaux effectués par le service et qui ne font pas l'objet d'un émolument selon le
+a. Tâches, études de dossiers ou travaux effectués par le service et qui ne font pas l'objet d'un émolument selon le
 présent règlement seront facturés au coût horaire.
-Les frais de déplacement sont facturés séparément :
-1. Tarif au kilomètre selon les tabelles de l'administration cantonale vaudoise pour les déplacements au
-moyen d'un véhicule.
+b. Les frais de déplacement sont facturés séparément :
+1. Tarif au kilomètre selon les tabelles de l'administration cantonale vaudoise pour les déplacements au moyen d'un
+véhicule.
 2. Tarif des transports en commun si ce moyen peut être utilisé
-
-Impôts et taxes de circulation
-
-741.15.1
-
 Art. 39
 Divers 5
 1
 Les prestations suivantes sont facturées :
 a. Contrôle et validation du rapport d'expertise (13.20A)
 20.b. Etablissement d'un certificat d'agrément pour véhicule transportant des 60.marchandises dangereuses
-c. Renouvellement d'un certificat d'agrément pour véhicule transportant
-30.des marchandises dangereuses
+c. Renouvellement d'un certificat d'agrément pour véhicule transportant 30.des marchandises dangereuses
 d. Licence d'accès à la réservation de rendez-vous sur Internet pour les
 professionnels, en fonction du volume
-e. Autorisation d'exploiter une entreprise de louage ou une école de
-100.navigation
+e. Autorisation d'exploiter une entreprise de louage ou une école de 100.navigation
 f. Attestations diverses et consultation de dossier, par demande
 25.g. Attestation pour dépôt de plaque(s)/permis étrangers
-25.h. Autorisation pour résident temporaire de circuler sous le couvert de
-30.plaques de contrôle étrangères
+25.h. Autorisation pour résident temporaire de circuler sous le couvert de 30.plaques de contrôle étrangères
+
+741.15.1
+
+R. émoluments Service des automobiles
+
 Art. 40
 Abrogation du droit en vigueur
 1
 Sont abrogés
 – Le règlement du 11 décembre 1996 sur les émoluments et le tarif des autorisations perçus par le Service des
 automobiles, cycles et bateaux.
-– L'arrêté du 3 décembre 1997 sur la mise à disposition de plaques d'immatriculation à combinaison particulière
-de chiffres et sur les émoluments y relatifs perçus par le Service des automobiles, cycles et bateaux.
+– L'arrêté du 3 décembre 1997 sur la mise à disposition de plaques d'immatriculation à combinaison particulière de
+chiffres et sur les émoluments y relatifs perçus par le Service des automobiles, cycles et bateaux.
 Art. 41
 Entrée en vigueur
 1
@@ -1174,18 +1089,15 @@ correspondant (arrondi au franc inférieur)
 
 4
 
+en vigueur
+Etat au 01.01.2016
+
 Tableau des modifications ( RE-SAN )
 
 741.15.1
 
-en vigueur
-Etat au 01.01.2010
-
 Règlement sur les émoluments perçus par le Service des
 automobiles et de la navigation (RE-SAN)
-
-741.15.1-01
-
 du 07.07.2004
 
 (RA/FAO 2004 552)
@@ -1194,7 +1106,10 @@ ev le 01.01.2005
 
 (RA/FAO 2004 552)
 
+741.15.1-01
+
 modif. en
+bloc le 24.11.2004
 
 (RA/FAO 2004 894)
 
@@ -1202,380 +1117,619 @@ ev le 01.01.2005
 
 (RA/FAO 2004 894)
 
-bloc le 24.11.2004
 Art.
 7
 
+En vigueur le
+
+Etat
+Modification
+
 Alinéa(s)
+
+historique
 
 741.15.1-02
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
+bloc le 10.08.2005
 
 (RA/FAO 19.08.2005)
-
-historique
 
 ev le 01.09.2005
 
-(RA/FAO 19.08.2005)
-
-bloc le 10.08.2005
 Art.
 7
-7
-32
 
 Alinéa(s)
 1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+7
+
 2
+
+Abrogation
+
+historique
+
+32
+
 2
+
+Introduction
+
+historique
 
 741.15.1-03
 
-En vigueur le
-
 modif. en
-
-Etat
-Modification
-Abrogation
-Introduction
-
-(RA/FAO 20.01.2006)
-
-historique
-historique
-historique
-
-ev le 01.01.2006
-
-(RA/FAO 20.01.2006)
-
 bloc le 11.01.2006
+
+(RA/FAO 20.01.2006)
+
 Art.
 31
-32
-32
-33
 
 Alinéa(s)
 1c
-1a
-1b
-1bis
-
-741.15.1-04
 
 En vigueur le
 
-modif. en
-
 Etat
 Modification
+
+historique
+
+32
+
+1a
+
 Modification
+
+historique
+
+32
+
+1b
+
 Introduction
+
+historique
+
+33
+
+1bis
+
 Introduction
 
-(RA/FAO 22.12.2006)
-
-historique
-historique
-historique
 historique
 
-ev le 01.01.2007
+741.15.1-04
 
-(RA/FAO 22.12.2006)
-
+modif. en
 bloc le 13.12.2006
+
+(RA/FAO 22.12.2006)
+
 Art.
 22
+
+En vigueur le
+
+Etat
+Abrogation
 
 Alinéa(s)
 
 741.15.1-05
 
-En vigueur le
-
 modif. en
-
-Etat
-Abrogation
+bloc le 20.06.2007
 
 (RA/FAO 20.07.2007)
+
+ev le 01.01.2006
+
+(RA/FAO 19.08.2005)
+
+ev le 01.01.2007
+
+(RA/FAO 20.01.2006)
+
+(RA/FAO 22.12.2006)
 
 historique
 
 ev le 01.08.2007
 
 (RA/FAO 20.07.2007)
-
-bloc le 20.06.2007
 Actes liés
+
 Art.
 Annexe
-4
-5
-5
-7
-8
-9
-9
-11
-13
-21
-23
-26
-26
-29
-29
-33
 
 Alinéa(s)
-1j
-1f
-1 h,j
-1a
-1bis
-2f
-1
-1 a-b
-1a
-1h
-1 a,d
-1 e-f
-t
-1h
-1bis
 
-En vigueur le
+4
 
 Etat
 Modification
+
+historique
+
+1j
+
 Abrogation
+
+historique
+
+5
+
+1f
+
 Abrogation
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
+
+historique
+
+5
+
+1 h,j
+
 Modification
 
 historique
+
+Modification
+
 historique
+
+7
+
+En vigueur le
+
+8
+
+1a
+
+Modification
+
 historique
+
+9
+
+1bis
+
+Introduction
+
 historique
+
+9
+
+2f
+
+Abrogation
+
 historique
+
+11
+
+1
+
+Modification
+
 historique
+
+13
+
+1 a-b
+
+Abrogation
+
 historique
+
+21
+
+1a
+
+Modification
+
 historique
+
+23
+
+1h
+
+Introduction
+
 historique
+
+26
+
+1 a,d
+
+Modification
+
 historique
+
+26
+
+1 e-f
+
+Introduction
+
 historique
+
+29
+
+t
+
+Modification
+
 historique
+
+29
+
+1h
+
+Introduction
+
 historique
+
+33
+
+1bis
+
+Modification
+
 historique
-historique
-historique
+
+Introduction
+
 historique
 
 33a
 35
+
+1b
+
+Abrogation
+
+historique
+
 36
+
+1a
+
+Modification
+
+historique
+
 38
+
+1b
+
+Modification
+
+historique
+
 39
 
-Introduction
-Abrogation
-Modification
-Modification
+1 g-h
+
 Introduction
 
-1b
-1a
-1b
-1 g-h
+historique
 
 741.15.1-06
 
 modif. en
+bloc le 06.02.2008
 
 (RA/FAO 12.02.2008)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 12.02.2008
 
 (RA/FAO 12.02.2008)
-
-bloc le 06.02.2008
 Actes liés
+
 Art.
 C3
-5
-7
-8
-9
-10
-11
-23
-29
-30
-33
 
 Alinéa(s)
 t
+
+5
+
 1 g-h
 
 En vigueur le
 
+7
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+8
+
 1
+
+Modification
+
+historique
+
+9
+
 t
+
+Modification
+
+historique
+
+10
+
 t
+
+Modification
+
+historique
+
+11
+
 t
+
+Modification
+
+historique
+
+23
+
 1i
+
+Introduction
+
+historique
+
+29
+
 1h
+
+Modification
+
+historique
+
+30
+
 2
+
+Introduction
+
+historique
+
+33
+
 1bis
+
+Modification
+
+historique
 
 741.15.1-07
 
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
+bloc le 16.12.2009
 
 (RA/FAO 08.01.2010)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2010
 
 (RA/FAO 08.01.2010)
-
-bloc le 16.12.2009
 Actes liés
+
 Art.
 2
-3
-4
-5
-5
-6
-6
-6
-8
-8
-8
-9
-9
-11
-26
-29
-31
-33
-34
 
 Alinéa(s)
 2
+
+3
+
+Etat
+Introduction
+
+historique
+
 5
+
+Modification
+
+historique
+
+4
+
 1l
+
+Introduction
+
+historique
+
+5
+
 1c
+
+Modification
+
+historique
+
+5
+
 1 h4b
+
+Abrogation
+
+historique
+
+6
+
 1 a,c
+
+Modification
+
+historique
+
+6
+
 1 abis,j
+
+Introduction
+
+historique
+
+6
+
 1 f,h,i
+
+Abrogation
+
+historique
+
+8
+
 1 a3
+
+Abrogation
+
+historique
+
+8
+
 1 a4-6
+
+Introduction
+
+historique
+
+8
+
 1 b1
+
+Modification
+
+historique
+
+9
+
 t, 2a
+
+Modification
+
+historique
+
+9
+
 2g
+
+Introduction
+
+historique
+
+11
+
 1 ch.1
+
+Modification
+
+historique
+
+26
+
 1c
+
+Abrogation
+
+historique
+
+29
+
 1e
+
+Modification
+
+historique
+
+31
+
 1b
+
+Modification
+
+historique
+
+33
+
 1bis b
+
+Modification
+
+historique
+
+34
+
 1 c-f
+
+Abrogation
+
+historique
+
+741.15.1-08
+
+En vigueur le
+
+modif. en
+bloc le 11.11.2015
+
+(RA/FAO 20.11.2015)
+
+ev le 01.01.2016
+
+(RA/FAO 20.11.2015)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+1 h,k,l,
+
+5
+
+1o
 
 En vigueur le
 
 Etat
-Introduction
 Modification
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Abrogation
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+Introduction
+
 historique
 
 741.15.1
@@ -1589,6 +1743,7 @@ lien vers acte en vigueur
 Règlement sur les émoluments perçus par le Service des automobiles et de la
 navigation (RE-SAN)
 du 07.07.2004
+
 Préambule
 Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
 Comm. B : Ordonnance du 13.11.1962 sur les règles de la circulation routière (RS 741.11)
