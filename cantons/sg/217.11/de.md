@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.11"
 title: "Gesetz über die Universität St.Gallen"
 lang: "de"
-version: "2012-01-31"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.11/versions/1091/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.11/versions/1968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Universität St.Gallen\*
 
 (UG)
 
-vom 26.05.1988 (Stand 31.01.2012)
+vom 26.05.1988 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -63,16 +63,16 @@ als Gesetz:[^3]
 
 # (2.) II. Staatsaufsicht
 
-###### Art. 6 Grosser Rat
+###### Art. 6 Kantonsrat\*
 
-<sup>1</sup> Der Grosse Rat hat die Oberaufsicht über die Universität.\*
+<sup>1</sup> Der Kantonsrat hat die Oberaufsicht über die Universität.\*
 
 <sup>2</sup> Er wählt den Universitätsrat.\*
 
 <sup>3</sup> Er genehmigt:\*
 
 - a)\* …
-- b) den Bericht über die Geschäftsführung;
+- b)\* …
 - c) die Vorschriften über Besoldung und berufliche Vorsorge von Dozenten und Verwaltungspersonal.[^5]
 
 ###### Art. 7\* Regierung
@@ -86,8 +86,29 @@ als Gesetz:[^3]
 - b) …
 - c) Genehmigung des Universitätsstatuts[^7], der Habilitationsvorschriften[^8] sowie der Satzungen der wissenschaftlichen Institute und Forschungsstellen;[^9]
 - d) Genehmigung von Wahl und Entlassung des Rektors, der Prorektoren, der ordentlichen und ausserordentlichen Professoren sowie der Leiter der wissenschaftlichen Institute und Forschungsstellen;
-- f) Erlass von Richtlinien über die Gewährung von Beiträgen an Institute aus dem allgemeinen Finanzhaushalt, wobei die Möglichkeiten der Eigenfinanzierung zu berücksichtigen sind;
+- f)\* …
 - g) Genehmigung der Gebührenordnung.[^10]
+
+###### Art. 7<sup>bis</sup>\* Steuerung a) Kantonsrat
+
+<sup>1</sup> Der Kantonsrat:
+
+- a) genehmigt den Leistungsauftrag;
+- b) beschliesst den Staatsbeitrag;
+- c) nimmt Kenntnis vom Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Staatsbeitrags;
+- d) nimmt im Rahmen des Geschäftsberichts der Regierung Kenntnis von der Geschäftsführung der Universität.
+
+###### Art. 7<sup>ter</sup>\* b) Regierung
+
+<sup>1</sup> Die Regierung:
+
+- a) erteilt den Leistungsauftrag;
+- b) beantragt den Staatsbeitrag;
+- c) genehmigt den Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Staatsbeitrags;
+- d) erlässt Vorschriften über:
+  -  Rechnungslegung und -konsolidierung;
+  -  Bildung und Verwendung von Eigenkapital;
+  -  Berichterstattung.
 
 # (3.) III. Universitätsorgane\*
 
@@ -108,7 +129,7 @@ als Gesetz:[^3]
 - c)\* auf Antrag des Senates Wahl und Entlassung des Rektors, der Prorektoren, der ordentlichen und der ausserordentlichen Professoren, der übrigen Dozenten, des Verwaltungsdirektors sowie der Leiter der wissenschaftlichen Institute und Forschungsstellen. Die Berufungskommission kann dem Universitätsrat die Wahl eines ordentlichen oder eines ausserordentlichen Professors beantragen, wenn nicht die Abteilung oder der Senat ihren Vorschlag mit mehr als zwei Dritteln der Stimmen abgelehnt hat;
 - d) Wahl der Disziplinarkommission;
 - e) auf Antrag des Senates Erteilung von Lehraufträgen, ausgenommen Lehraufträge für öffentliche Lehrveranstaltungen;
-- f) Erstellung des Voranschlags, der Jahresrechnung und des Berichts an den Grossen Rat über die Geschäftsführung;
+- f)\* …
 - g) Aufsicht über die anderen Universitätsorgane;
 - h) Festsetzung der Gebühren;[^15]
 - i) Erlass der Besoldungsrichtlinien der wissenschaftlichen Assistenten;
@@ -119,6 +140,14 @@ als Gesetz:[^3]
 ###### Art. 10\* Antragsrecht
 
 <sup>1</sup> Der Universitätsrat stellt der Regierung Antrag in Universitätsangelegenheiten.
+
+###### Art. 10<sup>bis</sup>\* Steuerung und Finanzhaushalt
+
+<sup>1</sup> Der Universitätsrat:
+
+- a) beantragt Leistungsauftrag und Staatsbeitrag;
+- b) beschliesst den Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Staatsbeitrags;
+- c) beschliesst Voranschlag und Jahresrechnung sowie den Geschäftsbericht.
 
 ## (3.2.) 2. Akademische Organe
 
@@ -163,6 +192,7 @@ als Gesetz:[^3]
 
 - a) Vorsitz in Senat und Senatsausschuss;
 - b)\* Leitung der Universität;
+- b<sup>bis</sup>)\* Vorbereitung der Anträge und Beschlüsse des Universitätsrates zu Leistungsauftrag und Staatsbeitrag sowie zur Berichterstattung;
 - c) Einleitung und Koordination von Planungsmassnahmen;
 - d) Vertretung der Universität nach aussen;
 - e)\* Aufsicht über die Universitätsverwaltung.
@@ -233,13 +263,15 @@ als Gesetz:[^3]
 
 <sup>2</sup> Der Beitrag darf einen Fünfzehntel des Kolleggeldes nicht übersteigen.
 
-## (3.5.) 5. Kontrollstelle
+## (3.5.) 5. Revisionsstelle\*
 
 ###### Art. 27 Zuständigkeit und Aufgaben
 
-<sup>1</sup> Die kantonale Finanzkontrolle[^24] ist Kontrollstelle.
+<sup>1</sup> Die kantonale Finanzkontrolle[^24] ist Revisionsstelle.\*
 
-<sup>2</sup> Sie prüft das Rechnungswesen der Universität sowie der wissenschaftlichen Institute und Forschungsstellen.[^25]\*
+<sup>2</sup> Sie prüft das Rechnungswesen und die Jahresrechnung der Universität sowie der wissenschaftlichen Institute und Forschungsstellen.\*
+
+<sup>3</sup> Besondere Aufträge erfüllt die Finanzkontrolle nach Massgabe der allgemeinen gesetzlichen Vorschriften.[^25]\*
 
 # (4.) IV. Dozenten
 
@@ -401,25 +433,71 @@ als Gesetz:[^3]
 
 <sup>3</sup> Die wissenschaftlichen Institute führen eigene Rechnung im Rahmen des Universitätshaushaltes.\*
 
-# (9.) IX. Finanzhaushalt
+# (9.) IX. Steuerung\*
 
-###### Art. 47 Ausgaben a) ordentliche
+###### Art. 46<sup>bis</sup>\* Leistungsauftrag
 
-<sup>1</sup> Die Universität finanziert die laufenden Ausgaben durch Gebühren, Vermögenserträge und besondere Einnahmen.\*
+<sup>1</sup> Der Leistungsauftrag konkretisiert die Aufgaben der Universität nach Art. 2 dieses Gesetzes und nach dem Universitätsstatut[^42]. Er schafft den Rahmen für Lehre, Forschung und Dienstleistungen von hoher Qualität und Wettbewerbsfähigkeit.[^43]
 
-<sup>2</sup> Der Staat trägt die nicht gedeckten Ausgaben und bezieht die Bundesbeiträge.
+<sup>2</sup> Im Leistungsauftrag werden insbesondere festgelegt:
 
-###### Art. 48 b) ausserordentliche
+- a) Entwicklungsschwerpunkte;
+- b) zu erbringende Leistungen (Programm-Portfolio);
+- c) Zielwerte zu Bandbreiten für die Anzahl Studierender und das Betreuungsverhältnis;
+- d) Bedarf an öffentlichen Mitteln und Immobilien.
 
-<sup>1</sup> Der Staat trägt die ausserordentlichen Ausgaben, soweit diese nicht durch Bundes- und andere Beiträge gedeckt werden.
+<sup>3</sup> Er wird für vier Jahre erteilt und auf Beginn des dritten Kalenderjahrs nach Beginn der Amtsdauer für Behörden des Kantons[^44] erneuert.
 
-###### Art. 49\* Voranschlag
+###### Art. 46<sup>ter</sup>\* Staatsbeitrag
 
-<sup>1</sup> Die Regierung unterbreitet dem Grossen Rat mit dem Staatsvoranschlag Bericht und Antrag über die Leistungen des Staates an die Universität.
+<sup>1</sup> Der Staatsbeitrag stellt die Erfüllung des Leistungsauftrags sicher.
 
-###### Art. 50\* Rechnung
+<sup>2</sup> Er wird für vier Jahre beschlossen und auf Beginn des dritten Kalenderjahrs nach Beginn der Amtsdauer für Behörden des Kantons[^45] erneuert.
 
-<sup>1</sup> Die Regierung unterbreitet dem Grossen Rat mit der Staatsrechnung die Jahresrechnung über die Leistungen des Staates an die Universität.
+<sup>3</sup> Im Finanzhaushalt des Staates ist der Beitrag an die Universität ein Sonderkredit[^46] der laufenden Rechnung[^47]. Der Anteil der Löhne passt sich einer Änderung der Löhne für das Staatspersonal[^48] an.
+
+###### Art. 46<sup>quater</sup>\* Umsetzungsautonomie der Universität a) Grundsatz
+
+<sup>1</sup> Die Universität erfüllt den Leistungsauftrag und verwendet den Staatsbeitrag sowie die weiteren Mittel autonom.
+
+<sup>2</sup> Sie führt die Jahresrechnung nach Massgabe der Vorschriften der Regierung über die Rechnungslegung und -konsolidierung.
+
+###### Art. 46<sup>quinquies</sup>\* b) unternehmerisches Handeln
+
+<sup>1</sup> Die Universität nutzt im Rahmen der Erfüllung des Leistungsauftrags Chancen und trägt Risiken.
+
+<sup>2</sup> Zur Wahrung der Entwicklungs- und Risikofähigkeit bildet und verwendet sie nach Massgabe der Vorschriften der Regierung Eigenkapital.
+
+<sup>3</sup> Stellen unvorhersehbare Entwicklungen oder ausserordentliche Umstände die Erfüllung des Leistungsauftrags in Frage, beantragt die Universität eine Anpassung des Leistungsauftrags oder des Staatsbeitrags.
+
+###### Art. 46<sup>sexies</sup>\* c) Kontrolle und Berichterstattung
+
+<sup>1</sup> Die Universität verfügt über ein den Risiken angemessenes internes Kontrollsystem und Risikomanagement.
+
+<sup>2</sup> Sie erstattet nach Massgabe der Vorschriften der Regierung:
+
+- a) jährlich einen Geschäftsbericht. Dieser äussert sich insbesondere zum Stand der Leistungserbringung und Mittelverwendung;
+- b) alle vier Jahre einen Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Staatsbeitrags.
+
+###### Art. 46<sup>septies</sup>\* Immobilien a) Grundsatz
+
+<sup>1</sup> Der Staat stellt der Universität die Immobilien zur Verfügung, die sie zur Erfüllung des Leistungsauftrags benötigt.[^49]
+
+<sup>2</sup> Die Universität entrichtet eine Abgeltung für die Nutzung auf der Grundlage einer betriebswirtschaftlichen Vollkostenrechnung.
+
+<sup>3</sup> Sie sorgt für den kleinen Unterhalt.
+
+###### Art. 46<sup>octies</sup>\* b) Ausnahme
+
+<sup>1</sup> Soweit die vom Staat zur Verfügung gestellten Immobilien den Bedarf nach dem Leistungsauftrag nicht abdecken, kann die Universität Mietverträge abschliessen.
+
+###### Art. 47\* …
+
+###### Art. 48\* …
+
+###### Art. 49\* …
+
+###### Art. 50\* …
 
 # (9<sup>bis</sup>.) IXbis. Universitäre Koordination\*
 
@@ -431,7 +509,7 @@ als Gesetz:[^3]
 
 ###### Art. 51 Zusammenarbeit
 
-<sup>1</sup> Universität und Pädagogische Hochschule[^42] arbeiten in Lehre und Forschung zusammen.\*
+<sup>1</sup> Universität und Pädagogische Hochschule[^50] arbeiten in Lehre und Forschung zusammen.\*
 
 <sup>2</sup> Sie nutzen Einrichtungen soweit möglich gemeinsam.
 
@@ -439,20 +517,24 @@ als Gesetz:[^3]
 
 # (11.) XI. Schlussbestimmungen
 
-###### Art. 52 [^43]
+###### Art. 52 [^51]
 
-###### Art. 53 [^44]
+###### Art. 53 [^52]
 
 ###### Art. 54 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über die Handels-Hochschule vom 1. Januar 1955;[^45]
-- b) das Gesetz über Finanzhaushalt und Trägerschaft der Hochschule St.Gallen vom 13. Juni 1976.[^46]
+- a) das Gesetz über die Handels-Hochschule vom 1. Januar 1955;[^53]
+- b) das Gesetz über Finanzhaushalt und Trägerschaft der Hochschule St.Gallen vom 13. Juni 1976.[^54]
 
 ###### Art. 55\* Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
+
+###### Art. 56\* Übergangsbestimmung des IV. Nachtrags vom 28. April 2015[^55]
+
+<sup>1</sup> Der erste Leistungsauftrag und der erste Staatsbeitrag nach diesem Erlass werden auf Beginn des Jahres 2016 erteilt und beschlossen. Sie gelten für die Jahre 2016 bis 2018.
 
 nGS 30–94
 
@@ -467,19 +549,27 @@ nGS 30–94
 | Art. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 4 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 5 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 6 | Artikeltitel geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 6, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 6, Abs. 1 | geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 6, Abs. 2 | eingefügt | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 6, Abs. 3 | eingefügt | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 6, Abs. 3, a) | aufgehoben | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 6, Abs. 3, b) | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 7 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 7, Abs. 2, f) | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 7<sup>bis</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 7<sup>ter</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Gliederungstitel 3. | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Gliederungstitel 3.1. | geändert | 30-74 | 06.04.1995 | *keine Angabe* |
 | Art. 8 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1, a) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 9, Abs. 1, c) | geändert | 30-74 | 06.04.1995 | *keine Angabe* |
+| Art. 9, Abs. 1, f) | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 9, Abs. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 10 | aufgehoben | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 10<sup>bis</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 11, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 11, Abs. 2, b) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 12, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
@@ -488,6 +578,7 @@ nGS 30–94
 | Art. 15 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 16, Abs. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 16, Abs. 2, b) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 16, Abs. 2, b<sup>bis</sup>) | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 16, Abs. 2, e) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 19, Abs. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 19<sup>bis</sup> | eingefügt | 30–74 | 06.04.1995 | *keine Angabe* |
@@ -495,7 +586,11 @@ nGS 30–94
 | Art. 20, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 21 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 23 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Gliederungstitel 3.5. | geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 27, Abs. 1 | geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 27, Abs. 2 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 27, Abs. 2 | geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 27, Abs. 3 | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 28, Abs. 1, b) | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 28, Abs. 3 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 30 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
@@ -516,14 +611,27 @@ nGS 30–94
 | Art. 44 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 46, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 46, Abs. 3 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Gliederungstitel 9. | geändert | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>bis</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>ter</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>quater</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>quinquies</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>sexies</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>septies</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 46<sup>octies</sup> | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
+| Art. 47 | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 47, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 48 | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 49 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 49 | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Art. 50 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 50 | aufgehoben | 2015-081 | 28.04.2015 | 01.01.2016 |
 | Gliederungstitel 9<sup>bis</sup>. | eingefügt | 35-54 | 09.11.2000 | *keine Angabe* |
 | Art. 50<sup>bis</sup> | eingefügt | 35–54 | 09.11.2000 | *keine Angabe* |
 | Art. 51, Abs. 1 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 51, Abs. 3 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
 | Art. 55 | geändert | 30–74 | 06.04.1995 | *keine Angabe* |
+| Art. 56 | eingefügt | 2015-081 | 28.04.2015 | 01.01.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -593,6 +701,32 @@ nGS 30–94
 | 09.11.2000 | *keine Angabe* | Art. 50<sup>bis</sup> | eingefügt | 35–54 |
 | 23.01.2007 | *keine Angabe* | Art. 44 | geändert | 42–55 |
 | 31.01.2012 | *keine Angabe* | Art. 33 | geändert | 47-42 |
+| 28.04.2015 | 01.01.2016 | Art. 6 | Artikeltitel geändert | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 6, Abs. 1 | geändert | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 6, Abs. 3, b) | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 7, Abs. 2, f) | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 7<sup>bis</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 7<sup>ter</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 9, Abs. 1, f) | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 10<sup>bis</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 16, Abs. 2, b<sup>bis</sup>) | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Gliederungstitel 3.5. | geändert | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 27, Abs. 1 | geändert | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 27, Abs. 2 | geändert | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 27, Abs. 3 | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Gliederungstitel 9. | geändert | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>bis</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>ter</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>quater</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>quinquies</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>sexies</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>septies</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 46<sup>octies</sup> | eingefügt | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 47 | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 48 | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 49 | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 50 | aufgehoben | 2015-081 |
+| 28.04.2015 | 01.01.2016 | Art. 56 | eingefügt | 2015-081 |
 
 [^1]: ABl 1987, 1861.
 [^2]: nGS 25–61 (sGS 111.1).
@@ -617,8 +751,8 @@ nGS 30–94
 [^21]: sGS 217.15.
 [^22]: sGS 217.15.
 [^23]: sGS 217.15.
-[^24]: V über die Finanzkontrolle, sGS 831.3.
-[^25]: sGS 217.5 und 217.6.
+[^24]: Art. 42a ff. StVG, sGS 140.1.
+[^25]: Art. 42k StVG, sGS 140.1.
 [^26]: sGS 217.15.
 [^27]: sGS 217.15.
 [^28]: sGS 161.1.
@@ -635,8 +769,17 @@ nGS 30–94
 [^39]: sGS 161.3.
 [^40]: sGS 951.1.
 [^41]: sGS 217.5 und 217.6.
-[^42]: Vgl. PHG, sGS 215.2.
-[^43]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^44]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^45]: nGS 12–67 (sGS 217.11).
-[^46]: nGS 11–47 (sGS 217.12).
+[^42]: sGS 217.15.
+[^43]: Art. 1 Abs. 1 und Art. 27 HFKG, SR 414.20.
+[^44]: Art. 1 ADG, sGS 117.1.
+[^45]: Art. 1 ADG, sGS 117.1.
+[^46]: Art. 52 Abs. 3 und Art. 65 Bst. b StVG, sGS 140.1.
+[^47]: Art. 47 und Art. 48 StVG, sGS 140.1.
+[^48]: Art. 37 und Art. 38 PersG, sGS 143.1.
+[^49]: Art. 46bis Abs. 2 Bst. d dieses Erlasses.
+[^50]: Vgl. PHG, sGS 215.2.
+[^51]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^52]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^53]: nGS 12–67 (sGS 217.11).
+[^54]: nGS 11–47 (sGS 217.12).
+[^55]: nGS 2015-081.
