@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/178179/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/178180/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -135,9 +135,10 @@ employeurs dont le siège se situe également en dehors du canton.
 
 Chapitre VI Couverture financière
 Art. 12 Taux de contribution et taux de frais de gestion – Art. 27 de la loi
-1 Le taux de contribution s'élève à 2,4% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (11)
-2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l’exception de celui de la caisse d’allocations familiales pour personnes sans activité
-(CAFNA), dont le taux de frais de gestion s'élève à 4,2% des prestations versées.(7)
+1 Le taux de contribution s'élève à 2,45% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (12)
+2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l'exception de celui de la caisse d'allocations familiales des administrations et
+institutions publiques (CAFAC), qui s'élève à 0,065% des salaires et/ou revenus soumis à cotisation AVS, et de celui de la caisse d'allocations familiales pour personnes sans activité
+lucrative (CAFNA), qui s'élève à 4,2% des prestations versées. (13)
 3 Le taux de frais de gestion pour le traitement des dossiers des personnes de condition indépendante qui s'acquittent de la contribution minimale annuelle fixée par l'article 13, alinéa
 3, du présent règlement, s'élève à 0,12% de la somme résultant de la conversion de la contribution en revenu.
 Art. 13 Fixation et perception des contributions – Art. 30 de la loi
@@ -178,8 +179,8 @@ Art. 17 Décision sur opposition – Art. 38 de la loi
 2 Si la caisse envisage de modifier la décision au détriment de l'opposant, elle donne à celui-ci l'occasion de retirer son opposition.
 Art. 18 Recours – Art. 38A de la loi
 Le recours au sens de l'article 38A, alinéa 1, de la loi doit être formé par écrit, être motivé et contenir des conclusions.
-Art. 19 Assistance juridique gratuite – Art. 38D, al. 1, de la loi
 
+Art. 19 Assistance juridique gratuite – Art. 38D, al. 1, de la loi
 1 L'assistance juridique gratuite mentionnée à l'article 38D, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
 et les PC, lesquelles sont applicables par analogie, ainsi qu'en application de l'article 12a de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11
 septembre 2002.
@@ -229,6 +230,8 @@ Entrée en vigueur
 06.11.2013
 15.02.2014
 12.11.2014
+11.11.2015
+25.11.2015
 
 01.01.2009
 11.11.2010
@@ -241,6 +244,8 @@ Entrée en vigueur
 01.01.2014
 15.02.2014
 01.01.2015
+01.01.2016
+01.01.2016
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
@@ -254,3 +259,5 @@ Modifications :
 9. n.t. : 12/1
 10. n.t. : rectification selon 7C/1, B 2 05 (5/2)
 11. n.t. : 12/1
+12. n.t. : 12/1
+13. n.t. : 12/2
