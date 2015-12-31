@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866"
 title: "Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/2571/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/866/versions/2584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verbilligung von Prämien der Krankenversicherung
 
 (Prämienverbilligungsgesetz)
 
-vom 24.01.1995 (Stand 01.01.2014)
+vom 24.01.1995 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -117,7 +117,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>2</sup> Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Verbilligung der vollen Durchschnittsprämie gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^5], sofern die Voraussetzungen von § 5 Absätze 1 und 3 erfüllt sind. Für das Verfahren gelten sinngemäss die Bestimmungen über die Ergänzungsleistungen. Die §§ 12, 13 Absatz 1, 14, 15 und 17 Absatz 1 finden keine Anwendung. \*
 
-<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 28. Oktober 1983[^6] beziehen, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden. \*
+<sup>3</sup> Personen, die wirtschaftliche Sozialhilfe gemäss den §§ 27 Absatz 1, 53 Absatz 1 oder 54 Absatz 1 des Sozialhilfegesetzes vom 16. März 2015[^6] beziehen und deren Anspruch auf Prämienverbilligung von Bundesrechts wegen nicht sistiert ist, haben vorbehältlich § 7 Absatz 7 Anspruch auf Verbilligung der vollen Richtprämie. Der Anspruch besteht auch rückwirkend für die Zeit, für die die versicherte Person gestützt auf Artikel 64a Absatz 2 KVG betrieben wurde. Die §§ 12, 13 Absatz 1, 14 und 15 finden keine Anwendung. Diese Regelung gilt nicht für hilfebedürftige vorläufig aufgenommene Personen und für hilfebedürftige vorläufig aufgenommene Flüchtlinge, soweit die Kosten für die wirtschaftliche Sozialhilfe vom Bund übernommen werden. \*
 
 <sup>4</sup> In Ausbildung stehende Personen unter 25 Jahren, die bei ihren unterhaltspflichtigen Eltern wohnen, haben mit diesen zusammen einen gemeinsamen Anspruch auf Prämienverbilligung im Sinn von § 5 Absatz 2. Der Anspruch wird aufgrund der Einkommen und Vermögen sowie der Prämien der in Ausbildung stehenden Personen und ihrer Eltern berechnet.
 
@@ -194,7 +194,7 @@ Davon abzuziehen sind die krankheits-, unfall- und behinderungsbedingten Kosten 
 
 <sup>1</sup> Die Ausgleichskasse entscheidet über den Anspruch auf Prämienverbilligung mit Verfügung. Wird ein Gesuch gutgeheissen, teilt sie den anspruchsberechtigten Personen die Höhe der Prämienverbilligung mit.
 
-<sup>2</sup> Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. Bezieht eine Person wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes, geht eine Kopie der Meldung an die zuständige Gemeinde.
+<sup>2</sup> Die Ausgleichskasse meldet den zuständigen Krankenversicherern ab Januar des Jahres, für das Anspruch auf Prämienverbilligung geltend gemacht wird, periodisch die für die Direktauszahlung bundesrechtlich vorgeschriebenen Daten. In den Fällen von § 8 Absatz 3 geht eine Kopie der Meldung an die zuständige Gemeinde. \*
 
 <sup>3</sup> Der Krankenversicherer teilt der Ausgleichskasse innert einer vom Regierungsrat festzusetzenden Frist mit, ob er die Meldung einer bei ihm versicherten Person zuordnen kann. Die Mitteilung enthält die bundesrechtlich vorgeschriebenen Daten. Innerhalb einer vom Regierungsrat festzusetzenden Frist meldet der Krankenversicherer der Ausgleichskasse zudem wesentliche Änderungen im Verhältnis zwischen ihm und der versicherten Person.
 
@@ -282,6 +282,7 @@ K 1995 217 | G 1995 72
 | § 7 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 8 Abs. 2 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 8 Abs. 3 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
+| § 8 Abs. 3 | 16.03.2015 | 01.01.2016 | geändert | G 2015 253 |
 | § 8a | 19.06.2006 | 01.01.2007 | eingefügt | G 2006 201 |
 | § 8a Abs. 2 | 28.01.2013 | 01.07.2013 | eingefügt | G 2013 149 |
 | § 10 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
@@ -295,6 +296,7 @@ K 1995 217 | G 1995 72
 | § 15 Abs. 1 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
 | § 16 | 28.01.2013 | 01.07.2013 | aufgehoben | G 2013 149 |
 | § 17 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
+| § 17 Abs. 2 | 16.03.2015 | 01.01.2016 | geändert | G 2015 253 |
 | § 18 | 28.01.2013 | 01.07.2013 | aufgehoben | G 2013 149 |
 | § 19 | 28.01.2013 | 01.07.2013 | aufgehoben | G 2013 149 |
 | § 20 | 28.01.2013 | 01.07.2013 | geändert | G 2013 149 |
@@ -342,13 +344,15 @@ K 1995 217 | G 1995 72
 | 28.01.2013 | 01.07.2013 | § 22 | geändert | G 2013 149 |
 | 28.01.2013 | 01.07.2013 | § 25a | eingefügt | G 2013 149 |
 | 11.03.2013 | 01.01.2014 | § 3 Abs. 1 | geändert | G 2013 229 |
+| 16.03.2015 | 01.01.2016 | § 8 Abs. 3 | geändert | G 2015 253 |
+| 16.03.2015 | 01.01.2016 | § 17 Abs. 2 | geändert | G 2015 253 |
 
 [^1]: GR 1994 1201
 [^2]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^4]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: SR 831.30
-[^6]: SRL Nr. 892. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^6]: G 2015 253 (SRL Nr. 892). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^7]: Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 [^8]: Gemäss Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle vom 15. Juni 2007, in Kraft seit dem 1. Januar 2008 (G 2007 208), wurde die Bezeichnung «Dienststelle Statistik» durch «Lustat Statistik Luzern» ersetzt.
 [^9]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
