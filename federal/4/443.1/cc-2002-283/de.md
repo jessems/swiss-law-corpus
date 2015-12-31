@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 short: "FiG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20120101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 443.1
 
 (Filmgesetz, FiG)
-vom 14. Dezember 2001 (Stand am 1. Januar 2012)
+vom 14. Dezember 2001 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 71 und 93 der Bundesverfassung1,
@@ -145,7 +145,7 @@ Art. 8
 Selektive und erfolgsabhängige Filmförderung
 
 Die Finanzhilfen werden nach Qualitätskriterien (selektive Förderung) oder nach
-Erfolgskriterien (erfolgsabhängige Förderung) zugesprochen. Das zuständige Departement3 (Departement) legt die Voraussetzungen, insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
+Erfolgskriterien (erfolgsabhängige Förderung) zugesprochen. Das zuständige Departement3 (EDI4) legt die Voraussetzungen, insbesondere die Reinvestitionsverpflichtungen, und das Verfahren fest.
 Art. 9
 
 Übertragung der Filmförderung an Institutionen
@@ -155,8 +155,8 @@ Art. 9
 tion übertragen, wenn Dritte einen wichtigen Beitrag an die entsprechende Förderung leisten.
 2 Der Bundesrat beschliesst im Einzelfall über den Grundsatz der Übertragung. Das
 
-Departement legt die Rahmenbedingungen fest und ernennt die Vertreter oder
-Vertreterinnen des Bundes.
+EDI legt die Rahmenbedingungen fest und ernennt die Vertreter oder Vertreterinnen
+des Bundes.
 3 Der Bund schliesst mit der Organisation einen Leistungsvertrag ab, der die gegen-
 
 seitigen Verpflichtungen regelt. Der Leistungsvertrag sieht ein Schiedsgericht vor,
@@ -174,9 +174,7 @@ Art. 11
 
 Förderungskonzepte
 
-1 Das Departement regelt die Ausgestaltung der Filmförderung durch Förderungs-
-
-konzepte.
+1 Das EDI regelt die Ausgestaltung der Filmförderung durch Förderungskonzepte.
 2 Die Förderungskonzepte werden für die einzelnen Förderungsbereiche nach den
 
 Artikeln 3–6 sowie für die Auszeichnungen nach Artikel 7 erlassen. Sie umschreiben die Ziele, die erreicht werden sollen, bezeichnen die Förderungsinstrumente und
@@ -186,8 +184,11 @@ legen die massgeblichen Kriterien fest.
 erstellt.
 
 3
+4
 
-Zurzeit das Eidgenössische Departement des Innern.
+Zurzeit das Eidgenössische Departement des Innern (EDI).
+Ausdruck gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5637; BBl 2015 497). Die Änd. wurde im ganzen Erlass berücksichtigt.
 
 3
 
@@ -202,10 +203,10 @@ Evaluation
 
 rungsinstrumente wird regelmässig überprüft.
 2 Die Ergebnisse der Überprüfung werden veröffentlicht.
-3 Das Departement regelt das Evaluationsverfahren.
+3 Das EDI regelt das Evaluationsverfahren.
 
 4. Abschnitt: Finanzhilfen und andere Formen der Unterstützung
-Art. 134
+Art. 135
 
 Formen der Finanzhilfen
 
@@ -224,12 +225,12 @@ Entscheide über Finanzhilfen und andere Formen der Unterstützung
 1 Finanzhilfen
 
 und andere Formen der Unterstützung werden vom zuständigen
-Bundesamt5 (Bundesamt) zugesprochen.
+Bundesamt6 (Bundesamt) zugesprochen.
 
 2 Wenn es dem Bundesamt an Sachkenntnis mangelt, lässt es die Gesuche durch
 
 Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
-3 …6
+3 …7
 
 Art. 15
 
@@ -237,7 +238,7 @@ Bereitstellung und Verteilung der Mittel
 
 1 Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturför-
 
-derungsgesetzes vom 11. Dezember 20097.8
+derungsgesetzes vom 11. Dezember 20098.9
 2 Einnahmen
 
 aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von
@@ -245,15 +246,11 @@ Fernsehveranstaltern sowie allfällige Leistungen und Zuwendungen Dritter werden
 in der Finanzrechnung vereinnahmt und zweckgebunden für die Filmförderung
 verwendet.
 
-3 Das Bundesamt teilt die zur Verfügung stehenden Mittel jährlich den Förderungs-
-
-bereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungs-
-
-4
 5
 6
 7
 8
+9
 
 4
 
@@ -270,7 +267,9 @@ Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
 
 Filmgesetz
 
-konzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest,
+3 Das Bundesamt teilt die zur Verfügung stehenden Mittel jährlich den Förderungs-
+
+bereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungskonzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest,
 die den einzelnen Projekten zugesprochen werden können.
 
 5. Abschnitt: Ausschluss von der Filmförderung
@@ -332,21 +331,19 @@ führunternehmen respektive deren Verbände verpflichten, die Programmation eine
 Kinoregion soweit als möglich vielfältig zu gestalten und auf Qualität auszurichten.
 3 Vor dem Abschluss einer Branchenvereinbarung geben die beteiligten Verbände in
 
-Bezug auf die vorgesehenen Massnahmen zur Förderung der Angebots- und Sprachenvielfalt dem Departement Gelegenheit zur Stellungnahme.
-Art. 18
-
-Angebotsvielfalt
-
-Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotenen
-Filme, der Anzahl der bespielten Leinwände und der Grösse der Kinoregion entspre-
+Bezug auf die vorgesehenen Massnahmen zur Förderung der Angebots- und Sprachenvielfalt dem EDI Gelegenheit zur Stellungnahme.
 
 5
 
 443.1
+Art. 18
 
 Filmwesen
 
-chend, in genügender Anzahl aus verschiedenen Ländern stammen, unterschiedlichen Genres angehören und verschiedene Filmstile repräsentieren.
+Angebotsvielfalt
+
+Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotenen
+Filme, der Anzahl der bespielten Leinwände und der Grösse der Kinoregion entsprechend, in genügender Anzahl aus verschiedenen Ländern stammen, unterschiedlichen Genres angehören und verschiedene Filmstile repräsentieren.
 Art. 19
 
 Sprachenvielfalt
@@ -354,10 +351,15 @@ Sprachenvielfalt
 1 Die vom Bund unterstützten Filme müssen in mehr als einer Landessprache zur
 
 Verfügung stehen.
-2 Ein Unternehmen darf einen Filmtitel zur öffentlichen Erstaufführung nur dann
+2 Ein Unternehmen darf einen Filmtitel nur dann für die öffentliche Erstaufführung
 
-verleihen, wenn es für das ganze Gebiet der Schweiz die Rechte für alle in der
-Schweiz zur Verwertung gelangenden Sprachversionen besitzt.
+im Kino oder für die weitere Werknutzung verwerten, wenn es für das ganze Gebiet
+der Schweiz die Rechte für alle in der Schweiz zur Verwertung gelangenden
+Sprachversionen besitzt.10
+3 Ausgenommen ist die Verwertung durch Fernsehveranstalter in Programmen nach
+
+Artikel 2 Buchstabe a des Bundesgesetzes vom 24. März 200611 über Radio und
+Fernsehen.12
 Art. 20
 
 Evaluation und Nachbesserung
@@ -375,6 +377,22 @@ zu treffen.
 Bezug auf Verleih- und Vorführunternehmen, die eine Vereinbarung nach
 Artikel 17 Absatz 3 unterzeichnet haben, ergeht der Auftrag an die Trägerorganisation. Diese trifft selbstständig die notwendigen Massnahmen, um innert angemessener Frist die Angebotsvielfalt wiederherzustellen.
 
+10
+11
+12
+
+6
+
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+SR 784.40
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+
+443.1
+
+Filmgesetz
+
 2. Abschnitt: Abgabe zur Förderung der Angebotsvielfalt
 Art. 21
 
@@ -382,8 +400,8 @@ Abgabe
 
 1 Wird der gesetzmässige Zustand nicht innert angemessener Frist wiederhergestellt,
 
-so kann der Bund eine Abgabe erheben. Das Departement entscheidet über die
-Erhebung nach Anhörung der betroffenen Kreise und der Filmkommission (Art. 25).
+so kann der Bund eine Abgabe erheben. Das EDI entscheidet über die Erhebung
+nach Anhörung der betroffenen Kreise und der Filmkommission (Art. 25).
 2 Der Abgabesatz beträgt höchstens 2 Franken pro Eintritt, bezogen auf die Eintritte,
 
 die von den betroffenen Verleih- und Vorführunternehmen in einer Kinoregion
@@ -395,13 +413,6 @@ Kinoregion verwendet.
 4 Die Abgabe kann so lange erhoben werden, bis der gesetzmässige Zustand wieder-
 
 hergestellt ist.
-
-6
-
-443.1
-
-Filmgesetz
-
 Art. 22
 
 Befreiung von der Abgabe
@@ -429,7 +440,13 @@ Bundes eintragen.
 
 schäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals sind
 dem Bundesamt zu melden.
+
+7
+
+443.1
 Art. 24
+
+Filmwesen
 
 Meldepflichten
 
@@ -441,8 +458,10 @@ hergestellten Filme.
 3 Die Vorführunternehmen in den Schlüsselstädten melden wöchentlich, die übrigen
 
 Vorführunternehmen monatlich, die vorgeführten Filmtitel, die bespielten Leinwände und die pro Filmtitel und Leinwand erreichten Eintritte.
+3bis Unternehmen, die Filme für die Werknutzung ausserhalb der Kinos verwerten,
+melden jährlich die Verwertungsergebnisse der Filme nach Sprachversionen.13
 4 Die Meldungen erfolgen an den Bund oder an eine von ihm anerkannte Organisation.
-5 Die Daten nach den Absätzen 2 und 3 werden periodisch veröffentlicht.
+5 Die Daten nach den Absätzen 2, 3 und 3bis werden periodisch veröffentlicht.14
 
 4. Kapitel: Kommissionen
 Art. 25
@@ -454,12 +473,6 @@ Eidgenössische Filmkommission
 welche die Behörden in allen wichtigen Fragen der Filmkultur, der Filmpolitik und
 des Vollzugs dieses Gesetzes berät.
 2 Die Filmkommission ist insbesondere anzuhören:
-
-7
-
-443.1
-
-Filmwesen
 
 a.
 
@@ -476,16 +489,30 @@ zu den Ergebnissen der Evaluation der Angebots- und Sprachenvielfalt.
 3 Der Bundesrat bestimmt die Zusammensetzung der Filmkommission. Er ernennt
 
 den Präsidenten oder die Präsidentin und die Mitglieder.
-4 Das
+4 Das EDI regelt Organisation und Verfahren. Es kann Ausschüsse der Filmkommis-
 
-Departement regelt Organisation und Verfahren. Es kann Ausschüsse der
-Filmkommission vorsehen und mit bestimmten Aufgaben betrauen.
-Art. 269
+sion vorsehen und mit bestimmten Aufgaben betrauen.
+
+13
+14
+
+8
+
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5637; BBl 2015 497).
+
+443.1
+
+Filmgesetz
+
+Art. 2615
 
 Fachkommissionen
 
 1 Zur Begutachtung von Förderungsgesuchen werden Fachkommissionen eingesetzt.
-2 Das Departement regelt Organisation und Verfahren.
+2 Das EDI regelt Organisation und Verfahren.
 
 5. Kapitel: Strafbestimmungen
 Art. 27
@@ -522,17 +549,6 @@ triertes Unternehmen bereits die Rechte für den gleichen Auswertungsbereich erw
 
 die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu
 100 000 Franken.
-
-9
-
-8
-
-Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
-
-443.1
-
-Filmgesetz
-
 Art. 30
 
 Widerhandlung gegen die Vorschriften über die Abgaben
@@ -550,24 +566,35 @@ geschätzt.
 4 Der Versuch, sich oder einem anderen einen unrechtmässigen Abgabevorteil zu
 
 verschaffen, ist strafbar.
+
+15
+
+Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+9
+
+443.1
+
+Filmwesen
+
 Art. 31
 
 Zuständigkeit für die Strafverfolgung
 
 1 Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundes-
 
-gesetz vom 22. März 197410 über das Verwaltungsstrafrecht.
-2 Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das Departement.
+gesetz vom 22. März 197416 über das Verwaltungsstrafrecht.
+2 Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das EDI.
 
 6. Kapitel: Verfahren und internationale Zusammenarbeit
-Art. 3211
+Art. 3217
 
 Verfahren und Rechtsmittel
 
 1 Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestim-
 
 mungen über die Bundesrechtspflege.
-2 …12
+2 …18
 3 In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der
 
 Unangemessenheit unzulässig.
@@ -578,11 +605,6 @@ Internationale Zusammenarbeit
 Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der
 Bundesrat völkerrechtliche und privatrechtliche Verträge abschliessen, namentlich
 über:
-
-10
-11
-12
-
 a.
 
 Koproduktionen;
@@ -602,17 +624,6 @@ kulturelle Bestrebungen im Bereich des Films;
 e.
 
 die finanzielle Beteiligung an internationalen Förderungsmassnahmen.
-SR 313.0
-Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009,
-mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-
-9
-
-443.1
-
-Filmwesen
 
 7. Kapitel: Schlussbestimmungen
 Art. 34
@@ -625,17 +636,34 @@ andere Instanz bezeichnet.
 2 Der Bundesrat kann einzelne Vollzugsaufgaben privaten Organisationen übertra-
 
 gen.
+
+16
+17
+18
+
+10
+
+SR 313.0
+Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009,
+mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+
+443.1
+
+Filmgesetz
+
 Art. 35
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. September 196213 über das Filmwesen wird aufgehoben.
+Das Bundesgesetz vom 28. September 196219 über das Filmwesen wird aufgehoben.
 Art. 36
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-…14
+…20
 Art. 37
 
 Referendum und Inkrafttreten
@@ -643,15 +671,21 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 200215
+Datum des Inkrafttretens: 1. August 200221
 
-13
-14
-15
-
-10
+19
+20
+21
 
 [AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4,
 1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
 Die Änderungen können unter AS 2002 1904 konsultiert werden.
 BRB vom 3. Juli 2002
+
+11
+
+443.1
+
+12
+
+Filmwesen
