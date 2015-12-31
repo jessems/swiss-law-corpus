@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "it"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/51377/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51379/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Ordinanza sulle lingue del Cantone dei Grigioni (OCLing)
-del 11 dicembre 2007 (stato 1 maggio 2015)
+del 11 dicembre 2007 (stato 1 gennaio 2016)
 
 emanata dal Governo l'11 dicembre 2007
 visto l'art. 45 della Costituzione cantonale1)
@@ -29,9 +29,9 @@ b)
 la traduzione di testi ufficiali del Gran Consiglio, del Governo e dell'Ammini strazione;
 c)
 la competenza e la procedura nell'ambito della promozione della lingua romancia e italiana, nonché negli scambi fra le comunità linguistiche cantonali;
-d)
-la cooperazione tra il Cantone e i comuni, le corporazioni regionali e comunali, i distretti, i circoli ed altri enti di diritto pubblico nella determinazione delle
-loro lingue ufficiali e scolastiche.
+d) * la cooperazione tra il Cantone e i comuni, le corporazioni comunali, i distretti,
+le regioni e altri enti di diritto pubblico nella determinazione delle loro lingue
+ufficiali e scolastiche.
 Art. 2
 
 Competenza
@@ -66,9 +66,9 @@ Art. 4
 Il Servizio specializzato per questioni generali in relazione alle lingue cantonali e
 ufficiali, nonché alla promozione delle lingue è l'Ufficio della cultura.
 2
-Il servizio di contatto del Cantone con i comuni e i circoli nell'ambito delle lingue
+Il servizio di contatto del Cantone con i comuni e le regioni nell'ambito delle lingue
 ufficiali comunali è il servizio competente del Dipartimento delle finanze e dei comuni; nell'ambito delle lingue scolastiche questo compito spetta ai servizi competenti del Dipartimento dell'educazione, cultura e protezione dell'ambiente. Essi ricevono
-sostegno specialistico dal Servizio specializzato per questioni linguistiche.
+sostegno specialistico dal Servizio specializzato per questioni linguistiche. *
 
 2. Lingue ufficiali del Cantone
 Art. 5
@@ -411,6 +411,8 @@ Decisione
 22.12.2009
 14.01.2014
 24.03.2015
+23.06.2015
+23.06.2015
 
 Entrata in vigore
 01.01.2008
@@ -418,6 +420,8 @@ Entrata in vigore
 01.01.2010
 01.08.2014
 01.05.2015
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -425,6 +429,8 @@ Art. 5 cpv. 1, e)
 Art. 6
 Art. 16 cpv. 1
 Art. 19a
+Art. 1 cpv. 1, d)
+Art. 4 cpv. 2
 
 Cambiamento
 prima versione
@@ -432,9 +438,13 @@ modifica
 revisione totale
 modifica
 introduzione
+modifica
+modifica
 
 Rimando AGS
 2015-015
+2015-019
+2015-019
 
 9
 
@@ -443,6 +453,8 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, d)
+Art. 4 cpv. 2
 Art. 5 cpv. 1, e)
 Art. 6
 Art. 16 cpv. 1
@@ -452,6 +464,8 @@ Art. 19a
 
 Decisione
 11.12.2007
+23.06.2015
+23.06.2015
 22.12.2009
 22.12.2009
 14.01.2014
@@ -459,6 +473,8 @@ Decisione
 
 Entrata in vigore
 01.01.2008
+01.01.2016
+01.01.2016
 01.01.2010
 01.01.2010
 01.08.2014
@@ -467,9 +483,13 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
 revisione totale
 modifica
 introduzione
 
 Rimando AGS
+2015-019
+2015-019
 2015-015
