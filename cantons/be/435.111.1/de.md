@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/115059/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/115080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,18 +16,19 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.07.2015)
+vom 06.04.2006 (Stand 01.01.2016)
 
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV 1)),
+gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
+Berufsbildung, die Weiterbildung und die Berufsberatung (BerV 1)),
 beschliesst:
 
 1 Allgemeines
 Art. 1 *
 Zuständigkeit für den französischsprachigen Kantonsteil
 1
-Soweit nachfolgend die Abteilungen Betriebliche Bildung bzw. Berufsfachschulen für zuständig erklärt werden, ist für französischsprachige Lernende und
-Schulen die französischsprachige Abteilung des Mittelschul- und Berufsbildungsamts zuständig.
+Soweit nachfolgend die Abteilungen Betriebliche Bildung bzw. Berufsfachschulen für zuständig erklärt werden, ist für französischsprachige Lernende
+und Schulen die französischsprachige Abteilung des Mittelschul- und Berufsbildungsamts zuständig.
 
 2 Grundbildung
 2.1 Brückenangebote
@@ -58,9 +59,9 @@ BSG 435.111
 * Änderungstabellen am Schluss des Erlasses
 06-45
 
-2
-
 435.111.1
+
+2
 
 b
 c
@@ -70,8 +71,7 @@ e*
 über keinen Abschluss der Sekundarstufe II verfügt,
 sich aktiv am Berufswahlprozess beteiligt hat,
 einen Bildungsbedarf hat,
-Berufswahlbereitschaft, Motivation und Förderbedarf in den überfachlichen
-Kompetenzen aufweist und
+Berufswahlbereitschaft, Motivation und Förderbedarf in den überfachlichen Kompetenzen aufweist und
 f
 gemäss Artikel 4 empfohlen wird.
 2
@@ -110,8 +110,7 @@ Schuljahr.
 Art. 4a *
 Abschlussbeurteilung
 1
-In der Abschlussbeurteilung des BPI und des BPA werden die Sachkompetenz
-in den einzelnen Fächern und die überfachlichen Kompetenzen beurteilt. *
+In der Abschlussbeurteilung des BPI und des BPA werden die Sachkompetenz in den einzelnen Fächern und die überfachlichen Kompetenzen beurteilt. *
 2
 
 In der Abschlussbeurteilung des BVS Plus werden die Kompetenzen in den
@@ -153,7 +152,8 @@ a
 
 in der Regel die obligatorische Schulzeit abgeschlossen hat und höchstens 25 Jahre alt ist,
 b
-während höchstens zwei Jahren ein anderes Brückenangebot besucht hat,
+während höchstens zwei Jahren ein anderes Brückenangebot besucht
+hat,
 c
 über genügend Kenntnisse in der Unterrichtssprache verfügt und
 d
@@ -173,9 +173,9 @@ Wiederholung
 1
 Eine Vorlehre kann nicht wiederholt werden.
 
-4
-
 435.111.1
+
+4
 
 2
 
@@ -225,8 +225,8 @@ Begleitung und Integration der Berufs-, Studien-, und Laufbahnberatung Ausnahmen
 Art. 7
 Massnahmen
 1
-Massnahmen zur Lehrstellenförderung im Bereich Gesundheitsberufe sind mit
-der Gesundheits- und Fürsorgedirektion abzusprechen.
+Massnahmen zur Lehrstellenförderung im Bereich Gesundheitsberufe sind
+mit der Gesundheits- und Fürsorgedirektion abzusprechen.
 Art. 8 *
 
 …
@@ -269,8 +269,7 @@ ist verantwortlich für die Unterrichtsorganisation und den Stundenplan,
 o
 ist verantwortlich für die Überprüfung der Voraussetzungen für die Zulassung zum Berufsfachschulunterricht und die Zulassung von Hospitantinnen und Hospitanten,
 p * stellt der zuständigen Berufsschulinspektorin oder dem zuständigen
-Berufsschulinspektor Antrag auf Wiederholung eines berufsvorbereitenden
-Schuljahrs,
+Berufsschulinspektor Antrag auf Wiederholung eines berufsvorbereitenden Schuljahrs,
 q
 ist zuständig für die Ferienordnung,
 r
@@ -291,9 +290,9 @@ Gremien zusammen.
 2
 Die Schulleitung ist zudem für alle Geschäfte zuständig, die nicht explizit einem andern Organ zugeordnet sind.
 
-6
-
 435.111.1
+
+6
 
 3
 
@@ -359,7 +358,9 @@ Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über
 Ausnahmen. *
 3
 
-Sind weniger als 10 Lernende in einer Klasse, so bedarf die Schule einer Ausnahmebewilligung der Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts. Diese prüft, ob interkantonale Lösungen gefunden oder ob Klassen pro Berufsfeld oder mit mehreren Jahrgängen geführt werden können.
+Sind weniger als 10 Lernende in einer Klasse, so bedarf die Schule einer Ausnahmebewilligung der Abteilung Berufsfachschulen des Mittelschul- und
+Berufsbildungsamts. Diese prüft, ob interkantonale Lösungen gefunden oder
+ob Klassen pro Berufsfeld oder mit mehreren Jahrgängen geführt werden können.
 4
 
 In der beruflichen Grundbildung mit Berufsattest (EBA) werden Klassen mit in
@@ -371,12 +372,12 @@ der Regel 12 bis 15 Lernenden geführt. *
 Art. 14
 Umteilung von Lernenden
 1
-Sind zur Optimierung von Klassenbeständen Umteilungen von Lernenden notwendig, werden Lernende aus anderen Kantonen gleich behandelt wie solche
-aus dem Kanton Bern.
+Sind zur Optimierung von Klassenbeständen Umteilungen von Lernenden
+notwendig, werden Lernende aus anderen Kantonen gleich behandelt wie solche aus dem Kanton Bern.
 2
 
-Liegen für einen Schulort mehr Gesuche vor als Plätze verfügbar sind, so wird
-die Erreichbarkeit der Schulen von den Wohnorten der Lernenden als Entscheidungsgrundlage für die Umteilung hinzugezogen.
+Liegen für einen Schulort mehr Gesuche vor als Plätze verfügbar sind, so
+wird die Erreichbarkeit der Schulen von den Wohnorten der Lernenden als Entscheidungsgrundlage für die Umteilung hinzugezogen.
 3
 
 Die Reisezeiten des öffentlichen Verkehrs vom Wohnort zum Schulort dienen
@@ -390,24 +391,25 @@ Dispensation vom Sportunterricht
 1
 Die Schulleitung kann Lernende, die eine Zweitausbildung absolvieren, vom
 Besuch des Sportunterrichts dispensieren.
+
+435.111.1
+
+8
+
 Art. 17
 Leistungsbeurteilung
 1
 Die Leistungen werden in Semester- und Abschlusszeugnissen mit ganzen
 und halben Noten von 6 bis 1 bewertet. Noten unter 4 sind ungenügend.
-
-8
-
-435.111.1
-
 2
 
 Die Semesternoten errechnen sich aufgrund erteilter Einzelnoten in schriftlichen oder mündlichen Arbeiten. Arbeiten, die trotz Mahnung und ohne zwingende Gründe nicht ausgeführt oder nicht fristgerecht abgegeben worden sind,
 werden mit der Note 1 bewertet.
 3
 
-In Fächern mit einer Wochenlektion müssen mindestens zwei Einzelnoten und
-in Fächern mit mehr als einer Wochenlektion mindestens drei Einzelnoten vorliegen.
+In Fächern mit einer Wochenlektion müssen mindestens zwei Einzelnoten
+und in Fächern mit mehr als einer Wochenlektion mindestens drei Einzelnoten
+vorliegen.
 4
 
 Bei spezieller Unterrichtsorganisation wie Blockunterricht gelten die Vorgaben
@@ -447,7 +449,8 @@ Erwachsene Lernende gemäss Artikel 32 der Verordnung über die Berufsbildung (B
 
 Bei einem Lehrabbruch kann eine Lernende oder ein Lernender die Berufsfachschule während höchstens drei Monaten oder während des ganzen letzten
 Semesters vor der Abschlussprüfung weiterhin besuchen. Über weitergehende
-Ausnahmen im Einzelfall entscheidet die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts.
+Ausnahmen im Einzelfall entscheidet die Abteilung Betriebliche Bildung des
+Mittelschul- und Berufsbildungsamts.
 4
 
 Lernende in der Vorlehre können nach Auflösung eines Vorlehrvertrags noch
@@ -465,7 +468,8 @@ Stütz- und Freikurse pro Schuljahr höchstens drei Prozent der Lektionen
 Grundbildung ohne BM plus drei Prozent der Lektionen Grundausbildung inklusive Lektionen der BM 1 und der BM 2. *
 3
 
-Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen.
+Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts
+entscheidet über Ausnahmen.
 4
 
 Lernende, die einen Stützkurs besuchen, können in der Regel keine Freikurse
@@ -485,9 +489,9 @@ bzw. Niveau B unterrichtet.
 
 SR 412.101
 
-10
-
 435.111.1
+
+10
 
 3
 
@@ -495,7 +499,8 @@ Der erfolgreiche Besuch des EA-Kurses wird mit einem EA-Zertifikat abgeschlossen
 Art. 21b * Aufnahme
 1
 Aufgenommen werden Lernende, die in der Berufsfachschule am Ende des
-Semesters vor dem Eintritt ein genügendes Zeugnis aufweisen und deren Lehrbetrieb mit dem Besuch einverstanden ist.
+Semesters vor dem Eintritt ein genügendes Zeugnis aufweisen und deren
+Lehrbetrieb mit dem Besuch einverstanden ist.
 2
 
 Die Aufnahme ins erste Semester erfolgt provisorisch.
@@ -587,9 +592,9 @@ Schule in den Fächern Französisch, Deutsch und Mathematik mindestens folgende 
 Erfolgt keine prüfungsfreie Aufnahme, kann die Schülerin oder der Schüler
 von der gesetzlichen Vertretung zur Aufnahmeprüfung angemeldet werden.
 
-12
-
 435.111.1
+
+12
 
 Art. 22b * Altersgrenzen
 1
@@ -612,7 +617,7 @@ besucht haben.
 Art. 24
 Aufnahmeprüfung *
 1
-Die HMS führen eine schriftliche Aufnahmeprüfung in den Fächern erste Landessprache, zweite Landessprache und Mathematik durch. Die Prüfungspensen richten sich nach dem Sekundarschulniveau des Lehrplans für die Volksschule und berücksichtigen die Ziele und Inhalte für das 9. Schuljahr. Sie werden jeweils zu Beginn des Schuljahres im Amtlichen Schulblatt publiziert. *
+Die HMS führen eine schriftliche Aufnahmeprüfung in den Fächern erste Landessprache, zweite Landessprache und Mathematik durch. Die Prüfungspensen richten sich nach dem Sekundarschulniveau des Lehrplans für die Volksschule und berücksichtigen die Ziele und Inhalte für das 9. Schuljahr. Sie wer den jeweils zu Beginn des Schuljahres im Amtlichen Schulblatt publiziert. *
 2
 
 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Fachnoten
@@ -687,15 +692,14 @@ Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester ve
 Werden die Promotionsbedingungen nach der Verlängerung des Provisoriums
 nicht erfüllt, erfolgt der Ausschluss.
 
-14
-
 435.111.1
+
+14
 
 Art. 32
 Promotion
 1
-Für die Promotion ins nächste Semester müssen folgende Bedingungen erfüllt
-sein: *
+Für die Promotion ins nächste Semester müssen folgende Bedingungen erfüllt sein: *
 a*
 b*
 c
@@ -707,7 +711,8 @@ die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft de
 
 Art. 33
 
-Provisorische Promotion bzw. Nichtpromotion, Repetition und Ausschluss
+Provisorische Promotion bzw. Nichtpromotion, Repetition und
+Ausschluss
 1
 Bei Nichterfüllen der Promotionsbedingungen erfolgt am Ende eines Semesters eine provisorische Promotion. Dies ist letztmals ein halbes Jahr vor Abschluss der Ausbildung möglich.
 2
@@ -775,9 +780,10 @@ den gymnasialen Unterricht im 9. Schuljahr besucht und ein genügendes
 Zeugnis vorweist oder
 b
 bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und
-Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den Unterricht an einer IMS von der zuständigen Behörde der Volksschule als geeignet beurteilt wird, wobei sich
-die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung
-für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung richtet und
+Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den Unterricht an einer IMS von der
+zuständigen Behörde der Volksschule als geeignet beurteilt wird, wobei
+sich die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss
+Mittelschulgesetzgebung richtet und
 c
 die Eignungsprüfung bestanden hat.
 2
@@ -789,8 +795,8 @@ haben.
 Art. 33l * Altersgrenzen
 1
 An eine IMS wird nur zugelassen, wer bis zum 30. April des Jahres, in dem er
-in das erste Ausbildungsjahr der IMS eintreten will, das 18. Altersjahr noch nicht
-vollendet hat.
+in das erste Ausbildungsjahr der IMS eintreten will, das 18. Altersjahr noch
+nicht vollendet hat.
 Art. 33m * Eignungsprüfung
 1
 An der Eignungsprüfung werden IT-Grundwissen, Konzentration, Logik und
@@ -800,9 +806,9 @@ räumliche Wahrnehmung geprüft. Die Prüfung dauert 60 bis 90 Minuten. *
 Die Eignungsprüfung ist bestanden, wenn mindestens die Note 4,0 erreicht
 wird.
 
-16
-
 435.111.1
+
+16
 
 Art. 33n * Aufnahmeprüfung
 1
@@ -890,7 +896,8 @@ Wert von 2,0 nicht übersteigt.
 
 Art. 33s *
 
-Provisorische Promotion bzw. Nichtpromotion, Repetition und Ausschluss
+Provisorische Promotion bzw. Nichtpromotion, Repetition und
+Ausschluss
 1
 Wer am Ende eines Semesters die Promotionsbedingungen nicht erfüllt, wird
 provisorisch promoviert. Dies ist letztmals ein halbes Jahr vor Abschluss der
@@ -915,9 +922,9 @@ Art. 33t * Qualifikationsverfahren und Berufsmaturitätsprüfung
 Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Informatiker/-in mit Schwerpunkt Applikationsentwicklung sowie die
 Berufsmaturitätsprüfungen richten sich nach den massgebenden Bestimmungen des Bundes und des Kantons.
 
-18
-
 435.111.1
+
+18
 
 2.5 Aufnahmeverfahren in Lehrwerkstätten
 Art. 34
@@ -950,12 +957,14 @@ im deutschsprachigen Kantonsteil den gymnasialen Unterricht besucht
 und ein genügendes Zeugnis vorweist,
 b * im deutschsprachigen Kantonsteil bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den Fächern Deutsch,
 Französisch, Mathematik und Natur – Mensch – Mitwelt im Hinblick auf
-den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für den
-Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung richtet,
+den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die
+Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für
+den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung richtet,
 c * im französischsprachigen Kantonsteil eine «section préparant aux écoles
 de maturité (section p)» besucht.
 2
-Im deutschsprachigen Kantonsteil beurteilt die zuständige Behörde der Volksschule die Eignung im Hinblick auf den Unterricht an einer BM 1 und eröffnet ihren Entscheid mit Verfügung. *
+Im deutschsprachigen Kantonsteil beurteilt die zuständige Behörde der Volksschule die Eignung im Hinblick auf den Unterricht an einer BM 1 und eröffnet
+ihren Entscheid mit Verfügung. *
 3
 
 Erfolgt keine prüfungsfreie Aufnahme, kann die gesetzliche Vertretung die
@@ -987,7 +996,8 @@ Prüfungsfreie Aufnahme in eine HMS mit BM im französischsprachigen Kantonsteil
 1
 Prüfungsfrei in eine dreijährige HMS mit BM im französischsprachigen
 Kantonsteil wird aufgenommen, wer die Promotionsbedingungen der „section
-préparant aux écoles de maturité“ am Ende des ersten Semesters des 9. Schuljahres einer öffentlichen Schule erfüllt.
+préparant aux écoles de maturité“ am Ende des ersten Semesters des 9.
+Schuljahres einer öffentlichen Schule erfüllt.
 2
 
 Prüfungsfrei in eine vierjährige HMS mit BM im französischsprachigen
@@ -1015,9 +1025,9 @@ eine vierjährige HMS mit BM die zur Verfügung stehenden Plätze übersteigt,
 wird eine Aufnahmeprüfung für alle durchgeführt. Ausgenommen davon ist, wer
 die Aufnahmebedingungen für eine dreijährige HMS mit BM erfüllt.
 
-20
-
 435.111.1
+
+20
 
 Art. 36
 Prüfungsfreie Aufnahme aus Privatschulen
@@ -1060,7 +1070,8 @@ Die Prüfungspensen werden jeweils zu Beginn des Schuljahres im Amtlichen
 Schulblatt publiziert.
 3
 
-Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt untereinander sicher. *
+Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt
+untereinander sicher. *
 Art. 39 *
 3. Prüfungsart
 1
@@ -1190,9 +1201,9 @@ und Soziales
 
 –
 
-22
-
 435.111.1
+
+22
 
 Art. 42 *
 6. Bestehensnorm
@@ -1230,10 +1241,9 @@ Der Aufnahmeentscheid aufgrund einer Prüfung oder des Empfehlungsverfahrens ber
 Art. 46 *
 Prüfungsfreie Aufnahme
 1
-In eine BM 2 Typ Wirtschaft wird prüfungsfrei aufgenommen, wer im 5. Semester der Grundbildung zum EFZ Kaufleute (E-Profil) in den Fächern Deutsch,
-Französisch, Englisch und Wirtschaft und Gesellschaft (zählt doppelt) einen
-Durchschnitt von mindestens 4,8 aufweist. Wird eine Sprache im 5. Semester
-nicht mehr unterrichtet, so zählt die Note des 4. Semesters.
+In eine BM 2 Typ Wirtschaft wird prüfungsfrei aufgenommen, wer im 5. Semester der Grundbildung zum EFZ Kaufleute (E-Profil) in den Fächern
+Deutsch, Französisch, Englisch und Wirtschaft und Gesellschaft (zählt doppelt)
+einen Durchschnitt von mindestens 4,8 aufweist. Wird eine Sprache im 5. Semester nicht mehr unterrichtet, so zählt die Note des 4. Semesters.
 2
 
 In eine BM 2 der übrigen Typen wird prüfungsfrei aufgenommen, wer ein EAZertifikat besitzt oder die Bedingungen gemäss Absatz 1 erfüllt. Vorbehalten
@@ -1372,9 +1382,9 @@ Art. 47a * Prüfungsdauer
 1
 Für die schriftliche Aufnahmeprüfung wird die Prüfungsdauerwie folgt festgelegt:
 
-24
-
 435.111.1
+
+24
 
 Fach
 
@@ -1441,7 +1451,8 @@ Für die Promotion an der BM 1 gelten die Bestimmungen von Artikel 17 Absatz 4 u
 über die Berufsmaturität (Berufsmaturitätsverordnung, BMV 1)).
 2
 
-Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. Dezember 2012 für die Berufsmaturität (RLP–BM)2) festgelegt.
+Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. Dezember 2012 für die
+Berufsmaturität (RLP–BM)2) festgelegt.
 3
 
 Die zusätzlichen Promotionsfächer für die HMS mit BM sind im kantonalen
@@ -1451,7 +1462,7 @@ Lehrplan HMS festgelegt.
 2)
 
 SR 412.103.1
-http://www.sbfi.admin.ch/themen/01366/01379/01571/index.html?lang=de
+http://www.sbfi.admin.ch/themen/01366/01379/01570/index.html?lang=de
 
 25
 
@@ -1459,7 +1470,7 @@ http://www.sbfi.admin.ch/themen/01366/01379/01571/index.html?lang=de
 
 4
 
-Im Fach Sport und in den Freifächern werden an der HMS mit BM Zeugnisno ten erteilt, die jedoch für die Promotion nicht zählen.
+Im Fach Sport und in den Freifächern werden an der HMS mit BM Zeugnisnoten erteilt, die jedoch für die Promotion nicht zählen.
 Art. 51 *
 2. BM 2
 1
@@ -1505,9 +1516,9 @@ Art. 56
 
 …
 
-26
-
 435.111.1
+
+26
 
 Art. 57 *
 Internationale Sprachdiplome
@@ -1609,9 +1620,9 @@ Expertin, Experte
 1
 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder des Chefexperten und der Prüfungsleitung.
 
-28
-
 435.111.1
+
+28
 
 2
 
@@ -1624,8 +1635,7 @@ Die Expertinnen und Experten sowie die Fachvorgesetzten besuchen die angebotenen
 Art. 68
 Mündliche Prüfung
 1
-Die mündliche Prüfung erfolgt im Beisein von zwei Expertinnen oder Experten.
-In einem Prüfungsprotokoll werden die Kenntnisse der Kandidatin oder des
+Die mündliche Prüfung erfolgt im Beisein von zwei Expertinnen oder Experten. In einem Prüfungsprotokoll werden die Kenntnisse der Kandidatin oder des
 Kandidaten festgehalten.
 Art. 69
 Schriftliche Prüfung
@@ -1647,7 +1657,8 @@ Die Erfahrungsnote berechnet sich aus dem auf eine ganze oder halbe Zahl
 gerundeten Durchschnitt aller Semesternoten in den Lernbereichen «Gesellschaft» und «Sprache und Kommunikation».
 2
 
-Im Semester, in dem die Vertiefungsarbeit durchgeführt wird, gibt es keine Semesternoten.
+Im Semester, in dem die Vertiefungsarbeit durchgeführt wird, gibt es keine
+Semesternoten.
 Art. 70b
 
 …
@@ -1701,8 +1712,7 @@ der Berechnung der geforderten Berufspraxis angemessen berücksichtigt. *
 Eine allfällige Lehrzeit im gleichen Berufsfeld wird als Berufspraxis angemessen angerechnet. *
 3
 
-In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich
-geleisteten Beschäftigungsgrad als Berufspraxis angerechnet.
+In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten Beschäftigungsgrad als Berufspraxis angerechnet.
 4
 
 …*
@@ -1716,16 +1726,16 @@ Art. 73
 Zuständigkeit
 1
 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts
-koordiniert das Qualifikationsverfahren bei nicht formal erworbener Bildung zum
-Erwerb eines eidgenössisch anerkannten Abschlusses. Die Organisationen der
-Arbeitswelt, die Berufsfachschulen und die Abteilung Weiterbildung sind beizuziehen. *
+koordiniert das Qualifikationsverfahren bei nicht formal erworbener Bildung
+zum Erwerb eines eidgenössisch anerkannten Abschlusses. Die Organisationen der Arbeitswelt, die Berufsfachschulen und die Abteilung Weiterbildung
+sind beizuziehen. *
 2
 
 Es gelten die Qualitätsvorgaben des Bundes oder die interkantonal vereinbarten Vorgaben.
 
-30
-
 435.111.1
+
+30
 
 3 Weiterbildung
 Art. 74
@@ -1746,7 +1756,8 @@ dauern mindestens 6 Stunden oder entsprechend der festgelegten Mindestdauer und
 e
 dauern pro Tag höchstens 8 Stunden.
 2
-Die Mindestzahl der Teilnehmenden wird von der Abteilung Weiterbildung festgelegt.
+Die Mindestzahl der Teilnehmenden wird von der Abteilung Weiterbildung
+festgelegt.
 3
 
 Ein allfälliger Nettoertragsüberschuss der Institution darf fünf Prozent der Gesamtkosten des geförderten Angebots nicht übersteigen. Er ist zweckgebunden
@@ -1790,12 +1801,12 @@ d
 
 Wiedereinsteigerinnen und Wiedereinsteiger,
 Umsteigerinnen und Umsteiger,
-Personen, welche von tief greifenden wirtschaftlichen und technologischen
-Veränderungen betroffen sind, und
+Personen, welche von tief greifenden wirtschaftlichen und technologischen Veränderungen betroffen sind, und
 e
 Personen, welche in der Weiterbildung tätig sind.
 3
-Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag je Kursstunde kann um 40
+Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann
+begleitende Kinderbetreuung bewilligen. Der Beitrag je Kursstunde kann um 40
 Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr
 muss auch einen Beitrag an die Kinderbetreuung beinhalten.
 4
@@ -1811,12 +1822,7 @@ a
 b
 
 Alters-, Generationen-, Jugend- und Familienfragen,
-Grundwissen
-in
-Alltagsgestaltung
-(Haushaltführung,
-Konsum,
-Gesundheit),
+Grundwissen in Alltagsgestaltung (Haushaltführung, Konsum, Gesundheit),
 c
 Vereinbarkeit der Lebens- und Arbeitswelten (work-life-balance),
 d
@@ -1834,7 +1840,9 @@ politische Bildung und Partizipation,
 i
 Weiterbildung für freiwillige bzw. ehrenamtliche Tätigkeiten und
 k
-Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den Bereichen Mathematik, Informatik und Sprachen, inkl. Mundartkurse für Französischsprachige.
+Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den
+Bereichen Mathematik, Informatik und Sprachen, inkl. Mundartkurse für
+Französischsprachige.
 2
 Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60 Minuten geleistet: *
 a
@@ -1845,20 +1853,20 @@ c
 105 Franken bei zwei Kursleitenden und mindestens 16 Teilnehmenden,
 150 Franken bei drei Kursleitenden und mindestens 24 Teilnehmenden.
 
-32
-
 435.111.1
+
+32
 
 3
 
-Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag je Kursstunde kann um 40
+Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann
+begleitende Kinderbetreuung bewilligen. Der Beitrag je Kursstunde kann um 40
 Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr
 muss auch einen Beitrag an die Kinderbetreuung beinhalten.
 Art. 78
 
 Beiträge an Massnahmen zum Ausgleich regionaler Unterschiede
-im Weiterbildungsangebot gemäss Artikel 104 Absatz 1 Buchstabe
-e BerV
+im Weiterbildungsangebot gemäss Artikel 104 Absatz 1 Buchstabe e BerV
 1
 In Regionen mit geringer Bevölkerungsdichte werden themenspezifische Angebote ab sechs Teilnehmenden subventioniert. Geförderte Kurse mit schwacher Belegung erhalten einen zusätzlichen Beitrag von 80 Prozent der Kursgebühr (KG) gemäss folgender Tabelle:
 Anzahl Kursteilnehmende
@@ -1900,7 +1908,8 @@ Themenspezifische Angebote
 2
 
 Als Regionen mit geringer Bevölkerungsdichte gelten die Verwaltungskreise
-Berner Jura, Obersimmental-Saanen, Frutigen-Niedersimmental und InterlakenOberhasli sowie der Verwaltungskreis Emmental ohne die Agglomeration Burgdorf. Massgebend ist der Kursort. *
+Berner Jura, Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli sowie der Verwaltungskreis Emmental ohne die Agglomeration
+Burgdorf. Massgebend ist der Kursort. *
 Art. 79
 1. Beiträge an Beratung von Fachgruppen und Organisationen
 1
@@ -1944,8 +1953,7 @@ Auf der Titelseite ist ersichtlich, dass es sich um ein regionales Kursprogramm 
 b
 Alle gemeinnützigen Anbieter einer Region einschliesslich der Berufsfachschulen erhalten die Möglichkeit und werden aufgefordert, ihre Angebote
 für Erwachsene einzubringen oder zumindest ihre Adressen und Schwerpunkte auszuschreiben. Diese Möglichkeit muss nachgewiesen werden.
-Kommerzielle Anbieter können ihre Angebote in den Regionalprogrammen
-auch ausschreiben.
+Kommerzielle Anbieter können ihre Angebote in den Regionalprogrammen auch ausschreiben.
 c
 Von den ausgeschriebenen Kursen werden in der Regel weniger als 60
 Prozent durch die gleiche Trägerschaft angeboten.
@@ -1957,15 +1965,16 @@ Die Kursausschreibungen innerhalb der Publikation sind gleich strukturiert
 und nach Themenbereichen aufgelistet. Innerhalb dieser sind sie chronologisch aufgeführt.
 f* …
 2
-Es werden höchstens 70 Prozent an die Druckkosten bis höchstens 170 Franken pro Seite ausgerichtet. Inserateseiten werden nicht berücksichtigt. Flugblätter werden in Seiten aufgeteilt. Das anrechenbare Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5). *
+Es werden höchstens 70 Prozent an die Druckkosten bis höchstens 170 Franken pro Seite ausgerichtet. Inserateseiten werden nicht berücksichtigt. Flugblätter werden in Seiten aufgeteilt. Das anrechenbare Mindestmass pro Seite
+beträgt 10,5×21 cm (entspricht Format A 6/5). *
 3
 
 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet
 ausgerichtet werden.
 
-34
-
 435.111.1
+
+34
 
 Art. 81
 3. Beiträge an weitere begleitende Massnahmen *
@@ -2075,9 +2084,9 @@ m2-Zahlen und Angabe der lichten Höhe je Raum.
 
 BSG 731.2
 
-36
-
 435.111.1
+
+36
 
 Art. 87
 Spesen der Lehrkräfte
@@ -2116,7 +2125,8 @@ Kalkulationsschema einzureichen. *
 6.3 Vorgaben für die höhere Berufsbildung *
 Art. 90 *
 1
-In der höheren Berufsbildung muss für die Berechnung der Kurs- und Studien gebühren gemäss Artikel 134 Absatz 1 Buchstaben c und d BerV von 18 Studierenden ausgegangen werden.
+In der höheren Berufsbildung muss für die Berechnung der Kurs- und Studiengebühren gemäss Artikel 134 Absatz 1 Buchstaben c und d BerV von 18
+Studierenden ausgegangen werden.
 2
 
 Bei den vorbereitenden Kursen, die besonders gefördert werden, wird bei der
@@ -2145,7 +2155,8 @@ Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
 
 3
 
-Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das Kantonspersonal.
+Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das
+Kantonspersonal.
 Art. 92
 
 2. Chefexpertinnen und Chefexperten sowie Expertinnen und Experten
@@ -2165,28 +2176,29 @@ Anzahl Stunden gemäss Tabelle im Anhang 3.
 Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen. *
 4
 
-Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das Kantonspersonal. *
+Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das
+Kantonspersonal. *
 Art. 93
 3. BM-Prüfungen
 1
-Die Entschädigung der BM-Expertinnen und BM-Experten beträgt bei schriftlichen Prüfungen pro Kandidatin oder Kandidat pro halbe Prüfungsstunde drei
-Franken. Die massgebende Prüfungsdauer richtet sich nach dem RLP-BM. Es
-wird mindestens der Betrag für acht Prüfungen zu zwei Stunden ausgerichtet. *
+Die Entschädigung der BM-Expertinnen und -Experten beträgt bei schriftlichen Prüfungen pro Kandidatin oder Kandidaten pro halbe Prüfungsstunde drei
+Franken zuzüglich eines Sockelbeitrags von zwei Franken. Die massgebende
+Prüfungsdauer richtet sich nach dem RLP-BM. Pro Schule wird mindestens die
+Entschädigung für acht Prüfungen ausgerichtet. *
 2
 
-Die Entschädigung der BM-Expertinnen und -Experten beträgt für alle mündlich geprüften Fächer pro Kandidatin oder Kandidat 15 Franken. Es wird mindestens der Betrag für acht Prüfungen pro Halbtag oder zwölf Prüfungen pro
-Tag ausgerichtet.
-
-38
+Die Entschädigung der Expertinnen und Experten beträgt für alle mündlich
+geprüften Fächer pro Kandidatin oder Kandidaten 18 Franken, wobei pro Prüfungshalbtag mindestens der Betrag für sechs Prüfungen ausgerichtet wird.
+Pro Schule wird mindestens die Entschädigung für acht Prüfungen ausgerichtet. *
 
 435.111.1
 
+38
+
 3
 
-Die Entschädigung der BM-Expertinnen und -Experten für die Teilnahme an
-der Schlusssitzung oder an Besprechungen beträgt 15 Franken, sofern sie gleichentags an den Prüfungen beteiligt waren und dafür entschädigt werden. In
-den übrigen Fällen richtet sich die Entschädigung der Expertinnen und Experten nach der Verordnung über die Taggelder und die Reiseentschädigung der
-Mitglieder staatlicher Kommissionen. *
+Für deutlich über die normale Beanspruchung hinausgehende Experten- oder
+Hauptexpertentätigkeiten, insbesondere im Zusammenhang mit Beschwerdeverfahren, kann durch die Präsidentin oder den Präsidenten der Prüfungskommission bzw. durch die Hauptexpertin oder den Hauptexperten eine Entschädigung von 30 Franken pro Stunde ausgereichtet werden. *
 4
 
 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.1)
@@ -2240,8 +2252,8 @@ Folgende Erlasse werden aufgehoben:
 2.
 
 Direktionsverordnung vom 18. Oktober 2002 über die Förderung der Erwachsenenbildung (EFDV) (BSG 434.112)
-Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die
-Berufsberatung (BerDV) (BSG 435.111.1)
+Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und
+die Berufsberatung (BerDV) (BSG 435.111.1)
 
 Art. 97
 Übergangsbestimmung
@@ -2254,8 +2266,8 @@ Der Entschädigungsansatz gemäss Artikel 91 und 92 gilt rückwirkend ab 1.
 Januar 2006.
 2
 
-Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel 35
-bis 49 gelten ab 1. August 2006.
+Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel
+35 bis 49 gelten ab 1. August 2006.
 3
 
 Die übrigen Bestimmungen der Direktionsverordnung treten auf den 1. Juni
@@ -2265,8 +2277,9 @@ T1 Übergangsbestimmungen der Änderung vom 27.05.2011 *
 Art. T1-1 *
 1
 Für Lernende an der HMS, die das Handelsdiplom nach bisherigem Recht erwerben, gelten die Artikel 29 und der dazu gehörende Anhang 1 sowie Artikel
-32 in der bisherigen Fassung. Für Lernende mit BM-Qualifikation gelten weiterhin zusätzlich die Promotionsbestimmungen des eidgenössischen Rahmenlehrplans für die Berufsmaturität kaufmännischer Richtung vom 4. Februar 2003.
-Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kommt nicht zur Anwendung.
+32 in der bisherigen Fassung. Für Lernende mit BM-Qualifikation gelten weiterhin zusätzlich die Promotionsbestimmungen des eidgenössischen Rahmenlehrplans für die Berufsmaturität kaufmännischer Richtung vom 4. Februar
+2003. Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kommt nicht zur
+Anwendung.
 2
 
 Lernende des letzten Ausbildungsgangs nach bisherigem Recht treten bei einer Repetition in die neurechtliche Ausbildung ein. Fehlende Ausbildungsteile
@@ -2276,9 +2289,9 @@ müssen nachgeholt werden.
 Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht bestehen, wiederholen die Diplomprüfung nach bisherigem
 Recht.
 
-40
-
 435.111.1
+
+40
 
 T2 Übergangsbestimmungen der Änderung vom 18.06.2013 *
 Art. T2-1 *
@@ -2288,13 +2301,11 @@ a
 
 im Zeugnis des 5. Semesters einer Berufsfachschule in den Fächern
 Deutsch, Französisch, Englisch sowie Wirtschaft und Gesellschaft (zählt
-doppelt) einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser
-Noten ungenügend ist oder
+doppelt) einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten ungenügend ist oder
 b
 im Zeugnis des 5. Semesters einer Handelsmittelschule mit Diplomlehrgang in den Fächern Deutsch, Französisch, Englisch, Rechnungswesen
-und Wirtschaftswissenschaften (Recht, Betriebswirtschaft, Volkswirtschaft)
-einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten
-ungenügend ist.
+und Wirtschaftswissenschaften (Recht, Betriebswirtschaft, Volkswirtschaft) einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser
+Noten ungenügend ist.
 2
 Gehaltene Kursstunden im Jahr 2014 werden wie folgt unterstützt:
 1.
@@ -2342,8 +2353,7 @@ nach bisherigem Recht.
 T4 Übergangsbestimmungen der Änderung vom 1.5.2015 *
 Art. T4-1 *
 1
-Die Bestimmungen zum Angebot, zur Aufnahme und zur Abschlussbeurteilung
-für die BVS gelten im Hinblick auf das Schuljahr 2016/17.
+Die Bestimmungen zum Angebot, zur Aufnahme und zur Abschlussbeurteilung für die BVS gelten im Hinblick auf das Schuljahr 2016/17.
 2
 
 Die neuen Entschädigungsregelungen für Chefexpertinnen und Chefexperten
@@ -2353,9 +2363,9 @@ Bern, 6. April 2006
 
 Der Erziehungsdirektor: Annoni
 
-42
-
 435.111.1
+
+42
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2815,7 +2825,7 @@ BAG-Fundstelle
 13-57
 13-57
 
-44
+435.111.1
 Beschluss
 18.06.2013
 18.06.2013
@@ -2863,7 +2873,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-435.111.1
+44
 Inkrafttreten
 01.08.2013
 01.08.2013
@@ -3289,9 +3299,9 @@ BAG-Fundstelle
 15-8
 15-8
 
-46
-
 435.111.1
+
+46
 
 Beschluss
 12.12.2014
@@ -3337,6 +3347,9 @@ Inkrafttreten
 01.05.2015
 01.05.2015
 01.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
 
 01.01.2015
 01.01.2015
@@ -3364,6 +3377,9 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 66 Abs. 1, d
@@ -3400,6 +3416,9 @@ Art. 92 Abs. 4
 Titel T4
 Art. T4-1
 Anhang 3
+Art. 93 Abs. 1
+Art. 93 Abs. 2
+Art. 93 Abs. 3
 
 Änderung
 geändert
@@ -3445,6 +3464,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 15-8
 15-8
@@ -3472,6 +3494,9 @@ eingefügt
 15-39
 15-39
 15-39
+15-47
+15-47
+15-47
 
 47
 
@@ -3698,7 +3723,7 @@ BAG-Fundstelle
 15-8
 11-87
 
-48
+435.111.1
 Element
 Art. 20 Abs. 4
 Art. 20 Abs. 4
@@ -3746,7 +3771,7 @@ Art. 33m
 Art. 33m Abs. 1
 Art. 33n
 
-435.111.1
+48
 Beschluss
 27.05.2011
 12.12.2014
@@ -4172,7 +4197,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-50
+435.111.1
 Element
 Art. 51
 Art. 52 Abs. 1, a
@@ -4220,7 +4245,7 @@ Art. 76 Abs. 2
 Art. 76 Abs. 4
 Art. 77 Abs. 2
 
-435.111.1
+50
 Beschluss
 12.12.2014
 18.06.2013
@@ -4433,6 +4458,9 @@ Art. 92 Abs. 2
 Art. 92 Abs. 3
 Art. 92 Abs. 4
 Art. 93 Abs. 1
+Art. 93 Abs. 1
+Art. 93 Abs. 2
+Art. 93 Abs. 3
 Art. 93 Abs. 3
 Titel T1
 Art. T1-1
@@ -4506,7 +4534,10 @@ BAG-Fundstelle
 01.05.2015
 01.05.2015
 12.12.2014
+27.05.2015
+27.05.2015
 18.06.2013
+27.05.2015
 27.05.2011
 27.05.2011
 18.06.2013
@@ -4530,7 +4561,10 @@ BAG-Fundstelle
 01.07.2015
 01.07.2015
 01.01.2015
+01.01.2016
+01.01.2016
 01.08.2013
+01.01.2016
 01.08.2011
 01.08.2011
 01.08.2013
@@ -4548,6 +4582,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4578,7 +4615,10 @@ eingefügt
 15-39
 15-39
 15-8
+15-47
+15-47
 13-57
+15-47
 11-87
 11-87
 13-57
