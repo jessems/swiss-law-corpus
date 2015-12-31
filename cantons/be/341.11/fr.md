@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/119147/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/119159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'exécution des peines et mesures (OEPM)
-du 05.05.2004 (état au 01.01.2013)
+du 05.05.2004 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91 de la loi du 25 juin 2003 sur l'exécution des peines et mesures
@@ -34,9 +34,9 @@ d’exécution de l’Office de la privation de liberté et des mesures d’enca
 2
 
 Les personnes condamnées sans sursis ou avec sursis partiel à une peine
-privative de liberté ou à une mesure institutionnelle sont, après l’entrée en force
-du jugement, convoquées par cette autorité dans une prison régionale ou mises
-à disposition pour l’exécution de la peine ou de la mesure. *
+privative de liberté ou à une mesure institutionnelle sont, après l’entrée en
+force du jugement, convoquées par cette autorité dans une prison régionale ou
+mises à disposition pour l’exécution de la peine ou de la mesure. *
 3
 
 En cas de domicile hors canton, elle peut déléguer à un autre canton, dans le
@@ -59,9 +59,9 @@ RSB 341.1
 * Tableaux des modifications à la fin du document
 04-31
 
-2
-
 341.11
+
+2
 
 Art. 4 *
 Exécution anticipée de la peine ou de la mesure *
@@ -102,8 +102,8 @@ réinsertion en est facilitée. *
 Art. 9 *
 Ajournement *
 1
-L’autorité de placement et d’exécution statue sur les demandes d’ajournement
-de l’exécution d’une peine ou d’une mesure.
+L’autorité de placement et d’exécution statue sur
+d’ajournement de l’exécution d’une peine ou d’une mesure.
 Art. 10 *
 
 …
@@ -111,6 +111,10 @@ Art. 10 *
 Art. 11 *
 
 …
+
+les
+
+demandes
 
 3
 
@@ -164,9 +168,9 @@ Chaque établissement d'exécution édicte un règlement contenant les
 prescriptions de détail utiles au déroulement de l'exécution et le soumet à
 l'approbation de la Direction de la police et des affaires militaires. *
 
-4
-
 341.11
+
+4
 
 2
 
@@ -251,9 +255,9 @@ phase de travail externe et de logement externe.
 Art. 18 *
 Mesures applicables aux jeunes adultes *
 1
-Pour les jeunes hommes, les mesures prononcées en vertu de l’article 61 CP 2)
-sont généralement exécutées au centre concordataire de mesures pour jeunes
-adultes d’Arxhof (BL).
+Pour les jeunes hommes, les mesures prononcées en vertu de l’article 61
+CP2) sont généralement exécutées au centre concordataire de mesures pour
+jeunes adultes d’Arxhof (BL).
 2
 
 Pour les jeunes femmes, les mesures prononcées en vertu de l'article 61 CP
@@ -280,21 +284,22 @@ RS 311.0
 RS 311.0
 RS 210
 
-6
-
 341.11
+
+6
 
 3.3 Prisons
 Art. 20
 Organisation
 1
 Le canton de Berne dispose des prisons régionales de Berne, Berthoud,
-Bienne, Moutier et Thoune, ainsi que de la division cellulaire de l'Hôpital de l'Ile.
+Bienne, Moutier et Thoune, ainsi que de la division cellulaire de l'Hôpital de
+l'Ile.
 Art. 21
 Prise en charge
 1
-L'incarcération requiert un procès-verbal écrit d'arrestation ou de détention, un
-ordre d'exécution ou une décision de placement.
+L'incarcération requiert un procès-verbal écrit d'arrestation ou de détention,
+un ordre d'exécution ou une décision de placement.
 
 3.4 Division cellulaire de l'Hôpital de l'Ile
 Art. 22
@@ -334,6 +339,11 @@ psychiatriques.
 
 Le séjour en division cellulaire est généralement imputé sur la durée de la
 peine ou de la mesure.
+
+7
+
+341.11
+
 Art. 25
 Compétence
 1
@@ -341,72 +351,26 @@ La responsabilité et la coordination des soins médicaux et psychiatriques
 incombent à la direction de l'Hôpital de l'Ile. L'OPLE est compétent pour la
 sécurité et l'encadrement en division cellulaire.
 
-7
+3.5 … *
+Art. 26 *
 
-341.11
+…
 
-3.5 Commissions spécialisées
-Art. 26
-Tâches
-1
-La Direction de la police et des affaires militaires institue une commission
-spécialisée pour chaque établissement concordataire du canton de Berne ainsi
-que pour l'unité organisationnelle Prisons du canton de Berne.
-2
+Art. 27 *
 
-La commission spécialisée conseille la direction de l'établissement et peut
-mener des entretiens avec le personnel et les personnes détenues en cas de
-conflits dans la vie quotidienne carcérale. Elle tente d'obtenir des accords à
-l'amiable.
-3
+…
 
-La commission spécialisée fixe le contenu, la forme et l'ampleur de l'activité
-de conseil, d'entente avec la direction de l'établissement.
-Art. 27
-Composition
-1
-Les commissions spécialisées sont composées de cinq à sept membres,
-nommés pour quatre ans par la Direction de la police et des affaires militaires
-sur proposition des établissements d'exécution et de la direction de l'OPLE.
-Art. 28
-Organisation
-1
-Les commissions spécialisées se constituent elles-mêmes.
-2
+Art. 28 *
 
-Elles se réunissent au moins deux fois par année.
+…
 
-3
+Art. 29 *
 
-Le directeur ou la directrice de l'établissement d'exécution prend part aux
-séances.
-4
+…
 
-Les commissions spécialisées peuvent recourir à des spécialistes.
+Art. 30 *
 
-5
-
-Elles peuvent soumettre des propositions à la direction de l’OPLE.
-
-Art. 29
-Rapport annuel
-1
-Les commissions spécialisées remettent à la direction de l'OPLE un rapport
-d'activité annuel.
-Art. 30
-Indemnités
-1
-Les membres des commissions spécialisées sont indemnisés conformément à
-l'ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
-déplacement des membres des commissions cantonales1).
-
-1)
-
-RSB 152.256
-
-8
-
-341.11
+…
 
 4 Registre d'exécution
 Art. 31
@@ -418,10 +382,10 @@ l'accomplissement de tâches légales.
 Art. 32
 But
 1
-Le REPM donne aux autorités d'exécution une vue d'ensemble des jugements
-prononcés à l'encontre d'une personne, avec les condamnations à exécuter ou
-déjà exécutées à un travail d’intérêt général, à des peines privatives de liberté
-ou à des mesures de droit pénal. *
+Le REPM donne aux autorités d'exécution une vue d'ensemble des
+jugements prononcés à l'encontre d'une personne, avec les condamnations à
+exécuter ou déjà exécutées à un travail d’intérêt général, à des peines
+privatives de liberté ou à des mesures de droit pénal. *
 Art. 33 *
 Collection des données
 1
@@ -436,6 +400,10 @@ qui ont été condamnées à un travail d’intérêt général ferme ou avec su
 partiel, à une peine privative de liberté ferme ou avec sursis partiel, ou à
 une mesure de droit pénal qui doivent être exécutés par le canton de
 Berne.
+
+341.11
+
+8
 
 Art. 34
 Données personnelles
@@ -454,6 +422,8 @@ k
 l
 m*
 n*
+o*
+p
 
 nom et nom d'emprunt,
 prénom,
@@ -469,18 +439,9 @@ profession,
 curateur ou curatrice, ou tuteur ou tutrice,
 travail d’intérêt général ferme ou avec sursis partiel, peine privative de
 liberté ferme ou avec sursis partiel, mesure de droit pénal,
-
-9
-
-341.11
-
-o*
-
-lieu et genre de l’exécution du travail d’intérêt général, de la peine ou de la
-mesure,
+lieu et genre de l’exécution du travail d’intérêt général, de la peine ou de
+la mesure,
 autres données concernant l'exécution.
-
-p
 
 Art. 35 *
 Saisie
@@ -503,6 +464,15 @@ général. *
 Il donne des informations sur les données saisies aux autorités de poursuite
 pénale et de justice, tant à l'intérieur qu'à l'extérieur du canton, dans la mesure
 où ces autorités peuvent faire valoir un intérêt fondé.1)
+
+1)
+
+Ancien alinéa 2
+
+9
+
+341.11
+
 Art. 37
 Responsabilité
 1
@@ -511,7 +481,7 @@ données.
 2
 
 L'OPLE veille à la protection des données au sens de l'article 8, alinéa 2 de la
-loi du 19 février 1986 sur la protection des données (LCPD) 2). *
+loi du 19 février 1986 sur la protection des données (LCPD) 1). *
 Art. 38 *
 
 …
@@ -529,16 +499,6 @@ Information
 1
 Toute personne peut demander à l'OPLE si le REPM contient sur elle des
 données au sens de l'article 34. *
-1)
-2)
-
-Ancien alinéa 2
-RSB 152.04
-
-10
-
-341.11
-
 2
 
 L'OPLE communique à la personne qui en fait la demande toutes les données
@@ -572,36 +532,38 @@ Les données de l'exécution peuvent être conservées au-delà de ces limites
 uniquement si elles servent un motif de sécurité ou de preuve, ou si elles
 revêtent une importance de caractère scientifique ou historique.
 
+1)
+
+RSB 152.04
+
+341.11
+
+10
+
 5 Plan d'exécution
 Art. 43
 1
 Si le séjour probable au sein d'un établissement d'exécution dépasse les six
 mois, les spécialistes de cette institution établissent un plan d'exécution, en
-collaboration avec la personne détenue et en tenant compte de ses possibilités.
-L’autorité de placement et d’exécution peut intervenir dans la mise au point du
-plan d’exécution, qu’elle peut consulter. *
+collaboration avec la personne détenue et en tenant compte de ses
+possibilités. L’autorité de placement et d’exécution peut intervenir dans la mise
+au point du plan d’exécution, qu’elle peut consulter. *
 2
 
 Dans la perspective du but poursuivi et de la libération, le plan d'exécution se
 fonde sur le motif de détention pour fixer des objectifs intermédiaires et des
 phases de l'exécution, notamment en ce qui concerne
 a
-b
-c
-d
 
 le travail et l'école sous la forme d'un encouragement ciblé ainsi que la
 formation et le perfectionnement,
+b
 les loisirs,
+c
 la thérapie,
+d
 le réseau de relations et l'insertion sociale.
-
-11
-
-341.11
-
 3
-
 Le plan d'exécution est réexaminé de manière périodique pendant l'exécution
 et adapté au développement de la personne détenue. Les possibilités de
 différencier l'exécution de manière interne ou externe sont examinées à cet
@@ -628,6 +590,10 @@ seul regard.
 La personne détenue est elle-même responsable des valeurs et objets
 personnels qui n'ont pas été inventoriés et déposés auprès de l'établissement.
 
+11
+
+341.11
+
 6.2 Assistance et aumônerie
 Art. 45
 Assistance
@@ -650,11 +616,6 @@ nationales du canton de Berne.
 
 Les frais d'aumônerie sont pris en charge par les Eglises nationales selon leur
 propre réglementation.
-
-12
-
-341.11
-
 4
 
 La sélection technique des spécialistes ainsi que leur surveillance incombent
@@ -686,25 +647,24 @@ Les personnes détenues peuvent se voir interdire d'assister au service
 religieux ou à d'autres manifestations religieuses lorsque la sécurité ou l'ordre
 l'exige.
 
+341.11
+
+12
+
 6.3 Assistance médicale
 Art. 49
 Prise en charge médicale
 1
 Pour garantir les soins médicaux apportés aux personnes détenues, la
-direction de l'établissement conclut un contrat avec des médecins-conseils. Ces
-derniers peuvent faire appel à d’autres médecins spécialistes. La personne
-détenue ne peut pas choisir librement son médecin.
+direction de l'établissement conclut un contrat avec des médecins-conseils.
+Ces derniers peuvent faire appel à d’autres médecins spécialistes. La
+personne détenue ne peut pas choisir librement son médecin.
 Art. 50
 Hygiène et protection de la santé
 1
 La personne détenue a l'obligation de se conformer aux mesures nécessaires
-pour maintenir l'hygiène et protéger la santé, ainsi qu'aux directives du médecin
-et du personnel.
-
-13
-
-341.11
-
+pour maintenir l'hygiène et protéger la santé, ainsi qu'aux directives du
+médecin et du personnel.
 Art. 51
 Drogue, alcool, médicaments
 1
@@ -712,15 +672,15 @@ La direction de l'établissement prend des mesures de contrôle appropriées
 pour lutter contre l'introduction dans l'établissement, la possession, la
 consommation et le commerce des produits mentionnés à l'article 41, alinéa 3
 LEPM1); ces mesures peuvent consister en un contrôle de l'haleine, un examen
-d'urine, une fouille personnelle, le contrôle des envois postaux, des locaux et du
-terrain.
+d'urine, une fouille personnelle, le contrôle des envois postaux, des locaux et
+du terrain.
 2
 
 L'introduction dans l'établissement, la possession, la consommation et le
 commerce de ces produits font l'objet d'une sanction disciplinaire prononcée
-par la direction de l’établissement et éventuellement d'une dénonciation. En cas
-de consommation, la direction de l'établissement peut opter pour des mesures
-pédagogiques au lieu de la sanction.
+par la direction de l’établissement et éventuellement d'une dénonciation. En
+cas de consommation, la direction de l'établissement peut opter pour des
+mesures pédagogiques au lieu de la sanction.
 Art. 52
 Remise de seringues sous contrôle
 1
@@ -737,6 +697,13 @@ Thérapie
 1
 Les mesures thérapeutiques doivent être axées sur le but de l'exécution et
 prendre en compte les besoins et les possibilités de la personne concernée.
+1)
+
+RSB 341.1
+
+13
+
+341.11
 
 6.4 Formation et perfectionnement, pécule
 Art. 55
@@ -748,15 +715,6 @@ professionnels sont en principe considérés comme du travail ordinaire.
 
 La direction de l'établissement décide dans quelle mesure le temps passé à
 apprendre peut être compté comme temps de travail.
-
-1)
-
-RSB 341.1
-
-14
-
-341.11
-
 3
 
 Elle encourage la formation élémentaire et l'apprentissage, la formation et le
@@ -797,6 +755,11 @@ En cas de maladie, d'accident, d'incapacité de travail involontaire ou de
 manque de travail, la part du pécule attribuée est décidée par la direction de
 l'établissement; elle ne sera pas inférieure à 50 pour cent du pécule moyen
 défini par le concordat.
+
+341.11
+
+14
+
 Art. 60
 5. Retrait du droit au pécule
 1
@@ -809,11 +772,6 @@ Art. 61
 Une part du pécule est versée sur un compte libre ouvert pour chacune des
 personnes détenues. Ce compte couvre les besoins personnels, notamment
 pour les achats et pendant les congés.
-
-15
-
-341.11
-
 2
 
 Le solde est versé sur un compte bloqué. Cette provision est constituée en
@@ -855,6 +813,11 @@ séparé au nom de la personne concernée.
 
 Après échéance d'un délai de dix ans à compter de la fuite, le montant est
 versé à un fonds de soutien de personnes détenues ou libérées.
+
+15
+
+341.11
+
 3
 
 Les effets, documents d'identité et montants en argent ne sont envoyés ou
@@ -867,11 +830,6 @@ Loisirs
 1
 Les loisirs doivent être organisés de manière à promouvoir un comportement
 de loisir différencié chez les personnes détenues.
-
-16
-
-341.11
-
 2
 
 L'établissement d'exécution met à disposition, dans le cadre de ses
@@ -909,9 +867,14 @@ Elle est accompagnée d'un travail sur le délit, sous la direction du personnel
 de l’établissement spécialement formé. *
 3
 
-Elle se fait sur base volontaire. Elle tient compte des possibilités matérielles et
-psychiques de la personne en détention ou en probation, ainsi que des besoins
-de la personne victime de l'infraction.
+Elle se fait sur base volontaire. Elle tient compte des possibilités matérielles
+et psychiques de la personne en détention ou en probation, ainsi que des
+besoins de la personne victime de l'infraction.
+
+341.11
+
+16
+
 Art. 68 *
 Restriction
 1
@@ -927,11 +890,6 @@ autre manière.
 
 La personne détenue peut, à titre de réparation des torts et selon ses moyens
 financiers, effectuer des versements à la personne victime ou à ses proches.
-
-17
-
-341.11
-
 Art. 70
 Réparation directe, substitutive
 1
@@ -939,8 +897,8 @@ La réparation des torts prodiguée directement à la personne victime ou à ses
 proches n'est autorisée qu'avec leur consentement.
 2
 
-Sans leur consentement, la réparation reste possible de manière substitutive à
-l'égard d'un service d'aide aux victimes, d'une institution sociale ou
+Sans leur consentement, la réparation reste possible de manière substitutive
+à l'égard d'un service d'aide aux victimes, d'une institution sociale ou
 thérapeutique, ou d’une autre institution d'utilité publique.
 Art. 71
 Protection de la personnalité
@@ -970,6 +928,11 @@ Déroulement
 1
 Le déroulement des phases de l'exécution est régi par les prescriptions
 fédérales et les directives concordataires.
+
+17
+
+341.11
+
 Art. 74
 Convention
 1
@@ -978,13 +941,8 @@ passée entre l'établissement d'exécution et chaque personne détenue.
 Art. 75
 Révocation
 1
-L'autorité de placement et d'exécution peut révoquer une phase autorisée si la
-personne détenue ne fait pas ses preuves.
-
-18
-
-341.11
-
+L'autorité de placement et d'exécution peut révoquer une phase autorisée si
+la personne détenue ne fait pas ses preuves.
 Art. 76 *
 Libération conditionnelle *
 1
@@ -1025,6 +983,11 @@ Choix de la forme
 1
 L'exécution par journées séparées est admissible pour les peines privatives
 de liberté ne dépassant pas quatre semaines. *
+
+341.11
+
+18
+
 Art. 80 *
 2. Semi-détention
 1
@@ -1039,15 +1002,11 @@ Art. 81 *
 
 …
 
-19
-
-341.11
-
 Art. 82 *
 4. Dispositions communes
 1
-Si, lors de l’exécution, il y a concours de peines privatives de liberté, elles sont
-exécutées en fonction de leur durée totale.
+Si, lors de l’exécution, il y a concours de peines privatives de liberté, elles
+sont exécutées en fonction de leur durée totale.
 Art. 83
 Conditions *
 1
@@ -1079,9 +1038,9 @@ L’exécution par journées séparées est autorisée par l’autorité de plac
 d’exécution dans une décision écrite, sur demande de la personne concernée.
 Art. 85a * 2. Semi-détention
 1
-L’autorité de placement et d’exécution vérifie si les conditions préalables d’une
-semi-détention sont réunies. Les contraintes, leur modification ainsi que la
-révocation de la semi-détention font l’objet d’une décision écrite. *
+L’autorité de placement et d’exécution vérifie si les conditions préalables
+d’une semi-détention sont réunies. Les contraintes, leur modification ainsi que
+la révocation de la semi-détention font l’objet d’une décision écrite. *
 2
 
 Si les conditions d’une semi-détention ne sont pas réunies, l’autorité de
@@ -1089,6 +1048,10 @@ placement et d’exécution ordonne l’exécution ordinaire par une décision. 
 3
 
 …*
+
+19
+
+341.11
 
 Art. 86
 3. Dispositions communes *
@@ -1099,10 +1062,6 @@ correspondante. *
 Art. 87 *
 
 …
-
-20
-
-341.11
 
 Art. 88
 
@@ -1148,27 +1107,22 @@ possible en semaine pendant les jours de repos.
 
 …*
 
+341.11
+
+20
+
 9.3 Travail d'intérêt général *
 Art. 91a * Procédure
 1
 L’autorité d’exécution fixe un délai de deux ans au maximum pour
 l’accomplissement du travail d’intérêt général. Si celui-ci a été ordonné à la
 place de l’amende en vertu de l’article 107 CP1), le délai est d’un an. *
-
-1)
-
-RS 311.0
-
-21
-
-341.11
-
 2
 
 Lorsque, au cours de l’exécution, il y a concours de travaux d’intérêt général,
 ceux-ci sont exécutés conjointement. Les délais prévus à l’alinéa 1 sont
-prolongés de manière appropriée si la durée totale des travaux d’intérêt général
-excède 720 heures ou 360 heures, respectivement.
+prolongés de manière appropriée si la durée totale des travaux d’intérêt
+général excède 720 heures ou 360 heures, respectivement.
 Art. 91b * Déroulement
 1
 L’autorité d’exécution est chargée de trouver les emplois requis pour
@@ -1200,8 +1154,7 @@ a
 b*
 c
 d
-e
-f*
+1)
 
 manque à plusieurs reprises à son travail sans raison valable ou cesse de
 travailler;
@@ -1209,17 +1162,20 @@ ne fournit pas les prestations qui peuvent raisonnablement être attendues
 de sa part;
 enfreint de manière répétée les instructions qui lui ont été données;
 refuse de remplir ses devoirs tels qu'ils sont énoncés à l'article 92;
-ne peut plus rester au service du ou de la bénéficiaire de par son
-comportement fautif intolérable; ou
-revient, en cours d’exécution, sur sa décision d’accepter un travail d’intérêt
-général.
 
-22
+RS 311.0
+
+21
 
 341.11
 
-2
+e
 
+ne peut plus rester au service du ou de la bénéficiaire de par son
+comportement fautif intolérable; ou
+f * revient, en cours d’exécution, sur sa décision d’accepter un travail
+d’intérêt général.
+2
 Si la personne condamnée se trouve depuis plus de trois mois en détention
 avant jugement, en exécution de peine privative de liberté ou en exécution de
 mesure institutionnelle, l’autorité d’exécution propose la conversion sans
@@ -1281,13 +1237,11 @@ Art. 102 *
 
 …
 
+341.11
 Art. 103 *
 
+22
 …
-
-23
-
-341.11
 
 11 Probation
 Art. 104
@@ -1306,9 +1260,9 @@ sur demande des autorités judiciaires ou d'exécution.
 2
 
 Le rapport social est pris en compte lors du jugement et de la planification de
-l'exécution de la peine ou de la mesure. Les collaborateurs et collaboratrices du
-service de probation informent la personne inculpée ou condamnée du contenu
-du rapport.
+l'exécution de la peine ou de la mesure. Les collaborateurs et collaboratrices
+du service de probation informent la personne inculpée ou condamnée du
+contenu du rapport.
 Art. 106
 Obligation de collaborer
 1
@@ -1330,6 +1284,11 @@ Prêt, soutien
 1
 L'OPLE règle les détails concernant les prêts sans intérêts et d'autres formes
 de soutien moins importantes.
+
+23
+
+341.11
+
 Art. 110
 
 Collaboration bénévole
@@ -1337,11 +1296,6 @@ Collaboration bénévole
 1
 L'OPLE veille à maintenir un effectif suffisant de collaborateurs et
 collaboratrices bénévoles.
-
-24
-
-341.11
-
 Art. 111
 2. Mandat
 1
@@ -1386,6 +1340,10 @@ Art. 116 *
 
 …
 
+341.11
+
+24
+
 Art. 117 *
 
 …
@@ -1397,10 +1355,6 @@ Art. 118 *
 Art. 119 *
 
 …
-
-25
-
-341.11
 
 Art. 120 *
 
@@ -1423,10 +1377,10 @@ dangereuses.
 Art. 123
 But
 1
-Si les moyens ordinaires d'encadrement ne suffisent pas à maintenir l'ordre, le
-calme et la sécurité, les dispositions des articles 75 et suivants de la LEPM 1)
-s'appliquent, ainsi que les mesures de protection et de sécurité prévues dans la
-présente ordonnance.
+Si les moyens ordinaires d'encadrement ne suffisent pas à maintenir l'ordre,
+le calme et la sécurité, les dispositions des articles 75 et suivants de la LEPM 1)
+s'appliquent, ainsi que les mesures de protection et de sécurité prévues dans
+la présente ordonnance.
 Art. 124
 
 Compétence
@@ -1445,6 +1399,14 @@ Art. 125
 En cas d'exécution des peines et mesures dans une institution de droit privé,
 la direction de l'institution est compétente pour ordonner des sanctions
 disciplinaires.
+1)
+
+RSB 341.1
+
+25
+
+341.11
+
 2
 
 Seules sont admissibles les mesures disciplinaires prévues expressément par
@@ -1453,14 +1415,6 @@ le règlement de l'institution.
 
 Le règlement de l'institution aura été examiné et approuvé lors de la
 procédure d'autorisation de l'institution.
-1)
-
-RSB 341.1
-
-26
-
-341.11
-
 Art. 126
 Décision disciplinaire, établissement des faits et notification
 1
@@ -1510,21 +1464,20 @@ sanitaires.
 
 Il comprend un endroit pour se coucher, équipé d'un matelas, ainsi qu'un
 endroit pour s'asseoir et pour manger.
-
 1)
 
 RSB 341.1
 
-27
-
 341.11
+
+26
 
 13.2 Protection et sécurité des personnes
 Art. 130
 *
 1
 Si des personnes détenues présentent un risque d'évasion ou de violence au
-sens de l'article 58 LEPM1), une mesure de protection ou de sécurité peut être
+sens de l'article 58 LEPM2), une mesure de protection ou de sécurité peut être
 ordonnée. Cette mesure peut être exécutée dans une cellule, un local de
 sécurité ou un local disciplinaire.
 2
@@ -1567,19 +1520,19 @@ La direction de l'établissement prend des dispositions pour maintenir la
 sécurité de l'établissement et édicte les directives nécessaires, notamment en
 ce qui concerne le logement, le travail et les loisirs.
 
-1)
+2)
 
 RSB 341.1
 
-28
+27
 
 341.11
 
 Art. 133
 Moyens
 1
-Pour assurer la sécurité au sein de l'établissement, la direction fait appel à son
-personnel et à des moyens techniques. Au besoin, elle peut recourir à des
+Pour assurer la sécurité au sein de l'établissement, la direction fait appel à
+son personnel et à des moyens techniques. Au besoin, elle peut recourir à des
 unités de police, aux services sanitaires et aux sapeurs-pompiers.
 Art. 134
 Situations exceptionnelles
@@ -1607,8 +1560,12 @@ cas d'urgence médicale.
 Art. 135
 Moyens extraordinaires
 1
-L'OPLE édicte des dispositions particulières pour l'engagement de substances
-irritantes, d'armes ou de chiens de service.
+L'OPLE édicte des dispositions particulières pour
+substances irritantes, d'armes ou de chiens de service.
+
+l'engagement
+
+de
 
 14 Personnel
 Art. 136
@@ -1631,9 +1588,9 @@ avec les services publics chargés de tâches analogues, telles que l'aide
 sociale, l'orientation professionnelle et la recherche d'emplois ainsi qu'avec des
 organisations d'entraide et d'assistance privées.
 
-29
-
 341.11
+
+28
 
 15 Frais d'exécution
 15.1 Prise en charge
@@ -1689,7 +1646,7 @@ sur l'aide sociale (LASoc)1).
 
 RSB 860.1
 
-30
+29
 
 341.11
 
@@ -1728,9 +1685,9 @@ peuvent pas les prendre en charge elles-mêmes.
 Art. 144
 Placements d'autres cantons
 1
-L'établissement d'exécution facture à l'autorité extracantonale de placement et
-d'exécution les frais d'exécution ordinaires selon le barème fixé annuellement
-par la Direction de la police et des affaires militaires.
+L'établissement d'exécution facture à l'autorité extracantonale de placement
+et d'exécution les frais d'exécution ordinaires selon le barème fixé
+annuellement par la Direction de la police et des affaires militaires.
 2
 
 Les frais d'exécution extraordinaires sont facturés au prix coûtant à l'autorité
@@ -1748,9 +1705,9 @@ RSB 341.1
 RS 851.1
 RSB 341.1
 
-31
-
 341.11
+
+30
 
 Art. 145
 Frais pendant la détention avant jugement *
@@ -1760,9 +1717,9 @@ ordinaires de la détention avant jugement au service compétent de la Direction
 de la justice, des affaires communales et des affaires ecclésiastiques. *
 2
 
-L'établissement facture immédiatement les frais d'exécution extraordinaires de
-la détention avant jugement au service compétent de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques. *
+L'établissement facture immédiatement les frais d'exécution extraordinaires
+de la détention avant jugement au service compétent de la Direction de la
+justice, des affaires communales et des affaires ecclésiastiques. *
 3
 
 L'établissement obtient généralement du ministère public une garantie
@@ -1788,9 +1745,9 @@ Frais d’exécution des peines *
 1
 Si la personne détenue perçoit une indemnité pendant l'exécution de la peine
 en semi-détention ou en phase de logement externe et de travail externe en
-raison de son travail, de sa formation ou de son occupation, elle doit verser une
-participation aux frais selon le barème fixé annuellement par la Direction de la
-police et des affaires militaires. L'OPLE se charge du recouvrement. *
+raison de son travail, de sa formation ou de son occupation, elle doit verser
+une participation aux frais selon le barème fixé annuellement par la Direction
+de la police et des affaires militaires. L'OPLE se charge du recouvrement. *
 2
 
 Sur demande motivée de la personne condamnée, l'autorité de décision peut,
@@ -1803,14 +1760,14 @@ Pendant l’exécution de la mesure en phase de logement externe et de travail
 externe, la personne concernée pourvoit elle-même à son entretien, dans la
 mesure de ses moyens. *
 
-32
+31
 
 341.11
 
 2
 
 Les spécialistes de l'établissement d'exécution établissent le budget
-conformément aux normes CSIAS 1) et en collaboration avec la personne
+conformément aux normes CSIAS1) et en collaboration avec la personne
 détenue.
 
 16 Evolution de l'exécution des peines et mesures
@@ -1828,6 +1785,28 @@ que les projets scientifiques utiles à l'exécution des peines et mesures.
 L'exécution des peines et mesures ainsi que les installations des prisons et
 établissements doivent être adaptées aux nouvelles connaissances
 scientifiques et pratiques.
+Art. 149a * Comités consultatifs des établissements d’exécution
+1
+Après approbation par la Direction de la police et des affaires militaires, les
+directions des établissements d’exécution mettent sur pied des comités
+consultatifs au sens de l’article 13 LEPM.
+2
+
+Elles en déterminent la composition, l’organisation et le mandat.
+
+3
+
+Les comités consultatifs n’exercent pas de fonction de surveillance et n’ont
+pas compétence pour donner des instructions.
+4
+
+L’indemnisation des membres des comités consultatifs est régie par
+l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
+déplacement des membres des commissions cantonales2).
+5
+
+Les directions des établissements d’exécution informent périodiquement la
+direction de l’OPLE des activités des comités consultatifs.
 
 17 Dispositions finales
 Art. 150
@@ -1835,11 +1814,23 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-2.
-3.
+
+1)
+
+2)
 
 ordonnance du 3 juillet 1991 sur l'exécution des peines privatives de
 liberté par l'accomplissement d'un travail d'intérêt général (RSB 341.15),
+Normes pour le concept et le calcul de l'aide sociale de la CSIAS, 4 e édition, avril 2005 (teneur
+du 13.12.2006)
+RSB 152.256
+
+341.11
+2.
+3.
+
+32
+
 ordonnance du 25 avril 1946 sur le rachat d'amendes (RSB 341.22),
 arrêté du Conseil-exécutif 3293 du 19 octobre 1994.
 
@@ -1859,20 +1850,14 @@ Art. T2-1
 La présente modification s'applique également à l'exécution du travail d'intérêt
 général, des peines privatives de liberté et des mesures qui ont été prononcés
 avant son entrée en vigueur et ne sont pas ou pas intégralement exécutés.
-1)
 
-Normes pour le concept et le calcul de l'aide sociale de la CSIAS, 4 e édition, avril 2005 (teneur
-du 13.12.2006)
-
-33
 Berne, le 5 mai 2004
 
-341.11
 Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-34
+33
 
 341.11
 
@@ -2018,13 +2003,13 @@ modifié
 modifié
 introduit
 modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -2052,7 +2037,7 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
+modifié
 
 04-31
 09-124
@@ -2096,7 +2081,7 @@ titre modifié
 07-19
 07-19
 
-35
+341.11
 Décision
 13.12.2006
 13.12.2006
@@ -2143,7 +2128,7 @@ Décision
 13.12.2006
 13.12.2006
 
-341.11
+34
 Entrée en
 vigueur
 01.01.2007
@@ -2242,7 +2227,7 @@ Art. 116 al. 1
 Art. 138 al. 1
 Art. 139 al. 1, a
 
-modifié
+titre modifié
 modifié
 modifié
 titre modifié
@@ -2254,8 +2239,8 @@ modifié
 titre modifié
 modifié
 abrogé
-titre modifié
 modifié
+titre modifié
 introduit
 titre modifié
 modifié
@@ -2332,7 +2317,7 @@ modifié
 07-19
 07-19
 
-36
+35
 Décision
 13.12.2006
 13.12.2006
@@ -2520,8 +2505,8 @@ abrogé
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 
 07-19
 07-19
@@ -2568,7 +2553,7 @@ modifié
 09-124
 09-124
 
-37
+341.11
 Décision
 14.10.2009
 14.10.2009
@@ -2615,7 +2600,7 @@ Décision
 14.10.2009
 14.10.2009
 
-341.11
+36
 Entrée en
 vigueur
 01.01.2010
@@ -2804,7 +2789,7 @@ modifié
 09-124
 09-124
 
-38
+37
 Décision
 14.10.2009
 24.10.2012
@@ -2813,6 +2798,13 @@ Décision
 24.10.2012
 24.10.2012
 24.10.2012
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 
 341.11
 Entrée en
@@ -2824,6 +2816,13 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -2838,6 +2837,13 @@ Art. 19 al. 2
 Art. 23 al. 2, e
 Art. 34 al. 1, m
 Art. 113 al. 1
+Titre 3.5
+Art. 26
+Art. 27
+Art. 28
+Art. 29
+Art. 30
+Art. 149a
 
 modifié
 titre modifié
@@ -2846,6 +2852,13 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
 
 09-124
 09-124
@@ -2854,10 +2867,17 @@ modifié
 12-97
 12-97
 12-97
-
-39
+15-92
+15-92
+15-92
+15-92
+15-92
+15-92
+15-92
 
 341.11
+
+38
 
 Tableau des modifications par disposition
 Elément
@@ -3005,8 +3025,8 @@ modifié
 abrogé
 titre modifié
 modifié
-modifié
 titre modifié
+modifié
 modifié
 abrogé
 modifié
@@ -3015,8 +3035,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 modifié
 modifié
 abrogé
@@ -3080,7 +3100,7 @@ introduit
 07-19
 07-19
 
-40
+39
 
 341.11
 
@@ -3109,6 +3129,12 @@ Art. 23 al. 2, a
 Art. 23 al. 2, b
 Art. 23 al. 2, d
 Art. 23 al. 2, e
+Titre 3.5
+Art. 26
+Art. 27
+Art. 28
+Art. 29
+Art. 30
 Art. 32 al. 1
 Art. 33
 Art. 34 al. 1, m
@@ -3126,12 +3152,6 @@ Art. 46
 Art. 46
 Art. 47 al. 2
 Art. 52 al. 1
-Art. 55 al. 3
-Art. 67 al. 2
-Art. 68
-Art. 72
-Art. 76
-Art. 76
 
 14.10.2009
 13.12.2006
@@ -3154,6 +3174,12 @@ Art. 76
 14.10.2009
 14.10.2009
 24.10.2012
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 13.12.2006
 13.12.2006
 24.10.2012
@@ -3170,12 +3196,6 @@ Art. 76
 14.10.2009
 14.10.2009
 14.10.2009
-13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
 13.12.2006
 
 Entrée en
@@ -3201,6 +3221,12 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2013
@@ -3217,12 +3243,6 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2007
-01.01.2007
 01.01.2007
 
 Modification
@@ -3250,6 +3270,12 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -3267,12 +3293,6 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
 
 09-124
 07-19
@@ -3295,6 +3315,12 @@ modifié
 09-124
 09-124
 12-97
+15-92
+15-92
+15-92
+15-92
+15-92
+15-92
 07-19
 07-19
 12-97
@@ -3312,21 +3338,21 @@ modifié
 09-124
 09-124
 07-19
-09-124
-09-124
-09-124
-07-19
-07-19
-07-19
-
-41
 
 341.11
+
+40
 
 Elément
 
 Décision
 
+Art. 55 al. 3
+Art. 67 al. 2
+Art. 68
+Art. 72
+Art. 76
+Art. 76
 Art. 76
 Art. 77 al. 1
 Titre 9
@@ -3365,15 +3391,15 @@ Art. 91a al. 1
 Art. 91b
 Art. 91b al. 1
 Art. 92 al. 1
-Art. 92 al. 1
-Art. 92 al. 3
-Art. 92 al. 3
-Art. 93
-Art. 93 al. 1
-Art. 93 al. 1, b
 
 14.10.2009
 14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
+13.12.2006
+14.10.2009
+14.10.2009
 13.12.2006
 13.12.2006
 13.12.2006
@@ -3405,12 +3431,6 @@ Art. 93 al. 1, b
 13.12.2006
 13.12.2006
 13.12.2006
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
-13.12.2006
-14.10.2009
 13.12.2006
 14.10.2009
 13.12.2006
@@ -3421,6 +3441,12 @@ Entrée en
 vigueur
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2010
+01.01.2010
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3456,12 +3482,6 @@ vigueur
 01.01.2010
 01.01.2007
 01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2011
 01.01.2007
 
 Modification
@@ -3472,6 +3492,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
 titre modifié
@@ -3486,8 +3512,8 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 titre modifié
+modifié
 modifié
 introduit
 modifié
@@ -3504,17 +3530,17 @@ modifié
 introduit
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 modifié
 
 09-124
 09-124
+09-124
+07-19
+07-19
+07-19
+09-124
+09-124
 07-19
 07-19
 07-19
@@ -3546,19 +3572,13 @@ modifié
 07-19
 07-19
 07-19
-07-19
-09-124
-07-19
-09-124
-07-19
-09-124
 07-19
 09-124
 07-19
 09-124
 07-19
 
-42
+41
 
 341.11
 
@@ -3566,6 +3586,12 @@ Elément
 
 Décision
 
+Art. 92 al. 1
+Art. 92 al. 3
+Art. 92 al. 3
+Art. 93
+Art. 93 al. 1
+Art. 93 al. 1, b
 Art. 93 al. 1, f
 Art. 93 al. 2
 Art. 93 al. 2
@@ -3604,13 +3630,13 @@ Art. 139 al. 1, b
 Art. 139 al. 1, c
 Art. 142 al. 1
 Art. 143 al. 1
-Art. 145
-Art. 145 al. 1
-Art. 145 al. 2
-Art. 145 al. 3
-Art. 146
-Art. 147
 
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
+14.10.2009
+13.12.2006
 13.12.2006
 13.12.2006
 14.10.2009
@@ -3649,15 +3675,15 @@ Art. 147
 13.12.2006
 14.10.2009
 13.12.2006
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-13.12.2006
-13.12.2006
 
 Entrée en
 vigueur
+01.01.2010
+01.01.2007
+01.01.2010
+01.01.2007
+01.01.2011
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2010
@@ -3696,12 +3722,6 @@ vigueur
 01.01.2007
 01.01.2010
 01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2007
-01.01.2007
 
 Modification
 
@@ -3709,6 +3729,12 @@ Référence ROB
 
 modifié
 modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 abrogé
@@ -3745,13 +3771,13 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
 
+09-124
+07-19
+09-124
+07-19
+09-124
+07-19
 07-19
 07-19
 09-124
@@ -3790,43 +3816,58 @@ titre modifié
 07-19
 09-124
 07-19
-09-124
-09-124
-09-124
-09-124
-07-19
-07-19
-
-43
 
 341.11
+
+42
 
 Elément
 
 Décision
 
+Art. 145
+Art. 145 al. 1
+Art. 145 al. 2
+Art. 145 al. 3
+Art. 146
+Art. 147
 Art. 147 al. 1
 Art. 147 al. 1
 Art. 148
 Art. 148 al. 1
+Art. 149a
 Titre T1
 Titre T1
 Titre T1
 
+14.10.2009
+14.10.2009
+14.10.2009
+14.10.2009
+13.12.2006
+13.12.2006
 13.12.2006
 14.10.2009
 13.12.2006
 13.12.2006
+04.11.2015
 13.12.2006
 13.12.2006
 14.10.2009
 
 Entrée en
 vigueur
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2011
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2010
 01.01.2007
 01.01.2007
+01.01.2016
 01.01.2007
 31.12.2011
 01.01.2010
@@ -3835,18 +3876,32 @@ Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
 modifié
 modifié
 titre modifié
 modifié
 introduit
+introduit
 abrogé
 modifié
 
+09-124
+09-124
+09-124
+09-124
+07-19
+07-19
 07-19
 09-124
 07-19
 07-19
+15-92
 07-19
 07-19
 09-124
