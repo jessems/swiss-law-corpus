@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordinanza del 4 marzo 1996 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20150601-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 741.031
 
 (OMD)
-del 4 marzo 1996 (Stato 1° giugno 2015)
+del 4 marzo 1996 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3, 3a e 12 della legge del 24 giugno 19701
@@ -184,7 +184,8 @@ dal n. I dell’O del 15 nov. 2000 (RU 2000 2880), dal n. II dell’O dell’11 
 (RU 2002 3210), dall’art 29 cpv. 2 dell’O del 29 nov. 2002 (RU 2002 4212), dal n. I delle
 O del 30 giu. 2004 (RU 2004 3517), del 17 ago. 2005 (RU 2005 4481), del 29 mar. 2006,
 (RU 2006 1669), del 14 ott. 2009 (RU 2009 5699), del 12 ott. 2011 (RU 2011 4931), del
-2 mar. 2012 (RU 2012 1819), del 29 nov. 2013 (RU 2013 4681) e del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1311).
+2 mar. 2012 (RU 2012 1819), del 29 nov. 2013 (RU 2013 4681), del 15 apr. 2015
+(RU 2015 1311) e del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2449).
 LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01)
 RS 741.11
 RS 741.21
@@ -597,12 +598,6 @@ un cartello che indica una fermata dei trasporti pubblici
 
 3.
 
-219. 1.
-2.
-220. 1.
-2.
-3.
-
 Parcheggio a meno di 10 m dopo un cartello che indica una
 fermata dei trasporti pubblici (art. 18 cpv. 3 e 19 cpv. 2 lett. a
 ONC) fino a 60 minuti
@@ -612,10 +607,13 @@ una fermata dei trasporti pubblici (art. 18 cpv. 3 ONC)
 Fermata per caricare o scaricare merci, a meno di 10 m dopo un
 cartello che indica una fermata dei trasporti pubblici
 (art. 18 cpv. 3 ONC)
-Parcheggio sul marciapiede adiacente a una fermata dei trasporti
-pubblici (art. 18 cpv. 3 e 19 cpv. 2 lett. a ONC) fino a 60 minuti
-Fermata sul marciapiede adiacente a una fermata dei trasporti
-pubblici (art. 18 cpv. 3 ONC)
+
+219.
+
+...
+
+220. 1.
+
 Parcheggio davanti a locali o magazzini dei servizi antincendio
 (art. 18 cpv. 3 e 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata davanti a locali o magazzini dei servizi antincendio per
@@ -624,6 +622,9 @@ Ostacolare i servizi antincendio fermandosi davanti a un locale o
 un magazzino dei servizi antincendio per lasciare salire o
 scendere passeggeri (art. 18 cpv. 3 ONC)
 
+2.
+3.
+
 80
 
 120
@@ -634,11 +635,11 @@ scendere passeggeri (art. 18 cpv. 3 ONC)
 80
 
 80
+
 120
 80
-120
 80
-80
+
 7
 
 741.031
@@ -858,18 +859,6 @@ Fr.
 
 243.
 
-244.
-
-245.
-
-246.
-
-247.
-
-248.
-
-10
-
 Uso illegittimo del «Contrassegno di parcheggio per persone
 disabili» (art. 20a ONC)
 Parcheggio su una linea vietante la fermata (art. 79 cpv. 6 OSStr e
@@ -901,18 +890,14 @@ c. durante più di 4 ore, ma non più di 10 ore
 60
 100
 
-Parcheggio a meno di 50 m da un passaggio a livello fuori delle
-località (art. 19 cpv. 2 lett. e ONC)
-a. fino a 2 ore
-b. più di 2 ore, ma non più di 4 ore
-c. più di 4 ore, ma non più di 10 ore
+244.
 
-40
-60
-100
+...
 
-Parcheggio a meno di 20 m da un passaggio a livello nelle
-località (art. 19 cpv. 2 lett. e ONC)
+245.
+
+Parcheggio a meno di 20 m da un passaggio a livello
+(art. 19 cpv. 2 lett. e ONC)
 a. fino a 2 ore
 b. più di 2 ore, ma non più di 4 ore
 c. più di 4 ore, ma non più di 10 ore
@@ -949,6 +934,14 @@ c. più di 4 ore, ma non più di 10 ore
 40
 60
 100
+
+246.
+
+247.
+
+248.
+
+10
 
 Multe disciplinari. O
 
@@ -1374,8 +1367,8 @@ art. 73 cpv. 6 lett. a e art. 74 cpv. 1 e 2 OSStr)
 
 307.
 
-Circolare su una corsia riservata ai bus (art. 27 cpv. 1 LCStr,
-art. 34 cpv. 1 e 74 cpv. 4 OSStr)
+Circolare su una corsia riservata ai bus
+(art. 27 cpv. 1 LCStr, art. 34 cpv. 1 e 74b OSStr)
 
 60
 
@@ -1395,8 +1388,8 @@ Inosservanza di un «Segnale con luci lampeggianti alternativamente» (3.20) o d
 
 250
 
-Oltrepassare o passare sopra la linea gialla continua delimitante
-una corsia ciclabile (art. 27 cpv. 1 LCStr e art. 74 cpv. 5 OSStr)
+Oltrepassare o passare sopra alla linea gialla continua delimitante
+una corsia ciclabile (art. 27 cpv. 1 LCStr e art. 74a cpv. 1 OSStr)
 
 60
 
@@ -1498,19 +1491,20 @@ un veicolo rimorchiato (art. 23 cpv. 6 ONC)
 5.
 319.
 
-Fermata di autoveicoli pesanti a meno di 100 m da un passaggio a
-livello chiuso fuori delle località (art. 24 cpv. 1 ONC)
+...
 
 320. 1.
-2.
-321. 1.
-2.
-3.
 
 Corse di scuola guida senza apporre una targa «L» (art. 27 cpv. 1
 ONC)
 Omissione di togliere la targa «L» se non sono effettuate corse di
 scuola guida (art. 27 cpv. 1 ONC)
+
+2.
+321. 1.
+2.
+3.
+
 Omissione di segnalare il cambiamento di direzione
 (art. 28 cpv. 1 ONC)
 Omissione di far cessare il segnale di cambiamento di direzione,
@@ -1525,7 +1519,7 @@ se necessaria (art. 28 cpv. 4 ONC)
 40
 40
 40
-60
+
 20
 20
 100
@@ -1616,8 +1610,9 @@ Circolare su autostrada o semiautostrada con pneumatici chiodati
 Rimorchiare un veicolo oltre la prossima uscita di un’autostrada o
 semiautostrada (art. 35 cpv. 3 ONC)
 Circolare sulla corsia d’emergenza di un’autostrada o semiautostrada (art. 36 cpv. 3 ONC)
-Utilizzare la corsia esterna di sinistra su un’autostrada di almeno 3
-corsie nello stesso senso con un veicolo a motore che non è autorizzato a circolare a oltre 80 km/h (art. 36 cpv. 6 ONC)
+Utilizzare la corsia esterna sinistra su un’autostrada ad almeno
+tre corsie nello stesso senso con un veicolo a motore che non è
+autorizzato a circolare ad oltre 100 km/h (art. 36 cpv. 6 ONC)
 
 60
 60
@@ -1911,15 +1906,12 @@ della circolazione
 2.
 
 Abbandono del dispositivo di guida (art. 3 cpv. 3 ONC)
-Circolazione di ciclisti: abbandono dei pedali (art. 3 cpv. 3 ONC)
-
-20
-20
+...
 
 601.
 
-Omissione del ciclomotorista di portare il casco di protezione
-(art. 3b cpv. 3 e 4 lett. f ONC)
+Omissione di portare il casco di protezione da parte di persone
+su ciclomotori (art. 3b cpv. 1 ONC)
 
 30
 
@@ -1957,6 +1949,8 @@ Circolazione non autorizzata sul marciapiede
 (art. 43 cpv. 2 LCStr e 41 cpv. 2 ONC)
 Circolare sulle corsie pedonali longitudinali ostacolando il
 traffico pedonale (art. 41 cpv. 3 ONC)
+
+20
 
 40
 40
@@ -2120,13 +2114,13 @@ OSStr)
 
 Utilizzare una strada pedonale senza scendere dal veicolo
 (art. 33 cpv. 2 OSStr)
-Utilizzare la ciclopista in senso contrario (art. 33 e 74 cpv. 7
-OSStr)
+Utilizzare la ciclopista in senso contrario
+(art. 33 e 74a cpv. 6 OSStr)
 
 30
 
-Utilizzare la pista ciclabile in senso contrario (art. 33 e 74 cpv. 7
-OSStr)
+Utilizzare la pista ciclabile in senso contrario
+(art. 33 e 74a cpv. 6 OSStr)
 
 30
 
@@ -2194,8 +2188,8 @@ Oltrepassare o passare sopra una linea di sicurezza nelle località
 
 40
 
-Circolare su una corsia riservata ai bus (art. 27 cpv. 1, 43 cpv. 1
-LCStr e art. 74 cpv. 4 OSStr)
+Circolare su una corsia riservata ai bus
+(art. 27 cpv. 1, 43 cpv. 1 LCStr e art. 74b OSStr)
 
 30
 
@@ -2422,8 +2416,8 @@ Inosservanza del segnale
 24
 
 Inosservanza di
-un segnale luminoso (art. 27 cpv. 1 LCStr, art. 47 cpv. 6 e 50a
-cpv. 1 ONC e art. 68 OSStr)
+un segnale luminoso
+(art. 27 cpv. 1 LCStr, art. 50a cpv. 1 ONC e art. 68 OSStr)
 un «Segnale con luci lampeggianti alternativamente» (3.20) o un
 «Segnale semplice a luci intermittenti» (3.21; art. 28 LCStr,
 art. 68 cpv. 1bis e 93 cpv. 2 OSStr, art. 50a cpv. 1 ONC)
