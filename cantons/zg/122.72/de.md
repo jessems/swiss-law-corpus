@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "122.72"
 title: "Verordnung über die Kommission für Integrationsfragen und gegen Rassismus"
 lang: "de"
-version: "2001-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/122.72/versions/702/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/122.72/versions/1485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19820"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kommission für Integrationsfragen und gegen Rassismus
 
-Vom 8. August 2000 (Stand 1. Januar 2001)
+Vom 8. August 2000 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -54,11 +54,7 @@ beschliesst:
 
 <sup>3</sup> Die Kommissionsmitglieder unterstehen in Bezug auf Tatsachen, die sie in Ausübung ihrer Kommissionstätigkeit erfahren, dem Amtsgeheimnis im Sinne von § 29 des Gesetzes über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994[^3] sowie den einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4].
 
-###### § 4 Finanzierung
-
-<sup>1</sup> Der Integrationskommission wird jährlich ein Voranschlagskredit zugesprochen, über den sie zum Zweck der Erfüllung ihrer Aufgaben selbständig verfügen kann. Im Rahmen dieses Kredits kann sie Aufträge an Dritte vergeben.
-
-<sup>2</sup> Kommissionsmitglieder, die der Kommission nicht in behördlicher oder amtlicher Eigenschaft angehören, werden für ihre Tätigkeit gemäss dem Gesetz über die Entschädigung der nebenamtlichen Behördemitglieder vom 27. Januar 1994[^5] entschädigt.
+###### § 4 \* …
 
 ###### § 5 Inkrafttreten
 
@@ -72,6 +68,7 @@ GS 26, 727
 |---|---|---|---|---|
 | 08.08.2000 | 01.12.2000 | Erlass | Erstfassung | GS 26, 727 |
 | 19.12.2000 | 23.12.2000 | § 1 Abs. 1 | geändert | GS 26, 899 |
+| 25.08.2015 | 01.01.2016 | § 4 | aufgehoben | GS 2015/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -79,9 +76,9 @@ GS 26, 727
 |---|---|---|---|---|
 | Erlass | 08.08.2000 | 01.12.2000 | Erstfassung | GS 26, 727 |
 | § 1 Abs. 1 | 19.12.2000 | 23.12.2000 | geändert | GS 26, 899 |
+| § 4 | 25.08.2015 | 01.01.2016 | aufgehoben | GS 2015/055 |
 
 [^1]: BGS 111.1
 [^2]: BGS 151.1
 [^3]: BGS 154.21
 [^4]: SR 311.0
-[^5]: BGS 154.25
