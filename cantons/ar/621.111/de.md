@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-03-13"
-source: "https://www.lexfind.ch/tolv/7448/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Steuergesetz
 (Steuerverordnung)
-vom 8. August 2000 (Stand 13. März 2015)
+vom 8. August 2000 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 286 Abs. 1 des Steuergesetzes vom 21. Mai 20001),
@@ -210,20 +210,19 @@ Art. 11a * Einkünfte aus beruflicher Vorsorge (Art. 25 Abs. 2 StG)
 
 Sind die für die direkte Bundessteuer verlangten Voraussetzungen erfüllt,
 gelten gleichartige Kapitalabfindungen des Arbeitgebers bei definitiver Aufgabe der Erwerbstätigkeit als Einkünfte aus beruflicher Vorsorge.
-Art. 12
+Art. 12 *
 
-Lotteriegewinn (Art. 26 Abs. 1 lit. e StG)
+…
 
-1
-
-Als Einkunft gilt die Differenz zwischen dem Erlös und den nachgewiesenen Einsätzen in der gleichen Lotterie während der Steuerperiode.
 Art. 13
-1
 
 Kapitalzahlungen bei Stellenwechsel (Art. 27 lit. c StG)
 
+1
+
 Als steuerfreie Kapitalzahlungen des Arbeitgebers gelten Zahlungen unter
 den Voraussetzungen von Art. 339b Abs. 1 OR1).
+
 1)
 
 4
@@ -340,7 +339,8 @@ c StG)
 
 1
 
-Bei unselbständigen Nebenerwerbstätigkeiten werden die notwendigen Berufskosten nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen.
+Bei unselbständigen Nebenerwerbstätigkeiten werden die notwendigen
+Berufskosten nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen.
 2
 
 Die Staatssteuerkommission kann für ausserberufliche öffentliche Tätigkeiten und andere unselbständige Nebenerwerbstätigkeiten Gewinnungskostenpauschalen festlegen.
@@ -350,20 +350,17 @@ Ausserrhodische Gesetzessammlung
 
 3
 
-621.111
-
 Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
 
 Art. 20
-
-Weiterbildungs- und Umschulungskosten (Art. 29 Abs. 1 lit. d,
-Art. 30 Abs. 2 lit. e StG)
-
 1
 
-Umschulungskosten sind abziehbar, wenn die Umschulung aufgrund eines
-äusseren Zwanges erfolgt. Als äusserer Zwang gelten gesundheitliche oder
-arbeitsmarktliche Gründe.
+621.111
+
+Weiterbildungs- und Umschulungskosten *
+
+…*
+
 2
 
 Bei der Anschaffung von Personalcomputern, Zubehör und Software mit
@@ -372,14 +369,10 @@ Art. 21 *
 
 …
 
-Art. 22
+Art. 22 *
 
-Wiedereinstiegskosten (Art. 29 Abs. 1 lit. f StG)
+…
 
-1
-
-Abzugsfähig sind diejenigen Kosten, die bei gleichzeitiger Ausübung eines
-Berufes als Weiterbildungs- oder Umschulungskosten anerkannt würden.
 Art. 23 *
 
 Ersatzbeschaffung (Art. 32 StG)
@@ -405,6 +398,7 @@ Verluste (Art. 33 StG)
 
 Der Verlustvortrag bestimmt sich aufgrund des Reineinkommens zuzüglich
 der Abzüge gemäss Art. 35 StG, soweit diese nicht unmittelbar mit der Einkommenserzielung zusammenhängen.
+
 7
 
 621.111
@@ -445,7 +439,8 @@ a) Schuldzinsen
 
 1
 
-Abzugsfähig sind die aufgelaufenen Schuldzinsen, einschliesslich der Baukreditzinsen, sofern deren Bezahlung wahrscheinlich ist.
+Abzugsfähig sind Schuldzinsen, einschliesslich der Baukreditzinsen, sofern
+deren Bezahlung wahrscheinlich ist. *
 Art. 27
 
 b) Renten und Unterhaltsleistungen (Art. 35 lit. b und c StG)
@@ -922,9 +917,12 @@ Bezugsprovision (Art. 116 StG)
 1
 
 Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision
-von 1 Prozent des abgelieferten Steuerbetrages. Für Kapitalleistungen und
-Leistungen an Organe juristischer Personen beträgt die Bezugsprovision 1
-Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.- pro Kapitalleistung oder pro Leistung an Organe juristischer Personen. *
+von 1 Prozent des abgelieferten Steuerbetrages. *
+2
+
+Für Kapitalleistungen, Leistungen an Organe juristischer Personen und
+geldwerten Vorteilen aus Mitarbeiterbeteiligungen beträgt die Bezugsprovision 1 Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.–
+pro steuerbare Leistung. *
 4. Grundstückgewinnsteuer
 Art. 51
 
@@ -964,17 +962,16 @@ lassen. *
 
 …*
 
-Art. 52a * Erwerbspreis (Art. 128 Abs. 1 StG)
-1
-
-Bei einer vorgängigen Überführung der Liegenschaft vom Geschäftsvermögen in das Privatvermögen gilt als Kaufpreis der Überführungswert.
-
 17
 
 621.111
 
 Ausserrhodische Gesetzessammlung
 
+Art. 52a * Erwerbspreis (Art. 128 Abs. 1 StG)
+1
+
+Bei einer vorgängigen Überführung der Liegenschaft vom Geschäftsvermögen in das Privatvermögen gilt als Kaufpreis der Überführungswert.
 5. Erbschafts- und Schenkungssteuer
 Art. 53
 
@@ -1023,18 +1020,18 @@ Gemeinderat die zuständige Stelle.
 
 Die Kantonale Steuerverwaltung vertritt den Kanton bei Inkassoaufgaben in
 Sachen Verlustscheine vor Gericht. *
-B. Allgemeine Verfahrensgrundsätze
-Art. 57 *
 
 18
 
-…
-
-(1.6.2.)
-
 Ausserrhodische Gesetzessammlung
 
+B. Allgemeine Verfahrensgrundsätze
+Art. 57 *
+
 621.111
+(1.6.2.)
+
+…
 
 Art. 57a * Auskünfte aus Steuerakten (Art. 153 Abs. 3 StG)
 1
@@ -1074,6 +1071,13 @@ Akteneinsicht (Art. 157 Abs. 2 StG)
 1
 
 Für die Einsicht in Akten von rechtskräftig abgeschlossenen Veranlagungsverfahren können Kosten auferlegt werden.
+
+19
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 C. Veranlagung im ordentlichen Verfahren
 Art. 60
 
@@ -1088,17 +1092,15 @@ Die Eröffnung kann in elektronischer Form, auf Datenträger oder durch Zugängl
 
 Erfolgt die Eröffnung durch ein Abrufverfahren, so gilt die Verfügung zum
 Zeitpunkt, in dem der Zugang möglich ist, als erfolgt.
-
-19
-
-621.111
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Die Gemeinde kann auf die Eröffnung aller Veranlagungsverfügungen oder
 von Veranlagungsverfügungen, die einzelne Kategorien von steuerpflichtigen Personen betreffen, ihr gegenüber verzichten.
+Art. 60a * Kosten im Nachsteuerverfahren (Art. 195 Abs. 1 StG)
+1
+
+Die Kosten im Nachsteuerverfahren richten sich nach dem Gesetz über die
+Gebühren in Verwaltungssachen1).
 7. Steuerbezug, Steuersicherung und Steuererlass
 A. Steuerbezug
 Art. 61
@@ -1128,7 +1130,18 @@ Verfalltag ist der 30. Juni.
 2
 
 Besteht die Steuerpflicht für weniger als acht Monate während einer Steuerperiode, gilt der mittlere Tag der Dauer der Steuerpflicht als Verfalltag.
+
+1)
+
+20
+
+bGS 233.2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 63 *
+
+621.111
 
 Verzicht wegen Geringfügigkeit (Art. 209 StG)
 
@@ -1139,18 +1152,13 @@ Ausgleichszinsen, von weniger als Fr. 10.– sowie Verzugszinsen von weniger als
 Art. 64
 1
 
-20
-
 Verzicht auf Mahnung (Art. 210 StG)
 
 Auf eine Mahnung kann in Fällen zeitlicher Dringlichkeit verzichtet werden.
 
-Ausserrhodische Gesetzessammlung
-
 B. Steuersicherung
 Art. 65
 
-621.111
 (1.7.2.)
 
 Hinweispflichten (Art. 221 StG)
@@ -1186,6 +1194,12 @@ Eigentümer des Grundstücks eröffnet.
 
 Die veranlagte Steuer ist für den Eigentümer des Grundstücks verbindlich.
 
+21
+
+621.111
+
+Ausserrhodische Gesetzessammlung
+
 C. Steuererlass
 Art. 67
 1
@@ -1200,20 +1214,19 @@ Auf Erlassgesuche nach Einleitung der Betreibung wird nicht eingetreten.
 
 Über den Rückkauf von Verlustscheinen entscheidet die Bezugsbehörde
 abschliessend.
+3
+
+Bezahlt die gesuchstellende Person ohne Vorbehalt die vom Erlassgesuch
+betroffenen Steuern, Zinsen oder Bussen ganz oder teilweise, während das
+Gesuch bei der Erlassbehörde hängig ist, so wird das Erlassverfahren im
+Umfang der Zahlung gegenstandslos. *
 Art. 67a * Grundlagen (Art. 222 StG)
 1
 
-Die Bestimmungen der Steuererlassverordnung1) werden sinngemäss angewendet.
-1)
-
-SR 642.121
-
-21
-
-621.111
+Die Bestimmungen des Bundesgesetzes über die direkte Bundessteuer 1)
+und der Verordnung des EFD über die Behandlung von Erlassgesuchen für
+die direkte Bundessteuer2) werden sinngemäss angewendet. *
 Art. 68
-
-Ausserrhodische Gesetzessammlung
 
 Stundung (Art. 222 StG)
 
@@ -1230,11 +1243,25 @@ Wirtschaftliche Handänderung (Art. 234 Abs. 1 StG)
 
 Die Vorschriften der Grundstückgewinnsteuer werden sinngemäss angewendet.
 Art. 70
-1
 
 Steuersubjekt (Art. 235 Abs. 1 StG)
 
+1
+
 Fehlt eine Vereinbarung, so schulden die Parteien je die Hälfte der Steuer.
+
+1)
+
+DBG (SR 642.11)
+Steuererlassverordnung (SR 642.121)
+
+2)
+
+22
+
+Ausserrhodische Gesetzessammlung
+
+621.111
 
 Dritter Teil: Schlussbestimmungen
 Art. 71
@@ -1258,21 +1285,15 @@ Ersatzbeschaffung (Art. 124 Abs. 1 lit. d–f, Art. 32, 74 StG)
 Ersatzbeschaffungen, welche vor der Veräusserung des zu ersetzenden
 Anlageobjektes oder des Grundstücks erfolgen, sind frühestens ab 1. Januar 2001 möglich.
 Art. 73
-1
 
 Ausserordentliche Einkünfte (Art. 279 Abs. 2 StG)
 a) Im Allgemeinen
 
+1
+
 Ob ausserordentliche Einkünfte vorliegen, wird in der Regel aufgrund eines
 Vergleiches mit den Vorjahren beurteilt.
-
-22
-
-Ausserrhodische Gesetzessammlung
-
 Art. 74
-
-621.111
 
 b) Bei selbständiger Erwerbstätigkeit
 
@@ -1296,7 +1317,12 @@ Veränderungen der bisherigen Abschreibungs- und Rückstellungspraxis,in jedem F
 Abschreibungen oder Rückstellungen;
 Zuwendungen an die Einrichtungen der beruflichen Vorsorge zu Gunsten des eigenen Personals, welche weniger als die ordentlichen Arbeitgeberinnen- oder Arbeitgeberbeiträge betragen.
 
+23
+
+621.111
 Art. 75
+
+Ausserrhodische Gesetzessammlung
 
 Verluste (Art. 279 StG)
 
@@ -1326,13 +1352,6 @@ Ermittlung der Quote (Art. 282 Abs. 4 StG)
 
 Bei Gesellschaften, die ihren Sitz oder den Ort ihrer tatsächlichen Verwaltung in den Jahren 1999 oder 2000 in den Kanton verlegt haben, beträgt die
 für das Geschäftsjahr 1999 anrechenbare Quote 100 Prozent.
-
-23
-
-621.111
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Quote bestimmt sich bei Gesellschaften nach Art. 81 StG aufgrund des
@@ -1350,13 +1369,19 @@ ausgeschütteten Gewinnanteile werden nicht berücksichtigt.
 
 Ausschüttbare Reserven, welche aufgrund einer Veränderung der Bewertungspraxis gegenüber den Vorjahren entstanden sind, werden nicht berücksichtigt.
 Art. 79
+1
 
 Übernahme des Steuerbezuges (Art. 285 lit. e StG)
 
-1
-
 Für die bis 31. Dezember 2001 durch die Gemeinden nicht bezogenen
 oder rückerstatteten Steuerbeträge übernimmt die Kantonale Steuerverwaltung den Bezug oder die Rückerstattung.
+
+24
+
+Ausserrhodische Gesetzessammlung
+
+621.111
+
 2
 
 Sind die zumutbaren Bezugsmassnahmen oder Rückerstattungen unterblieben, werden die Aufwendungen der Gemeinde in Rechnung gestellt. Die
@@ -1375,15 +1400,15 @@ Die Kantonale Steuerverwaltung kann dem Gemeindesteueramt insbesondere Weisung e
 Art. 81
 1
 
-24
-
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-Ausserrhodische Gesetzessammlung
+25
 
 621.111
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1437,6 +1462,8 @@ Beschluss
 17.12.2013
 17.12.2013
 
+26
+
 Inkrafttreten
 01.01.2001
 01.01.2001
@@ -1641,9 +1668,8 @@ Lf. Nr. / Abl.
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
 
-25
+Ausserrhodische Gesetzessammlung
 
-621.111
 Beschluss
 17.12.2013
 17.12.2013
@@ -1667,10 +1693,16 @@ Beschluss
 10.03.2015
 10.03.2015
 10.03.2015
-
-26
-
-Ausserrhodische Gesetzessammlung
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2014
@@ -1695,6 +1727,16 @@ Inkrafttreten
 13.03.2015
 13.03.2015
 13.03.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 44 Abs. 1, e)
@@ -1719,6 +1761,16 @@ Art. 30b Abs. 1
 Art. 31 Abs. 1
 Art. 31 Abs. 2
 Art. 31 Abs. 3
+Art. 12
+Art. 20
+Art. 20 Abs. 1
+Art. 22
+Art. 26 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 60a
+Art. 67 Abs. 3
+Art. 67a Abs. 1
 
 Änderung
 geändert
@@ -1743,7 +1795,18 @@ aufgehoben
 geändert
 geändert
 eingefügt
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
+621.111
 Lf. Nr. / Abl.
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
@@ -1767,10 +1830,22 @@ Lf. Nr. / Abl.
 1284 / 2015, S. 297
 1284 / 2015, S. 297
 1284 / 2015, S. 297
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
 
-Ausserrhodische Gesetzessammlung
+27
 
 621.111
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1780,13 +1855,18 @@ Art. 9a
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11a
+Art. 12
 Art. 14
 Art. 14 Abs. 1
+Art. 20
+Art. 20 Abs. 1
 Art. 21
+Art. 22
 Art. 23
 Art. 25 Abs. 3
 Art. 25 Abs. 4
 Art. 25 Abs. 4
+Art. 26 Abs. 1
 Art. 28a
 Art. 29
 Art. 30
@@ -1818,11 +1898,8 @@ Art. 44 Abs. 1, b)
 Art. 44 Abs. 1, c)
 Art. 44 Abs. 1, d)
 Art. 44 Abs. 1, e)
-Art. 44 Abs. 1, f)
-Art. 44 Abs. 1, g)
-Art. 44 Abs. 1, h)
-Art. 44 Abs. 1, i)
-Art. 44 Abs. 1, j)
+
+28
 
 Beschluss
 04.12.2012
@@ -1831,13 +1908,18 @@ Beschluss
 04.12.2007
 04.12.2007
 08.12.2009
+15.12.2015
 04.12.2012
 04.12.2012
+15.12.2015
+15.12.2015
 04.12.2012
+15.12.2015
 21.12.2004
 03.02.2009
 03.02.2009
 08.12.2009
+15.12.2015
 04.12.2012
 21.12.2004
 21.12.2004
@@ -1869,11 +1951,6 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
-17.12.2013
 
 Inkrafttreten
 01.01.2013
@@ -1882,13 +1959,18 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2010
+01.01.2016
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
 01.01.2013
+01.01.2016
 01.01.2005
 01.01.2009
 01.01.2009
 01.01.2010
+01.01.2016
 01.01.2013
 01.01.2005
 01.01.2005
@@ -1920,11 +2002,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
 aufgehoben
@@ -1933,13 +2010,18 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 Titel geändert
+aufgehoben
+Titel geändert
+aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -1971,11 +2053,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 Lf. Nr. / Abl.
 1244 / 2012, S. 1468
@@ -1984,13 +2061,18 @@ Lf. Nr. / Abl.
 1047 / 2007, S. 1305
 1047 / 2007, S. 1305
 1124 / 2009, S. 1638
+1298 / 2015, S. 1475
 1244 / 2012, S. 1468
 1244 / 2012, S. 1468
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
 1244 / 2012, S. 1468
+1298 / 2015, S. 1475
 895 / 2004, S. 1144
 1101 / 2009, S. 157
 1101 / 2009, S. 157
 1124 / 2009, S. 1638
+1298 / 2015, S. 1475
 1244 / 2012, S. 1468
 895 / 2004, S. 1144
 895 / 2004, S. 1144
@@ -2022,16 +2104,15 @@ Lf. Nr. / Abl.
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
-1264 / 2013, S. 1436
-1264 / 2013, S. 1436
-1264 / 2013, S. 1436
-1264 / 2013, S. 1436
-1264 / 2013, S. 1436
 
-27
+Ausserrhodische Gesetzessammlung
 
-621.111
 Element
+Art. 44 Abs. 1, f)
+Art. 44 Abs. 1, g)
+Art. 44 Abs. 1, h)
+Art. 44 Abs. 1, i)
+Art. 44 Abs. 1, j)
 Art. 44 Abs. 1, k)
 Art. 44 Abs. 1, l)
 Art. 44 Abs. 2
@@ -2044,6 +2125,8 @@ Titel 1.3.1a.
 Titel 1.3.2.
 Art. 49 Abs. 3
 Art. 50 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 2
 Art. 52 Abs. 1
 Art. 52 Abs. 2
 Art. 52 Abs. 3
@@ -2051,13 +2134,12 @@ Art. 52a
 Art. 56 Abs. 2
 Art. 57
 Art. 57a
+Art. 60a
 Art. 62
 Art. 63
+Art. 67 Abs. 3
 Art. 67a
-
-28
-
-Ausserrhodische Gesetzessammlung
+Art. 67a Abs. 1
 
 Beschluss
 17.12.2013
@@ -2071,7 +2153,14 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
+17.12.2013
 11.11.2014
+15.12.2015
+15.12.2015
 21.12.2004
 08.12.2009
 21.12.2004
@@ -2079,9 +2168,12 @@ Beschluss
 08.12.2009
 08.12.2009
 04.12.2012
+15.12.2015
 19.12.2000
 21.12.2004
+15.12.2015
 04.12.2007
+15.12.2015
 
 Inkrafttreten
 01.01.2014
@@ -2095,7 +2187,14 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2005
 01.01.2010
 01.01.2005
@@ -2103,11 +2202,19 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2013
+01.01.2016
 01.01.2001
 01.01.2005
+01.01.2016
 01.01.2008
+01.01.2016
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2121,16 +2228,22 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 eingefügt
 eingefügt
 aufgehoben
 eingefügt
+eingefügt
 totalrevidiert
 totalrevidiert
 eingefügt
+eingefügt
+geändert
 
+621.111
 Lf. Nr. / Abl.
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
@@ -2143,7 +2256,14 @@ Lf. Nr. / Abl.
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
 1264 / 2013, S. 1436
+1264 / 2013, S. 1436
+1264 / 2013, S. 1436
+1264 / 2013, S. 1436
+1264 / 2013, S. 1436
+1264 / 2013, S. 1436
 1276 / 2014, S. 1228
+1298 / 2015, S. 1475
+1298 / 2015, S. 1475
 895 / 2004, S. 1144
 1124 / 2009, S. 1638
 895 / 2004, S. 1144
@@ -2151,6 +2271,11 @@ Lf. Nr. / Abl.
 1124 / 2009, S. 1638
 1124 / 2009, S. 1638
 1244 / 2012, S. 1468
+1298 / 2015, S. 1475
 744 / 2000, S. 952
 895 / 2004, S. 1144
+1298 / 2015, S. 1475
 1047 / 2007, S. 1305
+1298 / 2015, S. 1475
+
+29
