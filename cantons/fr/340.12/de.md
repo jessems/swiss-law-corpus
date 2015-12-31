@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.12"
 title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/19875/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/19877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
@@ -80,6 +80,9 @@ Gesuche und Berichte ein.
 k) Es entscheidet über die bedingte Entlassung oder die Aufhebung
 therapeutischer Massnahmen oder ambulanter Behandlungen und
 ordnet alle Begleitmassnahmen (Bewährungshilfe, Weisungen) an.
+l) Es entscheidet über Informationsgesuche von Opfern und Drittpersonen
+mit einem schutzwürdigen Interesse gemäss Artikel 92a des
+Schweizerischen Strafgesetzbuchs.
 3 Es entscheidet gemäss den Bestimmungen der Spezialgesetzgebung im
 Bereich der gemeinnützigen Arbeit, der Halbgefangenschaft und des
 tageweisen Strafvollzugs.
@@ -88,40 +91,36 @@ Aufgaben der Koordinationsstelle für die Bearbeitung der im Strafregister
 enthaltenen Daten aus.
 5 Es verwaltet die Gefängnisse des Kantons.
 Art. 3
-
 Amt für Bewährungshilfe
-
 Das Amt für Bewährungshilfe übt die Aufgaben aus, die ihm durch die
 Spezialgesetzgebung und das Konkordatsrecht übertragen werden.
+
+2
+
+Vollzug der strafrechtlichen Sanktionen – V
+
 Art. 4
-1
+
+340.12
 
 Strafvollstreckungsbefehl
+
+1
 
 Die
 Anordnung
 der
 Vollstreckung
 der
+Verurteilung
 (Strafvollstreckungsbefehl)
 wird
 der
 verurteilten
-eingeschriebener Sendung zugestellt.
-
-Verurteilung
 Person
 mit
-
-2
-
-Vollzug der strafrechtlichen Sanktionen – V
-
-340.12
-
-2
-
-Die verurteilte Person kann bei Vorliegen schwer wiegender Gründe
+eingeschriebener Sendung zugestellt.
+2 Die verurteilte Person kann bei Vorliegen schwer wiegender Gründe
 innert zwanzig Tagen bei der für den Vollzug der strafrechtlichen
 Sanktionen zuständigen Behörde die Verschiebung des Strafantritts oder
 den Vollzug in Form von Halbgefangenschaft oder den tageweisen Vollzug
@@ -130,7 +129,9 @@ Gesetzes über die Verwaltungsrechtspflege angefochten werden.
 3 Wenn nötig können die Strafvollstreckungsbefehle mit Haftbefehlen
 vollstreckt werden, die von der Kantonspolizei ausgeführt werden.
 Art. 5
+
 Übergangsrecht
+
 Bis zum Inkrafttreten des Konkordates der lateinischen Kantone vom
 10. April 2006 über den strafrechtlichen Freiheitsentzug an Erwachsenen
 und seiner Ausführungsbestimmungen finden die von der Westschweizer
@@ -146,7 +147,9 @@ Direktionen des Staatsrats und der Staatskanzlei (ZDirV; SGF 122.0.12)
 wird wie folgt geändert:
 …
 Art. 7
+
 b) Bezeichnung der Verwaltungseinheiten
+
 Die Verordnung vom 9. Juli 2002 zur Bezeichnung der
 Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
 (SGF 122.0.13) wird wie folgt geändert:
@@ -159,9 +162,6 @@ Gemäss Artikel 24 des Gesetzes vom 16. Oktober 2001 über die
 Veröffentlichung der Erlasse ersetzen die Vollzugsorgane für die amtlichen
 Publikationen die Bezeichnung «Amt für Strafvollzug» durch die
 Bezeichnung «Amt für Straf- und Massnahmenvollzug»:
-a) in den Artikeln 109 und 140 des Einführungsgesetzes vom
-22. November 1911 zum Schweizerischen Zivilgesetzbuch für den
-Kanton Freiburg (SGF 210.1);
 
 3
 
@@ -169,6 +169,9 @@ Vollzug der strafrechtlichen Sanktionen – V
 
 340.12
 
+a) in den Artikeln 109 und 140 des Einführungsgesetzes vom
+22. November 1911 zum Schweizerischen Zivilgesetzbuch für den
+Kanton Freiburg (SGF 210.1);
 b) in den Artikeln 4, 6, 7, 10 Abs. 1 und 11 des Gesetzes vom
 10. November 1983 zur Ausführung der Bundesgesetzgebung über
 internationale Rechtshilfe in Strafsachen (SGF 35.2).
@@ -187,7 +190,9 @@ c) die Verordnung vom 9. Dezember 2002 über den Strafvollzug (SGF
 d) der Beschluss vom 11. Juli 1972 betreffend den Einzug von Bussen
 (SGF 340.61).
 Art. 10
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 4
