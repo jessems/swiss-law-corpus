@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.300"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50794/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50797/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9598"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'organisaziun da la regenza e da
 l'administraziun (LORA)
-dals 15-06-2006 (versiun dals 01-01-2011)
+dals 15-06-2006 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -57,9 +57,8 @@ Art. 3
 Incumpatibilitad
 1
 L'uffizi d'ina commembra u d'in commember da la regenza è incumpatibel cun
-uffizis communals, cirquitals e districtuals sco er cun uffizis en corporaziuns
-regiunalas. Dal rest valan las disposiziuns d'incumpatibilitad tenor l'artitgel 22 da la
-constituziun chantunala5).
+uffizis communals e districtuals sco er cun uffizis en regiuns. Dal rest valan las
+disposiziuns d'incumpatibilitad tenor l'artitgel 22 da la constituziun chantunala2). *
 Art. 4
 Exclusiun
 1
@@ -100,7 +99,7 @@ sesida vegnia convocada.
 3
 Las tractativas da la regenza n'èn betg publicas.
 
-5)
+2)
 
 2
 
@@ -143,6 +142,10 @@ da far ina sesida a temp util.
 2
 Conclus circulars basegnan il consentiment d'almain trais commembras u
 commembers da la regenza.
+
+3
+
+170.300
 Art. 11
 Recusaziun
 1
@@ -161,15 +164,7 @@ da la lescha davart la giurisdicziun administrativa 1).
 In interess persunal direct po vegnir supponì mo, sch'i po resultar dal conclus
 respectiv in avantatg u in dischavantatg direct per ina da las persunas numnadas en
 l'alinea 1.
-1)
-
-DG 370.100
-
 3
-
-170.300
-3
-
 Quest urden da recusaziun vegn applitgà confurm al senn er per las activitads da
 las commembras e dals commembers da la regenza sco scheffas e sco schefs dals
 departaments e per las activitads da la chanceliera u dal chancelier.
@@ -200,6 +195,13 @@ Salarisaziun e garanzia tras l'assicuranza
 1
 La salarisaziun e l'assicuranza sa drizzan tenor la legislaziun speziala.
 
+1)
+
+4
+
+DG 370.100
+
+170.300
 2. Administraziun chantunala
 Art. 15
 Structuraziun generala
@@ -220,12 +222,7 @@ Submissiun ed attribuziun administrativa
 Excepziunalmain vegnan unitads administrativas suttamessas administrativamain
 ad in departament u a la chanzlia chantunala, sche prescripziuns spezialas pretendan
 quai. La subordinaziun professiunala sa drizza tenor la regulaziun attribuenta.
-
-4
-
-170.300
 2
-
 Instituziuns cun atgna persunalitad giuridica ch'èn incaricadas cun incumbensas
 vegnan attribuidas administrativamain ad in departament u a la chanzlia chantunala,
 uschenavant ch'i na resulta nagut auter da las prescripziuns spezialas. A norma da las
@@ -259,6 +256,9 @@ adempleschan las incumbensas administrativas ch'èn attribuidas ad els tras lesc
 tras ordinaziun u tras conclus da la regenza.
 2
 Els mainan e surveglian las unitads administrativas ch'èn subordinadas ad els.
+5
+
+170.300
 Art. 20
 4. organisaziun
 1
@@ -278,10 +278,6 @@ a la presidenta u al president da la regenza.
 4
 Ils princips da la structuraziun organisatorica da la chanzlia chantunala vegnan
 fixads da la regenza.
-
-5
-
-170.300
 Art. 22
 Delegaziun d'incumbensas administrativas
 1
@@ -317,12 +313,17 @@ l'andament da las fatschentas en la regenza;
 b)
 la denominaziun dals tschintg departaments e l'attribuziun dals champs
 d'incumbensa;
+6
+
+170.300
 c)
+d)
+
 ils princips da la structuraziun organisatorica dals departaments e da la
 chanzlia chantunala;
-d)
 l'autorisaziun da suttascriver per la regenza, per ils departaments e per las
 unitads subordinadas.
+
 Art. 25
 
 Midada dal dretg vertent1)
@@ -333,17 +334,18 @@ Referendum ed entrada en vigur
 Questa lescha è suttamessa al referendum facultativ 2).
 2
 La regenza metta en vigur questa lescha3).
+
 1)
 2)
 
 3)
 
-6
-
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 20 da settember 2006. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
 messa en vigur cun CR dals 24 d'october 2006 per il 1. da schaner 2007
+
+7
 
 170.300
 
@@ -351,44 +353,54 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 15-06-2006
 16-06-2010
+13-01-2015
+
+8
 
 Entrada en vigur
 01-01-2007
 01-01-2011
+01-01-2016
 
 Element
 relasch
 Art. 11 al. 1
+Art. 3 al. 1
 
 Modificaziun
 emprima versiun
 midada
+midada
 
 Publicaziun en la CUL
 2010, 2550
-
-7
+2015-005
 
 170.300
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 1
 Art. 11 al. 1
-
-8
 
 Conclus
 15-06-2006
+13-01-2015
 16-06-2010
 
 Entrada en vigur
 01-01-2007
+01-01-2016
 01-01-2011
 
 Modificaziun
 emprima versiun
 midada
+midada
 
 Publicaziun en la CUL
+2015-005
 2010, 2550
+
+9
