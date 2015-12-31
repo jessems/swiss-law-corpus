@@ -3,23 +3,23 @@ jurisdiction: "OW"
 number: "651.114"
 title: "Weisungen über den Treffsicherheitsnachweis"
 lang: "de"
-version: "2014-04-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.114/versions/836/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.114/versions/1057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12587"
 format: "lexwork"
 ---
 
 651.114
 
-Ausführungsbestimmungen<br>über den Treffsicherheitsnachweis
+Weisungen<br>über den Treffsicherheitsnachweis
 
-vom 11.03.2014 (Stand 01.04.2014)
+vom 01.01.2016 (Stand 01.01.2016)
 
-Der Regierungsrat des Kantons Obwalden,
+Das Bau- und Raumentwicklungsdepartement des Kantons Obwalden erlässt,
 
-gestützt auf Artikel 4 des Jagdgesetzes vom 20. Mai 1973[^1] sowie Artikel 2, 6 und 17 der Jagdverordnung vom 25. Januar 1991[^2],
+gestützt auf Artikel 3 Absatz 1 Buchstabe h der Jagdverordnung vom 25. Januar 1991[^1],
 
-beschliesst:
+folgende Weisungen:
 
 ###### Art. 1 Grundsatz
 
@@ -51,21 +51,28 @@ beschliesst:
 
 ###### Art. 4 Anerkennung fremder Treffsicherheitsnachweise
 
-<sup>1</sup> Das Amt für Wald und Landschaft kann gleichwertige ausserkantonale Nachweise der Treffsicherheit anerkennen.
+<sup>1</sup> Das Amt für Wald und Landschaft anerkennt ausserkantonale Nachweise der Treffsicherheit.
 
-OGS 2014, 5
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2016, 14
+
+Ursprüngliches Inkrafttreten: 1. Januar 2016
+
+Die Ausführungsbestimmungen über den Treffsicherheitsnachweis vom 11. März 2014 (OGS 2014, 5) wurden mit den Ausführungsbestimmungen über die Gebühren der Hegejagd auf Steinwild vom 12. April 2016 (OGS 2016, 28) rückwirkend auf den 1. Januar 2016 aufgehoben.
+
+OGS 2016, 14
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 11.03.2014 | 01.04.2014 | Erlass | Erstfassung | OGS 2014, 5 |
+| 01.01.2016 | 01.01.2016 | Erlass | Erstfassung | OGS 2016, 14 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 11.03.2014 | 01.04.2014 | Erstfassung | OGS 2014, 5 |
+| Erlass | 01.01.2016 | 01.01.2016 | Erstfassung | OGS 2016, 14 |
 
-[^1]: GDB 651.1
-[^2]: GDB 651.11
+[^1]: GDB 651.11
