@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2014-11-25"
-source: "https://www.lexfind.ch/tolv/124571/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/124577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 25.11.2014 (en vigueur)
+Adopté le 02.07.2012, entrée en vigueur le 01.01.2016 - Etat au 01.01.2016 (en vigueur)
 
 ARRÊTÉ
 172.215.1.1
@@ -72,7 +72,7 @@ Le Département de la santé et de l'action sociale comprend les services et ins
 – Hospices cantonaux.
 2
 La Chancellerie d'Etat est rattachée administrativement à ce département.
-Art. 5
+Art. 5 5
 1
 
 Le Département de l'économie et du sport comprend les services suivants :
@@ -88,7 +88,7 @@ Le Département de l'économie et du sport comprend les services suivants :
 A. composition des départements et noms des services
 
 Service de l'emploi
-Service de l'agriculture
+Service de l'agriculture et de la viticulture
 Service de l'éducation physique et du sport
 Service de la population
 Service de la promotion économique et du commerce.
@@ -124,7 +124,7 @@ Art. 9
 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er juillet 2012.
 
 en vigueur
-Etat au 25.11.2014
+Etat au 01.01.2016
 
 Tableau des modifications ( AdésA )
 
@@ -231,8 +231,6 @@ bloc le 19.11.2014
 
 (RA/FAO 25.11.2014)
 
-ev le 25.11.2014
-
 Art.
 4
 
@@ -262,7 +260,34 @@ Modification
 
 historique
 
+172.215.1.1-05
+
+modif. en
+bloc le 16.12.2015
+
+(RA/FAO 12.01.2016)
+
+ev le 25.11.2014
+
+ev le 01.01.2016
+
 (RA/FAO 25.11.2014)
+
+(RA/FAO 12.01.2016)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 172.215.1.1
 
