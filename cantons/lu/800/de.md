@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/59135/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/59137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800
 Gesundheitsgesetz
 (GesG)
-vom 13. September 2005 (Stand 1. Juli 2014)
+vom 13. September 2005 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
@@ -691,7 +691,7 @@ dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge a
 3
 
 Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und
-Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 24a des Sozialhilfegesetzes vom 24. Oktober 19899.
+Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 20159. *
 4
 
 Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen
@@ -724,7 +724,7 @@ Automatenbetreiber haben dafür zu sorgen, dass der Bezug von Tabakwaren durch P
 Mütter- und Väterberatung
 Die Gemeinden sorgen für eine angemessene Mütter- und Väterberatung.
 SRL Nr. 804a
-SRL Nr. 892
+G 2015 253 (SRL Nr. 892)
 
 14
 2
@@ -1200,6 +1200,7 @@ Erlass
 § 44 Abs. 3
 § 46
 § 46 Abs. 1
+§ 46 Abs. 3
 Titel 6
 Titel 6.1
 § 53a
@@ -1226,6 +1227,7 @@ Beschlussdatum
 13.09.2010
 10.09.2007
 09.12.2013
+16.03.2015
 15.03.2010
 15.03.2010
 15.03.2010
@@ -1252,6 +1254,7 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.07.2014
+01.01.2016
 01.06.2010
 01.06.2010
 01.06.2010
@@ -1275,6 +1278,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1304,6 +1308,7 @@ G 2007 342
 G 2010 276
 G 2007 342
 G 2014 25
+G 2015 253
 G 2010 72
 G 2010 72
 G 2010 72
@@ -1348,6 +1353,7 @@ Beschlussdatum
 08.11.2010
 12.09.2011
 09.12.2013
+16.03.2015
 
 Inkrafttreten
 01.01.2006
@@ -1374,6 +1380,7 @@ Inkrafttreten
 01.02.2011
 01.01.2012
 01.07.2014
+01.01.2016
 
 Element
 Erlass
@@ -1400,6 +1407,7 @@ Titel 6.2
 §8
 § 3 Abs. 3
 § 46 Abs. 1
+§ 46 Abs. 3
 
 Änderung
 Erstfassung
@@ -1425,6 +1433,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -1452,3 +1461,4 @@ G 2011 25
 G 2011 25
 G 2011 290
 G 2014 25
+G 2015 253
