@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "511.2"
 title: "Zivilschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/7672/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2100"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 511.2
 
 Zivilschutzgesetz
-vom 13. September 2004 (Stand 1. Januar 2005)
+vom 13. September 2004 (Stand 1. Januar 2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf das Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz 1),
@@ -47,9 +47,9 @@ Bevölkerungs- und Zivilschutzgesetz (BZG; SR 520.1))
 SR 520.1 ff.
 3)
 Vgl. Art. 90 der Kantonsverfassung (KV; bGS 111.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 886
 2)
-
-886
 
 1
 
@@ -58,20 +58,20 @@ Art. 3
 
 Ausserrhodische Gesetzessammlung
 
-Departement Sicherheit und Justiz
+Departement Inneres und Sicherheit *
 
 1
 
-Das Departement Sicherheit und Justiz sorgt für die Einsatzbereitschaft der
-kantonalen Zivilschutzorganisation und bestimmt die personellen Besetzungen des Zivilschutzkommandos.
+Das Departement Inneres und Sicherheit sorgt für die Einsatzbereitschaft
+der kantonalen Zivilschutzorganisation und bestimmt die personellen Besetzungen des Zivilschutzkommandos. *
 2
 
 Es regelt die Zuständigkeiten und Aufgabenteilungen mit den Gemeinden
 und den Partnerorganisationen im Bevölkerungsschutz1).
 3
 
-Das Departement Sicherheit und Justiz ist die zuständige Behörde, wenn
-nicht im Gesetz eine abweichende Regelung vorgesehen ist. Es kann Aufgaben an das Amt für Militär und Bevölkerungsschutz delegieren.
+Das Departement Inneres und Sicherheit ist die zuständige Behörde, wenn
+nicht im Gesetz eine abweichende Regelung vorgesehen ist. Es kann Aufgaben an das Amt für Militär und Bevölkerungsschutz delegieren. *
 Art. 4
 
 Amt für Militär und Bevölkerungsschutz
@@ -154,7 +154,8 @@ Zivilschutzorganisation
 1
 
 Der Kanton errichtet eine kantonale Zivilschutzorganisation nach Massgabe des Bestandes an Schutzdienstpflichtigen, der hauptsächlichen Gefahren
-und Risiken sowie im Interesse einer wirksamen Aufgabenerfüllung und eines wirtschaftlichen Mitteleinsatzes zugunsten des Kantons und der Gemeinden.
+und Risiken sowie im Interesse einer wirksamen Aufgabenerfüllung und eines wirtschaftlichen Mitteleinsatzes zugunsten des Kantons und der
+Gemeinden.
 2
 
 Sie unterstützt die Gemeinden in ihren Aufgaben.
@@ -228,11 +229,11 @@ Aufgebot
 
 1
 
-Das Amt für Militär und Bevölkerungsschutz erlässt Aufgebote zur Katastrophen- und Nothilfe sowie für Instandstellungsarbeiten und Einsätze zugunsten der Gemeinschaft1). Für Einsätze bei besonderen und ausserordentlichen Lagen können Aufgebote kurzfristig auf Antrag des kantonalen
-Führungsstabes oder der Gemeindeführungsstäbe erfolgen.
+Das Amt für Militär und Bevölkerungsschutz erlässt Aufgebote zur Katastrophen- und Nothilfe sowie für Instandstellungsarbeiten und Einsätze zugunsten der Gemeinschaft1). Für Einsätze bei besonderen und ausserordentlichen Lagen können Aufgebote kurzfristig auf Antrag des kantonalen Führungsstabes oder der Gemeindeführungsstäbe erfolgen.
 2
 
-Das Zivilschutzkommando erlässt Aufgebote für die Aus- und Weiterbildung sowie für Wiederholungskurse.
+Das Zivilschutzkommando erlässt Aufgebote für die Aus- und Weiterbildung
+sowie für Wiederholungskurse.
 
 1)
 
@@ -284,7 +285,8 @@ Zivilschutzbauten
 1
 
 Die Eigentumsverhältnisse der bestehenden Zivilschutzanlagen und Bauten für Einsatzleitungen und Formationen sowie öffentliche Schutzräume
-bleiben bestehen. Bei neu zu erstellenden Bauten und Anlagen sind die Eigentumsverhältnisse vertraglich zu regeln.
+bleiben bestehen. Bei neu zu erstellenden Bauten und Anlagen sind die
+Eigentumsverhältnisse vertraglich zu regeln.
 2
 
 Wenn Anlagen und Einrichtungen dem Zweck des Zivilschutzes entfremdet
@@ -333,7 +335,9 @@ Der Kanton kann zur Unterstützung der Kantonspolizei für die Bewältigung
 von ausserordentlichen Lagen und von Grossanlässen eine bewaffnete Polizeiverstärkung einrichten.
 2
 
-Die Polizeiverstärkung wird aus Schutzdienstpflichtigen gebildet. Die Kantonspolizei trägt die Verantwortung für die fachliche Ausbildung und den Einsatz.
+Die Polizeiverstärkung wird aus Schutzdienstpflichtigen gebildet. Die
+Kantonspolizei trägt die Verantwortung für die fachliche Ausbildung und den
+Einsatz.
 3
 
 Die Kantonspolizei kann Angehörige der Polizeiverstärkung einsetzen für:
@@ -376,8 +380,7 @@ und kann Zusammenarbeits-Vereinbarungen eingehen.
 2
 
 Der Regierungsrat erlässt Ausführungsbestimmungen insbesondere zur
-Verantwortlichkeit, Organisation, Ausbildung und zu den Aufnahme- und
-Einsatzgrundsätzen des Teams.
+Verantwortlichkeit, Organisation, Ausbildung und zu den Aufnahme- und Einsatzgrundsätzen des Teams.
 Art. 17
 
 ABC-Dienst
@@ -435,8 +438,9 @@ Aufhebung bisherigen Rechts
 
 1
 
-Das Gesetz vom 25. April 1965 über die Einführung der Bundesvorschriften über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz1) sowie die Verordnung vom 16. Juni 1908 über den Zivilschutz und
-den Kulturgüterschutz2) werden aufgehoben.
+Das Gesetz vom 25. April 1965 über die Einführung der Bundesvorschriften
+über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz1)
+sowie die Verordnung vom 16. Juni 1908 über den Zivilschutz und den Kulturgüterschutz2) werden aufgehoben.
 2
 
 Die vorläufige Verordnung vom 16. Dezember 2003 zum Bevölkerungsund Zivilschutzgesetz3) wird aufgehoben.
@@ -465,3 +469,67 @@ Das Referendum ist unbenutzt abgelaufen.
 2)
 
 8
+
+Ausserrhodische Gesetzessammlung
+
+511.2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+
+Änderung
+Titel geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+9
+
+511.2
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+
+10
+
+Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+Titel geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
