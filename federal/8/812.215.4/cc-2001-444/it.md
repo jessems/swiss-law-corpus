@@ -4,8 +4,8 @@ sr: "812.215.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/444"
 title: "Ordinanza del 28 settembre 2001 sul personale dell'Istituto svizzero per gli agenti terapeutici"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20080701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/444/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-444-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per gli agenti terapeutici
 
 812.215.4
 
-del 28 settembre 2001 (Stato 1° luglio 2008)
+del 28 settembre 2001 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 2 della legge federale del 15 dicembre 20001
@@ -116,7 +116,7 @@ petenza ad altri collaboratori dell’Istituto.
 
 RS 220
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
 
 Art. 7
 
@@ -176,27 +176,37 @@ Disdetta dopo la scadenza del periodo di prova
 1 Il rapporto di lavoro a tempo indeterminato può essere disdetto per scritto e con
 
 preavviso di tre mesi per la fine di un mese.
-2 In casi fondati possono essere pattuiti contrattualmente termini di preavviso più
+1bis Per il direttore e gli altri membri di direzione il termine di disdetta è di sei mesi.5
+2 In
 
-lunghi.
-3 La risoluzione del contratto di lavoro da parte dell’Istituto presuppone motivi
-
-oggettivi, inerenti alla persona del collaboratore o all’organizzazione dell’Istituto.
-L’Istituto comunica al collaboratore i motivi della disdetta per scritto.
+casi motivati, per altre funzioni possono essere convenuti contrattualmente
+termini di disdetta più lunghi di quelli previsti al capoverso 1, ma non superiori a sei
+mesi.6
 
 3
 4
+5
+6
 
 Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
 (RU 2008 1919).
 Introdotto dal n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 1919).
+Introdotto dal n. I 3 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen.
+2016 (RU 2015 5019).
+Nuovo testo giusta il n. I 3 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1°
+gen. 2016 (RU 2015 5019).
 
 3
 
 812.215.4
-Art. 11
 
 Sostanze terapeutiche
+
+3 La risoluzione del contratto di lavoro da parte dell’Istituto presuppone motivi
+
+oggettivi, inerenti alla persona del collaboratore o all’organizzazione dell’Istituto.
+L’Istituto comunica al collaboratore i motivi della disdetta per scritto.
+Art. 11
 
 Misure in caso di ristrutturazioni
 
@@ -218,7 +228,7 @@ possano evitare casi di rigore.
 5 Se devono essere disdetti i contratti di lavoro di un’ingente quantità di persone,
 l’Istituto, d’intesa con gli interlocutori sociali, emana un piano sociale.
 
-Art. 125
+Art. 127
 
 Prestazioni in caso di pensionamento anticipato
 dovuto a ristrutturazioni
@@ -227,7 +237,7 @@ dovuto a ristrutturazioni
 
 hanno compiuto i 55 anni può essere versata una pensione di vecchiaia secondo il
 capoverso 2 e una pensione transitoria, integralmente finanziata dall’Istituto, secondo l’articolo 61 del regolamento della previdenza per gli impiegati e i beneficiari di
-pensioni della cassa di previdenza di Swissmedic6 (regolamento di previdenza
+pensioni della cassa di previdenza di Swissmedic8 (regolamento di previdenza
 Swissmedic).
 2 La pensione di vecchiaia è calcolata come la pensione di invalidità di cui
 all’articolo 57 del regolamento di previdenza Swissmedic.
@@ -241,25 +251,26 @@ Disdetta abusiva
 1 Se il contratto di lavoro è disdetto senza motivi oggettivi oppure abusivamente, la
 
 controparte può fare opposizione per scritto presso l’altra entro la scadenza del termine di disdetta.
-2 La disdetta è segnatamente abusiva se pronunciata:
-
-a.
-
-5
-6
+7
+8
 
 4
 
-per ragioni intrinseche alla personalità dell’impiegato, sempre che tali ragioni non siano connesse con il rapporto di lavoro e non lo pregiudichino in
-modo essenziale;
 Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
 (RU 2008 1919).
 Anschlussvertrag für das Vorsorgewerk Swissmedic vom 7. Dez. (contratto di affiliazione
 per la cassa di previdenza di Swissmedic del 7 dic. 2007, disponibile solo in tedesco)
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
 
 812.215.4
+
+2 La disdetta è segnatamente abusiva se pronunciata:
+
+a.
+
+per ragioni intrinseche alla personalità dell’impiegato, sempre che tali ragioni non siano connesse con il rapporto di lavoro e non lo pregiudichino in
+modo essenziale;
 
 b.
 
@@ -333,16 +344,15 @@ Risoluzione immediata
 1 Le parti contraenti possono in ogni tempo recedere immediatamente dal rapporto di
 
 lavoro per cause gravi. La risoluzione immediata deve essere motivata per scritto.
-2 È considerata causa grave, in particolare, ogni circostanza che non permetta per
-
-ragioni di buona fede di esigere da chi dà la disdetta che abbia a continuare nel contratto.
-
 5
 
 812.215.4
 
 Sostanze terapeutiche
 
+2 È considerata causa grave, in particolare, ogni circostanza che non permetta per
+
+ragioni di buona fede di esigere da chi dà la disdetta che abbia a continuare nel contratto.
 3 Nel caso di risoluzione immediata ingiustificata:
 
 a.
@@ -393,19 +403,21 @@ secondo una procedura di valutazione uniforme.
 2 Eccezionalmente, una funzione può essere retribuita con uno stipendio di base più
 
 elevato, se per la stessa sul mercato del lavoro sono assegnati stipendi sostanzialmente maggiori.
-Art. 18
-1 La
-
-Componente dello stipendio indipendente dalla prestazione
-
-componente dello stipendio indipendente dalla prestazione è determinata
-dall’età del collaboratore.
 
 6
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
+
+Art. 18
 
 812.215.4
+
+Componente dello stipendio indipendente dalla prestazione
+
+1 La
+
+componente dello stipendio indipendente dalla prestazione è determinata
+dall’età del collaboratore.
 
 2 La componente dello stipendio indipendente dalla prestazione è adeguata ogni
 
@@ -464,7 +476,6 @@ Può prevedere regolamentazioni differenziate a seconda delle fasce di stipendio
 3 Prima di decidere sulla compensazione del rincaro e su altre misure salariali, la
 
 Direzione consulta le associazioni del personale.
-
 7
 
 812.215.4
@@ -493,7 +504,7 @@ prevista per il parto. Le restanti settimane sono prese immediatamente dopo il p
 5 Le prestazioni assicurative sono computate alla continuazione del versamento dello
 
 stipendio.
-Art. 23a7
+Art. 23a9
 
 Misure in caso di impedimento al lavoro
 
@@ -502,13 +513,13 @@ Misure in caso di impedimento al lavoro
 l’Istituto esamina tutte le possibilità sensate e ragionevolmente esigibili per reintegrare l’interessato nel processo di lavoro.
 2 L’Istituto coinvolge i servizi competenti nei suoi accertamenti.
 
-Art. 248
+Art. 2410
 
 Previdenza professionale
 
 1 I collaboratori sono assicurati secondo le disposizioni della legge del 20 dicembre
 
-20069 su PUBLICA e la sezione 4b della legge del 24 marzo 200010 sul personale
+200611 su PUBLICA e la sezione 4b della legge del 24 marzo 200012 sul personale
 federale contro le conseguenze economiche di età, invalidità e decesso.
 2 Lo stipendio determinante per l’assicurazione corrisponde allo stipendio secondo
 
@@ -516,10 +527,10 @@ gli articoli 16–19 e la compensazione del rincaro secondo l’articolo 22. Non
 assicurati gli assegni di custodia di cui all’articolo 20, i premi di cui all’articolo 21 e
 le indennità di cui all’articolo 36.
 
-7
-8
 9
 10
+11
+12
 
 8
 
@@ -529,9 +540,9 @@ Nuovo testo giusta il n. I dell’O del 9 apr. 2008, in vigore dal 1° lug. 2008
 RS 172.222.1
 RS 172.220.1
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
 
-Art. 24a11
+Art. 24a13
 
 812.215.4
 
@@ -547,7 +558,7 @@ lingue ufficiali devono essere rappresentati in modo adeguato.
 3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
 
 sione della Cassa di PUBLICA.
-Art. 24b12
+Art. 24b14
 
 Pensione transitoria
 
@@ -586,8 +597,8 @@ Pentecoste, 1° agosto, dal 24 al 26 dicembre e 31 dicembre.
 
 relazione con le responsabilità genitoriali e altri obblighi familiari.
 
-11
-12
+13
+14
 
 Introdotto dal n. 2 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
 cassa di previdenza della Confederazione (RS 172.220.141).
@@ -665,7 +676,7 @@ scopo del trattamento, il detentore della collezione di dati è tenuto a rettifi
 distruggerli immediatamente.
 10
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
 
 812.215.4
 
@@ -726,9 +737,9 @@ persona interessata non ha dato il consenso scritto per una proroga del termine 
 d’Istituto può prorogare i termini di cui al capoverso 4.
 6 Una volta scaduto il termine di conservazione, è applicabile la procedura di cui
 
-all’articolo 21 della legge federale del 19 giugno 199213 sulla protezione dei dati
+all’articolo 21 della legge federale del 19 giugno 199215 sulla protezione dei dati
 (LPD).
-13
+15
 
 RS 235.1
 
@@ -742,12 +753,12 @@ Sostanze terapeutiche
 
 sono restituiti ai candidati al termine della procedura di selezione, sempre che non
 sia stato convenuto altrimenti. Possono essere conservati più a lungo se sono necessari al trattamento dei ricorsi secondo l’articolo 13 capoverso 2 della legge federale
-del 24 marzo 199514 sulla parità dei sessi.
+del 24 marzo 199516 sulla parità dei sessi.
 Art. 31
 
 Accesso ai dati con la procedura di richiamo
 
-Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD15 e dei profili della personalità di cui all’articolo 3 lettera d LPD,
+Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD17 e dei profili della personalità di cui all’articolo 3 lettera d LPD,
 può essere previsto l’accesso ai dati con la procedura di richiamo per:
 a.
 
@@ -791,15 +802,15 @@ se la persona interessata ha dato il suo consenso. Se manca il consenso della pe
 interessata, l’autorizzazione per la trasmissione di dati concernenti la salute può
 essere rilasciata dall’Istituto.
 
-14
-15
+16
+17
 
 12
 
 RS 151.1
 RS 235.1
 
-Personale dell’Istituto svizzero degli agenti terapeutici
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
 
 812.215.4
 
@@ -808,8 +819,39 @@ Art. 34
 
 Obbligo di diligenza e di fedeltà
 
-I collaboratori hanno l’obbligo di eseguire con diligenza i compiti loro affidati e di
+1 I collaboratori hanno l’obbligo di eseguire con diligenza i compiti loro affidati e di
+
 tutelare in buona fede e coscienza gli interessi legittimi dell’Istituto.
+2I
+
+collaboratori impiegati si comportano e si esprimono in modo da tutelare
+l’immagine e la credibilità dell’Istituto e si astengono da qualsiasi comportamento o
+dichiarazione compromettenti. Evitano i conflitti tra i propri interessi e quelli
+dell’Istituto o, qualora non possano essere evitati, li rendono noti.18
+
+3 L’Istituto emana un codice di comportamento.19
+
+Art. 34a20
+
+Assunzione presso un’azienda titolare di un’autorizzazione
+d’esercizio secondo la legge sugli agenti terapeutici
+
+1 Se
+
+i collaboratori dell’Istituto vengono assunti presso un’azienda titolare di
+un’autorizzazione d’esercizio secondo gli articoli 5 e 18 della legge sugli agenti
+terapeutici, devono informarne l’Istituto al più tardi al momento della conclusione
+del contratto o dell’accettazione di un mandato.
+
+2 L’Istituto
+
+può adottare misure per evitare conflitti d’interesse, in particolare
+l’attribuzione a un’altra funzione, la ricusazione o la sospensione dal servizio.
+
+3 Il direttore è sospeso dal servizio durante il termine di disdetta, se dopo questo
+
+termine svolgerà un’attività presso un’azienda titolare di un’autorizzazione
+d’esercizio secondo gli articoli 5 e 18 della legge sugli agenti terapeutici.
 Art. 35
 
 Tempo di lavoro
@@ -831,6 +873,23 @@ del lavoro straordinari che hanno ordinato o autorizzato.
 
 stabilite per le persone impiegate a tempo pieno o a tempo parziale, ma che non
 oltrepassano il limite legale massimo di 45 ore settimanali di lavoro. Si ha lavoro
+18
+19
+20
+
+Introdotto dal n. I 3 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen.
+2016 (RU 2015 5019).
+Introdotto dal n. I 3 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen.
+2016 (RU 2015 5019).
+Introdotto dal n. I 3 dell’O del 25 nov. 2015 sul periodo di attesa, in vigore dal 1° gen.
+2016 (RU 2015 5019).
+
+13
+
+812.215.4
+
+Sostanze terapeutiche
+
 straordinario quando il limite legale massimo di 45 ore settimanali fissato è superato.
 All’anno sono ammesse al massimo 170 ore di lavoro straordinario.
 3 Le ore straordinarie vanno compensate con tempo libero di durata equivalente.
@@ -862,13 +921,6 @@ obbligo sussiste anche dopo la cessazione del rapporto di lavoro.
 2 Su tali affari gli impiegati possono deporre come testimoni, parti o periti giudiziari,
 
 solo previa autorizzazione del servizio competente.
-
-13
-
-812.215.4
-
-Sostanze terapeutiche
-
 3 L’autorizzazione può essere negata soltanto per interessi pubblici o privati prepon-
 
 deranti.
@@ -897,7 +949,14 @@ attività a favore di terzi, esercitate grazie al rapporto di lavoro.
 3 Sono vietati l’esercizio di una funzione ufficiale per uno Stato estero nonché
 
 l’accettazione di titoli e insegne cavalleresche da parte di autorità estere.
+
+14
+
+Personale dell’Istituto svizzero per gli agenti terapeutici. O
+
 Art. 41
+
+812.215.4
 
 Obbligo di ricusazione
 
@@ -931,31 +990,21 @@ Responsabilità e perseguimento penale
 
 1 La responsabilità e il perseguimento penale sono retti dalla legge del 14 marzo
 
-195816 sulla responsabilità.
+195821 sulla responsabilità.
 2 Qualora
 
 l’Istituto sia obbligato a sporgere denuncia penale, richiede l’autorizzazione necessaria al Dipartimento federale di giustizia e polizia.
 
-16
-
-14
-
-RS 170.32
-
-Personale dell’Istituto svizzero degli agenti terapeutici
-
-812.215.4
-
 Capitolo 5: Protezione giuridica
 Art. 43
 
-Procedura17
+Procedura22
 
 1 Se in caso di lite le parti non si accordano l’Istituto emette una decisione formale in
 
 merito. La competenza spetta al direttore, per i membri della Direzione al Consiglio
 d’Istituto.
-2 e 3 …18
+2 e 3 …23
 
 Art. 44
 
@@ -964,6 +1013,12 @@ Prescrizione e perenzione
 1 Le pretese derivanti dal rapporto di lavoro, indipendentemente dalla data della sua
 
 cessazione, si prescrivono:
+
+21
+22
+
+23
+
 a.
 
 in generale, in cinque anni dall’esigibilità della pretesa;
@@ -973,6 +1028,20 @@ b.
 conformemente alle disposizioni di diritto penale, in quanto la pretesa si
 fondi su una fattispecie penale per la quale è prevista una prescrizione più
 lunga.
+
+RS 170.32
+Nuovo testo giusta il n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+
+15
+
+812.215.4
+
+Sostanze terapeutiche
 
 2 Le pretese di cui agli articoli 13 capoverso 3 e 15 capoverso 4 si estinguono se non
 
@@ -998,29 +1067,12 @@ rigore.
 2 Per il versamento di premi di fedeltà gli anni di servizio riconosciuti secondo il
 
 diritto anteriore sono computati come anni d’impiego presso l’Istituto.
-
-17
-
-18
-
-Nuovo testo giusta il n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Abrogati dal n. II 79 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-
-15
-
-812.215.4
-Art. 46a19
-
-Sostanze terapeutiche
+Art. 46a24
 
 Disposizione transitoria della modifica del 9 aprile 2008
 
 Durante un periodo transitorio di cinque anni dall’entrata in vigore integrale della
-legge del 20 dicembre 200620 su PUBLICA l’Istituto assume, indipendentemente
+legge del 20 dicembre 200625 su PUBLICA l’Istituto assume, indipendentemente
 dallo stipendio determinante, la metà dei costi per il finanziamento della pensione
 transitoria di cui all’articolo 24b.
 Art. 47
@@ -1029,8 +1081,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-19
-20
+24
+25
 
 16
 
