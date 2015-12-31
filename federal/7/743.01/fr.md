@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Loi fédérale du 23 juin 2006 sur les installations à câbles transportant des personnes (Loi sur les installations à câbles, LICa)"
 short: "LICa"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20130701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les installations à câbles transportant des personnes*
 (Loi sur les installations à câbles, LICa)
-du 23 juin 2006 (Etat le 1er juillet 2013)
+du 23 juin 2006 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,
@@ -81,7 +81,7 @@ FF 2005 827
 
 743.01
 
-Téléphériques et funiculaires
+Installation à câbles
 
 Art. 3
 
@@ -152,7 +152,7 @@ Nouvelle expression selon le ch. II 18 de la loi du 20 mars 2009 sur la réforme
 chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517). Il a été tenu compte de cette mod. dans tout le texte.
 
-Loi sur les installations à câbles
+L sur les installations à câbles
 
 743.01
 
@@ -169,9 +169,9 @@ Art. 6
 
 Evaluation des aspects sécuritaires
 
-1 L’autorité évalue, dans le cadre des procédures d’approbation, les aspects sécuritai-
+1 L’autorité évalue, dans le cadre des procédures d’approbation, les aspects sécuri-
 
-res en fonction des risques et sur la base de rapports de sécurité ou de sondages.
+taires en fonction des risques et sur la base de rapports de sécurité ou de sondages.
 2 Elle établit les points pour lesquels le requérant doit fournir des expertises de
 
 sécurité.
@@ -216,7 +216,7 @@ cation des données.
 
 743.01
 
-Téléphériques et funiculaires
+Installation à câbles
 
 Section 2
 Construction d’installations à câbles soumises à concession fédérale
@@ -282,7 +282,7 @@ ments requis.
 art. 64]. Voir actuellement la loi du 20 mars 2009 (RS 745.1).
 RS 151.3
 
-Loi sur les installations à câbles
+L sur les installations à câbles
 
 Art. 12
 
@@ -355,15 +355,15 @@ RS 172.010
 
 743.01
 
-Téléphériques et funiculaires
+Installation à câbles
 
 Art. 16
 
 Droit applicable
 
 La procédure d’approbation des plans est régie subsidiairement par la loi fédérale du
-20 décembre 1957 sur les chemins de fer10 et par la loi fédérale du 20 juin 1930 sur
-l’expropriation11.
+20 décembre 1957 sur les chemins de fer (LCdF)10 et par la loi fédérale du 20 juin
+1930 sur l’expropriation11.
 
 Section 3
 
@@ -429,7 +429,7 @@ Le titulaire de l’autorisation d’exploiter est responsable de la sécurité 
 RS 742.101
 RS 711
 
-Loi sur les installations à câbles
+L sur les installations à câbles
 
 Art. 18a12
 
@@ -437,21 +437,16 @@ Art. 18a12
 
 Droit applicable
 
-La loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)13 s’applique par
-analogie:
+La LCdF13 s’applique par analogie:
 a.
 
 aux enquêtes indépendantes en cas d’accident (art. 15, LCdF);
 
 b.
 
-au financement de l’infrastructure (art. 49 à 57, LCdF);
+au financement de l’infrastructure (art. 49 à 57, LCdF).
 
-c.
-
-à l’exercice par le personnel d’activités déterminantes pour la sécurité
-(art. 81 à 85 et 87 à 88a, LCdF).
-
+c.14 …
 Art. 19
 
 Démantèlement de l’installation
@@ -463,11 +458,12 @@ Section 4
 
 Responsabilité et assurance obligatoire
 
-Art. 2014
+Art. 2015
 
 Responsabilité
 
-Les art. 40b à 40f de la loi du 20 décembre 1957 sur les chemins de fer15 s’appliquent à la responsabilité de l’exploitant d’une installation de transport à câbles.
+Les art. 40b à 40f de la LCdF16 s’appliquent à la responsabilité de l’exploitant d’une
+installation de transport à câbles.
 Art. 21
 
 Assurance obligatoire
@@ -486,6 +482,7 @@ couvrir sa responsabilité civile.
 13
 14
 15
+16
 
 a.
 
@@ -502,11 +499,14 @@ personne tenue de réparer le dommage, à savoir:
 c.
 
 les prétentions découlant de dommages causés à des biens transportés.
+
 Introduit par le ch. II 18 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2
 (RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon le ch. I 6 de la LF du
 16 mars 2012 sur la deuxième partie de la réforme des chemins de fer 2, en vigueur
 depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 RS 742.101
+Abrogée par le ch. 4 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3205; FF 2013 6441).
 Nouvelle teneur selon le ch. I 4 de la LF du 19 déc. 2008 sur les mod. du droit des
 transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
 RS 742.101
@@ -515,7 +515,7 @@ RS 742.101
 
 743.01
 
-Téléphériques et funiculaires
+Installation à câbles
 
 3 Les contrats d’assurance responsabilité civile et leurs avenants doivent être com-
 
@@ -573,53 +573,250 @@ lui prête gratuitement assistance lors de ses contrôles.
 
 8
 
-Loi sur les installations à câbles
-
-Section 6
+L sur les installations à câbles
 
 743.01
 
-Dispositions pénales
+Section 5a17
+Activités déterminantes pour la sécurité dans le domaine des transports
+à câbles
+Art. 24a
 
-Art. 25
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une amende
+Incapacité d’assurer le service
 
-quiconque, intentionnellement:16
+Toute personne qui n’est pas en état de fournir l’effort physique et mental nécessaire
+parce qu’elle est sous l’influence de l’alcool, de stupéfiants, de médicaments, ou
+pour toute autre raison, est considérée comme étant dans l’incapacité d’assurer le
+service et ne peut exercer aucune activité déterminante pour la sécurité dans le
+domaine des transports à câbles pendant la durée de cette incapacité.
+Art. 24b
+
+Constatation de l’incapacité d’assurer le service
+
+1 Les personnes qui exercent une activité déterminante pour la sécurité dans le
+
+domaine des transports à câbles peuvent être soumises à un alcootest.
+2 Lorsque la personne concernée donne des signes d’incapacité d’assurer le service
+
+et que ceux-ci ne s’expliquent pas ou seulement partiellement par l’influence de
+l’alcool, elle peut être soumise à d’autres tests préalables, notamment à des analyses
+d’urine, de salive, de sueur, de cheveux et d’ongles.
+3 Il y a lieu d’ordonner une prise de sang si la personne:
+
 a.
 
-construit ou fait construire une installation à câbles sans disposer de
-l’approbation des plans nécessaire ou en contradiction avec celle-ci (art. 9);
-ou, si l’installation n’est pas soumise au régime de la concession fédérale,
-sans disposer de l’autorisation cantonale on en contradiction avec celle-ci;
+présente des signes d’incapacité d’assurer le service; ou
 
 b.
 
-exploite ou fait exploiter une installation à câbles sans disposer d’une autorisation d’exploiter (art. 17) ou en contradiction avec celle-ci;
+refuse de se soumettre à l’alcootest, s’y soustrait ou le fait échouer.
+
+4 Lorsque des raisons majeures l’imposent, la prise de sang peut être effectuée contre
+
+la volonté de la personne soupçonnée d’incapacité d’assurer le service. D’autres
+moyens de preuves sont réservés.
+Art. 24c
+
+Interdiction d’exercer des activités déterminantes pour la sécurité
+
+Si une personne qui exerce une activité déterminante pour la sécurité dans le
+domaine des transports à câbles se trouve dans un état qui exclut l’exercice de ladite
+activité en toute sécurité, l’activité doit lui être interdite aussi longtemps que nécessaire.
+Art. 24d
+
+Compétences
+
+Ont compétence pour ordonner et exécuter les mesures visées aux art. 24a et 24b:
+
+17
+
+a.
+
+les personnes ou les unités d’entreprise désignées par les entreprises de
+transport à câbles;
+
+b.
+
+les autorités déclarées compétentes par les cantons;
 
 c.
 
-contrevient à son devoir de diligence (art. 18) ou à son obligation d’annoncer
-(art. 24, al. 1) ou de collaborer (art. 24, al. 2);
+l’OFT;
+
+Introduite par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+9
+
+743.01
+d.
+
+Installation à câbles
+
+la police des transports si elle est mandatée par les organes compétents selon
+les let. a à c.
+
+Art. 24e
+
+Dispositions d’exécution
+
+1 Le Conseil fédéral:
+
+a.
+
+détermine la concentration d’alcool dans le sang à partir de laquelle, indépendamment d’autres preuves et de la résistance individuelle à l’alcool,
+l’incapacité d’assurer le service aux termes de l’art. 24a est présumée (état
+d’ébriété) et la concentration à partir de laquelle elle est caractérisée;
+
+b.
+
+peut déterminer la concentration d’autres substances diminuant la capacité
+d’assurer le service à partir de laquelle, indépendamment d’autres preuves et
+de la résistance individuelle, l’incapacité d’assurer le service aux termes de
+l’art. 24a est présumée;
+
+c.
+
+édicte des dispositions sur les tests préalables (art. 24b, al. 2), la procédure à
+suivre pour l’alcootest et la prise de sang, l’évaluation de ces tests et
+l’examen médical supplémentaire de la personne présumée dans l’incapacité
+d’assurer le service;
 
 d.
 
-contrevient à une disposition d’exécution dont la violation est déclarée
-punissable par le Conseil fédéral;
+peut prescrire que, pour constater une toxicodépendance diminuant la capacité d’assurer le service d’une personne, les prélèvements mentionnés à
+l’art. 24b, al. 2 et 3, fassent l’objet d’une analyse;
 
 e.
 
-ne se conforme pas à une décision fondée sur la présente loi ou une disposition d’exécution qui lui a été signifiée sous la menace de la peine prévue au
-présent article.
+détermine les exigences personnelles, techniques et organisationnelles auxquelles doivent satisfaire les personnes et les unités d’entreprise désignées à
+l’art. 24d, let. a.
+
+2 Il définit les activités déterminantes pour la sécurité dans le domaine des transports
+
+à câbles.
+
+Section 6
+
+Dispositions pénales
+
+Art. 2518
+
+Délits
+
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une amende
+
+quiconque, de manière intentionnelle:
+
+18
+
+10
+
+a.
+
+construit ou fait construire une installation à câbles sans disposer de l’approbation des plans nécessaire ou en contradiction avec celle-ci (art. 9) ou, si
+l’installation n’est pas soumise au régime de la concession fédérale, sans
+disposer de l’autorisation cantonale ou en contradiction avec celle-ci;
+
+b.
+
+exploite ou fait exploiter une installation à câbles sans disposer d’une autorisation d’exploiter (art. 17) ou en contradiction avec celle-ci.
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+L sur les installations à câbles
+
+743.01
 
 2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
 
-amende au plus.17
-3 La poursuite et le jugement des infractions selon la présente loi incombent aux
+amende au plus.
+Art. 25a19
 
+Contraventions
+
+1 Est puni, sur plainte, d’une amende quiconque, intentionnellement ou par négli-
+
+gence, contrevient à son devoir de diligence (art. 18) ou à son obligation d’annoncer
+(art. 24, al. 1) ou de collaborer (art. 24, al. 2).
+2 Le
+
+Conseil fédéral peut déclarer punissables les infractions aux dispositions
+d’exécution.
+Art. 25b20
+
+Exercice d’une activité déterminante pour la sécurité dans un état
+d’incapacité d’assurer le service
+
+1 Quiconque exerce en état d’ébriété une activité déterminante pour la sécurité dans
+
+le domaine des transports à câbles est puni d’une amende. La sanction est une peine
+privative de liberté de trois ans au plus ou une peine pécuniaire si la concentration
+d’alcool dans le sang est caractérisée.
+2 Quiconque est dans l’incapacité d’assurer le service au sens de l’art. 24a, parce
+
+qu’il est sous l’influence de stupéfiants ou de médicaments ou pour d’autres raisons
+et exerce dans cet état une activité déterminante pour la sécurité dans le domaine des
+transports à câbles est puni d’une peine privative de liberté de trois ans au plus ou
+d’une peine pécuniaire.
+3 Tout supérieur qui provoque intentionnellement un des actes visés aux al. 1 et 2 ou
+
+ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
+Art. 25c21
+
+Entrave aux mesures de constatation de l’incapacité d’assurer
+le service
+
+1 Quiconque exerce une activité déterminante pour la sécurité dans le domaine des
+
+transports à câbles et s’oppose ou se soustrait à une prise de sang, à un alcootest ou à
+tout autre examen préliminaire régi par le Conseil fédéral, ces mesures étant ordonnées ou devant l’être selon toute vraisemblance, ou s’oppose ou se soustrait à un
+examen médical supplémentaire ou entrave l’une ou l’autre de ces mesures est puni
+d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+2 Tout supérieur qui provoque intentionnellement un des actes visés à l’al. 1 ou ne
+
+fait pas tout son possible pour l’empêcher est puni des mêmes peines.
+
+19
+20
+21
+
+Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+11
+
+743.01
+
+Installation à câbles
+
+Art. 25d22
+
+Poursuite d’office
+
+Les actes punissables en vertu du code pénal23 sont poursuivis d’office lorsqu’ils
+sont commis contre les personnes suivantes dans l’exercice de leurs fonctions:
+a.
+
+les employés des entreprises de transport à câbles titulaires d’une autorisation au sens de l’art. 3, al. 1 ou 2 de la présente loi ou disposant d’une concession ou d’une autorisation au sens des art. 6 à 8 de la loi du 20 mars 2009
+sur le transport de voyageurs24;
+
+b.
+
+les personnes qui sont chargées d’une tâche à la place des employés visés à
+la let. a.
+
+Art. 25e25
+
+Poursuite pénale
+
+La poursuite et le jugement des infractions selon la présente loi incombent aux
 cantons.
-4 Les jugements et les ordonnances de non-lieu sont communiqués immédiatement
-
-en expédition intégrale au Ministère public de la Confédération.
 
 Section 7
 
@@ -630,11 +827,6 @@ Art. 26
 Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution après avoir entendu les cantons et les milieux intéressés. Il édicte en outre des dispositions concernant:
-
-16
-
-17
-
 a.
 
 la planification, la construction, l’exploitation et la surveillance des installations à câbles;
@@ -644,19 +836,7 @@ b.
 la procédure de vérification de la conformité des installations à câbles, des
 sous-systèmes et des composants de sécurité aux exigences essentielles;
 
-Nouvelle teneur selon le ch. I 6 de la LF du 16 mars 2012 sur la deuxième partie de la
-réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
-2013 1603; FF 2011 857).
-Nouvelle teneur selon le ch. I 6 de la LF du 16 mars 2012 sur la deuxième partie de la
-réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,
-2013 1603; FF 2011 857).
-
-9
-
-743.01
 c.
-
-Téléphériques et funiculaires
 
 la procédure de reconnaissance des services indépendants chargés d’effectuer les évaluations de conformité.
 
@@ -676,7 +856,26 @@ Art. 28
 Modification du droit en vigueur
 
 Les modifications du droit en vigueur sont réglées en annexe.
+
+22
+23
+24
+25
+
+12
+
+Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+RS 311.0
+RS 745.1
+Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+L sur les installations à câbles
+
 Art. 29
+
+743.01
 
 Dispositions transitoires
 
@@ -694,31 +893,26 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200718
+Date de l’entrée en vigueur: 1er janvier 200726
 
-18
-
-10
+26
 
 ACF du 21 déc. 2006
 
-Loi sur les installations à câbles
+13
 
 743.01
+
+Installation à câbles
+
 Annexe
 (art. 28)
 
 Modification du droit en vigueur
-…19
+…27
 
-19
+27
+
+14
 
 Les mod. peuvent être consultées au RO 2006 5753.
-
-11
-
-743.01
-
-12
-
-Téléphériques et funiculaires

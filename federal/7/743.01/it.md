@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Legge federale del 23 giugno 2006 sugli impianti a fune adibiti al trasporto di persone (Legge sugli impianti a fune, LIFT)"
 short: "LIFT"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20130701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.01
 
 (Legge sugli impianti a fune, LIFT)
-del 23 giugno 2006 (Stato 1° luglio 2013)
+del 23 giugno 2006 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87 della Costituzione federale1;
@@ -146,7 +146,7 @@ mod. é tenuto conto in tutto il presente testo.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Legge sugli impianti a fune
+L sugli impianti a fune
 
 743.01
 
@@ -275,7 +275,7 @@ documenti richiesti.
 Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
 RS 151.3
 
-Legge sugli impianti a fune
+L sugli impianti a fune
 
 Art. 12
 
@@ -358,7 +358,7 @@ Art. 16
 Diritto applicabile
 
 La procedura di approvazione dei piani è retta, in subordine, dalla legge federale del
-20 dicembre 195711 sulle ferrovie e dalla legge federale del 20 giugno 193012
+20 dicembre 195711 sulle ferrovie (Lferr) e dalla legge federale del 20 giugno 193012
 sull’espropriazione.
 
 Sezione 3: Esercizio
@@ -422,7 +422,7 @@ garantirne la sicurezza in ogni momento.
 RS 742.101
 RS 711
 
-Legge sugli impianti a fune
+L sugli impianti a fune
 
 Art. 18a13
 
@@ -430,7 +430,7 @@ Art. 18a13
 
 Diritto applicabile
 
-La legge federale del 20 dicembre 195714 sulle ferrovie (Lferr) si applica per analogia a:
+La Lferr14 si applica per analogia a:
 a.
 
 l’inchiesta indipendente in caso di incidenti (art. 15 Lferr);
@@ -439,11 +439,7 @@ b.
 
 il finanziamento dell’infrastruttura (art. 49–57 Lferr);
 
-c.
-
-l’esercizio da parte del personale di attività rilevanti per la sicurezza
-(art. 81–85, 87–88a Lferr).
-
+c.15 ...
 Art. 19
 
 Smantellamento dell’impianto a fune
@@ -453,12 +449,12 @@ smantellato a spese del proprietario. L’autorità competente decide in qual mi
 dev’essere ripristinato lo stato anteriore.
 
 Sezione 4: Responsabilità e obbligo di assicurazione
-Art. 2015
+Art. 2016
 
 Responsabilità
 
 La responsabilità del gestore di un impianto a fune è retta dagli articoli 40b–40f
-della legge federale del 20 dicembre 195716 sulle ferrovie.
+Lferr17.
 Art. 21
 
 Obbligo di assicurazione
@@ -474,6 +470,7 @@ dall’autorità di sorveglianza sulle assicurazioni.
 14
 15
 16
+17
 
 a.
 
@@ -489,11 +486,14 @@ le pretese derivanti da danni materiali subiti dai seguenti congiunti della pers
 c.
 
 le pretese derivanti da danni materiali alle cose trasportate.
+
 Introdotto dal n. II 18 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2
 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 6 della LF del
 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013
 (RU 2012 5619, 2013 1603; FF 2011 823).
 RS 742.101
+Abrogata dal n. 4 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
 Nuovo testo giusta il n. I 4 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
 in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
 RS 742.101
@@ -555,53 +555,247 @@ presentare tutta la documentazione. Deve concedere all’autorità di vigilanza 
 accesso a tutte le parti dell’impianto a fune e coadiuvarla a titolo gratuito nelle
 attività di esame e di controllo.
 
-Sezione 6: Disposizioni penali
-Art. 25
-1 Chiunque, intenzionalmente:
-
-a.
-
 8
 
-costruisce o fa costruire un impianto a fune senza la necessaria approvazione
-dei piani (art. 9) o in violazione della stessa o, se si tratta d’impianto a fune
-
-Legge sugli impianti a fune
+L sugli impianti a fune
 
 743.01
 
-non soggetto a concessione federale, senza la necessaria autorizzazione cantonale o in violazione della stessa;
+Sezione 5a:18
+Attività rilevanti per la sicurezza nel settore degli impianti a fune
+Art. 24a
+
+Inidoneità a prestare servizio
+
+Chi sotto l’influsso di alcol, stupefacenti o medicamenti o per altri motivi non
+dispone della necessaria capacità fisica e mentale è inidoneo a prestare servizio e nel
+periodo in questione non può svolgere attività rilevanti per la sicurezza nel settore
+degli impianti a fune.
+Art. 24b
+
+Accertamento dell’inidoneità a prestare servizio
+
+1 Le persone che svolgono un’attività rilevante per la sicurezza nel settore degli
+
+impianti a fune possono essere sottoposte a un’analisi alcolemica dell’alito.
+2 Se palesa indizi di inidoneità a prestare servizio che non vanno o non vanno uni-
+
+camente ricondotti all’influsso dell’alcol, la persona interessata può essere sottoposta ad altri esami preliminari, segnatamente all’esame dell’urina, della saliva, del
+sudore, dei capelli e delle unghie.
+3 È ordinata una prova del sangue se:
+
+a.
+
+vi sono indizi di inidoneità a prestare servizio; o
+
 b.
 
-gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
-(art. 17) o in violazione della stessa;
+la persona interessata si oppone o si sottrae all’esecuzione dell’analisi alcolemica dell’alito o vanifica lo scopo di questa misura.
+
+4 Per motivi gravi la prova del sangue può essere effettuata anche contro la volontà
+della persona sospettata di non essere idonea a prestare servizio. Sono fatti salvi altri
+mezzi di prova.
+
+Art. 24c
+
+Divieto di svolgere attività rilevanti per la sicurezza
+
+Se una persona che svolge un’attività rilevante per la sicurezza nel settore degli
+impianti a fune si trova in uno stato che esclude l’esercizio sicuro di tale attività,
+gliene deve essere vietato l’esercizio fintanto che è necessario.
+Art. 24d
+
+Competenze
+
+L’ordine e l’esecuzione di misure secondo gli articoli 24a e 24b competono:
+
+18
+
+a.
+
+alle persone o unità aziendali designate dalle imprese di trasporto a fune;
+
+b.
+
+alle autorità dichiarate competenti dai Cantoni;
 
 c.
 
-contravviene all’obbligo di diligenza (art. 18), all’obbligo di notifica (art. 24
-cpv. 1) o all’obbligo di collaborazione (art. 24 cpv. 2);
+all’UFT;
 
 d.
 
-contravviene a una prescrizione d’esecuzione la cui violazione è dichiarata
-punibile dal Consiglio federale;
+alla polizia dei trasporti, se ne è incaricata dagli organi competenti secondo
+le lettere a–c.
+
+Introdotta dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+
+9
+
+743.01
+
+Funivie e funicolari
+
+Art. 24e
+
+Disposizioni di esecuzione
+
+1 Il Consiglio federale:
+
+a.
+
+fissa l’alcolemia a contare dalla quale, indipendentemente da altre prove e
+dal grado individuale di sopportabilità dell’alcol, si ammette l’inidoneità a
+prestare servizio ai sensi dell’articolo 24a (stato di ebrietà) e stabilisce quale
+alcolemia è considerata qualificata;
+
+b.
+
+può fissare, per altre sostanze che diminuiscono l’idoneità a prestare servizio, la concentrazione nel sangue a contare dalla quale, indipendentemente
+da altre prove e dal grado individuale di sopportabilità, si ammette l’inidoneità a prestare servizio ai sensi dell’articolo 24a;
+
+c.
+
+emana prescrizioni concernenti gli esami preliminari (art. 24b cpv. 2), la
+procedura per l’analisi alcolemica dell’alito e la prova del sangue, la valutazione di queste analisi e l’ulteriore visita medica della persona sospettata di
+non essere idonea a prestare servizio;
+
+d.
+
+può prescrivere che per l’accertamento di una dipendenza che riduce l’idoneità a prestare servizio siano valutati gli esami effettuati secondo l’articolo 24b capoversi 2 e 3;
 
 e.
 
-contravviene a una decisione intimatagli in virtù della presente legge o di
-una prescrizione d’esecuzione e sotto comminatoria di una pena ai sensi del
-presente articolo
+stabilisce le esigenze in materia di personale, tecniche e organizzative concernenti le persone e le unità aziendali designate secondo l’articolo 24d
+lettera a.
 
-è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.17
+2 Il Consiglio federale definisce le attività rilevanti per la sicurezza nel settore degli
+
+impianti a fune.
+
+Sezione 6: Disposizioni penali
+Art. 2519
+
+Delitti
+
+1 È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiun-
+
+que, intenzionalmente:
+a.
+
+costruisce o fa costruire un impianto a fune senza la necessaria approvazione
+dei piani (art. 9) o in violazione della stessa o, se si tratta d’impianto a fune
+non soggetto a concessione federale, senza la necessaria autorizzazione
+cantonale o in violazione della stessa;
+
+b.
+
+gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
+(art. 17) o in violazione della stessa.
+
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
-quote giornaliere.18
-3 Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai Can-
+quote giornaliere.
 
-toni.
-4 Le sentenze e i decreti di abbandono devono essere trasmessi senza indugio, in
+19
 
-copia integrale, al Ministero pubblico della Confederazione.
+10
+
+Nuovo testo giusta il n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+
+L sugli impianti a fune
+
+Art. 25a20
+
+743.01
+
+Contravvenzioni
+
+1 A querela di parte, è punito con la multa chiunque, intenzionalmente o per negli-
+
+genza, contravviene all’obbligo di diligenza (art. 18), all’obbligo di notifica (art. 24
+cpv. 1) o all’obbligo di collaborazione (art. 24 cpv. 2).
+2 Il
+
+Consiglio federale può dichiarare punibili le violazioni delle disposizioni
+d’esecuzione.
+Art. 25b21
+
+Svolgimento di un’attività rilevante per la sicurezza in uno stato
+non idoneo a prestare servizio
+
+1 Chiunque in stato di ebrietà svolge un’attività rilevante per la sicurezza nel settore
+
+degli impianti a fune è punito con la multa. È punito con una pena detentiva fino a
+tre anni o con una pena pecuniaria se si riscontra un’alcolemia qualificata.
+2 Chiunque a causa dell’influsso di stupefacenti o di medicamenti o per altri motivi
+
+non è idoneo a prestare servizio ai sensi dell’articolo 24a e in questo stato svolge
+un’attività rilevante per la sicurezza nel settore degli impianti a fune è punito con
+una pena detentiva fino a tre anni o con una pena pecuniaria.
+3 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o 2 o
+non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di
+pena.
+
+Art. 25c22
+
+Elusione di misure per accertare l’inidoneità a prestare servizio
+
+1 Chiunque svolge un’attività rilevante per la sicurezza nel settore degli impianti a
+
+fune e intenzionalmente si oppone o si sottrae a una prova del sangue, a un’analisi
+alcolemica dell’alito o a un altro esame preliminare disciplinato dal Consiglio federale, quando tali misure sono state formalmente ordinate o bisognava supporre che
+potessero esserlo, oppure si oppone o si sottrae a un’ulteriore visita medica oppure
+vanifica lo scopo di queste misure, è punito con una pena detentiva fino a tre anni o
+con una pena pecuniaria.
+2 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non
+
+lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
+Art. 25d23
+
+Perseguimento d’ufficio
+
+I reati previsti dal Codice penale24 sono perseguiti d’ufficio se sono commessi
+contro le seguenti persone durante il loro servizio:
+20
+21
+22
+23
+24
+
+Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+RS 311.0
+
+11
+
+743.01
+
+Funivie e funicolari
+
+a.
+
+gli impiegati delle imprese di trasporto a fune titolari di un’autorizzazione
+secondo l’articolo 3 capoverso 1 o 2 della presente legge o di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20 marzo
+200925 sul trasporto di viaggiatori;
+
+b.
+
+le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
+
+Art. 25e26
+
+Perseguimento penale
+
+Il perseguimento e il giudizio degli atti punibili secondo la presente legge competono ai Cantoni.
 
 Sezione 7: Esecuzione
 Art. 26
@@ -630,22 +824,6 @@ Delega di compiti di vigilanza
 Il Consiglio federale può delegare compiti di vigilanza a servizi tecnici di controllo
 indipendenti.
 
-17
-
-18
-
-Nuovo testo della comminatoria giusta il n. I 6 della LF del 16 mar. 2012 sulla seconda
-fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603;
-FF 2011 823).
-Nuovo testo giusta il n. I 6 della LF del 16 mar. 2012 sulla seconda fase della Riforma
-delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-
-9
-
-743.01
-
-Funivie e funicolari
-
 Sezione 8: Disposizioni finali
 Art. 28
 
@@ -659,6 +837,20 @@ Disposizioni transitorie
 1 Le domande pendenti al momento dell’entrata in vigore della presente legge sono
 
 trattate secondo il diritto anteriore dall’autorità competente in virtù del medesimo.
+
+25
+26
+
+12
+
+RS 745.1
+Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+
+L sugli impianti a fune
+
+743.01
+
 2 Le concessioni federali rilasciate conformemente al diritto anteriore rimangono
 
 valide fino alla loro scadenza. Alle autorizzazioni d’esercizio rilasciate conformemente al diritto cantonale o federale si applica l’articolo 17 capoverso 4.
@@ -669,31 +861,26 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200719
+Data dell’entrata in vigore: 1° gennaio 200727
 
-19
-
-10
+27
 
 DCF del 21 dic. 2006.
 
-Legge sugli impianti a fune
+13
 
 743.01
+
+Funivie e funicolari
+
 Allegato
 (art. 28)
 
 Modifica del diritto vigente
-…20
+…28
 
-20
+28
+
+14
 
 Le mod. possono essere consultate alla RU 2006 5753.
-
-11
-
-743.01
-
-12
-
-Funivie e funicolari
