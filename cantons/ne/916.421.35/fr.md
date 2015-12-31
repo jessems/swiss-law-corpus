@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.35"
 title: "Règlement relatif aux émoluments en matière de lutte contre les épizooties et d’élimination des cadavres d’animaux"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62990/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/62991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11978"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ relatif aux émoluments en matière de lutte contre les
 
 Etat au
 er
-1 août 2013
+1 janvier 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les épizooties (LFE), du 1er juillet 19661);
@@ -184,8 +184,9 @@ Frais externes
 Art. 1012) Les frais externes de la lutte contre les épizooties sont:
 a) les interventions et les prélèvements d'échantillons effectués par des
 vétérinaires externes au SCAV;
-b) les frais d'analyse d'échantillons, à l'exclusion des analyses effectuées par
-le laboratoire vétérinaire cantonal;
+b) les frais d'analyse d'échantillons jusqu'à concurrence d'un montant de
+50'000 francs, à l'exclusion des analyses effectuées par le laboratoire
+vétérinaire cantonal;
 c) les mandats donnés à des services sanitaires pour animaux;
 d) les coûts d'achat et d'envoi des blocs de documents d'accompagnement;
 e) abrogée
@@ -227,9 +228,11 @@ spéciaux.
 
 er
 
-Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007 et
+Teneur selon A du 22 août 2007 (FO 2007 N° 63) avec effet rétroactif au 1 janvier 2007, A
 er
-A du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009
+du 22 juin 2009 (FO 2009 N° 25) avec effet rétroactif au 1 janvier 2009 et A du 22 février
+er
+2016 (FO 2016 N° 8) avec effet rétroactif au 1 janvier 2016
 
 3
 
