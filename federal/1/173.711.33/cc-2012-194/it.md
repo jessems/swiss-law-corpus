@@ -4,8 +4,8 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Regolamento del Tribunale penale federale del 24 gennaio 2012 sui principi dell'informazione"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20120701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui principi dell’informazione
 
 173.711.33
 
-del 24 gennaio 2012 (Stato 1° luglio 2012)
+del 24 gennaio 2012 (Stato 1° gennaio 2016)
 
 Il Tribunale penale federale,
 visto l’articolo 63 capoverso 3 della legge federale del 19 marzo 20101
@@ -133,7 +133,7 @@ direttive interne del segretariato generale.
 
 2
 
-R del Tribunale penale federale sui principi dell’informazione
+Principi dell’informazione. R del TPF
 
 173.711.33
 
@@ -246,11 +246,11 @@ Prestazioni del Tribunale
 
 1 I giornalisti accreditati ricevono dal Tribunale le seguenti prestazioni:
 
+a.8 la consegna, previa domanda, di una copia dell’atto d’accusa; tale atto è consegnato di norma 14 giorni prima dell’inizio delle udienze;
+
+8
+
 4
-
-a.
-
-la consegna, previa domanda, di una copia dell’atto d’accusa; tale atto è consegnato di norma sette giorni prima dell’inizio delle udienze;
 
 b.
 
@@ -266,14 +266,17 @@ d.
 
 la possibilità di effettuare copie dei documenti durante le udienze pubbliche;
 
+Nuovo testo giusta il n. I del R del TPF del 15 dic. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5563).
+
+Principi dell’informazione. R del TPF
+
+173.711.33
+
 e.
 
 la consegna dei dispositivi non anonimizzati delle decisioni pronunciate
 durante le udienze pubbliche;
-
-R del Tribunale penale federale sui principi dell’informazione
-
-173.711.33
 
 f.
 
@@ -329,27 +332,28 @@ Diritto di ricorso
 Le decisioni del segretariato generale concernenti l’accreditamento e i provvedimenti ai sensi dell’articolo 17 possono essere impugnati entro 30 giorni dalla loro
 notificazione, dinanzi alla Commissione amministrativa del Tribunale.
 
+5
+
+173.711.33
+
+Autorità giudiziarie federali
+
 Sezione 6: Disposizioni finali
 Art. 19
 
 Abrogazione del diritto previgente
 
-Il regolamento del 29 agosto 20068 sui principi in materia d’informazione e
+Il regolamento del 29 agosto 20069 sui principi in materia d’informazione e
 sull’accreditamento dei cronisti giudiziari presso il Tribunale penale federale è
 abrogato.
-8
-
-[RU 2006 4473]
-
-5
-
-173.711.33
 Art. 20
-
-Autorità giudiziarie federali
 
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° luglio 2012.
 
+9
+
 6
+
+[RU 2006 4473]

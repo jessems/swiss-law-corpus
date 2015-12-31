@@ -4,8 +4,8 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Reglement des Bundesstrafgerichts vom 24. Januar 2012 über die Grundsätze der Information"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20120701-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Reglement des Bundesstrafgerichts
 
 173.711.33
 
-vom 24. Januar 2012 (Stand am 1. Juli 2012)
+vom 24. Januar 2012 (Stand am 1. Januar 2016)
 
 Das Bundesstrafgericht,
 gestützt auf Artikel 63 Absatz 3 des Strafbehördenorganisatonsgesetzes vom
@@ -133,7 +133,7 @@ werden in internen Weisungen des Generalsekretariats festgelegt.
 
 2
 
-R des Bundesstrafgerichts über die Grundsätze der Information
+Grundsätze der Information. R des BStGer
 
 173.711.33
 
@@ -152,10 +152,9 @@ Zugang zu amtlichen Dokumenten
 
 vom 17. Dezember 20043, nach Artikel 22 des Organisationsreglement BStGer vom
 31. August 20104 und nach dem Reglement vom 17. Januar 20065 über die Archivierung beim Bundesstrafgericht.
-2 Über
+2 Über Einsichtsbegehren von Amtsstellen entscheidet das Generalsekretariat ge-
 
-Einsichtsbegehren von Amtsstellen entscheidet das Generalsekretariat
-gemäss Artikel 194 StPO6; betrifft ein solches Begehren Akten aus einem hängigen
+mäss Artikel 194 StPO6; betrifft ein solches Begehren Akten aus einem hängigen
 Verfahren, so entscheidet die Verfahrensleitung gemäss den Artikeln 101 und 102
 StPO.
 
@@ -249,12 +248,12 @@ Leistungen des Gerichts
 
 1 Die akkreditierten Journalistinnen und Journalisten erhalten vom Gericht:
 
+a.8 nach vorhergehender Anfrage eine Kopie der Anklageschrift; diese wird in
+der Regel 14 Tage vor Beginn der Hauptverhandlung zugestellt;
+
+8
+
 4
-
-a.
-
-nach vorhergehender Anfrage eine Kopie der Anklageschrift; diese wird in
-der Regel sieben Tage vor Beginn der Hauptverhandlung zugestellt;
 
 b.
 
@@ -264,15 +263,16 @@ Verhältnisse dies erlauben;
 c.
 
 Zugang zum Presseraum, sofern am Ort der Verhandlung ein solcher verfügbar ist;
+Fassung gemäss Ziff. I des R des BStGer vom 15. Dez. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5563).
+
+Grundsätze der Information. R des BStGer
+
+173.711.33
 
 d.
 
-die Möglichkeit zur Erstellung von Kopien von Unterlagen während der
-öffentlichen Verhandlungen;
-
-R des Bundesstrafgerichts über die Grundsätze der Information
-
-173.711.33
+die Möglichkeit zur Erstellung von Kopien von Unterlagen während der öffentlichen Verhandlungen;
 
 e.
 
@@ -333,26 +333,27 @@ Beschwerderecht
 Die Entscheide des Generalsekretariats über die Akkreditierung und über Sanktionen
 nach Artikel 17 können innerhalb von 30 Tagen nach ihrer Eröffnung bei der Verwaltungskommission des Gerichts angefochten werden.
 
+5
+
+173.711.33
+
+Eidgenössische richterliche Behörden
+
 6. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 29. August 20068 über die Grundsätze der Information und die
+Das Reglement vom 29. August 20069 über die Grundsätze der Information und die
 Akkreditierung für die Gerichtsberichterstattung am Bundesstrafgericht wird aufgehoben.
-8
-
-[AS 2006 4473]
-
-5
-
-173.711.33
 Art. 20
-
-Eidgenössische richterliche Behörden
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juli 2012 in Kraft.
 
+9
+
 6
+
+[AS 2006 4473]
