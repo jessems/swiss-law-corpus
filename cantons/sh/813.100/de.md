@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.100"
 title: "Spitalgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/72587/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/72589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14364"
 format: "pdf"
 ---
@@ -33,8 +33,7 @@ von körperlich und psychisch Kranken;
 b) ambulante und teilstationäre medizinische Leistungen, soweit
 sie eine Spital-Infrastruktur erfordern bzw. unter Nutzung der
 Spital-Infrastruktur erbracht werden;
-c) weitere Leistungen, die den Spitälern durch Gesetz, Dekret
-oder durch Leistungsaufträge des Kantons übertragen werden
+c) weitere Leistungen, die den Spitälern durch Gesetz, Dekret oder durch Leistungsaufträge des Kantons übertragen werden
 (z.B. sanitätsdienstliches Rettungswesen, Aus-, Weiter- und
 Fortbildung, Beratungs- und Koordinationsdienste).
 Art. 3
@@ -60,8 +59,7 @@ c) eine ausreichende ärztliche Versorgung gewährleistet ist;
 d) das erforderliche weitere Fachpersonal verfügbar ist;
 e) eine zweckentsprechende pharmazeutische Versorgung gewährleistet ist;
 f) die für die Tätigkeiten nach Art. 6 des Gesundheitsgesetzes
-verantwortlichen Personen über eine Berufsausübungsbewilli9)
-gung im Sinne von Art. 7 des Gesundheitsgesetzes verfügen.
+verantwortlichen Personen über eine Berufsausübungsbewilligung im Sinne von Art. 7 des Gesundheitsgesetzes verfügen. 9)
 3 Die Bewilligung kann entzogen werden, wenn eine Voraussetzung
 für die Erteilung der Bewilligung nicht mehr gegeben ist.
 Art. 4
@@ -135,7 +133,7 @@ weitere Aufgaben wahrnehmen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2017
 
 3
 
@@ -188,7 +186,8 @@ d) Genehmigung der Auslagerung von Betriebsbereichen im Sinne
 von Art. 10 lit. b;
 e) Genehmigung von Geschäftsbericht und Jahresrechnung, mit
 Beschlussfassung über die Gewinnverwendung bzw. den Verlustvortrag;
-f) Entlastung des Spitalrates.
+f) Entlastung des Spitalrates;
+g) Festlegung des Dotationskapitals; 11)
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -197,20 +196,23 @@ Spitalgesetz
 
 813.100
 
+h) Genehmigung der Übertragung von Liegenschaften im Baurecht an die Spitäler; 11)
+i) Genehmigung von Kreditaufnahmen durch die Spitäler, welche
+die Kompetenz des Spitalrates gemäss Art. 14 Abs. 2 lit. m
+übersteigen. 11)
 2 Der Kantonsrat bestellt aus seinen Reihen eine ständige Kommission, welche die Geschäfte gemäss Abs. 1 vorberät sowie die
 Wahl und die Entlassung des Präsidenten bzw. der Präsidentin und
 der weiteren Mitglieder des Spitalrates vorbereitet.
-3
-Die Kommission prüft die vom Regierungsrat mit den Spitälern
+3 Die Kommission prüft die vom Regierungsrat mit den Spitälern
 Schaffhausen ausgehandelten Rahmen- und Jahreskontrakte. Sie
 erstattet dem Kantonsrat im Rahmen der Budgetberatung Bericht
 und kann Anträge stellen.
-
 Art. 12
 1 Dem Regierungsrat obliegen folgende Aufgaben:
 Regierungsrat
-a) Verabschiedung von Globalkredit, Geschäftsbericht, Rechnung
-und Anträgen für weitere Staatsleistungen zuhanden des Kantonsrates;
+a) Berichterstattung und Antragstellung an den Kantonsrat in den
+in dessen Zuständigkeit fallenden Belangen gemäss Art. 11
+Abs. 1; 12)
 b) Wahl und Entlassung des Präsidenten bzw. der Präsidentin und
 der weiteren Mitglieder des Spitalrates auf Antrag der zuständigen Kommission;
 c) Festlegung der Entschädigung der Mitglieder des Spitalrates;
@@ -224,21 +226,13 @@ h) Genehmigung des Personalreglementes sowie allfälliger Gesamtarbeitsverträge
 i) Genehmigung von Kooperationen und Beteiligungen im Sinne
 von Art. 10 lit. a und lit. c dieses Gesetzes;
 j) Erlass von Rahmenvorgaben für die Besoldung des vom Spitalrat angestellten Kaderpersonals sowie für die Honorierung der
-Ärzteschaft.
+Ärzteschaft;
+k) Abschluss von Baurechtsverträgen für Liegenschaften, die den
+Spitälern übertragen werden. 11)
 2 Der Regierungsrat bezeichnet das Departement, das die Geschäfte gemäss Abs. 1 vorbereitet, die erforderlichen direkten Kontakte zu den Spitälern Schaffhausen pflegt und die Umsetzung der
-Rahmen- und Jahreskontrakte in Bezug auf die Leistungen, die
-Qualität und die Wirtschaftlichkeit kontrolliert.
-Art. 13
-1
-Der Spitalrat besteht aus fünf nach fachlichen Kriterien ausge- Spitalrat,
-Zusammenwählten Mitgliedern.
-setzung und
-
-Wahl
-
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2017
 
 5
 
@@ -246,10 +240,18 @@ Schaffhauser Rechtsbuch 1997
 
 Spitalgesetz
 
+Rahmen- und Jahreskontrakte in Bezug auf die Leistungen, die
+Qualität und die Wirtschaftlichkeit kontrolliert.
+Art. 13
+Spitalrat,
+Zusammensetzung und
+Wahl
+
+Der Spitalrat besteht aus fünf nach fachlichen Kriterien ausgewählten Mitgliedern.
 2 Der Vorsteher bzw. die Vorsteherin des für das Gesundheitswesen zuständigen Departementes des Regierungsrates gehört dem
 Spitalrat von Amtes wegen als Mitglied an.
-3
-Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
+3 Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
+1
 
 Art. 14
 Funktion und
@@ -258,7 +260,7 @@ Spitalrates
 
 6
 
-Der Spitalrat ist das oberste Führungsorgan der Spitäler Schaffhausen.
+1 Der Spitalrat ist das oberste Führungsorgan der Spitäler Schaffhausen.
 2 Er ist verantwortlich für den Abschluss der Rahmen- und Jahreskontrakte mit dem Kanton und für die Erfüllung der darin vereinbarten staatlichen Leistungsaufträge.
 3 Im Weiteren ist er zuständig für
 a) den Antrag zum Budget und zu weiteren Staatsleistungen an
@@ -277,10 +279,6 @@ Finanzplanung;
 i) die Festlegung der Geschäftstätigkeiten im Bereich der weiteren Aufgaben gemäss Art. 8 Abs. 4 dieses Gesetzes;
 j) den Erlass einer Tarifordnung und den Abschluss von Tarifverträgen;
 k) die Erstellung des Entwicklungs- und Finanzplans;
-l) die Antragstellung an den Regierungsrat zum Erlass des Personalreglementes und zum Abschluss von Gesamtarbeitsverträgen sowie zum Erlass der Rahmenvorgaben für die Besoldung und Honorierung von Kaderpersonal und Ärzteschaft.
-4
-Im Weiteren gelten für die Aufgaben des Spitalrates die Bestimmungen von Art. 707 ff. des Obligationenrechts sinngemäss.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -288,9 +286,14 @@ Spitalgesetz
 
 813.100
 
+l)
+
+die Antragstellung an den Regierungsrat zum Erlass des Personalreglementes und zum Abschluss von Gesamtarbeitsverträgen sowie zum Erlass der Rahmenvorgaben für die Besoldung und Honorierung von Kaderpersonal und Ärzteschaft;
+m) die Aufnahme von Krediten zur Finanzierung von Betrieb und
+Investitionen, soweit die Summe der langfristigen Verbindlichkeiten das Doppelte des Eigenkapitals nicht übersteigt. 11)
+4 Im Weiteren gelten für die Aufgaben des Spitalrates die Bestimmungen von Art. 707 ff. des Obligationenrechts sinngemäss.
 Art. 15
-1
-Die vom Spitalrat mit der Geschäftsführung betrauten Personen Spitalleitung
+1 Die vom Spitalrat mit der Geschäftsführung betrauten Personen Spitalleitung
 bilden die Spitalleitung.
 2 Der Spitalrat kann einzelne Betriebsbereiche als gesonderte Einheiten mit eigener Geschäftsleitung organisieren.
 3 Die Spital- bzw. Geschäftsleitung ist im Rahmen der Vorgaben
@@ -299,7 +302,7 @@ nimmt alle Aufgaben wahr, die keinem anderen Organ übertragen
 sind.
 
 Art. 16
-1 Die Revisionsstelle prüft, ob die Buchführung und die Jahresrech- Revisionsstelle
+Die Revisionsstelle prüft, ob die Buchführung und die Jahresrech- Revisionsstelle
 nung den gesetzlichen Anforderungen entsprechen.
 2 Sie berichtet dem Spitalrat schriftlich über das Ergebnis ihrer Prüfung, unter sinngemässer Beachtung der Bestimmungen von Art.
 727 ff. des Obligationenrechts.
@@ -307,31 +310,20 @@ nung den gesetzlichen Anforderungen entsprechen.
 die Revisionsstelle einen Bestätigungsbericht über die Prüfung der
 Jahresrechnung sowie die Einhaltung der gesetzlichen Vorschriften. Sie empfiehlt Abnahme mit oder ohne Einschränkung oder
 Rückweisung der Jahresrechnung.
+1
 
 III.
 
 Personal
 
 Art. 17
-1
-Die Arbeitsverhältnisse der vom Spitalrat angestellten Ärzteschaft Arbeitswerden nach den Bestimmungen des Obligationenrechts geregelt. verhältnisse
+1 Die Arbeitsverhältnisse der vom Spitalrat angestellten Ärzteschaft Arbeitswerden nach den Bestimmungen des Obligationenrechts geregelt. verhältnisse
 2 Für das übrige Personal gelten die Bestimmungen des kantonalen
 Personalrechts.
-3 Das Personalreglement kann von den ordentlichen Bestimmungen des kantonalen Personalrechts abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
-
-Art. 18
-1
-Die berufliche Vorsorge des Personals wird grundsätzlich im Berufliche
-Vorsorge
-Rahmen der Kantonalen Pensionskasse sichergestellt.
-2 Bei Ärztinnen und Ärzten mit befristeter oder teilzeitlicher Anstellung kann die Vorsorge anderweitig gesichert werden.
-3
-Einkommensteile des vom Spitalrat angestellten Kaderpersonals
-und der Ärzteschaft, die bei der Kantonalen Pensionskasse nicht
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2017
 
 7
 
@@ -339,48 +331,49 @@ Schaffhauser Rechtsbuch 1997
 
 Spitalgesetz
 
+3 Das Personalreglement kann von den ordentlichen Bestimmungen des kantonalen Personalrechts abweichen, soweit dies aus betrieblichen Gründen erforderlich ist.
+
+Art. 18
+Berufliche
+Vorsorge
+
+1 Die berufliche Vorsorge des Personals wird grundsätzlich im
+Rahmen der Kantonalen Pensionskasse sichergestellt.
+2 Bei Ärztinnen und Ärzten mit befristeter oder teilzeitlicher Anstellung kann die Vorsorge anderweitig gesichert werden.
+3 Einkommensteile des vom Spitalrat angestellten Kaderpersonals
+und der Ärzteschaft, die bei der Kantonalen Pensionskasse nicht
 versicherbar sind, können im Rahmen der bundesrechtlichen Vorgaben anderweitig versichert werden.
 
 IV.
+Dotationskapital 12)
 
-Finanzen
-
-Art. 19
-Grundkapital
-
-Der Kanton bringt bei der Gründung die Mobilien seiner vorbestehenden Krankenanstalten sowie eine Bareinlage in der Höhe von
-maximal 5 Mio. Franken in die Spitäler Schaffhausen ein.
-2 Die Bareinlage dient der Finanzierung der erforderlichen Ersatzinvestitionen sowie der Wahrnehmung weiterer Aufgaben im Sinne
-von Art. 8 Abs. 4 dieses Gesetzes. Sie wird vom Regierungsrat auf
-Antrag des Spitalrates bedarfsgerecht freigegeben.
-3 Investitionsentscheide haben der langfristigen Sicherung des Dotationskapitals Rechnung zu tragen.
-1
-
-Art. 20
 Immobilien
-
-Der Kanton stellt den Spitälern Schaffhausen die betriebsnotwendigen Bauten im Mietverhältnis zur Verfügung.
-2 Die Erneuerung und Veränderung der Gebäude sowie die Instandsetzung des Rohbaus sind Sache des Kantons. Der übrige
-Unterhalt sowie betriebliche Anpassungen sind Sache der Spitäler
-Schaffhausen.
-3
-Der vom Kanton gegenüber den Spitälern Schaffhausen verrechnete Mietzins ist so festzulegen, dass die Amortisation und Verzinsung der Investitionskosten nach betriebswirtschaftlichen Gesichtspunkten gewährleistet sind. Bei wertvermehrenden Investitionen ist der Mietpreis entsprechend anzupassen.
-1
-
-Art. 21
-Mobilien,
-medizinische
-Einrichtungen
-
-Beschaffung, Unterhalt und Ersatz der Mobilien sowie der medizinischen Apparate, Anlagen und Einrichtungen sind Sache der Spitäler Schaffhausen.
-Art. 22
-
-Rechnungsführung
 
 8
 
-Die Spitäler Schaffhausen führen eine Finanzbuchhaltung und eine
-Kostenrechnung nach den im schweizerischen Spitalwesen üblichen Grundsätzen sowie nach den Vorgaben der Bundesgesetzgebung über die Krankenversicherung.
+Finanzen
+
+Art. 19 12)
+1 Der Kanton stellt den Spitälern Schaffhausen das erforderliche
+Dotationskapital zur Verfügung.
+2 Investitionsentscheide haben der langfristigen Sicherung des Dotationskapitals Rechnung zu tragen.
+Art. 20 12)
+1
+Der Kanton stellt den Spitälern Schaffhausen die betriebsnotwendigen Liegenschaften im Mietverhältnis oder im Baurecht zur Verfügung.
+2
+Der Baurechtszins für das den Spitälern zur Nutzung übertragene
+Land wird im Baurechtsvertrag festgelegt. Die Höhe des Zinses
+wird unter Berücksichtigung des Landwertes, des Zinsniveaus auf
+dem Kapitalmarkt sowie der finanziellen Möglichkeiten der Spitäler
+periodisch überprüft und den veränderten Verhältnissen angepasst.
+3
+Bei den im Mietverhältnis genutzten Bauten sind die Erneuerung
+und Veränderung der Gebäude sowie die Instandsetzung des Rohbaus Sache des Kantons. Der übrige Unterhalt sowie betriebliche
+Anpassungen sind Sache der Spitäler Schaffhausen.
+4
+Der gegenüber den Spitälern verrechnete Mietzins ist so festzulegen, dass die Finanzierung der Unterhaltskosten sowie die Verzinsung und Amortisation der nach den Bedürfnissen der Spitäler getätigten Investitionen nach betriebswirtschaftlichen Kriterien gewährleistet sind.
+5
+Die Mieterträge sowie die Aufwendungen des Kantons im Zusammenhang mit den Mietliegenschaften der Spitäler werden im
 
 Schaffhauser Rechtsbuch 1997
 
@@ -388,45 +381,63 @@ Spitalgesetz
 
 813.100
 
+Rahmen einer Spezialfinanzierung gemäss Art. 24 des Finanzhaushaltsgesetzes ausgewiesen und verwaltet.
+Art. 21
+Beschaffung, Unterhalt und Ersatz der Mobilien sowie der medizi- Mobilien,
+nischen Apparate, Anlagen und Einrichtungen sind Sache der Spi- medizinische
+Einrichtungen
+täler Schaffhausen.
+Art. 22
+Die Spitäler Schaffhausen führen eine Finanzbuchhaltung und eine RechnungsKostenrechnung nach den im schweizerischen Spitalwesen übli- führung
+chen Grundsätzen sowie nach den Vorgaben der Bundesgesetzgebung über die Krankenversicherung.
 Art. 23
 1 Die Leistungen der Spitäler Schaffhausen sind gebührenpflichtig.
 Tarife
 2 Die im Rahmen der obligatorischen Kranken- und Unfallversicherung erbrachten Leistungen werden gegenüber den Patientinnen
 bzw. Patienten bzw. den zuständigen Garanten nach den gemäss
 bundesrechtlichen Vorgaben vereinbarten bzw. festgesetzten Tarifen in Rechnung gestellt.
-3 Für andere Leistungen sind in der Regel kostendeckende Preise
+3
+Für andere Leistungen sind in der Regel kostendeckende Preise
 zu verrechnen, soweit in den Kontrakten gemäss Art. 9 und Art. 10
 nichts anderes vereinbart ist.
-4 Für die Behandlung von Privatpatientinnen und -patienten sowie
+4
+Für die Behandlung von Privatpatientinnen und -patienten sowie
 für Leistungen ausserhalb des kantonalen Leistungsauftrages werden marktgerechte Preise unter Einschluss angemessener Deckungsbeiträge verrechnet.
 Art. 24
-1 Die Spitäler Schaffhausen erstellen einen Entwicklungs- und Fi- Entwicklungsnanzplan. Dieser gibt Auskunft über die mittelfristige Entwicklung und
+Die Spitäler Schaffhausen erstellen einen Entwicklungs- und Fi- Entwicklungsnanzplan. Dieser gibt Auskunft über die mittelfristige Entwicklung und
 Finanzplanung
 der Leistungen, Ressourcen und Investitionen.
 2 Der Entwicklungs- und Finanzplan wird jährlich aktualisiert.
 3 Er wird dem Regierungsrat und der ständigen Kommission des
 Kantonsrates zusammen mit dem Jahreskontrakt und dem Antrag
 zum Globalkredit zur Kenntnis gebracht.
-
-Art. 25
-1 Die kantonalen Betriebsbeiträge werden nach den im Rahmen- Kantonale
-und im Jahreskontrakt festgelegten Grundsätzen in Form eines Betriebsbeiträge
-Globalkredits bewilligt.
-2 Abweichungen vom Budget, welche auf äussere, von den Spitälern Schaffhausen nicht beeinflussbare Faktoren zurückzuführen
-sind, werden mit allgemeinen Staatsmitteln ausgeglichen (Erhöhung bzw. Reduktion des Globalkredits). Die massgeblichen äusseren Faktoren und die Grundsätze der Anrechnung werden im
-Rahmenkontrakt definiert.
-3 Bei Budgetabweichungen aus anderen, von den Spitälern Schaffhausen beeinflussbaren Gründen wird die Differenz durch Bildung
-bzw. Auflösung von Rücklagen oder durch Vortrag auf neue Rechnung ausgeglichen. Abweichende Entscheidungen des Kantonsrates im Rahmen der Rechnungsgenehmigung bleiben vorbehalten.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2017
 
 9
 
 813.100
 
 Spitalgesetz
+
+Kantonale
+Betriebsbeiträge
+
+Die kantonalen Betriebsbeiträge werden nach den im Rahmenund im Jahreskontrakt festgelegten Grundsätzen in Form eines
+Globalkredits bewilligt.
+2
+Abweichungen vom Budget, welche auf äussere, von den Spitälern Schaffhausen nicht beeinflussbare Faktoren zurückzuführen
+sind, werden mit allgemeinen Staatsmitteln ausgeglichen (Erhöhung bzw. Reduktion des Globalkredits). Die massgeblichen
+äusseren Faktoren und die Grundsätze der Anrechnung werden im
+Rahmenkontrakt definiert.
+3 Bei Budgetabweichungen aus anderen, von den Spitälern Schaffhausen beeinflussbaren Gründen wird die Differenz durch Bildung
+bzw. Auflösung von Rücklagen oder durch Vortrag auf neue Rechnung ausgeglichen. Abweichende Entscheidungen des Kantonsrates im Rahmen der Rechnungsgenehmigung bleiben vorbehalten.
+
+Art. 25
+1
 
 Art. 26
 Steuerfreiheit
@@ -447,13 +458,10 @@ Art. 28
 
 Haftung
 
-Die Haftung der Betriebsgesellschaft, ihrer Organe und ihres Per1)
-sonals richtet sich nach dem Haftungsgesetz .
-Art. 29
+Die Haftung der Betriebsgesellschaft, ihrer Organe und ihres Personals richtet sich nach dem Haftungsgesetz 1) .
+Art. 29 10)
 
 Patientenrechte
-
-10)
 
 In Bezug auf die Rechte der Patienten gelten die Bestimmungen
 gemäss Art. 35 ff. des Gesundheitsgesetzes.
@@ -461,35 +469,11 @@ Art. 30
 
 Rechtspflege
 
-1
-Verfügungen der Spital- bzw. Geschäftsleitung können mit Rekurs
-beim Spitalrat angefochten werden.
-2 Beschlüsse und Rekursentscheide des Spitalrates können mit
-Beschwerde beim Obergericht als Verwaltungsgericht angefochten
-werden. Rekurse an den Regierungsrat sind ausgeschlossen.
-3 Auf die Verfahren sind die Bestimmungen des Verwaltungs3)
-rechtspflegegesetzes anwendbar.
-
-C.
-
-Übergangs- und Schlussbestimmungen
-
-Art. 31
-Ausführungsbestimmungen
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
-Art. 32
-
-Änderungen
-bisherigen
-Rechts
-
 10
 
 1
-Art. 28 und Art. 29 des Gesundheitsgesetzes vom 19. Oktober
-2)
-1970 sowie die darauf gestützten Organisations- und Taxdekrete
+Verfügungen der Spital- bzw. Geschäftsleitung können mit Rekurs
+beim Spitalrat angefochten werden.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -497,24 +481,53 @@ Spitalgesetz
 
 813.100
 
+2 Beschlüsse und Rekursentscheide des Spitalrates können mit
+Beschwerde beim Obergericht als Verwaltungsgericht angefochten
+werden. Rekurse an den Regierungsrat sind ausgeschlossen.
+3 Auf die Verfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetzes 3) anwendbar.
+
+C.
+
+Übergangs- und Schlussbestimmungen
+
+Art. 31
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erfor- Ausführungsbestimmungen
+derlichen Ausführungsbestimmungen.
+Art. 32
+1 Art. 28 und Art. 29 des Gesundheitsgesetzes vom 19. Oktober
+Änderungen
+1970 2) sowie die darauf gestützten Organisations- und Taxdekrete bisherigen
+Rechts
 des Kantonsspitals, des kantonalen Psychiatriezentrums und des
 4)
 kantonalen Pflegezentrums werden aufgehoben.
 2 Das Altersbetreuungs- und Pflegegesetz vom 21. August 1995 5)
 wird wie folgt geändert.
+
 Art. 2
 Spitäler Schaffhausen
-1 Die Spitäler Schaffhausen übernehmen die stationäre Betreuung von Pflegebedürftigen und Psychogeriatriepatienten, die aufgrund der Art und Schwere ihrer Erkrankung in
+1
+Die Spitäler Schaffhausen übernehmen die stationäre Betreuung von Pflegebedürftigen und Psychogeriatriepatienten, die aufgrund der Art und Schwere ihrer Erkrankung in
 anderen Institutionen nicht angemessen betreut werden
 können.
-2 Sie widmen sich auch der Untersuchung, Behandlung und
+2
+Sie widmen sich auch der Untersuchung, Behandlung und
 Rehabilitation von Alterskranken mit dem Ziel, eine dauernde Pflegebedürftigkeit zu vermeiden.
 3 Sie unterstützen und ergänzen die kommunalen und privaten Institutionen der Altersbetreuung und der Langzeitpflege.
 Art. 3
 Aufgehoben
 3 Die Geschäftsordnung des Kantonsrates vom 20. Dezember
-6)
-1999 wird wie folgt geändert.
+1999 6) wird wie folgt geändert.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2017
+
+11
+
+813.100
+
+Spitalgesetz
 
 § 10 Abs. 2 Ziffer 1
 2
@@ -525,38 +538,41 @@ des Spitalgesetzes vom 22. November 2004 sowie die
 Vorberatung anderer Geschäfte im Bereich des Gesundheitswesens, die ihr der Kantonsrat zuweist.
 
 Art. 33
-Die Überführung der bisherigen unselbstständigen Anstalten in Übergangsdie neurechtliche Betriebsgesellschaft wird spätestens ein Jahr regelungen
+Übergangsregelungen
+
+Die Überführung der bisherigen unselbstständigen Anstalten in
+die neurechtliche Betriebsgesellschaft wird spätestens ein Jahr
 nach In-Kraft-Treten dieses Gesetzes vollzogen. Der Regierungsrat
 bestimmt den Zeitpunkt. Vorgängig legt er die Eröffnungsbilanz fest
 und wählt die Mitglieder des Spitalrates.
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-11
-
-813.100
-
-Spitalgesetz
-
 2 Die Spitäler Schaffhausen führen den Betrieb der bisherigen unselbstständigen Anstalten weiter, unter Übernahme aller Rechte
 und Pflichten sowie der Arbeitsverhältnisse.
 3 Bis zum Erlass neuer Regelungen gelten die bisherigen Regelungen.
 4 Die für die Bedürfnisse der kantonalen Krankenanstalten und ihrer
 Patienten bestimmten Fonds (Freibettenfonds, Fonds für bedürftige
-Krebskranke, Kantonsspital-Fonds, Breitenaufonds, Fonds der Kinderbeobachtungsstation Neubrunn, Hermann-Uehlinger-Fonds, Erna-Steinegger-Fonds) werden den Spitälern Schaffhausen unter
+Krebskranke, Kantonsspital-Fonds, Breitenaufonds, Fonds der Kinderbeobachtungsstation Neubrunn, Hermann-Uehlinger-Fonds,
+Erna-Steinegger-Fonds) werden den Spitälern Schaffhausen unter
 Beibehaltung der gültigen Fondsbestimmungen zur Verwaltung im
 Rahmen ihrer Zweckbestimmung übertragen. Der Regierungsrat
 regelt die Einzelheiten.
-
-In-Kraft-Treten
+1
 
 Art. 34
-1 Dieses Gesetz untersteht dem Referendum.
-2 Der Regierungsrat bestimmt das In-Kraft-Treten 7) .
+In-Kraft-Treten
+
+Dieses Gesetz untersteht dem Referendum.
+Der Regierungsrat bestimmt das In-Kraft-Treten 7).
 3 Dieses Gesetz ist im Amtsblatt zu veröffentlichen 8) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+2
+
+12
+
+Schaffhauser Rechtsbuch 1997
+
+Spitalgesetz
+
+813.100
 
 Fussnoten:
 1)
@@ -580,7 +596,13 @@ Amtsblatt 2005, S. 1763.
 Eingefügt durch G vom 21. Mai 2012, in Kraft getreten am 1. Januar
 2013 (Amtsblatt 2012, S. 1929, S. 1948).
 10) Fassung gemäss G vom 21. Mai 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1929, S. 1948).
-
-12
+11) Eingefügt durch G vom 14. September 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1282, Amtsblatt 2016, S. 452).
+12) Fassung gemäss G vom 14. September 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1282, Amtsblatt 2016, S. 452).
 
 Schaffhauser Rechtsbuch 1997
+
+1/2017
+
+13
