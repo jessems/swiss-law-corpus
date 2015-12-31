@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/472"
 title: "Ordinanza del 20 agosto 2014 sull'assistenza amministrativa internazionale in materia fiscale (Ordinanza sull'assistenza amministrativa fiscale, OAAF)"
 short: "OAAF"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/472/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-472-20140801-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/472/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-472-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ in materia fiscale
 651.11
 
 (Ordinanza sull’assistenza amministrativa fiscale, OAAF)
-del 20 agosto 2014 (Stato 1° agosto 2014)
+del 20 agosto 2014 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
-vista la legge del 28 settembre 20121 sull’assistenza amministrativa fiscale (LAAF),
+visti gli articoli 6 capoverso 2bis e 18 capoverso 3 della legge del 28 settembre 20121
+sull’assistenza amministrativa fiscale (LAAF),2
 ordina:
 
 Art. 1
@@ -74,20 +75,23 @@ un’esposizione chiara e basata su fatti dei motivi per cui si presuppone che i
 contribuenti del gruppo oggetto della domanda non abbiano rispettato il
 diritto applicabile;
 
-h.
-
-una spiegazione in cui si illustra che le informazioni richieste aiuterebbero a
-determinare la conformità alla legge dei contribuenti del gruppo;
-
 RU 2014 2753
 1
-RS 672.5
+RS 651.1
+2
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4939).
 
 1
 
 651.11
 
-Doppia imposizione
+Scambio di informazioni in materia fiscale
+
+h.
+
+una spiegazione in cui si illustra che le informazioni richieste aiuterebbero a
+determinare la conformità alla legge dei contribuenti del gruppo;
 
 i.
 
@@ -112,20 +116,79 @@ usuali secondo la sua procedura fiscale interna.
 
 tribuzioni lo comunica per scritto all’autorità richiedente, dandole la possibilità di
 completare per scritto la domanda.
+Art. 2a3
+
+Spese
+
+1 Sono considerate spese di importo eccezionale in particolare le spese riconducibili
+
+a domande che hanno causato un dispendio al di sopra della media, che erano particolarmente difficili da elaborare oppure urgenti.
+2 Le spese si compongono:
+
+a.
+
+dei costi diretti di personale;
+
+b.
+
+dei costi diretti di posti di lavoro;
+
+c.
+
+di un supplemento del 20 per cento sui costi diretti di personale a copertura
+dei costi generali;
+
+d.
+
+dei costi diretti di materiale e di esercizio;
+
+e.
+
+degli esborsi.
+
+3 Gli esborsi si compongono:
+
+a.
+
+dei costi di viaggio e di trasporto;
+
+b.
+
+dei costi per la consultazione di terzi.
+
+4 Salvo disciplinamenti particolari della presente ordinanza, si applicano le disposi-
+
+zioni dell’ordinanza generale dell’8 settembre 20044 sugli emolumenti.
 Art. 3
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 16 gennaio 20132 sull’assistenza amministrativa in caso di domande
+L’ordinanza del 16 gennaio 20135 sull’assistenza amministrativa in caso di domande
 raggruppate secondo le convenzioni fiscali internazionali è abrogata.
+3
+4
+5
+
+2
+
+Introdotto dal n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4939).
+RS 172.041.1
+[RU 2013 245]
+
+O sull’assistenza amministrativa fiscale
+
 Art. 4
+
+651.11
 
 Entrata in vigore
 
 La presente ordinanza entra retroattivamente in vigore il 1° agosto 2014.
 
-2
+3
 
-2
+651.11
 
-[RU 2013 245]
+4
+
+Scambio di informazioni in materia fiscale
