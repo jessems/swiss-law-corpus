@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.550"
 title: "Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/63838/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/63839/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12196"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la Caisse de pensions pour la fonction publique du
 canton de Neuchâtel (LCPFPub)1)
 
 Etat au
-1er janvier 2015
+1er janvier 2016
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les préavis du Conseil d’administration de la Caisse de pensions de l’Etat
 de Neuchâtel, ainsi que des Comités de la Caisse de pensions du personnel
@@ -81,10 +81,14 @@ Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 RS 831.40
 5)
 er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+er
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014 et L du 1
+er
+décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
 
 1
 
+152.550
 prévoyance professionnelle vieillesse, survivants et invalidité, du 17 décembre
 19936) (ci-après: LFLP).
 2
@@ -99,10 +103,10 @@ engagements relatifs aux assurés actifs et pensionnés de chaque employeur.
 4
 
 L'Etat est tenu à une participation unique d'assainissement de la Caisse d'un
-montant de 100 millions de francs, établi à la date-valeur du 1er janvier 2014
-portant intérêts au taux moyen des emprunts de l'Etat. Cette participation est
-exigée par la Caisse dès qu'elle institue un plan en primauté des cotisations au
-sens de l'article 4, alinéa 2, soit au plus tard le 1er janvier 2039.
+montant de 100 millions de francs, établi à la date-valeur du 1er janvier 2014.
+Cette participation est exigée par la Caisse dès qu'elle institue un plan en
+primauté des cotisations au sens de l'article 4, alinéa 2, soit au plus tard le 1er
+janvier 2039.
 5
 
 La Caisse peut instituer d'autres types de plans.
@@ -239,6 +243,7 @@ Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 
 3
 
+152.550
 CHAPITRE 3
 Affiliation
 Catégories
@@ -304,7 +309,6 @@ surveille la gestion.
 Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables:
 
 a) définir le système de financement;
-
 11)
 
 er
@@ -385,6 +389,7 @@ Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 
 5
 
+152.550
 représentation équitable des différentes catégories de personnel, au sens de
 l'article 51 LPP.
 4
@@ -442,12 +447,6 @@ Art. 32a24) La Caisse fixe dans le règlement d'assurance les dispositions
 (générales et particulières) s'appliquant aux prestations dans le cadre du
 financement fixé par la présente loi.
 
-Age ordinaire de la Art. 32b25)
-e
-retraite
-
-L'âge ordinaire de la retraite est fixé au premier jour du mois qui
-suit le 64 anniversaire.
 17)
 
 er
@@ -478,6 +477,9 @@ Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 6
 
 152.550
+Age ordinaire de la Art. 32b25) L'âge ordinaire de la retraite est fixé au premier jour du mois qui
+retraite
+suit le 64e anniversaire.
 Renchérissement
 
 Art. 32c26) Des allocations de renchérissement sont accordées aux
@@ -560,6 +562,7 @@ Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 
 7
 
+152.550
 Cotisations
 ordinaires pour le
 plan de base
@@ -627,11 +630,7 @@ Caisse doit immédiatement soumettre au Conseil d’Etat à l’attention du Gra
 Conseil des propositions de mesures tendant à rétablir la situation au sens du
 chapitre 5 de la présente loi. L’article 4, alinéa 4, n’est pas pris en compte
 concernant ce calcul.
-7
 
-En cas de découvert au sens de l'article 44 OPP 2, le Conseil d'administration
-doit, en collaboration avec l'expert en matière de prévoyance professionnelle,
-prévoir immédiatement les mesures adéquates pour résorber le découvert. Il
 30)
 
 er
@@ -650,6 +649,11 @@ Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 8
 
 152.550
+7
+
+En cas de découvert au sens de l'article 44 OPP 2, le Conseil d'administration
+doit, en collaboration avec l'expert en matière de prévoyance professionnelle,
+prévoir immédiatement les mesures adéquates pour résorber le découvert. Il
 est tenu compte du principe de proportionnalité au sens de l'article 65d, alinéa
 2, LPP.
 8
@@ -713,7 +717,6 @@ relevant de la prévoyance.
 
 La procédure est régie par la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 197937).
-
 34)
 
 er
@@ -726,12 +729,11 @@ er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 26
 er
 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-37)
-RSN 152.130
 35)
 
 9
 
+152.550
 CHAPITRE 9
 Dispositions transitoires
 Garantie
@@ -751,7 +753,7 @@ publique, les employeurs concernés devront quitter la Caisse et s'acquitter
 envers elle de la différence entre le montant légal dû par celle-ci au titre des
 prestations de sorties des assurés et le montant correspondant au degré de
 couverture.
-Art. 56 à Art. 6339)
+Art. 56 à 6339)
 
 CHAPITRE 10
 Dispositions finales
@@ -793,16 +795,18 @@ L’entrée en vigueur des dispositions des chapitres premier relatif à la
 constitution de la Caisse et 4 relatif à son organisation est fixée avec effet au
 1er janvier 2009.
 
-38)
+37)
 
+RSN 152.130
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
+39)
 er
 Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 40)
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 41)
 FO 2008 N°52
-39)
+38)
 
 10
 
@@ -863,13 +867,14 @@ apports.
 
 La Caisse notifie aux employeurs au plus tard le 30 novembre 2013 le
 montant de l’acompte dû au 1er janvier 2014. Le montant de l’acompte est
-calculé sur l’effectif et les capitaux de prévoyance au 1er janvier 2013. Les
 42)
 
 FO 2013 N°27
 
 11
 
+152.550
+calculé sur l’effectif et les capitaux de prévoyance au 1er janvier 2013. Les
 montants définitifs de la participation basés sur les effectifs et les capitaux de
 prévoyance au 1er janvier 2014 sont notifiés aux employeurs au plus tard le 30
 juin 2014. Le solde positif doit être versé à la Caisse au plus tard le 31 juillet
@@ -892,23 +897,30 @@ telles qu'elles résultent des alinéas 1 et 2 de l'article 3 des dispositions
 transitoires ne sont pas prises en compte pour la détermination des limites de
 l'endettement défini par la loi sur les finances, du 21 octobre 198044).
 
-43)
-44)
+Disposition transitoire à la modification du 1er décembre 201545)
+Le versement des intérêts sur la participation unique d'assainissement de 100
+millions de francs que l'Etat est tenu du verser selon l'article 4, alinéa 4, est
+suspendu pour l'année 2016.
 
-12
+43)
 
 RS 281.1
 RSN 601
+45)
+FO 2015 N° 50
+44)
+
+12
 
 152.550
 Annexe
 (art. 64)
 I.
 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars
-199045), est abrogée.
+199046), est abrogée.
 II.
 La loi concernant les mesures de prévoyance en faveur des magistrats de
-l'ordre judiciaire, du 20 mars 199046), est modifiée comme suit:
+l'ordre judiciaire, du 20 mars 199047), est modifiée comme suit:
 Art. 8
 Renvoi
 
@@ -916,21 +928,19 @@ Les dispositions de la loi instituant une Caisse de pensions unique pour
 la fonction publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008,
 sont applicables pour le surplus.
 
-45)
 46)
+47)
 
 RLN XV 193
 RSN 162.612
 
 13
 
+152.550
 Loi sur la Caisse de pensions pour la fonction publique du canton
 de Neuchâtel (LCPFPub)
 TABLE DES MATIERES
 Articles
-
-14
-
 CHAPITRE 1
 
 Généralités
@@ -1026,6 +1036,9 @@ Abrogé ........................................................................
 Abrogé ..............................................................................................
 30
 
+14
+
+152.550
 Section 5
 
 Organe de révision et expert en prévoyance
@@ -1036,8 +1049,6 @@ Tâches ........................................................................
 CHAPITRE 5
 
 Prestations de la caisse
-
-152.550
 Principe ..............................................................................................
 32
 Prestations .........................................................................................
@@ -1070,6 +1081,7 @@ Abrogé ........................................................................
 43
 Abrogé ...............................................................................................
 44
+
 CHAPITRE 6
 
 Financement de la caisse
