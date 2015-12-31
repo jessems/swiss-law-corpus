@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "106.11"
 title: "Verordnung über das Amtsblatt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/15680/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/221957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3676"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Amtsblatt *
-Vom 25. November 1980 (Stand 1. Januar 2013)
-
+Vom 25. November 1980 (Stand 1. Januar 2016)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 22 der Staatsverfassung1),
 beschliesst:
@@ -32,20 +31,21 @@ Die Landeskanzlei verpachtet den kommerziellen Inseratenteil des Amtsblattes. *
 § 2*
 1
 Der Abonnementspreis des Amtsblattes inkl. Beilagen Gesetzessammlung
-und Register beträgt CHF 70 im Jahr, die Zustellung durch die Post im Gebiet
-der Schweiz inbegriffen, beginnend jeweils am 1. Januar. Für das angebrochene Jahr wird der Preis pro Monat durch die Landeskanzlei festgelegt.
+und Register beträgt CHF 100 im Jahr, die Zustellung durch die Post im Gebiet
+der Schweiz inbegriffen, beginnend jeweils am 1. Januar. Für das angebrochene Jahr wird der Preis pro Monat durch die Landeskanzlei festgelegt. Preis bei
+Auslandzustellung CHF 120. *
 2
-Der Preis der Einzelnummer des Amtsblattes inkl. Porto beträgt CHF 3.
+Der Preis der Einzelnummer des Amtsblattes inkl. Porto beträgt CHF 4. *
 3
 Der Preis der Einzelbroschüre Gesetzessammlung inkl. Porto beträgt
-CHF 3.50.
+CHF 5. *
 4
-Dienststellen, Ämter, Behörden, Mitglieder von Behörden, Schulen, Spitäler,
-Öffentlichrechtliche Institutionen usw. erhalten das Amtsblatt-Abonnement gratis. *
+Die kantonalen Instanzen, Mitglieder kantonaler Behörden und öffentlichrechtliche Institutionen, an welchen der Kanton allein oder mehrheitlich beteiligt
+ist, erhalten das Amtsblatt unentgeltlich. *
 § 3*
 1
-Der Zeilenpreis für folgende Publikationen beträgt CHF 3, pro Publikation
-aber mindestens CHF 12: *
+Der Zeilenpreis für folgende Publikationen beträgt CHF 4, pro Publikation
+aber mindestens CHF 15: *
 a.
 allgemeine Bekanntmachungen;
 b.
@@ -74,22 +74,20 @@ g.
 Betreibungs- und Konkursämter.
 2
 Die Pauschale für folgende Publikationen beträgt:
-a.
-pro Planauflage CHF 35;
+a. * pro Planauflage CHF 42;
 b.
 gerichtliche Publikationen:
-1.
-für eine Vorladung CHF 20;
-2.
-für eine Verbotsbewilligung CHF 30;
-3.
-für eine Konkurseröffnung bevorstehend CHF 20;
-c. * pro Submission CHF 90 bzw. Zeilenpreis;
+1. * für eine Vorladung CHF 24;
+2. * für eine Verbotsbewilligung CHF 36;
+3. * für eine Konkurseröffnung bevorstehend CHF 24;
+*
+c.
+pro Submission CHF 108 bzw. Zeilenpreis;
 d.
 pro Erbenaufruf oder Erbschaftsausschlagung CHF 25.
 3
 Für 3-malige Publikation der übrigen erbschaftsamtlichen Publikationen wird
-eine Pauschale von CHF 65 erhoben. *
+eine Pauschale von CHF 78 erhoben. *
 § 4
 1
 Die Publikationspreise sind zu entrichten für:
@@ -99,7 +97,7 @@ die Zentral- und Bezirksverwaltung sowie die richterlichen Behörden,
 b.
 die Bekanntmachungen der Gemeinden,
 c.
-die Bekanntmachungen ausserkantonaler Amtsstellen und öffentlich-rechtlicher Anstalten,
+die Bekanntmachungen ausserkantonaler Amtsstellen und öffentlichrechtlicher Anstalten,
 d.
 alle anderen amtlichen und halbamtlichen Publikationen.
 § 5*
@@ -113,8 +111,8 @@ Die Preise gemäss §§ 2 und 3 verstehen sich inklusive Mehrwertsteuer.
 1
 Es werden aufgehoben:
 a.
-die Regierungsratsverordnung vom 2. November 1976 1) über die Abonnements- und Publikationspreise für das Amtsblatt,
-1) GS 26.207, 226
+die Regierungsratsverordnung vom 2. November 1976 2) über die Abonnements- und Publikationspreise für das Amtsblatt,
+2) GS 26.207, 226
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -126,14 +124,14 @@ GS 27.607
 
 b.
 
-der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 1974 2) betreffend
+der Regierungsratsbeschluss Nr. 3355 vom 15. Oktober 1974 3) betreffend
 Verwaltungsbeiträge an die Kosten des Amtsblattes.
 
 § 7
 1
 Diese Verordnung tritt am 1. Januar 1981 in Kraft.
 
-2) Nicht publiziert.
+3) Nicht publiziert.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -143,8 +141,8 @@ GS 27.607
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -294,6 +292,116 @@ geändert
 
 wg. GS 37.1145
 
+08.12.2015
+
+01.01.2016
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 2 Abs. 4
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 2, lit. a.
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 2, lit. b., 1.
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 2, lit. b., 2.
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 2, lit. b., 3.
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 2, lit. c.
+
+geändert
+
+GS 2015.083
+
+08.12.2015
+
+01.01.2016
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2015.083
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 27.607
@@ -305,7 +413,7 @@ GS 27.607
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -363,6 +471,36 @@ totalrevidiert
 
 GS 31.806
 
+§ 2 Abs. 1
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
+§ 2 Abs. 2
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
+§ 2 Abs. 3
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
 § 2 Abs. 4
 
 29.02.2000
@@ -372,6 +510,16 @@ GS 31.806
 eingefügt
 
 GS 33.1163
+
+§ 2 Abs. 4
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
 
 §3
 
@@ -393,6 +541,16 @@ geändert
 
 GS 37.722
 
+§ 3 Abs. 1
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
 § 3 Abs. 1, lit. d.
 
 04.12.2012
@@ -402,6 +560,46 @@ GS 37.722
 aufgehoben
 
 wg. GS 37.1145
+
+§ 3 Abs. 2, lit. a.
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
+§ 3 Abs. 2, lit. b., 1.
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
+§ 3 Abs. 2, lit. b., 2.
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
+§ 3 Abs. 2, lit. b., 3.
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
 
 § 3 Abs. 2, lit. c.
 
@@ -413,6 +611,16 @@ geändert
 
 GS 37.722
 
+§ 3 Abs. 2, lit. c.
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
+
 § 3 Abs. 3
 
 06.12.2011
@@ -422,6 +630,16 @@ GS 37.722
 geändert
 
 GS 37.722
+
+§ 3 Abs. 3
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.083
 
 § 4 Abs. 1, lit. a.
 
