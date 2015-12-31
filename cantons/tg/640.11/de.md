@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/86625/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/86626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Staats- und Gemeindesteuern
-vom 10. November 1992 (Stand 1. Januar 2015)
+vom 10. November 1992 (Stand 1. Januar 2016)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -375,8 +375,10 @@ bei welchen nur ein Ehepartner erwerbstätig ist;
 3. * Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebende Ehepartner,
 bei welchen beide Ehepartner erwerbstätig sind;
 4. * Tarifcode D:
-a. * Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte;
-b. * Personen, die Ersatzeinkünfte von der Versicherungseinrichtung nicht
+a. *
+Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte;
+b. *
+Personen, die Ersatzeinkünfte von der Versicherungseinrichtung nicht
 nach Massgabe des versicherten Verdienstes ausgerichtet erhalten, für
 diese Einkünfte;
 5. * Tarifcode E: Personen, die im vereinfachten Abrechnungsverfahren nach
@@ -511,10 +513,6 @@ dem Steueramt am Ort, an dem die Tätigkeit ausgeübt wird;
 bei im Ausland wohnhaften Gläubigern oder Nutzniessern von Forderungen,
 für die ein Pfandrecht an Grundstücken im Kanton besteht, und bei im Aus land wohnhaften Grundstückvermittlern mit dem Steueramt am Ort des
 Grundstücks.
-§ 26b
-Mitwirkungsentschädigung *
-1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von drei Prozent des Steuerabzuges; diese bringt die Bezugsbehörde in der
-Quellensteuerrechnung zum Abzug.
 
 13
 
@@ -522,15 +520,23 @@ Quellensteuerrechnung zum Abzug.
 
 RRV Staats- und Gemeindesteuern (StV)
 
-Die Entschädigung kann gekürzt oder verweigert werden, wenn die Quellensteuer
+§ 26b
+Mitwirkungsentschädigung *
+1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision, welche die Bezugsbehörde in der Quellensteuerrechnung zum Abzug
+bringt. Die Provision beträgt: *
+1. * zwei Prozente des Steuerabzugs, sofern die Abrechnung elektronisch gemäss
+Absatz 4 erfolgt;
+2. * ein Prozent des Steuerabzugs, sofern die Abrechnung nicht gemäss Absatz 4
+erfolgt;
+3. * ein Prozent des Steuerabzugs auf Kapitalleistungen aus Vorsorge gemäss
+§ 25a, höchstens aber Fr. 100.–.
+2 Die Entschädigung kann gekürzt oder verweigert werden, wenn die Quellensteuer
 nicht fristgerecht oder nicht ordnungsgemäss abgerechnet wird. Verunmöglicht der
 Schuldner der steuerbaren Leistung eine Kontrolle der Steuererhebung, kann die
 Entschädigung zurückgefordert werden.
 3 Die AHV-Ausgleichskassen erhalten für den Bezug der nach § 38a des Gesetzes
 einkassierten Quellensteuern eine Provision von 10 Prozent. *
-4 Die Abrechnung kann vom Schuldner der steuerbaren Leistung mittels elektroni schem Lohnmeldeverfahren übermittelt werden. *
-2
-
+4 Die Abrechnung kann vom Schuldner der steuerbaren Leistung mittels elektroni schem Lohnmeldeverfahren oder online mit eQuest übermittelt werden. *
 § 26c *
 Meldepflicht der Arbeitgeber
 1 Arbeitgeber haben die Beschäftigung von Personen, die nach den §§ 109 oder 114
@@ -552,6 +558,13 @@ entgeltliche Übertragung eines Kaufrechtes oder Rückkaufrechtes an einem
 Grundstück;
 4.
 Verzicht auf ein Kauf- oder Rückkaufrecht gegen Entgelt.
+
+14
+
+RRV Staats- und Gemeindesteuern (StV)
+
+640.11
+
 § 28
 Kosten des Erwerbs und der Veräusserung
 1 Zu den mit dem Erwerb und der Veräusserung unmittelbar zusammenhängenden
@@ -561,13 +574,6 @@ Wertvermehrende Aufwendungen
 1 Nicht als wertvermehrende Aufwendungen gelten namentlich Unterhaltskosten sowie Investitionen, die den Unterhaltskosten gleichgestellt sind, Betriebsverluste,
 Zinsausfall auf dem Eigenkapital, Mietzinsausfälle, Kosten nicht ausgeführter
 Projekte und nicht als Einkommen versteuerte eigene Arbeit.
-
-14
-
-RRV Staats- und Gemeindesteuern (StV)
-
-640.11
-
 § 29a * Dauerhaftigkeit bei selbstgenutzter Wohnliegenschaft
 1 Eine dauernd und ausschliesslich selbstgenutzte Wohnliegenschaft im Sinne von
 § 129 Absatz 1 Ziffer 9 des Gesetzes liegt vor, wenn die Selbstbewohnung während
@@ -586,6 +592,13 @@ anders als durch den Verkauf abgewendet werden kann.
 1 Bei Überführungen von Grundstücken des Privatvermögens in das Geschäftsvermögen nach § 127 Absatz 2 Ziffer 3 des Gesetzes gilt als massgebender Überführungswert der ortsüblich erzielbare Marktwert. *
 2 Der Überführungswert gemäss Absatz 1 gilt neu als Einkommenssteuerwert des
 überführten Grundstücks. *
+
+15
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 § 31b * Umstrukturierung land- oder forstwirtschaftliche Betriebe
 1 Wird ein land- oder forstwirtschaftlicher Betrieb, nach Massgabe des Bundesrechts,
 im Zusammenhang mit einer Umstrukturierung (insbesondere Fusion, Spaltung oder
@@ -595,12 +608,6 @@ keine Grundstückgewinn- und Handänderungssteuern erhoben.
 2 Werden während den der Umstrukturierung nachfolgenden fünf Jahren Beteiligungsrechte zu einem über dem übertragenen steuerlichen Eigenkapital liegenden
 Preis veräussert, werden die übertragenen stillen Reserven auf den Grundstücken mit
 der Grundstückgewinn- und Handänderungssteuer nach den §§ 204 bis 206 des Gesetzes nachbesteuert. Die Steuerbilanz der juristischen Person wird entsprechend angepasst.
-
-15
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
 
 6. Steuerbehörden
 § 32
@@ -621,8 +628,16 @@ gewähren.
 Revisionstabelle
 1 Die Gemeindesteuerämter erstellen jedes Kalenderjahr eine Steuerrevisionstabelle
 nach den Weisungen der Steuerverwaltung. *
-2 Die eingeforderten Revisionsunterlagen sind der Steuerverwaltung zusammen mit
+
+16
+
+RRV Staats- und Gemeindesteuern (StV)
+
+640.11
+
+Die eingeforderten Revisionsunterlagen sind der Steuerverwaltung zusammen mit
 der Steuerrevisionstabelle bis spätestens am 31. Januar des folgenden Jahres einzureichen.
+2
 
 7. Veranlagungsverfahren
 § 35 *
@@ -632,16 +647,7 @@ der Steuerrevisionstabelle bis spätestens am 31. Januar des folgenden Jahres ei
 2 Ein überwiegendes öffentliches Interesse liegt vor, wenn die Auskunft über die
 Steuerdaten für die Erfüllung der öffentlichen Aufgabe notwendig ist, nicht auf andere Weise beschafft werden kann und keinen unverhältnismässigen Eingriff in die
 Rechte des Steuerpflichtigen darstellt.
-
-16
-
-RRV Staats- und Gemeindesteuern (StV)
-
-640.11
-
-Auskünfte an ausserkantonale Behörden können erteilt werden, sofern diese Gegenrecht halten.
-3
-
+3 Auskünfte an ausserkantonale Behörden können erteilt werden, sofern diese Gegenrecht halten.
 § 35a * Verfahren
 1 Gesuche um Auskunftserteilung oder Amtshilfe sind beim Departement für Finanzen und Soziales einzureichen. Sie sind zu begründen. Insbesondere sind Zweck und
 Umfang des Auskunftsbegehrens sowie seine Rechtsgrundlage anzugeben.
@@ -656,6 +662,13 @@ Datenweitergabe an Amt für Geoinformation
 der Applikation Grundsteuern genutzt werden.
 2 Die zusätzlichen Merkmale dürfen ausschliesslich für eine maschinelle oder manuelle Datenzusammenführung verwendet werden. Diese dürfen durch das Amt für
 Geoinformation weder genutzt noch Dritten zugänglich gemacht werden.
+
+17
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 § 36
 Akteneinsicht
 1 Die nicht vom Steuerpflichtigen eingereichten Akten stehen ihm zur Einsicht offen,
@@ -666,13 +679,6 @@ Weisungsrecht
 § 38
 Vertretung der Ehegatten im Einspracheverfahren
 1 Erscheint bei Steuerpflichtigen in ungetrennter Ehe nur ein Ehepartner zur Einspracheverhandlung, wird die vertragliche Vertretung unter Ehegatten vermutet.
-
-17
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
-
 § 39
 Nichterscheinen zur Einspracheverhandlung
 1 Eine neue Einspracheverhandlung wird nur dann angesetzt, wenn sich der Steuerpflichtige vorher entschuldigt hat oder wenn wichtige Gründe wie Landesabwesenheit, Krankheit oder Militärdienst ihn an einer rechtzeitigen Entschuldigung gehindert haben.
@@ -691,20 +697,23 @@ Steuererklärung eine Kanzleigebühr.
 4 Reicht eine steuerpflichtige Person die Steuererklärung nicht fristgerecht ein oder
 läuft eine erstreckte Frist unbenutzt ab, erfolgt eine Mahnung mit neuer Fristansetzung. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 50.– erhoben. *
 5 Die Kanzleigebühren werden mit der Steuerrechnung eröffnet und bezogen. Betreffend juristischer Personen erfolgen Eröffnung und Bezug zusammen mit der direkten Bundessteuerrechnung. Deren Anfechtung richtet sich nach § 191a des Gesetzes.
-6 Rechtskräftige Gebührenrechnungen gelten als definitive Rechtsöffnungstitel im
-Sinne von § 192 Absatz 4 des Gesetzes.
-§ 39c *
-Gebühren für schriftliche Auskünfte und Vorbescheide
-1 Für schriftliche Auskünfte und Vorbescheide, welche das übliche Ausmass übersteigen, kann die Steuerverwaltung Gebühren erheben. Die Gebühren werden mit
-der Auskunftserteilung in Rechnung gestellt, wobei § 39b Absätze 5 und 6 sinnge mäss gelten.
-§ 39d * Meldepflicht bei Mitarbeiterbeteiligungen
-1 Die Arbeitgeber haben der Veranlagungsbehörde sämtliche für die Veranlagung erforderlichen Angaben betreffend geldwerte Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und Ausübung von Mitarbeiteroptionen zu melden.
 
 18
 
 RRV Staats- und Gemeindesteuern (StV)
 
 640.11
+
+Rechtskräftige Gebührenrechnungen gelten als definitive Rechtsöffnungstitel im
+Sinne von § 192 Absatz 4 des Gesetzes.
+6
+
+§ 39c *
+Gebühren für schriftliche Auskünfte und Vorbescheide
+1 Für schriftliche Auskünfte und Vorbescheide, welche das übliche Ausmass übersteigen, kann die Steuerverwaltung Gebühren erheben. Die Gebühren werden mit
+der Auskunftserteilung in Rechnung gestellt, wobei § 39b Absätze 5 und 6 sinnge mäss gelten.
+§ 39d * Meldepflicht bei Mitarbeiterbeteiligungen
+1 Die Arbeitgeber haben der Veranlagungsbehörde sämtliche für die Veranlagung erforderlichen Angaben betreffend geldwerte Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und Ausübung von Mitarbeiteroptionen zu melden.
 
 8. Bezug und Sicherung der Steuern
 8.1. Fälligkeit
@@ -727,6 +736,13 @@ beim Tod des Steuerpflichtigen.
 1 Verlegt ein Steuerpflichtiger während der Steuerperiode seinen Wohnsitz in einen
 anderen Postnumerandokanton, werden auf allen Zahlungen, die er aufgrund einer
 provisorischen Steuerrechnung für diese Steuerperiode geleistet hat, bis zur Schlussrechnung Ausgleichszinsen zu seinen Gunsten berechnet.
+
+19
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 § 41 *
 Periodische Steuern, Verfalltag für natürliche Personen
 1 Als Verfalltag im Sinne von § 189 Ziffer 2 des Gesetzes gilt für die Einkommensund Vermögenssteuern:
@@ -741,13 +757,6 @@ bei Ende der Steuerpflicht vor dem 1. Juni, der 90. Tag nach Beendigung der
 Steuerpflicht.
 2 Zieht der Steuerpflichtige aus einem anderen Postnumerandokanton zu, gilt der ordentliche Verfalltermin.
 3 Bei Tod eines Ehegatten wird der Verfalltag so bestimmt, wie wenn die Steuer pflicht beider Ehegatten am Todestag enden und der überlebende Ehegatte am fol genden Tag neu in die Steuerpflicht eintreten würde.
-
-19
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
-
 § 41a * Periodische Steuern, Verfalltag für juristische Personen
 1 Als Verfalltag für die Gewinn- und Kapitalsteuern und die an deren Stelle geschuldeten Minimalsteuern vom Grundeigentum gilt der 240. Tag nach Beginn des Geschäftsjahres.
 2 Ist der ordentliche Verfalltag nach Absatz 1 noch nicht eingetreten, bestimmt sich
@@ -769,11 +778,20 @@ Lohnpfändungen zu erheben.
 § 43
 Steuern vom Grundeigentum
 1 Die Liegenschaftensteuer wird am 1. März fällig. *
-2 Die Grundstückgewinnsteuer verfällt am 90. Tag nach der zivilrechtlichen oder
+
+20
+
+RRV Staats- und Gemeindesteuern (StV)
+
+640.11
+
+Die Grundstückgewinnsteuer verfällt am 90. Tag nach der zivilrechtlichen oder
 wirtschaftlichen Handänderung. *
 3 Die Handänderungssteuer wird mit der Anmeldung zum Grundbucheintrag oder
 mit der wirtschaftlichen Handänderung fällig. *
 4 … *
+2
+
 § 44 *
 Bussen
 1 Bussen werden mit der Rechtskraft der Verfügung fällig.
@@ -784,12 +802,6 @@ Nachsteuern
 Zahlungsfrist
 1 Für Beträge, die mit der Schluss- oder Quellensteuerrechnung in Rechnung gestellt
 werden, wird eine Zahlungsfrist von 30 Tagen gewährt.
-
-20
-
-RRV Staats- und Gemeindesteuern (StV)
-
-640.11
 
 8.2. Steuerbezug
 § 46a * Mahn- und Inkassogebühren
@@ -805,6 +817,13 @@ Sinne von § 192 Absatz 4 des Gesetzes.
 Rückerstattungszins
 1 Hat ein Steuerpflichtiger aufgrund der Schlussrechnung zuviel Steuern bezahlt oder
 ist ein Revisionsbegehren gutgeheissen worden, ist ihm der zuviel bezahlte Steuerbetrag nebst Zins zurückzuerstatten.
+
+21
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 § 48 *
 Bezugslimiten
 1 Beläuft sich die einfache Steuer einer Steuerperiode bei den Hauptsteuern auf weniger als Fr. 30.–, werden sie nicht bezogen. *
@@ -814,16 +833,12 @@ wird sie nicht bezogen.
 4 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung,
 Verzugs- sowie Rückerstattungszinsen werden nicht bezogen beziehungsweise nicht
 ausbezahlt, wenn sie nicht mehr als Fr. 30.– betragen. *
+§ 48a * Rückkauf von Verlustscheinen
+1 Die Steuerverwaltung regelt den Rückkauf von Verlustscheinen unter dem Nominalwert.
 § 49
 Weisungsrecht
 1 Die Steuerverwaltung kann allen am Steuerbezug beteiligten Behörden Weisungen
 erteilen.
-
-21
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
 
 8.3. Stundung und Erlass
 § 50
@@ -840,17 +855,6 @@ steuerpflichtigen Person selbst und nicht ihren Gläubigern zugute zu kommen.
 die Situation im Zeitpunkt des Entscheides, daneben auch die Entwicklung seit der
 Veranlagung, auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die
 Zukunft.
-3 Die Behörde prüft, ob für die steuerpflichtige Person Einschränkungen in der
-Lebenshaltung geboten und zumutbar sind oder gewesen wären. Einschränkungen
-gelten grundsätzlich als zumutbar, wenn die Auslagen die sich nach den Ansätzen
-für die Berechnung des betreibungsrechtlichen Existenzminimums ergebenden
-Lebenshaltungskosten übersteigen.
-4 … *
-§ 50b * Erlassvoraussetzungen
-1 Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis
-zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in
-absehbarer Zeit nicht vollumfänglich beglichen werden kann. Für die Bezahlung des
-geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar.
 
 22
 
@@ -858,12 +862,26 @@ RRV Staats- und Gemeindesteuern (StV)
 
 640.11
 
-Ist die Überschuldung auf ausserordentliche Umstände (insbesondere Erwerbsunfähigkeit, Arbeitslosigkeit, hohe, nicht von Dritten gedeckte Krankheits- oder Pflegekosten) zurückzuführen, die in den persönlichen Verhältnissen begründet und nicht
+Die Behörde prüft, ob für die steuerpflichtige Person Einschränkungen in der
+Lebenshaltung geboten und zumutbar sind oder gewesen wären. Einschränkungen
+gelten grundsätzlich als zumutbar, wenn die Auslagen die sich nach den Ansätzen
+für die Berechnung des betreibungsrechtlichen Existenzminimums ergebenden
+Lebenshaltungskosten übersteigen.
+4 … *
+5 Ein Erlass kann an Auflagen und Bedingungen geknüpft werden. Werden diese
+nicht erfüllt, geht die Erlassforderung nicht unter. *
+3
+
+§ 50b * Erlassvoraussetzungen
+1 Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis
+zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in
+absehbarer Zeit nicht vollumfänglich beglichen werden kann. Für die Bezahlung des
+geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar.
+2 Ist die Überschuldung auf ausserordentliche Umstände (insbesondere Erwerbsunfähigkeit, Arbeitslosigkeit, hohe, nicht von Dritten gedeckte Krankheits- oder Pflegekosten) zurückzuführen, die in den persönlichen Verhältnissen begründet und nicht
 von der steuerpflichtigen Person verschuldet sind, liegt darin eine den Erlass rechtfertigende Ursache vor, unbesehen davon, ob allfällige, übrige Gläubiger im glei chen prozentualen Umfang auf ihre Forderungen verzichten.
 3 Ist die Überschuldung von der steuerpflichtigen Person verschuldet, kann ein Erlass nur dann gewährt werden, wenn die übrigen Gläubiger, deren Forderungen
 ebenfalls der 3. Klasse gemäss Artikel 219 Absatz 4 SchKG angehören, im gleichen
 prozentualen Umfang auf ihre Forderungen verzichten.
-2
 
 8.4. Steuersicherung
 § 51
@@ -871,6 +889,12 @@ Gesetzliches Pfandrecht
 1 Die Parteien sind anlässlich der öffentlichen Beurkundung des Vertrages, der eine
 Grundstückgewinnsteuerpflicht auslöst, auf das gesetzliche Pfandrecht und auf die
 Möglichkeit einer vertraglichen Sicherstellung der mutmasslichen Steuer hinzuweisen.
+
+23
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
 
 8.5. Ablieferung und Aufteilung
 § 52
@@ -892,13 +916,6 @@ der Veranlagung, dem Bezug und der Ablieferung der Steuern abgegolten.
 4 Für das Vollscanning der Steuerakten haben die Gemeinden eine Fallentschädigung
 von Fr. 5.– zu entrichten, welche mit der allgemeinen Mitwirkungsentschädigung
 nach § 201 Absatz 1 des Gesetzes verrechnet wird. *
-
-23
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
-
 § 53
 Ablieferung
 1 Die im Laufe eines Monats eingegangenen Hauptsteuern sind bis zum Ende des
@@ -913,6 +930,13 @@ Verweigerung der Mitwirkungsentschädigung gemäss § 201 Absatz 3 des Gesetzes.
 9. Gemeindesteuern
 § 54b * Wechsel der Steuerpflicht
 1 Für die Folgen des Beginns, der Änderung oder des Endes der Steuerpflicht aufgrund persönlicher und wirtschaftlicher Zugehörigkeit im interkommunalen Verhältnis gelten die interkantonalen Grundsätze sinngemäss.
+
+24
+
+RRV Staats- und Gemeindesteuern (StV)
+
+640.11
+
 § 55
 Kirchensteuern natürlicher Personen *
 1 Natürliche Personen haben Kirchensteuern zu entrichten, wenn sie einer Landeskirche angehören. Massgebend sind die Verhältnisse am Ende der Steuerperiode oder
@@ -927,13 +951,6 @@ zu entrichten.
 Austritt
 1 Der Austritt aus einer Landeskirche ist durch eine Bestätigung der zuständigen
 kirchlichen Behörde zu belegen.
-
-24
-
-RRV Staats- und Gemeindesteuern (StV)
-
-640.11
-
 § 58 *
 Kirchensteuern juristischer Personen
 1 Für die Berechnung des Verhältnisses der Niedergelassenen und Aufenthalter beider Konfessionen einer Politischen Gemeinde ist die registerbasierte Volkszählung
@@ -955,6 +972,12 @@ eine Konformitätsprüfung. *
 
 …
 
+25
+
+640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 11. Übergangs- und Schlussbestimmungen *
 § 62
 Steuerbefreiung
@@ -965,13 +988,6 @@ sind, bleiben weiterhin gültig.
 juristischer Personen werden aufgehoben.
 3 Die Steuerverwaltung kann bestimmen, welche der Organisationen gemäss Absatz
 2 von der Steuerpflicht weiterhin befreit sind.
-
-25
-
-640.11
-
-RRV Staats- und Gemeindesteuern (StV)
-
 § 62a * Kinderbetreuungskosten
 1 Von den Einkünften können die nachgewiesenen Kosten, höchstens aber
 Fr. 4 000.–, für die Drittbetreuung jedes Kindes, welches das 14. Altersjahr noch
@@ -1000,6 +1016,13 @@ mehr.
 Kindern oder unterstützungsbedürftigen Personen zusammenleben und deren Unterhalt zur Hauptsache bestreiten, gilt § 37 Absatz 2 des Gesetzes sinngemäss.
 2 Der Sozialabzug nach § 36 Absatz 2 Ziffer 5 des Gesetzes findet keine Anwendung
 mehr.
+
+26
+
+RRV Staats- und Gemeindesteuern (StV)
+
+640.11
+
 § 63c *
 Rückkaufsfähige Rentenversicherungen
 1 Rentenversicherungen unterliegen der Vermögenssteuer mit ihrem Rückkaufswert.
@@ -1012,7 +1035,7 @@ Inkrafttreten
 1. Januar 1995 in Kraft.
 3 Soweit sie die Kinderunterhaltsbeiträge betreffen, treten die §§ 25 Ziffer 5, 34 Absatz 1 Ziffer 5 und 36 Absatz 7 des Gesetzes am 1. Januar 1997 in Kraft.
 
-26
+27
 
 640.11
 
@@ -1063,6 +1086,8 @@ Titel 2.2.
 § 11c Abs. 1
 § 11c Abs. 1
 § 11c Abs. 1
+
+28
 
 Beschluss
 10.11.1992
@@ -1244,9 +1269,10 @@ ABl. 50/2009
 ABl. 48/2010
 ABl. 48/2011
 
-27
-
 640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 Element
 § 12 Abs. 2
 § 12a
@@ -1293,10 +1319,6 @@ b.
 § 22a Abs. 2
 § 22b
 § 22b Abs. 2
-
-28
-
-RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
 11.11.2003
@@ -1486,10 +1508,9 @@ ABl. 48/2013
 ABl. 42/1994
 ABl. 48/2013
 
+29
+
 640.11
-
-RRV Staats- und Gemeindesteuern (StV)
-
 Element
 § 22b Abs. 3
 § 23
@@ -1508,7 +1529,12 @@ Titel 4.3.
 § 26 Abs. 3
 § 26a
 § 26b
+§ 26b Abs. 1
+§ 26b Abs. 1, 1.
+§ 26b Abs. 1, 2.
+§ 26b Abs. 1, 3.
 § 26b Abs. 3
+§ 26b Abs. 4
 § 26b Abs. 4
 § 26c
 § 26c
@@ -1531,11 +1557,10 @@ Titel 4.3.
 § 39b Abs. 4
 § 39c
 § 39d
-§ 40
-§ 40 Abs. 4
-§ 40 Abs. 5
-§ 40a
-§ 41
+
+30
+
+RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
 26.11.2013
@@ -1555,8 +1580,13 @@ Beschluss
 11.11.2003
 18.10.1994
 11.11.2003
+24.11.2015
+24.11.2015
+24.11.2015
+24.11.2015
 04.12.2007
 26.11.2013
+24.11.2015
 11.11.2003
 02.12.2008
 26.11.2013
@@ -1578,11 +1608,6 @@ Beschluss
 26.11.2013
 27.11.2012
 26.11.2013
-18.08.1998
-14.06.2005
-28.11.2000
-23.10.2001
-28.11.2000
 
 Inkrafttreten
 01.01.2014
@@ -1602,8 +1627,13 @@ Inkrafttreten
 01.01.2004
 01.01.1995
 01.01.2004
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2014
+01.01.2016
 01.01.2004
 01.01.2009
 01.01.2014
@@ -1625,11 +1655,6 @@ Inkrafttreten
 01.01.2014
 01.01.2013
 01.01.2014
-01.01.1999
-01.07.2005
-01.01.2001
-01.01.2002
-01.01.2001
 
 Änderung
 eingefügt
@@ -1652,6 +1677,11 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1672,11 +1702,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
 
 Amtsblatt
 ABl. 48/2013
@@ -1696,8 +1721,13 @@ ABl. 45/2003
 ABl. 45/2003
 ABl. 42/1994
 ABl. 45/2003
+ABl. 48/2015
+ABl. 48/2015
+ABl. 48/2015
+ABl. 48/2015
 ABl. 49/2007
 ABl. 48/2013
+ABl. 48/2015
 ABl. 45/2003
 ABl. 49/2008
 ABl. 48/2013
@@ -1719,16 +1749,17 @@ ABl. 48/2012
 ABl. 48/2013
 ABl. 48/2012
 ABl. 48/2013
-ABl. 33/1998
-ABl. 24/2005
-ABl. 48/2000
-ABl. 44/2001
-ABl. 48/2000
-
-29
 
 640.11
+
+RRV Staats- und Gemeindesteuern (StV)
+
 Element
+§ 40
+§ 40 Abs. 4
+§ 40 Abs. 5
+§ 40a
+§ 41
 § 41a
 § 41b
 § 41b
@@ -1747,9 +1778,11 @@ Element
 § 48 Abs. 1
 § 48 Abs. 4
 § 48 Abs. 4
+§ 48a
 § 50 Abs. 4
 § 50a
 § 50a Abs. 4
+§ 50a Abs. 5
 § 50b
 § 52 Abs. 1
 § 52 Abs. 1
@@ -1767,19 +1800,13 @@ Element
 Titel 10.
 § 59
 § 59
-§ 60
-§ 60
-§ 60 Abs. 1
-§ 61
-§ 61
-Titel 11.
-§ 62a
-
-30
-
-RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
+18.08.1998
+14.06.2005
+28.11.2000
+23.10.2001
+28.11.2000
 28.11.2000
 28.11.2000
 07.12.2004
@@ -1798,9 +1825,11 @@ Beschluss
 30.11.2010
 28.11.2000
 02.12.2014
+24.11.2015
 11.11.2003
 23.10.2001
 11.11.2003
+24.11.2015
 27.11.2012
 23.10.2001
 05.12.2006
@@ -1818,15 +1847,13 @@ Beschluss
 27.11.2012
 18.10.1994
 27.11.2012
-08.12.2009
-27.11.2012
-18.08.1998
-28.11.2000
-30.11.2010
-27.11.2012
-28.11.2000
 
 Inkrafttreten
+01.01.1999
+01.07.2005
+01.01.2001
+01.01.2002
+01.01.2001
 01.01.2001
 01.01.2001
 01.01.2005
@@ -1845,9 +1872,11 @@ Inkrafttreten
 01.01.2011
 01.01.2001
 01.01.2015
+01.01.2016
 01.01.2004
 01.01.2002
 01.01.2004
+01.01.2016
 01.01.2013
 01.01.2002
 01.01.2007
@@ -1865,15 +1894,13 @@ Inkrafttreten
 01.01.2013
 01.01.1995
 01.01.2013
-01.01.2010
-01.01.2013
-01.01.1999
-01.01.2001
-01.01.2011
-01.01.2013
-01.01.2001
 
 Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1894,7 +1921,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1912,15 +1941,13 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
 
 Amtsblatt
+ABl. 33/1998
+ABl. 24/2005
+ABl. 48/2000
+ABl. 44/2001
+ABl. 48/2000
 ABl. 48/2000
 ABl. 48/2000
 ABl. 49/2004
@@ -1939,9 +1966,11 @@ ABl. 33/1998
 ABl. 48/2010
 ABl. 48/2000
 ABl. 49/2014
+ABl. 48/2015
 ABl. 45/2003
 ABl. 44/2001
 ABl. 45/2003
+ABl. 48/2015
 ABl. 48/2012
 ABl. 44/2001
 ABl. 49/2006
@@ -1959,19 +1988,18 @@ ABl. 48/2013
 ABl. 48/2012
 ABl. 42/1994
 ABl. 48/2012
-ABl. 50/2009
-ABl. 48/2012
-ABl. 33/1998
-ABl. 48/2000
-ABl. 48/2010
-ABl. 48/2012
-ABl. 48/2000
+
+31
 
 640.11
-
-RRV Staats- und Gemeindesteuern (StV)
-
 Element
+§ 60
+§ 60
+§ 60 Abs. 1
+§ 61
+§ 61
+Titel 11.
+§ 62a
 § 62a
 § 62b
 § 62b
@@ -1992,7 +2020,18 @@ Element
 § 63c
 § 63c
 
+32
+
+RRV Staats- und Gemeindesteuern (StV)
+
 Beschluss
+08.12.2009
+27.11.2012
+18.08.1998
+28.11.2000
+30.11.2010
+27.11.2012
+28.11.2000
 30.11.2010
 18.08.1998
 08.12.2009
@@ -2014,6 +2053,13 @@ Beschluss
 27.11.2012
 
 Inkrafttreten
+01.01.2010
+01.01.2013
+01.01.1999
+01.01.2001
+01.01.2011
+01.01.2013
+01.01.2001
 01.01.2011
 01.01.1999
 01.01.2010
@@ -2035,6 +2081,13 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 eingefügt
 aufgehoben
@@ -2056,6 +2109,13 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+ABl. 50/2009
+ABl. 48/2012
+ABl. 33/1998
+ABl. 48/2000
+ABl. 48/2010
+ABl. 48/2012
+ABl. 48/2000
 ABl. 48/2010
 ABl. 33/1998
 ABl. 50/2009
@@ -2075,5 +2135,3 @@ ABl. 48/2005
 ABl. 49/2006
 ABl. 49/2007
 ABl. 48/2012
-
-31
