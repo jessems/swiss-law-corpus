@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.100/versions/1389/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.100/versions/2161/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/70"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenver
 
 (EG AHVG/IVG)
 
-Vom 15.03.1994 (Stand 01.01.2009)
+Vom 15.03.1994 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -51,7 +51,9 @@ beschliesst:
 
 <sup>1</sup> Die Verwaltungskommission ist das oberste Organ der SVA Aargau. \*
 
-<sup>2</sup> Die Verwaltungskommission besteht aus 5 Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die übrigen 4 Mitglieder.
+<sup>2</sup> Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die übrigen Mitglieder. \*
+
+<sup>2<sup>bis</sup></sup> Wählbar sind Personen, die bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre der Verwaltungskommission angehört haben. \*
 
 <sup>3</sup> Der Regierungsrat setzt die Entschädigungen für die Mitglieder der Verwaltungskommission fest.
 
@@ -70,11 +72,11 @@ beschliesst:
 
 ###### § 7 Amtsdauer
 
-<sup>1</sup> Die Amtsdauer der Verwaltungskommission und der übrigen Organe fällt mit jener des Regierungsrates zusammen.
+<sup>1</sup> Die Amtsdauer der Verwaltungskommission und der Revisionsstelle beträgt ein Jahr. \*
 
 ###### § 8 Direktion
 
-<sup>1</sup> Der Regierungsrat wählt die Direktorin oder den Direktor der SVA Aargau. \*
+<sup>1</sup> Die Verwaltungskommission stellt die Direktorin oder den Direktor der SVA Aargau an. \*
 
 <sup>2</sup> Die Direktorin oder der Direktor
 
@@ -210,6 +212,10 @@ Bd. 14 S. 685
 | 04.12.2007 | 01.01.2009 | § 12a | eingefügt | 2008 S. 371 |
 | 04.12.2007 | 01.01.2009 | § 12b | eingefügt | 2008 S. 371 |
 | 04.12.2007 | 01.01.2009 | § 15 | totalrevidiert | 2008 S. 371 |
+| 30.06.2015 | 01.01.2016 | § 5 Abs. 2 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 5 Abs. 2<sup>bis</sup> | eingefügt | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 7 Abs. 1 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 8 Abs. 1 | geändert | 2015/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -221,7 +227,11 @@ Bd. 14 S. 685
 | § 3 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 34 |
 | § 4 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 5 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 5 Abs. 2 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 5 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 7 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 8 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 8 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
 | § 8 Abs. 2, lit. b) | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 8 Abs. 2, lit. c) | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 9 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
