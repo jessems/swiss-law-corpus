@@ -3,273 +3,175 @@ jurisdiction: "NW"
 number: "764.1"
 title: "Gesetz über die familienergänzende Kinderbetreuung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/69317/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/764.1/versions/536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13562"
-format: "pdf"
+format: "lexwork"
 ---
 
-764.1 Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsgesetz, KiBG)
-vom 24. Oktober 2012 1
+764.1
+
+Gesetz<br>über die familienergänzende Kinderbetreuung
+
+(Kinderbetreuungsgesetz, KiBG)
+
+vom 24.10.2012 (Stand 01.01.2016)
+
 Der Landrat von Nidwalden,
+
 gestützt auf Art. 29 und 60 der Kantonsverfassung,
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Gesetz regelt die Finanzierung der familienergänzenden Betreuung von Kindern vor Beginn ihrer Schulpflicht in anerkannten Kindertagesstätten und Tagesfamilien (Betreuungseinrichtungen).
 
-Dieses Gesetz regelt die Finanzierung der familienergänzenden Betreuung von Kindern vor Beginn ihrer Schulpflicht in
-anerkannten Kindertagesstätten und Tagesfamilien (Betreuungseinrichtungen).
-Art. 2
+###### Art. 2 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt, insbesondere die Vereinbarkeit von Familie sowie Erwerbstätigkeit oder Ausbildung durch erwerbs- und ausbildungsverträgliche Betreuungsformen zu erleichtern.
 
-Dieses Gesetz bezweckt, insbesondere die Vereinbarkeit von Familie sowie Erwerbstätigkeit oder Ausbildung durch
-erwerbs- und ausbildungsverträgliche Betreuungsformen zu erleichtern.
-II.
+# 2 Betreuungseinrichtungen und Vermittlungsstellen
 
-BETREUUNGSEINRICHTUNGEN UND VERMITTLUNGSSTELLEN
+###### Art. 3 Betreuungseinrichtungen
 
-Art. 3
+<sup>1</sup> Der Kanton kann Betreuungseinrichtungen im Kanton als beitragsberechtigt anerkennen:
 
-Betreuungseinrichtungen
+- 1. die einem Bedarf entsprechen;
+- 2. die den Bestimmungen der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^1] entsprechen;
+- 3. deren Angebot allgemein zugänglich ist;
+- 4. die einkommens- und vermögensabhängige Beiträge von den Obhutsberechtigten erheben;
+- 5. für die eine wirtschaftliche Betriebsführung gewährleistet ist; und
+- 6. deren Qualitätsstandards den kantonalen Vorgaben entsprechen.
 
-1 Der Kanton kann Betreuungseinrichtungen im Kanton als beitragsberechtigt anerkennen:
+<sup>2</sup> Auf die Anerkennung als beitragsberechtige Betreuungseinrichtung besteht kein Rechtsanspruch.
 
-1.
+###### Art. 4 Vermittlungsstellen
 
-die einem Bedarf entsprechen;
+<sup>1</sup> Der Kanton kann für die Vermittlung von Kindern in Tagesfamilien eine Vermittlungsstelle anerkennen, sofern sie die Voraussetzungen gemäss Art. 3 Abs. 1 Ziff. 1, 3, 5 und 6 erfüllt.
 
-2.
+###### Art. 5 Aufgaben des Kantons
 
-die den Bestimmungen der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
-Adoption (PAVO) 2 entsprechen;
+<sup>1</sup> Der Kanton übt die Aufsicht über den Vollzug der Kinderbetreuungsgesetzgebung aus.
 
-3.
+<sup>2</sup> Er hat zudem insbesondere folgende Aufgaben:
 
-deren Angebot allgemein zugänglich ist;
+- 1. Bestimmung der Qualitätsstandards der Betreuungsangebote;
+- 2. Kontrolle der Einhaltung der Qualitätsstandards;
+- 3. zusammen mit den politischen Gemeinden (Gemeinden) die periodische Ermittlung von Bedarf und Angebot an Betreuungsplätzen;
+- 4. Koordination der Betreuungsangebote;
+- 5. Anerkennung beitragsberechtigter Betreuungseinrichtungen;
+- 6. Festlegung der Zusammensetzung und Höhe der Normkosten für die Kinderbetreuung in Kindertagesstätten und Tagesfamilien.
 
-4.
+# 3 Beiträge des Kantons und der Gemeinden
 
-die einkommens- und vermögensabhängige Beiträge von den Obhutsberechtigten erheben;
+###### Art. 6 Grundsatz
 
-5.
+<sup>1</sup> Die Gemeinden leisten Obhutsberechtigten Beiträge an deren Kosten für die familienergänzende Kinderbetreuung in beitragsberechtigten Betreuungseinrichtungen im Kanton.
 
-für die eine wirtschaftliche Betriebsführung gewährleistet ist; und
+<sup>2</sup> Der Regierungsrat bestimmt in einer Verordnung:
 
-6.
+- 1. nach vorgängiger Anhörung die Höhe der Beiträge der Gemeinden; und
+- 2. im Rahmen der bewilligten Kredite die Höhe der Beiträge des Kantons.
 
-deren Qualitätsstandards den kantonalen Vorgaben entsprechen.
-2 Auf die Anerkennung als beitragsberechtige Betreuungseinrichtung besteht kein Rechtsanspruch.
+###### Art. 7 Kantonsbeitrag
 
-Art. 4
+<sup>1</sup> Der Kanton entrichtet anerkannten Betreuungseinrichtungen und Vermittlungsstellen jährliche Beiträge im Rahmen der bewilligten Budgetkredite.
 
-Vermittlungsstellen
+###### Art. 8 Gemeindebeiträge 1. Bemessung
 
-Der Kanton kann für die Vermittlung von Kindern in Tagesfamilien eine Vermittlungsstelle anerkennen, sofern sie die
-Voraussetzungen gemäss Art. 3 Abs. 1 Ziff. 1, 3, 5 und 6 erfüllt.
-Art. 5
+<sup>1</sup> Der Gemeindebeitrag richtet sich nach:
 
-Aufgaben des Kantons
+- 1. den Normkosten beziehungsweise den tatsächlichen Kosten der Betreuungseinrichtung, soweit diese die Normkosten nicht übersteigen;
+- 2. der ausserfamiliären zeitlichen Inanspruchnahme der Obhutsberechtigten wie insbesondere Erwerbstätigkeit oder Ausbildung; und
+- 3, der wirtschaftlichen Leistungsfähigkeit des Haushalts, in welchem das zu betreuende Kind wohnt. Sie berechnet sich nach dem steuerbaren Einkommen und Vermögen.
 
-1 Der Kanton übt die Aufsicht über den Vollzug der Kinderbetreuungsgesetzgebung aus.
-2 Er hat zudem insbesondere folgende Aufgaben:
+###### Art. 9 2. Anspruchsberechtigung
 
-1.
+<sup>1</sup> Anspruch auf Gemeindebeiträge haben Obhutsberechtigte mit Wohnsitz im Kanton Nidwalden, die infolge ausserfamiliärer zeitlicher Inanspruchnahme wie insbesondere Erwerbstätigkeit oder Ausbildung Angebote anerkannter Betreuungseinrichtungen nutzen.
 
-Bestimmung der Qualitätsstandards der Betreuungsangebote;
+<sup>2</sup> Diese zeitliche Inanspruchnahme hat mindestens zu umfassen:
 
-2.
+- 1. 120 Prozent bei:
+  -  zwei Obhutsberechtigten im selben Haushalt;
+  -  einem allein erziehenden, obhutsberechtigten Elternteil mit im gleichen Haushalt lebender Partnerin oder lebendem Partner;
+- 2. 20 Prozent bei einem allein erziehenden, obhutsberechtigten Elternteil.
 
-Kontrolle der Einhaltung der Qualitätsstandards;
+<sup>3</sup> Die zeitliche Inanspruchnahme und die Dauer der ausserfamiliären Betreuung haben in einem angemessenen Verhältnis zu stehen.
 
-3.
+###### Art. 10 3. freiwillige Beiträge
 
-zusammen mit den politischen Gemeinden (Gemeinden) die periodische Ermittlung von Bedarf und Angebot an
-Betreuungsplätzen;
+<sup>1</sup> Die Gemeinden können Beiträge an Obhutsberechtigte mit Wohnsitz im Kanton Nidwalden ausrichten, die aus Gründen, welche in ihrer Person liegen wie insbesondere Krankheit, Unfall oder Invalidität, Angebote anerkannter Betreuungseinrichtungen nutzen.
 
-4.
+###### Art. 11 4. Verfügung
 
-Koordination der Betreuungsangebote;
+<sup>1</sup> Die Gemeinden legen ihre Beiträge in einer Verfügung fest.
 
-5.
+<sup>2</sup> Sie können den Erlass der Verfügung in der Gemeindeordnung oder in einem Reglement einer Kommission übertragen. \*
 
-Anerkennung beitragsberechtigter Betreuungseinrichtungen;
+###### Art. 12 5. Auszahlung
 
-6.
+<sup>1</sup> Die Gemeindebeiträge sind unter Vorbehalt von Art. 13 den beitragsberechtigten Betreuungseinrichtungen auszuzahlen.
 
-Festlegung der Zusammensetzung und Höhe der Normkosten für die Kinderbetreuung in Kindertagesstätten und
-Tagesfamilien.
+<sup>2</sup> Die Betreuungseinrichtungen stellen den Obhutsberechtigten den um den Gemeindebeitrag reduzierten Tarif in Rechnung.
 
-III.
+###### Art. 13 Abrechnung für Tagesfamilien
 
-BEITRÄGE DES KANTONS UND DER GEMEINDEN
+<sup>1</sup> Die Abrechnung für Tagesfamilien erfolgt ausschliesslich über die anerkannten Vermittlungsstellen.
 
-Art. 6
+###### Art. 14 Rückerstattung
 
-Grundsatz
+<sup>1</sup> Unrechtmässig bezogene Beiträge sind zurückzuerstatten.
 
-1 Die Gemeinden leisten Obhutsberechtigten Beiträge an deren Kosten für die familienergänzende Kinderbetreuung in
-beitragsberechtigten Betreuungseinrichtungen im Kanton.
-2 Der Regierungsrat bestimmt in einer Verordnung:
+<sup>2</sup> Wer Beiträge gutgläubig empfangen hat, muss diese nicht zurückerstatten, wenn eine grosse Härte vorliegt.
 
-1.
+<sup>3</sup> Der Rückforderungsanspruch erlischt mit dem Ablauf zweier Jahre, nachdem der Kanton beziehungsweise die Gemeinde Kenntnis davon erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung der Beitragsleistung. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
 
-nach vorgängiger Anhörung die Höhe der Beiträge der Gemeinden; und
+# 4 Rechtsschutz- und Strafbestimmung
 
-2.
+###### Art. 15 \* Einsprache
 
-im Rahmen der bewilligten Kredite die Höhe der Beiträge des Kantons.
+<sup>1</sup> Gegen Entscheide kann binnen 20 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
 
-Art. 7
+###### Art. 16 Strafbestimmung
 
-Kantonsbeitrag
+<sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich falsche Angaben zur Erlangung von Gemeindebeiträgen macht.
 
-Der Kanton entrichtet anerkannten Betreuungseinrichtungen und Vermittlungsstellen jährliche Beiträge im Rahmen der
-bewilligten Budgetkredite.
-Art. 8
+# 5 Vollzugs- und Schlussbestimmungen
 
-Gemeindebeiträge
-1. Bemessung
+###### Art. 17 Vollzug
 
-Der Gemeindebeitrag richtet sich nach:
-1.
+<sup>1</sup> Der Regierungsrat erlässt in einer Verordnung die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, indem er insbesondere:
 
-den Normkosten beziehungsweise den tatsächlichen Kosten der Betreuungseinrichtung, soweit diese die
-Normkosten nicht übersteigen;
+- 1. das Verfahren und die Zuständigkeiten regelt;
+- 2. die Beiträge von Kanton und Gemeinden an die Kosten der familienergänzenden Kinderbetreuung festlegt;
+- 3. die Voraussetzungen für die Berechnung und die Höhe der Normkosten für die Kinderbetreuung in Kindertagesstätten und Tagesfamilien festlegt.
 
-2.
+###### Art. 18 Inkrafttreten
 
-der ausserfamiliären zeitlichen Inanspruchnahme der Obhutsberechtigten wie insbesondere Erwerbstätigkeit oder
-Ausbildung; und
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-3.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^2].
 
-der wirtschaftlichen Leistungsfähigkeit des Haushalts, in welchem das zu betreuende Kind wohnt. Sie berechnet
-sich nach dem steuerbaren Einkommen und Vermögen.
+A 2012, 1647, A 2013, 115
 
-Art. 9
+# Änderungstabelle - Nach Beschluss
 
-2. Anspruchsberechtigung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.10.2012 | 01.01.2013 | Erlass | Erstfassung | A 2012, 1647, A 2013, 115 |
+| 27.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 15 | totalrevidiert | A 2015, 881, 1338 |
 
-1 Anspruch auf Gemeindebeiträge haben Obhutsberechtigte mit Wohnsitz im Kanton Nidwalden, die infolge
-ausserfamiliärer zeitlicher Inanspruchnahme wie insbesondere Erwerbstätigkeit oder Ausbildung Angebote anerkannter
-Betreuungseinrichtungen nutzen.
-2 Diese zeitliche Inanspruchnahme hat mindestens zu umfassen:
+# Änderungstabelle - Nach Artikel
 
-1.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.10.2012 | 01.01.2013 | Erstfassung | A 2012, 1647, A 2013, 115 |
+| Art. 11 Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 15 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
 
-2.
-
-120 Prozent bei:
-a)
-
-zwei Obhutsberechtigten im selben Haushalt;
-
-b)
-
-einem allein erziehenden, obhutsberechtigten Elternteil mit im gleichen Haushalt lebender Partnerin oder
-lebendem Partner;
-
-20 Prozent bei einem allein erziehenden, obhutsberechtigten Elternteil.
-
-3 Die zeitliche Inanspruchnahme und die Dauer der ausserfamiliären Betreuung haben in einem angemessenen
-Verhältnis zu stehen.
-
-Art. 10
-
-3. freiwillige Beiträge
-
-Die Gemeinden können Beiträge an Obhutsberechtigte mit Wohnsitz im Kanton Nidwalden ausrichten, die aus Gründen,
-welche in ihrer Person liegen wie insbesondere Krankheit, Unfall oder Invalidität, Angebote anerkannter
-Betreuungseinrichtungen nutzen.
-Art. 11
-
-4. Verfügung
-
-Die Gemeinden legen ihre Beiträge in einer Verfügung fest.
-Art. 12
-
-5. Auszahlung
-
-1 Die Gemeindebeiträge sind unter Vorbehalt von Art. 13 den beitragsberechtigten Betreuungseinrichtungen
-auszuzahlen.
-2 Die Betreuungseinrichtungen stellen den Obhutsberechtigten den um den Gemeindebeitrag reduzierten Tarif in
-Rechnung.
-
-Art. 13
-
-Abrechnung für Tagesfamilien
-
-Die Abrechnung für Tagesfamilien erfolgt ausschliesslich über die anerkannten Vermittlungsstellen.
-Art. 14
-
-Rückerstattung
-
-1 Unrechtmässig bezogene Beiträge sind zurückzuerstatten.
-2 Wer Beiträge gutgläubig empfangen hat, muss diese nicht zurückerstatten, wenn eine grosse Härte vorliegt.
-3 Der Rückforderungsanspruch erlischt mit dem Ablauf zweier Jahre, nachdem der Kanton beziehungsweise die
-Gemeinde Kenntnis davon erhalten hat, spätestens aber mit dem Ablauf von fünf Jahren nach der Entrichtung der
-Beitragsleistung. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht
-eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
-
-IV.
-
-RECHTSSCHUTZ- UND STRAFBESTIMMUNG
-
-Art. 15
-
-Rechtsmittel
-
-1 Gegen Verfügungen kann binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat Beschwerde erhoben
-werden.
-2 Gegen Verfügungen und Entscheide des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung beim
-Verwaltungsgericht Beschwerde erhoben werden.
-
-Art. 16
-
-Strafbestimmung
-
-Mit Busse wird bestraft, wer vorsätzlich falsche Angaben zur Erlangung von Gemeindebeiträgen macht.
-V.
-
-VOLLZUGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 17
-
-Vollzug
-
-Der Regierungsrat erlässt in einer Verordnung die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, indem er
-insbesondere:
-1.
-
-das Verfahren und die Zuständigkeiten regelt;
-
-2.
-
-die Beiträge von Kanton und Gemeinden an die Kosten der familienergänzenden Kinderbetreuung festlegt;
-
-3.
-
-die Voraussetzungen für die Berechnung und die Höhe der Normkosten für die Kinderbetreuung in
-Kindertagesstätten und Tagesfamilien festlegt.
-
-Art. 18
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
-
-Endnoten
-1
-
-A 2012, 1647, A 2013, 115; in Kraft seit 1. Januar 2013
-
-2
-
-SR 211.222.338
+[^1]: SR 211.222.338
+[^2]: In Kraft seit 1. Januar 2013
