@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66970/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/66971/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den steuerlichen Abzug von Berufskosten
 bei unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 (Stand 1. Januar 2011)
+vom 3. Januar 1995 (Stand 1. Januar 2016)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz (VV
 zum StG) vom 18. November 19941),
@@ -24,37 +24,20 @@ Grundsatz
 
 1
 
-Als steuerlich abziehbare Berufskosten bei unselbstständiger
-Erwerbstätigkeit gelten Aufwendungen, die für die Erzielung des
-Einkommens erforderlich sind und in einem direkten ursächlichen
-Zusammenhang dazu stehen.
+Als steuerlich abziehbare Berufskosten bei unselbstständiger Erwerbstätigkeit gelten Aufwendungen, die für die Erzielung des Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen.
 2
 
-Nicht abziehbar sind die vom Arbeitgeber bzw. der Arbeitgeberin oder
-einer Drittperson übernommenen Aufwendungen, der durch die berufliche
-Stellung der Steuerpflichtigen bedingte Privataufwand (sogenannte
-Standesauslagen) und die Aufwendungen für den Unterhalt der
-Steuerpflichtigen und deren Familie (Art. 36 Bst. a StG).
+Nicht abziehbar sind die vom Arbeitgeber bzw. der Arbeitgeberin oder einer Drittperson übernommenen Aufwendungen, der durch die berufliche
+Stellung der Steuerpflichtigen bedingte Privataufwand (sogenannte Standesauslagen) und die Aufwendungen für den Unterhalt der Steuerpflichtigen und deren Familie (Art. 36 Bst. a StG).
 Art. 2
 
 Ehegatte und Ehegattin
 
 1
 
-Die Abzüge für Berufskosten stehen jedem unselbstständig
-erwerbenden Ehegatten und jeder unselbstständig erwerbenden
-Ehegattin zu. Bei Mitarbeit im Beruf, Geschäft oder Gewerbe des
-Ehegatten oder der Ehegattin sind sie zulässig, wenn ein
-Arbeitsverhältnis besteht und hierüber mit den Sozialversicherungen
-abgerechnet wird.
-
-1
-
-GDB 641.41
-
-OGS 1995, 57
-
-641.412
+Die Abzüge für Berufskosten stehen jedem unselbstständig erwerbenden Ehegatten und jeder unselbstständig erwerbenden Ehegattin zu. Bei
+Mitarbeit im Beruf, Geschäft oder Gewerbe des Ehegatten oder der Ehegattin sind sie zulässig, wenn ein Arbeitsverhältnis besteht und hierüber
+mit den Sozialversicherungen abgerechnet wird.
 Art. 3
 
 Fahrkosten
@@ -62,20 +45,23 @@ Fahrkosten
 1
 
 Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte
-können bei Benützung der öffentlichen Verkehrsmittel die tatsächlich
-entstehenden Auslagen abgezogen werden.
+können bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
+1)
+
+GDB 641.41
+
+OGS 1995, 57
+
+641.412
 2
 
-Bei Benützung privater Fahrzeuge sind als notwendige Kosten die
-Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel
-anfallen würden.
+Bei Benützung privater Fahrzeuge sind als notwendige Kosten die Auslagen abziehbar, die bei Benützung der öffentlichen Verkehrsmittel anfallen würden.
 3
 
 Steht kein öffentliches Verkehrsmittel zur Verfügung oder ist dessen
-Benützung aus sachlichen Gründen nicht zumutbar, so können die
-Kosten des privaten Fahrzeugs gemäss den Pauschalen im Anhang
-abgezogen werden. Der Nachweis höherer berufsnotwendiger Kosten
-bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
+Benützung aus sachlichen Gründen nicht zumutbar, so können die Kosten
+des privaten Fahrzeugs gemäss den Pauschalen im Anhang abgezogen
+werden. Der Nachweis höherer berufsnotwendiger Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
 4
 
 Für die Hin- und Rückfahrt über Mittag ist der Fahrkostenabzug auf die
@@ -99,63 +85,47 @@ bei durchgehender Schicht- oder Nachtarbeit.
 2
 
 Nur der halbe Abzug ist zulässig, wenn die Verpflegung vom Arbeitgeber
-oder der Arbeitgeberin verbilligt wird (Beiträge in bar, Abgabe von
-Gutscheinen usw.) oder wenn sie in einer Kantine, einem
-Personalrestaurant oder einer Gaststätte des Arbeitgebers oder der
-Arbeitgeberin eingenommen werden kann.
+oder der Arbeitgeberin verbilligt wird (Beiträge in bar, Abgabe von Gutscheinen usw.) oder wenn sie in einer Kantine, einem Personalrestaurant
+oder einer Gaststätte des Arbeitgebers oder der Arbeitgeberin eingenommen werden kann.
 3
 
-Kein Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber
-oder die Arbeitgeberin bei der Bewertung von Naturalbezügen die von
-den Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich
-der oder die Steuerpflichtige zu Preisen verpflegen kann, die unter diesen
-Bewertungsansätzen liegen.
+Kein Abzug ist mangels Mehrkosten zulässig, wenn der Arbeitgeber oder
+die Arbeitgeberin bei der Bewertung von Naturalbezügen die von den
+Steuerbehörden festgelegten Ansätze unterschreitet oder wenn sich der
+oder die Steuerpflichtige zu Preisen verpflegen kann, die unter diesen Bewertungsansätzen liegen.
 4
 
-Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit
-gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu
-Hause eingenommen werden können.
-
-2
-
-641.412
+Der Schichtarbeit ist die gestaffelte (unregelmässige) Arbeitszeit gleichgestellt, sofern beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause
+eingenommen werden können.
 5
 
 Die Anzahl Tage mit Schicht- oder Nachtarbeit ist vom Arbeitgeber oder
 der Arbeitgeberin im Lohnausweis anzugeben.
 6
 
-Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit
-jenem nach Art. 7 Abs. 2 dieser Ausführungsbestimmungen beansprucht
+Der Pauschalabzug nach Absatz 1 oder 2 kann nicht gleichzeitig mit jenem nach Art. 7 Abs. 2 dieser Ausführungsbestimmungen beansprucht
 werden.
+
+2
+
+641.412
 Art. 5
 
 Übrige Berufskosten
 
 1
 
-Als übrige Berufskosten können die für die Berufsausübung
-erforderlichen Auslagen für Berufswerkzeuge (samt EDV-Hard- und
--Software), Fachliteratur, privates Arbeitszimmer, Berufskleider,
-besondern Schuh- und Kleiderverschleiss, Schwerarbeit usw. als
-Pauschale gemäss Anhang abgezogen werden. Vorbehalten bleiben der
-Nachweis höherer Kosten (Art. 9 dieser Ausführungsbestimmungen)
-sowie der Abzug der Weiterbildungs- und Umschulungskosten (Art. 6
-dieser Ausführungsbestimmungen).
+Als übrige Berufskosten können die für die Berufsausübung erforderlichen Auslagen für Berufswerkzeuge (samt EDV-Hard- und -Software),
+Fachliteratur, privates Arbeitszimmer, Berufskleider, besondern Schuhund Kleiderverschleiss, Schwerarbeit usw. als Pauschale gemäss Anhang
+abgezogen werden. Vorbehalten bleiben der Nachweis höherer Kosten
+(Art. 9 dieser Ausführungsbestimmungen) sowie der Abzug der Weiterbildungs- und Umschulungskosten (Art. 6 dieser Ausführungsbestimmungen).
 2
 
-Der Pauschalabzug ist angemessen zu kürzen, wenn die
-unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres
-oder als Teilzeitarbeit ausgeübt wird.
-Art. 6
+Der Pauschalabzug ist angemessen zu kürzen, wenn die unselbstständige Erwerbstätigkeit bloss während eines Teils des Jahres oder als Teilzeitarbeit ausgeübt wird.
+Art. 6 *
 
-Weiterbildungs- und Umschulungskosten
+…
 
-1
-
-Abziehbar sind die mit der gegenwärtigen Berufsausübung
-zusammenhängenden Weiterbildungs- und Umschulungskosten. Nicht
-abzugsfähig sind eigentliche Ausbildungskosten (Art. 36 Bst. b StG).
 Art. 7
 
 Auswärtiger Wochenaufenthalt
@@ -163,65 +133,48 @@ Auswärtiger Wochenaufenthalt
 1
 
 Steuerpflichtige, die an den Arbeitstagen am Arbeitsort bleiben und dort
-übernachten
-müssen
-(sogenannter
-Wochenaufenthalt),
-jedoch
-regelmässig für die Freitage an den steuerlichen Wohnsitz zurückkehren,
-können die Mehrkosten für den auswärtigen Aufenthalt abziehen.
+übernachten müssen (sogenannter Wochenaufenthalt), jedoch regelmässig für die Freitage an den steuerlichen Wohnsitz zurückkehren, können
+die Mehrkosten für den auswärtigen Aufenthalt abziehen.
 2
 
-Für den Abzug der notwendigen Mehrkosten der auswärtigen
-Verpflegung werden Pauschalansätze im Anhang festgelegt. Der
-Nachweis höherer Kosten ist ausgeschlossen.
+Für den Abzug der notwendigen Mehrkosten der auswärtigen Verpflegung werden Pauschalansätze im Anhang festgelegt. Der Nachweis
+höherer Kosten ist ausgeschlossen.
 3
 
-Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen
-Auslagen für ein Zimmer abziehbar. Für Unterkunftskosten bei
-auswärtigem Wochenaufenthalt ist ein Pauschalabzug gemäss Anhang
-zulässig. Vorbehalten bleibt der Nachweis höherer Kosten.
-
-3
-
-641.412
+Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für ein Zimmer abziehbar. Für Unterkunftskosten bei auswärtigem
+Wochenaufenthalt ist ein Pauschalabzug gemäss Anhang zulässig. Vorbehalten bleibt der Nachweis höherer Kosten.
 4
 
-Als notwendige Fahrkosten sind abziehbar die Kosten der
-regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie die
-Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss
-Art. 3 dieser Ausführungsbestimmungen.
+Als notwendige Fahrkosten sind abziehbar die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss Art. 3 dieser Ausführungsbestimmungen.
 Art. 8
 
 Gelegentlicher Nebenerwerb
 
 1
 
-Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen
-Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der
-Nachweis höherer Kosten bleibt vorbehalten (Art. 9 dieser
-Ausführungsbestimmungen).
+Für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten ist ein Pauschalabzug gemäss Anhang zulässig. Der Nachweis
+höherer Kosten bleibt vorbehalten (Art. 9 dieser Ausführungsbestimmungen).
+3
+
+641.412
 Art. 9
 
 Nachweis höherer Kosten bei Pauschalansätzen
 
 1
 
-Werden anstelle einer Pauschale gemäss Art. 3 Abs. 3, Art. 5 Abs. 1
-und Art. 8 dieser Ausführungsbestimmungen höhere Kosten geltend
-gemacht, so sind die gesamten tatsächlichen Auslagen und deren
-berufliche Notwendigkeit nachzuweisen.
+Werden anstelle einer Pauschale gemäss Art. 3 Abs. 3, Art. 5 Abs. 1 und
+Art. 8 dieser Ausführungsbestimmungen höhere Kosten geltend gemacht,
+so sind die gesamten tatsächlichen Auslagen und deren berufliche Notwendigkeit nachzuweisen.
 Art. 10
-1
 
 Inkrafttreten
+
+1
 
 Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
 1995 in Kraft.
 
-4
-
-641.412
 Informationen zum Erlass
 Urpsüngliche Fundstelle: OGS 1995, 57
 geändert durch
@@ -238,9 +191,11 @@ geändert durch
 - Nachtrag vom 9. Dezember 2008, in Kraft seit 1. Januar 2009 (OGS
 2008, 121),
 - Nachtrag vom 18. Oktober 2011, in Kraft rückwirkend ab 1. Januar 2011
-(OGS 2011, 54)
+(OGS 2011, 54),
+- Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS
+2015, 66)
 
-5
+4
 
 641.412
 
@@ -257,20 +212,30 @@ Fundstelle
 
 03.01.1995
 10.12.1996
+01.12.2015
+01.12.2015
 
 01.01.1995
 01.01.1997
+01.01.2016
+01.01.2016
 
 Erlass
 Art. 3 Abs. 4
+Art. 6
+Anhang 1
 
 Erstfassung
 geändert
+aufgehoben
+Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
+OGS 2015, 66
+OGS 2015, 66
 
-6
+5
 
 641.412
 
@@ -287,20 +252,30 @@ Fundstelle
 
 Erlass
 Art. 3 Abs. 4
+Art. 6
+Anhang 1
 
 03.01.1995
 10.12.1996
+01.12.2015
+01.12.2015
 
 01.01.1995
 01.01.1997
+01.01.2016
+01.01.2016
 
 Erstfassung
 geändert
+aufgehoben
+Inhalt geändert
 
 OGS 1995, 57
 OGS 1997, 46
+OGS 2015, 66
+OGS 2015, 66
 
-7
+6
 
 641.412
 
@@ -310,7 +285,7 @@ steuerlichen Abzug von Berufskosten bei
 unselbstständiger Erwerbstätigkeit
 vom 3. Januar 1995 1
 Die Pauschalansätze für Berufskosten je Bemessungsjahr betragen:
-1. Fahrkosten privater Fahrzeuge (Art. 3 Abs. 3 AB)
+1. 2 Fahrkosten privater Fahrzeuge (Art. 3 Abs. 3 AB)
 Fahrräder, Motorfahrräder, Kleinmotorräder bis 50 cm³ Hubraum
 (gelbes Kontrollschild)
 
@@ -326,9 +301,9 @@ je Fahrkilometer *
 
 –.40
 
-Autos 2
+Autos
 
-bis 15 000 km
+bis 10 000 km
 
 je Fahrkilometer*
 
@@ -338,7 +313,7 @@ darüber
 
 je Fahrkilometer*
 
-–.50
+–.40
 
 für
 die
@@ -353,45 +328,54 @@ nicht zumutbar ist
 
 je Fahrkilometer generell
 
-–.50
+–.40
 
 * Vorbehalten bleibt die Beschränkung für Hin- und Rückfahrt über Mittag
 auf den vollen Abzug für auswärtige Verpflegung (Art. 3 Abs. 4 AB).
-2. Mehrkosten für Verpflegung
+2. 3 Mehrkosten für Verpflegung
 a.
+
+1
+
+2
+
+3
 
 Bei auswärtiger Verpflegung bzw. Schicht- oder Nachtarbeit
 (Art. 4 Abs. 1 und 2 AB)
-– voller Abzug
-
-1
-2
-3
-4
-
-je Hauptmahlzeit bzw. Tag
-im Jahr
 
 Fr.
-15.– 3
-3 200.– 4
+
+– voller Abzug
+
+15.–
+
+je Hauptmahlzeit bzw. Tag
 
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002
-Rubrik "Autos" geändert durch Nachtrag vom 18. Oktober 2011
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
+2000, Nachtrag vom 26. November 2002, Nachtrag vom 5. Dezember 2006,
+Nachtrag vom 9. Dezember 2008, Nachtrag vom 18. Oktober 2011 und Nachtrag
+vom 1. Dezember 2015
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002, Nachtrag vom 9. Dezember 2008,
+Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
 
 641.412
 
 – halber Abzug
 b.
 
+im Jahr
+
+3 200.–
+
 je Hauptmahlzeit bzw. Tag
 im Jahr
 
-7.50 5
-1 600.– 6
+7.50
+1 600.–
 
 Bei auswärtigem Wochenaufenthalt (Art. 7 Abs. 2 AB)
 – voller Abzug
@@ -403,16 +387,16 @@ halber Abzug zulässig ist
 im Tag
 im Jahr
 
-30.– 7
-6 400.– 8
+30.–
+6 400.–
 
 im Tag
 im Jahr
 
-22.50 9
-4 800.– 10
+22.50
+4 800.–
 
-3. Übrige Berufskosten (Art. 5 Abs. 1 AB)
+3. 4 Übrige Berufskosten (Art. 5 Abs. 1 AB)
 Zehn Prozent des Nettolohns,
 nach Abzug von AHV-, ALV-,
 BVG-Beiträgen, UVG-Prämien
@@ -423,38 +407,29 @@ höchstens im Jahr
 
 4 100.–
 
-4. Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt
+4. 5 Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt
 (Art. 7 AB)
 
 im Jahr
 
-4 800.– 11
+4 800.–
 
-5. Gelegentlicher Nebenerwerb (Art. 8 AB)
+5. 6 Gelegentlicher Nebenerwerb (Art. 8 AB)
 20 Prozent der Nettoeinkünfte
 
+4
 5
 6
-7
-8
-9
-10
-11
-12
-13
 
 mindestens im Jahr
 höchstens im Jahr
 
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 18. Oktober 2011
-Geändert durch Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 5. Dezember 2006
+800.–
+2 400.–
 
-800.– 12
-2 400.– 13
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002 und Nachtrag vom 18. Oktober 2011
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
