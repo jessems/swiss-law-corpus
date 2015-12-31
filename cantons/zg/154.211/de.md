@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2015-07-18"
-source: "https://www.lexfind.ch/tolv/101957/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Vollziehungsverordnung zum Gesetz über das
 Arbeitsverhältnis des Staatspersonals
 (Personalverordnung)
-Vom 12. Dezember 1994 (Stand 18. Juli 2015)
+Vom 12. Dezember 1994 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 73 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
@@ -102,7 +102,8 @@ SR 220
 
 Die zuständigen Stellen führen die Personaldossiers nach den Vorgaben
 und Grundsätzen der Verordnung über die Aktenführung 1). Die Dossiers
-werden entweder unter Verwendung des hierfür vom Personalamt zur Verfügung gestellten Systems vollständig elektronisch oder vollständig physisch geführt. *
+werden entweder unter Verwendung des hierfür vom Personalamt zur Verfügung gestellten Systems vollständig elektronisch oder vollständig physisch
+geführt. *
 5
 Das Personalamt führt eine Datensammlung mit Kopien der ihm zugestellten gehaltsrelevanten Personalakten. *
 § 3a *
@@ -409,8 +410,7 @@ Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, den Eintritt und die
 des Gehaltes sowie der Zulagen, Entschädigungen und Vergütungen aller
 Art Einfluss haben, unaufgefordert dem Personalamt zu melden.
 2
-Öffentliche Nebenämter und Nebenerwerbstätigkeiten sind bei der Anstellung offen zu legen und von den Mitarbeiterinnen und Mitarbeitern
-während der Anstellung unaufgefordert der zuständigen Stelle zwecks Bewilligung zu melden. *
+Öffentliche Nebenämter und Nebenerwerbstätigkeiten sind bei der Anstellung offen zu legen und von den Mitarbeiterinnen und Mitarbeitern während der Anstellung unaufgefordert der zuständigen Stelle zwecks Bewilligung zu melden. *
 3
 In besonderen Fällen, namentlich bei Lehrpersonen und beim Reinigungspersonal mit einem Beschäftigungsumfang von weniger als 50 %, können
 die Direktionen von der unaufgeforderten Pflicht zur Meldung von
@@ -467,10 +467,8 @@ BGS 156.1
 2
 
 Ein Geschenk oder Vorteil von geringem Wert liegt vor und darf angenommen werden, wenn:
-a) der Wert des Geschenks oder Vorteils nicht mehr als 150 Franken
-beträgt, wobei mehrere Geschenke von der gleichen Geberin bzw.
-dem gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts
-zusammenzuzählen sind; und
+a) der Wert des Geschenks oder Vorteils nicht mehr als 150 Franken beträgt, wobei mehrere Geschenke von der gleichen Geberin bzw. dem
+gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts zusammenzuzählen sind; und
 b) das Geschenk oder der Vorteil nicht geeignet ist, einen Beschaffungsoder Entscheid-Prozess zu beeinflussen; und
 c) das Geschenk oder der Vorteil eine erbrachte Dienstleistung honoriert
 oder Ausdruck einer allgemeinen Wertschätzung des Kantons oder seiner Vertreterin bzw. seines Vertreters ist.
@@ -621,29 +619,10 @@ des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 …
 
-§ 32
-Reisechecks
-1
-Reisechecks werden mit einer Verbilligung von 20 % abgegeben.
-2
-Pro Kalenderjahr dürfen bezogen werden:
-a) * Von verheirateten oder in eingetragener Partnerschaft lebenden Mitarbeiterinnen und Mitarbeitern Reisechecks im Nennwert von
-Fr. 1000.–;
-b) von ledigen Mitarbeiterinnen und Mitarbeitern sowie von Lehrlingen
-und Pensionierten Reisechecks im Nennwert von Fr. 800.–;
+§ 32 *
 
-15
+…
 
-154.211
-c)
-
-von Mitarbeiterinnen und Mitarbeitern, die nach den Vorschriften des
-Gesetzes über die Kinderzulage Anspruch auf Kinderzulagen haben,
-zusätzliche Reisechecks im Nennwert von Fr. 200.– für jedes Kind.
-3
-Bei Teilzeitarbeit oder Beginn bzw. Ende des Arbeitsverhältnisses während
-des Jahres besteht der Anspruch auf Reisechecks anteilsmässig nach
-Massgabe des Teilpensums bzw. der Beschäftigungsdauer. *
 § 33 *
 
 …
@@ -652,6 +631,9 @@ Massgabe des Teilpensums bzw. der Beschäftigungsdauer. *
 
 …
 
+15
+
+154.211
 4.6. Verhinderung an der Arbeitsleistung
 § 35 *
 
@@ -684,6 +666,10 @@ Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten 
 
 …
 
+§ 42 *
+
+…
+
 1)
 2)
 
@@ -691,13 +677,6 @@ Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten 
 
 GS 19, 293
 erledigte Übergangsbestimmung
-
-154.211
-§ 42 *
-
-…
-
-17
 
 154.211
 
@@ -740,8 +719,6 @@ Beschluss
 07.07.2015
 07.07.2015
 
-18
-
 Inkrafttreten
 01.01.1995
 01.01.1997
@@ -894,6 +871,8 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 
+17
+
 154.211
 Beschluss
 07.07.2015
@@ -935,6 +914,8 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
+
+18
 
 Inkrafttreten
 18.07.2015
@@ -1100,8 +1081,6 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 
-19
-
 154.211
 Beschluss
 07.07.2015
@@ -1137,8 +1116,7 @@ Beschluss
 07.07.2015
 07.07.2015
 07.07.2015
-
-20
+25.08.2015
 
 Inkrafttreten
 18.07.2015
@@ -1174,6 +1152,7 @@ Inkrafttreten
 18.07.2015
 18.07.2015
 18.07.2015
+01.01.2016
 
 Element
 § 10b
@@ -1209,6 +1188,7 @@ Titel 4.1a.
 § 32 Abs. 3
 § 41
 § 42
+§ 32
 
 Änderung
 eingefügt
@@ -1242,6 +1222,7 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 
@@ -1279,6 +1260,9 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 GS 2015/033
+GS 2015/055
+
+19
 
 154.211
 
@@ -1320,6 +1304,8 @@ Erlass
 § 4 Abs. 2
 § 4 Abs. 2, a)
 § 4 Abs. 2, b)
+
+20
 
 Beschluss
 12.12.1994
@@ -1473,8 +1459,6 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 
-21
-
 154.211
 Element
 § 4 Abs. 2, c)
@@ -1516,8 +1500,6 @@ Titel 4.1a.
 § 17a
 § 17b
 § 17c
-
-22
 
 Beschluss
 07.07.2015
@@ -1683,6 +1665,8 @@ GS 2015/033
 GS 2015/033
 GS 2015/033
 
+21
+
 154.211
 Element
 § 17d
@@ -1705,6 +1689,7 @@ Element
 § 29a
 § 30
 § 31
+§ 32
 § 32 Abs. 2, a)
 § 32 Abs. 3
 § 33
@@ -1718,6 +1703,8 @@ Element
 § 37
 § 41
 § 42
+
+22
 
 Beschluss
 07.07.2015
@@ -1740,6 +1727,7 @@ Beschluss
 07.07.2015
 04.10.2011
 04.10.2011
+25.08.2015
 02.10.2007
 07.07.2015
 04.10.2011
@@ -1775,6 +1763,7 @@ Inkrafttreten
 18.07.2015
 01.01.2012
 01.01.2012
+01.01.2016
 01.01.2008
 18.07.2015
 01.01.2012
@@ -1808,6 +1797,7 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1845,6 +1835,7 @@ GS 30, 561
 GS 2015/033
 GS 31, 301
 GS 31, 301
+GS 2015/055
 GS 29, 349
 GS 2015/033
 GS 31, 301
@@ -1858,5 +1849,3 @@ GS 31, 301
 GS 31, 301
 GS 2015/033
 GS 2015/033
-
-23
