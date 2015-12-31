@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "921.110"
 title: "Regolamento della Legge cantonale sulle foreste"
 lang: "it"
-version: "2015-10-09"
-source: "https://www.lexfind.ch/tolv/115439/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/115444/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21144"
 format: "pdf"
 ---
@@ -191,7 +191,7 @@ IV. …
 
 7
 
-VI. Dissodamenti a scopo agricolo
+V. Dissodamenti a scopo agricolo
 8
 1I dissodamenti a scopo agricolo possono essere concessi se indispensabili alla
 Art. 11
@@ -201,13 +201,11 @@ Registro fondiario la menzione che alla cessazione dell’attività agricola il 
 3Per la procedura vale l’art. 7.
 Art. 12
 
+2
+
 9
 
 …
-
-C. Distanza dal bosco (art. 6 LCFo)
-
-2
 
 Nota marginale modificata dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
 Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
@@ -226,28 +224,51 @@ Art. modificato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
 Art. abrogato dal R 27.2.2007; in vigore dal 1.1.2007 - BU 2007, 73.
 3
 
-1Il Municipio può concedere deroghe sino a 6 m per edifici ed impianti, di superficie e
+C. Distanza dal bosco: definizione, deroghe
+e distanze minime inferiori (art. 6 LCFo)
+10
+I. Definizione
+11
 Art. 13
-sotterranei, solo con il consenso della Sezione (preavviso vincolante).
-2Per edifici principali ed impianti possono essere concesse deroghe se a causa delle caratteristiche del
-fondo ne è impedita un’utilizzazione razionale secondo i parametri di zona.
-3Per costruzioni accessorie possono essere concesse deroghe solo se è dimostrata l’ubicazione
-vincolata e sussiste un proporzionato nesso funzionale con la costruzione principale.
-4La Sezione, appurata la necessità della deroga, formula il preavviso vincolante tenendo conto in
-particolare del valore ecologico del bosco, del pericolo d’incendio, delle possibilità di taglio e
-d’esbosco e della sua accessibilità.
-5Non sono concesse deroghe per edifici principali previsti su fondi risultanti da frazionamenti
-iscritti a Registro fondiario dopo l’entrata in vigore del presente regolamento.
-
-D. Tassa di compensazione (art. 8 LCFo)
-Obbligo di pagamento
-1Il beneficiario di un’autorizzazione di dissodamento che non è in grado di fornire il
+La distanza dalla foresta è misurata in maniera orizzontale dalla costruzione al limite
+del bosco accertato secondo le direttive cantonali per l’accertamento del bosco e del suo margine
+del 16 gennaio 2007.
+II. Deroghe (art. 6 cpv. 1 LCFo)
+12
+Art. 13a 1Per le costruzioni possono essere concesse deroghe alla distanza minima dal bosco
+solamente in presenza di comprovate necessità di carattere oggettivo, tenendo segnatamente
+conto delle caratteristiche del fondo, dell’andamento del limite del bosco e, nella zona edificabile,
+di un’utilizzazione razionale secondo i parametri di zona.
+2La Sezione, appurata la necessità della deroga, formula l’avviso vincolante considerando le
+esigenze di conservazione, di cura e di utilizzazione del bosco: in particolare va tenuto conto del
+valore ecologico del bosco, del pericolo d’incendio, delle possibilità di taglio e d’esbosco e della
+sua accessibilità.
+3Non possono essere concesse deroghe, segnatamente:
+a) per costruzioni previste su fondi risultanti da frazionamenti iscritti a registro fondiario dopo
+l’entrata in vigore del presente regolamento, qualora tale mutazione abbia reso più difficile
+l’edificazione per rapporto al rispetto della distanza dal bosco;
+b) per costruzioni suscettibili di causare incendi di bosco.
+III. Distanze minime inferiori (art. 6 cpv. 2 LCFo)
+13
+Art. 13b 1Sono definite costruzioni minori o accessorie quelle costruzioni, o parti di costruzione,
+che di regola per ingombro e destinazione non arrecano pregiudizio alla conservazione, alla cura e
+all’utilizzazione del bosco.
+2Le costruzioni minori o accessorie possono sorgere fino a 6 m, rispettivamente 2 m, dal limite del
+bosco secondo quanto indicato nell’allegato.
+3La Sezione stabilisce caso per caso l’appartenenza o meno delle costruzioni minori o accessorie
+ai gruppi indicati nell’allegato. Essa può inoltre escludere l’applicabilità dell’art. 6 cpv. 2 LCFo in
+casi suscettibili di pregiudicare seriamente le funzioni del bosco.
+IV. Responsabilità (art. 6 cpv. 1 e 2 LCFo)
+14
+Art. 13c In caso di autorizzazione in applicazione dell’art. 6 cpv. 1 e 2 LCFo è esclusa la
+responsabilità dello Stato per danni derivanti dalla foresta o dalla sua gestione.
+D. Contributo finanziario (art. 8 LCFo)
+15
+Importo forfettario
+16
 Art. 14
-compenso ai sensi dell’art. 7 LFo deve versare una tassa di compensazione.
-2L’importo è destinato a finanziare i progetti di compenso approvati dalla Sezione e al
-finanziamento di misure volte al mantenimento e alla valorizzazione delle funzioni del bosco.
-3La tassa di compensazione è definita nella decisione di dissodamento ed è esigibile con la
-crescita in giudicato della stessa.
+L’ammontare del contributo finanziario è fissato in fr. 20.- per ogni mq di dissodamento
+definitivo.
 E. Contributo di compensazione
 (plus valore, art. 9 LCFo)
 1Il contributo di compensazione equivale alla metà della differenza tra il valore di stima
@@ -262,6 +283,22 @@ opere pubbliche.
 crescita in giudicato della decisione di dissodamento.
 5L’importo è destinato al finanziamento di misure volte al mantenimento e alla valorizzazione delle
 funzioni del bosco.
+10
+
+Nota marginale modificata dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+Art. modificato dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+12
+Art. introdotto dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+13
+Art. introdotto dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+14
+Art. introdotto dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+15
+Nota marginale modificata dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+16
+Art. modificato dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+11
+
 F. Limitazioni d’accesso (art. 10 LCFo)
 1La Sezione può limitare l’accesso al bosco nei seguenti casi:
 Art. 16
@@ -289,16 +326,13 @@ Art. 18
 manifestazioni di cui all’articolo 17 RLCFo, e meglio:
 a) alla Sezione della circolazione per le manifestazioni soggette alla Legge cantonale di
 applicazione alla Legge federale sulla circolazione stradale del 24 settembre 1985;
-
-all’Ufficio permessi e passaporti per le manifestazioni soggette alla Legge sui campeggi del
+b) all’Ufficio permessi e passaporti per le manifestazioni soggette alla Legge sui campeggi del
 16 aprile 1985;
 c) al Municipio per altre manifestazioni non contemplate alle lett. a) e b).
 2Per manifestazioni cantonali la Sezione può esprimere il suo preavviso vincolante sulla base di
 un calendario annuale.
 3In ogni caso il Municipio è tenuto ad informare i proprietari e la popolazione tramite la
 pubblicazione agli albi comunali.
-b)
-
 1La Sezione rilascia l’autorizzazione per le manifestazioni di cui all’art. 18 let. c)
 Art. 19
 previste sul territorio di più Comuni.
@@ -325,6 +359,7 @@ b) il deposito non autorizzato di qualsiasi materiale;
 c) la limitazione in crescita delle piante ad eccezione della potatura delle selve;
 d) piccole costruzioni o piccoli impianti non forestali, per i quali non è necessaria
 un’autorizzazione di dissodamento.
+
 II. Deroghe
 1Le utilizzazioni dannose sono vietate. Può essere concessa una deroga qualora
 Art. 22
@@ -357,9 +392,7 @@ L. Alienazione e frazionamento (art. 15 LCFo)
 1La Sezione preavvisa all’indirizzo dell’autorità competente l’alienazione di bosco
 Art. 23
 appartenente ad un ente pubblico.
-
 2La Sezione preavvisa all’indirizzo dell’autorità competente il frazionamento di fondi boschivi o di
-
 fondi che confinano con il bosco tenendo conto degli articoli 75 e 101 della legge cantonale sul
 raggruppamento e la permuta dei terreni del 23 novembre 1970 (LRPT).
 CAPITOLO III
@@ -390,6 +423,7 @@ consenso della Sezione;
 d) l’impianto e l’esercizio di sistemi di monitoraggio;
 e) l’allontanamento di alberi e tronchi che possono creare situazioni di pericolo negli alvei dei
 torrenti.
+
 III. Sistemi di preallarme
 1Se la situazione lo esige i Comuni, in collaborazione con la Sezione, istituiscono
 Art. 26
@@ -397,8 +431,7 @@ servizi di preallarme e provvedono alla posa e alla gestione di stazioni di misu
 2Sulla scorta dei piani delle zone soggette a pericoli naturali i Comuni elaborano i piani di
 evacuazione. In casi di pericolo incombente provvedono all’evacuazione ed allo sbarramento delle
 zone a rischio.
-IV. Misure di prevenzione dagli incendi
-di bosco
+IV. Misure di prevenzione dagli incendi di bosco
 1La prevenzione dagli incendi è attuata tramite l’esecuzione di opere tecniche, in
 Art. 27
 particolare:
@@ -418,16 +451,13 @@ spegnimento aereo in base alla Convenzione del 25 maggio 2000 tra il Dipartiment
 le ditte ticinesi di elicotteri per la lotta contro gli incendi di boschi in Ticino mediante elicotteri. Essa
 collabora con i Centri di Soccorso ai sensi degli art. 12 e 14 RaLLI durante le operazioni di
 spegnimento.
-
 3La Sezione allega un rapporto incendi alle fatture dei Corpi pompieri e dei mezzi di spegnimento
-
 prima del pagamento da parte del Cantone.
 B. Interventi urgenti (art. 17 LCFo)
 Art. 29
 La Sezione garantisce la consulenza ai Comuni, ai Patriziati e ai Consorzi e autorizza
 gli interventi immediati e urgenti di ripristino che la situazione richiede.
-C. Accertamento dei
-pericoli naturali (art. 18 LCFo)
+C. Accertamento dei pericoli naturali (art. 18 LCFo)
 Art. 30
 L’accertamento dei territori esposti a pericoli naturali avviene mediante i piani delle
 zone soggette a pericoli naturali previsti dalla Legge sui territori soggetti a pericoli naturali del 29
@@ -452,6 +482,7 @@ III. Reti stradali forestali
 Art. 33
 I piani di rete stradale forestale, approvati tecnicamente dalla Sezione, sono integrati
 nel piano forestale cantonale.
+
 IV. Categorie di utenti
 1Autorizzazioni eccezionali ai sensi dell’art. 13 cpv. 2 LCFo per la circolazione con
 Art. 34
@@ -479,16 +510,15 @@ Art. 37
 Se non prevista dal progetto di costruzione della strada forestale, la posa di barriere è
 retta dalla Legge edilizia cantonale del 13 marzo 1991 (LE).
 B. Gestione (art. 19 LCFo)
-
 1La gestione del bosco consiste negli interventi selvicolturali, nella costruzione di
 Art. 38
 infrastrutture di allacciamento e di trasporto, nel miglioramento delle condizioni di proprietà, nella
 conservazione della capacità produttività della stazione e nella salvaguardia della biodiversità.
 2Essa viene definita nell’ambito della pianificazione forestale.
-10
+17
 
 C. Taglio di piante in bosco
-11
+18
 1Chi vuole tagliare alberi in bosco deve fare domanda preventiva al circondario
 Art. 39
 competente. Dove non esiste un contratto di gestione, il richiedente che non è proprietario del
@@ -516,7 +546,13 @@ loro ponderazione;
 c) un’analisi delle condizioni stazionali, dello stato e delle tendenze evolutive del bosco come
 pure dei vincoli giuridici che lo toccano;
 d) le prescrizioni che regolano la gestione del bosco e la protezione della biodiversità;
-e) l’identificazione delle tematiche e dei comprensori geografici che necessitano di
+17
+18
+
+Nota marginale modificata dal R 26.6.2012; in vigore dal 3.7.2012 - BU 2012, 295.
+Art. modificato dal R 26.6.2012; in vigore dal 3.7.2012 - BU 2012, 295.
+
+l’identificazione delle tematiche e dei comprensori geografici che necessitano di
 approfondimento;
 f) gli approfondimenti identificati al punto precedente.
 II. Procedura di approvazione
@@ -531,6 +567,8 @@ III. Modifiche
 5Il piano forestale cantonale è aggiornato periodicamente. Importanti modifiche sono sottoposte
 alla procedura di approvazione di cui al cpv. 4. La Sezione decide sulla necessità di un
 aggiornamento del piano forestale cantonale.
+e)
+
 F. Piano di gestione (art. 21 LCFo)
 I. In generale
 1Il piano di gestione considera i contenuti della pianificazione di ordine superiore e:
@@ -541,16 +579,7 @@ e trasporto;
 c) fissa le condizioni per l’esecuzione e il controllo dei lavori.
 2Un piano di gestione deve essere allestito nei seguenti casi:
 a) quando ciò è prescritto dalla pianificazione di ordine superiore;
-
-10
-11
-
-Nota marginale modificata dal R 26.6.2012; in vigore dal 3.7.2012 - BU 2012, 295.
-Art. modificato dal R 26.6.2012; in vigore dal 3.7.2012 - BU 2012, 295.
-
-b)
-
-quando i proprietari intendono presentare richieste di finanziamento pubblico per le attività di
+b) quando i proprietari intendono presentare richieste di finanziamento pubblico per le attività di
 gestione;
 c) laddove l’utilizzazione prevista è di entità o intensità tale da richiedere una programmazione
 degli interventi allo scopo di assicurare una gestione sostenibile;
@@ -586,6 +615,7 @@ H. Riserve forestali (art. 23 LCFo)
 Art. 44
 Le riserve forestali sono definite e istituite in base a un concetto elaborato dalla
 Sezione e approvato dal Consiglio di Stato.
+
 I. Riserve genetiche
 1La Sezione predispone un catasto cantonale delle riserve genetiche e dei popolamenti
 Art. 45
@@ -610,16 +640,14 @@ cantonale e i danni forestali causati dalla pressione degli ungulati selvatici.
 2Il Regolamento di applicazione alla legge sulla caccia e la protezione dei mammiferi e degli
 uccelli selvatici e i piani di abbattimento degli ungulati selvatici devono tenere conto dello stato di
 rinnovazione del bosco, specialmente di quello con particolare funzione protettiva.
-
 3Laddove la necessità e lo stato di rinnovazione del bosco lo esigono, la Sezione elabora dei
-
 concetti regionali di prevenzione dei danni causati dagli ungulati selvatici.
 CAPITOLO V
 Provvedimenti promozionali
-12
+19
 
 A. Formazione obbligatoria (art. 26 cpv. 2 LCFo)
-13
+20
 1La Sezione, nell’ambito delle proposte annuali di formazione continua, coordina le
 Art. 48
 domande e le offerte e organizza i corsi obbligatori e gli esami di competenza allo scopo di
@@ -646,9 +674,17 @@ forestali (E28 e E29);
 b) coloro che svolgono occasionalmente lavori di abbattimento alberi a titolo professionale in
 altre aziende (E28);
 c) coloro che svolgono lavori di abbattimento alberi per il proprio fabbisogno o per quello di terzi,
-per quantitativi superiori ai 15 m³ all’anno (E28).
+per quantitativi superiori ai 15 m ³ all’anno (E28).
 8Sono esonerati dalla procedura di abilitazione:
-a) i titolari di una qualifica professionale federale di selvicoltore AFC o di addetto selvicoltore
+19
+20
+
+Nota marginale modificata dal R 14.9.2015; in vigore dal 9.10.2015 - BU 2015, 473.
+Art. modificato dal R 14.9.2015; in vigore dal 9.10.2015 - BU 2015, 473.
+
+a)
+
+i titolari di una qualifica professionale federale di selvicoltore AFC o di addetto selvicoltore
 CFP;
 b) i titolari di un corso interaziendale di abbattimento alberi CIA o CIB;
 c) i titolari di un certificato di competenza conseguito negli ultimi 5 anni in corsi equivalenti
@@ -671,13 +707,6 @@ bosco ticinese e ne decide la periodicità.
 sia comprovato un interesse specifico per il bosco ticinese.
 3La Sezione, nell’ambito delle sue competenze, realizza e promuove progetti di informazione
 destinati alla popolazione, ai proprietari di bosco, alle scuole e alle autorità.
-
-12
-13
-
-Nota marginale modificata dal R 14.9.2015; in vigore dal 9.10.2015 - BU 2015, 473.
-Art. modificato dal R 14.9.2015; in vigore dal 9.10.2015 - BU 2015, 473.
-
 C. Uso del legno (art. 28 LCFo)
 Art. 50
 Nell’ambito della promozione e dell’utilizzazione del legno indigeno, la Sezione
@@ -687,10 +716,10 @@ D. Sussidi cantonali e federali (art. 30 LCFo)
 Art. 51
 La Sezione verifica gli effetti dei progetti forestali come pure l’efficacia degli interventi e
 ne assicura la gestione finanziaria.
-E. Provvedimenti sussidiabili
-14
-(art. 30 LCFo)
-15
+21
+
+E. Provvedimenti sussidiabili (art. 30 LCFo)
+22
 1Il Cantone sussidia i costi di cui all’art. 30 cpv. 1 LCFo nella misura in cui sono
 Art. 52
 riconosciuti negli accordi programmatici stipulati con la Confederazione.
@@ -716,8 +745,15 @@ F. Mutuo di investimento (art. 31 LCFo)
 1La Sezione decide e coordina la concessione dei crediti forestali d’investimento della
 Art. 53
 Confederazione.
+21
+22
+
+Nota marginale modificata dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
+Art. modificato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
+
 2Al mutuo hanno accesso solo gli enti pubblici, le imprese e le aziende forestali.
 3La concessione a una persona giuridica di diritto privato è subordinata alla presentazione di una
+
 garanzia commisurata o pari al mutuo richiesto.
 4Nella concessione dei crediti si terrà conto dell’importanza delle opere, dell’ammontare
 dell’investimento e della situazione finanziaria degli Enti esecutori.
@@ -738,21 +774,78 @@ Entrata in vigore
 1Il presente regolamento viene pubblicato nel Bollettino ufficiale delle leggi e degli atti
 Art. 56
 esecutivi ed entra in vigore in data 1° gennaio 2003.
-14
-15
-
-Nota marginale modificata dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
-Art. modificato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
-
 2L’entrata in vigore degli articoli 21 e 22 (utilizzazioni dannose) come pure degli articoli 41 (piano
-
 forestale cantonale) e 42 (piano di gestione) del Regolamento della Legge cantonale sulle foreste
 è sospesa fino all’ottenimento dell’approvazione del Dipartimento federale dell’ambiente, dei
-16
+23
 trasporti, dell’energia e delle comunicazioni.
 
 Pubblicato nel BU 2002, 351.
 
-16
+ALLEGATO
+
+24
+
+(art. 13b)
+
+1. In generale, costruzioni minori o accessorie di altezza massima 3 m (laddove la parte
+eventualmente interrata è computata nell’altezza), possono sorgere fino a 6 m dal limite del bosco,
+secondo quanto riportato a titolo esemplificativo nell’elenco seguente:
+a) muri di cinta, di sostegno o di controriva, in muratura, a vasche o in terra armata, con una
+sottostruttura correttamente dimensionata; opere di sostegno realizzate con tecniche di
+ingegneria naturalistica e piccoli terrazzamenti;
+b) vigneti e frutteti;
+c) serre e tunnel di plastica a scopo agricolo;
+d) piccole casette adibite al deposito di attrezzi da giardino o al ricovero di animali (apiari, canili,
+pollai, ecc.), ripostigli, gazebo, verande, giardini d’inverno, pergole e simili, a condizione che
+tali opere presentino una superficie non superiore a 10 mq e che siano posate in modo
+semplice sul terreno (senza fondazione);
+e) elementi sporgenti da un edificio (quali ad esempio balconi), con una sporgenza fino a 1,10
+m, che non occupano più di un terzo della lunghezza della facciata; il limite d’altezza di m 3
+non si applica;
+f) elementi addossati a un edificio (quali ad esempio scale esterne, pozzi luce) con un ingombro
+al suolo di 10 mq al massimo; il limite d’altezza di m 3 non si applica;
+g) posteggi coperti (aperti ai lati) e tettoie di superficie non superiore a 25 mq;
+h) contenitori (anche interrati) per la raccolta di rifiuti; il limite d’altezza di m 3 non si applica;
+i)
+pannelli solari termici o fotovoltaici, se posati al suolo;
+23
+24
 
 Approvazione federale: 23 dicembre 2002; entrata in vigore: 1° gennaio 2003 - BU 2003, 2.
+Allegato art. 13b introdotto dal R 9.9.2015; in vigore dal 1.1.2016 - BU 2015, 592.
+
+j)
+
+termopompe.
+
+2. In generale, costruzioni minori o accessorie di altezza massima 1,50 m (laddove la parte
+eventualmente interrata è computata nell’altezza) possono sorgere fino a 2 m dal limite del bosco,
+secondo quanto riportato a titolo esemplificativo nell’elenco seguente:
+a) muri di cinta, di sostegno o di controriva, in muratura, a vasche o in terra armata; opere di
+sostegno realizzate con tecniche di ingegneria naturalistica e piccoli terrazzamenti;
+b) recinzioni fisse, cancelli o simili; il limite d’altezza di 1,50 m non si applica se sono formati da
+una struttura leggera che consente il passaggio laterale di luce;
+c) piccole costruzioni di cui all’art. 22 cpv. 3 RLCFo non considerate nella cifra 1 (quali ad
+esempio monorotaie, condotte, sentieri, ecc.);
+d) strade (pubbliche e private), inclusi i marciapiedi, le piazze di scambio e gli allargamenti
+(distanza misurata dal ciglio), in fondo naturale o pavimentate;
+e) piazzali e posteggi scoperti;
+f) ponti e passerelle, comprese le relative rampe d’accesso nonché eventuali opere di sostegno
+(distanza misurata dal ciglio);
+g) campi sportivi in erba, in fondo naturale o artificiale (quali ad esempio quelli per la pratica di
+calcio, tennis, basket, golf, piste d’atletica, ecc.), campi di bocce scoperti, minigolf, skate park,
+percorsi pumptrack, piste per go-kart e simili;
+h) opere di arredo semplice da giardino, quali ad esempio pavimentazioni, camminamenti e viali,
+scalinate, orti, tavoli e panchine infissi al suolo, fontane, impianti d’irrigazione, piccoli
+candelabri per l’illuminazione esterna, stagni o biotopi, superfici pavimentate adibite a
+terrazza (prive di copertura fissa);
+i)
+tende avvolgibili (distanza misurata in posizione aperta);
+j)
+pensiline e grondaie (prive di collegamenti al suolo) sporgenti al massimo 1 m dall’edificio;
+k) bonifiche agricole, campicoltura, compostaggio di bordo campo;
+l)
+trincee o drenaggi;
+m) pozzi perdenti e fosse digestive; il limite d’altezza di 1,50 m non si applica;
+n) sonde geotermiche verticali, piezometri e altre perforazioni simili.
