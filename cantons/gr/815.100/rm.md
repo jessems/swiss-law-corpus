@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "815.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/41653/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245059/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7932"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha introductiva tar la lescha federala davart la
 protecziun da las auas (lescha chantunala davart la
 protecziun da las auas, LCPA)
-dals 08-06-1997 (versiun dals 01-12-2012)
+dals 08-06-1997 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 da la lescha federala dals 24 da schaner 1991 davart la
 protecziun da las auas (LPAuas)1)
@@ -57,7 +57,7 @@ CS 814.20
 Art. 3
 Corporaziuns da vischnancas
 1
-Per exequir adequatamain la lescha federala 1) pon, a norma da la lescha
+Per exequir adequatamain la lescha federala4) pon, a norma da la lescha
 communala, sa colliar duas u pliras vischnancas ad ina corporaziun da vischnancas.
 2
 Las prescripziuns da questa lescha che pertutgan las vischnancas vegnan
@@ -78,7 +78,7 @@ privatas qualifitgadas per ademplir lur incumbensas.
 Art. 6
 Princip da la chaschunadra u dal chaschunader
 1
-Tgi che chaschuna mesiras tenor questa lescha u tenor la lescha federala 2), porta ils
+Tgi che chaschuna mesiras tenor questa lescha u tenor la lescha federala 5), porta ils
 custs respectivs.
 Art. 7
 Infurmaziun
@@ -91,20 +91,20 @@ Mesiras repressivas
 1
 Las autoritads disponentas pon far valair per forza las mesiras ch'ellas han ordinà.
 La procedura sa drizza tenor ils artitgels 41 ss. da la lescha federala davart la
-procedura administrativa3).
+procedura administrativa6).
 Art. 9
 Taxas per prestaziuns da servetsch
 1
 Il chantun e las vischnancas pretendan, tenor questa lescha e tenor la lescha
-federala4), taxas per disposiziuns, per controllas e per servetschs spezials.
+federala7), taxas per disposiziuns, per controllas e per servetschs spezials.
 2
 L'ordinaziun da taxas vegn relaschada en il chantun da la regenza, en las
 vischnancas da l'autoritad ch'è cumpetenta tenor il dretg communal.
 
-1)
-2)
-3)
 4)
+5)
+6)
+7)
 
 2
 
@@ -121,6 +121,9 @@ Plan general d'allontanament d'aua
 1
 Las vischnancas fan in plan general d'allontanament d'aua. Quel sto vegnir approvà
 dal post spezialisà.
+2
+Mesiras tecnicas da l'aua persa che na correspundan betg al plan general
+d'allontanament d'aua dovran il consentiment dal post spezialisà. *
 
 2.2. AUA PERSA SMERDADA ED AUA PERSA
 NUNSMERDADA
@@ -155,13 +158,12 @@ chanalisaziun, vegnia allontanada en moda cuntentaivla; il post spezialisà sto 
 consultà.
 3
 En cas da manaschis agriculs decidan las vischnancas a norma da la lescha
-federala1) sche l'aua persa smerdada da la chasa po vegnir utilisada cun la puschina.
+federala8) sche l'aua persa smerdada da la chasa po vegnir utilisada cun la puschina.
 4
 Ordaifer il sectur da la chanalisaziun publica procuran las vischnancas – cun
 proceduras spezialas – per l'allontanament adequat da l'aua persa smerdada; il post
 spezialisà sto vegnir consultà.
-
-1)
+8)
 
 CS 814.20
 
@@ -220,8 +222,8 @@ stgaffì.
 Art. 17
 Construcziun e manaschi da sereneras publicas
 1
-La construcziun ed il manaschi da sereneras publicas è chaussa da las vischnancas.
-
+La construcziun, il manaschi, il mantegniment, la sanaziun ed il remplazzament da
+sereneras publicas è chaussa da las vischnancas. *
 4
 
 815.100
@@ -231,14 +233,23 @@ Ellas pon surdar questa incumbensa ad in'autra corporaziun da dretg public, ad i
 instituziun da dretg public u a persunas privatas.
 3
 La regenza po obligar las vischnancas:
-a)
-da construir entaifer in termin adequat ina serenera centrala e la rait da
-chanalisaziun necessaria e da manar quella adequatamain;
+a) * da construir entaifer in termin adequat ina serenera centrala e la rait da
+chanalisaziun necessaria sco er da mantegnair e da manar adequatamain
+quellas;
 b)
 da sa colliar cun ina serenera existenta pajond ina indemnisaziun adequata;
-c)
-da construir e da manar sereneras cun autras vischnancas en la medema
-situaziun geografica ed economica.
+c) * da construir e da manar sereneras cun autras vischnancas en la medema
+situaziun geografica u economica;
+d) * da sanar, d'engrondir u da remplazzar entaifer in termin adequat sereneras
+publicas existentas sco er da garantir la finanziaziun.
+Art. 17a *
+Audiziun dal post spezialisà
+1
+Projects da construcziun che concernan sereneras publicas sco er mesiras vi da
+sereneras centralas che han l'intent d'ademplir las pretensiuns da la qualitad da l'aua
+ston vegnir suttamess al post spezialisà per l'audiziun, e quai avant che la permissiun
+da construcziun vegn concedida respectivamain avant che las mesiras vegnan
+concludidas.
 Art. 18
 Diever cuminaivel da sereneras publicas
 1
@@ -266,6 +277,10 @@ Las vischnancas surveglian las sereneras privatas.
 2
 Il post spezialisà procura per las controllas periodicas da las sereneras publicas e
 privatas e per la scolaziun dal persunal spezialisà.
+
+5
+
+815.100
 Art. 21
 Contribuziuns e taxas
 1
@@ -279,10 +294,6 @@ restants or da meds generals.
 3
 Las possessuras ed ils possessurs da las sereneras fan retenziuns adequatas per
 mantegnair, per sanar e per remplazzar quellas.
-
-5
-
-815.100
 Art. 22
 Reglaments davart las auas persas
 1
@@ -322,23 +333,23 @@ Tgi ch'è pertutgà da la zavrada da las zonas da protecziun e crai d'avair in i
 degn da vegnir protegì vi da l'aboliziun u vi da la midada da quella, po far protesta
 entaifer il termin d'exposiziun. Davart las protestas decida la suprastanza
 communala.
+6
+
+815.100
 3
+
 Cunter decisiuns da protesta da la suprastanza communala po vegnir fatg recurs tar
 la regenza entaifer 30 dis suenter la communicaziun. *
 4
 Davart recurs decida la regenza ensemen cun l'approvaziun dals plans da las zonas
 da protecziun e dals reglaments correspundents.
-
-6
-
-815.100
 Art. 26
 Indemnisaziun
 1
 Eventuals dretgs d'indemnisaziun en connex cun la zavrada da las zonas da
 protecziun enturn enchaschaments d'aua sutterrana ed enturn tschiffadas da funtauna
 vegnan giuditgads confurm al senn tenor las disposiziuns da la lescha davart la
-planisaziun dal territori per il chantun Grischun1).
+planisaziun dal territori per il chantun Grischun9).
 2
 Per cas che la zavrada vegn fatga preventivamain, pon ils custs vegnir indossads a
 quellas parts che dovran l'aua en l'avegnir.
@@ -371,19 +382,18 @@ da la regenza d'organisar – per mesiras urgentas – in agen servetsch cunter 
 Servetschs cunter donns privats pon, per indemnisaziun dals custs, vegnir
 consultads da tut temp da las autoritads communalas u chantunalas cumpetentas per
 l'agid en cas d'accidents cun substanzas privlusas per las auas.
-4
-La regenza relascha tras in'ordinaziun 2) las prescripziuns detagliadas davart il
-servetsch cunter donns.
 
-1)
-2)
+9)
 
 DG 801.100
-DG 815.500
 
 7
 
 815.100
+4
+
+La regenza relascha tras in'ordinaziun10) las prescripziuns detagliadas davart il
+servetsch cunter donns.
 Art. 30
 Mesiras preventivas
 1
@@ -393,82 +403,28 @@ rom da lur cumpetenzas.
 
 6. Contribuziuns chantunalas
 Art. 31
-Projects sustegnids da la confederaziun
+Projects innovativs *
 1
-Il chantun paja contribuziuns da maximalmain 30 pertschient als projects
-sustegnids da la confederaziun.
+Il chantun po conceder contribuziuns a projects ed a stabiliments innovativs per
+tractar l'aua persa, sche quels gidan substanzialmain a proteger las resursas natiralas
+u a mitigiar la grevezza per l'ambient. *
 2
-Per ils stabiliments per dismetter ils ruments e per ils indrizs per proteger las auas
-tar deponias da ruments che vegnan sustegnids da la confederaziun importa la tariffa
-da contribuziun dal chantun maximalmain 25 pertschient. *
-Art. 32
-Ulteriurs projects
-1
-Il chantun paja ultra da quai contribuziuns da maximalmain 30 pertschient als
-suandants projects:
-a)
-construir ed engrondir sereneras centralas;
-b)
-mesiras supplementaras per ademplir las pretensiuns a la qualitad da l'aua tar
-sereneras centralas;
-c)
-planisaziun generala per allontanar l'aua;
-d)
-conducts collectivs che sa chattan ordaifer la zona da construcziun;
-e)
-conducts collectivs che vegnan duvrads almain da duas vischnancas;
-f)
-batschigls per l'aua da plievgia;
-g)
-stabiliments per tractar u per utilisar la glitta da serenera sientada e
-smarschida.
-2
-Per stabiliments per tractar u per utilisar ruments chasans paja il chantun
-contribuziuns da maximalmain 25 pertschient.
-Art. 33
-Premissas ed import
-1
-Contribuziuns vegnan pajadas mo, sche la schliaziun previsa sa basa sin ina
-planisaziun cunvegnenta, garantescha ina protecziun adequata da las auas,
-correspunda al stadi da la tecnica ed è economica.
-2
-Las contribuziuns vegnan pajadas als custs renconuschids e graduadas tenor la
-forza finanziala da las vischnancas. La regenza relascha prescripziuns davart ils
-custs imputabels, davart il resguard da la forza finanziala da las vischnancas e davart
-la procedura da contribuziun.
-3
-Sch'ina serenera serva er per deviar u per purifitgar l'aua persa da singulas
-interpresas industrialas, po la contribuziun vegnir scursanida.
+…*
+Art. 32 *
 
-8
+…
 
-815.100
-4
+Art. 33 *
 
-Il manaschi, il mantegniment e la sanaziun sco er il remplazzament da stabiliments
-u da parts da stabiliments, als quals igl èn vegnidas pajadas contribuziuns per lur
-construcziun, n'han betg il dretg da survegnir contribuziuns.
-5
-Sche las lavurs da construcziun vegnan cumenzadas u sche l'empustaziun vegn
-fatga avant che la disposiziun da contribuziun saja relaschada, croda il dretg da
-survegnir contribuziuns.
-Art. 34
-Finanziaziun, urden da prioritads
-1
-Ils meds finanzials dal chantun vegnan mess a disposiziun dal cussegl grond en il
-rom dal budget. *
-2
-Sche las dumondas ch'èn entradas u che pon vegnir spetgadas surpassan ils meds
-finanzials disponibels, fa il post spezialisà in urden da prioritad tenor il qual las
-dumondas vegnan tractadas.
-Art. 35
-Restituziun
-1
-Contribuziuns ch'èn vegnidas retratgas nungiustifitgadamain ston vegnir
-restituidas, en spezial er, sche las cundiziuns e sche las pretensiuns ch'èn colliadas
-cun il pajament na vegnan betg observadas.
-2
-Il dretg da restituziun surannescha tenor las prescripziuns da la lescha federala.
+…
+
+Art. 34 *
+
+…
+
+Art. 35 *
+
+…
 
 7. Giurisdicziun
 Art. 36
@@ -479,10 +435,19 @@ spezialisà che stattan en connex cun ina permissiun da construcziun poi vegnir 
 recurs tar la dretgira administrativa entaifer 30 dis. *
 2
 Autras disposiziuns dal post spezialisà suttastattan al recurs administrativ tenor la
-lescha davart la giurisdicziun administrativa 1). *
+lescha davart la giurisdicziun administrativa11). *
 3
 …*
 
+10)
+11)
+
+8
+
+DG 815.500
+DG 370.100
+
+815.100
 8. Disposiziuns penalas
 Art. 37
 Autoritad cumpetenta
@@ -491,16 +456,7 @@ La persecuziun ed il giudicament dals delicts che vegnan numnads en la lescha
 federala è chaussa da las autoritads penalas ordinarias.
 2
 Per la persecuziun e per il giudicament dals surpassaments che vegnan numnads en
-la lescha federala2) è cumpetent il departament.
-1)
-2)
-
-DG 370.100
-CS 814.20
-
-9
-
-815.100
+la lescha federala12) è cumpetent il departament.
 Art. 38
 Consultaziun dal post spezialisà
 1
@@ -516,13 +472,13 @@ communitgadas al post spezialisà.
 Art. 40
 Ordinaziun executiva
 1
-Il cussegl grond relascha in'ordinaziun executiva tar questa lescha 1).
+Il cussegl grond relascha in'ordinaziun executiva tar questa lescha13).
 Art. 41
 Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa lescha èn abolidas tut las prescripziuns che stattan
 en cuntradicziun cun ella, en spezial la lescha introductiva tar la lescha federala
-davart la protecziun da las auas encunter contaminaziun dals 4 d'october 19592).
+davart la protecziun da las auas encunter contaminaziun dals 4 d'october 195914).
 Art. 42
 
 Disposiziuns transitoricas
@@ -538,27 +494,28 @@ b)
 sch'i n'è betg pussaivel da la laschar sfundrar, ston ins inducir ella avertamain
 u tras conducts per l'aua da plievgia en in'aua sur terra, e quai cun la
 permissiun da l'autoritad chantunala;
+12)
+
+CS 814.20
+DG 815.200
+14)
+CUL 1960, 93 e CUL 1995, 3411
+13)
+
+9
+
+815.100
 c)
+
 sche naginas da las metodas da tractament menziunadas n'èn pussaivlas, po
 l'aua persa nunsmerdada vegnir manada en la serenera.
+
 Art. 43
 2. aua persa nunsmerdada che resulta permanentamain
 1
-Las vischnancas procuran, a norma da la lescha federala 3), ch'ils disturbis da l'effect
-da lur serenera che derivan da l'aua persa nunsmerdada, che resulta permanentamain,
-vegnian reparads.
-
-1)
-2)
-3)
-
-10
-
-DG 815.200
-CUL 1960, 93 e CUL 1995, 3411
-CS 814.20
-
-815.100
+Las vischnancas procuran, a norma da la lescha federala 15), ch'ils disturbis da
+l'effect da lur serenera che derivan da l'aua persa nunsmerdada, che resulta
+permanentamain, vegnian reparads.
 Art. 44
 3. Adattaziun da relaschs communals
 1
@@ -567,14 +524,16 @@ onns suenter l'entrada en vigur da questa lescha.
 Art. 45
 Entrada en vigur
 1
-Questa lescha vegn messa en vigur 1) da la regenza suenter ch'ella è vegnida
+Questa lescha vegn messa en vigur 16) da la regenza suenter ch'ella è vegnida
 acceptada dal pievel.
 
-1)
+15)
+16)
 
+10
+
+CS 814.20
 messa en vigur cun CR dal 1. da fanadur 1997 per il 1. d'october 1997
-
-11
 
 815.100
 
@@ -588,8 +547,19 @@ Conclus
 31-08-2006
 31-08-2006
 19-10-2011
-
-12
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 
 Entrada en vigur
 01-10-1997
@@ -600,6 +570,19 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-12-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -610,6 +593,19 @@ Art. 36 al. 1
 Art. 36 al. 2
 Art. 36 al. 3
 Art. 34 al. 1
+Art. 10 al. 2
+Art. 17 al. 1
+Art. 17 al. 3, a)
+Art. 17 al. 3, c)
+Art. 17 al. 3, d)
+Art. 17a
+Art. 31
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 32
+Art. 33
+Art. 34
+Art. 35
 
 Modificaziun
 emprima versiun
@@ -620,6 +616,19 @@ midada
 midada
 aboliziun
 midada
+integraziun
+midada
+midada
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2006, 3326
@@ -627,56 +636,135 @@ Publicaziun en la CUL
 2006, 3326
 2006, 3326
 2006, 3326
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+
+11
 
 815.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 10 al. 2
+Art. 17 al. 1
+Art. 17 al. 3, a)
+Art. 17 al. 3, c)
+Art. 17 al. 3, d)
+Art. 17a
 Art. 25 al. 1
 Art. 25 al. 3
+Art. 31
+Art. 31 al. 1
 Art. 31 al. 2
+Art. 31 al. 2
+Art. 32
+Art. 33
+Art. 34
 Art. 34 al. 1
+Art. 35
 Art. 36 al. 1
 Art. 36 al. 2
 Art. 36 al. 3
 
+12
+
 Conclus
 08-06-1997
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 31-08-2006
 31-08-2006
+18-11-2014
+18-11-2014
 02-12-2002
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 19-10-2011
+18-11-2014
 31-08-2006
 31-08-2006
 31-08-2006
 
 Entrada en vigur
 01-10-1997
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2007
 01-01-2007
+01-01-2016
+01-01-2016
 01-09-2002
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-12-2012
+01-01-2016
 01-01-2007
 01-01-2007
 01-01-2007
 
 Modificaziun
 emprima versiun
+integraziun
 midada
 midada
 midada
+integraziun
+integraziun
 midada
+midada
+midada dal titel
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+aboliziun
 midada
 midada
 aboliziun
 
 Publicaziun en la CUL
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2006, 3326
+2006, 3326
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3326
 2006, 3326
 2006, 3326
-2006, 3326
-2006, 3326
-
-13
