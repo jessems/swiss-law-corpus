@@ -3,21 +3,20 @@ jurisdiction: "GL"
 number: "VIII A/1/3"
 title: "Verordnung über die ambulante Langzeit- und Gesundheitspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/35564/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/194176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7137"
 format: "pdf"
 ---
 
 VIII A/1/3
-Verordnung über die ambulante spitalexterne Krankenund Gesundheitspflege
-Vom 22. Dezember 2010 (Stand 1. Januar 2011)
+Verordnung über die ambulante Langzeit- und
+Gesundheitspflege *
+(Spitexverordnung; SpitexV)
+Vom 22. Dezember 2010 (Stand 1. Januar 2016)
 
-Der Landrat des Kantons Glarus,
-gestützt auf die Artikel 5 Buchstabe c und 19 des Gesetzes vom 6. Mai 2007
-über das Gesundheitswesen (Gesundheitsgesetz) 1) sowie die Artikel 33a,
-33c und 33d des Einführungsgesetzes vom 7. Mai 2006 zum Bundesgesetz
-über die Krankenversicherung (EG KVG)2),
+Der Landrat,
+gestützt auf Artikel 19 Absatz 3 des Gesetzes vom 6. Mai 2007 über das Ge sundheitswesen (Gesundheitsgesetz) 1), *
 verordnet:
 
 1. Allgemeine Bestimmungen
@@ -25,31 +24,26 @@ Art. 1
 
 Geltungsbereich
 
+Diese Verordnung regelt die ambulanten Leistungen der spitalexternen
+Grundversorgung, welche von der öffentlichen Hand gewährleistet werden. *
 1
 
-Diese Verordnung regelt die ambulanten Leistungen der spitalexternen
-Grundversorgung, welche von der öffentlichen Hand gewährleistet werden,
-die Finanzierung, die Beitragsleistungen von Kanton und Gemeinden an ergänzende Dienstleistungen, den Zugang zu den Leistungen der ambulanten
-spitalexternen Kranken- und Gesundheitspflege, die Zuständigkeit für Tarifverhandlungen und die Abgeltung durch die Leistungsempfangenden.
 Art. 2
 
-Umfang der ambulanten spitalexternen Kranken- und Gesundheitspflege
+Umfang der ambulanten Langzeit- und Gesundheitspflege *
 
-1
-
-Die ambulante spitalexterne Kranken- und Gesundheitspflege umfasst insbesondere die Leistungsbereiche:
+Die ambulante Langzeit- und Gesundheitspflege umfasst insbesondere die
+Leistungsbereiche: *
 a.
 spitalexterne Grundversorgung;
 b.
 ergänzende Dienstleistungen.
 2
 Als Leistungen der spitalexternen Grundversorgung gelten:
-a.
-ambulante pflegerische Leistungen der Langzeitpflege (Art. 5 Bst. c
-Gesundheitsgesetz) und der Akut- und Übergangspflege (Art. 33d EG
-KVG);
-b.
-Leistungen der Haushilfe (Art. 19 Gesundheitsgesetz);
+a. *
+ambulante pflegerische Leistungen;
+b. *
+Leistungen der Hauswirtschaft;
 c.
 gemeinwirtschaftliche Leistungen.
 3
@@ -60,49 +54,48 @@ b.
 Transportdienst;
 c.
 Hebammenleistungen.
-
-1)
-2)
-
-GS VIII A/1/1
-GS VIII D/21/1
-
-SBE XI/8 539
-
 1
 
-VIII A/1/3
-2. Spitalexterne Grundversorgung in der Langzeit- und der Akutund Übergangspflege
+2. Spitalexterne Grundversorgung *
 Art. 3
 
 Zweck
-
-1
 
 Die spitalexterne Grundversorgung ermöglicht hilfs- und pflegebedürftigen
 Menschen trotz persönlicher Einschränkungen das Verbleiben zu Hause
 oder das frühere Heimkehren von einem stationären Aufenthalt. Ihr Ziel ist,
 die Selbstständigkeit der Leistungsempfangenden zu erhalten und zu fördern. Dabei ist das private Umfeld nach Möglichkeit in die Hilfe und Pflege
 miteinzubeziehen.
+1
+
+1)
+
+GS VIII A/1/1
+
+SBE XI/8 539
+
+1
+
+VIII A/1/3
 2
-Die spitalexterne Grundversorgung wird in der Phase der Akut- und Übergangspflege und der Langzeitpflege ambulant erbracht.
+
+…… *
+
 Art. 4
 
 Leistungen
-
-1
 
 Pflegerische Leistungen (Art. 2 Abs. 2 Bst. a) sind ambulante Leistungen
 gemäss Artikel 7 der Verordnung über die Leistungen in der obligatorischen
 Krankenpflegeversicherung.
 2
-Leistungen der Haushilfe (Art. 2 Abs. 2 Bst. b) sind insbesondere:
+Leistungen der Hauswirtschaft (Art. 2 Abs. 2 Bst. b) sind insbesondere: *
 a.
-Unterstützung in der Haushaltführung, vorübergehend selbstständiges
-Führen des Haushaltes sowie Entlastung von pflegenden Angehörigen;
+Unterstützung in der Haushaltführung, vorübergehend selbstständiges Führen des Haushaltes sowie Entlastung von pflegenden
+Angehörigen;
 b.
-Mithilfe in der Betreuung der Kinder, wenn der betreuende Elternteil
-wegen Krankheit, Unfall, Wochenbett oder Rekonvaleszenz ausfällt;
+Mithilfe in der Betreuung der Kinder, wenn der betreuende Elternteil wegen Krankheit, Unfall, Wochenbett oder Rekonvaleszenz
+ausfällt;
 c.
 Aktivierung, Anleitung und Begleitung zur Gestaltung des Alltags.
 3
@@ -117,8 +110,9 @@ c.
 Führung, Administration, Aus- und Weiterbildung;
 d.
 Gesundheitsvorsorge im Rahmen der individuellen ärztlichen Anordnung.
-Art. 5
 1
+
+Art. 5
 
 Zugang und Leistungsanspruch
 
@@ -131,23 +125,24 @@ a.
 kranke, verunfallte, rekonvaleszente, behinderte, betagte und sterbende Menschen;
 b.
 Frauen vor und nach der Geburt;
-2
-
-VIII A/1/3
 c.
 pflegende Angehörige im Sinne einer vorübergehenden Entlastung.
 3
 Die Organisation der Hilfe und Pflege zu Hause (Leistungserbringende)
 kann vom behandelnden Arzt oder vom öffentlichen Auftraggeber auf begründetes Gesuch hin von der Leistungspflicht befreit werden:
 a.
-bei aufwändigen Therapien, welche den Einsatz von ständig zu überwachenden medizinischen Geräten erfordern;
+bei aufwändigen Therapien, welche den Einsatz von ständig zu
+überwachenden medizinischen Geräten erfordern;
 b.
 wenn die Pflege und Betreuung zu Hause aus fachlichen, menschlichen oder wirtschaftlichen Gründen nicht mehr verantwortbar ist.
+1
+
+2
+
+VIII A/1/3
 Art. 6
 
 Bedarfsabklärung und Leistungsvertrag
-
-1
 
 Die Bedarfsabklärung ist vor dem ersten Einsatz bei den Leistungsempfangenden in der Regel zu Hause durchzuführen. Über die zu erbringenden
 Leistungen ist zwischen Leistungserbringenden und Leistungsempfangenden ein schriftlicher Vertrag abzuschliessen.
@@ -156,69 +151,66 @@ Bei sofort notwendigem Einsatz ist die Bedarfsabklärung innerhalb der
 nächsten fünf Arbeitstage durchzuführen.
 3
 Die Leistungen sind regelmässig dem Bedarf anzupassen.
+1
+
 Art. 7
 
 Anstellung von pflegenden Angehörigen
 
-1
-
 Pflegende Angehörige können durch die Leistungserbringenden angestellt
 werden, wenn:
-a.
-sie über eine dem Leistungsanspruch entsprechende, ausreichende
-berufliche Qualifikation verfügen oder eine hohe pflegerische Praxiskompetenz erlangt haben;
-b.
-sie noch nicht das gesetzliche Rentenalter erreicht haben und
+a. *
+sie über eine dem Leistungsanspruch entsprechende berufliche
+Qualifikation verfügen oder eine hohe pflegerische Praxiskompetenz erlangt haben und
+b. *
+……
 c.
-ihr Einsatz einer Langzeitpflegesituation entspricht und die Anstellung
-auf mindestens zwei Monate angelegt ist.
-Art. 8
-
-Gewährleistung der ambulanten Langzeitpflege und Haushilfe
-
+ihr Einsatz einer Langzeitpflegesituation entspricht und die Anstellung auf mindestens zwei Monate angelegt ist.
 1
 
+Art. 8
+
+Gewährleistung *
+
 Die Gemeinden sorgen für ein bedarfsgerechtes Dienstleistungsangebot
-der spitalexternen Grundversorgung in den Bereichen ambulante Langzeitpflege und Haushilfe mit guter Qualität. Sie sorgen zudem für die Koordination zwischen ihrem Angebot und den übrigen Versorgungsbereichen des Gesundheitswesens.
+der spitalexternen Grundversorgung mit guter Qualität. Sie sorgen zudem für
+die Koordination zwischen ihrem Angebot und den übrigen Versorgungsbereichen des Gesundheitswesens. *
 2
 Die Gemeinden können die Aufgaben der spitalexternen Grundversorgung
 privaten oder öffentlich-rechtlichen Organisationen oder Personen übertragen (Leistungsauftrag).
 3
-Die Leistungsvereinbarung zwischen Gemeinden und Leistungserbringenden regelt insbesondere Versorgungsumfang, Verfügbarkeits- und Qualitätsziele, Finanzierung der Leistungen der spitalexternen Grundversorgung sowie das Abgeltungsverfahren. Die Gemeinden können den zeitlichen Umfang der abgeltungsberechtigten Leistungen der Haushilfe begrenzen
-(Art. 4 Abs. 2).
-3
-
-VIII A/1/3
-Art. 9
-
-Gewährleistung der ambulanten Akut- und Übergangspflege
-
+Die Leistungsvereinbarung zwischen Gemeinden und Leistungserbringenden regelt insbesondere Versorgungsumfang, Verfügbarkeits- und Qualitätsziele, Finanzierung der Leistungen der spitalexternen Grundversorgung sowie Abgeltungsverfahren. Die Gemeinden können den zeitlichen Umfang der
+abgeltungsberechtigten Leistungen der Hauswirtschaft begrenzen
+(Art. 4 Abs. 2). *
 1
 
-Der Kanton ist für die ambulante Akut- und Übergangspflege zuständig
-und sorgt für ein bedarfsgerechtes Angebot; er schliesst entsprechende
-Leistungsvereinbarungen ab. Die Finanzierung der Leistungen ist leistungsorientiert und richtet sich nach der Krankenversicherungsgesetzgebung.
+Art. 9 *
+
+……
+
 Art. 10
 
 Finanzierung der Leistungen
 
-1
-
 Die Abgeltung der pflegerischen Leistungen (Art. 2 Abs. 2 Bst. a) richtet
-sich nach den Bestimmungen über die Pflegefinanzierung (Art. 33c und 33d
-EG KVG).
+sich nach den Bestimmungen über die Pflegefinanzierung. *
 2
-Die Leistungen der Haushilfe (Art. 2 Abs. 2 Bst. b) werden leistungsorientiert finanziert durch:
+Die Leistungen der Hauswirtschaft (Art. 2 Abs. 2 Bst. b) werden leistungsorientiert finanziert durch: *
 a.
 Kostenanteile der Leistungsempfangenden;
+1
+
+3
+
+VIII A/1/3
 b.
 Eigenleistung der Leistungserbringenden;
 c.
 Übernahme allfälliger Restkosten durch die Gemeinde.
 3
 Die Kostenanteile der Leistungsempfangenden und die Eigenleistung der
-Leistungserbringenden müssen zusammen mindestens 50 Prozent der anrechenbaren Haushilfekosten (Haushilfetaxe, Art. 11) decken. Die Gemeinden
-können tiefere Kostenanteile festlegen.
+Leistungserbringenden müssen zusammen mindestens 50 Prozent der anrechenbaren Hauswirtschaftskosten (Hauswirtschaftstaxe, Art. 11) decken. Die
+Gemeinden können tiefere Kostenanteile festlegen. *
 4
 Die Gemeinden entrichten die gemeinwirtschaftlichen Leistungen
 (Art. 2 Abs. 2 Bst. c) nach Massgabe der Leistungsvereinbarung.
@@ -226,64 +218,59 @@ Die Gemeinden entrichten die gemeinwirtschaftlichen Leistungen
 Die Leistungserbringenden verfügen über eine ausreichende Eigenmittelreserve, um finanzielle Risiken tragen zu können.
 Art. 11
 
-Haushilfe- und Pflegetaxe
+Hauswirtschafts- und Pflegetaxe *
 
-1
-
-Die Gemeinden können die anrechenbaren Haushilfekosten (Haushilfetaxe)
-und die anrechenbaren Pflegekosten (Pflegetaxe) festlegen oder vertraglich
-regeln. Sie hören die betroffenen Leistungserbringenden vorher an.
+Die Gemeinden können die anrechenbaren Hauswirtschaftskosten (Hauswirtschaftstaxe) und die anrechenbaren Pflegekosten (Pflegetaxe) festlegen
+oder vertraglich regeln. Sie hören die betroffenen Leistungserbringenden
+vorher an. *
 2
-Basis für die Festlegung der ambulanten Pflegetaxe (Stundentarif; Art. 33a
-EG KVG) sowie der Haushilfetaxe bilden die Kosten- und Leistungsdaten der
-entsprechenden Leistungskategorie (Art. 2 Abs. 2 Bst. a oder b) des der Beschlussfassung vorangehenden Jahres.
-Art. 12
+Basis für die Festlegung der ambulanten Pflegetaxe (Stundentarif) sowie
+der Hauswirtschaftstaxe bilden die Kosten- und Leistungsdaten der entsprechenden Leistungskategorie (Art. 2 Abs. 2 Bst. a oder b) des der Beschlussfassung vorangehenden Jahrs. *
 1
+
+Art. 12
 
 Berichtswesen, Controlling
 
-Die Leistungserbringenden haben ihren Auftraggebenden zur Prüfung der
-Einhaltung der Leistungsvereinbarungen Bericht zu erstatten.
+Die Leistungserbringenden haben ihren Auftraggebenden über die Einhaltung der Leistungsvereinbarungen Bericht zu erstatten. *
 2
 Leistungserfassung, Kostenrechnung und Finanzbuchhaltung sind auf der
-Grundlage des geltenden Handbuchs des Spitex Verbandes Schweiz zu
-führen.
+Grundlage des geltenden Handbuchs des Spitex Verbandes Schweiz zu führen.
+1
+
+Art. 13
+
+Spitexverband *
+
+Der für den Kanton Glarus zuständige Spitexverband erfüllt Aufgaben im
+Auftrag des Kantons. Dazu gehört namentlich: *
+a. *
+Koordinieren der Aus- und Weiterbildung in der spitalexternen
+Grundversorgung.
+b. *
+……
+2
+Der Regierungsrat schliesst mit ihm eine Leistungsvereinbarung ab. *
+3
+Der Spitexverband kann Leistungen im Auftrag von Dritten (Gemeinden,
+Leistungserbringenden) erfüllen. Dazu zählen insbesondere: *
+a.
+Abschliessen von Verträgen mit den Krankenkassen nach Vorgaben des KVG im Auftrag von mehreren Leistungserbringenden der
+spitalexternen Grundversorgung auf dem Kantonsgebiet;
+b.
+Erarbeiten von Grundlagen und Konzepten für die spitalexterne
+Grundversorgung;
+c.
+Öffentlichkeitsarbeit.
+1
 
 4
 
 VIII A/1/3
-Art. 13
-
-Spitex-Kantonalverband
-
-1
-
-Der Spitex-Kantonalverband erfüllt Aufgaben im Auftrag des Kantons.
-Dazu gehören namentlich:
-a.
-Koordinieren der Aus- und Weiterbildung in der spitalexternen Krankenpflege;
-b.
-Sammlung, Plausibilisierung und elektronische Weiterleitung der Spitex-Statistik aller im Kanton erbrachten Leistungen der spitalexternen
-Grundversorgung an das zuständige Bundesamt.
-2
-Der Regierungsrat schliesst mit dem Spitex-Kantonalverband eine Leistungsvereinbarung ab.
-3
-Der Spitex-Kantonalverband kann Leistungen im Auftrag von Dritten
-(Gemeinden, Leistungserbringenden) erfüllen. Dazu zählen insbesondere
-a.
-Abschliessen von Verträgen mit den Krankenkassen nach Vorgaben
-des KVG im Auftrag von mehreren Leistungserbringenden der spitalexternen Grundversorgung auf dem Kantonsgebiet;
-b.
-Erarbeiten von Grundlagen und Konzepten für die spitalexterne Grundversorgung;
-c.
-Öffentlichkeitsarbeit.
-
 3. Ergänzende Dienstleistungen
 Art. 14
 
 Förderung ergänzender Dienstleistungen
-
-1
 
 Bei nachgewiesenem Bedarf können ergänzende Dienstleistungen nach
 Massgabe dieser Verordnung gefördert werden.
@@ -293,11 +280,11 @@ a.
 im Kanton wohnhafte Schwangere vor der Geburt und
 b.
 die Betreuung im Wochenbett von im Kanton wohnhaften Wöchnerinnen.
+1
+
 Art. 15
 
 Trägerschaft und Finanzierung
-
-1
 
 Trägerschaft der ergänzenden Dienstleistungen sind vom Kanton anerkannte Organisationen oder Personen, die solche Angebote im ganzen
 Kanton gewährleisten.
@@ -306,70 +293,63 @@ Für ergänzende Dienstleistungen legt der Kanton Globalbeiträge in der Regel g
 3
 Der Bereitschaftsdienst (Art. 14 Abs. 2) wird von der Hebamme mit kantonaler gesundheitspolizeilicher Bewilligung zur selbstständigen Berufsausübung (Art. 25 f. Gesundheitsgesetz) geleistet. Der Regierungsrat regelt die
 Höhe der Entschädigung und die Vergütungsmodalitäten der Hebammenleistungen gemäss Artikel 14 Absatz 2.
+4
+Die Gemeinden können Trägerschaften von ergänzenden Dienstleistungen,
+die sich auf das Gemeindegebiet beschränken, mit Beiträgen unterstützen.
+1
+
+4. Rechtsschutz *
+Art. 16 *
+
+……
+
+Art. 17
+
+Haftung, Streitigkeiten und Rechtsschutz *
+
+Über Begehren im Sinne von Artikel 11 Absatz 1 des Staatshaftungsgeset zes1) gegen öffentlich beauftragte Organisationen des Privatrechts entscheidet der Gemeinderat. Die Zuständigkeit für sonstige Streitigkeiten zwischen
+Leistungsempfangenden und öffentlich beauftragten privaten Leistungserbringenden (Art. 8 Abs. 2) richtet sich nach dem Recht der Gemeinde. *
+2
+…… *
+2a
+Gegen Entscheide gemäss Absatz 1 Satz 1 kann beim Verwaltungsgericht
+Beschwerde erhoben werden. Öffentlich beauftragte Organisationen des
+Privatrechts sind berechtigt, Beschwerde gegen Entscheide nach Absatz 1
+Satz 1 zu erheben. *
+1
+
+1)
+
+GS II F/2
+
 5
 
 VIII A/1/3
-4
-
-Die Gemeinden können Trägerschaften von ergänzenden Dienstleistungen,
-die sich auf das Gemeindegebiet beschränken, mit Beiträgen unterstützen.
-
-4. Aufsicht und Rechtsschutz
-Art. 16
-
-Aufsicht
-
-1
-
-Das für das Gesundheitswesen zuständige Departement übt die Aufsicht
-über die ambulante spitalexterne Kranken- und Gesundheitspflege aus.
-Art. 17
-
-Rechtsschutz
-
-1
-
-Bei Streitigkeiten zwischen Leistungsempfangenden und öffentlich beauftragten privaten Leistungserbringenden betreffend ambulanter Langzeitpflege oder Haushilfe (Art. 8 Abs. 2) kann die in der Gemeinde zuständige
-Behörde angerufen werden, welche entscheidet.
-2
-Bei Streitigkeiten zwischen Leistungsempfangenden und öffentlich beauftragten privaten Leistungserbringenden betreffend ambulanter Akut- und
-Übergangspflege (Art. 9) kann die mit dem Gesundheitswesen betraute
-kantonale Verwaltungsbehörde unterhalb der Departementsstufe angerufen
-werden, welche entscheidet.
+Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz2). *
 3
-Im Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
-diese Verordnung nach dem Verwaltungsrechtspflegegesetz 1).
 
 5. Schlussbestimmungen
 Art. 18
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit dem Inkrafttreten dieser Verordnung werden die Verordnung vom
 23. April 1997 über die spitalexterne Kranken- und Gesundheitspflege, die
 Verordnung vom 29. April 1964 über das Hebammenwesen sowie der Regierungsratsbeschluss vom 22. Oktober 1991 über die Anpassung der Entschädigungen der Hebammen für Hausgeburten sowie ambulante Geburten aufgehoben.
-Art. 19
 1
+
+Art. 19
 
 Übergangsbestimmung
 
 Der Kanton entrichtet den Gemeinden während längstens drei Jahren den
-durchschnittlichen Kantonsbeitrag der Jahre 2009 und 2010, den er den bis herigen Spitexorganisationen gemäss Verordnung vom 23. April 1997 über
+durchschnittlichen Kantonsbeitrag der Jahre 2009 und 2010, den er den bisherigen Spitexorganisationen gemäss Verordnung vom 23. April 1997 über
 die spitalexterne Kranken- und Gesundheitspflege auszahlte.
-
-1)
-
-6
-
-GS III G/1
-
-VIII A/1/3
 2
-
 Die Auswirkungen der Aufgabenentflechtung betreffend der spitalexternen
 Grundversorgung sind im Wirksamkeitsbericht zur Einführung des Ressourcen- und Lastenausgleichs zu beurteilen (Art. 13 Abs. 4 Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden).
+1
+
 Art. 20
 1
 
@@ -377,4 +357,758 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
+2)
+
+6
+
+GS III G/1
+
+VIII A/1/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+16.12.2015
+
+01.01.2016
+
+Erlasstitel
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Ingress
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 2
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 2 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 2 Abs. 2, a.
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 2 Abs. 2, b.
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Titel 2.
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 3 Abs. 2
+
+aufgehoben
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 4 Abs. 2
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 7 Abs. 1, a.
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 7 Abs. 1, b.
+
+aufgehoben
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 8
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 8 Abs. 3
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 9
+
+aufgehoben
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 10 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 10 Abs. 2
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 10 Abs. 3
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 11
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 13
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 13 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 13 Abs. 1, a.
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 13 Abs. 1, b.
+
+aufgehoben
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 13 Abs. 2
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 13 Abs. 3
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Titel 4.
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 16
+
+aufgehoben
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 17
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 17 Abs. 1
+
+geändert
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 17 Abs. 2
+
+aufgehoben
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 17 Abs. 2a
+
+eingefügt
+
+SBE 2015 57
+
+16.12.2015
+
+01.01.2016
+
+Art. 17 Abs. 3
+
+geändert
+
+SBE 2015 57
+
 7
+
+VIII A/1/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Ingress
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 1 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 2
+
+16.12.2015
+
+01.01.2016
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+Art. 2 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 2 Abs. 2, a.
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 2 Abs. 2, b.
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Titel 2.
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 3 Abs. 2
+
+16.12.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 57
+
+Art. 4 Abs. 2
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 7 Abs. 1, a.
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 7 Abs. 1, b.
+
+16.12.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 57
+
+Art. 8
+
+16.12.2015
+
+01.01.2016
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+Art. 8 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 8 Abs. 3
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 9
+
+16.12.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 57
+
+Art. 10 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 10 Abs. 2
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 10 Abs. 3
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 11
+
+16.12.2015
+
+01.01.2016
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+Art. 11 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 11 Abs. 2
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 12 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 13
+
+16.12.2015
+
+01.01.2016
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+Art. 13 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 13 Abs. 1, a.
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 13 Abs. 1, b.
+
+16.12.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 57
+
+Art. 13 Abs. 2
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 13 Abs. 3
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Titel 4.
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 16
+
+16.12.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 57
+
+Art. 17
+
+16.12.2015
+
+01.01.2016
+
+Sachüberschrift geänd.
+
+SBE 2015 57
+
+Art. 17 Abs. 1
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+Art. 17 Abs. 2
+
+16.12.2015
+
+01.01.2016
+
+aufgehoben
+
+SBE 2015 57
+
+Art. 17 Abs. 2a
+
+16.12.2015
+
+01.01.2016
+
+eingefügt
+
+SBE 2015 57
+
+Art. 17 Abs. 3
+
+16.12.2015
+
+01.01.2016
+
+geändert
+
+SBE 2015 57
+
+8
