@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.16"
 title: "Reglement über die Archivführung der erst- und oberinstanzlichen Zivil-, Straf und Jugendgerichtsbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/133193/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/133196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23728"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Reglement
 über die Archivführung der erst- und oberinstanzlichen Zivil-, Straf und
 Jugendgerichtsbehörden (ArchR ZSJ)
-vom 29.11.2010 (Stand 01.01.2011)
+vom 29.11.2010 (Stand 01.01.2016)
 
 Das Obergericht des Kantons Bern,
 gestützt auf Artikel 12 Absatz 1 des Gesetzes vom 31. März 2009 über die Archivierung (ArchG)1),
@@ -55,9 +55,9 @@ BSG 108.1
 * Änderungstabellen am Schluss des Erlasses
 11-75
 
-2
-
 162.16
+
+2
 
 b
 
@@ -72,15 +72,14 @@ b
 Unterlagen, die als Zwischen-, Neben- oder Endprodukte elektronischer
 Verarbeitungsprozesse erzeugt werden und in digitaler oder analoger
 Form vorliegen,
-Unterlagen, die ausschliesslich in digitaler Form zugänglich und nur mittels
-elektronischer Hilfsmittel lesbar sind (digitale Unterlagen).
+Unterlagen, die ausschliesslich in digitaler Form zugänglich und nur mittels elektronischer Hilfsmittel lesbar sind (digitale Unterlagen).
 
 2 Aufbewahrung und Sicherung der Unterlagen
 Art. 3
 Aufbewahrungspflicht
 1
-Die Behörden gemäss Artikel 1 Absatz 1 bewahren ihre Verfahrensakten vollständig auf und sammeln, ordnen und bewahren ihre übrigen Unterlagen soweit
-auf, dass die wesentlichen Abläufe und Ergebnisse ihrer Geschäftstätigkeit jederzeit nachvollzogen und nachgewiesen werden können.
+Die Behörden gemäss Artikel 1 Absatz 1 bewahren ihre Verfahrensakten vollständig auf und sammeln, ordnen und bewahren ihre übrigen Unterlagen soweit auf, dass die wesentlichen Abläufe und Ergebnisse ihrer Geschäftstätigkeit
+jederzeit nachvollzogen und nachgewiesen werden können.
 Art. 4
 Archivwürdigkeit
 1
@@ -100,7 +99,8 @@ als archivwürdig.
 3
 
 Unterlagen, für die eine Archivierungsfrist besteht, gelten grundsätzlich nicht
-als archivwürdig, es sei denn, sie würden im konkreten Fall als archivwürdig bewertet.
+als archivwürdig, es sei denn, sie würden im konkreten Fall als archivwürdig
+bewertet.
 Art. 5
 Archivpläne
 1
@@ -163,21 +163,14 @@ der formellen Rechtskraft.
 
 Die Archivierung von anderen Unterlagen, die vorübergehend oder dauernd
 als erhaltenswert gelten, erfolgt nach Abschluss des betreffenden Geschäfts.
+Art. 9 *
 
-4
+…
 
 162.16
 
-Art. 9
-Urteilssammlungen und Geschäftskontrollen
-1
-Urteile und prozesserledigende Entscheide einschliesslich der Begründungen
-sind unabhängig von den im konkreten Fall für die Verfahrensakten geltenden
-Aufbewahrungsfristen zusätzlich in physisch oder elektronisch angelegten
-Sammlungen dauernd aufzubewahren.
-2
+4
 
-Geschäftskontrollen sind in physischer oder elektronischer Form dauernd aufzubewahren.
 Art. 10
 Akten der Gerichtsverwaltung
 1
@@ -190,7 +183,8 @@ Unterlagen zu den Anwaltsprüfungen sind fünf Jahre aufzubewahren.
 
 3
 
-Verfügungen, Beschlüsse und Protokolle sind zusätzlich in physisch oder elektronisch angelegten Sammlungen dauernd aufzubewahren.
+Verfügungen, Beschlüsse und Protokolle sind zusätzlich in physisch oder
+elektronisch angelegten Sammlungen dauernd aufzubewahren.
 Art. 11
 Verfahrensakten des Obergerichts
 1
@@ -206,6 +200,8 @@ b
 
 c
 d
+
+e
 
 Schlichtungsverfahren:
 1
@@ -231,11 +227,6 @@ Rückzug im Konkursverfahren: 2 Jahre
 Arrestbewilligungen: 2 Jahre
 4
 Nachlassverträge: 40 Jahre
-
-5
-e
-
-162.16
 5
 gerichtliches Verbot: dauernd
 Rogate: 10 Jahre
@@ -247,13 +238,16 @@ Für die Verfahrensakten der erstinstanzlichen Strafgerichte gelten folgende
 Fristen:
 a
 b
-c
-
-d
-e
 
 Akten Einzelgericht: 30 Jahre
 Akten Kollegialgericht: 50 Jahre
+
+5
+
+162.16
+
+c
+
 Akten Jugendgericht:
 1
 bis zum vollendeten 30. Lebensjahr
@@ -262,13 +256,32 @@ bis zum vollendeten 30. Lebensjahr
 Akten regionales und kantonales Zwangsmassnahmengericht: 10 Jahre
 Rogate: 10 Jahre
 
+d
+e
+
+Art. 13a * Dauerhafte Aufbewahrung
+1
+Geschäftskontrollen sind in physischer oder elektronischer Form dauerhaft
+aufzubewahren.
+2
+
+Urteile und prozesserledigende Entscheide des Obergerichts einschliesslich
+der Begründungen sind in einer Urteilssammlung dauernd aufzubewahren.
+3
+
+Die erstinstanzlichen Gerichte und die Schlichtungsbehörden führen eine
+Urteilssammlung, in der alle begründeten Urteile abgelegt werden. Bei denjenigen Urteilen, die im Rahmen eines summarischen Verfahrens gemäss den Artikeln 248 ff. der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008
+(Zivilprozessordnung, ZPO)1) ergehen, kann auf die separate Ablage und dauerhafte Aufbewahrung verzichtet werden.
+4
+
+Die Form der Aufbewahrung richtet sich nach den Vorgaben des Staatsarchivs des Kantons Bern.
+
 4 Anbietepflicht und Ablieferung
 Art. 14
 Akten des Obergerichts
 1
-Das Obergericht liefert dem Staatsarchiv sämtliche seiner gemäss Artikel 9
-und 11 aufzubewahrenden Unterlagen nach Ablauf von zehn Jahren ab Eintritt
-der Rechtskraft zur dauernden Aufbewahrung ab.
+Das Obergericht liefert dem Staatsarchiv sämtliche seiner gemäss Artikel 11
+und 13a aufzubewahrenden Unterlagen nach Ablauf von zehn Jahren ab Eintritt der Rechtskraft zur dauernden Aufbewahrung ab. *
 2
 
 Das Staatsarchiv vernichtet keine Unterlagen ohne das Einverständnis des
@@ -277,10 +290,17 @@ Art. 15
 
 Akten der erstinstanzlichen Gerichte und der Schlichtungsbehörden
 1
-Die erstinstanzlichen Zivil-, Straf- und Jugendgerichtsbehörden und die
-Schlichtungsbehörden bieten dem Staatsarchiv sämtliche ihrer nach Artikel 9,
-12 und 13 aufzubewahrenden Unterlagen nach Ablauf der Aufbewahrungsfrist
-an. Dauernd aufbewahrungspflichtige Unterlagen werden zehn Jahre nach Eintritt der Rechtskraft angeboten.
+Die erstinstanzlichen Zivil- und Strafgerichte und die Schlichtungsbehörden
+bieten dem Staatsarchiv sämtliche ihrer gemäss Artikel 12, 13 und 13a aufzubewahrenden Unterlagen nach Ablauf der Aufbewahrungsfrist an. Dauernd aufbewahrungspflichtige Unterlagen werden zehn Jahre nach Eintritt der
+Rechtskraft angeboten. *
+1)
+
+SR 272
+
+162.16
+
+6
+
 2
 
 Die erstinstanzlichen Zivil-, Straf- und Jugendgerichtsbehörden und die
@@ -292,11 +312,6 @@ dürfen nicht ohne Zustimmung des Staatsarchivs vernichtet werden.
 Sie bereiten die Unterlagen so auf, dass diese durch das Staatsarchiv ohne
 zusätzlichen Aufwand im Hinblick auf ihre Archivwürdigkeit bewertet werden
 können.
-
-6
-
-162.16
-
 4
 
 Das Staatsarchiv bewertet die Unterlagen und entscheidet über deren Archivwürdigkeit unter Berücksichtigung der Vorschläge der anbietenden Behörde.
@@ -321,8 +336,9 @@ müssen, insbesondere zu den betreffenden Projekt-, System- und Anwendungsdokume
 ist. Der Zugang im Abrufverfahren ist ausgeschlossen.
 3
 
-Werden Unterlagen aus elektronischen Systemen, die der Anbietepflicht unterliegen, vollumfänglich und unter Wahrung ihrer Verlässlichkeit in analoger Form
-(auf Papier oder Mikrofilm) aufbewahrt, kann die verantwortliche Gerichtsbehörde von der Anbietepflicht der im System enthaltenen Daten befreit werden.
+Werden Unterlagen aus elektronischen Systemen, die der Anbietepflicht unterliegen, vollumfänglich und unter Wahrung ihrer Verlässlichkeit in analoger
+Form (auf Papier oder Mikrofilm) aufbewahrt, kann die verantwortliche Gerichtsbehörde von der Anbietepflicht der im System enthaltenen Daten befreit
+werden.
 Art. 17
 Ablieferung
 1
@@ -336,8 +352,15 @@ b
 
 Inhalt der Unterlagen in knapper Form,
 Hinweis auf Personendaten.
+
+7
+
+162.16
+
 3
+
 Die Gerichtsbehörden sind für die Überführung des Archivguts verantwortlich.
+
 4
 
 Sie lassen sich vom Staatsarchiv jede Ablieferung mit einem Ablieferungsbericht quittieren.
@@ -345,10 +368,6 @@ Sie lassen sich vom Staatsarchiv jede Ablieferung mit einem Ablieferungsbericht 
 
 Betreffend Einzelheiten der Ablieferung sprechen sich die Gerichtsbehörden
 mit dem Staatsarchiv ab.
-
-7
-
-162.16
 
 5 Übergangs- und Schlussbestimmungen
 Art. 18
@@ -380,25 +399,45 @@ Im Namen des Obergerichts
 Der Präsident: Trenkel
 Der Generalsekretär: Kohler
 
-8
-
 162.16
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
 29.11.2010
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 
 Inkrafttreten
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+Art. 9
+Art. 13a
+Art. 14 Abs. 1
+Art. 15 Abs. 1
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 11-75
+16-005
+16-005
+16-005
+16-005
 
 9
 
@@ -407,15 +446,35 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 9
+Art. 13a
+Art. 14 Abs. 1
+Art. 15 Abs. 1
 
 Beschluss
 29.11.2010
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
 
 Inkrafttreten
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 11-75
+16-005
+16-005
+16-005
+16-005
