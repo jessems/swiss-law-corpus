@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20151001-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 1° ottobre 2015)
+del 19 ottobre 1988 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10a capoverso 3, 10c e 39 capoverso 1 della legge del
@@ -742,8 +742,9 @@ piani (RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’ener
 (RU 2005 601), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RU 2007
 39), dal n. II dell’O del 19 set. 2008 (RU 2008 4621), dal n. III 1 dell’O del 13 mag. 2009
 (RU 2009 2525), dal n. 6 all’all. 5 all’O del 9 mag. 2012 sull’impiego confinato (RU 2012
-2777), dal n. III 1 dell’O del 29 apr. 2015 (RU 2015 1337) e dal n. II dell’O del
-12 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2903).
+2777), dal n. III 1 dell’O del 29 apr. 2015 (RU 2015 1337), dal n. II dell’O del 12 ago.
+2015 (RU 2015 2903) e dal n. 5 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
 RS 725.11
 
 11
@@ -1257,6 +1258,22 @@ e per il condizionamento o
 l’immagazzinamento intermedio
 di scorie radioattive
 
+40.3
+
+…
+
+40.4
+
+Discariche di tipo C, D ed E
+
+40.5
+
+...
+
+40.6
+
+...
+
 1a fase:
 procedura per il rilascio
 dell’autorizzazione di massima
@@ -1267,23 +1284,8 @@ Procedura per il rilascio della
 licenza di costruzione (art. 15 segg.
 LF del 21 mar. 2003 sull’energia
 nucleare)
+Determinate dal diritto cantonale
 
-40.3
-
-…
-
-40.4
-
-Discarica per materiali inerti, con
-un volume di più di 500 000 m3
-
-Determinata dal diritto cantonale
-
-40.5
-
-Discarica reattore
-
-Determinata dal diritto cantonale
 17
 
 814.011
@@ -1295,12 +1297,6 @@ N.
 Tipo d’impianto
 
 Procedura
-
-40.6
-
-Discarica per sostanze residue
-
-Determinata dal diritto cantonale
 
 40.7
 
