@@ -4,8 +4,8 @@ sr: "814.680"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Verordnung vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV)"
 lang: "en"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20150301/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20150301-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,14 @@ provided for information purposes only and has no legal force.
 Ordinance
 on the Remediation of Polluted Sites
 (Contaminated Sites Ordinance, CSO)
-of 26 August 1998 (Status as of 1 March 2015)
-
-Please note: this translation does not yet include the amendments of 01.01.2016
+of 26 August 1998 (Status as of 1 January 2016)
 
 The Swiss Federal Council,
 based on Article 32c paragraph 1 second sentence and Article 39 paragraph 1 of the
 Environmental Protection Act of 7 October 19831 (EPA),
 ordains:
 
-Section 1:
+Section 1
 
 General Provisions
 
@@ -68,6 +66,10 @@ waste disposal sites, i.e. inoperative or operative landfills and other sites
 where waste has been deposited, except for sites at which only unpolluted
 excavation material, quarried material or spoil have been deposited;
 
+b.
+
+industrial sites, i.e. sites whose pollution originates from inoperative or operative installations or industrial operations in which environmentally hazardous substances have been used;
+
 AS 1998 2261
 1
 SR 814.01
@@ -75,14 +77,9 @@ SR 814.01
 1
 
 814.680
+c.
 
 Protection of the Ecological Balance
-
-b.
-
-industrial sites, i.e. sites whose pollution originates from inoperative or operative installations or industrial operations in which environmentally hazardous substances have been used;
-
-c.
 
 accident sites, i.e. sites polluted as a result of extraordinary events, including
 industrial accidents.
@@ -114,7 +111,7 @@ General requirements for measures
 Investigation, monitoring and remediation measures under this Ordinance must
 correspond to the state of the art and be documented by those responsible.
 
-Section 2:
+Section 2
 
 Register of Polluted Sites
 
@@ -154,10 +151,6 @@ e.
 
 effects that have already been ascertained;
 
-Contaminated Sites Ordinance
-
-814.680
-
 f.
 
 endangered environmental areas;
@@ -167,13 +160,17 @@ g.
 particular events such as waste incineration, landslides, floods, fires or major
 accidents.
 
+Contaminated Sites Ordinance
+
+814.680
+
 4 The authorities shall divide the polluted sites into the following categories based
 on the information contained in the Register, particularly with regard to type and
 quantity of waste delivered to the site:
 
 a.
 
-sites from which no harmful effects or nuisances are to be expected, and
+sites from which no harmful effects or nuisances are to be expected; and
 
 b.
 
@@ -208,13 +205,20 @@ the measures taken or ordered by them for the protection of the environment.
 a.
 
 the investigations show that the site is not polluted with environmentally
-hazardous substances, or
+hazardous substances; or
 
 b.
 
 the environmentally hazardous substances have been eliminated.
 
-Section 3:
+Art. 6a2
+
+Coordination with the structure and land use planning
+
+The authorities shall take account of the Register in their structure and land use
+planning.
+
+Section 3
 
 Need for Monitoring and Remediation
 
@@ -232,19 +236,21 @@ hazard evaluated (risk assessment).
 
 the site, in particular:
 a.
+2
 
 the events and the temporal and spatial history of developments at the site;
-
-b.
-
-the procedures used for handling environmentally hazardous substances at
-the site.
+Inserted by Annex 6 No 9 of the Waste Management Ordinance of 4 Dec. 2015, in force
+since 1 Jan 2016 (AS 2015 5699)
 
 3
 
 814.680
+b.
 
 Protection of the Ecological Balance
+
+the procedures used for handling environmentally hazardous substances at
+the site.
 
 3 Based on the historical investigation, a performance specification shall be prepared
 
@@ -293,22 +299,18 @@ one of the concentration values specified in Annex 1; or
 c.
 
 for groundwater outside water protection areas Au, the concentration of substances originating from the site immediately downstream of the site exceeds
-40% of one of the concentration values specified in Annex 1.2.
+40% of one of the concentration values specified in Annex 1.3
 1bis If after several years of monitoring a site, it is established that, considering the
 evolution of pollutant concentrations and the characteristics of the site, it is highly
 probable that the site will not need remediation under paragraph 2, the site is deemed
-no longer to be in need of monitoring.3
+no longer to be in need of monitoring.4
 2 A polluted site is deemed to be in need of remediation to protect the groundwater,
 if:
 
-a.
-
-2
 3
-
 4
 
-potential water pollutants originating from the site are detected in groundwater catchments of public interest;
+4
 
 Amended by No I of the Ordinance of 9 May 2012, in force since 1 Aug. 2012
 (AS 2012 2905).
@@ -317,11 +319,15 @@ Inserted by No I of the Ordinance of 9 May 2012, in force since 1 Aug. 2012
 
 Contaminated Sites Ordinance
 
+a.
+
 814.680
 
-b.4 for groundwater in water protection areas Au 5: the concentration of substances originating from the site immediately downstream of the site exceeds
+potential water pollutants originating from the site are detected in groundwater catchments of public interest;
+
+b.5 for groundwater in water protection areas Au6: the concentration of substances originating from the site immediately downstream of the site exceeds
 one-half the concentration value specified in Annex 1;
-c.6 for groundwater outside water protection area Au s: the concentration of substances originating from the site immediately downstream of the site exceeds
+c.7 for groundwater outside water protection area Au s: the concentration of substances originating from the site immediately downstream of the site exceeds
 double the concentration value specified in Annex 1; or
 d.
 
@@ -330,7 +336,7 @@ it is in need of monitoring in accordance with paragraph 1 letter a, and, owing 
 Art. 10
 Protection of surface waters
 1 Subject to paragraph 1bis, a polluted site is deemed to be in need of monitoring to
-protect the surface waters, if:7
+protect the surface waters, if:8
 a.
 
 any of the concentration values specified in Annex 1 is exceeded in the eluate of the material at the site which is susceptible of affecting surface waters;
@@ -343,16 +349,16 @@ Annex 1 is exceeded for substances originating from the site.
 1bis If after several years of monitoring a site, it is established that, considering the
 evolution of pollutant concentrations and the characteristics of the site, it is highly
 probable that the site will not need remediation under paragraph 2, the site is deemed
-no longer to be in need of monitoring.8
+no longer to be in need of monitoring.9
 2 For the protection of surface waters, a polluted site is deemed to be in need of
 
 remediation if:
 
-4
 5
 6
 7
 8
+9
 
 a.
 
@@ -386,7 +392,7 @@ Prevention of air pollution
 For the protection of persons from air pollution, a polluted site is deemed to be in
 need of remediation if its interstitial air exceeds a concentration value specified in
 Annex 2, and the emission originating from the site reaches places that may regularly be frequented by persons for longer periods.
-Art. 129
+Art. 1210
 
 Prevention of pollution of the soil
 
@@ -397,7 +403,7 @@ foregoing also applies to soil that is already subject to a restriction of use.
 2 Soil that is not in need of remediation in accordance with paragraph 1 despite being
 
 polluted sites or parts thereof, and the impacts of polluted sites on soil are assessed in
-accordance with the Ordinance of 1 July 199810 on the Pollution of Soil.
+accordance with the Ordinance of 1 July 199811 on the Pollution of Soil.
 Art. 13
 
 Action of the authorities
@@ -406,7 +412,7 @@ Action of the authorities
 
 plan to be drawn up and suitable measures to be taken to detect a real danger of
 harmful effects or nuisances before these become manifest. The monitoring
-measures shall be applied until there is no longer any need for monitoring in accordance with Articles 9 -12.11
+measures shall be applied until there is no longer any need for monitoring in accordance with Articles 9–12.12
 2 For sites that are in need of remediation (contaminated sites), the authorities shall
 
 require that:
@@ -418,7 +424,7 @@ b.
 
 the site be monitored until completion of remediation.
 
-Section 4:
+Section 4
 
 Objectives and Urgency of Remediation
 
@@ -430,9 +436,9 @@ Detailed investigation
 
 detailed information shall be obtained and evaluated in a risk assessment:
 
-9
 10
 11
+12
 
 6
 
@@ -482,7 +488,7 @@ b.
 
 disproportionate costs would otherwise result; and
 
-c.12 the exploitability of groundwater in water protection areas Au is guaranteed,
+c.13 the exploitability of groundwater in water protection areas Au is guaranteed,
 or if surface waters connected to groundwater outside water protection areas
 Au fulfil the requirements of the waters protection legislation regarding water quality.
 3 As regards remediation for the purpose of surface waters protection, deviation
@@ -507,18 +513,18 @@ immediately endangered.
 
 basis of the detailed investigation.
 
-Section 5:
+Section 5
 
 Remediation
 
-Art. 1613
+Art. 1614
 
 Remediation measures
 
 1 The objective of remediation must be achieved by measures that:
 
-12
 13
+14
 
 a.
 
@@ -560,13 +566,13 @@ the impact of the proposed measures on the environment;
 
 c.
 
-the residual danger to the environment following remediation
+the residual danger to the environment following remediation;
 
 d.
 
 the shares of the responsibility for the contaminated site in cases where the
 person required to carry out remediation measures demands a ruling on the
-allocation of costs (Art. 32d para. 314 EPA).
+allocation of costs (Art. 32d para. 315 EPA).
 
 Art. 18
 
@@ -600,7 +606,7 @@ whether the requirements for deviation from the remediation objective in accorda
 
 2 On the basis of this assessment, they shall issue a ruling containing in particular:
 
-14
+15
 
 8
 
@@ -617,11 +623,11 @@ c.
 
 further charges and conditions for the protection of the environment.
 
-Now: para. 4
+Now: para. 4.
 
 Contaminated Sites Ordinance
 
-Art. 1915
+Art. 1916
 
 814.680
 
@@ -631,9 +637,9 @@ Persons required to carry out remediation measures must notify the authorities o
 remediation measures carried out and demonstrate that the remediation objectives
 have been achieved. The authorities shall express an expert opinion in this regard.
 
-Section 6:
-Obligation to carry out Investigation, Monitoring and Remediation
-Measures
+Section 6
+Obligation to carry out Investigation, Monitoring and
+Remediation Measures
 Art. 20
 1 The investigation, monitoring and remediation measures shall be carried out by the
 holder of the polluted site.
@@ -645,11 +651,11 @@ the action of third parties, the authorities may require them to carry out the p
 may require these with the approval of the holder to prepare the remediation project
 and perform the remediation measures.
 
-Section 7:
+Section 7
 
 Final Provisions
 
-Art. 2116
+Art. 2117
 
 Enforcement
 
@@ -657,26 +663,26 @@ Enforcement
 
 Confederation. The cantons shall submit the information required in Articles 5
 paragraph 3 und 6 as well a the information on remediated sites required by Article
-17 to the FOEN by the end of each calendar year.17
+17 to the FOEN by the end of each calendar year.18
 1bis The FOEN shall evaluate the information and inform the public regularly on the
-progress with the remediation of contaminated sites.18
+progress with the remediation of contaminated sites.19
 2 If federal authorities apply other federal acts or agreements or decisions under
 
 international law that relate to the subject matter of this Ordinance, they shall also
 enforce this Ordinance. The cooperation of the FOEN and of the cantons is governed
 by Article 41 paragraphs 2 and 4 EPA; statutory duties of secrecy are reserved. If the
 federal authorities dispense with issuing a ruling when specifying remediation
-15
 16
-
 17
+
 18
+19
 
 Amended by Annex No. II 2 of the Ordinance of 26. Sept. 2008 on the Charge for the
 Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
 Amended by No. II 16 of the Ordinance of 2 Feb. 2000 relating to the Federal Act on the
-Coordination and Simplification of Decision-Making Procedures
-(AS 2000 703).
+Coordination and Simplification of Decision-Making Procedures, in force since
+1 March 2000 (AS 2000 703).
 Amended by Annex No. II 2 of the Ordinance of 26. Sept. 2008 on the Charge for the
 Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
 Inserted by Annex No. II 2 of the Ordinance of 26. Sept. 2008 on the Charge for the
@@ -688,16 +694,16 @@ Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
 
 Protection of the Ecological Balance
 
-measures (Art. 23 para. 3), they shall consult the cantons concerned about the intended measures.19
+measures (Art. 23 para. 3), they shall consult the cantons concerned about the intended measures.20
 3 The federal authorities shall determine the procedures for categorising polluted
 
 sites (Art. 5 para. 4), preparing the list of priorities (Art. 5 para. 5) and deleting
-entries in the Register (Art. 6 para. 2) after consultation with the FOEN.20
+entries in the Register (Art. 6 para. 2) after consultation with the FOEN.21
 4 They shall inform the cantons concerned of the content of the Register (Art. 5 and
 
 6) at regular intervals. These shall include a reference to the relevant polluted sites in
 their own register.
-Art. 2221
+Art. 2222
 Art. 23
 
 Collaboration with those concerned
@@ -721,9 +727,9 @@ Deviation from procedural regulations
 
 Deviation from the procedures specified in this Ordinance shall be permitted if:
 
-19
 20
 21
+22
 
 10
 
@@ -750,7 +756,8 @@ Amended by No. I 2 of the Ordinance of 29 June 2011 on amendments of ordinances 
 the field of environment, in force since 1 Aug. 2011 (AS 2011 3379).
 Amended by No. I 2 of the Ordinance of 29 June 2011 on amendments of ordinances in
 the field of environment, in force since 1 Aug. 2011 (AS 2011 3379).
-Repealed by No. II 16 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures (AS 2000 703).
+Repealed by No. II 16 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, with effect from 1 March 2000
+(AS 2000 703).
 
 Contaminated Sites Ordinance
 
@@ -762,19 +769,19 @@ Guidelines
 
 In preparing guidelines for implementing this Ordinance, the Federal Agency shall
 collaborate with the cantons and the industrial organisations concerned.
-Art. 25a22
+Art. 25a23
 
 Geoinformation
 
 The Federal Office shall specify the minimum geodata models and representation
 models for geographical base data in accordance with this Ordinance for which the
 Federal Office is designated as the specialist authority at federal level in Annex 1 to
-the Geoinformation Ordinance of 21 May 200823.
+the Geoinformation Ordinance of 21 May 200824.
 Art. 26
 
 Amendment of current legislation
 
-…24
+…25
 Art. 27
 
 Transitional provision
@@ -786,9 +793,9 @@ Commencement
 
 This Ordinance comes into force on 1 October 1998.
 
-22
 23
 24
+25
 
 Inserted by Annex 2 No. 11 of the Ordinance of 21 May 2008 on Geoinformation, in
 force since 1 July 2008 (AS 2008 2809).
@@ -801,7 +808,7 @@ The amendment may be inspected in AS 1998 2261.
 
 Protection of the Ecological Balance
 
-Annex 125
+Annex 126
 (Art. 9 and 10)
 
 Concentration values for assessing the impact of polluted sites on
@@ -835,7 +842,7 @@ of the individual substances shall be taken as the assessment criterion.
 3 For sites with particularly heterogeneous pollution (e.g. waste disposal sites), if
 
 samples can be obtained from the seepage water, these may be regarded as equivalent to an eluate.
-4 In assessing the impact of volatile substances26, the seepage water shall be regard-
+4 In assessing the impact of volatile substances27, the seepage water shall be regard-
 
 ed as equivalent to an eluate. If it is not possible to take samples of the seepage
 water, pollutant concentrations shall be calculated based on measurements of interstitial air concentration.
@@ -848,14 +855,16 @@ composition and origin of the material at the site, lumped parameters or ecotoxi
 
 their analysis, and on assessment of the impact of volatile substances.
 
-25
 26
+
+27
 
 12
 
 Revised by Annex No. II 2 of the Ordinance of 26 Sept. 2008 on the Charge for the
-Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771).
-Indicated in the table by *).
+Remediation of Contaminated Sites (AS 2008 4771) and No II of the Ordinance of
+9 May 2012, in force since 1 Aug. 2012 (AS 2012 2905)
+Indicated in the table by *.
 
 814.680
 
@@ -878,6 +887,10 @@ Mercury
 Silver
 Zinc
 Tin
+Ammonium
+Cyanide (free)
+Fluoride
+Nitrite
 
 0.01 mg Sb/l
 0.05 mg As/l
@@ -891,12 +904,6 @@ Tin
 0.1 mg Ag/l
 5 mg Zn/l
 20 mg Sn/l
-
-Ammonium
-Cyanide (free)
-Fluoride
-Nitrite
-
 0.5 mg NH4+/l
 0.05 mg CN-/l
 1.5 mg F-/l
@@ -933,6 +940,9 @@ Halogenated hydrocarbons
 – Trichloromethane (chloroform)*
 – Vinyl chloride*
 – Chlorobenzene
+– 1,2-Dichlorobenzene
+– 1,3-Dichlorobenzene
+– 1,4-Dichlorobenzene
 
 0.05 g/l1
 3 mg/l
@@ -949,39 +959,22 @@ Halogenated hydrocarbons
 0.04 mg/l
 0.1 g/l
 0.7 mg/l
-
-1
-
-*
-
-Detection threshold
-To be assessed according to Paragraph 4.
-
+3 mg/l
+3 mg/l
+0.01 mg/l
 13
 
 814.680
 
 Substance
 
-–
-–
-–
-–
-–
-
 Protection of the Ecological Balance
 
 Concentration value
 
-1,2-Dichlorobenzene
-1,3-Dichlorobenzene
-1,4-Dichlorobenzene
-1,2,4-Trichlorobenzene
-Polychlorinated biphenyls (PCBs)1
+– 1,2,4-Trichlorobenzene
+– Polychlorinated biphenyls (PCBs)2
 
-3 mg/l
-3 mg/l
-0.01 mg/l
 0.4 mg/l
 0.1 g/l
 
@@ -1040,30 +1033,29 @@ Polycyclic aromatic hydrocarbons (PAK)
 – Pyrene
 
 2 mg/l
-10 mg/l2
+10 mg/l3
 0.5 g/l
 0.5 g/l
 0.005 mg/l
 0.05 g/l
 0.05 mg/l
 0.05 g/l
-1 mg/l2
+1 mg/l3
 1 mg/l
-0.5 g/l2
+0.5 g/l3
 1 mg/l
-1 mg/l2
+1 mg/l3
 
 1
 2
 
-*
+Detection threshold
+PCB: the sum of the 6 congeners 28, 52, 101, 138, 153 and 180 multiplied by the factor 4.3
+must not exceed the concentration value.
+3 Not normally detectable in the eluate at these concentrations.
+* To be assessed according to Paragraph 4.
 
 14
-
-PCB: the sum of the 6 congeners 28, 52, 101, 138, 153 and 180 multiplied by the factor
-4.3 must not exceed the concentration value.
-Not normally detectable in the eluate at these concentrations.
-To be assessed according to Paragraph 4.
 
 Contaminated Sites Ordinance
 
@@ -1078,7 +1070,7 @@ polluted sites
 following table apply. Where no concentration values are given in the table for
 emissions occurring at the site, e.g. odours or particles, the site is deemed to be in
 need of remediation if the emissions may lead to excessive ambient concentrations
-in accordance with the Ordinance of 16 December 198527 on Air Pollution Control.
+in accordance with the Ordinance of 16 December 198528 on Air Pollution Control.
 2 For sampling and the performance of interstitial air analyses, the following apply:
 
 a.
@@ -1123,8 +1115,7 @@ Halogenated hydrocarbons
 – 1,1-Dichloroethane
 – 1,2-Dichloroethane (EDC)
 – 1,1-Dichloroethene
-– 1,2-Dichloroethene (cis and trans)
-27
+28
 
 500 ml/m3
 500 ml/m3
@@ -1133,7 +1124,6 @@ Halogenated hydrocarbons
 100 ml/m3
 5 ml/m3
 2 ml/m3
-200 ml/m3
 
 SR 814.318.142.1
 
@@ -1152,7 +1142,9 @@ Substance
 –
 –
 –
+–
 
+1,2-Dichloroethene (cis and trans)
 Dichloromethane
 1,2-Dichloropropane
 1,1,2,2-Tetrachloroethane
@@ -1167,6 +1159,7 @@ Protection of the Ecological Balance
 
 Concentration value
 
+200 ml/m3
 100 ml/m3
 75 ml/m3
 1 ml/m3
@@ -1201,7 +1194,7 @@ Polycyclic aromatic hydrocarbons (PAK)
 
 Contaminated Sites Ordinance
 
-Annex 328
+Annex 329
 (Art. 12 para. 1)
 
 Concentration values for the assessment of the need for
@@ -1239,14 +1232,10 @@ Benzo-a-pyrene
 100 mg/kg
 10 mg/kg
 
-*
+* 16 EPA PAHs: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene,
+anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene, benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene, benzo[g,h,i]perylene, indeno[1,2,3-c,d]pyrene
 
-16 EPA PAHs: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene,
-anthracene, fluoranthene, pyrene, benz[a]anthracene, chrysene, benzo[a]pyrene,
-benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene, benzo[g,h,i]perylene,
-indeno[1,2,3-c,d]pyrene
-
-28
+29
 
 Inserted by Annex No. II 2 of the Ordinance of 26 Sept. 2008 on the Charge for the
 Remediation of Contaminated Sites, in force since 1 Jan. 2009 (AS 2008 4771). Revised
@@ -1261,9 +1250,8 @@ by No II of the Ordinance of 9 May 2012 (AS 2012 2905) and No I of the Ordinance
 
 Protection of the Ecological Balance
 
-Sites in private gardens and allotments, children’s
-playgrounds and other facilities where children play
-regularly
+Sites in private gardens and allotments, children’s playgrounds
+and other facilities where children play regularly
 
 Substance
 
@@ -1311,16 +1299,20 @@ Benzo[a]pyrene
 100 mg/kg
 10 mg/kg
 
-7 volatile chlorinated hydrocarbons: dichloromethane, trichloromethane, tetrachloromethane, cis-1,2-dichloroethylene, 1,1,1-trichloroethane, trichloroethylene (TCE),
-tetrachlorethylene (PERC)
-**
-6 PCB congeners × 4.3: no. 28, 52, 101, 138, 153, 180
-***
-C5- to C10 hydrocarbons: area of the FID-chromatogram between n-pentane and ndecane, multiplied by the response factor of n-hexane, minus BTEX
-**** 6 BTEX: benzene, toluene, ethylbenzene, o-xylene, m-xylene, p-xylene
-***** 16 EPA PAHs: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene,
-anthracene, fluoranthene, pyrene, benz-a-anthracene, chrysene, benzo[a]pyrene,
-benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene, benzo[g,h,i]perylene, indeno[1,2,3-c,d]pyrene
 *
+**
+***
+****
+*****
 
 18
+
+7 volatile chlorinated hydrocarbons: dichloromethane, trichloromethane, tetrachloromethane, cis-1,2-dichloroethylene, 1,1,1-trichloroethane, trichloroethylene (TCE),
+tetrachlorethylene (PERC)
+6 PCB congeners × 4.3: no. 28, 52, 101, 138, 153, 180
+C5- to C10 hydrocarbons: area of the FID-chromatogram between n-pentane and
+n-decane, multiplied by the response factor of n-hexane, minus BTEX
+6 BTEX: benzene, toluene, ethylbenzene, o-xylene, m-xylene, p-xylene
+16 EPA PAHs: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene,
+anthracene, fluoranthene, pyrene, benz-a-anthracene, chrysene, benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene, benzo[g,h,i]perylene,
+indeno[1,2,3-c,d]pyrene
