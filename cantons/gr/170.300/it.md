@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.300"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50794/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50797/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9598"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sull'organizzazione del Governo e
 dell'Amministrazione (LCOGA)
-del 15 giugno 2006 (stato 1 gennaio 2011)
+del 15 giugno 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale 2);
@@ -52,8 +52,8 @@ CSC 110.100
 Art. 3
 Incompatibilità
 1
-Le funzioni di consigliere di Stato sono incompatibili con cariche in comuni, circo li e distretti, nonché con cariche in corporazioni regionali. Per il resto si applicano le
-disposizioni sull'incompatibilità secondo l'articolo 22 della Costituzione cantonale5).
+Le funzioni di consigliere di Stato sono incompatibili con cariche in comuni e distretti, nonché con cariche in regioni. Per il resto si applicano le disposizioni
+sull'incompatibilità secondo l'articolo 22 della Costituzione cantonale. *
 Art. 4
 Esclusione
 1
@@ -95,17 +95,12 @@ Alle sedute del Governo prendono parte i consiglieri di Stato e il cancelliere.
 Il cancelliere ha voto consultivo, mette a verbale le decisioni prese e provvede alla
 loro comunicazione. Egli ha diritto di proposta per gli affari della Cancelleria dello
 Stato. In caso di impedimento, il sostituto prende parte alle sedute.
-
-5)
+3
+Per la propria informazione, il Governo può fare capo a collaboratori o ad altre persone competenti.
 
 2
 
-CSC 110.100
-
 170.300
-3
-
-Per la propria informazione, il Governo può fare capo a collaboratori o ad altre persone competenti.
 Art. 9
 
 Deliberazione
@@ -155,14 +150,13 @@ Il presidente del Governo dirige l'attività del Governo. Egli gestisce la presi
 provvede ad un disbrigo adeguato e tempestivo degli affari del Governo e vigila sulla collaborazione tra i Dipartimenti.
 2
 Il presidente rappresenta il Governo verso l'esterno, salvo che in singoli casi il Go verno disponga altrimenti.
+3
+Se un affare è improrogabile, egli può emanare decisioni presidenziali in vece
+dell'autorità complessiva. Queste devono essere comunicate a posteriori e senza indugio al Governo.
 
 3
 
 170.300
-3
-
-Se un affare è improrogabile, egli può emanare decisioni presidenziali in vece
-dell'autorità complessiva. Queste devono essere comunicate a posteriori e senza indugio al Governo.
 Art. 13
 Comitati
 1
@@ -205,10 +199,6 @@ Esso designa un sostituto per ogni Dipartimento.
 3
 L'attribuzione avviene all'inizio di ogni legislatura, dopo elezioni sostitutive o se
 circostanze particolari lo richiedono.
-
-4
-
-170.300
 Art. 18
 2. Denominazione, settori di competenza
 1
@@ -216,6 +206,9 @@ Il Governo denomina i Dipartimenti e attribuisce loro i settori di competenza.
 2
 Nell'attribuzione bada in particolare allo svolgimento efficiente dei compiti e al
 peso politico equilibrato.
+4
+
+170.300
 Art. 19
 3. Competenze
 1
@@ -261,6 +254,7 @@ commissioni, conferenze o organizzazioni di progetto dei quali possono far parte
 3
 Qualora un affare interessi la sfera di competenza di più Dipartimenti, in caso di
 conflitto il Governo decide a chi assegnare la direzione.
+
 5
 
 170.300
@@ -307,21 +301,26 @@ Tabella modifiche - Secondo decisione
 Decisione
 15.06.2006
 16.06.2010
+13.01.2015
 
 Entrata in vigore
 01.01.2007
 01.01.2011
+01.01.2016
 
 Elemento
 atto normativo
 Art. 11 cpv. 1
+Art. 3 cpv. 1
 
 Cambiamento
 prima versione
 modifica
+modifica
 
 Rimando AGS
 2010, 2550
+2015-005
 
 7
 
@@ -330,21 +329,26 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 1
 Art. 11 cpv. 1
 
 8
 
 Decisione
 15.06.2006
+13.01.2015
 16.06.2010
 
 Entrata in vigore
 01.01.2007
+01.01.2016
 01.01.2011
 
 Cambiamento
 prima versione
 modifica
+modifica
 
 Rimando AGS
+2015-005
 2010, 2550
