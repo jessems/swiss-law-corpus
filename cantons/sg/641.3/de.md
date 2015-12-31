@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "641.3"
-title: "Gesetz über die Beteiligung des Kantons an der interkantonalen Übereinkunft betreffend die Ausübung des Viehhandels"
+title: "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung zur Aufhebung des Viehhandelskonkordats (Interkantonale Übereinkunft über den Viehhandel vom 13. September 1943)"
 lang: "de"
-version: "1972-05-01"
-source: "https://www.lexfind.ch/tolv/78842/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/78844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15845"
 format: "pdf"
 ---
@@ -13,107 +13,77 @@ Gesetzessammlung des Kantons St.Gallen
 
 641.3
 
-Gesetz
-über die Beteiligung des Kantons an der interkantonalen
-Übereinkunft betreffend die Ausübung des Viehhandels
-vom 17. Juni 1946 (Stand 1. Mai 1972)
+Kantonsratsbeschluss
+über die Genehmigung des Regierungsbeschlusses über den
+Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung
+zur Aufhebung des Viehhandelskonkordats (Interkantonale
+Übereinkunft über den Viehhandel vom 13. September 1943)
+vom 2. Februar 2016 (Stand 1. Januar 2016)
 
-Der Grosse Rat des Kantons St.Gallen,
-nach Kenntnisnahme von einer Botschaft des Regierungsrates vom 2. Mai 19461, in
-Anwendung von Art. 55 der Kantonsverfassung, 2
-erlässt als Gesetz:3
-Art. 1
-Der Regierungsrat ist ermächtigt, den auf Grund des Grossratsbeschlusses vom
-13. Mai 19414 erklärten Beitritt5 zur interkantonalen Übereinkunft betreffend die
-Ausübung des Viehhandels6 zu bestätigen.*
+Der Kantonsrat des Kantons St.Gallen
+hat von der Botschaft der Regierung vom 21. April 20151 Kenntnis genommen und
+erlässt
+gestützt auf Art. 65 Bst. c der Kantonsverfassung vom 10. Juni 20012
+als Beschluss: 3
+Ziff. 1
+Der Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung zur Aufhebung des Viehhandelskonkordats (Interkantonale
+Übereinkunft über den Viehhandel vom 13. September 1943) vom 21. April 2015
+wird genehmigt.
 1
 
-2
+Ziff. 2
+Die Rechtsgültigkeit dieses Erlasses setzt die Rechtsgültigkeit des V. Nachtrags
+zum Veterinärgesetz nach Art. 28 des Gesetzes über Referendum und Initiative
+vom 27. November 19674 voraus.
+1
 
-…*
-
-Art. 2*
+Ziff. 3
+1
 
 1
 2
 3
 4
 5
-6
 
-…
+Dieser Erlass untersteht dem fakultativen Referendum.5
 
-ABl 1946, 279.
-sGS 111.1.
-GS 18, 474; bGS 3, 106. Vom Grossen Rat erlassen am 16. Mai 1946; nach unbenützter Referendumsfrist rechtsgültig geworden am 17. Juni 1946; in Vollzug ab 17. Juni 1946.
-GS 17, 197.
-ABl 1943, 829; siehe auch Art. 1 der V über die Ausübung des Viehhandels, bGS 3, 116 (aufgehoben).
-sGS 641.31.
+ABl 2015, 1216 ff.
+sGS 111.1; abgekürzt KV.
+Vom Kantonsrat erlassen am 2. Dezember 2015; nach unbenützter Referendumsfrist rechtsgültig geworden am 2. Februar 2016; rückwirkend in Vollzug ab 1. Januar 2016.
+sGS 125.1.
+Art. 49 Abs. 1 Bst. b KV.
 
-nGS GS 18, 474
+nGS 2016-027
 
 641.3
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Art. 1, Abs. 1
-Art. 1, Abs. 2
-Art. 2
 
 Änderungstyp
 Grunderlass
-geändert
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
-GS 18, 474
-7, 857
-7, 857
-7, 857
+2016-027
 
-Erlassdatum
-17.06.1946
-15.06.1971
-15.06.1971
-15.06.1971
-
-Vollzugsbeginn
-17.06.1946
-01.05.1972
-01.05.1972
-01.05.1972
-
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-GS 18, 474
-7, 857
-7, 857
-7, 857
+Erlassdatum Vollzugsbeginn
+02.02.2016
+01.01.2016
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-17.06.1946
-15.06.1971
-15.06.1971
-15.06.1971
+Erlassdatum Vollzugsbeginn
+02.02.2016
+01.01.2016
 
 2
 
-Vollzugsbeginn
-17.06.1946
-01.05.1972
-01.05.1972
-01.05.1972
-
 Bestimmung
 Erlass
-Art. 1, Abs. 1
-Art. 1, Abs. 2
-Art. 2
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+2016-027
