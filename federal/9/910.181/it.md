@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150801-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° agosto 2015)
+del 22 settembre 1997 (Stato 1° gennaio 2016)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -727,8 +727,7 @@ a.
 dall’autorità o dall’ente di certificazione di cui all’allegato 4 per importazioni giusta l’articolo 23 dell’ordinanza sull’agricoltura biologica;
 
 b.39 dall’autorità o dall’ente di certificazione dell’esportatore nel Paese d’origine
-per importazioni di cui agli articoli 23a e 24 dell’ordinanza sull’agricoltura
-biologica.
+per importazioni secondo l’articolo 23a dell’ordinanza sull’agricoltura biologica.
 2 Prima di rilasciare il certificato di controllo l’autorità o l’ente di certificazione
 
 competente giusta il capoverso 1:
@@ -748,26 +747,17 @@ conformemente alle disposizioni dell’ordinanza sull’agricoltura biologica o 
 regolamento (CE) n. 834/2007.42
 4 ...43
 
-Art. 16b
-
-Attestazione dell’autorizzazione particolare
-
-1 Per importazioni giusta l’articolo 24 dell’ordinanza sull’agricoltura biologica, la
-
-casella 16 deve essere compilata dall’ente di certificazione dell’importatore.44
-
 38
 39
 40
 41
 42
 43
-44
 
 Introdotta dal n. I dell’O del DEFR del 25 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4292).
-Nuovo testo giusta il n. I dell’O del DEFR del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6337).
+Nuovo testo giusta il n. I dell’O del DEFR del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4519).
 Nuovo testo giusta il n. I dell’O del DEFR del 1° mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2577).
 GU L 189 del 20.7.2007, pag. 1, modificato da ultimo dal regolamento (CE) n. 967/2008
@@ -776,8 +766,6 @@ Nuovo testo giusta il n. I dell’O del DEFR del 1° mag. 2009, in vigore dal 1�
 (RU 2009 2577).
 Abrogato dal n. I dell’O del DEFR del 31 ott. 2012, con effetto dal 1° gen. 2013
 (RU 2012 6357).
-Nuovo testo giusta il n. I dell’O del DEFR del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4895).
 
 11
 
@@ -785,41 +773,7 @@ Nuovo testo giusta il n. I dell’O del DEFR del 10 nov. 2004, in vigore dal 1°
 
 Promovimento dell’agricoltura in generale
 
-2 La casella 16 non dev’essere compilata:
-
-a.
-
-qualora l’importatore presenti al suo ente di certificazione l’originale di
-un’autorizzazione particolare valida rilasciata dall’UFAG45;
-
-b.
-
-qualora l’UFAG fornisca direttamente all’ente di certificazione
-dell’importatore la prova che l’invio in questione è coperto da
-un’autorizzazione particolare.
-
-3 La prova giusta il capoverso 2 lettera b deve contenere le seguenti indicazioni:
-
-a.
-
-numero dell’autorizzazione particolare e data di scadenza della medesima;
-
-b.
-
-nome e indirizzo dell’importatore;
-
-c.
-
-paese d’origine;
-
-d.
-
-nome e indirizzo dell’autorità o dell’ente di certificazione all’estero;
-
-e.
-
-denominazioni dei prodotti in questione.
-
+Art. 16b44
 Art. 16c
 
 Esigenze poste al certificato di controllo
@@ -827,9 +781,9 @@ Esigenze poste al certificato di controllo
 1 Il certificato di controllo deve corrispondere all’allegato 9 parte A della presente
 
 ordinanza o al modello di cui all’allegato V del regolamento (CE) n. 1235/2008
-della Commissione dell’8 dicembre 200846 recante modalità di applicazione del
+della Commissione dell’8 dicembre 200845 recante modalità di applicazione del
 regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi. Deve essere redatto in tedesco, francese,
-italiano o inglese.47
+italiano o inglese.46
 2 Modifiche successive devono essere certificate dall’autorità o dall’ente di certifica-
 
 zione emittente.
@@ -846,31 +800,13 @@ Esame del certificato di controllo e dell’invio
 
 certificazione. L’importatore può commercializzare o preparare l’invio soltanto se
 l’ente di certificazione ha esaminato l’invio e compilato la casella 17 del certificato
-di controllo.48
+di controllo.47
 2 Al ricevimento dell’invio, il primo destinatario compila la casella 18 del certificato
 di controllo per certificare che il ricevimento dell’invio è stato effettuato in conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Esso
-45
-46
-47
-48
-
-12
-
-Nuova espr. giusta il n. I dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3979). Di detta mod. é tenuto conto in tutto il presente testo.
-GU L 334 del 12.12.2008, pag. 25.
-Nuovo testo giusta il n. I dell’O del DEFR del 1° mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2577).
-Nuovo testo giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1589).
-
-Agricoltura biologica. O del DEFR
-
-910.181
-
 trasmette quindi l’originale all’importatore che figura nella casella 11 del certificato
 di controllo. L’importatore deve conservare il certificato di controllo per almeno due
-anni.49
+anni.48
+
 Art. 16e
 
 Preparazione di un invio prima dello sdoganamento
@@ -879,7 +815,30 @@ Qualora un invio sia destinato, prima dello sdoganamento, a una o più preparazi
 giusta l’articolo 4 lettera c dell’ordinanza sull’agricoltura biologica, anteriormente
 all’esecuzione della prima preparazione dev’essere terminata la procedura giusta
 l’articolo 16d capoverso 1.
+
+44
+45
+46
+47
+48
+
+12
+
+Abrogato dal n. I dell’O del DEFR del 28 ott. 2015, con effetto dal 1° gen. 2016
+(RU 2015 4519).
+GU L 334 del 12.12.2008, pag. 25.
+Nuovo testo giusta il n. I dell’O del DEFR del 1° mag. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2577).
+Nuovo testo giusta il n. I dell’O del DEFR del 21 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1589).
+Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2369).
+
+Agricoltura biologica. O del DEFR
+
 Art. 16f
+
+910.181
 
 Suddivisione di un invio prima dello sdoganamento
 
@@ -905,23 +864,9 @@ i rispettivi lotti e sono presentati all’ente di certificazione del destinatar
 
 ficato di controllo per certificare che il ricevimento del lotto è stato effettuato in
 conformità dell’allegato 1 numero 8.5 dell’ordinanza sull’agricoltura biologica. Esso
-deve conservare l’estratto del certificato di controllo per almeno due anni.50
+deve conservare l’estratto del certificato di controllo per almeno due anni.49
 
-49
-50
-
-Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2369).
-Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2369).
-
-13
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
-Sezione 2b:51
+Sezione 2b:50
 Sistema d’informazione sulle sementi e sul materiale vegetativo di
 moltiplicazione
 Art. 16g
@@ -934,6 +879,9 @@ di moltiplicazione sono registrate nel sistema d’informazione sulle sementi e 
 materiale vegetativo di moltiplicazione.
 2 Ai fini della registrazione, l’offerente deve:
 
+49
+50
+
 a.
 
 provare che egli stesso o, nel caso in cui commercializzi unicamente sementi
@@ -944,6 +892,17 @@ sull’agricoltura biologica;
 b.
 
 provare che le sementi o il materiale vegetativo di moltiplicazione commercializzati soddisfano le esigenze generali corrispondenti;
+
+Nuovo testo giusta il n. I dell’O del DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2369).
+Introdotta dal n. I dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5357).
+
+13
+
+910.181
+
+Promovimento dell’agricoltura in generale
 
 c.
 
@@ -964,11 +923,6 @@ Art. 16h
 Informazioni registrate
 
 Ogni registrazione deve contenere almeno le indicazioni seguenti:
-
-51
-
-14
-
 a.
 
 il nome scientifico della specie e la designazione della varietà;
@@ -994,14 +948,7 @@ f.
 il nome e/o il numero di codice del servizio o dell’autorità competente per il
 controllo dell’impresa in questione.
 
-Introdotta dal n. I dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5357).
-
-Agricoltura biologica. O del DEFR
-
 Art. 16i
-
-910.181
 
 Elenco delle sementi e del materiale vegetativo di moltiplicazione
 disponibili in quantità sufficienti
@@ -1017,14 +964,19 @@ Accesso ai dati
 Gli utilizzatori delle sementi e del materiale vegetativo di moltiplicazione nonché il
 pubblico devono poter accedere ai dati del sistema d’informazione attraverso Internet.
 Art. 16k
+1 Il
 
 Rapporto annuale
-
-1 Il
 
 gestore del sistema d’informazione deve registrare tutte le notifiche di cui
 all’articolo 13a capoverso 3 dell’ordinanza del 22 settembre 1997 sull’agricoltura
 biologica e trasmettere le corrispondenti indicazioni all’UFAG sotto forma di rapporto annuale.
+
+14
+
+Agricoltura biologica. O del DEFR
+
+910.181
 
 2 Per ogni specie interessata da una notifica secondo l’articolo 16k capoverso 1, il
 
@@ -1048,23 +1000,41 @@ d.
 i trattamenti chimici per ragioni di ordine fitosanitario ai sensi dell’articolo 13a capoverso 6 dell’ordinanza del 22 settembre 1997 sull’agricoltura
 biologica.
 
-Sezione 3:52 Disposizioni finali
-Art. 1753
-Art. 1854
+Sezione 3:51 Disposizioni finali
+Art. 1752
+Art. 1853
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1998.
 
+Disposizioni transitorie della modifica del 2 novembre 200654
+I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembre 2007
+secondo le vigenti disposizioni dell’allegato 3 parti A e B. Le riserve ancora esistenti
+a tale data possono essere fornite sino al loro esaurimento.
+
+Disposizione transitoria della modifica del 1° dicembre 201155
+Disposizioni transitorie della modifica del 31 ottobre 201256
+1 Se per i non ruminanti si devono acquistare alimenti per animali a complemento
+
+della base foraggera dell’azienda e gli alimenti biologici non sono disponibili in
+quantità sufficiente, d’intesa con l’ente di certificazione è ammesso l’acquisto di
+51
 52
 53
 54
+55
+56
 
 Introdotta dal n. I dell’O del DEFR del 7 nov. 2001, in vigore dal 1° gen. 2002
 (RU 2002 228).
 Abrogato dal n. V 16 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Originario art. 5.
+RU 2006 5165
+RU 2011 5975. Abrogata dal n. I dell’O del DEFR del 31 ott. 2012, con effetto dal
+1° gen. 2013 (RU 2012 6357).
+RU 2012 6357
 
 15
 
@@ -1072,17 +1042,6 @@ Originario art. 5.
 
 Promovimento dell’agricoltura in generale
 
-Disposizioni transitorie della modifica del 2 novembre 200655
-I prodotti biologici possono ancora essere prodotti e forniti sino al 31 dicembre 2007
-secondo le vigenti disposizioni dell’allegato 3 parti A e B. Le riserve ancora esistenti
-a tale data possono essere fornite sino al loro esaurimento.
-
-Disposizione transitoria della modifica del 1° dicembre 201156
-Disposizioni transitorie della modifica del 31 ottobre 201257
-1 Se per i non ruminanti si devono acquistare alimenti per animali a complemento
-
-della base foraggera dell’azienda e gli alimenti biologici non sono disponibili in
-quantità sufficiente, d’intesa con l’ente di certificazione è ammesso l’acquisto di
 alimenti proteici non biologici fino al 31 dicembre 2015. La quota degli alimenti
 proteici non provenienti da coltura biologica è limitata al 5 per cento del consumo
 alimentare totale di suini e pollame, calcolato annualmente in percentuale di sostanza secca. Le materie prime per alimenti per animali di cui all’allegato 7 parte A
@@ -1094,17 +1053,14 @@ memente al diritto anteriore.
 
 diritto anteriore possono essere vendute fino ad esaurimento oppure somministrate
 agli animali fino alla scadenza della data di conservazione.
+4 Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2018.57
 
-55
-56
 57
 
 16
 
-RU 2006 5165
-RU 2011 5975. Abrogata dal n. I dell’O del DEFR del 31 ott. 2012, con effetto dal
-1° gen. 2013 (RU 2012 6357).
-RU 2012 6357
+Introdotto dal n. I dell’O del DEFR del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4519).
 
 Agricoltura biologica. O del DEFR
 
@@ -1352,9 +1308,9 @@ alghe calcaree, creta fosfatica ecc.)
 Aggiornato dal n. I dell’O del DEFR del 7 dic. 1998 (RU 1999 292), dal n. I cpv. 1
 dell’O del DEFR del 14 dic. 2000 (RU 2001 252), dall’art. 9 dell’O del DEFR del 28 feb.
 2001 sul libro dei concimi (RU 2001 722), dal n. I dell’O del DEFR del 13 mar. 2001
-(RU 2001 1322), dall’all. 3 all’O del DEFR del 16 nov. 2007 sul libro dei concimi
-(RU 2007 6311), dal n. II cpv. 1 dell’O del DEFR del 27 ott. 2010, (RU 2010 5863) e dal
-n. II cpv. 2 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
+(RU 2001 1322), dall’all. 3 all’O del DEFR del 16 nov. 2007 sul libro dei concimi (RU
+2007 6311), dal n. II cpv. 1 dell’O del DEFR del 27 ott. 2010, (RU 2010 5863) e dal n. II
+cpv. 2 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
 Sono salve le disp. dell’O del 10 gen. 2001 sui concimi (RS 916.171) e dell’O del DEFR
 del 16 nov. 2007 sul libro dei concimi (RS 916.171.1).
 
@@ -1636,8 +1592,8 @@ Promovimento dell’agricoltura in generale
 Allegato 361
 (art. 3)
 
-Prodotti e sostanze utilizzati per la produzione
-di derrate alimentari trasformate
+Prodotti e sostanze utilizzati per la produzione di derrate
+alimentari trasformate
 Parte A:
 Additivi alimentari ammessi, compresi i supporti
 Tutti gli additivi sottostanno alle limitazioni d’uso secondo l’ordinanza del 22 giugno 200762 sugli additivi.
@@ -1714,8 +1670,8 @@ E 153
 Metabisolfito di potassio
 
 Nuovo testo giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357).
-Aggiornato dal n. I dell’O del DEFR del 15 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1731).
+Aggiornato dal n. I dell’O del DEFR del 15 mag. 2013 (RU 2013 1731) e dal n. II dell’O
+del DEFR del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4519).
 RS 817.022.31
 
 910.181
@@ -1819,6 +1775,10 @@ Ammesso
 
 Nitrato di potassio
 
+E 392*
+
+Estratti di rosmarino
+
 E 400
 
 Acido alginico
@@ -1830,6 +1790,8 @@ Ammesso
 Ammessi
 Ammesso soltanto come
 agente lievitante
+Soltanto se di produzione
+biologica
 Ammesso
 
 E 401
@@ -1862,12 +1824,13 @@ Non ammesso
 Non ammesso
 Non ammessi
 Non ammesso
+Soltanto se di produzione
+biologica
 Ammesso soltanto per
 prodotti lattiero-caseari
 Ammesso soltanto per
 prodotti lattiero-caseari
 Ammesso soltanto per
-prodotti lattiero-caseari
 
 27
 
@@ -1881,19 +1844,6 @@ Denominazione
 
 Condizioni specifiche per la preparazione di derrate alimentari
 di origine vegetale
-
-di origine animale
-
-Ammesso soltanto per
-prodotti lattiero-caseari e
-prodotti a base di carne
-Ammessa soltanto per
-prodotti lattiero-caseari
-Ammessa
-Ammessa
-Ammessa
-Ammessa
-Non ammesso
 
 E 406
 
@@ -1998,6 +1948,19 @@ Ammesso
 Ammesso
 Ammesso
 
+di origine animale
+
+prodotti lattiero-caseari
+Ammesso soltanto per
+prodotti lattiero-caseari e
+prodotti a base di carne
+Ammessa soltanto per
+prodotti lattiero-caseari
+Ammessa
+Ammessa
+Ammessa
+Ammessa
+Non ammesso
 Ammessa soltanto per
 prodotti lattiero-caseari
 Ammessa soltanto per la
@@ -2697,8 +2660,8 @@ www.foodsafety.com.ar
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 23 ott. 2013 (RU 2013 3885).
 Aggiornato dal n. II cpv. 2 dell’O del DEFR del 29 ott. 2014 (RU 2014 3979), dai n. I
-delle O del DEFR del 20 mag. 2015 (RU 2015 1749) e del 30 giu. 2015, in vigore dal
-1° ago. 2015 (RU 2015 2305).
+delle O del DEFR del 20 mag. 2015 (RU 2015 1749), del 30 giu. 2015 (RU 2015 2305) e
+dal n. II dell’O del DEFR del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4519).
 
 910.181
 
@@ -3102,13 +3065,18 @@ Ministry of Agriculture, Forestry and Fisheries, www.maff.go.jp/j/jas/index.html
 sowie Food and Agricultural Materials Inspection Center (FAMIC),
 www.famic.go.jp.
 5. Enti di certificazione:
-Numero di codice
-
-Nome
+Numero di codice Nome
 
 Sito Internet
 
 JP-BIO-001
+
+www.hyoyuken.org
+
+JP-BIO-004
+JP-BIO-005
+JP-BIO-006
+JP-BIO-007
 
 Hyogo prefectural Organic Agriculture
 Society (HOAS)
@@ -3118,27 +3086,21 @@ Association
 Center of Japan Organic Farmers Group
 Japan Organic & Natural Foods Association
 Ecocert Japan Ltd.
-Japan Certification Services, Inc.
+Bureau Veritas Japan, Inc.
+
+JP-BIO-008
+JP-BIO-009
+
 OCIA Japan
 Overseas Merchandise Inspection Co. Ltd.
 
-www.hyoyuken.org
-
-JP-BIO-002
-JP-BIO-003
-JP-BIO-004
-JP-BIO-005
-JP-BIO-006
-JP-BIO-007
-JP-BIO-008
-JP-BIO-009
 JP-BIO-010
 JP-BIO-011
 
 JP-BIO-014
 
 Organic Farming Promotion Association
-ASAC Stands for Axis’ System for Auditing
+ASAC Stands for Axis' System for Auditing
 and Certification and Association for
 Sustainable Agricultural Certification
 Environmentally Friendly Rice Network
@@ -3155,12 +3117,11 @@ JP-BIO-016
 Ehime Organic Agricultural Association
 
 JP-BIO-017
-JP-BIO-018
-JP-BIO-019
 
 Center for Eco-design Certification Co. Ltd.
-Organic Certification Association
-Japan Eco-system Farming Association
+
+JP-BIO-002
+JP-BIO-003
 
 JP-BIO-012
 JP-BIO-013
@@ -3170,24 +3131,23 @@ www.koaa.or.jp
 www.yu-ki.or.jp
 http://jona-japan.org/english/
 http://ecocert.co.jp
-www.pure-foods.co.jp
+http://certification.
+bureauveritas.jp/cer-business/
+jas/ nintei_list.html
 www.ocia-jp.com
-www.
-omicnet.com/index.html.en
-www3.ocn.ne.jp/~yusuikyo
+http://www.omicnet.com/
+omicnet/services-en/organiccertification-en.html
+http://yusuikyo.web.fc2.com/
 www.axis-asac.net
 www.epfnetwork.org/okome
 www.d-b.ne.jp/oitayuki
 www.ainou.or.jp/ainohtm/
-disclosure/nintei-kouhyou.
-htm
-www.jp.sgs.com/ja/home_jp_
-v2.htm
+disclosure/nintei-kouhyou.htm
+www.jp.sgs.com/ja/
+home_jp_v2.htm
 www12.ocn.ne.jp/~aiyuken/
 ninntei20110201.html
-www.eco-de.co.jp/list.html
-www.yuukinin.jimdo.com
-www.npo-jefa.com
+www.eco-de.co.jp/ list.html
 
 43
 
@@ -3195,22 +3155,16 @@ www.npo-jefa.com
 
 Promovimento dell’agricoltura in generale
 
-Numero di codice
-
-Nome
+Numero di codice Nome
 
 Sito Internet
 
+JP-BIO-018
+JP-BIO-019
 JP-BIO-020
 
-Hiroshima Environment and Health
-Association
-Assistant Center of Certification and
-Inspection for Sustainability
-Organic Certification Organization Co. Ltd.
-Rice Research Organic Food Institute
-Aya town miyazaki, Japan
-
+http://yuukinin.org
+www.npo-jefa.com
 www.kanhokyo.or.jp/jigyo/
 jigyo_05A.html
 www.accis.jp
@@ -3231,32 +3185,44 @@ JP-BIO-033
 JP-BIO-034
 JP-BIO-035
 
+Organic Certification Association
+Japan Eco-system Farming Association
+Hiroshima Environment and Health
+Association
+Assistant Center of Certification and
+Inspection for Sustainability
+Organic Certification Organization Co. Ltd.
+Rice Research Organic Food Institute
+Aya town miyazaki, Japan
+
 www.oco45.net
 http://inasaku.or.tv
-www.town.aya.miyazaki.jp/
-ayatown/organicfarming/
+www.town.aya. miyazaki.jp/
+ayatown/ organicfarming/
 index.html
+www.tokukaigi.or.jp/ yuuki/
 Tokushima Organic Certified Association
-www.tokukaigi.or.jp/yuuki/
 Association of Certified Organic Hokkaido
 www.acohorg.org/
 NPO Kumamoto Organic Agriculture
 www.kumayuken.org/jas/
 Association
 certification/index.html
-Hokkaido Organic Promoters Association
 www.hosk.jp/CCP.html
-Association of organic agriculture certification www8.ocn.ne.jp/~koaa/
+Hokkaido Organic Promoters Association
+www8.ocn.ne.jp/~koaa/
+Association of organic agriculture
 jisseki.html
-Kochi corporation NPO
+certification Kochi corporation NPO
 LIFE Co., Ltd.
-www.life-silver.com/jas/“
-www.vaw.ne.jp/aso/woca
+www.life-silver.com/jas/"
 Wakayama Organic Certified Association
+www.vaw.ne.jp/aso/woca
 Shimane Organic Agriculture Association
-www.shimaneyuki.or.jp/index.html
-www.kinoko.or.jp
+www.shimane-yuki.or.jp/
+index.html
 The Mushroom Research Institute of Japan
+www.kinoko.or.jp
 International Nature Farming Research Center www.infrc.or.jp
 Organic Certification Center
 www.organic-cert.or.jp
@@ -3541,8 +3507,10 @@ Sito Internet
 
 NZ-BIO-001
 
-New Zealand Ministry for Primary Industries www.foodsafety.govt.nz/
+New Zealand Ministry for Primary Industries
 (MPI)
+
+www.foodsafety.govt.nz/
 industry/ sectors/organics
 
 47
@@ -3616,6 +3584,10 @@ importati nell’UE:
 
 69
 
+70
+
+48
+
 a.
 
 dalla Svizzera;
@@ -3623,33 +3595,27 @@ dalla Svizzera;
 b.
 
 da un Paese terzo riconosciuto in virtù degli articoli 33 paragrafo 2, 38 lettera d e 40 del regolamento (CE) n. 834/200769 in combinato disposto con
-l’allegato III del regolamento (CE) n. 1235/200870, a condizione che il riconoscimento valga per il pertinente prodotto;
+l’allegato III del regolamento (CE) n. 1235/200870, a condizione che il riconoscimento valga per il prodotto interessato; o
 
-c.
-
-da un Paese terzo; i prodotti devono essere certificati da un servizio o
-un’autorità di controllo riconosciuti equivalenti dall’UE in virtù dell’articolo 33 paragrafo 3 del regolamento (CE) n. 834/2007 in combinato disposto
-
-Regolamento (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione
-biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE)
-n. 2092/91, GU L 189 del 20 lug. 2007 pag. 1; modificato da ultimo dal regolamento (CE)
-n. 967/2008 del Consiglio del 29 set. 2008, GU L 264 del 3 ott. 2008, pag. 1.
-70 Regolamento (CE) n.1235/2008 della Commissione dell’8 dic. 2008 recante modalità di
-applicazione del regolamento n. 834/2007 del Consiglio per quanto riguarda il regime di
-importazione di prodotti biologici dai paesi terzi, GU L 334 del 12 dic. 2008, pag. 25.
-
-48
+Regolamento (CE) n. 834/2007 del Consiglio, del 28. giugno 2007, relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento
+(CEE) n. 2092/91, GU L 189 del 20 lug. 2007, pag. 1; modificato da ultimo dal regolamento (UE) n. 517/2013, GU L 158 del 10.06.2013, pag. 1.
+Regolamento (CE) n. 1235/2008 della Commissione, dell’8 dicembre 2008, recante
+modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi; versione secondo la
+GU L 334 del 12 dic. 2008, pag. 25, modificata da ultimo dal regolamento di esecuzione
+(UE) 2015/931, GU L 151 del 18.06.2015, pag. 1.
 
 910.181
 
 Agricoltura biologica. O del DEFR
 
-con l’allegato IV del regolamento (CE) n. 1235/2008, e il riconoscimento
-deve valere per la categoria di prodotti interessata e per il campo d’applicazione geografico; o
-d.
+c.
 
-da un Paese terzo, se un Paese membro dell’UE ha autorizzato la commercializzazione del pertinente prodotto in virtù dell’articolo 19 del regolamento
-(CE) n. 1235/2008.
+da un Paese terzo; i prodotti devono essere certificati da un’autorità o un
+servizio di controllo riconosciuti equivalenti dall’UE in virtù dell’articolo 33
+paragrafo 3 del regolamento (CE) n. 834/2007 in combinato disposto con
+l’allegato IV del regolamento (CE) n. 1235/2008, e il riconoscimento deve
+valere per la categoria di prodotti interessata e per il campo d’applicazione
+geografico.
 
 3. Norme di produzione:
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giugno 2007
@@ -3998,7 +3964,7 @@ www.suoloesalute.it
 www.ccpb.it
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
-7. Data di scadenza dell’inclusione: 31 dicembre 2015.
+7. Data di scadenza dell’inclusione: 31 dicembre 2016.
 
 52
 
@@ -4258,6 +4224,9 @@ Materie prime e additivi per alimenti per animali
 Parte A
 Materie prime per alimenti per animali
 1. Materie prime di origine minerale per alimenti per animali
+
+75
+
 –
 
 Conchiglie marine calcaree
@@ -4338,15 +4307,6 @@ Solfato di sodio
 
 Cloruro di potassio
 
-2. Altre materie prime per alimenti per animali
-Prodotti e sottoprodotti della fermentazione di microorganismi le cui cellule sono
-state inattivate o uccise:
-–
-
-75
-
-Saccharomyces cerevisiae
-
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo
 giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357). Aggiornato dal n.
 II cpv. 2 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
@@ -4354,9 +4314,17 @@ II cpv. 2 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 20
 57
 
 910.181
-–
 
 Promovimento dell’agricoltura in generale
+
+2. Altre materie prime per alimenti per animali
+Prodotti e sottoprodotti della fermentazione di microorganismi le cui cellule sono
+state inattivate o uccise:
+–
+
+Saccharomyces cerevisiae
+
+–
 
 Saccharomyces carlsbergiensis
 
@@ -4419,7 +4387,19 @@ E 306
 Estratti di origine naturale ricchi di
 tocoferolo
 
+76
+77
+
+58
+
+RS 916.307
+RS 916.307.1
+
 Descrizione e condizioni per l’uso
+
+910.181
+
+Agricoltura biologica. O del DEFR
 
 Gruppo funzionale: g) leganti e i) antiagglomeranti
 Codice
@@ -4444,33 +4424,9 @@ NaCl (calcolato come anione di
 ferrocianuro)
 
 E 551b
-
-1
-
-Silice colloidale
-
-76
-77
-
-58
-
-RS 916.307
-RS 916.307.1
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
-Codice
-
-Categoria/
-gruppo
-funzionale
-
-Sostanza
-
 E 551c
 
+1
 1
 
 E 558
@@ -4495,6 +4451,7 @@ E 599
 
 1
 
+Silice colloidale
 Kieselgur (terra diatomacea purificata)
 Bentonite-montmorillonite
 Argille caolinitiche esenti da
@@ -4505,9 +4462,6 @@ Sepiolite
 Natrolite-fonolite
 Clinoptilotite di origine sedimentaria
 Perlite
-
-Descrizione e
-condizioni per l’uso
 
 Gruppo funzionale: k) additivi per l’insilamento
 Codice
@@ -4547,6 +4501,12 @@ Sostanze aromatizzanti:
 
 Solo estratti di prodotti agricoli
 
+59
+
+910.181
+
+Promovimento dell’agricoltura in generale
+
 Categoria 3: Additivi nutrizionali
 Gruppo funzionale: a) vitamine e provitamine
 Codice
@@ -4569,23 +4529,6 @@ di sintesi, solo quelle
 identiche alle vitamine
 derivate da prodotti
 agricoli possono essere
-
-59
-
-910.181
-
-Codice
-
-Promovimento dell’agricoltura in generale
-
-Categoria/
-gruppo
-funzionale
-
-Sostanza
-
-Descrizione e condizioni per l’uso
-
 utilizzate per gli animali
 monogastrici.
 – Se ottenute con processi di
@@ -4617,8 +4560,8 @@ Ferro
 –
 
 E2 Iodio 3b
-3b
 E3
+3b
 Cobalto
 E4
 Rame
