@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "959.111"
 title: "Verordnung über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.111/versions/1652/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/959.111/versions/2200/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Lotterien und gewerbsmässige Wetten \*
 
 (Lotterieverordnung)
 
-Vom 27.09.1976 (Stand 01.01.2013)
+Vom 27.09.1976 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### § 6 Bewilligungsgebühr; Ausfall der Lotterie
 
-<sup>1</sup> Die Bewilligungsgebühr beträgt 3 % der bewilligten Plansumme, höchstens jedoch Fr. 1'000.–. \*
+<sup>1</sup> Die Bewilligungsgebühr beträgt 4 % der bewilligten Plansumme, höchstens jedoch Fr. 1'200.–. \*
 
 <sup>2</sup> Bleibt der Wert der verkauften Lose oder der geleisteten Einsätze unter der bewilligten Plansumme, entsteht daraus kein Anspruch auf eine Gebührenreduktion.
 
@@ -322,6 +322,7 @@ Bd. 9 S. 330
 | 29.08.2012 | 01.01.2013 | § 5 Abs. 2 | geändert | 2012/6-12 |
 | 29.08.2012 | 01.01.2013 | § 10 Abs. 2 | geändert | 2012/6-12 |
 | 29.08.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/6-12 |
+| 09.12.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | 2015/6-37 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -338,6 +339,7 @@ Bd. 9 S. 330
 | § 5 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 475 |
 | § 5 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 6 Abs. 1 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
+| § 6 Abs. 1 | 09.12.2015 | 01.01.2016 | geändert | 2015/6-37 |
 | § 7 Abs. 3 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
 | § 9 Abs. 1 | 26.03.2008 | 23.06.2008 | geändert | 2008 S. 114 |
 | § 10 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 457 |
