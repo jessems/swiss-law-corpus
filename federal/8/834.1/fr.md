@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20150201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er février 2015)
+du 25 septembre 1952 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -1012,8 +1012,8 @@ l’art. 2 LAVS.99
 sations. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La
 cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les
 assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur
-condition sociale. La cotisation minimale ne peut être supérieure à 23 francs par
-an100. La cotisation maximale correspond à 50 fois la cotisation minimale. Les
+condition sociale. La cotisation minimale ne peut être supérieure à 21 francs par
+an.100 La cotisation maximale correspond à 50 fois la cotisation minimale. Les
 cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont
 échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et
 survivants. En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour
@@ -1052,9 +1052,9 @@ Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er 
 RS 831.10
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-La cotisation minimale des assurés n’exerçant aucune activité lucrative, prévue à l’art. 27,
-al. 2, LAPG, est inchangée et s’élève à 23 francs par an (voir RO 2014 3335, art. 9, en
-vigueur du 1er janv. 2015 au 31 déc. 2015).
+Nouveau montant selon l’art. 9 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution
+des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur du 1er
+janv. 2016 au 31 déc. 2020 (RO 2015 3079).
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 RS 830.1
@@ -1093,7 +1093,8 @@ circulation des personnes (accord sur la libre circulation des personnes)111
 dans la version des protocoles du 26 octobre 2004112 et du 27 mai 2008113
 relatifs à l’extension de l’accord sur la libre circulation des personnes
 aux nouveaux Etats membres de la CE, son annexe II et les règlementsnos 1408/71 et 574/72114 dans leur version adaptée;
-
+b.115 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange116 dans la version de l’Accord du 21 juin 2001 amendant la
 106
 107
 108
@@ -1107,13 +1108,16 @@ aux nouveaux Etats membres de la CE, son annexe II et les règlementsnos 1408/71
 113
 114
 
+115
+116
+
 RS 831.10
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 Nouvelle teneur selon l’art. 2 ch. 13 de l’AF du 17 déc. 2004 (Extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE et mesures
-d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979;
-FF 2004 5523 6187).
+d’accompagnement), en vigueur depuis le 1er avril 2006 (RO 2006 979; FF 2004 5523
+6187).
 R (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de
 sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de
 leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
@@ -1129,6 +1133,8 @@ R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’applicati
 R (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
 l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la
 libre circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+RS 0.632.31
 
 15
 
@@ -1136,8 +1142,6 @@ libre circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée
 
 Allocations pour perte de gain
 
-b.115 la Convention du 4 janvier 1960 instituant l’Association européenne de
-libre-échange116 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -1167,9 +1171,10 @@ l’art. 24 de ladite loi.
 2 Au surplus, l’art. 50a LAVS123, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
+Art. 30124
+Art. 31125
+Art. 32126
 
-115
-116
 117
 118
 119
@@ -1178,11 +1183,12 @@ ble par analogie.
 121
 122
 123
+124
+125
+126
 
 16
 
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-RS 0.632.31
 Anciennement chap. 5
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
 le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
@@ -1193,15 +1199,18 @@ le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 RS 830.1
 RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
 RS 831.10
+Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318;
+FF 1968 II 81).
+Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
+CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 
 L sur les allocations pour perte de gain
 
-834.1
-
-Art. 30124
-Art. 31125
-Art. 32126
 Art. 33
+
+834.1
 
 Adaptation des décrets cantonaux et des règlements des caisses
 
@@ -1226,34 +1235,6 @@ en vigueur de la présente modification.
 termine qu’après l’entrée en vigueur de la présente modification, seuls les nouveaux
 taux des allocations sont applicables. La période décomptée par le comptable est
 déterminante.
-
-124
-125
-126
-127
-128
-
-129
-
-Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318;
-FF 1968 II 81).
-Abrogé par le ch. II 45 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
-CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318;
-FF 1968 II 81).
-RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF du
-20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au
-1er août 2008 (RO 2008 3437; FF 2007 5789).
-RO 2005 1429; FF 2002 6998, 2003 1032 2595
-
-17
-
-834.1
-
-Allocations pour perte de gain
-
 2. Allocation de maternité
 Les nouvelles dispositions s’appliquent également si l’accouchement est intervenu
 dans les 98 jours précédant l’entrée en vigueur de la présente modification. L’octroi
@@ -1265,6 +1246,22 @@ l’art. 16d.
 
 en cas de maternité deviennent caduques à l’entrée en vigueur du régime des allocations de maternité prévu dans la présente loi. Les primes payées par avance au-delà
 de cette date sont remboursées.
+
+127
+
+Abrogé par le ch. I de la LF du 18 déc. 1968, avec effet au 1er janv. 1969 (RO 1969 318;
+FF 1968 II 81).
+128 RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF du
+20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au
+1er août 2008 (RO 2008 3437; FF 2007 5789).
+129 RO 2005 1429; FF 2002 6998, 2003 1032 2595
+
+17
+
+834.1
+
+Allocations pour perte de gain
+
 2 Le droit à l’indemnité journalière pour un accouchement qui a eu lieu auparavant
 
 est réservé.
