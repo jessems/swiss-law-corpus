@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49156/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49161/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
 format: "pdf"
 ---
 
 210.350
 
-Ordinaziun davart il notariat
-dals 26-04-2005 (versiun dals 01-01-2007)
+Ordinaziun davart il notariat * (ONot)
+dals 26-04-2005 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 50 da la lescha davart il notariat1)
 relaschada da la regenza ils 26 d'avrigl 2005
@@ -67,6 +67,34 @@ La media da las notas da l'examen en scrit ed a bucca èn equivalentas per il
 giudicament cumplessiv final. Tgi che cuntanscha en omadus examens ina media da
 las notas d'almain 4, reussescha l'examen da notariat.
 
+1a. Premissas d'elegibladad da notaras regiunalas e da notars
+regiunals *
+Art. 3a *
+Qualificaziun persunala
+1
+Notaras regiunalas e notars regiunals han la qualificaziun persunala, sche:
+a)
+ellas ed els adempleschan las premissas tenor l'artitgel 16 alinea 4 da la lescha
+davart il notariat3);
+b)
+ellas ed els èn abels d'agir;
+c)
+ellas ed els n'èn betg vegnids sentenziads penalmain pervia d'acts che n'èn
+betg cumpatibels cun l'activitad sco notara regiunala u notar regiunal, nun che
+questa sentenzia na cumparia betg pli sin l'extract dal register penal per
+persunas privatas;
+d)
+i n'èn avant maun nagins attests da perdita.
+Art. 3b *
+Qualificaziun professiunala
+1
+Notaras regiunalas e notars regiunals han la qualificaziun professiunala, sch'ellas
+ed els disponan d'in diplom renconuschì en il sectur giuridic u fiduziar.
+2
+En cas excepziunals motivads poi vegnir divergià da la premissa d'in diplom
+renconuschì, sch'i vegn cumprovada in'activitad pratica da plirs onns en ils fatgs da
+notariat.
+
 2. Entrada en uffizi
 Art. 4
 Dumonda da patentaziun
@@ -81,19 +109,25 @@ c)
 extract dal register penal central;
 d)
 mussament che la taxa per la patenta saja vegnida pajada.
+
+3)
+
+2
+
+DG 210.300
+
+210.350
 Art. 5
-
 Taxas
-
 1
+I vegnan incassadas las suandantas taxas: *
+a) * per l'examen
+b) * per emetter l'attest da qualificaziun
+c) * per la patenta
 
-a)
-b)
-c)
-
-La taxa d'examen importa 1000 francs.
-Per emetter l'attest da qualificaziun vegnan incassads 200 francs.
-La taxa per la patenta importa 1000 francs.
+1000.– francs
+200.– francs
+1000.– francs
 
 Art. 6
 Model da la suttascripziun
@@ -113,25 +147,20 @@ notariat per incumbensas e per consegnas.
 Art. 8
 Assicuranza da responsabladad
 1
-La summa da garanzia importa per mintga persuna da notariat almain 5 000 000
-francs per mintga cas da donn.
-
+La summa da garanzia importa per mintga persuna da notariat almain 10 000 000
+francs per mintga cas da donn. Per las persunas da notariat dals uffizis dal register
+funsil vala la summa da garanzia per mintga circul da register funsil e per mintga cas
+da donn. *
 2
-
-210.350
-2
-
-En il rom dal contract che vegn fatg dal chantun pon las notaras patentadas ed ils
-notars patentads sco er las administraturas ed ils administraturs dal register funsil
-tscherner facultativamain in'assicuranza cun ina summa da garanzia pli auta. Ils
-circuls han da far lur contracts d'assicuranza uschia, che er notaras cirquitalas e
-notars cirquitals pon tscherner facultativamain ina summa da garanzia pli auta.
+En il rom dal contract che vegn fatg dal chantun pon las persunas da notariat
+tscherner in'assicuranza cun ina summa da garanzia pli auta. Ina summa da garanzia
+pli auta sto vegnir tschernida en mintga cas, sch'il potenzial da donns dal champ
+d'activitad da la persuna da notariat è pli grond. *
 3
-Las notaras patentadas ed ils notars patentads ed ils circuls da register funsil han da
-surpigliar proporziunalmain sezs ils custs che tutgan ad els per l'assicuranza che
-vegn fatga dal chantun. La facturaziun annuala succeda tras il departament
-cumpetent. Ils circuls pon adossar ils custs per lur assicuranzas a las notaras
-cirquitalas ed als notars cirquitals.
+Las notaras patentadas ed ils notars patentads, las notaras regiunalas ed ils notars
+regiunals sco er ils circuls da register funsil han da surpigliar sezs ils custs
+proporziunals che resultan per els tras l'assicuranza che vegn fatga dal chantun. Il
+quint vegn tschentà annualmain da l'administraziun da finanzas. *
 
 3. Protocollaziuns
 Art. 9
@@ -143,7 +172,12 @@ cudesch da protocols B per documentaziuns publicas.
 Omadus cudeschs da protocols vegnan producids tenor las directivas da la
 cumissiun da notariat. La persuna da notariat als sto retrair sin agens custs tar la
 centrala chantunala per stampats e material.
+
 3
+
+210.350
+3
+
 La cumissiun da notariat po permetter protocollaziuns electronicas empè da
 protocollaziuns en cudeschs e dar directivas per quest intent.
 Art. 10
@@ -177,11 +211,7 @@ a)
 il numer da register cuntinuant;
 b)
 la data da la documentaziun publica (di, mais, onn);
-3
-
-210.350
 c)
-
 il num, il prenum ed il domicil da las partidas che dumondan la
 documentaziun;
 d)
@@ -207,6 +237,9 @@ originalas.
 2
 Agiuntas èn quels documents ch'èn parts integralas dal document e ch'èn fermads
 vi da tal.
+4
+
+210.350
 Art. 13
 Mussaments
 1
@@ -230,12 +263,7 @@ Notaras patentadas e notars patentads
 En preschientscha d'ina commembra u d'in commember da la cumissiun da notariat
 ston la persuna da notariat u sias ertavlas e ses ertavels deponer tar l'archiv dal stadi
 dal Grischun tut las chaussas ch'èn suttamessas a l'obligaziun da conservaziun.
-
-4
-
-210.350
 2
-
 La cumissiun da notariat po deliberar la persuna da notariat u sias ertavlas e ses
 ertavels da questa incumbensa, sch'ina autra notara patentada u sch'in auter notar
 patentà surpiglia tut las chaussas ch'èn suttamessas a l'obligaziun da deposit per las
@@ -244,12 +272,12 @@ conservar sez.
 En mintga cas sto vegnir fatg in protocol da surdada che sto vegnir consegnà a la
 cumissiun da notariat.
 Art. 16
-Notaras cirquitalas e notars cirquitals
+Notaras regiunalas e notars regiunals *
 1
-En preschientscha da la presidenta cirquitala u dal president cirquital ston la notara
-cirquitala, il notar cirquital u sias ertavlas e ses ertavels ubain deponer tut las
-chaussas ch'èn suttamessas a l'obligaziun da conservaziun tar l'uffizi cirquital ubain
-las surdar a la successura u al successur.
+En preschientscha d'ina commembra u d'in commember da la cumissiun da notariat
+ston la notara regiunala u il notar regiunal u sias ertavlas e ses ertavels deponer tut
+las chaussas ch'èn da tegnair en salv tar la regiun respectiva ubain las surdar a la
+successura u al successur. *
 2
 L'artitgel 15 alinea 3 vala confurm al senn.
 Art. 17
@@ -258,6 +286,9 @@ Administraturas ed administraturs dal register funsil
 Tut las chaussas ch'èn suttamessas a l'obligaziun da conservaziun restan tar l'uffizi
 dal register funsil respectiv.
 
+5
+
+210.350
 6. Midadas vi da documents
 Art. 18
 
@@ -270,10 +301,6 @@ vegnir fatgas en moda bain legibla ed integradas en la documentaziun publica.
 2
 L'uffizianta u l'uffiziant da documentaziun sto munir las midadas cun ses bul sco er
 suttascriver e datar quellas.
-
-5
-
-210.350
 Art. 19
 
 Correctura da mancanzas che na pertutgan betg parts essenzialas dal
@@ -309,6 +336,14 @@ ura.
 3
 Vitiers vegnan eventualas expensas en daner blut sco er las spesas da la persuna
 che fa l'inspecziun.
+
+1)
+
+6
+
+CS 210
+
+210.350
 Art. 21a *
 Taxas per acts uffizials e per disposiziuns
 1
@@ -317,17 +352,7 @@ custs da procedura per acts uffizials e per disposiziuns da la cumissiun da nota
 tenor las disposiziuns generalas che valan per las autoritads administrativas
 chantunalas.
 2
-L'import maximal da las taxas sa drizza tenor la lescha davart il notariat 2).
-
-1)
-2)
-
-6
-
-CS 210
-DG 210.300
-
-210.350
+L'import maximal da las taxas sa drizza tenor la lescha davart il notariat 1).
 Art. 22
 Indemnisaziun e spesas
 1
@@ -339,17 +364,17 @@ La regenza po pajar a la presidenta u al president da la cumissiun da notariat i
 supplement presidial tenor sia lavur.
 3
 Dal rest valan las disposiziuns da l'ordinaziun davart las collavuraturas ed ils
-collavuraturs en uffizi accessoric dal chantun Grischun 1) confurm al senn.
+collavuraturs en uffizi accessoric dal chantun Grischun 2) confurm al senn. *
 
 8. Disposiziuns finalas
 Art. 23
 
-Midada dal dretg vertent2)
+Midada dal dretg vertent3)
 
 Art. 24
 Aboliziun dal dretg vertent, entrada en vigur
 1
-La regenza metta en vigur questa ordinaziun3).
+La regenza metta en vigur questa ordinaziun4).
 2
 Per quest termin vegnan abolidas las disposiziuns executivas tar l'ordinaziun davart
 il notariat dals 3 d'avrigl 1959.
@@ -357,7 +382,9 @@ il notariat dals 3 d'avrigl 1959.
 1)
 2)
 3)
+4)
 
+DG 210.300
 DG 170.420
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 26 d'avrigl 2005 per il 1. da matg 2005
@@ -370,44 +397,182 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 26-04-2005
 12-12-2006
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
 
 8
 
 Entrada en vigur
 01-05-2005
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
 Art. 21a
+titel dal relasch
+Titel 1a.
+Art. 3a
+Art. 3b
+Art. 5 al. 1
+Art. 5 al. 1, a)
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 16
+Art. 16 al. 1
+Art. 22 al. 3
 
 Modificaziun
 emprima versiun
 integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
 
 Publicaziun en la CUL
--
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
 
 210.350
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+titel dal relasch
+Titel 1a.
+Art. 3a
+Art. 3b
+Art. 5 al. 1
+Art. 5 al. 1, a)
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 16
+Art. 16 al. 1
 Art. 21a
+Art. 22 al. 3
 
 Conclus
 26-04-2005
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
+01-12-2015
 12-12-2006
+01-12-2015
 
 Entrada en vigur
 01-05-2005
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2007
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
 integraziun
+integraziun
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+midada
 
 Publicaziun en la CUL
--
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
 
 9

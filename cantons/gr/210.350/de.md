@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/49156/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
 format: "pdf"
 ---
 
 210.350
 
-Notariatsverordnung
-Vom 26. April 2005 (Stand 1. Januar 2007)
+Notariatsverordnung * (NotV)
+Vom 26. April 2005 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 50 des Notariatsgesetzes1)
 von der Regierung erlassen am 26. April 2005
@@ -58,6 +58,30 @@ jede Arbeit mindestens die Note 3 und als Durchschnitt mindestens die Note 4 erz
 Für die abschliessende Gesamtbeurteilung sind die Durchschnittsnoten von schriftlicher und mündlicher Prüfung gleichwertig. Die Notariatsprüfung besteht, wer aus
 beiden Prüfungen eine Durchschnittsnote von mindestens 4 erzielt.
 
+1a. Wählbarkeitsvoraussetzungen von Regionalnotarinnen und
+Regionalnotaren *
+Art. 3a *
+Persönliche Eignung
+1
+Regionalnotarinnen und Regionalnotare sind persönlich geeignet, wenn:
+a)
+sie die Voraussetzungen nach Artikel 16 Absatz 4 des Notariatsgesetzes1) erfüllen;
+b)
+sie handlungsfähig sind;
+c)
+keine strafrechtliche Verurteilung vorliegt wegen Handlungen, die mit der Tätigkeit als Regionalnotarin oder Regionalnotar nicht zu vereinbaren sind, es
+sei denn, diese Verurteilung erscheine nicht mehr im Strafregisterauszug für
+Privatpersonen;
+d)
+keine Verlustscheine bestehen.
+Art. 3b *
+Fachliche Eignung
+1
+Regionalnotarinnen und Regionalnotare sind fachlich geeignet, wenn sie über
+einen anerkannten Abschluss in den Bereichen Recht oder Treuhandwesen verfügen.
+2
+In begründeten Ausnahmefällen kann vom Erfordernis eines anerkannten Abschlusses abgewichen werden, wenn eine mehrjährige praktische Tätigkeit im Notariatswesen ausgewiesen ist.
+
 2. Amtsantritt
 Art. 4
 Patentierungsgesuch
@@ -72,19 +96,25 @@ c)
 Auszug aus dem Zentralstrafregister;
 d)
 Beleg über die Einzahlung der Patentgebühr.
+
+1)
+
+2
+
+BR 210.300
+
+210.350
 Art. 5
-
 Gebühren
-
 1
+Es werden folgende Gebühren erhoben: *
+a) * für die Prüfung
+b) * für die Ausfertigung des Fähigkeitsausweises
+c) * für das Patent
 
-a)
-b)
-c)
-
-Die Prüfungsgebühr beträgt: Fr. 1000.–
-Für die Ausfertigung des Fähigkeitsausweises werden erhoben: Fr. 200.–
-Die Patentgebühr beträgt: Fr. 1000.–
+Fr. 1000.–
+Fr. 200.–
+Fr. 1000.–
 
 Art. 6
 Unterschriftsmuster
@@ -102,19 +132,14 @@ Die Herstellerin oder der Hersteller ist verpflichtet, sich für Aufträge und A
 Art. 8
 Haftpflichtversicherung
 1
-Die Garantiesumme beträgt für jede Notariatsperson mindestens 5 000 000 Franken pro Schadenereignis.
-
+Die Garantiesumme beträgt für jede Notariatsperson mindestens 10 000 000 Franken pro Schadenereignis. Für die Notariatspersonen der Grundbuchämter gilt die
+Garantiesumme pro Grundbuchkreis und Schadenereignis. *
 2
-
-210.350
-2
-
-Im Rahmen des vom Kanton abgeschlossenen Vertrages können patentierte Notarinnen und Notare, Grundbuchverwalterinnen und Grundbuchverwalter freiwillig
-eine Versicherung mit höherer Garantiesumme wählen. Die Kreise haben ihre Versicherungsverträge so abzuschliessen, dass auch Kreisnotarinnen und Kreisnotare
-freiwillig eine höhere Garantiesumme wählen können.
+Im Rahmen des vom Kanton abgeschlossenen Vertrags können die Notariatspersonen eine Versicherung mit höherer Garantiesumme wählen. Eine höhere Garantiesumme ist in jedem Fall zu wählen, wenn das Tätigkeitsfeld der Notariatsperson ein
+höheres Schadenpotenzial aufweist. *
 3
-Patentierte Notarinnen und Notare und Grundbuchkreise haben die auf sie entfal lenden Kosten für die vom Kanton abgeschlossene Versicherung anteilsmässig selber zu tragen. Die jährliche Rechnungstellung erfolgt durch das zuständige Departement. Die Kreise können die Kosten für ihre Versicherungen den Kreisnotarinnen
-und Kreisnotaren belasten.
+Patentierte Notarinnen und Notare, Regionalnotarinnen und Regionalnotare sowie
+Grundbuchkreise haben die auf sie entfallenden Kosten für die vom Kanton abgeschlossene Versicherung anteilmässig selber zu tragen. Die jährliche Rechnungsstellung erfolgt durch die Finanzverwaltung. *
 
 3. Protokollierungen
 Art. 9
@@ -124,8 +149,10 @@ Jede Notariatsperson führt ein Protokollbuch A für Beglaubigungen und ein Prot
 2
 Beide Protokollbücher werden nach Weisungen der Notariatskommission hergestellt. Sie sind von der Notariatsperson auf eigene Kosten bei der kantonalen Drucksachen- und Materialzentrale zu beziehen.
 3
-Die Notariatskommission kann elektronische Aufzeichnungen an Stelle von
-Bücherführungen gestatten und hierfür Weisungen erteilen.
+Die Notariatskommission kann elektronische Aufzeichnungen an Stelle von Bücherführungen gestatten und hierfür Weisungen erteilen.
+3
+
+210.350
 Art. 10
 Protokollbuch A
 1
@@ -155,13 +182,9 @@ b)
 Beurkundungsdatum (Jahr, Monat und Tag);
 c)
 Name, Vorname und Wohnsitz der Urkundsparteien;
-3
-
-210.350
 d)
-e)
-
 Gegenstand der Beurkundung;
+e)
 Anzahl der hergestellten Originalurkunden und Nennung deren Empfängerin
 oder Empfänger, sofern diese Angaben nicht in der Urkunde enthalten sind.
 2
@@ -186,6 +209,9 @@ Die Notariatsperson hat verwendete Belege im Original oder als Kopie zu sich zu
 nehmen und geordnet aufzubewahren.
 2
 Als Belege gelten diejenigen Dokumente, welche für einzelne Beurkundungen vorgelegen haben und keine Beilagen sind (z.B. Vollmachten, Registerauszüge, Bescheinigungen, Bewilligungen von Behörden oder Amtsstellen).
+4
+
+210.350
 Art. 14
 Ort und Dauer
 1
@@ -197,23 +223,19 @@ Art. 15
 Patentierte Notarinnen und Notare
 1
 Die Notariatsperson oder ihre Erben haben alle aufbewahrungspflichtigen Sachen
-in Anwesenheit eines Mitgliedes der Notariatskommission beim Staatsarchiv
-Graubünden zu hinterlegen.
+in Anwesenheit eines Mitgliedes der Notariatskommission beim Staatsarchiv Graubünden zu hinterlegen.
 2
 Die Notariatskommission kann die Notariatsperson oder ihre Erben davon entbinden, wenn eine andere patentierte Notarin oder ein anderer patentierter Notar alle
 hinterlegungspflichtigen Sachen zur eigenen Aufbewahrung übernimmt.
 3
 In jedem Fall ist ein Übergabeprotokoll zu erstellen und der Notariatskomission
 auszuhändigen.
-
-4
-
-210.350
 Art. 16
-Kreisnotarinnen und Kreisnotare
+Regionalnotarinnen und Regionalnotare *
 1
-Die Kreisnotarin, der Kreisnotar oder deren Erben haben alle aufbewahrungspflichtigen Sachen in Anwesenheit der Kreispräsidentin oder des Kreispräsidenten entweder beim Kreisamt zu hinterlegen oder der Nacholgerin oder dem Nachfolger zu
-übergeben.
+Die Regionalnotarin, der Regionalnotar oder deren Erben haben alle aufbewahrungspflichtigen Sachen in Anwesenheit eines Mitglieds der Notariatskommission
+entweder bei der betreffenden Region zu hinterlegen oder der Nachfolgerin oder
+dem Nachfolger zu übergeben. *
 2
 Artikel 15 Absatz 3 gilt sinngemäss.
 Art. 17
@@ -230,6 +252,10 @@ Wollen die Urkundsparteien an der ihnen vorgelegten Urkunde Änderungen oder
 Korrekturen vornehmen, so sind diese gut leserlich anzubringen und in die Beurkundung einzubeziehen.
 2
 Die Urkundsperson hat die Änderungen mit ihrem Stempel zu versehen, zu unterschreiben und zu datieren.
+
+5
+
+210.350
 Art. 19
 
 Behebung von Mängeln, die nicht wesentliche Urkundsbestandteile
@@ -249,9 +275,6 @@ Art sind, wie die Angabe des Heimatortes oder des Geburtsdatums oder die Bezeich
 Notariatsperson von sich aus auf der öffentlichen Urkunde die entsprechenden Ergänzungen oder Korrekturen anbringen und mit Stempel, Unterschrift und Datum
 der Vornahme bescheinigen.
 
-5
-
-210.350
 7. Gebühren und Entschädigungen der Notariatskommission
 Art. 21
 Gebühren für Inspektionen
@@ -277,28 +300,31 @@ Dauert die Inanspruchnahme einschliesslich Reisezeit weniger als vier Stunden,
 wird nur das halbe Taggeld ausgerichtet.
 2
 Die Regierung kann dem Präsidenten der Notariatskommission nach dessen Aufwand eine Präsidialzulage ausrichten.
-3
-Im Übrigen gelten die Bestimmungen der Verordnung über die nebenamtlichen
-Mitarbeiter des Kantons Graubünden sinngemäss.
 
 6
 
 210.350
+3
+
+Im Übrigen gelten die Bestimmungen der Verordnung für die nebenamtlichen Mitarbeitenden des Kantons Graubünden1) sinngemäss. *
+
 8. Schlussbestimmungen
 Art. 23
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts2)
 
 Art. 24
 Aufhebung bisherigen Rechts, In-Kraft-Treten
 1
-Diese Verordnung wird von der Regierung in Kraft 2) gesetzt.
+Diese Verordnung wird von der Regierung in Kraft 3) gesetzt.
 2
 Auf diesen Zeitpunkt werden die Ausführungsbestimmungen zur Notariatsverordnung vom 3. April 1959 aufgehoben.
 
 1)
 2)
+3)
 
+BR 170.420
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Mit RB vom 26. April 2005 auf den 1. Mai 2005 in Kraft gesetzt.
 
@@ -310,44 +336,182 @@ Mit RB vom 26. April 2005 auf den 1. Mai 2005 in Kraft gesetzt.
 Beschluss
 26.04.2005
 12.12.2006
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 8
 
 Inkrafttreten
 01.05.2005
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
 Art. 21a
+Erlasstitel
+Titel 1a.
+Art. 3a
+Art. 3b
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 16
+Art. 16 Abs. 1
+Art. 22 Abs. 3
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 
 AGS Fundstelle
--
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
 
 210.350
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Titel 1a.
+Art. 3a
+Art. 3b
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 16
+Art. 16 Abs. 1
 Art. 21a
+Art. 22 Abs. 3
 
 Beschluss
 26.04.2005
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 12.12.2006
+01.12.2015
 
 Inkrafttreten
 01.05.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
--
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
+2015-044
 
 9
