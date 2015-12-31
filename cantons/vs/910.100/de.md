@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "910.100"
 title: "Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/96990/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/96992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19090"
 format: "pdf"
 ---
@@ -130,21 +130,18 @@ g) Aktivitäten allgemeinen Charakters, die mit der Vermarktung der Produkte
 zusammenhängen, so wie die Organisation des Verkaufs, die
 Preisbestimmung, die Untersuchungen der Erntevorhersagen und der
 Bestandeslage, die Sanierungsaktionen des Marktes, die Orientierung der
-1
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
 
 910.100
 -3Produktionen oder andere ähnliche Leistungen.
 Art. 9
 Delegation
 1
-Aufgehoben2
+Aufgehoben.2
 2
 Die Information und die Vermarktung für die Walliser Agrarprodukte
 (nachstehend: die Promotion) werden an die WLK und an die anerkannten
 Branchenverbände delegiert. Der Kanton kann ebenfalls eigene Massnahmen
-ergreifen. Er übernimmt die Koordination in der Angelegenheit.3
+ergreifen. Er übernimmt die Koordination in der Angelegenheit.1
 3
 Durch Vereinbarung kann die WLK bestimmte Aufgaben anderen
 Organisationen anvertrauen, die ihr im Prinzip angeschlossen sind.
@@ -160,8 +157,8 @@ a) die Organisation, namentlich die Beschluss- und Ausführungsorgane. Es
 wird auf eine gerechte Vertretung der verschiedenen Produktionsbereiche
 ebenso des Handels unter Berücksichtigung ihres Finanzbeitrages Wert
 gelegt;
-b) Aufgehoben4
-c) Aufgehoben5
+b) Aufgehoben;22
+c) Aufgehoben;
 d) die Kontrollen;
 e) die Verteilung und die Bereitstellung von Fonds und die Anrechnung der
 Kosten unter der Bedingung, dass die verkaufsfördernden Aktivitäten
@@ -173,55 +170,46 @@ Für die Hersteller gelten die Katasterdaten, die von den kommunalen
 Verantwortlichen übermittelt und durch die Schätzungsbehörde, die
 periodische Kontrollen durchführt, geprüft wurden.
 2
-Aufgehoben6
+Aufgehoben.2
 3
 Für die Einkellerer gelten die Daten der Weinlesekontrolle, die durch die
-Dienststelle für Verbraucherschutz und Veterinärwesen erstellt wurden.7
+Dienststelle für Verbraucherschutz und Veterinärwesen erstellt wurden.1
 4
 Für die anderen abgabepflichtigen Erzeugnisse, müssen die Hersteller und
 Händler die erforderlichen Daten der Schätzungsbehörde bis spätestens am 30.
 April des Jahres, das auf das Jahr der Herstellung folgt, anhand der ihnen
 zugestellten ad hoc Methode, übermitteln.
 5
-Aufgehoben8
+Aufgehoben.2
 Art. 12
 Zahlungsmodalitäten
 1
-Die Mitteilung erfolgt spätestens am 30. Mai, und die Gebühren müssen
-innert 30 Tagen nach Mitteilung bezahlt werden.9
+Die Gebühren müssen innert 30 Tagen nach Mitteilung bezahlt werden.2,3
 2
-
-Änderung vom 9. April 2014, Abl. Nr. 16/2014, in Kraft seit 01.05.14
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Änderung vom 9. April 2014, Abl. Nr. 16/2014, in Kraft seit 01.05.14
-5
-Änderung vom 9. April 2014, Abl. Nr. 16/2014, in Kraft seit 01.05.14
-6
-Änderung vom 9. April 2014, Abl. Nr. 16/2014, in Kraft seit 01.05.14
-7
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-8
-Änderung vom 9. April 2014, Abl. Nr. 16/2014, in Kraft seit 01.05.14
-9
-Änderung vom 9. April 2014, Abl. Nr. 16/2014, in Kraft seit 01.05.14
-3
-4
-
-910.100
--4Gebühren, die nicht in der gesetzlichen Frist bezahlt werden, werden zu 5
+Gebühren, die nicht in der gesetzlichen Frist bezahlt werden, werden zu 5
 Prozent verzinst.
 3
 Die Mahngebühren und Betreibungskosten gehen zu Lasten des
 Abgabepflichtigen.
-2
 
-Art. 13
+910.100
+-4Art. 13
+
+3
+
 Ausnahme für den Eigenverbrauch
+
+1
+
 Produzenten und Händler von Walliser Käse im Sinne von Artikel 15 Absatz
 1 Buchstabe e GLER sind von der Abgabepflicht bis zu einem
-Eigenverbrauch von 40 kg Käse pro ständige im Betrieb lebende Person
-befreit, wenn dieser auf dem Landwirtschafts- oder Alpbetrieb produziert
-wird.
+Eigenverbrauch von 20 kg Käse pro ständige im landwirtschaftlichen Betrieb
+oder auf dem Alpbetrieb lebende Person befreit, wenn dieser auf dem
+Landwirtschafts- oder Alpbetrieb produziert wird.
+2
+Der Käse, welcher von den Produzenten von einer Käserei oder einer Alpe
+als Entschädigung für die gelieferte Milch übernommen, oder welcher von
+diesen Betrieben gekauft wird, ist von der Abgabepflicht nicht ausgenommen.
 
 3. Titel:
 
@@ -276,20 +264,24 @@ Wenn das Studienmandat nach den anwendbaren Regeln des öffentlichen
 Beschaffungswesens vergeben werden muss, gelten folgende Vorbehalte:
 a) der Auftrag wird grundsätzlich in der Annahme erteilt, dass das
 vollständige Werk durchgeführt wird;
+b) der Mandatsbeschrieb kann unterteilt werden in: Vorprojekt, Projekt und
+Bauleitung;
 
 910.100
--5b) der Mandatsbeschrieb kann unterteilt werden in: Vorprojekt, Projekt und
-Bauleitung;
-c) das Mandat kann nach Abschluss jeder Phase abgebrochen werden, ohne
+-5c) das Mandat kann nach Abschluss jeder Phase abgebrochen werden, ohne
 Entschädigung ausser für die geleistete Arbeit.
 
 2. Abschnitt:
+Art. 17
+
+1
 
 Genehmigung des Projekts
 
-Art. 17
-Öffentliche Auflage und Verfahrenskoordination10
+Öffentliche Auflage und Verfahrenskoordination
+
 1
+
 Das Projekt wird während 30 Tagen in der oder den betroffenen Gemeinden
 öffentlich aufgelegt.
 2
@@ -315,16 +307,13 @@ Zuständige Behörde
 Die zuständige Behörde wird entsprechend der Gesetzgebung über die
 Geschäftsführung und den Finanzhaushalt bestimmt.
 2
-Bei gleichzeitiger Ausrichtung von Investitionskredit und kantonalen
-Subventionsbeiträgen wird die Zuständigkeit durch den jeweils höheren
-Betrag festgelegt.11
+Aufgehoben.1,3
 3
 Die gleiche Behörde ist zuständig für die Gesamtheit der notwendigen
 Entscheide, unter Vorbehalt der Spezialbewilligungen im Sinne vom
 nachstehenden Artikel 19.
 4
-Die Bundessubventionsbeiträge werden zur Berechnung der bestimmenden
-Werte nicht berücksichtigt.12
+Aufgehoben.1,3
 Art. 19
 Vormeinungen und Spezialbewilligungen
 1
@@ -343,21 +332,14 @@ den
 Gesamtgenehmigungsentscheid zu übermitteln. Es handelt sich insbesondere
 um:
 a) Bewilligungen für Rodungen und forstliche Durchleitungsservitute;
-10
-11
-12
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
--6b) fischereirechtliche Bewilligungen;
+b) fischereirechtliche Bewilligungen;
 c) Bewilligungen zu Wasserentnahmen.
 3
 Für Projekte des landwirtschaftlichen Hochbaus ist die Vormeinung der
-kantonalen Baukommission nicht erforderlich.13
-Art. 20
+kantonalen Baukommission nicht erforderlich.1
+
+910.100
+-6Art. 20
 Einsprache
 1
 Das Recht Einsprache zu erheben hat:
@@ -372,7 +354,7 @@ Art. 21
 Einigungsverhandlung
 1
 Bei Einsprachen bietet die zuständige Behörde oder der Bauherr die Parteien
-zu einer Einigungsverhandlung auf.14
+zu einer Einigungsverhandlung auf.1
 2
 Über das Besprechungsergebnis und die nicht erledigten Einsprachen wird
 ein Protokoll verfasst.
@@ -413,20 +395,15 @@ der Auflagen und Bedingungen des Gesamtentscheids, verantwortlich.
 2
 Sie müssen ihren Auftrag im Einvernehmen mit dem Departement,
 entsprechend den eidgenössischen und kantonalen Gesetzesgrundlagen und
-13
-14
-
-Eingefügt durch die Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
--7den anerkannten Regeln ihres Berufsstandes erfüllen.
+den anerkannten Regeln ihres Berufsstandes erfüllen.
 Art. 25
 Anerkennung der Arbeiten
 1
 Die ausgeführten Arbeiten bedürfen der Anerkennung des Departements,
 welches überprüft, ob die unterstützten Massnahmen ausgeführt und die
-Bedingungen eingehalten sind.
+
+910.100
+-7Bedingungen eingehalten sind.
 2
 Bei festgestellten Mängeln wird dem Bauherrn eine Frist gewährt, um die
 notwendigen Änderungen vorzunehmen.
@@ -467,30 +444,35 @@ Neuverteilung der bestehen Wasserrechte verfügen, wenn dies zur
 Verwirklichung des Werkes erforderlich ist.
 
 4. Abschnitt:
-
-Ausführungskommission15
-
-Art. 30bis Ernennung der Kommission
+Art. 30bis
 1
+
+1
+
+Ausführungskommission
+Ernennung der Kommission
+
 Die Ausführungskommission setzt sich zusammen aus einem Präsidenten,
 zwei beisitzenden Mitgliedern und einem Stellvertreter, welche am Werk
 nicht interessiert sind. Sie wird aus der Mitte von Experten, welche vom
 Staatsrat zu Beginn jeder Amtsperiode ernannt werden, gewählt.
-15
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
--8Sie wird vom Department ernannt.
+2
+Sie wird vom Department ernannt.
 3
 Der Präsident und der Stellvertreter werden durch das Departement
 bestimmt. Das zweite Mitglied wird vom Gemeinderat und das dritte Mitglied
 durch den Vorstand der Genossenschaft oder durch den Präfekten, wenn der
 Bauherr keine Genossenschaft ist, vorgeschlagen.
-2
 
-Art. 30ter Rolle der Kommission
+910.100
+-8Art. 30ter
+
 1
+
+Rolle der Kommission
+
+1
+
 Die Ausführungskommission erfüllt in Zusammenarbeit mit dem technischen
 Büro namentlich folgende Aufgaben:
 a) Schätzen der Liegenschaften bei erforderlichen Expropriationen;
@@ -544,16 +526,16 @@ b) einen generellen Plan der vorgesehenen Verbesserungen und einen Bericht
 und gegenüber anderen Regionalprojekten;
 c) einen Parzellenplan des Beizugsgebietes und einen Bericht mit
 statistischer Eigentumsauswertung;
-
-910.100
--9d) gegebenenfalls einen Bewirtschaftungsplan für den ländlichen Raum oder
+d) gegebenenfalls einen Bewirtschaftungsplan für den ländlichen Raum oder
 einen Alpbewirtschaftungsplan;
 e) einen ausführlichen Bericht und eine Kostenschätzung zu den
 vorgesehenen Investitionen;
 f) einen Statutenentwurf der Genossenschaft.
 3
 Für die Projekte zur regionalen Entwicklung enthält die Vorstudie zusätzlich:
-a) eine Marktanalyse und das nachhaltige Wertschöpfungspotenzial der
+
+910.100
+-9a) eine Marktanalyse und das nachhaltige Wertschöpfungspotenzial der
 vorgesehenen Massnahmen;
 b) eine Stärken- und Schwächenanalyse, respektive Chancen- und
 Risikoanalyse;
@@ -604,9 +586,8 @@ Art. 36
 1
 Das bereinigte Vorprojekt wird in den betroffenen Gemeinden während 30
 Tagen öffentlich aufgelegt.
-
-910.100
-- 10 Die Eigentumsverhältnisse werden, sofern nötig, ebenfalls öffentlich
+2
+Die Eigentumsverhältnisse werden, sofern nötig, ebenfalls öffentlich
 aufgelegt.
 3
 Eine Orientierungs- und Informationssitzung findet während den ersten 15
@@ -614,15 +595,16 @@ Tagen der öffentlichen Vernehmlassung statt.
 4
 Vorschläge oder Bemerkungen sind innert 30 Tagen ab Beginn der
 öffentlichen Vernehmlassung im Amtsblatt beim Departement einzureichen.
-5
-Die zuständige Behörde genehmigt das Vorprojekt teilweise oder
+
+910.100
+- 10 Die zuständige Behörde genehmigt das Vorprojekt teilweise oder
 vollständig, bei Bedarf mit Auflagen und Bedingungen. Mit der Genehmigung
 fasst sie den Grundsatzbeschluss zur Ausrichtung der Finanzhilfen.
 6
 Die Genehmigung durch die zuständige Behörde ermächtigt in Fällen der
 Werksdurchführung durch eine Bodenverbesserungsgenossenschaft zur
 Einberufung für die beschlussfassende Versammlung.
-2
+5
 
 2. Abschnitt:
 
@@ -643,7 +625,7 @@ Vorschriften bezüglich der Stimmrechte der Eigentümer. Speziell ist auf die
 Folgen des Fernbleibens anlässlich der Abstimmung hinzuweisen.
 4
 Ein Stimmzettel, welcher zur schriftlichen Stimmabgabe berechtigt, wird
-jedem Eigentümer zugestellt.16
+jedem Eigentümer zugestellt.1
 Art. 38
 Versammlung und Beschlussfassung
 1
@@ -659,28 +641,30 @@ Genossenschaft und die Werksdurchführung.
 4
 Die Abstimmung findet schriftlich mittels der abgegebenen Stimmzettel
 gemäss Besitzstand statt.
+4bis
+Wird die Werksausführung beschlossen berät und genehmigt die
+Gründungsversammlung die Statuten mit dem absoluten Mehr der
+anwesenden Grundeigentümer.3
 5
 Wird die Genossenschaft gegründet, wird der Entscheid im Amtsblatt
 publiziert.
 6
 Gegen die Gültigkeit der Abstimmung kann Beschwerde bei der kantonalen
 Rekurskommission für den Bereich Landwirtschaft und Landumlegung
-innerhalb von 30 Tagen ab der Veröffentlichung erhoben werden.17
+innerhalb von 30 Tagen ab der Veröffentlichung erhoben werden.1
 Art. 39
 Besitzstand
 1
 Der Besitzstand wird durch das Grundbuch oder bei Fehlen durch die
 Katasterunterlagen und die bestehenden Steuerverzeichnisse bescheinigt.
-16
-17
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Eingefügt durch die Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
+2
+Bei Streitigkeiten gelten die offiziellen Dokumente.
+2bis
+Die Eigentümer zeichnen für die Richtigkeit der Eintragungen in den
+öffentlichen Registern selber verantwortlich.3
 
 910.100
-- 11 Bei Streitigkeiten gelten die offiziellen Dokumente.
-3
-Die Gemeinden liefern den Initianten kostenlos alle erforderlichen
+- 11 Die Gemeinden liefern den Initianten kostenlos alle erforderlichen
 Auskünfte.
 4
 Die Kosten für die Aktualisierung dieser Unterlagen entfallen ebenfalls zu
@@ -688,7 +672,7 @@ Lasten der Gemeinden.
 5
 Das Departement legt die Anforderungen zu den Besitzstandsinformationen
 fest.
-2
+3
 
 Art. 40
 Entscheid
@@ -698,18 +682,20 @@ Miteigentumsanteile inklusive. Bei Gesamteigentum muss eine Vertretung
 bezeichnet werden.
 2
 Die Eigentümer können schriftlich abstimmen. Die Stimmzettel sind
-mindestens zehn Tage im Voraus beim Departement einzureichen.18
+mindestens zehn Tage im Voraus beim Departement einzureichen.1
 3
 Die Vertretung an der Versammlung ist mittels einer Vollmacht mit
 beglaubigter Unterschrift möglich.
 
 3. Abschnitt:
+Art. 41 1
 
 Organe der Genossenschaft
 
-Art. 41
-Generalversammlung19
+Generalversammlung
+
 1
+
 Die Generalversammlung setzt sich aus allen Eigentümern der
 Liegenschaften im Beizugsgebiet zusammen. Sie ist das oberste Organ der
 Genossenschaft.
@@ -725,7 +711,7 @@ Art. 42
 Vorstand
 1
 Der Vorstand führt die finanziellen und administrativen Tätigkeiten der
-Genossenschaft.20
+Genossenschaft.1
 2
 Er hat insbesondere folgende Zuständigkeiten ohne vorgängig die
 Generalversammlung einberufen zu müssen:
@@ -737,22 +723,14 @@ c) Er beschliesst über die Erhebung von Zwischenleistungen;
 d) Er eröffnet die Baukonti für die Werksdurchführung.
 3
 Er informiert die Generalversammlung über seine Beschlüsse.
+Art. 42bis 1
 
-18
-19
-20
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
-- 12 Art. 42bis Zusammensetzung
+Zusammensetzung
 des
 Vorstandes
 und
 der
-Rechnungsprüfungskommission21
+Rechnungsprüfungskommission
 Die
 Zusammensetzung
 des
@@ -761,16 +739,23 @@ und
 der
 Rechnungsprüfungskommission erfolgt derart, dass die Interessen aller
 Unterperimeter vertreten sind. Ein Mitglied des Vorstandes wird von der oder
-den Standortgemeinden des Werkes bezeichnet.
 
-Art. 43
+910.100
+- 12 den Standortgemeinden des Werkes bezeichnet.
+
+Abschnitt 3bis:
+
+Auflösung der
+Bodenverbesserungsgenossenschaft
+
+Art. 43 1
 
 Bedingungen
 für
 die
 Auflösung
 der
-Bodenverbesserungsgenossen-schaft23
+Bodenverbesserungsgenossenschaft
 1
 Die Auflösung der Bodenverbesserungsgenossenschaft kann nur stattfinden,
 wenn das Ziel des Unternehmens erreicht ist, nämlich:
@@ -782,8 +767,7 @@ e) die Erledigung der Beschwerden;
 f) die Löschung der gesetzlichen Grundpfandrechte.
 2
 Die Genehmigung durch den Staatsrat wird im Amtsblatt veröffentlicht.
-Art. 44
-Amtliche Auflösung der Bodenverbesserungsgenossenschaft24
+Art. 44 1 Amtliche Auflösung der Bodenverbesserungsgenossenschaft
 Wenn die Genossenschaft zahlungsunfähig ist, die für das gute Funktionieren
 erforderlichen Organe nicht mehr bestellt werden können oder wenn diese
 schwerwiegend ihre Pflichten vernachlässigen, kann der Staatsrat die
@@ -794,7 +778,7 @@ Kosten von Amtes wegen vornehmen.
 4. Abschnitt:
 
 Spezifische Bestimmungen betreffend die
-Land- umlegungen
+Landumlegungen
 
 Art. 45
 Angeordnete Landumlegung
@@ -815,29 +799,18 @@ vorherigen Zustandes des Parzellars und der Einrichtungen sich als zu
 kostspielig erweist;
 c) die Interessen der Landwirtschaft, der Raumplanung oder des Natur- und
 Landschaftsschutzes die Durchführung einer Umlegung für eine geeignete
-und sinnvolle Gestaltung des ländlichen Raumes erfordern.25
+und sinnvolle Gestaltung des ländlichen Raumes erfordern.1
 2
 Nach der öffentlichen Vernehmlassung des Vorprojektes ordnet der Staatsrat
 die Durchführung der Landumlegung an. Er beschliesst, wem er die
 Werksausführung anvertraut und veröffentlicht seinen Entscheid im
-21
-
-Eingefügt durch die Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Eingefügt durch die Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-24
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-25
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-22
-23
-
-910.100
-- 13 Amtsblatt.
+Amtsblatt.
 3
 Der Staatsrat kann eine Genossenschaft gründen und die Mitglieder des
 Vorstandes ernennen.
-Art. 46
+
+910.100
+- 13 Art. 46
 Vertragliche Landumlegung
 1
 Die Durchführung einer vertraglichen Landumlegung wird einem Experten
@@ -847,8 +820,12 @@ bezeichnet wird.
 Die definitive Vereinbarung und der von allen Eigentümern unterzeichnete
 und vom Departement genehmigte Mutationsplan dienen als Rechtsbelege für
 den Antrag zum Eintrag im Grundbuch.
-Art. 46bis Spezifische Aufgaben der Ausführungskommission26
+Art. 46bis 1
+
+Spezifische Aufgaben der Ausführungskommission
+
 1
+
 Die Ausführungskommission erfüllt in Zusammenarbeit mit dem technischen
 Büro insbesondere folgende Aufgaben:
 a) Schätzung des Bodens und der verschiedenen Kulturen;
@@ -906,23 +883,19 @@ Bodenschätzung
 1
 Die Bodenschätzung erfolgt in Berücksichtigung der Art und des
 landwirtschaftlichen Wertes der Böden.
-26
-
-Eingefügt durch die Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
-- 14 Bauparzellen werden nach dem Verkehrswert und Waldparzellen nach den
+2
+Bauparzellen werden nach dem Verkehrswert und Waldparzellen nach den
 forstlichen Richtlinien geschätzt.
 3
 Gebäude, Obst- und Zierbäume, Quellen und andere spezielle Kulturen sind
 getrennt zu schätzen.
-2
 
-Art. 49
+910.100
+- 14 Art. 49
 Ansprüche
 1
 Der Gesamtwert der Grundstücke innerhalb des Perimeters bildet den
-Bruttoanspruch des Eigentümers im alten Zustand.27
+Bruttoanspruch des Eigentümers im alten Zustand.1
 2
 Für die gemeinsamen Werke wird ein Abzug auf dem Bruttoanspruch des
 alten Zustandes vorgenommen. Dieser Abzug erfolgt entweder auf die Fläche
@@ -930,7 +903,7 @@ oder auf den Wert.
 3
 Der Wert der Grundstücke innerhalb des Perimeters nach dem Prozentabzug
 für die gemeinsamen Anlagen bildet den Nettoanspruch des Eigentümers im
-Altbestand.28
+Altbestand.1
 Art. 50
 Erwerb der für das Unternehmen erforderlichen Grundstücke
 Die zur Verwirklichung des Unternehmens erforderlichen Grundstücke
@@ -974,18 +947,13 @@ Ausarbeitung des neuen Zustandes
 Die Ausführungskommission nimmt in Zusammenarbeit mit dem
 technischen Büro bei der Erarbeitung des neuen Zustandes soweit möglich auf
 folgende Grundsätze Rücksicht:
-27
-28
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
-- 15 a) dem Eigentümer muss Gelegenheit geboten werden, seine Wünsche für die
+a) dem Eigentümer muss Gelegenheit geboten werden, seine Wünsche für die
 Neuzuteilung zu äussern;
 b) in Berücksichtigung der örtlichen Gegebenheiten muss die Arrondierung
 der Parzellen so hoch wie möglich sein;
-c) soweit möglich müssen die neuen Parzellen eine regelmässige Form
+
+910.100
+- 15 c) soweit möglich müssen die neuen Parzellen eine regelmässige Form
 aufweisen und über einen Zugang verfügen;
 d) jeder Eigentümer muss, soweit möglich, im Abtausch zu den abgetretenen
 Parzellen neue Grundstücke gleicher Art und gleichen Wertes
@@ -1026,31 +994,22 @@ Art. 54
 Rechtsänderungen
 Durch die Genehmigung des Neubestandes treten die vom Gesetz
 vorgesehenen Rechtsänderungen in Kraft.
-Art. 55
-...
-
-29
-
-Art. 56
-Vorübergehende Werte30
+Art. 55 1
+Aufgehoben.
+Art. 56 1 Vorübergehende Werte
 Die vorübergehenden Werte werden in Geld ausgeglichen. Sie setzen sich
 zusammen aus den Differenzen zwischen:
 a) dem Nettoanspruch im alten Zustandes und dem Nettoanspruchs im neuen
 Zustand;
-29
-30
-
-Aufgehoben durch die Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
-- 16 b) den Bestandeswerten (Bäume, Leitungsmasten, Fahrnisbauten, usw. ) der
+b) den Bestandeswerten (Bäume, Leitungsmasten, Fahrnisbauten, usw. ) der
 Parzellen,
 sowie
 den
 vorhandenen
 weiterverwendbaren
-Infrastrukturanlagen, welche im Altbestand abgetreten und im Neubestand
+
+910.100
+- 16 Infrastrukturanlagen, welche im Altbestand abgetreten und im Neubestand
 übernommen werden.
 Art. 57
 Verkauf des Massenlandes
@@ -1060,15 +1019,17 @@ verbleiben, werden in einer ersten internen Versteigerung unter den
 Genossenschaftsmitgliedern verkauft.
 2
 Die jeweiligen Eigentümer der versteigerten Parzellen beteiligen sich an den
-Werkosten.31
-Art. 58
-Amtliche Vermessung und Grundbuch32
+Werkosten.1
+Art. 58 1 Amtliche Vermessung und Grundbuch
 Die mit der Landumlegung verbundenen geometrischen Arbeiten sind so
 auszuführen, dass sie für die spätere amtliche Vermessung und für das
 Grundbuch verwendet werden können.
-Art. 59
-Schlussabrechung und Kostenverteiler33
+Art. 59 1
+
+Schlussabrechung und Kostenverteiler
+
 1
+
 Nach Erledigung der Beschwerden zum Neubestand werden der
 Kostenverteiler und die Schlussabrechung erstellt.
 2
@@ -1099,24 +1060,17 @@ Die Übertragung der Hypotheken, der freiwillige Rückkauf der
 Grundpfandrechte durch den Schuldner und die Entschädigungszahlungen
 oder Ausgleiche für grundpfandbelastete Grundstücke erfolgen nach den
 Bestimmungen der Artikel 802 bis 804 des Zivilgesetzbuches.
-Art. 62
-Öffentliche Auflagen34
+Art. 62 1
 1
+
+Öffentliche Auflagen
+
 Im Verhältnis des Arbeitsfortschrittes legt der Vorstand während 30 Tagen
 die für jede Phase des Projektes erforderlichen Unterlagen öffentlich auf,
-31
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-34
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-32
-33
+insbesondere:
 
 910.100
-- 17 insbesondere:
-a) den Altbestand;
+- 17 a) den Altbestand;
 b) die Ausführungsprojekte;
 c) die Bonitierung;
 d) die Anspruchstabellen im alten Zustand sowie diejenigen allfälliger
@@ -1153,62 +1107,91 @@ Die Einsprachen sind vor Ablauf der öffentlichen Auflage an die
 Ausführungskommission oder an den Vorstand zu richten, welche darüber
 entscheiden.
 
-Art. 62a Definition
-Die Pachtlandarrondierung besteht in der Zusammenlegung des Pachtlandes
-und dessen gerechten Neuverteilung in einem in sich abgeschlossenen Gebiet.
-Art. 62b Gründung
+Abschnitt 4bis:
+
+Spezifische Bestimmungen betreffend die
+Bewirtschaftungsarrondierung
+
+Art. 62a 1,3
+Definition
+Die Bewirtschaftungsarrondierung besteht in der Zusammenlegung des
+Gebrauchsleihe- Pacht- und selbstbewirtschafteten Eigenlandes und dessen
+gerechten Neuverteilung in einem in sich abgeschlossenen Gebiet.
+Art. 62b 1,3
 1
-Eine Pachtlandarrondierung wird auf Initiative von Pächtern, welche gemäss
-der landwirtschaftlichen Bergriffverordnung vom 7. Dezember 1998 als
-solche anerkannt sind, innerhalb eines bestimmten Perimeters realisiert.
+
+Gründung
+
+Eine Bewirtschaftungsarrondierung wird auf Initiative der Bewirtschafter,
+welche gemäss der landwirtschaftlichen Begriffsverordnung als solche
+anerkannt sind, innerhalb eines bestimmten Perimeters realisiert.
 2
-Das Departement lädt alle Pächter und Eigentümer des betreffenden Gebietes
-zur Gründungsversammlung ein.
-3
-Die Eigentümer stimmen der Annahme des Unternehmens mit dem
-Flächenmehr des betroffenen Gebietes zu. Die an der Beschlussfassung nicht
-teilnehmenden gelten als zustimmend.
+Das Departement lädt alle Bewirtschafter und Grundeigentümer des
+betreffenden Gebietes zur Gründungsversammlung ein.
 
 910.100
-- 18 Im Falle einer positiven Abstimmung der Eigentümer, beschliessen die
-Pächter mit einfachem Mehr die Gründung ihrer Genossenschaft. Diejenigen,
-welche am Entscheid nicht teilnehmen, gelten als zustimmend.
+- 18 Die Eigentümer stimmen in einer ersten Abstimmung über die Annahme des
+Unternehmens mit dem Flächenmehr des betroffenen Gebietes ab. Die an der
+Beschlussfassung nicht teilnehmenden gelten als zustimmend.
 4
+Im Falle einer positiven Abstimmung der Eigentümer, beschliessen die
+Bewirtschafter (Entlehner, Pächter und selbstbewirtschaftenden Eigentümer)
+in einer zweiten Abstimmung mit einfachem Mehr über die
+genossenschaftliche Durchführung des Werkes. Diejenigen, welche am
+Entscheid nicht teilnehmen, gelten als zustimmend.
+3
 
-Art.62c
-Verfahren
+Art.62c 1 Verfahren
 1
+
 Mit Ausnahme der im vorliegenden Abschnitt ausdrücklich aufgeführten
 Bestimmungen, ist das Verfahren das gleiche wie bei den gewöhnlichen
 Landumlegungen.
-Die detaillierten Bestimmungen zur Realisation der Pachtlandarrondierung
-sind im Vorprojekt zu bezeichnen, welches als Grundlage für die Abstimmung
-dient.
-Art. 62d Verhältnis zwischen Eigentümern und Pächtern
+2
+Die
+detaillierten
+Bestimmungen
+zur
+Realisation
+der
+Bewirtschaftungsarrondierung sind im Vorprojekt zu bezeichnen, welches als
+Grundlage für die Abstimmung dient.3
+Art. 62d 1,3
+
+Verhältnis zwischen Eigentümer und Bewirtschafter
+
 1
+
 Jeder Eigentümer hat innerhalb des Perimeters die Verpflichtung ab der
 formellen Annahme der Pachtlandlose und -zinse die Nutzung seiner
-Grundstücke durch den Pächter, welchem diese zugeteilt wurden, während 18
-Jahren zu dulden.
+Grundstücke durch den Bewirtschafter, welchem diese zugeteilt wurden,
+während 12 Jahren zu dulden.
 2
 Die Pachtlandlose und -zinse dienen als Belege für den Grundbucheintrag
-(Anmerkung 18 jährige Pacht).
+(Anmerkung 12 jährige Pacht).
 3
 Jeder Eigentümer hat das Recht auf einen angemessenen Pachtzins während
-der Dauer des Verfahrens und den 18 folgenden Jahren. Die geschätzten
+der Dauer des Verfahrens und den 12 folgenden Jahren. Die geschätzten
 Werte gelten als zulässiger Pachtzins.
 4
-Die Pächtergenossenschaft erhebt bei seinen Mitgliedern die jährlichen
-Pachtzinsbeträge und bezahlt diese an die Eigentümer.
-Art. 62e Rückgabe des Bodens
+Die Bewirtschaftungsgenossenschaft erhebt bei ihren Pachtmitgliedern die
+jährlichen Pachtzinsbeträge und bezahlt diese an die Eigentümer.
+Art. 62e 1,3
+
+Rückgabe des Bodens
+
 1
-Nach 18 Jahren haben die Eigentümer Anrecht auf die Rückgabe des Bodens
+
+Nach 12 Jahren haben die Eigentümer Anrecht auf die Rückgabe des Bodens
 in einem ordentlichen Zustand im Sinne des Bundesgesetzes über die
-landwirtschaftliche Pacht vom 4. Oktober 1985.
+landwirtschaftliche Pacht für die Pachte, jeweils im Sinne des schweizerischen
+Obligationenrechts für die Gebrauchsleihen.
 2
 Die Genossenschaft kann weiter bestehen, wenn die Mehrheit der
-Eigentümer und der Pächter an einer speziell zu diesem Zweck einberufenen
-General-versammlung darüber befinden.
+Bewirtschafter an einer speziell zu diesem Zweck einberufenen
+Generalversammlung dies beschliesst und die Eigentümer innerhalb dem
+Beizugsgebiet der Verlängerung analog zum ursprünglichen Werkbeschluss
+zugestimmt haben.
 
 5. Abschnitt:
 
@@ -1218,7 +1201,9 @@ Art. 63
 Schuldner der Rückerstattungsforderung
 Wenn ein mit öffentlichen Beiträgen verbessertes Grundstück
 zweckentfremdet wird und der Verkaufsakt nicht ausdrücklich den Schuldner
-der rückzuerstattenden Summe bezeichnet und dieser in Beachtung der Art. 87
+
+910.100
+- 19 der rückzuerstattenden Summe bezeichnet und dieser in Beachtung der Art. 87
 bis 92 LCADR nicht klar bestimmt werden kann, ist die Rückerstattung von
 demjenigen geschuldet, welcher zum Zeitpunkt der Rückerstattungforderung
 Grundstückeigentümer ist.
@@ -1226,9 +1211,6 @@ Grundstückeigentümer ist.
 4. Titel:
 
 Landwirtschaftliches Pachtrecht
-
-910.100
-- 19 -
 
 1. Kapitel:
 
@@ -1283,6 +1265,9 @@ Anspruchsberechtigten abtreten.
 Der Verpächter haftet für den der Drittperson durch die Übernahme des
 Gewerbes durch den Nachkommen entstandenen Schadens.
 
+910.100
+- 20 -
+
 2. Kapitel:
 
 Vorpachtrecht an Alpweiden
@@ -1295,11 +1280,9 @@ Gunsten der Landwirte dieser Regionen eingeführt.
 2
 Das Vorpachtrecht wird auf die Landwirte dieser Regionen beschränkt, wenn
 sie:
-
-910.100
-- 20 a) die Alpweiden für ihren eigenen Viehbestand brauchen wollen;
+a) die Alpweiden für ihren eigenen Viehbestand brauchen wollen;
 b) einen Betrieb mit mindestens 1 SAK in der Standortgemeinde der
-Alpweiden oder in einer benachbarten Gemeinde führen.35
+Alpweiden oder in einer benachbarten Gemeinde führen.1
 3
 Das Vorpachtrecht kann nicht ausgeübt werden, wenn:
 a) der Verpächter an einen anderen Vorpachtberechtigten verpachtet;
@@ -1343,19 +1326,16 @@ oder die Bedingungen des Pachtvertrages festlegt.
 Das Klagerecht des abgewiesenen Vorpachtberechtigten fällt nach Ablauf
 der Frist von 30 Tagen, ab Erhalt der schriftlichen Mitteilung über den
 Abschluss des Pachtvertrages, dahin.
-Art. 73
+
+910.100
+- 21 Art. 73
 Rechtsfolgen
 1
 1Stellt der Richter fest, dass die abgewiesene Person ein besseres Recht auf
 den Verpachteten Gegenstand hat, muss die Drittperson, welcher das
 Nutzungsrecht zugesprochen wurde, dieses auf den nächsten Termin im
 Frühling oder Herbst, unter Berücksichtigung der Kündigungsfrist von sechs
-35
-
-Fassung gemäss Änderung vom 30. Sept. 2009, in Kraft seit 1. Okt. 2009 (Abl. Nr. 44/2009)
-
-910.100
-- 21 Monaten, an den Anspruchsberechtigten abtreten.
+Monaten, an den Anspruchsberechtigten abtreten.
 2
 Der Verpächter haftet dem Dritten für den Schaden, der durch den Abschluss
 des Vertrages mit dem Vorpachtberechtigten entstanden ist.
@@ -1391,16 +1371,16 @@ eines Grundstücks;
 d) die Fällung von Feststellungsverfügungen in Bezug auf die Reduktion der
 Pachtdauer, der parzellenweisen Verpachtung, der Zupacht und des
 Pachtzinses.
-Art. 76
-Einsprachebehörde
-Die WLK kann gemäss Bundesgesetzgebung über die landwirtschaftliche
-Pacht beim Departement Einsprache erheben gegen:
-a) die Zupacht eines landwirtschaftlichen Gebäudes oder einer Parzelle, wenn
-die vom Pächter genutzten Grundstücke bereits einer Bauernfamilie
-besonders gute Lebensgrundlagen bieten;
-b) die Verpachtung eines vom Betriebszentrum des Pächters sehr entfernten
-Grundstückes;
-c) den Pachtzins.
+Art. 76 3 Einsprachebehörde
+Die
+Dienststelle
+kann
+gemäss
+Bundesgesetzgebung
+über
+die
+landwirtschaftliche Pacht beim Departement gegen den Pachtzins Einsprache
+erheben.
 
 5. Titel:
 
@@ -1439,5 +1419,28 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 20. Juni 2007.
 Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+Verordnung über die Landwirtschaft und
+die Entwicklung des ländlichen Raumes
+vom 20. Juni 2007 (VLER)
+1
+Änderung vom 30. September 2009
+2
+Änderung vom 9. April 2014
+3
+Änderung vom 13. Januar 2016
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+
+Inkrafftreten
+01.07.2007
+
+Abl. Nr. 44/2009
+Abl. Nr. 16/2014
+Abl. Nr. 4/2016
+
+01.10.2009
+01.05.2014
+01.01.2016
