@@ -5,110 +5,101 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/471"
 title: "Ordonnance du DFF du 3 octobre 2000 relative aux déductions, en matière d'impôt fédéral direct, de frais professionnels particuliers des expatriés (Ordonnance concernant les expatriés, Oexpa)"
 short: "Oexpa"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/471/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-471-20010101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/471/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-471-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du DFF
 
 642.118.3
 
-relative aux déductions, en matière d’impôt fédéral direct,
-de frais professionnels des employés occupant une fonction dirigeante et
-des spécialistes qui exercent en Suisse une activité temporaire
+relative aux déductions, en matière d’impôt fédéral direct, de frais
+professionnels particuliers des expatriés1
 (Ordonnance concernant les expatriés, Oexpa)
-du 3 octobre 2000 (Etat le 12 décembre 2000)
+du 3 octobre 2000 (Etat le 1er janvier 2016)
 
-Le Département fédéral des finances,
+Le Département fédéral des finances (DFF),
 vu l’art. 26 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct
-(LIFD)1,
+(LIFD)2,
 vu l’art. 1, let. a, de l’ordonnance du 18 décembre 1991 sur la délégation
-d’attributions au Département des finances en matière d’impôt fédéral direct2,
+d’attributions au Département des finances en matière d’impôt fédéral direct3,
 arrête:
 
-Art. 1
+Art. 14
 
-Champ d’application
+Principe
 
-1 La présente ordonnance s’applique aux personnes suivantes (expatriés):
+1 En matière d’impôt fédéral direct, les employés occupant une fonction dirigeante et
 
-a.
+les spécialistes disposant de qualifications professionnelles particulières détachés
+temporairement en Suisse par leurs employeurs étrangers (expatriés) peuvent
+déduire des frais professionnels particuliers en plus des frais professionnels prévus
+par l’ordonnance du 10 février 1993 sur les frais professionnels5. Ces frais professionnels particuliers sont qualifiés d’autres frais professionnels au sens de l’art. 26,
+al. 1, let. c, LIFD.
+2 Est réputée temporaire une activité lucrative de cinq ans au plus.
+3 Le droit à la déduction des frais professionnels particuliers cesse dans tous les cas
 
-les employés occupant une fonction dirigeante qui sont détachés temporairement en Suisse par leurs employeurs étrangers;
-
-b.
-
-les spécialistes de tout genre qui remplissent une tâche temporaire en Suisse.
-La notion de spécialiste s’applique à des employés qui, en raison de leurs
-qualifications professionnelles particulières, se distinguent par leur activité
-exercée sur le plan international, ainsi qu’à des personnes qui, dans l’Etat de
-leur domicile, ont qualité d’indépendants et qui, aux fins de mener à bien un
-mandat spécifique temporaire, travaillent en Suisse en qualité de salariés.
-
-2 L’exercice d’une telle activité lucrative à caractère passager ou de durée limitée est
-de nature à engendrer, par comparaison avec une activité lucrative dépendante courante, des frais professionnels supplémentaires au sens de l’art. 26 LIFD qui peuvent
-être qualifiés de frais professionnels particuliers par rapport aux frais professionnels
-à caractère général définis dans l’ordonnance du 10 février 1993 sur la déduction
-des frais professionnels des personnes exerçant une activité lucrative dépendante en
-matière d’impôt fédéral direct3.
-3 Est réputée de caractère passager ou de durée limitée une activité lucrative de cinq
-ans au plus. Le droit aux déductions prévues par la présente ordonnance cesse dans
-tous les cas si l’activité lucrative temporaire est remplacée par une activité durable.
-
-RO 2000 2792
-1
-RS 642.11
-2
-RS 642.118
-3
-RS 642.118.1
-
-1
-
-642.118.3
-
+si l’activité lucrative temporaire est remplacée par une activité durable.
 Art. 2
-
-Impôts
 
 Frais professionnels particuliers
 
-1 Par frais professionnels particuliers des expatriés domiciliés à l’étranger, on en-
+1 Par
 
-tend:
+frais professionnels particuliers des expatriés domiciliés à l’étranger, on
+entend:
 a.
 
-les frais usuels de voyage entre le domicile à l’étranger et la Suisse;
+les frais nécessaires aux voyages entre le domicile à l’étranger et la Suisse;
 
 b.
 
-les frais indispensables d’hébergement et de nourriture en Suisse;
+les frais raisonnables de logement en Suisse si l’expatrié conserve à l’étranger une habitation permanente destinée à son usage personnel.6
 
-c.
+RO 2000 2792
+1
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
+2
+RS 642.11
+3
+RS 642.118
+4
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
+5
+RS 642.118.1
+6
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
 
-les frais raisonnables de logement en Suisse lorsqu’il est établi qu’une résidence permanente est conservée dans le pays d’origine.
+1
+
+642.118.3
+
+Impôts
 
 2 Par frais professionnels particuliers des expatriés domiciliés en Suisse, on entend:
 
 a.
 
-les frais de déménagement en Suisse et les frais de retour dans le pays
-d’origine, ainsi que les frais de voyage aller et retour de l’expatrié et de sa
-famille au début et à la fin des rapports de travail;
+les frais nécessaires de déménagement en Suisse et les frais de retour dans
+l’Etat de domicile précédent, ainsi que les frais nécessaires de voyage aller et
+retour de l’expatrié et de sa famille au début et à la fin des rapports de travail;
 
 b.
 
-les frais raisonnables de logement en Suisse lorsqu’il est établi qu’une résidence permanente est conservée dans le pays d’origine;
+les frais raisonnables de logement en Suisse si l’expatrié conserve à l’étranger une habitation permanente destinée à son usage personnel;
 
 c.
 
-les frais courants pour l’enseignement en langue étrangère dispensé aux enfants mineurs par une école privée, dans la mesure où les écoles publiques
-n’offrent pas un enseignement équivalent.
+les frais pour l’enseignement en langue étrangère dispensé par une école privée aux enfants mineurs de langue étrangère, dans la mesure où les écoles
+publiques n’offrent pas d’enseignement dans leur langue.7
 
 3 La déduction de frais professionnels particuliers au sens des al. 1 et 2 est admise
-lorsque les frais sont supportés par l’expatrié et lorsque l’employeur:
 
+lorsque les frais sont supportés par l’expatrié et lorsque l’employeur:
 a.
 
 ne les rembourse pas;
@@ -119,8 +110,8 @@ les rembourse sous la forme d’une indemnité forfaitaire. Cette indemnité
 s’ajoute au salaire brut imposable.
 
 4 Aucune déduction de frais professionnels particuliers au sens des al. 1 et 2 n’est
-admise, lorsque:
 
+admise, lorsque:
 a.
 
 les frais sont pris en charge directement par l’employeur;
@@ -130,76 +121,77 @@ b.
 les frais sont payés par l’expatrié et remboursés par l’employeur sur présentation des pièces justificatives.
 
 5 La prise en charge par l’employeur de frais professionnels particuliers est attestée
-dans le certificat de salaire.
 
+dans le certificat de salaire.
 Art. 3
 
 Frais non déductibles
 
 Par frais professionnels non déductibles, on entend en particulier:
-
-2
-
-a.
-
-les frais consécutifs au maintien de la résidence permanente dans le pays
-d’origine;
-
+a.8 les frais consécutifs au maintien de l’habitation permanente à l’étranger;
 b.
 
 les dépenses pour l’aménagement du logement en Suisse et les frais annexes;
 
-c.
-
-les dépenses supplémentaires liées au niveau plus élevé des prix en Suisse
-que dans le pays d’origine ou à une charge fiscale plus élevée en Suisse;
-
+c.9 les dépenses supplémentaires liées au niveau des prix ou à une charge fiscale
+plus élevés en Suisse;
 d.
+
+7
+8
+9
+
+2
 
 les dépenses pour les conseils juridiques et fiscaux.
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
+
 O concernant les expatriés
 
-Art. 4
+Art. 410
 
 642.118.3
 
-Déductibilité de frais professionnels particuliers
+Déductibilité des frais professionnels particuliers
 
-1 La déduction de frais professionnels particuliers selon l’art. 2 peut être revendiquée
+1 Lorsqu’il existe un droit à la déduction des frais de logement au sens de l’art. 2,
 
-en plus de celle des frais visés par l’ordonnance du 10 février 1993 sur la déduction
-des frais professionnels des personnes exerçant une activité lucrative dépendante en
-matière d’impôt fédéral direct 4.
-2 Peuvent être déduits en tant que frais professionnels particuliers au sens de l’art. 2,
-
-al. 1 ou 2, let. a et b:
-a.
-
-un montant forfaitaire de 1500 francs par mois; ou
-
+al. 1, let. b, ou al. 2, let. b, un montant forfaitaire de 1500 francs par mois peut être
+déduit pour les frais professionnels particuliers visés à l’art. 2, al. 1, ou al. 2, let. a et
 b.
+2 En procédure d’imposition à la source, l’employeur réduit le salaire brut détermi-
 
-les frais effectifs, dans la mesure où ils sont entièrement prouvés.
+nant de la déduction forfaitaire selon l’al. 1. La déduction de frais effectifs plus
+élevés peut être revendiquée par l’expatrié lui-même en application des art. 90, al. 2,
+ou 137 LIFD.
+Art. 4a11
 
-3 Les frais découlant de la fréquentation d’une école selon l’art. 2, al. 2, let. c, ne
+Disposition transitoire de la modification du 9 janvier 2015
 
-peuvent en tous les cas être déduits que s’ils sont prouvés.
-4 En procédure d’imposition à la source, l’employeur réduit le salaire brut détermi-
-
-nant de la déduction forfaitaire selon l’al. 2, let. a. Dans la mesure où elles peuvent
-être entièrement prouvées, la déduction de frais effectifs plus élevés et la déduction
-de frais découlant de la fréquentation d’une école peuvent être revendiquées par
-l’expatrié lui-même en application des art. 90, al. 2, ou 137 LIFD.
+Les personnes qui, à l’entrée en vigueur de la modification du 9 janvier 2015, sont
+reconnues comme expatriés au sens de l’art. 1, al. 1, dans sa version du 3 octobre
+200012, conserve ce statut jusqu’au terme de leur activité lucrative de durée déterminée.
 Art. 5
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-4
+10
+11
+12
 
-RS 642.118.1
+Nouvelle teneur selon le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 311).
+Introduit par le ch. I de l’O du DFF du 9 janv. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 311).
+RO 2000 2792
 
 3
 
