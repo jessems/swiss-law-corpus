@@ -3,23 +3,26 @@ jurisdiction: "ZG"
 number: "732.26-A1"
 title: "Reglement über die Gebühren für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen von Sonderabfällen (Anhang)"
 lang: "de"
-version: "2005-06-14"
-source: "https://www.lexfind.ch/tolv/117665/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/117673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21396"
 format: "pdf"
 ---
 
 Kanton Zug
 
-732.26-A1
+732.26­A1
 
 Reglement
-über die Gebühren für Siedlungs- und
+über die Gebühren für Siedlungs­ und
 siedlungsabfallähnliche Abfälle sowie kleine Mengen von
 Sonderabfällen (Anhang)
 (Gebührenreglement des ZEBA)
-Vom 11. Mai 2000 (Stand 14. Juni 2005)
+Vom 11. Mai 2000 (Stand 1. Januar 2016)
 
+Der Verwaltungsrat des Zweckverbandes für die Bewirtschaftung der Ab­
+fälle
+beschliesst:
 § 1
 1
 
@@ -28,27 +31,33 @@ Fraktion
 Maximalgebühr in Fr.
 pro kg oder Stück
 
-Gebühr per 1. 8. 2005
+Gebühr per 1. 1. 2016 *
 
 Hauskehricht (Franken /
 –.80
 Kg ); Die Sackgebühr
-wird aufgrund des spezifischen Gewichts des Kehrichts des Vorjahres bestimmt.
+wird aufgrund des spezifi­
+schen Gewichts des Keh­
+richts des Vorjahres be­
+stimmt.
 
-17-l-Sack à 1.50; 35-lSack à 2.90; 60-l-Sack à
-4.90; 110-l-Sack à 8.80;
-0.50 / kg IGD in 800-lContainer 0.50 / kg am
-Ökihof
+17­l­Sack à 1.30; 35­l­
+Sack à 2.50; 60­l­Sack à
+4.20; 110­l­Sack à 7.60;
+0.50 / kg IGD in 800­l­
+Container; 0.50 / kg am
+Ökihof *
 
 Brennbares Sperrgut
 (Franken / kg)
 
 –.80
 
-–.75 / kg 19.– / Marke bis
-25 kg
+–.75 / kg; 16.40 / Marke
+bis 25 kg *
 
-Grubengut / Kleinbauschutt (Franken / kg)
+Grubengut / Kleinbau­
+schutt (Franken / kg)
 
 –.20
 
@@ -66,10 +75,25 @@ gratis
 
 gratis
 
-Aktenvernichter Schnit–.20
+Aktenvernichter Schnit­
+–.20
 zel, Bücher (Franken / kg)
+GS 26, 615
 
 –.10 / kg
+
+1
+
+732.26­A1
+
+2
+
+Fraktion
+
+Maximalgebühr in Fr.
+pro kg oder Stück
+
+Gebühr per 1. 1. 2016 *
 
 Karton (Franken / kg)
 
@@ -83,28 +107,14 @@ Metall (Franken / kg)
 
 –.20 / kg
 
-Einwegflaschen / Retourflaschen
+Einwegflaschen / Retour­
+flaschen
 
 gratis
 
 gratis (V) *
 
-GS 26, 615
-
-1
-
-732.26-A1
-
-2
-
-Fraktion
-
-Maximalgebühr in Fr.
-pro kg oder Stück
-
-Gebühr per 1. 8. 2005
-
-PET-Flaschen
+PET­Flaschen
 
 gratis
 
@@ -114,8 +124,8 @@ Aluminium (Franken / kg) 1.40
 
 –.20 / kg
 
-Stahlblechdosen
-(Franken / kg)
+Stahlblechdosen (Fran­
+ken / kg)
 
 –.40
 
@@ -145,13 +155,15 @@ Polysack
 
 9.50
 
-Folien (keine Lebensmittelverpackungen) 240 l
+Folien (keine Lebensmit­
+telverpackungen) 240 l
 
 Polysack
 
 9.50
 
-EPS Polystyrol Hartschaum (Franken / kg)
+EPS Polystyrol Hart­
+schaum (Franken / kg)
 
 3.50
 
@@ -164,18 +176,20 @@ kg)
 
 1. / kg–
 
-Computerteile / Büroelek- gratis (SWICO)
+Computerteile / Büroelek­ gratis (SWICO)
 tronik / NATEL
 
 gratis (V) *
 
-Fernsehgeräte / Unterhaltungselektronik (Fr. / kg)
+Fernsehgeräte / Unterhal­
+tungselektronik (Fr. / kg)
 
 3.–
 
 gratis (V) *
 
-Haushaltapparate (Franken / kg)
+Haushaltapparate (Fran­
+ken / kg)
 
 3.–
 
@@ -187,6 +201,14 @@ gratis
 
 gratis (V) *
 
+732.26­A1
+Fraktion
+
+Maximalgebühr in Fr.
+pro kg oder Stück
+
+Gebühr per 1. 1. 2016 *
+
 Chemikalien (Franken /
 kg)
 
@@ -194,20 +216,12 @@ kg)
 
 gratis (V) *
 
-Kühl- und Gefriergeräte
+Kühl­ und Gefriergeräte
 (Franken / Gerät)
 
 100.–
 
 gratis (V) *
-
-732.26-A1
-Fraktion
-
-Maximalgebühr in Fr.
-pro kg oder Stück
-
-Gebühr per 1. 8. 2005
 
 Leuchtstofflampen aller
 Arten (Franken / Lampe)
@@ -248,42 +262,76 @@ festlegen. Die Geschäftsführung sorgt für eine einheitliche Umsetzung.
 
 3
 
-732.26-A1
+732.26­A1
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.05.2000
+Änderungstabelle ­ Nach Beschluss
+Beschluss Inkrafttreten Element
+11.05.2000 14.06.2005
+Erlass
+29.06.2015 01.01.2016
+§ 1 Abs. 1, Tabelle, "Hauskeh­
+richt (Franken / Kg ); Die Sack­
+gebühr wird aufgrund des spezi­
+fischen Gewichts des Kehrichts
+des Vorjahres bestimmt." / "Ge­
+bühr per 1. 1. 2016"
+29.06.2015 01.01.2016
+§ 1 Abs. 1, Tabelle, "Gebühr per
+1. 1. 2016"
+29.06.2015 01.01.2016
+§ 1 Abs. 1, Tabelle, "Brennbares
+Sperrgut (Franken / kg)" / "Ge­
+bühr per 1. 1. 2016"
 
 4
 
-Inkrafttreten
-14.06.2005
+Änderung GS Fundstelle
+Erstfassung GS 26, 615
+geändert
+GS 2017/044
 
+umbenannt
+
+GS 2017/044
+
+geändert
+
+GS 2017/044
+
+732.26­A1
+
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1, Tabelle, "Hauskeh­
+richt (Franken / Kg ); Die Sack­
+gebühr wird aufgrund des spezi­
+fischen Gewichts des Kehrichts
+des Vorjahres bestimmt." / "Ge­
+bühr per 1. 1. 2016"
+§ 1 Abs. 1, Tabelle, "Gebühr per
+1. 1. 2016"
+§ 1 Abs. 1, Tabelle, "Brennbares
+Sperrgut (Franken / kg)" / "Ge­
+bühr per 1. 1. 2016"
 
-Änderung
-Erstfassung
+Beschluss Inkrafttreten Änderung GS Fundstelle
+11.05.2000 14.06.2005
+Erstfassung GS 26, 615
+29.06.2015 01.01.2016
+geändert
+GS 2017/044
 
-GS Fundstelle
-GS 26, 615
+29.06.2015 01.01.2016
 
-732.26-A1
+umbenannt
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
+GS 2017/044
 
-Beschluss
-11.05.2000
+29.06.2015 01.01.2016
 
-Inkrafttreten
-14.06.2005
+geändert
 
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 26, 615
+GS 2017/044
 
 5
