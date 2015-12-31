@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2015-10-19"
-source: "https://www.lexfind.ch/tolv/54405/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-19 octobre 2015
+er
+1 janvier 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -74,27 +75,18 @@ CHAPITRE 5
 Imposition d'après la dépense
 Bases de calcul
 
-Art. 5 1L'impôt d'après la dépense est calculé en fonction des frais annuels
-occasionnés, pendant la période de calcul, par le train de vie du contribuable
-et des personnes à sa charge vivant en Suisse. Il se fonde au minimum:
-a) d'une manière générale: sur un montant égal au quintuple du loyer du
-contribuable locataire ou au quintuple de la valeur locative du logement qu'il
-occupe et dont il est propriétaire;
-b) pour les contribuables en pension: sur un montant égal au double du prix de
-la pension pour le logement et la nourriture.
-2
+Art. 54)
 
-S'il résulte de l'article 17, alinéa 1, LCdir, un impôt plus élevé, celui-ci prévaut.
+Déductions dans
+le cadre du calcul
+de l'impôt visé à
+l'article 17, alinéa
+5 LCdir
 
-Calcul de contrôle
-avec d'autres
-éléments du
-revenu et de la
-fortune
-
-Art. 6 1Pour le calcul du contrôle, est déterminant le montant brut des
-revenus et des éléments de fortune de source suisse du contribuable, de son
-conjoint et de ses enfants sous autorité parentale, avec déduction:
+Art. 65) 1Pour le calcul visé à l'article 17, alinéa 5 LCdir, est déterminant le
+montant brut des revenus et des éléments de fortune de source suisse du
+contribuable, de son conjoint et de ses enfants sous autorité parentale, avec
+déduction:
 a) des frais d'entretien des immeubles conformément aux articles 13 et 14;
 b) des frais usuels d'administration des capitaux mobiliers, pour autant que
 leur rendement soit imposé.
@@ -106,52 +98,68 @@ Exclusion des
 déductions
 sociales
 
-Art. 7 Les déductions sociales visées aux articles 38 et 39 LCdir ne sont pas
-autorisées.
+Art. 76) Les déductions sociales visées aux articles 38, 39c et suivants LCdir
+ne sont pas autorisées.
 
 Barèmes
-applicables; calcul
-du taux
-
-Art. 8 1L'impôt annuel sur la dépense est l'impôt de base calculé selon les
-barèmes d'impôt sur le revenu et la fortune multipliés par les coefficients des
+Art. 87) 1L'impôt annuel sur la dépense est l'impôt de base calculé selon les
+applicables; rabais barèmes d'impôt sur le revenu et la fortune multipliés par les coefficients des
+d'impôt; calcul du
 impôts, cantonal et communal, déterminants.
+taux
 2
 
-En dérogation à l'article 8, alinéa 1, LCdir, le revenu et la fortune du
-contribuable qui ne tombent pas sous le coup de l'article 17, alinéa 1, lettres a
-à f, LCdir ne sont pas pris en compte pour la fixation du taux.
-Modification de
-Art. 9 1Si les revenus provenant d'un Etat ne sont exonérés des impôts de cet
-l'imposition d'après
-Etat que si la Suisse impose ces revenus seuls ou avec d'autres revenus au
-la dépense selon
-taux du revenu total, le contribuable doit acquitter l'impôt non seulement sur les
-certaines
-revenus mentionnés à l'article 17, alinéa 1, LCdir, mais aussi sur tous les
-conventions de
-double imposition éléments du revenu provenant de l'Etat de la source et qui ont été attribués à
+Le rabais d'impôt prévu aux articles 40c et suivants LCdir est exclu.
 
-la Suisse en vertu de la convention correspondante de double imposition. Ne
-sont déductibles que les frais visés à l'article 6, alinéa 1.
+3
+
+En dérogation à l'article 8, alinéa 1 LCdir, le revenu et la fortune du
+contribuable qui ne tombent pas sous le coup de l'article 17, alinéa 5 LCdir ne
+sont pas pris en compte pour la fixation du taux.
+Imposition d'après
+l'article 17, alinéa
+6 LCdir
+
+Art. 98) 1Dans le cadre de l'imposition d'après la dépense au sens de l'article
+17, alinéa 6 LCdir (imposition modifiée d'après la dépense), seuls les frais
+visés à l'article 6, alinéa 1 sont déductibles.
 2
 
-Le taux d'impôt applicable pour ces revenus est fixé selon le principe de la
-progression intégrale conformément à l'article 8, alinéa 1, LCdir.
+Le taux d'impôt applicable aux revenus au sens de l'article 17, alinéa 6 LCdir
+est fixé selon le principe de la progression intégrale conformément à l'article 8,
+alinéa 1, LCdir.
+Résultat de la
+taxation
+
+Art. 109) Le résultat de la taxation notifié selon les articles 199 et 200 LCdir
+est toujours le montant le plus élevé résultant de l'article 17, alinéas 1 à 6
+LCdir.
 
 3)
+4)
+5)
+6)
+7)
+8)
+9)
 
 2
 
 RS 210
+er
+Abrogé par A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
+er
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
+er
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
+er
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
+er
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
+er
+Teneur selon A du 11 mai 2016 (FO 2016 N° 19) avec effet rétroactif au 1 janvier 2016
 
 631.01
-Résultat de la
-taxation
-
-Art. 10 Le résultat de la taxation notifié selon les articles 199 et 200 LCdir est
-toujours le montant le plus élevé résultant des articles 5, 6, ou 8.
-
 Imposition
 Art. 11 L'impôt annuel communal sur la dépense est calculé d'après les
 communale
@@ -208,7 +216,7 @@ supérieure
 1,80
 0,80
 
-Frais d'entretien et Art. 134) 1Sont déductibles en particulier les frais suivants:
+Frais d'entretien et Art. 1310) 1Sont déductibles en particulier les frais suivants:
 d'exploitation
 a) frais effectifs
 a) les frais d'entretien:
@@ -234,20 +242,19 @@ les frais de port, de téléphone, d'annonces, d'imprimés, de poursuite et les
 rétributions au gérant, etc. (seulement les dépenses effectives; les
 indemnités pour le travail effectué par le propriétaire ne sont pas
 déductibles).
-
-4)
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-3
-
-631.01
 2
 
 Ne sont notamment pas déductibles les frais suivants:
 
 a) les contributions uniques, auxquelles est soumis le propriétaire, pour les
 routes, trottoirs, berges, canalisations et conduites, taxes de raccordement
+10)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+3
+
+631.01
 à une nouvelle canalisation, épuration des eaux, gaz, électricité, eau,
 antenne de télévision et téléréseau, etc.;
 b) les frais de chauffage du bâtiment et de l'eau courante, c'est-à-dire les
@@ -267,7 +274,7 @@ Constituent également des immeubles les parts de copropriété d'un immeuble
 b) déduction
 forfaitaire
 
-Art. 145) 1Au lieu du montant effectif des frais et primes ainsi que des
+Art. 1411) 1Au lieu du montant effectif des frais et primes ainsi que des
 investissements destinés à économiser l'énergie, qui sont assimilés aux frais
 d'entretien, le contribuable peut faire valoir une déduction forfaitaire.
 2
@@ -288,7 +295,7 @@ c) liberté de
 choisir du
 contribuable
 
-Art. 156) Le contribuable peut choisir, lors de chaque période fiscale et pour
+Art. 1512) Le contribuable peut choisir, lors de chaque période fiscale et pour
 chaque immeuble, entre la déduction des frais effectifs et la déduction
 forfaitaire.
 
@@ -309,30 +316,31 @@ Art. 17 Si les mesures mentionnées à l'article 16 sont subventionnées par la
 collectivité publique, le contribuable ne peut faire valoir la déduction que sur
 les frais qu'il doit lui-même supporter.
 
-5)
-6)
-
-4
-
-er
-
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004
-er
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004
-
-631.01
 c) détermination
 des investissements
 
 Art. 18 La détermination des investissements considérés comme mesures en
 faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies
 renouvelables s'effectue conformément à l'ordonnance du Département fédéral
-des finances, du 24 août 19927).
+des finances, du 24 août 199213).
+11)
 
+er
+
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004
+er
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004
+13)
+RS 642.116.1
+12)
+
+4
+
+631.01
 d) taux de
 déduction
 
-Art. 198) Le taux de déduction pour les mesures en faveur de l'utilisation
+Art. 1914) Le taux de déduction pour les mesures en faveur de l'utilisation
 rationnelle de l'énergie se monte à 50% au cours des cinq premières années
 après l'acquisition de l'immeuble et, passé ce délai, à 100%.
 2
@@ -345,7 +353,7 @@ e) nouvelle
 estimation
 cadastrale
 
-Art. 209) 1Les dépenses d’investissement liées aux mesures en faveur de
+Art. 2015) 1Les dépenses d’investissement liées aux mesures en faveur de
 l’utilisation rationnelle de l’énergie augmentent la valeur de l’immeuble et
 entrent dans le calcul de la nouvelle estimation cadastrale à raison des 2/3
 dans le cas de la transformation d’un ancien bâtiment.
@@ -360,11 +368,11 @@ En cas de nouvelle construction, les dépenses d’investissement prévues aux
 alinéas 1 et 2 sont prises en considération lors de la détermination de
 l’estimation cadastrale conformément au règlement concernant la
 détermination de l’estimation cadastrale des immeubles (bâtiments et terrains
-non agricoles) (REI), du 1er novembre 200010).
+non agricoles) (REI), du 1er novembre 200016).
 Révision
 intermédiaire
 
-Art. 2111) 1La révision intermédiaire de l'estimation cadastrale sollicitée dans
+Art. 2117) 1La révision intermédiaire de l'estimation cadastrale sollicitée dans
 le cadre de l'article 209, alinéa 4, LCdir est soumise, quelle qu'en soit l'issue, à
 un émolument de base de 200 francs auquel s’ajoute un émolument calculé
 selon le temps consacré et d’après le tarif horaire prévu à l’article 41.
@@ -373,7 +381,7 @@ selon le temps consacré et d’après le tarif horaire prévu à l’article 41
 L'autorité saisie de la demande peut exiger une avance de frais.
 
 Etat immobilier
-Art. 2212) Le conservateur du registre foncier est tenu de communiquer sans
+Art. 2218) Le conservateur du registre foncier est tenu de communiquer sans
 a) obligation du
 délai au service des contributions:
 conservateur du
@@ -385,36 +393,37 @@ après une modification survenue dans les plans cadastraux.
 b) consultation du
 fichier; frais
 
-Art. 2313) 1La délivrance d'un extrait de l'état immobilier est soumise à un
+Art. 2319) 1La délivrance d'un extrait de l'état immobilier est soumise à un
 émolument de 20 francs.
-
-7)
-
-RS 642.116.1
-er
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004 et A du 20
-er
-août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-9)
-er
-Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-10)
-RSN 631.022
-11)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-12)
-Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet rétroactif au 19 octobre 2015
-(approbation par la Confédération en date du 30 décembre 2015)
-8)
-
-5
-
-631.01
 2
 
 Un renseignement communiqué oralement est soumis à un émolument de 10
 francs.
 
+14)
+
+er
+
+Teneur selon A du 26 avril 2004 (FO 2004 N° 34) avec effet au 1 janvier 2004 et A du 20
+er
+août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
+15)
+er
+Teneur selon A du 20 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
+16)
+RSN 631.022
+17)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+18)
+Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet rétroactif au 19 octobre 2015
+(approbation par la Confédération en date du 30 décembre 2015)
+19)
+Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
+98)
+
+5
+
+631.01
 CHAPITRE 7
 Dépenses professionnelles des personnes exerçant une activité
 lucrative dépendante
@@ -452,7 +461,7 @@ nécessité sur le plan professionnel.
 Frais de
 déplacement
 
-Art. 2714) 1Au titre des frais nécessaires de déplacement entre le domicile et
+Art. 2720) 1Au titre des frais nécessaires de déplacement entre le domicile et
 le lieu de travail, le contribuable qui utilise les transports publics peut déduire
 ses dépenses effectives.
 2
@@ -479,16 +488,6 @@ Fr. 700.– par an
 
 Fr. 0,40 par kilomètre parcouru
 
-13)
-
-Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
-98)
-14)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-6
-
-631.01
 – Autos ..............................
 
 Fr. 0,70 pour les 10.000 premiers km parcourus
@@ -500,11 +499,19 @@ Fr. 0,35 pour le surplus
 La déduction kilométrique concernant le déplacement aller et retour de midi
 est limitée à la déduction totale accordée pour les repas pris hors du domicile
 (art. 28, al. 7).
+
+20)
+
+6
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+631.01
 Surplus de
 dépenses pour
 repas
 
-Art. 2815) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
+Art. 2821) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
 justification de frais plus élevés étant exclue) lorsque:
 a) le contribuable ne peut prendre un repas principal à la maison parce son
 domicile et son lieu de travail sont très éloignés l'un de l'autre ou parce que
@@ -549,7 +556,7 @@ Par an .........................................................................
 Autres frais
 personnels
 
-Art. 2916) 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
+Art. 2922) 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
 déduction forfaitaire, les dépenses indispensables à l'exercice de la profession,
 soit l'outillage professionnel (y compris le matériel informatique et les logiciels),
 les ouvrages professionnels, l'utilisation d'une chambre de travail privée, les
@@ -559,16 +566,6 @@ vêtements, l'exécution de travaux pénibles, etc.
 
 La déduction forfaitaire doit être réduite de manière appropriée si l'activité
 n'est exercée que pendant une partie de l'année ou à temps partiel.
-
-15)
-16)
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-7
-
-631.01
 3
 
 Forfaits
@@ -583,11 +580,19 @@ et de reconversion
 Art. 30 Sont déductibles les frais de perfectionnement et de reconversion
 professionnels qui sont en rapport direct avec l'activité actuelle du
 contribuable. Ne sont pas déductibles les frais de formation proprement dits.
+21)
+22)
 
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+7
+
+631.01
 Séjour hors du
 domicile
 
-Art. 3117) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
+Art. 3123) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
 autre canton où il travaille et qui doit par conséquent y passer la nuit, mais qui,
 les jours fériés, regagne régulièrement son domicile fiscal, peut déduire
 forfaitairement le surplus de dépenses résultant de son séjour hors du lieu de
@@ -623,7 +628,7 @@ Au titre de frais nécessaires de déplacement, le contribuable peut déduire le
 dépenses résultant du retour régulier au domicile fiscal ainsi que les frais
 nécessités au lieu de séjour par le déplacement entre le logement et le lieu de
 travail, conformément à l'article 27.
-Activité accessoire Art. 3218) 1Une déduction forfaitaire est autorisée pour les frais du
+Activité accessoire Art. 3224) 1Une déduction forfaitaire est autorisée pour les frais du
 occasionnelle
 contribuable qui exerce occasionnellement une activité lucrative accessoire.
 2
@@ -641,15 +646,6 @@ CHAPITRE 8
 Remploi
 Art. 33 1Le remplacement en franchise d'impôt d'un actif immobilisé
 nécessaire à l'exploitation, de l'habitation principale du contribuable ou d'un
-17)
-18)
-
-8
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
-
-631.01
 immeuble agricole ou sylvicole doit intervenir au plus tard dans un délai de
 deux ans à compter de la réalisation de l'ancien actif.
 2
@@ -661,6 +657,15 @@ l'ancien actif.
 Le remploi partiel est accordé lorsque le produit de l'aliénation est affecté
 partiellement à l'acquisition du nouvel actif.
 
+23)
+24)
+
+8
+
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
+
+631.01
 CHAPITRE 9
 Relations intercommunales
 Lieu de séjour
@@ -789,21 +794,20 @@ domicile alternant ou possède, à côté de son domicile et dans une autre
 commune neuchâteloise, un lieu de séjour au sens de l'article 34, seuls le
 revenu et la fortune imposables attribués à la commune de domicile en
 vertu du présent article font l'objet d'une répartition entre les deux
+communes de domicile ou entre la commune du domicile et celle du lieu de
+séjour.
 
 9
 
 631.01
-communes de domicile ou entre la commune du domicile et celle du lieu de
-séjour.
-
 CHAPITRE 10
 Consultation des registres d'impôt et du Système intégré des
-personnes physiques (SIPP)19)
+personnes physiques (SIPP)25)
 1. Consultation
 des registres
 d’impôt
 
-Art. 3620) 1Les bases de taxation (revenu, fortune, bénéfice, capital)
+Art. 3626) 1Les bases de taxation (revenu, fortune, bénéfice, capital)
 contenues dans les registres d'impôt peuvent être consultées gratuitement:
 a) dans les offices de perception de l'Etat pendant les jours et les heures
 d'ouverture, entre 10 et 12 heures;
@@ -823,7 +827,7 @@ la base de
 données SIPP
 a) compétences
 
-Art. 36a21) 1Le Département des finances et de la santé (ci-après: le
+Art. 36a27) 1Le Département des finances et de la santé (ci-après: le
 département) est compétent pour établir à quelles conditions la consultation
 par informatique de données fiscales peut être autorisée, au sens de l’article
 176, alinéa 5, LCdir.
@@ -837,7 +841,7 @@ intégré des personnes physiques).
 Il est l’autorité d’exécution du département pour octroyer, modifier ou
 supprimer les droits de consultation par informatique du SIPP, selon les
 principes de la LCdir et de la loi sur la protection des données, du 30
-septembre 200822) (ci-après: la LCPD).
+septembre 200828) (ci-après: la LCPD).
 4
 
 Le service informatique de l'entité neuchâteloise est le gestionnaire du SIPP; il
@@ -845,37 +849,39 @@ assume notamment la gestion technique des droits de consultation par
 informatique.
 b) conditions
 
-Art. 36b23) La consultation par informatique du SIPP est accordée aux
+Art. 36b29) La consultation par informatique du SIPP est accordée aux
 autorités cantonales et communales définies à l’article 2, alinéa 2, LCPD, si:
 a) il existe une base légale autorisant cet accès ou si cet accès est nécessaire
 à l'accomplissement des tâches qui incombent à ces autorités en vertu de la
 loi et
 b) la fréquence de l’utilisation des données fiscales le justifie.
 
-19)
+c) niveaux de
+consultation
+
+Art. 36c30) 1L’étendue de la consultation par informatique est déterminée en
+fonction des besoins de l’autorité requérante.
+25)
 
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
-21)
+27)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
 er
 31), avec effet au 1 août 2013.
-22)
+28)
 RSN 150.30
-23)
+29)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-20)
+30)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+26)
 
 10
 
 631.01
-c) niveaux de
-consultation
-
-Art. 36c24) 1L’étendue de la consultation par informatique est déterminée en
-fonction des besoins de l’autorité requérante.
 2
 
 Le service des contributions met à disposition des autorités les niveaux de
@@ -888,7 +894,7 @@ dans les rubriques et sous-rubriques.
 d) demande de
 consultation
 
-Art. 36d25) 1L’autorité requérante, par son responsable, adresse au service
+Art. 36d31) 1L’autorité requérante, par son responsable, adresse au service
 des contributions une demande de consultation par informatique.
 2
 
@@ -901,14 +907,14 @@ la consultation par informatique.
 e) contrat
 d’utilisateurs
 
-Art. 36e26) Si la consultation du SIPP par informatique est accordée, l’autorité
+Art. 36e32) Si la consultation du SIPP par informatique est accordée, l’autorité
 utilisatrice signe un contrat d'utilisation avec le service des contributions,
 rappelant leurs obligations respectives.
 
 f) obligations des
 utilisateurs
 
-Art. 36f27) 1L’autorité utilisatrice du SIPP, par son responsable, est soumise
+Art. 36f33) 1L’autorité utilisatrice du SIPP, par son responsable, est soumise
 aux obligations suivantes:
 a) traiter les données du SIPP dans le respect du secret fiscal;
 b) ne les utiliser que dans le but pour lequel leur consultation a été accordée;
@@ -927,22 +933,20 @@ matière de secret et veiller au respect de ses instructions;
 g) faire respecter les règles et chartes édictées par le service du traitement de
 l’information, notamment en matière d’utilisation des ressources
 informatiques et de sécurité;
+h) prendre toutes les mesures nécessaires pour exclure un emploi abusif des
+données du SIPP.
 
-24)
+31)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-26)
+33)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-27)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-25)
+32)
 
 11
 
 631.01
-h) prendre toutes les mesures nécessaires pour exclure un emploi abusif des
-données du SIPP.
 2
 
 Demeurent réservées les autres obligations et la responsabilité des
@@ -952,7 +956,7 @@ g) suppression
 des droits de
 consultation
 
-Art. 36g28) Lorsque l'autorité utilisatrice ne respecte pas les obligations qui lui
+Art. 36g34) Lorsque l'autorité utilisatrice ne respecte pas les obligations qui lui
 incombent, ou que les conditions de consultation au sens de l’article 36b ne
 sont plus remplies, le service des contributions peut supprimer ses droits de
 consultation par informatique jusqu’à rétablissement d’une situation conforme
@@ -961,7 +965,7 @@ consultation par informatique jusqu’à rétablissement d’une situation confo
 h) historique des
 transactions
 
-Art. 36h29) 1Le service informatique de l'entité neuchâteloise tient, à l’attention
+Art. 36h35) 1Le service informatique de l'entité neuchâteloise tient, à l’attention
 du service des contributions, un historique des transactions des utilisateurs du
 SIPP (procès-verbaux de journalisation).
 2
@@ -979,7 +983,7 @@ CHAPITRE 11
 Frais divers de chancellerie
 Rappel
 
-Art. 3730) Le rappel adressé au contribuable pour qu'il remplisse ses
+Art. 3736) Le rappel adressé au contribuable pour qu'il remplisse ses
 obligations de procédure est soumis à un émolument de 40 francs.
 
 Prolongation de
@@ -989,7 +993,7 @@ d'impôt
 a) demande
 individuelle
 
-Art. 3831) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
+Art. 3837) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
 d'impôt est soumis aux émoluments suivants:
 a) pour une prolongation de délai entre le 30 avril et le 30 juin ...... 20 francs
 b) pour une prolongation de délai au-delà du 30 juin ..................... 30 francs
@@ -1000,38 +1004,37 @@ l'émolument.
 b) demande
 collective
 
-Art. 38a32) 1L'octroi de prolongations de délai pour le dépôt de déclarations
+Art. 38a38) 1L'octroi de prolongations de délai pour le dépôt de déclarations
 d'impôt requises par un mandataire est soumis aux conditions et émoluments
 suivants:
 a) pour une première prolongation
 20 francs par déclaration
 de délai au 30 juin ..............................................
 maximum 300 francs
-
-28)
-
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-30)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-31)
-Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
-er
-avec effet rétroactif au 1 janvier 2003
-32)
-Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
-er
-2003 N° 20) avec effet rétroactif au 1 janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
-100)
-29)
-
-12
-
-631.01
 b) pour une deuxième prolongation de délai
 au 30 septembre, selon le tarif suivant:
 de 1 à 50 contribuables ...................................... 5 francs par déclaration
 de 51 à 200 contribuables .................................. 4 francs par déclaration
+34)
+
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+36)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+37)
+Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
+er
+avec effet rétroactif au 1 janvier 2003
+38)
+Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
+er
+2003 N° 20) avec effet rétroactif au 1 janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
+100)
+35)
+
+12
+
+631.01
 201 contribuables et plus .................................... 3 francs par déclaration
 c) pour une troisième prolongation de
 délai au 31 octobre ............................................ 10 francs par déclaration
@@ -1077,7 +1080,7 @@ physiques, font en outre l'objet d'un rappel adressé au contribuable,
 conformément à l'article 37 du présent règlement.
 Documents
 
-Art. 3933) La délivrance d’une attestation, d’un extrait, d’une photocopie,
+Art. 3939) La délivrance d’une attestation, d’un extrait, d’une photocopie,
 effectuée à la demande du contribuable ou d’un tiers, est soumise aux
 émoluments suivants:
 a) par attestation ou extrait: 20 francs;
@@ -1091,13 +1094,19 @@ contribuable ou à un tiers autorisé est soumise à un émolument de 10 francs.
 
 Recherches
 
-Art. 4134) Les études, analyses de problèmes fiscaux et recherches hors
+Art. 4140) Les études, analyses de problèmes fiscaux et recherches hors
 procédure, faites à la demande de tiers, occasionnant plus d’une demi-heure
 de travail sont soumises à un émolument calculé d’après le temps nécessaire
 au fonctionnaire et d’après la classe de traitement à laquelle il appartient:
+a) Classes de traitement 1 à 5 ............................................................
+80 francs/heure
+b) Classes de traitement 6 à 9 ............................................................
+120 francs/heure
+c) Classes de traitement 10 à 16 ........................................................
+180 francs/heure
 
-33)
-34)
+39)
+40)
 
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
@@ -1105,13 +1114,7 @@ Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 13
 
 631.01
-a) Classes de traitement 1 à 5 ............................................................
-80 francs/heure
-b) Classes de traitement 6 à 9 ............................................................
-120 francs/heure
-c) Classes de traitement 10 à 16 ........................................................
-180 francs/heure
-Hypothèque légale Art. 41a35) La consignation selon l’article 247, al. 2, LCdir nécessitant
+Hypothèque légale Art. 41a41) La consignation selon l’article 247, al. 2, LCdir nécessitant
 et consignation
 l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
 
@@ -1130,7 +1133,7 @@ b) pour autoriser la consultation de données fiscales par informatique.
 Autorités
 subordonnées
 
-Art. 4336) Le service des contributions est chargé des procédures de taxation
+Art. 4342) Le service des contributions est chargé des procédures de taxation
 et de perception des impôts; il comprend les entités mentionnées dans le
 règlement d'organisation du département.
 
@@ -1176,8 +1179,14 @@ soumis pour la période fiscale 2000 à une taxation ordinaire complémentaire,
 le taux minimum frappant les revenus extraordinaires au sens de l'article 281,
 alinéa 3, LCdir est le taux déterminant pour l'imposition des revenus soumis à
 l'impôt à la source 2000.
-35)
-36)
+3
+
+La prise en considération des charges extraordinaires au sens de l'article 281,
+alinéas 5 et 6, LCdir a lieu par le biais d'une révision du montant d'impôt à la
+source dû pour la période fiscale 2000.
+
+41)
+42)
 
 14
 
@@ -1186,18 +1195,13 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 novembre 2013 (FO
 N° 48) avec effet immédiat
 
 631.01
-3
-
-La prise en considération des charges extraordinaires au sens de l'article 281,
-alinéas 5 et 6, LCdir a lieu par le biais d'une révision du montant d'impôt à la
-source dû pour la période fiscale 2000.
 Abrogations
 
 Art. 48 Sont abrogés:
 a) le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196537);
+novembre 196543);
 b) l'arrêté concernant le réinvestissement en matière d'impôt sur les gains
-immobiliers, du 4 février 196438).
+immobiliers, du 4 février 196444).
 
 Entrée en vigueur
 et exécution
@@ -1214,11 +1218,25 @@ Le département est chargé de veiller à l'exécution du présent règlement qu
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-37)
-38)
+Disposition transitoire relative à la modification du 11 mai 201645)
+1
+
+Pour les personnes physiques qui sont imposées d'après la dépense au
+1er janvier 2016, l'article 5 du présent règlement, tel qu'en vigueur jusque-là, est
+encore applicable jusqu'au 31 décembre 2020.
+2
+
+Pour les personnes soumises à l'imposition modifiée d'après la dépense le
+1er janvier 2016, l'article 17, alinéa 6 LCdir s'applique dès la période fiscale
+2016.
+
+43)
 
 RLN III 612
 RLN III 398
+45)
+FO 2016 N° 19
+44)
 
 15
 
@@ -1245,12 +1263,12 @@ CHAPITRE 4 – Autorité parentale conjointe ...................................
 4
 
 CHAPITRE 5 – Imposition d'après la dépense
-Bases de calcul ........................................................................................
-Calcul de contrôle avec d'autres éléments du revenu et de la fortune .......
+Abrogé .....................................................................................................
+Déductions dans le cadre du calcul de l'impôt visé à l'article 17,
+alinéa 5 LCdir ............................................................................................
 Exclusion des déductions sociales ...........................................................
-Barèmes applicables; calcul du taux. ........................................................
-Modification de l'imposition d'après la dépense selon certaines
-conventions de double imposition ............................................................
+Barèmes applicables; rabais d'impôt; calcul du taux. ................................
+Imposition d'après l'article 17, alinéa 6 LCdir ............................................
 Résultat de la taxation ..............................................................................
 Imposition communale d'après la dépense ...............................................
 
