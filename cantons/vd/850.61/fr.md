@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/99b8d1e0-b9e7-4ea0-bc84-32d668e34777/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0e9e98aa-5995-42ab-bf1c-f15c6719e307/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "portal-html"
 ---
@@ -672,6 +672,8 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 <sup>3</sup> Le Grand Conseil détermine chaque année, par voie de décret, le montant maximum des garanties que le département peut octroyer au nom de l'Etat pour les emprunts contractés par les établissements socio-éducatifs afin de financer leurs investissements, le total des engagements de l'Etat sous cette forme ne pouvant dépasser 350 millions de francs.
 
 <sup>4</sup> Le Conseil d'Etat décide, dans les limites fixées par le Grand Conseil, de l'octroi de la garantie de l'Etat pour les emprunts contractés par les établissements socio-éducatifs afin de financer leurs investissements.
+
+<sup>5</sup> Les décisions relevant de l'alinéa 4 sont prises par le Conseil d'Etat sur préavis de la Commission thématique du Grand Conseil en charge de la santé publique. La Commission des finances est régulièrement informée par le département des projets soumis à la Commission thématique du Grand Conseil en charge de la santé publique.
 
 ###### Art. 44 Garantie de l'Etat - Modalités[^75]
 
