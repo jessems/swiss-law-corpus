@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)"
 short: "LTI"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20150701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les titres intermédiés
 957.1
 
 (LTI)
-du 3 octobre 2008 (Etat le 1er juillet 2015)
+du 3 octobre 2008 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 98, al. 1, et 122, al. 1, de la Constitution1,
@@ -62,10 +62,9 @@ b.
 
 le titulaire du compte peut en disposer selon la présente loi.
 
-2 Les titres intermédiés sont opposables au dépositaire ainsi qu’à tout tiers; ils sont
+1bis Sont également considérés comme des titres intermédiés au sens de la présente
 
-soustraits à la mainmise des autres créanciers du dépositaire.
-
+loi tout instrument financier et tout droit sur un instrument financier dont la conservation est soumise à un droit étranger qui lui reconnaît une fonction comparable.3
 RO 2009 3577
 
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
@@ -73,13 +72,20 @@ Les termes désignant des personnes s’appliquent également aux femmes et aux 
 RS 101
 2
 FF 2006 8817
+3
+Introduit par le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 1
 
 957.1
-Art. 4
 
 Titres intermédiés
+
+2 Les titres intermédiés sont opposables au dépositaire ainsi qu’à tout tiers; ils sont
+
+soustraits à la mainmise des autres créanciers du dépositaire.
+Art. 4
 
 Dépositaires
 
@@ -90,23 +96,19 @@ personnes ou de communautés.
 
 a.
 
-les banques au sens de la loi du 8 novembre 1934 sur les banques3;
+les banques au sens de la loi du 8 novembre 1934 sur les banques4;
 
 b.
 
-les négociants au sens de la loi du 24 mars 1995 sur les bourses4;
+les négociants au sens de la loi du 24 mars 1995 sur les bourses5;
 
 c.
 
 les directions de fonds au sens de la loi du 23 juin 2006 sur les placements
-collectifs5, dans la mesure où elles tiennent des comptes de parts;
+collectifs6, dans la mesure où elles tiennent des comptes de parts;
 
-d.
-
-les exploitants de systèmes de compensation ou de règlement des opérations
-sur titres visés à l’art. 20, al. 2, de la loi du 3 octobre 2003 sur la Banque
-nationale6 qui jouent un rôle important dans la stabilité du système financier;
-
+d.7 les dépositaires centraux au sens de l’art. 61 de la loi du 19 juin 2015 sur
+l’infrastructure des marchés financiers8;
 e.
 
 la Banque nationale suisse au sens de la loi du 3 octobre 2003 sur la Banque
@@ -115,7 +117,7 @@ nationale;
 f.
 
 la Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la
-Poste7.
+Poste9.
 
 3 Sont également considérés comme des dépositaires les banques étrangères, les
 
@@ -128,11 +130,12 @@ Définitions
 
 Dans la présente loi, on entend par:
 
-3
 4
 5
 6
 7
+8
+9
 
 2
 
@@ -155,22 +158,25 @@ d.
 
 investisseur qualifié: un dépositaire; une entreprise d’assurance soumise à
 une surveillance prudentielle; une corporation de droit public, une institution
-de prévoyance ou une entreprise disposant d’une trésorerie gérée à titre professionnel;
 
-e.
-
-papiers-valeurs en dépôt collectif: des papiers-valeurs conservés conformément à l’art. 973a du code des obligations8;
 RS 952.0
 RS 954.1
 RS 951.31
-RS 951.11
-[RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385,
-2007 4703. RO 2012 5043 annexe ch. I]. Voir actuellement la L du 17 déc. 2010 sur
-l’organisation de la Poste (RS 783.1).
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 958.1
+[RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703.
+RO 2012 5043 annexe ch. I]. Voir actuellement la L du 17 déc. 2010 sur l’organisation de
+la Poste (RS 783.1).
 
 Titres intermédiés. LF
 
 957.1
+
+de prévoyance ou une entreprise disposant d’une trésorerie gérée à titre professionnel;
+e.
+
+papiers-valeurs en dépôt collectif: des papiers-valeurs conservés conformément à l’art. 973a du code des obligations10;
 
 f.
 
@@ -228,7 +234,7 @@ l’émetteur n’en disposent autrement.
 
 des créances et des droits sociaux émis.
 
-8
+10
 
 RS 220
 
@@ -263,8 +269,8 @@ des titres intermédiés dont le nombre et le genre correspondent aux papiers-va
 ont été débités du compte de titres correspondant.
 
 Chapitre 3
-Détention de titres intermédiés auprès d’un sous-dépositaire
-et titres disponibles
+Détention de titres intermédiés auprès d’un sous-dépositaire et
+titres disponibles
 Art. 9
 
 Autorisation
@@ -539,12 +545,12 @@ comme s’ils avaient été acquis au même moment que les titres originaux.
 3 Si le contrat constitutif de la sûreté conclu avec le titulaire du compte le stipule, le
 
 dépositaire peut réaliser les titres conformément à l’art. 31 au lieu de les restituer.
-Art. 23a9
+Art. 23a11
 
 Transmission des informations
 
 Le dépositaire désigné par une société anonyme en vertu des art. 697i, al. 4, ou 697j,
-al. 3, du code des obligations10 doit veiller à ce que les dépositaires situés en aval de
+al. 3, du code des obligations12 doit veiller à ce que les dépositaires situés en aval de
 la chaîne lui transmettent, sur demande, les informations suivantes:
 a.
 
@@ -564,6 +570,12 @@ Bonification
 
 1 L’acte de disposition portant sur des titres intermédiés intervient:
 
+11
+
+12
+
+8
+
 a.
 
 par une instruction du titulaire d’un compte au dépositaire tendant au transfert des titres à l’acquéreur;
@@ -572,41 +584,34 @@ b.
 
 par l’inscription des titres au crédit du compte de l’acquéreur (bonification).
 
-2 L’acte de disposition est parfait au moment de la bonification. Simultanément, le
-
-titulaire du compte perd ses droits sur les titres intermédiés.
-9
-
-10
-
-8
-
-Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des
-recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
-1er juil. 2015 (RO 2015 1389; FF 2014 585).
+Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015
+(RO 2015 1389; FF 2014 585).
 RS 220
 
 Titres intermédiés. LF
 
 957.1
 
+2 L’acte de disposition est parfait et opposable aux tiers au moment de la bonifica-
+
+tion. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres
+intermédiés au même moment.13
 3 Les dispositions relatives à l’acquisition par succession universelle ou par exécu-
 
 tion forcée sont réservées.
 4 Les restrictions à la transmissibilité des actions nominatives sont réservées. Toute
 
 autre restriction à la transmissibilité est inopposable à l’acquéreur et aux tiers.
-Art. 25
+Art. 2514
 
-Constitution de sûretés
+Convention de contrôle
 
-1 Une sûreté peut être constituée sur des titres intermédiés et rendue opposable aux
+1 Le titulaire d’un compte peut disposer de titres intermédiés et l’acte de disposition
 
-tiers soit conformément à l’art. 24, soit par une convention conclue entre le titulaire
-d’un compte et le dépositaire, par laquelle le dépositaire s’engage irrévocablement à
-exécuter les instructions du bénéficiaire de la sûreté sans nouveau consentement ni
-concours du titulaire du compte.
-2 La sûreté peut porter:
+est rendu opposable aux tiers en concluant avec le dépositaire une convention par
+laquelle le dépositaire s’engage irrévocablement à exécuter les instructions de
+l’acquéreur sans nouveau consentement ni concours du titulaire du compte.
+2 L’acte de disposition peut porter:
 
 a.
 
@@ -621,19 +626,15 @@ c.
 sur une partie des titres figurant au crédit d’un compte à concurrence d’une
 valeur déterminée.
 
-3 L’al. 1 s’applique par analogie à la constitution d’un usufruit.
+Art. 2615
 
-Art. 26
+Convention avec le dépositaire
 
-Sûretés en faveur du dépositaire
+1 Le titulaire d’un compte peut disposer de titres intermédiés en faveur du déposi-
 
-1 Une sûreté en faveur du dépositaire est constituée sur des titres intermédiés du
-
-titulaire d’un compte et est rendue opposable aux tiers par la conclusion d’une
-convention.
-2 Elle s’éteint lorsque le dépositaire inscrit les titres au crédit du compte de titres
-
-d’un autre titulaire d’un compte.
+taire en concluant avec lui une convention. L’acte de disposition est opposable aux
+tiers dès la conclusion de la convention.
+2 L’art. 25, al. 2, est applicable.
 
 Section 2
 
@@ -645,7 +646,9 @@ Extourne d’un débit
 
 1 Le débit de titres intermédiés dans un compte de titres peut être extourné:
 
-11
+13
+14
+15
 
 a.
 
@@ -657,11 +660,13 @@ s’il a été effectué sur la base d’une instruction:
 1. nulle,
 2. n’émanant pas du titulaire du compte ni de son représentant,
 3. révoquée en temps utile par le titulaire du compte,
-4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un
-dol ou d’une crainte fondée; l’art. 26 du code des obligations11 est
-réservé;
 
-RS 220
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 
 9
 
@@ -669,7 +674,13 @@ RS 220
 
 Titres intermédiés
 
+4.
+
 c.
+
+invalidée en raison d’une erreur de déclaration ou de transmission, d’un
+dol ou d’une crainte fondée; l’art. 26 du code des obligations16 est
+réservé;
 
 si la bonification au compte de titres de l’acquéreur ne correspond pas à
 l’instruction ou n’a pas lieu dans le délai usuel pour l’exécution.
@@ -719,6 +730,14 @@ bonification.
 
 présent article par convention avec leur dépositaire.
 
+16
+
+10
+
+RS 220
+
+Titres intermédiés. LF
+
 Section 3
 
 Effet à l’égard de tiers
@@ -727,13 +746,12 @@ Art. 29
 
 Protection de l’acquéreur de bonne foi
 
+957.1
+
 1 Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés ou des
 
 droits sur des titres intermédiés conformément aux art. 24, 25 ou 26 est protégé dans
 son acquisition même:
-
-10
-
 a.
 
 si l’aliénateur n’avait pas le pouvoir de disposer des titres intermédiés;
@@ -743,13 +761,9 @@ b.
 si la bonification des titres intermédiés a été extournée dans le compte de
 l’aliénateur.
 
-Titres intermédiés. LF
-
-957.1
-
 2 Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des
 
-titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations12 sur l’enrichissement illégitime. Les droits de tiers ne
+titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations17 sur l’enrichissement illégitime. Les droits de tiers ne
 sont pas affectés. D’autres prétentions fondées sur le code des obligations sont
 réservées.
 3 Si l’acquéreur tenu à la restitution fait l’objet d’une procédure d’exécution forcée
@@ -774,16 +788,28 @@ titres intermédiés qui ont été effectués selon les dispositions de la prés
 antérieur prime l’acte postérieur.
 2 Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de
 
-l’art. 25, al. 1, sans signaler expressément au bénéficiaire de la nouvelle sûreté les
-sûretés antérieures du dépositaire, celles-ci sont réputées subordonnées à la nouvelle
-sûreté.
-3 Si des titres intermédiés ou des droits sur des titres intermédiés font l’objet d’une
-
-cession, les droits acquis selon les dispositions de la présente loi priment les droits
-du cessionnaire indépendamment du moment de la cession.
+l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci
+sont réputés subordonnés aux droits de l’acquéreur.18
+3 …19
 4 Les accords modifiant le rang des droits sur des titres intermédiés sont réservés; ils
 
 ne déploient d’effets qu’entre les parties à ces accords.
+
+17
+18
+19
+
+RS 220
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Abrogé par le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+11
+
+957.1
+
+Titres intermédiés
 
 Chapitre 6
 
@@ -793,28 +819,18 @@ Art. 31
 
 Droit de réalisation
 
-1 Le bénéficiaire d’une sûreté portant sur des titres intermédiés négociés sur un
+1 Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les réaliser aux
 
-marché représentatif peut les réaliser aux conditions stipulées dans le contrat constitutif de la sûreté:
-
-12
-
+conditions stipulées dans le contrat constitutif de la sûreté:
 a.
 
-en vendant les titres intermédiés et en compensant leur prix avec la créance
-garantie;
+en vendant les titres intermédiés et en compensant le produit de la réalisation
+avec la créance garantie;
 
 b.
 
-en s’appropriant les titres et en imputant leur valeur sur la créance garantie.
-
-RS 220
-
-11
-
-957.1
-
-Titres intermédiés
+si leur valeur peut être estimée objectivement, en s’appropriant les titres
+intermédiés et en imputant leur valeur sur la créance garantie.20
 
 2 Ce droit subsiste lorsque le constituant de la sûreté fait l’objet d’une procédure
 
@@ -843,7 +859,7 @@ Responsabilité
 Art. 33
 1 Le dépositaire répond des dommages causés au titulaire d’un compte en rapport
 
-avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations13, pour autant que le présent article n’en dispose pas
+avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations21, pour autant que le présent article n’en dispose pas
 autrement.
 2 Le
 
@@ -854,6 +870,19 @@ que les critères de son choix ont été durablement respectés.
 3 Le dépositaire peut exclure sa responsabilité visée à l’al. 2 si le titulaire du compte
 a expressément désigné un sous-dépositaire contre la recommandation du dépositaire.
 4 Le dépositaire répond comme s’ils étaient siens des actes du sous-dépositaire qui:
+
+20
+21
+
+12
+
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 220
+
+Titres intermédiés. LF
+
+957.1
 
 a.
 
@@ -877,18 +906,7 @@ Art. 34
 Modification du droit en vigueur
 
 Les modifications du droit en vigueur sont réglées en annexe.
-
-13
-
-12
-
-RS 220
-
-Titres intermédiés. LF
-
 Art. 35
-
-957.1
 
 Dispositions transitoires
 
@@ -908,10 +926,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:14 1er janvier 2010
-art. 470, al. 2bis, du code des obligations (ch. 3 de l’annexe): 1er octobre 2009
+Date de l'entrée en vigueur:22 1er janvier 2010
+Art. 470, al. 2bis, du code des obligations (ch. 3 de l’annexe): 1er octobre 2009
 
-14
+22
 
 ACF du 6 mai 2009
 
@@ -926,9 +944,9 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-…15
+…23
 
-15
+23
 
 14
 
