@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5771/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/5775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 800.011
 
@@ -25,10 +25,13 @@ Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März 2000,
 beschliesst:
 
 l. Kostenbeteiligung von Patienten und Kanton
+
 Art. 1
 1
 
-Die Patienten* beteiligen sich an den ambulanten Pflegeleistungen. Von der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und Übergangspflege.
+*
+
+Die Patienten beteiligen sich an den ambulanten Pflegeleistungen. Von der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und Übergangspflege.
 2
 
 Die Patientenbeteiligung beträgt je Tag höchstens die Hälfte des bundesrechtlichen Maximums, gerundet auf 10 Rappen. Die Kostenbeteiligung bleibt auf eine
@@ -79,7 +82,6 @@ Behandlungspflege
 --
 
 Grundpflege
-(Art. 7 Abs. 2 lit. c KLV)
 
 54.60
 
@@ -89,23 +91,22 @@ Grundpflege
 
 --
 
-1 Mit Revision vom 4. Dezember 2012.
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-2 Abgeändert (lit. c) durch StKB vom 4. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
+1 Mit Revisionen vom 4. Dezember 2012 und 1. September 2015.
+2 Abgeändert (lit. c) durch StKB vom 4. Dezember 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert
+(lit. c) durch StKB vom 1. September 2015 (Inkrafttreten: 1. Januar 2016).
 
 Restkosten und
 Finanzierung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 800.011
 
-b.
-
 2
 
-für Spitexdienste (Art. 7 Abs. 1 lit. b KLV):
+(Art. 7 Abs. 2 lit. c KLV)
 
+b. für Spitexdienste (Art. 7 Abs. 1 lit. b KLV):
 Art der Leistung
 
 normativ anrechenbare
@@ -165,203 +166,167 @@ lit. c KLV)
 
 54.60 für weitere Stunden
 
-c.
-
 79.80 für weitere Stunden
 
-für Pflegeheime (Art. 7 Abs. 1 lit. c KLV):
+c. für Pflegeheime (Art. 7 Abs. 1 lit. c KLV):
 
 Pflegestufe
 
-Pflegebedarf
-pro Tag in
-Minuten
-
-Pflegebedarf
-BESAPunkte
-
-normativ anrechenbare Pflegekosten pro
-Tag
-
-Anteil Krankenversicherer (Art. 7a
-KLV)
-
 Anteil
-Patient
-(Art. 25a
-Abs. 5
+Pflegebedarf Pflegebedarf Normativ anre- Patient (Art. Anteil
+pro Tag in BESAchenbare Pflege- 25a Abs. 5 Versicherung
+Minuten
+Punkte
+kosten pro Tag
 KVG)
+(Art. 7a KLV)
 
 Anteil
 Kanton
 
 1
 
-1 - 20
+bis 20 1 - 6
 
-1-6
+Fr. 11.80
 
-10.80
+Fr. 2.80
 
-9.00
-
-≤ 21.60
+Fr. 9.00
 
 --
 
 2
 
-21 - 40
+21 - 40 7 - 13
 
-7 - 13
+Fr. 34.20
 
-32.40
+Fr. 16.20
 
-18.00
-
-≤ 21.60
+Fr. 18.00
 
 --
 
 3
 
-41 - 60
+41 - 60 14 - 19
 
-14 - 19
+Fr. 56.60
 
-54.00
+Fr. 21.60
 
-27.00
+Fr. 27.00
 
-≤ 21.60
-
-5.40
+Fr. 8.00
 
 4
 
-61 - 80
+61 - 80 20 - 26
 
-20 - 26
+Fr. 79.00
 
-75.60
+Fr. 21.60
 
-36.00
+Fr. 36.00
 
-≤ 21.60
-
-18.00
+Fr. 21.40
 
 5
 
-81 - 100
+81 - 100 27 - 32
 
-27 - 32
+Fr. 101.40
 
-97.20
+Fr. 21.60
 
-45.00
+Fr. 45.00
 
-≤ 21.60
-
-30.60
+Fr. 34.80
 
 6
 
-101 - 120
+101 - 120 33 - 39
 
-33 - 39
+Fr. 123.80
 
-118.80
+Fr. 21.60
 
-54.00
+Fr. 54.00
 
-≤ 21.60
-
-43.20
+Fr. 48.20
 
 7
 
-121 - 140
+121 - 140 40 - 46
 
-40 - 45
+Fr. 146.20
 
-140.40
+Fr. 21.60
 
-63.00
+Fr. 63.00
 
-≤ 21.60
-
-55.80
+Fr. 61.60
 
 8
 
-141 - 160
+141 - 160 47 - 52
 
-46 - 52
+Fr. 168.60
 
-162.00
+Fr. 21.60
 
-72.00
+Fr. 72.00
 
-≤ 21.60
-
-68.40
+Fr. 75.00
 
 9
 
-161 - 180
+161 - 180 53 - 58
 
-53 - 58
+Fr. 191.00
 
-183.60
+Fr. 21.60
 
-81.00
+Fr. 81.00
 
-≤ 21.60
-
-81.00
+Fr. 88.40
 
 10
 
-181 - 200
+181 - 200 59 - 65
 
-59 - 65
+Fr. 213.40
 
-205.20
+Fr. 21.60
 
-90.00
+Fr. 90.00
 
-≤ 21.60
-
-93.60
+Fr. 101.80
 
 11
 
-201 - 220
+201 - 220 66 - 71
 
-66 - 71
+Fr. 235.80
 
-226.80
+Fr. 21.60
 
-99.00
+Fr. 99.00
 
-≤ 21.60
-
-106.20
+Fr. 115.20
 
 12
 
-> 220
+> 220 > 71
 
-> 72
+Fr. 258.20
 
-248.40
+Fr. 21.60
 
-108.00
+Fr. 108.00
 
-≤ 21.60
-
-118.80
+Fr. 128.60
 
 Art. 3
 Beiträge an
@@ -370,7 +335,7 @@ Akut- und Übergangspflege
 Der Kanton beteiligt sich an den zwischen Krankenversicherern und Leistungserbringern vereinbarten Vergütungen für die Akut- und Übergangspflege mit 55 %.
 Die Restkosten gehen zu Lasten der Krankenversicherer.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – September 2015
 3
 
 800.011
@@ -432,7 +397,7 @@ jedoch die Beiträge von Kanton und Krankenversicherern ersichtlich sein müssen
 
 Leistungsverrechnung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 800.011
 
