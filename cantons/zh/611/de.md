@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2014-11-01"
-source: "https://zh.odat.ch/cc/611-087.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/611-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -391,6 +391,14 @@ Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtung
 
 <sup>4</sup> Der Kantonsrat genehmigt die Abrechnung.
 
+###### § 43 Zahlungsfristen
+
+- a. [^8]
+
+<sup>1</sup> Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
+
+<sup>2</sup> In Bezug auf Leistungen und Verbindlichkeiten des Kantons gegenüber den Gemeinden gilt Abs. 1 sinngemäss.
+
 # D. Rechnungslegung
 
 ## I. Zweck und Grundsätze
@@ -542,11 +550,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 - c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
 - d. die Erstellung der Staatsfinanzstatistik.
 
-<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^8]
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^9]
 
-# F. Lotteriefonds und Sportfonds[^9]
+# F. Lotteriefonds und Sportfonds[^10]
 
-###### § 61[^9] Lotteriefonds
+###### § 61[^10] Lotteriefonds
 
 <sup>1</sup> Der Kanton führt einen Lotteriefonds.
 
@@ -560,11 +568,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 
 <sup>1</sup> Der Kanton führt einen Sportfonds.
 
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 21 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.
+<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^11]
 
 <sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
 
-# G. Schlussbestimmungen[^10]
+# G. Schlussbestimmungen[^12]
 
 ###### § 63[^3] Aufhebung bisherigen Rechts
 
@@ -578,12 +586,12 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^11]: . . .[^12]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^13]: . . .[^12]
-- c. [^14] Das Kantonsratsgesetz vom 5. April 1981[^15]: . . .[^12]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^16]: . . .[^12]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^17]: . . .[^12]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^18]: . . .[^12]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^13]: . . .[^14]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^15]: . . .[^14]
+- c. [^16] Das Kantonsratsgesetz vom 5. April 1981[^17]: . . .[^14]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^18]: . . .[^14]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^19]: . . .[^14]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^20]: . . .[^14]
 
 # Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
@@ -612,14 +620,16 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^5]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
 [^6]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
 [^7]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-[^8]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^9]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^10]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^11]: LS 131.1.
-[^12]: Text siehe OS 62, 354.
-[^13]: LS 132.2.
-[^14]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^15]: LS 171.1.
-[^16]: LS 175.2.
-[^17]: LS 211.1.
-[^18]: LS 614.
+[^8]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^9]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^10]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^11]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+[^12]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^13]: LS 131.1.
+[^14]: Text siehe OS 62, 354.
+[^15]: LS 132.2.
+[^16]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^17]: LS 171.1.
+[^18]: LS 175.2.
+[^19]: LS 211.1.
+[^20]: LS 614.
