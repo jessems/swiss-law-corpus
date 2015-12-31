@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177064/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/177065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
@@ -83,26 +83,44 @@ Art. 10 Obligations
 3 Ils doivent exploiter leur commerce de manière à ne pas engendrer d'inconvénients graves ni de troubles de l’ordre public tant à l’intérieur du commerce que dans ses environs
 immédiats.
 4 Si l'ordre est sérieusement troublé ou menacé de l'être, que ce soit à l'intérieur du commerce ou dans ses environs immédiats, l’exploitant doit faire appel à la police.
-Art. 11 Horaire d'exploitation maximale
-1 La vente de boissons alcooliques à l'emporter est interdite de 21 h à 7 h, indépendamment des dispositions de la loi sur les heures d’ouverture des magasins, du 15 novembre
-1968.(3)
-2 Font exception les établissements autorisés au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987.
+Art. 11(7) Horaires et obligations y relatives
+1 La vente de boissons alcooliques à l'emporter est interdite de 21 h à 7 h, indépendamment des dispositions de la loi sur les heures d’ouverture des magasins, du 15 novembre 1968,
+et de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015.
+2 Durant l'interdiction visée à l'alinéa 1, les boissons alcooliques sont mises sous clé et soustraites à la vue du public. Ces mesures ne s'appliquent pas aux entreprises autorisées au
+sens de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015.
+3 L’interdiction et les mesures visées aux alinéas 1 et 2 ne sont pas applicables aux buvettes d'événements au sens de la loi sur la restauration, le débit de boissons, l’hébergement et
+le divertissement, du 19 mars 2015.
 Art. 12 Conditions de vente
 1 Les boissons distillées et fermentées vendues à l'emporter ne peuvent être vendues qu'en bouteilles ou en boîtes, fermées et cachetées.
 2 Le débit de toute boisson distillée ou fermentée à consommer sur place est strictement interdit, sous réserve de l'obtention d'une autorisation prévue par la loi sur la restauration, le
-débit de boissons et l'hébergement, du 17 décembre 1987.
+débit de boissons, l'hébergement et le divertissement, du 19 mars 2015.(7)
+
+Art. 12A(7) Achats-tests
+1 Le département peut effectuer ou organiser des achats-tests afin de vérifier si les prescriptions de la présente loi sont respectées.
+2 Les achats-tests portant sur les limites d’âge ne peuvent être effectués par des adolescents et leurs résultats ne peuvent être utilisés dans des procédures pénales et administratives
+que si :
+a) les adolescents enrôlés et les personnes qui détiennent l’autorité parentale sur ceux-ci ont donné leur accord écrit quant à leur participation aux achats-tests;
+b) les achats-tests ont été organisés par le département;
+c) il a été examiné que les adolescents enrôlés conviennent pour l’engagement prévu et qu’ils y ont été suffisamment préparés;
+d) les adolescents ont rempli leur tâche de manière anonyme et ont été accompagnés par un adulte;
+e) aucune mesure n’a été prise pour dissimuler l’âge réel des adolescents;
+f) les achats-tests ont été immédiatement protocolés et documentés.
+3 Le Conseil d’Etat règle en particulier :
+a) les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la personnalité des adolescents participants;
+b) les exigences liées au protocole et à la documentation des achats-tests effectués;
+c) la communication des résultats aux établissements concernés;
+d) les exigences de formation auxquelles sont soumis les exploitants ayant enfreint les dispositions de la présente loi sur les limites d'âge.
 Art. 13 Sanction administrative : fermeture pour défaut d'autorisation
 1 Le département intime l'ordre de cesser immédiatement l'exploitation de tout commerce dépourvu de l'autorisation exigée par l'article 5.
-
 2 A défaut d'exécution spontanée, il procède à la fermeture du commerce, avec apposition de scellés.
-Art. 14 Sanction administrative : fermeture pour cause de perturbation de l'ordre public
-1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture immédiate, avec apposition de scellés, pour une durée maximale de 4 jours, de tout commerce
-vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département.
-2 Le département peut en outre procéder à la fermeture, avec apposition de scellés, pour une durée maximum de 4 mois, de tout commerce vendant de boissons distillées et
-fermentées à l'emporter dont l'exploitation perturbe ou menace gravement l'ordre public, notamment la sécurité et la tranquillité publiques, ou, en dépit d'un avertissement, en cas de
-violation répétée des prescriptions.
-3 La réouverture du commerce peut toutefois être autorisée par le département avant l'expiration de la durée pour laquelle la fermeture a été prononcée, si toutes les mesures ont été
-prises pour assainir l'établissement et en garantir une exploitation régulière.
+Art. 14(7) Fermeture pour cause de perturbation de l'ordre public
+1 Si les circonstances le justifient, la police, ou tout autre agent de la force publique habilité à constater les infractions à la présente loi, procède à la fermeture immédiate, avec
+apposition de scellés, pour une durée maximale de 10 jours, de tout commerce vendant des boissons distillées et/ou fermentées à l'emporter, dans lequel survient une perturbation
+flagrante de l'ordre public. Il fait rapport sans délai au département.
+2 Le département ordonne la fermeture, pour une durée maximum de 4 mois, de tout commerce vendant des boissons distillées et/ou fermentées à l'emporter dont l'exploitation perturbe
+ou menace l'ordre public, notamment la sécurité et la tranquillité publiques, ou en cas de violation de la présente loi. A défaut d’exécution spontanée dès réception de l’ordre, le
+département procède à la fermeture du commerce, avec apposition de scellés.
+3 La fermeture d’un commerce n’exclut pas l’application de la sanction pénale prévue à l'article 15.
 Art. 15(2) Disposition pénale
 Les contrevenants à la présente loi sont passibles de l’amende.
 Art. 16 Emoluments
@@ -141,6 +159,7 @@ Entrée en vigueur
 18.05.2010
 10.06.2011
 15.05.2014
+19.03.2015
 
 30.05.2006
 27.01.2007
@@ -148,6 +167,7 @@ Entrée en vigueur
 18.05.2010
 30.08.2011
 15.05.2014
+01.01.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
@@ -156,3 +176,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 5. n. : 5A
 6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+7. n. : 12A; n.t. : 11, 12/2, 14
