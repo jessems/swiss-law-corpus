@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "832.115.1"
-title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2015"
+title: "Arrêté concernant la réduction des primes dans l'assurance-maladie pour l'année 2016"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/46216/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/46220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8647"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 concernant la réduction des primes dans l'assurance-maladie
-pour l'année 2015
-du 28 octobre 2014
+pour l'année 2016
+du 3 novembre 2015
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 7 à 9 de l'ordonnance du 25 octobre 2011 concernant la
@@ -22,10 +22,9 @@ réduction des primes dans l'assurance-maladie1),
 arrête :
 
 Article premier 1 Le revenu imposable taxé définitivement pour l'année
-fiscale 2013 sert de base de calcul.
-2
+fiscale 2014 sert de base de calcul.
+2 Le revenu imposable selon avis de taxation (chiffre 690) subit les corrections
 
-Le revenu imposable selon avis de taxation (chiffre 690) subit les corrections
 suivantes :
 a) diminution du rendement de la fortune immobilière (chiffres 300, 320 et
 320c);
@@ -42,9 +41,7 @@ g) augmentation de la perte de liquidation (chiffres 188 et 188c);
 h) augmentation de la part du rendement immobilier excédant les intérêts
 passifs (chiffres 300, 320 et 320c, moins chiffres 530, 535, 310, 330, 330c
 et 390).
-3
-
-Les déductions suivantes corrigent le revenu imposable :
+3 Les déductions suivantes corrigent le revenu imposable :
 
 a) par contribuable marié, veuf, divorcé ou séparé,
 sans enfant à charge
@@ -63,8 +60,8 @@ fr. 10 000.–
 832.115.1
 c) par enfant à charge entraînant une déduction fiscale
 (chiffre 620) :
-pour les deux premiers enfants
-à partir du troisième enfant
+ pour les deux premiers enfants
+ à partir du troisième enfant
 
 fr.
 fr.
@@ -76,56 +73,54 @@ fr.
 
 Le revenu imposable est majoré de 3 % de la fortune imposable taxée
 définitivement.
+5 Le revenu imposable est majoré de la déduction fiscale pour couple marié
 
-5
-
-Le revenu imposable est majoré de la déduction fiscale pour couple marié
 (chiffre 680) lors d’une attribution conformément à l’article 22, alinéa 2, de
 l’ordonnance du 25 octobre 2011 concernant la réduction des primes dans
 l’assurance-maladie1).
-
 Art. 2 1 La réduction maximale correspond au pourcentage ci-dessous de la
 prime de l'assureur qui offre, sur l'ensemble du territoire cantonal, la prime la
 plus avantageuse :
-54%
-52%
+
+
+
+
+
 
 pour les adultes
 pour les adultes de moins de 25 ans révolus
-pour les adultes de moins de 25 ans révolus
-en formation
+pour les adultes de moins de 25 ans révolus en formation
 pour les enfants de moins de 18 ans révolus
-2
+pour les enfants de moins de 18 ans révolus en formation
 
-54%
-80%
+45%
+43%
+55%
+50%
+55%
 
-La réduction maximale s'élève mensuellement aux montants suivants :
+2 La réduction maximale s'élève mensuellement aux montants suivants :
 
 a) pour les adultes
 b) pour les adultes de moins de 25 ans révolus
-c) pour les adultes de moins de 25 ans révolus
-en formation
+c) pour les adultes de moins de 25 ans révolus en formation
 d) pour les enfants de moins de 18 ans révolus
+e) pour les enfants de moins de 18 ans révolus en formation
 
 fr.
 fr.
-
-195.–
-185.–
-
+fr.
 fr.
 fr.
 
-195.–
-55.–
+180.170.215.45.50.-
 
 Art. 3 Le montant maximal du revenu déterminant donnant droit aux
 réductions de primes, ainsi que les réductions mensuelles et annuelles
 accordées en fonction des différents paliers du revenu déterminant, sont fixés
 dans le tableau joint en annexe2) au présent arrêté.
 Art. 4 Une réduction de prime supplémentaire est allouée mensuellement
-aux parents ayant un ou des enfants à charge en 2015, dont le revenu
+aux parents ayant un ou des enfants à charge en 2016 dont le revenu
 déterminant est inférieur à 10 000 francs, de la manière suivante :
 a) pour les familles monoparentales, par adulte
 b) pour les familles biparentales, par adulte
@@ -133,21 +128,20 @@ b) pour les familles biparentales, par adulte
 fr.
 fr.
 
-50.–
-25.–
+50.25.-
 
 2
 
 832.115.1
 
-Art. 5 L'arrêté du 22 octobre 2013 concernant la réduction des primes dans
-l'assurance-maladie pour l'année 2014 est abrogé.
-Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2015.
-Delémont, le 28 octobre 2014
+Art. 5 L'arrêté du 28 octobre 2014 concernant la réduction des primes dans
+l'assurance-maladie pour l'année 2015 est abrogé.
+Art. 6 Le présent arrêté entre en vigueur le 1er janvier 2016.
+Delémont, le 3 novembre 2015
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Charles Juillard
+Le président : Michel Thentz
 Le chancelier : Jean-Christophe Kübler
 
 1)
@@ -155,7 +149,7 @@ Le chancelier : Jean-Christophe Kübler
 
 RSJU 832.115
 Ce tableau n'est pas publié dans le Recueil systématique du droit jurassien, mais il se
-trouve dans le Journal officiel 2014, n° 44, p. 890
+trouve dans le Journal officiel 2015, n° 40, p. 825
 
 3
 
