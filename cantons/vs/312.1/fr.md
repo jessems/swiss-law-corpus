@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/98162/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/98163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "pdf"
 ---
@@ -309,47 +309,42 @@ dûment motivée.
 Il ne sera donné suite à une demande téléphonique qu'en cas d'urgence et si le
 correspondant peut être identifié avec certitude.
 
-312.1
--6-
-
 Chapitre 4: Système d'information en matière de prostitution
-Art. 13 2
-
-Système d'information
-
+Art. 13 2,4 Système d'information
 1
 
-La police cantonale gère un système de traitement de données relatives aux
-personnes s'adonnant à la prostitution ou ayant commis des infractions liées à
-la pratique de la prostitution.
+La police cantonale gère un système de traitement de données relatives:
+
+312.1
+-6a) aux personnes s'adonnant à la prostitution;
+b) aux personnes ayant commis des infractions liées à la pratique de la
+prostitution ou soupçonnées de telles infractions dans le cadre d'une
+procédure d'investigation (art. 299 du code de procédure pénale suisse).
 2
 Le but de ce système d'information est de faciliter le travail de la police
 cantonale dans sa mission de prévention et de répression des infractions
 présentant ou pouvant présenter un lien de connexité avec la prostitution, en
 particulier:
-a) l'exploitation de l'activité sexuelle ou l'encouragement à la prostitution (art.
-195 CPS);
-b) la traite d'êtres humains (art. 196 CPS);
-c) l'exercice illicite de la prostitution (art. 199 CPS, 15a et 15b LACPS);
-d) le crime organisé (art. 260ter CPS);
-e) le blanchissage d'argent (art. 305bis CPS);
-f) le travail sans autorisation ou le non-respect de la législation sociale.
-Art. 14 2
-
-Obligation d'annonce
-
+a) l'usure (art. 157 CP);
+b) la traite d'êtres humains (art. 182 CP);
+c) l'exploitation de l'activité sexuelle ou l'encouragement à la prostitution (art.
+195 CP);
+d) l'exercice illicite de la prostitution (art. 199 CP);
+e) l'organisation criminelle (art. 260ter CP);
+f) les crimes contre l'humanité (art. 264a al. 1 lettres d, g et h CP);
+g) le blanchiment d'argent (art. 305bis CP);
+h) l'inobservation de la législation sur les étrangers et de la législation sociale.
+Art. 14 2,4 Obligation d'annonce
 1
 
 Toute personne s'adonnant à la prostitution ou désireuse de s'y adonner est
-tenue de s'annoncer sans délai à la police cantonale. A défaut, celle-ci peut
-exiger les données de la part de la personne concernée et les enregistrer. La
-police municipale signale à la police cantonale toute personne s'adonnant à la
-prostitution.
+tenue de s'annoncer sans délai à la police cantonale.
 2
-Le Conseil d'Etat définit le contenu de cette annonce dans un règlement.
-Art. 15 2 Traitement des données: a) principe
-Le traitement des données s'opère conformément à la présente loi sous réserve
-des dispositions spécifiques prévues ci-après.
+L'obligation d'annonce est régie par la législation sur la prostitution.
+Art. 15 2,4 Traitement des données: a) principe
+Le traitement des données s'opère conformément à la présente loi,
+subsidiairement conformément à la loi sur la prostitution, sous réserve des
+dispositions spécifiques prévues ci-après.
 Art. 16 2
 
 b) enregistrement
@@ -364,23 +359,22 @@ concernant dans la mesure où ces personnes sont soupçonnées de se livrer
 aux activités délictueuses au sens de l'article 13 alinéa 2 de la présente loi,
 d'y être impliquées, d'y participer ou d'en retirer bénéfice.
 2
-Est considérée comme s'adonnant à la prostitution toute personne qui consent
-à un acte d'ordre sexuel contre de l'argent ou d'autres avantages matériels.
-Art. 17 2
+Abrogé.4
+Art. 17 2,4 c) protection des données
 1
 
-c) protection des données
-
-Les données concernant les personnes s'adonnant à la prostitution doivent
-être adéquates, pertinentes, exactes, complètes et non excessives par rapport
-aux finalités pour lesquelles elles sont enregistrées.
+Les données contenues dans le système d'information doivent être adéquates,
+pertinentes, exactes, complètes et non excessives par rapport aux finalités pour
+lesquelles elles sont enregistrées.
+2
+Les données au sens de l'article 16 alinéa 1 lettre b de la présente loi ne
+doivent être utilisées que dans le cadre de la prévention et de la répression des
+infractions mentionnées à l'article 13 alinéa 2 de la présente loi.
 
 312.1
--7Elles ne doivent être utilisées que dans le cadre de la prévention et de la
-répression des infractions mentionnées à l'article 13 alinéa 2 de la présente loi.
-2
+-7Art. 18
 
-Art. 18 2
+2
 
 d) conservation
 
@@ -422,9 +416,7 @@ Ainsi adoptée en seconds débats en séance du Grand Conseil à Sion, le 28 jui
 1984.
 Le président du Grand Conseil: R. Gertschen
 Les secrétaires: A. Burrin, P. Amherd
-
-312.1
--8Intitulé et modifications
+Intitulé et modifications
 L concernant les dossiers de police
 judiciaire du 28 juin 1984
 1
@@ -437,9 +429,6 @@ modification du 9 octobre 2003: n.: art.
 3
 modification du 11 février 2009: n.t.: art. 3a,
 5, 10
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 1984, 23
@@ -459,3 +448,17 @@ BO No 43/2003
 BO No 13/2009
 
 1.1.2011
+
+312.1
+-84
+
+Modification (Loi sur la prostitution du 12
+mars 2015, art. 34)
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Powered by TCPDF (www.tcpdf.org)
+
+BO No 14/2015; BO
+No 40/2015
+
+01.01.2016
