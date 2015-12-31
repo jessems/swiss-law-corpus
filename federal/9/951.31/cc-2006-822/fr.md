@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (Loi sur les placements collectifs, LPCC)"
 short: "LPCC"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20150701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux*
 951.31
 
 (Loi sur les placements collectifs, LPCC)
-du 23 juin 2006 (Etat le 1er juillet 2015)
+du 23 juin 2006 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 98, al. 1 et 2, et 122, al. 1, de la Constitution1,
@@ -1598,17 +1598,17 @@ il est garanti que les courtiers prinipaux ou les autorités de surveillance
 étrangères responsables des courtiers principaux fournissent à la FINMA
 tout renseignement et document utile à l’exécution de sa tâche.
 
-Art. 45
+Art. 4576
 
-Relation avec la loi sur les bourses
+Relation avec la loi sur l’infrastructure des marchés financiers
 
-Les dispositions de la loi du 24 mars 1995 sur les bourses (LBVM)76 concernant les
-offres publiques d’acquisition (art. 22 ss LBVM) ne sont pas applicables à la
-SICAV.
+Les dispositions concernant les offres publiques d’acquisition (art. 125 à 141 de la L
+du 19 juin 2015 sur l’infrastructure des marchés financiers77) ne sont pas applicables
+à la SICAV.
 
 Section 2
 
-Droits et obligations des actionnaires77
+Droits et obligations des actionnaires78
 
 Art. 46
 
@@ -1623,37 +1623,36 @@ faire représenter par un tiers. Pour autant que les statuts n’en disposent pa
 3 La SICAV tient un registre des actionnaires entrepreneurs, dans lequel sont inscrits
 
 leur nom et adresse. Par ailleurs, elle tient une liste des ayants droit économiques des
-actions d’actionnaires entrepreneurs selon l’art. 697l du code des obligations78.79
+actions d’actionnaires entrepreneurs selon l’art. 697l du code des obligations79.80
 4 Les statuts peuvent prévoir pour les actionnaires entrepreneurs et les actionnaires
 investisseurs de SICAV autogérées ou à gestion externe le droit à au moins un siège
-dans le conseil d’administration.80
+dans le conseil d’administration.81
 
-Art. 46a81
+Art. 46a82
 
 Obligation d’annoncer des actionnaires entrepreneurs
 
 1 Les actionnaires entrepreneurs dont les actions ne sont pas cotées en bourse sont
 
-soumis à l’obligation d’annoncer prévue à l’art. 697j du code des obligations82.
-2 Les
-
-conséquences du non-respect de l’obligation d’annoncer sont réglées à
-l’art. 697m du code des obligations.
+soumis à l’obligation d’annoncer prévue à l’art. 697j du code des obligations83.
 
 76
 77
-
 78
+
 79
-
 80
-81
 
+81
 82
+
+83
 
 22
 
-RS 954.1
+Nouvelle teneur selon le ch. 9 de l’annexe à la L du 19 juin 2015 sur l’intrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 958.1
 Nouvelle teneur selon le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des
 recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
 1er juil. 2015 (RO 2015 1389; FF 2014 585).
@@ -1669,9 +1668,13 @@ RS 220
 
 L sur les placements collectifs
 
-Art. 4783
-
 951.31
+
+2 Les
+
+conséquences du non-respect de l’obligation d’annoncer sont réglées à
+l’art. 697m du code des obligations.
+Art. 4784
 
 Droit de vote
 
@@ -1683,7 +1686,7 @@ Art. 48
 
 Droits de contrôle
 
-Les dispositions du code des obligations84 sur le droit de contrôle de l’actionnaire
+Les dispositions du code des obligations85 sur le droit de contrôle de l’actionnaire
 sont applicables aux droits de contrôle, pour autant que la présente loi n’en dispose
 pas autrement.
 Art. 49
@@ -1706,8 +1709,8 @@ Assemblée générale
 clôture de l’exercice.
 3 Dans la mesure où le Conseil fédéral n’en dispose pas autrement, les dispositions
 
-du code des obligations85 concernant l’assemblée générale de la société anonyme
-sont par ailleurs applicables.86
+du code des obligations86 concernant l’assemblée générale de la société anonyme
+sont par ailleurs applicables.87
 Art. 51
 
 Conseil d’administration
@@ -1719,17 +1722,12 @@ membres au plus.
 
 affaires ou la représentation à certains de ses membres ou à des tiers, entièrement ou
 partiellement, conformément à son règlement d’organisation.
-3 Les personnes à la tête de la SICAV doivent être indépendantes de la banque
-
-dépositaire et réciproquement.
-4 Le conseil d’administration établit le prospectus ainsi que les Informations clés
-
-pour l’investisseur ou le prospectus simplifié.87
-83
 
 84
+
 85
 86
+87
 
 Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
@@ -1746,12 +1744,18 @@ FF 2006 2741).
 
 Instituts de crédit
 
+3 Les personnes à la tête de la SICAV doivent être indépendantes de la banque
+
+dépositaire et réciproquement.
+4 Le conseil d’administration établit le prospectus ainsi que les Informations clés
+
+pour l’investisseur ou le prospectus simplifié.88
 5 L’administration ne peut être déléguée qu’à une direction autorisée au sens des
 
 art. 28 ss.
 6 Dans la mesure où le Conseil fédéral n’en dispose pas autrement, les dispositions
 
-du code des obligations88 concernant le conseil d’administration de la société anonyme sont par ailleurs applicables.89
+du code des obligations89 concernant le conseil d’administration de la société anonyme sont par ailleurs applicables.90
 Art. 52
 
 Société d’audit
@@ -1759,8 +1763,8 @@ Société d’audit
 La SICAV désigne une société d’audit (art. 126 ss).
 
 Chapitre 3
-Types de placements collectifs ouverts et prescriptions en
-matière de placement
+Types de placements collectifs ouverts et prescriptions en matière
+de placement
 Section 1
 Fonds en valeurs mobilières
 Art. 53
@@ -1788,25 +1792,14 @@ Techniques de placement
 1 La direction et la SICAV peuvent utiliser aux fins d’une gestion efficace les tech-
 
 niques de placement suivantes:
-
-87
+a.
 88
 89
+90
 
 24
 
-a.
-
 le prêt de valeurs mobilières;
-
-b.
-
-les opérations de prise ou de mise en pension;
-
-c.
-
-l’emprunt à titre temporaire et jusqu’à concurrence d’un pourcentage déterminé;
-
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 RS 220
@@ -1816,9 +1809,17 @@ FF 2006 2741).
 
 L sur les placements collectifs
 
-d.
-
 951.31
+
+b.
+
+les opérations de prise ou de mise en pension;
+
+c.
+
+l’emprunt à titre temporaire et jusqu’à concurrence d’un pourcentage déterminé;
+
+d.
 
 la mise en gage ou la mise en garantie jusqu’à concurrence d’un pourcentage
 déterminé.
@@ -1879,7 +1880,13 @@ Définition
 
 Les fonds immobiliers sont des placements collectifs ouverts qui investissent leurs
 avoirs dans des valeurs immobilières.
+
+25
+
+951.31
 Art. 59
+
+Instituts de crédit
 
 Placements autorisés
 
@@ -1888,11 +1895,6 @@ Placements autorisés
 a.
 
 dans des immeubles et leurs accessoires;
-25
-
-951.31
-
-Instituts de crédit
 
 b.
 
@@ -1948,29 +1950,25 @@ immobilières du fonds immobilier ou en céder à ce dernier.
 
 neurs, de leurs mandataires ou des personnes physiques ou morales qui leur sont
 proches, ni leur en céder.
-4 La FINMA peut, dans l’intérêt des investisseurs et pour de justes motifs, accorder
-
-des dérogations à l’interdiction d’effectuer des transactions avec des personnes
-visées aux al. 2 et 3. Le Conseil fédéral règle les critères de dérogation.90
-90
 
 26
 
-Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 585; FF 2012 3383).
-
 L sur les placements collectifs
 
-Art. 64
-
 951.31
+
+4 La FINMA peut, dans l’intérêt des investisseurs et pour de justes motifs, accorder
+
+des dérogations à l’interdiction d’effectuer des transactions avec des personnes
+visées aux al. 2 et 3. Le Conseil fédéral règle les critères de dérogation.91
+Art. 64
 
 Experts chargés des estimations
 
 1 La direction et la SICAV mandatent au moins deux personnes physiques ou une
 
 personne morale en qualité d’experts chargés des estimations. Le mandat est soumis
-à l’approbation de la FINMA.91
+à l’approbation de la FINMA.92
 2 L’approbation est accordée lorsque les experts:
 
 a.
@@ -1981,13 +1979,13 @@ b.
 
 sont indépendants;
 
-c.92 …
+c.93 …
 3 Les experts chargés des estimations doivent exercer leur tâche avec le soin d’un
 
 expert sérieux et qualifié.
 4 La FINMA peut subordonner son approbation à la conclusion d’une assurance
 
-responsabilité professionnelle ou à l’apport de garanties financières.93
+responsabilité professionnelle ou à l’apport de garanties financières.94
 5 Elle peut imposer d’autres exigences aux experts chargés des estimations et définir
 
 les méthodes d’estimation.
@@ -2015,16 +2013,13 @@ anciens investisseurs.
 2 Les investisseurs peuvent demander le remboursement de leurs parts pour la fin
 
 d’un exercice annuel moyennant un préavis de douze mois.
-Art. 67
-
-Négoce des parts
-
-La direction et la SICAV assurent par l’intermédiaire d’une banque ou d’un négociant en valeurs mobilières le négoce régulier en bourse ou hors bourse des parts du
-fonds immobilier.
 91
 92
 93
+94
 
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 585; FF 2012 3383).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 585;
@@ -2037,6 +2032,13 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 951.31
 
 Instituts de crédit
+
+Art. 67
+
+Négoce des parts
+
+La direction et la SICAV assurent par l’intermédiaire d’une banque ou d’un négociant en valeurs mobilières le négoce régulier en bourse ou hors bourse des parts du
+fonds immobilier.
 
 Section 3
 
@@ -2101,6 +2103,13 @@ un profil de risque typique des placements alternatifs.
 
 né par rapport à la fortune nette du fonds. Le Conseil fédéral fixe le pourcentage. La
 FINMA règle les modalités.
+
+28
+
+L sur les placements collectifs
+
+951.31
+
 3 Les risques particuliers liés aux placements alternatifs doivent être mentionnés
 
 dans la dénomination, le prospectus et la publicité.
@@ -2110,12 +2119,6 @@ conclusion du contrat ou la souscription.
 5 La FINMA peut autoriser des instituts spécialisés dans ce type de transactions
 
 («Prime Broker») et soumis à surveillance à fournir les prestations de service liées à
-28
-
-L sur les placements collectifs
-
-951.31
-
 l’exécution des transactions de fonds en investissements alternatifs effectuant des
 placements directs. Elle peut définir les contrôles que la direction ou la SICAV
 doivent effectuer.
@@ -2132,8 +2135,8 @@ Organisation
 
 1 La banque dépositaire est une banque au sens de la loi du 8 novembre 1934 sur les
 
-banques94 et dispose d’une organisation adaptée à son activité de banque dépositaire
-de placements collectifs.95
+banques95 et dispose d’une organisation adaptée à son activité de banque dépositaire
+de placements collectifs.96
 2 Outre les personnes responsables de la gestion, toutes les personnes exerçant des
 
 tâches relevant de la banque dépositaire doivent remplir les conditions fixées à
@@ -2148,34 +2151,21 @@ parts de fonds et gère le trafic des paiements.
 2 Elle peut confier la garde de la fortune collective à un tiers ou à un dépositaire
 
 central de titres en Suisse ou à l’étranger pour autant qu’une garde appropriée soit
-assurée. L’investisseur doit être averti des risques liés à cette délégation de compétences par le biais du prospectus.96
+assurée. L’investisseur doit être averti des risques liés à cette délégation de compétences par le biais du prospectus.97
 2bis Pour ce qui est des instruments financiers, leur garde ne peut être confiée au sens
 
 de l’al. 2 qu’à un tiers ou à un dépositaire central de titres soumis à la surveillance.
 Fait exception à cette règle la garde impérative en un lieu où la délégation à un tiers
 ou à un dépositaire central de titres soumis à la surveillance est impossible, notamment en raison de prescriptions légales contraignantes ou des modalités du produit
-de placement. L’investisseur doit être averti de la garde par un tiers ou par un dépositaire central de titres non soumis à la surveillance par le biais de la documentation
-relative au produit.97
-3 La banque dépositaire veille à ce que la direction ou la SICAV respectent la loi et
+de placement. L’investisseur doit être averti de la garde par un tiers ou par un dépo-
 
-le règlement. Elle vérifie que:98
-a.
-
-94
 95
 96
 97
-98
 
-le calcul de la valeur nette d’inventaire ainsi que des prix d’émission et de
-rachat des parts est conforme à la loi et au règlement;
 RS 952.0
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 585; FF 2012 3383).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 
@@ -2184,6 +2174,16 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 951.31
 
 Instituts de crédit
+
+sitaire central de titres non soumis à la surveillance par le biais de la documentation
+relative au produit.98
+3 La banque dépositaire veille à ce que la direction ou la SICAV respectent la loi et
+
+le règlement. Elle vérifie que:99
+a.
+
+le calcul de la valeur nette d’inventaire ainsi que des prix d’émission et de
+rachat des parts est conforme à la loi et au règlement;
 
 b.
 
@@ -2196,7 +2196,7 @@ le résultat est utilisé conformément au règlement.
 4 Le Conseil fédéral règle les exigences applicables aux activités de la banque dépo-
 
 sitaire et peut émettre des exigences afin de protéger les placements en valeurs
-mobilières.99
+mobilières.100
 Art. 74
 
 Changement de banque dépositaire
@@ -2211,7 +2211,7 @@ au changement de banque dépositaire pour les fonds de placement.
 
 Section 2
 Prospectus, informations clés pour l’investisseur et
-prospectus simplifié100
+prospectus simplifié101
 Art. 75
 
 Prospectus
@@ -2225,8 +2225,26 @@ séparément n’a pas été communiqué avant la conclusion du contrat ou la so
 devant figurer dans le prospectus.
 3 Le prospectus doit être remis gratuitement à toute personne qui le demande avant
 
-la souscription ou la conclusion du contrat.101
-Art. 76102
+la souscription ou la conclusion du contrat.102
+98
+
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 585; FF 2012 3383).
+99
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+100 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 585; FF 2012 3383).
+101 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+
+30
+
+L sur les placements collectifs
+
+Art. 76103
+
+951.31
 
 Informations clés pour l’investisseur et prospectus simplifié
 
@@ -2234,24 +2252,6 @@ Informations clés pour l’investisseur et prospectus simplifié
 
 publient les Informations clés pour l’investisseur; les fonds immobiliers publient un
 prospectus simplifié.
-
-99
-
-Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 585; FF 2012 3383).
-100 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-101 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-102 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er juin 2013 (RO 2013 585; FF 2012 3383).
-
-30
-
-L sur les placements collectifs
-
-951.31
-
 2 Les informations clés pour l’investisseur précisent les principales caractéristiques
 
 du placement collectif concerné. Elles doivent permettre à l’investisseur d’évaluer le
@@ -2268,7 +2268,7 @@ indications en tenant compte des développements internationaux.
 remis gratuitement à toute personne qui le demande avant la souscription ou la
 conclusion du contrat.
 
-Art. 77103
+Art. 77104
 
 Dispositions communes
 
@@ -2302,6 +2302,21 @@ b.
 dans le cas d’une SICAV, à raison des actions acquises, une participation à
 la société et au bénéfice résultant de son bilan.
 
+102
+
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+103 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er juin 2013 (RO 2013 585; FF 2012 3383).
+104 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er juin 2013 (RO 2013 585; FF 2012 3383).
+
+31
+
+951.31
+
+Instituts de crédit
+
 2 L’investisseur peut en principe demander en tout temps le rachat de ses parts et
 
 leur remboursement en espèces. Le cas échéant, il restitue les certificats, qui seront
@@ -2312,21 +2327,9 @@ classes de parts.
 4 La FINMA peut accorder des dérogations à l’obligation de payer et de racheter les
 
 parts en espèces.
-
-103
-
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er juin 2013 (RO 2013 585; FF 2012 3383).
-
-31
-
-951.31
-
-Instituts de crédit
-
 5 Dans le cas de placements collectifs à compartiments, les art. 93, al. 2, et 94, al. 2,
-s’appliquent aux droits patrimoniaux.
 
+s’appliquent aux droits patrimoniaux.
 Art. 79
 
 Restrictions du droit de demander le rachat en tout temps
@@ -2377,6 +2380,12 @@ Calcul et publication de la valeur nette d’inventaire
 
 valeur vénale à la fin de l’exercice annuel et chaque jour où des parts sont émises ou
 rachetées.
+32
+
+L sur les placements collectifs
+
+951.31
+
 2 La valeur nette d’inventaire d’une part résulte de la valeur vénale des placements,
 
 dont sont soustraits les éventuels engagements, divisée par le nombre de parts en
@@ -2386,12 +2395,6 @@ circulation.
 valeurs nettes d’inventaire autre que celui prévu à l’al. 2, pour autant que celui-ci
 corresponde à des normes internationales et que le but protecteur de la loi ne soit pas
 compromis.
-32
-
-L sur les placements collectifs
-
-951.31
-
 4 La direction et la SICAV publient les valeurs nettes d’inventaire à intervalles
 
 réguliers.
@@ -2406,7 +2409,7 @@ de calcul de la valeur nette d’inventaire des parts.
 
 opérations déterminées de la direction ou de la SICAV, tel que l’exercice des droits
 découlant de la qualité de sociétaire ou de créancier, ou sur la gestion des risques,
-celles-ci leur donnent en tout temps les renseignements demandés.104
+celles-ci leur donnent en tout temps les renseignements demandés.105
 3 Les investisseurs peuvent demander au tribunal du siège de la direction ou de la
 
 SICAV que la société d’audit ou un autre expert examine les faits qui nécessitent
@@ -2436,7 +2439,7 @@ les investisseurs ne peuvent plus intenter d’action individuelle.
 
 n’en soit décidé autrement par jugement.
 
-104
+105
 
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
@@ -2455,7 +2458,7 @@ Obligation de tenir une comptabilité
 
 Une comptabilité séparée doit être tenue pour chaque placement collectif ouvert.
 Pour autant que la présente loi ou les dispositions d’exécution n’en disposent pas
-autrement, les art. 662 ss du code des obligations105 sont applicables.
+autrement, les art. 662 ss du code des obligations106 sont applicables.
 Art. 88
 
 Evaluation de la valeur vénale
@@ -2475,7 +2478,7 @@ Rapport annuel et rapport semestriel
 
 de quatre mois à compter de la fin de l’exercice comptable; il contient notamment:
 
-105
+106
 
 34
 
@@ -2514,7 +2517,7 @@ particulière, notamment:
 1. les modifications du règlement du fonds,
 2. les questions essentielles relevant de l’interprétation de la loi et du règlement du fonds,
 3. le changement de direction ou de banque dépositaire,
-4.106 les changements de personnes à la tête de la direction, de la SICAV ou
+4.107 les changements de personnes à la tête de la direction, de la SICAV ou
 du gestionnaire de placements collectifs,
 
 RS 220. Actuellement «les art. 957 ss CO».
@@ -2581,7 +2584,7 @@ Définition
 Chaque compartiment d’un placement collectif ouvert divisé en compartiments
 (fonds ombrelle) constitue un placement collectif en soi et a une valeur nette
 d’inventaire propre.
-106
+107
 
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
@@ -2612,14 +2615,14 @@ détient des actions.
 
 indiquer dans ses contrats avec des tiers la limitation de responsabilité entre les
 compartiments. Si la limitation de responsabilité n’est pas divulguée, la SICAV
-répond sur sa fortune totale. Les art. 55 et 100, al. 1, du code des obligations107 sont
+répond sur sa fortune totale. Les art. 55 et 100, al. 1, du code des obligations108 sont
 réservés.
 
 Section 6
 
 Restructuration et dissolution
 
-Art. 95108
+Art. 95109
 
 Restructuration
 
@@ -2636,7 +2639,7 @@ la transformation d’un placement collectif en une autre forme juridique;
 c.
 
 pour les SICAV: le transfert de patrimoine au sens des art. 69 à 77 de la loi
-du 3 octobre 2003 sur la fusion109.
+du 3 octobre 2003 sur la fusion110.
 
 2 Une restructuration selon l’al. 1, let. b et c, ne peut être inscrite au registre du
 
@@ -2647,8 +2650,8 @@ Dissolution
 
 1 Le fonds de placement est dissous:
 
-107
 108
+109
 
 a.
 
@@ -2669,7 +2672,7 @@ par décision de la FINMA:
 RS 220
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
-109 RS 221.301
+110 RS 221.301
 
 36
 
@@ -2716,7 +2719,7 @@ produit de la liquidation.
 3 Les actionnaires investisseurs d’une SICAV ont droit à une part proportionnelle du
 
 résultat de la liquidation. Les actionnaires entrepreneurs sont colloqués en deuxième
-rang. Au surplus, les art. 737 ss du code des obligations110 sont applicables.
+rang. Au surplus, les art. 737 ss du code des obligations111 sont applicables.
 
 Titre 3
 Chapitre 1
@@ -2736,8 +2739,8 @@ exclusif est le placement collectif. Au moins un associé est indéfiniment resp
 siège en Suisse. Ils ne peuvent être actifs en cette qualité que dans une seule société
 en commandite de placements collectifs.
 2bis Les conditions d’autorisation mentionnées à l’art. 14 s’appliquent par analogie
-aux associés indéfiniment responsables.111
-110
+aux associés indéfiniment responsables.112
+111
 
 RS 220
 
@@ -2754,7 +2757,7 @@ Art. 99
 Relation avec le code des obligations
 
 Pour autant que la présente loi n’en dispose pas autrement, les dispositions du code
-des obligations112 relatives à la société en commandite sont applicables.
+des obligations113 relatives à la société en commandite sont applicables.
 Art. 100
 
 Registre du commerce
@@ -2764,7 +2767,7 @@ Registre du commerce
 
 associés indéfiniment responsables auprès du registre du commerce ou lui être
 remise par écrit, munie des signatures dûment légalisées.
-Art. 101113
+Art. 101114
 
 Raison sociale
 
@@ -2820,12 +2823,12 @@ le recours à un service de dépôts et à un service de paiement.
 2 Le contrat de société est passé en la forme écrite.
 3 Le prospectus précise notamment les informations visées à l’al. 1, let. h.
 
-111
+112
 
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
 (RO 2013 585; FF 2012 3383).
-112 RS 220
-113 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+113 RS 220
+114 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 
 38
@@ -2862,7 +2865,7 @@ Entrée et sortie des commanditaires
 1 Pour autant que le contrat de société le prévoie, l’associé indéfiniment responsable
 
 peut décider de l’entrée et de la sortie de commanditaires.
-2 Les dispositions du code des obligations114 relatives à l’exclusion des associés
+2 Les dispositions du code des obligations115 relatives à l’exclusion des associés
 
 dans la société en commandite sont réservées.
 3 Le Conseil fédéral peut exiger des exclusions forcées. Elles sont réglées à l’art. 82.
@@ -2897,7 +2900,7 @@ Art. 109
 Dissolution
 
 La société est dissoute:
-114
+115
 
 RS 220
 
@@ -2928,12 +2931,12 @@ Art. 110
 Définition
 
 La société d’investissement à capital fixe (SICAF) est une société anonyme au sens
-du code des obligations115 (art. 620 ss CO):
+du code des obligations116 (art. 620 ss CO):
 a.
 
 dont le but unique est le placement collectif;
 
-b.116 dont les actionnaires ne sont pas nécessairement des actionnaires qualifiés au
+b.117 dont les actionnaires ne sont pas nécessairement des actionnaires qualifiés au
 sens de l’art. 10, al. 3;
 c.
 
@@ -2941,7 +2944,7 @@ qui n’est pas cotée à une bourse suisse.
 
 2 Un rapport approprié doit être maintenu entre les fonds propres et la fortune totale
 
-de la SICAF. Le Conseil fédéral définit ce rapport.117
+de la SICAF. Le Conseil fédéral définit ce rapport.118
 Art. 111
 
 Raison sociale
@@ -2949,7 +2952,7 @@ Raison sociale
 1 La raison sociale de la société doit contenir la désignation de sa forme juridique ou
 
 de son abréviation (SICAF).
-2 Au surplus, les dispositions du code des obligations118 sur la raison sociale de la
+2 Au surplus, les dispositions du code des obligations119 sur la raison sociale de la
 
 société anonyme sont applicables.
 Art. 112
@@ -2957,7 +2960,7 @@ Art. 112
 Relation avec le code des obligations
 
 Pour autant que la présente loi n’en dispose pas autrement, les dispositions du code
-des obligations119 sur la société anonyme sont applicables.
+des obligations120 sur la société anonyme sont applicables.
 Art. 113
 
 Actions
@@ -2965,26 +2968,26 @@ Actions
 1 Les actions sont entièrement libérées.
 2 L’émission d’actions à droit de vote privilégié, de bons de participation, de bons de
 
-jouissance et d’actions privilégiées est interdite.120
+jouissance et d’actions privilégiées est interdite.121
 3 Le Conseil fédéral peut exiger le rachat forcé. Celui-ci est réglé à l’art. 82.
 
-115
 116
 117
+118
 
 RS 220
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
 (RO 2013 585; FF 2012 3383).
-118 RS 220
 119 RS 220
-120 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+120 RS 220
+121 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
 40
 
 L sur les placements collectifs
 
-Art. 114121
+Art. 114122
 
 951.31
 
@@ -3046,7 +3049,7 @@ d’inventaire par la société elle-même ou par une société qui lui est proc
 2 On entend par placements collectifs étrangers fermés les sociétés et les fortunes
 
 analogues dont le siège et l’administration principale sont établis à l’étranger, qui
-121
+122
 
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
@@ -3066,12 +3069,12 @@ Obligation d’obtenir une approbation
 
 en Suisse ou à partir de la Suisse, requiert l’approbation préalable de la FINMA. Le
 représentant présente à la FINMA les documents déterminants tels que le prospectus
-de vente, les statuts ou le contrat.122
-2 L’approbation est accordée aux conditions suivantes:123
+de vente, les statuts ou le contrat.123
+2 L’approbation est accordée aux conditions suivantes:124
 
-a.124 le placement collectif, la direction ou la société, le gestionnaire de placements collectifs et le dépositaire sont soumis à une surveillance de l’Etat
+a.125 le placement collectif, la direction ou la société, le gestionnaire de placements collectifs et le dépositaire sont soumis à une surveillance de l’Etat
 visant la protection des investisseurs;
-b.125 la direction ou la société ainsi que le dépositaire sont soumis à une réglementation équivalente aux dispositions de la présente loi au regard de
+b.126 la direction ou la société ainsi que le dépositaire sont soumis à une réglementation équivalente aux dispositions de la présente loi au regard de
 l’organisation, des droits des investisseurs et de la politique de placement;
 c.
 
@@ -3081,11 +3084,11 @@ d.
 
 un représentant et un service de paiement ont été désignés pour les parts distribuées en Suisse;
 
-e.126 une convention de coopération et d’échange de renseignements a été conclue
+e.127 une convention de coopération et d’échange de renseignements a été conclue
 entre la FINMA et les autorités de surveillance étrangères concernées par la
 distribution.
 2bis Le représentant et le service de paiement ne peuvent mettre un terme à leur
-mandat qu’avec l’approbation préalable de la FINMA.127
+mandat qu’avec l’approbation préalable de la FINMA.128
 3 Le Conseil fédéral peut prévoir une procédure d’approbation simplifiée et accélé-
 
 rée pour les placements collectifs étrangers, pour autant qu’ils aient été approuvés
@@ -3093,14 +3096,14 @@ par une autorité de surveillance étrangère et que la réciprocité soit garan
 4 Les placements collectifs étrangers qui sont uniquement distribués à des investis-
 
 seurs qualifiés n’ont pas besoin d’approbation, mais doivent en tout temps remplir
-les conditions figurant à l’al. 2, let. c et d.128
-122
+les conditions figurant à l’al. 2, let. c et d.129
 123
 124
 125
 126
 127
 128
+129
 
 42
 
@@ -3129,7 +3132,7 @@ Service de paiement
 
 1 Le service de paiement est assuré par une banque au sens de la loi du 8 novembre
 
-1934 sur les banques129.
+1934 sur les banques130.
 2 Les investisseurs peuvent exiger l’émission ou le rachat des parts auprès du service
 
 de paiement.
@@ -3153,7 +3156,7 @@ Mandat
 1 Les placements collectifs étrangers ne peuvent être distribués en Suisse ou à partir
 
 de la Suisse que si la direction ou la société a mandaté au préalable un représentant
-chargé d’assumer les obligations prévues à l’art. 124. L’art. 122 est réservé.130
+chargé d’assumer les obligations prévues à l’art. 124. L’art. 122 est réservé.131
 2 La direction et la société s’engagent à fournir au représentant toutes les informa-
 
 tions nécessaires à l’exécution de ses tâches.
@@ -3180,8 +3183,8 @@ Suisse est au siège du représentant.
 
 dissolution du placement collectif étranger.
 
-129
 130
+131
 
 RS 952.0
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
@@ -3196,7 +3199,7 @@ Instituts de crédit
 Titre 5
 Chapitre 1
 
-Audit131 et surveillance
+Audit132 et surveillance
 Audit
 
 Art. 126
@@ -3206,7 +3209,7 @@ Mandat
 1 Les personnes énoncées ci-après chargent une société d’audit agréée par l’Autorité
 
 fédérale de surveillance en matière de révision selon l’art. 9a, al. 1, de la loi du
-16 décembre 2005 sur la surveillance de la révision132 de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers133:134
+16 décembre 2005 sur la surveillance de la révision133 de procéder à un audit conformément à l’art. 24 de la loi du 22 juin 2007 sur la surveillance des marchés financiers134:135
 a.
 
 la direction pour elle-même et pour les fonds de placement qu’elle administre;
@@ -3231,7 +3234,7 @@ f.
 
 le représentant de placements collectifs étrangers.
 
-2 …135
+2 …136
 3 Doivent être révisés par la même société d’audit:
 
 a.
@@ -3248,17 +3251,17 @@ al. 5.
 
 toutes les sociétés immobilières appartenant aux fonds immobiliers ou aux sociétés
 d’investissement immobilier doivent faire réviser leurs comptes annuels et, le cas
-échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’Etat selon les principes du contrôle ordinaire du code des obligations136.137
-
-131
+échéant, leurs comptes de groupe par une entreprise de révision soumise à la surveillance de l’Etat selon les principes du contrôle ordinaire du code des obligations137.138
 
 132
+
 133
 134
-
 135
+
 136
 137
+138
 
 44
 
@@ -3283,9 +3286,9 @@ L sur les placements collectifs
 6 Le Conseil fédéral règle les modalités. Il peut autoriser la FINMA à édicter des
 
 dispositions d’exécution dans des domaines de portée restreinte, notamment ceux de
-nature particulièrement technique.138
-Art. 127 à 129139
-Art. 130140
+nature particulièrement technique.139
+Art. 127 à 129140
+Art. 130141
 
 Obligation d’informer
 
@@ -3297,13 +3300,13 @@ renseignements nécessaires à l’audit.
 2 La société d’audit de la banque dépositaire collabore avec la société d’audit des
 
 autres titulaires.
-Art. 131141
+Art. 131142
 
 Chapitre 2
 
 Surveillance
 
-Art. 132142
+Art. 132143
 
 Surveillance
 
@@ -3315,14 +3318,14 @@ réglementaires.
 
 commerciale.
 
-138
-
 139
 
 140
 
 141
+
 142
+143
 
 Introduit par le ch. 4 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
@@ -3341,7 +3344,7 @@ FF 2006 2741).
 45
 
 951.31
-Art. 133143
+Art. 133144
 
 Instituts de crédit
 
@@ -3349,8 +3352,8 @@ Instruments de surveillance
 
 1 Les instruments de surveillance visés aux art. 30 à 37 de la loi du 22 juin 2007 sur
 
-la surveillance des marchés financiers144 sont applicables par analogie aux violations
-des dispositions contractuelles, statutaires et réglementaires.145
+la surveillance des marchés financiers145 sont applicables par analogie aux violations
+des dispositions contractuelles, statutaires et réglementaires.146
 2 L’art. 37 de la loi du 22 juin 2007 sur la surveillance des marchés financiers
 
 s’applique par analogie aux dispositions régissant l’approbation au sens de la présente loi.
@@ -3360,7 +3363,7 @@ titulaires à fournir des sûretés.
 4 Si, en dépit d’une mise en demeure, une décision exécutoire de la FINMA n’est
 
 pas respectée dans le délai fixé, celle-ci peut, aux frais de la partie défaillante, prendre elle-même les mesures prescrites.
-Art. 134146
+Art. 134147
 
 Liquidation
 
@@ -3388,15 +3391,15 @@ d’investissement immobilier.
 
 mobilier ou par la société d’investissement immobilier.
 
-143
+144
 
 Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
-144 RS 956.1
-145 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+145 RS 956.1
+146 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
-146 Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+147 Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 
@@ -3404,7 +3407,7 @@ FF 2006 2741).
 
 L sur les placements collectifs
 
-Art. 137147
+Art. 137148
 
 951.31
 
@@ -3414,32 +3417,31 @@ Ouverture de la faillite
 
 l’art. 13, al. 2, let. a à d ou f, ne soit surendetté ou qu’il n’ait des problèmes de
 liquidité importants, la FINMA, à défaut de perspectives d’assainissement ou si
-l’assainissement a échoué, retire l’autorisation, prononce la faillite et la publie.148
+l’assainissement a échoué, retire l’autorisation, prononce la faillite et la publie.149
 2 Les dispositions relatives à la procédure concordataire (art. 293 à 336 de la loi
 
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP149), à
-l’ajournement de la faillite des sociétés anonymes (art. 725 et 725a CO150) ainsi qu’à
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite, LP150), à
+l’ajournement de la faillite des sociétés anonymes (art. 725 et 725a CO151) ainsi qu’à
 l’obligation d’aviser le juge (art. 728c, al. 3, CO) ne s’appliquent pas aux titulaires
 d’une autorisation visés à l’al. 1.
 3 La FINMA nomme un ou plusieurs liquidateurs de la faillite. Ceux-ci sont soumis
 
-à sa surveillance et lui font rapport à sa demande.151
-Art. 138152
+à sa surveillance et lui font rapport à sa demande.152
+Art. 138153
 
 Effets et procédure
 
 1 La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des
 
-art. 197 à 220 LP153.
+art. 197 à 220 LP154.
 2 Sous réserve des art. 138a à 138c, la faillite est exécutée selon les règles prescrites
 
 aux art. 221 à 270 LP.
 3 La FINMA peut prendre des décisions et des mesures dérogeant à ces règles.
 
-Art. 138a154
+Art. 138a155
 
-Assemblée des créanciers et commission
-de surveillance
+Assemblée des créanciers et commission de surveillance
 
 1 Le liquidateur de la faillite peut proposer à la FINMA d’adopter les mesures sui-
 
@@ -3458,7 +3460,7 @@ ses compétences.
 
 ou une commission de surveillance peut être constituée pour chaque compartiment.
 3 La FINMA n’est pas liée par les propositions du liquidateur de la faillite.
-147
+
 148
 149
 150
@@ -3466,6 +3468,7 @@ ou une commission de surveillance peut être constituée pour chaque compartimen
 152
 153
 154
+155
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 18 mars 2011 (Garantie des dépôts), en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
@@ -3483,7 +3486,7 @@ Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 
 47
 
 951.31
-Art. 138b155
+Art. 138b156
 
 Instituts de crédit
 
@@ -3495,14 +3498,26 @@ FINMA.
 3 La FINMA prend les mesures nécessaires pour clore la procédure. Elle publie sa
 
 décision.
-Art. 138c156
+Art. 138c157
 
 Procédures d’insolvabilité étrangères
 
-Les art. 37f et 37g de la loi du 8 novembre 1934 sur les banques157 s’appliquent par
+Les art. 37f et 37g de la loi du 8 novembre 1934 sur les banques158 s’appliquent par
 analogie à la reconnaissance des décisions de faillite et des mesures d’insolvabilité
 étrangères, ainsi qu’à la coordination avec les procédures d’insolvabilité étrangères.
-Art. 139158
+Art. 138d159
+
+Recours
+
+1 Dans les procédures de faillite, les créanciers et les propriétaires d’un titulaire
+
+d’autorisation prévu à l’art. 137, al. 1, ne peuvent recourir que contre les opérations
+de réalisation. Les recours au sens de l’art. 17 de loi fédérale du 11 avril 1889 sur la
+poursuite pour dettes et la faillite160 sont exclus dans ces procédures.
+2 Les recours formés dans les procédures de faillite n’ont pas d’effet suspensif. Le
+
+juge instructeur peut accorder l’effet suspensif à la requête d’une partie.
+Art. 139161
 
 Obligation de renseigner
 
@@ -3512,7 +3527,7 @@ Obligation de renseigner
 tâche.
 2 La FINMA peut obliger les titulaires d’une autorisation à lui fournir les rensei-
 
-gnements nécessaires à l’exécution de sa tâche.159
+gnements nécessaires à l’exécution de sa tâche.162
 Art. 140
 
 Communication des jugements
@@ -3520,23 +3535,14 @@ Communication des jugements
 Les tribunaux civils cantonaux et le Tribunal fédéral communiquent gratuitement à
 la FINMA l’intégralité de leurs jugements portant sur des litiges opposant une
 personne ou une société soumise à la présente loi à des investisseurs.
-Art. 141160
-
-Assistance administrative
-
-La FINMA peut transmettre à des autorités de surveillance étrangères des marchés
-financiers des renseignements et des documents non accessibles au public concernant les titulaires d’une autorisation visés à l’art. 13, al. 2, conformément à l’art. 42,
-al. 2 à 4, de la loi du 22 juin 2007 sur la surveillance des marchés financiers161, pour
-autant que ces autorités soient chargées de surveiller l’activité des titulaires sur leur
-territoire.
-155
 156
 157
 158
-
 159
 160
 161
+
+162
 
 48
 
@@ -3545,36 +3551,22 @@ Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
 (RO 2013 585; FF 2012 3383).
 RS 952.0
+Introduit par le ch. 9 de l’annexe à la L du 19 juin 2015 sur l’intrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 281.1
 Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
 (RO 2013 585; FF 2012 3383).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-RS 956.1
 
 L sur les placements collectifs
 
 951.31
 
-Art. 142162
-Art. 143163
-
-Contrôles hors du pays d’origine
-
-1 La FINMA peut autoriser des autorités de surveillance étrangères des marchés
-
-financiers à procéder à des contrôles directs auprès de titulaires d’une autorisation
-visés à l’art. 13, al. 2, conformément à l’art. 43, al. 2, let. a et b, et al. 4 de la loi du
-22 juin 2007 sur la surveillance des marchés financiers164, pour autant que ces
-autorités soient chargées de surveiller l’activité des titulaires sur leur territoire.
-2 Si une autorité de surveillance étrangère souhaite, lors de contrôles directs en
-
-Suisse, avoir accès à des informations qui concernent directement ou indirectement
-des investisseurs particuliers, la FINMA les recueille elle-même et les transmet à
-l’autorité requérante. La procédure est régie par la loi fédérale du 20 décembre 1968
-sur la procédure administrative165.
+Art. 141163
+Art. 142164
+Art. 143165
 Art. 144
 
 Collecte et communication de données166
@@ -3605,7 +3597,9 @@ Principe
 
 et les créanciers de la société des dommages causés, à moins qu’elle prouve qu’elle
 n’a commis aucune faute. Peut être rendue responsable toute personne chargée de la
-162
+fondation, de la direction des affaires, de la gestion de fortune, de la distribution de
+parts, de l’audit ou de la liquidation auprès de:
+
 163
 164
 165
@@ -3613,26 +3607,6 @@ n’a commis aucune faute. Peut être rendue responsable toute personne chargée
 167
 168
 
-Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-RS 956.1
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-RS 951.11
-
-49
-
-951.31
-
-Instituts de crédit
-
-fondation, de la direction des affaires, de la gestion de fortune, de la distribution de
-parts, de l’audit ou de la liquidation auprès de:
 a.
 
 une direction;
@@ -3652,6 +3626,23 @@ une SICAF;
 e.
 
 une banque dépositaire;
+Abrogé par le ch. 9 de l’annexe à la L du 19 juin 2015 sur l’intrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+Abrogé par le ch. 9 de l’annexe à la L du 19 juin 2015 sur l’intrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+RS 951.11
+
+49
+
+951.31
+
+Instituts de crédit
 
 f.
 
@@ -3682,8 +3673,8 @@ réservé.170
 
 par les dispositions du code des obligations171 sur la société anonyme.
 5 La responsabilité de la société en commandite de placements collectifs est régie
-
 par les dispositions du code des obligations sur la société en commandite.
+
 Art. 146
 
 Solidarité et recours
@@ -3698,6 +3689,17 @@ par chacun des défendeurs.
 3 Le juge détermine le droit de recours de chacun des participants en fonction des
 
 circonstances.
+Art. 147
+
+Prescription
+
+1 L’action en dommages-intérêts se prescrit par cinq ans à compter du jour où la
+
+personne lésée a eu connaissance du dommage et de la personne qui en est responsable, mais au plus tard par un an à compter du remboursement d’une part et dans
+tous les cas, par dix ans à compter du fait dommageable.
+2 Si l’action dérive d’une infraction punissable pour laquelle le droit pénal prévoit
+
+une prescription plus longue, celle-ci s’applique à l’action civile.
 
 169
 
@@ -3712,20 +3714,6 @@ FF 2006 2741).
 
 L sur les placements collectifs
 
-Art. 147
-
-951.31
-
-Prescription
-
-1 L’action en dommages-intérêts se prescrit par cinq ans à compter du jour où la
-
-personne lésée a eu connaissance du dommage et de la personne qui en est responsable, mais au plus tard par un an à compter du remboursement d’une part et dans
-tous les cas, par dix ans à compter du fait dommageable.
-2 Si l’action dérive d’une infraction punissable pour laquelle le droit pénal prévoit
-
-une prescription plus longue, celle-ci s’applique à l’action civile.
-
 Chapitre 2
 
 Dispositions pénales
@@ -3733,6 +3721,8 @@ Dispositions pénales
 Art. 148
 
 Crimes et délits172
+
+951.31
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
@@ -3757,6 +3747,11 @@ simplifié ou dans d’autres publications:
 g.178 enfreint les dispositions concernant les comptes annuels, le rapport annuel,
 le rapport semestriel, le prospectus, les Informations clés destinées aux
 investisseurs ou le prospectus simplifié, à savoir:
+1. ne les établit pas ou ne les établit pas en bonne et due forme,
+2. ne les publie pas ou ne les publie pas dans le délai prescrit,
+3. ne les remet pas ou ne les remet pas dans le délai prescrit à la FINMA,
+4.179 …
+h.
 
 172
 
@@ -3766,6 +3761,12 @@ investisseurs ou le prospectus simplifié, à savoir:
 175
 176
 177
+178
+179
+
+donne de fausses informations ou refuse de donner les informations exigées
+à la société d’audit, au chargé d’enquête, au gérant, au liquidateur ou à la
+FINMA;
 
 Nouvelle teneur selon le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
 (RO 2015 1535; FF 2014 5997 6007).
@@ -3779,22 +3780,16 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mars 2013 (RO 2013 585; FF 2012 3383).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 
 51
 
 951.31
 
 Instituts de crédit
-
-1. ne les établit pas ou ne les établit pas en bonne et due forme,
-2. ne les publie pas ou ne les publie pas dans le délai prescrit,
-3. ne les remet pas ou ne les remet pas dans le délai prescrit à la FINMA,
-4.179 …
-h.
-
-donne de fausses informations ou refuse de donner les informations exigées
-à la société d’audit, au chargé d’enquête, au gérant, au liquidateur ou à la
-FINMA;
 
 i.180 …
 j.
@@ -3815,25 +3810,13 @@ son profit ou au profit d’un tiers.
 pécuniaire celui qui obtient pour lui-même ou pour un tiers un avantage pécuniaire
 en agissant selon l’al. 1, let. k ou l.182
 2 Quiconque agit par négligence est puni d’une amende de 250 000 francs au plus.
-3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
+3 …183
 
-peine pécuniaire est de 45 jours-amende au moins.183
 Art. 149
 
 Contraventions
 
 1 Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
-
-178
-179
-180
-181
-
-182
-
-183
-
-52
 
 a.
 
@@ -3843,26 +3826,6 @@ enfreint la disposition sur la protection contre la tromperie et la confusion
 b.
 
 donne, dans la publicité, des indications non autorisées, fausses ou fallacieuses sur un placement collectif;
-
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Abrogée par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Introduite par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
-matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
-(RO 2015 1535; FF 2014 5997 6007).
-Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
-matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
-(RO 2015 1535; FF 2014 5997 6007).
-Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-
-L sur les placements collectifs
-
-951.31
 
 c.184 distribue un portefeuille collectif interne;
 d.
@@ -3874,11 +3837,39 @@ e.185 distribue à des investisseurs non qualifiés un produit structuré:
 1. sans que les conditions fixées à l’art. 5, al. 1, let. a, soient respectées,
 2. sans qu’un prospectus simplifié soit établi,
 3.186 sans que les indications visées à l’art. 5, al. 2, let. c, ne soient mentionnées dans le prospectus simplifié;
+180
+181
+
+182
+
+183
+184
+185
+
+52
+
+Abrogée par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+Introduite par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
+matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
+(RO 2015 1535; FF 2014 5997 6007).
+Introduit par le ch. I 1 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
+matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
+(RO 2015 1535; FF 2014 5997 6007).
+Abrogé par le ch. 9 de l’annexe à la L du 19 juin 2015 sur l’intrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+
+L sur les placements collectifs
+
+951.31
+
 f.187 ne tient pas correctement le registre des actions visé à l’art. 46, al. 3.
 2 Quiconque agit par négligence est puni d’une amende de 150 000 francs au plus.
-3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
-
-l’amende est de 10 000 francs au moins.188
+3 …188
 4 …189
 
 Art. 150190
@@ -3888,45 +3879,6 @@ Poursuite pénale des infractions contre le secret d’affaires
 La poursuite et le jugement des infractions contre le secret d’affaires (art. 148, al. 1,
 let. k) incombent aux cantons.
 Art. 151191
-
-184
-185
-186
-
-187
-
-188
-
-189
-190
-
-191
-
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015
-(RO 2015 1389; FF 2014 585).
-Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-
-53
-
-951.31
-
-Instituts de crédit
 
 Titre 7
 Dispositions finales192
@@ -3945,6 +3897,46 @@ Art. 153
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées dans l’annexe.
+186
+
+187
+
+188
+189
+190
+
+191
+192
+193
+194
+
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Introduite par le ch. I 6 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015
+(RO 2015 1389; FF 2014 585).
+Abrogé par le ch. 9 de l’annexe à la L du 19 juin 2015 sur l’intrastructure des marchés
+financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Abrogé par le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mars 2013 (RO 2013 585; FF 2012 3383).
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 585; FF 2012 3383).
+Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+
+53
+
+951.31
+
+Instituts de crédit
 
 Chapitre 2
 
@@ -3977,26 +3969,7 @@ FINMA.
 4 La FINMA peut, dans des cas particuliers, prolonger les délais mentionnés dans le
 
 présent article.
-
-192
-
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 585; FF 2012 3383).
-193 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 585; FF 2012 3383).
-194 Nouvelle teneur selon le ch. 14 de l’annexe à la L du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-195 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 585; FF 2012 3383).
-
-54
-
-L sur les placements collectifs
-
 Art. 155
-
-951.31
 
 Dispositions transitoires concernant les placements
 collectifs étrangers
@@ -4020,6 +3993,19 @@ collectifs étrangers
 
 représentants de placements collectifs étrangers doivent publier un prospectus simplifié et le remettre à la FINMA pour chaque fonds de placement étranger représenté
 en Suisse qui est comparable à un fonds immobilier ou à un autre fonds en placements traditionnels.
+
+195
+
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 585; FF 2012 3383).
+196 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+54
+
+L sur les placements collectifs
+
+951.31
+
 2 Dans un délai de un an à compter de l’entrée en vigueur de la présente loi, les
 
 représentants de placements collectifs étrangers doivent prouver à la FINMA qu’ils
@@ -4050,17 +4036,7 @@ ans à compter de l’entrée en vigueur de la présente loi.
 4 La FINMA peut, dans des cas particuliers, prolonger les délais mentionnés dans le
 
 présent article.
-
-196
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-55
-
-951.31
 Art. 158
-
-Instituts de crédit
 
 Dispositions transitoires concernant les sujets de droit qui utilisent
 une dénomination au sens de l’art. 12
@@ -4089,18 +4065,29 @@ règlements de placement et les contrats de société modifiés.
 
 aucune convention de coopération et d’échange de renseignements n’a été
 conclue entre la FINMA et les autorités de surveillance concernées alors que le droit
+
+197
+
+Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
+(RO 2013 585; FF 2012 3383).
+
+55
+
+951.31
+
+Instituts de crédit
+
 étranger prévoit une telle convention, les directions et les SICAV qui ont délégué les
 compétences décisionnelles en matière de placement collectifs suisses à l’étranger
 doivent l’annoncer sans délai à la FINMA. Elles doivent présenter, dans un délai
 d’un an à compter de l’entrée en vigueur de la présente modification, des déclarations par lesquelles ces autorités s’engagent à coopérer et à échanger des renseignements avec la FINMA.
-
 3 La FINMA peut, dans des cas particuliers, prolonger les délais mentionnés dans le
 
 présent article.
 Art. 158b
 
-Dispositions transitoires concernant le transfert des décisions
-en matière de placements et de la garde de la fortune collective
+Dispositions transitoires concernant le transfert des décisions en
+matière de placements et de la garde de la fortune collective
 
 1 Dans un délai de six mois à compter de l’entrée en vigueur de la modification du
 
@@ -4112,24 +4099,13 @@ de la modification, la délégation devra répondre aux exigences légales. La d
 2 Dans un délai de deux ans à compter de l’entrée en vigueur de la modification, les
 
 banques dépositaires doivent confirmer à la FINMA que la garde de la fortune
-197
-
-56
-
-Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 585; FF 2012 3383).
-
-L sur les placements collectifs
-
-951.31
-
 collective provenant de placements collectifs suisses a été confiée uniquement à un
 tiers ou à un dépositaire central autorisé au sens de l’art. 73 et dans le but d’assurer
 une garde appropriée.
 Art. 158c
 
-Dispositions transitoires concernant les gestionnaires
-et la direction de placements collectifs étrangers
+Dispositions transitoires concernant les gestionnaires et la direction
+de placements collectifs étrangers
 
 1 Les gestionnaires de placements collectifs étrangers soumis à la présente loi doi-
 
@@ -4145,13 +4121,20 @@ jusqu’à ce que la FINMA ait rendu sa décision.
 présent article.
 Art. 158d
 
-Dispositions transitoires concernant la distribution
-de placements collectifs
+Dispositions transitoires concernant la distribution de
+placements collectifs
 
 1 Les représentants de placements collectifs étrangers et les distributeurs soumis à la
 
 loi, doivent s’annoncer auprès de la FINMA dans un délai de six mois à compter de
 l’entrée en vigueur de la modification du 28 septembre 2012.
+
+56
+
+L sur les placements collectifs
+
+951.31
+
 2 Dans un délai de deux ans à compter de l’entrée en vigueur de la présente modifi-
 
 cation, les représentants de placements collectifs étrangers doivent satisfaire aux
@@ -4179,16 +4162,10 @@ selon l’art. 120, al. 2.
 6 La FINMA peut, dans des cas particuliers, prolonger les délais mentionnés dans le
 
 présent article.
-
-57
-
-951.31
 Art. 158e
 
-Instituts de crédit
-
-Disposition transitoire concernant les particuliers fortunés
-au sens de l’art. 10, al. 3bis
+Disposition transitoire concernant les particuliers fortunés au sens de
+l’art. 10, al. 3bis
 
 Les particuliers fortunés qui, dans un délai de deux ans à compter de l’entrée en
 vigueur de la modification du 28 septembre 2012 de la présente loi, ne répondent pas
@@ -4215,11 +4192,12 @@ Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 
 FF 2012 3383).
 200 ACF du 22 nov. 2006.
 
-58
-
-L sur les placements collectifs
+57
 
 951.31
+
+Instituts de crédit
+
 Annexe
 (art. 153)
 
@@ -4233,13 +4211,7 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 201
 202
 
+58
+
 [RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4]
 Les mod. peuvent être consultées au RO 2006 5379.
-
-59
-
-951.31
-
-60
-
-Instituts de crédit
