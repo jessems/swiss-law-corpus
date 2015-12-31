@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.11"
 title: "Einführungsgesetz zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr"
 lang: "de"
-version: "2015-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.11/versions/864/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.11/versions/1034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1968"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz vom 19. Dezember 1958 über den Strassenv
 
 (EG SVG)
 
-vom 24.04.1983 (Stand 01.01.2015)
+vom 24.04.1983 (Stand 01.01.2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 4 \* Behinderte
 
-<sup>1</sup> Das Departement Sicherheit und Justiz kann einer behinderten Person, die wegen ihrer Behinderungauf ein Fahrzeug angewiesen ist, die Verkehrssteuer ganz oder teilweise erlassen. Es berücksichtigt ihre wirtschaftliche Lage.
+<sup>1</sup> Das Departement Inneres und Sicherheit kann einer behinderten Person, die wegen ihrer Behinderung auf ein Fahrzeug angewiesen ist, die Verkehrssteuer ganz oder teilweise erlassen. Es berücksichtigt ihre wirtschaftliche Lage. \*
 
 ###### Art. 5 \* Steuerbemessung
 
@@ -119,6 +119,7 @@ Lf. Nr. / Abl. 683
 | 27.04.1997 | 27.04.1997 | Art. 6 | totalrevidiert | 638 / 1996, S. 1017 |
 | 24.09.2007 | 01.01.2008 | Art. 6a | eingefügt | 1019 / 2007, S. 995 |
 | 16.06.2014 | 01.01.2015 | Art. 6a Abs. 2 | geändert | 1266 / 2014, S. 688 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -131,6 +132,7 @@ Lf. Nr. / Abl. 683
 | Art. 3 | 27.04.1997 | 27.04.1997 | totalrevidiert | 638 / 1996, S. 1017 |
 | Art. 4 | 29.04.1990 | 01.01.1991 | totalrevidiert | 333 / 1990, S. 227 |
 | Art. 4 | 27.04.1997 | 27.04.1997 | totalrevidiert | 638 / 1996, S. 1017 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 | 29.04.1990 | 01.01.1991 | totalrevidiert | 333 / 1990, S. 227 |
 | Art. 5 | 27.04.1997 | 27.04.1997 | totalrevidiert | 638 / 1996, S. 1017 |
 | Art. 6 | 29.04.1990 | 01.01.1991 | totalrevidiert | 333 / 1990, S. 227 |
