@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Ordonnance du 27 juin 1995 sur les épizooties (OFE)"
 short: "OFE"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20151201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les épizooties
 916.401
 
 (OFE)
-du 27 juin 1995 (Etat le 1er décembre 2015)
+du 27 juin 1995 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 16, 20, 32, al. 1bis, 53, al. 1, et 56a, al. 2, de la loi du 1er juillet 1966
@@ -1081,10 +1081,10 @@ du 26 octobre 2011 sur la BDTA, soit transmis avec l’équidé.100
 cas, le propriétaire dans les deux autres doit envoyer le passeport équin au service
 émetteur pour annulation. Le propriétaire peut exiger la restitution du passeport
 annulé.101
-8 Le passeport équin doit être disponible au moment de l’importation d’un équidé.
+8 Le passeport équin doit être disponible au moment de l’importation d’un équidé. Si
 
-Dans un délai de trente jours, le propriétaire doit faire vérifier l’intégralité du passeport équin et au besoin le faire compléter par un service reconnu conformément à
-l’art. 15dbis, al. 2.102
+tel n’est pas le cas, le propriétaire doit en faire la demande dans un délai de 30
+jours.102
 Art. 15d
 
 Contenu du passeport équin
@@ -1101,6 +1101,7 @@ le numéro d’identification conformément aux directives de l’Universal
 Equine Life Number (UELN, numéro universel d’identification des équidés)103, y compris le code-barres;
 
 c.104 …
+d.
 95
 96
 97
@@ -1114,6 +1115,8 @@ c.104 …
 
 14
 
+les données suivantes sur l’animal:
+
 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 2243).
 Abrogé par le ch. I de l’O du 25 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2691).
@@ -1126,8 +1129,8 @@ Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1e
 (RO 2014 2243).
 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 2243).
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 2243).
+Nouvelle teneur selon le ch. III de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4573).
 Directives de l’Universal Equine Life Number: www.ueln.net
 Abrogée par le ch. I de l’O du 20 juin 2014, avec effet au 1er janv. 2015 (RO 2014 2243).
 
@@ -1135,17 +1138,16 @@ Epizooties. O
 
 916.401
 
-d.
+1.
+2.
 
-les données suivantes sur l’animal:
-1. le nom de l’animal,
-2. le numéro d’identification (UELN) de la mère de l’animal, s’il est disponible,
+le nom de l’animal,
+le numéro d’identification (UELN) de la mère de l’animal, s’il est disponible,
 3. la date et le lieu de naissance de l’animal,
 4. le sexe de l’animal,
 5.105 le nom de sport ou le nom de l’élevage de l’animal, s’ils sont disponibles,
 6. l’espèce (cheval, âne, mulet, bardot),
 7.106 la couleur de la robe de l’animal;
-
 e.
 
 le numéro de la puce électronique;
@@ -1373,9 +1375,9 @@ ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 685
 
 Production agricole
 
-7 Les notifications selon les art. 8 et 29 de l’ordonnance du 26 octobre 2011 sur la
+7 Les notifications selon l’art. 8 de l’ordonnance du 26 octobre 2011 sur la BDTA
 
-BDTA doivent être faites électroniquement via le portail internet Agate.120
+doivent être faites électroniquement via le portail internet Agate.120
 Art. 15f121
 
 Conventions avec des organisations étrangères reconnues
@@ -1421,8 +1423,8 @@ a.
 18
 
 son nom;
-Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5449).
+Introduit par le ch. I de l’O du 26 oct. 2011 (RO 2011 5449). Nouvelle teneur selon le
+ch. III de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4573).
 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6859).
 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er janv. 2015
@@ -1703,20 +1705,19 @@ qu’à chaque apiculteur et à chaque rucher.146
 6 L’OFAG émet les dispositions d’exécution de caractère technique relatives aux al.
 
 1, 2 et 4 en accord avec l’OSAV.
+Art. 18b147
+
+Obligation d’annoncer la mise au poulailler de troupeaux de volailles
+
+Si une unité d’élevage de volaille comporte plus de 250 animaux d’élevage,
+1000 poules pondeuses, 5000 poulets à l'engrais ou 500 dindes à l’engrais, le détenteur d’animaux doit notifier dans les sept jours ouvrables à l’exploitant de la banque
+de données sur le trafic des animaux la mise au poulailler de tout nouveau troupeau.
 Art. 19
 
 Identification des perroquets
 
 Quiconque fait le commerce de perroquets (Psittaciformes) doit les identifier individuellement de manière permanente. Cette identification doit être consignée dans le
 registre de l’effectif.
-Art. 19a147
-
-Identification des ruchers et annonce d’un déplacement
-
-1 Les ruchers doivent être identifiés au moyen d’un numéro d’identification apposé
-
-par l’apiculteur conformément aux exigences du service cantonal compétent. Le
-numéro d’identification doit être bien visible de l’extérieur.
 144
 145
 
@@ -1725,9 +1726,8 @@ Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 
 (RO 2012 6859).
 146 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6859).
-147 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255). Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis
-le 1er janv. 2013 (RO 2012 6859).
+147 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4255).
 
 22
 
@@ -1735,6 +1735,14 @@ le 1er janv. 2013 (RO 2012 6859).
 
 Epizooties. O
 
+Art. 19a148
+
+Identification des ruchers et annonce d’un déplacement
+
+1 Les ruchers doivent être identifiés au moyen d’un numéro d’identification apposé
+
+par l’apiculteur conformément aux exigences du service cantonal compétent. Le
+numéro d’identification doit être bien visible de l’extérieur.
 2 Avant de déplacer des abeilles dans un nouveau cercle d’inspection, l’apiculteur
 
 est tenu d’annoncer ce déplacement à l’inspecteur des ruchers ainsi que l’ancien et le
@@ -1742,7 +1750,7 @@ nouvel emplacement des abeilles. L’inspecteur des ruchers de l’ancien emplac
 effectue, si nécessaire, un contrôle sanitaire des abeilles. L’apiculteur n’est pas tenu
 d’annoncer le déplacement d’unités de fécondation vers des stations de fécondation.
 
-Section 3148
+Section 3149
 Registre des effectifs de volaille, de perroquets et de colonies d’abeilles
 Art. 20
 1 Doit tenir un registre des effectifs:
@@ -1758,32 +1766,49 @@ quiconque détient, vend, achète ou déplace des colonies d’abeilles.
 2 Toutes les variations d’effectif doivent être inscrites dans le registre des effectifs.
 
 Dans le cas des abeilles, il faut inscrire en outre l’emplacement des colonies et les
-dates de déplacement.149
+dates de déplacement.150
 3 Les organes d’exécution de la législation sur les épizooties, l’agriculture, la protec-
 
 tion des animaux et les denrées alimentaires doivent pouvoir consulter le registre des
-effectifs en tout temps sur demande.150
-4 Les registres des effectifs doivent être conservés pendant trois ans.151
+effectifs en tout temps sur demande.151
+4 Les registres des effectifs doivent être conservés pendant trois ans.152
+
+148
+
+149
+150
+151
+152
+
+Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255). Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2006
+(RO 2004 3065).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+
+23
+
+916.401
+
+Production agricole
 
 Section 3a
 
-Exploitations aquacoles152
+Exploitations aquacoles153
 
-Art. 21153
+Art. 21154
 
 Enregistrement des exploitations aquacoles
 
 1 Les cantons enregistrent toutes les exploitations aquacoles. Ils désignent à cet effet
 
 un service chargé de recueillir les données suivantes:
-
-148
-149
-150
-151
-152
-153
-
 a.
 
 le nom et l’adresse du détenteur;
@@ -1795,25 +1820,8 @@ l’adresse du site et les coordonnées de l’exploitation;
 c.
 
 le type de détention et la forme de production de l’exploitation;
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2006
-(RO 2004 3065).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
 
-23
-
-916.401
 d.
-
-Production agricole
 
 les espèces animales détenues.
 
@@ -1848,7 +1856,7 @@ d’identification et des indications visées à l’al. 1.
 7 L’OFAG édicte en accord avec l’OSAV des directives techniques concernant les
 
 al. 1 et 5.
-Art. 22154
+Art. 22155
 
 Contrôle des effectifs et autres obligations
 
@@ -1857,9 +1865,24 @@ Contrôle des effectifs et autres obligations
 registre doit mentionner:
 a.
 
+153
+
 l’origine et la destination des lots d’animaux, d’œufs, et de semences
 entrants et sortants, en précisant la quantité et l’espèce animale ainsi que
 l’âge s’il y a lieu;
+
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+154 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+155 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+24
+
+916.401
+
+Epizooties. O
 
 b.
 
@@ -1876,23 +1899,11 @@ un double. Les art. 12 et 13 s’appliquent par analogie.
 4 Le détenteur qui effectue des transferts d’animaux aquatiques vivants vers une
 
 autre eau à des fins de repeuplement doit être en mesure d’attester à l’autorité cantonale les transferts qu’il effectue jusqu’à trois ans après le transfert.
-
-154
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-916.401
-
-Epizooties. O
-
 5 Les exploitations aquacoles sont tenues d’appliquer de bonnes pratiques d’hygiène
 
 pour éviter l’introduction et la dissémination d’agents épizootiques. L’OSAV édicte
 des directives techniques à ce sujet.
-Art. 23155
+Art. 23156
 
 Surveillance sanitaire des exploitations aquacoles
 
@@ -1904,7 +1915,7 @@ Section 4
 
 Transports d’animaux
 
-Art. 24156
+Art. 24157
 Art. 25
 
 Exigences auxquelles doivent satisfaire les moyens de transport
@@ -1926,27 +1937,11 @@ ces de chargement, wagons de chemin de fer, bateaux et véhicules, doivent être
 maintenus en état de propreté et être nettoyés à fond après chaque transport. Les
 véhicules qui ont amené des animaux à un abattoir doivent être nettoyés avant de
 quitter l’abattoir. Les wagons de chemin de fer, les bateaux et les véhicules routiers
-doivent être désinfectés périodiquement; ils doivent toujours l’être après le transport
-d’animaux contaminés ou suspects ainsi que sur ordre d’une autorité. L’OSAV
-édicte des dispositions d’exécution de caractère technique sur les installations servant au nettoyage et à la désinfection.157
-4 Pour le reste, sont applicables les dispositions particulières de l’ordonnance du
-
-5 novembre 1986 sur le transport public158, de l’ordonnance du 13 novembre 1962
-sur les règles de la circulation routière159, de l’ordonnance du 19 juin 1995 sur les
-155
 156
-157
-158
-159
 
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6859).
-Abrogé par le ch. I de l’O du 15 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5217).
-Phrase introduite par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
-(RO 1999 1523).
-[RO 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RO 2009 6025 art. 6]. Voir
-actuellement l’O du 4 nov. 2009 sur le transport de marchandises (RS 742.411).
-RS 741.11
+157 Abrogé par le ch. I de l’O du 15 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 5217).
 
 25
 
@@ -1954,8 +1949,15 @@ RS 741.11
 
 Production agricole
 
-exigences techniques requises pour les véhicules routiers160, de l’ordonnance du
-27 mai 1981 sur la protection des animaux161.
+doivent être désinfectés périodiquement; ils doivent toujours l’être après le transport
+d’animaux contaminés ou suspects ainsi que sur ordre d’une autorité. L’OSAV
+édicte des dispositions d’exécution de caractère technique sur les installations servant au nettoyage et à la désinfection.158
+4 Pour le reste, sont applicables les dispositions particulières de l’ordonnance du
+
+5 novembre 1986 sur le transport public159, de l’ordonnance du 13 novembre 1962
+sur les règles de la circulation routière160, de l’ordonnance du 19 juin 1995 sur les
+exigences techniques requises pour les véhicules routiers161, de l’ordonnance du
+27 mai 1981 sur la protection des animaux162.
 Art. 26
 
 Surveillance des transports d’animaux
@@ -1968,7 +1970,7 @@ transport des animaux par chemin de fer, bateau et véhicule routier.
 vétérinaires de frontière.
 3 L’OSAV édicte des dispositions d’exécution de caractère technique sur les inscrip-
 
-tions relatives au transport d’animaux.162
+tions relatives au transport d’animaux.163
 
 Section 5
 Marchés de bétail, expositions de bétail et manifestations semblables
@@ -1979,33 +1981,29 @@ Généralités
 1 Les marchés de bétail doivent être annoncés au vétérinaire cantonal à l’avance.
 
 S’ils durent plus d’un jour ou s’ils ont une importance supra-régionale, ils doivent
-faire l’objet d’une autorisation.163
+faire l’objet d’une autorisation.164
 2 Le vétérinaire cantonal prend les mesures nécessaires pour assurer la surveillance
 
 des marchés de bétail du point de vue de la police des épizooties. Après avoir entendu les cantons, l’OSAV édicte des dispositions d’exécution de caractère technique
 concernant les dispositions à prendre lors de manifestations auxquelles participent
-des animaux en provenance de l’étranger.164
-3 Les prescriptions concernant les marchés de bétail sont applicables par analogie
-aux expositions de bétail, aux ventes de bétail aux enchères et aux autres manifestations semblables.165
-
-Art. 28
-
-Surveillance
-
-1 Si une autorisation est requise, les animaux amenés et le marché de bétail doivent
-
-être surveillés par le vétérinaire officiel. Les autres marchés de bétail sont surveillés
-par le vétérinaire officiel par sondage.166
+des animaux en provenance de l’étranger.165
+158
+159
 160
 161
-
 162
+
 163
 164
 165
 
 26
 
+Phrase introduite par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
+(RO 1999 1523).
+[RO 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697. RO 2009 6025 art. 6]. Voir
+actuellement l’O du 4 nov. 2009 sur le transport de marchandises (RS 742.411).
+RS 741.11
 RS 741.41
 [RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
 2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1.
@@ -2016,20 +2014,29 @@ Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15
 (RO 2001 1337).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 4255).
-Introduit par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
-(RO 1999 1523).
 
 916.401
 
 Epizooties. O
 
+3 Les prescriptions concernant les marchés de bétail sont applicables par analogie
+aux expositions de bétail, aux ventes de bétail aux enchères et aux autres manifestations semblables.166
+
+Art. 28
+
+Surveillance
+
+1 Si une autorisation est requise, les animaux amenés et le marché de bétail doivent
+
+être surveillés par le vétérinaire officiel. Les autres marchés de bétail sont surveillés
+par le vétérinaire officiel par sondage.167
 2 L’autorité de la localité où se tient un marché de bétail ou l’organisateur du marché
 
-de bétail doit prendre les mesures nécessaires à son égard.167
+de bétail doit prendre les mesures nécessaires à son égard.168
 3 Elle doit notamment veiller à ce que des emplacements spéciaux soient à disposi-
 
 tion pour chaque espèce d’animaux.
-Art. 29168
+Art. 29169
 
 Contrôle du trafic des animaux
 
@@ -2042,36 +2049,27 @@ du trafic des animaux.
 Art. 30
 
 Marchés de bétail d’importance régionale et locale, et manifestations
-avec d’autres animaux169
+avec d’autres animaux170
 
 1 Lorsque les marchés de bétail ont une importance locale ou régionale et que la
 
 situation épizootique le permet, le vétérinaire cantonal peut dispenser les personnes
 concernées de l’obligation d’observer les art. 27 à 29. Lorsqu’il s’agit d’une exposition locale de bétail sans activité commerciale, la présentation des documents
-d’accompagnement n’est pas nécessaire.170
+d’accompagnement n’est pas nécessaire.171
 2 Lors de marchés ou d’expositions d’autres animaux, tels que chiens, chats, lapins
 
 et volailles, le vétérinaire cantonal prendra, de cas en cas, les mesures préventives
 nécessaires. En cas de danger imminent d’épizootie, il interdit de telles manifestations.
-Art. 31
-
-Mesures en cas d’épizootie
-
-1 Si une épizootie est constatée lors de l’amenée des animaux ou lorsque ceux-ci
-
-sont déjà sur le marché, les organes compétents de la police des épizooties doivent
-prendre les mesures qu’exigent les circonstances pour parer à la propagation de
-l’épizootie.
-2 En cas de nécessité, les animaux suspects et exposés à la contagion doivent être
-
-isolés aux frais des détenteurs.
 
 166
 167
 168
 169
 170
+171
 
+Introduit par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
+(RO 1999 1523).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
 (RO 2001 1337).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
@@ -2086,8 +2084,20 @@ Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15
 27
 
 916.401
+Art. 31
 
 Production agricole
+
+Mesures en cas d’épizootie
+
+1 Si une épizootie est constatée lors de l’amenée des animaux ou lorsque ceux-ci
+
+sont déjà sur le marché, les organes compétents de la police des épizooties doivent
+prendre les mesures qu’exigent les circonstances pour parer à la propagation de
+l’épizootie.
+2 En cas de nécessité, les animaux suspects et exposés à la contagion doivent être
+
+isolés aux frais des détenteurs.
 
 Section 6
 
@@ -2104,7 +2114,7 @@ et à l’hivernage.
 
 les animaux à onglons qu’il déplace pour l’estivage, l’hivernage ou le pacage dans
 d’autres troupeaux de la même unité d’élevage, portant le même numéro et situés sur
-le territoire de la même commune.171
+le territoire de la même commune.172
 Art. 33
 
 Transhumance
@@ -2117,23 +2127,36 @@ durant la période du 15 novembre au 15 mars. Le changement de localité pour l�
 
 une autorisation du vétérinaire cantonal est nécessaire. Celui-ci délivre l’autorisation
 si le propriétaire du troupeau lui a indiqué les communes qu’il entend traverser et a
-confirmé qu’il n’y a pas de brebis portantes dans le troupeau.172
+confirmé qu’il n’y a pas de brebis portantes dans le troupeau.173
 3 Le vétérinaire cantonal détermine dans l’autorisation la surveillance des animaux
 
 par les organes de la police des épizooties avant et pendant la transhumance.
+
+172
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5647).
+173 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+28
+
+916.401
+
+Epizooties. O
 
 Section 7
 
 Commerce du bétail
 
-Art. 34173
+Art. 34174
 
 Patente de marchand de bétail
 
 1 Les personnes qui font du commerce de bétail doivent être titulaires d’une patente
 
 de marchand de bétail (ci-après patente). Sont exceptés les bouchers qui achètent
-uniquement des animaux à abattre dans leur propre établissement.174
+uniquement des animaux à abattre dans leur propre établissement.175
 2 La patente est délivrée par le canton où le marchand de bétail a son siège commer-
 
 cial. Elle a une durée de validité de trois ans et habilite le titulaire à exercer le commerce du bétail dans toute la Suisse.
@@ -2141,24 +2164,7 @@ cial. Elle a une durée de validité de trois ans et habilite le titulaire à ex
 
 a.
 
-171
-
 a suivi un cours d’introduction pour marchand de bétail et a réussi l’examen;
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5647).
-172 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-173 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-174 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-28
-
-916.401
-
-Epizooties. O
 
 b.
 
@@ -2174,8 +2180,8 @@ le cours d’introduction; en pareil cas, elle est délivrée provisoirement.
 sont pas tenus de posséder un local de stabulation.
 6 La délivrance de la patente doit être saisie par le vétérinaire cantonal dans le sys-
 
-tème ASAN visé par l’OSIVét175.176
-Art. 35177
+tème ASAN visé par l’OSIVét176.177
+Art. 35178
 
 Renouvellement et retrait de la patente de marchand de bétail
 
@@ -2187,6 +2193,12 @@ continue dans les trois années de sa durée de validité.
 tenus de répéter le cours d’introduction avant que leur patente ne soit renouvelée.
 3 Le renouvellement de la patente est refusé ou la patente déjà délivrée est retirée:
 
+174
+175
+176
+177
+178
+
 a.
 
 si le marchand de bétail n’a pas de local de stabulation ou que ce local n’est
@@ -2197,15 +2209,30 @@ b.
 si le marchand de bétail ou son personnel a enfreint de façon grave ou réitérée la législation sur les épizooties, sur la protection des animaux, sur les
 denrées alimentaires, sur les produits thérapeutiques ou sur l’agriculture;
 
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+RS 916.408
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+
+29
+
+916.401
 c.
+
+Production agricole
 
 si le marchand de bétail n’a pas suivi le cours de formation continue ou n’a
 pas répété le cours d’introduction.
 
 4 Tout retrait ou refus de renouvellement de la patente doit être saisi par le vétéri-
 
-naire cantonal dans le système ASAN visé par l’OSIVét178.179
-Art. 36180
+naire cantonal dans le système ASAN visé par l’OSIVét179.180
+Art. 36181
 
 Cours d’introduction et cours de formation continue pour marchand
 de bétail
@@ -2219,30 +2246,6 @@ participants de plusieurs cantons.
 2 Une organisation peut être chargée de donner les cours. L’organisation mandatée
 
 doit apporter la preuve:
-175
-176
-177
-178
-179
-180
-
-RS 916.408
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-RS 916.408
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-
-29
-
-916.401
-
-Production agricole
-
 a.
 
 qu’elle dispose d’un corps enseignant qualifié pour dispenser cette formation; et
@@ -2250,7 +2253,7 @@ qu’elle dispose d’un corps enseignant qualifié pour dispenser cette formati
 b.
 
 qu’une organisation accréditée conformément à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation181 effectue un contrôle de la qualité
+1996 sur l’accréditation et la désignation182 effectue un contrôle de la qualité
 externe.
 
 3 Les cours d’introduction ont pour objet d’informer les participants de leurs devoirs
@@ -2263,11 +2266,15 @@ animaux, de sécurité des denrées alimentaires et de sécurité des médicamen
 
 sant le cours d’introduction et la formation continue destinés aux marchands de
 bétail. Ce règlement fixe l’ampleur et le contenu des cours.
-Art. 37182
+Art. 37183
 
 Devoirs du marchand de bétail
 
 Le marchand de bétail est tenu:
+
+179
+180
+
 a.
 
 d’annoncer immédiatement à un vétérinaire tout cas de suspicion ou d’apparition d’une épizootie ainsi que toute accumulation de pertes d’animaux ou
@@ -2277,6 +2284,21 @@ b.
 
 de n’utiliser que des véhicules répondant aux exigences fixées à l’art. 25,
 al. 1 pour le transport des animaux;
+
+RS 916.408
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+181 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+182 RS 946.512
+183 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+
+30
+
+916.401
+
+Epizooties. O
 
 c.
 
@@ -2292,15 +2314,11 @@ e.
 d’avoir sur lui sa patente de marchand de bétail lorsqu’il fait du commerce
 du bétail ou transporte des animaux.
 
-Art. 37a183
+Art. 37a184
 
 Exigences que doivent remplir les locaux de stabulation
 
 Le local de stabulation doit disposer:
-
-181
-182
-
 a.
 
 d’un nombre de compartiments suffisants pour isoler les animaux malades;
@@ -2314,18 +2332,6 @@ c.
 d’installations adaptées au déchargement, à l’hébergement, à l’abreuvement,
 à l’affouragement des animaux et aux soins à leur prodiguer;
 
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-183 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-
-30
-
-916.401
-
-Epizooties. O
-
 d.
 
 d’une surface appropriée pour le stockage de la litière et du fumier;
@@ -2334,7 +2340,7 @@ e.
 
 d’une fosse à purin.
 
-Art. 37b184
+Art. 37b185
 
 Surveillance vétérinaire officielle
 
@@ -2353,12 +2359,28 @@ Exigences auxquelles doivent satisfaire les abattoirs
 
 1 Les exigences de police des épizooties auxquelles doivent satisfaire l’exploitation
 
-et les installations des abattoirs sont fixées à l’art. 4 de l’ordonnance du 23 novembre 2005 sur l’abattage d’animaux et le contrôle des viandes185.186
+et les installations des abattoirs sont fixées à l’art. 4 de l’ordonnance du 23 novembre 2005 sur l’abattage d’animaux et le contrôle des viandes186.187
 2 Dans les grands abattoirs, le vétérinaire officiel doit établir un plan des mesures
 
 d’urgence en cas de constat ou de suspicion d’une épizootie hautement contagieuse.
 
-Section 9187 Taxe perçue à l’abattage
+184
+
+Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+185 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+186 RS 817.190
+187 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage
+d’animaux et le contrôle des viandes, en vigueur depuis le 1er janv. 2006 (RO 2005 5493).
+
+31
+
+916.401
+
+Production agricole
+
+Section 9188 Taxe perçue à l’abattage
 Art. 38a
 1 L’abattoir perçoit auprès du fournisseur des animaux de boucherie la taxe perçue à
 
@@ -2390,24 +2412,8 @@ par animal abattu de l’espèce caprine
 
 –.40
 
-184
-
-Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-185 RS 817.190
-186 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 23 nov. 2005 concernant l’abattage
-d’animaux et le contrôle des viandes, en vigueur depuis le 1er janv. 2006 (RO 2005 5493).
-187 Introduite par le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 945).
-
-31
-
-916.401
-
 Chapitre 2
 Section 1
-
-Production agricole
 
 Produits animaux
 Miel
@@ -2420,41 +2426,28 @@ abeilles ne puissent avoir accès à cette denrée et que les emballages vides a
 contenu du miel ne soient pas déposés à l’air libre.
 2 La nourriture pour abeilles mise dans le commerce ne peut être préparée qu’avec
 
-du miel exempt de spores de Paenibacillus larvae, agent de la loque américaine.188
+du miel exempt de spores de Paenibacillus larvae, agent de la loque américaine.189
 
 Section 2
-Sous-produits animaux et sous-produits de la transformation du lait189
+Sous-produits animaux et sous-produits de la transformation du lait190
 Art. 40
 
-Elimination des sous-produits animaux190
+Elimination des sous-produits animaux191
 
 1 Les sous-produits animaux doivent être éliminés conformément aux dispositions de
 
-l’OESPA191, à moins que la présente ordonnance ne prescrive un traitement spécial.192
-2 Ils ne doivent pas être transportés avec des animaux.
-
-Art. 41 à 46193
-Art. 47194
-
-Sous-produits de la transformation du lait
-
-Lors de l’apparition d’une épizootie qui peut être propagée par le lait, le canton
-exige qu’avant leur cession par le centre collecteur de lait pour l’alimentation
-d’animaux à onglons, les sous-produits de la transformation du lait, tels que le petitlait, le lait écrémé et le babeurre soient pasteurisés conformément aux dispositions
-édictées par le DFI sur la base de l’art. 48, al. 1, let. a à d, de l’ordonnance du
-23 novembre 2005 sur les denrées alimentaires et les objets usuels195.
+l’OESPA192, à moins que la présente ordonnance ne prescrive un traitement spécial.193
 
 188
 189
 190
 191
 192
-193
-194
-195
 
 32
 
+Introduite par le ch. I de l’O du 15 mars 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 945).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4255).
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
@@ -2462,16 +2455,23 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3065).
 RS 916.441.22
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-Abrogés par le ch. III de l’O du 7 mars 2008, avec effet au 1er avr. 2008 (RO 2008 1189).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-RS 817.02
 
 916.401
 
 Epizooties. O
+
+2 Ils ne doivent pas être transportés avec des animaux.
+
+Art. 41 à 46194
+Art. 47195
+
+Sous-produits de la transformation du lait
+
+Lors de l’apparition d’une épizootie qui peut être propagée par le lait, le canton
+exige qu’avant leur cession par le centre collecteur de lait pour l’alimentation
+d’animaux à onglons, les sous-produits de la transformation du lait, tels que le petitlait, le lait écrémé et le babeurre soient pasteurisés conformément aux dispositions
+édictées par le DFI sur la base de l’art. 48, al. 1, let. a à d, de l’ordonnance du
+23 novembre 2005 sur les denrées alimentaires et les objets usuels196.
 
 Section 3
 Médicaments, produits immunobiologiques et microorganismes
@@ -2485,10 +2485,10 @@ Produits servant au diagnostic, à la prévention et au traitement des
 
 sur les produits thérapeutiques et, de plus, autorisé par l’OSAV peuvent être utilisés
 pour le diagnostic d’une épizootie chez l’animal, la prévention et le traitement
-d’épizooties. Ces produits ne peuvent être livrés qu’à des vétérinaires et à des autorités.196
+d’épizooties. Ces produits ne peuvent être livrés qu’à des vétérinaires et à des autorités.197
 2 L’OSAV publie périodiquement la liste des produits immunobiologiques autorisés
 
-à cette fin.197
+à cette fin.198
 3 L’OSAV peut interdire l’offre de substances ou de préparations pour la prévention
 
 ou le traitement d’épizooties lorsque leur efficacité n’est pas scientifiquement établie.
@@ -2499,14 +2499,39 @@ Manipulation de microorganismes pathogènes pour l’animal
 1 La manipulation des agents d’épizooties hautement contagieuses qui sont capables
 
 de se multiplier ne peut être effectuée qu’à l’IVI.
+
+193
+194
+195
+196
+197
+198
+
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
+Abrogés par le ch. III de l’O du 7 mars 2008, avec effet au 1er avr. 2008 (RO 2008 1189).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+RS 817.02
+Nouvelle teneur selon le ch. II 15 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+Nouvelle teneur selon le ch. II 15 de l’O du 17 oct. 2001, en vigueur depuis le
+1er janv. 2002 (RO 2001 3294).
+
+33
+
+916.401
+
+Production agricole
+
 2 Avec l’accord du service cantonal compétent, l’OSAV peut accorder certaines
 
 dérogations en fixant les mesures préventives nécessaires et les contrôles. Il prend sa
-décision dans les 90 jours.198
+décision dans les 90 jours.199
 3 Pour le reste, la manipulation de microorganismes pathogènes pour l’animal est
 
-régie par l’ordonnance du 9 mai 2012 sur l’utilisation confinée199 et l’ordonnance du
-10 septembre 2008 sur la dissémination dans l’environnement200.201
+régie par l’ordonnance du 9 mai 2012 sur l’utilisation confinée200 et l’ordonnance du
+10 septembre 2008 sur la dissémination dans l’environnement201.202
 
 Chapitre 3
 Section 1
@@ -2518,31 +2543,8 @@ Art. 50
 1 Les dispositions du présent chapitre s’appliquent aux animaux des espèces bovine,
 
 ovine, caprine, équine et porcine.
-196
-197
-198
-199
-200
-201
-
-Nouvelle teneur selon le ch. II 15 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Nouvelle teneur selon le ch. II 15 de l’O du 17 oct. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3294).
-Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation
-confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-RS 814.912
-RS 814.911
-Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation
-confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
-
-33
-
-916.401
-
-Production agricole
-
 2 L’utilisation de semence, ainsi que d’ovules et d’embryons porteurs d’agents de
+
 maladies transmissibles, est interdite pour l’insémination artificielle ou le transfert
 d’embryons.
 3 De la semence, des ovules ou des embryons suspects de contamination par un
@@ -2572,8 +2574,28 @@ c.
 
 il délivre le certificat de capacité aux techniciens-inséminateurs;
 
-d.202 …
-e.203 il édicte des dispositions d’exécution de caractère technique sur les exigences de police des épizooties que doivent remplir aussi bien les unités
+d.203 …
+e.204 il édicte des dispositions d’exécution de caractère technique sur les exigences de police des épizooties que doivent remplir aussi bien les unités
+199
+200
+201
+202
+203
+
+34
+
+Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation
+confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+RS 814.912
+RS 814.911
+Nouvelle teneur selon le ch. 13 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation
+confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+Abrogée par le ch. I de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
+
+916.401
+
+Epizooties. O
+
 d’élevage dans lesquelles sont détenus des animaux pour la récolte de
 semence (centres d’insémination artificielle) que les animaux dont la
 semence est récoltée et des dispositions d’exécution de caractère technique
@@ -2595,27 +2617,14 @@ requise.
 
 a.
 
-202
-203
-
-34
-
 il délivre les autorisations d’exploiter aux centres de stockage de semence et
 aux centres d’insémination ayant des activités commerciales transfrontalières;
-
-Abrogée par le ch. I de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
-Nouvelle teneur selon le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juil. 2007
-(RO 2007 2711).
-
-916.401
-
-Epizooties. O
 
 b.
 
 il désigne, pour chaque centre de stockage de semence et pour chaque centre
 d’insémination ayant des activités commerciales transfrontalières, un vétérinaire officiel compétent chargé de la surveillance sur le plan de la police des
-épizooties.204
+épizooties.205
 
 Art. 52
 
@@ -2645,13 +2654,26 @@ pour l’insémination d’animaux à onglons dans la propre unité d’élevage
 4 Le vétérinaire annonce à l’avance au vétérinaire cantonal l’endroit où la semence
 
 sera prélevée.
+
+204
+
+Nouvelle teneur selon le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juil. 2007
+(RO 2007 2711).
+205 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+35
+
+916.401
 Art. 53
+
+Production agricole
 
 Pratique de l’insémination artificielle
 
 Seuls sont autorisés à pratiquer l’insémination artificielle les vétérinaires ainsi que
 les titulaires d’une autorisation selon l’art. 51, al. 2.
-Art. 54205
+Art. 54206
 
 Exigences auxquelles doivent satisfaire les centres d’insémination et
 les centres de stockage de semence
@@ -2669,19 +2691,6 @@ a.
 elle implante le centre de stockage de semence ou le centre d’insémination et
 d’éventuelles stations d’élevage, d’attente et de quarantaine en un endroit
 qui ne présente pas de risques d’épizooties, à l’écart d’autres unités d’élevage;
-
-204
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-205 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-35
-
-916.401
-
-Production agricole
 
 b.
 
@@ -2715,13 +2724,27 @@ Art. 55
 
 Contrôle
 
-1 Quiconque recueille, entrepose, remet ou met en place de la semence206 doit en
+1 Quiconque recueille, entrepose, remet ou met en place de la semence207 doit en
 
 tenir un registre.
 1bis Quiconque entrepose de la semence en dehors d’un centre d’insémination doit
 
 transmettre chaque année les documents d’enregistrement au vétérinaire cantonal.
 Ne sont pas soumis à cette obligation:
+
+206
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+207 Nouvelle expression selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le
+1er juil. 1999 (RO 1999 1523).
+
+36
+
+916.401
+
+Epizooties. O
+
 a.
 
 les techniciens-inséminateurs et les vétérinaires qui se procurent de la
@@ -2734,12 +2757,12 @@ al. 2, let. b;
 
 c.
 
-les centres servant à l’entreposage temporaire de semence porcine.207
+les centres servant à l’entreposage temporaire de semence porcine.208
 
 2 Les documents y relatifs doivent être conservés pendant trois ans et présentés aux
 
 organes de la police des épizooties sur demande.
-Art. 55a208
+Art. 55a209
 
 Régime de l’autorisation
 
@@ -2750,21 +2773,6 @@ L’autorisation est délivrée si le centre remplit les exigences visées à l�
 2 L’exploitation d’un centre de stockage par les personnes et établissements visés à
 
 l’art. 55, al. 1bis, let. a à c, n’est pas soumise à autorisation.
-
-206
-
-Nouvelle expression selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le
-1er juil. 1999 (RO 1999 1523).
-207 Introduit par le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
-(RO 2003 956).
-208 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-36
-
-916.401
-
-Epizooties. O
 
 Section 3
 
@@ -2801,13 +2809,28 @@ b.
 il peut, pour sauvegarder un patrimoine génétique de haute valeur, autoriser
 exceptionnellement le prélèvement et le transfert d’ovules et d’embryons
 d’animaux éventuellement porteurs d’une maladie transmissible; il fixe les
-conditions et mesures préventives sur le plan sanitaire.209
+conditions et mesures préventives sur le plan sanitaire.210
 
 Art. 57
 
 Pratique du transfert d’embryons
 
 1 Seuls les vétérinaires peuvent prélever des ovules et des embryons.
+208
+
+Introduit par le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
+(RO 2003 956).
+209 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+210 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+37
+
+916.401
+
+Production agricole
+
 2 Le vétérinaire peut confier à du personnel qualifié la préparation, l’entreposage et
 
 le transfert des ovules et des embryons.
@@ -2838,22 +2861,10 @@ de l’examen préalable des animaux donneurs et receveurs concernés.
 
 examens prescrits sur les animaux donneurs et receveurs.
 4 Quiconque entrepose des ovules et des embryons doit en tenir un registre.
-
-209
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-37
-
-916.401
-
-Production agricole
-
 5 Les documents y relatifs doivent être conservés pendant trois ans et présentés aux
 
 organes de la police des épizooties sur demande.
-Art. 58a210
+Art. 58a211
 
 Régime de l’autorisation
 
@@ -2878,13 +2889,25 @@ mesures dans leur troupeau, telles que la surveillance et l’examen des animaux
 l’enregistrement et l’identification, la vaccination, le chargement et la mise à mort,
 et mettre à disposition le matériel nécessaire s’il est en leur possession. Ils veillent à
 ce que les appareils de contention des animaux soient disponibles et à ce que les
-animaux soient habitués au contact avec l’homme et à la contention. Cette collaboration ne leur donne pas droit à une indemnité.211
+
+211
+
+38
+
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+916.401
+
+Epizooties. O
+
+animaux soient habitués au contact avec l’homme et à la contention. Cette collaboration ne leur donne pas droit à une indemnité.212
 3 Les apiculteurs doivent entretenir dans les règles les ruches occupées et les ruches
 
 inoccupées et prendre toutes les mesures nécessaires afin d’éviter que la ruche ne
 devienne une source de propagation d’épizooties. Les systèmes de ruche doivent être
 conçus de telle manière que l’on puisse en tout temps contrôler la ruche et ouvrir les
-nids à couvain.212
+nids à couvain.213
 
 Section 2
 
@@ -2896,22 +2919,6 @@ Champ d’application
 
 Les dispositions de cette section sont applicables sous réserve de la réglementation
 particulière prévue pour certaines épizooties.
-
-210
-
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-211 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-212 Introduit par le ch. I de l’O du 19 août 2009 (RO 2009 4255). Nouvelle teneur selon le
-ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014 (RO 2014 2243).
-
-38
-
-916.401
-
-Epizooties. O
-
 Art. 61
 
 Obligation d’annoncer
@@ -2921,10 +2928,10 @@ Obligation d’annoncer
 cer sans délai à un vétérinaire l’apparition d’une épizootie et tout symptôme suspect
 pouvant en faire craindre l’éclosion.
 1bis Il doit annoncer également la mort des animaux à onglons, celle des animaux de
-l’espèce bovine exceptée, au service désigné par le canton.213
+l’espèce bovine exceptée, au service désigné par le canton.214
 2 L’obligation d’annoncer incombe également aux assistants officiels, aux collaborateurs des services de santé animale et à ceux qui assurent le contrôle de la production
 primaire, aux techniciens-inséminateurs, au personnel des établissements d’élimination, au personnel des abattoirs, ainsi qu’aux fonctionnaires de la police et des
-douanes.214
+douanes.215
 3 Les épizooties ou les cas suspects concernant les abeilles doivent être annoncés à
 l’inspecteur des ruchers.
 4 Les propriétaires et les affermataires d’un droit de pêche, de même que les organes
@@ -2932,15 +2939,33 @@ l’inspecteur des ruchers.
 chargés de surveiller la pêche, sont tenus d’annoncer immédiatement la suspicion ou
 l’apparition d’une épizootie chez les poissons au service cantonal responsable de la
 pêche.
+
+212
+
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+213 Introduit par le ch. I de l’O du 19 août 2009 (RO 2009 4255). Nouvelle teneur selon le
+ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014 (RO 2014 2243).
+214 Introduit par le ch. I de l’O du 8 juin 1998 (RO 1998 1575). Nouvelle teneur selon le ch. I
+de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4255).
+215 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3997).
+
+39
+
+916.401
+
+Production agricole
+
 5 Tout laboratoire d’examen qui constate une épizootie ou qui en suspecte la pré-
 
 sence doit l’annoncer immédiatement au vétérinaire cantonal compétent pour le
-troupeau concerné.215
+troupeau concerné.216
 6 Les chasseurs et les organes de surveillance de la chasse ont l’obligation d’annon-
 
 cer sans délai à un vétérinaire officiel l’apparition d’une épizootie des animaux
 sauvages vivant dans la nature et tout symptôme suspect pouvant en faire craindre
-l’éclosion.216
+l’éclosion.217
 Art. 62
 
 Premières mesures du détenteur d’animaux et du vétérinaire
@@ -2953,29 +2978,16 @@ ou en provenance du foyer d’infection ou du lieu supposé infecté.
 d’épizootie ou un cas suspect, ou de l’élucider lui-même et de communiquer son
 constat au vétérinaire officiel.
 
-213
-
-Introduit par le ch. I de l’O du 8 juin 1998 (RO 1998 1575). Nouvelle teneur selon le ch. I
-de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 4255).
-214 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3997).
-215 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-216 Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-39
-
-916.401
 Art. 63
-
-Production agricole
 
 Premières mesures des organes de la police des épizooties
 
 Le vétérinaire officiel, l’assistant officiel, l’inspecteur des ruchers ou les organes
 chargés de surveiller la pêche, auxquels l’apparition ou la suspicion d’une épizootie
-est annoncée, doivent:217
+est annoncée, doivent:218
+
+216
+
 a.
 
 procéder sans délai à un examen clinique et à un prélèvement d’échantillons
@@ -2994,6 +3006,19 @@ d.
 
 annoncer au vétérinaire cantonal la suspicion ou l’apparition d’une épizootie, le résultat des enquêtes ainsi que les mesures prises; en cas d’épizootie
 hautement contagieuse, l’annonce doit se faire immédiatement par téléphone.
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+217 Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+218 Nouvelle teneur selon le ch. II 6 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le
+secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+
+40
+
+916.401
+
+Epizooties. O
 
 Art. 64
 
@@ -3014,7 +3039,7 @@ aux vétérinaires cantonaux des cantons menacés.
 Art. 65
 
 Rapport concernant les épizooties et annonce des résultats
-d’analyses218
+d’analyses219
 
 1 Le vétérinaire cantonal fait chaque semaine rapport à l’OSAV sur tous les cas
 
@@ -3022,29 +3047,42 @@ d’épizooties, sur le résultat des enquêtes lors de cas suspects et le nombr
 santé animale.
 2 Il saisit dans ASAN les résultats des contrôles et examens effectués en application
 
-de la LFE et, sur demande, communique les mesures ordonnées à l’OSAV.219
-
-217
-
-Nouvelle teneur selon le ch. II 6 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le
-secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-218 Nouvelle teneur selon le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO
-2014 1691).
-
-40
-
-916.401
-
-Epizooties. O
-
+de la LFE et, sur demande, communique les mesures ordonnées à l’OSAV.220
 3 L’OSAV publie les annonces des épizooties émanant des cantons dans son organe
 
 officiel d’information. Celui-ci est adressé gratuitement aux autorités cantonales et
 de district chargées de la police des épizooties, aux organes cantonaux dont relèvent
 la chasse et la pêche, aux inspecteurs des ruchers, aux vétérinaires officiels et, s’ils
-en font la demande, aux autres vétérinaires. 220
-Art. 65a221
-Art. 65b222
+en font la demande, aux autres vétérinaires. 221
+Art. 65a222
+Art. 65b223
+
+219
+
+220
+
+221
+222
+
+223
+
+Nouvelle teneur selon le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO
+2014 1691).
+Nouvelle teneur selon le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO
+2014 1691).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3997).
+Introduit par le ch. I de l’O du 15 nov. 2006 (RO 2006 5217). Abrogé par le ch. II 8 de
+l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, avec effet au 1er juil. 2014 (RO 2014 1691).
+Introduit par le ch. I de l’O du 15 nov. 2006 (RO 2006 5217). Abrogé par l’art. 25 de l’O
+du 29 oct. 2008 concernant le Système d’information du Service vétérinaire public, avec
+effet au 1er janv. 2009 (RO 2008 5589).
+
+41
+
+916.401
+
+Production agricole
 
 Section 3
 
@@ -3089,24 +3127,7 @@ ceux d’autres troupeaux que si le vétérinaire officiel en a donné l’autor
 3 Seuls les organes de la police des épizooties et le personnel de service ont accès au
 
 lieu d’isolement.
-219
-
-Nouvelle teneur selon le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO
-2014 1691).
-220 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3997).
-221 Introduit par le ch. I de l’O du 15 nov. 2006 (RO 2006 5217). Abrogé par le ch. II 8 de
-l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, avec effet au 1er juil. 2014 (RO 2014 1691).
-222 Introduit par le ch. I de l’O du 15 nov. 2006 (RO 2006 5217). Abrogé par l’art. 25 de l’O
-du 29 oct. 2008 concernant le Système d’information du Service vétérinaire public, avec
-effet au 1er janv. 2009 (RO 2008 5589).
-
-41
-
-916.401
 Art. 68
-
-Production agricole
 
 Quarantaine
 
@@ -3123,7 +3144,7 @@ aux animaux mis en quarantaine.
 4 La durée de la quarantaine est fixée en principe en fonction de la période d’incu-
 
 bation de l’épizootie présumée.
-Art. 68a223
+Art. 68a224
 
 Interdiction de déplacement
 
@@ -3131,6 +3152,17 @@ Interdiction de déplacement
 
 cher leur transfert d’une unité d’élevage vers une autre afin d’éviter la propagation
 d’une épizootie.
+224
+
+42
+
+Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4659)
+
+916.401
+
+Epizooties. O
+
 2 La cession de ces animaux pour un abattage immédiat est admise.
 
 Art. 69
@@ -3147,7 +3179,7 @@ peaux est interdit.
 
 modification, que ce soit par le transfert d’animaux dans d’autres troupeaux ou par
 l’introduction d’animaux venant d’ailleurs.
-4 La cession directe d’animaux pour l’abattage est autorisée. …224
+4 La cession directe d’animaux pour l’abattage est autorisée. …225
 
 Art. 70
 
@@ -3158,8 +3190,6 @@ Séquestre simple de second degré
 tion de l’épizootie, outre l’interdiction du trafic d’animaux, il est nécessaire de limiter le déplacement des personnes.
 2 Le trafic d’animaux est limité comme il suit:
 
-223
-
 a.
 
 les animaux mis sous séquestre doivent rester enfermés à l’endroit qui leur
@@ -3167,18 +3197,7 @@ est assigné. Il est interdit d’y introduire d’autres animaux;
 
 b.
 
-la cession directe des animaux pour l’abattage ne peut se faire que sur autorisation du vétérinaire cantonal qui désigne l’abattoir. …225
-
-Introduit par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4659)
-224 Phrase abrogée par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999
-(RO 1999 1523).
-
-42
-
-916.401
-
-Epizooties. O
+la cession directe des animaux pour l’abattage ne peut se faire que sur autorisation du vétérinaire cantonal qui désigne l’abattoir. …226
 
 3 Les déplacements de personnes sont limités comme il suit:
 
@@ -3204,6 +3223,19 @@ que, pour éviter la propagation de l’épizootie, il est nécessaire d’inter
 trafic des animaux et les déplacements de personnes, également le trafic de marchandises.
 2 Le trafic des animaux est limité comme il suit:
 
+225
+
+Phrase abrogée par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999
+(RO 1999 1523).
+226 Phrase abrogée par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999
+(RO 1999 1523).
+
+43
+
+916.401
+
+Production agricole
+
 a.
 
 tous les animaux des espèces réceptives doivent être enfermés. Lorsque, sur
@@ -3216,7 +3248,7 @@ les animaux des espèces non réceptives à l’épizootie, peuvent, avec l’au
 
 c.
 
-il est interdit d’introduire des animaux dans l’effectif226 sous séquestre.
+il est interdit d’introduire des animaux dans l’effectif227 sous séquestre.
 
 3 Les déplacements de personnes sont limités comme il suit:
 
@@ -3241,22 +3273,9 @@ a.
 les denrées alimentaires d’origine animale, les fourrages, ainsi que les objets
 et d’autres produits agricoles pouvant être les vecteurs d’agents de
 l’épizootie ne peuvent être emmenés hors de l’exploitation. Le vétérinaire
-
-225
-
-Phrase abrogée par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999
-(RO 1999 1523).
-226 Nouvelle expression selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5647). Il a été tenu compte de cette mod. dans tout le texte.
-
-43
-
-916.401
-
-Production agricole
-
 cantonal peut accorder des exceptions en prenant les mesures préventives
 nécessaires;
+
 b.
 
 des véhicules ne peuvent accéder à l’exploitation sous séquestre ou la quitter
@@ -3277,6 +3296,17 @@ ou levées par le vétérinaire cantonal qui les a ordonnées.
 
 officiel ordonnée par le vétérinaire cantonal.
 
+227
+
+44
+
+Nouvelle expression selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5647). Il a été tenu compte de cette mod. dans tout le texte.
+
+916.401
+
+Epizooties. O
+
 Section 4
 
 Nettoyage, désinfection et désinfestation
@@ -3289,7 +3319,7 @@ Principes
 
 fection, ainsi que, en cas de besoin, la désinfestation. Il surveille les travaux et
 s’assure que les personnes qui les effectuent disposent des connaissances techniques
-nécessaires.227
+nécessaires.228
 2 En cas d’épizootie hautement contagieuse, il faut en règle générale ordonner une
 
 désinfection préalable.
@@ -3308,22 +3338,7 @@ Compétences
 1 Les désinfections ordonnées officiellement doivent être effectuées exclusivement
 
 avec des produits autorisés conformément à l’ordonnance du 18 mai 2005 sur les
-produits biocides228.229
-227
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-228 RS 813.12
-229 Nouvelle teneur selon le ch. II 20 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
-droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
-
-44
-
-916.401
-
-Epizooties. O
-
+produits biocides229.230
 2 L’OSAV édicte des dispositions d’exécution de caractère technique concernant le
 
 nettoyage, la désinfection et la désinfestation ainsi que sur les produits de désinfection à utiliser dans chaque cas particulier.
@@ -3331,11 +3346,28 @@ nettoyage, la désinfection et la désinfestation ainsi que sur les produits de 
 4 Sur ordre du vétérinaire officiel ou de l’inspecteur des ruchers, les détenteurs
 
 d’animaux doivent procéder au nettoyage et à la désinfection, et mettre leur personnel et leur matériel à disposition. En cas de manque de personnel, la collectivité
-publique compétente pourvoit au personnel nécessaire.230
+publique compétente pourvoit au personnel nécessaire.231
 5 En cas d’épizootie hautement contagieuse, notamment, les cantons peuvent confier
 
 le nettoyage et la désinfection à des entreprises spécialisées et faire participer les
 détenteurs aux frais.
+
+228
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+229 RS 813.12
+230 Nouvelle teneur selon le ch. II 20 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
+droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
+1er août 2005 (RO 2005 2695).
+231 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5647).
+
+45
+
+916.401
+
+Production agricole
 
 Section 5
 
@@ -3356,64 +3388,45 @@ Francs
 
 a.
 
-230
-231
 232
 233
 234
 235
 236
+237
+238
+239
+240
+
+46
 
 chevaux
 
 8000.––
 
-b.231 animaux domestiques de l’espèce bovine, buffles et bisons
+b.232 animaux domestiques de l’espèce bovine, buffles et bisons
 
 6000.––
 
-c.232 moutons
+c.233 moutons
 
 1600.––
 
-d.233 chèvres
+d.234 chèvres
 
 1200.––
 
-e.234 porcs
+e.235 porcs
 
 1600.––
 
-ebis.235gibier de l’ordre des artiodactyles détenu en enclos
+ebis.236gibier de l’ordre des artiodactyles détenu en enclos
 
 1500.––
 
-eter.236 camélidés du Nouveau-Monde
+eter.237 camélidés du Nouveau-Monde
 
 8000.–
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5647).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
-(RO 2001 1337).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-Introduite par le ch. I de l’O du 28 mars 2001 (RO 2001 1337). Nouvelle teneur selon le
-ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5217).
-Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-
-45
-
-916.401
-
-Production agricole
-
-Francs
 
 f.
 
@@ -3433,21 +3446,44 @@ lapins
 
 30.––
 
-i.237 ruche
+i.238 ruche
 
 170.––
 
-k.238 poissons de consommation
+k.239 poissons de consommation
 
 5.––
 par kg
 
-l.239 poissons de repeuplement
+l.240 poissons de repeuplement
 
 20.–
 par kg.
 
-4 Selon la situation du marché, le DFI240 peut augmenter ou diminuer les montants
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1337).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Introduite par le ch. I de l’O du 28 mars 2001 (RO 2001 1337). Nouvelle teneur selon le
+ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 5217).
+Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+
+916.401
+
+Epizooties. O
+
+4 Selon la situation du marché, le DFI241 peut augmenter ou diminuer les montants
 
 maximums de 20 %.
 Art. 76
@@ -3489,28 +3525,11 @@ Statut des troupeaux
 1 Tous les troupeaux sont considérés comme officiellement indemnes d’épizooties
 
 hautement contagieuses.
-237
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-238 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-239 Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-240 Nouvelle expression selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6859). Il a été tenu compte de cette mod. dans tout le texte.
-
-46
-
-916.401
-
-Epizooties. O
-
 2 Ce statut est retiré aux troupeaux mis sous séquestre et à ceux qui sont situés dans
 
 la zone de protection et dans la zone de surveillance (art. 88), jusqu’à la suppression
 des zones.
-Art. 79241
+Art. 79242
 
 Coordination et conseil consultatif
 
@@ -3524,6 +3543,19 @@ Diagnostic
 1 L’IVI est le laboratoire national de référence et d’examens pour le diagnostic des
 
 épizooties hautement contagieuses.
+241
+
+Nouvelle expression selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6859). Il a été tenu compte de cette mod. dans tout le texte.
+242 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+47
+
+916.401
+
+Production agricole
+
 2 Il est autorisé à faire procéder à des examens dans d’autres laboratoires.
 
 Art. 81
@@ -3558,25 +3590,13 @@ Mesures après la confirmation officielle de la suspicion
 1 Le vétérinaire cantonal saisit sans délai dans ASAN les données concernant les
 
 animaux exposés à la contagion et les cas pour lesquels la suspicion a été confirmée
-
-241
-
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-47
-
-916.401
-
-Production agricole
-
 par un examen vétérinaire. L’OSAV peut émettre des directives sur la forme, le
-contenu et les délais de la saisie des données.242
+contenu et les délais de la saisie des données.243
 2 Il ordonne les mesures suivantes:
 
 a.
 
-le séquestre simple de second degré sur le troupeau243;
+le séquestre simple de second degré sur le troupeau244;
 
 b.
 
@@ -3596,8 +3616,20 @@ degré sur le troupeau contaminé.
 2 Il ordonne en outre les mesures suivantes:
 
 a.
+243
 
 la pose des affiches jaunes (art. 87, al. 3, let. a);
+
+Nouvelle teneur selon le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO
+2014 1691).
+244 Nouveau terme selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
+(RO 1999 1523). Il a été tenu compte de cette mod. dans tout le texte.
+
+48
+
+916.401
+
+Epizooties. O
 
 b.
 
@@ -3633,26 +3665,10 @@ moment probable de l’infection, la source de l’infection et les possibles di
 
 2 Il recherche les animaux exposés à la contagion et applique aux troupeaux dont
 
-font partie de tels animaux les mesures prévues à l’art. 84.244
+font partie de tels animaux les mesures prévues à l’art. 84.245
 3 Les vétérinaires cantonaux et l’OSAV s’informent mutuellement au fur et à mesure
 
 des enquêtes effectuées et des mesures prises.
-
-242
-
-Nouvelle teneur selon le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO
-2014 1691).
-243 Nouveau terme selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
-(RO 1999 1523). Il a été tenu compte de cette mod. dans tout le texte.
-244 Nouvelle teneur selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
-(RO 1999 1523).
-
-48
-
-916.401
-
-Epizooties. O
-
 Art. 87
 
 Information
@@ -3667,6 +3683,9 @@ d’affiches.
 3 Les formules suivantes, établies selon le modèle de l’OSAV, doivent être utilisées
 
 pour l’affichage:
+
+245
+
 a.
 
 affiches jaunes pour les troupeaux mis sous séquestre; elles mentionnent la
@@ -3680,7 +3699,15 @@ affiches rouges destinées aux panneaux publics d’affichage dans la zone de
 protection et dans la zone de surveillance, avec mention des principaux
 symptômes de l’épizootie, des mesures à prendre et d’extraits des dispositions légales.
 
+Nouvelle teneur selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
+(RO 1999 1523).
+
+49
+
+916.401
 Art. 88
+
+Production agricole
 
 Zone de protection et zone de surveillance
 
@@ -3688,7 +3715,7 @@ Zone de protection et zone de surveillance
 
 ordonne la délimitation d’une zone de protection et d’une zone de surveillance. Le
 rayon des zones est fixé par l’OSAV qui consulte à cet effet le vétérinaire cantonal.
-Des restrictions sont imposées dans ces zones au trafic des animaux et des marchandises et aux déplacements de personnes afin d’empêcher la propagation de l’épizootie.245
+Des restrictions sont imposées dans ces zones au trafic des animaux et des marchandises et aux déplacements de personnes afin d’empêcher la propagation de l’épizootie.246
 2 La zone de protection comprend en règle générale un territoire d’un rayon de 3 km
 
 autour du foyer d’infection, la zone de surveillance un territoire d’un rayon de
@@ -3699,7 +3726,7 @@ et les voies par lesquelles l’épizootie peut se propager.
 
 chez des animaux détenus à des fins non agricoles ou chez des animaux sauvages,
 l’OSAV décide s’il est possible de renoncer à établir une zone de protection et une
-zone de surveillance.246
+zone de surveillance.247
 Art. 89
 
 Mesures dans les zones de protection et de surveillance
@@ -3710,19 +3737,6 @@ a.
 
 à l’application immédiate des mesures visant le trafic des animaux et le
 déplacement des personnes (art. 90 à 93);
-
-245
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-246 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5647).
-
-49
-
-916.401
-
-Production agricole
 
 b.
 
@@ -3753,6 +3767,20 @@ Trafic d’animaux dans la zone de protection
 zone de protection. Sont exceptés de l’interdiction le transport d’animaux vers des
 abattoirs situés dans la zone de protection ainsi que le transport en transit par les
 routes principales et par chemin de fer.
+
+246
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+247 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5647).
+
+50
+
+916.401
+
+Epizooties. O
+
 2 A l’intérieur de la zone de protection, les animaux des espèces réceptives ne peu-
 
 vent quitter leurs locaux de stabulation que pour accéder à un pâturage ou à un parc
@@ -3777,22 +3805,10 @@ Déplacement de personnes dans la zone de protection
 
 sibles à l’épizootie n’est autorisé qu’aux organes de la police des épizooties, aux
 vétérinaires pour des actes thérapeutiques et aux personnes chargées des soins aux
-animaux. L’accès est notamment interdit aux tiers pratiquant l’insémination artificielle, le curetage des onglons et le commerce du bétail.247
+animaux. L’accès est notamment interdit aux tiers pratiquant l’insémination artificielle, le curetage des onglons et le commerce du bétail.248
 2 Si la zone de protection est maintenue plus de 21 jours, le vétérinaire cantonal peut
 
 accorder des allégements pour la pratique de l’insémination artificielle.
-
-247
-
-50
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-
-916.401
-
-Epizooties. O
-
 3 Les détenteurs d’animaux doivent éviter le contact direct avec des animaux des
 
 espèces réceptives à l’épizootie. Ils ne doivent notamment pas se rendre dans d’autres étables, sur des marchés de bétail, des expositions de bétail ou à d’autres manifestations semblables.
@@ -3809,10 +3825,20 @@ d’animaux vers des abattoirs situés dans la zone de surveillance ainsi que le
 veillance. Le vétérinaire officiel peut exceptionnellement autoriser:
 a.
 
+248
+
 le transport d’animaux péris ou tués à des fins d’examens à l’IVI ou en vue
 de leur élimination;
 
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+
+51
+
+916.401
 b.
+
+Production agricole
 
 le transport direct à l’abattoir, pour autant qu’aucun cas d’épizootie ne se
 soit déclaré durant les 15 derniers jours à compter du moment où la zone de
@@ -3825,7 +3851,7 @@ le vétérinaire officiel de tous les animaux des espèces réceptives du troupe
 
 avec des animaux des espèces réceptives ainsi que la transhumance de troupeaux de
 moutons sont interdits. L’OSAV peut étendre l’interdiction à de plus grandes régions ou à tout le territoire national.
-5 et 6 …248
+5 et 6 …249
 
 Art. 93
 
@@ -3849,21 +3875,7 @@ l’épizootie.
 
 peuvent être abattus qu’avec l’autorisation du vétérinaire cantonal et si des mesures
 de sécurité sont prises. Les carcasses et les produits de l’abattage doivent être
-séquestrés jusqu’à connaissance du résultat négatif des analyses.249
-
-248
-249
-
-Abrogés par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999 (RO 1999 1523).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-51
-
-916.401
-
-Production agricole
-
+séquestrés jusqu’à connaissance du résultat négatif des analyses.250
 3 Si une épizootie hautement contagieuse est suspectée ou constatée à l’abattoir,
 
 celui-ci doit être immédiatement fermé à tout trafic d’animaux et de marchandises et
@@ -3871,7 +3883,7 @@ au déplacement des personnes jusqu’à nouvel ordre du vétérinaire cantonal.
 4 L’OSAV édicte des directives techniques relatives à la planification d’urgence et
 
 aux mesures à prendre lorsqu’un abattoir est touché par une épizootie hautement
-contagieuse.250
+contagieuse.251
 Art. 94
 
 Levée des mesures d’interdiction
@@ -3883,6 +3895,22 @@ ciel a permis d’infirmer la suspicion.
 
 lorsque l’examen des animaux effectué à la fin de la période d’incubation a donné
 un résultat négatif.
+
+249
+250
+
+Abrogés par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999 (RO 1999 1523).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+251 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+52
+
+916.401
+
+Epizooties. O
+
 3 Le séquestre sur le troupeau contaminé est levé après l’élimination de tous les ani-
 
 maux des espèces réceptives à l’épizootie et une fois les travaux de nettoyage et de
@@ -3914,29 +3942,19 @@ b.
 l’estivage et l’hivernage dans les zones de protection et de surveillance
 (art. 90 et 92);
 
-c.251 …
+c.252 …
 d.
-
-250
-
-autoriser l’abattage d’animaux non suspects en dehors des zones de protection et de surveillance, lorsqu’elles subsistent depuis plus de 21 jours (art. 90
-et 92).
-
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-251 Abrogée par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999 (RO 1999 1523).
-
-52
-
-916.401
-
-Epizooties. O
 
 Art. 96
 
+autoriser l’abattage d’animaux non suspects en dehors des zones de protection et de surveillance, lorsqu’elles subsistent depuis plus de 21 jours (art. 90
+et 92).
 Situations de crise
 
 En situation de crise, le DFI peut ordonner:
+
+252
+
 a.
 
 l’abattage de troupeaux contaminés; les exigences auxquelles doivent satisfaire les moyens de transport et les abattoirs ainsi que les mesures pour le
@@ -3948,7 +3966,14 @@ b.
 la vaccination; le type de vaccin et son application ainsi que le marquage des
 animaux vaccinés sont arrêtés par l’OSAV.
 
-Art. 97252
+Abrogée par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999 (RO 1999 1523).
+
+53
+
+916.401
+Art. 97253
+
+Production agricole
 
 Documentation pour les situations d’urgence et directives techniques
 concernant le personnel, les équipements et le matériel nécessaires
@@ -3975,7 +4000,7 @@ transmet dans les dix jours à l’OSAV le procès-verbal d’estimation avec to
 pièces justificatives.
 3 L’OSAV fixe le montant de l’indemnité par voie de décision. Cette décision est
 
-communiquée directement au propriétaire des animaux. …253.
+communiquée directement au propriétaire des animaux. …254.
 4 L’OSAV doit exiger le remboursement des indemnités indûment versées. S’il en
 
 résulte des situations par trop difficiles, ce remboursement pourra être remis en tout
@@ -3989,25 +4014,10 @@ Art. 99
 
 Généralités
 
-1 Sont réceptifs à la fièvre aphteuse tous les artiodactyles.254
-252
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-253 Phrase abrogée par le ch. IV 74 de l’O du 22 août 2007 relative à la mise à jour formelle
-du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-254 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-53
-
-916.401
-
-Production agricole
-
+1 Sont réceptifs à la fièvre aphteuse tous les artiodactyles.255
 2 La période d’incubation est de 21 jours.
 
-Art. 100255
+Art. 100256
 
 Mesures d’interdiction
 
@@ -4015,6 +4025,23 @@ Mesures d’interdiction
 
 forcé (art. 71) sur les troupeaux suspects, exposés à la contagion ou contaminés.
 2 Sont considérés comme exposés à la contagion notamment:
+
+253
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+254 Phrase abrogée par le ch. IV 74 de l’O du 22 août 2007 relative à la mise à jour formelle
+du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+255 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+256 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+54
+
+916.401
+
+Epizooties. O
 
 a.
 
@@ -4047,23 +4074,15 @@ a.
 
 vers un centre collecteur où il est pasteurisé conformément aux dispositions
 émises par le DFI sur la base de l’art. 48, al. 1, let. a à d, de l’ordonnance du
-23 novembre 2005 sur les denrées alimentaires et les objets usuels256 avant
+23 novembre 2005 sur les denrées alimentaires et les objets usuels257 avant
 d’être transformé ou cédé; ou
 
 b.
 
 vers une installation où il est éliminé comme un sous-produit de catégorie 2
-au sens de l’art. 6 OESPA257.258
+au sens de l’art. 6 OESPA258.259
 
 2 Le vétérinaire cantonal veille:
-
-255
-256
-257
-258
-259
-
-54
 
 a.
 
@@ -4074,33 +4093,40 @@ moment présumé de la contamination du troupeau et le moment où les mesures d�
 b.
 
 à l’élimination comme sous-produits animaux de catégorie 2 au sens de
-l’art. 6 OESPA259 260 des produits laitiers fabriqués avec du lait contaminé
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-RS 817.02
-RS 916.441.22
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-RS 916.441.22
-
-916.401
-
-Epizooties. O
-
+l’art. 6 OESPA260 261 des produits laitiers fabriqués avec du lait contaminé
 ou à une valorisation de ces produits qui permette d’empêcher une propagation de l’épizootie;
+
 c.
 
 à ce que la viande d’animaux à onglons provenant de troupeaux contaminés,
 abattus entre le moment présumé de la contamination et le moment où les
 mesures d’interdiction ont été ordonnées, soit dans la mesure du possible
+
+257
+258
+259
+
+RS 817.02
+RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+260 RS 916.441.22
+261 Nouvelle expression selon le ch. II 4 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
+(RO 2011 2699). Il a été tenu compte de cettte mod. dans tout le texte.
+
+55
+
+916.401
+
+Production agricole
+
 retrouvée et éliminée comme sous-produits animaux de catégorie 2 au sens
 de l’art. 6 OESPA.
-
 3 L’OSAV édicte des directives techniques relatives à la livraison du lait issu des
 
-troupeaux mis sous séquestre.261
-Art. 102262
+troupeaux mis sous séquestre.262
+Art. 102263
 
 Trafic des animaux et des marchandises dans les zones de protection
 et de surveillance
@@ -4115,7 +4141,7 @@ porté hors de ces zones que s’il est transporté par voie directe et avec l�
 vétérinaire cantonal vers des établissements pour y être pasteurisé conformément
 aux dispositions édictées par le DFI sur la base de l’art. 48, al. 1, let. a à d, de
 l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
-usuels263.
+usuels264.
 3 L’OSAV émet des directives techniques relatives à la livraison du lait issu des
 
 troupeaux situés dans les zones de protection et de surveillance.
@@ -4127,7 +4153,7 @@ tout le territoire national.
 5 Le fumier et le purin ne peuvent être épandus dans la zone de protection qu’avec
 
 l’accord du vétérinaire cantonal.
-Art. 103264
+Art. 103265
 
 Levée des mesures d’interdiction
 
@@ -4135,30 +4161,6 @@ Levée des mesures d’interdiction
 
 l’OSAV, lever le séquestre sur les troupeaux de bovins exposés à la contagion après
 dix jours au plus tôt si l’examen clinique de tous les animaux sensibles du troupeau,
-260
-
-261
-262
-263
-264
-
-Nouvelle expression selon le ch. II 4 de l’annexe 8 à l’O du 25 mai 2011 concernant
-l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
-(RO 2011 2699). Il a été tenu compte de cettte mod. dans tout le texte.
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-RS 817.02
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-55
-
-916.401
-
-Production agricole
-
 l’examen des sérologies sanguines et les analyses de détection du génome du virus
 sur les animaux exposés à la contagion ont donné des résultats négatifs.
 2 Le séquestre renforcé sur le troupeau contaminé est transformé en séquestre simple
@@ -4167,6 +4169,21 @@ de second degré dès que tous les animaux des espèces réceptives à l’épiz
 été éliminés et après achèvement des travaux de nettoyage et de désinfection. Le
 séquestre simple de second degré est levé 21 jours au plus tôt après la désinfection.
 Ce délai écoulé, le troupeau est soumis aux restrictions de la zone où il se trouve.
+262
+
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+263 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+264 RS 817.02
+265 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+56
+
+916.401
+
+Epizooties. O
 
 Section 3
 
@@ -4189,7 +4206,7 @@ Mesures concernant la viande
 
 contaminés, abattus entre le moment présumé de la contamination et le moment où
 les mesures d’interdiction ont été ordonnées, soit dans la mesure du possible retrouvée et éliminée comme sous-produits animaux de catégorie 2 au sens de l’art. 6
-OESPA265.
+OESPA266.
 2 La viande de porc ne peut être sortie de la zone de surveillance et de la zone de
 
 protection qu’avec l’autorisation du vétérinaire cantonal; l’OSAV édicte des dispositions d’exécution de caractère technique sur la désignation et le traitement de cette
@@ -4214,17 +4231,6 @@ Art. 107
 Zone de surveillance
 
 Il n’est pas établi de zones de surveillance.
-
-265
-
-56
-
-RS 916.441.22
-
-916.401
-
-Epizooties. O
-
 Art. 108
 
 Suspicion
@@ -4237,6 +4243,17 @@ pathologique.
 
 neumonie contagieuse, le vétérinaire cantonal ordonne un examen sérologique de
 tous les bovins du troupeau âgés de plus de douze mois.
+
+266
+
+RS 916.441.22
+
+57
+
+916.401
+
+Production agricole
+
 3 Les animaux chez lesquels l’examen sérologique a donné un résultat positif doivent être isolés jusqu’à ce que l’examen de contrôle ait permis d’exclure une contamination.
 
 Art. 109
@@ -4250,7 +4267,7 @@ l’abattage immédiat de tous les animaux de l’espèce bovine cliniquement sa
 
 2 La tête et les viscères des animaux abattus doivent être éliminés comme sous-pro-
 
-duits animaux de catégorie 2 au sens de l’art. 6 OESPA266.
+duits animaux de catégorie 2 au sens de l’art. 6 OESPA267.
 Art. 110
 
 Levée des mesures d’interdiction
@@ -4276,23 +4293,26 @@ Enquêtes épidémiologiques
 Lors du constat de péripneumonie contagieuse bovine, l’OSAV ordonne le prélèvement et l’examen d’un échantillonnage représentatif pour évaluer la situation de
 l’épizootie au niveau suisse.
 
-266
-
-RS 916.441.22
-
-57
-
-916.401
-
 Section 4a
-
-Production agricole
 
 …
 
-Art. 111a à 111g267
+Art. 111a à 111g268
 
-Section 5268 Peste équine
+267
+268
+
+58
+
+RS 916.441.22
+Introduits par le ch. I de l’O du 16 mai 2007 (RO 2007 2711). Abrogés par le ch. I de l’O
+du 14 mai 2008, en vigueur depuis le 1er juin 2008 (RO 2008 2275).
+
+916.401
+
+Epizooties. O
+
+Section 5269 Peste équine
 Art. 112
 
 Généralités
@@ -4347,20 +4367,6 @@ des mesures permettant de diminuer les piqûres de moucherons.
 
 prélèvement d’échantillons, à leur examen et aux mesures permettant de diminuer
 les piqûres de moucherons.
-
-267
-
-Introduits par le ch. I de l’O du 16 mai 2007 (RO 2007 2711). Abrogés par le ch. I de l’O
-du 14 mai 2008, en vigueur depuis le 1er juin 2008 (RO 2008 2275).
-268 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-58
-
-916.401
-
-Epizooties. O
-
 Art. 112c
 
 Mesures en cas de constat de peste équine
@@ -4377,6 +4383,17 @@ b.
 des mesures permettant de diminuer les piqûres de moucherons.
 
 2 Il peut exempter des mesures d’interdiction les animaux réceptifs du troupeau:
+
+269
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+59
+
+916.401
+
+Production agricole
 
 a.
 
@@ -4431,13 +4448,7 @@ quantité.
 
 cantonal peut ne pas prendre tout ou partie des mesures d’interdiction, des mesures
 permettant de diminuer les piqûres de moucherons et des mesures de vaccination.
-
-59
-
-916.401
 Art. 112f
-
-Production agricole
 
 Vaccinations
 
@@ -4448,6 +4459,13 @@ destinés à l’exportation est permise sur présentation d’une autorisation 
 3 Si un foyer de peste équine est apparu ou menace d’apparaître en Suisse, l’OSAV
 
 peut, après avoir entendu les cantons, permettre ou rendre obligatoire la vaccination
+
+60
+
+916.401
+
+Epizooties. O
+
 des animaux réceptifs contre les virus de la peste équine. Il fixe dans une ordonnance:
 a.
 
@@ -4473,7 +4491,7 @@ Généralités
 animaux de l’espèce porcine, y compris les sangliers.
 2 La période d’incubation est de 40 jours pour la peste porcine africaine et de
 
-21 jours pour la peste porcine classique.269
+21 jours pour la peste porcine classique.270
 3 Les art. 117 à 120 ne sont pas applicables aux sangliers vivant dans la nature.
 
 Art. 117
@@ -4496,33 +4514,33 @@ vant le nettoyage et la désinfection.
 
 contaminés, abattus entre le moment présumé de la contamination et le moment où
 les mesures d’interdiction ont été ordonnées, soit dans la mesure du possible retrouvée et éliminée comme sous-produits animaux de catégorie 2 au sens de l’art. 6
-OESPA270.
-269
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-270 RS 916.441.22
-
-60
-
-916.401
-
-Epizooties. O
-
+OESPA271.
 5 La viande de porc ne peut être sortie de la zone de surveillance et de la zone de
 
 protection qu’avec l’autorisation du vétérinaire cantonal; l’OSAV édicte des dispositions d’exécution de caractère technique sur la désignation et le traitement de cette
 viande.
+
+270
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+271 RS 916.441.22
+
+61
+
+916.401
 Art. 118
+
+Production agricole
 
 Trafic d’animaux dans les zones de protection et de surveillance
 
 1 Les animaux des espèces réceptives ne peuvent sortir des locaux de stabulation sur
 
 un pré ou sur une cour attenants à la porcherie que si tous les effectifs de la zone de
-protection ont été examinés et qu’aucun nouveau cas n’a été signalé.271
+protection ont été examinés et qu’aucun nouveau cas n’a été signalé.272
 1bis L’art. 90, al. 3, n’est applicable que si tous les effectifs de la zone de protection
-ont été examinés et qu’aucun nouveau cas n’a été signalé.272
+ont été examinés et qu’aucun nouveau cas n’a été signalé.273
 2 A partir du vingt et unième jour après l’établissement de la zone de protection, le
 
 vétérinaire cantonal peut autoriser le déplacement vers une autre porcherie de la
@@ -4563,22 +4581,9 @@ b.
 
 dans d’autres formes de détention, soit conformément à la let. a, soit tout de
 suite; en ce cas, le séquestre simple de premier degré est appliqué sur
-
-271
-
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-272 Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-61
-
-916.401
-
-Production agricole
-
 l’effectif pour une durée de 60 jours; il est levé si l’examen sérologique d’un
 nombre représentatif de porcs a donné un résultat négatif.
+
 Art. 121
 
 Peste porcine chez des sangliers vivant dans la nature
@@ -4586,6 +4591,19 @@ Peste porcine chez des sangliers vivant dans la nature
 1 En cas de suspicion de peste porcine chez des sangliers vivant dans la nature, le
 
 vétérinaire cantonal prend les mesures suivantes:
+272
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+273 Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+62
+
+916.401
+
+Epizooties. O
+
 a.
 
 information immédiate du service cantonal de la chasse et des chasseurs;
@@ -4606,40 +4624,17 @@ a.
 l’OSAV ordonne les examens nécessaires pour déterminer l’extension de
 l’épizootie;
 
-b.273 l’OSAV élabore des mesures pour l’éradication de l’épizootie, en collaboration avec l’OFEV274, le vétérinaire cantonal, les autorités cantonales de
+b.274 l’OSAV élabore des mesures pour l’éradication de l’épizootie, en collaboration avec l’OFEV275, le vétérinaire cantonal, les autorités cantonales de
 surveillance de la chasse et d’autres spécialistes;
-c.275 le vétérinaire cantonal ordonne des mesures pour éviter les contacts entre les
+c.276 le vétérinaire cantonal ordonne des mesures pour éviter les contacts entre les
 porcs domestiques et les sangliers; et
-d.276 le vétérinaire cantonal peut limiter ou interdire la chasse, quelle que soit
+d.277 le vétérinaire cantonal peut limiter ou interdire la chasse, quelle que soit
 l’espèce de gibier, après avoir consulté les autorités cantonales de surveillance de la chasse.
 3 En accord avec l’OFEV, l’OSAV édicte des directives techniques sur les mesures à
 
-prendre pour lutter contre la peste porcine des sangliers vivant dans la nature.277
+prendre pour lutter contre la peste porcine des sangliers vivant dans la nature.278
 
-273
-274
-275
-276
-277
-
-62
-
-Nouvelle teneur selon le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
-(RO 2003 956).
-Nouvelle expression selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le
-1er août 2014 (RO 2014 2243). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
-(RO 2003 956).
-Introduite par le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
-(RO 2003 956).
-Introduit par le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
-(RO 2003 956).
-
-916.401
-
-Epizooties. O
-
-Section 7278 Maladies virales des oiseaux
+Section 7279 Maladies virales des oiseaux
 A. Peste aviaire (influenza aviaire)
 Art. 122
 
@@ -4652,11 +4647,36 @@ type A. Tous les oiseaux sont considérés comme réceptifs à cette épizootie,
 
 a.
 
+274
+275
+276
+277
+278
+279
+
 des virus influenza de type A appartenant aux sous-types H5 ou H7 avec des
 séquences génomiques codant pour de multiples acides aminés basiques sur
 le site de clivage de la molécule hémagglutinine;
 
+Nouvelle teneur selon le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
+(RO 2003 956).
+Nouvelle expression selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2243). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
+(RO 2003 956).
+Introduite par le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
+(RO 2003 956).
+Introduit par le ch. I de l’O du 9 avr. 2003, en vigueur depuis le 1er mai 2003
+(RO 2003 956).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+
+63
+
+916.401
 b.
+
+Production agricole
 
 d’autres virus influenza de type A présentant, chez les poules âgées de six
 semaines, un indice de pathogénicité intraveineux supérieur à 1,2.
@@ -4668,7 +4688,7 @@ donnée à l’al. 2, let. a.
 4 La période d’incubation est de 21 jours.
 5 L’OSAV édicte des dispositions d’exécution de caractère technique sur les me-
 
-sures à prendre en cas de peste aviaire.279
+sures à prendre en cas de peste aviaire.280
 Art. 122a
 
 Peste aviaire hautement pathogène touchant la volaille domestique
@@ -4694,19 +4714,7 @@ contaminés ont été livrés.
 être transformé après cinq jours en un séquestre simple de second degré.
 4 Les mesures d’interdiction peuvent être étendues à d’autres espèces animales.
 
-278
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-279 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-63
-
-916.401
 Art. 122b
-
-Production agricole
 
 Peste aviaire hautement pathogène touchant la volaille domestique et
 d’autres oiseaux détenus en captivité: systèmes de détention et trafic
@@ -4731,6 +4739,17 @@ b.
 que la volaille soit transportée dans un abattoir pour y être directement abattue ou soit transportée hors des zones.
 
 3 Si le vétérinaire cantonal a accordé des dérogations au sens de l’al. 2, il veille:
+
+280
+
+64
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+916.401
+
+Epizooties. O
 
 a.
 
@@ -4771,13 +4790,6 @@ du vétérinaire officiel est requise pour l’épandage de fumier dans la zone 
 4 Le vétérinaire cantonal peut autoriser des dérogations aux interdictions des al. 1
 
 et 2.
-
-64
-
-916.401
-
-Epizooties. O
-
 Art. 122d
 
 Peste aviaire hautement pathogène touchant la volaille domestique et
@@ -4785,13 +4797,15 @@ d’autres oiseaux détenus en captivité: autres mesures
 
 1 Le vétérinaire cantonal veille à ce que:
 
+281
+
 a.
 
 les produits tels que la viande de volaille, les œufs de consommation, les
 œufs à couver et les poussins qui en sont éclos provenant de troupeaux contaminés, obtenus entre le moment présumé de la contamination et le moment
 où les mesures d’interdiction ont été ordonnées, soient dans la mesure du
 possible retrouvés et éliminés comme sous-produits animaux de catégorie 2
-au sens de l’art. 6 OESPA280 et à ce que les exploitations de destination
+au sens de l’art. 6 OESPA281 et à ce que les exploitations de destination
 soient nettoyées et désinfectées;
 
 b.
@@ -4806,11 +4820,19 @@ d.
 
 les personnes exposées à la contagion soient protégées.
 
-2 En se fondant sur des investigations épidémiologiques, le vétérinaire cantonal peut
+RS 916.441.22
 
+65
+
+916.401
+
+Production agricole
+
+2 En se fondant sur des investigations épidémiologiques, le vétérinaire cantonal peut
 définir une région adjacente à la zone de surveillance où le risque est accru (zone
 réglementée), et y étendre les mesures applicables aux zones de protection et de
 surveillance. L’étendue de la région réglementée est fixée par l’OSAV après consultation du vétérinaire cantonal.
+
 Art. 122e
 
 Peste aviaire faiblement pathogène touchant la volaille domestique et
@@ -4833,21 +4855,7 @@ dans d’autres unités d’élevage les enquêtes et les mesures prévues aux a
 5 D’entente avec l’OSAV, le vétérinaire cantonal peut accorder des exceptions à la
 
 mise à mort des animaux réceptifs qui doit être ordonnée en vertu de l’art. 85, al. 2,
-let. b.281
-
-280
-281
-
-RS 916.441.22
-Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-65
-
-916.401
-
-Production agricole
-
+let. b.282
 Art. 122f
 
 Peste aviaire hautement pathogène touchant les oiseaux sauvages qui
@@ -4855,6 +4863,10 @@ vivent dans la nature
 
 1 Si la peste aviaire hautement pathogène est constatée chez des oiseaux sauvages
 qui vivent dans la nature:
+
+282
+
+66
 
 a.
 
@@ -4877,6 +4889,13 @@ d.
 le vétérinaire cantonal peut, de concert avec l’autorité cantonale de la chasse,
 limiter ou interdire la chasse aux oiseaux sauvages.
 
+Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+916.401
+
+Epizooties. O
+
 2 Après
 
 avoir consulté l’OFEV, l’OSAV édicte des dispositions d’exécution de
@@ -4885,18 +4904,18 @@ caractère technique concernant les mesures contre la peste aviaire hautement pa
 B. Maladie de Newcastle
 Art. 123
 
-Généralités282
+Généralités283
 
 1 Tous
 
 les oiseaux détenus en captivité et leurs œufs à couver sont considérés
-comme sensibles à la maladie de Newcastle.283
+comme sensibles à la maladie de Newcastle.284
 
 2 La période d’incubation est de 21 jours.
 3 L’OSAV édicte des directives techniques relatives aux mesures à prendre en cas de
 
-maladie de Newcastle.284
-Art. 123a285
+maladie de Newcastle.285
+Art. 123a286
 
 Mesures en cas de suspicion et en cas d’épizootie
 
@@ -4905,30 +4924,12 @@ Mesures en cas de suspicion et en cas d’épizootie
 vétérinaire cantonal interdit le transport d’œufs, de récipients de transport et
 d’emballages d’œufs, de même que l’épandage de fumier provenant des troupeaux
 exposés à la contagion, suspects ou contaminés.
-
-282
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-283 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-284 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-285 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-66
-
-916.401
-
-Epizooties. O
-
 2 Le vétérinaire cantonal veille à ce que les produits tels que la viande de volaille, les
 
 œufs de consommation ainsi que les œufs à couver et les poussins qui en sont éclos
 provenant de troupeaux contaminés, obtenus entre le moment présumé de la contamination et le moment où les mesures d’interdiction ont été ordonnées, soient
 retrouvés et éliminés comme sous-produits animaux de catégorie 2 au sens de l’art. 6
-OESPA286. Le matériel de transport et d’emballages des œufs provenant de troupeaux contaminés doit être éliminé également s’il ne peut être dûment nettoyé et
+OESPA287. Le matériel de transport et d’emballages des œufs provenant de troupeaux contaminés doit être éliminé également s’il ne peut être dûment nettoyé et
 désinfecté.
 3 En dérogation à l’art. 94, al. 2, le vétérinaire cantonal peut, après avoir consulté
 
@@ -4937,11 +4938,34 @@ après dix jours au plus tôt, si l’examen clinique de tous les animaux du tro
 sensibles à l’épizootie, l’examen sérologique du sang et la détection du génome du
 virus sur un échantillon d’animaux exposés à la contagion ont donné un résultat
 négatif.
+
+283
+284
+285
+286
+287
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+RS 916.441.22
+
+67
+
+916.401
+
+Production agricole
+
 4 Le séquestre simple de 2e degré sur le troupeau contaminé est levé au plus tôt après
 21 jours, lorsque tous les animaux des espèces sensibles ont été éliminés et que les
 locaux ont été nettoyés et désinfectés.
 
-Art. 123b287
+Art. 123b288
 
 Maladie de Newcastle chez la volaille domestique
 
@@ -4980,25 +5004,11 @@ c.
 4 Il place sous quarantaine selon l’art. 68 les unités d’élevage dans lesquelles ont été
 
 transportés des œufs à couver ou des animaux au sens de l’al. 2, let. a.
-
-286
-287
-
-RS 916.441.22
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-67
-
-916.401
-
-Production agricole
-
 5 Le fumier ne doit pas être transporté hors des zones de protection et de surveil-
 
 lance. L’épandage dans les zones de protection est soumis à autorisation du vétérinaire officiel.
-Art. 123c288
-Art. 124289
+Art. 123c289
+Art. 124290
 
 Maladie de Newcastle chez les pigeons
 
@@ -5010,6 +5020,20 @@ les zones de protection et de surveillance ne sont pas applicables.
 dérogation à l’art. 81, la vaccination des pigeons au moyen d’un vaccin
 inactivé, autorisé par l’OSAV, est admise.
 
+288
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+289 Abrogé par le ch. I de l’O du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6859).
+290 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+68
+
+916.401
+
+Epizooties. O
+
 3 Les pigeons voyageurs présentés à des manifestations, telles que marchés, con-
 
 cours et autres événements, doivent avoir été vaccinés au moyen d’un vaccin visé à
@@ -5019,7 +5043,7 @@ avant la manifestation.
 4 En concertation avec l’OSAV, le vétérinaire cantonal peut accorder des déroga-
 
 tions à l’obligation de mettre les pigeons à mort qu’exigerait l’art. 85, al. 2, let. b.
-Art. 125290
+Art. 125291
 
 Maladie de Newcastle chez d’autres oiseaux détenus en captivité
 
@@ -5056,22 +5080,7 @@ e.
 
 fièvre de la Vallée du Rift;
 
-f.291 …
-288
-289
-
-Abrogé par le ch. I de l’O du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-290 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-68
-
-916.401
-
-Epizooties. O
-
+f.292 …
 g.
 
 clavelée et variole caprine.
@@ -5084,13 +5093,25 @@ Selon la situation de l’épizootie, l’OSAV peut déroger aux art. 90 et 92 e
 des restrictions supplémentaires ou accorder des allégements dans le trafic des
 animaux et des produits animaux dans les zones de protection et de surveillance.
 
+291
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+292 Abrogée par le ch. I de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
+
+69
+
+916.401
+
+Production agricole
+
 Chapitre 3
 Section 1
 
 Epizooties à éradiquer
 Dispositions communes
 
-Art. 128292
+Art. 128293
 
 Champ d’application
 
@@ -5104,11 +5125,11 @@ Recherche des causes d’avortement
 1 Le détenteur annonce à un vétérinaire tout avortement d’animaux de l’espèce
 
 bovine après une durée de gestation de trois mois ou plus, ainsi que tout avortement
-d’animaux des espèces ovine, caprine et porcine.293
+d’animaux des espèces ovine, caprine et porcine.294
 2 Le vétérinaire doit procéder à un examen si un avortement est survenu dans une
 
 étable de marchand de bétail ou pendant l’estivage et si plus d’un animal avorte en
-l’espace de quatre mois dans un troupeau d’animaux à onglons.294
+l’espace de quatre mois dans un troupeau d’animaux à onglons.295
 3 L’examen porte:
 
 a.
@@ -5125,30 +5146,11 @@ Chlamydia;
 c.
 
 chez les porcs: sur Brucella suis, le syndrome dysgénésique et respiratoire
-du porc, la maladie d’Aujeszky.295
+du porc, la maladie d’Aujeszky.296
 
 4 Le vétérinaire ordonne l’examen des arrière-faix et des avortons. Des échantillons
 
-de sang prélevés sur les mères ayant avorté doivent en outre être envoyés au laboratoire.296
-291
-292
-
-Abrogée par le ch. I de l’O du 16 mai 2007, avec effet au 1er juil. 2007 (RO 2007 2711).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-293 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-294 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-295 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-69
-
-916.401
-
-Production agricole
-
+de sang prélevés sur les mères ayant avorté doivent en outre être envoyés au laboratoire.297
 5 Le vétérinaire cantonal ordonne de cas en cas d’autres examens supplémentaires.
 
 Art. 130
@@ -5158,8 +5160,31 @@ Surveillance du cheptel suisse
 1 Le cheptel suisse est surveillé au moyen de contrôles par sondage des troupeaux ou
 
 des animaux.
-2 Le contrôle par sondage des troupeaux sert à confirmer que la Suisse est indemne
 
+293
+294
+295
+296
+297
+
+70
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+916.401
+
+Epizooties. O
+
+2 Le contrôle par sondage des troupeaux sert à confirmer que la Suisse est indemne
 d’une épizootie à éradiquer donnée.
 3 Après consultation des cantons, l’OSAV détermine:
 
@@ -5167,17 +5192,17 @@ a.
 
 à quelles intervalles doivent être effectués les contrôles par sondage;
 
-b.297 la taille nécessaire de l’échantillonnage;
+b.298 la taille nécessaire de l’échantillonnage;
 c.
 
 quelles procédures d’examen doivent être appliquées et quel matériel doit
 être prélevé;
 
-d.298 dans quels laboratoires les échantillons doivent être analysés.
+d.299 dans quels laboratoires les échantillons doivent être analysés.
 4 Il ordonne, après concertation avec les vétérinaires cantonaux, les examens sup-
 
 plémentaires à effectuer au cas où un ou plusieurs troupeaux se révèlent contaminés.
-Art. 130a299
+Art. 130a300
 
 Examens de contrôle après l’apparition d’une épizootie
 
@@ -5187,7 +5212,7 @@ le vétérinaire cantonal vérifie leur efficacité à l’aide d’un examen de
 2 Il détermine l’échantillon de troupeaux ou d’animaux nécessaire aux examens de
 
 contrôle après consultation de l’OSAV.
-Art. 131300
+Art. 131301
 
 Indemnisation
 
@@ -5205,29 +5230,6 @@ Diagnostic
 1 Le diagnostic de fièvre charbonneuse est établi par la mise en évidence de Bacillus
 
 anthracis. Pour l’examen, il faut envoyer du sang aspiré dans une seringue.
-296
-297
-298
-299
-300
-
-70
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-916.401
-
-Epizooties. O
-
 2 La période d’incubation est de 15 jours.
 
 Art. 133
@@ -5235,7 +5237,24 @@ Art. 133
 Annonce au médecin cantonal
 
 Le vétérinaire cantonal annonce tout cas de fièvre charbonneuse au médecin cantonal.
+
+298
+
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
+299 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
+300 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+301 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+71
+
+916.401
 Art. 134
+
+Production agricole
 
 Mesures lors du constat de fièvre charbonneuse
 
@@ -5250,7 +5269,7 @@ b.
 
 la mise à mort sans saignée des animaux atteints;
 
-c.301 l’élimination des animaux tués ou péris;
+c.302 l’élimination des animaux tués ou péris;
 d.
 
 la prise de la température des animaux menacés deux fois par jour;
@@ -5286,17 +5305,7 @@ Diagnostic
 corps contre Herpèsvirus suis type I ou de l’agent infectieux.
 2 La période d’incubation est de 21 jours.
 
-301
-
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
-(RO 2001 1337).
-
-71
-
-916.401
-Art. 137302
-
-Production agricole
+Art. 137303
 
 Reconnaissance officielle
 
@@ -5309,6 +5318,20 @@ Obligation d’annoncer
 
 Les laboratoires d’examen annoncent au vétérinaire cantonal le constat de maladie
 d’Aujeszky chez tous les animaux.
+
+302
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1337).
+303 Nouvelle teneur selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
+(RO 1999 1523).
+
+72
+
+916.401
+
+Epizooties. O
+
 Art. 139
 
 Mesures en cas de suspicion
@@ -5364,17 +5387,6 @@ Mise en valeur de la viande
 La viande d’animaux provenant d’effectifs sous séquestre doit être mise en valeur
 conformément aux instructions de l’OSAV.
 
-302
-
-72
-
-Nouvelle teneur selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
-(RO 1999 1523).
-
-916.401
-
-Epizooties. O
-
 Section 4
 
 Rage
@@ -5384,14 +5396,26 @@ Art. 142
 Diagnostic
 
 1 L’OSAV désigne un centre national de la rage chargé du diagnostic.
-2 La période d’incubation est de 120 jours.303
+2 La période d’incubation est de 120 jours.304
 
-Art. 142a304
+Art. 142a305
 
 Reconnaissance officielle
 
 Tous les troupeaux de bétail sont reconnus officiellement indemnes de la rage.
+304
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+305 Introduit par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er avr. 1999
+(RO 1999 1523).
+
+73
+
+916.401
 Art. 143
+
+Production agricole
 
 Obligation d’annoncer
 
@@ -5431,20 +5455,7 @@ des animaux domestiques présentant un comportement suspect de rage doivent êtr
 sauvages suspects de rage. Les organes de la police des épizooties, les personnes
 autorisées à chasser et les particuliers menacés peuvent également mettre à mort de
 tels animaux.
-
-303
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-304 Introduit par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er avr. 1999
-(RO 1999 1523).
-
-73
-
-916.401
 Art. 145
-
-Production agricole
 
 Animaux exposés à la contagion
 
@@ -5472,9 +5483,16 @@ Mesures lors du constat de rage
 1 Les animaux domestiques manifestement atteints de rage doivent être immédiate-
 
 ment mis à mort.
-2 En cas de constat de rage, le vétérinaire cantonal délimite une zone d’interdiction
 
+74
+
+916.401
+
+Epizooties. O
+
+2 En cas de constat de rage, le vétérinaire cantonal délimite une zone d’interdiction
 adaptée au cas et à la situation topographique. Il ordonne en outre:
+
 a.
 
 des mesures d’interdiction adéquates pour les troupeaux où des animaux
@@ -5496,7 +5514,7 @@ Mesures dans la zone d’interdiction
 
 1 Les dispositions ci-après s’appliquent à la zone d’interdiction:
 
-74
+306
 
 a.
 
@@ -5526,14 +5544,10 @@ la police, la police de la chasse ou les personnes autorisées à chasser abatte
 les chiens errants qui ne peuvent être capturés. Dans la mesure du possible,
 on fera appel au détenteur pour capturer l’animal;
 
-916.401
-
-Epizooties. O
-
 f.
 
 les animaux tués, le gibier mort et les têtes coupées doivent être éliminés
-comme sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA305, à
+comme sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA306, à
 moins que les cadavres ou les têtes doivent être envoyés pour examen au
 centre de la rage;
 
@@ -5552,7 +5566,14 @@ jours; passé ce délai, ils doivent subir un examen vétérinaire officiel. Jus
 ce moment, ils ne peuvent être tués qu’avec l’autorisation du vétérinaire
 officiel;
 
+RS 916.441.22
+
+75
+
+916.401
 i.
+
+Production agricole
 
 des mesures pour la protection du public doivent être prises dans les jardins
 zoologiques, les parcs d’animaux sauvages et autres institutions semblables
@@ -5581,26 +5602,18 @@ Vaccinations
 1 Les vaccinations des animaux domestiques doivent être attestées par le vétérinaire
 
 dans le certificat de vaccination. Le numéro de la puce électronique ou du tatouage
-du chien doit être inscrit dans le certificat de vaccination. L’OSAV édicte des dispositions d’exécution de caractère technique sur la manière d’effectuer les vaccinations.306
+du chien doit être inscrit dans le certificat de vaccination. L’OSAV édicte des dispositions d’exécution de caractère technique sur la manière d’effectuer les vaccinations.307
 2 Les dispositions suivantes s’appliquent aux animaux sauvages:
 
-a.
+307
 
-305
-306
+76
+
+a.
 
 les cantons procèdent à des campagnes de vaccination pour l’immunisation
 orale des renards dans les territoires où apparaît la rage du renard. Les campagnes de vaccination peuvent être étendues à d’autres territoires, si cela est
 nécessaire;
-RS 916.441.22
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-
-75
-
-916.401
-
-Production agricole
 
 b.
 
@@ -5624,6 +5637,13 @@ e.
 l’OSAV et le centre de la rage coordonnent et surveillent les campagnes de
 vaccination.
 
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
+
+916.401
+
+Epizooties. O
+
 Section 5
 
 Brucellose bovine
@@ -5644,7 +5664,7 @@ Diagnostic
 
 1 Le diagnostic de brucellose bovine est établi si:
 
-a.307 l’examen sérologique du sang a donné un résultat positif; ou si
+a.308 l’examen sérologique du sang a donné un résultat positif; ou si
 b.
 
 Brucella abortus a été mise en évidence dans le matériel soumis à examen.
@@ -5670,17 +5690,6 @@ chez d’autres animaux domestiques ou sauvages.
 2 Le vétérinaire cantonal annonce tout cas de brucellose bovine au médecin cantonal
 
 et au chimiste cantonal.
-307
-
-76
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-916.401
-
-Epizooties. O
-
 Art. 154
 
 Mesures en cas de suspicion
@@ -5699,7 +5708,18 @@ l’examen bactériologique de tous les arrière-faix et de tous les avortons ju
 2 La suspicion est considérée comme infirmée lorsque deux examens sérologiques
 
 du sang de tous les animaux âgés de plus de douze mois ont donné un résultat négatif. Le deuxième examen doit être effectué 40 à 60 jours après le premier.
+
+308
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+77
+
+916.401
 Art. 155
+
+Production agricole
 
 Mesures lors du constat de brucellose bovine
 
@@ -5719,7 +5739,7 @@ l’évacuation des eaux fœtales;
 c.
 
 l’élimination des arrière-faix et de tous les avortons comme sous-produits
-animaux de catégorie 2 au sens de l’art. 6 OESPA308;
+animaux de catégorie 2 au sens de l’art. 6 OESPA309;
 
 d.
 
@@ -5753,16 +5773,6 @@ Abattage
 
 maux provenant de troupeaux contaminés soit renseigné sur les dangers de transmission de la maladie à l’homme.
 2 L’abattage doit être effectué sous surveillance vétérinaire.
-308
-
-RS 916.441.22
-
-77
-
-916.401
-
-Production agricole
-
 3 Le vétérinaire officiel fait un rapport d’autopsie au vétérinaire cantonal.
 
 Art. 157
@@ -5770,6 +5780,16 @@ Art. 157
 Examen de contrôle
 
 Durant l’année qui suit la levée du séquestre, tous les arrière-faix et les avortons doivent être soumis à un examen bactériologique.
+
+309
+
+78
+
+RS 916.441.22
+
+916.401
+
+Epizooties. O
 
 Section 6
 
@@ -5782,7 +5802,7 @@ Champ d’application
 1 Les dispositions de la présente section sont applicables à la lutte contre l’infection
 
 des bovins par Mycobacterium bovis, Mycobacterium caprae et Mycobacterium
-tuberculosis.309
+tuberculosis.310
 2 Si l’épizootie est constatée chez d’autres espèces animales, le vétérinaire cantonal
 
 ordonne les mesures nécessaires qui s’imposent pour lutter contre la tuberculose
@@ -5793,7 +5813,7 @@ Diagnostic
 
 1 Le diagnostic de tuberculose est établi:
 
-a.310 par la mise en évidence de Mycobacterium bovis, Mycobacterium caprae ou
+a.311 par la mise en évidence de Mycobacterium bovis, Mycobacterium caprae ou
 de Mycobacterium tuberculosis dans le matériel soumis à examen;
 b.
 
@@ -5820,20 +5840,6 @@ Obligation d’annoncer
 1 Le vétérinaire cantonal annonce tout cas de tuberculose dans un troupeau de bétail
 
 laitier au médecin cantonal et au chimiste cantonal.
-
-309
-
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-310 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-78
-
-916.401
-
-Epizooties. O
-
 2 Si la tuberculose est constatée chez d’autres espèces animales, le cas doit être
 
 annoncé sans délai au vétérinaire cantonal.
@@ -5846,6 +5852,19 @@ Mesures en cas de suspicion
 contagion, le vétérinaire cantonal ordonne le séquestre simple de premier degré sur
 le troupeau jusqu’à ce que la suspicion soit infirmée.
 2 La suspicion est considérée comme infirmée lorsque:
+
+310
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+311 Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+79
+
+916.401
+
+Production agricole
 
 a.
 
@@ -5865,12 +5884,12 @@ Mesures lors du constat de tuberculose
 1 En cas de constat de tuberculose, le vétérinaire cantonal ordonne le séquestre sim-
 
 ple de premier degré sur le troupeau contaminé. Il ordonne en outre:
-a.311 l’isolement immédiat des animaux contaminés ou suspects;
-abis.312 l’abattage des animaux suspects et la mise à mort des animaux contaminés
+a.312 l’isolement immédiat des animaux contaminés ou suspects;
+abis.313 l’abattage des animaux suspects et la mise à mort des animaux contaminés
 dans un délai de dix jours;
 b.
 
-l’élimination du lait d’animaux contaminés ou suspects comme sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA313, ou sa cuisson et
+l’élimination du lait d’animaux contaminés ou suspects comme sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA314, ou sa cuisson et
 son utilisation dans le troupeau même pour l’alimentation des animaux;
 
 c.
@@ -5890,26 +5909,34 @@ Abattage
 vétérinaire officielle.
 2 Le vétérinaire officiel fait un rapport d’autopsie au vétérinaire cantonal compétent.
 
-311
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-312 Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-313 RS 916.441.22
-
-79
-
-916.401
 Art. 165
 
-Production agricole
-
-Contrôle de vérification314
+Contrôle de vérification315
 
 Si la tuberculose a été constatée dans un troupeau, tous les bovins du troupeau âgés
 de plus de six semaines seront réexaminés quant à la tuberculose une année après la
-levée du séquestre.315
+levée du séquestre.316
+
+312
+313
+314
+315
+316
+
+80
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+RS 916.441.22
+Le titre a été adapté en application de l’art. 12 al. 1 de la Loi du 18 juin 2004 sur les
+publications officielles (RS 170.512).
+Erratum du 11 juin 2013 (RO 2013 1601).
+
+916.401
+
+Epizooties. O
 
 Section 7
 
@@ -5921,7 +5948,7 @@ Diagnostic
 
 1 Le diagnostic de leucose bovine enzootique (LBE) est établi lorsque l’examen
 
-sérologique du sang a donné un résultat positif.316
+sérologique du sang a donné un résultat positif.317
 2 La période d’incubation est de 90 jours.
 
 Art. 167
@@ -5932,7 +5959,7 @@ Reconnaissance officielle et surveillance
 
 LBE. En cas de suspicion ou lors de constat de LBE, la reconnaissance officielle est
 retirée au troupeau concerné jusqu’à la levée du séquestre.
-2 …317
+2 …318
 
 Art. 168
 
@@ -5964,22 +5991,8 @@ bovins du troupeau de provenance âgés de plus de 24 mois a donné un résultat
 4 Dans le troupeau où se trouve un animal exposé à la contagion, le vétérinaire cantonal ordonne:
 
 a.
-314
 
 l’isolement de l’animal exposé à la contagion;
-
-Le titre a été adapté en application de l’art. 12 al. 1 de la Loi du 18 juin 2004 sur les
-publications officielles (RS 170.512).
-315 Erratum du 11 juin 2013 (RO 2013 1601).
-316 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-317 Abrogé par le ch. I de l’O du 28 mars 2001, avec effet au 15 avr. 2001 (RO 2001 1337).
-
-80
-
-916.401
-
-Epizooties. O
 
 b.
 
@@ -5995,11 +6008,22 @@ Mesures lors du constat de LBE
 1 Lorsque la LBE est constatée, le vétérinaire cantonal ordonne le séquestre simple
 
 de premier degré sur le troupeau contaminé. Il ordonne en outre:
+317
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+318 Abrogé par le ch. I de l’O du 28 mars 2001, avec effet au 15 avr. 2001 (RO 2001 1337).
+
+81
+
+916.401
 a.
+
+Production agricole
 
 l’abattage des animaux suspects et contaminés;
 
-b.318 la pasteurisation des sous-produits de la transformation du lait des troupeaux
+b.319 la pasteurisation des sous-produits de la transformation du lait des troupeaux
 mis sous séquestre avant qu’ils ne servent d’aliment pour les veaux;
 c.
 
@@ -6014,7 +6038,7 @@ veau nouveau-né, et lorsque
 
 b.
 
-deux examens sérologiques des autres animaux, effectués à 90 jours d’intervalle au moins, ont donné un résultat négatif.319
+deux examens sérologiques des autres animaux, effectués à 90 jours d’intervalle au moins, ont donné un résultat négatif.320
 
 3 Le premier échantillon destiné aux examens sérologiques peut être prélevé au plus
 tôt 90 jours après l’élimination du dernier animal contaminé du troupeau.
@@ -6034,7 +6058,7 @@ si l’examen sérologique du sang a donné un résultat positif; ou
 
 b.
 
-si l’Herpèsvirus bovin type I a été mis en évidence.320
+si l’Herpèsvirus bovin type I a été mis en évidence.321
 
 2 La période d’incubation est de 30 jours.
 
@@ -6046,24 +6070,9 @@ Reconnaissance officielle et surveillance
 
 d’IBR/IPV. En cas de suspicion ou lors du constat d’IBR/IPV, la reconnaissance
 officielle est retirée au troupeau concerné jusqu’à la levée du séquestre.
-318
-
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5647).
-319 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
-(RO 2001 1337).
-320 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-81
-
-916.401
-
-Production agricole
-
 2 Les taureaux d’élevage âgés de plus de 24 mois doivent être soumis annuellement
 
-à un examen sérologique du sang.321
+à un examen sérologique du sang.322
 Art. 172
 
 Mesures en cas de suspicion
@@ -6071,6 +6080,23 @@ Mesures en cas de suspicion
 1 En cas de suspicion d’IBR/IPV ou lorsque des animaux ont été exposés à la con-
 
 tagion, le vétérinaire cantonal ordonne:
+319
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5647).
+320 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1337).
+321 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+322 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1337).
+
+82
+
+916.401
+
+Epizooties. O
+
 a.
 
 le séquestre simple de premier degré sur le troupeau concerné jusqu’à ce que
@@ -6117,19 +6143,8 @@ pas être utilisée pour l’insémination artificielle. L’OSAV peut, après c
 des vétérinaires cantonaux, autoriser l’emploi de semence qui a été récoltée avant le
 moment présumé de la contamination.
 
-321
-
-82
-
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
-(RO 2001 1337).
-
-916.401
-
-Epizooties. O
-
-Section 8a322 Diarrhée virale bovine (BVD)
-Art. 174a323
+Section 8a323 Diarrhée virale bovine (BVD)
+Art. 174a324
 
 Champ d’application et diagnostic
 
@@ -6142,7 +6157,20 @@ des procédures approuvées par l’OSAV a donné un résultat positif.
 3 L’OSAV édicte des directives techniques relatives aux conditions que doivent
 
 remplir les laboratoires, et auxquelles doivent satisfaire le prélèvement des échantillons et les méthodes d’analyses.
-Art. 174b324
+
+323
+
+Introduite par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4659).
+324 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+83
+
+916.401
+Art. 174b325
+
+Production agricole
 
 Reconnaissance officielle et surveillance
 
@@ -6156,7 +6184,7 @@ d’interdiction.
 lance des troupeaux de bovins. Il peut y exiger que les veaux nouveau-nés et mortnés soient soumis à un examen virologique de dépistage de la BVD cinq jours au
 plus tard après leur naissance et que les veaux nouveau-nés soient frappés d’une
 interdiction de transport jusqu’à obtention du résultat négatif des analyses.
-Art. 174c325
+Art. 174c326
 
 Exposition à la contagion
 
@@ -6179,29 +6207,12 @@ b.
 
 l’examen virologique du veau ou du veau mort-né a donné un résultat négatif.
 
-322
-
-Introduite par le ch. I de l’O du 12 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4659).
-323 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-324 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-325 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-83
-
-916.401
-
-Production agricole
-
 4 Aucun bovin ne doit quitter l’exploitation touchée dès le moment où un animal
 
 visé à l’al. 2 a vêlé et jusqu’au moment où l’examen virologique du veau ou de
 l’animal mort-né a donné un résultat négatif. La cession d’animaux destinés à
 l’abattage immédiat est admise.
-Art. 174d326
+Art. 174d327
 
 Cas de suspicion de BVD
 
@@ -6220,6 +6231,21 @@ un résultat positif.
 2 En cas de suspicion, le vétérinaire cantonal ordonne sur tous les troupeaux de
 
 l’unité d’élevage de bovins concernée:
+325
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+326 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+327 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+84
+
+916.401
+
+Epizooties. O
+
 a.
 
 le séquestre simple de premier degré jusqu’à ce que la suspicion soit infirmée;
@@ -6235,7 +6261,7 @@ pourrait être externe à l’exploitation bovine touchée.
 4 La suspicion est considérée comme infirmée lorsque l’examen virologique de tous
 
 les animaux examinés a donné un résultat négatif.
-Art. 174e327
+Art. 174e328
 
 Constat de BVD
 
@@ -6243,9 +6269,6 @@ Constat de BVD
 
 premier degré sur tous les troupeaux de l’unité d’élevage de bovins contaminée. Il
 ordonne en outre:
-
-326
-
 a.
 
 l’abattage de l’animal contaminé et celui des descendants directs des femelles contaminées;
@@ -6268,17 +6291,6 @@ e.
 l’examen virologique des veaux et des veaux mort-nés issus des animaux
 visés à la let. d, dans les cinq jours au plus tard après leur naissance;
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-327 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-84
-
-916.401
-
-Epizooties. O
-
 f.
 
 l’interdiction de transporter les animaux visés à la let. d, jusqu’à ce que l’état
@@ -6300,7 +6312,18 @@ et après le nettoyage et la désinfection des locaux de stabulation.
 visé à l’al. 1, let. d, a vêlé et jusqu’au moment où l’examen virologique du veau ou
 de l’animal mort-né a donné un résultat négatif. La cession d’animaux destinés à
 l’abattage immédiat est admise.
-Art. 174f328
+
+328
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+85
+
+916.401
+Art. 174f329
+
+Production agricole
 
 Marchés et expositions de bétail
 
@@ -6308,14 +6331,14 @@ Seuls des bovins provenant d’exploitations reconnues indemnes de BVD peuvent
 être présentés à des marchés ou à des expositions de bétail. Cette exigence n’est pas
 applicable, s’il est certain que tous les bovins présentés seront directement conduits
 à l’abattage après avoir été présentés.
-Art. 174g329
+Art. 174g330
 
 Vaccinations
 
 Les vaccinations contre la BVD sont interdites.
-Art. 174h et 174i330
+Art. 174h et 174i331
 
-Section 9331 Encéphalopathies spongiformes transmissibles
+Section 9332 Encéphalopathies spongiformes transmissibles
 A. Dispositions communes
 Art. 175
 
@@ -6323,24 +6346,7 @@ Champ d’application
 
 Les dispositions de la présente section sont applicables à la lutte contre les encéphalopathies spongiformes des animaux des espèces bovine, ovine et caprine;
 l’art. 181 est réservé.
-
-328
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-329 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-330 Abrogés par le ch. I de l’O du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6859,
-2012 203).
-331 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-
-85
-
-916.401
 Art. 176
-
-Production agricole
 
 Diagnostic et prélèvement d’échantillons
 
@@ -6366,7 +6372,24 @@ les exigences fixées à l’art. 312, al. 2, let. a et c, et qui sont agréés 
 méthodes d’analyse doivent être reconnues par l’OSAV.
 4 L’OSAV émet des dispositions d’exécution de caractère technique sur les prélè-
 
-vements d’échantillons, le traitement des carcasses et les autres analyses.332
+vements d’échantillons, le traitement des carcasses et les autres analyses.333
+329
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+330 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+331 Abrogés par le ch. I de l’O du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6859,
+2012 203).
+332 Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
+
+86
+
+916.401
+
+Epizooties. O
+
 Art. 177
 
 Surveillance
@@ -6385,15 +6408,12 @@ L’OSAV encourage les recherches sur d’éventuelles relations épidémiologiq
 entre les modifications neuropathologiques indiquant des encéphalopathies spongiformes chez l’animal et chez l’homme.
 
 B. Encéphalopathie spongiforme bovine (ESB)
-Art. 179333
+Art. 179334
 
 Surveillance
 
 Les animaux de l’espèce bovine ayant atteint l’âge prouvé ou présumé de 48 mois
 doivent être examinés à l’égard de la protéine-prion s’ils:
-
-332
-
 a.
 
 ont péri;
@@ -6405,17 +6425,6 @@ ont été tués dans un autre but que l’abattage;
 c.
 
 ont été emmenés à l’abattoir malades ou accidentés.
-
-Nouvelle teneur selon le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juil. 2007
-(RO 2007 2711).
-333 Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1467).
-
-86
-
-916.401
-
-Epizooties. O
 
 Art. 179a
 
@@ -6444,6 +6453,19 @@ Mesures en cas de suspicion
 
 duction de viande.
 3 Si les symptômes de la maladie persistent, le vétérinaire cantonal ordonne:
+
+333
+
+Nouvelle teneur selon le ch. I de l’O du 16 mai 2007, en vigueur depuis le 1er juil. 2007
+(RO 2007 2711).
+334 Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1467).
+
+87
+
+916.401
+
+Production agricole
 
 a.
 
@@ -6486,13 +6508,7 @@ troupeau dans lequel l’animal contaminé:
 1. se trouvait immédiatement avant d’être tué,
 2. est né et a été élevé;
 
-87
-
-916.401
-
-Production agricole
-
-c.334 l’enregistrement et la mise à mort, au plus tard à la fin de la phase de production, de tous les animaux de l’espèce bovine nés entre un an avant et un
+c.335 l’enregistrement et la mise à mort, au plus tard à la fin de la phase de production, de tous les animaux de l’espèce bovine nés entre un an avant et un
 an après la naissance de l’animal contaminé et qui, durant ce laps de temps,
 ont fait partie du troupeau visé à la let. b, ch. 2;
 d.
@@ -6513,16 +6529,28 @@ le nettoyage des emplacements et des ustensiles contaminés.
 2 Le vétérinaire cantonal certifie au détenteur des animaux que les mesures prévues à
 
 l’al. 1 ont été exécutées et lui communique le résultat des analyses.
+
+335
+
+88
+
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+
+916.401
+
+Epizooties. O
+
 Art. 179d
 
 Retrait du matériel à risque spécifié et autres mesures lors de
 l’abattage et de la découpe
 
 1 Par matériel à risque spécifié, on entend le crâne sans la mâchoire inférieure, le
-cerveau, les yeux ainsi que la moelle épinière des bovins âgés de plus de 12 mois.335
+cerveau, les yeux ainsi que la moelle épinière des bovins âgés de plus de 12 mois.336
 2 Le matériel à risque spécifié doit être éliminé directement après l’abattage comme
 
-sous-produit animal de catégorie 1 conformément à l’art. 22 OESPA336.337
+sous-produit animal de catégorie 1 conformément à l’art. 22 OESPA337.338
 3 La base du cerveau ne doit pas être détruite après l’étourdissement.
 4 L’OSAV peut accorder des dérogations aux al. 1 à 3 dans la mesure où les car-
 
@@ -6543,23 +6571,6 @@ Animaux suspects
 1 Il y a suspicion clinique de tremblante lorsque des démangeaisons chroniques, des
 
 troubles nerveux centraux ou d’autres signes pathologiques caractéristiques de la
-
-334
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-335 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-336 RS 916.441.22
-337 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-88
-
-916.401
-
-Epizooties. O
-
 tremblante apparaissent chez des moutons et des chèvres âgés de plus de douze
 mois.
 2 Il y a suspicion de tremblante basée sur un test en laboratoire lorsque la protéine-
@@ -6580,6 +6591,20 @@ duction de viande.
 
 simple de premier degré sur le troupeau.
 4 Si les symptômes de la maladie persistent, le vétérinaire cantonal ordonne:
+
+336
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+337 RS 916.441.22
+338 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+
+89
+
+916.401
+
+Production agricole
 
 a.
 
@@ -6602,7 +6627,7 @@ sans délai au contrôle des viandes. L’animal ne peut être abattu qu’avec 
 
 la protéine-prion est mise en évidence par un examen de laboratoire,
 l’échantillon doit être envoyé sans délai au laboratoire de référence pour la confirmation du résultat.
-Art. 180b338
+Art. 180b339
 
 Constat de tremblante
 
@@ -6610,9 +6635,6 @@ Constat de tremblante
 
 ou dans les troupeaux qui ont fait l’objet d’une enquête épidémiologique concertée
 avec l’OSAV et qui se révèlent contaminés, le vétérinaire cantonal ordonne:
-
-338
-
 a.
 
 le séquestre simple de premier degré sur le troupeau et l’enregistrement de
@@ -6633,14 +6655,6 @@ la recherche et la mise à mort de la mère de l’animal contaminé;
 e.
 
 la recherche et la mise à mort de tous les descendants directs de mères contaminées;
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-
-89
-
-916.401
-
-Production agricole
 
 f.
 
@@ -6664,7 +6678,19 @@ VRQ.
 4 Lors de l’abattage d’animaux âgés de moins de deux mois (al. 1, let. f), il faut
 
 éliminer la tête et les organes de la cavité abdominale de ces animaux conformément
-à l’art. 22, al. 1, OESPA339.340
+à l’art. 22, al. 1, OESPA340.341
+339
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+340 RS 916.441.22
+
+90
+
+916.401
+
+Epizooties. O
+
 5 Pour les races rares, le vétérinaire cantonal peut, à titre exceptionnel et en accord
 
 avec l’OSAV, ne pas ordonner la mise à mort du troupeau (al. 1, let. f). Dans ce cas,
@@ -6679,7 +6705,7 @@ l’abattage et de la découpe
 
 1 Par matériel à risque spécifié on entend:
 
-a.341 en ce qui concerne les ovins et les caprins âgés de plus douze mois ou chez
+a.342 en ce qui concerne les ovins et les caprins âgés de plus douze mois ou chez
 lesquels une incisive permanente a percé la gencive: le cerveau non extrait
 de la boîte crânienne, les yeux, la moelle épinière avec la dure-mère (Dura
 mater) et les amygdales;
@@ -6690,28 +6716,8 @@ l’iléon.
 
 2 Le matériel à risque spécifié doit être éliminé directement après l’abattage comme
 
-sous-produit animal de catégorie 1 (art. 22 OESPA342).343 La moelle épinière peut
+sous-produit animal de catégorie 1 (art. 22 OESPA343).344 La moelle épinière peut
 aussi être éliminée après la découpe si elle appartient à des carcasses non fendues
-
-339
-340
-
-RS 916.441.22
-Nouvelle teneur selon le ch. II 4 de l’annexe 8 à l’O du 25 mai 2011 concernant
-l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
-(RO 2011 2699).
-341 RO 2004 4157
-342 RS 916.441.22
-343 Nouvelle teneur selon le ch. II 4 de l’annexe 8 à l’O du 25 mai 2011 concernant
-l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
-(RO 2011 2699).
-
-90
-
-916.401
-
-Epizooties. O
-
 dont la colonne vertébrale non ouverte, comprenant la moelle épinière, est éliminée
 comme matériel à risque spécifié.
 3 La base du cerveau ne doit pas être détruite après l’étourdissement.
@@ -6726,6 +6732,23 @@ d’ovins et de caprins.
 
 veillent l’exécution des mesures dans leurs domaines de compétence respectifs.
 
+341
+
+Nouvelle teneur selon le ch. II 4 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
+(RO 2011 2699).
+342 RO 2004 4157
+343 RS 916.441.22
+344 Nouvelle teneur selon le ch. II 4 de l’annexe 8 à l’O du 25 mai 2011 concernant
+l’élimination des sous-produits animaux, en vigueur depuis le 1er juil. 2011
+(RO 2011 2699).
+
+91
+
+916.401
+
+Production agricole
+
 D. Autres encéphalopathies spongiformes
 Art. 181
 1 L’observation d’une encéphalopathie spongiforme chez d’autres espèces animales
@@ -6738,7 +6761,7 @@ tantes.
 
 vés chez d’autres espèces animales.
 
-Section 9a344 Syndrome dysgénésique et respiratoire du porc
+Section 9a345 Syndrome dysgénésique et respiratoire du porc
 Art. 182
 
 Diagnostic
@@ -6763,20 +6786,9 @@ Reconnaissance officielle
 Tous les troupeaux de porcs sont reconnus officiellement indemnes du SDRP. En
 cas de suspicion ou en cas d’épizootie, la reconnaissance officielle est retirée au
 troupeau touché jusqu’à la levée du séquestre.
-
-344
-
-Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-
-91
-
-916.401
 Art. 184
 
-Production agricole
-
-Suspicion345
+Suspicion346
 
 1 Il y a suspicion de SDRP:
 
@@ -6801,13 +6813,26 @@ e.
 
 si l’examen sérologique sur un animal a donné un résultat positif; ou
 
-f.346 si de la semence, des ovules ou des embryons importés ont été utilisés pour
+f.347 si de la semence, des ovules ou des embryons importés ont été utilisés pour
 l’insémination artificielle ou le transfert d’embryons.
+345
+
+Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+346 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+92
+
+916.401
+
+Epizooties. O
+
 2 Il n’y a pas de suspicion au sens de l’al. 1, let. f, si l’on a utilisé pour l’insé-
 
 mination artificielle ou le transfert d’embryons, de la semence, des ovules ou des
 embryons congelés importés provenant d’une exploitation dont le test à l’égard du
-virus du SDRP, effectué au plus tôt 90 jours après la récolte, s’est révélé négatif.347
+virus du SDRP, effectué au plus tôt 90 jours après la récolte, s’est révélé négatif.348
 Art. 185
 
 Mesures en cas de suspicion
@@ -6842,38 +6867,42 @@ e.
 la destruction de la semence des verrats dont l’examen sérologique s’est
 révélé positif;
 
-f.348 l’examen sérologique et l’examen de mise en évidence du virus sur un
-échantillon représentatif de truies ayant fait l’objet d’une insémination artifi-
-
-345
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-346 Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-347 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-348 Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-92
-
-916.401
-
-Epizooties. O
-
-cielle ou d’un transfert d’embryons avec des semences, des ovules ou des
+f.349 l’examen sérologique et l’examen de mise en évidence du virus sur un
+échantillon représentatif de truies ayant fait l’objet d’une insémination artificielle ou d’un transfert d’embryons avec des semences, des ovules ou des
 embryons importés.
 3 L’échantillon représentatif (al. 2, let. b, c et f) est déterminé sur la base des don-
 
-nées du troupeau après avoir consulté l’OSAV.349
+nées du troupeau après avoir consulté l’OSAV.350
 3bis Les examens prévus à l’al. 2, let. f, peuvent être effectués au plus tôt 21 jours
 
-après l’insémination artificielle ou le transfert d’embryons.350
+après l’insémination artificielle ou le transfert d’embryons.351
 4 Le vétérinaire cantonal lève le séquestre si les examens des animaux visés à l’al. 2
 
 sont négatifs.
-Art. 185a351
+
+347
+348
+349
+350
+351
+
+Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+93
+
+916.401
+Art. 185a352
+
+Production agricole
 
 Constat de SDRP
 
@@ -6911,25 +6940,10 @@ après l’élimination du dernier animal contaminé.
 
 base des données du troupeau après avoir consulté l’OSAV.
 
-349
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-350 Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-351 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-93
-
-916.401
-
-Production agricole
-
 Section 10
 Infections génitales bovines: infections dues à «Campylobacter fetus» et
-«Tritrichomonas foetus»352
-Art. 186353
+«Tritrichomonas foetus»353
+Art. 186354
 
 Champ d’application
 
@@ -6941,6 +6955,22 @@ Art. 187
 Surveillance
 
 Les taureaux utilisés pour l’insémination artificielle doivent être examinés conformément aux dispositions d’exécution de l’OSAV (art. 51, al. 1, let. e).
+
+352
+
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+353 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+354 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+94
+
+916.401
+
+Epizooties. O
+
 Art. 188
 
 Mesures en cas de suspicion
@@ -6974,8 +7004,6 @@ la destruction de la semence récoltée depuis le dernier examen négatif.
 
 2 Il lève les mesures d’interdiction:
 
-352
-
 a.
 
 pour les génisses et les vaches contaminées ou exposées à la contagion, lorsque deux examens, effectués à intervalle de deux semaines, ont donné des
@@ -6985,18 +7013,7 @@ b.
 
 pour les taureaux contaminés ou exposés à la contagion, lorsque trois examens, effectués à intervalles de deux semaines, ont donné des résultats négatifs.
 
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-353 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-94
-
-916.401
-
-Epizooties. O
-
-Section 10a354
+Section 10a355
 Art. 189a
 
 Besnoitiose
@@ -7017,14 +7034,25 @@ b.
 Besnoitia besnoiti a été mis en évidence dans les échantillons analysés.
 
 3 L’OSAV émet des directives techniques relatives au prélèvement et à l’analyse des
-échantillons.
 
+échantillons.
 Art. 189b
 
 Surveillance
 
 Les bovins importés en provenance de zones où la besnoitiose est endémique doivent subir un test de dépistage sérologique de la besnoitiose.
+
+355
+
+Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+95
+
+916.401
 Art. 189c
+
+Production agricole
 
 Suspicion de besnoitiose
 
@@ -7066,17 +7094,6 @@ tous les bovins contaminés et suspects ont été éliminés et les examens sér
 4 L’analyse prévue à l’al. 3, let. b, peut être effectuée au plus tôt 21 jours après
 l’élimination du dernier bovin contaminé ou suspect.
 
-354
-
-Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-95
-
-916.401
-
-Production agricole
-
 Section 11
 
 Brucellose ovine et caprine
@@ -7110,6 +7127,12 @@ indemnes de brucellose. En cas de suspicion ou en cas de brucellose, la reconnai
 2 Le vétérinaire cantonal ordonne un examen des troupeaux de moutons et de chè-
 
 vres suspects d’être à l’origine de brucellose humaine.
+96
+
+916.401
+
+Epizooties. O
+
 Art. 192
 
 Obligation d’annoncer
@@ -7146,13 +7169,6 @@ Mesures lors du constat de brucellose ovine et caprine
 
 ordonne le séquestre simple de premier degré sur le troupeau contaminé. Il ordonne
 en outre:
-
-96
-
-916.401
-
-Epizooties. O
-
 a.
 
 l’élimination immédiate de tout le troupeau; si la contamination touche
@@ -7162,7 +7178,7 @@ b.
 
 la mise à mort sans délai des animaux qui ont avorté ou chez lesquels l’agent
 infectieux a été mis en évidence et leur élimination en tant que sous-produits
-animaux355;
+animaux356;
 
 c.
 
@@ -7170,7 +7186,7 @@ l’élimination de tous les arrière-faix et avortons;
 
 d.
 
-l’élimination du lait provenant des animaux contaminés en tant que sousproduits animaux de catégorie 2 au sens de l’art. 6 OESPA356, ou sa cuisson
+l’élimination du lait provenant des animaux contaminés en tant que sousproduits animaux de catégorie 2 au sens de l’art. 6 OESPA357, ou sa cuisson
 et son utilisation dans le troupeau même pour l’alimentation des animaux;
 
 e.
@@ -7189,9 +7205,21 @@ b.
 lorsque deux examens sérologiques ou allergiques de toutes les chèvres et de
 tous les moutons âgés de plus de six mois ont donné un résultat négatif; le
 premier examen doit être effectué au plus tôt après élimination du dernier
+
+356
+
+Nouvelle expression selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le
+1er juil. 2004 (RO 2004 3065). Il a été tenu compte de cette mod. dans tout le texte.
+357 RS 916.441.22
+
+97
+
+916.401
+
+Production agricole
+
 animal contaminé ou suspect et le deuxième au plus tôt 120 jours après le
 premier examen.
-
 Art. 195
 
 Abattage
@@ -7221,18 +7249,7 @@ a.
 
 lorsque l’examen sérologique a donné un résultat positif; ou
 
-355
-
-Nouvelle expression selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le
-1er juil. 2004 (RO 2004 3065). Il a été tenu compte de cette mod. dans tout le texte.
-356 RS 916.441.22
-
-97
-
-916.401
 b.
-
-Production agricole
 
 par la mise en évidence de Mycoplasma agalactiae ssp. agalactiae dans le
 matériel soumis à examen.
@@ -7268,6 +7285,12 @@ le nettoyage et la désinfection des locaux.
 
 2 Il lève le séquestre:
 
+98
+
+916.401
+
+Epizooties. O
+
 a.
 
 lorsque tous les animaux du troupeau ont été abattus et après l’achèvement
@@ -7283,21 +7306,11 @@ Section 13
 
 …
 
-Art. 200 à 203a357
-
-357
-
-98
-
-Abrogés par le ch. I de l’O du 25 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2691).
-
-916.401
-
-Epizooties. O
+Art. 200 à 203a358
 
 Section 14
 
-Epizooties équines: dourine, anémie infectieuse, morve358
+Epizooties équines: dourine, anémie infectieuse, morve359
 
 Art. 204
 
@@ -7305,12 +7318,12 @@ Champ d’application et diagnostic
 
 1 Les dispositions de la présente section sont applicables à la lutte contre les épizoo-
 
-ties suivantes des chevaux, des ânes, des zèbres et des équidés issus de leurs croisements:359
+ties suivantes des chevaux, des ânes, des zèbres et des équidés issus de leurs croisements:360
 a.
 
 dourine (Trypanosoma equiperdum);
 
-b.360 …
+b.361 …
 c.
 
 anémie infectieuse;
@@ -7324,7 +7337,23 @@ morve.
 détermine les méthodes d’examen pour le diagnostic des épizooties
 équines; il tient compte à cet effet des méthodes d’examen reconnues par l’Office
 international des épizooties.
-Art. 205361
+
+358
+359
+
+Abrogés par le ch. I de l’O du 25 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2691).
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+360 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+361 Abrogée par le ch. I de l’O du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2243).
+
+99
+
+916.401
+Art. 205362
+
+Production agricole
 
 Obligation d’annoncer
 
@@ -7358,29 +7387,8 @@ le nettoyage et la désinfection des écuries.
 2bis En cas de constat d’anémie infectieuse, le vétérinaire cantonal ordonne en outre
 
 l’application du séquestre simple de premier degré à toutes les unités d’élevage
-d’équidés dans un rayon d’au moins un kilomètre autour du troupeau contaminé.362
-3 Lors du constat de morve, le vétérinaire cantonal ordonne en outre:363
-358
-359
-360
-361
-362
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-Abrogée par le ch. I de l’O du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2243).
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-99
-
-916.401
-
-Production agricole
+d’équidés dans un rayon d’au moins un kilomètre autour du troupeau contaminé.363
+3 Lors du constat de morve, le vétérinaire cantonal ordonne en outre:364
 
 a.
 
@@ -7405,7 +7413,24 @@ b.
 
 si les animaux contaminés ont été éliminés et s’il est établi qu’ils ont été
 détenus dès leur arrivée dans le troupeau de manière à exclure la propagation
-de la maladie.364
+de la maladie.365
+
+362
+
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+363 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+364 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+365 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+100
+
+916.401
+
+Epizooties. O
 
 Section 15
 
@@ -7446,19 +7471,6 @@ Obligation d’annoncer
 de Brucella suis chez toutes les espèces animales.
 2 Le vétérinaire cantonal annonce les résultats positifs au médecin cantonal.
 
-363
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-364 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-100
-
-916.401
-
-Epizooties. O
-
 Art. 210
 
 Mesures en cas de suspicion
@@ -7483,10 +7495,16 @@ b.
 l’isolement des truies suspectes présentant des symptômes d’avortement
 ainsi que des truies qui vont mettre bas avant l’évacuation des eaux fœtales;
 
+101
+
+916.401
+
+Production agricole
+
 c.
 
 l’examen bactériologique et l’élimination de tous les arrière-faix et des avortons comme sous-produits animaux de catégorie 2 au sens de l’art. 6
-OESPA365;
+OESPA366;
 
 d.
 
@@ -7525,17 +7543,7 @@ Art. 213
 Champ d’application
 
 Les dispositions de la présente section sont applicables à la lutte contre la leptospirose chez les animaux de l’espèce bovine et porcine.
-
-365
-
-RS 916.441.22
-
-101
-
-916.401
 Art. 214
-
-Production agricole
 
 Obligation d’annoncer et premières mesures
 
@@ -7554,6 +7562,16 @@ Mesures lors du constat de leptospirose
 1 En cas de constat de leptospirose, le vétérinaire cantonal ordonne pour le troupeau
 
 contaminé:
+366
+
+102
+
+RS 916.441.22
+
+916.401
+
+Epizooties. O
+
 a.
 
 l’isolement des animaux contaminés;
@@ -7577,7 +7595,7 @@ Indemnisation
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a et b, LFE.
 
-Section 3366 Arthrite/encéphalite caprine
+Section 3367 Arthrite/encéphalite caprine
 Art. 217
 
 Diagnostic
@@ -7599,16 +7617,6 @@ Statut officiel et surveillance
 
 cas de suspicion ou de constat d’AEC, le statut indemne d’AEC est retiré au troupeau touché jusqu’à la levée du séquestre.
 2 Les troupeaux sont surveillés par des examens sérologiques périodiques.
-366
-
-102
-
-Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-916.401
-
-Epizooties. O
 
 Art. 219
 
@@ -7631,7 +7639,18 @@ l’examen sérologique immédiat de tous les animaux suspects du troupeau.
 animaux suspects a donné un résultat négatif.
 3 Il y a suspicion de contagion par l’AEC si l’on dispose d’indices épidémiologiques
 
-dans ce sens. En cas d’une telle suspicion, le vétérinaire cantonal ordonne le séquestre simple de premier degré sur le troupeau contaminé jusqu’à ce que la suspicion soit infirmée.
+dans ce sens. En cas d’une telle suspicion, le vétérinaire cantonal ordonne le sé367
+
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+103
+
+916.401
+
+Production agricole
+
+questre simple de premier degré sur le troupeau contaminé jusqu’à ce que la suspicion soit infirmée.
 4 La suspicion est considérée comme infirmée:
 
 a.
@@ -7680,12 +7699,7 @@ donné un résultat négatif chez tous les animaux.
 
 3 Six et douze mois après la levée du séquestre, tous les animaux du troupeau doivent subir un examen sérologique de contrôle à l’égard de l’AEC.
 
-103
-
-916.401
 Art. 221
-
-Production agricole
 
 Collaboration avec le Service consultatif et sanitaire en matière
 d’élevage de petits ruminants
@@ -7703,6 +7717,13 @@ Diagnostic
 
 Le diagnostic de salmonellose est établi lorsque la preuve est faite que des animaux
 sont malades suite à une infection par des salmonelles.
+
+104
+
+916.401
+
+Epizooties. O
+
 Art. 223
 
 Obligation d’annoncer
@@ -7741,23 +7762,11 @@ de pasteuriser ou de cuire le lait provenant d’animaux qui excrètent des salm
 
 sains. Il doit disposer pour les livrer d’une autorisation du vétérinaire officiel. Ce
 dernier doit mentionner sur le document d’accompagnement «salmonellose, pour
-abattage direct à …».367
+abattage direct à …».368
 3 Si d’autres animaux que les animaux à onglons sont atteints de salmonellose, les
 
 mesures visées aux al. 1 et 2 doivent être prises si elles sont propres à préserver la
 santé de l’homme ou à empêcher une propagation de l’épizootie.
-
-367
-
-104
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le
-1er juil. 1999 (RO 1999 1523).
-
-916.401
-
-Epizooties. O
-
 4 Le vétérinaire cantonal lève les mesures d’interdiction lorsque les animaux qui
 
 excrètent des salmonelles sont guéris, ont été abattus ou ont été tués. Sont considérés
@@ -7778,7 +7787,17 @@ Mesures prophylactiques du détenteur d’animaux
 Les détenteurs d’animaux à onglons et de volaille prennent des mesures d’hygiène
 pour empêcher les infections par des salmonelles. Ils veillent notamment au nettoyage et à la désinfection des locaux de stabulation et des ustensiles avant chaque
 renouvellement de l’effectif, ainsi qu’à la lutte contre les animaux indésirables.
+368
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 15 mars 1999, en vigueur depuis le
+1er juil. 1999 (RO 1999 1523).
+
+105
+
+916.401
 Art. 226
+
+Production agricole
 
 Surveillance des aliments pour animaux
 
@@ -7810,17 +7829,7 @@ Section 5
 
 …
 
-Art. 228 et 229368
-
-368
-
-Abrogés par le ch. I de l’O du 14 janv. 2009, avec effet au 1er mars 2009 (RO 2009 581).
-
-105
-
-916.401
-
-Production agricole
+Art. 228 et 229369
 
 Section 6
 
@@ -7849,6 +7858,16 @@ Indemnisation
 
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a et c, LFE.
+
+369
+
+106
+
+Abrogés par le ch. I de l’O du 14 janv. 2009, avec effet au 1er mars 2009 (RO 2009 581).
+
+916.401
+
+Epizooties. O
 
 Section 7
 
@@ -7890,12 +7909,6 @@ b.
 les jeunes béliers ne pâturent pas en commun avec les béliers aptes à la
 reproduction;
 
-106
-
-916.401
-
-Epizooties. O
-
 c.
 
 les vétérinaires fassent procéder aux examens nécessaires en cas de suspicion de brucellose du bélier.
@@ -7907,7 +7920,7 @@ Indemnisation
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a, b et c, LFE.
 
-Section 8369 Paratuberculose
+Section 8370 Paratuberculose
 Art. 237
 
 Diagnostic et prélèvement d’échantillons
@@ -7920,7 +7933,17 @@ l’agent infectieux.
 
 conditions que doivent remplir les laboratoires, le prélèvement des échantillons et
 les méthodes d’analyses.
+370
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+
+107
+
+916.401
 Art. 237a
+
+Production agricole
 
 Obligation d’annoncer et premières mesures
 
@@ -7946,8 +7969,6 @@ culose, le vétérinaire cantonal ordonne sans délai l’examen clinique de l�
 suspect.
 3 En cas de suspicion, le vétérinaire cantonal ordonne en outre les mesures suivantes:
 
-369
-
 a.
 
 l’isolement de l’animal suspect et, le cas échéant, de son veau non sevré;
@@ -7957,17 +7978,9 @@ b.
 l’interdiction de déplacer l’animal suspect et, le cas échéant, son veau non
 sevré;
 
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-107
-
-916.401
 c.
 
-Production agricole
-
-l’élimination du lait de l’animal suspect comme un sous-produit de catégorie 2 au sens de l’art. 6 OESPA370.
+l’élimination du lait de l’animal suspect comme un sous-produit de catégorie 2 au sens de l’art. 6 OESPA371.
 
 4 La suspicion de paratuberculose est considérée comme infirmée aux conditions
 
@@ -7999,11 +8012,23 @@ l’examen clinique des animaux des espèces réceptives à l’épizootie du tr
 
 c.
 
-l’élimination du lait des animaux suspects ou contaminés comme un sousproduit de catégorie 2 au sens de l’art. 6 OESPA371;
+l’élimination du lait des animaux suspects ou contaminés comme un sousproduit de catégorie 2 au sens de l’art. 6 OESPA372;
 
 d.
 
 le nettoyage et la désinfection des locaux de stabulation.
+
+371
+372
+
+108
+
+RS 916.441.22
+RS 916.441.22
+
+916.401
+
+Epizooties. O
 
 2 Il lève le séquestre aux conditions suivantes:
 
@@ -8023,21 +8048,9 @@ Indemnisation
 Il n’est pas alloué d’indemnités pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a, b et d, LFE.
 
-370
-371
-
-108
-
-RS 916.441.22
-RS 916.441.22
-
-916.401
-
-Epizooties. O
-
-Section 8a372
-Fièvre catarrhale du mouton et maladie épizootique hémorragique373
-Art. 239a374
+Section 8a373
+Fièvre catarrhale du mouton et maladie épizootique hémorragique374
+Art. 239a375
 
 Généralités
 
@@ -8056,46 +8069,22 @@ Art. 239b
 
 Surveillance
 
-Après avoir entendu les cantons, l’OSAV peut fixer un programme:375
+Après avoir entendu les cantons, l’OSAV peut fixer un programme:376
 a.
 
 de surveillance des troupeaux comportant des animaux réceptifs;
 
-b.376 de surveillance des espèces de moucherons susceptibles d’être les vecteurs
+b.377 de surveillance des espèces de moucherons susceptibles d’être les vecteurs
 des virus de la fièvre catarrhale du mouton et de l’EHD.
-Art. 239c
 
-Suspicion
-
-1 Si un troupeau est suspect ou exposé à la contagion de fièvre catarrhale du mouton
-
-ou d’EHD, le vétérinaire cantonal ordonne le séquestre simple de premier degré sur
-le troupeau. Il ordonne en outre:377
-a.378 selon la situation, l’examen des animaux suspects à l’égard du virus de la
-fièvre catarrhale du mouton et du virus de l’EHD ou à l’égard d’un de ces
-deux agents infectieux;
-b.
-
-des mesures permettant de diminuer les piqûres de moucherons.
-
-2 La suspicion est réputée infirmée si les examens n’ont pas permis de mettre en
-
-évidence des virus.
-
-372
 373
 374
 375
 376
 377
-378
 
 Introduite par le ch. I de l’O du 14 mai 2008, en vigueur depuis le 1er juin 2008
 (RO 2008 2275).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 4255).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
@@ -8108,13 +8097,30 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1e
 109
 
 916.401
+Art. 239c
 
 Production agricole
 
+Suspicion
+
+1 Si un troupeau est suspect ou exposé à la contagion de fièvre catarrhale du mouton
+
+ou d’EHD, le vétérinaire cantonal ordonne le séquestre simple de premier degré sur
+le troupeau. Il ordonne en outre:378
+a.379 selon la situation, l’examen des animaux suspects à l’égard du virus de la
+fièvre catarrhale du mouton et du virus de l’EHD ou à l’égard d’un de ces
+deux agents infectieux;
+b.
+
+des mesures permettant de diminuer les piqûres de moucherons.
+
+2 La suspicion est réputée infirmée si les examens n’ont pas permis de mettre en
+
+évidence des virus.
 3 L’OSAV peut édicter des dispositions d’exécution de caractère technique relatives
 
 au prélèvement d’échantillons, à leur examen et aux mesures permettant de diminuer
-les piqûres de moucherons.379
+les piqûres de moucherons.380
 Art. 239d
 
 Constat
@@ -8122,7 +8128,7 @@ Constat
 1 Si la fièvre catarrhale du mouton ou l’EHD est constatée, le vétérinaire cantonal
 
 ordonne le séquestre simple de premier degré sur le troupeau contaminé. Il ordonne
-en outre:380
+en outre:381
 a.
 
 la mise à mort et l’élimination des animaux gravement malades;
@@ -8138,34 +8144,17 @@ a.
 ont été soumis deux fois à un examen sérologique, à un intervalle de 60 jours
 au moins, et si aucune nouvelle contagion n’a été constatée, ou
 
-b.381 ont été vaccinés au moins 60 jours auparavant contre l’épizootie constatée.
-Art. 239e382
+b.382 ont été vaccinés au moins 60 jours auparavant contre l’épizootie constatée.
+Art. 239e383
 
 Zone délimitée pour cause de fièvre catarrhale du mouton ou d’EHD
 
 1 La zone délimitée pour cause de fièvre catarrhale du mouton ou d’EHD (ci-après:
 
 zone) est un territoire d’un rayon d’environ 100 km autour des troupeaux contaminés. Lors de la délimitation de la zone, il faut tenir compte de la situation géographique, des possibilités de contrôle et des connaissances épidémiologiques.
-2 Après avoir entendu les cantons, l’OSAV fixe l’étendue de la zone. Il lève la zone,
 
-après avoir entendu les cantons, si le virus de la fièvre catarrhale du mouton ou celui
-de l’EHD n’a plus été détecté chez les animaux réceptifs depuis deux ans au moins.
-3 Il
-
-détermine à quelles conditions les animaux réceptifs, de même que leurs
-semences, ovules et embryons, peuvent être transportés hors de la zone.
-Art. 239f
-
-Périodes et régions d’inactivité des vecteurs
-
-1 Après avoir entendu les cantons, l’OSAV peut déclarer les périodes et les régions
-
-où les moucherons susceptibles d’être les vecteurs du virus de la fièvre catarrhale du
-mouton et du virus de l’EHD n’apparaissent pas ou n’apparaissent qu’en faible
-quantité comme des périodes et régions d’inactivité des vecteurs.383
-2 Durant les périodes et dans les régions d’inactivité des vecteurs, le vétérinaire
-
-cantonal peut renoncer entièrement ou partiellement à ordonner des mesures d’inter379
+378
+379
 380
 381
 382
@@ -8183,13 +8172,34 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1e
 (RO 2015 4255).
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
 (RO 2015 4255).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
 
 916.401
 
 Epizooties. O
 
-diction, des mesures permettant de diminuer les piqûres de moucherons et des vaccinations.
-Art. 239g384
+2 Après avoir entendu les cantons, l’OSAV fixe l’étendue de la zone. Il lève la zone,
+
+après avoir entendu les cantons, si le virus de la fièvre catarrhale du mouton ou celui
+de l’EHD n’a plus été détecté chez les animaux réceptifs depuis deux ans au moins.
+3 Il
+
+détermine à quelles conditions les animaux réceptifs, de même que leurs
+semences, ovules et embryons, peuvent être transportés hors de la zone.
+Art. 239f
+
+Périodes et régions d’inactivité des vecteurs
+
+1 Après avoir entendu les cantons, l’OSAV peut déclarer les périodes et les régions
+
+où les moucherons susceptibles d’être les vecteurs du virus de la fièvre catarrhale du
+mouton et du virus de l’EHD n’apparaissent pas ou n’apparaissent qu’en faible
+quantité comme des périodes et régions d’inactivité des vecteurs.384
+2 Durant les périodes et dans les régions d’inactivité des vecteurs, le vétérinaire
+
+cantonal peut renoncer entièrement ou partiellement à ordonner des mesures d’interdiction, des mesures permettant de diminuer les piqûres de moucherons et des vaccinations.
+Art. 239g385
 
 Vaccinations
 
@@ -8197,7 +8207,7 @@ Après avoir entendu les cantons, l’OSAV peut ordonner que les animaux récept
 soient vaccinés contre le virus de la fièvre catarrhale du mouton et le virus de
 l’EHD. Dans ce cas, il fixe dans une ordonnance les régions où la vaccination est
 obligatoire, le type de vaccin à utiliser et les modalités de la vaccination.
-Art. 239h385
+Art. 239h386
 
 Indemnisation
 
@@ -8219,6 +8229,22 @@ Champ d’application et diagnostic
 1 Les dispositions de la présente section sont applicables à la lutte contre l’infection
 
 des chevaux et des ânes par Taylorella equigenitalis.
+
+384
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+385 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+386 Nouvelle teneur selon le ch. I de l’O du 20 janv. 2010, en vigueur depuis le 1er fév. 2010
+(RO 2010 395).
+
+111
+
+916.401
+
+Production agricole
+
 2 Le diagnostic de métrite contagieuse équine (MCE) est établi lorsque l’examen
 
 bactériologique a mis en évidence Taylorella equigenitalis dans le matériel soumis à
@@ -8247,19 +8273,6 @@ observer les juments dans les jours qui suivent la saillie;
 c.
 
 soumettre à un examen bactériologique quant à la MCE les animaux importés de l’étranger, saillis ou utilisés pour la saillie à l’étranger avant de les utiliser pour la monte en Suisse.
-
-384
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-385 Nouvelle teneur selon le ch. I de l’O du 20 janv. 2010, en vigueur depuis le 1er fév. 2010
-(RO 2010 395).
-
-111
-
-916.401
-
-Production agricole
 
 2 Les détenteurs d’étalons reproducteurs doivent les soumettre annuellement à un
 
@@ -8311,6 +8324,12 @@ c.
 aux juments contaminées jusqu’à ce que l’absence d’agents infectieux ait été
 constatée lors de trois examens bactériologiques à intervalles d’une semaine.
 
+112
+
+916.401
+
+Epizooties. O
+
 3 Chez les animaux qui ont été contaminés, la guérison doit être confirmée par un
 
 examen bactériologique supplémentaire précédant immédiatement la saison de
@@ -8325,13 +8344,7 @@ Indemnisation
 
 Il n’est pas alloué d’indemnité pour les pertes dues à la MCE.
 
-112
-
-916.401
-
-Epizooties. O
-
-Section 9a386
+Section 9a387
 Atteintes encéphalomyélitiques équines: encéphalomyélite équine de
 l’Ouest, de l’Est et vénézuélienne, fièvre du Nil occidental (West Nile),
 encéphalite japonaise
@@ -8366,6 +8379,9 @@ Suspicion d’une atteinte encéphalomyélitique équine
 1 Une atteinte encéphalomyélitique équine doit être suspectée dans l’un des cas
 
 suivants:
+
+387
+
 a.
 
 l’analyse sérologique effectuée sur un équidé a donné un résultat positif;
@@ -8373,6 +8389,15 @@ l’analyse sérologique effectuée sur un équidé a donné un résultat positi
 b.
 
 des investigations épidémiologiques indiquent qu’il y a eu contamination.
+
+Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+113
+
+916.401
+
+Production agricole
 
 2 En cas de suspicion, le vétérinaire cantonal ordonne le séquestre simple de premier
 
@@ -8386,8 +8411,6 @@ Constat d’une atteinte encéphalomyélitique équine
 nal ordonne le séquestre simple de premier degré sur le troupeau contaminé.
 2 Il ordonne en outre:
 
-386
-
 a.
 
 des investigations épidémiologiques;
@@ -8396,15 +8419,7 @@ b.
 
 le nettoyage et la désinfection des écuries;
 
-Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-113
-
-916.401
 c.
-
-Production agricole
 
 d’autres mesures nécessaires pour empêcher la transmission de l’épizootie,
 comme l’interdiction de transfuser à d’autres animaux les produits sanguins
@@ -8424,7 +8439,7 @@ Indemnisation
 Il n’est pas alloué d’indemnités pour les pertes d’animaux visées à l’art. 32, al. 1,
 let. a, b et d, LFE.
 
-Section 10387 Pneumonies porcines
+Section 10388 Pneumonies porcines
 A. Pneumonie enzootique
 Art. 245
 
@@ -8447,6 +8462,17 @@ si les symptômes cliniques, les résultats d’une inspection macroscopique du
 poumon ou les investigations épidémiologiques indiquent la présence d’une
 PE.
 
+388
+
+114
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+916.401
+
+Epizooties. O
+
 2 L’OSAV édicte des directives techniques relatives au prélèvement d’échantillons
 
 et à leur analyse.
@@ -8464,17 +8490,6 @@ Obligation d’annoncer et surveillance
 1 Les vétérinaires officiels doivent annoncer toute suspicion de PE au vétérinaire
 
 cantonal compétent.
-387
-
-114
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-916.401
-
-Epizooties. O
-
 2 Les services consultatifs et sanitaires en matière d’élevage porcin doivent annoncer
 
 toute suspicion de PE au vétérinaire cantonal compétent.
@@ -8530,12 +8545,20 @@ a.
 en ce qui concerne les unités d’élevage servant à la reproduction et les unités
 d’élevage de naisseurs/engraisseurs fonctionnant en circuit fermé, une fois
 que tous les animaux de l’effectif ont fait la maladie:
-1. que, durant 10 à 14 jours, seuls des animaux âgés de neuf mois et plus
-soient détenus dans l’effectif contaminé et que ces animaux soient traités,
-2. que les locaux de stabulation de l’effectif contaminé soient nettoyés et
-désinfectés;
 
+115
+
+916.401
+1.
+2.
 b.
+
+Production agricole
+
+que, durant 10 à 14 jours, seuls des animaux âgés de neuf mois et plus
+soient détenus dans l’effectif contaminé et que ces animaux soient traités,
+que les locaux de stabulation de l’effectif contaminé soient nettoyés et
+désinfectés;
 
 en ce qui concerne les unités d’élevage servant à l’engraissement: que les
 locaux de stabulation de l’effectif contaminé soient nettoyés et désinfectés
@@ -8547,12 +8570,6 @@ l’engraissement, des unités d’élevage servant à la reproduction et des un
 d’élevage de naisseurs/engraisseurs fonctionnant en circuit fermé soient transportés
 dans des unités d’isolement agréées par le vétérinaire cantonal du canton où elles
 sont situées.
-115
-
-916.401
-
-Production agricole
-
 3 Si un effectif contaminé présente un danger de contagion pour les effectifs voisins,
 
 le vétérinaire cantonal peut ordonner l’abattage immédiat de tous les animaux de
@@ -8582,8 +8599,14 @@ Indemnisation
 Il n’est pas alloué d’indemnités pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a, b et d, LFE.
 
+116
+
+916.401
+
+Epizooties. O
+
 B. Actinobacillose
-Art. 246388
+Art. 246389
 
 Diagnostic
 
@@ -8600,18 +8623,6 @@ organisation dont les membres échangent régulièrement des animaux de leurs ef
 2 La suspicion d’APP est considérée comme infirmée lorsqu’aucun agent infectieux
 
 n’a été mis en évidence.
-
-388
-
-116
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-
-916.401
-
-Epizooties. O
-
 Art. 248
 
 Constat d’APP
@@ -8655,7 +8666,18 @@ Art. 248a
 Vaccinations
 
 Les vaccinations contre l’APP sont interdites.
+
+389
+
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+117
+
+916.401
 Art. 249
+
+Production agricole
 
 Indemnisation
 
@@ -8679,12 +8701,7 @@ Surveillance
 Quiconque fait le commerce de psittacidés, pratique leur élevage à titre professionnel ou expose ces oiseaux en public, doit envoyer tous les psittacidés qui périssent à
 un laboratoire officiel désigné par le vétérinaire cantonal, afin qu’il établisse la cause
 de leur mort.
-117
-
-916.401
 Art. 252
-
-Production agricole
 
 Obligation d’annoncer
 
@@ -8736,8 +8753,13 @@ Indemnisation
 
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a et b, LFE.
+118
 
-Section 12389 Infection des volailles et des porcs par Salmonella
+916.401
+
+Epizooties. O
+
+Section 12390 Infection des volailles et des porcs par Salmonella
 Art. 255
 
 Champ d’application et diagnostic
@@ -8754,22 +8776,9 @@ b.
 
 poules pondeuses produisant des œufs de consommation (poules pondeuses);
 
-c.390 volailles à l’engrais pour la production de viande de poulet ou de dinde
+c.391 volailles à l’engrais pour la production de viande de poulet ou de dinde
 (volailles à l’engrais);
-d.391 porcs d’élevage et porcs de boucherie.
-389
-
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-390 En vigueur depuis le 1er janv. 2008.
-391 En vigueur ultérieurement.
-
-118
-
-916.401
-
-Epizooties. O
-
+d.392 porcs d’élevage et porcs de boucherie.
 2 Le diagnostic d’une infection par Salmonella est établi lorsque l’agent a été mis en
 
 évidence dans la volaille, les œufs ou les carcasses de volailles ou de porcs.
@@ -8777,7 +8786,7 @@ Epizooties. O
 
 sérotypes de Salmonella qu’il est important de combattre pour garantir la santé
 publique et fixe les exigences auxquelles doivent satisfaire les méthodes
-d’analyse.392
+d’analyse.393
 Art. 256
 
 Obligation d’annoncer
@@ -8809,7 +8818,22 @@ b.
 sur les poules pondeuses, à des intervalles de 15 semaines pendant la période
 de ponte, la première fois à l’âge de 24 semaines;
 
-c.393 sur les volailles à l’engrais au plus tôt trois semaines avant l’abattage.
+390
+
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+391 En vigueur depuis le 1er janv. 2008.
+392 En vigueur ultérieurement.
+393 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+
+119
+
+916.401
+
+Production agricole
+
+c.394 sur les volailles à l’engrais au plus tôt trois semaines avant l’abattage.
 3 Le vétérinaire officiel prélève des échantillons:
 
 a.
@@ -8828,21 +8852,7 @@ b.
 sur les pondeuses:
 1. âgées de 15 à 20 semaines, en tous les cas deux semaines avant leur
 transfert dans le poulailler de ponte,
-2.394 à partir de la neuvième semaine précédant la fin de la période de ponte.
-
-392
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-393 En vigueur depuis le 1er janv. 2008.
-394 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-
-119
-
-916.401
-
-Production agricole
+2.395 à partir de la neuvième semaine précédant la fin de la période de ponte.
 
 4 Les exploitations d’accouvage d’une capacité de plus de 1000 œufs doivent préle-
 
@@ -8850,7 +8860,7 @@ ver des échantillons de chaque éclosion et les faire analyser.
 5 Les
 
 porcs d’élevage et ceux à l’engrais sont examinés par sondage lors de
-l’abattage pour dépister une infection à Salmonella.395
+l’abattage pour dépister une infection à Salmonella.396
 
 Art. 258
 
@@ -8880,6 +8890,20 @@ b.
 lorsque le résultat de l’analyse sérologique du sang ou des œufs est positif;
 ou
 
+394
+395
+
+En vigueur depuis le 1er janv. 2008.
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+396 En vigueur ultérieurement.
+
+120
+
+916.401
+
+Epizooties. O
+
 c.
 
 lorsque les enquêtes indiquent que des personnes sont tombées malades
@@ -8903,24 +8927,12 @@ l’abattage ou la mise à mort du troupeau contaminé;
 b.
 
 l’interdiction d’utiliser les œufs pour l’accouvage et leur élimination comme
-sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA396 ou leur
+sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA397 ou leur
 traitement pour tuer les salmonelles avant de mettre les œufs dans le commerce à des fins de consommation humaine;
 
 c.
 
 l’élimination des œufs déjà couvés comme sous-produits animaux de catégorie 2 au sens de l’art. 6 OESPA;
-
-395
-396
-
-120
-
-En vigueur ultérieurement.
-RS 916.441.22
-
-916.401
-
-Epizooties. O
 
 d.
 
@@ -8957,10 +8969,17 @@ trachéite infectieuse (LTI) chez les poules, les dindes et les faisans.
 2 Le diagnostic de LTI est établi lorsque:
 
 a.
+397
 
 l’examen sérologique a donné un résultat positif; ou
+RS 916.441.22
 
+121
+
+916.401
 b.
+
+Production agricole
 
 l’agent de la LTI (Herpèsvirus) a été mis en évidence.
 
@@ -8995,12 +9014,7 @@ transport des œufs ainsi que des ustensiles contaminés.
 
 2 Il lève les mesures d’interdiction au plus tôt 30 jours après le dernier cas.
 
-121
-
-916.401
-Art. 264a397
-
-Production agricole
+Art. 264a398
 
 Transfert des œufs à couver dans un autre local
 
@@ -9046,6 +9060,17 @@ de sang et des écouvillons choanaux ou trachéaux.
 3 Si un seul échantillon présente une sérologie positive ou permet la mise en évi-
 
 dence du virus lors de ce contrôle, tous les jeunes animaux doivent être éliminés et
+398
+
+122
+
+Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+
+916.401
+
+Epizooties. O
+
 les locaux nettoyés et désinfectés. Si le contrôle de vérification est négatif, le vétérinaire cantonal lève l’interdiction de déplacer les jeunes animaux.
 4 Le séquestre simple de premier degré sur le troupeau contaminé est levé au plus tôt
 
@@ -9072,17 +9097,6 @@ Mesures lors du constat de myxomatose
 1 En cas de constat de myxomatose chez des lapins domestiques, le vétérinaire can-
 
 tonal ordonne:
-397
-
-122
-
-Introduit par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-916.401
-
-Epizooties. O
-
 a.
 
 le séquestre simple de premier degré sur le clapier contaminé;
@@ -9125,17 +9139,23 @@ Indemnisation
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a, LFE.
 
+123
+
+916.401
+
+Production agricole
+
 Section 15
 
 Loque américaine des abeilles
 
-Art. 269398
+Art. 269399
 
 Diagnostic
 
 Le diagnostic de la loque américaine des abeilles est établi par la mise en évidence
 de Paenibacillus larvae dans le couvain atteint.
-Art. 270399
+Art. 270400
 
 Mesures en cas de suspicion
 
@@ -9148,28 +9168,14 @@ Mesures lors du constat de loque américaine
 
 1 En cas de constat de loque américaine des abeilles sur le rucher contaminé, le
 
-vétérinaire cantonal ordonne:400
-398
-
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-399 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-400 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-
-123
-
-916.401
+vétérinaire cantonal ordonne:401
 a.
-
-Production agricole
 
 l’examen immédiat de toutes les colonies du rucher contaminé par l’inspecteur des ruchers;
 
-b.401 la destruction, en l’espace de dix jours, de toutes les colonies et de leurs
+b.402 la destruction, en l’espace de dix jours, de toutes les colonies et de leurs
 rayons ou la destruction des colonies atteintes et des colonies suspectes conformément aux instructions de l’inspecteur des ruchers;
-c.402 l’interdiction d’utiliser le miel provenant du rucher contaminé pour nourrir
+c.403 l’interdiction d’utiliser le miel provenant du rucher contaminé pour nourrir
 des abeilles et de le vendre à cette fin;
 d.
 
@@ -9185,13 +9191,41 @@ le nettoyage et la désinfection des ruches et des ustensiles.
 s’étend en général sur un rayon de 2 km autour du rucher contaminé. Lors de cette
 délimitation, il tient compte de la configuration du terrain, notamment des frontières
 communales, cantonales et nationales et des obstacles naturels présents sur le terrain,
-tels que les forêts, les côtes, les crêtes, les vallées et les lacs.403
-2 Les mesures suivantes sont applicables dans la zone d’interdiction:404
+tels que les forêts, les côtes, les crêtes, les vallées et les lacs.404
+2 Les mesures suivantes sont applicables dans la zone d’interdiction:405
+399
+400
+401
+402
+403
+404
+405
 
-a.405 il est interdit d’offrir, de déplacer et d’introduire dans la zone d’interdiction
+124
+
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+
+916.401
+
+Epizooties. O
+
+a.406 il est interdit d’offrir, de déplacer et d’introduire dans la zone d’interdiction
 des abeilles ou des rayons. Les ustensiles ne peuvent être transportés dans un
 autre rucher qu’après avoir été nettoyés et désinfectés;
-b.406 le vétérinaire cantonal peut autoriser les déplacements et l’introduction
+b.407 le vétérinaire cantonal peut autoriser les déplacements et l’introduction
 d’abeilles à l’intérieur de la zone d’interdiction en prenant les mesures préventives nécessaires.
 c.
 
@@ -9211,36 +9245,10 @@ b.
 que ni les examens de contrôle du rucher atteint ni les contrôles dans la zone
 d’interdiction n’aient donné lieu à de nouvelles suspicions.
 
-401
-402
-403
-404
-405
-406
-
-124
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-Introduit par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-916.401
-
-Epizooties. O
-
 4 Au printemps de l’année suivante, les ruches de l’ancienne zone d’interdiction sont
 
-contrôlées conformément aux directives de l’inspecteur des ruchers.407
-Art. 271a408
+contrôlées conformément aux directives de l’inspecteur des ruchers.408
+Art. 271a409
 
 Directives relatives à la lutte contre la loque américaine
 
@@ -9254,17 +9262,34 @@ Indemnisation
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a, LFE.
 
+406
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+407 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+408 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+409 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+
+125
+
+916.401
+
+Production agricole
+
 Section 16
 
 Loque européenne des abeilles
 
-Art. 273409
+Art. 273410
 
 Mesures de lutte
 
 1 En cas de constat de loque européenne des abeilles sur le rucher contaminé, le
 
-vétérinaire cantonal ordonne:410
+vétérinaire cantonal ordonne:411
 a.
 
 l’examen immédiat de toutes les colonies par l’inspecteur des ruchers;
@@ -9278,7 +9303,7 @@ c.
 la destruction, en l’espace de dix jours, de toutes les colonies et de leurs
 rayons ou la destruction des colonies atteintes et des colonies suspectes, conformément aux instructions de l’inspecteur des ruchers;
 
-d.411 l’interdiction d’utiliser le miel pour nourrir des abeilles et de le vendre à
+d.412 l’interdiction d’utiliser le miel pour nourrir des abeilles et de le vendre à
 cette fin;
 e.
 
@@ -9290,35 +9315,12 @@ s’étend en général sur un rayon de 1 km autour du rucher contaminé. Lors d
 délimitation, il tient compte de la configuration du terrain, notamment des frontières
 communales, cantonales et nationales et des obstacles naturels présents sur le terrain,
 tels que les forêts, les côtes, les crêtes, les vallées et les lacs.
-407
-408
-409
-410
-411
-
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-
-125
-
-916.401
-
-Production agricole
-
 3 Les mesures suivantes sont applicables dans la zone d’interdiction:
 
-a.412 il est interdit d’offrir, de déplacer et d’introduire dans la zone d’interdiction
+a.413 il est interdit d’offrir, de déplacer et d’introduire dans la zone d’interdiction
 des abeilles ou des rayons. Les ustensiles ne peuvent être transportés dans un
 autre rucher qu’après avoir été nettoyés et désinfectés;
-b.413 le vétérinaire cantonal peut autoriser les déplacements et l’introduction
+b.414 le vétérinaire cantonal peut autoriser les déplacements et l’introduction
 d’abeilles à l’intérieur de la zone d’interdiction en prenant les mesures préventives nécessaires.
 4 L’inspecteur des ruchers règle la mise en valeur des vieux rayons, de la cire et du
 miel.
@@ -9329,10 +9331,32 @@ quant à la loque européenne des abeilles.
 
 a.
 
+410
+411
+412
+413
+414
+
+126
+
 30 jours après la destruction de toutes les colonies d’abeilles et des rayons
 des ruchers contaminés, à condition que les ruches et les ustensiles aient été
-nettoyés et désinfectés et que les contrôles effectués dans la zone d’interdiction aient démontré l’absence de nouvelle suspicion;
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
 
+916.401
+
+Epizooties. O
+
+nettoyés et désinfectés et que les contrôles effectués dans la zone d’interdiction aient démontré l’absence de nouvelle suspicion;
 b.
 
 60 jours après la destruction des colonies malades ou suspectes, à condition
@@ -9342,7 +9366,7 @@ d’interdiction aient démontré l’absence de nouvelle suspicion.
 7 Au printemps de l’année suivante, les ruches de l’ancienne zone d’interdiction sont
 
 contrôlées conformément aux instructions de l’inspecteur des ruchers.
-Art. 273a414
+Art. 273a415
 
 Directives techniques relatives à la lutte contre la loque européenne
 
@@ -9357,22 +9381,7 @@ Indemnisation
 Il n’est pas alloué d’indemnité pour les pertes d’animaux mentionnées à l’art. 32,
 al. 1, let. a et b, LFE.
 
-412
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-413 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-414 Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4255).
-
-126
-
-916.401
-
-Epizooties. O
-
-Section 17415
+Section 17416
 Infestation par le petit coléoptère de la ruche (Aethina tumida)
 Art. 274a
 
@@ -9392,7 +9401,20 @@ des larves, des nymphes ou des coléoptères adultes d’Aethina tumida sont mis
 
 propagation du petit coléoptère de la ruche, en cas d’infestation de grande ampleur,
 il faut maintenir une faible densité d’infestation.
+
+415
+
+Introduit par le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4255).
+416 Introduite par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er avr. 2015
+(RO 2015 1007).
+
+127
+
+916.401
 Art. 274b
+
+Production agricole
 
 Suspicion
 
@@ -9420,22 +9442,11 @@ Constat
 cantonal ordonne les mesures suivantes:
 a.
 
-415
-
 l’interdiction de déplacer les colonies d’abeilles ou les nids de bourdons, le
 matériel apicole usagé, le miel en rayon et les sous-produits de l’apiculture
 de l’exploitation infestée et la destruction immédiate des colonies d'abeilles
 ou des nids de bourdons conformément aux instructions de l’inspecteur des
 ruchers;
-
-Introduite par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er avr. 2015
-(RO 2015 1007).
-
-127
-
-916.401
-
-Production agricole
 
 b.
 
@@ -9467,9 +9478,15 @@ forêts, les côtes, les crêtes, les vallées et les lacs.
 
 a.
 
+128
+
 lorsque les mesures prévues à l’al. 1 ont été prises; et
 
+Epizooties. O
+
 b.
+
+916.401
 
 lorsqu’il n’y a plus de suspicion d’infestation par le petit coléoptère de la
 ruche à l’issue des contrôles de vérification dans la zone de protection
@@ -9501,12 +9518,6 @@ tation de la zone de protection, tous les ruchers qui s’y trouvent et tous les
 bourdons connus du vétérinaire cantonal compétent, pour déterminer s’ils sont
 infestés par le petit coléoptère de la ruche. Dans les ruchers et les nids de bourdons
 qui se sont révélés non infestés, il pose des pièges et inspecte ces derniers régulièrement.
-128
-
-916.401
-
-Epizooties. O
-
 4 L’inspecteur
 
 des ruchers pose dans la zone de surveillance, dans un délai de
@@ -9528,7 +9539,13 @@ coléoptère de la ruche
 
 L’OSAV peut édicter, en accord avec le Centre de recherches apicoles, des dispositions d’exécution de caractère technique relatives à la lutte contre l’infestation par le
 petit coléoptère de la ruche.
+
+129
+
+916.401
 Art. 274g
+
+Production agricole
 
 Indemnisation
 
@@ -9538,11 +9555,11 @@ al. 1, let. a, b et d, LFE.
 Chapitre 5
 Section 1
 
-Epizooties des animaux aquatiques416
+Epizooties des animaux aquatiques417
 Dispositions communes
 
-Art. 275 et 276 417
-Art. 277418
+Art. 275 et 276 418
+Art. 277419
 
 Laboratoire de référence
 
@@ -9554,35 +9571,37 @@ Art. 278
 Prélèvement d’échantillons et examens
 
 L’OSAV édicte des dispositions d’exécution de caractère technique pour le prélèvement d’échantillons et les examens.
-
-416
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-417 Abrogés par le ch. I de l’O du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6859).
-418 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-
-129
-
-916.401
 Art. 279
-
-Production agricole
 
 Collaboration
 
 1 Dans la lutte contre les épizooties des animaux aquatiques, l’OSAV collabore avec
 
-l’OFEV.419
+l’OFEV.420
 2 Les cantons assurent la coopération entre les organes de la police des épizooties et
 
 les organes cantonaux de surveillance de la pêche.
 
+417
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+418 Abrogés par le ch. I de l’O du 30 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6859).
+419 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+420 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+130
+
+916.401
+
+Epizooties. O
+
 Section 2
 Nécrose hématopoïétique infectieuse, septicémie hémorragique virale et
-anémie infectieuse des salmonidés420
-Art. 280421
+anémie infectieuse des salmonidés421
+Art. 280422
 
 Champ d’application et diagnostic
 
@@ -9616,35 +9635,13 @@ Mesures en cas de suspicion
 
 séquestre simple de premier degré sur l’exploitation aquacole suspecte; il peut
 autoriser l’abattage des poissons et leur cession comme denrées alimentaires. Il
-ordonne en outre:422
+ordonne en outre:423
 a.
 
 l’élimination en tant que sous-produits animaux de catégorie 2 au sens de
-l’art. 6 OESPA423 des poissons morts et des déchets provenant de la préparation de poissons;
+l’art. 6 OESPA424 des poissons morts et des déchets provenant de la préparation de poissons;
 
-b.424 le contrôle des exploitations aquacoles voisines du même bassin hydrographique quant aux symptômes de NHI, de SHV ou d’AIS.
-419
-420
-421
-422
-423
-
-130
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-RS 916.441.22
-
-916.401
-
-Epizooties. O
-
+b.425 le contrôle des exploitations aquacoles voisines du même bassin hydrographique quant aux symptômes de NHI, de SHV ou d’AIS.
 2 Il lève le séquestre lorsque la preuve a été apportée que l’effectif de poissons est
 
 indemne du virus.
@@ -9655,47 +9652,13 @@ Mesures lors du constat de NHI ou de SHV
 1 En cas de constat de NHI, de SHV et d’AIS le vétérinaire cantonal ordonne le
 
 séquestre simple de premier degré sur l’exploitation aquacole contaminée. Il
-ordonne en outre:425
-a.426 l’élimination immédiate de tous les poissons de l’exploitation ou leur abattage;
-b.427 le blocage de l’amenée et de l’écoulement des eaux de l’exploitation pour
-autant que les circonstances le permettent;
-c.
-
-l’élimination en tant que sous-produits animaux de catégorie 2 au sens de
-l’art. 6 OESPA428 des poissons péris et tués ainsi que des déchets provenant
-de la préparation de poissons;
-
-d.
-
-le nettoyage et la désinfection des bassins et des ustensiles.
-
-2 Il ordonne l’examen des exploitations aquacoles du même bassin hydrographique
-
-quant aux symptômes de NHI, de SHV ou d’AIS.429
-3 Il lève les mesures d’interdiction après l’élimination de tous les poissons et après
-
-achèvement des travaux de nettoyage et de désinfection.
-4 En cas de constat de NHI, de SHV ou d’AIS chez des poissons en eaux libres, le
-
-vétérinaire cantonal ordonne après avoir consulté les autorités cantonales de surveillance de la pêche les mesures appropriées pour empêcher une propagation de
-l’épizootie.430
-Art. 283431
-
-Vaccinations
-
-Les vaccinations contre la NHI, la SHV et l’AIS sont interdites.
-
+ordonne en outre:426
+421
+422
+423
 424
 425
-426
-427
-428
-429
-430
-431
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6859).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
@@ -9705,17 +9668,42 @@ Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1e
 RS 916.441.22
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
 
 131
 
 916.401
-Art. 284
 
 Production agricole
+
+a.427 l’élimination immédiate de tous les poissons de l’exploitation ou leur abattage;
+b.428 le blocage de l’amenée et de l’écoulement des eaux de l’exploitation pour
+autant que les circonstances le permettent;
+c.
+
+l’élimination en tant que sous-produits animaux de catégorie 2 au sens de
+l’art. 6 OESPA429 des poissons péris et tués ainsi que des déchets provenant
+de la préparation de poissons;
+
+d.
+
+le nettoyage et la désinfection des bassins et des ustensiles.
+
+2 Il ordonne l’examen des exploitations aquacoles du même bassin hydrographique
+
+quant aux symptômes de NHI, de SHV ou d’AIS.430
+3 Il lève les mesures d’interdiction après l’élimination de tous les poissons et après
+
+achèvement des travaux de nettoyage et de désinfection.
+4 En cas de constat de NHI, de SHV ou d’AIS chez des poissons en eaux libres, le
+
+vétérinaire cantonal ordonne après avoir consulté les autorités cantonales de surveillance de la pêche les mesures appropriées pour empêcher une propagation de
+l’épizootie.431
+Art. 283432
+
+Vaccinations
+
+Les vaccinations contre la NHI, la SHV et l’AIS sont interdites.
+Art. 284
 
 Indemnisation
 
@@ -9733,6 +9721,35 @@ Champ d’application et diagnostic
 1 Les dispositions de la présente section sont applicables à la lutte contre la nécrose
 
 pancréatique infectieuse (NPI) des truites, des ombles et des saumons.
+
+426
+427
+428
+429
+430
+431
+432
+
+132
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+
+916.401
+
+Epizooties. O
+
 2 Le diagnostic de NPI est établi par la mise en évidence de l’agent infectieux dans
 
 le matériel soumis à examen.
@@ -9746,13 +9763,13 @@ premier degré sur les piscicultures avec des poissons des espèces réceptives.
 2 Il ordonne, en accord avec le laboratoire de diagnostic des maladies de poissons et
 
 le service cantonal responsable de la pêche, les mesures nécessaires pour empêcher
-une propagation de l’épizootie.432
+une propagation de l’épizootie.433
 2bis L’OSAV peut édicter, après avoir consulté l’OFEV et le laboratoire de diagnostic des maladies de poissons, des dispositions d’exécution de caractère technique
-visant à combattre la NPI.433
+visant à combattre la NPI.434
 3 Le vétérinaire cantonal lève le séquestre après l’élimination de tous les poissons et
 
 après achèvement des travaux de nettoyage et de désinfection, ou si les analyses ont
-révélé que l’effectif est indemne du virus.434
+révélé que l’effectif est indemne du virus.435
 Art. 287
 
 Indemnisation
@@ -9768,22 +9785,6 @@ Art. 288
 Diagnostic
 
 Le diagnostic de peste des écrevisses est établi par la mise en évidence d’Aphanomyces astaci.
-
-432
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-433 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-434 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-132
-
-916.401
-
-Epizooties. O
-
 Art. 289
 
 Mesures de lutte
@@ -9801,7 +9802,23 @@ b.
 
 les écrevisses mortes ou tuées qui ne sont pas destinées à la consommation
 sont à éliminer comme sous-produits animaux de catégorie 2 au sens de
-l’art. 6 OESPA435.
+l’art. 6 OESPA436.
+
+433
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+434 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+435 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+436 RS 916.441.22
+
+133
+
+916.401
+
+Production agricole
 
 3 Pour le reste, le canton ordonne les mesures de police de la pêche pour éviter la
 
@@ -9822,37 +9839,20 @@ Art. 291
 
 de surveiller la chasse et la pêche qui suspectent ou constatent l’une des épizooties
 mentionnées à l’art. 5 doivent l’annoncer au vétérinaire cantonal. Les autres dispositions concernant l’obligation d’annoncer et les premières mesures visées aux art. 61
-à 64 ne sont pas applicables.436
+à 64 ne sont pas applicables.437
 2 L’OSAV et le vétérinaire cantonal peuvent ordonner que les cas suspects soient
 
 élucidés.
 2bis Il n’est pas alloué d’indemnités pour les pertes d’animaux dues à des épizooties à
 
-surveiller.437
+surveiller.438
 3 En accord avec le vétérinaire cantonal et si cela répond à un besoin sanitaire ou
 
 économique, l’OSAV peut ordonner la lutte contre une épizootie ou son éradication
 même si elle ne figure pas aux art. 2 à 4 et qu’elle est diagnostiquée pour la première
-fois en Suisse.438
+fois en Suisse.439
 
-435
-436
-
-RS 916.441.22
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-437 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-438 Introduit par le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
-(RO 2001 1337).
-
-133
-
-916.401
-
-Production agricole
-
-Chapitre 7439 Dispositions spéciales concernant les zoonoses
+Chapitre 7440 Dispositions spéciales concernant les zoonoses
 Art. 291a
 
 Surveillance des zoonoses
@@ -9874,6 +9874,23 @@ l’échinococcose;
 d.
 
 la listériose;
+
+437
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+438 Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+439 Introduit par le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1337).
+440 Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+
+134
+
+916.401
+
+Epizooties. O
 
 e.
 
@@ -9900,7 +9917,7 @@ Analyse des risques
 
 1 L’OSAV,
 
-en collaboration avec l’OFSP440 et l’OFAG, enregistre les données
+en collaboration avec l’OFSP441 et l’OFAG, enregistre les données
 nécessaires à l’identification et à la description des dangers liés aux zoonoses, ainsi
 qu’à l’évaluation de l’exposition de l’homme et des animaux et des risques que font
 courir les zoonoses.
@@ -9941,19 +9958,6 @@ c.
 
 la production d’aliments pour animaux.
 
-439
-
-Introduit par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-440 Nouvelle expression selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le
-1er août 2014 (RO 2014 2243). Il a été tenu compte de cette mod. dans tout le texte.
-
-134
-
-916.401
-
-Epizooties. O
-
 2 Elle est exécutée dans le cadre des programmes de contrôle et de surveillance
 
 prescrits par la législation sur les épizooties et sur les denrées alimentaires.
@@ -9962,7 +9966,7 @@ prescrits par la législation sur les épizooties et sur les denrées alimentair
 avoir consulté l’OFSP et l’OFAG, l’OSAV édicte des dispositions
 d’exécution de caractère technique concernant la surveillance des zoonoses et des
 agents zoonotiques.
-Art. 291d441
+Art. 291d442
 
 Surveillance des antibiorésistances
 
@@ -9971,6 +9975,19 @@ Surveillance des antibiorésistances
 tives à l’antibiorésistance des agents zoonotiques, des agents pathogènes pour les
 animaux et d’autres agents pathogènes présents chez les animaux et dans les denrées
 alimentaires d’origine animale. Il effectue à cette fin un programme de surveillance.
+441
+
+Nouvelle expression selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le
+1er août 2014 (RO 2014 2243). Il a été tenu compte de cette mod. dans tout le texte.
+442 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+
+135
+
+916.401
+
+Production agricole
+
 2 Les antibiorésistances sont surveillées dans le cadre:
 
 a.
@@ -10013,69 +10030,30 @@ Il surveille l’application des mesures prises par les cantons et peut modifier
 annuler des mesures qui lui paraissent insuffisantes ou inopportunes.
 2 L’OSAV peut effectuer la surveillance selon des programmes convenus avec le
 
-vétérinaire cantonal.442
-
-441
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-442 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-
-135
-
-916.401
-
-Production agricole
-
+vétérinaire cantonal.443
 3 Les autorités cantonales compétentes peuvent accompagner les organes fédéraux
 
-de surveillance.443
-4 L’OSAV communique le résultat de la surveillance au vétérinaire cantonal.444
+de surveillance.444
+4 L’OSAV communique le résultat de la surveillance au vétérinaire cantonal.445
 
-Art. 292a445
+Art. 292a446
 
 Contrôles dans les exploitations d’animaux de rente
 
 1 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles446.447
-1bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
-soient saisies ou transférées dans ASAN.448
-2 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
-
-à la norme ISO/IEC 17020449 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
-1996 sur l’accréditation et la désignation450.
-3 L’OSAV édicte des directives techniques réglant les contrôles dans les exploita-
-
-tions détenant des animaux de rente.451
-Art. 293
-
-Collaboration dans la lutte et la surveillance des zoonoses452
-
-1 La Confédération et les cantons veillent à la collaboration entre les organes de la
-
-police des épizooties, de la police sanitaire et ceux du contrôle des denrées alimentaires dans la lutte et la surveillance des zoonoses.453
-2 Ils collaborent étroitement pour la collecte des données et des informations servant
-
-à la surveillance de la santé de l’homme et de l’animal.
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles447.448
 443
 444
 445
-
 446
+
 447
-
-448
-
-449
-450
-451
-452
-453
 
 136
 
+Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
 (RO 2004 3065).
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
@@ -10084,27 +10062,30 @@ Introduit par le ch. 1 de l’annexe à l’O du 14 nov. 2007 sur la coordinatio
 inspections (RO 2007 6167). Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011,
 en vigueur depuis le 1er janv. 2012 (RO 2011 5449).
 RS 910.15
-Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
-contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2013
-(RO 2013 3867).
-Introduit par le ch. 5 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
-dans les exploitations agricoles (RO 2013 3867). Nouvelle teneur selon le ch. II 8 de
-l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service
-vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
 
 916.401
 
 Epizooties. O
 
+1bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
+soient saisies ou transférées dans ASAN.449
+2 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
+
+à la norme ISO/IEC 17020450 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection» et à l’ordonnance du 17 juin
+1996 sur l’accréditation et la désignation451.
+3 L’OSAV édicte des directives techniques réglant les contrôles dans les exploita-
+
+tions détenant des animaux de rente.452
+Art. 293
+
+Collaboration dans la lutte et la surveillance des zoonoses453
+
+1 La Confédération et les cantons veillent à la collaboration entre les organes de la
+
+police des épizooties, de la police sanitaire et ceux du contrôle des denrées alimentaires dans la lutte et la surveillance des zoonoses.454
+2 Ils collaborent étroitement pour la collecte des données et des informations servant
+
+à la surveillance de la santé de l’homme et de l’animal.
 Art. 294
 
 Compétences des organes de la police des épizooties
@@ -10125,6 +10106,39 @@ Collaboration d’autres autorités et d’autres organisations
 1 Les autorités policières cantonales, les organes du Service d’inspection et de con-
 
 sultation en économie laitière, ceux des services de santé pour animaux visés à
+448
+
+449
+
+450
+451
+452
+453
+454
+
+Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
+contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2013
+(RO 2013 3867).
+Introduit par le ch. 5 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
+dans les exploitations agricoles (RO 2013 3867). Nouvelle teneur selon le ch. II 8 de
+l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service
+vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+RS 946.512
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+
+137
+
+916.401
+
+Production agricole
+
 l’art. 11a LFE, du contrôle des denrées alimentaires ainsi que les services cantonaux
 chargés de surveiller la chasse et la pêche doivent prêter aide aux organes de la police des épizooties dans l’exercice de leurs fonctions.
 2 Les cantons règlent la collaboration des organes du contrôle des denrées alimentai-
@@ -10159,29 +10173,36 @@ Exécution à l’intérieur du pays
 
 1 L’OSAV assume les tâches suivantes:
 
-a.454 …
+a.455 …
+b.456 il désigne les laboratoires nationaux de référence pour la surveillance du diagnostic des épizooties et de la résistance aux antibiotiques et agrée les laboratoires qui effectuent les analyses dans le cadre de la lutte contre les épizooties et pour surveiller la situation en matière de résistance;
+c.457 il édicte des dispositions de caractère technique sur le prélèvement
+d’échantillons, l’autorisation de mise sur le marché de kits de diagnostic
+vétérinaire et les examens de diagnostic des épizooties;
+cbis.458 Il établit des modèles de documents et des instructions à l’intention des
+cantons pour le contrôle du trafic des animaux.
 
-454
+455
+456
 
 Abrogée par le ch. I de l’O du 12 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 4659).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
+457 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+458 Introduite par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
+(RO 1999 1523).
 
-137
+138
 
 916.401
 
-Production agricole
+Epizooties. O
 
-b.455 il désigne les laboratoires nationaux de référence pour la surveillance du diagnostic des épizooties et de la résistance aux antibiotiques et agrée les laboratoires qui effectuent les analyses dans le cadre de la lutte contre les épizooties et pour surveiller la situation en matière de résistance;
-c.456 il édicte des dispositions de caractère technique sur le prélèvement
-d’échantillons, l’autorisation de mise sur le marché de kits de diagnostic
-vétérinaire et les examens de diagnostic des épizooties;
-cbis.457 Il établit des modèles de documents et des instructions à l’intention des
-cantons pour le contrôle du trafic des animaux.
 d.
 
 il veille en collaboration avec les cantons à la formation et au perfectionnement des vétérinaires cantonaux et des vétérinaires officiels;
 
-e.458 il approuve les programmes de lutte des organisations professionnelles s’ils
+e.459 il approuve les programmes de lutte des organisations professionnelles s’ils
 remplissent les objectifs de la lutte contre les épizooties. Il subordonne son
 l’approbation à la condition que les organisations lui communiquent régulièrement les résultats.
 2 L’OSAV est en outre compétent pour:
@@ -10207,41 +10228,14 @@ déclarer obligatoires des mesures prophylactiques et thérapeutiques pour des
 épizooties et des espèces animales déterminées par régions ou pour certains
 troupeaux;
 
-e.459 fixer les méthodes d’analyse à utiliser pour la surveillance et la lutte contre
+e.460 fixer les méthodes d’analyse à utiliser pour la surveillance et la lutte contre
 les différentes épizooties.
-f.460 confier à des spécialistes et à des instituts externes à l’Administration fédérale des mandats de recherche dans le domaine des épizooties;
-g.461 exiger des autorités des cantons frontaliers qu’elles installent des postes de
+f.461 confier à des spécialistes et à des instituts externes à l’Administration fédérale des mandats de recherche dans le domaine des épizooties;
+g.462 exiger des autorités des cantons frontaliers qu’elles installent des postes de
 désinfection et de garde, organisent des vaccinations préventives et prennent
-
-455
-456
-457
-458
-459
-460
-
-138
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Introduite par le ch. I de l’O du 15 mars 1999, en vigueur depuis le 1er juil. 1999
-(RO 1999 1523).
-Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5217).
-Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 581).
-Introduite par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
-(RO 2011 2691).
-
-916.401
-
-Epizooties. O
-
 d’autres mesures aux frais de la Confédération si une épizootie présente dans
 les régions frontalières menace de se propager en Suisse.
-Art. 298462
+Art. 298463
 Art. 299
 
 Exécution dans l’armée
@@ -10252,7 +10246,30 @@ cernés l’apparition d’une épizootie chez des animaux de l’armée.
 2 Pour le reste, les mesures de police des épizooties dans l’armée et dans les établis-
 
 sements de l’administration militaire sont réglées par l’ordonnance du 25 octobre
-1955 concernant les mesures à prendre par l’armée contre les épidémies et épizooties463.
+
+459
+460
+461
+462
+463
+
+Introduite par le ch. I de l’O du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5217).
+Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 581).
+Introduite par le ch. I de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2691).
+Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2243).
+Abrogé par le ch. I de l’O du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2243).
+
+139
+
+916.401
+
+Production agricole
+
+1955 concernant les mesures à prendre par l’armée contre les épidémies et épizooties464.
 
 Chapitre 3
 
@@ -10265,7 +10282,7 @@ Vétérinaire cantonal
 1 Le canton nomme un vétérinaire cantonal en tant que chef du service vétérinaire
 
 cantonal et en règle la suppléance.
-2 …464
+2 …465
 
 Art. 301
 
@@ -10273,7 +10290,7 @@ Tâches du vétérinaire cantonal
 
 1 Le vétérinaire cantonal dirige la lutte contre les épizooties. Pour détecter précoce-
 
-ment, prévenir et régler les cas d’épizooties, ses tâches sont notamment les suivantes:465
+ment, prévenir et régler les cas d’épizooties, ses tâches sont notamment les suivantes:466
 a.
 
 surveiller l’exécution de ce qui a été ordonné dans le domaine de la police
@@ -10287,35 +10304,11 @@ c.
 
 surveiller le trafic d’animaux, de produits animaux, de semence et d’embryons;
 
-d.466 surveiller les troupeaux du point de vue de la police des épizooties et veiller
+d.467 surveiller les troupeaux du point de vue de la police des épizooties et veiller
 à la réalisation des contrôles dans les exploitations d’animaux de rente selon
-461
-462
-463
-464
-465
-466
-
-Introduite par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2243).
-Abrogé par le ch. I de l’O du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2243).
-RS 510.35
-Abrogé par le ch. 5 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service
-vétérinaire public), avec effet au 1er avr. 2007 (RO 2007 561).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5449).
-
-139
-
-916.401
-
-Production agricole
-
 l’art. 292a; il peut ordonner à cet effet que des mesures servant au diagnostic, à la prophylaxie ou au traitement soient obligatoirement appliquées dans
 certains troupeaux ou par régions;
-dbis.467 ordonner les mesures nécessaires sur le plan de la détection précoce et de
+dbis.468 ordonner les mesures nécessaires sur le plan de la détection précoce et de
 la surveillance des épizooties visées dans la présente ordonnance et d’autres
 maladies animales transmissibles au sens de l’art. 1, al. 1, LFE;
 e.
@@ -10328,6 +10321,25 @@ f.
 recueillir les données et les informations relatives aux troupeaux nécessaires
 à la lutte contre les épizooties;
 
+464
+465
+
+RS 510.35
+Abrogé par le ch. 5 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service
+vétérinaire public), avec effet au 1er avr. 2007 (RO 2007 561).
+466 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+467 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5449).
+468 Introduite par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+
+140
+
+916.401
+
+Epizooties. O
+
 g.
 
 ordonner des restrictions de police des épizooties visant le commerce des
@@ -10337,12 +10349,12 @@ h.
 
 veiller à l’infrastructure technique de la lutte contre les épizooties;
 
-i.468 il autorise les unités d’élevage, les centres d’insémination, les centres de
+i.469 il autorise les unités d’élevage, les centres d’insémination, les centres de
 stockage de semence, les unités de transfert d’embryons, les usines ou établissements d’élimination de sous-produits animaux, les marchés de bétail et
 les autres établissements ou manifestations semblables, si un agrément est
 requis pour le commerce transfrontalier d’animaux et de produits animaux.
 L’OSAV peut fixer les critères et la procédure d’agrément dans des directives techniques;
-j.469 il saisit dans ASAN le numéro d’autorisation, le nom, l’adresse et les activités autorisées de tous les établissements visés à la let. i.
+j.470 il saisit dans ASAN le numéro d’autorisation, le nom, l’adresse et les activités autorisées de tous les établissements visés à la let. i.
 2 Les cantons peuvent confier au vétérinaire cantonal d’autres fonctions rentrant
 
 dans son champ d’activité.
@@ -10355,26 +10367,8 @@ Vétérinaire officiel
 vétérinaires officiels et de suppléants. A cet effet, il nomme en général un vétérinaire
 officiel par district. Il peut nommer un vétérinaire officiel commun pour plusieurs
 districts.
-1bis Plusieurs cantons peuvent confier des mandats de contrôle à un vétérinaire officiel qu’ils ont désigné en commun.470
+1bis Plusieurs cantons peuvent confier des mandats de contrôle à un vétérinaire officiel qu’ils ont désigné en commun.471
 2 Le vétérinaire officiel a les tâches suivantes:
-
-467
-
-Introduite par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-468 Introduite par le ch. I de l’O du 12 sept. 2007 (RO 2007 4659). Nouvelle teneur selon le
-ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6859).
-469 Introduite par le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes
-d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
-(RO 2014 1691).
-470 Introduit par le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
-(RO 2001 1337).
-
-140
-
-916.401
-
-Epizooties. O
 
 a.
 
@@ -10399,12 +10393,30 @@ dans le domaine de la protection des animaux;
 b.
 
 relevant de l’exécution de l’art. 40, al. 5, de la loi du 9 octobre 1992 sur les
-denrées alimentaires471;
+denrées alimentaires472;
 
-c.472 …
-4 …473
+c.473 …
 
-Art. 303474
+469
+
+Introduite par le ch. I de l’O du 12 sept. 2007 (RO 2007 4659). Nouvelle teneur selon le
+ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6859).
+470 Introduite par le ch. II 8 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes
+d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+(RO 2014 1691).
+471 Introduit par le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1337).
+472 RS 817.0
+
+141
+
+916.401
+
+Production agricole
+
+4 …474
+
+Art. 303475
 
 Contrôles dans les abattoirs
 
@@ -10418,26 +10430,43 @@ b.
 
 les mesures à prendre sur la base des résultats de cet examen.
 
-Art. 304475
-Art. 305476
-Art. 306 et 307477
+Art. 304476
+Art. 305477
+Art. 306 et 307478
 Art. 308
 
 Inspecteur des ruchers
 
 Les cantons divisent leur territoire en cercles d’inspection des ruchers. Ils fixent le
 nombre nécessaire d’inspecteurs des ruchers, attribuent le rayon d’activité des inspecteurs et règlent leur suppléance.
+Art. 309
 
-471
-472
-473
+Tâches de l’inspecteur des ruchers
+
+1 L’inspecteur des ruchers applique, sous la direction du vétérinaire cantonal, les
+
+dispositions servant à combattre les épizooties des abeilles.
+2 …479
+3 …480
+
+Art. 310481
+
+Certificat de capacité pour les inspecteurs des ruchers
+
+Les inspecteurs des ruchers doivent être titulaires d’un certificat de capacité en tant
+qu’assistant officiel affecté à d’autres tâches au sens de l’ordonnance du 16 novem473
 474
-
 475
+
 476
 477
+478
+479
+480
+481
 
-RS 817.0
+142
+
 Abrogée par le ch. 3 de l’annexe 3 à l’O du 18 août 2004 sur les médicaments vétérinaires
 (RO 2004 4057).
 Abrogé par le ch. 5 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans le Service
@@ -10449,49 +10478,37 @@ Abrogé par le ch. 5 de l’annexe 2 à l’O du 24 janv. 2007 (Formation dans l
 vétérinaire public), avec effet au 1er avr. 2007 (RO 2007 561).
 Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3997).
 Abrogés par le ch. I de l’O du 15 mars 1999, avec effet au 1er juil. 1999 (RO 1999 1523).
-
-141
+Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4255).
+Abrogé par le ch. I de l’O du 28 mars 2001, avec effet au 15 avr. 2001 (RO 2001 1337).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3997).
 
 916.401
-Art. 309
 
-Production agricole
+Epizooties. O
 
-Tâches de l’inspecteur des ruchers
-
-1 L’inspecteur des ruchers applique, sous la direction du vétérinaire cantonal, les
-
-dispositions servant à combattre les épizooties des abeilles.
-2 …478
-3 …479
-
-Art. 310480
-
-Certificat de capacité pour les inspecteurs des ruchers
-
-Les inspecteurs des ruchers doivent être titulaires d’un certificat de capacité en tant
-qu’assistant officiel affecté à d’autres tâches au sens de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation
-continue des personnes travaillant dans le secteur vétérinaire public481.
-Art. 311482
+bre 2011 concernant la formation de base, la formation qualifiante et la formation
+continue des personnes travaillant dans le secteur vétérinaire public482.
+Art. 311483
 
 Chapitre 4
 
 Laboratoires de diagnostic
 
-Art. 312483
+Art. 312484
 
 Conditions de l’agrément
 
 1 Les laboratoires, y compris les instituts de pathologie, doivent être agréés par
 
 l’OSAV pour effectuer les analyses ordonnées par les organes de la police des
-épizooties. Les dispositions de l’ordonnance du 9 mai 2012 sur l’utilisation confinée484 sont réservées.
+épizooties. Les dispositions de l’ordonnance du 9 mai 2012 sur l’utilisation confinée485 sont réservées.
 2 Un laboratoire est agréé aux conditions suivantes:
 
 a.
 
 il est accrédité pour le diagnostic officiel des épizooties conformément à
-l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation485;
+l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation486;
 
 b.
 
@@ -10510,35 +10527,7 @@ il remplit les exigences en matière de personnel fixées aux al. 3 et 4;
 e.
 
 il est connecté au système d’information pour les données des laboratoires
-(ALIS) visé par l’OSIVét486.
-
-478
-479
-480
-481
-482
-483
-484
-485
-486
-
-142
-
-Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4255).
-Abrogé par le ch. I de l’O du 28 mars 2001, avec effet au 15 avr. 2001 (RO 2001 1337).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3997).
-RS 916.402
-Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3997).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-RS 814.912
-RS 946.512
-RS 916.408
-
-916.401
-
-Epizooties. O
+(ALIS) visé par l’OSIVét487.
 
 3 Le laboratoire doit être placé sous la direction d’un vétérinaire spécialisé dans le
 
@@ -10551,12 +10540,30 @@ d’une formation professionnelle spécifique.
 
 des laboratoires, les méthodes de diagnostic d’épizooties et les informations que
 doivent fournir les laboratoires agréés à l’OSAV.
-Art. 312a487
+
+482
+483
+484
+
+RS 916.402
+Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3997).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+485 RS 814.912
+486 RS 946.512
+487 RS 916.408
+
+143
+
+916.401
+Art. 312a488
+
+Production agricole
 
 Laboratoires nationaux de référence
 
 Les conditions fixées à l’art. 312, al. 2 à 4, s’appliquent par analogie aux laboratoires nationaux de référence. Pour de justes motifs, il peut être dérogé aux exigences fixées à l’art. 312, al. 2, let. b et d.
-Art. 312b488
+Art. 312b489
 
 Procédure d’agrément, notification des agréments et révocation
 
@@ -10581,7 +10588,7 @@ d.
 
 la preuve de l’accréditation du laboratoire selon la norme SN EN ISO/IEC
 17025, 2005, Exigences générales concernant la compétence des laboratoires
-d’étalonnages et d’essais489.
+d’étalonnages et d’essais490.
 
 2 La durée de l’agrément est limitée à cinq ans. La demande de renouvellement doit
 
@@ -10589,26 +10596,10 @@ d’étalonnages et d’essais489.
 3 L’OSAV communique les examens pour lesquels le laboratoire est agréé et le
 
 moment de l’agrément au Bureau de biotechnologie de la Confédération (art. 17 de
-l’ordonnance du 9 mai 2012 sur l’utilisation confinée490).
+l’ordonnance du 9 mai 2012 sur l’utilisation confinée491).
 4 Il publie régulièrement sur Internet la liste des laboratoires agréés, y compris la
 
 composition de leur direction.
-487
-
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-488 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-489 La norme peut être consultée et obtenue auprès de l’Association suisse de normalisation
-(SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch
-490 RS 814.912
-
-143
-
-916.401
-
-Production agricole
-
 5 Les mutations personnelles concernant la direction du laboratoire et la suppléance,
 
 les changements d’adresse et les modifications des indications énumérées à l’al. 1
@@ -10633,7 +10624,23 @@ d.
 
 le contrôle de qualité externe donne lieu à des contestations répétées.
 
-Art. 312c491
+488
+
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+489 Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+490 La norme peut être consultée et obtenue auprès de l’Association suisse de normalisation
+(SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch
+491 RS 814.912
+
+144
+
+916.401
+
+Epizooties. O
+
+Art. 312c492
 
 Obligations des laboratoires et collaboration avec les cantons et
 l’OSAV
@@ -10670,25 +10677,14 @@ contre les épizooties et de la prévention des crises.
 l’annonce obligatoire s’accumulent de manière inattendue, l’OSAV peut demander
 des informations à ce sujet et s’enquérir de la surveillance des antibiorésistances.
 
-491
-
-144
-
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
-(RO 2015 4255).
-
-916.401
-
-Epizooties. O
-
 Chapitre 5
 
 Emoluments
 
-Art. 313492
+Art. 313493
 L’OSAV facture ses contrôles, examens, autorisations et vérifications opérés à la
 frontière douanière et territoriale ainsi qu’à l’intérieur du pays conformément à
-l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV493.
+l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV494.
 
 Titre 5
 
@@ -10698,34 +10694,63 @@ Art. 314
 
 Abrogation et modification du droit en vigueur
 
-1. L’ordonnance du 15 décembre 1967 sur les épizooties494 est abrogée.
-2. …495
-Art. 315496
+1. L’ordonnance du 15 décembre 1967 sur les épizooties495 est abrogée.
+
+492
+
+Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4255).
+493 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6859).
+494 RS 916.472
+
+145
+
+916.401
+
+Production agricole
+
+2. …496
+Art. 315497
 
 Dispositions transitoires de la modification du 28 octobre 2015
 
 Les laboratoires qui sont agréés au moment de l’entrée en vigueur de la modification
 du 28 octobre 2015 doivent remplir les exigences en matière de direction (art. 312,
 al. 3) à partir du 1er décembre 2020.
-Art. 315a497
-Art. 315b498
-Art. 315c499
-Art. 315d500
-492
-493
-494
+Art. 315a498
+Art. 315b499
+Art. 315c500
+Art. 315d501
+Art. 315e502
+Art. 315f503
+
+Dispositions transitoires de la modification du 23 juin 2004
+
+1 Les chiens nés avant le 1er janvier 2006 peuvent être identifiés et enregistrés selon
+
+les règles cantonales jusqu’au 31 décembre 2006. Ils doivent être munis au moins
+d’une marque de contrôle officielle ou être identifiés clairement d’une autre façon.
+2 Les chiens nés avant le 1er janvier 2006 et munis d’un tatouage clairement lisible
+
+ou identifiés avec une puce électronique lisible qui ne remplit pas les exigences
+visées à l’art. 16, al. 2, ne doivent pas faire l’objet d’une nouvelle identification pour
+autant qu’un vétérinaire communique avant le 31 décembre 2006 le numéro du
 
 495
+
 496
 497
 498
-
 499
-500
 
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6859).
-RS 916.472
+500
+501
+502
+503
+
+146
+
 [RO 1967 2086, 1971 371, 1973 2266, 1974 840, 1976 1136, 1977 1194 art. 84 al. 1,
 1978 325, 1980 1064, 1981 572 art. 72 ch. 4, 1982 1300, 1984 1039, 1985 1346,
 1988 206 800 art. 89 ch. 4, 1990 375, 1991 370 annexe ch. 22 1333, 1993 920 art. 29
@@ -10742,33 +10767,21 @@ Introduit par le ch. I de l’O du 20 déc. 2000 (RO 2001 259). Abrogé par le c
 l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4255).
 Introduit par le ch. I de l’O du 28 mars 2001 (RO 2001 1337). Abrogé par le ch. I de
 l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4255).
-
-145
+Introduit par le ch. I de l’O du 9 avr. 2003 (RO 2003 956). Abrogé par le ch. I de
+l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4255).
+Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
+(RO 2004 3065).
 
 916.401
 
-Production agricole
+Epizooties. O
 
-Art. 315e501
-Art. 315f502
-
-Dispositions transitoires de la modification du 23 juin 2004
-
-1 Les chiens nés avant le 1er janvier 2006 peuvent être identifiés et enregistrés selon
-
-les règles cantonales jusqu’au 31 décembre 2006. Ils doivent être munis au moins
-d’une marque de contrôle officielle ou être identifiés clairement d’une autre façon.
-2 Les chiens nés avant le 1er janvier 2006 et munis d’un tatouage clairement lisible
-
-ou identifiés avec une puce électronique lisible qui ne remplit pas les exigences
-visées à l’art. 16, al. 2, ne doivent pas faire l’objet d’une nouvelle identification pour
-autant qu’un vétérinaire communique avant le 31 décembre 2006 le numéro du
 tatouage ou de la puce électronique et les données visées à l’art. 16, al. 3, au service
 désigné par le canton de domicile du détenteur.
 3 Les puces électroniques qui ne remplissent pas les exigences visées à l’art. 16,
 
 al. 2, peuvent seulement être utilisées jusqu’au 31 décembre 2006.
-Art. 315g503
+Art. 315g504
 
 Dispositions transitoires de la modification du 12 mai 2010
 
@@ -10776,8 +10789,8 @@ Dispositions transitoires de la modification du 12 mai 2010
 
 d’une puce électronique.
 2 Pour les équidés nés avant le 1er janvier 2011 qui ne possèdent pas encore de
-
 passeport équin, le propriétaire doit en faire établir un d’ici le 31 décembre 2012.
+
 Art. 316
 
 Entrée en vigueur
@@ -10787,13 +10800,15 @@ Entrée en vigueur
 l’art. 8.
 2 L’entrée en vigueur de l’art. 8 sera arrêtée plus tard.
 
-501
+504
 
-Introduit par le ch. I de l’O du 9 avr. 2003 (RO 2003 956). Abrogé par le ch. I de
-l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4255).
-502 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 3065).
-503 Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 2525).
 
-146
+147
+
+916.401
+
+148
+
+Production agricole
