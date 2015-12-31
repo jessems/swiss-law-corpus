@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/73790/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/185327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ Gesetzessammlung des Kantons St.Gallen
 351.5
 
 Ergänzungsleistungsgesetz
-vom 22. September 1991 (Stand 1. Januar 2015)
+vom 22. September 1991 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 18. Dezember 19901 Kenntnis genommen und
 erlässt
 in Anwendung der Bundesgesetzgebung über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung 2
+Hinterlassenen- und Invalidenversicherung2
 als Gesetz:3
 
 I. Ordentliche Ergänzungsleistungen
@@ -30,7 +30,8 @@ Art. 1
 
 Anspruch
 
-Der Anspruch auf ordentliche Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung. 4
+Der Anspruch auf ordentliche Ergänzungsleistungen richtet sich nach der
+Bundesgesetzgebung.4
 1
 
 Art. 2*
@@ -56,7 +57,8 @@ allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes
 
 ABl 1991, 305.
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
-Abgekürzt ELG. nGS 34–30. Vom Grossen Rat erlassen am 8. Mai 1991; in der Volksabstim mung angenommen worden und rechtsgültig geworden am 22. September 1991; vom Bundesrat genehmigt am 29. November 1991; in Vollzug ab 1. Januar 1992.
+Abgekürzt ELG. nGS 34–30. Vom Grossen Rat erlassen am 8. Mai 1991; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 22. September 1991; vom
+Bundesrat genehmigt am 29. November 1991; in Vollzug ab 1. Januar 1992.
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
 SR 831.30.
 
@@ -102,58 +104,37 @@ Als Höchstbeträge gelten die in Art. 14 Abs. 3 bis 5 des Bundesgesetzes über 
 
 5
 
+Die Regierung regelt die Einzelheiten durch Verordnung.
+
+II. Ausserordentliche Ergänzungsleistungen
+Art. 5*
+
+…
+
+Art. 5bis*
+
+…
+
 6
 7
 8
 
 2
 
-Die Regierung regelt die Einzelheiten durch Verordnung.
-
 SR 831.30.
 Referendumsvorlage siehe BBl 2006, 8389.
 Referendumsvorlage siehe BBl 2006, 8389.
 
-351.5
-
-II. Ausserordentliche Ergänzungsleistungen
-Art. 5*
-
 (2.)
 
-Anspruch
-a) Grundsatz
-
-Der Bezüger ordentlicher Ergänzungsleistungen hat Anspruch auf ausserordentliche Ergänzungsleistungen, wenn:
-a) die um die ordentlichen Ergänzungsleistungen erhöhten Einnahmen die Ausgaben nicht decken;
-b) das Reinvermögen drei Viertel der Grenze für die Anrechnung eines Vermögensverzehrs nach Bundesgesetzgebung nicht erreicht. Der bundesrechtlich
-festgelegte Freibetrag für selbstbewohnte Liegenschaften wird nicht angerechnet.
-1
-
-Art. 5bis*
-
-b) ausländische Staatsangehörige
-
-Ausländische Staatsangehörige haben Anspruch auf ausserordentliche Ergänzungsleistungen, wenn sie ununterbrochen wenigstens zehn Jahre Wohnsitz und
-gewöhnlichen Aufenthalt in der Schweiz haben.
-1
-
+351.5
 Art. 6*
 
-Anrechnung
-a) Grundsatz
-
-Dem Bezüger ohne Aufenthalt in Heim oder Spital wird zusätzlich der um einen
-Drittel erhöhte Betrag für Mietzinsen nach Art. 10 Abs. 1 Bst. b Ziff. 1 und 2 des
-Bundesgesetzes über Ergänzungsleistungen angerechnet.
-1
+…
 
 Art. 7*
 
-b) ergänzendes Recht
-
-Im übrigen werden die ausserordentlichen Ergänzungsleistungen nach den Bestimmungen über ordentliche Ergänzungsleistungen berechnet. Der bundesrechtlich festgelegte Freibetrag für selbstbewohnte Liegenschaften wird nicht angerechnet.
-1
+…
 
 Art. 8*
 
@@ -174,9 +155,6 @@ Voraussetzungen für den Anspruch auf Ergänzungsleistungen.*
 
 Sie informiert die möglichen Anspruchsberechtigten in angemessener Weise.*
 
-3
-
-351.5
 Art. 10
 
 Verfahren
@@ -215,9 +193,12 @@ Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen
 Einsprache erhoben werden.
 1
 
+3
+
+351.5
 Art. 12*
 
-c) Rückerstattung
+c) Rückerstattung9
 
 Die in den letzten fünf Jahren an Alleinstehende oder an Ehepaare ausgerichteten
 ausserordentlichen Ergänzungsleistungen werden aus dem Nachlass des Bezügers
@@ -230,30 +211,50 @@ Art. 13*
 
 d) ergänzendes Recht
 
-Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen 9 und über den Allgemeinen Teil
-des Sozialversicherungsrechts 10 sachgemäss angewendet, insbesondere für:
-a) Auszahlung der Geldleistungen 11 und Vergütungszinsen;12
+Soweit dieses Gesetz keine Regelung enthält, werden die Bestimmungen der
+Bundesgesetzgebung über die Ergänzungsleistungen 10 und über den Allgemeinen
+Teil des Sozialversicherungsrechts11 sachgemäss angewendet, insbesondere für:
+a) Auszahlung der Geldleistungen 12 und Vergütungszinsen;13
+b) Gewährleistung zweckgemässer Verwendung der Leistungen 14 sowie Verrechnung;15
+c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener Leistungen;16
+d) Berechnung und Stillstand sowie Wiederherstellung der Fristen; 17
+e) Kosten und Parteientschädigung;18
+f) Amts- und Verwaltungshilfe.19
 1
 
 9
 10
 11
 12
+13
+14
+15
+16
+17
+18
+19
 
 4
 
+Die Aufhebung von Art. 15 Abs. 3 durch den VIII. Nachtrag zum Ergänzungsleistungsgesetz
+vom 28. April 2015, nGS 2015-086, wird ab der Erhöhung der anrechenbaren Mietzinsmaxima durch den Bund angewendet, jene von Art. 12 drei Jahre später.
 Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30. Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung, SR 831.301.
 SR 830.1.
 Art. 19 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
 2000, SR 830.1.
-Art. 26 Abs. 2 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Okto-
+Art. 26 Abs. 2 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000, SR 830.1.
+Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
+Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+Art. 38 ff. des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000, SR 830.1.
+Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
+Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000, SR 830.1.
 
 351.5
-b) Gewährleistung zweckgemässer Verwendung der Leistungen 13 sowie Verrechnung;14
-c) Rückforderung und Erlass der Rückerstattung unrechtmässig bezogener Leistungen;15
-d) Berechnung und Stillstand sowie Wiederherstellung der Fristen; 16
-e) Kosten und Parteientschädigung;17
-f) Amts- und Verwaltungshilfe.18
 Art. 14
 
 Auskunftspflicht
@@ -261,7 +262,8 @@ Auskunftspflicht
 Gesuchsteller und Bezüger erteilen über die massgebenden Verhältnisse wahrheitsgetreu und vollständig Auskunft und reichen nötigenfalls Unterlagen ein.
 1
 
-Sie ermächtigen nötigenfalls Amtsstellen, Banken, Versicherungen, Ärzte, Arbeitgeber und Stellen, von denen sie betreut werden, Auskünfte zu erteilen.
+Sie ermächtigen nötigenfalls Amtsstellen, Banken, Versicherungen, Ärzte,
+Arbeitgeber und Stellen, von denen sie betreut werden, Auskünfte zu erteilen.
 2
 
 Verwaltungs- und Rechtspflegebehörden erteilen den Gemeindezweigstellen und
@@ -282,31 +284,9 @@ die Sozialversicherungsanstalt des Kantons St.Gallen.*
 2
 
 Die Sozialversicherungsanstalt des Kantons St.Gallen meldet der kantonalen
-Steuerverwaltung jährlich die Bezüger von ausserordentlichen Ergänzungsleistungen.*
+Steuerverwaltung jährlich die Bezüger von ausserordentlichen Ergänzungsleistungen.20*
 3
 
-13
-14
-15
-16
-17
-18
-
-ber 2000, SR 830.1.
-Art. 20 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
-2000, SR 830.1.
-Art. 27 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
-Art. 25 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
-2000, SR 830.1; Art. 2 bis 5 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-Art. 38 ff. des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
-2000, SR 830.1.
-Art. 52 Abs. 3 und Art. 61 Bst. a und g des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1.
-Art. 32 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
-2000, SR 830.1.
-
-5
-
-351.5
 Art. 15a*
 
 Mitwirkungspflicht
@@ -333,8 +313,16 @@ der Kanton die übrigen Verwaltungskosten.
 
 Art. 17*
 
+20
+
 …
 
+Die Aufhebung von Art. 15 Abs. 3 durch den VIII. Nachtrag zum Ergänzungsleistungsgesetz
+vom 28. April 2015, nGS 2015-086, wird ab der Erhöhung der anrechenbaren Mietzinsmaxima durch den Bund angewendet, jene von Art. 12 drei Jahre später.
+
+5
+
+351.5
 Art. 18
 
 b) politische Gemeinde
@@ -350,11 +338,11 @@ Grundlage bildet die eidgenössische Statistik des jährlichen Bevölkerungsstan
 V. Schlussbestimmungen
 Art. 19
 
-19
+21
 
 Art. 20
 
-20
+22
 
 Art. 21
 
@@ -362,27 +350,16 @@ Aufhebung bisherigen Rechts
 
 (5.)
 
-Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 196621 wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 20. März 196623 wird aufgehoben.
 1
 
-19
-20
-21
-
-6
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 23–24 (sGS 351.5).
-
-351.5
 Art. 22
 
 Übergangsbestimmung
 
 Die Anrechnung der Krankheitskosten, die vor Vollzugsbeginn dieses Gesetzes in
 Rechnung gestellt wurden, richtet sich nach dem Gesetz über Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom
-20. März 1966.22
+20. März 1966.24
 1
 
 Art. 23
@@ -396,14 +373,40 @@ Art. 24
 
 Finanzreferendum
 
-Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative23 dem obligatorischen Finanzreferendum.
+Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative25 dem obligatorischen Finanzreferendum.
 1
 
+21
 22
 23
+24
+25
 
+6
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 23–24 (sGS 351.5).
 nGS 23–24 (sGS 351.5).
 sGS 125.1.
+
+351.5
+Art. 25*
+
+Übergangsbestimmung des VIII. Nachtrags vom 28. April 2015 26
+
+Personen, die bei Vollzugsbeginn des VIII. Nachtrags vom 28. April 2015 ausserordentliche Ergänzungsleistungen beziehen, werden bis zu einer Erhöhung der als
+anrechenbar geltenden Mietzinsmaxima nach Art. 10 Abs. 1 Bst. b des eidgenössischen Ergänzungsleistungsgesetzes vom 6. Oktober 200627 höchstens folgende Beträge als Ausgaben für den Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten angerechnet:
+a) Fr. 17 600.– je Jahr für Alleinstehende;
+b) Fr. 20 000.– je Jahr für Ehepaare und Personen mit rentenberechtigten Waisen oder mit Kindern, die einen Anspruch auf eine Kinderrente der AHV
+oder IV begründen.
+1
+
+26
+27
+
+nGS 2015-086.
+SR 831.30.
 
 7
 
@@ -420,8 +423,12 @@ Art. 3, Abs. 2
 Art. 4
 Art. 4bis
 Art. 5
+Art. 5
+Art. 5bis
 Art. 5bis
 Art. 6
+Art. 6
+Art. 7
 Art. 7
 Art. 8
 Art. 9, Abs. 1
@@ -439,6 +446,7 @@ Art. 15, Abs. 3
 Art. 15a
 Art. 16
 Art. 17
+Art. 25
 
 Änderungstyp
 Grunderlass
@@ -450,9 +458,13 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
 aufgehoben
 geändert
 eingefügt
@@ -469,6 +481,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
 34–30
@@ -480,9 +493,13 @@ nGS-Fundstelle
 39–114
 43–40
 39–114
+nGS 2015-086
 39–114
+nGS 2015-086
 43–40
+nGS 2015-086
 34–29
+nGS 2015-086
 43–40
 29–84
 34–29
@@ -499,6 +516,7 @@ nGS-Fundstelle
 2014-028
 44–108
 32–94
+nGS 2015-086
 
 Erlassdatum
 22.09.1991
@@ -510,9 +528,13 @@ Erlassdatum
 26.09.2004
 23.09.2007
 26.09.2004
+28.04.2015
 26.09.2004
+28.04.2015
 23.09.2007
+28.04.2015
 14.01.1999
+28.04.2015
 23.09.2007
 13.01.1994
 14.01.1999
@@ -529,6 +551,7 @@ Erlassdatum
 28.01.2014
 27.09.2009
 06.11.1997
+28.04.2015
 
 Vollzugsbeginn
 01.01.1992
@@ -540,9 +563,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2016
 keine Angabe
+01.01.2016
 keine Angabe
+01.01.2016
 keine Angabe
+01.01.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -559,52 +586,33 @@ keine Angabe
 01.01.2014
 keine Angabe
 keine Angabe
+01.01.2016
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
 34–30
 29–84
-29–84
-29–84
-29–84
-29–84
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 22.09.1991
+01.01.1992
+Erlass
 13.01.1994
-13.01.1994
-13.01.1994
-13.01.1994
-13.01.1994
+keine Angabe
+Art. 9, Abs. 1
 
 8
 
-Vollzugsbeginn
-01.01.1992
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 9, Abs. 1
-Art. 10, Abs. 1
-Art. 10, Abs. 3
-Art. 11
-Art. 14, Abs. 3
-
 351.5
 Erlassdatum
+13.01.1994
+13.01.1994
+13.01.1994
+13.01.1994
 13.01.1994
 13.01.1994
 06.11.1997
@@ -627,8 +635,17 @@ Erlassdatum
 05.08.2014
 05.08.2014
 05.08.2014
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -651,8 +668,17 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Bestimmung
+Art. 10, Abs. 1
+Art. 10, Abs. 3
+Art. 11
+Art. 14, Abs. 3
 Art. 15, Abs. 1
 Art. 15, Abs. 2
 Art. 17
@@ -675,21 +701,16 @@ Art. 15a
 Art. 3, Abs. 1, a)
 Art. 3, Abs. 1, b)
 Art. 3, Abs. 2
+Art. 5
+Art. 5bis
+Art. 6
+Art. 7
+Art. 25
 
 Änderungstyp
 geändert
 geändert
-aufgehoben
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -697,10 +718,33 @@ aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 nGS-Fundstelle
+29–84
+29–84
+29–84
+29–84
 29–84
 29–84
 32–94
@@ -723,5 +767,10 @@ nGS-Fundstelle
 2014-069
 2014-069
 2014-069
+nGS 2015-086
+nGS 2015-086
+nGS 2015-086
+nGS 2015-086
+nGS 2015-086
 
 9
