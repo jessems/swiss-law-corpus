@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2015-12-01"
-source: "https://www.lexfind.ch/tolv/102291/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,14 +15,15 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.12.2015)
+vom 24.10.2001 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3, Artikel 75 Absatz 3, Artikel 76 Absatz 3, Artikel 77b Absatz 3, Artikel 77e Absatz 4,
-Artikel 77f Absatz 4, Artikel 79 Absatz 2, Artikel 80 Absätze 2 und 3, Artikel 83
-und 84 sowie Artikel 87 Absätze 3 und 4 des Gesetzes vom 11. Juni 2001 über
-die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1) und Artikel 35 Absatz 2 des
-Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)2),
+gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
+Artikel 75 Absatz 3, Artikel 76 Absatz 3, Artikel 77b Absatz 3, Artikel 77e Absatz
+4, Artikel 77f Absatz 4, Artikel 79 Absatz 2, Artikel 80 Absätze 2 und 3, Artikel
+83 und 84 sowie Artikel 87 Absätze 3 und 4 des Gesetzes vom 11. Juni 2001
+über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1) und Artikel 35 Absatz
+2 des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)2),
 auf Antrag der Gesundheits- und Fürsorgedirektion, *
 beschliesst:
 
@@ -61,18 +62,16 @@ SR 851.1
 01-77
 2)
 
-2
-
 860.111
-
 d*
+e*
+
+2
 
 eine sinnvolle Aufgabenteilung zwischen Fach- und Administrativpersonal
 erfolgt,
 für die interinstitutionelle Zusammenarbeit (IIZ) eine Ansprechperson zur
 Verfügung steht und die mit den Betroffenen im Rahmen der IIZ-Assessments erarbeiteten Empfehlungen umgesetzt werden können.
-
-e*
 
 Art. 3
 2 Mindestgrösse
@@ -83,7 +82,8 @@ Der Sozialdienst verfügt über mindestens 150 Stellenprozente Fachpersonal.
 Ausnahmsweise kann ein Sozialdienst über weniger Stellenprozente Fachpersonal verfügen, sofern die Trägerschaft den Nachweis erbringt, dass *
 a
 
-die Schaffung eines grösseren Sozialdienstes aus geografischen oder anderen Gründen nicht zumutbar ist,
+die Schaffung eines grösseren Sozialdienstes aus geografischen oder
+anderen Gründen nicht zumutbar ist,
 b
 die Wirkungsziele und Qualitätsvorgaben erreicht werden können und
 c
@@ -110,8 +110,8 @@ vom SOA als gleichwertig anerkannt wird. *
 3
 
 Das SOA verbindet die Anerkennung in der Regel mit Auflagen. Insbesondere
-kann es verlangen, dass die Person eine Weiterbildung absolviert oder während
-mindestens eines Jahres unter fachlicher Aufsicht und mit Begleitung tätig ist. *
+kann es verlangen, dass die Person eine Weiterbildung absolviert oder während mindestens eines Jahres unter fachlicher Aufsicht und mit Begleitung tätig
+ist. *
 
 3
 
@@ -124,8 +124,8 @@ in der Methodik sozialer Arbeit, im Sozialhilfe-, Sozialversicherungs-, Erwachse
 5
 
 Zur Überbrückung von personellen Engpässen gelten ausnahmsweise auch
-Personen als Sozialarbeiterinnen und Sozialarbeiter, die für den Sozialdienst im
-Auftragsverhältnis tätig sind und die Voraussetzungen gemäss Absatz 1 erfüllen. *
+Personen als Sozialarbeiterinnen und Sozialarbeiter, die für den Sozialdienst
+im Auftragsverhältnis tätig sind und die Voraussetzungen gemäss Absatz 1 erfüllen. *
 6
 
 Ebenfalls als Sozialarbeiterinnen und Sozialarbeiter gelten Personen ohne die
@@ -171,15 +171,15 @@ bei der Umsetzung des Sozialhilfegesetzes und richtet ihre Arbeit auf eine
 ganzheitliche Sozial-, Existenzsicherungs- und Familienpolitik des Kantons
 aus. *
 
-4
-
 860.111
+
+4
 
 2
 
-Die Ganzheitlichkeit der Existenzsicherungspolitik liegt in der Koordination und
-Vernetzung der Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte oder indirekte Auswirkungen auf die Existenzsicherung der
-Bevölkerung haben, namentlich die Bildungs-, Steuer- oder Arbeitsmarktgesetzgebung. *
+Die Ganzheitlichkeit der Existenzsicherungspolitik liegt in der Koordination
+und Vernetzung der Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte oder indirekte Auswirkungen auf die Existenzsicherung
+der Bevölkerung haben, namentlich die Bildungs-, Steuer- oder Arbeitsmarktgesetzgebung. *
 Art. 5 *
 2 Aufgaben *
 1
@@ -194,8 +194,7 @@ Rechtsetzungsprojekten mit Bezug zur Sozial-, Existenzsicherungs- und
 Familienpolitik,
 verfolgt die kantonale, gesamtschweizerische und internationale Entwicklung der Sozial-, Existenzsicherungs- und Familienpolitik,
 fördert den Informations- und Erfahrungsaustausch zwischen Kanton,
-Gemeinden, Fachorganisationen und Sozialpartnern in Fragen der Sozial-,
-Existenzsicherungs- und Familienpolitik ,
+Gemeinden, Fachorganisationen und Sozialpartnern in Fragen der Sozial-, Existenzsicherungs- und Familienpolitik ,
 nimmt zu Fragen und Projekten Stellung, die ihr vom Regierungsrat, der
 Gesundheits- und Fürsorgedirektion oder von Gemeinden unterbreitet
 werden.
@@ -219,15 +218,13 @@ Die Kommission kann zur Erörterung bestimmter Fragen Expertinnen und Experten b
 Art. 7
 4 Ernennung, Amtsdauer, Organisation und Geschäftsgang *
 1
-Die Mitglieder der Kommission werden auf Antrag der GEF vom Regierungsrat
-ernannt. Sie können sich im Verhinderungsfall an Sitzungen vertreten lassen. *
-2
-
-Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wieder wählbar. *
+Die Mitglieder der Kommission werden auf Antrag der GEF vom Regierungsrat ernannt. Sie können sich im Verhinderungsfall an Sitzungen vertreten lassen. *
 
 5
+2
 
 860.111
+Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wieder wählbar. *
 
 3
 
@@ -250,9 +247,9 @@ Ausrichtung und Bemessung der wirtschaftlichen Hilfe
 1
 Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der
 Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) 1) in der Fassung
-der vierten überarbeiteten Ausgabe vom April 2005 mit den Ergänzungen 12/05,
-12/07, 12/08, 12/10, 12/12 und 12/14 sind für den Vollzug der individuellen So zialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung keine
-andere Regelung vorsehen. *
+der vierten überarbeiteten Ausgabe vom April 2005 mit den Ergänzungen
+12/05, 12/07, 12/08, 12/10, 12/12 und 12/14 sind für den Vollzug der individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung
+keine andere Regelung vorsehen. *
 2
 
 Der Betrag für den Grundbedarf des Lebensunterhalts richtet sich nach Ziffer
@@ -262,11 +259,11 @@ Art. 8a *
 Integrationszulagen
 1
 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16.
-Lebensjahr vollendet hat und nicht erwerbstätig ist, hat Anspruch auf eine minimale Integrationszulage (MIZ) von 100 Franken pro Monat, wenn sie nachweislich nicht in der Lage ist, eine Eigenleistung zu erbringen. *
+Lebensjahr vollendet hat und nicht erwerbstätig ist, hat Anspruch auf eine minimale Integrationszulage (MIZ) von 100 Franken pro Monat, wenn sie nachweis lich nicht in der Lage ist, eine Eigenleistung zu erbringen. *
 2
 
 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16.
-Lebensjahr vollendet hat und nicht erwerbstätig ist, hat Anspruch auf eine Inte grationszulage für Nichterwerbstätige (IZU) von *
+Lebensjahr vollendet hat und nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nichterwerbstätige (IZU) von *
 a*
 
 1)
@@ -277,9 +274,9 @@ Ausbildung auf Sekundar- oder Tertiärstufe absolviert,
 
 Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.
 
-6
-
 860.111
+
+6
 
 b*
 
@@ -310,8 +307,9 @@ höchste berücksichtigt. *
 Art. 8c *
 Überprüfung der Voraussetzungen
 1
-Die Voraussetzungen für die Gewährung einer Integrationszulage sind auf Gesuch hin, nach jeweils höchstens sechs Monaten jedoch von Amtes wegen zu
-überprüfen.
+Die Voraussetzungen für die Gewährung einer Integrationszulage sind auf
+Gesuch hin, nach jeweils höchstens sechs Monaten jedoch von Amtes wegen
+zu überprüfen.
 2
 
 Der Sozialdienst verfügt neu, wenn die Beurteilung der Integrationsbemühungen zu einem neuen Ergebnis führt.
@@ -329,7 +327,8 @@ Einkommensfreibetrags Anspruch auf eine Integrationszulage gemäss Artikel
 8a Absatz 2 Buchstabe a. *
 3
 
-Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit vorliegt, als Abzug vom anrechenbaren Einkommen berücksichtigt. *
+Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit
+vorliegt, als Abzug vom anrechenbaren Einkommen berücksichtigt. *
 
 7
 
@@ -356,8 +355,7 @@ Bei Alleinerziehenden mit einem oder mehreren Kindern unter 16 Jahren liegt
 der Einkommensfreibetrag jeweils 100 Franken höher.
 4
 
-Sechs Monate nach Beginn der Anrechnung eines Freibetrags gemäss Absatz
-1 wird der Einkommensfreibetrag auf 200 bis 400 Franken pro Monat, entspre chend dem Beschäftigungsgrad, beschränkt.
+Sechs Monate nach Beginn der Anrechnung eines Freibetrags gemäss Absatz 1 wird der Einkommensfreibetrag auf 200 bis 400 Franken pro Monat, entsprechend dem Beschäftigungsgrad, beschränkt.
 Art. 8f *
 Höchstgrenze
 1
@@ -374,9 +372,9 @@ Berufs Erwerbsarbeit zu suchen und anzunehmen.
 Die Teilnahme an von Gemeinden oder vom Kanton mitfinanzierten Qualifizierungs-, Beschäftigungs- und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus gesundheitlichen Gründen oder wegen
 Betreuungsaufgaben daran verhindert ist.
 
-8
-
 860.111
+
+8
 
 Art. 8h *
 Obligatorische Krankenpflegeversicherung *
@@ -435,7 +433,7 @@ Umstände aufgrund einer abgelegenen Wohnlage benötigen.
 
 Führen Betrieb und Unterhalt eines nicht benötigten privaten Motorfahrzeuges
 zu finanziellen Nachteilen für im selben Haushalt lebende Familienangehörige
-oder dazu, dass sich die bedürftige Person verschuldet, so ist diese anzuweisen, die Nummernschilder zu hinterlegen.
+oder dazu, dass sich die bedürftige Person verschuldet, so ist diese anzuwei sen, die Nummernschilder zu hinterlegen.
 Art. 8l *
 Einschränkungen
 1
@@ -448,17 +446,18 @@ Personen mit Wohnsitz oder Aufenthalt im Ausland,
 Personen mit Kurzaufenthaltsbewilligung,
 Personen, die sich gemäss Artikel 2 Absatz 1 Anhang I zum Abkommen
 vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
-andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)2) zur Arbeitssuche in der Schweiz
-aufhalten.
+andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)2) zur Arbeitssuche in der
+Schweiz aufhalten.
 2
 Die Sozialhilfe umfasst in diesen Fällen einen angemessen reduzierten
 Grundbedarf, die Krankenkassenprämie, die medizinische Grundversorgung
 sowie die Wohnkosten.
 3
 
-Nicht von der Einschränkung betroffen sind Personen mit einer Kurzaufenthaltsbewilligung für ein befristetes, unterjähriges Arbeitsverhältnis, die unter das
-Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
-andererseits über die Freizügigkeit oder unter das Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) fallen, für die Dauer ihrer Aufenthaltsbewilligung.
+Nicht von der Einschränkung betroffen sind Personen mit einer Kurzaufenthaltsbewilligung für ein befristetes, unterjähriges Arbeitsverhältnis, die unter
+das Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder unter das Übereinkommen
+vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation
+(EFTA) fallen, für die Dauer ihrer Aufenthaltsbewilligung.
 4
 
 Für Personen gemäss Absatz 1, für die eine Rückreise in den Wohnsitz- bzw.
@@ -470,14 +469,15 @@ sich die Sozialhilfe auf einen angemessen reduzierten Grundbedarf, medizinische 
 SR 0.142.112.681
 SR 0.632.31
 
-10
-
 860.111
+
+10
 
 Art. 8m * Angebote für Jugendliche und junge Erwachsene
 1
-Die Sozialdienste gewährleisten, dass Jugendliche und junge Erwachsene unter 25 Jahren, die Sozialhilfe beziehen, für ihre berufliche Integration primär die
-Angebote der Berufs-, Studien- und Laufbahnberatung sowie das Case Management Berufsbildung nutzen.
+Die Sozialdienste gewährleisten, dass Jugendliche und junge Erwachsene
+unter 25 Jahren, die Sozialhilfe beziehen, für ihre berufliche Integration primär
+die Angebote der Berufs-, Studien- und Laufbahnberatung sowie das Case Management Berufsbildung nutzen.
 2
 
 Die Sozialdienste berücksichtigen bei ihren Leistungen die Empfehlungen der
@@ -525,14 +525,15 @@ Rückerstattung
 1
 Bei der Berechnung der Rückerstattung ist bei Personen mit Kindern, denen
 wirtschaftliche Hilfe als Haushaltseinheit gewährt worden ist, der auf die Kinder
-entfallende nicht rückerstattungspflichtige Betrag nach Personenzahl auszusondern, soweit die geleistete wirtschaftliche Hilfe nicht eindeutig einer Person zugeordnet werden kann.
+entfallende nicht rückerstattungspflichtige Betrag nach Personenzahl auszusondern, soweit die geleistete wirtschaftliche Hilfe nicht eindeutig einer Person
+zugeordnet werden kann.
 2
 
 Der Zinssatz für die Berechnung der Rückerstattung bei unrechtmässig bezogener wirtschaftlicher Hilfe entspricht dem vom Regierungsrat jährlich festgelegten Zinssatz für ausstehende Steuerbeträge.
 Art. 11b * 2 Wirtschaftliche Verhältnisse
 1
-Eine wesentliche Verbesserung der wirtschaftlichen Verhältnisse im Sinne von
-Artikel 40 Absatz 1 SHG liegt dann vor, wenn die Person, die wirtschaftliche Hilfe bezogen hat,
+Eine wesentliche Verbesserung der wirtschaftlichen Verhältnisse im Sinne
+von Artikel 40 Absatz 1 SHG liegt dann vor, wenn die Person, die wirtschaftliche Hilfe bezogen hat,
 a
 b
 
@@ -562,9 +563,9 @@ Art. 11d * Wohnsitz
 Die Gemeinde, in der die bedürftige Person ihre Ausweisschriften hinterlegt
 hat, gilt als Wohnsitzgemeinde, wenn nicht nachgewiesen ist, dass der Wohnsitz sich nicht dort befindet.
 
-12
-
 860.111
+
+12
 
 Art. 12
 Aufenthaltsgemeinde
@@ -627,7 +628,7 @@ Art. 16
 Burgerliche Sozialhilfe
 1 Zuständigkeit
 1
-Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG 1) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
+Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG1) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
 Art. 17
 2 Kostenersatz
 1
@@ -651,9 +652,9 @@ zulässig.
 Art. 19
 4 Entzug
 1
-Das SOA kann einer Burgergemeinde oder einer burgerlichen Korporation, die
-ihre Pflichten vernachlässigt oder den gesetzlichen Anforderungen nicht genügt,
-das Recht zur Ausübung der burgerlichen Sozialhilfe nach vorgängiger Mahnung entziehen.
+Das SOA kann einer Burgergemeinde oder einer burgerlichen Korporation,
+die ihre Pflichten vernachlässigt oder den gesetzlichen Anforderungen nicht genügt, das Recht zur Ausübung der burgerlichen Sozialhilfe nach vorgängiger
+Mahnung entziehen.
 2
 
 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
@@ -674,9 +675,9 @@ Jahr vor Beginn der Beitragsperiode. *
 BSG 860.1
 BSG 860.1
 
-14
-
 860.111
+
+14
 
 Art. 21
 2 Höhe der Beiträge *
@@ -711,12 +712,10 @@ Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Für zu viel in Rechnun
 3
 
 Die Berechnung und der Zinssatz für die Verzugs- und Vergütungszinse richten sich nach der Verordnung vom 18. Oktober 2000 über den Bezug und die
-Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen,
-über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit (Bezugsverordnung, BEZV1)). *
+Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit (Bezugsverordnung, BEZV1)). *
 4
 
-Das SOA kann Burgergemeinden und burgerliche Korporationen bei Vorliegen
-einer grossen Härte für jeweils ein Jahr von der Beitragspflicht befreien. *
+Das SOA kann Burgergemeinden und burgerliche Korporationen bei Vorliegen einer grossen Härte für jeweils ein Jahr von der Beitragspflicht befreien. *
 
 1)
 
@@ -764,8 +763,7 @@ ebenfalls anhand einer Sozialinspektion abgeklärt werden sollen, so ist dafür
 ein neuer Auftrag erforderlich.
 4
 
-Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und Sozialinspektoren über die im betreffenden Fall erforderlichen
-Sprachkenntnisse verfügen.
+Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und Sozialinspektoren über die im betreffenden Fall erforderlichen Sprachkenntnisse verfügen.
 Art. 23c * Ermächtigung zur Beweisaufnahme
 1
 Die Sozialinspektorinnen und Sozialinspektoren müssen zur Aufnahme von
@@ -775,9 +773,9 @@ Beweismitteln ermächtigt sein.
 Sozialinspektorinnen und Sozialinspektoren, die mittels Einzelauftrag für eine
 Sozialinspektion beauftragt werden, sind zur Aufnahme von Beweismitteln berechtigt.
 
-16
-
 860.111
+
+16
 
 Art. 23d * Berichterstattung
 1
@@ -792,10 +790,8 @@ SHG)
 3.1 Leistungserbringer
 Art. 24
 1
-Die Zulassung und Beaufsichtigung der Leistungserbringer gemäss Artikel 65f.
-SHG1) richtet sich nach den Bestimmungen der Verordnung vom 18. September
-1996 über die Betreuung und Pflege von Personen in Heimen und privaten
-Haushalten2) (Heimverordnung, HEV).
+Die Zulassung und Beaufsichtigung der Leistungserbringer gemäss Artikel
+65f. SHG1) richtet sich nach den Bestimmungen der Verordnung vom 18. September 1996 über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten2) (Heimverordnung, HEV).
 
 3.2 Leistungsabgeltung
 Art. 25
@@ -830,8 +826,8 @@ Pflegekosten im stationären Bereich
 1
 Das Alters- und Behindertenamt (ALBA) vergütet den Erbringern von Leistungen der stationären Pflege die nicht von den Sozialversicherungen und den
 Leistungsempfängerinnen und Leistungsempfängern gedeckten Pflegekosten
-der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton
-Bern:
+der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im
+Kanton Bern:
 a
 bei Pflegestufe 1:
 CHF 0.00
@@ -839,25 +835,25 @@ b
 bei Pflegestufe 2:
 CHF 0.00
 c * bei Pflegestufe 3:
-CHF 3.70
+CHF 4.15
 d * bei Pflegestufe 4:
-CHF 15.60
+CHF 16.25
 e * bei Pflegestufe 5:
-CHF 27.50
+CHF 28.35
 f * bei Pflegestufe 6:
-CHF 39.40
+CHF 40.45
 g * bei Pflegestufe 7:
-CHF 51.30
+CHF 52.55
 h * bei Pflegestufe 8:
-CHF 63.25
+CHF 64.65
 i * bei Pflegestufe 9:
-CHF 75.15
+CHF 76.75
 k * bei Pflegestufe 10:
-CHF 87.05
+CHF 88.85
 l * bei Pflegestufe 11:
-CHF 98.95
+CHF 100.95
 m * bei Pflegestufe 12:
-CHF 110.90
+CHF 113.05
 2
 Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat
 ausweisen:
@@ -876,15 +872,16 @@ Art. 25b *
 2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
 1
 Die Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
-an den Pflegekosten entspricht maximal der nach Artikel 25a Absatz 5 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 1) zulässigen Beteiligung.
+an den Pflegekosten entspricht maximal der nach Artikel 25a Absatz 5 des
+Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 1) zulässigen Beteiligung.
 
 1)
 
 SR 832.10
 
-18
-
 860.111
+
+18
 
 Art. 25c *
 
@@ -915,8 +912,7 @@ Art. 25d *
 2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
 1
 Leistungsempfängerinnen und Leistungsempfänger, die das 65. Altersjahr
-vollendet haben, beteiligen sich im Rahmen ihrer finanziellen Leistungsfähigkeit
-an den Pflegekosten.
+vollendet haben, beteiligen sich im Rahmen ihrer finanziellen Leistungsfähigkeit an den Pflegekosten.
 2
 
 Die Kostenbeteiligung entspricht maximal der nach Artikel 25a Absatz 5 KVG
@@ -940,7 +936,8 @@ und Vermögen gemäss der im Anhang 1 enthaltenen Formel festgelegt.
 Art. 26
 Ausgabenbefugnisse
 1
-Die Bau- und Investitionsbeiträge des Kantons werden vom Regierungsrat bewilligt. *
+Die Bau- und Investitionsbeiträge des Kantons werden vom Regierungsrat
+bewilligt. *
 
 19
 
@@ -957,8 +954,7 @@ Sie bewilligt die Betriebsbeiträge des Kantons. *
 
 4
 
-Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe
-zuständigen Gemeindeorgan bewilligt. *
+Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen Gemeindeorgan bewilligt. *
 Art. 27
 Festsetzung der Beiträge
 1
@@ -1007,10 +1003,10 @@ führen.
 
 BSG 621.1
 
-20
+860.111
 2
 
-860.111
+20
 
 Die GEF wird zum Erlass entsprechender Vorschriften ermächtigt.
 
@@ -1036,8 +1032,8 @@ Standard gemäss Absatz 2 und 3 festgelegt.
 Der Standard bei Wohn- und Pflegeheimen legt fest, wie viele Aus- oder Weiterbildungswochen das Wohn- und Pflegeheim pro Vollzeitstelle gemäss Richtstellenplan pro Jahr erbringen muss.
 3
 
-Der Standard bei Spitex-Organisationen legt fest, wie viele Aus- oder Weiterbildungswochen eine Spitex-Organisation pro 1000 Leistungsstunden nach Artikel 7 der Verordnung des EDI vom 29. September 1995 über Leistungen in der
-obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)1) pro Jahr erbringen muss.
+Der Standard bei Spitex-Organisationen legt fest, wie viele Aus- oder Weiterbildungswochen eine Spitex-Organisation pro 1000 Leistungsstunden nach Artikel 7 der Verordnung des EDI vom 29. September 1995 über Leistungen in
+der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)1) pro Jahr erbringen muss.
 4
 
 Anhang 3 enthält die Standards für die Berufsgruppe Pflege und Betreuung.
@@ -1069,7 +1065,6 @@ Weiterbildung stehende Person verursacht.
 3
 
 Anhang 5 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
-
 Art. 31e *
 
 Aus- und Weiterbildungsleistung
@@ -1078,8 +1073,7 @@ Aus- und Weiterbildungsleistung
 Das Spitalamt legt die vom Leistungserbringer geforderte Aus- und Weiterbildungsleistung in Form von Ausbildungspunkten und in Form des Frankenbetrags fest. *
 Art. 31f * 2 In Form von Aus- und Weiterbildungspunkten
 1
-Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der Summe der Aus- und Weiterbildungspunkte gemäss
-Absatz 2 und 3.
+Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der Summe der Aus- und Weiterbildungspunkte gemäss Absatz 2 und 3.
 2
 
 Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten
@@ -1092,7 +1086,8 @@ Gewichtung gemäss Artikel 31c Absatz 2,
 c
 Standard gemäss Artikel 31b Absatz 2.
 3
-Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten Ausoder Weiterbildungen aus der Multiplikation von
+Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten
+Aus- oder Weiterbildungen aus der Multiplikation von
 a
 b
 c
@@ -1117,13 +1112,14 @@ Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
 Abgeltung gemäss Artikel 31d Absatz 3,
 Standard gemäss Artikel 31b Absatz 2.
 
-22
-
 860.111
+
+22
 
 3
 
-Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten Ausoder Weiterbildungen aus der Multiplikation von
+Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten
+Aus- oder Weiterbildungen aus der Multiplikation von
 a
 b
 c
@@ -1142,9 +1138,7 @@ Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 
 3
 
 Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
-Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel
-31g Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das Spitalamt
-die Differenz an den Leistungserbringer.
+Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das Spitalamt die Differenz an den Leistungserbringer.
 Art. 31i * Ausgleichszahlung
 1
 Der Leistungserbringer hat eine Ausgleichszahlung an die Gesundheits- und
@@ -1187,11 +1181,11 @@ Sozialinspektion
 1 Sozialinspektorate der Gemeinden
 1
 Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, pro
-anrechenbare Stelle eine Besoldungskostenpauschale in der Höhe des Betrags
-gemäss Artikel 34 Absatz 2 Buchstabe a.
+anrechenbare Stelle eine Besoldungskostenpauschale in der Höhe des Betrags gemäss Artikel 34 Absatz 2 Buchstabe a.
 2
 
-Anrechenbar ist eine Vollzeitstelle pro 2 500 Fälle im Sinne von Artikel 38a Absatz 1. Für eine kleinere Zahl von Fällen ist eine entsprechende Teilzeitstelle
+Anrechenbar ist eine Vollzeitstelle pro 2 500 Fälle im Sinne von Artikel 38a
+Absatz 1. Für eine kleinere Zahl von Fällen ist eine entsprechende Teilzeitstelle
 anrechenbar.
 3
 
@@ -1209,16 +1203,16 @@ sind.
 
 BSG 860.1
 
-24
-
 860.111
+
+24
 
 6
 
 Gemeinden, die ein eigenes Sozialinspektorat führen, können nicht gleichzeitig Kosten für an Dritte erteilte Sozialinspektionsaufträge über den Lastenausgleich abrechnen.
 Art. 32b * 2 Aufträge der Gemeinden an Dritte
 1
-Das SOA vergütet den Gemeinden, die Dritte mit der Durchführung von Sozia linspektionen beauftragen, die Kosten für Sozialinspektionen
+Das SOA vergütet den Gemeinden, die Dritte mit der Durchführung von Sozialinspektionen beauftragen, die Kosten für Sozialinspektionen
 a
 b
 
@@ -1251,8 +1245,7 @@ b*
 
 Kostenvergütungen gemäss ZUG,
 Zahlungen Dritter an den Sozialdienst auf Grund von Forderungen, die
-von der wirtschaftliche Hilfe beanspruchenden Person an den Sozialdienst
-abgetreten wurden, und
+von der wirtschaftliche Hilfe beanspruchenden Person an den Sozialdienst abgetreten wurden, und
 c * Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, unter Vorbehalt von Absatz 3.
 3
 Von folgenden Einnahmen werden nur zwei Drittel in Abzug gebracht: *
@@ -1268,8 +1261,8 @@ Kostenersatz gemäss Artikel 26 Absatz 2 und Artikel 47 Absatz 2 SHG,
 
 c*
 
-Rückerstattungen gemäss Artikel 40 Absätze 1, 2, 4 und 5 sowie Artikel 41
-und 42 SHG, und
+Rückerstattungen gemäss Artikel 40 Absätze 1, 2, 4 und 5 sowie Artikel
+41 und 42 SHG, und
 d * Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, sofern der Sozialdienst für deren Inkasso den Rechtsweg beschreiten musste.
 4
 Kann eine Gemeinde wegen Unterlassung oder Verspätung einer Unterstützungsanzeige oder einer Abrechnung eine Kostenvergütung gemäss ZUG nicht
@@ -1298,15 +1291,16 @@ gemäss Artikel 3c Absatz 2. *
 
 Die Pauschale beträgt für jede bewilligte Stelle *
 
-a * für Sozialarbeiterinnen und Sozialarbeiter: 132'800 Franken
-b * für Administrativpersonal 110'400 Franken
+a * für Sozialarbeiterinnen und Sozialarbeiter: 134'100 Franken
+b * für Administrativpersonal 111'500 Franken
 3
 Für Personen in berufsbegleitender Ausbildung zur Sozialarbeiterin oder zum
-Sozialarbeiter und für Personen gemäss Artikel 3b Absatz 2, solange deren Anerkennung mit einer Auflage verbunden ist, wird die Pauschale um 23'400 Franken gekürzt. *
-
-26
+Sozialarbeiter und für Personen gemäss Artikel 3b Absatz 2, solange deren Anerkennung mit einer Auflage verbunden ist, wird die Pauschale um 23'600
+Franken gekürzt. *
 
 860.111
+
+26
 
 4
 
@@ -1320,8 +1314,8 @@ Art. 34a *
 Verwaltungskosten Inkasso und Bevorschussung von Unterhaltsbeiträgen
 1 Allgemeine
 1
-Die Gemeinden können ihre Verwaltungskosten für die Besoldung und Weiterbildung des im Vollzug des Inkassos und der Bevorschussung von Unterhaltsleistungen tätigen Personals in den Lastenausgleich eingeben, soweit sie diese
-Aufgaben *
+Die Gemeinden können ihre Verwaltungskosten für die Besoldung und Weiterbildung des im Vollzug des Inkassos und der Bevorschussung von Unterhaltsleistungen tätigen Personals in den Lastenausgleich eingeben, soweit sie
+diese Aufgaben *
 a*
 b*
 
@@ -1333,11 +1327,11 @@ Die Verwaltungskosten werden mit Pauschalbeträgen in den Lastenausgleich
 einbezogen.
 3
 
-Eine jährlich Pauschale beträgt für eine Stelle mit einem Beschäftigungsgrad
-von 100 Prozent 110'400 Franken *
+Eine jährliche Pauschale beträgt für eine Stelle mit einem Beschäftigungsgrad
+von 100 Prozent 111'500 Franken. *
 4
 
-Sofern die Gemeinde die Aufgaben an eine Institution nach Absatz 1 Buchsta be b überträgt, sorgt sie dafür, dass die Institution ihr die erforderlichen Daten
+Sofern die Gemeinde die Aufgaben an eine Institution nach Absatz 1 Buchstabe b überträgt, sorgt sie dafür, dass die Institution ihr die erforderlichen Daten
 liefert, um diese dem eigenen Sozialdienst zu melden. *
 5
 
@@ -1351,8 +1345,8 @@ einen Fachkurs oder eine entsprechende Aus- oder Weiterbildung absolviert haben 
 b
 seit mindestens fünf Jahren mit einem Pensum von mindestens 50 Stellenprozenten in diesem Bereich tätig sind.
 2
-Das Personal hat die Anforderungen nach Absatz 1 ab dem 1. Januar 2018 zu
-erfüllen.
+Das Personal hat die Anforderungen nach Absatz 1 ab dem 1. Januar 2018
+zu erfüllen.
 
 27
 
@@ -1405,21 +1399,24 @@ und Veränderung sowie spezifische regionale Verhältnisse. *
 …*
 BSG 631.1
 
-28
-
 860.111
+
+28
 
 Art. 38a * Stellenbemessung
 1
-Als Richtgrösse für eine angemessene Belastung für eine Stelle mit einem Beschäftigungsgrad von 100 Prozent pro Jahr gelten folgende Fallbelastungen: *
+Als Richtgrösse für eine angemessene Belastung für eine Stelle mit einem
+Beschäftigungsgrad von 100 Prozent pro Jahr gelten folgende Fallbelastungen: *
 a*
 b*
 c*
 
 80 bis 100 Fälle je Sozialarbeiterin oder Sozialarbeiter,
 160 bis 200 Fälle je Mitarbeiterin oder Mitarbeiter Administration,
-300 Fälle je Mitarbeiterin oder Mitarbeiter im Vollzug des Inkassos und der
-Bevorschussung von Unterhaltsbeiträgen.
+230 Fälle je Mitarbeiterin oder Mitarbeiter im Vollzug der Bevorschussung
+von Unterhaltsbeiträgen und des Inkassos gestützt auf Artikel 3 des Gesetzes vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
+Unterhaltsbeiträgen1),
+d * 300 Fälle je Mitarbeiterin oder Mitarbeiter im Vollzug des Inkassos gestützt auf Artikel 37 SHG sowie Artikel 1 und 1a des Gesetzes über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen.
 2
 …*
 3
@@ -1450,28 +1447,32 @@ die Stellen durch Drittmittel finanziert sind.
 Die Streichung oder Kürzung erfolgt im Verhältnis des Anteils der Stellen, die
 für Vollzugsaufgaben in den Bereichen individuelle Sozialhilfe und Kindes- und
 Erwachsenenschutz festgelegt wurden. *
-Art. 40a * Personalregister Sozialdienste
-1
-Die Sozialdienste melden zur Kontrolle der lastenausgleichsberechtigten Aufwendungen dem SOA die Personen, für welche die Trägerschaft des Sozialdienstes eine Pauschale geltend macht.
-2
 
-a
-b
-c
-d
+1)
 
-Die Meldung umfasst die folgenden Angaben:
-Name und Vorname,
-Status,
-Stellenprozente,
-Beginn und Ende der Anstellung,
+BSG 213.22
 
 29
 
 860.111
 
+Art. 40a * Personalregister Sozialdienste
+1
+Die Sozialdienste melden zur Kontrolle der lastenausgleichsberechtigten Aufwendungen dem SOA die Personen, für welche die Trägerschaft des Sozialdienstes eine Pauschale geltend macht.
+2
+
+Die Meldung umfasst die folgenden Angaben:
+
+a
+b
+c
+d
 e
 
+Name und Vorname,
+Status,
+Stellenprozente,
+Beginn und Ende der Anstellung,
 für die Sozialarbeiterinnen und Sozialarbeiter den Berufsabschluss oder
 die laufende Fachausbildung.
 3
@@ -1499,6 +1500,15 @@ oder mit Zustimmung der GEF erfolgt.
 
 Bei der Erteilung von Ermächtigungen für institutionelle Leistungsangebote
 sind die Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für die Erlangung einer Fachausbildung Praktika absolvieren, zu berücksichtigen. *
+
+1)
+
+BSG 213.318
+
+860.111
+
+30
+
 Art. 41a * 2 Ohne Ermächtigung
 1
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Kostenvergütungen gemäss der Gesetzgebung über den
@@ -1511,17 +1521,9 @@ Kosteneffizienz Sozialdienste
 Massgebend für die Ermittlung der Bonus-Malus-Ergebnisse pro Sozialdienst
 sind folgende strukturelle Faktoren:
 a
-1)
-
-der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
-BSG 213.318
-
-30
-
-860.111
-
 b
 
+der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
 der Anteil an Ergänzungsleistungsbezügerinnen und -bezügern an der
 Wohnbevölkerung,
 c * der Anteil an Flüchtlingen und vorläufig Aufgenommenen an der Wohnbevölkerung,
@@ -1535,7 +1537,8 @@ a
 für die Anzahl der Ausländerinnen und Ausländer die Daten der ständigen
 Wohnbevölkerung des Bundesamtes für Statistik,
 b
-für die Anzahl der Ergänzungsleistungsbezügerinnen und -bezüger die Daten der Ausgleichskasse des Kantons Bern,
+für die Anzahl der Ergänzungsleistungsbezügerinnen und -bezüger die
+Daten der Ausgleichskasse des Kantons Bern,
 c * für die Anzahl der Flüchtlinge und vorläufig Aufgenommenen die Daten
 des Bundesamtes für Migration,
 d * für die Leerwohnungsziffer die Daten des Bundesamtes für Statistik.
@@ -1554,32 +1557,29 @@ und das System wird bei Bedarf angepasst. Die Berechnungsformel wird periodisch 
 
 Bei regionalen Sozialdiensten wird der Bonus oder Malus den angeschlossenen Gemeinden nach Massgaben des Bevölkerungsanteils gutgeschrieben
 oder belastet.
+
+31
+
+860.111
+
 Art. 41c * 2 Verzicht
 1
 Das SOA verzichtet auf die Auferlegung eines Malus, wenn die Trägerschaft
-des Sozialdienstes nachweisen kann, dass der Malus sachlich unhaltbar ist und
-aufgrund von Faktoren zustande kam, die durch die Gemeinde nicht beeinflusst
-werden können und die in der Formel gemäss Anhang 6 nicht berücksichtigt
-werden.
+des Sozialdienstes nachweisen kann, dass der Malus sachlich unhaltbar ist
+und aufgrund von Faktoren zustande kam, die durch die Gemeinde nicht beeinflusst werden können und die in der Formel gemäss Anhang 6 nicht berücksichtigt werden.
 
 4.3 Verfahren
 Art. 42
 Abrechnung mit dem Sozialamt *
 1
 Jede Gemeinde rechnet mit dem SOA den lastenausgleichsberechtigten Aufwand separat ab. *
-
-31
-
-860.111
-
 2
 
 Gemeinden mit einem gemeinsamen Sozialdienst können die Sitzgemeinde
 oder die Trägerschaft des Sozialdienstes für allein zuständig erklären, um die
-Aufwendungen für die individuelle Sozialhilfe, den lastenausgleichsberechtigten
-Besoldungsaufwand oder Aufwendungen gemäss besonderer Gesetzgebung
-für alle angeschlossenen Gemeinden mit dem SOA abzurechnen. Wird die Sitzgemeinde oder die Trägerschaft des Sozialdienstes für die Abrechnung bestimmter Aufwendungen für allein zuständig erklärt, so werden die entsprechenden Aufwendungen ausschliesslich von der Sitzgemeinde oder der Trägerschaft
-abgerechnet. *
+Aufwendungen für die individuelle Sozialhilfe, den lastenausgleichsberechtigten Besoldungsaufwand oder Aufwendungen gemäss besonderer Gesetzgebung für alle angeschlossenen Gemeinden mit dem SOA abzurechnen. Wird
+die Sitzgemeinde oder die Trägerschaft des Sozialdienstes für die Abrechnung
+bestimmter Aufwendungen für allein zuständig erklärt, so werden die entsprechenden Aufwendungen ausschliesslich von der Sitzgemeinde oder der Trägerschaft abgerechnet. *
 3
 
 Für die Abrechnung der Aufwendungen regionaler institutioneller Leistungsangebote haben die beteiligten Gemeinden in ihrem Gesuch um Ermächtigung
@@ -1599,13 +1599,16 @@ Finanzhaushalt der Gemeinden einheitlich verbucht.
 2
 
 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der Sozialhilfe erfolgt im Einvernehmen mit dem SOA.
+
+860.111
+
+32
+
 Art. 44
 Datenlieferung
 1
 Die Gemeinden sind verpflichtet, dem SOA bis Ende März jedes Jahres die
-statistischen Angaben über die Sozialhilfefälle und die Sozialhilfeaufwendungen
-des abgelaufenen Jahres zu liefern, die für die Abrechnung des Lastenausgleichs sowie für die Abfassung der Berichte an eidgenössische Amtsstellen
-über die Verwendung von Bundesbeiträgen erforderlich sind.
+statistischen Angaben über die Sozialhilfefälle und die Sozialhilfeaufwendungen des abgelaufenen Jahres zu liefern, die für die Abrechnung des Lastenausgleichs sowie für die Abfassung der Berichte an eidgenössische Amtsstellen über die Verwendung von Bundesbeiträgen erforderlich sind.
 2
 
 Das SOA kann von den Gemeinden Budgets der Sozialhilfeaufwendungen
@@ -1614,11 +1617,6 @@ und Halbjahresabschlüsse einfordern.
 
 Das SOA stellt den Gemeinden die nötigen Erhebungsbogen unentgeltlich zur
 Verfügung.
-
-32
-
-860.111
-
 4
 
 Sozialhilfeaufwendungen von Gemeinden, welche ihre statistischen Angaben
@@ -1651,21 +1649,16 @@ Die Besoldungs- und Weiterbildungsaufwendungen der Gemeinden für das
 Personal der Sozialdienste des Jahres 2001 werden beim Lastenausgleich im
 Jahre 2002 mit den Pauschalen gemäss Artikel 34 abgerechnet. Massgebend
 sind dabei die vom SOA für das Jahr 2001 festgelegten Fachpersonalstellen.
-2
-
-Die Besoldungsaufwendungen für das Personal der Jugendarbeit, die gemäss
-der Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur Lastenverteilung1)lastenverteilungsberechtigt waren, bleiben bei gleich
-bleibendem Bedarf bis zur Bereitstellung der institutionellen Leistungsangebote
-im Bereich Jugendarbeit nach den Bestimmungen des SHG im bisherigen Umfang zum Lastenausgleich zugelassen.
-
-1)
-
-Aufgehoben durch Sozialhilfeverordnung vom 24.10.2001; BSG 860.111
 
 33
 
 860.111
 
+2
+
+Die Besoldungsaufwendungen für das Personal der Jugendarbeit, die gemäss der Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur Lastenverteilung1)lastenverteilungsberechtigt waren, bleiben
+bei gleich bleibendem Bedarf bis zur Bereitstellung der institutionellen Leistungsangebote im Bereich Jugendarbeit nach den Bestimmungen des SHG im
+bisherigen Umfang zum Lastenausgleich zugelassen.
 Art. 47
 
 Finanzierung der Fachhochschulen in den Fachgebieten Soziales
@@ -1681,7 +1674,7 @@ Art. 48
 Änderung eines Erlasses
 1
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die
-Kantonale Sprachheilschule Münchenbuchsee1) (Schulheimverordnung, SHV)
+Kantonale Sprachheilschule Münchenbuchsee2) (Schulheimverordnung, SHV)
 wird wie folgt geändert:
 Art. 49
 Aufhebung von Erlassen
@@ -1706,21 +1699,20 @@ Art. 50
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-2
-
-Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes
-vom 6. November 1996 über die Fachhochschulen2) (FaG).
-
 1)
-
 2)
 
+Aufgehoben durch Sozialhilfeverordnung vom 24.10.2001; BSG 860.111
 Aufgehoben durch V vom 8.2.2006 über die kantonalen Schulheime und die Kantonale Sprachheilschule Münchenbuchsee, BSG 862.61
-Aufgehoben durch G vom 19.6.2003 über die Berner Fachhochschule, BSG 435.411
+
+860.111
 
 34
 
-860.111
+2
+
+Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes
+vom 6. November 1996 über die Fachhochschulen3) (FaG).
 
 T1 Übergangsbestimmungen der Änderung vom 21.09.2005 *
 Art. T1-1 *
@@ -1741,10 +1733,10 @@ erhoben.
 T2 Übergangsbestimmung der Änderung vom 04.06.2008 *
 Art. T2-1 *
 1
-Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die sich
-seit mehr als sieben Jahren in der Schweiz aufhalten, von der Bemessung nach
-den Richtlinien gemäss Artikel 11 Absatz 1 zur ordentlichen Bemessung nach
-Artikel 8 ff. der Sozialhilfeverordnung erfolgt gestaffelt:
+Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die
+sich seit mehr als sieben Jahren in der Schweiz aufhalten, von der Bemessung
+nach den Richtlinien gemäss Artikel 11 Absatz 1 zur ordentlichen Bemessung
+nach Artikel 8 ff. der Sozialhilfeverordnung erfolgt gestaffelt:
 a
 b
 c
@@ -1763,6 +1755,10 @@ Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, im
 Jahre 2012 eine Besoldungskostenpauschale im Betrag von 128'200 Franken
 pro anrechenbare Stelle.
 
+3)
+
+Aufgehoben durch G vom 19.6.2003 über die Berner Fachhochschule, BSG 435.411
+
 35
 
 860.111
@@ -1770,10 +1766,7 @@ pro anrechenbare Stelle.
 T4 Übergangsbestimmung der Änderung vom 23.10.2013 *
 Art. T4-1 *
 1
-Abweichend von Artikel 31i hat der Leistungserbringer eine Ausgleichszahlung
-an den Kanton zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung
-im Jahr 2014 mehr als 25 Prozent unter der Aus- und Weiterbildungsleistung
-nach Artikel 31f Absatz 1 liegt.
+Abweichend von Artikel 31i hat der Leistungserbringer eine Ausgleichszahlung an den Kanton zu leisten, wenn die erbrachte Aus- und Weiterbildungsleistung im Jahr 2014 mehr als 25 Prozent unter der Aus- und Weiterbildungsleistung nach Artikel 31f Absatz 1 liegt.
 
 Bern, 24. Oktober 2001
 
@@ -1781,9 +1774,9 @@ Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 
-36
-
 860.111
+
+36
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1921,8 +1914,8 @@ Art. 21 Abs. 1
 Änderung
 Erstfassung
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -2243,7 +2236,7 @@ BAG-Fundstelle
 10-100
 10-100
 
-38
+860.111
 Beschluss
 27.10.2010
 27.10.2010
@@ -2291,7 +2284,7 @@ Beschluss
 02.11.2011
 02.11.2011
 
-860.111
+38
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -2405,8 +2398,8 @@ eingefügt
 Titel geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -2645,8 +2638,8 @@ geändert
 Titel geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 aufgehoben
@@ -2717,7 +2710,7 @@ BAG-Fundstelle
 12-78
 12-78
 
-40
+860.111
 Beschluss
 02.04.2013
 02.04.2013
@@ -2765,7 +2758,7 @@ Beschluss
 23.10.2013
 23.10.2013
 
-860.111
+40
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3191,7 +3184,7 @@ BAG-Fundstelle
 14-34
 14-85
 
-42
+860.111
 Beschluss
 17.09.2014
 17.09.2014
@@ -3223,8 +3216,23 @@ Beschluss
 04.05.2015
 04.05.2015
 16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+21.10.2015
+21.10.2015
+25.01.2016
+25.01.2016
+25.01.2016
 
-860.111
+42
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3256,6 +3264,21 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 25a Abs. 1, d
@@ -3288,6 +3311,21 @@ Art. 34 Abs. 2, b
 Art. 34 Abs. 3
 Art. 34a Abs. 3
 Anhang 2
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, d
+Art. 25a Abs. 1, e
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, i
+Art. 25a Abs. 1, k
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, m
+Art. 38a Abs. 1, c
+Art. 38a Abs. 1, d
+Art. 34 Abs. 2, a
+Art. 34 Abs. 2, b
+Art. 34 Abs. 3
 
 Änderung
 geändert
@@ -3320,6 +3358,21 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-85
@@ -3352,10 +3405,42 @@ BAG-Fundstelle
 15-40
 15-40
 15-69
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-79
+15-83
+15-83
+16-009
+16-009
+16-009
 
 43
+Beschluss
+25.01.2016
 
 860.111
+Inkrafttreten
+01.01.2016
+
+Element
+Art. 34a Abs. 3
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-009
+
+860.111
+
+44
 
 Änderungstabelle - nach Artikel
 Element
@@ -3578,7 +3663,7 @@ BAG-Fundstelle
 11-132
 14-107
 
-44
+45
 Element
 Art. 8 Abs. 2
 Art. 8a
@@ -3815,7 +3900,7 @@ BAG-Fundstelle
 13-92
 13-92
 
-45
+860.111
 Element
 Art. 8l
 Art. 8m
@@ -3853,17 +3938,17 @@ Art. 25a
 Art. 25a Abs. 1, c
 Art. 25a Abs. 1, c
 Art. 25a Abs. 1, c
+Art. 25a Abs. 1, c
+Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, d
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
 Art. 25a Abs. 1, e
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
+Art. 25a Abs. 1, e
 
-860.111
+46
 Beschluss
 23.10.2013
 23.10.2013
@@ -3901,15 +3986,15 @@ Beschluss
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
-29.05.2013
-04.12.2013
-17.09.2014
+16.09.2015
 
 Inkrafttreten
 01.01.2014
@@ -3948,15 +4033,15 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
-01.01.2013
-01.01.2014
-01.01.2015
+01.01.2016
 
 Änderung
 eingefügt
@@ -4042,33 +4127,43 @@ BAG-Fundstelle
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
-13-44
-14-10
-14-85
+15-79
 
-46
+47
 Element
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, h
 Art. 25a Abs. 1, h
 Art. 25a Abs. 1, h
+Art. 25a Abs. 1, h
+Art. 25a Abs. 1, i
 Art. 25a Abs. 1, i
 Art. 25a Abs. 1, i
 Art. 25a Abs. 1, i
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
 Art. 25a Abs. 1, k
+Art. 25a Abs. 1, k
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
@@ -4089,37 +4184,37 @@ Art. 31e Abs. 1
 Art. 31f
 Art. 31g
 Art. 31h
-Art. 31i
-Art. 31i Abs. 4
-Art. 32 Abs. 3
-Art. 32 Abs. 4
-Art. 32a
-Art. 32b
-Art. 32c
-Art. 33 Abs. 2, a
-Art. 33 Abs. 2, b
-Art. 33 Abs. 2, c
 
 860.111
 Beschluss
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
 29.05.2013
 04.12.2013
 17.09.2014
+16.09.2015
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
 02.11.2011
 02.11.2011
 02.11.2011
@@ -4137,36 +4232,36 @@ Beschluss
 23.10.2013
 23.10.2013
 23.10.2013
-23.10.2013
-29.10.2014
-23.10.2013
-02.11.2011
-02.11.2011
-02.11.2011
-02.11.2011
-20.10.2004
-20.10.2004
-20.10.2004
 
 Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
 01.01.2012
 01.04.2012
 01.04.2012
@@ -4184,16 +4279,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2005
-01.01.2005
-01.01.2005
 
 Änderung
 geändert
@@ -4214,6 +4299,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4231,36 +4326,36 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
 13-44
 14-10
 14-85
+15-79
+13-44
+14-10
+14-85
+15-79
 11-132
 11-132 | 12-9
 11-132 | 12-9
@@ -4278,19 +4373,19 @@ BAG-Fundstelle
 13-91
 13-91
 13-91
-13-91
-14-107
-13-92
-11-132
-11-132
-11-132
-11-132
-04-82
-04-82
-04-82
 
-47
+860.111
 Element
+Art. 31i
+Art. 31i Abs. 4
+Art. 32 Abs. 3
+Art. 32 Abs. 4
+Art. 32a
+Art. 32b
+Art. 32c
+Art. 33 Abs. 2, a
+Art. 33 Abs. 2, b
+Art. 33 Abs. 2, c
 Art. 33 Abs. 2, c
 Art. 33 Abs. 3
 Art. 33 Abs. 3, a
@@ -4317,28 +4412,28 @@ Art. 34 Abs. 2
 Art. 34 Abs. 2, a
 Art. 34 Abs. 2, a
 Art. 34 Abs. 2, a
+Art. 34 Abs. 2, a
 Art. 34 Abs. 2, b
 Art. 34 Abs. 2, b
 Art. 34 Abs. 2, b
+Art. 34 Abs. 2, b
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 3
-Art. 34 Abs. 4
-Art. 34 Abs. 4
-Art. 34 Abs. 5
-Art. 34a
-Art. 34a Abs. 1
-Art. 34a Abs. 1, a
-Art. 34a Abs. 1, b
-Art. 34a Abs. 3
-Art. 34a Abs. 4
-Art. 34a Abs. 5
 
-860.111
+48
 Beschluss
+23.10.2013
+29.10.2014
+23.10.2013
+02.11.2011
+02.11.2011
+02.11.2011
+02.11.2011
+20.10.2004
+20.10.2004
+20.10.2004
 02.11.2011
 20.10.2004
 20.10.2004
@@ -4365,27 +4460,27 @@ Beschluss
 02.04.2013
 06.03.2014
 04.05.2015
+25.01.2016
 02.04.2013
 06.03.2014
 04.05.2015
+25.01.2016
 21.09.2005
 02.11.2011
 02.04.2013
 04.12.2013
-06.03.2014
-04.05.2015
-21.09.2005
-02.11.2011
-04.12.2013
-04.12.2013
-29.10.2014
-29.10.2014
-29.10.2014
-04.05.2015
-29.10.2014
-29.10.2014
 
 Inkrafttreten
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2005
+01.01.2005
+01.01.2005
 01.01.2012
 01.01.2005
 01.01.2005
@@ -4412,27 +4507,27 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2006
 01.01.2013
 01.01.2013
-01.01.2015
-01.01.2014
-01.01.2015
-01.01.2006
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 
 Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -4459,27 +4554,27 @@ geändert
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+13-91
+14-107
+13-92
+11-132
+11-132
+11-132
+11-132
+04-82
+04-82
+04-82
 11-132
 04-82
 04-82
@@ -4506,28 +4601,32 @@ BAG-Fundstelle
 13-35
 14-34
 15-40
+16-009
 13-35
 14-34
 15-40
+16-009
 05-110
 11-132
 13-35
 14-10
-14-34
-15-40
-05-110
-11-132
-14-10
-14-10
-14-107
-14-107
-14-107
-15-40
-14-107
-14-107
 
-48
+49
 Element
+Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 34 Abs. 4
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 34a
+Art. 34a Abs. 1
+Art. 34a Abs. 1, a
+Art. 34a Abs. 1, b
+Art. 34a Abs. 3
+Art. 34a Abs. 3
+Art. 34a Abs. 4
+Art. 34a Abs. 5
 Art. 34b
 Art. 36
 Art. 36
@@ -4558,24 +4657,24 @@ Art. 38a Abs. 1
 Art. 38a Abs. 1, a
 Art. 38a Abs. 1, b
 Art. 38a Abs. 1, c
-Art. 38a Abs. 2
-Art. 38a Abs. 3
-Art. 39
-Art. 40
-Art. 40
-Art. 40
-Art. 40 Abs. 2
-Art. 40a
-Art. 40a Abs. 4
-Art. 41
-Art. 41 Abs. 3
-Art. 41a
-Art. 41a Abs. 1
-Art. 41a Abs. 1
-Art. 41b
+Art. 38a Abs. 1, c
 
 860.111
 Beschluss
+06.03.2014
+04.05.2015
+25.01.2016
+21.09.2005
+02.11.2011
+04.12.2013
+04.12.2013
+29.10.2014
+29.10.2014
+29.10.2014
+04.05.2015
+25.01.2016
+29.10.2014
+29.10.2014
 29.10.2014
 27.10.2010
 02.11.2011
@@ -4606,23 +4705,23 @@ Beschluss
 04.12.2013
 04.12.2013
 04.12.2013
-19.09.2012
-04.12.2013
-20.10.2004
-04.03.2009
-27.10.2010
-02.11.2011
-19.09.2012
-02.11.2011
-19.09.2012
-20.10.2004
-20.10.2004
-20.10.2004
-19.09.2012
-23.10.2013
-02.11.2011
+21.10.2015
 
 Inkrafttreten
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2006
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2011
 01.01.2013
@@ -4653,37 +4752,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2013
-01.01.2015
-01.01.2005
-01.01.2009
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2013
-01.01.2014
-01.01.2012
+01.01.2016
 
 Änderung
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4691,18 +4762,9 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
 geändert
 eingefügt
-aufgehoben
 eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -4711,12 +4773,49 @@ eingefügt
 geändert
 Titel geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 BAG-Fundstelle
+14-34
+15-40
+16-009
+05-110
+11-132
+14-10
+14-10
+14-107
+14-107
+14-107
+15-40
+16-009
+14-107
+14-107
 14-107
 10-100
 11-132
@@ -4747,24 +4846,26 @@ BAG-Fundstelle
 14-10
 14-10
 14-10
-12-78
-14-10
-04-82
-09-31
-10-100
-11-132
-12-78
-11-132
-12-78
-04-82
-04-82
-04-82
-12-78
-13-92
-11-132
+15-83
 
-49
+860.111
 Element
+Art. 38a Abs. 1, d
+Art. 38a Abs. 2
+Art. 38a Abs. 3
+Art. 39
+Art. 40
+Art. 40
+Art. 40
+Art. 40 Abs. 2
+Art. 40a
+Art. 40a Abs. 4
+Art. 41
+Art. 41 Abs. 3
+Art. 41a
+Art. 41a Abs. 1
+Art. 41a Abs. 1
+Art. 41b
 Art. 41b
 Art. 41b Abs. 1, c
 Art. 41b Abs. 1, d
@@ -4794,10 +4895,25 @@ Anhang 2
 Anhang 3
 Anhang 4
 Anhang 5
-Anhang 6
 
-860.111
+50
 Beschluss
+21.10.2015
+19.09.2012
+04.12.2013
+20.10.2004
+04.03.2009
+27.10.2010
+02.11.2011
+19.09.2012
+02.11.2011
+19.09.2012
+20.10.2004
+20.10.2004
+20.10.2004
+19.09.2012
+23.10.2013
+02.11.2011
 30.10.2013
 23.10.2013
 23.10.2013
@@ -4827,9 +4943,24 @@ Beschluss
 23.10.2013
 23.10.2013
 23.10.2013
-23.10.2013
 
 Inkrafttreten
+01.01.2016
+01.01.2013
+01.01.2015
+01.01.2005
+01.01.2009
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2013
+01.01.2014
+01.01.2012
 01.01.2014
 01.01.2014
 01.01.2014
@@ -4859,9 +4990,24 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
 
 Änderung
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -4891,9 +5037,24 @@ Inhalt geändert
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
+15-83
+12-78
+14-10
+04-82
+09-31
+10-100
+11-132
+12-78
+11-132
+12-78
+04-82
+04-82
+04-82
+12-78
+13-92
+11-132
 13-92
 13-92
 13-92
@@ -4923,6 +5084,22 @@ BAG-Fundstelle
 13-91
 13-92
 13-91
+
+51
+Element
+Anhang 6
+
+860.111
+Beschluss
+23.10.2013
+
+Inkrafttreten
+01.01.2014
+
+Änderung
+Inhalt geändert
+
+BAG-Fundstelle
 13-92
 
 1
