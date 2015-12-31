@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "916.125.2"
 title: "RÈGLEMENT sur les vins vaudois"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/91517/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/91529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18379"
 format: "pdf"
 ---
 
-Adopté le 27.05.2009, entrée en vigueur le 01.06.2009 - Etat au 01.09.2015 (en vigueur)
+Adopté le 27.05.2009, entrée en vigueur le 01.06.2009 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 sur les vins vaudois
@@ -97,7 +97,7 @@ public de la Croix de Notre Dameet la Chapotannaz, appartiennent également à l
 – au sud, par le lac ;
 h. la région du Calamin comprend le territoire de la commune d'Epesses sis au sud de la route de la Corniche.
 Art. 4
-Appellation d’origine contrôlée de région viticole5, 6
+Appellation d’origine contrôlée de région viticole 5, 6
 1
 Le vin issu des raisins récoltés sur le territoire d'une région viticole a droit à l'appellation d'origine contrôlée de cette
 région, savoir "Chablais", "Lavaux", "La Côte", "Côtes-de-l'Orbe", "Bonvillars", "Vully", "Dézaley Grand cru" ou
@@ -141,7 +141,7 @@ La région du Chablais est subdivisée en lieux de production qui donnent droit 
 4. Mention "Ollon" : commune d'Ollon.
 5. Mention "Bex" : communes de Bex et de Lavey.
 Art. 8
-Lieux de production de la région de Lavaux5
+Lieux de production de la région de Lavaux 5
 1
 La région de Lavaux est subdivisée en lieux de production qui donnent droit aux mentions ci-après :
 1. Mention "Lutry" : communes de Lutry (hormis le territoire appartenant au lieu de production "Villette"), Pully,
@@ -214,11 +214,11 @@ Lieux de production de la région du Vully 3
 1
 Le vignoble du Vully constitue un seul lieu de production.
 Art. 12a
-Lieux de production de la région du Dézaley5
+Lieux de production de la région du Dézaley 5
 1
 La région du Dézaley Grand cru constitue un seul lieu de production.
 Art. 12b
-Lieux de production de la région du Calamin5
+Lieux de production de la région du Calamin 5
 1
 La région du Calamin Grand cru constitue un seul lieu de production.
 
@@ -244,11 +244,11 @@ R. vins vaudois
 Encépagement
 
 Art. 14
-Cépages admis 3, 5
+Cépages admis 3, 5, 7
 1
 Seuls sont admis les cépages figurant à l'annexe du présent règlement, ainsi que d'autres cépages proposés par
-l'Interprofession et agréés par l'Office cantonal de la viticulture et de la promotion (ci-après : l'office). Celui-ci en tient la
-liste à jour et la publie chaque année jusqu'au 31 juillet.
+l'Interprofession et agréés par le service en charge de la viticulture (ci-après : le service) A. Celui-ci en tient la liste à jour et
+la publie chaque année jusqu'au 31 juillet.
 2
 Pour le vignoble du Vully, seuls sont admis les cépages figurant à l'annexe de l'ordonnance fribourgeoise du 1er
 octobre 2009 sur la vigne et le vin.
@@ -258,20 +258,20 @@ Chapitre III
 Méthodes de culture
 
 Art. 15
-Généralités5
+Généralités 5, 7
 1
-Les méthodes de culture sont celles qui sont reconnues par l'office.
+Les méthodes de culture sont celles qui sont reconnues par le service.
 Art. 16
 Densité de plantation
 1
 Quelle que soit la méthode de culture, la densité de plantation doit être suffisante pour garantir une surface foliaire utile
 d'un mètre carré par kilogramme de raisin.
 Art. 17
-Arrosage 3, 5
+Arrosage 3, 5, 7
 1
 L'arrosage des vignes en production est en principe interdit, hormis pour le vignoble du Vully.
 2
-L'office peut autoriser l'arrosage de parcelles sujettes à un déficit hydrique, ainsi que lors d'années de sécheresse.
+Le service peut autoriser l'arrosage de parcelles sujettes à un déficit hydrique, ainsi que lors d'années de sécheresse.
 3
 En tous les cas, l'arrosage est interdit au-delà de la véraison.
 
@@ -362,7 +362,7 @@ classe équivalente.
 L’utilisation de morceaux ou de copeaux de chêne à des fins d’aromatisation ainsi que l’édulcoration sont interdites pour
 les vins d’appellation d’origine contrôlée.
 Art. 21a
-Enrichissement des vins tranquilles6
+Enrichissement des vins tranquilles 6
 1
 Les opérations d’enrichissement pour les vins AOC peuvent élever le titre alcoométrique total des raisins frais, du moût
 de raisins, du moût de raisins partiellement fermenté, du vin nouveau encore en fermentation ou du vin :
@@ -371,7 +371,7 @@ b. pour le vin rouge et le vin rosé, jusqu’à 15 pourcent vol.
 2
 L’augmentation du titre alcoométrique volumique naturel ne peut dépasser 2.5 pourcent vol.
 Art. 21b
-Teneur en anhydride sulfureux6
+Teneur en anhydride sulfureux 6
 1
 La teneur totale en anhydride sulfureux peut être portée jusqu’à 400 mg/l pour les vins AOC de types vins doux,
 vendanges tardives et sélection de grains nobles.
@@ -381,7 +381,7 @@ supérieure à 45 g/l.
 3
 Pour le surplus, l’appendice 9 de l’annexe 2 de l’ordonnance fédérale sur les boissons alcooliques s’applique.
 Art. 21c
-Teneur en acidité volatile6
+Teneur en acidité volatile 6
 1
 Les vins AOC qui ont un titre alcoométrique volumique total égal ou supérieur à 13 pourcent vol. et qui ont, soit subi une
 période de vieillissement d’au moins deux ans, soit été élaborés selon des méthodes particulières, ne peuvent avoir une
@@ -394,12 +394,12 @@ de vendanges tardives et de sélection de grains nobles.
 3
 Pour le surplus, l’appendice 10 de l’annexe 2 de l’ordonnance fédérale sur les boissons alcooliques s’applique.
 Art. 21d
-Edulcoration des vins6
+Edulcoration des vins 6
 1
 Pour les vins AOC, l’édulcoration à l’aide de moût de raisins, de moût de raisins concentré, de moût de raisins concentré
 rectifié ou tout autre produit similaire est interdite.
 Art. 21e
-Vins mousseux6
+Vins mousseux 6
 1
 L’utilisation de moût concentré rectifié est admise pour l’élaboration de liqueur de tirage ou d’expédition.
 
@@ -412,7 +412,7 @@ Désignation des appellations d’origine contrôlée
 1
 La mention "Appellation d'origine contrôlée" doit figurer en toutes lettres sur l'étiquette.
 Art. 23
-Désignation des cépages blancs6
+Désignation des cépages blancs 6
 1
 A droit à l'appellation d'origine contrôlée et sans désignation de cépage tout vin blanc issu d'au moins 90% de chasselas.
 2
@@ -429,7 +429,7 @@ L’ensemble des cépages mentionnés doit représenter au moins 85% de l’asse
 La mention d’un cépage n’est autorisée que s’il représente au moins 15% de l’assemblage, à l’exception des vins du
 Vully, pour lesquels cette proportion peut être inférieure.
 Art. 23a
-Désignation des cépages rouges5, 6
+Désignation des cépages rouges 5, 6
 1
 Lorsqu'il y a désignation d'un cépage unique, celui-ci doit prédominer dans une proportion d'au moins 85%.
 2
@@ -440,7 +440,7 @@ L’ensemble des cépages mentionnés doit représenter au moins 85% de l’ssem
 La mention d’un cépage n’est autorisée que s’il représente au moins 15% de l’assemblage, à l’exception des vins du
 Vully, pour lesquels cette proportion peut être inférieure.
 Art. 23b
-Désignation des cépages rosés6
+Désignation des cépages rosés 6
 1
 Lorsqu’il y a désignation d’un cépage unique, celui-ci doit prédominer dans une proportion d’au moins 85%.
 
@@ -545,7 +545,7 @@ Lorsqu'ils sont prélevés à la source, les échantillons sont fournis en tous 
 Vigne et vin
 
 Art. 30
-Exécution des contrôles5
+Exécution des contrôles 5, 7
 1
 Les contrôles effectués par le département, le Service de la consommation et des affaires vétérinaires et la Commission de
 dégustation pour vérifier si un vin peut être reconnu d'appellation d'origine contrôlée donnent lieu à la perception
@@ -553,7 +553,7 @@ d'émoluments auprès du fournisseur responsable.
 2
 Le Service de la consommation et des affaires vétérinaires applique son tarif.
 3
-Les émoluments perçus par l'office et la commission de dégustation font l'objet d'un tarif du Conseil d'Etat.
+Les émoluments perçus par le service et la commission de dégustation font l'objet d'un tarif du Conseil d'Etat.
 Art. 31
 Recours
 1
@@ -682,10 +682,10 @@ cantonal, Cour de droit administratif et public, en les formes et délais prévu
 La Commission des désignations perçoit un émolument de Fr. 300.- à Fr. 2’000.- pour ses décisions, frais éventuels
 d'expertise non compris.
 Art. 42
-Mutations5
+Mutations 5, 7
 1
 Toute mutation intervenant pour une mention prévue aux articles 33 à 36, telle que changement de propriétaire, extension
-d'un domaine, etc., doit être annoncée sans tarder à l'office, au plus tard avant la prochaine récolte.
+d'un domaine, etc., doit être annoncée sans tarder au service, au plus tard avant la prochaine récolte.
 
 TITRE IV
 
@@ -696,7 +696,7 @@ Chapitre I
 Définitions
 
 Art. 43
-Grand cru5
+Grand cru 5
 1
 La mention "Grand cru" est réservée aux vins bénéficiant d’une mention de lieu de production ou de commune et issus au
 moins à 90% de raisins récoltés sur le lieu de production ou la commune, et à 10% au plus de raisins provenant d’un autre
@@ -748,11 +748,11 @@ La densité de plantation minimale est de 6'000 pieds par hectare.
 3
 Les vendanges doivent être effectuées manuellement.
 Art. 47
-Cépages admis 2, 5
+Cépages admis 2, 5, 7
 1
 Les cépages admis sont le chasselas, le pinot noir, le gamay, le merlot, le gamaret et le garanoir.
 2
-D'autres cépages peuvent être admis par l'office sur proposition de l'Interprofession pour autant que :
+D'autres cépages peuvent être admis par le service sur proposition de l'Interprofession pour autant que :
 a. la démonstration de leur importance qualitative puisse être apportée ;
 b. une dégustation portant sur plusieurs millésimes et plusieurs producteurs fournisse des résultats probants ;
 c. ...
@@ -766,7 +766,7 @@ L'assemblage entre les vins issus des cépages rouges admis est autorisé.
 2
 La Commission des Premiers grands crus se détermine quant aux assemblages de cépages nouvellement admis.
 Art. 48
-Rendement5
+Rendement 5
 1
 Le rendement maximal, exprimé en litre de vin clair par mètre carré, est de 0,80 pour le chasselas et de 0,64 pour les
 cépages rouges admis.
@@ -777,7 +777,7 @@ Assemblage et coupage
 1
 L’assemblage et le coupage avec d’autres vins sont interdits.
 Art. 50
-Teneurs naturelles minimales en sucre5
+Teneurs naturelles minimales en sucre 5
 1
 Les vins bénéficiant de la mention "Premier grand cru" doivent être issus de vendanges dont la teneur naturelle en sucre
 est d'au moins 18,2% Brix (75° Oe) pour le chasselas, 19,3% Brix (80° Oe) pour le gamay et 20,5% Brix (85° Oe) pour les
@@ -842,7 +842,7 @@ TITRE V
 TERMES VINICOLES SPECIFIQUES
 
 Art. 56
-Sélection de grains nobles6
+Sélection de grains nobles 6
 1
 La mention "Sélection de grains nobles" est réservée aux vins d’appellation d’origine contrôlée élaborés avec des raisins
 atteints par la pourriture noble.
@@ -851,7 +851,7 @@ La teneur naturelle minimale en sucre est au minimum de 26,0% Brix (110°Oe).
 3
 Les opérations d’enrichissement ou de concentration du moût sont interdites.
 Art. 57
-Vendanges tardives6
+Vendanges tardives 6
 1
 La mention "Vendanges tardives" est réservée aux vins d’appellation d’origine contrôlée issus de raisins récoltés au
 moins 14 jours après la date usuelle des vendanges de l’appellation et du cépage considéré.
@@ -903,90 +903,149 @@ règlement qui entre en vigueur le 1er juin 2009, à l'exception des articles 44
 ultérieurement.
 Les articles 44 à 55 sont entrés en vigueur le 15 novembre 2010 (FAO 19.11.2010).
 
-Cépages admis pour l’appellation d’origine contrôlée
-En application de l’article 14, alinéa 1 du règlement sur les vins vaudois du
-27 mai 2009, la liste des cépages admis pour l’appellation d’origine contrôlée
-s’établit comme suit:
+Cépages admis pour l'appellation d'origine contrôlée
+En application de l'article 14, alinéa 1 du règlement sur les vins vaudois du 27 mai 2009, la liste des
+cépages admis pour l'appellation d'origine contrôlée s'établit comme suit :
+
 Cépages blancs
+
 Cépages rouges
-1. Aligoté
-2. Altesse
-3. Amigne
-4. Arvine (petite)
-5. Auxerrois
-6. Chardonnay
-7. Charmont
-8. Chasselas / Chasselas violet
-9. Chenin blanc
-10. Completer
-11. Doral
-12. Elbling
-13. Freisamer / Freiburger
-14. Gewürztraminer
-15. Gouais
-16. Humagne blanc
-17. Johanniter
-18. Kerner
-19. Lafnetscha
-20. Marsanne blanche/Hermitage/Ermitage
-21. Müller Thurgau
-22. Muscat / Muscat Ottonel
-23. Nobling
-24. Pinot blanc
-25. Pinot gris
-26. Räuschling
-27. Rèze
-28. Riesling
-29. Roussanne
-30. Sauvignon blanc
-31. Sauvignon gris
-32. Savagnin blanc
-33. Sémillon
-34. Seyval blanc
-35. Solaris
-36. Sylvaner
-37. Viognier
 
-1. Ancellotta
-2. Bondola
-3. Cabernet Dorsa
-4. Cabernet franc
-5. Cabernet Sauvignon
-6. Carminoir
-7. Cornalin
-8. Dakapo
-9. Diolinoir
-10. Divico *
-11. Dornfelder
-12. Dunkelfelder
-13. Freisa
-14. Galotta
-15. Gamaret
-16. Gamay / Plant Robert Robez Robaz
-17. Garanoir
-18. Humagne rouge
-19. Léon Millot
-20. Malbec
-21. Mara
-22. Maréchal Foch
-23. Merlot
-24. Mondeuse
-25. Pinot noir / Servagnin
-26. Regent
-27. Seibel 5455/Plantet
-28. Syrah
-29. Trousseau
-* Cépage nouvellement admis
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
 
-Cette liste entre en vigueur le 1er juillet 2013.
-Pour le vignoble du Vully, conformément à l’article 14, alinéa 2 du règlement
-précité, seuls sont admis les cépages figurant à l’annexe de l’ordonnance
-fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
-FAO du 28.06.2013.
-Office cantonal de la viticulture et de la promotion
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+
+Aligoté
+Altesse
+Amigne
+Arvine (petite)
+Auxerrois
+Chardonnay
+Charmont
+Chasselas / Chasselas violet
+Chenin blanc
+Divona
+Doral
+Freisamer / Freiburger
+Gewürztraminer
+Johanniter
+Kerner
+Marsanne blanche / Hermitage / Ermitage
+Müller Thurgau
+Muscat / Muscat Ottonel
+Nobling
+Pinot blanc
+Pinot gris
+Riesling
+Sauvignon blanc
+Sauvignon gris
+Savagnin blanc
+Sémillon
+Seyval blanc
+Solaris
+Sylvaner
+Viognier
+
+Ancellotta
+Cabernello
+Cabernet Dorsa
+Cabernet franc
+Cabernet Sauvignon
+Carminoir
+Cornalin
+Cornarello
+Dakapo
+Diolinoir
+Divico
+Dornfelder
+Dunkelfelder
+Galotta
+Gamarello
+Gamaret
+Gamay / Plant Robert Robez Robaz
+Garanoir
+Humagne rouge
+Léon Millot
+Malbec
+Mara
+Maréchal Foch
+Merello
+Merlot
+Mondeuse
+Nerolo
+Pinot noir / Servagnin
+Regent
+Syrah
+Trousseau
+
+Cette liste entre en vigueur le 13 juillet 2018
+Pour le vignoble du Vully, conformément à l'article 14, alinéa 2 du règlement précité, seuls sont admis les
+cépages figurant à l'annexe de l'ordonnance fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
+FAO du 13.07.2018.
+
+Direction générale de l’agriculture, de la viticulture et des affaires vétérinaires
 
 en vigueur
-Etat au 01.09.2015
+Etat au 01.01.2016
 
 Tableau des modifications ( RVV )
 
@@ -1577,6 +1636,96 @@ Introduction
 
 historique
 
+916.125.2-07
+
+modif. en
+bloc le 16.12.2015
+
+(RA/FAO 12.01.2016)
+
+ev le 01.01.2016
+
+(RA/FAO 12.01.2016)
+Actes liés
+
+Modiﬁcation résultant de l'arrêté du 16 décembre 2015 sur l'adaptation terminologique suite à la réorganisation du Service de l'agriculture
+(RSVM 172.215.1.1).
+Art.
+14
+
+Alinéa(s)
+1
+
+15
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+17
+
+2
+
+Modification
+
+historique
+
+30
+
+3
+
+Modification
+
+historique
+
+42
+
+1
+
+Modification
+
+historique
+
+47
+
+2
+
+Modification
+
+historique
+
+916.125.2-08
+
+modif. en
+bloc le 13.07.2018
+
+(RA/FAO 13.07.2018)
+
+Art.
+Annexe
+
+En vigueur le
+
+Etat
+Modification
+
+Alinéa(s)
+
+ev le 13.07.2018
+
+(RA/FAO 13.07.2018)
+
+historique
+
 916.125.2
 
 Tableau des commentaires (RVV)
@@ -1596,6 +1745,12 @@ Comm. D : Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.
 alimentaires et les objets usuels (RSV 817.01)
 Comm. E : Actuellement ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
 
+Art. 14
+
+lien vers article
+
+Comm. A : Service de l'agriculture et de la viticulture
+
 Art. 52
 
 lien vers article
@@ -1603,84 +1758,143 @@ lien vers article
 Comm. A : Voir règlement du 23 septembre 2010 sur l'organisation et le fonctionnement de la Commission
 des Premiers grands crus (FAO 19.11.2010)
 
-Cépages admis pour l’appellation d’origine contrôlée
-En application de l’article 14, alinéa 1 du règlement sur les vins vaudois du
-27 mai 2009, la liste des cépages admis pour l’appellation d’origine contrôlée
-s’établit comme suit:
+Cépages admis pour l'appellation d'origine contrôlée
+En application de l'article 14, alinéa 1 du règlement sur les vins vaudois du 27 mai 2009, la liste des
+cépages admis pour l'appellation d'origine contrôlée s'établit comme suit :
+
 Cépages blancs
+
 Cépages rouges
-1. Aligoté
-2. Altesse
-3. Amigne
-4. Arvine (petite)
-5. Auxerrois
-6. Chardonnay
-7. Charmont
-8. Chasselas / Chasselas violet
-9. Chenin blanc
-10. Completer
-11. Doral
-12. Elbling
-13. Freisamer / Freiburger
-14. Gewürztraminer
-15. Gouais
-16. Humagne blanc
-17. Johanniter
-18. Kerner
-19. Lafnetscha
-20. Marsanne blanche/Hermitage/Ermitage
-21. Müller Thurgau
-22. Muscat / Muscat Ottonel
-23. Nobling
-24. Pinot blanc
-25. Pinot gris
-26. Räuschling
-27. Rèze
-28. Riesling
-29. Roussanne
-30. Sauvignon blanc
-31. Sauvignon gris
-32. Savagnin blanc
-33. Sémillon
-34. Seyval blanc
-35. Solaris
-36. Sylvaner
-37. Viognier
 
-1. Ancellotta
-2. Bondola
-3. Cabernet Dorsa
-4. Cabernet franc
-5. Cabernet Sauvignon
-6. Carminoir
-7. Cornalin
-8. Dakapo
-9. Diolinoir
-10. Divico *
-11. Dornfelder
-12. Dunkelfelder
-13. Freisa
-14. Galotta
-15. Gamaret
-16. Gamay / Plant Robert Robez Robaz
-17. Garanoir
-18. Humagne rouge
-19. Léon Millot
-20. Malbec
-21. Mara
-22. Maréchal Foch
-23. Merlot
-24. Mondeuse
-25. Pinot noir / Servagnin
-26. Regent
-27. Seibel 5455/Plantet
-28. Syrah
-29. Trousseau
-* Cépage nouvellement admis
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
 
-Cette liste entre en vigueur le 1er juillet 2013.
-Pour le vignoble du Vully, conformément à l’article 14, alinéa 2 du règlement
-précité, seuls sont admis les cépages figurant à l’annexe de l’ordonnance
-fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
-FAO du 28.06.2013.
-Office cantonal de la viticulture et de la promotion
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+
+Aligoté
+Altesse
+Amigne
+Arvine (petite)
+Auxerrois
+Chardonnay
+Charmont
+Chasselas / Chasselas violet
+Chenin blanc
+Divona
+Doral
+Freisamer / Freiburger
+Gewürztraminer
+Johanniter
+Kerner
+Marsanne blanche / Hermitage / Ermitage
+Müller Thurgau
+Muscat / Muscat Ottonel
+Nobling
+Pinot blanc
+Pinot gris
+Riesling
+Sauvignon blanc
+Sauvignon gris
+Savagnin blanc
+Sémillon
+Seyval blanc
+Solaris
+Sylvaner
+Viognier
+
+Ancellotta
+Cabernello
+Cabernet Dorsa
+Cabernet franc
+Cabernet Sauvignon
+Carminoir
+Cornalin
+Cornarello
+Dakapo
+Diolinoir
+Divico
+Dornfelder
+Dunkelfelder
+Galotta
+Gamarello
+Gamaret
+Gamay / Plant Robert Robez Robaz
+Garanoir
+Humagne rouge
+Léon Millot
+Malbec
+Mara
+Maréchal Foch
+Merello
+Merlot
+Mondeuse
+Nerolo
+Pinot noir / Servagnin
+Regent
+Syrah
+Trousseau
+
+Cette liste entre en vigueur le 13 juillet 2018
+Pour le vignoble du Vully, conformément à l'article 14, alinéa 2 du règlement précité, seuls sont admis les
+cépages figurant à l'annexe de l'ordonnance fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
+FAO du 13.07.2018.
+
+Direction générale de l’agriculture, de la viticulture et des affaires vétérinaires
