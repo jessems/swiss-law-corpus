@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.111"
 title: "Verordnung zum Enteignungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83881/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/83883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16986"
 format: "pdf"
 ---
@@ -31,21 +31,21 @@ Sämtliche Personenbezeichnungen beziehen sich auf Frauen und Männer.
 
 Verfahrensgrundsätze
 
-1
 Soweit nichts anderes bestimmt ist, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz. 3
 2
 Insbesondere kommen die §§ 17 bis 33 des Verwaltungsrechtspflegegesetzes
 zur Anwendung.
+1
 
 §3
 
 Vorbereitende Handlungen
 
+1
 Eigentümer haben die vorbereitenden Handlungen wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und Vermessungen nach vorgängiger
 Benachrichtigung zu dulden.
 2
 Für Schäden hat der Enteigner Ersatz zu leisten.
-1
 
 II. Enteignungsverfahren
 §4
@@ -62,7 +62,8 @@ Verhältnis zu Bau- und Projektbewilligungsverfahren
 Im Rahmen des Bau- und Projektbewilligungsverfahrens ist in den Auflageakten
 darauf hinzuweisen, dass enteignungsrechtlich relevante Rügen, soweit diese die
 Pläne betreffen, bereits in diesem Verfahren anzubringen sind.
-SRSZ 1.1.2015
+
+SRSZ 1.2.2016
 
 1
 
@@ -71,21 +72,21 @@ SRSZ 1.1.2015
 
 Einigungsverhandlung
 
-1
 Vor dem Entscheid über die Enteignung hat der Enteigner eine Einigungsverhandlung durchzuführen.
 2
 Zur Einigungsverhandlung ist mit eingeschriebenem Brief einzuladen.
+1
 
 §7
 
 Entscheid
 
+1
 Die zuständige Behörde entscheidet über die Zulässigkeit der Enteignung, falls
 in der Einigungsverhandlung keine Einigung erzielt werden kann.
 2
 Kommt es im Rahmen des Enteignungsverfahrens zu einer Einigung, ist die
 Einigung durch die zuständige Behörde zu genehmigen.
-1
 
 §8
 
@@ -127,36 +128,33 @@ Einleitung
 Auf Begehren des Enteigneten oder des Enteigners entscheidet die Schätzungskommission:
 a) ob die Voraussetzungen einer materiellen Enteignung gegeben sind;
 b) über die Höhe der Entschädigung bei materieller Enteignung.
-
+2
+Das Begehren ist zu begründen und die Entschädigungsforderung womöglich zu
+substantiieren.
 1
 
 2
 
 470.111
-Das Begehren ist zu begründen und die Entschädigungsforderung womöglich zu
-substantiieren.
-
-2
-
 § 12
 
 Einigungsverhandlung
 
+1
 Die Schätzungskommission oder ihr Präsident führt zwischen Enteigner und
 Enteigneten eine Einigungsverhandlung durch.
 2
 Die Einigungsverhandlung wird in der Regel mit einem Augenschein verbunden.
-1
 
 § 13
 
 Rückerstattung nach Art. 15 EntG
 
+1
 Ist der Enteignete zur Rückerstattung der Entschädigung verpflichtet, ist bei
 der Festsetzung des Zeitpunktes auf die wirtschaftlichen Verhältnisse des Betroffenen Rücksicht zu nehmen.
 2
 Es können Ratenzahlungen vorgesehen werden.
-1
 
 IV. Schätzungsverfahren
 § 14
@@ -189,19 +187,17 @@ Wahlvoraussetzungen
 Für die Wahl als Mitglieder der Schätzungskommission gelten die Unvereinbarkeitsbestimmungen nach Justizgesetz. 5
 2
 Die Mitglieder der Kommission sollen über Kenntnisse und Erfahrungen verfügen, welche für die Aufgabenerfüllung der Schätzungskommission von Bedeutung sind.
+3
+Das zuständige Departement erstellt ein Anforderungsprofil mit den persönlichen und fachlichen Voraussetzungen, welche das neu zu wählende Mitglied
+erfüllen sollte. Dieses Anforderungsprofil wird den im Kantonsrat vertretenen
+politischen Parteien und auf Wunsch weiteren Interessierten abgegeben.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 470.111
-Das zuständige Departement erstellt ein Anforderungsprofil mit den persönlichen und fachlichen Voraussetzungen, welche das neu zu wählende Mitglied
-erfüllen sollte. Dieses Anforderungsprofil wird den im Kantonsrat vertretenen
-politischen Parteien und auf Wunsch weiteren Interessierten abgegeben.
-
-3
-
 § 17
 
 Ausschreibung
@@ -236,11 +232,12 @@ Verfahrenskosten
 
 Die Verfahrenskosten werden nach der Gebührenordnung für die Verwaltung und
 die Rechtspflege 8 festgelegt.
-§ 21
+§ 21 9
 
 Kassen- und Rechnungsführung
 
-Das Baudepartement ordnet zusammen mit der Finanzverwaltung des Finanzdepartements die Kassen- und Rechnungsführung der Schätzungskommission.
+Das Baudepartement ordnet zusammen mit dem Amt für Finanzen des Finanzdepartements die Kassen- und Rechnungsführung der Schätzungskommission.
+
 VI. Enteignungsbann
 § 22
 
@@ -253,16 +250,16 @@ Das Gesuch um Eintragung erfolgt mit Beschluss der zuständigen Behörde
 nach § 3.
 1
 
-4
-
-470.111
 VII. Schlussbestimmungen
 § 23
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974 9 wird
+Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974 10 wird
 aufgehoben.
+4
+
+470.111
 § 24
 
 Inkrafttreten
@@ -270,13 +267,12 @@ Inkrafttreten
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. April 2011 in Kraft. 10
+Sie tritt am 1. April 2011 in Kraft. 11
 1
 
 1
 
-GS 22-127 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-2
+GS 22-127 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60g).
 SRSZ 470.100.
 3
 SRSZ 234.110.
@@ -291,10 +287,14 @@ SRSZ 140.520.
 8
 SRSZ 173.111.
 9
-GS 16-628.
+Fassung vom 9. Dezember 2015.
 10
-Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+GS 16-628.
+11
+Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9.
+Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 5
