@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/245"
 title: "Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes)"
 short: "OIMes"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20151001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/245/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-245-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les instruments de mesure
 941.210
 
 (OIMes1)
-du 15 février 2006 (Etat le 1er octobre 2015)
+du 15 février 2006 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 5, 7, al. 2, 8, al. 2, 9, al. 2 et 3, 11 et 13, al. 3, de la loi fédérale
@@ -306,12 +306,20 @@ Instruments de mesure. O
 
 type d’instrument de mesure, les procédures d’évaluation de la conformité prévues à
 l’annexe 2.
-Art. 12
+Art. 1212
 
 Organismes d’évaluation de la conformité
 
-Les organismes d’évaluation de la conformité doivent prouver qu’ils répondent aux
-critères fixés à l’annexe 3.
+1 Les organismes d’évaluation de la conformité qui participent aux évaluations de
+
+conformité effectuées dans le cadre d’un accord international sur la reconnaissance
+mutuelle d’évaluations de conformité, doivent prouver qu’ils répondent aux critères
+visés à l’art. 25 de l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation
+(OAccD)13.
+2 Les organismes d’évaluation de la conformité qui participent aux évaluations de
+
+conformité effectuées exclusivement conformément à la législation suisse, doivent
+prouver qu’ils répondent aux critères visés à l’annexe 5 de l’OAccD.
 Art. 13
 
 Déclaration de conformité
@@ -355,7 +363,20 @@ le cas échéant, le nom et l’adresse de l’organisme d’évaluation de la c
 
 de la fabrication de l’instrument de mesure. Lorsque celui-ci est fabriqué en série, le
 délai court à partir de la date de fabrication du dernier exemplaire.
+
+12
+13
+
+Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5835).
+RS 946.512
+
+5
+
+941.210
 Art. 14
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Documentation technique
 
@@ -367,13 +388,6 @@ de dix ans court à partir de la date de fabrication du dernier exemplaire.
 2 La documentation technique doit être formulée dans une des langues officielles de
 
 la Suisse ou en anglais. Elle peut être formulée dans une autre langue dans la mesure
-
-5
-
-941.210
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 où les renseignements nécessaires à l’évaluation sont donnés dans une des langues
 officielles de la Suisse ou en anglais.
 3 Elle doit comprendre au moins:
@@ -390,7 +404,7 @@ c.
 
 les documents nécessaires à la procédure d’évaluation de la conformité concernée.
 
-Art. 1512
+Art. 1514
 
 Marques de conformité
 
@@ -431,6 +445,17 @@ approbation individuelle.
 2 Les ordonnances sur les instruments de mesure spécifiques fixent quelles procé-
 
 dures énumérées à l’al. 1 doivent être employées.
+14
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 3083).
+
+Instruments de mesure. O
+
+941.210
+
 3 METAS peut délivrer une approbation de validité limitée pour tester le bon fonc-
 
 tionnement ou lorsque des conditions particulières d’utilisation l’exigent.
@@ -445,18 +470,8 @@ d’approbation visée à l’art. 16 doit être présenté à la vérification 
 l’annexe 5, ch. 2, par le fabricant ou le vendeur avant utilisation.
 
 2 Les ordonnances sur les instruments de mesure spécifiques règlent les exceptions.
-12
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 26 août 2015, en vigueur depuis le 1er oct. 2015
-(RO 2015 3083).
-
-Instruments de mesure. O
 
 Art. 18
-
-941.210
 
 Marques d’approbation et de vérification
 
@@ -483,7 +498,7 @@ la documentation technique définie à l’annexe 2, ch. II.
 
 Chapitre 3
 
-Contrôle ultérieur13
+Contrôle ultérieur15
 
 Art. 20
 
@@ -491,7 +506,18 @@ Principe
 
 Les instruments de mesure mis sur le marché doivent répondre aux exigences fixées
 aux art. 5 à 9 pendant toute la durée de leur utilisation.
+
+15
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+
+7
+
+941.210
 Art. 21
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Obligations de l’utilisateur
 
@@ -510,28 +536,21 @@ Obligation d’annoncer et d’informer
 Quiconque met des instruments de mesure sur le marché à titre professionnel doit:
 a.
 
-13
-
 indiquer à METAS son nom, son adresse et la catégorie d’instruments de
 mesure concernée, au plus tard lors de la mise sur le marché;
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
 
-7
-
-941.210
 b.
-Art. 23
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 informer l’utilisateur des obligations fixées à l’art. 21.
-Surveillance du marché14
+
+Art. 23
+
+Surveillance du marché16
 
 1 Dans le cadre de la surveillance du marché, les organes d’exécution contrôlent si
 
 les instruments de mesure qui ont été mis sur le marché et mis en service conformément à la procédure définie au chap. 2, section 3, répondent aux prescriptions
-de la présente ordonnance.15
+de la présente ordonnance.17
 2 La surveillance du marché se fait par sondage ou sur la base de la présomption
 
 fondée qu’un instrument de mesure ne répond pas aux prescriptions.
@@ -553,18 +572,27 @@ applicables à chaque instrument de mesure ainsi que la fréquence des contrôle
 4 METAS peut reconnaître des contrôles de maintien de la stabilité de mesure effec-
 
 tués à l’étranger.
+
+16
+17
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+
+Instruments de mesure. O
+
 Art. 25
+
+941.210
 
 Inspection générale
 
 Les organes d’exécution contrôlent à intervalles irréguliers, pendant toute la durée
 d’utilisation de l’instrument de mesure:
-
-14
-15
-
-8
-
 a.
 
 si l’instrument de mesure se prête à l’utilisation prévue et s’il est utilisé conformément aux prescriptions légales;
@@ -579,16 +607,7 @@ c.
 si les procédures de maintien de la stabilité de mesure prescrites ont été
 effectuées dans les délais.
 
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
-
-Instruments de mesure. O
-
 Art. 26
-
-941.210
 
 Organes d’exécution
 
@@ -603,13 +622,13 @@ dans la mesure où le droit fédéral leur confère cette compétence.
 
 autant que ces contrôles ne soient pas effectués par les cantons. Il peut faire appel à
 des organes tiers pour l’exécution, sous sa responsabilité, des différentes activités de
-contrôle.16
+contrôle.18
 
 Chapitre 4
 
-Mesures17
+Mesures19
 
-Art. 2718
+Art. 2720
 Art. 28
 
 Mesures administratives
@@ -621,8 +640,28 @@ sur le marché le résultat de la procédure de contrôle et lui donne l’occas
 prendre position. METAS ordonne ensuite des mesures appropriées et accorde un
 délai convenable pour leur mise en œuvre. Il peut notamment interdire toute autre
 mise sur le marché, ordonner le rappel, la confiscation ou la saisie d’instruments de
-mesure et publier les mesures qu’il a arrêtées.19
-2 METAS informe:20
+mesure et publier les mesures qu’il a arrêtées.21
+
+18
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
+
+9
+
+941.210
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+2 METAS informe:22
 
 a.
 
@@ -639,35 +678,12 @@ mesure mis sur le marché ou mis en service.
 
 ne répond pas aux prescriptions légales, l’organe d’exécution compétent prend les
 mesures appropriées pour restaurer la conformité avec la loi.
-
-16
-17
-18
-19
-20
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
-Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
-
-9
-
-941.210
-
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
-
 4 Lorsque les contrôles exécutés dans le cadre de la surveillance du marché et de
 
 l’inspection générale révèlent qu’un instrument de mesure ne répond pas aux
 prescriptions légales, les infractions sont sanctionnées conformément aux dispositions pénales prévues aux art. 20 à 24 LMétr, aux art. 23 à 30 LETC et à l’art. 248 du
-code pénal21. L’autorité de contrôle perçoit un émolument calculé d’après la durée
-du travail.22
+code pénal23. L’autorité de contrôle perçoit un émolument calculé d’après la durée
+du travail.24
 Art. 29
 
 Procédure en cas de contestation de résultats de mesures
@@ -675,35 +691,22 @@ Procédure en cas de contestation de résultats de mesures
 1 Lorsqu’une personne conteste le résultat d’une mesure qui la concerne, l’organe
 
 compétent pour le contrôle de la stabilité de mesure doit examiner si les prescriptions légales ont été respectées. Les frais sont supportés par la partie qui est dans son
-tort.23
+tort.25
 2 Cet examen ne prolonge pas la durée de validité de la procédure de maintien de la
 stabilité de mesure.
 
 Chapitre 5
 
-Information24
+Information26
 
-Art. 3025
+Art. 3027
 Art. 31
 
 Information par METAS
 
 METAS recueille des informations sur les catégories et sur les types d’instruments
 de mesure et il informe les organes compétents.
-Art. 3226
 
-Chapitre 6
-
-Dispositions d’exécution et dispositions finales
-
-Art. 3327
-
-Département
-
-Le Département fédéral de justice et police fixe les exigences spécifiques afférentes
-à la mise sur le marché et à l’utilisation d’instruments de mesure.
-
-21
 22
 23
 24
@@ -713,6 +716,8 @@ Le Département fédéral de justice et police fixe les exigences spécifiques a
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
 RS 311.0
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 7207).
@@ -721,15 +726,24 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 7207).
 Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
-Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 7207).
 
 Instruments de mesure. O
 
 941.210
 
-Art. 34 et 3528
+Art. 3228
+
+Chapitre 6
+
+Dispositions d’exécution et dispositions finales
+
+Art. 3329
+
+Département
+
+Le Département fédéral de justice et police fixe les exigences spécifiques afférentes
+à la mise sur le marché et à l’utilisation d’instruments de mesure.
+Art. 34 et 3530
 Art. 35
 
 Entraide administrative
@@ -739,12 +753,12 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 décembre 1984 sur les vérifications29 est abrogée.
+L’ordonnance du 17 décembre 1984 sur les vérifications31 est abrogée.
 Art. 37
 
 Dispositions transitoires
 
-Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les vérifications30 demeurent valables. En vertu de telles approbations, des instruments de
+Les approbations accordées selon l’ordonnance du 17 décembre 1984 sur les vérifications32 demeurent valables. En vertu de telles approbations, des instruments de
 mesure neufs peuvent être mis sur le marché et être soumis à la vérification initiale
 encore pendant dix ans.
 Art. 38
@@ -756,7 +770,12 @@ La présente ordonnance entre en vigueur le 30 octobre 2006.
 28
 29
 30
+31
+32
 
+Abrogé par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7207).
 Abrogés par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO 2012 7207).
 [RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1]
 [RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1]
@@ -767,7 +786,7 @@ Abrogés par le ch. I de l’O du 7 déc. 2012, avec effet au 1er janv. 2013 (RO
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 131
+Annexe 133
 (art. 5, al. 1)
 
 Exigences essentielles applicables aux instruments de mesure
@@ -798,7 +817,7 @@ Mesure matérialisée
 Instrument de mesure qui est destiné à reproduire ou à fournir de façon permanente,
 pendant son utilisation, une ou plusieurs valeurs connues d’une grandeur donnée.
 
-31
+33
 
 12
 
@@ -1215,7 +1234,7 @@ accompagnée d’une unité de mesure.
 9.7
 
 Les unités de mesure utilisées et leurs symboles doivent être conformes aux
-dispositions de l’ordonnance du 23 novembre 1994 sur les unités32.
+dispositions de l’ordonnance du 23 novembre 1994 sur les unités34.
 
 9.8
 
@@ -1247,7 +1266,7 @@ Un instrument de mesure pour la vente directe doit être conçu de telle
 manière que, lorsqu’il est installé comme prévu, il indique le résultat du
 mesurage aux deux parties de la transaction. Lorsque cela revêt une importance déterminante dans le cadre de ventes directes, tout ticket fourni au
 
-32
+34
 
 RS 941.202
 
@@ -3805,7 +3824,7 @@ METAS peut reconnaître des vérifications initiales étrangères si elles satis
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 633
+Annexe 635
 (art. 18, al. 1)
 
 Répertoire des marques
@@ -3864,7 +3883,7 @@ La marque servant à identifier des particuliers par un numéro d’ordre peut
 être combinée avec la marque de scellage privée. Les marques d’identification doivent être choisies de façon à exclure tout risque de confusion.
 METAS tient un registre.
 
-33
+35
 
 68
 
