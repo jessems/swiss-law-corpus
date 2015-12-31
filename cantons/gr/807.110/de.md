@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.110"
 title: "Strassenverordnung des Kantons Graubünden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/41774/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/191370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7940"
 format: "pdf"
 ---
@@ -12,21 +12,15 @@ format: "pdf"
 807.110
 
 Strassenverordnung des Kantons Graubünden (StrV)
-Vom 20. Dezember 2005 (Stand 1. Januar 2009)
+Vom 20. Dezember 2005 (Stand 1. Januar 2016)
 
 Von der Regierung erlassen am 20. Dezember 2005
 
 1. Allgemeine Bestimmungen
-Art. 1
-Nationalstrassen
-1
-Die Nationalstrassen auf Kantonsgebiet stehen im Eigentum des Bundes. *
-2
-Der Vollzug der Aufgaben gemäss Nationalstrassenrecht obliegt dem Departement.
-Dieses kann einzelne Aufgaben an das Tiefbauamt delegieren. *
-3
-Bei Nationalstrassenprojekten ist die Regierung für die kantonale Stellungnahme
-an den Bund zuständig. Das Departement führt vorgängig bei den betroffenen kantonalen Amtsstellen ein Mitberichtsverfahren durch.
+Art. 1 *
+
+…
+
 Art. 2
 Hauptstrassen
 1
@@ -55,16 +49,14 @@ Lukmanierstrasse von Disentis/Mustér bis zur Grenze mit dem Kanton Tessin;
 11. Landwasserstrasse von Tiefencastel bis Davos;
 12. Deutsche Strasse von Chur Obertor bis zur Grenze mit dem Kanton St. Gallen
 in Mastrils;
+13. Italienische Strasse von Chur Obertor bis zur Grenze mit dem Kanton Tessin
+in San Vittore.
+
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 807.110
-13.
-
-Italienische Strasse von Chur Obertor bis zur Grenze mit dem Kanton Tessin
-in San Vittore.
-
 Art. 3
 Passstrecken
 1
@@ -83,7 +75,7 @@ der Oberalp von Tschamut bis zur Grenze mit dem Kanton Uri;
 6.
 der Lukmanier von Fuorns bis zur Grenze mit dem Kanton Tessin;
 7.
-der Albula von Bergün/Bravuogn bis La Punt-Chamues-ch;
+der Albula von Bergün/Bravuogn bis La Punt Chamues-ch;
 8.
 der Bernina von Lagalb bis San Carlo;
 9.
@@ -96,31 +88,57 @@ Art. 4
 Strassenverzeichnis
 1
 Über die Kantonsstrassen führt das Tiefbauamt ein Verzeichnis.
-Art. 5
-Langsamverkehr
+Art. 4a *
+Innerortsstrecke
 1
-Kantonale Fachstelle für den Langsamverkehr ist das Tiefbauamt.
+Als Innerortsstrecke gilt der Abschnitt der Kantonsstrasse innerhalb der Ortstafeln.
 2
-Die Fachstelle führt ein Verzeichnis der Wegnetze des Langsamverkehrs.
+Fehlen die Ortstafeln, gilt der Beginn der lockeren Überbauung als Innerortsgrenze. Die Anfangs- und Endpunkte der Innerortsstrecke werden in diesem Fall nach
+Anhören der Gemeinde vom Departement bestimmt.
+Art. 5
+
+Langsamverkehr
+1. Sachpläne der Wander- und Radwegnetze *
+1
+Wander- und Radwegnetze werden gestützt auf ein Netzkonzept des Departementes
+in Sachplänen festgehalten. Die Sachpläne werden von der Regierung genehmigt,
+periodisch überprüft und nötigenfalls angepasst. *
+2
+Als Fachstelle sorgt das Tiefbauamt für die laufende Fortschreibung und Aktualisierung der Sachpläne. Ferner erlässt sie technische Vorgaben für den Bau und die
+Signalisation der Wege des Langsamverkehrs. *
 3
-Die Gemeinden regeln ihre Wegnetze des Langsamverkehrs im Rahmen der Ortsplanung.
+…*
 4
-Vor erheblichen Eingriffen in die Wegnetze des Langsamverkehrs ist das Vorhaben
-der Fachstelle zur Prüfung und Stellungnahme vorzulegen. Als erhebliche Eingriffe
-gelten die Aufhebung und Verlegung von Wegabschnitten sowie Bauten, Anlagen
-und Vorkehrungen, welche die Benützung dauernd beeinträchtigen.
+…*
 5
-Bei erheblichen Eingriffen kann die Fachstelle der entscheidenden Behörde Auflagen und Bedingungen beantragen.
+…*
 6
-Begründet ein erheblicher Eingriff in das Fuss- und Wanderwegnetz eine Ersatzpflicht1), ist in der Regel der Verursacher zum Ersatz verpflichtet.
-
-1)
+…*
 
 2
-
-Art. 7 Bundesgesetz über Fuss- und Wanderwege, SR 704
 
 807.110
+Art. 5a *
+2. Eingriffe in die Wegnetze
+1
+Eingriffe in die Wegnetze des Langsamverkehrs sind vorgängig der Fachstelle vorzulegen.
+2
+Als Eingriffe gelten die Aufnahme, Aufhebung und Verlegung von Wegabschnitten,
+wesentliche Nutzungsänderungen, die Erstellung und Änderung der Signalisation sowie Bauten, Anlagen und Vorkehrungen, welche die Benützung längerdauernd beeinträchtigen.
+3
+Über punktuelle Eingriffe entscheidet die Fachstelle. Sie kann ihren Entscheid mit
+Auflagen und Bedingungen verbinden. Grössere Eingriffe erfordern einen Beschluss
+der Regierung.
+4
+Eingriffe begründen in der Regel eine Ersatzpflicht des Verursachers.
+Art. 5b *
+3. Aufgaben von Gemeinden und Fachorganisationen
+1
+Die Gemeinden regeln ihre Wegenetze des Langsamverkehrs im Rahmen der Ortsplanung, unter Berücksichtigung der übergeordneten Pläne.
+2
+Sie können den Kanton zur Projektierung der Anlagen ermächtigen.
+3
+Die Regierung regelt mittels Leistungsvereinbarungen die Aufgaben und die Entschädigung von Fachorganisationen.
 Art. 6
 Eigentumsverhältnisse, Grundbuch
 1
@@ -146,12 +164,17 @@ von Strassengrundstücken, insbesondere unter Brücken und in Unterführungen, u
 Nicht vorschriftsgemäss abgestellte Fahrzeuge, welche den Strassenunterhalt behindern, können auf Anordnung des Tiefbauamtes auf Kosten der Halterin oder des
 Halters abgeschleppt werden.
 3
+
+807.110
+3
+
 Wer eine Strasse verunreinigt, hat die Verkehrsteilnehmenden zu warnen und die
 Verunreinigungen auf eigene Kosten sofort zu beseitigen.
 Art. 9
 Strassensperrungen
 1
-Das Tiefbauamt ist bei drohender Gefahr, bei Naturereignissen, bei Bau- und Unterhaltsarbeiten oder aus technischen Gründen befugt, Kantonsstrassen vorübergehend vollständig oder teilweise zu sperren.
+Das Tiefbauamt ist bei drohender Gefahr, bei Naturereignissen, bei Bau- und Unterhaltsarbeiten oder aus technischen Gründen befugt, Kantonsstrassen vorübergehend vollständig oder teilweise zu sperren. Die Sperrung ist entschädigungslos zu
+dulden. *
 Art. 10
 Bauten und Anlagen
 1
@@ -160,17 +183,11 @@ des Lichtraumprofils anzubringen. Zudem müssen sie ausreichende Sicherheit gege
 das Herunterfallen bieten.
 2
 Stangen, Masten und andere mit dem Boden verbundene Vorrichtungen für derartige Anlagen müssen ausserhalb des Lichtraumprofils der Strasse so aufgestellt werden, dass die Verkehrssicherheit gewährleistet ist und der Wasserabfluss nicht behindert wird.
-
 3
-
-807.110
-3
-
 Leitungen, Geleiseanlagen und dergleichen sind möglichst ausserhalb des Fahrbahnbereiches im Bankett oder im Gehweg zu verlegen. Sie müssen der Beanspruchung durch den Verkehr gewachsen sein und dürfen die Verkehrssicherheit nicht
 beeinträchtigen. Wo Leitungen die Strasse unterirdisch queren, soll der Strassenkörper nach Möglichkeit durchstossen werden.
 4
-Bauten und Anlagen gemäss den Absätzen 1 bis 3 bedürfen einer Bewilligung des
-Tiefbauamtes.
+…*
 
 3. Projektierung, Bau und Unterhalt
 Art. 11
@@ -188,48 +205,59 @@ werden.
 Die Rechtserwerbstabelle enthält das Verzeichnis der Betroffenen mit der Angabe
 der Rechte, die erworben werden sollen.
 Art. 12
-Mitberichte
 1
-Betroffene kantonale Amtsstellen können sich im Rahmen eines Mitberichtsverfahrens innert der Auflagefrist zum Auflageprojekt äussern.
+…*
 2
-Bei Projekten, die der Umweltverträglichkeitsprüfung unterliegen, ist der zuständigen Amtsstelle eine angemessene Frist zur Stellungnahme einzuräumen.
+…*
+4
+
+Mitberichtsverfahren *
+
+807.110
 3
-Das Mitberichtsverfahren erfolgt unter der Leitung des Tiefbauamtes.
+
+Das Mitberichtsverfahren erfolgt grundsätzlich unter der Leitung des Departementes. Im vereinfachten Verfahren obliegt die Leitung dem Tiefbauamt. *
+4
+Bei Nationalstrassenprojekten ist die Regierung für die kantonale Stellungnahme
+an den Bund zuständig. Das Departement führt vorgängig bei den betroffenen kantonalen Amtsstellen ein Mitberichtsverfahren durch. *
 Art. 13
-Rad- und Gehwege, Nutzungsrecht
+Nutzungsrecht für Gehwege *
 1
-Der Kanton kann den Gemeinden für auf seinem Strassengrundstück verlaufende
-Radstreifen oder Gehwege ein unentgeltliches, für die Öffentlichkeit bestimmtes
-Nutzungsrecht einräumen.
+Für Gehwege, die auf seinem Strassengrundstück verlaufen, kann der Kanton den
+Gemeinden ein unentgeltliches, für die Öffentlichkeit bestimmtes Nutzungsrecht
+einräumen. *
 2
 Das Nutzungsrecht wird als Personaldienstbarkeit eingeräumt und im Grundbuch
 eingetragen.
 Art. 14
-Offenhaltung im Winter
+Wintersperre *
 1
 Vom Kanton im Winter nicht offen gehalten werden die Pässe San Bernardino,
 Splügen, Oberalp, Albula, Flüela, Lukmanier, Umbrail und Forcola di Livigno.
-
-4
-
-807.110
 2
-
-Diese Strassenstrecken sind im Herbst nur so lange offen zu halten, als es die Wit terung und die Verkehrssicherheit erlauben und die Räumung mit geringem Aufwand möglich ist. Die gleichen Voraussetzungen gelten für den Zeitpunkt der Öff nung im Frühjahr.
+Diese Strassenstrecken sind im Herbst nur so lange offen zu halten, als es die Wit terung und die Verkehrssicherheit erlauben und die Räumung mit geringem Aufwand möglich ist. Die gleichen Voraussetzungen gelten für den Zeitpunkt der Öffnung im Frühjahr.
 3
-Das Departement entscheidet über die Art der Schneeräumung der im Winter offen
-gehaltenen Kantonsstrassen.
+…*
 Art. 15
-Signalisation und Markierung
+Kosten für Strassensignalisation *
 1
-Die Kosten für die Erstellung und den Unterhalt der Signalisationen und Markierungen im Ausserortsbereich werden vom Kanton getragen.
+Die Erstellungs- und Unterhaltskosten der Signalisation von Kantonsstrassen sowie
+von Fussgänger- und Radstreifen gehen zulasten des Kantons. Die Gemeinden haben
+namentlich die Erstellungs- und Unterhaltskosten der Signalisation von Parkplätzen,
+Busspuren, Haltestellen des öffentlichen Verkehrs und Einmündungen kommunaler
+Strassen in Kantonsstrassen zu übernehmen. *
 2
-Innerorts werden diese Kosten vom Kanton nur getragen, sofern die Signalisationen und Markierungen für die Verkehrslenkung notwendig sind. Ansonsten sind die
-Erstellungs- und Unterhaltskosten, insbesondere bei Signalisationen und Markierungen von Parkplätzen, Fussgängeranlagen, Haltestellen des öffentlichen Verkehrs und
-Tempo-30-Zonen von den Gemeinden zu übernehmen.
+Die Erstellungskosten für die Signalisation von verkehrsberuhigenden Zonen gehen zulasten der Gemeinden. Die Unterhaltskosten trägt der Kanton. *
 3
 Bei Lichtsignalanlagen erfolgt die Kostentragung zwischen Kanton und Gemeinden auf der Grundlage der Vorteilsanrechnung.
+4
+Die Energiekosten für die Signalisation innerorts gehen zulasten der Gemeinden.
+Gleiches gilt für die Energiekosten, die bei der Signalisation und Beleuchtung von
+Fussgängerstreifen inner- und ausserorts anfallen. *
 
+5
+
+807.110
 4. Strasse und angrenzendes Gebiet
 Art. 16
 Wasserabfluss, Durchleitungen
@@ -251,19 +279,17 @@ Anlagen nicht auf die Kantonsstrasse geworfen oder dort abgelagert werden.
 Wo eine solche Ablagerung unumgänglich ist, hat die Verursacherin oder der Verursacher für die unverzügliche Räumung der Strasse zu sorgen.
 5
 Gegen die Strasse geneigte Dachflächen sind mit geeigneten Vorrichtungen zu versehen, um das Abrutschen von Schnee und Eis zu verhindern.
-
-5
-
-807.110
 Art. 18
 Holzrüsten und Waldnutzung
 1
 Abholzungen im Bereich von Kantonsstrassen sowie das Riesen von Holz auf Kantonsstrassen dürfen nur im Einvernehmen mit dem Tiefbauamt erfolgen.
 2
-Waldungen sind von ihren Eigentümerinnen und Eigentümern so zu pflegen und zu
-nutzen, dass die Sicherheit der Kantonsstrasse jederzeit gewährleistet ist.
+Waldungen sind von ihren Eigentümerinnen und Eigentümern so zu nutzen, dass
+die Sicherheit der Kantonsstrasse jederzeit gewährleistet ist. *
 Art. 19
-Abstände für Bauten und Anlagen
+
+Abstände
+1. für Bauten und Anlagen *
 1
 An Kantonsstrassen ohne Baulinien ist für Bauten und Anlagen ein Abstand von
 5 m vom Fahrbahnrand einzuhalten. Bei Rad- und Gehwegen sowie bei Haltebuchten des öffentlichen Verkehrs ist ein Abstand von 3 m vom Rand dieser Anlagen,
@@ -273,7 +299,12 @@ Sofern die Zweckbestimmung der Bauten und Anlagen einen Vorplatz gegen die
 Strasse erfordert, ist ein Abstand von 7 m vom Fahrbahnrand zu beachten. Bei Radund Gehwegen sowie bei Haltebuchten des öffentlichen Verkehrs ist ein Abstand
 von 5 m vom Rand dieser Anlagen, mindestens jedoch von 7 m vom Fahrbahnrand
 einzuhalten.
+
+6
+
+807.110
 3
+
 Vorspringende Gebäudeteile wie Dachvorsprünge, Vordächer, Vortreppen, Erker,
 offene Balkone und dergleichen dürfen die Abstände für Bauten und Anlagen um
 höchstens 1,50 m unterschreiten.
@@ -281,7 +312,7 @@ höchstens 1,50 m unterschreiten.
 Ab der Grenze des Strassengrundstückes muss der Abstand in jedem Fall 2,50 m
 betragen.
 Art. 20
-Baulinienabstand
+2. für Baulinien *
 1
 Der Abstand der Baulinien von der Fahrbahnmitte beträgt ausserorts 15 m.
 2
@@ -291,32 +322,26 @@ Vorspringende Gebäudeteile wie Dachvorsprünge, Vordächer, Vortreppen, Erker,
 offene Balkone und dergleichen dürfen bis 1,50 m über die Baulinie hinausragen, sofern sie sich mindestens 3 m über dem Gehweg beziehungsweise 4,50 m über der
 Fahrbahn befinden.
 Art. 21
-Pflanzenabstand
+3. für Pflanzen *
 1
-Bäume und Sträucher haben folgende Abstände vom Rand der Fahrbahn aufzuwei sen:
+Bäume und Sträucher haben folgende Abstände vom Rand der Fahrbahn aufzuweisen:
 a)
 Hochstämme wie Waldbäume, Kastanien- und Nussbäume 6 m ab Stammmitte;
-b)
-hochstämmige Obstbäume 4 m ab Stammmitte;
+b) * hochstämmige Obstbäume sowie strauchförmige Baumarten 4 m ab Stammmitte beziehungsweise ab dem Pflanzenrand;
 c)
 Zwergbäume, Hecken, Zier- und Beerensträucher sowie Reben 1 m ab dem
 Pflanzenrand.
 2
 Bei Rad- und Gehwegen sowie bei Haltebuchten des öffentlichen Verkehrs gelten
 die Abstände nach Absatz 1 vom Rand dieser Anlagen.
-
-6
-
-807.110
 3
-
 Der Raum über der Fahrbahn ist bis auf eine Höhe von 5 m von überhängenden
 Ästen freizuhalten. Rad- und Gehweganlagen sind bis auf eine Höhe von 3,50 m
 freizuhalten.
 4
 Bepflanzungen, welche die Verkehrssicherheit gefährden, sind untersagt.
 Art. 22
-Abstand von Einfriedungen
+4. für Einfriedungen *
 1
 Für Einfriedungen wie Zäune, Mauern ohne Stützfunktion und dergleichen bis zu
 einer Höhe von 90 cm ist vom Fahrbahnrand innerorts ein Abstand von 50 cm und
@@ -328,20 +353,25 @@ Bauten und Anlagen gemäss Artikel 19.
 3
 Bei Rad- und Gehwegen entlang von Kantonsstrassen sowie bei Haltebuchten des
 öffentlichen Verkehrs gelten die Abstände nach Absatz 1 und 2 vom Rand dieser Anlagen.
+7
+
+807.110
 4
+
 Einfriedungen, welche die Verkehrssicherheit beeinträchtigen, sind untersagt.
+
 Art. 23
-Ausnahmebewilligungen, Revers
+Revers *
 1
-Ausnahmebewilligungen für Bauten und Anlagen innerhalb der Baulinie oder des
-Strassenabstandes können mit einem Mehrwert- oder einem Beseitigungsrevers verbunden werden.
+…*
 2
 Der Mehrwertrevers entbindet den Kanton davon, bei einem künftigen Erwerb der
-bewilligten Bauten und Anlagen eine Entschädigung für wertvermehrende Aufwendungen leisten zu müssen.
+bewilligten Bauten, Anlagen und Pflanzen eine Entschädigung für wertvermehrende
+Aufwendungen leisten zu müssen. *
 3
 Der Beseitigungsrevers verpflichtet die Eigentümerin oder den Eigentümer, die
-Bauten und Anlagen auf eigene Kosten und ohne Anspruch auf Entschädigung zu
-entfernen oder zu versetzen, wenn strassenseits ein öffentliches Interesse dies verlangt.
+Bauten, Anlagen und Pflanzen auf eigene Kosten und ohne Anspruch auf Entschädigung zu entfernen oder zu versetzen, wenn strassenseits ein öffentliches Interesse
+dies verlangt. *
 4
 Mehrwert- und Beseitigungsreverse können im Grundbuch angemerkt werden.
 
@@ -356,12 +386,7 @@ Tiefbauamt. Es kann seine Zuständigkeit betreffend die Bewilligung von Veransta
 3
 Das Tiefbauamt verfügt die kostenpflichtige Entfernung und Anpassung von
 rechtswidrig angebrachten Strassenreklamen.
-
-7
-
-807.110
 4
-
 Die Bewilligung von Betriebs- und Hotelwegweisern sowie von touristischen Signalisationen fällt in die Zuständigkeit der Kantonspolizei 1).
 Art. 25
 Gesuche
@@ -373,13 +398,21 @@ Ablehnungsgründe
 Unzulässig sind Strassenreklamen, welche die Verkehrssicherheit beeinträchtigen,
 mit Signalen oder Markierungen verwechselt werden oder durch ihre Ausgestaltung
 deren Wirkung herabsetzen könnten.
+
+1)
+
+8
+
+Art. 6 Abs. 1 Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr, BR 870.110
+
+807.110
 2
-In Ergänzung zum Bundesrecht2) nicht gestattet sind insbesondere:
+
+In Ergänzung zum Bundesrecht1) nicht gestattet sind insbesondere:
 a)
 Reklamen im Bereich von Kuppen und Bahnübergängen sowie im Bereich
 von unübersichtlichen Kurven oder Engpässen;
-b)
-Reklamen an oder auf Brücken;
+b) * …
 c)
 Reklamen, die retro-reflektieren, fluoreszieren oder lumineszieren;
 d)
@@ -405,17 +438,6 @@ sich in die Landschaft und Umgebung einordnen.
 2
 Generell untersagt sind Strassenreklamen innerhalb schützenswerter Landschaftsbilder oder Landschaften gemäss der Gesetzgebung von Bund und Kanton über den
 Natur- und Heimatschutz.
-
-1)
-
-2)
-
-8
-
-Art. 6 Abs. 1 Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr, BR 870.110
-SR 741.21
-
-807.110
 Art. 29
 Abstände für Reklamen
 1
@@ -428,221 +450,66 @@ ausserorts 2,5 m.
 Bei besonderen örtlichen Verhältnissen kann die Bewilligungsbehörde grössere
 oder kleinere Abstände festsetzen.
 
-6. Strassenfinanzierung
-Art. 30
+6. Finanzierung *
+Art. 30 *
+
+…
+
+Art. 31
 
 Kantonsbeiträge
-1. an Gehweganlagen
-1
-An die anrechenbaren Projektierungs-, Landerwerbs- und Baukosten von Gehwegen, Fussgängerunter- und -überführungen sowie Fussgängerschutzinseln, welche
-die Gemeinden an Kantonsstrassen nach einem vom Departement genehmigten
-Projekt bauen, kann der Kanton folgende Beiträge leisten:
-Finanzkraftgruppe
-
-Hauptstrassen
-
-Verbindungsstrassen
+1. an Anlagen des Langsamverkehrs *
 
 1
+1)
 
-40%
-
-20%
-
-2
-
-45%
-
-25%
-
-3
-
-50%
-
-30%
-
-4
-
-55%
-
-35%
-
-5
-
-60%
-
-40%
-
-2
-
-Bei der Festsetzung des Beitrages für Gehweganlagen wird eine Breite von höchstens 2 m berücksichtigt. Ein Beitragsanspruch besteht nur für eine Strassenseite. Die
-Anlagen müssen der Entlastung der Kantonsstrasse dienen und in deren unmittelbaren Nähe liegen.
-3
-Überwiegt das Interesse des Kantons an der Realisierung einer Gehweganlage,
-kann die Regierung die Beiträge im Einzelfall angemessen erhöhen.
-4
-Erstellt der Kanton die Gehweganlagen, haben ihm die Gemeinden ihren Anteil zu
-entrichten.
-Art. 31
-2. an Radweganlagen
-1
-An die anrechenbaren Projektierungs-, Landerwerbs- und Baukosten von Radweganlagen, welche den kantonalen Vorgaben und Wegnetzen entsprechen, kann der
-Kanton folgende Beiträge leisten:
+…*
+SR 741.21
 
 9
 
 807.110
-Finanzkraftgruppe
+1bis
 
-Beitrag
-
-1
-
-40%
-
+An die anrechenbaren Projektierungs-, Landerwerbs- und Baukosten von neuen
+Rad- und Wanderweganlagen, welche den kantonalen Vorgaben und Wegnetzen entsprechen, kantonale Bedeutung aufweisen und vom Kanton genehmigt wurden, können folgende Beiträge geleistet werden: *
+a)
+30 bis 50 Prozent für Radweganlagen des Alltagsverkehrs;
+b)
+10 bis 30 Prozent für Radweganlagen des Freizeit- und Tourismusverkehrs sowie für Wanderwege.
 2
-
-45%
-
+An die anrechenbaren Kosten der Erstellung und Erhaltung der Signalisation von
+Anlagen des Langsamverkehrs (ohne Gehwege), welche den kantonalen Vorgaben
+und Wegnetzen entsprechen und vom Kanton genehmigt wurden, können Beiträge
+von bis zu 50 Prozent geleistet werden. *
 3
-
-50%
-
-4
-
-55%
-
-5
-
-60%
-
-2
-
-An die Kosten der Erstellung und Werterhaltung der Signalisation von Radwegund Bikeverbindungen sowie Routen anderer fahrzeugähnlicher Geräte, welche den
-kantonalen Vorgaben und Wegnetzen entsprechen, kann der Kanton Beiträge von
-50 Prozent leisten.
-3
-Überwiegt das Interesse des Kantons an der Realisierung beziehungsweise Signalisierung einer Strecke, kann die Regierung die Beiträge im Einzelfall erhöhen.
+…*
 4
 Erstellt der Kanton die Anlage beziehungsweise besorgt er die Signalisation, haben
 ihm die Gemeinden ihren Anteil zu entrichten.
-Art. 32
-3. an Wanderwege
-1
-An die Kosten der Erstellung und Werterhaltung der Signalisation von Wanderwegen, welche den kantonalen Vorgaben und Wegnetzen entsprechen, kann der Kanton
-Beiträge von 50 Prozent leisten.
-2
-Überwiegt das kantonale Interesse am Ausbau einer einzelnen Strecke, kann der
-Kanton auch Beiträge an die Projektierungs-, Landerwerbs- und Baukosten leisten. *
-3
-Private Fachorganisation für Wanderwege ist der Verein BAW Bündner Wanderwege. Seine Aufgaben und die Entschädigung werden mit einer Leistungsvereinbarung
-durch die Regierung geregelt.
+Art. 32 *
+
+…
+
 Art. 33
-4. an Haltebuchten
+2. an Haltebuchten *
 1
+…*
+1bis
 An die anrechenbaren Projektierungs-, Landerwerbs- und Baukosten von Haltebuchten des öffentlichen Verkehrs, welche die Gemeinden an Kantonsstrassen nach
-einem vom Departement genehmigten Projekt bauen, kann der Kanton folgende Beiträge leisten:
-Finanzkraftgruppe
-
-Hauptstrassen
-
-Verbindungsstrassen
-
-1
-
-40%
-
-20%
-
+einem vom Tiefbauamt genehmigten Projekt bauen, kann der Kanton Beiträge von
+30 Prozent leisten. *
 2
-
-45%
-
-25%
-
-3
-
-50%
-
-30%
-
-4
-
-55%
-
-35%
-
-10
-
-807.110
-Finanzkraftgruppe
-
-Hauptstrassen
-
-Verbindungsstrassen
-
-5
-
-60%
-
-40%
-
-2
-
 Werden subventionierte Haltebuchten innerhalb von 20 Jahren ihrem Zweck entfremdet, sind die Kantonsbeiträge zu erstatten.
 Art. 34
-5. an Abwasserleitungen
+3. an Abwasserleitungen *
 1
 An die anrechenbaren Projektierungs-, Landerwerbs- und Baukosten von Abwasserleitungen, welche von Gemeinden oder Korporationen gebaut werden und auch
-der Strassenentwässerung dienen, kann der Kanton Beiträge im Verhältnis des anfallenden Abwassers, höchstens aber von 20 Prozent ausrichten.
-Art. 35
-Beiträge der Gemeinden an Beläge innerorts
-1
-Die Gemeinden haben an die Kosten für den Bau und Unterhalt der Beläge von
-Kantonsstrassen innerorts folgende Beiträge zu leisten:
-Finanzkraftgruppe
-
-Hauptstrassen
-
-Verbindungsstrassen
-
-1
-
-60%
-
-70%
-
-2
-
-55%
-
-65%
-
-3
-
-50%
-
-60%
-
-4
-
-45%
-
-55%
-
-5
-
-40%
-
-50%
-
-2
-
-Für die Berechnung der Beiträge werden die Baukosten für die Planie, den Belag
-und die Berandungen sowie die Aufwendungen für die Projektierung und die Bauleitung berücksichtigt.
-3
-…*
+der Strassenentwässerung dienen, kann der Kanton Beiträge im Verhältnis des anfallenden Abwassers leisten. *
+Art. 35 *
 Art. 36
+
+…
 
 Gebühren
 1. für Strassenbeanspruchung
@@ -653,18 +520,17 @@ Unterirdische Leitungen
 1.
 Leitungen mit Strassenaufbruch bis 30 cm Ø: Grundgebühr Fr. 300.– /
 pro m' Fr. 3.–
+10
+
+807.110
 2.
+
 Leitungen mit Strassenaufbruch bis 50 cm Ø: Grundgebühr Fr. 500.– /
 pro m' Fr. 5.–
 3.
 Leitungen mit Strassenaufbruch über 50 cm Ø: Grundgebühr Fr. 800.– /
 pro m' Fr. 10.–
-
-11
-
-807.110
 4.
-
 durchgestossene Leitungen bis 50 cm Ø: Grundgebühr Fr. 250.– / pro
 m' Fr. 2.50
 5.
@@ -702,13 +568,10 @@ c)
 Seilbahnen: Grundgebühr Fr. 300.– / pro m' Fr. 10.–
 d)
 Geleiseanlagen: Grundgebühr Fr. 500.– / pro m' Fr. 200.–
-e)
-Einfriedungen auf dem Strassengrundstück: Grundgebühr: Fr. 300.– / pro m'
-Fr. 30.–
-f)
-Gerüste: Grundgebühr Fr. 100.–
-1.
-Stützen oder Schwellen: pro Stück Fr. 10.–
+e) * Einfriedungen auf dem Strassengrundstück: Grundgebühr: Fr. 300.– / pro m'
+Fr. 5.–
+f) * Gerüste / Bauinstallationen: Grundgebühr Fr. 100.–
+1. * Stützen oder Schwellen / Krane: pro m² Fr. 10.–
 g)
 Unter- und Überführungen (Strassen, Geleise, Skipisten und dergleichen):
 Grundgebühr Fr. 500.– / pro m' Fr. 100.–
@@ -731,18 +594,17 @@ Tankstellen
 neue Anlagen Fr. 800.– bis 1000.–
 2.
 Anpassung bestehender Anlagen Fr. 300.– bis 500.–
+11
+
+807.110
 c)
+
 Bebauter Raum innerhalb Baulinien oder Strassenabständen (Näherbauten)
 1.
 neue Bauten und Anlagen Fr. 300.– bis 1500.–
 2.
 Anpassung bestehender Bauten und Anlagen Fr. 200.– bis 1000.–
-
-12
-
-807.110
 2
-
 Für alle weiteren Bauten und Anlagen an Kantonsstrassen sind kostendeckende Gebühren zu erheben.
 3
 Für die Bewilligung von Strassenreklamen an Kantonsstrassen wird je Reklame
@@ -751,8 +613,7 @@ von der Art und Grösse sowie dem Zweck und der Dauer der Reklame.
 Art. 38
 3. für gesteigerten Gemeingebrauch
 1
-Für den Gemeingebrauch übersteigende Inanspruchnahmen von Kantonsstrassen
-werden folgende Gebühren erhoben:
+Für den Gemeingebrauch übersteigende Inanspruchnahmen von Strassengrundstücken und von Nebenanlagen der Nationalstrassen werden folgende Gebühren erhoben: *
 a)
 Benützung von Passstrassen mit Wintersperre
 1.
@@ -766,10 +627,13 @@ c)
 Leitungsanschlüsse an Strassenentwässerung Fr. 300.–
 d)
 Kabelrohranlagen ohne Strassenquerungen Fr. 300.– bis 500.–
+e) * Erstellen von Parkfeldern Fr. 100.–
+f) * Parkieren Fr. 0.– bis Fr. 4.– pro Stunde beziehungsweise Fr. 0.– bis Fr. 60.–
+pro Monat
 2
-Für alle weiteren, den Gemeingebrauch übersteigenden Nutzungen von Kantonsstrassen sind kostendeckende Gebühren zu erheben.
+Für alle weiteren, den Gemeingebrauch übersteigenden Nutzungen gemäss Absatz 1 sind kostendeckende Gebühren zu erheben. *
 Art. 39
-Gesuchsabweisung, Gebührenerlass
+4. bei Gesuchsabweisung, Gebührenerlass *
 1
 Wird ein Bewilligungsgesuch abgewiesen, kann eine Bearbeitungsgebühr von 50
 bis 200 Franken erhoben werden.
@@ -778,12 +642,14 @@ Die Bewilligungsbehörde kann die Gebühren gemäss den Artikeln 36 bis 38 im
 Einzelfall erlassen oder herabsetzen, falls sich die vollumfängliche oder teilweise
 Gebührenerhebung als unangemessen erweist.
 Art. 40
-Umgehung der Bewilligungspflicht
+5. bei nachträglicher Bewilligung *
 1
-Für die nachträgliche Bewilligung von Bauten und Anlagen, die unter Umgehung
-oder Nichtbeachtung der Bewilligungspflicht ausgeführt wurden, haben die säumigen Bewilligungsnehmer die ordentliche Gebühr und die zusätzlich entstandenen
-Kosten zu bezahlen.
+Für die nachträgliche Bewilligung von Bauten, Anlagen, Bepflanzungen und Reklamen, die unter Umgehung oder Nichtbeachtung der Bewilligungspflicht ausgeführt, erstellt oder angebracht wurden, haben die säumigen Bewilligungsnehmer die
+ordentliche Gebühr und die zusätzlich entstandenen Kosten zu bezahlen. *
 
+12
+
+807.110
 7. Schlussbestimmungen
 Art. 41
 Vollzug
@@ -794,9 +660,6 @@ den mit der Aufsicht und Projektierung sowie dem Bau und Unterhalt der
 Kantonsstrassen betrauten Organen des Kantons;
 b)
 den mit der Aufsicht und Sicherheit des Strassenverkehrs beauftragten Organen der Kantonspolizei und des Strassenverkehrsamtes;
-13
-
-807.110
 c)
 den zuständigen Organen der Gemeinden.
 2
@@ -812,7 +675,7 @@ b)
 die Gebührenordnung zum Strassengesetz vom 23. Dezember 19852);
 c)
 der Regierungsbeschluss vom 29. November 1999 über die Offenhaltung der
-Kantonsstrassen für den Motorfahrzeugverkehr im Winter3);
+Kantonsstrassen für den Motorfahrzeugverkehr im Winter 3);
 d)
 die Verordnung über die Strassenreklamen vom 5. Mai 19804);
 e)
@@ -834,8 +697,6 @@ Kraft treten7).
 6)
 7)
 
-14
-
 AGS 1985, 1465 und Änderungen gemäss Register Amtliche Gesetzessammlung
 AGS 1985, 1470 und AGS 1998, 4294
 AGS 1999, 4552
@@ -843,6 +704,8 @@ AGS 1980, 669, AGS 1996, 3750 und AGS 1998, 4295
 AGS 1990, 2386
 1. Januar 2006
 Diese Bestimmungen treten gleichzeitig mit den am 17. August 2005 geänderten Vorschriften der Signalisationsverordnung (SR 741.21) in Kraft.
+
+13
 
 807.110
 
@@ -853,6 +716,64 @@ Beschluss
 27.11.2007
 27.11.2007
 28.10.2008
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+
+14
 
 Inkrafttreten
 01.01.2006
@@ -860,6 +781,62 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -867,6 +844,62 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 35 Abs. 3
 Art. 32 Abs. 2
+Art. 1
+Art. 4a
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 5a
+Art. 5b
+Art. 9 Abs. 1
+Art. 10 Abs. 4
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 13
+Art. 13 Abs. 1
+Art. 14
+Art. 14 Abs. 3
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 4
+Art. 18 Abs. 2
+Art. 19
+Art. 20
+Art. 21
+Art. 21 Abs. 1, b)
+Art. 22
+Art. 23
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 26 Abs. 2, b)
+Titel 6.
+Art. 30
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 1bis
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 32
+Art. 33
+Art. 33 Abs. 1
+Art. 33 Abs. 1bis
+Art. 34
+Art. 34 Abs. 1
+Art. 35
+Art. 36 Abs. 1, e)
+Art. 36 Abs. 1, f)
+Art. 36 Abs. 1, f), 1.
+Art. 38 Abs. 1
+Art. 38 Abs. 1, e)
 
 Änderung
 Erstfassung
@@ -874,9 +907,156 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+
+807.110
+Beschluss
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Art. 38 Abs. 1, f)
+Art. 38 Abs. 2
+Art. 39
+Art. 40
+Art. 40 Abs. 1
+
+Änderung
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+
+AGS Fundstelle
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
 
 15
 
@@ -885,33 +1065,350 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 2
+Art. 4a
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5 Abs. 4
+Art. 5 Abs. 5
+Art. 5 Abs. 6
+Art. 5a
+Art. 5b
+Art. 9 Abs. 1
+Art. 10 Abs. 4
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 13
+Art. 13 Abs. 1
+Art. 14
+Art. 14 Abs. 3
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 4
+Art. 18 Abs. 2
+Art. 19
+Art. 20
+Art. 21
+Art. 21 Abs. 1, b)
+Art. 22
+Art. 23
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 26 Abs. 2, b)
+Titel 6.
+Art. 30
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 1bis
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 32
 Art. 32 Abs. 2
+Art. 33
+Art. 33 Abs. 1
+Art. 33 Abs. 1bis
+Art. 34
+Art. 34 Abs. 1
+Art. 35
 Art. 35 Abs. 3
+Art. 36 Abs. 1, e)
+Art. 36 Abs. 1, f)
+Art. 36 Abs. 1, f), 1.
+Art. 38 Abs. 1
+Art. 38 Abs. 1, e)
 
 16
 
 Beschluss
 20.12.2005
+07.12.2015
 27.11.2007
 27.11.2007
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 28.10.2008
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 27.11.2007
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
 
 Inkrafttreten
 01.01.2006
+01.01.2016
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+aufgehoben
 geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+
+807.110
+Element
+Art. 38 Abs. 1, f)
+Art. 38 Abs. 2
+Art. 39
+Art. 40
+Art. 40 Abs. 1
+
+Beschluss
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+07.12.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+
+AGS Fundstelle
+2015-047
+2015-047
+2015-047
+2015-047
+2015-047
+
+17
