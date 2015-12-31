@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "549.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/44125/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245018/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8197"
 format: "pdf"
 ---
@@ -13,23 +13,22 @@ format: "pdf"
 
 Ordinanza d'esecuzione della legge federale concernente
 l'aiuto alle vittime di reati (OE della LAV)
-del 1 ottobre 1993 (stato 1 dicembre 2012)
+del 1 ottobre 1993 (stato 1 gennaio 2016)
 
 emanata dal Gran Consiglio il 1° ottobre 19931)
 in base all'art. 15 cpv. 3 della costituzione cantonale2)
 Art. 1
 Consultori
 1
-Sono considerati consultori ai sensi della legge federale concernente l'aiuto alle vittime di reati gli uffici regionali del servizio sociale. In caso di necessità il Governo
-può riconoscere quali consultori altre istituzioni.
+È considerato consultorio ai sensi della legge federale concernente l'aiuto alle vittime di reati l'ufficio di consulenza per l'aiuto alle vittime dell'Ufficio cantonale del
+servizio sociale. In caso di necessità il Governo può riconoscere quali consultori altre istituzioni. *
 2
-Se necessario, i consultori sono autorizzati a ricorrere all'aiuto di altre istituzioni o
-persone.
+Se necessario, il consultorio è autorizzato a ricorrere all'aiuto di altre istituzioni o
+persone. *
 3
-I consultori a cui si rivolgono le vittime di un reato sono obbligati alla consulenza e
-assistenza e ne sono responsabili anche se collaborano con altri istituti o persone.
+Il consultorio è obbligato alla consulenza e assistenza e ne rimane responsabile anche se collabora con altri istituti o persone. *
 4
-Il Gran Consiglio fissa nel preventivo il credito necessario per i consultori. *
+…*
 Art. 2
 Indennizzo e riparazione morale, competenza
 1
@@ -50,8 +49,8 @@ di prova devono essere prodotti, per quanto in possesso della vittima.
 2)
 
 M 11 mag. 1993; 145; PGC 1993/94, 388
-La nuova Costituzione non contiene una corrispondente norma di delega (cfr. art. 103 cpv. 1
-e 2 Cost. cant.); CSC 110.100
+La nuova Costituzione non contiene una corrispondente norma di delega (cfr.
+art. 103 cpv. 1 e 2 Cost. cant.); CSC 110.100
 
 * Tabelle con le modifiche in fondo all'atto normativo
 
@@ -62,9 +61,9 @@ Art. 4
 Accertamento della fattispecie
 1
 Per accertare la fattispecie l'Ufficio può interpellare i partecipanti e persone tenute
-a dare informazioni, far capo ad atti ufficiali, documenti ed esperti, come pure effet tuare altre indagini opportune.
+a dare informazioni, far capo ad atti ufficiali, documenti ed esperti, come pure effettuare altre indagini opportune.
 2
-Se questi mezzi d'istruzione non bastano a chiarire la fattispecie, possono essere in terrogati d'ufficio o su proposta dei testimoni. Le disposizioni del codice di procedura civile ) sulla prova testimoniale vengono applicate per analogia.
+Se questi mezzi d'istruzione non bastano a chiarire la fattispecie, possono essere interrogati d'ufficio o su proposta dei testimoni. Le disposizioni del codice di procedura civile ) sulla prova testimoniale vengono applicate per analogia.
 3
 La vittima è obbligata a collaborare all'accertamento della fattispecie.
 4
@@ -92,19 +91,19 @@ Se viene fornito un indennizzo o una riparazione morale, l'Ufficio fa valere le 
 Art. 8
 Uso a favore della vittima
 1
-Per la decisione ai sensi dell'articolo 73 capoverso 3 CP1) è competente quel giudice che per ultimo ha giudicato l'affare penale. *
+Per la decisione ai sensi dell'articolo 73 capoverso 3 CP3) è competente quel giudice che per ultimo ha giudicato l'affare penale. *
 2
-La procedura si conforma per analogia alle disposizioni del codice di procedura civile2) concernenti la procedura sommaria.
+La procedura si conforma per analogia alle disposizioni del codice di procedura civile4) concernenti la procedura sommaria.
 3
 Contro questa decisione la vittima può fare appello ai sensi delle disposizioni del
-Codice di procedura penale3). *
+Codice di procedura penale5). *
 Art. 9
 Entrata in vigore
 1
 La presente ordinanza entra in vigore con effetto retroattivo il 1° gennaio 1993.
-1)
-2)
 3)
+4)
+5)
 
 2
 
@@ -123,6 +122,10 @@ Decisione
 16.06.2010
 16.06.2010
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Entrata in vigore
 01.01.1993
@@ -132,6 +135,10 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -140,6 +147,10 @@ Art. 6 cpv. 2
 Art. 7 cpv. 2
 Art. 8 cpv. 1
 Art. 8 cpv. 3
+Art. 1 cpv. 4
+Art. 1 cpv. 1
+Art. 1 cpv. 2
+Art. 1 cpv. 3
 Art. 1 cpv. 4
 
 Cambiamento
@@ -150,6 +161,10 @@ abrogazione
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+abrogazione
 
 Rimando AGS
 2006, 5019
@@ -157,7 +172,10 @@ Rimando AGS
 2006, 4266
 2010, 4806
 2010, 4806
--
+2014-029
+2014-029
+2014-029
+2014-029
 
 3
 
@@ -166,6 +184,10 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
+Art. 1 cpv. 2
+Art. 1 cpv. 3
+Art. 1 cpv. 4
 Art. 1 cpv. 4
 Art. 6 cpv. 1
 Art. 6 cpv. 2
@@ -177,7 +199,11 @@ Art. 8 cpv. 3
 
 Decisione
 01.10.1993
+18.11.2014
+18.11.2014
+18.11.2014
 19.10.2011
+18.11.2014
 15.06.2006
 15.06.2006
 15.06.2006
@@ -186,7 +212,11 @@ Decisione
 
 Entrata in vigore
 01.01.1993
+01.01.2016
+01.01.2016
+01.01.2016
 01.12.2012
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -197,12 +227,20 @@ Cambiamento
 prima versione
 modifica
 modifica
+modifica
+modifica
+abrogazione
+modifica
 abrogazione
 abrogazione
 modifica
 modifica
 
 Rimando AGS
+2014-029
+2014-029
+2014-029
+2014-029
 2006, 5019
 2006, 5019
 2006, 4266

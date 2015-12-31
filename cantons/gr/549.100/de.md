@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "549.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/44125/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8197"
 format: "pdf"
 ---
@@ -13,26 +13,23 @@ format: "pdf"
 
 Vollziehungsverordnung zum Bundesgesetz über die Hilfe
 an Opfer von Straftaten (VVzOHG)
-Vom 1. Oktober 1993 (Stand 1. Dezember 2012)
+Vom 1. Oktober 1993 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 15 Abs. 3 der Kantonsverfassung1)
 vom Grossen Rat erlassen am 1. Oktober 19932)
 Art. 1
 Beratungsstelle
 1
-Beratungsstellen im Sinne der Bundesgesetzgebung über die Hilfe an Opfer von
-Straftaten sind die regionalen Sozialdienste. Die Regierung kann bei Bedarf weitere
-Institutionen als Beratungsstellen anerkennen.
+Beratungsstelle im Sinne der Bundesgesetzgebung über die Hilfe an Opfer von
+Straftaten ist die Opferhilfe-Beratungsstelle des kantonalen Sozialamtes. Die Regierung kann bei Bedarf weitere Institutionen als Beratungsstellen anerkennen. *
 2
-Sofern erforderlich, sind die Beratungsstellen ermächtigt, andere Institutionen oder
-Personen beizuziehen.
+Sofern erforderlich, ist die Beratungsstelle ermächtigt, andere Institutionen oder
+Personen beizuziehen. *
 3
-Die vom Opfer einer Straftat angesprochenen Beratungsstellen sind zur Beratung
-und Hilfeleistung verpflichtet und bleiben dafür verantwortlich, auch wenn sie mit
-anderen Institutionen oder Personen zusammenarbeiten.
+Die Beratungsstelle ist zur Beratung und Hilfeleistung verpflichtet und bleibt dafür
+verantwortlich, auch wenn sie mit anderen Institutionen oder Personen zusammenarbeitet. *
 4
-Der Grosse Rat legt den für die Beratungsstellen erforderlichen Kredit im Budget
-fest. *
+…*
 Art. 2
 Entschädigung und Genugtuung, Zuständigkeit
 1
@@ -68,7 +65,7 @@ befragen, amtliche Akten, Urkunden und Sachverständige beiziehen sowie andere
 zweckmässige Erhebungen vornehmen.
 2
 Reichen diese Untersuchungsmittel zur Abklärung des Sachverhaltes nicht aus,
-können von Amtes wegen oder auf Antrag Zeugen einvernommen Werden. Die Bestimmungen der Zivilprozessordnung1) über den Zeugenbeweis finden sinngemäss
+können von Amtes wegen oder auf Antrag Zeugen einvernommen Werden. Die Bestimmungen der Zivilprozessordnung3) über den Zeugenbeweis finden sinngemäss
 Anwendung.
 3
 Das Opfer ist verpflichtet, an der Feststellung des Sachverhaltes mitzuwirken.
@@ -77,7 +74,7 @@ Das Amt ist an Begehren zur Ermittlung des Sachverhaltes nicht gebunden.
 Art. 5
 Verfahren
 1
-Das Amt entscheidet aufgrund des Gesuches des Opfers, der Akten des Strafverfah rens und seiner eigenen Abklärungen.
+Das Amt entscheidet aufgrund des Gesuches des Opfers, der Akten des Strafverfahrens und seiner eigenen Abklärungen.
 2
 Die Gesuche sind möglichst rasch zu beurteilen.
 Art. 6
@@ -91,24 +88,23 @@ Dieses überprüft die angefochtene Verfügung frei. *
 Art. 7
 Ansprüche gegenüber dem Täter
 1
-Wird eine Entschädigung oder Genugtuung geleistet, macht das Amt die Ansprüche
-des Kantons gegenüber dem Täter geltend.
+Wird eine Entschädigung oder Genugtuung geleistet, macht das Amt die Ansprüche des Kantons gegenüber dem Täter geltend.
 2
 …*
 Art. 8
 Verwendung zugunsten des Geschädigten
 1
-Für den Entscheid gemäss Artikel 73 Absatz 3 StGB2) ist der Richter zuständig, der
+Für den Entscheid gemäss Artikel 73 Absatz 3 StGB4) ist der Richter zuständig, der
 die Strafsache zuletzt beurteilt hat. *
 2
-Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Zivilprozess ordnung3) über das summarische Verfahren.
+Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Zivilprozessordnung5) über das summarische Verfahren.
 3
-Gegen diesen Entscheid steht dem Geschädigten die Berufung gemäss den Bestimmungen der Strafprozessordnung4) offen. *
+Gegen diesen Entscheid steht dem Geschädigten die Berufung gemäss den Bestimmungen der Strafprozessordnung6) offen. *
 
-1)
-2)
 3)
 4)
+5)
+6)
 
 2
 
@@ -136,6 +132,10 @@ Beschluss
 16.06.2010
 16.06.2010
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 4
 
@@ -147,6 +147,10 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -155,6 +159,10 @@ Art. 6 Abs. 2
 Art. 7 Abs. 2
 Art. 8 Abs. 1
 Art. 8 Abs. 3
+Art. 1 Abs. 4
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
 Art. 1 Abs. 4
 
 Änderung
@@ -165,6 +173,10 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
 2006, 5019
@@ -172,13 +184,20 @@ AGS Fundstelle
 2006, 4266
 2010, 4806
 2010, 4806
--
+2014-029
+2014-029
+2014-029
+2014-029
 
 549.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
 Art. 1 Abs. 4
 Art. 6 Abs. 1
 Art. 6 Abs. 2
@@ -188,7 +207,11 @@ Art. 8 Abs. 3
 
 Beschluss
 01.10.1993
+18.11.2014
+18.11.2014
+18.11.2014
 19.10.2011
+18.11.2014
 15.06.2006
 15.06.2006
 15.06.2006
@@ -197,7 +220,11 @@ Beschluss
 
 Inkrafttreten
 01.01.1993
+01.01.2016
+01.01.2016
+01.01.2016
 01.12.2012
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -208,12 +235,20 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 
 AGS Fundstelle
+2014-029
+2014-029
+2014-029
+2014-029
 2006, 5019
 2006, 5019
 2006, 4266
