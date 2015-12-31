@@ -5,288 +5,186 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/470"
 title: "Ordonnance du 29 juin 2011 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du trafic aérien (OMinTA)"
 short: "OMinTA"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-470-20110801-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-470-20160101-fr-xml-10.xml"
+format: "akn"
 ---
 
 725.116.22
-Ordonnance
-concernant l’utilisation de l’impôt sur
-les huiles minérales à affectation obligatoire en faveur
-de mesures dans le domaine du trafic aérien
+
+Ordonnance <br>concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du trafic aérien
+
 (OMinTA)
-du 29 juin 2011 (Etat le 1er août 2011)
+
+du 29 juin 2011 (État le 1<sup>er</sup> janvier 2016)
 
 Le Conseil fédéral suisse,
-vu les art. 37a, al. 2, 37b, al. 3, et 37c, al. 2, de la loi fédérale du 22 mars 1985
-concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-(LUMin)1,
+
+vu les art. 37*a*, al. 2, 37*b*, al. 3, et 37*c*, al. 2, de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Généralités
 
-Généralités
+###### Art. 1[^2] Objet et champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance règle l’octroi de contributions aux mesures visées à l’art. 37*a*, al. 1, LUMin.
 
-Objet
+<sup>2</sup>
 
-La présente ordonnance règle la répartition et l’octroi de contributions aux mesures
-visées à l’art. 37a, al. 1, LUMin.
-Art. 2
+Les articles 6, 7, 8, 9, 10, al. 1, 3 et 4, ne s’appliquent pas:
 
-Applicabilité de la loi sur les subventions
+- a. aux contributions pour les formations telles qu’elles sont prévues par l’ordonnance du 1<sup>er</sup> juillet 2015 sur les aides financières à la formation aéronautique (OAFA)[^3];
+- b. aux aides financières versées par la Confédération conformément aux art. 29 et 30 de l’ordonnance du 18 décembre 1995 sur le service de la navigation aérienne[^4] pour le contrôle d’approche et de départ assuré sur les aérodromes régionaux.
 
-La loi du 5 octobre 1990 sur les subventions2 est applicable.
+###### Art. 2 Applicabilité de la loi sur les subventions
 
-Section 2
+La loi du 5 octobre 1990 sur les subventions[^5] est applicable.
 
-Clé de répartition et montant des contributions
+# Section 2 Clé de répartition et montant des contributions
 
-Art. 3
+###### Art. 3 Clé de répartition
 
-Clé de répartition
+<sup>1</sup> La période durant laquelle la clé de répartition visée à l’art. 37*a* LUMin doit être respectée est de douze ans.[^6]
 
-1 La période durant laquelle la clé de répartition visée à l’art. 37a LUMin doit être
+<sup>2</sup>
 
-respectée est de huit ans.
-2 L’Office fédéral de l’aviation civile (OFAC) peut provisoirement déroger à la clé
-de répartition:
+L’Office fédéral de l’aviation civile (OFAC) peut provisoirement déroger à la clé de répartition:
 
-a.
+- a. pour soutenir les innovations importantes, en particulier juridiques et technologiques, dans les trois secteurs d’activité;
+- b. en cas d’événements extraordinaires qui réclament des mesures immédiates de sécurité, de sûreté ou environnementales dans le domaine du trafic aérien.
 
-pour soutenir les innovations importantes, en particulier juridiques et technologiques, dans les trois secteurs d’activité;
+<sup>3</sup> En cas de dérogation à la clé de répartition, celle-ci doit néanmoins être respectée sur la période prévue à l’al. 1.
 
-b.
+###### Art. 4 Exigences fondamentales auxquelles doivent satisfaire les mesures
 
-en cas d’événements extraordinaires qui réclament des mesures immédiates
-de sécurité, de sûreté ou environnementales dans le domaine du trafic aérien.
+<sup>1</sup> L’OFAC ne peut octroyer des contributions qu’aux mesures adéquates et efficaces visées aux art. 37*d* à 37*f* LUMin.
 
-RO 2011 3473
-1
-RS 725.116.2
-2
-RS 616.1
+<sup>2</sup> Il octroie les contributions selon un programme pluriannuel.
 
-1
+<sup>3</sup> Les mesures visées aux art. 37*d* à 37*f* LUMin déploient leurs effets ou démontrent leur utilité en Suisse.[^7]
 
-725.116.22
+###### Art. 5 Programme pluriannuel
 
-Travaux publics
+<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication définit le programme pluriannuel en accord avec le Département fédéral des finances et après avoir entendu les milieux intéressés. Le programme comprend une planification financière à moyen terme et établit les priorités selon l’art. 37*a*, al. 3, LUMin.
 
-3 En cas de dérogation à la clé de répartition, celle-ci doit néanmoins être respectée
+<sup>2</sup> Le programme pluriannuel fixe pour le calcul des contributions aux mesures visées aux art. 37*d*, 37*e* et 37*f*, let. b à e, LUMin des taux maximums compris entre 40 et 80 % des frais imputables, dans la mesure où le taux maximal prévu à l’art. 4, al. 1, OAFA[^8] n’est pas applicable aux cas visés à l’art. 37*f*, let. e, LUMin.[^9]
 
-sur la période prévue à l’al. 1.
-Art. 4
+<sup>3</sup> La durée d’un programme pluriannuel est de quatre ans.
 
-Exigences fondamentales auxquelles doivent satisfaire les mesures
+###### Art. 6 Frais imputables
 
-1 L’OFAC ne peut octroyer des contributions qu’aux mesures adéquates et efficaces
+<sup>1</sup>
 
-visées aux art. 37d à 37f LUMin.
-2 Il octroie les contributions selon un programme pluriannuel.
-3 Les mesures visées aux art. 37d à 37f LUMin déploient leurs effets ou démontrent
+Ne sont en particulier pas imputables en tant que frais afférents à une mesure:
 
-leur utilité en Suisse.3
-Art. 5
+- a. les émoluments et autres taxes versés à des autorités;
+- b. les frais d’acquisition et les intérêts du capital.
 
-Programme pluriannuel
+<sup>2</sup> Le requérant doit justifier les frais. Si les frais afférents à des mesures récurrentes restent plus ou moins constants, les frais imputables peuvent être déterminés empiriquement.
 
-1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+###### Art. 7 Calcul des contributions
 
-communication définit le programme pluriannuel en accord avec le Département
-fédéral des finances et après avoir entendu les milieux intéressés. Le programme
-comprend une planification financière à moyen terme et établit les priorités selon
-l’art. 37a, al. 3, LUMin.
-2 Le programme pluriannuel fixe pour le calcul des contributions aux mesures visées
+<sup>1</sup>
 
-aux art. 37d, 37e et 37f, let. b à d, LUMin des taux maximums compris entre 40 et
-80 % des frais imputables.
-3 La durée d’un programme pluriannuel est de quatre ans.
+Le montant des contributions est fonction:
 
-Art. 6
+- a. de l’utilité de la mesure par rapport à l’objectif du domaine concerné;
+- b. de la capacité économique du requérant;
+- c. de l’intérêt propre du requérant.
 
-Frais imputables
+<sup>2</sup> Les contributions sont octroyées pour une année civile.
 
-1 Ne sont en particulier pas imputables en tant que frais afférents à une mesure:
+<sup>3</sup> Dans le cas de mesures qui s’étendent sur plus d’une année civile, des contributions partielles sont définies pour chaque année civile.
 
-a.
+# Section 3 Procédure
 
-les émoluments et autres taxes versés à des autorités;
+###### Art. 8[^10] Demande de contribution
 
-b.
+<sup>1</sup> La demande de contribution est adressée à l’OFAC au moyen d’un formulaire de demande. L’OFAC fournit le formulaire de demande.
 
-les frais d’acquisition et les intérêts du capital.
+<sup>2</sup>
 
-2 Le requérant doit justifier les frais. Si les frais afférents à des mesures récurrentes
+La demande de contribution doit mentionner:
 
-restent plus ou moins constants, les frais imputables peuvent être déterminés empiriquement.
-Art. 7
+- a. le nom et l’adresse du requérant ou la désignation de l’entreprise requérante et de son siège;
+- b. les informations relatives à la capacité économique et financière du requérant;
+- c. la description de la mesure et de son efficacité;
+- d. la description de l’intérêt propre du requérant à la mise en œuvre de la mesure;
+- e. le montant de la contribution demandée;
+- f. la liste détaillée des coûts;
+- g. la preuve des prestations propres et des prestations de tiers;
+- h. les autres sources de financement et prestations de tiers;
+- i. le début et la fin de la mesure;
+- j. dans le cas de requérants qui ont leur domicile ou leur siège à l’étranger: un document équivalent à l’extrait du registre du commerce suisse;
+- k. dans le cas de sociétés qui ne sont pas inscrites au registre du commerce: les statuts;
+- l. l’attestation de l’office des poursuites;
+- m. la signature du requérant.
 
-Calcul des contributions
+<sup>3</sup> L’OFAC peut demander des documents supplémentaires.
 
-1 Le montant des contributions est fonction:
+<sup>4</sup> La demande de contribution pour l’année suivante doit être déposée le 30 novembre au plus tard. Les contributions pour des mesures pluriannuelles telles que celles visées à l’art. 7, al. 3, qui ont déjà été établies ne doivent pas faire l’objet chaque année d’une demande.
 
-a.
+<sup>5</sup> Si une mesure pour laquelle une contribution a déjà été demandée ou allouée est sensiblement modifiée, les modifications doivent être communiquées à l’OFAC.
 
-de l’utilité de la mesure par rapport à l’objectif du domaine concerné;
+###### Art. 9 Ordre de priorité
 
-b.
+<sup>1</sup> Si le montant total des demandes qui remplissent les exigences fixées aux art. 4 et 8 excède les fonds disponibles pour l’année civile, l’OFAC établit un ordre de priorité sur la base du programme pluriannuel.
 
-de la capacité économique du requérant;
+<sup>2</sup> Il porte l’ordre de priorité à la connaissance des milieux intéressés.
 
-c.
+###### Art. 10 Décision d’allocation de la contribution
 
-de l’intérêt propre du requérant.
+<sup>1</sup> L’OFAC statue sur la demande de contribution par voie de décision.
 
-2 Les contributions sont octroyées pour une année civile.
-3 Dans le cas de mesures qui s’étendent sur plus d’une année civile, des contribu-
+<sup>2</sup> Si la contribution demandée excède cinq millions de francs, l’OFAC statue en accord avec l’Administration fédérale des finances.[^11]
 
-tions partielles sont définies pour chaque année civile.
-3
+<sup>3</sup>
 
-2
+La décision précise:
 
-RO 2011 6549
+- a. la mesure;
+- b. les frais imputables;
+- c. le montant alloué et, lorsque le versement est étalé sur plus d’une année civile, les contributions partielles et le montant total;
+- d.[^12] les conditions et obligations applicables au versement de la contribution, notamment les délais impartis pour commencer et pour achever la réalisation de la mesure;
+- e. la date du versement de la contribution.
 
-Utilisation de l’impôt sur les huiles minérales à affectation obligatoire
-en faveur de mesures dans le domaine du trafic aérien
+<sup>4</sup> Si la réalisation de la mesure ne commence pas ou ne peut s’achever dans les délais fixés par la décision d’allocation, l’OFAC révoque l’allocation de la contribution.[^13]
 
-Section 3
+###### Art. 11 Versement
 
-Procédure
+<sup>1</sup> L’OFAC ordonne le versement des contributions.
 
-Art. 8
+<sup>2</sup> Dans le cas des mesures dont la réalisation s’étend sur plus d’une année civile, un montant partiel correspondant est versé chaque année.
 
-Demande de contribution
+# Section 4 Dispositions finales
 
-725.116.22
+###### Art. 12 Modification du droit en vigueur
 
-1 La demande de contribution signée par le requérant est adressée à l’OFAC en deux
+...[^14]
 
-exemplaires.
-2 Elle doit mentionner:
+###### Art. 13[^15] Dispositions transitoires
 
-a.
+<sup>1</sup> La première période durant laquelle la clé de répartition doit être respectée (art. 3) commence le 1<sup>er</sup> janvier 2012.
 
-le nom et l’adresse du requérant ou la désignation de l’entreprise requérante
-et de son siège;
+<sup>2</sup> En accord avec le Département fédéral des finances, le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut proroger de six ans au plus la durée du programme pluriannuel qui est en cours au moment de l’entrée en vigueur de la modification du 18 novembre 2015.
 
-b.
+###### Art. 14 Entrée en vigueur
 
-la description de la mesure;
+La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2011.
 
-c.
-
-la liste détaillée des coûts;
-
-d.
-
-le montant de la contribution demandée;
-
-e.
-
-la preuve de la mise de fonds propres;
-
-f.
-
-les autres sources de financement ou prestations de tiers;
-
-g.
-
-le début et la fin de la mesure.
-
-3 L’OFAC peut requérir la production de documents supplémentaires.
-4 La demande de contribution pour l’année en cours doit être déposée avant la fin
-
-mars. Les contributions à des mesures pluriannuelles telles que celles visées à
-l’art. 7, al. 4, qui ont déjà été établies ne doivent pas faire l’objet chaque année d’une
-demande.
-5 Une nouvelle demande doit être adressée à l’OFAC en cas de modification sensible
-
-d’une mesure pour laquelle une contribution a été demandée ou allouée.
-Art. 9
-
-Ordre de priorité
-
-1 Si le montant total des demandes qui remplissent les exigences fixées aux art. 4 et
-
-8 excède les fonds disponibles pour l’année civile, l’OFAC établit un ordre de
-priorité sur la base du programme pluriannuel.
-2 Il porte l’ordre de priorité à la connaissance des milieux intéressés.
-
-Art. 10
-
-Décision d’allocation de la contribution
-
-1 L’OFAC statue sur la demande de contribution par voie de décision.
-2 Si la contribution demandée excède trois millions de francs, l’OFAC statue en
-
-accord avec l’Administration fédérale des finances.
-3 La décision précise:
-
-a.
-
-la mesure;
-
-b.
-
-les frais imputables;
-
-c.
-
-le montant alloué et, lorsque le versement est étalé sur plus d’une année
-civile, les contributions partielles et le montant total;
-3
-
-725.116.22
-
-Travaux publics
-
-d.
-
-les conditions et obligations applicables au versement de la contribution,
-notamment le délai jusqu’au début de la réalisation de la mesure;
-
-e.
-
-la date du versement de la contribution.
-
-4 L’allocation de la contribution devient caduque si la réalisation de la mesure ne
-
-commence pas dans le délai fixé dans la décision d’allocation.
-Art. 11
-
-Versement
-
-1 L’OFAC ordonne le versement des contributions.
-2 Dans le cas des mesures dont la réalisation s’étend sur plus d’une année civile, un
-
-montant partiel correspondant est versé chaque année.
-
-Section 4
-
-Dispositions finales
-
-Art. 12
-
-Modification du droit en vigueur
-
-...4
-Art. 13
-
-Disposition transitoire
-
-La première période de huit ans durant laquelle la clé de répartition doit être respectée (art. 3) commence le 1er janvier 2012.
-Art. 14
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 2011.
-
-4
-
-4
-
-La mod. peut être consultée au RO 2011 3473.
+[^1]: RS 725.116.2
+[^2]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^3]: RS 748.03
+[^4]: RS 748.132.1
+[^5]: RS 616.1
+[^6]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^7]: RO 2011 6549
+[^8]: RS 748.03; RO 2015 2479
+[^9]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).
+[^14]: La mod. peut être consultée au RO 2011 3473.
+[^15]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4941).

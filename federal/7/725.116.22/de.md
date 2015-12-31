@@ -5,269 +5,185 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/470"
 title: "Verordnung vom 29. Juni 2011 über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr (MinLV)"
 short: "MinLV"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-470-20110801-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2011-470-20160101-de-xml-10.xml"
+format: "akn"
 ---
 
 725.116.22
-Verordnung
-über die Verwendung der zweckgebundenen
-Mineralölsteuer für Massnahmen im Luftverkehr
+
+Verordnung <br>über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr
+
 (MinLV)
-vom 29. Juni 2011 (Stand am 1. August 2011)
+
+vom 29. Juni 2011 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 37a Absatz 2, 37b Absatz 3 und 37c Absatz 2 des
-Bundesgesetzes vom 22. März 19851 über die Verwendung der zweckgebundenen
-Mineralölsteuer (MinVG),
+
+gestützt auf die Artikel 37*a* Absatz 2, 37*b* Absatz 3 und 37*c* Absatz 2 des Bundesgesetzes vom 22. März 1985[^1] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG),
+
 verordnet:
 
-1. Abschnitt: Allgemeines
-Art. 1
+# 1. Abschnitt: Allgemeines
 
-Gegenstand
+###### Art. 1[^2] Gegenstand und Geltungsbereich
 
-Diese Verordnung regelt die Verteilung und Gewährung von Beiträgen an die Massnahmen nach Artikel 37a Absatz 1 MinVG.
-Art. 2
+<sup>1</sup> Diese Verordnung regelt die Gewährung von Beiträgen an die Massnahmen nach Artikel 37*a* Absatz 1 MinVG.
 
-Anwendbarkeit des Subventionsgesetzes
+<sup>2</sup>
 
-Das Subventionsgesetz vom 5. Oktober 19902 ist anwendbar.
+Die Artikel 6, 7, 8, 9, 10 Absätze 1, 3 und 4 gelten nicht für:
 
-2. Abschnitt: Verteilschlüssel und Höhe der Beiträge
-Art. 3
+- a. die Beiträge an Ausbildungen nach der Verordnung vom 1. Juli 2015[^3] über die Finanzhilfen für Ausbildungen im Bereich der Luftfahrt (VFAL);
+- b. die Beiträge des Bundes für die An- und Abflugsicherung auf Regionalflugplätzen nach den Artikeln 29 und 30 der Verordnung vom 18. Dezember 1995[^4] über den Flugsicherungsdienst.
 
-Verteilschlüssel
+###### Art. 2 Anwendbarkeit des Subventionsgesetzes
 
-1 Der Zeitraum zur Einhaltung des Verteilschlüssels nach Artikel 37a MinVG be-
+Das Subventionsgesetz vom 5. Oktober 1990[^5] ist anwendbar.
 
-trägt acht Jahre.
-2 Das
+# 2. Abschnitt: Verteilschlüssel und Höhe der Beiträge
 
-Bundesamt für Zivilluftfahrt (BAZL) kann vom Verteilschlüssel vorübergehend abweichen:
-a.
+###### Art. 3 Verteilschlüssel
 
-zur Unterstützung von wichtigen, insbesondere rechtlichen und technologischen, Entwicklungen innerhalb der drei Aufgabenbereiche;
+<sup>1</sup> Der Zeitraum zur Einhaltung des Verteilschlüssels nach Artikel 37*a* MinVG beträgt 12 Jahre.[^6]
 
-b.
+<sup>2</sup>
 
-bei ausserordentlichen Ereignissen, die sofortige Sicherheits- und Umweltschutzmassnahmen im Bereich der Luftfahrt nötig machen.
+Das Bundesamt für Zivilluftfahrt (BAZL) kann vom Verteilschlüssel vorübergehend abweichen:
 
-3 Wird vom Verteilschlüssel abgewichen, so muss sichergestellt werden, dass der
+- a. zur Unterstützung von wichtigen, insbesondere rechtlichen und technologischen, Entwicklungen innerhalb der drei Aufgabenbereiche;
+- b. bei ausserordentlichen Ereignissen, die sofortige Sicherheits- und Umweltschutzmassnahmen im Bereich der Luftfahrt nötig machen.
 
-Verteilschlüssel über den Zeitraum nach Absatz 1 eingehalten wird.
-AS 2011 3473
-1
-SR 725.116.2
-2
-SR 616.1
+<sup>3</sup> Wird vom Verteilschlüssel abgewichen, so muss sichergestellt werden, dass der Verteilschlüssel über den Zeitraum nach Absatz 1 eingehalten wird.
 
-1
+###### Art. 4 Grundanforderungen an Massnahmen
 
-725.116.22
-Art. 4
+<sup>1</sup> Das BAZL kann Beiträge nur für zweckmässige und wirksame Massnahmen nach den Artikeln 37*d*–37*f* MinVG gewähren.
 
-Öffentliche Werke
+<sup>2</sup> Es gewährt die Beiträge aufgrund eines Mehrjahresprogramms.
 
-Grundanforderungen an Massnahmen
+<sup>3</sup> Die Massnahmen nach den Artikeln 37*d*–37*f* MinVG müssen ihre Wirkung oder ihren Nutzen in der Schweiz erzielen.
 
-1 Das BAZL kann Beiträge nur für zweckmässige und wirksame Massnahmen nach
+###### Art. 5 Mehrjahresprogramm
 
-den Artikeln 37d–37f MinVG gewähren.
-2 Es gewährt die Beiträge aufgrund eines Mehrjahresprogramms.
-3 Die Massnahmen nach den Artikeln 37d–37f MinVG müssen ihre Wirkung oder
+<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation legt im Einvernehmen mit dem Eidgenössischen Finanzdepartement und nach Anhörung der interessierten Kreise das Mehrjahresprogramm fest. Dieses enthält eine mittelfristige Finanzplanung und legt die Schwerpunkte nach Artikel 37*a* Absatz 3 MinVG fest.
 
-ihren Nutzen in der Schweiz erzielen.
-Art. 5
+<sup>2</sup> Das Mehrjahresprogramm legt für die Bemessung der Beiträge an Massnahmen nach den Artikeln 37*d*, 37*e* und 37*f* Buchstaben b–e MinVG Höchstsätze zwischen 40 und 80 Prozent der anrechenbaren Kosten fest, soweit der Höchstsatz nach Artikel 4 Absatz 1 VFAL[^7] auf die Beiträge nach Artikel 37*f* Buchstabe e MinVG nicht anwendbar ist.[^8]
 
-Mehrjahresprogramm
+<sup>3</sup> Die Dauer eines Mehrjahresprogramms beträgt vier Jahre.
 
-1 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
+###### Art. 6 Anrechenbare Kosten
 
-tion legt im Einvernehmen mit dem Eidgenössischen Finanzdepartement und nach
-Anhörung der interessierten Kreise das Mehrjahresprogramm fest. Dieses enthält
-eine mittelfristige Finanzplanung und legt die Schwerpunkte nach Artikel 37a Absatz 3 MinVG fest.
-2 Das Mehrjahresprogramm legt für die Bemessung der Beiträge an Massnahmen
+<sup>1</sup>
 
-nach den Artikeln 37d, 37e und 37f Buchstaben b–d MinVG Höchstsätze zwischen
-40 und 80 Prozent der anrechenbaren Kosten fest.
-3 Die Dauer eines Mehrjahresprogramms beträgt vier Jahre.
+Nicht als Kosten einer Massnahme anrechenbar sind insbesondere:
 
-Art. 6
+- a. Gebühren und andere Abgaben an Behörden;
+- b. Kosten der Beschaffung und Verzinsung von Kapital.
 
-Anrechenbare Kosten
+<sup>2</sup> Der Gesuchsteller muss die Kosten belegen. Fallen für wiederkehrende Massnahmen jeweils ungefähr gleich hohe Kosten an, so können die anrechenbaren Kosten aufgrund von Erfahrungswerten bestimmt werden.
 
-1 Nicht als Kosten einer Massnahme anrechenbar sind insbesondere:
+###### Art. 7 Bemessung der Beiträge
 
-a.
+<sup>1</sup>
 
-Gebühren und andere Abgaben an Behörden;
+Die Höhe der einzelnen Beiträge bemisst sich nach:
 
-b.
+- a. dem Nutzen der Massnahme in Bezug auf das Ziel des betreffenden Massnahmenbereichs;
+- b. der wirtschaftlichen Leistungsfähigkeit des Gesuchstellers;
+- c. dem Eigeninteresse des Gesuchstellers.
 
-Kosten der Beschaffung und Verzinsung von Kapital.
+<sup>2</sup> Beiträge werden jeweils für ein Kalenderjahr gewährt.
 
-2 Der Gesuchsteller muss die Kosten belegen. Fallen für wiederkehrende Massnah-
+<sup>3</sup> Für Massnahmen, deren Dauer über ein Kalenderjahr hinausgeht, werden für jedes Kalenderjahr Teilbeträge festgesetzt.
 
-men jeweils ungefähr gleich hohe Kosten an, so können die anrechenbaren Kosten
-aufgrund von Erfahrungswerten bestimmt werden.
-Art. 7
+# 3. Abschnitt: Verfahren
 
-Bemessung der Beiträge
+###### Art. 8[^9] Beitragsgesuch
 
-1 Die Höhe der einzelnen Beiträge bemisst sich nach:
+<sup>1</sup> Das Beitragsgesuch ist mittels eines Gesuchsformulars beim BAZL einzureichen. Das BAZL stellt das Gesuchsformular zur Verfügung.
 
-a.
+<sup>2</sup>
 
-dem Nutzen der Massnahme in Bezug auf das Ziel des betreffenden Massnahmenbereichs;
+Das Beitragsgesuch muss die folgenden Angaben enthalten:
 
-b.
+- a. Name und Adresse oder Firmenbezeichnung und Sitz des Gesuchstellers;
+- b. Angaben zur wirtschaftlichen Leistungsfähigkeit des Gesuchstellers;
+- c. Beschreibung der Massnahme und deren Wirksamkeit;
+- d. Beschreibung des Eigeninteresses des Gesuchstellers in Bezug auf die Umsetzung der Massnahme;
+- e. Höhe des beantragten Beitrags;
+- f. detaillierte Zusammenstellung der Kosten;
+- g. Nachweis der Eigenleistungen und Fremdleistungen;
+- h. weitere Finanzierungsquellen sowie Leistungen Dritter;
+- i. Beginn und Abschluss der Massnahme;
+- j. bei Gesuchstellern, die ihren Sitz oder Wohnsitz im Ausland haben: eine dem schweizerischen Handelsregisterauszug gleichwertige Urkunde;
+- k. bei Vereinen, die nicht im Handelsregister eingetragen sind: die Beilage der Statuten;
+- l. Auszug aus dem Betreibungsregister;
+- m. Unterschrift des Gesuchstellers.
 
-der wirtschaftlichen Leistungsfähigkeit des Gesuchstellers;
+<sup>3</sup> Das BAZL kann weitere Unterlagen anfordern.
 
-c.
+<sup>4</sup> Das Gesuch ist spätestens am 30. November für das nachfolgende Jahr einzureichen. Sind Beiträge für mehrjährige Massnahmen nach Artikel 7 Absatz 3 bereits festgelegt, so müssen sie nicht jährlich beantragt werden.
 
-dem Eigeninteresse des Gesuchstellers.
+<sup>5</sup> Wird eine Massnahme, für die bereits ein Beitrag beantragt oder zugesprochen wurde, wesentlich geändert, so sind die Änderungen dem BAZL mitzuteilen.
 
-2 Beiträge werden jeweils für ein Kalenderjahr gewährt.
-3 Für Massnahmen, deren Dauer über ein Kalenderjahr hinausgeht, werden für jedes
+###### Art. 9 Prioritätenordnung
 
-Kalenderjahr Teilbeträge festgesetzt.
+<sup>1</sup> Übersteigt der Gesamtbetrag der Gesuche, die die Anforderungen nach den Artikeln 4 und 8 erfüllen, die für ein Kalenderjahr verfügbaren Mittel, so erstellt das BAZL gestützt auf das Mehrjahresprogramm eine Prioritätenordnung.
 
-2
+<sup>2</sup> Es gibt die Prioritätenordnung den interessierten Kreisen bekannt.
 
-Verwendung der zweckgebundenen Mineralölsteuer
-für Massnahmen im Luftverkehr
+###### Art. 10 Beitragszusicherung
 
-725.116.22
+<sup>1</sup> Das BAZL entscheidet mit Verfügung über das Gesuch.
 
-3. Abschnitt: Verfahren
-Art. 8
+<sup>2</sup> Übersteigt der beantragte Beitrag fünf Millionen Franken, so entscheidet es im Einvernehmen mit der Eidgenössischen Finanzverwaltung.[^10]
 
-Beitragsgesuch
+<sup>3</sup>
 
-1 Das
+Die Verfügung bezeichnet:
 
-Beitragsgesuch ist vom Gesuchsteller unterzeichnet und im Doppel beim
-BAZL einzureichen.
+- a. die Massnahme;
+- b. die anrechenbaren Kosten;
+- c. den zugesicherten Betrag oder, bei Teilzahlungen über mehrere Kalenderjahre, die Teilbeträge und den Gesamtbetrag;
+- d.[^11] die für die Auszahlung des Beitrags geltenden Bedingungen und Auflagen, insbesondere die Fristen für den Beginn der Durchführung und den Abschluss der Massnahme;
+- e. den Zeitpunkt, in dem der Beitrag zur Auszahlung fällig wird.
 
-2 Es muss die folgenden Angaben enthalten:
+<sup>4</sup> Wird mit der Durchführung der Massnahme nicht innerhalb der in der Zusicherungsverfügung festgelegten Frist begonnen und ist ein fristgerechter Abschluss nicht mehr möglich, so widerruft das BAZL die Zusicherung des Beitrags.[^12]
 
-a.
+###### Art. 11 Auszahlung
 
-Name und Adresse beziehungsweise Firmenbezeichnung und Sitz des Gesuchstellers;
+<sup>1</sup> Das BAZL veranlasst die Auszahlung der Beiträge.
 
-b.
+<sup>2</sup> Für Massnahmen, deren Dauer über ein Kalenderjahr hinausgeht, wird jedes Jahr der entsprechende Teilbetrag ausbezahlt.
 
-Beschreibung der Massnahme;
+# 4. Abschnitt: Schlussbestimmungen
 
-c.
+###### Art. 12 Änderung bisherigen Rechts
 
-detaillierte Zusammenstellung der Kosten;
+…[^13]
 
-d.
+###### Art. 13[^14] Übergangsbestimmungen
 
-Höhe des beantragten Beitrags;
+<sup>1</sup> Am 1. Januar 2012 beginnt der erste Zeitraum zur Einhaltung des Verteilschlüssels (Art. 3).
 
-e.
+<sup>2</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation kann im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Dauer des bei Inkrafttreten der Änderung vom 18. November 2015 laufenden Mehrjahresprogramms auf höchstens sechs Jahre verlängern.
 
-Nachweis der Eigenleistungen;
-
-f.
-
-weitere Finanzierungsquellen sowie Leistungen Dritter;
-
-g.
-
-Beginn und Abschluss der Massnahme.
-
-3 Das BAZL kann weitere Unterlagen anfordern.
-4 Das Gesuch ist jeweils vor Ende März für das laufende Jahr einzureichen. Sind die
-
-Beiträge für mehrjährige Massnahmen nach Artikel 7 Absatz 4 bereits festgelegt, so
-müssen sie nicht jährlich beantragt werden.
-5 Wird eine Massnahme, für die bereits ein Beitrag beantragt oder zugesprochen
-
-wurde, wesentlich geändert, so ist dem BAZL ein neues Gesuch einzureichen.
-Art. 9
-
-Prioritätenordnung
-
-1 Übersteigt der Gesamtbetrag der Gesuche, die die Anforderungen nach den Arti-
-
-keln 4 und 8 erfüllen, die für ein Kalenderjahr verfügbaren Mittel, so erstellt das
-BAZL gestützt auf das Mehrjahresprogramm eine Prioritätenordnung.
-2 Es gibt die Prioritätenordnung den interessierten Kreisen bekannt.
-
-Art. 10
-
-Beitragszusicherung
-
-1 Das BAZL entscheidet mit Verfügung über das Gesuch.
-2 Übersteigt der beantragte Beitrag drei Millionen Franken, so entscheidet es im
-
-Einvernehmen mit der Eidgenössischen Finanzverwaltung.
-3 Die Verfügung bezeichnet:
-
-a.
-
-die Massnahme;
-
-b.
-
-die anrechenbaren Kosten;
-
-c.
-
-den zugesicherten Betrag oder, bei Teilzahlungen über mehrere Kalenderjahre, die Teilbeträge und den Gesamtbetrag;
-
-3
-
-725.116.22
-
-Öffentliche Werke
-
-d.
-
-die für die Auszahlung des Beitrags geltenden Bedingungen und Auflagen,
-insbesondere die Frist zum Beginn der Durchführung der Massnahme;
-
-e.
-
-den Zeitpunkt, in dem der Beitrag zur Auszahlung fällig wird.
-
-4 Die Zusicherung des Beitrags verfällt, wenn mit der Durchführung der Massnahme
-
-nicht innerhalb der in der Zusicherungsverfügung festgelegten Frist begonnen wird.
-Art. 11
-
-Auszahlung
-
-1 Das BAZL veranlasst die Auszahlung der Beiträge.
-2 Für Massnahmen, deren Dauer über ein Kalenderjahr hinausgeht, wird jedes Jahr
-
-der entsprechende Teilbetrag ausbezahlt.
-
-4. Abschnitt: Schlussbestimmungen
-Art. 12
-
-Änderung bisherigen Rechts
-
-…3
-Art. 13
-
-Übergangsbestimmung
-
-Am 1. Januar 2012 beginnt der erste achtjährige Zeitraum zur Einhaltung des Verteilschlüssels (Art. 3).
-Art. 14
-
-Inkrafttreten
+###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2011 in Kraft.
 
-3
-
-4
-
-Die Änderung kann unter AS 2011 3473 konsultiert werden.
+[^1]: SR 725.116.2
+[^2]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^3]: SR 748.03
+[^4]: SR 748.132.1
+[^5]: SR 616.1
+[^6]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^7]: SR 748.03
+[^8]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^9]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^12]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
+[^13]: Die Änderung kann unter AS 2011 3473 konsultiert werden.
+[^14]: Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4941).
