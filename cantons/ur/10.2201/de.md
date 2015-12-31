@@ -1,378 +1,258 @@
 ---
 jurisdiction: "UR"
 number: "10.2201"
-title: "VERORDNUNG über die Ausrichtung von Ausbildungsbeiträgen"
+title: "Verordnung über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/86527/de"
+version: "2016-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2201/versions/553/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17595"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.2201
-VERORDNUNG
-über die Ausrichtung von Ausbildungsbeiträgen
+
+Verordnung<br>über die Ausrichtung von Ausbildungsbeiträgen
+
 (Stipendienverordnung)
-(vom 11. Dezember 20021; Stand am 1. Januar 2008)
+
+Vom 11.12.2002 (Stand 01.01.2016)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 42 des Schulgesetzes2 und auf Artikel 40 und 90 Absatz
-2 der Kantonsverfassung3,
+
+gestützt auf Artikel 42 des Schulgesetzes (RB 10.1111) und auf Artikel 40 und 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck
 
-Zweck
+<sup>1</sup> Die Ausrichtung von Ausbildungsbeiträgen bezweckt, den beruflichen Nachwuchs sowie den chancengleichen Zugang zu den Bildungsinstitutionen zu fördern.
 
-Die Ausrichtung von Ausbildungsbeiträgen bezweckt, den beruflichen Nachwuchs sowie den chancengleichen Zugang zu den Bildungsinstitutionen zu
-fördern.
-Artikel 1a4
+###### Artikel 1a \* Vorbehalt
 
-Vorbehalt
+<sup>1</sup> Die Voraussetzungen des Bundesgesetzes über Beiträge an die Aufwendungen der Kantone für Stipendien und Studiendarlehen im tertiären Bildungsbereich (SR 416.0) gehen den Bestimmungen der vorliegenden Verordnung vor, soweit diese vom Bundesrecht abweichende Vorschriften enthält.
 
-Die Voraussetzungen des Bundesgesetzes über Beiträge an die Aufwendungen der Kantone für Stipendien und Studiendarlehen im tertiären Bildungsbereich5 gehen den Bestimmungen der vorliegenden Verordnung vor,
-soweit diese vom Bundesrecht abweichende Vorschriften enthält.
-Artikel 2
+###### Artikel 2 Grundsatz
 
-Grundsatz
+<sup>1</sup> Die Ausbildungsfinanzierung obliegt in erster Linie der betroffenen Person, den Eltern oder anderen, gesetzlich Verpflichteten.
 
-1 Die Ausbildungsfinanzierung obliegt in erster Linie der betroffenen Person,
+<sup>2</sup> Reicht die finanzielle Leistungsfähigkeit dieser Personen oder anderer Dritter nicht aus, leistet der Kanton nach dieser Verordnung Beiträge an die Ausbildungs- und Lebenshaltungskosten.
 
-den Eltern oder anderen, gesetzlich Verpflichteten.
-die finanzielle Leistungsfähigkeit dieser Personen oder anderer
-Dritter nicht aus, leistet der Kanton nach dieser Verordnung Beiträge an die
-Ausbildungs- und Lebenshaltungskosten.
+###### Artikel 3 Beitragsarten
 
-2 Reicht
+<sup>1</sup> Die Ausbildungsbeiträge werden in Form von Stipendien und Darlehen ausgerichtet.
 
-___________
-1
+<sup>2</sup> Stipendien sind Beiträge, für die keine Rückzahlungspflicht besteht.
 
-AB vom 20. Dezember 2002
-RB 10.1111
-RB 1.1101
-4
-Eingefügt gemäss LRB vom 24. September 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 5. Oktober 2007).
-5
-SR 416.0
-2
-3
+<sup>3</sup> Darlehen sind Beiträge, die nach Abschluss oder Abbruch der Ausbildung zu verzinsen und zurückzuzahlen sind. Der Regierungsrat regelt die Verzinsung und Rückzahlung.
 
-1
+# 2 Beitragsvoraussetzungen
 
-10.2201
-Artikel 3
+###### Artikel 4 Sachliche Voraussetzungen: beitragsberechtigte Ausbildungen
 
-Beitragsarten
+<sup>1</sup> Als beitragsberechtigt gelten Ausbildungen auf der Sekundarstufe II, der Tertiärstufe und im Bereich der Erwachsenenbildung.
 
-1 Die
+<sup>2</sup> Auf der Tertiärstufe sind höchstens zwei Ausbildungen beitragsberechtigt.
 
-Ausbildungsbeiträge werden in Form von Stipendien und Darlehen
-ausgerichtet.
-2 Stipendien sind Beiträge, für die keine Rückzahlungspflicht besteht.
-3 Darlehen sind Beiträge, die nach Abschluss oder Abbruch der Ausbildung
-zu verzinsen und zurückzuzahlen sind. Der Regierungsrat regelt die Verzinsung und Rückzahlung.
-2. Kapitel:
+<sup>3</sup> Der Regierungsrat umschreibt die Ausbildungsstufen und die beitragsberechtigten Ausbildungen.
 
-BEITRAGSVORAUSSETZUNGEN
+###### Artikel 5 Sachliche Voraussetzungen: anerkannte Bildungsinstitutionen
 
-Artikel 4
+<sup>1</sup> Die beitragsberechtigte Ausbildung muss an einer anerkannten Bildungsinstitution erfolgen.
 
-Sachliche Voraussetzungen
-a) beitragsberechtigte Ausbildungen
+<sup>2</sup> Als Bildungsinstitution können anerkannt werden:
 
-1 Als beitragsberechtigt gelten Ausbildungen auf der Sekundarstufe II, der
+- a) öffentliche Bildungsinstitutionen
+- b) private Bildungsinstitutionen, sofern diese einen ausreichenden Qualitätsnachweis erbringen
 
-Tertiärstufe und im Bereich der Erwachsenenbildung.
+<sup>3</sup> Der Regierungsrat regelt die Anerkennung.
 
-2 Auf der Tertiärstufe sind höchstens zwei Ausbildungen beitragsberechtigt.
-3 Der Regierungsrat umschreibt die Ausbildungsstufen und die beitragsbe-
+###### Artikel 6 Persönliche Voraussetzungen: beitragsberechtigte Personen
 
-rechtigten Ausbildungen.
-Artikel 5
+<sup>1</sup> Beitragsberechtigt sind: \*
 
-b) anerkannte Bildungsinstitutionen
+- a) Personen mit Schweizer Bürgerrecht
+- b) Personen mit ausländischem Bürgerrecht, die über eine Niederlassungsbewilligung verfügen oder seit fünf Jahren in der Schweiz aufenthaltsberechtigt sind und über eine Aufenthaltsbewilligung verfügen, vorbehalten bleiben besondere Bestimmungen von internationalen Abkommen
+- c) in der Schweiz wohnhafte und von ihr anerkannte Flüchtlinge und Staatenlose
 
-1 Die beitragsberechtigte Ausbildung muss an einer anerkannten Bildungs-
+<sup>2</sup> Eine nach Absatz 1 beitragsberechtigte Person hat Anspruch auf Ausbildungsbeiträge, falls sie:
 
-institution erfolgen.
+- a) die obligatorische Volksschulzeit abgeschlossen hat
+- b) die fachlichen Voraussetzungen für die Ausbildung erfüllt
+- c) noch nicht 50 Jahre alt ist
+- d) stipendienrechtlichen Wohnsitz im Kanton Uri hat
+- e) einen finanziellen Bedarf ausweist
+- f) keine Ausbildungsbeiträge anderer Kantone oder Staaten bezieht
 
-2 Als Bildungsinstitution können anerkannt werden:
+<sup>3</sup> Der Regierungsrat regelt die Ausnahmen.
 
-a) öffentliche Bildungsinstitutionen;
-b) private Bildungsinstitutionen, sofern diese einen ausreichenden Qualitätsnachweis erbringen.
-3 Der Regierungsrat regelt die Anerkennung.
-Artikel 6
+###### Artikel 7 Persönliche Voraussetzungen: stipendienrechtlicher Wohnsitz: abgeleiteter stipendienrechtlicher Wohnsitz
 
-Persönliche Voraussetzungen
-a) beitragsberechtigte Personen
+<sup>1</sup> Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im Kanton Uri, wenn eine Person, die zurzeit die elterliche Sorge innehat oder zuletzt innehatte, ihren zivilrechtlichen Wohnsitz im Kanton Uri hat oder der Sitz der zuletzt zuständigen Vormundschaftsbehörde im Kanton Uri liegt.
 
-1 Beitragsberechtigt sind:
+###### Artikel 8 \* Persönliche Voraussetzungen: stipendienrechtlicher Wohnsitz: eigener stipendienrechtlicher Wohnsitz
 
-a) Personen mit Schweizer Bürgerrecht;
-b) Personen mit ausländischem Bürgerrecht, die seit mindestens fünf Jahren in der Schweiz wohnen;
-c) Flüchtlinge und Staatenlose, denen in der Schweiz Asyl gewährt worden
-ist.
-2 Eine nach Absatz 1 beitragsberechtigte Person hat Anspruch auf Ausbildungsbeiträge, falls sie:
-a) die obligatorische Volksschulzeit abgeschlossen hat;
-b) die fachlichen Voraussetzungen für die Ausbildung erfüllt;
-2
+<sup>1</sup> Eine Person hat stipendienrechtlichen Wohnsitz im Kanton Uri, wenn sie nach Abschluss der einen und vor Beginn der neuen Ausbildung während mindestens zwei Jahren ununterbrochen zivilrechtlichen Wohnsitz im Kanton Uri hatte und gleichzeitig durch eigene Erwerbstätigkeit finanziell unabhängig war.
 
-10.2201
-c) noch nicht 50 Jahre alt ist;
-d) stipendienrechtlichen Wohnsitz im Kanton Uri hat;
-e) einen finanziellen Bedarf ausweist;
-f) keine Ausbildungsbeiträge anderer Kantone oder Staaten bezieht.
-3 Der Regierungsrat regelt die Ausnahmen.
-Artikel 7
+<sup>2</sup> Vier Jahre finanzielle Unabhängigkeit durch eigene Erwerbstätigkeit entspricht einer abgeschlossenen ersten berufsbefähigenden Ausbildung.
 
-b) stipendienrechtlicher Wohnsitz
-1. abgeleiteter stipendienrechtlicher Wohnsitz
+<sup>3</sup> Als Erwerbstätigkeit gelten auch das Führen eines eigenen Haushalts mit Unmündigen oder Pflegebedürftigen, Militär und Zivildienst sowie Arbeitslosigkeit.
 
-Die gesuchstellende Person hat stipendienrechtlichen Wohnsitz im Kanton
-Uri, wenn eine Person, die zurzeit die elterliche Sorge innehat oder zuletzt
-innehatte, ihren zivilrechtlichen Wohnsitz im Kanton Uri hat oder der Sitz der
-zuletzt zuständigen Vormundschaftsbehörde im Kanton Uri liegt.
-Artikel 8
+###### Artikel 9 Persönliche Voraussetzungen: stipendienrechtlicher Wohnsitz: Sonderfälle
 
-2. eigener stipendienrechtlicher Wohnsitz
+<sup>1</sup> Eine Person mit Urner Bürgerrecht, deren Eltern im Ausland wohnen oder die elternlos im Ausland wohnt, kann für eine Ausbildung in der Schweiz stipendienrechtlichen Wohnsitz im Kanton Uri begründen. Bei mehreren Kantonsbürgerrechten hat sie stipendienrechtlichen Wohnsitz im Kanton Uri nur dann, wenn sie das Urner Bürgerrecht zuletzt erworben hat.
 
-Eine Person hat stipendienrechtlichen Wohnsitz im Kanton Uri, wenn sie
-nach Abschluss der einen und vor Beginn der neuen Ausbildung während
-mindestens zwei Jahren ununterbrochen zivilrechtlichen Wohnsitz im Kanton Uri hatte und gleichzeitig durch eigene Erwerbstätigkeit finanziell unabhängig war. Der abgeschlossenen Ausbildung wird eine mindestens vierjährige vollzeitliche Erwerbstätigkeit gleichgestellt. Die Führung des eigenen
-Familienhaushaltes gilt als Erwerbstätigkeit.
-Artikel 9
+<sup>2</sup> Flüchtlinge und Staatenlose haben stipendienrechtlichen Wohnsitz im Kanton Uri, sofern sie diesem zur Betreuung zugewiesen worden sind. \*
 
-3. Sonderfälle
+<sup>3</sup> Der Regierungsrat kann den stipendienrechtlichen Wohnsitz für weitere Sonderfälle regeln.
 
-1 Eine Person mit Urner Bürgerrecht, deren Eltern im Ausland wohnen oder
+###### Artikel 10 Persönliche Voraussetzungen: stipendienrechtlicher Wohnsitz: Wechsel im stipendienrechtlichen Wohnsitz
 
-die elternlos im Ausland wohnt, kann für eine Ausbildung in der Schweiz stipendienrechtlichen Wohnsitz im Kanton Uri begründen. Bei mehreren Kanntonsbürgerrechten hat sie stipendienrechtlichen Wohnsitz im Kanton Uri nur
-dann, wenn sie das Urner Bürgerrecht zuletzt erworben hat.
-2 Für Flüchtlinge und Staatenlose gelten die bundesrechtlichen Vorschriften.
-3 Der Regierungsrat kann den stipendienrechtlichen Wohnsitz für weitere
-Sonderfälle regeln.
-Artikel 10
+<sup>1</sup> Der einmal begründete stipendienrechtliche Wohnsitz einer Person bleibt bis zum Erwerb eines neuen stipendienrechtlichen Wohnsitzes bestehen.
 
-4. Wechsel im stipendienrechtlichen Wohnsitz
+###### Artikel 11 Persönliche Voraussetzungen: finanzieller Bedarf: Grundsatz
 
-Der einmal begründete stipendienrechtliche Wohnsitz einer Person bleibt
-bis zum Erwerb eines neuen stipendienrechtlichen Wohnsitzes bestehen.
-Artikel 11
+<sup>1</sup> Die Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf der gesuchstellenden Person dar.
 
-c) finanzieller Bedarf
-1. Grundsatz
+###### Artikel 12 Persönliche Voraussetzungen: finanzieller Bedarf: Berechnung des finanziellen Bedarfs
 
-Die Ausbildungsbeiträge stellen einen Beitrag an den finanziellen Bedarf der
-gesuchstellenden Person dar.
-3
+<sup>1</sup> Bei der Berechnung des finanziellen Bedarfs wird von den anerkannten durchschnittlichen Ausbildungs- und Lebenshaltungskosten sowie der zumutbaren Eigen- und Fremdleistung ausgegangen.
 
-10.2201
-Artikel 12
+<sup>2</sup> Den persönlichen, familiären und finanziellen Verhältnissen der gesuchstellenden Person wird Rechnung getragen.
 
-2. Berechnung des finanziellen Bedarfs
+<sup>3</sup> Der Regierungsrat regelt die Berechnung des finanziellen Bedarfs.
 
-1 Bei der Berechnung des finanziellen Bedarfs wird von den anerkannten
+###### Artikel 13 Persönliche Voraussetzungen: finanzieller Bedarf: zumutbare Eigen- und Fremdleistung
 
-durchschnittlichen Ausbildungs- und Lebenshaltungskosten sowie der zumutbaren Eigen- und Fremdleistung ausgegangen.
-2 Den persönlichen, familiären und finanziellen Verhältnissen der gesuchstellenden Person wird Rechnung getragen.
-3 Der Regierungsrat regelt die Berechnung des finanziellen Bedarfs.
-Artikel 13
+<sup>1</sup> Die zumutbare Eigenleistung bestimmt sich nach dem (anrechenbaren) Einkommen und Vermögen der gesuchstellenden Person, der Eltern oder anderer gesetzlich verpflichteter Personen. Einkommen und Vermögen werden anhand der letzten rechtskräftigen Steuereinschätzung ermittelt.
 
-3. zumutbare Eigen- und Fremdleistung
+<sup>2</sup> Bei steuerlichen Ermessenseinschätzungen und bei fehlenden, nicht aktuellen oder nicht rechtskräftigen Steuereinschätzungen muss die gesuchstellende Person das Einkommen und Vermögen anders nachweisen.
 
-1 Die
+<sup>3</sup> Hat die gesuchstellende Person die Erstausbildung abgeschlossen und das 25. Altersjahr vollendet oder war sie vor Beginn der neuen Ausbildung während mindestens vier Jahren durch eigene Erwerbstätigkeit finanziell unabhängig oder führte sie den Haushalt der eigenen Familie, werden die zumutbaren Leistungen der Eltern nur noch teilweise berücksichtigt.
 
-zumutbare Eigenleistung bestimmt sich nach dem (anrechenbaren)
-Einkommen und Vermögen der gesuchstellenden Person, der Eltern oder
-anderer gesetzlich verpflichteter Personen. Einkommen und Vermögen werden anhand der letzten rechtskräftigen Steuereinschätzung ermittelt.
-2 Bei steuerlichen Ermessenseinschätzungen und bei fehlenden, nicht aktuellen oder nicht rechtskräftigen Steuereinschätzungen muss die gesuchstellende Person das Einkommen und Vermögen anders nachweisen.
-3 Hat die gesuchstellende Person die Erstausbildung abgeschlossen und
-das 25. Altersjahr vollendet oder war sie vor Beginn der neuen Ausbildung
-während mindestens vier Jahren durch eigene Erwerbstätigkeit finanziell unabhängig oder führte sie den Haushalt der eigenen Familie, werden die zumutbaren Leistungen der Eltern nur noch teilweise berücksichtigt.
-4 Der Regierungsrat regelt die Feststellung des anrechenbaren Einkommens und Vermögens.
-3. Kapitel:
+<sup>4</sup> Der Regierungsrat regelt die Feststellung des anrechenbaren Einkommens und Vermögens.
 
-AUSBILDUNGSBEITRÄGE
+# 3 Ausbildungsbeiträge
 
-Artikel 14
+###### Artikel 14 Form der Beitragsgewährung
 
-Form der Beitragsgewährung
+<sup>1</sup> Die Ausbildungsbeiträge werden wie folgt gewährt:
 
-1 Die Ausbildungsbeiträge werden wie folgt gewährt:
+- a) für Ausbildungen auf der Sekundarstufe II ausschliesslich in Form von Stipendien
+- b) für die erste Ausbildung auf der Tertiärstufe in Form von Stipendien und Darlehen
+- c) für Ausbildungen im Bereich der Erwachsenenbildung und für die zweite Ausbildung auf der Tertiärstufe ausschliesslich in Form von Darlehen
 
-a) für Ausbildungen auf der Sekundarstufe II ausschliesslich in Form von
-Stipendien;
-b) für die erste Ausbildung auf der Tertiärstufe in Form von Stipendien und
-Darlehen;
-c) für Ausbildungen im Bereich der Erwachsenenbildung und für die zweite
-Ausbildung auf der Tertiärstufe ausschliesslich in Form von Darlehen.
-2 Für Ausbildungen, die nach dem vierzigsten Altersjahr begonnen werden,
-sind Ausbildungsbeiträge ausschliesslich in Form von Darlehen zulässig.
-3 In begründeten Fällen kann die Stipendienkommission gewährte Darlehen
-nach Absatz 1 und 2 ganz oder teilweise in Stipendien umwandeln.
+<sup>2</sup> Für Ausbildungen, die nach dem vierzigsten Altersjahr begonnen werden, sind Ausbildungsbeiträge ausschliesslich in Form von Darlehen zulässig.
 
-4
+<sup>3</sup> In begründeten Fällen kann die Stipendienkommission gewährte Darlehen nach Absatz 1 und 2 ganz oder teilweise in Stipendien umwandeln.
 
-10.2201
-Artikel 15
+###### Artikel 15 Höhe der Beiträge
 
-Höhe der Beiträge
+<sup>1</sup> Der Regierungsrat legt Höchst- und Mindestansätze für die Ausbildungsbeiträge fest.
 
-1 Der Regierungsrat legt Höchst- und Mindestansätze für die Ausbildungs-
+<sup>2</sup> Er regelt das Verhältnis von Stipendien zu Darlehen für die erste Ausbildung auf der Tertiärstufe.
 
-beiträge fest.
+###### Artikel 16 Dauer der Beitragsgewährung
 
-2 Er regelt das Verhältnis von Stipendien zu Darlehen für die erste Ausbil-
+<sup>1</sup> Ausbildungsbeiträge werden in der Regel bis zum Zeitpunkt gewährt, in dem die Ausbildung ordentlicherweise abgeschlossen werden kann. Verzögert sich der Abschluss, kann die Dauer der Beitragsgewährung in begründeten Fällen angemessen verlängert werden.
 
-dung auf der Tertiärstufe.
-Artikel 16
+<sup>2</sup> Wird die Ausbildung vor dem Abschluss gewechselt, kann die Beitragsgewährung je nach den besonderen Umständen erstreckt, beschränkt, verweigert oder mit Auflagen verbunden werden.
 
-Dauer der Beitragsgewährung
+###### Artikel 17 Mitwirkungspflicht
 
-1 Ausbildungsbeiträge werden in der Regel bis zum Zeitpunkt gewährt, in
+<sup>1</sup> Die gesuchstellende Person ist verpflichtet, den Stipendienorganen die nötigen Auskünfte vollständig und wahrheitsgetreu zu erteilen, soweit erforderlich zu belegen und eingetretene Änderungen umgehend mitzuteilen.
 
-dem die Ausbildung ordentlicherweise abgeschlossen werden kann. Verzögert sich der Abschluss, kann die Dauer der Beitragsgewährung in begründeten Fällen angemessen verlängert werden.
-2 Wird die Ausbildung vor dem Abschluss gewechselt, kann die Beitragsgewährung je nach den besonderen Umständen erstreckt, beschränkt, verweigert oder mit Auflagen verbunden werden.
-Artikel 17
+<sup>2</sup> Wird die Mitwirkungspflicht verletzt, können die Ausbildungsbeiträge gekürzt oder verweigert werden.
 
-Mitwirkungspflicht
+###### Artikel 18 Rückerstattung
 
-1 Die
+<sup>1</sup> Die Ausbildungsbeiträge sind zurückzuerstatten, wenn sie:
 
-gesuchstellende Person ist verpflichtet, den Stipendienorganen die
-nötigen Auskünfte vollständig und wahrheitsgetreu zu erteilen, soweit erforderlich zu belegen und eingetretene Änderungen umgehend mitzuteilen.
-2 Wird die Mitwirkungspflicht verletzt, können die Ausbildungsbeiträge
-gekürzt oder verweigert werden.
-Artikel 18
+- a) durch unwahre oder unvollständige Angaben zu Unrecht erwirkt wurden
+- b) zweckwidrig verwendet wurden
 
-Rückerstattung
+# 4 Verfahren
 
-Die Ausbildungsbeiträge sind zurückzuerstatten, wenn sie:
-a) durch unwahre oder unvollständige Angaben zu Unrecht erwirkt wurden;
-b) zweckwidrig verwendet wurden.
-4. Kapitel:
+###### Artikel 19 Gesuch
 
-VERFAHREN
+<sup>1</sup> Das Gesuch um Ausbildungsbeiträge ist mit den nötigen Angaben und Unterlagen beim zuständigen Amt[^1] einzureichen.
 
-Artikel 19
+<sup>2</sup> Der Regierungsrat regelt das Verfahren.
 
-Gesuch
+# 5 Organisation
 
-1 Das
+###### Artikel 20 Zuständiges Amt
 
-Gesuch um Ausbildungsbeiträge ist mit den nötigen Angaben und
-Unterlagen beim zuständigen Amt6 einzureichen.
-2 Der Regierungsrat regelt das Verfahren.
+<sup>1</sup> Das zuständige Amt[^2] vollzieht diese Verordnung und trifft die erforderlichen Verfügungen, soweit nicht eine andere Behörde ausdrücklich als zuständig erklärt ist.
 
-___________
-6
+###### Artikel 21 Stipendienkommission
 
-Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement
-(RB 2.3322).
+<sup>1</sup> Die Stipendienkommission besteht aus fünf Mitgliedern.
 
-5
+<sup>2</sup> Die Vorsteherin oder der Vorsteher der zuständigen Direktion[^3]übernimmt von Amtes wegen das Präsidium. Die übrigen Mitglieder werden vom Regierungsrat gewählt.
 
-10.2201
-5. Kapitel:
+###### Artikel 22 Rechts- und Amtshilfe
 
-ORGANISATION
+<sup>1</sup> Die kantonalen und kommunalen Ämter und Behörden, namentlich das Amt für Steuern und die Gemeindeverwaltungen, sind gegenüber den Stipendienorganen zur Rechts- und Amtshilfe verpflichtet, soweit dies für den Vollzug dieser Verordnung notwendig ist.
 
-Artikel 20
+# 6 Rechtsschutz
 
-Zuständiges Amt
+###### Artikel 23
 
-Das zuständige Amt7 vollzieht diese Verordnung und trifft die erforderlichen
-Verfügungen, soweit nicht eine andere Behörde ausdrücklich als zuständig
-erklärt ist.
-Artikel 21
+<sup>1</sup> Gegen Verfügungen des zuständigen Amtes[^4] kann innert 20 Tagen seit der Eröffnung Einsprache bei der Stipendienkommission erhoben werden.
 
-Stipendienkommission
+<sup>2</sup> Einspracheentscheide unterliegen der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
-1 Die Stipendienkommission besteht aus fünf Mitgliedern.
-2 Die Vorsteherin oder der Vorsteher der zuständigen Direktion8übernimmt
+<sup>3</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-von Amtes wegen das Präsidium. Die übrigen Mitglieder werden vom
-Regierungsrat gewählt.
-Artikel 22
+# 7 Schluss- und Übergangsbestimmungen
 
-Rechts- und Amtshilfe
+###### Artikel 24 Vollzug
 
-Die kantonalen und kommunalen Ämter und Behörden, namentlich das Amt
-für Steuern und die Gemeindeverwaltungen, sind gegenüber den Stipendienorganen zur Rechts- und Amtshilfe verpflichtet, soweit dies für den Vollzug dieser Verordnung notwendig ist.
-6. Kapitel:
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen.
 
-RECHTSSCHUTZ
+###### Artikel 25 Übergangsbestimmung
 
-Artikel 23
-1 Gegen Verfügungen des zuständigen Amtes9 kann innert 20 Tagen seit
+<sup>1</sup> Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, werden nach neuem Recht beurteilt.
 
-der Eröffnung Einsprache bei der Stipendienkommission erhoben werden.
-2 Einspracheentscheide unterliegen der Verwaltungsgerichtsbeschwerde an
-das Obergericht.
-3 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege10.
-7. Kapitel:
+<sup>2</sup> Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt.
 
-SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
+###### Artikel 26 Aufhebung bisherigen Rechts
 
-Artikel 24
+<sup>1</sup> Die Verordnung vom 3. Juni 1987 über die Ausrichtung von Ausbildungsbeiträgen Stipendienverordnung wird aufgehoben.
 
-Vollzug
+<sup>2</sup> Der Spezialfonds gemäss Artikel 12 der Verordnung nach Absatz 1 wird aufgehoben. Die Mittel des Fonds werden dem allgemeinen Kantonshaushalt zugewiesen.
 
-Der Regierungsrat erlässt die Ausführungsbestimmungen.
-___________
-7
+###### Artikel 27 Inkrafttreten
 
-Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement
-(RB 2.3322).
-8
-Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
-9
-Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement
-(RB 2.3322).
-10
-RB 2.2345
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-6
+<sup>2</sup> Sie tritt am 1. Januar 2003 in Kraft.
 
-10.2201
-Artikel 25
+AB 20.12.2002
 
-Übergangsbestimmung
+# Änderungstabelle - Nach Beschluss
 
-1 Verfahren,
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 11.12.2002 | 01.01.2003 | Erlass | Erstfassung | AB 20.12.2002 |
+| 24.09.2007 | 01.01.2008 | Artikel 1a | eingefügt | AB 05.10.2007 |
+| 24.06.2015 | 01.01.2016 | Artikel 6 Abs. 1 | geändert | AB 03.07.2015 |
+| 24.06.2015 | 01.01.2016 | Artikel 8 | totalrevidiert | AB 03.07.2015 |
+| 24.06.2015 | 01.01.2016 | Artikel 9 Abs. 2 | geändert | AB 03.07.2015 |
 
-die bei Inkrafttreten dieser Verordnung hängig sind, werden
-nach neuem Recht beurteilt.
-2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende
-geführt.
-Artikel 26
+# Änderungstabelle - Nach Artikel
 
-Aufhebung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.12.2002 | 01.01.2003 | Erstfassung | AB 20.12.2002 |
+| Artikel 1a | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
+| Artikel 6 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | AB 03.07.2015 |
+| Artikel 8 | 24.06.2015 | 01.01.2016 | totalrevidiert | AB 03.07.2015 |
+| Artikel 9 Abs. 2 | 24.06.2015 | 01.01.2016 | geändert | AB 03.07.2015 |
 
-1 Die Verordnung vom 3. Juni 1987 über die Ausrichtung von Ausbildungs-
-
-beiträgen Stipendienverordnung11 wird aufgehoben.
-2 Der Spezialfonds gemäss Artikel 12 der Verordnung nach Absatz 1 wird
-aufgehoben. Die Mittel des Fonds werden dem allgemeinen Kantonshaushalt zugewiesen.
-Artikel 27
-
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Sie tritt am 1. Januar 2003 in Kraft.
-
-Im Namen des Landrates
-Der Präsident: Felix Muheim
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-11
-
-RB 10.2201
-
-7
+[^1]: Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Direktionssekretariat Bildungs- und Kulturdirektion; siehe Organisationsreglement (RB 2.3322).
