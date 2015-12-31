@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904"
 title: "Ordonnance du 4 octobre 1993 sur le droit foncier rural (ODFR)"
 short: "ODFR"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le droit foncier rural
 211.412.110
 
 (ODFR)
-du 4 octobre 1993 (Etat le 1er janvier 2014)
+du 4 octobre 1993 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 7, al. 1, 10, al. 2, et 86, al. 2, de la loi fédérale du 4 octobre 1991
@@ -83,20 +83,15 @@ chés aux immeubles et aux entreprises agricoles.
 
 Section 1a8 Calcul de l’unité de main-d’œuvre standard
 Art. 2a
-1 Les facteurs mentionnés à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la ter-
+1 Les facteurs mentionnés à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la
 
-minologie agricole9 s’appliquent pour fixer la taille de l’entreprise selon les unités
-de main-d’œuvre standard (UMOS).
+terminologie agricole (OTerm)9 s’appliquent pour calculer le nombre d’unités de
+main-d’œuvre standard (UMOS) par entreprise. D’ici au 1er juillet 2016, les facteurs
+mentionnés à l’art. 3 OTerm, qui étaient en vigueur jusqu’à fin 2015, s’appliquent
+pour calculer le nombre d’unités de main-d’œuvre standard (UMOS) par entreprise.10
 2 En complément de l’al. 1, il convient de prendre en compte les suppléments et
 
 facteurs ci-après:
-
-8
-9
-10
-
-2
-
 a.
 
 vaches laitières dans une exploitation d’estivage
@@ -144,8 +139,8 @@ tunnels ou châssis
 
 h.
 
-production de champignons dans des tunnels
-ou des bâtiments
+production de champignons dans des tunnels ou des
+bâtiments
 
 0,060 UMOS/are
 
@@ -163,18 +158,32 @@ production chicorée Witloof dans des bâtiments
 
 k.
 
-production de pousses de légumes et de salade
-dans des bâtiments
+production de pousses de légumes et de salade dans
+des bâtiments
 
 1,000 UMOS/are
 
 l.
 
-horticulture productrice: serres reposant sur
-des fondations en dur et tunnels pour plantes
-en récipients (pots)
+8
+9
+10
 
+2
+
+horticulture productrice: serres reposant sur des
+fondations en dur et tunnels pour plantes en récipients
+(pots)
 2,400 UMOS/ha
+Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4539).
+RS 910.91
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4487).
+
+211.412.110
+
+Droit foncier rural. O
 
 m. cultures d’arbres de Noël
 
@@ -182,30 +191,20 @@ m. cultures d’arbres de Noël
 
 n.
 
-0,012 UMOS/ha .10
+0,012 UMOS/ha .11
 
 forêt faisant partie de l’exploitation
-
-Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4539).
-RS 910.91
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3705).
-
-Droit foncier rural. O
-
-211.412.110
 
 3 Les animaux visés à l’al. 2, let. a et b, détenus en propre ou appartenant à des tiers
 et qui sont gardés dans des exploitations d’estivage ne sont imputables que si
 l’exploitation d’estivage faisant partie de l’entreprise agricole est gérée pour le
-compte et aux risques et périls de l’exploitant.11
+compte et aux risques et périls de l’exploitant.12
 4 Le supplément pour la transformation, le stockage et la vente dans des installations
 existantes de produits issus de la propre production agricole se calcule en UMOS
-selon le travail effectif.12
+selon le travail effectif.13
 5 Pour les cultures de l’horticulture productrice, l’attribution des facteurs UMOS et
 
-des suppléments visés aux al. 1 et 2 s’effectue par analogie.13
+des suppléments visés aux al. 1 et 2 s’effectue par analogie.14
 
 Section 2
 
@@ -217,7 +216,7 @@ Exceptions à l’obligation de mentionner
 
 1 Les mentions prévues par l’art. 86, al. 1, let. b, LDFR ne peuvent être exceptées
 
-que si l’utilisation non agricole des immeubles concernés a été autorisée conformément à la loi fédérale du 22 juin 1979 sur l’aménagement du territoire14 (LAT).
+que si l’utilisation non agricole des immeubles concernés a été autorisée conformément à la loi fédérale du 22 juin 1979 sur l’aménagement du territoire15 (LAT).
 2 Les immeubles qui font partie d’une entreprise accessoire non agricole au sens de
 
 l’art. 3, al. 2, LDFR font obligatoirement l’objet d’une mention.
@@ -225,7 +224,7 @@ Art. 4
 
 Radiation d’office des mentions
 
-1 Les autorités qui édictent les plans d’affectation conformément à la LAT15 ordon-
+1 Les autorités qui édictent les plans d’affectation conformément à la LAT16 ordon-
 
 nent la radiation d’office des mentions lorsque celles-ci sont devenues sans objet à la
 suite d’une modification définitive du plan d’affectation.
@@ -239,7 +238,10 @@ sont devenues sans objet.
 13
 14
 15
+16
 
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3705).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3705).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
@@ -257,9 +259,9 @@ Dispositions complémentaires et d’exécution du CC
 
 Section 3
 
-Coordination des procédures et voies de droit16
+Coordination des procédures et voies de droit17
 
-Art. 4a17
+Art. 4a18
 
 Coordination des procédures
 
@@ -267,12 +269,11 @@ Coordination des procédures
 
 de morcellement de même que dans la procédure d’octroi d’une décision en constatation y relative ou de non-application de la LDFR, l’autorité compétente en matière
 d’autorisation au sens de cette loi transmet le dossier pour décision à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2,
-LAT18) lorsqu’une construction ou une installation se trouve sur le bien-fonds concerné et qu’elle est située hors de la zone à bâtir au sens du droit de l’aménagement
+LAT19) lorsqu’une construction ou une installation se trouve sur le bien-fonds concerné et qu’elle est située hors de la zone à bâtir au sens du droit de l’aménagement
 du territoire.
-2 L’autorité compétente en matière d’autorisation au sens de la LDFR ne se pronon-
+2 L’autorité compétente en matière d’autorisation au sens de la LDFR ne se pro-
 
-ce alors que s’il existe une décision exécutoire fondée sur le droit de l’aménagement
-du territoire et constatant la légalité de l’affectation de la construction ou de
+nonce alors que s’il existe une décision exécutoire fondée sur le droit de l’aménagement du territoire et constatant la légalité de l’affectation de la construction ou de
 l’installation.
 3 Il n’est pas nécessaire de procéder à la coordination des procédures s’il est évident:
 
@@ -286,32 +287,22 @@ que le bien-fonds considéré doit rester soumis à la LDFR.
 
 Art. 5
 
-Compétence de l’Office fédéral de la justice19
+Compétence de l’Office fédéral de la justice20
 
 1 L’Office fédéral de la justice a qualité pour recourir devant le Tribunal fédéral
 
 contre les décisions sur recours rendues en dernière instance cantonale, fondées sur
-la LDFR ou sur la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole20.21
+la LDFR ou sur la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole21.22
 2 Les décisions rendues en dernière instance cantonale sont notifiées à l’Office fédé-
 
 ral de la justice.
 
-Section 4
-
-Dispositions finales
-
-Art. 6
-
-Abrogation du droit en vigueur
-
-Sont abrogés:
-
-16
 17
 18
 19
 20
 21
+22
 
 4
 
@@ -329,44 +320,53 @@ du Conseil fédéral à la révision totale de la procédure fédérale, en vigu
 
 Droit foncier rural. O
 
+Section 4
+
+Dispositions finales
+
+Art. 6
+
+Abrogation du droit en vigueur
+
 211.412.110
 
+Sont abrogés:
 a.
 
-l’ordonnance du 28 décembre 195122 sur l’estimation des domaines et des
+l’ordonnance du 28 décembre 195123 sur l’estimation des domaines et des
 biens-fonds agricoles;
 
 b.
 
-l’ordonnance du 16 novembre 194523 sur le désendettement de domaines
+l’ordonnance du 16 novembre 194524 sur le désendettement de domaines
 agricoles;
 
 c.
 
-l’ordonnance du 16 novembre 194524 visant à prévenir le surendettement des
+l’ordonnance du 16 novembre 194525 visant à prévenir le surendettement des
 biens-fonds agricoles;
 
 d.
 
-les art. 37 à 44 de l’ordonnance du 30 octobre 191725 sur l’engagement du
+les art. 37 à 44 de l’ordonnance du 30 octobre 191726 sur l’engagement du
 bétail.
 
 Art. 7
 
 Modification du droit en vigueur
 
-…26
+…27
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1994.
 
-22
 23
 24
 25
 26
+27
 
 [RO 1951 1295, 1979 804, 1986 975]
 [RS 9 110, RO 1952 1148 art. 1er, 1962 1315 art. 54 al. 1 ch. 4]
@@ -380,22 +380,22 @@ Les mod. peuvent être consultées au RO 1993 2904.
 
 Dispositions complémentaires et d’exécution du CC
 
-Annexe 127
+Annexe 128
 
-27
+28
 
 6
 
-Anciennement appendice. Cette annexe et ses mod. ne sont pas publiées au RO. Elles
-peuvent être commandées à l’Office fédéral des constructions et de la logistique (OFCL),
-Vente des publications fédérales, 3003 Berne (voir RO 1995 5147, 2003 4539).
+Cette annexe n’est pas publiée au RO. Elle peut être commandée à l’Office fédéral des
+constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne
+(RO 1995 5147, 2003 4539).
 
 Droit foncier rural. O
 
 211.412.110
-Annexe 228
+Annexe 229
 
-28
+29
 
 Introduite par le ch. II de l’O du 25 oct. 1995 (RO 1995 5147). Abrogée par le ch. II al. 2
 de l’O du 26 nov. 2003, avec effet au 1er fév. 2004 (RO 2003 4539).
