@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174000/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -152,7 +152,8 @@ buts de service public ou d’utilité publique, jusqu’à concurrence de 20% d
 leurs établissements sont déductibles dans la même mesure;(7)
 d) les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations ainsi que les parts de bénéfice des compagnies d’assurances
 destinées à être réparties entre les assurés;
-e) les amortissements et les provisions justifiés par l’usage commercial.
+e) les amortissements et les provisions justifiés par l’usage commercial;
+f) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (11)
 Art. 14 Eléments sans influence sur le résultat
 Ne constituent pas un bénéfice imposable :
 a) les apports des membres de sociétés de capitaux et de sociétés coopératives (y compris l’agio);
@@ -185,6 +186,7 @@ Art. 19 Déduction des pertes
 1 Les pertes des 7 exercices précédant la période fiscale peuvent être déduites du bénéfice net de cette période, à condition qu’elles n’aient pas pu être prises en considération lors du
 calcul du bénéfice net imposable de ces années.
 2 Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du bénéfice peuvent également être défalquées des prestations qui sont destinées à équilibrer un bilan
+
 déficitaire dans le cadre d’un assainissement, à condition que celles-ci ne constituent pas des apports selon l’article 14, lettre a.
 
 Section 2 Calcul de l’impôt
@@ -312,8 +314,8 @@ ouvertes et les réserves latentes constituées au moyen de bénéfices imposés
 Art. 29 Holding et sociétés auxiliaires
 Le capital propre imposable des sociétés définies aux articles 22 et 23 comprend le capital-actions et le capital-participation ou le capital social libéré, les réserves ouvertes et la part
 des réserves latentes qui aurait été constituée au moyen de bénéfices imposés, si l’impôt sur le bénéfice était prélevé.
-Art. 30(1) Capital propre dissimulé
 
+Art. 30(1) Capital propre dissimulé
 Le capital propre imposable de sociétés de capitaux et des sociétés coopératives est augmenté de la part de leurs fonds étrangers qui est économiquement assimilable au capital
 propre.
 Art. 31 Sociétés de capitaux et coopératives en liquidation
@@ -460,8 +462,8 @@ même proportion. L’impôt dû par l’actionnaire sur l’excédent de liquid
 l’usage est lié aux droits cédés, l’impôt sur le bénéfice en capital réalisé par la société est réduit de 75% si la société a été fondée avant le 1er janvier 1995. En outre, le transfert de
 l’immeuble à l’actionnaire doit être inscrit au Registre foncier au plus tard le 31 décembre 2003. A ces conditions, l’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par la
 réserve sur l’immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la même proportion. L’impôt dû par l’actionnaire sur l’excédent de liquidation
-constitué par les bénéfices d’exploitation non distribués des exercices 2000 à 2003 n’est pas réduit.(4)
 
+constitué par les bénéfices d’exploitation non distribués des exercices 2000 à 2003 n’est pas réduit.(4)
 Art. 43 Sociétés auxiliaires et de participations financières
 Les sociétés taxées avant le 1 er janvier 1995 conformément à l’article 65 (ancienne teneur) de la loi générale sur les contributions publiques, du 9 novembre 1887, restent soumises
 aux règles de détermination du bénéfice net imposable et aux taux d’imposition résultant de cette disposition jusqu’au 31 décembre 2000; elles peuvent toutefois y renoncer et
@@ -523,12 +525,14 @@ Entrée en vigueur
 18.09.2008
 17.05.2009
 27.09.2009
+18.09.2015
 
 22.05.2007
 01.01.2009
 01.01.2009
 01.01.2011
 01.01.2009
+01.01.2016
 
 Modifications :
 1. n. : 7/3; n.t. : 30, 45
@@ -543,3 +547,4 @@ a. : 21/3a
 8. n.t. : 9/3, 10/2
 9. n.t. : 17, 21/1, 21/5b, 21/6
 10. n. : 36A
+11. n. : 13/f
