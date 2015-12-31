@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/102624/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.08.2015)
+du 02.11.2011 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -64,9 +64,9 @@ RSB 213.223
 11-133
 2)
 
-2
-
 860.113
+
+2
 
 3
 
@@ -99,8 +99,8 @@ la situation financière du canton l’exige;
 les conditions et les charges inscrites dans l’autorisation ne sont pas
 respectées et d’autres sanctions sont restées sans effet ou si
 d
-les prestations ne satisfont plus aux conditions requises pour être admises
-à la compensation des charges.
+les prestations ne satisfont plus aux conditions requises pour être
+admises à la compensation des charges.
 2
 L’adaptation ou la révocation d’une autorisation doit en règle générale faire
 l’objet d’un préavis de six mois.
@@ -132,8 +132,9 @@ Art. 6
 But
 1
 Les dispositions du présent chapitre visent à garantir que les enfants pris en
-charge dans des structures d’accueil extrafamilial bénéficient d’un encadrement
-de qualité et sont stimulés de manière optimale dans leur développement.
+charge dans des structures d’accueil extrafamilial bénéficient d’un
+encadrement de qualité et sont stimulés de manière optimale dans leur
+développement.
 2
 
 Elles s’appliquent aux garderies et aux organisations d’accueil familial de jour
@@ -181,15 +182,15 @@ L’admission d’enfants en provenance d’autres cantons est autorisée
 uniquement si les places ne peuvent pas être occupées par des enfants
 domiciliés dans des communes bernoises.
 
-4
-
 860.113
 
 4
 
-Les communes veillent à ce que les fournisseurs de prestations qui accueillent
-des enfants résidant dans un autre canton facturent au moins les coûts
-complets.
+4
+
+Les communes veillent à ce que les fournisseurs de prestations qui
+accueillent des enfants résidant dans un autre canton facturent au moins les
+coûts complets.
 Art. 9
 2. Groupes d’âges
 1
@@ -290,8 +291,8 @@ chaque garderie.
 Les personnes assumant la direction de la garderie doivent disposer d’une
 formation d’assistant socioéducatif ou d’assistante socioéducative conclue par
 un certificat fédéral de capacité (orientation accompagnement des enfants) ou
-d’une formation équivalente et justifier d’une expérience professionnelle dans le
-domaine de la prise en charge d’enfants.
+d’une formation équivalente et justifier d’une expérience professionnelle dans
+le domaine de la prise en charge d’enfants.
 Art. 15
 2. Personnel
 1
@@ -299,9 +300,9 @@ La dotation en personnel et les qualifications des collaborateurs et
 collaboratrices doivent être adaptées aux besoins de prise en charge des
 enfants.
 
-6
-
 860.113
+
+6
 
 Art. 16
 3. Coefficient d’encadrement
@@ -320,8 +321,8 @@ de 13 à 18 places: trois personnes, dont deux au moins sont qualifiées;
 de 19 à 24 places: quatre personnes, dont deux au moins sont qualifiées;
 de 25 à 30 places: cinq personnes, dont trois au moins sont qualifiées;
 de 31 à 36 places: six personnes, dont trois au moins sont qualifiées;
-au-delà de 36 places: un nombre de personnes supplémentaires conforme
-au coefficient fixé aux lettres a à e.
+au-delà de 36 places: un nombre de personnes supplémentaires
+conforme au coefficient fixé aux lettres a à e.
 2
 Le coefficient d’encadrement doit être déterminé en appliquant un indice de
 1,5 place pour les enfants âgés de moins de douze mois.
@@ -401,8 +402,8 @@ faisant office d’intermédiaire entre les familles d’accueil et les parents
 souhaitant placer des enfants à la journée
 4
 
-Elles sont responsables de la garantie de la qualité de la prise en charge dans
-les familles d’accueil.
+Elles sont responsables de la garantie de la qualité de la prise en charge
+dans les familles d’accueil.
 5
 
 a
@@ -427,9 +428,9 @@ s’occupant de la coordination ainsi que des familles d’accueil et qu’ils s
 suivis par ces dernières.
 RS 210
 
-8
-
 860.113
+
+8
 
 2.3 Emoluments
 Art. 21
@@ -544,8 +545,8 @@ des données auprès des autorités fiscales.
 4
 
 Si les contrôles révèlent des différences par rapport aux données indiquées
-dans la déclaration spontanée, les tarifs sont adaptés avec effet rétroactif et des
-intérêts moratoires sont perçus.
+dans la déclaration spontanée, les tarifs sont adaptés avec effet rétroactif et
+des intérêts moratoires sont perçus.
 5
 
 Si les données sont incomplètes et que le revenu déterminant ne peut pas
@@ -555,15 +556,15 @@ Période de calcul
 1
 Les tarifs sont fixés avec effet au 1er août de chaque année civile.
 
-10
-
 860.113
+
+10
 
 2
 
 Le revenu déterminant et le montant des déductions pour contributions
-d’entretien sont calculés en prenant en compte la situation financière de l’année
-précédente.
+d’entretien sont calculés en prenant en compte la situation financière de
+l’année précédente.
 3
 
 Si le revenu de l’année en cours est inférieur de plus de 20 pour cent à celui
@@ -646,8 +647,8 @@ moment de la conclusion du contrat de prise en charge.
 Art. 33
 Exigibilité et intérêts moratoires
 1
-Les émoluments sont exigibles à la date de la facturation et doivent être payés
-dans les 30 jours.
+Les émoluments sont exigibles à la date de la facturation et doivent être
+payés dans les 30 jours.
 2
 
 Un intérêt moratoire de cinq pour cent est dû dès le 31e jour.
@@ -676,13 +677,12 @@ la subvention d’exploitation à hauteur des charges effectives, frais de
 repas exclus, jusqu’à concurrence maximale des coûts normatifs,
 déduction faite des recettes au sens de l’article 38,
 
-12
-
 860.113
-
 b
 c
 d
+
+12
 
 le forfait de formation,
 le forfait alloué pour la mise sur pied des prestations,
@@ -699,11 +699,8 @@ la compensation des charges et réellement occupées ou effectuées.
 
 Les coûts normatifs par heure et par enfant se montent, pour un maximum de
 neuf heures par jour et de 240 jours par année, *
-a
-b
-
-à 11,79 francs dans les garderies,
-à 9,07 francs dans les familles d’accueil.
+a * à 11,91 francs dans les garderies,
+b * à 9,16 francs dans les familles d'accueil.
 3
 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition
 que les garderies soient ouvertes au minimum 11,5 heures par jour pendant au
@@ -715,8 +712,8 @@ abaissés au prorata des heures d’ouverture.
 Art. 38
 Recettes
 1
-Les recettes suivantes sont portées en déduction pour calculer le montant des
-subventions imputables:
+Les recettes suivantes sont portées en déduction pour calculer le montant
+des subventions imputables:
 a
 b
 
@@ -731,21 +728,21 @@ celui prévu par la présente ordonnance, la différence lui incombe et le monta
 porté à la compensation des charges qu’elle soumet à l’OAS doit être calculé
 sur la base des recettes qu’elle aurait obtenues en appliquant le tarif des
 émoluments.
-Art. 39
-Forfait de formation
-1
-Les subventions imputables allouées pour les personnes suivant une
-formation d’assistant socioéducatif ou d’assistante socioéducative se montent à
-a
-
-2000 francs les première et deuxième années et 1500 francs la troisième;
 
 13
 
 860.113
 
+Art. 39
+Forfait de formation
+1
+Les subventions imputables allouées pour les personnes suivant une
+formation d’assistant socioéducatif ou d’assistante socioéducative se montent
+à
+a
 b
 
+2000 francs les première et deuxième années et 1500 francs la troisième;
 7000 francs les première et deuxième années et 6000 francs la troisième,
 lorsque les personnes en formation fréquentent une école préparant à la
 maturité professionnelle.
@@ -761,7 +758,8 @@ les places non occupées.
 2
 
 Le forfait pour la couverture du risque est accordé uniquement si, déduction
-faite de la franchise de la commune, l’institution accuse des coûts non couverts.
+faite de la franchise de la commune, l’institution accuse des coûts non
+couverts.
 Art. 41
 Franchise
 1
@@ -788,17 +786,18 @@ La commune règle avec le fournisseur de prestations la couverture d’un
 Le produit d’un bénéfice doit être affecté aux activités de la structure d’accueil
 extrafamilial et, en premier lieu, à la création de réserves pour couvrir
 d’éventuelles pertes.
+
+860.113
+
+14
+
 Art. 43
 Adaptation du montant des rémunérations
 1
 La SAP peut adapter le montant des rémunérations au sens de l’article 37,
 alinéa 2 et de l’article 39 avec effet au début d’une année à hauteur de
-l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel
-cantonal.
-
-14
-
-860.113
+l’augmentation des traitements arrêtée par le Conseil-exécutif pour le
+personnel cantonal.
 
 3 Animation de jeunesse
 3.1 Généralités
@@ -906,17 +905,17 @@ lieu les institutions, les autorités et les collectivités publiques. Il vise �
 promouvoir un environnement et des structures adaptés aux besoins et aux
 intérêts des enfants et des adolescents.
 
-16
-
 860.113
+
+16
 
 Art. 53
 Collaboration
 1
 Les structures d’animation de jeunesse collaborent avec des institutions et
-autorités locales et régionales, en particulier dans les domaines du travail social
-en milieu scolaire, de la formation, de la promotion de la santé et de l’insertion
-professionnelle.
+autorités locales et régionales, en particulier dans les domaines du travail
+social en milieu scolaire, de la formation, de la promotion de la santé et de
+l’insertion professionnelle.
 Art. 54
 Charte
 1
@@ -958,16 +957,17 @@ cent.
 
 Les communes doivent assumer 20 pour cent des subventions imputables à
 titre de franchise.
-Art. 58
-Subventions imputables
-1
-L’OAS notifie dans les autorisations d’admission à la compensation des
-charges le montant maximal pouvant être porté à la compensation des charges.
 
 17
 
 860.113
 
+Art. 58
+Subventions imputables
+1
+L’OAS notifie dans les autorisations d’admission à la compensation des
+charges le montant maximal pouvant être porté à la compensation des
+charges.
 2
 
 Sont considérées comme imputables les subventions allouées pour les
@@ -982,8 +982,8 @@ cotisations de membres versées aux fournisseurs de prestations.
 4
 
 Si les frais de personnel représentent moins de 70 pour cent du montant
-pouvant être admis à la compensation des charges, la subvention imputable est
-réduite de manière qu’ils équivalent à 70 pour cent de cette dernière.
+pouvant être admis à la compensation des charges, la subvention imputable
+est réduite de manière qu’ils équivalent à 70 pour cent de cette dernière.
 Art. 59
 Montant maximal des subventions imputables
 1
@@ -991,8 +991,8 @@ Le montant maximal notifié dans les autorisations d’admission à la
 compensation des charges se compose *
 a*
 
-d’un montant de base de 76,66 francs multiplié par le nombre d’enfants et
-d’adolescents jusqu’à l’âge de 20 ans révolus du bassin de population
+d'un montant de base de 77,43 francs multiplié par le nombre d'enfants et
+d'adolescents jusqu'à l'âge de 20 ans révolus du bassin de population
 considéré,
 b
 d’un montant supplémentaire calculé en fonction de l’indice de charges
@@ -1018,18 +1018,16 @@ Autres subventions imputables
 Les frais de traitement effectifs des stagiaires suivant une formation reconnue
 peuvent être portés à la compensation des charges en sus, indépendamment
 du montant fixé dans l’autorisation.
+
+860.113
+
+18
+
 2
 
 Ils sont calculés en prenant comme limite supérieure les rétributions prévues
 par l’ordonnance du 3 septembre 2008 sur les rapports de travail des stagiaires
 (ordonnance sur le travail des stagiaires, OTS)1).
-1)
-
-RSB 153.012.1
-
-18
-
-860.113
 
 3.4 Procédure
 Art. 61
@@ -1064,17 +1062,25 @@ Art. 63
 En 2012, le délai prévu à l’article 61, alinéa 1 court jusqu’au 31 juillet.
 2
 
-La première période d’autorisation quadriennale dure du 1 er janvier 2013 au 31
-décembre 2016.
+La première période d’autorisation quadriennale dure du 1 er janvier 2013 au
+31 décembre 2016.
 3
 
-Les prestations de l’animation de jeunesse doivent répondre aux exigences de
-la présente ordonnance à partir du 1er janvier 2013 au plus tard.
+Les prestations de l’animation de jeunesse doivent répondre aux exigences
+de la présente ordonnance à partir du 1er janvier 2013 au plus tard.
 4
 
 Les autorisations en vigueur restent valables jusqu’à l’établissement d’une
 nouvelle autorisation conformément à la présente ordonnance, mais au plus
 tard jusqu’au 31 décembre 2012.
+
+1)
+
+RSB 153.012.1
+
+19
+
+860.113
 
 5 Dispositions finales
 Art. 64
@@ -1085,10 +1091,6 @@ L’ordonnance du 4 mai 2005 sur les prestations d’insertion sociale (OPIS)
 2
 
 Les articles 35 à 49 sont abrogés le 1er août 2012.
-
-19
-
-860.113
 
 Art. 65
 Entrée en vigueur
@@ -1114,9 +1116,9 @@ Au nom du Conseil-exécutif,
 le président: Pulver
 le chancelier: Nuspliger
 
-20
-
 860.113
+
+20
 
 Tableau des modifications par date de décision
 Décision
@@ -1140,6 +1142,9 @@ Décision
 27.04.2015
 27.04.2015
 27.04.2015
+25.01.2016
+25.01.2016
+25.01.2016
 
 Entrée en
 vigueur
@@ -1163,6 +1168,9 @@ vigueur
 01.08.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -1190,8 +1198,14 @@ Art. 29 al. 1
 Art. 29 al. 2
 Art. 37 al. 2
 Art. 59 al. 1, a
+Art. 37 al. 2, a
+Art. 37 al. 2, b
+Art. 59 al. 1, a
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1232,6 +1246,9 @@ modifié
 15-38
 15-38
 15-38
+16-010
+16-010
+16-010
 
 21
 
@@ -1260,7 +1277,10 @@ Art. 29 al. 2
 Art. 37 al. 2
 Art. 37 al. 2
 Art. 37 al. 2
+Art. 37 al. 2, a
+Art. 37 al. 2, b
 Art. 59 al. 1
+Art. 59 al. 1, a
 Art. 59 al. 1, a
 
 02.11.2011
@@ -1281,8 +1301,11 @@ Art. 59 al. 1, a
 17.03.2012
 03.03.2014
 27.04.2015
+25.01.2016
+25.01.2016
 03.03.2014
 27.04.2015
+25.01.2016
 
 Entrée en
 vigueur
@@ -1304,14 +1327,20 @@ vigueur
 01.01.2012
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2015
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1350,8 +1379,11 @@ modifié
 12-32
 14-33
 15-38
+16-010
+16-010
 14-33
 15-38
+16-010
 
 1
 
