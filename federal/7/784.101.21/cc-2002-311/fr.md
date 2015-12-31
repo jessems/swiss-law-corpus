@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150901-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er septembre 2015)
+du 14 juin 2002 (Etat le 1er janvier 2016)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -561,7 +561,6 @@ RIR0705
 RIR0806
 RIR0808
 RIR0809
-RIR1001
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -587,7 +586,6 @@ Wind-Profiler
 Stations terriennes fixes de communication par satellite (FSS)
 Stations terriennes mobiles de communication par satellite (MSS)
 Systèmes de radionavigation par satellite (RNSS)
-Systèmes d’alarme
 
 5
 5
@@ -598,11 +596,11 @@ Systèmes d’alarme
 15
 7
 21
-12
+13
 5
 6
-5
-13
+6
+14
 3
 6
 6
@@ -613,7 +611,6 @@ Systèmes d’alarme
 9
 11
 1
-9
 
 28
 
@@ -628,11 +625,13 @@ O de l’OFCOM du 14 nov. 2011 (RO 2011 5265), du 12 avr. 2012 (RO 2012 1921), d
 13 août 2012 (RO 2012 4337), le ch. II de l’O de l’OFCOM du 26 nov. 2012
 (RO 2012 6565), le ch. I des O de l’OFCOM du 12 août 2013 (RO 2013 2649), du
 25 nov. 2013 (RO 2013 4129), du 8 avr. 2014 (RO 2014 919), le ch. II de l’O de
-l’OFCOM du 24 nov. 2014 (RO 2014 4357) et le ch. I de l’O de l’OFCOM du
-11 août 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2771).
-Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
-communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution >
-Appareils et installations > Prescriptions techniques d’interface (RIR).
+l’OFCOM du 24 nov. 2014 (RO 2014 4357), le ch. I des O de l’OFCOM du
+11 août 2015 (RO 2015 2771) et du 23 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4977).
+Les prescriptions applicables aux interfaces peuvent être obtenues auprès de l’Office
+fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne, ou consultées à l’adresse Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique
+en matière d’exécution > Appareils et installations > Prescriptions techniques d’interface
+(RIR).
 
 9
 
@@ -644,6 +643,7 @@ Nº
 
 Titre du document
 
+RIR1001
 RIR1002
 RIR1003
 RIR1004
@@ -662,35 +662,37 @@ RIR1101
 RIR1102
 RIR1108
 
+Systèmes d’alarme
+9
 Applications ferroviaires
 8
-Recherche, suivi et acquisition de données
 10
-11
+Recherche, suivi et acquisition de données
 Radiorepérage
+11
 Applications inductives
 9
-Applications sans fil dans le domaine de la santé
 11
+Applications sans fil dans le domaine de la santé
 Télécommandes de modèles réduits
 6
 Applications à courte portée non spécifiques
 14
-Microphones sans fil
 18
-12
+Microphones sans fil
 Systèmes de transmission de données à large bande
+12
 Identification par fréquence radio (RFID)
 8
+8
 Télématique des transports et du trafic (TTT)
-8
-12
 Applications audio sans fil
+12
 Télécommande, transmission de données et télémétrie à puissance élevée 9
-Applications à bande ultra large (UWB)
 7
-8
+Applications à bande ultra large (UWB)
 Equipements radioamateurs
+8
 Equipements radio CB
 6
 Radiolocalisation (civil)
