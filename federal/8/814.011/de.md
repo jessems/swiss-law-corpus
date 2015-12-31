@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20151001-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 1. Oktober 2015)
+vom 19. Oktober 1988 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10a Absatz 3, 10c und 39 Absatz 1
@@ -53,13 +53,6 @@ b.
 über die Änderung im Verfahren entschieden wird, das bei neuen Anlagen
 für die Prüfung massgeblich ist (Art. 5).
 
-2 Änderungen bestehender Anlagen, die nicht im Anhang aufgeführt sind, unterlie-
-
-gen der Prüfung, wenn:
-a.
-
-die Anlage nach der Änderung einer Anlage im Anhang entspricht und
-
 AS 1988 1931
 1
 SR 814.01
@@ -77,14 +70,23 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 1
 
 814.011
-b.
-
-Art. 3
 
 Schutz des ökologischen Gleichgewichts
 
+2 Änderungen bestehender Anlagen, die nicht im Anhang aufgeführt sind, unterlie-
+
+gen der Prüfung, wenn:
+a.
+
+die Anlage nach der Änderung einer Anlage im Anhang entspricht und
+
+b.
+
 über die Änderung im Verfahren entschieden wird, das bei neuen Anlagen
 für die Prüfung massgeblich ist (Art. 5).
+
+Art. 3
+
 Inhalt und Zweck der Prüfung
 
 1 Bei der Prüfung wird festgestellt, ob das Projekt den Vorschriften über den Schutz
@@ -122,11 +124,7 @@ das kantonale Recht bezeichnet. Die Kantone wählen dasjenige Verfahren, das ein
 frühzeitige und umfassende Prüfung ermöglicht. Sehen die Kantone für bestimmte
 Anlagen eine Sondernutzungsplanung (Detailnutzungsplanung) vor, gilt diese als
 massgebliches Verfahren, wenn sie eine umfassende Prüfung ermöglicht.
-Art. 6
 
-Mehrstufige Prüfung
-
-Sieht der Anhang oder das kantonale Recht eine mehrstufige Prüfung in verschiedenen Verfahrensschritten vor, so wird die Prüfung bei jedem Verfahrensschritt so weit
 6
 7
 
@@ -140,8 +138,13 @@ Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 20
 
 Umweltverträglichkeitsprüfung. V
 
+Art. 6
+
 814.011
 
+Mehrstufige Prüfung
+
+Sieht der Anhang oder das kantonale Recht eine mehrstufige Prüfung in verschiedenen Verfahrensschritten vor, so wird die Prüfung bei jedem Verfahrensschritt so weit
 durchgeführt, als die Auswirkungen des Projektes auf die Umwelt für den jeweiligen
 Entscheid bekannt sein müssen.
 
@@ -740,8 +743,8 @@ der Freisetzungsverordnung vom 25. Aug. 1999 (AS 1999 2783), Ziff. II 7 der V vo
 10. Dez. 2004 (AS 2005 601), Art. 71 Ziff. 2 der Seilbahnverordnung vom 21. Dez. 2006
 (AS 2007 39), Ziff. II der V vom 19. Sept. 2008 (AS 2008 4621), Ziff. III 1 der V vom
 13. Mai 2009 (AS 2009 2525), Anhang 5 Ziff. 6 der Einschliessungsverordnung vom
-9. Mai 2012 (AS 2012 2777), Ziff. III 1 der V vom 29. April 2015 (AS 2015 1337) und
-Ziff. II der V vom 12. Aug. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2903).
+9. Mai 2012 (AS 2012 2777), Ziff. III 1 der V vom 29. April 2015 (AS 2015 1337),
+Ziff. II der V vom 12. Aug. 2015 (AS 2015 2903) und Anhang 6 Ziff. 5 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
 SR 725.11
 
 814.011
@@ -808,10 +811,9 @@ Beschlussfassung durch den Bundesrat betreffend die Erteilung der
 Konzession (Art. 6 Eisenbahngesetz
 vom 20. Dez. 1957)
 2. Stufe:
-Plangenehmigung durch die
-Genehmigungsbehörde
-(Art. 18 Abs. 1 Eisenbahngesetz
-vom 20. Dez. 1957)
+Plangenehmigung durch die Genehmigungsbehörde (Art. 18 Abs. 1
+Eisenbahngesetz vom 20. Dez.
+1957)
 
 12.2
 
@@ -1042,8 +1044,7 @@ einer installierten Leistung von
 mehr als 3 MW
 a. an internationalen Gewässern
 sowie an Gewässerstrecken, die
-in verschiedenen Kantonen
-liegen und bei denen sich die
+in verschiedenen Kantonen liegen und bei denen sich die
 Kantone über die Verleihung
 der Wasserrechte nicht einigen
 können
@@ -1269,6 +1270,24 @@ Kernanlagen zur Zwischenlagerung von abgebrannten
 Brennelementen sowie zur Konditionierung oder Zwischenlagerung
 von radioaktiven Abfällen
 
+40.3
+
+…
+
+40.4
+
+Deponien der Typen C, D und E
+
+40.5
+
+…
+
+40.6
+
+…
+
+18
+
 1. Stufe:
 Rahmenbewilligungsverfahren
 (Art. 12 ff. Kernenergiegesetz vom
@@ -1277,35 +1296,8 @@ Rahmenbewilligungsverfahren
 Baubewilligungsverfahren
 (Art. 15 ff. Kernenergiegesetz vom
 21. März 2003)
-
-40.3
-
-…
-
-40.4
-
-Inertstoffdeponien mit einem
-Deponievolumen von mehr als
-500 000 m3
-
 Durch das kantonale Recht zu
 bestimmen
-
-40.5
-
-Reaktordeponien
-
-Durch das kantonale Recht zu
-bestimmen
-
-40.6
-
-Reststoffdeponien
-
-Durch das kantonale Recht zu
-bestimmen
-
-18
 
 814.011
 
