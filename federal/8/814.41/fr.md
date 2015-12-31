@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)"
 short: "OPB"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20150201-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection contre le bruit
 814.41
 
 (OPB)
-du 15 décembre 1986 (Etat le 1er février 2015)
+du 15 décembre 1986 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 5, 12, al. 2, 13, al. 1, 16, al. 2, 19, 21, al. 2, 23, 39, al. 1, 40 et 45 de la loi
@@ -181,8 +181,8 @@ ment d’une installation fixe sont limitées par les prescriptions sur les inst
 fixes.
 Art. 53
 
-Evaluation de la conformité et marquage des appareils
-et des machines
+Evaluation de la conformité et marquage des appareils et
+des machines
 
 1 Les appareils et les machines prévus pour une utilisation à l’air libre ne seront mis
 
@@ -839,8 +839,8 @@ Art. 28
 Abrogé
 
 Chapitre 5
-Exigences posées aux zones à bâtir et permis de construire
-dans des secteurs exposés au bruit
+Exigences posées aux zones à bâtir et permis de construire dans des
+secteurs exposés au bruit
 Art. 29
 
 Délimitation de nouvelles zones à bâtir et de nouvelles zones
@@ -904,8 +904,8 @@ d’immission, le permis de construire ne sera délivré qu’avec l’assentime
 
 Art. 31a24
 
-Dispositions spéciales concernant les aéroports où circulent
-de grands avions
+Dispositions spéciales concernant les aéroports où circulent de
+grands avions
 
 1 Pour les aéroports où circulent de grands avions, les valeurs limites de planification
 
@@ -1060,11 +1060,8 @@ b.
 la construction, la modification ou la démolition d’autres ouvrages, si les
 projets sont déjà mis à l’enquête publique au moment de la détermination.
 
-3 Pour la détermination des immissions de bruit dues aux installations ferroviaires,
+3 …29
 
-qui sont régies par la loi fédérale du 24 mars 2000 sur la réduction du bruit émis par
-les chemins de fer29, l’autorité tient également compte du répertoire des émissions
-établi conformément à cette loi.
 Art. 3730
 
 Cadastres de bruit
@@ -1089,11 +1086,15 @@ b.
 
 les modèles de calcul utilisés;
 
+c.
+
+les données d’entrée pour le calcul du bruit;
 Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
 (RO 2004 4167).
 Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
 (RO 2004 4167).
-RS 742.144
+Abrogé par l’art. 15 de l’O du 4 déc. 2015 sur la réduction du bruit émis par les chemins
+de fer, avec effet au 1er janv. 2016 (RO 2015 5691).
 Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004
 (RO 2004 4167).
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
@@ -1104,10 +1105,6 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1e
 814.41
 
 Protection de l’équilibre écologique
-
-c.
-
-les données d’entrée pour le calcul du bruit;
 
 d.
 
@@ -1486,8 +1483,8 @@ n’est pas encore entré en force.
 Art. 4851
 Art. 48a52
 
-Assainissement et mesures d’isolation acoustique
-concernant les routes
+Assainissement et mesures d’isolation acoustique concernant
+les routes
 
 1 Les subventions pour l’assainissement et les mesures d’isolation acoustique qui ont
 été allouées selon l’ancien droit sont versées sur la base de cette allocation.
@@ -1791,8 +1788,8 @@ les besoins, y compris les déplacements de service.
 
 33
 
-Détermination du trafic moyen de jour et de nuit
-des véhicules à moteur
+Détermination du trafic moyen de jour et de nuit des véhicules à
+moteur
 
 1 Le trafic moyen de jour et de nuit (Nt, Nn) ainsi que les volumes de trafic partiels
 
@@ -1841,8 +1838,7 @@ de planification du trafic.
 
 34
 
-Détermination du trafic moyen de jour et de nuit
-des trains
+Détermination du trafic moyen de jour et de nuit des trains
 
 Le trafic moyen de jour et de nuit des trains est déterminé comme il suit:
 
@@ -2133,8 +2129,8 @@ les installations industrielles et artisanales (annexe 6, ch. 1).
 21
 
 Valeurs limites d’exposition
-Valeurs limites d’exposition au bruit causé par le trafic
-des petits aéronefs, en Lrk
+Valeurs limites d’exposition au bruit causé par le trafic des petits
+aéronefs, en Lrk
 
 Degré de sensibilité
 (art. 43)
@@ -2185,8 +2181,8 @@ Protection contre le bruit. O
 
 22
 
-Valeurs limites d’exposition au bruit causé par l’ensemble
-du trafic des petits aéronefs et des grands avions, en Lr
+Valeurs limites d’exposition au bruit causé par l’ensemble du
+trafic des petits aéronefs et des grands avions, en Lr
 
 Pour le bruit causé par l’ensemble du trafic sur les aérodromes civils où circulent de
 grands avions, les valeurs limites d’exposition suivantes sont applicables en plus des
@@ -2194,8 +2190,8 @@ valeurs limites d’exposition en Lrk:
 
 221
 
-Valeurs limites d’exposition pour la journée
-(06 à 22 heures), en Lrt
+Valeurs limites d’exposition pour la journée (06 à 22 heures),
+en Lrt
 
 Degré de sensibilité
 (art. 43)
@@ -2237,9 +2233,9 @@ Lrt en dB(A)
 70
 75
 
-Valeurs limites d’exposition pour la première
-(22 à 23 heures), la deuxième (23 à 24 heures) et
-la dernière heure de la nuit (05 à 06 heures), en Lrn
+Valeurs limites d’exposition pour la première (22 à 23 heures), la
+deuxième (23 à 24 heures) et la dernière heure de la nuit
+(05 à 06 heures), en Lrn
 
 Degré de sensibilité
 (art. 43)
@@ -2332,8 +2328,8 @@ L max en dB(A)
 90
 95
 
-Détermination du niveau d’évaluation Lrk
-pour le bruit causé par le trafic des petits aéronefs
+Détermination du niveau d’évaluation Lrk pour le bruit causé
+par le trafic des petits aéronefs
 Principes
 
 31
@@ -2351,8 +2347,7 @@ nef. Les procédures atterrissage-décollage immédiat comptent pour deux mouvem
 
 32
 
-Nombre de mouvements n pour les aérodromes civils
-existants
+Nombre de mouvements n pour les aérodromes civils existants
 
 Pour établir le nombre de mouvements n sur les aérodromes civils existants, il faut:
 
@@ -2384,16 +2379,15 @@ Nombre de mouvements n pour les aérodromes civils nouveaux
 1 Pour les aérodromes civils qui doivent être construits ou modifiés, le nombre de
 
 mouvements n est déterminé sur la base de prévisions du trafic.
+2 Lorsqu’il n’est pas possible d’établir des prévisions détaillées, n est calculé à partir
 
+du nombre annuel de mouvements prévisibles N comme suit:
 32
 
 814.41
 
 Protection contre le bruit. O
 
-2 Lorsqu’il n’est pas possible d’établir des prévisions détaillées, n est calculé à partir
-
-du nombre annuel de mouvements prévisibles N comme suit:
 n = (N  2,4) / (365  12)
 
 34
@@ -2411,9 +2405,8 @@ K = l0  log (N/15 000)
 pour N  15 000
 pour N  15 000
 
-Détermination du niveau d’évaluation Lr
-pour l’ensemble du trafic sur les aérodromes civils où
-circulent de grands avions
+Détermination du niveau d’évaluation Lr pour l’ensemble du
+trafic sur les aérodromes civils où circulent de grands avions
 Principes
 
 1 Le niveau d’évaluation Lr pour le bruit causé par l’ensemble du trafic sur les aéro-
@@ -2448,21 +2441,20 @@ d’exploitation.
 
 2 Pour les aérodromes civils qui doivent être construits ou modifiés, les opérations
 de vol sont déterminées sur la base de prévisions du trafic.
+3 Les vols qui ont lieu après la deuxième (23 à 24 heures) et avant la dernière heure
+
+de la nuit (05 à 06 heures) sont attribués à la deuxième heure de la nuit (23 à 24 heures).
 
 33
 
 814.41
 
-Protection de l’équilibre écologique
-
-3 Les vols qui ont lieu après la deuxième (23 à 24 heures) et avant la dernière heure
-
-de la nuit (05 à 06 heures) sont attribués à la deuxième heure de la nuit (23 à 24 heures).
-
 5
 
-Détermination du niveau de bruit maximum moyen
-L max pour les hélistations
+Protection de l’équilibre écologique
+
+Détermination du niveau de bruit maximum moyen L max pour
+les hélistations
 
 1 Pour les hélistations, le niveau de bruit maximum moyen L max est la moyenne
 énergétique du niveau de bruit maximum d’un nombre représentatif de survols ou de
@@ -2478,8 +2470,8 @@ Protection contre le bruit. O
 Annexe 6
 (art. 40, al. 1)
 
-Valeurs limites d’exposition au bruit de l’industrie
-et des arts et métiers
+Valeurs limites d’exposition au bruit de l’industrie et
+des arts et métiers
 1
 
 Champ d’application
@@ -2747,8 +2739,8 @@ Protection de l’équilibre écologique
 Annexe 759
 (art. 40, al. 1)
 
-Valeurs limites d’exposition au bruit des installations
-de tir civiles
+Valeurs limites d’exposition au bruit des installations de
+tir civiles
 1
 
 Champ d’application
@@ -3157,8 +3149,8 @@ Protection de l’équilibre écologique
 Annexe 962
 (art. 40, al. 1)
 
-Valeurs limites d’exposition au bruit des places d’armes,
-de tir et d’exercice militaires
+Valeurs limites d’exposition au bruit des places d’armes, de tir et
+d’exercice militaires
 1
 
 Champ d’application

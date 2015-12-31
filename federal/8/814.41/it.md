@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20150201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20150201-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro l’inquinamento fonico
 814.41
 
 (OIF)
-del 15 dicembre 1986 (Stato 1° febbraio 2015)
+del 15 dicembre 1986 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5, 12 capoverso 2, 13 capoverso 1, 16 capoverso 2, 19, 21
@@ -656,7 +656,7 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 Protezione dell’equilibrio ecologico
 
-Sezione 2: 17
+Sezione 2:17
 Sussidi federali per il risanamento e i provvedimenti d’isolamento
 acustico nel caso di strade principali e altre strade esistenti
 Art. 21
@@ -1042,10 +1042,8 @@ b.
 
 alla costruzione, alla modifica o alla demolizione di altri edifici, se, al momento della determinazione, i relativi progetti sono già pubblicati.
 
-3 Per determinare le immissioni foniche causate da impianti ferroviari esistenti ai
+3 ...29
 
-quali si applica la legge federale del 24 marzo 200029 concernente il risanamento
-fonico delle ferrovie, l’autorità tiene conto anche del piano delle emissioni contemplato da tale legge.
 Art. 3730
 
 Catasto dei rumori
@@ -1093,7 +1091,8 @@ il numero delle persone esposte ad immissioni foniche superiori ai valori limite
 
 Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
 Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-RS 742.144
+Abrogato dell’art. 15 dell’O del 4 dic. 2015 concernente il risanamento fonico delle
+ferrovie, con effetto dal 1° gen. 2016 (RU 2015 5691).
 Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
 Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3223).
@@ -2413,8 +2412,8 @@ Inquinamento fonico. O
 Allegato 6
 (art. 40 cpv. 1)
 
-Valori limite d’esposizione al rumore dell’industria
-e delle arti e mestieri
+Valori limite d’esposizione al rumore dell’industria e delle arti e
+mestieri
 1
 
 Campo d’applicazione
@@ -2866,8 +2865,7 @@ Inquinamento fonico. O
 Allegato 861
 (art. 40 cpv. 1)
 
-Valori limite d’esposizione al rumore degli aerodromi
-militari
+Valori limite d’esposizione al rumore degli aerodromi militari
 1
 
 Campo d’applicazione
@@ -3048,8 +3046,8 @@ Protezione dell’equilibrio ecologico
 Allegato 962
 (art. 40 cpv. 1)
 
-Valori limite d’esposizione al rumore su piazze d’armi,
-di tiro e d’esercizio militari
+Valori limite d’esposizione al rumore su piazze d’armi, di tiro e
+d’esercizio militari
 1
 
 Campo d’applicazione
