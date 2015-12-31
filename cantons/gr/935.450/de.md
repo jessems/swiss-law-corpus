@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "935.450"
 title: "Gesetz über das Lotteriewesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/39703/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/39708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7741"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 935.450
 
 Gesetz über das Lotteriewesen
-Vom 24. April 2006 (Stand 1. Januar 2011)
+Vom 24. April 2006 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die
@@ -63,8 +63,7 @@ Art. 3
 Bewilligungs- und Vollzugsinstanzen
 1
 Die Bewilligung wird erteilt:
-a)
-für Unterhaltungslotterien vom zuständigen Kreisamt;
+a) * für Unterhaltungslotterien von der zuständigen Gemeinde;
 b)
 für die übrigen Lotteriearten von der zuständigen Dienststelle.
 2
@@ -148,8 +147,8 @@ Vermerk: Vom … des Kantons Graubünden am ... bewilligte Lotterie.
 Art. 9
 Ziehung
 1
-Die Ziehung ist öffentlich und unter Beizug der zuständigen Kreispräsidentin oder
-des zuständigen Kreispräsidenten, einer Notarin oder eines Notars oder der Kreisnotarin oder des Kreisnotars vorzunehmen.
+Die Ziehung ist öffentlich und unter Beizug der vom Vorstand der zuständigen
+Gemeinde bezeichneten Person, einer Notarin oder eines Notars oder der Regionalnotarin oder des Regionalnotars vorzunehmen. *
 2
 Innert 14 Tagen seit der Ziehung stellt die mitwirkende Amtsperson das von ihr
 verfasste Protokoll über den Ziehungsvorgang mit der Ziehungsliste der Bewilli gungsinstanz zu.
@@ -339,8 +338,8 @@ Bei schweren Widerhandlungen und bei Rückfall ist die erteilte Bewilligung zu w
 Art. 25 *
 Zustellung von Entscheiden und Bewilligungen
 1
-Die Strafbehörden und die Kreisämter haben Entscheide und Bewilligungen, die
-das Lotteriewesen betreffen, der zuständigen Dienststelle unaufgefordert einzusenden.
+Die Strafbehörden und die Gemeinden haben Entscheide und Bewilligungen, die
+das Lotteriewesen betreffen, der zuständigen Dienststelle unaufgefordert einzusenden. *
 Art. 26
 Richtlinien
 1
@@ -371,6 +370,9 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
+13.01.2015
+13.01.2015
 
 8
 
@@ -380,6 +382,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -387,6 +392,9 @@ Art. 4 Abs. 2
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 25
+Art. 3 Abs. 1, a)
+Art. 9 Abs. 1
+Art. 25 Abs. 1
 
 Änderung
 Erstfassung
@@ -394,48 +402,69 @@ geändert
 geändert
 aufgehoben
 totalrevidiert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 3331
 2010, 2415
 2010, 2415
 2010, 2415
+2015-008
+2015-008
+2015-008
 
 935.450
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, a)
 Art. 4 Abs. 2
+Art. 9 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 25
+Art. 25 Abs. 1
 
 Beschluss
 24.04.2006
+13.01.2015
 31.08.2006
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 
 Inkrafttreten
 22.08.2006
+01.01.2016
 01.01.2007
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 totalrevidiert
+geändert
 
 AGS Fundstelle
+2015-008
 2006, 3331
+2015-008
 2010, 2415
 2010, 2415
 2010, 2415
+2015-008
 
 9
