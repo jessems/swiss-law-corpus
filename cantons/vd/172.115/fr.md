@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.115"
 title: "LOI sur l'organisation du Conseil d'Etat"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/116325/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/116338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21232"
 format: "pdf"
 ---
 
-Adopté le 11.02.1970, entrée en vigueur le 01.04.1970 - Etat au 01.11.2007 (en vigueur)
+Adopté le 11.02.1970, entrée en vigueur le 01.04.1970 - Etat au 01.01.2016 (en vigueur)
 
 LOI
 sur l'organisation du Conseil d'Etat
@@ -271,6 +271,18 @@ réalisation du programme de législature.
 
 L. organisation du Conseil d'Etat
 
+Art. 24b 19
+1
+
+Le Conseil d'Etat met en œuvre une commission de prospective, qui remplit les missions attribuées à l'organe de
+prospective prévu à l'article 72 de la Constitution.
+1bis
+La composition de la commission de prospective est ratifiée par le Grand Conseil en début de législature.
+2
+Le Conseil d'Etat exploite les travaux de la commission de prospective notamment dans le cadre de l'élaboration du
+Programme de législature.
+3
+Le Conseil d'Etat règle les modalités d'organisation de la commission de prospective.
 Art. 25
 Successions, legs et donations 11
 1
@@ -527,10 +539,25 @@ Art. 53
 Art. 54
 Commissions 17
 1
-Les membres des commissions permanentes sont nommés pour cinq ans dans l'année du renouvellement intégral du
-Conseil d'Etat.
+En plus des commissions instituées par des lois spéciales, seul le Conseil d'Etat peut crééer des commissions permanentes,
+dans un but de conseil ou d'appui au gouvernement et à l'administration cantonale.
 2
-Ils sont relevés de leur mandat à la fin de l'année où ils atteignent l'âge de 70 ans révolus.
+La raison d'être, les tâches et la composition des commissions permanentes instituées par le Conseil d'Etat sont
+réexaminées aussi souvent que nécessaire, mais au moins tous les cinq ans.
+Art. 54a
+Nomination et fin de mandat
+1
+Les membres des commissions permanentes sont nommés pour cinq ans dans l'année suivant le début de la nouvelle
+législature.
+2
+Sauf dérogation expresse du Conseil d'Etat, ils sont relevés de leur mandat à la fin de l'année où ils atteignent l'âge
+de 70 ans révolus.
+3
+Le Conseil d'Etat peut en tout temps relever de son mandat un membre d'une commission qu'il a nommé de son propre
+chef, sans être tenu de lui en indiquer les motifs.
+4
+En cas de démission, de révocation ou de fin de mandat pour cause d'âge, le membre sortant peut être remplacé pour le
+restant de la durée de la législature.
 Art. 55
 1
 
@@ -539,13 +566,42 @@ Le Conseil d'Etat peut instituer des commissions temporaires pour l'étude d'un 
 Art. 56
 1
 
-Le Conseil d'Etat peut en tout temps relever de son mandat un membre d'une commission, sans être tenu de lui en indiquer
-les motifs.
+Le Conseil d'Etat veille à la représentation équilibrée des deux sexes et à la représentation adéquate des différents groupes
+d'intérêt au sein des commissions.
 Art. 57
 1
 
 Les membres des commissions sont indemnisés selon un barème Aque fixe le Conseil d'Etat.
 
+Art. 57a
+Annonce des intérêts et récusation
+1
+Un membre d'une commission qui a un intérêt personnel dans un objet traité par la commission est tenu de le signaler
+avant de s'exprimer à son sujet. Cette annonce est consignée au procès-verbal.
+2
+L'obligation de récusation est régie par les lois applicables à l'activité de la commission.
+
+172.115
+
+L. organisation du Conseil d'Etat
+
+Art. 57b
+Champ d'application des articles consacrés aux commissions
+1
+Sauf dispositions légales contraires expresses, les articles 54a, 56, 57 et 57a s'appliquent aux commissions instituées par
+des lois spéciales ainsi qu'aux commissions temporaires.
+Art. 57c
+Commissions départementales
+1
+Le Conseil d'Etat émet des directives à l'attention des départements qui créent des commissions temporaires incluant des
+personnes extérieures à l'administration cantonale.
+Art. 57d
+Recensement des commissions
+1
+La Chancellerie d'Etat tient un registre public des commissions permanentes et temporaires instituées par la loi ou le
+Conseil d'Etat.
+2
+Ce registre fait figurer ces commissions selon une terminologie uniforme.
 Art. 58
 Délégués de l'Etat
 1
@@ -567,10 +623,7 @@ Le Conseil d'Etat a sous ses ordres immédiats un préfet dans chaque district.
 2
 Le Conseil d'Etat fixe l'organisation des préfectures et détermine leur personnel.
 
-172.115
 Chapitre VI
-
-L. organisation du Conseil d'Etat
 
 Organisation de l'Administration générale 17
 
@@ -617,6 +670,11 @@ plusieurs tâches particulières.
 3
 En outre, le secrétariat général peut assumer des tâches logistiques ou d'appui pour le compte des services du département,
 par exemple en matière de gestion du personnel, de finances et de comptabilité, de recherche ou d'informatique.
+
+172.115
+
+Gouvernement
+
 Art. 65
 Propositions des départements au Conseil d'Etat
 1
@@ -657,38 +715,24 @@ Art. 70
 Les départements disposent, chacun dans le cadre de ses attributions, des fonds spéciaux conformément à leur destination.
 Sont réservés les cas où la décision du Conseil d'Etat est nécessaire.
 
-172.115
-
-Gouvernement
-
 Chapitre VII
 Art. 71 3, 13
 
 …
 
-Art. 72
-
-3, 13
-
-…
-
-Art. 73
-
-4, 5, 13
+Art. 72 3, 13
 
 …
 
 Attributions des départements
 
+Art. 73 4, 5, 13 …
 Art. 74 1, 2, 13 …
 Art. 75 8, 13
-Art. 76
-
-5, 8, 9, 13
 
 …
-…
 
+Art. 76 5, 8, 9, 13…
 Art. 77 9, 10, 11, 13
 …
 Art. 78 13
@@ -717,7 +761,11 @@ a. de la proclamation du résultat prévue aux articles 41, 96, 98 et 99, s'il s
 Conseil d'Etat ou au Conseil des Etats, d'une votation ou d'une élection communale ;
 b. de la publication de l'arrêté du Conseil d'Etat prévue à l'article 43, s'il s'agit d'une votation cantonale ou fédérale.
 
+172.115
+
 Art. 80 13
+
+L. organisation du Conseil d'Etat
 
 …
 
@@ -737,12 +785,10 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 l'exception de l'article 79 qui entrera en vigueur le 1er mars 1970.
 
 Chapitre IX
-Art. 83
 
 Dispositions transitoires de la loi du 17 juin 1997
 
-13
-
+Art. 83 13
 1
 
 Le Conseil d'Etat adoptera et publiera le règlement prévu à l'article 61, alinéa 2, ci-dessus dès l'échéance du délai
@@ -756,11 +802,6 @@ la session d'avril 1998.
 2
 Les coûts provoqués par les modifications d'organisation seront portés soit au budget 1998 selon la procédure applicable
 aux crédits supplémentaires, soit au budget ordinaire des exercices suivants, selon leur date de comptabilisation.
-
-172.115
-
-L. organisation du Conseil d'Etat
-
 Art. 85 13
 1
 
@@ -778,7 +819,7 @@ d'un département, d'une personne ou d'un organisme intéressé, le Conseil d'Et
 compétence.
 
 en vigueur
-Etat au 01.11.2007
+Etat au 01.01.2016
 
 Tableau des modifications ( LOCE )
 
@@ -796,7 +837,7 @@ EMPL :
 02.02 1970 pm 1179
 
 2ème débat :
-11.02.1970 am 1397
+11.02.1970 am 1383
 
 172.115-01
 
@@ -1652,6 +1693,14 @@ Modification
 
 historique
 
+21
+
+3-4
+
+Introduction
+
+historique
+
 21a
 
 Introduction
@@ -1659,10 +1708,6 @@ Introduction
 historique
 
 21b
-
-Introduction
-
-historique
 
 Introduction
 
@@ -1727,10 +1772,6 @@ historique
 Modification
 
 historique
-
-21
-
-3-4
 
 37
 
@@ -1805,10 +1846,96 @@ Introduction
 
 Alinéa(s)
 
+172.115-19
+
+modif. en
+bloc le 08.12.2015
+
+(RA/FAO 15.12.2015)
+
 ev le 01.11.2007
 
 (RA/FAO 06.11.2007)
 Actes liés
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 08.03.2016)
+Actes liés
+
+Art.
+24b
+
+Alinéa(s)
+
+172.115-20
+
+En vigueur le
+
+modif. en
+bloc le 12.06.2018
+
+Etat
+Introduction
+
+(RA/FAO 26.06.2018)
+
+historique
+
+ev le 01.10.2018
+
+(RA/FAO 25.09.2018)
+Actes liés
+
+Art.
+54
+
+Alinéa(s)
+1,2
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+57a
+
+Introduction
+
+historique
+
+57b
+
+Introduction
+
+historique
+
+54a
+56
+
+1
+
+En vigueur le
+
+57c
+
+Introduction
+
+historique
+
+57d
+
+Introduction
 
 historique
 
