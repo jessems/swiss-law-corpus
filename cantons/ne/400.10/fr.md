@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/53690/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/53691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général sur l'accueil des enfants (REGAE)
 
 Etat au
 er
-1 août 2015
+1 janvier 2016
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -265,12 +265,12 @@ par place d'accueil
 1Les institutions doivent disposer d'un espace intérieur équivalent à 3
 
 m au moins par place d'accueil.
+2Les
+
 meubles, la buanderie, la cuisine, l’espace réservé au personnel, les
 sanitaires, le lieu de repos des enfants, les corridors, la cave, les sous-sols et
 autres lieux de passage ne sont pas pris en considération dans le calcul de
 l'espace intérieur.
-2Les
-
 Personnel
 d’encadrement
 des enfants
@@ -592,7 +592,7 @@ facturation
 Prix coûtant bruts
 
 Art. 3926) Les prix coûtants bruts correspondent, par jour, à:
-a) 110 francs pour l'accueil préscolaire;
+a) 115 francs pour l'accueil préscolaire;
 b) 75 francs pour l'accueil parascolaire 1er cycle scolaire;
 c) 60 francs pour l'accueil parascolaire 2ème cycle scolaire.
 
@@ -600,7 +600,7 @@ Prix de référence
 de facturation
 
 Art. 4027) Les prix de référence de facturation correspondent, par jour, à:
-a) 80 francs pour l'accueil préscolaire;
+a) 85 francs pour l'accueil préscolaire;
 b) 60 francs pour l'accueil parascolaire 1er cycle scolaire;
 c) 50 francs pour l'accueil parascolaire 2ème cycle scolaire.
 
@@ -649,22 +649,21 @@ ladite contribution.
 
 La demande de réduction est adressée au conseil de gestion du fonds
 accompagnée des pièces justificatives.
-Rapport annuel de
-gestion
 
-Art. 45 1Chaque caisse adresse au fonds un rapport annuel de gestion
-portant notamment sur le montant des contributions perçues et l'état du
-contentieux.
 26)
 
 er
 
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014 et A du
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014, A du 27
 er
-27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015 et A du 16 décembre 2015 (FO 2015
+er
+N° 50) avec effet au 1 janvier 2016
 27)
 er
-Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015 et A du 16
+er
+décembre 2015 (FO 2015 N° 51) avec effet au 1 janvier 2016
 28)
 er
 Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
@@ -672,6 +671,12 @@ Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
 8
 
 400.10
+Rapport annuel de
+gestion
+
+Art. 45 1Chaque caisse adresse au fonds un rapport annuel de gestion
+portant notamment sur le montant des contributions perçues et l'état du
+contentieux.
 2
 
 Elle joint à ce rapport l'attestation de conformité établie par son organe de
@@ -742,10 +747,6 @@ e est une constante correspondant à la base du logarithme népérien (e =
 2.718…);
 1.23 correspond au coefficient déterminant la courbe exponentielle;
 cc correspond à la capacité contributive.
-1bis
-
-Le taux de participation des représentants légaux ne peut pas dépasser
-100%.
 
 29)
 
@@ -756,6 +757,10 @@ Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
 9
 
 400.10
+1bis
+
+Le taux de participation des représentants légaux ne peut pas dépasser
+100%.
 2
 
 Selon le mode de fréquentation de l'enfant, le taux de participation des
@@ -812,13 +817,6 @@ d) 90% sur la facture du 5ème enfant accueilli.
 
 Le premier enfant est le plus jeune enfant accueilli.
 
-CHAPITRE 6
-Structures d'accueil extrafamilial
-Facturation du
-coût de l'accueil
-
-Art. 57 1Sur indication de la commune de domicile des enfants placés, la
-structure d'accueil subventionnée facture aux représentants légaux le coût de
 30)
 
 er
@@ -839,6 +837,13 @@ er
 10
 
 400.10
+CHAPITRE 6
+Structures d'accueil extrafamilial
+Facturation du
+coût de l'accueil
+
+Art. 57 1Sur indication de la commune de domicile des enfants placés, la
+structure d'accueil subventionnée facture aux représentants légaux le coût de
 l'accueil qui leur incombe.
 2Elle facture aux communes de domicile des représentants le coût de l’accueil
 
@@ -897,24 +902,19 @@ c) arrêté fixant le montant des subventions forfaitaires octroyées aux
 structures d'accueil de la petite enfance, du 27 mars 200636);
 d) arrêté fixant le prix de référence de la journée pour les structures d'accueil
 de la petite enfance, du 5 juin 200237);
-e) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-parascolaire, du 10 janvier 201138).
-
 34)
 
 FO 2002 N° 87
 FO 2002 N° 42
 36)
 FO 2006 N° 24
-37)
-FO 2002 N° 42
-38)
-FO 2011 N° 2
 35)
 
 11
 
 400.10
+e) arrêté fixant le prix de référence de la journée pour les structures d'accueil
+parascolaire, du 10 janvier 201138).
 Dispositions
 transitoires
 1. Subventionnement des
@@ -963,4 +963,10 @@ L'article 54, alinéa 3, entre en vigueur le 1er août 2012.
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
+37)
+38)
+
 12
+
+FO 2002 N° 42
+FO 2011 N° 2
