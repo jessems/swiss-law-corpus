@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.11"
 title: "Zivilstandsreglement"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/24881/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/24882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5541"
 format: "pdf"
 ---
@@ -211,10 +211,9 @@ Art. 14
 
 Monatliche Mitteilungen
 
-1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte meldet dem Amt für
+1 Die Zivilstandsbeamtin oder der Zivilstandsbeamte meldet der Kantonalen
 
-Erbschafts- und Schenkungssteuern innerhalb der ersten acht Tage jedes
-Monats:
+Steuerverwaltung innerhalb der ersten acht Tage jedes Monats:
 a) alle Todesfälle, die sich im vergangenen Monat in ihrem oder seinem
 Amtskreis ereignet haben und im Kanton ansässige Personen betreffen;
 b) alle Todesfälle, die sich im vergangenen Monat ausserhalb des Kantons
@@ -224,13 +223,6 @@ betreffen.
 Friedensgericht innerhalb der ersten acht Tage jedes Monats alle
 Eheschliessungen von Eltern, deren Kind vor der Eheschliessung geboren
 wurde, im Kanton.
-
-5
-
-Zivilstand – R
-
-211.2.11
-
 Art. 15
 
 Mitteilung von fürs Ausland bestimmten Tatsachen (Art. 54
@@ -238,7 +230,14 @@ ZStV)
 1 Das Amt nimmt die Mitteilungen von Zivilstandsereignissen, die
 Ausländerinnen und Ausländer betreffen, entgegen; es leitet sie weiter an
 das Amt für Bevölkerung und Migration.
+5
+
+Zivilstand – R
+
+211.2.11
+
 2 Das Amt und das Amt für Bevölkerung und Migration führen den nötigen
+
 Austausch über Zivilstandereignisse.
 3 Todesfälle von ausländischen Staatsangehörigen müssen unverzüglich der
 betreffenden ausländischen Vertretung mitgeteilt werden. Die Dokumente
@@ -282,27 +281,24 @@ Vom Amt erhobene kantonale Gebühren
 Fr.
 
 a) Entscheid über eine Adoption
-
-100.– bis 1000.–
-6
-
-Zivilstand – R
-
 b) Entscheid über die Änderung
 eines Familiennamens oder eines Vornamens
 2 Im Übrigen gilt der Tarif der Verwaltungsgebühren.
 
-211.2.11
 100.– bis 1000.–
+100.– bis 1000.–
+
+6
+
+Zivilstand – R
+
+211.2.11
 
 5. KAPITEL
 Bestimmungen über die Adoption
 Art. 19
-
 Allgemein (Art. 268a ZGB, Art. 29c ZStG)
-
 1 Das Jugendamt ist die zuständige zentrale Behörde des Kantons im Sinne
-
 der AdoV. Es führt die Untersuchung nach Artikel 268a ZGB durch, die
 jeder Aufnahme zur Adoption vorausgeht.
 2 Der Entscheid über eine Adoption oder das Urteil zur Aufhebung der
@@ -337,17 +333,16 @@ a) Im Allgemeinen
 Jugendamt zuständig für das Bewilligungsverfahren zur Aufnahme von
 Kindern zur Adoption und die Begleitung und Beaufsichtigung des
 Pflegeverhältnisses bis zur Adoption.
+2 Es arbeitet namentlich mit dem Friedensgericht zusammen für die
+Ernennung einer Vormundin oder eines Vormunds oder einer Beiständin
+oder eines Beistands für das Kind sowie mit den Migrationsbehörden des
+
 7
 
 Zivilstand – R
 
 211.2.11
 
-2
-
-Es arbeitet namentlich mit dem Friedensgericht zusammen für die
-Ernennung einer Vormundin oder eines Vormunds oder einer Beiständin
-oder eines Beistands für das Kind sowie mit den Migrationsbehörden des
 Bundes und des Kantons für den Erhalt einer Aufenthaltsbewilligung für
 Kinder aus dem Ausland.
 3 Ist das Adoptionsdossier günstig und sind die Anforderungen des Bundes
@@ -385,20 +380,20 @@ vor und erstellt einen Untersuchungsbericht.
 3 Das Dossier wird dem Jugendamt zur Stellungnahme übermittelt.
 4 Das Amt schliesst das Adoptionsdossier ab und übermittelt es der
 Direktion für den Adoptionsentscheid.
-
-8
-
-Zivilstand – R
-
-211.2.11
-
 6. KAPITEL
 Schlussbestimmungen
 Art. 25
 Aufhebung bisherigen Rechts
 Das Zivilstandsreglement vom 2. Dezember 1986 (SGF 211.2.11) wird
 aufgehoben.
+
+8
+
+Zivilstand – R
+
 Art. 26
+
+211.2.11
 
 Inkrafttreten
 
