@@ -3,301 +3,188 @@ jurisdiction: "NW"
 number: "332.21"
 title: "Verordnung über die Landschaftsschutzzonen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/65769/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/332.21/versions/869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12747"
-format: "pdf"
+format: "lexwork"
 ---
 
-332.21 Verordnung über die Landschaftsschutzzonen (Landschaftsschutzverordnung, LSchV 11 )
-vom 01. April 1998 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 6 des Gesetzes vom 24. April 1988 über den Naturund Heimatschutz (Heimatschutzgesetz) 2 sowie der Bundesgesetzgebung über die Moorlandschaften 3 ,
+332.21
+
+Verordnung<br>über die Landschaftsschutzzonen \*
+
+(Landschaftsschutzverordnung, LSchV)
+
+vom 01.04.1998 (Stand 01.01.2016)
+
+Der Regierungsrat von Nidwalden,
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung über die Moorlandschaften[^1] und von Art. 14 des Gesetzes vom 4. Februar 2004 über den Natur- und Landschaftsschutz (Naturschutzgesetz, NSchG)[^2], \*
+
 beschliesst:
-I.
 
-GESCHÜTZTES GEBIET
+# 1 Geschütztes Gebiet
 
-§ 1
+###### § 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Die besonders schützenswerten Landschaften werden zu ihrer Sicherheit vor unerwünschten Eingriffen im Sinne von Art. 1 NSchG[^3] unter den Schutz des Kantons gestellt. \*
 
-1 Die besonders schützenswerten Landschaften werden zu ihrer Sicherung vor unerwünschten Eingriffen im Sinne von
+<sup>2</sup> Diese Verordnung beinhaltet im weiteren die kantonalen Vollziehungsbestimmungen für die geschützte Moorlandschaft gemäss dem Bundesinventar der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung[^4].
 
-Art. 1 Ziffer 1 des Heimatschutzgesetzes 2 unter den Schutz des Kantons gestellt.
-2 Diese Verordnung beinhaltet im weiteren die kantonalen Vollziehungsbestimmungen für die geschützte
-Moorlandschaft gemäss dem Bundesinventar der Moorlandschaften von besonderer Schönheit und von nationaler
-Bedeutung 4 .
+###### § 2 Schutzziel
 
-§ 2
+<sup>1</sup> Mit den Schutzbestimmungen wird eine langfristige und ungeschmälerte Erhaltung schöner sowie naturkundlich und kulturgeschichtlich wertvoller Landschaften von kantonaler Bedeutung angestrebt.
 
-Schutzziel
+###### § 3 Landschaftsschutzzonen
 
-Mit den Schutzbestimmungen wird eine langfristige und ungeschmälerte Erhaltung schöner sowie naturkundlich und
-kulturgeschichtlich wertvoller Landschaften von kantonaler Bedeutung angestrebt.
-§ 3
+<sup>1</sup> Folgende Gebiete werden als kantonale Landschaftsschutzzonen festgelegt:
 
-Landschaftsschutzzonen
+- 1. Hergiswil-Fräkmünt (Gemeinde Hergiswil);
+- 2. Obbürgen-Bürgenstock (Gemeinden Ennetbürgen, Stansstad und Stans);
+- 3. Kehrsiten (Gemeinde Stansstad);
+- 4. Schür-Scharti-Obermatt (Gemeinde Ennetbürgen);
+- 5. Wilgass-Ennerberg (Gemeinden Buochs und Oberdorf);
+- 6. Kohltal (Gemeinde Emmetten);
+- 7. Dürrenboden-Arvigrat (Gemeinde Dallenwil);
+- 8. Schlächtismatt-Trübsee-Bitzistock (Gemeinde Wolfenschiessen);
+- 9. Oberrickenbacher Ried-Schwandrain (Gemeinde Wolfenschiessen);
+- 10. Scheidegg (Gemeinde Emmetten);
+- 11. Feldmoos (Gemeinde Wolfenschiessen).
 
-Folgende Gebiete werden als kantonale Landschaftsschutzzonen festgelegt:
-1.
+###### § 4 \* Zonenabgrenzung
 
-Hergiswil-Fräkmünt (Gemeinde Hergiswil);
+<sup>1</sup> Die Zonengrenzen sind auf den Plänen vom 2. März 1998, für die Landschaftsschutzzone Obbürgen-Bürgenstock dem Plan vom 9. Juni 2009 und für die Landschaftsschutzzone Hergiswil-Fräkmünt dem Plan vom 7. Juli 2009 im Massstab 1:5'000 erfasst.
 
-2.
+<sup>2</sup> Die Pläne können bei der zuständigen Direktion und bei den Gemeindekanzleien der betreffenden Gemeinden eingesehen werden. Die verkleinerten Pläne sind im Anhang enthalten.
 
-Obbürgen-Bürgenstock (Gemeinden Ennetbürgen, Stansstad und Stans);
+# 2 Zonenvorschriften
 
-3.
+## 2.1 Allgemeine Bestimmungen
 
-Kehrsiten (Gemeinde Stansstad);
+###### § 5 Grundsatz
 
-4.
+<sup>1</sup> Die Landschaftsschutzzone dient der Erhaltung schöner sowie naturkundlich und kulturgeschichtlich wertvoller Landschaften; die ordentliche landwirtschaftliche und forstwirtschaftliche Nutzung ist grundsätzlich gewährleistet.
 
-Schür-Scharti-Obermatt (Gemeinde Ennetbürgen);
+<sup>2</sup> Die Landschaftsschutzzone kann andere Schutzgebiete gemäss der Naturschutzgesetzgebung sowie Nutzungszonen gemäss der Planungs- und Baugesetzgebung[^5] überlagern. \*
 
-5.
+###### § 6 Natur- und Kulturelemente
 
-Wilgass-Ennerberg (Gemeinden Buochs und Oberdorf);
+<sup>1</sup> Hecken, landschaftsprägende Baumgruppen und landschaftsprägende Trockensteinmauern ausserhalb von Gartenanlagen und Hofräumen, Waldränder und Bachläufe mit ihren beidseitigen Bestockungen, sowie morphologisch markante Geländeformen und historisch bedeutsame Wege mit ihren Wegbegleitern sind als Landschaftselemente in ihrer Art ganzheitlich zu erhalten.
 
-6.
+<sup>2</sup> Ihr Ersatz oder im Ausnahmefall ihre Beseitigung bedarf der Bewilligung der zuständigen kantonalen Instanzen und ist nur aufgrund einer umfassenden Interessenabwägung zulässig. Dabei ist den Bedürfnissen der landwirtschaftlichen Bewirtschaftung besonders Rechnung zu tragen.
 
-Kohltal (Gemeinde Emmetten);
+###### § 7 Landwirtschaft
 
-7.
+<sup>1</sup> Bauten für die landwirtschaftliche Nutzung sind in Form, Gestaltung und Standort den landschaftlichen Gegebenheiten anzupassen.
 
-Dürrenboden-Arvigrat (Gemeinde Dallenwil);
+<sup>2</sup> Stöcklibauten sind nur erlaubt, wenn sie für den Erhalt eines schützenswerten Kulturobjektes notwendig sind.
 
-8.
+###### § 8 Wald
 
-Schlächtismatt-Trübsee-Bitzistock (Gemeinde Wolfenschiessen);
+<sup>1</sup> Der Schutz des Waldes wird nach Massgabe der Waldgesetzgebung sichergestellt. Bei Walderschliessungen ist eine optimale Eingliederung der Anlage zu gewährleisten.
 
-9.
+###### § 9 Zonenfremde Bauten und Anlagen
 
-Oberrickenbacher Ried-Schwandrain (Gemeinde Wolfenschiessen);
+<sup>1</sup> Bestehende zonenfremde Bauten und Anlagen dürfen nur unter Beachtung des Landschaftsschutzes und im Rahmen der Planungs- und Baugesetzgebung[^6] erweitert werden. \*
 
-10.
+<sup>2</sup> Neubauten und Ersatzbauten im Sinne von Art. 24 des Bundesgesetzes über die Raumplanung (RPG)[^7] dürfen nur bewilligt werden, wenn der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen erfordert, keine überwiegenden Interessen entgegenstehen und sie sich optimal ins Landschaftsbild einordnen.
 
-Scheidegg (Gemeinde Emmetten);
+###### § 10 Terrainveränderungen
 
-11.
+<sup>1</sup> Grössere Terrainveränderungen, insbesondere Aufschüttungen, Abgrabungen, Materialentnahmen dürfen nur im Sinne von Rekultivierungen von Landschaftsschäden und nur aufgrund einer gesamtheitlichen Interessenabwägung bewilligt werden.
 
-Feldmoos (Gemeinde Wolfenschiessen).
+<sup>2</sup> Kleinere Terrainveränderungen, die der landwirtschaftlichen Nutzung dienen, können im Einzelfall bewilligt werden, wenn sie dem Schutzziel nicht widersprechen und keine überwiegenden öffentlichen Interessen entgegenstehen.
 
-§ 4
+<sup>3</sup> Der gewerbsmässige Materialabbau ist nicht gestattet; vorbehalten bleiben die Bestimmungen gemäss § 14 betreffend die Landschaftsschutzzone Wilgass-Ennerberg.
 
-Zonenabgrenzung 10
+###### § 11 Touristische Bauten und Anlagen
 
-1 Die Zonengrenzen sind auf den Plänen vom 2. März 1998, für die Landschaftsschutzzone Obbürgen-Bürgenstock
-dem Plan vom 9. Juni 2009 und für die Landschaftsschutzzone Hergiswil-Fräkmünt dem Plan vom 7. Juli 2009 im
-Massstab 1:5'000 erfasst.
-2 Die Pläne können bei der zuständigen Direktion und bei den Gemeindekanzleien der betreffenden Gemeinden
-eingesehen werden. Die verkleinerten Pläne sind im Anhang enthalten.
+<sup>1</sup> Neue touristische Anlagen sowie wesentliche Änderungen und Kapazitätssteigerungen bestehender Anlagen sind nur zulässig, wenn sie im Rahmen von kommunalen touristischen Feinkonzepten gesamtheitlich beurteilt werden und eine optimale landschaftliche Eingliederung erreicht werden kann.
 
-II.
+###### § 12 Gefahrenschutz
 
-ZONENVORSCHRIFTEN
+<sup>1</sup> Bauten, die dem Schutz vor Naturgefahren dienen, sind erlaubt. Sie sind jedoch mit gestalterischen Massnahmen möglichst in die Landschaft einzugliedern.
 
-A.
+## 2.2 Besondere Bestimmungen für einzelne Schutzzonen
 
-Allgemeine Bestimmungen
+###### § 13 Landschaftsschutzzone Kehrsiten
 
-§ 5
+<sup>1</sup> In der Landschaftsschutzzone Kehrsiten ist der Wald entlang des Seeufers Bestandteil des Schutzgebietes.
 
-Grundsatz
+###### § 14 Landschaftsschutzzone Wilgass-Ennerberg
 
-1 Die Landschaftsschutzzone dient der Erhaltung schöner sowie naturkundlich und kulturgeschichtlich wertvoller
-Landschaften; die ordentliche landwirtschaftliche und forstwirtschaftliche Nutzung ist grundsätzlich gewährleistet.
+<sup>1</sup> In der Landschaftsschutzzone Wilgass-Ennerberg kann der gewerbsmässige Materialabbau bewilligt werden, wenn er aufgrund der kantonalen und kommunalen Nutzungsplanung vorgesehen und ein Abbau- und Rekultivierungskonzept genehmigt ist. Das Konzept hat aufzuzeigen, wie das ursprüngliche Landschaftsbild im Grundsatz wieder hergestellt wird.
 
-2 Die Landschaftsschutzzone kann andere Schutzgebiete gemäss der Naturschutzgesetzgebung sowie
+###### § 15 Landschaftsschutzzone Scheidegg
 
-Nutzungszonen gemäss der Planungs- und Baugesetzgebung 5 überlagern. 11
-§ 6
+<sup>1</sup> In der Landschaftsschutzzone Scheidegg gelten, sofern Moorbiotope betroffen sind, folgende Einschränkungen:
 
-Natur- und Kulturelemente
+- 1. das Drainieren und das Anlegen von Erschliessungswegen (Fahrwege) ist grundsätzlich untersagt. Ausnahmebewilligungen können aufgrund einer umfassenden Interessenabwägung und unter Wahrung des Schutzziels durch die zuständigen kantonalen Instanzen erteilt werden;
+- 2. der Eintrag von Dünger ist in der Regel untersagt; davon ausgenommen ist der Eintrag von Dünger, soweit er nach der Gesetzgebung über die Hoch- und Flachmoore sowie der Moorlandschaften zulässig ist;
+- 3. der Weidgang ist in der Regel untersagt; davon ausgenommen ist der Weidgang in den Gebieten, in denen dies dem traditionellen Nutzungstypus entspricht.
 
-1 Hecken, landschaftsprägende Baumgruppen und landschaftsprägende Trockensteinmauern ausserhalb von
-Gartenanlagen und Hofräumen, Waldränder und Bachläufe mit ihren beidseitigen Bestockungen, sowie morphologisch
-markante Geländeformen und historisch bedeutsame Wege mit ihren Wegbegleitern sind als Landschaftselemente in
-ihrer Art ganzheitlich zu erhalten.
-2 Ihr Ersatz oder im Ausnahmefall ihre Beseitigung bedarf der Bewilligung der zuständigen kantonalen Instanzen und
-ist nur aufgrund einer umfassenden Interessenabwägung zulässig. Dabei ist den Bedürfnissen der landwirtschaftlichen
-Bewirtschaftung besonders Rechnung zu tragen.
+<sup>2</sup> Eine Intensivierung der Nutzung benötigt eine entsprechende landwirtschaftliche Nutzungsplanung und die Zustimmung der zuständigen kantonalen Instanzen.
 
-§ 7
+# 3 Vollzug und Verfahren
 
-Landwirtschaft
+###### § 16 Vollzug
 
-1 Bauten für die landwirtschaftliche Nutzung sind in Form, Gestaltung und Standort den landschaftlichen
-Gegebenheiten anzupassen.
-2 Stöcklibauten sind nur erlaubt, wenn sie für den Erhalt eines schützenswerten Kulturobjektes notwendig sind.
+<sup>1</sup> Der Vollzug dieser Verordnung obliegt der zuständigen Direktion nach Anhörung der kantonalen Fachkommissionen und Ämtern.
 
-§ 8
+###### § 17 \* Verfügungen und Ausnahmebewilligungen gemäss Raumplanungsrecht
 
-Wald
+<sup>1</sup> Bei Bauvorhaben ausserhalb der Bauzone ist den Anforderungen des Landschaftsschutzes im Sinne dieser Verordnung Rechnung zu tragen.
 
-Der Schutz des Waldes wird nach Massgabe der Waldgesetzgebung sichergestellt. Bei Walderschliessungen ist eine
-optimale Eingliederung der Anlage zu gewährleisten.
-§ 9
+###### § 18–19 \* …
 
-Zonenfremde Bauten und Anlagen
+# 4 Schlussbestimmung
 
-1 Bestehende zonenfremde Bauten und Anlagen dürfen nur unter Beachtung des Landschaftsschutzes und im
-Rahmen der Planungs- und Baugesetzgebung 5 erweitert werden. 11
-2 Neubauten und Ersatzbauten im Sinne von Art. 24 des Bundesgesetzes über die Raumplanung (RPG) 6 dürfen nur
+###### § 20 Referendum und Inkrafttreten
 
-bewilligt werden, wenn der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen erfordert, keine
-überwiegenden Interessen entgegenstehen und sie sich optimal ins Landschaftsbild einordnen.
-§ 10
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-Terrainveränderungen
-
-1 Grössere Terrainveränderungen, insbesondere Aufschüttungen, Abgrabungen, Materialentnahmen dürfen nur im
-Sinne von Rekultivierungen von Landschaftsschäden und nur aufgrund einer gesamtheitlichen Interessenabwägung
-bewilligt werden.
-2 Kleinere Terrainveränderungen, die der landwirtschaftlichen Nutzung dienen, können im Einzelfall bewilligt werden,
-wenn sie dem Schutzziel nicht widersprechen und keine überwiegenden öffentlichen Interessen entgegenstehen.
-3 Der gewerbsmässige Materialabbau ist nicht gestattet; vorbehalten bleiben die Bestimmungen gemäss § 14
-betreffend die Landschaftsschutzzone Wilgass-Ennerberg.
-
-§ 11
-
-Touristische Bauten und Anlagen
-
-Neue touristische Anlagen sowie wesentliche Änderungen und Kapazitätssteigerungen bestehender Anlagen sind nur
-zulässig, wenn sie im Rahmen von kommunalen touristischen Feinkonzepten gesamtheitlich beurteilt werden und eine
-optimale landschaftliche Eingliederung erreicht werden kann.
-§ 12
-
-Gefahrenschutz
-
-Bauten, die dem Schutz vor Naturgefahren dienen, sind erlaubt. Sie sind jedoch mit gestalterischen Massnahmen
-möglichst in die Landschaft einzugliedern.
-B.
-§ 13
-
-Besondere Bestimmungen für einzelne Schutzzonen
-Landschaftsschutzzone Kehrsiten
-
-In der Landschaftsschutzzone Kehrsiten ist der Wald entlang des Seeufers Bestandteil des Schutzgebietes.
-§ 14
-
-Landschaftsschutzzone Wilgass-Ennerberg
-
-In der Landschaftsschutzzone Wilgass-Ennerberg kann der gewerbsmässige Materialabbau bewilligt werden, wenn er
-aufgrund der kantonalen und kommunalen Nutzungsplanung vorgesehen und ein Abbau- und Rekultivierungskonzept
-genehmigt ist. Das Konzept hat aufzuzeigen, wie das ursprüngliche Landschaftsbild im Grundsatz wieder hergestellt
-wird.
-
-§ 15
-
-Landschaftsschutzzone Scheidegg
-
-1 In der Landschaftsschutzzone Scheidegg gelten, sofern Moorbiotope betroffen sind, folgende Einschränkungen:
-
-1.
-
-das Drainieren und das Anlegen von Erschliessungswegen (Fahrwege) ist grundsätzlich untersagt.
-Ausnahmebewilligungen können aufgrund einer umfassenden Interessenabwägung und unter Wahrung des
-Schutzziels durch die zuständigen kantonalen Instanzen erteilt werden;
-
-2.
-
-der Eintrag von Dünger ist in der Regel untersagt; davon ausgenommen ist der Eintrag von Dünger, soweit er nach
-der Gesetzgebung über die Hoch- und Flachmoore sowie der Moorlandschaften zulässig ist;
-
-3.
-
-der Weidgang ist in der Regel untersagt; davon ausgenommen ist der Weidgang in den Gebieten, in denen dies
-dem traditionellen Nutzungstypus entspricht.
-
-2 Eine Intensivierung der Nutzung benötigt eine entsprechende landwirtschaftliche Nutzungsplanung und die
-Zustimmung der zuständigen kantonalen Instanzen.
-
-III.
-
-VOLLZUG UND VERFAHREN
-
-§ 16
-
-Vollzug
-
-Der Vollzug dieser Verordnung obliegt der zuständigen Direktion nach Anhörung der kantonalen Fachkommissionen und
-Ämtern.
-Verfügungen und Ausnahmebewilligungen gemäss Raumplanungsrecht 11
-
-§ 17
-
-Bei Bauvorhaben ausserhalb der Bauzone ist den Anforderungen des Landschaftsschutzes im Sinne dieser Verordnung
-Rechnung zu tragen.
-§ 18
-
-… 11
-
-§ 19
-
-Rechtsmittel
-
-1 Verfügungen der zuständigen Direktion können binnen 20 Tagen seit der Zustellung beim Regierungsrat mit
-Beschwerde angefochten werden.
-2 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen seit der Zustellung beim
-Verwaltungsgericht mit Beschwerde angefochten werden.
-3 Die Rechtsmittel aufgrund der Bundesgesetzgebung bleiben vorbehalten.
-
-IV.
-
-SCHLUSSBESTIMMUNG
-
-§ 20
-
-Referendum und Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen und in die
-Gesetzessammlung aufzunehmen.
-2 Sie tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes 7 unter Vorbehalt von Beschwerden gemäss Art. 65
-
-Abs. 2 des Heimatschutzgesetzes 2 in Kraft.
-Endnoten
-1
+<sup>2</sup> Sie tritt gemäss Art. 24 des Wahl- und Abstimmungsgesetzes[^8] unter Vorbehalt von Beschwerden gemäss Art. 65 Abs. 2 des Heimatschutzgesetzes[^9] in Kraft.
 
 A 1998, 597, 1099
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 331.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.04.1998 | 09.06.1998 | Erlass | Erstfassung | A 1998, 597, 1099 |
+| 14.03.2001 | 14.03.2001 | § 4 | totalrevidiert | A 2001, 385 |
+| 07.07.2009 | 07.07.2009 | § 4 | totalrevidiert | A 2009, 1289 |
+| 25.11.2014 | 01.01.2015 | Erlasstitel | geändert | A 2014, 2144 |
+| 25.11.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | A 2014, 2144 |
+| 25.11.2014 | 01.01.2015 | § 9 Abs. 1 | geändert | A 2014, 2144 |
+| 25.11.2014 | 01.01.2015 | § 17 | totalrevidiert | A 2014, 2144 |
+| 25.11.2014 | 01.01.2015 | § 18 | aufgehoben | A 2014, 2144 |
+| 03.11.2015 | 01.01.2016 | Ingress | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 19 | aufgehoben | A 2015, 1771 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-SR 451.35
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.04.1998 | 09.06.1998 | Erstfassung | A 1998, 597, 1099 |
+| Erlasstitel | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
+| Ingress | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 1 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 4 | 14.03.2001 | 14.03.2001 | totalrevidiert | A 2001, 385 |
+| § 4 | 07.07.2009 | 07.07.2009 | totalrevidiert | A 2009, 1289 |
+| § 5 Abs. 2 | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
+| § 9 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
+| § 17 | 25.11.2014 | 01.01.2015 | totalrevidiert | A 2014, 2144 |
+| § 18 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2144 |
+| § 19 | 03.11.2015 | 01.01.2016 | aufgehoben | A 2015, 1771 |
 
-4
-
-SR 451.35, Anhang 1 und 2
-
-5
-
-NG 611.1
-
-6
-
-SR 700
-
-7
-
-NG 132.2
-
-8
-
-Fassung gemäss Landratsbeschluss vom 14. März 2001, A 2001, 385
-
-9
-
-Fassung gemäss Regierungsratsbeschluss vom 9. Juni 2009, A 2009, 1291
-
-10
-
-Fassung gemäss Regierungsratsbeschluss vom 7. Juli 2009, A 2009, 1289
-
-11
-
-Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in Kraft seit 1. Januar 2015
+[^1]: SR 451.35
+[^2]: NG 331.1
+[^3]: NG 331.1
+[^4]: SR 451.35, Anhang 1 und 2
+[^5]: NG 611.1
+[^6]: NG 611.1
+[^7]: SR 700
+[^8]: NG 132.2
+[^9]: NG 331.1
