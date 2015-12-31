@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.1"
 title: "Gesetz über die Akten der gerichtlichen Polizei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/98162/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/98163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19245"
 format: "pdf"
 ---
@@ -332,7 +332,7 @@ nur, wenn der Anrufer mit Sicherheit identifiziert werden kann.
 4. Kapitel:
 Art. 13
 
-2
+2,4
 
 Informationssystem betreffend Prostitution
 
@@ -340,76 +340,76 @@ Informationssystem
 
 1
 
-Die Kantonspolizei betreibt ein Datenverarbeitungssystem bezüglich
-Personen, die der Prostitution nachgehen oder Widerhandlungen begangen
-haben, die mit der Ausübung der Prostitution in Zusammenhang stehen.
+Die Kantonspolizei betreibt ein Datenbearbeitungssystem bezüglich
+Personen:
+a) die der Prostitution nachgehen;
+b) die Widerhandlungen begangen haben oder im Rahmen eines
+Ermittlungsverfahrens
+(Art.
+299
+der
+Schweizerischen
+Strafprozessordnung) verdächtigt werden, solche begangen zu haben, die
+mit der Ausübung der Prostitution im Zusammenhang stehen.
 2
 Dieses Informationssystem hat den Zweck, die polizeiliche Präventions- und
-Repressionstätigkeit gegen Widerhandlungen, die mit der Prostitution in
-einem Zusammenhang stehen oder stehen könnten, zu erleichtern, im
-Besonderen
-a) die Förderung der Prostitution (Art. 195 StGB);
-b) den Menschenhandel (Art.196 StGB);
-c) die unzulässige Ausübung der Prostitution (Art. 199 StGB, 15a und 15b
-EGStGB);
-d) die kriminelle Organisation (Art. 260ter StGB);
-e) die Geldwäscherei (Art. 305bis StGB);
-f) die Erwerbstätigkeit ohne Bewilligung oder Nichteinhaltung der
+Repressionstätigkeit gegen Widerhandlungen, die mit der Prostitution im
+Zusammenhang stehen oder stehen könnten, zu erleichtern, im Besonderen:
+a) Wucher (Art. 157 StGB);
+b) Menschenhandel (Art. 182 StGB);
+c) Ausnützung sexueller Handlungen oder Förderung der Prostitution (Art.
+195 StGB);
+d) Unzulässige Ausübung der Prostitution (Art. 199 StGB);
+e) Kriminelle Organisation (Art. 260ter StGB);
+f) Verbrechen gegen die Menschlichkeit (Art. 264a, Abs. 1 Bst. d, g und h
+StGB);
+g) Geldwäscherei (Art. 305bis StGB);
+h) Nichtbefolgung der Gesetzgebung über die Ausländer und der
 Sozialgesetzgebung.
-Art. 14 2
-
-Meldepflicht
-
+Art. 14 2,4 Meldepflicht
 1
 
 Jede Person, die der Prostitution nachgeht oder beabsichtigt, dieser
-nachzugehen, hat sich unverzüglich bei der Kantonspolizei anzumelden. Diese
-kann die Daten widrigenfalls von der betreffenden Person verlangen und
-registrieren. Die Gemeindepolizei meldet der Kantonspolizei jede Person, die
-der Prostitution nachgeht.
+nachzugehen, hat sich unverzüglich bei der Kantonspolizei anzumelden.
 2
-Der Staatsrat bestimmt den Inhalt dieser Meldepflicht in einem Reglement.
-Art. 15 2 Datenbearbeitung: a) Grundsatz
+Die Meldepflicht wird durch die Gesetzgebung über die Ausübung der
+Prostitution geregelt.
+Art. 15 2,4 Datenbearbeitung: a) Grundsatz
 Die
 Datenbearbeitung
 erfolgt,
 vorbehältlich
-Spezialbestimmungen, nach diesem Gesetz.
+der
+nachfolgenden
+Spezialbestimmungen, gemäss dem vorliegenden Gesetz, subsidiär gemäss
+dem Gesetz über die Prostitution.
 Art. 16 2
 1
-
-der
-
-nachfolgenden
 
 b) Eintragung
 
 Das Informationssystem enthält:
 a) die Daten bezüglich der Personen, die der Prostitution nachgehen,
 ungeachtet deren Formen;
-b) die Daten über Drittpersonen oder diese betreffende Hinweise in dem
+
+312.1
+-7b) die Daten über Drittpersonen oder diese betreffende Hinweise in dem
 Masse, als dass diese Personen verdächtigt werden, in Widerhandlungen
 im Sinne von Artikel 13 Absatz 2 dieses Gesetzes verwickelt zu sein,
 daran beteiligt zu sein, oder daraus Nutzen zu ziehen.
-
-312.1
--7Jede Person, die einer sexuellen Handlung gegen Entgelt oder einen anderen
-materiellen Vorteil zustimmt, gilt als Person, die der Prostitution nachgeht.
 2
-
-Art. 17 2
-
-c) Datenschutz
-
+Aufgehoben.4
+Art. 17 2,4 c) Datenschutz
 1
 
-Die Daten bezüglich Personen, die der Prostitution nachgehen, müssen
-geeignet, treffend, richtig, vollständig und verhältnismässig sein in Bezug auf
-die Zwecke, für welche sie gesammelt werden.
+Die im Informationssystem enthaltenen Daten müssen geeignet, treffend,
+richtig, vollständig und verhältnismässig sein in Bezug auf die Zwecke, für
+welche sie gesammelt werden.
 2
-Die Daten dürfen nur im Rahmen der Präventions- und Repressionstätigkeit
-gegen Widerhandlungen gemäss Artikel 13 Absatz 2 dieses Gesetzes
-verwendet werden.
+Die im Informationssystem enthaltenen Daten gemäss Artikel 16 Absatz 1
+Buchstabe b des vorliegenden Gesetzes dürfen nur im Rahmen der
+Präventions- und Repressionstätigkeit gegen Widerhandlungen gemäss Artikel
+13 Absatz 2 des vorliegenden Gesetzes verwendet werden.
 Art. 18 2
 
 d) Aufbewahrung
@@ -451,22 +451,13 @@ Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 Art. 22
 Volksabstimmung
 Dieses Gesetz unterliegt der Volksabstimmung.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. Juni
+
+312.1
+-8So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. Juni
 1984.
 Der Präsident des Grossen Rates: R. Gertschen
 Die Schriftführer: A. Burrin, P. Amherd
-
-312.1
--8-
-
-Powered by TCPDF (www.tcpdf.org)
-
 Titel und Änderungen
-
-Veröffentlichung
-
-Inkrafftreten
-
 G über die Akten der gerichtlichen Polizei
 vom 28. Juni 1984
 1
@@ -479,10 +470,17 @@ n.W.: Art. 4, 8, 10; a.: Art. 13-18
 3
 Änderung vom 11. Februar 2009: n.W.: Art.
 3a, 5, 10
+4
+Änderung (Gesetz über die Prostitution vom
+12. März 2015, Art. 34)
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
+Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
 GS/VS 1984, 23
 
+Inkrafftreten
 1.7.1987
 
 GS/VS 2000, 55
@@ -496,3 +494,8 @@ Abl. Nr. 43/2003
 Abl. Nr. 13/2009
 
 1.1.2011
+
+Abl. Nr. 14/2015;
+Abl. Nr. 40/2015
+
+01.01.2016
