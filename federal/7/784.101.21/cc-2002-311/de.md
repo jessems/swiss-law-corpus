@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150901-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. September 2015)
+vom 14. Juni 2002 (Stand am 1. Januar 2016)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -606,11 +606,11 @@ Satellitennavigationssysteme (RNSS)
 15
 7
 21
-12
+13
 5
 6
-5
-13
+6
+14
 3
 6
 6
@@ -635,8 +635,9 @@ Ziff. I der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012
 (AS 2012 1921), vom 13. Aug. 2012 (AS 2012 4337), Ziff. II der V des BAKOM vom
 26. Nov. 2012 (AS 2012 6565), Ziff. I der V des BAKOM vom 12. Aug. 2013
 (AS 2013 2649), vom 25. Nov. 2013 (AS 2013 4129), vom 8. April 2014 (AS 2014 919),
-Ziff. II der V des BAKOM vom 24. Nov. 2014 (AS 2014 4357) und Ziff. I der V des
-BAKOM vom 11. Aug. 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2771).
+Ziff. II der V des BAKOM vom 24. Nov. 2014 (AS 2014 4357), Ziff. I der V des
+BAKOM vom 11. Aug. 2015 (AS 2015 2771) und vom 23. Nov. 2015, in Kraft seit
+1. Jan. 2016 (AS 2015 4977).
 Die für die Schnittstellen geltenden Vorschriften können bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter
 www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte &
 Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -688,7 +689,7 @@ Drahtlose Audioanlagen
 Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen
 Ultra-Breitband-Anwendungen (UWB)
 Amateurfunkanlagen
-CBFunkanlagen
+CB-Funkanlagen
 Funkortung (zivil)
 
 9
@@ -747,7 +748,6 @@ Anhang 430
 
 Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e
 FAV
-
 1
 
 Schweizerisches Konformitätskennzeichen
