@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.141"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.141/versions/705/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.141/versions/1066/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2620"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Einführung des Bundesgesetzes über die Kran
 
 (V zum KVG)
 
-vom 05.01.2010 (Stand 01.01.2012)
+vom 05.01.2010 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -45,7 +45,7 @@ verordnet:
 
 ###### Art. 4 Ausstand des Leistungserbringers
 
-<sup>1</sup> Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^3] dem Departement Gesundheit.
+<sup>1</sup> Der Leistungserbringer meldet seinen Ausstand nach Art. 44 Abs. 2 des Bundesgesetzes über die Krankenversicherung[^3] dem Departement Gesundheit und Soziales. \*
 
 # (2.) II. Individuelle Prämienverbilligung
 
@@ -152,6 +152,7 @@ Lf. Nr. / Abl. 1127
 | 17.01.2012 | 01.01.2012 | Art. 12a | eingefügt | 1203 / 2012, S. 77 |
 | 17.01.2012 | 01.01.2012 | Titel 4. | eingefügt | 1203 / 2012, S. 77 |
 | 17.01.2012 | 01.01.2012 | Art. 16 | eingefügt | 1203 / 2012, S. 77 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -171,6 +172,7 @@ Lf. Nr. / Abl. 1127
 | Art. 3 | 17.01.2012 | 01.01.2012 | Titel geändert | 1203 / 2012, S. 77 |
 | Art. 3 Abs. 1 | 17.01.2012 | 01.01.2012 | geändert | 1203 / 2012, S. 77 |
 | Art. 3 Abs. 2 | 17.01.2012 | 01.01.2012 | aufgehoben | 1203 / 2012, S. 77 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12a | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
 | Titel 4. | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
 | Art. 16 | 17.01.2012 | 01.01.2012 | eingefügt | 1203 / 2012, S. 77 |
