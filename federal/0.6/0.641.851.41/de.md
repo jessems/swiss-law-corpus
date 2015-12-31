@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Vertrag vom 11. April 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein (mit Vereinb.)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20110101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-112-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,18 +21,16 @@ Abgeschlossen am 11. April 2000
 Von der Bundesversammlung genehmigt am 11. Dezember 20001
 Ratifikationsurkunden ausgetauscht am 18. Dezember 2000
 In Kraft getreten am 1. Januar 2001
-Bereinigt durch Notenaustausch vom 28. September 2006.
-Rückwirkend in Kraft getreten am 1. Januar 2006.
+Bereinigt durch Notenaustausch vom 28. September 2006
+Rückwirkend in Kraft getreten am 1. Januar 2006
 
-(Stand am 1. Januar 2011)
+(Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat
 und
 Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
-eingedenk dessen, dass die Schweiz und das Fürstentum Liechtenstein einen
-gemeinsamen Wirtschaftsraum mit offenen Grenzen bilden,
-vom gemeinsamen Willen getragen, in Bezug auf die leistungsabhängige Schwerverkehrsabgabe eine einheitliche Regelung, Auslegung und Durchsetzung zu
-gewährleisten,
+eingedenk dessen, dass die Schweiz und das Fürstentum Liechtenstein einen gemeinsamen Wirtschaftsraum mit offenen Grenzen bilden,
+vom gemeinsamen Willen getragen, in Bezug auf die leistungsabhängige Schwerverkehrsabgabe eine einheitliche Regelung, Auslegung und Durchsetzung zu gewährleisten,
 haben beschlossen, diesen Vertrag abzuschliessen, und haben zu diesem Zweck zu
 ihren Bevollmächtigten ernannt:
 (es folgen die Namen der Bevollmächtigten)
@@ -95,11 +93,12 @@ Michael Ritter
 
 2
 
-Leistungsabhängige Schwerverkehrsabgabe Vertrag mit dem Fürstentum Liechtenstein
+Leistungsabhängige Schwerverkehrsabgabe. Vertrag mit Liechtenstein
 
 0.641.851.41
 
 Vereinbarung
+
 Der Schweizerische Bundesrat
 und
 Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
@@ -132,8 +131,7 @@ Art. 2
 
 Anwendungsgebiet
 
-Für die Erhebung der Schwerverkehrsabgabe gelten beide Vertragsstaaten als
-gemeinsames Anwendungsgebiet.
+Für die Erhebung der Schwerverkehrsabgabe gelten beide Vertragsstaaten als gemeinsames Anwendungsgebiet.
 Art. 3
 
 Zuständigkeit
@@ -146,15 +144,14 @@ a)
 die der leistungsabhängigen Veranlagung unterstellten liechtensteinischen
 Fahrzeuge;
 
-b)
-
-die ausländischen Fahrzeuge, die in Liechtenstein in das gemeinsame
-Anwendungsgebiet einfahren.
 3
 
 0.641.851.41
+b)
 
 Indirekte Steuern
+
+die ausländischen Fahrzeuge, die in Liechtenstein in das gemeinsame Anwendungsgebiet einfahren.
 
 Sie wendet liechtensteinisches Recht, jedoch schweizerisches Verfahrensrecht an.
 Die Rechtsmittel richten sich nach schweizerischem Recht.
@@ -174,8 +171,8 @@ Anwendungsgebiet in der Schweiz erfolgt;
 
 b)
 
-nach liechtensteinischem Recht beurteilt, wenn die Einfahrt in das gemeinsame Anwendungsgebiet in Liechtenstein erfolgt. Die schweizerischen
-Behörden wenden dabei schweizerisches Verfahrensrecht an. Die Rechtsmittel richten sich nach schweizerischem Recht.
+nach liechtensteinischem Recht beurteilt, wenn die Einfahrt in das gemeinsame Anwendungsgebiet in Liechtenstein erfolgt. Die schweizerischen Behörden wenden dabei schweizerisches Verfahrensrecht an. Die Rechtsmittel
+richten sich nach schweizerischem Recht.
 
 Art. 4
 
@@ -189,8 +186,7 @@ Art. 5
 Bauliche Massnahmen
 
 Die Eidgenössische Zollverwaltung kann im Einvernehmen mit der zuständigen
-liechtensteinischen Behörde die auf dem Gebiet des Fürstentums Liechtenstein liegenden Grenzübergänge zur Republik Österreich mit der für den Vollzug der
-Gesetzgebung über die Schwerverkehrsabgabe notwendigen Infrastruktur ausrüsten.
+liechtensteinischen Behörde die auf dem Gebiet des Fürstentums Liechtenstein liegenden Grenzübergänge zur Republik Österreich mit der für den Vollzug der Gesetzgebung über die Schwerverkehrsabgabe notwendigen Infrastruktur ausrüsten.
 Art. 6
 
 Verteilung der Erträge aus der Abgabe
@@ -202,15 +198,15 @@ Pool zugeführt.
 2 Jeder der beiden Vertragsstaaten erhält aus dem Pool jährlich den Anteil am Netto-
 
 ertrag aus der Schwerverkehrsabgabe, der sich nach dem in der Anlage IV festgelegten Verteilungsmodus ergibt.
-3 Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der jährlichen
+4
 
-Betriebskosten der Eidgenössischen Zollverwaltung und der anderen Vollzugs4
-
-Leistungsabhängige Schwerverkehrsabgabe Vertrag mit dem Fürstentum Liechtenstein
+Leistungsabhängige Schwerverkehrsabgabe. Vertrag mit Liechtenstein
 
 0.641.851.41
 
-behörden unter Berücksichtigung der Investitionskosten. Als Betriebskosten gelten
+3 Als Nettoertrag gilt der Ertrag nach Abzug der Rückerstattungen und der jährlichen
+
+Betriebskosten der Eidgenössischen Zollverwaltung und der anderen Vollzugsbehörden unter Berücksichtigung der Investitionskosten. Als Betriebskosten gelten
 sämtliche Aufwendungen, die für die Erhebung der Schwerverkehrsabgabe anfallen.
 Art. 7
 
@@ -310,7 +306,7 @@ Inkrafttreten und Geltungsdauer
 
 SR 0.741.751.4
 
-Leistungsabhängige Schwerverkehrsabgabe Vertrag mit dem Fürstentum Liechtenstein
+Leistungsabhängige Schwerverkehrsabgabe. Vertrag mit Liechtenstein
 
 0.641.851.41
 
@@ -334,12 +330,18 @@ Michael Ritter
 
 Indirekte Steuern
 
-Anlagen
 Anlage I
 Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe,
 Artikel 2–6, 8, 9, 11–13, 14 Absätze 1 und 2, 15, 17, 18, 20–22.
  SR 641.81; AS 2000 98
+
+8
+
+Leistungsabhängige Schwerverkehrsabgabe. Vertrag mit Liechtenstein
+
+0.641.851.41
 Anlage II
+
 Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe
 (Schwerverkehrsabgabeverordnung), Artikel 1–36, 41–45, 47, 48 Absätze 1, 2
 (erster Satzteil) und 3, 49, 50, 52–57, 59 (Punkt 3 unter Vorbehalt der EWR-Bestimmungen), 61 sowie Anhang 1
@@ -349,6 +351,13 @@ des Schwerverkehrsabgabegesetzes im Jahr 2000
  SR 641.814.1; AS 2000 341 (am 31.12.2000 aufgehoben)
 Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS), Artikel 110 Absatz 2 Buchstabe e
  SR 741.41; AS 1995 4425
+
+9
+
+0.641.851.41
+
+Indirekte Steuern
+
 Anlage III
 Folgende auf der Schwerverkehrsabgabeverordnung basierende Departementsverordnungen:
 Verordnung des EFD vom 1. September 2000 über Rückerstattungen der Schwerverkehrsabgabe für Transporte im Vor- und Nachlauf des unbegleiteten kombinierten Verkehrsa
@@ -361,14 +370,14 @@ Behörden für den Vollzug der Gesetzgebung über die Schwerverkehrsabgabea
 
 a
 
-8
+10
 
 Das Datum des Inkrafttretens der Verordnungen wird den liechtensteinischen Behörden
 auf diplomatischem Weg bekannt gegeben.
 
 0.641.851.41
 
-Leistungsabhängige Schwerverkehrsabgabe Vertrag mit dem Fürstentum Liechtenstein
+Leistungsabhängige Schwerverkehrsabgabe. Vertrag mit Liechtenstein
 
 Anlage IV 3
 1. Der Nettoertrag wird wie folgt verteilt:
@@ -392,89 +401,99 @@ d.
 vier Kriterien gemäss Ziffer 1 erfolgt alle fünf Jahre nach dem Modell gemäss Ziffer 3.
 3. Berechnung des prozentualen Anteils des Fürstentums Liechtenstein an den vier
 Kriterien:
-3.1 Strassenlänge in km (2008)
-Schweiz (gemäss statistischem Jahrbuch)
-Liechtenstein (gemäss Meldungen des
-Tiefbauamtes und der Gemeinden)
+3.1 Strassenlänge in km (2013)
+Schweiz (gemäss statistischem Lexikon)
+
+71 527
+
+Liechtenstein (gemäss Amt für Bau und
+Infrastruktur)
+
+399
+
 Total beider Länder
 Anteil FL
 
-71 384
-396
-71 780
-396 : 71 780  100
+71 926
+399 : 71 926  100
 
-0,552 %
+0,555 %
 
-3.2 Wohnbevölkerung (2008)
-Schweiz (gemäss statistischem Jahrbuch)
-Liechtenstein (gemäss statistischem
-Jahrbuch)
+3.2 Wohnbevölkerung (2013)
+Schweiz (gemäss statistischem Lexikon)
+
+8 139 631
+
+Liechtenstein (gemäss Amt für Statistik)
+
+37 129
+
 Total beider Länder
 Anteil FL
 
-7 702 000
-35 589
-7 737 589
-35 589 : 7 737 589  100
+8 176 760
+37 129 : 8 176 760  100
 
-0,460 %
+0,454 %
 
-3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2008)
-Schweiz (gemäss statistischem Jahrbuch)
-Liechtenstein (gemäss statistischem
-Jahrbuch)
+3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2013)
+Schweiz (gemäss statistischem Lexikon)
+
+51 011
+
+Liechtenstein (gemäss Amt für Statistik)
+
+603
+
 Total beider Länder
 Anteil FL
 
+51 614
+603 : 51 614  100
+
+1,168 %
+
+3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2013)
+(Quelle: Statistik der Oberzolldirektion)
+Anteil CH total in t
 3
 
-51 101
-622
-51 723
-622 : 51 723  100
+Bereinigt gemäss Notenaustausche vom 21. März 2016, in Kraft seit 1. Jan. 2016
+(AS 2016 1069).
 
-1,203 %
-
-Bereinigt gemäss Notenaustauschen vom 28. Sept. 2006 (AS 2007 551) und vom 1. Juni
-2011, in Kraft seit 1. Jan. 2011 (AS 2011 3683).
-
-9
+11
 
 0.641.851.41
 
 Indirekte Steuern
 
-3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2008)
-(Quelle: Statistik der schweizerischen Oberzolldirektion)
-Anteil CH total in t
 Einfuhr
 Ausfuhr
 
-50 457 252
-16 530 109
+52 144 576
+17 013 672
 
 Total CH Ein-/Ausfuhr
 
-66 987 361
+69 158 248
 
 Anteil FL total in t
 Einfuhr
 Ausfuhr
 
-483 246
-291 683
+564 981
+402 144
 
 Total FL Ein-/Ausfuhr
 
-774 929
+967 125
 
 Total Ein-/Ausfuhr beider Länder
 Anteil FL
 
-10
+12
 
-67 762 290
-774 929 : 67 762 290  100
+70 125 373
+967 125 : 70 125 373  100
 
-1,144 %
+1,379 %
