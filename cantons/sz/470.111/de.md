@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "470.111"
 title: "Verordnung zum Enteignungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83881/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/83883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16986"
 format: "pdf-layout"
 ---
@@ -148,9 +148,9 @@ Die neu zu besetzenden Schätzungskommissionssitze sind öffentlich auszuschreib
 
 Die Verfahrenskosten werden nach der Gebührenordnung für die Verwaltung und die Rechtspflege[^8] festgelegt.
 
-###### § 21 Kassen- und Rechnungsführung
+###### § 21[^9] Kassen- und Rechnungsführung
 
-Das Baudepartement ordnet zusammen mit der Finanzverwaltung des Finanzdepartements die Kassen- und Rechnungsführung der Schätzungskommission.
+Das Baudepartement ordnet zusammen mit dem Amt für Finanzen des Finanzdepartements die Kassen- und Rechnungsführung der Schätzungskommission.
 
 # VI. Enteignungsbann
 
@@ -164,15 +164,15 @@ Das Baudepartement ordnet zusammen mit der Finanzverwaltung des Finanzdepartemen
 
 ###### § 23 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974[^9] wird aufgehoben.
+Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974[^10] wird aufgehoben.
 
 ###### § 24 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. April 2011 in Kraft.[^10]
+<sup>2</sup> Sie tritt am 1. April 2011 in Kraft.[^11]
 
-[^1]: GS 22-127 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 22-127 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 9. Dezember 2015 (FHV, GS 24-60g).
 [^2]: SRSZ 470.100.
 [^3]: SRSZ 234.110.
 [^4]: SRSZ 470.100.
@@ -180,5 +180,6 @@ Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 1974[^9] wird aufge
 [^6]: Abs. 1 in der Fassung vom 17. Dezember 2013.
 [^7]: SRSZ 140.520.
 [^8]: SRSZ 173.111.
-[^9]: GS 16-628.
-[^10]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^9]: Fassung vom 9. Dezember 2015.
+[^10]: GS 16-628.
+[^11]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
