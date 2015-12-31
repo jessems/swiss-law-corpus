@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.110"
 title: "Regolamento sugli assegni di famiglia"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/112688/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/112690/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20868"
 format: "pdf"
 ---
@@ -134,11 +134,12 @@ della cassa professionale o interprofessionale di compensazione per gli assegni 
 momento del cambiamento di affiliazione.
 3L’importo della riserva deve essere versato alla cassa cantonale entro 30 giorni dalla richiesta e
 nelle modalità da essa descritte.
-G. Controllo dei datori di lavoro
+
 3
 
 Frase modificata dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 
+G. Controllo dei datori di lavoro
 (art. 29 Laf)
 1Il controllo si estende agli aspetti contributivi ed al rispetto delle prescrizioni legali nel
 Art. 11
@@ -194,15 +195,16 @@ dalla Cassa cantonale nel corso dell’anno precedente.
 definitivi contabilizzati dalla Cassa cantonale e riferiti all’anno di computo.
 3Per il pagamento degli acconti e del conguaglio, si applicano le disposizioni della legislazione
 federale sull’AVS.
-D. Finanziamento
-I. Determinazione dell’aliquota contributiva
-(art. 39 cpv. 3 Laf)
+
 4
 5
 
 Nota marginale modificata dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 Art. introdotto dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 
+D. Finanziamento
+I. Determinazione dell’aliquota contributiva
+(art. 39 cpv. 3 Laf)
 1La spesa degli assegni di cui all’art. 39 cpv. 3 lett. a) Laf considera l’importo totale
 Art. 16
 degli assegni per figli e di formazione erogati l’anno precedente. Se non è possibile sciogliere
@@ -212,7 +214,6 @@ formazione da erogare nel corso dell’anno.
 dell’anno precedente e l’eventuale onere amministrativo supplementare per l’anno in corso.
 3Per determinare l’importo della riserva si considera unicamente la spesa per gli assegni per figli e
 di formazione.
-
 II. Riserva di fluttuazione
 (art. 41 cpv. 2 Laf)
 1La riserva di fluttuazione massima corrisponde al 50% delle uscite annue medie per gli
@@ -258,8 +259,6 @@ compensazione per gli assegni familiari.
 2Allo scopo, esso si avvale dell’Istituto delle assicurazioni sociali.
 3La Commissione di vigilanza della Cassa cantonale di compensazione AVS/AI/IPG esercita la
 vigilanza sulla Cassa cantonale di compensazione per gli assegni familiari.
-B. Revisione
-(art. 43-44 Laf)
 6
 
 Titolo modificato dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
@@ -274,6 +273,8 @@ Capitolo introdotto dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 Titolo modificato dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 7
 
+B. Revisione
+(art. 43-44 Laf)
 1La revisione del diritto materiale è effettuata nel corso dell’anno; la revisione contabile
 Art. 19
 è effettuata alla chiusura dell’esercizio.
@@ -282,21 +283,40 @@ entro 30 giorni dal termine della revisione, ma al più tardi entro la fine di g
 seguente a quello oggetto della revisione; il rapporto di revisione che ha per oggetto la verifica
 contabile è trasmesso al Consiglio di Stato entro il 30 giugno dell’anno civile seguente a quello
 oggetto della revisione.
-
 TITOLO II
 Prestazioni familiari cantonali
 Capitolo primo
 Assegno integrativo
-Coabitazione
+A. Coabitazione
+12
 (art. 47 cpv. 1 lett. b) Laf)
 1Il genitore coabita con il figlio anche se lo stesso è affidato temporaneamente alle cure
 Art. 20
 di terzi, in particolare parenti, famiglie diurne, asili nido e istituti.
 2L’affidamento può rivestire la forma giornaliera, settimanale, mensile o anche annuale. In caso di
-affidamento disposto dall’Ufficio dell’aiuto e della protezione (UAP) il genitore coabita con il figlio
-12
-se esso rientra almeno con un pernottamento settimanale presso l’abitazione del genitore.
+affidamento autorizzato dall’Ufficio dell’aiuto e della protezione (UAP), il genitore coabita con il
+13
+figlio se esso rientra almeno con un pernottamento settimanale presso l’abitazione del genitore.
 3I motivi dell’affidamento temporaneo sono ininfluenti per la determinazione del diritto all’assegno.
+B. Reddito aziendale minimo
+(art. 47 cpv. 3 Laf)
+14
+Art. 20a 1In caso di famiglia monoparentale, il genitore che non svolge un’attività lucrativa
+indipendente a tempo pieno dichiara, comprovandola mediante la necessaria documentazione, la
+percentuale d’attività lucrativa indipendente svolta. Il reddito aziendale minimo è determinato in
+proporzione al grado d’attività lucrativa indipendente così accertata.
+2In caso di famiglia biparentale:
+a) se un altro membro dell’unità di riferimento esercita un’attività lucrativa salariata oppure
+percepisce indennità sostitutive di reddito, il reddito aziendale minimo per il membro che non
+svolge un’attività lucrativa indipendente a tempo pieno è determinato secondo il cpv. 1, ma
+corrisponde almeno al grado d’attività necessaria per ottenere complessivamente un’attività
+lucrativa a tempo pieno;
+b) se il lavoratore è contemporaneamente salariato, oppure percepisce indennità sostitutive di
+reddito, e indipendente, il reddito aziendale minimo è determinato in proporzione al grado
+d’attività lucrativa indipendente necessaria per ottenere complessivamente un’attività lucrativa
+a tempo pieno;
+c) in tutti gli altri casi, il reddito aziendale minimo è pari al doppio della soglia di intervento per il
+titolare del diritto ai sensi della Laps.
 Capitolo secondo
 Assegno di prima infanzia
 A. Coabitazione
@@ -304,53 +324,95 @@ A. Coabitazione
 Art. 21
 Il genitore coabita con il figlio se vive costantemente con lo stesso. In particolare il figlio
 deve rientrare ogni sera presso l’abitazione del suo genitore.
-B. Giustificati motivi
-(art. 52 cpv. 2 Laf)
-I. Inabilità lavorativa
-1Il reddito ipotetico non viene computato, interamente o parzialmente, se il genitore è
-Art. 22
-inabile al lavoro, in misura parziale o totale, a cagione di un infortunio o di una malattia di lunga
-durata o permanente.
-2La malattia o l’infortunio sono attestati da un medico abilitato ad esercitare la professione. Nei
-casi dubbi, la Cassa cantonale di compensazione per gli assegni familiari può commissionare
-l’esecuzione di una valutazione medica specialistica.
-II. Disoccupazione
-1Il reddito ipotetico non viene computato se, cumulativamente:
-Art. 23
-a) il genitore è disoccupato ed ha terminato il diritto alle indennità di disoccupazione previste dal
-diritto federale e dal diritto cantonale, restando iscritto al collocamento;
-b) il genitore attesta, su richiesta della Cassa cantonale di compensazione per gli assegni
-familiari, gli sforzi oggettivamente intrapresi giornalmente per trovare qualsiasi occupazione;
-c) il genitore è disposto ad accettare di svolgere qualsiasi occupazione conformemente alle
-disposizioni della legislazione federale sull’assicurazione obbligatoria contro la
-disoccupazione e l’indennità per l’insolvenza;
-d) il genitore è disposto ad accettare di svolgere qualsiasi occupazione anche se essa non
-corrisponde alla sua formazione scolastica o professionale.
-2La Cassa cantonale di compensazione per gli assegni familiari segnala il suo caso al competente
-ufficio regionale di collocamento; il genitore è tenuto a prendere contatto con tale ufficio e dar
-seguito ai provvedimenti disposti dallo stesso.
-III. Fallimento o cessazione dell’attività lucrativa
-indipendente per motivi equiparabili ad un fallimento
-1Il reddito ipotetico non viene computato se, cumulativamente:
-Art. 24
-a) il genitore che esercita un’attività lucrativa indipendente ha cessato l’attività a causa di
-fallimento o per motivi equiparabili ad un fallimento;
+
 12
 
-Cpv. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 410.
+Nota marginale modificata dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+Cpv. modificato dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180; precedente modifica: BU
+2013, 410.
+14
+Art. introdotto dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+13
 
-b)
+B. Reddito aziendale minimo
+(art. 51 cpv. 2 e 52 cpv. 4 Laf)
+15
+Art. 21a 1In caso di famiglia monoparentale, il genitore che non svolge un’attività lucrativa
+indipendente a tempo pieno dichiara, comprovandola mediante la necessaria documentazione, la
+percentuale d’attività lucrativa indipendente svolta. Il reddito aziendale minimo è determinato in
+proporzione al grado d’attività lucrativa indipendente così accertata.
+2In caso di famiglia biparentale:
+a) se un altro membro dell’unità di riferimento esercita un’attività lucrativa salariata oppure
+percepisce indennità sostitutive di reddito, il reddito aziendale minimo per il membro che non
+svolge un’attività lucrativa indipendente a tempo pieno è determinato secondo il cpv. 1, ma
+corrisponde almeno al grado d’attività necessaria per ottenere complessivamente un’attività
+lucrativa a tempo pieno;
+b) se il lavoratore è contemporaneamente salariato, oppure percepisce indennità sostitutive di
+reddito, e indipendente, il reddito aziendale minimo è determinato in proporzione al grado
+d’attività lucrativa indipendente necessaria per ottenere complessivamente un’attività lucrativa
+a tempo pieno;
+c) in tutti gli altri casi, il reddito aziendale minimo è pari al doppio della soglia di intervento per il
+titolare del diritto ai sensi della Laps.
+C. Reddito ipotetico
+(art. 52 cpv. 2 Laf)
+16
+I. Prima formazione
+17
+Art. 22
+Il reddito ipotetico non viene computato se il genitore od altro membro dell’unità di
+riferimento interessato è in prima formazione ai sensi dell’art. 2 cpv. 2 del Regolamento
+sull’armonizzazione e il coordinamento delle prestazioni sociali (Reg. Laps) del 17 dicembre 2002.
+18
 
-il genitore si iscrive al competente ufficio regionale di collocamento per la ricerca di un posto
-di lavoro quale salariato;
-c) il genitore attesta, su richiesta della Cassa cantonale di compensazione per gli assegni
-familiari, gli sforzi oggettivamente intrapresi giornalmente per trovare qualsiasi occupazione;
-d) il genitore è disposto ad accettare di svolgere qualsiasi occupazione anche se essa non
-corrisponde alla sua formazione scolastica o professionale.
-2La Cassa cantonale di compensazione per gli assegni familiari segnala il suo caso al competente
-ufficio regionale di collocamento; l’assicurato è tenuto a prendere contatto con tale ufficio e dar
-seguito ai provvedimenti disposti dallo stesso.
-C. Attività esigibile e reddito ipotetico computabile
+II. Diritto ad indennità sostitutive di reddito
+19
+Art. 23
+Il reddito ipotetico è ridotto in proporzione al grado di disoccupazione o d’incapacità
+lavorativa per il quale vi è un diritto ad indennità giornaliere in virtù di una delle leggi seguenti:
+a) legge federale sull’assicurazione contro la disoccupazione (LADI) del 25 giugno 1982;
+b) legge federale sull’assicurazione contro gli infortuni (LAINF) del 20 marzo 1981;
+c) legge federale sull’assicurazione malattie (LAMal) del 18 marzo 1994;
+d) legge federale sull’assicurazione per l’invalidità (LAI) del 19 giugno 1959;
+e) legge federale sull’assicurazione militare (LAM) del 19 giugno 1992;
+f) legge federale sul contratto d’assicurazione (LCA) del 2 aprile 1908.
+III. Incapacità lavorativa senza diritto ad
+20
+indennità sostitutive di reddito
+21
+1
+Art. 24
+Il reddito ipotetico è ridotto in proporzione al grado d’incapacità lavorativa, se a
+cagione di un infortunio o di una malattia il genitore od altro membro dell’unità di riferimento
+interessato non può esercitare un’attività lucrativa a tempo pieno per almeno trenta giorni
+consecutivi.
+2Per ottenere la riduzione del reddito ipotetico, l’incapacità lavorativa deve essere attestata in
+modo circostanziato dal medico che cura il danno alla salute fisica, mentale o psichica. Nei casi
+dubbi, la Cassa cantonale di compensazione per gli assegni familiari può commissionare
+l’esecuzione di una valutazione medica specialistica.
+3In caso d’incapacità lavorativa di lunga durata superiore a tre mesi consecutivi o permanente, il
+reddito ipotetico è computato senza riduzione se:
+a) per la persona interessata non viene altresì attestata, secondo quanto disposto al capoverso
+2, un’incapacità ad occuparsi personalmente dei membri minorenni; e
+b) l’altro genitore o membro dell’unità di riferimento non presenta incapacità lavorativa.
+
+15
+
+Art. introdotto dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+Nota marginale modificata dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+17
+Art. modificato dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+18
+Nota marginale modificata dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+19
+Art. modificato dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+20
+Nota marginale modificata dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+21
+Art. modificato dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+16
+
+D. Attività esigibile e reddito ipotetico computabile
+22
 (art. 52 cpv. 2 Laf)
 1La Cassa cantonale di compensazione per gli assegni familiari determina qual è
 Art. 25
@@ -358,7 +420,7 @@ l’attività esigibile, tenendo in considerazione tutti i fattori che possono s
 del reddito ipotetico esigibile dal genitore, in particolare:
 a) la formazione scolastica e professionale;
 b) le precedenti esperienze professionali;
-13
+23
 c) le conoscenze e le competenze professionali, generali e specifiche.
 2Ai fini della determinazione del reddito ipotetico computabile per i salariati, la Cassa cantonale di
 compensazione per gli assegni familiari si avvale dei parametri applicati dalla sezione del lavoro.
@@ -397,20 +459,28 @@ sostegno alle attività delle famiglie e di protezione dei minorenni che adempie
 sussidiamento.
 D. Accesso alla scuola dell’infanzia
 (art. 56 cpv. 2 Laf)
-14
+24
 1La spesa di collocamento è rimborsata al massimo fino alla fine del mese di agosto
 Art. 29
 dell’anno in cui il figlio può accedere alla scuola dell’infanzia conformemente alla legge sulla
 scuola dell’infanzia e sulla scuola elementare del 7 febbraio 1996.
-13
-
-Cpv. modificato dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
-
 2Il genitore o i genitori dimostrano che il figlio che compie i tre anni entro il 30 settembre, per il
-
 quale essi chiedono il rimborso della spesa di collocamento, non può accedere alla scuola
-15
+25
 dell’infanzia. Allo scopo, essi producono una dichiarazione del Comune o del Consorzio.
+
+22
+
+Nota marginale modificata dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+Cpv. modificato dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
+24
+Art. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 371.
+25
+Norma transitoria introdotta dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 371.
+Norma transitoria dell’art. 29 cpv. 2:
+Per l’anno scolastico 2013/14 la data di riferimento è il 31 ottobre (BU 2011, 653).
+23
+
 E. Spesa di collocamento rimborsabile
 (art. 57 Laf)
 Art. 30
@@ -453,24 +523,24 @@ Capitolo quarto
 Disposizioni comuni
 A. Domicilio
 (art. 47, 51 e 52 Laf)
+1È considerato domiciliato nel Cantone il titolare del diritto che vi risiede effettivamente
 Art. 35
-È considerato domiciliato nel Cantone il titolare del diritto che vi risiede effettivamente
 con l’intenzione di stabilirvisi durevolmente.
+2Per i cittadini stranieri, un soggiorno ininterrotto in Svizzera negli ultimi cinque anni sulla scorta di
+26
+un permesso di dimora (permesso B) è parificato al possesso del permesso C.
 B. Futuro genitore adottivo
 (art. 60 Laf)
 Art. 36
 Per futuro genitore adottivo si intende il genitore che accoglie il minorenne in vista di
 adozione (art. 264 e segg. CCS).
+
+26
+
+Cpv. introdotto dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+
 C. Impiego conforme
 (art. 62 Laf)
-14
-
-Art. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 371.
-Norma transitoria introdotta dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 371.
-Norma transitoria dell’art. 29 cpv. 2:
-Per l’anno scolastico 2013/14 la data di riferimento è il 31 ottobre (BU 2011, 653).
-15
-
 1Chi si occupa della cura del figlio presenta una richiesta scritta alla Cassa cantonale di
 Art. 37
 compensazione per gli assegni familiari.
@@ -481,17 +551,17 @@ del diritto è d’accordo sul versamento a terzi, la Cassa cantonale può esime
 accertamenti.
 3Il versamento può in ogni caso essere richiesto soltanto per assegni non ancora pagati. Esso
 avviene al più presto a decorrere dal mese seguente alla richiesta.
-
 D. Interruzione del periodo di carenza
 (art. 63 Laf)
 Art. 38
 I motivi che hanno condotto la persona a lasciare il Cantone sono ininfluenti.
 E. Esclusione dal diritto
 (art. 64 Laf)
+27
 Art. 39
-Se l’unità di riferimento comprende anche persone che non hanno lo statuto di cui
-all’art. 64 Laf, nel calcolo della prestazione è computato interamente l’importo ricevuto in base alla
-legge federale sull’asilo.
+Se l’unità di riferimento comprende anche persone che hanno lo statuto di cui all’art. 64
+Laf, nel calcolo della prestazione è computato interamente l’importo ricevuto in base alla legge
+federale sull’asilo.
 F. Computo di una pensione alimentare ipotetica
 (art. 66 Laf)
 1La Cassa cantonale di compensazione per gli assegni familiari determina, nella
@@ -528,12 +598,17 @@ Art. 44
 cantonale di compensazione AVS/AI/IPG un’indennità globale annua a titolo di spese
 amministrative.
 2Il versamento avviene in tre rate anticipate.
+
+27
+
+Art. modificato dal R 22.3.2016; in vigore dal 1.1.2016 - BU 2016, 180.
+
 3L’indennità è commisurata ai costi effettivi sostenuti dalla Cassa cantonale di compensazione
+
 AVS/AI/IPG per l’amministrazione della Cassa cantonale di compensazione per gli assegni
 familiari.
 4L’importo dell’indennità è stabilito annualmente dalla Cassa cantonale di compensazione per gli
 assegni familiari d’intesa con la Cassa cantonale di compensazione AVS/AI/IPG.
-
 B. Vigilanza
 Art. 45
 La Commissione di vigilanza della Cassa cantonale di compensazione AVS/AI/IPG
@@ -571,47 +646,46 @@ attività lucrativa) sottoposti a contributi;
 d) la data di affiliazione.
 B. Contributi del Cantone per le prestazioni
 familiari cantonali
-16
+28
 (art. 73 cpv. 1 lett. e), 74 cpv. 1 e 75 cpv. 1 Laf)
-1
+1Il Cantone versa al fondo di compensazione, su richiesta scritta della Cassa cantonale
 Art. 49
-Il Cantone versa al fondo di compensazione, su richiesta scritta della Cassa cantonale
 di compensazione per gli assegni familiari, i fondi necessari per il finanziamento delle prestazioni
 familiari cantonali.
 2L’Ufficio del sostegno sociale e dell’inserimento collabora con la Cassa cantonale di
 compensazione per gli assegni familiari ai fini della determinazione del finanziamento annuo del
 Cantone.
 C. Spese amministrative
-17
+29
 (art. 73 cpv. 3, 74 cpv. 2, 75 cpv. 2 e 76 Laf)
-1
+1La Cassa cantonale di compensazione determina entro il 31 marzo l’ammontare delle
 Art. 50
-La Cassa cantonale di compensazione determina entro il 31 marzo l’ammontare delle
 spese amministrative da essa sopportate nel corso dell’anno precedente.
+28
+
+Nota marginale modificata dal R 5.2.2014; in vigore dal 1.1.2014 - BU 2014, 78; precedente modifica:
+BU 2010, 475.
+29
+Nota marginale modificata dal R 5.2.2014; in vigore dal 1.1.2014 - BU 2014, 78; precedente modifica:
+BU 2010, 475.
+
 2Le Casse professionali ed interprofessionali di compensazione per gli assegni familiari sono
+
 chiamate a versare due acconti semestrali, nei termini e secondo le modalità definite dalla Cassa
 cantonale di compensazione per gli assegni familiari. Il pagamento a conguaglio è richiesto entro il
 30 giugno, sulla scorta dei costi amministrativi definitivi contabilizzati dalla Cassa cantonale di
 compensazione per gli assegni familiari e riferiti all’anno di computo.
 3Per il pagamento degli acconti e del conguaglio, si applicano le disposizioni della legislazione
 federale sull’AVS.
-16
-
-Nota marginale modificata dal R 5.2.2014; in vigore dal 1.1.2014 - BU 2014, 78; precedente modifica:
-BU 2010, 475.
-17
-Nota marginale modificata dal R 5.2.2014; in vigore dal 1.1.2014 - BU 2014, 78; precedente modifica:
-BU 2010, 475.
-
-18
+30
 
 Capitolo settimo
 Diritto a prestazioni familiari ai salariati in malattia
 Art. da 50a a 50g
 
-…
+31
 
-19
+…
 
 TITOLO III
 Disposizione abrogativa e finale
@@ -625,9 +699,9 @@ Art. 52
 
 Pubblicato nel BU 2009, 276.
 
-18
+30
 
 Capitolo introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 Art. abrogati dal R 5.2.2014; in vigore dal 1.1.2014 - BU 2014, 78; precedente modifica: BU 2010,
 475.
-19
+31
