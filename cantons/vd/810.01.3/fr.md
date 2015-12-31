@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.01.3"
 title: "RÈGLEMENT précisant les conditions à remplir par les établissements sanitaires privés pour être reconnus d'intérêt public au sens de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/135575/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/135581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24228"
 format: "pdf"
 ---
 
-Adopté le 08.10.2008, entrée en vigueur le 01.01.2010 - Etat au 01.01.2013 (en vigueur)
+Adopté le 08.10.2008, entrée en vigueur le 01.01.2010 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 810.01.3
@@ -52,10 +52,18 @@ Au sens du présent règlement, on entend par "directeur" ou "directeur généra
 l'établissement conformément à ses statuts et titulaire d'une autorisation de diriger conformément à la loi sur la santé
 publique A.
 Art. 4
-Barème applicable aux EMS
+Barème applicable aux EMS3, 4
 1
 Le barème de rémunération des directeurs d'EMS est établi sur la base de la taille de l'établissement (nombre de lits) et
 figure en annexe I, qui fait partie intégrante du présent arrêté.
+2
+Lorsque le directeur ou la directrice est responsable d'un EMS qui exploite une unité d'accueil temporaire (UAT) au sens
+de la loi d'aide aux personnes recourant à l'action médico-sociale, le nombre de lits servant à déterminer la catégorie de
+l'EMS est augmenté de 0.5 pour chaque place autorisée d'UAT.
+3
+Sur demande motivée d'un établissement, le département peut tenir compte d'autres activités spécifiques, en lien avec la
+mission générale de l'EMS, pour sa catégorie. Dans ce cadre, l'augmentation du nombre de lits équivalent ne peut pas être
+supérieure à 10 unités.
 Art. 5
 Barème applicable aux hôpitaux2
 1
@@ -73,6 +81,11 @@ a. le montant du supplément ne peut pas dépasser de plus de 10% le plafond du 
 concerné ;
 b. l'octroi est lié à l'exécution d'une tâche spéciale, telle que la mise en œuvre d'une restructuration ou la gestion de
 difficultés institutionnelles majeures ;
+
+810.01.3
+
+R. établissements sanitaires privés reconnus d'intérêt public
+
 c. le supplément est accordé pour une durée limitée en principe à 6 mois ;
 d. l'octroi est soumis à l'autorisation du département.
 Art. 7
@@ -80,11 +93,6 @@ Indexation
 1
 Les barèmes des annexes I et III sont indexés pour autant, et dans la même mesure, que les salaires des collaborateurs
 soumis à la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud Ale soient.
-
-810.01.3
-
-R. établissements sanitaires privés reconnus d'intérêt public
-
 Art. 8
 Modalités d'application du barème
 1
@@ -161,19 +169,19 @@ Standard des prestations socio-hôtelières (art. 4 al. 1bis lettre a) de la loi
 Les prestations socio-hôtelières fournies par les EMS doivent répondre aux besoins physiques, psychiques et sociaux du
 résident. Elles sont comprises dans le standard officiel défini conformément à la législation sur l'aide aux personnes
 recourant à l'action médico-sociale A.
+
+Etablissements sanitaires en général
+
+810.01.3
+
 Art. 13
-Prestations supplémentaires (art. 4 al. 1bis lettre c) de la loi)
+Prestations supplémentaires (art. 4 al. 1bis lettre c) de la loi)3, 4
 1
 Les EMS peuvent fournir deux types de prestations supplémentaires à usage personnel non comprises dans le standard
 officiel :
 a. les "prestations ordinaires supplémentaires" (POS), qui sont constituées de l'ensemble des prestations ou articles
 usuels personnellement nécessaires et qui peuvent être facturées en sus des frais journaliers. Ces prestations
 peuvent, dans certains cas, être partiellement ou totalement prises en charge par l'assurance-maladie obligatoire
-
-Etablissements sanitaires en général
-
-810.01.3
-
 ou les régimes sociaux;
 b. les "prestations supplémentaires à choix" (PSAC), de nature immobilière ou non immobilière, qui sont
 constituées de l'ensemble des prestations ou articles qui ne sont pas strictement nécessaires. Elles sont
@@ -183,8 +191,11 @@ sus des frais journaliers. Les PSAC ne sont pas prises en charge par les régime
 Chaque EMS est tenu d'établir la liste des POS et des PSAC et des prix qu'il entend facturer à ses résidents. Ce document
 est joint en annexe au contrat d'hébergement. Il est remis au département pour information.
 3
-La liste et les prix maximaux des POS et des PSAC de nature non immobilière que peuvent facturer les EMS sont fixés en
-annexe IV, qui fait partie intégrante du présent règlement.
+La liste et les prix maximaux des POS et des PSAC que peuvent facturer les EMS sont définis dans l'annexe IV, qui fait
+partie intégrante du présent règlement.
+4
+Chaque EMS est tenu d'établir la liste ainsi que les prix des POS et des PSAC qu'il entend facturer à ses résidents. Cette
+liste des prestations et des prix est remise au département pour information et annexée au contrat d'hébergement.
 
 Chapitre IV
 
@@ -242,45 +253,127 @@ concernant, les établissements l'adaptent d'ici au 1er juillet 2010 afin qu'ell
 Les établissements peuvent solliciter une exception à une telle adaptation au 1er juillet 2010 en faisant valoir l'expérience
 ou l'ancienneté du directeur ou du directeur général ; le département statue.
 Art. 17
+1
 
 b) distribution du bénéfice 1
-
-1
 
 Les règles sur la distribution du bénéfice réalisé mentionnées à l'article 11 sont applicables dès l'exercice 2010. Toute
 convention ou tout contrat de société contraire aux dispositions prévues par cet article doit être mis en conformité par les
 établissements au plus tard le 1er juillet 2010.
+
+810.01.3
+
+R. établissements sanitaires privés reconnus d'intérêt public
+
 Art. 18
 Entrée en vigueur 1
 1
 Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2010.
 
+RCLPFES : PSAC immobilières et salaires des directeurs
+
 Annexe I
 Barème de rémunération des EMS privés reconnus d'intérêt public
-(valeur au 1er janvier 2008)
-Catégorie d'EMS
+er
 
-Salaire minimum
+(valeur au 1 janvier 2015)
+CATÉGORIE D’EMS
 
-Salaire maximum
+Salaire minimum en CHF
 
-Petit : jusqu'à 25 lits
+Salaire maximum en CHF
 
-110'355.–
+PETIT
 
-134'992.–
+Jusqu’à 25 lits
 
-Moyen : de 26 à 70 lits
+113’452
 
-121'527.–
+138’780
 
-164'127.–
+MOYEN
 
-Grand : dès 71 lits
+26 à 65 lits
 
-144'377.–
+124’937
 
-197'718.–
+168’732
+
+66 lits
+
+124’937
+
+173’049
+
+67 lits
+
+124’937
+
+177’365
+
+68 lits
+
+124’937
+
+181’682
+
+69 lits
+
+124’937
+
+185’999
+
+70 lits
+
+124’937
+
+190’315
+
+71 à 120 lits
+
+148’428
+
+203’265
+
+121 lits
+
+148’428
+
+205’806
+
+122 lits
+
+148’428
+
+208’347
+
+123 lits
+
+148’428
+
+210’887
+
+124 lits
+
+148’428
+
+213’428
+
+125 lits
+
+148’428
+
+215’969
+
+126 lits et plus
+
+163’271
+
+223’592
+
+GRAND
+
+TRÈS GRAND
 
 Intercantonalité
 
@@ -435,10 +528,12 @@ Annexe IV
 Liste des prestations supplémentaires facturables
 a) Prestations ordinaires supplémentaires (POS)
 Prestations ordinaires supplémentaires (POS)
+
 1
 2
 3
 4
+
 5
 6
 
@@ -448,7 +543,8 @@ l’assurance maladie obligatoire
 Débarras des meubles personnels si aucune aide de Coût horaire de l’employé technique + frais de
 l'entourage du résidant
 transport cas échéant
-Entreposage du mobilier du résident après un délai Frs. 5.– / jour ou prix facturé par garde-meubles
+Entreposage du mobilier du résident après un délai
+Frs. 5.– / jour ou prix facturé par garde-meubles
 d’une semaine
 sans surtaxe
 Nettoyage chimique
@@ -541,11 +637,21 @@ PSAC de nature immobilière
 Tarif
 Facturation au prix coûtant + marge usuelle et
 raisonnable
-Liste des prestations et des prix transmise au
-département
+Pour les établissements concernés par l’art.13,
+al, 2, du présent règlement :
+1) …
+
+3
+
+2) L’hébergement en chambre individuelle en
+cas d’indication médicale n’est pas facturé
+comme PSAC immobilière
+3) …
+
+3
 
 en vigueur
-Etat au 01.01.2013
+Etat au 01.01.2016
 
 Tableau des modifications ( RCLPFES )
 
@@ -642,15 +748,88 @@ historique
 
 (RA/FAO 17.07.2015)
 
-(RA/FAO 17.07.2015)
+ev le 01.01.2016
 
-Ce règlement a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 août 2015 (FAO 18.08.2015).
+(RA/FAO 17.07.2015)
+Actes liés
+
+Ce règlement a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 août 2015 (FAO 18.08.2015), qui a été partiellement admise par
+décision du 9 juin 2016 (FAO 19.08.2016) en ce sens que l'art, 13, al. 2 et les conditions tarifaires nos 1 et 3 pour les PSAC de nature immobilière de
+l'annexe IV sont annulés.
 Art.
 Annexe
 
 Alinéa(s)
 
 4
+
+2,3
+
+Introduction
+
+historique
+
+13
+
+3
+
+Modification
+
+historique
+
+13
+
+4
+
+Introduction
+
+13
+
+2
+
+810.01.3-04
+
+En vigueur le
+
+Inconnue
+
+Etat
+Modification
+
+Caduc
+
+en suspens le 26.04.2017 (RA/FAO 16.05.2017)
+
+Les conditions tarifaires
+historique
+nos 1 et 3 pour les PSAC de
+nature immobilière annulées par
+décision de la Cour
+constitutionnelle
+du 09.06.2016 (FAO 19.08.2016)
+
+historique
+Annulé par décision de la Cour historique
+constitutionnelle
+du 09.06.2016 (FAO 19.08.2016)
+
+ev le 01.07.2017
+
+(RA/FAO 16.05.2017)
+Actes liés
+
+Cette modification a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 juin 2017 (FAO 16.06.2017).
+Art.
+4
+
+Alinéa(s)
+t
+
+4
+
+1bis
+
+6a
 
 En vigueur le
 
@@ -659,27 +838,33 @@ Modification
 
 historique
 
-2,3
+Introduction
+
+historique
 
 Introduction
 
 historique
 
-13
+11a
 
-2,3
+Introduction
 
-Modification
+historique
+
+11b
+
+Introduction
+
+historique
+
+Abrogation
 
 historique
 
 13
 
 4
-
-Introduction
-
-historique
 
 810.01.3
 
@@ -731,32 +916,110 @@ lien vers article
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
 public (RSV 810.01)
 
+RCLPFES : PSAC immobilières et salaires des directeurs
+
 Annexe I
 Barème de rémunération des EMS privés reconnus d'intérêt public
-(valeur au 1er janvier 2008)
-Catégorie d'EMS
+er
 
-Salaire minimum
+(valeur au 1 janvier 2015)
+CATÉGORIE D’EMS
 
-Salaire maximum
+Salaire minimum en CHF
 
-Petit : jusqu'à 25 lits
+Salaire maximum en CHF
 
-110'355.–
+PETIT
 
-134'992.–
+Jusqu’à 25 lits
 
-Moyen : de 26 à 70 lits
+113’452
 
-121'527.–
+138’780
 
-164'127.–
+MOYEN
 
-Grand : dès 71 lits
+26 à 65 lits
 
-144'377.–
+124’937
 
-197'718.–
+168’732
+
+66 lits
+
+124’937
+
+173’049
+
+67 lits
+
+124’937
+
+177’365
+
+68 lits
+
+124’937
+
+181’682
+
+69 lits
+
+124’937
+
+185’999
+
+70 lits
+
+124’937
+
+190’315
+
+71 à 120 lits
+
+148’428
+
+203’265
+
+121 lits
+
+148’428
+
+205’806
+
+122 lits
+
+148’428
+
+208’347
+
+123 lits
+
+148’428
+
+210’887
+
+124 lits
+
+148’428
+
+213’428
+
+125 lits
+
+148’428
+
+215’969
+
+126 lits et plus
+
+163’271
+
+223’592
+
+GRAND
+
+TRÈS GRAND
 
 Intercantonalité
 
@@ -911,10 +1174,12 @@ Annexe IV
 Liste des prestations supplémentaires facturables
 a) Prestations ordinaires supplémentaires (POS)
 Prestations ordinaires supplémentaires (POS)
+
 1
 2
 3
 4
+
 5
 6
 
@@ -924,7 +1189,8 @@ l’assurance maladie obligatoire
 Débarras des meubles personnels si aucune aide de Coût horaire de l’employé technique + frais de
 l'entourage du résidant
 transport cas échéant
-Entreposage du mobilier du résident après un délai Frs. 5.– / jour ou prix facturé par garde-meubles
+Entreposage du mobilier du résident après un délai
+Frs. 5.– / jour ou prix facturé par garde-meubles
 d’une semaine
 sans surtaxe
 Nettoyage chimique
@@ -1017,5 +1283,15 @@ PSAC de nature immobilière
 Tarif
 Facturation au prix coûtant + marge usuelle et
 raisonnable
-Liste des prestations et des prix transmise au
-département
+Pour les établissements concernés par l’art.13,
+al, 2, du présent règlement :
+1) …
+
+3
+
+2) L’hébergement en chambre individuelle en
+cas d’indication médicale n’est pas facturé
+comme PSAC immobilière
+3) …
+
+3
