@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2015-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4377/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsverordnung
 
-Vom 21.08.1959 (Stand 01.04.2015)
+Vom 21.08.1959 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -77,6 +77,10 @@ beschliesst:
 
 <sup>2</sup> Jeder Teilhaber hat seine Aktensammlung sowie die vorgeschriebenen Register gesondert zu führen.
 
+###### § 7<sup>bis</sup>\* VIII. Mitbenutzung der Büroinfrastruktur einer Anwalts-Kapitalgesellschaft
+
+<sup>1</sup> Der Notar kann die Büroinfrastruktur einer Anwalts-Kapitalgesellschaft, bei der er als Anwalt angestellt ist, mitbenutzen, wenn die unabhängige und weisungsungebundene Berufsausübung als Notar gewährleistet ist.
+
 ###### § 8\* …
 
 ###### § 9 IX. Entzug der Bewilligung zur Berufsausübung
@@ -101,6 +105,8 @@ beschliesst:
 - d) wenn er verstorben ist; in diesem Falle sind die Erben zur Einsendung verpflichtet.
 
 <sup>2</sup> Sofern die Praxis von einem andern Notar übernommen wird, kann die Staatskanzlei die Urkunden, Protokolle und Register dem die Praxis übernehmenden Notar gegen Empfangsbestätigung überlassen. Dieser haftet für die Aufbewahrung.
+
+<sup>3</sup> Die Staatskanzlei kann alte Urkunden, Protokolle und Register zur Aufbewahrung einverlangen.\*
 
 # 2. Allgemeine Berufspflichten des Notars
 
@@ -216,7 +222,7 @@ beschliesst:
 
 <sup>1</sup> Die öffentliche Urkunde hat, wo nach Bundesrecht die Unterschrift des Notars nicht genügt, die Unterschrift aller mitwirkenden Personen zu tragen.\*
 
-<sup>2</sup> Vor der Unterzeichnung ist die Urkunde den Beteiligten vorzulesen oder von ihnen selbst durchzulesen. Sie haben die Urkunde zu unterzeichnen und zu erklären, dass der Inhalt ihrem Willen entspreche.\*
+<sup>2</sup> Vor der Unterzeichnung ist die Urkunde den Beteiligten vorzulesen oder von ihnen selbst durchzulesen. Sie haben die Urkunde zu unterzeichnen und zu erklären, dass der Inhalt ihrem Willen entspreche. Mehrseitige Urkunden sind von den Beteiligten zu paraphieren.\*
 
 <sup>3</sup> Haben mehrere Personen eine Urkunde zu unterzeichnen, so muss die Unterzeichnung nicht gleichzeitig erfolgen. Solange nicht alle unterschrieben haben, ist jede Unterschrift widerruflich (§ 15 EG ZGB).
 
@@ -273,6 +279,12 @@ beschliesst:
 <sup>1</sup> Die Beglaubigung einer Abschrift, einer Fotokopie oder Lichtpause und dergleichen besteht in der Erklärung, dass sie mit dem Original übereinstimme.
 
 <sup>2</sup> Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalurkunde eingesehen und verglichen hat (§ 29 EG ZGB).
+
+###### § 38<sup>bis</sup>\* 3<sup>bis</sup>. Elektronische Beglaubigung
+
+<sup>1</sup> Der Notar kann die Übereinstimmung der von ihm erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch beglaubigen, wenn er im Schweizerischen Register der Urkundspersonen eingetragen ist.
+
+<sup>2</sup> Das Verfahren und die technischen Vorgaben richten sich nach Bundesrecht.
 
 ###### § 39 4. Ausstand
 
@@ -343,13 +355,19 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleibt § 45 Absatz 2 dieser Verordnung.
 
-###### § 49 IV. Ausfertigung
+###### § 49 IV. Ausfertigung 1. Allgemeines\*
 
 <sup>1</sup> Jede Vertragspartei und alle berechtigten Interessenten können vom Notar beglaubigte Abschriften oder Auszüge verlangen.
 
 <sup>2</sup> Auf der Originalurkunde ist nebst dem Zeitpunkt der Ablieferung zu vermerken, für wen die Ausfertigung errichtet wurde.
 
 <sup>3</sup> …\*
+
+###### § 49<sup>bis</sup>\* 2. Elektronische Ausfertigung
+
+<sup>1</sup> Der Notar kann elektronische Ausfertigungen der von ihm errichteten öffentlichen Urkunden erstellen, wenn er im schweizerischen Register der Urkundspersonen eingetragen ist.
+
+<sup>2</sup> Das Verfahren und die technischen Vorgaben richten sich nach Bundesrecht.
 
 ###### § 50 V. Registrierung 1. Allgemeines Register
 
@@ -367,7 +385,7 @@ beschliesst:
 
 <sup>1</sup> Die öffentlich beurkundeten Verfügungen von Todes wegen sind besonders zu nummerieren und in die Kontrolle der Verfügungen von Todes wegen einzutragen.
 
-<sup>2</sup> Die Testamentskontrolle muss enthalten:
+<sup>2</sup> Die Kontrolle der Verfügungen von Todes wegen muss enthalten:\*
 
 - a) Ordnungsnummer;
 - b) Name, Wohnort und Heimat des Testators bzw. der an der Beurkundung beteiligten Parteien;
@@ -446,14 +464,26 @@ beschliesst:
 
 ###### § 60 II. Disziplinarische Verantwortlichkeit
 
-<sup>1</sup> Verletzt ein Notar die ihm obliegenden Pflichten oder verstösst er gegen die Würde, die Ehre und das Vertrauen, die für die Ausübung des Notariats unerlässlich sind, so ergreift der Regierungsrat auf Antrag eines Beteiligten oder von Amtes wegen disziplinarische Massnahmen.
+<sup>1</sup> Verletzt ein Notar die ihm obliegenden Pflichten oder verstösst er gegen die Würde, die Ehre und das Vertrauen, die für die Ausübung des Notariats unerlässlich sind, so ergreift der Regierungsrat auf Antrag eines Beteiligten oder von Amtes wegen disziplinarische Massnahmen. Nötigenfalls kann die Berufsbewilligung vorsorglich entzogen werden.\*
 
 <sup>2</sup> Je nach Art und Schwere des Falles können folgende Disziplinarmittel zur Anwendung gebracht werden:
 
 - a) Verweis;
-- b) Busse bis 1000 Franken;
+- b)\* Busse bis 20'000 Franken;
 - c) Einstellung im Beruf bis zu einem Jahr;
 - d) Entzug der Berufsbewilligung.
+
+<sup>3</sup> Mehrere Disziplinarmittel können miteinander verbunden werden.\*
+
+###### § 60<sup>bis</sup>\* Verjährung
+
+<sup>1</sup> Die disziplinarische Verfolgung des Notars verjährt fünf Jahre nach der Pflichtverletzung.
+
+<sup>2</sup> Die Verjährung wird durch jede Untersuchungs- oder Verfahrenshandlung unterbrochen.
+
+<sup>3</sup> Die disziplinarische Verfolgung ist in jedem Fall verjährt, wenn die massgebende Verjährungsfrist um die Hälfte überschritten ist.
+
+<sup>4</sup> Stellt die Pflichtverletzung ein strafbares Verhalten dar, gilt die vom Strafrecht vorgesehene längere Verjährungsfrist. Absätze 2 und 3 sind anwendbar.
 
 ###### § 61\* III. Sicherheit
 
@@ -492,6 +522,10 @@ beschliesst:
 ###### § 66 IV. Kompetenzen der Staatskanzlei 1. Allgemeines
 
 <sup>1</sup> Der Staatskanzlei obliegt die Vorbereitung aller das Notariat betreffenden Geschäfte. Die Staatskanzlei stellt an den Regierungsrat die erforderlichen Anträge.
+
+###### § 66<sup>bis</sup>\* 1<sup>bis</sup>. Führung des schweizerischen Registers der Urkundspersonen
+
+<sup>1</sup> Die Staatskanzlei trägt die Notare und die weiteren Urkundspersonen auf Gesuch hin in das schweizerische Register der Urkundspersonen ein und nimmt die erforderlichen Mutationen vor.
 
 ###### § 67\* 2. Aufsichtsführung
 
@@ -582,6 +616,18 @@ GS 81, 168
 | 25.09.2012 | 01.01.2013 | § 51<sup>bis</sup> | eingefügt | GS 2012, 69 |
 | 20.10.2014 | 01.04.2015 | § 25 Abs. 2, a) | geändert | GS 2014, 45 |
 | 28.10.2014 | 01.01.2015 | § 61 Abs. 2, b) | geändert | GS 2014, 48 |
+| 19.10.2015 | 01.01.2016 | § 7<sup>bis</sup> | eingefügt | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 10 Abs. 3 | eingefügt | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 30 Abs. 2 | geändert | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 38<sup>bis</sup> | eingefügt | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 49 | Sachüberschrift geändert | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 49<sup>bis</sup> | eingefügt | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 51 Abs. 2 | geändert | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 60 Abs. 1 | geändert | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 60 Abs. 2, b) | geändert | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 60 Abs. 3 | eingefügt | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 60<sup>bis</sup> | eingefügt | GS 2015, 49 |
+| 19.10.2015 | 01.01.2016 | § 66<sup>bis</sup> | eingefügt | GS 2015, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -592,8 +638,10 @@ GS 81, 168
 | § 4 Abs. 2, g) | 25.09.2012 | 01.01.2013 | geändert | GS 2012, 69 |
 | § 4 Abs. 3 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 4<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
+| § 7<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 8 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
 | § 9 Abs. 1, a) | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 10 Abs. 3 | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 13 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
 | § 13 Abs. 1, b) | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 14 Abs. 3 | 09.11.2010 | 01.02.2011 | eingefügt | - |
@@ -608,24 +656,34 @@ GS 81, 168
 | § 30 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
 | § 30 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 30 Abs. 2 | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 30 Abs. 2 | 19.10.2015 | 01.01.2016 | geändert | GS 2015, 49 |
 | § 31 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
 | § 31 Abs. 2 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 35 Abs. 2 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 37<sup>bis</sup> | 31.01.1964 | *keine Angabe* | eingefügt | - |
+| § 38<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 39 Abs. 1, b) | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 45<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
 | § 47 Abs. 2 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
+| § 49 | 19.10.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 49 |
 | § 49 Abs. 3 | 09.11.2010 | 01.02.2011 | aufgehoben | - |
+| § 49<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 51 | 09.11.2010 | 01.02.2011 | totalrevidiert | - |
 | § 51 | 25.09.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 69 |
+| § 51 Abs. 2 | 19.10.2015 | 01.01.2016 | geändert | GS 2015, 49 |
 | § 51<sup>bis</sup> | 25.09.2012 | 01.01.2013 | eingefügt | GS 2012, 69 |
 | § 52 Abs. 2, f) | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 56 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
 | § 57 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
 | § 58 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
+| § 60 Abs. 1 | 19.10.2015 | 01.01.2016 | geändert | GS 2015, 49 |
+| § 60 Abs. 2, b) | 19.10.2015 | 01.01.2016 | geändert | GS 2015, 49 |
+| § 60 Abs. 3 | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
+| § 60<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 61 | 12.02.1991 | 01.05.1991 | totalrevidiert | - |
 | § 61 Abs. 2, b) | 28.10.2014 | 01.01.2015 | geändert | GS 2014, 48 |
 | § 62 | 12.02.1991 | 01.05.1991 | aufgehoben | - |
+| § 66<sup>bis</sup> | 19.10.2015 | 01.01.2016 | eingefügt | GS 2015, 49 |
 | § 67 | 28.09.2010 | 01.01.2011 | totalrevidiert | - |
 | § 71 | 12.02.1991 | 01.05.1991 | totalrevidiert | - |
 
