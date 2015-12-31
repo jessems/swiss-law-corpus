@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "820d"
 title: "Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital"
 lang: "de"
-version: "2015-01-22"
-source: "https://www.lexfind.ch/tolv/61821/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11679"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 Behandlung von Patientinnen und Patienten im
 Luzerner Kantonsspital
 (Tarifreglement LUKS)
-vom 27. Oktober 2011 (Stand 22. Januar 2015)
+vom 27. Oktober 2011 (Stand 1. Januar 2016)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 20061,
@@ -371,16 +371,16 @@ sofern der Versicherer die Kosten übernehmen muss.
 1
 
 2
+3
 
 Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
+
+Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14–16.
 
 Nr. 820d
 
 7
 
-3
-
-Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14–16.
 4
 
 Wird die grundversicherte Patientin oder der grundversicherte Patient auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in
@@ -410,10 +410,6 @@ Anwendbare Taxen
 Bei Patientinnen und Patienten, für deren Spitalkosten die Sozialbehörde eines kantonalen Gemeinwesens aufkommt, wird nach den Bestimmungen für grundversicherte Patientinnen und Patienten abgerechnet.
 1
 
-8
-
-Nr. 820d
-
 3 Tarife und Preise der Halbprivat- und
 Privatabteilung
 § 21
@@ -424,22 +420,24 @@ Krankenkasse dem Vertrag nicht bei oder tritt der Patient selbst als Garant für
 als Zuschlagsleistung zu den DRG nach § 15 oder zu den Tagespauschalen nach § 14. *
 1.
 Luzern, Sursee und Wolhusen
-a.
-Wohnsitz in der Schweiz, Aufenthalt/Hotellerie: Fr. 350.– Halbprivatabteilung, Fr. 500.– Privatabteilung
-b.
-Wohnsitz im Ausland, Aufenthalt/Hotellerie: Fr. 450.– Halbprivatabteilung,
-Fr. 650.– Privatabteilung
+a. * Wohnsitz in der Schweiz, Aufenthalt/Hotellerie: Fr. 500.– Halbprivatabteilung, Fr. 650.– Privatabteilung
+1
+
+8
+
+Nr. 820d
+b. *
+
+Wohnsitz im Ausland, Aufenthalt/Hotellerie: Fr. 600.– Halbprivatabteilung,
+Fr. 800.– Privatabteilung
 2.
 Luzerner Höhenklinik Montana
-a.
-Wohnsitz in der Schweiz, Tagespauschale: Fr. 350.– Halbprivatabteilung,
-Fr. 500.– Privatabteilung
-b.
-Wohnsitz im Ausland, Tagespauschale: Fr. 450.– Halbprivatabteilung, Fr.
-600.– Privatabteilung
+a. * Wohnsitz in der Schweiz, Tagespauschale: Fr. 500.– Halbprivatabteilung,
+Fr. 650.– Privatabteilung
+b. * Wohnsitz im Ausland, Tagespauschale: Fr. 600.– Halbprivatabteilung,
+Fr. 750.– Privatabteilung
 2
 Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
-1
 
 § 22
 
@@ -448,8 +446,7 @@ Zu den Tagespauschalen gemäss § 21 sind zusätzlich zu bezahlen: *
 a.
 in den Spitalbetrieben in Luzern (inklusive Akutspital-Rehabilitation), Sursee und
 Wolhusen die Kosten der Zusatzentgelte gemäss dem Reglement nach Swiss
-DRG, mitgegebene Medikamente und Materialien sowie ärztliche Leistungen
-gemäss § 22 Absatz 2,
+DRG, mitgegebene Medikamente und Materialien sowie ärztliche Leistungen gemäss § 22 Absatz 2,
 b.
 in der Luzerner Höhenklinik Montana allgemein die Kosten für extern erbrachte
 Leistungen wie Konsilien von klinikfremden Spezialisten, spezielle Untersuchungen, Laborarbeiten oder Behandlungen durch eine andere ärztlich geleitete Institution oder durch frei praktizierende Ärztinnen und Ärzte, sofern sie nicht in direktem Zusammenhang mit dem Einweisungsgrund stehen und nicht in der Klinik
@@ -462,15 +459,10 @@ in der Luzerner Höhenklinik Montana im Zusammenhang mit Leistungen der
 Akutpneumologie und des Schlaflabors die Kosten für medizinische Nebenleistungen, Medikamente, Blut und Blutersatz, Verbandsmaterial, medizinisches Material, ärztliche Leistungen, sowie die Kosten für Patiententransporte, persönliche
 Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen, Gutachten, die
 Mahngebühren und der Verzugszins.
+2
+Die Verwaltung des Luzerner Kantonsspitals erstellt eine Honorarrichtlinie für die privatärztlichen Leistungen für halbprivat- und privatversicherte Patientinnen und Patienten (Standorte Luzern, Sursee und Wolhusen). *
 1
 
-Nr. 820d
-
-9
-
-2
-
-Die Verwaltung des Luzerner Kantonsspitals erstellt eine Honorarrichtlinie für die privatärztlichen Leistungen für halbprivat- und privatversicherte Patientinnen und Patienten (Standorte Luzern, Sursee und Wolhusen). *
 3
 
 Die Verwaltung kann zudem bei Wunscheingriffen für bestimmte Leistungen, die nicht
@@ -483,6 +475,10 @@ Besondere Abmachungen
 Vorbehalten bleiben besondere Abmachungen zwischen dem Luzerner Kantonsspital
 und Dritten.
 1
+
+Nr. 820d
+
+9
 
 4 Tarife und Preise für ambulante Patientinnen und
 Patienten
@@ -526,23 +522,17 @@ Fr. 1.10
 i.
 Stillberatungstarif
 Fr. 1.10
-1
-
-10
-
-Nr. 820d
-
 k.
-l.
-
 Tarif für nichtärztliche Stoma-Leistungen
 Fr. 1.10
+l.
 Tarif für Leistungen von Hebammen ohne Beisein des Arztes oder der Ärztin Fr.
 1.20
 m. * Tarif für die Leistungen der Neuropsychologie
 Fr. 1.–
 2
 Vorbehalten bleiben besondere Vereinbarungen mit Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
+1
 
 § 26
 
@@ -550,6 +540,10 @@ Festlegung der Kosten im Einzelfall
 Ist eine Leistung nicht im anwendbaren Tarif enthalten und lässt der Tarif eine Lückenfüllung zu, legt die Verwaltung die Kosten nach Rücksprache mit der behandelnden Ärztin oder dem behandelnden Arzt im Einzelfall fest. Die Verwaltung kann Pauschalen
 festlegen.
 1
+
+10
+
+Nr. 820d
 
 2
 
@@ -591,6 +585,10 @@ Erlass
 § 15 Abs. 1, f.
 § 15 Abs. 3
 § 21 Abs. 1
+§ 21 Abs. 1, 1., a.
+§ 21 Abs. 1, 1., b.
+§ 21 Abs. 1, 2., a.
+§ 21 Abs. 1, 2., b.
 § 22 Abs. 1
 § 22 Abs. 2
 § 25
@@ -610,6 +608,10 @@ Beschlussdatum
 19.12.2013
 13.12.2012
 13.12.2012
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
 13.12.2012
 13.12.2012
 19.12.2013
@@ -629,6 +631,10 @@ Inkrafttreten
 01.01.2014
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2014
@@ -652,6 +658,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 Fundstelle G
@@ -667,6 +677,10 @@ G 2014 12
 G 2014 12
 G 2012 395
 G 2012 395
+G 2016-42
+G 2016-42
+G 2016-42
+G 2016-42
 G 2012 395
 G 2012 395
 G 2014 12
@@ -696,6 +710,10 @@ Beschlussdatum
 19.12.2013
 19.12.2013
 22.01.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
 
 Inkrafttreten
 01.01.2012
@@ -715,6 +733,10 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 22.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -734,6 +756,10 @@ Erlass
 § 25
 § 26a
 § 25 Abs. 1, m.
+§ 21 Abs. 1, 1., a.
+§ 21 Abs. 1, 1., b.
+§ 21 Abs. 1, 2., a.
+§ 21 Abs. 1, 2., b.
 
 Änderung
 Erstfassung
@@ -752,6 +778,10 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -772,3 +802,7 @@ G 2014 12
 G 2014 12
 G 2014 12
 G 2015 76
+G 2016-42
+G 2016-42
+G 2016-42
+G 2016-42
