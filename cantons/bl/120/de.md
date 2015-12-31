@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2014-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/1348/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/1865/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die politischen Rechte
 
-Vom 07.09.1981 (Stand 01.04.2014)
+Vom 07.09.1981 (Stand 01.01.2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -54,11 +54,11 @@ beschliesst:[^2]
 <sup>4</sup> In das kantonale bzw. kommunale Stimmregister sind einzutragen: \*
 
 - a. \* alle Schweizer- und Schweizerinnen, die das 18. Altersjahr zurückgelegt haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
-- b. Auslandschweizer und Auslandschweizerinnen, die sich gemäss Artikel 5 des Bundesgesetzes vom 19. Dezember 1975[^3] über die politischen Rechte der Auslandschweizer gemeldet haben.
+- b. Auslandschweizer und Auslandschweizerinnen, die sich gemäss Art. 5 des Bundesgesetzes vom 19. Dezember 1975[^3] über die politischen Rechte der Auslandschweizer gemeldet haben.
 
 <sup>5</sup> Das Stimmregister steht allen Stimmberechtigten zur Einsicht offen. Das Erstellen von Kopien ist nicht erlaubt. \*
 
-<sup>6</sup> Die Stimmregister entsprechen Artikel 6 Buchstabe t des Bundesgesetzes vom 23. Juni 2006[^4] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG). \*
+<sup>6</sup> Die Stimmregister entsprechen Art. 6 Buchstabe t des Bundesgesetzes vom 23. Juni 2006[^4] über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG). \*
 
 ###### § 4 Stimmrechtsausweis
 
@@ -96,11 +96,23 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Stimmberechtigten können ihre Stimmen an der Urne persönlich abgeben oder brieflich stimmen. Vorbehalten bleibt die Stimmabgabe der Auslandschweizer und Auslandschweizerinnen gemäss Bundesrecht.
 
+<sup>1<sup>bis</sup></sup> Die elektronische Stimmabgabe richtet sich nach § 7a. \*
+
 <sup>2</sup> Die briefliche Stimmabgabe ist zulässig, sobald die Stimmberechtigten im Besitze der Stimm- bzw. Wahlunterlagen sind. Das Stimmrecht-Couvert muss bis 17 Uhr des Tages vor dem Abstimmungs- oder Wahltag in der Gemeindeverwaltung eintreffen. \*
 
 <sup>3</sup> Stimmberechtigte, die wegen Invalidität oder aus einem anderen Grund dauernd unfähig sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Stimm- bzw. Wahlzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
 
 <sup>4</sup> Das Stimmgeheimnis ist zu wahren.
+
+###### § 7a \* Elektronische Stimmabgabe
+
+<sup>1</sup> Die Stimmabgabe kann auf elektronischem Weg ausgeübt werden, wenn die technischen und organisatorischen Voraussetzungen erfüllt sind.
+
+<sup>2</sup> Der Wille der Stimmberechtigten muss korrekt festgestellt werden können und das Stimmgeheimnis gewahrt werden.
+
+<sup>3</sup> Der Regierungsrat kann die Ausübung der elektronischen Stimmabgabe örtlich, sachlich und zeitlich eingrenzen.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
 # 2 Gemeinsame Bestimmungen für Abstimmungen und Wahlen
 
@@ -250,7 +262,9 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Wahlzettel sind den Stimmberechtigten bis spätestens 10 Tage vor dem Wahltag durch die Gemeinden zuzustellen. Vorbehalten bleibt § 2 Absatz 3.
 
-<sup>3</sup> Zusammen mit den Wahlzetteln erhalten die Stimmberechtigten bei den Wahlen gemäss § 27 Buchstaben c und d ein amtliches Informationsblatt mit den Namen der Personen, die bis zum 48. Tag vor dem Wahltag bei der Landeskanzlei vorgeschlagen werden. \*
+<sup>3</sup> Zusammen mit den Wahlzetteln erhalten die Stimmberechtigten bei den Wahlen gemäss § 27 Buchstaben a bis d ein amtliches Informationsblatt mit den Namen der Personen, die bis zum 48. Tag vor dem Wahlgang der Landeskanzlei gemäss den Bestimmungen von § 33 Absätze 3 bis 5 und 33a mitgeteilt worden sind. Der Regierungsrat regelt das Nähere in der Verordnung. \*
+
+<sup>4</sup> Für Wahlen gemäss § 27 Buchstaben e und f kann der Gemeinderat beziehungsweise der Bürgerrat durch Verordnung ein Verfahren im Sinne von Absatz 3 beschliessen. \*
 
 # 4.2 Mehrheitswahlverfahren
 
@@ -437,7 +451,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Bei gleicher Stimmenzahl entscheidet das Los.
 
-<sup>3</sup> Die nichtgewählten Kandidaten werden in der Reihenfolge der Stimmenzahlen als Ersatzleute bezeichnet.
+<sup>3</sup> Die nicht gewählten Kandidaten werden in der Reihenfolge der Stimmenzahlen als Ersatzleute bezeichnet.
 
 ###### § 43 Besondere Fälle
 
@@ -445,7 +459,7 @@ beschliesst:[^2]
 
 ###### § 44 Nachrücken
 
-<sup>1</sup> Scheidet ein Mitglied einer Behörde während der Amtsdauer aus, erklärt die Landeskanzlei bzw. die Gemeindeverwaltung den ersten, nichtgewählten Kandidaten der gleichen Liste (Ersatzkandidat) als für den Rest der Amtsdauer gewählt.
+<sup>1</sup> Scheidet ein Mitglied einer Behörde während der Amtsdauer aus, erklärt die Landeskanzlei bzw. die Gemeindeverwaltung den ersten, nicht gewählten Kandidaten der gleichen Liste (Ersatzkandidat) als für den Rest der Amtsdauer gewählt.
 
 <sup>2</sup> Kann oder will ein Ersatzkandidat das Amt nicht antreten, rückt der nachfolgende an seine Stelle.
 
@@ -880,7 +894,7 @@ GS 27.820
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/1100)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3284)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1009,6 +1023,11 @@ GS 27.820
 | 22.03.2012 | 01.04.2014 | § 22 Abs. 1, Bst. e. | geändert | wg. GS 38.37 |
 | 22.03.2012 | 01.04.2014 | § 27 Abs. 1, Bst. c. | geändert | wg. GS 38.37 |
 | 22.03.2012 | 01.04.2014 | § 30 Abs. 1 | geändert | wg. GS 38.37 |
+| 05.03.2015 | 01.01.2016 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2015.057 |
+| 05.03.2015 | 01.01.2016 | § 7a | eingefügt | GS 2015.057 |
+| 05.03.2015 | 01.01.2016 | § 26 Abs. 3 | geändert | GS 2015.057 |
+| 05.03.2015 | 01.01.2016 | § 26 Abs. 4 | eingefügt | GS 2015.057 |
+| 05.03.2015 | 01.01.2016 | Anhang 1 | Name und Inhalt geändert | GS 2015.057 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1033,7 +1052,9 @@ GS 27.820
 | § 6 Abs. 2 | 23.03.2006 | 01.08.2006 | aufgehoben | GS 35.934 |
 | § 6 Abs. 3 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
 | § 7 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
+| § 7 Abs. 1<sup>bis</sup> | 05.03.2015 | 01.01.2016 | eingefügt | GS 2015.057 |
 | § 7 Abs. 2 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
+| § 7a | 05.03.2015 | 01.01.2016 | eingefügt | GS 2015.057 |
 | § 9 Abs. 3 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 10 Abs. 1, Bst. b. | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 10 Abs. 1, Bst. c. | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
@@ -1054,6 +1075,8 @@ GS 27.820
 | § 24 Abs. 4 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 25 Abs. 2 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
 | § 26 Abs. 3 | 12.03.2009 | 01.01.2011 | geändert | GS 37.95 |
+| § 26 Abs. 3 | 05.03.2015 | 01.01.2016 | geändert | GS 2015.057 |
+| § 26 Abs. 4 | 05.03.2015 | 01.01.2016 | eingefügt | GS 2015.057 |
 | § 27 Abs. 1, Bst. c. | 22.03.2012 | 01.04.2014 | geändert | wg. GS 38.37 |
 | § 27 Abs. 1, Bst. g. | 26.06.1997 | 01.01.1998 | aufgehoben | GS 32.929 |
 | § 28 Abs. 5 | 23.03.2006 | 01.08.2006 | geändert | GS 35.934 |
@@ -1137,13 +1160,14 @@ GS 27.820
 | § 91 Abs. 1, Bst. a. | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 93 | 21.02.2008 | 01.09.2008 | aufgehoben | GS 36.690 |
 | § 98 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
+| Anhang 1 | 05.03.2015 | 01.01.2016 | Name und Inhalt geändert | GS 2015.057 |
 
-[^1]: SGS 100, GS 29.276
+[^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 29. November 1981 angenommen.
 [^3]: SR 161.1
 [^4]: SR 431.02
-[^5]: SGS 180, GS 24.293
-[^6]: SGS 175, GS 29.677
+[^5]: GS 24.293, SGS 180
+[^6]: GS 29.677, SGS 175
 [^7]: GS 21.674
 [^8]: GS 18.1010
 [^9]: GS 24.293
