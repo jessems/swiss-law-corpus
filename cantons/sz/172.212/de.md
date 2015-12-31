@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/85501/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/85503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf"
 ---
@@ -48,7 +48,6 @@ Ehegatten.
 3. Zuständigkeiten
 a) Gemeinwesen
 
-1
 Die Gemeinden beziehen die periodischen Kantons-, Bezirks-, Gemeinde- und
 Kirchgemeindesteuern sowie damit in Zusammenhang stehende Nachsteuern,
 Bussen bei Steuerhinterziehung und Kosten.
@@ -56,6 +55,7 @@ Bussen bei Steuerhinterziehung und Kosten.
 Einzelne Gemeinwesen sind befugt, den Bezug durch Vereinbarung andern Gemeinwesen zu übertragen.
 3
 Die übrigen Steuern, Nachsteuern, Bussen und Kosten werden durch den Kanton bezogen.
+1
 
 §4
 
@@ -64,22 +64,22 @@ b) Bezugsbehörden
 Die Gemeinderäte und der Regierungsrat üben die Aufsicht über den Bezug
 nach dieser Verordnung und über die Bezugsorgane aus.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
 172.212
-§5
+§55
 
 c) Bezugsorgane
 
-1
 Der Gemeinderat bezeichnet die mit dem Bezug betraute Amtsstelle und gibt
 diese dem Finanzdepartement bekannt.
 2
-Die Finanzverwaltung ist zuständig für die Bezugsaufgaben des Kantons.
+Das Amt für Finanzen ist zuständig für die Bezugsaufgaben des Kantons.
+1
 
-§6
+§66
 
 4. Gläubiger der Bezugsforderungen
 
@@ -89,7 +89,7 @@ b) für Verfahrenskosten und übrige Bussen der Kanton.
 2
 Die berechtigten Gemeinwesen werden im Bezugsverfahren durch die Bezugsorgane vertreten.
 3
-In besonderen Fällen kann das Finanzdepartement die Vertretung der zuständigen Bezugsorgane durch die Finanzverwaltung anordnen.
+In besonderen Fällen kann das Finanzdepartement die Vertretung der zuständigen Bezugsorgane durch das Amt für Finanzen anordnen.
 1
 
 §7
@@ -118,22 +118,25 @@ Bestimmungen über die Anfechtung von Veranlagungsverfügungen.
 
 Das Finanzdepartement erteilt Weisungen für den richtigen und einheitlichen
 Bezug.
+
 II. Rechnungsstellung und Bezugsverfahren
 §9
 
 1. Rechnungsarten
 
-1
 Der Bezug der periodischen Steuern erfolgt mittels provisorischer Rechnungen
 und Schlussrechnungen.
+1
+
 2
+
+172.212
 Der Bezug der nichtperiodischen Steuern, der Nachsteuern, Bussen und Kosten
 erfolgt mittels einfacher Rechnungen.
 
 2
 
-172.212
-§ 10 5
+§ 10 7
 
 2. Rechnungsgrundlage
 a) Periodische Steuern
@@ -181,7 +184,6 @@ Konfession zu entrichten.
 3. Rechnungsstellung
 a) Periodische Steuern
 
-1
 Die periodischen Steuern für die im Kalenderjahr endende Steuerperiode werden per 1. Juni des laufenden Kalenderjahres in Rechnung gestellt. Vorbehalten
 bleiben neue provisorische Rechnungen nach § 10 Abs. 1.
 2
@@ -191,13 +193,14 @@ nach Eingang der Steuererklärung Rechnung zu stellen.
 Schlussrechnungen sind innert 60 Tagen nach Versand der Verfügungen oder
 Entscheide und Rechnungen bei Beendigung der Steuerpflicht im Kanton sind
 sofort auszustellen.
+1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 172.212
-§ 15 6
+§ 15 8
 
 b) Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
 
@@ -260,17 +263,17 @@ e) beim Tode der steuerpflichtigen Person.
 
 Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bussen und Kosten aufgeschoben. Im Übrigen sind Forderungen auch
 vor ihrer rechtskräftigen Festsetzung zu entrichten.
-§ 21 7
+§ 21 9
 
 6. Skontoabzug
 
+1
 Steuerpflichtige haben Anspruch auf 1 Prozent Skontoabzug, wenn sie den für
 das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli
 vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug
 bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
 2
 Kein Skontoabzug wird gewährt bei Rechnungen für Steuernachträge aus früheren Jahren sowie für Nachsteuern, Bussen und Kosten.
-1
 
 § 22
 
@@ -315,7 +318,7 @@ von Verzugszinsen verzichtet werden.
 Steuern und Steuernachforderungen werden nicht eingefordert, wenn sie gesamthaft 30 Franken nicht übersteigen. Das Finanzdepartement kann Ausnahmen vorsehen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 5
 
@@ -366,7 +369,7 @@ Ratenzahlungen sind in der Regel nicht über einen Zeitraum von mehr als
 einem Jahr vorzusehen.
 1
 
-§ 27a 8
+§ 27a 10
 
 11. Gerichtlicher Nachlassvertrag
 
@@ -382,7 +385,7 @@ Genehmigt das Gericht den Nachlassvertrag, gelten die Steuern, soweit Nachlass g
 6
 
 172.212
-§ 27b 9
+§ 27b 11
 
 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche
 private Schuldenbereinigung
@@ -406,7 +409,7 @@ werden.
 Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
 1
 
-§ 27c 10
+§ 27c 12
 
 13. Rückkauf von Verlustscheinen
 
@@ -446,7 +449,7 @@ Der Betreibung geht in der Regel ein Mahnverfahren voraus. Darauf kann insbesond
 der Schweiz keinen Wohnsitz haben oder ihnen gehörende Vermögenswerte mit
 Arrest belegt sind.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 7
 
@@ -490,7 +493,6 @@ nicht eingeleitet oder weitergeführt wurde, sind als uneinbringlich abzuschreib
 3. Sicherstellung
 a) Sicherstellungsverfügung
 
-1
 Sind die Voraussetzungen einer Steuersicherung nach § 195 StG erfüllt,
 können die Bezugsorgane auch vor der rechtskräftigen Feststellung des Steuerbetrages unter Angabe des Grundes jederzeit die unverzügliche Sicherstellung
 des voraussichtlich geschuldeten Steuerbetrages anordnen.
@@ -498,6 +500,7 @@ des voraussichtlich geschuldeten Steuerbetrages anordnen.
 Verpflichtet zur Sicherstellung nach § 198 StG ist die das Grundstück veräussernde Person, wenn die Vermittlung in ihrem Auftrag erfolgte, ansonsten die
 erwerbende Person. Die Sicherstellung kann jederzeit und unverzüglich verlangt
 werden.
+1
 
 § 34
 
@@ -548,7 +551,7 @@ a) Mitteilungen
 Die Bezugsorgane teilen bis 1. Juli jeden Jahres den Gemeinwesen, für welche
 der Steuerbezug besorgt wird, die Gesamtsumme der in Rechnung gestellten
 Steuern auf Formularen des Finanzdepartements mit.
-§ 38 11
+§ 38 13
 
 b) Ablieferung und Abrechnung
 
@@ -561,7 +564,7 @@ den Abgang und die Rückstände. Die berechtigten Skonti werden in Abzug
 gebracht. Die Verzugs- und Vergütungszinsen werden anteilmässig auf die Gemeinwesen verteilt.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 9
 
@@ -611,8 +614,8 @@ V. Schlussbestimmungen
 1. Inkrafttreten und Aufhebung bisherigen Rechts
 
 1
-Diese Verordnung tritt am 1. Januar 2001 in Kraft. 12 Alle ihr widersprechenden
-Verordnungen 13 und Weisungen werden damit aufgehoben.
+Diese Verordnung tritt am 1. Januar 2001 in Kraft. 14 Alle ihr widersprechenden
+Verordnungen 15 und Weisungen werden damit aufgehoben.
 2
 Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende Steuerperiode wird noch nach bisherigem Recht festgelegt.
 3
@@ -621,13 +624,15 @@ Die Verordnungen über den Einzug der Steuern vom 21. Oktober 1968 und
 gestützt darauf ergangene Weisungen finden noch Anwendung auf den Bezug
 der für die Zeit bis 31. Dezember 2000 auf Grund des Steuergesetzes vom
 28. Oktober 1958 geschuldeten Steuern.
-4
-Sicherstellung und Arrest erfolgen ab dem 1. Januar 2001 ausschliesslich
-nach neuem Recht.
 
 10
 
 172.212
+Sicherstellung und Arrest erfolgen ab dem 1. Januar 2001 ausschliesslich
+nach neuem Recht.
+
+4
+
 § 43
 
 2. Veröffentlichung
@@ -639,8 +644,8 @@ Gesetzsammlung aufgenommen.
 
 GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS
 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21.
-Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d)
-und vom 10. Dezember 2014 (GS 24-25).
+Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d),
+vom 10. Dezember 2014 (GS 24-25) und vom 9. Dezember 2015 (FHV, GS 24-60e).
 2
 SRSZ 172.200.
 3
@@ -648,29 +653,33 @@ SRSZ 172.200.
 4
 SR 211.231.
 5
-Abs. 3 in der Fassung vom 21. November 2006.
+Abs. 2 in der Fassung vom 9. Dezember 2015.
 6
-Abs. 2 in der Fassung vom 10. Dezember 2013.
+Abs. 3 in der Fassung vom 9. Dezember 2015.
 7
-Abs. 1 in der Fassung vom 10. Dezember 2014.
+Abs. 3 in der Fassung vom 21. November 2006.
 8
-Neu eingefügt am 21. November 2006.
+Abs. 2 in der Fassung vom 10. Dezember 2013.
 9
-Neu eingefügt am 21. November 2006.
+Abs. 1 in der Fassung vom 10. Dezember 2014.
 10
 Neu eingefügt am 21. November 2006.
 11
-Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
+Neu eingefügt am 21. November 2006.
 12
+Neu eingefügt am 21. November 2006.
+13
+Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
+14
 Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November
 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl
 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober
-2014 am 1. Januar 2015 (Abl 2014 2452) und vom 10. Dezember 2014 am 1. Januar 2015
-(Abl 2014 2450) in Kraft getreten.
-13
+2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl
+2014 2818) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+15
 Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung
 über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 11
