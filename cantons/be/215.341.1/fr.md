@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/120749/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/120768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la mensuration officielle (OCMO)
-du 05.03.1997 (état au 01.01.2013)
+du 05.03.1997 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 32, 4e alinéa, 44, 3e alinéa et 46 de la loi du 15 janvier 1996 sur la
-mensuration officielle1) (LMO),
-sur proposition de la Direction des travaux publics, des transports et de
-l'énergie,
+vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 2 et 42, alinéa 1 de
+l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle
+(OMO)1) et l’article 67 de la loi cantonale du 8 juin 2015 sur la géoinformation
+(LCGéo)2) *
 arrête:
 
 1 Mise à jour permanente et gestion des données de la
@@ -30,42 +30,52 @@ Art. 1
 Tâches
 1
 Le géomètre conservateur ou la géomètre conservatrice
-a
-
-assure la mise à jour permanente des éléments de la mensuration
-officielle;
+a*
 b
-exécute les mandats relatifs aux modifications des limites de biens-fonds
-et à la pose ou au rétablissement des signes de démarcation;
 c
-permet la consultation des données de la mensuration officielle et en
-remet, sur demande, des extraits et des restitutions;
 d
-dresse les plans du registre foncier et en atteste l'exactitude;
 e
-assure l'entretien des données qui lui ont été confiées;
 f
-archive les extraits destinés à la tenue du registre foncier et la
-documentation technique;
-g * communique à l'Office de l'information géographique de la Direction des
-travaux publics, des transports et de l'énergie toute modification
-représentable dans le plan d'ensemble du catalogue des données ainsi
-que toute remise de données soumise à émoluments.
-2
-Il ou elle se procure les ressources personnelles et matérielles nécessaires à
-l'accomplissement de ses tâches. Les données numériques doivent pouvoir
-être reprises, traitées et remises par le biais de l'interface de la mensuration
-officielle.
+g*
+h*
+
 1)
 
+assure la mise à jour permanente des éléments de la mensuration
+officielle et fournit les données au service spécialisé du canton au sens de
+l’article 7 LCGéo;
+exécute les mandats relatifs aux modifications des limites de biens-fonds
+et à la pose ou au rétablissement des signes de démarcation;
+permet la consultation des données de la mensuration officielle et en
+remet, sur demande, des extraits et des restitutions;
+dresse les plans du registre foncier et en atteste l'exactitude;
+assure l'entretien des données qui lui ont été confiées;
+archive les extraits destinés à la tenue du registre foncier et la
+documentation technique;
+communique au service du cadastre toute modification représentable sur
+le plan d’ensemble des données de la mensuration officielle dans la
+région n’ayant pas fait l’objet d’une mensuration;
+communique toute obtention de données au service du cadastre dans le
+cadre du rapport annuel.
+
+RS 211.432.2
 RSB 215.341
 * Tableaux des modifications à la fin du document
 97-34
-
-2
+2)
 
 215.341.1
 
+2
+
+2
+
+Il ou elle se procure les ressources personnelles et matérielles nécessaires à
+l’accomplissement de ses tâches. Il ou elle garantit que son système
+informatique respecte les exigences définies à l’article 45 de l’ordonnance
+technique du DDPS du 10 juin 1994 sur la mensuration officielle (OTEMO) 1) et
+à l’article 15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre
+2012 concernant le registre foncier (OTRF)2). *
 3
 
 La commune met à la disposition du géomètre conservateur ou de la
@@ -81,8 +91,11 @@ Le géomètre conservateur ou la géomètre conservatrice est tenue de
 s'acquitter de ses tâches conformément aux prescriptions et dans les délais.
 2
 
-Il ou elle met à jour au moins une fois l'an les modifications de bâtiments
-relevant de la couche d'information «couverture du sol».
+Il ou elle met à jour les constructions projetées avec leurs adresses dans un
+délai de quatre semaines à compter de la réception du permis de construire. Il
+ou elle met à jour les constructions neuves ou modifiées dans un délai de six
+mois à compter de la réception de la déclaration spontanée en matière de
+police des constructions. *
 3
 
 Il ou elle est tenue d'assumer les mandats portant sur des tâches qui relèvent
@@ -90,7 +103,7 @@ de sa compétence.
 4
 
 Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par
-l'article 39 LMO1) n'est pas accordée.
+l'article 61 LCGéo3) n'est pas accordée. *
 Art. 3
 2 Obligation de se récuser
 1
@@ -101,12 +114,25 @@ l'affaire ou pourrait apparaître comme prévenue pour d'autres raisons.
 
 Dans ces cas, il ou elle transmet le dossier à son suppléant ou à sa
 suppléante.
+
+1)
+2)
+3)
+
+RS 211.432.21
+RS 211.432.11
+RSB 215.341
+
+3
+
+215.341.1
+
 Art. 4
 3 Direction personnelle
 1
 Le géomètre conservateur ou la géomètre conservatrice dirige
 personnellement les travaux. Leur délégation à des tiers indépendants
-nécessite l'accord de l'Office de l'information géographique. *
+nécessite l'accord du service du cadastre. *
 2
 
 Il ou elle répond des activités des employés ou des tiers indépendants
@@ -114,38 +140,31 @@ mandatés comme s'il s'agissait des siennes propres.
 Art. 5
 4 Suppléance
 1
-En cas d'absence de plus de deux semaines, il convient de confier la
-suppléance à un ingénieur géomètre ou à une ingénieure géomètre brevetée.
-
-1)
-
-RSB 215.341
-
-3
-
-215.341.1
-
+En cas d’absence de plus de deux semaines, il convient de confier la
+suppléance à un ingénieur géomètre breveté inscrit au registre ou à une
+ingénieure géomètre brevetée inscrite au registre. *
 Art. 6
-5 Erreurs et lacunes du catalogue des données
+
+5 Erreurs et lacunes dans les données de la mensuration
+officielle *
 1
 Le géomètre conservateur ou la géomètre conservatrice est tenue de rectifier
-à ses frais les erreurs qu'il ou elle a commises dans le catalogue des données.
-L'Office de l'information géographique et la commune peuvent impartir des
-délais à cet effet. *
+à ses frais les erreurs qu'il ou elle a commises dans les données de la
+mensuration officielle. Le service du cadastre et la commune peuvent impartir
+des délais à cet effet. *
 2
 
-Le géomètre conservateur ou la géomètre conservatrice qui constate, dans le
-catalogue des données, des erreurs qu'il ou elle n'a pas commises en avisera
-la commune et l'Office de l'information géographique. *
+Le géomètre conservateur ou la géomètre conservatrice qui constate, dans
+les données de la mensuration officielle, des erreurs qu'il ou elle n'a pas
+commises en avisera la commune et le service du cadastre. *
 3
 
-La suppression d'erreurs de la couche d'information «biens-fonds» nécessite
-toujours l'accord des propriétaires fonciers concernés.
-Art. 7
-6 Assurance responsabilité civile professionnelle
-1
-Le géomètre conservateur ou la géomètre conservatrice est tenue de
-contracter une assurance responsabilité civile professionnelle.
+…*
+
+Art. 7 *
+
+…
+
 Art. 8
 
 7 Endommagement et destruction d'éléments de la mensuration
@@ -159,66 +178,69 @@ mensuration officielle suite à un incendie ou à des sinistres causés par les
 Le géomètre conservateur ou la géomètre conservatrice répond des autres
 dommages. Il ou elle peut conclure une assurance à cet effet.
 Art. 9
-8 Remise de l'uvre cadastrale après expiration du contrat
+8 Remise de l'œuvre cadastrale après expiration du contrat
 1
 Une fois le contrat expiré, le géomètre conservateur ou la géomètre
-conservatrice transmet les éléments de l'œuvre cadastrale à son successeur ou
-à sa successeuse selon les instructions de l'Office de l'information
-géographique. *
+conservatrice transmet les éléments de l'œuvre cadastrale à son successeur
+ou à sa successeuse selon les instructions du service du cadastre. *
+
+215.341.1
+
+4
+
 Art. 10
 Indemnités
 1
-La commune indemnise le géomètre conservateur ou la géomètre
-conservatrice compétente pour
+La commune indemnise le géomètre conservateur compétent ou la géomètre
+conservatrice compétente pour a à c inchangées, *
 a
-b
-c*
 
 l'entretien des éléments de la mensuration officielle et la conservation des
 données (sans les points fixes planimétriques et altimétriques 1 et 2 ni le
 plan d'ensemble),
+b
 la fourniture de renseignements généraux,
-les avis transmis à l'Office de l'information géographique concernant la
-mise à jour du plan d'ensemble,
-
-4
-
-215.341.1
-
-d
-
-les dépenses causées par la remise des données en vue de la
-sauvegarde de ces dernières conformément à l'article 11, 3 e alinéa.
+c * les avis transmis au service du cadastre concernant la mise à jour du plan
+d'ensemble,
+d * les dépenses causées par la délivrance des données en vue de leur
+archivage conformément à l’article 10 LCGéo et de leur sécurité
+conformément à l’article 11, alinéa 3.
 2
 Au surplus, le géomètre conservateur ou la géomètre conservatrice est
 indemnisée par le biais des émoluments qu'il ou elle perçoit pour ses travaux.
 Art. 11
-Relations avec l'Office de l'information géographique *
+Relations avec le service du cadastre *
 1
 Au mois de janvier, le géomètre conservateur ou la géomètre conservatrice
-fait un rapport à l'Office de l'information géographique sur l'activité exercée
-durant l'année précédente. *
+fait un rapport au service du cadastre sur l'activité exercée durant l'année
+précédente. *
 2
 
-Les éléments de la mensuration officielle sont en tout temps à la disposition
-de l'Office de l'information géographique et de ses organes pour être
-consultés. *
+Les éléments de la mensuration officielle sont en tout temps à la
+disposition du service du cadastre et de ses organes et de ses organes pour
+être consultés. *
 3
 
-L'Office de l'information géographique peut sauvegarder périodiquement les
-données de la mensuration officielle. *
+Le service du cadastre peut sauvegarder périodiquement les données de la
+mensuration officielle. *
 Art. 12
 Relations avec le bureau du registre foncier
 1
 Le géomètre conservateur ou la géomètre conservatrice et le bureau du
-registre foncier se prêtent mutuellement assistance. Ils fournissent gratuitement
-les renseignements nécessaires à l'accomplissement de leurs tâches.
+registre foncier se prêtent mutuellement assistance. Ils fournissent
+gratuitement les renseignements nécessaires à l'accomplissement de leurs
+tâches.
 2
 
 Le géomètre conservateur ou la géomètre conservatrice veille à ce que la
 couche d'information «biens-fonds» concorde avec le registre foncier. Les
 données de la première ne peuvent être modifiées à titre définitif qu'après avoir
 été inscrites au second.
+
+5
+
+215.341.1
+
 3
 
 Au surplus, les relations entre le géomètre conservateur ou la géomètre
@@ -235,13 +257,8 @@ Art. 12a * Réquisition d'inscription et suppression des affaires en cours
 1
 L'inscription au registre foncier des affaires en cours relevant de la couche
 d'information «biens-fonds» doit être requise dans l'année qui suit
-l'établissement de l'acte de mutation. Le géomètre conservateur ou la géomètre
-conservatrice renseigne le mandant ou la mandante à ce sujet.
-
-5
-
-215.341.1
-
+l'établissement de l'acte de mutation. Le géomètre conservateur ou la
+géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
 2
 
 Le bureau du registre foncier peut, pour de justes motifs, prolonger le délai de
@@ -252,31 +269,57 @@ compétent avant l'échéance du délai d'une année. *
 3
 
 Sur injonction du bureau du registre foncier, le géomètre conservateur ou la
-géomètre conservatrice annule les affaires en cours n'ayant fait l'objet d'aucune
-réquisition d'inscription dans le délai prescrit ou prolongé. *
+géomètre conservatrice annule les affaires en cours n'ayant fait l'objet
+d'aucune réquisition d'inscription dans le délai prescrit ou prolongé. *
 4
 
 Les frais d'annulation de la mutation et de rétablissement éventuel de
 l'abornement antérieur sont supportés par le mandant ou la mandante.
-
-2 Communes disposant de leur propre service de mensuration
-Art. 13
-Dispositions applicables par analogie
+Art. 12b * Système d’annonces
 1
-Les dispositions de la présente ordonnance s'appliquent par analogie aux
-communes disposant de leur propre service de mensuration.
-Art. 14
+La notification des décisions rendues en matière de construction au géomètre
+conservateur ou à la géomètre conservatrice est régie par les dispositions
+concernant la procédure d’octroi du permis de construire.
+2
 
-Emoluments perçus pour les autorisations d'utilisation
-commerciale
-1
-Les communes disposant de leur propre service de mensuration remettent
-annuellement à l'Office de l'information géographique, jusqu'au 15 janvier de
-l'année suivante, la moitié des émoluments perçus pour les autorisations
-d'utilisation commerciale d'extraits et de restitutions de la mensuration officielle
-(art. 44, 2e al. LMO1)). Cette règle ne s'applique pas aux émoluments qui ne
-sont pas pris en compte pour déterminer le montant à verser à la
-Confédération. *
+Le service du cadastre transmet au géomètre conservateur compétent ou à la
+géomètre conservatrice compétente les avis qu’il reçoit des autorités fédérales
+et des entreprises ferroviaires disposant de leur propre service de mensuration
+concernant des projets de bâtiments ou d’installations.
+3
+
+L’autorité qui approuve un bâtiment, une installation, un défrichement ou un
+reboisement dans le cadre d’une procédure spéciale communique son
+autorisation au géomètre conservateur ou à la géomètre conservatrice.
+
+215.341.1
+
+6
+
+4
+
+Les autorités délivrant les permis de construire informent le géomètre
+conservateur ou la géomètre conservatrice des permis échus dans un délai de
+trois mois.
+5
+
+Les communes transmettent sans délai au géomètre conservateur ou à la
+géomètre conservatrice les nouvelles adresses de bâtiments ou celles qui ont
+été modifiées.
+6
+
+Le géomètre conservateur ou la géomètre conservatrice transmet sans délai
+à la commune toute modification de numéro d’un immeuble supportant une
+construction.
+
+2…*
+Art. 13 *
+
+…
+
+Art. 14 *
+
+…
 
 3 Emoluments pour les travaux exécutés par le géomètre
 conservateur ou la géomètre conservatrice *
@@ -288,17 +331,11 @@ la géomètre conservatrice sont calculés en multipliant le nombre de points de
 l’annexe 1 par la valeur du point. *
 2
 
-Les émoluments calculés selon l’alinéa 1 doivent être réduits si leurs montants
-sont manifestement disproportionnés par rapport au travail accompli
+Les émoluments calculés selon l’alinéa 1 doivent être réduits si leurs
+montants sont manifestement disproportionnés par rapport au travail accompli
 effectivement pour fournir les prestations. *
-1)
-
-RSB 215.341
-
-6
 3
 
-215.341.1
 Les émoluments ne comprennent pas la taxe sur la valeur ajoutée. *
 
 Art. 16
@@ -311,13 +348,69 @@ conservateur ou la géomètre conservatrice. *
 
 …*
 
+7
+
+215.341.1
+
+3a Abornement *
+Art. 16a * Détermination simplifiée des limites
+1
+Dans les régions agricoles et sylvicoles en zone de montagne et en zone
+d’estivage selon le cadastre de la production agricole ainsi que dans les
+régions improductives, les limites peuvent être déterminées sur la base de
+plans, de photographies aériennes ou de tout autre document approprié.
+2
+
+Lors d’une mise à jour dans ces régions, les propriétaires fonciers concernés
+doivent consentir à ce que la procédure de détermination simplifiée des limites
+soit utilisée.
+Art. 16b * Renonciation à l’abornement
+1
+Il peut être renoncé à la pose de signes de démarcation durables:
+a
+b
+c
+d
+e
+
+dans les régions qui devraient faire l’objet d’un remaniement parcellaire;
+dans les régions où les signes de démarcation sont constamment
+menacés par l’utilisation agricole ou par d’autres atteintes;
+dans les régions agricoles et sylvicoles en zone de montagne et en zone
+d’estivage selon le cadastre de la production agricole, ainsi que dans les
+régions improductives;
+dans le cas de chemins agricoles, de chemins forestiers ou de cours
+d’eau, sauf en présence de limites de propriété aboutissantes;
+sur des ouvrages lorsqu’il faut s’attendre à ce qu’ils subissent ainsi un
+dommage disproportionné.
+
+Art. 16c * Signes de démarcation
+1
+Le service du cadastre édicte des instructions régissant les exigences
+applicables à la matérialisation des limites et les signes de démarcation
+admissibles.
+
+3b Mise en œuvre du programme de mensuration *
+Art. 16d *
+1
+Le service du cadastre assiste les communes lors de l’adjudication de travaux
+dans le domaine de la mensuration officielle.
+2
+
+Il coordonne le financement et les décomptes conformément à l’article 56
+LCGéo.
+
+215.341.1
+
+8
+
 4 Dispositions finales
 Art. 17
 Contrats de mise à jour existants
 1
 L'entrée en vigueur de la présente ordonnance annule les contrats de mise à
 jour conclus entre les arrondissements de mise à jour et les géomètres
-d'arrondissement (art. 48 LMO1)).
+d'arrondissement (art. 48 LMO1)). *
 Art. 18
 Abrogation de textes législatifs
 1
@@ -335,27 +428,19 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-1)
-
-RSB 215.341
-
-7
-
-215.341.1
-
 T1 Disposition transitoire de la modification du 09.08.2000 *
 Art. T1-1 *
 1
-Le conservateur ou la conservatrice du registre foncier impartit au mandant ou
-à la mandante, ou, à défaut, au propriétaire foncier ou à la propriétaire foncière,
-un délai approprié pour requérir l'inscription des affaires relevant de la couche
-d'information «biens-fonds» en cours mais non encore inscrites au registre
-foncier. Si ce délai expire sans avoir été utilisé, le géomètre conservateur ou la
-géomètre conservatrice les annule. Les frais d'annulation et de rétablissement
-éventuel de l'abornement antérieur sont supportés par le mandant ou la
-mandante, ou, à défaut, par la commune (art. 41 de la loi du 15 janvier 1996 sur
-la mensuration officielle [LMO]1)). Celle-ci sera informée avant le début des
-travaux.
+Le conservateur ou la conservatrice du registre foncier impartit au mandant
+ou à la mandante, ou, à défaut, au propriétaire foncier ou à la propriétaire
+foncière, un délai approprié pour requérir l'inscription des affaires relevant de la
+couche d'information «biens-fonds» en cours mais non encore inscrites au
+registre foncier. Si ce délai expire sans avoir été utilisé, le géomètre
+conservateur ou la géomètre conservatrice les annule. Les frais d'annulation et
+de rétablissement éventuel de l'abornement antérieur sont supportés par le
+mandant ou la mandante, ou, à défaut, par la commune (art. 41 de la loi du 15
+janvier 1996 sur la mensuration officielle [LMO] 2)). Celle-ci sera informée avant
+le début des travaux.
 
 T2 Disposition transitoire de la modification du 02.03.2011 *
 Art. T2-1 *
@@ -363,19 +448,23 @@ Art. T2-1 *
 Jusqu'au 31 décembre 2012, la valeur du point est déterminée conformément
 à l'annexe 2.
 
-Berne, le 5 mars 1997
-
 1)
+2)
 
+ROB 96-60
 RSB 215.341
 
-Au nom du Conseil-exécutif,
-le président: Lauri
-le chancelier: Nuspliger
-
-8
+9
+Berne, le 11 novembre 2015
 
 215.341.1
+Au nom du Conseil-exécutif,
+le président: Käser
+le chancelier: Auer
+
+215.341.1
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -408,6 +497,18 @@ Décision
 02.03.2011
 02.03.2011
 02.03.2011
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 Entrée en
 vigueur
@@ -440,6 +541,18 @@ vigueur
 01.06.2011
 01.06.2011
 01.06.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -476,6 +589,18 @@ Titre T2
 Art. T2-1
 Annexe 1
 Annexe 2
+Préambule
+Art. 1 al. 1, a
+Art. 1 al. 1, g
+Art. 1 al. 1, h
+Art. 1 al. 2
+Art. 2 al. 2
+Art. 2 al. 4
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 2
 
 première version
 introduit
@@ -506,6 +631,18 @@ introduit
 introduit
 Contenu modifié
 Contenu modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 
 97-34
 00-61
@@ -536,10 +673,153 @@ Contenu modifié
 11-28
 11-28
 11-28
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
 
-9
+11
+Décision
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 215.341.1
+Entrée en
+vigueur
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 3
+Art. 7
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 12b
+Titre 2
+Art. 13
+Art. 14
+Titre 3a
+Art. 16a
+Art. 16b
+Art. 16c
+Titre 3b
+Art. 16d
+Art. 17 al. 1
+Annexe 1
+Annexe 2
+
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+Contenu modifié
+Contenu modifié
+
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+
+215.341.1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -547,102 +827,143 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 1 al. 1, a
 Art. 1 al. 1, g
+Art. 1 al. 1, g
+Art. 1 al. 1, h
+Art. 1 al. 2
+Art. 2 al. 2
+Art. 2 al. 4
 Art. 4 al. 1
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 6
+Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 7
 Art. 9 al. 1
+Art. 9 al. 1
+Art. 10 al. 1
 Art. 10 al. 1, c
+Art. 10 al. 1, c
+Art. 10 al. 1, d
+Art. 11
 Art. 11
 Art. 11 al. 1
+Art. 11 al. 1
 Art. 11 al. 2
+Art. 11 al. 2
+Art. 11 al. 3
 Art. 11 al. 3
 Art. 12 al. 4
 Art. 12a
 Art. 12a al. 2
 Art. 12a al. 3
-Art. 14 al. 1
-Titre 3
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 16 al. 1
-Art. 16 al. 2
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Annexe 1
-Annexe 1
-Annexe 2
+Art. 12b
+Titre 2
+Art. 13
+Art. 14
 
 05.03.1997
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
 26.01.2005
+11.11.2015
 29.10.2008
 09.08.2000
 14.10.2009
 14.10.2009
-26.01.2005
-02.03.2011
-02.03.2011
-02.03.2011
-02.03.2011
-02.03.2011
-02.03.2011
-09.08.2000
-09.08.2000
-02.03.2011
-02.03.2011
-24.10.2001
-02.03.2011
-02.03.2011
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
 
 Entrée en
 vigueur
 01.01.1998
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
 01.04.2005
+01.01.2016
 01.01.2009
 01.10.2000
 01.01.2010
 01.01.2010
-01.04.2005
-01.06.2011
-01.06.2011
-01.06.2011
-01.06.2011
-01.01.2013
-01.01.2013
-01.10.2000
-01.10.2000
-01.06.2011
-01.06.2011
-01.01.2002
-01.06.2011
-01.06.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -654,9 +975,159 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
+introduit
+abrogé
+abrogé
+abrogé
+
+97-34
+15-94
+15-94
+05-11
+15-94
+15-94
+15-94
+15-94
+15-94
+05-11
+15-94
+15-94
+15-94
+05-11
+15-94
+05-11
+15-94
+15-94
+15-94
+05-11
+15-94
+15-94
+05-11
+15-94
+15-94
+05-11
+15-94
+05-11
+15-94
+05-11
+15-94
+05-11
+15-94
+08-122
+00-61
+09-119
+09-119
+15-94
+15-94
+15-94
+15-94
+
+13
+
+215.341.1
+
+Elément
+
+Décision
+
+Art. 14 al. 1
+Titre 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 16 al. 1
+Art. 16 al. 2
+Titre 3a
+Art. 16a
+Art. 16b
+Art. 16c
+Titre 3b
+Art. 16d
+Art. 17 al. 1
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 2
+Annexe 2
+
+26.01.2005
+02.03.2011
+02.03.2011
+02.03.2011
+02.03.2011
+02.03.2011
+02.03.2011
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+11.11.2015
+09.08.2000
+09.08.2000
+02.03.2011
+02.03.2011
+24.10.2001
+02.03.2011
+11.11.2015
+02.03.2011
+11.11.2015
+
+Entrée en
+vigueur
+01.04.2005
+01.06.2011
+01.06.2011
+01.06.2011
+01.06.2011
+01.01.2013
+01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.10.2000
+01.10.2000
+01.06.2011
+01.06.2011
+01.01.2002
+01.06.2011
+01.01.2016
+01.06.2011
+01.01.2016
+
+Modification
+
+Référence ROB
+
 modifié
 modifié
 modifié
@@ -668,25 +1139,19 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
-97-34
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-05-11
-08-122
-00-61
-09-119
-09-119
 05-11
 11-28
 11-28
@@ -694,20 +1159,29 @@ Contenu modifié
 11-28
 11-28
 11-28
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
+15-94
 00-61
 00-61
 11-28
 11-28
 01-73
 11-28
+15-94
 11-28
+15-94
 
 1
 
 215.341.1-A1
 
 Annexe 1 à l’article 15, alinéa 1
-(état au 01.06.2011)
+(état au 01.01.2016)
 
 1. Positions du tarif
 1.1 Unités de prix
@@ -807,7 +1281,8 @@ préalables aux travaux de terrain et de bureau, travaux techniques et administr
 clôture, actualisation du jeu de données
 GRUDA-MO.
 Préparatifs administratifs
-Réception, examen, clarification et confirmation du mandat ou de l’avis des services publics (communes, registre foncier, etc.).
+Réception, examen, clarification et confirmation du mandat ou de l’avis des services
+publics (communes, registre foncier, etc.).
 Ouverture d’une fiche de travail, mise à jour
 du registre des mutations, organisation du
 travail.
@@ -826,7 +1301,8 @@ Travaux préparatoires et réunion des documents nécessaires tels que:
 – dossiers, plans, instruments, équipements
 informatiques.
 Travaux administratifs de clôture
-Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation, encaissement
+Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation,
+encaissement
 Calcul des quotes-parts pour le récapitulatif
 des coûts, la facture annuelle et le rapport
 annuel.
@@ -903,7 +1379,8 @@ du tarif
 Prestations
 
 Préparatifs administratifs
-Réception, examen, clarification et confirmation du mandat ou de l’avis des services publics (communes, registre foncier, etc.).
+Réception, examen, clarification et confirmation du mandat ou de l’avis des services
+publics (communes, registre foncier, etc.).
 Ouverture d’une fiche de travail, mise à jour
 du registre des mutations, organisation du
 travail.
@@ -913,7 +1390,8 @@ Travaux préparatoires et réunion des documents nécessaires, tels que:
 – dossiers, plans, instruments, équipements
 informatiques.
 Travaux administratifs de clôture
-Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation, encaissement
+Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation,
+encaissement
 Calcul des quotes-parts pour le récapitulatif
 des coûts, la facture annuelle et le rapport
 annuel.
@@ -936,8 +1414,8 @@ sera facturé par immeuble, indépendamment
 du nombre de bâtiments. En cas de combinaison avec une mutation de limite, facturer
 les prestations comme une mutation de limite.
 Préparatifs administratifs
-Réception, examen, clarification et confirmation du mandat ou de l’avis des services publics décisionnaires (communes, préfectures).
-Mise à jour du registre des annoncesbâtiments, ouverture d’une fiche de travail,
+Réception, examen, clarification et confirmation du mandat ou de l’avis des services
+publics décisionnaires (communes, préfectures). Mise à jour du registre des annoncesbâtiments, ouverture d’une fiche de travail,
 mise à jour du registre des mutations, organisation du travail.
 
 Unités
@@ -1015,7 +1493,8 @@ Travaux préparatoires et réunion des documents nécessaires tels que:
 – dossiers, plans, instruments, équipements
 informatiques.
 Travaux administratifs de clôture
-Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation, encaissement
+Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation,
+encaissement
 Calcul des quotes-parts pour le récapitulatif
 des coûts, la facture annuelle et le rapport
 annuel.
@@ -1113,7 +1592,8 @@ Travaux préparatoires et réunion des documents nécessaires tels que:
 – dossiers, plans, instruments, équipements
 informatiques.
 Travaux administratifs de clôture
-Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation, encaissement
+Etablissement du décompte avec quotesparts des personnes privées et de la commune, expédition du dossier de mutation,
+encaissement
 Calcul des quotes-parts pour le récapitulatif
 des coûts, la facture annuelle et le rapport
 annuel.
@@ -1137,7 +1617,8 @@ Points fixes planimétriques (PFP)
 PFP existants
 
 Recherche d’un PFP existant ou supprimé,
-y compris signalisation comme visée de rattachement.
+y compris signalisation comme visée de
+rattachement.
 Les positions 20.111 et 20.112 ne sont pas
 cumulables.
 20 .111 – sans moyens auxiliaires
@@ -1193,7 +1674,8 @@ du tarif
 Prestations
 
 20 .112 – par des moyens auxiliaires (ruban, instrument, etc.)
-Lorsqu’une recherche à l’instrument est nécessaire, la position 20.14 est ajoutée.
+Lorsqu’une recherche à l’instrument est
+nécessaire, la position 20.14 est ajoutée.
 20 .12 Rétablissement d’un PFP manquant,
 y compris contrôle et évaluation des écarts
 éventuels; les mises en station nécessaires
@@ -1309,7 +1791,9 @@ du tarif
 
 20 .2
 20 .21
+
 20 .211
+
 20 .212
 
 20 .22
@@ -1323,6 +1807,7 @@ du tarif
 21 .112
 
 21 .12
+
 21 .13
 
 21 .2
@@ -1361,7 +1846,8 @@ cumulables.
 Recherche d’un PL existant ou supprimé
 – sans moyens auxiliaires
 – par des moyens auxiliaires (ruban, instrument, etc.).
-Lorsqu’une recherche à l’instrument est nécessaire, la position 20.14 est ajoutée.
+Lorsqu’une recherche à l’instrument est
+nécessaire, la position 20.14 est ajoutée.
 Rétablissement d’un PL manquant,
 y compris contrôle et évaluation des écarts
 éventuels
@@ -1442,10 +1928,10 @@ que de contrôle et est compris dans la position; pas de nouveau calcul).
 Le levé préalable de points d’ajustage, nécessaire à la réalisation de cette position, est
 décompté avec les positions correspondantes
 du tarif.
-21 .214 – détermination de la limite à l’intérieur de bâtiments (mur mitoyen), montant par PLX
+21 .214 – détermination de la limite à l’intérieur de
+bâtiments (mur mitoyen), montant par PLX
 21 .22 Mesures
-21 .221 – levé d’un PL ou d’un PLX, y compris
-contrôle
+21 .221 – levé d’un PL ou d’un PLX, y compris contrôle
 Levé des PL déterminés selon 21.211 et
 21.212, y compris contrôle
 21 .23 PL supprimés
@@ -1473,7 +1959,8 @@ Points de situation, y compris points
 de bâtiments
 Nouveaux éléments de situation
 Levé ou mesurage d’un point de situation
-et/ou d’un point de bâtiment et/ou d’une entrée de bâtiment,
+et/ou d’un point de bâtiment et/ou d’une
+entrée de bâtiment,
 y compris le levé de la couverture du sol ou
 du genre de bâtiment, et du numéro de maison.
 Si la charge de travail liée au relevé du numéro est exceptionnelle, elle est décomptée en
@@ -1543,7 +2030,8 @@ du tarif
 215.341.1-A1
 Prestations
 
-31 .106 Pose d’une petite cheville en laiton avec tampon
+31 .106 Pose d’une petite cheville en laiton avec
+tampon
 31 .107 Scellement d’une cheville en laiton normale
 au moyen de ciment ou de mortier synthétique
 31 .108 Scellement d’une grosse cheville en laiton au
@@ -1577,7 +2065,8 @@ rétablissement de l’état initial
 Types complémentaires (suppléments)
 31 .201 Bétonnage d’une borne
 31 .202 Pose d’un regard en fonte ou en ciment
-sur un point, y compris creusement pour profondeur supplémentaire
+sur un point, y compris creusement pour
+profondeur supplémentaire
 31 .203 Découpe et rhabillage d’un revêtement de
 chaussée de plus de 3 cm d’épaisseur
 31 .204 Extraction de pierres ou creusage d’un rocher
@@ -1700,7 +2189,8 @@ PFP existants
 40 .12 Calcul des altitudes
 à partir des PFP/PFA environnants
 40 .13 Mise à jour des fichiers
-Registre des coordonnées, registre des mutations, jeu de données de la MO.
+Registre des coordonnées, registre des
+mutations, jeu de données de la MO.
 40 .2
 Nouveaux PFP
 40 .21 Détermination d’un nouveau PFP avec ou sans
@@ -1711,7 +2201,8 @@ matérialisation
 40 .212 – calcul des coordonnées avec ou sans
 l’altitude
 40 .213 – mise à jour des fichiers
-Registre des coordonnées, registre des mutations, jeu de données de la MO.
+Registre des coordonnées, registre des
+mutations, jeu de données de la MO.
 40 .214 – définition des positions d’une écriture
 40 .215 – affectation des attributs
 IdentDN, précision planimétrique et altimétrique, fiabilité planimétrique et altimétrique,
@@ -1839,7 +2330,8 @@ Points limites (PL)
 PL existants
 41 .11 Calcul des éléments d’implantation nécessaires au rétablissement
 41 .12 Mise à jour des fichiers: rétablissement
-Registre des coordonnées, registre des mutations, jeu des données de la MO.
+Registre des coordonnées, registre des
+mutations, jeu des données de la MO.
 41 .121 – détermination des attributs (signe, qualité
 du point, précision, définition exacte)
 41 .122 – mise au point d’informations graphiques
@@ -1900,6 +2392,7 @@ PF
 27.0
 
 17.3
+
 6.4
 25.0
 
@@ -2086,7 +2579,8 @@ La charge de travail exceptionnelle liée au
 relevé des identifiants du bâtiment est décomptée en régie.
 42 .12 Saisie d’un point de situation ou de bâtiment
 (nouveau ou modifié)
-42 .121 – calcul à partir d’un levé simple ou par mesurage
+42 .121 – calcul à partir d’un levé simple ou par
+mesurage
 42 .122 – calcul à partir d’un levé double (point
 de situation qualifié)
 42 .123 – calcul à partir de conditions géométriques
@@ -2098,7 +2592,8 @@ sur plan
 de la MO: saisie du numéro (de maison),
 de l’entrée et des identifiants
 de bâtiment (BE-GID, EGID, EDID)
-Exécution avec la mutation de bâtiment, positionnement compris.
+Exécution avec la mutation de bâtiment,
+positionnement compris.
 42 .127 – mise à jour de la localisation des adresses:
 géométrie, y compris le positionnement du
 nom
@@ -2189,13 +2684,16 @@ Positions
 du tarif
 
 42 .23
+
 43
 43 .1
 43 .11
 43 .111
 
 43 .112
+
 43 .113
+
 43 .114
 
 43 .12
@@ -2206,6 +2704,7 @@ du tarif
 43 .21
 
 43 .211
+
 43 .212
 
 215.341.1-A1
@@ -2234,7 +2733,9 @@ Registre des surfaces/descriptif des biensfonds/statistique de superficie.
 Registre des surfaces/descriptif des biensfonds/statistique de superficie.
 – confection du tableau et du plan
 de mutation (1 ex.)
-Si les données fournies par le plan sont insuffisantes, procéder selon prescriptions cantonales.
+Si les données fournies par le plan sont
+insuffisantes, procéder selon prescriptions
+cantonales.
 Par plan supplémentaire (format A4 ou A3)
 Par plan supplémentaire (format > A3)
 Calcul des surfaces partielles (échangées),
@@ -2333,8 +2834,6 @@ voisine.
 
 SNAT
 
-6.0
-
 Positions
 du tarif
 
@@ -2419,6 +2918,8 @@ A4/A3
 
 12
 
+6.0
+
 En régie
 
 16
@@ -2476,7 +2977,8 @@ Génération de données au sein du système
 de production de la MO (parfaitement à jour).
 Production d’extraits, extraction de données
 (ex. AVR),
-création du fichier dans l’un des formats possibles (Interlis, DXF, DWG et DGN),
+création du fichier dans l’un des formats
+possibles (Interlis, DXF, DWG et DGN),
 y compris les compléments nécessaires pour
 des demandes de permis de construire.
 Réception du mandat, fourniture des renseignements nécessaires, contrôle de l’exécution,
@@ -2601,14 +3103,19 @@ CERTIF
 
 45.6
 
-Conservation des données
+2,7%
+Conservation et délivrance des données
 Les frais de conservation des données sont
-supportés par la commune. Le mandant pour
-la mise à jour de la MO verse à la commune
-1,5% du «total des frais de mutation à charge
-du mandant». Les frais liés à la sécurité des
-données selon la norme SN 612010 et à la
-conservation des données sont indemnisés
+supportés par la commune. Le mandant
+pour la mise à jour de la MO verse à la
+commune 1,5% du «total des frais de mutation à charge du mandant».
+La délivrance ponctuelle de données (liée à
+un événement particulier) au service spécialisé du canton au sens de l’article 7
+LCGéo est facturée au mandant
+à hauteur de 1,2% du «total des frais de
+mutation à charge du mandant».
+Les frais liés à la sécurité des données
+selon la norme SN 612010 et à la conservation des données sont indemnisés
 annuellement comme suit:
 
 45.61
@@ -2631,6 +3138,33 @@ Mo
 
 350.0
 
+Facturation de
+2,7% du total
+des frais de
+mutation à la
+charge du
+mandant (1,5%
+pour la conservation des
+données +
+1,2% pour la
+délivrance des
+données)
+
+18
+
+215.341.1-A1
+
+Positions
+du tarif
+
+Prestations
+
+Unités
+de prix
+
+Points
+(cumul)
+
 46
 
 Renseignements d’ordre général
@@ -2650,23 +3184,10 @@ d’affaires annuel
 total de mise à
 jour de la MO
 
-18
-Positions
-du tarif
-
 46.2
-
-215.341.1-A1
-Prestations
 
 GRUDIS
 Indemnisation des frais pour l’accès au système d’information GRUDIS.
-
-Unités
-de prix
-
-Points
-(cumul)
 
 COMM
 
@@ -2714,6 +3235,10 @@ Les suppléments pour difficultés de visibilité ne peuvent être revendiqués 
 impossible d’éliminer les difficultés rencontrées en choisissant une structure de levé
 différente (recours à une station libre par exemple).
 
+19
+
+215.341.1-A1
+
 1.3.3 Supplément pour le trafic (Zic)
 Tous les prix forfaitaires des travaux de terrain, matérialisation incluse, sont majorés d’un
 supplément pour le trafic.
@@ -2727,11 +3252,6 @@ pour de très grandes difficultés
 Les suppléments pour le trafic ne peuvent être revendiqués que s’il s’avère impossible
 d’éliminer les difficultés rencontrées en choisissant une structure de levé différente (recours
 à une station libre par exemple).
-
-19
-
-215.341.1-A1
-
 1.4 Indemnité de déplacement
 L’indemnité de déplacement sert à dédommager le temps de déplacement de l’équipe de
 terrain (aller et retour) au sein de la commune, jusqu’à la zone de travail où la mise à jour
@@ -2756,8 +3276,8 @@ c = temps de déplacement exprimé en minutes
 z = temps de travail quotidien exprimé en minutes (semaine de 41 heures)
 D = supplément pour déplacement exprimé en %
 
-Le calcul du supplément pour déplacement est réalisé par l’Office de l’information
-géographique pour chaque commune.
+Le calcul du supplément pour déplacement est réalisé par le service du cadastre pour
+chaque commune.
 
 2. Tarif-temps
 2.1 Principes
@@ -2782,6 +3302,10 @@ démarcation
 (moins
 de 500 points).
 
+20
+
+215.341.1-A1
+
 2.1.2 Sur la base du tarif-temps moyen:
 – Mutations ne touchant que des surfaces de nature.
 – Mutations
@@ -2794,13 +3318,6 @@ grande
 
 2.2 Description des fonctions, des degrés et des taux
 horaires
-
-envergure
-
-20
-
-215.341.1-A1
-
 2.2.1 Fonctions
 Catégories selon
 les degrés
@@ -2828,12 +3345,8 @@ Personnel auxiliaire de secrétariat
 Personnel auxiliaire de terrain
 Aide de terrain qualifié(e)
 Aide de terrain
-re
-e
-Apprenti/apprentie de 1 et de 2 année
-e
-e
-Apprenti/apprentie de 3 et de 4 année
+Apprenti/apprentie de 1re et de 2e année
+Apprenti/apprentie de 3e et de 4e année
 
 –
 
@@ -2897,8 +3410,6 @@ F
 Degré 1:
 Degré 2:
 
-Degré 3:
-
 La personne considérée a achevé sa formation professionnelle, mais dispose
 encore de peu d’expérience.
 La personne considérée dispose d’un savoir-faire et d’une expérience qui lui
@@ -2907,6 +3418,15 @@ attribué aux personnes qui ont prouvé leurs capacités, mais en principe aprè
 deux ans de pratique à compter de l’achèvement de leur apprentissage ou
 après cinq ans à compter de l’achèvement d’une formation professionnelle
 supérieure.
+
+envergure
+
+21
+
+Degré 3:
+
+215.341.1-A1
+
 La personne considérée a acquis une grande expérience, un vaste savoir ou a
 reçu une formation spéciale, ce qui lui permet de traiter les problèmes les plus
 difficiles de manière indépendante. Le degré 3 sera attribué aux personnes
@@ -2916,10 +3436,6 @@ ayant prouvé leurs capacités, mais en principe après dix ans de pratique.
 Les taux horaires A à G correspondent aux valeurs fixées annuellement par la Conférence
 de coordination des services de la construction et des immeubles des maîtres d’ouvrages
 publics (KBOB) pour les honoraires d’après le temps consacré.
-
-21
-
-215.341.1-A1
 
 2.3 Taux horaires et facteurs liés aux exigences pour
 le tarif-temps moyen
@@ -2950,7 +3466,8 @@ Identifiant fédéral de bâtiment
 Banque de données des biens-fonds du canton
 de Berne
 GRUDA renouvelé, version 2010
-Système d’information sur les données relatives aux immeubles du canton de Berne
+Système d’information sur les données relatives aux
+immeubles du canton de Berne
 Numéro d’identification du domaine de numérotation
 Format de données (Interlis)
 Modèle de données 2001 de la mensuration officielle
@@ -2958,8 +3475,7 @@ Mensuration officielle
 Nom de la mutation
 Office de l’information géographique
 Point fixe altimétrique
-e
-Point fixe planimétrique de 4 ordre
+Point fixe planimétrique de 4e ordre
 Norme suisse n° 612 010
 Texte de la mutation
 
@@ -2984,7 +3500,7 @@ TexteMut
 215.341.1-A2
 
 Annexe 2 à l’article 16
-(état au 01.06.2011)
+(état au 01.01.2016)
 
 Valeur du point
 La valeur du point (P) en francs se calcule comme suit:
@@ -2994,5 +3510,7 @@ Indice national des prix à la consommation d’octobre de l’année écoulée
 Indice national des prix à la consommation d’octobre 1995 (102,8)
 er
 
-L’Office de l’information géographique communique chaque année au 1 janvier la valeur
-maximale autorisée du point.
+Le service du cadastre communique chaque année au 1
+autorisée du point.
+
+janvier la valeur maximale
