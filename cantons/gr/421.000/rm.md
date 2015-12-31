@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47793/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47804/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las scolas popularas dal chantun Grischun
 (lescha da scola)
-dals 21-03-2012 (versiun dals 01-08-2013)
+dals 21-03-2012 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 e sin l'art. 89 al. 2 da la constituziun chantunala 2),
@@ -850,7 +850,7 @@ spezialisadas: fr. 72 000
 persunas d'instrucziun che han in diplom en pedagogia speziala:
 fr. 79 000
 c)
-secundar I:
+stgalim secundar I:
 1.
 persunas d'instrucziun da la scola reala e da la scola secundara e
 persunas d'instrucziun che han in diplom en pedagogia speziala:
@@ -938,25 +938,9 @@ surpigliar ils custs da l'instrucziun privata e da scolas privatas.
 
 421.000
 Art. 71
-Forza finanziala, cumpensaziun da la chareschia
+Cumpensaziun da la chareschia *
 1
-La basa per graduar las contribuziuns dal chantun tenor la forza finanziala da las
-vischnancas furman las suandantas procentualas:
-a)
-classa da forza finanziala 1:
-20 pertschient
-b)
-classa da forza finanziala 2:
-28 pertschient
-c)
-classa da forza finanziala 3:
-37 pertschient
-d)
-classa da forza finanziala 4:
-46 pertschient
-e)
-classa da forza finanziala 5:
-55 pertschient
+…*
 2
 Las contribuziuns dal chantun correspundan a l'onn da basa 2009. La regenza
 fixescha la cumpensaziun da la chareschia tenor las disposiziuns da la lescha davart
@@ -970,21 +954,20 @@ Pauschala per la scola regulara
 Per mintga scolara e per mintga scolar da la scola populara publica paja il chantun
 ina pauschala annuala a las instituziuns ch'èn responsablas per la scola.
 2
-Las tariffas da partenza per las pauschalas importan:
-a)
-per il stgalim da scolina e per il stgalim primar:
-fr. 5646
+Las pauschalas importan: *
+a) * per il stgalim da scolina e per il stgalim primar:
+fr. 960
 b)
 per il stgalim secundar I:
-1.
-scola reala:
-fr. 8594
-2.
-scola secundara:
-fr. 8094
+1. * scola reala:
+fr. 1460
+2. * scola secundara:
+fr. 1380
 3
-Las tariffas da partenza ston vegnir multiplitgadas cun la procentuala da la classa
-da forza finanziala da la vischnanca.
+Las pauschalas vegnan cumplettadas cun contribuziuns annualas da la gulivaziun
+da las grevezzas geografic-topograficas e da scola sin basa dal dumber da la quota
+da scolaras e scolars tenor l'artitgel 7 alinea 5 da la lescha davart la gulivaziun da
+finanzas. *
 Art. 73
 Pauschala per la direcziun da scola
 1
@@ -998,14 +981,6 @@ La pauschala per scolara e per scolar importa 300 francs.
 Il chantun po promover la scolaziun e la furmaziun supplementara da directuras e
 da directurs da scola, e quai en spezial cun organisar curs e cun pajar contribuziuns
 unicas fin a maximalmain 5000 francs per directura u per directur da scola.
-
-1)
-
-18
-
-DG 170.400
-
-421.000
 Art. 74
 
 Pauschala supplementara
@@ -1015,15 +990,23 @@ Instituziuns ch'èn responsablas per scolas en lieus periferics e cun main che 6
 scolaras e scolars per lieu en il stgalim primar ed en il stgalim secundar I survegnan
 ina pauschala supplementara per scolara e per scolar per onn. Exceptads da quai èn
 scolaras e scolars da las classas da talent.
+
+1)
+
+18
+
+DG 170.400
+
+421.000
 2
+
 Las tariffas da partenza da las pauschalas supplementaras per scolas pitschnas
 importan per las scolas dal stgalim primar a partir da 5 scolaras e scolars
-maximalmain 12 000 francs e dal stgalim secundar I a partir da 17 scolaras e scolars
-maximalmain 3 000 francs per scolara e per scolar. Ellas sa reduceschan, sch'il
-dumber da scolaras e da scolars s'augmenta.
+maximalmain 4000 francs e dal stgalim secundar I a partir da 17 scolaras e scolars
+maximalmain 1000 francs per scolara e per scolar. Ellas sa reduceschan, sch'il
+dumber da scolaras e da scolars s'augmenta. *
 3
-Las tariffas da partenza ston vegnir multiplitgadas cun la procentuala da la classa
-da forza finanziala da la vischnanca.
+…*
 Art. 75
 2. per classas da talent
 1
@@ -1052,20 +1035,15 @@ Als custs da l'instituziun ch'è responsabla per la scola che resultan da la pur
 da la pedagogia speziala en il sectur simpel sa participescha il chantun cun ina
 pauschala annuala per scolara e per scolar.
 2
-La tariffa da partenza per scolara e per scolar importa 1500 francs.
+La pauschala per scolara e per scolar importa 300 francs. *
 3
-La tariffa da partenza sto vegnir multiplitgada cun la procentuala da la classa da
-forza finanziala da la vischnanca.
+…*
 Art. 78
 Purschida da la pedagogia speziala en il sectur pretensius
 1
 Il chantun surpiglia ils custs da la purschida da la pedagogia speziala en il sectur
 pretensius.
-19
-
-421.000
 2
-
 La regenza po concluder che l'instituziun ch'è responsabla per la scola sa
 participeschia als custs da mintga scolara pertutgada e da mintga scolar pertutgà. La
 participaziun als custs na dastga betg surpassar 15 pertschient da la media dals custs
@@ -1073,6 +1051,10 @@ annuals chantunals per scolara e per scolar.
 3
 La regenza po prevair che las persunas cun la pussanza dals geniturs sa
 participeschian finanzialmain a l'alimentaziun ed al pertgirar.
+
+19
+
+421.000
 Art. 79
 Domicil extrachantunal, instituziuns extrachantunalas
 1
@@ -1098,56 +1080,50 @@ Art. 81
 2. a purschidas per uffants da lingua estra
 1
 A purschidas per scolaras e per scolars da lingua estra tenor l'artitgel 39 paja il
-chantun ina contribuziun da 15 francs per unitad d'instrucziun renconuschida e dada.
+chantun ina contribuziun dad 85 francs per unitad d'instrucziun renconuschida e
+dada. *
 2
-Vischnancas, sin il territori da las qualas vegnan manads centers da recepziun e da
-transit per requirentas e per requirents d'asil sco er per fugitivas e per fugitivs,
-survegnan per tut ils stgalims da la scola populara contribuziuns en l'autezza da 35
-francs per unitad d'instrucziun renconuschida e dada.
+La regenza po adattar questa contribuziun a la chareschia. *
 3
-La regenza po adattar las contribuziuns a la chareschia.
+…*
 Art. 82
 
-3. per uffants da viagiantas e da viagiants e per uffants ch'èn
-recepids transitoricamain
+3. per uffants da viagiantas e da viagiants e per uffants da persunas
+en centers collectivs *
 1
-Il chantun po surpigliar ils custs da scolaziun d'uffants che vegnan recepids
-transitoricamain e d'uffants da viagiantas e da viagiants. Ils detagls vegnan reglads
-dal departament en il cas singul.
+Il chantun po surpigliar ils custs da scolaziun dals uffants da viagiantas e da
+viagiants. En il sectur d'asil po el surpigliar ils custs per il manaschi da scola en
+centers collectivs. Ils detagls vegnan reglads dal departament en il cas singul. *
 Art. 83
 4. ad experiments da scola ed al svilup da la scola
 1
 A las instituziuns ch'èn responsablas per la scola po la regenza pajar contribuziuns
 ad experiments da scola tenor l'artitgel 89.
-20
-
-421.000
 2
-
 Per sustegnair projects da svilup da scola surordinads po la regenza conceder a las
 instituziuns ch'èn responsablas per la scola participadas in augment da la pauschala
-da la scola regulara da fin a 30 pertschient per scolara pertutgada e per scolar
-pertutgà tenor l'artitgel 72.
+da la scola regulara da fin a 60 pertschient per scolara pertutgada e per scolar
+pertutgà tenor l'artitgel 72. *
 Art. 84
 5. a la furmaziun supplementara da las persunas d'instrucziun
 1
 Il chantun paja contribuziuns als custs imputabels da la furmaziun supplementara
 obligatorica sco er al congedi da furmaziun supplementara tenor l'artitgel 64.
+
+20
+
+421.000
 Art. 85
 6. als custs da transport
 1
-Il chantun paja contribuziuns a las instituziuns ch'èn responsablas per la scola en la
-dimensiun dals custs da transport imputabels da transports da scolaras e scolars che
-vegnan fatgs en moda effizienta. En cas singuls po il departament augmentar las
-contribuziuns, sch'i resultan respargns per il chantun tras l'adattaziun da la structura
-da scola.
+Il chantun paja contribuziuns pauschalas a las instituziuns ch'èn responsablas per la
+scola per transports imputabels da scolaras e da scolars. En cas singuls po il
+departament augmentar las pauschalas, sch'i resultan respargns per il chantun tras
+l'adattaziun da la structura da scola. *
 2
-Sch'i po vegnir pretendì d'ina scolara u d'in scolar da far la via da scola durant ina
-tscherta part da l'onn da scola, vegn resguardada en la calculaziun mo la part betg
-pretendibla.
+…*
 3
-Il custs da transport imputabels ston vegnir multiplitgads cun la procentuala da la
-classa da forza finanziala da la vischnanca.
+…*
 Art. 86
 7. a structuras dal di
 1
@@ -1172,15 +1148,7 @@ per emna als custs per metter a disposiziun purschidas adattadas per l'instruczi
 las linguas naziunalas che na vegnan betg instruidas sco roms obligatorics.
 2
 La regenza po adattar la pauschala supplementara a la chareschia.
-1)
-2)
 
-DG 548.300
-DG 440.100
-
-21
-
-421.000
 9. Instanzas e surveglianza
 9.1. INSTANZAS CHANTUNALAS
 Art. 89
@@ -1192,7 +1160,17 @@ La regenza po permetter projects surordinads per il svilup da la scola sco er �
 enclegientscha cun l'instituziun ch'è responsabla per la scola – experiments da scola
 durant in temp limità e per in territori restrenschì che divergeschan da las
 disposiziuns da questa lescha.
+1)
+2)
+
+DG 548.300
+DG 440.100
+
+21
+
+421.000
 3
+
 En il champ d'applicaziun da questa lescha concluda la regenza da far cunvegnas
 da dretg administrativ, spezialmain cunvegnas davart la taxa da scola e cunvegnas
 davart la collavuraziun sco er davart la coordinaziun cun auters chantuns e cun
@@ -1236,16 +1214,12 @@ speziala sco er d'auters posts spezialisads en il sectur d'uffants e da giuvenil
 g)
 cussegliaziun da persunas d'instrucziun, da persunas cun la pussanza dals
 geniturs, da direcziuns da scola e d'autoritads da scola.
-22
-
-421.000
 2
-
 L'uffizi po surdar incumbensas a terzas persunas u consultar talas.
+3
 Ils servetschs da l'inspecturat, dal servetsch psicologic da scola e dals ulteriurs
 posts spezialisads èn gratuits en il rom da la purschida da basa. Per servetschs che
 surpassan la purschida da basa pon vegnir pretendidas contribuziuns als custs.
-3
 
 9.2. INSTANZAS COMMUNALAS
 Art. 92
@@ -1253,7 +1227,11 @@ Cussegl da scola
 1
 Mintga instituziun ch'è responsabla per ina scola elegia tenor sias prescripziuns in
 cussegl da scola che consista d'almain trais commembras e commembers.
+22
+
+421.000
 2
+
 La gestiun e la surveglianza da la scola èn chaussa dal cussegl da scola. El
 exequescha ils relaschs ed ils conclus chantunals, nun ch'in auter organ saja
 cumpetent per quai sin basa da la legislaziun u da l'urden da scola. El represchenta
@@ -1287,12 +1265,7 @@ nunpromoziun respectivamain la promoziun poi vegnir fatg recurs tar l'uffizi ent
 10 dis. L'uffizi po prevair ina procedura speziala per giuditgar ils recurs. Cunter
 decisiuns da l'uffizi poi vegnir fatg recurs tar la dretgira administrativa entaifer 10
 dis.
-
-23
-
-421.000
 4
-
 Cunter disposiziuns da l'uffizi che concernan l'ordinaziun e l'aboliziun da mesiras
 da la pedagogia speziala en il sectur pretensius poi vegnir fatg recurs tar la dretgira
 administrativa entaifer 10 dis.
@@ -1303,6 +1276,9 @@ Tgi che violescha sapientivamain l'artitgel 68 da questa lescha, vegn chastià d
 l'instanza cumpetenta da l'instituziun ch'è responsabla per la scola cun ina multa fin
 5000 francs.
 
+23
+
+421.000
 11. Disposiziuns finalas
 Art. 97
 
@@ -1361,9 +1337,6 @@ mesiras da la pedagogia speziala suenter ch'il temp da scola obligatoric è
 ademplì;
 l)
 program da spazi directiv per edifizis.
-24
-
-421.000
 Art. 99
 Mantegniment dal possess actual
 1
@@ -1376,7 +1349,11 @@ Cun l'entrada en vigur da questa lescha vegnan abolids ils suandants relaschs:
 a)
 lescha davart las scolinas dal chantun Grischun (lescha da scolina) dals 17 da
 matg 1992;
+24
+
+421.000
 b)
+
 lescha davart las scolas popularas dal chantun Grischun (lescha da scola) dals
 26 da november 2000;
 c)
@@ -1426,37 +1403,235 @@ l'art. 24 al. 1
 Tabella da las modificaziuns - tenor conclus
 Conclus
 21-03-2012
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 
 26
 
 Entrada en vigur
 01-08-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
+Art. 71
+Art. 71 al. 1
+Art. 72 al. 2
+Art. 72 al. 2, a)
+Art. 72 al. 2, b), 1.
+Art. 72 al. 2, b), 2.
+Art. 72 al. 3
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 77 al. 2
+Art. 77 al. 3
+Art. 81 al. 1
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 82
+Art. 82 al. 1
+Art. 83 al. 2
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 85 al. 3
 
 Modificaziun
 emprima versiun
+midada dal titel
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 421.000
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 71
+Art. 71 al. 1
+Art. 72 al. 2
+Art. 72 al. 2, a)
+Art. 72 al. 2, b), 1.
+Art. 72 al. 2, b), 2.
+Art. 72 al. 3
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 77 al. 2
+Art. 77 al. 3
+Art. 81 al. 1
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 82
+Art. 82 al. 1
+Art. 83 al. 2
+Art. 85 al. 1
+Art. 85 al. 2
+Art. 85 al. 3
 
 Conclus
 21-03-2012
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 
 Entrada en vigur
 01-08-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada dal titel
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada
+aboliziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 27
