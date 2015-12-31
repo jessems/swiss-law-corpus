@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/188/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung<br>zum Steuergesetz
 
-vom 18.11.1994 (Stand 01.01.2012)
+vom 18.11.1994 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -51,14 +51,16 @@ als Verordnung:
 
 <sup>2</sup> Die Sozialabzüge nach Art. 37 StG werden nicht gewährt.
 
-###### Art. 5 Vorbehalt von Staatsverträgen (Art. 16 Abs. 3 Bst. f StG)
+###### Art. 5 Steuerberechnung (Art. 16a Abs. 4) \*
 
-<sup>1</sup> Beanspruchen Steuerpflichtige aufgrund eines von der Schweiz abgeschlossenen Doppelbesteuerungsabkommens für Einkünfte aus andern Vertragsstaaten Entlastung von Steuern dieses Staates und hängt sie davon ab, dass jene Einkünfte allein oder zusammen mit weiteren Einkünften in der Schweiz zum Satze des Gesamteinkommens zu versteuern sind, so müssen, in Abweichung von Art. 16 StG, bei der Berechnung der Pauschalsteuer:
+<sup>1</sup> Bei der Steuerberechnung nach Art. 16a Abs. 4 StG können abgezogen werden: \*
 
-- a. neben den in Art. 16 Abs. 3 StG bezeichneten Einkommensbestandteilen nach Massgabe des Doppelbesteuerungsabkommens weitere, um die auf sie entfallenden Aufwendungen gekürzte Einkünfte in die Steuerberechnung einbezogen werden;
-- b. für die Festsetzung des Steuersatzes Art. 9 Abs. 1 StG angewendet werden.
+- a. \* die Kosten für den Unterhalt von Liegenschaften nach den Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens;
+- b. \* die Kosten für die gewöhnliche Verwaltung von beweglichem Vermögen, soweit die daraus fliessenden Einkünfte besteuert werden.
 
-<sup>2</sup> Der Regierungsrat kann die Einzelheiten durch Ausführungsbestimmungen regeln.
+<sup>2</sup> Andere Abzüge, insbesondere solche für Schuldzinsen, Renten und dauernde Lasten, sind nicht zulässig. \*
+
+<sup>3</sup> Sozialabzüge nach Art. 37 StG und die steuerfreien Beträge nach Art. 54 StG werden nicht gewährt. \*
 
 ## 1.2. Einkommenssteuer
 
@@ -345,9 +347,16 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 <sup>1</sup> Die Steuererklärung ist auch dann einzureichen, wenn eine Person im Kanton nur teilweise steuerpflichtig ist.
 
-<sup>2</sup> Gesuche um Erstreckung der Frist zur Einreichung der Steuererklärung sind vor Ablauf der Frist mit schriftlicher Begründung der zuständigen Behörde einzureichen.
+<sup>2</sup> Gesuche um Fristerstreckung zur Einreichung der Steuererklärung sind vor Ablauf der Frist bei der Steuerverwaltung zu beantragen. Eine Begründung ist nicht erforderlich für Fristerstreckungen: \*
 
-<sup>3</sup> Für Fristerstreckungen, die auf Gesuch hin gewährt werden und mehr als sechs Monate über die Einreichungsfrist hinaus gehen, wird eine Gebühr von Fr. 30.– erhoben. \*
+- a. \* bei natürlichen Personen bis maximal 31. Dezember des Jahres, in dem die Steuererklärung einzureichen ist;
+- b. \* bei juristischen Personen bis maximal 31. März des Folgejahres, in dem die Steuererklärung einzureichen ist.
+
+Gesuche für diese Fristerstreckungen können online beantragt werden und sind kostenlos. Für schriftlich eingereichte Anträge wird eine Gebühr von Fr. 30.– erhoben.
+
+<sup>3</sup> Der Eingang eines Gesuchs gemäss Absatz 2 wird durch die Steuerverwaltung nicht bestätigt. Eine Mitteilung erfolgt nur, wenn das Gesuch abgelehnt wird. \*
+
+<sup>4</sup> Gesuche um Erstreckung einer längeren als in Absatz 2 erwähnten Frist sind mit schriftlicher Begründung an die Steuerverwaltung einzureichen. Bei Genehmigung dieser Gesuche wird eine Gebühr von Fr. 30.– erhoben sowie erneut für jede weitere Fristverlängerung pro Quartal. Auf Antrag mit Begründung kann die Gebühr bei mehreren Gesuchen angemessen herabgesetzt werden. \*
 
 ###### Art. 48 b. Abgabe der Formulare (Art. 190 Abs. 1 und 2 StG)
 
@@ -378,7 +387,7 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 - a. \* ausgewiesene Schulden, wofür in der Schweiz gelegene Grundstücke haften, werden höchstens im Umfange von einem Drittel des Netto-Steuerwertes für nichtlandwirtschaftliche Grundstücke und landwirtschaftliche Grundstücke gemäss Art. 47 Abs. 3 StG bzw. des Ertragswertes für landwirtschaftliche Grundstücke berücksichtigt;
 - b. \* die aus den ausgewiesenen Schulden gemäss Buchstabe a anfallenden Schuldzinsen werden zu einem Drittel angerechnet;
 - c. im Kanton erzieltes steuerbares Einkommen und im Kanton gelegenes steuerbares Vermögen werden zum Höchstsatz besteuert;
-- d. \* die Sozialabzüge nach Art. 37 StG werden nicht gewährt.
+- d. \* die Sozialabzüge nach Art. 37 StG und die steuerfreien Beträge nach Art. 54 StG werden nicht gewährt.
 
 <sup>3</sup> In solchen Fällen kann auf Mahnung und damit Erhebung einer Busse wegen Verletzung von Verfahrenspflichten verzichtet werden.
 
@@ -449,6 +458,8 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 ###### Art. 63 Anzeige bei Steuervergehen (Art. 291 Abs. 2 StG)
 
 <sup>1</sup> Besteht ernsthafter Verdacht, dass ein Steuervergehen begangen wurde, erstattet die kantonale Steuerverwaltung der zuständigen Strafuntersuchungsbehörde Anzeige.
+
+<sup>2</sup> Vor jedem rechtskräftigen Strafurteil gestützt auf Art. 289 oder 290 StG ist dem zuständigen Departement eine Kopie zuzustellen. \*
 
 # 8. Schlussbestimmungen
 
@@ -536,7 +547,8 @@ geändert durch
 - die Verordnung über das Einwohnerregister (Einwohnerregisterverordnung) vom 4. Dezember 2008, in Kraft seit 15. Januar 2009 (OGS 2008, 110),
 - Nachtrag vom 28. Oktober 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 65 und 79),
 - den Nachtrag zum Steuergesetz vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 86 und 59)
-- Nachtrag vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 37 und 47)
+- Nachtrag vom 1. Juli 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 37 und 47),
+- Nachtrag vom 27. Mai 2015, Botschaft und Vorlage des Regierungsrats vom 3. Februar 2015, Kantonsratssitzungen vom 23. April und 27. Mai 2015 (22.14.06), in Kraft seit 1. Januar 2016 (OGS 2015, 30 und 41)
 
 OGS 1995, 42
 
@@ -625,6 +637,19 @@ OGS 1995, 42
 | 28.10.2010 | 01.01.2011 | Art. 35 | totalrevidiert | OGS 2010, 65 |
 | 01.07.2011 | 01.01.2012 | Art. 32 | aufgehoben | OGS 2011, 37 |
 | 01.07.2011 | 01.01.2012 | Art. 35a | eingefügt | OGS 2011, 86 |
+| 27.05.2015 | 01.01.2016 | Art. 5 | Titel geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 5 Abs. 1, a. | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 5 Abs. 1, b. | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 5 Abs. 3 | eingefügt | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 47 Abs. 2 | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 47 Abs. 2, a. | eingefügt | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 47 Abs. 2, b. | eingefügt | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 47 Abs. 3 | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 47 Abs. 4 | eingefügt | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 52 Abs. 2, d. | geändert | OGS 2015, 30 |
+| 27.05.2015 | 01.01.2016 | Art. 63 Abs. 2 | eingefügt | OGS 2015, 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -635,6 +660,12 @@ OGS 1995, 42
 | Art. 4 | 21.09.2000 | 01.01.2001 | totalrevidiert | OGS 2000, 59 |
 | Art. 4 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
 | Art. 4 | 04.12.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 105 |
+| Art. 5 | 27.05.2015 | 01.01.2016 | Titel geändert | OGS 2015, 30 |
+| Art. 5 Abs. 1 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 5 Abs. 1, a. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 5 Abs. 1, b. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 5 Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 5 Abs. 3 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 9 | 14.10.2005 | 01.01.2006 | aufgehoben | OGS 2005, 92 |
 | Art. 10 Abs. 1 | 14.10.2005 | 01.01.2006 | geändert | OGS 2005, 92 |
 | Art. 10 Abs. 4 | 26.10.2006 | 01.01.2007 | geändert | OGS 2006, 69 |
@@ -671,8 +702,13 @@ OGS 1995, 42
 | Art. 45 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
 | Art. 47 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
 | Art. 47 | 02.12.2004 | 01.03.2005 | Titel geändert | OGS 2004, 73 |
+| Art. 47 Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 47 Abs. 2, a. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
+| Art. 47 Abs. 2, b. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 47 Abs. 3 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
 | Art. 47 Abs. 3 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 105 |
+| Art. 47 Abs. 3 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 47 Abs. 4 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 48 Abs. 2 | 05.09.1996 | 01.01.1997 | geändert | OGS 1997, 27 |
 | Art. 48 Abs. 2 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 49 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
@@ -685,6 +721,7 @@ OGS 1995, 42
 | Art. 52 Abs. 2, a. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 52 Abs. 2, b. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 52 Abs. 2, d. | 04.12.2008 | 01.01.2009 | eingefügt | OGS 2008, 105 |
+| Art. 52 Abs. 2, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 55 Abs. 1 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
 | Art. 58 Abs. 1 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 58 Abs. 1 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
@@ -692,6 +729,7 @@ OGS 1995, 42
 | Art. 60 | 25.06.1999 | 01.01.2001 | Titel geändert | OGS 1999, 88 |
 | Art. 60 Abs. 1 | 02.12.2004 | 01.03.2005 | geändert | OGS 2004, 73 |
 | Art. 62 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 88 |
+| Art. 63 Abs. 2 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Titel 8.1. | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
 | Art. 64 | 25.06.1999 | 01.01.2001 | Titel geändert | OGS 1999, 88 |
 | Art. 64 | 20.09.2001 | 01.01.2002 | Titel geändert | OGS 2001, 83 |
