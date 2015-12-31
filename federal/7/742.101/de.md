@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Eisenbahngesetz vom 20. Dezember 1957 (EBG)"
 short: "EBG"
 lang: "de"
-version: "2014-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20140114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20140114-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,10 @@ Eisenbahngesetz
 742.101
 
 (EBG)1
-vom 20. Dezember 1957 (Stand am 1. Juli 2013)
+vom 20. Dezember 1957 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 23, 24ter, 26, 34 Absatz 2, 36 und 64
-der Bundesverfassung2,3
+gestützt auf die Artikel 81, 87 und 87a der Bundesverfassung2,3
 nach Einsicht in die Botschaft des Bundesrates vom 3. Februar 19564,
 beschliesst:
 
@@ -55,11 +54,9 @@ AS 1958 335
 Abkürzung eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1998 2835; BBl 1997 I 909).
 2
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 81, 87, 92, 98 Abs. 3
-und 122 der BV vom 18. April 1999 (SR 101).
+SR 101
 3
-Fassung gemäss Anhang Ziff. 18 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+Fassung gemäss Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
 4
 BBl 1956 I 213
 5
@@ -124,10 +121,10 @@ der Anlagen sowie die Führung der Stromversorgungs-, Betriebsleit- und Sicherhe
 
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1.
-Jan. 2010, wurden die Randtitel im ganzen Erlass in Sachüberschriften umgewandelt. Die
-jeweiligen Ziff. und Bst. wurden dabei nicht übernommen (AS 2009 5597; BBl 2005
-2415, 2007 2681).
+Gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit
+1. Jan. 2010, wurden die Randtitel im ganzen Erlass in Sachüberschriften umgewandelt.
+Die jeweiligen Ziff. und Bst. wurden dabei nicht übernommen (AS 2009 5597;
+BBl 2005 2415, 2007 2681).
 Aufgehoben durch Anhang Ziff. 18 des Gerichtsstandsgesetzes vom 24. März 2000, mit
 Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Okt. 2000
@@ -146,7 +143,7 @@ wurde im ganzen Erlass berücksichtigt.
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 4 Für den Betrieb der Infrastruktur ist zusätzlich eine Sicherheitsgenehmigung erfor-
 
@@ -308,7 +305,7 @@ Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 2. Abschnitt: Eisenbahnverkehrsunternehmen26
 Art. 8c27
@@ -380,10 +377,10 @@ ert werden.
 28
 29
 
-Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009
-5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 4 des BG vom 16. März 2012
-über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619,
-2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2
+(AS 2009 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 4 des BG vom
+16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013
+(AS 2012 5619, 2013 1603; BBl 2011 911).
 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 745.1
@@ -461,7 +458,7 @@ Bahnreform 2, in Kraft seit 1. Dez. 2012 (AS 2012 5619; BBl 2011 911).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 2 Bei der Gewährung des Netzzugangs hat der vertaktete Personenverkehr Vorrang.
 
@@ -578,14 +575,19 @@ Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 Art. 14a47
 
-Meldepflicht bei Unfällen und schweren Vorfällen
+Melde- und Mitwirkungspflicht
 
-Die Infrastrukturbetreiberinnen müssen Unfälle und schwere Vorfälle beim Betrieb
-von Eisenbahnen dem UVEK unverzüglich melden.
+1 Die Eisenbahnunternehmen müssen Unfälle und schwere Vorfälle beim Betrieb
+
+von Eisenbahnen dem BAV unverzüglich melden.
+2 Sie müssen dem BAV jederzeit Auskunft erteilen und sämtliche Dokumente her-
+
+ausgeben. Zudem müssen sie dem BAV freien Zutritt zu allen Teilen der Eisenbahnanlagen und Fahrzeuge gewähren und es bei seiner Prüf- und Kontrolltätigkeit
+kostenlos unterstützen.
 Art. 1548
 
 Untersuchung von Unfällen und schweren Vorfällen
@@ -624,6 +626,7 @@ keine Verfügung und kann nicht angefochten werden.
 2 Die Untersuchungsstelle kann zur Aufklärung des Sachverhalts anordnen:
 
 47
+
 48
 49
 50
@@ -637,20 +640,9 @@ b.
 
 Hausdurchsuchungen;
 
-c.
-
-Beschlagnahmungen;
-
-d.
-
-medizinische Untersuchungen wie Blut- und Urinproben;
-
-e.
-
-Autopsien;
-
-Eingefügt durch Anhang des BG vom 1. Okt. 2010, in Kraft seit 1. Nov. 2011
-(AS 2011 1119 4573; BBl 2009 4915).
+Eingefügt durch Anhang des BG vom 1. Okt. 2010 (AS 2011 1119; BBl 2009 4915).
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 Fassung gemäss Anhang des BG vom 1. Okt. 2010, in Kraft seit 1. Nov. 2011
 (AS 2011 1119 4573; BBl 2009 4915).
 Eingefügt durch Anhang des BG vom 1. Okt. 2010, in Kraft seit 1. Nov. 2011
@@ -664,6 +656,18 @@ Eingefügt durch Anhang des BG vom 1. Okt. 2010, in Kraft seit 1. Nov. 2011
 742.101
 
 Eisenbahnen
+
+c.
+
+Beschlagnahmungen;
+
+d.
+
+medizinische Untersuchungen wie Blut- und Urinproben;
+
+e.
+
+Autopsien;
 
 f.
 
@@ -707,13 +711,6 @@ den Personen erheben und auf andere Weise bearbeiten.
 
 gen, dass sie streckenbezogene Daten erheben und einreichen. Es kann diese Daten
 bekannt geben, soweit dies zur Zweckerreichung erforderlich ist und ein überwiegendes öffentliches Interesse besteht.
-4 Es
-
-kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
-schützenswerte Daten bekannt geben, die Rückschlüsse über die Einhaltung von
-sicherheitsrelevanten Bestimmungen durch das Eisenbahnunternehmen ermöglichen.
-Es kann insbesondere informieren über:
-a.
 
 52
 53
@@ -722,19 +719,28 @@ a.
 
 10
 
-den Entzug oder Widerruf von Konzessionen und Bewilligungen;
 SR 172.021
 Eingefügt durch Anhang des BG vom 1. Okt. 2010, in Kraft seit 1. Nov. 2011
 (AS 2011 1119 4573; BBl 2009 4915).
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Fassung des zweiten Satzes gemäss Ziff. I 4 des BG vom 16. März 2012 über den zweiten
-Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011
-911).
+Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603;
+BBl 2011 911).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
+
+4 Es
+
+kann nach einer Verhältnismässigkeitsprüfung der Öffentlichkeit besonders
+schützenswerte Daten bekannt geben, die Rückschlüsse über die Einhaltung von
+sicherheitsrelevanten Bestimmungen durch das Eisenbahnunternehmen ermöglichen.
+Es kann insbesondere informieren über:
+a.
+
+den Entzug oder Widerruf von Konzessionen und Bewilligungen;
 
 b.
 
@@ -829,7 +835,6 @@ zur Eintragung beim BAV anzumelden.
 
 suchungsstellen sowie allen anderen Personen mit einem berechtigten Interesse
 zugänglich.
-4 Der Bundesrat regelt:
 
 59
 60
@@ -862,7 +867,9 @@ Eingefügt durch Ziff. I 1 des BG vom 19. Dez. 2008 (Änderungen des Transportre
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
+
+4 Der Bundesrat regelt:
 
 a.
 
@@ -917,20 +924,17 @@ Grundsatz
 
 senbahn dienen (Eisenbahnanlagen), dürfen nur mit einer Plangenehmigung erstellt
 oder geändert werden.
-2 Genehmigungsbehörde ist:
 
-a.
 66
 
 67
 68
 69
 
-das BAV;
-Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009
-5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 4 des BG vom 16. März 2012
-über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619,
-2013 1603; BBl 2011 911).
+Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2
+(AS 2009 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 4 des BG vom
+16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013
+(AS 2012 5619, 2013 1603; BBl 2011 911).
 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
@@ -940,12 +944,10 @@ BBl 1998 2591).
 13
 
 742.101
-b.
 
 Eisenbahnen
 
-bei Grossprojekten gemäss Anhang das UVEK.
-
+2 Genehmigungsbehörde ist das BAV.70
 3 Mit
 
 der Plangenehmigung werden sämtliche nach Bundesrecht erforderlichen
@@ -958,24 +960,24 @@ Aufgaben nicht unverhältnismässig einschränkt.
 5 Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt
 
 auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz vom 22. Juni
-197970 über die Raumplanung voraus.
+197971 über die Raumplanung voraus.
 6 Zur Eisenbahnanlage gehören auch die mit dem Bau und dem Betrieb zusammenhängenden Erschliessungsanlagen und Installationsplätze sowie die Standorte für die
 Verwertung und Ablagerung von Ausbruch- und Aushubmaterial, die in einem
 engen räumlichen und funktionalen Zusammenhang mit der geplanten Anlage stehen.
 
-Art. 18a71
+Art. 18a72
 
 Anwendbares Recht
 
 Das Plangenehmigungsverfahren richtet sich nach diesem Gesetz und subsidiär nach
-dem Bundesgesetz vom 20. Juni 193072 über die Enteignung (EntG).
-Art. 18b73
+dem Bundesgesetz vom 20. Juni 193073 über die Enteignung (EntG).
+Art. 18b74
 
-Einleitung des Verfahrens74
+Einleitung des Verfahrens75
 
 Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen bei der Genehmigungsbehörde einzureichen. Diese prüft die Unterlagen auf ihre Vollständigkeit
 und verlangt allenfalls Ergänzungen.
-Art. 18c75
+Art. 18c76
 
 Handlungen
 
@@ -983,18 +985,20 @@ Handlungen
 
 Veränderungen, die das geplante Werk im Gelände bewirkt, sichtbar machen, indem
 es diese aussteckt; bei Hochbauten hat es Profile aufzustellen.
-
 70
 71
-
 72
-73
 
+73
 74
+
 75
+76
 
 14
 
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 SR 700
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1982 (AS 1984 1429; BBl 1981 I 325).
 Fassung gemäss Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
@@ -1014,7 +1018,7 @@ BBl 1998 2591).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 2 Einwände gegen die Aussteckung oder die Aufstellung von Profilen sind sofort,
 
@@ -1022,9 +1026,9 @@ jedenfalls aber vor Ablauf der Auflagefrist bei der Genehmigungsbehörde vorzubr
 3 Für
 
 andere vorbereitende Handlungen, für die Projektbereinigung und für die
-Erhärtung der Entscheidungsgrundlagen gilt das Verfahren nach Artikel 15 EntG76.
+Erhärtung der Entscheidungsgrundlagen gilt das Verfahren nach Artikel 15 EntG77.
 Die Genehmigungsbehörde entscheidet über Einwände Dritter.
-Art. 18d77
+Art. 18d78
 
 Anhörung, Publikation und Auflage
 
@@ -1035,35 +1039,35 @@ Frist in begründeten Fällen ausnahmsweise verlängern.
 2 Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und
 
 Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
-3 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG78
+3 Die öffentliche Auflage hat den Enteignungsbann nach den Artikeln 42–44 EntG79
 
 zur Folge.
-Art. 18e79
+Art. 18e80
 
 Persönliche Anzeige
 
-Spätestens mit der öffentlichen Auflage des Gesuchs muss das Eisenbahnunternehmen den Entschädigungsberechtigten nach Artikel 31 EntG80 eine persönliche Anzeige über die zu enteignenden Rechte zustellen.
-Art. 18f81
+Spätestens mit der öffentlichen Auflage des Gesuchs muss das Eisenbahnunternehmen den Entschädigungsberechtigten nach Artikel 31 EntG81 eine persönliche Anzeige über die zu enteignenden Rechte zustellen.
+Art. 18f82
 
 Einsprache
 
 1 Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes vom 20. Dezember
 
-196882 oder des EntG83 Partei ist, kann während der Auflagefrist bei der Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist vom weiteren
+196883 oder des EntG84 Partei ist, kann während der Auflagefrist bei der Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache erhebt, ist vom weiteren
 Verfahren ausgeschlossen.
 2 Innerhalb der Auflagefrist sind auch sämtliche enteignungsrechtlichen Einwände
 
-sowie Begehren um Entschädigung oder Sachleistung geltend zu machen. Nachträg76
-77
-
+sowie Begehren um Entschädigung oder Sachleistung geltend zu machen. Nachträg77
 78
+
 79
-
 80
-81
 
+81
 82
+
 83
+84
 
 SR 711
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1982 (AS 1984 1429; BBl 1981 I 325).
@@ -1092,15 +1096,15 @@ Eisenbahnen
 liche Einsprachen und Begehren nach den Artikeln 39–41 EntG sind bei der Genehmigungsbehörde einzureichen.
 3 Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
-Art. 18g84
+Art. 18g85
 
-Bereinigungsverfahren85
+Bereinigungsverfahren86
 
 Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62b
-des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199786.
-Art. 18h87
+des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199787.
+Art. 18h88
 
-Geltungsdauer88
+Geltungsdauer89
 
 1 Mit der Plangenehmigung entscheidet die Genehmigungsbehörde gleichzeitig auch
 
@@ -1117,9 +1121,9 @@ Genehmigungsbehörde kann die Geltungsdauer der Plangenehmigung aus
 wichtigen Gründen um höchstens drei Jahre verlängern. Die Verlängerung ist ausgeschlossen, wenn sich die massgebenden tatsächlichen oder rechtlichen Verhältnisse
 seit der rechtskräftigen Erteilung der Plangenehmigung wesentlich verändert haben.
 
-5 …89
+5 …90
 
-Art. 18i90
+Art. 18i91
 
 Vereinfachtes Plangenehmigungsverfahren
 
@@ -1127,15 +1131,15 @@ Vereinfachtes Plangenehmigungsverfahren
 
 a.
 
-84
-
 85
+
 86
 87
-
 88
+
 89
 90
+91
 
 16
 
@@ -1163,7 +1167,7 @@ BBl 1998 2591).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 b.
 
@@ -1182,13 +1186,13 @@ dafür eine angemessene Frist.
 4 Im Übrigen gelten die Bestimmungen für das ordentliche Verfahren. Im Zweifels-
 
 fall wird dieses durchgeführt.
-Art. 18k91
+Art. 18k92
 
 Schätzungsverfahren, vorzeitige Besitzeinweisung
 
 1 Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das
 
-Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG92 durchgeführt. Es werden nur
+Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG93 durchgeführt. Es werden nur
 angemeldete Forderungen behandelt.
 2 Die
 
@@ -1200,7 +1204,7 @@ und die angemeldeten Forderungen.
 Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird
 vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende
 Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
-Art. 18l93
+Art. 18l94
 
 Mitwirkung der Kantone
 
@@ -1209,13 +1213,11 @@ Mitwirkung der Kantone
 liche Mengen von Ausbruch- oder Aushubmaterial an, die nicht in der Nähe der
 Anlage verwertet oder abgelagert werden können, so bezeichnen die betroffenen
 Kantone die Standorte für die Entsorgung des Materials.
-2 Liegt im Zeitpunkt der Plangenehmigung keine rechtskräftige Bewilligung des
-
-betroffenen Kantons vor, so kann die Genehmigungsbehörde den Standort für ein
-91
 
 92
+
 93
+94
 
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1982 (AS 1984 1429; BBl 1981 I 325).
 Fassung gemäss Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
@@ -1232,15 +1234,18 @@ BBl 1998 2591).
 
 Eisenbahnen
 
+2 Liegt im Zeitpunkt der Plangenehmigung keine rechtskräftige Bewilligung des
+
+betroffenen Kantons vor, so kann die Genehmigungsbehörde den Standort für ein
 Zwischenlager bezeichnen und dessen Nutzung mit Bedingungen und Auflagen
 verbinden. Es gelten die Verfahrensbestimmungen für Eisenbahnanlagen. Der Kanton bezeichnet innerhalb von fünf Jahren die Standorte für die Entsorgung des Materials.
-Art. 18m94
+Art. 18m95
 
 Nebenanlagen
 
 1 Die Erstellung und Änderung von Bauten und Anlagen, die nicht ganz oder über-
 
-wiegend dem Eisenbahnbetrieb95 dienen (Nebenanlagen), unterstehen dem kantonalen Recht. Sie dürfen nur mit Zustimmung des Eisenbahnunternehmens bewilligt
+wiegend dem Eisenbahnbetrieb96 dienen (Nebenanlagen), unterstehen dem kantonalen Recht. Sie dürfen nur mit Zustimmung des Eisenbahnunternehmens bewilligt
 werden, wenn die Nebenanlage:
 a.
 
@@ -1270,23 +1275,21 @@ oder Baulinie erfasst ist.
 dung dieses Gesetzes und seiner Ausführungsbestimmungen die Rechtsmittel des
 eidgenössischen und des kantonalen Rechts zu ergreifen.
 
-3. Abschnitt: Projektierungszonen96
-Art. 18n97
+3. Abschnitt: Projektierungszonen97
+Art. 18n98
 
-Festlegung98
+Festlegung99
 
 1 Das BAV kann von sich aus oder auf Antrag von Eisenbahnunternehmen, Kanton
 
 oder Gemeinde für genau bezeichnete Gebiete Projektierungszonen festlegen, um
-Grundstücke für künftige Eisenbahnbauten und -anlagen freizuhalten. Die beteiligten Bundesstellen, Kantone, Gemeinden sowie die betroffenen Grundeigentümer
-
-94
-
-95
+Grundstücke für künftige Eisenbahnbauten und -anlagen freizuhalten. Die beteilig95
 
 96
+
 97
 98
+99
 
 18
 
@@ -1305,14 +1308,15 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
+ten Bundesstellen, Kantone, Gemeinden sowie die betroffenen Grundeigentümer
 sind anzuhören. Die Anhörung der Gemeinden und der betroffenen Grundeigentümer ist Sache der Kantone.
 2 Verfügungen über die Errichtung von Projektierungszonen sind unter Angabe der
 
 Beschwerdefrist in den betreffenden Gemeinden zu veröffentlichen. Beschwerden
 haben keine aufschiebende Wirkung.
-Art. 18o99
+Art. 18o100
 
 Wirkung
 
@@ -1325,8 +1329,8 @@ wenn der Eigentümer auf jede spätere Entschädigung des entstandenen Mehrwerte
 verzichtet.
 2 In den festgelegten oder vorgesehenen Projektierungszonen dürfen vorbereitende
 
-Handlungen vorgenommen werden. Artikel 15 des EntG100 gilt sinngemäss.
-Art. 18p101
+Handlungen vorgenommen werden. Artikel 15 des EntG101 gilt sinngemäss.
+Art. 18p102
 
 Aufhebung
 
@@ -1341,12 +1345,12 @@ Eisenbahnunternehmen, Kanton oder Gemeinde auf, wenn feststeht, dass die geplant
 
 Beschwerdefrist in den betroffenen Gemeinden zu veröffentlichen.
 
-99
+100
 
 Ursprünglich Art. 18c. Eingefügt durch Ziff. I des BG vom 8. Okt. 1982, in Kraft seit
 1. Jan. 1985 (AS 1984 1429; BBl 1981 I 325).
-100 SR 711
-101 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
+101 SR 711
+102 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 
@@ -1356,10 +1360,10 @@ BBl 1998 2591).
 
 Eisenbahnen
 
-4. Abschnitt: Baulinien102
-Art. 18q103
+4. Abschnitt: Baulinien103
+Art. 18q104
 
-Festlegung104
+Festlegung105
 
 1 Das BAV kann Baulinien zur Sicherung bestehender oder künftiger Eisenbahnbau-
 
@@ -1371,9 +1375,9 @@ dem Umweltschutz Rechnung tragen. Sie können vertikal begrenzt werden.
 3 Verfügungen über die Festlegung von Baulinien sind unter Angabe der Beschwer-
 
 defrist in den betreffenden Gemeinden zu veröffentlichen.
-Art. 18r105
+Art. 18r106
 
-Wirkung106
+Wirkung107
 
 1 Zwischen Baulinien sowie zwischen Baulinie und Eisenbahnanlage dürfen keine
 
@@ -1384,8 +1388,8 @@ Eigentümer auf jede spätere Entschädigung des entstandenen Mehrwertes verzich
 2 Innerhalb
 
 der festgelegten oder vorgesehenen Baulinien dürfen vorbereitende
-Handlungen vorgenommen werden. Artikel 15 des EntG107 gilt sinngemäss.
-Art. 18s108
+Handlungen vorgenommen werden. Artikel 15 des EntG108 gilt sinngemäss.
+Art. 18s109
 
 Aufhebung
 
@@ -1398,14 +1402,14 @@ defrist in den betreffenden Gemeinden zu veröffentlichen.
 3 Ist eine Entschädigung geleistet worden, so gelten sinngemäss die Grundsätze über
 
 die ungerechtfertigte Bereicherung. Bei Handänderungen wird der neue Eigentümer
-102
 103
 104
 105
 106
-
 107
+
 108
+109
 
 20
 
@@ -1425,11 +1429,11 @@ Ursprünglich Art. 18g. Eingefügt durch Ziff. I des BG vom 8. Okt. 1982, in Kra
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 rückerstattungspflichtig. Bei Streitigkeiten entscheidet die Schätzungskommission.
-…109
-Art. 18t110
+…110
+Art. 18t111
 
 Vorbehalt kantonalen Rechts
 
@@ -1437,10 +1441,10 @@ Im Einvernehmen mit dem BAV können neben Baulinien im Sinne dieses Gesetzes
 auch solche nach kantonalem Recht festgelegt werden, wenn sie weitergehende
 Rechtswirkungen entfalten.
 
-5. Abschnitt: Entschädigung für Eigentumsbeschränkungen111
-Art. 18u112
+5. Abschnitt: Entschädigung für Eigentumsbeschränkungen112
+Art. 18u113
 
-…113
+…114
 
 1 Kommen Eigentumsbeschränkungen nach den Artikeln 18n–18t einer Enteignung
 
@@ -1452,7 +1456,7 @@ fehlt, derjenige, der die Eigentumsbeschränkung erwirkt.
 
 3 Der Betroffene hat seine Ansprüche innerhalb von zehn Jahren nach Wirksam-
 
-werden der Eigentumsbeschränkung schriftlich dem Eisenbahnunternehmen anzumelden. Werden die Ansprüche ganz oder teilweise bestritten, so ist nach den Artikeln 57–75 EntG114 vorzugehen.
+werden der Eigentumsbeschränkung schriftlich dem Eisenbahnunternehmen anzumelden. Werden die Ansprüche ganz oder teilweise bestritten, so ist nach den Artikeln 57–75 EntG115 vorzugehen.
 4 In diesem Verfahren werden nur angemeldete Forderungen behandelt. Nachträg-
 
 liche Einsprachen gegen die Beschränkung des Grundeigentums sowie Begehren um
@@ -1461,13 +1465,13 @@ liche Einsprachen gegen die Beschränkung des Grundeigentums sowie Begehren um
 
 Entschädigung wird vom Zeitpunkt an verzinst, in dem die Eigentumsbeschränkung wirksam wird.
 
-109
 110
 111
 112
-
 113
+
 114
+115
 
 Satz aufgehoben durch Anhang Ziff. 75 des Verwaltungsgerichtsgesetzes vom
 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
@@ -1488,10 +1492,10 @@ SR 711
 
 Eisenbahnen
 
-6. Abschnitt: Landumlegung115
-Art. 18v116
+6. Abschnitt: Landumlegung116
+Art. 18v117
 
-…117
+…118
 
 1 Besteht die Möglichkeit, die für ein Vorhaben erforderlichen dinglichen Rechte
 
@@ -1535,24 +1539,24 @@ den Eisenbahnbau beschränkt werden.
 
 die Landumlegung nur wegen des Eisenbahnbaus nötig, so trägt das Eisenbahnunternehmen sämtliche Kosten.
 
-115
+116
 
 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-116 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
+117 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
 Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-117 Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
+118 Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
 mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 22
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-7. Abschnitt: Sicherheit118
-Art. 18w119
+7. Abschnitt: Sicherheit119
+Art. 18w120
 
 Betriebsbewilligung
 
@@ -1566,7 +1570,7 @@ heitsnachweis erbracht hat und das Vorhaben den massgebenden Vorschriften entspr
 
 das nötige Personal und Material sowie die erforderlichen Unterlagen kostenlos zur
 Verfügung; es erteilt die notwendigen Auskünfte.
-Art. 18x120
+Art. 18x121
 
 Typenzulassung
 
@@ -1596,14 +1600,14 @@ Das Eisenbahnunternehmen hat für schädigende Eingriffe in fremde Rechte nach
 Massgabe der Bundesgesetzgebung über die Enteignung Ersatz zu leisten, sofern der
 Eingriff nicht gemäss Nachbarrecht oder anderen gesetzlichen Vorschriften geduldet
 
-118
+119
 
 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-119 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Fassung gemäss
+120 Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Fassung gemäss
 Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit 1. Jan. 2010
 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-120 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+121 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 23
@@ -1621,17 +1625,17 @@ Beschränkungen im Interesse der Sicherheit der Eisenbahn
 1 Wird die Sicherheit der Eisenbahn durch Arbeiten, Anlagen, Bäume oder Unter-
 
 nehmen Dritter beeinträchtigt, so ist auf Begehren des Eisenbahnunternehmens
-Abhilfe zu schaffen.121 Ist eine Verständigung darüber unter den Beteiligten nicht
+Abhilfe zu schaffen.122 Ist eine Verständigung darüber unter den Beteiligten nicht
 möglich, so bestimmt auf Antrag des Eisenbahnunternehmens nach Anhörung der
 Beteiligten das BAV die zu treffenden Massnahmen. Inzwischen sind alle die Sicherheit der Eisenbahn beeinträchtigenden Einwirkungen zu unterlassen. In besonders dringlichen Fällen kann das Eisenbahnunternehmen die zur Abwendung der
-Gefahr notwendigen Massnahmen selbst treffen.122
+Gefahr notwendigen Massnahmen selbst treffen.123
 2 Bestanden die Anlagen und Unternehmen Dritter schon vor Inkrafttreten dieses
 
 Gesetzes oder vor Erstellung der Eisenbahnanlagen, so richtet sich der Entschädigungsanspruch des Betroffenen gegen das Eisenbahnunternehmen nach der Bundesgesetzgebung über die Enteignung. Für nach diesem Zeitpunkt erstellte Anlagen
 oder eröffnete Unternehmen Dritter hat der Inhaber der Anlage oder des Unternehmens die Kosten der Massnahmen nach Absatz 1 zu tragen; ferner steht ihm kein
 Anspruch auf Entschädigung zu. Die Kosten für Massnahmen nach Absatz 1 gegen
 Beeinträchtigungen durch Bäume trägt das Eisenbahnunternehmen, sofern es nicht
-nachweist, dass sich der verantwortliche Dritte schuldhaft verhalten hat.123
+nachweist, dass sich der verantwortliche Dritte schuldhaft verhalten hat.124
 Art. 22
 
 Signal- und Fernmeldeanlagen
@@ -1639,19 +1643,25 @@ Signal- und Fernmeldeanlagen
 Die Eisenbahnunternehmen dürfen die für ihren Dienst notwendigen elektrischen
 und radioelektrischen Anlagen und Geräte erstellen und betreiben. Das UVEK
 bezeichnet sie und ordnet ihren Verwendungsbereich. Fernmeldeanlagen unterliegen
-in allen Fällen der Plangenehmigung nach den Artikeln 18–18i.124
-Art. 23125
+in allen Fällen der Plangenehmigung nach den Artikeln 18–18i.125
+Art. 23126
 
 Benützungsvorschriften
 
-Das Eisenbahnunternehmen kann Vorschriften über die Benützung des Bahnhofgebiets erlassen, um den ordnungsgemässen Betrieb zu gewährleisten.
+1 Die
 
-121
+Infrastrukturbetreiberinnen können Vorschriften über die Benützung ihrer
+Anlagen erlassen, soweit diese Vorschriften für den sicheren und reibungslosen
+Betrieb erforderlich sind.
+
+2 Sie können zur Umsetzung der Benützungsvorschriften Verfügungen erlassen.
+3 Sie veröffentlichen die Benützungsvorschriften.
 122
 123
 124
-
 125
+
+126
 
 24
 
@@ -1664,14 +1674,14 @@ in Kraft seit 1. Jan. 1993 (AS 1992 2521; BBl 1988 III 173).
 Fassung des Satzes gemäss Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination
 und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
 (AS 1999 3071; BBl 1998 2591).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-7a. Abschnitt:126
+7a. Abschnitt:127
 Interoperabilität mit dem europäischen Eisenbahnsystem
 Art. 23a
 
@@ -1689,7 +1699,7 @@ spurigen Strecken und der Fahrzeuge, die auf diesen Strecken eingesetzt werden.
 2 Der Bundesrat kann bestimmte Strecken und die darauf eingesetzten Fahrzeuge
 
 von den Bestimmungen dieses Abschnitts ganz oder teilweise ausnehmen.
-Art. 23c127
+Art. 23c128
 
 Teilsysteme
 
@@ -1723,10 +1733,10 @@ eine neue Betriebsbewilligung erteilt hat.
 
 Inbetriebnahme eine neue Betriebsbewilligung erforderlich ist.
 
-126
+127
 
 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-127 Siehe auch die UeB Änd. 16.3. 2012 am Schluss dieses Textes.
+128 Siehe auch die UeB Änd. 16.3. 2012 am Schluss dieses Textes.
 
 25
 
@@ -1774,8 +1784,7 @@ schen Ausführungsbestimmungen und technischen Normen erstellt oder hergestellt,
 so wird vermutet, dass die grundlegenden Anforderungen erfüllt werden.
 2 Wer Teilsysteme in Betrieb nehmen will oder Interoperabilitätskomponenten in
 Verkehr bringt, die den technischen Ausführungsbestimmungen oder technischen
-Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden
-Anforderungen auf andere Weise erfüllt werden.
+Normen nicht entsprechen, muss nachweisen können, dass die grundlegenden Anforderungen auf andere Weise erfüllt werden.
 
 Art. 23h
 
@@ -1804,7 +1813,7 @@ Muster erheben;
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 c.
 
@@ -1824,7 +1833,7 @@ verlangen, dass Unterlagen oder Auskünfte in einer der Amtssprachen abgefasst w
 über die Einfuhr genau bezeichneter Interoperabilitätskomponenten verlangen.
 4 Die übrigen Befugnisse des BAV richten sich nach Artikel 10 Absätze 2–6 des
 
-Bundesgesetzes vom 12. Juni 2009128 über die Produktesicherheit.
+Bundesgesetzes vom 12. Juni 2009129 über die Produktesicherheit.
 Art. 23j
 
 Konformitätsbewertung
@@ -1859,7 +1868,7 @@ Datenbearbeitung
 
 Das BAV ist befugt, die für die Interoperabilität erforderlichen Daten bei den Eisenbahnunternehmen zu erheben, diese Daten zu bearbeiten und sie zu veröffentlichen.
 
-128
+129
 
 SR 930.11
 
@@ -1870,15 +1879,15 @@ SR 930.11
 Eisenbahnen
 
 8. Abschnitt:
-Kreuzungen zwischen öffentlichen Strassen und Bahnen129
+Kreuzungen zwischen öffentlichen Strassen und Bahnen130
 Art. 24
 
-Genehmigung130
+Genehmigung131
 
 1 Neue Kreuzungen sowie die Änderung oder Verlegung bestehender Kreuzungen
 
 zwischen Eisenbahnen und öffentlichen oder privaten Strassen und Wegen bedürfen
-der Genehmigung des BAV. Die Artikel 18–18i und 18m sind anwendbar.131
+der Genehmigung des BAV. Die Artikel 18–18i und 18m sind anwendbar.132
 2 Kreuzungen mit öffentlichen, dem Gemeingebrauch gewidmeten Strassen sind zu
 
 genehmigen, wenn während und nach ihrer Erstellung durch die nötigen Sicherheitsvorkehren und -einrichtungen der unbehinderte Betrieb der Eisenbahn gewährleistet bleibt und ein geplanter Ausbau der Eisenbahnanlagen nicht beeinträchtigt
@@ -1888,7 +1897,7 @@ wird.
 führung zu erstellen. Auf Antrag der beteiligten Behörden hat das BAV im Plangenehmigungsverfahren Sachverständige des Strassenbaues und -verkehrs anzuhören.
 Art. 25
 
-Kosten132
+Kosten133
 
 1 Muss ein neues, dem öffentlichen Verkehr dienendes Bahngeleise eine öffentliche
 
@@ -1898,7 +1907,7 @@ Strasse oder eine neue öffentliche Strasse die Eisenbahn kreuzen, so trägt der
 zungsstelle ist unentgeltlich.
 Art. 26
 
-Änderung bestehender Kreuzungen133
+Änderung bestehender Kreuzungen134
 
 1 Muss ein Niveauübergang durch eine Über- oder Unterführung ersetzt oder infolge
 
@@ -1906,12 +1915,12 @@ Verlegung der Strasse aufgehoben werden, so trägt die Kosten aller Änderungen 
 der Bahn- und Strassenanlage:
 a.
 
-129
 130
 131
-
 132
+
 133
+134
 
 28
 
@@ -1931,11 +1940,11 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 b.
 
-der Strasseneigentümer, wenn die Änderung vorwiegend durch die Bedürfnisse des Strassenverkehrs bedingt ist.134
+der Strasseneigentümer, wenn die Änderung vorwiegend durch die Bedürfnisse des Strassenverkehrs bedingt ist.135
 
 2 Bei allen andern Änderungen einer Kreuzung einschliesslich der Anpassung und
 
@@ -1958,7 +1967,7 @@ Ausbaues ihrer eigenen Anlage besondere Begehren, so hat sie die daraus an der
 Kreuzungsstelle entstehenden Mehrkosten allein zu tragen.
 Art. 28
 
-Neue private Strassen135
+Neue private Strassen136
 
 Artikel 25 findet entsprechende Anwendung auf die Kreuzung einer Eisenbahn
 durch eine neue private Strasse. Das Eisenbahnunternehmen kann für die Kosten
@@ -1984,11 +1993,11 @@ Kreuzungen mit andern Anlagen
 
 bahn und öffentlichen oder privaten Gewässern, Transmissionen, Transportseilanlagen, Leitungen und ähnliche Anlagen.
 
-134
+135
 
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-135 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+136 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 29
@@ -2015,7 +2024,7 @@ Abweichende Kostenregelung
 Die Artikel 25–31 finden insoweit keine Anwendung, als zwischen den Beteiligten
 abweichende Vereinbarungen über die Kosten bestehen oder getroffen werden.
 
-8a. Abschnitt:136 Vorhaltekosten der Wehrdienste
+8a. Abschnitt:137 Vorhaltekosten der Wehrdienste
 Art. 32a
 1 Die Infrastrukturbetreiberinnen beteiligen sich an den Vorhaltekosten der Wehr-
 
@@ -2027,8 +2036,8 @@ erbringung und Kostentragung.
 
 dienste auf Einsätze umfassen kann und wie die Vorhaltekosten zu berechnen sind.
 
-9. Abschnitt: Zusammenarbeit zwischen den Bahnen137
-Art. 33138
+9. Abschnitt: Zusammenarbeit zwischen den Bahnen138
+Art. 33139
 
 Knotenbahnhöfe
 
@@ -2038,20 +2047,20 @@ Infrastrukturen gleicher Spurweite und gleicher technischer Normalien
 verschiedener Eisenbahnunternehmen aufeinander, so vereinbaren diese, wer den
 Knoten erstellt und betreibt.
 
-136
+137
 
 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-137 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+138 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-138 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+139 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 30
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 2 Die Eigentums- und Betriebsgrenze zwischen den Infrastrukturen der zwei Unter-
 
@@ -2061,10 +2070,10 @@ Unternehmen legen sie so fest, dass eine eindeutige Abgrenzung der Verantwortlic
 
 Infrastruktur nicht schlechter gestellt werden als der Verkehr von und nach der
 eigenen Infrastruktur.
-4 Die Unternehmen regeln die gegenseitige Leistungserbringung beim Betrieb des
+4 Streitigkeiten zwischen Mietern von Räumen für Nebenbetriebe und den Eisen-
 
-Knotens und anschliessender Strecken schriftlich in einer Vereinbarung.
-Art. 34139
+bahnunternehmen beurteilt das Zivilgericht.140
+Art. 34141
 
 Technischer und betrieblicher Anschluss
 
@@ -2088,13 +2097,13 @@ bei unterschiedlicher Spurweite Anschlüsse zu Umladeanlagen oder Rollbockgruben
 2 Die Unternehmen regeln die gemeinsame Benützung von Bauten, Anlagen und
 
 Einrichtungen und die gegenseitige Leistungserbringung, soweit diese nicht Gegenstand des Netzzugangs sind, schriftlich in einer Vereinbarung.
-Art. 35140
+Art. 35142
 
 Anschluss anderer öffentlicher Transportunternehmen
 
 Artikel 34 Absatz 1 Buchstabe a und Absatz 2 gilt sinngemäss für den Anschluss
 zwischen Eisenbahnen und anderen öffentlichen Transportunternehmen.
-Art. 36141
+Art. 36143
 
 Wahrnehmung übergeordneter Aufgaben
 
@@ -2104,17 +2113,16 @@ oder der Infrastrukturentwicklung, so regelt es mit allen betroffenen Unternehme
 die eine Eisenbahninfrastruktur betreiben, schriftlich die Aufgaben, die Mitsprache
 und die Kostenteilung. Können sich die Unternehmen nicht einigen, so entscheidet
 das BAV.
-2 Ist bei Entwicklungsarbeiten einschliesslich der Festlegung von Standards der
-Einbezug von Eisenbahnverkehrsunternehmen erforderlich, so sind alle betroffenen
-Unternehmen diskriminierungsfrei einzubeziehen.
 
-139
+140
 
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-140 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 141 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+142 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+143 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 31
@@ -2123,12 +2131,16 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 Eisenbahnen
 
-Art. 37142
+2 Ist bei Entwicklungsarbeiten einschliesslich der Festlegung von Standards der
+Einbezug von Eisenbahnverkehrsunternehmen erforderlich, so sind alle betroffenen
+Unternehmen diskriminierungsfrei einzubeziehen.
 
-10. Abschnitt: Betriebsunterbruch143
-Art. 38144
+Art. 37144
 
-…145
+10. Abschnitt: Betriebsunterbruch145
+Art. 38146
+
+…147
 
 1 Das Unternehmen, welches einen Betriebsunterbruch verursacht oder feststellt, ist
 
@@ -2142,8 +2154,8 @@ zu führen haben, brauchen keine Ersatzbeförderung einzurichten. Dasselbe gilt
 während der Einstellung des Betriebes zwecks Durchführung der vorgeschriebenen
 Revisionsarbeiten an den Anlagen.
 
-11. Abschnitt: Nebenbetriebe146
-Art. 39147
+11. Abschnitt: Nebenbetriebe148
+Art. 39149
 1 Das
 
 Eisenbahnunternehmen, das die Infrastruktur betreibt, ist befugt, auf dem
@@ -2157,16 +2169,12 @@ Nebenbetriebe zu kommerziellen Zwecken einzurichten.
 
 finden die Vorschriften von Kantonen und Gemeinden über die Öffnungs- und
 Schliessungszeiten keine Anwendung. Hingegen unterstehen diese Betriebe den
-übrigen Vorschriften über die Gewerbe-, Gesundheits- und Wirtschaftspolizei sowie
-den von den zuständigen Behörden für verbindlich erklärten Regelungen über das
-Arbeitsverhältnis.
-
-142
-143
 144
 145
 146
 147
+148
+149
 
 32
 
@@ -2185,17 +2193,24 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-12. Abschnitt: Zuständigkeit des BAV bei Streitigkeiten148
-Art. 40149
+übrigen Vorschriften über die Gewerbe-, Gesundheits- und Wirtschaftspolizei sowie
+den von den zuständigen Behörden für verbindlich erklärten Regelungen über das
+Arbeitsverhältnis.
+4 Streitigkeiten zwischen Mietern von Räumen für Nebenbetriebe und den Eisen-
 
-... 150
+bahnunternehmen beurteilt das Zivilgericht.150
 
-1 Das BAV entscheidet nach Anhörung der Beteiligten über Streitigkeiten betreffend:151
+12. Abschnitt: Zuständigkeit des BAV bei Streitigkeiten151
+Art. 40152
 
-a.152 die Bedürfnisse des Eisenbahnbaues und -betriebes (Art. 18 und 18m);
-b.153 die zur Sicherheit des Baues und Betriebes der Eisenbahn sowie zum Schutz
+…153
+
+1 Das BAV entscheidet nach Anhörung der Beteiligten über Streitigkeiten betreffend:154
+
+a.155 die Bedürfnisse des Eisenbahnbaues und -betriebes (Art. 18 und 18m);
+b.156 die zur Sicherheit des Baues und Betriebes der Eisenbahn sowie zum Schutz
 von Personen und Sachen zu treffenden Massnahmen (Art. 19 Abs. 1, 21
 Abs. 1, 24, 30, 31 Abs. 1 und 32a);
 c.
@@ -2203,7 +2218,7 @@ c.
 die Erstellung und den Betrieb elektrischer und radioelektrischer Signal- und
 Fernmeldeanlagen (Art. 22);
 
-d.154 die Verweigerung oder Erschwerung des Anschlusses (Art. 33–35);
+d.157 die Verweigerung oder Erschwerung des Anschlusses (Art. 33–35);
 e.
 
 das Bedürfnis zur Einrichtung von Nebenbetrieben und deren Öffnungs- und
@@ -2212,19 +2227,22 @@ Schliessungszeiten (Art. 39).
 2 Es entscheidet auch über die aus den Bestimmungen dieses Kapitels erwachsenden
 
 Streitigkeiten über Kosten und deren Verteilung sowie über Vergütungen (Art. 19
-Abs. 2, 21 Abs. 2 und 25–35).155
+Abs. 2, 21 Abs. 2 und 25–35).158
 
-148
-
-149
 150
 151
-152
 
+152
 153
 154
 155
 
+156
+157
+158
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009
 5597; BBl 2005 2415, 2007 2681). Fassung gemäss Ziff. I 4 des BG vom 16. März 2012
 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619,
@@ -2250,8 +2268,8 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 Eisenbahnen
 
-12a. Abschnitt: Schiedskommission156
-Art. 40a157
+12a. Abschnitt: Schiedskommission159
+Art. 40a160
 
 Organisation
 
@@ -2267,7 +2285,7 @@ eigenes Sekretariat.
 3 Sie erlässt ein Reglement über ihre Organisation und Geschäftsführung, das der
 
 Genehmigung des Bundesrates bedarf.
-Art. 40abis 158
+Art. 40abis 161
 
 Aufgaben
 
@@ -2283,26 +2301,26 @@ dass der Netzzugang verhindert oder nicht diskriminierungsfrei gewährt wird.
 4 Infrastrukturbetreiberinnen
 
 und Unternehmen mit Netzzugang sowie am Netzzugang beteiligte Dritte müssen der SKE alle für deren Abklärungen erforderlichen
-Auskünfte erteilen und die notwendigen Unterlagen vorlegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968159.
+Auskünfte erteilen und die notwendigen Unterlagen vorlegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968162.
 
-156
+159
 
 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-157 Eingefügt durch Ziff. I des BG vom 20. März 1998 (AS 1998 2835; BBl 1997 I 909).
+160 Eingefügt durch Ziff. I des BG vom 20. März 1998 (AS 1998 2835; BBl 1997 I 909).
 Fassung gemäss Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-158 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
+161 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-159 SR 172.021
+162 SR 172.021
 
 34
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-13. Abschnitt:160 Haftung161
+13. Abschnitt:163 Haftung164
 Art. 40b
 
 Grundsätze
@@ -2313,17 +2331,17 @@ rakteristischen Risiken, die mit dem Betrieb der Eisenbahn verbunden sind, dazu
 führen, dass ein Mensch getötet oder verletzt wird oder ein Sachschaden entsteht.
 2 Er haftet für Schäden:
 
-a.162 an Sachen in der Obhut der reisenden Person ausschliesslich nach dem Personenbeförderungsgesetz vom 20. März 2009163;
+a.165 an Sachen in der Obhut der reisenden Person ausschliesslich nach dem Personenbeförderungsgesetz vom 20. März 2009166;
 b.
 
 an beförderten Sachen ausschliesslich nach dem Gütertransportgesetz vom
-19. Dezember 2008164.
+19. Dezember 2008167.
 
 3 Soweit
 
 die Haftung nach Absatz 2 nicht im Personenbeförderungsgesetz vom
 20. März 2009 oder im Gütertransportgesetz vom 19. Dezember 2008 geregelt ist,
-gelten ausschliesslich die vertragsrechtlichen Bestimmungen des Obligationenrechts165.166
+gelten ausschliesslich die vertragsrechtlichen Bestimmungen des Obligationenrechts168.169
 
 Art. 40c
 
@@ -2356,13 +2374,13 @@ tur betreibt, wenn diese die Entstehung des Schadens mitverursacht hat.
 3 Ist das schädigende Eisenbahnunternehmen nicht bestimmbar, so haftet der Inhaber
 
 des Unternehmens, das die Infrastruktur betreibt.
-160
-161
-162
 163
 164
 165
 166
+167
+168
+169
 
 Fassung gemäss Ziff. I 1 des BG vom 19. Dez. 2008 (Änderungen des Transportrechts),
 in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
@@ -2396,9 +2414,9 @@ Art. 40f
 Anwendbarkeit des Obligationenrechts
 
 Soweit dieses Gesetz nichts anderes vorsieht, richtet sich die Haftung nach den
-Bestimmungen des Obligationenrechts167 über die unerlaubten Handlungen.
+Bestimmungen des Obligationenrechts170 über die unerlaubten Handlungen.
 
-5. Kapitel: Besondere Leistungen für öffentliche Verwaltungen168
+5. Kapitel: Besondere Leistungen für öffentliche Verwaltungen171
 Art. 41
 
 Grundsatz
@@ -2409,14 +2427,14 @@ soweit dieses Gesetz nichts anderes bestimmt oder die Beteiligten nichts Abweich
 zu vergüten.
 Art. 42
 
-Landesverteidigung169
+Landesverteidigung172
 
 1 Auf Anordnung des Bundesrates sind Eisenbahnanlagen und Einrichtungen sowie
 
 Fahrzeuge und deren Bestand entsprechend den Bedürfnissen der militärischen und
 wirtschaftlichen Landesverteidigung zu erstellen, zu ergänzen und bereitzuhalten.
 Artikel 18 findet Anwendung.
-2 Der Bund trägt die dadurch bedingten Kosten.170
+2 Der Bund trägt die dadurch bedingten Kosten.173
 
 Art. 43
 
@@ -2426,26 +2444,26 @@ Militärtransporte
 
 tet, die von den zuständigen militärischen Stellen angeordneten Transporte für die
 Armee und die Militärverwaltung auszuführen. Vorbehalten bleiben die vom Bundesrat verfügten Ausnahmen und Einschränkungen.
-2 …171
+2 …174
 
-167
-168
+170
+171
 
 SR 220
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-169 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+172 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-170 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+173 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-171 Aufgehoben durch Art. 53 Ziff. 4 des BG vom 4. Okt. 1985 über den Transport im
+174 Aufgehoben durch Art. 53 Ziff. 4 des BG vom 4. Okt. 1985 über den Transport im
 öffentlichen Verkehr, mit Wirkung seit 1. Jan. 1987 (AS 1986 1974; BBl 1983 II 167).
 
 36
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
 3 Müssen bei Militärtransporten ausserordentliche Sicherheitsmassnahmen getroffen
 werden, so gehen deren Kosten zu Lasten des Bundes.
@@ -2460,15 +2478,15 @@ erwachsenden Schäden, wenn weder das Unternehmen noch sein Personal ein Verschu
 2 Der Bund haftet den Eisenbahnunternehmen nach den Grundsätzen des Zivilrechts
 
 für die ihnen aus Erstellung, Bestand und Bedienung militärischer Werke und Einrichtungen an und in der Nähe von Eisenbahnanlagen erwachsenden Schäden.
-Art. 45172
-Art. 46173
+Art. 45175
+Art. 46176
 Art. 47
 
 Öffentliches Gesundheitswesen
 
 Die Bundesgesetzgebung über den Schutz der Gesundheit von Menschen und Tieren, die Schädlingsbekämpfung und den Verkehr mit Waren bestimmt die zu ihrem
 Vollzug notwendigen Leistungen der Eisenbahnunternehmen. Die Eisenbahnunternehmen haben dafür Anspruch auf angemessene Vergütung.
-Art. 48174
+Art. 48177
 
 Streitigkeiten
 
@@ -2477,46 +2495,172 @@ Streitigkeiten
 
 Bundesrechtspflege Beschwerde geführt werden.
 
-6. Kapitel:175 Finanzierung der Infrastruktur176
-Art. 49
+5a. Kapitel:178 Ausbau der Infrastruktur
+Art. 48a
 
-Grundsätze
+Ziele
 
-1 Bund und Kantone finanzieren gemeinsam die Eisenbahninfrastruktur.177
+Der Ausbau der Infrastruktur hat folgende Ziele:
+a.
 
-172
-173
-174
+Personenverkehr:
+1. Verbesserung der Verbindungen mit europäischen Metropolitanräumen,
+
 175
-176
-177
 
 Aufgehoben durch Ziff. I des BG vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
 (AS 1998 2835; BBl 1997 I 909).
-Aufgehoben durch Anhang Ziff. 15 des Zollgesetzes vom 18. März 2005, mit Wirkung
+176 Aufgehoben durch Anhang Ziff. 15 des Zollgesetzes vom 18. März 2005, mit Wirkung
 seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-Fassung gemäss Anhang Ziff. 75 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+177 Fassung gemäss Anhang Ziff. 75 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 3680; BBl 1994 I 497).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+178 Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
 
 37
+
+742.101
+2.
+3.
+4.
+5.
+b.
+
+Eisenbahnen
+
+Verbesserung der Verbindungen zwischen den schweizerischen Metropolitanräumen und innerhalb derselben,
+Verbesserung der Verbindungen im schweizerischen Städtenetz und mit
+den Zentren der Metropolitanräume,
+Ausbau des Regional- und des Agglomerationsverkehrs,
+Verbesserung der Erschliessung der Berggebiete und der Tourismusregionen;
+
+Güterverkehr:
+1. Verlagerung des alpenquerenden Schwerverkehrs,
+2. Verbesserungen für den Binnen-, Import- und Exportverkehr,
+3. Verbesserung der Trassenverfügbarkeit.
+
+Art. 48b
+
+Strategisches Entwicklungsprogramm
+
+1 Die Infrastruktur wird im Rahmen eines strategischen Entwicklungsprogramms
+
+schrittweise ausgebaut.
+2 Das
+
+strategische Entwicklungsprogramm wird vom Bund unter Einbezug der
+Kantone der jeweiligen Planungsregionen und der betroffenen Eisenbahnunternehmen periodisch nachgeführt.
+
+3 Der Bundesrat legt der Bundesversammlung alle vier Jahre einen Bericht zum
+
+Stand des Ausbaus, zu notwendigen Anpassungen des strategischen Entwicklungsprogramms und zum nächsten geplanten Ausbauschritt vor.
+Art. 48c
+
+Ausbauschritte
+
+1 Die Erlasse zu den einzelnen Ausbauschritten ergehen in der Form des Bundes-
+
+beschlusses. Die Bundesbeschlüsse unterstehen dem fakultativen Referendum.
+2 Den in den Ausbauschritten vorgesehenen Massnahmen liegen ein Bedarfsnach-
+
+weis und ein betriebs- und volkswirtschaftlich abgestütztes Angebotskonzept zugrunde.
+3 Der Bundesrat zeigt in den Botschaften zu den Ausbauschritten insbesondere die
+
+Folgekosten für das gesamte Eisenbahnsystem auf.
+4 Jeder Ausbauschritt bezweckt auch die Sicherstellung der Qualität des Angebots
+
+im bestehenden Fernverkehrsnetz und sieht die dafür erforderlichen Kredite vor.
+Art. 48d
+
+Planung der Ausbauschritte
+
+1 Das BAV leitet und koordiniert als Prozessführer die für die Ausbauschritte not-
+
+wendigen Planungen. Es berücksichtigt die regionalen Planungen der Kantone und
+bezieht die betroffenen Eisenbahnunternehmen mit ein.
+2 Die Kantone sind verantwortlich für die regionale Angebotsplanung. Sie organisie-
+
+ren sich in geeigneten Planungsregionen. Die betroffenen Eisenbahnunternehmen
+werden in geeigneter Weise einbezogen.
+
+38
+
+742.101
+
+Eisenbahngesetz
+
+Art. 48e
+
+Projektierung und Ausführung der Massnahmen
+
+1 Die Eisenbahnunternehmen oder die mit der Realisierung der Massnahmen betrau-
+
+ten Dritten (Erstellergesellschaften) projektieren die Massnahmen für den Ausbau
+der Infrastruktur, koordinieren sie mit den Bedürfnissen des Substanzerhalts und
+führen sie aus.
+2 Dabei berücksichtigen sie nach dem Grundsatz einer betriebs- und volkswirtschaft-
+
+lichen Optimierung laufend den bahntechnologischen Fortschritt, organisatorische
+Verbesserungen sowie die Entwicklung im Personen- und Güterverkehr.
+Art. 48f
+
+Umsetzungsvereinbarungen
+
+1 Der Bund schliesst mit den Eisenbahnunternehmen oder Erstellergesellschaften
+
+Umsetzungsvereinbarungen über die Ausbaumassnahmen ab. Darin werden die
+Massnahmen für die einzelnen Strecken und Knoten, die Leistungen, Kosten und
+Termine, die Gewährung der Mittel sowie die Organisation im Einzelnen festgelegt.
+2 Sind mit den Massnahmen zusammenhängende untergeordnete Arbeiten für den
+
+Substanzerhalt notwendig, so werden diese ebenfalls in den Umsetzungsvereinbarungen festgelegt.
+3 Die Vereinbarungen werden durch das UVEK abgeschlossen. Geringfügige An-
+
+passungen, insbesondere solche technischer oder organisatorischer Natur, können
+vom BAV vereinbart werden.
+
+6. Kapitel:179 Finanzierung der Infrastruktur180
+1. Abschnitt: Im Allgemeinen181
+Art. 49182
+
+Grundsätze
+
+1 Der Bund trägt unter Vorbehalt von Artikel 9b die Hauptlast der Finanzierung der
+
+Infrastruktur.
+2 Die Kantone finanzieren die Infrastruktur mit.
+3 Keine
+
+Bundesleistungen nach diesem Gesetz, ausgenommen Leistungen nach
+Artikel 59, werden ausgerichtet für Strecken:
+a.
+
+für die Feinerschliessung;
+
+179
+
+Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 3680; BBl 1994 I 497).
+180 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+181 Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651;
+BBl 2012 1577).
+182 Fassung gemäss Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+
+39
 
 742.101
 
 Eisenbahnen
 
-2 Strecken, die ausschliesslich Angeboten des Orts- oder Ausflugsverkehrs dienen,
+b.
 
-sind von Bundesleistungen ausgeschlossen.178
-3 Der Bund finanziert die Strecken von nationaler Bedeutung allein.179
-4 Nicht reinvestierbare Abschreibungsmittel können für die Rückzahlung von bedingt rückzahlbaren Darlehen verwendet werden.180
+die keine ganzjährig bewohnten Ortschaften erschliessen;
 
-Art. 50181
+c.
+
+die keine erheblichen Güteraufkommen erschliessen.
+
+Art. 50183
 
 Voraussetzungen
 
@@ -2538,26 +2682,21 @@ die mindestens den regionalen Personenverkehr sowie die Eisenbahninfrastruktur, 
 
 Bund kann Erleichterungen gewähren für ausländische Unternehmen mit
 geringem Streckenanteil in der Schweiz.
-Art. 51182
+Art. 51184
 
-Leistungsangebot und Bestellverfahren
+Leistungsvereinbarungen
 
-1 Der Bund, die beteiligten Kantone und die Eisenbahnunternehmen legen aufgrund
+1 Der Bund, vertreten durch das BAV, und die Eisenbahnunternehmen schliessen für
 
-von Planrechnungen der Unternehmen die von der Sparte Infrastruktur zu erbringenden Leistungen und die dafür vorgesehenen Abgeltungen im Voraus in einer
-Vereinbarung verbindlich fest.
-2 Die Abgeltungen dienen in erster Linie dazu, die Infrastruktur in gutem Zustand zu
+jeweils vier Jahre Leistungsvereinbarungen ab. Darin legen sie aufgrund der verkehrspolitischen Prioritäten des Bundes und von Planrechnungen der Unternehmen
+die von der Sparte Infrastruktur zu erbringenden Leistungen und die dafür vorgesehenen Abgeltungen und Darlehen im Voraus fest.
+2 Sind mit dem Substanzerhalt untergeordnete Ausbaumassnahmen notwendig, so
 
-erhalten und sie den Erfordernissen des Verkehrs und dem Stand der Technik anzupassen. Weiter werden insbesondere in Betracht gezogen:
+werden diese ebenfalls in der Leistungsvereinbarung festgelegt.
+3 Die Abgeltungen und Darlehen dienen in erster Linie dazu, die Infrastruktur in
 
-178
-179
-180
-181
-182
-
-38
-
+gutem Zustand zu erhalten und sie den Erfordernissen des Verkehrs und dem Stand
+der Technik anzupassen. Dabei berücksichtigt werden insbesondere:
 a.
 
 eine angemessene Grunderschliessung;
@@ -2568,149 +2707,238 @@ Anliegen der Regionalpolitik, insbesondere die Bedürfnisse der wirtschaftlichen
 
 c.
 
-Anliegen der Raumordnungspolitik;
+Anliegen der Raumordnungspolitik und der Agglomerationspolitik;
 
 d.
 
-Anliegen des Umweltschutzes;
+Anliegen des Umweltschutzes.
 
-e.
+Art. 51a185
 
-Anliegen der Behinderten.
+Streitigkeiten über Leistungsvereinbarungen
+
+1 Können sich das BAV und die Eisenbahnunternehmen nicht auf den Abschluss
+
+oder die Anwendung einer Leistungsvereinbarung einigen, so entscheidet das
+UVEK.
+183
 
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2005, in Kraft seit 1. Jan. 2005
-(AS 2005 4775; BBl 2004 5313).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+184 Fassung gemäss Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+185 Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+
+40
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-3 Mit dem Abschluss der Vereinbarung entsteht für die beteiligten Eisenbahnunter-
+2 Gegen die Verfügung des UVEK kann nach den allgemeinen Bestimmungen über
 
-nehmen gegenüber jedem Besteller (Bund, Kantone, Dritte) je ein selbständiger
-Rechtsanspruch auf die Abgeltung.
-4 Können sich Bundesbehörden, Kantone und Eisenbahnunternehmen bei der Aus-
-
-handlung oder Anwendung einer Vereinbarung über die Abgeltung nach Artikel 49
-Absatz 1 nicht einigen, so entscheidet das BAV unter Berücksichtigung der Grundsätze von Absatz 2.
-5 Gegen die Verfügung des BAV kann nach den allgemeinen Bestimmungen über
-
-die Bundesrechtspflege Beschwerde geführt werden.
-6 Der Beschwerdeführer kann rügen:
-
+die Bundesrechtspflege Beschwerde geführt werden. Gerügt werden kann:
 a.
 
-die Verletzung von Bundesrecht einschliesslich Überschreitung oder Missbrauch des Ermessens;
+die Verletzung von Bundesrecht, einschliesslich Überschreitung oder Missbrauch des Ermessens;
 
 b.
 
 die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
 
-Art. 52183
+3 Beschwerden gegen Entscheide des UVEK haben keine aufschiebende Wirkung.
 
-Kürzung der Abgeltung
+Art. 51b186
 
-Verhält sich das Unternehmen unwirtschaftlich, so kann der Bund nach Anhören der
-Kantone die von ihm im Bestellverfahren geltend gemachte Abgeltung kürzen.
-Art. 53184
-Art. 54185
-Art. 55
-Aufgehoben
-Art. 56186
+Finanzierungsformen für den Betrieb und den Substanzerhalt
 
-Technische Verbesserungen
+1 Die geplanten ungedeckten Kosten für den Betrieb und den Substanzerhalt, ein-
 
-Will ein Transportunternehmen Anlagen oder Einrichtungen erstellen oder ergänzen
-oder Fahrzeuge anschaffen, um die Wirtschaftlichkeit, Leistungsfähigkeit oder
-Sicherheit des Betriebes wesentlich zu erhöhen, oder will das Unternehmen Massnahmen zugunsten Behinderter treffen, so kann der Bund Beiträge leisten sowie
-unverzinsliche Darlehen und verzinsliche Darlehen gewähren oder verbürgen.
+schliesslich der Abschreibungen und der nicht aktivierbaren Investitionskosten,
+werden mit Abgeltungen finanziert.
+2 Investitionen, die die Abschreibungen und Liquiditätsreserven übersteigen, werden
 
-183
+mit zinslosen und bedingt rückzahlbaren Darlehen finanziert. Übersteigen die Abschreibungen die Investitionen, so sind bestehende bedingt rückzahlbare Darlehen
+an den Bahninfrastrukturfonds nach dem Bahninfrastrukturfondsgesetz vom 21. Juni
+2013187 zurückzuzahlen oder mit anderen Leistungen des Fonds zu verrechnen.
+3 Die
 
-Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2835; BBl 1997 I 909).
-184 Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
+bedingt rückzahlbaren Darlehen des Bundes können unter Vorbehalt der
+notwendigen aktienrechtlichen Beschlüsse in Eigenkapital umgewandelt werden.
+Der Bund kann überdies auf die Rückzahlung von Darlehen verzichten, wenn auch
+der Kanton verzichtet oder um sich an notwendigen Bilanzsanierungen zu beteiligen.
+Art. 52188
+
+Wirtschaftliches Verhalten
+
+1 Die Eisenbahnunternehmen schliessen sich den Fachverbänden und Branchenorga-
+
+nisationen an, die geeignet sind, ihren Auftritt am Markt zu stärken.
+2 Der Bund kann die Eisenbahnunternehmen verpflichten, grössere Ausschreibungen
+
+gemeinsam durchzuführen.
+3 Verhält sich ein Eisenbahnunternehmen unwirtschaftlich, so kann der Bund nach
+
+Anhören der Kantone die von ihm im Bestellverfahren geltend gemachte Abgeltung
+kürzen.
+Art. 53189
+
+186
+
+Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+187 SR 742.140
+188 Fassung gemäss Ziff. I 3 des BG vom 19. Juni 2015 über das Konsolidierungs- und
+Aufgabenüberprüfungspaket 2014, in Kraft seit 1. Jan. 2016 (AS 2015 4747;
+BBl 2013 823, 2014 8345).
+189 Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
 mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-185 Aufgehoben durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-186 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 3680; BBl 1994 I 497).
 
-39
+41
 
 742.101
-Art. 57187
 
 Eisenbahnen
 
-Finanzielle Aufteilung
+Art. 54190
+Art. 55
+Aufgehoben
+Art. 56191
+Art. 57192
 
-1 Der Anteil des Bundes an den Abgeltungen und Darlehen für das durch Bund und
+Mitfinanzierung durch die Kantone
 
-Kantone gemeinsam bestellte Leistungsangebot in der Sparte Infrastruktur beträgt
-55 Prozent.
-2 Der Bundesrat legt mindestens alle vier Jahre die Anteile des Bundes und der
+1 Die Kantone leisten eine Einlage von 500 Mio. Franken pro Jahr an den Bahninfra-
 
-einzelnen Kantone an der Abgeltung und den Darlehen für das gemeinsam bestellte
-Leistungsangebot in der Sparte Infrastruktur fest. Er hört vorher die Kantone an und
-berücksichtigt ihre strukturellen Voraussetzungen.
-3 Sind an einer Linie mehrere Kantone beteiligt, so bemessen sich ihre Anteile,
+strukturfonds zur Finanzierung der Infrastrukturkosten.
+2 Der Beteiligungsschlüssel pro Kanton richtet sich nach den bestellten Personen-
 
-soweit keine andere Übereinkunft getroffen wird, nach der Zahl der Stationen und
-der Streckenlänge auf ihrem Gebiet.
-4 Die Kantone bestimmen, ob Gemeinden und andere Körperschaften an der Abgel-
+und Zugkilometern im Regionalverkehr gemäss dem interkantonalen Verteiler.
+3 Der Bundesrat regelt die Einzelheiten unter Anhörung der Kantone in einer Ver-
 
-tung beteiligt werden.
-5 Der Übergang des Eigentums oder Betriebs einer Strecke an ein anderes Unter-
+ordnung.
 
-nehmen hat keine Änderung der Anteile von Bund und Kantonen zur Folge.
-Art. 58188
+2. Abschnitt: Finanzierung des Ausbaus der Infrastruktur193
+Art. 58194 Verpflichtungskredite
+1 Die Bundesversammlung bewilligt mittels Bundesbeschluss die für die Ausbau-
 
-7. Kapitel: Hilfe bei grossen Naturschäden189
-Art. 59190
-Der Bund kann den von grossen Naturschäden betroffenen Eisenbahnunternehmen
-Finanzhilfen an die Kosten der Wiederherstellung oder des Ersatzes beschädigter
-oder zerstörter Anlagen sowie an die Kosten der Räumungsarbeiten gewähren.
-Art. 60 und 61191
-Art. 61a192
+schritte nach Artikel 48c notwendigen Verpflichtungskredite.
+2 Kommt es bei einzelnen Massnahmen zu Verzögerungen, so können die dafür
 
-187
-188
-189
+vorgesehenen, nicht ausgeschöpften Verpflichtungskredite für die Realisierung von
+anderen Massnahmen eingesetzt werden, deren Projektierung der entsprechende
+Bundesbeschluss vorsieht.
+3 Der Bundesrat legt die nach Absatz 2 zu realisierenden Massnahmen fest.
+
 190
 191
+
 192
+193
 
-40
+194
 
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Jan. 1996
-(AS 1995 3680; BBl 1994 I 497).
-Ursprünglich vor Art. 56. Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über
-die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Ursprünglich Art. 60a. Eingefügt durch Anhang Ziff. 16 des BG vom 5. Okt. 1990
-über Finanzhilfen und Abgeltungen (AS 1991 857; BBl 1987 I 369). Aufgehoben durch
-Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, mit Wirkung seit
-1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+42
+
+Aufgehoben durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
+Bahnreform 2, mit Wirkung seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Aufgehoben durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den
+Ausbau der Eisenbahninfrastruktur, mit Wirkung seit 1. Jan. 2016 (AS 2015 651;
+BBl 2012 1577).
+Fassung gemäss Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651;
+BBl 2012 1577).
+Fassung gemäss Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-8. Kapitel:193 Trennung von Verkehr und Infrastruktur
+Art. 58a195
+
+Finanzierungsformen für den Ausbau
+
+1 Der Bund stellt über den Bahninfrastrukturfonds die bewilligten Mittel für die
+
+Finanzierung der Massnahmen in Form von zinslosen, bedingt rückzahlbaren Darlehen und A-Fonds-perdu-Beiträgen zur Verfügung.
+2 Die
+
+Einzelheiten werden in den Umsetzungsvereinbarungen nach Artikel 48f
+geregelt.
+Art. 58b196
+
+Finanzierung zusätzlicher oder alternativer Massnahmen
+durch Dritte
+
+1 Die Kantone und weitere Dritte können zusätzliche oder alternative Massnahmen
+
+finanzieren, wenn deren Aufnahme in das strategische Entwicklungsprogramm
+möglich ist.
+2 Sie tragen:
+
+a.
+
+bei zusätzlichen Massnahmen: sämtliche Kosten;
+
+b.
+
+bei alternativen Massnahmen: die Kostendifferenz zwischen der vom Bund
+und der von ihnen vorgesehenen Massnahme.
+
+3 Die Beteiligung Dritter darf weder in der Bau- noch in der Betriebsphase zu einer
+
+Mehrbelastung des Bundes führen.
+4 Der Bund schliesst mit den Dritten und den Eisenbahnunternehmen Vereinbarun-
+
+gen über die Massnahmen ab. Darin werden die Leistungen, Kosten und Termine,
+die Gewährung der Mittel sowie die Organisation im Einzelnen festgelegt.
+Art. 58c197
+
+Vorfinanzierung
+
+Die Eisenbahnunternehmen können mit den betroffenen Kantonen und Dritten
+Vereinbarungen über die Vorfinanzierung derjenigen Massnahmen abschliessen,
+deren Realisierung oder Projektierung von der Bundesversammlung beschlossen
+worden ist. Die Vereinbarungen bedürfen der Genehmigung des BAV.
+Art. 58d198
+
+Ausführungsvorschriften
+
+Das UVEK erlässt Ausführungsvorschriften über das Controlling der Leistungen,
+Kosten, Finanzen und Termine der bewilligten Massnahmen.
+
+195
+
+Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+196 Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+197 Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+198 Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+
+43
+
+742.101
+Art. 58e199
+
+Eisenbahnen
+
+Berichterstattung
+
+Der Bundesrat erstattet der Bundesversammlung jährlich Bericht über die Finanzierung des Ausbaus der Infrastruktur, namentlich über:
+a.
+
+den Stand und den weiteren Ablauf der Arbeiten;
+
+b.
+
+die Aufwendungen aufgrund der bewilligten Verpflichtungskredite.
+
+7. Kapitel: Hilfe bei grossen Naturschäden200
+Art. 59201
+Der Bund kann den von grossen Naturschäden betroffenen Eisenbahnunternehmen
+Finanzhilfen an die Kosten der Wiederherstellung oder des Ersatzes beschädigter
+oder zerstörter Anlagen sowie an die Kosten der Räumungsarbeiten gewähren.
+Art. 60 und 61202
+Art. 61a203
+
+8. Kapitel:204 Trennung von Verkehr und Infrastruktur
 Art. 62
 
 Umfang der Infrastruktur
@@ -2718,6 +2946,17 @@ Umfang der Infrastruktur
 1 Zur Infrastruktur gehören alle Bauten, Anlagen und Einrichtungen, die im Rahmen
 
 des Netzzugangs gemeinsam benützt werden müssen, insbesondere:
+
+199
+200
+201
+202
+203
+
+204
+
+44
+
 a.
 
 der Fahrweg;
@@ -2737,6 +2976,23 @@ die Publikumsanlagen;
 e.
 
 die öffentlichen Verladeanlagen;
+Eingefügt durch Ziff. II 3 des BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur, in Kraft seit 1. Jan. 2016 (AS 2015 651; BBl 2012 1577).
+Ursprünglich vor Art. 56. Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über
+die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Ursprünglich Art. 60a. Eingefügt durch Anhang Ziff. 16 des BG vom 5. Okt. 1990
+über Finanzhilfen und Abgeltungen (AS 1991 857; BBl 1987 I 369). Aufgehoben durch
+Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, mit Wirkung seit
+1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+
+742.101
+
+Eisenbahngesetz
 
 f.
 
@@ -2795,18 +3051,6 @@ Organisation
 
 den übrigen Unternehmensbereichen trennen und verselbständigen. Das BAV kann
 Schmalspurbahnen und kleinere Unternehmen von dieser Pflicht befreien.
-
-193
-
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-
-41
-
-742.101
-
-Eisenbahnen
-
 2 Die Infrastruktur nach Artikel 62 Absatz 2 sowie die damit verbundenen Dienst-
 
 leistungen können organisatorisch vom Bereich Infrastruktur getrennt sein. Ihre
@@ -2817,39 +3061,47 @@ Steuerbefreiung
 
 Die Infrastruktur nach Artikel 62 Absätze 1 und 2 ist von kantonalen und kommunalen Liegenschaftssteuern befreit.
 
-9. Kapitel: Rechnungswesen194
-Art. 66195
+45
+
+742.101
+
+Eisenbahnen
+
+9. Kapitel: Rechnungswesen205
+Art. 66206
 
 Grundsätze
 
 1 Das Rechnungswesen der Eisenbahnunternehmen richtet sich unter Vorbehalt der
 
-Bestimmungen dieses Gesetzes nach dem 7. Abschnitt des Personenbeförderungsgesetzes vom 20. März 2009196.
+Bestimmungen dieses Gesetzes nach dem 7. Abschnitt des Personenbeförderungsgesetzes vom 20. März 2009207.
 2 Das Eisenbahnunternehmen muss in der Bilanz und Anlagenrechnung den Bereich
 
 Infrastruktur von anderen Bereichen trennen.
 3 Es muss in der Erfolgsrechnung eine Spartenrechnung Infrastruktur führen.
 
-Art. 67197
+Art. 67208
 
 Gewinnverwendung und Eigenkapitalverzinsung
 
 Gewinnausschüttungen und die Verzinsung von Eigenkapital zulasten der Spartenrechnung Infrastruktur sind nicht zulässig. Der Gewinn ist immer vollständig der
 Spezialreserve für künftige Fehlbeträge der Sparte Infrastruktur zuzuweisen.
-Art. 68 und 69198
-Art. 70–72199
-Art. 73200
+Art. 68 und 69209
+Art. 70–72210
+Art. 73211
+Art. 74212
 
-194
+205
 
-195
-196
-197
-198
-199
-200
+206
+207
+208
+209
+210
+211
+212
 
-42
+46
 
 Ursprünglich vor Art. 63. Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über
 die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415,
@@ -2865,15 +3117,15 @@ Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, m
 Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
+Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-Art. 74201
-
-10. Kapitel: Kaufrecht der Gemeinwesen202
-Art. 75203
+10. Kapitel: Kaufrecht der Gemeinwesen213
+Art. 75214
 
 Kaufrecht im Landesinteresse
 
@@ -2883,40 +3135,44 @@ nierte Infrastruktur jedes Eisenbahnunternehmens zum Buchwert erwerben. Darlehen
 verrechnet.
 2 Das Kaufrecht nach Absatz 1 steht auch den nach der Konzession dazu berechtig-
 
-ten Kantonen und Gemeinden zu. Haben Kantone oder Gemeinden eine Eisenbahninfrastruktur erworben, so kann der Bund verlangen, dass diese ihm zu den in diesem Gesetz genannten Bedingungen abgetreten wird.
-Art. 76–78204
-Art. 79205
+ten Kantonen und Gemeinden zu. Haben Kantone oder Gemeinden eine Eisenbahninfrastruktur erworben, so kann der Bund verlangen, dass diese ihm zu den in
+diesem Gesetz genannten Bedingungen abgetreten wird.
+Art. 76–78215
+Art. 79216
 
 Streitigkeiten
 
 Ist die Festsetzung des Erwerbspreises streitig, so erlässt das BAV eine Verfügung.
 
-11. Kapitel:206 Sicherheitsrelevante Tätigkeiten im Eisenbahnbereich
+11. Kapitel:217 Sicherheitsrelevante Tätigkeiten im Eisenbahnbereich
 Art. 80
 
 Fähigkeitsprüfung
 
 Der Bundesrat kann vorschreiben, dass:
 
-201
-202
-203
-204
-205
+213
+214
+215
+216
 
-206
+217
 
 a.
 
-Personen, die im Eisenbahnbereich eine sicherheitsrelevante Tätigkeit ausüben, eine theoretische und praktische Fähigkeitsprüfung abzulegen haben;
-er kann die Abgabe eines Ausweises bei bestandener Prüfung vorsehen;
+Personen, die im Eisenbahnbereich eine sicherheitsrelevante Tätigkeit ausüben, eine theoretische und praktische Fähigkeitsprüfung abzulegen haben; er
+kann die Abgabe eines Ausweises bei bestandener Prüfung vorsehen;
 
 b.
 
 Personen, die sich für eine Tätigkeit nach Buchstabe a ausbilden lassen wollen, eines vom BAV ausgestellten Lernausweises bedürfen;
 
-Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+c.
+
+Personen, die eine Tätigkeit nach Buchstabe a ausüben oder sich dazu ausbilden lassen wollen, bestimmte persönliche und fachliche Anforderungen
+erfüllen müssen; er kann für die Ermittlung der persönlichen Anforderungen
+auch psychologische und medizinische Untersuchungen vorsehen.
+
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
@@ -2929,18 +3185,12 @@ Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. 
 Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
-43
+47
 
 742.101
-c.
+Art. 81
 
 Eisenbahnen
-
-Personen, die eine Tätigkeit nach Buchstabe a ausüben oder sich dazu ausbilden lassen wollen, bestimmte persönliche und fachliche Anforderungen
-erfüllen müssen; er kann für die Ermittlung der persönlichen Anforderungen
-auch psychologische und medizinische Untersuchungen vorsehen.
-
-Art. 81
 
 Dienstunfähigkeit
 
@@ -2987,22 +3237,15 @@ untersagen; zudem muss ihr der Ausweis abgenommen werden.
 
 entscheidet unverzüglich über den Entzug. Bis zu ihrem Entscheid hat die Abnahme
 eines Ausweises die Wirkung des Entzuges.
-Art. 83a207
+Art. 83a218
 
 Mitteilungen an ausländische Behörden
 
 1 Das BAV teilt der zuständigen ausländischen Behörde mit, wenn es:
 
-207
+218
 
-44
-
-Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-742.101
-
-Bundesgesetz
+48
 
 a.
 
@@ -3012,6 +3255,13 @@ eine sicherheitsrelevante Tätigkeit ausübt, die Ausübung dieser Tätigkeit un
 b.
 
 einen in der Schweiz gültigen ausländischen Ausweis abgenommen hat;
+
+Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
+Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+
+742.101
+
+Eisenbahngesetz
 
 c.
 
@@ -3078,89 +3328,91 @@ die nach Artikel 84 Buchstabe a bezeichneten Personen und Unternehmenseinheiten 
 
 2 Er bezeichnet die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich.
 
-45
+49
 
 742.101
 
 Eisenbahnen
 
-12. Kapitel: Strafbestimmungen und Verwaltungsmassnahmen208
-Art. 86209
+12. Kapitel: Strafbestimmungen und Verwaltungsmassnahmen219
+Art. 86220
 
 Übertretungen
 
-Wer vorsätzlich das Bahnbetriebsgebiet ohne Erlaubnis betritt, befährt oder es auf
-andere Weise beeinträchtigt sowie wer gegen die Vorschriften über die Benützung
-des Bahnhofgebiets verstösst, wird auf Antrag mit Busse bis 10 000 Franken bestraft.
-Art. 86a210
+1 Mit Busse wird bestraft, wer vorsätzlich das Bahnbetriebsgebiet ohne Erlaubnis
+
+betritt, befährt oder es auf andere Weise beeinträchtigt.
+2 Auf Antrag wird mit Busse bestraft, wer vorsätzlich oder fahrlässig seine Sorg-
+
+faltspflicht (Art. 17 Abs. 4), Meldepflicht (Art. 14a Abs. 1) oder Mitwirkungspflicht
+(Art. 14a Abs. 2) verletzt.
+3 Der
+
+Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen oder
+Benützungsvorschriften für strafbar erklären.
+Art. 86a221
 
 Widerhandlungen gegen Bau- und Betriebsvorschriften
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vor-
 
-sätzlich:211
+sätzlich:222
 a.
 
 ein Bauvorhaben ohne die nach Artikel 18 erforderliche Plangenehmigung
 oder in Missachtung von aus dem Plangenehmigungsverfahren resultierenden Bedingungen, Auflagen oder Vorschriften ausführt oder ausführen lässt;
 
-b.
-
-eine Anlage ohne die nach Artikel 18w erforderliche Betriebsbewilligung
-oder unter Missachtung von Bedingungen, Auflagen oder Vorschriften der
-Betriebsbewilligung in Betrieb nimmt oder in Betrieb nehmen lässt;
-
+b.223 eine Anlage oder ein Fahrzeug ohne die nach Artikel 18w, 23c oder 23d erforderliche Betriebsbewilligung oder unter Missachtung von Bedingungen,
+Auflagen oder Vorschriften der Betriebsbewilligung in Betrieb nimmt oder
+in Betrieb nehmen lässt;
 c.
 
 einer gestützt auf dieses Gesetz erteilten Konzession zuwiderhandelt;
 
-d.
-
-einer auf das Gesetz oder eine Ausführungsvorschrift gestützten und unter
-Hinweis auf die Strafandrohung dieses Artikels an ihn oder sie gerichteten
-Verfügung zuwiderhandelt;
-
-e.
-
-einer Ausführungsvorschrift, deren Übertretung vom Bundesrat für strafbar
-erklärt wird, zuwiderhandelt;
-
+d. und e.224 …
 f.
 
 Videosignale unter Verletzung von Artikel 16b aufzeichnet, aufbewahrt,
 nutzt oder bekannt gibt;
 
-g.212 seine Pflicht nach Artikel 14a verletzt, Unfälle und schwere Vorfälle beim
-Betrieb von Eisenbahnen unverzüglich zu melden.
-2 Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.213
+g.225 …
+2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.226
+219
+220
+221
+222
+223
+224
+225
 
-208
-209
-210
-211
-212
-213
+226
 
-46
+50
 
 Ursprünglich vor Art. 88. Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über
 die Bahnreform 2, in Kraft seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Fassung gemäss Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
 Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-Eingefügt durch Anhang des BG vom 1. Okt. 2010, in Kraft seit 1. Nov. 2011
-(AS 2011 1119 4573; BBl 2009 4915).
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+Eingefügt durch Anhang des BG vom 1. Okt. 2010 (AS 2011 1119; BBl 2009 4915).
+Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
 Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
+Bahnreform 2 (AS 2012 5619; BBl 2011 911). Fassung gemäss Anhang Ziff. 2 des BG
+vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
 
 742.101
 
-Bundesgesetz
+Eisenbahngesetz
 
-Art. 87214
+Art. 87227
 
 Ausübung einer sicherheitsrelevanten Tätigkeit
 in dienstunfähigem Zustand
@@ -3178,7 +3430,7 @@ im Eisenbahnbereich eine sicherheitsrelevante Tätigkeit ausübt, wird mit Freih
 3 Die vorgesetzte Person, die vorsätzlich eine nach Absatz 1 oder 2 strafbare Hand-
 
 lung veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen Strafandrohung.
-Art. 87a215
+Art. 87a228
 
 Vereitelung von Massnahmen zur Feststellung der Dienstunfähigkeit
 
@@ -3192,44 +3444,41 @@ Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen
 Strafandrohung.
-Art. 88216
+Art. 87b229
+
+Ausübung einer sicherheitsrelevanten Tätigkeit
+ohne Zulassung
+
+1 Wer vorsätzlich eine sicherheitsrelevante Tätigkeit im Eisenbahnbereich ausübt,
+
+obwohl ihm die Zulassungsdokumente verweigert, entzogen oder aberkannt wurden,
+wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
+2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
+3 Die vorgesetzte Person, die vorsätzlich eine nach Absatz 1 strafbare Handlung ver-
+
+anlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen Strafandrohung.
+
+227
+
+Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+228 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+229 Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+
+51
+
+742.101
+Art. 88230
+
+Eisenbahnen
 
 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch217 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
-werden:
-
-214
-215
-216
-217
-218
-
-a.
-
-Angestellte von Eisenbahnunternehmen mit einer Konzession nach Artikel 5
-dieses Gesetzes oder einer Konzession oder Bewilligung nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März 2009218;
-
-b.
-
-Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
-betraut sind.
-
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-SR 311.0
-SR 745.1
-
-47
-
-742.101
-Art. 88a219
-
-Eisenbahnen
+Nach dem Strafgesetzbuch231 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen Angestellte von Eisenbahnunternehmen mit einer Konzession
+nach Artikel 5 während deren Dienstausübung begangen werden.
+Art. 88a232
 
 Zuständigkeit
 
@@ -3238,11 +3487,9 @@ Zuständigkeit
 Verfolgung und Beurteilung von Verstössen gegen Bestimmungen dieses
 Kapitels ist Sache der Kantone.
 
-2 Urteile und Einstellungsbeschlüsse sind nach ihrem Erlass ohne Verzug in voll-
+2 …233
 
-ständiger Ausfertigung der Bundesanwaltschaft zuhanden des BAV unentgeltlich
-mitzuteilen.
-Art. 89220
+Art. 89234
 
 Verwaltungsmassnahmen
 
@@ -3266,17 +3513,45 @@ Voraussetzungen zu deren Erteilung nicht mehr erfüllt sind.
 
 mit einer Konzession nach Artikel 5 dieses Gesetzes oder einer Konzession oder
 Bewilligung nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom
-20. März 2009221, die in Ausübung ihrer Funktionen wiederholt zu begründeten
+20. März 2009235, die in Ausübung ihrer Funktionen wiederholt zu begründeten
 Klagen Anlass geben, sind auf Begehren des BAV von diesen Funktionen zu entheben.
 4 Massnahmen nach den Absätzen 1–3 können unabhängig von der Einleitung und
 
 vom Ausgang eines Strafverfahrens getroffen werden.
-Art. 89a222
+Art. 89a236
 
 Meldepflicht
 
 Polizei- und Strafbehörden haben alle Verstösse, die eine Massnahme nach Artikel 89 nach sich ziehen könnten, der zuständigen Behörde zu melden.
-Art. 89b223
+
+230
+231
+232
+233
+234
+235
+236
+
+52
+
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
+SR 311.0
+Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+SR 745.1
+Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+
+742.101
+
+Eisenbahngesetz
+
+Art. 89b237
 
 Entscheide der SKE
 
@@ -3284,29 +3559,6 @@ Entscheide der SKE
 
 gung der SKE oder einem Entscheid einer Rechtsmittelinstanz zuwiderhandelt, wird
 mit Busse bis zu 100 000 Franken bestraft.
-
-219
-220
-221
-222
-223
-
-48
-
-Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Fassung gemäss Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-SR 745.1
-Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
-Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
-
-742.101
-
-Bundesgesetz
-
 2 Wer
 
 vorsätzlich eine Verfügung der SKE betreffend die Auskunftspflicht
@@ -3314,13 +3566,13 @@ vorsätzlich eine Verfügung der SKE betreffend die Auskunftspflicht
 
 3 Die SKE verfolgt und beurteilt Widerhandlungen nach diesem Artikel. Das Bun-
 
-desgesetz vom 22. März 1974224 über das Verwaltungsstrafrecht ist anwendbar.
-Art. 90225
+desgesetz vom 22. März 1974238 über das Verwaltungsstrafrecht ist anwendbar.
+Art. 90239
 
-13. Kapitel: Schlussbestimmungen226
+13. Kapitel: Schlussbestimmungen240
 Art. 91
 
-Gültigkeit alter Konzessionen227
+Gültigkeit alter Konzessionen241
 
 1 Die
 
@@ -3337,22 +3589,25 @@ ihrer Geltungsdauer in Kraft.
 
 ihrem Ablauf sowohl als Konzession für Bau und Betrieb der Infrastruktur wie auch
 als Konzession für die regelmässige Personenbeförderung im Sinne von Artikel 6
-des Personenbeförderungsgesetzes vom 20. März 2009228.229
+des Personenbeförderungsgesetzes vom 20. März 2009242.243
 4 Bei
 
 Infrastrukturkonzessionen, die vor Inkrafttreten dieser Bestimmung erteilt
 wurden, gilt das öffentliche Interesse nach Artikel 6 Absatz 1 Buchstabe a dieses
 Gesetzes als vorhanden, wenn für die Infrastruktur Abgeltungsbeiträge geleistet
-werden.230
+werden.244
 
-224
-225
-226
-227
-228
-229
-230
+237
+238
+239
+240
+241
+242
+243
+244
 
+Eingefügt durch Ziff. I 4 des BG vom 16. März 2012 über den zweiten Schritt der
+Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911).
 SR 313.0
 Aufgehoben durch Ziff. I des BG vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
 (AS 1998 2835; BBl 1997 I 909).
@@ -3366,13 +3621,13 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Eingefügt durch Ziff. II 13 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
-49
+53
 
 742.101
 
 Eisenbahnen
 
-Art. 92231
+Art. 92245
 Art. 93
 
 Zwangsliquidation und Nachlassvertrag nach
@@ -3380,16 +3635,16 @@ Aufhebung der Konzession
 
 1 Ist die Konzession nach Artikel 8 dieses Gesetzes aufgehoben, so richtet sich die
 
-Zwangsliquidation des Eisenbahnunternehmens nach den Bestimmungen des Bundesgesetzes vom 11. April 1889232 über Schuldbetreibung und Konkurs. Dagegen
-wird das gemäss Artikel 9 des Bundesgesetzes vom 25. September 1917233 über
+Zwangsliquidation des Eisenbahnunternehmens nach den Bestimmungen des Bundesgesetzes vom 11. April 1889246 über Schuldbetreibung und Konkurs. Dagegen
+wird das gemäss Artikel 9 des Bundesgesetzes vom 25. September 1917247 über
 Verpfändung und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen verpfändete Vermögen nach den Bestimmungen des letztgenannten Gesetzes
-verwertet und verteilt. Im Übrigen findet dessen Artikel 15 Anwendung.234
+verwertet und verteilt. Im Übrigen findet dessen Artikel 15 Anwendung.248
 2 Das gleiche gilt für den Nachlassvertrag. Artikel 52 Ziffern 1, 3–7 des Bundes-
 
 gesetzes vom 25. September 1917 über die Verpfändung und Zwangsliquidation von
 Eisenbahn- und Schifffahrtsunternehmungen finden Anwendung.
-Art. 94235
-Art. 95236
+Art. 94249
+Art. 95250
 
 Anwendung der Eisenbahngesetzgebung auf andere Unternehmen
 
@@ -3405,25 +3660,25 @@ Art. 96
 
 lich:
 
-231
-232
-233
-234
-235
-236
-237
-238
+245
+246
+247
+248
+249
+250
+251
+252
 
-50
+54
 
 1.
 
-das Bundesgesetz vom 23. Dezember 1872237 über den Bau und Betrieb der
+das Bundesgesetz vom 23. Dezember 1872251 über den Bau und Betrieb der
 Eisenbahnen auf dem Gebiet der Schweizerischen Eidgenossenschaft;
 
 2.
 
-das Bundesgesetz vom 28. Juni 1889238 betreffend die Hilfskassen der Eisenbahn- und Dampfschiffgesellschaften;
+das Bundesgesetz vom 28. Juni 1889252 betreffend die Hilfskassen der Eisenbahn- und Dampfschiffgesellschaften;
 
 Aufgehoben durch Ziff. I des BG vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
 (AS 1998 2835; BBl 1997 I 909).
@@ -3438,67 +3693,67 @@ seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 [BS 7 3; AS 1949 563 Art. 55 Bst. b]
 [BS 8 586]
 
-Bundesgesetz
+Eisenbahngesetz
 
 742.101
 
 3.
 
-das Bundesgesetz vom 28. Juni 1895239 betreffend das Stimmrecht der Aktionäre von Eisenbahngesellschaften und die Beteiligung des Staates bei deren
+das Bundesgesetz vom 28. Juni 1895253 betreffend das Stimmrecht der Aktionäre von Eisenbahngesellschaften und die Beteiligung des Staates bei deren
 Verwaltung;
 
 4.
 
-das Bundesgesetz vom 27. März 1896240 über das Rechnungswesen der Eisenbahnen;
+das Bundesgesetz vom 27. März 1896254 über das Rechnungswesen der Eisenbahnen;
 
 5.
 
-das Bundesgesetz vom 21. Dezember 1899241 über Bau und Betrieb der
+das Bundesgesetz vom 21. Dezember 1899255 über Bau und Betrieb der
 schweizerischen Nebenbahnen, unter Vorbehalt von Artikel 92 dieses Gesetzes;
 
 6.
 
-das Bundesgesetz vom 18. Juni 1914242 betreffend die Gebühren für Konzessionen von Transportanstalten;
+das Bundesgesetz vom 18. Juni 1914256 betreffend die Gebühren für Konzessionen von Transportanstalten;
 
 7.
 
-Artikel 111 Buchstaben c-e des Bundesgesetzes vom 16. Dezember 1943243
+Artikel 111 Buchstaben c-e des Bundesgesetzes vom 16. Dezember 1943257
 über die Organisation der Bundesrechtspflege;
 
 8.
 
 Artikel 9 und der letzte Satz des Artikels 11 des Bundesgesetzes vom
-18. Februar 1878244 betreffend Handhabung der Bahnpolizei;
+18. Februar 1878258 betreffend Handhabung der Bahnpolizei;
 
 9.
 
-Artikel 17 Absatz 1 des Bundesgesetzes vom 29. März 1950245 über die
+Artikel 17 Absatz 1 des Bundesgesetzes vom 29. März 1950259 über die
 Trolleybusunternehmungen;
 
-10. der Bundesbeschluss vom 23. Dezember 1904246 betreffend Ermächtigung
+10. der Bundesbeschluss vom 23. Dezember 1904260 betreffend Ermächtigung
 des Bundesrates zur Bewilligung von Änderungen des Betriebssystems bei
 Eisenbahnen;
-11. der Bundesbeschluss vom 14. Dezember 1921247 betreffend die Berechnung
+11. der Bundesbeschluss vom 14. Dezember 1921261 betreffend die Berechnung
 des Reinertrages der Privatbahnen, unter Vorbehalt von Artikel 92 dieses
 Gesetzes;
-12. der Bundesbeschluss vom 21. Juni 1907248 betreffend Unterstellung der
+12. der Bundesbeschluss vom 21. Juni 1907262 betreffend Unterstellung der
 konzessionierten Schifffahrtsunternehmungen unter die Bundesgesetzgebung über die Verpflichtung zur Abtretung von Privatrechten.
 2 Unter Vorbehalt der gestützt darauf begründeten Rechte und Forderungen von
 
 Bund, Kantonen, Gemeinden und Privaten sind aufgehoben:
-13. das Bundesgesetz vom 2. Oktober 1919249 über die Unterstützung von privaten Eisenbahn- und Dampfschiffsunternehmungen zum Zwecke der Einführung des elektrischen Betriebes;
+13. das Bundesgesetz vom 2. Oktober 1919263 über die Unterstützung von privaten Eisenbahn- und Dampfschiffsunternehmungen zum Zwecke der Einführung des elektrischen Betriebes;
 
-239
-240
-241
-242
-243
-244
-245
-246
-247
-248
-249
+253
+254
+255
+256
+257
+258
+259
+260
+261
+262
+263
 
 [BS 7 217]
 [BS 7 220]
@@ -3506,47 +3761,48 @@ Bund, Kantonen, Gemeinden und Privaten sind aufgehoben:
 Ziff. II 1]
 [BS 7 979]
 [BS 3 531]
-SR 742.147.1
+[BS 7 27; AS 1958 335 Art. 96 Abs. 1 Ziff. 8 und Abs. 3, 1986 1974 Art. 53 Ziff. 5, 2010
+1881 Anhang 1 Ziff. II 23. AS 2011 3961 Art. 11 Abs. 1]
 SR 744.21. Heute: BG über die Trolleybusunternehmen.
 [BS 7 30]
 [BS 7 234; AS 1958 335 Art. 96 Abs. 1 Ziff. 11. AS 2003 210 Ziff. I 13]
 [BS 7 393]
 [BS 7 242]
 
-51
+55
 
 742.101
 
 Eisenbahnen
 
-14. das Bundesgesetz vom 6. April 1939250 über die Hilfeleistung an private Eisenbahn- und Schifffahrtsunternehmungen;
-15. das Bundesgesetz vom 21. Dezember 1949251 über die Ergänzung des Bundesgesetzes über die Hilfeleistung an private Eisenbahn- und Schifffahrtsunternehmungen;
-16. der Bundesbeschluss vom 18. Juni 1907252 betreffend die Bewilligung einer
+14. das Bundesgesetz vom 6. April 1939264 über die Hilfeleistung an private Eisenbahn- und Schifffahrtsunternehmungen;
+15. das Bundesgesetz vom 21. Dezember 1949265 über die Ergänzung des Bundesgesetzes über die Hilfeleistung an private Eisenbahn- und Schifffahrtsunternehmungen;
+16. der Bundesbeschluss vom 18. Juni 1907266 betreffend die Bewilligung einer
 Subvention von 5 Millionen Franken an den Kanton Graubünden für den
 Bau einer Bahn von Bevers nach Schuls und von Ilanz nach Disentis;
-17. der Bundesbeschluss vom 18. Dezember 1918253 über Hilfeleistung an Not
+17. der Bundesbeschluss vom 18. Dezember 1918267 über Hilfeleistung an Not
 leidende Transportunternehmungen;
-18. der Bundesbeschluss vom 22. Oktober 1937254 über Krisenhilfe zur Aufrechterhaltung des Betriebes privater Eisenbahnen und Schiffsunternehmungen.
-3 …255
+18. der Bundesbeschluss vom 22. Oktober 1937268 über Krisenhilfe zur Aufrechterhaltung des Betriebes privater Eisenbahnen und Schiffsunternehmungen.
+3 …269
 
 Art. 97
 
 Inkrafttreten und Vollzug
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens und erlässt die Vollzugsvorschriften. Soweit dieses Gesetz Aufgaben den Kantonen zuweist, erlassen diese
-die notwendigen Vollzugsvorschriften.256
-Datum des Inkrafttretens: 1. Juli 1958257
+die notwendigen Vollzugsvorschriften.270
+Datum des Inkrafttretens: 1. Juli 1958271
 
-Übergangsbestimmungen der Änderung vom 24. März 1995258
-Übergangsbestimmungen der Änderung vom 20. März 1998259
+Übergangsbestimmungen der Änderung vom 24. März 1995272
+Übergangsbestimmungen der Änderung vom 20. März 1998273
 
-250
-251
-252
-253
-254
-255
-256
+264
+265
+266
+267
+268
+269
+270
 
 [BS 7 248; AS 1950 I 351 Art. 1 und 2]
 [AS 1950 I 351]
@@ -3556,42 +3812,42 @@ Datum des Inkrafttretens: 1. Juli 1958257
 Die Änderung kann unter AS 1958 335 konsultiert werden.
 Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Jan. 1996
 (AS 1995 3680; BBl 1994 I 497).
-257 BRB vom 24. Juni 1958
-258 AS 1995 3680; BBl 1994 I 497. Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009
+271 BRB vom 24. Juni 1958
+272 AS 1995 3680; BBl 1994 I 497. Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009
 über die Bahnreform 2, mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415,
 2007 2681).
-259 AS 1998 2835; BBl 1997 I 909. Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009
+273 AS 1998 2835; BBl 1997 I 909. Aufgehoben durch Ziff. II 13 des BG vom 20. März 2009
 über die Bahnreform 2, mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415,
 2007 2681).
 
-52
+56
 
-Bundesgesetz
+Eisenbahngesetz
 
 742.101
 
-Schlussbestimmungen zur Änderung vom 18. Juni 1999260
-1 Der Bundesbeschluss vom 21. Juni 1991261 über das Plangenehmigungsverfahren
+Schlussbestimmungen zur Änderung vom 18. Juni 1999274
+1 Der Bundesbeschluss vom 21. Juni 1991275 über das Plangenehmigungsverfahren
 für Eisenbahn-Grossprojekte wird aufgehoben.
 2 Gesuche, die im Zeitpunkt des Inkrafttretens dieser Änderung hängig sind, werden
 
 nach neuem Verfahrensrecht beurteilt.
 3 Auf hängige Beschwerden ist das alte Verfahrensrecht anwendbar.
 
-Übergangsbestimmung zur Änderung vom 20. März 2009262
+Übergangsbestimmung zur Änderung vom 20. März 2009276
 Die bestehende Eisenbahninfrastruktur der SBB im Zeitpunkt des Inkrafttretens von
-Ziffer 13 des Bundesgesetzes vom 20. März 2009263 über die Bahnreform 2 gilt bis
+Ziffer 13 des Bundesgesetzes vom 20. März 2009277 über die Bahnreform 2 gilt bis
 zum 31. Dezember 2020 als konzessioniert. Änderung und Erneuerung richten sich
 nach den Bestimmungen dieses Gesetzes.
 
-Übergangsbestimmung zur Änderung vom 16. März 2012264
+Übergangsbestimmung zur Änderung vom 16. März 2012278
 Der Bundesrat legt fest, bis wann der Nachweis, dass ein Teilsystem nach Artikel 23c die grundlegenden Anforderungen erfüllt, auf andere Weise als durch Konformitätsbescheinigungen von Konformitätsbewertungsstellen geführt werden kann.
 
-260
-261
-262
-263
-264
+274
+275
+276
+277
+278
 
 AS 1999 3071; BBl 1998 2591
 [AS 1991 1319]
@@ -3599,78 +3855,18 @@ AS 2009 5597; BBl 2005 2415, 2007 2681
 AS 2009 5602
 AS 2012 5619; BBl 2011 911
 
-53
+57
 
 742.101
 
 Eisenbahnen
 
-Anhang265
-(Art. 18 Abs. 2 Bst. b)
+Anhang279
 
-1. Projekte der Schweizerischen Bundesbahnen
-Strecke/Linie
+279
 
-Teilstrecke/Teilprojekt
+58
 
-Vauderens–Villars-sur-Glâne
-Mattstetten–Rothrist
-Olten–Muttenz
-Zürich-Flughafen–Winterthur
-Genève–Lausanne
-Lausanne–Yverdon
-Grandson–Boudry
-Olten–Aarau
-Zürich HB–Thalwil
-Salgesch–Leuk
-Zürich HB–Oerlikon
-Winterthur–Weinfelden
-Zürich–Chur
-
-ganze Strecke
-ganze Strecke
-ganze Strecke
-ganze Strecke
-Boucle GEAP–Mies
-Eclépens–Tunnel Mormont
-Onnens–Vaumarcus
-Däniken–Aarau (exkl.)
-ganze Strecke
-ganze Strecke
-ganze Strecke
-Thurquerung
-Mühlehorn–Tiefenwinkel
-
-2. Projekte der konzessionierten Transportunternehmen
-Unternehmen
-
-Abschnitt
-
-Bern–Neuenburg
-Gürbetal–Bern–Schwarzenburg
-Sihltal–Zürich–Uetliberg
-Chemin de fer du Jura
-Rhätische Bahn
-
-Bümpliz Nord–Rosshäusern
-Fischermätteli–Toffen
-Giesshubel–Langnau am Albis
-Glovelier–Delémont
-Unterirdische Einführung der
-Chur-Arosa-Bahn zum Bahnhof Chur
-Unterirdische Einführung der BD
-in Dietikon
-
-Bremgarten–Dietikon
-
-3. Auflageprojekte nach Artikel 12 des Alpentransit-Beschlusses
-vom 4. Oktober 1991266
-
-265
-
-Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
-BBl 1998 2591).
-266 SR 742.104. Siehe heute: das BG vom 4. Okt. 1991
-
-54
+Eingefügt durch Ziff. I 9 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Aufgehoben
+durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016
+(AS 2015 3205; BBl 2013 7185).
