@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.900"
 title: "Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und an den Gerichten des Kantons Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.900/versions/3234/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.900/versions/3642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3554"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung u
 
 (Volontärsverordnung)
 
-Vom 19. April 1988 (Stand 1. Januar 2009)
+Vom 19. April 1988 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -68,9 +68,7 @@ beschliesst:
 
 <sup>2</sup> Diese Entschädigungen werden maximal für die Dauer eines Wiederholungskurses entrichtet.
 
-###### § 9 Vorsorge
-
-<sup>1</sup> Die Volontäre sind nach den Bestimmungen des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (BVG) bei der Pensionskasse des Basler Staatspersonals zu versichern.
+###### § 9 \* …
 
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1. April 1988 wirksam.[^2] Gleichzeitig werden das Reglement über den Vorbereitungsdienst auf den Gerichten vom 10. Februar 1955 und das Reglement über den Vorbereitungsdienst beim Grundbuchamt und bei der Staatsanwaltschaft sowie bei andern staatlichen Verwaltungen vom 21. Juni 1927 aufgehoben.
 
@@ -88,6 +86,7 @@ KB 23.04.1988
 | 23.05.2006 | 01.06.2006 | § 5 | totalrevidiert | - |
 | 03.04.2007 | 26.07.2007 | § 2 | totalrevidiert | - |
 | 24.06.2008 | 01.01.2009 | § 7 | totalrevidiert | - |
+| 22.12.2015 | 01.01.2016 | § 9 | aufgehoben | KB 30.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -101,6 +100,7 @@ KB 23.04.1988
 | § 4 Abs. 1, lit. b) | 16.09.2003 | 21.09.2001 | geändert | - |
 | § 5 | 23.05.2006 | 01.06.2006 | totalrevidiert | - |
 | § 7 | 24.06.2008 | 01.01.2009 | totalrevidiert | - |
+| § 9 | 22.12.2015 | 01.01.2016 | aufgehoben | KB 30.12.2015 |
 
 [^1]: SG 162.100.
 [^2]: Publiziert am 23. 4. 1988.
