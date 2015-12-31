@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "861.11"
 title: "Feuerwehrkonzept"
 lang: "de"
-version: "2009-11-10"
-source: "https://ar.clex.ch/api/de/texts_of_law/861.11/versions/451/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/861.11/versions/1073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2611"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Feuerwehrkonzept
 
-vom 10.11.2009 (Stand 10.11.2009)
+vom 10.11.2009 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -93,7 +93,7 @@ Die restlichen Dienstgrade richten sich nach der örtlichen Organisationsstruktu
 
 <sup>2</sup> Stützpunktfeuerwehren oder Verbünde von drei und mehr Feuerwehren entscheiden fallweise über die Alarmierung der Nachbarhilfe.
 
-<sup>3</sup> Gemeinden in Randregionen können Vereinbarungen mit ausserkantonalen Gemeinden treffen. Diese bedürfen der Genehmigung durch das Departement Sicherheit und Justiz.
+<sup>3</sup> Gemeinden in Randregionen können Vereinbarungen mit ausserkantonalen Gemeinden treffen. Diese bedürfen der Genehmigung durch das Departement Inneres und Sicherheit. \*
 
 # (3.) 3. Abschnitt: Alarmierungsinfrastruktur
 
@@ -203,12 +203,14 @@ Lf. Nr. / Abl. 1121
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 10.11.2009 | 10.11.2009 | Erlass | Erstfassung | 1121 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 10.11.2009 | 10.11.2009 | Erstfassung | 1121 |
+| Art. 7 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Feuerschutzverordnung (bGS 861.1)
 [^2]: Von der Regierungskonferenz für die Koordination des Feuerwehrwesens verabschiedet am 12. Februar 1999
