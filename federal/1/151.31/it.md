@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Ordinanza del 19 novembre 2003 sull'eliminazione di svantaggi nei confronti dei disabili (Ordinanza sui disabili, ODis)"
 short: "ODis"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20100601-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei disabili
 151.31
 
 (Ordinanza sui disabili, ODis)
-del 19 novembre 2003 (Stato 1° giugno 2010)
+del 19 novembre 2003 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 in esecuzione della legge del 13 dicembre 20021 sui disabili (LDis),
@@ -32,7 +32,8 @@ Oggetto
 
 a.
 
-l’organizzazione dell’Ufficio federale per le pari opportunità dei disabili;
+l’organizzazione dell’Ufficio federale per le pari opportunità delle persone
+con disabilità (UFPD)2;
 
 b.
 
@@ -59,27 +60,31 @@ la concessione di aiuti finanziari.
 
 2 I provvedimenti nel settore dei trasporti pubblici sono retti dall’ordinanza del
 
-12 novembre 20032 concernente la concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili (OTDis).
+12 novembre 20033 concernente la concezione di una rete di trasporti pubblici conforme alle esigenze dei disabili (OTDis).
 Art. 2
 
 Definizioni
 
 Ai sensi della presente ordinanza s’intende per:
-a.
-
-costruire o rinnovare (art. 3 lett. a, c e d LDis): l’azione di edificare o modificare costruzioni e impianti, a condizione che sia sottoposta a una procedura, ordinaria o semplificata, d’autorizzazione cantonale;
 
 RU 2003 4501
 1
 RS 151.3
 2
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di tale mod. è tenuto conto in tutto il presente testo.
+3
 RS 151.34
 
 1
 
 151.31
 
-Diritti fondamentali
+Uguaglianza giuridica
+
+a.
+
+costruire o rinnovare (art. 3 lett. a, c e d LDis): l’azione di edificare o modificare costruzioni e impianti, a condizione che sia sottoposta a una procedura, ordinaria o semplificata, d’autorizzazione cantonale;
 
 b.
 
@@ -108,15 +113,19 @@ Consiglio dei PF per il loro personale rispettivo;
 f. Internet (art. 14 cpv. 2 LDis): la rete informatica utilizzata per varie applicazioni, in particolare i navigatori web o altre applicazioni operanti sul sistema
 dell’utilizzatore.
 
-Sezione 2: Ufficio federale per le pari opportunità dei disabili
+Sezione 2:
+Ufficio federale per le pari opportunità delle persone con disabilità
 Art. 3
 
 Compiti
 (art. 19 LDis)
 
-1 L’Ufficio federale per le pari opportunità dei disabili (Ufficio per le pari opportu-
+1 L’UFPD
 
-nità dei disabili; UFDis) è competente per l’esecuzione dei compiti federali concernenti l’uguaglianza dei disabili, per quanto tali compiti non spettino a un’altro servizio specializzato dell’Amministrazione federale.
+è competente per l’esecuzione dei compiti federali concernenti
+l’uguaglianza dei disabili, per quanto tali compiti non spettino a un’altro servizio
+specializzato dell’Amministrazione federale.
+
 2 Promuove l’uguaglianza fra i disabili e i non disabili nei luoghi pubblici e si ado-
 
 pera per eliminare gli svantaggi di diritto o di fatto.
@@ -140,6 +149,10 @@ d.
 
 attua programmi, campagne d’informazione e progetti pilota;
 
+151.31
+
+O sui disabili
+
 e.
 
 tratta le questioni inerenti all’uguaglianza, a livello nazionale e internazionale;
@@ -148,10 +161,6 @@ f.
 
 prepara la legislazione federale nonché i rapporti e altri atti governativi
 federali in materia d’uguaglianza dei disabili;
-
-Eliminazione di svantaggi nei confronti dei disabili.O
-
-151.31
 
 g.
 
@@ -180,8 +189,7 @@ Art. 4
 Organizzazione
 (art. 19 LDis)
 
-L’Ufficio per le pari opportunità dei disabili è subordinato alla Segreteria generale
-del DFI.
+L’UFPD è subordinato alla Segreteria generale del DFI.
 
 Sezione 3:
 Esercizio dei diritti soggettivi e principio di proporzionalità
@@ -213,24 +221,24 @@ figurano nell’allegato 1 della presente ordinanza.
 2 L’organizzazione
 
 che intende disporre della legittimazione attiva presenta una
-domanda di riconoscimento all’Ufficio per le pari opportunità dei disabili. La
-domanda contiene i documenti necessari per verificare le condizioni di cui al capoverso 1 lettere a–c.
+domanda di riconoscimento all’UFPD. La domanda contiene i documenti necessari
+per verificare le condizioni di cui al capoverso 1 lettere a–c.
 
 3 L’organizzazione cui è riconosciuta la legittimazione attiva comunica senza indu-
 
 gio ogni cambiamento del suo scopo statutario, della sua forma giuridica o della sua
-designazione all’Ufficio per le pari opportunità dei disabili.
-4 L’Ufficio per le pari opportunità dei disabili controlla periodicamente che le orga-
+designazione all’UFPD.
+4 L’UFPD controlla periodicamente che le organizzazioni menzionate nell’allegato 1
 
-nizzazioni menzionate nell’allegato 1 continuino ad adempire le condizioni di legittimazione attiva. Se una di tali organizzazioni non adempie più le condizioni, il DFI
-propone al Consiglio federale di modificare l’allegato 1.
-
+continuino ad adempire le condizioni di legittimazione attiva. Se una di tali organizzazioni non adempie più le condizioni, il DFI propone al Consiglio federale di
+modificare l’allegato 1.
 3
 
 151.31
-Art. 6
 
-Diritti fondamentali
+Uguaglianza giuridica
+
+Art. 6
 
 Ponderazione degli interessi
 (art. 11 cpv. 1 LDis)
@@ -280,20 +288,25 @@ costruzione prima del rinnovo.
 
 spese preventivate senza tener conto di particolari provvedimenti per i disabili.
 
-4
-
-Eliminazione di svantaggi nei confronti dei disabili.O
-
-151.31
-
 Sezione 4:
 Prescrizioni applicabili alle costruzioni della Confederazione
 (art. 15 cpv. 2 LDis)
 
 Art. 8
-1 La norma SIA 500 «Costruire senza barriere» è determinante per:3
+1 La norma SIA 500 «Costruire senza barriere» è determinante per:4
 
-a.4 le unità amministrative che secondo l’articolo 8 dell’ordinanza del 5 dicembre 20085 sulla gestione immobiliare e la logistica della Confederazione
+4
+
+4
+
+Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1737).
+
+151.31
+
+O sui disabili
+
+a.5 le unità amministrative che secondo l’articolo 8 dell’ordinanza del 5 dicembre 20086 sulla gestione immobiliare e la logistica della Confederazione
 sono responsabili della gestione immobiliare;
 b.
 
@@ -302,13 +315,13 @@ le unità amministrative che costruiscono o sussidiano immobili d’abitazione;
 c.
 
 le unità amministrative che versano aiuti finanziari o indennità secondo la
-legge del 5 ottobre 19906 sui sussidi.
+legge del 5 ottobre 19907 sui sussidi.
 
 2 Le unità amministrative di cui al capoverso 1 elaborano, ciascuna per il proprio
 
 ambito di competenza, un programma atto a rendere le costruzioni e gli impianti
 conformi alle esigenze dei disabili, nei limiti dei mezzi finanziari disponibili.
-3 Sono fatte salve le disposizioni dell’OTDis7.
+3 Sono fatte salve le disposizioni dell’OTDis8.
 
 Sezione 5: Prestazioni della Confederazione
 Art. 9
@@ -318,7 +331,7 @@ Servizio diretto al pubblico
 1 Quando forniscono un servizio diretto al pubblico, le unità amministrative centrali
 
 e decentralizzate dell’Amministrazione federale e le organizzazioni e imprese ai
-sensi dell’articolo 2 della legge federale del 21 marzo 19978 sull’organizzazione del
+sensi dell’articolo 2 della legge federale del 21 marzo 19979 sull’organizzazione del
 Governo e dell’Amministrazione (LOGA) così come le organizzazioni e imprese
 titolari di una concessione federale prendono i provvedimenti edili e tecnici necessari per rendere le loro prestazioni accessibili ai disabili.
 2 In particolare, muniscono i loro apparecchi automatici di dispositivi adeguati affin-
@@ -327,31 +340,7 @@ ché i disabili li possano utilizzare.
 3 Forniscono la necessaria assistenza ai disabili che, per la natura della loro disabi-
 
 lità, non possono utilizzare autonomamente i dispositivi tecnici ausiliari.
-4 Sono fatte salve le disposizioni dell’OTDis9.
-
-3
-4
-5
-6
-7
-8
-9
-
-Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
-(RU 2010 1737).
-Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
-(RU 2010 1737).
-RS 172.010.21
-RS 616.1
-RS 151.34
-RS 172.010
-RS 151.34
-
-5
-
-151.31
-
-Diritti fondamentali
+4 Sono fatte salve le disposizioni dell’OTDis10.
 
 Art. 10
 
@@ -369,11 +358,32 @@ sussidiariamente, alle norme informatiche nazionali.
 2 Le seguenti unità amministrative e organi emanano le direttive necessarie allo
 
 scopo:
+5
+6
+7
+8
+9
+10
+
+Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1737).
+RS 172.010.21
+RS 616.1
+RS 151.34
+RS 172.010
+RS 151.34
+
+5
+
+151.31
+
+Uguaglianza giuridica
+
 a.
 
 il Consiglio informatico della Confederazione ai sensi dell’articolo 11
-dell’ordinanza del 26 settembre 200310 sull’informatica nell’Amministrazione federale e la Cancelleria federale, per le unità amministrative di cui
-all’articolo 2 capoverso 1 LOGA11;
+dell’ordinanza del 26 settembre 200311 sull’informatica nell’Amministrazione federale e la Cancelleria federale, per le unità amministrative di cui
+all’articolo 2 capoverso 1 LOGA12;
 
 b.
 
@@ -388,11 +398,11 @@ bili e con le organizzazioni professionali specializzate in materia d’informat
 comunicazione. Sono periodicamente aggiornate allo stato della tecnica.
 Art. 11
 
-Provvedimenti speciali a favore delle persone affette da disturbi
-del linguaggio, audiolese o ipovedenti
+Provvedimenti speciali a favore delle persone affette da disturbi del
+linguaggio, audiolese o ipovedenti
 (art. 14 cpv. 1 LDis)
 
-Le unità amministrative, organizzazioni e imprese ai sensi dell’articolo 2 LOGA12
+Le unità amministrative, organizzazioni e imprese ai sensi dell’articolo 2 LOGA13
 prendono, su richiesta di una persona affetta da disturbi del linguaggio, audiolesa o
 ipovedente, le necessarie disposizioni affinché tale persona possa incontrare il
 rappresentante competente dell’autorità e comunicare con lui. Tali disposizioni
@@ -410,19 +420,6 @@ Adeguamento dell’ambiente professionale
 
 datore di lavoro prende i necessari provvedimenti per adeguare l’ambiente
 professionale alle esigenze dei suoi impiegati disabili, segnatamente per quanto concerne:
-
-10
-11
-12
-
-6
-
-RS 172.010.58
-RS 172.010
-RS 172.010
-
-Eliminazione di svantaggi nei confronti dei disabili.O
-
 a.
 
 la sistemazione dei locali di lavoro;
@@ -443,11 +440,25 @@ e.
 
 la pianificazione della carriera professionale.
 
-151.31
-
 2 Prende i provvedimenti necessari per rendere la sua rete informatica interna (Intra-
 
 net) conforme ai principi enunciati nell’articolo 10 capoverso 1.
+
+11
+12
+13
+
+6
+
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
+RS 172.010
+RS 172.010
+
+151.31
+
+O sui disabili
+
 Art. 13
 
 Delegato all’integrazione dei disabili
@@ -493,13 +504,6 @@ della scrittura braille.
 2 La Confederazione può accordare aiuti finanziari alle organizzazioni e agli istituti a
 
 scopo non lucrativo d’importanza nazionale che:
-
-7
-
-151.31
-
-Diritti fondamentali
-
 a.
 
 prestano l’assistenza necessaria alle persone affette da disturbi del linguaggio, audiolese o ipovedenti affinché possano comunicare fra loro e con le
@@ -511,6 +515,12 @@ partecipano alla formazione di assistenti specializzati nella comunicazione
 con le persone affette da disturbi del linguaggio, audiolese o ipovedenti.
 
 3 Gli aiuti sono concessi soltanto per programmi di durata limitata.
+
+7
+
+151.31
+
+Uguaglianza giuridica
 
 Art. 17
 
@@ -581,8 +591,6 @@ permettono di sperimentare forme di collaborazione fra disabili e non disabili.
 
 2 L’aiuto finanziario è concesso unicamente se il progetto pilota:
 
-8
-
 a.
 
 ha un impatto che perdura oltre il periodo di versamento dell’aiuto;
@@ -595,11 +603,7 @@ c.
 
 presenta un carattere sperimentale.
 
-Eliminazione di svantaggi nei confronti dei disabili.O
-
 Art. 19
-
-151.31
 
 Contributo autonomo
 
@@ -611,10 +615,14 @@ Presentazione della domanda
 
 1 La domanda di aiuto finanziario ai sensi della presente ordinanza va indirizzata
 
-all’Ufficio per le pari opportunità dei disabili.
-2 L’Ufficio per le pari opportunità dei disabili stabilisce per ogni anno i termini di
+all’UFPD.
+8
 
-presentazione.13
+151.31
+
+O sui disabili
+
+2 L’UFPD stabilisce per ogni anno i termini di presentazione.14
 3 Alla domanda si allega:
 
 a.
@@ -650,11 +658,8 @@ Art. 21
 
 Esame delle domande
 
-1 L’Ufficio per le pari opportunità dei disabili esamina le domande d’aiuto finanzia-
-
-rio. Può far capo a periti.
+1 L’UFPD esamina le domande d’aiuto finanziario. Può far capo a periti.
 2 Nell’esame presta particolare attenzione ai progetti che considerano le esigenze
-
 specifiche delle donne disabili.
 3 Può esigere che il progetto sia rielaborato o coordinato con altri progetti.
 
@@ -668,7 +673,25 @@ con un importo forfetario o proporzionale alle spese. Se è proporzionale alle s
 se ne fissa in anticipo l’importo massimo.
 2 L’aiuto finanziario è corrisposto sotto forma di versamento unico o periodico.
 
-13
+Art. 23
+
+Decisione
+
+Il DFI decide sulla concessione degli aiuti finanziari. Può delegare tale competenza
+all’UFPD.
+Art. 24
+
+Sorveglianza e resoconto
+
+1 L’UFPD sorveglia l’esecuzione del progetto.
+2 Il
+
+richiedente informa regolarmente l’UFPD sullo svolgimento del progetto e
+consegna un rapporto finale, al più tardi tre mesi dopo la conclusione dei lavori.
+
+3 L’UFPD emana istruzioni sulla stesura del rapporto.
+
+14
 
 Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
 (RU 2010 1737).
@@ -676,33 +699,13 @@ Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 201
 9
 
 151.31
-Art. 23
-
-Diritti fondamentali
-
-Decisione
-
-Il DFI decide sulla concessione degli aiuti finanziari. Può delegare tale competenza
-all’Ufficio per le pari opportunità dei disabili.
-Art. 24
-
-Sorveglianza e resoconto
-
-1 L’Ufficio per le pari opportunità dei disabili sorveglia l’esecuzione del progetto.
-2 Il richiedente informa regolarmente l’Ufficio per le pari opportunità dei disabili
-
-sullo svolgimento del progetto e consegna un rapporto finale, al più tardi tre mesi
-dopo la conclusione dei lavori.
-3 L’Ufficio per le pari opportunità dei disabili emana istruzioni sulla stesura del rap-
-
-porto.
 Art. 25
+
+Uguaglianza giuridica
 
 Valutazione del progetto
 
-1 L’Ufficio per le pari opportunità dei disabili esamina la valutazione del progetto
-
-effettuata dal richiedente.
+1 L’UFPD esamina la valutazione del progetto effettuata dal richiedente.
 2 Può far capo a periti.
 
 Sezione 8: Disposizioni finali
@@ -721,60 +724,90 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 151.31
 
-Eliminazione di svantaggi nei confronti dei disabili.O
+O sui disabili
 
-Allegato 114
+Allegato 115
 (art. 5)
 
 Organizzazioni cui è riconosciuta la legittimazione attiva
 1.
+
+AGILE.CH Le organizzazioni di persone con andicap
+
 2.
+
+Federazione Ticinese Integrazione Andicap (FTIA)
+
 3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
 
-14
-
-Aiuto Reciproco Svizzero Andicap (AGILE)
-Federazione ticinese integrazione andicap (FTIA)
 pro audito schweiz
-PRO INFIRMIS
+
+4.
+
+Pro Infirmis
+
+5.
+
 Procap
-Integration Handicap – Federazione svizzera per l’integrazione degli handicappati
+
+6.
+
+Inclusion Handicap
+
+7.
+
 Associazione svizzera dei paraplegici (SPA)
+
+8.
+
 Federazione svizzera dei ciechi e deboli di vista (FSC)
+
+9.
+
 Unione svizzera dei ciechi Aiuto reciproco di ciechi e ipovedenti (USC)
+
+10.
+
 Unione centrale svizzera per il bene dei ciechi (UBCB)
+
+11.
+
 Associazione Svizzera per organizzazioni a favore delle persone audiolese
 (Sonos)
-Fondation en faveur d’un environnement architectural adapté aux
-handicapés
 
-Nuovo testo giusta il n. II dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
-(RU 2010 1737).
+12.
+
+Stiftung zur Förderung einer behindertengerechten baulichen Umwelt
+
+13.
+
+Federazione Svizzera dei Sordi (SGB-FSS)
+
+14.
+
+insieme Federazione svizzera delle associazioni dei genitori di persone
+portatrici di handicap mentale
+
+15
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5561).
 
 11
 
 151.31
 
-Diritti fondamentali
+Uguaglianza giuridica
 
 Allegato 2
 (art. 26)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…15
+…16
 
-15
+16
 
 12
 
-La modifica può essere consultata alla RU 2003 4501.
+La mod. può essere consultata alla RU 2003 4501.

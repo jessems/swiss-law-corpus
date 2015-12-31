@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Verordnung vom 19. November 2003 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsverordnung, BehiV)"
 short: "BehiV"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20100601-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.31
 
 (Behindertengleichstellungsverordnung, BehiV)
-vom 19. November 2003 (Stand am 1. Juni 2010)
+vom 19. November 2003 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 in Ausführung des Behindertengleichstellungsgesetzes vom 13. Dezember 20021
@@ -33,7 +33,8 @@ Gegenstand
 
 a.
 
-der Organisation des Eidgenössischen Büros für die Gleichstellung der Menschen mit Behinderungen;
+der Organisation des Eidgenössischen Büros für die Gleichstellung von
+Menschen mit Behinderungen (EBGB);
 
 b.
 
@@ -73,7 +74,7 @@ SR 151.34
 151.31
 Art. 2
 
-Grundrechte
+Rechtsgleichheit
 
 Begriffe
 
@@ -113,19 +114,17 @@ f.
 Internet (Art. 14 Abs. 2 BehiG): Durch unterschiedliche Anwendungen genutztes Computernetzwerk, welches mit einem Webbrowser oder einer anderen benutzerseitigen Zugangstechnologie genutzt wird.
 
 2. Abschnitt:
-Eidgenössisches Büro für die Gleichstellung der Menschen
+Eidgenössisches Büro für die Gleichstellung von Menschen
 mit Behinderungen
 Art. 3
 
 Aufgaben
 (Art. 19 BehiG)
 
-1 Das eidgenössische Büro für die Gleichstellung der Menschen mit Behinderungen
+1 Das EBGB ist für Bundesaufgaben im Zusammenhang mit der Gleichstellung der
 
-(Behindertengleichstellungsbüro, EBGB) ist für Bundesaufgaben im Zusammenhang
-mit der Gleichstellung der Menschen mit Behinderungen zuständig, soweit sie nicht
-von anderen besonderen Fachstellen der Bundesverwaltung wahrgenommen werden
-müssen.
+Menschen mit Behinderungen zuständig, soweit sie nicht von anderen besonderen
+Fachstellen der Bundesverwaltung wahrgenommen werden müssen.
 2 Es fördert die Gleichstellung von behinderten mit nicht behinderten Menschen im
 
 öffentlichen Raum und setzt sich für die Beseitigung der rechtlichen oder tatsächlichen Benachteiligungen ein.
@@ -165,8 +164,7 @@ Es bereitet die Gesetzgebung sowie Berichte und andere Regierungstätigkeiten im
 g.
 
 Es äussert sich zu andern Gesetzgebungsvorhaben und Massnahmen des
-Bundes, welche die Frage der Gleichstellung der Behinderten besonders
-betreffen.
+Bundes, welche die Frage der Gleichstellung der Behinderten besonders betreffen.
 
 h.
 
@@ -190,7 +188,7 @@ Art. 4
 Organisation
 (Art. 19 BehiG)
 
-Das Behindertengleichstellungsbüro ist dem Generalsekretariat des EDI unterstellt.
+Das EBGB ist dem Generalsekretariat des EDI unterstellt.
 
 3. Abschnitt:
 Geltendmachung von Rechtsansprüchen und
@@ -223,21 +221,23 @@ die in Anhang 1 dieser Verordnung aufgeführt sind.
 
 151.31
 
-Grundrechte
+Rechtsgleichheit
 
 2 Gesuche um Anerkennung als beschwerde- und klageberechtigte Organisation sind
 
-dem Behindertengleichstellungsbüro einzureichen. Den Gesuchen sind alle Dokumente, die zur Überprüfung der Voraussetzungen gemäss Absatz 1 Buchstaben a–c
-notwendig sind, beizulegen.
+dem EBGB einzureichen. Den Gesuchen sind alle Dokumente, die zur Überprüfung
+der Voraussetzungen gemäss Absatz 1 Buchstaben a–c notwendig sind, beizulegen.
 3 Ändern
 
 beschwerde- und klageberechtigte Organisationen ihren statutarischen
-Zweck, ihre Rechtsform oder ihre Bezeichnung, so teilen sie dies dem Behindertengleichstellungsbüro unverzüglich mit.
+Zweck, ihre Rechtsform oder ihre Bezeichnung, so teilen sie dies dem EBGB unverzüglich mit.
 
-4 Das Behindertengleichstellungsbüro kontrolliert periodisch, ob die beschwerde-
+4 Das
 
-und klageberechtigten Organisationen die Voraussetzungen für das Beschwerdeund Klagerecht erfüllen. Stellt es fest, dass eine Organisation diesen nicht mehr
-genügt, so beantragt das EDI dem Bundesrat, den Anhang 1 entsprechend zu ändern.
+EBGB kontrolliert periodisch, ob die beschwerde- und klageberechtigten
+Organisationen die Voraussetzungen für das Beschwerde- und Klagerecht erfüllen.
+Stellt es fest, dass eine Organisation diesen nicht mehr genügt, so beantragt das EDI
+dem Bundesrat, den Anhang 1 entsprechend zu ändern.
 Art. 6
 
 Abwägung der Interessen
@@ -361,7 +361,7 @@ SR 151.34
 
 151.31
 
-Grundrechte
+Rechtsgleichheit
 
 Art. 10
 
@@ -403,6 +403,21 @@ Behörden aufsuchen und mit ihnen kommunizieren kann. Diese Vorkehren sind
 innert einer Frist zu treffen, die der Dringlichkeit und den Umständen Rechnung
 trägt.
 
+10
+11
+12
+
+6
+
+SR 172.010
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe Heute: V vom 9. Dez. 2011 (SR 172.010.58).
+SR 172.010
+
+Behindertengleichstellungsverordnung
+
+151.31
+
 6. Abschnitt: Massnahmen im Bereich des Bundespersonals
 (Art. 13 BehiG)
 
@@ -413,13 +428,6 @@ Anpassung des beruflichen Umfelds
 1 Der Arbeitgeber ergreift die notwendigen Massnahmen, um das berufliche Umfeld
 
 entsprechend den Bedürfnissen seiner behinderten Angestellten zu gestalten, insbesondere durch Anpassung der folgenden Bereiche:
-
-10
-11
-12
-
-6
-
 a.
 
 Arbeitsräume;
@@ -427,12 +435,6 @@ Arbeitsräume;
 b.
 
 Arbeitsplätze;
-
-SR 172.010
-SR 172.010.58
-SR 172.010
-
-Behindertengleichstellungsverordnung
 
 c.
 
@@ -446,11 +448,9 @@ e.
 
 Karrierenplanung.
 
-151.31
+2 Er ergreift die notwendigen Massnahmen zur Anpassung des internen Informa-
 
-2 Er ergreift die notwendigen Massnahmen zur Anpassung des internen Informatik-
-
-netzwerkes (Intranet) gemäss den in Artikel 10 Absatz 1 aufgestellten Grundsätzen.
+tiknetzwerkes (Intranet) gemäss den in Artikel 10 Absatz 1 aufgestellten Grundsätzen.
 Art. 13
 
 Integrationsbeauftragte
@@ -485,8 +485,12 @@ a.
 die notwendigen personellen und organisatorischen Massnahmen ergreifen,
 um den sprach-, hör- oder sehbehinderten Kindern und Jugendlichen die
 Ausbildung in Regelklassen zu ermöglichen;
+7
 
+151.31
 b.
+
+Rechtsgleichheit
 
 den nicht sprach-, hör- oder sehbehinderten Kindern und Jugendlichen das
 Erlernen der Gebärdensprache oder der Brailleschrift anbieten.
@@ -506,12 +510,7 @@ mit sprach-, hör- oder sehbehinderten Personen beteiligen.
 
 3 Die Finanzhilfen werden nur für befristete Programme ausgerichtet.
 
-7
-
-151.31
 Art. 17
-
-Grundrechte
 
 Beiträge für Programme zur Integration Behinderter
 (Art. 16 Abs. 3 BehiG)
@@ -578,6 +577,8 @@ Zusammenarbeitsformen von Behinderten mit Nichtbehinderten erproben.
 
 2 Beiträge werden nur geleistet, wenn die Versuche:
 
+8
+
 a.
 
 über die Dauer der Beitragszahlung hinaus wirken;
@@ -590,7 +591,11 @@ c.
 
 experimentellen Charakter aufweisen.
 
+Behindertengleichstellungsverordnung
+
 Art. 19
+
+151.31
 
 Eigenleistung
 
@@ -600,21 +605,8 @@ Art. 20
 
 Einreichung der Gesuche
 
-1 Gesuche um Finanzhilfen nach dieser Verordnung sind beim Behindertengleich-
-
-stellungsbüro einzureichen.
-2 Das Behindertengleichstellungsbüro legt die jährlichen Eingabetermine fest.13
-13
-
-8
-
-Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
-(AS 2010 1737).
-
-Behindertengleichstellungsverordnung
-
-151.31
-
+1 Gesuche um Finanzhilfen nach dieser Verordnung sind beim EBGB einzureichen.
+2 Das EBGB legt die jährlichen Eingabetermine fest.13
 3 Dem Gesuch müssen beigelegt werden:
 
 a.
@@ -649,9 +641,7 @@ Art. 21
 
 Prüfung der Gesuche
 
-1 Das Behindertengleichstellungsbüro prüft die Gesuche um Finanzhilfen. Es kann
-
-Fachleute beiziehen.
+1 Das EBGB prüft die Gesuche um Finanzhilfen. Es kann Fachleute beiziehen.
 2 Es trägt dabei den besonderen Bedürfnissen von Frauen mit Behinderungen Rech-
 
 nung.
@@ -673,30 +663,34 @@ Art. 23
 
 Entscheid
 
-Das EDI entscheidet über die Gewährung von Finanzhilfen. Es kann diese Kompetenz ans Behindertengleichstellungsbüro delegieren.
-Art. 24
+Das EDI entscheidet über die Gewährung von Finanzhilfen. Es kann diese Kompetenz ans EBGB delegieren.
+13
 
-Überwachung und Berichterstattung
-
-1 Das Behindertengleichstellungsbüro überwacht die Durchführung der Projekte.
-2 Die Gesuchstellerin oder der Gesuchsteller berichtet dem Behindertengleichstel-
-
-lungsbüro regelmässig über den Verlauf des Projekts und reicht ihm spätestens drei
-Monate nach dessen Abschluss einen Schlussbericht ein.
-3 Das Behindertengleichstellungsbüro erlässt Weisungen über die Berichterstattung.
+Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1737).
 
 9
 
 151.31
-Art. 25
+Art. 24
 
-Grundrechte
+Rechtsgleichheit
+
+Überwachung und Berichterstattung
+
+1 Das EBGB überwacht die Durchführung der Projekte.
+2 Die Gesuchstellerin oder der Gesuchsteller berichtet dem EBGB regelmässig über
+
+den Verlauf des Projekts und reicht ihm spätestens drei Monate nach dessen Abschluss einen Schlussbericht ein.
+3 Das EBGB erlässt Weisungen über die Berichterstattung.
+
+Art. 25
 
 Evaluation
 
-1 Das Behindertengleichstellungsbüro überprüft die Evaluation der Projekte durch
+1 Das EBGB überprüft die Evaluation der Projekte durch die Gesuchstellerin oder
 
-die Gesuchstellerin oder den Gesuchsteller.
+den Gesuchsteller.
 2 Es kann Fachleute beiziehen.
 
 8. Abschnitt: Schlussbestimmungen
@@ -713,51 +707,82 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 10
 
+151.31
+
 Behindertengleichstellungsverordnung
 
-151.31
 Anhang 114
 (Art. 5)
 
 Verzeichnis der nach BehiG beschwerde- und klageberechtigten
 Behindertenorganisationen
 1.
+
+AGILE.CH Die Organisationen von Menschen mit Behinderung
+
 2.
+
+Federazione Ticinese Integrazione Andicap (FTIA)
+
 3.
+
+pro audito schweiz
+
 4.
+
+Pro Infirmis
+
 5.
+
+Procap
+
 6.
+
+Inclusion Handicap
+
 7.
+
+Schweizer Paraplegiker-Vereinigung (SPV)
+
 8.
+
+Schweizerischer Blinden- und Sehbehindertenverband (SBV)
+
 9.
+
+Schweizerischer Blindenbund Selbsthilfe blinder und sehbehinderter Menschen (SBb)
+
 10.
+
+Schweizerischer Zentralverein für das Blindenwesen (SZB)
+
 11.
+
+Schweizerischer Verband für Gehörlosen- und Hörgeschädigten-Organisationen (Sonos)
+
 12.
+
+Stiftung zur Förderung einer behindertengerechten baulichen Umwelt
+
+13.
+
+Schweizerischer Gehörlosenbund (SGB-FSS)
+
+14.
+
+Insieme Schweizerische Vereinigung der Elternvereine für Menschen mit
+einer geistigen Behinderung
 
 14
 
-Behinderten-Selbsthilfe Schweiz (AGILE)
-Federazione ticinese integrazione andicap (FTIA)
-pro audito schweiz
-PRO INFIRMIS
-Procap
-Integration Handicap – Schweizerische Arbeitsgemeinschaft zur Eingliederung Behinderter
-Schweizer Paraplegiker-Vereinigung (SPV)
-Schweizerischer Blinden- und Sehbehindertenverband (SBV)
-Schweizerischer Blindenbund Selbsthilfe blinder und sehbehinderter
-Menschen (SBb)
-Schweizerischer Zentralverein für das Blindenwesen (SZB)
-Schweizerischer Verband für Gehörlosen- und HörgeschädigtenOrganisationen (Sonos)
-Stiftung zur Förderung einer behindertengerechten baulichen Umwelt
-
-Fassung gemäss Ziff. II der V vom 28. April 2010, in Kraft seit 1. Juni 2010
-(AS 2010 1737).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5561).
 
 11
 
 151.31
 
-Grundrechte
+Rechtsgleichheit
 
 Anhang 2
 (Art. 26)
