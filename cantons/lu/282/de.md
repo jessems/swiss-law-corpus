@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/282/versions/2449/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/282/versions/2579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10398"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Anwaltspraktikum und die für die Ausübung des Anwaltsb
 
 (APV)
 
-vom 16.05.2002 (Stand 01.06.2013)
+vom 16.05.2002 (Stand 01.01.2016)
 
 Das Obergericht des Kantons Luzern,
 
@@ -301,7 +301,7 @@ beschliesst:
 
 ###### § 36 Gebühr für die Anwaltsprüfung und die Eignungsprüfung
 
-<sup>1</sup> Die Prüfungsgebühr beträgt 1500 Franken.
+<sup>1</sup> Die Prüfungsgebühr beträgt 2000 Franken. \*
 
 <sup>2</sup> Wird die schriftliche Prüfung trotz Zulassung nicht angetreten, geht ein Betrag von 200 Franken an die Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die ganze Gebühr.
 
@@ -357,6 +357,7 @@ G 2002 155
 | § 20 Abs. 2 | 23.03.2010 | 28.03.2010 | geändert | G 2010 59 |
 | § 29 Abs. 1 | 14.12.2012 | 01.01.2013 | geändert | G 2012 429 |
 | § 33 Abs. 1 | 14.12.2012 | 01.01.2013 | geändert | G 2012 429 |
+| § 36 Abs. 1 | 12.10.2015 | 01.01.2016 | geändert | G 2015 247 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -372,6 +373,7 @@ G 2002 155
 | 14.12.2012 | 01.01.2013 | § 7 | geändert | G 2012 429 |
 | 14.12.2012 | 01.01.2013 | § 29 Abs. 1 | geändert | G 2012 429 |
 | 14.12.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | G 2012 429 |
+| 12.10.2015 | 01.01.2016 | § 36 Abs. 1 | geändert | G 2015 247 |
 
 [^1]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 40
