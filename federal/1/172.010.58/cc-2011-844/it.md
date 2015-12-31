@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordinanza del 9 dicembre 2011 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF)"
 short: "OIAF"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20120101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’Amministrazione federale
 172.010.58
 
 (Ordinanza sull’informatica nell’Amministrazione federale, OIAF)
-del 9 dicembre 2011 (Stato 1° gennaio 2012)
+del 9 dicembre 2011 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge del 21 marzo 19971 sull’organizzazione
@@ -73,7 +73,7 @@ RS 172.010.1
 172.010.58
 Art. 3
 
-Ordinanza sull’informatica nell’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 Definizioni
 
@@ -148,7 +148,7 @@ critiche, come quelle per l’approvvigionamento energetico, la logistica e la s
 
 2
 
-Organizzazione dell’Amministrazione federale
+O sull’informatica nell’Amministrazione federale
 
 172.010.58
 
@@ -222,7 +222,7 @@ esterni, il dipartimento o la Cancelleria federale decide:
 
 172.010.58
 
-Ordinanza sull’informatica nell’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -236,8 +236,8 @@ da quali fornitori di prestazioni interni è acquisita la prestazione TIC.
 4 È fatta salva la legislazione sugli acquisti pubblici.
 
 Capitolo 3:
-Sicurezza TIC e Stato maggiore speciale per la sicurezza
-delle informazioni
+Sicurezza TIC e Stato maggiore speciale per la sicurezza delle
+informazioni
 Art. 10
 
 Protezione dei mezzi TIC e dei dati
@@ -289,7 +289,7 @@ disciplinati i dettagli della sua organizzazione e del suo lavoro.
 
 4
 
-Organizzazione dell’Amministrazione federale
+O sull’informatica nell’Amministrazione federale
 
 172.010.58
 
@@ -368,7 +368,7 @@ lavorativi).
 
 172.010.58
 
-Ordinanza sull’informatica nell’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 2 Collabora in particolare alla preparazione degli affari importanti del Consiglio
 
@@ -442,7 +442,7 @@ gestire la «Centrale d’annuncio e d’analisi per la sicurezza dell’informa
 MELANI» in collaborazione con il Servizio delle attività informative della
 Confederazione;
 
-Organizzazione dell’Amministrazione federale
+O sull’informatica nell’Amministrazione federale
 
 172.010.58
 
@@ -504,18 +504,19 @@ sicurezza informatica dei dipartimenti e della Cancelleria federale.
 
 delle finanze (CDF), dell’IFPDT e dei Servizi del Parlamento. In casi specifici
 possono essere coinvolte altre persone con funzione consultiva.
-
 3
+
 4
 
-RS 172.056.15
+[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
+5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
 RS 172.215.1
 
 7
 
 172.010.58
 
-Ordinanza sull’informatica nell’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 3 Il C-SI è diretto dall’Incaricato della sicurezza informatica della Confederazione.
 4 È l’organo consultivo dell’ODIC per tutte le questioni inerenti alla sicurezza TIC.
@@ -550,7 +551,7 @@ alla condotta.
 4 Il CGPSC coordina le decisioni tra l’AFF, l’UFPER, l’UFCL, la Logistica e gli
 
 Immobili del DDPS e l’ODIC in materia di assistenza TIC ai processi di supporto
-impiegati in tutta l’Amministrazione federale per le finanze, il personale, le costruzioni, la logistica e la gestione immobiliare.
+impiegati in tutta l’Amministrazione federale per le finanze, il personale, le costruzioni, la logistica, il controllo gestionale degli acquisti e la gestione immobiliare.5
 
 Sezione 2: Beneficiari di prestazioni
 Art. 21
@@ -576,9 +577,14 @@ approntano un portafoglio dei loro studi, progetti e applicazioni (portafoglio T
 
 ogni momento delle necessarie informazioni in materia di direzione e gestione.
 
+5
+
 8
 
-Organizzazione dell’Amministrazione federale
+Nuovo testo giusta il n. III 2 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4873).
+
+O sull’informatica nell’Amministrazione federale
 
 172.010.58
 
@@ -623,43 +629,45 @@ Procedura
 seguenti atti:
 a.
 
-legge federale del 16 dicembre 19945 sugli acquisti pubblici;
+legge federale del 16 dicembre 19946 sugli acquisti pubblici;
 
 b.
 
-ordinanza dell’11 dicembre 19956 sugli acquisti pubblici;
+ordinanza dell’11 dicembre 19957 sugli acquisti pubblici;
 
 c.
 
-ordinanza del 22 novembre 20067 concernente l’organizzazione degli acquisti pubblici della Confederazione;
+ordinanza del 22 novembre 20068 concernente l’organizzazione degli acquisti pubblici della Confederazione;
 
 d.
 
-ordinanza del 5 dicembre 20088 sulla gestione immobiliare e la logistica della Confederazione;
+ordinanza del 5 dicembre 20089 sulla gestione immobiliare e la logistica della Confederazione;
 
 2 In caso di acquisizione di prestazioni presso un fornitore esterno, le direttive TIC
 
 sono parte integrante della documentazione del bando di concorso.
-3 Il beneficiario delle prestazioni verifica in modo appropriato il rispetto delle diret-
 
-tive TIC da parte del fornitore esterno.
-
-5
 6
 7
 8
 
+9
+
 RS 172.056.1
 RS 172.056.11
-RS 172.056.15
+[RU 2006 5613, 2009 6149 n. III 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012
+5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
 RS 172.010.21
 
 9
 
 172.010.58
-Art. 26
 
-Ordinanza sull’informatica nell’Amministrazione federale
+Consiglio federale e Amministrazione federale
+
+3 Il beneficiario delle prestazioni verifica in modo appropriato il rispetto delle direttive TIC da parte del fornitore esterno.
+
+Art. 26
 
 Contratti modello
 
@@ -674,7 +682,7 @@ Gestione finanziaria delle TIC
 1 La preventivazione e la contabilizzazione dei mezzi TIC vengono di norma effet-
 
 tuate a livello decentralizzato secondo le disposizioni della legge federale del
-7 ottobre 20059 sulle finanze della Confederazione.
+7 ottobre 200510 sulle finanze della Confederazione.
 2 L’ODIC gestisce i mezzi preventivati a livello centrale per la fornitura dei servizi
 
 standard. L’esercizio dei servizi standard è di principio preventivato a livello decentralizzato dai beneficiari di prestazioni e fatturato a questi ultimi in funzione delle
@@ -703,20 +711,19 @@ Art. 29
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 26 settembre 200310 sull’informatica nell’Amministrazione fede-
+1 L’ordinanza del 26 settembre 200311 sull’informatica nell’Amministrazione fede-
 
 rale è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
-
-9
 10
+11
 
 10
 
 RS 611.0
 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491]
 
-Organizzazione dell’Amministrazione federale
+O sull’informatica nell’Amministrazione federale
 
 Art. 30
 
@@ -730,17 +737,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 
 172.010.58
 
-Ordinanza sull’informatica nell’Amministrazione federale
+Consiglio federale e Amministrazione federale
 
 Allegato
 (art. 29 cpv. 2)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…11
-
-11
+…12
 
 12
 
-Le modifiche possono essere consultate alla RU 2011 6093.
+12
+
+Le mod. possono essere consultate alla RU 2011 6093.

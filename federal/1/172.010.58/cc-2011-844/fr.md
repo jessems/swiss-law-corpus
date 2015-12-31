@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Ordonnance du 9 décembre 2011 sur l'informatique et la télécommunication dans l'administration fédérale (Ordonnance sur l'informatique dans l'administration fédérale, OIAF)"
 short: "OIAF"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20120101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’administration fédérale
 172.010.58
 
 (Ordonnance sur l’informatique dans l’administration fédérale, OIAF)
-du 9 décembre 2011 (Etat le 1er janvier 2012)
+du 9 décembre 2011 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -79,7 +79,7 @@ RS 172.010.1
 172.010.58
 Art. 3
 
-Organisation de l’administration fédérale
+Conseil fédéral et administration fédérale
 
 Définitions
 
@@ -155,7 +155,7 @@ des TIC.
 lisée, fréquemment utilisée dans l’administration fédérale et répondant à des exigences identiques ou similaires des bénéficiaires de prestations.
 2
 
-Ordonnance sur l’informatique dans l’administration fédérale
+O sur l’informatique dans l’administration fédérale
 
 172.010.58
 
@@ -222,7 +222,7 @@ chaque projet ou application, la façon dont sont pris en compte les conditions 
 172.010.58
 Art. 9
 
-Organisation de l’administration fédérale
+Conseil fédéral et administration fédérale
 
 Acquisition des prestations
 
@@ -283,7 +283,7 @@ l’état de la sécurité en matière de TIC.
 
 4
 
-Ordonnance sur l’informatique dans l’administration fédérale
+O sur l’informatique dans l’administration fédérale
 
 Art. 12
 
@@ -323,8 +323,7 @@ pour les différents projets. Ce faisant, ils veillent à respecter les directiv
 présente ordonnance.
 4 Ils informent les organes communs des projets en cours et futurs dans le domaine
 
-des applications spécialisées de police et veillent à ce que ces dernières soient
-conformes aux décisions prises par les organes communs.
+des applications spécialisées de police et veillent à ce que ces dernières soient conformes aux décisions prises par les organes communs.
 
 Chapitre 5
 Section 1
@@ -355,7 +354,7 @@ TIC par le biais du contrôle de gestion et fixe des mesures si nécessaire;
 172.010.58
 d.
 
-Organisation de l’administration fédérale
+Conseil fédéral et administration fédérale
 
 décide dans quels domaines il convient d’édicter ou d’adapter des directives
 concernant les TIC;
@@ -431,7 +430,7 @@ Elle recense à cet effet les exigences des départements et de la Chancellerie
 fédérale. Elle est responsable de la gestion financière des TIC au niveau de
 la Confédération, ainsi que des instruments d’aide au pilotage et à la gestion
 
-Ordonnance sur l’informatique dans l’administration fédérale
+O sur l’informatique dans l’administration fédérale
 
 172.010.58
 
@@ -444,11 +443,8 @@ de décider de dérogations aux directives qu’elle a édictées;
 f.
 
 de statuer sur les propositions des départements, de la Chancellerie fédérale
-et des unités administratives relatives aux réglementations particulières
-concernant l’octroi de droits et de mandats importants du point de vue de la
-sécurité, notamment en rapport avec les pare-feu, les droits d’accès et les
-privilèges. En cas de risque pour l’administration fédérale, elle décide de
-mesures de sécurité spécifiques en matière de TIC;
+et des unités administratives relatives aux réglementations particulières concernant l’octroi de droits et de mandats importants du point de vue de la sécurité, notamment en rapport avec les pare-feu, les droits d’accès et les privilèges. En cas de risque pour l’administration fédérale, elle décide de mesures
+de sécurité spécifiques en matière de TIC;
 
 g.
 
@@ -479,14 +475,16 @@ l.
 de diriger le «Service des technologies de l’information dans les marchés
 publics» (art. 21 de l’O du 22 nov. 2006 sur l’organisation des marchés publics de la Confédération3).
 
-2 Elle collabore avec les cantons, les organisations pertinentes, les milieux économi-
+2 Elle collabore avec les cantons, les organisations pertinentes, les milieux écono-
 
-ques et des partenaires étrangers; elle représente la Confédération dans les organisations concernées.
+miques et des partenaires étrangers; elle représente la Confédération dans les organisations concernées.
 3 Elle institue des organes dans le cadre de ses tâches. Les départements et la Chancellerie fédérale désignent leurs représentants, qui doivent répondre aux exigences et
 disposer des connaissances spécialisées nécessaires.
 4 Elle peut déléguer des décisions de portée mineure concernant notamment des
 dérogations à ses directives concernant les TIC, des exigences quant à l’exploitation
 des TIC ou le déroulement de projets et de programmes:
+
+3
 
 a.
 
@@ -496,7 +494,16 @@ b.
 
 à des organisations de programme ou de projet.
 
+[RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2.
+RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des
+marchés publics de l’administration fédérale (RS 172.056.15).
+
+7
+
+172.010.58
 Art. 18
+
+Conseil fédéral et administration fédérale
 
 Conseil de l’informatique de la Confédération
 
@@ -504,18 +511,6 @@ Conseil de l’informatique de la Confédération
 
 pilotage des TIC (art. 20a de l’O du 17 fév. 2010 sur l’organisation du Département
 fédéral des finances4) et d’un représentant nommément désigné de chaque département et de la Chancellerie fédérale. Le délégué en assure la présidence.
-3
-4
-
-RS 172.056.15
-RS 172.215.1
-
-7
-
-172.010.58
-
-Organisation de l’administration fédérale
-
 2 Un
 
 représentant de l’Administration fédérale des finances (AFF), du Préposé
@@ -569,16 +564,24 @@ d’armasuisse (Logistique & Immobilier DDPS).
 
 un représentant de la Base d’aide au commandement (BAC) y participent avec voix
 consultative.
+
+4
+
+8
+
+RS 172.215.1
+
+O sur l’informatique dans l’administration fédérale
+
+172.010.58
+
 4 Il
 
 coordonne les décisions entre l’AFF, l’OFPER, l’OFCL, la logistique et
 l’immobilier du DDPS et l’UPIC en matière d’appui, par les TIC, des processus de
 soutien utilisés dans l’ensemble de l’administration fédérale pour les finances, le
-personnel, les constructions, la logistique et la gestion immobilière.
-
-8
-
-Ordonnance sur l’informatique dans l’administration fédérale
+personnel, les constructions, la logistique, le controlling des achats et la gestion
+immobilière.5
 
 Section 2
 
@@ -587,8 +590,6 @@ Bénéficiaires de prestations
 Art. 21
 
 Principes
-
-172.010.58
 
 1 Les bénéficiaires de prestations sont les unités et les services mentionnés à l’art. 2.
 2 Les
@@ -627,7 +628,18 @@ Principes
 concernant les TIC et des décisions du Conseil fédéral, du DFF, de l’UPIC et des
 départements ou de la Chancellerie fédérale dans leurs domaines de compétences
 respectifs.
+
+5
+
+Nouvelle teneur selon le ch. III 2 de l’O du 18 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4873).
+
+9
+
+172.010.58
 Art. 24
+
+Conseil fédéral et administration fédérale
 
 Tâches des fournisseurs de prestations internes
 
@@ -643,15 +655,9 @@ quement et de manière transparente, les coûts et recettes relatifs aux service
 assument les rôles définis par le Conseil fédéral dans le modèle de marché. Dans ce
 contexte, ils sont responsables de l’exploitation, y compris la coordination opérationnelle avec les autres fournisseurs de prestations nécessaires.
 
-9
-
-172.010.58
-
-Organisation de l’administration fédérale
-
 Section 4
-Acquisition de prestations en matière de TIC auprès de fournisseurs
-externes
+Acquisition de prestations en matière de TIC auprès de
+fournisseurs externes
 Art. 25
 
 Procédure
@@ -661,21 +667,21 @@ Procédure
 seurs externes est régie par:
 a.
 
-la loi du 16 décembre 1994 sur les marchés publics5;
+la loi du 16 décembre 1994 sur les marchés publics6;
 
 b.
 
-l’ordonnance du 11 décembre 1995 sur les marchés publics6;
+l’ordonnance du 11 décembre 1995 sur les marchés publics7;
 
 c.
 
 l’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics
-de la Confédération7;
+de la Confédération8;
 
 d.
 
 l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la
-logistique de la Confédération8;
+logistique de la Confédération9;
 
 2 En cas d’acquisitions de prestations auprès d’un fournisseur externe, les directives
 
@@ -690,6 +696,25 @@ Contrats-types
 Pour l’acquisition de prestations en matière de TIC auprès de fournisseurs externes,
 l’adjudicateur se conforme aux contrats-types existants.
 
+6
+7
+8
+
+9
+
+10
+
+RS 172.056.1
+RS 172.056.11
+[RO 2006 5613, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093 annexe ch. 2.
+RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur l’organisation des
+marchés publics de l’administration fédérale (RS 172.056.15).
+RS 172.010.21
+
+O sur l’informatique dans l’administration fédérale
+
+172.010.58
+
 Chapitre 6
 
 Gestion financière des TIC et audit de l’informatique
@@ -702,32 +727,13 @@ Gestion financière des TIC
 
 budgétisation et la comptabilisation des ressources affectées aux TIC
 s’effectuent en principe de manière décentralisée, conformément aux dispositions de
-la loi du 7 octobre 2005 sur les finances9.
+la loi du 7 octobre 2005 sur les finances10.
 
 2 L’UPIC gère des ressources budgétisées de manière centralisée pour la fourniture
 de services standard. En règle générale, l’exploitation des services standard est
 budgétisée de manière décentralisée par les bénéficiaires de prestations et leur est
 facturée en fonction des prestations acquises. Les bénéficiaires de prestations tiennent compte des aspects quantitatifs et qualitatifs des services standard dans le cadre
 des accords de niveau de service (conventions de prestations).
-
-5
-6
-7
-8
-9
-
-10
-
-RS 172.056.1
-RS 172.056.11
-RS 172.056.15
-RS 172.010.21
-RS 611.0
-
-Ordonnance sur l’informatique dans l’administration fédérale
-
-172.010.58
-
 3 L’UPIC gère des ressources budgétisées de manière centralisée pour des projets
 
 informatiques qui, selon la planification, ne peuvent pas être financés par les unités
@@ -757,7 +763,7 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédé-
 
-rale10 est abrogée.
+rale11 est abrogée.
 2 La modification du droit en vigueur est réglée dans l’annexe.
 
 Art. 30
@@ -767,22 +773,24 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 10
+11
 
+RS 611.0
 [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491]
 
 11
 
 172.010.58
 
-Organisation de l’administration fédérale
+Conseil fédéral et administration fédérale
 
 Annexe
 (art. 29, al. 2)
 
 Modification du droit en vigueur
-...11
+…12
 
-11
+12
 
 12
 
