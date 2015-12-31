@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542f"
 title: "Reglement über den Master of Advanced Studies in Philosophy+Management an der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/52429/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9864"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 Philosophy+Management an der Fakultät II für
 Kultur- und Sozialwissenschaften der Universität
 Luzern
-vom 23. Januar 2008 (Stand 1. Februar 2015)
+vom 23. Januar 2008 (Stand 1. Januar 2016)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -79,11 +79,12 @@ Der Masterstudiengang wird mit einer Masterarbeit sowie einer mündlichen Prüfu
 abgeschlossen.
 5
 
-Der Studiengang ist in zwei Phasen eingeteilt. In der ersten Phase («Diplomphase»)
-können Studienleistungen im Umfang von total 30 ECTS-Kreditpunkten (Besuch von
-vier Modulen, zwei Qualifikationsarbeiten) erbracht werden. Die zweite Phase («Masterphase») ist verstärkt theoriegeleitet und forschungsorientiert. Hier können insgesamt
-37 ECTS-Punkte (Besuch von vier Modulen, Masterarbeit, Masterprüfung) erworben
-werden.
+Der Studiengang ist in drei Phasen eingeteilt mit je verschiedenem inhaltlichem
+Schwerpunkt. Die inhaltlichen Schwerpunkte sind 1) Gesellschaft und Politik,
+2) Wirtschaft und Arbeit und 3) Führung und Selbstführung. Jede Studienphase umfasst
+drei Module, einen Methodenkurs sowie eine Qualifikationsarbeit. Eine Studienphase
+hat einen Umfang von insgesamt 15 ECTS-Punkten. Die Reihenfolge der Studienphasen
+ist frei wählbar. Der Studiengang ist in einem Zeitraum von maximal fünf Jahren zu absolvieren. *
 
 § 4
 
@@ -125,10 +126,11 @@ Daneben sind weitere Zulassungen «sur dossier» möglich. *
 Die Studienleitung entscheidet über die Durchführung des Studiengangs.
 
 § 6
-1
 
 ECTS-Credit-Points (CP), schriftliche Arbeiten, Abschlussprüfung
-Für den erfolgreichen Besuch eines Moduls werden 5 CP vergeben.
+Für den erfolgreichen Abschluss eines Moduls werden 3 ECTS-Punkte vergeben. Für
+den erfolgreichen Abschluss eines Methodenkurses wird 1 ECTS-Punkt vergeben. *
+1
 
 2
 
@@ -136,8 +138,8 @@ Die Module sind erfolgreich absolviert, wenn 80% des erforderlichen Präsenzunte
 kompensiert werden.
 3
 
-Spätestens nach Absolvierung von drei Modulen (im Fall des MAS) oder von vier Modulen (im Fall des DAS) müssen zwei Qualifikationsarbeiten vorgelegt werden, die erste
-mit Vorteil nach der ersten Hälfte des Studienjahres, die zweite am Ende des Studienjahres. Jede Qualifikationsarbeit wird mit 5 ECTS-Punkten bewertet.
+Nach jeder Studienphase ist eine Qualifikationsarbeit zu verfassen. Diese ist zu benoten und entspricht einer Leistung von 5 ECTS-Punkten. Werden alle drei Studienphasen
+mit dem Ziel eines MAS absolviert, ersetzt die MAS-Arbeit die letzte Qualifikationsarbeit. *
 4
 
 Die MAS-Studierenden verfassen eine Masterarbeit. Die Masterarbeit ist zu benoten
@@ -150,41 +152,47 @@ Die MAS-Studierenden werden am Ende des Studiengangs mündlich geprüft. Die Pr�
 § 7*
 
 Certificate of Advanced Studies (CAS)
-Für den Erwerb eines «Certificate of Advanced Studies (Universität Luzern) in Philosophy+Management» müssen der Besuch von zwei Modulen aus der Diplomphase im
-Umfang von 10 ECTS-Kreditpunkten sowie das Verfassen einer Zertifikatsarbeit im
-Umfang von 5 ECTS-Kreditpunkten nachgewiesen werden.
+Für den Erwerb eines «Certificate of Advanced Studies in Philosophy+Management»
+muss der erfolgreiche Abschluss einer Studienphase im Umfang von 15 ECTS-Punkten
+nachgewiesen werden. Der inhaltliche Schwerpunkt der jeweiligen Studienphase wird
+auf dem Zertifikat ausgewiesen. *
 1
 
 § 8
 
 Diploma of Advanced Studies (DAS)
-Für den Erwerb eines «Diploma of Advanced Studies (Universität Luzern) in Philosophy+Management» muss der Besuch des gesamten Angebots der Diplomphase im Umfang von 30 ECTS-Kreditpunkten nachgewiesen werden.
-1
-
-§ 9
-
-Master of Advanced Studies (MAS)
-Die Studienleitung stellt den Studierenden ein Master-Diplom über die erfolgreiche
-Absolvierung des Studiengangs aus, wenn alle Voraussetzungen wie folgt erfüllt sind:
-a.
-Vorbereitung und Besuch von Modulen im Umfang von insgesamt 40 ECTS-Kreditpunkten, von denen mindestens 20 in der Masterstufe erworben worden sind,
+Für den Erwerb eines «Diploma of Advanced Studies in Philosophy+Management»
+muss der erfolgreiche Abschluss zweier Studienphasen im Umfang von 30 ECTS-Punkten nachgewiesen werden. Die zwei inhaltlichen Schwerpunkte werden auf dem Diplom
+ausgewiesen. *
 1
 
 4
 
 Nr. 542f
 
-b.
-zwei bestandene Qualifikationsarbeiten (10 ECTS),
-c.
-bestandene Masterarbeit (15 ECTS-Punkte),
+§ 9
+
+Master of Advanced Studies (MAS)
+Die Studienleitung stellt den Studierenden ein Master-Diplom im Umfang von 60
+ECTS-Punkten über die erfolgreiche Absolvierung des Studiengangs aus, wenn alle Voraussetzungen wie folgt erfüllt sind: *
+a. * Abschluss von zwei Studienphasen im Umfang von insgesamt 30 ECTS-Punkten,
+b. * Absolvierung der dritten Studienphase im Umfang von 10 ECTS-Punkten,
+c. * Besuch eines MAS-Kurses mit Präsentation des eigenen MAS-Projekts (3 ECTS),
 d.
 bestandene mündliche Abschlussprüfung (2 ECTS-Punkte),
-e.
-Entrichtung aller Gebühren im Zusammenhang mit dem Studiengang.
+e. * bestandene MAS-Arbeit (15 ECTS-Punkte),
+f. * Entrichtung aller Gebühren im Zusammenhang mit dem Studiengang.
 2
 Ein Diplomzusatz gibt Aufschluss über Inhalt und Umfang des Studiengangs und über
 die Themen der schriftlichen Arbeiten.
+1
+
+3
+
+Die Erzielung mehrerer Abschlüsse, welche auf denselben ECTS-Punkten beruhen, ist
+nicht möglich. Beim Erwerb eines DAS oder eines MAS wird das zuvor ausgestellte
+Zertifikat oder Diplom aberkannt. Allfällige bereits ausgestellte Abschlussdokumente
+werden eingezogen. *
 
 3 Schlussbestimmungen
 § 10
@@ -217,6 +225,20 @@ Vor Inkrafttreten dieses Reglements begonnene Studien werden unter den bisherige
 Bestimmungen weitergeführt und beendet.
 1
 
+2
+
+G 2005 104 (SRL Nr. 542f)
+
+Nr. 542f
+
+5
+
+2
+
+Absolventinnen und Absolventen früherer Durchgänge, die mit einem CAS oder einem
+DAS den Studiengang abgeschlossen haben, können für eine Übergangszeit von fünf
+Jahren um die Fortführung ihres Studiums ersuchen. Davon ausgenommen sind Zulassungen «sur dossier» zum MAS. *
+
 § 14
 
 Titelumwandlung
@@ -228,38 +250,73 @@ zum Entscheid vor.
 § 15
 1
 
-2
-
 Inkrafttreten
 Dieses Reglement tritt am 1. Februar 2008 in Kraft. Es ist zu veröffentlichen.
 
-G 2005 104 (SRL Nr. 542f)
+6
 
 Nr. 542f
-
-5
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 5
 § 5 Abs. 1
 § 5 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 3
 §7
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, a.
+§ 9 Abs. 1, b.
+§ 9 Abs. 1, c.
+§ 9 Abs. 1, e.
+§ 9 Abs. 1, f.
+§ 9 Abs. 3
 § 11
+§ 13 Abs. 2
 
 Beschlussdatum
 23.01.2008
+09.12.2015
 23.01.2015
 23.01.2015
+09.12.2015
+09.12.2015
 23.01.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 29.04.2009
+09.12.2015
 
 Inkrafttreten
 01.02.2008
+01.01.2016
 01.02.2015
 01.02.2015
+01.01.2016
+01.01.2016
 01.02.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2009
+01.01.2016
 
 Änderung
 Erstfassung
@@ -267,17 +324,43 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2008 95
+G 2015 362
 G 2015 78
 G 2015 78
+G 2015 362
+G 2015 362
 G 2015 78
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
 G 2009 154
-
-6
+G 2015 362
 
 Nr. 542f
+
+7
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -286,6 +369,19 @@ Beschlussdatum
 23.01.2015
 23.01.2015
 23.01.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
+09.12.2015
 
 Inkrafttreten
 01.02.2008
@@ -293,6 +389,19 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.02.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -300,6 +409,19 @@ Erlass
 § 5 Abs. 1
 § 5 Abs. 3
 §7
+§ 3 Abs. 5
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, a.
+§ 9 Abs. 1, b.
+§ 9 Abs. 1, c.
+§ 9 Abs. 1, e.
+§ 9 Abs. 1, f.
+§ 9 Abs. 3
+§ 13 Abs. 2
 
 Änderung
 Erstfassung
@@ -307,6 +429,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2008 95
@@ -314,3 +449,16 @@ G 2009 154
 G 2015 78
 G 2015 78
 G 2015 78
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
+G 2015 362
