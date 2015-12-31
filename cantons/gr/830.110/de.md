@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52066/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Gesetz über die Gebäudeversicherung im
 Kanton Graubünden (VO zum
 Gebäudeversicherungsgesetz; VOzGebVG)
-Vom 26. Oktober 2010 (Stand 1. Januar 2015)
+Vom 26. Oktober 2010 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -58,8 +58,8 @@ Gebäudeteile und Einrichtungen
 Mit dem Gebäude versichert sind:
 a)
 die dem Gebäudeeigentümer, Mieter, Pächter oder Anlagenbetreiber gehörenden ortsgebundenen, gebäudevollendenden Einrichtungen und Ausbauten;
-b)
-alternative Energiegewinnungsanlagen.
+b) * alternative Energiegewinnungsanlagen;
+c) * mit dem Gebäude fest verbundene Anbauten wie Schopf, Garage, Pergola.
 2
 Nebensachen teilen das Schicksal der Hauptsache.
 3
@@ -86,15 +86,21 @@ Die Gebäudeversicherung regelt die Einzelheiten der Zugehörigkeit der Gebäude
 Art. 5
 Nicht versicherte Gebäude
 1
-Nicht versichert sind Gebäude mit einem Neuwert von weniger als 20 000 Franken.
+Nicht versichert sind Gebäude mit Gestehungskosten von weniger als 20 000 Franken. *
 Art. 6
-Gebäudeähnliche Objekte
 1
-Gebäudeähnliche Objekte sind aus dauerhaftem Material erstellte, nicht als Gebäude im Sinne des Gesetzes geltende, nicht bewegliche Erzeugnisse der Bautätigkeit.
+…*
+
+Gebäudeähnliche Objekte
+
 Art. 7
 Selbstbehalt
 1
 Ein Selbstbehalt ist nach folgender Skala wählbar:
+
+2
+
+830.110
 Selbstbehalt
 
 Prämienrabatt
@@ -107,16 +113,6 @@ Fr. 5000.–
 10 Prozent
 
 Fr. 250 000.–
-
-2
-
-830.110
-Selbstbehalt
-
-Prämienrabatt
-
-minimal erforderliche
-Versicherungssumme
 
 Fr. 10 000.–
 
@@ -346,7 +342,7 @@ Prämienschuldner
 Die Prämienrechnung hat zu begleichen, wer im Zeitpunkt der Rechnungsstellung
 Eigentümer des Gebäudes ist.
 2
-Die Prämie wird pro Gebäude gesamthaft in Rechnung gestellt. *
+Gehört das Gebäude mehreren Personen, bezeichnen diese eine für die Rechnungsstellung zuständige Vertretung. Bei Unterlassung bezeichnet die Gebäudeversicherung die Vertretung. *
 3
 Prämienschuldnerin bei Stockwerkeigentum ist die Gemeinschaft der Stockwerkeigentümer. *
 
@@ -373,18 +369,17 @@ Art. 32
 Allgemeiner Selbstbehalt
 1
 Bei Elementarschäden hat der Eigentümer 400 Franken je Ereignis selbst zu tragen.
+
+7
+
+830.110
 Art. 33
 Verzinsung der Schadenentschädigung
 1
 Verzinst werden Schäden von über 20 000 Franken. Zinszahlungen werden auf den
 Zeitwert geleistet. Nebenleistungen gemäss Artikel 39 des Gesetzes werden nicht
 verzinst.
-
-7
-
-830.110
 2
-
 Die Verzinsung wird vom Tage der Schadenmeldung des Eigentümers an bis zur
 Auszahlung der Entschädigung maximal jedoch für drei Jahre geleistet.
 3
@@ -395,12 +390,31 @@ Art. 34
 Übergangsrecht
 1
 Die auf Grund der bisherigen Ausführungsbestimmungen erfolgte Einteilung der
-Gebäude in Gebäude- und Zuschlagsklassen einschliesslich allfällige Ermässigungen
-auf den Zuschlagsprämien gelten bis zur nächsten amtlichen Schätzung beziehungsweise bis zu einer Risikoneubeurteilung durch die Gebäudeversicherung.
+Gebäude in Gebäudeklassen und die Belegung der Gebäude mit einer Elementarrisikoprämie gelten bis zur nächsten amtlichen Schätzung beziehungsweise bis zu einer
+Risikoneubeurteilung durch die Gebäudeversicherung. *
 Art. 34a *
 Übergangsbestimmung zur Teilrevision vom 25. November 2014
 1
 Alle ab 1. Januar 2015 erstellten Prämienrechnungen einschliesslich der Prämienrechnungen für die Bauzeitversicherungen werden nach der neuen Tarifordnung berechnet.
+
+8
+
+830.110
+Art. 34b *
+Übergangsbestimmung zur Teilrevision vom 30. Juni 2015
+1
+Die Eigentümer und die Verwalter von gemeinschaftlichem Eigentum an Gebäuden
+und gebäudeähnlichen Objekten, die nach dieser Teilrevision nicht mehr versichert
+sind, werden spätestens drei Monate vor Inkrafttreten der Teilrevision über den Ausschluss ihrer Gebäude und Objekte von der Versicherung informiert.
+2
+Gebäude, die vor Inkrafttreten dieser Teilrevision nicht obligatorisch versichert wa ren sowie Gebäudebestandteile, die neu in die Versicherung eingeschlossen sind,
+sind versichert ab:
+a)
+Antragstellung an die Gebäudeversicherung;
+b)
+Antragstellung an das Amt für Schätzungswesen;
+c)
+der nächsten Revisionsschätzung.
 Art. 35
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
@@ -428,14 +442,14 @@ Verordnung über die Schadenschätzung vom 10. Dezember 19706).
 5)
 6)
 
-8
-
 1. Januar 2011
 AGS 2000, 3894; BR 830.120
 AGS 1970, 392; BR 830.200
 AGS 1993, 2915; BR 830.300
 AGS 1971, BR 830.400
 AGS 1990, 2420; BR 830.500
+
+9
 
 830.110
 
@@ -483,6 +497,15 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+
+10
 
 Inkrafttreten
 01.01.2011
@@ -527,6 +550,13 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -571,6 +601,13 @@ Art. 29 Abs. 2
 Art. 29 Abs. 3
 Art. 30 Abs. 2
 Art. 34a
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 29 Abs. 2
+Art. 34 Abs. 1
+Art. 34b
 
 Änderung
 Erstfassung
@@ -615,6 +652,13 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2014-032
@@ -658,14 +702,23 @@ AGS Fundstelle
 2014-032
 2014-032
 2014-032
-
-9
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
 
 830.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, c)
+Art. 5 Abs. 1
+Art. 6 Abs. 1
 Art. 9 Abs. 4
 Art. 11 Abs. 1
 Art. 11 Abs. 1, c)
@@ -704,14 +757,19 @@ Art. 24
 Art. 28 Abs. 1
 Art. 28 Abs. 3
 Art. 29 Abs. 2
+Art. 29 Abs. 2
 Art. 29 Abs. 3
 Art. 30 Abs. 2
+Art. 34 Abs. 1
 Art. 34a
-
-10
+Art. 34b
 
 Beschluss
 26.10.2010
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 25.11.2014
 25.11.2014
 25.11.2014
@@ -750,12 +808,19 @@ Beschluss
 25.11.2014
 25.11.2014
 25.11.2014
+30.06.2015
 25.11.2014
 25.11.2014
+30.06.2015
 25.11.2014
+30.06.2015
 
 Inkrafttreten
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2015
 01.01.2015
 01.01.2015
@@ -794,12 +859,19 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -838,11 +910,18 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-020
+2015-020
+2015-020
+2015-020
 2014-032
 2014-032
 2014-032
@@ -881,6 +960,11 @@ AGS Fundstelle
 2014-032
 2014-032
 2014-032
+2015-020
 2014-032
 2014-032
+2015-020
 2014-032
+2015-020
+
+11
