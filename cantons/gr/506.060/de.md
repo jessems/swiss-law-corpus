@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/45367/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Förderung der
 Krankenpflege und der Betreuung von betagten und
 pflegebedürftigen Personen (Verordnung zum
 Krankenpflegegesetz)
-Vom 11. Dezember 2007 (Stand 1. Januar 2015)
+Vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 52 des Gesetzes vom 2. Dezember 19791)
 von der Regierung erlassen am 11. Dezember 2007
@@ -164,8 +164,7 @@ Die Spitäler der Schweiz zu ermitteln und zu erfassen.
 2
 Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 3
-Spitäler mit einer Pflegeabteilung haben für diese eine separate Rechnung zu
-führen.
+Spitäler mit einer Pflegeabteilung haben für diese eine separate Rechnung zu führen.
 
 3. Beiträge an die Angebote zur stationären Pflege und
 Betreuung von Langzeitpatienten und von betagten Personen
@@ -236,20 +235,17 @@ Die Jahresrechnung ist gemäss den von der Stiftung für Fachempfehlungen zur
 Rechnungslegung erlassenen Grundsätzen zur Rechnungslegung (Swiss GAAP
 FER) und dem darauf beruhenden Handbuch des Bündner Spital- und Heimverbandes zu erstellen. Das Handbuch ist vom Gesundheitsamt zu genehmigen.
 2
-Die freien Reserven dürfen einen halben Jahresumsatz und die zweckgebundenen
-Reserven für die Instandsetzung und Erneuerung der Anlagen die Differenz zwischen dem Anschaffungswert und dem Restwert der Anlagen nicht übersteigen.
+Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen. *
 3
-Investitionen mit einem Anschaffungswert von 10 000 Franken oder mehr pro Objekt sind in der Anlagebuchhaltung zu erfassen und während der Nutzungsdauer linear abzuschreiben. Die Nutzungsdauer richtet sich nach dem Handbuch Anlagebuchhaltung für Alters- und Pflegeheime des Verbands Heime und Institutionen
-Schweiz.
+…*
 4
 Die Kostenrechnung ist gemäss dem Handbuch des Verbands Heime und Institutionen Schweiz und den Vorgaben des Gesundheitsamts zu erstellen.
 5
-
-506.060
-5
-
 Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
 
+5
+
+506.060
 Art. 11d *
 4. Beitragskürzung
 1
@@ -506,74 +502,26 @@ Gemeinden
 Die den Gemeinden einzureichenden Unterlagen wie auch die Periodizität der Auszahlung der kommunalen Leistungsbeiträge haben die Dienste und die anerkannten
 Pflegefachpersonen mit den zahlungspflichtigen Wohnsitzgemeinden zu vereinbaren.
 
-6. Beiträge an die Dienste der Mütter- und Väterberatung *
-Art. 28
-Dienstleistungsangebot
-1
-Die Beratung bei der Pflege und Betreuung von Säuglingen und Kleinkindern hat
-mindestens die folgenden Angebote zu beinhalten:
-a)
-eine Erstberatung in Form eines Hausbesuchs;
-b)
-eine Beratung pro Monat in einer Beratungsstelle in der Region oder in Form
-eines Hausbesuchs;
-c)
-Telefonberatung an fünf Werktagen pro Woche während jeweils einer Stunde.
-Art. 29
+6. … *
+Art. 28 *
 
-Beiträge
-1. Einzureichende Unterlagen
-1
-Dienste, die Anspruch auf Beiträge erheben, haben bis am 31. März des Folgejahres:
-a)
-die statistischen Daten und die Jahresrechnung gemäss den Vorgaben des Gesundheitsamts sowie die übrigen von ihm verlangten Unterlagen einzureichen;
-b)
-die Anzahl Kinder im ersten Lebensjahr, welche per 31. Dezember des Vorjahres im Tätigkeitsgebiet des Dienstes wohnhaft waren, unter Beilage der
-Bestätigungen der Gemeinden zu melden;
-c)
-die für die Überprüfung der Erfüllung der Anforderungen an die Strukturqualität im Beitragsjahr erforderlichen Unterlagen einzureichen.
-Art. 30
-2. Auszahlung
-1
-Das Gesundheitsamt richtet jeweils bis Ende Juli auf der Basis der gemäss Artikel 30 Absatz 1 Litera b1) gemeldeten Kinder provisorische Beiträge aus.
-2
-Die Absätze 2 und 3 von Artikel 24 gelten sinngemäss.
+…
 
-1)
+Art. 29 *
 
-recte: Artikel 29 Litera b
+…
 
-11
+Art. 30 *
 
-506.060
+…
+
 Art. 31 *
-3. Strukturqualität
-1
-Die Dienste der Mütter- und Väterberatung haben folgende Anforderungen an die
-Strukturqualität zu erfüllen:
-a)
-die Leiterin beziehungsweise der Leiter hat über ein gesamtschweizerisch anerkanntes Diplom als Pflegefachperson oder eine gleichwertige Ausbildung
-sowie eine vom Gesundheitsamt anerkannte Weiterbildung in Beratung im
-Umfang von mindestens 300 Lektionen zu verfügen;
-b)
-die Mitarbeitenden haben über ein gesamtschweizerisch anerkanntes Diplom
-als Pflegefachperson oder eine gleichwertige Ausbildung sowie eine vom Gesundheitsamt anerkannte Weiterbildung in Beratung im Umfang von mindestens 90 Lektionen zu verfügen;
-c)
-die Dienste verfügen über ein Beratungskonzept;
-d)
-mindestens 80 Prozent der Eltern beziehungsweise anderer Bezugspersonen
-der im Tätigkeitsgebiet der Dienste wohnhaften Kinder im ersten Lebensjahr
-sind in Form eines Hausbesuches oder in der Beratungsstelle zu beraten;
-e)
-pro Jahr ist mindestens ein Elternbildungskurs zu Themen der Gesundheitsförderung und Prävention von Säuglingen und Kleinkindern durchzuführen.
+
+…
+
 Art. 31a *
-4. Rechnungslegung
-1
-Die Jahresrechnung ist nach den Vorgaben des Gesundheitsamts zu erstellen.
-2
-Die freien Reserven dürfen einen halben Jahresumsatz nicht übersteigen.
-3
-Das Geschäftsjahr hat dem Kalenderjahr zu entsprechen.
+
+…
 
 7. Beiträge an das Rettungswesen *
 Art. 31b *
@@ -589,14 +537,13 @@ entschädigungsberechtigten Ärzte und Ärztinnen pro Spitalregion limitieren.
 Art. 31c *
 Zentrale Koordinationsstelle
 1
-Für alle durch die Sanitätsnotrufzentrale 144 disponierten Primär- und Sekundäreinsätze aller Dringlichkeitsstufen (Dringlichkeit 1–3) ist eine Pauschale von
-27 Franken in Rechnung zu stellen.
+Für alle durch die Sanitätsnotrufzentrale 144 disponierten Primär- und Sekundäre insätze aller Dringlichkeitsstufen (Dringlichkeit 1–3) ist eine Pauschale von 27 Franken in Rechnung zu stellen.
 2
 Bei Primäreinsätzen und bei nicht medizinisch indizierten Sekundärtransporten hat
 das für den Rettungsdienst beziehungsweise Ambulanzstützpunkt zuständige Spital
 die Dispositionspauschale separat ausgewiesen den Patientinnen und Patienten in
 Rechnung zu stellen.
-12
+11
 
 506.060
 3
@@ -648,9 +595,9 @@ Teilabrechnungen von Bauprojekten werden als Abrechnungen gemäss Artikel 49c
 des Gesetzes1) anerkannt.
 1)
 
-BR 506.000
+12
 
-13
+BR 506.000
 
 506.060
 2
@@ -689,13 +636,13 @@ Reglement zur Entlastung und Anstellung von pflegenden Angehörigen vom
 4)
 5)
 
-14
-
 1. Januar 2008
 AGS 2004, KA 2004_4396, BR 506.060
 AGS 1994, 3109 und Änderungen gemäss Register zur AGS; BR 506.095
 AGS 1998, 4125, BR 506.100
 AGS 1998, 4130; BR 506.110
+
+13
 
 506.060
 
@@ -763,6 +710,8 @@ Beschluss
 01.11.2011
 01.11.2011
 
+14
+
 Inkrafttreten
 01.01.2008
 01.01.2011
@@ -955,8 +904,6 @@ aufgehoben
 AGS Fundstelle
 -
 
-15
-
 506.060
 Beschluss
 01.11.2011
@@ -1011,8 +958,16 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
-
-16
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 Inkrafttreten
 01.01.2012
@@ -1067,6 +1022,16 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 34
@@ -1121,6 +1086,16 @@ Art. 31c
 Art. 31d
 Art. 35a
 Art. 35b
+Titel 6.
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 31a
+Art. 11c Abs. 2
+Art. 11c Abs. 3
+Anhang 1
+Anhang 2
 
 Änderung
 aufgehoben
@@ -1175,9 +1150,30 @@ totalrevidiert
 eingefügt
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
--
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-042
+2015-042
+2015-042
+2015-042
+
+15
 
 506.060
 
@@ -1225,6 +1221,8 @@ Art. 11b
 Art. 11b Abs. 3
 Art. 11b Abs. 4
 Art. 11c
+Art. 11c Abs. 2
+Art. 11c Abs. 3
 Art. 11d
 Art. 11e
 Titel 4.
@@ -1242,8 +1240,8 @@ Art. 17 Abs. 1, i)
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 2, b)
+
+16
 
 Beschluss
 11.12.2007
@@ -1288,6 +1286,8 @@ Beschluss
 18.11.2014
 18.11.2014
 21.12.2010
+01.12.2015
+01.12.2015
 21.12.2010
 21.12.2010
 01.11.2011
@@ -1304,8 +1304,6 @@ Beschluss
 17.12.2013
 17.12.2013
 17.12.2013
-18.12.2012
-21.12.2010
 18.12.2012
 
 Inkrafttreten
@@ -1351,6 +1349,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2011
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2012
@@ -1367,8 +1367,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2013
-01.01.2011
 01.01.2013
 
 Änderung
@@ -1414,6 +1412,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+aufgehoben
 eingefügt
 eingefügt
 aufgehoben
@@ -1431,16 +1431,16 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
 
 AGS Fundstelle
+2015-042
+2015-042
 -
-
-17
 
 506.060
 Element
+Art. 18 Abs. 2
+Art. 18 Abs. 2, b)
 Art. 18 Abs. 2, c)
 Art. 19
 Art. 20 Abs. 1, a)
@@ -1476,7 +1476,13 @@ Art. 26 Abs. 1, a)
 Art. 26 Abs. 2
 Art. 27
 Titel 6.
+Titel 6.
+Art. 28
+Art. 29
+Art. 30
 Art. 31
+Art. 31
+Art. 31a
 Art. 31a
 Titel 7.
 Art. 31b
@@ -1493,10 +1499,12 @@ Art. 35a
 Art. 35a
 Art. 35b
 Art. 35b
-
-18
+Anhang 1
+Anhang 2
 
 Beschluss
+21.12.2010
+18.12.2012
 18.12.2012
 21.12.2010
 21.12.2010
@@ -1532,8 +1540,14 @@ Beschluss
 18.12.2012
 21.12.2010
 01.11.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 21.12.2010
+30.06.2015
 21.12.2010
+30.06.2015
 01.11.2011
 01.11.2011
 18.12.2012
@@ -1549,8 +1563,12 @@ Beschluss
 18.11.2014
 17.12.2013
 18.11.2014
+01.12.2015
+01.12.2015
 
 Inkrafttreten
+01.01.2011
+01.01.2013
 01.01.2013
 01.01.2011
 01.01.2011
@@ -1586,8 +1604,14 @@ Inkrafttreten
 01.01.2013
 01.01.2011
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2013
@@ -1603,8 +1627,12 @@ Inkrafttreten
 01.01.2015
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
 
 Änderung
+geändert
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -1640,8 +1668,14 @@ geändert
 eingefügt
 totalrevidiert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1657,19 +1691,30 @@ eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
--
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-042
+2015-042
+
+17
 
 506.060-A1
 
 Anhang 1: Alters- und Pflegeheime und Pflegegruppen
 (Art. 11 Abs. 4)
-(Stand 1. Januar 2015)
+(Stand 1. Januar 2016)
 
 Pension
 
-Instandsetzung / Erneurung
+Instandsetzung / Erneuerung
 
 Betreuung
 
@@ -1722,23 +1767,23 @@ keine
 > 420
 
 Fr./Tag
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
 
 Fr./Tag
 25.–
@@ -1760,23 +1805,23 @@ Fr./Tag
 25.–
 
 Fr./Tag
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
 
 Fr./Tag
 0.–
@@ -1798,24 +1843,23 @@ Fr./Tag
 504.–
 
 Fr./Tag
-158.–
-169.20
-191.60
-214.–
-236.40
-258.80
-281.20
-303.60
-326.–
-348.40
-370.80
-393.20
-415.60
-460.40
-527.60
-594.80
-662.–
-
+162.–
+173.20
+195.60
+218.–
+240.40
+262.80
+285.20
+307.60
+330.–
+352.40
+374.80
+397.20
+419.60
+464.40
+531.60
+598.80
+666.–
 1
 
 506.060-A1
@@ -1875,23 +1919,23 @@ keine
 > 420
 
 Fr./Tag
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
-95.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
 
 Fr./Tag
 25.–
@@ -1913,23 +1957,23 @@ Fr./Tag
 25.–
 
 Fr./Tag
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
-38.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
+37.–
 
 Fr./Tag
 0.–
@@ -1951,23 +1995,23 @@ Fr./Tag
 21.60
 
 Fr./Tag
-158.–
-160.20
-173.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
-179.60
+162.–
+164.20
+177.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
+183.60
 
 3. Zu- und Abschläge auf den anerkannten Kosten
 Auf den anerkannten Kosten können maximal folgende Zuschläge erhoben werden:
@@ -1993,7 +2037,7 @@ Auf den anerkannten Kosten müssen mindestens folgende Abschläge vorgenommen
 werden:
 a) für Zweier- und Dreierzimmer: 10 Franken pro Pflegetag;
 b) keine eigene Nasszelle: 10 Franken pro Pflegetag;
-c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 80.– pro Pflegetag) sowie die
+c) bei Abwesenheiten dürfen ab dem ersten Abwesenheitstag lediglich die Pensionskosten abzüglich 15 Franken (maximal Fr. 85.– pro Pflegetag) sowie die
 Instandsetzungs- und Erneuerungskosten (maximal Fr. 25.– pro Pflegetag) in
 Rechnung gestellt werden.
 
@@ -2016,7 +2060,7 @@ und Pflegegruppen".
 
 Anhang 2: Dienste der häuslichen Pflege und Betreuung
 (Art. 22 Abs. 4)
-(Stand 1. Januar 2015)
+(Stand 1. Januar 2016)
 
 Leistungen der Akut- und
 Übergangspflege
@@ -2041,15 +2085,15 @@ Pflegeleistungen
 1. Anerkannte Kosten der Dienste der häuslichen Pflege und
 Betreuung
 
-98.90
+96.40
 
 100.–
 
-73.70
+74.80
 
-21.20
+21.90
 
-84.10
+81.90
 
 85.–
 
@@ -2085,7 +2129,7 @@ Dienste der häuslichen Pflege und Betreuung
 3. Anerkannte Kosten des palliativen Brückendienstes
 Graubünden und maximale Kostenbeteiligung der Klientinnen
 und Klienten
-Die anerkannten Kosten für Pflegeleistungen betragen 250 Franken pro Stunde.
+Die anerkannten Kosten für Pflegeleistungen betragen 300 Franken pro Stunde.
 Die maximale Kostenbeteiligung der Klientinnen und Klienten für Pflegeleistungen beträgt 8 Franken pro Stunde.
 
 2
