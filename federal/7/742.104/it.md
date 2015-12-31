@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/47_47_47"
 title: "Legge federale del 4 ottobre 1991 concernente la costruzione di una ferrovia transalpina (Legge sul transito alpino; LTAlp)"
 short: "LTAlp"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20090901-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ format: "pdf"
 Legge federale
 concernente la costruzione di una ferrovia transalpina
 (Legge sul transito alpino, LTAlp)1
-del 4 ottobre 1991 (Stato 1° settembre 2009) (Stato 1° settembre 2009)
+del 4 ottobre 1991 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 81, 87 e 196 numero 3 della Costituzione federale2;3
+visti gli articoli 81, 87 e 196 numero 3 della Costituzione federale2 (Cost.);3
 visti i messaggi del Consiglio federale del 23 maggio 19904 e del 26 giugno 19915,
 decreta:
 
@@ -43,19 +43,19 @@ per principio su rotaia.
 RU 1993 47
 1
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 2
 RS 101
 3
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 4
 FF 1990 II 812
 5
 FF 1991 III 935
 6
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
+(RU 1999 769; FF 1996 IV 551).
 
 1
 
@@ -97,7 +97,6 @@ galleria di base del Ceneri tra le aree di S. Antonino/Cadenazzo e Lugano
 (Massagno)/Vezia, compresi i raccordi alle linee esistenti. L’approvvigionamento energetico delle ferrovie e i lavori di messa in esercizio di queste
 opere sono inclusi. Il raccordo con i cantieri della Surselva avviene mediante
 la rete ferroviaria esistente, che va potenziata in funzione dei relativi bisogni.
-
 7
 8
 9
@@ -107,22 +106,24 @@ la rete ferroviaria esistente, che va potenziata in funzione dei relativi bisogn
 
 2
 
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
+Abrogato dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Abrogato dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 
-742.104
-
-Transito alpino
+L sul transito alpino
 
 b.
+
+742.104
 
 Lötschberg: la rete della BLS Lötschbergbahn AG è completata con una
 nuova galleria di base del Lötschberg, in parte a binario unico, che allaccia
@@ -133,7 +134,7 @@ raccordo alla linea del Sempione e rendere possibile il carico degli autoveicoli
 c.13 Svizzera orientale: la Confederazione migliora il collegamento della Svizzera
 orientale alla linea del San Gottardo; a tale scopo la tratta tra San Gallo e
 Arth-Goldau viene in parte potenziata.
-Art. 6–814
+Art. 6 – 814
 Art. 8bis 15
 
 Piano settoriale
@@ -175,15 +176,16 @@ nuove linee entro la messa in servizio di quest’ultime.
 18
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
-Abrogati dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
+Abrogati dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
 RS 700
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
+(RU 1999 769; FF 1996 IV 551).
 
 3
 
@@ -246,23 +248,24 @@ stazioni e dei terminali nonché alle opere di incrocio.25
 
 4
 
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
+Abrogato dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
 Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
+(RU 1999 769; FF 1996 IV 551).
+
+L sul transito alpino
 
 742.104
-
-Transito alpino
 
 2 Tengono conto delle esigenze della pianificazione del territorio, della protezione
 dell’ambiente, della natura e del paesaggio nonché della difesa nazionale.
@@ -283,23 +286,7 @@ dell’energia e delle comunicazioni27 decide sulle obiezioni di terzi. I propri
 avvertiti preliminarmente conformemente alla legge federale del 20 giugno 193028
 sull’espropriazione. Le conseguenze giuridiche a livello d’indennizzo sono rette
 dalla legislazione federale in materia di espropriazione.
-Art. 12
-
-Progetti messi in consultazione
-
-1 I progetti messi in consultazione concernenti le nuove linee del progetto NFTA,
-
-comprese le opere annesse, sottostanno al decreto federale del 21 giugno 199129
-concernente la procedura d’approvazione dei piani per i grandi progetti ferroviari.30
-2 Per evitare doppioni con la procedura d’approvazione dei progetti preliminari giu-
-
-sta l’articolo 11, il Consiglio federale può ordinare che si rinunci alla procedura
-d’esame preliminare all’interno dell’amministrazione secondo gli articoli 3 a 9 del
-decreto federale del 21 giugno 1991 sulla procedura d’approvazione dei piani per i
-grandi progetti ferroviari.
-3 I progetti messi in consultazione devono recare un rapporto particolareggiato,
-incentrato sul tracciato definitivo, concernente l’impatto sull’ambiente.
-
+Art. 1229
 Art. 13
 
 Libera concorrenza
@@ -311,29 +298,8 @@ assicura, per ogni tronco di linea, la libera concorrenza per i lavori di pianif
 progettazione e costruzione.
 2 Per i candidati svizzeri e stranieri si esigeranno pari condizioni di concorrenza.
 
-26
-27
-28
-29
-30
-
-Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-RS 711
-[RU 1991 1319. RU 1999 3071 disp. fin. mod. 18.6.1999 cpv. 1]. Vedi ora la LF del
-20 dic. 1957 sulle ferrovie (RS 742.101).
-Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
-
-5
-
-742.104
-
-Ferrovie
-
 Sezione 4: Finanziamento
-Art. 1431
+Art. 1430
 
 Condizioni di finanziamento
 
@@ -344,13 +310,36 @@ condizionato, nonché sotto forma di contributi a fondo perso.
 2 I mutui soggetti a interessi di mercato possono essere concessi al massimo fino al
 
 25 per cento dei costi del progetto (compresi i costi del capitale). Detti mutui sono
+
+26
+27
+28
+29
+30
+
+Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769; FF 1996 IV 551).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+RS 711
+Abrogato dal n. 3 dell’all. alla LF del 26 set. 2014, con effetto dal 1° gen. 2016
+(RU 2015 3205; FF 2013 6175).
+Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769; FF 1996 IV 551).
+
+5
+
+742.104
+
+Ferrovie
+
 contabilizzati nel bilancio. I loro interessi sono capitalizzati e remunerati fino all’entrata in servizio delle tratte.
 3 Il Consiglio federale e le ferrovie disciplinano nel quadro di un accordo i dettagli
 
 della concessione dei mutui e dei contributi a fondo perso.
 4 I fondi provenienti dal prodotto dei dazi sui carburanti di cui all’articolo 36ter
 
-capoverso 1 lettera c della Costituzione federale sono concessi a fondo perso alle ferrovie. Il Consiglio federale li ripartisce tra le linee di base.
+capoverso 1 lettera c31 della Costituzione federale sono concessi a fondo perso alle
+ferrovie. Il Consiglio federale li ripartisce tra le linee di base.
 Art. 1532
 Art. 1633
 
@@ -368,25 +357,6 @@ Conto speciale
 costruzione e l’esercizio delle linee del San Gottardo e del Lötschberg.34
 2 Il Consiglio federale emana le necessarie prescrizioni.
 
-31
-32
-33
-34
-
-6
-
-Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
-dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RS 742.140.2).
-
-742.104
-
-Transito alpino
-
 Sezione 5: Coordinamento, controllo, rendiconto
 Art. 1835
 Art. 1936
@@ -397,7 +367,33 @@ Sorveglianza e controllo
 2 Può insediare un organo consultivo incaricato della valutazione di questioni centrali
 
 del progetto.
+
+31
+32
+33
+34
+35
+36
+
+6
+
+[RU 1996 1491]. Vedi ora: l’art. 86 cpv. 3 lett. b della Cost. del 18 apr. 1999 (RS 101).
+Abrogato dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1000 (RU 1999 769;
+FF 1996 IV 551).
+Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769; FF 1996 IV 551).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 20 mar. 2009 sullo sviluppo futuro
+dell’infrastruttura ferroviaria, in vigore dal 1° set. 2009 (RU 2009 4219; FF 2007 6933).
+Abrogato dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769; FF 1996 IV 551).
+
+L sul transito alpino
+
 Art. 20
+
+742.104
 
 Rendiconto e alta vigilanza37
 
@@ -439,33 +435,6 @@ trasporti e delle telecomunicazioni delle due Camere nominano ognuna due loro
 membri nella delegazione di vigilanza della NFTA. La presidenza è esercitata per un
 anno, a turno, da un deputato del Consiglio nazionale e da un deputato del Consiglio
 degli Stati. Per il resto, la delegazione si costituisce autonomamente.41
-35
-36
-37
-38
-39
-40
-41
-
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
-Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 744; FF 1996 IV 551).
-RS 171.10
-Nuovo testo del per. giusta il n. II 9 dell’all. alla L sul Parlamento del 13 dic. 2002,
-in vigore dal 1° dic. 2003 (RS 171.10).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
-
-7
-
-742.104
-
-Ferrovie
-
 5 La delegazione di vigilanza della NFTA presenta ogni anno un rapporto sulla sua
 
 attività di vigilanza alle Commissioni delle finanze, alle Commissioni della gestione
@@ -478,7 +447,31 @@ Esecuzione
 
 Il Consiglio federale è incaricato dell’esecuzione del presente decreto. Esso emana le
 necessarie disposizioni.
+37
+38
+39
+40
+41
+42
+
+Nuovo testo giusta il n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
+(RU 1999 769; FF 1996 IV 551).
+RS 171.10
+Nuovo testo del per. giusta il n. II 9 dell’all. alla L sul Parlamento del 13 dic. 2002,
+in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1999 769;
+FF 1996 IV 551).
+
+7
+
+742.104
 Art. 22
+
+Ferrovie
 
 Referendum, entrata in vigore e validità
 
@@ -488,13 +481,11 @@ Referendum, entrata in vigore e validità
 
 Data dell’entrata in vigore: 1° dicembre 199244
 
-42
 43
 44
 
 8
 
-Introdotto dal n. I del DF del 20 mar. 1998, in vigore dal 1° gen. 1999
-(RU 1999 769 774; FF 1996 IV 551).
-Abrogato dal n. I del DF del 20 mar. 1998 (RU 1999 769; FF 1996 IV 551).
-DCF del 30 nov. 1992 (RU 1993 53).
+Abrogato dal n. I del DF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1999 769; FF
+1996 IV 551).
+DCF del 30 nov. 1992.
