@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20151001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents, OPA)
-du 19 décembre 1983 (Etat le 1er octobre 2015)
+du 19 décembre 1983 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -2206,11 +2206,12 @@ peut autoriser des dérogations à l’obligation d’annoncer les nouveaux trav
 et qui n’ont pas fait l’objet d’une décision quant à leur aptitude, doivent subir un
 examen médical au plus tard 30 jours après réception de la communication de la
 CNA.116
-3 Les travailleurs appelés à exécuter des travaux dans l’air comprimé, comme les tra-
+3 Les travailleurs prévus pour des travaux en milieu hyperbare tels que des travaux
 
-vaux en plongée ou en caissons, doivent être immédiatement annoncés. L’examen
-d’embauche doit avoir lieu avant le début des travaux. Le travailleur ne doit pas être
-occupé à de tels travaux avant que la CNA ne se soit prononcée sur son aptitude.117
+de construction dans l’air comprimé ou des travaux de scaphandriers sont déclarés
+immédiatement. L’examen d’embauche est effectué avant le début du travail. Le
+travailleur ne doit pas effectuer le travail comportant des dangers avant que la CNA
+n’ait pris position.117
 4 La CNA peut également, pour d’autres activités et expositions, faire procéder à un
 
 examen d’embauche avant le début des travaux ou y procéder elle-même si une
@@ -2241,7 +2242,6 @@ Indemnisation
 La CNA indemnise le travailleur pour les frais nécessaires de voyage, de logement et
 d’entretien occasionnés par les examens préventifs et compense sa perte de salaire
 dans les limites du gain maximum assuré (art. 15 LAA).
-
 115
 116
 117
@@ -2255,8 +2255,8 @@ Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1e
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
-Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juin 2001
-(RO 2001 1393).
+Nouvelle teneur selon l’art. 61 de l’O du 15 avr. 2015 sur la sécurité des travailleurs lors
+de travaux en milieu hyperbare, en vigueur depuis le 1er janv. 2016 (RO 2015 1187).
 Introduit par le ch. I de l’O du 1er juin 1993, en vigueur depuis le 1er juil. 1993
 (RO 1993 1895).
 Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juin 2001
