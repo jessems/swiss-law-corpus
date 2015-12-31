@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.12"
 title: "Verordnung über den Vollzug der strafrechtlichen Sanktionen"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/19875/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/19877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4588"
 format: "pdf"
 ---
@@ -71,7 +71,9 @@ j) il présente aux juges les requêtes et rapports dans les cas prévus par le
 droit pénal ;
 k) il statue en matière de libération conditionnelle ou de levée des mesures
 thérapeutiques ou des traitements ambulatoires et ordonne toutes les
-mesures annexes (assistance de probation, règles de conduite).
+mesures annexes (assistance de probation, règles de conduite) ;
+l) il statue sur les demandes d’information des victimes et des tiers ayant
+un intérêt digne de protection, selon l’article 92a du code pénal suisse.
 3 Il statue en matière de travail d’intérêt général, de semi-détention et
 d’exécution sous la forme de journées séparées, conformément aux
 dispositions de la législation spéciale.
@@ -80,29 +82,31 @@ données enregistrées dans le casier judiciaire, conformément à la législati
 fédérale sur le casier judiciaire.
 5 Il est chargé de la gestion des prisons du canton.
 Art. 3
+
 Service de probation
+
 Le Service de probation exerce les tâches qui lui sont confiées par la
 législation spéciale et la réglementation concordataire.
 Art. 4
+
 Ordre d’écrou
+
+1
+
 L’ordre d’exécuter la condamnation (ordre d’écrou) est notifié à la
 personne condamnée sous pli recommandé.
 2 La personne condamnée peut, dans les vingt jours, requérir auprès de
 l’autorité d’application des sanctions pénales l’ajournement du début de
 l’exécution en cas de motif grave ou l’exécution sous la forme de la semidétention ou sous la forme de journées séparées. La décision rendue est
-susceptible de recours, conformément aux dispositions du code de
-procédure et de juridiction administrative.
-1
-
 2
 
 Application des sanctions pénales – O
 
 340.12
 
-3
-
-Si nécessaire, les ordres d’écrou peuvent donner lieu à des mandats
+susceptible de recours, conformément aux dispositions du code de
+procédure et de juridiction administrative.
+3 Si nécessaire, les ordres d’écrou peuvent donner lieu à des mandats
 d’arrêts, exécutés par la Police cantonale.
 Art. 5
 
@@ -122,7 +126,9 @@ Conseil d’Etat et de la Chancellerie d’Etat (OADir ; RSF 122.0.12) est
 modifiée comme il suit :
 …
 Art. 7
+
 b) Désignation des unités administratives
+
 L’ordonnance du 9 juillet 2002 désignant les unités administratives des
 Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF 122.0.13) est
 modifiée comme il suit :
@@ -145,9 +151,6 @@ Art. 9
 Abrogations
 
 Sont abrogés :
-a) l’arrêté du 9 janvier 1968 modifiant les tarifs d’amendes prévues par
-certains arrêtés ou règlements ainsi que l’affectation des amendes (RSF
-31.61) ;
 
 3
 
@@ -155,6 +158,9 @@ Application des sanctions pénales – O
 
 340.12
 
+a) l’arrêté du 9 janvier 1968 modifiant les tarifs d’amendes prévues par
+certains arrêtés ou règlements ainsi que l’affectation des amendes (RSF
+31.61) ;
 b) l’ordonnance du 11 novembre 2002 sur le casier judiciaire informatisé
 (RSF 33.11) ;
 c) l’ordonnance du 9 décembre 2002 sur l’exécution des peines (RSF
@@ -162,7 +168,9 @@ c) l’ordonnance du 9 décembre 2002 sur l’exécution des peines (RSF
 d) l’arrêté du 11 juillet 1972 relatif au recouvrement des amendes (RSF
 340.61).
 Art. 10
+
 Entrée en vigueur
+
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 4
