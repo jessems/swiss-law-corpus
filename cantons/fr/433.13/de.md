@@ -3,243 +3,156 @@ jurisdiction: "FR"
 number: "433.13"
 title: "Verordnung über die Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/32134/de"
+version: "2016-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.13/versions/5217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6593"
-format: "pdf"
+format: "lexwork"
 ---
 
 433.13
-Verordnung
-vom 20. Januar 2015
 
-über die Aufnahme in die Grundausbildung der
-Pädagogischen Hochschule Freiburg 1)
-1) Erlass bis 31.12.2015 unter 412.2.13 eingeordnet.
+Verordnung über die Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg
+
+vom 19.01.2016 (Fassung in Kraft getreten am 01.01.2016)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 10 des Gesetzes vom 4. Oktober 1999 über die
-Pädagogische Hochschule (PHG);
-gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) vom 10. Juni 1999 über die Anerkennung von
-Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe,
-das am 21. Juni 2012 geändert wurde;
-gestützt auf das Reglement vom 4. März 2004 der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren (EDK) über die
-Anerkennung der Berufsmaturitätsausweise für die Zulassung zu den
-universitären Hochschulen (Passerellenreglement);
+
+gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule Freiburg (PHFG);
+
+gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) vom 10. Juni 1999 über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe, das am 21. Juni 2012 geändert wurde;
+
+gestützt auf das Reglement vom 4. März 2004 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Berufsmaturitätsausweise für die Zulassung zu den universitären Hochschulen (Passerellenreglement);
+
 in Erwägung:
-Gemäss Artikel 10 PHG müssen die Kandidatinnen und Kandidaten für die
-Grundausbildung ein Aufnahmeverfahren durchlaufen. Dazu hat der
-Staatsrat am 17. Mai 2011 eine Verordnung über die Aufnahme in die
-Grundausbildung der Pädagogischen Hochschule Freiburg erlassen.
-Diese Verordnung muss nun überarbeitet werden, und zwar hauptsächlich
-infolge einer Änderung des Reglements vom 10. Juni 1999 der
-Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)
-über die Anerkennung von Hochschuldiplomen für Lehrkräfte der
-Vorschulstufe und der Primarstufe. Von den Hochschulen wird heute
-verlangt, dass sie Kandidatinnen und Kandidaten, welche die üblichen
-Aufnahmebedingungen nicht erfüllen, gestützt auf ein gemeinsames
-Aufnahmeverfahren zu den Bachelor- und Lehrdiplomstudiengängen der
-Vorschul- und Primarstufe zulassen (Admission sur Dossier).
+
+Gemäss Artikel 10 PHFG müssen sich die Kandidatinnen und Kandidaten für die Grundausbildung einem Aufnahmeverfahren unterziehen. Dazu hat der Staatsrat am 20. Januar 2015 eine Verordnung über die Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg erlassen.
+
+Die Artikel 4 und 5 dieser Verordnung müssen angepasst werden, um die Personen, die einen endgültigen Misserfolg erlitten haben, unter bestimmten Umständen und nach einer fünfjährigen Wartefrist nach dem sogenannten Aufnahmeverfahren «Admission sur Dossier» aufzunehmen, wie dies in der gemeinsamen Richtlinie der pädagogischen Hochschulen der Westschweiz vorgesehen ist.
+
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-1
 
-Pädagogische Hochschule, Aufnahme in die Grundausbildung – V
+###### Art. 1 Zweck
 
-Art. 1
+<sup>1</sup> Diese Verordnung regelt die Aufnahmebedingungen und das Aufnahmeverfahren für die Grundausbildung an der Pädagogischen Hochschule Freiburg (HEP-PH FR).
 
-433.13
+###### Art. 2 Grundsätze
 
-Zweck
+<sup>1</sup> Die Kandidatinnen und Kandidaten für die Grundausbildung müssen ein Aufnahmeverfahren durchlaufen, das in der Prüfung der allgemeinen und formellen sowie der besonderen Aufnahmebedingungen besteht.
 
-Diese Verordnung regelt die Aufnahmebedingungen und das
-Aufnahmeverfahren für die Grundausbildung an der Pädagogischen
-Hochschule (HEP-PH FR).
-Art. 2
+<sup>2</sup> Das Aufnahmeverfahren wird einmal jährlich durchgeführt.
 
-Grundsatz
+<sup>3</sup> Wird die Aufnahme abgelehnt, so kann die Kandidatin oder der Kandidat das Aufnahmeverfahren für die Grundausbildung nur noch einmal durchlaufen.
 
-1 Die Kandidatinnen und Kandidaten für die Grundausbildung müssen ein
+###### Art. 3 Organisation
 
-Aufnahmeverfahren durchlaufen, das in der Prüfung der allgemeinen und
-formellen sowie der besonderen Aufnahmebedingungen besteht.
-2 Das Aufnahmeverfahren wird einmal jährlich durchgeführt.
-3 Wird die Aufnahme abgelehnt, so kann die Kandidatin oder der Kandidat
-das Aufnahmeverfahren für die Grundausbildung nur noch einmal
-durchlaufen.
-Art. 3
+<sup>1</sup> Über die Aufnahme in die Grundausbildung entscheidet die Kommission für die Aufnahme in die Grundausbildung der HEP-PH FR (die Aufnahmekommission).
 
-Organisation
+<sup>2</sup> Die Aufnahmekommission setzt sich zusammen aus den Abteilungsleiterinnen und -leitern der Grundausbildung der beiden Sprachabteilungen, einer Dozentin oder einem Dozenten, der für die Studienleitung zuständigen Person sowie aus einer externen Fachperson, die von der Rektorin oder vom Rektor der HEP-PH FR für vier Jahre bezeichnet wird.
 
-1
+<sup>3</sup> Die Aufnahmekommission wird von den Abteilungsleiterinnen und -leitern der Grundausbildung der beiden Sprachabteilungen abwechselnd präsidiert.
 
-Über die Aufnahme in die Grundausbildung entscheidet die
-Aufnahmekommission für die Grundausbildung der HEP-PH FR (die
-Aufnahmekommission).
-2
-Die Aufnahmekommission setzt sich zusammen aus den
-Abteilungsleiterinnen und -leitern der Grundausbildung der beiden
-Sprachabteilungen, einer Dozentin oder einem Dozenten, der für die
-Studienleitung zuständigen Person sowie aus einer externen Fachperson,
-die von der Rektorin oder vom Rektor der HEP-PH FR für vier Jahre
-bezeichnet wird.
-3 Die Aufnahmekommission wird von den Abteilungsleiterinnen und
--leitern der Grundausbildung abwechselnd präsidiert.
-4 Die Aufnahmekommission sorgt für eine gute Organisation des
-Aufnahmeverfahrens.
-Art. 4
+<sup>4</sup> Die Aufnahmekommission sorgt für eine gute Organisation des Aufnahmeverfahrens.
 
-Allgemeine Aufnahmebedingungen
-a) Prüfungsfreie Zulassung
-1 Zur Grundausbildung an der HEP-PH FR wird prüfungsfrei zugelassen,
-wer über eine der folgenden Vorbildungen verfügt:
-a) einen eidgenössischen gymnasialen Maturitätsausweis oder einen
-schweizerisch anerkannten kantonalen gymnasialen Maturitätsausweis;
-b) ein von der EDK anerkanntes Lehrdiplom;
-c) einen Fachhochschulabschluss;
-d) einen Berufsmaturitätsausweis und die bestandene Ergänzungsprüfung
-gemäss der Verordnung des Bundes vom 19. Dezember 2003 über die
-2
+###### Art. 4 Allgemeine Aufnahmebedingungen – Prüfungsfreie Zulassung
 
-Pädagogische Hochschule, Aufnahme in die Grundausbildung – V
+<sup>1</sup> Zur Grundausbildung an der HEP-PH FR wird prüfungsfrei zugelassen, wer über eine der folgenden Vorbildungen verfügt:
 
-433.13
+- a) einen eidgenössischen gymnasialen Maturitätsausweis oder einen schweizerisch anerkannten kantonalen gymnasialen Maturitätsausweis;
+- b) ein von der EDK anerkanntes Lehrdiplom;
+- c) einen Fachhochschulabschluss;
+- d) einen Berufsmaturitätsausweis und die bestandene Ergänzungsprüfung gemäss der Verordnung des Bundes vom 19. Dezember 2003 über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen;
+- e) eine von der EDK anerkannte Fachmaturität für das Berufsfeld Pädagogik;
+- f) einen ausländischen Vorbildungsausweis in Allgemeinbildung, der an der Universität Freiburg auf der Grundlage der jährlichen Bewertung ausländischer Vorbildungsausweise der Rektorenkonferenz der Schweizer Universitäten (CRUS) sowie der Empfehlungen der CRUS vom 7. September 2007 für die Bewertung ausländischer Reifezeugnisse als zulässig anerkannt ist;
+- g) einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mehrjähriger Berufserfahrung; die betreffende Person muss mindestens 30 Jahre alt und zuvor in einem Aufnahmeverfahren auf ihre Studieneignung geprüft worden sein («Admission sur Dossier»).
 
-Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den
-universitären Hochschulen;
-e) eine von der EDK anerkannte Fachmaturität für das Berufsfeld
-Pädagogik;
-f) einen ausländischen allgemeinbildenden Vorbildungsausweis, der an
-der Universität Freiburg auf der Grundlage der jährlichen Bewertung
-ausländischer Vorbildungsausweise der Rektorenkonferenz der
-Schweizer Universitäten (CRUS) sowie der Empfehlungen der CRUS
-vom 7. September 2007 für die Bewertung ausländischer
-Reifezeugnisse als zulässig anerkannt ist;
-g) einen Abschluss einer mindestens dreijährigen anerkannten
-Berufsausbildung mit mehrjähriger Berufserfahrung; die betreffende
-Person muss mindestens 30 Jahre alt und zuvor in einem
-Aufnahmeverfahren auf ihre Studieneignung geprüft worden sein
-(Admission sur Dossier – ASD).
-2 Vorbehalten bleiben die besonderen Aufnahmebedingungen von Artikel 6.
-3 Wer an einer anderen pädagogischen Hochschule oder tertiären
-Bildungsstätte infolge Nichtbestehens oder aus disziplinarischen Gründen
-endgültig vom Weiterstudium in einem Studiengang der Lehrerinnen- und
-Lehrerbildung ausgeschlossen worden ist, kann nicht zur Grundausbildung
-der HEP-PH FR zugelassen werden.
-Art. 5
-b) Zulassung mit Prüfung
-1 Zur Grundausbildung der HEP-PH FR wird zugelassen, wer eine Prüfung
-bestanden hat, die ermöglicht, sich für das Aufnahmeverfahren der HEP-PH
-FR anzumelden, und zudem über eine der folgenden Vorbildungen verfügt:
-a) ein vor dem 31. Dezember 2009 erlangtes Diplom einer von der EDK
-anerkannten Fachmittelschule (FMS);
-b) ein Diplom einer dreijährigen, von der EDK anerkannten
-Diplommittelschule (DMS);
-c) einen Abschluss einer von der EDK anerkannten Handelsmittelschule
-(HMS);
-d) einen eidgenössisch anerkannten Berufsmaturitätsausweis;
-e) einen ausländischen allgemeinbildenden Vorbildungsausweis, der nach
-den Kriterien von Artikel 4 Abs. 1 Bst. f an der Universität Freiburg,
-unter Vorbehalt des Bestehens einer Aufnahmeprüfung, als zulässig
-anerkannt wird.
+<sup>2</sup> Vorbehalten bleiben die besonderen Aufnahmebedingungen gemäss Artikel 6.
 
-3
+<sup>3</sup> Wer an einer anderen Hochschule oder tertiären Bildungsstätte infolge Nichtbestehens oder aus disziplinarischen Gründen endgültig vom Weiterstudium in einem Studiengang der Lehrerinnen- und Lehrerbildung ausgeschlossen worden ist, kann in der Regel nicht zur Grundausbildung zugelassen werden.
 
-Pädagogische Hochschule, Aufnahme in die Grundausbildung – V
+<sup>4</sup> Wenn jedoch die kandidierende Person an einer anderen Hochschule oder tertiären Bildungsstätte einen endgültigen Misserfolg in einem Studiengang der Lehrerinnen- und Lehrerbildung erlitten hat, kann sie nach einer fünfjährigen Wartefrist zu diesem Studiengang zugelassen werden, wenn sie eine Berufserfahrung im Bildungs- oder Sozialbereich von mindestens 3 Jahren im Vollpensum nachweisen kann. In diesem Fall wird die Bewerbung anhand des sogenannten Aufnahmeverfahrens «Admission sur Dossier» geprüft.
 
-433.13
+###### Art. 5 Allgemeine Aufnahmebedingungen – Zulassung mit Prüfung
 
-2
+<sup>1</sup> Zur Grundausbildung der HEP-PH FR wird zugelassen, wer eine Prüfung bestanden hat, die ermöglicht, sich für das Aufnahmeverfahren der HEP-PH FR anzumelden, und zudem über eine der folgenden Vorbildungen verfügt:
 
-Die Prüfung dient der Feststellung der Allgemeinbildung, wie sie
-üblicherweise auf der Stufe Fachmaturität im Berufsfeld Pädagogik
-erworben wird.
-3 Die Direktion für Erziehung, Kultur und Sport regelt die Einzelheiten der
-Prüfung, insbesondere die je nach Vorbildung der Kandidatin und des
-Kandidaten zu prüfenden Fächer. Bestandene Prüfungen, die in anderen
-Schweizer Kantonen absolviert worden sind, können anerkannt werden.
-4 Vorbehalten bleiben die besonderen Aufnahmebedingungen von Artikel 6.
-5 Wer an einer anderen pädagogischen Hochschule oder tertiären
-Bildungsstätte infolge Nichtbestehens oder aus disziplinarischen Gründen
-endgültig vom Weiterstudium in einem Studiengang der Lehrerinnen- und
-Lehrerbildung ausgeschlossen worden ist, kann nicht zur Grundausbildung
-der HEP-PH FR zugelassen werden.
-Art. 6
-Besondere Aufnahmebedingungen
-Beschliesst der Staatsrat infolge einer ungenügenden Aufnahmekapazität in
-der Grundausbildung der HEP-PH FR ausnahmsweise eine
-Aufnahmebeschränkung, so wird bei der Selektion der Kandidatinnen und
-Kandidaten ihre Studieneignung berücksichtigt. Die Selektionskriterien
-werden vom Staatsrat in einer Verordnung festgelegt.
-Art. 7
+- a) ein vor dem 31. Dezember 2009 erlangtes Diplom einer von der EDK anerkannten Fachmittelschule (FMS);
+- b) ein Diplom einer dreijährigen, von der EDK anerkannten Diplommittelschule (DMS);
+- c) einen Abschluss einer von der EDK anerkannten Handelsmittelschule (HMS);
+- d) einen eidgenössisch anerkannten Berufsmaturitätsausweis;
+- e) einen ausländischen Vorbildungsausweis in Allgemeinbildung, der nach den Kriterien von Artikel 4 Abs. 1 Bst. f an der Universität Freiburg, unter Vorbehalt des Bestehens einer Aufnahmeprüfung, als zulässig anerkannt wird.
 
-Aufnahme
-a) Verfahren
-1 Die Kandidatinnen und Kandidaten reichen das Gesuch um Aufnahme in
-die Grundausbildung der HEP-PH FR mit dem offiziellen Formular und
-den erforderlichen Beilagen ein.
-2 Die Aufnahmegesuche sind jeweils bis zum 31. März des akademischen
-Jahres vor Beginn der Ausbildung einzureichen.
-3 Später eingereichte Aufnahmegesuche werden auf eine Warteliste gesetzt.
-4 Mit der Einreichung des Aufnahmegesuchs wird eine Einschreibegebühr
-fällig, deren Höhe vom Staatsrat festgelegt wird.
-Art. 8
+<sup>2</sup> Die Prüfung dient der Feststellung der Allgemeinbildung, wie sie üblicherweise auf der Stufe Fachmaturität im Berufsfeld Pädagogik erworben wird.
 
-b) Inhalt des Gesuchs
+<sup>3</sup> Die Direktion für Erziehung, Kultur und Sport regelt die Einzelheiten der Prüfung, insbesondere die je nach Vorbildung der Kandidatin oder des Kandidaten zu prüfenden Fächer. Bestandene Prüfungen, die in anderen Schweizer Kantonen absolviert worden sind, können anerkannt werden.
 
-Das Aufnahmegesuch muss folgende Unterlagen enthalten:
-a) das offizielle Aufnahmeformular;
-b) die Vorbildungsausweise und Diplome;
-c) einen aktuellen Strafregisterauszug;
-d) ein Arztzeugnis (offizielles Formular der HEP-PH FR);
+<sup>4</sup> Vorbehalten bleiben die besonderen Aufnahmebedingungen von Artikel 6.
 
-4
+<sup>5</sup> Wer an einer anderen Hochschule oder tertiären Bildungsstätte infolge Nichtbestehens oder aus disziplinarischen Gründen endgültig vom Weiterstudium in einem Studiengang der Lehrerinnen- und Lehrerbildung ausgeschlossen worden ist, kann in der Regel nicht zur Grundausbildung zugelassen werden.
 
-Pädagogische Hochschule, Aufnahme in die Grundausbildung – V
+<sup>6</sup> Wenn jedoch die kandidierende Person an einer anderen Hochschule oder tertiären Bildungsstätte einen endgültigen Misserfolg in einem Studiengang der Lehrerinnen- und Lehrerbildung erlitten hat, kann sie nach einer fünfjährigen Wartefrist zu diesem Studiengang zugelassen werden, wenn sie eine Berufserfahrung im Bildungs- oder Sozialbereich von mindestens 3 Jahren im Vollpensum nachweisen kann. In diesem Fall wird die Bewerbung anhand des sogenannten Aufnahmeverfahrens «Admission sur Dossier» geprüft.
 
-433.13
+###### Art. 6 Besondere Aufnahmebedingungen
 
-e) die Namen und Adressen von zwei Referenzpersonen, von denen
-mindestens eine eine leitende Funktion bei der Ausbildungsstätte
-bekleidet, in der zuletzt ein Diplom oder ein Vorbildungsausweis
-erworben wurde.
-Art. 9
-Aufnahmeentscheid
-1 Nach Prüfung der von der Kandidatin oder vom Kandidaten eingereichten
-Unterlagen und gemäss den Aufnahmebedingungen der Artikel 4–6
-entscheidet die Aufnahmekommission über die Aufnahme.
-2 Der Aufnahmeentscheid gilt nur für das betreffende Studienjahr.
-Art. 10
+<sup>1</sup> Beschliesst der Staatsrat infolge einer ungenügenden Aufnahmekapazität in der Grundausbildung der HEP-PH FR ausnahmsweise eine Aufnahmebeschränkung, so wird bei der Selektion der Kandidatinnen und Kandidaten ihre Studieneignung berücksichtigt. Die Selektionskriterien werden vom Staatsrat in einer Verordnung festgelegt.
 
-Rechtsmittel
-a) Einsprache
-1 Lehnt die Aufnahmekommission das Aufnahmegesuch ab, so kann dieser
-Entscheid innert zehn Tagen beim Direktionsrat der HEP-PH FR mit einer
-schriftlichen Einsprache angefochten werden.
-2 Die Einsprache muss eine kurze Begründung und Rechtsbegehren
-enthalten.
-3 Der Direktionsrat stellt den Sachverhalt fest, wobei er nicht an den Inhalt
-der Einsprache gebunden ist. Er entscheidet innert kurzer Frist.
-4 Der Einspracheentscheid mit kurzer Begründung erfolgt schriftlich.
-Art. 11
+###### Art. 7 Aufnahme – Verfahren
 
-b) Beschwerde
+<sup>1</sup> Die Kandidatinnen und Kandidaten reichen das Gesuch um Aufnahme in die Grundausbildung der HEP-PH FR mit dem offiziellen Formular und den erforderlichen Beilagen ein.
 
-Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion
-für Erziehung, Kultur und Sport Beschwerde erhoben werden.
-Art. 12
+<sup>2</sup> Die Aufnahmegesuche müssen jeweils bis zum 31. März des akademischen Jahres vor Beginn der Ausbildung eingereicht werden.
 
-Aufhebung bisherigen Rechts
+<sup>3</sup> Später eingereichte Aufnahmegesuche werden auf eine Warteliste gesetzt.
 
-Die Verordnung vom 17. Mai 2011 über die Aufnahme in die
-Grundausbildung der Pädagogischen Hochschule Freiburg (SGF 412.2.13)
-wird aufgehoben.
-Art. 13
-Inkrafttreten
-Diese Verordnung wird rückwirkend auf den 1. Januar 2015 in Kraft
-gesetzt.
+<sup>4</sup> Mit der Einreichung des Aufnahmegesuchs wird eine Einschreibegebühr fällig, die vom Staatsrat festgelegt wird.
 
-5
+###### Art. 8 Aufnahme – Inhalt des Gesuchs
+
+<sup>1</sup> Das Aufnahmegesuch muss folgende Unterlagen enthalten:
+
+- a) das offizielle Aufnahmeformular;
+- b) die Vorbildungsausweise und Diplome;
+- c) einen aktuellen Strafregisterauszug.
+
+###### Art. 9 Aufnahmeentscheid
+
+<sup>1</sup> Nach Prüfung der von der Kandidatin oder vom Kandidaten eingereichten Unterlagen und gemäss den Aufnahmebedingungen der Artikel 4–6 entscheidet die Aufnahmekommission über die Aufnahme.
+
+<sup>2</sup> Der Aufnahmeentscheid gilt nur für das betreffende Studienjahr.
+
+###### Art. 10 Rechtsmittel – Einsprache
+
+<sup>1</sup> Lehnt die Aufnahmekommission das Aufnahmegesuch ab, so kann dieser Entscheid innert zehn Tagen beim Direktionsrat der HEP-PH FR mit einer schriftlichen Einsprache angefochten werden.
+
+<sup>2</sup> Die Einsprache muss eine kurze Begründung und ein Rechtsbegehren enthalten.
+
+<sup>3</sup> Der Direktionsrat stellt den Sachverhalt fest, wobei er nicht an den Inhalt der Einsprache gebunden ist. Er entscheidet innert kurzer Frist.
+
+<sup>4</sup> Der Einspracheentscheid mit kurzer Begründung erfolgt schriftlich.
+
+###### Art. 11 Rechtsmittel – Beschwerde
+
+<sup>1</sup> Gegen den Einspracheentscheid kann innert zehn Tagen bei der Direktion für Erziehung, Kultur und Sport Beschwerde erhoben werden.
+
+###### Art. 12 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 20. Januar 2015 über die Aufnahme in die Grundausbildung der Pädagogischen Hochschule Freiburg (SGF 433.13, vorher 412.2.13) wird aufgehoben.
+
+###### Art. 13 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Januar 2016 in Kraft gesetzt.
+
+2016_006
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 19.01.2016 | Erlass | Grunderlass | 01.01.2016 | 2016_006 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 19.01.2016 | 01.01.2016 | 2016_006 |
