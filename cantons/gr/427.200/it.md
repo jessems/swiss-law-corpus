@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.200"
 title: "Gesetz über Hochschulen und Forschung"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/46995/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242182/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 427.200
 
 Legge sulle scuole universitarie e sulla ricerca (LSUR)
-del 24 ottobre 2012 (stato 1 agosto 2014)
+del 24 ottobre 2012 (stato 1 gennaio 2016)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 cpv. 1 e 89 cpv. 3 della Costituzione cantonale2),
 visto il messaggio del Governo del 26 giugno 20123),
 decide:
@@ -92,8 +92,7 @@ Le scuole universitarie con ente responsabile cantonale vengono gestite quali is
 Art. 8
 Scuole universitarie esistenti
 1
-L'Alta scuola pedagogica dei Grigioni (ASP GR) e la Scuola universitaria per la
-tecnica e l'economia di Coira (UTE Coira) sono scuole universitarie con ente responsabile cantonale.
+L'Alta scuola pedagogica dei Grigioni (ASP GR) e la Scuola universitaria professionale dei Grigioni (SUP GR) sono scuole universitarie con ente responsabile cantonale.
 
 2
 
@@ -108,9 +107,9 @@ pedagogia e può svolgere programmi master.
 Essa promuove il perfezionamento professionale di insegnanti di tutti i gradi della
 scuola popolare e la formazione dei docenti di pratica professionale, si occupa di ricerca applicata e sviluppo nel settore della scuola popolare e offre servizi a terzi.
 Art. 10
-UTE Coira
+SUP GR
 1
-L'UTE Coira propone programmi bachelor e master in campo tecnico ed economico.
+La SUP GR propone programmi bachelor e master in campo tecnico ed economico.
 2
 Essa promuove il perfezionamento professionale di quadri dell'economia e
 dell'amministrazione, si occupa di ricerca applicata e sviluppo e fornisce servizi per
@@ -198,7 +197,7 @@ I rapporti d'impiego si conformano alla legge sul rapporto di lavoro dei collabo
 Art. 17
 Autorizzazione d'esercizio
 1
-La costituzione e la gestione di istituti di scuola universitaria senza ente responsa bile cantonale richiedono un'autorizzazione d'esercizio rilasciata dal Governo, se
+La costituzione e la gestione di istituti di scuola universitaria senza ente responsabile cantonale richiedono un'autorizzazione d'esercizio rilasciata dal Governo, se
 vengono conferiti titoli accademici.
 2
 L'autorizzazione d'esercizio può essere rilasciata se l'istituto dimostra a proprie spese che:
@@ -287,9 +286,9 @@ limiti del preventivo.
 2
 Per il finanziamento di base di istituti di ricerca di importanza nazionale conformemente alla legislazione federale, il Cantone versa un contributo che ammonta al massimo all'80 per cento del contributo della Confederazione.
 3
-Il Cantone può versare ad altri centri di ricerca contributi di al massimo il 50 per
-cento dei costi computabili. Il Governo stabilisce i costi computabili applicando le
-corrispondenti disposizioni del diritto federale.
+Il Cantone può versare contributi di al massimo il 50 per cento dei costi computabili per il finanziamento di base di altri centri di ricerca di importanza cantonale. Il
+Governo stabilisce i costi computabili applicando le corrispondenti disposizioni del
+diritto federale. Il Gran Consiglio concede di propria competenza i crediti necessari. *
 Art. 24
 Contributi agli investimenti
 1
@@ -298,7 +297,7 @@ Cantone può concedere contributi ai costi computabili per nuove costruzioni, am
 2
 Il Governo stabilisce i costi computabili.
 3
-Le scuole universitarie e i centri di ricerca partecipano adeguatamente agli investi menti nei limiti delle loro possibilità.
+Le scuole universitarie e i centri di ricerca partecipano adeguatamente agli investimenti nei limiti delle loro possibilità.
 4
 I contributi edilizi o i contributi per l'acquisto di immobili possono anche essere
 versati in forma di forfetaria.
@@ -307,18 +306,17 @@ Riconoscimento e contributi promozionali
 1
 Il Governo può riconoscere particolari prestazioni scientifiche e versare contributi
 promozionali a eccellenti scienziati o dottorandi grigionesi. Nel fare questo considera anche le esigenze linguistiche e culturali.
-
 6
 
 427.200
 Art. 26
 Contributi per la collaborazione
 1
-Il Dipartimento può sostenere misure che favoriscono la collaborazione e il coordinamento delle singole scuole universitarie e dei singoli centri di ricerca con la for mazione professionale superiore e il grado secondario II.
+Il Dipartimento può sostenere misure che favoriscono la collaborazione e il coordinamento delle singole scuole universitarie e dei singoli centri di ricerca con la formazione professionale superiore e il grado secondario II.
 Art. 27
 Contributi per corsi preparatori
 1
-Il Cantone può versare contributi per corsi preparatori di formazioni nel livello ter ziario. Il Governo stabilisce gli importi nel quadro di mandati di prestazioni.
+Il Cantone può versare contributi per corsi preparatori di formazioni nel livello terziario. Il Governo stabilisce gli importi nel quadro di mandati di prestazioni.
 2
 Il Cantone si fa carico dei costi che risultano dopo deduzione di eventuali contributi comunali a seguito di accordi di diritto amministrativo.
 Art. 28
@@ -351,7 +349,7 @@ contributo globale o di parte di esso.
 Art. 31
 Vie legali
 1
-Una volta esaurita la procedura di impugnazione interna alla scuola, le seguenti de cisioni delle scuole universitarie con ente responsabile cantonale possono essere impugnate entro dieci giorni tramite ricorso al Tribunale amministrativo:
+Una volta esaurita la procedura di impugnazione interna alla scuola, le seguenti decisioni delle scuole universitarie con ente responsabile cantonale possono essere impugnate entro dieci giorni tramite ricorso al Tribunale amministrativo:
 a)
 decisioni concernenti la mancata ammissione agli studi;
 b)
@@ -376,22 +374,22 @@ legge sulla Scuola universitaria per la tecnica e l'economia dell'8 dicembre
 Se atti normativi vigenti rimandano a disposizioni che vengono sostituite dalla presente legge, trovano applicazione le corrispondenti disposizioni della presente legge.
 Art. 33
 
-Modifica del diritto previgente1)
+Modifica del diritto previgente4)
 
 Art. 34
 Diritto transitorio
 1
-I procedimenti pendenti al momento dell'entrata in vigore della presente legge ven gono portati a termine secondo il diritto previgente.
+I procedimenti pendenti al momento dell'entrata in vigore della presente legge vengono portati a termine secondo il diritto previgente.
 Art. 35
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo Referendum 2).
+La presente legge è soggetta a referendum facoltativo Referendum5).
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 3).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge6).
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 8
 
@@ -404,18 +402,22 @@ Posta in vigore il 1° agosto 2014 con DG dell'8 luglio 2014.
 Tabella modifiche - Secondo decisione
 Decisione
 24.10.2012
+22.12.2015
 
 Entrata in vigore
 01.08.2014
+01.01.2016
 
 Elemento
 atto normativo
+Art. 23 cpv. 3
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2015-056
 
 9
 
@@ -424,17 +426,21 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 23 cpv. 3
 
 10
 
 Decisione
 24.10.2012
+22.12.2015
 
 Entrata in vigore
 01.08.2014
+01.01.2016
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2015-056

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "427.200"
 title: "Gesetz über Hochschulen und Forschung"
 lang: "rm"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/46995/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/242182/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8830"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 427.200
 
 Lescha davart las scolas autas e la perscrutaziun (LSAP)
-dals 24-10-2012 (versiun dals 01-08-2014)
+dals 24-10-2012 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 e sin l'art. 89 al. 3 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 26 da zercladur 2012 3),
+suenter avair gì invista da la missiva da la regenza dals 26 da zercladur 20123),
 concluda:
 
 1. Disposiziuns generalas
@@ -102,8 +102,8 @@ autonoms da dretg public.
 Art. 8
 Scolas autas existentas
 1
-La scola auta da pedagogia dal Grischun (SAPGR) e la scola auta da tecnica ed
-economia Cuira (SATE) èn scolas autas che vegnan purtadas dal chantun.
+La scola auta da pedagogia dal Grischun (SAPGR) e la scola auta spezialisada dal
+Grischun (SASGR) èn scolas autas che vegnan purtadas dal chantun.
 
 2
 
@@ -120,10 +120,9 @@ stgalims da la scola populara e la scolaziun da las persunas d'instrucziun da
 praticum, fa perscrutaziun applitgada e svilup applitgà en il sectur da la scola
 populara e porscha servetschs a terzas persunas.
 Art. 10
-SATE Cuira
+SASGR
 1
-La SATE Cuira porscha programs da bachelor e da master en tecnica ed en
-economia.
+La SASGR porscha programs da bachelor e da master en tecnica ed en economia.
 2
 Ella promova la furmaziun supplementara da forzas da cader da l'economia e da
 l'administraziun, fa perscrutaziun applitgada e svilup applitgà e porscha servetschs a
@@ -164,6 +163,7 @@ deliberar il preventiv per mauns da la regenza e survegliar las finanzas;
 c)
 fixar l'organisaziun directiva sco er las directivas per il reporting e per il
 manaschament da qualitad en furma d'in reglament;
+
 3
 
 427.200
@@ -320,9 +320,11 @@ A la finanziaziun da basa d'instituts da perscrutaziun d'impurtanza naziunala te
 la legislaziun federala paja il chantun ina contribuziun che importa maximalmain 80
 pertschient da la contribuziun da la confederaziun.
 3
-Ad ulteriurs instituts da perscrutaziun po il chantun pajar contribuziuns da
-maximalmain 50 pertschient dals custs imputabels. La regenza determinescha ils
-custs imputabels applitgond las disposiziuns correspundentas dal dretg federal.
+A la finanziaziun fundamentala d'ulteriurs instituts da perscrutaziun d'impurtanza
+chantunala po il chantun pajar contribuziuns da maximalmain 50 pertschient dals
+custs imputabels. La regenza determinescha ils custs imputabels applitgond las
+disposiziuns correspundentas dal dretg federal. Il cussegl grond conceda ils credits
+necessaris en atgna cumpetenza. *
 Art. 24
 Contribuziuns d'investiziun
 1
@@ -424,7 +426,7 @@ Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras quest
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha.
 Art. 33
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent4)
 
 Art. 34
 Dretg transitoric
@@ -434,14 +436,14 @@ manadas a fin tenor il dretg vegl.
 Art. 35
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 2).
+Questa lescha è suttamessa al referendum facultativ5).
 2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
+La regenza fixescha il termin da l'entrada en vigur da questa lescha6).
 
-1)
-2)
+4)
+5)
 
-3)
+6)
 
 8
 
@@ -455,18 +457,22 @@ mess en vigur cun CR dals 8 da fanadur 2014 per il 1. d'avust 2014
 Tabella da las modificaziuns - tenor conclus
 Conclus
 24-10-2012
+22-12-2015
 
 Entrada en vigur
 01-08-2014
+01-01-2016
 
 Element
 relasch
+Art. 23 al. 3
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2015-056
 
 9
 
@@ -475,17 +481,21 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 23 al. 3
 
 10
 
 Conclus
 24-10-2012
+22-12-2015
 
 Entrada en vigur
 01-08-2014
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2015-056
