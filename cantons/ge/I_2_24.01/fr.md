@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24.01"
 title: "Règlement d’exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177200/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/177201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
@@ -53,7 +53,19 @@ Art. 4 Décision
 Art. 5 (3) Emoluments
 Le service est habilité, dans les limites de sa compétence, à percevoir un émolument de 200 F lors du dépôt de la demande d'autorisation et de renouvellement de celle-ci (art. 16 de la
 loi).
-Art. 6 Entrée en vigueur
+Art. 6 (8) Achats-tests (art. 12A de la loi)
+1 Le service organise des achats-tests pour vérifier le respect des prescriptions légales, notamment en matière d’interdiction de la vente d’alcool à l’emporter entre 21 h et 7 h.
+2 Pour les achats-tests portant sur les limites d’âge effectués par des adolescents, le service procède conformément à la directive interdépartementale élaborée par le département de
+l’instruction publique, de la culture et du sport, le département de l’emploi, des affaires sociales et de la santé, ainsi que par le département de la sécurité et de l’économie.
+3 Cette directive fixe le protocole et la documentation relative aux achats-tests, ainsi que les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la
+personnalité des adolescents participants.
+4 Le service peut confier la réalisation des achats-tests aux organismes subventionnés œuvrant en matière de prévention de l’alcoolisme et des addictions.
+5 A la demande des autorités intéressées, notamment du service du médecin cantonal et de l’office de l’enfance et de la jeunesse, le service leur communique les résultats des achatstests. Il rapporte par ailleurs au service de la consommation et des affaires vétérinaires toute infraction relative à l’article 41, alinéa 1, lettre i, de la loi fédérale sur l’alcool, du 21 juin
+1932, respectivement à l’article 11 de l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 23 novembre 2005.
+6 Les entreprises en infraction sont passibles des sanctions et mesures prévues par la loi. Sont réservées les sanctions prononcées en vertu d’autres lois et règlements.
+7 Le service peut en outre exiger que l’exploitant suive la formation correspondant à l’épreuve n° 5 (drogues, alcool et prévention des dépendances) visée à l’article 24 du règlement
+d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 28 octobre 2015.
+Art. 7 (8) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 2005.
 
 RSG
@@ -79,6 +91,7 @@ Entrée en vigueur
 18.05.2010
 12.12.2012
 15.05.2014
+28.10.2015
 
 30.05.2006
 01.12.2006
@@ -87,6 +100,7 @@ Entrée en vigueur
 18.05.2010
 01.01.2013
 15.05.2014
+01.01.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -96,3 +110,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : 2/2a
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
+8. n. : (d. : 6 >> 7) 6
