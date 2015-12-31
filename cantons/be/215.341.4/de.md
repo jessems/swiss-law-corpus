@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.4"
 title: "Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/133539/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/133544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23808"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Einführungsverordnung zur eidgenössischen Verordnung über den
 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (EV
 ÖREBKV)
-vom 18.09.2013 (Stand 01.01.2014)
+vom 18.09.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 8, 14, 17 und 28 der Verordnung des Bundesrates vom 2.
@@ -38,8 +38,9 @@ für die Führung des Katasters verantwortliche Stelle nach Artikel 17 Absatz 2
 
 Es stellt die Kataster-Infrastruktur bereit, nimmt die Daten der zuständigen
 Stellen nach Artikel 8 Absatz 1 des Bundesgesetzes vom 5. Oktober 2007 über
-Geoinformation (Geoinformationsgesetz, GeoIG)2) in den Kataster auf, gewährleistet die Verfügbarkeit der Daten und macht den Inhalt des Katasters durch
-einen Darstellungsdienst zugänglich.
+Geoinformation (Geoinformationsgesetz, GeoIG) 2) in den Kataster auf,
+gewährleistet die Verfügbarkeit der Daten und macht den Inhalt des Katasters
+durch einen Darstellungsdienst zugänglich.
 Art. 3
 Beglaubigte Auszüge
 1
@@ -56,9 +57,9 @@ SR 510.62
 13-80
 2)
 
-2
-
 215.341.4
+
+2
 
 Art. 4
 Zuständige Stellen nach Artikel 8 Absatz 1 GeoIG
@@ -74,7 +75,8 @@ g
 
 die kommunale Nutzungsplanung, eingeschlossen die Lärmempfindlichkeitsstufen und Waldabstandslinien: die Gemeinden;
 die regionale Nutzungsplanung, eingeschlossen die Lärmempfindlichkeitsstufen und die Waldabstandslinien: die Regionalkonferenzen;
-die kantonale Nutzungsplanung, eingeschlossen die Lärmempfindlichkeitsstufen und die Waldabstandslinien: das Amt für Gemeinden und Raumordnung der Justiz-, Gemeinde- und Kirchendirektion;
+die kantonale Nutzungsplanung, eingeschlossen die Lärmempfindlichkeitsstufen und die Waldabstandslinien: das Amt für Gemeinden und
+Raumordnung der Justiz-, Gemeinde- und Kirchendirektion;
 die Strassenpläne nach Artikel 29 bis 37 des Strassengesetzes vom 4.
 Juni 2008 (SG)1): das Tiefbauamt der Bau-, Verkehrs- und Energiedirektion;
 den Kataster der belasteten Standorte und die Grundwasserschutzareale:
@@ -141,36 +143,42 @@ Für die Erstellung und Abgabe von Auszügen durch das Amt für Geoinformation w
 Art. 8
 Einführung des Katasters
 1
-Das Amt für Geoinformation bezeichnet einzelne Gemeinden, welche den Kataster im Rahmen eines Pilotprojekts bereits auf den Zeitpunkt des Inkrafttretens dieser Verordnung hin einführen. Das Pilotprojekt ist bis zum 31. Dezem ber 2015 befristet.
+Das Amt für Geoinformation bezeichnet einzelne Gemeinden, welche den Kataster im Rahmen eines Pilotprojekts bereits auf den Zeitpunkt des Inkrafttretens dieser Verordnung hin einführen. Das Pilotprojekt ist bis zum 31. Dezember 2015 befristet.
 2
 
 Die übrigen Gemeinden führen den Kataster ab dem 1. Januar 2016 ein. Das
 Amt für Geoinformation vereinbart mit jeder Gemeinde den Zeitpunkt der Einführung. Die Festlegung des Zeitpunkts bedarf der Zustimmung der zuständigen Fachstellen nach Artikel 5.
+3
+
+Die Daten für den Kataster basieren auf dem Lagebezugssystem CH1903+
+mit dem Lagebezugsrahmen LV95. *
+4
+
+Der Kataster der belasteten Standorte sowie die Grundwasserschutzzonen
+und -areale (Anhang 1, Identifikatoren 116 bis 119 sowie 131 und 132 der Ver ordnung des Bundesrates vom 21. Mai 2008 über Geoinformation [GeoIV] 2))
+werden kantonsweit auf den 1. Januar 2016 in den ÖREB-Kataster aufgenommen. *
+1)
+2)
+
+BSG 154.21
+SR 510.620
+
+215.341.4
+
+4
+
 Art. 9
 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
-
-1)
-2)
+2.
+3.
 
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion (Organisationsverordnung
-BVE; OrV BVE)2):
-
-BSG 154.21
-BSG 152.221.191
-
-4
-
-215.341.4
-
-2.
-
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)3):
-Bauverordnung vom 6. März 1985 (BauV)2):
-
-3.
+BVE; OrV BVE)1):
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)2):
+Bauverordnung vom 6. März 1985 (BauV)3):
 
 Art. 10
 Inkrafttreten
@@ -179,9 +187,11 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 Bern, 18. September 2013
 
-3)
+1)
 2)
+3)
 
+BSG 152.221.191
 BSG 154.21
 BSG 721.1
 
@@ -196,35 +206,55 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 18.09.2013
+11.11.2015
+11.11.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+Art. 8 Abs. 3
+Art. 8 Abs. 4
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-80
-
-6
+15-95
+15-95
 
 215.341.4
+
+6
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 8 Abs. 3
+Art. 8 Abs. 4
 
 Beschluss
 18.09.2013
+11.11.2015
+11.11.2015
 
 Inkrafttreten
 01.01.2014
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-80
+15-95
+15-95
