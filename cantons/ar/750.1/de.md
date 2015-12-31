@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/7196/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Energiegesetz
 (kEnG)
-vom 24. September 2001 (Stand 1. Januar 2015)
+vom 24. September 2001 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf das eidgenössische Energiegesetz vom 26. Juni 19981) sowie
@@ -166,10 +166,11 @@ Aufsicht
 1
 
 Dem Regierungsrat obliegt die Oberaufsicht und dem Departement Bau
-und Umwelt die Aufsicht über den Vollzug der bundesrechtlichen und kantonalen Energiegesetzgebung.
+und Volkswirtschaft die Aufsicht über den Vollzug der bundesrechtlichen und
+kantonalen Energiegesetzgebung. *
 2
 
-Das Departement Bau und Umwelt kann Weisungen erlassen.
+Das Departement Bau und Volkswirtschaft kann Weisungen erlassen. *
 
 Art. 5
 1
@@ -224,7 +225,7 @@ namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen. Die zuständ
 2
 
 Der Beizug von öffentlich-rechtlichen Körperschaften, Privaten oder privaten Organisationen durch das Amt für Umwelt bedarf der Genehmigung
-durch das Departement Bau und Umwelt.
+durch das Departement Bau und Volkswirtschaft. *
 3
 
 Der Regierungsrat kann ein System der privaten Kontrolle einrichten, durch
@@ -449,7 +450,8 @@ Grossverbraucher
 
 Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5
 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh
-können vom Departement Bau und Umwelt verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren.
+können vom Departement Bau und Volkswirtschaft verpflichtet werden, ihren
+Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren. *
 
 8
 
@@ -461,12 +463,14 @@ Ausserrhodische Gesetzessammlung
 
 Abs. 1 gilt nicht für Grossverbraucher, die sich verpflichten, individuell oder
 in einer Gruppe Verbrauchsziele einzuhalten, welche das Departement Bau
-und Umwelt für die Entwicklung des Energieverbrauchs vorgibt. In diesem
-Fall können Grossverbraucher von der Einhaltung von Vorschriften nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten.
+und Volkswirtschaft für die Entwicklung des Energieverbrauchs vorgibt. In
+diesem Fall können Grossverbraucher von der Einhaltung von Vorschriften
+nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten. *
 3
 
-Das Departement Bau und Umwelt schliesst Vereinbarungen nach Abs. 2
-ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+Das Departement Bau und Volkswirtschaft schliesst Vereinbarungen nach
+Abs. 2 ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele
+nicht eingehalten werden. *
 Art. 12g * Gebäudeenergieausweis
 1
 
@@ -520,7 +524,7 @@ Energieversorgung, die Möglichkeiten einer sparsamen und rationellen
 Energieverwendung sowie über die Nutzung erneuerbarer Energien.
 2
 
-Es kann gemäss den Weisungen des Departements Bau und Umwelt private Fachleute oder Organisationen zur Mitarbeit beiziehen.
+Es kann gemäss den Weisungen des Departements Bau und Volkswirtschaft private Fachleute oder Organisationen zur Mitarbeit beiziehen. *
 Art. 18
 
 Förderprogramme
@@ -543,8 +547,8 @@ Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektiv
 Vereinfachung aufgrund von Flächen oder der installierten Leistung bestimmt werden.
 2
 
-Das Departement Bau und Umwelt erarbeitet die Förderprogramme. Der
-Regierungsrat beschliesst die Förderprogramme und entscheidet über Förderleistungen im Einzelfall. *
+Das Departement Bau und Volkswirtschaft erarbeitet die Förderprogramme. Der Regierungsrat beschliesst die Förderprogramme und entscheidet
+über Förderleistungen im Einzelfall. *
 3
 
 Auf Förderleistungen besteht kein Anspruch.
@@ -597,13 +601,11 @@ Rechtsschutz
 
 1
 
-Gegen Verfügungen des Amtes für Umweltschutz und der Gemeinderäte
-kann an das Departement Bau und Umwelt rekurriert werden. Gegen
-Rechtsmittelentscheide des Departements Bau und Umwelt kann Beschwerde an das Verwaltungsgericht erhoben werden.
+Gegen Verfügungen des Amtes für Umwelt und der Gemeinderäte kann an
+das Departement Bau und Volkswirtschaft rekurriert werden. Gegen Rechtsmittelentscheide des Departements Bau und Volkswirtschaft kann Beschwerde an das Obergericht erhoben werden. *
 2
 
-Gegen erstinstanzliche Verfügungen des Departements Bau und Umwelt
-kann an den Regierungsrat rekurriert werden.
+Gegen erstinstanzliche Verfügungen des Departements Bau und Volkswirtschaft kann an den Regierungsrat rekurriert werden. *
 Art. 21
 
 Gebühren
@@ -956,6 +958,16 @@ Beschluss
 21.02.2011
 16.06.2014
 16.06.2014
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
 14
 
@@ -967,6 +979,16 @@ Inkrafttreten
 01.01.2012
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 18 Abs. 2
@@ -974,10 +996,30 @@ Art. 18a
 Art. 23 Abs. 1
 Art. 18a Abs. 2
 Art. 18a Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 2
+Art. 12f Abs. 1
+Art. 12f Abs. 2
+Art. 12f Abs. 3
+Art. 17 Abs. 2
+Art. 18 Abs. 2
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 
 Änderung
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -988,6 +1030,16 @@ Lf. Nr. / Abl.
 1196 / 2011, S. 248
 1266 / 2014, S. 688
 1266 / 2014, S. 688
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -998,6 +1050,8 @@ Element
 Art. 3
 Art. 3a
 Art. 3b
+Art. 4 Abs. 1
+Art. 4 Abs. 2
 Art. 5 Abs. 1
 Art. 5 Abs. 1, a)
 Art. 5 Abs. 1, b)
@@ -1007,6 +1061,7 @@ Art. 5 Abs. 1, e)
 Art. 5 Abs. 1, f)
 Art. 5 Abs. 1, g)
 Art. 6
+Art. 6 Abs. 2
 Art. 6 Abs. 4
 Titel 2.
 Art. 9
@@ -1033,22 +1088,21 @@ Art. 12d
 Art. 12e
 Titel 2c.
 Art. 12f
+Art. 12f Abs. 1
+Art. 12f Abs. 2
+Art. 12f Abs. 3
 Art. 12g
 Art. 13
 Art. 15
 Art. 16
-Art. 18 Abs. 1
-Art. 18 Abs. 1, a)
-Art. 18 Abs. 1, b)
-Art. 18 Abs. 1, c)
-Art. 18 Abs. 1, d)
-Art. 18 Abs. 1, e)
-Art. 18 Abs. 2
+Art. 17 Abs. 2
 
 Beschluss
 21.02.2011
 21.02.2011
 21.02.2011
+11.05.2015
+11.05.2015
 21.02.2011
 21.02.2011
 21.02.2011
@@ -1058,6 +1112,7 @@ Beschluss
 21.02.2011
 21.02.2011
 26.06.2006
+11.05.2015
 26.06.2006
 21.02.2011
 21.02.2011
@@ -1084,22 +1139,21 @@ Beschluss
 21.02.2011
 21.02.2011
 21.02.2011
+11.05.2015
+11.05.2015
+11.05.2015
 21.02.2011
 21.02.2011
 21.02.2011
 21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
-21.02.2011
+11.05.2015
 
 Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1109,6 +1163,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.10.2006
+01.01.2016
 01.10.2006
 01.01.2012
 01.01.2012
@@ -1135,17 +1190,14 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.01.2016
 
 Änderung
 Titel geändert
@@ -1155,11 +1207,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 Titel geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -1186,22 +1241,21 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 geändert
 geändert
 geändert
 eingefügt
-eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 
 Lf. Nr. / Abl.
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
@@ -1211,6 +1265,7 @@ Lf. Nr. / Abl.
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 943 / 2006, S. 122
+1287 / 2015, S. 588
 943 / 2006, S. 122
 1196 / 2011, S. 248
 1196 / 2011, S. 248
@@ -1237,25 +1292,32 @@ Lf. Nr. / Abl.
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
-1196 / 2011, S. 248
+1287 / 2015, S. 588
 
 15
 
 750.1
 Element
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 1, d)
+Art. 18 Abs. 1, e)
+Art. 18 Abs. 2
+Art. 18 Abs. 2
 Art. 18a
 Art. 18a Abs. 2
 Art. 18a Abs. 3
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 Art. 23 Abs. 1
 Art. 25 Abs. 2
 
@@ -1265,20 +1327,50 @@ Ausserrhodische Gesetzessammlung
 
 Beschluss
 21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+11.05.2015
+21.02.2011
 16.06.2014
 16.06.2014
+11.05.2015
+11.05.2015
 21.02.2011
 13.09.2010
 
 Inkrafttreten
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2016
+01.01.2012
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2012
 01.01.2011
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1286,7 +1378,17 @@ geändert
 
 Lf. Nr. / Abl.
 1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1287 / 2015, S. 588
+1196 / 2011, S. 248
 1266 / 2014, S. 688
 1266 / 2014, S. 688
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1196 / 2011, S. 248
 1173 / 2010, S. 1124
