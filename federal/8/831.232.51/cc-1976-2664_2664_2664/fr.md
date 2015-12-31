@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI)"
 short: "OMAI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-831.232.51
 Ordonnance du DFI
 concernant la remise de moyens auxiliaires
 par l’assurance-invalidité 1
+
+831.232.51
+
 (OMAI2)
-du 29 novembre 1976 (Etat le 1er janvier 2014)
+du 29 novembre 1976 (Etat le 1er janvier 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 14 et 14bis du règlement du 17 janvier 1961 sur l’assurance-invalidité
@@ -34,6 +36,19 @@ fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)5, ainsi qu’au r
 2 Les articles 3 à 9 s’appliquent par analogie à la remise de moyens de traitement qui
 font nécessairement partie d’une mesure médicale de réadaptation au sens des art. 12
 et 13 LAI et qui ne figurent pas sur la liste en annexe.
+
+Section 2
+
+Moyens auxiliaires
+
+Art. 2
+
+Droit aux moyens auxiliaires
+
+1 Ont droit aux moyens auxiliaires, dans les limites fixées, par la liste en annexe, les
+
+assurés qui en ont besoin pour se déplacer, établir des contacts avec leur entourage
+ou développer leur autonomie personnelle.
 
 RO 1976 2664
 1
@@ -60,18 +75,6 @@ Nouvelle teneur selon le ch. I de l’O du du DFI 28 nov. 2012, en vigueur depui
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Section 2
-
-Moyens auxiliaires
-
-Art. 2
-
-Droit aux moyens auxiliaires
-
-1 Ont droit aux moyens auxiliaires, dans les limites fixées, par la liste en annexe, les
-
-assurés qui en ont besoin pour se déplacer, établir des contacts avec leur entourage
-ou développer leur autonomie personnelle.
 2 L’assuré n’a droit aux moyens auxiliaires désignés dans cette liste par un astéris-
 
 que (*), que s’il en a besoin pour exercer une activité lucrative ou accomplir ses travaux habituels, pour étudier ou apprendre un métier ou à des fins d’accoutumance
@@ -93,12 +96,12 @@ Art. 311
 
 Forme de la remise
 
-1 Les moyens auxiliaires sont remis en propriété, à moins que la présente ordonnan-
+1 Les moyens auxiliaires sont remis en propriété, à moins que la présente ordon-
 
-ce n’en dispose autrement.
-2 Les moyens auxiliaires coûteux qui, par nature, pourraient servir à d’autres person-
+nance n’en dispose autrement.
+2 Les moyens auxiliaires coûteux qui, par nature, pourraient servir à d’autres per-
 
-nes sont remis en prêt.
+sonnes sont remis en prêt.
 Art. 3bis 12
 
 Remboursement des moyens auxiliaires
@@ -106,6 +109,19 @@ Remboursement des moyens auxiliaires
 1 Dans les cas décrits dans l’annexe, l’assurance peut verser à l’assuré:
 
 a.
+
+des contributions uniques ou périodiques pour les moyens auxiliaires acquis
+par lui;
+
+b.
+
+un forfait pour l’acquisition d’un moyen auxiliaire;
+
+c.
+
+le montant des frais de location pour les moyens auxiliaires loués.
+
+2 Le montant des remboursements est fixé en annexe.
 
 7
 8
@@ -115,9 +131,6 @@ a.
 12
 
 2
-
-des contributions uniques ou périodiques pour les moyens auxiliaires acquis
-par lui;
 
 Nouvelle teneur selon le ch. I de I’O du DFI du 21 sept. 1982, en vigueur depuis le
 1er janv. 1983 (RO 1982 1931).
@@ -133,19 +146,9 @@ Introduit par le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le 1er
 
 Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
-b.
-
-un forfait pour l’acquisition d’un moyen auxiliaire;
-
-c.
-
-le montant des frais de location pour les moyens auxiliaires loués.
+Art. 4
 
 831.232.51
-
-2 Le montant des remboursements est fixé en annexe.
-
-Art. 4
 
 Prolongation de la durée du prêt
 
@@ -184,26 +187,7 @@ conformément au but visé.
 peut être assortie de conditions. Lorsqu’un moyen auxiliaire devient prématurément
 inutilisable parce que l’assuré n’a pas respecté ces conditions, celui-ci doit verser à
 l’assurance une indemnité appropriée.
-
-13
-14
-15
-16
-
-RS 831.20
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
-1er janv. 1986 (RO 1985 2010).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6039).
-Introduit par le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6039).
-
-3
-
-831.232.51
 Art. 717
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Entraînement des invalides à l’emploi de moyens auxiliaires,
 réparation et entretien de ceux-ci
@@ -217,6 +201,28 @@ assume, à défaut d’un tiers responsable, les frais de réparation,
 d’adaptation ou de remplacement partiel nécessaires en dépit de l’usage soigneux du
 moyen auxiliaire. L’assuré peut être tenu de participer aux frais. Le montant de la
 participation est fixé en annexe.
+
+13
+14
+15
+16
+17
+
+RS 831.20
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
+1er janv. 1986 (RO 1985 2010).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6039).
+Introduit par le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6039).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6039).
+
+3
+
+831.232.51
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 3 L’assurance accorde une contribution annuelle équivalente aux frais effectifs mais
 
@@ -260,12 +266,6 @@ d’un tiers
 
 blis et causés par les services spéciaux de tiers dont il a besoin, en lieu et place d’un
 moyen auxiliaire, pour:
-
-17
-18
-
-4
-
 a.
 
 Aller à son travail;
@@ -274,16 +274,7 @@ b.
 
 Exercer une activité lucrative; ou
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6039).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6039).
-
-Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
-
 c.
-
-831.232.51
 
 Acquérir des aptitudes particulières qui permettent de maintenir des contacts
 avec l’entourage.19
@@ -292,8 +283,24 @@ avec l’entourage.19
 
 lucrative de l’assuré ni une fois et demie le montant minimal de la rente ordinaire de
 vieillesse.20
+18
+19
+20
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
+1er janv. 2008 (RO 2007 6039).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
+1er janv. 1986 (RO 1985 2010).
+Nouvelle teneur selon le ch. I de l’O du DFI du 6 nov. 1998, en vigueur depuis le
+1er janv. 1999 (RO 1998 3024).
+
+Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
 Section 4
+
+831.232.51
 
 Disposition finale
 
@@ -316,17 +323,11 @@ modification du 28 novembre 2012 sont traitées selon l’ancien droit.
 
 les frais conformément à l’art. 7, al. 2, même après l’entrée en vigueur de la modification du 28 novembre 2012.
 
-19
-20
 21
 22
 23
 24
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
-1er janv. 1986 (RO 1985 2010).
-Nouvelle teneur selon le ch. I de l’O du DFI du 6 nov. 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 3024).
 [RO 1972 1776]
 RO 2007 6039. Abrogée par le ch. I de l’O du DFI du 28 nov. 2012, avec effet au
 1er janv. 2013 (RO 2012 6849).
@@ -379,23 +380,22 @@ Orthèses des bras
 2.03
 
 Orthèses du tronc,
-en cas d’insuffisance fonctionnelle de la colonne vertébrale se traduisant
-par d’importantes douleurs dorsales et par des altérations de la colonne
-vertébrale révélées par l’examen clinique et radiologique, si cette
-insuffisance ne peut pas être palliée par des mesures médicales, ou ne peut
-l’être qu’insuffisamment.
+en cas d’insuffisance fonctionnelle de la colonne vertébrale se traduisant par
+d’importantes douleurs dorsales et par des altérations de la colonne vertébrale révélées par l’examen clinique et radiologique, si cette insuffisance ne
+peut pas être palliée par des mesures médicales, ou ne peut l’être
+qu’insuffisamment.
 
 2.04
 
+Orthèses cervicales
+
 3
+
+…
 
 25
 
 6
-
-Orthèses cervicales
-
-…
 
 Mise à jour selon le ch. I des O du DFI du 21 sept. 1982 (RO 1982 1931), du 2 août 1983
 (RO 1983 1165), du 13 nov. 1985 (RO 1985 2010), du 24 nov. 1988 (RO 1988 2236),
@@ -404,8 +404,8 @@ du 19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 
 18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI
 du 22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555),
 du 17 mars 2010 (RO 2010 1053), du 25 mai 2011 (RO 2011 2665), le ch. II des O du
-DFI du 28 nov. 2012 (RO 2012 6849) et du 21 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4521).
+DFI du 28 nov. 2012 (RO 2012 6849), du 21 nov. 2013 (RO 2013 4521) et le ch. I de
+l’O du DFI du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4983).
 
 Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
@@ -419,40 +419,37 @@ Remboursement selon convention tarifaire avec l’Association Pied & Chaussure
 (ASMCBO).
 4.01
 
-Chaussures orthopédiques sur mesure et chaussures orthopédiques de
-série, frais de fabrication inclus,
+Chaussures orthopédiques sur mesure et chaussures orthopédiques de série,
+frais de fabrication inclus,
 lorsqu’une remise selon les ch. 4.02 à 4.04 n’est pas possible. L’assuré doit
-participer aux frais à raison de 70 francs jusqu’à l’âge de douze ans et de
-120 francs dès l’âge de douze ans. En cas de réparation, la participation
-s’élève à 70 francs par année civile.
+participer aux frais à raison de 70 francs jusqu’à l’âge de douze ans et de 120
+francs dès l’âge de douze ans. En cas de réparation, la participation s’élève à
+70 francs par année civile.
 
 4.02
 
-Retouches orthopédiques et éléments orthopédiques incorporés aux
-chaussures de confection ou aux chaussures orthopédiques spéciales.
+Retouches orthopédiques et éléments orthopédiques incorporés aux chaussures de confection ou aux chaussures orthopédiques spéciales.
 
 4.03
 
 Chaussures orthopédiques spéciales:
-l’assuré doit participer aux frais à raison de 70 francs jusqu’à l’âge de
-douze ans et de 120 francs dès l’âge de douze ans. En cas de réparation, la
-participation s’élève à 70 francs par année civile.
+l’assuré doit participer aux frais à raison de 70 francs jusqu’à l’âge de douze
+ans et de 120 francs dès l’âge de douze ans. En cas de réparation, la participation s’élève à 70 francs par année civile.
 
 4.04
 
 Utilisation de chaussures de confection supplémentaires pour cause
 d’invalidité
 
-4.05*
-
-Semelles plantaires orthopédiques,
-si elles constituent le complément important de mesures médicales de
-réadaptation
+4.05* Semelles plantaires orthopédiques,
+si elles constituent le complément important de mesures médicales de réadaptation
 
 5
-5.01
 
 Moyens auxiliaires pour le crâne et le visage
+
+5.01
+
 Prothèses oculaires:
 remboursement selon l’accord conclu entre l’Office fédéral des assurances
 sociales et les fournisseurs de prothèses oculaires. L’art. 24, al. 3, RAI est
@@ -470,12 +467,8 @@ Epithèses faciales
 
 …
 
-5.05*
-
-Prothèses dentaires
-si elles constituent un complément important de mesures médicales de
-réadaptation.
-
+5.05* Prothèses dentaires
+si elles constituent un complément important de mesures médicales de réadaptation.
 5.06
 
 Perruques:
@@ -490,46 +483,39 @@ contribution annuelle maximale: 1500 francs.
 Assurance-vieillesse et survivants, assurance-invalidité
 
 Appareils auditifs en cas de déficience de l’ouïe,
-lorsqu’un tel appareil améliore notablement la capacité auditive et les
-possibilités de communication de l’assuré avec son entourage. L’assuré a
-droit à un remboursement forfaitaire, qui peut être demandé tous les six ans
-au maximum, à moins qu’une modification notable de l’acuité auditive
-exige le remplacement des appareils avant l’expiration de ce délai. Les
-appareils auditifs doivent être remis par une personne qualifiée.
-Le forfait est de 840 francs pour un appareillage monaural et de 1650
-francs pour un appareillage binaural, hors frais de réparation et de piles.
+lorsqu’un tel appareil améliore notablement la capacité auditive et les possibilités de communication de l’assuré avec son entourage. L’assuré a droit à
+un remboursement forfaitaire, qui peut être demandé tous les six ans au
+maximum, à moins qu’une modification notable de l’acuité auditive exige le
+remplacement des appareils avant l’expiration de ce délai. Les appareils
+auditifs doivent être remis par une personne qualifiée.
+Le forfait est de 840 francs pour un appareillage monaural et de 1650 francs
+pour un appareillage binaural, hors frais de réparation et de piles.
 Le forfait pour l’achat de piles est, par année civile, de 40 francs pour un
 appareillage monaural et de 80 francs pour un appareillage binaural.
 Le forfait pour les frais des réparations effectuées par le fabricant est de
-200 francs pour les dommages électroniques et de 130 francs pour les
-autres dommages. Ces forfaits sont accordés au plus tôt à partir de la
-deuxième année de fonctionnement de l’appareil.
-L’Office fédéral des assurances sociales dresse une liste des appareils
-satisfaisant aux exigences de l’assurance et pour lesquels le versement d’un
+200 francs pour les dommages électroniques et de 130 francs pour les autres
+dommages. Ces forfaits sont accordés au plus tôt à partir de la deuxième
+année de fonctionnement de l’appareil.
+L’Office fédéral des assurances sociales dresse une liste des appareils satisfaisant aux exigences de l’assurance et pour lesquels le versement d’un
 forfait est admis.
-Pour l’achat et la réparation d’un appareil auditif, les forfaits sont versés
-sur présentation du montant global facturé et des justificatifs correspondants.
+Pour l’achat et la réparation d’un appareil auditif, les forfaits sont versés sur
+présentation du montant global facturé et des justificatifs correspondants.
 
-5.07.1
-
-Appareils auditifs implantés ou fixés par ancrage osseux
+5.07.1 Appareils auditifs implantés ou fixés par ancrage osseux
 L’Office fédéral des assurances sociales définit la participation de
 l’assurance aux composantes externes des appareils auditifs implantés ou
 fixés par ancrage osseux et aux implants d’oreille moyenne.
-Pour les adultes, le forfait de prestations pour l’adaptation et le suivi
-des appareils auditifs fixés par ancrage osseux et des implants d’oreille
-moyenne est de 1000 francs pour un appareillage monaural et de
-1500 francs pour un appareillage binaural. Pour les enfants de moins de
-18 ans, il est de 1300 francs pour un appareillage monaural et de
-1950 francs pour un appareillage binaural.
-Le forfait est versé sur présentation du montant global facturé et des
-justificatifs correspondants.
+Pour les adultes, le forfait de prestations pour l’adaptation et le suivi des
+appareils auditifs fixés par ancrage osseux et des implants d’oreille moyenne
+est de 1000 francs pour un appareillage monaural et de 1500 francs pour un
+appareillage binaural. Pour les enfants de moins de 18 ans, il est de
+1300 francs pour un appareillage monaural et de 1950 francs pour un appareillage binaural.
+Le forfait est versé sur présentation du montant global facturé et des justificatifs correspondants.
 Le forfait pour l’achat de piles pour implants cochléaires est, par année
-civile, de 400 francs pour un appareillage monaural et de 800 francs pour
-un appareillage binaural. Le forfait pour l’achat de piles pour appareils
-auditifs fixés par ancrage osseux et implants d’oreille moyenne est, par
-année civile, de 60 francs pour un appareillage monaural et de 120 francs
-pour un appareillage binaural.
+civile, de 400 francs pour un appareillage monaural et de 800 francs pour un
+appareillage binaural. Le forfait pour l’achat de piles pour appareils auditifs
+fixés par ancrage osseux et implants d’oreille moyenne est, par année civile,
+de 60 francs pour un appareillage monaural et de 120 francs pour un appareillage binaural.
 
 8
 
@@ -539,24 +525,19 @@ Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
 5.07.2* Réglementation des cas de rigueur pour les appareillages auditifs
 L’Office fédéral des assurances sociales définit les cas dans lesquels des
-forfaits supérieurs aux montants prévus au ch. 5.07 peuvent être versés
-pour un appareillage monaural ou binaural.
-5.07.3
-
-Appareils auditifs pour enfants de moins de 18 ans
+forfaits supérieurs aux montants prévus au ch. 5.07 peuvent être versés pour
+un appareillage monaural ou binaural.
+5.07.3 Appareils auditifs pour enfants de moins de 18 ans
 Le montant maximal remboursé pour l’appareillage et le suivi est de
-2830 francs pour un appareillage monaural et de 4170 francs pour un
-appareillage binaural, TVA comprise. La contribution peut être demandée
-tous les six ans au maximum, à moins qu’une modification notable de
-l’acuité auditive exige le remplacement des appareils avant l’expiration de
-ce délai.
+2830 francs pour un appareillage monaural et de 4170 francs pour un appareillage binaural, TVA comprise. La contribution peut être demandée tous
+les six ans au maximum, à moins qu’une modification notable de l’acuité
+auditive exige le remplacement des appareils avant l’expiration de ce délai.
 La contribution est versée directement aux audioprothésistes pédiatriques
 habilités conformément à l’ordonnance du 25 mai 2011 concernant
 l’habilitation des audioprothésistes pédiatriques26.
 La contribution à l’achat de piles est, par année civile, de 60 francs pour un
 appareillage monaural et de 120 francs pour un appareillage binaural.
 Les frais de réparation sont remboursés comme prévu au ch. 5.07.
-
 5.08
 
 Appareils orthophoniques après opération du larynx
@@ -569,30 +550,16 @@ Appareils orthophoniques après opération du larynx
 
 Lunettes et verres de contact
 
-7.01*
-
-Lunettes,
-si elles constituent le complément important de mesures médicales de
-réadaptation. Contribution maximale pour la monture: 150 francs.
-
-7.02*
-
-Verres de contact
-s’ils doivent nécessairement remplacer des lunettes et constituent le
-complément important de mesures médicales de réadaptation.
+7.01* Lunettes,
+si elles constituent le complément important de mesures médicales de réadaptation. Contribution maximale pour la monture: 150 francs.
+7.02* Verres de contact
+s’ils doivent nécessairement remplacer des lunettes et constituent le complément important de mesures médicales de réadaptation.
 
 8
 
-…
-
-9
-
-Fauteuils roulants
-
-Remboursement selon convention tarifaire avec la Fédération des associations
-suisses du commerce et de l’industrie de la technologie médicale (FASMED) et
-l’ASTO.
 26
+
+…
 
 RS 831.201.26
 
@@ -600,21 +567,27 @@ RS 831.201.26
 
 831.232.51
 
-9.01
+9
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
+Fauteuils roulants
+
+Remboursement selon convention tarifaire avec la Fédération des associations
+suisses du commerce et de l’industrie de la technologie médicale (FASMED) et
+l’ASTO.
+9.01
+
 Fauteuils roulants sans moteur:
 si une poussette est remise à la place d’un fauteuil roulant, la participation
-aux frais s’élève à 300 francs pour les enfants de moins de 30 mois.
-La remise a lieu sous forme de prêt.
+aux frais s’élève à 300 francs pour les enfants de moins de 30 mois. La
+remise a lieu sous forme de prêt.
 
 9.02
 
 Fauteuils roulants électriques
-pour les assurés qui ne peuvent utiliser un fauteuil roulant usuel et ne
-peuvent se déplacer seuls qu’au moyen d’un fauteuil roulant mû
-électriquement. La remise a lieu sous forme de prêt.
+pour les assurés qui ne peuvent utiliser un fauteuil roulant usuel et ne peuvent se déplacer seuls qu’au moyen d’un fauteuil roulant mû électriquement.
+La remise a lieu sous forme de prêt.
 
 10
 
@@ -623,215 +596,136 @@ destinés aux assurés qui, exerçant d’une manière probablement durable une
 activité leur permettant de couvrir leurs besoins, ne peuvent se passer d’un
 véhicule à moteur personnel pour se rendre à leur travail.
 
-10.01*
-
-Cyclomoteurs à deux, trois ou quatre roues:
-l’indemnité d’amortissement annuelle s’élève à 480 francs pour les cyclomoteurs à deux roues et à 2500 francs pour les cyclomoteurs à trois ou
-quatre roues.
-
-10.02*
-
-Motocycles légers et motocycles:
+10.01* Cyclomoteurs à deux, trois ou quatre roues:
+l’indemnité d’amortissement annuelle s’élève à 480 francs pour les cyclomoteurs à deux roues et à 2500 francs pour les cyclomoteurs à trois ou quatre
+roues.
+10.02* Motocycles légers et motocycles:
 l’indemnité d’amortissement annuelle s’élève à 750 francs.
-
-10.03*
-
-…
-
-10.04*
-
-Voitures automobiles:
-l’indemnité d’amortissement annuelle s’élève à 3000 francs.
-La contribution versée pour une ouverture de porte de garage automatique
-se monte à 1500 francs.
-
-10.05
+10.03* …
+10.04* Voitures automobiles:
+l’indemnité d’amortissement annuelle s’élève à 3000 francs. La contribution
+versée pour une ouverture de porte de garage automatique se monte à 1500
+francs.
+10.05 Transformations de véhicules à moteur nécessitées par l’invalidité
 
 11
-
-Transformations de véhicules à moteur nécessitées par l’invalidité
 
 Moyens auxiliaires pour les aveugles et les graves
 handicapés de la vue
 
-11.01
-
-Cannes blanches et systèmes de navigation pour piétons
-
-11.02
-
-Chiens-guides pour aveugles,
+11.01 Cannes blanches et systèmes de navigation pour piétons
+11.02 Chiens-guides pour aveugles,
 lorsqu’il est établi que l’assuré saura s’occuper d’un chien-guide et que,
 grâce à celui-ci, il sera capable de se déplacer seul hors de son domicile.
-L’assurance prend en charge les frais selon la convention tarifaire avec les
-écoles de chiens-guides.
-La contribution mensuelle s’élève à 80 francs pour les frais de nourriture et
-à 30 francs pour les frais de vétérinaire. Si ces derniers excèdent 360 francs
-par année, le dépassement n’est remboursé que sur présentation des justificatifs correspondants.
-
 10
 
 Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
-11.03
-
-…
-
-11.04
-
-Appareils d’écoute pour supports sonores
-
 831.232.51
 
+L’assurance prend en charge les frais selon la convention tarifaire avec les
+écoles de chiens-guides. La contribution mensuelle s’élève à 80 francs pour
+les frais de nourriture et à 30 francs pour les frais de vétérinaire. Si ces derniers excèdent 360 francs par année, le dépassement n’est remboursé que sur
+présentation des justificatifs correspondants.
+11.03 …
+11.04 Appareils d’écoute pour supports sonores
 permettant aux aveugles et aux personnes gravement handicapées de la vue
 d’écouter des textes enregistrés sur des supports sonores. La contribution
 maximale s’élève à 200 francs. La remise a lieu sous forme de prêt.
-11.05*
-
-Appareils d’écoute pour supports sonores
-destinés aux aveugles et aux personnes gravement handicapées de la vue
-qui, sans ces appareils, ne pourraient exercer une activité lucrative ou
-accomplir leurs travaux habituels. La remise a lieu sous forme de prêt.
-
-11.06
-
-Systèmes de lecture et d’écriture
+11.05* Appareils d’écoute pour supports sonores
+destinés aux aveugles et aux personnes gravement handicapées de la vue qui,
+sans ces appareils, ne pourraient exercer une activité lucrative ou accomplir
+leurs travaux habituels. La remise a lieu sous forme de prêt.
+11.06 Systèmes de lecture et d’écriture
 pour les aveugles et les personnes gravement handicapées de la vue qui ne
-peuvent lire qu’avec un tel système ou lorsque son usage facilite
-notablement les contacts avec l’entourage, si l’assuré dispose des facultés
-intellectuelles nécessaires pour s’en servir. Les frais d’apprentissage de la
-dactylographie sont à la charge de l’assuré. La remise a lieu sous forme de
-prêt.
-
-11.07
-
-Lunettes-loupes, jumelles et verres filtrants
+peuvent lire qu’avec un tel système ou lorsque son usage facilite notablement
+les contacts avec l’entourage, si l’assuré dispose des facultés intellectuelles
+nécessaires pour s’en servir. Les frais d’apprentissage de la dactylographie
+sont à la charge de l’assuré. La remise a lieu sous forme de prêt.
+11.07 Lunettes-loupes, jumelles et verres filtrants
 pour les personnes gravement handicapées de la vue qui ne peuvent lire
 qu’avec de tels moyens ou lorsque ceux-ci améliorent notablement leur
 capacité visuelle.
 
 12
-12.01
 
 Accessoires pour faciliter la marche
-Cannes-béquilles:
+
+12.01 Cannes-béquilles:
+la remise a lieu sous forme de prêt.
+12.02 Déambulateurs et supports ambulatoires:
 la remise a lieu sous forme de prêt.
 
-12.02
-
-Déambulateurs et supports ambulatoires:
-la remise a lieu sous forme de prêt.
-
-13
-
-13.01*
-
-Moyens auxiliaires servant à l’aménagement du poste
-de travail, à l’accomplissement des travaux habituels,
-ou facilitant la scolarisation ou la formation de l’assuré;
-mesures architectoniques l’aidant à se rendre au travail
-Instruments de travail et appareils ménagers rendus nécessaires par
-l’invalidité; installations et appareils accessoires; adaptations nécessaires
-à la manipulation d’appareils et de machines:
-l’assuré verse à l’assurance une participation aux frais d’acquisition de
-dispositifs dont les personnes valides ont également besoin en modèle
-standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
-400 francs sont à la charge de l’assuré. La contribution de l’assurance à
 11
 
 831.232.51
 
+13
+
 Assurance-vieillesse et survivants, assurance-invalidité
 
-l’achat de piles pour les dispositifs FM se monte à 40 francs par année
-civile.
-13.02*
+Moyens auxiliaires servant à l’aménagement du poste de travail,
+à l’accomplissement des travaux habituels, ou facilitant la
+scolarisation ou la formation de l’assuré; mesures
+architectoniques l’aidant à se rendre au travail
 
-Sièges, lits et supports pour la position debout adaptés à l’infirmité de
-manière individuelle:
+13.01* Instruments de travail et appareils ménagers rendus nécessaires par
+l’invalidité; installations et appareils accessoires; adaptations nécessaires à
+la manipulation d’appareils et de machines:
+l’assuré verse à l’assurance une participation aux frais d’acquisition de
+dispositifs dont les personnes valides ont également besoin en modèle standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
+400 francs sont à la charge de l’assuré. La contribution de l’assurance à
+l’achat de piles pour les dispositifs FM se monte à 40 francs par année civile.
+13.02* Sièges, lits et supports pour la position debout adaptés à l’infirmité de manière individuelle:
 l’assuré verse à l’assurance une participation aux frais d’acquisition
 d’appareils dont les personnes valides ont également besoin en modèle
-standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
-400 francs sont à la charge de l’assuré.
-
-13.03*
-
-Surfaces de travail adaptées à l’infirmité de manière individuelle:
+standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas 400
+francs sont à la charge de l’assuré.
+13.03* Surfaces de travail adaptées à l’infirmité de manière individuelle:
 l’assuré verse à l’assurance une participation aux frais d’acquisition
 d’appareils dont les personnes valides ont également besoin en modèle
-standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas
-400 francs sont à la charge de l’assuré.
-
-13.04*
-
-Frais d’aménagement, nécessités par l’invalidité, de locaux au lieu de
-travail et dans le champ d’activité habituel de l’assuré (énumération
-supprimée)
-
-13.05*
-
-Installation de plates-formes élévatrices et de monte-rampes d’escalier
-ainsi que suppression ou modification d’obstacles architecturaux
-à l’intérieur et aux abords des lieux d’habitation, de travail, de formation
-et de scolarisation,
-si ces mesures permettent à l’assuré de se rendre au travail, à l’école ou
-à son lieu de formation, ou d’accomplir ses travaux habituels. La remise a
-lieu sous forme de prêt.
+standard. Les moyens auxiliaires dont le coût d’acquisition n’excède pas 400
+francs sont à la charge de l’assuré.
+13.04* Frais d’aménagement, nécessités par l’invalidité, de locaux au lieu de travail
+et dans le champ d’activité habituel de l’assuré (énumération supprimée)
+13.05* Installation de plates-formes élévatrices et de monte-rampes d’escalier ainsi
+que suppression ou modification d’obstacles architecturaux à l’intérieur et
+aux abords des lieux d’habitation, de travail, de formation et de scolarisation,
+si ces mesures permettent à l’assuré de se rendre au travail, à l’école ou à son
+lieu de formation, ou d’accomplir ses travaux habituels. La remise a lieu sous
+forme de prêt.
 
 14
 
-Moyens auxiliaires servant à développer l’autonomie
-personnelle
+Moyens auxiliaires servant à développer l’autonomie personnelle
 
-14.01
-
-Installations de WC-douches et WC-séchoirs, ainsi que compléments aux
+14.01 Installations de WC-douches et WC-séchoirs, ainsi que compléments aux
 installations sanitaires existantes,
-lorsque les assurés ne peuvent faire seuls leur toilette sans de telles
-installations. La remise a lieu sous forme de prêt.
-
-14.02
-
-Elévateurs pour malades,
+lorsque les assurés ne peuvent faire seuls leur toilette sans de telles installations. La remise a lieu sous forme de prêt.
+14.02 Elévateurs pour malades,
 pour l’utilisation au domicile privé. La remise a lieu sous forme de prêt.
-
-14.03
-
-Lits électriques (avec potence mais sans matelas et sans autres
-accessoires)
-pour l’utilisation au domicile privé des assurés qui en dépendent pour se
-coucher et se lever. La remise a lieu sous forme de prêt. Les assurés
-durablement grabataires sont exclus de ce droit.
-Le prix d’achat d’un lit est remboursé à concurrence de 2500 francs.
-La contribution aux frais de livraison du lit électrique s’élève à 250 francs.
-
 12
 
 Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
 
-14.04
-
 831.232.51
 
-Aménagements de la demeure de l’assuré nécessités par l’invalidité:
-adaptation de la salle de bain, de la douche et des WC à l’invalidité,
-déplacement ou suppression de cloisons, élargissement ou remplacement
-de portes, pose de barres d’appui, mains courantes et poignées
-supplémentaires, suppression de seuils ou construction de rampes de seuils,
-pose d’installations de signalisation pour les sourds et déficients auditifs
-graves et pour les sourds-aveugles. La contribution à la pose d’installations
-de signalisation s’élève à 1300 francs au plus.
-
-14.05
-
-Monte-escaliers et rampes
+14.03 Lits électriques (avec potence mais sans matelas et sans autres accessoires)
+pour l’utilisation au domicile privé des assurés qui en dépendent pour se
+coucher et se lever. La remise a lieu sous forme de prêt. Les assurés durablement grabataires sont exclus de ce droit.
+Le prix d’achat d’un lit est remboursé à concurrence de 2500 francs. La
+contribution aux frais de livraison du lit électrique s’élève à 250 francs.
+14.04 Aménagements de la demeure de l’assuré nécessités par l’invalidité:
+adaptation de la salle de bain, de la douche et des WC à l’invalidité, déplacement ou suppression de cloisons, élargissement ou remplacement de
+portes, pose de barres d’appui, mains courantes et poignées supplémentaires,
+suppression de seuils ou construction de rampes de seuils, pose
+d’installations de signalisation pour les sourds et déficients auditifs graves et
+pour les sourds-aveugles. La contribution à la pose d’installations de signalisation s’élève à 1300 francs au plus.
+14.05 Monte-escaliers et rampes
 pour les assurés qui ne peuvent pas quitter leur logement sans un tel aménagement. Si un monte-rampes d’escalier est installé au lieu d’un monteescaliers, la contribution maximale s’élève à 8000 francs. Dans ce cas, les
 frais de réparation ne sont pas remboursés. La remise a lieu sous forme de
 prêt.
-
-14.06
-
-Chiens d’assistance pour handicapés moteurs,
+14.06 Chiens d’assistance pour handicapés moteurs,
 s’il est établi que l’assuré saura s’occuper d’un chien d’assistance et que,
 grâce à celui-ci, il sera capable de vivre à domicile de manière plus autonome. Le droit est limité aux adultes présentant un handicap moteur grave
 qui perçoivent une allocation pour impotent pour une importance moyenne
@@ -844,77 +738,71 @@ seule fois pour le même chien.
 
 15
 
-Moyens auxiliaires permettant à l’invalide d’établir
-des contacts avec son entourage
+Moyens auxiliaires permettant à l’invalide d’établir des contacts
+avec son entourage
 
-15.01
-
-…
-
-15.02
-
-Appareils de communication électriques et électroniques,
-pour les assurés gravement handicapés de la parole et de l’écriture qui
-dépendent d’un tel appareil pour entretenir des contacts quotidiens avec
-leur entourage et qui disposent des facultés intellectuelles et motrices
-nécessaires à son utilisation. La remise a lieu sous forme de prêt.
-
-15.03
-
-…
-
-15.04
-
-Tourneurs de pages,
-lorsque la personne paralysée qui ne peut pas lire de livres ou de magazines
-de manière indépendante a besoin d’un tel appareil. La remise a lieu sous
-forme de prêt.
-
+15.01 …
+15.02 Appareils de communication électriques et électroniques,
+pour les assurés gravement handicapés de la parole et de l’écriture qui dépendent d’un tel appareil pour entretenir des contacts quotidiens avec leur
+entourage et qui disposent des facultés intellectuelles et motrices nécessaires
+à son utilisation. La remise a lieu sous forme de prêt.
 13
 
 831.232.51
 
-15.05
-
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Appareils de contrôle de l’environnement,
+La contribution maximale pour les prestations nécessaires à la remise (examen, installation et entraînement à l’emploi) est de 140 francs l’heure, hors
+TVA. Elle couvre également les tâches de gestion et de logistique du fournisseur de prestations, qui ne peuvent pas être facturées à part. Pour le moyen
+auxiliaire lui-même, l’AI rembourse le prix coûtant; peut être versé en sus, au
+plus, un forfait de manutention de 190 francs, hors TVA, par remise de
+moyen auxiliaire. Pour les déplacements nécessaires, le fournisseur est
+défrayé au tarif maximal de 70 ct./km (hors TVA).
+15.03 …
+15.04 Tourneurs de pages,
+lorsque la personne paralysée qui ne peut pas lire de livres ou de magazines
+de manière indépendante a besoin d’un tel appareil. La remise a lieu sous
+forme de prêt.
+15.05 Appareils de contrôle de l’environnement,
 lorsque l’assuré très gravement paralysé, qui n’est ni hospitalisé, ni placé
-dans une institution spécialisée pour malades chroniques, ne peut établir
-des contacts avec son entourage qu’au moyen de ce dispositif ou lorsque ce
+dans une institution spécialisée pour malades chroniques, ne peut établir des
+contacts avec son entourage qu’au moyen de ce dispositif ou lorsque ce
 dernier lui permet de se déplacer en fauteuil roulant électrique de façon
 indépendante au lieu d’habitation. La remise a lieu sous forme de prêt.
-
-15.06
-
-Vidéophones SIP,
+La contribution maximale pour les prestations nécessaires à la remise (examen, installation et entraînement à l’emploi) est de 140 francs l’heure, hors
+TVA. Elle couvre également les tâches de gestion et de logistique du fournisseur de prestations, qui ne peuvent pas être facturées à part. Pour le moyen
+auxiliaire lui-même, l’AI rembourse le prix coûtant; peut être versé en sus, au
+plus, un forfait de manutention de 190 francs, hors TVA, par remise de
+moyen auxiliaire. Pour les déplacements nécessaires, le fournisseur est
+défrayé au tarif maximal de 70 ct./km (hors TVA).
+15.06 Vidéophones SIP,
 lorsqu’un assuré, totalement sourd ou gravement handicapé de l’ouïe et qui
 communique au moyen de la langue des signes, ne peut établir les contacts
-nécessaires avec son entourage d’une autre manière ou lorsqu’un tel effort
-ne peut raisonnablement être exigé de lui, et lorsqu’il dispose des facultés
-intellectuelles et motrices nécessaires à l’utilisation d’un vidéophone.
-La remise a lieu sous forme de prêt. La contribution maximale s’élève à
+nécessaires avec son entourage d’une autre manière ou lorsqu’un tel effort ne
+peut raisonnablement être exigé de lui, et lorsqu’il dispose des facultés
+intellectuelles et motrices nécessaires à l’utilisation d’un vidéophone. La
+remise a lieu sous forme de prêt. La contribution maximale s’élève à
 1700 francs, TVA comprise.
-
-15.07
-
-Contributions aux vêtements sur mesure,
+15.07 Contributions aux vêtements sur mesure,
 lorsque l’assuré ne peut porter des vêtements fabriqués en série en raison de
 troubles de la croissance ou de déformations du squelette.
 
-15.08
-
-Casques de protection pour épileptiques ou hémophiles
-
-15.09
-
-Coudières et genouillères de protection pour hémophiles
-
-15.10
-
-Sièges spéciaux (reha) d’enfant pour la voiture pour les enfants
-qui ne peuvent pas contrôler la tête et le tronc:
-la participation aux frais se monte à 200 francs pour les enfants jusqu’à
-l’âge de douze ans mesurant moins de 150 cm.
-
 14
+
+Remise de moyens auxiliaires par l’assurance-invalidité. O du DFI
+
+831.232.51
+
+15.08 Casques de protection pour épileptiques ou hémophiles
+15.09 Coudières et genouillères de protection pour hémophiles
+15.10 Sièges spéciaux (reha) d’enfant pour la voiture pour les enfants qui ne peuvent pas contrôler la tête et le tronc:
+la participation aux frais se monte à 200 francs pour les enfants jusqu’à l’âge
+de douze ans mesurant moins de 150 cm.
+
+15
+
+831.232.51
+
+16
+
+Assurance-vieillesse et survivants, assurance-invalidité
