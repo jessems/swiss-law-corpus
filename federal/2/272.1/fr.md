@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/413"
 title: "Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite (OCEl-PCPP)"
 short: "OCEl-PCPP"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20130701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/413/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-413-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ en matière de poursuite pour dettes et de faillite
 272.1
 
 (OCEl-PCPP)1
-du 18 juin 2010 (Etat le 1er juillet 2013)
+du 18 juin 2010 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 130, al. 2, 139, al. 2, et 400, al. 1, du code de procédure civile
@@ -155,7 +155,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er
 RS 172.041.1
 
 Communication électronique dans le cadre de procédures civiles et pénales
-et de procédures en matière de poursuite pour dettes et de faillite
+et de procédures en matière de poursuite pour dettes et de faillite. O
 
 Art. 5
 
@@ -276,9 +276,9 @@ Art. 12
 Notification additionnelle d’ordonnances et décisions
 par voie électronique
 
-1 Les parties peuvent exiger que l’autorité leur notifie également par voie électroni-
+1 Les parties peuvent exiger que l’autorité leur notifie également par voie électro-
 
-que des ordonnances et décisions qui leur ont été notifiés sous une autre forme.
+nique des ordonnances et décisions qui leur ont été notifiés sous une autre forme.
 2 L’autorité joint au document électronique l’attestation selon laquelle celui-ci est
 
 conforme à l’ordonnance ou à la décision.
@@ -299,7 +299,7 @@ b.
 l’identité du signataire;
 
 Communication électronique dans le cadre de procédures civiles et pénales
-et de procédures en matière de poursuite pour dettes et de faillite
+et de procédures en matière de poursuite pour dettes et de faillite. O
 
 272.1
 
@@ -348,17 +348,19 @@ Disposition transitoire
 examen sommaire, il ressort de la demande qu’elle remplit probablement les conditions énoncées à l’art. 2.
 2 Les reconnaissances provisoires au sens de l’al. 1 et de l’ancien droit sont valables
 
-jusqu’à la décision définitive, mais jusqu’au 31 décembre 2015 au plus tard.
+jusqu’à la décision définitive, mais jusqu’au 31 décembre 2016 au plus tard.10
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
-
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1535).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5565).
 
 5
 
