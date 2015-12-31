@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "524.2"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/7605/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2087"
 format: "pdf"
 ---
@@ -14,11 +14,12 @@ format: "pdf"
 Verordnung
 über den Vollzug der Bundesgesetzgebung
 über Waffen, Waffenzubehör und Munition
-vom 5. Januar 1999 (Stand 1. Januar 1999)
+vom 5. Januar 1999 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 38 des Bundesgesetzes vom 20. Juni 1997 über Waffen,
-Waffenzubehör und Munition1) und Art. 87 Abs. 3 der Verfassung des Kantons Appenzell A.Rh.2),
+Waffenzubehör und Munition1) und Art. 87 Abs. 3 der Verfassung des
+Kantons Appenzell A.Rh.2),
 beschliesst:
 Art. 1
 
@@ -45,6 +46,7 @@ Bewilligungsgesuche können beim Polizeikommando und bei allen Polizeiposten ein
 
 Waffengesetz (WG; SR 514.54)
 KV (bGS 111.1)
+3)
 Waffenverordnung (WV; SR 514.541)
 4)
 SR 514.544.1
@@ -52,10 +54,9 @@ SR 514.544.1
 SR 514.544.2
 6)
 SR 514.546.1
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 703
 2)
-3)
-
-703
 
 1
 
@@ -69,13 +70,13 @@ Verwaltungsrechtspflege
 1
 
 Gegen Verfügungen des Polizeikommandos kann innert 20 Tagen Rekurs
-beim Departement Sicherheit und Justiz erhoben werden. Das Verfahren
+beim Departement Inneres und Sicherheit erhoben werden. Das Verfahren
 richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem
-Gesetz über das Verwaltungsverfahren1).
+Gesetz über das Verwaltungsverfahren1). *
 2
 
-Gegen Verfügungen des Departements Sicherheit und Justiz kann innert
-30 Tagen Beschwerde beim Verwaltungsgericht eingereicht werden2).
+Gegen Verfügungen des Departements Inneres und Sicherheit kann innert
+30 Tagen Beschwerde beim Obergericht eingereicht werden2). *
 Art. 4
 
 Aufhebung geltenden Rechts
@@ -102,3 +103,57 @@ bGS 524.11 (aGS V/770) mit Änderungen vom 12. Mai 1987 (lf. Nr. 253), 4. April
 2)
 
 2
+
+Ausserrhodische Gesetzessammlung
+
+524.2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Element
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+
+3
+
+524.2
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+
+4
+
+Beschluss
+11.05.2015
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
