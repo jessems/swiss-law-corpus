@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.12"
 title: "Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.12/versions/839/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.12/versions/923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2435"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsgesetz; OrG)
 
-vom 29.11.2004 (Stand 01.01.2014)
+vom 29.11.2004 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -23,7 +23,7 @@ gestützt auf die Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^1],
 
 beschliesst:
 
-# (1.) I. Abschnitt: Grundlagen
+# (1.) 1. Abschnitt: Grundlagen \*
 
 ###### Art. 1 Regierungsrat
 
@@ -86,33 +86,49 @@ beschliesst:
 
 ###### Art. 7 Offenlegung von Interessenbindungen
 
-<sup>1</sup> Die Mitglieder des Regierungsrates legen vor Amtsantritt ihre Interessenbindungen und Erwerbstätigkeiten in einem durch die Kantonskanzlei jährlich nachzuführenden Register offen. Das Register ist öffentlich.
+<sup>1</sup> Die Mitglieder des Regierungsrates orientieren die Kantonskanzlei über sämtliche Interessenbindungen. \*
 
-<sup>2</sup> Dieses Register enthält unter Vorbehalt des Berufsgeheimnisses Angaben über die Arbeitgeberin oder den Arbeitgeber, über Leitungs- und Beratungsfunktionen und über Mandate für private, gemischtwirtschaftliche und öffentlich- rechtliche Gesellschaften, Anstalten und Stiftungen, Verbände, Interessengruppen und dergleichen.
+<sup>2</sup> Die Kantonskanzlei führt ein öffentliches Register. Änderungen werden zu Beginn jedes Amtsjahres erhoben. \*
 
-<sup>3</sup> Die Mitglieder des Regierungsrates legen die konkrete Interessenbindung offen, wenn sie sich zu einem Geschäft äussern, das ihre Interessen oder jene Dritter, zu denen sie eine wesentliche persönliche oder rechtliche Beziehung haben, unmittelbar berührt. Vorbehalten bleibt der Ausstand.
+<sup>3</sup> Das Register gibt insbesondere Auskunft über: \*
 
-###### Art. 8 Hauptamt/andere Tätigkeiten
+- a) \* Beteiligungen an Unternehmen des privaten Rechts, die mindestens 30 % des Kapitals oder des Stimmrechts ausmachen;
+- b) \* Tätigkeiten für gemeinnützige Stiftungen und Organisationen;
+- c) \* Mitgliedschaften in kommunalen, kantonalen, nationalen und internationalen Interessengruppen;
+- d) \* Vertretungen des Kantons in Organisationen des öffentlichen und privaten Rechts.
 
-<sup>1</sup> Die Mitglieder des Regierungsrates erfüllen ihre Aufgabe im Hauptamt. Sie können unter Vorbehalt von Abs. 2 anderen Tätigkeiten nachgehen.
+<sup>4</sup> Die Mitglieder des Regierungsrates legen die konkrete Interessenbindung offen, wenn sie sich zu einem Geschäft äussern, das ihre Interessen oder jene Dritter, zu denen sie eine wesentliche persönliche oder rechtliche Beziehung haben, unmittelbar berührt. Vorbehalten bleibt der Ausstand. \*
 
-<sup>2</sup> Unvereinbar mit dem Regierungsamt sind:
+###### Art. 8 Vollamt \*
 
-- a) Tätigkeiten, die zeitlich zu übermässigen Behinderungen und Beanspruchungen führen;
-- b) die Übernahme von Mandaten gegen den Kanton sowie die Vertretung von Parteien in verwaltungsrechtlichen oder verwaltungsgerichtlichen Verfahren im Kanton;
-- c) andere Tätigkeiten, die zu Interessenkollisionen mit dem Amt führen können.
+<sup>1</sup> Die Mitglieder des Regierungsrates stellen ihre Arbeitskraft und ihre Arbeitszeit vollumfänglich dem Regierungsamt zur Verfügung. \*
 
-<sup>3</sup> Ist unklar, ob eine Tätigkeit mit dem Hauptamt vereinbar ist, entscheidet der Regierungsrat unter Ausschluss des betreffenden Mitglieds. Der Entscheid ist endgültig.
+<sup>2</sup> Sie dürfen keine Aufgaben übernehmen, die mit den Aufgaben oder der Stellung des Amts nicht vereinbar sind. Mit dem Regierungsamt unvereinbar sind: \*
+
+- a) \* andere Erwerbstätigkeiten;
+- b) \* Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate in Organisationen mit wirtschaftlicher Zwecksetzung;
+- c) \* andere Tätigkeiten, die zu Interessenkollisionen mit dem Amt führen können;
+- d) \* ein Mandat als National- oder Ständerat, sofern nicht auf Ende des Amtsjahres der Rücktritt aus dem Regierungsrat erfolgt.
+
+<sup>2<sup>bis</sup></sup> Mit dem Regierungsamt vereinbar sind Vertretungen des Kantons in Organisationen des öffentlichen oder privaten Rechts, wenn das Gesetz oder eine Vereinbarung solche Vertretungen vorsieht oder der Regierungsrat eine Vertretung aus wichtigen öffentlichen Interessen beschliesst. \*
+
+<sup>2<sup>ter</sup></sup> Nicht mit dem Regierungsamt vereinbare Aufgaben sind ohne Verzug, spätestens jedoch zwölf Monate nach Amtsantritt abzugeben. \*
+
+<sup>3</sup> Ist unklar, ob eine Tätigkeit mit dem Vollamt vereinbar ist, entscheidet der Regierungsrat unter Ausschluss des betreffenden Mitglieds. Der Entscheid ist endgültig. \*
 
 ## (2.2.) II. Konstituierung
 
-###### Art. 9 Konstituierung
+###### Art. 9 Konstituierung a) Konstituierende Beschlüsse \*
 
-<sup>1</sup> Zu Beginn jeder Amtsdauer wählt der Regierungsrat die Landammann-Stellvertreterin oder den Landammann-Stellvertreter, beschliesst über die Zuteilung der Departemente und Stellvertretungen der Departementsvorsteherinnen und Departementsvorsteher. Zudem legt er die ständigen Vertretungen des Regierungsrates fest.
+<sup>1</sup> Zu Beginn jeder Amtsdauer beschliesst der Regierungsrat über die Zuteilung der Departemente und Stellvertretungen der Departementsvorsteherinnen und Departementsvorsteher. Zudem legt er die ständigen Vertretungen des Regierungsrates fest. \*
 
 <sup>2</sup> Bei der Zuteilung der Departemente, Stellvertretungen und übrigen Aufgaben ist eine möglichst gleichmässige Belastung anzustreben.
 
 <sup>3</sup> Die Mitglieder des Regierungsrates sind verpflichtet, das ihnen übertragene Departement, die Stellvertretung und die ständigen Vertretungen zu übernehmen.
+
+###### Art. 9a \* b) Stellvertretung des Landammanns
+
+<sup>1</sup> Zu Beginn jedes Amtsjahres, das der Wahl des Landammanns folgt, wählt der Regierungsrat die Landammann-Stellvertreterin oder den Landammann-Stellvertreter.
 
 ###### Art. 10 Neuzuteilung
 
@@ -132,11 +148,13 @@ beschliesst:
 
 <sup>2</sup> Neben den Mitgliedern des Regierungsrates nimmt die Ratschreiberin oder der Ratschreiber mit beratender Stimme an den Verhandlungen teil und führt das Protokoll. Sie oder er hat das Recht, Anträge zu stellen.
 
+<sup>2<sup>bis</sup></sup> Der Regierungsrat kann die Leiterin oder den Leiter Information und Kommunikation mit beratender Stimme zu den Verhandlungen beiziehen. \*
+
 <sup>3</sup> Der Regierungsrat kann verwaltungsinterne oder -externe Fachpersonen beiziehen. Im Beisein dieser Personen fällt er keine Beschlüsse.
 
 ###### Art. 13 c) Verhandlungen
 
-<sup>1</sup> Um gültig verhandeln zu können, müssen mindestens vier Mitglieder des Regierungsrates anwesend sein.
+<sup>1</sup> Um gültig verhandeln zu können, müssen mindestens drei Mitglieder des Regierungsrates anwesend sein. \*
 
 <sup>2</sup> Der Regierungsrat fasst Beschlüsse von wesentlicher Bedeutung oder von politischer Tragweite nach gemeinsamer und gleichzeitiger Beratung.
 
@@ -150,9 +168,9 @@ beschliesst:
 
 <sup>3</sup> Bleibt ein Antrag unbestritten, gilt er ohne Abstimmung als angenommen.
 
-<sup>4</sup> In dringlichen Fällen können Beschlüsse auf dem Zirkulationsweg gefasst werden. Sie sind gültig, wenn alle erreichbaren Mitglieder des Regierungsrates, mindestens aber vier, zugestimmt haben.
+<sup>4</sup> In dringlichen Fällen können Beschlüsse auf dem Zirkulationsweg gefasst werden. Sie sind gültig, wenn alle erreichbaren Mitglieder des Regierungsrates, mindestens aber drei, zugestimmt haben. \*
 
-<sup>5</sup> Für ein Rückkommen auf einen Beschluss ist die Zustimmung von mindestens drei Mitgliedern erforderlich. Vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^3].
+<sup>5</sup> Für ein Rückkommen auf einen Beschluss ist die Zustimmung von mindestens zwei Mitgliedern erforderlich. Vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^3]. \*
 
 ###### Art. 15 e) Protokoll
 
@@ -160,7 +178,7 @@ beschliesst:
 
 <sup>2</sup> Das Stimmenverhältnis bei Abstimmungen und Wahlen darf nicht angegeben werden.
 
-<sup>3</sup> Jedes Mitglied des Regierungsrates kann gegen einen Beschluss seine abweichende Meinung zu Protokoll geben.
+<sup>3</sup> … \*
 
 ###### Art. 16 f) Unterzeichnung
 
@@ -210,7 +228,7 @@ beschliesst:
 
 ###### Art. 23 Kompetenzdelegation
 
-<sup>1</sup> Wenn nicht übergeordnetes Recht entgegensteht, kann der Regierungsrat durch Beschluss Befugnisse ohne besondere Tragweite einem Departement oder einer Stabsstelle des Regierungsrates zur selbständigen Erledigung übertragen.
+<sup>1</sup> Wenn nicht übergeordnetes Recht entgegensteht, kann der Regierungsrat durch Beschluss Befugnisse ohne besondere Tragweite einem Departement oder der Kantonskanzlei zur selbständigen Erledigung übertragen. \*
 
 # (3.) 3. Abschnitt: Regierungsrätliche Kommissionen
 
@@ -234,31 +252,29 @@ beschliesst:
 
 <sup>1</sup> Besondere Kommissionen werden für die Dauer des Auftrages bestellt. Der Regierungsrat bestimmt die Mitgliederzahl, den Vorsitz sowie das Aktuariat.
 
+###### Art. 26a \* Entschädigung
+
+<sup>1</sup> Der Regierungsrat regelt die Entschädigung der Kommissionsmitglieder.
+
 # (4.) 4. Abschnitt: Kantonale Verwaltung
 
 ## (4.1.) I. Allgemeine Bestimmungen
 
 ###### Art. 27 Organisationsgrundsätze
 
-<sup>1</sup> Die kantonale Verwaltung gliedert sich in Departemente und in Stabsstellen des Regierungsrates. Sie können durch Organisationseinheiten weiter unterteilt werden, wobei im Regelfall nicht mehr als zwei Hierarchiestufen vorzusehen sind.
+<sup>1</sup> Die kantonale Verwaltung gliedert sich in Departemente und die Kantonskanzlei. Sie können durch Organisationseinheiten weiter unterteilt werden, wobei im Regelfall nicht mehr als zwei Hierarchiestufen vorzusehen sind. \*
 
-<sup>2</sup> Die Bezeichnung der Organisationseinheit ist unbeachtlich für ihre Stellung in der Verwaltung.
+<sup>2</sup> Die Bezeichnung der Organisationseinheit ist unbeachtlich für ihre Stellung in der Verwaltung. In Gesetzen verwendete Organisationsbezeichnungen sind nicht bindend und können durch Verordnung geändert werden. \*
 
 <sup>3</sup> Jedes Departement verfügt über ein Departementssekretariat.
 
 ###### Art. 28 Organisationsstruktur
 
-<sup>1</sup> Durch Verordnung bestimmt der Regierungsrat die Organisationsstruktur der kantonalen Verwaltung. Er berücksichtigt dabei
-
-- a) die Bündelung gleichartiger Aufgaben,
-- b) eine optimale Zahl von Direktunterstellten,
-- c) eine möglichst flache Hierarchie
-
-und bestimmt die Hierarchiestufe der Organisationseinheiten.
+<sup>1</sup> Der Regierungsrat bestimmt durch Verordnung die Organisationsstruktur und weist den Organisationseinheiten die Aufgaben zu. \*
 
 ###### Art. 29 Auftrag und Planung
 
-<sup>1</sup> Die Departemente sowie die Stabsstellen des Regierungsrates haben insbesondere:
+<sup>1</sup> Die Departemente sowie die Kantonskanzlei haben insbesondere: \*
 
 - a) den Regierungsrat bei der Erfüllung seiner Regierungsaufgaben zu unterstützen;
 - b) die Geschäfte des Regierungsrates vorzubereiten;
@@ -278,14 +294,14 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>2</sup> Jedes Mitglied des Regierungsrates führt das ihm übertragene Departement und trägt dafür die politische Verantwortung.
 
-<sup>3</sup> Die Stabsstellen des Regierungsrates sind organisatorisch dem Landammann unterstellt.
+<sup>3</sup> Die Kantonskanzlei ist organisatorisch dem Landammann unterstellt. \*
 
 ###### Art. 32 b) Grundsätze
 
 <sup>1</sup> Der Regierungsrat sowie die Departementsvorsteherinnen und Departementsvorsteher erfüllen ihre Führungsaufgaben, indem sie namentlich:
 
 - a) die Leitlinien, Ziele, Prioritäten, Aufgaben sowie die Planung und Budgetierung festlegen;
-- b) die Erreichung der Ziele, die Erfüllung der Aufgaben, der Planung und der Budgetierung durch geeignete, zeitgemässe interne Kontrollsysteme[^4] und Controllinginstrumente[^5] überwachen;
+- b) \* die Erreichung der Ziele, die Erfüllung der Aufgaben, der Planung und der Budgetierung durch geeignete, zeitgemässe interne Kontrollsysteme und Controllinginstrumente überwachen;
 - c) die Tätigkeiten der einzelnen Organisationseinheiten koordinieren;
 - d) zeitgemässe Führungs- und Organisationsinstrumente verwenden.
 
@@ -305,19 +321,19 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>1</sup> Die einzelnen Stellen der kantonalen Verwaltung arbeiten zusammen, koordinieren ihre Arbeit und unterstützen sowie informieren sich gegenseitig.
 
-<sup>2</sup> Berührt ein Geschäft andere Departemente oder die Stabsstellen des Regierungsrates, wird in der Regel ein Mitberichtsverfahren durchgeführt.
+<sup>2</sup> Berührt ein Geschäft andere Departemente oder die Kantonskanzlei, wird in der Regel ein Mitberichtsverfahren durchgeführt. \*
 
-<sup>3</sup> Überschreitet ein Geschäft den Zuständigkeitsbereich eines Departements oder einer Stabsstelle des Regierungsrates, bezeichnet die Kantonskanzlei eine federführende Stelle; falls nötig legt der Regierungsrat das weitere Vorgehen fest.
+<sup>3</sup> Überschreitet ein Geschäft den Zuständigkeitsbereich eines Departements oder der Kantonskanzlei, bezeichnet die Kantonskanzlei eine federführende Stelle; falls nötig legt der Regierungsrat das weitere Vorgehen fest. \*
 
 <sup>4</sup> Der Regierungsrat kann für die Behandlung von Geschäften besondere Koordinationsstellen, Konferenzen, Arbeitsgruppen oder Projektorganisationen einsetzen. Darin können auch Mitglieder berufen werden, die der kantonalen Verwaltung nicht angehören.
 
 ###### Art. 36 Kompetenzkonflikte
 
-<sup>1</sup> Über Kompetenzkonflikte zwischen den Departementen oder den Stabsstellen des Regierungsrates und den Departementen oder zwischen den Stabsstellen des Regierungsrates entscheidet der Regierungsrat endgültig.
+<sup>1</sup> Über Kompetenzkonflikte zwischen den Departementen oder zwischen den Departementen und der Kantonskanzlei entscheidet der Regierungsrat endgültig. \*
 
-## (4.2.) II. Stabsstellen des Regierungsrates
+## (4.2.) II. Kantonskanzlei \*
 
-###### Art. 37 Kantonskanzlei
+###### Art. 37 \*
 
 <sup>1</sup> Die Kantonskanzlei ist die allgemeine Stabsstelle des Regierungsrates und des Kantonsrates. Sie erfüllt namentlich Aufgaben auf dem Gebiete der politischen Planung, der politischen Rechte, der politischen, rechtlichen und administrativen Unterstützung von Regierungsrat und Kantonsrat, der Publikation von Amtsdruckschriften, der Information und der Archivierung. Der Regierungsrat kann der Kantonskanzlei weitere Aufgaben zuweisen.
 
@@ -332,11 +348,7 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>3</sup> Der Regierungsrat bezeichnet eine Stellvertreterin oder einen Stellvertreter. Sie oder er unterstützt und entlastet die Ratschreiberin oder den Ratschreiber in allen Funktionen und vertritt sie oder ihn im Verhinderungsfall.
 
-###### Art. 38 Stabsstelle Controlling
-
-<sup>1</sup> Die Stabsstelle Controlling dient der Dienstaufsicht des Regierungsrates. Sie nimmt in erster Linie Planungs- und Controllingfunktionen wahr. Daneben kann ihr der Regierungsrat dauernd oder befristet weitere Aufgaben übertragen. \*
-
-<sup>2–5</sup> … \*
+###### Art. 38 \* …
 
 ## (4.3.) III. Departemente
 
@@ -344,13 +356,13 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>1</sup> Die kantonale Verwaltung umfasst die folgenden Departemente:
 
-- a) Finanzen: Das Departement Finanzen erfüllt die ihm zugewiesenen Aufgaben in den Bereichen Finanz- und Steuerwesen, Personalwesen und Pensionskasse.
-- b) Bildung: Das Departement Bildung erfüllt die ihm zugewiesenen Aufgaben in den Bereichen Schul- und Bildungswesen sowie Sport.
-- c) Gesundheit: Das Departement Gesundheit erfüllt die ihm zugewiesenen Aufgaben im Gesundheits- und Heimwesen.
-- d) Bau und Umwelt: Das Departement Bau und Umwelt erfüllt die ihm zugewiesenen Aufgaben in den Bereichen Hoch- und Tiefbau, Raumplanung sowie Umwelt- und Gewässerschutz.
-- e) Volks- und Landwirtschaft: Das Departement Volks- und Landwirtschaft erfüllt die ihm zugewiesenen Aufgaben in den Bereichen wirtschaftliche Entwicklung, öffentlicher Verkehr, Arbeit sowie Land- und Forstwirtschaft.
-- f) Sicherheit und Justiz: Das Departement Sicherheit und Justiz erfüllt die ihm zugewiesenen Aufgaben in den Bereichen Polizei, Militär, Bevölkerungsschutz und Justiz.
-- g) Inneres und Kultur: Das Departement Inneres und Kultur erfüllt die ihm zugewiesenen Aufgaben in den Bereichen Gemeinden, Asyl, Soziales, Sozialversicherung und Kultur.
+- a) \* Finanzen
+- b) \* Bildung und Kultur
+- c) \* Gesundheit und Soziales
+- d) \* Bau und Volkswirtschaft
+- e) \* …
+- f) \* Inneres und Sicherheit
+- g) \* …
 
 ###### Art. 40 Departementssekretariat a) Stellung und Führung
 
@@ -358,7 +370,7 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>2</sup> Es wird von einer Departementssekretärin oder einem Departementssekretär geführt.
 
-<sup>3</sup> Zur Entlastung und Unterstützung sowie als Vertretung bei Abwesenheit können die Departementsvorsteherinnen oder Departementsvorsteher eine Stellvertreterin oder einen Stellvertreter bezeichnen.
+<sup>3</sup> … \*
 
 ###### Art. 41 b) Aufgaben
 
@@ -378,7 +390,7 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>1</sup> Die Organisationseinheiten werden durch Leiterinnen oder Leiter geführt.
 
-<sup>2</sup> Zur Entlastung und Unterstützung sowie als Vertretung bei Abwesenheit können die Departementsvorsteherin oder der Departementsvorsteher eine Stellvertreterin oder einen Stellvertreter bezeichnen.
+<sup>2</sup> … \*
 
 ###### Art. 44 Verantwortlichkeit
 
@@ -386,11 +398,9 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 ###### Art. 45 Unterschriftsberechtigung
 
-<sup>1</sup> Von den Departementen ausgehende Schreiben werden von der Departementsvorsteherin oder dem Departementsvorsteher unterzeichnet. Die Departementsskretärinnen und Departementssekretäre sind befugt, diese Dokumente im Auftrag der Departementsvorsteherin oder des Departementsvorstehers bei ihrer oder seiner Verhinderung zu unterzeichnen.
+<sup>1</sup> Der Regierungsrat regelt die Unterschriftsberechtigungen für die Departemente, die Kantonskanzlei und die Organisationseinheiten. Er kann die Regelung der Unterschriftsberechtigung für die Organisationseinheiten an die Departementsvorsteherinnen und Departementsvorsteher bzw. an die Ratschreiberin oder den Ratschreiber delegieren. \*
 
-<sup>2</sup> Ausgehende Schreiben der Stabsstellen des Regierungsrats, der Departementssekretariate oder Organisationseinheiten werden von der jeweiligen Leiterin oder vom jeweiligen Leiter unterzeichnet.
-
-<sup>3</sup> Der Landammann sowie die Departementsvorsteherinnen oder Departementsvorsteher legen in den jeweiligen Bereichen allfällige weitere Unterschriftsberechtigungen fest.
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Die Kantonskanzlei führt ein öffentliches Register über die Unterschriftsberechtigung.
 
@@ -418,9 +428,9 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 ###### Art. 48 Ausstand
 
-<sup>1</sup> Der Ausstand richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6].
+<sup>1</sup> Der Ausstand richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^4].
 
-<sup>2</sup> Wer im Ausstand ist, beteiligt sich weder an der Beratung noch an der Beschlussfassung. Wer an einem Vorentscheid mitgewirkt hat, darf zwar an der Beratung, nicht aber bei der Beschlussfassung mitwirken.
+<sup>2</sup> Wer im Ausstand ist, bleibt der Beratung und der Beschlussfassung fern. \*
 
 <sup>3</sup> Die Mitglieder des Regierungsrates haben sich bei der Behandlung von Angelegenheiten von juristischen Personen, deren Verwaltungsrat sie von Amtes wegen angehören, nicht in den Ausstand zu begeben.
 
@@ -432,7 +442,7 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>1</sup> Der Regierungsrat und die kantonale Verwaltung, die DSK sowie die Kommissionen können verwaltungsinterne oder -externe Fachpersonen beiziehen.
 
-<sup>2</sup> Ist der Beizug mit Kosten verbunden, ist vorgängig das Einverständnis des Regierungsrates einzuholen.
+<sup>2</sup> … \*
 
 ###### Art. 51 Vertretung vor Gerichten
 
@@ -446,37 +456,17 @@ und bestimmt die Hierarchiestufe der Organisationseinheiten.
 
 <sup>1</sup> Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
 
-###### Art. 53 Änderung bisherigen Rechts
-
-<sup>1</sup> In der Ausserrhodischen Gesetzessammlung werden unter Vorbehalt von Abs. 2 folgende begriffliche Änderungen vorgenommen:
-
-- a) Departement ersetzt Direktion;
-- b) Departement Finanzen ersetzt Finanzdirektion;
-- c) Departement Bildung ersetzt Erziehungsdirektion;
-- d) Departement Gesundheit ersetzt Gesundheitsdirektion resp. Sanitätsdirektion;
-- e) Departement Bau und Umwelt ersetzt Baudirektion resp. Umweltschutz- und Energiedirektion;
-- f) Departement Volks- und Landwirtschaft ersetzt Volkswirtschaftsdirektion resp. Landwirtschafts- und Forstdirektion;
-- g) Departement Sicherheit und Justiz ersetzt Sicherheitsdirektion resp. Polizeidirektion resp. Militärdirektion resp. Justizdirektion;
-- h) Departement Inneres und Kultur ersetzt Direktion des Innern resp. Gemeindedirektion resp. Kulturdirektion.
-
-<sup>2</sup> Das Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches[^7] wird wie folgt geändert:
-
-*Die Änderung wurde im betreffenden Erlass eingefügt.*
-
-<sup>3</sup> Das Finanzhaushaltsgesetz[^8] wird wie folgt geändert:
-
-- a) Die Begriffe «verwaltungsinterne Finanzaufsicht» und «interne Finanzaufsicht» werden durch den Begriff «Stabsstelle Controlling» ersetzt.
-- b) Die Begriffe «verwaltungsexterne Finanzaufsicht» und «externe Finanzaufsicht» werden durch den Begriff «Finanzkontrolle» ersetzt.
+###### Art. 53 \* …
 
 ###### Art. 54 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Geschäftsordnung des Regierungsrates vom 14. November 1988[^9] wird aufgehoben.
+<sup>1</sup> Die Geschäftsordnung des Regierungsrates vom 14. November 1988[^5] wird aufgehoben.
 
 ###### Art. 55 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^10]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^6]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^11]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^7]
 
 Lf. Nr. / Abl. 903
 
@@ -490,26 +480,140 @@ Lf. Nr. / Abl. 903
 | 04.06.2012 | 01.01.2014 | Art. 38 Abs. 3 | aufgehoben | 1224 / 2012, S. 704 |
 | 04.06.2012 | 01.01.2014 | Art. 38 Abs. 4 | aufgehoben | 1224 / 2012, S. 704 |
 | 04.06.2012 | 01.01.2014 | Art. 38 Abs. 5 | aufgehoben | 1224 / 2012, S. 704 |
+| 11.05.2015 | 01.01.2016 | Titel 1. | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3, a) | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3, b) | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3, c) | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 3, d) | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 4 | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2, a) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2, d) | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2<sup>bis</sup> | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2<sup>ter</sup> | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 8 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 9a | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 2<sup>bis</sup> | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 3 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 23 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 26a | eingefügt | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 28 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 28 Abs. 1, a) | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 28 Abs. 1, b) | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 28 Abs. 1, c) | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 29 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 31 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 32 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 35 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 35 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 36 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Titel 4.2. | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 37 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 38 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, a) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, c) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, d) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, e) | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, f) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 39 Abs. 1, g) | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 40 Abs. 3 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 43 Abs. 2 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 45 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 45 Abs. 2 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 45 Abs. 3 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 48 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 50 Abs. 2 | aufgehoben | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 53 | aufgehoben | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 29.11.2004 | 01.06.2005 | Erstfassung | 903 |
+| Titel 1. | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 3, a) | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 3, b) | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 3, c) | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 3, d) | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 4 | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 8 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2, a) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2, d) | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2<sup>bis</sup> | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 2<sup>ter</sup> | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 8 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 9 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 9a | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 2<sup>bis</sup> | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 14 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 15 Abs. 3 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 23 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 26a | 11.05.2015 | 01.01.2016 | eingefügt | 1287 / 2015, S. 588 |
+| Art. 27 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 27 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 28 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 28 Abs. 1, a) | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 28 Abs. 1, b) | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 28 Abs. 1, c) | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 29 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 31 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 32 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 35 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 35 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 36 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Titel 4.2. | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 37 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 38 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
 | Art. 38 Abs. 1 | 04.06.2012 | 01.01.2014 | geändert | 1224 / 2012, S. 704 |
 | Art. 38 Abs. 2 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
 | Art. 38 Abs. 3 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
 | Art. 38 Abs. 4 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
 | Art. 38 Abs. 5 | 04.06.2012 | 01.01.2014 | aufgehoben | 1224 / 2012, S. 704 |
+| Art. 39 Abs. 1, a) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 1, c) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 1, d) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 1, e) | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 1, f) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 39 Abs. 1, g) | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 40 Abs. 3 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 43 Abs. 2 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 45 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 45 Abs. 2 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 45 Abs. 3 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 48 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 50 Abs. 2 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
+| Art. 53 | 11.05.2015 | 01.01.2016 | aufgehoben | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Gesetz über Information und Akteneinsicht (bGS 133.1)
 [^3]: VRPG (bGS 143.1)
-[^4]: Das interne Kontrollsystem (IKS) ist die selbständige Sicherung durch organisatorische Massnahmen und Anwendung technischer Mittel einerseits und die Überwachung durch Vorgesetze und Beauftragte andererseits, um das Vermögen zu schützen, die Genauigkeit und Zuverlässigkeit der Ergebnisse zu gewährleisten und die Einhaltung der gesetzlichen Normen zu sichern.
-[^5]: Das Controlling ist der gesamte Prozess der Zielfestlegung, der Planung, der Überwachung und der Steuerung im erfolgs- und leistungswirtschaftlichen Bereich.
-[^6]: VRPG (bGS 143.1)
-[^7]: EG zum ZGB; bGS 211.1
-[^8]: bGS 612.0
-[^9]: bGS 142.12 (lf. Nr. 291)
-[^10]: Die Referendumsfrist ist am 1. Februar 2005 unbenutzt abgelaufen (RRB vom 15. Februar 2005)
-[^11]: 1. Juni 2005 (RRB vom 31. Mai 2005)
+[^4]: VRPG (bGS 143.1)
+[^5]: bGS 142.12 (lf. Nr. 291)
+[^6]: Die Referendumsfrist ist am 1. Februar 2005 unbenutzt abgelaufen (RRB vom 15. Februar 2005)
+[^7]: 1. Juni 2005 (RRB vom 31. Mai 2005)
