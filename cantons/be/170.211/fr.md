@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/130876/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/130886/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales (OCR)
-du 24.10.2007 (état au 01.01.2015)
+du 24.10.2007 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo 1)),
@@ -34,8 +34,8 @@ Le Conseil-exécutif ordonne une votation populaire régionale sur la création
 d’une conférence régionale lorsque plusieurs communes le demandent.
 2
 
-Il prend les dispositions nécessaires à l’organisation de la votation régionale et
-veille à l’élaboration et à l’envoi du matériel de vote.
+Il prend les dispositions nécessaires à l’organisation de la votation régionale
+et veille à l’élaboration et à l’envoi du matériel de vote.
 3
 
 Il approuve le message en vue de la votation (message du Conseil-exécutif).
@@ -63,14 +63,14 @@ RSB 170.212
 07-119
 2)
 
-2
-
 170.211
+
+2
 
 3
 
-Le préfet ou la préfète dirige les débats jusqu’à l’élection du président ou de la
-présidente.
+Le préfet ou la préfète dirige les débats jusqu’à l’élection du président ou de
+la présidente.
 Art. 4
 Périmètres des conférences régionales
 1
@@ -174,9 +174,9 @@ dispositions applicables aux communes.
 
 RSB 721.0
 
-4
-
 170.211
+
+4
 
 2
 
@@ -214,8 +214,8 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-A1 Annexe 1: Périmètres des conférences régionales (aux articles 4
-et 5)
+A1 Annexe 1: Périmètres des conférences régionales (aux articles
+4 et 5)
 Art. A1-1 Conférence régionale de Biel/Bienne-Seeland-Jura bernois
 1
 Périmètre: La conférence régionale de Biel/Bienne-Seeland-Jura bernois
@@ -237,38 +237,38 @@ RSB 721.1
 
 2
 
-Aarberg, Aegerten, Arch, Bangerten, Bargen (BE), Bellmund, Belprahon,
-Biel/Bienne, Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz,
-Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines,
-Diessbach bei Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard (Leubringen),
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Belprahon, Biel/Bienne,
+Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Champoz, Corcelles (BE),
+Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Diessbach bei
+Büren, Dotzigen, Epsach, Erlach, Eschert, Evilard (Leubringen),
 Finsterhennen, Gals, Gampelen, Grandval, Grossaffoltern, Hagneck,
 Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, La Ferrière, La Neuveville,
 Lengnau (BE), Leuzigen, Ligerz, Loveresse, Lüscherz, Lyss, Meienried,
-Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier, Nidau,
-Nods, Oberwil bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, ,
-Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE), Rebévelier,
-Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei Büren, Safnern,
-Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen, Schwadernau,
-Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier, Sorvilier, StImier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan, Treiten,
-Tschugg, Twann-Tüscherz, Valbirse, Villeret, Vinelz, Walperswil, Wengi,
-Worben. *
+Meinisberg, Merzligen, Mont-Tramelan, Mörigen, Moutier, Müntschemier,
+Nidau, Nods, Oberwil bei Büren, Orpund, Orvin, Perrefitte, Péry-La Heutte,
+Petit-Val, , Pieterlen, Plateau de Diesse, Port, Radelfingen, Rapperswil (BE),
+Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Rüti bei
+Büren, Safnern, Saicourt, Sauge, Saules (BE), Schelten, Scheuren, Schüpfen,
+Schwadernau, Seedorf (BE), Seehof, Siselen, Sonceboz-Sombeval, Sonvilier,
+Sorvilier, St-Imier, Studen (BE), Sutz-Lattrigen, Täuffelen, Tavannes, Tramelan,
+Treiten, Tschugg, Twann-Tüscherz, Valbirse, Villeret, Vinelz, Walperswil,
+Wengi, Worben. *
 Art. A1-2 Conférence régionale de la Haute-Argovie
 1
 Périmètre: La conférence régionale de la Haute-Argovie englobe le territoire
-de l'arrondissement administratif de la Haute-Argovie (faisant partie de la région
-administrative de l'Emmental-Haute-Argovie) qui comprend les communes
-énumérées ci-dessous.
+de l'arrondissement administratif de la Haute-Argovie (faisant partie de la
+région administrative de l'Emmental-Haute-Argovie) qui comprend les
+communes énumérées ci-dessous.
 2
 
 Aarwangen, Attiswil, Auswil, Bannwil, Berken, Bettenhausen, Bleienbach,
 Busswil bei Melchnau, Eriswil, Farnern, Gondiswil, Graben, Heimenhausen,
-Hermiswil, Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil,
-Melchnau, Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg,
-Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben,
-Rumisberg, Rütschelen, Schwarzhäusern, Seeberg, Thörigen, Thunstetten,
-Ursenbach, Walliswil bei Niederbipp, Walliswil bei Wangen, Walterswil (BE),
-Wangen an der Aare, Wangenried, Wiedlisbach, Wolfisberg, Wynau,
-Wyssachen. *
+Herzogenbuchsee, Huttwil, Inkwil, Langenthal, Lotzwil, Madiswil, Melchnau,
+Niederbipp, Niederönz, Oberbipp, Obersteckholz, Ochlenberg, Oeschenbach,
+Reisiswil, Roggwil (BE), Rohrbach, Rohrbachgraben, Rumisberg, Rütschelen,
+Schwarzhäusern, Seeberg, Thörigen, Thunstetten, Ursenbach, Walliswil bei
+Niederbipp, Walliswil bei Wangen, Walterswil (BE), Wangen an der Aare,
+Wangenried, Wiedlisbach, Wolfisberg, Wynau, Wyssachen. *
 Art. A1-3 Conférence régionale de l'Emmental
 1
 Périmètre: La conférence régionale de l'Emmental englobe le territoire de
@@ -276,19 +276,20 @@ l'arrondissement administratif de l'Emmental (faisant partie de la région
 administrative de l'Emmental-Haute-Argovie) qui comprend les communes
 énumérées ci-dessous.
 
-6
-
 170.211
+
+6
 
 2
 
 Aefligen, Affoltern im Emmental, Alchenstorf, Bätterkinden, Burgdorf,
 Dürrenroth, Eggiwil, Ersigen, Hasle bei Burgdorf, Heimiswil, Hellsau,
 Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal,
-Langnau im Emmental, Lauperswil, Lützelflüh, Lyssach, Mötschwil, Niederösch,
-Oberburg, Oberösch, Röthenbach im Emmental, Rüderswil, RüdtligenAlchenflüh, Rüegsau, Rumendingen, Rüti bei Lyssach, Schangnau, Signau,
-Sumiswald, Trachselwald, Trub, Trubschachen, Utzenstorf, Wiler bei Utzenstorf,
-Willadingen, Wynigen, Zielebach.
+Langnau im Emmental, Lauperswil, Lützelflüh, Lyssach, Mötschwil, Oberburg,
+Röthenbach im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüegsau,
+Rumendingen, Rüti bei Lyssach, Schangnau, Signau, Sumiswald,
+Trachselwald, Trub, Trubschachen, Utzenstorf, Wiler bei Utzenstorf,
+Willadingen, Wynigen, Zielebach. *
 Art. A1-4 Conférence régionale de Berne-Mittelland
 1
 Périmètre: La conférence régionale de Berne-Mittelland englobe le territoire
@@ -322,8 +323,8 @@ Wichtrach, Wiggiswil, Wileroltigen, Wohlen bei Bern, Worb, Zäziwil, Zollikofen,
 Zuzwil (BE). *
 Art. A1-5 Conférence régionale de Thoune-Oberland occidental
 1
-Périmètre: La conférence régionale de Thoune-Oberland occidental englobe le
-territoire des arrondissements administratifs de Thoune, de Frutigen - BasSimmental et du Haut-Simmental - Gessenay (faisant partie de la région
+Périmètre: La conférence régionale de Thoune-Oberland occidental englobe
+le territoire des arrondissements administratifs de Thoune, de Frutigen - BasSimmental et du Haut-Simmental - Gessenay (faisant partie de la région
 administrative de l'Oberland) qui comprennent les communes énumérées cidessous.
 
 7
@@ -334,10 +335,8 @@ administrative de l'Oberland) qui comprennent les communes énumérées cidessou
 
 Adelboden, Aeschi bei Spiez, Amsoldingen, Blumenstein, Boltigen,
 Buchholterberg, Burgistein, Därstetten, Diemtigen, Eriz, Erlenbach im
-Simmental,
-Fahrni,
-Forst-Längenbühl,
-Frutigen,
+Simmental, Fahrni,
+Forst-Längenbühl, Frutigen,
 Gsteig,
 Gurzelen,
 Heiligenschwendi, Heimberg, Hilterfingen, Homberg, Horrenbach-Buchen,
@@ -368,9 +367,9 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 
-8
-
 170.211
+
+8
 
 Tableau des modifications par date de décision
 Décision
@@ -394,6 +393,9 @@ Décision
 06.11.2013
 13.11.2013
 12.11.2014
+28.10.2015
+28.10.2015
+28.10.2015
 
 Entrée en
 vigueur
@@ -417,6 +419,9 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -444,8 +449,14 @@ Art. A1-5 al. 2
 Art. A1-6 al. 2
 Art. A1-4 al. 2
 Art. A1-1 al. 2
+Art. A1-1 al. 2
+Art. A1-2 al. 2
+Art. A1-3 al. 2
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -486,6 +497,9 @@ modifié
 13-98
 13-101
 14-111
+15-89
+15-89
+15-89
 
 9
 
@@ -503,9 +517,12 @@ Art. A1-1 al. 2
 Art. A1-1 al. 2
 Art. A1-1 al. 2
 Art. A1-1 al. 2
+Art. A1-1 al. 2
 Art. A1-2 al. 2
 Art. A1-2 al. 2
 Art. A1-2 al. 2
+Art. A1-2 al. 2
+Art. A1-3 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
 Art. A1-4 al. 2
@@ -524,9 +541,12 @@ Art. A1-6 al. 2
 07.11.2012
 06.11.2013
 12.11.2014
+28.10.2015
 15.10.2008
 11.11.2009
 01.12.2010
+28.10.2015
+28.10.2015
 15.10.2008
 15.10.2008
 11.11.2009
@@ -547,11 +567,14 @@ vigueur
 01.01.2013
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2009
 01.01.2010
 01.01.2011
-01.01.2010
+01.01.2016
+01.01.2016
 01.01.2009
+01.01.2010
 01.01.2010
 01.01.2011
 01.01.2012
@@ -585,6 +608,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 07-119
 12-94
@@ -593,9 +619,12 @@ modifié
 12-104
 13-98
 14-111
+15-89
 08-115
 09-142
 10-105
+15-89
+15-89
 08-115
 08-115
 09-142
