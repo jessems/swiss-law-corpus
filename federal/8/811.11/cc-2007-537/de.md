@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"
 short: "MedBG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 811.11
 
 (Medizinalberufegesetz, MedBG)
-vom 23. Juni 2006 (Stand am 1. Januar 2015)
+vom 23. Juni 2006 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 95 Absatz 1 der Bundesverfassung1,
@@ -62,6 +62,16 @@ f.
 
 die Anforderungen an das Register der Inhaberinnen und Inhaber von Diplomen und Weiterbildungstiteln (Register).
 
+Art. 2
+
+Universitäre Medizinalberufe
+
+1 Als universitäre Medizinalberufe gelten:
+
+a.
+
+Ärztinnen und Ärzte;
+
 AS 2007 4031
 1
 SR 101
@@ -71,17 +81,8 @@ BBl 2005 173
 1
 
 811.11
-Art. 2
 
 Medizinalpersonen
-
-Universitäre Medizinalberufe
-
-1 Als universitäre Medizinalberufe gelten:
-
-a.
-
-Ärztinnen und Ärzte;
 
 b.
 
@@ -150,19 +151,16 @@ b.
 
 Fragestellungen mit wissenschaftlich anerkannten Methoden und unter Einbezug ethischer und wirtschaftlicher Aspekte zu bearbeiten und entsprechende Entscheide zu fällen;
 
-Medizinalberufegesetz
-
-811.11
-
 c.
 
 mit Patientinnen und Patienten und anderen Beteiligten sachgerecht und
 zielgerichtet zu kommunizieren;
 
-d.
+Medizinalberufegesetz
 
-Verantwortung im Gesundheitswesen und berufsspezifisch in der Gemeinschaft zu übernehmen;
+811.11
 
+d.3 Verantwortung im Gesundheitswesen, insbesondere im Bereich der medizinischen Grundversorgung, und berufsspezifisch in der Gesellschaft zu übernehmen;
 e.
 
 Organisations- und Managementaufgaben im Rahmen ihrer Berufstätigkeit
@@ -202,6 +200,9 @@ Kenntnisse, Fertigkeiten und Fähigkeiten
 1 Absolventinnen und Absolventen eines Studienganges müssen folgende Kennt-
 
 nisse, Fertigkeiten und Fähigkeiten aufweisen:
+
+3
+
 a.
 
 Sie verfügen über die wissenschaftlichen Grundlagen, die für vorbeugende,
@@ -219,6 +220,9 @@ der beruflichen Tätigkeit berücksichtigen.
 d.
 
 Sie sind fähig, Patientinnen und Patienten in Zusammenarbeit mit Angehörigen anderer Berufe zu beraten, zu begleiten und zu betreuen.
+
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
 
 3
 
@@ -255,10 +259,10 @@ Art. 7
 
 Soziale Kompetenz und Persönlichkeitsentwicklung
 
-Die Ausbildungsprogramme unterstützen die Entwicklung der sozialen Kompetenz
-und der Persönlichkeit der Studierenden im Hinblick auf die Auseinandersetzung
-mit ihren zukünftigen Berufsanforderungen. Insbesondere wirken sie darauf hin,
-dass die Studierenden:
+Die Studiengänge unterstützen die Entwicklung der sozialen Kompetenz und der
+Persönlichkeit der Studierenden im Hinblick auf die Auseinandersetzung mit ihren
+zukünftigen Berufsanforderungen. Insbesondere wirken sie darauf hin, dass die
+Studierenden:4
 a.
 
 die Grenzen der medizinischen Tätigkeit sowie die eigenen Stärken und
@@ -268,10 +272,8 @@ b.
 
 die ethische Dimension ihres beruflichen Handelns verstehen und ihre Verantwortung gegenüber Individuum, Gesellschaft und Umwelt wahrnehmen;
 
-c.
-
-das Selbstbestimmungsrecht der Patientinnen und Patienten im Rahmen der
-Behandlung wahren lernen.
+c.5 das Selbstbestimmungsrecht der Patientinnen und Patienten im Rahmen der
+Behandlung wahren.
 
 2. Abschnitt: Berufsspezifische Ausbildungsziele
 Art. 8
@@ -279,28 +281,32 @@ Art. 8
 Humanmedizin, Zahnmedizin und Chiropraktik
 
 Absolventinnen und Absolventen des Studiums der Humanmedizin, der Zahnmedizin und der Chiropraktik:
+a.
 
 4
+5
 
-a.
+4
 
 kennen die für die Berufsausübung relevanten grundlegenden Strukturen und
 Funktionsmechanismen des menschlichen Körpers von der molekularen
 Ebene bis zum Gesamtorganismus in allen seinen Entwicklungsphasen und
 im gesamten Spektrum vom gesunden bis zum kranken Zustand;
 
-b.
-
-beherrschen die Diagnose und die Behandlung der häufigen und der dringlich zu behandelnden Gesundheitsstörungen und Krankheiten in ihrem Berufsfeld;
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
 
 Medizinalberufegesetz
 
+b.
+
 811.11
 
-c.
+beherrschen die Diagnose und die Behandlung der häufigen und der dringlich zu behandelnden Gesundheitsstörungen und Krankheiten in ihrem Berufsfeld;
 
-sind fähig, mit Arzneimitteln fach-, umweltgerecht und wirtschaftlich umzugehen;
-
+c.6 sind fähig, mit Heilmitteln fach-, umweltgerecht und wirtschaftlich umzugehen;
 d.
 
 erkennen die für benachbarte Berufsfelder relevanten Krankheitsbilder und
@@ -315,11 +321,8 @@ f.
 verstehen gesundheitliche Probleme ganzheitlich und erfassen dabei insbesondere die physischen, psychischen, sozialen, rechtlichen, ökonomischen,
 kulturellen und ökologischen Faktoren und Auswirkungen und beziehen diese in die Lösung der gesundheitlichen Probleme auf individueller und Gemeinschaftsebene ein;
 
-g.
-
-verstehen Patientinnen und Patienten als Personen individuell und in ihrem
-sozialen Umfeld und gehen auf ihre Anliegen sowie auf diejenigen ihrer Angehörigen ein;
-
+g.7 verstehen Patientinnen und Patienten individuell und in ihrem sozialen Umfeld und gehen auf ihre Anliegen sowie auf diejenigen ihrer Angehörigen
+ein;
 h.
 
 setzen sich für die menschliche Gesundheit ein, indem sie beratend tätig sind
@@ -329,8 +332,15 @@ in ihrem Berufsfeld treffen;
 i.
 
 respektieren die Würde und die Autonomie des Menschen, kennen die Begründungsweisen der Ethik, sind vertraut mit den ethischen Problemen ihres
-Berufsfeldes und lassen sich in ihrer beruflichen und wissenschaftlichen Tätigkeit von ethischen Grundsätzen zum Wohl der Menschen leiten.
+Berufsfeldes und lassen sich in ihrer beruflichen und wissenschaftlichen Tätigkeit von ethischen Grundsätzen zum Wohl der Menschen leiten;
 
+j.8
+
+haben angemessene Kenntnisse über Methoden und Therapieansätze der
+Komplementärmedizin;
+
+k.9 sind mit den Aufgaben der verschiedenen Fachpersonen in der medizinischen Grundversorgung vertraut und kennen die zentrale Bedeutung und
+Funktion der Hausarztmedizin.
 Art. 9
 
 Pharmazie
@@ -338,17 +348,33 @@ Pharmazie
 Absolventinnen und Absolventen des Studiums der Pharmazie:
 a.
 
+6
+7
+8
+9
+
 kennen und verstehen namentlich die wissenschaftlichen Grundlagen für die
 Herstellung, die Abgabe, den Vertrieb, die Dokumentation und die Entsorgung von Arzneimitteln und pharmazeutischen Hilfsstoffen und die entsprechenden rechtlichen Vorschriften;
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
 
+5
+
+811.11
 b.
+
+Medizinalpersonen
 
 verstehen die Wechselwirkung des Arzneimittels mit seiner Umgebung;
 
-c.
-
-haben umfassende Kenntnisse über den Einsatz, die Wirkung, die Anwendung und die Risiken von Arzneimitteln und wichtigen Medizinprodukten;
-
+c.10 haben umfassende Kenntnisse über den Einsatz, die Wirkung, die Anwendung und die Risiken von Arzneimitteln und von für ihren Beruf wichtigen
+Medizinprodukten;
 d.
 
 kennen die wichtigsten nichtmedikamentösen Therapien für Mensch und
@@ -360,33 +386,53 @@ sind in der Lage, Angehörige anderer Gesundheitsberufe pharmazeutisch zu
 beraten, und tragen mit ihnen dazu bei, die Patientinnen und Patienten über
 Gesundheitsfragen zu beraten;
 
-f.
-
-übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie
-zur Verhütung von Krankheiten;
-
-5
-
-811.11
+f.11 übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie
+zur Verhütung von Krankheiten und erwerben die entsprechenden Kompetenzen, insbesondere bei Impfungen;
 g.
-
-Art. 10
-
-Medizinalpersonen
 
 respektieren die Würde und Autonomie des Menschen, kennen die Begründungsweisen der Ethik, sind vertraut mit den ethischen Problemfeldern der
 Medizin, insbesondere mit der Therapie mit Arzneimitteln, und lassen sich
 dabei in ihrer beruflichen und wissenschaftlichen Tätigkeit von ethischen
-Grundsätzen zum Wohl der Menschen leiten.
+Grundsätzen zum Wohl der Menschen leiten;
+
+h.12 sind mit den Aufgaben der verschiedenen Fachpersonen in der medizinischen Grundversorgung vertraut;
+i.13 kennen und verstehen namentlich die Prinzipien und die fachlichen Grundlagen für die Herstellung, die Abgabe, den Vertrieb, die Dokumentation und
+die Entsorgung komplementärmedizinischer Arzneimittel und die entsprechenden rechtlichen Vorschriften;
+j.14 haben angemessene Grundkenntnisse über Diagnose und Behandlung häufiger Gesundheitsstörungen und Krankheiten.
+Art. 10
+
 Veterinärmedizin
 
 Absolventinnen und Absolventen des Studiums der Veterinärmedizin:
 a.
 
+10
+11
+12
+13
+14
+
+6
+
 kennen die für die Berufsausübung relevanten grundlegenden Strukturen und
 Funktionsmechanismen des tierischen Organismus von der molekularen
 Ebene bis zum Gesamtorganismus in allen seinen Entwicklungsphasen und
 im gesamten Spektrum vom gesunden bis zum kranken Zustand;
+
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+
+Medizinalberufegesetz
+
+811.11
 
 b.
 
@@ -422,8 +468,10 @@ h.
 
 respektieren die Würde der Kreatur, wissen um die Spannungsfelder zwischen den verschiedenen Ansprüchen von Tier, Mensch, Gesellschaft und
 Umwelt und sind bereit und in der Lage, ihr Wissen verantwortungsbewusst
-anzuwenden.
+anzuwenden;
 
+i.15 haben angemessene Kenntnisse über Methoden und Therapieansätze der
+Komplementärmedizin.
 Art. 11
 
 Ziele für weitere Medizinalberufe
@@ -431,18 +479,14 @@ Ziele für weitere Medizinalberufe
 Soweit eidgenössische Diplome für weitere Berufe auf Grund von Artikel 2 Absatz 2 eingeführt werden, bestimmt der Bundesrat die Ziele der Ausbildung für diese
 Diplome.
 
-6
-
-Medizinalberufegesetz
-
-811.11
-
 3. Abschnitt: Eidgenössische Prüfung und Diplome
 Art. 12
 
 Zulassung
 
 1 Voraussetzungen für die Zulassung zur eidgenössischen Prüfung sind:
+
+15
 
 a.
 
@@ -452,6 +496,15 @@ Studienabschluss einer kantonalen Universität, einer Eidgenössischen Technisch
 b.
 
 das Absolvieren eines nach diesem Gesetz akkreditierten Studiengangs.
+
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+
+7
+
+811.11
+
+Medizinalpersonen
 
 2 Gibt es in der Schweiz für einen Medizinalberuf nach Artikel 2 keine entspre-
 
@@ -468,7 +521,7 @@ der Liste des Eidgenössischen Departements des Innern (Departement) figuriert (
 
 3 Der Bundesrat bestimmt nach Anhörung der Medizinalberufekommission und des
 
-Hochschulrats die Anzahl Studienkreditpunkte nach Absatz 2 Buchstabe a.3
+Hochschulrats die Anzahl Studienkreditpunkte nach Absatz 2 Buchstabe a.16
 Art. 13
 
 Prüfungsreglement
@@ -499,8 +552,6 @@ Eidgenössische Prüfung
 1 Die universitäre Ausbildung wird mit der eidgenössischen Prüfung abgeschlossen.
 2 In der eidgenössischen Prüfung wird abgeklärt, ob die Studierenden:
 
-3
-
 a.
 
 über die fachlichen Kenntnisse, Fertigkeiten und Fähigkeiten sowie über die
@@ -510,15 +561,7 @@ b.
 
 die Voraussetzungen für die erforderliche Weiterbildung erfüllen.
 
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-
-7
-
-811.11
 Art. 15
-
-Medizinalpersonen
 
 Anerkennung ausländischer Diplome
 
@@ -530,6 +573,18 @@ Landessprache der Schweiz beherrscht.
 2 Ein anerkanntes ausländisches Diplom hat in der Schweiz die gleiche Wirkung wie
 
 ein eidgenössisches Diplom.
+
+16
+
+8
+
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+
+Medizinalberufegesetz
+
+811.11
+
 3 Für die Anerkennung zuständig ist die Medizinalberufekommission.
 4 Anerkennt sie das ausländische Diplom nicht, so entscheidet sie, unter welchen
 
@@ -554,8 +609,6 @@ Kompetenz so, dass die Absolventinnen und Absolventen die berufliche Tätigkeit 
 betreffenden Fachgebiet eigenverantwortlich ausüben können.
 2 Sie befähigt sie namentlich dazu:
 
-8
-
 a.
 
 sichere Diagnosen zu stellen und die geeigneten Therapien zu verordnen beziehungsweise durchzuführen;
@@ -577,9 +630,10 @@ e.
 
 Massnahmen zur Erhaltung und Förderung der Gesundheit sowie zur Vorbeugung gesundheitlicher Störungen zu treffen;
 
-f.
+f.17 die ihnen zur Verfügung stehenden Mittel wirksam, zweckmässig und wirtschaftlich einzusetzen;
 
-die ihnen zur Verfügung stehenden Mittel wirtschaftlich einzusetzen;
+17
+18
 
 g.
 
@@ -588,13 +642,33 @@ Behörden zusammenzuarbeiten;
 
 h.
 
-sich während der ganzen Dauer ihrer Berufstätigkeit fortzubilden.
+sich während der ganzen Dauer ihrer Berufstätigkeit fortzubilden;
 
-Medizinalberufegesetz
+i.18
 
-Art. 18
+die Aufgaben der verschiedenen Fachpersonen und deren Zusammenwirken
+in der medizinischen Grundversorgung einschliesslich der Steuerungsfunk-
+
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+
+9
 
 811.11
+
+Medizinalpersonen
+
+tion der Hausarztmedizin zu verstehen und berufsspezifisch ihre Aufgaben
+in diesem Bereich auszuführen.
+3 Die
+
+in der medizinischen Grundversorgung tätigen Humanmedizinerinnen und
+-mediziner haben ihre spezifischen hausärztlichen Kenntnisse, Fähigkeiten und
+Fertigkeiten während der entsprechenden Weiterbildung im Bereich Hausarztmedizin zum Teil in Form von Praxisassistenz zu erwerben.19
+
+Art. 18
 
 Dauer
 
@@ -632,7 +706,20 @@ Anerkennung ausländischer Weiterbildungstitel
 
 1 Ein ausländischer Weiterbildungstitel wird anerkannt, sofern seine Gleichwertig-
 
-keit mit einem eidgenössischen Weiterbildungstitel in einem Vertrag über die gegenseitige Anerkennung mit dem betreffenden Staat vorgesehen ist und die Inhaberin oder der Inhaber eine Landessprache beherrscht.
+keit mit einem eidgenössischen Weiterbildungstitel in einem Vertrag über die ge-
+
+19
+
+10
+
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+
+Medizinalberufegesetz
+
+811.11
+
+genseitige Anerkennung mit dem betreffenden Staat vorgesehen ist und die Inhaberin oder der Inhaber eine Landessprache beherrscht.
 2 Ein anerkannter ausländischer Weiterbildungstitel hat in der Schweiz die gleichen
 
 Wirkungen wie der entsprechende eidgenössische Weiterbildungstitel.
@@ -641,16 +728,7 @@ Wirkungen wie der entsprechende eidgenössische Weiterbildungstitel.
 die Anerkennung der ausländischen Weiterbildungstitel zuständig ist die
 Medizinalberufekommission.
 
-4 Anerkennt sie einen ausländischen Weiterbildungstitel nicht, so entscheidet sie
-
-nach Anhören der für die Weiterbildung verantwortlichen Organisationen, unter
-welchen Voraussetzungen der entsprechende eidgenössische Weiterbildungstitel
-erworben werden kann.
-9
-
-811.11
-
-Medizinalpersonen
+4 …20
 
 5. Kapitel:
 Akkreditierung von Aus- und Weiterbildungsgängen und Anerkennung
@@ -673,20 +751,36 @@ Akkreditierungspflicht
 
 1 Studiengänge, die zu einem eidgenössischen Diplom führen, müssen nach dem
 
-Hochschulförderungs- und -koordinationsgesetz vom 30. September 20114 (HFKG)
-und nach diesem Gesetz akkreditiert sein. Es findet nur ein Akkreditierungsverfahren statt. Dieses richtet sich nach Artikel 32 HFKG.5
+Hochschulförderungs- und -koordinationsgesetz vom 30. September 201121 (HFKG)
+und nach diesem Gesetz akkreditiert sein. Es findet nur ein Akkreditierungsverfahren statt. Dieses richtet sich nach Artikel 32 HFKG.22
 2 Weiterbildungsgänge, die zu einem eidgenössischen Weiterbildungstitel führen,
 
 müssen gemäss diesem Gesetz akkreditiert sein.
 
+20
+21
+22
+
+Aufgehoben durch Ziff. I des BG vom 20. März 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+SR 414.20
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+
+11
+
+811.11
+
+Medizinalpersonen
+
 2. Abschnitt: Akkreditierungskriterien
-Art. 246
+Art. 2423
 
 Studiengänge
 
 1 Ein Studiengang, der zu einem eidgenössischen Diplom führen soll, wird akkredi-
 
-tiert, wenn er die Voraussetzungen nach Artikel 31 HFKG7 sowie die folgenden
+tiert, wenn er die Voraussetzungen nach Artikel 31 HFKG24 sowie die folgenden
 Kriterien erfüllt:
 a.
 
@@ -702,31 +796,19 @@ Er befähigt die Studierenden zur Weiterbildung.
 Studiengänge und zum Evaluationssystem für die Studierenden erlassen, wenn dies
 für die Vorbereitung zur eidgenössischen Prüfung unerlässlich ist. Er hört vorgängig
 den Hochschulrat an.
-4
-5
-6
-7
-
-10
-
-SR 414.20
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-SR 414.20
-
-Medizinalberufegesetz
-
 Art. 25
-
-811.11
 
 Weiterbildungsgänge
 
 1 Ein Weiterbildungsgang, der zu einem eidgenössischen Weiterbildungstitel führen
 
 soll, wird akkreditiert, wenn:
+
+23
+24
+
+12
+
 a.
 
 er unter der Verantwortung einer gesamtschweizerischen Berufsorganisation
@@ -769,9 +851,16 @@ er von den Personen in Weiterbildung persönliche Mitarbeit und die Übernahme v
 j.
 
 die verantwortliche Organisation eine unabhängige und unparteiische Instanz hat, welche über Beschwerden der Personen in Weiterbildung oder der
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+SR 414.20
+
+Medizinalberufegesetz
+
+811.11
+
 Weiterbildungsstätten in einem fairen Verfahren mindestens in den Fällen
 nach Artikel 55 entscheidet.
-
 2 Der
 
 Bundesrat kann nach Anhörung der Medizinalberufekommission und der
@@ -781,29 +870,14 @@ verantwortlichen Organisationen Bestimmungen erlassen, welche das Akkreditierung
 
 sehenen Weiterbildungsgänge verantwortlich.
 
-3. Abschnitt: Akkreditierungsverfahren für Weiterbildungsgänge8
+3. Abschnitt: Akkreditierungsverfahren für Weiterbildungsgänge25
 Art. 26
 
 Gesuch und Selbstevaluation
 
 1 Die für einen Weiterbildungsgang verantwortliche Organisation stellt der Akkredi-
 
-tierungsinstanz (Art. 47 Abs. 2) ein Akkreditierungsgesuch.9
-
-8
-9
-
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-
-11
-
-811.11
-
-Medizinalpersonen
-
+tierungsinstanz (Art. 47 Abs. 2) ein Akkreditierungsgesuch.26
 2 Dem Gesuch muss ein Bericht über die Erfüllung der Akkreditierungskriterien
 
 beigelegt werden.
@@ -813,7 +887,7 @@ Fremdevaluation
 
 1 Das Akkreditierungsorgan (Art. 48 Abs. 2) setzt zur Prüfung der Weiterbildungs-
 
-gänge Expertenkommissionen ein.10
+gänge Expertenkommissionen ein.27
 2 Die
 
 Expertenkommissionen setzen sich aus anerkannten schweizerischen und
@@ -825,9 +899,13 @@ suchungen.
 4 Sie unterbreiten dem Akkreditierungsorgan einen begründeten Antrag zur Akkredi-
 
 tierung.
-5 Das Akkreditierungsorgan kann nach Anhörung der Medizinalberufekommission
+5 Das Akkreditierungsorgan kann den Antrag der Expertenkommission:28
 
-den Antrag der Expertenkommission:
+25
+26
+27
+28
+
 a.
 
 zur weiteren Bearbeitung an die Expertenkommission zurückweisen;
@@ -837,7 +915,21 @@ b.
 selber bearbeiten und ihn, wenn erforderlich, mit einem Zusatzantrag und
 einem Zusatzbericht der Akkreditierungsinstanz zur Entscheidung überweisen.
 
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+
+13
+
+811.11
 Art. 28
+
+Medizinalpersonen
 
 Akkreditierungsentscheid
 
@@ -846,11 +938,15 @@ Akkreditierungsentscheid
 mission über die Anträge.
 2 Sie kann die Akkreditierung mit Auflagen verbinden.
 
-Art. 29
+Art. 2929
 
 Geltungsdauer
 
-Die Akkreditierung gilt höchstens sieben Jahre.
+1 Die Geltungsdauer der Akkreditierung der Studiengänge richtet sich nach dem
+
+Hochschulförderungs- und -koordinationsgesetz vom 30. September 201130.
+2 Die Akkreditierung der Weiterbildungsgänge gilt höchstens sieben Jahre.
+
 Art. 30
 
 Auflagen und Entzug
@@ -858,47 +954,63 @@ Auflagen und Entzug
 1 Wird die Akkreditierung mit Auflagen verbunden, so muss die für den Weiterbil-
 
 dungsgang verantwortliche Organisation innerhalb der im Akkreditierungsentscheid
-festgelegten Fristen die Erfüllung der Auflagen nachweisen.11
+festgelegten Fristen die Erfüllung der Auflagen nachweisen.31
 2 Bei unvollständiger Erfüllung der Auflagen kann die Akkreditierungsinstanz neue
 
 Auflagen festlegen.
 3 Werden die Auflagen nicht erfüllt und wird dadurch die Einhaltung der Akkreditie-
 
 rungskriterien in schwerwiegendem Mass in Frage gestellt, so kann die Akkreditierungsinstanz auf Antrag des Akkreditierungsorgans die Akkreditierung entziehen.
-10
-11
-
-12
-
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-
-Medizinalberufegesetz
-
-Art. 3112
-
-811.11
+Art. 3132
 
 Änderung eines akkreditierten Weiterbildungsganges
 
-1 Jede grundlegende Änderung in Inhalt oder Aufbau eines akkreditierten Weiterbil-
+1 Jede materielle Änderung eines akkreditierten Weiterbildungsgangs ist der Akkre-
 
-dungsgangs ist der Akkreditierungsinstanz zur Kenntnis zu bringen.
+ditierungsinstanz zur Kenntnis zu bringen.33
 2 Läuft die Änderung den Akkreditierungskriterien zuwider, so kann die Akkreditie-
 
 rungsinstanz Auflagen festlegen.
+Art. 31a34
 
-3a. Abschnitt: Finanzierung der Akkreditierung13
+Auskunftspflicht
+
+Die für die Weiterbildung verantwortlichen Organisationen müssen der Akkreditierungsinstanz auf ihr Ersuchen unentgeltlich alle für die Erfüllung der Aufsichtsaufgaben benötigten Auskünfte erteilen sowie Berichte und Unterlagen herausgeben.
+
+29
+30
+31
+32
+33
+34
+
+14
+
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+SR 414.20
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+
+Medizinalberufegesetz
+
+811.11
+
+3a. Abschnitt: Finanzierung der Akkreditierung35
 Art. 32
 
-…14
+…36
 
 1 Die
 
 Kosten für die Akkreditierung der Studiengänge werden nach Artikel 35
-HFKG15 finanziert.16
+HFKG37 finanziert.38
 
 2 Die Akkreditierung der Weiterbildungsgänge wird durch Gebühren finanziert.
 
@@ -920,50 +1032,49 @@ Bewilligungspflicht
 
 Für die selbstständige Ausübung eines universitären Medizinalberufs bedarf es einer
 Bewilligung des Kantons, auf dessen Gebiet der Medizinalberuf ausgeübt wird.
-
-12
-13
-14
-
-15
-16
-
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Eingefügt durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103;
-BBl 2009 4561).
-SR 414.20
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-
-13
-
-811.11
 Art. 35
-
-Medizinalpersonen
 
 Meldepflicht
 
 1 Personen mit im Ausland erworbenen Berufsqualifikationen, die sich auf Anhang
 
-III des Abkommens vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+III des Abkommens vom 21. Juni 199939 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
 andererseits über die Freizügigkeit oder auf Anhang K des Übereinkommens vom
-4. Januar 196018 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)
+4. Januar 196040 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)
 berufen können, dürfen ihren universitären Medizinalberuf ohne Bewilligung selbstständig als Dienstleistungserbringerin oder Dienstleistungserbringer ausüben. Sie
-müssen sich gemäss dem Verfahren melden, das im Bundesgesetz vom 14. Dezember 201219 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen
+35
+36
+37
+38
+39
+40
+
+Eingefügt durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+SR 414.20
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+SR 0.142.112.681
+SR 0.632.31
+
+15
+
+811.11
+
+Medizinalpersonen
+
+müssen sich gemäss dem Verfahren melden, das im Bundesgesetz vom 14. Dezember 201241 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen
 von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen
 festgelegt ist. Die zuständige kantonale Behörde trägt die Meldung ins Register
-ein.20
+ein.42
 2 Inhaberinnen und Inhaber einer kantonalen Bewilligung dürfen ihren Medizinal-
 
 beruf während längstens 90 Tagen pro Kalenderjahr in einem anderen Kanton
 selbstständig ausüben, ohne eine Bewilligung dieses Kantons einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese
 Personen müssen sich bei der zuständigen kantonalen Stelle melden. Diese trägt die
-Meldung ins Register ein.21
-3 …22
+Meldung ins Register ein.43
+3 …44
 
 Art. 36
 
@@ -983,20 +1094,30 @@ vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfrei
 2 Wer den Arzt- oder den Chiropraktorenberuf selbstständig ausüben will, braucht
 
 zusätzlich einen eidgenössischen Weiterbildungstitel.
+3 Der Bundesrat sieht nach Anhörung der Medizinalberufekommission vor, dass
 
-17
-18
-19
-20
+Personen mit einem Diplom oder Weiterbildungstitel aus einem Staat, mit dem die
+Schweiz keinen Vertrag über die gegenseitige Anerkennung abgeschlossen hat,
+ihren Beruf selbstständig ausüben können, wenn ihr Diplom oder Weiterbildungstitel einem eidgenössischen Diplom oder Weiterbildungstitel gleichwertig ist. Voraussetzung ist, dass diese Personen:
 
-21
+41
+42
 
-22
+43
 
-14
+44
 
-SR 0.142.112.681
-SR 0.632.31
+16
+
+a.
+
+in einem akkreditierten Studien- oder Weiterbildungsgang lehren und ihren
+Beruf innerhalb des Spitals, in dem sie lehren, selbstständig ausüben; oder
+
+b.
+
+ihren Beruf in einem Gebiet mit nachgewiesener medizinischer Unterversorgung selbstständig ausüben.
+
 SR 935.01
 Fassung gemäss Art. 8 Ziff. 1 des BG vom 14. Dez. 2012 über die Meldepflicht und die
 Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und-erbringern
@@ -1011,23 +1132,9 @@ BBl 2012 4401).
 
 Medizinalberufegesetz
 
-811.11
-
-3 Der Bundesrat sieht nach Anhörung der Medizinalberufekommission vor, dass
-
-Personen mit einem Diplom oder Weiterbildungstitel aus einem Staat, mit dem die
-Schweiz keinen Vertrag über die gegenseitige Anerkennung abgeschlossen hat,
-ihren Beruf selbstständig ausüben können, wenn ihr Diplom oder Weiterbildungstitel einem eidgenössischen Diplom oder Weiterbildungstitel gleichwertig ist. Voraussetzung ist, dass diese Personen:
-a.
-
-in einem akkreditierten Studien- oder Weiterbildungsgang lehren und ihren
-Beruf innerhalb des Spitals, in dem sie lehren, selbstständig ausüben; oder
-
-b.
-
-ihren Beruf in einem Gebiet mit nachgewiesener medizinischer Unterversorgung selbstständig ausüben.
-
 Art. 37
+
+811.11
 
 Einschränkung der Bewilligung und Auflagen
 
@@ -1070,12 +1177,6 @@ d.
 
 Sie machen nur Werbung, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist.
 
-15
-
-811.11
-
-Medizinalpersonen
-
 e.
 
 Sie wahren bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe ausschliesslich die Interessen der Patientinnen und Patienten und
@@ -1094,6 +1195,12 @@ h.
 
 Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und
 des Umfanges der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen oder andere, gleichwertige Sicherheiten zu erbringen.
+
+17
+
+811.11
+
+Medizinalpersonen
 
 Art. 41
 
@@ -1150,14 +1257,7 @@ angeordnet werden.
 
 Aufsichtbehörde kann die Bewilligung zur Berufsausübung während des
 Disziplinarverfahrens einschränken, mit Auflagen versehen oder entziehen.
-
-16
-
-Medizinalberufegesetz
-
 Art. 44
-
-811.11
 
 Disziplinarverfahren in einem anderen Kanton
 
@@ -1175,7 +1275,13 @@ Wirkung des Verbots der selbstständigen Berufsausübung
 1 Ein Berufsausübungsverbot gilt auf dem gesamten Gebiet der Schweiz.
 2 Es setzt jede Bewilligung zur selbstständigen Berufsausübung ausser Kraft.
 
+18
+
+Medizinalberufegesetz
+
 Art. 46
+
+811.11
 
 Verjährung
 
@@ -1206,37 +1312,41 @@ Akkreditierungsinstanz
 1 Zuständig für die Akkreditierung von Studiengängen, die zu einem eidgenössi-
 
 schen Diplom führen, ist der Schweizerische Akkreditierungsrat nach Artikel 21
-HFKG23.24
+HFKG45.46
 2 Zuständig für die Akkreditierung von Weiterbildungsgängen, die zu einem eid-
 
 genössischen Weiterbildungstitel führen, ist das Departement.
-
-23
-24
-
-SR 414.20
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-
-17
-
-811.11
-
-Medizinalpersonen
-
-Art. 4825
+Art. 4847
 
 Akkreditierungsorgan
 
 1 Zuständig für die Prüfung der Akkreditierungsgesuche von universitären Hoch-
 
 schulen ist die Schweizerische Agentur für Akkreditierung und Qualitätssicherung
-nach Artikel 22 HFKG26 oder, auf Antrag der gesuchstellenden Institution an die
+nach Artikel 22 HFKG48 oder, auf Antrag der gesuchstellenden Institution an die
 Akkreditierungsinstanz, eine international anerkannte Akkreditierungsinstitution.
 2 Der Bundesrat bestimmt das Akkreditierungsorgan für die Prüfung von Akkreditie-
 
 rungsgesuchen der für einen Weiterbildungsgang verantwortlichen Institution. Er
 kann diese Aufgabe der Schweizerischen Agentur für Akkreditierung und Qualitätssicherung übertragen.
+
+45
+46
+47
+48
+
+SR 414.20
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+SR 414.20
+
+19
+
+811.11
+
+Medizinalpersonen
 
 2. Abschnitt: Medizinalberufekommission
 Art. 49
@@ -1261,22 +1371,14 @@ Aufgaben
 
 1 Die Medizinalberufekommission hat folgende Aufgaben und Kompetenzen:
 
-a.27 Sie berät das Akkreditierungsorgan, den Bundesrat, das Departement und
+a.49 Sie berät das Akkreditierungsorgan, den Bundesrat, das Departement und
 den Hochschulrat in Fragen der Aus- und der Weiterbildung.
 b.
 
 Sie nimmt Stellung zu Akkreditierungsanträgen im Bereich der Aus- und der
 Weiterbildung.
 
-c.28 Sie erstattet dem Departement und dem Hochschulrat regelmässig Bericht.
-
-25
-26
-27
-28
-
-18
-
+c.50 Sie erstattet dem Departement und dem Hochschulrat regelmässig Bericht.
 d.
 
 Sie entscheidet über die Anerkennung ausländischer Diplome und Weiterbildungstitel.
@@ -1285,19 +1387,7 @@ e.
 
 Sie überwacht die eidgenössischen Prüfungen.
 
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-SR 414.20
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
-vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-
-Medizinalberufegesetz
-
 f.
-
-811.11
 
 Sie kann den zuständigen Stellen Massnahmen zur Erhöhung der Qualität
 der Aus- oder der Weiterbildung vorschlagen.
@@ -1317,16 +1407,30 @@ Zuständigkeit, Zweck und Inhalt
 
 ten, der Qualitätssicherung, statistischen Zwecken, der Erstellung der medizinischen
 Demografie und der Information ausländischer Stellen. Das Register bezweckt
+49
+50
+
+20
+
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+Fassung gemäss Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes
+vom 30. Sept. 2011, in Kraft seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+
+Medizinalberufegesetz
+
+811.11
+
 im Übrigen, die für die Erteilung der Berufsausübungsbewilligung notwendigen
 Abläufe zu vereinfachen.
 3 Das Register enthält die Daten, die zur Erreichung des Zwecks nach Absatz 2
 
 benötigt werden. Dazu gehören auch besonders schützenswerte Personendaten im
-Sinne von Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 199229 über den
+Sinne von Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 199251 über den
 Datenschutz.
 4 Das Register muss insbesondere die Informationen enthalten, welche Kantone und
 
-Bundesorgane für den Vollzug des Bundesgesetzes vom 18. März 199430 über die
+Bundesorgane für den Vollzug des Bundesgesetzes vom 18. März 199452 über die
 Krankenversicherung benötigen.
 5 Der
 
@@ -1352,18 +1456,6 @@ Datenbekanntgabe
 im Register enthaltenen Daten werden durch ein Abrufverfahren bekannt
 gegeben.
 
-29
-30
-
-SR 235.1
-SR 832.10
-
-19
-
-811.11
-
-Medizinalpersonen
-
 2 Die Daten zu Disziplinarmassnahmen, zu aufgehobenen Einschränkungen sowie
 
 die Gründe für den Entzug beziehungsweise die Verweigerung der Bewilligung
@@ -1385,6 +1477,19 @@ Register entfernt.
 4 Alle Eintragungen zu einer Person werden aus dem Register entfernt, sobald diese
 
 das 80. Lebensjahr vollendet hat oder wenn eine Behörde deren Ableben meldet. Die
+
+51
+52
+
+SR 235.1
+SR 832.10
+
+21
+
+811.11
+
+Medizinalpersonen
+
 Daten können danach in anonymisierter Form für statistische Zwecke verwendet
 werden.
 
@@ -1395,8 +1500,9 @@ Art. 55
 Verfügungen der für Weiterbildungsgänge verantwortlichen
 Organisationen
 
-Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlassen
-Verfügungen nach dem Bundesgesetz vom 20. Dezember 196831 über das Verwaltungsverfahren über:
+1 Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlas-
+
+sen Verfügungen nach dem Bundesgesetz vom 20. Dezember 196853 über das Verwaltungsverfahren über:
 a.
 
 die Anrechenbarkeit von Weiterbildungsperioden;
@@ -1417,34 +1523,41 @@ e.
 
 die Anerkennung von Weiterbildungsstätten.
 
+2 Auf Antrag der Gesuchstellerin oder des Gesuchstellers erlassen sie eine Verfü-
+
+gung über die Zulassung zu einem akkreditierten Weiterbildungsgang.54
 Art. 56
 
 Modalitäten der Einsichtnahme in Prüfungsunterlagen
 
 Zur Sicherstellung der Geheimhaltung der Prüfungsfragen in Medizinalprüfungen
 kann die Herausgabe der Prüfungsunterlagen verweigert, die Herstellung von Kopien oder Abschriften verboten und die Dauer der Einsichtnahme beschränkt werden.
-
-31
-
-20
-
-SR 172.021
-
-Medizinalberufegesetz
-
-811.11
-
-Art. 5732
+Art. 5755
 
 2. Abschnitt: Strafbestimmungen
 Art. 58
 Mit Busse wird bestraft, wer:
 a.
 
+53
+54
+55
+
+22
+
 vorgibt, ein Diplom oder einen Weiterbildungstitel nach diesem Gesetz zu
 besitzen, ohne dieses oder diesen rechtmässig erworben zu haben;
+SR 172.021
+Eingefügt durch Ziff. I des BG vom 20. März 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5081; BBl 2013 6205).
+Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103;
+BBl 2009 4561).
+
+Medizinalberufegesetz
 
 b.
+
+811.11
 
 ohne die Aus- oder Weiterbildung nach diesem Gesetz erfolgreich abgeschlossen zu haben, eine Bezeichnung verwendet, die den Eindruck erweckt,
 er habe die betreffende Aus- oder Weiterbildung nach diesem Gesetz absolviert.
@@ -1464,21 +1577,7 @@ Der Bundesrat erlässt die Ausführungsvorschriften.
 
 2. Abschnitt: Aufhebung bisherigen Rechts
 Art. 61
-Das Bundesgesetz vom 19. Dezember 187733 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
-
-32
-
-33
-
-Aufgehoben durch Anhang Ziff. II 6 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103;
-BBl 2009 4561).
-[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88]
-
-21
-
-811.11
-
-Medizinalpersonen
+Das Bundesgesetz vom 19. Dezember 187756 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 62
@@ -1500,6 +1599,17 @@ Präsidentinnen und Präsidenten der Prüfungskommissionen übernommen.
 
 Jahren nach Inkrafttreten dieses Gesetzes statt. Die Prüfungen des ersten, zweiten,
 dritten und vierten Studienjahres, die während dieser Übergangszeit von den universitären Hochschulen durchgeführt werden, gelten als eidgenössische Prüfungen.
+
+56
+
+[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88]
+
+23
+
+811.11
+
+Medizinalpersonen
+
 5 Die erste eidgenössische Prüfung nach diesem Gesetz in Humanmedizin, Zahnme-
 
 dizin, Pharmazie oder Veterinärmedizin findet vier Jahre nach Inkrafttreten dieses
@@ -1537,12 +1647,6 @@ Eidgenössische Weiterbildungstitel
 1 Die Inhaberinnen und Inhaber eines eidgenössischen Diploms der Medizin, die am
 
 1. Juni 2002 im Besitz einer kantonalen Bewilligung zur selbstständigen Berufsausübung waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel selbstständig in der ganzen Schweiz auszuüben. Diejenigen, die vor
-22
-
-Medizinalberufegesetz
-
-811.11
-
 diesem Datum keinen Weiterbildungstitel erhalten hatten, erhalten einen ihrer praktischen und theoretischen Weiterbildung entsprechenden Titel.
 2 Der Bundesrat regelt die Einzelheiten.
 
@@ -1559,7 +1663,14 @@ Schweiz selbstständig auszuüben.
 
 Gebrauch, so regelt er gleichzeitig die Rechtsstellung derjenigen Personen, die den
 Beruf, welcher dem vorliegenden Gesetz neu unterstellt werden soll, bereits ausgeübt haben.
+
+24
+
+Medizinalberufegesetz
+
 Art. 67
+
+811.11
 
 Disziplinarmassnahmen
 
@@ -1576,17 +1687,17 @@ Art. 68
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:34 1. September 2007
+Datum des Inkrafttretens:57 1. September 2007
 Artikel 35, 51–54: 1. September 2008
 
-34
+57
 
 BRB vom 27. Juni 2007
 
-23
+25
 
 811.11
 
-24
+26
 
 Medizinalpersonen

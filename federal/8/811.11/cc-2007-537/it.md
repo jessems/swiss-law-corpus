@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Legge federale del 23 giugno 2006 sulle professioni mediche universitarie (Legge sulle professioni mediche, LPMed)"
 short: "LPMed"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni mediche universitarie
 811.11
 
 (Legge sulle professioni mediche, LPMed)
-del 23 giugno 2006 (Stato 1° gennaio 2015)
+del 23 giugno 2006 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 95 capoverso 1 della Costituzione federale1;
@@ -163,10 +163,9 @@ L sulle professioni mediche
 
 811.11
 
-d.
-
-assumere le proprie responsabilità nell’ambito della sanità e, dal profilo specificatamente professionale, nei confronti della collettività;
-
+d.3 assumere le proprie responsabilità nell’ambito della sanità, soprattutto nelle
+cure mediche di base e, sotto il profilo specificatamente professionale, nei
+confronti della società;
 e.
 
 svolgere mansioni organizzative e gestionali nel quadro della propria attività
@@ -204,6 +203,9 @@ Conoscenze, attitudini e capacità
 1 Chi ha concluso un ciclo di studio deve avere le seguenti conoscenze, attitudini e
 
 capacità:
+
+3
+
 a.
 
 disporre delle basi scientifiche necessarie a predisporre provvedimenti preventivi, diagnostici, terapeutici, palliativi e riabilitativi;
@@ -226,6 +228,15 @@ e.
 
 essere in grado di analizzare le informazioni mediche e i risultati della ricerca, di valutare criticamente le relative conclusioni e di applicarle nella propria attività professionale;
 
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+
+3
+
+811.11
+
+Professioni mediche
+
 f.
 
 saper trarre insegnamento dalla collaborazione interdisciplinare con i membri di altre professioni;
@@ -233,11 +244,6 @@ saper trarre insegnamento dalla collaborazione interdisciplinare con i membri di
 g.
 
 conoscere le basi legali del sistema svizzero di protezione sociale e del settore della sanità e saperle applicare nella propria attività professionale;
-3
-
-811.11
-
-Professioni mediche
 
 h.
 
@@ -256,8 +262,8 @@ Art. 7
 
 Sviluppo delle competenze sociali e della personalità
 
-I programmi di formazione favoriscono lo sviluppo delle competenze sociali e della
-personalità degli studenti in modo da poter affrontare le future esigenze professionali. In particolare, devono consentire agli studenti di:
+I cicli di studio favoriscono lo sviluppo delle competenze sociali e della personalità
+degli studenti in modo da poter affrontare le future esigenze professionali. In particolare, devono consentire agli studenti di:4
 a.
 
 riconoscere e rispettare i limiti dell’attività medica, come pure i propri punti
@@ -268,10 +274,7 @@ b.
 cogliere la dimensione etica della loro attività professionale e assumere le
 proprie responsabilità nei confronti dell’individuo, della società e dell’ambiente;
 
-c.
-
-imparare a rispettare, nell’ambito delle cure, il diritto di autodeterminazione
-dei pazienti.
+c.5 rispettare, nell’ambito delle cure, il diritto di autodeterminazione dei pazienti.
 
 Sezione 2: Obiettivi specifici della formazione
 Art. 8
@@ -279,6 +282,9 @@ Art. 8
 Medicina umana, odontoiatria e chiropratica
 
 Chi ha concluso gli studi di medicina umana, di odontoiatria o di chiropratica deve:
+
+4
+5
 
 4
 
@@ -294,11 +300,17 @@ b.
 padroneggiare, nel proprio campo professionale, la diagnosi e la cura delle
 turbe della salute e delle malattie frequenti o che necessitano di un trattamento urgente;
 
-c.
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
 
-essere capace di impiegare i medicamenti in modo professionale, ecologico
-ed economico;
+L sulle professioni mediche
 
+811.11
+
+c.6 essere in grado di utilizzare gli agenti terapeutici in modo professionale,
+economico ed ecologicamente sostenibile;
 d.
 
 riconoscere i quadri clinici rilevanti per i settori professionali affini e adattare il proprio modo di procedere alle problematiche superiori;
@@ -312,10 +324,6 @@ f.
 capire i problemi di salute nel loro insieme e saperne individuare in particolare i fattori e le ripercussioni di natura fisica, psichica, sociale, giuridica,
 economica, culturale ed ecologica, nonché tenerne conto nella soluzione dei
 problemi di salute a livello sia individuale sia collettivo;
-
-L sulle professioni mediche
-
-811.11
 
 g.
 
@@ -333,8 +341,16 @@ i.
 rispettare la dignità e l’autonomia dell’essere umano, conoscere i fondamenti
 dell’etica, avere dimestichezza con i problemi etici relativi al proprio campo
 professionale e, nella sua attività professionale e scientifica, lasciarsi guidare
-da principi etici volti al bene dell’essere umano.
+da principi etici volti al bene dell’essere umano;
 
+j.7
+
+avere adeguate conoscenze su metodi e approcci terapeutici della medicina
+complementare;
+
+k.8 avere dimestichezza con i compiti dei diversi professionisti della salute nelle
+cure mediche di base e conoscere l’importanza centrale e la funzione della
+medicina di famiglia.
 Art. 9
 
 Farmacia
@@ -348,10 +364,28 @@ b.
 
 capire le interazioni tra i medicamenti e il loro ambiente;
 
-c.
+c.9 disporre di conoscenze approfondite sull’impiego, gli effetti, l’applicazione
+e i rischi legati ai medicamenti e ai dispositivi medici importanti per la sua
+professione;
+6
+7
+8
+9
 
-disporre di conoscenze approfondite sull’impiego, gli effetti, l’applicazione
-e i rischi legati ai medicamenti e ai dispositivi medici importanti;
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+
+5
+
+811.11
+
+Professioni mediche
 
 d.
 
@@ -363,21 +397,34 @@ e.
 essere in grado di prestare consulenza farmaceutica ai membri di altre professioni sanitarie e contribuire con loro a consigliare i pazienti su questioni
 sanitarie;
 
-f.
-
-assumere compiti finalizzati alla promozione e alla salvaguardia della salute
-come pure alla prevenzione delle malattie;
-
+f.10 assumere compiti finalizzati alla promozione e alla salvaguardia della salute
+come pure alla prevenzione delle malattie e acquisire le relative competenze,
+in particolare nel campo delle vaccinazioni;
 g.
 
 rispettare la dignità e l’autonomia dell’essere umano, conoscere i fondamenti
-dell’etica, avere dimestichezza con le problematiche etiche in campo medico, in particolare con la terapia medicamentosa e, nella propria attività professionale e scientifica, lasciarsi guidare da principi etici volti al bene dell’essere umano.
+dell’etica, avere dimestichezza con le problematiche etiche in campo medico, in particolare con la terapia medicamentosa e, nella propria attività professionale e scientifica, lasciarsi guidare da principi etici volti al bene dell’essere umano;
 
+h.11 avere dimestichezza con i compiti dei diversi professionisti della salute nelle
+cure mediche di base;
+i.12 conoscere e capire segnatamente i principi e i fondamenti professionali relativi alla preparazione, alla dispensazione, allo smercio, alla documentazione
+e all’eliminazione di medicamenti della medicina complementare, nonché le
+corrispondenti prescrizioni legali;
+j.13 avere conoscenze di base adeguate concernenti la diagnosi e la cura delle
+turbe della salute e delle malattie frequenti.
 Art. 10
 
 Veterinaria
 
 Chi ha concluso gli studi di veterinaria deve:
+
+10
+11
+12
+13
+
+6
+
 a.
 
 conoscere le strutture e i meccanismi funzionali di base dell’organismo animale rilevanti ai fini dell’esercizio della professione, dal livello molecolare
@@ -388,18 +435,24 @@ b.
 
 avere conoscenze di base concernenti il comportamento di animali sani e
 malati, come pure le loro esigenze in materia di detenzione, foraggiamento e
-
-5
-
-811.11
-
-Professioni mediche
-
 trattamento e sapere come le carenze si ripercuotono sul benessere e sul rendimento dell’animale;
+
 c.
 
 padroneggiare, nel proprio campo professionale, la diagnosi e la cura delle
 turbe della salute e delle malattie frequenti o che necessitano di un trattamento urgente;
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+
+L sulle professioni mediche
+
+811.11
 
 d.
 
@@ -423,8 +476,10 @@ essere in grado di riassumere e comunicare i reperti e la loro interpretazione;
 h.
 
 rispettare la dignità della creatura, conoscere i rapporti di tensione fra le
-diverse esigenze dell’animale, dell’essere umano, della società e dell’ambiente ed essere disposto e in grado di applicare il proprio sapere con responsabilità.
+diverse esigenze dell’animale, dell’essere umano, della società e dell’ambiente ed essere disposto e in grado di applicare il proprio sapere con responsabilità;
 
+i.14 avere adeguate conoscenze su metodi e approcci terapeutici della medicina
+complementare.
 Art. 11
 
 Obiettivi per altre professioni mediche
@@ -455,16 +510,20 @@ legge.
 cui all’articolo 2, è ammesso all’esame federale chi:
 a.
 
-6
+14
 
 può far valere un determinato numero di punti di credito formativo ottenuti
 frequentando un ciclo di studio di una scuola universitaria svizzera accreditata conformemente alla presente legge; e
 
-L sulle professioni mediche
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
 
-b.
+7
 
 811.11
+b.
+
+Professioni mediche
 
 ha concluso in una scuola universitaria estera un ciclo di studio che figura
 nell’elenco stabilito dal Dipartimento federale dell’interno (Dipartimento)
@@ -472,7 +531,7 @@ nell’elenco stabilito dal Dipartimento federale dell’interno (Dipartimento)
 
 3 Dopo aver consultato la Commissione delle professioni mediche e il Consiglio
 delle scuole universitarie, il Consiglio federale determina il numero di punti di
-credito formativo di cui al capoverso 2 lettera a.3
+credito formativo di cui al capoverso 2 lettera a.15
 
 Art. 13
 
@@ -531,18 +590,19 @@ federale.
 
 che stabilisce le condizioni per l’ottenimento del diploma federale.
 
-3
+15
+
+8
 
 Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
 e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
 (RU 2014 4103; FF 2009 3925).
 
-7
+L sulle professioni mediche
 
-811.11
 Art. 16
 
-Professioni mediche
+811.11
 
 Competenza delle scuole universitarie
 
@@ -586,19 +646,44 @@ e.
 prendere provvedimenti atti a tutelare e promuovere la salute, come pure a
 prevenire turbe della salute;
 
-f.
-
-impiegare economicamente i mezzi a disposizione;
-
+f.16 impiegare in modo efficace, opportuno ed economico i mezzi a disposizione;
 g.
 
 collaborare con i colleghi in Svizzera e all’estero, con i membri di altre professioni sanitarie e con le competenti autorità sanitarie;
 
 h.
 
-aggiornarsi nel corso dell’intera durata della propria attività professionale.
+aggiornarsi nel corso dell’intera durata della propria attività professionale;
 
+i.17
+
+capire i compiti dei diversi professionisti della salute e le loro interazioni
+nelle cure mediche di base, compresa la funzione centrale della medicina di
+famiglia, e adempiere i propri compiti in questo ambito conformemente alla
+specificità della propria professione.
+
+3 I medici attivi nel campo della medicina umana che dispensano cure mediche di
+
+base devono acquisire le loro conoscenze, attitudini e capacità specifiche al settore
+della medicina di famiglia durante il perfezionamento in tale settore, in parte sotto
+forma di assistenza in uno studio medico.18
+16
+17
+18
+
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+Introdotta dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+
+9
+
+811.11
 Art. 18
+
+Professioni mediche
 
 Durata
 
@@ -613,12 +698,6 @@ relativi alle professioni mediche universitarie. Anziché stabilirne la durata, 
 determinare l’entità del perfezionamento; in particolare può fissare il numero di
 punti di credito di perfezionamento richiesti.
 
-8
-
-L sulle professioni mediche
-
-811.11
-
 Sezione 2: Ammissione
 Art. 19
 1 Può seguire un ciclo di perfezionamento accreditato chi è titolare di un diploma
@@ -631,8 +710,8 @@ al perfezionamento non dev’essere subordinato all’appartenenza a
 un’associazione professionale.
 
 Sezione 3:
-Rilascio di titoli di perfezionamento e riconoscimento di titoli
-di perfezionamento esteri
+Rilascio di titoli di perfezionamento e riconoscimento di titoli di
+perfezionamento esteri
 Art. 20
 
 Rilascio di titoli di perfezionamento
@@ -654,15 +733,17 @@ del titolo federale di perfezionamento corrispondente.
 3 Il riconoscimento dei titoli di perfezionamento esteri è di competenza della Com-
 
 missione delle professioni mediche.
-4 Qualora non riconosca il titolo di perfezionamento estero, la Commissione delle
+4 ...19
+19
 
-professioni mediche, sentite le organizzazioni responsabili del perfezionamento, stabilisce le condizioni per l’ottenimento del corrispondente titolo federale di perfezionamento.
+10
 
-9
+Abrogato dal n. I della L del 20 mar. 2015, con effetto dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+
+L sulle professioni mediche
 
 811.11
-
-Professioni mediche
 
 Capitolo 5:
 Accreditamento di cicli di formazione e di perfezionamento
@@ -685,21 +766,21 @@ Obbligo d’accreditamento
 
 1 I cicli di studio finalizzati all’ottenimento di un diploma federale devono essere
 
-accreditati conformemente alla legge federale del 30 settembre 20114 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) e alla presente
+accreditati conformemente alla legge federale del 30 settembre 201120 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) e alla presente
 legge. Si svolge una sola procedura di accreditamento. Essa è retta dall’articolo 32
-LPSU.5
+LPSU.21
 2 I cicli di perfezionamento finalizzati all’ottenimento di un titolo federale di per-
 
 fezionamento devono essere accreditati conformemente alla presente legge.
 
 Sezione 2: Criteri di accreditamento
-Art. 246
+Art. 2422
 
 Cicli di studio
 
 1 Un ciclo di studio finalizzato all’ottenimento di un diploma federale è accreditato
 
-se risponde, oltre che alle condizioni di cui all’articolo 31 LPSU7, ai criteri
+se risponde, oltre che alle condizioni di cui all’articolo 31 LPSU23, ai criteri
 seguenti:
 a.
 
@@ -714,14 +795,12 @@ abilita gli studenti a seguire un perfezionamento.
 3 Il Consiglio federale può stabilire criteri di accreditamento speciali concernenti
 
 l’impostazione dei cicli di studio e il sistema di valutazione degli studenti, se ciò è
-4
-5
+20
+21
 
-6
+22
 
-7
-
-10
+23
 
 RS 414.20
 Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
@@ -732,9 +811,11 @@ e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2
 (RU 2014 4103; FF 2009 3925).
 RS 414.20
 
-L sulle professioni mediche
+11
 
 811.11
+
+Professioni mediche
 
 indispensabile per la preparazione all’esame federale. Sente dapprima il Consiglio
 delle scuole universitarie.
@@ -794,20 +875,20 @@ il criterio di accreditamento di cui al capoverso 1 lettera b.
 
 sabile per tutti i cicli di perfezionamento previsti.
 
-11
+12
+
+L sulle professioni mediche
 
 811.11
 
-Professioni mediche
-
-Sezione 3: Procedura di accreditamento per i cicli di perfezionamento8
+Sezione 3: Procedura di accreditamento per i cicli di perfezionamento24
 Art. 26
 
 Domanda e autovalutazione
 
 1 L’organizzazione responsabile di un ciclo di perfezionamento presenta la domanda
 
-di accreditamento all’istanza di accreditamento (art. 47 cpv. 2).9
+di accreditamento all’istanza di accreditamento (art. 47 cpv. 2).25
 2 La domanda dev’essere corredata di un rapporto atto a dimostrare che i criteri di
 
 accreditamento sono soddisfatti.
@@ -817,15 +898,14 @@ Valutazione esterna
 
 1 L’organo di accreditamento (art. 48 cpv. 2) istituisce commissioni peritali incari-
 
-cate di verificare i cicli di perfezionamento.10
+cate di verificare i cicli di perfezionamento.26
 2 Le commissioni peritali sono composte di specialisti svizzeri ed esteri riconosciuti.
 3 Esse completano con indagini proprie il rapporto di autovalutazione dei richiedenti.
 4 Esse sottopongono all’organo di accreditamento una proposta di accreditamento
 
 motivata.
-5 L’organo di accreditamento può, dopo aver consultato la Commissione delle pro-
+5 L’organo di accreditamento può:27
 
-fessioni mediche:
 a.
 
 rinviare la proposta di accreditamento alla commissione peritale per ulteriore
@@ -846,41 +926,48 @@ Decisione di accreditamento
 missione delle professioni mediche.
 2 Essa può vincolare l’accreditamento a oneri.
 
-Art. 29
+24
+
+25
+
+26
+
+27
+
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+
+13
+
+811.11
+Art. 2928
+
+Professioni mediche
 
 Periodo di validità
 
-L’accreditamento è valido per sette anni al massimo.
+1 Il periodo di validità dell’accreditamento dei cicli di studio è disciplinato dalla
 
-8
-
-9
-
-10
-
-12
-
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-
-L sulle professioni mediche
+legge federale del 30 settembre 201129 sulla promozione e sul coordinamento del
+settore universitario svizzero.
+2 L’accreditamento dei cicli di perfezionamento è valido per sette anni al massimo.
 
 Art. 30
-
-811.11
 
 Oneri e revoca
 
 1 Se l’accreditamento è vincolato a oneri, l’organizzazione responsabile del ciclo di
 
-perfezionamento deve dimostrare, entro il termine stabilito nella decisione di accreditamento, che gli oneri sono adempiuti.11
+perfezionamento deve dimostrare, entro il termine stabilito nella decisione di accreditamento, che gli oneri sono adempiuti.30
 2 In
 
 caso di adempimento parziale degli oneri, l’istanza di accreditamento può
@@ -889,60 +976,61 @@ imporre nuovi oneri.
 3 Se gli oneri non sono adempiuti e l’inadempienza pregiudica gravemente il rispetto
 
 dei criteri di accreditamento, l’istanza di accreditamento può revocare l’accreditamento su proposta dell’organo di accreditamento.
-Art. 3112
+Art. 3131
 
 Modifica di un ciclo di perfezionamento accreditato
 
-1 Ogni modifica sostanziale del contenuto o dell’impostazione di un ciclo di perfe-
+1 Ogni modifica materiale di un ciclo di perfezionamento accreditato deve essere
 
-zionamento accreditato deve essere comunicata all’istanza di accreditamento.
+comunicata all’istanza di accreditamento.32
 2 Se la modifica è contraria ai criteri di accreditamento, l’istanza di accreditamento
 
 può imporre oneri.
+Art. 31a33
 
-Sezione 3a: Finanziamento dell’accreditamento13
-Art. 32
+Obbligo di informazione
 
-... 14
+Su richiesta, le organizzazioni responsabili del perfezionamento forniscono gratuitamente all’istanza di accreditamento tutte le informazioni, i rapporti e i documenti
+di cui necessita per svolgere i compiti di vigilanza.
 
-1 Le spese di accreditamento dei cicli di studio sono finanziate conformemente
+28
+29
+30
 
-all’articolo 35 LPSU15.16
-2 L’accreditamento dei cicli di perfezionamento è finanziato mediante emolumenti.
+31
 
-11
-
-12
-
-13
+32
+33
 
 14
 
-15
-16
-
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Introdotto dal n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
-coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Abrogata dal n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
-coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
 RS 414.20
 Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
 e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
 (RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5081; FF 2013 5363).
+Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
 
-13
+L sulle professioni mediche
 
 811.11
 
-Professioni mediche
+Sezione 3a: Finanziamento dell’accreditamento34
+Art. 32
+
+... 35
+
+1 Le spese di accreditamento dei cicli di studio sono finanziate conformemente
+
+all’articolo 35 LPSU36.37
+2 L’accreditamento dei cicli di perfezionamento è finanziato mediante emolumenti.
 
 Sezione 4: Elenco dei cicli di studio esteri riconosciuti
 Art. 33
@@ -972,44 +1060,53 @@ Obbligo di annunciarsi
 1I
 
 titolari di qualifiche professionali acquisite all’estero che possono avvalersi
-dell’allegato III dell’Accordo del 21 giugno 199917 tra la Confederazione Svizzera,
+dell’allegato III dell’Accordo del 21 giugno 199938 tra la Confederazione Svizzera,
 da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
-circolazione delle persone o dell’allegato K della Convenzione del 4 gennaio 196018
+circolazione delle persone o dell’allegato K della Convenzione del 4 gennaio 196039
 istitutiva dell’Associazione europea di libero scambio (AELS), possono esercitare
+
+34
+
+35
+
+36
+37
+
+38
+39
+
+Introdotto dal n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
+coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Abrogata dal n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
+coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+RS 414.20
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+RS 0.142.112.681
+RS 0.632.31
+
+15
+
+811.11
+
+Professioni mediche
+
 liberamente, senza autorizzazione, la loro professione medica universitaria in qualità
 di prestatori di servizi. Devono annunciarsi seguendo la procedura prevista dalla
-legge federale del 14 dicembre 201219 sull’obbligo di dichiarazione e sulla verifica
+legge federale del 14 dicembre 201240 sull’obbligo di dichiarazione e sulla verifica
 delle qualifiche professionali dei prestatori di servizi in professioni regolamentate.
-L’autorità cantonale competente iscrive l’annuncio nel registro.20
+L’autorità cantonale competente iscrive l’annuncio nel registro.41
 2 I titolari di un’autorizzazione cantonale possono esercitare liberamente la propria
 
 professione medica in un altro Cantone durante un periodo non superiore a 90 giorni
 per anno civile, senza essere tenuti a chiedere un’autorizzazione di tale Cantone. Le
 restrizioni e gli oneri legati alla loro autorizzazione si applicano pure a tale attività.
 Queste persone devono annunciarsi presso l’autorità cantonale competente.
-Quest’ultima iscrive l’annuncio nel registro.21
-17
-18
-19
-20
-
-21
-
-14
-
-RS 0.142.112.681
-RS 0.632.31
-RS 935.01
-Nuovo testo giusta l’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
-Per. introdotto dall’art. 8 n. 1 della LF del 14 dic. 2012sull’obbligo di dichiarazione e
-sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
-
-L sulle professioni mediche
-
-811.11
-
-3 ...22
+Quest’ultima iscrive l’annuncio nel registro.42
+3 ...43
 
 Art. 36
 
@@ -1036,6 +1133,16 @@ federale prevede che le persone titolari di un diploma o di un titolo di perfezi
 sul riconoscimento reciproco possano esercitare liberamente la professione se il loro
 diploma o il loro titolo di perfezionamento equivale a un diploma federale o a un
 titolo federale di perfezionamento. La condizione è che tali persone:
+
+40
+41
+
+42
+
+43
+
+16
+
 a.
 
 insegnino nell’ambito di un ciclo di studio o di perfezionamento accreditato
@@ -1046,7 +1153,19 @@ b.
 esercitino liberamente la professione in una regione di cui è provata la
 copertura insufficiente in materia di assistenza medica.
 
+RS 935.01
+Nuovo testo giusta l’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e
+sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
+Per. introdotto dall’art. 8 n. 1 della LF del 14 dic. 2012sull’obbligo di dichiarazione e
+sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
+Abrogato dall’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla
+verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con effeto dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
+
+L sulle professioni mediche
+
 Art. 37
+
+811.11
 
 Restrizioni dell’autorizzazione e oneri
 
@@ -1063,18 +1182,6 @@ Designazione della professione
 
 Dopo aver consultato la Commissione delle professioni mediche, il Consiglio federale disciplina le modalità di utilizzazione dei diplomi federali e dei titoli federali di
 perfezionamento nella designazione della professione.
-
-22
-
-Abrogato dall’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla
-verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con effeto dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
-
-15
-
-811.11
-
-Professioni mediche
-
 Art. 40
 
 Obblighi professionali
@@ -1124,6 +1231,13 @@ Autorità cantonale di vigilanza
 1 Ogni Cantone designa un’autorità incaricata di vigilare sulle persone che eserci-
 
 tano liberamente una professione medica universitaria sul territorio cantonale.
+
+17
+
+811.11
+
+Professioni mediche
+
 2 Tale autorità di vigilanza prende le misure necessarie a fare osservare gli obblighi
 
 professionali.
@@ -1142,9 +1256,6 @@ Misure disciplinari
 
 legge o delle sue disposizioni d’esecuzione, l’autorità di vigilanza può ordinare le
 seguenti misure disciplinari:
-
-16
-
 a.
 
 un avvertimento;
@@ -1156,10 +1267,6 @@ un ammonimento;
 c.
 
 una multa fino a 20 000 franchi;
-
-L sulle professioni mediche
-
-811.11
 
 d.
 
@@ -1198,7 +1305,13 @@ Effetti del divieto di libero esercizio della professione
 zero.
 2 Esso invalida ogni autorizzazione al libero esercizio della professione.
 
+18
+
+L sulle professioni mediche
+
 Art. 46
+
+811.11
 
 Prescrizione
 
@@ -1218,12 +1331,6 @@ termine di prescrizione più lungo previsto dal diritto penale.
 
 scrizione qualora si tratti di valutare i rischi per la salute pubblica dovuti a una persona oggetto di un procedimento disciplinare.
 
-17
-
-811.11
-
-Professioni mediche
-
 Capitolo 7: Organizzazione
 Sezione 1: Accreditamento
 Art. 47
@@ -1232,23 +1339,45 @@ Istanza di accreditamento
 
 1 L’accreditamento di cicli di studio finalizzati all’ottenimento di un diploma federa-
 
-le compete al Consiglio svizzero di accreditamento di cui all’articolo 21 LPSU23.24
+le compete al Consiglio svizzero di accreditamento di cui all’articolo 21 LPSU44.45
 2 L’istanza competente per l’accreditamento di cicli di perfezionamento finalizzati
 
 all’ottenimento di un titolo federale di perfezionamento è il Dipartimento.
-Art. 4825
+Art. 4846
 
 Organo di accreditamento
 
 1 Competente per l’esame delle domande di accreditamento presentate da scuole
 
 universitarie è l’Agenzia svizzera di accreditamento e garanzia della qualità di cui
-all’articolo 22 LPSU26 o, su proposta del richiedente rivolta all’istanza di accreditamento, un’istituzione di accreditamento internazionalmente riconosciuta.
+all’articolo 22 LPSU47 o, su proposta del richiedente rivolta all’istanza di accreditamento, un’istituzione di accreditamento internazionalmente riconosciuta.
 2 Il Consiglio federale designa l’organo incaricato di esaminare le domande di ac-
 
 creditamento presentate dall’istituto responsabile di un ciclo di perfezionamento.
 Può delegare tale compito all’Agenzia svizzera di accreditamento e garanzia della
 qualità.
+
+44
+45
+
+46
+
+47
+
+RS 414.20
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+RS 414.20
+
+19
+
+811.11
+
+Professioni mediche
 
 Sezione 2: Commissione delle professioni mediche
 Art. 49
@@ -1267,44 +1396,21 @@ sezioni «Formazione» e «Perfezionamento». Dispone inoltre di un segretariato
 4 Essa emana un regolamento interno; vi disciplina in particolare la procedura per le
 
 sue decisioni. Il regolamento dev’essere sottoposto per approvazione al Dipartimento.
-
-23
-24
-
-25
-
-26
-
-18
-
-RS 414.20
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-RS 414.20
-
-L sulle professioni mediche
-
 Art. 50
-
-811.11
 
 Compiti
 
 1 La Commissione delle professioni mediche ha le seguenti attribuzioni e compe-
 
 tenze:
-a.27 prestare consulenza all’organo di accreditamento, al Consiglio federale, al
+a.48 prestare consulenza all’organo di accreditamento, al Consiglio federale, al
 Dipartimento e al Consiglio delle scuole universitarie in materia di formazione e perfezionamento;
 b.
 
 formulare il suo parere in merito a proposte di accreditamento nei settori
 della formazione e del perfezionamento;
 
-c.28 rendere conto regolarmente al Dipartimento e al Consiglio delle scuole universitarie;
+c.49 rendere conto regolarmente al Dipartimento e al Consiglio delle scuole universitarie;
 d.
 
 decidere in merito al riconoscimento di diplomi e titoli di perfezionamento
@@ -1322,6 +1428,23 @@ proporre agli enti competenti misure atte a migliorare la qualità della formazi
 
 mento dei suoi compiti.
 
+48
+
+49
+
+20
+
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
+e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+
+L sulle professioni mediche
+
+811.11
+
 Sezione 3: Registro
 Art. 51
 
@@ -1335,34 +1458,11 @@ fornire dati statistici, di allestire la demografia medica e d’informare i ser
 3 Il registro contiene i dati necessari a raggiungere lo scopo di cui al capoverso 2. Vi
 
 rientrano anche dati personali degni di particolare protezione ai sensi dell’articolo 3
-lettera c della legge federale del 19 giugno 199229 sulla protezione dei dati.
+lettera c della legge federale del 19 giugno 199250 sulla protezione dei dati.
 4 Il registro deve inoltre contenere in particolare le informazioni di cui i Cantoni e
 
 gli organi federali abbisognano per l’esecuzione della legge federale del 18 marzo
-199430 sull’assicurazione malattie.
-
-27
-
-28
-
-29
-30
-
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione
-e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-RS 235.1
-RS 832.10
-
-19
-
-811.11
-
-Professioni mediche
-
+199451 sull’assicurazione malattie.
 5 Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel
 
 registro e sulle relative modalità di trattamento.
@@ -1397,6 +1497,19 @@ menzione «cancellato» cinque anni dopo essere stati pronunciati.
 2 Il divieto temporaneo di libero esercizio della professione è annullato nel registro
 
 con la menzione «cancellato» dieci anni dopo la sua soppressione.
+
+50
+51
+
+RS 235.1
+RS 832.10
+
+21
+
+811.11
+
+Professioni mediche
+
 3 L’iscrizione di restrizioni è eliminata nel registro cinque anni dopo la loro soppres-
 
 sione.
@@ -1412,18 +1525,13 @@ Art. 55
 Decisioni delle organizzazioni responsabili di cicli
 di perfezionamento
 
-Le organizzazioni responsabili di cicli di perfezionamento accreditati emettono
-decisioni formali secondo la legge federale del 20 dicembre 196831 sulla procedura
+1 Le organizzazioni responsabili di cicli di perfezionamento accreditati emettono
+decisioni formali secondo la legge federale del 20 dicembre 196852 sulla procedura
 amministrativa in merito:
-a.
-31
 
-20
+a.
 
 alla computabilità di periodi di perfezionamento;
-RS 172.021
-
-L sulle professioni mediche
 
 b.
 
@@ -1441,16 +1549,34 @@ e.
 
 al riconoscimento di centri di perfezionamento.
 
-Art. 56
+2 Su domanda del richiedente, emanano una decisione formale sull’ammissione a un
 
-811.11
+ciclo di perfezionamento accreditato.53
+Art. 56
 
 Modalità di consultazione dei documenti d’esame
 
 Per garantire la segretezza delle domande degli esami medici, può essere rifiutata la
 consegna dei documenti d’esame, vietata la copiatura o riproduzione di esemplari e
 limitata la durata della consultazione.
-Art. 5732
+Art. 5754
+
+52
+53
+54
+
+22
+
+RS 172.021
+Introdotto dal n. I della L del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 5081;
+FF 2013 5363).
+Abrogato dal n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
+coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
+
+L sulle professioni mediche
+
+811.11
 
 Sezione 2: Disposizioni penali
 Art. 58
@@ -1481,21 +1607,9 @@ Esecuzione
 
 Il Consiglio federale emana le prescrizioni esecutive.
 
-32
-
-Abrogato dal n. II 6 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
-coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
-(RU 2014 4103; FF 2009 3925).
-
-21
-
-811.11
-
-Professioni mediche
-
 Sezione 2: Diritto previgente, abrogazione
 Art. 61
-La legge federale del 19 dicembre 187733 sulla libera circolazione del personale
+La legge federale del 19 dicembre 187755 sulla libera circolazione del personale
 medico è abrogata.
 
 Sezione 3: Disposizioni transitorie
@@ -1511,6 +1625,17 @@ anno al più tardi due anni dopo l’entrata in vigore della presente legge.
 
 trata in vigore della presente legge. Tali regolamenti si applicano agli studenti che
 frequentano i nuovi cicli di studio.
+
+55
+
+[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88]
+
+23
+
+811.11
+
+Professioni mediche
+
 3 I compiti del Comitato direttore ai sensi del diritto anteriore sono assunti dalla
 
 Commissione delle professioni mediche; quelli dei presidenti locali, dai presidenti
@@ -1537,17 +1662,7 @@ sente legge, erano già finalizzati al conseguimento di un diploma federale in u
 professione medica sono considerati accreditati.
 2 Tale accreditamento vale per cinque anni.
 
-33
-
-22
-
-[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88]
-
-L sulle professioni mediche
-
 Art. 64
-
-811.11
 
 Accreditamento di cicli di perfezionamento dopo l’entrata in vigore
 della presente legge
@@ -1580,6 +1695,12 @@ Chiropratici
 
 possesso di un’autorizzazione cantonale al libero esercizio della professione di chiropratico rimangono autorizzate a esercitare liberamente la professione su tutto il
 territorio svizzero senza titolo federale di perfezionamento o diploma federale.
+24
+
+L sulle professioni mediche
+
+811.11
+
 2 Qualora faccia uso della competenza attribuitagli nell’articolo 2 capoverso 2, il
 
 Consiglio federale disciplinerà anche lo statuto delle persone che hanno già esercitato la professione che entra a far parte delle professioni sottoposte alla presente
@@ -1596,22 +1717,22 @@ prima dell’entrata in vigore della presente legge.
 di una violazione degli obblighi professionali di cui all’articolo 40 lettera a verificatasi prima dell’entrata in vigore della presente legge può essere pronunciato se
 motivi di tutela della salute pubblica lo richiedono assolutamente.
 
-23
-
-811.11
-
 Sezione 4: Referendum ed entrata in vigore
 Art. 68
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:34 1° settembre 2007
+Data dell’entrata in vigore:56 1° settembre 2007
 Gli articoli 35 e 51–54 entrano in vigore il 1° settembre 2008
 
-34
-
-24
+56
 
 DCF del 27 giu. 2007.
+
+25
+
+811.11
+
+26
 
 Professioni mediche
