@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/768"
 title: "Ordonnance du DFI du 25 novembre 2013 sur l'étendue et l'accréditation des filières de formation postgrade des professions de la psychologie (AccredO-LPsy)"
 short: "AccredO-LPsy"
 lang: "fr"
-version: "2015-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150602-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur l’étendue et l’accréditation des filières de formation
 postgrade des professions de la psychologie
 (AccredO-LPsy)
-du 25 novembre 2013 (Etat le 2 juin 2015)
+du 25 novembre 2013 (Etat le 1er janvier 2016)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 2 et 5, al. 1 et 2, de l’ordonnance du 15 mars 2013 sur les professions
@@ -59,10 +59,9 @@ pour le domaine de la psychologie des enfants et des adolescents: à
 l’annexe 2;
 
 c.3 pour le domaine de la psychologie de la santé: à l’annexe 3;
-d.4 pour le domaine de la neuropsychologie: à l’annexe 4.
-2 Les standards de qualité servent à vérifier si le contenu, la structure et les procé-
+d.4 pour le domaine de la neuropsychologie: à l’annexe 4;
+e.5 pour le domaine de la psychologie clinique: à l’annexe 5.
 
-dures inhérents à la filière de formation postgrade permettent d’atteindre les objectifs fixés à l’art. 5 LPsy5.
 RO 2013 4319
 1
 RS 935.811
@@ -75,14 +74,19 @@ Introduite par le ch. I de l’O du DFI du 22 avr. 2015, en vigueur depuis le 1e
 Introduite par le ch. I de l’O du DFI du 22 avr. 2015, en vigueur depuis le 1er juin 2015
 (RO 2015 1267).
 5
-RS 935.81
+Introduite par le ch. I de l’O du DFI du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5827).
 
 1
 
 935.811.1
-Art. 3
 
 Services
+
+2 Les standards de qualité servent à vérifier si le contenu, la structure et les procé-
+
+dures inhérents à la filière de formation postgrade permettent d’atteindre les objectifs fixés à l’art. 5 LPsy6.
+Art. 3
 
 Lieu et délai du dépôt de la demande d’accréditation
 
@@ -103,7 +107,7 @@ Traitement des demandes
 
 1 L’OFSP vérifie que les demandes d’accréditation sont complètes conformément à
 
-l’art. 14, al. 2, LPsy6.
+l’art. 14, al. 2, LPsy7.
 2 Si
 
 la demande d’accréditation est complète, l’OFSP transmet la demande à
@@ -113,7 +117,7 @@ Art. 5
 Publication des décisions d’accréditation
 
 L’instance d’accréditation publie en ligne la liste des filières de formation postgrade
-accréditées7.
+accréditées8.
 Art. 6
 
 Evaluation de la procédure d’accréditation
@@ -132,9 +136,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 6
 7
+8
 
 2
 
+RS 935.81
 RS 935.81
 www.bag.admin.ch>thèmes>professions de la santé>accréditation des professions de la
 santé>formation postgrade professions de la psychologie
@@ -147,14 +153,14 @@ des professions de la psychologie. O du DFI
 Annexe 1
 (art. 2, al. 1, let. a)
 
-Etendue de la formation postgrade et standards de qualité
-pour l’accréditation dans le domaine de la psychothérapie
+Etendue de la formation postgrade et standards de qualité pour
+l’accréditation dans le domaine de la psychothérapie
 A. Etendue de la formation postgrade
 La formation postgrade en psychothérapie doit être composée des éléments suivants:
 a.
 
 connaissances et savoir-faire:
-500 unités8 au minimum;
+500 unités9 au minimum;
 
 b.
 
@@ -171,7 +177,7 @@ d’expérience thérapeutique personnelle, en fonction de l’orientation de
 la filière de formation postgrade,
 5. pratique clinique: deux ans à 100 % au minimum, dans une institution
 psychosociale, dont un an au moins dans une institution ambulatoire ou
-stationnaire de soins psychothérapeutiques-psychiatriques9.
+stationnaire de soins psychothérapeutiques-psychiatriques10.
 
 B. Standards de qualité pour l’accréditation
 Principe:
@@ -181,8 +187,8 @@ propre responsabilité.
 Les standards de qualité servent à vérifier si le contenu, la structure et les procédures
 inhérents à la filière de formation postgrade permettent d’atteindre ce but.
 
-8
 9
+10
 
 1 unité correspond à 45 minutes au minimum.
 En cas de travail à temps partiel la durée se prolonge en conséquence.
@@ -218,7 +224,7 @@ Objectifs de la filière de formation postgrade
 
 1.2.1
 
-Les différents objectifs d’apprentissage sont formulés et publiés. Leur contribution au but de la formation postgrade est précisée. Ils reprennent les objectifs de la formation postgrade fixés à l’art. 5 LPsy10.
+Les différents objectifs d’apprentissage sont formulés et publiés. Leur contribution au but de la formation postgrade est précisée. Ils reprennent les objectifs de la formation postgrade fixés à l’art. 5 LPsy11.
 
 1.2.2
 
@@ -275,7 +281,7 @@ L’équipement technique dans les établissements de formation postgrade est
 adapté aux exigences actuelles. Il permet le recours à différentes formes
 d’enseignement et d’apprentissage.
 
-10
+11
 
 4
 
@@ -527,22 +533,22 @@ Annexe 2
 (art. 2, al. 1, let. b)
 
 Etendue de la formation postgrade et standards de qualité
-pour l’accréditation dans le domaine de la psychologie
-des enfants et des adolescents
+pour l’accréditation dans le domaine de la psychologie des
+enfants et des adolescents
 A. Etendue de la formation postgrade
 La formation postgrade en psychologie des enfants et des adolescents doit être
 composée des éléments suivants:
 a.
 
 connaissances et savoir-faire:
-500 unités11 au minimum;
+500 unités12 au minimum;
 
 b.
 
 formation pratique:
 1. activité individuelle de psychologue des enfants et des adolescents:
 2 ans d’activité à 80 % au minimum dans une institution du domaine de
-la psychologie des enfants et des adolescents12,
+la psychologie des enfants et des adolescents13,
 2. accompagnement et évaluation de la pratique: 200 unités au total; au
 moins 80 unités de supervision proprement dite, dont 20 unités en
 séance individuelle; les 120 unités restantes peuvent être consacrées à
@@ -556,6 +562,7 @@ enfants et des adolescents des compétences professionnelles et relationnelles a
 profession sous leur propre responsabilité.
 Les standards de qualité servent à vérifier si le contenu, la structure et les procédures
 inhérents à la filière de formation postgrade permettent d’atteindre ce but.
+
 1.
 
 Domaine: mission et objectifs
@@ -570,8 +577,8 @@ La philosophie, les principes de base et le but de l’organisation responsable
 de la filière de formation postgrade sont formulés dans une mission. Cette
 mission est publiée.
 
-11
 12
+13
 
 1 unité correspond à 45 minutes au minimum.
 En cas de travail à temps partiel la durée se prolonge en conséquence.
@@ -593,7 +600,7 @@ Objectifs de la filière de formation postgrade
 
 1.2.1
 
-Les différents objectifs d’apprentissage sont formulés et publiés. Leur contribution au but de la formation postgrade est précisée. Ils reprennent les objectifs de la formation postgrade fixés dans l’art. 5 LPsy13.
+Les différents objectifs d’apprentissage sont formulés et publiés. Leur contribution au but de la formation postgrade est précisée. Ils reprennent les objectifs de la formation postgrade fixés dans l’art. 5 LPsy14.
 
 1.2.2
 
@@ -662,12 +669,7 @@ Principes
 La formation postgrade transmet des connaissances et un savoir-faire étendus, scientifiquement et empiriquement fondés, et applicables à l’éventail
 entier du domaine de la psychologie des enfants et des adolescents.
 
-3.1.2
-
-Les contenus de la formation postgrade correspondent aux connaissances
-scientifiques actuelles dans la spécialité.
-
-13
+14
 
 10
 
@@ -677,6 +679,11 @@ Etendue et accréditation des filières de formation postgrade
 des professions de la psychologie. O du DFI
 
 935.811.1
+
+3.1.2
+
+Les contenus de la formation postgrade correspondent aux connaissances
+scientifiques actuelles dans la spécialité.
 
 3.2
 
@@ -734,14 +741,14 @@ d’aide psychosociale, etc.
 Activité individuelle de psychologue des enfants et des adolescents
 L’organisation responsable veille à ce que, durant sa formation, chaque
 étudiant acquière suffisamment d’expérience psychologique pratique avec
-des enfants et des adolescents présentant diverses problématiques. L’activité
-pratique comprend du travail psychologique dans les domaines exploration,
 11
 
 935.811.1
 
 Services
 
+des enfants et des adolescents présentant diverses problématiques. L’activité
+pratique comprend du travail psychologique dans les domaines exploration,
 bilan, consultation, intervention et traitement. L’organisation responsable
 formule les directives correspondantes et veille à leur respect.
 3.5
@@ -801,20 +808,19 @@ Les qualifications et les compétences attendues des formateurs ainsi que les
 processus pour leur sélection sont définis.
 
 5.2
+12
 
 Qualifications des enseignants
-Les enseignants sont compétents dans leur branche et au niveau didactique.
-En règle générale, ils disposent d’un diplôme d’une haute école et d’une
-formation postgrade dans leur domaine de spécialisation.
-
-12
 
 Etendue et accréditation des filières de formation postgrade
 des professions de la psychologie. O du DFI
 
-5.3
-
 935.811.1
+
+Les enseignants sont compétents dans leur branche et au niveau didactique.
+En règle générale, ils disposent d’un diplôme d’une haute école et d’une
+formation postgrade dans leur domaine de spécialisation.
+5.3
 
 Qualifications des superviseurs
 Les superviseurs disposent, en règle générale, d’une formation postgrade
@@ -872,7 +878,7 @@ diplômés et des formateurs.
 
 Services
 
-Annexe 314
+Annexe 315
 (art. 2, al. 1, let. c)
 
 Etendue de la formation postgrade et standards de qualité pour
@@ -883,7 +889,7 @@ suivants:
 a.
 
 formation théorique et méthodologique:
-400 unités15 au minimum (cours, séminaires, ateliers, apprentissage en ligne,
+400 unités16 au minimum (cours, séminaires, ateliers, apprentissage en ligne,
 etc.);
 
 b.
@@ -908,8 +914,8 @@ professionnelle sous leur propre responsabilité.
 Les standards de qualité servent à vérifier si le contenu, la structure et les procédures
 inhérents à la filière de formation postgrade permettent d’atteindre ce but.
 
-14
 15
+16
 
 14
 
@@ -1228,18 +1234,18 @@ diplômés et des formateurs.
 
 Services
 
-Annexe 416
+Annexe 417
 (art. 2, al. 1, let. d)
 
-Etendue de la formation postgrade et standards de qualité
-pour l’accréditation dans le domaine de la neuropsychologie
+Etendue de la formation postgrade et standards de qualité pour
+l’accréditation dans le domaine de la neuropsychologie
 A. Etendue de la formation postgrade
 En règle générale, la formation postgrade en neuropsychologie dure au moins quatre
 ans. Elle doit être composée des éléments suivants:
 a.
 
 formation théorique:
-connaissances et savoir-faire: 500 unités17 au minimum (cours, séminaires,
+connaissances et savoir-faire: 500 unités18 au minimum (cours, séminaires,
 ateliers, apprentissage en ligne, etc.);
 
 b.
@@ -1249,7 +1255,7 @@ formation pratique:
 clinique neuropsychologique supervisée dans au moins deux établissements distincts de soins ambulatoires ou hospitaliers accueillant des
 personnes présentant différents troubles ou pathologies neuropsychologiques pour diagnostic, traitement et/ou réadaptation,
 2. cas cliniques neuropsychologiques traités personnellement: au moins
-180 cas traités, attestés18 avec différentes étiologies, dont au moins 10
+180 cas traités, attestés19 avec différentes étiologies, dont au moins 10
 cas documentés de manière exhaustive (rapports),
 3. supervision: au moins 200 unités de supervision.
 
@@ -1260,10 +1266,10 @@ personnes qui obtiennent le diplôme des compétences professionnelles et relati
 Les standards de qualité servent à vérifier si le contenu, la structure et les procédures
 inhérents à la filière de formation postgrade permettent d’atteindre ce but.
 
-16
-
 17
+
 18
+19
 
 20
 
@@ -1597,6 +1603,415 @@ diplômés et des formateurs.
 
 935.811.1
 
+Services
+
+Annexe 520
+(art. 2, al. 1, let. e)
+
+Etendue de la formation postgrade et standards de qualité pour
+l’accréditation dans le domaine de la psychologie clinique
+A. Etendue de la formation postgrade
+La formation postgrade en psychologie clinique doit être composée des éléments
+suivants:
+a.
+
+formation théorique:
+connaissances et savoir-faire: 500 unités au minimum21 (cours, séminaires,
+ateliers, apprentissage en ligne, etc.);
+
+b.
+
+formation pratique:
+1. pratique en psychologique clinique: 3600 heures au minimum d’activité
+en psychologie clinique, sous supervision, dans au moins deux établissements distincts ambulatoires et stationnaires, dispensant des prestations en psychologie clinique et accueillant des personnes présentant
+des problèmes et des troubles psychologiques divers pour diagnostic,
+conseil, traitement et/ou réadaptation,
+2. cas cliniques traités personnellement: au moins 90 cas cliniques différents traités, d’étiologies diverses et attestés22, dont 10 cas au moins
+documentés de façon détaillée (rapports de cas),
+3. supervision: 150 unités au minimum,
+4. expérience thérapeutique personnelle: 30 unités au minimum.
+
+B. Standards de qualité pour l’accréditation
+0
+
+Principes
+
+0.1
+
+Le but de la filière de formation postgrade en psychologie clinique est de
+doter les personnes qui obtiennent le diplôme de psychologue clinicien
+(ci-après «diplômés») des compétences professionnelles et relationnelles
+requises pour exercer cette discipline sous leur propre responsabilité professionnelle.
+
+0.2
+
+Les standards de qualité servent à vérifier si le contenu, la structure et les
+procédures inhérents à la formation postgrade permettent d’atteindre ce but.
+
+20
+21
+22
+
 26
+
+Introduite par le ch. II de l’O du DFI du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5827).
+Une unité correspond à 45 minutes au minimum.
+Tableau anonyme des cas traités, avec visa du ou des superviseurs, comprenant les
+données suivantes: âge, sexe, diagnostic/étiologie, traitement
+
+Etendue et accréditation des filières de formation postgrade
+des professions de la psychologie. O du DFI
+
+935.811.1
+
+1
+
+Domaine: mission et objectifs
+
+1.1
+
+Mission
+
+1.1.1
+
+La philosophie, les principes de base et le but de l’organisation responsable
+de la filière de formation postgrade sont formulés sous forme de mission.
+Cette mission est publiée.
+
+1.1.2
+
+Les axes principaux de la filière de formation postgrade découlent de la
+mission. Ils sont dûment motivés.
+
+1.2
+
+Objectifs de la filière de formation postgrade
+
+1.2.1
+
+Les objectifs d’apprentissage sont formulés et publiés. Leur contribution au
+but de la formation postgrade est précisée. Ils reprennent les objectifs de la
+formation postgrade fixés à l’art. 5 LPsy.
+
+1.2.2
+
+Les contenus de la formation ainsi que les formes d’apprentissage et
+d’enseignement découlent du but de la filière de formation postgrade et des
+objectifs d’apprentissage.
+
+2
+
+Domaine: conditions cadre de la formation postgrade
+
+2.1
+
+Admission à la formation, durée et coûts
+
+2.1.1
+
+Les conditions d’admission à la formation postgrade ainsi que la durée des
+études sont réglementées conformément aux art. 6 et 7 LPsy et sont publiées.
+
+2.1.2
+
+Le coût total minimum à escompter pour la formation postgrade est indiqué
+de manière explicite. Il est présenté en détail et est publié.
+
+2.2
+
+Organisation
+
+2.2.1
+
+Les différentes responsabilités, les fonctions et les processus inhérents à la
+filière de formation postgrade sont clairement établis; les milieux concernés
+ont accès aux informations y relatives.
+
+2.2.2
+
+Les différents rôles et fonctions des formateurs au sein de la filière de formation postgrade sont définis et délimités de façon appropriée.
+
+2.3
+
+Ressources
+
+2.3.1
+
+L’organisation responsable garantit que les ressources financières, humaines
+et techniques disponibles pour la filière de formation postgrade permettent
+de dispenser l’intégralité de la formation conformément aux standards de
+qualité et aux objectifs à atteindre.
+
+2.3.2
+
+L’équipement technique dans les établissements de formation postgrade est
+adapté aux exigences actuelles. Il permet le recours à différentes formes
+d’enseignement et d’apprentissage.
+
+27
+
+935.811.1
+
+Services
+
+3
+
+Domaine: contenus de la formation
+
+3.1
+
+Principes
+
+3.1.1
+
+La formation postgrade transmet des connaissances étendues, théoriquement
+et empiriquement fondées, sur les processus psychologiques (cognitifs, comportementaux, affectifs, relationnels et motivationnels), sur les facteurs biologiques et sociaux ainsi que sur les évènements critiques de l’existence qui
+contribuent à l’apparition, à la persistance et à l’évolution des difficultés et
+des troubles psychologiques. Elle vise à qualifier les diplômés pour le travail
+psychologique clinique avec des enfants, des adolescents, des adultes et des
+personnes âgées dans différents contextes et configurations (au niveau individuel, relationnel, familial, scolaire, professionnel, sanitaire, en situation de
+handicap, etc).
+
+3.1.2
+
+Les contenus de la formation postgrade correspondent aux connaissances
+scientifiques actuelles dans la spécialité.
+
+3.2
+
+Volets
+
+3.2.1
+
+La formation postgrade comprend une partie théorique (connaissances et
+savoir-faire) et une partie pratique (pratique en psychologie clinique, cas
+cliniques traités personnellement, supervision et expérience thérapeutique
+personnelle).
+
+3.2.2
+
+L’étendue des volets de la formation correspond à la let. A.
+
+3.3
+
+Connaissances et savoir-faire
+
+3.3.1
+
+La formation postgrade transmet des connaissances et un savoir-faire étendus en psychologie clinique, scientifiquement et empiriquement fondés, en
+particulier dans les domaines suivants:
+a. bases théoriques et méthodologiques:
+– déterminants psychologiques (processus cognitifs, affectifs, relationnels, motivationnels et comportementaux) de l’apparition, de
+la persistance et de l’évolution des difficultés et des troubles psychologiques à différents âges et dans différents contextes
+– influence des facteurs socioéconomiques et culturels
+– événements critiques de l’existence
+– bases (neuro)biologiques des difficultés et des troubles psychologiques
+– troubles et maladies psychologiques et comorbidité: approche
+transdiagnostique, approche «cluster», approche «réseau de symptômes», etc.
+– recherche actuelle en psychologie clinique, sur les plans quantitatif
+et qualitatif;
+b. diagnostic et évaluation en psychologie clinique:
+– approches catégorielle et dimensionnelle de classification et de
+diagnostic des troubles psychiques
+– outils de diagnostic et d’évaluation des troubles psychologiques
+ainsi que des processus cognitifs, affectifs, relationnels, motiva-
+
+28
+
+Etendue et accréditation des filières de formation postgrade
+des professions de la psychologie. O du DFI
+
+c.
+
+935.811.1
+
+tionnels et comportementaux y afférents (tests, entretiens cliniques, observation clinique, etc.)
+– outils d’évaluation du statut fonctionnel (bien-être, qualité de vie,
+intégration sociale, aptitude au travail, etc.)
+– conceptualisation de cas multifactorielle, fondée sur les résultats
+de l’évaluation psychologique
+– rapports (présentation du diagnostic, de l’évaluation et des résultats, évaluation et indication, recommandations sur le processus
+thérapeutique, expertise);
+interventions psychologiques et psychosociales:
+– interventions psychologiques pour traiter les troubles comportementaux, cognitifs, émotionnels, relationnels et/ou motivationnels
+– interventions psychosociales
+– planification et réalisation d’interventions psychologiques et psychosociales individualisées
+– évaluation des effets et de l’efficacité des interventions multidimensionnelles
+– psychologie d’urgence et intervention en situation de crise,
+– psychologie de consultation et de liaison.
+
+3.3.2
+
+Les éléments suivants font partie intégrante de la formation postgrade:
+a. conduite d’entretiens et gestion de la relation thérapeutique;
+b. concept de la supervision réflexive;
+c. approches neurobiologique et psychopharmacologique, leurs possibilités et limites;
+d. travail en réseau, collaboration interdisciplinaire et interprofessionnelle;
+e. connaissances de base des principales disciplines connexes;
+f. déontologie et devoirs professionnels;
+g. déterminants démographiques, socioéconomiques, culturels et sociaux
+du recours et de l’accès aux offres de traitement en psychologie
+clinique;
+h. connaissances des systèmes juridique, social, sanitaire et des assurances
+ainsi que de leurs institutions.
+
+3.4
+
+Pratique en psychologie clinique
+L’organisation responsable veille à ce que, durant sa formation, chaque
+étudiant acquière la vaste expérience nécessaire au diagnostic et à l’évaluation psychologiques de personnes présentant les troubles psychologiques les
+plus divers, ainsi qu’à la planification et à la réalisation d’interventions psychologiques et psychosociales auprès de ces personnes. Elle veille à ce que
+les différents lieux de pratique des étudiants leur permettent d’acquérir cette
+vaste expérience.
+
+3.5
+
+Supervision
+L’organisation responsable veille à ce que l’activité en psychologie clinique
+des étudiants soit supervisée régulièrement, à savoir que leur travail soit ana29
+
+935.811.1
+
+Services
+
+lysé, encadré et développé ainsi que ses effets soient vérifiés. Elle garantit
+que les superviseurs interviennent tant au niveau technique et stratégique
+qu’au niveau personnel et qu’ils permettent aux étudiants de progresser par
+étapes, dans un cadre sûr.
+3.6
+
+Expérience thérapeutique personnelle
+L’organisation responsable formule les objectifs de l’expérience thérapeutique personnelle ainsi que les conditions nécessaires à la réalisation de cette
+démarche. Elle veille à ce que cette démarche permette aux étudiants
+d’analyser leur vécu et leur comportement en vue de leur future profession
+de psychologue clinicien, de développer leur personnalité et de mener une
+réflexion critique sur leur comportement relationnel.
+
+4
+
+Domaine: étudiants
+
+4.1
+
+Système d’évaluation
+
+4.1.1
+
+Pendant toute la durée de la formation postgrade, le niveau et le développement des connaissances théoriques et pratiques ainsi que des compétences
+sociales des étudiants sont vérifiés et évalués par des procédures définies et
+transparentes. Les étudiants sont informés régulièrement du niveau de connaissances qu’ils ont atteint par rapport aux objectifs d’apprentissage.
+
+4.1.2
+
+Un examen final permet de déterminer si les étudiants ont acquis le niveau
+des connaissances théoriques et pratiques ainsi que les compétences sociales
+nécessaires pour atteindre le but de la formation postgrade.
+
+4.2
+
+Attestation des prestations de formation postgrade
+Sur demande des étudiants, une attestation confirmant les modules de formation postgrade suivis ainsi que les volets de formation postgrade achevés est
+délivrée.
+
+4.3
+
+Encadrement
+
+4.3.1
+
+Un encadrement englobant toutes les questions relatives à la formation est
+garanti aux étudiants pendant toute la durée de la formation postgrade.
+
+4.3.2
+
+Les étudiants sont soutenus dans la recherche des postes de travail appropriés pour acquérir de la pratique en psychologie clinique.
+
+5
+
+Domaine: formateurs
+
+5.1
+
+Sélection
+Les exigences attendues des formateurs ainsi que les processus pour leur
+sélection sont définis.
+
+30
+
+Etendue et accréditation des filières de formation postgrade
+des professions de la psychologie. O du DFI
+
+5.2
+
+935.811.1
+
+Qualifications des enseignants
+Les enseignants sont compétents dans leur branche et au niveau didactique.
+En règle générale, ils disposent d’un diplôme d’une haute école et d’une
+formation postgrade dans leur domaine de spécialisation.
+
+5.3
+
+Qualifications des superviseurs
+En règle générale, les superviseurs sont titulaires d’un diplôme en psychologie d’une haute école, ont suivi une formation postgrade qualifiée de plusieurs années en psychologie clinique et attestent d’une activité professionnelle de plusieurs années dans le domaine de la psychologie clinique.
+
+5.4
+
+Qualifications des psychothérapeutes formateurs
+En règle générale, les psychothérapeutes formateurs sont titulaires d’un
+diplôme en psychologie d’une haute école, ont suivi une formation postgrade
+qualifiée en psychothérapie et attestent d’une activité professionnelle de
+plusieurs années dans le domaine de la psychothérapie.
+
+5.5
+
+Formation continue
+L’organisation responsable oblige les formateurs à suivre régulièrement des
+formations continues dans leur domaine de spécialisation.
+
+5.6
+
+Evaluation
+Les formateurs sont évalués périodiquement et informés des résultats de
+cette évaluation. L’organisation responsable veille à ce que les mesures
+nécessaires soient prises en fonction des résultats de l’évaluation.
+
+6
+
+Domaine: assurance qualité et évaluation
+
+6.1
+
+Système d’assurance qualité
+
+6.1.1
+
+Un système défini et transparent d’assurance et de développement de la
+qualité de la filière de formation postgrade est établi.
+
+6.1.2
+
+Les étudiants et les formateurs participent systématiquement au développement de la filière de formation postgrade.
+
+6.2
+
+Evaluation
+
+6.2.1
+
+La filière de formation postgrade est évaluée périodiquement. Les résultats
+de l’évaluation servent au développement systématique de la filière.
+
+6.2.2
+
+L’évaluation comprend un sondage systématique auprès des étudiants, des
+diplômés et des formateurs.
+
+31
+
+935.811.1
+
+32
 
 Services
