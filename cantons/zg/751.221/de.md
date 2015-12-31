@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.221"
 title: "Verordnung über die Gebühren im Strassenverkehr"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/106637/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/106641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20262"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Gebühren im Strassenverkehr
-Vom 13. Dezember 2005 (Stand 1. Januar 2013)
+Vom 13. Dezember 2005 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1), in Vollziehung von
@@ -148,7 +148,7 @@ Prüfungsgebühren
 
 6.1. Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgelegt. Der Stundenansatz beträgt:
 a) Führerprüfung: Fr. 120.–
-b) * Fahrzeugprüfung: Fr. 160.–
+b) * Fahrzeugprüfung: Fr. 174.–
 6.2. Das Strassenverkehrsamt setzt die Dauer der Führer- und Fahrzeugprüfungen im Rahmen der interkantonalen Richtlinien fest.
 6.3. Theoretische Führerprüfungen Gebühr für:
 a) Gruppenweise Theorieprüfung (alle Kategorien und Zusatztheorien) pro Person: Fr. 40.–
@@ -331,6 +331,7 @@ Beschluss
 06.11.2012
 06.11.2012
 06.11.2012
+25.08.2015
 
 8
 
@@ -355,6 +356,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 
 Element
 Erlass
@@ -377,6 +379,7 @@ Ziff. 6 Abs. 1, 6.7.
 Ziff. 10 Abs. 1, 10.4.
 Ziff. 11 Abs. 1, 11.3.
 Ziff. 11 Abs. 1, 11.4.
+Ziff. 6 Abs. 1, 6.1., b)
 
 Änderung
 Erstfassung
@@ -399,6 +402,7 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 28, 571
@@ -421,6 +425,7 @@ GS 31, 667
 GS 31, 667
 GS 31, 667
 GS 31, 667
+GS 2015/055
 
 751.221
 
@@ -440,6 +445,7 @@ Ziff. 4 Abs. 1, 4.5., a)
 Ziff. 4 Abs. 1, 4.5., b)
 Ziff. 5 Abs. 1, 5.1.
 Ziff. 5 Abs. 1, 5.22.
+Ziff. 6 Abs. 1, 6.1., b)
 Ziff. 6 Abs. 1, 6.1., b)
 Ziff. 6 Abs. 1, 6.6., b)
 Ziff. 6 Abs. 1, 6.7.
@@ -463,6 +469,7 @@ Beschluss
 06.11.2012
 06.11.2012
 06.11.2012
+25.08.2015
 06.11.2012
 06.11.2012
 06.11.2012
@@ -485,6 +492,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -508,6 +516,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 aufgehoben
@@ -529,6 +538,7 @@ GS 31, 667
 GS 31, 667
 GS 31, 667
 GS 31, 667
+GS 2015/055
 GS 31, 667
 GS 31, 667
 GS 31, 667
