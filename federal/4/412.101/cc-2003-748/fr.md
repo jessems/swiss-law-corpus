@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)"
 short: "OFPr"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la formation professionnelle
 412.101
 
 (OFPr)
-du 19 novembre 2003 (Etat le 1er janvier 2015)
+du 19 novembre 2003 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 65, al. 1, de la loi du 13 décembre 2002 sur la formation professionnelle
@@ -933,6 +933,8 @@ l’OFTT, avec effet au 1er août 2006 (RO 2006 2639).
 
 Formation professionnelle. O
 
+412.101
+
 Chapitre 6
 Section 1
 
@@ -941,12 +943,10 @@ Dispositions générales
 
 Art. 40
 
-Responsables de la formation professionnelle
-pour la formation professionnelle initiale
-
-412.101
-
+Responsables de la formation professionnelle pour la formation
+professionnelle initiale
 (art. 45, al. 3, et 46, al. 2, LFPr)
+
 1 Les personnes qui enseignent la pratique ou la théorie dans le cadre de la formation
 
 professionnelle initiale doivent avoir une formation répondant aux exigences minimales mentionnées aux art. 44 à 47. Cette formation est attestée:
@@ -1004,8 +1004,8 @@ des mesures de développement de la qualité visées à l’art. 8 LFPr.
 Formation professionnelle
 
 Section 2
-Exigences minimales à remplir par les formateurs et les enseignants
-de la formation professionnelle
+Exigences minimales à remplir par les formateurs et les enseignants de
+la formation professionnelle
 Art. 44
 
 Formateurs actifs dans les entreprises formatrices
@@ -1343,8 +1343,8 @@ carrière, les décisions qui répondent à leurs compétences et leurs aspirati
 tenu des exigences du monde du travail.
 Art. 56
 
-Exigences minimales relatives aux filières de formation
-pour les conseillers d’orientation
+Exigences minimales relatives aux filières de formation pour les
+conseillers d’orientation
 (art. 50 LFPr)
 
 1 La formation spécialisée en matière d’orientation professionnelle, universitaire et
@@ -1534,8 +1534,8 @@ Autres subventions fédérales
 
 Art. 63
 
-Subventions en faveur du développement
-de la formation professionnelle
+Subventions en faveur du développement de la formation
+professionnelle
 (art. 4 et 54 LFPr)
 
 1 Les subventions fédérales en faveur de projets de développement de la formation
@@ -1578,6 +1578,10 @@ Subventions en faveur de prestations particulières d’intérêt public
 
 visées à l’art. 55 LFPr, couvrent au maximum 60 % des coûts. En cas d’exceptions
 fondées, elles peuvent atteindre jusqu’à 80 % des coûts.
+1bis Sont également considérés comme prestations particulières d’intérêt public les
+mesures et les projets du domaine de la coopération internationale en matière de
+formation professionnelle qui contribuent au renforcement du système suisse de
+formation professionnelle.17
 2 Elles sont accordées en fonction:
 
 a.
@@ -1595,7 +1599,7 @@ de l’urgence de la mesure envisagée.
 3 Elles sont octroyées pour une période de cinq ans au maximum. Une prolongation
 
 est possible.
-Art. 6517
+Art. 6518
 
 Subventions relatives à l’organisation des examens professionnels
 fédéraux et des examens professionnels fédéraux supérieurs
@@ -1608,7 +1612,7 @@ maximum 60 % des coûts.
 2 Une subvention couvrant jusqu’à 80 % des coûts peut être octroyée, sur demande
 
 motivée, aux examens particulièrement onéreux pour des raisons professionnelles.
-Art. 65a18
+Art. 65a19
 
 Subventions relatives aux filières des écoles supérieures
 (art. 56 LFPr)
@@ -1617,6 +1621,12 @@ Subventions relatives aux filières des écoles supérieures
 
 couvrent au maximum 25 % des coûts.
 2 Des subventions ne sont octroyées aux filières des écoles supérieures que:
+
+17
+18
+19
+
+24
 
 a.
 
@@ -1627,7 +1637,18 @@ b.
 
 si ces filières ne bénéficient pas de subventions cantonales.
 
+Introduit par le ch. I de l’O du 25 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3807).
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6473).
+Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6473).
+
+Formation professionnelle. O
+
 Art. 66
+
+412.101
 
 Procédure d’octroi des subventions
 (art. 57 LFPr)
@@ -1639,20 +1660,6 @@ sation et le décompte des projets visés aux art. 54 à 56 LFPr.
 
 professionnelle; les projets visés à l’art. 54 LFPr sont soumis à la commission si
 leurs coûts dépassent la somme de 250 000 francs.
-17
-18
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6473).
-Introduit par le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6473).
-
-Formation professionnelle. O
-
-412.101
-
 3 Dans ses décisions d’octroyer d’une subvention à un projet visé aux art. 54 à 56
 
 LFPr, le SEFRI précise notamment:
@@ -1703,12 +1710,23 @@ Fonds en faveur de la formation professionnelle
 
 Art. 68
 
-Demande de déclaration de force obligatoire19
+Demande de déclaration de force obligatoire20
 (art. 60 LFPr)
 
 1 Les demandes visant à déclarer obligatoire la cotisation à un fonds en faveur de la
 
 formation professionnelle doivent être présentées par:
+20
+
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6005).
+
+25
+
+412.101
+
+Formation professionnelle
+
 a.
 
 des organisations du monde du travail actives à l’échelle nationale, sur
@@ -1723,17 +1741,8 @@ entreprises de la branche de la région.
 2 La demande sera présentée par écrit au SEFRI et contiendra les données suivantes:
 
 a.
-19
 
 les mesures à encourager;
-Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6005).
-
-25
-
-412.101
-
-Formation professionnelle
 
 b.
 
@@ -1757,9 +1766,9 @@ formation professionnelle.
 al. 4, let. b, LFPr, si elle propose elle-même une offre portant essentiellement sur la
 formation et la formation continue dans la branche ou si elle participe à une telle
 offre.
-4 à 7 …20
+4 à 7 …21
 
-Art. 68a21
+Art. 68a22
 
 Perception des cotisations
 (art. 60 LFPr)
@@ -1781,8 +1790,24 @@ demande de l’entreprise ou lorsque celle-ci ne les verse pas.
 4 Une décision de cotisations exécutoires est assimilée à un jugement exécutoire au
 
 sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite22.
-Art. 68b23
+faillite23.
+
+21
+22
+23
+
+26
+
+Abrogés par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 6005).
+RS 281.1
+
+Formation professionnelle. O
+
+Art. 68b24
+
+412.101
 
 Examen de l’utilisation des ressources, comptabilité et révision
 (art. 60 LFPr)
@@ -1791,39 +1816,19 @@ Examen de l’utilisation des ressources, comptabilité et révision
 2 La tenue de la comptabilité du fonds en faveur de la formation professionnelle
 
 déclaré obligatoire par le Conseil fédéral est réglée par les dispositions des art. 957 à
-964 du code des obligations24.
+964 du code des obligations25.
 3 Les comptes du fonds déclaré obligatoire par le Conseil fédéral font l’objet d’une
 
 révision annuelle par des organes neutres. Les rapports de révision doivent être
 remis au SEFRI pour information.
-20
-21
-22
-23
-24
-
-26
-
-Abrogés par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 6005).
-Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6005).
-RS 281.1
-Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011.
-Les al. 5 à 7 de l’art. 68, avant révision, deviennent les al. 1 à 3 du présent art.
-RS 220
-
-Formation professionnelle. O
 
 Chapitre 9
 
-Reconnaissance des diplômes étrangers25
+Reconnaissance des diplômes étrangers26
 
-Art. 6926
+Art. 6927
 
 Entrée en matière
-
-412.101
-
 (art. 68 LFPr)
 
 Sur demande, le SEFRI ou des tiers (selon l’art. 67 LFPr) comparent un diplôme
@@ -1839,7 +1844,7 @@ le titulaire du titre étranger justifie de connaissances linguistiques dans l�
 des langues officielles de la Confédération, lorsque ces connaissances sont
 nécessaires pour l’exercice de la profession en Suisse.
 
-Art. 69a27
+Art. 69a28
 
 Professions réglementées
 (art. 68 LFPr)
@@ -1848,6 +1853,15 @@ Professions réglementées
 
 profession réglementée lorsque, en comparaison avec le diplôme de la formation
 professionnelle suisse correspondant, les conditions suivantes sont remplies:
+
+24
+25
+26
+
+27
+
+28
+
 a.
 
 le niveau de formation est identique;
@@ -1860,25 +1874,9 @@ c.
 
 les contenus de la formation sont comparables;
 
-d.
-
-la filière étrangère a permis au titulaire d’acquérir des qualifications pratiques en sus des qualifications théoriques ou celui-ci peut justifier d’une expérience professionnelle dans le domaine correspondant.
-
-2 Lorsque le diplôme étranger permet d’exercer, dans le pays d’origine, la profession
-
-concernée, mais que les conditions visées à l’al. 1 ne sont pas toutes remplies, le
-SEFRI ou des tiers, le cas échéant en collaboration avec des experts, prévoient des
-mesures destinées à compenser les différences entre la formation suisse et la formation étrangère (mesures de compensation), notamment sous forme d’épreuve
-d’aptitude ou de stage d’adaptation. Si la compensation des différences entre la
-formation suisse et la formation étrangère reviendrait à suivre une partie significative du cursus suisse, des mesures de compensation n’entrent pas en ligne de
-compte.
-
-25
-
-26
-
-27
-
+Introduit par le ch. I de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011.
+Les al. 5 à 7 de l’art. 68, avant révision, deviennent les al. 1 à 3 du présent art.
+RS 220
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur
 l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1er janv. 2015
 (RO 2014 4137).
@@ -1892,12 +1890,23 @@ l’encouragement et la coordination des hautes écoles, en vigueur depuis le 1e
 27
 
 412.101
+d.
 
 Formation professionnelle
 
+la filière étrangère a permis au titulaire d’acquérir des qualifications pratiques en sus des qualifications théoriques ou celui-ci peut justifier d’une expérience professionnelle dans le domaine correspondant.
+
+2 Lorsque le diplôme étranger permet d’exercer, dans le pays d’origine, la profession
+
+concernée, mais que les conditions visées à l’al. 1 ne sont pas toutes remplies, le
+SEFRI ou des tiers, le cas échéant en collaboration avec des experts, prévoient des
+mesures destinées à compenser les différences entre la formation suisse et la formation étrangère (mesures de compensation), notamment sous forme d’épreuve
+d’aptitude ou de stage d’adaptation. Si la compensation des différences entre la
+formation suisse et la formation étrangère reviendrait à suivre une partie significative du cursus suisse, des mesures de compensation n’entrent pas en ligne de
+compte.
 3 Les frais des mesures de compensation sont facturés aux participants.
 
-Art. 69b28
+Art. 69b29
 
 Professions non réglementées
 (art. 68 LFPr)
@@ -1910,7 +1919,7 @@ d’une attestation de niveau.
 2 Si toutes les conditions visées à l’art. 69a, al. 1, sont remplies, le SEFRI ou des
 
 tiers reconnaissent le diplôme étranger.
-Art. 69c29
+Art. 69c30
 
 Reconnaissance des qualifications professionnelles croates
 (art. 68 LFPr)
@@ -1918,25 +1927,20 @@ Reconnaissance des qualifications professionnelles croates
 1 Les
 
 qualifications professionnelles croates, détenues par des ressortissants de
-l’UE/AELE, permettant d’exercer une profession réglementée en Suisse sont reconnues en application de la directive 2005/36/CE30, dans la version liant la Suisse
+l’UE/AELE, permettant d’exercer une profession réglementée en Suisse sont reconnues en application de la directive 2005/36/CE31, dans la version liant la Suisse
 selon l’annexe III, section A, ch. 1, de l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre
-part, sur la libre circulation des personnes31.
+part, sur la libre circulation des personnes32.
 
 2 S’agissant du système sectoriel de reconnaissance des qualifications d’infirmiers
 
 en soins généraux, les dispositions pertinentes de l’annexe III, ch. 1, du Traité
-d’adhésion de la République de Croatie à l’UE32 et de la directive 2013/25/UE33
-sont applicables.
-
-28
 
 29
 
 30
+
 31
 32
-
-33
 
 28
 
@@ -1949,25 +1953,14 @@ le 1er juil. 2014 (RO 2014 1873).
 Directive 2005/36/CE du Parlement européen et du Conseil du 7 septembre 2005 relative
 à la reconnaissance des qualifications professionnelles.
 RS 0.142.112.681
-Tr. entre le Royaume de Belgique, la République de Bulgarie, la République tchèque, le
-Royaume de Danemark, la République fédérale d’Allemagne, la République d’Estonie,
-l’Irlande, la République hellénique, le Royaume d’Espagne, la République française, la
-République italienne, la République de Chypre, la République de Lettonie, la République
-de Lituanie, le Grand-Duché de Luxembourg, la République de Hongrie, la République de
-Malte, le Royaume des Pays-Bas, la République d’Autriche, la République de Pologne, la
-République portugaise, la Roumanie, la République de Slovénie, la République slovaque,
-la République de Finlande, le Royaume de Suède et le Royaume-Uni de Grande-Bretagne
-et d’Irlande du Nord (Etats membres de l’Union européenne) et la République de Croatie
-relatif à l’adhésion de la République de Croatie à l’Union européenne, version du
-JO L 112 du 24.4.2012, p. 10.
-Directive 2013/25/UE du Conseil du 13 mai 2013 portant adaptation de certaines directives dans le domaine du droit d’établissement et de la libre prestation de services, du fait
-de l’adhésion de la République de Croatie, version du JO L 158 du 10.06.2013, p. 368.
 
 Formation professionnelle. O
 
 412.101
 
-Art. 7034
+d’adhésion de la République de Croatie à l’UE33 et de la directive 2013/25/UE34
+sont applicables.
+Art. 7035
 
 Chapitre 10 Dispositions finales
 Section 1
@@ -1986,21 +1979,58 @@ cadre de l’exécution:
 a.
 
 de l’Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la
-Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes35;
+Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes36;
 
 b.
 
 de la Convention du 4 janvier 1960 instituant l’Association européenne de
-Libre-Echange (AELE)36.
+Libre-Echange (AELE)37.
 
-Art. 71a37
+Art. 71a38
 
 Emoluments perçus par le SEFRI
 
 Les émoluments perçus pour les décisions rendues en première instance et pour les
 prestations fournies dans le domaine du SEFRI sont régis par l’ordonnance du
-16 juin 2006 sur les émoluments du SEFRI38.
+16 juin 2006 sur les émoluments du SEFRI39.
+
+33
+
+34
+
+35
+36
+37
+38
+39
+
+Tr. entre le Royaume de Belgique, la République de Bulgarie, la République tchèque, le
+Royaume de Danemark, la République fédérale d’Allemagne, la République d’Estonie,
+l’Irlande, la République hellénique, le Royaume d’Espagne, la République française, la
+République italienne, la République de Chypre, la République de Lettonie, la République
+de Lituanie, le Grand-Duché de Luxembourg, la République de Hongrie, la République de
+Malte, le Royaume des Pays-Bas, la République d’Autriche, la République de Pologne, la
+République portugaise, la Roumanie, la République de Slovénie, la République slovaque,
+la République de Finlande, le Royaume de Suède et le Royaume-Uni de Grande-Bretagne
+et d’Irlande du Nord (Etats membres de l’Union européenne) et la République de Croatie
+relatif à l’adhésion de la République de Croatie à l’Union européenne, version du
+JO L 112 du 24.4.2012, p. 10.
+Directive 2013/25/UE du Conseil du 13 mai 2013 portant adaptation de certaines directives dans le domaine du droit d’établissement et de la libre prestation de services, du fait
+de l’adhésion de la République de Croatie, version du JO L 158 du 10.06.2013, p. 368.
+Abrogé par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement
+et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4137).
+RS 0.142.112.681
+RS 0.632.31
+Introduit par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments du SEFRI,
+en vigueur depuis le 1er août 2006 (RO 2006 2639).
+RS 412.109.3
+
+29
+
+412.101
 Art. 72
+
+Formation professionnelle
 
 Droit d’accès et obligation de fournir des renseignements
 (art. 65, al. 4, LFPr)
@@ -2019,26 +2049,6 @@ Retrait de titres et de certificats
 1 Le SEFRI retire les titres et les certificats acquis de manière frauduleuse. La pour-
 
 suite pénale est réservée.
-34
-35
-36
-37
-38
-
-Abrogé par le ch. 2 de l’annexe à l’O du 12 nov. 2014 relative à la L sur l’encouragement
-et la coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4137).
-RS 0.142.112.681
-RS 0.632.31
-Introduit par le ch. 2 de l’annexe à l’O du 16 juin 2006 sur les émoluments du SEFRI,
-en vigueur depuis le 1er août 2006 (RO 2006 2639).
-RS 412.109.3
-
-29
-
-412.101
-
-Formation professionnelle
-
 2 La
 
 décision exécutoire de retrait d’un titre est annoncée aux cantons; le cas
@@ -2052,7 +2062,7 @@ Art. 74
 1 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 2 L’abrogation des règlements d’apprentissage promulgués par le DEFR en vertu de
 
-l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle39 incombe au
+l’art. 12 de la loi du 19 avril 1978 sur la formation professionnelle40 incombe au
 SEFRI.
 
 Section 3
@@ -2076,24 +2086,7 @@ de ces titres sont réglées dans les prescriptions correspondantes sur la forma
 3 Pour la reconnaissance des filières de formation et la conversion des titres dans les
 
 domaines réglés antérieurement par le droit intercantonal, le SEFRI applique les
-prescriptions correspondantes de l’ancien droit intercantonal jusqu’à l’entrée en
-vigueur des ordonnances sur la formation.
-4 Dans le domaine des professions de la santé, la Croix-Rouge suisse (CRS) est
-
-chargée de la reconnaissance des filières de formation et des conversions des titres,
-ainsi que de la reconnaissance des diplômes et des certificats étrangers, jusqu’à
-l’entrée en vigueur des prescriptions fédérales sur la formation correspondantes.
-Art. 76
-
-Responsables de la formation professionnelle qui ne relèvent pas
-du champ d’application de l’ancien droit
-(art. 73 LFPr)
-
-1 Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du
-
-19 avril 1978 sur la formation professionnelle40 mais qui ont encadré pendant au
-
-39
+40
 
 30
 
@@ -2106,6 +2099,22 @@ Formation professionnelle. O
 
 412.101
 
+prescriptions correspondantes de l’ancien droit intercantonal jusqu’à l’entrée en
+vigueur des ordonnances sur la formation.
+4 Dans le domaine des professions de la santé, la Croix-Rouge suisse (CRS) est
+
+chargée de la reconnaissance des filières de formation et des conversions des titres,
+ainsi que de la reconnaissance des diplômes et des certificats étrangers, jusqu’à
+l’entrée en vigueur des prescriptions fédérales sur la formation correspondantes.
+Art. 76
+
+Responsables de la formation professionnelle qui ne relèvent pas du
+champ d’application de l’ancien droit
+(art. 73 LFPr)
+
+1 Les formateurs qui n’entrent pas dans le champ d’application de la loi fédérale du
+
+19 avril 1978 sur la formation professionnelle41 mais qui ont encadré pendant au
 moins cinq ans des personnes en formation sont réputés qualifiés au sens des art. 44
 et 45.
 2 La Commission fédérale pour les responsables de la formation professionnelle
@@ -2128,14 +2137,31 @@ et décide des éventuelles qualifications complémentaires.
 4 Les qualifications complémentaires doivent être acquises dans un délai de cinq ans
 
 après la date de la décision du SEFRI.
-Art. 76a41
+Art. 76a42
 
 Diplômes habilitant à enseigner le sport
 
 Le diplôme fédéral de maître d’éducation physique I et II, le diplôme de «maître de
 sport HES/maîtresse de sport HES» ainsi que le diplôme de bachelor en sport de la
 Haute école fédérale de Macolin décernés selon l’ancien droit sont également considérés comme des diplômes habilitant à enseigner le sport au sens de l’art. 46, al. 3.
+
+41
+
+42
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
+annexe ch. I 1]
+Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en
+vigueur depuis le 1er oct. 2012 (RO 2012 3967).
+
+31
+
+412.101
 Art. 77
+
+Formation professionnelle
 
 Forfaits
 (art. 73, al. 3 et 4, LFPr)
@@ -2149,39 +2175,14 @@ ordonnance à partir de la cinquième année qui suit l’entrée en vigueur de 
 réglementations suivantes sont applicables:
 a.
 
-40
-
-41
-42
-
 les tâches visées à l’art. 53, al. 2, LFPr pour lesquelles la Confédération a
 alloué des subventions en vertu d’une des bases légales citées ci-après continuent à être subventionnées selon ces bases légales:
-1. la loi fédérale du 19 avril 1978 sur la formation professionnelle42;
+1. la loi fédérale du 19 avril 1978 sur la formation professionnelle43;
+2. la loi fédérale du 29 avril 1998 sur l’agriculture44;
+3. la loi fédérale du 4 octobre 1991 sur les forêts45;
+4. la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social46.
 
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
-annexe ch. I 1]
-Introduit par l’art. 82 ch. 3 de l’O du 23 mai 2012 sur l’encouragement du sport, en
-vigueur depuis le 1er oct. 2012 (RO 2012 3967).
-[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
-1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
-1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
-annexe ch. I 1]
-
-31
-
-412.101
-2.
-3.
-4.
 b.
-
-Formation professionnelle
-
-la loi fédérale du 29 avril 1998 sur l’agriculture43;
-la loi fédérale du 4 octobre 1991 sur les forêts44;
-la loi fédérale du 19 juin 1992 sur les aides financières aux écoles supérieures de travail social45.
 
 les autres tâches visées à l’art. 53, al. 2, LFPr sont encouragées par la Confédération dans la limite des moyens financiers disponibles, conformément à
 l’art. 53, al. 1, LFPr.
@@ -2209,6 +2210,26 @@ cette date, aucune subvention n’est due.
 
 tableau des objets en location, un contrat de location ou un avant-contrat de location
 et un plan d’occupation des locaux ont été présentés avant la date d’entrée en
+43
+
+44
+45
+46
+
+32
+
+[RO 1979 1687, 1985 660 ch. I 21, 1987 600 art. 17 ch. 3, 1991 857 annexe ch. 4,
+1992 288 annexe ch. 17 2521 art. 55 ch. 1, 1996 2588 art. 25 al. 2 et annexe ch. 1,
+1998 1822 art. 2, 1999 2374 ch. I 2, 2003 187 annexe ch. II 2. RO 2003 4557
+annexe ch. I 1]
+RS 910.1
+RS 921.0
+[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
+
+Formation professionnelle. O
+
+412.101
+
 vigueur de la LFPr, seront évaluées selon l’ancien droit. Les subventions sont
 allouées au maximum pendant quatre ans après l’entrée en vigueur de la LFPr.
 5 Le crédit de paiement pour les constructions et les loyers est pris en compte dans le
@@ -2222,40 +2243,27 @@ Entrée en vigueur
 Art. 79
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-43
-44
-45
-
-32
-
-RS 910.1
-RS 921.0
-[RO 1992 1973. RO 2003 4557 annexe ch. I 2]
-
-Formation professionnelle. O
+33
 
 412.101
+
+Formation professionnelle
+
 Annexe
 (art. 74)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)46 est
+L’ordonnance du 7 novembre 1979 sur la formation professionnelle (OFPr)47 est
 abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…47
+…48
 
-46
 47
-
-[RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
-Les mod. peuvent être consultées au RO 2003 5047.
-
-33
-
-412.101
+48
 
 34
 
-Formation professionnelle
+[RO 1979 1712, 1985 670 ch. I 1, 1993 7, 1998 1822 art. 26, 2001 979 ch. II]
+Les mod. peuvent être consultées au RO 2003 5047.
