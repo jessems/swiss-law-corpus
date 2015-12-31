@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/41110/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/41112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Verordnung über die amtlichen Schätzungen (SchV)
-Vom 19. Dezember 2006 (Stand 1. Januar 2015)
+Vom 19. Dezember 2006 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 4 des Gesetzes über die amtlichen Schätzungen 1)
 von der Regierung erlassen am 19. Dezember 2006
@@ -112,28 +112,19 @@ Schätzungsbezirke
 1. Einteilung
 1
 Der Kanton wird in folgende Schätzungsbezirke eingeteilt:
-a)
-Schätzungsbezirk 1: Kreise Chur, Churwalden, Fünf Dörfer, Maienfeld,
-Rhäzüns, Schanfigg, , Gemeinden Tamins und Felsberg;
+a) * Schätzungsbezirk 1: Regionen Imboden (ohne Gemeinden Flims und Trin),
+Landquart und Plessur;
 2
 
 850.110
-b)
-c)
-d)
-e)
-f)
-
-Schätzungsbezirk 2: Kreise Avers, Calanca, Domleschg, Mesocco, Rheinwald,
-Roveredo, Schams, Thusis, Gemeinde Vaz/Obervaz;
-Schätzungsbezirk 3: Kreise Alvaschein (ohne Gemeinde Vaz/Obervaz), Belfort, Bergün, Davos, Jenaz, Klosters, Küblis, Luzein, Schiers, Seewis, Surses;
-Schätzungsbezirk 4: Kreise Disentis, Ilanz, Lugnez, Ruis, Safien, Gemeinden
-Flims und Trin;
-Schätzungsbezirk 5: Kreise Bregaglia, Brusio, Oberengadin (ohne Gemeinden
-La Punt - Chamues-ch, Madulain, S-chanf und Zuoz), Poschiavo;
-Schätzungsbezirk 6: Kreise Ramosch, Suot Tasna, Sur Tasna, Val Müstair;
-Gemeinden La Punt - Chamues-ch, Madulain, S-chanf und Zuoz.
-
+b) * Schätzungsbezirk 2: Regionen Moesa und Viamala, Gemeinden Surses und
+Vaz/Obervaz;
+c) * Schätzungsbezirk 3: Regionen Albula (ohne Gemeinden Surses und Vaz/Obervaz) und Prättigau/Davos;
+d) * Schätzungsbezirk 4: Region Surselva, Gemeinden Flims und Trin;
+e) * Schätzungsbezirk 5: Regionen Bernina und Maloja (ohne Gemeinden La
+Punt-Chamues-ch, Madulain, S-chanf und Zuoz);
+f) * Schätzungsbezirk 6: Region Engiadina Bassa/Val Müstair, Gemeinden La
+Punt-Chamues-ch, Madulain, S-chanf und Zuoz.
 Art. 6
 2. Zuständigkeit
 1
@@ -650,6 +641,12 @@ Beschluss
 02.12.2014
 02.12.2014
 02.12.2014
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 14
 
@@ -669,6 +666,12 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -686,6 +689,12 @@ Art. 9 Abs. 1
 Art. 9 Abs. 3
 Art. 9 Abs. 3, a)
 Art. 9 Abs. 3, b)
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
 
 Änderung
 Erstfassung
@@ -703,12 +712,24 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2014-034
 2014-034
 2014-034
 2014-034
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 
 850.110
 
@@ -716,6 +737,12 @@ AGS Fundstelle
 Element
 Erlass
 Art. 5
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
 Art. 6 Abs. 4
 Art. 7
 Art. 7 Abs. 1
@@ -733,6 +760,12 @@ Art. 41 Abs. 2
 Beschluss
 19.12.2006
 24.08.2010
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 28.10.2008
 15.11.2011
 15.11.2011
@@ -750,6 +783,12 @@ Beschluss
 Inkrafttreten
 01.01.2007
 01.11.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2009
 01.01.2012
 01.01.2012
@@ -768,6 +807,12 @@ Inkrafttreten
 Erstfassung
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -782,6 +827,12 @@ geändert
 geändert
 
 AGS Fundstelle
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2014-034
 2014-034
 2014-034
