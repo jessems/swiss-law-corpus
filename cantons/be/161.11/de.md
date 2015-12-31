@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.11"
 title: "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/124103/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/124106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22302"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über die Besetzung von Richter- und Staatsanwaltsstellen (BRSD)
-vom 08.09.2009 (Stand 01.09.2012)
+vom 08.09.2009 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 4 und Artikel 22 Absatz 3 des Gesetzes vom 11.
@@ -212,7 +212,7 @@ Art. 15
 Anzahl der Staatsanwältinnen und Staatsanwälte
 1
 Die Staatsanwaltschaften verfügen über höchstens sechs Vollzeitstellen für
-leitende Staatsanwältinnen und Staatsanwälte sowie höchstens 70 Vollzeitstellen für Staatsanwältinnen und Staatsanwälte.
+leitende Staatsanwältinnen und Staatsanwälte sowie höchstens 74 Vollzeitstellen für Staatsanwältinnen und Staatsanwälte. *
 2
 
 Mindestens fünf Vollzeitstellen für Staatsanwältinnen und Staatsanwälte müssen mit französischsprachigen Personen besetzt sein.
@@ -281,6 +281,7 @@ Beschluss
 01.12.2011
 01.12.2011
 04.09.2012
+06.06.2017
 
 Inkrafttreten
 01.01.2011
@@ -288,6 +289,7 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.09.2012
+01.01.2016
 
 Element
 Erlass
@@ -295,9 +297,11 @@ Art. 3 Abs. 2
 Art. 13 Abs. 2
 Art. 14 Abs. 2
 Art. 8 Abs. 2
+Art. 15 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -309,6 +313,7 @@ BAG-Fundstelle
 12-46
 12-46
 12-68
+17-029
 
 161.11
 
@@ -321,6 +326,7 @@ Art. 3 Abs. 2
 Art. 8 Abs. 2
 Art. 13 Abs. 2
 Art. 14 Abs. 2
+Art. 15 Abs. 1
 
 Beschluss
 08.09.2009
@@ -328,6 +334,7 @@ Beschluss
 04.09.2012
 01.12.2011
 01.12.2011
+06.06.2017
 
 Inkrafttreten
 01.01.2011
@@ -335,9 +342,11 @@ Inkrafttreten
 01.09.2012
 01.07.2012
 01.07.2012
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -349,3 +358,4 @@ BAG-Fundstelle
 12-68
 12-46
 12-46
+17-029

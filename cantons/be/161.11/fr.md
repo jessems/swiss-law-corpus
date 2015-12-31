@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.11"
 title: "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/124103/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/124106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22302"
 format: "pdf"
 ---
@@ -16,11 +16,10 @@ format: "pdf"
 Décret
 sur l'attribution des postes de juges et de procureurs et procureures
 (DPJP)
-du 08.09.2009 (état au 01.09.2012)
+du 08.09.2009 (état au 01.01.2016)
 
 Le Grand Conseil du canton de Berne,
-vu les articles 21, alinéa 4 et 22, alinéa 3 de la loi du 11 juin 2009 sur
-l’organisation des autorités judiciaires et du Ministère public (LOJM)1),
+vu les articles 21, alinéa 4 et 22, alinéa 3 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM) 1),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -62,23 +61,18 @@ RSB 161.1
 Art. 3
 Juges spécialisés dans les différents domaines
 1
-Le Tribunal de commerce dispose au plus de 50 juges spécialisés
-commerciaux de langue allemande et de 20 juges spécialisés commerciaux de
-langue française.
+Le Tribunal de commerce dispose au plus de 50 juges spécialisés commerciaux de langue allemande et de 20 juges spécialisés commerciaux de langue
+française.
 2
 
 Le Tribunal de la protection de l’enfant et de l’adulte dispose au plus de 25
-juges spécialisés. L’élection de ces juges doit garantir une représentation
-appropriée des deux langues officielles. Les juges spécialisés doivent être
-experts ou expertes des domaines du travail social, de la pédagogie, de la
-psychologie ou de la médecine. *
+juges spécialisés. L’élection de ces juges doit garantir une représentation appropriée des deux langues officielles. Les juges spécialisés doivent être experts ou expertes des domaines du travail social, de la pédagogie, de la psychologie ou de la médecine. *
 
 2.2 Tribunal administratif
 Art. 4
 Juges du Tribunal administratif
 1
-Le Tribunal administratif dispose au plus de 23 postes de juges à temps
-complet.
+Le Tribunal administratif dispose au plus de 23 postes de juges à temps com plet.
 2
 
 Les postes doivent être pourvus de telle sorte que les deux langues officielles
@@ -104,8 +98,7 @@ Art. 8
 Tribunal des mineurs
 1
 Le Tribunal des mineurs dispose au plus de deux postes de juges à temps
-complet, dont un demi-poste doit être attribué à une personne de langue
-française.
+complet, dont un demi-poste doit être attribué à une personne de langue française.
 2
 
 Il dispose en outre de 16 juges spécialisés au plus, dont l’élection doit garantir
@@ -119,8 +112,7 @@ une représentation appropriée de la langue française. *
 
 Les juges spécialisés doivent disposer d’une formation ou d’une expérience
 professionnelle suffisantes dans les domaines du droit pénal des mineurs ou
-de l’aide à la jeunesse, en particulier dans le système éducatif, les services
-sociaux ou les services de consultation.
+de l’aide à la jeunesse, en particulier dans le système éducatif, les services sociaux ou les services de consultation.
 Art. 9
 Commission des recours en matière fiscale
 1
@@ -136,17 +128,13 @@ Les juges spécialisés doivent être experts ou expertes des domaines du droit
 fiscal, de l’agriculture, de la construction ou de l’estimation.
 Art. 10
 
-Commission de recours contre les mesures administratives
-prononcées en vertu de la loi sur la circulation routière
+Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière
 1
 La Commission de recours contre les mesures administratives prononcées en
-vertu de la loi sur la circulation routière dispose d’un poste de président ou
-présidente et d’un poste de vice-président ou vice-présidente exerçant leur
-fonction à titre accessoire.
+vertu de la loi sur la circulation routière dispose d’un poste de président ou pré sidente et d’un poste de vice-président ou vice-présidente exerçant leur fonction à titre accessoire.
 2
 
-Elle dispose de huit autres juges spécialisés au plus, dont l’élection doit
-garantir une représentation appropriée de la langue française.
+Elle dispose de huit autres juges spécialisés au plus, dont l’élection doit garantir une représentation appropriée de la langue française.
 3
 
 Les juges spécialisés doivent être experts ou expertes des domaines du droit,
@@ -195,8 +183,7 @@ personnes de langue française.
 2
 
 Ils disposent en outre, au plus et en tout, de 120 juges non professionnels et
-de 80 juges spécialisés dans les litiges relevant du droit du travail, dont
-l’élection doit garantir une représentation appropriée de la langue française. *
+de 80 juges spécialisés dans les litiges relevant du droit du travail, dont l’élection doit garantir une représentation appropriée de la langue française. *
 3
 
 La Cour suprême répartit les postes entre les tribunaux régionaux par voie de
@@ -234,9 +221,8 @@ RS 272
 Art. 15
 Nombre de procureurs et procureures
 1
-Les ministères publics disposent au plus de six postes de procureurs et
-procureures en chef à temps complet ainsi qu’au plus de 70 postes de
-procureurs et procureures à temps complet.
+Les ministères publics disposent au plus de six postes de procureurs et procureures en chef à temps complet ainsi qu’au plus de 74 postes de procureurs
+et procureures à temps complet. *
 2
 
 Cinq postes de procureurs et procureures à temps complet au moins doivent
@@ -248,13 +234,11 @@ Le Parquet général répartit les postes entre les différents ministères publ
 Art. 16
 Ministère public des mineurs
 1
-Le Ministère public des mineurs dispose d’un poste de procureur ou
-procureure des mineurs en chef ainsi que, au plus, de douze postes de
-procureurs et procureures des mineurs à temps complet.
+Le Ministère public des mineurs dispose d’un poste de procureur ou procureure des mineurs en chef ainsi que, au plus, de douze postes de procureurs et
+procureures des mineurs à temps complet.
 2
 
-Un poste et demi au moins doit être attribué à une personne de langue
-française.
+Un poste et demi au moins doit être attribué à une personne de langue française.
 
 6 Dispositions finales
 Art. 17
@@ -308,14 +292,15 @@ Décision
 01.12.2011
 01.12.2011
 04.09.2012
+06.06.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
 01.07.2012
 01.07.2012
 01.07.2012
 01.09.2012
+01.01.2016
 
 Elément
 
@@ -328,8 +313,10 @@ Art. 3 al. 2
 Art. 13 al. 2
 Art. 14 al. 2
 Art. 8 al. 2
+Art. 15 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -340,6 +327,7 @@ modifié
 12-46
 12-46
 12-68
+17-029
 
 161.11
 
@@ -355,20 +343,22 @@ Art. 3 al. 2
 Art. 8 al. 2
 Art. 13 al. 2
 Art. 14 al. 2
+Art. 15 al. 1
 
 08.09.2009
 01.12.2011
 04.09.2012
 01.12.2011
 01.12.2011
+06.06.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2011
 01.07.2012
 01.09.2012
 01.07.2012
 01.07.2012
+01.01.2016
 
 Modification
 
@@ -379,9 +369,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 10-54
 12-46
 12-68
 12-46
 12-46
+17-029
