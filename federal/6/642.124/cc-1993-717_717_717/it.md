@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordinanza del DFF del 10 dicembre 1992 sulla scadenza e gli interessi nell'imposta federale diretta"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nell’imposta federale diretta
 
 642.124
 
-del 10 dicembre 1992 (Stato 1° gennaio 2015)
+del 10 dicembre 1992 (Stato 1° gennaio 2016)
 
 Il Dipartimento delle finanze,
 visti gli articoli 161 a 164 e 168 della legge federale del 14 dicembre 19901
@@ -142,7 +142,7 @@ Scadenza e interessi nell’imposta federale diretta. O
 
 Appendice4
 (art. 3 cpv. 2, 4 cpv. 3 e 5 cpv. 2)
-Per l’anno civile 2015, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
+Per l’anno civile 2016, all’interesse di mora (art. 3 cpv. 2), all’interesse rimunerativo
 (art. 4 cpv. 3) e agli interessi sulle eccedenze d’imposta da restituire (art. 5 cpv. 2) si
 applicano i tassi indicati nella seguente tabella5.
 In vigore per
@@ -155,25 +155,27 @@ Interesse rimunerativo
 sui pagamenti anticipati
 (in %)
 
-2015
-20146
-20137
-20128
-20119
-201010
-200911
-200812
-200713
-200614
-200515
-200416
-200317
-200218
+2016
+20156
+20147
+20138
+20129
+201110
+201011
+200912
+200813
+200714
+200615
+200516
+200417
+200318
+200219
 
 3,0
 3,0
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
@@ -185,6 +187,7 @@ sui pagamenti anticipati
 4,0
 4,0
 
+0,25
 0,25
 0,25
 0,25
@@ -215,24 +218,26 @@ sui pagamenti anticipati
 16
 17
 18
+19
 
 Introdotta dal n. I dell’O del DFF del 29 nov. 1994 (RU 1994 2786). Nuovo testo giusta il
-n. I dell’O del DFF del 19 ago. 2014, in vigore dal 1° gen. 2015 (RU 2014 2751).
+n. I dell’O del DFF del 21 ago. 2015, in vigore dal 1° gen. 2016 (RU 2015 2949).
 La tabella contiene ugualmente, per memoria, i tassi d’interesse fissati precedentemente
 che vengono ancora frequentemente utilizzati.
-Mod. del 27 set. 2013, RU 2013 3507
-Mod. del 21 set. 2012, RU 2012 5425
-Mod. del 29 set. 2011, RU 2011 4545
-Mod. del 5 nov. 2010, RU 2010 5189
-Mod. del 22 set. 2009, RU 2009 5397
-Mod. del 18 nov. 2008, RU 2008 5735
-Mod. del 17 set. 2007, RU 2007 4701
-Mod. del 9 nov. 2006, RU 2006 4661
-Mod. del 21 ott. 2005, RU 2005 5027
-Mod. del 2 nov. 2004, RU 2004 4621
-Mod. del 19 nov. 2003, RU 2003 4287
-Mod. del 19 nov. 2002, RU 2002 4055
-Mod. del 28 nov. 2001, RU 2001 3088
+Mod. del 19 ago. 2014 (RU 2014 2751).
+Mod. del 27 set. 2013 (RU 2013 3507).
+Mod. del 21 set. 2012 (RU 2012 5425).
+Mod. del 29 set. 2011 (RU 2011 4545).
+Mod. del 23 nov. 2010 (RU 2010 5189).
+Mod. del 22 set. 2009 (RU 2009 5397).
+Mod. del 18 nov. 2008 (RU 2008 5735).
+Mod. del 17 set. 2007 (RU 2007 4701).
+Mod. del 9 nov. 2006 (RU 2006 4661).
+Mod. del 21 ott. 2005 (RU 2005 5027).
+Mod. del 2 nov. 2004 (RU 2004 4621).
+Mod. del 19 nov. 2003 (RU 2003 4287).
+Mod. del 19 nov. 2002 (RU 2002 4055).
+Mod. del 28 nov. 2001 (RU 2001 3088).
 
 3
 
