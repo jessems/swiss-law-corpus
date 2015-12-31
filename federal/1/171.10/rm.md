@@ -4,8 +4,8 @@ sr: "171.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 lang: "rm"
-version: "2015-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20151101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20151101-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
