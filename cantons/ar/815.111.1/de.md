@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "815.111.1"
 title: "Gebührentarif für die Lebensmittelkontrolle"
 lang: "de"
-version: "1996-12-10"
-source: "https://ar.clex.ch/api/de/texts_of_law/815.111.1/versions/449/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/815.111.1/versions/1054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1882"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif<br>für die Lebensmittelkontrolle
 
-vom 10.12.1996 (Stand 10.12.1996)
+vom 10.12.1996 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -62,7 +62,7 @@ verordnet:
 
 ###### Art. 4 Aufwandpunktwert
 
-<sup>1</sup> Der Wert eines Aufwandpunktes beträgt Fr. 1.90. Das Departement Gesundheit passt diesen Wert in Absprache mit den Partnerkantonen der Teuerung an (LIKP von 103,0 Punkten, Stand September 1995/Basis Mai 1993 = 100).
+<sup>1</sup> Der Wert eines Aufwandpunktes beträgt Fr. 1.90. Das Departement Gesundheit und Soziales passt diesen Wert in Absprache mit den Partnerkantonen der Teuerung an (LIKP von 103,0 Punkten, Stand September 1995/Basis Mai 1993 = 100). \*
 
 ###### Art. 5 Einsicht
 
@@ -79,12 +79,14 @@ Lf. Nr. / Abl. 621
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 10.12.1996 | 10.12.1996 | Erlass | Erstfassung | 621 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 10.12.1996 | 10.12.1996 | Erstfassung | 621 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: LMG (SR 817.0)
 [^2]: VGLek (SR 817.51)
