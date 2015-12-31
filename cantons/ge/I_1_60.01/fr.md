@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177638/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/177639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ Art. 9 (11) Classification des établissements d'hébergement
 l'association Tourism & Business Hotels.
 Etablissement non classé
 
-2 Le département détermine la catégorie de l'établissement d'hébergement qui n'est pas classé ou qui conteste sa classification.
+2 L’autorité de perception détermine la catégorie de l’établissement d’hébergement qui n’est pas classé ou qui conteste sa classification. (19)
 Art. 10(11) Taxe par nuitée
 1 En application de l'article 12, alinéa 2, de la loi, les montants de la taxe de séjour par personne et par nuitée, dont une partie du produit est affectée au financement d'un titre de
 transport conformément à l'article 8 de la loi, sont les suivants :
@@ -177,9 +177,9 @@ l’article 27.
 
 200 F
 
-9° Buvettes temporaires
+9° Buvettes d’événements
 
-400 F
+400 F (18)
 
 10° Horlogerie, bijouterie (simple) et bijoux fantaisie
 
@@ -257,7 +257,10 @@ l’article 27.
 
 3 000 F
 
-29° Habillement, chaussures et maroquinerie, de luxe (grandes marques) 3 000 F
+29° Habillement, chaussures et maroquinerie, de luxe (grandes marques)
+
+3 000 F
+
 3 Les activités économiques suivantes sont taxées quelle que soit leur localisation géographique : (11)
 30° Eventaires et forains
 
@@ -393,8 +396,8 @@ l’article 27.
 3 000 F
 
 4 Les activités économiques exercées à l'intérieur des centres commerciaux sont soumises aux taxes prévues aux alinéas 2 et 3, quelle que soit leur localisation. (11)
-Art. 26A(11) Cafés-restaurants, tea-rooms et buvettes permanentes
-Les établissements publics (cafés-restaurants, tea-rooms et buvettes permanentes) sont taxés de la manière suivante :
+Art. 26A(11) Cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service restreint (18)
+Les établissements publics (cafés-restaurants, bars, buvettes permanentes et buvettes permanentes de service restreint) sont taxés de la manière suivante : (18)
 a) Zone A 750 F
 b) Zone B 400 F
 
@@ -458,20 +461,25 @@ Art. 28 Effectif du personnel
 temporaire, à l’exclusion des apprentis sous contrat et du personnel affecté exclusivement à des tâches de production industrielle ou artisanale.(4)
 2 Les temps de travail du personnel à temps partiel et temporaire sont cumulés afin d’être exprimés en postes de travail à temps complet.
 Art. 29 Réclamation
+Forme, délai et autorité compétente
+
+1 La réclamation doit être formée par écrit et adressée à l’autorité de perception dans un délai de 30 jours dès réception du bordereau. (19)
 Montant
 
-1 Tout débiteur de la taxe de promotion du tourisme qui a des réclamations à formuler au sujet du montant de la taxe qui lui est réclamée doit s’adresser au département des finances
-dans un délai de 30 jours dès réception du bordereau.(11)
-2 La réclamation doit être écrite, porter l’indication des motifs invoqués et être accompagnée de toutes les pièces justificatives probantes.
+2 La réclamation du débiteur qui conteste le montant de la taxe de promotion du tourisme qui lui est réclamée doit porter l’indication des motifs invoqués et être accompagnée de toutes
+les pièces justificatives probantes.(19)
 Assujettissement
 
-3 Le débiteur qui conteste son assujettissement à la taxe de promotion du tourisme peut en former la réclamation écrite auprès du département dans un délai de 30 jours dès réception
-du bordereau qui lui a été notifié.(11)
-4 Il lui incombe de prouver, avec indication des motifs et production des pièces justificatives utiles, que lui ou son entreprise n’entretiennent aucune relation commerciale, directe ou
-indirecte, avec des personnes résidant hors du canton de Genève.
+3 Le débiteur qui conteste son assujettissement à la taxe de promotion du tourisme doit prouver, avec indication des motifs et production des pièces justificatives utiles, que lui ou son
+entreprise n’entretiennent aucune relation commerciale, directe ou indirecte, avec des personnes résidant hors du canton de Genève. (19)
+4 L’autorité de perception rend une décision après avoir recueilli le préavis du département. (19)
 Irrecevabilité
 
 5 Les réclamations non motivées ou non accompagnées de pièces justificatives sont déclarées irrecevables. (11)
+Frais administratifs
+
+6 L’autorité de perception indemnise le département des frais administratifs générés par son activité de préavis en lui reversant une part correspondante du montant obtenu pour la
+couverture des frais de perception des taxes de séjour et de promotion du tourisme.(19)
 
 Titre V Dispositions communes
 Chapitre I Principes
@@ -506,9 +514,9 @@ Art. 34(11) Renseignements et pièces justificatives
 le cadre des contrôles prévus par l’article 30 de la loi.
 2 L'autorité de perception peut demander la comparution personnelle des débiteurs.
 Art. 35 Sommation
+
 La sommation prévue à l’article 29, alinéa 1, de la loi est adressée au débiteur qui n’a pas retourné les formules ou fourni les renseignements et pièces justificatives nécessaires dans
 les délais impartis, par pli recommandé et à ses frais.
-
 Art. 36 Taxation d’office
 1 Si le débiteur n'a pas donné suite à la sommation dans le délai fixé ou s'il a refusé de fournir des indications ou justificatifs demandés, l'autorité de perception procède à la taxation
 d’office sur la base de tous les indices concluants dont il a connaissance.(11)
@@ -530,6 +538,7 @@ Modifications du 24 juillet 2013
 
 2 Le premier mandat des membres de la commission consultative du tourisme commence le 1 er janvier 2013 et dure jusqu’au 31 mai de l’année suivant le renouvellement du Grand
 Conseil et du Conseil d’Etat.
+
 ANNEXES
 Plan secteur A aéroport
 Plan secteur A centre-ville
@@ -588,6 +597,10 @@ n.t. : chap. I du titre II, 3, 4, 38;
 a. : 5A, 6, chap. II du titre II
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 15.05.2014
+18. n.t. : 26/2 9°, 26A (note), 26A/ phr. 1
+28.10.2015
+19. n. : 29/6; n.t. : 9/2, 29/1, 29/2, 29/3, 29/4
+18.11.2015
 
 18.06.1994
 
@@ -611,3 +624,5 @@ Modifications :
 01.01.2013
 
 15.05.2014
+01.01.2016
+01.01.2016
