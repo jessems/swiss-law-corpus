@@ -4,33 +4,34 @@ sr: "441.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Bundesgesetz vom 5. Oktober 2007 über die Landessprachen und die Verständigung zwischen den Sprachgemeinschaften (Sprachengesetz, SpG)"
 lang: "rm"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20100101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20100101-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 441.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha federala
 davart las linguas naziunalas e la chapientscha
 tranter las cuminanzas linguisticas
-(lescha da linguas, LLing)
-dals 5 d’october 2007 (stadi dal 1. da schaner 2010)
+(Lescha da linguas, LLing)
+dals 5 d’october 2007 (stadi dal 1. da schaner 2016)
 
-Attenziun: Las midadas per ils 1.1.2016 n’èn betg anc integradas.
+Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
 
-L’assamblea federala da la confederaziun svizra,
-sa basond sin ils artitgels 4, 18 e 70 da la constituziun federala1,
-suenter avair gì invista dal rapport da la cumissiun per scienza, educaziun e cultura
-dal cussegl naziunal dals 15 da settember 20062
-e da la posiziun dal cussegl federal dals 18 d’october 20063,
+L’Assamblea federala da la Confederaziun svizra,
+sa basond sin ils artitgels 4, 18 e 70 da la Constituziun federala1,
+suenter avair gì invista dal rapport da la Cumissiun per scienza, educaziun e cultura
+dal Cussegl naziunal dals 15 da settember 20062 e da la posiziun dal Cussegl federal
+dals 18 d’october 20063,
 concluda:
 
-1. part: Disposiziuns generalas
+1. part
+
+Disposiziuns generalas
+
 Art. 1
 
 Object
@@ -60,20 +61,20 @@ Art. 2
 
 Intent
 
-Cun questa lescha vul la confederaziun:
+Cun questa lescha vul la Confederaziun:
 CULF 2009 6605
 1
 CS 101
 2
-fegl uffizial federal 2006 8977
+Fegl uffizial federal 2006 8977
 3
-fegl uffizial federal 2006 9047
+Fegl uffizial federal 2006 9047
 
 1
 
 441.1
 
-Lingua. Art. Cultura
+Lingua
 
 a.
 
@@ -96,7 +97,7 @@ Art. 3
 
 Princips
 
-1 Ademplind sias incumbensas resguarda la confederaziun spezialmain ils suandants
+1 Ademplind sias incumbensas resguarda la Confederaziun spezialmain ils suandants
 
 princips:
 a.
@@ -118,9 +119,12 @@ ella promova la chapientscha tranter las cuminanzas linguisticas.
 
 2 Per ademplir sias incumbensas da politica da linguas e da chapientscha collavura la
 
-confederaziun stretgamain cun ils chantuns.
+Confederaziun stretgamain cun ils chantuns.
 
-2. part: Linguas uffizialas da la confederaziun
+2. part
+
+Linguas uffizialas da la Confederaziun
+
 Art. 4
 
 Champ d’applicaziun
@@ -129,27 +133,27 @@ Champ d’applicaziun
 
 a.
 
-l’assamblea federala e ses organs;
+l’Assamblea federala e ses organs;
 
 b.
 
-il cussegl federal;
+il Cussegl federal;
 
 c.
 
-l’administraziun federala tenor l’artitgel 2 alineas 1 fin 3 da la lescha davart
-l’organisaziun da la regenza e da l’administraziun dals 21 da mars 19974
+l’administraziun federala tenor l’artitgel 2 alineas 1 fin 3 da la Lescha dals
+21 da mars 19974 davart l’organisaziun da la regenza e da l’administraziun
 (LORA);
 
 d.
 
-ils tribunals federals;
+ils Tribunals federals;
 
 e.
 
-las cumissiuns extraparlamentaras da la confederaziun.
+las cumissiuns extraparlamentaras da la Confederaziun.
 
-2 Sche las finamiras ch’èn fixadas en questa lescha pretendan quai, po il cussegl
+2 Sche las finamiras ch’èn fixadas en questa lescha pretendan quai, po il Cussegl
 
 federal prevair che:
 
@@ -179,7 +183,7 @@ Art. 5
 
 Linguas uffizialas
 
-1 Las linguas uffizialas da la confederaziun èn il tudestg, il franzos ed il talian. Il
+1 Las linguas uffizialas da la Confederaziun èn il tudestg, il franzos ed il talian. Il
 
 rumantsch è lingua uffiziala en il contact cun persunas da questa lingua.
 2 Las autoritads federalas dovran las linguas uffizialas en lur furmas da standard.
@@ -200,7 +204,7 @@ in’autra lingua uffiziala.
 3 Las persunas da lingua rumantscha pon sa drizzar a las autoritads federalas en lur
 
 idioms u en rumantsch grischun. Quellas respundan en rumantsch grischun.
-4 Il cussegl federal po restrenscher la libra tscherna da las linguas uffizialas per il
+4 Il Cussegl federal po restrenscher la libra tscherna da las linguas uffizialas per il
 
 contact cun autoritads, da las qualas l’activitad è limitada sin ina part dal territori
 svizzer.
@@ -216,7 +220,7 @@ Chapaivladad
 1 Las autoritads federalas sa stentan da duvrar ina lingua adequata, clera e chapaivla
 
 sco er formulaziuns na sexistas.
-2 Il cussegl federal prenda las mesiras necessarias; el procura spezialmain per la
+2 Il Cussegl federal prenda las mesiras necessarias; el procura spezialmain per la
 
 scolaziun e per la furmaziun supplementara dal persunal e per ils meds auxiliars
 necessaris.
@@ -224,42 +228,39 @@ Art. 8
 
 Assamblea federala
 
-1 En la consultaziun da las chombras federalas e da lur cumissiuns s’exprima mintga
+1 En la consultaziun da las Chombras federalas e da lur cumissiuns s’exprima mintga
 
 deputada e mintga deputà en ina lingua naziunala da sia tscherna.
-2 Per la consultaziun en las chombras federalas ed en lur cumissiuns duain las
+2 Per la consultaziun en las Chombras federalas ed en lur cumissiuns duain las
 
-missivas, ils rapports, ils sbozs da relaschs e las propostas per regla star a
-disposiziun en tudestg, en franzos ed en talian.
+missivas, ils rapports, ils sbozs da decrets e las propostas per regla star a disposiziun
+en tudestg, en franzos ed en talian.
 Art. 9
 
 Cussegl federal ed administraziun federala
 
-1 Las commembras ed ils commembers dal cussegl federal, la chanceliera federala u
+1 Las commembras ed ils commembers dal Cussegl federal, la chanceliera federala u
 
 il chancelier federal e las emploiadas ed ils emploiads da l’administraziun federala
 lavuran tenor libra tscherna en lingua tudestga, franzosa u taliana.
 2 Las patrunas federalas ed ils patruns federals en il senn da la legislaziun davart il
-persunal da la confederaziun mettan a disposiziun ils meds auxiliars necessaris.
+persunal da la Confederaziun mettan a disposiziun ils meds auxiliars necessaris.
 
 3
 
 441.1
-
-Lingua. Art. Cultura
-
 Art. 10
+
+Lingua
 
 Publicaziuns en tudestg, franzos e talian
 
-1 Relaschs
+1 Ils decrets da la Confederaziun ed auters texts che ston vegnir publitgads en la
 
-da la confederaziun ed auters texts che ston vegnir publitgads
-uffizialmain tenor la lescha davart las publicaziuns uffizialas dals 18 da zercladur
-20045 u sin fundament d’autras disposiziuns dal dretg federal vegnan publitgads en
-tudestg, en franzos ed en talian, sche la lescha davart las publicaziuns uffizialas na
-dispona betg autramain.
-
+Collecziun uffiziala ed en la Collecziun sistematica dal dretg federal u en il Fegl
+uffizial federal tenor la Lescha dals 18 da zercladur 20045 davart las publicaziuns
+uffizialas u sin fundament d’autras disposiziuns dal dretg federal, vegnan publitgads
+en tudestg, en franzos ed en talian, sche la lescha na dispona betg autramain.6
 2 La publicaziun vegn fatga a medem temp en tudestg, en franzos ed en talian.
 
 Art. 11
@@ -267,8 +268,8 @@ Art. 11
 Publicaziuns en rumantsch
 
 Texts d’impurtanza speziala sco er il material per las elecziuns e per las votaziuns
-federalas vegnan publitgads er en rumantsch. La chanzlia federala definescha quests
-texts suenter avair consultà la chanzlia chantunala dal Grischun ed ils posts federals
+federalas vegnan publitgads er en rumantsch. La Chanzlia federala definescha quests
+texts suenter avair consultà la Chanzlia chantunala dal Grischun ed ils posts federals
 interessads.
 Art. 12
 
@@ -291,62 +292,61 @@ c.
 
 las inscripziuns sin lur edifizis.
 
-3 Documents
+3 Documents da legitimaziun persunals vegnan realisads en las quatter linguas uffi-
 
-da legitimaziun persunals vegnan realisads en las quatter linguas
+zialas.
+4 Ils formulars da la Confederaziun ch’èn destinads per il public ston star a disposi-
 
-uffizialas.
-4 Ils
-
-formulars da la confederaziun ch’èn destinads per il public ston star a
-disposiziun en tut las linguas uffizialas. Las autoritads federalas pon prevair
-excepziuns per formulars ch’èn destinads per in circul da persunas limità.
+ziun en tut las linguas uffizialas. Las autoritads federalas pon prevair excepziuns per
+formulars ch’èn destinads per in circul da persunas limità.
 Art. 13
 
 Contracts internaziunals
 
 1 Per ils contracts bilaterals ch’èn suttamess a l’obligaziun da vegnir publitgads sto
 
-exister ina versiun originala en almain ina lingua uffiziala da la confederaziun.
+exister ina versiun originala en almain ina lingua uffiziala da la Confederaziun.
 2 Per ils contracts multilaterals ch’èn suttamess a l’obligaziun da vegnir publitgads
 
 ston ins tschertgar da realisar ina versiun originala en almain ina lingua uffiziala da
-la confederaziun.
-3 Resalvadas restan excepziuns tenor l’artitgel 14 alinea 2 da la lescha davart las
+la Confederaziun.
+3 Resalvadas restan excepziuns tenor l’artitgel 14 alinea 2 da la Lescha dals 18 da
 
-publicaziuns uffizialas dals 18 da zercladur 20046 e sin fundament da disposiziuns
+zercladur 20047 davart las publicaziuns uffizialas e sin fundament da disposiziuns
 spezialas da la legislaziun federala.
-
 5
 6
+7
 
 4
 
 CS 170.512
+Versiun tenor la cifra 5 da l’agiunta tar la LF dals 26 da settember 2014, en vigur dapi il
+1. da schaner 2016 (CULF 2015 3977; Fegl uffizial federal 2013 7057).
 CS 170.512
 
 Lescha da linguas
 
 441.1
 
-3. part:
+3. part
 Promoziun da la chapientscha e dal barat tranter las cuminanzas
 linguisticas
 Art. 14
 
 Barat scolastic
 
-1 La confederaziun ed ils chantuns promovan il barat da scolaras e da scolars sco er
+1 La Confederaziun ed ils chantuns promovan il barat da scolaras e da scolars sco er
 
 da persunas d’instrucziun da tut ils stgalims da scola.
-2 La confederaziun po conceder agids finanzials als chantuns sco er ad organisaziuns
+2 La Confederaziun po conceder agids finanzials als chantuns sco er ad organisa-
 
-da barat.
+ziuns da barat.
 Art. 15
 
 Instrucziun
 
-1 La confederaziun ed ils chantuns procuran en il rom da lur cumpetenza che la
+1 La Confederaziun ed ils chantuns procuran en il rom da lur cumpetenza che la
 
 lingua d’instrucziun, numnadamain en sia furma da standard, vegnia suttamessa ad
 ina tgira speziala sin tut ils stgalims da l’instrucziun.
@@ -356,14 +356,13 @@ emprendan e da las persunas che instrueschan.
 3 En il rom da lur cumpetenza s’engaschan els per ina instrucziun da linguas estras
 
 che garantescha che las scolaras ed ils scolars disponan a la fin dal temp da scola
-obligatoric da cumpetenzas en almain ina segunda lingua naziunala ed en
-in’ulteriura lingua estra. L’instrucziun en las linguas naziunalas tegna quint dals
-aspects culturals d’in pajais pluriling.
+obligatoric da cumpetenzas en almain ina segunda lingua naziunala ed en in’ulteriura lingua estra. L’instrucziun en las linguas naziunalas tegna quint dals aspects
+culturals d’in pajais pluriling.
 Art. 16
 
 Ulteriuras mesiras da promoziun linguistica
 
-La confederaziun po conceder als chantuns agids finanzials per:
+La Confederaziun po conceder als chantuns agids finanzials per:
 a.
 
 concepir las premissas da basa per l’instrucziun d’ina segunda e d’ina terza
@@ -371,8 +370,7 @@ lingua naziunala;
 
 b.
 
-promover las enconuschientschas da la lingua naziunala locala da las
-persunas d’ina autra lingua;
+promover las enconuschientschas da la lingua naziunala locala da las persunas d’ina autra lingua;
 
 c.
 
@@ -384,13 +382,13 @@ Art. 17
 Instituziun scientifica per promover la plurilinguitad
 
 Per coordinar, per introducir e per realisar la perscrutaziun applitgada en il sectur da
-las linguas e da la plurilinguitad pon la confederaziun ed ils chantuns sustegnair in
+las linguas e da la plurilinguitad pon la Confederaziun ed ils chantuns sustegnair in
 center da cumpetenza scientific ch’è adattà per quai.
 Art. 18
 
 Sustegn d’organisaziuns
 
-La confederaziun po conceder agids finanzials a:
+La Confederaziun po conceder agids finanzials a:
 a.
 
 agenturas da novitads d’impurtanza naziunala che rapportan davart las
@@ -399,14 +397,13 @@ quatter regiuns linguisticas dal pajais;
 
 441.1
 
-Lingua. Art. Cultura
+Lingua
 
 b.
 
-organisaziuns ed instituziuns senza finamira da rendita d’impurtanza
-naziunala che – tras lur activitad en almain ina regiun linguistica –
-promovan la chapientscha u prestan lavur da basa per promover la
-plurilinguitad ed intermedieschan ils resultats da questa lavur;
+organisaziuns ed instituziuns senza finamira da rendita d’impurtanza naziunala che – tras lur activitad en almain ina regiun linguistica – promovan
+la chapientscha u prestan lavur da basa per promover la plurilinguitad ed
+intermedieschan ils resultats da questa lavur;
 
 c.
 
@@ -417,29 +414,32 @@ Art. 19
 
 Agids finanzials per translaziuns
 
-La confederaziun po conceder agids finanzials ad organisaziuns ed ad instituziuns
+La Confederaziun po conceder agids finanzials ad organisaziuns ed ad instituziuns
 senza finamira da rendita, ch’èn activas en l’entira Svizra, per translaziuns en scrit
 tranter las linguas naziunalas.
 Art. 20
 
 Plurilinguitad en il servetsch public
 
-La confederaziun promova las enconuschientschas da ses persunal en las linguas
+La Confederaziun promova las enconuschientschas da ses persunal en las linguas
 naziunalas.
 1
 
-2 La confederaziun procura per ina represchentanza adequata da las cuminanzas
+2 La Confederaziun procura per ina represchentanza adequata da las cuminanzas
 
 linguisticas en las autoritads federalas sco er en las cumissiuns extraparlamentaras
 ed ella promova la plurilinguitad en l’armada.
 3 La
 
-confederaziun ed ils chantuns sa mettan a disposiziun vicendaivlamain e
+Confederaziun ed ils chantuns sa mettan a disposiziun vicendaivlamain e
 gratuitamain las bancas da datas terminologicas.
 
-4. part: Sustegn dals chantuns plurilings
+4. part
+
+Sustegn dals chantuns plurilings
+
 Art. 21
-1 En il rom dals credits approvads conceda la confederaziun agids finanzials als
+1 En il rom dals credits approvads conceda la Confederaziun agids finanzials als
 
 chantuns plurilings per ademplir lur incumbensas spezialas.
 2 Chantuns plurilings èn ils chantuns Berna, Friburg, Grischun e Vallais.
@@ -462,10 +462,10 @@ Lescha da linguas
 
 441.1
 
-5. part:
+5. part
 Mantegniment e promoziun da la lingua e cultura rumantscha e taliana
 Art. 22
-1 En il rom dals credits approvads conceda la confederaziun agids finanzials als
+1 En il rom dals credits approvads conceda la Confederaziun agids finanzials als
 
 chantuns Grischun e Tessin per sustegnair:
 a.
@@ -482,24 +482,25 @@ c.
 
 l’activitad editoriala en la Svizra rumantscha e taliana.
 
-2 Cun
+2 Cun l’intent da mantegnair e da promover la lingua rumantscha po la Confedera-
 
-l’intent da mantegnair e da promover la lingua rumantscha po la
-confederaziun sustegnair mesiras en favur da la pressa rumantscha.
-
-3 L’agid finanzial da la confederaziun importa maximalmain 75 pertschient dals
+ziun sustegnair mesiras en favur da la pressa rumantscha.
+3 L’agid finanzial da la Confederaziun importa maximalmain 75 pertschient dals
 
 custs totals.
 
-6. part: Execuziun ed evaluaziun
+6. part
+
+Execuziun ed evaluaziun
+
 Art. 23
 
 Concessiun d’agids finanzials
 
-1 La confederaziun conceda ils agids finanzials sin dumonda. Las dumondas ston dar
+1 La Confederaziun conceda ils agids finanzials sin dumonda. Las dumondas ston
 
-infurmaziuns davart las mesiras previsas e cuntegnair in plan da finanziaziun.
-2 La confederaziun conceda agids finanzials en furma d’ina cunvegna da prestaziun
+dar infurmaziuns davart las mesiras previsas e cuntegnair in plan da finanziaziun.
+2 La Confederaziun conceda agids finanzials en furma d’ina cunvegna da prestaziun
 
 u d’ina disposiziun. Las cunvegnas da prestaziun vegnan, sche pussaivel, fatgas per
 plirs onns.
@@ -513,12 +514,10 @@ Art. 25
 
 Rapport ed evaluaziun
 
-1 Ils
+1 Ils chantuns, las organisaziuns e las instituziuns rapportan periodicamain a la Con-
 
-chantuns, las organisaziuns e las instituziuns rapportan periodicamain a la
-confederaziun davart il diever dals agids finanzials.
-
-2 La confederaziun examinescha regularmain l’opportunitad e l’efficacitad da las
+federaziun davart il diever dals agids finanzials.
+2 La Confederaziun examinescha regularmain l’opportunitad e l’efficacitad da las
 
 mesiras.
 
@@ -526,9 +525,12 @@ mesiras.
 
 441.1
 
-Lingua. Art. Cultura
+Lingua
 
-7. part: Disposiziuns finalas
+7. part
+
+Disposiziuns finalas
+
 Art. 26
 
 Aboliziun e midada dal dretg vertent
@@ -539,53 +541,36 @@ Art. 27
 Referendum ed entrada en vigur
 
 1 Questa lescha è suttamessa al referendum facultativ.
-2 Il cussegl federal fixescha l’entrada en vigur.
+2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2010
-La cifra I da l’agiunta vegn messa en vigur il medem mument sco l’ordinaziun da linguas.7
-
-7
+Data da l’entrada en vigur:8 1. da schaner 2010
+La cifra I da l’agiunta vegn messa en vigur il medem mument sco l’Ordinaziun da linguas.
 
 8
 
-COCF dals 4 da december 2009 (CULF 2009 6612)
+8
 
-441.1
+COCF dals 4 da december 2009.
 
 Lescha da linguas
 
+441.1
 Agiunta
 (art. 26)
 
 Aboliziun e midada dal dretg vertent
 I
-La lescha federala dals 6 d’october 19958 davart agids finanzials per mantegnair e
+La Lescha federala dals 6 d’october 19959 davart agids finanzials per mantegnair e
 promover la lingua e cultura rumantscha e taliana vegn abolida.
 II
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
+…10
 
-1. Lescha davart las publicaziuns uffizialas dals 18 da zercladur 20049
-Art. 15
-abolì
-
-2. Lescha federala dals 4 da december 194710 davart la procedura civila
-Art. 4 al. 1
-…
-
-3. Lescha federala dals 15 da zercladur 193411 davart la procedura
-penala
-Art. 97 al. 2
-…
-
-8
 9
 10
-11
 
-CULF 1996 2280 2514
-CS 170.512
-CS 273; la midada che vegn preschentada qua sutvart è integrada en il relasch numnà
-CS 312.0; la midada che vegn preschentada qua sutvart è integrada en il relasch numnà
+[CULF 1996 2280 2514]
+Las midadas pon vegnir consultadas en la CULF 2009 6605.
 
 9
 
@@ -593,4 +578,4 @@ CS 312.0; la midada che vegn preschentada qua sutvart è integrada en il relasch
 
 10
 
-Lingua. Art. Cultura
+Lingua

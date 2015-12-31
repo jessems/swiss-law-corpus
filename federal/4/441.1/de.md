@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Bundesgesetz vom 5. Oktober 2007 über die Landessprachen und die Verständigung zwischen den Sprachgemeinschaften (Sprachengesetz, SpG)"
 short: "SpG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20100101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zwischen den Sprachgemeinschaften
 441.1
 
 (Sprachengesetz, SpG)
-vom 5. Oktober 2007 (Stand am 1. Januar 2010)
+vom 5. Oktober 2007 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 4, 18 und 70 der Bundesverfassung1,
@@ -85,7 +85,7 @@ BBl 2006 9047
 
 441.1
 
-Sprache. Kunst. Kultur
+Sprache
 
 Art. 3
 
@@ -188,11 +188,10 @@ Wahl tun.
 
 Sie können sich mit den Personen, die an sie gelangen, auf eine andere Amtssprache
 einigen.
-3 Personen
+3 Personen rätoromanischer Sprache können sich in deren Idiomen oder in Rum-
 
-rätoromanischer Sprache können sich in deren Idiomen oder in Rumantsch grischun an die Bundesbehörden wenden. Diese antworten in Rumantsch
+antsch grischun an die Bundesbehörden wenden. Diese antworten in Rumantsch
 grischun.
-
 4 Der Bundesrat kann die freie Wahl der Amtssprachen einschränken für den Ver-
 
 kehr mit Behörden, deren Tätigkeit regional begrenzt ist.
@@ -236,18 +235,17 @@ erforderlichen Hilfsmittel zur Verfügung.
 3
 
 441.1
-
-Sprache. Kunst. Kultur
-
 Art. 10
+
+Sprache
 
 Veröffentlichungen in Deutsch, Französisch und Italienisch
 
 1 Die Erlasse des Bundes und andere Texte, die nach dem Publikationsgesetz vom
 
-18. Juni 20045 oder aufgrund anderer Bestimmungen des Bundesrechts amtlich zu
+18. Juni 20045 oder aufgrund anderer Bestimmungen des Bundesrechts in der Amtlichen und der Systematischen Sammlung des Bundesrechts oder im Bundesblatt zu
 veröffentlichen sind, werden in Deutsch, Französisch und Italienisch veröffentlicht,
-soweit das Gesetz nichts anderes vorsieht.
+soweit das Gesetz nichts anderes vorsieht.6
 2 Die Veröffentlichung erfolgt gleichzeitig in Deutsch, Französisch und Italienisch.
 
 Art. 11
@@ -295,14 +293,17 @@ achten, dass eine Originalfassung in mindestens einer Amtssprache des Bundes
 erstellt wird.
 3 Vorbehalten bleiben Ausnahmen nach Artikel 14 Absatz 2 des Publikationsgeset-
 
-zes vom 18. Juni 20046 und aufgrund besonderer Bestimmungen der Bundesgesetzgebung.
+zes vom 18. Juni 20047 und aufgrund besonderer Bestimmungen der Bundesgesetzgebung.
 
 5
 6
+7
 
 4
 
 SR 170.512
+Fassung gemäss Anhang Ziff. 5 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
+(AS 2015 3977; BBl 2013 7057).
 SR 170.512
 
 441.1
@@ -377,7 +378,7 @@ vier Sprachregionen des Landes berichten;
 
 441.1
 
-Sprache. Kunst. Kultur
+Sprache
 
 b.
 
@@ -489,7 +490,7 @@ nahmen.
 
 441.1
 
-Sprache. Kunst. Kultur
+Sprache
 
 7. Abschnitt: Schlussbestimmungen
 Art. 26
@@ -506,9 +507,9 @@ Referendum und Inkrafttreten
 
 Datum des Inkrafttretens: 1. Januar 2010
 Ziffer I des Anhangs wird zum gleichen Zeitpunkt wie die Sprachenverordnung in Kraft
-gesetzt.7
+gesetzt.8
 
-7
+8
 
 8
 
@@ -522,33 +523,18 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Bundesgesetz vom 6. Oktober 19958 über Finanzhilfen für die Erhaltung und
+Das Bundesgesetz vom 6. Oktober 19959 über Finanzhilfen für die Erhaltung und
 Förderung der rätoromanischen und der italienischen Sprache und Kultur wird
 aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…10
 
-1. Publikationsgesetz vom 18. Juni 20049
-Art. 15
-Aufgehoben
-
-2. Bundesgesetz vom 4. Dezember 194710 über den Bundeszivilprozess
-Art. 4 Abs. 1
-…
-
-3. Bundesgesetz vom 15. Juni 193411 über die Bundesstrafrechtspflege
-Art. 97 Abs. 2
-…
-
-8
 9
 10
-11
 
-AS 1996 2280 2514
-SR 170.512
-SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1996 2280 2514]
+Die Änderungen können unter AS 2009 6605 konsultiert werden
 
 9
 
@@ -556,4 +542,4 @@ SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 10
 
-Sprache. Kunst. Kultur
+Sprache
