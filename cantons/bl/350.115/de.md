@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Brandschutzabgaben"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/1710/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/350.115/versions/1711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Versicherungsprämien und die Brandschutzabgaben
 
-Vom 18.02.2015 (Stand 01.01.2015)
+Vom 18.02.2015 (Stand 01.01.2016)
 
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 
@@ -24,6 +24,8 @@ beschliesst:
 ###### § 1
 
 <sup>1</sup> Der Index der Versicherungswerte für das Jahr 2015 beträgt 137 Punkte.
+
+<sup>2</sup> Der Index der Versicherungswerte für das Jahr 2016 beträgt 137 Punkte. \*
 
 # 1 Gebäude-Feuer- und Gebäude-Elementarschadenversicherung, Tarifsätze (Versicherungsprämie, Brandschutzabgabe) je CHF 1'000 Versicherungswert
 
@@ -110,11 +112,13 @@ GS 2015.020
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 18.02.2015 | 01.01.2015 | Erlass | Erstfassung | GS 2015.020 |
+| 16.09.2015 | 01.01.2016 | § 1 Abs. 2 | eingefügt | GS 2016.087 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.02.2015 | 01.01.2015 | Erstfassung | GS 2015.020 |
+| § 1 Abs. 2 | 16.09.2015 | 01.01.2016 | eingefügt | GS 2016.087 |
 
 [^1]: GS 27.690, SGS 350
