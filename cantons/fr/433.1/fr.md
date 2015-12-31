@@ -1,826 +1,564 @@
 ---
 jurisdiction: "FR"
 number: "433.1"
-title: "Gesetz über die Pädagogische Hochschule"
+title: "Gesetz über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/32107/fr"
+version: "2016-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.1/versions/7130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6589"
-format: "pdf"
+format: "lexwork"
 ---
 
 433.1
-Loi
-du 4 octobre 1999
 
-sur la Haute Ecole pédagogique (LHEP) 1)
-1) Acte classé sous 412.2.1 jusqu’au 31.12.2015.
+Loi sur la Haute Ecole pédagogique Fribourg
+
+(LHEPF)
+
+du 21.05.2015 (version entrée en vigueur le 01.01.2016)
 
 Le Grand Conseil du canton de Fribourg
-Vu le message du Conseil d’Etat du 30 mars 1999 ;
+
+Vu la loi fédérale du 30 septembre 2011 sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles;
+
+Vu le message 2014-DICS-74 du Conseil d'Etat du 3 février 2015;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-CHAPITRE PREMIER
-Dispositions générales
-Art. 1
-Définition et rôle
-1 La Haute Ecole pédagogique (ci-après : la HEP) est une école du degré
-tertiaire pour la formation professionnelle pédagogique.
-2 La HEP a pour missions :
-a) d’assurer la formation initiale des enseignants et enseignantes des
-degrés préscolaire et primaire ainsi que leur accompagnement en début
-d’activité professionnelle ;
-b) d’organiser, de promouvoir et de coordonner, en collaboration avec les
-services et organisations concernés, la formation continue du personnel
-enseignant œuvrant en particulier dans l’enseignement préscolaire et
-primaire et dans les écoles du cycle d’orientation et du degré secondaire
-supérieur, ainsi que de leurs cadres et des personnes assurant leur
-formation ;
-c) de contribuer, en collaboration étroite avec l’Université, à la recherche
-et au développement en matière d’éducation et de formation ;
-d) de mettre à la disposition du personnel enseignant mentionné sous la
-lettre b les ressources documentaires et technologiques nécessaires à sa
-pratique professionnelle et à sa formation ;
-
-1
-
-Haute Ecole pédagogique – L
-
-433.1
-
-e) de promouvoir la maîtrise de la langue partenaire chez les enseignants
-et enseignantes et de développer le bilinguisme.
-3 Dans l’accomplissement de ses missions, la HEP veille à promouvoir le
-sens de la responsabilité pédagogique et sociale des enseignants et
-enseignantes. En tant que haute école spécialisée, elle contribue au
-développement scientifique, éthique, culturel et artistique de la société.
-Art. 2
-
-Statut
-
-La HEP est un établissement de droit public sans personnalité morale,
-rattaché à la Direction dont relève la formation professionnelle du
-personnel enseignant 1) (ci-après : la Direction).
-1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
-
-Art. 3
-Langues d’enseignement
-1 La formation des enseignants et enseignantes et les activités de
-développement pédagogique sont assurées dans les deux langues officielles
-du canton.
-2 Pour une part des formations dispensées, la HEP recourt au bilinguisme et
-notamment à l’immersion linguistique.
-3 La HEP s’assure que les enseignants et enseignantes, au terme de leur
-formation initiale, maîtrisent de manière effective la langue partenaire et
-soient capables d’enseigner une discipline dans cette deuxième langue.
-Art. 4
-
-Formation initiale des enseignants et enseignantes des degrés
-secondaires et de l’enseignement spécialisé
-1 La formation initiale des enseignants et enseignantes du cycle
-d’orientation, de l’enseignement secondaire supérieur et de l’enseignement
-en pédagogie curative (enseignement spécialisé) est confiée à l’Université.
-2 Les plans d’études et les règlements relatifs à ces formations sont adoptés
-par l’Université et ratifiés par la Direction, en conformité avec les
-règlements intercantonaux de reconnaissance des diplômes.
-Art. 5
-
-Coopération entre la HEP et l’Université
-
-1 La HEP et l’Université collaborent étroitement à l’accomplissement des
-
-missions énumérées à l’article premier al. 2.
-
-2 Elles sont tenues d’œuvrer de concert à leur rapprochement progressif en
-
-vue de la création d’un centre unique de formation et de compétences.
-3 Les deux institutions sont étroitement associées par la voie d’une
-convention de coopération. Celle-ci est soumise à la ratification du Conseil
-
-2
-
-Haute Ecole pédagogique – L
-
-433.1
-
-d’Etat et se concrétise au travers du contrat de prestations liant l’Etat à
-l’Université.
-4 La convention règle en particulier :
-a) les conditions liées au statut des étudiants et étudiantes ;
-b) l’organisation de troncs communs dans la formation professionnelle des
-diverses catégories d’enseignants et enseignantes ;
-c) les conditions administratives et financières applicables lors de
-l’échange de cours et de toute autre prestation ;
-d) l’organisation et le fonctionnement du service commun de recherche sur
-l’enseignement et la formation ;
-e) l’organisation et la collaboration sur le plan de la formation continue du
-personnel enseignant et de la formation des formateurs et formatrices ;
-f) la collaboration des bibliothèques et services documentaires de la HEP
-et des départements universitaires concernés ;
-g) les modalités de fonctionnement de l’organe commun chargé de sa mise
-en œuvre et de sa gestion.
-Art. 6
-
-Collaborations avec d’autres institutions
-
-La HEP développe des collaborations avec d’autres hautes écoles et
-institutions ainsi qu’avec les organes régionaux, nationaux et internationaux
-de formation des enseignants et enseignantes.
-Art. 7
-
-Conférence de la formation pédagogique
-a) Rôle
-1 Une conférence de la formation pédagogique est instituée comme organe
-d’orientation et de coordination de la formation des enseignants et
-enseignantes pour les degrés préscolaire et primaire, pour l’enseignement
-spécialisé et pour les écoles du cycle d’orientation ainsi que du degré
-secondaire supérieur.
-2 Elle est rattachée administrativement à la Direction.
-Art. 8
-b) Attributions
-La conférence de la formation pédagogique a les attributions suivantes :
-a) élaborer, à l’intention de la Direction, des lignes directrices et des
-propositions au sujet de la formation initiale et continue du personnel
-enseignant et de la recherche appliquée en éducation ;
-b) mettre en œuvre la convention de coopération entre la HEP et
-l’Université et veiller au rapprochement progressif de ces deux
-institutions sur le plan de la formation des enseignants et enseignantes ;
-3
-
-Haute Ecole pédagogique – L
-
-433.1
-
-c) examiner toute autre question de portée générale concernant la
-formation des enseignants et enseignantes.
-Art. 9
-
-c) Composition et fonctionnement
-
-1 La conférence de la formation pédagogique se compose d’un président ou
-
-d’une présidente, d’un vice-président ou d’une vice-présidente, de dix à
-treize autres membres et d’une personne assumant le secrétariat nommés
-par le Conseil d’Etat. La durée de leur mandat est de quatre ans,
-renouvelable une fois. La conférence est présidée par le conseiller d’EtatDirecteur ou la conseillère d’Etat-Directrice.
-2 Des personnes représentant les associations professionnelles d’enseignants
-et d’enseignantes, proposées par les associations elles-mêmes, la Direction,
-les milieux économiques et culturels, l’Université, la HEP et d’autres
-institutions de formation font partie de la conférence de la formation
-pédagogique. Toutes sont choisies en fonction de leurs compétences et de
-manière que soient représentées les deux communautés linguistiques.
-3 La conférence de la formation pédagogique peut s’organiser en souscommissions ou désigner des groupes de travail, notamment en matière de
-formation continue ou de recherche et développement.
-4 Elle crée un organe commun à la HEP et à l’Université en vue d’assurer la
-mise en œuvre de la convention de coopération liant ces institutions. Elle en
-fixe la composition et les attributions.
-5 Le Conseil d’Etat édicte des dispositions sur son fonctionnement.
-CHAPITRE 2
-Statut des étudiants et étudiantes et des formateurs et formatrices
-A. Etudiants et étudiantes
-Art. 10
-
-Admission
-
-1 Les personnes candidates à l’admission à la HEP doivent être titulaires
-
-d’un certificat de maturité gymnasiale reconnu par la Confédération.
-La Direction décide des équivalences et définit les exigences
-complémentaires requises pour les personnes ne possédant pas le certificat
-fédéral de maturité gymnasiale.
-3 Toutes les personnes candidates sont astreintes à une procédure
-d’admission dont les modalités et les exigences sont fixées par le
-règlement.
-2
-
-4
-
-433.1
-
-Haute Ecole pédagogique – L
-
-4 Leur admission peut être exceptionnellement limitée dans la mesure où, en
-
-raison de capacités d’accueil insuffisantes de la HEP ou de manque de
-places de stage, la qualité de la formation ne peut plus être garantie.
-5 Sur la proposition de la Direction, le Conseil d’Etat est compétent pour
-introduire d’année en année une telle mesure. La sélection des personnes
-candidates est opérée en fonction de leurs aptitudes aux études
-pédagogiques.
-Art. 11
-
-Responsabilisation
-
-Les études sont organisées de manière à promouvoir l’autonomie des
-étudiants et étudiantes, leur sens des responsabilités et de la solidarité. Une
-attention particulière est portée à leur aptitude à travailler en groupe.
-Art. 12
-Droits et obligations
-1 Les étudiants et étudiantes prennent une part active à la vie de
-l’établissement. Ils ont le droit, individuellement et collectivement, d’être
-informés par le conseil de direction sur les questions les concernant et
-d’adresser aux organes de direction des propositions concernant le
-fonctionnement de la HEP et de ses secteurs.
-2 Pour exercer les droits de participation qui leur sont reconnus par la loi et
-le règlement, les étudiants et étudiantes constituent une assemblée groupant
-les deux sections linguistiques.
-3 Les étudiants et étudiantes sont tenus de se conformer au règlement
-d’exécution de la loi, au règlement des études et aux directives internes de
-la HEP.
-Art. 13
-
-Ecolage et autres taxes
-
-1 La fréquentation de la HEP est soumise à un écolage.
-2 Les prestations particulières de la HEP peuvent faire l’objet de taxes.
-3 Les écolages et les taxes sont fixés par le Conseil d’Etat. Ils sont perçus
-
-par l’administration de la HEP auprès des étudiants et étudiantes.
-
-4 Lors de la fixation des écolages, le Conseil d’Etat peut tenir compte du
-
-domicile extracantonal des étudiants
-intercantonaux demeurent réservés.
-
-et
-
-étudiantes ;
-
-les
-
-accords
-
-Art. 14
-Sanctions disciplinaires
-1 L’étudiant ou l’étudiante qui, de manière fautive, viole des dispositions
-légales ou réglementaires ou qui manifeste un comportement indigne d’une
-personne appelée à enseigner est passible de sanctions disciplinaires.
-
-5
-
-Haute Ecole pédagogique – L
-
-433.1
-
-2 La sanction la plus grave est l’exclusion. Elle est prononcée par le conseil
-
-de direction.
-3 Le règlement détermine les sanctions et la procédure disciplinaires.
-B. Formateurs et formatrices
-Art. 15
-
-Catégories
-
-1 Le corps des formateurs et formatrices de la HEP est constitué des trois
-
-catégories suivantes :
-a) les professeur-e-s ;
-b) les chargé-e-s de cours ;
-c) les formateurs-praticiens et formatrices-praticiennes.
-2 Les professeur-e-s doivent être en possession d’un titre universitaire ou
-jugé équivalent, être au bénéfice d’une expérience pratique de
-l’enseignement et avoir acquis des qualifications complémentaires dans le
-domaine de l’éducation.
-3 Les chargé-e-s de cours doivent être titulaires d’un diplôme
-d’enseignement pour les écoles de maturité ou d’un diplôme du degré
-tertiaire dans leur domaine d’activité.
-4 Les formateurs-praticiens et formatrices-praticiennes doivent être, à titre
-principal, titulaires d’une classe du degré préscolaire ou primaire et sont
-appelés à collaborer à temps partiel à la formation didactique dans la HEP.
-Celle-ci assure et prend en charge leur formation spécifique.
-
-Art. 16
-Statut
-1 Les formateurs et formatrices sont engagés par la Direction, sur le préavis
-du conseil de direction de la HEP.
-2 Les formateurs et formatrices de la HEP sont soumis à la législation sur le
-personnel de l’Etat, sous réserve des prescriptions particulières fixées par le
-règlement d’application. Dans le cadre de leur activité de formation
-professionnelle, ils sont subordonnés au doyen ou à la doyenne de leur
-section.
-Art. 17
-
-Rôle
-
-Les formateurs et formatrices sont chargés de l’enseignement selon les
-diverses modalités de la formation professionnelle des enseignants et
-enseignantes. Ils peuvent recevoir d’autres charges ou mandats en relation
-avec les missions de la HEP et être appelés à travailler dans plusieurs
-établissements.
-6
-
-Haute Ecole pédagogique – L
-
-Art. 18
-
-433.1
-
-Droits de participation
-
-1
-
-Les formateurs et formatrices ont le droit, individuellement et
-collectivement, d’adresser aux organes de direction des propositions
-relatives aux activités, aux plans d’études et de développement ainsi qu’au
-fonctionnement de la HEP.
-2 Pour exercer les droits de participation qui leur sont reconnus par la loi et
-le règlement, les formateurs et formatrices constituent une assemblée
-groupant les deux sections linguistiques.
-Art. 19
-
-Démission
-
-Le formateur ou la formatrice peut se démettre de ses fonctions pour la fin
-d’une année scolaire, moyennant un préavis de six mois. Une démission
-peut être présentée pour un autre terme en cas de justes motifs ou si les
-parties en conviennent.
-Art. 20
-
-Maîtres et maîtresses de stage
-
-1
-
-La HEP associe à sa mission de formation initiale des maîtres et
-maîtresses de stage, accueillant et encadrant les étudiants et étudiantes dans
-leur classe pour l’exercice de la pratique professionnelle.
-2 Les conditions d’engagement et la rémunération des maîtres et maîtresses
-de stage sont fixées dans le règlement d’application.
-3 La HEP procède à l’engagement et assure la formation spécifique des
-maîtres et maîtresses de stage, en accord avec l’inspecteur ou l’inspectrice
-des écoles concernés et après concertation avec les autorités scolaires
-locales.
-4 Dans le cadre de leur activité de formation professionnelle, les maîtres et
-maîtresses de stage sont subordonnés au doyen ou à la doyenne de leur
-section.
-Art. 21
-
-Formateurs et formatrices temporaires ou occasionnels
-
-1 Les doyens et doyennes peuvent faire appel, dans le cadre des activités et
-
-du plan de formation de leur section, à des formateurs ou formatrices et à
-des conférenciers ou conférencières pour des mandats temporaires ou
-occasionnels.
-2 Les formateurs et formatrices temporaires ou occasionnels ne sont pas
-soumis à la législation sur le personnel de l’Etat. Leurs conditions
-d’engagement et leur rémunération sont fixées selon les prescriptions de la
-Direction pour l’organisation de la formation continue du personnel
-enseignant.
-
-7
-
-Haute Ecole pédagogique – L
-
-433.1
-
-CHAPITRE 3
-Formation initiale – Ressources, recherche et développement
-pédagogiques
-Art. 22
-Structure de la HEP
-1 La HEP est composée de deux secteurs :
-a) la formation initiale ;
-b) les ressources, la recherche et le développement pédagogiques.
-2 Les secteurs sont organisés en deux sections linguistiques.
-A. Formation initiale
-Art. 23
-
-Plans et règlement d’études
-
-1 Les plans et le règlement d’études relatifs à la formation initiale sont
-
-adoptés par la Direction, sur la proposition du conseil de direction.
-plans d’études sont conformes aux règlements intercantonaux de
-reconnaissance des diplômes.
-2 Les
-
-Art. 24
-
-Titres délivrés
-
-1
-
-Au terme des études, la Direction délivre le titre d’aptitude à
-l’enseignement à l’école enfantine et dans les classes primaires aux
-candidats et candidates ayant réuni toutes les conditions fixées par le
-règlement d’études. Sur la base de conditions supplémentaires précisées
-dans celui-ci, la mention « bilingue » peut compléter le titre d’aptitude à
-l’enseignement.
-2 Le Conseil d’Etat peut décider de la délivrance d’autres titres.
-B. Ressources, recherche et développement pédagogiques
-Art. 25
-Rôle
-Le secteur des ressources, de la recherche et du développement
-pédagogiques est chargé :
-a) de la recherche et du développement dans le domaine de l’enseignement
-et de la formation ;
-b) de la formation continue du personnel enseignant ;
-c) de la mise à disposition des ressources documentaires et
-technologiques.
-
-8
-
-Haute Ecole pédagogique – L
-
-Art. 26
-
-433.1
-
-Coopération entre la HEP et l’Université
-
-1 Ce secteur est organisé en trois services fonctionnant en réseau :
-
-a) le service de la recherche sur l’enseignement et la formation ;
-b) le service de la formation continue ;
-c) le centre de ressources et de documentation pédagogiques.
-2 Le service de la recherche sur l’enseignement et la formation est un
-organe conjoint de l’Université et de la HEP. Il fait l’objet d’une
-réglementation particulière qui s’inscrit dans la convention de coopération
-liant ces deux institutions.
-Art. 27
-Attributions des responsables
-Les responsables des services intégrés au secteur des ressources, de la
-recherche et du développement pédagogiques ont les attributions suivantes :
-a) assurer le bon fonctionnement et la gestion de leur service et diriger le
-personnel qui lui est rattaché ;
-b) élaborer le plan de formation et/ou d’activité de leur service, en
-collaboration avec les organes et institutions concernés, notamment
-avec l’Université ;
-c) représenter leur service dans les commissions cantonales et
-intercantonales correspondant aux champs d’activités de celui-là.
-CHAPITRE 4
-Organisation
-A. Autorités cantonales
-Art. 28
-
-Conseil d’Etat
-
-1 Le Conseil d’Etat exerce la haute surveillance sur la HEP.
-2
-
-Il exerce les compétences que lui confèrent la présente loi et les
-règlements.
-3 Il édicte les dispositions d’exécution nécessaires et peut déléguer à la
-Direction la compétence d’édicter des dispositions d’exécution dans des
-domaines particuliers.
-Art. 29
-Direction
-La Direction 1) est responsable de la formation des enseignants et
-enseignantes.
-
-1
-
-9
-
-Haute Ecole pédagogique – L
-
-433.1
-
-2 Elle veille à l’accomplissent par la HEP des missions qui lui incombent en
-
-vertu de la présente loi et des règlements.
-3 Elle exerce en outre les compétences que la loi ou le règlement ne
-réservent pas expressément à une autre autorité.
-1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
-
-B. Organisation de la HEP
-Art. 30
-Organes
-Les organes de la HEP sont :
-a) la commission de la HEP ;
-b) le conseil de direction ;
-c) le recteur ou la rectrice ;
-d) les doyens ou les doyennes.
-Art. 31
-
-Commission de la HEP
-a) Rôle
-La commission de la HEP est l’organe délibératif de la HEP pour les
-questions touchant à son orientation, son organisation et sa gestion.
-Art. 32
-b) Attributions
-La commission de la HEP a les attributions suivantes :
-a) exercer le contrôle de la HEP et conseiller celle-ci ;
-b) soutenir l’action et le développement de la HEP et émettre, à l’intention
-du conseil de direction, des recommandations sur toutes les questions
-d’intérêt général concernant la HEP ;
-c) donner son préavis, à l’intention de la Direction et du Conseil d’Etat,
-sur la planification pluriannuelle, l’enveloppe budgétaire, le budget, les
-comptes et le rapport de gestion de la HEP ;
-d) donner son préavis, à l’intention de la Direction et du Conseil d’Etat,
-sur le choix des doyens ou des doyennes et du recteur ou de la rectrice ;
-e) donner son préavis sur les règlements de la HEP ;
-f) soumettre périodiquement à évaluation tout ou partie des activités et du
-fonctionnement de la HEP.
-Art. 33
-
-c) Composition et fonctionnement
-
-1 La commission de la HEP se compose d’un président ou d’une présidente,
-
-d’un vice-président ou d’une vice-présidente et de neuf membres nommés
-10
-
-Haute Ecole pédagogique – L
-
-433.1
-
-par le Conseil d’Etat de manière que soient représentées les deux
-communautés linguistiques. La durée de leur mandat est de quatre ans,
-renouvelable une fois.
-2 L’assemblée des formateurs et formatrices et l’assemblée des étudiants et
-étudiantes de la HEP sont représentées dans la commission.
-3 Les membres du conseil de direction de la HEP assistent aux séances avec
-voix consultative et en assument le secrétariat.
-4 Le Conseil d’Etat édicte des dispositions sur le fonctionnement de la
-commission.
-Art. 34
-
-Conseil de direction
-a) Mandat et composition
-1 Le conseil de direction est l’organe dirigeant et exécutif de la HEP.
-2 Le conseil de direction est composé des quatre doyens ou doyennes
-responsables des sections linguistiques de chaque secteur, dont l’un ou
-l’une assume la fonction de recteur ou rectrice.
-3 Il se réunit à intervalles réguliers et peut être convoqué de manière
-exceptionnelle à la demande d’au moins deux doyens ou doyennes.
-Art. 35
-
-b) Attributions
-
-Le conseil de direction a les attributions suivantes :
-a) diriger la HEP sur les plans pédagogique et administratif ;
-b) assurer le développement de l’établissement et veiller à son ouverture
-vers l’extérieur, particulièrement au niveau des collaborations
-interinstitutionnelles ;
-c) assurer l’application de la convention de coopération avec l’Université ;
-d) élaborer les projets de règlements nécessaires au fonctionnement de la
-HEP ;
-e) élaborer le projet de planification pluriannuelle, la proposition
-d’enveloppe budgétaire et le projet de budget général ;
-f) préaviser, auprès de la Direction, l’engagement des formateurs ou
-formatrices et des collaborateurs ou collaboratrices administratifs et
-techniques ;
-g) assurer la tenue des comptes de la HEP, la gestion de son personnel
-ainsi qu’une utilisation rationnelle de ses locaux et de ses équipements ;
-h) consulter la commission de la HEP pour les décisions importantes et
-traiter les propositions de cet organe ;
-
-11
-
-Haute Ecole pédagogique – L
-
-433.1
-
-i) exercer les compétences que la loi ou les règlements ne réservent pas
-expressément à un autre organe.
-Art. 36
-
-Recteur ou rectrice
-a) Désignation et mandat
-1 Le recteur ou la rectrice de la HEP est désigné-e par la Direction parmi les
-doyens ou doyennes. Cette décision est soumise à l’approbation du Conseil
-d’Etat.
-2 Il ou elle est responsable à l’égard du Conseil d’Etat et de la Direction.
-3 Il ou elle est désigné-e pour une période de quatre ans, renouvelable une
-fois.
-4 Le recteur ou la rectrice demeure doyen ou doyenne à part entière pour la
-section dont il ou elle a la responsabilité. Il ou elle est libéré-e en tout ou en
-partie de ses tâches d’enseignement durant l’exercice de son mandat.
-Art. 37
-b) Attributions
-Le recteur ou la rectrice a les attributions suivantes :
-a) diriger et présider le conseil de direction, mettre en œuvre les décisions
-de celui-ci et traiter les affaires courantes ;
-b) veiller à la bonne marche de la HEP et prendre toutes les mesures et
-initiatives utiles à cette fin ;
-c) représenter la HEP, avec pouvoir de substitution ;
-d) coordonner l’élaboration du budget général et des comptes de la HEP et
-établir le rapport de gestion.
-Art. 38
-
-Doyens et doyennes
-a) Désignation
-1 Les doyens et doyennes sont désignés par la Direction. La durée de leur
-mandat est de quatre ans, renouvelable deux fois. Une quatrième période
-est possible pour le recteur ou la rectrice en activité.
-2 Les doyens ou doyennes responsables de la formation initiale sont en
-principe choisis parmi les professeur-e-s.
-3 Les doyens ou doyennes responsables des ressources, de la recherche et
-du développement pédagogiques sont en principe choisis parmi les
-responsables des services formant ce secteur.
-Art. 39
-
-b) Attributions des doyens ou doyennes de la formation initiale
-
-1 Les deux doyens ou doyennes responsables de la formation initiale ont les
-
-attributions suivantes, chacun ou chacune au sein de sa section :
-
-12
-
-Haute Ecole pédagogique – L
-
-433.1
-
-a) assurer le bon fonctionnement et la gestion de leur section, ainsi que la
-direction du personnel et des étudiants et étudiantes ;
-b) élaborer les plans de formation et d’activité, en collaboration avec les
-organes concernés ;
-c) veiller à ce que les formations ou les prestations dispensées
-correspondent aux exigences de la profession d’enseignant ou
-d’enseignante et aux missions de la HEP ;
-d) représenter leur section dans les commissions cantonales et
-intercantonales correspondant aux champs d’activités de celle-là ;
-e) ...
-2 Les doyens ou doyennes de la formation initiale consacrent une partie de
-leur temps à l’enseignement.
-Art. 40
-
-c) Attributions des doyens ou doyennes des ressources, de la
-recherche et du développement pédagogiques
-1 Les deux doyens ou doyennes responsables des ressources, de la recherche
-et du développement pédagogiques ont les attributions suivantes, chacun ou
-chacune au sein de sa section :
-a) assurer la coordination des activités et des prestations effectuées par les
-services ;
-b) veiller à ce que les formations ou les prestations dispensées
-correspondent aux exigences de la profession d’enseignant ou
-d’enseignante et aux missions de la HEP ;
-c) ...
-2 Les doyens ou doyennes des ressources, de la recherche et du
-développement pédagogiques restent à part entière responsables d’un des
-services de leur section.
-Art. 41
-
-Collaborateurs et collaboratrices administratifs et techniques
-
-L’administration de la HEP dispose de collaborateurs et collaboratrices
-administratifs et techniques qui sont subordonnés au recteur ou à la rectrice
-et soumis à la législation sur le personnel de l’Etat.
-CHAPITRE 5
-Financement
-Art. 42
-a) En général
-L’Etat supporte les frais nécessaires au fonctionnement et au
-développement de la HEP.
-
-1
-
-13
-
-Haute Ecole pédagogique – L
-
-433.1
-
-2 Le financement de la HEP est assuré par le budget cantonal, les écolages,
-
-les taxes et les participations des étudiants et étudiantes ou de tiers, les
-accords intercantonaux demeurant réservés.
-Art. 43
-
-b) Enveloppe budgétaire et budget
-
-1 Après examen de la planification pluriannuelle, le Conseil d’Etat arrête,
-
-sur la proposition de la Direction, l’enveloppe budgétaire nécessaire au
-fonctionnement et au développement de la HEP.
-2 Dans le cadre de cette enveloppe, le conseil de direction de la HEP
-élabore une proposition de budget.
-3 La HEP dispose librement de l’enveloppe budgétaire, dans les limites de
-la législation sur le personnel de l’Etat, de la loi sur les finances de l’Etat et
-des missions de formation et de développement pédagogiques qui lui sont
-confiées.
-4 Les compétences budgétaires du Grand Conseil sont réservées.
-CHAPITRE 6
-Voies de droit
-Art. 44
-
-Décisions relatives au statut des étudiants et étudiantes
-a) Décisions des formateurs ou des formatrices, des doyens ou
-des doyennes et du recteur ou de la rectrice
-1 Toute décision d’un formateur ou d’une formatrice, d’un doyen ou d’une
-doyenne ou du recteur ou de la rectrice, qui affecte ou peut affecter le statut
-d’un étudiant ou d’une étudiante, peut, dans les dix jours, faire l’objet
-d’une réclamation écrite auprès du conseil de direction de la HEP.
-2 Le conseil de direction statue à bref délai.
-3 Le Conseil d’Etat règle la procédure de réclamation.
-Art. 45
-
-b) Décisions du conseil de direction
-
-Toute décision du conseil de direction, qui affecte ou peut affecter le statut
-d’un étudiant ou d’une étudiante, peut, dans les dix jours, faire l’objet d’un
-recours à la Direction.
-Art. 46
-
-Décisions relatives aux examens finals
-
-1 Toute décision relative aux examens finals peut, dans les dix jours, faire
-
-l’objet d’une réclamation à l’autorité qui décide de l’octroi du diplôme.
-
-2 La décision sur réclamation peut faire l’objet, dans les dix jours, d’un
-
-recours à la Direction.
-
-14
-
-Haute Ecole pédagogique – L
-
-Art. 47
-
-433.1
-
-Décisions de la Direction
-
-Les décisions de la Direction peuvent faire l’objet d’un recours au Tribunal
-cantonal.
-Art. 48
-
-Indication des voies de droit
-
-Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant ou
-d’une étudiante et toute décision relative aux examens finals doit indiquer
-la voie et les délais de réclamation ou de recours.
-Art. 49
-
-Plainte des étudiants et étudiantes
-
-1
-
-Lorsque la voie de la réclamation ou du recours n’est pas ouverte,
-l’étudiant ou l’étudiante peut déposer une plainte contre les actes ou les
-omissions d’un collaborateur ou d’une collaboratrice ou d’une personne
-responsable de la HEP, qui l’atteignent personnellement et gravement et qui
-violent des dispositions de la présente loi ou des règlements.
-2 L’autorité de plainte statue sur le bien-fondé de la plainte et informe le
-plaignant ou la plaignante de la suite qu’elle lui a donnée.
-3 Les frais de procédure peuvent être mis à la charge de l’auteur-e d’une
-plainte téméraire ou abusive.
-4 Le plaignant ou la plaignante peut recourir dans les dix jours contre la
-décision qui déclare la plainte irrecevable ou mal fondée ou qui met des
-frais de procédure à sa charge.
-5 Le Conseil d’Etat désigne les autorités de plainte et règle la procédure.
-Art. 50
-Requêtes, plaintes et recours relatifs aux questions de personnel
-Les requêtes, plaintes et recours relatifs aux questions de personnel sont
-réglés par la législation sur le statut du personnel de l’Etat.
-CHAPITRE 7
-Dispositions transitoires et finales
-Art. 51
-
-Dispositions transitoires
-
-1 Les conditions d’obtention des diplômes d’enseignement pour les degrés
-
-préscolaire et primaire, pour les activités créatrices manuelles et sur
-textiles, pour l’économie familiale et les activités créatrices sur textiles au
-cycle d’orientation, telles qu’elles sont fixées dans la loi du 11 avril 1991
-sur l’enseignement secondaire supérieur et dans les règlements
-correspondants, sont applicables aux candidats et candidates ayant
-commencé leurs études à l’Ecole normale cantonale au plus tard en 1998,
-
-15
-
-Haute Ecole pédagogique – L
-
-433.1
-
-pour les formations d’une durée de cinq ans, et en 1999, pour les
-formations d’une durée inférieure.
-2 Il en est de même pour les titulaires d’un certificat de maturité gymnasiale
-ou d’un certificat jugé équivalent, qui ont commencé leurs études à l’Ecole
-normale cantonale au plus tard en l’an 2000.
-3 Les étudiants et étudiantes de l’Ecole normale cantonale en échec à
-l’examen final de la session de juin 2003 peuvent répéter cet examen
-conformément aux conditions fixées par la législation précitée.
-4 Les diplômes décernés par l’Ecole normale cantonale jusqu’en 2003
-conservent toute leur validité. Des formations complémentaires certifiées,
-dont les modalités sont prescrites dans le règlement d’exécution, sont
-proposées aux titulaires de ces diplômes en vue de l’obtention de
-compétences supplémentaires correspondant au plan d’études de la HEP.
-Ces formations seront proposées en principe dans le cadre de la formation
-continue.
-Art. 52
-
-Première admission
-
-La première admission aura lieu à l’automne 2002.
-Art. 53
-
-Modification
-
-La loi du 11 avril 1991 sur l’enseignement secondaire supérieur (RSF
-412.0.1) est modifiée comme il suit :
-...
-Art. 54
-
-Exécution et entrée en vigueur
-
-Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
-date d’entrée en vigueur. 1)
-1) Date d’entrée en vigueur : 1er février 2000 (ACE 25.1.2000).
-
-16
+Décrète:
+
+# 1 Dispositions générales
+
+###### Art. 1 Statut
+
+<sup>1</sup> La Haute Ecole pédagogique Fribourg (ci-après: la HEP-PH FR), institution du degré tertiaire pour la formation professionnelle pédagogique, est un établissement autonome de droit public doté de la personnalité juridique.
+
+<sup>2</sup> Son siège est à Fribourg.
+
+###### Art. 2 Surveillance
+
+<sup>1</sup> La HEP-PH FR est placée sous la haute surveillance du Conseil d'Etat, qui l'exerce par l'intermédiaire de la Direction chargée de la formation des enseignants et enseignantes[^1] (ci-après: la Direction).
+
+###### Art. 3 Missions
+
+<sup>1</sup> La HEP-PH FR a pour missions:
+
+- a) d'assurer la formation initiale des enseignants et enseignantes du degré primaire ainsi que leur accompagnement en début d'activité professionnelle;
+- b) d'organiser, de promouvoir et de coordonner, en collaboration avec les services et organisations concernés, la formation continue et complémentaire du personnel œuvrant en particulier dans l'enseignement obligatoire et, en fonction des besoins, dans d'autres institutions de formation;
+- c) de conduire des activités de recherche et de développement en matière d'éducation et de formation;
+- d) de mettre à la disposition des personnes œuvrant en particulier dans l'enseignement obligatoire et à la HEP-PH FR des ressources d'enseignement et d'apprentissage nécessaires à leur pratique professionnelle et à leur formation;
+- e) de veiller à l'équilibre des langues en son sein, notamment dans son organisation, de promouvoir la maîtrise de la langue partenaire et de développer le bilinguisme.
+
+<sup>2</sup> Le Conseil d'Etat peut lui attribuer des missions supplémentaires.
+
+<sup>3</sup> Dans l'accomplissement de ses missions, la HEP-PH FR se fonde sur les valeurs ancrées dans sa charte. Elle veille à:
+
+- a) promouvoir le sens de la responsabilité pédagogique et sociale et l'égalité des chances;
+- b) contribuer au développement scientifique, éthique, culturel et artistique de la société.
+
+###### Art. 4 Assurance et développement de la qualité
+
+<sup>1</sup> La HEP-PH FR contrôle périodiquement la qualité de son enseignement, de sa recherche et de ses prestations de services. Pour ce faire, elle met en place un système de gestion de la qualité.
+
+<sup>2</sup> Elle veille à l'assurance et au développement de la qualité à long terme ainsi qu'à l'efficacité et à l'adéquation de son système de gestion de la qualité à l'évolution de ses tâches et de son environnement.
+
+###### Art. 5 Langues d'enseignement
+
+<sup>1</sup> La formation des enseignants et enseignantes et les activités de développement pédagogique sont assurées dans les deux langues officielles du canton.
+
+<sup>2</sup> Pour une part des formations dispensées, la HEP-PH FR recourt au bilinguisme et notamment à l'immersion linguistique.
+
+<sup>3</sup> La HEP-PH FR s'assure que les étudiants et étudiantes maîtrisent de manière effective la langue partenaire au terme de leur formation initiale et soient capables d'enseigner une séquence d'enseignement-apprentissage dans l'autre langue.
+
+###### Art. 6 Formation initiale des enseignants et enseignantes des degrés secondaires et de la pédagogie spécialisée
+
+<sup>1</sup> La formation initiale des enseignants et enseignantes du cycle d'orientation, de l'enseignement secondaire supérieur et du domaine de la pédagogie spécialisée est confiée à l'Université.
+
+<sup>2</sup> Les plans d'études et les règlements relatifs à ces formations sont adoptés par l'Université et ratifiés par la Direction, en conformité avec les règlements intercantonaux de reconnaissance des diplômes.
+
+###### Art. 7 Coopération entre la HEP-PH FR et l'Université
+
+<sup>1</sup> La HEP-PH FR et l'Université coopèrent étroitement à l'accomplissement de leurs missions relatives à la formation des enseignants et enseignantes.
+
+<sup>2</sup> Les deux institutions sont étroitement associées par la voie d'une convention de coopération. Celle-ci est soumise à la ratification du Conseil d'Etat.
+
+<sup>3</sup> La convention règle en particulier:
+
+- a) les conditions liées au statut des étudiants et étudiantes;
+- b) l'organisation de troncs communs dans la formation des diverses catégories d'enseignants et enseignantes;
+- c) l'organisation et le fonctionnement de la collaboration dans le domaine de la recherche sur l'enseignement et la formation;
+- d) l'organisation et la collaboration sur le plan de la formation continue et complémentaire des personnes œuvrant dans l'enseignement et du personnel enseignant des deux institutions;
+- e) la collaboration des bibliothèques et services documentaires de la HEP-PH FR et des instances universitaires concernées;
+- f) les modalités de fonctionnement de l'organe commun chargé de sa mise en œuvre et de sa gestion;
+- g) les conditions administratives et financières applicables pour tout échange de prestations.
+
+###### Art. 8 Collaborations avec d'autres institutions
+
+<sup>1</sup> La HEP-PH FR développe des collaborations avec d'autres hautes écoles et institutions ainsi qu'avec les organes régionaux, nationaux et internationaux de formation des enseignants et enseignantes.
+
+# 2 Etudiants et étudiantes, étudiants et étudiantes hôtes et autres personnes en formation
+
+###### Art. 9 Définitions
+
+<sup>1</sup> Sont considérées comme étudiants et étudiantes les personnes immatriculées à la HEP-PH FR qui suivent la filière de formation initiale en vue d'obtenir le grade de bachelor et le titre d'aptitude à enseigner au degré primaire.
+
+<sup>2</sup> Sont considérées comme étudiants et étudiantes hôtes les personnes immatriculées dans une autre institution de formation tertiaire qui suivent une partie de leur cursus à la HEP-PH FR.
+
+<sup>3</sup> Sont considérées comme autres personnes en formation les personnes qui suivent des cours de formation continue ou complémentaire.
+
+###### Art. 10 Admission
+
+<sup>1</sup> Les conditions d'admission des étudiants et étudiantes sont fixées par la législation intercantonale dans le domaine et précisées par la réglementation d'exécution.
+
+<sup>2</sup> La Direction peut définir des exigences complémentaires. Celles-ci sont inscrites dans la réglementation d'exécution.
+
+<sup>3</sup> Toutes les personnes candidates sont astreintes à une procédure d'admission dont les modalités sont fixées par la réglementation d'exécution.
+
+<sup>4</sup> L'admission des étudiants et étudiantes peut être exceptionnellement limitée dans la mesure où, en raison d'une capacité d'accueil insuffisante de la HEP-PH FR ou d'un manque de places de stage, la qualité de la formation ne peut plus être garantie.
+
+<sup>5</sup> Sur la proposition de la Direction, le Conseil d'Etat est compétent pour introduire d'année en année une telle mesure. La sélection des personnes candidates est opérée en fonction des critères décidés par le Conseil d'Etat.
+
+<sup>6</sup> Les conditions d'admission des étudiants et étudiantes hôtes et des autres personnes en formation sont réglées dans la réglementation d'exécution ou, le cas échéant, dans les directives internes de la HEP-PH FR.
+
+###### Art. 11 Etudes
+
+<sup>1</sup> L'organisation des études, les examens, les promotions, les évaluations et les conditions d'obtention des diplômes et certificats sont fixés par la réglementation d'exécution.
+
+<sup>2</sup> Les étudiants et étudiantes doivent achever leurs études dans les délais ordinaires fixés par la réglementation d'exécution.
+
+<sup>3</sup> L'étudiant ou l'étudiante qui n'a pas achevé ses études au terme de la durée prescrite est exclu-e de la formation.
+
+<sup>4</sup> Les délais d'achèvement des études peuvent être exceptionnellement prolongés pour de justes motifs.
+
+###### Art. 12 Taxes et contributions particulières
+
+<sup>1</sup> La HEP-PH FR perçoit des taxes pour les prestations liées aux études.
+
+<sup>2</sup> La HEP-PH FR peut, en outre, prélever des contributions aux frais d'études pour certaines prestations particulières.
+
+<sup>3</sup> Le montant des taxes ne doit pas constituer un obstacle à l'accès aux études.
+
+<sup>4</sup> Le Conseil d'Etat fixe les montants des taxes et contributions particulières.
+
+<sup>5</sup> La HEP-PH FR fixe et perçoit des taxes pour ses prestations en matière de formation continue et complémentaire.
+
+<sup>6</sup> Des taxes plus élevées peuvent, dans le respect des traités internationaux et des accords intercantonaux, être prélevées pour les étudiants et étudiantes non titulaires d'un permis d'établissement.
+
+###### Art. 13 Droits et obligations
+
+<sup>1</sup> Les étudiants et étudiantes prennent une part active à la vie de l'établissement. Ils ont le droit, individuellement et collectivement, d'être informés par le conseil de direction sur les questions les concernant et d'adresser aux organes de direction des propositions relatives aux activités de la HEP-PH FR.
+
+<sup>2</sup> Pour exercer les droits de participation qui leur sont reconnus par la loi et la réglementation d'exécution, les étudiants et étudiantes constituent une assemblée regroupant les deux sections linguistiques.
+
+<sup>3</sup> L'assemblée est régulièrement consultée par les organes de direction de la HEP-PH FR et les informe de ses prises de position. Elle se dote d'un règlement d'organisation approuvé par la commission de la HEP-PH FR.
+
+<sup>4</sup> Les étudiants et étudiantes, les étudiants et étudiantes hôtes et les autres personnes en formation sont tenus de se conformer à la réglementation d'exécution et aux directives internes de la HEP-PH FR.
+
+###### Art. 14 Sanctions disciplinaires
+
+<sup>1</sup> Les étudiants et étudiantes, les étudiants et étudiantes hôtes et les autres personnes en formation qui, de manière fautive, violent des dispositions légales ou réglementaires ou qui manifestent un comportement indigne d'une personne appelée à enseigner sont passibles de sanctions disciplinaires.
+
+<sup>2</sup> La sanction la plus grave est l'exclusion. Elle est prononcée par le conseil de direction.
+
+<sup>3</sup> La réglementation d'exécution détermine les sanctions et la procédure disciplinaires.
+
+# 3 Personnel
+
+###### Art. 15 Généralités
+
+<sup>1</sup> Le personnel de la HEP-PH FR est composé des catégories suivantes:
+
+- a) le personnel enseignant;
+- b) le corps intermédiaire;
+- c) le personnel administratif et technique.
+
+<sup>2</sup> La réglementation d'exécution fixe les catégories, les qualifications à l'engagement, les fonctions et les missions du personnel enseignant et du corps intermédiaire.
+
+<sup>3</sup> La HEP-PH FR associe à sa mission de formation initiale des maîtres et maîtresses de stage, accueillant et encadrant les étudiants et étudiantes dans leur classe pour l'exercice de la pratique professionnelle. Leurs conditions d'engagement et de rémunération sont fixées dans la réglementation d'exécution.
+
+<sup>4</sup> En sus, la HEP-PH FR peut faire appel à des intervenants et intervenantes externes.
+
+<sup>5</sup> Le personnel de la HEP-PH FR est soumis à la législation sur le personnel de l'Etat, sous réserve des prescriptions particulières fixées par la réglementation d'exécution.
+
+###### Art. 16 Personnel enseignant – Statut et tâches
+
+<sup>1</sup> Les membres du personnel enseignant sont engagés par le recteur ou la rectrice, sur le préavis du doyen ou de la doyenne du secteur concerné.
+
+<sup>2</sup> Ils sont subordonnés au doyen ou à la doyenne de leur section.
+
+<sup>3</sup> Ils sont chargés de la formation initiale des étudiants et étudiantes dans ses diverses modalités. Ils peuvent recevoir d'autres charges ou mandats en relation avec les missions de la HEP-PH FR.
+
+###### Art. 17 Personnel enseignant – Congé scientifique
+
+<sup>1</sup> Un congé scientifique, payé ou partiellement payé, peut être accordé à des fins spécifiques à des membres du personnel enseignant.
+
+<sup>2</sup> Les conditions régissant l'octroi du congé sont définies dans la réglementation d'exécution.
+
+###### Art. 18 Personnel enseignant – Droits de participation
+
+<sup>1</sup> Les membres du personnel enseignant ont le droit, individuellement et collectivement, d'adresser aux organes de direction des propositions relatives aux activités de la HEP-PH FR.
+
+<sup>2</sup> Pour exercer les droits de participation qui leur sont reconnus par la loi et la réglementation d'exécution, ils constituent une assemblée regroupant les deux sections linguistiques.
+
+<sup>3</sup> L'assemblée est régulièrement consultée par les organes de direction de la HEP-PH FR et les informe de ses prises de position. Elle se dote d'un règlement d'organisation approuvé par la commission de la HEP-PH FR.
+
+###### Art. 19 Personnel enseignant – Démission et retraite de plein droit
+
+<sup>1</sup> Les membres du personnel enseignant donnent leur démission, sauf accord particulier, pour la fin de l'année académique avec un préavis de six mois. Les dispositions relatives au congé scientifique restent réservées.
+
+<sup>2</sup> Le droit à la retraite s'exerce, en principe, pour la fin de l'année académique au cours de laquelle la personne atteint l'âge limite.
+
+###### Art. 20 Corps intermédiaire – Statut et tâches
+
+<sup>1</sup> Les membres du corps intermédiaire sont engagés par le recteur ou la rectrice, sur le préavis du doyen ou de la doyenne du secteur concerné.
+
+<sup>2</sup> Ils sont subordonnés soit au ou à la professeur-e responsable, soit au doyen ou à la doyenne.
+
+<sup>3</sup> Ils assurent des tâches scientifiques, liées notamment à la recherche.
+
+###### Art. 21 Corps intermédiaire – Droit de participation
+
+<sup>1</sup> Les membres du corps intermédiaire ont le droit, individuellement et collectivement, d'adresser aux organes de direction des propositions relatives aux activités de la HEP-PH FR. Ils exercent les droits de participation qui leur sont reconnus par la loi et la réglementation d'exécution au travers de l'assemblée du personnel administratif et technique, dont ils font partie.
+
+###### Art. 22 Personnel administratif et technique – Statut et tâches
+
+<sup>1</sup> Le personnel administratif et technique est engagé par le recteur ou la rectrice.
+
+<sup>2</sup> Il est subordonné soit au responsable administratif ou à la responsable administrative, soit au doyen ou à la doyenne.
+
+<sup>3</sup> Il assure les tâches administratives de l'administration centrale et des secteurs.
+
+###### Art. 23 Personnel administratif et technique – Droits de participation
+
+<sup>1</sup> Les membres du personnel administratif et technique ont le droit, individuellement et collectivement, d'adresser aux organes de direction des propositions relatives aux activités de la HEP-PH FR.
+
+<sup>2</sup> Pour exercer les droits de participation qui leur sont reconnus par la loi et la réglementation d'exécution, ils constituent une assemblée bilingue.
+
+<sup>3</sup> L'assemblée est régulièrement consultée par les organes de direction de la HEP-PH FR et les informe de ses prises de position. Elle se dote d'un règlement d'organisation approuvé par la commission de la HEP-PH FR.
+
+# 4 Structure
+
+###### Art. 24 Structure
+
+<sup>1</sup> La HEP-PH FR est composée de trois secteurs:
+
+- a) formation initiale;
+- b) formation continue;
+- c) recherche et prestations à des tiers.
+
+<sup>2</sup> La HEP-PH FR dispose d'une administration centrale qui soutient les secteurs dans l'exécution de leurs tâches ainsi que dans la gestion des ressources humaines, des finances, des infrastructures et de la logistique.
+
+<sup>3</sup> La HEP-PH FR peut se doter de centres de compétences ou d'unités organisationnelles, rattachés soit au conseil de direction, soit à un secteur.
+
+## 4.1 Formation initiale
+
+###### Art. 25 Missions et organisation
+
+<sup>1</sup> Le secteur de la formation initiale est chargé de dispenser aux étudiants et étudiantes la formation destinée à leur permettre d'obtenir le titre d'aptitude à enseigner au degré primaire.
+
+<sup>2</sup> Il est également chargé de conduire des activités de recherche dans ce domaine, avec l'appui des unités de soutien à la recherche.
+
+<sup>3</sup> Il peut recevoir d'autres mandats en relation avec les missions de la HEP-PH FR.
+
+<sup>4</sup> Il est organisé en deux sections linguistiques. Chacune de ces sections est dirigée par un doyen ou une doyenne.
+
+###### Art. 26 Grades et titres
+
+<sup>1</sup> Au terme des études, la HEP-PH FR délivre, aux candidats et candidates ayant réuni toutes les conditions fixées par la réglementation d'exécution, le grade de bachelor et le titre d'aptitude à enseigner au degré primaire.
+
+<sup>2</sup> La délivrance d'autres grades ou titres est prévue dans la réglementation d'exécution. Celle-ci fixe également les conditions supplémentaires pour l'octroi des mentions.
+
+###### Art. 27 Protection des grades et titres
+
+<sup>1</sup> Les grades et les titres de la HEP-PH FR sont protégés par la présente loi.
+
+<sup>2</sup> Est punie de l'amende la personne qui porte un titre protégé au sens de la présente loi sans être titulaire du grade correspondant.
+
+<sup>3</sup> La poursuite et le jugement de ces contraventions ont lieu conformément au code de procédure pénale. Pour le surplus, les dispositions de la législation spéciale sont applicables.
+
+<sup>4</sup> Les dispositions du code pénal suisse sont réservées.
+
+## 4.2 Formation continue
+
+###### Art. 28 Missions et organisation
+
+<sup>1</sup> Le secteur de la formation continue est chargé:
+
+- a) de la formation continue et complémentaire du personnel œuvrant en particulier dans l'enseignement obligatoire et, en fonction des besoins, dans d'autres institutions de formation;
+- b) de l'accompagnement des enseignants et enseignantes en début d'activité professionnelle.
+
+<sup>2</sup> Il peut recevoir d'autres mandats en relation avec les missions de la HEP-PH FR.
+
+<sup>3</sup> Il est dirigé par un doyen ou une doyenne.
+
+## 4.3 Recherche et prestations à des tiers
+
+###### Art. 29 Missions et organisation
+
+<sup>1</sup> Le secteur de la recherche et des prestations à des tiers est chargé:
+
+- a) du soutien et de la valorisation des activités de recherche de la HEP-PH FR;
+- b) de la mise à disposition de ressources d'enseignement et d'apprentissage pour les personnes œuvrant en particulier dans l'enseignement obligatoire et à la HEP-PH FR.
+
+<sup>2</sup> Il peut recevoir d'autres mandats en relation avec les missions de la HEP-PH FR.
+
+<sup>3</sup> Il est dirigé par un doyen ou une doyenne.
+
+# 5 Organisation
+
+## 5.1 Autorités cantonales
+
+###### Art. 30 Conseil d'Etat
+
+<sup>1</sup> Le Conseil d'Etat exerce les compétences que lui confèrent la présente loi et les règlements.
+
+<sup>2</sup> Il est notamment compétent pour:
+
+- a) approuver la planification pluriannuelle incluant les objectifs de politique générale et de stratégie de développement de la HEP-PH FR;
+- b) confier, le cas échéant, la réalisation de missions supplémentaires à la HEP-PH FR;
+- c) sur la proposition de la Direction, limiter, le cas échéant, le nombre d'admissions à la HEP-PH FR en raison de contraintes locales spécifiques;
+- d) fixer le montant des taxes et contributions particulières;
+- e) adopter l'enveloppe budgétaire, le budget et les comptes de la HEP-PH FR;
+- f) engager le recteur ou la rectrice, sur la proposition de la Direction;
+- g) nommer les membres de la commission de la HEP-PH FR.
+
+<sup>3</sup> Le Conseil d'Etat arrête la réglementation d'exécution de la présente loi.
+
+###### Art. 31 Direction
+
+<sup>1</sup> La Direction favorise le développement de la HEP-PH FR.
+
+<sup>2</sup> Elle a notamment pour compétences:
+
+- a) de préaviser la planification pluriannuelle incluant les objectifs de politique générale et de stratégie de développement de la HEP-PH FR;
+- b) d'approuver le rapport d'activité;
+- c) d'adopter les plans d'études relatifs à la formation initiale;
+- d) de proposer au Conseil d'Etat une limitation du nombre d'admissions et des exigences complémentaires pour l'entrée à la HEP-PH FR;
+- e) de soumettre au Conseil d'Etat la proposition d'enveloppe budgétaire, le budget et les comptes de la HEP-PH FR;
+- f) de proposer au Conseil d'Etat l'engagement du recteur ou de la rectrice.
+
+<sup>3</sup> La Direction peut élaborer ou préaviser des propositions à l'attention du Conseil d'Etat visant à confier à la HEP-PH FR des missions supplémentaires.
+
+## 5.2 Organes de la HEP-PH FR
+
+###### Art. 32 Organes
+
+<sup>1</sup> Les organes de la HEP-PH FR sont:
+
+- a) la commission de la HEP-PH FR;
+- b) le conseil de direction;
+- c) le recteur ou la rectrice;
+- d) les doyens ou doyennes.
+
+###### Art. 33 Commission de la HEP-PH FR – Composition
+
+<sup>1</sup> La commission de la HEP-PH FR se compose de douze membres, dont six sont désignés par l'Etat et six par la HEP-PH FR. Ils sont élus pour cinq ans.
+
+<sup>2</sup> Les membres désignés par l'Etat sont choisis en dehors de la HEP-PH FR et en fonction de leurs compétences professionnelles, scientifiques, culturelles, économiques ou sociales. Les deux communautés linguistiques sont représentées. Le Grand Conseil élit trois de ses membres; les trois autres le sont par le Conseil d'Etat.
+
+<sup>3</sup> La HEP-PH FR est représentée par deux membres du personnel enseignant, un membre du corps intermédiaire, un membre du personnel administratif et technique et deux étudiants ou étudiantes, élus selon les modalités propres à chaque catégorie.
+
+<sup>4</sup> Le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice, ou son représentant ou sa représentante, ainsi que les membres du conseil de direction de la HEP-PH FR assistent aux séances avec voix consultative; le conseil de direction organise le secrétariat.
+
+###### Art. 34 Commission de la HEP-PH FR – Fonctionnement
+
+<sup>1</sup> Le Conseil d'Etat nomme le président ou la présidente de la commission de la HEP-PH FR. Pour le reste, la commission s'organise elle-même.
+
+<sup>2</sup> La commission de la HEP-PH FR constitue un bureau en vue de la préparation des séances. Le recteur ou la rectrice en fait partie.
+
+<sup>3</sup> La commission de la HEP-PH FR ne peut prendre de décisions valables que si la moitié de ses membres est présente, mais au moins trois membres désignés par l'Etat et trois autres issus de la communauté de la HEP-PH FR. Les décisions sont prises à la majorité des membres présents; en cas d'égalité des voix, le président ou la présidente tranche.
+
+###### Art. 35 Commission de la HEP-PH FR – Attributions
+
+<sup>1</sup> La commission de la HEP-PH FR est l'organe délibératif suprême de la HEP-PH FR et a les attributions suivantes:
+
+- a) veiller à l'accomplissement par la HEP-PH FR des missions qui lui incombent en vertu de la présente loi et des règlements;
+- b) soutenir l'action, le développement et le rayonnement de la HEP-PH FR et émettre, à l'intention du conseil de direction, des recommandations sur toutes les questions d'intérêt général concernant la HEP-PH FR;
+- c) veiller à la coopération avec d'autres institutions d'enseignement et de recherche, et notamment avec l'Université;
+- d) préaviser et soumettre pour approbation au Conseil d'Etat la proposition du conseil de direction de planification pluriannuelle incluant les objectifs de politique générale et de stratégie de développement de la HEP-PH FR;
+- e) approuver la charte de la HEP-PH FR;
+- f) adopter, à l'intention de la Direction qui l'approuve, le rapport d'activité;
+- g) approuver le système de gestion de la qualité et soumettre périodiquement à évaluation, en accord avec le conseil de direction, tout ou partie de la politique générale, des activités, des cours et du fonctionnement de la HEP-PH FR;
+- h) arrêter, à l'intention du Conseil d'Etat, la proposition d'enveloppe budgétaire, le budget et les comptes;
+- i) préaviser, à l'intention de la Direction, l'engagement du recteur ou de la rectrice;
+- j) approuver l'engagement des doyens ou doyennes proposés par le recteur ou la rectrice;
+- k) adopter les règlements d'organisation des assemblées du personnel enseignant, du personnel administratif et technique et des étudiants et étudiantes;
+- l) ratifier les statuts des centres de compétences et unités organisationnelles;
+- m) sur la proposition du conseil de direction, adopter les directives internes;
+- n) préaviser, à l'intention du Conseil d'Etat, la réglementation d'exécution de la loi;
+- o) préaviser, à l'intention de la Direction, les plans d'études relatifs à la formation initiale.
+
+###### Art. 36 Conseil de direction – Composition et fonctionnement
+
+<sup>1</sup> Le conseil de direction est présidé par le recteur ou la rectrice et est composé des doyens ou doyennes.
+
+<sup>2</sup> Le responsable administratif ou la responsable administrative participe aux séances.
+
+<sup>3</sup> Au besoin, le conseil de direction peut inviter les responsables des centres de compétences ou des unités organisationnelles.
+
+###### Art. 37 Conseil de direction – Attributions
+
+<sup>1</sup> Le conseil de direction a les attributions suivantes:
+
+- a) élaborer et proposer à la commission de la HEP-PH FR le projet de planification pluriannuelle incluant les objectifs de politique générale et de stratégie de développement de la HEP-PH FR;
+- b) définir et coordonner les activités des secteurs et de l'administration et assurer la coordination de l'enseignement et de la recherche;
+- c) définir et mettre en œuvre le système de gestion de la qualité;
+- d) élaborer la proposition d'enveloppe budgétaire, de budget, les comptes et le rapport d'activité;
+- e) adopter, à l'intention de la commission de la HEP-PH FR, les statuts des centres de compétences et des unités organisationnelles;
+- f) élaborer les directives internes et les plans d'études nécessaires au bon fonctionnement de la HEP-PH FR;
+- g) assurer l'application des accords de coopération conclus avec d'autres institutions d'enseignement et de recherche, notamment avec l'Université;
+- h) veiller au maintien de l'ordre et prendre les mesures disciplinaires prévues par la présente loi et la réglementation d'exécution;
+- i) veiller à l'application de la loi et des règlements.
+
+<sup>2</sup> Le conseil de direction est en outre compétent pour toutes les décisions relatives au fonctionnement de la HEP-PH FR que la loi ou la réglementation d'exécution ne réservent pas expressément à un autre organe ou qu'il n'a pas lui-même déléguées.
+
+###### Art. 38 Recteur ou rectrice – Engagement
+
+<sup>1</sup> Le recteur ou la rectrice de la HEP-PH FR est engagé-e par le Conseil d'Etat, sur la proposition de la commission de la HEP-PH FR.
+
+<sup>2</sup> Il ou elle est soumis-e à la législation sur le personnel de l'Etat.
+
+###### Art. 39 Recteur ou rectrice – Attributions
+
+<sup>1</sup> Le recteur ou la rectrice a les attributions suivantes:
+
+- a) diriger la HEP-PH FR et veiller à sa bonne marche;
+- b) présider le conseil de direction et veiller à la mise en œuvre de ses décisions;
+- c) assurer la mise en œuvre de la planification pluriannuelle, dans le respect des objectifs de politique générale et de stratégie de développement de la HEP-PH FR;
+- d) rendre compte de la gestion financière et administrative de la HEP-PH FR;
+- e) assurer la gestion des ressources humaines de la HEP-PH FR, sa gestion budgétaire et comptable ainsi qu'une utilisation rationnelle de ses locaux et équipements;
+- f) procéder à l'engagement du personnel;
+- g) proposer à la commission de la HEP-PH FR l'engagement des doyens ou doyennes;
+- h) être le garant ou la garante d'une communication interne et externe cohérente ainsi que du développement de l'attrait de l'institution;
+- i) représenter, personnellement ou par délégation, l'institution vers l'extérieur et, dans ce cadre, assurer notamment la liaison avec les autorités ainsi qu'avec les milieux intéressés des secteurs scientifiques et professionnels;
+- j) conclure, sur la proposition du conseil de direction, des conventions de collaboration, notamment sur la coopération entre la HEP-PH FR et l'Université.
+
+###### Art. 40 Doyens ou doyennes – Engagement
+
+<sup>1</sup> Les doyens ou doyennes sont engagés par le recteur ou la rectrice, sur la proposition de la commission de la HEP-PH FR.
+
+<sup>2</sup> Ils sont subordonnés au recteur ou à la rectrice et sont soumis à la législation sur le personnel de l'Etat.
+
+###### Art. 41 Doyens ou doyennes – Attributions
+
+<sup>1</sup> Les doyens ou doyennes ont les attributions suivantes, chacun ou chacune au sein de son secteur ou de sa section:
+
+- a) dans le respect de la planification pluriannuelle, définir les prestations et objectifs de leur secteur ou de leur section, en assurer la réalisation et le développement de la qualité et procéder à leur évaluation périodique;
+- b) assurer la gestion financière ainsi que la conduite du personnel, dont ils préavisent l'engagement;
+- c) sur délégation du recteur ou de la rectrice, représenter leur secteur ou leur section dans les commissions cantonales et intercantonales;
+- d) veiller à l'information et à la coordination au sein de leur secteur ou de leur section et à la collaboration avec les autres secteurs ou organes de la HEP-PH FR.
+
+# 6 Financement
+
+###### Art. 42 En général
+
+<sup>1</sup> L'Etat supporte les frais nécessaires au fonctionnement et au développement de la HEP-PH FR.
+
+<sup>2</sup> Le financement de la HEP-PH FR est assuré par le budget cantonal, les taxes et contributions particulières des étudiants et étudiantes, les participations de tiers et le montant des accords intercantonaux.
+
+###### Art. 43 Enveloppe budgétaire et budget
+
+<sup>1</sup> Après examen de la planification pluriannuelle, le Conseil d'Etat arrête, sur la proposition de la Direction, l'enveloppe budgétaire nécessaire au fonctionnement et au développement de la HEP-PH FR, conformément à la législation cantonale en la matière.
+
+<sup>2</sup> Dans le cadre de cette enveloppe, le conseil de direction de la HEP-PH FR élabore une proposition de budget.
+
+<sup>3</sup> La HEP-PH FR dispose librement de l'enveloppe budgétaire, dans les limites de la législation sur le personnel de l'Etat, de la loi sur les finances de l'Etat et des missions de formation et de développement pédagogiques qui lui sont confiées.
+
+<sup>4</sup> Les compétences budgétaires du Grand Conseil sont réservées.
+
+###### Art. 44 Comptes et révision
+
+<sup>1</sup> Les comptes de la HEP-PH FR sont remis à l'Etat, conformément à la législation cantonale en la matière.
+
+<sup>2</sup> La comptabilité financière de la HEP-PH FR est révisée annuellement par l'Inspection des finances de l'Etat.
+
+<sup>3</sup> Le Conseil d'Etat peut faire appel à un organe de révision externe.
+
+###### Art. 45 Locaux
+
+<sup>1</sup> L'Etat met à la disposition de la HEP-PH FR les locaux nécessaires à son fonctionnement.
+
+<sup>2</sup> Sur décision du conseil de direction de la HEP-PH FR, les locaux avec leurs installations et appareils peuvent être mis à la disposition de tiers, moyennant, en principe, une rétribution.
+
+# 7 Voies de droit
+
+###### Art. 46 Décisions des membres du personnel enseignant et des doyens ou doyennes
+
+<sup>1</sup> Toute décision d'un membre du personnel enseignant ou d'un doyen ou d'une doyenne qui affecte ou peut affecter le statut d'un étudiant ou d'une étudiante peut, dans les dix jours, faire l'objet d'une réclamation écrite auprès du conseil de direction de la HEP-PH FR.
+
+<sup>2</sup> Celui-ci statue à bref délai.
+
+<sup>3</sup> La réglementation d'exécution règle la procédure de réclamation.
+
+###### Art. 47 Décisions du conseil de direction
+
+<sup>1</sup> Toute décision du conseil de direction de la HEP-PH FR qui affecte ou peut affecter le statut d'un étudiant ou d'une étudiante peut, dans les dix jours, faire l'objet d'un recours à la Direction.
+
+###### Art. 48 Décisions relatives aux examens finals
+
+<sup>1</sup> Toute décision relative aux examens finals peut, dans les dix jours, faire l'objet d'une réclamation à l'autorité qui décide de l'octroi du diplôme.
+
+<sup>2</sup> La décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction.
+
+###### Art. 49 Décisions de la Direction
+
+<sup>1</sup> Les décisions de la Direction peuvent faire l'objet d'un recours au Tribunal cantonal.
+
+###### Art. 50 Indication des voies de droit
+
+<sup>1</sup> Toute décision écrite affectant ou pouvant affecter le statut d'un étudiant ou d'une étudiante et toute décision relative aux examens finals doit indiquer la voie et les délais de réclamation ou de recours.
+
+###### Art. 51 Plainte des étudiants et étudiantes
+
+<sup>1</sup> Lorsque la voie de la réclamation ou du recours n'est pas ouverte, l'étudiant ou l'étudiante peut déposer une plainte contre les actes ou les omissions d'un collaborateur ou d'une collaboratrice ou d'une personne responsable de la HEP-PH FR, qui l'atteignent personnellement et gravement et qui violent des dispositions de la présente loi ou la réglementation d'exécution.
+
+<sup>2</sup> L'autorité de plainte statue sur le bien-fondé de la plainte et informe le plaignant ou la plaignante de la suite qu'elle lui a donnée.
+
+<sup>3</sup> Les frais de procédure peuvent être mis à la charge de l'auteur-e d'une plainte téméraire ou abusive.
+
+<sup>4</sup> Le plaignant ou la plaignante peut, dans les dix jours, recourir contre la décision qui déclare la plainte irrecevable ou mal fondée ou qui met des frais de procédure à sa charge.
+
+<sup>5</sup> Le Conseil d'Etat désigne les autorités de plainte et règle la procédure.
+
+###### Art. 52 Requêtes, plaintes et recours relatifs aux questions de personnel
+
+<sup>1</sup> Les requêtes, plaintes et recours relatifs aux questions de personnel sont réglés par la législation sur le personnel de l'Etat.
+
+# 8 Dispositions finales
+
+###### Art. 53 Dispositions transitoires
+
+<sup>1</sup> Les procédures en cours lors de l'entrée en vigueur de la présente loi restent soumises à l'ancien droit.
+
+<sup>2</sup> Les membres du personnel sont repris par le nouvel établissement autonome que constitue la HEP-PH FR, sous réserve des procédures en cours.
+
+<sup>3</sup> Dans la mesure où ils ne sont pas contraires à la présente loi, les règlements et directives actuels de la HEP-PH FR demeurent en vigueur.
+
+###### Art. 54 Abrogation
+
+<sup>1</sup> La loi du 4 octobre 1999 sur la Haute Ecole pédagogique (RSF 412.2.1) est abrogée.
+
+###### Art. 55 Referendum et entrée en vigueur
+
+<sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^2]
+
+2015_049
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 21.05.2015 | Acte | acte de base | 01.01.2016 | 2015_049 |
+| 10.09.2015 | Art. 33 | modifié | 01.01.2016 | 2015_089 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 21.05.2015 | 01.01.2016 | 2015_049 |
+| Art. 33 | modifié | 10.09.2015 | 01.01.2016 | 2015_089 |
+
+[^1]: Actuellement: Direction de la formation et des affaires culturelles.
+[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2016 (ACE 09.07.2015).
