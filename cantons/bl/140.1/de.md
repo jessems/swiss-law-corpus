@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/13010/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/13013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Verwaltungsorganisationsgesetz *
-Vom 6. Juni 1983 (Stand 1. Juni 2015)
+Vom 6. Juni 1983 (Stand 1. Januar 2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 48 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -45,7 +45,8 @@ die Tätigkeiten der Dienststellen koordiniert.
 Verkehr mit anderen Behörden
 1
 Die Direktionsvorsteher sind befugt, mit sämtlichen Amtsstellen des Kantons,
-mit den Departementen und den Ämtern des Bundes, mit gleichgestellten Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
+mit den Departementen und den Ämtern des Bundes, mit gleichgestellten
+Behörden anderer Kantone und des Auslandes in unmittelbaren Verkehr zu treten, soweit dies zur Behandlung ihrer Geschäfte erforderlich ist.
 2
 Sie können diese Befugnisse an ihre Dienststellen abtreten.
 1) SGS 140, GS 28.436
@@ -124,45 +125,30 @@ GS 28.448
 
 140.1
 
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
-28.
-29.
-30.
-
-Dienststelle Gymnasien
-Fachstelle Erwachsenenbildung
-Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
-Finanzverwaltung
-Amt für Wald beider Basel
-Hochbauamt
-Jugendanwaltschaft
-Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
-Kantonales Laboratorium
-Kantonales Sozialamt
-Landwirtschaftliches Zentrum Ebenrain
-Lufthygieneamt beider Basel
-Massnahmezentrum für junge Erwachsene Arxhof
-Motorfahrzeugkontrolle
-Personalamt
-Polizei Basel-Landschaft
-Rechtsdienst
-Schulpsychologischer Dienst
-Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
+12. Dienststelle Gymnasien
+13. Fachstelle Erwachsenenbildung
+14. Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
+15. Finanzverwaltung
+16. Amt für Wald beider Basel
+17. Hochbauamt
+18. Jugendanwaltschaft
+19. Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
+20. * Amt für Lebensmittelsicherheit und Veterinärwesen
+20.1 *
+Amt für Gesundheit
+*
+20.2
+Standortförderung Baselland
+21. Kantonales Sozialamt
+22. Landwirtschaftliches Zentrum Ebenrain
+23. Lufthygieneamt beider Basel
+24. Massnahmezentrum für junge Erwachsene Arxhof
+25. Motorfahrzeugkontrolle
+26. Personalamt
+27. Polizei Basel-Landschaft
+28. Rechtsdienst
+29. Schulpsychologischer Dienst
+30. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
 31. Sicherheitsinspektorat
 32. Sportamt
 33. Staatsanwaltschaft
@@ -179,7 +165,6 @@ Anstalten und Vereinigungen
 1
 Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen
 die Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat zur Erledigung der administrativen Geschäfte einer Direktion oder einer Dienststelle zugeordnet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -264,7 +249,7 @@ wo erforderlich, mit den Mitarbeitern und Mitarbeiterinnen das berufliche Fortko
 § 13
 Änderung bisherigen Rechts
 1
-Die Vollziehungsverordnung vom 29. Mai 1933 1) zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...2)
+Die Vollziehungsverordnung vom 29. Mai 19331) zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose wird wie folgt geändert: ...2)
 § 14
 Aufhebung bisherigen Rechts
 1
@@ -533,6 +518,46 @@ Inhalt geändert
 
 GS 2015.026
 
+12.11.2015
+
+01.01.2016
+
+§ 4 Abs. 1, lit. 20.
+
+geändert
+
+GS 2015.068
+
+12.11.2015
+
+01.01.2016
+
+§ 4 Abs. 1, lit. 20.1
+
+eingefügt
+
+GS 2015.068
+
+12.11.2015
+
+01.01.2016
+
+§ 4 Abs. 1, lit. 20.2
+
+eingefügt
+
+GS 2015.068
+
+12.11.2015
+
+01.01.2016
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -722,6 +747,36 @@ aufgehoben
 
 GS 38.96
 
+§ 4 Abs. 1, lit. 20.
+
+12.11.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.068
+
+§ 4 Abs. 1, lit. 20.1
+
+12.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.068
+
+§ 4 Abs. 1, lit. 20.2
+
+12.11.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.068
+
 § 4 Abs. 1, lit. 39.
 
 16.04.2015
@@ -782,6 +837,16 @@ Inhalt geändert
 
 GS 2015.026
 
+Anhang 1
+
+12.11.2015
+
+01.01.2016
+
+Inhalt geändert
+
+GS 2015.068
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -807,9 +872,6 @@ In Kraft seit
 
 1. Januar 1984
 
-2
-09.09.1985
-
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
@@ -823,6 +885,15 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+12.11.2015
+
+2015.068
+
+01.01.2016
+
+LRV 2015/331
+LRV 2014/266
 
 16.04.2015
 
@@ -942,6 +1013,9 @@ Traktandum 5
 
 Nicht online verfügbar
 
+Im Zusammenhang mit dem Finanzkontrollgesetz
+
+2
 31.01.1994
 
 31.632
@@ -958,7 +1032,7 @@ Nicht online verfügbar
 
 Nicht online verfügbar
 
-Im Zusammenhang mit dem Finanzkontrollgesetz
+09.09.1985
 
 29.87
 
