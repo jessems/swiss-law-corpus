@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.)"
 lang: "it"
-version: "2014-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20140320/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20140320-it-xml.xml"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20160101/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20160101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sul regolamento internazionale del 1972<br>per prevenire gli abbo
 
 Conchiusa a Londra il 20 ottobre 1972<br>Approvata dall’Assemblea federale il 24 settembre 1975[^1]<br>Ratificata dalla Svizzera con strumento depositato il 30 dicembre 1975<br>Entrata in vigore per la Svizzera il 15 luglio 1977
 
-(Stato 20 marzo 2014)
+(Stato 1° gennaio 2016)
 
 Le Parti della presente Convenzione,
 
@@ -710,6 +710,37 @@ g) Specificazione del materiale di segnalazione sonora prescritto nell’allegat
 
 h)[^66] Cambiamento di collocazione dei fanali visibili a giro d’orizzonte derivante dalle prescrizioni della sezione 9 b) dell’Allegato I al presente Regolamento: esenzione permanente.
 
+Parte F
+
+Verifica del rispetto delle disposizioni della Convenzione
+
+# Regola 39Definizioni
+
+a) Il termine «audit» designa un processo sistematico, indipendente e adeguatamente documentato volto a ottenere elementi di prova dell’audit e ad analizzarli in modo obiettivo per stabilire in quale misura i criteri dell’audit sono soddisfatti.
+
+b) L’espressione «Programma di audit» designa il Programma di audit degli Stati membri dell’Organizzazione marittima internazionale stabilito dall’Organizzazione e che tiene conto delle direttive elaborate da quest’ultima.
+
+c) L’espressione «Codice d’applicazione» designa il Codice d’applicazione degli strumenti dell’Organizzazione marittima internazionale (Codice III) adottato dall’Organizzazione mediante la risoluzione A.1070(28).
+
+d) L’espressione «norma di audit» designa il Codice d’applicazione.
+
+# Regola 40Applicazione
+
+Le Parti contraenti applicano le disposizioni del Codice d’applicazione nell’adempiere gli obblighi e le responsabilità loro incombenti in virtù della presente Convenzione.
+
+# Regola 41Verifica della conformità
+
+a) Ogni Parte contraente è sottoposta ad audit periodici svolti dall’Organizzazione conformemente alla norma di audit al fine di accertare il rispetto e l’applicazione delle disposizioni della presente Convenzione.
+
+b) Il segretario generale dell’Organizzazione è responsabile dell’amministrazione del Programma di audit conformemente alle direttive elaborate dall’Organizzazione.
+
+c) Ogni Parte contraente è responsabile di agevolare lo svolgimento dell’audit e l’attuazione di un programma di azione destinato a dare seguito alle conclusioni, sulla base delle direttive adottate dall’Organizzazione.
+
+d) L’audit di ogni Parte contraente deve:
+
+- i) rispettare uno scadenzario globale stabilito dal segretario generale dell’Organizzazione che tenga conto delle direttive elaborate dall’Organizzazione; e
+- ii) essere svolto a intervalli regolari, tenendo conto delle direttive elaborate dall’Organizzazione.
+
 Allegato I
 
 # Posizione e caratteristiche tecniche dei fanali<br>e segnali
@@ -1205,7 +1236,7 @@ Campo d’applicazione della il 20 marzo 2014
 [^4]: RS 0.120
 [^5]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^6]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
-[^7]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
+[^7]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 2 9 nov. 2003 (RU 2025 322).
 [^8]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^9]: Nuovo testo giusta l’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
 [^10]: Nuovo testo giusta l’emendamento del 19 nov. 1987, in vigore per la Svizzera dal 19 nov. 1989 (RU 1989 1763).
