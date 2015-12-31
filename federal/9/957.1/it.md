@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo)"
 short: "LTCo"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20150701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui titoli contabili
 957.1
 
 (Legge sui titoli contabili, LTCo)
-del 3 ottobre 2008 (Stato 1° luglio 2015)
+del 3 ottobre 2008 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 98 capoverso 1 e 122 capoverso 1 della Costituzione federale1;
@@ -60,10 +60,6 @@ b.
 dei quali i titolari dei conti possono disporre secondo le disposizioni della
 presente legge.
 
-2 Il titolo contabile ha effetto nei confronti dell’ente di custodia e di qualsiasi terzo;
-
-esso non è accessibile agli altri creditori dell’ente di custodia.
-
 RU 2009 3577
 1
 RS 101
@@ -73,9 +69,17 @@ FF 2006 8533
 1
 
 957.1
-Art. 4
 
 Titoli contabili
+
+1bis Per titolo contabile ai sensi della presente legge s’intende anche qualsiasi stru-
+
+mento finanziario custodito secondo il diritto estero, nonché ogni diritto sullo stesso,
+cui il predetto diritto estero attribuisce una funzione comparabile.3
+2 Il titolo contabile ha effetto nei confronti dell’ente di custodia e di qualsiasi terzo;
+
+esso non è accessibile agli altri creditori dell’ente di custodia.
+Art. 4
 
 Enti di custodia
 
@@ -86,23 +90,19 @@ persone o comunità di persone.
 
 a.
 
-le banche secondo la legge dell’8 novembre 19343 sulle banche;
+le banche secondo la legge dell’8 novembre 19344 sulle banche;
 
 b.
 
-i commercianti di valori mobiliari secondo la legge del 24 marzo 19954 sulle
+i commercianti di valori mobiliari secondo la legge del 24 marzo 19955 sulle
 borse;
 
 c.
 
-le direzioni dei fondi secondo la legge del 23 giugno 20065 sugli investimenti collettivi, sempre che gestiscano conti di quote;
+le direzioni dei fondi secondo la legge del 23 giugno 20066 sugli investimenti collettivi, sempre che gestiscano conti di quote;
 
-d.
-
-i gestori di un sistema di conteggio e di gestione delle operazioni su titoli ai
-sensi dell’articolo 20 capoverso 2 della legge del 3 ottobre 20036 sulla Banca
-nazionale, il quale sia importante per la stabilità del sistema finanziario;
-
+d.7 i depositari centrali di cui all’articolo 61 della legge del 19 giugno 20158
+sull’infrastruttura finanziaria;
 e.
 
 la Banca nazionale svizzera secondo la legge del 3 ottobre 2003 sulla Banca
@@ -110,7 +110,7 @@ nazionale; e
 
 f.
 
-la Posta svizzera secondo la legge del 30 aprile 19977 sull’organizzazione
+la Posta svizzera secondo la legge del 30 aprile 19979 sull’organizzazione
 delle poste.
 
 3 Sono considerati enti di custodia anche le banche, i commercianti di valori mobi-
@@ -128,8 +128,8 @@ Nella presente legge sono considerati:
 5
 6
 7
-
 8
+9
 
 2
 
@@ -143,6 +143,22 @@ b.
 titolare del conto: una persona o una comunità di persone a cui è intestato un
 conto titoli gestito da un ente di custodia;
 
+Introdotto dal n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 952.0
+RS 954.1
+RS 951.31
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 958.1
+[RU 1997 2465, 2000 2355 all. n. 22, 2001 707 art. 31 n. 3, 2003 3385, 2007 4703.
+RU 2012 5043 all. n. I]. Vedi ora la L del 17 dic. 2010 sull’organizzazione della Posta
+(RS 783.1).
+
+L sui titoli contabili
+
+957.1
+
 c.
 
 investitore: un titolare del conto che non sia ente di custodia; oppure un ente
@@ -155,19 +171,7 @@ un’impresa con tesoreria professionale;
 
 e.
 
-titoli di credito custoditi collettivamente: titoli di credito ai sensi dell’articolo 973a del Codice delle obbligazioni8;
-RS 952.0
-RS 954.1
-RS 951.31
-RS 951.11
-[RU 1997 2465, 2000 2355 all. n. 22, 2001 707 art. 31 n. 3, 2003 3385, 2007 4703.
-RU 2012 5043 all. n. I]. Vedi ora la L del 17 dic. 2010 sull’organizzazione della Posta
-(RS 783.1).
-RS 220
-
-L sui titoli contabili
-
-957.1
+titoli di credito custoditi collettivamente: titoli di credito ai sensi dell’articolo 973a del Codice delle obbligazioni10;
 
 f.
 
@@ -221,7 +225,16 @@ Essi se ne assumono le spese, salvo che le condizioni d’emissione o gli statut
 3 L’ente di custodia assicura che la conversione non comporti un mutamento del
 
 numero complessivo dei diritti di credito o inerenti alla qualità di membro emessi.
+10
+
+RS 220
+
+3
+
+957.1
 Art. 8
+
+Titoli contabili
 
 Fornitura ed estinzione
 
@@ -233,12 +246,6 @@ a.
 
 presso l’ente di custodia o un ente di subcustodia siano depositati titoli di
 credito; o
-
-3
-
-957.1
-
-Titoli contabili
 
 b.
 
@@ -292,6 +299,10 @@ in titoli, l’ente di custodia acquista senza indugio titoli contabili in misur
 
 4
 
+L sui titoli contabili
+
+957.1
+
 a.
 
 i titoli contabili accreditati su un conto titoli dell’ente di custodia presso un
@@ -302,11 +313,7 @@ b.
 i titoli di credito, i certificati globali o i diritti valori custoditi collettivamente
 presso l’ente di custodia e iscritti nel suo registro principale; e
 
-L sui titoli contabili
-
 c.
-
-957.1
 
 le pretese, di cui l’ente di custodia può disporre liberamente, tendenti alla
 fornitura di titoli contabili da parte di altri enti di custodia durante il periodo
@@ -358,6 +365,12 @@ il conto su cui i titoli contabili sono accreditati.
 2 Se sono eseguiti presso un ente di subcustodia, i pignoramenti, i sequestri e altri
 provvedimenti cautelari nei confronti di un titolare del conto sono nulli.
 
+5
+
+957.1
+
+Titoli contabili
+
 Art. 15
 
 Istruzioni
@@ -369,12 +382,6 @@ contabili.
 2 L’ente di custodia non ha né il diritto né l’obbligo di verificare il motivo giuridico
 
 delle istruzioni.
-5
-
-957.1
-
-Titoli contabili
-
 3 Il titolare del conto può revocare le istruzioni fino al momento fissato nel contratto
 
 con l’ente di custodia o nelle regole applicabili di un sistema di conteggio e di
@@ -423,6 +430,8 @@ l’ente di subcustodia che gli sono risultati dalla subcustodia di titoli conta
 prestazione anticipata dell’ente di subcustodia per l’acquisto di titoli contabili.
 4 I titoli contabili e le pretese della loro fornitura, separati dalla massa, sono:
 
+6
+
 a.
 
 trasferiti all’ente di custodia indicato dal titolare del conto; o
@@ -431,15 +440,13 @@ b.
 
 forniti al titolare del conto sotto forma di titoli di credito.
 
-5 Sono salve le pretese dell’ente di custodia secondo l’articolo 21.
-
-6
-
 L sui titoli contabili
 
-Art. 18
-
 957.1
+
+5 Sono salve le pretese dell’ente di custodia secondo l’articolo 21.
+
+Art. 18
 
 Separazione dalla massa in caso di liquidazione di un ente
 di subcustodia
@@ -490,6 +497,13 @@ l’acquisto di titoli contabili.
 2 Il diritto di ritenzione e di realizzazione dell’ente di custodia si estingue non
 
 appena i titoli contabili sono accreditati sul conto titoli di un altro titolare.
+
+7
+
+957.1
+
+Titoli contabili
+
 Art. 22
 
 Diritto di godimento
@@ -497,12 +511,6 @@ Diritto di godimento
 1 I titolari dei conti possono concedere all’ente di custodia il diritto di disporre dei
 
 loro titoli di custodia a proprio nome e per conto proprio, segnatamente di riutilizzare i titoli di custodia come garanzia.
-7
-
-957.1
-
-Titoli contabili
-
 2 Se il titolare del conto non è un investitore qualificato, l’autorizzazione è rilasciata
 
 per scritto. Essa non può figurare nelle condizioni generali.
@@ -520,11 +528,11 @@ garanzia originario.
 3 Se lo prevede il contratto di garanzia concluso con il titolare del conto, l’ente di
 
 custodia, anziché restituirli, può realizzare i titoli contabili conformemente all’articolo 31.
-Art. 23a9
+Art. 23a11
 
 Trasmissione di informazioni
 
-L’ente di custodia designato da una società anonima secondo l’articolo 697i capoverso 4 o l’articolo 697j capoverso 3 del Codice delle obbligazioni10 deve assicurare
+L’ente di custodia designato da una società anonima secondo l’articolo 697i capoverso 4 o l’articolo 697j capoverso 3 del Codice delle obbligazioni12 deve assicurare
 che gli enti di custodia che, a catena, lo seguono, trasmettano su richiesta le seguenti
 informazioni:
 a.
@@ -544,6 +552,12 @@ Accredito
 
 1 Dei titoli contabili si dispone mediante:
 
+11
+
+12
+
+8
+
 a.
 
 trasferimento, su istruzioni del titolare del conto all’ente di custodia; e
@@ -551,18 +565,6 @@ trasferimento, su istruzioni del titolare del conto all’ente di custodia; e
 b.
 
 accredito sul conto titoli dell’acquirente.
-
-2 L’ordine
-
-di disporre è considerato eseguito con la conclusione dell’accredito
-necessario. Nel contempo il titolare del conto disponente perde il suo diritto sui titoli
-contabili.
-
-9
-
-10
-
-8
 
 Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle
 Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
@@ -573,6 +575,10 @@ L sui titoli contabili
 
 957.1
 
+2 L’ordine di disporre è considerato eseguito con la conclusione dell’accredito ne-
+
+cessario e ha effetto nei confronti di terzi. Se mediante l’ordine di disporre è conferito il diritto a pieno titolo, il titolare del conto disponente perde i suoi diritti sul titolo
+contabile.13
 3 Sono salve le norme concernenti l’acquisto mediante successione a titolo univer-
 
 sale o esecuzione forzata.
@@ -580,17 +586,16 @@ sale o esecuzione forzata.
 
 limitazioni della trasferibilità non hanno alcun effetto nei confronti dell’acquirente o
 di terzi.
-Art. 25
+Art. 2514
 
-Garanzie a favore di terzi
+Accordo di controllo
 
-1 Oltre che secondo l’articolo 24, una garanzia sui titoli contabili può essere costi-
+1 Dei titoli contabili si può anche disporre, con effetto nei confronti di terzi, conclu-
 
-tuita con effetto nei confronti di terzi anche mediante un accordo irrevocabile tra il
-titolare del conto e l’ente di custodia, secondo cui quest’ultimo deve eseguire le
-istruzioni del beneficiario della garanzia senza ulteriore consenso o partecipazione
-del titolare del conto.
-2 La garanzia può riferirsi a:
+dendo un accordo irrevocabile tra il titolare del conto e l’ente di custodia, secondo
+cui quest’ultimo deve eseguire le istruzioni dell’acquirente senza ulteriore consenso
+o partecipazione del titolare del conto.
+2 L’ordine di disporre può riferirsi a:
 
 a.
 
@@ -605,19 +610,14 @@ c.
 una quota dei titoli contabili accreditati su un conto titoli, determinata in
 funzione del valore.
 
-3 Il capoverso 1 si applica per analogia alla costituzione di un usufrutto sui titoli
+Art. 2615
 
-contabili.
-Art. 26
+Accordo con l’ente di custodia
 
-Garanzie a favore dell’ente di custodia
+1 Il titolare del conto può disporre dei titoli contabili mediante la conclusione di un
 
-1 Una garanzia a favore dell’ente di custodia sui titoli contabili di un titolare di un
-
-conto è costituita e ha effetto nei confronti di terzi con la conclusione di un accordo.
-2 La garanzia si estingue con l’accredito dei titoli contabili sul conto titoli di un altro
-
-titolare.
+accordo con l’ente di custodia a favore di quest’ultimo. Con la conclusione dell’accordo, l’ordine di disporre ha effetto nei confronti di terzi.
+2 L’articolo 25 capoverso 2 è applicabile.
 
 Sezione 2: Storno
 Art. 27
@@ -625,6 +625,10 @@ Art. 27
 Storno di un addebito
 
 1 L’addebito di titoli contabili su un conto titoli deve essere stornato se:
+
+13
+14
+15
 
 a.
 
@@ -634,8 +638,13 @@ b.
 
 è avvenuto sulla base di istruzioni:
 1. nulle,
-2. che non provengono dal titolare del conto o dal suo rappresentante,
-3. revocate tempestivamente dal titolare del conto, o
+
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 
 9
 
@@ -643,13 +652,17 @@ b.
 
 Titoli contabili
 
+2.
+3.
 4.
 
 c.
 
+che non provengono dal titolare del conto o dal suo rappresentante,
+revocate tempestivamente dal titolare del conto, o
 contestate a causa di un errore nella dichiarazione o nella trasmissione,
 dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle
-obbligazioni11;
+obbligazioni16;
 
 l’accredito sul conto titoli dell’acquirente non è conforme alle istruzioni o
 non è avvenuto entro il termine usuale per l’esecuzione.
@@ -696,6 +709,16 @@ del vizio, ma in ogni caso in cinque anni dopo il giorno dell’accredito.
 
 accordi contrari con il proprio ente di custodia.
 
+16
+
+10
+
+RS 220
+
+L sui titoli contabili
+
+957.1
+
 Sezione 3: Effetti nei confronti di terzi
 Art. 29
 
@@ -705,24 +728,16 @@ Protezione dell’acquisto in buona fede
 
 bili conformemente agli articoli 24, 25 o 26 è protetto nel suo acquisto anche se:
 a.
-11
-
-10
 
 l’alienante non era autorizzato a disporre dei titoli contabili; o
-RS 220
-
-L sui titoli contabili
 
 b.
-
-957.1
 
 l’accredito dei titoli contabili sul conto titoli dell’alienante è stato stornato.
 
 2 Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del
 
-Codice delle obbligazioni12 concernenti l’indebito arricchimento, a restituire lo
+Codice delle obbligazioni17 concernenti l’indebito arricchimento, a restituire lo
 stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono
 pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle
 obbligazioni.
@@ -751,30 +766,22 @@ prioritaria rispetto a quella posteriore.
 2 Se
 
 l’ente di custodia conclude con il titolare del conto un accordo secondo
-l’articolo 25 capoverso 1 senza indicare espressamente al beneficiario della garanzia
-le garanzie anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a quella del beneficiario.
+l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a
+quella dell’acquirente.18
 
-3 In caso di cessione di titoli contabili o di diritti su titoli contabili, i diritti delle
-
-persone che li hanno acquistati conformemente alle norme della presente legge sono
-prioritari rispetto ai diritti del cessionario, indipendentemente dal momento della
-cessione.
+3 …19
 4 Le intese contrarie circa la priorità rimangono salve, ma hanno effetto soltanto tra
 le parti all’intesa.
 
-Capitolo 6: Realizzazione di garanzie
-Art. 31
-
-Facoltà di realizzazione
-
-1 Se per i titoli contabili negoziati su un mercato rappresentativo è stata costituita
-
-una garanzia, il suo beneficiario può realizzarla alle condizioni definite nel contratto
-di garanzia:
-
-12
+17
+18
+19
 
 RS 220
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Abrogato dal n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 
 11
 
@@ -782,14 +789,21 @@ RS 220
 
 Titoli contabili
 
+Capitolo 6: Realizzazione di garanzie
+Art. 31
+
+Facoltà di realizzazione
+
+1 Il beneficiario di una garanzia può realizzare i titoli contabili su cui è stata costitui-
+
+ta una garanzia alle condizioni convenute nel contratto di garanzia:
 a.
 
-vendendo i titoli contabili e computandone il prezzo nel credito garantito; o
+vendendo i titoli contabili e computandone il ricavo nel credito garantito; o
 
 b.
 
-appropriandosi dei titoli contabili e computandone il valore nel credito
-garantito.
+appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.20
 
 2 Questa facoltà sussiste anche in una procedura di esecuzione forzata nei confronti
 
@@ -817,7 +831,7 @@ Art. 33
 1 Sempre che il presente articolo non disponga diversamente, l’ente di custodia
 
 risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei
-confronti del titolare del conto secondo le norme del Codice delle obbligazioni13.
+confronti del titolare del conto secondo le norme del Codice delle obbligazioni21.
 2 L’ente di custodia che fa custodire lecitamente titoli contabili presso un ente di
 
 subcustodia risponde della debita diligenza nello scegliere e nell’istruire l’ente di
@@ -829,6 +843,19 @@ di subcustodia che l’ente di custodia non ha raccomandato a tale scopo.
 4 L’ente di custodia risponde della colpa dell’ente di subcustodia come della propria,
 
 se quest’ultimo:
+20
+21
+
+12
+
+Nuovo testo giusta il n. 14 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria,
+in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 220
+
+L sui titoli contabili
+
+957.1
+
 a.
 
 effettua per conto dell’ente di custodia, in modo autonomo e permanente,
@@ -841,16 +868,6 @@ costituisce un’unità economica con l’ente di custodia.
 5 Le intese contrarie hanno effetto soltanto tra enti di custodia o se favoriscono
 
 l’investitore.
-
-13
-
-12
-
-RS 220
-
-L sui titoli contabili
-
-957.1
 
 Capitolo 8: Disposizioni finali
 Art. 34
@@ -879,10 +896,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:14 1° gennaio 2010
+Data dell'entrata in vigore:22 1° gennaio 2010
 Art. 470 cpv. 2bis del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
 
-14
+22
 
 DCF del 6 mag. 2009
 
@@ -898,9 +915,9 @@ Allegato
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-...15
+…23
 
-15
+23
 
 14
 
