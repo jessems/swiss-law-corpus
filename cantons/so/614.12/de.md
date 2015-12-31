@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4352/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2015)
+Vom 28.01.1986 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -160,6 +160,8 @@ beschliesst:[^3]
 <sup>3</sup> Zuwendungen, die ein Erbe, Vermächtnisnehmer oder Beschenkter aus dem empfangenen Vermögenswert an steuerfreie Gemeinwesen, Anstalten und juristische Personen ausgerichtet hat und die bei der Berechnung der Erbschafts- oder Schenkungssteuer abgezogen wurden (§ 229 Buchst. d und § 239 Abs. 1 des Gesetzes), können vom Einkommen nicht abgezogen werden.
 
 <sup>4</sup> Die steuerbaren Vermögenserträge gemäss § 41 Absatz 1 Buchstabe a des Gesetzes bemessen sich vor Abzug der darauf entfallenden Gewinnungskosten und Schuldzinsen. Bei teilweiser Steuerpflicht werden für die Ermittlung des maximal zulässigen Schuldzinsenabzugs die ausser Kanton steuerbaren Vermögenserträge berücksichtigt. Die so ermittelten abziehbaren Schuldzinsen werden proportional nach Lage der Aktiven verlegt.\*
+
+<sup>5</sup> Kosten der berufsorientieren Aus- und Weiterbildung, einschliesslich Umschulungskosten, können nicht abgezogen werden, soweit sie Dritte (Arbeitgeber, Arbeitslosenversicherung, Invalidenversicherung) tragen oder durch Stipendien gedeckt sind.\*
 
 ###### § 21 Abzug von Versicherungsprämien § 41 Abs. 2 und 3
 
@@ -732,6 +734,7 @@ GS 90, 355
 | 26.08.2013 | 01.01.2014 | § 34 Abs. 1<sup>quater</sup> | eingefügt | GS 2013, 33 |
 | 11.11.2014 | 01.01.2015 | § 40<sup>bis</sup> | Sachüberschrift geändert | GS 2014, 50 |
 | 11.11.2014 | 01.01.2015 | § 40<sup>bis</sup> Abs. 2 | eingefügt | GS 2014, 50 |
+| 31.08.2015 | 01.01.2016 | § 20 Abs. 5 | eingefügt | GS 2015, 42 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -773,6 +776,7 @@ GS 90, 355
 | § 20 Abs. 1 | 20.09.2005 | 01.01.2006 | geändert | - |
 | § 20 Abs. 2 | 20.09.2005 | 01.01.2006 | geändert | - |
 | § 20 Abs. 4 | 22.08.2000 | 01.01.2001 | eingefügt | - |
+| § 20 Abs. 5 | 31.08.2015 | 01.01.2016 | eingefügt | GS 2015, 42 |
 | § 21 Abs. 1 | 10.01.1995 | 01.01.1995 | aufgehoben | - |
 | § 21 Abs. 2 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 22 | 23.09.2003 | 01.01.2004 | aufgehoben | - |
