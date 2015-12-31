@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "681.111"
 title: "Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81988/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/81992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16635"
 format: "pdf"
 ---
@@ -40,14 +40,14 @@ Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung ü
 ausserparlamentarischen Kommissionsmitglieder.
 1
 
-§4
-Die kantonale Finanzverwaltung schliesst die für die Durchführung von «Jugend
-und Sport» bundesrechtlich vorgeschriebene Haftpflichtversicherung ab.
-§54
+§44
+Das Amt für Finanzen schliesst die für die Durchführung von «Jugend und
+Sport» bundesrechtlich vorgeschriebene Haftpflichtversicherung ab.
+§55
 Lagerung, Wartung und Versand des „Jugend und Sport“-Materials besorgt die
 Retablierungsstelle für Angehörige der Armee und des Zivilschutzes (AdA/AdZS).
 Sie kontrolliert auch den Rückschub.
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -56,26 +56,31 @@ SRSZ 1.1.2015
 Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Er tritt mit der Veröffentlichung in Kraft. 5
+Er tritt mit der Veröffentlichung in Kraft. 6
 3
 Alle mit ihm in Widerspruch stehenden Bestimmungen, insbesondere der
 Regierungsratsbeschluss vom 18. Horner 1953 über die Durchführung des
-freiwilligen turnsportlichen Vorunterrichts im Kanton Schwyz,6 werden aufgehoben.
+freiwilligen turnsportlichen Vorunterrichts im Kanton Schwyz, 7 werden aufgehoben.
 1
 
 1
 
-GS 16-689 mit Änderung vom 17. Juni 2008 (GS 22-16).
+GS 16-689 mit Änderung vom 17. Juni 2008 (GS 22-16) und vom 9. Dezember 2015 (FHV, GS
+24-60i).
+2
 Fassung vom 17. Juni 2008.
 3
-Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
 4
-Fassung vom 17. Juni 2008.
 5
-28. November 1975. Änderung vom 17. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1328) in
-Kraft getreten.
 6
+
+Abs. 1, 2 und 3 in der Fassung vom 17. Juni 2008.
+Fassung vom 9. Dezember 2015.
+Fassung vom 17. Juni 2008.
+
+28. November 1975; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1328) und
+vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+7
 GS 13-452.
-2
 
 2
