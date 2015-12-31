@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.312.56"
 title: "Verordnung über die Berufskosten"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/109593/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/109598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20565"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les frais professionnels * (OFrP)
-du 18.10.2000 (état au 01.01.2014)
+du 18.10.2000 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 74, lettre c de la loi du 21 mai 2000 sur les impôts (LI) 1),
@@ -43,20 +43,22 @@ rapport de causalité direct avec lui.
 2
 
 Sont déductibles au titre de frais professionnels parallèlement aux frais
-explicitement énumérés à l'article 31 LI 2) en particulier les frais supplémentaires nécessaires de logement en cas de séjour hors du domicile durant la
-semaine.
+explicitement énumérés à l'article 31 LI2) en particulier les frais supplémentaires
+nécessaires de logement en cas de séjour hors du domicile durant la
+semaine. *
 3
+
+Ne sont pas déductibles au titre de frais professionnels
 
 a
 b
-c
+c*
 1)
 
-Ne sont pas déductibles au titre de frais professionnels
 les frais d'entretien de la personne contribuable et de sa famille,
 les frais supplémentaires résultant du statut professionnel de la personne
 contribuable,
-les frais de formation,
+…
 
 RSB 661.11
 RSB 661.11
@@ -64,14 +66,13 @@ RSB 661.11
 00-96
 2)
 
-2
-
 661.312.56
-
 d
 
-les frais pris en charge par l'entreprise employant la personne contribuable
-ou par un tiers.
+2
+
+les frais pris en charge par l'entreprise employant la personne
+contribuable ou par un tiers.
 
 2 Conjoint-collaborateur *
 Art. 3 *
@@ -130,9 +131,13 @@ frais d'utilisation du véhicule privé à hauteur des forfaits partiels visés 
 
 4
 
-La déduction des frais de trajet occasionnés par le retour au domicile durant la
-pause-repas est limitée au montant de la déduction totale accordée pour repas
-pris hors du domicile.
+La déduction des frais de trajet occasionnés par le retour au domicile durant
+la pause-repas est limitée au montant de la déduction totale accordée pour
+repas pris hors du domicile.
+5
+
+Au titre de frais de déplacement entre le domicile et le lieu de travail, la
+personne contribuable peut déduire au maximum 6700 francs. *
 Art. 8
 Surplus de dépenses pour repas
 1
@@ -175,7 +180,13 @@ Les frais occasionnés par l'outillage (matériel et logiciels informatiques
 compris), les ouvrages spécialisés, les vêtements professionnels, l'utilisation
 d'une pièce de travail privée, l'usure particulière des chaussures et des
 vêtements, l'exécution de travaux pénibles, etc. qui sont indispensables à
-l'exercice de la profession sont déductibles au titre d'autres frais professionnels.
+l'exercice de la profession sont déductibles au titre d'autres frais
+professionnels.
+
+661.312.56
+
+4
+
 2
 
 Les frais relatifs à une pièce de travail au domicile privé sont déductibles
@@ -184,13 +195,7 @@ a
 
 le lieu de travail ne dispose d'aucun local convenable pour effectuer
 l'activité professionnelle;
-
-4
-
-661.312.56
-
 b
-
 le domicile privé compte une pièce particulière pour l'exercice de l'activité
 professionnelle;
 c
@@ -204,21 +209,10 @@ Cotisations d'adhésion
 1
 Les cotisations d'adhésion à des associations professionnelles sont
 également déductibles si l'adhésion est en rapport avec l'activité lucrative.
-Art. 11
-Frais de perfectionnement et de reconversion professionnels
-1
-Les frais de perfectionnement sont déductibles si
-a
-b
+Art. 11 *
 
-la personne contribuable les supporte elle-même et
-ils contribuent à remettre à niveau ou à approfondir des connaissances
-professionnelles en rapport direct avec la profession exercée au moment
-du perfectionnement.
-2
-Les frais de reconversion qui surviennent parce que la personne contribuable
-a été contrainte de changer de profession pour des raisons indépendantes de
-sa volonté sont déductibles.
+…
+
 Art. 12
 Séjour hebdomadaire hors du domicile
 1
@@ -240,18 +234,18 @@ aux prix du marché locatif local.
 
 Au titre de frais nécessaires de déplacement, la personne contribuable peut
 déduire les frais résultant du retour régulier au domicile fiscal et les frais de
-déplacement conformément aux dispositions de l'article 7.
-
-5
-
-661.312.56
-
+déplacement conformément aux dispositions de l’article 7. Ces frais sont
+déductibles dans la limite fixée à l’article 7, alinéa 5. *
 Art. 13
 Activité lucrative accessoire
 1
 Les frais professionnels inhérents à une activité lucrative dépendante
 accessoire sont déductibles à hauteur des forfaits partiels visés à l'article 6,
 alinéa 2 à moins d'établir la preuve de frais plus élevés.
+
+5
+
+661.312.56
 
 5 Jetons de présence
 Art. 14
@@ -275,9 +269,9 @@ Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 
-6
-
 661.312.56
+
+6
 
 Tableau des modifications par date de décision
 Décision
@@ -298,6 +292,11 @@ vigueur
 04.12.2013
 04.12.2013
 04.12.2013
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
 
 01.01.2008
 01.01.2008
@@ -308,6 +307,11 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -327,6 +331,11 @@ Art. 4
 Titre 3.
 Art. 5
 Titre 4
+Art. 2 al. 2
+Art. 2 al. 3, c
+Art. 7 al. 5
+Art. 11
+Art. 12 al. 4
 
 première version
 modifié
@@ -343,6 +352,11 @@ modifié
 abrogé
 abrogé
 modifié
+modifié
+abrogé
+introduit
+abrogé
+modifié
 
 07-111
 07-111
@@ -353,6 +367,11 @@ modifié
 14-7
 14-7
 14-7
+15-67
+15-67
+15-67
+15-67
+15-67
 
 7
 
@@ -379,14 +398,19 @@ Texte législatif
 Titre de l'acte
 législatif
 Art. 1 al. 1
+Art. 2 al. 2
+Art. 2 al. 3, c
 Titre 2
 Art. 3
 Art. 4
 Titre 3.
 Art. 5
 Titre 4
+Art. 7 al. 5
 Art. 8 al. 3
 Art. 8 al. 6
+Art. 11
+Art. 12 al. 4
 
 première version
 modifié
@@ -395,41 +419,61 @@ modifié
 04-33
 
 04.12.2013
+16.09.2015
+16.09.2015
 04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
 04.12.2013
+16.09.2015
 17.10.2007
 17.10.2007
+16.09.2015
+16.09.2015
 
 01.01.2014
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
 
 modifié
 modifié
 abrogé
 modifié
 abrogé
+modifié
+abrogé
 abrogé
 modifié
+introduit
 modifié
+modifié
+abrogé
 modifié
 
 14-7
+15-67
+15-67
 14-7
 14-7
 14-7
 14-7
 14-7
 14-7
+15-67
 07-111
 07-111
+15-67
+15-67
