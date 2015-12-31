@@ -4,8 +4,8 @@ sr: "210"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 lang: "rm"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20140701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20140701-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-24-233_245_233-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,6 +19,7 @@ Cudesch civil svizzer
 dals 10 da december 1907 (versiun dal 1. da fanadur 2014)
 
 Attenziun: Las midadas per ils 1.1.2016 n’èn betg anc integradas.
+Attenziun: Las midadas per ils 1.4.2016 n’èn betg anc integradas.
 Attenziun: Las midadas per ils 1.1.2017 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
