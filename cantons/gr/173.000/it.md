@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51225/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51227/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.000
 
 Legge sull'organizzazione giudiziaria (LOG)
-del 16 giugno 2010 (stato 1 gennaio 2013)
+del 16 giugno 2010 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2), visto il messaggio del Governo del
@@ -295,26 +295,30 @@ g)
 altri compiti assegnatile per legge o ordinanza.
 3
 Essa procede con scrutinio aperto alle votazioni ed elezioni. Se però un membro
-del tribunale richiede lo scrutinio segreto, la sua richiesta deve essere accolta.
+del tribunale richiede lo scrutinio segreto, la sua richiesta deve essere accolta. In
+caso di parità di voti, la decisione spetta al presidente; in caso di elezioni decide la
+sorte. *
 
 3.1.2. Giudici
 Art. 21
 Effettivo e volume d'impiego
 1
-Il Tribunale cantonale e il Tribunale amministrativo si compongono ognuno di cinque giudici a tempo pieno.
+Il Tribunale cantonale si compone di sei giudici a tempo pieno. *
+1bis
+Il Tribunale amministrativo si compone di cinque giudici a tempo pieno. *
 2
 D'intesa con i titolari del posto, il Tribunale può modificare durante il periodo di
 carica il volume d'impiego.
+
+6
+
+173.000
 Art. 22
 Procedura di elezione
 1
 La commissione del Gran Consiglio competente per la giustizia mette a pubblico
 concorso i posti che divengono vacanti.
-6
-
-173.000
 2
-
 Essa esamina le competenze professionali e l'idoneità personale dei candidati; nel
 fare ciò può coinvolgere il rispettivo Tribunale o altri organi. Essa fornisce una raccomandazione a destinazione del Gran Consiglio.
 3
@@ -945,12 +949,12 @@ si conforma alla presente legge. Il primo periodo di carica di queste autorità 
 Art. 77
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo 3).
 2
-Il Governo stabilisce la data dell'entrata in vigore 2).
+Il Governo stabilisce la data dell'entrata in vigore 4).
 
-1)
-2)
+3)
+4)
 
 l termine di referendum è scaduto inutilizzato il 29 settembre 2009
 Posta in vigore il 1° gennaio 2011 con DG del 21 dicembre 2010
@@ -964,6 +968,9 @@ Decisione
 16.06.2010
 04.12.2012
 04.12.2012
+15.12.2015
+15.12.2015
+15.12.2015
 
 20
 
@@ -971,35 +978,55 @@ Entrata in vigore
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
 Art. 36 cpv. 2
 Art. 36 cpv. 3
+Art. 20 cpv. 3
+Art. 21 cpv. 1
+Art. 21 cpv. 1bis
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
+modifica
+introduzione
 
 Rimando AGS
--
+2015-051
+2015-051
+2015-051
 
 173.000
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 20 cpv. 3
+Art. 21 cpv. 1
+Art. 21 cpv. 1bis
 Art. 36 cpv. 2
 Art. 36 cpv. 3
 
 Decisione
 16.06.2010
+15.12.2015
+15.12.2015
+15.12.2015
 04.12.2012
 04.12.2012
 
 Entrata in vigore
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2013
 01.01.2013
 
@@ -1007,8 +1034,14 @@ Cambiamento
 prima versione
 modifica
 modifica
+introduzione
+modifica
+modifica
 
 Rimando AGS
+2015-051
+2015-051
+2015-051
 -
 
 21

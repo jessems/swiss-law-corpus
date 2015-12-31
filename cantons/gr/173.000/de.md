@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51225/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.000
 
 Gerichtsorganisationsgesetz (GOG)
-Vom 16. Juni 2010 (Stand 1. Januar 2013)
+Vom 16. Juni 2010 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -303,17 +303,19 @@ weitere Aufgaben, die ihm durch Gesetz oder Verordnung übertragen werden.
 3
 Es nimmt Wahlen und Abstimmungen offen vor. Verlangt jedoch ein Mitglied des
 Gerichts die geheime Abstimmung oder Wahl, ist diesem Begehren zu entsprechen.
+Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu; bei Wahlen entscheidet das Los. *
 
+6
+
+173.000
 3.1.2. Richterinnen und Richter
 Art. 21
 Bestand und Stellenumfang
 1
-Das Kantons- und das Verwaltungsgericht bestehen je aus fünf vollamtlichen Richterinnen und Richtern.
-6
-
-173.000
+Das Kantonsgericht besteht aus sechs vollamtlichen Richterinnen und Richtern. *
+1bis
+Das Verwaltungsgericht besteht aus fünf vollamtlichen Richterinnen und Richtern. *
 2
-
 Das Gericht kann im Einverständnis mit den Stelleninhaberinnen und Stelleninhabern während der Amtsdauer Veränderungen des Beschäftigungsgrades vornehmen.
 Art. 22
 Wahlverfahren
@@ -351,10 +353,6 @@ Ausscheiden aus dem Amt
 1
 Richterinnen und Richter haben ihre Demission der für die Justiz zuständigen
 Kommission des Grossen Rats mindestens sechs Monate im Voraus bekannt zu geben.
-2
-Sie scheiden spätestens am Ende des Jahres aus ihrem Amt aus, in dem sie das
-68. Altersjahr vollenden.
-
 1)
 
 BR 173.050
@@ -362,6 +360,10 @@ BR 173.050
 7
 
 173.000
+2
+
+Sie scheiden spätestens am Ende des Jahres aus ihrem Amt aus, in dem sie das
+68. Altersjahr vollenden.
 Art. 27
 Nichtwiederwahl
 1
@@ -403,16 +405,16 @@ Selbstständige und unselbstständige Erwerbstätigkeiten bedürfen einer Bewill
 des jeweiligen Gerichts.
 4
 Unentgeltliche Nebenbeschäftigungen sind dem jeweiligen Gericht zu melden.
+
+8
+
+173.000
 Art. 31
 Aktuarinnen und Aktuare ad hoc
 1
 Die Präsidentin oder der Präsident und die Kammervorsitzenden entscheiden über
 den Beizug von Aktuarinnen und Aktuaren ad hoc.
-8
-
-173.000
 2
-
 Sofern ihr Pensum am Gericht über 40 Stellenprozente beträgt, gelten für sie bezüglich Nebenbeschäftigungen dieselben Bestimmungen wie für voll- und hauptamtliche Aktuarinnen und Aktuare.
 
 3.1.4. Gerichtskanzlei
@@ -445,16 +447,15 @@ Die Zusammensetzung des kantonalen Zwangsmassnahmengerichts ist der Aufsichtsbeh
 3
 Der Aufwand für das Zwangsmassnahmengericht wird bei der Festlegung der personellen Ressourcen für das jeweilige Bezirksgericht berücksichtigt.
 
+9
+
+173.000
 3.3. BEZIRKSGERICHTE
 Art. 35
 Bezirk
 1
 Der Bezirk ist im Bereiche seiner Rechtsprechungsbefugnisse und der ihm durch
 Gesetz übertragenen Aufgaben rechts- und handlungsfähig.
-
-9
-
-173.000
 Art. 36
 Bestand
 1
@@ -498,7 +499,12 @@ Nebenbeschäftigungen
 1
 Für vollamtliche Mitglieder der Bezirksgerichte finden die Bestimmungen über
 Nebenbeschäftigungen für Richterinnen und Richter des Kantons- und des Verwaltungsgerichts Anwendung.
+
+10
+
+173.000
 2
+
 Hauptamtliche Mitglieder der Bezirksgerichte dürfen keine Nebenbeschäftigung
 ausüben, welche die Amtsausübung oder die Unabhängigkeit und das Ansehen des
 Gerichts beeinträchtigen könnte. Selbständige und unselbständige Erwerbstätigkeiten sind der Aufsichtsbehörde zu melden.
@@ -506,11 +512,7 @@ Art. 39
 Kammern und Besetzung
 1
 Jedes Bezirksgericht bestellt eine Zivil- und eine Strafkammer und macht ihre Zusammensetzung öffentlich bekannt.
-10
-
-173.000
 2
-
 Die Kammern entscheiden in der Regel in der Besetzung mit drei Richterinnen und
 Richtern.
 3
@@ -542,15 +544,16 @@ Art. 43
 Aktuariat
 1
 Aktuarinnen und Aktuaren ist es untersagt, nebenamtliche Richterin oder nebenamtlicher Richter am jeweiligen Gericht zu sein.
-2
-Sofern ihr Pensum am Gericht über 40 Stellenprozente beträgt, gelten für sie bezüglich Nebenbeschäftigungen dieselben Bestimmungen wie für voll- und hauptamtliche Aktuarinnen und Aktuare des Kantons- und des Verwaltungsgerichts.
-3
-Die Präsidentin oder der Präsident entscheidet über den Beizug von Aktuarinnen
-und Aktuaren ad hoc.
 
 11
 
 173.000
+2
+
+Sofern ihr Pensum am Gericht über 40 Stellenprozente beträgt, gelten für sie bezüglich Nebenbeschäftigungen dieselben Bestimmungen wie für voll- und hauptamtliche Aktuarinnen und Aktuare des Kantons- und des Verwaltungsgerichts.
+3
+Die Präsidentin oder der Präsident entscheidet über den Beizug von Aktuarinnen
+und Aktuaren ad hoc.
 Art. 44
 Stellung und Besoldung
 1
@@ -587,18 +590,18 @@ Das Bezirksgericht wählt eine Vermittlerin oder einen Vermittler sowie eine Ste
 Ersatzwahlen während der Amtsdauer sind möglich.
 3
 Das Bezirksgericht schreibt frei werdende Stellen öffentlich aus.
+12
+
+173.000
 4
+
 Die Zusammensetzung des Vermittleramts ist der Aufsichtsbehörde zu melden und
 öffentlich bekannt zu geben.
 Art. 47
 Wählbarkeitsvoraussetzungen und Nebenbeschäftigungen
 1
 Vermittlerinnen und Vermittler verfügen über die erforderliche persönliche Eignung.
-12
-
-173.000
 2
-
 In mehrsprachigen Bezirken ist auf eine angemessene Kenntnis oder Vertretung der
 Amtssprachen zu achten.
 3
@@ -635,7 +638,12 @@ Anzahl und Stellung
 1
 Für Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen besteht in
 jedem Bezirk eine Schlichtungsbehörde.
+
+13
+
+173.000
 2
+
 Die Schlichtungsbehörde für Mietsachen ist fachlich eigenständig. In administrativer Hinsicht ist sie dem Bezirksgericht angegliedert.
 Art. 52
 Zusammensetzung
@@ -645,13 +653,8 @@ a)
 der Vermittlerin oder dem Vermittler (Vorsitz);
 b)
 je einer Vertretung der Mieter- und Vermieterseite;
-13
-
-173.000
 c)
-
 je einer Stellvertreterin oder einem Stellvertreter.
-
 Art. 53
 Wahl
 1
@@ -684,18 +687,16 @@ obliegen, ist die Schlichtungsbehörde für Mietsachen für die Wahl zuständig.
 3
 Die Besoldungs- und Anstellungsbedingungen richten sich nach den Bestimmungen über die Bezirksgerichte.
 
+14
+
+173.000
 4.3. SCHLICHTUNGSBEHÖRDE FÜR
 GLEICHSTELLUNGSSACHEN
 Art. 57
 Anzahl und Stellung
 1
 Für Streitigkeiten nach dem Gleichstellungsgesetz besteht eine kantonale Schlichtungsbehörde.
-
-14
-
-173.000
 2
-
 Die Schlichtungsbehörde für Gleichstellungssachen ist fachlich eigenständig. In
 administrativer Hinsicht ist sie dem Bezirksgericht Plessur angegliedert.
 Art. 58
@@ -731,13 +732,6 @@ Stellung und Besoldung der Mitglieder der Schlichtungsbehörde für Gleichstellu
 2
 Das Kantonsgericht regelt die Einzelheiten in einer Verordnung 1).
 
-5. Aufsicht und Oberaufsicht
-5.1. ALLGEMEINE BESTIMMUNGEN
-Art. 62
-Grundsatz
-1
-Die Aufsicht und Oberaufsicht über die Gerichte und Schlichtungsbehörden bezieht
-sich einzig auf die Geschäftsführung und die Justizverwaltung.
 1)
 
 BR 173.600
@@ -745,8 +739,14 @@ BR 173.600
 15
 
 173.000
+5. Aufsicht und Oberaufsicht
+5.1. ALLGEMEINE BESTIMMUNGEN
+Art. 62
+Grundsatz
+1
+Die Aufsicht und Oberaufsicht über die Gerichte und Schlichtungsbehörden bezieht
+sich einzig auf die Geschäftsführung und die Justizverwaltung.
 2
-
 In Fragen der Rechtsprechung dürfen den Gerichten und Schlichtungsbehörden weder von übergeordneten Gerichtsinstanzen noch von Verwaltungsbehörden Vorschriften gemacht oder Weisungen erteilt werden. Davon ausgenommen sind Rückweisungsentscheide in einem Rechtsmittelverfahren.
 Art. 63
 Befugnisse
@@ -787,7 +787,11 @@ Grundsatz
 1
 Das Kantonsgericht lässt sich von allen Zweigen der Zivil- und Strafrechtspflege
 über die Tätigkeit jährlich Bericht erstatten.
+16
+
+173.000
 2
+
 Es überwacht ihren Geschäftsgang in geeigneter Weise und kann ihnen allgemeine
 Weisungen erteilen.
 Art. 66
@@ -796,12 +800,7 @@ Aufsichtsbeschwerde
 Aufsichtsbeschwerden gegen ein Bezirksgericht, eine Schlichtungsbehörde oder
 das kantonale Zwangsmassnahmengericht sowie deren Mitglieder sind beim
 Kantonsgericht einzureichen.
-
-16
-
-173.000
 2
-
 Im Übrigen gelten für das Beschwerdeverfahren die Bestimmungen des Gesetzes
 über die Verwaltungsrechtspflege1).
 Art. 67
@@ -836,6 +835,14 @@ Richterinnen und Richter zeitweilig im Amt eingestellt oder ihres Amtes enthoben
 werden.
 2
 Die weiteren Disziplinarmassnahmen kann die für die Justiz zuständige Kommission des Grossen Rats aussprechen.
+
+1)
+
+BR 370.100
+
+17
+
+173.000
 Art. 70
 Aufsichtsbeschwerde
 1
@@ -848,15 +855,7 @@ Finanz- und Rechnungswesen
 1
 Jedes Gericht führt das Finanz- und Rechnungswesen nach den Grundsätzen des
 kantonalen Finanzhaushaltsrechts.
-1)
-
-BR 370.100
-
-17
-
-173.000
 2
-
 Das Kantonsgericht genehmigt Budget und Rechnung der Bezirksgerichte nach
 Prüfung durch die kantonale Finanzkontrolle und auf deren Antrag.
 3
@@ -872,6 +871,10 @@ Gerichtskosten gemäss den einschlägigen Verfahrensvorschriften und Gebührenve
 3
 Die von den Gerichts- und Schlichtungsbehörden ausgesprochenen Geldstrafen
 und Bussen fallen in die Kasse des in erster Instanz zuständigen Gerichts.
+
+18
+
+173.000
 Art. 73
 Kostentragung
 1
@@ -901,22 +904,12 @@ a)
 Das Bezirksgericht kann Erhöhungen des Stellenumfangs beim Vizepräsidium
 mit Zustimmung des Kantonsgerichts bis zum Ablauf der Amtsperiode auf
 mehrere Mitglieder des Bezirksgerichts verteilen;
-1)
-2)
-
-18
-
-AGS 2006, KA 4554 und AGS 2007, KA 1039; BR 173.000
-Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 2550 ff.
-
-173.000
 b)
-
 Das Bezirksgericht Plessur wählt die hauptamtliche Richterin oder den hauptamtlichen Richter für den Rest der Amtsperiode aus dem Kreis der nebenamtlichen Richterinnen und Richter. Es kann die Erhöhung des Stellenumfangs
 mit Zustimmung des Kantonsgerichts bis zum Ablauf der Amtsperiode auf
 mehrere Mitglieder des Bezirksgerichts verteilen;
 c)
-Die Bestimmungen über die Nebenbeschäftigungen gelten für den neuen Beschäftigungsumfang ab Inkrafttreten1) dieses Gesetzes;
+Die Bestimmungen über die Nebenbeschäftigungen gelten für den neuen Beschäftigungsumfang ab Inkrafttreten3) dieses Gesetzes;
 d)
 Für Ersatzwahlen gelten die Bestimmungen dieses Gesetzes;
 e)
@@ -928,6 +921,17 @@ der folgenden Ausnahmen bis zum Ablauf der Amtsperiode nach bisherigem Recht
 im Amt:
 a)
 Die Amtsperiode der oder des Vorsitzenden wird auf 31. Dezember 2010 verkürzt;
+1)
+2)
+3)
+
+AGS 2006, KA 4554 und AGS 2007, KA 1039; BR 173.000
+Der Anhang ist nicht im BR enthalten, siehe KA 2010, S. 2550 ff.
+1. Januar 2011
+
+19
+
+173.000
 b)
 Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieses Gesetzes.
 3
@@ -937,19 +941,17 @@ sich nach diesem Gesetz. Die erste Amtsperiode dieser Behörden dauert vom 1. Ja
 Art. 77
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 2).
+Dieses Gesetz untersteht dem fakultativen Referendum 1).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2).
 
 1)
 2)
-3)
 
-1. Januar 2011
+20
+
 Die Referendumsfrist ist am 29. September 2009 ungenutzt abgelaufen.
 Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetzt.
-
-19
 
 173.000
 
@@ -958,42 +960,67 @@ Beschluss
 16.06.2010
 04.12.2012
 04.12.2012
-
-20
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
 Art. 36 Abs. 2
 Art. 36 Abs. 3
+Art. 20 Abs. 3
+Art. 21 Abs. 1
+Art. 21 Abs. 1bis
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-051
+2015-051
+2015-051
+
+21
 
 173.000
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 20 Abs. 3
+Art. 21 Abs. 1
+Art. 21 Abs. 1bis
 Art. 36 Abs. 2
 Art. 36 Abs. 3
 
+22
+
 Beschluss
 16.06.2010
+15.12.2015
+15.12.2015
+15.12.2015
 04.12.2012
 04.12.2012
 
 Inkrafttreten
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2013
 01.01.2013
 
@@ -1001,8 +1028,12 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+eingefügt
+geändert
+geändert
 
 AGS Fundstelle
+2015-051
+2015-051
+2015-051
 -
-
-21
