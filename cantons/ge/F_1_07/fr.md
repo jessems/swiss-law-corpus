@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/179622/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -88,14 +88,13 @@ a) les prescriptions cantonales de police que les agents de la police municipale
 5° la police rurale,
 6° les mesures à prendre pour combattre les épizooties,
 7° la surveillance des chiens,
-8° l’exploitation à titre onéreux d’établissements voués à la restauration, au débit de boissons et à l’hébergement,
-9° l’organisation de spectacles et de divertissements publics;
+8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement; (6)
 b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
 Art. 10A(3) Tâches de police judiciaire
 1 En application de l’article 10A de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, les agents de la police municipale exercent les
 tâches de police judiciaire incombant à la police, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : CPP), dans les limites de leurs compétences
-
 matérielles telles que définies par la présente loi et son règlement d’application.
+
 2 Dans ces mêmes limites, ils sont compétents pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2 CPP).
 3 Toutefois, seuls les officiers de police, au sens de l’article 6, alinéa 1, lettre d, de la loi sur la police, du 26 octobre 1957, sont compétents pour :
 a) ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir
@@ -184,9 +183,11 @@ auxiliaires des communes
 
 23.01.2014
 23.01.2015
+19.03.2015
 
 23.01.2014
 21.03.2015
+01.01.2016
 
 Modifications :
 1. n.t. : 11/5, 18/2 phr. 3
@@ -195,3 +196,4 @@ Modifications :
 n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 4. n.t. : rectification selon 216A/3a, B 1 01 (11)
 5. n.t. : cons.
+6. n.t. : 10/a 8°; a. : 10/a 9°
