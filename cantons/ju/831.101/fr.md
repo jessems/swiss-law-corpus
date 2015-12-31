@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.101"
 title: "Ordonnance d'exécution de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur l'assurance-vieillesse et survivants"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/45108/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8406"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 6 décembre 1978
 L'Assemblée constituante de la République et Canton du Jura,
 vu l'article 3 des dispositions finales et transitoires de la Constitution
 cantonale1),
-vu l'article 25 de la loi du 26 octobre 19782) portant introduction de la loi
+vu l'article 25 de la loi du 26 octobre 1978 2) portant introduction de la loi
 fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants
 (dénommée ci-après : "loi introductive"),
 arrête :
@@ -62,9 +62,9 @@ Art. 5 1 La Caisse cantonale de compensation traite directement avec les
 agences. Celles-ci doivent lui remettre périodiquement et conformément à
 ses instructions les avis exigés et les pièces concernant leur
 administration.
-2
+2 La Caisse cantonale de compensation a la compétence d'édicter elle-
 
-La Caisse cantonale de compensation a la compétence d'édicter ellemême des dispositions entrant dans la compétence des agences, ainsi
+même des dispositions entrant dans la compétence des agences, ainsi
 que d'annuler ou de modifier des dispositions édictées par elles.
 Art. 6 1 Les agences instituées dans les communes en vertu des articles
 5 et 6 de la loi introductive portent la désignation de "agence communale
@@ -78,9 +78,8 @@ Art. 7 1 Le préposé est nommé pour une période déterminée par le
 conseil communal ou par l'assemblée communale. Il doit posséder les
 connaissances professionnelles permettant de diriger un bureau et les
 qualités que l'on exige dans les rapports avec le public.
-2
+2 La charge de préposé peut aussi être confiée à titre accessoire à un
 
-La charge de préposé peut aussi être confiée à titre accessoire à un
 fonctionnaire ou employé de la commune, ou encore à un tiers.
 3
 
@@ -108,9 +107,8 @@ Le conseil communal veille, d'entente avec la Caisse cantonale de
 compensation, à ce que le nouveau préposé soit initié à fond à ses
 fonctions, de façon à assurer la continuation régulière des affaires de
 l'agence communale AVS.
-3
+3 La remise de l'agence communale AVS de l'ancien préposé au nouveau
 
-La remise de l'agence communale AVS de l'ancien préposé au nouveau
 a lieu en présence d'un représentant du conseil communal et d'un
 représentant de la Caisse cantonale de compensation; elle est consignée
 dans un procès-verbal mentionnant en particulier les pièces remises,
@@ -126,16 +124,15 @@ Le conseil communal, l'ancien et le nouveau préposé en reçoivent
 Art. 10 1 L'agence communale AVS exécute dans la commune, en vertu
 de l'article 5, alinéa 1, de la loi introductive, les mesures découlant des
 tâches assignées à la Caisse cantonale de compensation.
-
-3
-
-831.101
-
 2
 
 L'agence communale AVS a, dans ce cadre et conformément aux
 prescriptions de service ainsi qu'aux dispositions organiques de la Caisse
 de compensation, les attributions suivantes :
+
+3
+
+831.101
 1. Elle dresse l'état des personnes sujettes à cotisations et à décomptes
 de la commune, c'est-à-dire tous les employeurs, les personnes de
 condition indépendante, les personnes n'exerçant pas d'activité
@@ -179,20 +176,21 @@ compensation ou qui peuvent être dans l'intérêt de la marche des
 affaires.
 13. Elle répond aux demandes de renseignements, remet les formules et
 les prescriptions légales qu'on lui demande.
-4
-
-831.101
 14. Elle procède de la manière appropriée à la publication officielle des
 prescriptions en vigueur et des ordres émis par la Caisse cantonale de
 compensation.
+
+4
+
+831.101
+
 Art. 11 1 L'agence communale AVS se fait ouvrir un compte de chèques
 postaux propre, qui ne doit servir aux opérations de fonds d'aucune des
 autres branches de l'administration communale. Toutes les opérations de
 fonds de l'agence communale AVS se font par l'intermédiaire de ce
 compte de chèques.
-2
+2 L'agence communale AVS tient un contrôle de ses opérations par le
 
-L'agence communale AVS tient un contrôle de ses opérations par le
 compte de chèques et en adresse de façon continue les pièces
 justificatives à la Caisse cantonale de compensation aux fins de
 comptabilisation.
@@ -201,18 +199,17 @@ comptabilisation.
 Les comptes de chèques postaux des agences communales AVS
 constituent une partie intégrante de la comptabilité de la Caisse cantonale
 de compensation.
-4
+4 Le titulaire du compte de chèques postaux délivre à la Caisse cantonale
 
-Le titulaire du compte de chèques postaux délivre à la Caisse cantonale
 de compensation et aux organes légaux de contrôle la procuration leur
 permettant d'obtenir de l'office des chèques postaux des avis de situation,
 ainsi que des extraits de compte.
 Art. 12 1 L'organisation des agences communales AVS doit être
 comprise de telle sorte qu'elle soit conforme aux principes d'une
 administration rationnelle.
-2
+2 Les
 
-Les agences communales AVS établissent ou se procurent, dans le
+agences communales AVS établissent ou se procurent, dans le
 cadre de leurs attributions, les pièces et documents prescrits par les
 dispositions législatives et par les instructions de la Caisse cantonale de
 compensation. Les préposés les envoient à la Caisse cantonale de
@@ -220,9 +217,8 @@ compensation dans les délais fixés par cette dernière. Demeurent
 réservées les prescriptions spéciales établies par la Caisse cantonale de
 compensation conformément à l'article 4 ci-dessus à l'intention d'agences
 communales AVS déterminées.
-3
+3 Les pièces et dossiers dont la Caisse cantonale de compensation n'a
 
-Les pièces et dossiers dont la Caisse cantonale de compensation n'a
 pas un usage courant, ainsi que les dispositions légales et les
 prescriptions générales de service, sont classés d'une manière claire et
 conservés séparément de pièces pouvant appartenir à l'agence
@@ -264,14 +260,23 @@ d'administration de 1,3 % s'ils utilisent la plate-forme informatique
 sécurisée de la caisse de compensation pour déposer leur déclaration de
 salaires selon le standard agréé ou pour encoder leur déclaration de
 salaires.5)15)
-1ter
+1ter Les employeurs visés à l'alinéa 1, qui versent chaque année, au titre
 
-Les employeurs visés à l'alinéa 1, qui versent chaque année, au titre
 des salaires soumis à cotisation, une somme de cinq millions de francs et
 plus, paient une contribution aux frais d'administration de 1 % s'ils
 utilisent la plate-forme informatique sécurisée de la caisse de
 compensation pour déposer leur déclaration de salaires selon le standard
 agréé.6)15)
+1quater Les employeurs visés à l'alinéa 1 ter, qui versent chaque année, au
+
+titre des salaires soumis à cotisation, une somme de deux cent millions
+de francs et plus, paient une contribution aux frais d'administration de
+0,8 %.16)
+
+6
+
+831.101
+
 2
 
 L'autorisation d'appliquer le taux des frais prévu à l'alinéa 1 n'est
@@ -281,14 +286,8 @@ individuels de salaire (carte de salaire, feuille personnelle) pour tous ses
 employés où toutes les prestations entrant dans le salaire déterminant
 sont déclarées. En outre, la condition supplémentaire de l'alinéa 3 doit
 être remplie.
+3 L'employeur est tenu de présenter sur la formule officielle, à la fin de
 
-6
-
-831.101
-
-3
-
-L'employeur est tenu de présenter sur la formule officielle, à la fin de
 chaque année pour l'année écoulée, un relevé (attestation de salaire) des
 salaires versés et comptabilisés en faveur de chaque employé. Il
 appartient à la Caisse cantonale de compensation d'établir cette formule
@@ -298,9 +297,8 @@ approximativement aux montants mensuels dus par l'exploitation.
 Art. 15 1 Il n'est pas prélevé de contributions aux frais d'administration
 chez les personnes sans revenu dont la cotisation est versée par l'autorité
 d'assistance.
-2
+2 Il en est de même des cotisations mises à la charge des communes, en
 
-Il en est de même des cotisations mises à la charge des communes, en
 cas de remise conformément à l'article 21 de la loi introductive.
 Art. 16 La Caisse cantonale de compensation émet les directives
 nécessaires en ce qui concerne la perception des contributions aux frais
@@ -317,6 +315,11 @@ Art. 18 Le Gouvernement fixe chaque année l'allocation pour frais
 d'administration prévue à l'article 9 de la loi introductive, ainsi que le
 montant des quotes-parts qui sont à répartir entre les communes sur la
 base des différents facteurs.
+
+7
+
+831.101
+
 Art. 19 1 L'allocation totale est fixée d'après les moyens disponibles de
 l'année comptable écoulée; elle comprend une quote-part de base et une
 allocation variable.
@@ -324,17 +327,12 @@ allocation variable.
 
 La quote-part de base est constituée par une allocation égale pour
 toutes les agences.
-
-7
-
-831.101
 3
 
 L'allocation variable est répartie en parts attribuées aux communes
 selon les dispositions de la loi concernant la péréquation financière11).10)
-1
+1 Lorsqu'une agence se voit assigner d'autres tâches
 Art. 20
-Lorsqu'une agence se voit assigner d'autres tâches
 conformément à l'article 4 de la présente ordonnance, le Gouvernement
 fixe pour l'agence en cause une allocation supplémentaire.
 2
@@ -342,7 +340,8 @@ fixe pour l'agence en cause une allocation supplémentaire.
 Ces allocations supplémentaires sont déduites en premier lieu des
 sommes totales disponibles pour les allocations aux frais d'administration
 selon l'article 19 de la présente ordonnance.
-Art. 21 Le Gouvernement se réserve la faculté de réduire, sur
+Art. 21
+Le Gouvernement se réserve la faculté de réduire, sur
 proposition du Département de la Santé et des Affaires sociales7), les
 allocations aux frais d'administration prévues aux articles 18 à 20 de la
 présente ordonnance, si les affaires d'une agence sont administrées
@@ -359,32 +358,27 @@ Cet organe est chargé en particulier de la revision de la Caisse
 cantonale de compensation, ainsi que des agences auxquelles ont été
 confiées des tâches spéciales en vertu de l'article 4 de la présente
 ordonnance.
-3
+3 L'organe de revision a la faculté d'étendre ses investigations, soit de son
 
-L'organe de revision a la faculté d'étendre ses investigations, soit de son
 propre chef, soit à la demande du directeur de la caisse, à d'autres
 agences communales AVS si cette mesure répond aux nécessités d'une
 revision appropriée.
+8
+
+831.101
 4
 
 Les prescriptions fédérales en vigueur s'appliquent à la manière
 d'opérer la revision.
-
-8
-
-831.101
-
 Art. 23 1 La Caisse cantonale de compensation est chargée du contrôle
 de l'organisation et de l'administration des agences communales AVS,
 pour autant qu'il ne s'agisse pas d'agences soumises à la revision prévue
 à l'article 22, alinéa 2, ci-dessus.
-2
+2 La Caisse cantonale de compensation est autorisée à faire opérer le
 
-La Caisse cantonale de compensation est autorisée à faire opérer le
 contrôle par un de ses employés qualifiés pour ce travail.
-3
+3 Le contrôle a lieu sur place au moins tous les deux ans. Le résultat en
 
-Le contrôle a lieu sur place au moins tous les deux ans. Le résultat en
 est consigné dans un rapport adressé au Département de la Santé et des
 Affaires sociales7) et au conseil communal à l'intention du préposé.
 4
@@ -399,13 +393,11 @@ Art. 24 1 Une société fiduciaire que désigne le Gouvernement est
 chargée du contrôle des employeurs affiliés à la Caisse cantonale de
 compensation, conformément à l'article 68, alinéa 2, de la loi fédérale sur
 l'assurance-vieillesse et survivants.
-2
+2 L'exécution de ce contrôle a lieu selon les prescriptions fédérales en
 
-L'exécution de ce contrôle a lieu selon les prescriptions fédérales en
 vigueur.
 Art. 25 Le Département de la Santé et des Affaires sociales7) fixe,
-)
-d'entente avec le Département des Finances7 , les honoraires de l'office
+d'entente avec le Département des Finances7), les honoraires de l'office
 de revision pour les travaux de revision et les contrôles des employeurs
 selon les articles 22 et 24 de la présente ordonnance. Ces honoraires
 sont supportés par la Caisse cantonale de compensation et payés par
@@ -433,67 +425,57 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 Dispositions finales de la modification du 16 août 2011
-1
+1 La présente modification entre en vigueur le 1 er janvier 2012.
+2 Elle est applicable aux contributions aux frais d'administration perçues
 
-La présente modification entre en vigueur le 1er janvier 2012.
-
-2
-
-Elle est applicable aux contributions aux frais d'administration perçues
 dès l'exercice 2011.
 
-1)
-2)
-3)
-4)
+Dispositions finales de la modification du 15 décembre 2015
+1 La présente modification entre en vigueur le 1 er janvier 2016 et déploie
 
-5)
+ses effets pour les années 2016 et 2017.
+2 Elle est applicable aux contributions aux frais d'administration perçues
 
-RSJU 101
-RSJU 831.10
-RS 836.1
-Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 1990 , en vigueur
-depuis le 1er janvier 1991. La modification est applicable aux contributions aux frais
-d'administration perçues dès l'exercice 1991
-Introduit par le ch. I de l'ordonnance du 4 décembre 1990, en vigueur depuis le 1er
-janvier 1991. La modification est applicable aux contributions aux frais
-d'administration perçues dès l'exercice 1991
+dès l'exercice 2016.
 
 10
 
 831.101
 
-6)
+1)
 
-Introduit par le ch. I de l'ordonnance du 17 janvier 1996. En vigueur depuis le 1er
-janvier 1996, cette modification déploie ses effets pour les années 1996, 1997, 1998
-et 1999; elle est applicable aux contributions aux frais d'administration perçues dès
-l'exercice 1996
-7)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+RSJU 101
+RSJU 831.10
+3) RS 836.1
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 1990, en vigueur
+depuis le 1er janvier 1991. La modification est applicable aux contributions aux frais
+d'administration perçues dès l'exercice 1991
+5) Introduit par le ch. I de l'ordonnance du 4 décembre 1990, en vigueur depuis le
+1er janvier 1991. La modification est applicable aux contributions aux frais
+d'administration perçues dès l'exercice 1991
+6) Introduit par le ch. I de l'ordonnance du 17 janvier 1996. En vigueur depuis le
+1er janvier 1996, cette modification déploie ses effets pour les années 1996, 1997,
+1998 et 1999; elle est applicable aux contributions aux frais d'administration perçues
+dès l'exercice 1996
+7) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
-8)
-RS 831.10
-9)
-1er janvier 1979
-10)
-Nouvelle teneur selon le ch. l de l'ordonnance du 8 novembre 2005, en vigueur
+8) RS 831.10
+9) 1er janvier 1979
+10) Nouvelle teneur selon le ch. l de l'ordonnance du 8 novembre 2005, en vigueur
 depuis le 1er janvier 2005
-11)
-RSJU 651
-12)
-Nouvelle teneur du titre selon le ch. l de l'ordonnance du 18 novembre 2008, en
+11) RSJU 651
+12) Nouvelle teneur du titre selon le ch. l de l'ordonnance du 18 novembre 2008, en
 vigueur depuis le 1er janvier 2009
-13)
-Introduit par le ch. l de l'ordonnance du 18 novembre 2008, en vigueur depuis le 1er
-janvier 2009
-14)
-Introduit par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er janvier
+13) Introduit par le ch. l de l'ordonnance du 18 novembre 2008, en vigueur depuis le
+1er janvier 2009
+14) Introduit par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er janvier
 2012
-15)
-Nouvelle teneur selon le ch. l de l'ordonnance du 16 août 2012, en vigueur depuis le
+15) Nouvelle teneur selon le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le
 1er janvier 2012
+16) Introduit par le ch. l de l'ordonnance du 15 décembre 2015, en vigueur depuis le
+1er janvier 2016
+2)
 
 11
 
