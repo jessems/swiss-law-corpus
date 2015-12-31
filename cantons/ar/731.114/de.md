@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.114"
 title: "Verordnung über die Beitragsleistung an die Anpassung oder Aufhebung von Bahnübergängen"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.114/versions/361/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.114/versions/1024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2532"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Beitragsleistung an die Anpassung oder Aufhebung von Bahnübergängen
 
-vom 04.12.2007 (Stand 01.01.2008)
+vom 04.12.2007 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -42,7 +42,7 @@ verordnet:
 
 <sup>4</sup> Wird die Anlage vor Ablauf der Nutzungszeit von 25 Jahren ersetzt oder erneuert oder wird der Bahnübergang vorher aufgehoben, ist die Höherbewertung im Verhältnis der nicht realisierten Nutzungszeit an Kanton und Gemeinden ihrem geleisteten Anteil entsprechend zurückzuerstatten.
 
-<sup>5</sup> Das Departement Bau und Umwelt bestimmt die anrechenbaren Kosten im Einzelfall.
+<sup>5</sup> Das Departement Bau und Volkswirtschaft bestimmt die anrechenbaren Kosten im Einzelfall. \*
 
 ###### Art. 3 Unterstützungsbeiträge
 
@@ -50,27 +50,27 @@ verordnet:
 
 ###### Art. 4 Gesuchseinreichung
 
-<sup>1</sup> Das Beitragsgesuch ist von der Bahnunternehmung zusammen mit dem Sanierungsprojekt, dem Kostenvoranschlag sowie dem Kostenteiler dem Departement Bau und Umwelt zur Prüfung einzureichen.
+<sup>1</sup> Das Beitragsgesuch ist von der Bahnunternehmung zusammen mit dem Sanierungsprojekt, dem Kostenvoranschlag sowie dem Kostenteiler dem Departement Bau und Volkswirtschaft zur Prüfung einzureichen. \*
 
-<sup>2</sup> Das Departement Bau und Umwelt prüft das Gesuch unter Einbezug der Standortgemeinde.
+<sup>2</sup> Das Departement Bau und Volkswirtschaft prüft das Gesuch unter Einbezug der Standortgemeinde. \*
 
-<sup>3</sup> Das Gesuch um Beiträge im Sinne von Art. 3 ist von den kostenpflichtigen Drittpersonen zusammen mit den für die Beurteilung der finanziellen Lage notwendigen Unterlagen beim Departement Bau und Umwelt einzureichen.
+<sup>3</sup> Das Gesuch um Beiträge im Sinne von Art. 3 ist von den kostenpflichtigen Drittpersonen zusammen mit den für die Beurteilung der finanziellen Lage notwendigen Unterlagen beim Departement Bau und Volkswirtschaft einzureichen. \*
 
-<sup>4</sup> Das Departement Bau und Umwelt kann weitere Unterlagen einverlangen.
+<sup>4</sup> Das Departement Bau und Volkswirtschaft kann weitere Unterlagen einverlangen. \*
 
 ###### Art. 5 Entscheid
 
-<sup>1</sup> Das Departement Bau und Umwelt und die Standortgemeinde entscheiden über die Ausrichtung der Beiträge mittels Beitragszusicherung.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft und die Standortgemeinde entscheiden über die Ausrichtung der Beiträge mittels Beitragszusicherung. \*
 
 <sup>2</sup> Die Beitragszusicherung verfällt, wenn mit dem Bau des Projektes nicht innerhalb von fünf Jahren nach rechtskräftiger eisenbahnrechtlicher Plangenehmigung begonnen wird.
 
 ###### Art. 6 Kontrolle
 
-<sup>1</sup> Das Departement Bau und Umwelt überwacht die Einhaltung der Beitragsbedingungen und prüft die Kostenabrechnung.
+<sup>1</sup> Das Departement Bau und Volkswirtschaft überwacht die Einhaltung der Beitragsbedingungen und prüft die Kostenabrechnung. \*
 
 ###### Art. 7 Ausrichtung der Beiträge
 
-<sup>1</sup> Nach Prüfung der Schlussabrechnung durch das Departement Bau und Umwelt werden die Beiträge von Kanton und Gemeinden an die Bahnunternehmung geleistet.
+<sup>1</sup> Nach Prüfung der Schlussabrechnung durch das Departement Bau und Volkswirtschaft werden die Beiträge von Kanton und Gemeinden an die Bahnunternehmung geleistet. \*
 
 ###### Art. 8 Inkrafttreten
 
@@ -83,12 +83,28 @@ Lf. Nr. / Abl. 1049
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 04.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1049 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 5 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.01.2008 | Erstfassung | 1049 |
+| Art. 2 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: bGS 731.11 (heute Art. 86 Abs. 3 des Strassengesetzes; StrG; bGS 731.11))
 [^2]: EBG (SR 742.101)
