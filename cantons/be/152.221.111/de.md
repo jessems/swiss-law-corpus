@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/127882/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/127888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Volkswirtschaftsdirektion
 (Organisationsverordnung VOL; OrV VOL)
-vom 18.10.1995 (Stand 01.07.2015)
+vom 18.10.1995 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 21, Artikel 25, Artikel 27 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
+gestützt auf Artikel 21, Artikel 25, Artikel 27 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
 Verwaltung1) (Organisationsgesetz, OrG),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
@@ -50,19 +50,17 @@ c*
 
 koordiniert die Tätigkeiten der Direktionen in den Bereichen Wirtschaft,
 Landwirtschaft, Natur und Wald,
-ist verantwortlich für die interkantonale Koordination sowie für den Verkehr
-mit den Bundesbehörden im eigenen Geschäftsbereich,
+ist verantwortlich für die interkantonale Koordination sowie für den Verkehr mit den Bundesbehörden im eigenen Geschäftsbereich,
 …
 
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
 95-93
 
-2
-
 152.221.111
-
 d
+
+2
 
 entscheidet in ihrem Geschäftsbereich in allen Fällen, die nicht ausdrücklich dem Grossen Rat, dem Regierungsrat oder einer anderen Behörde
 übertragen sind.
@@ -168,14 +166,13 @@ Der Regierungsrat und die Volkswirtschaftsdirektion können weitere, nichtständ
 Art. 5
 Direktorin oder Direktor
 1
-Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen
-im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht durch
-die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem
-Amt oder einer anderen Organisationseinheit übertragen ist.
-
-4
+Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht
+durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat,
+einem Amt oder einer anderen Organisationseinheit übertragen ist.
 
 152.221.111
+
+4
 
 2
 
@@ -193,22 +190,21 @@ die Stellvertretung,
 die Information nach innen und aussen.
 3
 Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr
-oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt die
-Reglemente gemäss Artikel 6 Absatz 2.
+oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt
+die Reglemente gemäss Artikel 6 Absatz 2.
 Art. 6
 Vorsteherinnen und Vorsteher
 1
 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
-Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen. *
+Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungsexternen
+Stellen zusammen. *
 2
 
 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen
-und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung
-der Ergänzung bedarf.
+und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergänzung bedarf.
 3
 
-Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher
-von Stäben, Abteilungen und dezentralisierten Zweigstellen.
+Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und dezentralisierten Zweigstellen.
 
 4 Aufgaben der Organisationseinheiten
 Art. 7
@@ -223,7 +219,8 @@ e
 
 berät und unterstützt die Direktorin oder den Direktor bei der Erfüllung der
 Aufgaben;
-prüft Anträge, Geschäfte und Vorlagen, welche die Ämter der Direktion unterbreiten, sofern nichts anderes festgelegt wird;
+prüft Anträge, Geschäfte und Vorlagen, welche die Ämter der Direktion
+unterbreiten, sofern nichts anderes festgelegt wird;
 koordiniert die amtsübergreifende Tätigkeit innerhalb der Direktion;
 betreut das Mitberichtsverfahren, soweit nichts anderes festgelegt wird;
 sorgt für die Bearbeitung der Antworten auf parlamentarische Vorstösse,
@@ -260,11 +257,9 @@ e
 f*
 g*
 h*
-i
-k
-
-1)
-2)
+i*
+k*
+l*
 
 des Vollzugs der agrarpolitischen Massnahmen,
 der landwirtschaftlichen Strukturverbesserungen und der Innovations- und
@@ -274,31 +269,27 @@ des Acker-, Obst-, Gemüse- und Rebbaus und des landwirtschaftlichen
 Pflanzenschutzes,
 des milchwirtschaftlichen Kontroll- und Beratungswesens,
 der Tierproduktion, der Tiergesundheit, der tierärztlichen Berufsausübung,
-der Tierarzneimittel, des Tierschutzes, des Hundewesens, der Fleischhygiene, der Tierversicherung und des Viehhandels,
+der Tierarzneimittel, des Tierschutzes, des Hundewesens, der Tierversicherung und des Viehhandels,
+des Vollzugs der eidgenössischen Lebensmittelgesetzgebung in den Bereichen Primärproduktion von Lebensmitteln tierischer Herkunft und
+Schlachtung,
 der fachlichen Leitung des Bodenschutzes und dessen Umsetzung im
 land- und forstwirtschaftlichen Bereich,
 des landwirtschaftlichen Boden- und Pachtrechts, der Raumplanung und
 des Bauens in der Landwirtschaftszone sowie der Entschädigung von Naturschäden,
-der Erhaltung der Vielfalt an wild lebenden Pflanzen und Tieren in ihren ursprünglichen Lebensräumen,1)
+der Erhaltung der Vielfalt an wild lebenden Pflanzen und Tieren in ihren
+ursprünglichen Lebensräumen,
 des Naturschutzes wie Artenschutz, Biotopschutz, Unterschutzstellungen
-und ökologischer Ausgleich,2)
-
-Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
-Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
-
-6
+und ökologischer Ausgleich,
 
 152.221.111
 
-l
+6
 
-der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und der
-Bewirtschaftung der Fisch- und Wildbestände einschliesslich der Verwaltung der Regale,3)
-m der Renaturierung von öffentlichen Gewässern,4)
-n
-der Naturschutz-, Fischerei- und Jagdpolizei, 5)
-o
-des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.6)
+m * der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und
+der Bewirtschaftung der Fisch- und Wildbestände einschliesslich der Verwaltung der Regale,
+n * der Renaturierung von öffentlichen Gewässern,
+o * der Naturschutz-, Fischerei- und Jagdpolizei,
+p * des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 2
 Dem Amt für Landwirtschaft und Natur sind die landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Bildungs- und Beratungszentren unterstellt. *
 3
@@ -335,29 +326,24 @@ Amt für Berner Wirtschaft (beco)
 Das Amt für Berner Wirtschaft befasst sich insbesondere mit Fragen
 a
 b*
+c
 
-3)
-4)
-5)
-6)
+1)
 
 der regionalen und strukturellen wirtschaftlichen Entwicklung sowie der
 Förderung der Wirtschaft und der Technologie,
-der wirtschaftlichen Aussenbeziehungen und des Vollzugs von wirtschaftspolizeilichen Vorschriften im Zusammenhang mit dem Ausland,
+der wirtschaftlichen Aussenbeziehungen und des Vollzugs von
+wirtschaftspolizeilichen Vorschriften im Zusammenhang mit dem Ausland,
+des Tourismus wie der Förderung der touristischen Infrastruktur und Regelung touristischer Berufe,1)
 
-Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
-Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
-Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
-Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 
 7
 
 152.221.111
 
-c
-
-des Tourismus wie der Förderung der touristischen Infrastruktur und Regelung touristischer Berufe,1)
 d
+
 der Marktaufsicht im allgemeinen Gewerberecht, namentlich in den Bereichen Ladenöffnung, Konsumkredit, Messwesen, Preisbekanntgabe und
 Gastgewerbe,2)
 e
@@ -383,7 +369,13 @@ Das Amt für Berner Wirtschaft führt die Regionalen Arbeitsvermittlungszentren
 (RAV), die Logistikstelle für arbeitsmarktliche Massnahmen (LAM), die kantonale Arbeitslosenkasse und das Uhrenbeobachtungsbüro. *
 Art. 11 *
 
-1)
+…
+
+5 Personal
+Art. 12
+1
+Die Direktion verfügt über folgende Kaderstellen:
+a
 2)
 3)
 4)
@@ -392,8 +384,7 @@ Art. 11 *
 7)
 8)
 
-…
-
+eine Generalsekretärin oder einen Generalsekretär,
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
@@ -401,18 +392,11 @@ ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
 ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
-ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
-
-8
 
 152.221.111
 
-5 Personal
-Art. 12
-1
-Die Direktion verfügt über folgende Kaderstellen:
-a
-eine Generalsekretärin oder einen Generalsekretär,
+8
+
 b * zwei stellvertretende Generalsekretärinnen oder Generalsekretäre und
 c * drei Amtsvorsteherinnen oder Amtsvorsteher.
 d* …
@@ -444,10 +428,16 @@ Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bunde
 Berggebieten4) zugesprochen wurden, bleiben in der Zuständigkeit des Amtes
 für wirtschaftliche Entwicklung.
 
+Bern, 18. Oktober 1995
+
 1)
 2)
 3)
 4)
+
+Im Namen des Regierungsrates
+Die Präsidentin: Schaer
+Der Staatsschreiber: Nuspliger
 
 BSG 152.221.111.1
 Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
@@ -455,14 +445,6 @@ Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
 SR 844
 
 9
-Bern, 18. Oktober 1995
-
-152.221.111
-Im Namen des Regierungsrates
-Die Präsidentin: Schaer
-Der Staatsschreiber: Nuspliger
-
-10
 
 152.221.111
 
@@ -687,7 +669,7 @@ BAG-Fundstelle
 03-97
 04-91
 
-11
+152.221.111
 Beschluss
 27.10.2004
 08.11.2006
@@ -713,8 +695,20 @@ Beschluss
 18.09.2013
 24.06.2015
 24.06.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 
-152.221.111
+10
 Inkrafttreten
 01.01.2005
 01.02.2007
@@ -740,6 +734,18 @@ Inkrafttreten
 01.01.2014
 01.07.2015
 01.07.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 7 Abs. 1, i
@@ -766,6 +772,18 @@ Art. 8 Abs. 1, b
 Art. 8 Abs. 1, f
 Art. 1 Abs. 1, d
 Art. 10 Abs. 1, g
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 1, f
+Art. 8 Abs. 1, g
+Art. 8 Abs. 1, h
+Art. 8 Abs. 1, i
+Art. 8 Abs. 1, k
+Art. 8 Abs. 1, l
+Art. 8 Abs. 1, m
+Art. 8 Abs. 1, n
+Art. 8 Abs. 1, o
+Art. 8 Abs. 1, p
 
 Änderung
 aufgehoben
@@ -792,6 +810,18 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 04-91
@@ -818,8 +848,20 @@ BAG-Fundstelle
 13-73
 15-50
 15-50
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
 
-12
+11
 
 152.221.111
 
@@ -862,11 +904,11 @@ Art. 6 Abs. 1
 Art. 7 Abs. 1, i
 Art. 7 Abs. 2
 Art. 8
+Art. 8
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, c
-Art. 8 Abs. 1, f
-Art. 8 Abs. 1, g
 
 Beschluss
 18.10.1995
@@ -906,11 +948,11 @@ Beschluss
 27.10.2004
 22.12.1999
 22.10.2003
+04.11.2015
 08.11.2006
+04.11.2015
 18.09.2013
 08.11.2006
-18.09.2013
-29.10.2008
 
 Inkrafttreten
 01.01.1996
@@ -950,11 +992,11 @@ Inkrafttreten
 01.01.2005
 01.03.2000
 01.01.2004
+01.01.2016
 01.02.2007
+01.01.2016
 01.01.2014
 01.02.2007
-01.01.2014
-01.01.2009
 
 Änderung
 Erstfassung
@@ -994,7 +1036,7 @@ geändert
 aufgehoben
 aufgehoben
 Titel geändert
-geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1038,15 +1080,27 @@ BAG-Fundstelle
 04-91
 00-10
 03-97
+15-91
 07-8
+15-91
 13-73
 07-8
-13-73
-08-125
 
-13
+152.221.111
 Element
+Art. 8 Abs. 1, f
+Art. 8 Abs. 1, f
+Art. 8 Abs. 1, g
+Art. 8 Abs. 1, g
 Art. 8 Abs. 1, h
+Art. 8 Abs. 1, h
+Art. 8 Abs. 1, i
+Art. 8 Abs. 1, k
+Art. 8 Abs. 1, l
+Art. 8 Abs. 1, m
+Art. 8 Abs. 1, n
+Art. 8 Abs. 1, o
+Art. 8 Abs. 1, p
 Art. 8 Abs. 2
 Art. 8 Abs. 3
 Art. 9
@@ -1071,9 +1125,21 @@ Titel T1
 Art. T1-1
 Anhang 1
 
-152.221.111
+12
 Beschluss
+18.09.2013
+04.11.2015
 29.10.2008
+04.11.2015
+29.10.2008
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 22.10.2003
 22.10.2003
 11.12.1996
@@ -1099,7 +1165,19 @@ Beschluss
 08.11.2006
 
 Inkrafttreten
+01.01.2014
+01.01.2016
 01.01.2009
+01.01.2016
+01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2004
 01.01.2004
 01.01.1998
@@ -1128,6 +1206,18 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1151,7 +1241,19 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+13-73
+15-91
 08-125
+15-91
+08-125
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
+15-91
 03-97
 03-97
 97-11
