@@ -4,837 +4,432 @@ sr: "732.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/795"
 title: "Personalreglement vom 17. Oktober 2008 des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI-Personalreglement)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/795/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-795-20090101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/795/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2008-795-20160101-de-xml-5.xml"
+format: "akn"
 ---
-
-Personalreglement
-des Eidgenössischen Nuklearsicherheitsinspektorats
 
 732.221
 
+Personalreglement <br>des Eidgenössischen Nuklearsicherheitsinspektorats
+
 (ENSI-Personalreglement)
-vom 17. Oktober 2008 (Stand am 1. Januar 2009)
+
+vom 17. Oktober 2008 (Stand am 1. Januar 2016)
+
 vom Bundesrat genehmigt am 12. November 2008
 
 Der Rat des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI-Rat),
-gestützt auf Artikel 6 Absatz 6 Buchstabe d des Bundesgesetzes vom 22. Juni 20071
-über das Eidgenössische Nuklearsicherheitsinspektorat,
+
+gestützt auf Artikel 6 Absatz 6 Buchstabe d des Bundesgesetzes vom 22. Juni 2007[^1] über das Eidgenössische Nuklearsicherheitsinspektorat,
+
 erlässt folgendes Reglement:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
 Das Personalreglement regelt das Arbeitsverhältnis aller Mitarbeiterinnen und Mitarbeiter des Eidgenössischen Nuklearsicherheitsinspektorats (ENSI).
-Art. 2
 
-Anwendbares Recht
+###### Art. 2 Anwendbares Recht
 
-Soweit dieses Reglement nichts anderes bestimmt, gilt ergänzend das Obligationenrecht2 als öffentliches Recht des Bundes.
-Art. 3
+Soweit dieses Reglement nichts anderes bestimmt, gilt ergänzend das Obligationenrecht[^2] als öffentliches Recht des Bundes.
 
-Personalpolitik
+###### Art. 3 Personalpolitik
 
-1 Das ENSI sorgt für einen zweckmässigen, wirtschaftlichen und sozial verantwort-
+<sup>1</sup> Das ENSI sorgt für einen zweckmässigen, wirtschaftlichen und sozial verantwortbaren Einsatz der Mitarbeiterinnen und Mitarbeiter.
 
-baren Einsatz der Mitarbeiterinnen und Mitarbeiter.
-2 Es trifft insbesondere geeignete Massnahmen:
+<sup>2</sup>
 
-a.
+Es trifft insbesondere geeignete Massnahmen:
 
-zur Gewinnung und Erhaltung von geeignetem Personal;
+- a. zur Gewinnung und Erhaltung von geeignetem Personal;
+- b. zur Förderung und Weiterentwicklung des Personals sowie zur Förderung des Kadernachwuchses;
+- c. zum flexiblen Einsatz des Personals;
+- d. zur Förderung der Chancengleichheit von Frau und Mann und zu deren Gleichstellung;
+- e. zur Förderung eines ökologischen, gesundheitsbewussten und sicherheitsgerichteten Verhaltens;
+- f. zur Sicherstellung der transparenten Information des Personals.
 
-b.
+<sup>3</sup> Es wendet zweckmässige und moderne Instrumente der Personalpolitik und der Personalführung an; insbesondere führt es mit den Mitarbeiterinnen und Mitarbeitern regelmässige, individuelle Mitarbeitergespräche durch. Es sorgt für die Aktualisierung und Weiterentwicklung dieser Instrumente.
 
-zur Förderung und Weiterentwicklung des Personals sowie zur Förderung
-des Kadernachwuchses;
+<sup>4</sup> Die Geschäftsleitung erlässt Richtlinien zur Umsetzung der Personalpolitik und kommuniziert diese transparent.
 
-c.
+###### Art. 4 Personalkommission
 
-zum flexiblen Einsatz des Personals;
+<sup>1</sup> Das ENSI kann von sich aus oder auf Antrag der Mehrheit der Mitarbeiterinnen und Mitarbeiter eine Personalkommission bilden.
 
-d.
+<sup>2</sup> Es erlässt ein Reglement über Aufgaben und Kompetenzen der Personalkommission.
 
-zur Förderung der Chancengleichheit von Frau und Mann und zu deren
-Gleichstellung;
+###### Art. 5 Personalverbände
 
-e.
+<sup>1</sup> Das ENSI pflegt regelmässige Kontakte mit den Personalverbänden als den Vertretern grundlegender Anliegen des Personals.
 
-zur Förderung eines ökologischen, gesundheitsbewussten und sicherheitsgerichteten Verhaltens;
+<sup>2</sup> In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung ihrer Mitglieder berechtigt.
 
-f.
+# 2. Abschnitt: Anstellung
 
-zur Sicherstellung der transparenten Information des Personals.
+###### Art. 6 Arbeitsvertrag
 
-AS 2008 5785
-1
-SR 732.2
-2
-SR 220
+<sup>1</sup> Das ENSI und die Mitarbeiterin oder der Mitarbeiter regeln die Anstellungsbedingungen in einem schriftlichen Arbeitsvertrag.
 
-1
+<sup>2</sup>
 
-732.221
+Der Arbeitsvertrag regelt mindestens die folgenden Punkte:
 
-Kernenergie
+- a. den Beginn des Arbeitsverhältnisses und, sofern dieses befristet ist, dessen Dauer;
+- b. die Funktion beziehungsweise den Aufgabenbereich;
+- c. den Beschäftigungsgrad;
+- d. den Lohn.
 
-3 Es wendet zweckmässige und moderne Instrumente der Personalpolitik und der
+###### Art. 6a[^3] Karenzfrist
 
-Personalführung an; insbesondere führt es mit den Mitarbeiterinnen und Mitarbeitern regelmässige, individuelle Mitarbeitergespräche durch. Es sorgt für die Aktualisierung und Weiterentwicklung dieser Instrumente.
-4 Die Geschäftsleitung erlässt Richtlinien zur Umsetzung der Personalpolitik und
+<sup>1</sup> Mit der Direktorin oder dem Direktor und den Mitgliedern der Geschäftsleitung sowie mit Mitarbeiterinnen und Mitarbeitern, die in einem dauernden Austausch mit Beaufsichtigten stehen und für deren Aufsicht direkt verantwortlich sind, kann für die Zeit nach Beendigung des Arbeitsverhältnisses eine Karenzfrist vereinbart werden, während der sie nicht für die Beaufsichtigten tätig sein dürfen.
 
-kommuniziert diese transparent.
-Art. 4
+<sup>2</sup> Die Dauer der Karenzfrist beträgt einschliesslich allfälliger Freistellungsfristen mindestens sechs und maximal zwölf Monate.
 
-Personalkommission
+<sup>3</sup> Für die Karenzfrist kann unter Anrechnung sämtlicher für diese Zeit erhaltener Einkünfte, Entschädigungen und Vorsorgeleistungen eine Entschädigung maximal in der Höhe des bisherigen Lohnes festgelegt werden.
 
-1 Das ENSI kann von sich aus oder auf Antrag der Mehrheit der Mitarbeiterinnen
+<sup>4</sup> Wer eine Karenzfristentschädigung erhält, ist verpflichtet, die während der Karenzfrist erhaltenen Einkünfte, Entschädigungen und Vorsorgeleistungen dem ENSI zu melden.
 
-und Mitarbeiter eine Personalkommission bilden.
-2 Es erlässt ein Reglement über Aufgaben und Kompetenzen der Personalkommis-
+<sup>5</sup> Zu Unrecht bezogene Karenzfristentschädigungen müssen zurückerstattet werden.
 
-sion.
-Art. 5
+###### Art. 7 Befristete Arbeitsverhältnisse
 
-Personalverbände
+Befristete Arbeitsverhältnisse dürfen für eine Vertragsdauer von höchstens drei Jahren abgeschlossen werden. Dauern sie länger, so gelten sie als unbefristet. Aneinandergereihte befristete Arbeitsverhältnisse gelten nach drei Jahren als unbefristet.
 
-1 Das ENSI pflegt regelmässige Kontakte mit den Personalverbänden als den Ver-
+###### Art. 8 Probezeit
 
-tretern grundlegender Anliegen des Personals.
-2 In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung
+<sup>1</sup> Die Probezeit dauert drei Monate. Sie kann in begründeten Fällen um höchstens drei Monate verlängert oder vertraglich auf höchstens sechs Monate festgesetzt werden.
 
-ihrer Mitglieder berechtigt.
+<sup>2</sup> Bei befristeten Arbeitsverhältnissen kann auf die Probezeit verzichtet oder eine kürzere Probezeit vereinbart werden.
 
-2. Abschnitt: Anstellung
-Art. 6
+# 3. Abschnitt: Beendigung des Arbeitsverhältnisses
 
-Arbeitsvertrag
+###### Art. 9 Beendigung
 
-1 Das ENSI und die Mitarbeiterin oder der Mitarbeiter regeln die Anstellungsbedin-
+<sup>1</sup> Die Vertragsparteien können das Arbeitsverhältnis im gegenseitigen Einvernehmen auf jeden Zeitpunkt beendigen.
 
-gungen in einem schriftlichen Arbeitsvertrag.
-2 Der Arbeitsvertrag regelt mindestens die folgenden Punkte:
+<sup>2</sup>
 
-a.
+Das Arbeitsverhältnis endet ohne Kündigung:
 
-den Beginn des Arbeitsverhältnisses und, sofern dieses befristet ist, dessen
-Dauer;
+- a. beim Erreichen der Altersgrenze nach Artikel 21 des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung;
+- b. beim Tod der Mitarbeiterin oder des Mitarbeiters;
+- c. mit dem Ablauf der Vertragsdauer.
 
-b.
+<sup>3</sup> Im Einzelfall kann das ENSI das Arbeitsverhältnis im Einvernehmen mit der betroffenen Person über das ordentliche Rücktrittsalter hinaus verlängern.
 
-die Funktion beziehungsweise den Aufgabenbereich;
-
-c.
-
-den Beschäftigungsgrad;
-
-d.
-
-den Lohn.
-
-Art. 7
-
-Befristete Arbeitsverhältnisse
-
-Befristete Arbeitsverhältnisse dürfen für eine Vertragsdauer von höchstens drei
-Jahren abgeschlossen werden. Dauern sie länger, so gelten sie als unbefristet. Aneinandergereihte befristete Arbeitsverhältnisse gelten nach drei Jahren als unbefristet.
-
-2
-
-ENSI-Personalreglement
-
-Art. 8
-
-732.221
-
-Probezeit
-
-1 Die Probezeit dauert drei Monate. Sie kann in begründeten Fällen um höchstens
-
-drei Monate verlängert oder vertraglich auf höchstens sechs Monate festgesetzt
-werden.
-2 Bei befristeten Arbeitsverhältnissen kann auf die Probezeit verzichtet oder eine
-
-kürzere Probezeit vereinbart werden.
-
-3. Abschnitt: Beendigung des Arbeitsverhältnisses
-Art. 9
-
-Beendigung
-
-1 Die Vertragsparteien können das Arbeitsverhältnis im gegenseitigen Einvernehmen
-
-auf jeden Zeitpunkt beendigen.
-2 Das Arbeitsverhältnis endet ohne Kündigung:
-
-a.
-
-beim Erreichen der Altersgrenze nach Artikel 21 des Bundesgesetzes vom
-20. Dezember 19463 über die Alters- und Hinterlassenenversicherung;
-
-b.
-
-beim Tod der Mitarbeiterin oder des Mitarbeiters;
-
-c.
-
-mit dem Ablauf der Vertragsdauer.
-
-3 Im
-
-Einzelfall kann das ENSI das Arbeitsverhältnis im Einvernehmen mit der
-betroffenen Person über das ordentliche Rücktrittsalter hinaus verlängern.
-Art. 10
-
-Kündigung während der Probezeit
+###### Art. 10 Kündigung während der Probezeit
 
 Während der Probezeit kann das Arbeitsverhältnis von jeder Vertragspartei gekündigt werden:
-a.
 
-in den ersten zwei Monaten auf Ende der auf die Kündigung folgenden
-Woche;
+- a. in den ersten zwei Monaten auf Ende der auf die Kündigung folgenden Woche;
+- b. ab dem dritten Monat auf Ende des der Kündigung folgenden Monats.
 
-b.
+###### Art. 11 Kündigung nach Ablauf der Probezeit
 
-ab dem dritten Monat auf Ende des der Kündigung folgenden Monats.
+<sup>1</sup> Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis auf Ende jedes Monats unter Einhaltung einer Mindestfrist von drei Monaten von jeder Vertragspartei ordentlich gekündigt werden.
 
-Art. 11
+<sup>2</sup> Die Kündigung des Arbeitsverhältnisses durch das ENSI setzt sachlich hinreichende Gründe voraus.
 
-Kündigung nach Ablauf der Probezeit
+###### Art. 12 Fristlose Kündigung
 
-1 Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis auf Ende jedes
+<sup>1</sup> Aus wichtigen Gründen kann jede Vertragspartei jederzeit das befristete oder unbefristete Arbeitsverhältnis fristlos auflösen.
 
-Monats unter Einhaltung einer Mindestfrist von drei Monaten von jeder Vertragspartei ordentlich gekündigt werden.
-2 Die Kündigung des Arbeitsverhältnisses durch das ENSI setzt sachlich hinrei-
+<sup>2</sup> Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Vertragspartei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann.
 
-chende Gründe voraus.
+###### Art. 13 Form der Kündigung
 
-3
+<sup>1</sup> Das ENSI kündigt das Arbeitsverhältnis mit einer Verfügung.
 
-SR 831.10
+<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter kündigen ihr Arbeitsverhältnis schriftlich. Kündigen sie es fristlos, so müssen sie die Gründe dafür angeben.
 
-3
+###### Art. 14 Sozialplanleistungen
 
-732.221
-Art. 12
+<sup>1</sup> Muss das ENSI das Arbeitsverhältnis von Mitarbeiterinnen und Mitarbeitern auflösen, ohne dass die Betroffenen ein Verschulden trifft, so ergreift das ENSI unterstützende Massnahmen zu deren Gunsten.
 
-Kernenergie
+<sup>2</sup> Die Massnahmen umfassen Leistungen zur sozialen Sicherung wie die Unterstützung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung für Mitarbeiterinnen und Mitarbeiter, die das 58. Altersjahr vollendet haben.
 
-Fristlose Kündigung
+<sup>3</sup> Die Leistungen bei vorzeitiger Pensionierung umfassen eine vom ENSI finanzierte Alters- und Überbrückungsrente nach Artikel 65 des Vorsorgereglements für die Angestellten und Rentenbeziehenden des Vorsorgewerks ENSI.
 
-1 Aus
+# 4. Abschnitt: Kündigungsschutz
 
-wichtigen Gründen kann jede Vertragspartei jederzeit das befristete oder
-unbefristete Arbeitsverhältnis fristlos auflösen.
+###### Art. 15 Missbräuchliche Kündigung
 
-2 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der
+Die Kündigung des Arbeitsverhältnisses ist namentlich missbräuchlich, wenn sie ausgesprochen wird:
 
-kündigenden Vertragspartei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann.
-Art. 13
+- a. aus Gründen, die in der Persönlichkeit der Mitarbeiterin oder des Mitarbeiters liegen, soweit diese Gründe ohne Bezug zum Arbeitsverhältnis bestehen und das Anstellungsverhältnis nicht wesentlich beeinträchtigen;
+- b. weil die Mitarbeiterin oder der Mitarbeiter verfassungsmässige Rechte ausübt, soweit sie oder er dadurch die eigenen Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
+- c. ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Anstellungsverhältnis zu vereiteln;
+- d. weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht;
+- e. weil die Mitarbeiterin oder der Mitarbeiter gesetzliche Pflichten erfüllt oder freiwilligen schweizerischen Militär- oder Zivildienst leistet;
+- f. weil die Mitarbeiterin oder der Mitarbeiter einem Personalverband angehört oder nicht angehört oder rechtmässig gewerkschaftliche Tätigkeiten ausübt;
+- g. ohne begründeten Anlass während der Dauer, für die die Mitarbeiterin oder der Mitarbeiter gewählt ist, eine betriebliche oder dem ENSI angeschlossene Einrichtung zu vertreten.
 
-Form der Kündigung
+###### Art. 16 Kündigung zur Unzeit
 
-1 Das ENSI kündigt das Arbeitsverhältnis mit einer Verfügung.
-2 Die Mitarbeiterinnen und Mitarbeiter kündigen ihr Arbeitsverhältnis schriftlich.
+<sup>1</sup> Die Kündigung während einer Sperrfrist ist nichtig. Die Frist einer vorgängig ausgesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich bis zum Ende des Monats, in dem diese endet.
 
-Kündigen sie es fristlos, so müssen sie die Gründe dafür angeben.
-Art. 14
+<sup>2</sup>
 
-Sozialplanleistungen
+Sperrfristen bestehen:
 
-1 Muss
+- a. bei Erfüllung gesetzlicher Pflichten sowie bei freiwilligem schweizerischem Militär- oder Zivildienst: während der Dauer der Arbeitsverhinderung sowie, wenn diese mehr als zwei Arbeitswochen beträgt, während vier Wochen davor und danach;
+- b. bei Krankheit oder unverschuldetem Unfall: während dreier Monate bis zum vollendeten fünften Anstellungsjahr, danach während sechs Monaten;
+- c. bei Schwangerschaft: während der Schwangerschaft sowie 16 Wochen nach der Niederkunft;
+- d. bei vom ENSI bewilligter Teilnahme an Hilfsaktionen im Ausland: während der Dauer der Arbeitsverhinderung.
 
-das ENSI das Arbeitsverhältnis von Mitarbeiterinnen und Mitarbeitern
-auflösen, ohne dass die Betroffenen ein Verschulden trifft, so ergreift das ENSI
-unterstützende Massnahmen zu deren Gunsten.
+# 5. Abschnitt: Arbeitszeit und Ferien
 
-2 Die Massnahmen umfassen Leistungen zur sozialen Sicherung wie die Unterstüt-
-
-zung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung
-für Mitarbeiterinnen und Mitarbeiter, die das 58. Altersjahr vollendet haben.
-3 Die Leistungen bei vorzeitiger Pensionierung umfassen eine vom ENSI finanzierte
-
-Alters- und Überbrückungsrente nach Artikel 65 des Vorsorgereglements für die
-Angestellten und Rentenbeziehenden des Vorsorgewerks ENSI.
-
-4. Abschnitt: Kündigungsschutz
-Art. 15
-
-Missbräuchliche Kündigung
-
-Die Kündigung des Arbeitsverhältnisses ist namentlich missbräuchlich, wenn sie
-ausgesprochen wird:
-
-4
-
-a.
-
-aus Gründen, die in der Persönlichkeit der Mitarbeiterin oder des Mitarbeiters liegen, soweit diese Gründe ohne Bezug zum Arbeitsverhältnis bestehen
-und das Anstellungsverhältnis nicht wesentlich beeinträchtigen;
-
-b.
-
-weil die Mitarbeiterin oder der Mitarbeiter verfassungsmässige Rechte ausübt, soweit sie oder er dadurch die eigenen Pflichten nicht verletzt und die
-Zusammenarbeit nicht wesentlich beeinträchtigt;
-
-c.
-
-ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus
-dem Anstellungsverhältnis zu vereiteln;
-
-d.
-
-weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht;
-
-e.
-
-weil die Mitarbeiterin oder der Mitarbeiter gesetzliche Pflichten erfüllt oder
-freiwilligen schweizerischen Militär- oder Zivildienst leistet;
-
-ENSI-Personalreglement
-
-732.221
-
-f.
-
-weil die Mitarbeiterin oder der Mitarbeiter einem Personalverband angehört
-oder nicht angehört oder rechtmässig gewerkschaftliche Tätigkeiten ausübt;
-
-g.
-
-ohne begründeten Anlass während der Dauer, für die die Mitarbeiterin oder
-der Mitarbeiter gewählt ist, eine betriebliche oder dem ENSI angeschlossene
-Einrichtung zu vertreten.
-
-Art. 16
-
-Kündigung zur Unzeit
-
-1 Die Kündigung während einer Sperrfrist ist nichtig. Die Frist einer vorgängig
-
-ausgesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich
-bis zum Ende des Monats, in dem diese endet.
-2 Sperrfristen bestehen:
-
-a.
-
-bei Erfüllung gesetzlicher Pflichten sowie bei freiwilligem schweizerischem
-Militär- oder Zivildienst: während der Dauer der Arbeitsverhinderung sowie,
-wenn diese mehr als zwei Arbeitswochen beträgt, während vier Wochen
-davor und danach;
-
-b.
-
-bei Krankheit oder unverschuldetem Unfall: während dreier Monate bis zum
-vollendeten fünften Anstellungsjahr, danach während sechs Monaten;
-
-c.
-
-bei Schwangerschaft: während der Schwangerschaft sowie 16 Wochen nach
-der Niederkunft;
-
-d.
-
-bei vom ENSI bewilligter Teilnahme an Hilfsaktionen im Ausland: während
-der Dauer der Arbeitsverhinderung.
-
-5. Abschnitt: Arbeitszeit und Ferien
-Art. 17
-
-Sollarbeitszeit
+###### Art. 17 Sollarbeitszeit
 
 Die wöchentliche Sollarbeitszeit für Vollzeitbeschäftigte beträgt 42 Stunden.
-Art. 18
 
-Überzeit, Nacht- und Sonntagsarbeit
+###### Art. 18 Überzeit, Nacht- und Sonntagsarbeit
 
-1 Bei ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann das ENSI
+<sup>1</sup> Bei ausserordentlicher Geschäftslast oder wegen dringender Arbeit kann das ENSI Überzeit oder Nacht- und Sonntagsarbeit anordnen.
 
-Überzeit oder Nacht- und Sonntagsarbeit anordnen.
-2 Überzeit sowie Nacht- und Sonntagsarbeit wird in der Regel mit Freizeit von
+<sup>2</sup> Überzeit sowie Nacht- und Sonntagsarbeit wird in der Regel mit Freizeit von gleicher Dauer kompensiert.
 
-gleicher Dauer kompensiert.
-3 Überzeit sowie Nacht- und Sonntagsarbeit, die nicht kompensiert werden kann,
+<sup>3</sup> Überzeit sowie Nacht- und Sonntagsarbeit, die nicht kompensiert werden kann, wird ausbezahlt. Die Auszahlung erfolgt unter Vorbehalt von Artikel 25 ohne Zuschlag.
 
-wird ausbezahlt. Die Auszahlung erfolgt unter Vorbehalt von Artikel 25 ohne
-Zuschlag.
+###### Art. 19 Ferien, freie Tage und Urlaub
 
-5
+<sup>1</sup>
 
-732.221
-Art. 19
+Die Mitarbeiterinnen und Mitarbeiter haben pro Kalenderjahr Anspruch auf Ferien von:
 
-Kernenergie
+- a. sechs Wochen bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden;
+- b. fünf Wochen vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden;
+- c. sechs Wochen vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden;
+- d. sieben Wochen vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden.
 
-Ferien, freie Tage und Urlaub
+<sup>2</sup> Als Feiertage gelten die offiziellen Feiertage des Standorts. Pro Jahr können insgesamt 63 Sonn- und Feiertage bezogen werden.
 
-1 Die Mitarbeiterinnen und Mitarbeiter haben pro Kalenderjahr Anspruch auf Ferien
+<sup>3</sup> Das ENSI regelt, in welchen Fällen unter Berücksichtigung der betrieblichen Bedürfnisse bezahlter oder unbezahlter Urlaub gewährt wird.
 
-von:
-a.
+# 6. Abschnitt: Lohn, Zulagen und weitere Leistungen
 
-sechs Wochen bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr
-vollenden;
+###### Art. 20 Lohnsystem
 
-b.
+<sup>1</sup> Der Lohn setzt sich aus dem Basislohn und einem variablen Lohnanteil zusammen. Der variable Lohnanteil wird vom ENSI gemäss den Kriterien nach Artikel 23 festgesetzt.
 
-fünf Wochen vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden;
+<sup>2</sup> Die Summe von Basislohn und variablem Lohnanteil beträgt höchstens 290 000 Franken brutto im Jahr (Stand Juli 2008).
 
-c.
+###### Art. 21 Basislohn
 
-sechs Wochen vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden;
+<sup>1</sup> Die Funktionen werden aufgrund der Kriterien fachliche Kenntnisse, Unternehmenskenntnisse, soziale Kompetenz, Denkspielraum, Schwierigkeitsgrad, Entscheidautonomie, Einflussbereich und Einflussstärke bewertet und einem Lohnband zugewiesen.
 
-d.
+<sup>2</sup> Bei der Festlegung des individuellen Basislohns innerhalb der Lohnbänder wird die Ausbildung, die Berufs- und Lebenserfahrung sowie die Lage auf dem Arbeitsmarkt angemessen berücksichtigt.
 
-sieben Wochen vom Beginn des Kalenderjahres an, in dem sie das
-60. Altersjahr vollenden.
+<sup>3</sup> Für die Einordnung der Funktionen definiert das ENSI sich überlappende Lohnbänder. Es macht die Lohnbänder öffentlich bekannt.
 
-2 Als Feiertage gelten die offiziellen Feiertage des Standorts. Pro Jahr können insge-
-
-samt 63 Sonn- und Feiertage bezogen werden.
-3 Das
-
-ENSI regelt, in welchen Fällen unter Berücksichtigung der betrieblichen
-Bedürfnisse bezahlter oder unbezahlter Urlaub gewährt wird.
-
-6. Abschnitt: Lohn, Zulagen und weitere Leistungen
-Art. 20
-
-Lohnsystem
-
-1 Der Lohn setzt sich aus dem Basislohn und einem variablen Lohnanteil zusammen.
-
-Der variable Lohnanteil wird vom ENSI gemäss den Kriterien nach Artikel 23
-festgesetzt.
-2 Die Summe von Basislohn und variablem Lohnanteil beträgt höchstens 290 000
-
-Franken brutto im Jahr (Stand Juli 2008).
-Art. 21
-
-Basislohn
-
-1 Die Funktionen werden aufgrund der Kriterien fachliche Kenntnisse, Unterneh-
-
-menskenntnisse, soziale Kompetenz, Denkspielraum, Schwierigkeitsgrad, Entscheidautonomie, Einflussbereich und Einflussstärke bewertet und einem Lohnband
-zugewiesen.
-2 Bei der Festlegung des individuellen Basislohns innerhalb der Lohnbänder wird
-
-die Ausbildung, die Berufs- und Lebenserfahrung sowie die Lage auf dem Arbeitsmarkt angemessen berücksichtigt.
-3 Für die Einordnung der Funktionen definiert das ENSI sich überlappende Lohn-
-
-bänder. Es macht die Lohnbänder öffentlich bekannt.
-Art. 22
-
-Teuerungsausgleich
+###### Art. 22 Teuerungsausgleich
 
 Der ENSI-Rat beschliesst jährlich, in welchem Umfang die Basislöhne an die Teuerung angepasst werden.
 
-6
+###### Art. 23 Variabler Lohnanteil
 
-ENSI-Personalreglement
+<sup>1</sup>
 
-Art. 23
+Der variable Lohnanteil bemisst sich nach der Erfüllung von qualitativen und quantitativen Zielen gemäss Zielvereinbarung. Relevant sind insbesondere:
 
-732.221
+- a. der durch die Mitarbeiterinnen und Mitarbeiter beeinflussbare Beitrag zu den Unternehmenszielen;
+- b. die Teamleistung;
+- c. die individuellen Leistungs- und Verhaltensziele.
 
-Variabler Lohnanteil
+<sup>2</sup>
 
-1 Der variable Lohnanteil bemisst sich nach der Erfüllung von qualitativen und
+Der variable Lohnanteil einer einzelnen Mitarbeiterin oder eines einzelnen Mitarbeiters ist an die Funktionsstufe gebunden. Er beträgt:
 
-quantitativen Zielen gemäss Zielvereinbarung. Relevant sind insbesondere:
-a.
+- a. maximal 20 Prozent des Basislohns für die Mitarbeiterinnen und Mitarbeiter, die den Lohnbändern 1 und 2 zugeordnet sind;
+- b. maximal 15 Prozent des Basislohns für die übrigen Mitarbeiterinnen und Mitarbeiter.
 
-der durch die Mitarbeiterinnen und Mitarbeiter beeinflussbare Beitrag zu den
-Unternehmenszielen;
+<sup>3</sup> Der ENSI-Rat legt jährlich den für die variablen Lohnanteile zur Verfügung stehenden Betrag im Rahmen des Budgets fest.
 
-b.
+<sup>4</sup> Dieser beträgt maximal 10 Prozent der Gesamtlohnsumme.
 
-die Teamleistung;
+###### Art. 24 Zielvereinbarung
 
-c.
+<sup>1</sup> Die quantitativen und qualitativen Ziele werden jährlich im Rahmen einer Zielvereinbarung zwischen den Mitarbeiterinnen und Mitarbeitern und deren Vorgesetzten festgelegt.
 
-die individuellen Leistungs- und Verhaltensziele.
+<sup>2</sup> Über die zu erreichenden Ziele werden regelmässig Gespräche geführt. Die Zielerreichung wird im Rahmen des Mitarbeitergesprächs nach festgelegten Kriterien beurteilt.
 
-2 Der variable Lohnanteil einer einzelnen Mitarbeiterin oder eines einzelnen Mit-
+<sup>3</sup> Bei Differenzen haben die Mitarbeiterinnen und Mitarbeiter ein Weiterzugsrecht an die Geschäftsleitung. Die Mitglieder der Geschäftsleitung können sich an den ENSI-Rat wenden.
 
-arbeiters ist an die Funktionsstufe gebunden. Er beträgt:
-a.
+###### Art. 25 Vergütung für Pikettdienst, Überzeit, Nacht- und Sonntagsarbeit
 
-maximal 20 Prozent des Basislohns für die Mitarbeiterinnen und Mitarbeiter,
-die den Lohnbändern 1 und 2 zugeordnet sind;
+<sup>1</sup> Pro Stunde Pikettdienst wird eine Vergütung in der Höhe von 12 Prozent des Stundenlohnes ausgerichtet.
 
-b.
+<sup>2</sup> Für angeordnete, über die gesetzliche Höchstarbeitszeit von 45 Stunden pro Woche hinaus geleistete Arbeitsstunden wird eine Vergütung in der Höhe von 25 Prozent des Stundenlohnes ausgerichtet.
 
-maximal 15 Prozent des Basislohns für die übrigen Mitarbeiterinnen und
-Mitarbeiter.
+<sup>3</sup> Für zwischen 22 und 6 Uhr geleistete angeordnete Arbeitsstunden wird eine Vergütung in der Höhe von 40 Prozent des Stundenlohnes ausgerichtet.
 
-3 Der ENSI-Rat legt jährlich den für die variablen Lohnanteile zur Verfügung ste-
+<sup>4</sup> Für an Sonn- und Feiertagen geleistete angeordnete Arbeitsstunden wird eine Vergütung in der Höhe von 50 Prozent des Stundenlohnes ausgerichtet.
 
-henden Betrag im Rahmen des Budgets fest.
-4 Dieser beträgt maximal 10 Prozent der Gesamtlohnsumme.
+<sup>5</sup> Es kann vereinbart werden, die Vergütung für Pikettdienst, Überzeit, Nacht- und Sonntagsarbeit über Zeitgutschriften abzugelten.
 
-Art. 24
+###### Art. 26 Ergänzende Leistungen zur Familienzulage
 
-Zielvereinbarung
+<sup>1</sup> Ergänzende Leistungen zur Familienzulage nach Familienzulagengesetz vom 24. März 2006[^5] werden ausgerichtet, sofern die Familienzulage tiefer ist als 4264 Franken pro anspruchsberechtigtes Kind und Jahr (Stand Juli 2008).
 
-1 Die quantitativen und qualitativen Ziele werden jährlich im Rahmen einer Zielver-
+<sup>2</sup> Die Höhe der ergänzenden Leistungen entspricht der Differenz zwischen dem Betrag gemäss Absatz 1 und der Familienzulage. Dabei werden von der Mitarbeiterin oder dem Mitarbeiter oder von anderen Personen bei anderen Arbeitgebern geltend gemachte Familien-, Kinder- und Betreuungszulagen berücksichtigt.
 
-einbarung zwischen den Mitarbeiterinnen und Mitarbeitern und deren Vorgesetzten
-festgelegt.
-2 Über die zu erreichenden Ziele werden regelmässig Gespräche geführt. Die Ziel-
+###### Art. 27 Treueprämien
 
-erreichung wird im Rahmen des Mitarbeitergesprächs nach festgelegten Kriterien
-beurteilt.
-3 Bei Differenzen haben die Mitarbeiterinnen und Mitarbeiter ein Weiterzugsrecht
+<sup>1</sup> Nach jeweils fünf Anstellungsjahren beim ENSI wird eine Treueprämie ausgerichtet.
 
-an die Geschäftsleitung. Die Mitglieder der Geschäftsleitung können sich an den
-ENSI-Rat wenden.
-Art. 25
+<sup>2</sup>
 
-Vergütung für Pikettdienst, Überzeit, Nacht- und Sonntagsarbeit
+Die Treueprämie besteht:
 
-1 Pro Stunde Pikettdienst wird eine Vergütung in der Höhe von 12 Prozent des
+- a. nach fünf Anstellungsjahren: aus fünf Tagen bezahltem Urlaub;
+- b. nach zehn Anstellungsjahren: aus zehn Tagen bezahltem Urlaub;
+- c. nach 15 Anstellungsjahren: aus 15 Tagen bezahltem Urlaub;
+- d. nach 20 Anstellungsjahren: aus 20 Tagen bezahltem Urlaub;
+- e. nach jeweils weiteren fünf Anstellungsjahren: aus 20 Tagen bezahltem Urlaub.
 
-Stundenlohnes ausgerichtet.
-2 Für angeordnete, über die gesetzliche Höchstarbeitszeit von 45 Stunden pro Woche
+<sup>3</sup> Für die Treueprämien kann die wochenweise Auszahlung gewählt werden.
 
-hinaus geleistete Arbeitsstunden wird eine Vergütung in der Höhe von 25 Prozent
-des Stundenlohnes ausgerichtet.
-3 Für zwischen 22 und 6 Uhr geleistete angeordnete Arbeitsstunden wird eine Ver-
+###### Art. 28 Spesenersatz
 
-gütung in der Höhe von 40 Prozent des Stundenlohnes ausgerichtet.
-4 Für
+<sup>1</sup> Das ENSI erlässt ein Spesenreglement über die Entschädigung der Mehrauslagen, die im Zusammenhang mit der beruflichen Tätigkeit für das ENSI anfallen.
 
-an Sonn- und Feiertagen geleistete angeordnete Arbeitsstunden wird eine
-Vergütung in der Höhe von 50 Prozent des Stundenlohnes ausgerichtet.
+<sup>2</sup> Es können Pauschalspesen ausgerichtet werden. Diese sollen die von den Steuerbehörden anerkannten Maximalbeträge nicht übersteigen.
 
-5 Es kann vereinbart werden, die Vergütung für Pikettdienst, Überzeit, Nacht- und
+###### Art. 29 Lohnnebenleistungen
 
-Sonntagsarbeit über Zeitgutschriften abzugelten.
-7
+Der Anspruch auf Lohnnebenleistungen im Rahmen der von den Steuerbehörden anerkannten Maximalbeträge wird in den Ausführungsbestimmungen geregelt.
 
-732.221
-Art. 26
+# 7. Abschnitt: Lohnfortzahlung
 
-Kernenergie
+###### Art. 30 Krankheit und Unfall
 
-Ergänzende Leistungen zur Familienzulage
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall bis zur Wiedererlangung der Arbeitsfähigkeit während zwölf Monaten Anspruch auf Fortzahlung des Basislohnes.
 
-1 Ergänzende
+<sup>2</sup> Nach Ablauf dieser Frist haben sie während weiterer zwölf Monate Anspruch auf eine Fortzahlung von 90 Prozent des Basislohnes.
 
-Leistungen zur Familienzulage nach Familienzulagengesetz vom
-24. März 20064 werden ausgerichtet, sofern die Familienzulage tiefer ist als
-4264 Franken pro anspruchsberechtigtes Kind und Jahr (Stand Juli 2008).
-2 Die Höhe der ergänzenden Leistungen entspricht der Differenz zwischen dem
+<sup>3</sup> Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum Abschluss der medizinischen Abklärungen oder bis zur Ausrichtung einer Rente, längstens aber um weitere 12 Monate weitergeführt werden.
 
-Betrag gemäss Absatz 1 und der Familienzulage. Dabei werden von der Mitarbeiterin oder dem Mitarbeiter oder von anderen Personen bei anderen Arbeitgebern
-geltend gemachte Familien-, Kinder- und Betreuungszulagen berücksichtigt.
-Art. 27
+<sup>4</sup> Bei befristeten Arbeitsverhältnissen endet die Lohnfortzahlung spätestens mit dessen Ablauf.
 
-Treueprämien
+<sup>5</sup> Der Lohnanspruch kann gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig herbeigeführt hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein Wagnis eingegangen ist.
 
-1 Nach jeweils fünf Anstellungsjahren beim ENSI wird eine Treueprämie ausgerich-
+###### Art. 31 Eingliederungsmassnahmen
 
-tet.
-2 Die Treueprämie besteht:
+Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer Mitarbeiterin oder eines Mitarbeiters schöpft das ENSI alle sinnvollen und zumutbaren Möglichkeiten aus, um die betroffene Person wieder in den Arbeitsprozess einzugliedern (Eingliederungsmassnahmen). Es bezieht geeignete Fachstellen in seine Abklärungen mit ein.
 
-a.
+###### Art. 32 Tod einer Mitarbeiterin oder eines Mitarbeiters
 
-nach fünf Anstellungsjahren: aus fünf Tagen bezahltem Urlaub;
+<sup>1</sup> Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird der Basislohn für den laufenden sowie für zwei weitere Monate fortgezahlt.
 
-b.
+<sup>2</sup> Anspruchsberechtigt sind die direkt Hinterbliebenen der verstorbenen Mitarbeiterin oder des verstorbenen Mitarbeiters.
 
-nach zehn Anstellungsjahren: aus zehn Tagen bezahltem Urlaub;
+###### Art. 33 Militär, Zivilschutz und ziviler Ersatzdienst
 
-c.
+Bei Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder Zivilschutzdienst oder wegen des zivilen Ersatzdienstes haben die Dienstpflichtigen Anspruch auf Fortzahlung des Basislohnes.
 
-nach 15 Anstellungsjahren: aus 15 Tagen bezahltem Urlaub;
+###### Art. 34 Mutterschaft und Adoption
 
-d.
+<sup>1</sup> Die Mitarbeiterinnen haben bei Mutterschaft Anspruch auf vier Monate bezahlten Mutterschaftsurlaub. Davon können sie höchstens zwei Wochen vor der errechneten Niederkunft beziehen. Der Rest ist unmittelbar nach der Niederkunft zu beziehen.
 
-nach 20 Anstellungsjahren: aus 20 Tagen bezahltem Urlaub;
+<sup>2</sup> Bei Aufnahme von Kleinkindern zur Pflege und Erziehung zwecks späterer Adoption haben Mitarbeiterinnen und Mitarbeiter, die die Kinderbetreuung zur Hauptsache übernehmen, Anspruch auf zwei Monate bezahlten Urlaub.
 
-e.
-
-nach jeweils weiteren fünf Anstellungsjahren: aus 20 Tagen bezahltem
-Urlaub.
-
-3 Für die Treueprämien kann die wochenweise Auszahlung gewählt werden.
-
-Art. 28
-
-Spesenersatz
-
-1 Das ENSI erlässt ein Spesenreglement über die Entschädigung der Mehrauslagen,
-
-die im Zusammenhang mit der beruflichen Tätigkeit für das ENSI anfallen.
-2 Es können Pauschalspesen ausgerichtet werden. Diese sollen die von den Steuer-
-
-behörden anerkannten Maximalbeträge nicht übersteigen.
-Art. 29
-
-Lohnnebenleistungen
-
-Der Anspruch auf Lohnnebenleistungen im Rahmen der von den Steuerbehörden
-anerkannten Maximalbeträge wird in den Ausführungsbestimmungen geregelt.
-
-7. Abschnitt: Lohnfortzahlung
-Art. 30
-
-Krankheit und Unfall
-
-1 Die Mitarbeiterinnen und Mitarbeiter haben bei Arbeitsunfähigkeit infolge von
-
-Krankheit oder Unfall bis zur Wiedererlangung der Arbeitsfähigkeit während
-zwölf Monaten Anspruch auf Fortzahlung des Basislohnes.
-4
-
-8
-
-SR 836.2
-
-ENSI-Personalreglement
-
-732.221
-
-2 Nach Ablauf dieser Frist haben sie während weiterer zwölf Monate Anspruch auf
-
-eine Fortzahlung von 90 Prozent des Basislohnes.
-3 Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum
-
-Abschluss der medizinischen Abklärungen oder bis zur Ausrichtung einer Rente,
-längstens aber um weitere 12 Monate weitergeführt werden.
-4 Bei
-
-befristeten Arbeitsverhältnissen endet die Lohnfortzahlung spätestens mit
-dessen Ablauf.
-
-5 Der Lohnanspruch kann gekürzt werden, wenn eine Mitarbeiterin oder ein Mitar-
-
-beiter eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig herbeigeführt
-hat, sich bewusst einer aussergewöhnlichen Gefahr ausgesetzt hat oder ein Wagnis
-eingegangen ist.
-Art. 31
-
-Eingliederungsmassnahmen
-
-Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer Mitarbeiterin oder
-eines Mitarbeiters schöpft das ENSI alle sinnvollen und zumutbaren Möglichkeiten
-aus, um die betroffene Person wieder in den Arbeitsprozess einzugliedern (Eingliederungsmassnahmen). Es bezieht geeignete Fachstellen in seine Abklärungen mit
-ein.
-Art. 32
-
-Tod einer Mitarbeiterin oder eines Mitarbeiters
-
-1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird der Basislohn für den
-
-laufenden sowie für zwei weitere Monate fortgezahlt.
-2 Anspruchsberechtigt sind die direkt Hinterbliebenen der verstorbenen Mitarbeiterin
-
-oder des verstorbenen Mitarbeiters.
-Art. 33
-
-Militär, Zivilschutz und ziviler Ersatzdienst
-
-Bei Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder Zivilschutzdienst oder wegen des zivilen Ersatzdienstes haben die Dienstpflichtigen
-Anspruch auf Fortzahlung des Basislohnes.
-Art. 34
-
-Mutterschaft und Adoption
-
-1 Die Mitarbeiterinnen haben bei Mutterschaft Anspruch auf vier Monate bezahlten
-
-Mutterschaftsurlaub. Davon können sie höchstens zwei Wochen vor der errechneten
-Niederkunft beziehen. Der Rest ist unmittelbar nach der Niederkunft zu beziehen.
-2 Bei Aufnahme von Kleinkindern zur Pflege und Erziehung zwecks späterer Adop-
-
-tion haben Mitarbeiterinnen und Mitarbeiter, die die Kinderbetreuung zur Hauptsache übernehmen, Anspruch auf zwei Monate bezahlten Urlaub.
-Art. 35
-
-Ersatzanspruch
+###### Art. 35 Ersatzanspruch
 
 Leistungen von Versicherungen werden an die Lohnfortzahlung angerechnet.
 
-9
+# 8. Abschnitt: Berufliche Vorsorge
 
-732.221
+###### Art. 36 Berufliche Vorsorge
 
-Kernenergie
+Die Mitarbeiterinnen und Mitarbeiter des ENSI sind bei der Pensionskasse des Bundes PUBLICA nach den Bestimmungen des PUBLICA-Gesetzes vom 20. Dezember 2006[^6] und des 4*b*. Abschnitts des Bundespersonalgesetzes vom 24. März 2000[^7] gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert.
 
-8. Abschnitt: Berufliche Vorsorge
-Art. 36
+###### Art. 37 Versicherbarer Lohn
 
-Berufliche Vorsorge
+Als versicherbarer Lohn gelten die Lohnkomponenten nach Artikel 20 Absatz 1 unter Einschluss der Anpassung an die Teuerung nach Artikel 22. Nicht versichert werden die Leistungen des Arbeitgebers nach den Artikeln 25, 26 und 27.
 
-Die Mitarbeiterinnen und Mitarbeiter des ENSI sind bei der Pensionskasse des
-Bundes PUBLICA nach den Bestimmungen des PUBLICA-Gesetzes vom 20. Dezember 20065 und des 4b. Abschnitts des Bundespersonalgesetzes vom 24. März
-20006 gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod versichert.
-Art. 37
+###### Art. 38 Überbrückungsrente
 
-Versicherbarer Lohn
+Bezieht eine Mitarbeiterin oder ein Mitarbeiter eine ganze oder eine halbe Überbrückungsrente, so übernimmt das ENSI die Hälfte der Kosten zur Finanzierung der effektiv bezogenen Überbrückungsrente, wenn das Arbeitsverhältnis vor dem Altersrücktritt mindestens fünf Jahre gedauert hat.
 
-Als versicherbarer Lohn gelten die Lohnkomponenten nach Artikel 20 Absatz 1
-unter Einschluss der Anpassung an die Teuerung nach Artikel 22. Nicht versichert
-werden die Leistungen des Arbeitgebers nach den Artikeln 25, 26 und 27.
-Art. 38
+# 9. Abschnitt: Treue- und Verhaltenspflichten
 
-Überbrückungsrente
+###### Art. 39 Verhaltensgrundsätze
 
-Bezieht eine Mitarbeiterin oder ein Mitarbeiter eine ganze oder eine halbe Überbrückungsrente, so übernimmt das ENSI die Hälfte der Kosten zur Finanzierung der
-effektiv bezogenen Überbrückungsrente, wenn das Arbeitsverhältnis vor dem Altersrücktritt mindestens fünf Jahre gedauert hat.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter des ENSI sind verpflichtet, die ihnen übertragenen Aufgaben sorgfältig auszuführen und die berechtigten Interessen des ENSI zu wahren.
 
-9. Abschnitt: Treue- und Verhaltenspflichten
-Art. 39
+<sup>2</sup> Sie vermeiden Konflikte zwischen eigenen Interessen und solchen des ENSI oder legen diese offen, wenn sie sich nicht vermeiden lassen.
 
-Verhaltensgrundsätze
+###### Art. 40 Annahme von Geschenken, Einkommen aus Arbeiten für Dritte
 
-1 Die Mitarbeiterinnen und Mitarbeiter des ENSI sind verpflichtet, die ihnen über-
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter des ENSI dürfen für sich oder andere keine Geschenke oder sonstige Vorteile annehmen oder sich versprechen lassen, wenn dies im Rahmen des Arbeitsverhältnisses geschieht. Ausgenommen sind geringfügige, sozial übliche Vorteile.
 
-tragenen Aufgaben sorgfältig auszuführen und die berechtigten Interessen des ENSI
-zu wahren.
-2 Sie vermeiden Konflikte zwischen eigenen Interessen und solchen des ENSI oder
+<sup>2</sup>
 
-legen diese offen, wenn sie sich nicht vermeiden lassen.
-Art. 40
+Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes bedarf der Genehmigung durch das ENSI. Die Genehmigung wird verweigert, wenn aufgrund der Art der Tätigkeit:
 
-Annahme von Geschenken, Einkommen aus Arbeiten für Dritte
+- a. die Gefahr eines Konfliktes mit den dienstlichen Interessen besteht;
+- b. das Ansehen des ENSI beeinträchtigt wird;
+- c. die Leistungsfähigkeit der Mitarbeiterin oder des Mitarbeiters im Arbeitsverhältnis mit dem ENSI vermindert wird.
 
-1 Die Mitarbeiterinnen und Mitarbeiter des ENSI dürfen für sich oder andere keine
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Einkommen aus Arbeiten für Dritte, welche sie aufgrund des Arbeitsverhältnisses ausüben, ganz oder teilweise dem ENSI abzuliefern.
 
-Geschenke oder sonstige Vorteile annehmen oder sich versprechen lassen, wenn dies
-im Rahmen des Arbeitsverhältnisses geschieht. Ausgenommen sind geringfügige,
-sozial übliche Vorteile.
+###### Art. 41 Geheimhaltungspflicht
 
-5
-6
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter des ENSI sind zur Verschwiegenheit über berufliche und geschäftliche Angelegenheiten verpflichtet, die nach ihrer Natur oder aufgrund von Rechtsvorschriften oder Weisungen geheim zu halten sind.
 
-10
+<sup>2</sup> Die Pflicht zur Wahrung des Amts- und Berufsgeheimnisses bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
 
-SR 172.222.1
-SR 172.220.1
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des ENSI dürfen sich bei Einvernahmen oder bei Gerichtsverfahren als Partei, Zeuginnen und Zeugen oder Sachverständige über Wahrnehmungen, die sie in Erfüllung ihrer Funktion gemacht haben und die sich auf ihre amtlichen Aufgaben beziehen, nur äussern, wenn sie vom ENSI vorgängig schriftlich dazu ermächtigt wurden.
 
-ENSI-Personalreglement
+# 10. Abschnitt: Rechtsschutz, Verjährung und Verwirkung
 
-732.221
+###### Art. 42 Verfahren
 
-2 Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes bedarf der
+<sup>1</sup> Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, so erlässt das ENSI eine Verfügung. Vorbehalten bleibt Artikel 13 Absatz 1. Zuständig ist die Direktorin oder der Direktor, für die Mitglieder der Geschäftsleitung der ENSI-Rat.
 
-Genehmigung durch das ENSI. Die Genehmigung wird verweigert, wenn aufgrund
-der Art der Tätigkeit:
-a.
+<sup>2</sup> Die Verfügung unterliegt der Beschwerde an das Bundesverwaltungsgericht.
 
-die Gefahr eines Konfliktes mit den dienstlichen Interessen besteht;
+###### Art. 43 Beschwerdeentscheid bei Kündigungen
 
-b.
+<sup>1</sup>
 
-das Ansehen des ENSI beeinträchtigt wird;
+Heisst die Beschwerdeinstanz die Beschwerde gegen eine Verfügung über die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber gut und weist sie die Sache nicht ausnahmsweise an die Vorinstanz zurück, so muss sie:
 
-c.
+- a.
+  der Beschwerdeführerin oder dem Beschwerdeführer eine Entschädigung zusprechen, wenn:
+  - 1. die Kündigung missbräuchlich nach Artikel 15 ist,
+  - 2. sachlich hinreichende Gründe für die ordentliche Kündigung fehlen,
+  - 3. wichtige Gründe für die fristlose Kündigung fehlen, oder
+  - 4. Verfahrensvorschriften verletzt worden sind;
+- b. die Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder des befristeten Arbeitsvertrags anordnen, wenn im Fall einer fristlosen Kündigung wichtige Gründe fehlen;
+- c. das Arbeitsverhältnis bis zum Ablauf der ordentlichen Kündigungsfrist erstrecken, wenn Vorschriften über die Kündigungsfristen verletzt worden sind.
 
-die Leistungsfähigkeit der Mitarbeiterin oder des Mitarbeiters im Arbeitsverhältnis mit dem ENSI vermindert wird.
+<sup>2</sup> Vorbehalten bleibt die Nichtigkeit der Kündigung zur Unzeit nach Artikel 16. Ferner ist der Kündigungsschutz nach Artikel 10 des Gleichstellungsgesetzes vom 24. März 1995[^8] anwendbar.
 
-3 Die Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Einkommen aus
+<sup>3</sup> Die Entschädigung nach Absatz 1 Buchstabe a wird von der Beschwerdeinstanz unter Würdigung aller Umstände festgelegt. Sie beträgt höchstens sechs Monatslöhne.
 
-Arbeiten für Dritte, welche sie aufgrund des Arbeitsverhältnisses ausüben, ganz oder
-teilweise dem ENSI abzuliefern.
-Art. 41
+<sup>4</sup> Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
 
-Geheimhaltungspflicht
+###### Art. 44 Verjährung und Verwirkung
 
-1 Die Mitarbeiterinnen und Mitarbeiter des ENSI sind zur Verschwiegenheit über
+Forderungen aus dem Arbeitsverhältnis verjähren unabhängig vom Zeitpunkt von dessen Beendigung:
 
-berufliche und geschäftliche Angelegenheiten verpflichtet, die nach ihrer Natur oder
-aufgrund von Rechtsvorschriften oder Weisungen geheim zu halten sind.
-2 Die Pflicht zur Wahrung des Amts- und Berufsgeheimnisses bleibt auch nach
+- a. fünf Jahre nach der Fälligkeit eines Anspruchs im Allgemeinen;
+- b. nach den Bestimmungen des Strafrechts, soweit der Anspruch auf einem Straftatbestand beruht, für den eine längere Verjährungsfrist vorgesehen ist.
 
-Beendigung des Arbeitsverhältnisses bestehen.
-3 Die Mitarbeiterinnen und Mitarbeiter des ENSI dürfen sich bei Einvernahmen oder
+# 11. Abschnitt: Inkrafttreten
 
-bei Gerichtsverfahren als Partei, Zeuginnen und Zeugen oder Sachverständige über
-Wahrnehmungen, die sie in Erfüllung ihrer Funktion gemacht haben und die sich auf
-ihre amtlichen Aufgaben beziehen, nur äussern, wenn sie vom ENSI vorgängig
-schriftlich dazu ermächtigt wurden.
+###### Art. 45
 
-10. Abschnitt: Rechtsschutz, Verjährung und Verwirkung
-Art. 42
-
-Verfahren
-
-1 Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, so
-
-erlässt das ENSI eine Verfügung. Vorbehalten bleibt Artikel 13 Absatz 1. Zuständig
-ist die Direktorin oder der Direktor, für die Mitglieder der Geschäftsleitung der
-ENSI-Rat.
-2 Die Verfügung unterliegt der Beschwerde an das Bundesverwaltungsgericht.
-
-Art. 43
-
-Beschwerdeentscheid bei Kündigungen
-
-1 Heisst die Beschwerdeinstanz die Beschwerde gegen eine Verfügung über die
-
-Kündigung des Arbeitsverhältnisses durch den Arbeitgeber gut und weist sie die
-Sache nicht ausnahmsweise an die Vorinstanz zurück, so muss sie:
-a.
-
-der Beschwerdeführerin oder dem Beschwerdeführer eine Entschädigung
-zusprechen, wenn:
-1. die Kündigung missbräuchlich nach Artikel 15 ist,
-2. sachlich hinreichende Gründe für die ordentliche Kündigung fehlen,
-11
-
-732.221
-3.
-4.
-
-Kernenergie
-
-wichtige Gründe für die fristlose Kündigung fehlen, oder
-Verfahrensvorschriften verletzt worden sind;
-
-b.
-
-die Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder des befristeten Arbeitsvertrags anordnen, wenn im Fall einer fristlosen Kündigung wichtige Gründe fehlen;
-
-c.
-
-das Arbeitsverhältnis bis zum Ablauf der ordentlichen Kündigungsfrist
-erstrecken, wenn Vorschriften über die Kündigungsfristen verletzt worden
-sind.
-
-2 Vorbehalten bleibt die Nichtigkeit der Kündigung zur Unzeit nach Artikel 16.
-
-Ferner ist der Kündigungsschutz nach Artikel 10 des Gleichstellungsgesetzes vom
-24. März 19957 anwendbar.
-3 Die Entschädigung nach Absatz 1 Buchstabe a wird von der Beschwerdeinstanz
-
-unter Würdigung aller Umstände festgelegt. Sie beträgt höchstens sechs Monatslöhne.
-4 Schadenersatzansprüche aus andern Rechtstiteln bleiben vorbehalten.
-
-Art. 44
-
-Verjährung und Verwirkung
-
-Forderungen aus dem Arbeitsverhältnis verjähren unabhängig vom Zeitpunkt von
-dessen Beendigung:
-a.
-
-fünf Jahre nach der Fälligkeit eines Anspruchs im Allgemeinen;
-
-b.
-
-nach den Bestimmungen des Strafrechts, soweit der Anspruch auf einem
-Straftatbestand beruht, für den eine längere Verjährungsfrist vorgesehen ist.
-
-11. Abschnitt: Inkrafttreten
-Art. 45
 Dieses Reglement tritt am 1. Januar 2009 in Kraft.
 
-7
-
-12
-
-SR 151.1
+[^1]: SR 732.2
+[^2]: SR 220
+[^3]: Eingefügt durch Ziff. I der V der ENSI-Rat vom 31. Aug. 2015, vom Bundesrat genehmigt am 25. Nov. 2015 und in Kraft seit 1. Jan. 2016 (AS 2015 5079).
+[^4]: SR 831.10
+[^5]: SR 836.2
+[^6]: SR 172.222.1
+[^7]: SR 172.220.1
+[^8]: SR 151.1
