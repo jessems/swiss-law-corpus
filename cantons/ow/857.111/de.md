@@ -3,141 +3,75 @@ jurisdiction: "OW"
 number: "857.111"
 title: "Ausführungsbestimmungen über die Familienzulagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/65629/de"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/857.111/versions/1016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12708"
-format: "pdf"
+format: "lexwork"
 ---
 
 857.111
-Ausführungsbestimmungen
-über die Familienzulagen
-vom 2. Dezember 2008 (Stand 1. Januar 2011)
+
+Ausführungsbestimmungen<br>über die Familienzulagen
+
+vom 02.12.2008 (Stand 01.01.2016)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 23 des kantonalen Gesetzes über die Familienzulagen
-vom 29. Mai 20081),
+
+gestützt auf Artikel 23 des kantonalen Gesetzes über die Familienzulagen vom 29. Mai 2008[^1],
+
 beschliesst:
-Art. 1 *
 
-Beitragssatz
+###### Art. 1 \* Beitragssatz
 
-1
+<sup>1</sup> Der Beitragssatz der Arbeitgeber, die der Familienausgleichskasse Obwalden angeschlossen sind, beträgt 1,4 Prozent des massgebenden Lohns im Sinne der AHV-Gesetzgebung[^2]. \*
 
-Der Beitragssatz der Arbeitgeber, die der Familienausgleichskasse Obwalden angeschlossen sind, beträgt 1,5 Prozent des massgebenden
-Lohns im Sinne der AHV-Gesetzgebung2).
-Art. 2
+###### Art. 2 Verfahren des Lastenausgleichs
 
-Verfahren des Lastenausgleichs
+<sup>1</sup> Die gemäss Art. 17 Abs. 1 des kantonalen Gesetzes über die Familienzulagen von den im Kanton tätigen Familienausgleichskassen gemeldeten Angaben sind für den Lastenausgleich verbindlich. Allfällige Korrekturen werden in der Abrechnung des Folgejahres berücksichtigt.
 
-1
+<sup>2</sup> Die Revisionsstellen der im Kanton tätigen Familienausgleichskassen haben die Angaben gemäss Absatz 1 zu bestätigen.
 
-Die gemäss Art. 17 Abs. 1 des kantonalen Gesetzes über die Familienzulagen von den im Kanton tätigen Familienausgleichskassen gemeldeten Angaben sind für den Lastenausgleich verbindlich. Allfällige Korrekturen werden in der Abrechnung des Folgejahres berücksichtigt.
-2
+<sup>3</sup> Die Familienausgleichskasse Obwalden erstellt aufgrund der gemeldeten Angaben jährlich eine Abrechnung und nimmt die Ausgleichszahlung vor.
 
-Die Revisionsstellen der im Kanton tätigen Familienausgleichskassen
-haben die Angaben gemäss Absatz 1 zu bestätigen.
-3
+<sup>4</sup> Sie sorgt für eine angemessene Information der im Kanton tätigen Familienausgleichskassen.
 
-Die Familienausgleichskasse Obwalden erstellt aufgrund der gemeldeten Angaben jährlich eine Abrechnung und nimmt die Ausgleichszahlung
-vor.
-4
+###### Art. 3 Anmeldestelle und Amtsverkehr
 
-Sie sorgt für eine angemessene Information der im Kanton tätigen Familienausgleichskassen.
+<sup>1</sup> Zuständige Behörde gemäss Art. 12 Abs. 2 der Familienzulagenverordnung[^3] ist die Familienausgleichskasse Obwalden.
 
-1)
-2)
+<sup>2</sup> Die Familienausgleichskasse Obwalden verkehrt im Rahmen ihrer Zuständigkeit unmittelbar mit den Bundesstellen. Das zuständige Departement ist in geeigneter Form zu informieren.
 
-GDB 857.1
-SR 831.1
+###### Art. 4 Inkrafttreten
 
-OGS 2008, 119
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2009 in Kraft.
 
-857.111
-Art. 3
+**Informationen zum Erlass**
 
-Anmeldestelle und Amtsverkehr
-
-1
-
-Zuständige Behörde gemäss Art. 12 Abs. 2 der Familienzulagenverordnung3) ist die Familienausgleichskasse Obwalden.
-2
-
-Die Familienausgleichskasse Obwalden verkehrt im Rahmen ihrer Zuständigkeit unmittelbar mit den Bundesstellen. Das zuständige Departement ist in geeigneter Form zu informieren.
-Art. 4
-1
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 2009 in Kraft.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2008, 119
+
 geändert durch
-- Nachtrag vom 31. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010,
-56)
 
-3)
-
-2
-
-SR 836.21
-
-857.111
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-02.12.2008
-31.08.2010
-
-01.01.2009
-01.01.2011
-
-Erlass
-Art. 1
-
-Erstfassung
-totalrevidiert
+- Nachtrag vom 31. August 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 56),
+- Nachtrag vom 10. November 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 60)
 
 OGS 2008, 119
-OGS 2010, 56
 
-3
+# Änderungstabelle - Nach Beschluss
 
-857.111
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.12.2008 | 01.01.2009 | Erlass | Erstfassung | OGS 2008, 119 |
+| 31.08.2010 | 01.01.2011 | Art. 1 | totalrevidiert | OGS 2010, 56 |
+| 10.11.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | OGS 2015, 60 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.12.2008 | 01.01.2009 | Erstfassung | OGS 2008, 119 |
+| Art. 1 | 31.08.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 56 |
+| Art. 1 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | OGS 2015, 60 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 1
-
-02.12.2008
-31.08.2010
-
-01.01.2009
-01.01.2011
-
-Erstfassung
-totalrevidiert
-
-OGS 2008, 119
-OGS 2010, 56
-
-4
+[^1]: GDB 857.1
+[^2]: SR 831.1
+[^3]: SR 836.21
