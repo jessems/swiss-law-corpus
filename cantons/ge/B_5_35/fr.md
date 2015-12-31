@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 35"
 title: "Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/179922/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31879"
 format: "pdf"
 ---
@@ -53,11 +53,11 @@ La rente de pont-retraite est versée mensuellement et est adaptée de la même 
 Art. 5 Décès et prestations de survivants
 En cas de décès du bénéficiaire de la rente de pont-retraite, la Caisse verse ses prestations de survivants dues en cas de décès d'un retraité, sur la base du montant de la pension de
 retraite différée.
-Art. 6 Activité au sein de l'Etat
-Les bénéficiaires d'une rente de pont-retraite ne peuvent plus occuper de fonction permanente au sein de l'Etat ou d'une institution dont les rapports de service sont régis directement et
-obligatoirement, ou indirectement par renvoi d'une autre loi, par la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics
-médicaux, du 4 décembre 1997, la loi sur l'instruction publique, du 6 novembre 1940, la loi sur l'université, du 13 juin 2008, ou la loi sur la Haute école spécialisée de Suisse
-occidentale – Genève, du 29 août 2013(2).
+Art. 6 (3) Activité au sein de l'Etat
+Les bénéficiaires d’une rente de pont-retraite ne peuvent plus occuper de fonction permanente au sein de l’Etat ou d’une institution dont les rapports de service sont régis directement et
+obligatoirement, ou indirectement par renvoi d’une autre loi, par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
+médicaux, du 4 décembre 1997, la loi sur l’instruction publique, du 17 septembre 2015, la loi sur l’université, du 13 juin 2008, ou la loi sur la Haute écoles spécialisée de Suisse
+occidentale – Genève, du 29 août 2013.
 Art. 7 Cumul et surassurance
 1 L'Etat peut réduire la rente de pont-retraite, mais au maximum à concurrence de ses ⅔, lorsque son cumul à d'autres revenus à prendre en compte excède le 100% du dernier
 traitement brut indexé pour une activité à 100%.
@@ -129,10 +129,13 @@ fonctionnaires de police et de la prison
 
 04.10.2013
 01.04.2014
+17.09.2015
 
 01.01.2014
 01.04.2014
+01.01.2016
 
 Modifications :
 1. n.t. : 12/1, 12/2
 2. n.t. : rectification selon 7C/1, B 2 05 (6)
+3. n.t. : 6
