@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20151001-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er octobre 2015)
+du 9 novembre 2001 (Etat le 1er janvier 2016)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -37,8 +37,9 @@ a.
 la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012, le
 supplément 8.1 à la Pharmacopoea Europaea de mars 2013, le supplément
 8.2 à la Pharmacopoea Europaea de juin 2013, le supplément 8.3 à la
-Pharmacopoea Europaea de novembre 2013, le supplément 8.4 à la Pharmacopoea Europaea de mars 2014 et le supplément 8.5 à la Pharmacopoea
-Europaea de juin 2014;
+Pharmacopoea Europaea de novembre 2013, le supplément 8.4 à la Pharmacopoea Europaea de mars 2014, le supplément 8.5 à la Pharmacopoea
+Europaea de juin 2014 et le supplément 8.6 à la Pharmacopoea Europaea
+de novembre 2014;
 
 RO 2001 3008
 1
@@ -55,8 +56,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 8 mai 2015, en vigueur
-depuis le 1er oct. 2015 (RO 2015 2195).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 11 sept. 2015, en vigueur
+depuis le 1er janv. 2016 (RO 2015 3759).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -112,7 +113,6 @@ Les ouvrages suivants sont reconnus au titre de pharmacopées ou parties d’ent
 elles spécialement délimitées:
 
 10
-
 11
 
 12
@@ -134,17 +134,13 @@ c.
 de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
 
-Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
-complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
-(RO 2006 3641).
-Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag
-Stuttgart à l’adresse www.dav-buchhandlung.de ou auprès de Govi-Verlag –
-Pharmazeutischer Verlag GmbH Eschborn à l’adresse www.govi.de
+Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
+Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag Stuttgart à l’adresse www.dav-buchhandlung.de ou auprès de Govi-Verlag – Pharmazeutischer
+Verlag GmbH Eschborn à l’adresse www.govi.de
 Cette pharmacopée peut être commandée auprès de Le moniteur des pharmacies et des
 laboratoires à l’adresse www.moniteurpharmacies.com/librairie
-Cette pharmacopée peut être commandée auprès de la British Association of
-Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham,
-Rutland LE157JE, Grande-Bretagne sous le code ISBN 0-9521708-1-7.
+Cette pharmacopée peut être commandée auprès de la British Association of Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham,Rutland LE157JE,
+Grande-Bretagne sous le code ISBN 0-9521708-1-7.
 
 3
 
