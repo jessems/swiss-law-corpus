@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "181.131"
 title: "Kooperationsvereinbarung über die Erneuerung der Hochrheinkommission"
 lang: "de"
-version: "2006-06-28"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/181.131/versions/2204/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/181.131/versions/3603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1232"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kooperationsvereinbarung über die Erneuerung der Hochrheinkommission
 
-Vom 28.06.2006 (Stand 28.06.2006)
+Vom 28.06.2006 (Stand 01.01.2016)
 
 Die Kantone Aargau und Schaffhausen, das Land Baden-Württemberg, die Landkreise Lörrach und Waldshut, der Regionalverband Hochrhein-Bodensee, die Planungsverbände Fricktal Regio und Zurzibiet im Gebiet des Hochrhein
 
@@ -53,14 +53,14 @@ schliessen folgende Vereinbarung:
 
 - a) die Plenarversammlung;
 - b) der Vorstand;
-- c) das Präsidium;
+- c) \* …
 - d) der Präsident.
 
 ###### § 6 Plenarversammlung
 
 <sup>1</sup> Oberstes Organ der HRK ist die Versammlung der Partner.
 
-<sup>2</sup> Die Plenarversammlung entscheidet über alle Angelegenheiten, die sich aus den Zielen und Aufgaben der Partnerschaft ergeben und die nicht ausdrücklich durch diese Vereinbarung dem Vorstand, dem Präsidium oder dem Präsidenten vorbehalten sind. Sie kann zur Erledigung ihrer Aufgaben Ausschüsse bilden.
+<sup>2</sup> Die Plenarversammlung entscheidet über alle Angelegenheiten, die sich aus den Zielen und Aufgaben der Partnerschaft ergeben und die nicht ausdrücklich durch diese Vereinbarung dem Vorstand oder dem Präsidenten vorbehalten sind. Sie kann zur Erledigung ihrer Aufgaben Ausschüsse bilden. \*
 
 <sup>3</sup> Die Plenarversammlung hat folgende Befugnisse:
 
@@ -85,27 +85,34 @@ schliessen folgende Vereinbarung:
 <sup>1</sup> Der Vorstand setzt sich wie folgt zusammen:
 
 - a) Schweiz
-  -  Kanton Aargau
-  -  Kanton Schaffhausen
-  -  Planungsverband Fricktal Regio
-  -  Planungsverband Zurzibiet
-  -  Gemeindepräsidentenverband Klettgau (2 Vertreter)
+  -  1 Kanton Aargau, RR
+  -  1 Kanton Schaffhausen, RR
+  -  1 Planungsverband Fricktal Regio, Präsident
+  -  1 Planungsverband Zurzibiet, PR
+  -  2 Kommunalvertreter (je 1 aus dem Kt. AG; 1 aus dem Kt. SH)
 - b) Deutschland
-  -  Land Baden-Württemberg
-  -  Landkreis Waldshut
-  -  Landkreis Lörrach
-  -  Regionalverband Hochrhein-Bodensee
-  -  n.n. [vom Landkreis Waldshut bestimmt]
-  -  n.n. [vom Landkreis Lörrach bestimmt]
+  -  1 Land Baden-Württemberg, RP
+  -  1 Landkreis Waldshut, LR
+  -  1 Landkreis Lörrach, LR
+  -  1 Regionalverband Hochrhein-Bodensee
+  -  2 Kommunalvertreter (je 1 aus dem LK WT und 1 aus dem LK LÖ)
+  -  …
 
-<sup>2</sup> Der Vorstand entscheidet über alle Angelegenheiten, die sich aus den Zielen und Aufgaben der HRK ergeben und die nicht ausdrücklich durch diese Vereinbarung der Plenarversammlung oder dem Präsidium bzw. dem Präsidenten vorbehalten sind.
+<sup>2</sup> Der Vorstand entscheidet über alle Angelegenheiten, die sich aus den Zielen und Aufgaben der HRK ergeben und die nicht ausdrücklich durch diese Vereinbarung der Plenarversammlung oder dem Präsidenten vorbehalten sind. \*
 
-<sup>3</sup> Der Vorstand entscheidet insbesondere über
+<sup>2<sup>bis</sup></sup> Der Vorstand wählt die Personen, welche die Funktion des Präsidenten und dessen Stellvertreter ausüben. \*
 
-- a) das Budget,
-- b) die Umsetzung von Themenschwerpunkten und Projekten auf Vorschlag der Plenarversammlung.
+<sup>3</sup> Der Vorstand \*
 
-<sup>4</sup> Der Vorstand tagt mindestens einmal jährlich. Er tagt darüber hinaus auf Wunsch eines der Präsidiumsmitglieder.
+- a) \* entscheidet über die Strategische Ausrichtung der HRK sowie die Umsetzung von Themenschwerpunkten und Projekten,
+- b) \* setzt Anträge aus der Plenarversammlung um,
+- c) \* setzt Arbeitsgruppen und Fachausschüsse ein,
+- d) \* berät das Budget,
+- e) \* setzt die unabhängige Rechnungsprüfungsstelle ein,
+- f) \* entscheidet über die Aufnahme neuer Partner,
+- g) \* entscheidet über die Geschäftsführung, beziehungsweise beruft sie ab.
+
+<sup>4</sup> Der Vorstand tagt mindestens einmal jährlich. Er tagt darüber hinaus auf Wunsch des Präsidenten. \*
 
 ###### § 9 Beschlussfassung im Vorstand
 
@@ -117,32 +124,21 @@ schliessen folgende Vereinbarung:
 
 <sup>4</sup> In der Vorstandssitzung kann jedes Vorstandsmitglied die Stimme nur in eigenem Namen abgeben.
 
-###### § 10 Präsidium a) Zusammensetzung und Stellvertretung
+###### § 10 Präsident/Vizepräsident \*
 
-<sup>1</sup> Das Präsidium besteht aus je einem Regierungsmitglied des Kantons Aargau und des Kantons Schaffhausen sowie den Landräten der Landkreise Lörrach und Waldshut oder deren Vertreter. Im Regelfall vertreten diejenigen Personen, die die Partner im Vorstand vertreten, diese auch im Präsidium.
+<sup>1</sup> Repräsentanten der HRK nach aussen sind der Präsident und der Vizepräsident. Sie vertreten die Beschlüsse des Vorstandes und der Plenarversammlung nach aussen. \*
 
-<sup>2</sup> Im Präsidium kann jedes Präsidiumsmitglied die Stimme nur in eigenem Namen abgeben.
+<sup>2</sup> Präsident ist ein Regierungsmitglied des Kantons Aargau, des Kantons Schaffhausen, der Landrat der Landkreise Lörrach oder Waldshut. \*
 
-###### § 11 b) Aufgaben und Befugnisse des Präsidiums
+<sup>3</sup> Der Präsident und sein Stellvertreter müssen der jeweils anderen Seite angehören. Ihre Amtszeit beträgt zwei Jahre. Der Stellvertreter soll nach Ablauf der Präsidentschaft das Amt des Präsidenten übernehmen. \*
 
-<sup>1</sup> Das Präsidium entscheidet über alle Angelegenheiten, die sich aus den Zielen und Aufgaben der HRK ergeben und die nicht ausdrücklich durch diese Vereinbarung der Plenarversammlung, dem Vorstand oder dem Präsidenten vorbehalten sind.
+<sup>4</sup> Der Präsident beruft den Vorstand und die Plenarversammlung ein und erstellt die Traktandenliste. Er führt den Vorsitz im Vorstand und der Plenarversammlung. \*
 
-<sup>2</sup> Das Präsidium hat insbesondere folgende Aufgaben und Befugnisse:
+<sup>5</sup> Der Präsident hat die Aufsicht über die Geschäftsführung, namentlich im Hinblick auf die Befolgung der Vereinbarung und der Weisungen. \*
 
-- a) Strategische Ausrichtung der HRK;
-- b) Wahl der unabhängigen und sachverständigen Rechnungsprüfungsstelle;
-- c) Aufnahme neuer Partner;
-- d) Ernennung, Anweisung und Abberufung der Geschäftsführung;
-- e) Aufsicht über die Geschäftsführung, namentlich im Hinblick auf die Befolgung der Vereinbarung und der Weisungen;
-- g) Einsetzung von Arbeitsgruppen und Fachausschüssen.
+###### § 11 \* …
 
-###### § 12 Präsident
-
-<sup>1</sup> Das Präsidium bestimmt die Personen, welche die Funktion des Präsidenten und dessen Stellvertreter ausüben. Deren Amtszeit beträgt jeweils ein Jahr. Der Präsident und sein Stellvertreter müssen der jeweils anderen Seite angehören. Der Stellvertreter soll in der Regel im Folgejahr das Amt des Präsidenten ausüben.
-
-<sup>2</sup> Der Präsident ist der Sprecher der Hochrheinkommission. Zu grundlegenden politischen Angelegenheiten äußert er sich nur, wenn hierüber im Präsidium Einigkeit besteht.
-
-<sup>3</sup> Der Präsident beruft das Präsidium, den Vorstand und die Plenarversammlung ein und erstellt die Traktandenliste. Er führt den Vorsitz im Vorstand und der Plenarversammlung.
+###### § 12 \* …
 
 # 3. Geschäftsführung, Finanzierung und Haftung
 
@@ -170,7 +166,7 @@ schliessen folgende Vereinbarung:
   -  bisherige Partnergemeinden im Landkreis Lörrach[^3]
   -  Regionalverband Hochrhein-Bodensee
 
-<sup>2</sup> Die Höhe des jährlichen Beitrages für eine Partnerschaft gemäss § 4 legt das Präsidium in einem Tarif fest.
+<sup>2</sup> Die Höhe des jährlichen Beitrages für eine Partnerschaft gemäss § 4 legt der Vorstand in einem Tarif fest. \*
 
 <sup>3</sup> Die Beiträge werden mit dem Beginn des Kalenderjahres fällig (Haushaltsjahr).
 
@@ -283,12 +279,78 @@ Felix Binder, Präsident
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 28.06.2006 | 28.06.2006 | Erlass | Erstfassung | 2006 S. 63 |
+| 10.12.2015 | 01.01.2016 | § 5 Abs. 1, lit. c) | aufgehoben | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 6 Abs. 2 | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. a), 1. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. a), 2. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. a), 3. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. a), 4. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. a), 5. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b), 1. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b), 2. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b), 3. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b), 4. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b), 5. | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 1, lit. b), 6. | aufgehoben | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 2 | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 2<sup>bis</sup> | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3 | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. a) | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. b) | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. c) | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. d) | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. e) | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. f) | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 3, lit. g) | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 8 Abs. 4 | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 10 | Titel geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 10 Abs. 1 | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 10 Abs. 2 | geändert | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 10 Abs. 3 | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 10 Abs. 4 | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 10 Abs. 5 | eingefügt | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 11 | aufgehoben | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 12 | aufgehoben | 2016/1-07 |
+| 10.12.2015 | 01.01.2016 | § 14 Abs. 2 | geändert | 2016/1-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2006 | 28.06.2006 | Erstfassung | 2006 S. 63 |
+| § 5 Abs. 1, lit. c) | 10.12.2015 | 01.01.2016 | aufgehoben | 2016/1-07 |
+| § 6 Abs. 2 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. a), 1. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. a), 2. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. a), 3. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. a), 4. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. a), 5. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. b), 1. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. b), 2. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. b), 3. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. b), 4. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. b), 5. | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 1, lit. b), 6. | 10.12.2015 | 01.01.2016 | aufgehoben | 2016/1-07 |
+| § 8 Abs. 2 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 2<sup>bis</sup> | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 8 Abs. 3 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 3, lit. a) | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 3, lit. b) | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 8 Abs. 3, lit. c) | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 8 Abs. 3, lit. d) | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 8 Abs. 3, lit. e) | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 8 Abs. 3, lit. f) | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 8 Abs. 3, lit. g) | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 8 Abs. 4 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 10 | 10.12.2015 | 01.01.2016 | Titel geändert | 2016/1-07 |
+| § 10 Abs. 1 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 10 Abs. 2 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
+| § 10 Abs. 3 | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 10 Abs. 4 | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 10 Abs. 5 | 10.12.2015 | 01.01.2016 | eingefügt | 2016/1-07 |
+| § 11 | 10.12.2015 | 01.01.2016 | aufgehoben | 2016/1-07 |
+| § 12 | 10.12.2015 | 01.01.2016 | aufgehoben | 2016/1-07 |
+| § 14 Abs. 2 | 10.12.2015 | 01.01.2016 | geändert | 2016/1-07 |
 
 [^1]: Übereinkommen zwischen dem Schweizerischen Bundesrat, der Regierung der Bundesrepublik Deutschland, der Regierung der Französischen Republik und der Regierung des Großherzogtums Luxemburg über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften und örtlichen öffentlichen Stellen vom 23. Januar 1996 (Karlsruher Übereinkommen) dessen Wirksamkeit mit Zustimmung der Vertragspartner mit dem 9. September 2002 auf den Kanton Schaffhausen erstreckt wurde (Schaffhauser Rechtsbuch 190.101; Beschluss des Regierungsrates des Kantons Schaffhausen über die Erstreckung der Anwendung des Karlsruher Übereinkommens auf den Kanton Schaffhausen vom 4. März 2003 - Schaffhauser Rechtsbuch 190.102).
 [^2]: Die Landkreise Waldshut und Lörrach erheben stellvertretend für die HRK die Jahresbeiträge der bisherigen Mitgliedsgemeinden in Höhe von insgesamt € 12'000.– für diejenigen des Landkreises Waldshut bzw. insgesamt € 4'000.– für diejenigen des Landkreises Lörrach; sie leiten diese zusammen mit dem eigenen Beitrag an die HRK weiter.
