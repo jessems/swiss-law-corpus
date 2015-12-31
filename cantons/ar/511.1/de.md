@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "511.1"
 title: "Bevölkerungsschutzgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/511.1/versions/259/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/511.1/versions/999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2101"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bevölkerungsschutzgesetz
 
-vom 13.09.2004 (Stand 01.01.2005)
+vom 13.09.2004 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -63,9 +63,9 @@ beschliesst:
 - c) die Wahl der Mitglieder des Kernstabes des kantonalen Führungsstabes;
 - d) den Erlass des Gefahrenkatasters.
 
-###### Art. 5 Departement Sicherheit und Justiz
+###### Art. 5 Departement Inneres und Sicherheit \*
 
-<sup>1</sup> Das Departement Sicherheit und Justiz vollzieht dieses Gesetz, soweit die Zuständigkeit in diesem Erlass nicht anders geregelt oder vom Regierungsrat nicht einer anderen Instanz zugewiesen ist. Es bezeichnet insbesondere die Mitglieder des erweiterten Stabes des KFS.
+<sup>1</sup> Das Departement Inneres und Sicherheit vollzieht dieses Gesetz, soweit die Zuständigkeit in diesem Erlass nicht anders geregelt oder vom Regierungsrat nicht einer anderen Instanz zugewiesen ist. Es bezeichnet insbesondere die Mitglieder des erweiterten Stabes des KFS. \*
 
 ###### Art. 6 Gemeinden
 
@@ -167,7 +167,7 @@ beschliesst:
 - a) führt der Kanton eine Zentralstelle für wirtschaftliche Landesversorgung;
 - b) führen die Gemeinden eine Stelle für wirtschaftliche Landesversorgung und bezeichnen eine verantwortliche Leiterin oder einen verantwortlichen Leiter und eine Stellvertretung.
 
-<sup>2</sup> Gegen Verfügungen der kantonalen Zentralstelle für wirtschaftliche Landesversorgung kann beim Departement Sicherheit und Justiz Rekurs erhoben werden. Dieses entscheidet abschliessend.
+<sup>2</sup> Gegen Verfügungen der kantonalen Zentralstelle für wirtschaftliche Landesversorgung kann beim Departement Inneres und Sicherheit Rekurs erhoben werden. Dieses entscheidet abschliessend. \*
 
 ###### Art. 20 Unterbringung und Betreuung
 
@@ -189,11 +189,11 @@ beschliesst:
 - a) die Institutionen des Gesundheitswesens zur Aufnahme, Behandlung und Pflege von Patientinnen und Patienten verpflichten;
 - b) die freie Arzt- und Spitalwahl einschränken oder aufheben.
 
-<sup>3</sup> In allen Institutionen des Gesundheitswesens sind im Rahmen des koordinierten Sanitätsdienstes für besondere und ausserordentliche Lagen Notfallorganisationen vorzubereiten und zu unterhalten. Der Regierungsrat legt nach den Vorgaben des Departements Gesundheit deren Umfang fest.
+<sup>3</sup> In allen Institutionen des Gesundheitswesens sind im Rahmen des koordinierten Sanitätsdienstes für besondere und ausserordentliche Lagen Notfallorganisationen vorzubereiten und zu unterhalten. Der Regierungsrat legt nach den Vorgaben des Departements Gesundheit und Soziales deren Umfang fest. \*
 
 ###### Art. 23 Heilmittel
 
-<sup>1</sup> Die Institutionen des Gesundheitswesens können verpflichtet werden, für besondere und ausserordentliche Lagen nach den Vorgaben des Departements Gesundheit Vorräte an Medizinalprodukten und Arzneimitteln bereitzuhalten.
+<sup>1</sup> Die Institutionen des Gesundheitswesens können verpflichtet werden, für besondere und ausserordentliche Lagen nach den Vorgaben des Departements Gesundheit und Soziales Vorräte an Medizinalprodukten und Arzneimitteln bereitzuhalten. \*
 
 ###### Art. 24 Geschütztes Spital
 
@@ -258,12 +258,22 @@ Lf. Nr. / Abl. 885
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 13.09.2004 | 01.01.2005 | Erlass | Erstfassung | 885 |
+| 11.05.2015 | 01.01.2016 | Art. 5 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 23 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 13.09.2004 | 01.01.2005 | Erstfassung | 885 |
+| Art. 5 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 23 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Bevölkerungs- und Zivilschutzgesetz (BZG; SR 520.1)
 [^2]: Im Bereich Bevölkerungsschutz und wirtschaftliche Landesversorgung
