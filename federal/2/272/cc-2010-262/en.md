@@ -4,8 +4,8 @@ sr: "272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 lang: "en"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20140701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20140701-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,14 +18,15 @@ Swiss Civil Procedure Code
 of 19 December 2008 (Status as of 1 May 2013)
 
 Please note: this translation does not yet include the amendments of 1.1.2017
+Please note: this translation does not yet include the amendments of 1.1.2018
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 122 paragraph 1 of the Federal Constitution1,
 and having considered the Federal Council Dispatch of 28 June 20062,
 decrees:
 
-Part 1:
-Title 1:
+Part 1
+Title 1
 
 General Provisions
 Subject Matter and Scope of Application
@@ -78,8 +79,8 @@ SR 291
 
 Administration of Civil Justice
 
-Title 2:
-Chapter 1:
+Title 2
+Chapter 1
 
 Jurisdiction of the Courts and Recusal
 Material Jurisdiction and Functional Jurisdiction
@@ -194,13 +195,13 @@ b.
 
 the disputes relating to the law of commercial companies and cooperatives.
 
-5 The
+5 The Commercial Court is also competent to order interim measures before an
 
-Commercial Court is also competent to order interim measures before an
 action is pending.
 Art. 7
 
-Disputes concerning insurance supplementary to social health insurance
+Disputes concerning insurance supplementary to social health
+insurance
 
 The cantons may designate a court that has jurisdiction as sole cantonal instance for
 disputes relating to insurance supplementary to social health insurance under the
@@ -215,8 +216,8 @@ may, with the consent of the defendant, file its action directly before the high
 court.
 2 This court decides as the sole cantonal instance.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Territorial Jurisdiction
 General Provisions
@@ -363,7 +364,7 @@ Non-contentious matters
 
 Unless the law provides otherwise, the court or authority at the domicile or registered office of the applicant has mandatory jurisdiction over non-contentious matters.
 
-Section 2:
+Section 2
 
 Law of Persons
 
@@ -409,7 +410,7 @@ Modification of the civil register
 For actions concerning the modification of the civil register, the court of the district
 in which the entry to be modified was made or should have been made has mandatory jurisdiction.
 
-Section 3:
+Section 3
 
 Family Law
 
@@ -421,9 +422,9 @@ Applications and actions based on marital law
 
 applications and actions based on marital law as well as applications for interim
 measures.
-2 The court at the domicile of the debtor has mandatory jurisdiction over applications
+2 The court at the domicile of the debtor has mandatory jurisdiction over applica-
 
-for separation of property by the supervisory authority in debt enforcement and
+tions for separation of property by the supervisory authority in debt enforcement and
 bankruptcy matters.
 Art. 24
 
@@ -465,7 +466,7 @@ Claims of the unmarried mother
 The court at the domicile of either of the parties has mandatory jurisdiction over the
 claims of the unmarried mother.
 
-Section 4:
+Section 4
 
 Law of Succession
 
@@ -483,7 +484,7 @@ at the place of death.
 
 agricultural land may also be brought before the court at the place where the property is located.
 
-Section 5:
+Section 5
 
 Property Law
 
@@ -537,7 +538,7 @@ at the place where the item is located has jurisdiction.
 applicant or with the court at the place where the item is located has mandatory
 jurisdiction.
 
-Section 6:
+Section 6
 
 Actions in Contract
 
@@ -622,7 +623,7 @@ the person seeking employment or the employee.
 
 is reserved.
 
-Section 7:
+Section 7
 
 Actions in Tort
 
@@ -646,11 +647,11 @@ Motor vehicle and bicycle accidents
 
 accident has jurisdiction to decide actions resulting from motor vehicle and bicycle
 accidents.
-2 Actions against the Swiss National Bureau of Insurance (Art. 74 of the Road Traf-
+2 Actions against the Swiss National Bureau of Insurance (Art. 74 of the Road
 
-fic Act of 19 December 195814; RTA) or against the Swiss National Guarantee Fund
-(Art. 76 RTA) may also be brought before the court at the place of any branch of
-such institutions.
+Traffic Act of 19 December 195814; RTA) or against the Swiss National Guarantee
+Fund (Art. 76 RTA) may also be brought before the court at the place of any branch
+of such institutions.
 Art. 39
 
 Incidental civil claim
@@ -667,7 +668,7 @@ SR 741.01
 
 Administration of Civil Justice
 
-Section 8:
+Section 8
 
 Commercial Law
 
@@ -680,7 +681,8 @@ registered office of the company has jurisdiction to decide actions concerning l
 Art. 4115
 Art. 42
 
-Mergers, demergers, transformations, transfers of assets and liabilities
+Mergers, demergers, transformations, transfers of assets and
+liabilities
 
 The court at the registered office of one of the involved entities has jurisdiction to
 decide actions relating to the Mergers Act of 3 October 200316.
@@ -728,7 +730,7 @@ SR 220
 
 Civil Procedure Code
 
-Section 9:
+Section 9
 
 272
 
@@ -739,7 +741,7 @@ The place of jurisdiction for actions under the Federal Act of 11 April 188918 o
 Debt Enforcement and Bankruptcy (DEBA) is determined by this chapter unless the
 DEBA provides for a place of jurisdiction.
 
-Chapter 3:
+Chapter 3
 
 Recusal
 
@@ -849,8 +851,8 @@ into consideration by the deciding court.
 
 sions on review apply.
 
-Title 3:
-Chapter 1:
+Title 3
+Chapter 1
 
 Procedural Principles and Procedural Requirements
 Procedural Principles
@@ -872,17 +874,13 @@ Art. 54
 
 Publicity
 
-1 Hearings
+1 Hearings and any oral passing of judgment shall be conducted in public. The
 
-and any oral passing of judgment shall be conducted in public. The
 decisions are made accessible to the public.
-
 2 Cantonal law determines whether the deliberations are public.
-3 Proceedings
+3 Proceedings may be held completely or partially in camera when required by
 
-may be held completely or partially in camera when required by
 public interest or by the legitimate interests of a person involved.
-
 4 Family law proceedings are not conducted in public.
 
 12
@@ -923,7 +921,7 @@ party has requested, nor less than what the opposing party has acknowledged.
 
 are reserved.
 
-Chapter 2:
+Chapter 2
 
 Procedural Requirements
 
@@ -989,7 +987,7 @@ c.
 
 the arbitral tribunal cannot be constituted for reasons that are manifestly attributable to the defendant in the arbitration proceedings.
 
-Title 4:
+Title 4
 
 Pendency and Effects of Withdrawal of the Action
 
@@ -1051,8 +1049,8 @@ Civil Procedure Code
 already served the statement of claim on the defendant and the defendant does not
 consent to its withdrawal.
 
-Title 5:
-Chapter 1:
+Title 5
+Chapter 1
 
 Parties and Participation of Third Parties
 Capacity to be a Party and Capacity to take Legal Action
@@ -1070,8 +1068,8 @@ Capacity to take legal action
 1 Any person who has the capacity to act has the capacity to take legal action.
 2 A person without capacity to act may act through his legal representative.
 3 Provided a person without the capacity to act has the capacity to consent, he or she
-
 may
+
 a.
 
 independently exercise those rights conferred by virtue of his or her personality;
@@ -1080,7 +1078,7 @@ b.
 
 temporarily take the acts necessary in cases of imminent danger.
 
-Chapter 2:
+Chapter 2
 
 Representation of the Parties
 
@@ -1141,7 +1139,7 @@ a representative. If the party does not comply within the set deadline, a repres
 court shall notify the Adult and Child Protection Authority if protective
 measures are deemed necessary.23
 
-Chapter 3:
+Chapter 3
 
 Joinder of Parties
 
@@ -1175,8 +1173,8 @@ Joint representation
 The joint parties may appoint a joint representative, failing which service is made to
 each party individually.
 
-Chapter 4:
-Section 1:
+Chapter 4
+Section 1
 
 Third Party Intervention
 Principal Intervention
@@ -1201,7 +1199,7 @@ Civil Procedure Code
 
 venor is finally concluded, or join the two cases.
 
-Section 2:
+Section 2
 
 Accessory Intervention
 
@@ -1231,8 +1229,8 @@ Rights of the Intervenor
 provided they are permitted at the relevant stage of the proceedings; he or she may
 in particular make use of any offensive or defensive measures and also seek appellate remedies.
 2 The procedural acts of the intervenor shall not be taken into consideration in the
-
 proceedings if they are contradictory to those of the principal party.
+
 Art. 77
 
 Effect of intervention
@@ -1257,8 +1255,8 @@ aware.
 
 Administration of Civil Justice
 
-Chapter 5:
-Section 1:
+Chapter 5
+Section 1
 
 Third Party Notice and Third Party Action
 Third Party Notice
@@ -1295,7 +1293,7 @@ Effects of notice
 
 Article 77 applies by analogy.
 
-Section 2:
+Section 2
 
 Third Party Action
 
@@ -1336,12 +1334,13 @@ Civil Procedure Code
 
 tion.
 
-Chapter 6:
+Chapter 6
 
 Substitution of a Party
 
 Art. 83
 1 If the object in dispute is alienated in the course of the proceedings, the acquirer
+
 may take up the proceedings in place of the alienating party.
 2 The substitute party is liable for the entire costs of the proceedings. The retiring
 
@@ -1354,7 +1353,7 @@ provide security to guarantee the enforcement of the decision.
 permitted only with the consent of the opposing party; special legal provisions on
 the legal succession are reserved.
 
-Title 6:
+Title 6
 
 Actions
 
@@ -1395,10 +1394,9 @@ modification or dissolution of a specific right or legal relationship.
 19
 
 272
+Art. 88
 
 Administration of Civil Justice
-
-Art. 88
 
 Action for a declaratory judgment
 
@@ -1444,7 +1442,7 @@ b.
 
 they are subject to the same type of procedure.
 
-Title 7:
+Title 7
 
 Value in Dispute
 
@@ -1496,8 +1494,8 @@ action with the higher value.
 
 claim are added together insofar as they are not mutually exclusive.
 
-Title 8:
-Chapter 1:
+Title 8
+Chapter 1
 
 Costs and Legal Aid
 Procedural Costs
@@ -1658,7 +1656,7 @@ Appellate remedy
 Decisions relating to advances of costs and security may be challenged by way of
 objection.
 
-Chapter 2:
+Chapter 2
 
 Allocation and Settlement of Procedural Costs
 
@@ -1741,8 +1739,8 @@ f.
 if there are other extraordinary circumstances that would result in an allocation according to the outcome of the case being inequitable.
 
 2 Court costs that are not attributable to any party or third party may be charged to
-
 the canton if equitable.
+
 Art. 108
 
 Unnecessary costs
@@ -1800,7 +1798,7 @@ Civil Procedure Code
 
 3 The default interest is 5 percent.
 
-Chapter 3:
+Chapter 3
 
 Special Provisions on Costs
 
@@ -1911,7 +1909,7 @@ Exemption under cantonal law
 
 corporations under public cantonal law also apply to the Confederation.
 
-Chapter 4:
+Chapter 4
 
 Legal Aid
 
@@ -1952,8 +1950,8 @@ prepare the proceedings.
 
 2 Legal aid may be granted for all or part of the case.
 3 The grant of legal aid does not relieve the party concerned from paying party costs
-to the opposing party.
 
+to the opposing party.
 Art. 119
 
 Application and procedure
@@ -2015,9 +2013,9 @@ d.
 the party with legal aid must pay party costs to the opposing party.
 
 2 If the party with legal aid is successful, the legal agent under the legal aid system
+
 shall be adequately remunerated by the canton where compensation from the opposing party is irrecoverable or likely to be irrecoverable. By paying the remuneration,
 the canton becomes entitled to enforce the claim for costs.
-
 Art. 123
 
 Reimbursement
@@ -2027,8 +2025,8 @@ Reimbursement
 to do so.
 2 The canton's claim prescribes 10 years after the close of proceedings.
 
-Title 9:
-Chapter 1:
+Title 9
+Chapter 1
 
 Director of Proceedings, Procedural Acts and Deadlines
 Director of proceedings
@@ -2106,8 +2104,8 @@ shall be liable to a disciplinary fine not exceeding 2,000 francs, and in the ev
 repetition not exceeding 5,000 francs.
 4 The disciplinary fine may be challenged by way of objection.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Forms of Procedural Acts
 Language of the Proceedings
@@ -2121,7 +2119,7 @@ their use in the proceedings.
 
 Civil Procedure Code
 
-Section 2:
+Section 2
 
 Party Submissions
 
@@ -2163,7 +2161,7 @@ incoherent.
 
 malities.
 
-Section 3:
+Section 3
 
 Summons
 
@@ -2226,7 +2224,7 @@ b.
 
 if a request to do so is made before the date.
 
-Section 4:
+Section 4
 
 Service of Process
 
@@ -2320,8 +2318,8 @@ if a party with domicile or registered office abroad has not provided a domicile
 
 2 Service is deemed accomplished on the day of publication.
 
-Chapter 3:
-Section 1:
+Chapter 3
+Section 1
 
 Limitation Periods, Default and Restitution
 Limitation Periods
@@ -2354,8 +2352,8 @@ consular office of Switzerland for forwarding on to the court.
 official electronic address of the court confirms the receipt no later than on the last
 day of the limitation period.
 3 Payment to the court is made within the deadline if the funds are handed over to
-Swiss Post in favour of the court or debited from a postal or bank account in Switzerland no later than on the last day of the limitation period.
 
+Swiss Post in favour of the court or debited from a postal or bank account in Switzerland no later than on the last day of the limitation period.
 31
 
 272
@@ -2414,7 +2412,7 @@ first day following the end of the suspension.
 
 otherwise.
 
-Section 2:
+Section 2
 
 Default and Restitution
 
@@ -2449,6 +2447,7 @@ Restitution
 for a new appearance provided the defaulting party shows credibly that he or she
 was not responsible for the default or was responsible only to a minor extent.
 2 The application must be submitted within 10 days of the day when the cause of
+
 default has ceased to apply.
 3 If notice of a decision has been given to the parties, restitution may be requested
 
@@ -2460,8 +2459,8 @@ Restitution procedure
 The court shall invite the opposing party to comment on the application and shall
 issue a final decision.
 
-Title 10:
-Chapter 1:
+Title 10
+Chapter 1
 
 Evidence
 General Provisions
@@ -2556,8 +2555,8 @@ Management bodies of a legal entity
 If a legal entity is party to proceedings, its management bodies are deemed to be
 parties when taking evidence.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Duty to Cooperate and Right to Refuse
 General Provisions
@@ -2610,7 +2609,7 @@ Justified refusal to cooperate
 The court may not infer from a party's or third party's legitimate refusal to cooperate
 that the alleged fact is proven.
 
-Section 2:
+Section 2
 
 The Parties' Right to Refuse
 
@@ -2662,7 +2661,7 @@ Unjustified refusal
 If a party refuses to cooperate without valid reasons, the court shall take this into
 account when appraising the evidence.
 
-Section 3:
+Section 3
 
 Third Parties' Right to Refuse
 
@@ -2775,8 +2774,8 @@ charge the third party the costs caused by the refusal.
 without a valid reason.
 3 The third party may challenge the court's order by way of objection.
 
-Chapter 3:
-Section 1:
+Chapter 3
+Section 1
 
 Evidence
 Admissible Evidence
@@ -2822,7 +2821,7 @@ SR 311.0
 
 Administration of Civil Justice
 
-Section 2:
+Section 2
 
 Testimony
 
@@ -2850,6 +2849,7 @@ Form of statement
 questioned; if at least 14 years of age, the witness shall also advised of the criminal
 consequences of perjury (Art. 307 SCC43).
 2 The court shall question each witness individually with no other witnesses present;
+
 the foregoing is subject to the provisions on confrontation.
 3 The witness must testify without notes; the court may authorise the use of written
 
@@ -2920,7 +2920,7 @@ ate technical aids.
 transcript back to the person examined and or giving that person the transcript to
 read and sign. The recordings are placed in the case files together with the transcript.45
 
-Section 3:
+Section 3
 
 Physical Records
 
@@ -2969,7 +2969,7 @@ Administration of Civil Justice
 
 highlighted.
 
-Section 4:
+Section 4
 
 Inspection
 
@@ -2991,7 +2991,7 @@ Record
 A record must be kept of the inspection. If appropriate, the record shall include
 plans, drawings, photographs and other technical resources.
 
-Section 5:
+Section 5
 
 Expert Opinion
 
@@ -3111,17 +3111,17 @@ c.
 
 the opinion has been stated in an impartial manner and is not manifestly incorrect.
 
-Section 6:
+Section 6
 
 Written Information
 
 Art. 190
 1 The court may obtain information in writing from official authorities.
-2 It may obtain information in writing from private persons if the formal examination
+2 It may obtain information in writing from private persons if the formal examina-
 
-of a witness seems unnecessary.
+tion of a witness seems unnecessary.
 
-Section 7:
+Section 7
 
 Examination of the Parties and Giving Evidence
 
@@ -3152,7 +3152,7 @@ Record
 Article 176 applies by analogy to the record of the examination of the parties and the
 evidence given.
 
-Title 11:
+Title 11
 
 Mutual Assistance between Swiss Courts
 
@@ -3195,9 +3195,9 @@ language of either the requesting or the requested court.
 and time of the procedural act.
 3 The requested court may demand the reimbursement of its outlays.
 
-Part 2:
-Title 1:
-Chapter 1:
+Part 2
+Title 1
+Chapter 1
 
 Special Provisions
 Attempt at Conciliation
@@ -3297,24 +3297,23 @@ Joint conciliation authorities
 the conciliation authority shall comprise a chairperson and an equal number of
 representatives of each of the parties.
 2 In disputes under the Gender Equality Act of 24 March 199551, the conciliation
-
 authority shall comprise a chairperson and an equal number of representatives of the
 employer and employee and of the public and private sectors; the genders must be
 equally represented.
+
 Art. 201
 
 Tasks of the conciliation authority
 
-1 The
+1 The conciliation authority shall attempt to reconcile the parties in an informal
 
-conciliation authority shall attempt to reconcile the parties in an informal
 manner. If it helps to resolve the dispute, a settlement may also include contentious
 matters that are not part of the proceedings.
-
 2 In the disputes mentioned in Article 200, the conciliation authority also provides
+
 legal advice to the parties.
 
-Chapter 2:
+Chapter 2
 
 Conciliation Proceedings
 
@@ -3358,7 +3357,6 @@ Hearing
 
 end of the exchange of written submissions.
 2 The conciliation authority shall consider the physical records presented to it and
-
 may conduct an inspection. If it is considering a proposed judgment under Article
 210 or a decision under Article 212, it may also take other evidence unless this will
 substantially delay the proceedings.
@@ -3366,9 +3364,8 @@ substantially delay the proceedings.
 
 authority may allow full or partial public access to the hearings if there is a public
 interest.
-4 With the consent of the parties, the
+4 With the consent of the parties, the conciliation authority may hold additional
 
-conciliation authority may hold additional
 hearings. The duration of the proceedings must not exceed twelve months.
 Art. 204
 
@@ -3421,9 +3418,8 @@ Default
 1 If the plaintiff is in default, the application for conciliation is deemed to have been
 
 withdrawn; the proceedings shall be dismissed as groundless.
-2 If
+2 If the defendant is in default, the conciliation authority shall proceed as if no
 
-the defendant is in default, the conciliation authority shall proceed as if no
 agreement has been achieved (Art. 209-212).
 3 If both parties are in default, the proceedings shall be dismissed as groundless.
 
@@ -3449,7 +3445,7 @@ if an authorisation to proceed is granted.
 
 action.
 
-Chapter 3:
+Chapter 3
 
 Agreement and Authorisation to Proceed
 
@@ -3521,7 +3517,7 @@ tion to proceed being granted.
 business property or the lease of agricultural property. Other statutory or judicial
 filing deadlines are reserved.
 
-Chapter 4:
+Chapter 4
 
 Proposed Judgment and Decision
 
@@ -3545,9 +3541,8 @@ c.
 in other financial disputes, if the value in dispute does not exceed 5,000
 francs.
 
-2 The
+2 The proposed judgment may contain a short statement of grounds; otherwise,
 
-proposed judgment may contain a short statement of grounds; otherwise,
 Article 238 applies by analogy.
 Art. 211
 
@@ -3558,8 +3553,8 @@ Effects
 decision if none of the parties rejects it within 20 days of written notification to the
 parties. The rejection needs no statement of grounds.
 2 After receiving the rejection, the conciliation authority shall grant authorisation to
-
 proceed:
+
 a.
 
 to the rejecting party in matters under Article 210 paragraph 1 letter b;
@@ -3573,6 +3568,7 @@ to the plaintiff in all other cases.
 the proposed judgment is deemed to be accepted and has the effect of a binding
 decision.
 4 The parties must be advised in the proposed judgment of its effects in accordance
+
 with paragraphs 1 to 3 above.
 
 52
@@ -3594,7 +3590,7 @@ Decision
 iation authority may render a decision on the merits if the plaintiff so requests.
 2 The proceedings are oral.
 
-Title 2:
+Title 2
 
 Mediation
 
@@ -3663,8 +3659,8 @@ the court recommends mediation.
 
 3 Cantonal law may provide for further exemptions from costs.
 
-Title 3:
-Chapter 1:
+Title 3
+Chapter 1
 
 Ordinary Proceedings
 Scope of Application
@@ -3673,9 +3669,9 @@ Art. 219
 The provisions of this Title apply to ordinary proceedings and, by analogy, to all
 other proceedings, unless the law provides otherwise.
 
-Chapter 2:
-Exchange of Written Submissions and Preparation for the Main
-Hearing
+Chapter 2
+Exchange of Written Submissions and Preparation for the
+Main Hearing
 Art. 220
 
 Initiation
@@ -3746,10 +3742,10 @@ time set a deadline for filing a written statement of defence.
 Administration of Civil Justice
 
 2 Article 221 applies to the statement of defence by analogy. The defendant must
+
 state therein which of the plaintiff's factual allegations are accepted and which are
 disputed.
 3 The court may order that the statement of defence be limited to specific issues or
-
 prayers (Art. 125).
 4 It shall serve the plaintiff with the statement of defence.
 
@@ -3788,19 +3784,19 @@ Art. 226
 Instruction hearing
 
 1 The court may hold instruction hearings at any time during the proceedings.
-2 Instruction hearings are held to discuss the matter in dispute in an informal manner,
+2 Instruction hearings are held to discuss the matter in dispute in an informal man-
 
-to complete the facts, to attempt to reach an agreement and to prepare for the main
-hearing.
+ner, to complete the facts, to attempt to reach an agreement and to prepare for the
+main hearing.
 3 The court may take evidence.
 
 Art. 227
 
 Amendment of the statement of claim
 
-1 An amendment of the statement of claim is admissible if the new or amended claim
+1 An amendment of the statement of claim is admissible if the new or amended
 
-is subject to the same type of procedure and:
+claim is subject to the same type of procedure and:
 
 50
 
@@ -3823,7 +3819,7 @@ the court shall transfer the case to a court with greater material jurisdiction.
 
 tion.
 
-Chapter 3:
+Chapter 3
 
 Main Hearing
 
@@ -3853,6 +3849,7 @@ if they existed before the close of the exchange of written submissions or befor
 reasonable diligence (improper nova).
 
 2 If there was neither a second round of written submissions nor an instruction
+
 hearing, new facts and new evidence may be submitted without limitation at the
 beginning of the main hearing.
 3 Where the court must establish the facts ex officio, new facts and new evidence are
@@ -3914,7 +3911,7 @@ file.
 
 costs are shared equally between the parties.
 
-Chapter 4:
+Chapter 4
 
 Records
 
@@ -3952,7 +3949,7 @@ already included in their written submissions. In addition, they may be recorded
 tape, by video, or by other appropriate technical means.
 3 The court decides on applications for rectification of the record.
 
-Chapter 5:
+Chapter 5
 
 Decision
 
@@ -4062,7 +4059,7 @@ SR 173.110
 
 Administration of Civil Justice
 
-Chapter 6:
+Chapter 6
 
 Close of Proceedings without Decision
 
@@ -4085,7 +4082,7 @@ Proceedings made groundless for other reasons
 If for any other reasons the proceedings end without a decision, the proceedings
 shall be dismissed.
 
-Title 4:
+Title 4
 
 Simplified Proceedings
 
@@ -4093,11 +4090,9 @@ Art. 243
 
 Scope of application
 
-1 Simplified
+1 Simplified proceedings apply in financial disputes with a value in dispute not
 
-proceedings apply in financial disputes with a value in dispute not
 exceeding 30,000 francs.
-
 2 They apply regardless of the amount in dispute to:
 
 a.
@@ -4238,8 +4233,8 @@ business property or the lease of agricultural property;
 
 Administration of Civil Justice
 
-Title 5:
-Chapter 1:
+Title 5
+Chapter 1
 
 Summary Proceedings
 Scope of Application
@@ -4480,7 +4475,7 @@ e.
 
 ordering the separation of property (Art. 68b DEBA).
 
-Chapter 2:
+Chapter 2
 
 Procedure and Decision
 
@@ -4552,7 +4547,7 @@ unless the law provides otherwise.
 cancelled or modified ex officio or on request, provided this does not conflict with
 the law or the principle of legal certainty.
 
-Chapter 3:
+Chapter 3
 
 Clear Cases
 
@@ -4572,7 +4567,7 @@ the legal situation is clear.
 
 consider the case.
 
-Chapter 4:
+Chapter 4
 
 Court Injunction
 
@@ -4613,8 +4608,8 @@ property. The opposition needs no statement of grounds.
 
 to validate the injunction, an action must be filed in court.
 
-Chapter 5:
-Section 1:
+Chapter 5
+Section 1
 
 Interim Measures and Protective Letter
 Interim Measures
@@ -4737,11 +4732,9 @@ Art. 268
 
 Modification and revocation
 
-1 The
+1 The interim measures may be modified or revoked if the circumstances have
 
-interim measures may be modified or revoked if the circumstances have
 changed or if the measures have proven unjustified.
-
 2 The measures become automatically ineffective when the decision on the merits
 
 comes into force. The court may order their continuation if it serves the enforcement
@@ -4771,7 +4764,7 @@ c.
 the provisions of the Patents Act of 25 June 195468 on the action relating to
 the granting of a licence.
 
-Section 2:
+Section 2
 
 Protective Letter
 
@@ -4786,8 +4779,8 @@ filing a protective letter.70
 initiates the relevant proceedings.
 3 The protective letter becomes ineffective six months after it is filed.
 
-Title 6:
-Chapter 1:
+Title 6
+Chapter 1
 
 Special Proceedings in Marital Law
 Summary Proceedings
@@ -4880,8 +4873,8 @@ submissions indicate that the facts are clear or undisputed.
 illness or age or for other good cause.
 3 The court shall attempt to find an agreement between the parties.
 
-Chapter 2:
-Section 1:
+Chapter 2
+Section 1
 
 Divorce Proceedings
 General Provisions
@@ -4921,11 +4914,9 @@ Art. 277
 
 Establishment of facts
 
-1 The
+1 The principle of production of evidence applies in proceedings concerning the
 
-principle of production of evidence applies in proceedings concerning the
 dissolution of the marital property regime and post-marital maintenance.
-
 2 If the court establishes that physical records required to decide the financial conse-
 
 quences of the divorce are missing, it shall order the parties to produce such documents.
@@ -5079,12 +5070,11 @@ Civil Procedure Code
 
 272
 
-3 The
+3 The provisions on the divorce action apply by analogy to the proceedings for
 
-provisions on the divorce action apply by analogy to the proceedings for
 contentious modifications.
 
-Section 2:
+Section 2
 
 Divorce at Joint Request
 
@@ -5177,7 +5167,7 @@ Appellate remedies
 
 The divorce may only be contested by appeal on the grounds of lack of intent.
 
-Section 3:
+Section 3
 
 Action for Divorce
 
@@ -5267,7 +5257,7 @@ Amendment of the action
 A divorce action may be changed to a separation action at any time prior to the court
 beginning its deliberations on the decision.
 
-Section 4:
+Section 4
 
 Actions for Annulment and Separation
 
@@ -5279,8 +5269,8 @@ by the provisions on actions for divorce.
 
 prior to the court beginning deliberations on the decision.
 
-Title 7:
-Chapter 1:
+Title 7
+Chapter 1
 
 Proceedings relating to Children in Family Law Matters
 General Provisions
@@ -5301,7 +5291,7 @@ nity provided such tests not pose a danger to their health. The provisions conce
 the parties' and third parties' right to refuse are not applicable.
 3 The court decides without being bound by the requests of the parties.
 
-Chapter 2:
+Chapter 2
 
 Proceedings in Marital law
 
@@ -5405,7 +5395,7 @@ to the welfare agent, if any, to the extent the decision concerns the allocation
 of custody or care or important questions of personal relations or measures
 for the protection of the child.
 
-Chapter 3:
+Chapter 3
 
 Summary Procedure
 
@@ -5429,11 +5419,10 @@ c.
 notice to debtors and the provision of security for child support outside proceedings on the parents' maintenance obligations (Art. 291 and 292 CC).
 
 2 The provisions of the Federal Act of 21 December 200784 on International Child
-
 Abduction and the Hague Conventions on the Protection of Children and Adults are
 reserved.
 
-Chapter 4:
+Chapter 4
 
 Maintenance and Paternity Actions
 
@@ -5482,8 +5471,8 @@ The court that has jurisdiction to decide the paternity action shall also decide
 deposit, the advance payment, the disbursement of deposited amounts and the refund
 of advances.
 
-Title 8:
-Chapter 1:
+Title 8
+Chapter 1
 
 Proceedings relating to Same-Sex Partnerships
 Summary Procedure
@@ -5537,7 +5526,7 @@ Procedure
 
 Articles 272 and 273 apply by analogy to the procedure.
 
-Chapter 2:
+Chapter 2
 
 Dissolution and Annulment of Same-Sex Partnerships
 
@@ -5553,9 +5542,9 @@ Civil Procedure Code
 
 272
 
-Title 9:
-Chapter 1:
-Section 1:
+Title 9
+Chapter 1
+Section 1
 
 Appellate Remedies
 Appeal
@@ -5632,7 +5621,7 @@ BBl 2009 1777).
 
 Administration of Civil Justice
 
-Section 2:
+Section 2
 
 Appeals, Answers to the Appeal and Cross Appeals
 
@@ -5683,7 +5672,7 @@ Summary proceedings
 appeal and the answer to appeal is in each case 10 days.
 2 A cross appeal is not admissible.
 
-Section 3:
+Section 3
 
 Effects and Procedure of an Appeal
 
@@ -5779,7 +5768,7 @@ statement of grounds.
 
 instance.
 
-Chapter 2:
+Chapter 2
 
 Objections
 
@@ -5792,19 +5781,20 @@ a.
 
 final and interim decisions and decisions on interim measures of first instance that are not subject to appeal;
 
+b.
+
+other decisions and procedural rulings of first instance:
+1. in the cases provided by the law,
 75
 
 272
 
 Administration of Civil Justice
 
-b.
-
-other decisions and procedural rulings of first instance:
-1. in the cases provided by the law,
-2. if they threaten to cause not easily reparable harm;
-
+2.
 c.
+
+if they threaten to cause not easily reparable harm;
 
 undue delay by the court.
 
@@ -5830,6 +5820,7 @@ Filing an objection
 appellate court within 30 days of service of a decision and grounds therefor or of the
 subsequent service of the statement of the grounds (Art. 239).
 2 If the objection is against a decision taken in summary proceedings or against a
+
 procedural ruling, it must be filed within 10 days unless the law provides otherwise.
 3 The contested decision or procedural ruling must be enclosed if it has been served
 
@@ -5867,18 +5858,18 @@ decision.
 2 The appellate court may suspend the enforceability of the contested decision. If
 
 necessary, it shall order protective measures or the provision of security.
+Art. 326
+
+New applications, new facts and new evidence
+
+1 New applications, new allegations of fact and new evidence are not admissible.
 
 76
 
 Civil Procedure Code
 
-Art. 326
-
 272
 
-New applications, new facts and new evidence
-
-1 New applications, new allegations of fact and new evidence are not admissible.
 2 Special provisions of law are reserved.
 
 Art. 327
@@ -5920,7 +5911,7 @@ under Article 271 paragraph 1 number 6 DEBA91, are reserved.
 
 erned by Article 43 paragraph 5 of the Convention.
 
-Chapter 3:
+Chapter 3
 
 Review
 
@@ -5937,6 +5928,17 @@ decision if:
 90
 91
 
+a.
+
+the party subsequently discovers significant facts or decisive evidence that
+could not have been submitted in the earlier proceedings, excluding facts
+and evidence that arose after the decision;
+
+b.
+
+criminal proceedings have established that the decision was influenced to the
+detriment of the party concerned by a felony or misdemeanour, even if no
+
 Inserted by Art. 3 No 1 of the Federal Decree of 11 Dec. 2009 (Approval and Implementation of the Lugano Convention), in force since 1 Jan. 2011 (AS 2010 5601;
 BBl 2009 1777).
 SR 0.275.12
@@ -5948,19 +5950,8 @@ SR 281.1
 
 Administration of Civil Justice
 
-a.
-
-the party subsequently discovers significant facts or decisive evidence that
-could not have been submitted in the earlier proceedings, excluding facts
-and evidence that arose after the decision;
-
-b.
-
-criminal proceedings have established that the decision was influenced to the
-detriment of the party concerned by a felony or misdemeanour, even if no
 one has been convicted by the criminal court; if criminal proceedings are not
 possible, proof may be provided in some other manner;
-
 c.
 
 it is claimed that the acceptance, withdrawal or settlement of the claim is invalid.
@@ -5986,11 +5977,9 @@ Art. 329
 
 Deadlines and form
 
-1 An
+1 An application for a review must be filed in writing with a statement of the
 
-application for a review must be filed in writing with a statement of the
 grounds within 90 days of the discovery of the grounds for review.
-
 2 The right to request a review expires 10 years after the decision comes into force,
 
 except in cases under Article 328 paragraph 1 letter b.
@@ -6015,18 +6004,7 @@ Art. 332
 Decision on the review application
 
 The decision on the application for review may be challenged by way of objection.
-
-92
-
-78
-
-SR 0.101
-
-Civil Procedure Code
-
 Art. 333
-
-272
 
 New decision on the merits
 
@@ -6036,11 +6014,22 @@ make a new one.
 2 In the new decision, the court shall also decide on the costs of the earlier proceed-
 
 ings.
+
+92
+
+78
+
+SR 0.101
+
+Civil Procedure Code
+
+272
+
 3 It shall give notice of its decision to the parties together with a written statement of
 
 grounds.
 
-Chapter 4:
+Chapter 4
 
 Explanation and Rectification
 
@@ -6058,8 +6047,8 @@ comment when correcting typographical or arithmetical errors.
 objection.
 4 Notice of the explained or rectified decision shall be given to the parties.
 
-Title 10:
-Chapter 1:
+Title 10
+Chapter 1
 
 Enforcement
 Enforcement of Decisions
@@ -6084,11 +6073,20 @@ Enforceability
 
 a.
 
+it is legally binding and the court has not suspended its enforcement (Art.
+325 para. 2 and 331 para. 2); or
+
+b.
+
+it is not yet legally binding, but its early enforcement has been authorised.
+
+2 The court that has made the decision on enforceability shall certify the enforceabil-
+
+ity of the decision on request.
+
 93
 94
 
-it is legally binding and the court has not suspended its enforcement (Art.
-325 para. 2 and 331 para. 2); or
 SR 281.1
 SR 291
 
@@ -6098,13 +6096,6 @@ SR 291
 
 Administration of Civil Justice
 
-b.
-
-it is not yet legally binding, but its early enforcement has been authorised.
-
-2 The court that has made the decision on enforceability shall certify the enforceabil-
-
-ity of the decision on request.
 Art. 337
 
 Direct enforcement
@@ -6122,9 +6113,8 @@ Request for enforcement
 1 If the decision may not be directly enforced, a request for enforcement must be
 
 submitted to the enforcement court.
-2 The
+2 The applicant must establish that the requirements for enforcement apply and
 
-applicant must establish that the requirements for enforcement apply and
 produce the necessary physical records.
 Art. 339
 
@@ -6166,6 +6156,7 @@ ments.
 enforcement of the decision have occurred since notice thereof was given, such as
 extinction, deferment, prescription or forfeiture of the right to due performance.
 Extinction and deferment must be proven by physical records.
+
 95
 
 80
@@ -6263,7 +6254,7 @@ Appellate remedy for third parties
 
 Third parties may contest enforcement decisions by filing an objection if the decision affects their rights.
 
-Chapter 2:
+Chapter 2
 
 Enforcement of Official Records
 
@@ -6344,9 +6335,8 @@ Civil Procedure Code
 272
 
 copy of the record, setting a deadline of 20 days for performance. The obligor receives a copy of the notification.
-2 If performance is not rendered within the deadline, the obligor may submit a re-
+2 If performance is not rendered within the deadline, the obligor may submit a request for enforcement to the enforcement court.
 
-quest for enforcement to the enforcement court.
 Art. 351
 
 Proceedings before the enforcement court
@@ -6365,8 +6355,8 @@ Judicial review
 The judicial review of the performance due is reserved in every case. In particular
 the obligee may at any time file a claim for a declaratory judgment that the obligation does not or no longer exists or that it has been suspended.
 
-Part 3:
-Title 1:
+Part 3
+Title 1
 
 Arbitration
 General Provisions
@@ -6445,7 +6435,7 @@ c.
 
 supporting the arbitral tribunal in all its procedural acts.
 
-Title 2:
+Title 2
 
 Arbitration Agreement
 
@@ -6482,7 +6472,7 @@ raised prior to any defence on the merits.
 
 Civil Procedure Code
 
-Title 3:
+Title 3
 
 Constitution of the Arbitral Tribunal
 
@@ -6504,14 +6494,13 @@ Appointment by the parties
 
 1 The members of the arbitral tribunal shall be appointed as agreed by the parties.
 2 In the absence of any agreement, each party shall appoint the same number of
-
 arbitrators; the arbitrators shall then unanimously elect another person as chairperson.
 3 If an arbitrator is designated by his or her function, the holder of that function who
 
 accepts the mandate is deemed to be appointed.
-4 In matters relating to the tenancy and lease of residential property, only the concili-
+4 In matters relating to the tenancy and lease of residential property, only the concil-
 
-ation authority may be appointed as arbitral tribunal.
+iation authority may be appointed as arbitral tribunal.
 Art. 362
 
 Appointment by the ordinary court
@@ -6592,7 +6581,7 @@ b.
 at the request of a party or of the arbitral tribunal: by the ordinary court with
 jurisdiction under Article 356 paragraph 2.
 
-Title 4:
+Title 4
 
 Challenge, Removal and Replacement of Arbitrators
 
@@ -6630,7 +6619,6 @@ Challenging the arbitral tribunal
 predominant influence on the appointment of its members. Notice of the challenge
 must be given to the arbitral tribunal and the opposing party immediately.
 2 The new arbitral tribunal is constituted according to the procedure specified in
-
 Articles 361 and 362.
 
 86
@@ -6648,7 +6636,6 @@ Challenge procedure
 
 1 The parties may freely agree on the challenge procedure.
 2 If no procedure has been agreed, the challenge must be submitted in writing with a
-
 statement of the grounds to the challenged arbitrator within 30 days of the challenging party becoming aware of the ground for challenge; notice of the request must be
 given to the other arbitrators within the same deadline.
 3 If
@@ -6685,17 +6672,16 @@ Replacement of an arbitrator
 1 If an arbitrator must be replaced, the same procedure as for appointment applies,
 
 unless the parties agree or have agreed otherwise.
-2 If replacement cannot be effected in this way, the new arbitrator shall be nominated
+2 If replacement cannot be effected in this way, the new arbitrator shall be nominat-
 
-by the ordinary court that has jurisdiction under Article 356 paragraph 2 unless the
-arbitration agreement excludes this possibility or becomes ineffective on the retirement of an arbitrator.
+ed by the ordinary court that has jurisdiction under Article 356 paragraph 2 unless
+the arbitration agreement excludes this possibility or becomes ineffective on the
+retirement of an arbitrator.
 3 In the absence of an agreement between the parties, the newly constituted arbitral
 
 tribunal shall decide on the extent to which procedural acts in which the replaced
 arbitrator has participated must repeated.
-4 The deadline within which the arbitral tribunal must issue its award is not suspend-
-
-ed during the replacement procedure.
+4 The deadline within which the arbitral tribunal must issue its award is not suspended during the replacement procedure.
 
 87
 
@@ -6703,7 +6689,7 @@ ed during the replacement procedure.
 
 Administration of Civil Justice
 
-Title 5:
+Title 5
 
 Arbitration Proceedings
 
@@ -6772,10 +6758,9 @@ the evidence.
 tribunal, the tribunal or a party may apply to the ordinary court for it to issue the
 necessary orders; if the application is made by a party, it requires the consent of the
 arbitral tribunal.
-3 The arbitral tribunal or the ordinary court may make the interim measures condi-
-
-tional on the payment of security if it is anticipated that the measures may cause
+3 The arbitral tribunal or the ordinary court may make the interim measures conditional on the payment of security if it is anticipated that the measures may cause
 harm to the other party.
+
 88
 
 Civil Procedure Code
@@ -6797,6 +6782,7 @@ Taking of evidence and participation of the ordinary court
 
 1 The arbitral tribunal takes the evidence itself.
 2 If the taking of evidence or any other procedural act requires the assistance of the
+
 official authorities, the arbitral tribunal may request the participation of the ordinary
 court that has jurisdiction under Article 356 paragraph 2. With the consent of the
 arbitral tribunal, the same may also be requested by a party.
@@ -6867,7 +6853,7 @@ Legal aid
 
 Legal aid is excluded.
 
-Title 6:
+Title 6
 
 Arbitral Award
 
@@ -7003,8 +6989,8 @@ is prejudiced by the outcome of this procedure, he or she shall be given a new d
 
 Administration of Civil Justice
 
-Title 7:
-Chapter 1:
+Title 7
+Chapter 1
 
 Appellate Remedies
 Objections
@@ -7113,7 +7099,7 @@ depend on them.
 
 are obviously excessive, the appellate court may itself decide on them.
 
-Chapter 2:
+Chapter 2
 
 Review
 
@@ -7188,8 +7174,8 @@ Remit to the arbitral tribunal
 remit the case to the arbitral tribunal for a new decision.
 2 If the arbitral tribunal is no longer complete, Article 371 applies.
 
-Part 4:
-Title 1:
+Part 4
+Title 1
 
 Final Provisions
 Implementation
@@ -7209,12 +7195,12 @@ Art. 401
 
 Pilot projects
 
-1vThe cantons may carry out pilot projects with the consent of the Federal Council.
+1 The cantons may carry out pilot projects with the consent of the Federal Council.
 2 The Federal Council may delegate competence for the approval of such projects to
 
 the Federal Office of Justice.
 
-Title 2:
+Title 2
 
 Amendment of Legislation
 
@@ -7237,8 +7223,8 @@ Coordination provisions
 The coordination of this Code with provisions of other enactments is dealt with in
 Annex 2.
 
-Title 3:
-Chapter 1:
+Title 3
+Chapter 1
 
 Transitional Provisions
 Transitional Provisions of 19 December 2008104
@@ -7251,9 +7237,9 @@ Continued application of the previous law
 
 previous procedural law until the close of the proceedings before the respective
 instance.
-2 Territorial jurisdiction is governed by the new law. However, jurisdiction conferred
+2 Territorial jurisdiction is governed by the new law. However, jurisdiction con-
 
-under the previous law continues.
+ferred under the previous law continues.
 Art. 405
 
 Appellate remedies
@@ -7282,8 +7268,10 @@ Code is governed by the law that favours the agreement.
 governed by the previous law. The parties may, however, agree on the application of
 the new law.
 3 Appellate remedies are governed by the law in force when notice of the arbitral
+
 award is given to the parties.
 4 Judicial proceedings under Article 356 that are pending on the commencement of
+
 this Code are governed by the previous law.
 
 104
@@ -7297,14 +7285,14 @@ force since 1 May 2013 (AS 2013 851; BBl 2012 5707 5719).
 
 Administration of Civil Justice
 
-Chapter 2:105
+Chapter 2105
 Transitional Provision to the Amendment of 28 September 2012
 Art. 407a
 In proceedings that are pending when the Amendment of 28 September 2012 to this
 Code comes into force, the new law applies to procedural acts from the date on
 which the Amendment comes into force
 
-Title 4:
+Title 4
 
 Referendum and Commencement
 
@@ -7329,7 +7317,6 @@ Annex 1
 (Art. 402)
 
 Repeal and Amendment of Current Legislation
-
 I. Repeal of current legislation
 The Civil Jurisdiction Act of 24 March 2000107 is repealed.
 
@@ -7353,7 +7340,6 @@ Annex 2
 (Art. 403)
 
 Coordination Provisions
-
 1. Coordination of the Civil Procedure Code with the new
 Nuclear Energy Public Liability Act
 Irrespective of whether the Nuclear Energy Public Liability Act of 13 June 2008109
@@ -7458,14 +7444,15 @@ SR 210; BBl 2009 141
 Administration of Civil Justice
 
 Table of Contents
-Part 1: General Provisions
-Title 1: Subject Matter and Scope of Application
+Part 1 General Provisions
+Title 1 Subject Matter and Scope of Application
 Subject matter ................................................................................ Art. 1
 International matters ...................................................................... Art. 2
 Organisation of the courts and the conciliation authorities ........... Art. 3
 
-Title 2: Jurisdiction of the Courts and Recusal
-Chapter 1: Material Jurisdiction and Functional Jurisdiction
+Title 2 Jurisdiction of the Courts and Recusal
+Chapter 1 Material Jurisdiction and Functional
+Jurisdiction
 Principles ....................................................................................... Art. 4
 Court of sole cantonal instance ...................................................... Art. 5
 Commercial Court ......................................................................... Art. 6
@@ -7473,8 +7460,8 @@ Disputes concerning insurance supplementary to social
 health insurance ............................................................................. Art. 7
 Direct action before the higher court ............................................. Art. 8
 
-Chapter 2: Territorial Jurisdiction
-Section 1: General Provisions
+Chapter 2 Territorial Jurisdiction
+Section 1 General Provisions
 Mandatory jurisdiction................................................................... Art. 9
 Domicile and registered office..................................................... Art. 10
 Residence ..................................................................................... Art. 11
@@ -7487,12 +7474,12 @@ Agreement on jurisdiction ......................................................
 Acceptance by appearance ........................................................... Art. 18
 Non-contentious matters .............................................................. Art. 19
 
-Section 2: Law of Persons
+Section 2 Law of Persons
 Protection of personal privacy and data protection ..................... Art. 20
 Declaration of death and declaration of presumed death............. Art. 21
 Modification of the civil register ................................................. Art. 22
 
-Section 3: Family Law
+Section 3 Family Law
 Applications and actions based on marital law............................ Art. 23
 Applications and actions in registered partnership matters ......... Art. 24
 100
@@ -7505,39 +7492,40 @@ Actions relating to parent-child relationships...............................Art
 Actions for maintenance and assistance .......................................Art. 26
 Claims of the unmarried mother ...................................................Art. 27
 
-Section 4: Law of Succession
+Section 4 Law of Succession
 ......................................................................................................Art. 28
 
-Section 5: Property Law
+Section 5 Property Law
 Immovable property .....................................................................Art. 29
 Chattels .........................................................................................Art. 30
 
-Section 6: Actions in Contract
+Section 6 Actions in Contract
 Principle ........................................................................................Art. 31
 Consumer contracts ......................................................................Art. 32
 Tenancy and lease of immovable property ...................................Art. 33
 Employment Law .........................................................................Art. 34
 Waiver of statutory jurisdiction ....................................................Art. 35
 
-Section 7: Actions in Tort
+Section 7 Actions in Tort
 Principle ........................................................................................Art. 36
 Damages for unjustified interim measures ...................................Art. 37
 Motor vehicle and bicycle accidents ............................................Art. 38
 Incidental civil claim ....................................................................Art. 39
 
-Section 8: Commercial Law
+Section 8 Commercial Law
 Company law ................................................................................Art. 40
 Actions for the suspension of voting rights ..................................Art. 41
 Mergers, demergers, transformations, transfers of assets
 and liabilities ................................................................................Art. 42
-Cancellation of securities and insurance policies, injunction against payment .....................................................................Art. 43
+Cancellation of securities and insurance policies,
+injunction against payment ...........................................................Art. 43
 Bonds ............................................................................................Art. 44
 Collective investment schemes.....................................................Art. 45
 
-Section 9: Debt Enforcement and Bankruptcy Law
+Section 9 Debt Enforcement and Bankruptcy Law
 ......................................................................................................Art. 46
 
-Chapter 3: Recusal
+Chapter 3 Recusal
 Grounds for recusal ......................................................................Art. 47
 Duty to provide information .........................................................Art. 48
 Application for recusal .................................................................Art. 49
@@ -7550,40 +7538,43 @@ Consequences of violating the regulations on recusal ..................Art. 51
 
 Administration of Civil Justice
 
-Title 3: Procedural Principles and Procedural
+Title 3 Procedural Principles and Procedural
 Requirements
-Chapter 1: Procedural Principles
+Chapter 1 Procedural Principles
 Acting in good faith ..................................................................... Art. 52
 Right to be heard .......................................................................... Art. 53
 Publicity ....................................................................................... Art. 54
-Principles of production of evidence and of ex-officio investigation .................................................................................... Art. 55
+Principles of production of evidence and of ex-officio
+investigation ................................................................................. Art. 55
 Court's duty to enquire ................................................................. Art. 56
 Ex-officio application of the law ................................................. Art. 57
 Principles of non ultra petita and ex-officio assessment ............. Art. 58
 
-Chapter 2: Procedural Requirements
+Chapter 2 Procedural Requirements
 Principle ....................................................................................... Art. 59
-Verification of compliance with the procedural requirements ............................................................................................ Art. 60
+Verification of compliance with the procedural
+requirements ................................................................................ Art. 60
 Arbitration agreement .................................................................. Art. 61
 
-Title 4: Pendency and Effects of Withdrawal of the
+Title 4 Pendency and Effects of Withdrawal of the
 Action
 Start of pendency ......................................................................... Art. 62
-Pendency where the court has no jurisdiction or the procedure is incorrect ........................................................................... Art. 63
+Pendency where the court has no jurisdiction or the
+procedure is incorrect .................................................................. Art. 63
 Effects of pendency ..................................................................... Art. 64
 Effects of withdrawal ................................................................... Art. 65
 
-Title 5: Parties and Participation of Third Parties
-Chapter 1: Capacity to be a Party and Capacity to take
+Title 5 Parties and Participation of Third Parties
+Chapter 1 Capacity to be a Party and Capacity to take
 Legal Action
 Capacity to be a party .................................................................. Art. 66
 Capacity to take legal action ........................................................ Art. 67
 
-Chapter 2: Representation of the Parties
+Chapter 2 Representation of the Parties
 Representation by agreement ....................................................... Art. 68
 Inability to appear ........................................................................ Art. 69
 
-Chapter 3: Joinder of Parties
+Chapter 3 Joinder of Parties
 Mandatory joinder ....................................................................... Art. 70
 Voluntary joinder ......................................................................... Art. 71
 Joint representation ...................................................................... Art. 72
@@ -7594,30 +7585,30 @@ Civil Procedure Code
 
 272
 
-Chapter 4: Third Party Intervention
-Section 1: Principal Intervention
+Chapter 4 Third Party Intervention
+Section 1 Principal Intervention
 ......................................................................................................Art. 73
 
-Section 2: Accessory Intervention
+Section 2 Accessory Intervention
 Principle ........................................................................................Art. 74
 Application ...................................................................................Art. 75
 Rights of the Intervenor ................................................................Art. 76
 Effect of intervention ....................................................................Art. 77
 
-Chapter 5: Third Party Notice
-Section 1: Third Party Notice
+Chapter 5 Third Party Notice
+Section 1 Third Party Notice
 Principles ......................................................................................Art. 78
 Standing of the third party ............................................................Art. 79
 Effects of notice ............................................................................Art. 80
 
-Section 2: Third Party Action
+Section 2 Third Party Action
 Principles ......................................................................................Art. 81
 Procedure ......................................................................................Art. 82
 
-Chapter 6: Substitution of a Party
+Chapter 6 Substitution of a Party
 ....................................................................................................Art. 83
 
-Title 6: Actions
+Title 6 Actions
 Action for performance ................................................................Art. 84
 Action for an unquantified debt ....................................................Art. 85
 Partial action .................................................................................Art. 86
@@ -7626,14 +7617,14 @@ Action for a declaratory judgment ..............................................
 Group action .................................................................................Art. 89
 Combination of actions.................................................................Art. 90
 
-Title 7: Value in Dispute
+Title 7 Value in Dispute
 Principle ........................................................................................Art. 91
 Recurring usage or services ..........................................................Art. 92
 Joinder of parties and joinder of actions.......................................Art. 93
 Counterclaim ................................................................................Art. 94
 
-Title 8: Costs and Legal Aid
-Chapter 1: Procedural Costs
+Title 8 Costs and Legal Aid
+Chapter 1 Procedural Costs
 Definitions ....................................................................................Art. 95
 Tariffs ...........................................................................................Art. 96
 103
@@ -7650,7 +7641,7 @@ Provision of advance and security ............................................. 
 Advance for taking of evidence ................................................. Art. 102
 Appellate remedy ....................................................................... Art. 103
 
-Chapter 2: Allocation and Settlement of Procedural Costs
+Chapter 2 Allocation and Settlement of Procedural Costs
 Decision on costs ....................................................................... Art. 104
 Determination and allocation of costs ....................................... Art. 105
 General principles of allocation ................................................. Art. 106
@@ -7661,13 +7652,13 @@ Appellate remedy ...............................................................
 Recovery of costs ....................................................................... Art. 111
 Deferment, waiver, prescription and interest ............................. Art. 112
 
-Chapter 3: Special Provisions on Costs
+Chapter 3 Special Provisions on Costs
 Conciliation proceedings ........................................................... Art. 113
 Litigation proceedings ............................................................... Art. 114
 Obligation to bear costs ............................................................. Art. 115
 Exemption under cantonal law .................................................. Art. 116
 
-Chapter 4: Legal Aid
+Chapter 4 Legal Aid
 Entitlement ................................................................................. Art. 117
 Extent ......................................................................................... Art. 118
 Application and procedure ......................................................... Art. 119
@@ -7676,9 +7667,9 @@ Appellate remedy ...............................................................
 Recovery of costs ....................................................................... Art. 122
 Reimbursement .......................................................................... Art. 123
 
-Title 9: Director of Proceedings, Procedural Acts and
+Title 9 Director of Proceedings, Procedural Acts and
 Deadlines
-Chapter 1: Director of proceedings
+Chapter 1 Director of proceedings
 Principles ................................................................................... Art. 124
 Simplification of proceedings .................................................... Art. 125
 Suspension of proceedings ........................................................ Art. 126
@@ -7691,21 +7682,21 @@ Civil Procedure Code
 
 Procedural discipline and vexatious conduct .............................Art. 128
 
-Chapter 2: Forms of Procedural Acts
-Section 1: Language of the Proceedings
+Chapter 2 Forms of Procedural Acts
+Section 1 Language of the Proceedings
 ....................................................................................................Art. 129
 
-Section 2: Party Submissions
+Section 2 Party Submissions
 Form ...........................................................................................Art. 130
 Number of copies .......................................................................Art. 131
 Defective, querulous and abusive submissions ..........................Art. 132
 
-Section 3: Summons
+Section 3 Summons
 Content .......................................................................................Art. 133
 Timing ........................................................................................Art. 134
 Postponement of appearance ......................................................Art. 135
 
-Section 4: Service of Process
+Section 4 Service of Process
 Documents to be served..............................................................Art. 136
 Service to a representative ..........................................................Art. 137
 Form ...........................................................................................Art. 138
@@ -7713,21 +7704,21 @@ Electronic service .............................................................
 Domicile for service ...................................................................Art. 140
 Public notice ...............................................................................Art. 141
 
-Chapter 3: Limitation Periods, Default and Restitution
-Section 1: Limitation Periods
+Chapter 3 Limitation Periods, Default and Restitution
+Section 1 Limitation Periods
 Computation ...............................................................................Art. 142
 Compliance .................................................................................Art. 143
 Extension ....................................................................................Art. 144
 Suspension of limitation periods ................................................Art. 145
 Effects of suspension ..................................................................Art. 146
 
-Section 2: Default and Restitution
+Section 2 Default and Restitution
 Default and consequences of default ..........................................Art. 147
 Restitution...................................................................................Art. 148
 Restitution procedure..................................................................Art. 149
 
-Title 10: Evidence
-Chapter 1: General Provisions
+Title 10 Evidence
+Chapter 1 General Provisions
 Subject of evidence.....................................................................Art. 150
 Known facts ................................................................................Art. 151
 Right to evidence ........................................................................Art. 152
@@ -7746,26 +7737,26 @@ Free assessment of evidence ....................................................
 Precautionary taking of evidence............................................... Art. 158
 Management bodies of a legal entity ......................................... Art. 159
 
-Chapter 2: Duty to Cooperate and Right to Refuse
-Section 1: General Provisions
+Chapter 2 Duty to Cooperate and Right to Refuse
+Section 1 General Provisions
 Duty to cooperate ....................................................................... Art. 160
 Advice ........................................................................................ Art. 161
 Justified refusal to cooperate ..................................................... Art. 162
 
-Section 2: The Parties' Right to Refuse
+Section 2 The Parties' Right to Refuse
 Right to refuse............................................................................ Art. 163
 Unjustified refusal ..................................................................... Art. 164
 
-Section 3: Third Parties' Right to Refuse
+Section 3 Third Parties' Right to Refuse
 Absolute right to refuse ............................................................. Art. 165
 Limited right to refuse ............................................................... Art. 166
 Unjustified refusal ..................................................................... Art. 167
 
-Chapter 3: Evidence
-Section 1: Admissible Evidence
+Chapter 3 Evidence
+Section 1 Admissible Evidence
 ................................................................................................... Art. 168
 
-Section 2: Testimony
+Section 2 Testimony
 Subject matter ............................................................................ Art. 169
 Summons ................................................................................... Art. 170
 Form of statement ...................................................................... Art. 171
@@ -7775,7 +7766,7 @@ Confrontation ..................................................................
 Testimony of an expert witness ................................................. Art. 175
 Transcript ................................................................................... Art. 176
 
-Section 3: Physical Records
+Section 3 Physical Records
 Definition ................................................................................... Art. 177
 Authenticity ............................................................................... Art. 178
 Evidentiary force of public registers and official records ......... Art. 179
@@ -7786,11 +7777,11 @@ Civil Procedure Code
 
 272
 
-Section 4: Inspection
+Section 4 Inspection
 Procedure ....................................................................................Art. 181
 Record.........................................................................................Art. 182
 
-Section 5: Expert Opinion
+Section 5 Expert Opinion
 Principles ....................................................................................Art. 183
 Rights and obligations of the expert ...........................................Art. 184
 Mandate ......................................................................................Art. 185
@@ -7799,23 +7790,23 @@ Submission of the opinion ......................................................
 Default and inadequate performance ..........................................Art. 188
 Arbitrator's opinion .....................................................................Art. 189
 
-Section 6: Written Information
+Section 6 Written Information
 ....................................................................................................Art. 190
 
-Section 7: Examination of the Parties and Giving
+Section 7 Examination of the Parties and Giving
 Evidence
 Examination of the parties ..........................................................Art. 191
 Giving evidence ..........................................................................Art. 192
 Record.........................................................................................Art. 193
 
-Title 11: Mutual Assistance between Swiss Courts
+Title 11 Mutual Assistance between Swiss Courts
 Principle ......................................................................................Art. 194
 Procedural acts in another canton ...............................................Art. 195
 Mutual assistance........................................................................Art. 196
 
-Part 2: Special Provisions
-Title 1: Attempt at Conciliation
-Chapter 1: Scope of Application and Conciliation
+Part 2 Special Provisions
+Title 1 Attempt at Conciliation
+Chapter 1 Scope of Application and Conciliation
 Authority
 Principle ......................................................................................Art. 197
 Exceptions ..................................................................................Art. 198
@@ -7823,7 +7814,7 @@ Waiver of conciliation .........................................................
 Joint conciliation authorities.......................................................Art. 200
 Tasks of the conciliation authority .............................................Art. 201
 
-Chapter 2: Conciliation Proceedings
+Chapter 2 Conciliation Proceedings
 Initiation .....................................................................................Art. 202
 Hearing .......................................................................................Art. 203
 Personal appearance ...................................................................Art. 204
@@ -7838,16 +7829,16 @@ Confidentiality of proceedings .................................................
 Default ....................................................................................... Art. 206
 Costs of conciliation proceedings .............................................. Art. 207
 
-Chapter 3: Agreement and Authorisation to Proceed
+Chapter 3 Agreement and Authorisation to Proceed
 Agreement between the parties .................................................. Art. 208
 Authorisation to proceed............................................................ Art. 209
 
-Chapter 4: Proposed Judgment and Decision
+Chapter 4 Proposed Judgment and Decision
 Proposed judgment .................................................................... Art. 210
 Effects ........................................................................................ Art. 211
 Decision ..................................................................................... Art. 212
 
-Title 2: Mediation
+Title 2 Mediation
 Mediation instead of conciliation .............................................. Art. 213
 Mediation during court proceedings .......................................... Art. 214
 Organisation and conduct of mediation ..................................... Art. 215
@@ -7855,11 +7846,11 @@ Relationship with court proceedings ......................................... Ar
 Approval of an agreement ......................................................... Art. 217
 Costs of mediation ..................................................................... Art. 218
 
-Title 3: Ordinary Proceedings
-Chapter 1: Scope of Application
+Title 3 Ordinary Proceedings
+Chapter 1 Scope of Application
 ................................................................................................... Art. 219
 
-Chapter 2: Exchange of Written Submissions and
+Chapter 2 Exchange of Written Submissions and
 Preparation for the Main Hearing
 Initiation ..................................................................................... Art. 220
 Statement of claim ..................................................................... Art. 221
@@ -7870,7 +7861,7 @@ Second exchange of written submissions .................................. Art. 2
 Instruction hearing ..................................................................... Art. 226
 Amendment of the statement of claim ....................................... Art. 227
 
-Chapter 3: Main Hearing
+Chapter 3 Main Hearing
 Opening party submissions ........................................................ Art. 228
 New facts and evidence ............................................................. Art. 229
 Amendment of the statement of claim ....................................... Art. 230
@@ -7885,45 +7876,45 @@ Civil Procedure Code
 Dispensing with the main hearing ..............................................Art. 233
 Failure to attend the main hearing ..............................................Art. 234
 
-Chapter 4: Records
+Chapter 4 Records
 ....................................................................................................Art. 235
 
-Chapter 5: Decision
+Chapter 5 Decision
 Final decision..............................................................................Art. 236
 Interim decision ..........................................................................Art. 237
 Content .......................................................................................Art. 238
 Notice to the parties and statement of grounds ..........................Art. 239
 Notice and publication of the decision .......................................Art. 240
 
-Chapter 6: Close of Proceedings without Decision
+Chapter 6 Close of Proceedings without Decision
 Settlement, acceptance, withdrawal............................................Art. 241
 Proceedings made groundless for other reasons .........................Art. 242
 
-Title 4: Simplified Proceedings
+Title 4 Simplified Proceedings
 Scope of application ...................................................................Art. 243
 Simplified statement of claim .....................................................Art. 244
 Summons to a hearing and statement of defence .......................Art. 245
 Procedural rulings .......................................................................Art. 246
 Establishment of facts.................................................................Art. 247
 
-Title 5: Summary Proceedings
-Chapter 1: Scope of Application
+Title 5 Summary Proceedings
+Chapter 1 Scope of Application
 Principle ......................................................................................Art. 248
 Civil Code ...................................................................................Art. 249
 Code of Obligations ....................................................................Art. 250
 Debt Enforcement and Bankruptcy Act of 11 April 1889 ..........Art. 251
 
-Chapter 2: Procedure and Decision
+Chapter 2 Procedure and Decision
 Application .................................................................................Art. 252
 Answer ........................................................................................Art. 253
 Evidence .....................................................................................Art. 254
 Principle of ex-officio investigation ...........................................Art. 255
 Decision ......................................................................................Art. 256
 
-Chapter 3: Clear Cases
+Chapter 3 Clear Cases
 ....................................................................................................Art. 257
 
-Chapter 4: Court Injunction
+Chapter 4 Court Injunction
 Principle ......................................................................................Art. 258
 109
 
@@ -7934,8 +7925,8 @@ Administration of Civil Justice
 Notice ......................................................................................... Art. 259
 Opposition.................................................................................. Art. 260
 
-Chapter 5: Interim Measures and Protective Letter
-Section 1: Interim Measures
+Chapter 5 Interim Measures and Protective Letter
+Section 1 Interim Measures
 Principle ..................................................................................... Art. 261
 Subject matter ............................................................................ Art. 262
 Measures ordered before the action becomes pending .............. Art. 263
@@ -7946,17 +7937,17 @@ Enforcement ....................................................................
 Modification and revocation ...................................................... Art. 268
 Reservation ................................................................................ Art. 269
 
-Section 2: Protective Letter
+Section 2 Protective Letter
 ................................................................................................... Art. 270
 
-Title 6: Special Proceedings in Marital Law
-Chapter 1: Summary Proceedings
+Title 6 Special Proceedings in Marital Law
+Chapter 1 Summary Proceedings
 Scope of Application ................................................................. Art. 271
 Principle of ex-officio investigation .......................................... Art. 272
 Procedure ................................................................................... Art. 273
 
-Chapter 2: Divorce Proceedings
-Section 1: General Provisions
+Chapter 2 Divorce Proceedings
+Section 1 General Provisions
 Initiation ..................................................................................... Art. 274
 Suspension of the common household ...................................... Art. 275
 Interim measures ........................................................................ Art. 276
@@ -7969,7 +7960,7 @@ Maintenance payments ...........................................................
 Unity of decision........................................................................ Art. 283
 Adjusting the binding effects of divorce ................................... Art. 284
 
-Section 2: Divorce at Joint Request
+Section 2 Divorce at Joint Request
 Submission in the case of comprehensive agreement................ Art. 285
 Submission in the case of partial agreement.............................. Art. 286
 110
@@ -7982,41 +7973,41 @@ Hearing of the parties .........................................................
 Continuation of the proceedings and decision............................Art. 288
 Appellate remedies .....................................................................Art. 289
 
-Section 3: Action for Divorce
+Section 3 Action for Divorce
 Filing the action ..........................................................................Art. 290
 Conciliation hearing ...................................................................Art. 291
 Change to divorce at joint request ..............................................Art. 292
 Amendment of the action ...........................................................Art. 293
 
-Section 4: Actions for Annulment and Separation
+Section 4 Actions for Annulment and Separation
 ....................................................................................................Art. 294
 
-Title 7: Proceedings relating to Children in Family
+Title 7 Proceedings relating to Children in Family
 Law Matters
-Chapter 1: General Provisions
+Chapter 1 General Provisions
 Principle ......................................................................................Art. 295
 Principles of ex-officio investigation and assessment ................Art. 296
 
-Chapter 2: Proceedings in Marital law
+Chapter 2 Proceedings in Marital law
 Hearing of the parents and mediation .........................................Art. 297
 Hearing the child ........................................................................Art. 298
 Appointing a representative for the child ...................................Art. 299
 Competence of the representative...............................................Art. 300
 Notice of the decision .................................................................Art. 301
 
-Chapter 3: Summary Procedure
+Chapter 3 Summary Procedure
 Scope of application ...................................................................Art. 302
 
-Chapter 4: Maintenance and Paternity Actions
+Chapter 4 Maintenance and Paternity Actions
 Interim measures ........................................................................Art. 303
 Jurisdiction .................................................................................Art. 304
 
-Title 8: Proceedings relating to Same-Sex Partnerships
-Chapter 1: Summary Procedure
+Title 8 Proceedings relating to Same-Sex Partnerships
+Chapter 1 Summary Procedure
 Scope of application ...................................................................Art. 305
 Procedure ....................................................................................Art. 306
 
-Chapter 2: Dissolution and Annulment of Same-Sex
+Chapter 2 Dissolution and Annulment of Same-Sex
 Partnerships
 ....................................................................................................Art. 307
 
@@ -8026,28 +8017,28 @@ Partnerships
 
 Administration of Civil Justice
 
-Title 9: Appellate Remedies
-Chapter 1: Appeal
-Section 1: Decisions that may be contested and Grounds
+Title 9 Appellate Remedies
+Chapter 1 Appeal
+Section 1 Decisions that may be contested and Grounds
 for Appeal
 Decisions that may be contested ................................................ Art. 308
 Exceptions.................................................................................. Art. 309
 Grounds for appeal .................................................................... Art. 310
 
-Section 2: Appeals, Answers to the Appeal and Cross
+Section 2 Appeals, Answers to the Appeal and Cross
 Appeals
 Filing of appeal .......................................................................... Art. 311
 Answer to the appeal ................................................................. Art. 312
 Cross appeal ............................................................................... Art. 313
 Summary proceedings ............................................................... Art. 314
 
-Section 3: Effects and Procedure of an Appeal
+Section 3 Effects and Procedure of an Appeal
 Suspensive effect ....................................................................... Art. 315
 Procedure before the appellate court ......................................... Art. 316
 New facts and new evidence; Amendment of claim ................. Art. 317
 Decision ..................................................................................... Art. 318
 
-Chapter 2: Objections
+Chapter 2 Objections
 Object of objection .................................................................... Art. 319
 Grounds for an objection ........................................................... Art. 320
 Filing an objection ..................................................................... Art. 321
@@ -8059,7 +8050,7 @@ New applications, new facts and new evidence......................... Art. 326
 Procedure and decision .............................................................. Art. 327
 Enforcement declaration under the Lugano Convention ......... Art. 327a
 
-Chapter 3: Review
+Chapter 3 Review
 Grounds for review .................................................................... Art. 328
 Deadlines and form .................................................................... Art. 329
 Response by the opposing party ................................................ Art. 330
@@ -8073,18 +8064,19 @@ Civil Procedure Code
 
 272
 
-Chapter 4: Explanation and Rectification
+Chapter 4 Explanation and Rectification
 ....................................................................................................Art. 334
 
-Title 10: Enforcement
-Chapter 1: Enforcement of Decisions
+Title 10 Enforcement
+Chapter 1 Enforcement of Decisions
 Scope of application ...................................................................Art. 335
 Enforceability .............................................................................Art. 336
 Direct enforcement .....................................................................Art. 337
 Request for enforcement.............................................................Art. 338
 Jurisdiction and procedure ..........................................................Art. 339
 Protective measures ....................................................................Art. 340
-Examination of enforceability and hearing the unsuccessful party ......................................................................................Art. 341
+Examination of enforceability and hearing the
+unsuccessful party ......................................................................Art. 341
 Enforcement of conditional performance or performance
 subject to counter-performance ..................................................Art. 342
 Obligation to act, refrain from acting or to tolerate....................Art. 343
@@ -8092,7 +8084,7 @@ Declaration of intent ..........................................................
 Damages and conversion into money .........................................Art. 345
 Appellate remedy for third parties ..............................................Art. 346
 
-Chapter 2: Enforcement of Official Records
+Chapter 2 Enforcement of Official Records
 Enforceability .............................................................................Art. 347
 Exceptions ..................................................................................Art. 348
 Records relating to performance in money.................................Art. 349
@@ -8100,14 +8092,14 @@ Records relating to other forms of performance.........................Art. 350
 Proceedings before the enforcement court .................................Art. 351
 Judicial review ............................................................................Art. 352
 
-Part 3: Arbitration
-Title 1: General Provisions
+Part 3 Arbitration
+Title 1 General Provisions
 Scope of application ...................................................................Art. 353
 Arbitrability ................................................................................Art. 354
 Location of the arbitral tribunal ..................................................Art. 355
 Competent ordinary courts .........................................................Art. 356
 
-Title 2: Arbitration Agreement
+Title 2 Arbitration Agreement
 Arbitration agreement .................................................................Art. 357
 Form ...........................................................................................Art. 358
 Challenging the arbitral tribunal's jurisdiction ...........................Art. 359
@@ -8118,7 +8110,7 @@ Challenging the arbitral tribunal's jurisdiction ...........................Art.
 
 Administration of Civil Justice
 
-Title 3: Constitution of the Arbitral Tribunal
+Title 3 Constitution of the Arbitral Tribunal
 Number of arbitrators ................................................................ Art. 360
 Appointment by the parties ........................................................ Art. 361
 Appointment by the ordinary court............................................ Art. 362
@@ -8127,7 +8119,7 @@ Acceptance of office ...........................................................
 Secretary .................................................................................... Art. 365
 Term of office ............................................................................ Art. 366
 
-Title 4: Challenge, Removal and Replacement of
+Title 4 Challenge, Removal and Replacement of
 Arbitrators
 Rejection of an arbitrator ........................................................... Art. 367
 Challenging the arbitral tribunal ................................................ Art. 368
@@ -8135,7 +8127,7 @@ Challenge procedure ............................................................
 Removal ..................................................................................... Art. 370
 Replacement of an arbitrator ..................................................... Art. 371
 
-Title 5: Arbitration Proceedings
+Title 5 Arbitration Proceedings
 Pendency .................................................................................... Art. 372
 General rules of procedure......................................................... Art. 373
 Interim measures, security and damages ................................... Art. 374
@@ -8147,7 +8139,7 @@ Advance of costs ...............................................................
 Security for party costs .............................................................. Art. 379
 Legal aid .................................................................................... Art. 380
 
-Title 6: Arbitral Award
+Title 6 Arbitral Award
 Applicable law ........................................................................... Art. 381
 Deliberations and decision ......................................................... Art. 382
 Interim and partial awards ......................................................... Art. 383
@@ -8163,8 +8155,8 @@ Civil Procedure Code
 
 272
 
-Title 7: Appellate Remedies
-Chapter 1: Objections
+Title 7 Appellate Remedies
+Chapter 1 Objections
 Objection to the Federal Supreme Court ....................................Art. 389
 Objection to the cantonal court...................................................Art. 390
 Subsidiarity .................................................................................Art. 391
@@ -8173,28 +8165,28 @@ Grounds for objection ..........................................................
 Remit for rectification or amendment ........................................Art. 394
 Decision ......................................................................................Art. 395
 
-Chapter 2: Review
+Chapter 2 Review
 Grounds for review .....................................................................Art. 396
 Deadlines ....................................................................................Art. 397
 Procedure ....................................................................................Art. 398
 Remit to the arbitral tribunal ......................................................Art. 399
 
-Part 4: Final Provisions
-Title 1: Implementation
+Part 4 Final Provisions
+Title 1 Implementation
 Principles ....................................................................................Art. 400
 Pilot projects ...............................................................................Art. 401
 
-Title 2: Amendment of Legislation
+Title 2 Amendment of Legislation
 Repeal and amendment of current legislation ............................Art. 402
 Coordination provisions .............................................................Art. 403
 
-Title 3: Transitional Provisions
+Title 3 Transitional Provisions
 Continued application of the previous law .................................Art. 404
 Appellate remedies .....................................................................Art. 405
 Agreement on jurisdiction ..........................................................Art. 406
 Arbitration ..................................................................................Art. 407
 
-Title 4: Referendum and Commencement
+Title 4 Referendum and Commencement
 ....................................................................................................Art. 408
 
 115

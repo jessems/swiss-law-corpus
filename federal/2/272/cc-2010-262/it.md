@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20140701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Codice di diritto processuale civile svizzero
 272
 
 (Codice di procedura civile, CPC)
-del 19 dicembre 2008 (Stato 1° luglio 2014)
+del 19 dicembre 2008 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 122 capoverso 1 della Costituzione federale1;
@@ -122,39 +122,42 @@ g.
 designazione di un controllore speciale secondo l’articolo 697b del Codice
 delle obbligazioni6 (CO);
 
-h.
-
-controversie secondo la legge del 23 giugno 20067 sugli investimenti collettivi e secondo la legge del 24 marzo 19958 sulle borse.
-
+h.7 controversie secondo la legge del 23 giugno 20068 sugli investimenti collettivi, la legge del 24 marzo 19959 sulle borse e la legge del 19 giugno 201510
+sull’infrastruttura finanziaria.
 2 Questo tribunale è parimenti competente per l’emanazione di provvedimenti caute-
 
 lari prima della pendenza della causa.
-Art. 6
-
-Tribunale commerciale
-
-1 I Cantoni possono attribuire a un tribunale specializzato il giudizio, in istanza
-
-cantonale unica, sul contenzioso commerciale (tribunale commerciale).
 
 4
 5
 6
 7
 8
+9
+10
 
 2
 
 RS 241
 RS 732.44
 RS 220
+Nuovo testo giusta il n. 3 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 RS 951.31
 RS 954.1
+RS 958.1
 
 Codice di procedura civile
 
+Art. 6
+
 272
 
+Tribunale commerciale
+
+1 I Cantoni possono attribuire a un tribunale specializzato il giudizio, in istanza
+
+cantonale unica, sul contenzioso commerciale (tribunale commerciale).
 2 Vi è contenzioso commerciale se:
 
 a.
@@ -194,7 +197,7 @@ complementari all’assicurazione sociale contro le malattie
 
 I Cantoni possono designare un tribunale competente a decidere, in istanza cantonale
 unica, le controversie derivanti da assicurazioni complementari all’assicurazione
-sociale contro le malattie secondo la legge federale del 18 marzo 19949 sull’assicurazione malattie.
+sociale contro le malattie secondo la legge federale del 18 marzo 199411 sull’assicurazione malattie.
 Art. 8
 
 Azione diretta davanti all’autorità giudiziaria superiore
@@ -213,8 +216,7 @@ Foro imperativo
 
 1 Un foro è imperativo soltanto se la legge lo prescrive espressamente.
 2 Le parti non possono derogare a un foro imperativo.
-
-9
+11
 
 RS 832.10
 
@@ -248,7 +250,7 @@ d.
 
 contro un Cantone, a un tribunale del capoluogo cantonale.
 
-2 Il domicilio si determina secondo il Codice civile10 (CC). L’articolo 24 CC non è
+2 Il domicilio si determina secondo il Codice civile12 (CC). L’articolo 24 CC non è
 
 tuttavia applicabile.
 Art. 11
@@ -296,7 +298,7 @@ domanda riconvenzionale se le due sono materialmente connesse.
 
 ragione.
 
-10
+12
 
 4
 
@@ -355,7 +357,7 @@ Protezione della personalità e protezione dei dati
 Per le seguenti azioni e istanze è competente il giudice del domicilio o della sede di
 una delle parti:
 
-11
+13
 
 a.
 
@@ -372,7 +374,7 @@ azioni di protezione del nome e di contestazione del cambiamento di nome;
 d.
 
 azioni e istanze secondo l’articolo 15 della legge federale del 19 giugno
-199211 sulla protezione dei dati.
+199213 sulla protezione dei dati.
 
 RS 235.1
 
@@ -386,7 +388,7 @@ Art. 21
 
 Dichiarazione di morte e di scomparsa
 
-Per le istanze di dichiarazione di morte o di scomparsa (art. 34–38 CC12) è imperativo il foro dell’ultimo domicilio conosciuto della persona scomparsa.
+Per le istanze di dichiarazione di morte o di scomparsa (art. 34–38 CC14) è imperativo il foro dell’ultimo domicilio conosciuto della persona scomparsa.
 Art. 22
 
 Rettificazione dei registri dello stato civile
@@ -430,7 +432,7 @@ Pretese della madre nubile
 
 Per le pretese della madre nubile è imperativo il foro del domicilio di una parte.
 
-12
+14
 
 6
 
@@ -546,7 +548,7 @@ Diritto del lavoro
 1 Per le azioni in materia di diritto del lavoro è competente il giudice del domicilio o
 
 della sede del convenuto o il giudice del luogo in cui il lavoratore svolge abitualmente il lavoro.
-2 Per le azioni fondate sulla legge del 6 ottobre 198913 sul collocamento, proposte da
+2 Per le azioni fondate sulla legge del 6 ottobre 198915 sul collocamento, proposte da
 
 una persona in cerca di impiego o da un lavoratore, oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo del domicilio d’affari del collocatore
 o del prestatore con cui è stato concluso il contratto.
@@ -574,7 +576,7 @@ d.
 la persona in cerca d’impiego o il lavoratore.
 
 2 Rimane salva la proroga di foro pattuita dopo l’insorgere della controversia.
-13
+15
 
 8
 
@@ -606,7 +608,7 @@ Incidenti di veicoli a motore e di cicli
 giudice del domicilio o della sede del convenuto o il giudice del luogo dell’incidente.
 2 Se l’azione è diretta contro l’Ufficio nazionale di assicurazione (art. 74 della LF
 
-del 19 dic. 195814 sulla circolazione stradale, LCStr) o contro il Fondo nazionale di
+del 19 dic. 195816 sulla circolazione stradale, LCStr) o contro il Fondo nazionale di
 garanzia (art. 76 LCStr), oltre al giudice di cui al capoverso 1 è competente anche il
 giudice del luogo di una delle loro succursali.
 Art. 39
@@ -623,17 +625,17 @@ Diritto societario
 
 Per le azioni di responsabilità in materia di diritto societario è competente il giudice
 del domicilio o della sede del convenuto o il giudice della sede della società.
-Art. 4115
+Art. 4117
 Art. 42
 
 Fusioni, scissioni, trasformazioni e trasferimenti di patrimonio
 
-Per le azioni fondate sulla legge del 3 ottobre 200316 sulla fusione è competente il
+Per le azioni fondate sulla legge del 3 ottobre 200318 sulla fusione è competente il
 giudice della sede di uno dei soggetti giuridici coinvolti.
 
-14
-15
 16
+17
+18
 
 RS 741.01
 Abrogato dal n. II 1 della LF del 28 set. 2012, con effetto dal 1° mag. 2013
@@ -668,7 +670,7 @@ Art. 44
 Prestiti in obbligazioni
 
 Per l’autorizzazione a convocare l’assemblea degli obbligazionisti la competenza per
-territorio è retta dall’articolo 1165 CO17.
+territorio è retta dall’articolo 1165 CO19.
 Art. 45
 
 Investimenti collettivi
@@ -678,7 +680,7 @@ imperativo il foro del luogo di sede del titolare dell’autorizzazione interess
 
 Sezione 9: Esecuzione per debiti e fallimento
 Art. 46
-Per le azioni fondate sulla legge federale dell’11 aprile 188918 sulla esecuzione e sul
+Per le azioni fondate sulla legge federale dell’11 aprile 188920 sulla esecuzione e sul
 fallimento (LEF) la competenza per territorio è determinata dal presente capitolo, in
 quanto la LEF non preveda un altro foro.
 
@@ -689,8 +691,8 @@ Motivi
 
 1 Chi opera in seno a un’autorità giudiziaria si ricusa se:
 
-17
-18
+19
+20
 
 10
 
@@ -742,7 +744,7 @@ alla procedura di conciliazione;
 
 c.
 
-al rigetto dell’opposizione secondo gli articoli 80–84 LEF19;
+al rigetto dell’opposizione secondo gli articoli 80–84 LEF21;
 
 d.
 
@@ -783,7 +785,7 @@ Conseguenze della violazione delle norme sulla ricusazione
 
 e ripetuti se una parte lo richiede entro dieci giorni da quello in cui è venuta a conoscenza del motivo di ricusazione.
 
-19
+21
 
 RS 281.1
 
@@ -954,7 +956,7 @@ di procedura
 zione aditi è riproposto entro un mese davanti al giudice o all’autorità competenti, la
 causa si considera pendente dal giorno in cui l’atto fu proposto la prima volta.
 2 Lo stesso vale se l’azione fu promossa in errato tipo di procedura.
-3 Sono fatti salvi gli speciali termini legali d’azione previsti dalla LEF20.
+3 Sono fatti salvi gli speciali termini legali d’azione previsti dalla LEF22.
 
 Art. 64
 
@@ -991,7 +993,7 @@ Capacità di essere parte
 Ha capacità di essere parte chi gode dei diritti civili o è legittimato ad essere parte in
 virtù del diritto federale.
 
-20
+22
 
 14
 
@@ -1031,7 +1033,7 @@ Rappresentanza contrattuale
 a.
 
 in tutti i procedimenti, gli avvocati legittimati ad esercitare la rappresentanza
-dinanzi a un tribunale svizzero giusta la legge del 23 giugno 200021 sugli
+dinanzi a un tribunale svizzero giusta la legge del 23 giugno 200023 sugli
 avvocati;
 
 b.
@@ -1041,7 +1043,7 @@ commissari e agenti giuridici patentati, se il diritto cantonale lo prevede;
 
 c.
 
-nelle pratiche evase in procedura sommaria secondo l’articolo 251 del presente Codice, i rappresentanti professionali a tenore dell’articolo 27 LEF22;
+nelle pratiche evase in procedura sommaria secondo l’articolo 251 del presente Codice, i rappresentanti professionali a tenore dell’articolo 27 LEF24;
 
 d.
 
@@ -1061,11 +1063,11 @@ può ingiungerle di far capo a un rappresentante. Se la parte non ottempera a ta
 ingiunzione entro il termine impartito, il giudice le designa un rappresentante
 d’ufficio.
 2 Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei
-minori se reputa che si debbano adottare misure protettive.23
+minori se reputa che si debbano adottare misure protettive.25
 
-21
-22
 23
+24
+25
 
 RS 935.61
 RS 281.1
@@ -1718,11 +1720,11 @@ procedura di conciliazione non sono addossate spese processuali per le
 controversie:
 a.
 
-secondo la legge federale del 24 marzo 199524 sulla parità dei sessi;
+secondo la legge federale del 24 marzo 199526 sulla parità dei sessi;
 
 b.
 
-secondo la legge del 13 dicembre 200225 sui disabili;
+secondo la legge del 13 dicembre 200227 sui disabili;
 
 c.
 
@@ -1732,16 +1734,16 @@ pure di affitto agricolo;
 d.
 
 derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre
-198926 sul collocamento, fino a un valore litigioso di 30 000 franchi;
+198928 sul collocamento, fino a un valore litigioso di 30 000 franchi;
 
 e.
 
-secondo la legge del 17 dicembre 199327 sulla partecipazione;
+secondo la legge del 17 dicembre 199329 sulla partecipazione;
 
 f.
 
 derivanti da assicurazioni complementari all’assicurazione sociale contro le
-malattie secondo la legge federale del 18 marzo 199428 sull’assicurazione
+malattie secondo la legge federale del 18 marzo 199430 sull’assicurazione
 malattie.
 
 Art. 114
@@ -1750,8 +1752,6 @@ Procedura decisionale
 
 Nella procedura decisionale non sono addossate spese processuali per le controversie:
 
-24
-25
 26
 27
 28
@@ -1760,28 +1760,30 @@ Nella procedura decisionale non sono addossate spese processuali per le controve
 31
 32
 33
+34
+35
 
 a.
 
-secondo la legge federale del 24 marzo 199529 sulla parità dei sessi;
+secondo la legge federale del 24 marzo 199531 sulla parità dei sessi;
 
 b.
 
-secondo la legge del 13 dicembre 200230 sui disabili;
+secondo la legge del 13 dicembre 200232 sui disabili;
 
 c.
 
 derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre
-198931 sul collocamento, fino a un valore litigioso di 30 000 franchi;
+198933 sul collocamento, fino a un valore litigioso di 30 000 franchi;
 
 d.
 
-secondo la legge del 17 dicembre 199332 sulla partecipazione;
+secondo la legge del 17 dicembre 199334 sulla partecipazione;
 
 e.
 
 derivanti da assicurazioni complementari all’assicurazione sociale contro le
-malattie secondo la legge federale del 18 marzo 199433 sull’assicurazione
+malattie secondo la legge federale del 18 marzo 199435 sull’assicurazione
 malattie.
 
 RS 151.1
@@ -2278,7 +2280,7 @@ b.
 la procedura sommaria.
 
 3 Le parti sono rese attente alle eccezioni di cui al capoverso 2.
-4 Sono fatte salve le disposizioni della LEF34 sulle ferie e sospensioni.
+4 Sono fatte salve le disposizioni della LEF36 sulle ferie e sospensioni.
 
 Art. 146
 
@@ -2300,7 +2302,7 @@ Inosservanza e sue conseguenze
 
 atto processuale oppure, benché citata, non compare.
 
-34
+36
 
 32
 
@@ -2450,9 +2452,9 @@ a.
 
 in qualità di parte o testimone, dire la verità;
 
-b.35 produrre documenti; sono eccettuati i documenti inerenti ai contatti tra una
+b.37 produrre documenti; sono eccettuati i documenti inerenti ai contatti tra una
 parte o un terzo e un avvocato autorizzato a esercitare la rappresentanza professionale in giudizio o un consulente in brevetti ai sensi dell’articolo 2 della
-legge del 20 marzo 200936 sui consulenti in brevetti;
+legge del 20 marzo 200938 sui consulenti in brevetti;
 c.
 
 tollerare l’ispezione oculare della loro persona o dei loro beni da parte di un
@@ -2489,9 +2491,9 @@ Diritto di rifiuto
 
 a.
 
-35
+37
 
-36
+38
 
 esponesse al rischio di essere sottoposta a un procedimento penale o di dover
 rispondere civilmente una persona a lei vicina ai sensi dell’articolo 165;
@@ -2510,7 +2512,7 @@ Procedura civile
 b.
 
 si rendesse colpevole di violazione di un segreto secondo l’articolo 321 del
-Codice penale37 (CP); sono eccettuati i revisori; l’articolo 166 capoverso 1
+Codice penale39 (CP); sono eccettuati i revisori; l’articolo 166 capoverso 1
 lettera b, terza frase, si applica per analogia.
 
 2 I depositari di altri segreti legalmente protetti possono rifiutarsi di cooperare qua-
@@ -2548,7 +2550,7 @@ d.
 
 i genitori affilianti, gli affiliati e i fratelli o sorelle affiliati di una parte;
 
-e.38
+e.40
 
 il tutore o curatore di una parte.
 
@@ -2561,9 +2563,9 @@ Diritto relativo di rifiuto
 
 1 Un terzo può rifiutarsi di cooperare:
 
-37
-38
 39
+40
+41
 
 36
 
@@ -2574,7 +2576,7 @@ a lui vicina ai sensi dell’articolo 165 al rischio di essere sottoposto a un p
 
 b.
 
-nella misura in cui si rendesse colpevole della violazione di un segreto secondo l’articolo 321 CP39; sono eccettuati i revisori; tranne gli avvocati e gli
+nella misura in cui si rendesse colpevole della violazione di un segreto secondo l’articolo 321 CP41; sono eccettuati i revisori; tranne gli avvocati e gli
 ecclesiastici, è tuttavia tenuto a cooperare il terzo che sottostà a un obbligo
 di denuncia o è stato liberato dal segreto, salvo che renda verosimile che
 l’interesse al mantenimento del segreto prevale su quello all’accertamento
@@ -2592,7 +2594,7 @@ Codice di procedura civile
 c.
 
 all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai
-sensi dell’articolo 110 capoverso 340 CP o membro di un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato
+sensi dell’articolo 110 capoverso 342 CP o membro di un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato
 a deporre dall’autorità a lui preposta;
 
 d.
@@ -2624,7 +2626,7 @@ infliggergli una multa disciplinare fino a 1000 franchi;
 
 b.
 
-pronunciare la comminatoria penale secondo l’articolo 292 CP41;
+pronunciare la comminatoria penale secondo l’articolo 292 CP43;
 
 c.
 
@@ -2644,8 +2646,8 @@ Sezione 1: Mezzi di prova ammessi
 Art. 168
 1 Sono ammessi come mezzi di prova:
 
-40
-41
+42
+43
 
 a.
 
@@ -2707,7 +2709,7 @@ Forma dell’esame testimoniale
 1 Prima dell’audizione il testimone è esortato a dire la verità; se ha già compiuto i 14
 
 anni, è inoltre reso attento alle conseguenze penali della falsa testimonianza (art. 307
-CP42).
+CP44).
 2 Il giudice esamina ogni testimone singolarmente, senza la presenza degli altri; è
 
 fatta salva la procedura del confronto.
@@ -2723,7 +2725,7 @@ Contenuto dell’esame testimoniale
 
 Il giudice interroga il testimone:
 
-42
+44
 
 38
 
@@ -2769,7 +2771,7 @@ Verbale
 
 1 Le deposizioni sono verbalizzate nel loro contenuto essenziale e quindi lette o date
 
-da leggere al testimone e da questi firmate. Se una parte lo chiede, sono messe a verbale anche le domande completive proposte dalle parti, ma non ammesse dal giudice.43
+da leggere al testimone e da questi firmate. Se una parte lo chiede, sono messe a verbale anche le domande completive proposte dalle parti, ma non ammesse dal giudice.45
 2 Le deposizioni possono inoltre essere registrate anche su supporto sonoro o video
 
 oppure mediante altri strumenti tecnici appropriati.
@@ -2778,7 +2780,7 @@ oppure mediante altri strumenti tecnici appropriati.
 condo il capoverso 2, il giudice unico, il collegio giudicante o il membro dello stesso
 che procede all’esame testimoniale può rinunciare a leggere o a dare da leggere il
 verbale al testimone e a farglielo firmare. Le registrazioni sono acquisite agli atti e
-conservate assieme al verbale.44
+conservate assieme al verbale.46
 
 Sezione 3: Documenti
 Art. 177
@@ -2795,8 +2797,8 @@ La parte che si prevale di un documento deve provarne l’autenticità, qualora 
 stessa sia contestata dalla controparte; la contestazione dev’essere sufficientemente
 motivata.
 
-43
-44
+45
+46
 
 Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione),
 in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
@@ -2875,7 +2877,7 @@ Codice di procedura civile
 2 Il
 
 giudice rende attento il perito sulla punibilità di una falsa perizia in base
-all’articolo 307 CP45 e sulla punibilità della violazione del segreto d’ufficio in base
+all’articolo 307 CP47 e sulla punibilità della violazione del segreto d’ufficio in base
 all’articolo 320 CP, nonché sulle conseguenze dell’inosservanza dei termini assegnatigli e sulle conseguenze del carente adempimento del mandato.
 
 3 Il perito ha diritto d’essere remunerato. La decisione del giudice sulla remunera-
@@ -2930,7 +2932,7 @@ gli il mandato e nominare un nuovo perito.
 cidazione di una perizia incompleta, poco chiara o non sufficientemente motivata
 oppure può far capo a un nuovo perito.
 
-45
+47
 
 RS 311.0
 
@@ -2987,7 +2989,7 @@ Deposizioni delle parti
 entrambe le parti.
 2 Prima della deposizione, la parte è esortata a dire la verità e resa attenta alle conse-
 
-guenze penali di una falsa dichiarazione in giudizio (art. 306 CP46).
+guenze penali di una falsa dichiarazione in giudizio (art. 306 CP48).
 Art. 193
 
 Verbale
@@ -2995,7 +2997,7 @@ Verbale
 Alla verbalizzazione dell’interrogatorio e delle deposizioni delle parti si applica per
 analogia l’articolo 176.
 
-46
+48
 
 42
 
@@ -3011,7 +3013,7 @@ Art. 194
 Principio
 
 1 I tribunali sono tenuti a prestarsi assistenza giudiziaria.
-2 Essi comunicano direttamente tra loro47.
+2 Essi comunicano direttamente tra loro49.
 
 Art. 195
 
@@ -3045,8 +3047,8 @@ Eccezioni
 
 La procedura di conciliazione non ha luogo:
 
-47
-48
+49
+50
 
 a.
 
@@ -3066,7 +3068,7 @@ nelle cause di scioglimento dell’unione domestica registrata;
 
 e.
 
-nelle seguenti cause rette dalla LEF48:
+nelle seguenti cause rette dalla LEF50:
 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
 2. azione d’accertamento (art. 85a LEF),
 L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie
@@ -3128,7 +3130,7 @@ quando il convenuto è di ignota dimora;
 
 c.
 
-nelle controversie secondo la legge federale del 24 marzo 199549 sulla parità
+nelle controversie secondo la legge federale del 24 marzo 199551 sulla parità
 dei sessi.
 
 Art. 200
@@ -3138,7 +3140,7 @@ Autorità paritetiche di conciliazione
 1 Nelle controversie in materia di locazione e affitto di abitazioni e di locali com-
 
 merciali l’autorità di conciliazione è composta di un presidente e di una rappresentanza paritetica.
-2 Nelle controversie secondo la legge federale del 24 marzo 199550 sulla parità dei
+2 Nelle controversie secondo la legge federale del 24 marzo 199552 sulla parità dei
 
 sessi l’autorità di conciliazione è composta di un presidente e di una rappresentanza
 paritetica di datori di lavoro e lavoratori, del settore pubblico e privato; ambo i sessi
@@ -3154,8 +3156,8 @@ essere incluse anche questioni litigiose estranee alla causa.
 2 Nelle controversie di cui all’articolo 200 l’autorità di conciliazione presta anche
 
 consulenza giuridica.
-49
-50
+51
+52
 
 44
 
@@ -3353,7 +3355,7 @@ Proposta di giudizio
 
 a.
 
-nelle controversie secondo la legge federale del 24 marzo 199551 sulla parità
+nelle controversie secondo la legge federale del 24 marzo 199553 sulla parità
 dei sessi;
 
 b.
@@ -3379,7 +3381,7 @@ proposta di giudizio è considerata accettata e ha l’effetto di una decisione 
 giudicato. Il rifiuto non abbisogna d’essere motivato.
 2 Preso atto del rifiuto, l’autorità di conciliazione rilascia l’autorizzazione ad agire:
 
-51
+53
 
 a.
 
@@ -3856,7 +3858,7 @@ reclamo.
 
 Procedura civile
 
-3 Sono fatte salve le disposizioni della legge del 17 giugno 200552 sul Tribunale
+3 Sono fatte salve le disposizioni della legge del 17 giugno 200554 sul Tribunale
 federale concernenti la notificazione di decisioni che possono essere impugnate
 davanti al Tribunale federale.
 
@@ -3899,19 +3901,19 @@ valore litigioso di 30 000 franchi.
 
 2 Senza riguardo al valore litigioso, la procedura semplificata si applica nelle controversie:
 
-52
-53
 54
+55
+56
 
 54
 
 a.
 
-secondo la legge federale del 24 marzo 199553 sulla parità dei sessi;
+secondo la legge federale del 24 marzo 199555 sulla parità dei sessi;
 
 b.
 
-per violenze, minacce o insidie secondo l’articolo 28b CC54;
+per violenze, minacce o insidie secondo l’articolo 28b CC56;
 
 c.
 
@@ -3929,16 +3931,16 @@ Codice di procedura civile
 d.
 
 intese a dare esecuzione al diritto d’informazione secondo la legge federale
-del 19 giugno 199255 sulla protezione dei dati;
+del 19 giugno 199257 sulla protezione dei dati;
 
 e.
 
-secondo la legge del 17 dicembre 199356 sulla partecipazione;
+secondo la legge del 17 dicembre 199358 sulla partecipazione;
 
 f.
 
 derivanti da assicurazioni complementari all’assicurazione sociale contro le
-malattie secondo la legge federale del 18 marzo 199457 sull’assicurazione
+malattie secondo la legge federale del 18 marzo 199459 sull’assicurazione
 malattie.
 
 3 La procedura semplificata non si applica nelle controversie giudicate in istanza
@@ -4005,9 +4007,9 @@ Disposizioni ordinatorie processuali
 
 possibile alla prima udienza.
 
-55
-56
 57
+58
+59
 
 RS 235.1
 RS 822.14
@@ -4082,11 +4084,11 @@ minorenne o di una persona sotto curatela generale (art. 19a CC),
 2. diritto di risposta (art. 28l CC),
 3. dichiarazione di scomparsa (art. 35–38 CC),
 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42
-CC);58
+CC);60
 
-b.59 ...
-58
-59
+b.61 ...
+60
+61
 
 56
 
@@ -4128,9 +4130,9 @@ e revoca del possesso (art. 760 e 762 CC),
 CC),
 8. provvedimenti a garanzia dei creditori garantiti da pegno immobiliare
 (art. 808 cpv. 1 e 2 come pure 809–811 CC),
-9.60 designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3
+9.62 designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3
 CC),
-10.61annullamento di cartelle ipotecarie (art. 856 e 865 CC),
+10.63annullamento di cartelle ipotecarie (art. 856 e 865 CC),
 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2
 CC).
 
@@ -4141,12 +4143,12 @@ Codice delle obbligazioni
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 a.
 
-60
-61
 62
+63
+64
 
 parte generale:
-1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO62),
+1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO64),
 
 Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e
 diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
@@ -4166,7 +4168,7 @@ Procedura civile
 5.
 6.
 
-63
+65
 
 58
 
@@ -4177,7 +4179,7 @@ deposito e vendita della cosa dovuta in caso di mora del creditore
 autorizzazione a eseguire la prestazione a spese del debitore (art. 98
 CO),
 fissazione del termine per l’adempimento del contratto (art. 107
-cpv. 163 CO),
+cpv. 165 CO),
 deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1
 CO);
 
@@ -4229,7 +4231,7 @@ d.
 272
 
 fornitura di ragguagli ad azionisti e creditori di una società anonima, a
-soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 697h cpv. 264, 802 cpv. 4 e 857 cpv. 3 CO),
+soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697 cpv. 4, 697h cpv. 266, 802 cpv. 4 e 857 cpv. 3 CO),
 verifica speciale della società anonima (art. 697a–697g CO),
 convocazione dell’assemblea generale di una società anonima o di una
 società cooperativa, iscrizione di un oggetto all’ordine del giorno e
@@ -4260,8 +4262,8 @@ e sul fallimento
 
 La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
-64
-65
+66
+67
 
 a.
 
@@ -4270,7 +4272,7 @@ sequestro e al concordato;
 
 b.
 
-autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF65) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
+autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF67) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
 
 c.
 
@@ -4544,33 +4546,33 @@ Riserva
 Sono fatte salve le disposizioni:
 a.
 
-della LEF66, sulle misure conservative in caso di esecuzione di crediti pecuniari;
+della LEF68, sulle misure conservative in caso di esecuzione di crediti pecuniari;
 
 b.
 
-del CC67, sulle misure a tutela della successione;
+del CC69, sulle misure a tutela della successione;
 
 c.
 
-della legge del 25 giugno 195468 sui brevetti, in caso di azione per la concessione di una licenza.
+della legge del 25 giugno 195470 sui brevetti, in caso di azione per la concessione di una licenza.
 
 Sezione 2: Memoria difensiva
 Art. 270
 1 Chi ha motivo di ritenere che, senza previa audizione, sarà oggetto di un provve-
 
 dimento giudiziale quale segnatamente un provvedimento superprovvisionale o un
-sequestro secondo gli articoli 271–281 LEF69 può cautelativamente esporre il suo
-punto di vista in una memoria difensiva.70
+sequestro secondo gli articoli 271–281 LEF71 può cautelativamente esporre il suo
+punto di vista in una memoria difensiva.72
 2 La memoria difensiva è comunicata alla controparte soltanto se la relativa proce-
 
 dura è stata da lei promossa.
 3 La memoria difensiva diviene caduca dopo sei mesi.
 
-66
-67
 68
 69
 70
+71
+72
 
 RS 281.1
 RS 210
@@ -4595,7 +4597,7 @@ Fatti salvi gli articoli 272 e 273, la procedura sommaria è applicabile alle mi
 tutela dell’unione coniugale, segnatamente a:
 a.
 
-misure secondo gli articoli 172–179 CC71;
+misure secondo gli articoli 172–179 CC73;
 
 b.
 
@@ -4655,7 +4657,7 @@ chiari o non controversi in base agli atti scritti delle parti.
 impedite da malattia, età avanzata o altri motivi gravi.
 3 Il giudice cerca di indurre le parti a un’intesa.
 
-71
+73
 
 64
 
@@ -4765,8 +4767,8 @@ Mancata intesa sulla divisione delle prestazioni d’uscita
 1 Se i coniugi non giungono a un’intesa, ma le prestazioni d’uscita determinanti sono
 
 certe, il giudice decide sul modo di ripartizione attenendosi alle disposizioni del
-CC72 (art. 122 e 123 CC in combinato disposto con gli art. 22 e 22a della legge del
-17 dic. 199373 sul libero passaggio), stabilisce l’importo delle relative quote che
+CC74 (art. 122 e 123 CC in combinato disposto con gli art. 22 e 22a della legge del
+17 dic. 199375 sul libero passaggio), stabilisce l’importo delle relative quote che
 dovranno essere versate e chiede agli istituti di previdenza professionale interessati
 di fargli pervenire entro un dato termine un attestato che confermi l’attuabilità della
 regolamentazione adottata.
@@ -4800,8 +4802,8 @@ Contributi di mantenimento
 
 nare:
 
-72
-73
+74
+75
 
 66
 
@@ -4852,7 +4854,7 @@ passata in giudicato
 
 1 Le condizioni e la competenza per materia per una modifica della decisione sono
 
-rette dagli articoli 129 e 134 CC74.
+rette dagli articoli 129 e 134 CC76.
 2 Le modifiche incontestate possono essere oggetto di un semplice accordo scritto
 
 fra le parti; sono fatte salve le disposizioni del CC inerenti agli interessi dei figli
@@ -4866,7 +4868,7 @@ Istanza in caso di intesa totale
 
 In caso d’intesa totale, l’istanza congiunta dei coniugi contiene:
 
-74
+76
 
 a.
 
@@ -4913,11 +4915,11 @@ quali sussiste disaccordo.
 del divorzio rimaste controverse.
 3 Per il resto si applica per analogia l’articolo 285.
 
-Art. 28775
+Art. 28777
 
 Audizione delle parti
 
-Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC76.
+Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC78.
 Art. 288
 
 Seguito della procedura e decisione
@@ -4927,11 +4929,11 @@ Seguito della procedura e decisione
 pronuncia il divorzio e omologa la convenzione.
 2 Se le conseguenze del divorzio permangono controverse, la procedura prosegue in
 
-contraddittorio relativamente alle stesse.77 Il giudice può ripartire i ruoli di parte.
+contraddittorio relativamente alle stesse.79 Il giudice può ripartire i ruoli di parte.
 3 Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice
 
 respinge la richiesta comune di divorzio e nel contempo impartisce un termine a
-ogni coniuge per proporre azione di divorzio.78 Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
+ogni coniuge per proporre azione di divorzio.80 Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
 Art. 289
 
 Impugnazione
@@ -4946,12 +4948,12 @@ Proposizione dell’azione
 L’azione di divorzio può essere proposta anche con petizione non corredata di
 motivazione scritta. La petizione contiene:
 
-75
-
-76
 77
 
 78
+79
+
+80
 
 68
 
@@ -4977,7 +4979,7 @@ rappresentanti;
 
 b.
 
-la richiesta di divorzio e il motivo (art. 114 o 115 CC79);
+la richiesta di divorzio e il motivo (art. 114 o 115 CC81);
 
 c.
 
@@ -5041,7 +5043,7 @@ all’azione di nullità del matrimonio e a quella di separazione.
 2 L’azione di separazione può essere mutata in azione di divorzio fintanto che il
 
 giudice non abbia iniziato a deliberare.
-79
+81
 
 RS 210
 
@@ -5102,23 +5104,24 @@ to in questioni assistenziali e giuridiche.
 2 Il giudice esamina se occorra disporre una rappresentanza in particolare nei se-
 
 guenti casi:
-a.80 i genitori propongono conclusioni differenti in merito all’attribuzione della
+a.82 i genitori propongono conclusioni differenti in merito all’attribuzione della
 custodia o dell’autorità parentali o in merito a questioni importanti concernenti le relazioni personali;
-80
+82
 
 70
 
-La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357).
+La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo
+francese (RU 2013 357).
 
 Codice di procedura civile
 
 272
 
-b.81 l’autorità di protezione dei minori o un genitore la chiede;
+b.83 l’autorità di protezione dei minori o un genitore la chiede;
 c.
 
 l’audizione dei genitori o del figlio oppure altri motivi:
-1.82 fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni
+1.84 fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni
 dei genitori circa l’attribuzione della custodia o dell’autorità parentali o
 circa le relazioni personali, oppure
 2. inducono a prospettare misure di protezione del figlio.
@@ -5132,7 +5135,7 @@ Competenze del curatore
 
 Il curatore del figlio può proporre conclusioni e presentare impugnazioni ove si tratti
 delle seguenti questioni:
-a.83 attribuzione della custodia o dell’autorità parentali;
+a.85 attribuzione della custodia o dell’autorità parentali;
 b.
 
 questioni importanti inerenti alle relazioni personali;
@@ -5154,7 +5157,7 @@ b.
 
 al figlio, se ha già compiuto i 14 anni;
 
-c.84 all’eventuale curatore, per quanto si tratti dell’attribuzione della custodia o
+c.86 all’eventuale curatore, per quanto si tratti dell’attribuzione della custodia o
 dell’autorità parentali, di questioni importanti inerenti alle relazioni personali o di misure di protezione del figlio.
 
 Capitolo 3: Pratiche della procedura sommaria
@@ -5164,16 +5167,19 @@ Campo d’applicazione
 
 1 La procedura sommaria è applicabile segnatamente per:
 
-81
-82
 83
 84
+85
+86
 
 Nuovo testo giusta il n. 3 dell’all. 2 della LF del 19 dic. 2008, in vigore dal 1° gen. 2013
 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357).
-La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357).
-La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo francese (RU 2013 357).
+La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo
+francese (RU 2013 357).
+La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo
+francese (RU 2013 357).
+La modifica del 21 giu. 2013, in vigore dal 1° lug. 2014, concerne soltanto il testo
+francese (RU 2013 357).
 
 71
 
@@ -5183,21 +5189,21 @@ Procedura civile
 
 a.
 
-le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 198085 sugli
+le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 198087 sugli
 aspetti civili del rapimento internazionale dei minori e dalla Convenzione
-europea del 20 maggio 198086 sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+europea del 20 maggio 198088 sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
 
 b.
 
 il versamento di un contributo speciale per bisogni straordinari e imprevisti
-del figlio (art. 286 cpv. 3 CC87);
+del figlio (art. 286 cpv. 3 CC89);
 
 c.
 
 la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da
 parte dei genitori (art. 291 e 292 CC).
 
-2 Sono fatte salve le disposizioni della legge federale del 21 dicembre 200788 sul
+2 Sono fatte salve le disposizioni della legge federale del 21 dicembre 200790 sul
 
 rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione
 dei minori e degli adulti.
@@ -5230,10 +5236,10 @@ Competenza
 Il giudice competente per l’azione decide anche sul deposito, sul pagamento provvisorio, sul versamento dei contributi depositati e sulla restituzione dei pagamenti
 provvisori.
 
-85
-86
 87
 88
+89
+90
 
 72
 
@@ -5256,7 +5262,7 @@ La procedura sommaria è applicabile per:
 a.
 
 la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai
-debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 200489 sull’unione domestica registrata, LUD);
+debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 200491 sull’unione domestica registrata, LUD);
 
 b.
 
@@ -5306,7 +5312,7 @@ Art. 307
 Alla procedura di scioglimento e di annullamento dell’unione domestica registrata si
 applicano per analogia le disposizioni sulla procedura di divorzio.
 
-89
+91
 
 RS 211.231
 
@@ -5348,14 +5354,14 @@ contro le decisioni del giudice dell’esecuzione;
 
 b.
 
-nelle seguenti pratiche a tenore della LEF90:
+nelle seguenti pratiche a tenore della LEF92:
 1. revoca della sospensione (art. 57d LEF),
 2. ammissione dell’opposizione tardiva (art. 77 LEF),
 3. rigetto dell’opposizione (art. 80–84 LEF),
 4. annullamento o sospensione dell’esecuzione (art. 85 LEF),
 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
-6.91 sequestro (art. 272 e 278 LEF),
-7.92 decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
+6.93 sequestro (art. 272 e 278 LEF),
+7.94 decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
 
 Art. 310
 
@@ -5363,9 +5369,9 @@ Motivi d’appello
 
 Con l’appello possono essere censurati:
 
-90
-91
 92
+93
+94
 
 74
 
@@ -5648,19 +5654,19 @@ statuisce essa stessa, se la causa è matura per il giudizio.
 impartire alla giurisdizione inferiore un termine per la trattazione della causa.
 5 L’autorità giudiziaria superiore notifica la sua decisione con motivazione scritta.
 
-Art. 327a93
+Art. 327a95
 
 Dichiarazione di esecutività secondo la Convenzione di Lugano
 
 1 Se il reclamo è diretto contro una decisione del giudice dell’esecuzione secondo gli
 
-articoli 38–52 della Convenzione del 30 ottobre 200794 concernente la competenza
+articoli 38–52 della Convenzione del 30 ottobre 200796 concernente la competenza
 giurisdizionale, il riconoscimento e l’esecuzione delle decisioni in materia civile e
 commerciale (Convenzione di Lugano), l’autorità giudiziaria superiore esamina con
 cognizione piena i motivi di diniego previsti dalla Convenzione di Lugano.
 2 Il reclamo ha effetto sospensivo. Sono fatti salvi i provvedimenti conservativi,
 
-segnatamente il sequestro secondo l’articolo 271 capoverso 1 numero 6 LEF95.
+segnatamente il sequestro secondo l’articolo 271 capoverso 1 numero 6 LEF97.
 3 Il termine per la proposizione del reclamo contro la dichiarazione di esecutività è
 
 retto dall’articolo 43 paragrafo 5 della Convenzione di Lugano.
@@ -5674,9 +5680,9 @@ Motivi di revisione
 
 revisione della decisione passata in giudicato se:
 
-93
-94
 95
+96
+97
 
 78
 
@@ -5707,7 +5713,7 @@ fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è in
 
 2 La revisione può essere chiesta per violazione della Convenzione europea del
 
-4 novembre 195096 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
+4 novembre 195098 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
 a.
 
 la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva
@@ -5752,7 +5758,7 @@ Decisione sulla domanda di revisione
 
 La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
-96
+98
 
 RS 0.101
 
@@ -5797,11 +5803,11 @@ Campo d’applicazione
 1 Le decisioni sono eseguite secondo le disposizioni del presente capitolo.
 2 Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono
 
-eseguite secondo le disposizioni della LEF97.
+eseguite secondo le disposizioni della LEF99.
 3 Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni stra-
 
 niere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la
-LDIP98 dispongano altrimenti.
+LDIP100 dispongano altrimenti.
 Art. 336
 
 Esecutività
@@ -5810,8 +5816,8 @@ Esecutività
 
 a.
 
-97
-98
+99
+100
 
 80
 
@@ -5872,7 +5878,7 @@ del luogo in cui è stata emanata la decisione da eseguire.
 
 2 Il giudice decide in procedura sommaria.
 
-Art. 34099
+Art. 340101
 
 Provvedimenti conservativi
 
@@ -5893,7 +5899,7 @@ osservazioni.
 municazione della decisione sono intervenute circostanze che ostano all’esecuzione,
 in particolare l’adempimento, la concessione di una dilazione, la prescrizione o la
 
-99
+101
 
 Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione
 della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
@@ -5924,7 +5930,7 @@ la decisione impone un obbligo di fare, omettere o tollerare, il giudice
 dell’esecuzione può ordinare:
 a.
 
-una comminatoria penale secondo l’articolo 292 CP100;
+una comminatoria penale secondo l’articolo 292 CP102;
 
 b.
 
@@ -5975,7 +5981,7 @@ in luogo della prestazione dovuta, un equivalente in denaro.
 
 2 Il giudice dell’esecuzione decide sull’ammontare di tali importi.
 
-100
+102
 
 82
 
@@ -6021,7 +6027,7 @@ Eccezioni
 Non sono direttamente esecutivi i documenti concernenti prestazioni:
 a.
 
-secondo la legge del 24 marzo 1995101 sulla parità dei sessi;
+secondo la legge del 24 marzo 1995103 sulla parità dei sessi;
 
 b.
 
@@ -6029,11 +6035,11 @@ inerenti alla locazione o all’affitto di locali d’abitazione e commerciali, 
 
 c.
 
-secondo la legge del 17 dicembre 1993102 sulla partecipazione;
+secondo la legge del 17 dicembre 1993104 sulla partecipazione;
 
 d.
 
-inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989103 sul collocamento;
+inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989105 sul collocamento;
 
 e.
 
@@ -6043,17 +6049,17 @@ Art. 349
 
 Documenti concernenti prestazioni in denaro
 
-I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF104.
+I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF106.
 Art. 350
 
 Documenti concernenti prestazioni non pecuniarie
 
 1 Se si tratta di eseguire un documento concernente una prestazione non pecuniaria,
 
-il pubblico ufficiale che l’ha rilasciato fornisce all’obbligato, su domanda dell’aven101
-102
-103
+il pubblico ufficiale che l’ha rilasciato fornisce all’obbligato, su domanda dell’aven103
 104
+105
+106
 
 RS 151.1
 RS 822.14
@@ -6099,7 +6105,7 @@ Campo d’applicazione
 1 Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali
 
 arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del
-capitolo 12 LDIP105.
+capitolo 12 LDIP107.
 2 Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato
 
 mediante una dichiarazione esplicita nel patto d’arbitrato o in accordo successivo e
@@ -6118,7 +6124,7 @@ Sede del tribunale arbitrale
 
 subordine, la sede è stabilita dal tribunale arbitrale stesso.
 
-105
+107
 
 84
 
@@ -6700,7 +6706,7 @@ Art. 389
 Ricorso al Tribunale federale
 
 1 Il lodo è impugnabile mediante ricorso al Tribunale federale.
-2 La procedura è retta dalle disposizioni della legge del 17 giugno 2005106 sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
+2 La procedura è retta dalle disposizioni della legge del 17 giugno 2005108 sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
 
 Art. 390
 
@@ -6738,7 +6744,7 @@ Motivi di ricorso
 
 Il lodo può essere impugnato unicamente se:
 
-106
+108
 
 a.
 
@@ -6823,9 +6829,9 @@ c.
 
 fa valere che l’acquiescenza, la desistenza o la transazione arbitrale è inefficace.
 
-2 La revisione può essere chiesta per violazione della CEDU107 se:
+2 La revisione può essere chiesta per violazione della CEDU109 se:
 
-107
+109
 
 94
 
@@ -6918,7 +6924,7 @@ Il coordinamento di disposizioni di altri nuovi atti normativi con il presente C
 regolato nell’allegato 2.
 
 Titolo terzo: Disposizioni transitorie
-Capitolo 1: Disposizioni transitorie del 19 dicembre 2008108
+Capitolo 1: Disposizioni transitorie del 19 dicembre 2008110
 Art. 404
 
 Applicabilità del diritto previgente
@@ -6963,7 +6969,7 @@ cazione del lodo.
 se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad
 applicarsi il diritto previgente.
 
-108
+110
 
 96
 
@@ -6974,7 +6980,7 @@ Codice di procedura civile
 
 272
 
-Capitolo 2:109
+Capitolo 2:111
 Disposizione transitoria della modifica del 28 settembre 2012
 Art. 407a
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
@@ -6986,13 +6992,13 @@ Art. 408
 1 Il presente Codice sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 2011110
+Data dell'entrata in vigore: 1° gennaio 2011112
 
-109
+111
 
 Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in
 vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-110 DCF del 31 mar. 2010
+112 DCF del 31 mar. 2010
 
 97
 
@@ -7005,17 +7011,17 @@ Allegato 1
 
 Abrogazione e modifica del diritto vigente
 I. Abrogazione
-La legge del 24 marzo 2000111 sul foro è abrogata.
+La legge del 24 marzo 2000113 sul foro è abrogata.
 
 II. Modifica
 Le leggi federali qui appresso sono modificate come segue:
-…112
+…114
 
-111
+113
 
 [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379
 all. n. II 2]
-112 Le mod. possono essere consultate alla RU 2010 1739.
+114 Le mod. possono essere consultate alla RU 2010 1739.
 
 98
 
@@ -7029,7 +7035,7 @@ Allegato 2
 Disposizioni di coordinamento
 1. Coordinamento del Codice di procedura civile con la nuova legge
 federale sulla responsabilità civile in materia nucleare
-Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008113 sulla responsabilità civile in materia nucleare (nuova LRCN) o il
+Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008115 sulla responsabilità civile in materia nucleare (nuova LRCN) o il
 Codice di procedura civile del 19 dicembre 2008 (CPC), alla seconda di queste
 entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC
 sarà modificato come segue:
@@ -7039,7 +7045,7 @@ Art. 5 cpv. 1 lett. e
 unica, nei seguenti ambiti:
 e.
 
-controversie secondo la legge federale del 13 giugno 2008114 sulla responsabilità civile in materia nucleare;
+controversie secondo la legge federale del 13 giugno 2008116 sulla responsabilità civile in materia nucleare;
 
 Art. 38a Danni nucleari
 1 Per le azioni in materia di incidenti nucleari è imperativo il foro del Cantone in cui
@@ -7052,16 +7058,16 @@ Cantone in cui è situato l’impianto nucleare dell’esercente civilmente resp
 
 legame più stretto con il sinistro e ne subisce maggiormente le conseguenze.
 
-2. Coordinamento del numero 19 dell’allegato 1 CPC con
-la nuova LRCN
-Indipendentemente dal fatto che entri prima in vigore la nuova LRCN115 o il CPC,
+2. Coordinamento del numero 19 dell’allegato 1 CPC con la nuova
+LRCN
+Indipendentemente dal fatto che entri prima in vigore la nuova LRCN117 o il CPC,
 alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea
 delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova
 LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.
 
-113
-114
 115
+116
+117
 
 RS 732.44; FF 2008 4673
 RS 732.44; FF 2008 4673
@@ -7076,13 +7082,13 @@ Procedura civile
 3. Coordinamento con la modifica del CC del 19 dicembre 2008
 (Protezione degli adulti, diritto delle persone e diritto della filiazione)
 Indipendentemente dal fatto che entri prima in vigore la modifica del CC del
-19 dicembre 2008116 (Protezione degli adulti, diritto delle persone e diritto della
+19 dicembre 2008118 (Protezione degli adulti, diritto delle persone e diritto della
 filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in
 vigore simultanea delle due leggi, il CPC sarà modificato come segue:
-... 117
+... 119
 
-116
-117
+118
+119
 
 100
 
@@ -7471,7 +7477,8 @@ Codice di procedura civile
 
 Parte seconda: Disposizioni speciali
 Titolo primo: Tentativo di conciliazione
-Capitolo 1: Campo d’applicazione e autorità di conciliazione
+Capitolo 1: Campo d’applicazione e autorità di
+conciliazione
 Principio .....................................................................................Art. 197
 Eccezioni ....................................................................................Art. 198
 Rinuncia delle parti.....................................................................Art. 199
@@ -7649,7 +7656,8 @@ Codice di procedura civile
 
 272
 
-Titolo settimo: Interessi dei figli nelle questioni inerenti al diritto di famiglia
+Titolo settimo: Interessi dei figli nelle questioni
+inerenti al diritto di famiglia
 Capitolo 1: Disposizioni generali
 Principio .....................................................................................Art. 295
 Principio inquisitorio e non vincolatività delle conclusioni
@@ -7826,13 +7834,13 @@ Sussidiarietà .................................................................
 Lodi impugnabili ....................................................................... Art. 392
 Motivi di ricorso ........................................................................ Art. 393
 Rinvio per rettifica o completamento ........................................ Art. 394
-Decisione ................................................................................... Art. 395
-
 116
 
 Codice di procedura civile
 
 272
+
+Decisione ....................................................................................Art. 395
 
 Capitolo 2: Revisione
 Motivi di revisione .....................................................................Art. 396

@@ -4,8 +4,8 @@ sr: "272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 lang: "rm"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20140701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20140701-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2010-262-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,6 +20,7 @@ Cudesch da procedura civila svizzer
 dals 19 da december 2008 (versiun dal 1. da matg 2013)
 
 Attenziun: Las midadas per il 1-1-2017 n’èn betg anc integradas
+Attenziun: Las midadas per il 1-1-2018 n’èn betg anc integradas
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 122 alinea 1 da la Constituziun federala1,
