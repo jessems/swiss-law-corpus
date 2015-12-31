@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/20002/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Netznutzung elektrische Energie: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend
 die Nutzung des Netzes für elektrische Energie 1)
-Vom 4. Juli 2011 (Stand 1. Januar 2015)
+Vom 4. Juli 2011 (Stand 1. Januar 2016)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
 die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
@@ -163,25 +163,25 @@ Kosten für öffentliche Beleuchtung und Uhren und Finanzierung der
 ungedeckten Kosten der Solarstrombörse: 5)
 a)
 Netzebene 3
-0.42 Rp./kWh
+0.62 Rp./kWh
 b)
 Netzebene 5
-0.60 Rp./kWh
+0.80 Rp./kWh
 c)
 Netzebene 7 (mit Leistungsmessung Zone 2)
-0.60 Rp./kWh
+0.80 Rp./kWh
 d)
 Netzebene 7 (mit Leistungsmessung Zone 1)
-1.00 Rp./kWh
+1.20 Rp./kWh
 e)
 Netzebene 7 (ohne Leistungsmessung)
-1.00 Rp./kWh
+1.20 Rp./kWh
 f)
 …
 3
 Kosten für Systemdienstleistungen an die Swissgrid: 6)
 Systemdienstleistung
-0.54 Rp./kWh
+0.45 Rp./kWh
 1
 
 II. Netznutzungsentgelt Netzebene 7 (Niederspannungsebene)
@@ -195,12 +195,12 @@ mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugstel
 richten sich nach den folgenden §§ 10 bis 12.
 1
 
-§ 8 Abs. 2 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
-1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 8 Abs. 2 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 6)
-§ 8 Abs. 3 in der Fassung des VR-Beschlusses vom 12. 7. 2013 (wirksam seit 1.
-1. 2014). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 8 Abs. 3 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 5)
 
@@ -214,15 +214,15 @@ Energie- und Wasserversorgung
 
 Einfachtarif
 
-Der Einfachtarif beträgt 11.90 Rp./kWh
+Der Einfachtarif beträgt 12.40 Rp./kWh
 
 § 10a. 8)
 
 Tarif für unterbrechbare Verbraucher
 
-Der Tarif für unterbrechbare Verbraucher beträgt 4.20 Rp./kWh.
+Der Tarif für unterbrechbare Verbraucher beträgt 4.40 Rp./kWh.
 Falls im Notfall die Unterbrechung aufgehoben wird, gilt in diesem
-Zeitraum ein erhöhtes Entgelt in Höhe des 6 fachen des vorgenannten Tarifs. Dies entspricht 25.20 Rp./kWh.
+Zeitraum ein erhöhtes Entgelt in Höhe des 6-fachen des vorgenannten Tarifs. Dies entspricht 26.40 Rp./kWh.
 1
 
 § 11. 9)
@@ -238,8 +238,8 @@ als Spartarif
 
 § 12.
 
-13.00 Rp./kWh
-4.20 Rp./kWh
+13.60 Rp./kWh
+4.40 Rp./kWh
 
 Minimalentgelt
 
@@ -256,16 +256,16 @@ Die Bestimmungen dieser Netzebene kommen beim Verteilnetz kleiner 1'000 Volt AC 
 folgenden §§ 14 bis 16.
 1
 
-§ 10 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 10 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 8)
-§ 10a eingefügt durch VR-Beschluss vom 27. 6. 2014 (wirksam seit 1. 1. 2015).
-Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe
-diesbezüglich Anhang.
+§ 10a in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
 9)
-§ 11 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 11 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 10)
 Abschnittstitel 1 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam
@@ -297,10 +297,10 @@ als Spartarif bis und mit 40'000 kWh
 d)
 als Spartarif ab 40'000 kWh
 
-7.60 Rp./kWh
-4.70 Rp./kWh
-3.60 Rp./kWh
-2.50 Rp./kWh
+8.00 Rp./kWh
+4.90 Rp./kWh
+3.80 Rp./kWh
+2.60 Rp./kWh
 
 § 15. 13)
 1
@@ -308,10 +308,10 @@ als Spartarif ab 40'000 kWh
 Die viertelstündige monatliche Höchstleistung beträgt:
 a)
 bis und mit 27 MW
-8.50 CHF/kW
+9.10 CHF/kW
 b)
 ab 27 MW
-5.50 CHF/kW
+6.00 CHF/kW
 
 § 16.
 
@@ -338,12 +338,12 @@ Leistungstarif
 
 Minimalentgelt
 
-§ 14 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 14 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 13)
-§ 15 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 15 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 14)
 Abschnitt 2 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1.
@@ -388,7 +388,7 @@ Einfachtarif
 
 Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit
 einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird
-ein Einfachtarif festgelegt. Er beträgt 11.90 Rp./kWh.
+ein Einfachtarif festgelegt. Er beträgt 12.40 Rp./kWh.
 1
 
 § 23.
@@ -420,8 +420,8 @@ IWB mit den Netznutzerinnen und Netznutzern individuelle Pauschalen pro Bezugste
 
 6
 
-§ 22 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 22 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 
 772.420
@@ -443,7 +443,7 @@ die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 
 
 Doppeltarif
 
-Der Doppeltarif beträgt
+Der Doppeltarif beträgt:
 a)
 als Normaltarif
 b)
@@ -451,12 +451,12 @@ als Spartarif
 
 § 28. 21)
 
-4.40 Rp./kWh
-2.20 Rp./kWh
+4.60 Rp./kWh
+2.30 Rp./kWh
 
 Leistungstarif
 
-Die viertelstündige monatliche Höchstleistung wird mit 5.40
+Die viertelstündige monatliche Höchstleistung wird mit 5.90
 CHF/kW verrechnet.
 2
 Beim Tarif für unterbrechbare Verbraucher kommt der Leistungstarif nur bei Notbetrieb zur Anwendung. Andernfalls wird kein Leistungsentgelt erhoben.
@@ -480,12 +480,12 @@ die Netznutzerinnen und Netznutzer die Energie direkt ab Hochspannung (50'000/15
 mit Transformierung nutzen. Die Tarife richten sich nach den folgenden §§ 31 bis 33.
 1
 
-§ 27 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 27 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 21)
-§ 28 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 28 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 20)
 
@@ -499,7 +499,7 @@ Energie- und Wasserversorgung
 
 Doppeltarif
 
-Der Doppeltarif beträgt
+Der Doppeltarif beträgt:
 a)
 als Normaltarif
 b)
@@ -510,13 +510,13 @@ als Spartarif
 Leistungstarif
 
 Die viertelstündige monatliche
-3.40 CHF/kW verrechnet.
+3.70 CHF/kW verrechnet.
 1
 
 § 33.
 
-2.70 Rp./kWh
-1.60 Rp./kWh
+2.90 Rp./kWh
+1.70 Rp./kWh
 
 Höchstleistung
 
@@ -553,12 +553,12 @@ Anteil nach dem 1. Januar 2012, welcher mit den in diesen Ausführungsbestimmung
 
 Schlussbestimmung
 
-§ 31 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 31 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 23)
-§ 32 in der Fassung des VR-Beschlusses vom 27. 6. 2014 (wirksam seit 1. 1.
-2015). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+§ 32 in der Fassung des VR-Beschlusses vom 2. 7. 2015 (wirksam seit 1. 1.
+2016). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
 Siehe diesbezüglich Anhang.
 22)
 
@@ -579,26 +579,34 @@ Anhang
 772.420
 
 Anhang
-Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom
-12. 7. 2013 (wirksam seit 1. 1. 2014) betreffend § 8 Abs. 2 und 3, §§
-10, 11, 14, 15, 22, 27, 28, 31 und 32:
-Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
-dieser Änderung getätigt wurden, beruht auf der Annahme eines
-gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
-Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2014, der zu
-den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
-Anteil nach dem 1. Januar 2014, welcher mit den in dieser Änderung
-festgelegten Tarifen in Rechnung gestellt wird.
+Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 12. 7.
+2013 (wirksam seit 1. 1. 2014) betreffend § 8 Abs. 2 und 3, §§ 10, 11,
+14, 15, 22, 27, 28, 31 und 32:
+Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser
+Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen
+Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
+in einen Anteil vor dem 1. Januar 2014, der zu den damals gültigen Tarifen
+in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2014,
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
 
-Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom
-27. 6. 2014 (wirksam seit 1. 1. 2015) betreffend § 2, § 8 Abs. 3, §§
-10, 10a, 11, 14, 15, 22, 27, 28, 31 und 32:
-Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
-dieser Änderung getätigt wurden, beruht auf der Annahme eines
-gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
-Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2015, der zu
-den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
-Anteil nach dem 1. Januar 2015, welcher mit den in dieser Änderung
-festgelegten Tarifen in Rechnung gestellt wird.
+Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 27. 6.
+2014 (wirksam seit 1. 1. 2015) betreffend § 2, § 8 Abs. 3, §§ 10, 10a,
+11, 14, 15, 22, 27, 28, 31 und 32:
+Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser
+Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen
+Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
+in einen Anteil vor dem 1. Januar 2015, der zu den damals gültigen Tarifen
+in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2015,
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
+
+Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom 2. 7.
+2015 (wirksam seit 1. 1. 2016) betreffend § 8 Abs 2 und 3, §§ 10, 10a,
+11, 14, 15, 22, 27, 28, 31 und 32:
+Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser
+Änderung getätigt wurden, beruht auf der Annahme eines gleichmässigen
+Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt
+in einen Anteil vor dem 1. Januar 2016, der zu den damals gültigen Tarifen
+in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2016,
+welcher mit den in dieser Änderung festgelegten Tarifen in Rechnung gestellt wird.
 
 1
