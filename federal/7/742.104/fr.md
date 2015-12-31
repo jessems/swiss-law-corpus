@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/47_47_47"
 title: "Loi fédérale du 4 octobre 1991 relative à la construction de la ligne ferroviaire suisse à travers les Alpes (Loi sur le transit alpin, LTrAlp)"
 short: "LTrAlp"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20090901-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ suisse à travers les Alpes
 742.104
 
 (Loi sur le transit alpin, LTrAlp)1
-du 4 octobre 1991 (Etat le 1er septembre 2009)
+du 4 octobre 1991 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 81, 87 et 196, ch. 3, de la Constitution2,3
@@ -47,12 +47,12 @@ mesures d’appoint appropriées seront prises pour que le trafic-marchandises e
 RO 1993 47
 1
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 2
 RS 101
 3
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 4
 FF 1990 II 1015
 5
@@ -105,7 +105,6 @@ Cadenazzo à celle de Lugano (Massagno)–Vezia, y compris les raccordements aux
 travaux de mise en service de ces ouvrages sont inclus. Les chantiers de la
 Surselva seront desservis par le réseau ferroviaire actuel, qui sera aménagé
 en fonction des besoins;
-
 7
 8
 9
@@ -115,18 +114,20 @@ en fonction des besoins;
 
 2
 
-Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Abrogé par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
 Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
-Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Abrogé par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
 Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 Nouvelle teneur selon le ch. 2 de l’'annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 
-Loi sur le transit alpin
+L sur le transit alpin
 
 b.
 
@@ -172,7 +173,6 @@ Adaptation du réseau ferroviaire existant
 La Confédération assure en temps utile l’extension des lignes d’accès aux transversales alpines dans la partie centrale du Plateau ainsi que dans le sud du pays et règle
 le financement de cette extension; elle veille à la coordination avec les entreprises de
 chemins de fer privées. Les CFF et les entreprises de chemins de fer privées concernées adaptent leurs réseaux aux nouvelles lignes au plus tard lors de la mise en service de celles-ci.
-
 13
 14
 15
@@ -181,13 +181,14 @@ chemins de fer privées. Les CFF et les entreprises de chemins de fer privées c
 18
 
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
-Abrogés par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
+Abrogés par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
 Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
 RS 700
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
@@ -258,21 +259,22 @@ que les ouvrages de croisement.25
 
 4
 
-Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
+Abrogé par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
 Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
 Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
-Loi sur le transit alpin
+L sur le transit alpin
 
 742.104
 
@@ -297,21 +299,7 @@ des transports, de l’énergie et de la communication27 statue sur les objectio
 tiers. Les propriétaires sont avertis au préalable, conformément à la loi fédérale du
 20 juin 1930 sur l’expropriation28. L’indemnisation se règle selon la procédure
 fédérale sur l’expropriation.
-Art. 12
-
-Projets mis à l’enquête
-
-1 L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des plans pour les
-
-grands projets de chemins de fer29 s’applique aux projets mis à l’enquête concernant
-les nouvelles lignes du projet NLFA, ouvrages annexes compris.30
-2 Le Conseil fédéral peut, afin d’éviter le double emploi avec la procédure d’avant-
-
-projet selon l’art. 11, ordonner qu’il soit renoncé à la procédure d’examen préliminaire au sein de l’administration des art. 3 à 9 de l’arrêté fédéral du 21 juin 1991 sur
-la procédure d’approbation des plans pour les grands projets de chemins de fer.
-3 Ils comportent un rapport détaillé d’impact sur l’environnement, basé sur le tracé
-
-défini.
+Art. 1229
 Art. 13
 
 Libre concurrence
@@ -321,6 +309,20 @@ Libre concurrence
 assure, pour chaque tronçon de ligne, la libre concurrence dans les domaines de la
 planification, de l’établissement du projet et de la construction.
 2 Les candidats suisses et étrangers sont soumis aux mêmes conditions de concurrence.
+
+Section 4
+
+Financement
+
+Art. 1430
+
+Conditions de financement
+
+1 La Confédération met les moyens nécessaires à la disposition des entreprises de
+
+chemins de fer concernées sous la forme de prêts rémunérables aux conditions du
+marché ou à taux variables et conditionnellement remboursables, ainsi que sous la
+forme de contributions à fonds perdu.
 26
 27
 28
@@ -331,8 +333,8 @@ Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 RS 711
-[RO 1991 1319. RO 1999 3071 disp. fin. mod. 18.6.1999 al. 1]. Voir actuellement la LF
-du 20 déc. 1957 sur les chemins de fer (RS 742.101).
+Abrogé par le ch. 3 de l’annexe à la LF du 26 sept. 2014, avec effet au 1er janv. 2016
+(RO 2015 3205; FF 2013 6441).
 Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 
@@ -342,19 +344,6 @@ Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
 
 Chemins de fer
 
-Section 4
-
-Financement
-
-Art. 1431
-
-Conditions de financement
-
-1 La Confédération met les moyens nécessaires à la disposition des entreprises de
-
-chemins de fer concernées sous la forme de prêts rémunérables aux conditions du
-marché ou à taux variables et conditionnellement remboursables, ainsi que sous la
-forme de contributions à fonds perdu.
 2 Les prêts rémunérables aux conditions du marché peuvent être accordés à raison de
 
 25 % au plus du coût du projet (coût du capital inclus). Ces prêts sont comptabilisés
@@ -368,8 +357,8 @@ l’octroi des prêts et des contributions à fonds perdu dans le cadre d’une 
 l’art. 36ter, al. 1, let. c, de la constitution fédérale, sont octroyés aux entreprises de
 chemins de fer à fonds perdu. Le Conseil fédéral répartit les fonds entre les lignes de
 base.
-Art. 1532
-Art. 1633
+Art. 1531
+Art. 1632
 
 Crédits d’engagement
 
@@ -383,34 +372,15 @@ Compte spécial
 1 Les CFF et le BLS tiennent leurs propres comptes pour l’établissement des projets,
 
 ainsi que pour la construction et l’exploitation des lignes du Saint-Gothard et du
-Loetschberg.34
+Loetschberg.33
 2 Le Conseil fédéral édicte les prescriptions nécessaires.
-
-31
-32
-33
-34
-
-6
-
-Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
-Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
-de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RS 742.140.2).
-
-Loi sur le transit alpin
 
 Section 5
 
-742.104
-
 Coordination, contrôle, comptes rendus
 
-Art. 1835
-Art. 1936
+Art. 1834
+Art. 1935
 
 Surveillance et contrôle
 
@@ -418,9 +388,32 @@ Surveillance et contrôle
 2 Il peut charger un organe consultatif de l’évaluation de questions essentielles rela-
 
 tives au projet.
+31
+32
+33
+34
+35
+
+6
+
+Abrogé par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 20 mars 2009 sur le développement
+de l’infrastructure ferroviaire, en vigueur depuis le 1er sept. 2009 (RO 2009 4219).
+Abrogé par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
+Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
+1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
+
+L sur le transit alpin
+
 Art. 20
 
-Rapport et haute surveillance37
+742.104
+
+Rapport et haute surveillance36
 
 1 Chaque année, pour la première fois en 1992, le Conseil fédéral informe les Cham-
 
@@ -455,27 +448,34 @@ le calcul de rentabilité mis à jour.
 veillance de la NLFA. Celle-ci est constituée de membres des commissions des
 finances, des commissions de gestion et des commissions des transports et des télécommunications des deux Chambres. Dans le cadre du présent arrêté, la délégation
 de surveillance de la NLFA exerce les droits et respecte les obligations inscrites aux
-art. 51, 154 et 155 de la loi du 13 décembre 2002 sur le Parlement38.39 40
+art. 51, 154 et 155 de la loi du 13 décembre 2002 sur le Parlement37.38 39
 4 Les commissions des finances, les commissions de gestion et les commissions des
 
 transports et des télécommunications des deux Chambres délèguent chacune deux de
 leurs membres à la délégation de surveillance de la NLFA. La présidence est exercée
+pendant un an à tour de rôle par un député du Conseil national et par un député du
+Conseil des Etats. Pour le reste, la délégation se constitue elle-même.40
+5 La délégation de surveillance de la NLFA fait annuellement rapport sur la sur-
 
-35
+veillance qu’elle exerce aux commissions des finances, aux commissions de gestion
+et aux commissions des transports et des télécommunications des deux Chambres.41
+
 36
 37
 38
 39
 40
+41
 
-Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 Nouvelle teneur selon le ch. I de l’AF du 20 mars 1998, en vigueur depuis le
 1er janv. 1999 (RO 1999 769 774; FF 1996 IV 648).
 RS 171.10
-Nouvelle teneur de la phrase selon le ch. II 9 de l’annexe à la loi du 13 déc. 2002 sur le
-Parlement, en vigueur depuis le 1er déc. 2003 (RS 171.10).
+Nouvelle teneur de la phrase selon le ch. II 9 de l’annexe à la L du 13 déc. 2002 sur le
+Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
+Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 769 774; FF 1996 IV 648).
 Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
 (RO 1999 769 774; FF 1996 IV 648).
 
@@ -484,13 +484,6 @@ Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv.
 742.104
 
 Chemins de fer
-
-pendant un an à tour de rôle par un député du Conseil national et par un député du
-Conseil des Etats. Pour le reste, la délégation se constitue elle-même.41
-5 La délégation de surveillance de la NLFA fait annuellement rapport sur la sur-
-
-veillance qu’elle exerce aux commissions des finances, aux commissions de gestion
-et aux commissions des transports et des télécommunications des deux Chambres.42
 
 Section 6
 
@@ -507,20 +500,15 @@ Référendum, entrée en vigueur et validité
 
 1 Le présent arrêté est de portée générale; il est sujet au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 …43
+3 …42
 
-Date de l’entrée en vigueur: 1er décembre 199244
+Date de l’entrée en vigueur: 1er décembre 199243
 
-41
 42
 43
-44
 
 8
 
-Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
-Introduit par le ch. I de l’AF du 20 mars 1998, en vigueur depuis le 1er janv. 1999
-(RO 1999 769 774; FF 1996 IV 648).
-Abrogé par le ch. I de l’AF du 20 mars 1998 (RO 1999 769; FF 1996 IV 648).
-ACF du 30 nov. 1992 (RO 1993 53).
+Abrogé par le ch. I de l’AF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1999 769;
+FF 1996 IV 648).
+ACF du 30 nov. 1992
