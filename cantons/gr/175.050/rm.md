@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "175.050"
 title: "Gemeindegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/49587/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49592/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9354"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 175.050
 
 Lescha da vischnancas dal chantun Grischun
-dals 28-04-1974 (versiun dals 01-02-2015)
+dals 28-04-1974 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 28 d'avrigl 19741)
 
@@ -21,7 +21,7 @@ Art. 1 *
 I. Champ d'applicaziun e da regulaziun
 1
 A questa lescha èn suttamessas las vischnancas politicas, las vischnancas burgaisas
-sco er las corporaziuns regiunalas e las corporaziuns da vischnancas.
+sco er las regiuns e las corporaziuns da vischnancas. *
 2
 La lescha regla principalmain ils princips da l'organisaziun, da l'urden da finanzas,
 da la collavuraziun intercommunala, da la fusiun da vischnancas e da la surveglianza
@@ -140,14 +140,13 @@ Art. 9
 2. cumpetenzas intransmissiblas
 a) vischnancas senza parlament communal *
 1
-En vischnancas senza parlament communal na dastgan las suandantas cumpetenzas
-betg vegnir privadas da la radunanza communala u da la votaziun a l'urna:
+En vischnancas senza parlament communal na dastga la radunanza communala u la
+votaziun a l'urna betg vegnir privada da las suandantas cumpetenzas: *
 a) * eleger la suprastanza e la cumissiun da gestiun;
 b)
 acceptar e midar la constituziun communala e las leschas communalas, cun
 excepziun da disposiziuns executivas respectivas;
-c)
-approvar il preventiv ed il quint communal sco er fixar il pe da taglia;
+c) * approvar il budget ed il quint communal sco er fixar il pe da taglia;
 d)
 far novs emprests da daners e surpigliar garanzias;
 e) * acquistar, alienar ed impegnar proprietad funsila sco er conceder e schliar
@@ -158,15 +157,14 @@ delegada a la suprastanza;
 f) * dar e midar essenzialmain concessiuns per utilisar las auas, conceder auters
 dretgs d'utilisaziun speziala ed exequir il dretg da scadenza da la concessiun
 en il senn da la legislaziun davart il dretg da las auas 2);
-g)
-conceder expensas e spesas che n'èn betg previsas en il preventiv e che
-surpassan las cumpetenzas finanzialas d'auters organs;
+g) * conceder expensas e spesas che n'èn betg previsas en il budget e che surpassan
+las cumpetenzas finanzialas d'auters organs;
 h)
 conceder emprests da daners, sche quai surpassa la cumpetenza finanziala da
 la suprastanza e sche l'utilisaziun da daners da fond confurm a l'intent na sa
 chatta betg entaifer il rom da l'autoritad cumpetenta;
-i) * deliberar la furmaziun d'ina corporaziun da vischnancas u d'ina corporaziun
-regiunala u la participaziun ad ina tala;
+i) * deliberar la furmaziun d'ina corporaziun da vischnancas u la participaziun ad
+ina tala;
 k) * deliberar la fusiun cun autras vischnancas.
 
 1)
@@ -182,8 +180,8 @@ ovras idraulicas, DG 810.100, e la OECG respectiva, DG 810.110
 Art. 10
 b) vischnancas cun parlament communal *
 1
-En vischnancas cun parlament communal na dastgan las suandantas cumpetenzas
-betg vegnir privadas da la radunanza communala u da la votaziun a l'urna: *
+En vischnancas cun parlament communal na dastga la radunanza communala u la
+votaziun a l'urna betg vegnir privada da las suandantas cumpetenzas: *
 a) * eleger il parlament communal e la suprastanza, sche quai n'è – tenor la
 constituziun communala – betg chaussa da las persunas cun dretg da votar da
 fracziuns;
@@ -195,13 +193,13 @@ d) * dar e midar essenzialmain concessiuns per utilisar las auas, conceder auter
 dretgs d'utilisaziun speziala cun ina durada da passa 30 onns sco er exequir il
 dretg da scadenza da la concessiun en il senn da la legislaziun davart il dretg
 da las auas1);
-e) * deliberar la furmaziun d'ina corporaziun da vischnancas u d'ina corporaziun
-regiunala u la participaziun ad ina tala;
+e) * deliberar la furmaziun d'ina corporaziun da vischnancas u la participaziun ad
+ina tala;
 f) * deliberar la fusiun cun autras vischnancas.
 2
-Las leschas communalas, il preventiv, il pe da taglia ed il quint annual sco er las
+Las leschas communalas, il budget, il pe da taglia ed il quint annual sco er las
 fatschentas tenor l'artitgel 9 litera a ston vegnir suttamess al referendum facultativ u
-obligatoric.
+obligatoric. *
 Art. 11
 3. dretgs politics
 1
@@ -574,9 +572,9 @@ publicas. Per las vischnancas politicas valan las prescripziuns da la lescha
 chantunala da finanzas1), nun ch'i sajan avant maun disposiziuns chantunalas
 divergentas. *
 3
-Per las corporaziuns regiunalas e per las corporaziuns da vischnancas sco er per las
-vischnancas burgaisas valan las prescripziuns da la lescha chantunala da finanzas
-confurm al senn, nun ch'i sajan avant maun disposiziuns spezialas. *
+Per las regiuns e per las corporaziuns da vischnancas sco er per las vischnancas
+burgaisas valan las prescripziuns da la lescha chantunala da finanzas confurm al
+senn, nun ch'i sajan avant maun disposiziuns spezialas. *
 4
 Entaifer in onn suenter la finiziun da l'onn da gestiun ston vegnir tramess al
 departament il quint annual ch'è vegnì approvà da la radunanza communala u dal
@@ -587,7 +585,7 @@ Art. 50 *
 I. Princip, furmas e dretg applitgabel *
 1
 Per ademplir tschertas incumbensas pon vischnancas s'unir sco suonda:
-a) * sco corporaziun regiunala;
+a) * …
 b) * sco corporaziun da vischnancas;
 c)
 sco colliaziun da vischnancas senza persunalitad giuridica;
@@ -596,28 +594,27 @@ sco instituziun communabla;
 e)
 sco colliaziun da vischnancas da dretg privat.
 2
-Las vischnancas pon delegar tschertas incumbensas al circul.
+Las vischnancas pon delegar tschertas incumbensas a la regiun. *
 3
-Incumbensas d'impurtanza regiunala ston vegnir ademplidas d'ina corporaziun
-regiunala. *
+…*
 4
 …*
 5
 Las prescripziuns da questa lescha vegnan applitgadas confurm al senn per las
-furmas da las colliaziuns da vischnancas.
+furmas da las colliaziuns da vischnancas, nun ch'i sajan avant maun disposiziuns
+spezialas. *
 Art. 51 *
 
-II. Colliaziuns da vischnancas cun persunalitad giuridica
-1. disposiziuns communablas
-a) noziun e furmaziun
+II. Corporaziuns da vischnancas
+1. noziun e furmaziun *
 1
-Corporaziuns regiunalas e corporaziuns da vischnancas èn corporaziuns da dretg
-public.
+Corporaziuns da vischnancas èn corporaziuns da dretg public. *
 2
 Ellas survegnan la persunalitad giuridica cun l'approvaziun da la regenza, suenter
 che las vischnancas commembras han acceptà ils statuts. Er tut las midadas
 posteriuras ston vegnir approvadas da la regenza. La decisiun da la regenza è
 definitiva. *
+
 1)
 
 DG 710.100
@@ -626,7 +623,7 @@ DG 710.100
 
 175.050
 Art. 52 *
-b) statuts
+2. statuts *
 1
 Ils statuts cuntegnan disposiziuns davart:
 a)
@@ -655,26 +652,22 @@ desditga d'almain 3 mais, sco er l'utilisaziun da la facultad ed il pajament da
 debits;
 k)
 il dretg d'iniziativa da las vischnancas e da las persunas cun dretg da votar;
-l)
-il referendum da las vischnancas e da las persunas cun dretg da votar cunter
-conclus da la radunanza regiunala u da la radunanza da delegads, en spezial
-cunter conclus che surpassan sias cumpetenzas finanzialas.
+l) * il referendum da las vischnancas e da las persunas cun dretg da votar cunter
+conclus da la radunanza da delegads, en spezial cunter tals che surpassan sias
+cumpetenzas finanzialas.
 2
 Ils statuts pon dal rest cuntegnair ulteriuras prescripziuns che servan ad ademplir
 l'intent da la corporaziun.
 Art. 53 *
-c) cumpetenzas intransmissiblas da las persunas cun dretg da votar
+3. cumpetenzas intransmissiblas da las persunas cun dretg da votar *
 1
-Las suandantas cumpetenzas na dastgan betg vegnir privadas da la totalitad da las
-persunas cun dretg da votar:
+Da las suandantas cumpetenzas na dastga la totalitad da las persunas cun dretg da
+votar betg vegnir privada: *
 a)
 relaschar ils statuts, sche quai basegna il consentiment da tut las vischnancas;
-b)
-midar ils statuts. Per quest intent èsi necessari – areguard l'intent ed areguard
+b) * midar ils statuts; per quest intent èsi necessari – areguard l'intent ed areguard
 las incumbensas da la corporaziun – che tut las vischnancas dettian lur
-consentiment, sch'i sa tracta da la corporaziun da vischnancas, e che la
-maioritad dals votants sco er la maioritad da las vischnancas commembras
-dettian lur consentiment, sch'i sa tracta da la corporaziun regiunala;
+consentiment;
 c)
 conclus davart expensas che surpassan las cumpetenzas finanzialas d'auters
 organs. En quest connex pon ils statuts er prevair il referendum facultativ.
@@ -683,29 +676,28 @@ Relaschs sin il stgalim da lescha ston vegnir suttamess almain al referendum
 facultativ.
 3
 Per auters relaschs e conclus pon ils statuts prevair in'autra procedura.
-
+Art. 54 *
+4. posiziun giuridica *
+1
+En la dimensiun da lur incumbensas entran las corporaziuns da vischnancas en la
+posiziun dal chantun respectivamain da las vischnancas associadas ed han lur dretgs
+e lur obligaziuns en quest sectur, inclusiv il dretg d'incassar taxas e contribuziuns e
+da pretender eventualas subvenziuns. *
 12
 
 175.050
-Art. 54 *
-d) posiziun giuridica
-1
-En la dimensiun da lur incumbensas entran las corporaziuns regiunalas e las
-corporaziuns da vischnancas en la posiziun dal chantun u dal circul respectivamain
-da las vischnancas associadas ed han lur dretgs e lur obligaziuns en quest sectur,
-inclusiv il dretg d'incassar taxas e contribuziuns e da pretender eventualas
-subvenziuns.
 2
+
 Ellas relaschan ils decrets generals abstracts ch'èn necessaris per ademplir las
 incumbensas e fan ils contracts necessaris.
 Art. 55 *
-e) disposiziun da participaziun
+5. disposiziun da participaziun *
 1
-Sche la soluziun da las incumbensas publicas ch'èn delegadas ad ina corporaziun
-regiunala u ad ina corporaziun da vischnancas è mo pussaivla, sche er vischnancas
-coopereschan che na fan betg part da questa corporaziun, po la regenza ordinar lur
-participaziun, premess che dus terzs da las vischnancas appartegnian gia a questa
-corporaziun.
+Sche la soluziun d'incumbensas publicas ch'èn delegadas ad ina corporaziun da
+vischnancas è mo pussaivla, sche er vischnancas coopereschan che na fan betg part
+da questa corporaziun, po la regenza ordinar lur participaziun, premess che dus terzs
+da las vischnancas ch'èn necessarias per ademplir questas incumbensas appartegnian
+gia a questa corporaziun. *
 2
 Medemamain po la regenza ordinar la participaziun d'ina vischnanca, sche quella
 vegn refusada da la corporaziun senza motivs suffizients.
@@ -714,86 +706,292 @@ La corporaziun e las vischnancas pertutgadas ston l'emprim vegnir tadladas.
 4
 La disposiziun da participaziun da la regenza è definitiva. *
 Art. 56 *
-f) quint annual e rapport da gestiun
+6. quint annual e rapport da gestiun *
 1
-Mintga onn ston las corporaziuns regiunalas e las corporaziuns da vischnancas
-render quint davart tut lur finanzas e suttametter in rapport da gestiun davart lur
-activitad.
+Mintga onn ston las corporaziuns da vischnancas render quint davart tut lur
+finanzas e suttametter in rapport da gestiun davart lur activitad. *
 2
-Il preventiv, il quint ed il rapport da gestiun ston vegnir exponids publicamain.
+Il budget, il quint annual ed il rapport da gestiun ston vegnir exponids
+publicamain. *
 3
 Entaifer in onn suenter la finiziun da l'onn da gestiun ston il quint annual ed il
-rapport da gestiun vegnir tramess al departament.
+rapport da gestiun vegnir tramess al departament. *
 Art. 57 *
 
-2. corporaziuns regiunalas
-a) commembranza, cunfinaziun
-1
-Mintga vischnanca sto appartegnair ad ina corporaziun regiunala. Exceptadas da
-quai èn vischnancas che adempleschan en moda autonoma las incumbensas
-regiunalas.
-2
-Tranter auter tenor il dumber da las vischnancas e da lur abitants, tenor l'extensiun
-territoriala sco er resguardond las relaziuns localas ed economicas sto ina
-corporaziun regiunala vegnir cunfinada uschia, ch'ella po ademplir sias incumbensas
-en moda adequata e raziunala.
-3
-En cas excepziunals po ina vischnanca s'unir cun in'autra corporaziun regiunala per
-ademplir tschertas incumbensas, e quai cun ils dretgs e cun las obligaziuns che sa
-restrenschan a quest champ d'incumbensas.
+…
 
-13
-
-175.050
 Art. 58 *
-b) collavuraziun ed integraziun d'organisaziuns existentas
-1
-Ils statuts reglan la collavuraziun cun autras corporaziuns regiunalas sco er ils
-detagls en connex cun l'integraziun da colliaziuns da vischnancas e d'autras
-instituziuns ch'èn responsablas per incumbensas publicas.
-2
-Ils statuts da differentas corporaziuns ston eventualmain vegnir accordads in cun
-l'auter.
+
+…
+
 Art. 59 *
-c) organisaziun
-1
-Ils organs ordinaris da la corporaziun èn:
-a)
-la totalitad dals abitants da la corporaziun cun dretg da votar;
-b)
-la radunanza regiunala;
-c)
-il president regiunal;
-d)
-la suprastanza regiunala;
-e)
-la cumissiun da gestiun.
-2
-Da la radunanza regiunala fan part almain ils presidents communals dal territori da
-la corporaziun u in auter commember da la suprastanza communala.
-3
-La radunanza regiunala po vegnir remplazzada tras in parlament regiunal che vegn
-furmà en libra elecziun da tut ils abitants da la corporaziun cun dretg da votar. La
-moda d'elecziun vegn reglada en ils statuts.
-4
-Ils statuts pon prevair che la suprastanza regiunala vegnia elegida da la totalitad
-dals abitants da la corporaziun cun dretg da votar.
-5
-Tar l'elecziun dals organs da la corporaziun ston ils differents territoris parzials
-vegnir resguardads adequatamain.
+
+…
+
 Art. 60 *
 III. Colliaziuns da vischnancas senza persunalitad giuridica
 1
 Per colliaziuns da vischnancas senza persunalitad giuridica valan las disposiziuns
 davart la relaziun da dretg civil correspundenta sco dretg public subsidiar.
 Art. 61 *
-IV. Circuls
-1
-La constituziun cirquitala regla la cumposiziun dal cussegl cirquital.
+
+…
+
 Art. 62 *
 
 …
 
+13
+
+175.050
+Art. 62' *
+
+IV. Regiuns
+1. princip
+1
+Las regiuns servan ad ademplir efficaziamain incumbensas da las vischnancas
+appartegnentas.
+2
+A norma da la legislaziun speziala adempleschan ellas plinavant las incumbensas
+che las vegnan attribuidas tras il chantun.
+3
+Ils conclus da las regiuns èn liants.
+Art. 62a *
+2. posiziun giuridica
+1
+En la dimensiun da las incumbensas surdadas ad ellas entran las regiuns en la
+posiziun da las vischnancas respectivas respectivamain dal chantun; cumprais è il
+dretg d'incassar taxas e contribuziuns e da pretender eventualas subvenziuns.
+Art. 62b *
+3. delegaziun d'incumbensas
+1
+Las incumbensas vegnan surdadas da las vischnancas a la regiun tras ina cunvegna
+da prestaziun. La surdada oblighescha exclusivamain las vischnancas respectivas. La
+cumpetenza sa drizza tenor las cumpetenzas finanzialas respectivas.
+2
+La regiun e las vischnancas reglan las premissas per prender enavos ina
+incumbensa surdada.
+Art. 62c *
+4. collavuraziun cun autras regiuns
+1
+Las regiuns pon ademplir cuminaivlamain las incumbensas che las èn vegnidas
+surdadas. Sch'i na vegn betg chattada ina soluziun consensuala, surpiglia la regiun
+cun ils pli blers abitants la responsabladad per l'organisaziun correspundenta, ed ella
+vegn indemnisada commensuradamain per quai.
+2
+Ils detagls vegnan reglads tras ina cunvegna da prestaziun.
+3
+En cas d'incumbensas surregiunalas po la regiun consultar la regiun vischina u
+singulas vischnancas. Las parts consultadas n'han nagin dretg da votar.
+Art. 62d *
+5. organisaziun
+1
+Ils organs da la regiun èn:
+a)
+la totalitad dals abitants da la regiun cun dretg da votar;
+b)
+la conferenza dals presidents;
+c)
+la cumissiun regiunala;
+d)
+la cumissiun da gestiun.
+2
+Nua che las relaziuns giustifitgeschan quai, poi vegnir desistì da nominar ina
+cumissiun regiunala.
+3
+En regiuns senza cumissiun regiunala vegnan las incumbensas da la cumissiun
+ademplidas tras la conferenza dals presidents u delegadas da quella al secretariat,
+sch'i sa tracta mo d'activitads administrativas.
+
+14
+
+175.050
+Art. 62e *
+6. totalitad dals abitants da la regiun cun dretg da votar
+1
+La totalitad dals abitants da la regiun cun dretg da votar furma l'organ suprem da la
+regiun.
+2
+En spezial ha quel las suandantas incumbensas:
+a)
+relaschar e midar ils statuts, che cuntegnan tranter auter il dretg da persunal
+che vala per ils collavuraturs;
+b)
+decider davart projects, cunter ils quals è reussì il referendum facultativ;
+c)
+decider davart projects e fatschentas ch'èn vegnids suttamess da la conferenza
+dals presidents per laschar prender ina decisiun;
+d)
+decider davart iniziativas che pertutgan ses champ da cumpetenza;
+e)
+decider davart expensas che surpassan las cumpetenzas d'auters organs; en
+quest connex pon ils statuts prevair il referendum facultativ.
+3
+Midadas dals statuts che concernan l'intent da la regiun e las incumbensas da la
+regiun ston vegnir approvadas da la maioritad da las vischnancas.
+4
+Per auters relaschs e conclus dovri la maioritad dals votants.
+Art. 62f *
+
+7. conferenza dals presidents
+a) cumposiziun, dretg da dar directivas
+1
+Da la conferenza dals presidents fan part almain ils presidents communals da las
+vischnancas da la regiun u in auter commember da la suprastanza communala. En
+cas d'impediment pon els vegnir represchentads d'in auter commember da la
+suprastanza communala.
+2
+En regiuns cun main che tschintg vischnancas fa almain in ulteriur commember
+d'ina suprastanza communala part da la conferenza dals presidents. Votar votescha il
+president communal u, sche quel na fa betg part da la conferenza dals presidents, in
+auter commember da la suprastanza.
+3
+La suprastanza communala po dar directivas liantas a la represchentanza
+communala.
+4
+La conferenza dals presidents nominescha or da ses ravugl in parsura e sia
+substituziun.
+Art. 62g *
+b) incumbensas
+1
+La conferenza dals presidents ha principalmain las suandantas incumbensas:
+a)
+eleger la cumissiun regiunala, nun ch'i vegnia desistì da nominar ina tala;
+b)
+eleger la cumissiun da gestiun;
+c)
+relaschar prescripziuns d'execuziun per ademplir las incumbensas surdadas;
+d)
+approvar il budget, il quint annual ed ils credits d'impegn;
+e)
+decider davart expensas unicas e periodicas ch'èn disponiblas libramain tenor
+la regulaziun en ils statuts da la regiun.
+2
+La conferenza dals presidents ha dal rest tut las cumpetenzas che na vegnan betg
+delegadas ad in auter organ tras il dretg federal u chantunal u tras il dretg da la
+regiun.
+15
+
+175.050
+Art. 62h *
+c) decisiuns, forza electorala
+1
+Mintga conferenza dals presidents che vegn convocada confurm a l'urden è abla da
+decider.
+2
+Tar elecziuns e votaziuns decida la maioritad da las vuschs represchentadas. En cas
+da paritad da las vuschs vegn l'elecziun decidida cun trair la sort, en cas da votaziuns
+vala la fatschenta sco refusada.
+3
+Tar elecziuns e votaziuns ha mintga vischnanca fin 1000 abitants ina vusch. Per
+mintga ulteriurs 1000 abitants u per ina part da quai survegn la vischnanca ina vusch
+supplementara. Ina singula vischnanca na dastga betg avair dapli vuschs che tut las
+ulteriuras vischnancas ensemen.
+4
+Sch'ina regiun vegn bloccada repetidamain en sia decisiun davart ina dumonda che
+sto vegnir reglada obligatoricamain, po ella dumandar il sustegn da la regenza.
+In'eventuala decisiun da la regenza è definitiva.
+Art. 62i *
+
+8. cumissiun regiunala
+a) cumposiziun
+1
+La conferenza dals presidents elegia ina cumissiun regiunala or da ses ravugl, nun
+ch'i vegnia desistì da nominar ina tala.
+2
+Per regla fa mo in commember da la medema vischnanca part da la cumissiun
+regiunala.
+3
+Il parsura da la conferenza dals presidents fa d'uffizi part da la cumissiun regiunala
+e maina quella.
+Art. 62k *
+b) incumbensas
+1
+La cumissiun regiunala è l'autoritad administrativa da la regiun. Ella ha en spezial
+las suandantas incumbensas:
+a)
+eleger il secretariat, l'ulteriur persunal dal secretariat e l'ulteriur persunal
+regiunal tenor ils statuts;
+b)
+represchentar la regiun vers anor;
+c)
+preparar las fatschentas per mauns da la conferenza dals presidents e formular
+las propostas correspundentas.
+2
+Ils statuts da la regiun reglan las ulteriuras incumbensas da la cumissiun regiunala.
+Art. 62l *
+c) decisiuns
+1
+La cumissiun regiunala è abla da concluder, sche la maioritad da ses commembers
+è preschenta.
+2
+Ils conclus vegnan prendids en ina votaziun averta. Cun resalva da motivs da
+recusaziun è mintga commember obligà da votar.
+3
+En cas da paritad da las vuschs vegn l'elecziun decidida cun trair la sort, en cas da
+votaziuns fa il parsura la decisiun da tagl.
+
+16
+
+175.050
+Art. 62m *
+9. cumissiun da gestiun
+1
+La cumissiun da gestiun consista da trais commembers da las cumissiuns da
+gestiun da las vischnancas da la regiun, ma betg dapli ch'in commember dastga
+appartegnair a la medema cumissiun da gestiun communala.
+2
+La perioda d'uffizi dura 4 onns. Il temp d'uffizi maximal importa 12 onns.
+3
+Il pli tard suenter mintga clusiun dal quint annual controlla la cumissiun da gestiun
+la contabilitad e la gestiun da la regiun per mauns da la conferenza dals presidents. Il
+rapport da controlla sto vegnir publitgà en moda adequata en las vischnancas da la
+regiun.
+4
+En enclegientscha cun la cumissiun regiunala po la revisiun da quints vegnir
+surdada ad experts privats.
+Art. 62n *
+10. dretgs politics
+1
+Ils dretgs politics da la totalitad dals abitants da la regiun cun dretg da votar èn
+garantids.
+2
+Almain in dieschavel dals abitants cun dretg da votar da la regiun respectivamain
+in quart da las vischnancas dal territori da la regiun po pretender ina votaziun davart
+ina fatschenta ch'appartegna a sia cumpetenza.
+3
+Almain in dieschavel dals abitants cun dretg da votar da la regiun po pretender ina
+votaziun davart ils conclus da la conferenza dals presidents che suttastattan al
+referendum.
+4
+La procedura sa drizza subsidiarmain tenor las disposiziuns da la lescha davart ils
+dretgs politics en il chantun Grischun.
+Art. 62o *
+
+11. finanzas
+a) quint annual e rapport da gestiun
+1
+Mintga onn fin il pli tard la fin da zercladur sto la regiun render quint davart tut
+sias finanzas e suttametter in rapport da gestiun davart sia activitad. Il rapport da
+gestiun è accessibel a la publicitad.
+2
+Suenter la finiziun da l'onn da gestiun ston il quint annual ed il rapport da gestiun
+vegnir tramess entaifer 1 onn al departament.
+Art. 62p *
+b) finanziaziun, contribuziuns communalas, responsabladad
+1
+Tant la finanziaziun da la regiun e las contribuziuns communalas sco er la
+responsabladad da las vischnancas per obligaziuns da la regiun vegnan regladas en
+ils statuts da la regiun.
+Art. 62q *
+12. surveglianza
+1
+Ils statuts da la regiun sco er mintga adattaziun posteriura ston vegnir suttamess a
+la regenza per l'approvaziun. La regenza controlla ils statuts e las adattaziuns
+areguard lur legalitad e lur opportunitad.
+17
+
+175.050
 7. Excorporaziun d'incumbensas communalas *
 Art. 63 *
 
@@ -802,12 +1000,7 @@ I. Instituziuns responsablas excorporadas
 1
 La vischnanca po delegar l'adempliment da tschertas incumbensas a corporaziuns
 da dretg public u da dretg privat, ad instituts, a fundaziuns u a persunas privatas.
-
-14
-
-175.050
 2
-
 Las parts da la facultad ch'èn colliadas cun l'incumbensa delegada po ella delegar a
 l'instituziun responsabla excorporada en las furmas dal dretg public u dal dretg
 privat.
@@ -859,7 +1052,12 @@ Ellas pon dentant furmar corporaziuns da dretg public en il senn da questa lesch
 3
 Excepziunalmain pon fracziuns vegnir constituidas er sco corporaziuns
 territorialas. *
+
+18
+
+175.050
 4
+
 La proprietad che appartegna cumprovadamain ad ina fracziun e la persunalitad
 giuridica ch'è colliada cun quella vegnan renconuschidas.
 Art. 72 *
@@ -868,12 +1066,7 @@ Art. 72 *
 L'administraziun da la fracziun vegn survegliada e controllada da la suprastanza
 communala. Quella decida en emprima instanza davart recurs cunter la radunanza da
 la fracziun e cunter la suprastanza da la fracziun.
-
-15
-
-175.050
 2
-
 Per esser valaivels ston tut ils relaschs da las fracziuns vegnir approvads da la
 vischnanca.
 Art. 73
@@ -915,7 +1108,15 @@ I. Vischnanca burgaisa
 1. posiziun giuridica
 1
 La vischnanca burgaisa è ina corporaziun da dretg public.
+1)
+
+cf. latiers l'art 40 al. 9 da la constituziun chantunala, DG 110.100
+
+19
+
+175.050
 2
+
 Per la vischnanca burgaisa pon vegnir applitgadas confurm al senn las disposiziuns
 da questa lescha da vischnancas, uschenavant che questa part na cuntegna naginas
 prescripziuns spezialas.
@@ -927,13 +1128,6 @@ Ils statuts da la vischnanca burgaisa ston vegnir approvads dal departament. La
 decisiun dal departament è definitiva. *
 5
 La fundaziun da novas vischnancas burgaisas è exclusa. *
-1)
-
-16
-
-cf. latiers l'art 40 al. 9 da la constituziun chantunala, DG 110.100
-
-175.050
 Art. 78
 2. organisaziun
 1
@@ -977,7 +1171,12 @@ Art. 80
 1
 Uschenavant ch'i vegn fatg diever da las sorts dals burgais, è l'utilisaziun da talas
 resalvada als commembers da la vischnanca burgaisa. *
+
+20
+
+175.050
 2
+
 Il retgav da la vendita da sorts dals burgais sto per regla vegnir attribuì ad in fond
 da reservas e duai servir en emprima lingia a procurar per ina cumpensaziun reala.
 Art. 81
@@ -990,26 +1189,18 @@ a)
 la recepziun en il dretg da burgais communal;
 b)
 l'administraziun dals bains burgais poverils e da las sorts dals burgais;
-
-17
-
-175.050
 c)
-d)
-
-e)
-f) *
-
 l'alienaziun, l'impegnaziun e la grevezza permanenta da la facultad ch'è en sia
 proprietad;
+d)
 il consentiment per alienar, per impegnar e per engrevgiar permanentamain
 bains immobigliars che han appartegnì gia il 1. da settember 1874 a la facultad
 d'utilisaziun da la vischnanca u ch'èn vegnids acquistads sco cumpensaziun
 reala per tals bains immobigliars;
+e)
 la fixaziun da las taxas per la congiudida da la facultad d'utilisaziun da la
 vischnanca;
-la fusiun cun la vischnanca politica.
-
+f) * la fusiun cun la vischnanca politica.
 Art. 81a *
 6. quint annual e rapport da gestiun
 1
@@ -1038,22 +1229,21 @@ I. Cunfins communals
 1. obligaziun da cunfinaziun e da termaziun
 1
 Las vischnancas han da cunfinar ina cun l'autra lur territori e da termar ils cunfins 1).
+1)
+
+cf. latiers ils art. 26 ss. da l'ordinaziun davart la mesiraziun uffiziala en il chantun Grischun,
+
+21
+
+175.050
 2
+
 Sin dumonda da la vischnanca vischina è mintga vischnanca obligada da cooperar
 per quest intent.
 3
 Sch'ina vischnanca n'ademplescha betg questa obligaziun, fixescha la regenza ils
 cunfins communals, sch'ina tala fixaziun s'impona per motivs impurtants. La
 decisiun da la regenza è definitiva. *
-
-1)
-
-18
-
-cf. latiers ils art. 26 ss. da l'ordinaziun davart la mesiraziun uffiziala en il chantun Grischun,
-DG 217.250
-
-175.050
 Art. 84
 2. cunvegna da cunfin
 1
@@ -1090,18 +1280,9 @@ Il dretg da burgais sa drizza tenor la vischnanca politica. *
 Sche las vischnancas burgaisas sa schlian en il rom d'ina fusiun da las vischnancas
 politicas, po la facultad burgaisa vegnir externalisada en associaziuns burgaisas. *
 Art. 90 *
-4. appartegnientscha a circuls ed a corporaziuns regiunalas
-1
-En cas d'ina fusiun da vischnancas che chaschuna ina midada da la repartiziun dal
-territori dals circuls e da las corporaziuns regiunalas, ston l'emprim vegnir tadlads ils
-circuls pertutgads respectivamain las corporaziuns regiunalas pertutgadas.
-2
-Sch'i na s'opponan nagins motivs impurtants per la nova vischnanca respectivamain
-per la vischnanca ch'è vegnida engrondida tras la fusiun, è decisiva
-l'appartegnientscha cirquitala respectivamain regiunala vertenta da la vischnanca cun
-il dumber d'abitants il pli grond.
-3
-Sch'i na dat naginas cunvegnas, decida la regenza definitivamain.
+
+…
+
 Art. 91 *
 5. cunvegna
 1
@@ -1109,14 +1290,13 @@ Las vischnancas participadas reglan las novas relaziuns giuridicas en ina
 cunvegna. *
 2
 Quella sto vegnir approvada da la regenza. La decisiun da la regenza è definitiva. *
+3
+Sche las vischnancas na pon betg sa cunvegnir, decida la regenza definitivamain.
+DG 217.250
 
-19
+22
 
 175.050
-3
-
-Sche las vischnancas na pon betg sa cunvegnir, decida la regenza definitivamain.
-
 Art. 92 *
 6. votaziuns consultativas e votaziuns da quorum
 1
@@ -1159,18 +1339,11 @@ Art. 95 *
 I. Princip
 1
 En il senn da la constituziun chantunala 1) surveglia la regenza las vischnancas e las
-instituziuns ch'èn responsablas per la collavuraziun intercommunala.
+instituziuns ch'èn responsablas per la collavuraziun intercommunala sco er las
+regiuns. *
 2
 Decisiuns da la regenza tenor questa part èn definitivas cun resalva da las decisiuns
 tenor l'artitgel 100 alinea 1. *
-
-1)
-
-20
-
-DG 110.100
-
-175.050
 Art. 96
 
 II. Cumpetenzas spezialas da surveglianza
@@ -1178,16 +1351,27 @@ II. Cumpetenzas spezialas da surveglianza
 1
 Il relasch e la midada da constituziuns communalas ston vegnir suttamess a la
 regenza per l'approvaziun. *
+1)
+
+DG 110.100
+
+23
+
+175.050
 2
+
 …*
-3
 Resalvadas restan prescripziuns spezialas da la legislaziun chantunala davart
 l'approvaziun da relaschs communals 1).
 4
 L'approvaziun n'excluda betg ch'ina prescripziun possia vegnir contestada tras in
 recurs.
+3
+
 Art. 97 *
+
 2. surveglianza da las finanzas
+a) princip *
 1
 La regenza deleghescha la surveglianza da l'administraziun finanziala da
 vischnancas al departament.
@@ -1199,12 +1383,54 @@ Sch'ils princips d'ina administraziun finanziala confurma a l'urden na vegnan be
 observads, ordinescha il departament cumpetent las retschertgas necessarias e
 propona a la regenza las mesiras necessarias.
 4
-A vischnancas en la gulivaziun da finanzas po la regenza far ulteriuras pretensiuns.
+…*
+Art. 97a *
+b) fatgs
+1
+Il post da surveglianza intervegn cunzunt tar ils suandants fatgs:
+a)
+sche l'indebitament ha cuntanschì ina dimensiun critica u va en direcziun d'ina
+tala;
+b)
+sch'i vegn cumprovà in deficit da bilantscha u sch'in tal sto vegnir temì pervia
+da la tendenza negativa tar l'atgna finanziaziun;
+c)
+sch'ils princips da la gestiun da las finanzas e da la contabilitad vegnan violads
+considerablamain.
+2
+Sche vischnancas planiseschan da far expensas singulas u periodicas ubain da
+renunziar ad entradas, e sche quai pudess augmentar l'indebitament ad ina dimensiun
+critica, ston ellas annunziar ordavant lur intenziun al post da surveglianza.
+Art. 97b *
+c) surveglianza speziala da las finanzas
+1
+Sin basa dal resultat d'in scleriment da la situaziun finanziala po la regenza
+suttametter ina vischnanca, ina vischnanca burgaisa, ina regiun u ina corporaziun da
+vischnancas ad ina surveglianza speziala da las finanzas.
+2
+Questa subordinaziun ha lieu sin trais differents stgalims d'intervenziun:
+a)
+cussegliaziun ed assistenza;
+b)
+assistenza cun cumpetenzas d'intervenziun pli vastas per il post da
+surveglianza, inclusiv l'approvaziun da conclus d'ina impurtanza finanziala pli
+gronda;
+c)
+curatella.
+3
+La regenza fixescha ils criteris e las mesiras dals singuls stgalims d'intervenziun.
+1)
+
+24
+
+cf. latiers en spezial ils art. 42 e 77 da questa lescha
+
+175.050
 Art. 98
 3. curatella, premissa, consequenzas
 1
 Sche ordinaziuns da la regenza u sche cundiziuns e pretensiuns sin basa da la
-lescha davart la gulivaziun da finanzas intercommunala 2) na bastan betg u na vegnan
+lescha davart la gulivaziun da finanzas intercommunala 1) na bastan betg u na vegnan
 betg observadas, po la regenza metter ina vischnanca per in tschert temp sut
 curatella.
 2
@@ -1226,17 +1452,7 @@ La regenza po delegar in cumissari da la regenza per exequir singulas mesiras da
 controlla, per liquidar dispitas a la buna, per restabilir l'urden disturbà, per sclerir in
 fatg dispitaivel sco er per sustegnair e per cussegliar autoritads communalas
 concernent la liquidaziun da fatschentas difficilas.
-1)
-2)
-
-cf. latiers en spezial ils art. 42 e 77 da questa lescha
-DG 730.200
-
-21
-
-175.050
 2
-
 Sch'ina autoritad communala n'è betg abla da decider u betg abla d'agir en il cas
 singul, po il cumissari da la regenza prender ina decisiun en atgna cumpetenza empè
 da l'autoritad communala. *
@@ -1246,7 +1462,7 @@ Art. 100
 5. sancziuns
 1
 La regenza po relaschar sias ordinaziuns a las autoritads communalas cun renviar a
-la smanatscha penala da l'artitgel 292 dal cudesch penal svizzer1).
+la smanatscha penala da l'artitgel 292 dal cudesch penal svizzer2).
 2
 En cas che l'obligaziun d'uffizi vegn violada grevamain u en cas ch'i vegn refusà
 permanentamain d'observar ordinaziuns da las instanzas chantunalas da
@@ -1261,6 +1477,15 @@ d'execuziun a quellas.
 En spezial pon ils organs da la polizia chantunala vegnir mess a disposiziun a las
 vischnancas. *
 
+1)
+2)
+
+DG 730.200
+CS 311.0
+
+25
+
+175.050
 11. Disposiziuns finalas
 Art. 102
 I. Dretg abolì
@@ -1269,32 +1494,14 @@ Cun l'entrada en vigur da questa lescha vegnan abolidas tut las disposiziuns dal
 dretg chantunal che stattan en cuntradicziun cun quella, en spezial:
 a)
 ils artitgels 12, 13 e 14 da la lescha davart il domicil da burgais svizzers dals
-12 da zercladur 18742) e las disposiziuns executivas respectivas dals 2
-d'october 19193) e dals 27 da matg 19584);
+12 da zercladur 18741) e las disposiziuns executivas respectivas dals 2
+d'october 19192) e dals 27 da matg 19583);
 b)
 l'artitgel 160 da la lescha introductiva tar il cudesch civil svizzer dals 5 da
-mars 19445);
+mars 19444);
 c)
 l'artitgel 5 da la lescha davart il diever dals dretgs politics en il chantun
-Grischun dals 7 d'october 19626).
-
-1)
-2)
-3)
-4)
-5)
-6)
-
-22
-
-CS 311.0
-vDG 28
-vDG 32
-CUL 1958, 86 (§§ 2 e 3)
-vDG 260 (LItCCS vesair DG 210.100)
-CUL 1962, 186 (lescha vesair DG 150.100)
-
-175.050
+Grischun dals 7 d'october 19625).
 Art. 103
 II. Zavrada da la proprietad
 1
@@ -1317,9 +1524,25 @@ III. Disposiziuns transitoricas tar la revisiun parziala dals 31 d'avust
 1
 Entaifer dus onns a partir da l'entrada en vigur da questa lescha ston ils circuls
 reglar en la constituziun la cumposiziun dal cussegl cirquital.
-Art. 103b * Corporaziuns burgaisas
+Art. 103b * IV. Corporaziuns burgaisas *
 1
 Las corporaziuns burgaisas existentas suttastattan a las disposiziuns da l'artitgel 82.
+
+1)
+2)
+3)
+4)
+5)
+
+26
+
+vDG 28
+vDG 32
+CUL 1958, 86 (§§ 2 e 3)
+vDG 260 (LItCCS vesair DG 210.100)
+CUL 1962, 186 (lescha vesair DG 150.100)
+
+175.050
 Art. 103c *
 
 V. Disposiziuns transitoricas tar la revisiun parziala dals 23 d'avrigl
@@ -1344,10 +1567,6 @@ da pajar contribuziuns, premess ch'ils statuts na prevesian betg insatge auter u
 las vischnancas da la corporaziun regiunala na chattian betg in'autra enclegientscha.
 Las corporaziuns regiunalas communitgeschan a la regenza la terminaziun da la
 procedura da liquidaziun ed uschia gist er lur schliaziun.
-
-23
-
-175.050
 Art. 103e * 3. lavurs da schliaziun
 1
 Er suenter il mument che las corporaziuns regiunalas èn vegnidas schliadas, èn ils
@@ -1371,7 +1590,12 @@ Las corporaziuns regiunalas surlaschan gratuitamain a la regiun ils meds da lavu
 il mobigliar sco er ils bains immobigliars ed ils dretgs reals limitads ch'èn avant
 maun il mument da la surdada e che vegnan duvrads da la regiun. L'inscripziun en il
 register funsil vegn fatga gratuitamain sin annunzia da la regiun.
+
+27
+
+175.050
 2
+
 Sche la corporaziun regiunala e la regiun na chattan nagina enclegientscha davart
 l'attribuziun da bains immobigliars e da dretgs reals limitads, decida la regenza
 definitivamain.
@@ -1387,13 +1611,13 @@ Ils statuts ston vegnir relaschads a norma da l'artitgel 62e.
 Fin il pli tard l'ultim mais avant che la divisiun dal chantun en regiuns entra en
 vigur ston ils statuts vegnir inoltrads a la regenza per l'approvaziun.
 Art. 104
-IV. Entrada en vigur *
+VI. Entrada en vigur *
 1
 La regenza fixescha il termin da l'entrada en vigur. 1)
 
 1)
 
-24
+28
 
 messa en vigur cun CR dals 10 da zercladur 1974 per il 1. da fanadur 1974
 
@@ -1655,7 +1879,7 @@ revisiun totala
 Publicaziun en la CUL
 -
 
-25
+29
 
 175.050
 Conclus
@@ -1726,7 +1950,7 @@ Conclus
 31-08-2006
 31-08-2006
 
-26
+30
 
 Entrada en vigur
 01-07-2006
@@ -1974,6 +2198,36 @@ Conclus
 14-02-2012
 14-02-2012
 14-02-2012
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 13-01-2015
 13-01-2015
 13-01-2015
@@ -2012,13 +2266,43 @@ Entrada en vigur
 01-07-2012
 01-07-2012
 01-07-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-02-2015
-01-02-2015
-01-02-2015
-01-02-2015
-01-02-2015
-01-02-2015
-01-02-2015
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 Art. 93 al. 4
@@ -2050,13 +2334,43 @@ Art. 89 al. 1
 Art. 89 al. 2
 Art. 89 al. 3
 Art. 103b
+Art. 97
+Art. 97 al. 4
+Art. 97a
+Art. 97b
+Art. 1 al. 1
+Art. 9 al. 1
+Art. 9 al. 1, c)
+Art. 9 al. 1, g)
+Art. 9 al. 1, i)
+Art. 10 al. 1
+Art. 10 al. 1, e)
+Art. 10 al. 2
+Art. 49 al. 3
+Art. 50 al. 1, a)
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 50 al. 5
+Art. 51
+Art. 51 al. 1
+Art. 52
 Art. 52 al. 1, i)
-Art. 103c
-Art. 103d
-Art. 103e
-Art. 103f
-Art. 103g
-Art. 103h
+Art. 52 al. 1, l)
+Art. 53
+Art. 53 al. 1
+Art. 53 al. 1, b)
+Art. 54
+Art. 54 al. 1
+Art. 55
+Art. 55 al. 1
+Art. 56
+Art. 56 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
+Art. 57
+Art. 58
+Art. 59
+Art. 61
 
 Modificaziun
 integraziun
@@ -2088,13 +2402,43 @@ midada
 midada
 integraziun
 integraziun
+midada dal titel
+aboliziun
+integraziun
+integraziun
 midada
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2006, 3310
@@ -2105,6 +2449,36 @@ Publicaziun en la CUL
 2010, 2402
 2010, 2402
 2010, 2550
+2014-031
+2014-031
+2014-031
+2014-031
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2015-005
 2015-005
 2015-005
@@ -2113,7 +2487,155 @@ Publicaziun en la CUL
 2015-005
 2015-005
 
-27
+31
+
+175.050
+Conclus
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+
+32
+
+Entrada en vigur
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-02-2015
+01-01-2016
+
+Element
+Art. 62'
+Art. 62a
+Art. 62b
+Art. 62c
+Art. 62d
+Art. 62e
+Art. 62f
+Art. 62g
+Art. 62h
+Art. 62i
+Art. 62k
+Art. 62l
+Art. 62m
+Art. 62n
+Art. 62o
+Art. 62p
+Art. 62q
+Art. 90
+Art. 95 al. 1
+Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
+Art. 104
+
+Modificaziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+midada
+midada dal titel
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+
+Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 175.050
 
@@ -2121,6 +2643,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1
+Art. 1 al. 1
 Art. 2
 Art. 3
 Art. 4
@@ -2134,18 +2657,25 @@ Art. 6
 Art. 7
 Art. 8
 Art. 9
+Art. 9 al. 1
 Art. 9 al. 1, a)
+Art. 9 al. 1, c)
 Art. 9 al. 1, e)
 Art. 9 al. 1, f)
+Art. 9 al. 1, g)
+Art. 9 al. 1, i)
 Art. 9 al. 1, i)
 Art. 9 al. 1, k)
 Art. 10
+Art. 10 al. 1
 Art. 10 al. 1
 Art. 10 al. 1, a)
 Art. 10 al. 1, b)
 Art. 10 al. 1, d)
 Art. 10 al. 1, e)
+Art. 10 al. 1, e)
 Art. 10 al. 1, f)
+Art. 10 al. 2
 Art. 11 al. 1
 Art. 11 al. 3
 Art. 12 al. 1
@@ -2172,20 +2702,11 @@ Art. 36 al. 1
 Art. 37
 Art. 38 al. 2
 Art. 39 al. 1
-Art. 39 al. 2
-Art. 39 al. 3
-Art. 39 al. 4
-Art. 40
-Art. 41 al. 2
-Art. 42
-Art. 43
-Art. 44
-
-28
 
 Conclus
 28-04-1974
 07-12-2005
+13-01-2015
 07-12-2005
 07-12-2005
 07-12-2005
@@ -2199,18 +2720,25 @@ Conclus
 07-12-2005
 07-12-2005
 07-12-2005
+13-01-2015
 07-12-2005
+13-01-2015
 07-12-2005
 12-03-1995
+13-01-2015
+07-12-2005
+13-01-2015
 07-12-2005
 07-12-2005
 07-12-2005
-07-12-2005
+13-01-2015
 07-12-2005
 26-11-2000
 12-03-1995
 07-12-2005
+13-01-2015
 07-12-2005
+13-01-2015
 07-12-2005
 07-12-2005
 07-12-2005
@@ -2237,18 +2765,11 @@ Conclus
 26-11-2000
 26-11-2000
 26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-31-08-2006
-31-08-2006
-31-08-2006
 
 Entrada en vigur
 01-07-1974
 01-07-2006
+01-01-2016
 01-07-2006
 01-07-2006
 01-07-2006
@@ -2262,18 +2783,25 @@ Entrada en vigur
 01-07-2006
 01-07-2006
 01-07-2006
+01-01-2016
 01-07-2006
+01-01-2016
 01-07-2006
 01-07-1995
+01-01-2016
+01-07-2006
+01-01-2016
 01-07-2006
 01-07-2006
 01-07-2006
-01-07-2006
+01-01-2016
 01-07-2006
 01-01-2001
 01-07-1995
 01-07-2006
+01-01-2016
 01-07-2006
+01-01-2016
 01-07-2006
 01-07-2006
 01-07-2006
@@ -2300,18 +2828,11 @@ Entrada en vigur
 01-01-2001
 01-01-2001
 01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2009
-01-01-2009
-01-01-2009
 
 Modificaziun
 emprima versiun
 revisiun totala
+midada
 revisiun totala
 revisiun totala
 aboliziun
@@ -2328,15 +2849,22 @@ midada dal titel
 midada
 midada
 midada
+midada
+midada
+midada
 integraziun
+midada
 integraziun
 midada dal titel
 midada
 midada
 midada
 midada
+midada
 integraziun
+midada
 integraziun
+midada
 midada
 integraziun
 midada
@@ -2363,24 +2891,34 @@ midada
 aboliziun
 midada
 midada
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
 
 Publicaziun en la CUL
+2015-005
 2010, 2402
 2010, 2402
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 2010, 2550
 2006, 3310
 -
 
+33
+
 175.050
 Element
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39 al. 4
+Art. 40
+Art. 41 al. 2
+Art. 42
+Art. 43
+Art. 44
 Art. 44a
 Art. 45
 Art. 46
@@ -2389,28 +2927,312 @@ Art. 48
 Art. 49 al. 1
 Art. 49 al. 2
 Art. 49 al. 3
+Art. 49 al. 3
 Art. 49 al. 4
 Art. 50
 Art. 50
 Art. 50 al. 1, a)
+Art. 50 al. 1, a)
 Art. 50 al. 1, b)
+Art. 50 al. 2
+Art. 50 al. 3
 Art. 50 al. 3
 Art. 50 al. 4
+Art. 50 al. 5
 Art. 51
+Art. 51
+Art. 51 al. 1
 Art. 51 al. 2
 Art. 52
+Art. 52
 Art. 52 al. 1, i)
+Art. 52 al. 1, l)
 Art. 53
+Art. 53
+Art. 53 al. 1
+Art. 53 al. 1, b)
 Art. 54
+Art. 54
+Art. 54 al. 1
 Art. 55
+Art. 55
+Art. 55 al. 1
 Art. 55 al. 4
 Art. 56
+Art. 56
+Art. 56 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
+Art. 57
 Art. 57
 Art. 58
+Art. 58
+Art. 59
 Art. 59
 Art. 60
 Art. 61
+Art. 61
 Art. 62
+Art. 62'
+Art. 62a
+Art. 62b
+Art. 62c
+
+34
+
+Conclus
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+31-08-2006
+31-08-2006
+31-08-2006
+31-08-2006
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+19-10-2011
+19-10-2011
+13-01-2015
+19-10-2011
+26-11-2000
+07-12-2005
+07-12-2005
+13-01-2015
+07-12-2005
+13-01-2015
+07-12-2005
+13-01-2015
+14-02-2012
+13-01-2015
+07-12-2005
+13-01-2015
+13-01-2015
+31-08-2006
+07-12-2005
+13-01-2015
+13-01-2015
+13-01-2015
+07-12-2005
+13-01-2015
+13-01-2015
+13-01-2015
+07-12-2005
+13-01-2015
+13-01-2015
+07-12-2005
+13-01-2015
+13-01-2015
+31-08-2006
+07-12-2005
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+07-12-2005
+13-01-2015
+07-12-2005
+13-01-2015
+07-12-2005
+13-01-2015
+07-12-2005
+31-08-2006
+13-01-2015
+26-11-2000
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+
+Entrada en vigur
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2009
+01-01-2009
+01-01-2009
+01-01-2009
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2013
+01-01-2013
+01-01-2016
+01-01-2013
+01-01-2001
+01-07-2006
+01-07-2006
+01-01-2016
+01-07-2006
+01-01-2016
+01-07-2006
+01-01-2016
+01-07-2012
+01-01-2016
+01-07-2006
+01-01-2016
+01-01-2016
+01-01-2007
+01-07-2006
+01-01-2016
+01-02-2015
+01-01-2016
+01-07-2006
+01-01-2016
+01-01-2016
+01-01-2016
+01-07-2006
+01-01-2016
+01-01-2016
+01-07-2006
+01-01-2016
+01-01-2016
+01-01-2007
+01-07-2006
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-07-2006
+01-01-2016
+01-07-2006
+01-01-2016
+01-07-2006
+01-01-2016
+01-07-2006
+01-01-2007
+01-01-2016
+01-01-2001
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+
+Modificaziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+integraziun
+revisiun totala
+midada dal titel
+midada
+aboliziun
+midada
+midada
+integraziun
+aboliziun
+aboliziun
+midada
+revisiun totala
+midada dal titel
+midada
+midada
+revisiun totala
+midada dal titel
+midada
+midada
+revisiun totala
+midada dal titel
+midada
+midada
+revisiun totala
+midada dal titel
+midada
+revisiun totala
+midada dal titel
+midada
+integraziun
+revisiun totala
+midada dal titel
+midada
+midada
+midada
+revisiun totala
+aboliziun
+revisiun totala
+aboliziun
+revisiun totala
+aboliziun
+revisiun totala
+revisiun totala
+aboliziun
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+175.050
+Element
+Art. 62d
+Art. 62e
+Art. 62f
+Art. 62g
+Art. 62h
+Art. 62i
+Art. 62k
+Art. 62l
+Art. 62m
+Art. 62n
+Art. 62o
+Art. 62p
+Art. 62q
 Titel 7.
 Art. 63
 Art. 64
@@ -2447,229 +3269,11 @@ Art. 83 al. 3
 Art. 85
 Art. 87
 Art. 88
-
-Conclus
-31-08-2006
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-19-10-2011
-19-10-2011
-19-10-2011
-26-11-2000
-07-12-2005
-07-12-2005
-07-12-2005
-07-12-2005
-14-02-2012
-07-12-2005
-31-08-2006
-07-12-2005
-13-01-2015
-07-12-2005
-07-12-2005
-07-12-2005
-31-08-2006
-07-12-2005
-07-12-2005
-07-12-2005
-07-12-2005
-07-12-2005
-31-08-2006
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-26-11-2000
-31-08-2006
-31-08-2006
-07-12-2005
-14-02-2012
-14-02-2012
-14-02-2012
-14-02-2012
-12-06-1994
-14-02-2012
-14-02-2012
-14-02-2012
-14-02-2012
-07-12-2005
-07-12-2005
-19-10-2011
-14-02-2012
-14-02-2012
-07-12-2005
-31-08-2006
-26-11-2000
-07-12-2005
-31-08-2006
-
-Entrada en vigur
-01-01-2009
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2013
-01-01-2013
-01-01-2013
-01-01-2001
-01-07-2006
-01-07-2006
-01-07-2006
-01-07-2006
-01-07-2012
-01-07-2006
-01-01-2007
-01-07-2006
-01-02-2015
-01-07-2006
-01-07-2006
-01-07-2006
-01-01-2007
-01-07-2006
-01-07-2006
-01-07-2006
-01-07-2006
-01-07-2006
-01-01-2007
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2001
-01-01-2007
-01-01-2007
-01-07-2006
-01-07-2012
-01-07-2012
-01-07-2012
-01-07-2012
-12-06-1994
-01-07-2012
-01-07-2012
-01-07-2012
-01-07-2012
-01-07-2006
-01-07-2006
-01-01-2013
-01-07-2012
-01-07-2012
-01-07-2006
-01-01-2007
-01-01-2001
-01-07-2006
-01-01-2007
-
-Modificaziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-midada
-midada
-integraziun
-revisiun totala
-midada dal titel
-midada
-midada
-integraziun
-aboliziun
-revisiun totala
-midada
-revisiun totala
-midada
-revisiun totala
-revisiun totala
-revisiun totala
-integraziun
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-midada
-revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-midada
-revisiun totala
-midada
-aboliziun
-revisiun totala
-midada
-midada
-midada
-integraziun
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-integraziun
-integraziun
-midada
-midada dal titel
-midada
-midada
-midada
-aboliziun
-revisiun totala
-revisiun totala
-
-Publicaziun en la CUL
-2006, 3310
-2015-005
-2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
-
-29
-
-175.050
-Element
 Art. 89
 Art. 89 al. 1
 Art. 89 al. 2
 Art. 89 al. 3
+Art. 90
 Art. 90
 Art. 91
 Art. 91 al. 1
@@ -2681,36 +3285,64 @@ Art. 94
 Art. 94 al. 3
 Titel 10.
 Art. 95
-Art. 95 al. 2
-Art. 96 al. 1
-Art. 96 al. 2
-Art. 97
-Art. 98 al. 2
-Art. 98 al. 3
-Art. 98 al. 4
-Art. 98 al. 5
-Art. 99 al. 2
-Art. 99 al. 3
-Art. 101 al. 2
-Art. 103 al. 3
-Art. 103a
-Art. 103b
-Art. 103c
-Art. 103d
-Art. 103e
-Art. 103f
-Art. 103g
-Art. 103h
-Art. 104
-
-30
+Art. 95 al. 1
 
 Conclus
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+26-11-2000
+31-08-2006
+31-08-2006
+07-12-2005
+14-02-2012
+14-02-2012
+14-02-2012
+14-02-2012
+12-06-1994
+14-02-2012
+14-02-2012
+14-02-2012
+14-02-2012
+07-12-2005
+07-12-2005
+19-10-2011
+14-02-2012
+14-02-2012
+07-12-2005
+31-08-2006
+26-11-2000
+07-12-2005
+31-08-2006
 26-11-2000
 14-02-2012
 14-02-2012
 14-02-2012
 07-12-2005
+13-01-2015
 26-11-2000
 07-12-2005
 31-08-2006
@@ -2721,10 +3353,211 @@ Conclus
 31-08-2006
 07-12-2005
 07-12-2005
+13-01-2015
+
+Entrada en vigur
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2001
+01-01-2007
+01-01-2007
+01-07-2006
+01-07-2012
+01-07-2012
+01-07-2012
+01-07-2012
+12-06-1994
+01-07-2012
+01-07-2012
+01-07-2012
+01-07-2012
+01-07-2006
+01-07-2006
+01-01-2013
+01-07-2012
+01-07-2012
+01-07-2006
+01-01-2007
+01-01-2001
+01-07-2006
+01-01-2007
+01-01-2001
+01-07-2012
+01-07-2012
+01-07-2012
+01-07-2006
+01-01-2016
+01-01-2001
+01-07-2006
+01-01-2007
+01-07-2011
+01-07-2006
+01-01-2007
+01-07-2006
+01-01-2007
+01-07-2006
+01-07-2006
+01-01-2016
+
+Modificaziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+revisiun totala
+revisiun totala
+revisiun totala
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+revisiun totala
+midada
+aboliziun
+revisiun totala
+midada
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada dal titel
+midada
+midada
+midada
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
+midada
+midada
+integraziun
+revisiun totala
+aboliziun
+revisiun totala
+midada
+midada
+revisiun totala
+revisiun totala
+integraziun
+revisiun totala
+integraziun
+midada
+revisiun totala
+midada
+
+Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+2006, 3310
+2006, 3310
+2006, 3310
+2006, 3310
+2015-005
+2006, 3310
+2006, 3310
+2006, 3310
+2015-005
+
+35
+
+175.050
+Element
+Art. 95 al. 2
+Art. 96 al. 1
+Art. 96 al. 2
+Art. 97
+Art. 97
+Art. 97 al. 4
+Art. 97a
+Art. 97b
+Art. 98 al. 2
+Art. 98 al. 3
+Art. 98 al. 4
+Art. 98 al. 5
+Art. 99 al. 2
+Art. 99 al. 3
+Art. 101 al. 2
+Art. 103 al. 3
+Art. 103a
+Art. 103b
+Art. 103b
+Art. 103c
+Art. 103d
+Art. 103e
+Art. 103f
+Art. 103g
+Art. 103h
+Art. 104
+Art. 104
+
+36
+
+Conclus
 31-08-2006
 07-12-2005
 26-11-2000
 07-12-2005
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 07-12-2005
 07-12-2005
 07-12-2005
@@ -2741,28 +3574,19 @@ Conclus
 13-01-2015
 13-01-2015
 13-01-2015
+13-01-2015
 31-08-2006
+13-01-2015
 
 Entrada en vigur
-01-01-2001
-01-07-2012
-01-07-2012
-01-07-2012
-01-07-2006
-01-01-2001
-01-07-2006
-01-01-2007
-01-07-2011
-01-07-2006
-01-01-2007
-01-07-2006
-01-01-2007
-01-07-2006
-01-07-2006
 01-01-2007
 01-07-2006
 01-01-2001
 01-07-2006
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-07-2006
 01-07-2006
 01-07-2006
@@ -2773,6 +3597,7 @@ Entrada en vigur
 12-06-1994
 01-01-2007
 01-07-2012
+01-01-2016
 01-02-2015
 01-02-2015
 01-02-2015
@@ -2780,37 +3605,28 @@ Entrada en vigur
 01-02-2015
 01-02-2015
 01-01-2007
+01-01-2016
 
 Modificaziun
-revisiun totala
-midada
-midada
-integraziun
-revisiun totala
-revisiun totala
-midada
-midada
-revisiun totala
-revisiun totala
-integraziun
-revisiun totala
-integraziun
-midada
-revisiun totala
 integraziun
 midada
 aboliziun
 revisiun totala
-midada
-midada
+midada dal titel
+aboliziun
 integraziun
 integraziun
 midada
+midada
+integraziun
+integraziun
+midada
 integraziun
 midada
 integraziun
 integraziun
 integraziun
+midada dal titel
 integraziun
 integraziun
 integraziun
@@ -2818,12 +3634,14 @@ integraziun
 integraziun
 integraziun
 midada dal titel
+midada dal titel
 
 Publicaziun en la CUL
 2006, 3310
-2006, 3310
-2006, 3310
-2006, 3310
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3311
 2015-005
 2015-005
@@ -2831,4 +3649,6 @@ Publicaziun en la CUL
 2015-005
 2015-005
 2015-005
+2015-005
 2006, 3311
+2015-005
