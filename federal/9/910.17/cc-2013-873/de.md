@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Verordnung vom 23. Oktober 2013 über Einzelkulturbeiträge im Pflanzenbau und die Zulage für Getreide (Einzelkulturbeitragsverordnung, EKBV)"
 short: "EKBV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.17
 
 (Einzelkulturbeitragsverordnung, EKBV)
-vom 23. Oktober 2013 (Stand am 1. Januar 2015)
+vom 23. Oktober 2013 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 54 Absatz 2, 170 Absatz 3 und 177 Absatz 1
@@ -74,16 +74,6 @@ e.
 
 Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden.
 
-AS 2013 5477
-1
-SR 910.1
-
-1
-
-910.17
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Art. 2
 
 Beitragsberechtigte Bewirtschafter und Bewirtschafterinnen
@@ -97,7 +87,16 @@ a.
 
 natürliche Personen mit zivilrechtlichen Wohnsitz in der Schweiz sind; und
 
+AS 2013 5477
+1
+SR 910.1
+
+1
+
+910.17
 b.
+
+Förderung der Landwirtschaft im Allgemeinen
 
 vor dem 1. Januar des Beitragsjahres das 65. Altersjahr noch nicht vollendet
 haben.
@@ -146,6 +145,10 @@ Futtergräsern und Futterleguminosen ist die schriftliche Festlegung einer besti
 
 Eiweisserbsen und Lupinen zu Futterzwecken mit Getreide ist ein Gewichtsanteil
 der zu Beiträgen berechtigenden Kulturen von mindestens 30 Prozent im Erntegut.
+3 Voraussetzung für die Gewährung des Beitrags für Zuckerrüben ist die Festlegung
+
+einer bestimmten Liefermenge zwischen dem Bewirtschafter oder der Bewirtschafterin und den Zuckerfabriken durch einen schriftlichen Vertrag. Im konventionellen
+Anbau wird der Normalbeitrag bei einer vereinbarten Liefermenge von mindestens
 2
 3
 4
@@ -163,10 +166,6 @@ Einzelkulturbeitragsverordnung
 
 910.17
 
-3 Voraussetzung für die Gewährung des Beitrags für Zuckerrüben ist die Festlegung
-
-einer bestimmten Liefermenge zwischen dem Bewirtschafter oder der Bewirtschafterin und den Zuckerfabriken durch einen schriftlichen Vertrag. Im konventionellen
-Anbau wird der Normalbeitrag bei einer vereinbarten Liefermenge von mindestens
 8 Tonnen Zucker je Hektare und im biologischen Anbau von mindestens 6 Tonnen
 Zucker je Hektare (Mindestertrag) ausgerichtet. Der Normalbeitrag wird reduziert,
 wenn die vereinbarte Liefermenge den Mindestertrag nicht erreicht. In diesem Fall
@@ -201,9 +200,9 @@ e. für Ackerbohnen, Eiweisserbsen und Lupinen zu Futterzwecken sowie Mischungen
 
 1000
 
-f. für Zuckerrüben zur Zuckerherstellung:
+f.7 für Zuckerrüben zur Zuckerherstellung:
 
-1600
+1800
 
 Art. 6
 
@@ -215,18 +214,22 @@ Beitragssätze den Sätzen für das Inland.
 2 Von
 
 den Einzelkulturbeiträgen werden die Direktzahlungen der Europäischen
-Union (EU) abgezogen, die für angestammte Flächen in der ausländischen Wirtschaftszone gemäss Verordnung (EG) Nr. 73/20097 ausgerichtet werden, soweit
-diese nicht nach Artikel 54 Absatz 2 der Direktzahlungsverordnung vom 23. Oktober 20138 von den Direktzahlungen abgezogen werden.
+Union (EU) abgezogen, die für angestammte Flächen in der ausländischen Wirtschaftszone gemäss Verordnung (EG) Nr. 73/20098 ausgerichtet werden, soweit
+diese nicht nach Artikel 54 Absatz 2 der Direktzahlungsverordnung vom 23. Oktober 20139 von den Direktzahlungen abgezogen werden.
 3 Für die Berechnung der Abzüge sind die Direktzahlungen der EU massgebend, die
 
 für das Vorjahr ausgerichtet wurden.
+
 6
 7
-
 8
+
+9
 
 Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2015
 (AS 2015 1745).
+Fassung gemäss Ziff. I der V vom 20. April 2016, in Kraft seit 1. Jan. 2016
+(AS 2016 1273).
 Verordnung (EG) Nr. 73/2009 des Rates vom 19. Jan. 2009 mit gemeinsamen Regeln für
 Direktzahlungen im Rahmen der gemeinsamen Agrarpolitik und mit bestimmten Stützungsregelungen für Inhaber landwirtschaftlicher Betriebe und zur Änderung der Verordnungen (EG) Nr. 1290/2005, (EG) Nr. 247/2006, (EG) Nr. 378/2007 sowie zur Aufhebung der Verordnung (EG) Nr. 1782/2003, ABl. L 30 vom 31.1.2009, S. 16; zuletzt
 geändert durch Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1.
@@ -246,7 +249,7 @@ Gesuche
 1 Einzelkulturbeiträge werden nur auf Gesuch hin ausgerichtet.
 2 Das Gesuch muss durch den Bewirtschafter oder die Bewirtschafterin eines Be-
 
-triebs nach Artikel 6 LBV9 oder einer Betriebsgemeinschaft nach Artikel 10 LBV,
+triebs nach Artikel 6 LBV10 oder einer Betriebsgemeinschaft nach Artikel 10 LBV,
 der oder die den Betrieb am 31. Januar bewirtschaftet an die vom Wohnsitzkanton
 oder bei juristischen Personen an die vom Sitzkanton bezeichnete Behörde eingereicht werden.
 3 Das Gesuch muss insbesondere folgende Angaben enthalten:
@@ -257,7 +260,7 @@ die Kulturen nach Artikel 1, für die Beiträge beantragt werden;
 
 b.
 
-die voraussichtlichen Betriebs- und Strukturdaten am 1. Mai nach der Verordnung vom vom 23. Oktober 201310 über Informationssysteme im Bereich
+die voraussichtlichen Betriebs- und Strukturdaten am 1. Mai nach der Verordnung vom vom 23. Oktober 201311 über Informationssysteme im Bereich
 der Landwirtschaft;
 
 c.
@@ -280,12 +283,6 @@ kann mit handschriftlicher Unterzeichnung oder mit elektronischer Signatur nach
 Vorgabe des Kantons erfolgen.
 6 Der Kanton bestimmt:
 
-9
-10
-11
-
-4
-
 a.
 
 ob das Gesuch in Papierform oder elektronisch einzureichen ist;
@@ -294,7 +291,21 @@ b.
 
 ob Gesuche, die elektronisch eingereicht werden, mit einer qualifizierten
 elektronischen Signatur nach Artikel 2 Buchstabe c des Bundesgesetzes vom
-19. Dezember 200311 über die elektronische Signatur versehen werden können.
+19. Dezember 200312 über die elektronische Signatur versehen werden können.
+
+Art. 8
+
+Gesuchstermine und Fristen
+
+1 Das Gesuch für Einzelkulturbeiträge ist bei der vom zuständigen Kanton bezeich-
+
+neten Behörde zwischen dem 15. Januar und dem 28. Februar einzureichen.
+
+10
+11
+12
+
+4
 
 SR 910.91
 SR 919.117.71
@@ -302,15 +313,8 @@ SR 943.03
 
 Einzelkulturbeitragsverordnung
 
-Art. 8
-
 910.17
 
-Gesuchstermine und Fristen
-
-1 Das Gesuch für Einzelkulturbeiträge ist bei der vom zuständigen Kanton bezeich-
-
-neten Behörde zwischen dem 15. Januar und dem 28. Februar einzureichen.
 2 Die Kantone können innerhalb der Frist nach Absatz 1 einen Gesuchstermin fest-
 
 legen.
@@ -323,7 +327,7 @@ Meldepflicht
 bezeichneten Behörde schriftlich zu melden, wenn sich nach der Gesuchseinreichung herausstellt, dass die Angaben im Gesuch geändert werden müssen. Die
 Meldung hat vor den Anpassungen der Bewirtschaftung zu erfolgen.
 1bis Kann der Bewirtschafter oder die Bewirtschafterin die Anforderungen für Einzelkulturbeiträge, die er oder sie im Gesuch beantragt hat, nicht erfüllen, so hat er
-oder sie dies umgehend der zuständigen kantonalen Stelle zu melden.12
+oder sie dies umgehend der zuständigen kantonalen Stelle zu melden.13
 2 Nachträgliche Veränderungen von Flächen und Hauptkulturen sowie Bewirtschaf-
 
 terwechsel sind bis zum 1. Mai nachzumelden.
@@ -359,8 +363,12 @@ möglich.
 2 Der Kanton berechnet die Beiträge aus Nachbearbeitungen spätestens am
 20. November. Er fordert den entsprechenden Gesamtbetrag bis am 25. November
 mit Angabe der einzelnen Beiträge beim BLW an.
+3 Der Kanton liefert dem BLW bis zum 31. Dezember die elektronischen Auszah-
 
-12
+lungsdaten über die Einzelkulturbeiträge. Diese müssen mit den Beträgen nach den
+Absätzen 1 und 2 übereinstimmen.
+
+13
 
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3963).
@@ -371,10 +379,6 @@ Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 
 Förderung der Landwirtschaft im Allgemeinen
 
-3 Der Kanton liefert dem BLW bis zum 31. Dezember die elektronischen Auszah-
-
-lungsdaten über die Einzelkulturbeiträge. Diese müssen mit den Beträgen nach den
-Absätzen 1 und 2 übereinstimmen.
 4 Das BLW kontrolliert die Auszahlungslisten des Kantons und überweist diesem
 
 den Gesamtbetrag.
@@ -395,7 +399,7 @@ Grundsatz
 kontrolliert die Bewirtschaftungsart und beurteilt vor der Ernte den Stand der Kulturen.
 2 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 23. Oktober 201313 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.
+nung vom 23. Oktober 201314 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.
 3 Die Kontrollen werden teilweise ohne Voranmeldung durchgeführt.
 
 Art. 15
@@ -423,7 +427,7 @@ trolle, so kann er oder sie innerhalb der drei folgenden Werktage verlangen, das
 Kanton innerhalb von 48 Stunden eine weitere Betriebs- oder Feldkontrolle durchführt.
 3 Das beanstandete Feld darf vor der Überprüfung nicht abgeerntet werden.
 
-13
+14
 
 6
 
@@ -446,7 +450,7 @@ zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
 seinem Kantonsgebiet durchgeführten Kontrollen und seine Überwachungstätigkeit.
 
 5. Abschnitt: Verwaltungssanktionen
-Art. 1814
+Art. 1815
 
 Kürzung und Verweigerung der Beiträge
 
@@ -454,7 +458,7 @@ Kürzung und Verweigerung der Beiträge
 2 Sie erstellen jährlich einen Bericht über die von ihnen verfügten Kürzungen und
 
 Verweigerungen von Beiträgen. Die vollständige Erfassung im zentralen Informationssystem für Kontrolldaten nach dem Artikel 165d LwG gilt als Bericht.
-Art. 1915
+Art. 1916
 
 Höhere Gewalt
 
@@ -483,11 +487,11 @@ liegt und die auf der Betriebsfläche grössere Schäden anrichtet.
 von zehn Tagen nach Bekanntwerden der zuständigen kantonalen Behörde schriftlich melden und der Meldung die entsprechenden Beweise beilegen.
 4 Die Kantone regeln das Verfahren.
 
-Art. 20–2416
+Art. 20–2417
 
-14
 15
 16
+17
 
 Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3963).
@@ -516,14 +520,14 @@ Art. 26
 
 Aufhebung eines anderen Erlasses
 
-Die Ackerbaubeitragsverordnung vom 7. Dezember 199817 wird aufgehoben.
+Die Ackerbaubeitragsverordnung vom 7. Dezember 199818 wird aufgehoben.
 Art. 27
 
 Übergangsbestimmungen
 
 1 Für die Fristen der Datenerhebung und die Stichtage im Jahr 2014 gelten die Best-
 
-immungen der Ackerbaubeitragsverordnung vom 7. Dezember 199818.
+immungen der Ackerbaubeitragsverordnung vom 7. Dezember 199819.
 2 Bei Personengesellschaften, die im Jahr 2013 Beiträge nach der Ackerbaubei-
 
 tragsverordnung vom 7. Dezember 1998 erhalten haben, ist bis Ende 2015 das Alter
@@ -534,8 +538,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
-17
 18
+19
 
 8
 
@@ -547,7 +551,7 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 Einzelkulturbeitragsverordnung
 
 910.17
-Anhang19
+Anhang20
 (Art. 18 Abs. 1)
 
 Kürzungen der Einzelkulturbeiträge
@@ -598,7 +602,7 @@ BLW.
 Erfolgen Widerhandlungen vorsätzlich oder wiederholt, so können die
 Kantone die Gewährung von Beiträgen während höchstens fünf Jahren verweigern.
 
-19
+20
 
 Eingefügt durch Ziff. II der V vom 29. Okt. 2014 (AS 2014 3963). Bereinigt gemäss
 Ziff. II der V vom 20. Mai 2015, in Kraft seit 1. Jan. 2015 (AS 2015 1745).
@@ -615,7 +619,7 @@ Kürzungen der Beiträge
 
 2.1
 
-Die Bestimmungen nach Anhang 8 Ziffern 2.2.1–2.2.6 der Direktzahlungsverordnung vom 23. Oktober 201320 (DZV) sind anwendbar, soweit die
+Die Bestimmungen nach Anhang 8 Ziffern 2.2.1–2.2.6 der Direktzahlungsverordnung vom 23. Oktober 201321 (DZV) sind anwendbar, soweit die
 Kürzungen nicht oder nicht vollständig bei den Direktzahlungen vorgenommen werden können. Betragen die Punkte nach Anhang 8 Ziffer 2.2 oder 2.3
 DZV 110 oder mehr, so werden im Beitragsjahr keine Einzelkulturbeiträge
 ausgerichtet.
@@ -640,7 +644,7 @@ Mangel beim Kontrollpunkt
 a. Verspätete Gesuchseinreichung: Kontrolle kann
 ordnungsgemäss durchgeführt werden
 
-20
+21
 
 10
 
