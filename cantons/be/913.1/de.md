@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/101063/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Gesetz
 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)
-vom 16.06.1997 (Stand 01.01.2012)
+vom 16.06.1997 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 703 des Zivilgesetzbuches vom 10. Dezember 1907 1), Artikel
-77 Absatz 4 und Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über die
-Förderung der Landwirtschaft und die Erhaltung des Bauernstandes 2), Artikel 33
-ff. des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen 3), Artikel
-50 des Bundesgesetzes vom 4. Oktober 1991 über den Wald 4) und in Ausführung von Artikel 51 der Kantonsverfassung5),
+gestützt auf Artikel 703 des Zivilgesetzbuches vom 10. Dezember 1907 1), Artikel 77 Absatz 4 und Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über
+die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes 2), Artikel 33 ff. des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen 3),
+Artikel 50 des Bundesgesetzes vom 4. Oktober 1991 über den Wald4) und in
+Ausführung von Artikel 51 der Kantonsverfassung5),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -38,7 +37,8 @@ gelten als baubewilligungsfrei im Sinne von Artikel 1 Absatz 3 Buchstabe b aa
 des Baugesetzes vom 9. Juni 19856).
 3
 
-Unter Vorbehalt der Vorschriften des Baulandumlegungsdekretes sind die folgenden Bestimmungen sinngemäss anwendbar, wenn das für Strassen und andere Werke erforderliche Land auf dem Wege der Landumlegung beschafft
+Unter Vorbehalt der Vorschriften des Baulandumlegungsdekretes sind die folgenden Bestimmungen sinngemäss anwendbar, wenn das für Strassen und
+andere Werke erforderliche Land auf dem Wege der Landumlegung beschafft
 wird.
 4
 
@@ -61,9 +61,9 @@ BSG 721.0
 2)
 3)
 
-2
-
 913.1
+
+2
 
 Art. 2
 Trägerin
@@ -142,8 +142,8 @@ Inhaberinnen und Inhabern eines selbständigen und dauernden Rechts sowie
 Bergbauberechtigten wird keine Bodenfläche angerechnet.
 4
 
-Die an der Beschlussfassung nicht mitwirkenden Stimmberechtigten gelten als
-zustimmend. Sie sind darauf aufmerksam zu machen.
+Die an der Beschlussfassung nicht mitwirkenden Stimmberechtigten gelten
+als zustimmend. Sie sind darauf aufmerksam zu machen.
 Art. 7
 
 3. Abstimmungsvorschriften für Gemeinden und andere Körperschaften
@@ -171,9 +171,9 @@ Genehmigung
 1
 Das Unternehmen und die Statuten bedürfen der Genehmigung der Volkswirtschaftsdirektion.
 
-4
-
 913.1
+
+4
 
 2
 
@@ -182,12 +182,7 @@ recht- und zweckmässig sind und im öffentlichen Interesse liegen.
 Art. 11
 Personengemeinschaft als Trägerin
 1
-Bei gemeinschaftlichen Unternehmen, deren Trägerin nicht bereits eine Körperschaft bildet, entsteht nach der Annahme des Unternehmens bis zur Genehmigung
-eine
-sämtliche
-Beteiligten
-umfassende
-öffentlichrechtliche
+Bei gemeinschaftlichen Unternehmen, deren Trägerin nicht bereits eine Körperschaft bildet, entsteht nach der Annahme des Unternehmens bis zur Genehmigung eine sämtliche Beteiligten umfassende öffentlichrechtliche
 Gemeinschaft ohne Rechtspersönlichkeit.
 2
 
@@ -213,8 +208,7 @@ Art. 12
 Sanktionen und Ausstand
 1
 Die Volkswirtschaftsdirektion kann die Organe, Mitglieder und Beauftragten
-der Genossenschaft bei grober Nachlässigkeit oder Pflichtverletzung des Amtes
-entheben.
+der Genossenschaft bei grober Nachlässigkeit oder Pflichtverletzung des Amtes entheben.
 2
 
 In diesem Fall kann die zuständige Stelle der Volkswirtschaftsdirektion auf
@@ -222,7 +216,9 @@ Kosten des Unternehmens von Amtes wegen Geschäfte der Genossenschaft
 besorgen, wenn sonst die Durchführung des Unternehmens gefährdet wäre.
 3
 
-Die Mitglieder von Genossenschaftsorganen und die übrigen Beauftragten haben bei Sachgeschäften nach Massgabe des Gemeindegesetzes in den Ausstand zu treten.
+Die Mitglieder von Genossenschaftsorganen und die übrigen Beauftragten
+haben bei Sachgeschäften nach Massgabe des Gemeindegesetzes in den
+Ausstand zu treten.
 
 5
 
@@ -234,9 +230,8 @@ Art. 13
 Verleihung von Rechten an Grund und Boden
 1. Im Beizugsgebiet
 1
-Mit der Genehmigung des Unternehmens verleiht die Volkswirtschaftsdirektion
-der Trägerin die zur Durchführung des Werkes erforderlichen Rechte an Grund
-und Boden.
+Mit der Genehmigung des Unternehmens verleiht die Volkswirtschaftsdirektion der Trägerin die zur Durchführung des Werkes erforderlichen Rechte an
+Grund und Boden.
 2
 
 Die Beteiligten haben alle für das Unternehmen erforderlichen Arbeiten und
@@ -275,10 +270,14 @@ insbesondere des Beizugsgebietes, und der Statuten bedürfen der Genehmigung der
 Aus wichtigen Gründen kann die Volkswirtschaftsdirektion von Amtes wegen
 Projektänderungen anordnen.
 
-6
-
 913.1
 
+6
+
+Art. 17a * Vermarkung
+1
+Nach einer Boden- oder Waldverbesserung sind die betroffenen Grundstücke
+neu zu vermarken.
 Art. 18
 Auflösung
 1
@@ -290,8 +289,8 @@ Die Volkswirtschaftsdirektion kann die Auflösung anordnen, wenn die Genossensch
 Art. 19
 Genehmigung abgeschlossener Unternehmen
 1
-Abgeschlossene Unternehmen bedürfen der Genehmigung der Volkswirtschaftsdirektion, wenn sie Veränderungen an dinglichen Rechten bewirken oder
-solche neu begründen.
+Abgeschlossene Unternehmen bedürfen der Genehmigung der Volkswirtschaftsdirektion, wenn sie Veränderungen an dinglichen Rechten bewirken
+oder solche neu begründen.
 2
 
 Mit der Genehmigung gehen das Eigentum, die beschränkten dinglichen
@@ -312,19 +311,18 @@ Ausführungskosten im Verhältnis der ihnen aus dem Unternehmen erwachsenden Vor
 Nach den Vorschriften der Gesetzgebung und der Kostenverteilungsgrundsätze ermittelte Kostenbeiträge gelten vermutungsweise als vorteilsgerecht.
 4
 
-Dienen Anlagen des Unternehmens auch Personen mit Grundeigentum ausserhalb des Perimeters, so sind diese verpflichtet, ihrem Nutzen entsprechende
-Beiträge zu leisten.
+Dienen Anlagen des Unternehmens auch Personen mit Grundeigentum ausserhalb des Perimeters, so sind diese verpflichtet, ihrem Nutzen entsprechende Beiträge zu leisten.
+
+7
+
+913.1
+
 Art. 21
 Nachzahlung, gesetzliches Pfandrecht
 1
 Die Trägerin eines gemeinschaftlichen Unternehmens kann beschliessen,
 dass bei späteren durch das Unternehmen begünstigten Wertvermehrungen
 während längstens 15 Jahren eine Nachzahlung zu leisten ist.
-
-7
-
-913.1
-
 2
 
 Zur Sicherung der Kostenanteile bei Boden- und Waldverbesserungen und einer Mehrzuteilung besteht zu Gunsten der Trägerin ein gesetzliches Grundpfandrecht im Sinne von Artikel 109b Buchstabe c des Gesetzes vom 28. Mai
@@ -363,17 +361,18 @@ Betreffend Zweckentfremdung von mit öffentlichen Mitteln unterstützten Unterne
 2
 
 Die zuständige Stelle der Volkswirtschaftsdirektion kann aus wichtigen Gründen Ausnahmen vom Zweckentfremdungsverbot erteilen.
-3
-
-Änderungen von Bestandteilen einer Boden- oder Waldverbesserung wie Leitungen, Entwässerungs- und Bewässerungsanlagen stellen keine Zweckentfremdung dar, gehen jedoch zu Lasten der Person, die die Änderung vornehmen will, und bedürfen der Zustimmung der Trägerin.
 
 1)
 
 BSG 211.1
 
+913.1
+
 8
 
-913.1
+3
+
+Änderungen von Bestandteilen einer Boden- oder Waldverbesserung wie Leitungen, Entwässerungs- und Bewässerungsanlagen stellen keine Zweckentfremdung dar, gehen jedoch zu Lasten der Person, die die Änderung vornehmen will, und bedürfen der Zustimmung der Trägerin.
 
 5 Besondere Vorschriften für Zusammenlegungen
 Art. 25
@@ -391,9 +390,8 @@ der Zusammenlegung von landwirtschaftlichen Parzellen zwecks Umverteilung der Be
 b
 der gemeinsamen Bewirtschaftung von Waldparzellen.
 3
-Die Volkswirtschaftsdirektion verfügt im Rahmen der Genehmigung von Unternehmen gemäss Absatz 2 die zur Sicherung erforderlichen Massnahmen. Sie
-kann dabei vorsehen, dass die Neuordnung grundsätzlich während höchstens
-15 Jahren gelten soll.
+Die Volkswirtschaftsdirektion verfügt im Rahmen der Genehmigung von Unternehmen gemäss Absatz 2 die zur Sicherung erforderlichen Massnahmen.
+Sie kann dabei vorsehen, dass die Neuordnung grundsätzlich während höchstens 15 Jahren gelten soll.
 4
 
 Die übrigen Bestimmungen dieses Kapitels gelangen bei Unternehmen nach
@@ -413,19 +411,21 @@ das zur Erleichterung der Neuzuteilung erforderliche Land durch einen entschädi
 
 Für die Ermittlung dieses Wertes kann sie auch Mehrwerte einsetzen, die
 durch bauliche Massnahmen entstehen.
+
+9
+
+913.1
+
 3
 
-Zum Zwecke der Landbeschaffung für Kantons- und Nationalstrassen und andere öffentliche Werke ist die Volkswirtschaftsdirektion berechtigt,
+Zum Zwecke der Landbeschaffung für Kantons- und Nationalstrassen und
+andere öffentliche Werke ist die Volkswirtschaftsdirektion berechtigt,
 a
 b
 
 gegen Entschädigung des Verkehrswertes einen zusätzlichen Abzug anzuordnen oder
 sofern ein zusätzlicher Abzug unzweckmässig wäre und nur die Grundstücke einzelner Grundeigentümerinnen oder Grundeigentümer benötigt
 werden, die Enteignung anzuordnen.
-
-9
-
-913.1
 
 Art. 28
 Neuzuteilung, Vorkaufsrecht und Besitzesübergang
@@ -440,7 +440,8 @@ der Trägerin des Unternehmens bis zum Zeitpunkt der Auflage der Neuzuteilung da
 3
 
 Nach Absteckung der Grundstücks- oder Bewirtschaftungsgrenzen und in der
-Regel nach Erledigung der Einsprachen verfügt die zuständige Stelle der Volkswirtschaftsdirektion den Besitzesübergang.
+Regel nach Erledigung der Einsprachen verfügt die zuständige Stelle der
+Volkswirtschaftsdirektion den Besitzesübergang.
 4
 
 Mit der Erledigung sämtlicher Einsprachen wird die Neuzuteilung für die Beteiligten rechtskräftig.
@@ -465,23 +466,23 @@ gestaffelt auflegen.
 
 Die Trägerin kann zum Zwecke der Orientierung weitere Unterlagen auflegen,
 insbesondere die bei der Erstellung der Pläne zu berücksichtigenden Grundsätze.
+
+913.1
+
+10
+
 Art. 31
 Einsprache
 1
 Gegen Gegenstände des Auflageverfahrens und Einzelverfügungen der Trägerin kann Einsprache erhoben werden.
 2
 
-Unzulässig ist die Einsprache gegen Unterlagen, die lediglich der Orientierung
-dienen.
+Unzulässig ist die Einsprache gegen Unterlagen, die lediglich der Orientierung dienen.
 3
 
 Die Bodenverbesserungskommission entscheidet über Einsprachen gegen
 das Beizugsgebiet.
-
-10
 4
-
-913.1
 
 In den übrigen Fällen erlässt die Trägerin eine beschwerdefähige Verfügung.
 
@@ -515,6 +516,14 @@ Das gleiche Recht kommt den nach Bundesrecht oder Baugesetzgebung befugten Organ
 
 Absatz 1 gilt auch in Fällen, in denen die Vorschriften des Koordinationsgesetzes zur Anwendung gelangen.
 
+1)
+
+BSG 155.21
+
+11
+
+913.1
+
 7 Ausführungs- und Schlussbestimmungen
 Art. 34
 Ausführungbestimmungen
@@ -530,17 +539,7 @@ Art. 35
 Änderungen eines Erlasses
 1
 Folgender Erlass wird geändert:
-Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht: 2)
-1)
-2)
-
-BSG 155.21
-BSG 215.124.1
-
-11
-
-913.1
-
+Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht: 1)
 Art. 36
 Aufhebung von Erlassen
 1
@@ -568,9 +567,13 @@ RRB Nr. 2685 vom 19. November 1997:
 Inkraftsetzung auf den 1. Januar 1998
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 21. November 1997.
 
-12
+1)
+
+BSG 215.124.1
 
 913.1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -580,6 +583,7 @@ Beschluss
 11.06.2009
 16.06.2011
 16.06.2011
+08.06.2015
 
 Inkrafttreten
 01.01.1998
@@ -588,6 +592,7 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2016
 
 Element
 Erlass
@@ -596,6 +601,7 @@ Art. 33 Abs. 1
 Art. 3
 Art. 21 Abs. 2
 Art. 21 Abs. 3
+Art. 17a
 
 Änderung
 Erstfassung
@@ -604,6 +610,7 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 
 BAG-Fundstelle
 97-128
@@ -612,6 +619,7 @@ BAG-Fundstelle
 09-147
 11-116
 11-116
+15-86
 
 13
 
@@ -621,6 +629,7 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 3
+Art. 17a
 Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 32 Abs. 1
@@ -629,6 +638,7 @@ Art. 33 Abs. 1
 Beschluss
 16.06.1997
 11.06.2009
+08.06.2015
 16.06.2011
 16.06.2011
 10.04.2008
@@ -637,6 +647,7 @@ Beschluss
 Inkrafttreten
 01.01.1998
 01.01.2011
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2009
@@ -645,6 +656,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -653,6 +665,7 @@ geändert
 BAG-Fundstelle
 97-128
 09-147
+15-86
 11-116
 11-116
 08-109
