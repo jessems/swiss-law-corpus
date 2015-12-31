@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "611.1"
 title: "Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/97645/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/97647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19169"
 format: "pdf"
 ---
@@ -499,20 +499,48 @@ effectuée entre le compte de fonctionnement et le compte des investissements.
 3
 Toute compensation ne peut être effectuée qu'au sein d'un même
 département.
+Art. 22ter 8
+1
+
+Fonds de compensation des fluctuations de recettes
+
+Un fonds de financement spécial au sens de l'article 9 de la présente loi est
+institué pour la compensation des fluctuations de recettes, dans le but de
+contribuer à l'équilibre du compte de fonctionnement et du compte de
+financement.
+
+611.1
+-9Le fonds peut être alimenté par des recettes fiscales et des recettes fédérales
+non affectées, en particulier lorsqu'elles sont supérieures au budget, ainsi que
+par des recettes apériodiques, notamment celles provenant de la vente du
+patrimoine de l'Etat et des dévolutions. L'alimentation peut intervenir soit au
+moment de l'élaboration du budget, soit au moment de l'établissement du
+compte, à la condition qu'il ne s'ensuive ni insuffisance de financement ni
+excédent de charges.
+3
+Les prélèvements sur le fonds sont autorisés au moment de l'établissement du
+compte à hauteur maximale du manque de recettes fiscales et de recettes
+fédérales non affectées par rapport au budget. Les prélèvements sont
+également autorisés au moment de l'élaboration du budget lorsque ces recettes
+sont en diminution marquée par rapport au budget et au compte précédents.
+4
+La fortune du fonds, en tant que fortune affectée, ne porte pas d'intérêts. Le
+fonds ne peut pas être négatif et son avoir est limité au maximum à 10 pour
+cent des recettes fiscales et des recettes fédérales non affectées.
+2
 
 Section 5:
 Art. 23 4
-1
 
 Planification intégrée pluriannuelle, budget, compte,
 rapport de gestion
 Plan financier, compétence
 
+1
+
 Le Conseil d'Etat établit chaque année pour une durée de quatre ans au moins
 une planification intégrée pluriannuelle et la soumet au Grand Conseil pour
-
-611.1
--9qu'il en prenne connaissance. A cette occasion, le Grand Conseil peut
+qu'il en prenne connaissance. A cette occasion, le Grand Conseil peut
 proposer au Conseil d'Etat des modifications matérielles et temporelles.
 2
 La première année de la planification intégrée pluriannuelle correspond au
@@ -544,7 +572,11 @@ Le Grand Conseil fixe chaque année le budget.
 2
 Le Conseil d'Etat lui soumet pour la session de novembre le projet du budget
 et le message qui l'accompagne.
-Art. 26 4
+
+611.1
+- 10 Art. 26
+
+4
 
 Contenu et structure
 
@@ -570,23 +602,21 @@ Si le budget n'est pas approuvé par le Grand Conseil, le Conseil d'Etat est
 autorisé à engager les dépenses indispensables au fonctionnement de
 l'administration.
 Art. 27 3
-1
 
 Compte et rapport de gestion, compétence
 
+1
+
 Le Conseil d'Etat soumet au Grand Conseil pour la session de juin de l'année
 suivante le compte de l'année précédente et le message qui l'accompagne,
-
-611.1
-- 10 ainsi que le rapport de gestion.
+ainsi que le rapport de gestion.
 2
 Le Grand Conseil examine le compte de l'Etat et le rapport de gestion et
 délibère sur leur approbation.
 Art. 28 4
+1
 
 Contenu et structure
-
-1
 
 Le compte de l'Etat a la même structure que le budget. Il est soumis aux
 mêmes principes.
@@ -605,6 +635,9 @@ f) la classification fonctionnelle des dépenses;
 g) des rapports de controlling faisant le point de la mise en oeuvre des
 mandats de prestations politiques, résultant de la consolidation des
 rapports de controlling stratégiques et opérationnels.
+
+611.1
+- 11 -
 
 Section 6:
 Art. 29
@@ -629,9 +662,10 @@ Art. 30 6 Conseil d'Etat
 Sous réserve de dispositions légales spéciales, les dépenses liées sont décidées
 par le Conseil d'Etat et approuvées avec le budget.
 Art. 30bis 6
-1
 
 Conventions-programmes avec la Confédération
+
+1
 
 La compétence de conclure des conventions-programmes avec la
 Confédération appartient au Conseil d'Etat, sous réserve de l'approbation du
@@ -641,9 +675,7 @@ charge du canton dépasse dix millions de francs.
 Les conventions-programmes approuvées par le Grand Conseil ne peuvent
 être modifiées sans nouvelle approbation de ce dernier, sauf si les incidences
 financières afférentes aux modifications ne dépassent pas le dix pour cent des
-
-611.1
-- 11 incidences financières initiales, ni la limite posée par l'article 29 alinéa 2.
+incidences financières initiales, ni la limite posée par l'article 29 alinéa 2.
 3
 Les conventions-programmes non soumises au Grand Conseil peuvent être
 modifiées par le Conseil d'Etat, sous réserve de l'approbation du Grand
@@ -668,7 +700,9 @@ d) engage les dépenses prévues au budget sous réserve des compétences des
 départements;
 e) décide de l'utilisation anticipée d'un crédit conformément à l'article 21
 alinéa 2 et à l'article 22;
-f) décide des crédits complémentaires et supplémentaires et des
+
+611.1
+- 12 f) décide des crédits complémentaires et supplémentaires et des
 dépassements de crédits dans les limites fixées aux articles 19, 21 et 22;
 g) décide des transactions immobilières jusqu'à concurrence du montant
 délégué pour les crédits d'objet, sans autorisation du Grand Conseil;
@@ -693,18 +727,17 @@ dépense brute à charge du canton. Les subventions reçues par le canton de
 même que les valeurs et objets remis en compensation ne peuvent pas être
 déduits de la dépense brute.
 Art. 32 3
-1
 
 Délégation
+
+1
 
 Le Conseil d'Etat peut déléguer ses compétences aux départements, services
 ou institutions.
 2
 Une ordonnance du Conseil d'Etat fixe les modalités d'exécution de cette
 délégation de compétences et les montants jusqu'à concurrence desquels les
-
-611.1
-- 12 départements, services et institutions sont autorisés à s'engager et à donner des
+départements, services et institutions sont autorisés à s'engager et à donner des
 ordres de paiement dans le cadre du budget.
 Art. 33 4
 
@@ -732,7 +765,9 @@ finances.
 2
 Les tâches suivantes lui incombent:
 a) l'organisation de l'ensemble de la comptabilité et des archives comptables;
-b) les propositions de la planification intégrée pluriannuelle, du budget, de
+
+611.1
+- 13 b) les propositions de la planification intégrée pluriannuelle, du budget, de
 crédits supplémentaires et du compte;
 c) l'administration de la comptabilité et de la caisse, pour autant que d'autres
 organes n'en soient pas chargés;
@@ -757,25 +792,24 @@ d'investissement.
 Sous réserve de dispositions légales contraires, il représente le canton devant
 les tribunaux pour le recouvrement de prétentions financières ou pour la
 défense d'intérêts patrimoniaux.
-Art. 34bis 3
-1
+Art. 34bis 3,7
 
 Procédures d'encaissement et de recouvrement
 
+1
+
 En cas de contestation de créances de droit public de l'Etat et sous réserve
 des dispositions légales spéciales, le département dont l'affaire relève du
-
-611.1
-- 13 domaine d'activité statue par voie de décision susceptible de recours auprès du
+domaine d'activité statue par voie de décision susceptible de recours auprès du
 Conseil d'Etat.
 2
 Pour le recouvrement des créances cantonales de droit public, les organes
 chargés des tâches d'encaissement et de recouvrement peuvent consulter et
 utiliser les données fiscales, dans la mesure où celles-ci sont nécessaires à
 l'accomplissement des tâches précitées. Les données fiscales portées à la
-connaissance des organes chargés des tâches d'encaissement et de
-recouvrement sont protégées par le secret de fonction selon l'article 12 de la
-loi sur le statut des fonctionnaires du 11 mai 1983.
+connaissance des organes chargés des tâches d’encaissement et de
+recouvrement sont protégées par le secret de fonction selon l’article 21 de loi
+sur le personnel de l’Etat du Valais.
 3
 Par voie d'ordonnance, le Conseil d'Etat édicte pour le surplus les règles
 concernant les procédures d'encaissement et de recouvrement de créances
@@ -787,6 +821,10 @@ l'intérêt public à une gestion rationnelle des créances de l'Etat.
 
 Chapitre 2: Haute surveillance et surveillance de la gestion
 administrative et contrôle de la gestion financière
+
+611.1
+- 14 -
+
 Section 1:
 
 Champ d'application, but et genre de haute
@@ -820,9 +858,7 @@ But, contenu et genre de haute surveillance et de surveillance
 La haute surveillance et la surveillance de la gestion administrative ont pour
 but de s'assurer de la juste application des principes de la gestion
 administrative, à savoir: la légalité, la proportionnalité, l'efficacité et la
-
-611.1
-- 14 rationalité.
+rationalité.
 2
 Entre autres tâches:
 a) elles apprécient l'organisation et la marche des services, notamment en
@@ -844,6 +880,9 @@ c) la vérification du budget, du compte, des crédits d'engagement et de la
 comptabilité;
 d) le contrôle de l'emploi qui a été fait des crédits budgétaires votés par le
 Grand Conseil.
+
+611.1
+- 15 -
 
 Section 2:
 
@@ -876,18 +915,17 @@ Abrogé.
 
 Section 3:
 Art. 44
-1
 
 3,4
 
 Le contrôle exercé par l'inspection des finances
 Inspection des finances
 
+1
+
 L'Inspection des finances est l'organe administratif supérieur du canton en
 matière de contrôle de la gestion financière et de la réalisation des mandats de
-
-611.1
-- 15 prestations. Elle seconde le Conseil d'Etat et les départements, le Grand
+prestations. Elle seconde le Conseil d'Etat et les départements, le Grand
 Conseil et les commissions des finances et de gestion dans l'exercice de leurs
 tâches de contrôle.
 2
@@ -906,7 +944,9 @@ compte de l'Etat;
 b) d'organiser sur le plan technique et de surveiller les contrôles que doivent
 tenir les services et les offices pour leurs crédits et leurs crédits
 d'engagement;
-c) de contrôler si l'emploi des crédits est conforme aux décisions des
+
+611.1
+- 16 c) de contrôler si l'emploi des crédits est conforme aux décisions des
 instances compétentes;
 d) de vérifier les comptabilités et les inventaires;
 e) de contrôler la réalisation des mandats de prestations.
@@ -941,12 +981,8 @@ mandats.
 Avant de transmettre leurs rapports à l'autorité de surveillance, ils les
 communiquent à l'inspection des finances et donnent à cette dernière toutes les
 indications nécessaires à l'accomplissement de sa mission.
-
-611.1
 3
-
-- 16 L'inspection des finances ordonne l'activité des organes de contrôle internes.
-
+L'inspection des finances ordonne l'activité des organes de contrôle internes.
 Art. 49
 Documentation et renseignements
 1
@@ -964,16 +1000,16 @@ Elles sont tenues de lui apporter l'aide nécessaire à l'exécution de sa missi
 L'inspection des finances peut faire appel à des experts lorsqu'un mandat de
 contrôle nécessite des connaissances particulières.
 Art. 50 3
+1
 
 Rapports
-
-1
 
 L'Inspection des finances consigne par écrit le résultat de toutes ses
 investigations et transmet ses rapports directement au Conseil d'Etat et aux
 présidents des commissions des finances et de gestion du Grand Conseil.
-2
-Elle donne connaissance à l'instance contrôlée de ses observations. Celles-ci
+
+611.1
+- 17 Elle donne connaissance à l'instance contrôlée de ses observations. Celles-ci
 sont accompagnées d'une proposition.
 3
 Lorsqu'une observation ou une proposition n'est pas liquidée dans le délai
@@ -989,6 +1025,8 @@ définitive.
 Lorsque l'inspection des finances constate une éventuelle infraction pénale
 qui se poursuit d'office, elle en informe immédiatement le juge compétent, le
 Conseil d'Etat et les présidents des commissions de gestion et des finances.
+2
+
 Art. 51 3
 
 Relations de service
@@ -1008,9 +1046,7 @@ Art. 52 3 Dispositions d'exécution
 Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi dans des
 ordonnances et des règlements. Le règlement concernant l'Inspection des
 finances est soumis à l'approbation du Grand Conseil.
-
-611.1
-- 17 Art. 53
+Art. 53
 Modifications de dispositions en vigueur
 1
 Le Conseil d'Etat désignera un autre organe que l'inspection des finances
@@ -1032,65 +1068,71 @@ Art. 55
 Entrée en vigueur et dispositions transitoires
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. Il arrête
 les dispositions transitoires et établit par un bilan intermédiaire le bilan de
-départ élaboré conformément aux prescriptions de cette loi.
+
+611.1
+- 18 départ élaboré conformément aux prescriptions de cette loi.
 Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 24 juin
 1980.
 Le président du Grand Conseil: H. Dirren
 Les secrétaires: B. Bumann, A. Burrin
 Intitulé et modifications
-L sur la gestion et le contrôle administratifs
-et financiers du canton du 24 juin 1980
+
+Publication
+
+Loi sur la gestion et le contrôle
+RO/VS 1980, 9
+administratifs et financiers du canton du 24
+juin 1980
 1
 Modification par la révision partielle 2
+RO/VS 1992, 41
 octobre 1991 de la loi sur les routes du 2
 septembre 1965: n.t.: art. 29.
 2
 Modification par la loi sur l'organisation des
+RO/VS 1997, 7
 conseils et les rapports entre les pouvoirs du 28
 mars 1996: a.: art. 39, al. 2, 41-43
 3
 Modification du 13 mai 2004: n.: art. 22bis,
+RO/VS 2004, 117
 31bis, 34bis; n.t.: art. 19, 21, 27, 29, 31, 32,
 34, 44, 50-52
 4
 Modification du 15 décembre 2004: a.: art.
+RO/VS 2005, 43
 40; n.: art. 15bis - 15quinquies; n.t.: art. 1, 3,
 3bis, 5, 22 - 24, 26, 28, 31, 33, 34, 44, 45
 5
 Modification du 10 mai 2007: n.t.: art. 22
+BO No 24/2007
 6
 Modification du 13 septembre 2007: n.: art.
+BO No 28/2010
 16bis, 17bis; 30bis; n.t.: art. 16, 17, 22, 29, 30,
 31bis
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+7
+Modification selon l'art. 71 ch. 4 de la loi sur BO No 48/2010; BO
+le personnel de l'Etat du Valais 19.11.2010
+No 26/2011
+8
+Modification du 16 décembre 2014 (Décret
+BO No 4/2015; BO
+concernant l'application des dispositions sur le No 18/2015; BO No
+frein aux dépenses et à l'endettement dans le
+50/2015
+cadre du budget 2015, ch. 3)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Publication
-RO/VS 1980, 9
-
 Entrée en
 vigueur
-1.5.1981
-
-RO/VS 1992, 41
-
-1.1.1993
-
-RO/VS 1997, 7
-
-1.3.1997
-
-RO/VS 2004, 117
-
-1.12.2004
-
-RO/VS 2005, 43
-
-1.5.2005
-
-BO No 24/2007
-BO No 28/2010
-
-1.12.2007
-1.1.2010
+01.05.1981
+01.01.1993
+01.03.1997
+01.12.2004
+01.05.2005
+01.12.2007
+01.01.2010
+01.07.2011
+01.01.2015
