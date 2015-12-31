@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/169532/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/169534/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ b) aux commissions internes à l’administration entièrement composées de mem
 c) aux structures ou groupes de travail dépendant de l’administration non institués par une loi, un règlement ou un arrêté;
 d) aux corporations et établissements de droit public ainsi qu’aux commissions dépendant de ceux-ci, qui font l’objet d’une législation distincte.
 Art. 2 Durée du mandat
-1 La durée du mandat des membres des commissions est de 5 ans. (8)
-2 Le mandat commence au 1 er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat. (8)
+1 La durée du mandat des membres des commissions est de 5 ans. (9)
+2 Le mandat commence au 1 er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat. (9)
 3 Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
 Art. 3 Renouvellement en cours de mandat
 Il n’est procédé à des désignations complémentaires en raison de vacances en cours de mandat (décès, incapacité, révocation, démission) qu’à défaut de suppléants désignés au
@@ -47,7 +47,7 @@ Publicité
 2 L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission.
 3 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des
 membres de commissions ne sont pas sujettes à recours cantonal.
-4 Le Conseil d’Etat fixe par voie règlementaire les détails de la procédure de nomination.
+4 Le Conseil d’Etat fixe par voie réglementaire les détails de la procédure de nomination.
 
 Chapitre II Composition des commissions
 Art. 5 Critères de composition
@@ -102,7 +102,7 @@ L’article 15 de la loi sur la procédure administrative, du 12 septembre 1985,
 Art. 13 Exhortation
 Lors de l’entrée en fonction des commissaires, le président de la commission doit attirer expressément leur attention sur les obligations mentionnées dans le présent chapitre et sur le
 fait qu’ils s’exposent à des sanctions en cas de violation de ces devoirs.
-Art. 13A(8) Convocation des membres
+Art. 13A(9) Convocation des membres
 1 Les commissions se réunissent selon les rythmes définis par les lois spéciales.
 2 Elles sont convoquées par leur président, ou à la demande d’un quart de leurs membres.
 
@@ -170,8 +170,8 @@ jusqu'au 31 mai 2014.(6)
 7 L'alinéa 6 prime toute disposition légale contraire. (6)
 Modification du 15 octobre 2015
 
-8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1 er juin 2014, prennent fin le 30 novembre 2018. (8)
-9 L’alinéa 8 prime toute disposition légale contraire. (8)
+8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1 er juin 2014, prennent fin le 30 novembre 2018. (9)
+9 L’alinéa 8 prime toute disposition légale contraire. (9)
 
 RSG
 
@@ -196,6 +196,7 @@ Entrée en vigueur
 24.02.2012
 13.09.2012
 12.10.2012
+17.09.2015
 15.10.2015
 
 31.08.2010
@@ -205,6 +206,7 @@ Entrée en vigueur
 29.02.2012
 01.10.2012
 01.01.2013
+01.01.2016
 19.12.2015
 
 Modifications :
@@ -215,6 +217,7 @@ Modifications :
 5. n. : 23/5
 6. n. : 23/6, 23/7
 7. n. : 15/3
-8. n. : 13A, 23/8, 23/9;
+8. a. : 6/2a, 6/2b
+9. n. : 13A, 23/8, 23/9;
 n.t. : 2/1, 2/2;
 a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
