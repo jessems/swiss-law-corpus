@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2012 bis 2015"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/19656/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/19657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -503,9 +503,9 @@ für die Nachsuche von angeschossenem Wild.
 10 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 1) Verlängert
 
-2015_003).
+2015_143).
 
-bis 31.1.2015 durch die Verordnung vom 15.1.2015 (ASF
+bis 31.1.2016 durch die Verordnung vom 11.12.2015 (ASF
 
 Art. 16
 Jagd auf Federwild im Flachland
