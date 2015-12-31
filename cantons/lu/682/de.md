@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61329/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11587"
 format: "pdf"
 ---
@@ -12,18 +12,19 @@ format: "pdf"
 Nr. 682
 Verordnung
 über den Gebührenbezug der Luzerner Polizei
-vom 10. Juni 2003 (Stand 1. Januar 2015)
+vom 10. Juni 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 32 des Gesetzes über die Luzerner Polizei 1 vom 27. Januar 19982,
-auf Antrag des Sicherheitsdepartementes,
+gestützt auf die §§ 32 Absatz 3 und 32a Absatz 3 des Gesetzes über die Luzerner Polizei
+vom 27. Januar 19981,
+auf Antrag des Sicherheitsdepartementes, *
 beschliesst:
 
 § 1
 
 Geltungsbereich
 Diese Verordnung regelt die Erhebung der Gebühren und Auslagen für die Tätigkeiten
-der Luzerner Polizei.
+der Luzerner Polizei2. *
 1
 
 2
@@ -44,20 +45,17 @@ b.
 Dienstleistungen zugunsten von Drittpersonen oder Organisationen, welche mit
 besonderen Gefahren oder Schwierigkeiten verbunden sind, sowie bei Rettungsund Bergungseinsätzen, wenn ein schuldhaftes Verhalten der betreffenden Person
 oder ein anderer Haftungsgrund vorliegt,
-c.
-Dienstleistungen zugunsten von Drittpersonen oder Organisationen für ausserordentliche Aufwendungen, die vorsätzlich oder grobfahrlässig verursacht werden
-oder in überwiegend privatem Interesse liegen.
 1
 
 1
-
 2
 
 *
 
+SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-im Titel, im Ingress sowie in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-SRL Nr. 350
+im Titel und in den §§ 1, 3, 4, 4a, und 6 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei»
+ersetzt.
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2003 218
@@ -66,8 +64,11 @@ G 2003 218
 
 Nr. 682
 
-2
+c.
 
+Dienstleistungen zugunsten von Drittpersonen oder Organisationen für ausserordentliche Aufwendungen, die vorsätzlich oder grobfahrlässig verursacht werden
+oder in überwiegend privatem Interesse liegen.
+2
 Dienstleistungen durch ziviles Fachpersonal der Polizei zugunsten von Dritten werden
 nach Ansätzen, die in der Privatwirtschaft gelten, in Rechnung gestellt.
 
@@ -87,23 +88,31 @@ b.
 
 § 4*
 
-Kostenersatz für Polizeieinsätze bei Veranstaltungen
-Bei Veranstaltungen mit kommerziellem Zweck stellt die Luzerner Polizei dem Veranstalter 100 Prozent der Kosten des Polizeieinsatzes gemäss § 5 in Rechnung. Der kommerzielle Zweck einer Veranstaltung zeigt sich insbesondere in der Rechtspersönlichkeit
-des Veranstalters, der Gewinnorientierung der Veranstaltung, der Professionalisierung
-der Akteurinnen und Akteure, der Erhebung eines Eintrittsgeldes sowie in den Zahlungen an die Funktionärinnen und Funktionäre, welche deren Auslagenersatz übersteigen.
+Kostenersatz bei Veranstaltungen *
+Der kommerzielle Zweck einer Veranstaltung zeigt sich insbesondere in *
+a. * der Rechtspersönlichkeit des Veranstalters,
+b. * der Gewinnorientierung der Veranstaltung,
+c. * der Professionalisierung der Akteurinnen und Akteure,
+d. * der Erhebung eines Eintrittsgeldes oder
+e. * den Zahlungen an die Funktionärinnen und Funktionäre, welche deren Auslagenersatz übersteigen.
+2
+Der ideelle Zweck einer Veranstaltung zeigt sich insbesondere in den darin verkörperten Elementen *
+a. * Brauchtum,
+b. * Tradition,
+c. * Kultur,
+d. * Politik oder
+e. * Breiten- und Behindertensport.
+3
+Spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justizund Sicherheitsdepartementes möglich.
 1
 
-2
-
-Bei Veranstaltungen mit ganz oder teilweise ideellem Zweck stellt die Luzerner Polizei
-im Einvernehmen mit dem Justiz- und Sicherheitsdepartement je nach Anteil des ideellen Zwecks reduzierte Kosten in Rechnung. Bei Kundgebungen wird auf die Rechnungsstellung verzichtet. Der ideelle Zweck einer Veranstaltung zeigt sich insbesondere
-in den darin verkörperten Elementen Brauchtum, Tradition, Kultur, Politik oder Breitenund Behindertensport.
-3
-
-Spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Justizund Sicherheitsdepartementes möglich.
 4
 
 …*
+
+5
+
+Pro Veranstaltung sind 200 Einsatzstunden im Rahmen der polizeilichen Grundversorgung unentgeltlich. *
 
 § 4a *
 
@@ -111,11 +120,6 @@ Gebühren für die Gesuchsbehandlung betreffend gesteigerten Gemeingebrauch
 1
 Die Gebühr für die Behandlung eines Gesuchs um Bewilligung des gesteigerten
 Gemeingebrauchs beträgt bei kommerziellem Zweck je nach Aufwand 50 bis 1000 Franken.
-2
-
-Bei ganz oder teilweise ideellem Charakter des gesteigerten Gemeingebrauchs kann die
-Luzerner Polizei die Gebühr ermässigen oder auf eine Gebühr verzichten.
-
 3
 
 SRL Nr. 680
@@ -123,6 +127,11 @@ SRL Nr. 680
 Nr. 682
 
 3
+
+2
+
+Bei ganz oder teilweise ideellem Charakter des gesteigerten Gemeingebrauchs kann die
+Luzerner Polizei die Gebühr ermässigen oder auf eine Gebühr verzichten.
 
 § 5
 
@@ -176,15 +185,15 @@ Fotoaufnahmen (Print-, Videoprint-, Repro-, Polaroid-, Piktro- und Radaraufnahme
 Videoaufnahmen bei Tatortsituationen, Verkehrsunfällen, Rekonstruktionen
 usw.: Fr. 200.– bis Fr. 1800.–
 8. * …
-9. * …
-10. * …
-11. * …
 1
 
 4
 
 Nr. 682
 
+9. * …
+10. * …
+11. * …
 12. * …
 13. * Datensicherung/Auswertung RAG: Arbeitsaufwand gemäss § 5 Unterabsatz
 a
@@ -244,10 +253,10 @@ Monat Fr. 80.–
 3.2 Motorfahrrad/Motorrad oder Fahrrad: für die ersten 7 Tage pro Tag Fr. 5.–,
 ab dem 8. Tag pro Monat Fr. 40.–
 3.3 * Für angebrochene Monate ist eine ganze Monatsgebühr zu bezahlen.
-4. * Materiallagerungen (wie Holz, Waren usw.)
-4.1 Grundgebühr: Fr. 50.–
 
 Nr. 682
+4. *
+4.1
 4.2
 5.
 5.1
@@ -256,6 +265,8 @@ Nr. 682
 7. *
 
 5
+Materiallagerungen (wie Holz, Waren usw.)
+Grundgebühr: Fr. 50.–
 zusätzlich pro Tag und pro m² benutzte Fläche Fr. 1.–, pro Tag jedoch mindestens Fr. 1.–
 Waagegebühren auf mobilen Anlagen
 dynamische Vorprobe: Fr. 20.–
@@ -427,9 +438,25 @@ Nr. 682
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
+§ 1 Abs. 1
 § 2 Abs. 1, a.
 §4
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
+§ 4 Abs. 1, e.
+§ 4 Abs. 2
+§ 4 Abs. 2, a.
+§ 4 Abs. 2, b.
+§ 4 Abs. 2, c.
+§ 4 Abs. 2, d.
+§ 4 Abs. 2, e.
 § 4 Abs. 4
+§ 4 Abs. 5
 § 4a
 § 5 Abs. 1, a.
 § 6 Abs. 1, a., 1.
@@ -466,9 +493,25 @@ Erlass
 
 Beschlussdatum
 10.06.2003
+13.10.2015
+13.10.2015
 05.06.2012
 05.06.2012
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
 07.05.2013
+13.10.2015
 16.12.2003
 28.11.2014
 16.11.2004
@@ -505,9 +548,25 @@ Beschlussdatum
 
 Inkrafttreten
 01.09.2003
+01.01.2016
+01.01.2016
 01.09.2012
 01.09.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 11.08.2013
+01.01.2016
 01.01.2004
 01.01.2015
 01.01.2005
@@ -546,7 +605,23 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
@@ -583,9 +658,25 @@ geändert
 
 Fundstelle G
 G 2003 218
+G 2015 250
+G 2015 250
 G 2012 128
 G 2012 128
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
 K 2013 2428 | G 2013 392
+G 2015 250
 G 2003 425
 G 2014 406
 G 2004 529
@@ -663,6 +754,22 @@ Beschlussdatum
 28.11.2014
 28.11.2014
 28.11.2014
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
+13.10.2015
 
 Inkrafttreten
 01.09.2003
@@ -702,6 +809,22 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -741,6 +864,22 @@ Erlass
 § 6 Abs. 1, fbis.
 § 6 Abs. 1, h., 6.
 § 6 Abs. 1, h., 7.
+Ingress
+§ 1 Abs. 1
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
+§ 4 Abs. 1, e.
+§ 4 Abs. 2
+§ 4 Abs. 2, a.
+§ 4 Abs. 2, b.
+§ 4 Abs. 2, c.
+§ 4 Abs. 2, d.
+§ 4 Abs. 2, e.
+§ 4 Abs. 5
 
 Änderung
 Erstfassung
@@ -780,6 +919,22 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2003 218
@@ -819,3 +974,19 @@ G 2014 406
 G 2014 406
 G 2014 406
 G 2014 406
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
+G 2015 250
