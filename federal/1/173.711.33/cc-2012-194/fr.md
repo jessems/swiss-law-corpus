@@ -4,8 +4,8 @@ sr: "173.711.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/194"
 title: "Règlement du Tribunal pénal fédéral du 24 janvier 2012 sur les principes de l'information"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20120701-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/194/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-194-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les principes de l’information
 
 173.711.33
 
-du 24 janvier 2012 (Etat le 1er juillet 2012)
+du 24 janvier 2012 (Etat le 1er janvier 2016)
 
 Le Tribunal pénal fédéral,
 vu l’art. 63, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités pénales
@@ -138,7 +138,7 @@ dans des directives internes du secrétariat général.
 
 2
 
-R du Tribunal pénal fédéral sur les principes de l’information
+Principes de l’information. R du TPF
 
 Section 3
 
@@ -260,16 +260,13 @@ Prestations du tribunal
 
 1 Le tribunal fournit ce qui suit aux journalistes accrédités:
 
-a.
-
 4
 
-moyennant demande préalable, une copie de l’acte d’accusation; ce document est en règle générale distribué 7 jours avant le début des débats;
-
-R du Tribunal pénal fédéral sur les principes de l’information
+Principes de l’information. R du TPF
 
 173.711.33
 
+a.8 moyennant demande préalable, une copie de l’acte d’accusation; ce document est en règle générale distribué 14 jours avant le début des débats;
 b.
 
 sur demande, une place réservée dans la salle d’audience, dans la mesure où
@@ -337,19 +334,24 @@ vement révoquée.
 3 L’entreprise de presse concernée et le Conseil suisse de la presse peuvent être
 
 informés de telles sanctions.
+
+8
+
+Nouvelle teneur selon le ch. I du R du TPF du 15 déc. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5563).
+
+5
+
+173.711.33
 Art. 18
+
+Autorités judiciaires fédérales
 
 Droit de recours
 
 Les décisions du secrétariat général relatives à l’accréditation et aux sanctions, au
 sens de l’art. 17, peuvent être attaquées dans les 30 jours auprès de la Commission
 administrative du tribunal.
-
-5
-
-173.711.33
-
-Autorités judiciaires fédérales
 
 Section 6
 
@@ -360,10 +362,15 @@ Art. 19
 Abrogation du droit en vigueur
 
 Le règlement du 29 août 2006 sur les principes en matière d’information et sur
-l’accréditation pour la chronique et l’activité judiciaire du Tribunal pénal fédéral8 est
+l’accréditation pour la chronique et l’activité judiciaire du Tribunal pénal fédéral9 est
 abrogé.
+Art. 20
 
-8
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er juillet 2012.
+
+9
 
 6
 
