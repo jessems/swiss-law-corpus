@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/58252/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/58254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995 (Stand 1. Januar 2015)
+vom 12. Dezember 1995 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2, 6, 7 Absatz 3, 17 Absatz 3 und 20 Absätze 2 und 4 des Prämienverbilligungsgesetzes vom 24. Januar 19951,
@@ -45,43 +45,33 @@ Nr. 866a
 § 2*
 
 Genereller Anspruch
-Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht, soweit die anrechenbaren Prämien das massgebende Einkommen um
-einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt mindestens
-10 Prozent. Für jeden Franken des massgebenden Einkommens steigt er um 0,00021
-Prozentpunkte an.
+Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2016, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz
+beträgt mindestens 10 Prozent. Für jeden Franken des massgebenden Einkommens steigt
+er um 0,00020 Prozentpunkte an. *
 1
 
 § 2a *
 
 Prämienverbilligung für Kinder und junge Erwachsene
-Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben Anspruch auf die Verbilligung der anrechenbaren Prämien der Kinder
-um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn von § 7 Absätze
-2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt.
+Die Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr leben, haben für das Jahr 2016 Anspruch auf die Verbilligung der anrechenbaren
+Prämien der Kinder um die Hälfte, sofern die persönlichen Voraussetzungen gemäss § 5
+des Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im
+Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt. *
 1
 
 2
 
-Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden um
-die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 20062 begründet. Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der
-Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn das gemeinsame
-massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt.
+Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für
+das Jahr 2016 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
+gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage
+gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006 2 begründet.
+Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern wohnen, besteht der Anspruch auf eine hälftige Verbilligung der Prämien zudem nur, wenn
+das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes 75 000 Franken nicht übersteigt. *
 
 § 2b *
 
 Leistungen bei mehreren Ansprüchen
 Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 festgesetzt werden, abzuziehen.
-1
-
-3 Berechnungsgrundlagen
-§ 3*
-
-Anrechenbare Prämien
-Zur Berechnung des Anspruchs auf Prämienverbilligung gelten in den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: *
-a.
-Prämienregion 1:
-1.
-Erwachsene
-4092.–
 1
 
 2
@@ -92,38 +82,41 @@ Nr. 866a
 
 3
 
-2.
-junge Erwachsene
-3660.–
-3.
-Kinder
-924.–
+3 Berechnungsgrundlagen
+§ 3*
+
+Anrechenbare Prämien
+Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2016 gelten in
+den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: *
+a.
+Prämienregion 1:
+1. * Erwachsene
+4128.–
+2. * junge Erwachsene
+3696.–
+3. * Kinder
+960.–
 b.
 Prämienregion 2:
-1.
-Erwachsene
-3804.–
-2.
-junge Erwachsene
-3432.–
-3.
-Kinder
-852.–
+1. * Erwachsene
+3840.–
+2. * junge Erwachsene
+3468.–
+3. * Kinder
+888.–
 c.
 Prämienregion 3:
-1.
-Erwachsene
-3648.–
-2.
-junge Erwachsene
-3252.–
-3.
-Kinder
-816.–
+1. * Erwachsene
+3684.–
+2. * junge Erwachsene
+3288.–
+3. * Kinder
+852.–
 2
 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund
 für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die
 obligatorische Krankenpflegeversicherung.
+1
 
 § 3a *
 
@@ -151,20 +144,20 @@ Prämienverbilligungsgesetzes auch rechtskräftige Steuerveranlagungen für vora
 beansprucht wird (Anspruchsjahr). *
 1
 
-2
-
-Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren Veranlagungszeitraum vor dem Anspruchsjahr betrifft.
 3
-
-3
-
-Nötigenfalls sistiert die Ausgleichskasse das Verfahren.
 
 SRL Nr. 620
 
 4
 
 Nr. 866a
+
+2
+
+Bei mehreren Veranlagungsverfügungen mit gleichem Datum ist diejenige massgebend, die den jüngeren Veranlagungszeitraum vor dem Anspruchsjahr betrifft.
+3
+
+Nötigenfalls sistiert die Ausgleichskasse das Verfahren.
 
 § 5*
 
@@ -327,10 +320,23 @@ Ingress
 §1
 Titel 2
 §2
+§ 2 Abs. 1
 § 2a
+§ 2a Abs. 1
+§ 2a Abs. 2
 § 2b
 §3
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
 § 3a
 § 3b
 §4
@@ -358,10 +364,23 @@ Beschlussdatum
 14.05.2002
 28.11.2006
 09.12.2014
+15.12.2015
 09.12.2014
+15.12.2015
+15.12.2015
 28.11.2006
 17.11.2009
 09.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 11.06.2013
 11.06.2013
 12.12.2000
@@ -389,10 +408,23 @@ Inkrafttreten
 01.06.2002
 01.01.2007
 01.01.2015
+01.01.2016
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2010
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.07.2013
 01.07.2013
 01.01.2001
@@ -421,7 +453,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -451,10 +496,23 @@ G 2013 276
 G 2002 142
 G 2006 358
 G 2014 416
+G 2015 373
 G 2014 416
+G 2015 373
+G 2015 373
 G 2006 358
 G 2009 382
 G 2014 416
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
 G 2013 276
 G 2013 276
 G 2000 430
@@ -511,6 +569,19 @@ Beschlussdatum
 09.12.2014
 09.12.2014
 09.12.2014
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.01.1996
@@ -542,6 +613,19 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -573,6 +657,19 @@ Titel 4
 §2
 § 2a
 § 3 Abs. 1
+§ 2 Abs. 1
+§ 2a Abs. 1
+§ 2a Abs. 2
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
 
 Änderung
 Erstfassung
@@ -601,6 +698,19 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -635,3 +745,16 @@ G 2013 276
 G 2014 416
 G 2014 416
 G 2014 416
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
+G 2015 373
