@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47793/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz für die Volksschulen des Kantons Graubünden
 (Schulgesetz)
-Vom 21. März 2012 (Stand 1. August 2013)
+Vom 21. März 2012 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 und Art. 89 Abs. 2 der Kantonsverfassung2),
@@ -446,14 +446,11 @@ deren Ergebnis alleine massgebend ist.
 Art. 43
 Anspruch
 1
-Schülerinnen und Schüler mit besonderem Förderbedarf haben Anspruch auf
-sonderpädagogische Massnahmen.
+Schülerinnen und Schüler mit besonderem Förderbedarf haben Anspruch auf sonderpädagogische Massnahmen.
 2
 Ein besonderer Förderbedarf liegt vor:
 a)
-bei Schülerinnen und Schülern, die dem Lehrplan der Regelschule ohne
-zusätzliche Unterstützung nachweislich nicht, nicht mehr oder nur teilweise
-folgen können;
+bei Schülerinnen und Schülern, die dem Lehrplan der Regelschule ohne zusätzliche Unterstützung nachweislich nicht, nicht mehr oder nur teilweise folgen können;
 b)
 bei Schülerinnen und Schülern mit nachweislich grossen Schwierigkeiten im
 Verhalten, im Lern- oder Leistungsvermögen sowie in den Sprach- und
@@ -464,9 +461,8 @@ sprachlicher, sensorischer oder wahrnehmungsbedingter Behinderung betroffen oder
 d)
 bei Schülerinnen und Schülern mit besonderen Begabungen.
 3
-Die Bestimmungen für Schülerinnen und Schüler mit besonderem Förderbedarf
-gemäss Absatz 2 Litera a bis c gelten sinngemäss auch für Kinder im Vorschulalter
-und für Jugendliche nach Erfüllung der Schulpflicht bis zur Vollendung des 20. Altersjahres.
+Die Bestimmungen für Schülerinnen und Schüler mit besonderem Förderbedarf gemäss Absatz 2 Litera a bis c gelten sinngemäss auch für Kinder im Vorschulalter und
+für Jugendliche nach Erfüllung der Schulpflicht bis zur Vollendung des 20. Altersjahres.
 Art. 44
 Sonderpädagogische Massnahmen
 1
@@ -793,29 +789,16 @@ Art. 70
 Der Kanton und die Schulträgerschaften sind nicht verpflichtet, die Kosten für den
 Privatunterricht und von Privatschulen zu übernehmen.
 Art. 71
-Finanzkraft, Teuerungsausgleich
 1
-Grundlage zur Abstufung der Beiträge des Kantons nach der Finanzkraft der
-Gemeinden bilden folgende Prozentsätze:
-a)
-Finanzkraftklasse 1:
-20 Prozent
+…*
+
 16
 
+Teuerungsausgleich *
+
 421.000
-b)
-Finanzkraftklasse 2:
-28 Prozent
-c)
-Finanzkraftklasse 3:
-37 Prozent
-d)
-Finanzkraftklasse 4:
-46 Prozent
-e)
-Finanzkraftklasse 5:
-55 Prozent
 2
+
 Die Beiträge des Kantons entsprechen dem Basisjahr 2009. Die Regierung legt den
 Teuerungsausgleich nach den Bestimmungen des Gesetzes über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden fest.
 
@@ -826,27 +809,23 @@ Regelschulpauschale
 1
 Der Kanton richtet den Schulträgerschaften der öffentlichen Volksschule pro Schülerin und Schüler eine jährliche Pauschale aus.
 2
-Die Ausgangssätze für die Pauschalen betragen für die:
-a)
-Kindergarten- und Primarstufe:
-Fr. 5646
+Die Pauschalen betragen für die: *
+a) * Kindergarten- und Primarstufe:
+Fr. 960
 b)
 Sekundarstufe I:
-1.
-Realschule
-Fr. 8594
-2.
-Sekundarschule
-Fr. 8094
+1. * Realschule
+Fr. 1460
+2. * Sekundarschule
+Fr. 1380
 3
-Die Ausgangssätze sind mit dem Prozentsatz der Finanzkraftklasse der Gemeinde
-zu multiplizieren.
+Die Pauschalen werden ergänzt mit jährlichen Beiträgen aus dem Gebirgs- und
+Schullastenausgleich aufgrund der Masszahl Schülerquote gemäss Artikel 7 Absatz 5 des Finanzausgleichsgesetzes. *
 Art. 73
 Schulleitungspauschale
 1
 Die Schulträgerschaften erhalten eine jährliche Pauschale pro Schülerin und Schüler, sobald sie Schulleitungen eingesetzt haben. Die Pauschale ist an die Erfüllung
-von Mindestvoraussetzungen bezüglich Anstellung, Ausbildung und Pflichten
-gemäss Verordnung geknüpft.
+von Mindestvoraussetzungen bezüglich Anstellung, Ausbildung und Pflichten gemäss Verordnung geknüpft.
 2
 Die Pauschale pro Schülerin und Schüler beträgt 300 Franken.
 3
@@ -859,20 +838,17 @@ Zusatzpauschale
 Schulträgerschaften mit abgelegenen Standorten und weniger als 66 Schülerinnen
 und Schülern je Standort in der Primarstufe und Sekundarstufe I erhalten jährlich
 eine Zusatzpauschale pro Schülerin und Schüler. Davon ausgenommen sind Schülerinnen und Schüler der Talentklassen.
-
+2
+Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen für Schulen
+auf der Primarstufe ab 5 Schülerinnen und Schülern maximal 4000 Franken und auf
+der Sekundarstufe I ab 17 Schülerinnen und Schülern maximal 1000 Franken pro
+Schülerin und Schüler. Sie reduzieren sich mit steigender Anzahl Schülerinnen und
+Schüler. *
+3
+…*
 17
 
 421.000
-2
-
-Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen für Schulen
-auf der Primarstufe ab fünf Schülerinnen und Schülern maximal 12 000 Franken und
-auf der Sekundarstufe I ab 17 Schülerinnen und Schülern maximal 3000 Franken pro
-Schülerin und Schüler. Sie reduzieren sich mit steigender Anzahl Schülerinnen und
-Schüler.
-3
-Die Ausgangssätze sind mit dem Prozentsatz der Finanzkraftklasse der Gemeinde
-zu multiplizieren.
 Art. 75
 2. Für Talentklassen
 1
@@ -896,10 +872,9 @@ An den Kosten der Schulträgerschaften für das sonderpädagogische Angebot im
 niederschwelligen Bereich beteiligt sich der Kanton mit einer jährlichen Pauschale
 pro Schülerin und Schüler.
 2
-Der Ausgangssatz pro Schülerin und Schüler beträgt 1500 Franken.
+Die Pauschale pro Schülerin und Schüler beträgt 300 Franken. *
 3
-Der Ausgangssatz ist mit dem Prozentsatz der Finanzkraftklasse der Gemeinde zu
-multiplizieren.
+…*
 Art. 78
 Sonderpädagogisches Angebot im hochschwelligen Bereich
 1
@@ -912,16 +887,16 @@ Schüler betragen.
 3
 Die Regierung kann von den Erziehungsberechtigten für die Verpflegung und
 Betreuung eine finanzielle Beteiligung vorsehen.
-
-18
-
-421.000
 Art. 79
 Ausserkantonaler Wohnsitz, ausserkantonale Einrichtungen
 1
 Die Finanzierung von Leistungen für Schülerinnen und Schüler mit Wohnsitz in einem anderen Kanton und von Leistungen ausserkantonaler stationärer Einrichtungen
 und ausserkantonaler Einrichtungen der externen Sonderschulung richtet sich nach
 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002.
+
+18
+
+421.000
 Art. 80
 
 Beiträge
@@ -937,17 +912,16 @@ Im Einzelfall kann der Kanton auch Beiträge an Fachpersonen ausrichten.
 Art. 81
 2. Für Angebote für fremdsprachige Kinder
 1
-Der Kanton leistet an Angebote für fremdsprachige Schülerinnen und Schüler
-gemäss Artikel 39 einen Beitrag von 15 Franken pro anerkannte und erteilte Unterrichtseinheit.
+Der Kanton leistet an Angebote für fremdsprachige Schülerinnen und Schüler ge mäss Artikel 39 einen Beitrag von 85 Franken pro anerkannte und erteilte Unterrichtseinheit. *
 2
-Gemeinden, auf deren Territorium Aufnahme- und Durchgangszentren für Asylbewerber und Flüchtlinge geführt werden, erhalten in allen Stufen der Volksschule Beiträge in der Höhe von 35 Franken pro anerkannte und erteilte Unterrichtseinheit.
+Die Regierung kann den Beitrag der Teuerung anpassen. *
 3
-Die Regierung kann die Beiträge der Teuerung anpassen.
+…*
 Art. 82
-3. Für Fahrende und vorübergehend Aufgenommene
+3. Für Fahrende und Personen in Kollektivzentren *
 1
-Der Kanton kann die Schulungskosten vorübergehend aufgenommener Kinder und
-der Kinder von Fahrenden übernehmen. Näheres regelt das Departement im Einzelfall.
+Der Kanton kann die Schulungskosten der Kinder von Fahrenden übernehmen. Er
+kann im Asylbereich die Kosten für den Schulbetrieb in Kollektivzentren übernehmen. Näheres regelt das Departement im Einzelfall. *
 Art. 83
 4. Für Schulversuche und Schulentwicklung
 1
@@ -955,27 +929,26 @@ Die Regierung kann den Schulträgerschaften für Schulversuche gemäss Artikel 8
 Beiträge ausrichten.
 2
 Zur Unterstützung von übergeordneten Schulentwicklungsprojekten kann die Regierung beteiligten Schulträgerschaften eine Anhebung der Regelschulpauschale pro
-betroffene Schülerin und betroffenen Schüler gemäss Artikel 72 um bis zu 30 Prozent gewähren.
+betroffene Schülerin und betroffenen Schüler gemäss Artikel 72 um bis zu 60 Prozent gewähren. *
 Art. 84
 5. Bei Weiterbildung der Lehrpersonen
 1
 Der Kanton zahlt Beiträge an die anrechenbaren Kosten der obligatorischen Wei terbildung sowie an den Weiterbildungsurlaub gemäss Artikel 64.
+Art. 85
+6. An Transportkosten
+1
+Der Kanton leistet Pauschalbeiträge an die Schulträgerschaften für anrechenbare
+Schülertransporte. In Einzelfällen kann das Departement die Pauschalen erhöhen,
+wenn eine Anpassung der Schulstruktur Einsparungen für den Kanton zur Folge
+hat. *
+2
+…*
+3
+…*
 
 19
 
 421.000
-Art. 85
-6. An Transportkosten
-1
-Der Kanton leistet Beiträge an die Schulträgerschaften im Umfang der anrechenbaren Transportkosten von effizient durchgeführten Schülertransporten. In Einzelfällen
-kann das Departement die Beiträge erhöhen, wenn eine Anpassung der Schulstruktur
-Einsparungen für den Kanton zur Folge hat.
-2
-Ist der Schulweg einer Schülerin oder eines Schülers innerhalb eines Schuljahres
-teilweise zumutbar, ist nur der unzumutbare Anteil in die Berechnungen einzubeziehen.
-3
-Die anrechenbaren Transportkosten sind mit dem Prozentsatz der Finanzkraft der
-Gemeinde zu multiplizieren.
 Art. 86
 7. An Tagesstrukturen
 1
@@ -1007,12 +980,7 @@ Regierung
 Die Regierung überwacht die Bildung und Erziehung in der Volksschule.
 2
 Die Regierung kann übergeordnete Schulentwicklungsprojekte sowie im Einvernehmen mit der Schulträgerschaft befristete und örtlich eingeschränkte Schulversuche bewilligen, welche von den Bestimmungen dieses Gesetzes abweichen.
-
-20
-
-421.000
 3
-
 Die Regierung beschliesst im Geltungsbereich dieses Gesetzes über den Abschluss
 verwaltungsrechtlicher Vereinbarungen, insbesondere von Schulgeldvereinbarungen
 und solcher über die Zusammenarbeit sowie Koordination mit anderen Kantonen
@@ -1026,6 +994,10 @@ Das Departement sorgt für den Vollzug des Gesetzes. Es legt die Rahmenbedingung
 die Führung und Organisation der Schulen fest.
 2
 Das Amt beaufsichtigt und fördert das Schulwesen.
+
+20
+
+421.000
 Art. 91
 Inspektorat, Schulpsychologischer Dienst und weitere Fachstellen
 1
@@ -1042,8 +1014,7 @@ Bearbeitung allgemeiner Schulfragen;
 e)
 schulpsychologische Beratung, Abklärung, Berichterstattung und Antragstellung;
 f)
-Diagnostik, Therapie und Evaluation im Bereich der Massnahmen der
-Sonderpädagogik sowie anderer Fachstellen im Bereich Kinder und Jugendliche;
+Diagnostik, Therapie und Evaluation im Bereich der Massnahmen der Sonderpädagogik sowie anderer Fachstellen im Bereich Kinder und Jugendliche;
 g)
 Beratung von Lehrpersonen, Erziehungsberechtigten, Schulleitungen und
 Schulbehörden.
@@ -1059,12 +1030,7 @@ Art. 92
 Schulrat
 1
 Jede Schulträgerschaft wählt nach ihren Vorschriften einen Schulrat, der aus mindestens drei Mitgliedern besteht.
-
-21
-
-421.000
 2
-
 Dem Schulrat obliegen Leitung und Beaufsichtigung der Schule. Er vollzieht die
 kantonalen Erlasse und Beschlüsse, soweit auf Grund der Gesetzgebung oder der
 Schulordnung nicht ein anderes Organ dafür zuständig ist. Er vertritt die Schulen gegen aussen.
@@ -1076,12 +1042,15 @@ Ersatzvornahme
 Das Departement ist befugt, auf Kosten der Schulträgerschaften an Stelle des
 Schulrats oder der Schulleitung zu handeln, wenn diese ihre Pflichten beim Vollzug
 dieses Gesetzes nicht erfüllen.
+
+21
+
+421.000
 Art. 94
 Beitragskürzungen
 1
 Das Departement ist berechtigt, die kantonalen Beiträge an eine Schulträgerschaft
-oder an eine Institution der Sonderschulung zu kürzen, falls diese ihren Pflichten
-gemäss diesem Gesetz nicht nachkommt.
+oder an eine Institution der Sonderschulung zu kürzen, falls diese ihren Pflichten gemäss diesem Gesetz nicht nachkommt.
 Art. 95
 Rechtsweg
 1
@@ -1089,7 +1058,8 @@ Verfügungen kommunaler Instanzen in Schulangelegenheiten können innert zehn
 Tagen an den Schulrat weitergezogen werden.
 2
 Verfügungen und Entscheide des Schulrats in Schulangelegenheiten können innert
-zehn Tagen an das Departement weitergezogen werden, sofern das Gesetz nichts anderes bestimmt.
+zehn Tagen an das Departement weitergezogen werden, sofern das Gesetz nichts
+anderes bestimmt.
 3
 Negative Zuweisungsentscheide und Verfügungen betreffend Nichtpromotion beziehungsweise Promotion können innert zehn Tagen an das Amt weitergezogen werden. Das Amt kann ein besonderes Verfahren zur Einsprachebeurteilung vorsehen.
 Entscheide des Amtes können innert zehn Tagen an das Verwaltungsgericht weiter gezogen werden.
@@ -1101,9 +1071,6 @@ Strafbestimmung
 1
 Wer vorsätzlich gegen Artikel 68 dieses Gesetzes verstösst, wird von der zuständigen Instanz der Schulträgerschaft mit einer Busse bis zu 5000 Franken bestraft.
 
-22
-
-421.000
 11. Schlussbestimmungen
 Art. 97
 
@@ -1132,6 +1099,10 @@ i)
 Finanzierung der Schulen;
 j)
 Instanzen und Aufsicht.
+
+22
+
+421.000
 Art. 98
 2. Departement
 1
@@ -1163,7 +1134,8 @@ Richtraumprogramm für Bauten.
 Art. 99
 Besitzstandwahrung
 1
-Mit Inkrafttreten dieses Gesetzes wird der Lehrperson der betragsmässige Besitzstand bezogen auf ein Vollpensum im Einzelfall gewahrt.
+Mit Inkrafttreten dieses Gesetzes wird der Lehrperson der betragsmässige
+Besitzstand bezogen auf ein Vollpensum im Einzelfall gewahrt.
 Art. 100
 Aufhebung bisherigen Rechts
 1
@@ -1171,12 +1143,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden folgende Erlasse aufgehoben:
 a)
 Gesetz über die Kindergärten im Kanton Graubünden (Kindergartengesetz)
 vom 17. Mai 1992;
-
-23
-
-421.000
 b)
-
 Gesetz für die Volksschulen des Kantons Graubünden (Schulgesetz) vom
 26. November 2000;
 c)
@@ -1194,6 +1161,14 @@ Baubeiträge im Volksschulbereich
 Rechtskräftig zugesicherte Beiträge im Zusammenhang mit Bauprojekten im
 Volksschulbereich werden nach bisherigem Recht ausgerichtet, soweit die Abrechnungen innerhalb von drei Jahren nach Inkrafttreten dieses Gesetzes eingereicht
 werden.
+
+1)
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+23
+
+421.000
 Art. 103
 Übergangsrecht
 1
@@ -1206,13 +1181,11 @@ Dieses Gesetz untersteht dem fakultativen Referendum 2).
 2
 Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 3) dieses Gesetzes.
 
-1)
 2)
 3)
 
 24
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Referendumsfrist ist am 4. Juli 2012 unbenutzt abgelaufen.
 Mit RB vom 25. September 2012 mit Ausnahme von Art. 24 Abs. 1 auf den 1. August 2013
 in Kraft gesetzt.
@@ -1222,18 +1195,117 @@ in Kraft gesetzt.
 Änderungstabelle - Nach Beschluss
 Beschluss
 21.03.2012
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
+Art. 71
+Art. 71 Abs. 1
+Art. 72 Abs. 2
+Art. 72 Abs. 2, a)
+Art. 72 Abs. 2, b), 1.
+Art. 72 Abs. 2, b), 2.
+Art. 72 Abs. 3
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Art. 77 Abs. 2
+Art. 77 Abs. 3
+Art. 81 Abs. 1
+Art. 81 Abs. 2
+Art. 81 Abs. 3
+Art. 82
+Art. 82 Abs. 1
+Art. 83 Abs. 2
+Art. 85 Abs. 1
+Art. 85 Abs. 2
+Art. 85 Abs. 3
 
 Änderung
 Erstfassung
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 25
 
@@ -1242,17 +1314,116 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 71
+Art. 71 Abs. 1
+Art. 72 Abs. 2
+Art. 72 Abs. 2, a)
+Art. 72 Abs. 2, b), 1.
+Art. 72 Abs. 2, b), 2.
+Art. 72 Abs. 3
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Art. 77 Abs. 2
+Art. 77 Abs. 3
+Art. 81 Abs. 1
+Art. 81 Abs. 2
+Art. 81 Abs. 3
+Art. 82
+Art. 82 Abs. 1
+Art. 83 Abs. 2
+Art. 85 Abs. 1
+Art. 85 Abs. 2
+Art. 85 Abs. 3
 
 26
 
 Beschluss
 21.03.2012
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
