@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "371.112"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5465/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/5467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1458"
 format: "pdf"
 ---
@@ -13,20 +13,21 @@ format: "pdf"
 
 Verordnung
 über das Bestattungswesen (Bestattungsverordnung)
-Vom 11. November 2009 (Stand 1. Januar 2013)
+Vom 11. November 2009 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GschG) vom 24. Januar 1991 1), Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998 2), Art. 36 der Zivilstandsverordnung
-(ZStV) vom 28. April 2004 3), Art. 38 Abs. 2 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 4), § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 5) und § 47 Abs. 2 des
-Gesundheitsgesetzes (GesG) vom 20. Januar 2009 6), *
+gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer
+(Gewässerschutzgesetz, GschG) vom 24. Januar 1991 1), Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998 2), Art. 36 der Zivilstandsverordnung (ZStV) vom 28. April 2004 3), Art. 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom
+28. September 2012 4), § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 5) und § 47 Abs. 2
+des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 6), *
 beschliesst:
 
 1. Leichenschau
 § 1
 Leichenschau
 1
-Bei jeder im Kanton verstorbenen Person und jeder im Kanton aufgefundenen
-Leiche ist in der Regel innert 24 Stunden eine ärztliche Leichenschau vorzunehmen.
+Bei jeder im Kanton verstorbenen Person und jeder im Kanton aufgefundenen Lei che ist in der Regel innert 24 Stunden eine ärztliche Leichenschau vorzunehmen.
 2
 Die Ärztin oder der Arzt ermittelt die Todesursache aufgrund einer persönlichen
 Untersuchung und erstellt auf amtlichem Formular eine Todesbescheinigung.
@@ -67,8 +68,7 @@ Anlage von Friedhöfen
 Die Gemeinden sorgen für die Bereitstellung von Friedhöfen.
 2
 Friedhöfe dürfen die öffentliche Gesundheit und die Umwelt nicht gefährden. Sie
-sind in einem Gelände anzulegen, dessen natürliche oder künstlich hergerichtete
-Bodenbeschaffenheit die Verwesung nicht behindert.
+sind in einem Gelände anzulegen, dessen natürliche oder künstlich hergerichtete Bodenbeschaffenheit die Verwesung nicht behindert.
 3
 Baubewilligungen für die Neuanlage oder Erweiterung bestehender Friedhöfe dürfen nur nach vorgängiger Zustimmung des Departements Bau, Verkehr und Umwelt
 erteilt werden. Das Baugesuch muss insbesondere ein hydrogeologisches Gutachten
@@ -80,20 +80,18 @@ Mehrere Personen dürfen gleichzeitig oder nachträglich im selben Grab mittels
 Urne bestattet werden.
 2
 Die Bestattung mehrerer Personen in einem Erdbestattungsgrab ist insbesondere
-bei gleichzeitig verstorbenen Kleinkindern oder bei einer mit ihrem Kleinkind verstorbenen Mutter zulässig.
+bei gleichzeitig verstorbenen Kleinkindern oder bei einer mit ihrem Kleinkind ver storbenen Mutter zulässig.
 3
 Die Bestattung von Totgeburten ist zulässig.
 § 4
 Grabtiefen
+1
 Die Gräber müssen folgende Mindesttiefen aufweisen:
 a)
 Erdbestattungen
+1,5 Meter,
 b)
 Urnenbestattungen
-
-1
-
-1,5 Meter,
 0,8 Meter.
 
 3. Einsargung und Bestattung
@@ -137,20 +135,18 @@ Kommerzielle Beisetzungen gemäss Absatz 3 auf öffentlichem Grund benötigen
 die Zustimmung der Gemeinde.
 § 8
 Verfügungsrecht
+1
 Die Bestattungsart richtet sich nach dem Wunsch der verstorbenen Person, oder,
 wenn nicht feststellbar, nach dem Wunsch der nächsten, erreichbaren Angehörigen.
 2
 Wenn weder von der verstorbenen Person noch von ihren Angehörigen eine entsprechende Verfügung getroffen wurde oder wenn sich die Angehörigen darüber
 nicht einigen können, erfolgt die Bestattung in der Art, wie sie das Friedhofreglement der betreffenden Gemeinde für diese Fälle vorsieht, oder nach ortsüblichem
 Gebrauch.
-1
-
 § 9
 Zeitpunkt
+1
 Die Bestattung der Leiche darf frühestens 48 Stunden nach Todeseintritt und nach
 der Meldung des Todes an das zuständige Zivilstandsamt erfolgen. Davon ausgenommen sind Anordnungen des Gemeinderats gestützt auf ein amtsärztliches Zeugnis.
-
-1
 
 3
 
@@ -183,6 +179,7 @@ Angaben über den Inhalt des Sarges,
 f)
 Angaben über Verschliessen und Versiegeln des Sarges.
 § 10b * Zuständigkeit und Inpflichtnahme der Bestatterinnen und Bestatter
+1
 Das Einsargungs- und Versiegelungsprotokoll wird von einer Bestatterin oder einem Bestatter erstellt und unterschrieben, die oder der vom Departement Gesundheit
 und Soziales in Pflicht genommen wurde. Diese sind dafür verantwortlich, dass der
 Sarg korrekt verschlossen und mit einem Siegel versehen wurde.
@@ -194,23 +191,20 @@ Pflicht genommenen Bestatterinnen und Bestattern.
 4
 Die Bestatterinnen und Bestatter erheben für das Ausstellen des Einsargungs- und
 Versiegelungsprotokolls eine Gebühr von Fr. 30.–.
-1
 
 4
 
 371.112
 § 10c * Ausstellung von Leichenpässen
 1
-Die gemäss Art. 16 Abs. 3 der Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland vom
-17. Juni 1974 1) zu bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis
-die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene
-ist das Zivilstandsamt Wettingen zuständig.
+Die gemäss Art. 70 Abs. 1 der Verordnung über die Bekämpfung übertragbarer
+Krankheiten des Menschen (Epidemienverordnung, EpV) 1) vom 29. April 2015 zu
+bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene ist das Zivilstandsamt Wettingen zuständig. *
 2
 Leichenpässe werden nur für im Kanton Aargau verstorbene Personen ausgestellt.
 Für Personen mit letztem Wohnsitz im Kanton Aargau, die ausserkantonal in der
 Schweiz verstorben sind, kann ein Leichenpass ausgestellt werden, wenn eine in
-Pflicht genommene Bestatterin oder ein in Pflicht genommener Bestatter das Einsargungs- und Versiegelungsprotokoll erstellt; zuständig ist das Zivilstandsamt am
-letzten Wohnsitz im Kanton Aargau.
+Pflicht genommene Bestatterin oder ein in Pflicht genommener Bestatter das Einsargungs- und Versiegelungsprotokoll erstellt; zuständig ist das Zivilstandsamt am letzten Wohnsitz im Kanton Aargau.
 3
 Die Gebühr für die Ausstellung eines Leichenpasses beträgt Fr. 30.–. Die Gebühr
 wird
@@ -224,14 +218,12 @@ Arbeitsaufwand erfordert.
 § 11
 Rechtspflege
 1
-Gegen gestützt auf diese Verordnung oder das kommunale Friedhofreglement ergehende Entscheide des Gemeinderats kann innert 30 Tagen beim Departement
-Gesundheit und Soziales Beschwerde erhoben werden. Dessen Entscheid ist an das
+Gegen gestützt auf diese Verordnung oder das kommunale Friedhofreglement ergehende Entscheide des Gemeinderats kann innert 30 Tagen beim Departement Gesundheit und Soziales Beschwerde erhoben werden. Dessen Entscheid ist an das
 Verwaltungsgericht weiterziehbar.
 § 12
 Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
-
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
 Aarau, 11. November 2009
 
@@ -243,7 +235,7 @@ DR. GRÜNENFELDER
 
 1)
 
-SR 818.61
+SR 818.101.1
 
 5
 
@@ -256,6 +248,8 @@ Beschluss
 14.11.2012
 14.11.2012
 14.11.2012
+25.10.2015
+25.10.2015
 
 6
 
@@ -265,6 +259,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
 
 Element
 Ingress
@@ -272,6 +268,8 @@ Titel 4bis.
 § 10a
 § 10b
 § 10c
+Ingress
+§ 10c Abs. 1
 
 Änderung
 geändert
@@ -279,6 +277,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2012/7-33
@@ -286,43 +286,55 @@ AGS 2012/7-33
 AGS 2012/7-33
 AGS 2012/7-33
 AGS 2012/7-33
+AGS 2015/6-20
+AGS 2015/6-20
 
 371.112
 
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+Ingress
 Titel 4bis.
 § 10a
 § 10b
 § 10c
+§ 10c Abs. 1
 
 Beschluss
 14.11.2012
+25.10.2015
 14.11.2012
 14.11.2012
 14.11.2012
 14.11.2012
+25.10.2015
 
 Inkrafttreten
 01.01.2013
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 
 Änderung
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2012/7-33
+AGS 2015/6-20
 AGS 2012/7-33
 AGS 2012/7-33
 AGS 2012/7-33
 AGS 2012/7-33
+AGS 2015/6-20
 
 7
