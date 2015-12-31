@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/115306/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/115309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über den Kostenersatz für polizeiliche Leistungen
-Vom 11. Dezember 2007 (Stand 1. Januar 2013)
+Vom 11. Dezember 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1) und auf § 25 des
@@ -36,15 +36,15 @@ Stundenpauschalen
 2
 Die Stundenpauschalen betragen an Werktagen zwischen 06.00 Uhr und
 20.00 Uhr pro eingesetzte Person für *
-a) * ausgebildete Polizistinnen und Polizisten Fr. 100.–;
+a) * ausgebildete Polizistinnen und Polizisten Fr. 120.–;
 1. * …
 2. * …
 b) * Sicherheitsassistentinnen und -assistenten Fr. 60.–;
 1. * …
 c) * Mitarbeitende des Verkehrskontrolldienstes Fr. 48.–;
 1. * …
-d) * Hilfspolizistinnen und -polizisten Fr. 36.–.
-1. * …
+d) * …
+
 1)
 2)
 
@@ -123,74 +123,101 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 512.26
 
 Änderungstabelle - Nach Beschluss
+
+4
+
 Beschluss
 11.12.2007
 18.09.2012
 18.09.2012
 18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-18.09.2012
-
-4
 
 Inkrafttreten
 01.01.2008
 01.01.2013
 01.01.2013
 01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+
+01.01.2013
+
+18.09.2012
+18.09.2012
+18.09.2012
+25.08.2015
+
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.01.2016
+
+25.08.2015
+
+01.01.2016
 
 Element
 Erlass
 § 2 Abs. 1
 § 2 Abs. 2
-§ 2 Abs. 2, a)
-§ 2 Abs. 2, a), 1.
-§ 2 Abs. 2, a), 2.
-§ 2 Abs. 2, b)
-§ 2 Abs. 2, b), 1.
-§ 2 Abs. 2, c)
-§ 2 Abs. 2, c), 1.
-§ 2 Abs. 2, d)
-§ 2 Abs. 2, d), 1.
+§ 2 Abs. 2,
+a)
+§ 2 Abs. 2,
+a), 1.
+§ 2 Abs. 2,
+a), 2.
+§ 2 Abs. 2,
+b)
+§ 2 Abs. 2,
+b), 1.
+§ 2 Abs. 2,
+c)
+§ 2 Abs. 2,
+c), 1.
+§ 2 Abs. 2,
+d)
+§ 2 Abs. 2,
+d), 1.
 § 2 Abs. 2a
 § 2 Abs. 2b
 § 2 Abs. 3
+§ 2 Abs. 2,
+a)
+§ 2 Abs. 2,
+d)
 
 Änderung
 Erstfassung
 aufgehoben
 geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
 geändert
 
 GS Fundstelle
@@ -198,17 +225,52 @@ GS 29, 549
 GS 31, 629
 GS 31, 629
 GS 31, 629
+
+aufgehoben
+
+GS 31, 629
+
+aufgehoben
+
+GS 31, 629
+
+geändert
+
+GS 31, 629
+
+aufgehoben
+
+GS 31, 629
+
+geändert
+
+GS 31, 629
+
+aufgehoben
+
+GS 31, 629
+
+geändert
+
+GS 31, 629
+
+aufgehoben
+
+GS 31, 629
+
+eingefügt
+eingefügt
+geändert
+geändert
+
 GS 31, 629
 GS 31, 629
 GS 31, 629
-GS 31, 629
-GS 31, 629
-GS 31, 629
-GS 31, 629
-GS 31, 629
-GS 31, 629
-GS 31, 629
-GS 31, 629
+GS 2015/055
+
+aufgehoben
+
+GS 2015/055
 
 512.26
 
@@ -218,12 +280,14 @@ Erlass
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 2, a)
+§ 2 Abs. 2, a)
 § 2 Abs. 2, a), 1.
 § 2 Abs. 2, a), 2.
 § 2 Abs. 2, b)
 § 2 Abs. 2, b), 1.
 § 2 Abs. 2, c)
 § 2 Abs. 2, c), 1.
+§ 2 Abs. 2, d)
 § 2 Abs. 2, d)
 § 2 Abs. 2, d), 1.
 § 2 Abs. 2a
@@ -235,6 +299,7 @@ Beschluss
 18.09.2012
 18.09.2012
 18.09.2012
+25.08.2015
 18.09.2012
 18.09.2012
 18.09.2012
@@ -242,6 +307,7 @@ Beschluss
 18.09.2012
 18.09.2012
 18.09.2012
+25.08.2015
 18.09.2012
 18.09.2012
 18.09.2012
@@ -252,6 +318,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -259,6 +326,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 01.01.2013
 01.01.2013
 01.01.2013
@@ -269,6 +337,7 @@ Erstfassung
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -276,6 +345,7 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 eingefügt
 eingefügt
@@ -286,6 +356,7 @@ GS 29, 549
 GS 31, 629
 GS 31, 629
 GS 31, 629
+GS 2015/055
 GS 31, 629
 GS 31, 629
 GS 31, 629
@@ -293,6 +364,7 @@ GS 31, 629
 GS 31, 629
 GS 31, 629
 GS 31, 629
+GS 2015/055
 GS 31, 629
 GS 31, 629
 GS 31, 629
