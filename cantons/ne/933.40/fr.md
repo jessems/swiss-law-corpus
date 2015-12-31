@@ -1,228 +1,225 @@
 ---
 jurisdiction: "NE"
 number: "933.40"
-title: "Loi sur le cinéma"
+title: "Loi sur l'accès des personnes mineures aux représentations cinématographiques, aux supports audiovisuels et aux logiciels de loisirs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56440/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/226292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10622"
 format: "pdf"
 ---
 
 933.40
-28
-janvier
-2003
++
+
+24
+juin
+2015
 
 Loi
-sur le cinéma (LCiné)1)
+sur l'accès des personnes mineures aux représentations
+cinématographiques, aux supports audiovisuels et aux
+logiciels de loisirs (LAMiCAL)
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 18 septembre 2002,
+sur la proposition du Conseil d'Etat, du 23 mars 2015,
 décrète:
 
-CHAPITRE PREMIER
+CHAPITRE 1
 Champ d'application
 But
 
-Article premier 1La présente loi a pour but d'encourager la culture
-cinématographique en liaison directe avec le canton.
+Article premier 1La présente loi vise à garantir la protection des personnes
+mineures et à assurer le maintien de l'ordre et de la tranquillité publics lors de
+représentations cinématographiques.
 2
 
-Elle réglemente au surplus l'accès des mineurs aux salles de cinéma.
+Elle vise également à garantir la protection des personnes mineures dans le
+cadre de la vente, la location ou la mise à disposition de supports audiovisuels
+ou de logiciels de loisirs.
+Définitions
+
+Art. 2 Dans la présente loi, on entend par:
+a) représentation cinématographique, toute présentation de film, quel que soit
+son support, donnée dans une salle de cinéma ou tout autre lieu public;
+b) support audiovisuel, tout enregistrement électronique permettant la
+conservation et la reproduction d'un programme audiovisuel;
+c) logiciel de loisirs, tout ensemble de programmes, procédés et règles relatifs
+au fonctionnement d'un ensemble de traitements de données et servant à la
+distraction, aux jeux ou aux loisirs.
 
 CHAPITRE 2
-Encouragement de la culture cinématographique
-Création d'un
-fonds
+Représentations cinématographiques
+Age
 
-Art. 2 1Il est créé
-cinématographique.
-
-un
-
-fonds
-
-pour
-
-l'encouragement
-
-de
-
-la
-
-culture
-
+Art. 3 1L'âge d'admission des personnes mineures aux représentations
+cinématographiques est fixé par le département désigné par le Conseil d'Etat
+(ci-après: le département).
 2
 
-Ce fonds est alimenté par la rétrocession d'une partie des taxes perçues par
-les communes auprès des propriétaires de salles, par une contribution
-annuelle de l'Etat au moins équivalente et des dons de tiers.
-Comité
+Le département statue en se référant aux recommandations de la commission
+nationale du film et de la protection des mineurs.
+3
 
-Art. 3 1Le fonds est géré par un comité de huit membres nommés par le
-Conseil d'Etat.
-2
+A défaut, l'âge d'admission est fixé à 16 ans.
 
-Le comité comprend des représentants de l'Etat, des villes de Neuchâtel et de
-La Chaux-de-Fonds, ainsi que des représentants des producteurs de cinéma,
-propriétaires de salles ainsi que des milieux culturels.
-Champ
-d'application
+4
 
-Art. 4
+L'âge d'admission est abaissé de deux ans si la personne mineure est
+accompagnée d'un adulte ayant autorité sur lui.
 
-1
-
-Le fonds a pour but d'encourager:
-
-a) la production et la réalisation de films ayant un lien direct avec le canton;
-b) la distribution et la projection de tels films;
-c) la sensibilisation des enfants au cinéma.
-2
-
-Il peut également soutenir les manifestations culturelles consacrées à la
-projection d'un ensemble de films.
-Art. 5 Ont un lien direct avec le canton, notamment:
-– les films dont le producteur, le réalisateur ou un partenaire important, est
-domicilié dans le canton ou d'origine neuchâteloise;
-1)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-o
-FO 2003 N 11
+FO 2015 No 27
 
 1
 
 933.40
-– les films dont l'action se passe principalement dans le canton;
-– les films qui retracent un événement de l'histoire du canton;
-– les films qui illustrent l'œuvre d'un Neuchâtelois ou qui en retracent la
-biographie.
-Modalités
+Contrôle de l'âge
 
-Art. 6 1Le fonds peut intervenir sous forme de subvention ou de garantie de
-déficit.
-2
-
-Il peut participer à des mesures de soutien intercantonales.
-
-3
-
-Son action est subsidiaire à la loi fédérale sur la culture et la production
-cinématographiques.
-
-CHAPITRE 3
-Admission des mineurs aux salles de cinéma
-Principes
-généraux
-
-Art. 7 1Sauf dérogation, l'âge d'admission des mineurs dans les salles est fixé
-à 16 ans.
-2
-
-L'âge d'admission peut être élevé à 18 ans, ou abaissé en dessous de 16 ans
-pour les enfants et adolescents, lorsque le genre du film projeté le justifie.
-3
-
-Le Conseil d'Etat détermine par voie réglementaire les catégories d'âge
-d'admission pour les mineurs âgés de moins de 16 ans.
-Application
-
-Art. 8 1Le département désigné par le Conseil d'Etat statue de cas en cas en
-se référant aux renseignements dont il dispose.
-2
-
-L'âge d'admission est abaissé de deux ans si le mineur est accompagné d'un
-adulte ayant autorité sur lui.
-Accès
-
-Art. 9 L'admission des mineurs dans une salle de cinéma est subordonnée à
-la présentation d'une carte d'identité officielle ou d'un document propre à
-prouver la date de naissance.
+Art. 4 L'admission des personnes mineures
+aux représentations
+cinématographiques est subordonnée à la présentation d'une pièce d'identité
+ou d'un document propre à prouver la date de naissance.
 
 Publicité
 
-Art. 10 Les directeurs de salles ont l'obligation d'indiquer dans leur publicité
-l'âge d'admission aux films projetés.
+Art. 5 1Les personnes et sociétés exploitant des salles de cinéma ou
+organisant d'autres représentations cinématographiques ont l'obligation
+d'indiquer dans leur publicité l'âge d'admission aux films projetés.
+2
 
-Surveillance
-
-Art. 11 Les propriétaires de salles sont responsables de prendre toute
-mesure destinée à assurer l'ordre et la sécurité des projections de films en
-recourant, le cas échéant, à la police.
-
-Autres projections
-occasionnelles
-
-Art. 12 Le Conseil d'Etat fixe, en s'inspirant des dispositions de la présente
-loi, les conditions auxquelles est subordonnée l'organisation de
-représentations cinématographiques occasionnelles de caractère public en
-plein air ou dans des locaux autres que ceux d'une entreprise de projection de
-films.
+Elles sont tenues d'adapter les images et films publicitaires ainsi que les
+bandes d'annonces de films à l'âge recommandé pour le film projeté.
+Ordre et
+tranquillité publics
 
 Libre accès
 
-Art. 13 Le Conseil d'Etat détermine la liste des personnes qui, chargées de
-l'exécution de la loi, ont libre accès aux salles de cinéma.
+Art. 6 Les personnes et sociétés exploitant des salles de cinéma ou
+organisant d'autres représentations cinématographiques sont responsables de
+prendre toute mesure destinée à assurer l'ordre et la tranquillité publics lors
+des projections de films en recourant, cas échéant, à la police.
+Art. 7 Le Conseil d'Etat détermine la liste des personnes qui, chargées de
+l'exécution de la loi, ont libre accès aux représentations cinématographiques.
+
+CHAPITRE 3
+Supports audiovisuels et logiciels de loisirs
+Supports
+audiovisuels
+1. Age
+
+Art. 8 1Lorsque le contenu principal d'un support audiovisuel a été présenté
+dans une salle de cinéma, l'âge de vente ou de location est l'âge d'admission
+correspondant au film.
+2
+
+Si le contenu du support n'a pas été présenté dans une salle de cinéma, le
+processus de classification prévu par la convention sur une commission
+nationale du film et de la protection des mineurs s'applique.
+3
+
+A défaut, l'âge de vente ou de location est fixé à 16 ans.
+
+2. Contrôle de
+l'âge
+
+Art. 9 Toute personne qui vend, loue ou met à disposition de quelque autre
+manière des supports audiovisuels, quel que soit le support, s'assure que la
+personne qui requiert une prestation de sa part a atteint l'âge de location ou de
+vente.
+
+Logiciels de loisirs Art. 10
+1. Age
+
+L'âge de location et de vente des logiciels de loisirs, quel que soit le
+support, est déterminé en fonction de la classification fixée au niveau
+européen.
+
+2. Contrôle de
+l'âge
+
+Art. 11 Toute personne qui vend, loue ou met à disposition de quelque autre
+manière des logiciels de loisirs s'assure que la personne qui requiert une
+prestation de sa part a atteint l'âge correspondant à la classification
+européenne.
+
+Indications
+
+Art. 12 L'âge de location et de vente doit être indiqué de manière visible sur
+l'emballage du support ou logiciel ainsi que sur le bulletin de commande.
 
 2
 
 933.40
 CHAPITRE 4
-Dispositions pénales et finales
-Procédure – voies
-de droit
+Emolument
+Emolument
 
-Art. 142) 1La procédure et les voies de droit sont régies par la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19793).
+Art. 13 1Si la surveillance, par le département, du respect des prescriptions
+de la présente loi donne lieu à contestation ou nécessite des prestations
+spéciales et d'autres contrôles qui ne sont pas effectués d’office et qui
+occasionnent un surcroît de travail, celui-ci peut percevoir un émolument.
 2
 
-Les décisions prises en vertu de l'article 8 peuvent faire l'objet d'un recours au
-Tribunal cantonal.
+L'émolument est fixé en fonction du temps nécessaire à la surveillance, de
+son importance et de sa difficulté.
+
+CHAPITRE 5
+Dispositions pénales et finales
+Procédure et voies Art. 14 Les décisions prises en vertu de la présente loi peuvent faire l'objet
+de droit
+d'un recours au Tribunal cantonal, en application de la loi sur la procédure et la
+
+juridiction administratives (LPJA), du 27 juin 19791).
 Contraventions
 
-Art. 154) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 15 Quiconque, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
+1
 
-Abrogation
+La loi sur le cinéma (LCiné), du 28 janvier 20032), est abrogée.
 
-Art. 16 La loi sur le cinéma, du 7 juin 19665), est abrogée.
+Abrogation et
+modification du
+droit en vigueur
+
+Art. 16
 
 Référendum
 
 Art. 17 La présente loi est soumise au référendum facultatif.
 
-Promulgation,
+Promulgation et
 entrée en vigueur
 
 Art. 18 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+
+2
+
+L'article 3 du décret autorisant les communes à percevoir une taxe spéciale
+du public assistant à des spectacles, représentations et autres manifestations
+publiques payantes (DTS), du 28 janvier 20033), est abrogé.
+
 2
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 24 mars 2003.
-L'entrée en vigueur est fixée pour les chapitres 1, 3 et 4 avec effet au 1er mars
-2003, et pour le chapitre 2 avec effet au 1er janvier 2004.
+Loi promulguée par le Conseil d'Etat, le 31 août 2015.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2016.
 
+1)
 2)
 3)
-4)
-5)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 RSN 152.130
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-45)
-RLN III 734
+FO 2003 N° 11
+RSN 636.10
 
 3
