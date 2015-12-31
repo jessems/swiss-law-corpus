@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "632.1"
 title: "Gesetz über die Gebühren und Gemengsteuern der Grundbuchämter und Notariate"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/632.1/versions/949/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/632.1/versions/2182/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17447"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Gebühren und Gemengsteuern der Grundbuchämter und Notariate
 
-vom 20.11.1996 (Stand 01.01.2003)
+(GGG)
+
+vom 20.11.1996 (Stand 01.01.2016)
 
 # 1. Allgemeines
 
@@ -59,7 +61,7 @@ vom 20.11.1996 (Stand 01.01.2003)
 
 <sup>1</sup> Die Gebühren werden aufgrund der Vertragssumme berechnet. Als Vertragssumme gilt der Gesamtbetrag aller dem Veräusserer aus Grundeigentum zufliessenden oder zu seinen Gunsten vom Erwerber an Dritte zu erbringenden Leistungen. Inbegriffen sind sämtliche mit der Handänderung verbundenen Sonderentschädigungen.
 
-<sup>2</sup> Kann nicht auf eine Vertragssumme abgestellt werden, wird der Gebührenberechnung der Steuerwert zugrundegelegt.
+<sup>2</sup> Kann nicht auf eine Vertragssumme abgestellt werden oder liegt dieser Wert wesentlich unter dem Verkehrswert des Grundstücks, wird der Gebührenberechnung der Steuerwert zu Grunde gelegt. \*
 
 <sup>3</sup> Fehlt auch ein Steuerwert, ist die Gebühr entsprechend dem Umfang und der Bedeutung des Rechtsgeschäftes festzulegen.
 
@@ -97,82 +99,77 @@ vom 20.11.1996 (Stand 01.01.2003)
 
 ###### § 14 \* Gebührenansätze
 
-<sup>1</sup> Für die öffentliche Beurkundung von Verträgen über Rechte an Grundstücken wird 1 ‰ des Vertragswertes, mindestens Fr. 100.–, höchstens Fr. 5 000.–, erhoben.
+<sup>1</sup> Für die öffentliche Beurkundung von Verträgen über Rechte an Grundstücken wird 1 ‰ des Vertragswertes, mindestens Fr. 100, höchstens Fr. 5'000, erhoben.
 
 <sup>2</sup> Für grundbuchamtliche Verrichtungen werden Gebühren wie folgt erhoben:
 
-- 1. buchliche und ausserbuchliche Eigentumsänderungen, soweit dieses Gesetz keine Ausnahme vorsieht: 4 ‰, mindestens Fr. 100.–, höchstens Fr. 20 000.–;
+- 1. buchliche und ausserbuchliche Eigentumsänderungen, soweit dieses Gesetz keine Ausnahme vorsieht: 4 ‰, mindestens Fr. 100, höchstens Fr. 20'000;
 - 2. \* ...;
-- 2a. Umwandlung der Rechtsform bei juristischen Personen: ½ ‰, mindestens Fr. 100.–, höchstens Fr. 1 000.–;
-- 3. Eintrag des Eigentums infolge Erbganges: 1 ‰, mindestens Fr. 100.–, höchstens Fr. 2 000.–;
-- 4. Handänderungen unter Ehegatten und Eigentumsübertragung infolge güterrechtlicher Auseinandersetzung: 1 ‰ des übertragenen Anteils, mindestens Fr. 100.–, höchstens Fr. 2 000.–;
-- 5. Umwandlung von Gesamteigentum in Miteigentum oder umgekehrt ohne Veränderung des Personenbestandes: ½ ‰ vom Vertragswert, mindestens Fr. 100.–, höchstens Fr. 2 500.–;
-- 6. Aufhebung von Miteigentum ohne Veränderung des Personenbestandes und ohne Wertverschiebung: ½ ‰ vom Vertragswert, mindestens Fr. 100.–, höchstens Fr. 2 500.–;
-- 7. Umwandlung der Art des dem Gesamteigentum zugrundeliegenden Gemeinschaftsverhältnisses bei unverändertem Personenbestand: ¼ ‰ vom Vertragswert, mindestens Fr. 100.–, höchstens Fr. 1 250.–;
-- 8. Begründung von Stockwerkeigentum: ½ ‰ vom Wert des Grundstückes nach Erstellung der Stockwerkeinheiten, mindestens Fr. 100.–, höchstens Fr. 2 500.–;
-- 9. Aufhebung von Stockwerkeigentum: ¼ ‰ vom Wert des Grundstückes, mindestens Fr. 100.–, höchstens Fr. 1 250.–;
-- 10. Aufnahme eines selbständigen oder dauernden Rechtes: ½ ‰ vom Wert des Rechtes, mindestens Fr. 100.–, höchstens Fr. 2 500.–; der Wert entspricht dem zwanzigfachen Betrag der jährlich wiederkehrenden Gegenleistung;
-- 11. Eintragung eines Grundpfandrechtes oder einer Pfandrechtserhöhung: 1½ ‰ der Pfandsumme, mindestens Fr. 100.–, höchstens Fr. 10 000.–; der Wert gleichzeitig zu löschender oder zu reduzierender Pfandrechte auf demselben Grundstück ist von der Pfandsumme abzuziehen;
-- 12. Umwandlung einer Grundpfandverschreibung in einen Schuldbrief oder umgekehrt: ¼ ‰ der Pfandsumme, mindestens Fr. 100.–, höchstens Fr. 1 250.–;
-- 13. Umwandlung eines Inhaberschuldbriefes in einen Namenschuldbrief oder umgekehrt: ¼ ‰ der Pfandsumme, mindestens Fr. 100.–, höchstens Fr. 1 250.–;
-- 14. Umwandlung einer Maximalhypothek in eine Kapitalhypothek oder umgekehrt: ¼ ‰ der Pfandsumme, mindestens Fr. 100.–, höchstens Fr. 1 250.–;
-- 15. Eintragung einer Dienstbarkeit oder Grundlast: 2 ‰ vom Wert des Rechtes, mindestens Fr. 100.–, höchstens Fr. 4 000.–; der Wert entspricht dem zwanzigfachen Betrag der jährlich wiederkehrenden Gegenleistung;
-- 16. Vormerkung von Kaufs- und Rückkaufsrechten: 1 ‰ vom Vertrags- oder Steuerwert, mindestens Fr. 100.–, höchstens Fr. 5 000.–;
-- 17. Vormerkung von Vorkaufsrechten: ½ ‰ vom Vertrags- oder Steuerwert, mindestens Fr. 100.–, höchstens Fr. 1 000.–;
-- 18. Vormerkung von Miet- oder Pachtverhältnissen: 3 ‰ vom Jahreszins, mindestens Fr. 100.–, höchstens Fr. 1 000.–;
-- 19. Vormerkung des Rückfallsrechtes bei Schenkungen: ½ ‰ vom Steuerwert, mindestens Fr. 100.–, höchstens Fr. 1 000.–;
-- 20. Anmerkung von Zugehör: ¼ ‰ vom Zugehörwert, mindestens Fr. 100.–, höchstens Fr. 500.–;
+- 2a. Umwandlung der Rechtsform bei juristischen Personen: ½ ‰, mindestens Fr. 100, höchstens Fr. 1'000;
+- 3. Eintrag des Eigentums infolge Erbganges: 1 ‰, mindestens Fr. 100, höchstens Fr. 2'000;
+- 4. Handänderungen unter Ehegatten und Eigentumsübertragung infolge güterrechtlicher Auseinandersetzung: 1 ‰ des übertragenen Anteils, mindestens Fr. 100, höchstens Fr. 2'000;
+- 5. Umwandlung von Gesamteigentum in Miteigentum oder umgekehrt ohne Veränderung des Personenbestandes: ½ ‰ vom Vertragswert, mindestens Fr. 100, höchstens Fr. 2'500;
+- 6. Aufhebung von Miteigentum ohne Veränderung des Personenbestandes und ohne Wertverschiebung: ½ ‰ vom Vertragswert, mindestens Fr. 100, höchstens Fr. 2'500;
+- 7. Umwandlung der Art des dem Gesamteigentum zugrundeliegenden Gemeinschaftsverhältnisses bei unverändertem Personenbestand: ¼ ‰ vom Vertragswert, mindestens Fr. 100, höchstens Fr. 1'250;
+- 8. Begründung von Stockwerkeigentum: ½ ‰ vom Wert des Grundstückes nach Erstellung der Stockwerkeinheiten, mindestens Fr. 100, höchstens Fr. 2'500;
+- 9. Aufhebung von Stockwerkeigentum: ¼ ‰ vom Wert des Grundstückes, mindestens Fr. 100, höchstens Fr. 1'250;
+- 10. Aufnahme eines selbständigen oder dauernden Rechtes: ½ ‰ vom Wert des Rechtes, mindestens Fr. 100, höchstens Fr. 2'500; der Wert entspricht dem zwanzigfachen Betrag der jährlich wiederkehrenden Gegenleistung;
+- 11. Eintragung eines Grundpfandrechtes oder einer Pfandrechtserhöhung: 1½ ‰ der Pfandsumme, mindestens Fr. 100, höchstens Fr. 10'000; der Wert gleichzeitig zu löschender oder zu reduzierender Pfandrechte auf demselben Grundstück ist von der Pfandsumme abzuziehen;
+- 12. Umwandlung einer Grundpfandverschreibung in einen Schuldbrief oder umgekehrt: ¼ ‰ der Pfandsumme, mindestens Fr. 100, höchstens Fr. 1'250;
+- 13. Umwandlung eines Inhaberschuldbriefes in einen Namenschuldbrief oder umgekehrt: ¼ ‰ der Pfandsumme, mindestens Fr. 100, höchstens Fr. 1'250;
+- 14. Umwandlung einer Maximalhypothek in eine Kapitalhypothek oder umgekehrt: ¼ ‰ der Pfandsumme, mindestens Fr. 100, höchstens Fr. 1'250;
+- 15. Eintragung einer Dienstbarkeit oder Grundlast: 2 ‰ vom Wert des Rechtes, mindestens Fr. 100, höchstens Fr. 4'000; der Wert entspricht dem zwanzigfachen Betrag der jährlich wiederkehrenden Gegenleistung;
+- 16. Vormerkung von Kaufs- und Rückkaufsrechten: 1 ‰ vom Vertrags- oder Steuerwert, mindestens Fr. 100, höchstens Fr. 5'000;
+- 17. Vormerkung von Vorkaufsrechten: ½ ‰ vom Vertrags- oder Steuerwert, mindestens Fr. 100, höchstens Fr. 1'000;
+- 18. Vormerkung von Miet- oder Pachtverhältnissen: 3 ‰ vom Jahreszins, mindestens Fr. 100, höchstens Fr. 1'000;
+- 19. Vormerkung des Rückfallsrechtes bei Schenkungen: ½ ‰ vom Steuerwert, mindestens Fr. 100, höchstens Fr. 1'000;
+- 20. Anmerkung von Zugehör: ¼ ‰ vom Zugehörwert, mindestens Fr. 100, höchstens Fr. 500;
 - 21. \* ...;
-- 22. Baulandumlegung: 1 ‰, mindestens Fr. 500.–, höchstens Fr. 5 000.–.
+- 22. Baulandumlegung: 1 ‰, mindestens Fr. 500, höchstens Fr. 5'000.
 
-<sup>3</sup> Der Regierungsrat regelt die Gebühren für weitere, nicht ausdrücklich aufgeführte grundbuchamtliche Verrichtungen. Diese dürfen Fr. 1 500.– je Geschäft nicht überschreiten. Der Regierungsrat legt Stundenansätze fest.
+<sup>3</sup> Der Regierungsrat regelt die Gebühren für weitere, nicht ausdrücklich aufgeführte grundbuchamtliche Verrichtungen. Diese dürfen Fr. 1'500 je Geschäft nicht überschreiten. Der Regierungsrat legt Stundenansätze fest.
 
 # 3. Notariatsgeschäfte
 
-###### § 15 Grundsätze
+###### § 15 \* …
 
-<sup>1</sup> Bei Eheverträgen und Verfügungen von Todes wegen berechnen sich die Gebühren vom Vermögenswert, um welchen die gesetzliche Regelung abgeändert wird. Fehlen Anhaltspunkte über diesen Wert, ist auf das steuerbare Vermögen der Parteien abzustellen.
+###### § 16 \* Öffentliche Beurkundungen \*
 
-<sup>2</sup> Bei kombinierten Ehe- und Erbverträgen oder bei gleichzeitigem Abschluss eines Ehe- und eines Erbvertrages sind die Gebühren vom Hauptgeschäft zu berechnen. \*
+<sup>1</sup> Für öffentliche Beurkundungen werden Gebühren von mindestens Fr. 200 bis höchstens Fr. 10'000 pro Geschäft erhoben. \*
 
-<sup>3</sup> Fehlt ein Vertragswert, ist auf den Steuerwert abzustellen.
+<sup>2</sup> Die Gebühren werden innerhalb dieses Rahmens nach Arbeits- und Zeitaufwand sowie nach der Bedeutung des Geschäfts bemessen. \*
 
-<sup>4</sup> Fehlt auch ein Steuerwert oder wird von der gesetzlichen Regelung nicht abgewichen, ist die Gebühr entsprechend dem Umfang und der Bedeutung des Rechtsgeschäftes festzulegen.
-
-###### § 16 \* Öffentliche Beurkundung
-
-<sup>1</sup> Für öffentliche Beurkundungen werden Gebühren wie folgt erhoben:
-
-- 1. Beurkundungen aus dem Familien- und Erbrecht: 1½ ‰, mindestens Fr. 300.– für Verträge und Fr. 100.– für letztwillige Verfügungen und Nachträge, höchstens Fr. 5 000.–;
-- 2. Bürgschaften und Wechselproteste: 1½ ‰, mindestens Fr. 100.–, höchstens Fr. 1 000.–;
-- 3. Gründungsverträge, Stiftungen sowie Kapitalveränderungen: 1½ ‰ vom betroffenen Kapitalwert, mindestens Fr. 400.–, höchstens Fr. 10 000.–;
-- 4. Abtretung von Stammeinlagen bei der GmbH: 1½ ‰ von der Gegenleistung, mindestens Fr. 200.–, höchstens Fr. 10 000.–.
-
-<sup>2</sup> Für die Erstellung der Urkunden und für Zusatzleistungen des Notars wird eine Gebühr erhoben.
+<sup>3</sup> Ist mit dem Geschäft eine besondere Verantwortung verbunden, können die Gebühren angemessen erhöht werden. \*
 
 ###### § 17 \* Kassengeschäfte
 
-<sup>1</sup> Für Kassengeschäfte und die Aufbewahrung von Wertsachen wird eine Gebühr von 1 ‰ des Wertes erhoben, mindestens Fr. 100.–, höchstens Fr. 2 000.–.
+<sup>1</sup> Für Kassengeschäfte und die Aufbewahrung von Wertsachen wird eine Gebühr von 1 ‰ des Wertes erhoben, mindestens Fr. 200, höchstens Fr. 2'000. \*
 
 ###### § 18 \* Erbschaften
 
-<sup>1</sup> Für die Aufnahme von Inventaren wird eine Gebühr von 5 ‰ der Aktiven, mindestens Fr. 500.–, höchstens Fr. 10 000.– erhoben.
+<sup>1</sup> Für die Aufnahme von öffentlichen Inventaren wird eine Gebühr nach Zeitaufwand im Rahmen von Fr. 1'000 bis Fr. 10'000 erhoben. \*
 
-<sup>2</sup> Für amtliche Teilungen oder Liquidationen werden von den Nachlassaktiven mindestens Fr. 2 000.– und höchstens Fr. 40 000.– wie folgt erhoben:
+<sup>2</sup> Für die Aufnahme von amtlichen Inventaren wird eine Gebühr nach Zeitaufwand im Rahmen von Fr. 500 bis Fr. 5'000 erhoben. \*
 
-- 1. 4 % für die ersten Fr. 100 000.–;
-- 2. Fr. 4 000.– für Fr. 100 000.–
-- 3. Fr. 12 000.– für Fr. 500 000.–
+<sup>3</sup> Für die Durchführung von Erbteilungen, amtlichen Teilungen und amtlichen Liquidationen werden Gebühren von mindestens Fr. 2'000 bis höchstens Fr. 40'000 wie folgt erhoben:
 
-<sup>3</sup> Für Erbschaftsverwaltungen beträgt die Gebühr die Hälfte der Ansätze gemäss Absatz 2.
+- 1 % der Nachlassaktiven, jedoch
+- mindestens Fr. 200 bis höchstens Fr. 400 pro aufgewendeter Stunde. \*
+
+<sup>4</sup> Für Erbschaftsverwaltungen werden Gebühren von mindestens Fr. 1'000 bis höchstens Fr. 20'000 wie folgt erhoben:
+
+- 0.5 % der Nachlassaktiven, jedoch
+- mindestens Fr. 200 bis höchstens Fr. 400 pro aufgewendeter Stunde. \*
+
+<sup>5</sup> Für die einfache Mitwirkung bei der Teilung, für einfache Teilungsvorschläge, für einfache Erbschaftsverwaltungen sowie für Siegelungen der Erbschaft werden Gebühren nach dem Zeitaufwand im Rahmen von Fr. 500 bis Fr. 5'000 erhoben. \*
 
 ###### § 18a \* Versteigerungen
 
-<sup>1</sup> Für die Durchführung von Versteigerungen wird eine Gebühr von 5 ‰ der Aktiven, mindestens Fr. 500.–, höchstens Fr. 10 000.– erhoben.
+<sup>1</sup> Für die Durchführung von Versteigerungen wird eine Gebühr nach Zeitaufwand im Rahmen von Fr. 1'000 bis Fr. 10'000 erhoben. \*
 
 ###### § 19 Weitere Notariatsgeschäfte
 
-<sup>1</sup> Der Regierungsrat legt die Gebühren für weitere Notariatsgeschäfte fest. Diese dürfen Fr. 2 000.– je Geschäft nicht überschreiten. \*
+<sup>1</sup> Der Regierungsrat legt die Gebühren für weitere Notariatsgeschäfte fest. Diese dürfen Fr. 2'000 je Geschäft nicht überschreiten. \*
 
 <sup>2</sup> Er legt Stundenansätze fest.
 
@@ -189,7 +186,7 @@ vom 20.11.1996 (Stand 01.01.2003)
 
 ###### § 21 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Die §§ 14 bis 27 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden vom 16. Dezember 1992[^2] werden aufgehoben.
+<sup>1</sup> § 14 bis § 27 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden vom 16. Dezember 1992[^2] werden aufgehoben.
 
 ###### § 22 Inkrafttreten
 
@@ -208,17 +205,37 @@ ABl. 48/1996
 | § 4 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
 | § 9 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
 | § 10 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
+| § 10 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 13 Abs. 1, 1. | 28.08.2002 | 01.01.2003 | aufgehoben | 36/2002 |
 | § 14 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
 | § 14 Abs. 2, 2. | 28.08.2002 | 01.01.2003 | aufgehoben | 36/2002 |
 | § 14 Abs. 2, 21. | 28.08.2002 | 01.01.2003 | aufgehoben | 36/2002 |
+| § 15 | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
 | § 15 Abs. 2 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
 | § 16 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
+| § 16 | 22.04.2015 | 01.01.2016 | Titel geändert | 18/2015 |
+| § 16 Abs. 1 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 16 Abs. 1, 1. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 16 Abs. 1, 2. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 16 Abs. 1, 3. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 16 Abs. 1, 4. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 16 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 16 Abs. 3 | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
 | § 17 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
+| § 17 Abs. 1 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 18 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
+| § 18 Abs. 1 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 18 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 18 Abs. 2, 1. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 18 Abs. 2, 2. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 18 Abs. 2, 3. | 22.04.2015 | 01.01.2016 | aufgehoben | 18/2015 |
+| § 18 Abs. 3 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 18 Abs. 4 | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
+| § 18 Abs. 5 | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
 | § 18a | 28.08.2002 | 01.01.2003 | eingefügt | 36/2002 |
+| § 18a Abs. 1 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 19 Abs. 1 | 28.08.2002 | 01.01.2003 | geändert | 36/2002 |
 
-[^1]: 913.2
-[^2]: 631.1
+[^1]: RB 913.2
+[^2]: RB 631.1
 [^3]: In Kraft gesetzt auf den 1. April 1997.
