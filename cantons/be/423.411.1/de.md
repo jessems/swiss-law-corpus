@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/117687/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/117696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.11.2015)
+vom 13.11.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -56,9 +56,9 @@ BSG 423.11
 * Änderungstabellen am Schluss des Erlasses
 13-103
 
-2
-
 423.411.1
+
+2
 
 2.2 Betriebsbeiträge an Kulturinstitutionen
 Art. 3
@@ -123,7 +123,8 @@ Grund- und Aufbaukurse an.
 
 2
 
-Die Grundkurse sind für das Personal von Bibliotheken im Kanton Bern unentgeltlich. Der Kanton kann die Kosten für Aufbaukurse ganz oder teilweise übernehmen.
+Die Grundkurse sind für das Personal von Bibliotheken im Kanton Bern unentgeltlich. Der Kanton kann die Kosten für Aufbaukurse ganz oder teilweise
+übernehmen.
 
 2.4 Regionale Organisation der Gemeinden
 Art. 7
@@ -170,9 +171,9 @@ Ist die Region in Teilregionen unterteilt, bezeichnet der Anhang die Kulturinsti
 BSG 170.11
 BSG 170.211
 
-4
-
 423.411.1
+
+4
 
 3.2 Kostenverteilung unter den Gemeinden
 Art. 11
@@ -207,7 +208,8 @@ KKFG), entfällt die Regelung der Betriebsbeiträge des Kantons.
 Art. 13
 Vorbereitung
 1
-Die Federführung für die Vorbereitung der Leistungsverträge und die Verhandlungen mit der betroffenen Kulturinstitution obliegt der jeweiligen Standortgemeinde.
+Die Federführung für die Vorbereitung der Leistungsverträge und die Verhandlungen mit der betroffenen Kulturinstitution obliegt der jeweiligen
+Standortgemeinde.
 2
 
 Die Standortgemeinde bezieht den Kanton, die regionale Organisation der
@@ -223,8 +225,7 @@ BSG 631.1
 
 3
 
-Sie bereitet Leistungsverträge, die Beiträge von mehr als einer Million Franken
-pro Jahr vorsehen, gemeinsam mit dem Kanton und der regionalen Organisation der Gemeinden vor.
+Sie bereitet Leistungsverträge, die Beiträge von mehr als einer Million Franken pro Jahr vorsehen, gemeinsam mit dem Kanton und der regionalen Organisation der Gemeinden vor.
 4
 
 Die Vorbereitung der Kostenverteilung unter den Gemeinden mit Ausnahme
@@ -277,9 +278,9 @@ Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
 über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
 bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten.
 
-6
-
 423.411.1
+
+6
 
 4
 
@@ -288,7 +289,7 @@ des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags zuständi
 Art. 17
 Bewirtschaftung
 1
-Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskosten gelten die Artikel 30 und 32 der Lotterieverordnung vom 20. Okto ber 2004 (LV)1) sinngemäss.
+Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskosten gelten die Artikel 30 und 32 der Lotterieverordnung vom 20. Oktober 2004 (LV)1) sinngemäss.
 Art. 18
 Koordination und Information
 1
@@ -355,11 +356,12 @@ der Trägerschaften weiterer Kulturinstitutionen und von kulturellen Organisatio
 Art. 21
 Rechtliche Stellung
 1
-Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter1), soweit für die Kulturinstitutionen und die kulturellen Organisationen keine
-anderslautenden besonderen Regelungen gelten.
+Die Amtsdauer, die Altersgrenze und die Aufgaben der Vertreterinnen und
+Vertreter des Kantons richten sich unter Vorbehalt von Absatz 2 nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und Kantonsvertreter1), soweit für die Kulturinstitutionen und die kulturellen Organisationen keine anderslautenden besonderen Regelungen gelten.
 2
 
-Personen können den Kanton auch nach Erreichen der Altersgrenze nach dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
+Personen können den Kanton auch nach Erreichen der Altersgrenze nach
+dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
 oder wenn dies aus anderen Gründen angezeigt erscheint.
 
 4.4 Massnahmen zugunsten der Fahrenden
@@ -367,7 +369,8 @@ Art. 22
 Zuständigkeiten
 1
 Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
-zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende Geschäft fällt.
+zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
+Geschäft fällt.
 2
 
 Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
@@ -376,9 +379,9 @@ Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsf
 
 BSG 153.15
 
-8
-
 423.411.1
+
+8
 
 Art. 23
 Arbeitsgruppe
@@ -490,13 +493,13 @@ c
 
 Sie erarbeitet insbesondere Vorschläge und Anträge betreffend
 die Voraussetzungen für die Unterstützung von Bibliotheken und die Anforderungen an deren Angebot,
-Rahmenbedingungen für die Grund- und Aufbaukurse für das Personal der
-Schul- und Gemeindebibliotheken,
+Rahmenbedingungen für die Grund- und Aufbaukurse für das Personal
+der Schul- und Gemeindebibliotheken,
 die Information über die Bibliotheken.
 
-10
-
 423.411.1
+
+10
 
 3
 
@@ -505,7 +508,8 @@ Gegenständen nach Absatz 2 an.
 Art. 28
 Fachkommissionen
 1
-Die Fachkommissionen nehmen die Aufgaben nach Artikel 25 für die ihnen zugewiesene Kultursparte wahr.
+Die Fachkommissionen nehmen die Aufgaben nach Artikel 25 für die ihnen
+zugewiesene Kultursparte wahr.
 Art. 29
 Besondere Aufgaben der Kunstkommission
 1
@@ -513,8 +517,9 @@ Die Kunstkommission berät die zuständigen Stellen des Kantons im Hinblick
 auf den Erwerb von Kunstwerken und in Fragen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen.
 2
 
-Die zuständigen Stellen hören die Kunstkommission vor der Erteilung von Aufträgen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten und
-Anlagen an.
+Die zuständigen Stellen hören die Kunstkommission vor der Erteilung von
+Aufträgen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten
+und Anlagen an.
 3
 
 Die Bau-, Verkehrs- und Energiedirektion hört die Kunstkommission vor dem
@@ -597,10 +602,10 @@ Amtsdauer
 1
 Die Amtsdauer der Mitglieder der Kulturkommissionen beträgt vier Jahre.
 
-12
+423.411.1
 2
 
-423.411.1
+12
 
 Sie beginnt für jedes Mitglied individuell mit der Ernennung.
 
@@ -619,9 +624,8 @@ auf Antrag der Kommission, deren Präsidentin oder Präsidenten.
 Die Bau-, Verkehrs- und Energiedirektion wirkt bei der Ernennung der Mitglieder der Kunstkommission mit.
 3
 
-Vor der Ernennung von Mitgliedern der französischsprachigen Kommission für
-allgemeine kulturelle Fragen aus dem Amtsbezirk Biel hört die Erziehungsdirektion den Rat für französischsprachige Angelegenheiten des zweisprachigen
-Amtsbezirks Biel an.
+Vor der Ernennung von Mitgliedern der französischsprachigen Kommission
+für allgemeine kulturelle Fragen aus dem Amtsbezirk Biel hört die Erziehungsdirektion den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an.
 Art. 39
 Beschlussfähigkeit, Beschlüsse
 1
@@ -632,8 +636,8 @@ Sie beschliessen mit der Mehrheit der Stimmenden. Die Präsidentin oder der
 Präsident stimmt mit und gibt im Fall der Stimmengleichheit den Stichentscheid.
 3
 
-Die Kommissionen können Beschlüsse auf dem Zirkulationsweg fassen, wenn
-alle Mitglieder mit diesem Verfahren einverstanden sind.
+Die Kommissionen können Beschlüsse auf dem Zirkulationsweg fassen,
+wenn alle Mitglieder mit diesem Verfahren einverstanden sind.
 Art. 40
 Ausstand
 1
@@ -645,8 +649,8 @@ Geschäftsstelle
 Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, soweit diese Verordnung nichts anderes bestimmt oder das Amt und die Kommission im Einzelfall nichts anderes vereinbaren.
 2
 
-Das Amt für Grundstücke und Gebäude der Bau-, Verkehrs- und Energiedirektion führt die Geschäftsstelle der Kunstkommission, soweit sich diese mit Aufträgen für Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen
-befasst.
+Das Amt für Grundstücke und Gebäude der Bau-, Verkehrs- und Energiedirektion führt die Geschäftsstelle der Kunstkommission, soweit sich diese mit
+Aufträgen für Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen befasst.
 1)
 
 BSG 153.01
@@ -701,9 +705,9 @@ Der Kanton kann Mitgliedern von Kulturkommissionen mit aufwendigen Aufgaben zus�
 
 BSG 152.256
 
-14
-
 423.411.1
+
+14
 
 Art. 47
 Weitere Bestimmungen
@@ -714,19 +718,20 @@ Für das Amtsgeheimnis, die Annahme von Geschenken, die Nebenbeschäftigung und 
 Art. 48
 Betriebsbeiträge, Leistungsverträge
 1
-Betriebsbeiträge an die Kulturinstitutionen von nationaler Bedeutung nach Artikel 3 werden ab dem Inkrafttreten dieser Verordnung nach den Bestimmungen
-dieser Verordnung ausgerichtet.
+Betriebsbeiträge an die Kulturinstitutionen von nationaler Bedeutung nach Artikel 3 werden ab dem Inkrafttreten dieser Verordnung nach den Bestimmungen dieser Verordnung ausgerichtet.
 2
 
 Die Betriebsbeiträge an die Kulturinstitutionen von regionaler Bedeutung in
 den einzelnen Regionen nach Artikeln 8 ff. werden ab dem 1. Januar 2017 oder
-ab dem durch den Regierungsrat festgelegten früheren Zeitpunkt (Art. 40 Abs. 3
-KKFG) nach den Bestimmungen dieser Verordnung ausgerichtet.
+ab dem durch den Regierungsrat festgelegten früheren Zeitpunkt (Art. 40 Abs.
+3 KKFG) nach den Bestimmungen dieser Verordnung ausgerichtet.
 3
 
-Bis zur Neuordnung nach Absatz 2 gilt für die Betriebsbeiträge an die betreffenden Kulturinstitutionen das bisherige Recht, insbesondere gemäss den in Artikel 51 Ziffern 3 bis 7 genannten Verordnungen. Die nach bisherigem Recht abgeschlossenen Subventionsverträge mit Ausnahme der Verträge betreffend das
-Zentrum Paul Klee und das Kunstmuseum Bern behalten bis zum Ablauf ihrer
-Geltungsdauer, längstens bis zum 31. Dezember 2016, ihre Gültigkeit.
+Bis zur Neuordnung nach Absatz 2 gilt für die Betriebsbeiträge an die betreffenden Kulturinstitutionen das bisherige Recht, insbesondere gemäss den in
+Artikel 51 Ziffern 3 bis 7 genannten Verordnungen. Die nach bisherigem Recht
+abgeschlossenen Subventionsverträge mit Ausnahme der Verträge betreffend
+das Zentrum Paul Klee und das Kunstmuseum Bern behalten bis zum Ablauf
+ihrer Geltungsdauer, längstens bis zum 31. Dezember 2016, ihre Gültigkeit.
 4
 
 Die Artikel 4 und 11 bis 14 finden auf Leistungsverträge Anwendung, die nach
@@ -734,8 +739,8 @@ dem Inkrafttreten dieser Verordnung abgeschlossen werden.
 Art. 49
 Amtsdauer von Kommissionsmitgliedern
 1
-Die Mitglieder der Kulturkommissionen bleiben bis zum Ablauf ihrer Amtsdauer
-gewählt. Die Ernennung oder Wiederernennung von Mitgliedern ist zulässig, soweit die Mitgliederzahl nach Artikel 32 Absatz 1 nicht überschritten wird.
+Die Mitglieder der Kulturkommissionen bleiben bis zum Ablauf ihrer Amtsdauer gewählt. Die Ernennung oder Wiederernennung von Mitgliedern ist zulässig,
+soweit die Mitgliederzahl nach Artikel 32 Absatz 1 nicht überschritten wird.
 2
 
 Nach bisherigem Recht geleistete Amtsdauern werden für die Amtszeitbeschränkung nach Artikel 37 Absatz 3 berücksichtigt.
@@ -747,7 +752,8 @@ Folgende Erlasse werden geändert:
 
 1)
 
-Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)1):
+Verordnung vom 10. Juni 1998 über die Leistungen des Kantons an
+Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung, PFV)1):
 
 BSG 706.111
 
@@ -803,20 +809,21 @@ Zur Teilregion Biel/Bienne-Seeland gehören folgende Gemeinden:
 BSG 935.520
 BSG 170.211
 
-16
-
 423.411.1
 
-Aarberg, Aegerten, Arch, Bangerten, Bargen (BE), Bellmund, Biel/Bienne,
-Brügg, Brüttelen, Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach, Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck, Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau
-(BE), Leuzigen, Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau, Seedorf (BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten,
-Tschugg, Twann-Tüscherz, Vinelz, Walperswil, Wengi, Worben.
+16
+
+Aarberg, Aegerten, Arch, Bargen (BE), Bellmund, Biel/Bienne, Brügg, Brüttelen,
+Büetigen, Bühl, Büren an der Aare, Diessbach bei Büren, Dotzigen, Epsach,
+Erlach, Leubringen, Finsterhennen, Gals, Gampelen, Grossaffoltern, Hagneck,
+Hermrigen, Ins, Ipsach, Jens, Kallnach, Kappelen, Lengnau (BE), Leuzigen,
+Ligerz, Lüscherz, Lyss, Meienried, Meinisberg, Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen, Port, Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau, Seedorf
+(BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg, TwannTüscherz, Vinelz, Walperswil, Wengi, Worben. *
 3
 
 Zur Teilregion Biel/Bienne-Jura bernois gehören folgende Gemeinden:
 
-Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Leubringen, Grandval, La Ferrière,
-La Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte,
+Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Eschert, Leubringen, Grandval, La Ferrière, La Neuveville, Loveresse, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte,
 Péry-La Heutte, Petit-Val, Plateau de Diesse, Rebévelier, Reconvilier, Renan
 (BE), Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge, Saules (BE),
 Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan, Valbirse, Villeret. *
@@ -939,7 +946,7 @@ Berner Kammerorchester (Standortgemeinde Bern),
 Bernisches Historisches Museum (Standortgemeinde Bern),
 Buskers Bern (Standortgemeinde Bern),
 
-18
+423.411.1
 e
 f
 g
@@ -950,7 +957,8 @@ l
 m
 n
 
-423.411.1
+18
+
 CAMERATA BERN (Standortgemeinde Bern),
 DAS Theater an der Effingerstrasse (Standortgemeinde Bern),
 Konzert Theater Bern (Standortgemeinde Bern),
@@ -1050,9 +1058,9 @@ Im Namen des Regierungsrates
 Der Präsident: Neuhaus
 Der Staatsschreiber: Auer
 
-20
-
 423.411.1
+
+20
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1069,6 +1077,7 @@ Beschluss
 09.09.2015
 09.09.2015
 09.09.2015
+28.10.2015
 
 Inkrafttreten
 01.01.2014
@@ -1084,6 +1093,7 @@ Inkrafttreten
 01.11.2015
 01.11.2015
 01.11.2015
+01.01.2016
 
 Element
 Erlass
@@ -1099,12 +1109,14 @@ Art. A1-3
 Art. A1-4
 Art. A1-5
 Art. A1-6
+Art. A1-1 Abs. 2
 
 Änderung
 Erstfassung
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1129,6 +1141,7 @@ BAG-Fundstelle
 15-63
 15-63
 15-63
+15-89
 
 21
 
@@ -1141,6 +1154,7 @@ Titel A1
 Titel A1
 Art. A1-1
 Art. A1-1
+Art. A1-1 Abs. 2
 Art. A1-1 Abs. 3
 Art. A1-2
 Art. A1-3
@@ -1156,6 +1170,7 @@ Beschluss
 09.09.2015
 17.09.2014
 09.09.2015
+28.10.2015
 12.11.2014
 09.09.2015
 09.09.2015
@@ -1171,6 +1186,7 @@ Inkrafttreten
 01.11.2015
 01.12.2014
 01.11.2015
+01.01.2016
 01.01.2015
 01.11.2015
 01.11.2015
@@ -1189,6 +1205,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1201,6 +1218,7 @@ BAG-Fundstelle
 15-63
 14-83
 15-63
+15-89
 14-111
 15-63
 15-63
