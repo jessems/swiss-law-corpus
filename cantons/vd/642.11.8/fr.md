@@ -3,550 +3,174 @@ jurisdiction: "VD"
 number: "642.11.8"
 title: "RÈGLEMENT relatif à la perception échelonnée des impôts des personnes morales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125392/fr"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.11.8?id=704b1246-1f21-4f8a-a164-35057212a448"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22464"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 12.03.2003, entrée en vigueur le 01.01.2003 - Etat au 01.01.2011 (en vigueur)
-
 RÈGLEMENT
-relatif à la perception échelonnée des impôts des personnes morales
-(RPEPM)
 
-642.11.8
+relatif à la perception échelonnée des impôts des personnes morales
+
+(RPEPM)
 
 du 12 mars 2003
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 220, 221, 222, 223, 224, 225, 226, 239 et 240 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)
-A
+vu les articles 220, 221, 222, 223, 224, 225, 226, 239 et 240 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^1]
 
 vu le préavis du Département des finances
+
 arrête
 
-Art. 1
-Objet de la perception échelonnée
-1
-La perception échelonnée a pour objet l'impôt annuel sur le bénéfice et l'impôt sur le capital des personnes morales, ainsi
-que l'impôt minimum sur les recettes brutes et les capitaux investis des personnes morales qui exploitent une entreprise.
-Art. 2
-Autorité compétente
-1
-Le recouvrement de l'impôt cantonal et communal est de la compétence de l'Office d'impôt des personnes morales
-(art. 38a de la loi du 5 décembre 1956 sur les impôts communaux, LIC A).
-Art. 3
-Contribuables
-1
-Sont soumises à la perception échelonnée toutes les personnes morales assujetties à l'impôt dans le canton, à l'exception
-de celles qui, ayant leur siège hors de Suisse, n'ont pas d'établissement stable dans le canton.
-Art. 4
-Acomptes Echéances 1
-1
-Les personnes morales doivent acquitter deux acomptes arrêtés par l'autorité fiscale, échus, pour le premier, au début du
-neuvième mois suivant le début de la période fiscale et, pour le deuxième, au début du douzième mois suivant le début de la
-période fiscale ; le dernier acompte de la période fiscale, déterminé par le contribuable, est échu au terme général
-d'échéance (art. 6).
-2
-L'Office d'impôt des personnes morales peut prévoir des échéances particulières lorsque la durée de l'exercice commercial
-n'est pas de douze mois.
-Art. 5
-Fixation des acomptes 1
-1
-Les acomptes versés par les personnes morales sont calculés sur la base des acomptes de la période fiscale précédente, aux
-taux suivants :
-– Premier et deuxième acomptes : 50% des acomptes concernant l'impôt sur le bénéfice ou l'impôt minimum ; 50% de
-l'impôt sur le capital, sous réserve de l'imputation de l'impôt sur le bénéfice sur l'impôt sur le capital (art. 118a LI).
-Le dernier acompte est égal à la différence entre la somme des acomptes arrêtés par l'autorité fiscale pour la période fiscale
-et les impôts portés à charge de cet exercice.
-2
-
-En cas de début d'assujettissement, la personne morale estime elle-même le montant de ses acomptes sur la base des
-résultats escomptés de l'exercice.
-Art. 6
-Terme général d'échéance 1
-1
-Le terme général d'échéance est fixé par la loi annuelle d'impôt. A cette date, la différence entre le montant d'impôt arrêté
-selon la taxation et celui facturé au titre des acomptes est échue.
-2
-…
-Art. 7
-Décompte final 1
-1
-Le décompte final est notifié au contribuable lors de la taxation de la période fiscale concernée.
-2
-Le décompte indique le montant des versements effectués, de l'intérêt compensatoire (art. 221, al. 2 LI A) et des intérêts
-rémunératoire (art. 223, al. 2 LI) ou moratoire (art. 220, al. 4 LI) et fixe le solde échu en faveur du contribuable ou de l'Etat.
-3
-Le décompte est échu au jour de la notification lorsque celle-ci intervient après le terme général d'échéance.
-4
-Les impôts cantonaux et communaux sont perçus globalement.
-
-642.11.8
-
-R. perception échelonnée des personnes morales
-
-Art. 8
-Acomptes supplémentaires 1
-1
-Le cas échéant, l'autorité fiscale peut, sur la base d'un calcul provisoire de l'impôt, procéder à la notification d'un acompte
-supplémentaire (art. 220, al. 3) ne comportant ni échéance propre ni relevé des intérêts.
-Art. 9
-Intérêts compensatoires 1
-1
-Lorsque la notification du décompte final intervient après le terme général d'échéance, des intérêts compensatoires, en
-faveur de la personne morale ou des collectivités créancières, sont dus sur la différence entre le total des acomptes facturés
-et celui des impôts ; ils sont calculés au taux fixé par le Conseil d'Etat, dès le terme général d'échéance ou, en cas de
-restitution d'un montant perçu en trop, dès la date du paiement si celle-ci est postérieure au terme général d'échéance.
-Art. 10
-Intérêts rémunératoires 1
-1
-Les acomptes acquittés par des versements effectués avant les échéances fixées à l'article 4 portent intérêt au taux fixé par
-le Conseil d'Etat (art. 223, al. 2 LI A).
-2
-Les versements supplémentaires effectués volontairement par la personne morale ou à la demande de l'autorité fiscale
-(art. 220, al. 3 LI) avant le terme d'échéance (art. 6) bénéficient d'un intérêt au taux fixé par le Conseil d'Etat (art. 223,
-al. 2 LI), calculé du paiement au terme d'échéance précité.
-3
-Lorsque l'impôt arrêté selon la taxation est inférieur au montant des acomptes facturés, un intérêt au taux fixé par le
-Conseil d'Etat est calculé sur le montant excédentaire, du paiement au terme général d'échéance.
-Art. 11
-Intérêts moratoires 1
-1
-Après taxation, un intérêt moratoire au taux fixé par le Conseil d'Etat est calculé, sur les acomptes impayés, dès la fin du
-délai de paiement de l'acompte jusqu'au décompte final et, sur les acomptes payés tardivement, dès la fin du délai de
-paiement de l'acompte jusqu'au paiement.
-2
-Lorsque le montant d'impôt arrêté selon la taxation est inférieur à celui facturé au titre des acomptes, l'intérêt moratoire
-sur les acomptes impayés ou payés tardivement n'est calculé que dans les limites du montant des acomptes recalculés selon
-la décision de taxation.
-3
-En cas de non-paiement ou de paiement tardif, un intérêt moratoire est calculé sur le solde en capital en faveur de l'Etat
-établi par le décompte final (art. 7) au taux fixé par le Conseil d'Etat (art. 223, al. 1 LI A).
-Art. 12
-Solde en faveur du contribuable 1
-1
-Le solde en capital et intérêts en faveur du contribuable établi par le décompte final est porté en diminution de toute
-facture impayée échue, à défaut des acomptes de l'année en cours non échus.
-2
-Seul le solde en capital porte intérêt.
-3
-Le contribuable peut cependant demander le remboursement du solde en sa faveur établi par le décompte final.
-4
-Le remboursement n'intervient qu'à défaut de compensation possible avec une créance fiscale cantonale, communale ou
-d'impôt fédéral direct.
-5
-Le Conseil d'Etat arrête le seuil de remboursement. Les alinéas 1 et 2 s'appliquent à tout montant inférieur à ce seuil.
-Art. 13
-Remboursement d'avances 1
-1
-Le contribuable peut demander en tout temps le remboursement de ses avances.
-2
-L'article 12, alinéas 4 et 5 est applicable.
-3
-Le montant en capital à rembourser porte intérêt au taux fixé par le Conseil d'Etat.
-4
-Lorsqu'elle procède au remboursement, l'autorité compétente l'effectue dans les trente jours.
-Art. 14
-Adapatation des acomptes 1
-1
-Le contribuable peut demander jusqu'au début du sixième mois suivant la fin de la période fiscale la modification des
-acomptes lorsqu'il établit que le montant d'impôt de la période fiscale en cours sera sensiblement inférieur ou supérieur à
-celui des acomptes.
-2
-L'autorité fiscale peut, dans les mêmes conditions, modifier les acomptes.
-Elle peut modifier en tout temps les acomptes :
-– à la baisse ;
-– en cas de modification des modalités d'assujettissement.
-3
+###### Art. 1 Objet de la perception échelonnée
 
-…
+<sup>1</sup> La perception échelonnée a pour objet l'impôt annuel sur le bénéfice et l'impôt sur le capital des personnes morales, ainsi que l'impôt minimum sur les recettes brutes et les capitaux investis des personnes morales qui exploitent une entreprise.
 
-Art. 15
-Réclamation 1
-1
-Les réclamations formées conformément à l'article 239 LI Asont adressés à l'Office d'impôt des personnes morales. Les
-articles 185 à 188 LI sont applicables.
+###### Art. 2 Autorité compétente[^2]
 
-Impôts cantonaux sur le revenu et la fortune
+<sup>1</sup> Le recouvrement de l'impôt cantonal et communal est de la compétence de l'Office d'impôt des personnes morales (art. 38a de la loi du 5 décembre 1956 sur les impôts communaux, LICom[^3] ).
 
-642.11.8
+###### Art. 3 Contribuables
 
-2
+<sup>1</sup> Sont soumises à la perception échelonnée toutes les personnes morales assujetties à l'impôt dans le canton, à l'exception de celles qui, ayant leur siège hors de Suisse, n'ont pas d'établissement stable dans le canton.
 
-…
+###### Art. 4 Acomptes et échéances[^4]
 
-Art. 16 1
+<sup>1</sup> Les personnes morales doivent acquitter trois acomptes arrêtés par l'autorité fiscale, échus, pour le premier, au début du quatrième mois suivant le début de la période fiscale, pour le deuxième au début du huitième mois suivant le début de la période fiscale, et pour le troisième au début du douzième mois suivant le début de la période fiscale.
 
-…
+<sup>2</sup> L'Office d'impôt des personnes morales peut prévoir des échéances particulières lorsque la durée de l'exercice commercial n'est pas de douze mois.
 
-Art. 17
-Dispositions transitoires
-1
-Le règlement du 8 janvier 2001 relatif à la perception échelonnée des impôts des personnes morales est abrogé.
-Art. 18
-1
+###### Art. 5 Fixation des acomptes[^5]
 
-Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2003 et qui
-s'applique pour la première fois à la perception relative à la période fiscale 2003.
+<sup>1</sup> Les acomptes versés par les personnes morales sont établis dans l'ordre des critères suivants :
 
-en vigueur
-Etat au 01.01.2011
+Acomptes de l'année précédente (N-1) si une modification est intervenue par rapport aux acomptes initiaux facturés.
 
-Tableau des modifications ( RPEPM )
+Taxation définitive de l'année fiscale (N-2) si passée en force.
 
-642.11.8
+Eléments déclarés de la déclaration d'impôt (N-2) si pas encore taxée de manière définitive.
 
-Règlement relatif à la perception échelonnée des impôts des
-personnes morales (RPEPM)
+Sur la base du formulaire détermination des acomptes envoyé par l'autorité fiscale.
 
-642.11.8-01
+Les trois tranches correspondent chacune au tiers de l'impôt sur le bénéfice et de l'impôt sur le capital.
 
-du 12.03.2003
+<sup>2</sup> En cas de début d'assujettissement, la personne morale communique à l'autorité fiscale le bénéfice et le capital escomptés de l'exercice en cours.
 
-(RA/FAO 2003 182)
+###### Art. 6 Terme général d'échéance[^6]
 
-ev le 01.01.2003
+<sup>1</sup> Le terme général d'échéance est fixé par la loi annuelle d'impôt. A cette date, la différence entre le montant d'impôt arrêté selon la taxation, déjà notifiée ou non, et celui facturé au titre des acomptes est échue.
 
-(RA/FAO 2003 182)
+<sup>2</sup> …
 
-modif. en
-bloc le 19.01.2011
+###### Art. 7 Décompte final[^7]
 
-(RA/FAO 28.01.2011)
+<sup>1</sup> Le décompte final est notifié au contribuable lors de la taxation de la période fiscale concernée.
 
-ev le 01.01.2011
+<sup>2</sup> Le décompte indique le montant des versements effectués, de l'intérêt compensatoire (art. 221, al. 2 LI[^1] ) et des intérêts rémunératoire (art. 223, al. 2 LI) ou moratoire (art. 220, al. 4 LI) et fixe le solde échu en faveur du contribuable ou de l'Etat.
 
-(RA/FAO 28.01.2011)
-Actes liés
+<sup>3</sup> Le décompte est échu au jour de la notification lorsque celle-ci intervient après le terme général d'échéance.
 
-Art.
-4
+<sup>4</sup> Les impôts cantonaux et communaux sont perçus globalement.
 
-Alinéa(s)
-t,1
+###### Art. 8 Relevé de compte et versement volontaire[^8]
 
-En vigueur le
+<sup>1</sup> Un relevé de compte à caractère purement informatif peut être envoyé avec la déclaration d'impôt à la personne morale soumise à la perception échelonnée de l'impôt. Ce relevé fait état des tranches facturées pour la période fiscale et des versements enregistrés au jour de son établissement ; il ne contient pas de décompte d'intérêts.
 
-5
+<sup>2</sup> Afin d'éviter des intérêts compensatoires,un versement volontaire (BVR+), égal à la différence entre la somme des acomptes versés pour la période et les impôts cantonaux et communaux mis à charge de l'exercice commercial, peut être effectué jusqu'au 6<sup>ème</sup>mois après la fin de la période fiscale.
 
-Etat
-Modification
+###### Art. 9 Intérêts compensatoires[^9]
 
-historique
+<sup>1</sup> Lorsque la notification du décompte final intervient après le terme général d'échéance, des intérêts compensatoires, en faveur de la personne morale ou des collectivités créancières, sont dus sur la différence entre le total des acomptes facturés et celui des impôts ; ils sont calculés au taux fixé par le Conseil d'Etat, dès le terme général d'échéance ou, en cas de restitution d'un montant perçu en trop, dès la date du paiement si celle-ci est postérieure au terme général d'échéance.
 
-Modification
+###### Art. 10 Intérêts rémunératoires[^10]
 
-historique
+<sup>1</sup> Les acomptes acquittés par des versements effectués avant les échéances fixées à l'article 4 portent intérêt au taux fixé par le Conseil d'Etat (art. 223, al. 2 LI[^1] ).
 
-6
+<sup>2</sup> Les versements supplémentaires effectués volontairement par la personne morale ou à la demande de l'autorité fiscale (art. 220, al. 3 LI) avant le terme d'échéance (art. 6) bénéficient d'un intérêt au taux fixé par le Conseil d'Etat (art. 223, al. 2 LI), calculé du paiement au terme d'échéance précité.
 
-1
+<sup>3</sup> Lorsque l'impôt arrêté selon la taxation est inférieur au montant des acomptes facturés, un intérêt au taux fixé par le Conseil d'Etat est calculé sur le montant excédentaire, du paiement au terme général d'échéance.
 
-Modification
+###### Art. 11 Intérêts moratoires[^11]
 
-historique
+<sup>1</sup> Après taxation, un intérêt moratoire au taux fixé par le Conseil d'Etat est calculé, sur les acomptes impayés, dès la fin du délai de paiement de l'acompte jusqu'au décompte final et, sur les acomptes payés tardivement, dès la fin du délai de paiement de l'acompte jusqu'au paiement.
 
-6
+<sup>2</sup> Lorsque le montant d'impôt arrêté selon la taxation est inférieur à celui facturé au titre des acomptes, l'intérêt moratoire sur les acomptes impayés ou payés tardivement n'est calculé que dans les limites du montant des acomptes recalculés selon la décision de taxation.
 
-2
+<sup>3</sup> En cas de non-paiement ou de paiement tardif, un intérêt moratoire est calculé sur le solde en capital en faveur de l'Etat établi par le décompte final (art. 7) au taux fixé par le Conseil d'Etat (art. 223, al. 1 LI[^1] ).
 
-Abrogation
+###### Art. 12 Solde en faveur du contribuable[^12]
 
-historique
+<sup>1</sup> Le solde en capital et intérêts en faveur du contribuable établi par le décompte final est porté en diminution de toute facture impayée échue, à défaut des acomptes de l'année en cours non échus.
 
-7
+<sup>2</sup> Seul le solde en capital porte intérêt.
 
-1,2
+<sup>3</sup> Le contribuable peut cependant demander le remboursement du solde en sa faveur établi par le décompte final.
 
-Modification
+<sup>4</sup> Le remboursement n'intervient qu'à défaut de compensation possible avec une créance fiscale cantonale, communale ou d'impôt fédéral direct.
 
-historique
+<sup>5</sup> Le Conseil d'Etat arrête le seuil de remboursement. Les alinéas 1 et 2 s'appliquent à tout montant inférieur à ce seuil.
 
-8
+###### Art. 13 Remboursement d'avances[^13]
 
-Modification
+<sup>1</sup> Le contribuable peut demander en tout temps le remboursement de ses avances.
 
-historique
+<sup>2</sup> L'article 12, alinéas 4 et 5 est applicable.
 
-9
+<sup>3</sup> Le montant en capital à rembourser porte intérêt au taux fixé par le Conseil d'Etat.
 
-Modification
+<sup>4</sup> Lorsqu'elle procède au remboursement, l'autorité compétente l'effectue dans les trente jours.
 
-historique
+###### Art. 14 Adapatation des acomptes[^14]
 
-10
+<sup>1</sup> L'autorité fiscale peut modifier, à la hausse ou à la baisse, les acomptes canton, communes et Confédération, sur demande de la société contribuable établissant au moyen du formulaire "demande de modification des acomptes PM" qu'il y a un écart significatif et durable entre les acomptes facturés et la situation effective.
 
-1
+<sup>2</sup> Afin d'éviter des intérêts compensatoires,un versement volontaire (BVR+), égal à la différence entre la somme des acomptes versés pour la période et les impôts cantonaux et communaux mis à charge de l'exercice commercial, peut être effectué jusqu'au 6<sup>ème</sup>mois après la fin de la période fiscale.
 
-Modification
+<sup>3</sup> …
 
-historique
+###### Art. 14a Facilités de paiement[^15]
 
-10
+<sup>1</sup> A la demande de la personne morale établissant que le recouvrement des tranches dans les délais prévus doit entraîner de réelles difficultés pour elle, l'autorité fiscale peut prolonger le délai de paiement ou autoriser un paiement échelonné d'une ou plusieurs tranches. Elle peut également renoncer à l'intérêt de retard et à l'intérêt compensatoire (art. 230 LI[^1]).
 
-2,3
+###### Art. 15 Réclamation[^16]
 
-Introduction
+<sup>1</sup> Les réclamations formées conformément à l'article 239 LI[^1] sont adressées à l'Office d'impôt des personnes morales. Les articles 185 à 188 LI sont applicables.
 
-historique
+<sup>2</sup> …
 
-11
+###### Art. 16 …[^17]
 
-1,2
+###### Art. 16a Dispositions transitoires[^18]
 
-Modification
+<sup>1</sup> L'ancien droit s'applique encore pour tous les exercices commerciaux bouclés avant le 1er janvier 2017.
 
-historique
+###### Art. 17 Abrogation[^19]
 
-11
+<sup>1</sup> Le règlement du 8 janvier 2001 relatif à la perception échelonnée des impôts des personnes morales est abrogé.
 
-3
+###### Art. 18
 
-Introduction
+<sup>1</sup> Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2003 et qui s'applique pour la première fois à la perception relative à la période fiscale 2003.
 
-historique
-
-12
-
-1
-
-Modification
-
-historique
-
-12
-
-2-5
-
-Introduction
-
-historique
-
-13
-
-t,1
-
-Modification
-
-historique
-
-13
-
-2-4
-
-Introduction
-
-historique
-
-14
-
-t,1,2
-
-Modification
-
-historique
-
-14
-
-3
-
-Abrogation
-
-historique
-
-15
-
-t,1
-
-Modification
-
-historique
-
-15
-
-2
-
-Abrogation
-
-historique
-
-Abrogation
-
-historique
-
-16
-
-642.11.8-02
-
-modif. en
-bloc le 16.12.2015
-
-(RA/FAO 29.12.2015)
-
-ev le 01.01.2016
-
-(RA/FAO 29.12.2015)
-Actes liés
-
-Art.
-2
-
-Alinéa(s)
-1
-
-4
-
-Etat
-Modification
-
-historique
-
-1
-
-Modification
-
-historique
-
-5
-
-1,2
-
-Modification
-
-historique
-
-6
-
-1
-
-Modification
-
-historique
-
-8
-
-t,1
-
-Modification
-
-historique
-
-8
-
-2
-
-Introduction
-
-historique
-
-14
-
-1,2
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-14a
-15
-
-1
-
-16a
-17
-
-t
-
-En vigueur le
-
-Tableau des commentaires (RPEPM)
-
-642.11.8
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement relatif à la perception échelonnée des impôts des personnes
-morales (RPEPM)
-du 12.03.2003
-
-Préambule
-Comm. A :
-
-Art. 2
-
-lien vers article
-
-Comm. A :
-
-Art. 7
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 15
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 11
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 10
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 9
-
-Loi du 05.12.1956 sur les impôts communaux (RSV 650.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 8
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
-
-lien vers article
-
-Comm. A :
-
-Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
+[^1]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^2]: Historique: Modif. 2 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^3]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^4]: Historique: Modif. 1 du 19.01.2011 (Modification Al. t,1; entrée en vigueur au 01.01.2011) / Modif. 2 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^5]: Historique: Modif. 1 du 19.01.2011 (Modification Art. 5; entrée en vigueur au 01.01.2011) / Modif. 2 du 16.12.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2016)
+[^6]: Historique: Modif. 1 du 19.01.2011 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011) / Modif. 2 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^7]: Historique: Modif. 1 du 19.01.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2011)
+[^8]: Historique: Modif. 1 du 19.01.2011 (Modification Art. 8; entrée en vigueur au 01.01.2011) / Modif. 2 du 16.12.2015 (Modification Al. t,1; entrée en vigueur au 01.01.2016; Introduction Al. 2; entrée en vigueur au 01.01.2016)
+[^9]: Historique: Modif. 1 du 19.01.2011 (Modification Art. 9; entrée en vigueur au 01.01.2011)
+[^10]: Historique: Modif. 1 du 19.01.2011 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2,3; entrée en vigueur au 01.01.2011)
+[^11]: Historique: Modif. 1 du 19.01.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011)
+[^12]: Historique: Modif. 1 du 19.01.2011 (Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2-5; entrée en vigueur au 01.01.2011)
+[^13]: Historique: Modif. 1 du 19.01.2011 (Modification Al. t,1; entrée en vigueur au 01.01.2011; Introduction Al. 2-4; entrée en vigueur au 01.01.2011)
+[^14]: Historique: Modif. 1 du 19.01.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 2 du 16.12.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2016)
+[^15]: Historique: Modif. 2 du 16.12.2015 (Introduction Art. 14a; entrée en vigueur au 01.01.2016)
+[^16]: Historique: Modif. 1 du 19.01.2011 (Modification Al. t,1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011) / Modif. 2 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^17]: Historique: Modif. 1 du 19.01.2011 (Abrogation Art. 16; entrée en vigueur au 01.01.2011)
+[^18]: Historique: Modif. 2 du 16.12.2015 (Introduction Art. 16a; entrée en vigueur au 01.01.2016)
+[^19]: Historique: Modif. 2 du 16.12.2015 (Modification Al. t; entrée en vigueur au 01.01.2016)
