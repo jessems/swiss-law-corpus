@@ -3,67 +3,80 @@ jurisdiction: "VD"
 number: "916.135.1"
 title: "ARRÊTÉ concernant la lutte contre les maladies du bois de la vigne et leur prophylaxie"
 lang: "fr"
-version: "2002-02-25"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fa9c551b-1656-4fbf-ad02-c887925e4f39/html"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/209525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22956"
-format: "portal-html"
+format: "pdf"
 ---
 
+Entrée en vigueur dès le 01.01.2016 (Actuelle)
+Document généré le : 06.10.2021
+
 ARRÊTÉ
-
-concernant la lutte contre les maladies du bois de la vigne et leur prophylaxie
-
+916.135.1
+concernant la lutte contre les maladies du bois de la vigne et
+leur prophylaxie
 (ALMV)
-
 du 25 février 2002
-
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu l'article 150 de la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr)[^1]
-
-vu les articles 33 et 34 de l'ordonnance fédérale du 28 février 2001 sur la protection des végétaux (OPV)
-
-vu les articles 2, 13 et 23 de la loi du 21 novembre 1973 sur la viticulture[^2]
-
-vu les articles 123, 125 et 127 du code rural et foncier du 7 décembre 1987[^3]
-
-vu l'article 2 du règlement du 27 avril 1994 sur la protection des plantes et relatif aux permis pour l'utilisation des produits de traitement des plantes[^4]
-
-vu le préavis du Département de l'économie
-
+vu l'article 150 de la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr) [A]
+vu les articles 33 et 34 de l'ordonnance fédérale du 28 février 2001 sur la protection des
+végétaux (OPV) [B]
+vu les articles 2, 13 et 23 de la loi du 21 novembre 1973 sur la viticulture [C]
+vu les articles 123, 125 et 127 du code rural et foncier du 7 décembre 1987 [D]
+vu l'article 2 du règlement du 27 avril 1994 sur la protection des plantes et relatif aux permis
+pour l'utilisation des produits de traitement des plantes
+vu le préavis du Département de l'économie [E]
 arrête
+[A] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[B] Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
+[C] Loi du 21.11.1973 sur la viticulture (BLV 916.125)
+[D] Code rural et foncier du 08.12.1987 (BLV 211.41)
+[E] Voir l'organigramme de l'Etat de Vaud
 
-###### Art. 1
+Art. 1
+1 Afin d'éviter tout risque d'extension des maladies du bois de la vigne (esca et eutypiose notamment),
 
-<sup>1</sup> Afin d'éviter tout risque d'extension des maladies du bois de la vigne (esca et eutypiose notamment), les souches mortes et les bois morts de plus de deux ans doivent être retirés des parcelles et détruits par le feu sans délai. Les tas de souches de vignes doivent être brûlés ou mis à l'abri des intempéries.
+les souches mortes et les bois morts de plus de deux ans doivent être retirés des parcelles et détruits
+par le feu sans délai. Les tas de souches de vignes doivent être brûlés ou mis à l'abri des intempéries.
 
-###### Art. 2
+Art. 2
+1 L'autorité communale est chargée de l'application du présent arrêté sur le territoire de la commune.
 
-<sup>1</sup> L'autorité communale est chargée de l'application du présent arrêté sur le territoire de la commune.
+1
 
-###### Art. 3
+Art. 3
+1 Si la quantité de souches et bois morts à incinérer dépasse 3 mètres cube, une autorisation doit être
 
-<sup>1</sup> Si la quantité de souches et bois morts à incinérer dépasse 3 mètres cube, une autorisation doit être préalablement requise auprès du Service de l'environnement et de l'énergie (SEVEN) .
+préalablement requise auprès du Service de l'environnement et de l'énergie (SEVEN) .
 
-###### Art. 4[^5]
+Art. 4
 
-<sup>1</sup> Sur demande de l'autorité communale, l'Office cantonal de la viticulture peut ordonner l'exécution des mesures indiquées à l'article premier.
+1
 
-###### Art. 5
+1 Sur demande de l'autorité communale, le service en charge de la viticulture peut ordonner l'exécution
 
-<sup>1</sup> Celui qui contrevient au présent arrêté sera puni d'une amende de Fr. 100.-- au moins et de Fr. 1'000.-- au plus, prononcée par le préfet du district où sont situées les parcelles. En cas de récidive, l'amende peut être portée à Fr. 5'000.-- au plus.
+des mesures indiquées à l'article premier.
 
-<sup>2</sup> La poursuite a lieu sur dénonciation des autorités communales, conformément aux dispositions de la loi du 18 novembre 1969 sur les contraventions[^6] .
+Art. 5
+1 Celui qui contrevient au présent arrêté sera puni d'une amende de Fr. 100.-- au moins et de Fr. 1'000.--
 
-###### Art. 6
+au plus, prononcée par le préfet du district où sont situées les parcelles. En cas de récidive, l'amende
+peut être portée à Fr. 5'000.-- au plus.
 
-<sup>1</sup> - Le Département de l'économie est chargé de l'exécution du présent arrêté qui entre immédiatement en vigueur.
+2 La poursuite a lieu sur dénonciation des autorités communales, conformément aux dispositions de la
 
-[^1]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^2]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-[^3]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^4]: Règlement du 27.04.1994 sur la protection des plantes et relatif aux permis pour l'utilisation des produits de traitement des plantes (RSV 916.1057.1). Abrogé par règlement du 15.12.2010 sur la protection des végétaux (RSV 916.131.1)
-[^5]: Historique: Modif. 1 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^6]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^7]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
-[^8]: Voir l'organigramme de l'Etat de Vaud
+loi du 18 novembre 1969 sur les contraventions [F] .
+
+[F] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+Art. 6
+1 - Le Département de l'économie est chargé de l'exécution du présent arrêté qui entre immédiatement
+
+en vigueur.
+
+1
+
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+2
