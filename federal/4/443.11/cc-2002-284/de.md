@@ -5,378 +5,271 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/284"
 title: "Filmverordnung vom 3. Juli 2002 (FiV)"
 short: "FiV"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/284/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-284-20020801-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/284/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2002-284-20160101-de-xml-2.xml"
+format: "akn"
 ---
 
-Filmverordnung
-
 443.11
+
+Filmverordnung
 
 (FiV)
-vom 3. Juli 2002 (Stand am 23. Juli 2002)
+
+vom 3. Juli 2002 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 25 Absatz 3 und 34 Absatz 1 des Filmgesetzes vom
-14. Dezember 20011 (Gesetz),
+
+gestützt auf die Artikel 25 Absatz 3 und 34 des Filmgesetzes vom <br>14. Dezember 2001[^1] (FiG),[^2]
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Evaluation der Vielfalt des Angebots öffentlich vorgeführter Filme in
-den einzelnen Kinoregionen der Schweiz;
+- a. die Evaluation der Vielfalt des Angebots öffentlich vorgeführter Filme in den einzelnen Kinoregionen der Schweiz;
+- b. die Einführung einer Förderungsabgabe;
+- c.[^3] die Registrierungspflicht der Verleih- und Vorführunternehmen;
+- d.[^4] die Meldepflichten der Produktions-, Verleih- und Vorführunternehmen sowie der Unternehmen, die Filme ausserhalb der Kinos verwerten;
+- e.[^5] die Vollzugsorgane der Filmförderung.
 
-b.
+###### Art. 2[^6] Begriffe
 
-die Einführung einer Förderungsabgabe;
+In dieser Verordnung bedeuten:
 
-c.
+- a. *Kinoregion*: eine Gruppe von Kinos, die im Wettbewerb um ein Kinopublikum aus dem gleichen geografischen Raum stehen;
+- b.
+  *Verwertung*: die Verwendung von Filmen zu kommerziellen Zwecken, insbesondere:
+  - 1. das Vorführen in einem registrierten Kino,
+  - 2. das Verkaufen auf Tonbildträgern wie DVDs oder Videos,
+  - 3. das Vertreiben über elektronische Abruf- oder Abonnementsdienste.
 
-die Registrierung der Verleih- und Vorführunternehmen sowie die Meldung
-von Angaben zu den vorgeführten Filmen;
+# 2. Kapitel: Massnahmen zur Förderung der Vielfalt des Filmangebots
 
-d.
+## 1. Abschnitt: Evaluation der Angebotsvielfalt
 
-die Zusammensetzung der Eidgenössischen Filmkommission.
+###### Art. 3 Evaluationen
 
-Art. 2
+<sup>1</sup> Das Bundesamt für Kultur (BAK[^7]) nimmt jährlich eine Evaluation der Angebotsvielfalt in den einzelnen Kinoregionen vor.
 
-Begriff der Kinoregion
+<sup>2</sup> Besteht begründete Annahme, dass besondere Vorkommnisse die Angebotsvielfalt in einer Kinoregion beeinträchtigen, so nimmt das BAK eine Zwischenevaluation vor.
 
-Mit dem Begriff der Kinoregion wird eine Gruppe von Kinoleinwänden bezeichnet,
-die im Wettbewerb um ein Kinopublikum aus dem gleichen geografischen Raum
-stehen.
+<sup>3</sup> Das BAK nimmt zudem eine Zwischenevaluation vor, wenn dies von Verleih- und Vorführunternehmen einer bestimmten Kinoregion oder von der Trägerorganisation einer Vereinbarung nach Artikel 17 Absatz 2 FiG[^8] gefordert wird.
 
-2. Kapitel: Massnahmen zur Förderung der Vielfalt des Filmangebots
-1. Abschnitt: Evaluation der Angebotsvielfalt
-Art. 3
+###### Art. 4 Anhörung zu Evaluationen
 
-Evaluationen
+<sup>1</sup>
 
-1 Das Bundesamt für Kultur (Bundesamt) nimmt jährlich eine Evaluation der Ange-
+Das BAK gibt folgenden Vertretern der Filmbranche Gelegenheit, zu den Evaluationen Stellung zu nehmen:
 
-botsvielfalt in den einzelnen Kinoregionen vor.
-2 Besteht begründete Annahme, dass besondere Vorkommnisse die Angebotsvielfalt
-in einer Kinoregion beeinträchtigen, so nimmt das Bundesamt eine Zwischenevaluation vor.
+- a. den Trägerorganisationen einer Vereinbarung nach Artikel 17 Absatz 2 FiG;
+- b. den Verleih- und Vorführunternehmen der betroffenen Kinoregion, die keine Vereinbarung unterzeichnet haben;
+- c. den schweizerischen Verbänden der Verleih- und Vorführunternehmen;
+- d. wichtigen beruflichen und kulturellen Organisationen der Filmbranche.
 
-AS 2002 1915
-1
-SR 443.1
+<sup>2</sup> Die Frist für die Stellungnahme beträgt bei der jährlichen Evaluation 90 Tage, bei einer Zwischenevaluation nach Artikel 3 Absätze 2 und 3 60 Tage.
 
-1
+###### Art. 5 Aufforderung zur Wiederherstellung der Angebotsvielfalt
 
-443.11
+<sup>1</sup> Das BAK fordert die Trägerorganisationen von Vereinbarungen und die Verleih- und Vorführunternehmen der betroffenen Kinoregion, die keiner Vereinbarung angehören, schriftlich auf, die Angebotsvielfalt wiederherzustellen.
 
-Filmwesen
+<sup>2</sup> Es weist gleichzeitig auf den Zeitpunkt hin, an welchem die Wiederherstellung der Angebotsvielfalt mit einer Nachevaluation geprüft wird.
 
-3 Das Bundesamt nimmt zudem eine Zwischenevaluation vor, wenn dies von Verleih- und Vorführunternehmen einer bestimmten Kinoregion oder von der Trägerorganisation einer Vereinbarung nach Artikel 17 Absatz 2 des Gesetzes gefordert wird.
+## 2. Abschnitt: Förderungsabgabe
 
-Art. 4
+###### Art. 6 Antrag zur Einführung der Abgabe
 
-Anhörung zu Evaluationen
+<sup>1</sup> Ergibt die Nachevaluation, dass die Angebotsvielfalt in der betroffenen Kinoregion nicht massgeblich verbessert wurde, so kann das BAK dem Eidgenössischen Departement des Innern (EDI[^9]) die Einführung einer Abgabe beantragen. Das BAK nennt im Antrag die vorgesehene Höhe der Abgabe und den beabsichtigten Verwendungszweck des Ertrags nach Artikel 21 Absatz 3 FiG.
 
-1 Das Bundesamt gibt folgenden Vertretern der Filmbranche Gelegenheit, zu den
+<sup>2</sup> Bevor das EDI einen Entscheid fällt, hört es die betroffenen Kreise sowie die Eidgenössische Filmkommission an. Die Anhörungsfrist beträgt 60 Tage.
 
-Evaluationen Stellung zu nehmen:
-a.
+###### Art. 7 Berechnung der Abgabe
 
-den Trägerorganisationen einer Vereinbarung nach Artikel 17 Absatz 2 des
-Gesetzes;
+Das EDI setzt die Höhe der Abgabe ausgehend von den zu erwartenden abgabenpflichtigen Eintritten und den Kosten der Förderungsmassnahmen zur Wiederherstellung der Angebotsvielfalt in der betreffenden Kinoregion unter Einschluss des entstehenden Verwaltungsaufwandes fest.
 
-b.
+###### Art. 8 Erhebung der Abgabe
 
-den Verleih- und Vorführunternehmen der betroffenen Kinoregion, die keine Vereinbarung unterzeichnet haben;
+<sup>1</sup> Die Verleih- und Vorführunternehmen in der von der Abgabe betroffenen Kinoregion haben die entgeltlichen Eintritte eines Monats jeweils bis zum 15. des darauf folgenden Monats zu melden.
 
-c.
+<sup>2</sup> Das BAK stellt monatlich Rechnung. Die Zahlungsfrist beträgt 30 Tage.
 
-den schweizerischen Verbänden der Verleih- und Vorführunternehmen;
+<sup>3</sup> Bei verspäteter Zahlung ist ein Verzugszins von 5 Prozent geschuldet.
 
-d.
-
-wichtigen beruflichen und kulturellen Organisationen der Filmbranche.
-
-2 Die Frist für die Stellungnahme beträgt bei der jährlichen Evaluation 90 Tage, bei
-
-einer Zwischenevaluation nach Artikel 3 Absätze 2 und 3 60 Tage.
-Art. 5
-
-Aufforderung zur Wiederherstellung der Angebotsvielfalt
-
-1 Das
-
-Bundesamt fordert die Trägerorganisationen von Vereinbarungen und die
-Verleih- und Vorführunternehmen der betroffenen Kinoregion, die keiner Vereinbarung angehören, schriftlich auf, die Angebotsvielfalt wiederherzustellen.
-2 Es weist gleichzeitig auf den Zeitpunkt hin, an welchem die Wiederherstellung der
-Angebotsvielfalt mit einer Nachevaluation geprüft wird.
-
-2. Abschnitt: Förderungsabgabe
-Art. 6
-
-Antrag zur Einführung der Abgabe
-
-1 Ergibt die Nachevaluation, dass die Angebotsvielfalt in der betroffenen Kinoregion
-
-nicht massgeblich verbessert wurde, so kann das Bundesamt dem Eidgenössischen
-Departement des Innern (Departement) die Einführung einer Abgabe beantragen.
-Das Bundesamt nennt im Antrag die vorgesehene Höhe der Abgabe und den beabsichtigten Verwendungszweck des Ertrags nach Artikel 21 Absatz 3 des Gesetzes.
-2 Bevor das Departement einen Entscheid fällt, hört es die betroffenen Kreise sowie
-
-die Eidgenössische Filmkommission an. Die Anhörungsfrist beträgt 60 Tage.
-Art. 7
-
-Berechnung der Abgabe
-
-Das Departement setzt die Höhe der Abgabe ausgehend von den zu erwartenden
-abgabenpflichtigen Eintritten und den Kosten der Förderungsmassnahmen zur
-Wiederherstellung der Angebotsvielfalt in der betreffenden Kinoregion unter Einschluss des entstehenden Verwaltungsaufwandes fest.
-
-2
-
-443.11
-
-Filmverordnung
-
-Art. 8
-
-Erhebung der Abgabe
-
-1 Die Verleih- und Vorführunternehmen in der von der Abgabe betroffenen Kino-
-
-region haben die entgeltlichen Eintritte eines Monats jeweils bis zum 15. des darauf
-folgenden Monats zu melden.
-2 Das Bundesamt stellt monatlich Rechnung. Die Zahlungsfrist beträgt 30 Tage.
-3 Bei verspäteter Zahlung ist ein Verzugszins von 5 Prozent geschuldet.
-
-Art. 9
-
-Entstehung der Abgabeforderung
+###### Art. 9 Entstehung der Abgabeforderung
 
 Die Abgabeforderung entsteht im Zeitpunkt der Rechnungsstellung.
-Art. 10
 
-Verjährung
+###### Art. 10 Verjährung
 
 Die Abgabeforderung verjährt fünf Jahre nach ihrer Fälligkeit.
-Art. 11
 
-Auszahlung des Abgabeertrags
+###### Art. 11 Auszahlung des Abgabeertrags
 
-Die Auszahlung des Abgabeertrags erfolgt durch formelle Verfügung des Bundesamts oder durch einen öffentlich-rechtlichen Vertrag desselben mit der begünstigten
-Person.
-Art. 12
+Die Auszahlung des Abgabeertrags erfolgt durch formelle Verfügung des BAK oder durch einen öffentlich-rechtlichen Vertrag desselben mit der begünstigten Person.
 
-Aufhebung der Abgabe
+###### Art. 12 Aufhebung der Abgabe
 
-Ist die gesetzliche Angebotsvielfalt wiederhergestellt, so hebt das Departement die
-Abgabepflicht auf. Die Abgabe wird nicht länger als drei Jahre ununterbrochen
-erhoben.
-Art. 13
+Ist die gesetzliche Angebotsvielfalt wiederhergestellt, so hebt das EDI die Abgabepflicht auf. Die Abgabe wird nicht länger als drei Jahre ununterbrochen erhoben.
 
-Befreiung von der Abgabepflicht
+###### Art. 13 Befreiung von der Abgabepflicht
 
-1 Die Befreiung von der Abgabepflicht nach Artikel 22 des Gesetzes erfolgt über
+<sup>1</sup> Die Befreiung von der Abgabepflicht nach Artikel 22 Fig erfolgt über einen öffentlich-rechtlichen Vertrag zwischen den betroffenen Verleih- und Vorführunternehmen und dem BAK.
 
-einen öffentlich-rechtlichen Vertrag zwischen den betroffenen Verleih- und Vorführunternehmen und dem Bundesamt.
-2 Die Verleih- und Vorführunternehmen verpflichten sich zur Leistung eines über
-das nach Artikel 17 des Gesetzes geforderte Mass hinausgehenden Beitrags zur
-Angebotsvielfalt in einer Kinoregion, insbesondere durch:
+<sup>2</sup>
 
-a.
+Die Verleih- und Vorführunternehmen verpflichten sich zur Leistung eines über das nach Artikel 17 FiG geforderte Mass hinausgehenden Beitrags zur Angebotsvielfalt in einer Kinoregion, insbesondere durch:
 
-die Förderung einer überdurchschnittlichen Angebotsvielfalt;
+- a. die Förderung einer überdurchschnittlichen Angebotsvielfalt;
+- b. die Förderung von Nischenangeboten; oder
+- c. die Gewährung besonderer Konditionen für Verleih- und Vorführunternehmen, welche Angebot und Qualität im Sinne der Buchstaben a und b fördern.
 
-b.
+<sup>3</sup> Das BAK setzt die Trägerorganisationen von Vereinbarungen über den Inhalt der abgeschlossenen Verträge in Kenntnis.
 
-die Förderung von Nischenangeboten; oder
+# 3. Kapitel: Registrierungs- und Meldepflicht
 
-c.
+## 1. Abschnitt: Registrierungspflicht
 
-die Gewährung besonderer Konditionen für Verleih- und Vorführunternehmen, welche Angebot und Qualität im Sinne der Buchstaben a und b fördern.
+###### Art. 14
 
-3 Das
+<sup>1</sup> Das BAK führt das öffentliche Register nach Artikel 23 FiG.
 
-Bundesamt setzt die Trägerorganisationen von Vereinbarungen über den
-Inhalt der abgeschlossenen Verträge in Kenntnis.
+<sup>2</sup> Die der Registrierung unterstehenden Verleih- und Vorführunternehmen haben sich unaufgefordert beim BAK anzumelden.
 
-3
+<sup>3</sup> In der Anmeldung anzugeben sind Name, Geschäftszweck und Sitz des Unternehmens.
 
-443.11
+<sup>4</sup> Die Vorführunternehmen melden zusätzlich Namen und Anzahl der betriebenen Leinwände und, für juristische Personen, die Mitglieder der Geschäftsleitung.
 
-Filmwesen
+<sup>5</sup> Änderungen der Angaben nach den Absätzen 3 und 4 sind dem BAK innert 30 Tagen unaufgefordert zu melden.
 
-3. Kapitel: Registrierungs- und Meldepflicht
-1. Abschnitt: Registrierungspflicht
-Art. 14
-1 Das Bundesamt führt das öffentliche Register nach Artikel 23 des Gesetzes.
-2 Die der Registrierung unterstehenden Verleih- und Vorführunternehmen haben
+## 2. Abschnitt: Meldepflichten
 
-sich unaufgefordert beim Bundesamt anzumelden.
-3 In der Anmeldung anzugeben sind Name, Geschäftszweck und Sitz des Unterneh-
+###### Art. 15 Meldepflicht für geförderte Produktionsunternehmen<br>und Verleihunternehmen
 
-mens.
-4 Die Vorführunternehmen melden zusätzlich Namen und Anzahl der betriebenen
+<sup>1</sup>
 
-Leinwände und, für juristische Personen, die Mitglieder der Geschäftsleitung.
-5 Änderungen der Angaben nach den Absätzen 3 und 4 sind dem Bundesamt innert
+Die geförderten Produktionsunternehmen und die Verleihunternehmen geben für jeden Film, der in einem registrierten Kino vorgeführt wird, an:[^10]
 
-30 Tagen unaufgefordert zu melden.
+- a. den Originaltitel, die in den Amtssprachen der Schweiz verwendeten Titel sowie die SUISA- oder ISAN-Nummern;
+- b.
+  die für die Gestaltung und Herstellung Hauptverantwortlichen, insbesondere:
+  - 1. den Regisseur oder die Regisseurin,
+  - 2. den Drehbuchautor oder die Drehbuchautorin,
+  - 3. den Produzenten oder die Produzentin sowie den Koproduzenten oder die Koproduzentin,
+  - 4. die Hauptdarsteller und Hauptdarstellerinnen,
+  - 5. den Komponisten oder die Komponistin der Originalmusik;
+- c. das Filmgenre;
+- d. das Produktionsland, die Koproduktionsländer sowie die Originalsprache;
+- e. das Herstellungsjahr und das Datum der Erstaufführung in der Schweiz;
+- f. Dauer (in Minuten), Farbe, Format, Projektionsverhältnisse, Tonsysteme und Sprachversionen der eingeführten Kopien;
+- g. den Inhaber der Vorführungsrechte;
+- h. die Anzahl der Eintritte in der Schweiz für jedes Jahr.
 
-2. Abschnitt: Meldepflichten
-Art. 15
+<sup>2</sup> Buchstabe b Ziffern 2, 3 und 5 gelten nur für Schweizer Filme und schweizerisch-ausländische Koproduktionen.
 
-Meldepflicht für geförderte Produktionsunternehmen
-und Verleihunternehmen
-
-1 Die geförderten Produktionsunternehmen und die Verleihunternehmen geben für
-
-jeden Film an :
-
-4
-
-a.
-
-den Originaltitel, die in den Amtssprachen der Schweiz verwendeten Titel
-sowie die SUISA- oder ISAN-Nummern;
-
-b.
-
-die für die Gestaltung und Herstellung Hauptverantwortlichen, insbesondere:
-1. den Regisseur oder die Regisseurin,
-2. den Drehbuchautor oder die Drehbuchautorin,
-3. den Produzenten oder die Produzentin sowie den Koproduzenten oder
-die Koproduzentin,
-4. die Hauptdarsteller und Hauptdarstellerinnen,
-5. den Komponisten oder die Komponistin der Originalmusik;
-
-c.
-
-das Filmgenre;
-
-d.
-
-das Produktionsland, die Koproduktionsländer sowie die Originalsprache;
-
-e.
-
-das Herstellungsjahr und das Datum der Erstaufführung in der Schweiz;
-
-f.
-
-Dauer (in Minuten), Farbe, Format, Projektionsverhältnisse, Tonsysteme
-und Sprachversionen der eingeführten Kopien;
-
-g.
-
-den Inhaber der Vorführungsrechte;
-
-h.
-
-die Anzahl der Eintritte in der Schweiz für jedes Jahr.
-
-443.11
-
-Filmverordnung
-
-2 Buchstabe b Ziffern 2, 3 und 5 gelten nur für Schweizer Filme und schweizerisch-
-
-ausländische Koproduktionen.
-Art. 16
-
-Meldepflicht für Vorführunternehmen
+###### Art. 16 Meldepflicht für Vorführunternehmen
 
 Die Vorführunternehmen melden für jede Kinowoche:
-a.
 
-die bezahlten Eintritte pro Film und Leinwand, einschliesslich der abgerechneten Pauschalen;
+- a. die bezahlten Eintritte pro Film und Leinwand, einschliesslich der abgerechneten Pauschalen;
+- b. die vorgeführten Sprachversionen;
+- c. die betriebene Leinwand;
+- d. die Anzahl Vorführungen.
 
-b.
+###### Art. 16a[^11] Meldepflicht für Unternehmen, die Filme ausserhalb <br>der Kinos verwerten
 
-die vorgeführten Sprachversionen;
+<sup>1</sup>
 
-c.
+In- und ausländische Unternehmen, die in der Schweiz Filme auf Tonbildträgern verkaufen oder über elektronische Abruf- oder Abonnentendienste anbieten, sowie die Inhaber der entsprechenden Verwertungsrechte melden jährlich für jeden Film von über sechzig Minuten Länge:
 
-die betriebene Leinwand;
+- a. den Originaltitel, die in den Amtssprachen der Schweiz verwendeten Titel sowie die ISAN-Nummern;
+- b.
+  die für die Gestaltung und Herstellung Hauptverantwortlichen, insbesondere:
+  - 1. den Regisseur oder die Regisseurin,
+  - 2. den Drehbuchautor oder die Drehbuchautorin,
+  - 3. den Produzenten oder die Produzentin sowie den Koproduzenten oder die Koproduzentin;
+- c. das Filmgenre;
+- d. das Produktionsland und die Koproduktionsländer;
+- e. die Sprachversionen, in denen der Film verfügbar ist;
+- f das Herstellungsjahr;
+- g. für jede Verwertungsart: das Startdatum der Verwertung;
+- h. die Dauer (in Minuten);
+- i. den Inhaber der Verwertungsrechte für die Schweiz.
 
-d.
+<sup>2</sup> Absatz 1 Buchstabe b Ziffern 2 und 3 gelten nur für Schweizer Filme und schweizerisch-ausländische Koproduktionen.
 
-die Anzahl Vorführungen.
+<sup>3</sup> Beim Verkauf von Tonbildträgern ist zusätzlich die Anzahl der pro Film verkauften Tonbildträger zu melden.
 
-Art. 17
+<sup>4</sup> Beim Vertrieb über elektronische Abruf- oder Abonnementsdienste ist zusätzlich die Anzahl pro Film bezahlter Abrufe zu melden.
 
-Zuständigkeiten
+<sup>5</sup> Die Unternehmen müssen sich vor der erstmaligen Meldung der Daten beim BAK anmelden.
 
-1 Das Departement bestimmt die Stelle, die für die Erfassung der Daten nach Arti-
+# 4. Kapitel: Vollzugsorgane[^12]
 
-kel 24 des Gesetzes und nach den Artikeln 15 und 16 dieser Verordnung zuständig
-ist. Die Erfassung obliegt dem Bundesamt für Statistik. Sie kann einer privaten
-Organisation übertragen werden.
-2 Mit
+###### Art. 17 Datenerfassung und Statistik[^13]
 
-Übertragung der Datenerfassung an eine private Organisation wird diese
-gegenüber dem Bundesamt für Statistik meldepflichtig. Die mit der Erfassung
-betraute private Organisation kann die Daten dem Bundesamt für Statistik durch ein
-Abrufverfahren zugänglich machen. Die Rechte und Pflichten der privaten Organisation sind mittels eines öffentlich-rechtlichen Vertrags festgelegt.
-3 Das Bundesamt für Statistik führt die Analyse der für die Evaluation der Ange-
+<sup>1</sup> Das EDI bestimmt die Stelle, die für die Erfassung der Daten nach Artikel 24 FiG und nach den Artikeln 15–16*a* dieser Verordnung verantwortlich ist. Die Erfassung obliegt dem Bundesamt für Statistik.[^14]
 
-botsvielfalt massgebenden Daten zuhanden des Bundesamts durch. Es kann diese
-Daten in einer nicht anonymisierten Form dem Bundesamt mittels eines Abrufverfahrens mitteilen.
-4 Abweichende Angaben zwischen den Verleih- und den Vorführunternehmen sind
+<sup>2</sup> Das Bundesamt für Statistik kann eine private Organisation mit der Erfassung der Daten betrauen. Die private Organisation wird dadurch gegenüber dem Bundesamt für Statistik meldepflichtig. Ihre Rechte und Pflichten werden in einem öffentlich-rechtlichen Vertrag festgelegt.[^15]
 
-bei der Erfassungsstelle regelmässig abzugleichen.
+<sup>3</sup> Das Bundesamt für Statistik führt die Analyse der für die Evaluation der Angebotsvielfalt massgebenden Daten zuhanden des BAK durch. Es kann diese Daten in einer nicht anonymisierten Form dem BAK mittels eines Abrufverfahrens mitteilen.
 
-4. Kapitel: Eidgenössische Filmkommission
-Art. 18
-Die Filmkommission vereint Fachleute aus den Bereichen Filmschaffen, Verbreitung von Filmen, Aus- und Weiterbildung, Archivierung und Filmkultur. Die Kulturbehörden der Kantone sowie die Pro Helvetia sind mit je einem Mitglied vertreten.
+<sup>4</sup> Abweichende Angaben zwischen den Verleih- und den Vorführunternehmen sind bei der Erfassungsstelle regelmässig abzugleichen.
 
-5
+###### Art. 18[^16] Zusammensetzung der eidgenössischen Filmkommission
 
-443.11
+<sup>1</sup> Die eidgenössische Filmkommission vereint Fachleute aus den Bereichen Filmschaffen, Verbreitung von Filmen, Weiterbildung, Archivierung und Filmkultur.
 
-Filmwesen
+<sup>2</sup> Die Kulturbehörden der Kantone sind in der eidgenössischen Filmkommission mit einem Mitglied vertreten.
 
-5. Kapitel: Schlussbestimmungen
-Art. 19
+###### Art. 18a[^17] Übertragung von Vollzugsaufgaben an Private
 
-Aufhebung bisherigen Rechts
+Das EDI kann einzelne Vollzugsaufgaben der Filmförderung privaten Organisationen übertragen.
 
-Die Filmverordnung vom 24. Juni 19922 und die Verordnung vom 25. November
-19923 über die Gebühren für Filmverleihbewilligungen werden aufgehoben.
-Art. 20
+# 5. Kapitel: Schlussbestimmungen
 
-Änderung bisherigen Rechts
+###### Art. 19 Aufhebung bisherigen Rechts
 
-Die Radio- und Fernsehverordnung vom 6. Oktober 19974 wird wie folgt geändert:
-Art. 20b
-...
-Art. 21
+Die Filmverordnung vom 24. Juni 1992[^18] und die Verordnung vom 25. November 1992[^19] über die Gebühren für Filmverleihbewilligungen werden aufgehoben.
 
-Übergangsbestimmungen
+###### Art. 20 Änderung bisherigen Rechts
 
-1 Die der Registrierung unterstehenden Verleih- und Vorführunternehmen haben
+...[^20]
 
-sich innert 90 Tagen nach Inkrafttreten dieser Verordnung anzumelden.
-2 Die Meldepflicht nach den Artikeln 15 und 16 bezieht sich auf alle seit dem
-1. Januar 2002 produzierten, verliehenen oder vorgeführten Filme.
+###### Art. 21 Übergangsbestimmungen
 
-Art. 22
+<sup>1</sup> Die der Registrierung unterstehenden Verleih- und Vorführunternehmen haben sich innert 90 Tagen nach Inkrafttreten dieser Verordnung anzumelden.
 
-Inkrafttreten
+<sup>2</sup> Die Meldepflicht nach den Artikeln 15 und 16 bezieht sich auf alle seit dem 1. Januar 2002 produzierten, verliehenen oder vorgeführten Filme.
+
+###### Art. 21a[^21] Übergangsbestimmung zur Änderung vom 25. November 2015
+
+Die Meldepflicht nach Artikel 16*a* bezieht sich auf alle seit dem 1. Januar 2017 verkauften oder abgerufenen Filme.
+
+###### Art. 22 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2002 in Kraft.
 
-2
-3
-4
-
-6
-
-[AS 1992 1554, 1993 2001, 1996 2243 Ziff. I 25 3262]
-[AS 1992 2487]
-SR 784.401. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[^1]: SR 443.1
+[^2]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^3]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^4]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^5]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^6]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^7]: Ausdruck gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Ausdruck gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Ausdruck gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^10]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^11]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^12]: Ursprünglich vor. Art. 18. Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^13]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^14]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^15]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^16]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^17]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
+[^18]: [AS 1992 1554, 1993 2001, 1996 2243 Ziff. I 25 3262]
+[^19]: [AS 1992 2487]
+[^20]: Die Änderung kann unter AS 2002 1915 konsultiert werden.
+[^21]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5639).
