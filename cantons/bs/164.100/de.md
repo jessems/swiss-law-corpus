@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Gesetz betreffend Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/180620/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/180624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Lohngesetz
 Gesetz betreffend Einreihung und Entlöhnung der
 Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
 (Lohngesetz)
-Vom 18. Januar 1995 (Stand 1. Januar 2015)
+Vom 18. Januar 1995 (Stand 1. Januar 2016)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -158,7 +158,9 @@ Stufenfestsetzung und Einstell-Lohn
 
 Die zuständige Behörde nimmt die Einstufung vor.
 2
-Bei der Einstellung kann nebst der bisherigen Berufserfahrung berufsförderliche allgemeine Lebenserfahrung, insbesondere in der Familienarbeit, angemessen angerechnet werden.
+Bei der Einstellung kann nebst der bisherigen Berufserfahrung
+berufsförderliche allgemeine Lebenserfahrung, insbesondere in der
+Familienarbeit, angemessen angerechnet werden.
 3
 Es kann ein Einstell-Lohn festgesetzt werden, der unterhalb der zutreffenden Lohnklasse liegt.
 4
@@ -447,37 +449,225 @@ an deren Lebensunterhalt nicht beigetragen hat.
 7
 
 164.100
-§ 24a. 19)
 
 Staatspersonal: Lohn und Entschädigungen
 
+4a. Abschnitt: Personalvorsorge 19)
+§ 24a. 20)
+
+Versicherter Jahreslohn 21)
+
+Der versicherte Jahreslohn entspricht dem um einen Koordinationsabzug verminderten massgebenden Jahreslohn. 22)
+2
+Als massgebender Jahreslohn gilt der gesetzlich oder vertraglich festgelegte Lohn, zuzüglich allfälliger Schichtzulagen. 23)
+3
+Der Koordinationsabzug beträgt 3/8 des massgebenden Jahreslohns,
+höchstens aber den Betrag der jährlichen maximalen AHV-Altersrente. 24)
+4
+Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die Ermittlung des versicherten Lohnes berücksichtigt. 25)
+5
+Der gemäss Anhang 1 dieses Gesetzes das Maximum von Lohnklasse 22 übersteigende Betrag wird nur zu 50% versichert und der das
+Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. 26)
+6
+… 27)
+1
+
+§ 24b. 28)
+
+Primat, Leistungsplan und Beiträge
+
+Der Anschluss bei der Pensionskasse des Kantons Basel-Stadt wird
+im Beitragsprimat geführt.
+2
+Der Regierungsrat genehmigt auf Vorschlag der Vorsorgekommission Staat den für den Bereich Staat gültigen Leistungsplan.
+3
+Die Beiträge des Arbeitgebers und der Versicherten setzen sich aus
+Sparbeiträgen, Risikobeiträgen, Beiträgen für übrige Leistungen und
+Beiträgen an den Teuerungsfonds zusammen.
+4
+Die Höhe der ordentlichen Sparbeiträge nach Alter auf Basis des
+versicherten Lohnes beträgt:
+a)
+17–19 Jahre 0,0%
+b)
+20–24 Jahre 16,5%
+c)
+25–29 Jahre 18,0%
+d)
+30–34 Jahre 19,5%
+e)
+35–39 Jahre 21,0%
+f)
+40–44 Jahre 22,5%
+g)
+45–49 Jahre 24,0%
+h)
+50–54 Jahre 25,5%
+i)
+55–59 Jahre 27,0%
+j)
+60–65 Jahre 28,5%
+1
+
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+§ 24a eingefügt durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
+6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+21)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+22)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+23)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+24)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+25)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+26)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+27)
+Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+28)
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+19)
+
+20)
+
+8
+
+164.100
+
+Lohngesetz
+
+k)
+ab Rücktrittsalter 0,0%
+Davon leistet der Arbeitgeber zwei Drittel.
+5
+Standardmässig betragen die Beiträge der Arbeitnehmenden einen
+Drittel der ordentlichen Sparbeiträge gemäss Abs. 4. Die Vorsorgekommission des Bereichs Staat kann innerhalb der Vorgaben der
+PKBS alternative Sparbeiträge vorsehen, die den Arbeitnehmenden
+zur Auswahl angeboten werden.
+6
+Der Beitrag für Arbeitnehmende im Alter zwischen 17 und 65 Jahren
+zur Finanzierung der Risikoleistungen und der übrigen Leistungen
+beträgt für den Arbeitgeber 4% und für die betroffenen Arbeitnehmenden 1,5% der versicherten Lohnsumme.
+7
+Zusätzlich leistet der Arbeitgeber jährlich per 1. Januar eine Einlage
+in den Teuerungsfonds Staat in der Höhe von 5% der Summe der versicherten Löhne. Renten, deren Kaufkraft seit Rentenbeginn, frühestens jedoch seit 1. Januar 2010, um mehr als 20% abgenommen hat,
+werden voll der Teuerung angepasst, sofern die Mittel im Teuerungsfonds dies erlauben.
+8
+Werden für den Bereich Staat Sanierungsmassnahmen ergriffen, hat
+der Arbeitgeber mindestens die gleiche wirtschaftliche Last zu tragen
+wie die Versicherten. Liegt der Deckungsgrad unter dem massgebenden Deckungsgrad gemäss § 8 des Gesetzes betreffend die Pensionskasse Basel-Stadt (Pensionskassengesetz, PKG) vom 4. Juni 2014 sind
+auch allfällige Verzinsungen unter dem technischen Zinssatz wie eine
+Sanierungsmassnahme zu behandeln, der Arbeitgeber leistet dabei
+eine entsprechende Einmaleinlage.
+9
+Wird eine Verzinsung der ordentlichen Sparkapitalien unter dem
+technischen Zinssatz beschlossen, wird diese Minderverzinsung für
+Versicherte bis 5 Jahre vor dem ordentlichen Rücktrittsalter linear
+von 0% auf 100% ansteigend abgefedert. Liegt der Deckungsgrad
+über dem massgebenden Deckungsgrad gemäss § 8 PKG, leistet der
+Arbeitgeber eine entsprechende Einmaleinlage, um diese Abfederung
+zu finanzieren.
+§ 24c. 29)
+
+Magistratspersonen
+
+Magistratspersonen sind die vom Volk gewählten Mitglieder des Regierungsrates sowie die hauptamtlichen Gerichtspräsidentinnen bzw.
+Gerichtspräsidenten.
+1
+
+§ 24d. 30)
+
 Ruhegehalt für Magistratspersonen
 
-Scheidet eine Magistratsperson gemäss § 45 des Gesetzes betreffend
-die Pensionskasse Basel-Stadt (Pensionskassengesetz) aus dem Amt,
-ohne dass Vorsorgeleistungen der Pensionskasse fällig werden, so besteht Anspruch auf ein Ruhegehalt.
-2
+Scheidet eine Magistratsperson aus dem Amt, so besteht Anspruch
+auf ein Ruhegehalt. Das Ruhegehalt erlischt spätestens mit Erreichen
+des ordentlichen Rücktrittsalters oder im Todesfall.
+1
+
+29)
+30)
+
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+
+9
+
+164.100
+
+Staatspersonal: Lohn und Entschädigungen
+
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem
-Ausscheiden aus dem Amt folgt, und besteht längstens bis zum Monat,
-in welchem das 63. Altersjahr erreicht wird. Bei vorzeitigem Tod oder
-mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse
-erlischt das Ruhegehalt.
+Ausscheiden aus dem Amt folgt und besteht für Mitglieder des Regierungsrates in Abhängigkeit vom Alter zum Zeitpunkt des Ausscheidens aus dem Amt und den geleisteten Amtsjahren während der Dauer gemäss Tabelle 1 Anhang 3 zu diesem Gesetz, für die übrigen Magistratspersonen für die Dauer von zwei Jahren.
 3
-Die Höhe des Ruhegehalts ist abhängig vom Alter zum Zeitpunkt
-des Ausscheidens aus dem Amt und den geleisteten Amtsjahren. Es
-entspricht dem Prozentsatz des in der Pensionskasse zu versichernden
-Lohnes (ohne Koordinationsabzug) gemäss den Tabellen 1 und 2 im
-Anhang zum Pensionskassengesetz. Vorbehalten bleibt Abs. 4.
+Die Höhe des Ruhegehalts beträgt 65% des zum Zeitpunkt des
+Amtsrücktritts in der Pensionskasse versicherten Lohnes ohne Berücksichtigung des Koordinationsabzugs. Der Kanton Basel-Stadt
+übernimmt die mit dem Ruhegehalt anfallenden Sozialversicherungsabgaben.
 4
-Für die zum Zeitpunkt des Wirksamwerdens dieses Paragraphen amtierenden Magistratspersonen entspricht das Ruhegehalt mindestens
-der Höhe der gemäss bisheriger Sonderregelung (§ 50
-[alt]PKG/UePKG) versicherten Rente.
+Für Magistratspersonen mit während der Amtszeit variierendem Beschäftigungsgrad ist der versicherte Lohn bei 100% multipliziert mit
+dem über die geleistete Amtszeit durchschnittlichen Beschäftigungsgrad massgebend.
 5
+Für diejenigen Magistratspersonen, welche zum Zeitpunkt des Wirksamwerdens dieses Paragraphen Anrecht auf ein Ruhegehalt haben,
+gelten die bisherigen Regelungen bezüglich Ruhegehalt.
+6
 Erzielt die ehemalige Magistratsperson ein Erwerbs- oder Renteneinkommen, das zusammen mit dem Ruhegehalt den früheren, als
 Magistratsperson erzielten Lohn übersteigt, so wird das Ruhegehalt
-um den Mehrbetrag gekürzt.
-6
+um den Mehrbetrag gekürzt resp. im Folgejahr zurück gefordert. Für
+Magistratspersonen mit einem Ruhegehalt auf der Basis eines Beschäftigungsgrades unter 100% wird das Erwerbs- und Renteneinkommen anteilsmässig zu diesem Beschäftigungsgrad angerechnet.
+7
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+2
+
+§ 24e. 31)
+
+Versicherung der Magistratspersonen bei der Pensionskasse des Kantons Basel-Stadt
+
+Magistratspersonen sind während ihre Amtsdauer und bis zur Beendigung des Anspruchs auf das Ruhegehalt gemäss § 24d hinsichtlich
+ihrer Versicherung im Rahmen des Pensionskassengesetzes den übrigen Versicherten gleichgestellt. Bei Ausscheiden aus dem Amt infolge
+Todes oder Invalidität werden die Leistungen gemäss dem Vorsorgeplan des Bereichs Staat erbracht.
+2
+Scheidet eine Magistratsperson vor Erreichen des ordentlichen
+Rücktrittsalters durch Rücktritt oder Nichtwiederwahl aus dem Amt,
+ist sie in der Pensionskasse Basel-Stadt während der Dauer des Anspruchs auf das Ruhegehalt weiter zu versichern.
+3
+Der versicherte Jahreslohn entspricht:
+a)
+für das Alterssparen dem gemäss § 24d Abs. 6 allfällig gekürzten Ruhegehalt;
+b)
+für das Risiko Tod und Invalidität dem gemäss § 24a zum
+Zeitpunkt des Ausscheidens aus dem Amt berechneten versicherten Lohnes.
+1
+
+31)
+
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+
+10
+
+164.100
+
+Lohngesetz
+
+Die Höhe der ordentlichen Sparbeiträge nach Alter auf Basis des
+versicherten Lohnes gemäss Abs. 3 lit. a richtet sich nach § 24b Abs. 4,
+der Beitrag zur Finanzierung der Risikoleistungen und der übrigen
+Leistungen auf Basis des versicherten Lohnes gemäss Abs. 3 lit. b nach
+§ 24b Abs. 6. Die gesamten Sparbeiträge werden im Folgejahr auf der
+Basis der Abrechnung gemäss § 24d Abs. 6 in einem Betrag vom
+Kanton geleistet und als Einmaleinlage gutgeschrieben.
+4
+
+§ 24f. 32)
+
+Übergangsbestimmung für ehemalige Magistratspersonen
+
+Die vor dem Zeitpunkt des Wirksamwerdens dieses Gesetzes bisher
+versicherten Leistungen bei Tod, Alter und Invalidität bleiben für ehemalige Magistratspersonen betragsmässig garantiert, sofern diese zum
+Zeitpunkt des Wirksamwerdens dieses Gesetzes einen Anspruch auf
+Ruhegehalt haben.
+2
+Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
 1
 
 § 25.
@@ -487,59 +677,66 @@ Ausführungsbestimmungen
 Nach Anhören der Paritätischen Kommission für Personalangelegenheiten erlässt der Regierungsrat die zur Handhabung dieses Gesetzes
 erforderlichen Ausführungsbestimmungen.
 2
-Er ist befugt, das Personalamt 20) zum Erlass von Richtlinien für die
+Er ist befugt, das Personalamt 33) zum Erlass von Richtlinien für die
 Behandlung von Einzelfragen zu ermächtigen.
 1
 
 5. Abschnitt : Übergangsordnung, Abänderung anderer Gesetze,
 Schlussbestimmungen
-§ 26. 21)
+§ 26. 34)
 
 Beamtenstellung
 
-§ 24a eingefügt durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
-6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-20)
-§ 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
-«Zentraler Personaldienst».
-21)
-§ 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirk sam seit 1. 7. 2000, SG 162.100).
-19)
+§ 27. 35)
 
-8
-
-164.100
-
-Lohngesetz
-
-§ 27. 22)
-
-Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 23)
+Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung 36)
 
 Der Lohnanspruch der Mitarbeiterinnen und Mitarbeiter wird wie
 folgt geändert:
-In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im
-Umfang von einem Prozentpunkt nicht gewährt.
-2
-Die Massnahme gemäss Abs. 1 erfolgt ab 1. Januar nach Wirksamwerden der Totalrevision des Pensionskassengesetzes und entfällt
-nach spätestens 30 Jahren.
+In Abweichung von § 22 Abs. 1 dieses Gesetzes wird der Teuerungsausgleich auf die Löhne der Mitarbeiterinnen und Mitarbeiter im Jahr
+2025 im Umfang von einem Prozentpunkt erhöht. 37)
 1
 
-§ 27a. 24)
+Eingefügt am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+§ 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in
+«Zentraler Personaldienst».
+34)
+§ 26 aufgehoben durch § 44 lit. f des Personalgesetzes vom 17. 11 1999 (wirk sam seit 1. 7. 2000, SG 162.100).
+35)
+§ 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
+28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+36)
+§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
+Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+37)
+Fassung vom 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+32)
+33)
+
+11
+
+164.100
+2
+
+Staatspersonal: Lohn und Entschädigungen
+
+… 38)
+
+§ 27a. 39)
 
 Befristete Sanierungsmassnahmen: Änderung der Teuerungsausgleichsregelung und einmaliger Verzicht auf den
 Stufenaufstieg
 
-§ 27b. 25)
-§ 27c. 26)
+§ 27b. 40)
+§ 27c. 41)
 
 Aufhebung der Sistierung der Teuerungsausgleichsregelung
 
-§ 28. 27)
+§ 28. 42)
 
 Versicherung der Lohnerhöhung
 
-§ 29. 28)
+§ 29. 43)
 § 30.
 
 Zulagen
@@ -551,30 +748,7 @@ aufgrund anderer gesetzlicher Bestimmungen gewährt werden, sind
 vom Regierungsrat, gestützt auf § 15 dieses Gesetzes, neu zu beschliessen.
 1
 
-§ 27 in der Fassung von § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom
-28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-23)
-§ 27 Titel in der Fassung des GRB vom 8. 12. 2004 (wirksam seit 1. 1. 2005;
-Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-24)
-§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-25)
-§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-26)
-§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
-27)
-§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
-6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-28)
-§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
-22)
-
-9
-
-164.100
 § 31.
-
-Staatspersonal: Lohn und Entschädigungen
 
 Dienstaltersgeschenk
 
@@ -586,9 +760,29 @@ In Härtefällen entscheidet der Departementsvorsteher bzw. die Departementsvors
 für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen werden kann.
 1
 
+Aufgehoben am 4. Juni 2014, wirksam seit 1. Januar 2016 (KB 12.06.2014)
+§ 27a aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+40)
+§ 27b aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+41)
+§ 27c aufgehoben durch GRB vom 8. 12. 2004 (wirksam seit 1. 1.2005; Ratschlag Nr. 9374A, Kommissionsbericht Nr. 9405).
+42)
+§ 28 aufgehoben durch § 61 Abs. 2 Ziff. 2 des Pensionskassengesetzes vom 28.
+6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
+43)
+§ 29 aufgehoben durch GRB vom 10. 12. 1997 (wirksam seit 1. 1. 1998).
+38)
+39)
+
+12
+
+164.100
+
+Lohngesetz
+
 § 32.
 
-Änderung anderer Gesetze 29)
+Änderung anderer Gesetze 44)
 
 § 33.
 
@@ -612,11 +806,11 @@ wird nach Eintritt der Rechtskraft vom Regierungsrat auf den 1. Juli
 1995 in Wirksamkeit gesetzt.
 1
 
-29)
+44)
 
 § 32: Diese Änderungen werden hier nicht abgedruckt.
 
-10
+13
 
 Lohngesetz
 
@@ -624,24 +818,24 @@ Anhang 1
 
 164.100
 
-Anhang 1 1)
-Lohnansätze ab dem 1. Januar 2015
-(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf CHF –.25)
+Anhang 11)
+Lohntabelle gültig ab 1. Januar 2016
+(Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. –.25)
 Lohnklasse
 
 1)
 
 Jahreslohn
 Stufe A
-CHF
+Fr.
 
 Jahreslohn
 Stufe 1
-CHF
+Fr.
 
 Jahreslohn
 Stufe 31
-CHF
+Fr.
 
 1
 
@@ -868,7 +1062,7 @@ CHF
 327’255.50
 
 Anhang 1: Lohnansätze um real 0,5% erhöht gemäss GRB vom 12. 12. 2001
-(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 16. 12. 2014.
+(wirksam seit 1. 1. 2002). Tabelle in der Fassung des RRB vom 15. 12. 2015.
 1
 
 Lohngesetz
@@ -878,3 +1072,927 @@ Lohngesetz
 Anhang 2
 
 164.100
+
+Lohngesetz
+
+Anhang 3
+
+164.100
+
+Anhang 3 Lohngesetz
+Tabelle 1
+Dauer Ruhegehalt in Jahren
+Alter
+beim
+Austritt
+
+12 und
+mehr
+
+<=35
+
+11
+
+10
+
+9
+
+8
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+36
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+37
+
+1.000
+
+1.000
+
+1.000
+
+38
+
+1.500
+
+1.472
+
+39
+
+2.000
+
+40
+41
+42
+
+Amtsjahre
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.444
+
+1.417
+
+1.389
+
+1.361
+
+1.333
+
+1.306
+
+1.278
+
+1.250
+
+1.222
+
+1.222
+
+1.944
+
+1.889
+
+1.833
+
+1.778
+
+1.722
+
+1.667
+
+1.611
+
+1.556
+
+1.500
+
+1.444
+
+1.444
+
+2.500
+
+2.417
+
+2.333
+
+2.250
+
+2.167
+
+2.083
+
+2.000
+
+1.917
+
+1.833
+
+1.750
+
+1.667
+
+1.667
+
+3.000
+
+2.889
+
+2.778
+
+2.667
+
+2.556
+
+2.444
+
+2.333
+
+2.222
+
+2.111
+
+2.000
+
+1.889
+
+1.889
+
+3.500
+
+3.361
+
+3.222
+
+3.083
+
+2.944
+
+2.806
+
+2.667
+
+2.528
+
+2.389
+
+2.250
+
+2.111
+
+2.111
+
+1
+
+164.100 Anhang 3
+Alter
+beim
+Austritt
+
+2
+
+12 und
+mehr
+
+Staatspersonal: Lohn und Entschädigungen
+
+11
+
+10
+
+9
+
+8
+
+Amtsjahre
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+43
+
+4.000
+
+3.833
+
+3.667
+
+3.500
+
+3.333
+
+3.167
+
+3.000
+
+2.833
+
+2.667
+
+2.500
+
+2.333
+
+2.333
+
+44
+
+4.500
+
+4.306
+
+4.111
+
+3.917
+
+3.722
+
+3528
+
+3.333
+
+3.139
+
+2.944
+
+2.750
+
+2.556
+
+2.556
+
+45
+
+5.000
+
+4.778
+
+4.556
+
+4.333
+
+4.111
+
+3.889
+
+3.667
+
+3.444
+
+3.222
+
+3.000
+
+2.778
+
+2.778
+
+46
+
+5.500
+
+5.250
+
+5.000
+
+4.750
+
+4.500
+
+4.250
+
+4.000
+
+3.750
+
+3.500
+
+3.250
+
+3.000
+
+3.000
+
+47
+
+6.000
+
+5.722
+
+5.444
+
+5.167
+
+4.889
+
+4.611
+
+4.333
+
+4.056
+
+3.778
+
+3.500
+
+3.222
+
+3.222
+
+48
+
+6.500
+
+6.194
+
+5.889
+
+5.583
+
+5.278
+
+4.972
+
+4.667
+
+4.361
+
+4.056
+
+3.750
+
+3.444
+
+3.444
+
+49
+
+7.000
+
+6.667
+
+6.333
+
+6.000
+
+5.667
+
+5.333
+
+5.000
+
+4.667
+
+4.333
+
+4.000
+
+3.667
+
+3.667
+
+50
+
+7.500
+
+7.139
+
+6.778
+
+6.417
+
+6.056
+
+5.694
+
+5.333
+
+4.972
+
+4.611
+
+4.250
+
+3.889
+
+3.889
+
+51
+
+8.000
+
+7.611
+
+7.222
+
+6.833
+
+6.444
+
+6.056
+
+5.667
+
+5.278
+
+4.889
+
+4.500
+
+4.111
+
+4.111
+
+52
+
+8.500
+
+8.083
+
+7.667
+
+7.250
+
+6.833
+
+6.417
+
+6.000
+
+5.583
+
+5.167
+
+4.750
+
+4.333
+
+4.333
+
+53
+
+9.000
+
+8.556
+
+8.111
+
+7.667
+
+7.222
+
+6.778
+
+6.333
+
+5.889
+
+5.444
+
+5.000
+
+4.556
+
+4.556
+
+54
+
+9.500
+
+9.028
+
+8.556
+
+8.083
+
+7.611
+
+7.139
+
+6.667
+
+6.194
+
+5.722
+
+5.250
+
+4.778
+
+4.778
+
+Lohngesetz
+
+Anhang 3
+
+Alter
+beim
+Austritt
+
+12 und
+mehr
+
+11
+
+10
+
+9
+
+8
+
+55
+
+10.000
+
+9.500
+
+9.000
+
+8.500
+
+8.000
+
+56
+
+9.000
+
+9.000
+
+9.000
+
+8.500
+
+57
+
+8.000
+
+8.000
+
+8.000
+
+58
+
+7.000
+
+7.000
+
+7.000
+
+59
+
+6.000
+
+6.000
+
+60
+
+5.000
+
+61
+
+164.100
+
+Amtsjahre
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+7.500
+
+7.000
+
+6.500
+
+6.000
+
+5.500
+
+5.000
+
+5.000
+
+8.000
+
+7.500
+
+7.000
+
+6.500
+
+6.000
+
+5.500
+
+5.000
+
+5.000
+
+8.000
+
+8.000
+
+7.500
+
+7.000
+
+6.500
+
+6.000
+
+5.500
+
+5.000
+
+5.000
+
+7.000
+
+7.000
+
+7.000
+
+7.000
+
+6.500
+
+6.000
+
+5.500
+
+5.000
+
+5.000
+
+6.000
+
+6.000
+
+6.000
+
+6.000
+
+6.000
+
+6.000
+
+6.000
+
+5.500
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+5.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+4.000
+
+62
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+3.000
+
+63
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+2.000
+
+64
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+1.000
+
+65
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+0.000
+
+3
+
+164.100 Anhang 3
+
+4
+
+Staatspersonal: Lohn und Entschädigungen
