@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.32"
 title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/20353/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 12 décembre 2006
 
 concernant la Commission consultative de libération
 conditionnelle et d’examen de la dangerosité
+
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 62d, 64b, 86 et 75a du code pénal suisse du 21 décembre
 1937, dans sa teneur selon les modifications du 13 décembre 2002 et du
@@ -25,16 +26,13 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-
 En général
-
 1 Une Commission consultative de libération conditionnelle et d’examen de
-
 la dangerosité (ci-après : la Commission) est instituée. Ses membres et les
-membres suppléants sont nommés par le Conseil d’Etat pour une période de
-quatre ans.
+membres suppléants sont nommés par le Conseil d’Etat pour une période
+administrative conformément à la législation sur la durée des fonctions
+publiques accessoires.
 2 La Commission relève de la Direction de la sécurité et de la justice.
-
 Art. 2
 
 Composition
@@ -49,13 +47,14 @@ d) du directeur ou de la directrice des Etablissements de Bellechasse, qui
 peut déléguer un adjoint ou une adjointe ;
 e) du ou de la chef-fe du Service de probation, qui peut déléguer un
 adjoint ou une adjointe ;
-f) d’un ou d'une médecin psychiatre, qui dispose d’une suppléance ;
+
 1
 
 Libération conditionnelle, Commission consultative – O
 
 340.32
 
+f) d’un ou d'une médecin psychiatre, qui dispose d’une suppléance ;
 g) d’un ou d'une psychologue-psychothérapeute, qui dispose d’une
 suppléance.
 2 Elle peut constituer une sous-commission pour l’examen de la dangerosité
@@ -65,8 +64,11 @@ prisons assiste aux séances avec voix consultative.
 4 Le secrétariat est assuré par le Service de l’application des sanctions
 pénales et des prisons.
 Art. 3
+
 Tâches
+
 1 La Commission donne son avis au Service de l’application des sanctions
+
 pénales et des prisons :
 a) avant que celui-ci ne décide de la libération conditionnelle de la
 personne condamnée à une peine (art. 86 CP) de plus de deux ans, à une
@@ -98,7 +100,6 @@ Art. 5
 Abrogation
 L’arrêté du 27 janvier 1975 concernant la Commission consultative de
 libération conditionnelle (RSF 340.32) est abrogé.
-
 2
 
 Libération conditionnelle, Commission consultative – O
