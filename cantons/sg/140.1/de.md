@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2014-11-18"
-source: "https://www.lexfind.ch/tolv/76509/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/76511/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 140.1
 
 Staatsverwaltungsgesetz
-vom 16. Juni 1994 (Stand 18. November 2014)
+vom 16. Juni 1994 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 9. März 19931 Kenntnis genommen
@@ -299,13 +299,12 @@ Art. 16b*
 
 Schwerpunktplanung
 
-Die Regierung beschliesst bis Ende des ersten Jahres der Amtsdauer die Schwerpunktplanung, die strategische Ziele der Staatstätigkeit während der nächsten vier
-Jahre enthält.
+Die Regierung beschliesst bis Ende des ersten Jahres der Amtsdauer die Schwerpunktplanung. Diese enthält die strategischen Ziele und Strategien für die Staatstätigkeit während der nächsten zehn Jahre.*
 1
 
 2
 
-Sie veröffentlicht die Schwerpunktplanung.
+Der Kantonsrat nimmt von der Schwerpunktplanung Kenntnis.*
 
 Art. 16c*
 
@@ -316,9 +315,9 @@ Art. 16d*
 Aufgaben- und Finanzplan
 a) Zuständigkeit
 
-Die Regierung erstellt jährlich den Aufgaben- und Finanzplan für die drei dem
-Voranschlag folgenden Kalenderjahre.
 1
+
+Die Regierung erstellt jährlich den Aufgaben- und Finanzplan.*
 
 2
 
@@ -331,37 +330,62 @@ Art. 16e*
 
 b) Inhalt
 
-Der Aufgaben- und Finanzplan enthält:
-a) für die bestehenden Staatsaufgaben Ertrag und Aufwand der laufenden Rechnung sowie Einnahmen und Ausgaben der Investitionsrechnung;
+Der Aufgaben- und Finanzplan enthält die für die mittelfristige Planung und
+Steuerung der Staatstätigkeit notwendigen Informationen. Er berücksichtigt zudem:*
+a)* …
+abis)* die Entwicklungen des Umfelds, die finanzpolitischen Rahmenbedingungen
+und die Perspektiven des Kantons;
+ater)* die zur Erreichung der strategischen Ziele der Schwerpunktplanung relevanten Leistungsbereiche und eine Einschätzung ihrer Auswirkungen auf die Ressourcen;
 b) …
-c) die Gesetzesvorhaben und ihre Folgen für die laufende Rechnung und die Investitionsrechnung;
-d) die Vorhaben von grosser finanzieller Tragweite und ihre Folgen für die laufende Rechnung und die Investitionsrechnung.
+bbis)* das priorisierte Investitionsprogramm;
+c)* für die drei dem Budget folgenden Kalenderjahre:
+1.* Ertrag und Aufwand der Erfolgsrechnung sowie Einnahmen und Ausgaben der Investitionsrechnung;
+2.* Gesetzesvorhaben und ihre Folgen für die Erfolgsrechnung und die Investitionsrechnung.
+d)* …
 1
 
 Art. 16f*
 
-Controlling
-a) Regierungscontrolling
+Regierungscontrolling*
 
 Das Regierungscontrolling umfasst die Überprüfung:
 a) der Erreichung der in der Schwerpunktplanung festgelegten Ziele;
 b) …
 c) der Umsetzung der Gesetzesvorhaben;
-d) der Umsetzung der Vorhaben von grosser finanzieller Tragweite.
+d)* der Umsetzung von Projekten im Auftrag der Regierung.
 1
 
 Art. 16g*
 
-b) Departementscontrolling
+…
 
-Departemente und Staatskanzlei überprüfen nach den Weisungen der Regierung,
-ob die Staatsaufgaben:
-a) notwendig und finanzierbar sind;
-b) wirtschaftlich und wirksam erfüllt werden.
+Art. 16h*
+
+Planung und Steuerung der Departemente
+a) Departementsstrategien
+
+Departemente und Staatskanzlei verfügen zur strategischen Planung und Steuerung ihrer Aufgabenerfüllung über Departementsstrategien.
 1
 
-Die Überprüfung erstreckt sich auf die Arbeitsweise der Dienststellen sowie die
-Durchführung der Projekte.
+Sie überarbeiten die Departementsstrategien alle vier Jahre basierend auf der
+Schwerpunktplanung.
+2
+
+3
+
+Die Regierung genehmigt die Departementsstrategien.
+
+Art. 16i*
+
+b) Departementscontrolling
+
+Departemente und Staatskanzlei stellen in ihrem Zuständigkeitsbereich das Departementscontrolling nach den Weisungen der Regierung sicher.
+1
+
+6
+
+140.1
+Die Überprüfung erstreckt sich auf die Tätigkeit der Dienststellen sowie die Umsetzung der Projekte der Departemente und der Staatskanzlei.
 2
 
 3
@@ -384,9 +408,6 @@ In untergeordneten Angelegenheiten verkehren Dienststellen unmittelbar mit
 Bundesstellen.
 3
 
-6
-
-140.1
 Art. 18*
 1
 
@@ -425,12 +446,15 @@ Staatssekretär
 Der Staatssekretär:
 a) leitet den Geschäftsverkehr der Regierung, nimmt an ihren Verhandlungen
 teil und ist für die Protokollführung verantwortlich;
+1
+
+7
+
+140.1
 b) stellt der Regierung Antrag über Geschäfte im Aufgabenbereich der Staatskanzlei und vertritt deren Beschlüsse darüber im Kantonsrat;
 bbis) stellt das Controlling in der Staatskanzlei sicher;
 c) sorgt für die Öffentlichkeitsarbeit;
 d) leitet die Staatskanzlei.
-1
-
 2
 
 Die Regierung regelt die Stellvertretung.
@@ -454,9 +478,6 @@ Das Departement ist in Ämter und Anstalten gegliedert.
 Abteilungen können zu Hauptabteilungen zusammengefasst und in Unterabteilungen gegliedert werden.
 3
 
-7
-
-140.1
 Art. 22
 1
 
@@ -489,6 +510,9 @@ Ist er verhindert, tritt ein anderer von der Regierung bezeichneter Regierungsra
 an seine Stelle.
 2
 
+8
+
+140.1
 Art. 25
 
 Stellvertretendes Departement
@@ -523,20 +547,11 @@ Der Generalsekretär:
 a) leitet das Generalsekretariat;
 b) ist für den Geschäftsverkehr des Departementes verantwortlich;
 c) sorgt für den Personaldienst des Departementes;
+d)* leitet die Erstellung des Budgets des Departementes;
+e) stellt das Departementscontrolling sicher;
+f) sorgt für die Öffentlichkeitsarbeit;
+g) erfüllt weitere ihm vom Departementsvorsteher übertragene Aufgaben.
 1
-
-8
-
-140.1
-d)
-e)
-f)
-g)
-
-leitet die Erstellung des Voranschlags des Departementes;
-stellt das Departementscontrolling sicher;
-sorgt für die Öffentlichkeitsarbeit;
-erfüllt weitere ihm vom Departementsvorsteher übertragene Aufgaben.
 
 Er vertritt den Departementsvorsteher, soweit die Gesetzgebung nichts anderes
 vorsieht.
@@ -564,6 +579,9 @@ Sie setzt im Notariatskreis ein Amtsnotariat ein und bestimmt dessen Sitz. Sie
 kann Zweigstellen errichten.
 3
 
+9
+
+140.1
 Art. 31*
 
 …
@@ -592,17 +610,12 @@ b) Stellungnahmen zu Gesetzgebung und Verwaltungsorganisation sowie zu allgemein
 c) Koordination der Verwaltungstätigkeit sowie der interkantonalen und der
 grenzüberschreitenden Zusammenarbeit;
 d) allgemeine Öffentlichkeitsarbeit;
-1
-
-9
-
-140.1
-e)
-
-Herausgabe von Amtsblatt und Gesetzessammlung sowie anderen Veröffentlichungen;
+e) Herausgabe von Amtsblatt und Gesetzessammlung sowie anderen Veröffentlichungen;
 f) Erfüllung protokollarischer Aufgaben;
 g) Besorgung der allgemeinen Sekretariatsgeschäfte;
 h) Erfüllung weiterer Aufgaben, die ihr übertragen werden.
+1
+
 Art. 34
 
 c) ergänzendes Recht
@@ -628,8 +641,11 @@ Die Staatskanzlei führt das Sekretariat.
 
 Art. 36*
 
+10
+
 …
 
+140.1
 Art. 37*
 
 …
@@ -651,19 +667,14 @@ Der Dienst für politische Planung und Controlling ist das Fachorgan der Regieru
 
 Der Dienst für politische Planung und Controlling:
 a) erarbeitet nach Weisung der Regierung die Grundlagen für die Schwerpunktplanung und deren Umsetzung;
+abis)* koordiniert die Überarbeitung der Departementsstrategien;
 b) erfüllt nach Weisung der Regierung Aufgaben des Regierungscontrollings;
 c) beantragt der Regierung Wirksamkeitsüberprüfungen, stellt deren Durchführung sicher und berichtet über die Ergebnisse;
 d) führt zuhanden der Regierung eine Übersicht über:
 1. die gutgeheissenen parlamentarischen Vorstösse;
 2. die Aufträge des Kantonsrates aus Vorlagen und Berichten;
+e) berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 2
-
-10
-
-140.1
-e)
-
-berät Departemente und Staatskanzlei bei der Erfüllung ihrer Controllingaufgaben.
 
 Art. 41*
 
@@ -693,6 +704,9 @@ b) die Regierung und die Departemente bei der Ausübung der Dienstaufsicht
 Die Finanzkontrolle ist fachlich unabhängig und selbständig. Sie ist in ihrer Prüfungstätigkeit ausschliesslich Verfassung und Gesetz verpflichtet.
 2
 
+11
+
+140.1
 3
 
 Die Finanzkontrolle ist administrativ dem Finanzdepartement zugeordnet.
@@ -717,9 +731,6 @@ Die Finanzkontrolle kann bei Organisationen und Personen, die Staatsbeiträge
 empfangen oder denen Staatsaufgaben übertragen sind, in Absprache mit dem zuständigen Departement Prüfungen durchführen.
 3
 
-11
-
-140.1
 Art. 42c*
 
 Geschäftsverkehr
@@ -749,9 +760,13 @@ Art. 42e*
 
 Personal
 
-Der Leiter der Finanzkontrolle stellt im Rahmen des vom Kantonsrat beschlossenen Voranschlags das erforderliche Personal ein und erlässt die das Dienstverhältnis betreffenden Verfügungen.
+Der Leiter der Finanzkontrolle stellt im Rahmen des vom Kantonsrat beschlossenen Budgets das erforderliche Personal ein und erlässt die das Dienstverhältnis
+betreffenden Verfügungen.*
 1
 
+12
+
+140.1
 Art. 42f*
 
 Beizug von Dritten
@@ -764,8 +779,9 @@ Art. 42g*
 
 Finanzen
 
-Die Finanzkontrolle erstellt ihren Abschnitt des Voranschlags selbständig. Die
-Regierung nimmt die Kreditanträge der Finanzkontrolle in den Voranschlagsentwurf zuhanden des Kantonsrates auf. Die Finanzkontrolle vollzieht den Voranschlag in eigener Kompetenz unter sachgemässer Beachtung der allgemeinen Bestimmungen über den Finanzhaushalt.
+Die Finanzkontrolle erstellt ihren Abschnitt des Budgets selbständig. Die Regierung nimmt die Kreditanträge der Finanzkontrolle in den Budgetentwurf zuhanden des Kantonsrates auf. Die Finanzkontrolle vollzieht das Budget in eigener
+Kompetenz unter sachgemässer Beachtung der allgemeinen Bestimmungen über
+den Finanzhaushalt.*
 1
 
 2. Prüfungsgrundsätze und Aufgaben*
@@ -783,9 +799,6 @@ und nach anerkannten Grundsätzen aus.
 
 Sie darf nicht mit Vollzugsaufgaben beauftragt werden.
 
-12
-
-140.1
 Sie legt jährlich ein Prüfprogramm fest und bringt dieses der zuständigen Kommission des Kantonsrates und der Regierung zur Kenntnis.
 3
 
@@ -809,6 +822,9 @@ c) die Vornahme von Systemprüfungen und Projektprüfungen;
 d) Prüfungen im Auftrag des Bundes.
 1
 
+13
+
+140.1
 Art. 42k*
 
 Besondere Aufträge
@@ -842,9 +858,6 @@ Die Finanzkontrolle teilt der geprüften Dienststelle sowie dem zuständigen Dep
 schriftlich mit.
 1
 
-13
-
-140.1
 Bei der Prüfung von Gerichten, von selbständigen öffentlich-rechtlichen Anstalten sowie von Organisationen und Personen ausserhalb der Staatsverwaltung werden die Ergebnisse der Prüfung sowohl diesen als auch den zuständigen Stellen der
 Staatsverwaltung mitgeteilt.
 2
@@ -860,6 +873,13 @@ die Berichterstattung nur an die auftraggebende Stelle.
 Die Berichte der Finanzkontrolle über die Ergebnisse ihrer Prüfung sind der Öffentlichkeit nach dem Öffentlichkeitsgesetz vom 18. November 20146 nicht zugänglich.*
 5
 
+6
+
+14
+
+sGS 140.2.
+
+140.1
 Art. 42m*
 
 b) zuhanden von Regierung und Kantonsrat
@@ -886,13 +906,6 @@ Kommt auch zwischen der Regierung, dem Präsidium des zuständigen obersten
 kantonalen Gerichtes oder dem obersten Organ der selbständigen öffentlich-rechtlichen Anstalt und der Finanzkontrolle keine Einigung zustande, teilt die Finanzkontrolle dies der zuständigen Kommission des Kantonsrates mit.
 2
 
-6
-
-14
-
-sGS 140.2.
-
-140.1
 4. Einsichtsrechte und Mitwirkungspflicht*
 Art. 42o*
 
@@ -917,6 +930,9 @@ Beschlüsse und Verfügungen des Kantonsrates, der Regierung, der Gerichte und
 der Dienststellen, die den Finanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert zuzustellen.
 2
 
+15
+
+140.1
 Art. 42q*
 
 Anzeigepflicht
@@ -945,13 +961,6 @@ Die Rechnungen des Staates sollen mit den Rechnungen anderer Gemeinwesen
 vergleichbar sein.
 3
 
-7
-
-In Vollzug ab 1. Januar 1997.
-
-15
-
-140.1
 Art. 44
 
 Bestandesrechnung
@@ -980,6 +989,19 @@ der Erfüllung staatlicher Aufgaben dienen.
 
 Es wird nach kaufmännischen Grundsätzen bewertet und verwaltet.
 
+7
+8
+9
+10
+
+16
+
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+
+140.1
 Art. 46bis*
 1
 
@@ -1006,30 +1028,15 @@ Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines Kalenderjahres, di
 
 2
 
-Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
+Sie setzt sich zusammen aus der Erfolgsrechnung und der Investitionsrechnung.*
 
 Art. 48
 
-b) laufende Rechnung12
+b) Erfolgsrechnung12*
 
-Die laufende Rechnung enthält Ertrag und Aufwand einschliesslich Abschreibungen.
+Die Erfolgsrechnung enthält Ertrag und Aufwand einschliesslich Abschreibungen.*
 1
 
-8
-9
-10
-11
-12
-
-16
-
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-
-140.1
 Art. 49
 
 c) Investitionsrechnung13
@@ -1046,7 +1053,7 @@ d) Abschreibungen15
 
 Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit der
 Beschlussfassung über Investitionen wird der Abschreibungsplan festgelegt. Mit
-dem Voranschlag können zusätzliche Abschreibungen vorgesehen werden.
+dem Budget können zusätzliche Abschreibungen vorgesehen werden.*
 1
 
 Die Abschreibung richtet sich nach Höhe der Ausgaben, Wertbeständigkeit der
@@ -1054,6 +1061,21 @@ Investition sowie bestehenden und zu erwartenden finanziellen Verpflichtungen
 des Staates. Ihre Dauer darf in der Regel 25 Jahre nicht übersteigen.
 2
 
+11
+12
+13
+14
+15
+
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+In Vollzug ab 1. Januar 1997.
+Art. 7 Abs. 1 RIG, sGS 125.1.
+In Vollzug ab 1. Januar 1997.
+
+17
+
+140.1
 Darlehen und Beteiligungen im Verwaltungsvermögen werden nach kaufmännischen Grundsätzen abgeschrieben.
 3
 
@@ -1077,29 +1099,15 @@ Art. 52
 Kredite
 a) Arten
 
-Jede Ausgabe bedarf eines Voranschlagskredites.
+Jede Ausgabe bedarf eines Budgetkredites.*
 
-Besteht für eine Ausgabe kein Voranschlagskredit oder reicht dieser nicht aus, ist
-ein Nachtragskredit erforderlich.
+Besteht für eine Ausgabe kein Budgetkredit oder reicht dieser nicht aus, ist ein
+Nachtragskredit erforderlich.*
 2
 
-Sonderkredite sind erforderlich für Ausgaben, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze erreichen. Die auf ein Kalenderjahr entfallenden Ausgaben aus Sonderkrediten werden in den Voranschlag
-aufgenommen.
+Sonderkredite sind erforderlich für Ausgaben, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze erreichen. Die auf ein Kalenderjahr entfallenden Ausgaben aus Sonderkrediten werden in das Budget aufgenommen.*
 3
 
-13
-14
-15
-16
-
-In Vollzug ab 1. Januar 1997.
-Art. 7 Abs. 1 RIG, sGS 125.1.
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-
-17
-
-140.1
 Art. 53
 
 b) Verwendung
@@ -1108,8 +1116,8 @@ Ein Kredit darf nur seiner Bestimmung gemäss und im vorgesehenen zeitlichen
 Rahmen verwendet werden.
 1
 
-Voranschlagskredite können ausnahmsweise für ein Jahr reserviert werden. Sind
-wesentliche Vollzugsmassnahmen bereits getroffen, kann die Reservierung verlängert werden.
+Budgetkredite können ausnahmsweise für ein Jahr reserviert werden. Sind wesentliche Vollzugsmassnahmen bereits getroffen, kann die Reservierung verlängert
+werden.*
 2
 
 Art. 54*
@@ -1125,6 +1133,13 @@ der Staatsrechnung zur Genehmigung zu unterbreiten.
 Als Kreditüberschreitungen werden auch Ausgaben behandelt, die das Jahresbetreffnis eines Sonderkredites übersteigen.
 2
 
+16
+
+18
+
+In Vollzug ab 1. Januar 1997.
+
+140.1
 Art. 55
 
 Dringliche Ausgaben
@@ -1159,32 +1174,38 @@ Leistungen an Dritte, auf die kein gesetzlicher Rechtsanspruch besteht, dürfen 
 Rahmen der gewährten Kredite zugesichert und ausgerichtet werden.
 1
 
-3. Voranschlag und Staatsrechnung*
+3. Budget und Staatsrechnung*
 Art. 59*
-18
 
 …
 
-(3.3.)
-
-140.1
 Art. 60
 
-Voranschlag
-a) Inhalt17
+Budget
+a) Inhalt17*
 
-Für die Verwaltungsrechnung wird ein jährlicher Voranschlag der laufenden und
-der Investitionsrechnung erstellt.
+(3.3.)
+
+Für die Verwaltungsrechnung wird ein jährliches Budget der Erfolgsrechnung
+und der Investitionsrechnung erstellt.*
 1
 
 Art. 61*
 
 b) Ausgleich
 
-Der Staatssteuerfuss wird so festgesetzt, dass der Aufwandüberschuss im Voranschlag der laufenden Rechnung den geschätzten Ertrag von 3 Prozent der einfachen Steuer nicht übersteigt. Der Beizug von Eigenkapital ist zulässig, derjenige
-von besonderem Eigenkapital jedoch höchstens im Umfang der vorgesehenen Zugriffsmöglichkeiten.
+Der Staatssteuerfuss wird so festgesetzt, dass der Aufwandüberschuss im Budget
+der Erfolgsrechnung den geschätzten Ertrag von 3 Prozent der einfachen Steuer
+nicht übersteigt. Der Beizug von Eigenkapital ist zulässig, derjenige von besonderem Eigenkapital jedoch höchstens im Umfang der vorgesehenen Zugriffsmöglichkeiten.*
 1
 
+17
+
+In Vollzug ab 1. Januar 1997.
+
+19
+
+140.1
 Der Staatssteuerfuss kann gesenkt werden, wenn das freie Eigenkapital den geschätzten Ertrag von 20 Prozent der einfachen Steuer übersteigt.
 2
 
@@ -1198,8 +1219,8 @@ Staatsrechnung
 a) Inhalt18
 
 Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
-a) den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen vom
-Voranschlag;
+a)* den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen vom
+Budget;
 b) die reservierten Kredite;
 c) die Bestandesrechnung;
 d) die Rechnungen der vom Staat verwalteten Vermögensbestände.
@@ -1209,24 +1230,13 @@ Art. 64*
 
 b) Überschüsse
 
-Der Ertragsüberschuss der laufenden Rechnung wird zur Bildung von freiem
-Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen eingesetzt
-werden.
+Der Ertragsüberschuss der Erfolgsrechnung wird zur Bildung von freiem Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen eingesetzt werden.*
 1
 
-Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag des
-übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden kann.
+Der Aufwandüberschuss der Erfolgsrechnung wird dem Budget des übernächsten
+Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden kann.*
 2
 
-17
-18
-
-In Vollzug ab 1. Januar 1997.
-In Vollzug ab 1. Januar 1997.
-
-19
-
-140.1
 4. Zuständigkeit
 Art. 65*
 
@@ -1235,10 +1245,10 @@ Art. 65*
 Kantonsrat
 
 Der Kantonsrat beschliesst unter Vorbehalt der Volksrechte über:
-a) Voranschlag und Nachtragskredite;
+a)* Budget und Nachtragskredite;
 b) Sonderkredite;
 c) die Genehmigung der Staatsrechnung einschliesslich Kreditüberschreitungen;
-d) die Verwendung des Ertragsüberschusses der laufenden Rechnung;
+d)* die Verwendung des Ertragsüberschusses der Erfolgsrechnung;
 e) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen, soweit nicht die Regierung zuständig ist;
 f) Darlehen und Beteiligungen im Verwaltungsvermögen.
 1
@@ -1249,18 +1259,25 @@ Regierung
 
 Die Regierung beschliesst über:
 a) dringliche Ausgaben und Kreditüberschreitungen;
+1
+
+18
+
+20
+
+In Vollzug ab 1. Januar 1997.
+
+140.1
 b) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen,
 wenn deren Preis die Betragsgrenze des allgemeinen fakultativen Finanzreferendums19 nicht erreicht;
 c) Zweckänderung von Verwaltungsvermögen, wenn damit keine Ausgabe verbunden ist.
-1
-
 Sie wacht über die Verwaltung des Finanzvermögens und ordnet die Beschaffung
 fremder Mittel.
 2
 
 Sie bestimmt durch Verordnung die Zuständigkeit der Departemente und der
 Staatskanzlei sowie weiterer Dienststellen bei:
-1. Vorbereitung und Vollzug des Voranschlags;
+1.* Vorbereitung und Vollzug des Budgets;
 2. Zusicherung und Ausrichtung von Staatsbeiträgen;
 3. Geltendmachung sowie Stundung und Erlass von Forderungen des Staates.
 3
@@ -1278,17 +1295,6 @@ Art. 69*
 
 …
 
-19
-20
-
-20
-
-Art. 7 Abs. 1 RIG, sGS 125.1.
-Personalgesetz, sGS 143.1.
-
-(4.)
-
-140.1
 Art. 70*
 
 …
@@ -1321,6 +1327,17 @@ Art. 77*
 
 …
 
+19
+20
+
+(4.)
+
+Art. 7 Abs. 1 RIG, sGS 125.1.
+Personalgesetz, sGS 143.1.
+
+21
+
+140.1
 Art. 78*
 
 …
@@ -1372,9 +1389,7 @@ Art. 89*
 Art. 90*
 
 …
-21
 
-140.1
 Art. 91*
 
 …
@@ -1390,6 +1405,10 @@ Art. 93*
 Art. 94*
 
 …
+
+22
+
+140.1
 
 IVbis. Organisationen mit kantonaler Beteiligung*
 1. Allgemeine Bestimmungen*
@@ -1432,9 +1451,6 @@ Grundsätze
 Die Regierung legt Grundsätze über Steuerung und Beaufsichtigung von Organisationen mit kantonaler Beteiligung (Public Corporate Governance) fest und überprüft diese periodisch.
 1
 
-22
-
-140.1
 Art. 94d*
 
 Vorbehalt
@@ -1442,6 +1458,9 @@ Vorbehalt
 Vorbehalten bleiben besondere gesetzliche Bestimmungen und zwischenstaatliche Vereinbarungen.
 1
 
+23
+
+140.1
 2. Beteiligungsstrategie*
 Art. 94e*
 
@@ -1469,7 +1488,8 @@ Art. 94g*
 
 Eigentümer- und Mitgliedschaftsstrategie
 
-Die Regierung beschliesst je Organisation mit kantonaler Beteiligung eine Eigentümer- und Mitgliedschaftsstrategie. Diese enthält die politischen, sozialen, wirtschaftlichen und unternehmerischen Ziele, die der Kanton verfolgt.
+Die Regierung beschliesst je Organisation mit kantonaler Beteiligung eine Eigentümer- und Mitgliedschaftsstrategie. Diese enthält die politischen, sozialen,
+wirtschaftlichen und unternehmerischen Ziele, die der Kanton verfolgt.
 1
 
 2
@@ -1491,10 +1511,6 @@ Die Regierung oder die von ihr beauftragte Stelle bezeichnet die von den Organis
 bleiben besondere gesetzliche Bestimmungen und zwischenstaatliche Vereinbarungen.
 3
 
-23
-
-140.1
-
 V. Schlussbestimmungen
 Art. 95*
 
@@ -1506,15 +1522,21 @@ Die Regierung erlässt durch Verordnung nähere Vorschriften insbesondere über:
 a) ihre Geschäftsordnung;
 b) Organisation und Zuständigkeit der Staatsverwaltung;
 c) Planung und Steuerung der Staatstätigkeit;
-d) …
-e) Archivierung der Akten;
-f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
-g) …
 1
 
 24
 
 140.1
+d)
+e)
+f)
+g)
+
+…
+Archivierung der Akten;
+Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
+…
+
 Art. 96
 
 21
@@ -1562,7 +1584,6 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a) das Gesetz über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 194731;
 b) das Gesetz über den kantonalen Finanzhaushalt vom 17. Juni 192932;
-c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197533.
 1
 
 21
@@ -1577,7 +1598,6 @@ c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwe
 30
 31
 32
-33
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1591,11 +1611,14 @@ c) der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwe
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 16–52 (sGS 151.1).
 nGS 11–105 (sGS 831.1).
-nGS 22–50 (sGS 831.5).
 
 25
 
 140.1
+c)
+
+der Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Erwerb und zur Veräusserung von Grundstücken vom 18. Januar 197533.
+
 Art. 107
 1
 
@@ -1603,7 +1626,11 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
+33
+
 26
+
+nGS 22–50 (sGS 831.5).
 
 140.1
 
@@ -1629,25 +1656,24 @@ Art. 14
 Art. 16
 Art. 16a
 Art. 16b
+Art. 16b, Abs. 1
+Art. 16b, Abs. 2
 Art. 16c
 Art. 16d
+Art. 16d, Abs. 1
 Art. 16e
+Art. 16e, Abs. 1
+Art. 16e, Abs. 1, a)
+Art. 16e, Abs. 1, abis)
+Art. 16e, Abs. 1, ater)
+Art. 16e, Abs. 1, bbis)
+Art. 16e, Abs. 1, c)
+Art. 16e, Abs. 1, c), 1.
+Art. 16e, Abs. 1, c), 2.
+Art. 16e, Abs. 1, d)
 Art. 16f
-Art. 16g
-Art. 17
-Art. 18
-Art. 20
-Art. 23, Abs. 1, b)
-Art. 27
-Art. 28
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Art. 36
-Art. 37
-Art. 38
-Art. 39
+Art. 16f
+Art. 16f, Abs. 1, d)
 
 Änderungstyp
 Grunderlass
@@ -1670,25 +1696,24 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
 aufgehoben
 geändert
+Artikeltitel geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 29–68
@@ -1711,25 +1736,23 @@ nGS-Fundstelle
 43–108
 43–108
 46–1
+2016-022
+2016-022
 46–1
 43–108
+2016-022
 46–1
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
 46–1
-46–1
-43–40
-43–108
-43–108
-31–27
-47–31
-43–108
-35–15
-35–15
-43–108
-43–108
-42–100
-42–100
-42–100
-42–100
+2016-022
 
 Erlassdatum
 16.06.1994
@@ -1752,25 +1775,23 @@ Erlassdatum
 10.06.2008
 10.06.2008
 16.11.2010
+02.02.2016
+02.02.2016
 16.11.2010
 10.06.2008
+02.02.2016
 16.11.2010
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 16.11.2010
-16.11.2010
-23.09.2007
-10.06.2008
-10.06.2008
-09.11.1995
-25.01.2011
-10.06.2008
-01.07.1999
-01.07.1999
-10.06.2008
-10.06.2008
-31.07.2007
-31.07.2007
-31.07.2007
-31.07.2007
+02.02.2016
 
 Vollzugsbeginn
 01.01.1995
@@ -1793,31 +1814,55 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2016
+01.01.2016
 keine Angabe
 keine Angabe
+01.01.2016
 keine Angabe
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2016
+
+2016-022
+
+02.02.2016
+
+01.01.2016
 
 27
 
 140.1
 Bestimmung
+Art. 16g
+Art. 16g
+Art. 16h
+Art. 16i
+Art. 17
+Art. 18
+Art. 20
+Art. 23, Abs. 1, b)
+Art. 27
+Art. 28
+Art. 28, Abs. 1, d)
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 36
+Art. 37
+Art. 38
+Art. 39
 Art. 40
+Art. 40, Abs. 2, abis)
 Art. 41
 Art. 42
 Gliederungstitel 2bis.
@@ -1827,8 +1872,10 @@ Art. 42b
 Art. 42c
 Art. 42d
 Art. 42e
+Art. 42e, Abs. 1
 Art. 42f
 Art. 42g
+Art. 42g, Abs. 1
 Gliederungstitel 2bis.2.
 Art. 42h
 Art. 42i
@@ -1838,63 +1885,22 @@ Gliederungstitel 2bis.3.
 Art. 42l
 Art. 42l, Abs. 5
 Art. 42m
-Art. 42n
-Gliederungstitel 2bis.4.
-Art. 42o
-Art. 42p
-Art. 42q
-Gliederungstitel 3.
-Art. 46bis
-Art. 54
-Gliederungstitel 3.3.
-Art. 59
-Art. 61
-Art. 64
-Art. 65
-Art. 67
-Art. 68
-Art. 69
-Art. 70
-Art. 71
-Art. 72
-Art. 73
-Art. 74
-Art. 75
 
 28
 
 Änderungstyp
-geändert
+eingefügt
 aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1902,14 +1908,53 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 46–1
+2016-022
+2016-022
+2016-022
+43–40
+43–108
+43–108
+31–27
+47–31
+43–108
+2016-022
+35–15
+35–15
+43–108
+43–108
+42–100
+42–100
+42–100
+42–100
+46–1
+2016-022
 43–108
 43–108
 42–100
@@ -1919,8 +1964,10 @@ nGS-Fundstelle
 42–100
 42–100
 42–100
+2016-022
 42–100
 42–100
+2016-022
 42–100
 42–100
 42–100
@@ -1930,31 +1977,29 @@ nGS-Fundstelle
 42–100
 2015-003
 42–100
-42–100
-42–100
-42–100
-42–100
-42–100
-43–108
-41-45
-43–108
-43–108
-43–108
-41-45
-41-45
-43–108
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
-47–31
 
 Erlassdatum
 16.11.2010
+02.02.2016
+02.02.2016
+02.02.2016
+23.09.2007
+10.06.2008
+10.06.2008
+09.11.1995
+25.01.2011
+10.06.2008
+02.02.2016
+01.07.1999
+01.07.1999
+10.06.2008
+10.06.2008
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+16.11.2010
+02.02.2016
 10.06.2008
 10.06.2008
 31.07.2007
@@ -1964,8 +2009,10 @@ Erlassdatum
 31.07.2007
 31.07.2007
 31.07.2007
+02.02.2016
 31.07.2007
 31.07.2007
+02.02.2016
 31.07.2007
 31.07.2007
 31.07.2007
@@ -1975,6 +2022,151 @@ Erlassdatum
 31.07.2007
 18.11.2014
 31.07.2007
+
+Vollzugsbeginn
+keine Angabe
+01.01.2016
+01.01.2016
+01.01.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2016
+keine Angabe
+keine Angabe
+01.01.2016
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+18.11.2014
+keine Angabe
+
+140.1
+Bestimmung
+Art. 42n
+Gliederungstitel 2bis.4.
+Art. 42o
+Art. 42p
+Art. 42q
+Gliederungstitel 3.
+Art. 46bis
+Art. 47, Abs. 2
+Art. 48
+Art. 48, Abs. 1
+Art. 50, Abs. 1
+Art. 52, Abs. 1
+Art. 52, Abs. 2
+Art. 52, Abs. 3
+Art. 53, Abs. 2
+Art. 54
+Gliederungstitel 3.3.
+Gliederungstitel 3.3.
+Art. 59
+Art. 60
+Art. 60, Abs. 1
+Art. 61
+Art. 61, Abs. 1
+Art. 63, Abs. 1, a)
+Art. 64
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 65
+Art. 65, Abs. 1, a)
+Art. 65, Abs. 1, d)
+Art. 66, Abs. 3, 1.
+Art. 67
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 74
+Art. 75
+Art. 76
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+
+nGS-Fundstelle
+42–100
+42–100
+42–100
+42–100
+42–100
+43–108
+41-45
+2016-022
+2016-022
+
+Erlassdatum
 31.07.2007
 31.07.2007
 31.07.2007
@@ -1982,21 +2174,8 @@ Erlassdatum
 31.07.2007
 10.06.2008
 24.01.2006
-10.06.2008
-10.06.2008
-10.06.2008
-24.01.2006
-24.01.2006
-10.06.2008
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
-25.01.2011
+02.02.2016
+02.02.2016
 
 Vollzugsbeginn
 keine Angabe
@@ -2006,32 +2185,100 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2016
+01.01.2016
+
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+43–108
+43–108
+2016-022
+43–108
+2016-022
+
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+10.06.2008
+10.06.2008
+02.02.2016
+10.06.2008
+02.02.2016
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 keine Angabe
 keine Angabe
+01.01.2016
 keine Angabe
+01.01.2016
+
+2016-022
+41-45
+2016-022
+2016-022
+41-45
+2016-022
+2016-022
+43–108
+2016-022
+2016-022
+2016-022
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+47–31
+
+02.02.2016
+24.01.2006
+02.02.2016
+02.02.2016
+24.01.2006
+02.02.2016
+02.02.2016
+10.06.2008
+02.02.2016
+02.02.2016
+02.02.2016
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+25.01.2011
+
+01.01.2016
 keine Angabe
+01.01.2016
+01.01.2016
 keine Angabe
+01.01.2016
+01.01.2016
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-18.11.2014
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2016
+01.01.2016
+01.01.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2043,9 +2290,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+29
+
 140.1
 Bestimmung
-Art. 76
 Art. 77
 Art. 78
 Art. 79
@@ -2080,7 +2328,6 @@ Art. 95
 Art. 106
 
 Änderungstyp
-geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2115,7 +2362,6 @@ geändert
 geändert
 
 nGS-Fundstelle
-47–31
 47–31
 47–31
 47–31
@@ -2168,7 +2414,6 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
-25.01.2011
 26.06.2012
 26.06.2012
 26.06.2012
@@ -2217,7 +2462,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 
 Änderungstyp
 Grunderlass
@@ -2225,12 +2469,14 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 
 nGS-Fundstelle
 29–68
 31–27
 35–15
 35–15
+41-45
 41-45
 
 * Änderungstabelle - Nach Erlassdatum
@@ -2240,9 +2486,13 @@ Erlassdatum
 01.07.1999
 01.07.1999
 24.01.2006
+24.01.2006
+
+30
 
 Vollzugsbeginn
 01.01.1995
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2254,12 +2504,10 @@ Art. 23, Abs. 1, b)
 Art. 30
 Art. 31
 Art. 46bis
-
-29
+Art. 61
 
 140.1
 Erlassdatum
-24.01.2006
 24.01.2006
 31.07.2007
 31.07.2007
@@ -2302,8 +2550,7 @@ Erlassdatum
 10.06.2008
 10.06.2008
 10.06.2008
-
-30
+10.06.2008
 
 Vollzugsbeginn
 keine Angabe
@@ -2351,7 +2598,6 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 61
 Art. 64
 Art. 36
 Art. 37
@@ -2394,9 +2640,9 @@ Art. 28
 Art. 32
 Art. 33
 Art. 41
+Art. 42
 
 Änderungstyp
-aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -2438,10 +2684,10 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 aufgehoben
 
 nGS-Fundstelle
-41-45
 41-45
 42–100
 42–100
@@ -2484,6 +2730,9 @@ nGS-Fundstelle
 43–108
 43–108
 43–108
+43–108
+
+31
 
 140.1
 Erlassdatum
@@ -2493,7 +2742,6 @@ Erlassdatum
 10.06.2008
 10.06.2008
 10.06.2008
-10.06.2008
 20.01.2009
 20.01.2009
 20.01.2009
@@ -2530,6 +2778,9 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
+25.01.2011
+
+32
 
 Vollzugsbeginn
 keine Angabe
@@ -2577,7 +2828,6 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 42
 Gliederungstitel 3.
 Art. 54
 Gliederungstitel 3.3.
@@ -2620,9 +2870,9 @@ Art. 83
 Art. 84
 Art. 85
 Art. 86
+Art. 87
 
 Änderungstyp
-aufgehoben
 geändert
 geändert
 geändert
@@ -2663,6 +2913,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 
@@ -2673,7 +2924,6 @@ nGS-Fundstelle
 43–108
 43–108
 43–108
-43–108
 44–37
 44–37
 44–37
@@ -2710,8 +2960,7 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
-
-31
+47–31
 
 140.1
 Erlassdatum
@@ -2723,7 +2972,6 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
-25.01.2011
 26.06.2012
 26.06.2012
 26.06.2012
@@ -2739,8 +2987,19 @@ Erlassdatum
 26.06.2012
 18.11.2014
 18.11.2014
-
-32
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
 
 Vollzugsbeginn
 keine Angabe
@@ -2764,12 +3023,23 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
 18.11.2014
 18.11.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Bestimmung
-Art. 87
 Art. 88
 Art. 89
 Art. 90
@@ -2793,6 +3063,40 @@ Art. 94g
 Art. 94h
 Art. 3
 Art. 42l, Abs. 5
+Art. 16b, Abs. 1
+Art. 16b, Abs. 2
+Art. 16d, Abs. 1
+Art. 16e, Abs. 1
+Art. 16e, Abs. 1, a)
+Art. 16e, Abs. 1, abis)
+Art. 16e, Abs. 1, ater)
+Art. 16e, Abs. 1, bbis)
+Art. 16e, Abs. 1, c)
+Art. 16e, Abs. 1, c), 1.
+Art. 16e, Abs. 1, c), 2.
+Art. 16e, Abs. 1, d)
+Art. 16f
+
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Art. 16f, Abs. 1, d)
+Art. 16g
+Art. 16h
+Art. 16i
+Art. 28, Abs. 1, d)
+Art. 40, Abs. 2, abis)
 
 Änderungstyp
 aufgehoben
@@ -2802,7 +3106,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 geändert
 geändert
 eingefügt
@@ -2818,6 +3121,25 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -2829,7 +3151,6 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
-47–31
 47–79
 47–79
 47–79
@@ -2845,3 +3166,143 @@ nGS-Fundstelle
 47–79
 2015-003
 2015-003
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+
+33
+
+140.1
+Erlassdatum
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+
+Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Bestimmung
+Art. 42e, Abs. 1
+Art. 42g, Abs. 1
+Art. 47, Abs. 2
+Art. 48
+
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Art. 48, Abs. 1
+Art. 50, Abs. 1
+Art. 52, Abs. 1
+Art. 52, Abs. 2
+Art. 52, Abs. 3
+Art. 53, Abs. 2
+Gliederungstitel 3.3.
+Art. 60
+
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+02.02.2016
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Art. 60, Abs. 1
+Art. 61, Abs. 1
+Art. 63, Abs. 1, a)
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 65, Abs. 1, a)
+Art. 65, Abs. 1, d)
+Art. 66, Abs. 3, 1.
+
+34
+
+Änderungstyp
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
+2016-022
