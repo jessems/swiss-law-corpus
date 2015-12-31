@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/4431/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/4436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 1
 
 172.111
@@ -49,12 +49,12 @@ Kommissionsmitglieder am 1. Juni, und es besteht keine Amtsperiode. Rücktritte
 sind spätestens 40 Tage im Voraus auf Ende Mai einzureichen.
 
 1 Mit Revisionen vom 9. Oktober 2001, 24. Juni, 1. Juli 2003, 13. August 2007, 3. Mai 2011, 15. Mai
-2012, 29. Januar 2013 und 18. August 2014.
+2012, 29. Januar 2013, 18. August 2014 und 1. Dezember 2015.
 2 Titel und Ingress abgeändert durch StKB vom 1. Juli 2003. Ingress abgeändert durch StKB vom
 18. August 2014.
 3 Eingefügt (Abs. 5) durch StKB vom 15. Mai 2012 (Inkrafttreten: 1. Juni 2012).
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 
 172.111
 
@@ -110,7 +110,7 @@ Kommissionen:
 2 Ergänzt (Abs. 1) durch StKB vom 9. Oktober 2001 und 13. August 2007. Abgeändert durch StKB
 vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 3
 
 –
@@ -164,34 +164,26 @@ b) für nichtlandwirtschaftliche Grundstücke
 
 Weitere Aufgaben:
 – Geschäftsleitung Versicherungskasse Appenzell Innerrhoden
-Art. 52
+
+1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 3, Lemma 1) durch StKB vom 18. August 2014.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+
+172.111
+
+4
+
+Art. 51
 Gesundheits- und Sozialdepartement
 1
 
 Amtsstellen:
 – Departementssekretariat
-1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 3, Lemma 1) durch StKB vom 18. August 2014.
-2 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1, 3 und 5) durch StKB vom 18. August
-2014.
-
-Gesetzessammlung Appenzell I. Rh. – August 2014
-
-172.111
-
-–
-–
-–
-–
-–
-
-4
-
-Gesundheitsamt
-Interkantonales Labor (extern)
-Kantonsarzt
-Sozialamt
-Sekretariat Kindes- und Erwachsenenschutzbehörde
-
+– Gesundheitsamt
+– Interkantonales Labor (extern)
+– Kantonsarzt
+– Sozialamt
+– Kindes- und Erwachsenenschutzbehörde
 2
 
 Kommissionen:
@@ -214,9 +206,8 @@ Administrativ zugeordnet:
 
 Verbindungsdepartement für
 – Ausgleichskassen
-– Kindes- und Erwachsenenschutzbehörde
 – Lungenliga Appenzell I.Rh.
-Art. 61
+Art. 62
 Justiz-, Polizei- und Militärdepartement
 1
 
@@ -226,18 +217,30 @@ Amtsstellen:
 – Kantonspolizei
 – Verwaltungspolizei
 – Amt für Ausländerfragen
-– Kreiskommando
-– Zivilstandsamt
-– Amt für Zivilschutz
-– Eichamt
-– Gerichtskanzlei
-– Jugendanwaltschaft
-– Staatsanwaltschaft
-1 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 2) und eingefügt (Abs. 4) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März
+1 Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1, 3 und 5) durch StKB vom 18. August
+2014. Abgeändert (Abs. 1, Lemma 6) und aufgehoben (Abs. 5, Lemma 2) durch StKB vom
+1. Dezember 2015 (Inkrafttreten: 1. Januar 2016).
+2 Aufgehoben (Abs. 2) durch StKB vom 1. Juli 2003. Abgeändert durch StKB vom 3. Mai 2011. Abgeändert (Abs. 2) und eingefügt (Abs. 4) durch StKB vom 29. Januar 2013 (Inkrafttreten: 25. März
 2013). Abgeändert (Abs. 1, Lemma 9) durch StKB vom 18. August 2014.
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 5
+
+–
+–
+–
+–
+–
+–
+–
+
+Kreiskommando
+Zivilstandsamt
+Amt für Zivilschutz
+Eichamt
+Gerichtskanzlei
+Jugendanwaltschaft
+Staatsanwaltschaft
 
 2
 
@@ -282,22 +285,26 @@ Kommissionen:
 Weitere Aufgaben:
 – Landwasserversorgung
 – Wildkirchli-Stiftung
-– Naturschutz
-– Bieneninspektorat
-– Sanierung der Wohnverhältnisse im Berggebiet
-
 1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
 
 172.111
 
-Gesetzessammlung Appenzell I. Rh. – August 2014
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
 
 172.111
 
+–
+–
+–
+
 6
 
+Naturschutz
+Bieneninspektorat
+Sanierung der Wohnverhältnisse im Berggebiet
 Art. 81
 Volkswirtschaftsdepartement
+
 1
 
 Das Volkswirtschaftsdepartement wird in folgende Amtsstellen gegliedert:
@@ -335,9 +342,17 @@ Amtsstellen:
 Kommissionen:
 – Schlichtungsstelle für Mietverhältnisse
 – Stiftungsrat "Landammann Dr. Albert Broger"
-Art. 103
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
 1 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011.
 2 Abgeändert (Abs. 1) durch StKB vom 3. Mai 2011. Abgeändert (Abs. 1) durch StKB vom 18. August
 2014.
-3 Abgeändert durch StKB vom 1. Juli 2003.
+
+Gesetzessammlung Appenzell I. Rh. – Dezember 2015
+7
+
+172.111
+
+Art. 101
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+1 Abgeändert durch StKB vom 1. Juli 2003.
