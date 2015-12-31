@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "642.150"
 title: "Regolamento di applicazione della Legge federale sull’imposta federale diretta"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/101981/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/101985/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19817"
 format: "pdf"
 ---
@@ -32,11 +32,12 @@ alla fonte (art. 89 e 101 LIFD)
 Art. 2
 L’Ufficio delle imposte alla fonte esegue annualmente il conteggio dell’imposta
 federale diretta trattenuta alla fonte.
-Commissione federale di condono
-(art. 102 cpv. 4 LIFD)
 Art. 3
-L’Ufficio esazione e condoni rappresenta l’autorità cantonale nella Commissione
-federale di condono.
+
+2
+
+…
+
 Autorità cantonali dell’imposta federale diretta
 (art. 104 LIFD)
 1La Divisione delle contribuzioni è designata quale amministrazione cantonale
@@ -52,28 +53,28 @@ fonte di determinate persone fisiche e giuridiche.
 garanzia e il condono dell’imposta.
 5bisL’Ufficio giuridico della Divisione delle contribuzioni è designato quale autorità competente
 per il riconoscimento di esenzione dall’imposta delle persone giuridiche di cui alle lettere g) e h)
-2
+3
 dell’art. 56 LIFD. Le richieste di esenzione vanno presentate per iscritto.
 6La Camera di diritto tributario del Tribunale di appello è designata quale commissione
 cantonale di ricorso.
 Vigilanza (art. 104a LIFD)
-3
+4
 1Il Controllo cantonale delle finanze è designato quale organo di vigilanza finanziaria
 Art. 4a
 indipendente.
-
+2Il Controllo cantonale delle finanze è competente per la verifica formale della regolarità e della
+legalità della riscossione dell'imposta federale diretta e del versamento della quota spettante
+alla Confederazione.
 1
 
 Ingresso modificato dal R 9.12.2009; in vigore dal 1.1.2009 - BU 2009, 537.
-Cpv. introdotto dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222.
+Art. abrogato dal R 18.11.2015; in vigore dal 1.1.2016 - BU 2015, 581.
 3
+Cpv. introdotto dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222.
+4
 Art. introdotto dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566.
 2
 
-2Il Controllo cantonale delle finanze è competente per la verifica formale della regolarità e della
-
-legalità della riscossione dell'imposta federale diretta e del versamento della quota spettante
-alla Confederazione.
 Rimedi giuridici in materia d’imposta alla fonte
 (art. 139 cpv. 2 LIFD)
 Art. 5
@@ -81,16 +82,16 @@ In caso di vertenze fondate sia sul diritto federale che sul diritto cantonale, 
 applicabile la procedura cantonale in materia di rimedi giuridici dell’imposta alla fonte (art. 212
 LT).
 Rimedi giuridici in materia di riscossione
-4
-(art. 162 e 164 LIFD)
 5
+(art. 162 e 164 LIFD)
+6
 Art. 5a
 Contro i conteggi definitivi in materia di imposta federale diretta di competenza
 dell’autorità cantonale di riscossione, è data facoltà di reclamo alla stessa autorità e di ricorso
 alla Camera di diritto tributario entro i termini stabiliti dagli articoli 206 e 227 LT.
 Rimedi giuridici in materia di condono
 (art. 167 LIFD)
-6
+7
 Art. 5b
 Alle decisioni di condono in materia di imposta federale diretta di competenza
 dell’autorità cantonale di condono, si applicano i rimedi giuridici previsti dall’articolo 246
@@ -124,20 +125,19 @@ I procedimenti per la violazione degli obblighi procedurali (art. 174 LIFD) sono
 pertinenza delle autorità di tassazione e degli altri uffici competenti per materia; i procedimenti
 per la sottrazione d’imposta (art. 175-180 LIFD) sono di competenza dell’Ufficio delle procedure
 speciali.
-
-4
-
-Nota marginale modificata dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222.
-Art. modificato dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222; precedente modifica: BU
-2009, 537.
-6
-Art. introdotto dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222.
-5
-
 Abrogazioni
 Art. 11
 È abrogato il Decreto esecutivo istituente gli organi di tassazione, di istanza
 cantonale di ricorso e di riscossione dell’imposta federale diretta del 26 gennaio 1983.
+5
+
+Nota marginale modificata dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222.
+Art. modificato dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222; precedente modifica: BU
+2009, 537.
+7
+Art. introdotto dal R 6.5.2015; in vigore dal 1.1.2015 - BU 2015, 222.
+6
+
 Entrata in vigore
 Art. 12
 Questo Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
