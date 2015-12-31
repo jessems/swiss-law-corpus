@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "732.1.21"
-title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2015"
+title: "Verordnung über den Ansatz der Prämien und der Zuschlagsprämien der Gebäudeversicherung für 2016"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/22616/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/22617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5157"
 format: "pdf"
 ---
 
 732.1.21
 Ordonnance
-du 10 décembre 2014
+du 30 novembre 2015
 
 fixant le taux des primes, des surprimes et des
-contributions de l’assurance des bâtiments pour 2015
+contributions de l’assurance des bâtiments pour 2016
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 45 et suivants de la loi du 6 mai 1965 sur l’assurance des
@@ -32,33 +32,32 @@ L’article 46 dispose que les bâtiments sont répartis en trois classes
 d’assurance, selon les risques d’incendie que leur fait courir la nature des
 matériaux utilisés.
 L’article 47 prescrit que le propriétaire d’un bâtiment paie une surprime
-ainsi qu’une contribution pour les risques spéciaux. Les risques spéciaux et
-les primes y relatives ont fait l’objet de la classification approuvée et mise
-en vigueur par le Conseil d’Etat en 1971.
-Aucun changement concernant le taux des primes n’est envisagé pour 2015.
-Ainsi, les taux des primes et des contributions appliqués en 2014 restent les
-mêmes pour 2015, soit :
+ainsi qu’une contribution pour les risques spéciaux ; ceux-ci ont fait l’objet
+de la classification approuvée par le Conseil d’Etat et mise en vigueur en
+1971.
+Aucun changement concernant le taux des primes n’est envisagé pour 2016.
+Ainsi, les taux des primes et des contributions appliqués en 2015 restent les
+mêmes pour 2016, soit :
 a) pour les bâtiments de la classe 1 (incombustibles)
 b) pour les bâtiments de la classe 2 (mixtes)
 c) pour les bâtiments de la classe 3 (combustibles)
 
-2014
-
 2015
 
-0,42 ‰
-0,52 ‰
-0,62 ‰
+2016
 
 0,42 ‰
 0,52 ‰
 0,62 ‰
 
+0,42 ‰
+0,52 ‰
+0,62 ‰
 1
 
 732.1.21
 Le conseil d’administration de l’ECAB propose en outre de maintenir, pour
-2015, les taux des surprimes pour risques spéciaux fixés par l’arrêté du
+2016, les taux des surprimes pour risques spéciaux fixés par l’arrêté du
 Conseil d’Etat du 19 octobre 1971 et de fixer la prime et la contribution
 minimales à 10 francs, montant comprenant la prime, la contribution pour
 la prévention, les frais de gestion de la police et le timbre fédéral.
@@ -68,7 +67,7 @@ Arrête :
 Art. 1
 Les taux de la prime d’assurance des bâtiments et de la contribution pour la
 prévention contre l’incendie et les autres dommages sont fixés comme il
-suit pour 2015 :
+suit pour 2016 :
 a) pour les bâtiments de la classe 1 (incombustibles)
 0,42 ‰
 b) pour les bâtiments de la classe 2 (mixtes)
@@ -84,8 +83,8 @@ La prime et la contribution minimales sont fixées à 10 francs, y compris les
 frais de gestion de la police et le timbre fédéral.
 Art. 4
 La perception des primes, des surprimes et des contributions aura lieu du
-1er janvier au 31 mars 2015.
+1er janvier au 31 mars 2016.
 Art. 5
-Cette ordonnance entre en vigueur le 1er janvier 2015.
+Cette ordonnance entre en vigueur le 1er janvier 2016.
 
 2
