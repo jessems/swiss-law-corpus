@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/2823/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.410/versions/3644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des
 
 (Ferien- und Urlaubsverordnung)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2014)
+Vom 6. Juli 2004 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -195,9 +195,9 @@ beschliesst:
 
 <sup>3</sup> Vor Gewährung eines unbezahlten Urlaubes, der länger als einen Monat dauert, ist die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter über die pensionskassenrechtlichen und sozialversicherungsrechtlichen Folgen aufzuklären. Diese Aufklärung ist in die schriftliche Bewilligung aufzunehmen.
 
-<sup>4</sup> Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des Arbeitgebers weiterhin von diesem übernommen, wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits bezogenen unbezahlten Urlaubstage angerechnet werden. Die Mitarbeiterin bzw. der Mitarbeiter hat jeweils den gemäss Pensionskassengesetz zu entrichtenden Arbeitnehmerbeitrag zu bezahlen. \*
+<sup>4</sup> Bei unbezahltem Urlaub bis zu 30 Tagen Dauer wird der Pensionskassenbeitrag des Arbeitgebers weiterhin von diesem übernommen, wobei die in den letzten 12 Monaten vor Urlaubsbeginn bereits bezogenen unbezahlten Urlaubstage angerechnet werden. Der Pensionskassenbeitrag der Arbeitnehmenden ist durch diese zu übernehmen. \*
 
-<sup>5</sup> Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw. dem Mitarbeiter bezüglich der Pensionskassenversicherung das Wahlrecht zu, entweder die Vollversicherung unter Übernahme sowohl der Arbeitnehmer- als auch der Arbeitgeberbeiträge für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen oder aber nur eine Risikoversicherung für Tod und Invalidität abzuschliessen unter Übernahme des Risikobeitrags für die gesamte Dauer des unbezahlten Urlaubs. \*
+<sup>5</sup> Dauert der Urlaub länger als 30 Tage, so steht der Mitarbeiterin bzw. dem Mitarbeiter bezüglich der Pensionskassenversicherung das Wahlrecht zu, für die Dauer des unbezahlten Urlaubs bzw. im Maximum für 12 Monate entweder die Vollversicherung unter Übernahme sowohl der Beiträge der Arbeitnehmenden als auch des Arbeitgebers für die Dauer des gesamten unbezahlten Urlaubs weiterzuführen oder aber nur eine Risikoversicherung für Tod und Invalidität unter Übernahme des Risikobeitrags abzuschliessen. Die Weiterversicherung setzt voraus, dass die Mitarbeiterin oder der Mitarbeiter bei der Schweizerischen Unfallversicherungsanstalt (SUVA) für die Dauer des unbezahlten Urlaubs, im Maximum aber für 180 Tage, eine Abredeversicherung abgeschlossen hat. \*
 
 <sup>6</sup> Unbezahlter Urlaub kann erst bewilligt werden, wenn vorgängig allfällige Ferienrestanzen bezogen und Überstundenguthaben kompensiert worden sind. \*
 
@@ -261,6 +261,8 @@ KB 10.07.2004
 | 05.07.2011 | 10.07.2011 | § 20a | eingefügt | - |
 | 05.07.2011 | 10.07.2011 | § 20b | eingefügt | - |
 | 14.01.2014 | 01.01.2014 | § 18 Abs. 1, lit. 3. | geändert | - |
+| 22.12.2015 | 01.01.2016 | § 20 Abs. 4 | geändert | KB 30.12.2015 |
+| 22.12.2015 | 01.01.2016 | § 20 Abs. 5 | geändert | KB 30.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -280,7 +282,9 @@ KB 10.07.2004
 | § 18 Abs. 3 | 05.07.2011 | 10.07.2011 | eingefügt | - |
 | § 18a | 02.06.2009 | 07.06.2009 | eingefügt | - |
 | § 20 Abs. 4 | 02.09.2008 | 01.01.2008 | eingefügt | - |
+| § 20 Abs. 4 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 | § 20 Abs. 5 | 02.09.2008 | 01.01.2008 | eingefügt | - |
+| § 20 Abs. 5 | 22.12.2015 | 01.01.2016 | geändert | KB 30.12.2015 |
 | § 20 Abs. 6 | 05.07.2011 | 10.07.2011 | eingefügt | - |
 | § 20a | 05.07.2011 | 10.07.2011 | eingefügt | - |
 | § 20b | 05.07.2011 | 10.07.2011 | eingefügt | - |
