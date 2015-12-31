@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "612.3"
 title: "Verordnung über die Verwendung der kantonalen Sportfondsgelder"
 lang: "de"
-version: "2012-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/612.3/versions/804/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/612.3/versions/1008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2066"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der kantonalen Sportfondsgelder \*
 
 (Sportfondsverordnung)
 
-vom 28.06.1994 (Stand 01.08.2012)
+vom 28.06.1994 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -44,7 +44,7 @@ verordnet:
 
 <sup>3</sup> Beiträge für Bauprojekte werden provisorisch bewilligt. Die Auszahlung erfolgt nach Fertigstellung und Einreichung der mit den Belegen versehenen Bauabrechnungen. \*
 
-<sup>4</sup> Das Departement Bildung stellt auf Empfehlung der kantonalen Sportkommission dem Regierungsrat mindestens einmal pro Jahr Antrag über die Verwendung der Sportfondsgelder. \*
+<sup>4</sup> Das Departement Bildung und Kultur stellt auf Empfehlung der kantonalen Sportkommission dem Regierungsrat mindestens einmal pro Jahr Antrag über die Verwendung der Sportfondsgelder. \*
 
 ###### Art. 3 Beiträge an Sportanlagen
 
@@ -85,11 +85,11 @@ verordnet:
 
 ###### Art. 5c \* Entscheidbefugnisse
 
-<sup>1</sup> Über einmalige Beiträge bis Fr. 5'000.– entscheidet das Departement Bildung.
+<sup>1</sup> Über einmalige Beiträge bis Fr. 5'000.– entscheidet das Departement Bildung und Kultur. \*
 
 ###### Art. 6 Kantonale Sportkommission
 
-<sup>1</sup> Die kantonale Sportkommission ist beratendes Organ des Regierungsrates und des Departements Bildung in allgemeinen Fragen des Sports und beim Vollzug dieser Verordnung. Sie setzt sich aus mindestens fünf Mitgliedern zusammen. Wahlbehörde ist der Regierungsrat.
+<sup>1</sup> Die kantonale Sportkommission ist beratendes Organ des Regierungsrates und des Departements Bildung und Kultur in allgemeinen Fragen des Sports und beim Vollzug dieser Verordnung. Sie setzt sich aus mindestens fünf Mitgliedern zusammen. Wahlbehörde ist der Regierungsrat. \*
 
 ###### Art. 7 Allgemeine Bestimmungen
 
@@ -156,6 +156,9 @@ Lf. Nr. / Abl. 496
 | 26.06.2012 | 01.08.2012 | Art. 7 Abs. 1 | geändert | 1227 / 2012, S. 860 |
 | 26.06.2012 | 01.08.2012 | Art. 7 Abs. 4 | geändert | 1227 / 2012, S. 860 |
 | 26.06.2012 | 01.08.2012 | Art. 7 Abs. 5 | aufgehoben | 1227 / 2012, S. 860 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5c Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -181,6 +184,7 @@ Lf. Nr. / Abl. 496
 | Art. 2 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 2 Abs. 3 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 2 Abs. 4 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
+| Art. 2 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 4 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 5 Abs. 1 | 16.11.2004 | 16.11.2004 | geändert | 882 / 2004, S. 963 |
 | Art. 5 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
@@ -195,6 +199,8 @@ Lf. Nr. / Abl. 496
 | Art. 5a | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
 | Art. 5b | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
 | Art. 5c | 26.06.2012 | 01.08.2012 | eingefügt | 1227 / 2012, S. 860 |
+| Art. 5c Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 Abs. 1 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 7 Abs. 4 | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 7 Abs. 5 | 26.06.2012 | 01.08.2012 | aufgehoben | 1227 / 2012, S. 860 |
