@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/77827/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/77829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-Vom 21. August 1959 (Stand 1. April 2015)
+Vom 21. August 1959 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 4. April 1954 1)
@@ -95,6 +95,13 @@ Wenn sich mehrere Notare zur gemeinsamen Führung eines Büros verständigen, so
 auszuüben.
 2
 Jeder Teilhaber hat seine Aktensammlung sowie die vorgeschriebenen Register gesondert zu führen.
+§ 7bis*
+
+VIII. Mitbenutzung der Büroinfrastruktur einer Anwalts-Kapitalgesellschaft
+1
+Der Notar kann die Büroinfrastruktur einer Anwalts-Kapitalgesellschaft,
+bei der er als Anwalt angestellt ist, mitbenutzen, wenn die unabhängige
+und weisungsungebundene Berufsausübung als Notar gewährleistet ist.
 § 8*
 
 …
@@ -116,10 +123,6 @@ des Notariates nach § 3 unvereinbare Beamtung oder Anstellung bekleidet.
 2
 Die Betreibungs- und Konkursämter haben der Staatskanzlei Meldung zu
 erstatten, wenn Verlustscheine gegen Notare ausgestellt werden.
-3
-Fällt der Grund des Entzuges nachträglich weg, so kann der Notar beim
-Regierungsrat um Aufhebung der getroffenen Massnahme nachsuchen.
-
 1)
 2)
 
@@ -129,6 +132,10 @@ Im ganzen Erlass neue Zuständigkeit vom 28. September 2010.
 SR 131.0.
 
 129.11
+3
+
+Fällt der Grund des Entzuges nachträglich weg, so kann der Notar beim
+Regierungsrat um Aufhebung der getroffenen Massnahme nachsuchen.
 § 10
 X. Ende der Berufsausübung, Aufbewahrung der Akten
 1
@@ -146,6 +153,8 @@ wenn er verstorben ist; in diesem Falle sind die Erben zur Einsendung verpflicht
 Sofern die Praxis von einem andern Notar übernommen wird, kann die
 Staatskanzlei die Urkunden, Protokolle und Register dem die Praxis übernehmenden Notar gegen Empfangsbestätigung überlassen. Dieser haftet
 für die Aufbewahrung.
+3
+Die Staatskanzlei kann alte Urkunden, Protokolle und Register zur Aufbewahrung einverlangen.*
 
 2. Allgemeine Berufspflichten des Notars
 § 11
@@ -176,16 +185,16 @@ Berechnung;
 c)
 in Sachen von Kollektiv- und Kommanditgesellschaften, an denen er
 beteiligt ist;
-d)
-in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher Vertreter oder Bevollmächtigter er allein oder mit Dritten zusammen ist.
-2
-Für Zeugen gelten entsprechend die gleichen Ausstandsbestimmungen.
 
 3
 
 129.11
-3
+d)
 
+in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher Vertreter oder Bevollmächtigter er allein oder mit Dritten zusammen ist.
+2
+Für Zeugen gelten entsprechend die gleichen Ausstandsbestimmungen.
+3
 Bei freiwilligen Versteigerungen beziehen sich die Ausstandsbestimmungen nur auf das Verhältnis zwischen dem Notar und dem Versteigerer (§ 8
 EG ZGB).
 4
@@ -232,16 +241,15 @@ Mitwirkender ist zu prüfen.
 1
 Die Güterrechtsverhältnisse sind, sofern sie für eine rechtliche Erklärung
 von Belang sind, zu beachten.
-§ 20
-5. Genehmigungspflichtige Rechtsgeschäfte
-1
-Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung einer Behörde bedarf.
 
 4
 
 129.11
+§ 20
+5. Genehmigungspflichtige Rechtsgeschäfte
+1
+Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung einer Behörde bedarf.
 2
-
 Die erforderliche Zustimmung ist durch den Notar einzuholen; ausnahmsweise kann diese Aufgabe den Parteien übertragen werden.
 3
 Muss eine öffentliche Urkunde oder eine Ausfertigung davon vor der Beibringung der Zustimmungserklärung herausgegeben werden, so ist ihr
@@ -285,11 +293,14 @@ bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschl
 Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten bzw. in eingetragener Partnerschaft lebenden Personen den
 angestammten Namen oder den Namen, den sie vor der Heirat bzw.
 vor der Eintragung der Partnerschaft trugen;
-b)* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
-Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 5
 
 129.11
+b)*
+
+bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
+Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
+
 § 26
 
 IV. Beschaffenheit der Urkunde
@@ -324,7 +335,7 @@ Notars nicht genügt, die Unterschrift aller mitwirkenden Personen zu tragen.*
 2
 Vor der Unterzeichnung ist die Urkunde den Beteiligten vorzulesen oder
 von ihnen selbst durchzulesen. Sie haben die Urkunde zu unterzeichnen
-und zu erklären, dass der Inhalt ihrem Willen entspreche.*
+und zu erklären, dass der Inhalt ihrem Willen entspreche. Mehrseitige Ur kunden sind von den Beteiligten zu paraphieren.*
 3
 Haben mehrere Personen eine Urkunde zu unterzeichnen, so muss die
 Unterzeichnung nicht gleichzeitig erfolgen. Solange nicht alle unterschrieben haben, ist jede Unterschrift widerruflich (§ 15 EG ZGB).
@@ -333,6 +344,10 @@ Unterzeichnung nicht gleichzeitig erfolgen. Solange nicht alle unterschrieben ha
 Kann ein Beteiligter nicht unterzeichnen, so hat er sein Handzeichen beizusetzen.
 2
 Ist er auch dazu nicht imstande, so ist dies vom Notar festzuhalten.*
+
+6
+
+129.11
 § 32
 5. Mitwirkung Tauber
 1
@@ -343,11 +358,7 @@ Inhalt der Urkunde durch ihre Unterschrift zu bezeugen.
 Ist sie nicht imstande, die Urkunde selbst zu lesen, so ist sie ihr durch
 einen Sachverständigen deutlich zur Kenntnis zu bringen, worauf sie sowohl diesen Umstand als auch die Zustimmung zum Inhalt der Urkunde
 durch ihre Unterschrift zu bezeugen hat.
-6
-
-129.11
 3
-
 Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er
 den Inhalt der Urkunde der betreffenden Partei gewissenhaft zur Kenntnis
 gebracht habe und dass er von ihr verstanden worden sei.
@@ -391,6 +402,10 @@ sie persönlich als die seine bezeichnet oder wenn sonstwie die Echtheit
 ausser Zweifel steht (§ 29 EG ZGB).
 2
 Dies gilt auch für die Beglaubigung eines Handzeichens.
+
+7
+
+129.11
 § 37bis* 2. Eidesstattliche Erklärungen
 1
 Die Beglaubigung einer eidesstattlichen Erklärung darf nur erfolgen,
@@ -402,13 +417,15 @@ Auf Erklärungen in einer dem Notar nicht bekannten Sprache ist § 24 dieser Ver
 1
 Die Beglaubigung einer Abschrift, einer Fotokopie oder Lichtpause und
 dergleichen besteht in der Erklärung, dass sie mit dem Original übereinstimme.
-
-7
-
-129.11
 2
-
 Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalur kunde eingesehen und verglichen hat (§ 29 EG ZGB).
+§ 38bis* 3bis. Elektronische Beglaubigung
+1
+Der Notar kann die Übereinstimmung der von ihm erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit
+von Unterschriften elektronisch beglaubigen, wenn er im Schweizerischen
+Register der Urkundspersonen eingetragen ist.
+2
+Das Verfahren und die technischen Vorgaben richten sich nach Bundesrecht.
 § 39
 4. Ausstand
 1
@@ -438,6 +455,10 @@ IV. Beurkundung von Vereinsbeschlüssen
 1
 Zur Beurkundung von Vereinsbeschlüssen hat der Notar an der Versammlung persönlich anwesend zu sein und ein Protokoll über die gefassten Beschlüsse zu führen. Dieses hat sich zu beziehen auf Ort und Zeit der Versammlung sowie auf das Zustandekommen jedes einzelnen Beschlusses.
 Auf Verlangen der Antragsteller müssen auch gefallene Anträge ausdrücklich im Protokoll erwähnt werden. Das Protokoll ist durch den Vorsitzenden und den Schriftführer der Versammlung sowie durch den Notar zu unterzeichnen.
+
+8
+
+129.11
 § 43
 V. Beurkundung von Bürgschaften
 1
@@ -454,11 +475,7 @@ Der Notar ist unter Vorbehalt von Artikel 1040 des Bundesgesetzes über
 das Obligationenrecht und § 348 des Gesetzes über die Einführung des
 Schweizerischen Zivilgesetzbuches verpflichtet, die Originalurkunden geordnet aufzubewahren. Die Urkunden sind mit einer Nummer und mit Seitenzahlen zu versehen und in angemessenen Zeiträumen zu Protokollbänden zusammenzufassen. Die Vorschriften über das Handelsregister bleiben
 vorbehalten (§ 18 EG ZGB).
-8
-
-129.11
 2
-
 Werden die Belege (Vollmachten, Zustimmungs-Erklärungen usw.) nicht
 der Originalurkunde einverleibt, so sind sie mit der Nummer der Originalurkunde zu versehen und ordnungsgemäss aufzubewahren. Sie sind in
 angemessenen Zeiträumen einbinden zu lassen (§ 18 EG ZGB).
@@ -484,7 +501,12 @@ Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Zivilstandsa
 zukommen zu lassen, dass ein Vorsorgeauftrag errichtet wurde. Der Notar
 hat bei Eintritt des Vorsorgefalls der Erwachsenenschutzbehörde auf deren
 Verlangen eine beglaubigte Kopie zu übergeben.
+
+9
+
+129.11
 2
+
 Der Auftraggeber hat jederzeit das Recht, die Originalurkunde über den
 Vorsorgeauftrag vom Notar gegen Quittung heraus zu verlangen. In diesem Falle ist die Empfangsbestätigung anstelle der Originalurkunde zu versorgen. Dadurch wird der Notar von der Pflicht entbunden, bei Eintritt des
 Vorsorgefalls eine Kopie der Urkunde der Erwachsenenschutzbehörde auszuhändigen.
@@ -502,17 +524,8 @@ II. Einsichtnahme
 1
 Wer ein berechtigtes Interesse glaubhaft macht, kann beim Notar die Originalurkunde einsehen, soweit sie nicht ihrer Natur und Zweckbestimmung
 nach geheimzuhalten ist.
-1)
-
-SR 220.
-
-9
-
-129.11
 2
-
 …*
-
 § 48
 III. Herausgabe
 1
@@ -520,13 +533,20 @@ Originalurkunden dürfen nur gestützt auf ein Urteil oder auf eine richter lich
 2
 Vorbehalten bleibt § 45 Absatz 2 dieser Verordnung.
 § 49
+
 IV. Ausfertigung
+1. Allgemeines*
 1
 Jede Vertragspartei und alle berechtigten Interessenten können vom Notar beglaubigte Abschriften oder Auszüge verlangen.
 2
 Auf der Originalurkunde ist nebst dem Zeitpunkt der Ablieferung zu vermerken, für wen die Ausfertigung errichtet wurde.
 3
 …*
+§ 49bis* 2. Elektronische Ausfertigung
+1
+Der Notar kann elektronische Ausfertigungen der von ihm errichteten öffentlichen Urkunden erstellen, wenn er im schweizerischen Register der Urkundspersonen eingetragen ist.
+2
+Das Verfahren und die technischen Vorgaben richten sich nach Bundesrecht.
 § 50
 
 V. Registrierung
@@ -535,7 +555,16 @@ V. Registrierung
 Der Notar hat alle Originalurkunden, die von ihm nach dieser Verordnung
 geordnet aufbewahrt werden müssen, sofort nach der Errichtung in ein
 Register einzutragen.
+
+1)
+
+10
+
+SR 220.
+
+129.11
 2
+
 Das Register muss enthalten:
 a)
 die Ordnungsnummer des Geschäftes in chronologischer Reihenfolge;
@@ -555,7 +584,7 @@ a) Kontrolle der Verfügungen von Todes wegen*
 1
 Die öffentlich beurkundeten Verfügungen von Todes wegen sind besonders zu nummerieren und in die Kontrolle der Verfügungen von Todes wegen einzutragen.
 2
-Die Testamentskontrolle muss enthalten:
+Die Kontrolle der Verfügungen von Todes wegen muss enthalten:*
 a)
 Ordnungsnummer;
 b)
@@ -573,11 +602,7 @@ Vermerk über Einband des Originals.
 § 51bis* abis) Kontrolle der Vorsorgeaufträge
 1
 Die öffentlich beurkundeten Vorsorgeaufträge sind besonders zu nummerieren und in die Kontrolle der Vorsorgeaufträge einzutragen.
-10
-
-129.11
 2
-
 Die Kontrolle der Vorsorgeaufträge muss enthalten:
 a)
 Ordnungsnummer;
@@ -608,6 +633,9 @@ d)
 sämtliche Bürgen, wobei anzugeben ist, wessen Bürgschaftserklärung beurkundet wurde;
 e)
 Schuld- oder Kreditsumme und Höchsthaftung;
+11
+
+129.11
 f)*
 Zustimmung des Ehegatten oder des eingetragenen Partners.
 3
@@ -641,16 +669,7 @@ den vollen Ersatz der gehabten Auslagen zu verlangen. Er kann vor Ausübung des 
 2
 Die Höhe der vom Notar zu beziehenden Gebühren wird durch einen vom
 Regierungsrat zu genehmigenden Gebührentarif bestimmt. 1)
-1)
-
-Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
-ZGB.
-
-11
-
-129.11
 3
-
 Für Bemühungen, die im Gebührentarif nicht vorgesehen sind, berechnet
 der Notar eine Entschädigung, wobei der Arbeitsaufwand, die Bedeutung
 der Urkunde und die ökonomische Lage des Klienten berücksichtigt werden können.
@@ -672,7 +691,17 @@ I. Zivilrechtliche Verantwortlichkeit
 1
 Der Notar steht für die Richtigkeit der von ihm bezeugten Tatsachen und
 für die Beobachtung der gesetzlichen Formen unter der gleichen zivilrechtlichen Verantwortlichkeit wie die Beamten und Angestellten des Staates.
+
+1)
+
+12
+
+Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
+ZGB.
+
+129.11
 2
+
 Für den Schaden, den ein nicht im Staatsdienst stehender Notar verursacht, haftet der Staat nicht (§ 9 EG ZGB).
 § 60
 II. Disziplinarische Verantwortlichkeit
@@ -680,18 +709,32 @@ II. Disziplinarische Verantwortlichkeit
 Verletzt ein Notar die ihm obliegenden Pflichten oder verstösst er gegen
 die Würde, die Ehre und das Vertrauen, die für die Ausübung des Notariats
 unerlässlich sind, so ergreift der Regierungsrat auf Antrag eines Beteiligten
-oder von Amtes wegen disziplinarische Massnahmen.
+oder von Amtes wegen disziplinarische Massnahmen. Nötigenfalls kann die
+Berufsbewilligung vorsorglich entzogen werden.*
 2
 Je nach Art und Schwere des Falles können folgende Disziplinarmittel zur
 Anwendung gebracht werden:
 a)
 Verweis;
-b)
-Busse bis 1000 Franken;
+b)* Busse bis 20'000 Franken;
 c)
 Einstellung im Beruf bis zu einem Jahr;
 d)
 Entzug der Berufsbewilligung.
+3
+Mehrere Disziplinarmittel können miteinander verbunden werden.*
+§ 60bis* Verjährung
+1
+Die disziplinarische Verfolgung des Notars verjährt fünf Jahre nach der
+Pflichtverletzung.
+2
+Die Verjährung wird durch jede Untersuchungs- oder Verfahrenshandlung
+unterbrochen.
+3
+Die disziplinarische Verfolgung ist in jedem Fall verjährt, wenn die
+massgebende Verjährungsfrist um die Hälfte überschritten ist.
+4
+Stellt die Pflichtverletzung ein strafbares Verhalten dar, gilt die vom Strafrecht vorgesehene längere Verjährungsfrist. Absätze 2 und 3 sind anwendbar.
 § 61* III. Sicherheit
 1
 Als Sicherheitsleistung muss der Notar eine Haftpflichtversicherung zur
@@ -700,8 +743,7 @@ Deckung von Schäden aus der Berufsausübung abschliessen.
 Die Haftpflichtversicherung muss folgenden Anforderungen genügen:
 a)
 Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinrichtung;
-b)*
-die Versicherungssumme beträgt mindestens 1 Million Franken pro
+b)* die Versicherungssumme beträgt mindestens 1 Million Franken pro
 Schadenereignis oder mindestens 2 Millionen Franken pro Jahr; sind
 mehrere Notare gemeinsam versichert (Kanzleiversicherung),
 beträgt die Versicherungssumme pro Jahr mindestens 2 Millionen
@@ -711,17 +753,18 @@ pro Jahr mindestens 10 Millionen Franken;
 c)
 ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann
 vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
-12
-
-129.11
 d)
-e)
-§ 62*
-
 der Versicherungsschutz besteht für Schäden, die während der Dauer der Berufsausübung verursacht werden, auch wenn sie erst nach
 deren Beendigung bekannt und angemeldet werden;
+e)
 der Versicherer verpflichtet sich, das Aussetzen oder Aufhören des
 Versicherungsschutzes der Staatskanzlei mitzuteilen.
+
+13
+
+129.11
+§ 62*
+
 …
 
 8. Aufsicht
@@ -754,6 +797,11 @@ IV. Kompetenzen der Staatskanzlei
 1. Allgemeines
 1
 Der Staatskanzlei obliegt die Vorbereitung aller das Notariat betreffenden Geschäfte. Die Staatskanzlei stellt an den Regierungsrat die erforderlichen Anträge.
+§ 66bis* 1bis. Führung des schweizerischen Registers der Urkundspersonen
+1
+Die Staatskanzlei trägt die Notare und die weiteren Urkundspersonen auf
+Gesuch hin in das schweizerische Register der Urkundspersonen ein und
+nimmt die erforderlichen Mutationen vor.
 § 67* 2. Aufsichtsführung
 1
 Die Staatskanzlei hat in allen ihr zur Kenntnis gelangenden Fällen, in denen gegen einen Notar administrativ oder disziplinarisch vorgegangen
@@ -769,7 +817,7 @@ erstrecken.
 Der Notar ist über den Zeitpunkt der Inspektion zu orientieren.
 3
 Die Inspektionskosten gehen zulasten des Staates.
-13
+14
 
 129.11
 § 69
@@ -807,7 +855,7 @@ Diese Verordnung tritt nach der Genehmigung der Kompetenz-Delegation durch den K
 Kompetenzdelegationen vom Kantonsrat am 27. Oktober 1959 genehmigt.
 Inkrafttreten am 6. November 1959.
 
-14
+15
 
 129.11
 * Änderungstabelle - Nach Beschluss
@@ -931,14 +979,40 @@ Element
 25.09.2012
 20.10.2014
 28.10.2014
+19.10.2015
+19.10.2015
+19.10.2015
+19.10.2015
+19.10.2015
 
 01.01.2013
 01.04.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 § 51bis
 § 25 Abs. 2, a)
 § 61 Abs. 2, b)
+§ 7bis
+§ 10 Abs. 3
+§ 30 Abs. 2
+§ 38bis
+§ 49
+
+19.10.2015
+19.10.2015
+
+01.01.2016
+01.01.2016
+
+§ 49bis
+§ 51 Abs. 2
+
+16
 
 Änderung
 eingefügt
@@ -982,6 +1056,14 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 3
@@ -993,8 +1075,51 @@ GS 2012, 69
 GS 2012, 69
 GS 2014, 45
 GS 2014, 48
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
 
-15
+129.11
+Beschluss
+19.10.2015
+19.10.2015
+19.10.2015
+19.10.2015
+19.10.2015
+
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+§ 60 Abs. 1
+§ 60 Abs. 2, b)
+§ 60 Abs. 3
+§ 60bis
+§ 66bis
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+
+17
 
 129.11
 * Änderungstabelle - Nach Artikel
@@ -1003,8 +1128,10 @@ Element
 § 4 Abs. 2, g)
 § 4 Abs. 3
 § 4bis
+§ 7bis
 §8
 § 9 Abs. 1, a)
+§ 10 Abs. 3
 § 13
 § 13 Abs. 1, b)
 § 14 Abs. 3
@@ -1019,24 +1146,26 @@ Element
 § 30
 § 30 Abs. 1
 § 30 Abs. 2
+§ 30 Abs. 2
 § 31
 § 31 Abs. 2
 § 35 Abs. 2
 § 37bis
+§ 38bis
 § 39 Abs. 1, b)
 § 45bis
 § 47 Abs. 2
-§ 49 Abs. 3
-§ 51
-§ 51
+§ 49
 
 Beschluss
 27.11.1979
 25.09.2012
 09.11.2010
 25.09.2012
+19.10.2015
 09.11.2010
 09.11.2010
+19.10.2015
 27.11.1979
 23.10.2006
 09.11.2010
@@ -1051,24 +1180,26 @@ Beschluss
 27.11.1979
 09.11.2010
 09.11.2010
+19.10.2015
 27.11.1979
 09.11.2010
 09.11.2010
 31.01.1964
+19.10.2015
 23.10.2006
 25.09.2012
 09.11.2010
-09.11.2010
-09.11.2010
-25.09.2012
+19.10.2015
 
 Inkrafttreten
 01.01.1980
 01.01.2013
 01.02.2011
 01.01.2013
+01.01.2016
 01.02.2011
 01.02.2011
+01.01.2016
 01.01.1980
 01.01.2007
 01.02.2011
@@ -1083,59 +1214,79 @@ Inkrafttreten
 01.01.1980
 01.02.2011
 01.02.2011
+01.01.2016
 01.01.1980
 01.02.2011
 01.02.2011
 keine Angabe
+01.01.2016
 01.01.2007
 01.01.2013
 01.02.2011
+01.01.2016
+
+§ 49 Abs. 3
+§ 49bis
+§ 51
+§ 51
+
+09.11.2010
+19.10.2015
+09.11.2010
+25.09.2012
+
 01.02.2011
+01.01.2016
 01.02.2011
 01.01.2013
 
+§ 51 Abs. 2
 § 51bis
 § 52 Abs. 2, f)
 § 56
 § 57
 § 58
+§ 60 Abs. 1
+§ 60 Abs. 2, b)
+§ 60 Abs. 3
+§ 60bis
 § 61
-§ 61 Abs. 2, b)
-§ 62
-§ 67
-§ 71
 
+19.10.2015
 25.09.2012
 23.10.2006
 11.09.1966
 11.09.1966
 11.09.1966
-12.02.1991
-28.10.2014
-12.02.1991
-28.09.2010
+19.10.2015
+19.10.2015
+19.10.2015
+19.10.2015
 12.02.1991
 
+01.01.2016
 01.01.2013
 01.01.2007
 01.01.1967
 01.01.1967
 01.01.1967
-01.05.1991
-01.01.2015
-01.05.1991
-01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.05.1991
 
-16
+18
 
 Änderung
 geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 aufgehoben
 geändert
+eingefügt
 totalrevidiert
 geändert
 eingefügt
@@ -1150,36 +1301,88 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 aufgehoben
+Sachüberschrift
+geändert
 aufgehoben
+eingefügt
 totalrevidiert
 Sachüberschrift
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
-totalrevidiert
 geändert
-aufgehoben
-totalrevidiert
+geändert
+eingefügt
+eingefügt
 totalrevidiert
 
 GS Fundstelle
 GS 2012, 69
 GS 2012, 69
+GS 2015, 49
+GS 2015, 49
 GS 2012, 3
 GS 2014, 45
 GS 2012, 3
+GS 2015, 49
+GS 2015, 49
 GS 2012, 69
+GS 2015, 49
+GS 2015, 49
 GS 2012, 69
+GS 2015, 49
 GS 2012, 69
-GS 2014, 48
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
+GS 2015, 49
 -
+
+129.11
+Element
+§ 61 Abs. 2, b)
+§ 62
+§ 66bis
+§ 67
+§ 71
+
+Beschluss
+28.10.2014
+12.02.1991
+19.10.2015
+28.09.2010
+12.02.1991
+
+Inkrafttreten
+01.01.2015
+01.05.1991
+01.01.2016
+01.01.2011
+01.05.1991
+
+Änderung
+geändert
+aufgehoben
+eingefügt
+totalrevidiert
+totalrevidiert
+
+GS Fundstelle
+GS 2014, 48
+GS 2015, 49
+-
+
+19
