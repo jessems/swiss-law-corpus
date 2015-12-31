@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20150301-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° marzo 2015)
+del 17 febbraio 2010 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -134,7 +134,7 @@ principi:
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Organizzazione del DFF. O
 
@@ -432,17 +432,14 @@ e.
 
 rappresenta la Confederazione nella riscossione di pretese contestate e la difesa da pretese patrimoniali ingiustificate;
 
-f.
-
-coordina la gestione dei rischi e delle assicurazioni della Confederazione;
-
+f.23 coordina la gestione dei rischi ed è competente per la gestione assicurativa
+centralizzata nella Confederazione;
 g.
-
-cura le relazioni della Confederazione con la BNS per quanto non sia di
-competenza della SFI.
 
 Art. 9
 
+cura le relazioni della Confederazione con la BNS per quanto non sia di
+competenza della SFI.
 Disposizioni particolari
 
 1 L’AFF adempie i seguenti compiti particolari:
@@ -462,12 +459,13 @@ allestisce la statistica finanziaria delle amministrazioni pubbliche;
 
 d.
 
-gestisce il «Centro Prestazioni di servizi Finanze» del DFF.
+gestisce il «Centro Prestazioni di servizi Finanze» del DFF;
 
+e.24 autorizza a nome del DFF la conclusione di contratti assicurativi.
 2 L’AFF organizza la gestione finanziaria, la contabilità e i pagamenti nell’Ammini-
 
 strazione federale. Emana le istruzioni necessarie.
-3 Sono sottoposte all’AFF le seguenti unità:23
+3 Sono sottoposte all’AFF le seguenti unità:25
 
 a.
 
@@ -490,20 +488,24 @@ e.
 
 la Zecca svizzera (Swissmint).
 
-4 Le unità di cui al capoverso 3 sono gestite mediante mandati di prestazione e
-
-preventivo globale (GEMAP).24
+4 ...26
 
 22
 23
 24
+25
+26
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016
+(RU 2015 2241).
+Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
+Abrogato dal n. 2 dell’all. all’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
 
 7
 
@@ -528,9 +530,9 @@ b.
 garantisce un impiego parsimonioso ed economico delle risorse finanziarie e
 del personale;
 
-c.25 promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
-d.26 …
-e.27 garantisce una formazione e un perfezionamento del personale conformi alle
+c.27 promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
+d.28 …
+e.29 garantisce una formazione e un perfezionamento del personale conformi alle
 esigenze e alla prassi; fa eccezione la formazione specializzata.
 2 Allo scopo di perseguire i suoi obiettivi, l’UFPER svolge in particolare le seguenti
 
@@ -575,20 +577,14 @@ Disposizioni particolari
 
 1 L’UFPER adempie i seguenti compiti particolari:
 
-25
-26
+a.
 27
+28
+29
 
 8
 
-a.
-
 gestisce un servizio di consulenza sociale per il personale;
-
-b.
-
-gestisce il «Centro Prestazioni di servizi Personale» del DFF;
-
 Nuovo testo giusta il n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigore dal
 1° lug. 2010 (RU 2010 2653).
 Abrogata dal n. II 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
@@ -597,11 +593,15 @@ Introdotta dal n. II 3 dell’all. all’O sulle lingue del 4 giu. 2010, in vigo
 
 Organizzazione del DFF. O
 
+b.
+
+gestisce il «Centro Prestazioni di servizi Personale» del DFF;
+
 c.
 
-172.215.1
-
 gestisce il centro di formazione dell’Amministrazione federale.
+
+172.215.1
 
 2 Sono aggregati amministrativamente all’UFPER:
 
@@ -642,21 +642,21 @@ b.
 attua, insieme ai Cantoni, l’armonizzazione formale delle imposte dirette
 della Confederazione, dei Cantoni e dei Comuni;
 
-c.28 informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su questioni
+c.30 informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su questioni
 relative alla trasposizione del diritto fiscale internazionale.
 d.
 
 fornisce il suo contributo per un buon clima fiscale e per l’evoluzione della
 fiscalità.
 
-Art. 1329
+Art. 1331
 
 Compiti particolari
 
 L’AFC adempie i seguenti compiti particolari:
 
-28
-29
+30
+31
 
 a.
 
@@ -671,7 +671,6 @@ dell’attuazione del diritto fiscale;
 c.
 
 riscuote per altri Stati le imposte alla fonte convenute in accordi internazionali;
-
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
 (RU 2011 3787).
 Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
@@ -830,23 +829,22 @@ i.
 collabora con organizzazioni che si occupano della fornitura di prestazioni
 informatiche e rappresenta la Confederazione in queste organizzazioni.
 
-Art. 18
-
-Disposizioni particolari
-
-1 L’UFIT è gestito mediante mandati di prestazione e preventivo globale (GEMAP).
-2 L’UFIT fattura le prestazioni ai suoi clienti e provvede alla trasparenza dei costi
-
-nei confronti del DFF.
-3 L’UFIT fornisce prestazioni trasversali secondo le direttive del CIC.
-4 Esso può offrire le sue prestazioni ad altri servizi della Confederazione e, secondo
-le direttive della legislazione sulle finanze, anche a terzi.
-
 11
 
 172.215.1
+Art. 18
 
 Consiglio federale e Amministrazione federale
+
+Disposizioni particolari
+
+1 ...32
+2 L’UFIT fattura le prestazioni ai suoi clienti e provvede alla trasparenza dei costi
+
+nei confronti del DFF.33
+3 L’UFIT fornisce prestazioni trasversali secondo le direttive del CIC.
+4 Esso può offrire le sue prestazioni ad altri servizi della Confederazione e, secondo
+le direttive della legislazione sulle finanze, anche a terzi.
 
 Sezione 8: Ufficio federale delle costruzioni e della logistica
 Art. 19
@@ -858,7 +856,7 @@ Obiettivi e funzioni
 obiettivi:
 a.
 
-provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 200830 sulla
+provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 200834 sulla
 gestione immobiliare e la logistica della Confederazione (OILC), in particolare per gli spazi:
 1. dell’Amministrazione federale,
 2. dell’Assemblea federale e dei Servizi del Parlamento,
@@ -876,6 +874,15 @@ del processo logistico:
 2 Allo scopo di perseguire i suoi obiettivi, l’UFCL svolge in particolare le seguenti
 
 funzioni:
+
+32
+
+33
+
+34
+
+12
+
 a.
 
 provvede a una gestione immobiliare integrale;
@@ -885,6 +892,17 @@ b.
 quale servizio centrale d’acquisto nel settore civile, garantisce nel settore
 della logistica l’approvvigionamento di base con prodotti standard e articoli
 d’assortimento;
+
+Abrogato dal n. 2 dell’all. all’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello
+contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal
+1° gen. 2016 (RU 2015 4019).
+Nuovo testo giusta il n. 2 dell’all. all’O del 14 ott. 2015 (Ottimizzazione del Nuovo
+modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+RS 172.010.21
+
+Organizzazione del DFF. O
+
+172.215.1
 
 c.
 
@@ -910,32 +928,19 @@ b.
 
 dirige la Commissione degli acquisti della Confederazione (CA) e ne gestisce la segreteria;
 
-c.31 dirige il Centro di competenza per gli acquisti pubblici della Confederazione
+c.35 dirige il Centro di competenza per gli acquisti pubblici della Confederazione
 (CCAP);
-30
-31
-
-12
-
-RS 172.010.21
-Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3787).
-
-Organizzazione del DFF. O
-
 d.
 
-172.215.1
-
 è l’autorità esecutiva della Confederazione secondo l’ordinanza del
-27 novembre 200032 sui prodotti da costruzione e gestisce la segreteria della
+27 novembre 200036 sui prodotti da costruzione e gestisce la segreteria della
 Commissione dei prodotti da costruzione.
 
 2 Secondo le direttive della legislazione sulle finanze della Confederazione, esso può
 
 offrire prestazioni anche a terzi.
 
-Sezione 9:33 Organo direzione informatica della Confederazione
+Sezione 9:37 Organo direzione informatica della Confederazione
 Art. 20a
 1 L’organo direzione informatica della Confederazione (ODIC) è un’unità ammini-
 
@@ -943,6 +948,10 @@ strativa secondo l’articolo 7 capoverso 1 lettera d in combinato disposto con
 l’articolo 7 capoverso 2 OLOGA.
 2 Esso è diretto dal delegato alla direzione informatica.
 3 Persegue i seguenti obiettivi:
+
+35
+36
+37
 
 a.
 
@@ -959,10 +968,22 @@ c.
 
 sostenere l’esercizio sicuro di infrastrutture dell’informazione d’importanza
 vitale in Svizzera.
+Nuovo testo giusta il n. I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3787).
+RS 933.01
+Introdotta dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta il n. 3
+dell’all. all’O del 9 dic. 2011 sull’informatica nell’Amministrazione federale, in vigore
+dal 1° gen. 2012 (RU 2011 6093).
+
+13
+
+172.215.1
+
+Consiglio federale e Amministrazione federale
 
 4 Allo scopo di perseguire i suoi obiettivi, l’ODIC svolge in particolare i compiti e le
 
-funzioni menzionati nell’ordinanza del 9 dicembre 201134 sull’informatica
+funzioni menzionati nell’ordinanza del 9 dicembre 201138 sull’informatica
 nell’Amministrazione federale.
 
 Capitolo 3:
@@ -976,24 +997,9 @@ Obiettivi e funzioni
 
 bevande distillate:
 a.
-32
-33
-
-34
 
 procura alla Confederazione una parte delle entrate necessarie per finanziare
 i suoi compiti;
-RS 933.01
-Introdotta dal n. I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta il n. 3
-dell’all. all’O del 9 dic. 2011 sull’informatica nell’Amministrazione federale, in vigore
-dal 1° gen. 2012 (RU 2011 6093).
-RS 172.010.58
-
-13
-
-172.215.1
-
-Consiglio federale e Amministrazione federale
 
 b.
 
@@ -1023,7 +1029,7 @@ d.
 
 acquista, immagazzina e vende alcol ad alta gradazione.
 
-e. 35 …
+e. 39 …
 Art. 22
 
 Disposizioni particolari
@@ -1041,32 +1047,34 @@ versa ai Cantoni la decima dell’alcol per scopi in ambito di prevenzione.
 2 Per il commercio dell’alcol ad alta gradazione gestisce il centro di profitto «Alco-
 
 suisse».
+3 Sotto il profilo amministrativo è aggregata all’AFD.40
+38
+39
+40
+
+14
+
+RS 172.010.58
+Abrogata dal n. II 1 dell’O del 31 ago. 2011, con effetto dal 1° nov. 2011
+(RU 2011 4325).
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
+
+Organizzazione del DFF. O
+
+172.215.1
 
 Sezione 2: Autorità federale di vigilanza sui mercati finanziari
 Art. 23
 1 La FINMA è l’autorità che vigila sui mercati finanziari.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
-plinati nella LFINMA36.
-
-35
-36
-
-14
-
-Abrogata dal n. II 1 dell’O del 31 ago. 2011, con effetto dal 1° nov. 2011
-(RU 2011 4325).
-RS 956.1
-
-Organizzazione del DFF. O
-
-172.215.1
+plinati nella LFINMA41.
 
 Sezione 3: Cassa pensioni della Confederazione PUBLICA
 Art. 24
 1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
 
-nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200637 su
+nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200642 su
 PUBLICA.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
@@ -1101,6 +1109,18 @@ Pareri all’attenzione del Consiglio federale
 Nell’ambito della procedura di corapporto il CDF può formulare autonomamente
 pareri all’attenzione del Consiglio federale.
 
+41
+42
+
+RS 956.1
+RS 172.222.1
+
+15
+
+172.215.1
+
+Consiglio federale e Amministrazione federale
+
 Capitolo 4: Disposizioni finali
 Art. 27
 
@@ -1111,22 +1131,9 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 200038 sull’organizzazione del Dipartimento federale
+Ordinanza dell’11 dicembre 200043 sull’organizzazione del Dipartimento federale
 delle finanze è abrogata.
-
-37
-38
-
-RS 172.222.1
-[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
-5363 all. n. 2]
-
-15
-
-172.215.1
 Art. 29
-
-Consiglio federale e Amministrazione federale
 
 Modifica del diritto vigente
 
@@ -1137,7 +1144,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
+43
+
 16
+
+[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
+5363 all. n. 2]
 
 Organizzazione del DFF. O
 
@@ -1147,9 +1159,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…39
+…44
 
-39
+44
 
 Le mod. possono essere consultate alla RU 2010 635.
 
