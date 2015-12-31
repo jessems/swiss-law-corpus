@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2015-12-08"
-source: "https://www.lexfind.ch/tolv/48766/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/48771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -196,6 +196,25 @@ Département des Finances.
 Le Gouvernement peut compléter l'appellation des départements en fonction
 des services mobiles attribués. C'est en particulier le cas pour la "Justice" et
 la "Police".
+Délégués
+
+Art. 16a91) 1 Un poste de délégué est créé dans les domaines suivants :
+a) affaires communales;
+b) égalité entre femmes et hommes;
+c) coopération et développement.
+2
+
+Sous réserve de la législation spéciale et de l'alinéa 3, le Gouvernement
+définit le rattachement du poste de délégué à un département, à la
+Chancellerie d'Etat, à un service ou à un office, les tâches découlant de la
+législation cantonale confiées à celui-ci ainsi que la mise à disposition de
+personnel.
+
+3
+
+La personne déléguée à l'égalité entre femmes et hommes est rattachée à
+un département ou à la Chancellerie d'Etat.
+
 CHAPITRE III : Département de la Santé et des Affaires sociales
 SECTION 1 : Dispositions générales
 Attributions du
@@ -226,13 +245,15 @@ e) toute autre attribution conférée par la législation.
 
 a)28)69) le Service de la santé publique, y compris la Clinique dentaire
 ambulante;
+4
+
+172.111
 abis)70) le Service de la consommation et des affaires vétérinaires;
 b)
 le Service de l'action sociale53);
 c)
 l'Office des assurances sociales.
 SECTION 2 : Service de la santé publique69)
-
 Attributions
 
 Art. 20 Le Service de la santé publique a les attributions suivantes69) :
@@ -242,19 +263,15 @@ b) surveillance et entretien, avec les communes, des établissements
 hospitaliers;
 c) contrôle de l'organisation et de l'exploitation des établissements
 hospitaliers, des homes et autres foyers;
-
-4
-
-172.111
-d)
-
-élaboration et mise à jour d'une planification dans le domaine de la santé
+d) élaboration et mise à jour d'une planification dans le domaine de la santé
 publique;
 e) examen des projets de construction et d'aménagement d'établissements
 hospitaliers, de homes et autres foyers;
-f)69) secrétariat du médecin cantonal et du pharmacien cantonal;
+69)
+f) secrétariat du médecin cantonal et du pharmacien cantonal;
 g)69) comptabilité du Service de la santé publique;
 h) toute autre attribution conférée par la législation.
+
 Médecin
 cantonal
 
@@ -281,6 +298,9 @@ d) surveillance des pharmacies, des drogueries et autres établissements qui
 fabriquent des médicaments et des stupéfiants ou en font le commerce;
 e) toute autre attribution conférée par la législation.
 Art. 2371)
+5
+
+172.111
 
 Administrateur
 des unités
@@ -299,10 +319,6 @@ b) gestion financière et comptable de ces unités;
 c) établissement des statistiques et rapports d'activité;
 d) entretien des relations administratives avec les autorités;
 e) toute autre attribution conférée par la législation.
-
-5
-
-172.111
 
 Art. 25 et 264)
 Conseil de la
@@ -351,6 +367,10 @@ Il comprend le chimiste cantonal et le vétérinaire cantonal qui exercent, de
 manière indépendante au sein du service, les attributions que leur confère la
 législation.
 
+6
+
+172.111
+
 SECTION 3 : Service de l'action sociale53)
 Attributions
 
@@ -362,12 +382,7 @@ l'Etat;
 c) éducation et formation des handicapés, en collaboration avec le Service
 de l'enseignement;
 d) surveillance, du point de vue de l'aide sociale, des homes et autres foyers;
-
-6
-
-172.111
 e)
-
 surveillance du fonctionnement de l'aide sociale et de l'activité des
 institutions sociales des communes;
 f)
@@ -381,9 +396,7 @@ i)
 autorisations de collectes et de ventes de bienfaisance;
 j)
 aide sociale en faveur des détenus majeurs et des personnes libérées;
-52)
-k)
-exécution des mesures d'assistance de probation;
+k)52) exécution des mesures d'assistance de probation;
 l)
 encouragement de l'aide publique et privée en faveur des mineurs, en
 collaboration avec le Tribunal des mineurs;
@@ -396,6 +409,7 @@ o)
 comptabilité du Service de l'action sociale53);
 p)
 toute autre attribution conférée par la législation.
+
 Commission
 
 Art. 30 La commission de l'aide sociale est adjointe au Service de l'action
@@ -412,9 +426,12 @@ c) secrétariat de la commission de l'assurance-invalidité;
 d) exécution de la législation sur le chômage et organisation de la caisse
 publique de chômage;surveillance des agences communales AVS;
 e) gestion de la Caisse cantonale de compensation;
+
+7
+
+172.111
 f) comptabilité de l'Office des assurances sociales;
 g) toute autre attribution conférée par la législation.
-
 Siège
 
 Art. 32 L'Office des assurances sociales a son siège à Saignelégier.
@@ -424,13 +441,9 @@ Commissions
 Art. 33 A l'Office des assurances sociales sont adjointes :
 a) la commission de l'assurance-invalidité;
 b) la commission de la Caisse d'allocations familiales.
-
-7
-
-172.111
-
 CHAPITRE IV : Département de l'Economie
 SECTION 1 : Dispositions générales
+
 Attributions du
 Gouvernement
 
@@ -474,8 +487,12 @@ d)
 le Service de l'économie rurale;
 e)
 …71).
-SECTION 2 : Service de l'économie et de l'emploi86)
 
+8
+
+172.111
+
+SECTION 2 : Service de l'économie et de l'emploi86)
 Attributions
 
 Art. 3786) Le Service de l'économie et de l'emploi a les attributions suivantes :
@@ -485,9 +502,6 @@ b) études et propositions en vue de l'élaboration du programme de
 développement économique;
 c) élaboration et réalisation des programmes de mise en œuvre (entreprises,
 tourisme et politique régionale);
-8
-
-172.111
 d) application de la législation sur le politique régionale (LPR);
 e) mesures visant à soutenir le développement des entreprises existantes
 conformément aux législations fédérale et cantonale;
@@ -513,6 +527,7 @@ q) information des milieux industriels et commerciaux suisses et étrangers;
 r) collaboration avec l'Office de l'environnement dans le cadre de la
 commercialisation du bois;
 s) toute autre attribution conférée par la législation.
+
 Commissions
 
 Art. 385)86) Sont adjointes au Service de l'économie et de l'emploi :
@@ -521,14 +536,14 @@ b) la commission tripartite chargée de conseiller les offices régionaux et de
 placement;
 c) la commission tripartite au sens de l'article 360b du Code des obligations.
 Art. 3987)
+9
+
+172.111
+
 SECTION 3 : …87)
 
 Art. 40 et 4187)
 SECTION 4 : …45)
-
-9
-
-172.111
 
 Art. 42 et 4345)
 SECTION 5 : Service de l'économie rurale
@@ -560,13 +575,13 @@ e) …41)
 f) …45)
 
 Art. 46, 47 et 4841)
-SECTION 6 : Service vétérinaire
-Art. 4971)
 
 10
 
 172.111
 
+SECTION 6 : Service vétérinaire
+Art. 4971)
 CHAPITRE V : Département de l'Environnement et de l'Equipement
 SECTION 1 : Dispositions générales
 Attributions du
@@ -611,16 +626,15 @@ relative à l'aménagement du territoire et aux constructions, au cadastre et
 à la géoinformation, à la mobilité et aux transports, au développement
 durable et à l'énergie;
 b) exécution des tâches découlant de la législation fédérale et cantonale;
+
+11
+
+172.111
 c) coordination des politiques publiques à incidences spatiales
 d) coordination et surveillance des activités et actions des sections;
 e) élaboration des objectifs, suivi de la mise en œuvre et promotion du
 développement durable, en collaboration avec les services concernés;
 f) élaboration des objectifs de la politique énergétique cantonale.
-
-11
-
-172.111
-
 Subdivisions
 
 Art. 53a27)80)
@@ -672,6 +686,11 @@ sa mise à jour;
 b) organisation et exploitation de l'infrastructure cantonale de données
 géographiques et diffusion de ces données;
 c) toute autre attribution conférée par la législation.
+
+12
+
+172.111
+
 Section de la
 mobilité et des
 transports
@@ -687,10 +706,6 @@ b) négociation des prestations et des horaires des transports publics;
 c) promotion des transports publics et des instruments d'intermodalité;
 d) gestion des concessions et autorisations cantonales;
 e) toute autre attribution conférée par la législation.
-12
-
-172.111
-
 Section de
 l'énergie
 
@@ -720,12 +735,6 @@ c)
 d)
 e)
 f)88)
-g)
-
-h)
-i)
-j)
-Siège
 
 élaboration, en collaboration avec le Service juridique, de la législation
 relative à la protection de l'environnement, des eaux, de la nature et du
@@ -741,6 +750,16 @@ exécution des mesures de protection des réserves naturelles et des
 objets d'importance nationale ou régionale;
 gestion et surveillance des forêts de l'Etat, sous réserve de l'article 28a
 de la loi sur les forêts89);
+
+13
+
+172.111
+g)
+
+h)
+i)
+j)
+
 surveillance technique et financière de la gestion des forêts appartenant
 à d'autres collectivités publiques et haute surveillance sur les forêts
 privées;
@@ -748,11 +767,9 @@ surveillance des gravières et des carrières;
 administration de la régale des mines;
 toute autre attribution conférée par la législation.
 
+Siège
+
 Art. 5656)
-
-13
-
-172.111
 
 Commissions
 
@@ -790,7 +807,8 @@ forestiers;
 cbis)57) collaboration à la surveillance des mesures subventionnées;
 d)
 participation à l'aménagement forestier;
-dbis)57) collaboration à l'exercice de la police forestière;
+bis 57)
+d ) collaboration à l'exercice de la police forestière;
 e)
 surveillance des triages et coordination de leurs activités;
 f)
@@ -799,7 +817,9 @@ g)
 application et contrôle des mesures phytosanitaires;
 h)
 vulgarisation forestière;
-i)55) contrôle et suivi de la gestion des forêts et des pâturages boisés dans
+55)
+i)
+contrôle et suivi de la gestion des forêts et des pâturages boisés dans
 le respect des principes du développement durable;
 j)
 toute autre attribution conférée par la législation.
@@ -807,8 +827,12 @@ Sièges
 
 Art. 6040)55) L'Office de l'environnement et l'arrondissement forestier ont leur
 siège à Saint-Ursanne.
-SECTION 5 : Service des infrastructures80)
 
+14
+
+172.111
+
+SECTION 5 : Service des infrastructures80)
 Attributions
 
 Art. 6180) Le Service des infrastructures a les attributions suivantes :
@@ -818,9 +842,6 @@ b) négociation et exécution des contrats de prestations dans le domaine des
 routes nationales;
 c) exercice de la police des routes;
 d) coordination et surveillance des activités et actions des sections.
-14
-
-172.111
 
 Subdivisions
 
@@ -861,6 +882,11 @@ construction des routes nationales;
 c) surveillance de la construction des routes communales subventionnées
 par l'Etat;
 d) toute autre attribution conférée par la législation.
+
+15
+
+172.111
+
 SECTION 7 : …82)
 Section de
 l'entretien des
@@ -884,16 +910,13 @@ d) toute autre attribution conférée par la législation.
 
 a) réalisation des équipements d'exploitation et de sécurité;
 b) exploitation et maintenance de ces équipements;
-
-15
-
-172.111
 c) exécution des tâches confiées par la Confédération ou toute autre entité
 dans le domaine de l'entretien des routes nationales;
 d) toute autre attribution conférée par la législation.
 CHAPITRE VI : Département de la Formation, de la Culture et des
 Sports44)
 SECTION 1 : Dispositions générales
+
 Attribution du
 Gouvernement
 
@@ -928,27 +951,24 @@ toute autre attribution conférée par la législation.
 
 a)74)
 b)
-c)
-d)
-e)
-f)
-
-Conseil scolaire
 
 le Service de l'enseignement;
 le Service de la formation des niveaux secondaire ll et tertiaire;
-le Centre jurassien d'enseignement et de formation;
-un office dénommé "Centre d'orientation scolaire et professionnelle et
-de psychologie scolaire";
-l'Office de la culture;
-l'Office des sports.
+16
+
+172.111
+c) le Centre jurassien d'enseignement et de formation;
+d) un office dénommé "Centre d'orientation scolaire et professionnelle et de
+psychologie scolaire";
+e) l'Office de la culture;
+f) l'Office des sports.
+Conseil scolaire
 
 Art. 68a46) 1 Le Conseil scolaire est à la disposition du Département.
 2
 
 Une loi fixe son caractère, sa mission, sa composition et son
 fonctionnement.
-
 Conseil de la
 formation
 
@@ -957,46 +977,49 @@ Art. 68b46) 1 Le Conseil de la formation est à la disposition du Département.
 
 Le Gouvernement définit dans une ordonnance sa composition, ses
 attributions et son fonctionnement.
-16
-
-172.111
-
 SECTION 2 : Service de l'enseignement44)74)
 Attributions
 
 Art. 6923)44) Le Service de l'enseignement74) a les attributions suivantes :
-a)74) élaboration, en collaboration avec le Service juridique, de la législation
-relative à l'instruction publique pour la scolarité obligatoire;
-74)
+a)74)
+b)74)
+c)74)
+
+d)
+e)
+f)
+g)
+h)69)92)
+
+i)
+j)
+
+élaboration, en collaboration avec le Service juridique, de la
+législation relative à l'instruction publique pour la scolarité obligatoire;
 administration, gestion et coordination de l'ensemble des activités
-b)
 matérielles et pédagogiques des écoles primaires et secondaires;
-74)
-c)
 élaboration, à l’intention du Département des Finances, des plans
 financiers et du budget de l’enseignement de la scolarité obligatoire et
 traitement des affaires financières y relatives;
-d)
 règlement des questions administratives concernant le corps
 enseignant, notamment le contrôle de son effectif;
-e)
 surveillance et conseil pédagogique des enseignants;
-f)
-surveillance, conseil et assistance administrative des directeurs et des
-autorités scolaires locales;
-g)
-traitement des subventions à affecter aux écoles privées, à l’exception
-des écoles des niveaux secondaire II et tertiaire;
-h)69) coordination avec divers services, notamment le Service de la formation
-des niveaux secondaire II et tertiaire, le Centre jurassien
+surveillance, conseil et assistance administrative des directeurs et
+des autorités scolaires locales;
+traitement des subventions à affecter aux écoles privées, à
+l’exception des écoles des niveaux secondaire II et tertiaire;
+coordination avec divers services, notamment le Service de la
+formation des niveaux secondaire II et tertiaire, le Centre jurassien
 d'enseignement et de formation, le Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire, le Service de la santé
-publique, le Bureau de l’égalité entre femmes et hommes ainsi que
-l’Office des sports;
-i)
+publique, la personne déléguée à l’égalité entre femmes et hommes
+ainsi que l’Office des sports;
 éducation et formation des handicapés;
-j)
 toute autre attribution conférée par la législation.
+
+17
+
+172.111
 
 Commissions
 
@@ -1016,14 +1039,11 @@ Attributions
 
 Art. 7144) Le Service de la formation des niveaux secondaire II et tertiaire a
 les attributions suivantes :
-
-17
-
-172.111
 a)
 
-élaboration, en collaboration avec le Service juridique, de la législation
-relative à la formation dans les niveaux secondaire II et tertiaire;
+élaboration, en collaboration avec le Service juridique, de la
+législation relative à la formation dans les niveaux secondaire II et
+tertiaire;
 b)
 élaboration, à l’intention du Département des Finances, des plans
 financiers et du budget de l’enseignement de la postscolarité et de la
@@ -1036,13 +1056,13 @@ organisation et direction des examens de fin d’apprentissage;
 e)
 traitement des subventions à affecter aux écoles privées des niveaux
 secondaire II et tertiaire;
-69)74)
-f)
+69)74)92)
 coordination avec le Service de l'enseignement, le Centre jurassien
+f)
 d'enseignement et de formation, le Centre d'orientation scolaire et
 professionnelle et de psychologie scolaire, le Service de la santé
-publique, le Bureau de l'égalité entre femmes et hommes ainsi que
-l'Office des sports;
+publique, la personne déléguée à l'égalité entre femmes et hommes
+ainsi que l'Office des sports;
 g)
 traitement des dossiers concernant les hautes écoles;
 h)
@@ -1060,6 +1080,11 @@ Elle a les attributions suivantes :
 
 a) application de la législation sur les bourses et les prêts d'études;
 b) toute autre attribution conférée par la législation.
+
+18
+
+172.111
+
 Commissions
 
 Art. 72a44) Au Service de la formation des niveaux secondaire II et tertiaire
@@ -1075,17 +1100,11 @@ Art. 72b44) Le Centre jurassien d'enseignement et de formation a les
 attributions suivantes :
 a)
 
-b)
-
 dispensation de l'enseignement de niveau secondaire II pour les filières
 de formation à plein temps en école ou dans le cadre d'apprentissage en
 alternance et de niveau tertiaire, à l'exclusion de l'enseignement
 incombant aux hautes écoles;
-formation des adultes;
-
-18
-
-172.111
+b) formation des adultes;
 c)74) coordination avec le Service de l'enseignement, le Service de la
 formation des niveaux secondaire ll et tertiaire ainsi que le Centre
 d'orientation scolaire et professionnelle et de psychologie scolaire;
@@ -1111,6 +1130,10 @@ b) orientation scolaire à tous les niveaux de formation;
 c) orientation professionnelle au service des élèves, des jeunes et des
 adultes;
 d) toute autre attribution conférée par la législation.
+
+19
+
+172.111
 
 Siège
 
@@ -1138,40 +1161,32 @@ c)
 fouilles archéologiques;
 d)
 protection des biens culturels et du patrimoine rural;
-
-19
-
-172.111
 e)
-
-f)
-g)
-h)
-i)
-j)
-
-k)
-l)
-m)
-n)
-o)
-
 gestion de la Bibliothèque cantonale jurassienne, concertation des
 activités des bibliothèques subventionnées par l'Etat et encouragement
 de la lecture publique;
+f)
 encouragement des activités culturelles assumées par des associations,
 des groupes et des personnes;
+g)
 soutien à la création artistique, à la recherche et à l'animation;
+h)
 contribution à la diffusion du patrimoine culturel jurassien;
+i)
 constitution d'une documentation relative à la création artistique dans le
 Jura;
+j)
 collaboration et échanges culturels interjurassiens dans le but de
 concrétiser une promotion culturelle commune et de favoriser la création
 d'une institution commune interjurassienne;
+k)
 contribution aux échanges culturels;
+l)
 gestion du Musée jurassien des sciences naturelles;
-relations avec les musées jurassiens;
+m) relations avec les musées jurassiens;
+n)
 collaboration avec tout autre service ou office concerné;
+o)
 toute autre attribution conférée par la législation.
 
 Siège
@@ -1181,16 +1196,23 @@ Art. 7537) L'Office de la culture a son siège à Porrentruy.
 Commissions
 
 Art. 7637) A l'Office de la culture sont adjointes :
-a) la commission du patrimoine historique;
-b) la commission de la culture;
-c) la commission des beaux-arts;
+a)
+b)
+c)
+
+la commission du patrimoine historique;
+la commission de la culture;
+la commission des beaux-arts;
+
+20
+
+172.111
 d) la commission pour l'encouragement des lettres jurassiennes;
 e) la commission de la Bibliothèque cantonale jurassienne;
 f) la commission du Musée jurassien des sciences naturelles;
 g) la commission des musées;
 h)68) la commission des archives.
 SECTION 5 : Office des sports
-
 Attributions
 
 Art. 77 L'Office des sports a les attributions suivantes :
@@ -1203,9 +1225,6 @@ e) organisation de cours d'entraînement, de formation et de perfectionnement;
 f) gestion du matériel sportif; l'article 135 est réservé;
 g) surveillance et prise en charge des contrôles médico-sportifs, ainsi que
 des cas relevant des assurances;
-20
-
-172.111
 h)
 
 toute autre attribution conférée par la législation.
@@ -1232,8 +1251,10 @@ notamment les attributions suivantes :
 a) gestion des finances publiques dans un esprit d'économie;
 b) préparation du budget et des comptes de l'Etat; élaboration de plans
 financiers pluriannuels;
-c) mesures de péréquation financière.
+21
 
+172.111
+c) mesures de péréquation financière.
 Attributions
 du chef du
 Département
@@ -1258,9 +1279,6 @@ SECTION 2 : Trésorerie générale
 Attributions
 
 Art. 8521) La Trésorerie générale a les attributions suivantes :
-21
-
-172.111
 a) élaboration, en collaboration avec le Service juridique, de la législation
 relative aux finances publiques;
 b) gestion des finances publiques;
@@ -1272,6 +1290,7 @@ e) organisation de la comptabilité financière et analytique de l'Etat;
 f) gestion des liquidités, des débiteurs et des fournisseurs;
 g) contrôle budgétaire;
 h) toute autre attribution conférée par la législation.
+
 Section "Caisse
 et Comptabilité"
 
@@ -1286,6 +1305,10 @@ b) la Section des personnes physiques;
 c) le Bureau des personnes morales et des autres impôts;
 d) la Section de gestion et de coordination;
 e) les Recettes et Administrations de district.
+
+22
+
+172.111
 
 Attributions
 
@@ -1317,14 +1340,12 @@ Art. 89a78) La Direction a les attributions suivantes :
 a) direction, organisation et surveillance des unités administratives;
 b) lutte contre la fraude fiscale par l'Unité de lutte contre la fraude fiscale
 (révisorat et rappel d'impôt);
-22
-
-172.111
 c) représentation de l'Etat dans les procédures contentieuses en matière
 fiscale;
 d) développement, gestion de l'outil informatique et extraction de données
 par l'Unité de projets;
 e) traitement des remises d'impôt.
+
 Section des
 personnes
 physiques
@@ -1343,35 +1364,36 @@ a)
 
 taxation des personnes physiques pour l'imposition du revenu et de la
 fortune;
-77)
-b)
-représentation de l'Etat dans les procédures de taxation, réclamation et
+b)77) représentation de l'Etat dans les procédures de taxation, réclamation et
 opposition;
 c)
 …79)
-cbis)78) fixation et exécution du droit au remboursement de l'impôt anticipé;
+bis)78)
+c
+fixation et exécution du droit au remboursement de l'impôt anticipé;
 d)
 toute autre attribution conférée par la législation.
 
 a)
 b)77)
-c)77)
-
-d)
-e)
-f)
 
 taxation des personnes morales pour l'imposition du bénéfice et du
 capital;
 représentation de l'Etat dans les procédures de taxation, réclamation et
 opposition;
-taxation pour la perception des autres impôts : impôt de succession et
+
+23
+
+172.111
+c)77) taxation pour la perception des autres impôts : impôt de succession et
 de donation, impôt sur les gains immobiliers, impôt à la source, impôts
 communaux (partages);
+d)
 évaluations officielles;
+e)
 …79)
+f)
 toute autre attribution conférée par la législation.
-
 Siège
 
 Art. 92 Le Bureau des personnes morales et des autres impôts a son siège
@@ -1389,6 +1411,11 @@ c)77)
 d)77)
 e)77)
 f)
+g)78)
+
+Recettes et
+Administrations
+de district
 
 contact, coordination et planification entre le Service des contributions et
 les communes, les paroisses et les Recettes et Administrations de
@@ -1400,15 +1427,8 @@ exploitation de l'environnement informatique existant en collaboration
 avec le Service de l'informatique et l'Unité de projets;
 planification, exploitation et suivi des traitements informatiques;
 toute autre attribution conférée par la législation;
-
-23
-
-172.111
-g)78) conception et analyse des statistiques du service et coordination des
+conception et analyse des statistiques du service et coordination des
 extractions de données.
-Recettes et
-Administrations
-de district
 
 Art. 94 1 Une "Recette et Administration de district" est organisée dans
 chaque district, avec siège au chef-lieu.
@@ -1417,41 +1437,42 @@ chaque district, avec siège au chef-lieu.
 Elle a les attributions suivantes :
 
 a)77)
+b)
+c)
+d)
+e)
+f)77)
+fbis)78)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
 
 encaissements et recouvrement des créances de l'Etat, sous réserve
 de dispositions légales particulières;
-b)
 délivrance des patentes de pêche;
-c)
 …79)
-d)
 …79)
-e)
 …79)
-77)
-f)
 surveillance des procédures de scellés et conduite des procédures
 d'inventaire;
-fbis)78) exécution des mesures propres à assurer la dévolution de l'hérédité;
-g)
+exécution des mesures propres à assurer la dévolution de l'hérédité;
 …79)
-h)
 visites des études de notaires;
-i)
 octroi de permis de jeu;
-j)
 …79);
-k)
 …79)
-l)
 …10)
-m)
 …66)
+24
+
+172.111
 mbis)78) réception des demandes, préparation et transfert de la demande en
 matière de remise d'impôt;
-ter)78)
-m
-consignation des loyers;
+mter)78) consignation des loyers;
 n)
 toute autre attribution conférée par la législation.
 3
@@ -1467,16 +1488,10 @@ subordonné administrativement au Département des Finances.
 
 Il est responsable devant le Parlement et rend compte de son travail devant
 la commission de gestion et des finances.
-
 3
 
 Il est organisé et exerce son activité conformément à la loi sur les finances
 de la République et Canton du Jura et des communes11).
-
-24
-
-172.111
-
 Surveillance
 
 Art. 96 1 En tant qu'organe spécialisé de la surveillance financière, le
@@ -1505,32 +1520,44 @@ exécution, y compris le bouclement des comptes sous les angles juridique,
 comptable et économique;
 b) contrôle des livres tenus par les départements et les services;
 c) contrôle des valeurs du patrimoine et des inventaires;
-d) contrôle de l'efficacité des offices de revision propres à certains
-organismes et coordination des activités de contrôle;
-e) examen des comptes de constructions;
-f) contrôle des taxations fiscales;
-g) participation à l'élaboration de prescriptions sur le contrôle, la revision, la
-comptabilité, le service des paiements et la tenue des inventaires;
-h) rédaction de rapports sur des questions particulières à la gestion
-financière, selon les mandats spéciaux de la commission des finances;
-i) examen de l'organisation et des méthodes de travail des services;
-j) rédaction d'un rapport annuel au Gouvernement à l'intention du Parlement;
-k) participation aux délibérations sur les finances, le budget, les plans
-financiers, le compte de l'Etat et l'octroi de crédits isolés;
-l) collaboration avec le Service des communes dans la tenue de la
-comptabilité et de la caisse des communes;
-m) toute autre attribution conférée par la législation, en particulier la loi sur les
-finances.
 
 25
 
 172.111
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)92)
+m)
 
 Liaison avec la
 commission
 parlementaire
 de gestion et
 des finances
+
+contrôle de l'efficacité des offices de revision propres à certains
+organismes et coordination des activités de contrôle;
+examen des comptes de constructions;
+contrôle des taxations fiscales;
+participation à l'élaboration de prescriptions sur le contrôle, la revision, la
+comptabilité, le service des paiements et la tenue des inventaires;
+rédaction de rapports sur des questions particulières à la gestion
+financière, selon les mandats spéciaux de la commission des finances;
+examen de l'organisation et des méthodes de travail des services;
+rédaction d'un rapport annuel au Gouvernement à l'intention du
+Parlement;
+participation aux délibérations sur les finances, le budget, les plans
+financiers, le compte de l'Etat et l'octroi de crédits isolés;
+collaboration avec le délégué aux affaires communales dans la tenue de
+la comptabilité et de la caisse des communes;
+toute autre attribution conférée par la législation, en particulier la loi sur
+les finances.
 
 Art. 98 Le Contrôle des finances exerce ses activités en relation avec la
 commission parlementaire de gestion et des finances.
@@ -1553,9 +1580,7 @@ administratives
 Art. 100 La Chancellerie d'Etat comprend :
 a)
 la Chancellerie proprement dite;
-54)
-b)
-le Secrétariat du Parlement;
+b)54) le Secrétariat du Parlement;
 c)
 l'Economat cantonal;
 d)50) le Service de l'information et de la communication;
@@ -1563,31 +1588,38 @@ e)
 …51)
 f)
 …51)
-SECTION 2 : Chancellerie proprement dite
-
-Attributions
-
-Art. 101 La Chancellerie a les attributions suivantes :
-a) assistance dans la planification et la coordination des activités
-gouvernementales et départementales;
-b) assistance dans l'élaboration du programme de politique générale et du
-rapport sur la réalisation de ce programme, ainsi que dans l'établissement
-des rapports annuels de gestion;
-c) protocole;
-d) information entre le Gouvernement et les départements et, en particulier,
-transmission des dossiers;
-e) secrétariat du Gouvernement;
-f) tâches relatives à l'organisation des élections et votes populaires;
-g) publication du Journal officiel;
-h) …63);
-i) …63);
-j) comptabilité de la Chancellerie et du Gouvernement;
-k) central téléphonique de l'Etat;
 
 26
 
 172.111
-l) toute autre attribution conférée par la législation.
+
+SECTION 2 : Chancellerie proprement dite
+Attributions
+
+Art. 101 La Chancellerie a les attributions suivantes :
+a)
+
+assistance dans la planification et la coordination des activités
+gouvernementales et départementales;
+b) assistance dans l'élaboration du programme de politique générale et du
+rapport sur la réalisation de ce programme, ainsi que dans l'établissement des rapports annuels de gestion;
+c)
+protocole;
+d) information entre le Gouvernement et les départements et, en particulier,
+transmission des dossiers;
+e) secrétariat du Gouvernement;
+f)
+tâches relatives à l'organisation des élections et votes populaires;
+g) publication du Journal officiel;
+h)91) tâches relatives aux affaires fédérales et confédérales;
+i)
+…63);
+j)
+comptabilité de la Chancellerie et du Gouvernement;
+k)
+central téléphonique de l'Etat;
+l)
+toute autre attribution conférée par la législation.
 Conseil
 consultatif des
 Jurassiens de
@@ -1612,8 +1644,12 @@ l’administration;
 d) rédaction du compte rendu des délibérations du Parlement;
 e) comptabilité du Parlement;
 f) toute autre attribution conférée par la législation.
-SECTION 4 : Economat cantonal
 
+27
+
+172.111
+
+SECTION 4 : Economat cantonal
 Attributions
 
 Art. 104 L'Economat cantonal a les attributions suivantes :
@@ -1633,29 +1669,17 @@ Art. 10550) Le Service de l'information et de la communication a les
 attributions suivantes :
 a) conception, rédaction et diffusion des informations relatives à l'activité
 gouvernementale et administrative;
-
-27
-
-172.111
-b)
-
-organisation des conférences de presse relatives à l'activité du
+b) organisation des conférences de presse relatives à l'activité du
 Gouvernement et de ses départements, du Parlement et de
 l'administration;
-c)
-relations ordinaires avec les médias;
-d)
-conception et mise en œuvre d'une politique de valorisation de l'image
-de la République et Canton du Jura à l'extérieur du territoire;
-e)
-conception et mise en œuvre d'une politique de communication interne à
+c) relations ordinaires avec les médias;
+d) conception et mise en œuvre d'une politique de valorisation de l'image de
+la République et Canton du Jura à l'extérieur du territoire;
+e) conception et mise en œuvre d'une politique de communication interne à
 l'administration;
-f)
-information et documentation du Gouvernement, du Parlement, de
+f) information et documentation du Gouvernement, du Parlement, de
 l'administration et des particuliers;
-67)
-g)
-établissement et mise à jour des statistiques à l'usage de
+g)67) établissement et mise à jour des statistiques à l'usage de
 l'administration de l'Etat et des particuliers; le Gouvernement peut, par
 voie de convention, confier l'exécution de cette tâche à un organisme
 public ou privé;
@@ -1666,6 +1690,11 @@ i)
 toute autre attribution conférée par la législation.
 SECTION 6 : …51)
 Art. 10651)
+
+28
+
+172.111
+
 SECTION 7 : …51)
 Art. 10751)
 CHAPITRE IX : Services mobiles
@@ -1673,55 +1702,68 @@ SECTION 1 : Service juridique
 Attributions
 
 Art. 10848) Le Service juridique a les attributions suivantes :
-a) élaboration de la législation en collaboration avec les autorités et organes
-intéressés;
-b) préparation de la publication des lois, décrets, ordonnances, arrêtés,
+a)
+b)
+
+c)
+d)
+
+e)
+f)
+g)
+h)
+i)72)
+j)
+k)
+l)
+m)
+n)
+o)
+p)
+q)
+r)
+s)
+t)
+
+Commission
+
+élaboration de la législation en collaboration avec les autorités et
+organes intéressés;
+préparation de la publication des lois, décrets, ordonnances, arrêtés,
 règlements, instructions, directives et autres actes publics émanant du
 Parlement, du Gouvernement et de l'administration cantonale;
-c) conseils juridiques à l'intention de l'administration cantonale;
-d) juridiction non contentieuse relative notamment aux successions
+conseils juridiques à l'intention de l'administration cantonale;
+juridiction non contentieuse relative notamment aux successions
 provenant de l'étranger et aux demandes d'entraide judiciaire venant de
 l'étranger;
-e) préparation des décisions du Parlement dans le domaine des prises à
+préparation des décisions du Parlement dans le domaine des prises à
 partie;
-f) …75)
-28
-
-172.111
-g)
-
+…75)
 à la demande du Département de la Justice, surveillance administrative
 du registre foncier et du registre du commerce;
-h) …66);
-i)72) tâches de l’autorité de surveillance des fondations ressortissant au
+…66);
+tâches de l’autorité de surveillance des fondations ressortissant au
 Canton;
-j)
 surveillance des notaires;
-k)
 exécution des peines;
-l)
 gestion des prisons;
-m) relations avec le casier judiciaire fédéral;
-n)
+relations avec le casier judiciaire fédéral;
 autorisations d'acquérir des immeubles délivrées à des personnes
 domiciliées à l'étranger;
-o)
 …75)
-p)
 instruction des recours au Gouvernement;
-q)
 présidence de la commission foncière rurale;
-r)
 décisions d'indemnisation LAVI;
-s)
 secrétariat de la Chambre des avocats;
-t)
 toute autre attribution découlant de concordats ou autres conventions,
 ainsi que de la législation.
-Commission
 
 Art. 10973) La commission cantonale d'estimation foncière est adjointe au
 Service juridique.
+
+29
+
+172.111
 
 Service de
 renseignements
@@ -1745,12 +1787,8 @@ autorité administrative rattachée au Département de la Justice.
 
 Sa composition, ses attributions et son fonctionnement sont réglés par une
 loi spéciale.
+
 Art. 112 et 11349)
-
-29
-
-172.111
-
 SECTION 2 bis : Service du
 commerce13)
 Organisation
@@ -1781,8 +1819,12 @@ Attributions
 Art. 11512) La législation fixe les attributions et le fonctionnement du registre
 foncier et du registre du commerce.
 Art. 11614)
-SECTION 3 : Office des poursuites et faillites
 
+30
+
+172.111
+
+SECTION 3 : Office des poursuites et faillites
 Office des
 poursuites et
 faillites
@@ -1800,7 +1842,6 @@ Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
 
 La législation fixe les attributions et le fonctionnement des offices des
 poursuites et faillites.
-
 Registre de
 l'engagement
 du bétail et
@@ -1815,8 +1856,8 @@ poursuites et faillites.
 
 La législation fixe les attributions du préposé et le fonctionnement des
 registres.
-
 SECTION 4 : Service de la population59)
+
 Service de la
 population
 
@@ -1825,9 +1866,6 @@ suivantes :
 
 Le Service de la population a notamment les attributions
 
-30
-
-172.111
 a) autorité inférieure de surveillance en matière d'état civil;
 b) surveillance administrative de l'Office de l'état civil du Jura;
 c) tâches confiées par la Confédération en lien avec le système informatisé
@@ -1848,6 +1886,11 @@ j)64) tenue du registre cantonal des habitants;
 k)65) établissement des passeports et des cartes d'identité;
 l)65) légalisation des actes officiels;
 m)65) toute autre attribution conférée par la législation.
+
+31
+
+172.111
+
 Office de l'état
 59)
 civil du Jura
@@ -1866,48 +1909,28 @@ Gouvernement
 
 Art. 121 Les mesures de police d'exception et d'une certaine gravité sont de
 la compétence du Gouvernement.
-
-Sections
-
-Art. 12242) La police cantonale comprend :
-a) le commandement;
-b) la police judiciaire;
-c) la gendarmerie territoriale;
-d) la section opérations-circulation.
+Art. 12294)
 
 Attributions
 
-Art. 123 La police cantonale a les attributions suivantes :
-a)
-
-élaboration, en collaboration avec le Service juridique, de la législation
+Art. 12395) La police cantonale a les attributions suivantes :
+a) élaboration, en collaboration avec le Service juridique, de la législation
 relative à la police;
-42)
-maintien de la sécurité et de l'ordre publics;
-b)
-c)
-exécution des mandats des autorités judiciaires et administratives;
+b) maintien de la sécurité et de l'ordre publics;
+c) exécution des mandats des autorités judiciaires et administratives;
+d) formation des membres de la police cantonale;
+e) réponse aux appels de caractère urgent par un service de police-secours;
+f) maintien d'un lien continu avec la population par un service de police de
+proximité;
+g) police de la circulation;
+h) police judiciaire;
+i) toute autre attribution conférée par la législation.
 
-31
-
-172.111
-d)42) formation des membres de la police cantonale;
-e)
-toute autre attribution conférée par la législation.
 Etat-major
 
-Art. 12442) 1 La police cantonale dispose d'un état-major composé :
-a)
-b)
-c)
-d)61)
+Art. 12442) 1 La police cantonale dispose d'un état-major, dont la composition
+est fixée par le Gouvernement.95)
 2
-
-du commandant de la police cantonale;
-du chef de la gendarmerie territoriale, de son adjoint et du chef de la
-section opérations-circulation;
-du chef de la police judiciaire et de son remplaçant;
-du chef de la Section de la protection de la population et de la sécurité.
 
 L'état-major a les attributions suivantes :
 
@@ -1917,76 +1940,13 @@ c) propositions sur des sujets qui concernent le corps de police;
 d) toute autre attribution conférée par la législation.
 Commandement
 
-Art. 12542) 1 Le commandant de la police cantonale dirige le service. Il
-dispose d'un secrétariat.
-2
-
-Les services généraux ont les attributions suivantes :
-
-a) comptabilité de la police cantonale;
-b) gestion de l'habillement, de l'équipement, de l'armement et des véhicules;
-c) toute autre attribution conférée par la législation ou par le commandant de
-la police cantonale.
-3
-
-Le responsable de l'informatique a les attributions suivantes :
-
-a) gestion du parc informatique de la police cantonale, en collaboration avec
-le service informatique de l'Etat;
-b) développement des programmes spécifiques à la police cantonale, en
-collaboration avec le service informatique de l'Etat;
-c) mise à jour des systèmes informatiques de la police cantonale;
-d) toute autre attribution conférée par la législation ou par le commandant de
-la police cantonale.
-4
-
-Police judiciaire
-
-Le commandement est stationné à Delémont.
-
-Art. 12642) 1 La police judiciaire a les attributions suivantes :
-a) prévention des crimes, des délits et des contraventions;
-b) lutte contre la criminalité;
-c) recherche et identification des auteurs d'infractions;
-d) recherche de personnes, objets et véhicules;
+Art. 12542)95) Le commandant de la police cantonale dirige le service.
 
 32
 
 172.111
-e) identification judiciaire;
-f) tenue de registres et de fichiers;
-g) gestion des dossiers d'alarmes;
-h) exécution de la législation sur les armes, les explosifs et les entreprises de
-sécurité;
-i) formation de son personnel;
-j) toute autre attribution conférée par la législation ou par le commandant de
-la police cantonale.
-2
 
-Gendarmerie
-territoriale
-
-La police judiciaire est stationnée à Delémont.
-
-Art. 12742) 1 La gendarmerie territoriale a les attributions suivantes :
-a) police d'ordre et de la circulation;
-b) police administrative;
-c) desserte des postes;
-d) police judiciaire en matière de contraventions ou de délits mineurs;
-e) recherche et identification des auteurs d'infractions;
-f) collaboration avec la police judiciaire et la section opérations-circulation;
-g) formation de son personnel;
-h) toute autre attribution conférée par la législation ou par le commandant de
-la police cantonale.
-2
-
-Les postes desservis par la gendarmerie territoriale sont répartis dans les
-trois districts.
-Section
-opérationscirculation
-
-Art. 12842) La section opérations-circulation a les attributions suivantes :
-
+Art. 126 à 12842)94)
 Section de la
 protection de la
 population et de
@@ -1994,25 +1954,6 @@ la sécurité
 
 Art. 12943)61) 1 La Section de la protection de la population et de la sécurité
 est rattachée administrativement à la police cantonale.
-
-a) gestion du central d'engagement et de télécommunications;
-b) élaboration de projets liés aux transmissions;
-c) coordination des différents services d'intervention cantonaux et
-communaux;
-d) prévention des accidents;
-e) police de la route;
-f) relevés techniques d'accident;
-g) collaboration technique avec la police judiciaire dans le domaine de
-l'identification judiciaire;
-h) collaboration avec la gendarmerie territoriale;
-i) éducation routière;
-j) formation de son personnel;
-k) toute autre attribution conférée par la législation ou par le commandant de
-la police cantonale.
-
-33
-
-172.111
 2
 
 Elle a les attributions suivantes :
@@ -2053,6 +1994,9 @@ relative à la circulation routière, au contrôle et à la taxe des véhicules 
 moteur et des cycles;
 b) contrôle des entreprises autorisées à procéder aux expertises de
 véhicules à moteur;
+33
+
+172.111
 c) délivrance et retrait des permis de circulation;
 d) perception de la taxe des véhicules à moteur et des cycles;
 e) surveillance des examens de conducteurs de véhicules et des moniteurs
@@ -2060,9 +2004,6 @@ de conduite;
 f) autorisations d'exercer la profession de moniteur de conduite;
 g) contrôle de l'activité des moniteurs de conduite et des experts aux
 examens;
-34
-
-172.111
 h) délivrance et retrait des permis de conduire;
 i) comptabilité de l'Office des véhicules;
 j) toute autre attribution conférée par la législation.
@@ -2072,75 +2013,10 @@ Art. 13180) L'Office des véhicules est rattaché au même département que la
 police cantonale.
 SECTION 7 : …62)
 Art. 132 à 13962)
-SECTION 8 : Service des communes
-
-Département
-
-Art. 140 Le chef du département auquel le Service des communes est
-rattaché est responsable de la surveillance des affaires communales.
-
-Attributions
-
-Art. 141 Le Service des communes a les attributions suivantes :
-a)
-surveillance des communes et des syndicats de communes;
-b) approbation, d'entente avec les services et offices concernés, des
-règlements communaux, à l'exception des règlements d'organisation;
-c)
-approbation, d'entente avec la Trésorerie générale, des décisions
-relatives aux emprunts non exclusivement destinés au remboursement
-ou au renouvellement de dettes d'emprunts existantes, ainsi que des
-décisions relatives aux cautionnements et sûretés analogues fournis par
-les communes à des entreprises et à des œuvres d'utilité publique;
-18)
-d)
-approbation du changement de destination de fondations relevant de la
-commune et dont l'affectation est fixée dans un acte constitutif au sens
-de l'article 28 de la loi sur les communes;
-e)
-examen et contrôle des comptabilités et des situations de caisse des
-communes en collaboration avec le Contrôle des finances;
-f)
-conseils et cours de formation à l'intention des édiles communaux;
-g)
-surveillance des registres des électeurs tenus par les communes, ainsi
-que des mesures prises par celles-ci en matière d'élections et de votes
-populaires; collaboration avec la Chancellerie d'Etat dans
-l'enregistrement des résultats d'élections ou de votes populaires;
-h)
-toute autre attribution conférée par la législation.
-
-Commission
-
-Art. 142 La commission du Fonds de péréquation est adjointe au Service des
-communes.
-
-35
-
-172.111
-
-SECTION 9 : Bureau de la condition féminine
-Attributions
-
-Art. 143 1 Le Bureau de la condition féminine veille à améliorer la condition
-de la femme dans les domaines suivants : instruction et emploi, formation
-permanente et recyclage professionnel, information, maternité, travail de la
-mère au foyer, élaboration et propositions de projets d'équipement pour les
-enfants dont la mère exerce une activité professionnelle.
-2
-
-Il accomplit toute autre tâche qui lui est conférée par la législation.
-
-Commission
-féminine
-
-Art. 144 Une commission est rattachée au Bureau de la condition féminine,
-conformément à la législation spéciale. Celle-ci en fixe la composition et les
-attributions.
-
-Siège
-
-Art. 145 Le Bureau de la condition féminine a son siège à Delémont.
+SECTION 8 : …93)
+Art. 140 à 14293)
+SECTION 9 : …93)
+Art. 143 à 14593)
 SECTION 10 : Service de l'informatique
 
 Attributions
@@ -2152,10 +2028,14 @@ d'informatique;
 c) coordination des efforts tendant à introduire le traitement électronique de
 l'information dans l'administration;
 d) toute autre attribution conférée par la législation.
+
+34
+
+172.111
+
 SECTION 11 : Service des ressources humaines85)
 Art. 14783) Le Service des ressources humaines est responsable de la mise
 en œuvre de la politique du personnel de l'Etat.
-
 Attributions
 
 Art. 14883) Le Service des ressources humaines a les attributions suivantes :
@@ -2166,9 +2046,6 @@ performances, développement des compétences, gestion de l'évolution
 professionnelle, rémunération et évaluation des fonctions, personnalisation
 des conditions de travail, mesures de santé et sécurité au travail, gestion
 du réseau interne;
-36
-
-172.111
 c) traitement et versement des salaires, gestion des assurances sociales et
 des contrats collectifs d'assurance en cas de maladie et d'accidents,
 exercice du droit récursoire de l'Etat en matière de paiement de
@@ -2183,23 +2060,8 @@ réorganisations, d'études de regroupement ou de collaboration;
 g) relations avec les partenaires sociaux;
 h) toute autre attribution conférée par la législation.
 Art. 14984)
-SECTION 12 : Service de la coopération
-Compétences du
-Gouvernement
-
-Art. 150 L'aide humanitaire et la coopération relèvent du Gouvernement.
-
-Attributions
-
-Art. 151 Le Service de la coopération a les attributions suivantes :
-a) conduite et gestion des relations transfrontalières et internationales,
-bilatérales et multilatérales;
-b) conduite et gestion de la coopération culturelle, technique, humanitaire et
-de l'aide au développement;
-c) coordination de la politique et des activités du Gouvernement et de
-l'administration en matière de relations extérieures;
-d) toute autre attribution liée à la coopération et aux relations extérieures ou
-conférées par la législation.
+SECTION 12 : …93)
+Art. 150 et 15193)
 CHAPITRE X : Dispositions finales
 
 Pouvoir
@@ -2213,7 +2075,7 @@ l'administration cantonale et du présent décret, le Gouvernement précise au
 besoin l'organisation et les compétences des organes de l'administration
 cantonale.
 
-37
+35
 
 172.111
 
@@ -2260,7 +2122,7 @@ du 6 décembre 1978;
 b) l'arrêté du Parlement du 3 juillet 1980 concernant la création d'un poste de
 délégué au développement économique.
 
-38
+36
 
 172.111
 
@@ -2325,7 +2187,7 @@ Nouvelle teneur selon le ch. I du décret du 20 novembre 1996, en vigueur depuis
 janvier 1997
 2)
 
-39
+37
 
 172.111
 
@@ -2412,7 +2274,7 @@ de la formation des niveaux secondaire ll et tertiaire, en vigueur depuis le 1er
 2006 (RSJU 412.01)
 19)
 
-40
+38
 
 172.111
 46)
@@ -2505,7 +2367,7 @@ Introduit(e) par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er ja
 Nouvelle teneur selon le ch. I du décret du 12 décembre 2012, en vigueur depuis le
 1er janvier 2013
 
-41
+39
 
 172.111
 78)
@@ -2549,8 +2411,26 @@ RSJU 921.11
 Nouvelle teneur selon le ch. III de la loi du 30 septembre 2015 portant suppression du
 statut de magistrat accordé aux préposés des Offices des poursuites et faillites, en vigueur
 depuis le 8 décembre 2015
+91)
+Introduit(e) par le ch. II de la loi du 17 décembre 2014 portant modification des actes
+législatifs liés à la création de postes de délégués dans l'administration cantonale, en
+vigueur depuis le 1er janvier 2016
+92)
+Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
+actes législatifs liés à la création de postes de délégués dans l'administration cantonale, en
+vigueur depuis le 1er janvier 2016
+93)
+Abrogé(e)(s) par le ch. II de la loi du 17 décembre 2014 portant modification des actes
+législatifs liés à la création de postes de délégués dans l'administration cantonale, en
+vigueur depuis le 1er janvier 2016
+94)
+Abrogé(s) par l'article 134 de la loi du 28 janvier 2015 sur la police cantonale, en vigueur
+depuis le 1er janvier 2016 (RSJU 551.1)
+95)
+Nouvelle teneur selon l'article 134 de la loi du 28 janvier 2015 sur la police cantonale, en
+vigueur depuis le 1er janvier 2016 (RSJU 551.1)
 
-42
+40
 
 172.111
 
@@ -2574,6 +2454,7 @@ Organisation générale ........................................................
 Siège ........................................................................................................................... 14
 Secrétariat ................................................................................................................... 15
 Départements .............................................................................................................. 16
+Délégués ................................................................................................................... 16a
 CHAPITRE III : Département de la Santé et des Affaires sociales
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement ..................................................................................... 17
@@ -2588,7 +2469,7 @@ Administrateur des unités de soins psychiatriques .............................
 Conseil de la santé publique........................................................................................ 27
 Commission ................................................................................................................. 28
 
-43
+41
 
 172.111
 Article
@@ -2619,7 +2500,7 @@ Attributions ...................................................................
 Commissions................................................................................................................ 45
 (articles 46 à 48 abrogés)
 
-44
+42
 
 172.111
 
@@ -2655,7 +2536,7 @@ SECTION 6 : … (titre abrogé)
 Section des bâtiments et des domaines ...................................................................... 63
 Section des constructions routières ............................................................................. 64
 
-45
+43
 
 172.111
 
@@ -2690,7 +2571,7 @@ SECTION 4 : Office de la culture
 Attributions ................................................................................................................... 74
 Siège............................................................................................................................ 75
 Commissions................................................................................................................ 76
-46
+44
 
 172.111
 Article
@@ -2725,7 +2606,7 @@ Liaison avec la commission parlementaire de gestion et des finances.............
 CHAPITRE VIII : Chancellerie d'Etat
 SECTION 1 : Dispositions générales
 Attributions du Gouvernement et du président............................................................. 99
-47
+45
 
 172.111
 
@@ -2756,7 +2637,7 @@ SECTION 2 bis : Service du registre foncier et du registre du commerce
 Organisation............................................................................................................... 114
 Attributions ................................................................................................................. 115
 
-48
+46
 
 172.111
 Article
@@ -2781,31 +2662,26 @@ Attributions....................................................................
 Siège et rattachement................................................................................................ 131
 SECTION 7 : Service de la sécurité et de la protection
 (articles 132 à 139 abrogés)
-SECTION 8 : Service des communes
-Département .............................................................................................................. 140
-Attributions................................................................................................................. 141
-Commission ............................................................................................................... 142
-SECTION 9 : Bureau de la condition féminine
-Attributions................................................................................................................. 143
-Commission féminine ................................................................................................ 144
-Siège ......................................................................................................................... 145
+SECTION 8 : … (titre abrogé)
+(articles 140 à 142 abrogés)
+SECTION 9 : … (titre abrogé)
+(articles 143 à 145 abrogés)
 SECTION 10 : Service de l'informatique
 Attributions................................................................................................................. 146
-49
+SECTION 11 : Service du personnel
+................................................................................................................................... 147
+Attributions................................................................................................................. 148
+(article 149 abrogé)
+47
 
 172.111
 Article
-SECTION 11 : Service du personnel
-................................................................................................................................... 147
-Attributions ................................................................................................................. 148
-(article 149 abrogé)
-SECTION 12 : Service de la coopération
-Compétences du Gouvernement ............................................................................... 150
-Attributions ................................................................................................................. 151
+SECTION 12 : … (titre abrogé)
+(articles 150 et 151 abrogés)
 CHAPITRE X : Dispositions finales
 Pouvoir d'organisation du Gouvernement et de l'administration................................. 152
 Modification des appellations ..................................................................................... 153
 Abrogation du droit en vigueur ................................................................................... 154
 Entrée en vigueur....................................................................................................... 155
 
-50
+48
