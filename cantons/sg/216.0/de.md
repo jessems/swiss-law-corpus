@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.0"
 title: "Gesetz über die Pädagogische Hochschule St.Gallen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.0/versions/160/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.0/versions/1964/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16682"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pädagogische Hochschule St.Gallen\*
 
 (GPHSG)
 
-vom 19.04.2006 (Stand 24.04.2012)
+vom 19.04.2006 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -91,10 +91,11 @@ als Gesetz:[^2]
 <sup>2</sup> Er:
 
 - a) wählt den Rat der Hochschule;
-- b) erteilt den allgemeinen Auftrag, soweit dieser sich nicht aus diesem Erlass ergibt;
-- c) beschliesst den Kantonsbeitrag und nimmt Kenntnis vom besonderen Leistungsauftrag;
+- b)\* genehmigt den Leistungsauftrag;
+- c)\* beschliesst den Kantonsbeitrag;
+- c<sup>bis</sup>)\* nimmt Kenntnis vom Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags;
 - d) …
-- e) nimmt vom Geschäftsbericht Kenntnis.
+- e)\* nimmt im Rahmen des Geschäftsberichts der Regierung Kenntnis von der Geschäftsführung der Hochschule.
 
 <sup>3</sup> Mitglieder des Rates der Hochschule können dreimal wiedergewählt werden.
 
@@ -106,28 +107,34 @@ als Gesetz:[^2]
 
 - a) Erlass von Verordnungsvorschriften über Besoldung und berufliche Vorsorge von Lehrkörper sowie übrigem Personal;
 - b) Genehmigung von Statut, Studienordnung und Gebührentarif;
-- c) Erteilung des besonderen Leistungsauftrags;
+- c)\* Erteilung des Leistungsauftrags;
+- c<sup>bis</sup>)\* Beantragung des Kantonsbeitrags;
+- c<sup>ter</sup>)\* Genehmigung des Berichts über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags;
+- c<sup>quater</sup>)\* Erlass von Vorschriften über:
+  -  Rechnungslegung und -konsolidierung;
+  -  Bildung und Verwendung von Eigenkapital;
+  -  Berichterstattung;
 - d) Genehmigung der Wahl der Rektorin oder des Rektors.
 
 ###### Art. 9 Finanzkontrolle
 
-<sup>1</sup> Die kantonale Finanzkontrolle prüft das Rechnungswesen.
+<sup>1</sup> Die kantonale Finanzkontrolle prüft das Rechnungswesen und die Jahresrechnung.\*
 
-# (4.) IV. Aufträge und Finanzierung
+<sup>2</sup> Besondere Aufträge erfüllt sie nach Massgabe der allgemeinen gesetzlichen Vorschriften.[^3]\*
 
-###### Art. 10 Allgemeiner Auftrag
+# (4.) IV. Steuerung\*
 
-<sup>1</sup> Der allgemeine Auftrag richtet sich nach Art. 2 und 3 dieses Erlasses. Er kann erweitert werden.
+###### Art. 10 Leistungsauftrag\*
 
-<sup>2</sup> Mit dem allgemeinen Auftrag können Wirkungsziele festgelegt werden.
+<sup>1</sup> Der Leistungsauftrag richtet sich nach Art. 2 und 3 dieses Erlasses sowie nach dem Statut.[^4] Er schafft den Rahmen für Lehre, Forschung und Dienstleistungen von hoher Qualität und Wettbewerbsfähigkeit.[^5]\*
 
-<sup>3</sup> Der allgemeine Auftrag wird jährlich mit dem Voranschlag des Kantons überprüft.
+<sup>2</sup> Mit dem Leistungsauftrag können Wirkungsziele festgelegt werden.\*
 
-###### Art. 11 Besonderer Leistungsauftrag
+<sup>3</sup> Der Leistungsauftrag wird für vier Jahre erteilt und auf Beginn des dritten Kalenderjahrs nach Beginn der Amtsdauer für Behörden des Kantons[^6] erneuert. \*
 
-<sup>1</sup> Der besondere Leistungsauftrag wird jährlich erteilt.
+###### Art. 11\* …
 
-###### Art. 12 Finanzierung
+###### Art. 12 Finanzierung a) allgemein\*
 
 <sup>1</sup> Die Hochschule finanziert ihre Ausgaben durch:
 
@@ -135,7 +142,50 @@ als Gesetz:[^2]
 - b) Kantonsbeitrag;
 - c) übrige Einnahmen.
 
-<sup>2</sup> Der Kantonsbeitrag wird mit dem Voranschlag des Kantons in Form eines Globalkredits beschlossen.
+<sup>2</sup> …\*
+
+###### Art. 12a\* b) Kantonsbeitrag
+
+<sup>1</sup> Der Kantonsbeitrag stellt die Erfüllung des Leistungsauftrags sicher.
+
+<sup>2</sup> Er wird für vier Jahre beschlossen und auf Beginn des dritten Kalenderjahrs nach Beginn der Amtsdauer für Behörden des Kantons[^7] erneuert.
+
+<sup>3</sup> Im Finanzhaushalt des Kantons ist der Beitrag an die Hochschule ein Sonderkredit[^8] der laufenden Rechnung[^9]. Der Anteil der Löhne passt sich einer Änderung der Löhne für die Angestellten im Staatsdienst[^10] an.
+
+###### Art. 12b\* Umsetzungsautonomie der Hochschule a) Grundsatz
+
+<sup>1</sup> Die Hochschule erfüllt den Leistungsauftrag und verwendet den Kantonsbeitrag sowie die weiteren Mittel autonom.
+
+<sup>2</sup> Sie führt die Jahresrechnung nach Massgabe der Verordnungsvorschriften der Regierung über die Rechnungslegung.
+
+###### Art. 12c\* b) unternehmerisches Handeln
+
+<sup>1</sup> Die Hochschule nutzt im Rahmen der Erfüllung des Leistungsauftrags Chancen und trägt Risiken.
+
+<sup>2</sup> Zur Wahrung der Entwicklungs- und Risikofähigkeit bildet und verwendet sie nach Massgabe der Verordnungsvorschriften der Regierung Eigenkapital.
+
+<sup>3</sup> Stellen unvorhersehbare Entwicklungen oder ausserordentliche Umstände die Erfüllung des Leistungsauftrags in Frage, beantragt die Hochschule eine Anpassung des Leistungsauftrags oder des Kantonsbeitrags.
+
+###### Art. 12d\* c) Kontrolle und Berichterstattung
+
+<sup>1</sup> Die Hochschule verfügt über ein den Risiken angemessenes internes Kontrollsystem und Risikomanagement.
+
+<sup>2</sup> Sie erstattet nach Massgabe der Verordnungsvorschriften der Regierung:
+
+- a) jährlich einen Geschäftsbericht. Dieser äussert sich insbesondere zum Stand der Leistungserbringung und Mittelverwendung;
+- b) alle vier Jahre einen Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags.
+
+###### Art. 12e\* Immobilien a) Grundsatz
+
+<sup>1</sup> Der Kanton stellt der Hochschule die Immobilien zur Verfügung, die sie zur Erfüllung des Leistungsauftrags benötigt.
+
+<sup>2</sup> Die Hochschule entrichtet eine Abgeltung für die Nutzung auf der Grundlage einer betriebswirtschaftlichen Vollkostenrechnung.
+
+<sup>3</sup> Sie sorgt für den kleinen Unterhalt.
+
+###### Art. 12f\* b) Ausnahme
+
+<sup>1</sup> Soweit die vom Kanton zur Verfügung gestellten Immobilien den Bedarf nach dem Leistungsauftrag nicht abdecken, kann die Hochschule Mietverträge abschliessen.
 
 # (5.) V. Organe
 
@@ -153,8 +203,9 @@ als Gesetz:[^2]
 <sup>2</sup> Ihm obliegen insbesondere:
 
 - a) Erlass von Statut, Studienordnung und Gebührentarif;
-- b) Vorbereitung des besonderen Leistungsauftrags;
-- c) Erstellung von Voranschlag, Rechnung und Geschäftsbericht;
+- b)\* Beantragung von Leistungsauftrag und Kantonsbeitrag;
+- b<sup>bis</sup>)\* Beschluss des Berichts über die Erfüllung des Leistungsauftrags und die Verwendung des Kantonsbeitrags;
+- c)\* Beschluss von Voranschlag, Jahresrechnung und Geschäftsbericht;
 - d) Erteilung von Aufträgen für anwendungsorientierte Forschung und Entwicklung;
 - e) Wahl der Rektorin oder des Rektors und von Prorektorinnen oder Prorektoren auf eine Amtsdauer von vier Jahren. Die Amtsdauer beginnt am 1. September nach Beginn der Amtsdauer des Rates der Hochschule;
 - f) Wahl der Verwaltungsdirektorin oder des Verwaltungsdirektors;
@@ -210,6 +261,7 @@ als Gesetz:[^2]
 <sup>2</sup> Ihr oder ihm obliegen insbesondere:
 
 - a) Führung der Hochschule;
+- a<sup>bis</sup>)\* Vorbereitung der Anträge und Beschlüsse des Rates der Hochschule zu Leistungsauftrag und Kantonsbeitrag sowie zur Berichterstattung;
 - b) Vorsitz in Konvent und Rektorat;
 - c) Erlass von Verfügungen, soweit die Gesetzgebung nichts anderes bestimmt.
 
@@ -263,13 +315,13 @@ als Gesetz:[^2]
 
 <sup>1</sup> Rechte und Pflichten der Studierenden richten sich nach Statut, Studienordnung und Gebührentarif.
 
-<sup>2</sup> Für das Disziplinarrecht gilt sachgemäss das Gesetz über die Universität St.Gallen vom 26. Mai 1988.[^3]
+<sup>2</sup> Für das Disziplinarrecht gilt sachgemäss das Gesetz über die Universität St.Gallen vom 26. Mai 1988.[^11]
 
 # (9.) IX. Rechtspflege
 
 ###### Art. 26 Gesetz über die Verwaltungsrechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^4], soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^12], soweit dieser Erlass nichts anderes bestimmt.
 
 ###### Art. 27 Rekurskommission
 
@@ -295,18 +347,18 @@ als Gesetz:[^2]
 
 # (10.) X. Schlussbestimmungen
 
-###### Art. 30 [^5]
+###### Art. 30 [^13]
 
-###### Art. 31 [^6]
+###### Art. 31 [^14]
 
-###### Art. 32 [^7]
+###### Art. 32 [^15]
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) Gesetz über die Pädagogische Hochschule vom 12. Juni 1980;[^8]
-- b) Gesetz über die Pädagogische Hochschule Rorschach vom 17. Juni 1999.[^9]
+- a) Gesetz über die Pädagogische Hochschule vom 12. Juni 1980;[^16]
+- b) Gesetz über die Pädagogische Hochschule Rorschach vom 17. Juni 1999.[^17]
 
 ###### Art. 34 Übergangsbestimmung
 
@@ -318,6 +370,10 @@ als Gesetz:[^2]
 ###### Art. 35 Vollzug
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
+
+###### Art. 36\* Übergangsbestimmung des II. Nachtrags vom 28. April 2015[^18]
+
+<sup>1</sup> Der erste Leistungsauftrag und der erste Kantonsbeitrag nach diesem Erlass werden auf Beginn des Jahres 2016 erteilt und beschlossen. Sie gelten für die Jahre 2016 bis 2018.
 
 nGS 41–39
 
@@ -331,6 +387,35 @@ nGS 41–39
 | Art. 2 | geändert | 47–74 | 24.04.2012 | *keine Angabe* |
 | Art. 3 | geändert | 47–74 | 24.04.2012 | *keine Angabe* |
 | Art. 7 | geändert | 47–74 | 24.04.2012 | *keine Angabe* |
+| Art. 7, Abs. 2, b) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 7, Abs. 2, c) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 7, Abs. 2, c<sup>bis</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 7, Abs. 2, e) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 8, Abs. 2, c) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 8, Abs. 2, c<sup>bis</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 8, Abs. 2, c<sup>ter</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 8, Abs. 2, c<sup>quater</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 9, Abs. 1 | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 9, Abs. 2 | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Gliederungstitel 4. | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 10 | Artikeltitel geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 10, Abs. 1 | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 10, Abs. 2 | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 10, Abs. 3 | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 11 | aufgehoben | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12 | Artikeltitel geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12, Abs. 2 | aufgehoben | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12a | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12b | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12c | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12d | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12e | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 12f | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 14, Abs. 2, b) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 14, Abs. 2, b<sup>bis</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 14, Abs. 2, c) | geändert | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 19, Abs. 2, a<sup>bis</sup>) | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
+| Art. 36 | eingefügt | 2015-077 | 28.04.2015 | 01.01.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -342,13 +427,51 @@ nGS 41–39
 | 24.04.2012 | *keine Angabe* | Art. 2 | geändert | 47–74 |
 | 24.04.2012 | *keine Angabe* | Art. 3 | geändert | 47–74 |
 | 24.04.2012 | *keine Angabe* | Art. 7 | geändert | 47–74 |
+| 28.04.2015 | 01.01.2016 | Art. 7, Abs. 2, b) | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 7, Abs. 2, c) | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 7, Abs. 2, c<sup>bis</sup>) | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 7, Abs. 2, e) | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 8, Abs. 2, c) | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 8, Abs. 2, c<sup>bis</sup>) | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 8, Abs. 2, c<sup>ter</sup>) | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 8, Abs. 2, c<sup>quater</sup>) | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 9, Abs. 1 | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 9, Abs. 2 | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Gliederungstitel 4. | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 10 | Artikeltitel geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 10, Abs. 1 | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 10, Abs. 2 | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 10, Abs. 3 | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 11 | aufgehoben | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12 | Artikeltitel geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12, Abs. 2 | aufgehoben | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12a | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12b | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12c | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12d | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12e | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 12f | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 14, Abs. 2, b) | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 14, Abs. 2, b<sup>bis</sup>) | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 14, Abs. 2, c) | geändert | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 19, Abs. 2, a<sup>bis</sup>) | eingefügt | 2015-077 |
+| 28.04.2015 | 01.01.2016 | Art. 36 | eingefügt | 2015-077 |
 
 [^1]: ABl 2005, 1469 ff.
 [^2]: Abgekürzt GPHSG. Vom Kantonsrat erlassen am 22. Februar 2006; nach unbenützter Referendumsfrist rechtsgültig geworden am 19. April 2006; in Vollzug ab 1. April 2006.
-[^3]: sGS 217.11.
-[^4]: sGS 951.1.
-[^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^8]: sGS 215.2.
-[^9]: sGS 216.1.
+[^3]: Art. 42k StVG, sGS 140.1.
+[^4]: sGS 216.15.
+[^5]: Art. 1 Abs. 1 und Art. 27 HFKG, SR 414.20.
+[^6]: Art. 1 ADG, sGS 117.1.
+[^7]: Art. 1 ADG, sGS 117.1.
+[^8]: Art. 52 Abs. 3 und Art. 65 Bst. b StVG, sGS 140.1.
+[^9]: Art. 47 und Art. 48 StVG, sGS 140.1.
+[^10]: Art. 37 und Art. 38 PersG, sGS 143.1.
+[^11]: sGS 217.11.
+[^12]: sGS 951.1.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: sGS 215.2.
+[^17]: sGS 216.1.
+[^18]: nGS 2015-077.
