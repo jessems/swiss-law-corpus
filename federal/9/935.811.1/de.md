@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/768"
 title: "Verordnung des EDI vom 25. November 2013 über Umfang und Akkreditierung der Weiterbildungsgänge der Psychologieberufe (AkkredV-PsyG)"
 short: "AkkredV-PsyG"
 lang: "de"
-version: "2015-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150602-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Weiterbildungsgänge der Psychologieberufe
 935.811.1
 
 (AkkredV-PsyG)
-vom 25. November 2013 (Stand am 2. Juni 2015)
+vom 25. November 2013 (Stand am 1. Januar 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 2 und 5 Absätze 1 und 2 der Psychologieberufeverordnung
@@ -59,11 +59,8 @@ b.
 für das Fachgebiet der Kinder- und Jugendpsychologie: in Anhang 2;
 
 c.3 für das Fachgebiet der Gesundheitspsychologie: in Anhang 3;
-d.4 für das Fachgebiet der Neuropsychologie: in Anhang 4.
-2 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhalt-
-
-lich, strukturell und prozedural geeignet ist, die Weiterbildungsziele nach Artikel 5
-PsyG5 zu erreichen.
+d.4 für das Fachgebiet der Neuropsychologie: in Anhang 4;
+e.5 für das Fachgebiet der klinischen Psychologie: in Anhang 5.
 
 AS 2013 4319
 1
@@ -77,14 +74,20 @@ Eingefügt durch Ziff. I der V des EDI vom 22. April 2015, in Kraft seit 1. Juni
 Eingefügt durch Ziff. I der V des EDI vom 22. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1267).
 5
-SR 935.81
+Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5827).
 
 1
 
 935.811.1
-Art. 3
 
 Dienstleistungsgewerbe
+
+2 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhalt-
+
+lich, strukturell und prozedural geeignet ist, die Weiterbildungsziele nach Artikel 5
+PsyG6 zu erreichen.
+Art. 3
 
 Einreichung des Akkreditierungsgesuchs
 
@@ -103,7 +106,7 @@ Gesuchsbearbeitung
 
 1 Das BAG prüft die Vollständigkeit des Akkreditierungsgesuchs gemäss Artikel 14
 
-Absatz 2 PsyG6.
+Absatz 2 PsyG7.
 2 Ist das Akkreditierungsgesuch vollständig, so leitet das BAG das Gesuch dem
 
 Akkreditierungsorgan nach Artikel 5 Absatz 3 PsyV zur Fremdevaluation weiter.
@@ -111,7 +114,7 @@ Art. 5
 
 Publikation der Akkreditierungsentscheide
 
-Die Akkreditierungsinstanz publiziert die Liste der akkreditierten Weiterbildungsgänge im Internet7.
+Die Akkreditierungsinstanz publiziert die Liste der akkreditierten Weiterbildungsgänge im Internet8.
 Art. 6
 
 Evaluation der Akkreditierungsverfahren
@@ -132,17 +135,19 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 6
 7
+8
 
 2
 
+SR 935.81
 SR 935.81
 www.bag.admin.ch > Themen > Gesundheitsberufe > Akkreditierung Gesundheitsberufe
 > Weiterbildung Psychologieberufe
 
 935.811.1
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 Anhang 1
 (Art. 2 Abs. 1 Bst. a)
@@ -155,7 +160,7 @@ Umfang zu enthalten:
 a.
 
 Wissen und Können:
-mindestens 500 Einheiten8;
+mindestens 500 Einheiten9;
 
 b.
 
@@ -168,7 +173,7 @@ im Einzelsetting,
 4. weitere Einheiten Supervision oder Selbsterfahrung: mindestens
 50 weitere Einheiten Supervision oder Selbsterfahrung, je nach Ausrichtung des Weiterbildungsgangs,
 5. klinische Praxis: mindestens 2 Jahre zu 100 % in einer Einrichtung der
-psychosozialen Versorgung; davon mindestens 1 Jahr in einer Einrichtung der ambulanten oder stationären psychotherapeutisch-psychiatrischen Versorgung.9
+psychosozialen Versorgung; davon mindestens 1 Jahr in einer Einrichtung der ambulanten oder stationären psychotherapeutisch-psychiatrischen Versorgung.10
 
 B. Qualitätsstandards der Akkreditierung
 Grundsatz:
@@ -177,8 +182,8 @@ Absolventinnen und Absolventen zu fachlich und zwischenmenschlich kompetenten
 Psychotherapeutinnen und -therapeuten sowie ihre Befähigung zur eigenverantwortlichen Berufsausübung.
 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhaltlich, strukturell und prozedural geeignet ist, diese Zielsetzung zu erreichen.
 
-8
 9
+10
 
 Eine Einheit entspricht mindestens 45 Minuten
 Bei Teilzeitbeschäftigung verlängert sich die Dauer entsprechend
@@ -216,7 +221,7 @@ Ziele des Weiterbildungsgangs
 
 Die einzelnen Lernziele sind ausformuliert und publiziert. Ihr Beitrag zur
 Zielsetzung des Weiterbildungsgangs ist beschrieben. Die Lernziele nehmen
-die Weiterbildungsziele gemäss Artikel 5 PsyG10 auf.
+die Weiterbildungsziele gemäss Artikel 5 PsyG11 auf.
 
 1.2.2
 
@@ -271,14 +276,14 @@ Die verantwortliche Organisation stellt sicher, dass die finanzielle, personelle
 Die technische Infrastruktur an den Weiterbildungsorten ist zeitgemäss. Sie
 erlaubt den Einsatz verschiedener Lehr- und Lernformen.
 
-10
+11
 
 4
 
 SR 935.81
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
 
@@ -403,8 +408,8 @@ erwirbt. Sie stellt sicher, dass die Praxiserfahrung in geeigneten Einrichtungen
 
 6
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
 
@@ -526,8 +531,8 @@ Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehe
 
 935.811.1
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 Anhang 2
 (Art. 2 Abs. 1 Bst. b)
@@ -539,13 +544,13 @@ Die Weiterbildung in Kinder- und Jugendpsychologie umfasst die folgenden Element
 a.
 
 Wissen und Können:
-mindestens 500 Einheiten11;
+mindestens 500 Einheiten12;
 
 b.
 
 praktische Ausbildung:
 1. eigene kinder- und jugendpsychologische Tätigkeit: mindestens 2 Jahre
-zu 80 % in einer kinder- und jugendpsychologischen Einrichtung12,
+zu 80 % in einer kinder- und jugendpsychologischen Einrichtung13,
 2. Praxisbegleitung und -evaluation: insgesamt mindestens 200 Einheiten.
 Davon mindestens 80 Einheiten Supervision im eigentlichen Sinne,
 wovon mindestens 20 Einheiten im Einzelsetting. Die restlichen Einheiten können aus anderen Formen der Praxisbegleitung und -evaluation bestehen (z. B. Fallstudien, Praxisforschung, Intervision).
@@ -579,8 +584,8 @@ gesetzt werden. Die Schwerpunktsetzung wird begründet.
 
 Ziele des Weiterbildungsgangs
 
-11
 12
+13
 
 Eine Einheit entspricht mindestens 45 Minuten
 Bei kleinerem Beschäftigungsgrad verlängert sich die Dauer entsprechend
@@ -595,7 +600,7 @@ Dienstleistungsgewerbe
 
 Die einzelnen Lernziele sind ausformuliert und publiziert. Ihr Beitrag zur
 Zielsetzung des Weiterbildungsgangs ist beschrieben. Die Lernziele nehmen
-die Weiterbildungsziele nach Artikel 5 PsyG13 auf.
+die Weiterbildungsziele nach Artikel 5 PsyG14 auf.
 
 1.2.2
 
@@ -677,14 +682,14 @@ Weiterbildungsteile
 Die Weiterbildung umfasst die folgenden Weiterbildungsteile: Wissen und
 Können (theoretisches und praktisches Fachwissen) und praktische Ausbildung.
 
-13
+14
 
 10
 
 SR 935.81
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
 
@@ -808,8 +813,8 @@ eine postgraduale Weiterbildung im Fachgebiet der Weiterbildungstätigkeit.
 
 Qualifikationen der Supervisorinnen und Supervisoren
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
 
@@ -867,7 +872,7 @@ Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehe
 
 Dienstleistungsgewerbe
 
-Anhang 314
+Anhang 315
 (Art. 2 Abs. 1 Bst. c)
 
 Umfang der Weiterbildung und Qualitätsstandards
@@ -878,7 +883,7 @@ folgendem Umfang:
 a.
 
 theoretische und methodische Weiterbildung:
-mindestens 400 Einheiten15 (Kurse, Seminare, Workshops, E-Learning etc.)
+mindestens 400 Einheiten16 (Kurse, Seminare, Workshops, E-Learning etc.)
 
 b.
 
@@ -898,16 +903,9 @@ Zielsetzung des Weiterbildungsgangs in Gesundheitspsychologie ist die Qualifizie
 kompetenten Gesundheitspsychologinnen und -psychologen sowie ihre Befähigung
 zur eigenverantwortlichen Berufsausübung.
 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhaltlich, strukturell und prozedural geeignet ist, diese Zielsetzung zu erreichen.
-1
 
-Prüfbereich: Leitbild und Ziele
-
-1.1
-
-Leitbild
-
-14
 15
+16
 
 14
 
@@ -915,10 +913,18 @@ Eingefügt durch Ziff. II der V des EDI vom 22. April 2015, in Kraft seit 1. Jun
 (AS 2015 1267).
 Eine Einheit entspricht mindestens 45 Minuten
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
+
+1
+
+Prüfbereich: Leitbild und Ziele
+
+1.1
+
+Leitbild
 
 1.1.1
 
@@ -1004,15 +1010,14 @@ Grundsätze
 
 Die Weiterbildung vermittelt umfassendes, wissenschaftlich fundiertes und
 empirisch gesichertes Wissen und Können auf dem Gebiet der Gesundheitspsychologie, welches für Gesundheitsförderung und Krankheitsprävention,
-die Analyse und das Verständnis von Gesundheits- und Krankheitsverhalten,
-für die Beratung und Begleitung Kranker und ihrer Angehörigen sowie für
-
 15
 
 935.811.1
 
 Dienstleistungsgewerbe
 
+die Analyse und das Verständnis von Gesundheits- und Krankheitsverhalten,
+für die Beratung und Begleitung Kranker und ihrer Angehörigen sowie für
 die Analyse und die Verbesserung der gesundheitspsychologischen Praxis
 und des Gesundheitssystems grundlegend ist.
 3.1.2
@@ -1061,17 +1066,19 @@ Berufspflichten;
 d. Vermittlung grundlegender Kenntnisse des Gesundheitsversorgungssystems;
 e. Vermittlung der Grundlagen und Abgrenzungen von Nachbardisziplinen (z. B. klinische Psychologie, Verhaltensmedizin, Gesundheitsökonomie, Neurowissenschaften, Gesundheitsanthropologie etc.);
 f. Vermittlung grundlegender Kenntnisse der Epidemiologie, Krankheitsund Todesursachen, der Verhaltensepidemiologie und der Biostatistik;
-g. Vermittlung von Grundkenntnissen über das schweizerische Rechts-,
-Sozial- und Versicherungswesen und seine Institutionen.
 
 16
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
+g.
 3.4
 
 935.811.1
+
+Vermittlung von Grundkenntnissen über das schweizerische Rechts-,
+Sozial- und Versicherungswesen und seine Institutionen.
 
 Praktische Ausbildung
 Die verantwortliche Organisation achtet darauf, dass jede/r Weiterzubildende während der Weiterbildung genügend gesundheitspsychologische Praxiserfahrung in mindestens einem Schwerpunkt der Gesundheitspsychologie
@@ -1203,10 +1210,10 @@ Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehe
 
 935.811.1
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
-Anhang 416
+Anhang 417
 (Art. 2 Abs. 1 Bst. d)
 
 Umfang der Weiterbildung und Qualitätsstandards
@@ -1217,7 +1224,7 @@ Sie umfasst die folgenden Elemente in folgendem Umfang:
 a.
 
 Theoretische Weiterbildung:
-Wissen und Können: mindestens 500 Einheiten17 (Kurse, Seminare, Workshops, E-Learning)
+Wissen und Können: mindestens 500 Einheiten18 (Kurse, Seminare, Workshops, E-Learning)
 
 b.
 
@@ -1227,7 +1234,7 @@ verschiedenen, ambulanten oder stationären Einrichtungen, in welchen
 Menschen mit verschiedenen neuropsychologischen Störungs- und
 Krankheitsbildern diagnostiziert, therapiert und/oder rehabilitiert werden..
 2. eigene klinisch-neuropsychologisch behandelte Fälle: mindestens 180
-verschiedene, nachgewiesene18 neuropsychologisch behandelte Fälle
+verschiedene, nachgewiesene19 neuropsychologisch behandelte Fälle
 unterschiedlicher Aetiologie; davon mindestens 10 umfassend dokumentierte Fälle (Fallberichte).
 3. Supervision: mindestens 200 Einheiten fallbezogene Supervision.
 
@@ -1239,10 +1246,10 @@ Neuropsychologinnen und -psychologen sowie ihre Befähigung zur Berufsausübung
 in eigener fachlicher Verantwortung.
 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhaltlich, strukturell und prozedural geeignet ist, diese Zielsetzung zu erreichen.
 
-16
-
 17
+
 18
+19
 
 Eingefügt durch Ziff. II der V des EDI vom 22. April 2015, in Kraft seit 1. Juni 2015
 (AS 2015 1267). Die Berichtigung vom 2. Juni 2015 betrifft nur den italienischen Text
@@ -1352,8 +1359,8 @@ empirisch gesichertes Wissen über die Zusammenhänge zwischen Hirnfunktionen un
 
 20
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
 
@@ -1486,15 +1493,16 @@ Bescheinigung von Weiterbildungsleistungen
 Erbrachte Weiterbildungsleistungen und absolvierte Weiterbildungsteile
 werden auf Verlangen der Weiterzubildenden bescheinigt.
 
-4.3
 22
 
-Beratung und Unterstützung
-
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
 
 935.811.1
+
+4.3
+
+Beratung und Unterstützung
 
 4.3.1
 
@@ -1564,18 +1572,409 @@ werden systematisch in die Gestaltung und Entwicklung des Weiterbildungsgangs ei
 
 Evaluation
 
+23
+
+935.811.1
+
+Dienstleistungsgewerbe
+
 6.2.1
 
 Der Weiterbildungsgang wird periodisch evaluiert. Die Ergebnisse der
 Evaluation werden für die systematische Weiterentwicklung des Weiterbildungsgangs verwendet.
 
-23
-
-935.811.1
 6.2.2
+
+Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehemaliger Absolventinnen und Absolventen sowie der Weiterbildnerinnen und Weiterbildner
 
 24
 
+935.811.1
+
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
+
+Anhang 520
+(Art. 2 Abs. 1 Bst. e)
+
+Umfang der Weiterbildung und Qualitätsstandards
+der Akkreditierung im Fachgebiet klinische Psychologie
+A. Umfang der Weiterbildung in klinischer Psychologie
+Die Weiterbildung in klinischer Psychologie umfasst die folgenden Elemente in
+folgendem Umfang:
+a.
+
+theoretische Weiterbildung:
+Wissen und Können: mindestens 500 Einheiten21, (Kurse, Seminare, Workshops, E-Learning etc.);
+
+b.
+
+praktische Weiterbildung:
+1. klinisch-psychologische Praxis: Mindestens 3600 Stunden supervidierte
+klinisch-psychologische Tätigkeit in mindestens zwei verschiedenen
+ambulanten und stationären Einrichtungen, die klinisch-psychologische
+Leistungen erbringen und in denen Menschen mit verschiedenen Typen
+psychologischer Probleme und Störungen abgeklärt, beraten, behandelt
+und/oder rehabilitiert werden,
+2. eigene klinisch-psychologisch behandelte Fälle: mindestens 90 verschiedene, nachgewiesene22 behandelte Fälle unterschiedlicher Ätiologie; davon mindestens 10 umfassend dokumentierte Fälle (Fallberichte),
+3. Supervision: mindestens 150 Einheiten,
+4. Selbsterfahrung: mindestens 30 Einheiten.
+
+B. Qualitätsstandards der Akkreditierung
+0
+
+Grundsätze
+
+0.1
+
+Zielsetzung des Weiterbildungsgangs in klinischer Psychologie ist die Qualifizierung der Absolventinnen und Absolventen zu fachlich und zwischenmenschlich kompetenten klinischen Psychologinnen und Psychologen sowie
+ihre Befähigung zur eigenverantwortlichen Berufsausübung.
+
+0.2
+
+Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang
+inhaltlich, strukturell und prozedural geeignet ist, diese Zielsetzung zu erreichen.
+
+20
+21
+22
+
+Eingefügt durch Ziff. II der V des EDI vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5827).
+Eine Einheit entspricht mindestens 45 Minuten.
+Tabellarischer, vom/von den Supervisoren visierter Nachweis der behandelten Fälle
+(anonymisierte Listung von Alter, Geschlecht, Diagnose/Ätiologie und Behandlung)
+
+25
+
+935.811.1
+
 Dienstleistungsgewerbe
 
-Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehemaliger Absolventinnen und Absolventen sowie der Weiterbildnerinnen und Weiterbildner
+1
+
+Prüfbereich: Leitbild und Ziele
+
+1.1
+
+Leitbild
+
+1.1.1
+
+Das Selbstverständnis, die Grundprinzipien sowie die Ziele der für den
+Weiterbildungsgang verantwortlichen Organisation sind in einem Leitbild
+formuliert und publiziert.
+
+1.1.2
+
+Aus dem Leitbild geht hervor, welche Schwerpunkte im Weiterbildungsgang
+gesetzt werden. Die Schwerpunktsetzung wird begründet.
+
+1.2
+
+Ziele des Weiterbildungsgangs
+
+1.2.1
+
+Die einzelnen Lernziele sind ausformuliert und publiziert. Ihr Beitrag zur
+Zielsetzung des Weiterbildungsgangs ist beschrieben. Die Lernziele nehmen
+die Weiterbildungsziele nach Artikel 5 PsyG auf.
+
+1.2.2
+
+Die Lerninhalte sowie die Lehr- und Lernformen sind auf die Zielsetzung
+des Weiterbildungsgangs und seine Lernziele ausgerichtet.
+
+2
+
+Prüfbereich: Rahmenbedingungen der Weiterbildung
+
+2.1
+
+Zulassungsbedingungen, Dauer und Kosten
+
+2.1.1
+
+Die Zulassungsbedingungen und die Dauer der Weiterbildung sind in Übereinstimmung mit den Artikeln 6 und 7 PsyG geregelt und publiziert.
+
+2.1.2
+
+Die im Minimum zu erwartenden Gesamtkosten der Weiterbildung sind
+transparent ausgewiesen und publiziert. Es ist ersichtlich, aus welchen Teilkosten sich die Gesamtkosten zusammensetzen.
+
+2.2
+
+Organisation
+
+2.2.1
+
+Die verschiedenen Verantwortlichkeiten, Funktionen und Abläufe innerhalb
+des Weiterbildungsgangs sind festgelegt und für die verschiedenen Anspruchsgruppen einsehbar.
+
+2.2.2
+
+Die verschiedenen Rollen und Funktionen der verschiedenen Weiterbildnerinnen und Weiterbildner innerhalb eines Weiterbildungsgangs sind definiert
+und angemessen getrennt.
+
+2.3
+
+Ausstattung
+
+2.3.1
+
+Die verantwortliche Organisation stellt sicher, dass die finanzielle, personelle und technische Ausstattung des Weiterbildungsgangs die ziel- und qualitätsgerechte Durchführung der gesamten Weiterbildung erlaubt.
+
+2.3.2
+
+Die technische Infrastruktur an den Weiterbildungsorten ist zeitgemäss. Sie
+erlaubt den Einsatz geeigneter Lehr- und Lernformen.
+
+26
+
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
+
+935.811.1
+
+3
+
+Prüfbereich: Inhalte der Weiterbildung
+
+3.1
+
+Grundsätze
+
+3.1.1
+
+Die Weiterbildung vermittelt umfassendes, theoretisch und empirisch gesichertes Wissen über die psychologischen Prozesse (kognitive, behaviorale,
+affektive, relationale und motivationale Prozesse), die biologischen und sozialen Faktoren sowie über kritische Lebensereignisse, welche zur Entstehung, Aufrechterhaltung und Entwicklung von psychologischen Schwierigkeiten und Störungen beitragen. Die Weiterbildung zielt darauf ab, ihre
+Absolventinnen und Absolventen zur klinisch-psychologischen Arbeit mit
+Kindern, Jugendlichen, Erwachsenen und alten Menschen in verschiedenen
+Kontexten und Settings (Individuum, Beziehung, Familie, Schule, Arbeit,
+Gesundheit, Behinderung etc.) zu befähigen.
+
+3.1.2
+
+Die Inhalte der Weiterbildung entsprechen dem aktuellen wissenschaftlichen
+Erkenntnisstand im Fachgebiet.
+
+3.2
+
+Umfang und Elemente der Weiterbildung
+
+3.2.1
+
+Die Weiterbildung umfasst die theoretische Weiterbildung (Wissen und
+Können) und die praktische Weiterbildung (klinisch-psychologische Praxis,
+eigene klinisch-psychologisch behandelte Fälle, Supervision und Selbsterfahrung).
+
+3.2.2
+
+Die Gewichtung der einzelnen Weiterbildungsteile richtet sich nach den
+Bestimmungen von Buchstabe A.
+
+3.3
+
+Wissen und Können
+
+3.3.1
+
+Die Weiterbildung vermittelt umfassendes, wissenschaftlich fundiertes und
+empirisch gesichertes klinisch-psychologisches Wissen und Können, insbesondere in den folgenden Bereichen:
+a. theoretische und methodologische Grundlagen:
+– psychologische Determinanten (kognitive, affektive, relationale,
+motivationale und behaviorale Prozesse) der Entstehung, Aufrechterhaltung und Entwicklung psychologischer Schwierigkeiten
+und Störungen in verschiedenen Lebensaltern und Kontexten
+– Beiträge sozioökonomischer und kultureller Faktoren
+– kritische Lebensereignisse
+– (neuro)biologische Grundlagen psychologischer Schwierigkeiten
+und Störungen
+– psychologische Störungsbilder und Komorbidität: transdiagnostischer Ansatz, Clusteransatz, Symptomnetzwerk etc.
+– aktuelle, quantitative und qualitative klinisch-psychologische Forschung;
+b. klinisch-psychologische Diagnostik und Evaluation:
+– kategoriale und dimensionale Ansätze und Systeme der Klassifikation und Diagnose psychischer Störungen
+– Instrumente der Diagnostik und Evaluation psychologischer Störungen und der damit verbundenen kognitiven, affektiven, relatio27
+
+935.811.1
+
+Dienstleistungsgewerbe
+
+c.
+
+nalen, motivationalen und behavioralen Prozesse (Tests, klinische
+Interviews, klinische Beobachtung etc.)
+– Instrumente zur Evaluation des funktionalen Status (Wohlbefinden, Lebensqualität, soziale Integration, Arbeitsfähigkeit etc.)
+– klinisch-psychologische, multifaktorielle Fallkonzeption, gestützt
+auf die Ergebnisse der psychologischen Evaluation
+– Berichtswesen (Diagnose-, Evaluations- und Befunddarstellung,
+Beurteilung und Indikation, Empfehlungen zum Behandlungsprozedere, Gutachten);
+klinisch-psychologische und psychosoziale Interventionen:
+– psychologische Interventionen zur Behandlung von Störungen des
+Verhaltens, der Kognition, Emotion, Relation und/oder Motivation
+– psychosoziale Interventionen
+– Planung und Umsetzung von individualisierten psychologischen
+und psychosozialen Interventionen
+– Evaluation von Effekten und Wirksamkeit mehrdimensionaler Interventionen
+– Notfallpsychologie und Krisenintervention
+– Konsiliar- und Liaisonspsychologie.
+
+3.3.2
+
+Feste Bestandteile der Weiterbildung sind weiter:
+a. Gesprächsführung und Beziehungsgestaltung;
+b. Konzept der reflexiven Supervision;
+c. neurobiologische und psychopharmakologische Ansätze, ihre Möglichkeiten und Grenzen;
+d. Arbeit im Netzwerk, interdisziplinäre und interprofessionelle Zusammenarbeit;
+e. Grundkenntnisse der wesentlichen Nachbardisziplinen;
+f. Berufsethik und Berufspflichten;
+g. demografische, sozioökonomische, kulturelle und soziale Determinanten der Inanspruchnahme von und des Zugangs zu klinisch-psychologischen Behandlungsangeboten;
+h. Kenntnisse des Gesundheits-, Rechts-, Sozial- und Versicherungssystems und ihrer Institutionen.
+
+3.4
+
+Klinisch-psychologische Praxis
+Die verantwortliche Organisation achtet darauf, dass jede/r Weiterzubildende während der Weiterbildung die notwendige breite Erfahrung in der psychologischen Diagnostik und Evaluation sowie in der Planung und Umsetzung von klinisch-psychologischen und psychosozialen Interventionen bei
+Menschen mit den verschiedensten psychologischen Störungen erwirbt. Sie
+stellt sicher, dass die verschiedenen Praxisorte der Weiterzubildenden geeignet sind, diese breite Praxiserfahrung zu gewährleisten.
+
+3.5
+
+Supervision
+Die verantwortliche Organisation sorgt dafür, dass die klinisch-psychologische Tätigkeit der Weiterzubildenden regelmässig supervidiert, das heisst
+
+28
+
+Umfang und Akkreditierung
+der Weiterbildungsgänge der Psychologieberufe. V des EDI
+
+935.811.1
+
+reflektiert, angeleitet, auf ihre Wirkung hin überprüft und weiterentwickelt
+wird. Sie stellt sicher, dass die Supervision sowohl auf technisch-strategischer Ebene als auch auf persönlicher Ebene erfolgt und den Weiterzubildenden die schrittweise Entwicklung der eigenen Praxis in einem sicheren
+Rahmen ermöglicht.
+3.6
+
+Selbsterfahrung
+Die verantwortliche Organisation formuliert die Ziele der Selbsterfahrung
+sowie die Bedingungen, die an die Durchführung der Selbsterfahrung gestellt werden. Sie achtet darauf, dass im Rahmen der Selbsterfahrung das Erleben und Verhalten der Weiterzubildenden als angehende klinische Psychologinnen und Psychologen reflektiert, die Persönlichkeitsentwicklung
+gefördert und die kritische Reflexion des eigenen Beziehungsverhaltens ermöglicht wird.
+
+4
+
+Prüfbereich: Weiterzubildende
+
+4.1
+
+Beurteilungssystem
+
+4.1.1
+
+Während der gesamten Weiterbildungszeit werden Stand und Entwicklung
+der Wissens-, Handlungs- und Sozialkompetenzen der Weiterzubildenden
+mit definierten, transparenten Verfahren erfasst und beurteilt. Die Weiterzubildenden erhalten regelmässig Rückmeldung über die Erreichung der
+Lernziele.
+
+4.1.2
+
+Im Rahmen einer Schlussprüfung wird überprüft, ob die Weiterzubildenden
+die für die Erreichung der Zielsetzungen des Weiterbildungsgangs relevanten Wissens-, Handlungs- und Sozialkompetenzen entwickelt haben.
+
+4.2
+
+Bescheinigung von Weiterbildungsleistungen
+Erbrachte Weiterbildungsleistungen und absolvierte Weiterbildungsteile
+werden auf Verlangen der Weiterzubildenden bescheinigt.
+
+4.3
+
+Beratung und Unterstützung
+
+4.3.1
+
+Die Beratung und Begleitung der Weiterzubildenden in allen die Weiterbildung betreffenden Fragen sind während der gesamten Weiterbildung sichergestellt.
+
+4.3.2
+
+Die Weiterzubildenden werden bei der Suche nach geeigneten Arbeitsstellen
+für den Erwerb der klinisch-psychologischen Praxis unterstützt.
+
+5
+
+Prüfbereich: Weiterbildnerinnen und Weiterbildner
+
+5.1
+
+Auswahl
+Die Anforderungen an die Weiterbildnerinnen und Weiterbildner sowie die
+Prozesse für deren Auswahl sind definiert.
+
+29
+
+935.811.1
+5.2
+
+Dienstleistungsgewerbe
+
+Qualifikationen der Dozentinnen und Dozenten
+Die Dozentinnen und Dozenten sind fachlich qualifiziert und didaktisch
+kompetent. Sie verfügen in der Regel über einen Hochschulabschluss und
+eine postgraduale Weiterbildung in ihrem Fachgebiet.
+
+5.3
+
+Qualifikationen der Supervisorinnen und Supervisoren
+Die Supervisorinnen und Supervisoren verfügen in der Regel über einen
+Hochschulabschluss in Psychologie, eine mehrjährige qualifizierte Weiterbildung in klinischer Psychologie sowie eine mehrjährige Berufstätigkeit im
+Fachgebiet der klinischen Psychologie.
+
+5.4
+
+Qualifikationen der Selbsterfahrungstherapeutinnen und -therapeuten
+Die Selbsterfahrungstherapeutinnen und -therapeuten verfügen in der Regel
+über einen Hochschulabschluss in Psychologie, eine qualifizierte Weiterbildung in Psychotherapie sowie eine mehrjährige Berufstätigkeit im Fachgebiet der Psychotherapie.
+
+5.5
+
+Fortbildung
+Die verantwortliche Organisation verpflichtet die Weiterbildnerinnen und
+Weiterbildner zu regelmässiger Fortbildung in ihrem Fachgebiet.
+
+5.6
+
+Beurteilung
+Die Weiterbildnerinnen und Weiterbildner werden periodisch evaluiert und
+über die Evaluationsergebnisse in Kenntnis gesetzt. Die verantwortliche Organisation sorgt für die Umsetzung der aufgrund der Evaluationsergebnisse
+notwendigen Massnahmen.
+
+6
+
+Prüfbereich: Qualitätssicherung und Evaluation
+
+6.1
+
+Qualitätssicherungssystem
+
+6.1.1
+
+Es besteht ein definiertes und transparentes System zur Sicherung und
+Entwicklung der Qualität des Weiterbildungsgangs.
+
+6.1.2
+
+Die Weiterzubildenden sowie die Weiterbildnerinnen und Weiterbildner
+werden systematisch in die Entwicklung des Weiterbildungsgangs einbezogen.
+
+6.2
+
+Evaluation
+
+6.2.1
+
+Der Weiterbildungsgang wird periodisch evaluiert. Die Ergebnisse der
+Evaluation werden für die systematische Weiterentwicklung des Weiterbildungsgangs verwendet.
+
+6.2.2
+
+Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehemaliger Absolventinnen und Absolventen sowie der Weiterbildnerinnen und Weiterbildner.
+
+30
