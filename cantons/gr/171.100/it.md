@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/49650/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49651/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Legge cantonale sulla protezione dei dati (LCPD)
-del 10 giugno 2001 (stato 1 ottobre 2008)
+del 10 giugno 2001 (stato 1 gennaio 2016)
 
 accettata dal Popolo il 10 giugno 20011)
 Art. 1
@@ -21,14 +21,14 @@ Campo d'applicazione
 La presente legge serve a proteggere le persone dal trattamento illecito di dati personali da parte di autorità.
 2
 Sono considerate autorità ai sensi della presente legge:
-a)
-autorità ed uffici del Cantone e dei distretti;
-b)
-istituti, fondazioni ed enti di diritto pubblico del Cantone e dei distretti;
+a) * autorità ed uffici del Cantone, dei distretti, delle regioni, dei comuni e delle
+unioni di comuni;
+b) * istituti, fondazioni ed enti di diritto pubblico del Cantone, dei distretti, delle
+regioni e dei comuni;
 c)
 privati, per quanto siano loro delegati compiti pubblici.
 3
-Le disposizioni della presente legge fanno stato anche per comuni, unioni di comuni e circoli.
+…*
 4
 Fanno stato per analogia i motivi di esclusione della legge federale sulla protezione
 dei dati2).
@@ -47,8 +47,7 @@ Il trattamento di dati personali deve rispettare i principi della legalità, del
 2
 Le prescrizioni della legge federale 3) concernenti il trattamento di dati personali ad
 opera di organi federali sono applicabili per analogia.
-3
-Per quanto la legge cantonale sulla protezione dei dati e le disposizioni d'esecuzione non contemplino disposizioni derogatorie o complementari, fanno stato per analogia le definizioni contenute nella legge federale.
+
 1)
 2)
 3)
@@ -62,6 +61,9 @@ RS 235.1
 1
 
 171.100
+3
+
+Per quanto la legge cantonale sulla protezione dei dati e le disposizioni d'esecuzione non contemplino disposizioni derogatorie o complementari, fanno stato per analogia le definizioni contenute nella legge federale.
 Art. 3
 2. Comunicazione in casi particolari
 1
@@ -101,12 +103,11 @@ Le decisioni di autorità ed uffici dell'Amministrazione e di istituti autonomi 
 2
 Contro le decisioni di privati, che assolvono compiti pubblici, è aperta la via del ricorso all'autorità mandataria.
 3
-Le decisioni dei dipartimenti, delle autorità comunali, di circolo e distrettuali, delle
-unioni di comuni e degli istituti ed enti autonomi di diritto pubblico possono essere
-impugnate con ricorso al Tribunale amministrativo. *
+Le decisioni dei dipartimenti, delle autorità comunali, distrettuali e regionali, delle
+unioni di comuni, nonché degli istituti ed enti autonomi di diritto pubblico possono
+essere impugnate con ricorso al Tribunale amministrativo. *
 4
 Il diritto di ricorso spetta anche all'organo di sorveglianza. *
-
 2)
 3)
 
@@ -211,6 +212,10 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.05.2002
@@ -219,6 +224,10 @@ Entrata in vigore
 01.10.2008
 01.10.2008
 01.10.2008
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -227,6 +236,10 @@ Art. 5 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 4
 Art. 10a
+Art. 1 cpv. 2, a)
+Art. 1 cpv. 2, b)
+Art. 1 cpv. 3
+Art. 6 cpv. 3
 
 Cambiamento
 prima versione
@@ -235,9 +248,16 @@ introduzione
 modifica
 introduzione
 introduzione
+modifica
+modifica
+abrogazione
+modifica
 
 Rimando AGS
--
+2015-005
+2015-005
+2015-005
+2015-005
 
 5
 
@@ -246,8 +266,12 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 2, a)
+Art. 1 cpv. 2, b)
+Art. 1 cpv. 3
 Art. 5 cpv. 2
 Art. 5 cpv. 3
+Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 4
 Art. 10a
@@ -256,27 +280,43 @@ Art. 10a
 
 Decisione
 10.06.2001
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 31.08.2006
 31.08.2006
+13.01.2015
 31.08.2006
 31.08.2006
 
 Entrata in vigore
 01.05.2002
+01.01.2016
+01.01.2016
+01.01.2016
 01.10.2008
 01.10.2008
 01.10.2008
+01.01.2016
 01.10.2008
 01.10.2008
 
 Cambiamento
 prima versione
 modifica
+modifica
+abrogazione
+modifica
 introduzione
+modifica
 modifica
 introduzione
 introduzione
 
 Rimando AGS
+2015-005
+2015-005
+2015-005
+2015-005
 -
