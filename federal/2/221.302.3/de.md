@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20151001-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. Oktober 2015)
+vom 22. August 2007 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -45,8 +45,7 @@ jedes Revisionsunternehmen, das als Revisor, als Revisionsexperte oder als
 staatlich beaufsichtigtes Revisionsunternehmen Revisionsdienstleistungen
 erbringen will;
 
-c.4 jede natürliche Person, die basierend auf einer Zulassung gemäss Buchstabe a als leitende Prüferin oder leitender Prüfer Prüfungen nach den
-Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20075 (Finanzmarktgesetze) durchführen will (Art. 9a
+c.4 jede natürliche Person, die basierend auf einer Zulassung gemäss Buchstabe a als leitende Prüferin oder leitender Prüfer Prüfungen nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20075 (Finanzmarktgesetze) durchführen will (Art. 9a
 Abs. 2 RAG);
 d.6 jedes Revisionsunternehmen, das basierend auf der Zulassung gemäss Buchstabe b als Prüfgesellschaft Prüfungen nach den Finanzmarktgesetzen durchführen will (Art. 9a Abs. 1 RAG).
 
@@ -70,7 +69,7 @@ Kraft seit 1. Jan. 2015 (AS 2014 4295).
 
 221.302.3
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
 
 2 Die Gesuchstellerin oder der Gesuchsteller muss zusammen mit dem Gesuch den
 
@@ -208,7 +207,7 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 221.302.3
 Art. 9a13
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
 
 Zulassung von Revisionsunternehmen mit Sitz im Ausland
 
@@ -279,11 +278,11 @@ Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 
 Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
 Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
 
-221.302.3
-
 Revisionsaufsichtsverordnung
 
 Art. 11
+
+221.302.3
 
 Ausreichende Versicherung der Haftungsrisiken
 
@@ -335,21 +334,34 @@ Zulassung zur Prüfung nach den Finanzmarktgesetzen
 
 ternehmen sowie an leitende Prüferinnen und leitende Prüfer für die Prüfung nach
 den Finanzmarktgesetzen für folgende Aufsichtsbereiche:
-
+a.17 Banken gemäss Bankengesetz vom 8. November 193418, Finanzmarktinfrastrukturen, Finanzgruppen und öffentliche Kaufangebote gemäss Finanzmarktinfrastrukturgesetz vom 19. Juni 201519, Effektenhändler gemäss
+Börsengesetz vom 24. März 199520 und Pfandbriefzentralen gemäss Pfandbriefgesetz vom 25. Juni 193021;
 16
 17
 18
 19
 20
+21
 
-a.
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Fassung gemäss Anhang 1 Ziff. 2 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+SR 952.0
+SR 958.1
+SR 954.1
+SR 211.423.4
 
-Banken gemäss Bankengesetz vom 8. November 193417, Börsen und Effektenhändler gemäss Börsengesetz vom 24. März 199518 und Pfandbriefzentralen gemäss Pfandbriefgesetz vom 25. Juni 193019;
+5
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 b.
 
 Versicherungsunternehmen
-17. Dezember 200420;
+17. Dezember 200422;
 
 gemäss
 
@@ -357,36 +369,23 @@ Versicherungsaufsichtsgesetz
 
 vom
 
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-SR 952.0
-SR 954.1
-SR 211.423.4
-SR 961.01
-
-5
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
-
 c.
 
 Fondsleitungen, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Vermögensverwalterinnen und -verwalter kollektiver Kapitalanlagen sowie Vertreterinnen und Vertreter ausländischer
 kollektiver Kapitalanlagen gemäss Kollektivanlagengesetz vom 23. Juni
-200621;
+200623;
 
 d.
 
 Finanzintermediäre, die gemäss Geldwäschereigesetz vom 10. Oktober
-199722 (GwG) der Eidgenössischen Finanzmarktaufsicht (FINMA) direkt
+199724 (GwG) der Eidgenössischen Finanzmarktaufsicht (FINMA) direkt
 unterstellt sind.
 
 2 Die Selbstregulierungsorganisationen gemäss GwG erteilen Zulassungen an Prüf-
 
 gesellschaften sowie an leitende Prüferinnen und leitende Prüfer, die ausschliesslich
 der Selbstregulierungsorganisation angeschlossene Finanzintermediäre prüfen.
-Art. 11b23
+Art. 11b25
 
 Ausreichende Organisation
 
@@ -394,20 +393,18 @@ Ein Revisionsunternehmen ist zur Prüfung nach den Finanzmarktgesetzen ausreiche
 a.
 
 über mindestens zwei zugelassene leitende Prüferinnen oder leitende Prüfer
-für den Aufsichtsbereich nach Artikel 11a verfügt, für den die Zulassung
-erteilt wird;
+für den Aufsichtsbereich nach Artikel 11a verfügt, für den die Zulassung erteilt wird;
 
 b.
 
-spätestens drei Jahre nach Zulassungserteilung über mindestens zwei Prüfmandate in dem Aufsichtsbereich nach Artikel 11a verfügt, für den die
-Zulassung erteilt wird;
+spätestens drei Jahre nach Zulassungserteilung über mindestens zwei Prüfmandate in dem Aufsichtsbereich nach Artikel 11a verfügt, für den die Zulassung erteilt wird;
 
 c.
 
 die Vorschriften zur Dokumentation und Aufbewahrung der Unterlagen
 nach Artikel 730c OR unabhängig von seiner Rechtsform einhält.
 
-Art. 11c24
+Art. 11c26
 
 Unvereinbarkeit mit der Ausübung einer nach den
 Finanzmarktgesetzen bewilligungspflichtigen Tätigkeit
@@ -416,10 +413,11 @@ Nicht vereinbar mit der Zulassung als Prüfgesellschaft für Prüfungen nach Art
 Buchstabe a Ziffer 2 RAG ist die Ausübung einer nach den Finanzmarktgesetzen
 bewilligungspflichtigen Tätigkeit (Art. 9a Abs. 1 Bst. c RAG) durch folgende Personen:
 
-21
 22
 23
 24
+25
+26
 
 6
 
@@ -431,8 +429,8 @@ b.
 
 natürliche Personen, die direkt oder indirekt mit mindestens 10 Prozent des
 Kapitals oder der Stimmen an einer Gesellschaft nach Buchstabe a beteiligt
-sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können.
 
+SR 961.01
 SR 951.31
 SR 955.0
 Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
@@ -442,16 +440,17 @@ Kraft seit 1. Jan. 2015 (AS 2014 4295).
 
 Revisionsaufsichtsverordnung
 
-Art. 11d25
-
 221.302.3
+
+sind oder deren Geschäftstätigkeit auf andere Weise massgebend beeinflussen können.
+Art. 11d27
 
 Fachwissen und Praxiserfahrung für die Prüfung von Banken,
 Börsen, Effektenhändlern und Pfandbriefzentralen
 
 1 Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen
-und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Banken, Börsen,
-Effektenhändlern und Pfandbriefzentralen (Art. 11a Bst. a), wenn sie oder er folgende Nachweise erbringt:
+und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Banken, Finanzmarktinfrastrukturen, Finanzgruppen und öffentlichen Kaufangeboten, Effektenhändlern und Pfandbriefzentralen (Art. 11a Bst. a), wenn sie oder er folgende
+Nachweise erbringt:28
 
 a.
 
@@ -464,8 +463,7 @@ b.
 
 c.
 
-24 Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb
-eines Jahres vor der Einreichung des Zulassungsgesuchs.
+24 Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb eines Jahres vor der Einreichung des Zulassungsgesuchs.
 
 2 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin
 
@@ -480,13 +478,17 @@ b.
 
 24 Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
-Art. 11e26
+Art. 11e29
 
 Fachwissen und Praxiserfahrung für die Prüfung
 von Versicherungsunternehmen
 
 1 Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen
 und die nötige Praxiserfahrung für die Zulassung zur Prüfung von Versicherungsunternehmen (Art. 11a Bst. b), wenn sie oder er folgende Nachweise erbringt:
+
+27
+28
+29
 
 a.
 
@@ -499,17 +501,25 @@ b.
 
 c.
 
-16 Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb
-eines Jahres vor der Einreichung des Zulassungsgesuchs.
+16 Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb eines Jahres vor der Einreichung des Zulassungsgesuchs.
+
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Fassung gemäss Anhang 1 Ziff. 2 der Finanzmarktinfrastrukturverordnung vom
+25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+
+7
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 2 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin
 
 über das nötige Fachwissen und die nötige Praxiserfahrung zur Prüfung nach diesem
 Artikel, wenn sie oder er folgende Nachweise erbringt:
-
-25
-26
-
 a.
 
 100 Prüfstunden im Aufsichtsbereich dieses Artikels in den jeweils letzten
@@ -519,17 +529,7 @@ b.
 
 16 Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-
-7
-
-221.302.3
-Art. 11f27
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Art. 11f30
 
 Fachwissen und Praxiserfahrung für die Prüfung von
 Fondsleitungen, Anlagefonds, SICAV, Kommanditgesellschaften
@@ -555,8 +555,7 @@ b.
 
 c.
 
-16 Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb
-eines Jahres vor der Einreichung des Zulassungsgesuchs.
+16 Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb eines Jahres vor der Einreichung des Zulassungsgesuchs.
 
 2 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin
 
@@ -574,21 +573,30 @@ b.
 3 Prüfstunden bei Depotbanken gelten als Prüfstunden im Aufsichtsbereich dieses
 
 Artikels.
-Art. 11g28
+Art. 11g31
 
 Fachwissen und Praxiserfahrung für die Prüfung von direkt
 der FINMA unterstellten Finanzintermediären
 
 1 Die leitende Prüferin oder der leitende Prüfer verfügt über das nötige Fachwissen
 und die nötige Praxiserfahrung für die Zulassung zur Prüfung von der FINMA direkt
-unterstellten Finanzintermediären (Art. 11a Bst. d), wenn sie oder er folgende
-Nachweise erbringt:
 
-27
-28
+30
+31
 
 8
 
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
+
+unterstellten Finanzintermediären (Art. 11a Bst. d), wenn sie oder er folgende
+Nachweise erbringt:
 a.
 
 Berufserfahrung von fünf Jahren in der Erbringung von Revisionsdienstleistungen (Art. 2 Bst. a RAG), die in der Schweiz oder in vergleichbarer Weise
@@ -602,14 +610,6 @@ c.
 
 vier Stunden Weiterbildung im Aufsichtsbereich dieses Artikels innerhalb
 eines Jahres vor der Einreichung des Zulassungsgesuchs.
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-
-Revisionsaufsichtsverordnung
-
-221.302.3
 
 2 Die leitende Prüferin oder der leitende Prüfer verfügt nach der Zulassung weiterhin
 
@@ -624,7 +624,7 @@ b.
 
 vier Stunden Weiterbildung pro Jahr im Aufsichtsbereich dieses Artikels.
 
-Art. 11h29
+Art. 11h32
 
 Weiterbildung
 
@@ -633,7 +633,7 @@ Weiterbildung
 neuer Informationstechnologien und Fernkurse, müssen mindestens folgende Kriterien erfüllen:
 a.
 
-Die Weiterbildung umfasst die nach Artikel 3 der Finanzmarktprüfverordnung vom 5. November 201430 (FINMA-PV) pro Aufsichtsbereich definierten Prüfgebiete.
+Die Weiterbildung umfasst die nach Artikel 3 der Finanzmarktprüfverordnung vom 5. November 201433 (FINMA-PV) pro Aufsichtsbereich definierten Prüfgebiete.
 
 b.
 
@@ -650,7 +650,7 @@ ferate und Fachunterricht werden mit der doppelten Referats- oder Unterrichtsdau
 angerechnet.
 3 Selbststudium gilt nicht als Weiterbildung.
 
-Art. 11i31
+Art. 11i34
 
 Erleichterte Voraussetzungen für die Zulassung zur Prüfung
 von direkt der FINMA unterstellten Finanzintermediären
@@ -659,6 +659,22 @@ von direkt der FINMA unterstellten Finanzintermediären
 1 Ein Revisionsunternehmen wird als Prüfgesellschaft zur Prüfung von direkt der
 
 FINMA unterstellten Finanzintermediären zugelassen (Art. 11a Bst. d), wenn:
+32
+33
+34
+
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+SR 956.161
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+
+9
+
+221.302.3
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 a.
 
 es anstelle einer Zulassung als Revisionsexperte eine Zulassung als Revisor
@@ -677,45 +693,28 @@ es die übrigen Zulassungsvoraussetzungen für Prüfgesellschaften erfüllt.
 
 von direkt der FINMA unterstellten Finanzintermediären zugelassen (Art. 11a
 Bst. d), wenn:
-29
-30
-31
-
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-SR 956.161
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-
-9
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
-
 a.
 
-sie anstelle einer Zulassung als Revisionsexpertin oder Revisionsexperte
-eine Zulassung als Revisorin oder Revisor hat;
+sie anstelle einer Zulassung als Revisionsexpertin oder Revisionsexperte eine Zulassung als Revisorin oder Revisor hat;
 
 b.
 
 sie die übrigen Zulassungsvoraussetzungen für leitende Prüferinnen und leitende Prüfer erfüllt.
 
-Art. 11j32
+Art. 11j35
 
 Zulassung zur Prüfung von einer Selbstregulierungsorganisation
-angeschlossenen Finanzintermediären nach dem GwG33
+angeschlossenen Finanzintermediären nach dem GwG36
 
 1 Leitende Prüferinnen oder leitende Prüfer, die ausschliesslich einer Selbstregulie-
 
 rungsorganisation angeschlossene Finanzintermediäre prüfen, können für die Nachweise nach Artikel 11g Absatz 1 Buchstaben a und b sowie 2 Buchstabe a Berufserfahrung und Prüfstunden bei solchen Finanzintermediären anrechnen.
 2 Die Weiterbildungsstunden müssen im Bereich des GwG geleistet werden.
 
-Art. 11k34
+Art. 11k37
 
 Zulassung zur Prüfung von Anwältinnen und Anwälten sowie
-von Notarinnen und Notaren nach dem GwG35
+von Notarinnen und Notaren nach dem GwG38
 
 1 Eine leitende Prüferin oder ein leitender Prüfer verfügt über die einschlägigen
 
@@ -732,7 +731,26 @@ ins Handelsregister eingetragen zu sein.
 
 zur Prüfung von Anwältinnen und Anwälten sowie von Notarinnen und
 Notaren nach dem GwG zugelassene Person ist vom zu prüfenden Mitglied unabhängig, wenn sie die Vorgaben nach Artikel 11 RAG und Artikel 728 OR einhält.
-Art. 11l36
+
+35
+36
+37
+38
+
+10
+
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+SR 955.0
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+SR 955.0
+
+Revisionsaufsichtsverordnung
+
+Art. 11l39
+
+221.302.3
 
 Unabhängigkeit bei der Prüfung nach den Finanzmarktgesetzen
 
@@ -747,27 +765,6 @@ Wirkung der Zulassungsverfügung
 Gesuchstellerin oder der Gesuchsteller darf Revisionsdienstleistungen erst
 erbringen, nachdem die Aufsichtsbehörde die Zulassung verfügt hat.
 
-32
-33
-34
-35
-36
-
-10
-
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-SR 955.0
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-SR 955.0
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
 2 Die Zulassung als staatlich beaufsichtigtes Revisionsunternehmen und als Revi-
 
 sionsexpertin oder Revisionsexperte umfasst gleichzeitig die Zulassung für die
@@ -775,38 +772,30 @@ Erbringung von Revisionsdienstleistungen, für die das Bundesrecht geringere fac
 2bis Die Zulassung eines Revisionsunternehmens, einer leitenden Prüferin oder eines
 
 leitenden Prüfers, die in einem bestimmten Aufsichtsbereich erteilt wurde, ermächtigt nicht zur Durchführung einer Prüfung gemäss Artikel 24 Absatz 1 Buchstabe a
-des Finanzmarktaufsichtsgesetzes vom 22. Juni 200737 in einem anderen Aufsichtsbereich.38
+des Finanzmarktaufsichtsgesetzes vom 22. Juni 200740 in einem anderen Aufsichtsbereich.41
 2ter Die für die Prüfung in einem Aufsichtsbereich gemäss Artikel 11a Buchsta-
 
-ben a–c erteilte Zulassung ermächtigt auch zur Prüfung der Einhaltung der Bestimmungen des GwG39 im betroffenen Aufsichtsbereich.40
+ben a–c erteilte Zulassung ermächtigt auch zur Prüfung der Einhaltung der Bestimmungen des GwG42 im betroffenen Aufsichtsbereich.43
 3 Bevor die Zulassung verfügt wird, dürfen Bezeichnungen wie «zugelassene Revi-
 
 sorin», «zugelassener Revisor», «zugelassene Revisionsexpertin», «zugelassener
 Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer»,
-«zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» nicht verwendet werden.41
+«zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» nicht verwendet werden.44
 Art. 13
-1 …42
-2 …43
+1 …45
+2 …46
 
-Art. 14
-
-Mitwirkungspflicht
-
-Die Aufsichtsbehörde kann von Personen und Unternehmen, die nach Handelsregistereintragung, Geschäftstätigkeit oder Geschäftswerbung dem RAG unterstehen
-könnten, alle Unterlagen und Aufschlüsse verlangen, die sie benötigt, um zu beurteilen, ob eine zulassungspflichtige Tätigkeit vorliegt.
-Art. 15
-
-Mitteilung des Entzugs der Zulassung
-
-Entzieht die Aufsichtsbehörde einer natürlichen Person oder einem Revisionsunternehmen die Zulassung befristet oder unbefristet, so informiert sie die zuständigen
-Handelsregisterämter, gegebenenfalls die Börse sowie diejenigen Aufsichtsbehör37
-38
 39
 40
 41
 42
 43
+44
+45
+46
 
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
 SR 956.1
 Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
 Kraft seit 1. Jan. 2015 (AS 2014 4295).
@@ -823,14 +812,24 @@ Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015
 11
 
 221.302.3
+Art. 14
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
 
-den, die gemäss Eintragung im Revisorenregister eine spezialgesetzliche Zulassung
+Mitwirkungspflicht
+
+Die Aufsichtsbehörde kann von Personen und Unternehmen, die nach Handelsregistereintragung, Geschäftstätigkeit oder Geschäftswerbung dem RAG unterstehen
+könnten, alle Unterlagen und Aufschlüsse verlangen, die sie benötigt, um zu beurteilen, ob eine zulassungspflichtige Tätigkeit vorliegt.
+Art. 15
+
+Mitteilung des Entzugs der Zulassung
+
+Entzieht die Aufsichtsbehörde einer natürlichen Person oder einem Revisionsunternehmen die Zulassung befristet oder unbefristet, so informiert sie die zuständigen
+Handelsregisterämter, gegebenenfalls die Börse sowie diejenigen Aufsichtsbehörden, die gemäss Eintragung im Revisorenregister eine spezialgesetzliche Zulassung
 erteilt haben.
 
 2. Abschnitt: Revisorenregister
-Art. 1644
+Art. 1647
 Art. 17
 
 Anforderungen an das Register
@@ -856,6 +855,11 @@ Art. 19
 Natürliche Personen
 
 Der Eintrag natürlicher Personen enthält folgende Angaben:
+
+47
+
+12
+
 a.
 
 persönliche Registernummer;
@@ -867,6 +871,11 @@ Name und Vorname;
 c.
 
 Heimatort;
+
+Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+
+Revisionsaufsichtsverordnung
 
 d.
 
@@ -880,32 +889,14 @@ f.
 
 gegebenenfalls einen Hinweis auf eine provisorische Zulassung;
 
-g.45 gegebenenfalls Funktionen der Person sowie Firma oder Name gemäss Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens:
-1. dessen Inhaber oder Gesellschafter die Person ist,
-
-44
-45
-
-12
-
-Aufgehoben durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-
-Revisionsaufsichtsverordnung
-
-2.
-3.
-4.
-
 221.302.3
 
-in dessen oberstem Leitungs- oder Verwaltungsorgan oder in dessen
+g.48 gegebenenfalls Funktionen der Person sowie Firma oder Name gemäss Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens:
+1. dessen Inhaber oder Gesellschafter die Person ist,
+2. in dessen oberstem Leitungs- oder Verwaltungsorgan oder in dessen
 Geschäftsführungsorgan die Person Einsitz nimmt,
-bei dem die Person angestellt ist, oder
-mit dem die Person in ähnlicher Form wie in Ziffer 3 verbunden ist;
-
+3. bei dem die Person angestellt ist, oder
+4. mit dem die Person in ähnlicher Form wie in Ziffer 3 verbunden ist;
 h.
 
 gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
@@ -920,12 +911,15 @@ Art. 20
 Revisionsunternehmen
 
 Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
-a.46 Unternehmens-Identifikationsnummer;
+a.49 Unternehmens-Identifikationsnummer;
 b.
 
 Firma oder Name und Rechtsform gemäss Eintrag im Handelsregister;
 
-c.47 Adresse und Sitz sowie bei Zweigniederlassungen von Revisionsunternehmen mit Sitz im Ausland einen Hinweis auf den Hauptsitz;
+c.50
+
+Adresse und Sitz sowie bei Zweigniederlassungen von Revisionsunternehmen mit Sitz im Ausland einen Hinweis auf den Hauptsitz;
+
 d.
 
 Datum der Zulassung;
@@ -938,25 +932,20 @@ f.
 
 gegebenenfalls einen Hinweis auf eine provisorische Zulassung;
 
-fbis.48 Regelwerk, nach dem das interne System zur Qualitätssicherung betrieben
+fbis.51 Regelwerk, nach dem das interne System zur Qualitätssicherung betrieben
 wird, oder, wenn kein solches betrieben wird, einen entsprechenden Hinweis
 (Art. 49 Abs. 2);
-fter.49 die Art der externen Qualitätssicherung oder, wenn keine solche betrieben
+fter.52 die Art der externen Qualitätssicherung oder, wenn keine solche betrieben
 wird, einen entsprechenden Hinweis;
-g.50 Unternehmens-Identifikationsnummer, Adresse und Sitz sämtlicher im Handelsregister eingetragener Zweigniederlassungen in der Schweiz;
-gbis.51 gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der
-Einträge, insbesondere bei Umstrukturierungen;
-h.
 
-46
-47
 48
 49
 50
 51
+52
 
-gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
-
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
 Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
@@ -964,40 +953,43 @@ Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
 
 13
 
 221.302.3
-i.
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
+
+g.53 Unternehmens-Identifikationsnummer, Adresse und Sitz sämtlicher im Handelsregister eingetragener Zweigniederlassungen in der Schweiz;
+gbis.54 gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der
+Einträge, insbesondere bei Umstrukturierungen;
+h.
+
+gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
+
+i.
 
 gegebenenfalls spezialgesetzliche Zulassungen im Schweizer Prüfwesen,
 einschliesslich des Namens und der Adresse der Zulassungsbehörde;
 
-j.52 …
-Art. 21
+j.55 …
+Art. 2156
 
 Spezialgesetzliche Zulassungen
 
 1 Bei der Festlegung und Beurteilung der Voraussetzungen für spezialgesetzliche
 
-Zulassungen stellen die spezialgesetzlichen Aufsichtsbehörden auf die Zulassungen
-der Aufsichtsbehörde ab. Entzieht die Aufsichtsbehörde eine Zulassung, so entziehen die spezialgesetzlichen Aufsichtsbehörden die spezialgesetzliche Zulassung
-ebenfalls.
-2 Die spezialgesetzlichen Aufsichtsbehörden nehmen die Eintragung, Änderung und
+Zulassungen stellen die anderen schweizerischen Aufsichtsbehörden im Sinne von
+Artikel 22 RAG auf die Zulassungen der Aufsichtsbehörde ab. Entzieht die Aufsichtsbehörde eine Zulassung, so entziehen die anderen schweizerischen Aufsichtsbehörden die spezialgesetzliche Zulassung ebenfalls.
+2 Die anderen schweizerischen Aufsichtsbehörden nehmen die Eintragung, Ände-
 
-Löschung spezialgesetzlicher Zulassungen von Personen und Unternehmen direkt
-auf elektronischem Weg im Register der Aufsichtsbehörde vor. Die Aufsichtsbehörde regelt die Einzelheiten dieses Zugriffs in einer Verordnung.53
-3 …54
-4 Die spezialgesetzlichen Aufsichtsbehörden und die Aufsichtsbehörde teilen einan-
+rung und Löschung spezialgesetzlicher Zulassungen von Personen und Unternehmen
+direkt auf elektronischem Weg im Register der Aufsichtsbehörde vor. Die Aufsichtsbehörde regelt die Einzelheiten dieses Zugriffs in einer Verordnung.
+3 Die anderen schweizerischen Aufsichtsbehörden und die Aufsichtsbehörde teilen
 
-der den befristeten oder unbefristeten Entzug und jede andere Änderung einer Zulassung mit.
-Art. 21a55
+einander den befristeten oder unbefristeten Entzug und jede andere Änderung einer
+Zulassung mit.
+Art. 21a57
 
 Übertragung der Zulassung
 
@@ -1013,40 +1005,40 @@ Geschäftstätigkeit beruht; und
 
 b.
 
-das übernehmende Unternehmen die Voraussetzungen für die Zulassung
-erfüllt.
+das übernehmende Unternehmen die Voraussetzungen für die Zulassung erfüllt.
 
 3 Die Zulassung einer natürlichen Person kann nicht übertragen werden.
-
-Art. 22
-
-Löschung des Eintrags
-
-Der Eintrag einer Zulassung wird von der Aufsichtsbehörde aus dem Register
-gelöscht, wenn:
-a.
-
-52
 53
 54
 55
+56
+57
 
 14
 
-die zugelassene Person verstorben ist;
-
-Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015
-(AS 2015 2439).
 Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
+Aufgehoben durch Ziff. I der V vom 1. Juli 2015, mit Wirkung seit 1. Okt. 2015
+(AS 2015 2439).
+Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom
+18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
 Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
 
 Revisionsaufsichtsverordnung
 
+Art. 22
+
 221.302.3
+
+Löschung des Eintrags
+
+Der Eintrag einer Zulassung wird von der Aufsichtsbehörde aus dem Register gelöscht, wenn:
+a.
+
+die zugelassene Person verstorben ist;
 
 b.
 
@@ -1060,11 +1052,11 @@ d.
 
 die zugelassene Person oder das zugelassene Unternehmen dies beantragt;
 
-e.56
+e.58
 
 die Dauer der Zulassung des Revisionsunternehmens abgelaufen ist.
 
-Art. 22a57
+Art. 22a59
 
 Berichtigung des Registers
 
@@ -1086,7 +1078,7 @@ Bundesblatt.
 
 die Berichtigung nicht selbst, so ordnet die Aufsichtsbehörde die Berichtigung in
 einer Verfügung an.
-Art. 2358
+Art. 2360
 
 Aufbewahrung und Archivierung von Akten
 
@@ -1099,18 +1091,10 @@ dem letzten Zuwachs aufbewahrt. Wird eine Person oder ein Unternehmen aus dem
 Register gelöscht, so dürfen die Akten zehn Jahre nach der Löschung vernichtet
 werden. Dies gilt nicht bei der Löschung von Unternehmen infolge Fusion, Spaltung
 und anderer Umstrukturierungstatbestände.
-3 Nach Ablauf der Aufbewahrungsfrist werden die Akten dem Bundesarchiv zur
 
-Archivierung angeboten. Die Akten, die vom Bundesarchiv nicht als archivwürdig
-eingestuft werden, werden vernichtet.
-Art. 24
-
-Elektronische Aufbewahrung
-
-1 Die Aufsichtsbehörde kann die Akten elektronisch erfassen und aufbewahren.
-56
-57
 58
+59
+60
 
 Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
 Kraft seit 1. Jan. 2015 (AS 2014 4295).
@@ -1123,8 +1107,17 @@ Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 
 221.302.3
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
 
+3 Nach Ablauf der Aufbewahrungsfrist werden die Akten dem Bundesarchiv zur
+
+Archivierung angeboten. Die Akten, die vom Bundesarchiv nicht als archivwürdig
+eingestuft werden, werden vernichtet.
+Art. 24
+
+Elektronische Aufbewahrung
+
+1 Die Aufsichtsbehörde kann die Akten elektronisch erfassen und aufbewahren.
 2 Werden Akten elektronisch erfasst und aufbewahrt, so kann ihre Papierform ver-
 
 nichtet werden. Originalunterlagen werden an die Absenderin oder den Absender
@@ -1179,22 +1172,30 @@ Art. 26
 
 Herausgabe von Akten
 
-1 Die
+1 Die Aufsichtsbehörde und die anderen schweizerischen Aufsichtsbehörden können
 
-Aufsichtsbehörde und die spezialgesetzlichen Aufsichtsbehörden können
 einander elektronischen Zugriff auf Zulassungsgesuche, die Unterlagen dazu und auf
-die übrigen Akten gewähren.
-
+die übrigen Akten gewähren.61
 2 Die Aufsichtsbehörde kann die Herausgabe von Akten verweigern, wenn:
 
 a.
 
+61
+
+16
+
 die Akten ihrer internen Meinungsbildung dienen;
+
+Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom
+18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+
+Revisionsaufsichtsverordnung
+
+221.302.3
 
 b.
 
-deren Herausgabe ein laufendes Verfahren gefährden oder die Erfüllung
-ihrer Aufsichtstätigkeit beeinträchtigen würde;
+deren Herausgabe ein laufendes Verfahren gefährden oder die Erfüllung ihrer Aufsichtstätigkeit beeinträchtigen würde;
 
 c.
 
@@ -1208,15 +1209,9 @@ Die Aufsichtsbehörde kann zur Durchsetzung der Vorschriften des OR, des RAG
 und der jeweiligen Ausführungsbestimmungen mit den Handelsregisterbehörden
 zusammenarbeiten und mit diesen Daten austauschen.
 
-16
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
 3. Abschnitt:
 Überprüfung staatlich beaufsichtigter Revisionsunternehmen
-Art. 2859
+Art. 2862
 Art. 29
 
 Leitende Revisorinnen und Revisoren
@@ -1234,7 +1229,7 @@ bericht oder die Prüfbestätigung.
 4 Die Revisionsunternehmen melden der Aufsichtsbehörde unverzüglich alle Wech-
 
 sel leitender Revisorinnen und Revisoren und geben die Gründe für den Wechsel an.
-Art. 3060
+Art. 3063
 
 Berichterstattung
 
@@ -1246,7 +1241,21 @@ erstatten (Aufsichtsbericht). Sie müssen den Bericht bis zum 30. September einr
 
 jahr zugelassen wurden oder in diesem Kalenderjahr von der Aufsichtsbehörde
 überprüft werden.
+
+62
+63
+
+Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit
+Wirkung seit 1. Jan. 2015 (AS 2014 4295).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+17
+
+221.302.3
 Art. 31
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Aktualisierte Zulassungsunterlagen
 
@@ -1261,23 +1270,10 @@ sionsunternehmen zeitlich und sachlich staffeln.
 2 Sie legt die Form und den Gegenstand der Überprüfung fest und bestimmt die
 
 Vorgehensweise.
-3 Sie kann die Überprüfung gemeinsam mit spezialgesetzlichen Aufsichtsbehörden
+3 Sie kann die Überprüfung gemeinsam mit anderen schweizerischen Aufsichtsbe-
 
-durchführen.
-59
-60
-
-Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit
-Wirkung seit 1. Jan. 2015 (AS 2014 4295).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-
-17
-
-221.302.3
-Art. 3361
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+hörden durchführen.64
+Art. 3365
 
 Überprüfung von freiwillig unterstellten Revisionsunternehmen
 
@@ -1292,17 +1288,16 @@ Ziffer 1 RAG sind.
 wollen, können sich nicht freiwillig der Aufsicht unterstellen, sobald sie die Anforderung nach Artikel 11b Buchstabe b erfüllen.
 
 4. Abschnitt: Aufsichtsbehörde
-Art. 3462
+Art. 3466
 
-Anerkennung von Prüfungsreglementen63
+Anerkennung von Prüfungsreglementen67
 
 1 Die Aufsichtsbehörde anerkennt ein Prüfungsreglement, wenn:
 
 a.
 
 die Kenntnisse der schweizerischen Rechts- und Verwaltungsvorschriften
-geprüft werden, die für die Erbringung von gesetzlich vorgeschriebenen
-Revisionsdienstleistungen notwendig sind; und
+geprüft werden, die für die Erbringung von gesetzlich vorgeschriebenen Revisionsdienstleistungen notwendig sind; und
 
 b.
 
@@ -1313,14 +1308,34 @@ die Prüfung in den Amtssprachen des Bundes angeboten wird; das Reglement kann d
 reglementes.
 3 Sie kann selbst ein Prüfungsreglement erstellen und Prüfungen durchführen.
 
+64
+65
+66
+67
+
+18
+
+Fassung gemäss Anhang Ziff. 1 der Krankenversicherungsaufsichtsverordnung vom
+18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
+(AS 2010 5171).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
 Art. 35
+
+221.302.3
 
 Vermeidung von Interessenkonflikten
 
 1 Die Direktorin oder der Direktor sowie das Personal der Aufsichtsbehörde müssen
 
 von der Revisionsbranche unabhängig sein.
-2 …64
+2 …68
 
 Art. 36
 
@@ -1331,27 +1346,6 @@ Paritätisches Organ des Vorsorgewerkes
 Organisation des paritätischen Organs für das Vorsorgewerk der Aufsichtsbehörde.
 Bei gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen
 gemeinsam fest.
-
-61
-62
-63
-64
-
-18
-
-Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5171).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit
-Wirkung seit 1. Jan. 2015 (AS 2014 4295).
-
-Revisionsaufsichtsverordnung
-
-221.302.3
-
 2 In das paritätische Organ dürfen nur fachkundige und zur Wahrnehmung ihrer
 
 Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die
@@ -1370,8 +1364,8 @@ Grundsatz
 gen Gebühren.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200465.
-Art. 3866
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200469.
+Art. 3870
 
 Zulassung
 
@@ -1394,13 +1388,29 @@ d.
 
 die Übertragung der Zulassung (Art. 21a).
 
-2 Die Gebühr pro Zulassung beträgt für:67
+2 Die Gebühr pro Zulassung beträgt für:71
 
 a.
+68
+69
+70
+71
 
 natürliche Personen: 800 Franken;
+Aufgehoben durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, mit
+Wirkung seit 1. Jan. 2015 (AS 2014 4295).
+SR 172.041.1
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
 
+19
+
+221.302.3
 b.
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Revisionsunternehmen: 1500 Franken.
 
@@ -1418,28 +1428,12 @@ werden gesondert in Rechnung gestellt.
 aufwand erhoben. Der Stundenansatz beträgt 250 Franken. Die Gebühr beträgt
 mindestens 5000 Franken. Gebührenpflichtig sind auch Unternehmen, die sich
 freiwillig der Aufsicht unterstellen.
-65
-66
-67
-
-SR 172.041.1
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-
-19
-
-221.302.3
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
-
 6 Stellt ein staatlich beaufsichtigtes Revisionsunternehmen mehrere Zulassungsgesu-
 
-che gleichzeitig, so werden die Zulassungsgebühren nach Aufwand erhoben.68
+che gleichzeitig, so werden die Zulassungsgebühren nach Aufwand erhoben.72
 7 Prüft ein staatlich beaufsichtigtes Revisionsunternehmen nur direkt der FINMA
 
-unterstellte Finanzintermediäre (Art. 11a Bst. d), so beträgt die Gebühr 1500 Franken.69
+unterstellte Finanzintermediäre (Art. 11a Bst. d), so beträgt die Gebühr 1500 Franken.73
 Art. 39
 
 Überprüfung staatlich beaufsichtigter Revisionsunternehmen
@@ -1458,7 +1452,7 @@ Art. 40
 1 Für übrige Verfügungen und Dienstleistungen wird eine Gebühr nach Zeitaufwand
 
 erhoben. Der Stundenansatz beträgt 250 Franken.
-2 …70
+2 …74
 
 Art. 41
 
@@ -1466,7 +1460,25 @@ Anpassung an die Teuerung
 
 Das Eidgenössische Justiz- und Polizeidepartement kann die Gebührenansätze an die
 Teuerung anpassen.
+
+72
+73
+74
+
+20
+
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
 Art. 42
+
+221.302.3
 
 Aufsichtsabgabe
 
@@ -1481,30 +1493,10 @@ beaufsichtigten Revisionsunternehmen verbuchen. Sie beträgt mindestens 10 000
 Franken.
 2bis Die Aufsichtsabgabe für staatlich beaufsichtigte Revisionsunternehmen, die nur
 der FINMA direkt unterstellte Finanzintermediäre prüfen (Art. 11a Bst. d), beträgt
-mindestens 2500 Franken.71
+mindestens 2500 Franken.75
 3 Massgebend sind die Prüfhonorare nach Artikel 11 Absatz 3.
 
-68
-69
-70
-71
-
-20
-
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Aufgehoben durch Ziff. I der V vom 14. Nov. 2012, mit Wirkung seit 1. Dez. 2012
-(AS 2012 6071).
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-
-Revisionsaufsichtsverordnung
-
 Art. 43
-
-221.302.3
 
 Dauer der Abgabepflicht
 
@@ -1527,23 +1519,34 @@ defähige Verfügung verlangen.
 
 6. Abschnitt: Übertretungen
 Art. 45
-1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:72
+1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:76
 
 a.
 
 im Gesuch um Zulassung falsche Angaben macht;
 
-b.73
+b.77 ohne Zulassung Bezeichnungen wie «zugelassene Revisorin», «zugelassener
+Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zuge75
+76
+77
 
-ohne Zulassung Bezeichnungen wie «zugelassene Revisorin», «zugelassener
-Revisor», «zugelassene Revisionsexpertin», «zugelassener Revisionsexperte», «zugelassene leitende Prüferin», «zugelassener leitender Prüfer», «zugelassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» verwendet (Art. 12 Abs. 3);
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
 
-c.
+21
 
-gegen die Meldepflicht nach Artikel 13 oder trotz vorgängiger Androhung
-gegen die Mitwirkungspflicht nach Artikel 14 verstösst.
+221.302.3
 
-2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.74
+Ergänzungs- und Ausführungserlasse zum OR
+
+lassenes Revisionsunternehmen», «staatlich beaufsichtigtes Revisionsunternehmen» oder «zugelassene Prüfgesellschaft» verwendet (Art. 12 Abs. 3);
+c.78 trotz vorgängiger Androhung gegen die Mitwirkungspflicht nach Artikel 14
+verstösst.
+2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.79
 
 7. Abschnitt: Schlussbestimmungen
 Art. 46
@@ -1551,24 +1554,7 @@ Art. 46
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
-
-72
-73
-74
-
-Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-Fassung gemäss Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6071).
-
-21
-
-221.302.3
 Art. 47
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
 
 Provisorische Zulassung
 
@@ -1577,8 +1563,9 @@ Provisorische Zulassung
 einreicht und die Zahlung der Gebühr nach Artikel 38 nachweist, wird provisorisch
 für die Erbringung von Revisionsdienstleistungen zugelassen. Im Revisorenregister
 wird angemerkt, dass es sich um eine provisorische Zulassung handelt.
-2 Sind die Zulassungsvoraussetzungen offensichtlich nicht erfüllt, so wird das
-Gesuch abgewiesen.
+2 Sind die Zulassungsvoraussetzungen offensichtlich nicht erfüllt, so wird das Ge-
+
+such abgewiesen.
 3 Natürliche
 
 Personen, die bei einem Revisionsunternehmen angestellt oder an
@@ -1601,7 +1588,21 @@ ordentlichen Weg erneut eingereicht werden.
 7 Revisionsdienstleistungen, die mit provisorischer Zulassung erbracht werden, sind
 
 auch dann rechtsgültig, wenn nachträglich keine definitive Zulassung erteilt wird.
+78
+79
+
+22
+
+Fassung gemäss Anhang 2 Ziff. II 1 der Geldwäschereiverordnung vom 11. Nov. 2015, in
+Kraft seit 1. Jan. 2016 (AS 2015 4819).
+Eingefügt durch Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
+(AS 2012 6071).
+
+Revisionsaufsichtsverordnung
+
 Art. 48
+
+221.302.3
 
 Nachweis der notwendigen Kenntnisse des schweizerischen Rechts
 
@@ -1617,14 +1618,7 @@ Prüfung nicht bis zum 31. August 2008 erfolgreich abgeschlossen wurden.
 mehrheitlich für ein Revisionsunternehmen mit Sitz in der Schweiz tätig und haben
 sie vorwiegend Revisionsdienstleistungen nach schweizerischem Recht erbracht, so
 müssen sie weder einen Lehrgang noch eine Prüfung zum Nachweis der notwendigen Kenntnisse des schweizerischen Rechts absolvieren.
-
-22
-
-Revisionsaufsichtsverordnung
-
-Art. 4975
-
-221.302.3
+Art. 4980
 
 Qualitätssicherungssystem
 
@@ -1650,7 +1644,7 @@ Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren
 zugelassen werden, wenn sie nachweisen, dass sie:
 a.
 
-am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199276 über die
+am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199281 über die
 fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 
 b.
@@ -1665,46 +1659,39 @@ Art. 51
 Rotationspflicht
 
 Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
-Obligationenrechts vom 16. Dezember 200577 zu laufen. Die leitende Revisorin oder
-der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
-Art. 51a78
-
-Übergangsbestimmungen zur Änderung vom 5. November 2014
-
-1 Prüfgesellschaften, die ausschliesslich einer Selbstregulierungsorganisation gemäss
-
-GwG79 angeschlossene Finanzintermediäre prüfen (Art. 11a Abs. 2), müssen die
-Zulassungsvoraussetzung nach Artikel 11b Buchstabe a zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
-2 Leitende Prüferinnen und leitende Prüfer, die am Tag des Inkrafttretens dieser
-
-Änderung über eine Zulassung der FINMA verfügen oder gemäss GwG für eine
-75
-76
-77
-78
-79
+80
+81
 
 Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6071).
 [AS 1992 1210]
-AS 2007 4791
-Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-SR 955.0
 
 23
 
 221.302.3
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
 
+Obligationenrechts vom 16. Dezember 200582 zu laufen. Die leitende Revisorin oder
+der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
+Art. 51a83
+
+Übergangsbestimmungen zur Änderung vom 5. November 2014
+
+1 Prüfgesellschaften, die ausschliesslich einer Selbstregulierungsorganisation gemäss
+
+GwG84 angeschlossene Finanzintermediäre prüfen (Art. 11a Abs. 2), müssen die
+Zulassungsvoraussetzung nach Artikel 11b Buchstabe a zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
+2 Leitende Prüferinnen und leitende Prüfer, die am Tag des Inkrafttretens dieser
+
+Änderung über eine Zulassung der FINMA verfügen oder gemäss GwG für eine
 Selbstregulierungsorganisation tätig sind, müssen die Anforderungen an die Prüfstunden nach den Artikeln 11d Absatz 2 Buchstabe a, 11e Absatz 2 Buchstabe a, 11f
 Absatz 2 Buchstabe a, 11g Absatz 2 Buchstabe a und 11j zwei Jahre nach Inkrafttreten dieser Änderung erfüllen.
 3 Zulassungsgesuche von Prüfgesellschaften sowie von leitenden Prüferinnen und
 
 leitenden Prüfern, die beim Inkrafttreten dieser Änderung von der FINMA nicht
 entschieden sind, werden von der Aufsichtsbehörde nach neuem Recht beurteilt.
-Art. 51b80
+Art. 51b85
 
 Übergangsbestimmung zur Änderung vom 1. Juli 2015
 
@@ -1719,16 +1706,23 @@ Inkrafttreten
 Kraft.
 2 Artikel 10 Absatz 1 tritt am 1. Oktober 2015 in Kraft. Die Artikel 13 Absatz 2 und
 
-20 Buchstabe j der Fassung vom 22. August 200781 treten nicht in Kraft.82
+20 Buchstabe j der Fassung vom 22. August 200786 treten nicht in Kraft.87
 3 Artikel 21 tritt am 1. September 2009 in Kraft.
 4 Die Ziffern II/7, II/8 und II/9 des Anhangs treten am 1. Januar 2008 in Kraft.
 
-80
-81
 82
+83
+84
+85
+86
+87
 
 24
 
+AS 2007 4791
+Eingefügt durch Anhang Ziff. 1 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
+Kraft seit 1. Jan. 2015 (AS 2014 4295).
+SR 955.0
 Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
 AS 2007 3989
 Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2015 2439).
@@ -1736,19 +1730,19 @@ Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2015 (AS 2
 Revisionsaufsichtsverordnung
 
 221.302.3
-Anhang 183
+Anhang 188
 (Art. 46)
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 15. Juni 199284 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+Die Verordnung vom 15. Juni 199289 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…85
+…90
 
-83
-84
-85
+88
+89
+90
 
 Urspünglich: Anhang.
 [AS 1992 1210]
@@ -1758,9 +1752,9 @@ Urspünglich: Anhang.
 
 221.302.3
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
 
-Anhang 286
+Anhang 291
 (Art. 10 Abs. 2)
 
 Liste der anerkannten ausländischen
@@ -1858,7 +1852,7 @@ Conselho Nacional de Supervisao de Auditoria (CNSA)
 
 Portugal
 
-86
+91
 
 26
 
@@ -1913,4 +1907,4 @@ USA
 
 28
 
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Ergänzungs- und Ausführungserlasse zum OR
