@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er janvier 2015)
+du 24 novembre 2004 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -136,29 +136,30 @@ suivant celle au cours de laquelle ils ont atteint l’âge de 20 ans, l’alloc
 calculée d’après le salaire global déterminé selon l’art. 14, al. 3, du règlement du
 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)3.
 
+3
+
+2
+
+RS 831.101
+
+Allocations pour perte de gain. R.
+
 Art. 5
 
-Détermination du gain journalier moyen acquis avant le service
-pour les salariés ayant un revenu régulier
+834.11
+
+Détermination du gain journalier moyen acquis avant le service pour
+les salariés ayant un revenu régulier
 (art. 11 LAPG)
 
 1 Sont considérées comme salariés ayant un revenu régulier les personnes:
 
 a.
 
-3
-
-2
-
 qui ont un rapport de travail conclu pour une durée indéterminée ou pour une
 année au moins et dont le revenu n’est pas soumis à de fortes fluctuations;
-RS 831.101
-
-Allocations pour perte de gain. R
 
 b.
-
-834.11
 
 qui ont interrompu leur activité en raison d’une maladie, d’un accident,
 d’une période de chômage, de service ou de maternité ou pour tout autre
@@ -191,8 +192,8 @@ de plusieurs mois sont convertis en gain journalier moyen et ajoutés au revenu
 déterminé selon l’al. 2.
 Art. 6
 
-Détermination du gain journalier moyen acquis avant le service
-pour les salariés ayant un revenu irrégulier
+Détermination du gain journalier moyen acquis avant le service pour
+les salariés ayant un revenu irrégulier
 (art. 11 LAPG)
 
 1 Pour les personnes salariées n’ayant pas de revenu régulier au sens de l’art. 5, le
@@ -212,6 +213,12 @@ Allocation des personnes exerçant une activité indépendante
 d’après le revenu, converti en revenu moyen, qui a servi de base à la dernière décision de cotisations à l’AVS rendue avant l’entrée en service. L’allocation est ajustée
 sur demande si, par la suite, une nouvelle décision de cotisation est prise pour
 l’année pendant laquelle le service a été accompli.
+3
+
+834.11
+
+Allocations pour perte de gain
+
 2 Pour les personnes qui rendent vraisemblable qu’elles auraient entrepris une activi-
 
 té indépendante de longue durée pendant la période du service, l’allocation est
@@ -219,13 +226,6 @@ calculée d’après le revenu qu’elles auraient pu obtenir.
 3 Si une personne exerçant une activité indépendante n’est pas astreinte à payer des
 
 cotisations en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse
-
-3
-
-834.11
-
-Allocations pour perte de gain
-
 et survivants (LAVS)4, son allocation est calculée d’après le revenu acquis au cours
 de l’année précédant celle de l’entrée en service.
 Art. 8
@@ -238,8 +238,8 @@ Pour les personnes exerçant à la fois une activité salariée et indépendante
 déterminés conformément aux art. 4 à 7.
 Art. 9
 
-Allocation des personnes ayant perçu des indemnités
-journalières avant le service
+Allocation des personnes ayant perçu des indemnités journalières
+avant le service
 (art. 11 LAPG)
 
 Pour les personnes qui ont bénéficié d’une indemnité journalière de l’assuranceinvalidité ou de l’assurance-accidents obligatoire jusqu’à leur entrée en service, le
@@ -260,6 +260,11 @@ Durée du service civil équivalant à une école de recrue
 (art. 9, al. 3, LAPG)
 
 Sont considérés comme durée équivalant à une école de recrue:
+
+4
+
+4
+
 a.
 
 les 124 premiers jours de service civil, si la personne qui fait son service
@@ -269,6 +274,10 @@ b.
 
 la durée de l’école de recrues qui correspond à l’arme respective, si la personne a été incorporée dans une arme avant son affectation au service civil.
 
+RS 831.10
+
+Allocations pour perte de gain. R.
+
 Section 3
 
 Allocation pour frais de garde
@@ -276,23 +285,18 @@ Allocation pour frais de garde
 Art. 12
 
 Coûts supplémentaires pour la garde des enfants
+
+834.11
+
 (art. 7, al. 1, LAPG)
 
 Sont notamment indemnisés à titre de coûts supplémentaires pour la garde des
 enfants:
 a.
-4
-
-4
 
 les frais correspondant aux repas que les enfants prennent hors du domicile;
-RS 831.10
-
-Allocations pour perte de gain. R
 
 b.
-
-834.11
 
 les frais d’hébergement et de déplacement pour les enfants accueillis par des
 tiers;
@@ -330,6 +334,9 @@ Art. 14
 Les personnes qui exercent leur activité principale dans une exploitation agricole
 comme membres de la famille de l’exploitant ont droit à l’allocation d’exploitation
 si:
+
+5
+
 a.
 
 elles ont qualité de travailleurs agricoles au sens de l’art. 1a, al. 2 let. a et b,
@@ -345,6 +352,13 @@ c.
 elles sont remplacées pendant dix jours au moins par un auxiliaire auquel est
 versé un salaire journalier moyen en espèces égal ou supérieur au montant
 de l’allocation d’exploitation.
+RS 836.1
+
+5
+
+834.11
+
+Allocations pour perte de gain
 
 Section 5
 
@@ -358,16 +372,6 @@ Demande d’allocation
 1 La demande d’allocation doit être faite au moyen d’un formulaire officiel, accom-
 
 pagné des justificatifs requis.
-5
-
-RS 836.1
-
-5
-
-834.11
-
-Allocations pour perte de gain
-
 2 L’Office fédéral des assurances sociales remet le formulaire de demande et les
 
 formulaires spécifiques des différentes allocations:
@@ -427,7 +431,14 @@ Attestation de salaire établie par l’employeur
 Lorsque la personne astreinte au service a droit à une allocation en tant que salariée,
 l’employeur atteste sur le formulaire de demande le montant du salaire déterminant
 l’allocation, le montant du salaire versé durant le service et la durée d’occupation.
+
+6
+
+Allocations pour perte de gain. R.
+
 Art. 18
+
+834.11
 
 Exercice du droit à l’allocation par des tiers
 (art. 17, al. 1, LAPG)
@@ -436,13 +447,6 @@ Exercice du droit à l’allocation par des tiers
 
 agir selon l’art. 17, al. 1, LAPG font valoir le droit à l’allocation auprès de la caisse
 de compensation compétente; au besoin, ils sollicitent personnellement la production
-
-6
-
-Allocations pour perte de gain. R
-
-834.11
-
 de l’attestation du nombre de jours de service donnant droit à l’allocation et de
 l’attestation de salaire. Les art. 15 à 17 s’appliquent par analogie.
 2 Lorsqu’un membre de sa famille a droit à une allocation d’exploitation selon
@@ -493,6 +497,13 @@ activité indépendante. La caisse de compensation vérifie le calcul de l’emp
 2 A la demande de l’ayant droit, la caisse de compensation ou l’employeur, si celui-
 
 ci a fixé l’allocation, doivent lui indiquer comment l’allocation a été calculée.
+
+7
+
+834.11
+
+Allocations pour perte de gain
+
 Art. 21
 
 Paiement de l’allocation
@@ -501,17 +512,6 @@ Paiement de l’allocation
 1 A la réception de chaque formulaire de demande, la caisse de compensation ou
 
 l’employeur versent le montant correspondant ou procèdent s’il y a lieu à la compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS6.
-
-6
-
-RS 831.10
-
-7
-
-834.11
-
-Allocations pour perte de gain
-
 2 L’art. 19, al. 2, LPGA s’applique également si la période de service se déroule
 
 partiellement ou entièrement en dehors des heures de travail de la personne salariée
@@ -545,6 +545,12 @@ Naissance du droit
 (art. 16c LAPG)
 
 Le droit à l’allocation naît:
+
+6
+7
+
+8
+
 a.
 
 lorsque la mère accouche d’un enfant viable; ou
@@ -553,10 +559,17 @@ b.
 
 lorsque la grossesse a duré au moins 23 semaines.
 
+RS 831.10
+RS 831.111
+
+Allocations pour perte de gain. R.
+
 Art. 24
 
-Report de l’allocation en cas d’hospitalisation prolongée
-du nouveau-né
+834.11
+
+Report de l’allocation en cas d’hospitalisation prolongée du
+nouveau-né
 (art. 16c, al. 2, LAPG)
 
 1 Le début du droit à l’allocation peut être reporté:
@@ -574,18 +587,7 @@ naissance.
 2 Le report du droit prend effet au jour de la naissance et prend fin lorsque le nou-
 
 veau-né retourne auprès de sa mère ou décède.
-
-7
-
-8
-
-RS 831.111
-
-Allocations pour perte de gain. R
-
 Art. 25
-
-834.11
 
 Extinction du droit en cas de reprise du travail
 (art. 16d LAPG)
@@ -605,6 +607,12 @@ Prise en compte des périodes de cotisation à l’étranger
 Pour la détermination de la période minimale fixée à l’art. 16b, al. 1, let. a, LAPG,
 sont aussi prises en compte les périodes pendant lesquelles la mère bénéficiait d’une
 assurance obligatoire et qu’elle passe:
+
+8
+9
+
+10
+
 a.
 
 dans un des Etats parties à l’accord du 21 juin 1999 entre la Confédération
@@ -615,24 +623,6 @@ règlements nos 1408/71 et 574/729 dans leur version modifiée10;
 b.
 
 dans les pays membres de l’Association européenne de libre échange.
-
-Art. 27
-
-Réduction de la durée minimale d’assurance en cas d’accouchement
-avant terme
-(art. 16b, al. 2, LAPG)
-
-En cas d’accouchement avant terme, la période d’assurance fixée par l’art. 16b, al. 1,
-let. b, LAPG est réduite comme suit:
-a. à 8 mois si l’accouchement intervient entre le 8e mois de la grossesse et le
-terme;
-b. à 7 mois si l’accouchement intervient entre le 7e et le 8e mois de la grossesse;
-c. à 6 mois si l’accouchement intervient avant le 7e mois de la grossesse.
-
-8
-9
-
-10
 
 RS 0.142.112.681
 R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
@@ -649,6 +639,19 @@ nos 1408/71 et 574/72, y compris les mod. introduites par le R (CE) no 307/1999 
 834.11
 
 Allocations pour perte de gain
+
+Art. 27
+
+Réduction de la durée minimale d’assurance en cas d’accouchement
+avant terme
+(art. 16b, al. 2, LAPG)
+
+En cas d’accouchement avant terme, la période d’assurance fixée par l’art. 16b, al. 1,
+let. b, LAPG est réduite comme suit:
+a. à 8 mois si l’accouchement intervient entre le 8e mois de la grossesse et le
+terme;
+b. à 7 mois si l’accouchement intervient entre le 7e et le 8e mois de la grossesse;
+c. à 6 mois si l’accouchement intervient avant le 7e mois de la grossesse.
 
 Section 3
 
@@ -680,26 +683,6 @@ Mères au chômage
 La mère qui est au chômage au moment de l’accouchement ou qui, en raison d’une
 période de chômage, ne remplit pas la condition de la durée d’activité lucrative
 minimale prévue par l’art. 16b, al. 1, let. b, LAPG a droit à l’allocation:
-a.
-
-si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouchement; ou
-
-b.
-
-si elle remplissait la condition de la période de cotisation nécessaire prévue
-par la loi fédérale du 25 juin 1982 sur l’assurance-chômage14 pour percevoir
-des indemnités au moment de l’accouchement.
-
-Art. 30
-
-Mères en incapacité de travail
-(art. 16b, al. 3, LAPG)
-
-1 La mère qui est en incapacité de travail au moment de l’accouchement ou qui, en
-
-raison d’une période d’incapacité de travail, ne remplit pas la condition de la durée
-d’activité minimale prévue par l’art. 16b, al. 1, let. b, LAPG a droit à l’allocation si,
-jusqu’à l’accouchement, elle a perçu:
 
 11
 12
@@ -712,12 +695,13 @@ jusqu’à l’accouchement, elle a perçu:
 
 a.
 
-des indemnités pour perte de gain en cas de maladie ou d’accident d’une
-assurance sociale ou privée, ou
+si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouchement; ou
 
 b.
 
-des indemnités journalières de l’assurance-invalidité.
+si elle remplissait la condition de la période de cotisation nécessaire prévue
+par la loi fédérale du 25 juin 1982 sur l’assurance-chômage14 pour percevoir
+des indemnités au moment de l’accouchement.
 
 RS 0.142.112.681
 R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du R (CEE)
@@ -730,9 +714,28 @@ assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Jour
 des CE.
 RS 837.0
 
-Allocations pour perte de gain. R
+Allocations pour perte de gain. R.
+
+Art. 30
 
 834.11
+
+Mères en incapacité de travail
+(art. 16b, al. 3, LAPG)
+
+1 La mère qui est en incapacité de travail au moment de l’accouchement ou qui, en
+
+raison d’une période d’incapacité de travail, ne remplit pas la condition de la durée
+d’activité minimale prévue par l’art. 16b, al. 1, let. b, LAPG a droit à l’allocation si,
+jusqu’à l’accouchement, elle a perçu:
+a.
+
+des indemnités pour perte de gain en cas de maladie ou d’accident d’une
+assurance sociale ou privée, ou
+
+b.
+
+des indemnités journalières de l’assurance-invalidité.
 
 2 La mère qui ne remplit pas les conditions de l’al. 1 a droit à l’allocation si elle
 
@@ -784,12 +787,18 @@ L’art 7, al. 1, s’applique au calcul de l’allocation revenant à une mère
 activité indépendante.
 Art. 33
 
-Allocation de la mère exerçant à la fois une activité salariée
-et indépendante
+Allocation de la mère exerçant à la fois une activité salariée et
+indépendante
 (art. 16e LAPG)
 
 L’allocation revenant à la mère qui exerce simultanément une activité salariée et
 indépendante est calculée sur les gains journaliers moyens des deux activités, déterminés selon les art. 7, al. 1, et 30.
+
+11
+
+834.11
+
+Allocations pour perte de gain
 
 Section 5
 
@@ -808,14 +817,9 @@ paiement des allocations.
 
 les mères qui ont exercé une activité salariée jusqu’à l’accouchement,
 l’employeur atteste sur le formulaire de demande le montant du salaire déterminant
-11
-
-834.11
-
-Allocations pour perte de gain
-
 pour le calcul de l’allocation, le montant du salaire versé durant la période
 d’indemnisation et la durée d’occupation.
+
 3 Pour les mères qui sont au chômage ou en incapacité de travail au moment de
 
 l’accouchement, mais qui ont exercé une activité salariée avant la période de chômage ou d’incapacité de travail, le dernier employeur atteste sur le formulaire de
@@ -842,9 +846,10 @@ Art. 3616
 Taux des cotisations
 (art. 27 LAPG)
 
-1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,5 %. Dans les limites
+1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,45 %. Dans les
 
-du barème dégressif mentionné aux art. 16 et 21 RAVS17, les cotisations sont calculées comme suit:
+limites du barème dégressif mentionné à l’art. 21 RAVS17, les cotisations sont
+calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
 d’au moins fr.
 
@@ -852,29 +857,9 @@ mais inférieur à fr.
 
 9 400
 17 200
-21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-42 600
 
 17 200
 21 900
-24 200
-26 500
-28 800
-31 100
-33 400
-35 700
-38 000
-40 300
-42 600
-44 900
 
 15
 16
@@ -882,62 +867,80 @@ mais inférieur à fr.
 
 12
 
-Taux de la cotisation
-en pour-cent du revenu
+Taux de la cotisation en pour-cent
+du revenu
 
-0,269
-0,276
-0,282
-0,288
-0,295
-0,301
-0,314
-0,327
-0,340
-0,353
-0,365
-0,378
+0,242
+0,248
 
 RS 831.10
-Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur du 1er janv. 2011 au
-31 déc. 2015 (RO 2010 4589).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur du 1er janv. 2016 au
+31 déc. 2020 (RO 2015 3079).
 RS 831.101
 
 834.11
 
-Allocations pour perte de gain. R
+Allocations pour perte de gain. R.
 
 Revenu annuel provenant d’une activité lucrative
 d’au moins fr.
 
 mais inférieur à fr.
 
+21 900
+24 200
+26 500
+28 800
+31 100
+33 400
+35 700
+38 000
+40 300
+42 600
 44 900
 47 200
 49 500
 51 800
 54 100
 
+24 200
+26 500
+28 800
+31 100
+33 400
+35 700
+38 000
+40 300
+42 600
+44 900
 47 200
 49 500
 51 800
 54 100
 56 400
 
-Taux de la cotisation
-en pour-cent du revenu
+Taux de la cotisation en pour-cent
+du revenu
 
-0,397
-0,417
-0,436
-0,455
-0,474
+0,254
+0,260
+0,265
+0,271
+0,283
+0,294
+0,306
+0,317
+0,329
+0,340
+0,358
+0,375
+0,392
+0,410
+0,427
 
-.18
+2 Les personnes sans activité lucrative acquittent une cotisation de 21 à 1050 francs
 
-2 Les personnes sans activité lucrative acquittent une cotisation de 23 à 1150 francs
-
-par an. Les art. 28 à 30 RAVS s’appliquent par analogie.19
+par an. Les art. 28 à 30 RAVS s’appliquent par analogie.
 Art. 37
 
 Décompte des cotisations pour les personnes salariées
@@ -955,7 +958,7 @@ l’AVS.
 tions patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au
 régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte
 ces cotisations à son crédit.
-3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA20, pour les salariés
+3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA18, pour les salariés
 agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant
 correspondant au débit du compte des contributions perçues au titre de la LFA.
 4 Elle déduit des allocations directement versées par elle à une personne salariée ou à
@@ -963,35 +966,26 @@ correspondant au débit du compte des contributions perçues au titre de la LFA.
 un employeur non tenu de payer des cotisations les cotisations dues à l’AVS, à
 l’assurance-invalidité, au régime des APG et à l’assurance-chômage. Elle inscrit au
 compte individuel de la personne assurée le montant de l’allocation soumis à cotisation comme revenu de l’activité lucrative.
-5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
-
-salariées.
-6 L’art. 34d RAVS21 sur le salaire de minime importance n’est pas applicable.22
 
 18
-19
-20
-21
-22
 
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur du 1er janv. 2015 au
-31 déc. 2015 (RO 2014 3349).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 19 oct. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 4759).
 RS 836.1
-RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5191).
 
 13
 
 834.11
-Art. 38
 
 Allocations pour perte de gain
 
-Décompte des cotisations pour les personnes exerçant une activité
-indépendante et pour les personnes n’exerçant aucune
+5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
+
+salariées.
+6 L’art. 34d RAVS19 sur le salaire de minime importance n’est pas applicable.20
+
+Art. 38
+
+Décompte des cotisations pour les personnes exerçant une
+activité indépendante et pour les personnes n’exerçant aucune
 activité lucrative
 (art. 19a LAPG)
 
@@ -1001,7 +995,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS23 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS21 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -1016,7 +1010,7 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS24 s’applique aux créances en restitution irrécouvrables.
+L’art. 79bis RAVS22 s’applique aux créances en restitution irrécouvrables.
 Art. 41
 
 Couverture des frais d’administration
@@ -1030,25 +1024,31 @@ est le même que celui prévu par l’assurance-vieillesse et survivants.
 
 le fonds de compensation du régime des allocations pour perte de gain pour couvrir
 les frais d’administration des caisses de compensation.
-Art. 42
 
-Dispositions applicables
-
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS25
-s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
-présent règlement.
-
-23
-24
-25
+19
+20
+21
+22
 
 14
 
 RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5191).
 RS 831.101
 RS 831.101
 
-Allocations pour perte de gain. R
+Allocations pour perte de gain. R.
+
+Art. 42
+
+834.11
+
+Dispositions applicables
+
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS23
+s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
+présent règlement.
 
 Chapitre 4
 
@@ -1058,15 +1058,13 @@ Art. 43
 
 Exécution
 
-834.11
-
 1 Le Département fédéral de l’intérieur est chargé de l’exécution du présent règle-
 
 ment.
 2 Il peut édicter des dispositions d’exécution à l’intention des organes d’exécution et,
 
 en accord avec le Département fédéral de la défense, de la protection de la population et des sports et le Département fédéral de l’économie, de la formation et de la
-recherche26, des directives à l’intention des comptables de l’armée et de la protection
+recherche24, des directives à l’intention des comptables de l’armée et de la protection
 civile, des organisateurs de formation des cadres de Jeunesse et Sport (J+S) et des
 organes chargés de l’exécution du service civil.
 Art. 44
@@ -1077,19 +1075,19 @@ Sont abrogés:
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)27;
+(RAPG)25;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»28.
+Sport»26.
 
 Art. 45
 
 Modification du droit en vigueur
 
-…29
+…27
 Art. 46
 
 Dispositions transitoires
@@ -1098,18 +1096,15 @@ L’allocation de base quotidienne des personnes qui font le service civil et qu
 le 31 décembre 2003, ont effectué au minimum 103 jours de service au sens de
 l’art. 1a, al. 1 à 3, LAPG, est calculée conformément à l’art. 10 LAPG pour les jours
 de service restants.
-Art. 47
 
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er juillet 2005.
+23
+24
+25
 
 26
 27
 
-28
-29
-
+RS 831.101
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
@@ -1121,7 +1116,12 @@ Les mod. peuvent être consultées au RO 2005 1251.
 15
 
 834.11
-
-16
+Art. 47
 
 Allocations pour perte de gain
+
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er juillet 2005.
+
+16
