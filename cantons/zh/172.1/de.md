@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/122690/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/122693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Richtlinien der Regierungspolitik und bringt sie dem Kantonsrat zur RegierungsKe
 angestrebten Ziele.
 2 Die rollende Planung gemäss dem Gesetz über Controlling und
 Rechnungslegung wird auf die Richtlinien der Regierungspolitik ausgerichtet.
-1. 4. 13 - 80
+1. 7. 16 - 93
 
 1
 
@@ -136,7 +136,7 @@ aus seiner Mitte eine Stellvertreterin oder einen Stellvertreter.
 2 Sind beide verhindert, bezeichnet der Regierungsrat aus seiner
 Mitte eine ausserordentliche Stellvertreterin oder einen ausserordentlichen Stellvertreter.
 
-1. 4. 13 - 80
+1. 7. 16 - 93
 
 3
 
@@ -224,7 +224,7 @@ c. wacht darüber, dass die Aufsicht des Regierungsrates über die kantonale Ver
 der Präsident an dessen Stelle.
 2 Diese Entscheide werden dem Regierungsrat zur Kenntnis gebracht.
 
-1. 4. 13 - 80
+1. 7. 16 - 93
 
 5
 
@@ -310,7 +310,7 @@ und Steuerung
 keit.
 der Verwaltung
 2 Er beachtet dabei die Grundsätze zeitgemässer Verwaltungsführung und insbesondere den Grundsatz der Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
-1. 4. 13 - 80
+1. 7. 16 - 93
 
 7
 
@@ -394,7 +394,7 @@ tet.
 a. unterstützt die Direktionsvorsteherin oder den Direktionsvorsteher bei der Planung, Organisation und Koordination der Tätigkeiten der Direktion sowie bei der Entscheidvorbereitung,
 b. nimmt Aufsichtsfunktionen nach den Anordnungen der Direktionsvorsteherin oder des Direktionsvorstehers wahr,
 
-1. 4. 13 - 80
+1. 7. 16 - 93
 
 9
 
@@ -466,7 +466,20 @@ seiner Direktionen vom 26. Februar 1899 aufgehoben.
 a. Das Kantonsratsgesetz vom 5. April 19814: . . .9
 b. Das Planungs- und Baugesetz vom 7. September 19758: . . .9
 
+1. 7. 16 - 93
+
 Änderung geltenden Rechts
+
+11
+
+172.1
+
+Organisationsgesetz des Regierungsrates (OG RR)
+
+Übergangsbestimmung zur Änderung vom 2. November 201513
+(OS 71, 153)
+Der Regierungsrat legt dem Kantonsrat die Verordnung gemäss
+§ 40 a Abs. 6 bis zum 1. Juli 2016 zur Genehmigung vor.
 
 1
 
@@ -477,20 +490,8 @@ ABl 2004, 41.
 4 LS 171.1.
 5 LS 172.11.
 6 LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
-2
-
-1. 4. 13 - 80
-
-11
-
-172.1
-
-7
-
-Organisationsgesetz des Regierungsrates (OG RR)
-
-LS 175.2.
-LS 700.1.
+7 LS 175.2.
+8 LS 700.1.
 9 Text siehe OS 60, 334.
 10 Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
@@ -500,6 +501,8 @@ der interkantonalen und internationalen Zusammenarbeit vom 10. September
 12 Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich
 der interkantonalen und internationalen Zusammenarbeit vom 10. September
 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
-8
+13 Eingefügt durch G vom 2. November 2015 (OS 71, 153). In Kraft seit 1. Januar
+2016.
+2
 
 12
