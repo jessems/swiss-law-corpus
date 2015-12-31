@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49250/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9292"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen
 Obligationenrecht1)
-Vom 20. Oktober 2004 (Stand 1. Januar 2011)
+Vom 20. Oktober 2004 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -58,7 +58,7 @@ BR 320.100
 Art. 4
 Veröffentlichungen
 1
-Die durch das Obligationenrecht 1) vorgesehenen Veröffentlichungen, öffentlichen
+Die durch das Obligationenrecht 3) vorgesehenen Veröffentlichungen, öffentlichen
 Bekanntmachungen, Aufforderungen und Auskündungen erfolgen, wo durch Gesetz
 oder grossrätliche Verordnung nichts anderes vorgeschrieben ist, im Amtsblatt des
 Kantons Graubünden.
@@ -73,14 +73,13 @@ Gewährleistung im Viehhandel
 1
 Zur Leitung des Vorverfahrens ist die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident zuständig, in deren oder dessen Amtskreis das Tier sich befindet.
 2
-Im Übrigen richtet sich das Verfahren nach den Vorschriften des Bundes, der Zivilprozessordnung2) und der kantonalen Einführungsgesetzgebung 3). *
+Im Übrigen richtet sich das Verfahren nach den Vorschriften des Bundes, der Zivilprozessordnung4) und der kantonalen Einführungsgesetzgebung 5). *
 Art. 6 *
 
 Öffentliche Versteigerung
 1. Amtliche Leitung
 1
-Die öffentliche Versteigerung muss von der Kreispräsidentin oder vom Kreispräsidenten oder von einer oder einem von ihr oder ihm bezeichneten Kreisangestellten
-geleitet werden.
+Die öffentliche Versteigerung muss von der Regionalpräsidentin oder vom Regionalpräsidenten oder von einer oder einem von ihr oder ihm bezeichneten Regionsan gestellten geleitet werden. *
 2
 Die Leiterin oder der Leiter der Versteigerung bestellt eine geeignete Person für die
 Protokollführung.
@@ -97,9 +96,9 @@ Die Leiterin oder der Leiter hat die Steigerungsbedingungen vor Beginn der Verst
 2
 Während der Steigerung sollen die Steigerungsbedingungen für alle zur Einsicht
 aufliegen.
-1)
-2)
 3)
+4)
+5)
 
 2
 
@@ -110,9 +109,9 @@ BR 320.100
 210.200
 3
 
-Das Kreisamt ist zuständig, den Zuschlag bei der Versteigerung eines Grundstückes
+Die Region ist zuständig, den Zuschlag bei der Versteigerung eines Grundstückes
 der Grundbuchverwalterin oder dem Grundbuchverwalter mitzuteilen
-(Art. 235 Abs. 2).
+(Art. 235 Abs. 2). *
 Art. 6c *
 4. Protokoll
 1
@@ -133,7 +132,7 @@ der Name der Käuferin oder des Käufers.
 Bei Grundstückssteigerungen hat die Käuferschaft ihren Namen eigenhändig beizufügen.
 3
 Das Steigerungsprotokoll ist von der Steigerungsleiterin oder vom Steigerungsleiter und von der Protokollführerin oder vom Protokollführer zu unterzeichnen und
-beim Kreisamt zu deponieren.
+bei der Region zu deponieren. *
 Art. 6d *
 5. Weitere Bestimmungen
 1
@@ -148,10 +147,9 @@ ist:
 1.
 der Gemeindevorstand, wenn die Auflage im öffentlichen Interesse der
 Gemeinde liegt;
-2.
-der Kreisrat, wenn die Auflage im öffentlichen Interesse des Kreises liegt;
-3.
-die Regierung, wenn die Auflage im öffentlichen Interesse mehrerer Gemeinden, mehrerer Kreise oder des Kantons liegt.
+2. * der Regionalausschuss beziehungsweise die Präsidentenkonferenz, wenn die
+Auflage im öffentlichen Interesse der Region liegt;
+3. * die Regierung, wenn die Auflage im öffentlichen Interesse mehrerer Gemeinden, mehrerer Regionen oder des Kantons liegt.
 Art. 8 *
 Miete und Pacht
 1
@@ -234,6 +232,10 @@ Art. 14e *
 Die Bezirksgerichtspräsidentin beziehungsweise der Bezirksgerichtspräsident entscheidet im Verfahren der freiwilligen Gerichtsbarkeit über die Wiedereintragung einer im Handelsregister gelöschten Rechtseinheit.
 2
 …*
+
+5
+
+210.200
 Art. 14f *
 Unlauterer Wettbewerb
 1
@@ -252,12 +254,13 @@ Referendum, In-Kraft-Treten
 Dieses Gesetz untersteht dem fakultativen Referendum.
 2
 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 1) dieses Gesetzes.
+
 1)
+
+6
 
 Die Referendumsfrist am 26. Januar 2005 unbenutzt abgelaufen. Mit RB vom 1. Februar
 2005 rückwirkend auf den 1. Januar 2005 in Kraft gesetzt.
-
-5
 
 210.200
 
@@ -282,8 +285,11 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
-
-6
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.01.2005
@@ -305,6 +311,11 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -326,6 +337,11 @@ Art. 8
 Art. 14b Abs. 2
 Art. 14e Abs. 2
 Art. 14f
+Art. 6 Abs. 1
+Art. 6b Abs. 3
+Art. 6c Abs. 3
+Art. 7 Abs. 1, 2.
+Art. 7 Abs. 1, 3.
 
 Änderung
 Erstfassung
@@ -347,6 +363,11 @@ totalrevidiert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2488
@@ -361,6 +382,13 @@ AGS Fundstelle
 2010, 2488
 2010, 2488
 2010, 2488
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
+
+7
 
 210.200
 
@@ -372,10 +400,15 @@ Art. 2
 Art. 3
 Art. 5 Abs. 2
 Art. 6
+Art. 6 Abs. 1
 Art. 6a
 Art. 6b
+Art. 6b Abs. 3
 Art. 6c
+Art. 6c Abs. 3
 Art. 6d
+Art. 7 Abs. 1, 2.
+Art. 7 Abs. 1, 3.
 Art. 8
 Art. 14a
 Art. 14b
@@ -386,6 +419,8 @@ Art. 14e
 Art. 14e Abs. 2
 Art. 14f
 
+8
+
 Beschluss
 20.10.2004
 16.06.2010
@@ -393,10 +428,15 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 16.06.2010
 16.06.2010
+13.01.2015
 16.06.2010
+13.01.2015
 16.06.2010
+13.01.2015
+13.01.2015
 16.06.2010
 16.02.2010
 16.02.2010
@@ -414,10 +454,15 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 01.01.2011
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
 01.01.2011
+01.01.2016
+01.01.2016
 01.01.2011
 01.09.2010
 01.09.2010
@@ -435,10 +480,15 @@ aufgehoben
 aufgehoben
 geändert
 totalrevidiert
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
 totalrevidiert
 eingefügt
 eingefügt
@@ -455,12 +505,15 @@ AGS Fundstelle
 2010, 2488
 2010, 2488
 2010, 2488
+2015-005
+2010, 2488
+2010, 2488
+2015-005
+2010, 2488
+2015-005
+2010, 2488
+2015-005
+2015-005
 2010, 2488
 2010, 2488
 2010, 2488
-2010, 2488
-2010, 2488
-2010, 2488
-2010, 2488
-
-7

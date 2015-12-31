@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49250/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/49251/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9292"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.200
 
 Lescha introductiva tar il dretg d'obligaziuns svizzer 1)
-dals 20-10-2004 (versiun dals 01-01-2011)
+dals 20-10-2004 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -81,9 +81,8 @@ Art. 6 *
 Ingiant public
 1. direcziun uffiziala
 1
-L'ingiant public sto vegnir manà da la presidenta cirquitala u dal president cirquital
-ubain d'ina emploiada cirquitala u d'in emploià cirquital ch'è vegnì designà dad ella
-u dad el.
+L'ingiant public sto vegnir manà da la presidenta u dal president da la regiun ubain
+d'ina emploiada u d'in emploià da la regiun ch'è vegnì designà dad ella u dad el. *
 2
 La manadra u il manader da l'ingiant designescha ina persuna adattada per far il
 protocol.
@@ -104,10 +103,15 @@ cundiziuns d'ingiant, avant che cumenzar l'ingiant.
 Durant l'ingiant duai mintgina e mintgin pudair prender invista da las cundiziuns
 d'ingiant.
 3
-En cas d'in ingiant d'in bain immobigliar è l'uffizi cirquital cumpetent per
-communitgar l'agiudicaziun a l'administratura u a l'administratur dal register funsil
-(art. 235 al. 2).
-
+En cas d'in ingiant d'in bain immobigliar è la regiun cumpetenta per communitgar
+l'agiudicaziun a l'administratura u a l'administratur dal register funsil
+(art. 235 al. 2). *
+Art. 6c *
+4. protocol
+1
+Davart l'ingiant sto vegnir fatg in protocol. En quel sto vegnir inditgà:
+1.
+l'adempliment da las formalitads legalas;
 1)
 2)
 
@@ -117,12 +121,6 @@ CS 272
 DG 320.100
 
 210.200
-Art. 6c *
-4. protocol
-1
-Davart l'ingiant sto vegnir fatg in protocol. En quel sto vegnir inditgà:
-1.
-l'adempliment da las formalitads legalas;
 2.
 l'object da vendita;
 3.
@@ -138,7 +136,7 @@ En cas d'ingiants da bains immobigliars ston las cumpradras ed ils cumpraders
 agiuntar lur num cun agen maun.
 3
 Il protocol da l'ingiant sto vegnir suttascrit da la manadra u dal manader da l'ingiant
-e da la protocollista u dal protocollist e vegnir deponì tar l'uffizi cirquital.
+e da la protocollista u dal protocollist e vegnir deponì tar la regiun. *
 Art. 6d *
 5. ulteriuras disposiziuns
 1
@@ -156,11 +154,10 @@ public en cas d'ina donaziun suenter la mort da la donatura u dal donatur
 1.
 la suprastanza communala, sche la grevezza è en l'interess public da la
 vischnanca;
-2.
-il cussegl cirquital, sche la grevezza è en l'interess public dal circul;
-3.
-la regenza, sche la grevezza è en l'interess da pliras vischnancas, da plirs
-circuls u dal chantun.
+2. * la cumissiun regiunala respectivamain la conferenza da las presidentas e dals
+presidents, sche la grevezza è en l'interess public da la regiun;
+3. * la regenza, sche la grevezza è en l'interess public da pliras vischnancas, da
+pliras regiuns u dal chantun.
 Art. 8 *
 Locaziun e fittanza
 1
@@ -174,6 +171,10 @@ formulars correspundents en ina furma adattada.
 3
 Per augmentar il tschains da locaziun sin basa da la graduaziun concludida vala la
 copia da la cunvegna dal tschains da locaziun sco formular giuridicamain suffizient.
+4
+A norma dal dretg federal communitgeschan las dretgiras a la confederaziun
+sentenzias davart tschains da locaziun contestads e davart autras pretensiuns da la
+locatura u dal locatur.
 
 1)
 
@@ -182,11 +183,6 @@ CS 943.1
 3
 
 210.200
-4
-
-A norma dal dretg federal communitgeschan las dretgiras a la confederaziun
-sentenzias davart tschains da locaziun contestads e davart autras pretensiuns da la
-locatura u dal locatur.
 Art. 9
 Contract collectiv da lavur
 1
@@ -231,15 +227,18 @@ Art. 14b *
 2. surveglianza e meds legals
 1
 Il departament è l'instanza da surveglianza.
-
-4
-
-210.200
 2
-
 Cunter las decisiuns da l'uffizi ch'è incumbensà cun l'administraziun dal register da
 commerzi poi vegnir fatg appellaziun tar la dretgira chantunala en il senn dal
 cudesch da procedura civila1). *
+
+1)
+
+4
+
+CS 272
+
+210.200
 Art. 14c *
 3. publicaziuns
 1
@@ -282,12 +281,13 @@ Referendum, entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
-1)
-2)
+La regenza fixescha il termin da l'entrada en vigur 1) da questa lescha.
 
-CS 272
+1)
+
 Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
+per il 1. da schaner 2005.
 
 5
 
@@ -314,6 +314,13 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
+
+6
 
 Entrada en vigur
 01-01-2005
@@ -335,6 +342,11 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -356,6 +368,11 @@ Art. 8
 Art. 14b al. 2
 Art. 14e al. 2
 Art. 14f
+Art. 6 al. 1
+Art. 6b al. 3
+Art. 6c al. 3
+Art. 7 al. 1, 2.
+Art. 7 al. 1, 3.
 
 Modificaziun
 emprima versiun
@@ -377,6 +394,11 @@ revisiun totala
 midada
 aboliziun
 integraziun
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 2488
@@ -391,11 +413,11 @@ Publicaziun en la CUL
 2010, 2488
 2010, 2488
 2010, 2488
-
-inoltrads nagins referendums. Messa en vigur retroactivamain cun CR dal 1. da favrer 2005
-per il 1. da schaner 2005.
-
-6
+2015-005
+2015-005
+2015-005
+2015-005
+2015-005
 
 210.200
 
@@ -407,10 +429,15 @@ Art. 2
 Art. 3
 Art. 5 al. 2
 Art. 6
+Art. 6 al. 1
 Art. 6a
 Art. 6b
+Art. 6b al. 3
 Art. 6c
+Art. 6c al. 3
 Art. 6d
+Art. 7 al. 1, 2.
+Art. 7 al. 1, 3.
 Art. 8
 Art. 14a
 Art. 14b
@@ -428,10 +455,15 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
 16-06-2010
 16-06-2010
+13-01-2015
 16-06-2010
+13-01-2015
 16-06-2010
+13-01-2015
+13-01-2015
 16-06-2010
 16-02-2010
 16-02-2010
@@ -449,10 +481,15 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
 01-01-2011
 01-01-2011
+01-01-2016
 01-01-2011
+01-01-2016
 01-01-2011
+01-01-2016
+01-01-2016
 01-01-2011
 01-09-2010
 01-09-2010
@@ -470,10 +507,15 @@ aboliziun
 aboliziun
 midada
 revisiun totala
+midada
 integraziun
 integraziun
+midada
 integraziun
+midada
 integraziun
+midada
+midada
 revisiun totala
 integraziun
 integraziun
@@ -490,10 +532,15 @@ Publicaziun en la CUL
 2010, 2488
 2010, 2488
 2010, 2488
+2015-005
 2010, 2488
 2010, 2488
+2015-005
 2010, 2488
+2015-005
 2010, 2488
+2015-005
+2015-005
 2010, 2488
 2010, 2488
 2010, 2488
