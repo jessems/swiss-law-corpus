@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/79352/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/79355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2015)
+vom 4. Januar 2011 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -156,6 +156,8 @@ Erlass
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 4
 Anhang 5
@@ -170,13 +172,17 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2014-020
 2015-042
 2015-041
+2016-001
 2013-001
+2016-025
 2015-020
 2015-019
 2013-016
@@ -186,7 +192,9 @@ Erlassdatum
 03.12.2013
 09.12.2014
 09.12.2014
+08.12.2015
 11.06.2013
+15.12.2015
 03.02.2015
 27.01.2015
 08.10.2013
@@ -196,7 +204,9 @@ Vollzugsbeginn
 01.01.2014
 01.01.2015
 01.01.2015
+01.01.2016
 01.07.2013
+01.01.2016
 01.01.2015
 01.01.2015
 01.11.2013
@@ -210,6 +220,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -220,6 +232,8 @@ nGS-Fundstelle
 2015-041
 2015-019
 2015-020
+2016-001
+2016-025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -231,6 +245,8 @@ Erlassdatum
 09.12.2014
 27.01.2015
 03.02.2015
+08.12.2015
+15.12.2015
 
 4
 
@@ -243,6 +259,8 @@ Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
 
 Bestimmung
 Erlass
@@ -253,6 +271,8 @@ Anhang 2
 Anhang 2
 Anhang 5
 Anhang 4
+Anhang 2
+Anhang 3
 
 141.41
 Anhang
@@ -463,8 +483,8 @@ der Hauptabteilung
 Arbeitsbedingungen
 und Leiterin oder
 Leiter der Abteilung
-Ausländer / Gewerbe
-des Amtes für Wirtschaft und Arbeit
+Arbeitsmarkt des
+Amtes für Wirtschaft und Arbeit
 
 VD.A.02 3
 
@@ -519,8 +539,7 @@ Arbeit
 
 1
 sGS 140.1.
-2	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+2	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
 3	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 4	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
@@ -909,22 +928,27 @@ Wirtschaft
 und Arbeit
 
 Verfügen von
+Massnahmen und
 Sanktionen
 
+Art. 1b Abs. 2 und
 Art. 9 des Bundesgesetzes über
-die minimalen
-Arbeits- und Lohnbedingungen für
-in die Schweiz
-entsandte Arbeitnehmerinnen und
-Arbeitnehmer
-und flankierende
-Massnahmen
+die flankierenden
+Massnahmen bei
+entsandten Arbeitnehme­rinnen und
+Arbeitnehmern
+und über die
+Kontrolle der in
+Normalarbeitsverträgen vorgesehenen Mindestlöhne
 
 Leiterin oder Leiter
 der Hauptabteilung
-Arbeitsbedingungen und Leiterin
-oder Leiter der
-Abteilung Ausländer / Gewerbe
+Arbeitsbedingungen, Leiterin oder
+Leiter der Abteilung
+Arbeitsmarkt und
+vom Hauptabteilungsleiter bezeichnete Sachbearbei­
+terin oder bezeichneter Sachbearbeiter der Abteilung
+Arbeitsmarkt
 
 VD.B.01.08 15 Amt für
 Wirtschaft
@@ -933,14 +957,14 @@ und Arbeit
 Arbeitsmarktbehörde)
 
 Arbeitsbewilligung
-für kontrollpflichtige Ausländerinnen
+für Ausländerinnen
 und Ausländer:
 Verfügungen und
 Sanktionen
 
 Bundesgesetz über
-Ausländerinnen
-und Ausländer;
+die Ausländerinnen und
+Ausländer;
 Verordnung
 über Zulassung,
 Aufenthalt und
@@ -952,7 +976,8 @@ freien Personenverkehrs
 Leiterin oder
 Leiter und Sachbearbeiterin oder
 Sachbearbeiter
-der Abteilung Ausländer / Gewerbe
+der Abteilung
+Arbeitsmarkt
 
 VD.B.01.09 16 Amt für
 Wirtschaft
@@ -977,10 +1002,8 @@ Support
 
 13	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
 3. Dezember 2013, nGS 2014-020 (sGS 559.11).
-14	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-15	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+14	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+15	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
 16	Eingefügt durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
 3. Dezember 2013, nGS 2014-020 (sGS 559.11).
 
@@ -991,15 +1014,46 @@ Nr.
 Zuständige
 Dienststelle
 
-VD.B.02.01 17 Amt für
-Wirtschaft
-und Arbeit
-(als kantonale
-Amtsstelle)
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 Umschreibung
 
 Grundlage
+
+VD.B.01.10 17 Amt für
+Wirtschaft
+und Arbeit
+
+Gebührenerhebung
+für die Kosten der
+Kontrollen
+
+Art. 16 Abs. 1 des
+Bundesgesetzes
+über Massnahmen
+zur Bekämpfung
+der Schwarzarbeit
+
+Leiterin oder Leiter
+der Hauptabteilung
+Arbeitsbedingungen, Leiterin oder
+Leiter der Abteilung
+Arbeitsmarkt und
+vom Hauptabteilungsleiter
+bezeichnete
+Sachbearbeiterin
+oder bezeichneter
+Sachbearbeiter
+der Abteilung
+Arbeitsmarkt
+
+VD.B.02.01 18 Amt für
+Wirtschaft
+und Arbeit
+(als kantonale
+Amtsstelle)
 
 Vollzug der Arbeitslosenversicherung
 
@@ -1007,10 +1061,6 @@ Eidgenössische
 und kantonale
 Gesetzgebung
 über die Arbeitslosenversicherung
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 – Leiterin oder
 Leiter der
@@ -1031,6 +1081,28 @@ Mitarbeiter
 der Abteilung
 Logistik arbeitsmarktlicher
 Massnahmen
+
+17 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+18	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+VD.B.02.01
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
 – Leiterin oder
 Leiter und Personalberaterin oder
 Personalberater
@@ -1045,23 +1117,13 @@ Leiter und Mitarbeiterin oder
 Mitarbeiter des
 Rechtsdienstes
 
-17	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+(Fortsetzung)
 
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
+VD.B.02.02 19 Amt für
+Wirtschaft
+und Arbeit
+(als kantonale
+Amtsstelle)
 
 Vollzug der Arbeitslosenversicherung:
 Vertragsabschluss
@@ -1080,7 +1142,7 @@ Leiterin oder Leiter
 des Rechtsdienstes:
 kollektiv zu zweien
 
-Amt für
+VD.B.02.03 20 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1105,6 +1167,26 @@ Bereichs Bewilligungsstelle für
 private Vermittler
 der Abteilung
 RAV-Koordination
+
+19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+20	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 VD.B.03.01
 
@@ -1139,7 +1221,7 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.01 20 Landwirtschaftsamt
+VD.B.04.01 21 Landwirtschaftsamt
 
 Vollzug der
 Direktzahlungsverordnung
@@ -1151,7 +1233,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.02 21 Landwirtschaftsamt
+VD.B.04.02 22 Landwirtschaftsamt
 
 Vollzug der Einzelkulturbeitrags­
 verordnung
@@ -1163,34 +1245,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.02.02 18 Amt für
-Wirtschaft
-und Arbeit
-(als kantonale
-Amtsstelle)
-
-VD.B.02.03
-
-19
-
-18	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-20	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-VD.B.04.03 22 …
+VD.B.04.03 23 …
 
 …
 
@@ -1198,9 +1253,7 @@ VD.B.04.03 22 …
 
 …
 
-VD.B.04.04 23
-
-Landwirtschaftsamt
+VD.B.04.04 24 Landwirtschaftsamt
 
 Vollzug der Landwirtschaftlichen
 Begriffsverordnung
@@ -1213,8 +1266,6 @@ Leiter der Abteilung
 Direktzahlungen
 
 VD.B.04.05
-
-Landwirtschaftsamt
 
 Bewilligung von
 Ausnahmen vom
@@ -1229,6 +1280,28 @@ Sachbearbeiterin
 oder Sachbearbeiter des Bereichs
 bäuerliches
 Bodenrecht
+
+Landwirtschaftsamt
+
+21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+22	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+23	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+24	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 VD.B.04.06
 
@@ -1248,11 +1321,6 @@ Bodenrecht in
 Verbindung
 mit Art. 2 der
 Landwirtschaftsverordnung
-
-Sachbearbeiterin
-oder Sachbearbeiter des Bereichs
-bäuerliches
-Bodenrecht
 
 VD.B.04.07
 
@@ -1291,18 +1359,45 @@ Bundesgesetzes
 in Verbindung mit
 Art. 2 der Landwirtschaftsverordnung
 
-Nr.
-
-Zuständige
-Dienststelle
-
 Sachbearbeiterin
 oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-22	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-23	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+VD.B.04.09 25 Landwirtschaftsamt
+
+Grundbuchanmerkungen bei
+Strukturverbesserungen: Bodenverbesserungen
+
+Art. 104 des
+eidgenössischen
+Landwirtschaftsgesetzes und
+Art. 42 der eidgenössischen Strukturverbesserungsverordnung
+
+Leiterin oder Leiter
+der Abteilung
+Strukturverbesserungen und BGBB
+
+VD.B.04.10 26 Landwirtschaftsamt
+
+Grundbuchanmerkungen bei
+Strukturverbesserungen: Landwirtschaftliche Gebäude
+
+Art. 104 des
+eidgenössischen
+Landwirtschaftsgesetzes und
+Art. 42 der eidgenössischen Strukturverbesserungsverordnung
+
+Landwirtschaftliche Kreditgenossenschaft des
+Kantons St.Gallen
+
+Sachbearbeiterin
+oder Sachbearbeiter des Bereichs
+bäuerliches
+Bodenrecht
+
+25	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+26	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1319,34 +1414,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.09 24 Landwirtschaftsamt
-
-Grundbuchanmerkungen bei
-Strukturverbesserungen: Bodenverbesserungen
-
-Art. 104 des
-eidgenössischen
-Landwirtschaftsgesetzes und
-Art. 42 der eidgenössischen Strukturverbesserungsverordnung
-
-Leiterin oder Leiter
-der Abteilung
-Strukturverbesserungen und BGBB
-
-VD.B.04.10 25 Landwirtschaftsamt
-
-Grundbuchanmerkungen bei
-Strukturverbesserungen: Landwirtschaftliche Gebäude
-
-Art. 104 des
-eidgenössischen
-Landwirtschaftsgesetzes und
-Art. 42 der eidgenössischen Strukturverbesserungsverordnung
-
-Landwirtschaftliche Kreditgenossenschaft des
-Kantons St.Gallen
-
-VD.B.04.11 26 Landwirtschaftsamt
+VD.B.04.11 27 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
@@ -1367,7 +1435,7 @@ Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.12 27 Landwirtschaftsamt
+VD.B.04.12 28 Landwirtschaftsamt
 
 Vollzug des Pflanzenschutzes im Bereich
 Landwirtschaft und
@@ -1388,26 +1456,6 @@ Pflanzenschutzverordnung
 
 Amtsleiterin
 oder Amtsleiter
-
-24	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-25	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-26	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-27	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
 
 VD.B.04.13
 
@@ -1469,7 +1517,25 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-VD.B.05.02 28 Amt für Natur,
+27	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+28	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+VD.B.05.02 29 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1493,7 +1559,7 @@ für Natur, Jagd und
 Fischerei
 
 VD.B.05.02.01 Amt für Natur,
-29
+30
 Jagd und
 Fischerei
 
@@ -1510,27 +1576,7 @@ Fischerei des Amtes
 für Natur, Jagd und
 Fischerei
 
-28	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
-vom 9. Dezember 2014, nGS 2015-042.
-29	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
-vom 9. Dezember 2014, nGS 2015-042.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-VD.B.05.03 30 Amt für Natur,
+VD.B.05.03 31 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1559,7 +1605,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.04 31 Amt für Natur,
+VD.B.05.04 32 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1581,9 +1627,13 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-30	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+29	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-31	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+30	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+vom 9. Dezember 2014, nGS 2015-042.
+31	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+vom 9. Dezember 2014, nGS 2015-042.
+32	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
 
 141.41
@@ -2814,6 +2864,8 @@ Sozialhilfe
 
 DI.B.0418
 
+Grundbuchinspektorat
+
 Entscheid über
 Bewilligungspflicht,
 Bewilligung und
@@ -2829,13 +2881,11 @@ den Erwerb von
 Grundstücken
 durch Personen im
 Ausland (BewG)19;
-Art. 6 Abs. 1 des
-Einführungs­
-gesetzes zum
-Bundesgesetz
+Art. 6 Abs. 1 des Einführungs­gesetzes
+zum Bundesgesetz
 über den Erwerb
-von Grundstücken durch
-Personen im
+von Grundstücken
+durch Personen im
 Ausland 20
 
 Juristische
@@ -2844,7 +2894,32 @@ oder juristischer
 Mitarbeiter
 des Grundbuchinspektorats
 
-Grundbuchinspektorat
+DI.B.0521
+
+Amt für Kultur
+
+Abschluss von
+Vereinbarungen
+betreffend Inventare
+der schützenswerten
+Kulturgüter von
+kantonaler und
+nationaler
+Bedeutung
+
+Art. 4 der
+Verordnung über
+Kantonsbeiträge
+an Erhaltung und
+Pflege schützenswerter Kulturgüter
+
+Leiterin oder Leiter
+der Abteilung
+Denkmalpflege für
+Baudenkmäler
+und Leiterin oder
+Leiter der Abteilung
+Kantonsarchäologie für archäologische Denkmäler
 
 16	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
 48–37 (sGS 381.11).
@@ -2853,6 +2928,8 @@ Grundbuchinspektorat
 18 Eingefügt durch III. Nachtrag vom 11. Juni 2013, nGS 2013-001.
 19 SR 211.412.41.
 20 sGS 914.1.
+21	Eingefügt durch V über Kantonsbeiträge an Erhaltung und Pflege schützenswerter Kulturgüter
+vom 15. Dezember 2015, nGS 2016-025.
 
 141.41
 Anhang
