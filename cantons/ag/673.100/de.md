@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/1951/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.100/versions/2159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (Gebäudeversicherungsgesetz, GebVG)
 
-Vom 19.09.2006 (Stand 01.01.2013)
+Vom 19.09.2006 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -418,7 +418,9 @@ beschliesst:
 
 ###### § 45 Verwaltungsrat
 
-<sup>1</sup> Der Verwaltungsrat besteht aus sieben Mitgliedern, die durch den Regierungsrat auf eine zweijährige Amtsdauer gewählt werden. \*
+<sup>1</sup> Der Verwaltungsrat besteht aus fünf bis sieben Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder auf eine Amtsdauer von einem Jahr. \*
+
+<sup>1<sup>bis</sup></sup> Wählbar sind Personen, die bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre dem Verwaltungsrat angehört haben. \*
 
 <sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
 
@@ -560,6 +562,8 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 51 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 51 Abs. 4 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 55 Abs. 5 | geändert | 2012/5-02 |
+| 30.06.2015 | 01.01.2016 | § 45 Abs. 1 | geändert | 2015/6-10 |
+| 30.06.2015 | 01.01.2016 | § 45 Abs. 1<sup>bis</sup> | eingefügt | 2015/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -590,6 +594,8 @@ Schmid
 | § 37 Abs. 2 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
 | § 40 Abs. 2 | 15.11.2011 | 01.07.2012 | eingefügt | 2012/3-06 |
 | § 45 Abs. 1 | 15.11.2011 | 01.07.2012 | geändert | 2012/3-06 |
+| § 45 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 45 Abs. 1<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
 | § 50 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
 | § 51 Abs. 1 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
 | § 51 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
