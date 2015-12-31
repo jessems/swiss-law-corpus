@@ -4,8 +4,8 @@ sr: "814.670.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/876"
 title: "Verordnung des UVEK vom 28. November 2011 über die Höhe der vorgezogenen Entsorgungsgebühr für Batterien"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/876/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-876-20120101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/876/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-876-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,14 @@ format: "pdf"
 Verordnung des UVEK
 über die Höhe der vorgezogenen Entsorgungsgebühr
 für Batterien
-vom 28. November 2011 (Stand am 1. Januar 2012)
+vom 28. November 2011 (Stand am 1. Januar 2016)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
 gestützt auf Artikel 32abis Absatz 2 des Umweltschutzgesetzes
 vom 7. Oktober 19831,
 verordnet:
+
 Art. 1
 
 Höhe der Gebühr
@@ -31,24 +32,21 @@ der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20052 (ChemRRV)
 beträgt:
 a.
 
-3.20 Franken je Kilogramm für gebührenbelastete Gerätebatterien;
+3.20 Franken je Kilogramm für gebührenbelastete Gerätebatterien, mindestens aber 0.03 Franken pro Gerätebatterie;
 
 b.
 
-0.50 Franken je Kilogramm für gebührenbelastete Fahrzeugbatterien;
+0.50 Franken je Kilogramm für gebührenbelastete bleihaltige Fahrzeug- und
+Industriebatterien;
 
 c.
 
-1.00 Franken je Kilogramm für gebührenbelastete Bleibatterien, sofern es
-sich um Industriebatterien handelt;
+2.00 Franken je Kilogramm für gebührenbelastete Industriebatterien für
+Hybridsysteme;
 
 d.
 
-2.00 Franken je Kilogramm für gebührenbelastete Batterien für Hybridsysteme, sofern es sich um Industriebatterien handelt;
-
-e.
-
-3.20 Franken je Kilogramm für die übrigen gebührenbelasteten Industriebatterien.
+3.20 Franken je Kilogramm für die übrigen gebührenbelasteten Fahrzeugund Industriebatterien.3
 
 2 Die vom Bund mit der Erhebung, Verwaltung und Verwendung der Gebühr beauf-
 
@@ -60,6 +58,9 @@ AS 2011 6251
 SR 814.01
 2
 SR 814.81
+3
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5097).
 
 1
 
@@ -70,14 +71,14 @@ Schutz des ökologischen Gleichgewichts
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. November 19993 über die Höhe der vorgezogenen Entsorgungsgebühr für Batterien und Akkumulatoren wird aufgehoben.
+Die Verordnung vom 29. November 19994 über die Höhe der vorgezogenen Entsorgungsgebühr für Batterien und Akkumulatoren wird aufgehoben.
 Art. 3
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-3
+4
 
 2
 
