@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aménagement du territoire
 700.1
 
 (OAT)
-du 28 juin 2000 (Etat le 1er janvier 2015)
+du 28 juin 2000 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)1;
@@ -1061,8 +1061,8 @@ Aménagement national, régional et local du territoire
 
 Art. 34a26
 
-Constructions et installations nécessaires à la production d’énergie
-à partir de biomasse (art. 16a, al. 1bis LAT)
+Constructions et installations nécessaires à la production d’énergie à
+partir de biomasse (art. 16a, al. 1bis LAT)
 
 1 Sont admissibles les constructions et les installations nécessaires pour:
 
@@ -1131,8 +1131,8 @@ Art. 34b29
 
 700.1
 
-Constructions et installations pour la détention et l’utilisation
-de chevaux (art. 16abis LAT)
+Constructions et installations pour la détention et l’utilisation de
+chevaux (art. 16abis LAT)
 
 1 Sont considérées comme des entreprises agricoles les entreprises au sens des art. 5
 
@@ -1400,11 +1400,11 @@ loi fédérale du 4 octobre 1991 sur le droit foncier rural40.
 preuve que la survie de l’entreprise dépend d’un revenu complémentaire
 (art. 24b, al. 1, LAT) doit être apportée au moyen d’un concept de gestion.
 
-3 Sont considérées comme des activités accessoires étroitement liées à l’entreprise
-agricole:
 36
 37
+
 38
+
 39
 40
 
@@ -1412,10 +1412,10 @@ agricole:
 
 Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012
 (RO 2012 5537).
-Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires, en vigueur
-depuis le 1er janv. 2013 (RO 2012 4583).
-Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires, en vigueur
-depuis le 1er janv. 2013 (RO 2012 4583).
+Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires
+(RO 2012 4583). Nouvelle teneur selon l’art. 12 ch. 2 de l’O du 4 déc. 2015 sur les résidences secondaires, en vigueur depuis le 1er janv. 2016 (RO 2015 5669).
+Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires
+(RO 2012 4583). Nouvelle teneur selon l’art. 12 ch. 2 de l’O du 4 déc. 2015 sur les résidences secondaires, en vigueur depuis le 1er janv. 2016 (RO 2015 5669).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007
 (RO 2007 3641).
 RS 211.412.11
@@ -1423,6 +1423,9 @@ RS 211.412.11
 Aménagement du territoire. O
 
 700.1
+
+3 Sont considérées comme des activités accessoires étroitement liées à l’entreprise
+agricole:
 
 a.
 
@@ -1469,8 +1472,6 @@ abords est respectée pour l’essentiel. Sont admises les améliorations de nat
 
 construction ou de l’installation au moment de l’attribution du bien-fonds à un
 territoire non constructible.44
-3 La question de savoir si l’identité de la construction ou de l’installation est respectée pour l’essentiel est à examiner en fonction de l’ensemble des circonstances. Les
-règles suivantes doivent en tout cas être respectées:
 
 41
 42
@@ -1491,6 +1492,9 @@ Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1e
 700.1
 
 Aménagement national, régional et local du territoire
+
+3 La question de savoir si l’identité de la construction ou de l’installation est respectée pour l’essentiel est à examiner en fonction de l’ensemble des circonstances. Les
+règles suivantes doivent en tout cas être respectées:
 
 a.
 
@@ -1518,8 +1522,8 @@ l’al. 3. L’al. 3, let. a n’est pas applicable. Si des raisons objectives l
 l’implantation de la construction ou de l’installation de remplacement peut légèrement différer de celle de la construction ou de l’installation antérieure.46
 Art. 42a47
 
-Transformation de bâtiments d’habitation agricoles érigés selon
-le nouveau droit (art. 24d, al. 1, LAT)48
+Transformation de bâtiments d’habitation agricoles érigés selon le
+nouveau droit (art. 24d, al. 1, LAT)48
 
 1 Un agrandissement peut être admis conformément à l’art. 24d, al. 1 et 3, LAT s’il
 
