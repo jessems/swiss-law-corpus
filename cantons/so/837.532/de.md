@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "837.532"
 title: "Verwaltungsreglement Olga Ziegler-Fonds"
 lang: "de"
-version: "2015-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/837.532/versions/4416/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/837.532/versions/4513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15274"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verwaltungsreglement Olga Ziegler-Fonds
 
-Vom 18.11.2003 (Stand 01.10.2015)
+Vom 18.11.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### § 5 Gesuch
 
-<sup>1</sup> Das Gesuch ist schriftlich und begründet beim Amt für Gemeinden und soziale Sicherheit einzureichen.
+<sup>1</sup> Das Gesuch ist schriftlich oder elektronisch und begründet beim Departement des Innern einzureichen.\*
 
 <sup>2</sup> Das Gesuch hat Angaben zu enthalten über:
 
@@ -93,11 +93,11 @@ beschliesst:
 - j) Finanzierung (auch Eigenleistungen und allfällige Reserven);
 - k) Gemeinnützigkeit.
 
-<sup>3</sup> Gesuchsformulare können beim Amt für Gemeinden und soziale Sicherheit bezogen werden.
+<sup>3</sup> Gesuchsformulare können beim Departement des Innern bezogen werden.\*
 
 ###### § 6 Zuständigkeit
 
-<sup>1</sup> Die Aufsicht über den Olga Ziegler-Fonds führt das Departement des Innern. Verwaltungs- und Auszahlungsstelle ist das Amt für Gemeinden und soziale Sicherheit.
+<sup>1</sup> Die Aufsicht über den Olga Ziegler-Fonds führt das Departement des Innern. Dieses ist auch Verwaltungs- und Auszahlungsstelle.\*
 
 <sup>2</sup> Anlage und Verzinsung des Kapitals obliegen dem Finanzdepartement.
 
@@ -105,7 +105,7 @@ beschliesst:
 
 ###### § 7 Finanzielle Kompetenzen
 
-<sup>1</sup> Das Amt für Gemeinden und soziale Sicherheit bewilligt nichtstreitige jährlich einmalige Beiträge bis 10'000 Franken und nichtstreitige jährlich wiederkehrende Beiträge bis 5'000 Franken.
+<sup>1</sup> Das Departement des Innern bewilligt nichtstreitige jährlich einmalige Beiträge bis 10'000 Franken und nichtstreitige jährlich wiederkehrende Beiträge bis 5'000 Franken.\*
 
 <sup>2</sup> Übrige Beiträge bewilligt der Regierungsrat.
 
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>1</sup> Die finanziellen Leistungen werden aufgrund der Gesuchsunterlagen und des eingereichten Voranschlages provisorisch zugesichert.
 
-<sup>2</sup> Liegt die Schlussabrechnung vor, wird die Leistung vom Amt für Gemeinden und soziale Sicherheit definitiv festgelegt und ausbezahlt. Höhere Leistungen als die zugesicherten werden jedoch nicht gewährt.
+<sup>2</sup> Liegt die Schlussabrechnung vor, wird die Leistung vom Departement des Innern definitiv festgelegt und ausbezahlt. Höhere Leistungen als die zugesicherten werden jedoch nicht gewährt.\*
 
 <sup>3</sup> In besonderen Fällen können Vorschüsse geleistet werden.
 
@@ -139,10 +139,20 @@ GS 98, 323
 |---|---|---|---|---|
 | 18.11.2003 | 01.01.2004 | Erlass | Erstfassung | GS 98, 323 |
 | 25.08.2015 | 01.10.2015 | § 6 Abs. 3 | geändert | GS 2015, 32 |
+| 01.03.2016 | 01.01.2016 | § 5 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 5 Abs. 3 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 6 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 7 Abs. 1 | geändert | GS 2016, 4 |
+| 01.03.2016 | 01.01.2016 | § 8 Abs. 2 | geändert | GS 2016, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.11.2003 | 01.01.2004 | Erstfassung | GS 98, 323 |
+| § 5 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 5 Abs. 3 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 6 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
 | § 6 Abs. 3 | 25.08.2015 | 01.10.2015 | geändert | GS 2015, 32 |
+| § 7 Abs. 1 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
+| § 8 Abs. 2 | 01.03.2016 | 01.01.2016 | geändert | GS 2016, 4 |
