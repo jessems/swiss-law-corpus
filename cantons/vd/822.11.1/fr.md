@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/100220/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/100230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.08.2013 (en vigueur)
+Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -305,10 +305,10 @@ Rétrocession des cotisations prélevées par les caisses de chômage (Art. 19m,
 Les caisses de chômage rétrocèdent au SDE les montants des cotisations prélevées au plus tard à la fin de chaque trimestre
 de l'année civile.
 Art. 10j
-Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7
+Taux de cotisation (Art. 19m, al. 2 LEmp) 6, 7, 8
 1
 Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au titre de l'APGM, est
-fixé à 2%.
+fixé à 1.9%.
 Art. 10k
 Frais d'administration de l'APGM (Art. 19n, al. 2 LEmp) 6
 1
@@ -761,7 +761,7 @@ Emoluments (Art. 79 LEmp) 4
 …
 2
 Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
-l'article 6 LTN As'acquittent d'un émolument d'un montant de CHF 100.- par heure.
+l'article 6 LTN s'acquittent d'un émolument d'un montant de CHF 100.- par heure.
 
 TITRE VI
 
@@ -785,7 +785,7 @@ Entrée en vigueur
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006.
 
 en vigueur
-Etat au 01.08.2013
+Etat au 01.01.2016
 
 Tableau des modifications ( RLEmp )
 
@@ -1247,6 +1247,31 @@ Art.
 
 Alinéa(s)
 1
+
+822.11.1-09
+
+En vigueur le
+
+modif. en
+bloc le 02.11.2016
+
+Etat
+Modification
+
+(RA/FAO 15.11.2016)
+
+historique
+
+ev le 01.01.2017
+
+(RA/FAO 15.11.2016)
+Actes liés
+
+Art.
+44
+
+Alinéa(s)
+2
 
 En vigueur le
 
