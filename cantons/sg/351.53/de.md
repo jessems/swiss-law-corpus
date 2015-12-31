@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/1389/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/2008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (VKB)
 
-vom 11.12.2007 (Stand 01.01.2013)
+vom 11.12.2007 (Stand 01.01.2016)
 
 Die Regierung des Kantons St.Gallen
 
@@ -52,13 +52,17 @@ als Verordnung:[^2]
 - a) der stationären Pflege nach Art. 8 Abs. 1 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^4] leisten. Die Vergütung richtet sich nach Art. 1 Abs. 2 der Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom 4. Dezember 2007;[^5]
 - b) der ambulanten Pflege nach Art. 15 Abs. 1 des Gesetzes über die Pflegefinanzierung vom 13. Februar 2011[^6] leisten.
 
+###### Art. 3b\* Betäubungsmittelgestützte Behandlung
+
+<sup>1</sup> Bezügerinnen und Bezügern von Ergänzungsleistungen werden die Beiträge vergütet, die diese an die Finanzierung von betäubungsmittelgestützten Behandlungen nach der eidgenössischen Verordnung über Betäubungsmittelsucht und andere suchtbedingte Störungen vom 25. Mai 2011[^7] leisten.
+
 ###### Art. 4 Zahnbehandlung
 
 <sup>1</sup> Es werden grundsätzlich nur Kosten für eidgenössisch diplomierte Zahnärztinnen und Zahnärzte sowie für Zahnärztinnen und Zahnärzte berücksichtigt, die eine kantonale Bewilligung zur Berufsausübung erhalten haben.
 
 <sup>2</sup> Kosten für Zahnärzte und Zahnärztinnen mit ausländischem Diplom werden nur anerkannt, wenn diese zur selbstständigen Ausübung ihres Berufs vom betreffenden Kanton eine Bewilligung erhalten haben.
 
-<sup>3</sup> Für die Vergütung ist der eidg Unfall-, Militär- und Invalidenversicherungs-Tarif[^7] über die Honorierung zahnärztlicher Leistungen und der Unfall-, Militär- und Invalidenversicherungs-Tarif für zahntechnische Arbeiten massgebend.
+<sup>3</sup> Für die Vergütung ist der eidg Unfall-, Militär- und Invalidenversicherungs-Tarif[^8] über die Honorierung zahnärztlicher Leistungen und der Unfall-, Militär- und Invalidenversicherungs-Tarif für zahntechnische Arbeiten massgebend.
 
 <sup>4</sup> Kosten für Zahnersatz (Kronen, Brücken, Prothesen) werden nur berücksichtigt, wenn dieser entweder durch einen Zahnarzt eingegliedert wird oder dies durch einen Zahntechniker (durch diesen jedoch nur Voll- oder Teilprothesen, keine Kronen und Brücken) erfolgt, der zur selbständigen Berufsausübung befugt ist.
 
@@ -74,13 +78,13 @@ als Verordnung:[^2]
 
 ###### Art. 6 Vorübergehender Aufenthalt in einem Spital
 
-<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Art. 64 Abs. 5 des Bundesgesetzes über die Krankenversicherung 18. März 1994[^8] nicht vergütet.
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Art. 64 Abs. 5 des Bundesgesetzes über die Krankenversicherung 18. März 1994[^9] nicht vergütet.
 
 ###### Art. 6a\* Vorübergehend erhöhter Pflegeaufwand
 
 <sup>1</sup> Ist vorübergehend ein erhöhter Pflegeaufwand nötig und kann dieser zu Hause oder im angestammten Heim nicht gewährt werden, so werden die Kosten für den Aufenthalt in einem Pflegeheim für höchstens 60 Aufenthaltstage je Kalenderjahr übernommen.
 
-<sup>2</sup> Die Vergütung der Tagespauschalen richtet sich sachgemäss nach der Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom 4. Dezember 2007.[^9]
+<sup>2</sup> Die Vergütung der Tagespauschalen richtet sich sachgemäss nach der Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom 4. Dezember 2007.[^10]
 
 ###### Art. 7\* Erholungskuren und -aufenthalte
 
@@ -92,17 +96,17 @@ als Verordnung:[^2]
 
 ###### Art. 7a\* Erholungsaufenthalte zur Entlastung von Angehörigen
 
-<sup>1</sup> Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim oder Spital erfolgt. Die Vergütung der Tagespauschalen richtet sich sachgemäss nach der Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom 4. Dezember 2007.[^10]
+<sup>1</sup> Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim oder Spital erfolgt. Die Vergütung der Tagespauschalen richtet sich sachgemäss nach der Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom 4. Dezember 2007.[^11]
 
 ###### Art. 8 Vorübergehender Aufenthalt in einem Heilbad
 
-<sup>1</sup> Bei Kosten für eine ärztlich verordnete und in einem nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^11] anerkannten Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe von Fr. 160.– berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter werden angerechnet.
+<sup>1</sup> Bei Kosten für eine ärztlich verordnete und in einem nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^12] anerkannten Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe von Fr. 160.– berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter werden angerechnet.
 
 <sup>2</sup> Vergütet werden höchstens 21 Tage je Kalenderjahr.
 
 ###### Art. 9 Hauswirtschaftliche Hilfe und Begleitung zu Hause
 
-<sup>1</sup> Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt durch anerkannte Spitexorganisationen nach Art. 51 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^12] werden höchstens mit Fr. 35.– je Stunde vergütet.
+<sup>1</sup> Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt durch anerkannte Spitexorganisationen nach Art. 51 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^13] werden höchstens mit Fr. 35.– je Stunde vergütet.
 
 <sup>2</sup> Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt werden bis höchstens Fr. 4800.– je Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, die nicht im gleichen Haushalt lebt oder nicht über eine anerkannte Spitexorganisation eingesetzt wird. Je Stunde werden höchstens Fr. 25.– vergütet.
 
@@ -112,7 +116,7 @@ als Verordnung:[^2]
 
 ###### Art. 11\* Direkt angestelltes Pflegepersonal
 
-<sup>1</sup> Kosten für direkt angestelltes Personal werden Personen mit Anspruch auf eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinn von Art. 51 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^13] erbracht werden kann.
+<sup>1</sup> Kosten für direkt angestelltes Personal werden Personen mit Anspruch auf eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für den Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinn von Art. 51 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 1995[^14] erbracht werden kann.
 
 <sup>2</sup> Eine vom Gesundheitsdepartement bezeichnete Stelle legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil der anzustellenden Person fest. Wird die zuständige Stelle nicht beigezogen oder werden deren Vorgaben nicht eingehalten, werden die Kosten nicht vergütet.
 
@@ -133,11 +137,11 @@ als Verordnung:[^2]
 - a) an Personen in einer Einrichtung für Menschen mit Behinderung:
   -  …
   -  angerechnet werden Kosten bis höchstens Fr. 40.– je Tag;
-- b) an Personen in einer zugelassenen Tages- und Nachtstruktur nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 2011[^14]:
+- b) an Personen in einer zugelassenen Tages- und Nachtstruktur nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 2011[^15]:
   -  angerechnet werden Kosten bis höchstens Fr. 150.– je Tag;
   -  Monatspauschalen können nicht vergütet werden.
 
-<sup>2</sup> Keine Kosten werden vergütet bei Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965.[^15]
+<sup>2</sup> Keine Kosten werden vergütet bei Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965.[^16]
 
 ###### Art. 14 Transport
 
@@ -151,7 +155,7 @@ als Verordnung:[^2]
 
 ###### Art. 15\* Hilfsmittel und Hilfsgeräte
 
-<sup>1</sup> Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 Bst. f des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^16] Anspruch auf die Vergütung:
+<sup>1</sup> Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 Bst. f des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006[^17] Anspruch auf die Vergütung:
 
 - a) der Anschaffungskosten für orthopädische Änderungen und Zurichtungen an Konfektionsschuhen;
 - b) der leihweisen Abgabe oder der Mietkosten von folgenden Hilfsmitteln oder Hilfsgeräten:
@@ -163,7 +167,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
 
-- a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978[^17] aufgeführt sind und
+- a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978[^18] aufgeführt sind und
 - b) an welche die Alters- und Hinterlassenenversicherung einen Kostenbeitrag geleistet hat.
 
 <sup>3</sup> Die Pflegehilfsgeräte nach Abs. 1 Bst. b dieser Bestimmung werden nur für die Hauspflege abgegeben.
@@ -188,6 +192,7 @@ nGS 43–14
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–14 | 11.12.2007 | 01.01.2008 |
 | Art. 3a | eingefügt | 47–15 | 20.12.2011 | *keine Angabe* |
+| Art. 3b | eingefügt | 2016-009 | 08.12.2015 | 01.01.2016 |
 | Art. 6a | eingefügt | 47–15 | 20.12.2011 | *keine Angabe* |
 | Art. 7 | geändert | 47–15 | 20.12.2011 | *keine Angabe* |
 | Art. 7a | eingefügt | 47–15 | 20.12.2011 | *keine Angabe* |
@@ -211,6 +216,7 @@ nGS 43–14
 | 20.12.2011 | *keine Angabe* | Art. 12 | geändert | 47–15 |
 | 20.12.2011 | *keine Angabe* | Art. 15 | geändert | 47–15 |
 | 11.12.2012 | 01.01.2013 | Art. 13 | geändert | 48–38 |
+| 08.12.2015 | 01.01.2016 | Art. 3b | eingefügt | 2016-009 |
 
 [^1]: sGS 351.5; Abstimmungsvorlage siehe ABl 2007, 2404 f.
 [^2]: Abgekürzt VKB. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3604 ff.; in Vollzug ab 1. Januar 2008.
@@ -218,14 +224,15 @@ nGS 43–14
 [^4]: sGS 331.2.
 [^5]: sGS 351.52.
 [^6]: sGS 331.2.
-[^7]: Verträge und Tarif über die Honorierung zahnärztlicher Leistungen zwischen der Schweizerischen Zahnärztegesellschaft und Versicherern gemäss UVG, MV, IV und KSK.
-[^8]: SR 832.10.
-[^9]: sGS 351.52.
+[^7]: SR 812.121.6.
+[^8]: Verträge und Tarif über die Honorierung zahnärztlicher Leistungen zwischen der Schweizerischen Zahnärztegesellschaft und Versicherern gemäss UVG, MV, IV und KSK.
+[^9]: SR 832.10.
 [^10]: sGS 351.52.
-[^11]: SR 832.10.
-[^12]: SR 832.102.
+[^11]: sGS 351.52.
+[^12]: SR 832.10.
 [^13]: SR 832.102.
-[^14]: sGS 331.2.
-[^15]: SR 831.30.
+[^14]: SR 832.102.
+[^15]: sGS 331.2.
 [^16]: SR 831.30.
-[^17]: SR 831.135.1.
+[^17]: SR 831.30.
+[^18]: SR 831.135.1.
