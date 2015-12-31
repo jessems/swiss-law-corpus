@@ -4,29 +4,31 @@ sr: "700.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 lang: "rm"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20150101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20150101-rm-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20160101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 700.1
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
 Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
+rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
 nagina validitad legala.
 
-Ordinaziun davart la planisaziun dal territori
+Ordinaziun
+davart la planisaziun dal territori
 (OPT)
-dals 28 da zercladur 2000 (versiun dal 1. da schaner 2015)
-
-Attenziun: Las midadas per ils 1-1-2016 n’èn betg anc integradas.
+dals 28 da zercladur 2000 (versiun dal 1. da schaner 2016)
 
 Il Cussegl federal svizzer,
 sa basond sin la Lescha federala dals 22 da zercladur 19791 davart la planisaziun dal
 territori (LPT),
 decretescha:
 
-1. chapitel: Introducziun
+1. chapitel
+
+Introducziun
+
 Art. 1
 
 Activitads che han in effect sin il territori
@@ -58,16 +60,17 @@ pajan contribuziuns per edifizis e stabiliments, en spezial per stabiliments da
 protecziun da las auas, da traffic e da provediment e per edifizis d’abitar sco
 er per meglieraziuns dal terren, correcziuns da las auas u mesiras da protecziun.
 
-CULF 2000 2047
+AS 2000 2047
 1
-CS 700
+SR 700
 
 1
 
 700.1
-Art. 2
 
 Planisaziun naziunala, regiunala e locala
+
+Art. 2
 
 Planisaziun e coordinaziun d’activitads che han in effect
 sin il territori
@@ -126,7 +129,10 @@ giudicament.
 
 2 Ellas preschentan la consideraziun dals interess en la motivaziun da lur conclus.
 
-2. chapitel: Plan directiv chantunal
+2. chapitel
+
+Plan directiv chantunal
+
 Art. 4
 
 Basas
@@ -140,10 +146,10 @@ territori betg d’abitadi.2
 
 2
 
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
 
-Ordinaziun davart la planisaziun dal territori
+Planisaziun dal territori. O
 
 700.1
 
@@ -210,12 +216,12 @@ sch’ella concerna las persunas occupadas e sch’il chantun cumprova en il
 plan directiv che sias supposiziuns èn pli plausiblas ch’ils scenaris dal UST
 per la creschientscha da la populaziun residenta.
 
-Abolì tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg 2014
-(CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
+Abolì tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
 
 3
 
@@ -294,7 +300,7 @@ b.
 
 ils connexs tranter ils champs, ils projects singuls e las basas.
 
-Ordinaziun davart la planisaziun dal territori
+Planisaziun dal territori. O
 
 Art. 86
 
@@ -321,6 +327,9 @@ infurmeschan els il ARE8.
 
 plans directivs; el furnescha las infurmaziuns necessarias e stabilescha ils contacts
 tranter ils servetschs federals ed ils chantuns.
+4 En num da la Confederaziun po el far cunvegnas administrativas cun ils chantuns
+
+per reglar la collavuraziun.
 Art. 10
 
 Examinaziun
@@ -344,27 +353,23 @@ Approvaziun
 federal per ambient, traffic, energia e communicaziun (DATEC) al Cussegl federal
 d’approvar il plan directiv chantunal e sias adattaziuns u d’ordinar ina tractativa da
 reconciliaziun (art. 12 LPT).10
-2 Las adattaziuns incontestadas vegnan approvadas dal DATEC11.
 
 6
 7
 8
 9
 10
-11
 
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Expressiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da
-matg 2014 (CULF 2014 909). Questa midada è vegnida resguardada en l’entir decret
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Expressiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il
-1. da matg 2014 (CULF 2014 909). Questa midada è vegnida fatga en l’entir text
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Expressiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909). Questa midada è vegnida fatga en l’entir text.
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
 
 5
 
@@ -372,6 +377,7 @@ Expressiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur d
 
 Planisaziun naziunala, regiunala e locala
 
+2 Las adattaziuns incontestadas vegnan approvadas dal DATEC11.
 3 Sch’il cuntegn dal plan directiv vegn actualisà en il rom da sias instrucziuns, basta
 
 ina communicaziun immediata al ARE.
@@ -400,8 +406,12 @@ ticipar a la tractativa da reconciliaziun e co ch’igl è da proceder.
 
 proposta da decisiun (art. 12 al. 3 LPT).
 
-3. chapitel: Mesiras spezialas da la Confederaziun
-1. secziun: Concepts e plans secturials
+3. chapitel
+1. secziun
+
+Mesiras spezialas da la Confederaziun
+Concepts e plans secturials
+
 Art. 14
 
 Cuntegn ed intent
@@ -427,20 +437,25 @@ Confederaziun duain vegnir realisadas areguard il territori.
 3 Ils plans secturials cuntegnan plinavant indicaziuns concretas areguard il territori
 
 ed areguard il temp sco er instrucziuns per las autoritads federalas cumpetentas.
+
+11
+
+6
+
+Expressiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909). Questa midada è vegnida fatga en l’entir text.
+
+Planisaziun dal territori. O
+
 Art. 15
+
+700.1
 
 Pretensiuns formalas e materialas
 
 1 Indicaziuns concretas areguard il territori na ston betg mo vegnir preschentadas en
 
 il text, mabain er sin la charta.
-
-6
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
-
 2 Il text e las chartas cuntegnan d’ina vart indicaziuns liantas che pon vegnir classifi-
 
 tgadas tenor determinaziuns, tenor resultats intermediars e tenor preorientaziuns (art.
@@ -507,7 +522,13 @@ secturials, e quai tenor ina clav da repartiziun che vegn fixada en il cas singu
 
 pussaivel da chattar ina soluziun tut en tut meglra, vegnan ils concepts ed ils plans
 secturials examinads ed – en cas da basegn – revedids cumplettamain u adattads.
+
+7
+
+700.1
 Art. 18
+
+Planisaziun naziunala, regiunala e locala
 
 Collavuraziun
 
@@ -515,13 +536,6 @@ Collavuraziun
 
 pudair schliar quels en moda colleghiala, guarda il servetsch federal cumpetent da
 cumpigliar uschè baud sco pussaivel:
-
-7
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
-
 a.
 
 las autoritads pertutgadas da la Confederaziun, dals chantuns e da l’exteriur
@@ -571,7 +585,19 @@ ina procedura da rectificaziun avant la deliberaziun dal concept u dal plan sect
 
 tivs chantunals (art. 7 al. 2 ed art. 12 LPT sco er art. 13 da questa ordinaziun) valan
 tenor il senn. La procedura sto vegnir terminada uschè svelt sco pussaivel.
+
+12
+
+8
+
+Versiun tenor la cifra II da l’O dals 24 da zercl. 2009, en vigur dapi il 1. da sett. 2009
+(AS 2009 3507).
+
+Planisaziun dal territori. O
+
 Art. 21
+
+700.1
 
 Deliberaziun
 
@@ -579,16 +605,6 @@ Deliberaziun
 
 ziuns sin dumonda dal departament ch’è cumpetent en chaussa.
 2 Ademplind sia libertad d’appreziaziun planisatorica garantescha el en spezial:
-12
-
-8
-
-Versiun tenor la cifra II da l’Ordinaziun dals 24 da zercladur 2009, en vigur dapi il
-1. da settember 2009 (CULF 2009 3507)
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
 
 a.
 
@@ -636,24 +652,27 @@ correspundentas en il sectur respectiv tenor la Constituziun u tenor la lescha.
 
 secturial, prenda la Confederaziun enconuschientscha da tala sco actualisaziun.
 
-2. secziun: Infurmaziun e coordinaziun
+13
+
+Integrà tras la cifra II da l’O dals 24 da zercl. 2009, en vigur dapi il 1. da sett. 2009
+(AS 2009 3507).
+
+9
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
+
+2. secziun
+
+Infurmaziun e coordinaziun
+
 Art. 24
 
 Infurmaziun dals chantuns
 
 Per mauns dals chantuns fa la Confederaziun periodicamain ina survista dals concepts e dals plans secturials, da las basas necessarias per quest intent sco er dals projects da construcziun da la Confederaziun.
-
-13
-
-Integrà tras la cifra II da l’Ordinaziun dals 24 da zercladur 2009, en vigur dapi il
-1. da settember 2009 (CULF 2009 3507)
-
-9
-
-700.1
 Art. 25
-
-Planisaziun naziunala, regiunala e locala
 
 Coordinaziun
 
@@ -664,7 +683,10 @@ ras che han in effect sin il territori examineschan ils servetschs federals, sch
 
 Confederaziun ed il chantun.
 
-4. chapitel: Surfatschas cun culturas alternantas
+4. chapitel
+
+Surfatschas cun culturas alternantas
+
 Art. 26
 
 Princips
@@ -693,7 +715,19 @@ publitgada en il Fegl uffizial federal.14
 2 L’Uffizi federal d’agricultura infurmescha ils chantuns davart las retschertgas e las
 
 planisaziuns che servan sco basa per las valurs directivas.
+
+14
+
+10
+
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+
+Planisaziun dal territori. O
+
 Art. 28
+
+700.1
 
 Relevaziuns dals chantuns
 
@@ -705,17 +739,6 @@ ulteriurs territoris adattads per l’agricultura.
 
 en cifras – la posiziun, la dimensiun e la qualitad da las surfatschas cun culturas
 alternantas; els mussan, tge surfatschas cun culturas alternantas ch’èn situadas en
-14
-
-10
-
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
-
 zonas da construcziun betg avertas u en autras zonas betg destinadas a l’utilisaziun
 agricula.
 Art. 29
@@ -754,23 +777,13 @@ Cussegl federal fixar zonas d’utilisaziun temporaras (art. 37 LPT).
 
 qualitad da las surfatschas cun culturas alternantas; almain mintga 4 onns communitgeschan els las midadas al ARE (art. 9 al. 1).
 
-5. chapitel: Plans d’utilisaziun
-1. secziun:17
-Grondezza totala da las zonas da construcziun en il chantun
-Art. 30a
-1 La surfatscha maximala da zonas da construcziun che vegn duvrada per abitant e
-
-per equivalent da plazzas a temp cumplain e ch’in chantun dastga laschar quintar tar
 15
 16
-17
 
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909)
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
 
 11
 
@@ -778,6 +791,13 @@ Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi
 
 Planisaziun naziunala, regiunala e locala
 
+5. chapitel Plans d’utilisaziun
+1. secziun17
+Grondezza totala da las zonas da construcziun en il chantun
+Art. 30a
+1 La surfatscha maximala da zonas da construcziun che vegn duvrada per abitant e
+
+per equivalent da plazzas a temp cumplain e ch’in chantun dastga laschar quintar tar
 il giudicament da sias zonas d’abitar, da sias zonas maschadadas e da sias zonas dal
 center tenor l’artitgel 15 alineas 1 e 2 LPT, correspunda a la valur eruida per las
 vischnancas dal chantun. Sche la valur per ina vischnanca è pli auta che la valur che
@@ -791,7 +811,10 @@ vegnian utilisadas cun mesira.
 
 cun ils chantuns.
 
-2. secziun: Avertura18
+2. secziun
+
+Avertura18
+
 Art. 31
 
 Survista dal stadi da l’avertura
@@ -816,6 +839,24 @@ Mesiras dals chantuns
 1 L’autoritad chantunala guarda che la communitad adempleschia sias incumbensas
 
 d’avertura e ch’ella etappeschia l’avertura en cas da basegn.
+
+17
+18
+19
+
+12
+
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909)
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+
+Planisaziun dal territori. O
+
+700.1
+
 2 En il chantun na dastgan tut en tut betg esser avertas dapli zonas da construcziun
 
 che quai ch’i vegnan mintgamai duvradas ils proxims 15 onns sin basa d’ina creschientscha tenor il scenari mesaun dal UST per il svilup demografic.
@@ -825,21 +866,7 @@ chantunala controllescha, sch’ils plans d’utilisaziun ston vegnir
 adattads en ils cas, nua che las zonas da construcziun na vegnan betg avertas da la
 communitad entaifer il termin previs en il program d’avertura.
 
-18
-19
-
-12
-
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
-
-3. secziun:20 Implants solars
+3. secziun20 Implants solars
 Art. 32a
 
 Implants solars che na dovran nagina permissiun
@@ -889,9 +916,19 @@ conflicts armads, catastrofas e situaziuns d’urgenza;
 21
 
 22
-23
 
-24
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra II 3 da l’agiunta da l’O dals 29 d’october 2014 davart la protecziun
+dals bains culturals en cas da conflicts armads, catastrofas e situaziuns d’urgenza, en
+vigur dapi il 1. da schan. 2015 (AS 2014 3555).
+SR 520.31
+
+13
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
 
 b.
 
@@ -905,23 +942,6 @@ bains culturals d’impurtanza naziunala u regiunala che figureschan en in
 auter inventari che la Confederaziun ha concludì sin basa da la Lescha
 federala dal 1. da fanadur 196624 davart la protecziun da la natira e da la
 patria (LPNP);
-
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra II 3 da l’agiunta da l’Ordinaziun dals 29 d’october 2014 davart la
-protecziun dals bains culturals en cas da conflicts armads, catastrofas e situaziuns
-d’urgenza, en vigur dapi il 1. da schaner 2015 (CULF 2014 3555)
-CS 520.31
-Ils singuls objects pon vegnir consultads gratuitamain tar l’Organ federal da coordinaziun
-per la geoinfurmaziun sin map.geo.admin.ch > Catalog da geodatas > Populaziun ed
-economia > Societad, cultura > Inventari federal ISOS
-CS 451
-
-13
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
 
 d.
 
@@ -940,12 +960,18 @@ objects che vegnan designads, en il plan directiv approvà da la
 Confederaziun, sco monuments culturals d’impurtanza chantunala en il senn
 da l’artitgel 18a alinea 3 LPT.
 
-4. secziun: Abitadis pitschens ordaifer la zona da construcziun25
+4. secziun
+
+Abitadis pitschens ordaifer la zona da construcziun25
+
 Art. 33
 Per mantegnair abitadis pitschens ordaifer la zona da construcziun pon vegnir determinadas zonas spezialas tenor l’artitgel 18 LPT, p.ex. zonas d’aclauns u zonas da
 mantegniment, sche la charta u il text dal plan directiv chantunal (art. 8 LPT) prevesa quai.
 
-5. secziun: Confurmitad a la zona d’agricultura26
+5. secziun
+
+Confurmitad a la zona d’agricultura26
+
 Art. 34
 
 Confurmitad generala d’edifizis e da stabiliments a la zona
@@ -957,22 +983,35 @@ van a la cultivaziun dependenta dal terren u a l’augment intern u sch’els ve
 ina cultivaziun che surpassa in augment intern e sch’els vegnan duvrads per:
 a.
 
+23
+
+24
+25
+26
+
+14
+
 producir products utilisabels tras la cultivaziun da plantas e tras la tratga
 d’animals da niz;
+Ils singuls objects pon vegnir consultads gratuitamain tar l’Organ federal da coordinaziun
+per la geoinfurmaziun sin map.geo.admin.ch > Catalog da geodatas > Populaziun ed economia > Societad, cultura > Inventari federal ISOS.
+SR 451
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+
+Planisaziun dal territori. O
 
 b.
+
+700.1
 
 cultivar surfatschas quasi-natiralas.
 
 2 Confurms a la zona d’agricultura èn plinavant edifizis e stabiliments che servan a
 
 l’elavuraziun, al deposit u a la vendita da products da l’agricultura u da l’orticultura:
-
-25
-26
-
-14
-
 a.
 
 sch’ils products vegnan producids en la regiun e sche passa la mesadad da
@@ -987,16 +1026,10 @@ industriala; e
 c.
 
 sch’il manaschi respectiv mantegna ses caracter d’agricultura u d’orticultura.
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
 
-Ordinaziun davart la planisaziun dal territori
+3 Confurms a la zona d’agricultura èn la finala edifizis che servan sco abitaziun indi-
 
-700.1
-
-3 Confurms a la zona d’agricultura èn la finala edifizis che servan sco abitaziun indispensabla per il manaschi agricul correspundent, inclusiv l’abitaziun da la generaziun che sa retira.
+spensabla per il manaschi agricul correspundent, inclusiv l’abitaziun da la generaziun che sa retira.
 4 La permissiun dastga mo vegnir dada:
 
 a.
@@ -1030,10 +1063,7 @@ b.
 
 producir electricitad cun la chalur dals combustibels e dals carburants gudagnads;
 
-c.
-
-…28
-
+c.28 …
 d.
 
 conducts per transportar l’energia a clientella adattada sco er per transportar
@@ -1046,6 +1076,20 @@ resultan suenter avair gudagnà l’energia.
 
 1bis Admissibels èn plinavant edifizis e stabiliments che vegnan duvrads per producir
 chalur or da biomassa lainusa e per distribuir questa chalur:
+
+27
+28
+
+Integrà tras la cifra I da l’O dals 4 da fanadur 2007, en vigur dapi il 1. da sett. 2007
+(AS 2007 3641).
+Abolì tras la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+
+15
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
 
 a.
 
@@ -1063,24 +1107,6 @@ d’auta effizienza energetica.29
 spectiv ubain da manaschis agriculs ch’èn per regla situads entaifer ina distanza da
 viadi da 15 km. Questa part sto importar almain 10 pertschient dal cuntegn energetic
 da tut ils substrats elavurads. Las funtaunas dals ulteriurs substrats ston per regla
-
-27
-28
-29
-
-Integrà tras la cifra I da l’Ordinaziun dals 4 da fanadur 2007, en vigur dapi il
-1. da settember 2007 (CULF 2007 3641)
-Abolì tras la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Integrà tras la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-
-15
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
-
 esser situadas entaifer ina distanza da viadi da 50 km. Excepziunalmain pon vegnir
 permessas distanzas da viadi pli lungas.
 3 L’entir stabiliment sto esser subordinà al manaschi agricul e contribuir a l’utilisa-
@@ -1108,6 +1134,14 @@ principalmain dal manaschi sez e sch’igl ha pastgiras per tegnair ils chavals.
 davart la protecziun dals animals, ch’è endrizzada per ch’ils chavals possian sortir e
 sa mover mintga di e da tutta aura (areal per tutta aura), sto ademplir las suandantas
 premissas:
+
+29
+30
+31
+32
+
+16
+
 a.
 
 l’areal per tutta aura sto cunfinar directamain cun la stalla. Nua che quai n’è
@@ -1121,19 +1155,23 @@ b.
 sche l’areal per tutta aura è pli grond che la surfatscha minimala tenor la
 legislaziun davart la protecziun dals animals, stoi esser pussaivel da puspè
 allontanar la fixaziun dal terren senza gronda lavur. L’areal per tutta aura na
+
+Integrà tras la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+SR 211.412.11
+SR 455.1
+
+Planisaziun dal territori. O
+
+700.1
+
 dastga dentant betg esser pli grond che la surfatscha recumandada tenor la
 legislaziun davart la protecziun dals animals.
-
 4 Las plazzas per utilisar ils chavals, sco per exempel plazzas da chavaltgar, circuls
 
 da lonschar u carussels:
-
-30
-31
-32
-
-16
-
 a.
 
 dastgan vegnir duvradas mo per utilisar ils chavals tegnids en il manaschi;
@@ -1144,22 +1182,13 @@ pon vegnir duvradas cuminaivlamain da plirs manaschis;
 
 c.
 
-dastgan avair ina surfatscha da maximalmain 800 m2; ils carussels na vegnan
+dastgan avair ina surfatscha da maximalmain 800 m²; ils carussels na vegnan
 betg quintads tar la surfatscha;
 
 d.
 
 ston vegnir construidas en la vischinanza directa dals edifizis e stabiliments
 dal manaschi;
-
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-CS 211.412.11
-CS 455.1
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
 
 e.
 
@@ -1206,6 +1235,21 @@ Augments interns en il sectur da la tegnida d’animals
 1 Sco augment intern (art. 16a al. 2 LPT) vala la construcziun d’edifizis e da stabili-
 
 ments ch’èn destinads a tegnair animals independentamain dal terren:34
+
+33
+34
+
+Versiun tenor la cifra III da l’O dals 26 da nov. 2003, en vigur dapi il 1. da schan. 2004
+(AS 2003 4873).
+Versiun tenor la cifra I da l’O dals 4 da fanadur 2007, en vigur dapi il 1. da sett. 2007
+(AS 2007 3641).
+
+17
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
+
 a.
 
 sche la contribuziun per cuvrir la producziun independenta dal terren è pli
@@ -1225,21 +1269,7 @@ calculaziun cumparegliablas.
 
 ch’il criteri da la substanza sitga, ston en mintga cas esser cuvrids 50 pertschient dal
 basegn da substanza sitga da l’effectiv d’animals.
-
-33
-34
-
-Versiun tenor la cifra III da l’Ordinaziun dals 26 da november 2003, en vigur dapi il
-1. da schaner 2004 (CULF 2003 4873)
-Versiun tenor la cifra I da l’Ordinaziun dals 4 da fanadur 2007, en vigur dapi il
-1. da settember 2007 (CULF 2007 3641)
-
-17
-
-700.1
 Art. 37
-
-Planisaziun naziunala, regiunala e locala
 
 Augments interns en il sectur da la cultivaziun da verdura
 e da l’orticultura productiva
@@ -1248,7 +1278,7 @@ e da l’orticultura productiva
 
 ments ch’èn destinads a la cultivaziun da verdura ed a l’orticultura independenta dal
 terren, sche la surfatscha che vegn cultivada independentamain dal terren na surpassa betg 35 pertschient da la surfatscha ch’è destinada a la cultivaziun da verdura
-u a l’orticultura e n’importa betg dapli che 5000 m2.35
+u a l’orticultura e n’importa betg dapli che 5000 m².35
 2 La cultivaziun vegn considerada sco independenta dal terren, sch’i n’exista betg
 
 ina relaziun stretga avunda cun il terren natiral.
@@ -1261,8 +1291,9 @@ pretensiuns che ston vegnir observadas per determinar zonas tenor l’artitgel 1
 alinea 3 LPT; en quest reguard èn decisivas las finamiras ed ils princips tenor ils
 artitgels 1 e 3 LPT.
 
-6. secziun:36 Excepziuns per edifizis e stabiliments ordaifer las zonas da
-construcziun
+6. secziun36
+Excepziuns per edifizis e stabiliments ordaifer las zonas
+da construcziun
 Art. 39
 
 Edifizis en territoris d’abitadis sparpagliads ed edifizis marcants
@@ -1273,6 +1304,19 @@ per la cuntrada
 rectiv chantunal ed en ils quals la colonisaziun permanenta duai vegnir rinforzada en
 vista al svilup dal territori giavischà, pon ils chantuns permetter sco liada al lieu (art.
 24 lit. a LPT):
+35
+36
+
+18
+
+Versiun tenor la cifra I da l’O dals 4 da fanadur 2007, en vigur dapi il 1. da sett. 2007
+(AS 2007 3641).
+Oriundamain: 4. secziun.
+
+Planisaziun dal territori. O
+
+700.1
+
 a.
 
 la midada da l’utilisaziun d’edifizis existents, che cuntegnan abitaziuns, a
@@ -1292,21 +1336,8 @@ l’edifizi u dal cumplex d’edifizis.
 existents ch’èn protegids sco edifizis marcants per la cuntrada:
 a.
 
-35
-36
-
-18
-
 sche la cuntrada ed ils edifizis furman in’unitad degna da vegnir protegida
 ed èn vegnids mess sut protecziun en il rom da la planisaziun d’utilisaziun;
-
-Versiun tenor la cifra I da l’Ordinaziun dals 4 da fanadur 2007, en vigur dapi il
-1. da settember 2007 (CULF 2007 3641)
-Oriundamain: 4. secziun
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
 
 b.
 
@@ -1338,6 +1369,13 @@ Manaschis accessorics betg agriculs (art. 24b LPT)
 
 1 La permissiun d’in manaschi accessoric betg agricul premetta:
 
+37
+38
+
+39
+
+40
+
 a.
 
 che quel sa chattia entaifer il center dal manaschi agricul;
@@ -1350,9 +1388,25 @@ c.
 
 ch’il caracter dal bain na vegnia betg midà essenzialmain;
 
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Integrà tras l’art. 7 da l’O dals 22 d’avust 2012 davart las abitaziuns secundaras
+(AS 2012 4583). Versiun tenor l’art. 12 cifra 1 da l’O dals 4 da dec. 2015 davart las
+abitaziuns secundaras, en vigur dapi il 1. da schan. 2016 (AS 2015 5669).
+Integrà tras l’art. 7 da l’O dals 22 d’avust 2012 davart las abitaziuns secundaras
+(AS 2012 4583). Versiun tenor l’art. 12 cifra 1 da l’O dals 4 da dec. 2015 davart las
+abitaziuns secundaras, en vigur dapi il 1. da schan. 2016 (AS 2015 5669).
+Versiun tenor la cifra I da l’O dals 4 da fanadur 2007, en vigur dapi il 1. da sett. 2007
+(AS 2007 3641).
+
+19
+
+700.1
 d.
 
-ch’i sa tractia d’in manaschi en il senn da l’artitgel 5 u 7 da la Lescha federala dals 4 d’october 199141 davart il dretg funsil puril.
+Planisaziun naziunala, regiunala e locala
+
+ch’i sa tractia d’in manaschi en il senn da l’artitgel 5 u 7 LDFP41.
 
 2 La cumprova ch’in manaschi saja dependent d’entradas supplementaras (art. 24b
 
@@ -1373,30 +1427,8 @@ questas purschidas.
 4 Sch’ils edifizis e stabiliments existents na porschan nagin spazi u memia pauc
 
 spazi per endrizzar in manaschi accessoric betg agricul tenor l’artitgel 24b alinea 1bis
-37
-38
-39
-40
-41
-
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Integrà tras l’art. 7 da l’Ordinaziun dals 22 d’avust 2012 davart las abitaziuns secundaras,
-en vigur dapi il 1. da schaner 2013 (CULF 2012 4583)
-Integrà tras l’art. 7 da l’Ordinaziun dals 22 d’avust 2012 davart las abitaziuns secundaras,
-en vigur dapi il 1. da schaner 2013 (CULF 2012 4583)
-Versiun tenor la cifra I da l’Ordinaziun dals 4 da fanadur 2007, en vigur dapi il
-1. da settember 2007 (CULF 2007 3641)
-CS 211.412.11
-
-19
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
-
 LPT, pon vegnir permessas construcziuns annexas u moviblas fin ad ina surfatscha
-da 100 m2.
+da 100 m².
 5 Sche las premissas per ina permissiun tenor l’artitgel 24b LPT n’èn betg pli adem-
 
 plidas, scada la permissiun. L’autoritad cumpetenta constatescha quai tras ina disposiziun. Sin dumonda stoi vegnir decidì en ina nova procedura da permissiun, sch’il
@@ -1423,11 +1455,7 @@ mantegnids. Meglieraziuns da gener concepziunal èn admessas.44
 2 Il stadi da referenza decisiv per giuditgar l’identitad è il stadi, en il qual l’edifizi u
 
 il stabiliment sa chattava il mument ch’el è vegnì attribuì al territori betg surbajegiabel.45
-3 La dumonda, sche l’identitad da l’edifizi u dal stabiliment vegn mantegnida essen-
-
-zialmain, sto vegnir giuditgada en consideraziun da tut las circumstanzas. En mintga
-cas valan las suandantas reglas:
-
+41
 42
 43
 44
@@ -1435,6 +1463,24 @@ cas valan las suandantas reglas:
 
 20
 
+SR 211.412.11
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+
+Planisaziun dal territori. O
+
+700.1
+
+3 La dumonda, sche l’identitad da l’edifizi u dal stabiliment vegn mantegnida essen-
+
+zialmain, sto vegnir giuditgada en consideraziun da tut las circumstanzas. En mintga
+cas valan las suandantas reglas:
 a.
 
 entaifer il volumen da l’edifizi existent na dastga la surfatscha d’auzada
@@ -1446,25 +1492,12 @@ b.
 
 sut las premissas da l’artitgel 24c alinea 4 LPT po in engrondiment vegnir
 realisà ordaifer il volumen da l’edifizi existent; en quest cas na dastga l’entir
-engrondiment surpassar ni 30 pertschient ni 100 m2 tant areguard la surfatscha d’auzada brutta imputabla sco er areguard la surfatscha totala (summa
+engrondiment surpassar ni 30 pertschient ni 100 m² tant areguard la surfatscha d’auzada brutta imputabla sco er areguard la surfatscha totala (summa
 da la surfatscha d’auzada brutta imputabla e da la surfatscha accessorica
 brutta); ils engrondiments entaifer il volumen da l’edifizi existent vegnan
 quintads mo per la mesadad;
 
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-
-Ordinaziun davart la planisaziun dal territori
-
 c.
-
-700.1
 
 las midadas architectonicas na dastgan betg pussibilitar ina midada essenziala da l’utilisaziun d’edifizis ch’eran abitads oriundamain mo temporarmain.46
 
@@ -1488,6 +1521,32 @@ ch’èn indispensabels per in’utilisaziun per intents d’abitar confurm al t
 
 reconstrucziun suenter ina destrucziun tras forza superiura po vegnir permessa.51
 
+46
+47
+48
+49
+50
+51
+
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Versiun tenor la cifra I da l’O dals 4 da fanadur 2007, en vigur dapi il 1. da sett. 2007
+(AS 2007 3641).
+Integrà tras la cifra I da l’O dals 21 da matg 2003, en vigur dapi il 1. da fanadur 2003
+(AS 2003 1489).
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Abolì tras la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+
+21
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
+
 Art. 42b52
 
 Tegnair animals sco hobi (art. 24e LPT)53
@@ -1501,44 +1560,6 @@ d’abitar tenor l’artitgel 42 alinea 3.54
 3 I dastgan vegnir tegnids mo tants animals, sco quai ch’ils abitants da l’edifizi
 
 d’abitar vischin pon tgirar sezs.55
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Versiun tenor la cifra I da l’Ordinaziun dals 4 da fanadur 2007, en vigur dapi il
-1. da settember 2007 (CULF 2007 3641)
-Integrà tras la cifra I da l’Ordinaziun dals 21 da matg 2003, en vigur dapi il
-1. da fanadur 2003 (CULF 2003 1489)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Abolì tras la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Integrà tras la cifra I da l’Ordinaziun dals 4 da fanadur 2007, en vigur dapi il
-1. da settember 2007 (CULF 2007 3641)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il
-1. da matg 2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il
-1. da matg 2014 (CULF 2014 909)
-
-21
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
-
 4 Sch’il dretg federal fixescha, areguard ina tegnida che tegna quint da la natira dals
 
 animals, pretensiuns pli severas che la legislaziun davart la protecziun dals animals,
@@ -1561,12 +1582,51 @@ sustas sin pastgiras.58
 6 L’areal per tutta aura dastga esser separà da la stalla mo per motivs stringents. Per
 
 la surfatscha admissibla vala l’artitgel 34b alinea 3 litera b.59
-7 Sche las premissas per ina permissiun tenor l’artitgel 24e LPT n’èn betg pli
+7 Sche
+
+las premissas per ina permissiun tenor l’artitgel 24e LPT n’èn betg pli
 ademplidas, scada la permissiun. L’autoritad cumpetenta constatescha quai tras ina
 disposiziun.60
-
 Art. 42c61
+
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+
+22
+
+Integrà tras la cifra I da l’O dals 4 da fanadur 2007, en vigur dapi il 1. da sett. 2007
+(AS 2007 3641).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+SR 910.13
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Integrà tras la cifra I da l’O dals 4 da fanadur 2007 (AS 2007 3641). Abolì tras la cifra I
+da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014 (AS 2014 909).
+
+Planisaziun dal territori. O
+
 Art. 43
+
+700.1
 
 Edifizis e stabiliments commerzials construids tenor il dretg vegl
 (art. 37a LPT) 62
@@ -1587,52 +1647,24 @@ c.
 
 sche la nova utilisaziun n’è betg inadmissibla tenor in auter decret federal;
 
-d.–f. …63
-56
-57
-58
-59
-60
-61
-
-62
-63
-
-22
-
-CS 910.13
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il
-1. da matg 2014 (CULF 2014 909)
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Integrà tras la cifra I da l’Ordinaziun dals 4 da fanadur 2007 (CULF 2007 3641).
-Abolì tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Versiun tenor la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Abolì tras la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
-
+d.–f.63 …
 2 La surfatscha utilisada en moda inconfurma a la zona dastga vegnir engrondida per
 
 30 pertschient; ils engrondiments entaifer il volumen da l’edifizi existent vegnan
 quintads mo per la mesadad.
 3 Sche la surfatscha utilisada en moda inconfurma a la zona duai vegnir engrondida
 
-per passa 100 m2 ordaifer il volumen da l’edifizi existent, dastga quai mo vegnir permess, sche l’engrondiment è indispensabel per cuntinuar cun il manaschi.
+per passa 100 m² ordaifer il volumen da l’edifizi existent, dastga quai mo vegnir permess, sche l’engrondiment è indispensabel per cuntinuar cun il manaschi.
 Art. 43a64
 
 Disposiziuns cuminaivlas
 
 Permissiuns tenor questa secziun dastgan mo vegnir concedidas:
+
+62
+63
+64
+
 a.
 
 sche l’edifizi na vegn betg pli duvrà per l’intent vertent che correspunda a la
@@ -1656,7 +1688,20 @@ e.
 
 sche nagins interess predominants na s’opponan a quai.
 
-7. secziun:65 Menziun en il register funsil
+Versiun tenor la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Abolì tras la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+Integrà tras la cifra I da l’O dals 10 d’october 2012, en vigur dapi il 1. da nov. 2012
+(AS 2012 5537).
+
+23
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
+
+7. secziun65 Menziun en il register funsil
 Art. 44
 1 En cas da permissiuns en connex cun edifizis e stabiliments ordaifer las zonas da
 
@@ -1681,20 +1726,8 @@ ziuns d’utilisaziun e restricziuns dal dretg da disponer sco er cundiziuns e p
 
 bigliar è vegnì attribuì cun vigur legala ad ina zona da construcziun. En ils auters cas
 dastga l’uffizi dal register funsil mo extinguer la menziun, sche l’autoritad cumpetenta ha disponì che las premissas per la menziun sajan scadidas.
-64
-65
 
-Integrà tras la cifra I da l’Ordinaziun dals 10 d’october 2012, en vigur dapi il
-1. da november 2012 (CULF 2012 5537)
-Oriundamain: 5. secziun
-
-23
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
-
-8. secziun:66 Observaziun dal territori ed infurmaziun
+8. secziun66 Observaziun dal territori ed infurmaziun
 Art. 45
 
 Observaziun dal territori
@@ -1727,12 +1760,27 @@ vegnan reducidas per passa 3 hectaras.
 2 Il ARE po pretender che singuls chantuns communitgeschian las decisiuns davart
 
 tscherts champs.
-3 Ils
 
-chantuns communitgeschan a l’Uffizi federal d’agricultura decisiuns che
+65
+66
+67
+
+24
+
+Oriundamain: 5. secziun.
+Oriundamain: 6. secziun.
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+
+Planisaziun dal territori. O
+
+700.1
+
+3 Ils chantuns communitgeschan a l’Uffizi federal d’agricultura decisiuns che
 concernan l’approvaziun da plans d’utilisaziun tenor l’artitgel 26 LPT e decisiuns da
 recurs d’instanzas pli bassas, sch’ellas pertutgan midadas da plans d’utilisaziun che
 reduceschan las surfatschas cun culturas alternantas per dapli che 3 hectaras.68
+
 Art. 47
 
 Infurmaziun da l’autoritad chantunala d’approvaziun
@@ -1748,26 +1796,10 @@ construcziun existentas e tge mesiras necessarias che vegnan prendidas en tge
 successiun per mobilisar questas reservas u per surbajegiar las surfatschas tenor la
 destinaziun da la zona.69
 
-66
-67
-68
-69
+6. chapitel
 
-24
+Disposiziuns finalas
 
-Oriundamain: 6. secziun
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-Integrà tras la cifra III da l’Ordinaziun dals 29 d’october 2014, en vigur dapi il 1. da
-schaner 2015 (CULF 2014 3909)
-Versiun tenor la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
-
-Ordinaziun davart la planisaziun dal territori
-
-700.1
-
-6. chapitel: Disposiziuns finalas
 Art. 48
 
 Incumbensas e cumpetenzas dal ARE
@@ -1791,11 +1823,31 @@ Coordinaziun da las proceduras
 
 L’obligaziun da coordinar las proceduras vala tenor l’artitgel 4a da l’Ordinaziun dals
 4 d’october 199371 davart il dretg funsil puril confurm al senn per l’autoritad chantunala ch’è cumpetenta per decider davart projects da construcziun ordaifer las zonas
-da construcziun (art. 25 al. 2 LPT), sch’ella na po betg excluder ch’i dovria in’excepziun dal scumond da la partiziun reala e dal scumond da fragmentar parcellas
-tenor l’artitgel 60 da la Lescha federala dals 4 d’october 199172 davart il dretg funsil
-puril u ch’i dovria ina disposiziun da constataziun, tenor la quala il bain immobigliar
-pertutgà n’è betg suttamess al champ d’applicaziun da la Lescha federala davart il
-dretg funsil puril.
+da construcziun (art. 25 al. 2 LPT), sch’ella na po betg excluder ch’i dovria in’ex68
+69
+70
+
+71
+
+Integrà tras la cifra III da l’O dals 29 d’october 2014, en vigur dapi il 1. da schan. 2015
+(AS 2014 3909).
+Versiun tenor la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+Versiun tenor la cifra II 57 da l’O dals 8 da nov. 2006 davart l’adattaziun d’ordinaziuns
+dal Cussegl federal a la revisiun totala da l’Organisaziun giudiziala, en vigur dapi il
+1. da schan. 2007 (AS 2006 4705).
+SR 211.412.110
+
+25
+
+700.1
+
+Planisaziun naziunala, regiunala e locala
+
+cepziun dal scumond da la partiziun reala e dal scumond da fragmentar parcellas
+tenor l’artitgel 60 LDFP72 u ch’i dovria ina disposiziun da constataziun, tenor la
+quala il bain immobigliar pertutgà n’è betg suttamess al champ d’applicaziun da la
+Lescha federala davart il dretg funsil puril.
 Art. 50
 
 Aboliziun dal dretg vertent
@@ -1814,27 +1866,6 @@ Disposiziuns transitoricas
 
 ziun e da la midada da la LPT dals 20 da mars 199875 vegnan giuditgadas tenor il
 dretg nov.
-70
-
-71
-72
-73
-74
-
-Versiun tenor la cifra II 57 da l’Ordinaziun dals 8 da november 2006 davart l’adattaziun
-d’ordinaziuns dal Cussegl federal a la revisiun totala da l’Organisaziun giudiziala, en
-vigur dapi il 1. da schaner 2007 (CULF 2006 4705)
-CS 211.412.110
-CS 211.412.11
-[CULF 1989 1985, 1996 1534]
-La midada po vegnir consultada sut CULF 2000 2047
-
-25
-
-700.1
-
-Planisaziun naziunala, regiunala e locala
-
 2 Las proceduras da recurs pendentas vegnan terminadas tenor il dretg vertent, nun
 
 ch’il dretg nov saja pli favuraivel per il petent.
@@ -1850,6 +1881,14 @@ l’enzonaziun, sch’il recurs na porta ni in’examinaziun ni ina correctura m
 parziala da la decisiun d’approvaziun u sch’il recurs è vegnì fatg da levsenn.
 2 Durant il temp transitoric tenor l’artitgel 38a alinea 2 LPT dastgan enzonaziuns
 vegnir approvadas mo sut las suandantas cundiziuns:
+
+72
+73
+74
+75
+76
+
+26
 
 a.
 
@@ -1867,9 +1906,20 @@ c.
 i vegnan stgaffidas autras zonas d’impurtanza chantunala ch’èn urgentamain
 necessarias, e la surfatscha, che sto vegnir exzonada, è fixada e garantida
 tras mesiras da planisaziun il mument da l’approvaziun tenor l’artitgel 26
+
+SR 211.412.11
+[AS 1989 1985, 1996 1534]
+La midada po vegnir consultada sut AS 2000 2047.
+AS 2000 2042
+Integrà tras la cifra I da l’O dals 2 d’avr. 2014, en vigur dapi il 1. da matg 2014
+(AS 2014 909).
+
+Planisaziun dal territori. O
+
+700.1
+
 LPT; l’obligaziun d’exzonaziun scroda, sche quella n’è betg pli necessaria
 sin basa dal plan directiv approvà.
-
 3 En ils chantuns che han surdà exclusivamain a las vischnancas la cumpetenza da
 
 determinar zonas da planisaziun (art. 27 LPT), ha er la regenza chantunala questa
@@ -1893,11 +1943,10 @@ Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da settember 2000.
 
-75
-76
+27
 
-26
+700.1
 
-CULF 2000 2042
-Integrà tras la cifra I da l’Ordinaziun dals 2 d’avrigl 2014, en vigur dapi il 1. da matg
-2014 (CULF 2014 909)
+28
+
+Planisaziun naziunala, regiunala e locala

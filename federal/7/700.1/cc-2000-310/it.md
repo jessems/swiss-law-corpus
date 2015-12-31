@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla pianificazione del territorio
 700.1
 
 (OPT)
-del 28 giugno 2000 (Stato 1° gennaio 2015)
+del 28 giugno 2000 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 22 giugno 19791 sulla pianificazione del territorio (LPT),
@@ -1353,14 +1353,18 @@ mediante decisione. Su richiesta, occorre decidere, nell’ambito di una nuova p
 sensi di un’altra disposizione.
 
 38
+
 39
+
 40
 41
 
-Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie, in vigore dal
-1° gen. 2013 (RU 2012 4583).
-Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie, in vigore dal
-1° gen. 2013 (RU 2012 4583).
+Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583).
+Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in
+vigore dal 1° gen. 2016 (RU 2015 5669).
+Introdotto dall’art. 7 dell’O del 22 ago. 2012 sulle abitazioni secondarie (RU 2012 4583).
+Nuovo testo giusta l’art. 12 n. 1 dell’O del 4 dic. 2015 sulle abitazioni secondarie, in
+vigore dal 1° gen. 2016 (RU 2015 5669).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2007, in vigore dal 1° set. 2007
 (RU 2007 3641).
 RS 211.412.11
