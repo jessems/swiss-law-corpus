@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Ordinanza del 26 novembre 2003 concernente le misure sociali collaterali nell'agricoltura (OMSC)"
 short: "OMSC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20140101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’agricoltura
 914.11
 
 (OMSC)
-del 26 novembre 2003 (Stato 1° gennaio 2014)
+del 26 novembre 2003 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 79 capoverso 2, 80 capoversi 2 e 3, 81 capoverso 1, 86a capoverso 2
@@ -54,13 +54,12 @@ Art. 2
 
 Volume di lavoro necessario
 
-1 I mutui ai sensi dell’articolo 1 capoverso 1 lettera b sono accordati soltanto se
+1 I mutui sono accordati soltanto se l’azienda richiede almeno 1,0 unità standard di
 
-l’azienda richiede almeno 1,25 unità standard di manodopera (USM).4
-2 A complemento dell’articolo 3 dell’ordinanza del 7 dicembre 19985 sulla termino-
-
-logia agricola, l’Ufficio federale dell’agricoltura (UFAG) può stabilire coefficienti
+manodopera (USM).4
+2 A complemento dell’articolo 3 dell’ordinanza del 7 dicembre 19985 sulla terminologia agricola, l’Ufficio federale dell’agricoltura (UFAG) può stabilire coefficienti
 supplementari per il calcolo delle USM per settori aziendali particolari.6
+
 RU 2003 4883
 1
 RS 910.1
@@ -70,8 +69,8 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 200
 3
 Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6211).
 4
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6353).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4537).
 5
 RS 910.91
 6
@@ -84,16 +83,10 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 Credito agrario
 
-3 Per il calcolo del volume di lavoro necessario non si prendono in considerazione:
-
-a.7 le superfici agricole utili, ubicate a una distanza di percorso di oltre 15 km
-dal centro aziendale;
-b.
+3 …7
 
 Art. 3
 
-i provvedimenti intesi a diversificare l’attività nel settore agricolo e nei
-settori affini, conformemente all’articolo 106 capoverso 1 lettera c LAgr.
 Volume di lavoro necessario nelle aree a rischio
 
 1 Nelle regioni di montagna e in quelle collinari in cui la gestione o una sufficiente
@@ -134,6 +127,10 @@ di cui al capoverso 1.
 4 La gestione di un’azienda svolta con successo durante almeno tre anni e documen-
 
 tata è equiparata alle qualifiche giusta il capoverso 2.14
+5 Per i gestori di aziende ubicate nelle regioni di cui all’articolo 3 capoverso 1, la
+
+formazione professionale di base conclusa in un’altra professione con certificato
+federale di formazione pratica ai sensi dell’articolo 37 LFPr o con attestato federale
 
 7
 8
@@ -146,8 +143,7 @@ tata è equiparata alle qualifiche giusta il capoverso 2.14
 
 2
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3927).
+Abrogato dal n. I dell’O del 28 0tt. 2015, con effetto dal 1° gen. 2016 (RU 2015 4537).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3927).
 Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
@@ -165,10 +161,6 @@ Misure sociali collaterali nell’agricoltura. O
 
 914.11
 
-5 Per i gestori di aziende ubicate nelle regioni di cui all’articolo 3 capoverso 1, la
-
-formazione professionale di base conclusa in un’altra professione con certificato
-federale di formazione pratica ai sensi dell’articolo 37 LFPr o con attestato federale
 di capacità ai sensi dell’articolo 38 LFPr è equiparata alla formazione di base giusta
 il capoverso 2.15
 Art. 5
@@ -240,7 +232,8 @@ della gestione di un’azienda
 
 se i terreni che si liberano sono venduti, ovvero affittati per almeno 12 anni, a una o
 più aziende ubicate a una distanza di percorso di al massimo 15 km conformemente
-agli articoli 5 e 7 della legge federale del 4 ottobre 199121 sul diritto fondiario rurale.22
+agli articoli 5 e 7 della legge federale del 4 ottobre 199121 sul diritto fondiario rurale
+(LDFR).22
 2 Il richiedente può mantenere gli edifici e una superficie agricola utile di 100 are al
 
 massimo, di cui al massimo 30 are di terreni coltivi a vigna o di terreni adibiti alla
@@ -403,8 +396,8 @@ agricola;
 
 c.
 
-la cessazione della gestione in proprio secondo l’articolo 9 della legge federale del 4 ottobre 199128 sul diritto fondiario rurale, tranne in caso di affitto a
-un discendente;
+la cessazione della gestione in proprio secondo l’articolo 9 LDFR28, tranne
+in caso di affitto a un discendente;
 
 d.
 
@@ -457,6 +450,7 @@ miche del mutuatario.
 
 capoverso 1, il rimborso dei mutui accordati conformemente all’articolo 1 capoverso
 1 lettera a.
+
 28
 29
 30
@@ -489,10 +483,9 @@ Alienazione con utile
 
 venuto inizialmente, i mutui a titolo di aiuto per la conduzione aziendale devono
 essere interamente rimborsati.32
-2 L’utile si calcola secondo gli articoli 31 capoverso 1, 32 e 33 della legge federale
+2 L’utile si calcola secondo gli articoli 31 capoverso 1, 32 e 33 LDFR33. L’UFAG
 
-del 4 ottobre 199133 sul diritto fondiario rurale. L’UFAG fissa i valori
-d’imputazione.
+fissa i valori d’imputazione.
 3 ...34
 
 Art. 16
@@ -622,8 +615,7 @@ negli ultimi tre anni, la gestione ha richiesto mediamente 0,75 USM;
 c.
 
 i terreni che si liberano sono venduti, ovvero affittati per almeno 12 anni, a
-una o più aziende ubicate nel raggio d’esercizio secondo l’uso locale conformemente agli articoli 5 e 7 della legge federale del 4 ottobre 199141 sul
-diritto fondiario rurale;
+una o più aziende ubicate nel raggio d’esercizio secondo l’uso locale conformemente agli articoli 5 e 7 LDFR41;
 
 d.
 
@@ -702,6 +694,7 @@ contributi di sostentamento sono versati integralmente.
 3 Se la gestione dell’azienda cessa entro due anni dalla fine della riqualificazione, è
 
 versato al massimo il 15 per cento dei contributi di sostentamento.
+4 I contributi di sostentamento non ridotti ammontano mensilmente a:
 
 42
 43
@@ -718,25 +711,17 @@ RS 642.11
 
 Credito agrario
 
-4 I contributi di sostentamento non ridotti ammontano mensilmente a:
+a. per richiedenti non coniugati
 
 franchi
 
-a.
-
-per richiedenti non coniugati
-
 2000
 
-b.
-
-per richiedenti coniugati
+b. per richiedenti coniugati
 
 3000
 
-c.
-
-per ogni figlio a carico
+c. per ogni figlio a carico
 
 250
 
