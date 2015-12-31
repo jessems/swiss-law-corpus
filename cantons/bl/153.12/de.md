@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.12"
 title: "Verordnung über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/11921/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/11922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3041"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Lohnansprüche der Mitarbeiterinnen und
 Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder
 Unfalls
-Vom 27. Juni 2000 (Stand 1. April 2013)
+Vom 27. Juni 2000 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 32 Absatz 2 Buchstabe a des Gesetzes vom 25. September
@@ -96,9 +96,7 @@ bei einer Vertragsdauer von mehr als 3 und bis zu 14 Monaten: für 3 Monate der 
 d.
 bei einer Vertragsdauer von mehr als 14 Monaten: Lohnzahlung gemäss
 § 3.
-2
-Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt
-den Grundsätzen von Absatz 1.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1289
@@ -107,6 +105,13 @@ GS 33.1289
 
 153.12
 
+1bis
+
+Bei lückenlos aufeinanderfolgenden befristeten Verträgen im Geltungsbereich des kantonalen Personalrechts bemisst sich der Anspruch auf Lohnzahlung nach der kumulierten Gesamtdauer der aufeinanderfolgenden befristeten
+Verträge. *
+2
+Die Dauer der Lohnzahlung bei Arbeitsunfähigkeit während der Probezeit folgt
+den Grundsätzen von Absatz 1.
 § 5
 Kürzung, Verweigerung oder Rückforderung der Lohnzahlung
 1
@@ -125,8 +130,7 @@ Nichtbefolgen der Melde- und Auskunftsplicht,
 f.
 Verweigerung der Abtretung von Ansprüchen gegen Dritte.
 2
-Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen
-gemäss Bundesgesetz vom 20. März 19811) über die Unfallversicherung (UVG)
+Werden bei unfallbedingter Arbeitsunfähigkeit Versicherungsleistungen gemäss Bundesgesetz vom 20. März 19811) über die Unfallversicherung (UVG)
 gekürzt oder nicht erbracht, so gilt dies auch für die Lohnzahlung gemäss § 3
 und § 4.
 § 5a *
@@ -148,13 +152,6 @@ Der Regierungsrat kann auf Antrag des Personalamtes in Härtefällen über die
 in § 3 und § 4 genannte Dauer hinaus volle oder reduzierte Lohnzahlung
 gewähren.
 
-3 Unfallversicherung
-§ 8
-Prämien Nichtberufsunfallversicherung
-1
-Die Prämien der Nichtberufsunfallversicherung tragen die Mitarbeiterinnen
-und Mitarbeiter.
-
 1) SR 832.20
 
 * Änderungstabellen am Schluss des Erlasses
@@ -165,6 +162,12 @@ GS 33.1289
 
 153.12
 
+3 Unfallversicherung
+§ 8
+Prämien Nichtberufsunfallversicherung
+1
+Die Prämien der Nichtberufsunfallversicherung tragen die Mitarbeiterinnen
+und Mitarbeiter.
 § 9
 
 Versicherungsdeckung bei Beendigung des Arbeitsverhältnisses und bei unbezahltem Urlaub
@@ -199,28 +202,30 @@ Dienstes den Lohn gemäss § 3 und § 4 aus.
 Informationspflicht
 1
 Jede Arbeitsunfähigkeit ist unverzüglich der vorgesetzten Stelle zu melden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1289
+
+153.12
+
+5
 2
+
 Die Anstellungsbehörde führt über die Absenzen eine schriftliche Kontrolle.
+
 § 13
 Bescheinigung der Arbeitsunfähigkeit
 1
 Dauert die Arbeitsunfähigkeit länger als 5 Kalendertage, ist ein Arztzeugnis
 beizubringen, woraus die mutmassliche Dauer der Absenz und der Grad der
 Arbeitsunfähigkeit hervorgeht.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1289
-
-5
-
-153.12
-
+1bis
+Bei wiederholten Kurzabsenzen kann ein Arztzeugnis in begründeten Fällen
+bereits früher verlangt werden. *
 2
-
 Die Kosten des Arztzeugnisses trägt die Mitarbeiterin oder der Mitarbeiter.
-Das Arztzeugnis ist der Anstellungsbehörde einzureichen. Es wird im Personaldossier abgelegt.
 3
-
+Das Arztzeugnis ist der Anstellungsbehörde einzureichen. Es wird im Personaldossier abgelegt.
 § 14
 Andauern der Arbeitsunfähigkeit
 1
@@ -230,8 +235,7 @@ mutmasslichen Dauer der Absenz nicht wieder aufgenommen werden, ist unverzüglic
 Information über die Leistungen Dritter
 1
 Leistungen gemäss dem UVG, der Eidg. Militärversicherung, der Eidg. Invalidenversicherung und ähnlicher Institutionen im In- und Ausland sowie jede
-Leistungsänderung sind der Anstellungsbehörde unverzüglich bei deren
-Ankündigung oder Vollzug zu melden.
+Leistungsänderung sind der Anstellungsbehörde unverzüglich bei deren Ankündigung oder Vollzug zu melden.
 
 6 Verschiedenes
 § 16
@@ -249,11 +253,6 @@ dem Mitarbeiter beigezogene Ärztin oder der beigezogene Arzt, so ist der Befund
 1
 Die Mitarbeiterinnen und Mitarbeiter haben auf Verlangen die behandelnden
 Ärzte und Ärztinnen von der Geheimhaltungspflicht gegenüber den Vertrauensärztinnen und -ärzten zu entbinden.
-2
-Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches1) gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
-
-1) SR 311.0
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1289
@@ -262,6 +261,9 @@ GS 33.1289
 
 153.12
 
+2
+
+Der Vertrauensarzt ist zur Verschwiegenheit verpflichtet und hat das Berufsgeheimnis im Sinne von Art. 321 des Schweizerischen Strafgesetzbuches1) gegenüber den Mitarbeitenden der Anstellungsbehörde zu wahren.
 § 18
 Unterbruch der Ferien
 1
@@ -284,21 +286,26 @@ Der Anstellungsbehörde ist die Gesundheitsstörung unverzüglich zu melden.
 1
 Im Falle von bei Inkrafttreten dieser Verordnung vorbestehender Arbeitsunfähigkeit infolge Krankheit oder Unfalls wird die Lohnfortzahlungsdauer gemäss
 § 3 und § 4 ab Beginn der Arbeitsunfähigkeit berechnet.
+§ 19a * Übergangsbestimmung zu § 4 Absatz 1 bis
+1
+Die Lohnfortzahlungsdauer gemäss § 4 Absatz 1bis kommt nicht zur Anwendung, wenn die Arbeitsunfähigkeit infolge Krankheit oder Unfall vor Inkrafttreten
+dieser Bestimmung eingetreten ist.
 § 20
 Aufhebung bisherigen Rechts
 1
 Durch diese Verordnung werden aufgehoben:
 a.
-Die Regierungsratsverordnung vom 24. Mai 1977 1) über die Lohnansprüche der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
+Die Regierungsratsverordnung vom 24. Mai 1977 2) über die Lohnansprüche der Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls;
 b.
-Die Verordnung vom 1. März 19882) über die Aushilfsangestellten.
+Die Verordnung vom 1. März 19883) über die Aushilfsangestellten.
 § 21
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-1) GS 26.404, SGS 157.71
-2) GS 29.587, SGS 152.21
+1) SR 311.0
+2) GS 26.404, SGS 157.71
+3) GS 29.587, SGS 152.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -389,6 +396,36 @@ totalrevidiert
 
 GS 38.114
 
+28.06.2016
+
+01.01.2016
+
+§ 4 Abs. 1bis
+
+eingefügt
+
+GS 2016.025
+
+28.06.2016
+
+01.01.2016
+
+§ 13 Abs. 1bis
+
+eingefügt
+
+GS 2016.025
+
+28.06.2016
+
+01.01.2016
+
+§ 19a
+
+eingefügt
+
+GS 2016.025
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1289
@@ -468,6 +505,16 @@ eingefügt
 
 GS 36.1164
 
+§ 4 Abs. 1bis
+
+28.06.2016
+
+01.01.2016
+
+eingefügt
+
+GS 2016.025
+
 § 5a
 
 23.04.2013
@@ -477,6 +524,26 @@ GS 36.1164
 totalrevidiert
 
 GS 38.114
+
+§ 13 Abs. 1bis
+
+28.06.2016
+
+01.01.2016
+
+eingefügt
+
+GS 2016.025
+
+§ 19a
+
+28.06.2016
+
+01.01.2016
+
+eingefügt
+
+GS 2016.025
 
 * Änderungstabellen am Schluss des Erlasses
 
