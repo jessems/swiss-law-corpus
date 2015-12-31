@@ -4,305 +4,157 @@ sr: "632.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/669"
 title: "Ordonnance du 12 octobre 2011 sur la statistique du commerce extérieur"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-669-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/669/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-669-20160101-fr-xml-2.xml"
+format: "akn"
 ---
-
-Ordonnance
-sur la statistique du commerce extérieur
 
 632.14
 
-du 12 octobre 2011 (Etat le 1er janvier 2012)
+Ordonnance<br>sur la statistique du commerce extérieur
+
+du 12 octobre 2011 (Etat le 1<sup>er</sup> janvier 2016)
 
 Le Conseil fédéral suisse,
-vu l’art. 15, al. 1, de la loi du 9 octobre 1986 sur le tarif des douanes1,
-vu l’art. 5, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale2,
-vu la convention internationale du 14 décembre 1928 concernant les statistiques
-économiques3, amendée le 9 décembre 1948,
-vu l’art. 3 de la convention internationale du 14 juin 1983 sur le Système harmonisé
-de désignation et de codification des marchandises4,
-vu l’art. 2 de l’accord du 26 octobre 2004 entre la Confédération suisse et
-la Communauté européenne relatif à la coopération dans le domaine statistique5,
+
+vu l’art. 15, al. 1, de la loi du 9 octobre 1986 sur le tarif des douanes[^1],<br>vu l’art. 5, al. 1, de la loi du 9 octobre 1992 sur la statistique fédérale[^2],<br>vu la convention internationale du 14 décembre 1928 concernant les statistiques économiques[^3], amendée le 9 décembre 1948,<br>vu l’art. 3 de la convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises[^4],<br>vu l’art. 2 de l’accord du 26 octobre 2004 entre la Confédération suisse et <br>la Communauté européenne relatif à la coopération dans le domaine statistique[^5],
+
 arrête:
-Art. 1
 
-But
+###### Art. 1 But
 
-1 La statistique du commerce extérieur donne des informations sur les points sui-
+<sup>1</sup>
 
-vants en particulier:
-a.
+La statistique du commerce extérieur donne des informations sur les points suivants en particulier:
 
-importation, exportation et transit des marchandises, ventilés par produit et
-par pays;
+- a. importation, exportation et transit des marchandises, ventilés par produit et par pays;
+- b. modes de transport utilisés pour l’importation, l’exportation et le transit;
+- c.[^6] importation et exportation des marchandises, ventilées par caractéristiques d’entreprises;
+- d. monnaie de facturation des marchandises à l’importation et à l’exportation.
 
-b.
+<sup>2</sup> Elle fait partie intégrante des statistiques économiques établies par la Confédération, en particulier de la comptabilité nationale, de la balance des paiements et des statistiques destinées à l’Union européenne (EUROSTAT).
 
-modes de transport utilisés pour l’importation, l’exportation et le transit;
-
-c.
-
-évolution des prix des marchandises importées et exportées;
-
-d.
-
-monnaie de facturation des marchandises à l’importation et à l’exportation.
-
-2 Elle fait partie intégrante des statistiques économiques établies par la Confédéra-
-
-tion, en particulier de la comptabilité nationale, de la balance des paiements et des
-statistiques destinées à l’Union européenne (EUROSTAT).
-Art. 2
-
-Compétence
+###### Art. 2 Compétence
 
 La statistique du commerce extérieur est établie par la Direction générale des douanes (DGD).
 
-RO 2011 4731
-1
-RS 632.10
-2
-RS 431.01
-3
-RS 0.632.14
-4
-RS 0.632.11
-5
-RS 0.431.026.81
+###### Art. 3 Bases
 
-1
+<sup>1</sup> La statistique du commerce extérieur se fonde sur les déclarations en douane (déclarations).
 
-632.14
-Art. 3
+<sup>2</sup> Lorsque les données de la déclaration ne permettent pas d’établir la statistique en raison des simplifications de la procédure douanière, de la forme de la déclaration ou de la nature de la marchandise, la DGD peut demander à la personne assujettie à l’obligation de déclarer de lui fournir les données dont elle a besoin.
 
-Tarif douanier suisse
+###### Art. 4 Correction des données
 
-Bases
+<sup>1</sup> La DGD enregistre dans la statistique les corrections apportées aux déclarations.
 
-1 La statistique du commerce extérieur se fonde sur les déclarations en douane
+<sup>2</sup> Elle rectifie les données statistiques lorsqu’elles s’avèrent erronées.
 
-(déclarations).
-2 Lorsque les données de la déclaration ne permettent pas d’établir la statistique en
+###### Art. 5 Contenu des déclarations
 
-raison des simplifications de la procédure douanière, de la forme de la déclaration ou
-de la nature de la marchandise, la DGD peut demander à la personne assujettie à
-l’obligation de déclarer de lui fournir les données dont elle a besoin.
-Art. 4
+<sup>1</sup> Les déclarations écrites doivent être signées par la personne assujettie à l’obligation de déclarer.
 
-Correction des données
+<sup>2</sup> Sous réserve des simplifications de la procédure douanière prévues à l’art. 42 de la loi du 18 mars 2005 sur les douanes[^7], elles doivent contenir les indications prescrites aux art. 6 à 12.
 
-1 La DGD enregistre dans la statistique les corrections apportées aux déclarations.
-2 Elle rectifie les données statistiques lorsqu’elles s’avèrent erronées.
+<sup>3</sup> Le Département fédéral des finances peut demander des indications supplémentaires si elles s’avèrent nécessaires pour établir la statistique. Celles-ci doivent être publiées dans le tarif des douanes.
 
-Art. 5
+###### Art. 6[^8] Destinataire, importateur, exportateur
 
-Contenu des déclarations
+<sup>1</sup> La déclaration d’importation doit mentionner le nom du destinataire, le numéro d’identification de l’entreprise, son adresse avec le numéro postal d’acheminement, et, si le destinataire et l’importateur sont des personnes différentes, le nom, le numéro d’identification de l’entreprise et l’adresse de l’importateur. Est réputée destinataire la personne physique ou morale, domiciliée dans le territoire douanier suisse, à qui la marchandise est livrée. Est réputé importateur celui qui introduit ou fait introduire la marchandise pour son compte dans le territoire douanier suisse.
 
-1 Les déclarations écrites doivent être signées par la personne assujettie à l’obliga-
+<sup>2</sup> La déclaration d’exportation doit mentionner le nom de l’exportateur, le numéro d’identification de l’entreprise et son adresse avec le numéro postal d’acheminement. Est réputé exportateur celui qui envoie ou fait envoyer la marchandise à l’étranger pour son compte ou pour le compte de l’acquéreur domicilié à l’étranger.
 
-tion de déclarer.
-2 Sous réserve des simplifications de la procédure douanière prévues à l’art. 42 de la
+###### Art. 7 Désignation de la marchandise
 
-loi du 18 mars 2005 sur les douanes6, elles doivent contenir les indications prescrites
-aux art. 6 à 12.
-3 Le Département fédéral des finances peut demander des indications supplémentaires si elles s’avèrent nécessaires pour établir la statistique. Celles-ci doivent être
-publiées dans le tarif des douanes.
+La déclaration d’importation ou d’exportation doit mentionner une désignation technique ou commerciale aussi précise que possible de la marchandise (nom usuel) et le numéro du tarif des douanes qui y correspond.
 
-Art. 6
+###### Art. 8 Quantité de marchandise
 
-Destinataire, importateur, exportateur
+<sup>1</sup> La déclaration d’importation ou d’exportation doit indiquer la masse brute (poids brut), la masse nette (poids effectif) et les autres unités pertinentes, sauf disposition contraire du tarif des douanes.
 
-1 La déclaration d’importation doit mentionner le nom du destinataire, son adresse
+<sup>2</sup> La déclaration pour le transit doit indiquer uniquement la masse brute; pour les animaux vivants taxés au nombre de pièces, uniquement le nombre.
 
-avec le numéro postal d’acheminement et, si le destinataire et l’importateur sont des
-personnes différentes, le nom et l’adresse de ce dernier. Est réputée destinataire la
-personne physique ou morale, domiciliée dans le territoire douanier suisse, à qui la
-marchandise est livrée. Est réputé importateur celui qui introduit ou fait introduire la
-marchandise pour son compte dans le territoire douanier suisse.
-2 La déclaration d’exportation doit mentionner le nom de l’exportateur et son adresse
+###### Art. 9 Valeur de la marchandise
 
-avec le numéro postal d’acheminement. Est réputé exportateur celui qui envoie ou
-fait envoyer la marchandise à l’étranger pour son compte ou pour le compte de
-l’acquéreur domicilié à l’étranger.
-Art. 7
+<sup>1</sup> La déclaration doit indiquer la valeur statistique de la marchandise en francs suisses (valeur franco frontière suisse). Cette valeur correspond au prix facturé, corrigé des majorations ou déductions visées à l’al. 3.
 
-Désignation de la marchandise
+<sup>2</sup> Si une marchandise est importée ou exportée sans avoir été facturée ou si le montant facturé ne correspond pas à la valeur effective, la valeur correspond au prix qui serait facturé à un tiers indépendant.
 
-La déclaration d’importation ou d’exportation doit mentionner une désignation
-technique ou commerciale aussi précise que possible de la marchandise (nom usuel)
-et le numéro du tarif des douanes qui y correspond.
+<sup>3</sup> Les frais de transport, d’assurance et autres jusqu’à la frontière suisse sont inclus dans la valeur déclarée, tandis que les rabais et escomptes en sont déduits (CIF à l’importation, FOB à l’exportation). Les droits de douane, impôts ou autres redevances perçus en vertu de la législation suisse ne sont pas inclus dans la valeur déclarée; à l’exportation, ils sont ajoutés à la valeur s’ils ne sont pas remboursables.
 
-6
+###### Art. 10 Pays partenaires
 
-2
+<sup>1</sup>
 
-RS 631.0
+La déclaration doit indiquer:
 
-Statistique du commerce extérieur
+- a. à l’importation, le pays d’origine et le pays d’expédition;
+- b. à l’exportation, le pays de destination;
+- c. pour le transit, le pays d’expédition et le pays de destination.
 
-Art. 8
+<sup>2</sup> Est réputé pays d’origine le pays où la marchandise a été entièrement obtenue ou celui où la dernière transformation substantielle a été effectuée.
 
-632.14
+<sup>3</sup> Est réputé pays d’expédition le pays d’où la marchandise a été expédiée vers le territoire douanier suisse.
 
-Quantité de marchandise
+<sup>4</sup> Est réputé pays de destination le pays dans lequel la marchandise est censée être utilisée, transformée, perfectionnée ou travaillée de quelque autre manière.
 
-1 La déclaration d’importation ou d’exportation doit indiquer la masse brute (poids
+<sup>5</sup> Les pays sont déclarés conformément au répertoire publié par la DGD.
 
-brut), la masse nette (poids effectif) et les autres unités pertinentes, sauf disposition
-contraire du tarif des douanes.
-2 La déclaration pour le transit doit indiquer uniquement la masse brute; pour les
+###### Art. 11 Modes de transport
 
-animaux vivants taxés au nombre de pièces, uniquement le nombre.
-Art. 9
+<sup>1</sup> La déclaration d’importation ou d’exportation doit indiquer le mode de transport utilisé lors du passage de la frontière; la déclaration pour le transit, celui utilisé pour traverser la Suisse.
 
-Valeur de la marchandise
+<sup>2</sup> Dans les trafics par route, par air et par eau, le code du pays d’immatriculation du moyen de transport doit être indiqué au surplus.
 
-1 La déclaration doit indiquer la valeur statistique de la marchandise en francs suis-
-
-ses (valeur franco frontière suisse). Cette valeur correspond au prix facturé, corrigé
-des majorations ou déductions visées à l’al. 3.
-2 Si une marchandise est importée ou exportée sans avoir été facturée ou si le mon-
-
-tant facturé ne correspond pas à la valeur effective, la valeur correspond au prix qui
-serait facturé à un tiers indépendant.
-3 Les frais de transport, d’assurance et autres jusqu’à la frontière suisse sont inclus
-dans la valeur déclarée, tandis que les rabais et escomptes en sont déduits (CIF à
-l’importation, FOB à l’exportation). Les droits de douane, impôts ou autres redevances perçus en vertu de la législation suisse ne sont pas inclus dans la valeur déclarée;
-à l’exportation, ils sont ajoutés à la valeur s’ils ne sont pas remboursables.
-
-Art. 10
-
-Pays partenaires
-
-1 La déclaration doit indiquer:
-
-a.
-
-à l’importation, le pays d’origine et le pays d’expédition;
-
-b.
-
-à l’exportation, le pays de destination;
-
-c.
-
-pour le transit, le pays d’expédition et le pays de destination.
-
-2 Est réputé pays d’origine le pays où la marchandise a été entièrement obtenue ou
-
-celui où la dernière transformation substantielle a été effectuée.
-3 Est réputé pays d’expédition le pays d’où la marchandise a été expédiée vers le
-
-territoire douanier suisse.
-4 Est réputé pays de destination le pays dans lequel la marchandise est censée être
-
-utilisée, transformée, perfectionnée ou travaillée de quelque autre manière.
-5 Les pays sont déclarés conformément au répertoire publié par la DGD.
-
-Art. 11
-
-Modes de transport
-
-1 La déclaration d’importation ou d’exportation doit indiquer le mode de transport
-
-utilisé lors du passage de la frontière; la déclaration pour le transit, celui utilisé pour
-traverser la Suisse.
-2 Dans les trafics par route, par air et par eau, le code du pays d’immatriculation du
-
-moyen de transport doit être indiqué au surplus.
-
-3
-
-632.14
-Art. 12
-
-Tarif douanier suisse
-
-Monnaie de facturation
+###### Art. 12 Monnaie de facturation
 
 La déclaration d’importation ou d’exportation doit indiquer la monnaie de facturation.
-Art. 13
 
-Contrôles
+###### Art. 13 Contrôles
 
-La DGD peut demander aux personnes assujetties à l’obligation de déclarer de
-produire tous les documents permettant de vérifier l’exactitude des renseignements
-fournis et consulter au besoin les livres, papiers d’affaires et autres pièces, ainsi que
-les banques de données.
-Art. 14
+La DGD peut demander aux personnes assujetties à l’obligation de déclarer de produire tous les documents permettant de vérifier l’exactitude des renseignements fournis et consulter au besoin les livres, papiers d’affaires et autres pièces, ainsi que les banques de données.
 
-Secret de fonction
+###### Art. 14 Secret de fonction
 
-Les personnes chargées de travaux statistiques sont tenues de garder le secret sur les
-données concernant des personnes physiques ou morales dont elles ont eu connaissance dans l’exercice de leur fonction.
-Art. 15
+Les personnes chargées de travaux statistiques sont tenues de garder le secret sur les données concernant des personnes physiques ou morales dont elles ont eu connaissance dans l’exercice de leur fonction.
 
-Qualité
+###### Art. 15 Qualité
 
-La DGD applique les critères nationaux et internationaux en matière de qualité et
-évalue la qualité des statistiques.
-Art. 16
+La DGD applique les critères nationaux et internationaux en matière de qualité et évalue la qualité des statistiques.
 
-Publication des résultats et prestations statistiques
+###### Art. 16 Publication des résultats et prestations statistiques
 
-1 Les résultats de la statistique du commerce extérieur sont publiés par la DGD sous
+<sup>1</sup> Les résultats de la statistique du commerce extérieur sont publiés par la DGD sous une forme qui convient aux utilisateurs.
 
-une forme qui convient aux utilisateurs.
-2 La DGD peut grouper certains chiffres d’une statistique si leur publication détaillée
+<sup>2</sup> La DGD peut grouper certains chiffres d’une statistique si leur publication détaillée est susceptible de causer un préjudice grave à des intérêts suisses.
 
-est susceptible de causer un préjudice grave à des intérêts suisses.
-3 Elle peut renoncer au recensement statistique de quantités négligeables de mar-
+<sup>3</sup> Elle peut renoncer au recensement statistique de quantités négligeables de marchandises, pour autant qu’une telle mesure n’affecte pas significativement la valeur informative de la statistique du commerce extérieur et qu’aucun intérêt touchant l’ensemble de l’économie ne s’y oppose.
 
-chandises, pour autant qu’une telle mesure n’affecte pas significativement la valeur
-informative de la statistique du commerce extérieur et qu’aucun intérêt touchant
-l’ensemble de l’économie ne s’y oppose.
-4 Elle peut établir des relevés spéciaux et élaborer des statistiques spéciales.
+<sup>4</sup> Elle peut établir des relevés spéciaux et élaborer des statistiques spéciales.
 
-Art. 17
+###### Art. 17 Emoluments
 
-Emoluments
+La DGD perçoit des émoluments pour la publication des résultats et les prestations statistiques. Leur montant est fixé dans l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération[^9].
 
-La DGD perçoit des émoluments pour la publication des résultats et les prestations
-statistiques. Leur montant est fixé dans l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités
-administratives de la Confédération7.
-
-7
-
-4
-
-RS 431.09
-
-Statistique du commerce extérieur
-
-Art. 18
-
-632.14
-
-Exécution
+###### Art. 18 Exécution
 
 La DGD est chargée de l’exécution de la présente ordonnance.
-Art. 19
 
-Abrogation du droit en vigueur
+###### Art. 19 Abrogation du droit en vigueur
 
-L’ordonnance du 5 décembre 1988 sur la statistique du commerce extérieur8 est
-abrogée.
-Art. 20
+L’ordonnance du 5 décembre 1988 sur la statistique du commerce extérieur[^10] est abrogée.
 
-Entrée en vigueur
+###### Art. 20 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2012.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-8
-
-[RO 1988 2047, 2000 611, 2007 1469 annexe 4 ch. 19, 2008 1833 annexe ch. 1]
-
-5
-
-632.14
-
-6
-
-Tarif douanier suisse
+[^1]: RS 632.10
+[^2]: RS 431.01
+[^3]: RS 0.632.14
+[^4]: RS 0.632.11
+[^5]: RS 0.431.026.81
+[^6]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3705).
+[^7]: RS 631.0
+[^8]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3705).
+[^9]: RS 431.09
+[^10]: [RO 1988 2047, 2000611, 2007 1469 annexe 4 ch. 19, 2008 1833 annexe ch. 1]
