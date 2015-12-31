@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/41351/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/185614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.110
 
 Kantonale Umweltschutzverordnung (KUSV)
-Vom 13. August 2002 (Stand 1. Januar 2012)
+Vom 13. August 2002 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 57 des Einführungsgesetzes über den Umweltschutz (Kantonales
 Umweltschutzgesetz, KUSG) vom 2. Dezember 20011)
@@ -29,8 +29,7 @@ Fachstelle für den Umweltschutz ist das Amt für Natur und Umwelt. *
 Art. 2
 Abschluss von Verträgen
 1
-Die Regierung, das Departement und die Fachstelle sind berechtigt, in ihren
-Zuständigkeitsbereichen Verträge mit Privaten und öffentlich-rechtlichen Körperschaften zur Auslagerung von Vollzugsaufgaben abzuschliessen.
+Die Regierung, das Departement und die Fachstelle sind berechtigt, in ihren Zuständigkeitsbereichen Verträge mit Privaten und öffentlich-rechtlichen Körperschaften zur Auslagerung von Vollzugsaufgaben abzuschliessen.
 2
 Die Regierung, das Departement und die Fachstelle können mit Unternehmen oder
 Branchenverbänden Kooperationsverträge abschliessen.
@@ -54,8 +53,7 @@ BR 820.100
 820.110
 2
 
-Kommen die Pflichtigen der Aufforderung der Gemeinde nicht nach, ordnet die
-zuständige Behörde die Wiederherstellung des rechtmässigen Zustandes an und setzt
+Kommen die Pflichtigen der Aufforderung der Gemeinde nicht nach, ordnet die zuständige Behörde die Wiederherstellung des rechtmässigen Zustandes an und setzt
 sie durch.
 3
 Bei vorschriftswidrigen Zuständen, die gleichzeitig die Umweltschutzgesetzgebung
@@ -109,8 +107,7 @@ Arbeiten im Freien
 Arbeiten im Freien, bei denen schädliche oder lästige Immissionen zu erwarten
 sind, insbesondere Korrosionsschutzarbeiten wie Sandstrahlen oder Spritzlackieren,
 sind mit den vorgesehenen Schutzmassnahmen mindestens zwei Wochen vor
-Arbeitsbeginn der Fachstelle schriftlich zu melden, sofern die zu bearbeitende
-Fläche 50 m² übersteigt.
+Arbeitsbeginn der Fachstelle schriftlich zu melden, sofern die zu bearbeitende Fläche 50 m² übersteigt.
 2
 Meldepflichtig sind der Betrieb, der die Arbeiten ausführt, und der Inhaber oder die
 Inhaberin des bearbeiteten Objekts.
@@ -131,7 +128,7 @@ Personen, welche Feuerungskontrollen durchführen
 Die Feuerungskontrollen dürfen nur von ausgebildeten Fachleuten durchgeführt
 werden, die vom Brenner- und Heizkesselgewerbe unabhängig sind.
 2
-Als ausgebildete Fachleute gelten Personen mit einer technischen oder handwerkli chen Ausbildung, die sich verpflichten, innerhalb von drei Jahren die vom Bundesamt für Berufsbildung und Technologie anerkannte Berufsprüfung zu absolvieren,
+Als ausgebildete Fachleute gelten Personen mit einer technischen oder handwerklichen Ausbildung, die sich verpflichten, innerhalb von drei Jahren die vom Bundesamt für Berufsbildung und Technologie anerkannte Berufsprüfung zu absolvieren,
 oder die über eine gleichwertige Ausbildung verfügen.
 3
 Mit der amtlichen Feuerungskontrolle betraute Personen sind verpflichtet, an den
@@ -148,7 +145,6 @@ Lärmsanierung
 1. Strassen
 1
 Die Fachstelle erstellt und unterhält die Lärmbelastungskataster für die Nationalund Kantonsstrassen, die Gemeinden jene für die Gemeindestrassen.
-
 3
 
 820.110
@@ -159,13 +155,13 @@ für die öffentliche Auflage. Es ist zuständig für die Ausführung der Massna
 3
 Die Gemeinden melden dem Tiefbauamt ihre geplanten Sanierungsprojekte für die
 Aufnahme in den Mehrjahresplan. Sie legen die Sanierungsprojekte der Fachstelle
-zur Überprüfung vor. Für das Einholen der Beiträge des Bundes reichen die Gemein den die geprüften Sanierungsprojekte dem Tiefbauamt ein.
+zur Überprüfung vor. Für das Einholen der Beiträge des Bundes reichen die Gemeinden die geprüften Sanierungsprojekte dem Tiefbauamt ein.
 Art. 11
 2. Eisenbahnanlagen
 1
-Das Bau-, Verkehrs- und Forstdepartement ist zuständig für die Durchführung der
-Schallschutzmassnahmen an bestehenden Gebäuden im Zusammenhang mit der
-Lärmsanierung von Eisenbahnen. Es kann diese Befugnisse ganz oder teilweise seinen Dienststellen übertragen.
+Das Departement für Infrastruktur, Energie und Mobilität ist zuständig für die
+Durchführung der Schallschutzmassnahmen an bestehenden Gebäuden im Zusammenhang mit der Lärmsanierung von Eisenbahnen. Es kann diese Befugnisse ganz
+oder teilweise seinen Dienststellen übertragen.
 Art. 12
 3. Übrige Anlagen
 1
@@ -198,9 +194,10 @@ SR 814.41
 820.110
 3. Umweltgefährdende Stoffe
 Art. 15
-Vollzug der Stoffverordnung
+Vollzug der Bundesgesetzgebung zu den Chemikalien *
 1
-Die Regierung regelt die Zuständigkeiten für den Vollzug der Stoffverordnung2) durch die kantonalen Behörden in einem separaten Beschluss.
+Die Regierung regelt die Zuständigkeiten für den Vollzug der Bundesgesetzgebung
+zu den Chemikalien durch die kantonalen Behörden in einem separaten Beschluss. *
 
 4. Abfälle
 Art. 15a *
@@ -226,18 +223,13 @@ Bauabfälle
 1
 Angaben über die Art und Menge der bei der Ausführung eines Vorhabens anfallenden Abfälle sowie über deren Entsorgung (Entsorgungserklärung, Entsorgungskonzept) sind auf einem besonderen Formular einzureichen.
 2
-In Baugesuchen für Vorhaben auf Grundstücken, die mit Abfällen oder mit Schadstoffen belastetet sind, müssen im Entsorgungskonzept auch die Belastungen des
-Bodens und des Aushubs sowie deren vorgesehene Entsorgung angegeben werden.
+In Baugesuchen für Vorhaben auf Grundstücken, die mit Abfällen oder mit Schadstoffen belastet sind, müssen im Entsorgungskonzept auch die Belastungen des Bodens und des Aushubs sowie deren vorgesehene Entsorgung angegeben werden. *
 3
 Die kommunale Baubehörde überprüft, ob die vorgesehene Entsorgung der Bauabfälle den Anforderungen entspricht und ordnet wenn nötig eine gesetzeskonforme
 Entsorgung an. Diese Überprüfung erfolgt in der Regel vor Erteilung der Baubewilligung.
 4
 In schwierigen Fällen lässt die Baubehörde das Entsorgungskonzept durch die
 Fachstelle beurteilen.
-
-2)
-
-SR 814.013
 
 5
 
@@ -263,7 +255,7 @@ Art. 19
 1
 Werden ausgediente Fahrzeuge oder einzelne Bestandteile, insbesondere Pneus, auf
 öffentlichem oder privatem Grund im Freien stehen gelassen, fordert die Gemeinde
-den Inhaber oder die Inhaberin zur gesetzeskonformen Entsorgung innert angemes sener Frist auf. Bleibt die Gemeinde untätig, erfolgt die Aufforderung durch die
+den Inhaber oder die Inhaberin zur gesetzeskonformen Entsorgung innert angemessener Frist auf. Bleibt die Gemeinde untätig, erfolgt die Aufforderung durch die
 Fachstelle.
 2
 Wird der Aufforderung nicht Folge geleistet, informiert die Gemeinde die Fachstelle. Diese setzt eine letzte Frist zur Entsorgung unter gleichzeitiger Androhung von
@@ -304,46 +296,35 @@ Gemeinde das Baugesuch zur Ergänzung zurück.
 3
 Die Zustimmung der Fachstelle zur Baubewilligung erfolgt gemäss den Artikeln 33
 und 34.
-Art. 23
-Kostentragung für Sanierungen
-1
-Können einzelne oder alle zahlungspflichtigen Verursacher oder Verursacherinnen
-eines sanierungsbedürftigen belasteten Standortes nicht ermittelt werden oder sind
-sie zahlungsunfähig, werden die Ausfallskosten nach Abzug allfälliger Abgeltungen
-des Bundes vom Kanton und den Standortgemeinden getragen.
-2
-Die Standortgemeinden beteiligen sich nach Massgabe ihrer Finanzkraft an den
-verbleibenden Kosten:
-a)
-Finanzkraftgruppe 1:
-60 Prozent
-b)
-Finanzkraftgruppe 2:
-50 Prozent
-c)
-Finanzkraftgruppe 3:
-40 Prozent
-d)
-Finanzkraftgruppe 4:
-30 Prozent
-e)
-Finanzkraftgruppe 5:
-20 Prozent
-3
-Der Kanton trägt die Restkosten.
+Art. 23 *
+
+…
 
 5. Kantonsbeiträge
-5.1. TRANSPORTKOSTENAUSGLEICH
+5.1. BEITRÄGE AN BAHNTRANSPORTE *
 Art. 24
-Beiträge an den Ferntransport von Siedlungsabfällen
+Beiträge an den Bahntransport von Siedlungsabfällen *
 1
-Beiträge werden nur geleistet an Ferntransporte per Bahn innerhalb des Kantons zu
-Verbrennungsanlagen, wenn die Siedlungsabfälle im Einzugsgebiet der Anlage angefallen sind oder wenn die Entsorgung in der betreffenden Anlage im Einverständnis
-der Regierung erfolgt. *
+An den Bahntransport von Siedlungsabfällen innerhalb des Kantons zur Kehrichtverbrennungsanlage (KVA) Trimmis werden Beiträge geleistet, wenn die Siedlungsabfälle im Kanton angefallen sind oder ihre Entsorgung in der KVA Trimmis mit
+dem Einverständnis der Regierung erfolgt. *
 2
-Werden vermischt mit den brennbaren Siedlungsabfällen erhebliche Mengen von
-übrigen Abfällen wie beispielsweise Bauabfälle oder Produktionsabfälle aus Gewerbe und Industrie transportiert, entscheidet die Regierung über eine anteilmässige
-Kürzung der Beiträge.
+Werden erhebliche Mengen von übrigen Abfällen wie beispielsweise Bauabfälle
+oder Produktionsabfälle aus Industrie und Gewerbe mit den Siedlungsabfällen vermischt transportiert, können die Beiträge gekürzt werden. *
+Art. 25
+Unterlagen *
+1
+Der Fachstelle sind jährlich bis Ende März folgende Unterlagen einzureichen: *
+a) * Mengenverzeichnis der im vorangegangenen Jahr per Bahn zur KVA Trimmis
+transportierten Siedlungsabfälle;
+b) * Verzeichnis der gemäss Litera a zurückgelegten Strecken.
+c) * …
+2
+Die Fachstelle kann eine Zusammenstellung der Kosten der Bahntransporte verlangen. *
+3
+…*
+4
+…*
+
 1)
 
 SR 814.680
@@ -351,106 +332,51 @@ SR 814.680
 7
 
 820.110
-Art. 25
-Anrechenbare Kosten
-1
-Anrechenbar sind folgende Kosten für den Ferntransport von brennbaren Siedlungsabfällen (nachstehend: Bahnferntransportkosten):
-a) * Transport von Siedlungsabfällen per Bahn ab den Umschlagstationen Plaun
-Grond, Unterrealta, Cho d‘Punt, Scuol, Davos und Arosa zur KVA Trimmis
-oder nach Landquart;
-b)
-Transport von Siedlungsabfällen auf der Strasse von den Umschlagstationen
-zur nächstgelegenen Güter-Bahnstation, sofern der Weitertransport per Bahn
-erfolgt;
-c)
-Transport von Siedlungsabfällen auf der Strasse von der nächstgelegenen
-Güter-Bahnstation zur Verbrennungsanlage, sofern der Ferntransport per Bahn
-erfolgte.
-2
-Die Kosten nach Absatz 1 Litera a umfassen insbesondere die Kosten für Bahnfracht, Bahnwagen, Container, Rangiergebühren und Rücktransport der leeren Container. *
-3
-Das Departement entscheidet auf Gesuch hin über die Anrechenbarkeit von Bahnferntransportkosten ab weiteren Umschlagstationen. *
-4
-Die Kosten für das Auf- und das Abladen der Siedlungsabfälle bei den Umschlag stationen und bei den Verbrennungsanlagen sind nicht anrechenbar.
 Art. 26
-Unterlagen
+Bemessung und Auszahlung der Kantonsbeiträge *
 1
-Die Abfallbewirtschaftungsverbände reichen der Fachstelle jährlich bis zum
-31. März folgende Unterlagen ein:
-a)
-Verzeichnis der im Verbandsgebiet im vorangegangenen Kalenderjahr angefallenen Abfallmengen, insbesondere die Menge der in einer Verbrennungsanlage
-entsorgten Siedlungsabfälle sowie die Menge der von der Umschlagsstation
-zur Verbrennungsanlage transportierten Siedlungsabfälle;
-b)
-Kostenzusammenstellung für die im vorangegangenen Kalenderjahr durchgeführten Ferntransporte per Bahn gemäss Artikel 25 Absatz 1.
+Die durch den Grossen Rat im Rahmen des Budgets bereitgestellten Mittel werden
+proportional zur Menge der mit der Bahn transportierten Siedlungsabfälle und der
+gemäss dem RhB Tarif gewichteten Strecke aufgeteilt und an die Abfallbewirtschaftungsverbände beziehungsweise an die entsprechenden Trägerschaften ausbezahlt. *
+a) * …
+b) * …
 2
-Führt ein Verband die Abfallferntransporte ganz oder teilweise auf der Strasse
-durch oder reicht er keine Kostenzusammenstellung ein, werden die mutmasslichen
-Kosten für den Bahnferntransport ermittelt, indem die einzelnen Abfallbewirtschaftungsverbände oder die Fachstelle entsprechende Richtofferten der Rhätischen Bahn
-einholen. Bei wesentlichen Änderungen der Verhältnisse sind neue Richtofferten
-einzuholen. *
-Art. 27
-Ermittlung der durchschnittlichen Bahnferntransportkosten
+Bis Ende November des laufenden Kalenderjahres leistet die Fachstelle den Verbänden beziehungsweise den Trägerschaften eine Teilzahlung von 80 Prozent der
+mutmasslichen Beiträge. *
+3
+Die Fachstelle zahlt die Beiträge gemäss Schlussabrechnung bis Ende Juni des fol genden Kalenderjahres aus. *
+4
+Der Kantonsbeitrag beträgt maximal drei Viertel der tatsächlichen Kosten der
+Bahntransporte eines Verbandes beziehungsweise einer Trägerschaft (inkl. Kosten
+für Vor- und Nachtransporte). *
+Art. 27 *
+
+…
+
+Art. 28 *
+
+…
+
+5.2. BEITRÄGE AN INNOVATIVE VORHABEN *
+Art. 29
+Beiträge an innovative Vorhaben *
 1
-Die Fachstelle ermittelt für jeden Verband die Bahnferntransportkosten in Franken
-pro Tonne per Bahn transportierter Siedlungsabfälle. Dazu werden die jährlichen
-Bahnferntransportkosten des Verbands (gemäss Artikel 26 Absatz 1 Litera b und Absatz 2) dividiert durch die im gleichen Kalenderjahr vom Verband in einer Verbrennungsanlage entsorgten Siedlungsabfälle.
+An innovative Vorhaben können Beiträge ausgerichtet werden, wenn erwartet werden kann, dass die Vorhaben einen quantitativ oder qualitativ nachweisbaren Beitrag
+zur Schonung natürlicher Ressourcen oder zur Reduktion der Umweltbelastung bewirken. *
+2
+Die Schonung natürlicher Ressourcen umfasst den nachhaltigen Umgang mit Rohstoffen und Lebensmitteln inklusive dem Trinkwasser sowie das Schliessen von
+Stoffkreisläufen. *
+3
+Die Reduktion der Umweltbelastung wird unter Einbezug der Auswirkungen auf
+die Gewässer, Böden, Luftqualität, Lärm, Erschütterungen und Strahlen sowie auf
+die Veränderungen des Erbmaterials von Organismen beurteilt. *
+4
+Die Gesuche sind an die Fachstelle zu richten. *
+Art. 30 *
 
 8
 
-820.110
-2
-
-Die Fachstelle ermittelt die durchschnittlichen Bahnferntransportkosten aller kantonalen Abfallverbände. Dazu wird die Summe der jährlichen Bahnferntransportkosten
-aller Verbände (gemäss Artikel 26 Absatz 1 Litera b und Absatz 2) dividiert durch
-die im gleichen Kalenderjahr von allen Verbänden in einer Verbrennungsanlage entsorgten Siedlungsabfälle.
-Art. 28
-Bemessung und Auszahlung der Kantonsbeiträge
-1
-Die Kantonsbeiträge an die Verbände betragen 50 Prozent der Differenz zwischen
-den Bahnferntransportkosten jedes Verbandes gemäss Artikel 27 Absatz 1 und den
-durchschnittlichen Bahnferntransportkosten aller Verbände gemäss Artikel 27 Absatz 2.
-2
-Bis Ende November des laufenden Kalenderjahres leistet der Kanton jedem bei tragsberechtigten Verband eine Teilzahlung von 80 Prozent der mutmasslichen Beiträge.
-3
-Die Fachstelle zahlt die Beiträge gemäss Schlussabrechnung bis spätestens Ende
-Juni des folgenden Kalenderjahres aus.
-4
-Übersteigen die mutmasslichen Kantonsbeiträge die durch den Grossen Rat im
-Rahmen des Budgets bereitgestellten Mittel oder den Betrag von 250 000 Franken,
-wird der Beitragssatz gemäss Absatz 1 für das laufende Jahr entsprechend reduziert. *
-
-5.2. BEITRÄGE AN VOM BUND UNTERSTÜTZTE
-SANIERUNGEN VON BELASTETEN STANDORTEN
-Art. 29
-Beitragsberechtigung, anrechenbare Kosten
-1
-Die Beitragsberechtigung und die Ermittlung der anrechenbaren Kosten für die
-vom Bund unterstützten Sanierungen von Standorten, auf denen zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind, richtet sich nach den Vorschriften des Bundes.
-Art. 30
-Abstufung nach Finanzkraft, Zuständigkeit, Beitragsverfahren
-1
-Die Kantonsbeiträge an die anrechenbaren Kosten für vom Bund unterstützte Sanierungen werden nach der Finanzkraft der Gemeinden wie folgt abgestuft:
-a)
-Finanzkraftgruppe 1:
-8 Prozent
-b)
-Finanzkraftgruppe 2:
-16 Prozent
-c)
-Finanzkraftgruppe 3:
-24 Prozent
-d)
-Finanzkraftgruppe 4:
-32 Prozent
-e)
-Finanzkraftgruppe 5:
-40 Prozent
-2
-Zuständigkeit und Beitragsverfahren richten sich nach den Artikeln 16 - 20 der
-Beitragsverordnung.
-
-9
+…
 
 820.110
 6. Verfahren: Anhörung, Zustimmung, Bewilligungen
@@ -493,9 +419,9 @@ Sie stellt diese der Gemeinde zur Eröffnung an die Gesuchstellenden und an allf
 
 1)
 
-10
-
 BR 820.100
+
+9
 
 820.110
 2
@@ -513,11 +439,11 @@ Gesuche um eine Errichtungsbewilligung für eine Deponie sind zusammen mit den
 erforderlichen Gesuchsunterlagen der Gemeinde einzureichen.
 2
 Das Verfahren für die Erteilung der Bewilligung richtet sich nach den Vorschriften
-für die Erteilung von gewässerschutzrechtlichen Bewilligungen, welche im Zusammenhang mit einem Baugesuch stehen, gemäss der kantonalen Gewässerschutzverordnung2).
+für die Erteilung von gewässerschutzrechtlichen Bewilligungen, welche im Zusammenhang mit einem Baugesuch stehen, gemäss der kantonalen Gewässerschutzverordnung1).
 Art. 36
 Betriebsbewilligung für Abfallanlagen
 1
-Gesuche um eine Betriebsbewilligung für eine Abfallanlage sind mit den erforder lichen Gesuchsunterlagen der Gemeinde zur Weiterleitung an die Fachstelle einzureichen.
+Gesuche um eine Betriebsbewilligung für eine Abfallanlage sind mit den erforderlichen Gesuchsunterlagen der Gemeinde zur Weiterleitung an die Fachstelle einzureichen.
 2
 Die Fachstelle erteilt die Betriebsbewilligung, wenn aufgrund eines Konzeptes
 über die technischen und die organisatorischen Massnahmen beim Betrieb der Anlage die umweltgerechte Entsorgung der Abfälle sichergestellt ist und die gesetzlichen
@@ -529,7 +455,8 @@ Anzeigepflicht
 1
 Die Mitarbeiterinnen und Mitarbeiter der Fachstelle haben alle Verstösse gegen die
 Umweltschutz- und die Gewässerschutzgesetzgebung, von welchen sie bei ihrer
-amtlichen Tätigkeit Kenntnis erhalten, dem Amt für Umwelt zu melden. Die strafbaren Verstösse sind bei der Kantonspolizei anzuzeigen.
+amtlichen Tätigkeit Kenntnis erhalten, dem Amt für Natur und Umwelt zu melden.
+Die strafbaren Verstösse sind bei der Kantonspolizei anzuzeigen. *
 
 8. Schlussbestimmungen
 Art. 38
@@ -541,19 +468,22 @@ Solange der Kataster der belasteten Standorte noch nicht vorliegt, unterbreitet 
 kommunale Baubehörde der Fachstelle alle Baugesuche, die Standorte betreffen,
 welche ihr selbst oder dem Gemeindevorstand als belastet oder als wahrscheinlich
 belastet bekannt sind.
-2)
+1)
+
+10
 
 BR 815.200
-
-11
 
 820.110
 Art. 39
 2. Transportkostenausgleich
 1
-Der Kanton leistet die Beiträge zur Abgeltung besonders hoher Lasten für den
-Ferntransport der Siedlungsabfälle für das Jahr 2002 pro rata (ab In-Kraft-Treten der
-Verordnung).
+Die Abwicklung der Transportkostenausgleiche für das Jahr 2015 richtet sich nach
+dem bisherigen Recht. *
+Art. 39a *
+3. Altrechtliche Zusicherungen von Finanzausgleichsbeiträgen
+1
+Die Abwicklung der noch offenen Kantonsbeiträge im Sinne von Artikel 23 des Finanzausgleichsgesetzes (FAG) richtet sich nach dem bisherigen Recht.
 Art. 40
 In-Kraft-Treten
 1
@@ -564,10 +494,10 @@ in Kraft2).
 1)
 2)
 
-12
-
 BR 820.100
 Mit RB vom 13. August 2002 auf den 1. September 2002 in Kraft gesetzt.
+
+11
 
 820.110
 
@@ -586,6 +516,43 @@ Beschluss
 13.12.2011
 13.12.2011
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+
+12
 
 Inkrafttreten
 01.09.2002
@@ -601,6 +568,41 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -616,6 +618,41 @@ Art. 25 Abs. 1, a)
 Art. 25 Abs. 2
 Art. 26 Abs. 2
 Art. 28 Abs. 4
+Art. 15
+Art. 15 Abs. 1
+Art. 16 Abs. 2
+Art. 23
+Titel 5.1.
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 1, a)
+Art. 25 Abs. 1, b)
+Art. 25 Abs. 1, c)
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 1, a)
+Art. 26 Abs. 1, b)
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 27
+Art. 28
+Titel 5.2.
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 30
+Art. 37 Abs. 1
+Art. 39 Abs. 1
+Art. 39a
 
 Änderung
 Erstfassung
@@ -631,15 +668,82 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2006, 4301
 2006, 4301
 2006, 4301
 2006, 4302
--
-
-13
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 820.110
 
@@ -647,70 +751,245 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 2
+Art. 15
+Art. 15 Abs. 1
 Art. 15a
 Art. 15b
+Art. 16 Abs. 2
 Art. 17
+Art. 23
+Titel 5.1.
+Art. 24
 Art. 24 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 25
+Art. 25 Abs. 1
 Art. 25 Abs. 1, a)
+Art. 25 Abs. 1, a)
+Art. 25 Abs. 1, b)
+Art. 25 Abs. 1, c)
+Art. 25 Abs. 2
 Art. 25 Abs. 2
 Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 1, a)
+Art. 26 Abs. 1, b)
 Art. 26 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 27
+Art. 28
 Art. 28 Abs. 4
+Titel 5.2.
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 30
 Art. 32
 Art. 33 Abs. 3
-
-14
+Art. 37 Abs. 1
+Art. 39 Abs. 1
+Art. 39a
 
 Beschluss
 13.08.2002
 24.10.2006
+30.06.2015
+30.06.2015
 22.09.2009
 22.09.2009
+30.06.2015
 24.10.2006
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
 28.10.2008
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 24.10.2006
 24.10.2006
+30.06.2015
+30.06.2015
+30.06.2015
 
 Inkrafttreten
 01.09.2002
 01.01.2007
+01.01.2016
+01.01.2016
 01.10.2009
 01.10.2009
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
 totalrevidiert
 eingefügt
+geändert
+totalrevidiert
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 totalrevidiert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
+eingefügt
 
 AGS Fundstelle
 2006, 4301
+2015-021
+2015-021
+2015-021
 2006, 4301
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 2006, 4301
 2006, 4302
+2015-021
+2015-021
+2015-021
+
+13
 
 820.110-A1
 

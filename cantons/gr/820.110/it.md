@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.110"
 title: "Kantonale Umweltschutzverordnung"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/41351/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/185614/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza cantonale sulla protezione dell'ambiente
 (OCPAmb)
-del 13 agosto 2002 (stato 1 gennaio 2012)
+del 13 agosto 2002 (stato 1 gennaio 2016)
 
 emanata dal Governo il 13 agosto 2002
 visto l'art. 57 della legge d'introduzione alla legge federale sulla protezione
@@ -31,7 +31,7 @@ l'ambiente. *
 Art. 2
 Stipulazione di contratti
 1
-Il Governo, il Dipartimento e il Servizio sono autorizzati, nei loro settori di compe tenza, a stipulare contratti con privati e con enti di diritto pubblico con lo scopo di
+Il Governo, il Dipartimento e il Servizio sono autorizzati, nei loro settori di competenza, a stipulare contratti con privati e con enti di diritto pubblico con lo scopo di
 delegare compiti esecutivi.
 2
 Il Governo, il Dipartimento e il Servizio possono stipulare contratti di cooperazio ne con imprese o associazioni di categoria.
@@ -165,8 +165,8 @@ esaminati per la riscossione dei sussidi federali.
 Art. 11
 2. Impianti ferroviari
 1
-Il Dipartimento costruzioni, trasporti e foreste è competente per l'attuazione delle
-misure d'isolamento acustico presso edifici esistenti, in relazione al risanamento fo nico delle ferrovie. Esso può delegare totalmente o parzialmente le sue competenze
+Il Dipartimento infrastrutture, energia e mobilità è competente per l'attuazione delle
+misure d'isolamento acustico presso edifici esistenti, in relazione al risanamento fonico delle ferrovie. Esso può delegare totalmente o parzialmente le sue competenze
 ai servizi.
 Art. 12
 3. Altri impianti
@@ -193,15 +193,17 @@ RS 814.41
 Art. 14
 Manifestazioni con stimoli sonori e raggi laser
 1
-La delega al Servizio di determinati compiti nell'ambito dell'attuazione dell'ordinanza concernente la protezione del pubblico delle manifestazioni dagli effetti nocivi degli stimoli sonori e dei raggi laser avviene su richiesta dei comuni o se il rispetto delle prescrizioni non può essere garantito in altro modo.
+La delega al Servizio di determinati compiti nell'ambito dell'attuazione dell'ordinanza concernente la protezione del pubblico delle manifestazioni dagli effetti nocivi
+degli stimoli sonori e dei raggi laser avviene su richiesta dei comuni o se il rispetto
+delle prescrizioni non può essere garantito in altro modo.
 2
 Il Servizio fattura agli organizzatori i costi per controlli e particolari servizi. Ulteriori costi risultanti al Servizio devono di regola venire assunti dal comune.
 
 3. Sostanze pericolose per l'ambiente
 Art. 15
-Esecuzione dell'ordinanza sulle sostanze
+Esecuzione della legislazione federale sui prodotti chimici *
 1
-Il Governo regola in un decreto separato le competenze per l'esecuzione dell'ordi nanza sulle sostanze1) da parte delle autorità cantonali.
+Il Governo regola in un decreto separato le competenze per l'esecuzione della legislazione federale sui prodotti chimici da parte delle autorità cantonali. *
 
 4. Rifiuti
 Art. 15a *
@@ -225,14 +227,11 @@ andrà esposta la ragione dell'impossibilità di tale trasporto.
 Art. 16
 Rifiuti edili
 1
-Le indicazioni riguardo al tipo e alla quantità dei rifiuti prodotti durante l'esecuzio ne di un progetto, nonché riguardo al loro smaltimento (dichiarazione di smaltimen to, concetto di smaltimento) devono essere inoltrate su un modulo separato.
+Le indicazioni riguardo al tipo e alla quantità dei rifiuti prodotti durante l'esecuzione di un progetto, nonché riguardo al loro smaltimento (dichiarazione di smaltimen to, concetto di smaltimento) devono essere inoltrate su un modulo separato.
 2
 Domande di costruzione per progetti su fondi inquinati da rifiuti o sostanze nocive
-devono indicare nel concetto di smaltimento anche il deterioramento del terreno e
-del materiale di scavo, nonché il loro smaltimento previsto.
-1)
-
-RS 814.013
+devono indicare nel concetto di smaltimento anche il deterioramento del terreno o
+del materiale di scavo, nonché il loro smaltimento previsto. *
 
 5
 
@@ -309,31 +308,28 @@ ulteriori indicazioni, il comune respinge la domanda di costruzione per il compl
 3
 Il consenso del Servizio al rilascio della licenza edilizia avviene conformemente
 agli articoli 33 e 34.
-Art. 23
-Assunzione delle spese di risanamento
-1
-Se non è possibile determinare singole risp. singoli o tutte le risp. tutti i responsabili dell'inquinamento di un sito che di conseguenza necessita di risanamento o se questi sono insolventi, le spese scoperte, dedotto l'eventuale indennizzo della Confederazione, vengono assunte dal Cantone e dai comuni d'ubicazione del sito.
-2
-I comuni d'ubicazione del sito partecipano ai costi rimanenti, a seconda della loro
-capacità finanziaria:
-a)
-gruppo di capacità finanziaria 1:
-60 per cento
-b)
-gruppo di capacità finanziaria 2:
-50 per cento
-c)
-gruppo di capacità finanziaria 3:
-40 per cento
-d)
-gruppo di capacità finanziaria 4:
-30 per cento
-e)
-gruppo di capacità finanziaria 5:
-20 per cento
-3
-Il Cantone si assume le spese residue.
+Art. 23 *
 
+…
+
+5. Sussidi cantonali
+5.1. SUSSIDI AI TRASPORTI SU FERROVIA *
+Art. 24
+Sussidi per il trasporto su ferrovia di rifiuti urbani *
+1
+Il trasporto su ferrovia di rifiuti urbani all'interno del Cantone fino all'impianto di
+incenerimento di rifiuti urbani (IIRU) di Trimmis beneficia del versamento di sussidi, se i rifiuti urbani sono stati prodotti nel Cantone o se lo smaltimento nell'IIRU di
+Trimmis avviene con il consenso del Governo. *
+2
+Se insieme ai rifiuti urbani vengono trasportate quantità considerevoli di altri rifiuti, come ad esempio rifiuti edili o scarti di produzione del settore industriale e arti gianale, i sussidi possono essere ridotti. *
+Art. 25
+Documentazione *
+1
+I seguenti documenti devono essere inoltrati al Servizio entro la fine di marzo: *
+a) * elenco delle quantità dei rifiuti urbani trasportati su ferrovia all'IIRU Trimmis
+l'anno precedente;
+b) * elenco delle distanze percorse in conformità alla lettera a;
+c) * …
 1)
 
 RS 814.680
@@ -341,122 +337,61 @@ RS 814.680
 7
 
 820.110
-5. Sussidi cantonali
-5.1. COMPENSAZIONE DELLE SPESE DI TRASPORTO
-Art. 24
-Sussidi per il trasporto su lunga distanza dei rifiuti urbani
-1
-Sussidi per trasporti ferroviari su lunga distanza all'interno del Cantone fino a impianti di incenerimento vengono versati soltanto se i rifiuti urbani sono stati prodotti
-nell'area di raccolta dell'impianto o se lo smaltimento nel rispettivo impianto avviene
-con il consenso del Governo. *
 2
-Se, insieme ai rifiuti urbani combustibili, viene trasportata una considerevole quantità di altri rifiuti, come ad esempio rifiuti edili o scarti di produzione del settore artigianale e industriale, il Governo decide in merito ad una riduzione proporzionale dei
-sussidi.
-Art. 25
-Costi computabili
-1
-Sono computabili i seguenti costi per il trasporto su lunga distanza di rifiuti urbani
-combustibili (di seguito costi di trasporto ferroviario su lunga distanza):
-a) * trasporto ferroviario di rifiuti urbani dalle stazioni di carico Plaun Grond, Unterrealta, Cho d'Punt, Scuol, Davos e Arosa all'IIRU di Trimmis o a Landquart;
-b)
-trasporto stradale di rifiuti urbani dalle stazioni di carico fino alla stazione
-merci più vicina, se l'ulteriore trasporto avviene con la ferrovia;
-c)
-trasporto stradale di rifiuti urbani dalla stazione merci più vicina fino
-all'impianto di incenerimento, se il trasporto su lunga distanza è avvenuto con
-la ferrovia.
-2
-I costi di cui al capoverso 1 lettera a comprendono in particolare i costi per il trasporto ferroviario, le carrozze, i container, le tasse di smistamento e il trasporto di ritorno dei container vuoti. *
-3
-Il Dipartimento decide su richiesta in merito alla computabilità dei costi di traspor to ferroviario su lunga distanza da altre stazioni di carico. *
+
+Il Servizio può richiedere una ricapitolazione dei costi per i trasporti ferroviari. *
+…*
 4
-I costi per il carico e lo scarico dei rifiuti urbani nelle stazioni di carico e negli im pianti di incenerimento non sono computabili.
+…*
+3
+
 Art. 26
-Documenti
+Calcolo e versamento dei sussidi cantonali *
 1
-I consorzi regionali per la gestione dei rifiuti inoltrano al Servizio ogni anno entro
-il 31 marzo i seguenti documenti:
-a)
-l'elenco delle quantità di rifiuti prodotti nel territorio del consorzio nell'anno
-civile precedente, in particolare la quantità di rifiuti urbani smaltiti in uno degli impianti di incenerimento, nonché la quantità di rifiuti urbani trasportati
-dalla stazione di carico all'impianto di incenerimento;
+I fondi messi a disposizione dal Gran Consiglio nell'ambito del preventivo vengono
+ripartiti proporzionalmente alla quantità dei rifiuti urbani trasportati su ferrovia e alla
+distanza ponderata in base alla tariffa FR e versati ai consorzi per la gestione dei rifiuti o ai relativi enti responsabili. *
+a) * …
+b) * …
+2
+Entro la fine di novembre dell'anno civile in corso il Servizio versa ai consorzi o gli
+enti responsabili un acconto pari all'80 per cento dei sussidi presunti. *
+3
+Il Servizio versa i sussidi sulla base del conteggio finale entro la fine di giugno
+dell'anno civile successivo. *
+4
+Il sussidio cantonale ammonta al massimo a tre quarti dei costi effettivi dei trasporti su ferrovia di un consorzio o di un ente responsabile (inclusi i costi per il trasporto
+precedente e successivo a quello ferroviario). *
+Art. 27 *
+
+…
+
+Art. 28 *
+
+…
+
+5.2. SUSSIDI A PROGETTI INNOVATIVI *
+Art. 29
+Sussidi a progetti innovativi *
+1
+A progetti innovativi possono essere versati sussidi se è lecito attendersi che i progetti forniscano un contributo comprovabile di natura quantitativa o qualitativa per
+la salvaguardia delle risorse naturali e per la riduzione del carico ambientale. *
+2
+La salvaguardia delle risorse naturali comprende la gestione sostenibile di materie
+prime e derrate alimentari, inclusa l'acqua potabile, nonché la chiusura di cicli dei
+materiali. *
+3
+La riduzione del carico ambientale viene valutata tenendo conto degli effetti su acque, suolo, qualità dell'aria, rumori, vibrazioni e radiazioni nonché sulle modifiche
+del materiale genetico di organismi. *
+4
+Le domande devono essere indirizzate al Servizio. *
+Art. 30 *
 
 8
 
-820.110
-b)
-
-la ricapitolazione dei costi per i trasporti ferroviari su lunga distanza eseguiti
-nell'anno civile precedente conformemente all'articolo 25 capoverso 1.
-2
-Se un consorzio esegue trasporti di rifiuti su lunga distanza interamente o in parte
-su strada oppure se non inoltra la ricapitolazione dei costi, i costi presumibili per il
-trasporto ferroviario su lunga distanza vengono determinati sulla base delle offerte
-indicative della Ferrovia retica richieste dai singoli consorzi per la gestione dei rifiuti o dal Servizio. In caso di modifiche essenziali delle condizioni devono essere richieste nuove offerte indicative. *
-Art. 27
-
-Determinazione dei costi medi di trasporto ferroviario su lunga distanza
-1
-Il Servizio determina per ogni consorzio i costi di trasporto ferroviario su lunga di stanza, in franchi per tonnellata di rifiuti urbani. A tale scopo, i costi annui di tra sporto ferroviario su lunga distanza del consorzio (conformemente all'articolo 26 capoverso 1 lettera b e capoverso 2) vengono divisi per la quantità di rifiuti urbani
-smaltiti nel medesimo anno civile dal consorzio in un impianto di incenerimento.
-2
-Il Servizio determina la media dei costi di trasporto ferroviario su lunga distanza di
-tutti i consorzi cantonali per la gestione dei rifiuti. A tale scopo, la somma dei costi
-annui di trasporto ferroviario su lunga distanza di tutti i consorzi (conformemente
-all'articolo 26 capoverso 1 lettera b e capoverso 2) viene divisa per la quantità di rifiuti urbani smaltiti nel medesimo anno civile da tutti i consorzi in un impianto di incenerimento.
-Art. 28
-Calcolo e versamento dei sussidi cantonali
-1
-I sussidi cantonali a favore dei consorzi ammontano al 50 per cento della differenza
-tra i costi di trasporto ferroviario su lunga distanza di ogni consorzio conformemente
-all'articolo 27 capoverso 1 ed i costi medi di trasporto ferroviario su lunga distanza
-di tutti i consorzi conformemente all'articolo 27 capoverso 2.
-2
-Entro la fine di novembre dell'anno civile in corso il Cantone versa ad ogni consorzio avente diritto a sussidi una parte pari all'80 per cento dei sussidi presumibili.
-3
-Il Servizio versa i sussidi sulla base del conteggio finale entro la fine di giugno
-dell'anno civile successivo.
-4
-Qualora i sussidi cantonali presumibili superino i fondi messi a disposizione dal
-Gran Consiglio nell'ambito del preventivo o l'importo di 250 000 franchi, l'aliquota
-di sussidio per l'anno in corso secondo il capoverso 1 viene ridotta in modo corrispondente. *
-
-9
+…
 
 820.110
-5.2. SUSSIDI A RISANAMENTI DI SITI INQUINATI
-SOVVENZIONATI DALLA CONFEDERAZIONE
-Art. 29
-Diritto a sussidi, costi computabili
-1
-Il diritto a sussidi e la determinazione dei costi computabili per il risanamento di
-siti sovvenzionato dalla Confederazione, dove sono stati depositati principalmente di
-rifiuti urbani si conformano alle direttive della Confederazione.
-Art. 30
-
-Graduazione secondo capacità finanziaria, competenza e procedura
-di sovvenzione
-1
-I sussidi cantonali ai costi computabili per risanamenti sovvenzionati dalla Confe derazione vengono graduati come segue secondo la capacità finanziaria:
-a)
-gruppo di capacità finanziaria 1:
-8 per cento
-b)
-gruppo di capacità finanziaria 2:
-16 per cento
-c)
-gruppo di capacità finanziaria 3:
-24 per cento
-d)
-gruppo di capacità finanziaria 4:
-32 per cento
-e)
-gruppo di capacità finanziaria 5:
-40 per cento
-2
-La competenza e la procedura di sovvenzione si conformano agli articoli 16 – 20
-dell'ordinanza sui sussidi.
-
 6. Procedura: audizione, approvazione, autorizzazioni
 Art. 31
 
@@ -476,10 +411,6 @@ dell'esame del Dipartimento dell'economia pubblica e socialità (decisione EFZ),
 Servizio viene sentito nel quadro della procedura EFZ.
 2
 Il Dipartimento dell'economia pubblica e socialità trasmette al comune la valuta zione del Servizio insieme alla decisione EFZ.
-
-10
-
-820.110
 Art. 33
 
 Approvazione della licenza edilizia
@@ -504,7 +435,15 @@ opponenti. Se è inoltre necessaria una decisione EFZ, il Servizio trasmette la 
 2
 Il comune comunica la decisione del Servizio di regola contemporaneamente alla
 licenza edilizia.
+1)
+
+CSC 820.100
+
+9
+
+820.110
 3
+
 Se un progetto necessita, oltre dell'approvazione del Servizio, di un'autorizzazione
 sulla base della legislazione federale sulla protezione delle acque o sulla protezione
 dell'ambiente, l'approvazione può essere rilasciata con questa autorizzazione.
@@ -514,7 +453,7 @@ Autorizzazione di costruzione per discariche
 Le domande di autorizzazione di costruzione per una discarica devono essere inoltrate al comune unitamente alla documentazione necessaria.
 2
 La procedura per il rilascio dell'autorizzazione si orienta alle prescrizioni relative al
-rilascio di autorizzazioni in materia di diritto sulla protezione delle acque che si trovano in relazione ad una domanda di costruzione, conformemente all'ordinanza cantonale sulla protezione delle acque2).
+rilascio di autorizzazioni in materia di diritto sulla protezione delle acque che si trovano in relazione ad una domanda di costruzione, conformemente all'ordinanza cantonale sulla protezione delle acque1).
 Art. 36
 Autorizzazione d'esercizio per impianti di smaltimento dei rifiuti
 1
@@ -522,22 +461,15 @@ Le domande di autorizzazione d'esercizio per un impianto di smaltimento dei rifi
 devono essere inoltrate al comune insieme alla documentazione necessaria per l'inoltro al Servizio.
 2
 Il Servizio rilascia l'autorizzazione d'esercizio, se in base ad un concetto sulle misure tecniche e organizzative, l'esercizio dell'impianto assicura lo smaltimento ecologicamente compatibile dei rifiuti e se sono rispettate le prescrizioni legali.
-1)
-2)
 
-CSC 820.100
-CSC 815.200
-
-11
-
-820.110
 7. Giustizia penale
 Art. 37
 Obbligo di denuncia
 1
-Le collaboratrici ed i collaboratori del Servizio devono denunciare all'Ufficio per
-l'ambiente tutte le infrazioni alla legislazione sulla protezione dell'ambiente e sulla
-protezione delle acque di cui vengono a conoscenza nell'esercizio della loro funzione ufficiale. Le infrazioni punibili devono essere denunciate alla Polizia cantonale.
+Le collaboratrici e i collaboratori del Servizio devono denunciare all'Ufficio per la
+natura e l'ambiente tutte le infrazioni alla legislazione sulla protezione dell'ambiente
+e sulla protezione delle acque di cui vengono a conoscenza nell'esercizio della loro
+funzione ufficiale. Le infrazioni punibili devono essere denunciate alla Polizia cantonale. *
 
 8. Disposizioni finali
 Art. 38
@@ -548,24 +480,36 @@ Disposizioni transitorie
 Fino a quando non è disponibile il catasto dei siti inquinati, l'autorità edilizia comunale trasmette al Servizio tutte le domande di costruzione concernenti siti che ad
 essa stessa o alla Sovrastanza comunale sono noti come inquinati o probabilmente
 inquinati.
+
+1)
+
+10
+
+CSC 815.200
+
+820.110
 Art. 39
 2. Compensazione delle spese di trasporto
 1
-Il Cantone versa pro rata sussidi per compensare oneri particolarmente elevati per
-il trasporto di rifiuti urbani su lunga distanza per il 2002 (a partire dall'entrata in vi gore della presente ordinanza).
+Le spese di trasporto per il 2015 vengono trattate in conformità al diritto previgente. *
+Art. 39a *
+3. Garanzie di contributi di perequazione di diritto previgente
+1
+I contributi cantonali non ancora versati ai sensi dell'articolo 23 della legge sulla
+perequazione finanziaria (LPFC) vengono trattati in conformità al diritto previgente.
 Art. 40
 Entrata in vigore
 1
-La presente ordinanza entra in vigore 1) con la legge d'introduzione alle legge federale sulla protezione dell'ambiente (Legge cantonale sulla protezione dell'ambiente,
+La presente ordinanza entra in vigore1) con la legge d'introduzione alle legge federale sulla protezione dell'ambiente (Legge cantonale sulla protezione dell'ambiente,
 LCPAmb) del 2 dicembre 20012).
 
 1)
 2)
 
-12
-
 Posta in vigore il 1° set. 2002 con DG del 13 ago. 2002
 CSC 820.100
+
+11
 
 820.110
 
@@ -584,6 +528,43 @@ Decisione
 13.12.2011
 13.12.2011
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+
+12
 
 Entrata in vigore
 01.09.2002
@@ -599,6 +580,41 @@ Entrata in vigore
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -614,6 +630,41 @@ Art. 25 cpv. 1, a)
 Art. 25 cpv. 2
 Art. 26 cpv. 2
 Art. 28 cpv. 4
+Art. 15
+Art. 15 cpv. 1
+Art. 16 cpv. 2
+Art. 23
+Titolo 5.1.
+Art. 24
+Art. 24 cpv. 1
+Art. 24 cpv. 2
+Art. 25
+Art. 25 cpv. 1
+Art. 25 cpv. 1, a)
+Art. 25 cpv. 1, b)
+Art. 25 cpv. 1, c)
+Art. 25 cpv. 2
+Art. 25 cpv. 3
+Art. 25 cpv. 4
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 1, a)
+Art. 26 cpv. 1, b)
+Art. 26 cpv. 2
+Art. 26 cpv. 3
+Art. 26 cpv. 4
+Art. 27
+Art. 28
+Titolo 5.2.
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 29 cpv. 4
+Art. 30
+Art. 37 cpv. 1
+Art. 39 cpv. 1
+Art. 39a
 
 Cambiamento
 prima versione
@@ -629,15 +680,82 @@ modifica
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+modifica
+introduzione
+introduzione
+abrogazione
+abrogazione
+modifica
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2006, 4301
 2006, 4301
 2006, 4301
 2006, 4302
--
-
-13
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 
 820.110
 
@@ -645,70 +763,245 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 2
+Art. 15
+Art. 15 cpv. 1
 Art. 15a
 Art. 15b
+Art. 16 cpv. 2
 Art. 17
+Art. 23
+Titolo 5.1.
+Art. 24
 Art. 24 cpv. 1
+Art. 24 cpv. 1
+Art. 24 cpv. 2
+Art. 25
+Art. 25 cpv. 1
 Art. 25 cpv. 1, a)
+Art. 25 cpv. 1, a)
+Art. 25 cpv. 1, b)
+Art. 25 cpv. 1, c)
+Art. 25 cpv. 2
 Art. 25 cpv. 2
 Art. 25 cpv. 3
+Art. 25 cpv. 3
+Art. 25 cpv. 4
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 1, a)
+Art. 26 cpv. 1, b)
 Art. 26 cpv. 2
+Art. 26 cpv. 2
+Art. 26 cpv. 3
+Art. 26 cpv. 4
+Art. 27
+Art. 28
 Art. 28 cpv. 4
+Titolo 5.2.
+Art. 29
+Art. 29 cpv. 1
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 29 cpv. 4
+Art. 30
 Art. 32
 Art. 33 cpv. 3
-
-14
+Art. 37 cpv. 1
+Art. 39 cpv. 1
+Art. 39a
 
 Decisione
 13.08.2002
 24.10.2006
+30.06.2015
+30.06.2015
 22.09.2009
 22.09.2009
+30.06.2015
 24.10.2006
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
 28.10.2008
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 13.12.2011
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 24.10.2006
 24.10.2006
+30.06.2015
+30.06.2015
+30.06.2015
 
 Entrata in vigore
 01.09.2002
 01.01.2007
+01.01.2016
+01.01.2016
 01.10.2009
 01.10.2009
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+modifica titolo
+modifica
 revisione totale
 introduzione
+modifica
+revisione totale
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+abrogazione
 revisione totale
 modifica
 modifica
 modifica
-modifica
-modifica
-modifica
-revisione totale
-modifica
+introduzione
 
 Rimando AGS
 2006, 4301
+2015-021
+2015-021
+2015-021
 2006, 4301
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
+2015-021
 2006, 4301
 2006, 4302
+2015-021
+2015-021
+2015-021
+
+13
 
 820.110-A1
 
