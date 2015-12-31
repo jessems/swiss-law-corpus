@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.01.1"
 title: "RÈGLEMENT d'application de la loi fédérale du 7 octobre 1983 sur la protection de l'environnement"
 lang: "fr"
-version: "1994-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b7b7900d-1ff4-4bdd-9eb4-7e02c4707056/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/814.01.1?id=a75e382d-a422-4d72-8c16-20d415751e62"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19934"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement (LPE)[^1] et ses ordonnances d'exécution
 
-vu le préavis du Département de l'intérieur et de la santé publique et du Département des travaux publics, de l'aménagement et des transports
+vu le préavis du Département de l'intérieur et de la santé publique et du Département des travaux publics, de l'aménagement et des transports[^2]
 
 arrête
 
@@ -31,11 +31,11 @@ arrête
 
 <sup>1</sup> Le présent règlement régit l'exécution dans le Canton de Vaud du droit fédéral en matière de protection de l'environnement.
 
-###### Art. 2 Règles générales de compétence[^2]
+###### Art. 2 Règles générales de compétence[^3]
 
 <sup>1</sup> L'application de la législation sur la protection de l'environnement incombe aux autorités cantonales et communales dans le cadre des compétences qui leur sont attribuées par les lois et règlements en vigueur.
 
-<sup>2</sup> S'il y a lieu à autorisation spéciale au sens de la législation sur l'aménagement du territoire et les constructions[^3] , l'autorité compétente est le département désigné par cette législation. L'article 12, alinéa 2, du présent règlement est réservé.
+<sup>2</sup> S'il y a lieu à autorisation spéciale au sens de la législation sur l'aménagement du territoire et les constructions[^4] , l'autorité compétente est le département désigné par cette législation. L'article 12, alinéa 2, du présent règlement est réservé.
 
 <sup>3</sup> Le présent règlement attribue les compétences qui ne sont pas fixées par d'autres dispositions cantonales.
 
@@ -43,7 +43,7 @@ arrête
 
 <sup>1</sup> Avec l'accord du Conseil d'Etat, les départements compétents peuvent confier à des collectivités de droit public ou à des particuliers l'accomplissement de certaines tâches d'exécution, notamment en matière de contrôle et de surveillance.
 
-###### Art. 4 Commission de coordination[^4]
+###### Art. 4 Commission de coordination[^5]
 
 <sup>1</sup> Une commission interdépartementale constituée par le Conseil d'Etat (ci-après: la commission) assure la coordination des activités des différents services de l'administration cantonale dans le domaine de la protection de l'environnement, ainsi que l'application des tâches que lui confie le présent règlement.
 
@@ -65,7 +65,7 @@ arrête
 
 ###### Art. 7 Etude de l'impact sur l'environnement
 
-<sup>1</sup> Les modalités d'exécution de l'étude d'impact font l'objet d'un règlement particulier[^5] .
+<sup>1</sup> Les modalités d'exécution de l'étude d'impact font l'objet d'un règlement particulier[^6] .
 
 ###### Art. 8 Protection contre les catastrophes
 
@@ -89,7 +89,7 @@ arrête
 
 ###### Art. 10 Déclaration des émissions
 
-<sup>1</sup> Quiconque exploite ou entend construire une installation qui émet des polluants atmosphériques doit fournir une déclaration des émissions (art. 12 OPair)[^6] au Service de lutte contre les nuisances Pour les installations nouvelles ou modifiées, cette déclaration est jointe au dossier de la demande de permis de construire, d'autorisation ou de concession.
+<sup>1</sup> Quiconque exploite ou entend construire une installation qui émet des polluants atmosphériques doit fournir une déclaration des émissions (art. 12 OPair)[^7] au Service de lutte contre les nuisances Pour les installations nouvelles ou modifiées, cette déclaration est jointe au dossier de la demande de permis de construire, d'autorisation ou de concession.
 
 ###### Art. 11 Zones à bâtir
 
@@ -97,21 +97,21 @@ arrête
 
 <sup>2</sup> Les dispositions des plans indiquent les mesures à prendre pour assurer le respect des valeurs limites applicables.
 
-###### Art. 12 Degrés de sensibilité au bruit[^7]
+###### Art. 12 Degrés de sensibilité au bruit[^8]
 
-<sup>1</sup> Les degrés de sensibilité au bruit des zones d'affectation sont, sur préavis du Service de lutte contre les nuisances , attribués par l'autorité compétente pour adopter le plan ou fixés de cas en cas par l'autorité compétente pour autoriser le projet (art. 44, al. 2 et 3, OPB)[^8] .
+<sup>1</sup> Les degrés de sensibilité au bruit des zones d'affectation sont, sur préavis du Service de lutte contre les nuisances , attribués par l'autorité compétente pour adopter le plan ou fixés de cas en cas par l'autorité compétente pour autoriser le projet (art. 44, al. 2 et 3, OPB)[^9] .
 
-<sup>2</sup> Dans le cadre de la procédure de permis de construire au sens des articles 103 et suivants de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^9] , la détermination cas par cas des degrés de sensibilité au bruit incombe à la municipalité, même s'il y a lieu à autorisation spéciale.
+<sup>2</sup> Dans le cadre de la procédure de permis de construire au sens des articles 103 et suivants de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions[^10] , la détermination cas par cas des degrés de sensibilité au bruit incombe à la municipalité, même s'il y a lieu à autorisation spéciale.
 
 ###### Art. 13 Nouveaux bâtiments
 
 <sup>1</sup> L'isolation acoustique de nouveaux bâtiments est prescrite dans le cadre de la procédure d'octroi du permis de construire. La municipalité contrôle la présence des attestations y relatives dans le dossier d'enquête.
 
-<sup>2</sup> Lorsque les valeurs limites d'immission sont dépassées, la construction est soumise à l'autorisation du Service de lutte contre les nuisances (art. 31, al. 2, OPB[^8] ), qui prescrit au besoin les mesures appropriées (art. 32, al. 2, OPB).
+<sup>2</sup> Lorsque les valeurs limites d'immission sont dépassées, la construction est soumise à l'autorisation du Service de lutte contre les nuisances (art. 31, al. 2, OPB[^9] ), qui prescrit au besoin les mesures appropriées (art. 32, al. 2, OPB).
 
 ###### Art. 14 Plans des mesures
 
-<sup>1</sup> Le Service de lutte contre les nuisances élabore les plans des mesures (art. 31 Opair[^6] ).
+<sup>1</sup> Le Service de lutte contre les nuisances élabore les plans des mesures (art. 31 Opair[^7] ).
 
 <sup>2</sup> Il entend au préalable les municipalités des communes intéressées et les détenteurs d'installations stationnaires polluantes.
 
@@ -121,7 +121,7 @@ arrête
 
 ###### Art. 15 Programmes d'assainissement des routes
 
-<sup>1</sup> Le Service des routes et des autoroutes et le Service de lutte contre les nuisances élaborent conjointement les programmes d'assainissement des routes (art. 19 OPB[^8] ) en collaboration avec le Service de l'aménagement du territoire.
+<sup>1</sup> Le Service des routes et des autoroutes et le Service de lutte contre les nuisances élaborent conjointement les programmes d'assainissement des routes (art. 19 OPB[^9] ) en collaboration avec le Service de l'aménagement du territoire.
 
 <sup>2</sup> Ils entendent au préalable les municipalités des communes intéressées.
 
@@ -131,9 +131,9 @@ arrête
 
 <sup>1</sup> Le Service de lutte contre les nuisances est en outre l'autorité compétente en matière:
 
-- a. de limitation des émissions d'appareils et de machines mobiles (art. 4 OPB[^8] );
+- a. de limitation des émissions d'appareils et de machines mobiles (art. 4 OPB[^9] );
 - b. d'assainissement des installations existantes (art. 16 et 17 LPE[^1] );
-- c. de surveillance de l'état et de l'évolution de la pollution de l'air (art. 27 Opair[^6] );
+- c. de surveillance de l'état et de l'évolution de la pollution de l'air (art. 27 Opair[^7] );
 - d. de surveillance de certaines installations (art. 29 OPair);
 - e. de détermination obligatoire des immissions de bruit extérieur des installations fixes (art. 36 OPB);
 - f. de cadastres de bruit (art. 37 OPB);
@@ -154,15 +154,15 @@ arrête
 
 ###### Art. 19 Loi sur les déchets
 
-<sup>1</sup> La législation spéciale sur la collecte, le transport et le traitement des déchets[^10] est réservée.
+<sup>1</sup> La législation spéciale sur la collecte, le transport et le traitement des déchets[^11] est réservée.
 
 ## Chapitre IV Polluants du sol
 
-###### Art. 20 Réseau d'observation[^11]
+###### Art. 20 Réseau d'observation[^12]
 
 <sup>1</sup> La commission assure la coordination et l'échange d'informations avec le programme national d'observation des sols (réseau NABO).
 
-<sup>2</sup> Elle peut charger les services spécialisés de mettre en place des parcelles d'observation cantonales, en collaboration avec le Service de l'agriculture.
+<sup>2</sup> Elle peut charger les services spécialisés de mettre en place des parcelles d'observation cantonales, en collaboration avec le service en charge de l'agriculture .
 
 ###### Art. 21 Sols menacés
 
@@ -180,7 +180,7 @@ arrête
 
 <sup>1</sup> Dans le cadre de leurs missions de surveillance, d'enquête et de contrôle (art. 44, 45 et 46 LPE[^1] , 16, lettre h, et 22 du présent règlement), les services spécialisés ont libre accès aux installations publiques et privées et peuvent requérir la collaboration des services et entreprises concernés.
 
-###### Art. 24 …[^12]
+###### Art. 24 …[^13]
 
 ###### Art. 25 Abrogation
 
@@ -193,15 +193,15 @@ arrête
 <sup>2</sup> L'approbation par le Conseil fédéral des prescriptions d'exécution sur la protection contre les catastrophes, l'assainissement et l'isolation acoustique des immeubles est réservée (art. 37 LPE[^1] ).
 
 [^1]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
-[^2]: Historique: Modif. 3 du 23.12.1993 (Modification Al. 2; entrée en vigueur au 01.01.1994)
-[^3]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^4]: Historique: Modif. 1 du 25.04.1990 (Modification Al. 2,3; entrée en vigueur au 01.05.1990)
-[^5]: Règlement du 25.04.1990 d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement (BLV 814.03.1)
-[^6]: Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
-[^7]: Historique: Modif. 3 du 23.12.1993 (Introduction Al. 2; entrée en vigueur au 01.01.1994)
-[^8]: Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
-[^9]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[^10]: Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
-[^11]: Historique: Modif. 4 du 16.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016)
-[^12]: Historique: Modif. 2 du 21.06.1991 (Abrogation Art. 24; entrée en vigueur au 01.07.1991)
-[^13]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 3 du 23.12.1993 (Modification Al. 2; entrée en vigueur au 01.01.1994)
+[^4]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
+[^5]: Historique: Modif. 1 du 25.04.1990 (Modification Al. 2,3; entrée en vigueur au 01.05.1990)
+[^6]: Règlement du 25.04.1990 d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement (BLV 814.03.1)
+[^7]: Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
+[^8]: Historique: Modif. 3 du 23.12.1993 (Introduction Al. 2; entrée en vigueur au 01.01.1994)
+[^9]: Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
+[^10]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^11]: Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
+[^12]: Historique: Modif. 4 du 16.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016)
+[^13]: Historique: Modif. 2 du 21.06.1991 (Abrogation Art. 24; entrée en vigueur au 01.07.1991)
