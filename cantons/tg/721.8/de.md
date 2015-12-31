@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2806/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2807/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Wassernutzungsgesetz
 
-vom 25.08.1999 (Stand 01.08.2013)
+vom 25.08.1999 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -159,13 +159,15 @@ vom 25.08.1999 (Stand 01.08.2013)
 
 <sup>1</sup> Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder bewilligten Nutzungsdauer folgende Gebühren:
 
-- 1. Fr. –.20 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trink- oder Brauchwasser;
+- 1. \* Fr. –.60 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trink- oder Brauchwasser;
 - 2. Fr. –.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und mit 150 kW und Fr. –.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
-- 3. Fr. 2.50 bis Fr. 10.– pro m² der beanspruchten Bruttofläche für die räumliche Nutzung von Oberflächengewässern durch Bauten oder Anlagen.
+- 3. \* Fr. 3.50 bis Fr. 13.– pro m² der beanspruchten Bruttofläche für die räumliche Nutzung von Oberflächengewässern durch Bauten oder Anlagen;
+- 4. \* Fr. 3.– pro m² der beanspruchten Bruttofläche für Bootsstationierungen und zugehörige Anlagen der Gemeinde;
+- 5. \* Fr. 150.– pro Bojenplatz der Gemeinde.
 
 <sup>2</sup> Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.–.
 
-<sup>3</sup> Für Wassernutzungen zu öffentlichen Zwecken, insbesondere für die öffentliche Wasserversorgung und die Bootsstationierungsanlagen der Gemeinden, werden lediglich Verfahrensgebühren erhoben.
+<sup>3</sup> Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^9] geschützt sind, werden lediglich Verfahrensgebühren erhoben. \*
 
 # 3. Wasserversorgung
 
@@ -175,7 +177,7 @@ vom 25.08.1999 (Stand 01.08.2013)
 
 ###### § 19 Begriff
 
-<sup>1</sup> Wasserversorgungen im Sinne dieses Gesetzes sind alle Wasserversorgungen, die Erschliessungsanlagen gemäss Planungs- und Baugesetz[^9] erstellen oder betreiben und das Wasser gegen Beiträge und Gebühren abgeben.
+<sup>1</sup> Wasserversorgungen im Sinne dieses Gesetzes sind alle Wasserversorgungen, die Erschliessungsanlagen gemäss Planungs- und Baugesetz[^10] erstellen oder betreiben und das Wasser gegen Beiträge und Gebühren abgeben.
 
 ###### § 20 Aufgaben der Gemeinden
 
@@ -214,7 +216,7 @@ vom 25.08.1999 (Stand 01.08.2013)
 
 <sup>1</sup> Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die Träger der Wasserversorgungen Beiträge und Gebühren.
 
-<sup>2</sup> Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich nach den Bestimmungen des Planungs- und Baugesetzes[^10].
+<sup>2</sup> Die Erhebung von Erschliessungsbeiträgen und Anschlussgebühren richtet sich nach den Bestimmungen des Planungs- und Baugesetzes[^11].
 
 # 4. Räumliche Nutzung der Oberflächengewässer
 
@@ -287,13 +289,13 @@ vom 25.08.1999 (Stand 01.08.2013)
 
 <sup>1</sup> Konzessionen oder Bewilligungen, die vor Inkrafttreten dieses Gesetzes auf unbestimmte Dauer erteilt wurden, sind bis Ende 2010 befristet.
 
-###### § 33 ...[^11]
+###### § 33 ...[^12]
 
-###### § 34 ...[^12]
+###### § 34 ...[^13]
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
 
 ABl. 35/1999
 
@@ -304,6 +306,11 @@ ABl. 35/1999
 | Erlass | 25.08.1999 | 01.01.2000 | Erstfassung | ABl. 35/1999 |
 | § 1 Abs. 1, 4. | 27.03.2013 | 01.08.2013 | eingefügt | 14/2013 |
 | § 15 Abs. 2, 4. | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
+| § 17 Abs. 1, 1. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 17 Abs. 1, 3. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
+| § 17 Abs. 1, 4. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
+| § 17 Abs. 1, 5. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
+| § 17 Abs. 3 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 
 [^1]: 721.1
 [^2]: SR 721.80
@@ -313,8 +320,9 @@ ABl. 35/1999
 [^6]: SR 814.20
 [^7]: 721.1
 [^8]: SR 923.0
-[^9]: 700
+[^9]: 450.1
 [^10]: 700
-[^11]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
+[^11]: 700
 [^12]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
-[^13]: In Kraft gesetzt auf den 1. Januar 2000.
+[^13]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
+[^14]: In Kraft gesetzt auf den 1. Januar 2000.
