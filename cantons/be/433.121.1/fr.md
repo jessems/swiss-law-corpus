@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/131822/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/131836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les écoles moyennes (ODEM)
-du 27.05.2008 (état au 01.08.2015)
+du 27.05.2008 (état au 01.01.2016)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 88 de l’ordonnance du 7 novembre 2007 sur les écoles moyennes
@@ -61,9 +61,9 @@ RSB 433.121
 * Tableaux des modifications à la fin du document
 08-65
 
-2
-
 433.121.1
+
+2
 
 Art. 3
 Examens d’admission et examens finaux
@@ -84,9 +84,9 @@ le corps enseignant de l’école,
 dans les examens finaux, les autres personnes associées à
 l’enseignement de la discipline examinée et
 e * dans les examens finaux, les membres des commissions cantonales
-responsables de l’examen ou les personnes mandatées par eux, ainsi que
-les membres des commissions responsables de la reconnaissance au
-niveau suisse.
+responsables de l’examen ou les personnes mandatées par eux, ainsi
+que les membres des commissions responsables de la reconnaissance
+au niveau suisse.
 3
 Les candidats et les candidates ont le droit de consulter leurs travaux écrits
 pendant le délai de recours. Des copies des travaux peuvent être établies
@@ -140,14 +140,14 @@ Le candidat ou la candidate qui se présente à l’examen est considéré comme
 Art. 6
 Date d’admission et limites d’âge *
 1
-Les admissions aux formations en école moyenne ont lieu au début de l’année
-scolaire. Pour les admissions à des formations spécifiquement axées sur les
-besoins des adultes, les dispositions de l’article 38 sont réservées.
+Les admissions aux formations en école moyenne ont lieu au début de
+l’année scolaire. Pour les admissions à des formations spécifiquement axées
+sur les besoins des adultes, les dispositions de l’article 38 sont réservées.
 2
 
 L’autorisation d’admission accordée sur la base d’une procédure d’admission
-(recommandation ou examen) n’est valable que pour la prochaine date de
-passage possible. *
+(recommandation ou examen) ou en raison d’une solution passerelle au sens
+de l’article 32 n’est valable que pour la prochaine date de passage possible. *
 3
 
 Les admissions en cours d’année scolaire ne sont possibles que si l’élève doit
@@ -167,16 +167,20 @@ c
 qui n’ont pas encore 19 ans révolus au 1 er mai de l’année durant laquelle
 ils veulent entrer en 11e année.
 5
-Les candidats et les candidates qui, en raison de la limite d’âge, ne sont pas
-admis à la procédure d’admission pour la formation gymnasiale ordinaire
-peuvent déposer une demande d’admission dans l’année scolaire
-correspondante d’une formation gymnasiale spécifiquement axée sur les
-besoins des adultes. *
+En ce qui concerne l’admission aux formations des écoles de culture
+générale, il peut être dérogé aux dispositions de l’alinéa 4 pour de justes
+motifs. *
 a
 
-4
+6
+
+Sont en règle générale admis à la procédure d’admission pour les formations
+gymnasiales spécifiquement axées sur les besoins des adultes les candidats et
+les candidates qui sont âgés d’au moins 19 ans au début de la formation. *
 
 433.121.1
+
+4
 
 Art. 7
 Admission provisoire, période probatoire
@@ -293,24 +297,25 @@ La direction d’école peut autoriser un redoublement supplémentaire si un
 refus de promotion repose sur de justes motifs non liés à l’enseignement.
 3
 
-L’élève qui reçoit un bulletin insuffisant à la fin du 1 er semestre redoublé doit
+L’élève qui reçoit un bulletin insuffisant à la fin du 1er semestre redoublé doit
 abandonner la formation. Les articles 56 et 101 sont réservés.
 Art. 14
 Bulletin
 1
 L’élève reçoit un bulletin à la fin de chaque semestre.
 
-6
+433.121.1
 2
 
-433.121.1
+6
+
 Il contient
 
 a*
-b*
 
-les notes de bulletin comptant pour la promotion et pour la discipline sport,
-dans certaines disciplines, la mention éventuelle «évalué d’après les
+les notes de bulletin comptant pour la promotion et pour la discipline
+sport,
+b * dans certaines disciplines, la mention éventuelle «évalué d’après les
 objectifs d’apprentissage individuels»,
 c * les notes de bulletin ou l’attestation de la fréquentation d’autres cours
 obligatoires et disciplines facultatives,
@@ -365,7 +370,7 @@ Admissions des élèves de 8e ou de 9e année des écoles publiques
 du canton de Berne
 1 Procédure d’admission, inscription
 1
-Les admissions des élèves de 8 e ou de 9e année d’une école publique du
+Les admissions des élèves de 8e ou de 9e année d’une école publique du
 canton de Berne ont lieu sur la base d’une recommandation de l’établissement
 de scolarité obligatoire ou d’un examen.
 Art. 16
@@ -380,7 +385,8 @@ spécial, à remettre au plus tard début novembre.
 Les parents d’un ou d’une élève n’ayant pas pris part à la procédurede
 recommandation peuvent l’inscrire à l’examen d’admission directement auprès
 du gymnase compétent au moyen d’un formulaire spécial à remettre au plus
-tard à mi-février. La procédure ultérieure se déroule selon les articles 19 et 20. *
+tard à mi-février. La procédure ultérieure se déroule selon les articles 19 et
+20. *
 Art. 17
 2 Aptitude, évaluation et recommandation
 1
@@ -413,9 +419,9 @@ Si le maître ou la maîtresse de classe y est favorable, la direction de l’é
 dont l’élève est issu décide de l’admission à l’enseignement gymnasial de 9 e
 année à la fin du 1er semestre de 8e ou de 9e année.
 
-8
-
 433.121.1
+
+8
 
 2
 
@@ -454,9 +460,9 @@ des écoles publiques du canton de Berne ont lieu sous réserve de l’examen
 visé à l’article 19.
 2
 
-Les parents d’un ou d’une élève l’inscrivent pour l’examen d’admission auprès
-du gymnase compétent, au moyen d’un formulaire spécial à remettre jusqu’à
-mi-février.
+Les parents d’un ou d’une élève l’inscrivent pour l’examen d’admission
+auprès du gymnase compétent, au moyen d’un formulaire spécial à remettre
+jusqu’à mi-février.
 3
 
 …*
@@ -489,9 +495,9 @@ aux frais a été donnée.
 
 3
 
-L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et dans
-la mesure où des places sont vacantes. Les conventions scolaires régionales
-sont réservées.
+L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et
+dans la mesure où des places sont vacantes. Les conventions scolaires
+régionales sont réservées.
 
 2.1.3 Admissions au début de la formation gymnasiale et passages des
 élèves des «sections préparant aux écoles de maturité (section p)» au
@@ -499,7 +505,7 @@ début de la 10e année dans la partie francophone du canton
 Art. 24
 Evaluation et décisions d’orientation en 8e et 9e année scolaire
 1
-L’évaluation et les décisions d’orientation en 8e et en 9e année scolaire se
+L’évaluation et les décisions d’orientation en 8 e et en 9e année scolaire se
 fondent sur l’ordonnance de Direction du 7 mai 2002 concernant l’évaluation et
 les décisions d’orientation à l’école obligatoire (ODED) 1) et définissent pour les
 «sections préparant aux écoles de maturité (section p)» l’admission à la
@@ -540,9 +546,9 @@ son assiduité au travail et à l’apprentissage.
 Abrogée par OD du 14.5.2013 concernant l'évaluation et les décisions d'orientation à l'école
 obligatoire (ODED); RSB 432.213.11
 
-10
-
 433.121.1
+
+10
 
 Art. 27
 3 Passage sans examen, inscription à l’examen
@@ -590,15 +596,15 @@ obligatoires.
 Art. 29
 5 Dossier d’information
 1
-A la fin du 1er semestre de la 9e année, l’école obligatoire constitue, pour
-chaque élève inscrit, un dossier d’information à l’intention de la direction d’école
-du gymnase compétent.
+A la fin du 1 er semestre de la 9e année, l’école obligatoire constitue, pour
+chaque élève inscrit, un dossier d’information à l’intention de la direction
+d’école du gymnase compétent.
 2
 
-Ce dossier comporte le formulaire d’inscription, les rapports d’évaluation du 1 er
-semestre de 9e année et du 2e semestre de 8e année; pour les élèves inscrits à
-l’examen d’admission, il comporte en plus la recommandation de la direction
-d’école.
+Ce dossier comporte le formulaire d’inscription, les rapports d’évaluation du
+1er semestre de 9e année et du 2e semestre de 8e année; pour les élèves
+inscrits à l’examen d’admission, il comporte en plus la recommandation de la
+direction d’école.
 
 11
 
@@ -616,16 +622,17 @@ Il est possible de renoncer à l’examen
 a*
 
 si des motifs impérieux rendent un changement d’école nécessaire,
-comme un changement de domicile ou si les conditions de la fréquentation
-d’une filière soutenant des talents particuliers ne sont plus réunies, et
+comme un changement de domicile ou si les conditions de la
+fréquentation d’une filière soutenant des talents particuliers ne sont plus
+réunies, et
 b * si l’élève peut être admis dans un gymnase dont le certificat de maturité
 est reconnu sur le plan suisse ou dans une école moyenne étrangère
 préparant à des études universitaires, qu’il la fréquente déjà et pourrait
 continuer à la fréquenter.
 3
 Si l’élève admis sans examen est issu d’un gymnase dont le certificat de
-maturité est reconnu sur le plan suisse, la décision de promotion de l’école dont
-l’élève est issu est reprise.
+maturité est reconnu sur le plan suisse, la décision de promotion de l’école
+dont l’élève est issu est reprise.
 4
 
 Les élèves s’inscrivent pour l’examen d’admission visé à l’article 31 auprès du
@@ -660,9 +667,9 @@ Conférence suisse des directeurs cantonaux de l’instruction publique (CDIP).
 
 …*
 
-12
-
 433.121.1
+
+12
 
 4
 
@@ -698,8 +705,8 @@ bilingue ont lieu au début de la 10e année.
 2
 
 Sont admis les élèves qui remplissent les conditions d’admission pour la
-formation gymnasiale ordinaire ou les conditions de promotion correspondantes
-s’il s’agit d’élèves issus de la formation gymnasiale ordinaire.
+formation gymnasiale ordinaire ou les conditions de promotion
+correspondantes s’il s’agit d’élèves issus de la formation gymnasiale ordinaire.
 Art. 35
 
 Admission et passage à des formations qui soutiennent des
@@ -710,8 +717,8 @@ particuliers ont lieu au début de la 10e année.
 2
 
 Sont admis les élèves qui remplissent les conditions d’admission pour la
-formation gymnasiale ordinaire ou les conditions de promotion correspondantes
-s’il s’agit d’élèves issus de la formation gymnasiale ordinaire.
+formation gymnasiale ordinaire ou les conditions de promotion
+correspondantes s’il s’agit d’élèves issus de la formation gymnasiale ordinaire.
 3
 
 En plus des conditions d’admission à la formation gymnasiale ordinaire, les
@@ -731,12 +738,12 @@ b*
 
 pour les admissions et le passage dans le domaine de vocation Arts
 visuels, un résultat positif de la sélection en fonction des aptitudes qui a
-lieu avec le concours d’experts ou d’expertes de la section correspondante
-d’une haute école;
-c * pour les admissions et le passage dans le domaine de vocation Sport, une
-attestation que l’élève a le potentiel pour mener une carrière nationale et
-une évaluation positive sur les chances d’une bonne compatibilité entre
-école et entraînement.
+lieu avec le concours d’experts ou d’expertes de la section
+correspondante d’une haute école;
+c * pour les admissions et le passage dans le domaine de vocation Sport,
+une attestation que l’élève a le potentiel pour mener une carrière
+nationale et une évaluation positive sur les chances d’une bonne
+compatibilité entre école et entraînement.
 4
 …*
 Art. 36
@@ -745,8 +752,8 @@ Elèves possédant des talents particuliers dans les formations
 ordinaires
 1
 Les dispositions de l’article 35 sont applicables par analogie à
-l’encouragement spécial de talents particuliers dans les formations gymnasiales
-ordinaires.
+l’encouragement spécial de talents particuliers dans les formations
+gymnasiales ordinaires.
 2
 
 Des solutions spéciales sont possibles dès le début de l’enseignement
@@ -781,9 +788,9 @@ besoins des adultes
 Les admissions peuvent avoir lieu en début de semestre, du 1 er au 4e
 semestre.
 
-14
-
 433.121.1
+
+14
 
 2
 
@@ -809,9 +816,9 @@ Art. 40
 Notes de bulletin déterminantes pour la promotion
 1
 Sont déterminantes pour la promotion dans l’enseignement gymnasial en 9 e
-année dans la partie germanophone du canton ainsi que dès la 10 e année dans
-les deux parties du canton, selon la grille horaire les notes de bulletin acquises
-dans les disciplines suivantes:
+année dans la partie germanophone du canton ainsi que dès la 10 e année
+dans les deux parties du canton, selon la grille horaire les notes de bulletin
+acquises dans les disciplines suivantes:
 a
 la langue première,
 b
@@ -864,13 +871,13 @@ Notes de bulletin, remarques dans le bulletin
 1
 La note de bulletin constitue une évaluation globale des résultats obtenus sur
 toute la période couverte par le bulletin. Le dernier bulletin d’une formation
-gymnasiale évalue les résultats dans les disciplines comptant pour la promotion
-sur l’ensemble de la dernière année de formation.
+gymnasiale évalue les résultats dans les disciplines comptant pour la
+promotion sur l’ensemble de la dernière année de formation.
 2
 
 La note pour le travail de maturité prend en compte la démarche suivie, le
-texte rédigé et sa présentation. Si le travail de maturité ne peut pas être évalué,
-l’article 2, alinéa 2 est applicable.
+texte rédigé et sa présentation. Si le travail de maturité ne peut pas être
+évalué, l’article 2, alinéa 2 est applicable.
 3
 
 La note du bulletin dans les disciplines qui comportent plusieurs branches se
@@ -908,11 +915,11 @@ si le double de la somme de tous les écarts vers le bas par rapport à la
 note 4 dépasse d’un point au maximum la somme simple de tous les
 écarts vers le haut par rapport à cette même note, et
 
-16
+433.121.1
 b
 3
 
-433.121.1
+16
 
 si quatre notes au plus sont inférieures à 4.
 Sinon, ils sont exclus.
@@ -986,11 +993,11 @@ Art. 48
 Domaine de vocation Sport
 1
 Les résultats ou les progrès dans la discipline sportive concernée sont
-évalués chaque année selon les normes de l’association sportive. Ils sont notés
-et établis lors de réunions de bilan par les responsables de l’entraînement,
-d’entente avec les responsables de l’école. Les réunions de bilan servent en
-particulier à établir les chances de succès de l’élève dans la poursuite d’une
-carrière sportive.
+évalués chaque année selon les normes de l’association sportive. Ils sont
+notés et établis lors de réunions de bilan par les responsables de
+l’entraînement, d’entente avec les responsables de l’école. Les réunions de
+bilan servent en particulier à établir les chances de succès de l’élève dans la
+poursuite d’une carrière sportive.
 2
 
 L’élève est promu pour la formation particulière si les résultats et les progrès
@@ -1006,8 +1013,8 @@ spécifique est en règle générale conservée.
 
 Si les conditions de promotion de la formation gymnasiale ordinaire ne sont
 pas remplies, le redoublement d’une année de formation est possible, par
-application analogique de l’article 13. La direction d’école décide de l’affectation
-dans la formation ordinaire.
+application analogique de l’article 13. La direction d’école décide de
+l’affectation dans la formation ordinaire.
 3
 
 Si seules les conditions de promotion du domaine de vocation particulier ne
@@ -1020,9 +1027,9 @@ particulière si le refus de promotion repose sur de justes motifs étrangers à
 l’enseignement comme une longue maladie ou des circonstances personnelles
 particulières.
 
-18
-
 433.121.1
+
+18
 
 Art. 50
 Promotion de talents particuliers dans des formations ordinaires
@@ -1083,8 +1090,8 @@ d’école.
 Art. 54
 Inscription
 1
-Les candidats et candidates s’inscrivent jusqu’à fin mars auprès de la direction
-d’école et s’acquittent en même temps des taxes d’examen.
+Les candidats et candidates s’inscrivent jusqu’à fin mars auprès de la
+direction d’école et s’acquittent en même temps des taxes d’examen.
 2
 
 L’inscription peut être retirée jusqu’à 14 jours avant le début des examens. La
@@ -1100,7 +1107,8 @@ Répétition de l’examen
 1
 Les candidats et les candidates n’ayant pas réussi l’examen la première fois
 ont le droit de répéter la dernière année scolaire dans leur école ou dans une
-autre.
+autre. Le passage à une filière de formation spécifiquement axée sur les
+besoins des adultes n’est possible que pour de justes motifs. *
 2
 
 Ils peuvent être admis à se représenter à l’examen à condition
@@ -1109,9 +1117,9 @@ a
 b
 
 qu’ils aient répété la dernière année scolaire dans l’école en question et
-que, selon les directives de la direction d’école, ils aient rédigé et présenté
-un nouveau travail de maturité ou aient étoffé de manière substantielle le
-premier travail et l’ont à nouveau présenté.
+que, selon les directives de la direction d’école, ils aient rédigé et
+présenté un nouveau travail de maturité ou aient étoffé de manière
+substantielle le premier travail et l’ont à nouveau présenté.
 3
 Toute personne ayant échoué deux fois à l’examen de maturité reconnu sur le
 plan suisse perd le droit de se représenter à un autre examen de maturité
@@ -1131,14 +1139,13 @@ logiquement et de penser d’une manière intuitive, analogique et contextuelle 
 d’autre part, s’il ou elle a acquis des connaissances, capacités et aptitudes
 fondamentales. L’examen prendra en compte la clarté de l’expression du
 candidat ou de la candidate.
-
 1)
 
 RSB 439.181.1
 
-20
-
 433.121.1
+
+20
 
 3
 
@@ -1166,8 +1173,13 @@ Les disciplines d’examen ainsi que le type d’examen et la durée des épreuv
 figurent à l’annexe 8.
 2
 
-Dans la cinquième discipline d’examen, le choix entre l’option complémentaire
-et la troisième langue est effectué par l’élève.
+Dans la cinquième discipline d’examen, le choix
+complémentaire et la troisième langue est effectué par l’élève.
+
+entre
+
+l’option
+
 Art. 60
 Formations à vocation particulière
 1
@@ -1176,9 +1188,9 @@ d’immersion sont examinées dans la langue d’immersion.
 2
 
 Dans les formations soutenant des talents particuliers, l’examen de maturité
-est divisé en deux examens partiels. Le premier a lieu une année avant la fin de
-la formation et concerne les disciplines dont l’enseignement est terminé selon la
-grille horaire.
+est divisé en deux examens partiels. Le premier a lieu une année avant la fin
+de la formation et concerne les disciplines dont l’enseignement est terminé
+selon la grille horaire.
 3
 
 Si le soutien des talents particuliers a lieu dans une formation ordinaire,
@@ -1251,17 +1263,17 @@ voie de décision avant le début des examens.
 La note d’examen est la moyenne arithmétique non arrondie des notes de
 l’épreuve écrite et de l’épreuve orale d’une discipline.
 
-22
-
 433.121.1
+
+22
 
 Art. 65
 Notes de maturité
 1
 Dans les cinq disciplines d’examen, la note de maturité correspond à la
-moyenne arithmétique arrondie au point ou au demi-point de la note de contrôle
-continu et de la note d’examen. Les notes X,25 et X,75 sont arrondies vers le
-haut.
+moyenne arithmétique arrondie au point ou au demi-point de la note de
+contrôle continu et de la note d’examen. Les notes X,25 et X,75 sont arrondies
+vers le haut.
 2
 
 La note de maturité pour le travail de maturité est la note du bulletin du 1 er
@@ -1326,8 +1338,8 @@ réglementation spéciale est appliquée conformément à l’article 63, aliné
 lettre a. *
 6
 
-Les certificats de maturité égarés sont remplacés par un duplicata signé par le
-chef de la section des écoles moyennes. *
+Les certificats de maturité égarés sont remplacés par un duplicata signé par
+le chef de la section des écoles moyennes. *
 Art. 69 *
 
 …
@@ -1338,8 +1350,8 @@ Art. 69 *
 Art. 70
 1
 Les admissions à des formations en école de culture générale qui conduisent
-au certificat d’école de culture générale peuvent avoir lieu au début de la 10 e ou
-de la 11e année. L’article 6, alinéa 2 est réservé.
+au certificat d’école de culture générale peuvent avoir lieu au début de la 10 e
+ou de la 11e année. L’article 6, alinéa 2 est réservé.
 
 3.1.2 Admissions au début de la 10e année dans la partie
 germanophone du canton
@@ -1352,9 +1364,9 @@ Art. 71
 
 2
 
-Les élèves d’une école privée ne peuvent être admis sur recommandation que
-si, au moment de la recommandation, ils ont déjà accompli trois semestres au
-moins dans l’école en question. Si tel n’est pas le cas, ils doivent passer un
+Les élèves d’une école privée ne peuvent être admis sur recommandation
+que si, au moment de la recommandation, ils ont déjà accompli trois semestres
+au moins dans l’école en question. Si tel n’est pas le cas, ils doivent passer un
 examen. *
 3
 
@@ -1362,9 +1374,9 @@ Les parents d’un ou d’une élève désirant suivre l’enseignement en écol
 culture générale l’inscrivent auprès de la direction de l’école au moyen d’un
 formulaire spécial à remettre jusqu’à début décembre.
 
-24
-
 433.121.1
+
+24
 
 Art. 72
 2 Aptitudes, évaluation et recommandation
@@ -1398,8 +1410,8 @@ Art. 73
 3 Décision de recommandation sur la base de l’évaluation
 1
 La direction de l’école dont l’élève est issu prend la décision de
-recommandation, sur proposition du maître ou de la maîtresse de classe à la fin
-du 1er semestre de 9e année, et la notifie aux parents.
+recommandation, sur proposition du maître ou de la maîtresse de classe à la
+fin du 1er semestre de 9e année, et la notifie aux parents.
 2
 
 Si la direction d’école n’émet pas de recommandation pour une admission
@@ -1449,9 +1461,9 @@ année l’âge de référence ont lieu sur examen, réalisé conformément à l
 74.
 2
 
-Les candidats et les candidates s’inscrivent pour l’examen d’admission auprès
-de l’école de culture générale compétente au moyen d’un formulaire spécial à
-remettre au plus tard à mi-février.
+Les candidats et les candidates s’inscrivent pour l’examen d’admission
+auprès de l’école de culture générale compétente au moyen d’un formulaire
+spécial à remettre au plus tard à mi-février.
 Art. 78
 2 Admissions d’élèves d’autres cantons
 1
@@ -1464,16 +1476,16 @@ Seuls peuvent s’inscrire les élèves pour lesquels une garantie de participat
 aux frais a été donnée.
 3
 
-L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et dans
-la mesure où des places sont vacantes. Les conventions scolaires régionales
-sont réservées.
+L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et
+dans la mesure où des places sont vacantes. Les conventions scolaires
+régionales sont réservées.
 
 3.1.3 Admissions au début de la 10e année dans la partie francophone
 du canton
 Admissions d’élèves de 9e année
 1 Procédure d’admission, inscription
 1
-Les admissions d’élèves de 9 e année ont lieu sur la base de l’évaluation de
+Les admissions d’élèves de 9e année ont lieu sur la base de l’évaluation de
 l’école dont ils sont issus ou d’un examen.
 Art. 79
 
@@ -1483,9 +1495,9 @@ Les parents d’un ou d’une élève désirant suivre l’enseignement en écol
 culture générale l’inscrivent auprès de la direction de son école au moyen d’un
 formulaire spécial à remettre jusqu’à fin janvier.
 
-26
-
 433.121.1
+
+26
 
 Art. 80
 2 Evaluation
@@ -1494,8 +1506,8 @@ L’évaluation a lieu au niveau de l’école secondaire en français, allemand
 mathématiques.
 2
 
-Les élèves sont admis sur la base de l’évaluation s’ils ont obtenu à la fin du 1 er
-semestre de la 9e année le nombre de points suivants dans le rapport
+Les élèves sont admis sur la base de l’évaluation s’ils ont obtenu à la fin du
+1er semestre de la 9e année le nombre de points suivants dans le rapport
 d’évaluation, sans aucune note insuffisante dans les disciplines
 correspondantes:
 a
@@ -1576,9 +1588,9 @@ est subordonnée à une recommandation correspondante de l’école fréquentée
 précédemment ou à un résultat d’examen correspondant.
 2
 
-L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et dans
-la mesure où des places sont vacantes. Les conventions scolaires régionales
-sont réservées.
+L’admission a lieu à titre provisoire conformément à l’article 7, alinéa 1 et
+dans la mesure où des places sont vacantes. Les conventions scolaires
+régionales sont réservées.
 
 3.1.4 Admissions au début de la 11e année
 Art. 87
@@ -1593,19 +1605,21 @@ Les candidats et candidates sont admis sur la base d’un examen. Les articles
 3
 
 a
+
 b
 
 Il est possible de renoncer à l’examen *
 si des motifs impérieux rendent un changement d’école nécessaire,
-comme un changement de domicile ou si les conditions de la fréquentation
-d’une filière soutenant des talents particuliers ne sont plus réunies, et
+comme un changement de domicile ou si les conditions de la
+fréquentation d’une filière soutenant des talents particuliers ne sont plus
+réunies, et
 si l’élève peut être admis, pour l’année scolaire correspondante, dans une
 école de culture générale dont le certificat est reconnu sur le plan suisse,
 qu’il la fréquente déjà et pourrait continuer à la fréquenter.
 
-28
-
 433.121.1
+
+28
 
 3.1.5 Admissions d’élèves possédant des talents particuliers dans les
 formations ordinaires en école de culture générale
@@ -1620,8 +1634,8 @@ Art. 89
 Inscription et admission
 1
 Les candidats et les candidates s’inscrivent jusqu’à fin avril auprès de leur
-école de culture générale. La direction de l’école de culture générale peut, dans
-des cas motivés, autoriser une modification de ce délai. *
+école de culture générale. La direction de l’école de culture générale peut,
+dans des cas motivés, autoriser une modification de ce délai. *
 2
 
 L’admission dans le module de maturité spécialisée Santé ou Travail social se
@@ -1675,10 +1689,10 @@ c
 l’admission a lieu au plus tard un an après l’obtention du certificat d’école
 de culture générale.
 5
-L’admission dans le module de maturité spécialisé d’un domaine professionnel
-pour lequel l’élève n’a pas de certificat d’école de culture générale est possible
-à condition que les éléments de formation manquants soient compensés
-conformément au plan d’études. *
+L’admission dans le module de maturité spécialisé d’un domaine
+professionnel pour lequel l’élève n’a pas de certificat d’école de culture
+générale est possible à condition que les éléments de formation manquants
+soient compensés conformément au plan d’études. *
 6
 
 Des dérogations aux dispositions de l’alinéa 2, lettre c et de l’alinéa 3, lettre c
@@ -1700,8 +1714,8 @@ des stages de durée analogue effectués pendant la première année d’une
 formation tertiaire.
 2
 Dans le domaine professionnel Travail social, le stage doit garantir un contact
-direct avec les personnes nécessitant une prise en charge et durer au moins 12
-semaines.
+direct avec les personnes nécessitant une prise en charge et durer au moins
+12 semaines.
 3
 
 Dans les autres domaines professionnels, le stage correspond au moins aux
@@ -1712,9 +1726,9 @@ CDIP.
 La direction de l’école de culture générale décide de la reconnaissance du
 stage.
 
-30
-
 433.121.1
+
+30
 
 3.2 Promotions
 3.2.1 Promotions dans les formations conduisant au certificat d’école de
@@ -1723,8 +1737,8 @@ Art. 91
 Notes de bulletin déterminantes pour la promotion
 1
 Les notes de bulletin des trois années de formation déterminantes pour la
-promotion sont selon la grille horaire les notes dans les disciplines ou domaines
-d’études suivants:
+promotion sont selon la grille horaire les notes dans les disciplines ou
+domaines d’études suivants:
 a
 b
 c
@@ -1804,8 +1818,8 @@ ordinaire est régie par les articles 46 à 49.
 
 Dans la formation ordinaire, les notes de bulletin comptant pour la promotion
 selon la grille horaire n’ont pas besoin d’être mises chaque semestre si les
-études durent plus de trois années scolaires pour encourager le développement
-de talents particuliers.
+études durent plus de trois années scolaires pour encourager le
+développement de talents particuliers.
 3
 
 Les dispositions détaillées relatives à la promotion doivent être préalablement
@@ -1814,8 +1828,8 @@ d’école.
 4
 
 Dans la partie francophone du canton, la note du domaine professionnel peut
-être remplacée par la note de l’enseignement dans le domaine de vocation pour
-les élèves possédant des talents particuliers.
+être remplacée par la note de l’enseignement dans le domaine de vocation
+pour les élèves possédant des talents particuliers.
 
 3.2.2 Appréciation dans le module de maturité spécialisée Santé et
 Travail social *
@@ -1830,9 +1844,9 @@ d’une note. *
 En dérogation à l’article 2, alinéa 1, le stage est évalué par une note entière
 ou sur la base du barème appliqué par l’entreprise de stage. *
 
-32
-
 433.121.1
+
+32
 
 Art. 96
 Stage
@@ -1884,9 +1898,9 @@ L’appréciation est effectuée par la personne responsable au sein de l’ECG 
 un expert ou une experte de la CCECG. *
 6
 
-Si le travail de maturité spécialisée d’un élève est jugé insuffisant, celui-ci peut
-l’améliorer dans les quatre semaines suivant l’évaluation. La note attribuée à la
-version améliorée ne peut pas être supérieure à 4.
+Si le travail de maturité spécialisée d’un élève est jugé insuffisant, celui-ci
+peut l’améliorer dans les quatre semaines suivant l’évaluation. La note
+attribuée à la version améliorée ne peut pas être supérieure à 4.
 7
 8
 
@@ -1907,8 +1921,8 @@ spécialisée et sa soutenance orale font chacun l’objet d’une évaluation.
 2
 
 La note générale du travail de maturité spécialisée se calcule sur la base de
-l’évaluation du travail écrit et de la soutenance orale, la partie écrite valant deux
-tiers de la note et la partie orale un tiers.
+l’évaluation du travail écrit et de la soutenance orale, la partie écrite valant
+deux tiers de la note et la partie orale un tiers.
 3
 
 Au surplus, l’article 97, alinéas 2 à 4, 6 et 8 est applicable.
@@ -1948,9 +1962,9 @@ pour les élèves handicapés, au sens de l’article 132 et
 pour les élèves possédant des talents particuliers, par application
 analogique de l’article 60, alinéas 2 et 3 ainsi que de l’article 94, alinéa 4.
 
-34
-
 433.121.1
+
+34
 
 2
 
@@ -2029,9 +2043,9 @@ a
 b
 
 qu’ils aient répété la dernière année scolaire dans l’école en question et
-que, selon les directives de la direction d’école, ils aient rédigé et présenté
-un nouveau travail personnel ou aient étoffé de manière substantielle le
-premier travail et l’ont à nouveau présenté.
+que, selon les directives de la direction d’école, ils aient rédigé et
+présenté un nouveau travail personnel ou aient étoffé de manière
+substantielle le premier travail et l’ont à nouveau présenté.
 3
 Toute personne ayant échoué deux fois à l’examen final du certificat d’école
 de culture générale reconnu sur le plan suisse perd le droit de se représenter à
@@ -2041,8 +2055,8 @@ Etendue de l’examen
 1
 L’examen doit déterminer si les candidats et les candidates sont suffisamment
 préparés aux écoles supérieures dans le ou les domaines professionnels
-choisis et s’ils ont acquis la maturité nécessaire à l’entrée dans une haute école
-spécialisée du point de vue de leur culture générale.
+choisis et s’ils ont acquis la maturité nécessaire à l’entrée dans une haute
+école spécialisée du point de vue de leur culture générale.
 2
 
 Il vérifie d’une part si le candidat ou la candidate est capable de raisonner
@@ -2073,9 +2087,9 @@ b
 la première langue nationale (français ou allemand),
 la deuxième langue nationale (allemand ou français),
 
-36
-
 433.121.1
+
+36
 
 c
 la troisième langue (anglais),
@@ -2198,9 +2212,9 @@ trois notes au plus sont inférieures à 4, et
 la somme de tous les écarts vers le bas par rapport à la note 4 n’est pas
 supérieure à 2.
 
-38
-
 433.121.1
+
+38
 
 Art. 112
 Constatation des résultats
@@ -2311,9 +2325,9 @@ Art. 121a * Inscription
 L’inscription à l’examen de maturité spécialisée orientation Pédagogie a lieu
 au plus tard le 31 janvier.
 
-40
-
 433.121.1
+
+40
 
 Art. 121b * Admission
 1
@@ -2326,8 +2340,8 @@ le stage préparatoire de six semaines dans le domaine pédagogique a été
 effectué;
 b
 le cours intensif dans la discipline artistique a été suivi, la note attribuée
-pour ce cours ne figurant pas dans le certificat d’école de culture générale,
-et
+pour ce cours ne figurant pas dans le certificat d’école de culture
+générale, et
 c
 la note générale obtenue pour le travail de maturité spécialisée est au
 moins suffisante.
@@ -2419,27 +2433,24 @@ Condition d’admission
 1
 Seuls les titulaires de certificats de maturité professionnelle sont admis aux
 cours préparatoires à l’examen complémentaire.
+Art. 123
+Inscription, taxe d’inscription *
+1
+Les candidats et les candidates aux formations cantonales s’inscrivent auprès
+de la direction d’école au moyen d’un formulaire spécial à remettre au plus tard
+à mi-mars. Ils s’acquittent dans le même temps de la taxe d’inscription. *
+
+433.121.1
+2
 
 42
 
-433.121.1
+…*
 
-Art. 123
-Inscription, écolage
-1
-Les candidats et candidates aux formations cantonales s’inscrivent auprès de
-la direction d’école au moyen d’un formulaire spécial à remettre jusqu’à fin
-mars. Ils s’acquittent, en même temps que l’inscription, des premiers 100 francs
-de l’écolage pour le premier semestre.
-2
-
-Le solde de l’écolage pour le 1er semestre est dû jusqu’à mi-mai et l’écolage
-pour le 2e semestre jusqu’à fin décembre.
 3
 
-Si l’inscription est retirée après le délai de paiement, l’écolage n’est pas
-remboursé, sauf dans les cas où l’élève inscrit a échoué à l’examen du certificat
-de maturité professionnelle. *
+Est inscrit à titre définitif quiconque a confirmé son inscription par écrit au plus
+tard à mi-mai. *
 Art. 123a * Plan d’études
 1
 L’enseignement des cours préparatoires à l’examen complémentaire est régi
@@ -2456,14 +2467,10 @@ a
 b
 
 ont suivi régulièrement les cours et
-ont terminé entièrement les travaux
+ont terminé entièrement les travaux requis
 l’enseignement.
 
-requis
-
-dans
-
-le
+dans le
 
 cadre
 
@@ -2480,7 +2487,20 @@ professionnelle d’être admis aux hautes écoles universitaires. *
 
 La Commission cantonale de maturité a les mêmes attributions pour les
 examens complémentaires que pour les examens de maturité gymnasiale. *
+3
 
+Elle édicte des directives pour les examens de passerelle. *
+
+4.2 Cours préparant à l’entrée dans des formations de hautes écoles
+déterminées
+Art. 126
+
+Procédure d’admission aux cours préparatoires dans le domaine
+des arts visuels et de la musique *
+1
+Lors de la procédure d’admission aux cours préparatoires en arts visuels, une
+évaluation est effectuée afin de déterminer si l’élève possède le potentiel
+nécessaire pour des études dans une haute école. *
 1)
 
 RS 413.14
@@ -2489,20 +2509,31 @@ RS 413.14
 
 433.121.1
 
-4.2 Cours préparant à l’entrée dans des formations de hautes écoles
-déterminées
-Art. 126
-Procédure d’admission
-1
-Les dispositions de l’ordonnance de direction du 6 avril 2006 sur la formation
-professionnelle, la formation continue et l’orientation professionnelle (ODFOP) 1)
-régissent la procédure d’admission aux cours préparatoires dans le domaine
-des arts visuels.
 2
 
-La procédure d’admission aux cours préparatoires dans le domaine de la
-musique est précédée d’une évaluation qui détermine si l’élève possède le
-potentiel nécessaire pour des études dans une haute école.
+Est admis à passer l’examen d’admission quiconque obtient une évaluation
+suffisante pour un travail rédigé à la maison sur un thème imposé et dispose
+d’un diplôme de formation générale du degré secondaire II donnant accès aux
+études en haute école. *
+3
+
+L’examen d’admission sert à déterminer les aptitudes particulières du
+candidat ou de la candidate grâce à l’exécution de tâches artistiques et à un
+entretien d’admission. L’évaluation de l’examen d’admission s’effectue à l’aide
+de points. *
+4
+
+L’école d’accueil statue sur l’admission par voie de décision qu’elle notifie aux
+candidats et aux candidates. *
+5
+
+En cas d’échec, l’examen d’admission peut être répété deux fois. *
+
+Art. 126a *
+1
+Lors de la procédure d’admission aux cours préparatoires de musique, une
+évaluation est effectuée afin de déterminer si l’élève possède le potentiel
+nécessaire pour des études dans une haute école.
 Art. 127
 Admission à des formations de hautes écoles
 1
@@ -2524,6 +2555,11 @@ La direction d’école peut fixer au maximum quatre demi-journées libres par
 année scolaire pour prendre, dans des cas particuliers, des mesures
 d’organisation scolaire appropriées, sans pour autant compromettre la réussite
 de la formation.
+
+433.121.1
+
+44
+
 Art. 130
 Répartition des élèves
 1
@@ -2531,33 +2567,25 @@ S’il y a plus d’inscriptions que de places pour un lieu scolaire, la décisi
 répartition se fondera en premier lieu sur l’accessibilité des écoles ainsi que sur
 de justes motifs personnels.
 
-1)
-
-RSB 435.111.1
-
-44
-
-433.121.1
-
 5.2 Mesures de soutien
 Art. 131
 
-Intégration d’élèves possédant des connaissances limitées dans la
-première ou la deuxième langue
+Intégration d’élèves possédant des connaissances limitées dans
+la première ou la deuxième langue
 1
 La procédure d’admission est adaptée pour les élèves qui n’ont commencé à
 suivre l’enseignement dans la première ou la deuxième langue qu’à partir de la
 6e année scolaire ou ultérieurement.
 2
 
-La direction d’école peut arrêter des objectifs d’apprentissage individuels dans
-au maximum deux langues, après consultation du corps enseignant. Les
+La direction d’école peut arrêter des objectifs d’apprentissage individuels
+dans au maximum deux langues, après consultation du corps enseignant. Les
 articles 63 et 107 sont réservés.
 3
 
-Si des objectifs d’apprentissage individuels ont été arrêtés, la direction d’école
-peut demander des réglementations spéciales pour la procédure d’examen à
-l’autorité compétente. Les articles 63 et 107 sont réservés.
+Si des objectifs d’apprentissage individuels ont été arrêtés, la direction
+d’école peut demander des réglementations spéciales pour la procédure
+d’examen à l’autorité compétente. Les articles 63 et 107 sont réservés.
 4
 
 La Section des écoles moyennes peut autoriser au maximum 40 périodes de
@@ -2586,15 +2614,15 @@ Demi-journées libres
 1
 Les élèves sont autorisés à manquer l’enseignement à concurrence de cinq
 demi-journées par année scolaire.
-2
-
-Ces demi-journées peuvent être prises isolément ou en bloc; les demijournées non utilisées ne peuvent pas être reportées sur l’année scolaire
-suivante.
 
 45
 
 433.121.1
 
+2
+
+Ces demi-journées peuvent être prises isolément ou en bloc; les demijournées non utilisées ne peuvent pas être reportées sur l’année scolaire
+suivante.
 3
 
 L’utilisation est exclue pendant les demi-journées où a lieu une épreuve écrite
@@ -2602,8 +2630,8 @@ annoncée ou une manifestation scolaire spéciale et pendant celles où il est
 prévu que l’élève fournisse une contribution à l’enseignement.
 4
 
-L’utilisation doit être annoncée au maître ou à la maîtresse de classe au moins
-deux jours à l’avance.
+L’utilisation doit être annoncée au maître ou à la maîtresse de classe au
+moins deux jours à l’avance.
 5
 
 Les demi-journées libres prises régulièrement sont considérées sans autre
@@ -2654,29 +2682,27 @@ Dispenses
 1
 Les demandes de dispense, écrites et motivées, doivent être adressées à la
 direction d’école au plus tard huit jours à l’avance.
+
+433.121.1
 2
+
+46
 
 Peuvent notamment constituer des motifs de dispense
 
 a
 b
-
-la participation à des années d’échange,
-la participation à des stages préprofessionnels,
-
-46
-
-433.121.1
-
 c
 d
 e
 
+la participation à des années d’échange,
+la participation à des stages préprofessionnels,
 des obligations religieuses,
 des raisons de santé ou un handicap physique,
-le temps libre accordé individuellement pour encourager le développement
-de talents particuliers, notamment sur le plan intellectuel, sportif ou
-artistique,
+le temps libre accordé individuellement pour encourager le
+développement de talents particuliers, notamment sur le plan intellectuel,
+sportif ou artistique,
 f
 la participation à des cours,
 g
@@ -2693,8 +2719,8 @@ La direction d’école statue sur les demandes de dispense.
 Art. 136
 Conséquences en cas d’absences non excusées et non motivées
 1
-Les absences non motivées ou qui n’ont pas été dûment annoncées au maître
-ou à la maîtresse de classe sont considérées comme non excusées.
+Les absences non motivées ou qui n’ont pas été dûment annoncées au
+maître ou à la maîtresse de classe sont considérées comme non excusées.
 2
 
 En cas d’absence non excusée, des mesures peuvent être prises
@@ -2702,8 +2728,8 @@ conformément à l’article 44 LEM [RSB 433.12].
 Art. 137
 Formations spécifiquement axées sur les besoins des adultes
 1
-Pour les formations spécifiquement axées sur les besoins des adultes au sens
-du chapitre 4, les articles 134 et 135 sont applicables par analogie.
+Pour les formations spécifiquement axées sur les besoins des adultes au
+sens du chapitre 4, les articles 134 et 135 sont applicables par analogie.
 
 6 Financement des formations cantonales
 6.1 Financement des cantines et internats
@@ -2721,17 +2747,17 @@ charges de personnel par rapport au chiffre d’affaires et
 frais de gestion d’entreprise et bénéfice d’entreprise par rapport au chiffre
 d’affaires.
 2
-La valeur des chiffres indicatifs doit se situer dans les fourchettes usuelles à la
-branche. Les particularités locales peuvent être prises en compte. *
-3
-
-Le calcul du degré de couverture des coûts doit correspondre à un schéma
-prédéfini. *
+La valeur des chiffres indicatifs doit se situer dans les fourchettes usuelles à
+la branche. Les particularités locales peuvent être prises en compte. *
 
 47
 
 433.121.1
 
+3
+
+Le calcul du degré de couverture des coûts doit correspondre à un schéma
+prédéfini. *
 4
 
 Pour les internats, les coûts directs (sans valeur locative) doivent être
@@ -2748,11 +2774,11 @@ commissions cantonales1) ainsi qu’une indemnité de 3000 francs par année.
 2
 
 Les experts principaux et les expertes principales perçoivent les indemnités
-journalières et un dédommagement de leurs frais conformément à l’ordonnance
-concernant les indemnités journalières et de déplacement des membres des
-commissions cantonales ainsi que l’indemnité annuelle suivante, variant en
-fonction du nombre de candidats et de candidates à l’examen dans la discipline
-pour laquelle ils exercent une activité: *
+journalières et un dédommagement de leurs frais conformément à
+l’ordonnance concernant les indemnités journalières et de déplacement des
+membres des commissions cantonales ainsi que l’indemnité annuelle suivante,
+variant en fonction du nombre de candidats et de candidates à l’examen dans
+la discipline pour laquelle ils exercent une activité: *
 a * 1 à 100 candidats et candidates à l'examen:
 900 francs
 b * 101 à 800 candidats et candidates à l'examen:
@@ -2762,9 +2788,9 @@ c * 801 à 1800 candidats et candidates à l'examen:
 d * plus de 1800 candidats et candidates à l'examen:
 3000 francs
 3
-Les autres membres de la Commission cantonale de maturité sont indemnisés
-conformément à l’ordonnance concernant les indemnités journalières et de
-déplacement des membres des commissions cantonales.
+Les autres membres de la Commission cantonale de maturité sont
+indemnisés conformément à l’ordonnance concernant les indemnités
+journalières et de déplacement des membres des commissions cantonales.
 Art. 140
 
 Commission cantonale d’examen pour les écoles de culture
@@ -2774,30 +2800,27 @@ Le président ou la présidente perçoit des indemnités journalières et un
 dédommagement de ses frais conformément à l’ordonnance du 2 juillet 1980
 concernant les indemnités journalières et de déplacement des membres des
 commissions cantonales ainsi qu’une indemnité de 1000 francs par année.
-2
-
-Les experts principaux et les expertes principales perçoivent les indemnités
-journalières et un dédommagement de leurs frais conformément à l’ordonnance
-concernant les indemnités journalières et de déplacement des membres des
-commissions cantonales. Ils perçoivent également les indemnités ci-après: *
-a*
 
 1)
 
-pour les examens de maturité spécialisée dans les
-professionnels Santé et Travail social: 2200 francs par an,
-
 RSB 152.256
-
-domaines
-
-48
 
 433.121.1
 
-b*
+48
 
-pour les examens de certificat d’école de culture générale et ceux de
+2
+
+Les experts principaux et les expertes principales perçoivent les indemnités
+journalières et un dédommagement de leurs frais conformément à
+l’ordonnance concernant les indemnités journalières et de déplacement des
+membres des commissions cantonales. Ils perçoivent également les
+indemnités ci-après: *
+a*
+
+pour les examens de maturité spécialisée dans les domaines
+professionnels Santé et Travail social: 2200 francs par an,
+b * pour les examens de certificat d’école de culture générale et ceux de
 maturité spécialisée dans le domaine professionnel Information et
 communication pris comme un tout: 900 francs par an,
 c * pour les autres examens, en fonction du nombre de candidats et de
@@ -2811,54 +2834,54 @@ les indemnités journalières et de déplacement des membres des commissions
 cantonales.
 Art. 141
 
-Indemnité pour les examens de maturité, les examens du certificat
-d’école de culture générale et les examens de maturité spécialisée
+Indemnité pour les examens de maturité, les examens du
+certificat d’école de culture générale et les examens de maturité
+spécialisée
 1
-L’indemnité des experts et des expertes est de 12 francs pour un examen de
-deux heures, de 18 francs pour un examen de trois heures et de 24 francs pour
+L’indemnité des experts et des expertes est de 14 francs pour un examen de
+deux heures, de 20 francs pour un examen de trois heures et de 26 francs pour
 un examen de quatre heures. Le montant versé équivaut à huit examens au
-moins.
+moins. *
 2
 
-Pour les experts et les expertes, l’indemnité est de 15 francs par candidat ou
-candidate pour les épreuves orales de toutes les disciplines. Le montant versé
-équivaut à huit examens au moins par demi-journée ou à 12 examens par jour.
+Pour les experts et les expertes, l’indemnité est de 18 francs par candidat ou
+candidate pour les épreuves orales de toutes les disciplines, un montant
+équivalant à six épreuves au moins étant versé par demi-journée d’examen. Le
+montant versé par école équivaut à huit examens au moins. *
 3
 
 L’indemnité forfaitaire des experts et des expertes pour la correction du travail
-de maturité spécialisée et pour les examens de maturité spécialisée est de 150
+de maturité spécialisée et pour les examens de maturité spécialisée est de 250
 francs par candidat ou candidate. *
 4
 
-Le paiement des frais est régi par les dispositions applicables au personnel du
-canton.
-Art. 142
-Indemnité pour séance finale et discussions
-1
-L’indemnité des experts et des expertes pour leur participation à la séance
-finale ou à des discussions est de 15 francs, pour autant qu’ils aient participé
-aux examens le même jour et qu’ils perçoivent une indemnité pour leur
-participation.
-2
-
-Dans les autres cas, les experts et les expertes sont indemnisés
-conformément à l’ordonnance concernant les indemnités journalières et de
-déplacement des membres des commissions cantonales.
+Le paiement des frais est régi par les dispositions applicables au personnel
+du canton.
 
 49
 
 433.121.1
 
-Art. 142a * Indemnité pour les évaluations et rapports d’examens
+Art. 142
+Autres indemnités *
 1
-L’indemnité pour les rapports d’évaluation sur des séries d’examen ordonnés
-par la commission compétente ou le service compétent de la Direction de
-l’instruction publique s’élève à 300 francs par série d’examen.
+Lorsqu’ils sont convoqués à un entretien par un expert principal ou une
+experte principale, les experts et les expertes sont indemnisés conformément à
+l’ordonnance concernant les indemnités journalières et de déplacement des
+membres des commissions cantonales. *
 2
 
-L’indemnité pour les rapports d’examens des experts et des expertes à
-l’attention de l’expert principal ou de l’experte principale s’élève à 60 francs par
-rapport.
+Une indemnité de 300 francs par série d’examen est versée pour les rapports
+d’évaluation sur des séries d’examen ordonnés par la commission compétente
+ou le service compétent de la Direction de l’instruction publique. *
+3
+
+Le président ou la présidente de la commission d’examen ou l’expert principal
+ou l’experte principale peut octroyer une indemnité de 30 francs par heure pour
+les activités des experts et des expertes ou des experts principaux et des
+expertes principales qui dépassent largement les exigences normales, en
+particulier pour celles liées à une procédure de recours. *
+Art. 142a * …
 Art. 142b * Indemnité dans les écoles suisses à l’étranger
 1
 Les personnes agissant comme expert ou experte dans des écoles suisses à
@@ -2878,7 +2901,12 @@ Le président ou la présidente perçoit une indemnité de 3000 francs par
 année. *
 2
 
-Le secrétaire ou la secrétaire perçoit une indemnité de 1500 francs par année.
+Le secrétaire ou la secrétaire perçoit une indemnité de 1500 francs par
+année.
+
+433.121.1
+
+50
 
 Art. 145
 Commissions scolaires
@@ -2886,21 +2914,16 @@ Commissions scolaires
 Le président ou la présidente de la commission scolaire perçoit des
 indemnités journalières et un dédommagement de ses frais conformément à
 l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de
-déplacement des membres des commissions cantonales ainsi qu’une indemnité
-de 900 francs par année.
+déplacement des membres des commissions cantonales ainsi qu’une
+indemnité de 900 francs par année.
 
 7 Dispositions transitoires et dispositions finales
 Art. 146
 Admissions
 1
 Dans la partie germanophone du canton, les admissions à la formation
-gymnasiale au début de la 10 e année, ont lieu, pour l’année scolaire 2008/2009,
-conformément à l’ancien droit.
-
-50
-
-433.121.1
-
+gymnasiale au début de la 10 e année, ont lieu, pour l’année scolaire
+2008/2009, conformément à l’ancien droit.
 Art. 147
 Promotions
 1
@@ -2931,13 +2954,19 @@ calcul des notes de contrôle continu. *
 Les élèves qui répètent l’année déterminent d’entrée le critère de réussite à
 appliquer à l’examen de maturité: *
 a
-
-soit trois notes en sciences expérimentales, deux en sciences humaines et
-une pour le travail de maturité,
 b
+
+soit trois notes en sciences expérimentales, deux en sciences humaines
+et une pour le travail de maturité,
 soit une note en sciences expérimentales, une en sciences humaines,
 mais pas de note pour le travail de maturité.
+
+51
+
+433.121.1
+
 4
+
 La personne qui a commencé une formation en école de culture générale
 régie par l’ancien droit la termine conformément à ce droit, examen final et
 répétitions d’examens compris.
@@ -2947,15 +2976,6 @@ Modification d’un acte législatif
 L’ordonnance de Direction du 6 avril 2006 sur la formation professionnelle, la
 formation continue et l’orientation professionnelle (ODFOP) 1) est modifiée
 comme suit:
-
-1)
-
-RSB 435.111.1
-
-51
-
-433.121.1
-
 Art. 150
 Abrogation d’un acte législatif
 1
@@ -2999,10 +3019,31 @@ promu-e, admis-e
 définitivement»
 
 «Bulletin insuffisant,
-exclu-e»1)
+exclu-e»2)
 
 «Bulletin insuffisant,
 exclu-e»
+
+1)
+2)
+
+RSB 435.111.1
+En cas de période probatoire prolongée conformément à l'article 7: «Bulletin insuffisant, période
+
+433.121.1
+
+52
+
+Date
+
+Bulletin suffisant
+
+Bulletin insuffisant,
+la première fois
+
+Bulletin insuffisant,
+deux fois
+successivement
 
 1er semestre de la
 dernière année de
@@ -3016,30 +3057,6 @@ promu-e»
 
 «Bulletin insuffisant,
 non promu-e»2)
-
-1)
-
-2)
-
-En cas de période probatoire prolongée conformément à l'article 7: «Bulletin insuffisant, période
-probatoire prolongée d'un semestre»
-Si une année de formation a déjà été redoublée conformément à l'article 13: «Bulletin insuffisant,
-exclu-e»
-
-52
-
-433.121.1
-
-Date
-
-Bulletin suffisant
-
-Bulletin insuffisant,
-la première fois
-
-Bulletin insuffisant,
-deux fois
-successivement
 
 2e semestre de la
 dernière année de
@@ -3061,18 +3078,20 @@ prochaine promotion
 incertaine»
 
 «Bulletin insuffisant,
-non promu-e»1)
+non promu-e»3)
 
-1er semestre suivant un «Bulletin suffisant,
-redoublement
+1er semestre suivant
+un redoublement
+
+«Bulletin suffisant,
 promu-e»
 
 «Bulletin insuffisant,
-exclu-e»2)
+exclu-e»4)
 
 2
 
-«Bulletin incomplet»: «Bulletin incomplet, exclu-e»3)
+«Bulletin incomplet»: «Bulletin incomplet, exclu-e»5)
 
 A2 Annexe 2: Détails sur la procédure de recommandation pour la
 fréquentation de l'enseignement gymnasial de 9e année (article 17)
@@ -3084,12 +3103,12 @@ a
 b
 c
 
-d
-
-1)
-
 2)
+
 3)
+
+4)
+5)
 
 sont déterminantes pour l'évaluation les compétences de l'élève ainsi que
 son assiduité au travail et à l'apprentissage dans les disciplines
@@ -3099,6 +3118,21 @@ l'évaluation des compétences ainsi que de l'assiduité au travail et à
 l'apprentissage est effectuée sur une fiche d'évaluation officielle par les
 enseignants et enseignantes dispensant l'enseignement dans les
 disciplines mentionnées;
+probatoire prolongée d'un semestre»
+Si une année de formation a déjà été redoublée conformément à l'article 13: «Bulletin
+insuffisant, exclu-e»
+Si une année de formation a déjà été redoublée conformément à l'article 13: «Bulletin
+insuffisant, exclu-e»
+Si la dernière année de formation est redoublée selon l'article 56 ou 101: «Bulletin insuffisant»
+Si une année de formation est redoublée selon l'article 11, alinéa 4: «Bulletin incomplet, non
+promu-e»
+
+53
+
+433.121.1
+
+d
+
 l'évaluation des enseignants et enseignantes des disciplines, pour ce qui
 est des compétences ainsi que de l'assiduité au travail et à
 l'apprentissage, débouche chaque fois sur une recommandation
@@ -3110,22 +3144,11 @@ suivantes
 appréciations
 intermédiaires):
 1. recommandé-e
-Si une année de formation a déjà été redoublée conformément à l'article 13: «Bulletin insuffisant,
-exclu-e»
-Si la dernière année de formation est redoublée selon l'article 56 ou 101: «Bulletin insuffisant»
-Si une année de formation est redoublée selon l'article 11, alinéa 4: «Bulletin incomplet, non
-promu-e»
-
-53
-
-433.121.1
-
 2. pas recommandé-e.
+2
 Ces principes ne délient pas les enseignants et enseignantes de l'obligation,
 dans le cadre de l'évaluation, d'examiner avec attention le cas individuel et de
 motiver si nécessaire leur décision.
-2
-
 Art. A2-2 Recommandation concernant les compétences
 1
 Sont déterminantes pour la recommandation les exigences concernant
@@ -3144,8 +3167,8 @@ Art. A2-3
 Recommandation concernant l'assiduité au travail et à
 l'apprentissage
 1
-La recommandation se fonde sur les évaluations effectuées dans chacune des
-six disciplines et porte sur
+La recommandation se fonde sur les évaluations effectuées dans chacune
+des six disciplines et porte sur
 a
 b
 c
@@ -3167,25 +3190,19 @@ recommandé-e».
 Pour délivrer la recommandation concernant l'assiduité au travail et à
 l'apprentissage, il est tenu compte des évaluations dans chacune des six
 disciplines.
-4
-
-L'appréciation générale «recommandé-e»
-appréciations «recommandé-e» partielles.
-5
-
-nécessite
-
-au
-
-moins quatre
-
-La recommandation dans chaque discipline doit être consignée dans la fiche
-d'évaluation.
-
-54
 
 433.121.1
 
+54
+
+4
+
+L'appréciation générale «recommandé-e» nécessite au moins quatre
+appréciations «recommandé-e» partielles.
+5
+
+La recommandation dans chaque discipline doit être consignée dans la fiche
+d'évaluation.
 Art. A2-4 Proposition d'admission à l'enseignement gymnasial
 1
 La proposition se fonde sur les recommandations individuelles concernant les
@@ -3196,9 +3213,9 @@ Les recommandations concernant les compétences ainsi que l'assiduité au
 travail et à l'apprentissage dans les quatre disciplines sont additionnées.
 3
 
-Pour une qualification permettant d'être admis dans l'enseignement gymnasial
-de 9e année, l'appréciation «recommandé-e» doit avoir été délivrée dans au
-moins six des huit domaines partiels.
+Pour une qualification permettant d'être admis dans l'enseignement
+gymnasial de 9e année, l'appréciation «recommandé-e» doit avoir été délivrée
+dans au moins six des huit domaines partiels.
 
 A3 Annexe 3: Procédure d'examen pour l'admission à
 l'enseignement gymnasial de 9e année dans la partie
@@ -3234,6 +3251,28 @@ Mathématiques 1 (capacité
 d'abstraction, connaissances et
 aptitudes)
 
+1)
+
+2)
+
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la première langue depuis la 6 e année ou ultérieurement) peuvent choisir s'ils désirent être
+interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
+langue est prise en compte dans l'évaluation.
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la 6 e année ou ultérieurement) peuvent choisir s'ils
+préfèrent être interrogés en français ou en anglais.
+
+55
+
+433.121.1
+
+N°
+
+Discipline d'examen
+
+Examen écrit
+
 4
 
 Mathématiques 2 (capacité de
@@ -3247,22 +3286,6 @@ Art. A3-2 Conditions d'admission
 1
 Quiconque obtient au moins 16 points avec les quatre notes d'examen et n'a
 pas plus de deux notes inférieures à 4 est reçu.
-1)
-
-2)
-
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la première langue depuis la 6e année ou ultérieurement) peuvent choisir s'ils désirent être
-interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
-langue est prise en compte dans l'évaluation.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la 6e année ou ultérieurement) peuvent choisir s'ils
-préfèrent être interrogés en français ou en anglais.
-
-55
-
-433.121.1
-
 Art. A3-3 * Epreuves d'examen
 1
 Les épreuves d'examen se fondent sur le plan d'études de l'école obligatoire,
@@ -3307,10 +3330,30 @@ Première langue
 
 15 min
 
+1)
+2)
+
+Il est possible de prévoir une durée de préparation de 15 minutes.
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la première langue depuis la 6 e année ou ultérieurement) peuvent choisir s'ils désirent être
+interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
+
+433.121.1
+
+56
+
+N°
+
+Discipline d'examen
+
+Examen écrit
+
+Examen oral)
+
 2
 
 Deuxième langue
-nationale (français)3)
+nationale (français)1)
 
 60 min
 
@@ -3329,24 +3372,6 @@ Mathématiques
 Tous les candidats et candidates subissent une épreuve écrite dans les trois
 disciplines d'examen et, selon le résultat de l'épreuve écrite, une épreuve orale
 complémentaire.
-1)
-2)
-
-3)
-
-Il est possible de prévoir une durée de préparation de 15 minutes.
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la première langue depuis la 6e année ou ultérieurement) peuvent choisir s'ils désirent être
-interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
-langue est prise en compte dans l'évaluation.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la 6e année ou ultérieurement) peuvent choisir s'ils
-préfèrent être interrogés en français ou en anglais.
-
-56
-
-433.121.1
-
 Art. A4a-2 Conditions d'admission
 1
 Quiconque obtient, dans les épreuves écrites, au moins 12 points avec les
@@ -3376,16 +3401,38 @@ Discipline d'examen
 
 Examen écrit
 
-Examen oral1)
+Examen oral2)
 
 1
 
 Première langue
-(français)2)
+(français)3)
 
 120 min
 
 15 min
+
+1)
+
+2)
+
+langue est prise en compte dans l'évaluation.
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la 6 e année ou ultérieurement) peuvent choisir s'ils
+préfèrent être interrogés en français ou en anglais.
+Il est possible de prévoir une durée de préparation de 15 minutes.
+
+57
+
+433.121.1
+
+N°
+
+Discipline d'examen
+
+Examen écrit
+
+Examen oral)
 
 2
 
@@ -3409,24 +3456,6 @@ Mathématiques
 Tous les candidats et candidates subissent une épreuve écrite dans les trois
 disciplines d'examen et, selon le résultat de l'épreuve écrite, une épreuve orale
 complémentaire.
-1)
-2)
-
-3)
-
-Il est possible de prévoir une durée de préparation de 15 minutes.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la première langue depuis la 6e année ou ultérieurement) peuvent choisir s'ils désirent être
-interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
-langue est prise en compte dans l'évaluation.
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la deuxième langue nationale depuis la 6e année ou ultérieurement) peuvent choisir s'ils
-préfèrent être interrogés en allemand ou en anglais.
-
-57
-
-433.121.1
-
 Art. A4b-2 Recommandation
 1
 Pour les élèves des «sections préparant aux écoles de maturité (section p)»,
@@ -3448,10 +3477,27 @@ Art. A4b-3 Conditions d'admission ou de passage
 Quiconque obtient, dans les épreuves écrites, moins de 11 points (total des
 notes des trois examens et des deux points éventuellement attribués pour la
 recommandation) est refusé. Tous les autres candidats et candidates sont en
-plus interrogés par oral dans les trois disciplines. Les épreuves écrites et orales
-additionnées donnent six notes. Quiconque obtient un résultat minimal de 26
-points (total des six notes d'examen et des deux points éventuellement
+plus interrogés par oral dans les trois disciplines. Les épreuves écrites et
+orales additionnées donnent six notes. Quiconque obtient un résultat minimal
+de 26 points (total des six notes d'examen et des deux points éventuellement
 attribués pour la recommandation) est reçu.
+
+3)
+
+3)
+
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la première langue depuis la 6 e année ou ultérieurement) peuvent choisir s'ils désirent être
+interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
+langue est prise en compte dans l'évaluation.
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la deuxième langue nationale depuis la 6 e année ou ultérieurement) peuvent choisir s'ils
+préfèrent être interrogés en allemand ou en anglais.
+
+433.121.1
+
+58
+
 Art. A4b-4 Epreuves d'examen
 1
 Les épreuves d'examen se fondent sur le plan d'études pour les écoles
@@ -3460,19 +3506,16 @@ Elles sont publiées chaque année.
 2
 
 Les épreuves d'examen tiennent compte du fait que les objectifs et les
-contenus du plan d'études pour la 9e année n'ont été traités que pour moitié au
+contenus du plan d'études pour la 9 e année n'ont été traités que pour moitié au
 moment de l'examen.
 
 A5 Annexe 5: Procédure d'examen pour l'admission à la formation
 gymnasiale en début de 11e année (article 31)
 Art. A5-1
-1
 
 Type d'examen et durée
 
-58
-
-433.121.1
+1
 
 N°
 
@@ -3522,21 +3565,6 @@ Art. A5-2 Conditions d'admission
 1
 Quiconque obtient au moins 16 points avec les quatre notes d'examen est
 reçu.
-Art. A5-3 Epreuves d'examen
-1
-Les épreuves d'examen se fondent, dans la partie germanophone du canton,
-sur le Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr et, dans la partie
-francophone du canton, sur le Plan d'études cantonal francophone pour la
-formation gymnasiale.
-2
-
-Elles portent sur la matière étudiée jusqu'à et y compris la 10e année.
-
-A6a Annexe 6: Procédure d'examen pour l'admission et la
-promotion dans des formations gymnasiales spécifiquement axées
-sur les besoins des adultes (article 38), 2e semestre
-Art. A6a-1 Type d'examen et durée
-1
 
 1)
 2)
@@ -3555,6 +3583,22 @@ nationale (enseignement depuis la 6e année ou ultérieurement) peuvent choisir 
 59
 
 433.121.1
+
+Art. A5-3 Epreuves d'examen
+1
+Les épreuves d'examen se fondent, dans la partie germanophone du canton,
+sur le Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr et, dans la partie
+francophone du canton, sur le Plan d'études cantonal francophone pour la
+formation gymnasiale.
+2
+
+Elles portent sur la matière étudiée jusqu'à et y compris la 10e année.
+
+A6a Annexe 6: Procédure d'examen pour l'admission et la
+promotion dans des formations gymnasiales spécifiquement axées
+sur les besoins des adultes (article 38), 2e semestre
+Art. A6a-1 Type d'examen et durée
+1
 
 N°
 
@@ -3610,6 +3654,10 @@ promotion dans des formations gymnasiales spécifiquement axées
 sur les besoins des adultes (article 38), 3e semestre
 Art. A6b-1 Type d'examen et durée
 1
+
+433.121.1
+
+60
 
 N°
 
@@ -3672,25 +3720,21 @@ Géographie
 Tous les candidats et candidates subissent une épreuve écrite dans les six
 disciplines d'examen et, selon le résultat de l'épreuve écrite, une épreuve orale
 complémentaire.
-
-60
-
-433.121.1
-
 Art. A6b-2 Conditions d'admission
 1
 Quiconque obtient dans les épreuves écrites au moins 24 points avec les six
 notes d'examen et n'a pas plus de deux notes inférieures à 4 est reçu.
 2
 
-Quiconque obtient dans les épreuves écrites moins de 21,5 points avec les six
-notes d'examen est refusé.
+Quiconque obtient dans les épreuves écrites moins de 21,5 points avec les
+six notes d'examen est refusé.
 3
 
 Tous les autres candidats et candidates subissent en plus une épreuve orale
 dans les six disciplines. La moyenne non arrondie des épreuves écrites et
 orales donne la note de discipline. Quiconque obtient au moins 24 points avec
-les six notes de discipline et n'a pas plus de deux notes inférieures à 4 est reçu.
+les six notes de discipline et n'a pas plus de deux notes inférieures à 4 est
+reçu.
 Art. A6b-3 Epreuves d'examen
 1
 L'école communique sur demande les épreuves d'examen.
@@ -3703,6 +3747,10 @@ promotion dans des formations gymnasiales spécifiquement axées
 sur les besoins des adultes (article 38), 4e semestre
 Art. A6c-1 Type d'examen et durée
 1
+
+61
+
+433.121.1
 
 N°
 
@@ -3761,11 +3809,6 @@ Art. A6c-2 Conditions d'admission
 1
 Quiconque obtient, dans les épreuves écrites, au moins 20 points avec les
 cinq notes d'examen et n'a pas plus de deux notes inférieures à 4 est reçu.
-
-61
-
-433.121.1
-
 2
 
 Quiconque obtient dans les épreuves écrites moins de 18 points avec les cinq
@@ -3787,6 +3830,10 @@ formation en école de culture générale en début de 10e ou de 11e
 année dans la partie germanophone du canton (article 74)
 Art. A7a-1 Type d'examen et durée
 1
+
+433.121.1
+
+62
 
 N°
 
@@ -3829,31 +3876,15 @@ Aptitude à travailler
 dans la branche
 professionnelle choisie
 
-1)
-
-2)
-
 15 min
-
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la première langue depuis la 6e année ou ultérieurement) peuvent choisir s'ils désirent être
-interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
-langue est prise en compte dans l'évaluation.
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la deuxième langue nationale depuis la 6e année ou ultérieurement) peuvent choisir s'ils
-préfèrent être interrogés en français ou en anglais.
-
-62
-
-433.121.1
 
 Art. A7a-2 Conditions d'admission
 1
-Quatre notes ressortent de l'examen. Quiconque obtient au moins 16 points et
-n'a pas plus de deux notes inférieures à 4 est reçu.
+Quatre notes ressortent de l'examen. Quiconque obtient au moins 16 points
+et n'a pas plus de deux notes inférieures à 4 est reçu.
 Art. A7a-3 Epreuves d'examen
 1
-Les épreuves pour les examens de 10e année se fondent sur le plan d'études
+Les épreuves pour les examens de 10 e année se fondent sur le plan d'études
 de l'école obligatoire jusqu'au 1er semestre compris de la 9e année et tiennent
 compte des exigences du niveau secondaire.
 2
@@ -3862,8 +3893,8 @@ Les épreuves pour les examens de 11e année correspondent au plan d'études
 cantonal applicable aux écoles de culture générale.
 
 A7b Annexe 7b: Procédure d'examen pour l'admission à la
-formation en école de culture générale en début de 10e année ou de
-11e dans la partie francophone du canton (article 82)
+formation en école de culture générale en début de 10e année ou
+de 11e dans la partie francophone du canton (article 82)
 Art. A7b-1 Type d'examen et durée
 1
 
@@ -3875,48 +3906,53 @@ Examen écrit
 
 1
 
-Première langue (français)1)
+Première langue (français)3)
 
 90 min
-
-2
-
-Deuxième langue nationale
-(allemand)2)
-
-45 min
-
-3
-
-Mathématiques
-
-45 min
-
-Art. A7b-2 Conditions d'admission
-1
-Trois notes ressortent de l'examen. Quiconque obtient au moins 12 points est
-reçu.
 
 1)
 
 2)
 
-Les candidats et les candidates ayant des connaissances limitées en français (enseignement
-dans la première langue à partir de la 6 e année ou ultérieurement) peuvent choisir s'ils désirent
-être interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la
-première langue est prise en compte dans l'évaluation.
 Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la deuxième langue nationale à partir de la 6e année ou ultérieurement) peuvent choisir s'ils
-préfèrent être interrogés en allemand ou en anglais.
+dans la première langue depuis la 6 e année ou ultérieurement) peuvent choisir s'ils désirent être
+interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la première
+langue est prise en compte dans l'évaluation.
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la deuxième langue nationale depuis la 6 e année ou ultérieurement) peuvent choisir s'ils
+préfèrent être interrogés en français ou en anglais.
 
 63
 
 433.121.1
 
+N°
+
+Discipline d'examen
+
+Examen écrit
+
+2
+
+Deuxième langue nationale
+(allemand)1)
+
+60 min *
+
+3
+
+Mathématiques
+
+90 min *
+
+Art. A7b-2 Conditions d'admission
+1
+Trois notes ressortent de l'examen. Quiconque obtient au moins 12 points est
+reçu.
 Art. A7b-3 Epreuves d'examen
 1
-Les épreuves pour les examens de 10e année se fondent sur le plan d'études
-de l'école obligatoire jusqu'au 1 er semestre compris de la 9 e année et sont
+Les épreuves pour les examens de 10 e année se fondent sur le plan d'études
+de l'école obligatoire jusqu'au 1er semestre compris de la 9e année et sont
 conformes aux exigences du niveau B.
 2
 
@@ -3937,7 +3973,7 @@ Discipline d'examen
 
 Examen écrit
 
-Examen oral1)
+Examen oral2)
 
 1
 
@@ -3958,6 +3994,35 @@ allemand)
 
 15 min
 
+3)
+
+1)
+
+2)
+
+Les candidats et les candidates ayant des connaissances limitées en français (enseignement
+dans la première langue à partir de la 6 e année ou ultérieurement) peuvent choisir s'ils désirent
+être interrogés uniquement en rédaction, auquel cas la durée de l'enseignement dans la
+première langue est prise en compte dans l'évaluation.
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la deuxième langue nationale à partir de la 6 e année ou ultérieurement) peuvent choisir
+s'ils préfèrent être interrogés en allemand ou en anglais.
+Si l'épreuve orale est pratique, elle dure 20 minutes.] [Si l'épreuve orale dans les langues
+modernes a lieu de façon groupée, la durée de l'épreuve pour le groupe est fixée de telle
+manière que chaque candidat ou candidate dispose de 15 minutes.
+
+433.121.1
+
+64
+
+N°
+
+Discipline d'examen
+
+Examen écrit
+
+Examen oral)
+
 3
 
 Mathématiques
@@ -3970,17 +4035,20 @@ Mathématiques
 
 Option spécifique
 
-180 min2)
+180 min1)
 
 15 min
 
 5
 
-Option complémentaire 120 min3) ou 180 min
-ou troisième langue
-(troisième langue)
+Option
+complémentaire ou
+troisième langue
 (anglais ou italien ou
 latin)
+
+120 min2) ou 180 min
+(troisième langue)
 
 15 min ou pas
 d'examen oral
@@ -3990,24 +4058,6 @@ d'examen oral
 
 Les réglementations spéciales s'appliquant aux examens au sens de l'article
 63 sont réservées.
-
-1)
-
-2)
-
-3)
-
-Si l'épreuve orale est pratique, elle dure 20 minutes.] [Si l'épreuve orale dans les langues
-modernes a lieu de façon groupée, la durée de l'épreuve pour le groupe est fixée de telle
-manière que chaque candidat ou candidate dispose de 15 minutes.
-Si les arts visuels sont choisis comme option spécifique ou option complémentaire, l'épreuve
-écrite dure 240 minutes.
-Si les arts visuels sont choisis comme option spécifique ou option complémentaire, l'épreuve
-écrite dure 240 minutes.
-
-64
-
-433.121.1
 
 A9 Annexe 9: Disciplines d'examen, type d'examen et durée des
 examens pour le certificat d'école de culture générale (article 104)
@@ -4075,6 +4125,31 @@ biologie humaine
 
 15 min
 
+1)
+
+2)
+
+Si les arts visuels sont choisis comme option spécifique ou option complémentaire, l'épreuve
+écrite dure 240 minutes.
+Si les arts visuels sont choisis comme option spécifique ou option complémentaire, l'épreuve
+écrite dure 240 minutes.
+
+65
+
+433.121.1
+
+N°
+
+Domaine
+d'études
+
+Discipline
+d'examen
+
+Examen écrit
+
+Examen oral
+
 6
 
 Domaine
@@ -4082,11 +4157,12 @@ professionnel
 Travail social
 
 Psychologie
-–
 générale ou
-pédagogie/psycho
-logie du
+pédagogie/psych
+ologie du
 développement
+
+–
 
 15 min
 
@@ -4140,22 +4216,6 @@ Biologie
 
 15 min
 
-65
-
-433.121.1
-
-N°
-
-Domaine
-d'études
-
-Discipline
-d'examen
-
-Examen écrit
-
-Examen oral
-
 5
 
 Domaine
@@ -4189,6 +4249,10 @@ développement
 
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 98a sont réservées. *
+
+433.121.1
+
+66
 
 A9.2 Partie francophone du canton
 Art. A9-3
@@ -4260,18 +4324,15 @@ Santé
 
 15 min
 
-2
-
 Biologie humaine
+
+2
 
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 98a sont réservées. *
-
-66
 Art. A9-4
 N°
 
-433.121.1
 Certificat d’école de culture générale avec le domaine
 professionnel Pédagogie et Travail social *
 Domaine
@@ -4315,6 +4376,10 @@ Biologie
 
 –
 
+120 min
+
+–
+
 4
 
 Sciences
@@ -4324,9 +4389,21 @@ expérimentales
 
 Sciences sociales Psychologie
 
-120 min
+67
 
-–
+433.121.1
+
+N°
+
+Domaine
+d'études
+
+Discipline
+d'examen
+
+Examen écrit
+
+Examen oral
 
 6
 
@@ -4334,12 +4411,12 @@ Domaine
 professionnel
 Travail social
 
+Sociologie ou
+pédagogie
+
 –
 
 15 min
-
-Sociologie ou
-pédagogie
 
 2
 
@@ -4392,37 +4469,15 @@ Biologie
 
 15 min
 
+5
+
 Chimie
 
 -
 
 15 min
 
-4
-5
-
-Domaine
-d'études
-
-Sciences
-expérimentales
-
-67
-Nr.
-
-433.121.1
-Domaine
-d'études
-
 6
-7
-
-Discipline
-d'examen
-
-Examen écrit
-
-Examen oral
 
 Physique
 
@@ -4437,6 +4492,16 @@ Physique
 -
 
 15 min
+
+4
+
+7
+
+Domaine
+d'études
+
+Sciences
+expérimentales
 
 Sciences sociales Histoire
 
@@ -4453,9 +4518,9 @@ Berne, le 27 mai 2008
 
 Le directeur de l’instruction publique: Pulver
 
-68
-
 433.121.1
+
+68
 
 Tableau des modifications par date de décision
 Décision
@@ -4913,15 +4978,31 @@ modifié
 12-5
 12-5
 
-70
+433.121.1
 Décision
+
+70
+
 28.11.2011
 28.11.2011
 28.11.2011
 28.11.2011
 28.11.2011
 28.11.2011
+
+Entrée en
+vigueur
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
 28.11.2011
+
+01.01.2012
+
 28.11.2011
 28.11.2011
 28.11.2011
@@ -4957,25 +5038,17 @@ Décision
 27.05.2015
 27.05.2015
 27.05.2015
-27.05.2015
-27.05.2015
 
-433.121.1
-Entrée en
-vigueur
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
 01.08.2015
 01.08.2015
+01.01.2016
 01.06.2015
 01.06.2015
 01.06.2015
@@ -4988,12 +5061,6 @@ vigueur
 01.06.2015
 01.06.2015
 01.06.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -5019,14 +5086,20 @@ Art. 140 al. 2
 Art. 140 al. 2, a
 Art. 140 al. 2, b
 Art. 140 al. 2, c
-Art. 140 al. 2, c, 1.
-Art. 140 al. 2, c, 2.
+Art. 140 al. 2, c,
+1.
+Art. 140 al. 2, c,
+2.
 Art. 142a
 Art. 142b
 Art. A3-3
 Art. 32 al. 3
+Art. 6 al. 2
+Art. 6 al. 5
+Art. 6 al. 6
 Art. 14a al. 1, c
 Art. 16 al. 3
+Art. 56 al. 1
 Art. 89 al. 2
 Art. 89 al. 2, a
 Art. 89 al. 2, b
@@ -5052,12 +5125,6 @@ Art. 97b
 Art. 98a
 Art. 98b
 Art. 103 al. 1
-Art. 103 al. 1, h
-Art. 103 al. 2
-Art. 103 al. 2, a
-Art. 103 al. 2, b
-Art. 103 al. 3
-Art. 107
 
 introduit
 modifié
@@ -5065,44 +5132,6 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-abrogé
 
 12-5
 12-5
@@ -5110,13 +5139,51 @@ abrogé
 12-5
 12-5
 12-5
+
+introduit
+
 12-5
+
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+
 12-5
 12-5
 12-5
 13-57
-15-47
-15-47
 15-47
 15-47
 15-47
@@ -5181,6 +5248,18 @@ Décision
 27.05.2015
 27.05.2015
 27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
 
 433.121.1
 Entrée en
@@ -5204,6 +5283,198 @@ vigueur
 01.08.2015
 01.08.2015
 01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.08.2015
+01.08.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 103 al. 1, h
+Art. 103 al. 2
+Art. 103 al. 2, a
+Art. 103 al. 2, b
+Art. 103 al. 3
+Art. 107
+Art. 113
+Titre 3.3.2
+Art. 115 al. 1
+Art. 119 al. 2
+Art. 121
+Titre 3.3.3
+Art. 121a
+Art. 121b
+Art. 121c
+Art. 121d
+Art. 121e
+Art. 121f
+Art. 121g
+Art. 123
+Art. 123 al. 1
+Art. 123 al. 2
+Art. 123 al. 3
+Art. 123a al. 1
+Art. 125 al. 3
+Art. 126
+Art. 126 al. 1
+Art. 126 al. 2
+Art. 126 al. 3
+Art. 126 al. 4
+Art. 126 al. 5
+Art. 126a
+Art. 141 al. 1
+Art. 141 al. 2
+Art. 141 al. 3
+Art. 142
+Art. 142 al. 1
+Art. 142 al. 2
+Art. 142 al. 3
+Art. 142a
+Titre T1
+Art. T1-1
+
+abrogé
+modifié
+introduit
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+introduit
+
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+
+433.121.1
+Décision
+
+72
+
+27.05.2015
+
+Entrée en
+vigueur
+01.01.2016
+
+27.05.2015
+
+01.01.2016
+
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -5222,22 +5493,12 @@ Modification
 
 Référence ROB
 
-Art. 113
-Titre 3.3.2
-Art. 115 al. 1
-Art. 119 al. 2
-Art. 121
-Titre 3.3.3
-Art. 121a
-Art. 121b
-Art. 121c
-Art. 121d
-Art. 121e
-Art. 121f
-Art. 121g
-Art. 123a al. 1
-Titre T1
-Art. T1-1
+Art. A7b-1 al. 1,
+Tableau, "2" /
+"Examen écrit"
+Art. A7b-1 al. 1,
+Tableau, "3" /
+"Examen écrit"
 Art. A9-1
 Art. A9-1 al. 1
 Art. A9-1 al. 2
@@ -5253,22 +5514,14 @@ Art. A9-4 al. 2
 Titre A10
 Art. A10-1
 
-abrogé
 modifié
+
+15-47
+
 modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
+
+15-47
+
 titre modifié
 modifié
 modifié
@@ -5298,24 +5551,8 @@ introduit
 15-47
 15-47
 15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
 
-72
+73
 
 433.121.1
 
@@ -5332,8 +5569,11 @@ Art. 4 al. 3
 Art. 5 al. 3
 Art. 6
 Art. 6 al. 2
+Art. 6 al. 2
 Art. 6 al. 4
 Art. 6 al. 5
+Art. 6 al. 5
+Art. 6 al. 6
 Art. 14 al. 2, a
 Art. 14 al. 2, b
 Art. 14 al. 2, c
@@ -5352,6 +5592,7 @@ Art. 35 al. 3, c
 Art. 35 al. 4
 Art. 47 al. 5
 Art. 50 al. 3
+Art. 56 al. 1
 Art. 63 al. 2
 Art. 68 al. 4
 Art. 68 al. 5
@@ -5361,10 +5602,6 @@ Art. 71 al. 2
 Art. 85 al. 1
 Art. 85 al. 2
 Art. 87 al. 1
-Art. 87 al. 3
-Art. 89 al. 1
-Art. 89 al. 2
-Art. 89 al. 2, a
 
 27.05.2008
 12.01.2009
@@ -5374,8 +5611,11 @@ Art. 89 al. 2, a
 12.01.2009
 28.11.2011
 28.06.2010
+27.05.2015
 28.11.2011
 28.11.2011
+27.05.2015
+27.05.2015
 12.01.2009
 12.01.2009
 12.01.2009
@@ -5394,19 +5634,16 @@ Art. 89 al. 2, a
 28.11.2011
 28.11.2011
 28.06.2010
-28.06.2010
-12.01.2009
-12.01.2009
-28.06.2010
-28.06.2010
-12.01.2009
-28.06.2010
-28.06.2010
-12.01.2009
-12.01.2009
-28.06.2010
 27.05.2015
-27.05.2015
+28.06.2010
+12.01.2009
+12.01.2009
+28.06.2010
+28.06.2010
+12.01.2009
+28.06.2010
+28.06.2010
+12.01.2009
 
 Entrée en
 vigueur
@@ -5418,8 +5655,11 @@ vigueur
 01.03.2009
 01.01.2012
 01.08.2010
+01.01.2016
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
 01.03.2009
 01.03.2009
 01.03.2009
@@ -5438,6 +5678,7 @@ vigueur
 01.01.2012
 01.01.2012
 01.08.2010
+01.01.2016
 01.08.2010
 01.03.2009
 01.03.2009
@@ -5447,10 +5688,6 @@ vigueur
 01.08.2010
 01.08.2010
 01.03.2009
-01.03.2009
-01.08.2010
-01.06.2015
-01.06.2015
 
 Modification
 
@@ -5464,7 +5701,10 @@ abrogé
 introduit
 titre modifié
 introduit
+modifié
 introduit
+introduit
+modifié
 introduit
 modifié
 modifié
@@ -5485,14 +5725,11 @@ abrogé
 modifié
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
 abrogé
-introduit
-modifié
-modifié
-modifié
 introduit
 modifié
 modifié
@@ -5506,8 +5743,11 @@ modifié
 09-16
 12-5
 10-59
+15-47
 12-5
 12-5
+15-47
+15-47
 09-16
 09-16
 09-16
@@ -5526,28 +5766,29 @@ modifié
 12-5
 12-5
 10-59
-10-59
-09-16
-09-16
-10-59
-10-59
-09-16
-10-59
-10-59
-09-16
-09-16
-10-59
 15-47
-15-47
-
-73
+10-59
+09-16
+09-16
+10-59
+10-59
+09-16
+10-59
+10-59
+09-16
 
 433.121.1
+
+74
 
 Elément
 
 Décision
 
+Art. 87 al. 3
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 89 al. 2, a
 Art. 89 al. 2, b
 Art. 89 al. 2, c
 Art. 89 al. 2, d
@@ -5588,11 +5829,11 @@ Art. 100 al. 1, b
 Art. 100 al. 1, c
 Art. 100 al. 1, d
 Art. 103 al. 1
-Art. 103 al. 1, h
-Art. 103 al. 2
-Art. 103 al. 2, a
-Art. 103 al. 2, b
 
+12.01.2009
+28.06.2010
+27.05.2015
+27.05.2015
 27.05.2015
 27.05.2015
 27.05.2015
@@ -5632,14 +5873,14 @@ Art. 103 al. 2, b
 28.11.2011
 28.11.2011
 28.11.2011
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
 27.05.2015
 
 Entrée en
 vigueur
+01.03.2009
+01.08.2010
+01.06.2015
+01.06.2015
 01.06.2015
 01.06.2015
 01.06.2015
@@ -5679,61 +5920,61 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.08.2015
 
 Modification
 
 Référence ROB
 
-modifié
-modifié
 introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
 introduit
-introduit
-abrogé
-introduit
-modifié
 modifié
 introduit
 introduit
 introduit
-abrogé
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
 introduit
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 
+09-16
+10-59
+15-47
+15-47
 15-47
 15-47
 15-47
@@ -5773,13 +6014,9 @@ introduit
 12-5
 12-5
 12-5
-15-47
-15-47
-15-47
-15-47
 15-47
 
-74
+75
 
 433.121.1
 
@@ -5787,6 +6024,10 @@ Elément
 
 Décision
 
+Art. 103 al. 1, h
+Art. 103 al. 2
+Art. 103 al. 2, a
+Art. 103 al. 2, b
 Art. 103 al. 3
 Art. 107
 Art. 107 al. 2
@@ -5813,6 +6054,10 @@ Art. 121d
 Art. 121e
 Art. 121f
 Art. 121g
+Art. 123
+Art. 123 al. 1
+Art. 123 al. 2
+Art. 123 al. 3
 Art. 123 al. 3
 Art. 123a
 Art. 123a al. 1
@@ -5820,20 +6065,16 @@ Art. 124
 Art. 124
 Art. 125 al. 1
 Art. 125 al. 2
-Art. 138 al. 1, b
-Art. 138 al. 1, c
-Art. 138 al. 2
-Art. 138 al. 3
-Art. 139 al. 2
-Art. 139 al. 2, a
-Art. 139 al. 2, b
-Art. 139 al. 2, c
-Art. 139 al. 2, d
-Art. 140 al. 2
-Art. 140 al. 2, a
+Art. 125 al. 3
+Art. 126
+Art. 126 al. 1
 
 27.05.2015
 27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
 28.06.2010
 12.01.2009
 28.06.2010
@@ -5858,13 +6099,179 @@ Art. 140 al. 2, a
 27.05.2015
 27.05.2015
 27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
 12.01.2009
+27.05.2015
 28.11.2011
 27.05.2015
 28.11.2011
 28.11.2011
 28.11.2011
 28.11.2011
+27.05.2015
+27.05.2015
+27.05.2015
+
+Entrée en
+vigueur
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2010
+01.03.2009
+01.08.2010
+01.08.2015
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2015
+01.08.2015
+01.08.2010
+01.08.2010
+01.08.2015
+01.03.2009
+01.08.2015
+01.08.2010
+01.08.2010
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.03.2009
+01.01.2016
+01.04.2012
+01.08.2015
+01.01.2012
+01.01.2012
+01.04.2012
+01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+
+Modification
+
+Référence ROB
+
+abrogé
+modifié
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+abrogé
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+10-59
+09-16
+10-59
+15-47
+10-59
+10-59
+10-59
+15-47
+15-47
+10-59
+10-59
+15-47
+09-16
+15-47
+10-59
+10-59
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+09-16
+15-47
+12-5
+15-47
+12-5
+12-5
+12-5
+12-5
+15-47
+15-47
+15-47
+
+433.121.1
+
+76
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
 28.06.2010
 28.06.2010
 28.06.2010
@@ -5876,42 +6283,17 @@ Art. 140 al. 2, a
 28.11.2011
 28.11.2011
 28.11.2011
+28.11.2011
+28.11.2011
+28.11.2011
 
 Entrée en
 vigueur
-01.08.2015
-01.08.2015
-01.08.2010
-01.03.2009
-01.08.2010
-01.08.2015
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2015
-01.08.2015
-01.08.2010
-01.08.2010
-01.08.2015
-01.03.2009
-01.08.2015
-01.08.2010
-01.08.2010
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.03.2009
-01.04.2012
-01.08.2015
-01.01.2012
-01.01.2012
-01.04.2012
-01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.08.2010
 01.08.2010
 01.08.2010
@@ -5923,114 +6305,41 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
-Modification
-
-Référence ROB
-
-introduit
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-abrogé
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-
-15-47
-15-47
-10-59
-09-16
-10-59
-15-47
-10-59
-10-59
-10-59
-15-47
-15-47
-10-59
-10-59
-15-47
-09-16
-15-47
-10-59
-10-59
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-09-16
-12-5
-15-47
-12-5
-12-5
-12-5
-12-5
-10-59
-10-59
-10-59
-10-59
-09-16
-12-5
-12-5
-12-5
-12-5
-12-5
-12-5
-
-75
-
-433.121.1
-
-Elément
-
-Décision
-
+Art. 126 al. 2
+Art. 126 al. 3
+Art. 126 al. 4
+Art. 126 al. 5
+Art. 126a
+Art. 138 al. 1, b
+Art. 138 al. 1, c
+Art. 138 al. 2
+Art. 138 al. 3
+Art. 139 al. 2
+Art. 139 al. 2, a
+Art. 139 al. 2, b
+Art. 139 al. 2, c
+Art. 139 al. 2, d
+Art. 140 al. 2
+Art. 140 al. 2, a
 Art. 140 al. 2, b
 Art. 140 al. 2, c
-Art. 140 al. 2, c, 1.
-Art. 140 al. 2, c, 2.
+Art. 140 al. 2, c,
+1.
+Art. 140 al. 2, c,
+2.
+Art. 141 al. 1
+Art. 141 al. 2
 Art. 141 al. 3
+Art. 141 al. 3
+Art. 142
+Art. 142 al. 1
+Art. 142 al. 2
+Art. 142 al. 3
+Art. 142a
 Art. 142a
 Art. 142b
 Art. 144 al. 1
@@ -6040,6 +6349,159 @@ Art. 148 al. 3
 Titre T1
 Art. T1-1
 Art. A3-3
+Art. A7b-1 al. 1,
+Tableau, "2" /
+"Examen écrit"
+
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+
+15-47
+15-47
+15-47
+15-47
+15-47
+10-59
+10-59
+10-59
+10-59
+09-16
+12-5
+12-5
+12-5
+12-5
+12-5
+12-5
+12-5
+12-5
+12-5
+
+28.11.2011
+
+01.01.2012
+
+introduit
+
+12-5
+
+27.05.2015
+27.05.2015
+12.01.2009
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+28.11.2011
+27.05.2015
+28.11.2011
+12.01.2009
+12.01.2009
+12.01.2009
+12.01.2009
+27.05.2015
+27.05.2015
+28.11.2011
+27.05.2015
+
+01.01.2016
+01.01.2016
+01.03.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2012
+01.01.2016
+01.01.2012
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.08.2015
+01.08.2015
+01.01.2012
+01.01.2016
+
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+
+15-47
+15-47
+09-16
+15-47
+15-47
+15-47
+15-47
+15-47
+12-5
+15-47
+12-5
+09-16
+09-16
+09-16
+09-16
+15-47
+15-47
+12-5
+15-47
+
+77
+
+433.121.1
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+27.05.2015
+
+Entrée en
+vigueur
+01.01.2016
+
+Art. A7b-1 al. 1,
+Tableau, "3" /
+"Examen écrit"
 Art. A9-1
 Art. A9-1
 Art. A9-1 al. 1
@@ -6057,119 +6519,61 @@ Art. A9-4 al. 2
 Titre A10
 Art. A10-1
 
-28.11.2011
-28.11.2011
-28.11.2011
-28.11.2011
-12.01.2009
-28.11.2011
-28.11.2011
-12.01.2009
-12.01.2009
-12.01.2009
-12.01.2009
-27.05.2015
-27.05.2015
-28.11.2011
-12.01.2009
-27.05.2015
-27.05.2015
-27.05.2015
-12.01.2009
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
+modifié
 
-Entrée en
-vigueur
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.03.2009
-01.01.2012
-01.01.2012
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.08.2015
-01.08.2015
-01.01.2012
-01.03.2009
-01.08.2015
-01.08.2015
-01.08.2015
-01.03.2009
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Modification
-
-Référence ROB
-
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-introduit
-
-12-5
-12-5
-12-5
-12-5
-09-16
-12-5
-12-5
-09-16
-09-16
-09-16
-09-16
 15-47
-15-47
-12-5
+
+12.01.2009
+27.05.2015
+27.05.2015
+27.05.2015
+12.01.2009
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+
+01.03.2009
+01.08.2015
+01.08.2015
+01.08.2015
+01.03.2009
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+
 09-16
 15-47
 15-47

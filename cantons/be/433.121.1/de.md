@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/131822/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/131836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121.1
 
 Mittelschuldirektionsverordnung (MiSDV)
-vom 27.05.2008 (Stand 01.08.2015)
+vom 27.05.2008 (Stand 01.01.2016)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 88 der Mittelschulverordnung vom 7. November 2007
@@ -34,7 +34,7 @@ Leistungsbeurteilung
 1
 Bei Aufnahmeprüfungen, in Zeugnissen und bei Abschlussprüfungen werden
 die Leistungen mit Noten von 1 bis 6 bewertet. 1 ist die tiefste, 6 die höchste
-Note. Es werden ganz- und halbzahlige Noten gesetzt. Noten unter 4 bezeich nen ungenügende Leistungen.
+Note. Es werden ganz- und halbzahlige Noten gesetzt. Noten unter 4 bezeichnen ungenügende Leistungen.
 2
 
 Die Zeugnisnoten errechnen sich aufgrund erteilter Einzelnoten in schriftlichen, mündlichen oder praktischen Arbeiten sowie der Beiträge im Unterricht.
@@ -58,10 +58,11 @@ BSG 433.121
 * Änderungstabellen am Schluss des Erlasses
 08-65
 
-2
+433.121.1
 2
 
-433.121.1
+2
+
 Ein Besuchsrecht haben
 
 a
@@ -73,9 +74,7 @@ Mitglieder der Schulleitung,
 Mitglieder der Schulkommission,
 Lehrkräfte der Schule,
 bei den Abschlussprüfungen weitere am Unterricht im Prüfungsfach beteiligte Personen und
-e * bei den Abschlussprüfungen die Mitglieder der für die Prüfung zuständigen
-kantonalen Kommissionen oder die von diesen beauftragten Personen sowie die Mitglieder der für die schweizerische Anerkennung zuständigen
-Kommissionen.
+e * bei den Abschlussprüfungen die Mitglieder der für die Prüfung zuständigen kantonalen Kommissionen oder die von diesen beauftragten Personen sowie die Mitglieder der für die schweizerische Anerkennung zuständigen Kommissionen.
 3
 Die Kandidatinnen und Kandidaten haben das Recht, während der Rechtsmittelfrist ihre Prüfungsarbeiten einzusehen. Es können kostenpflichtige Kopien
 der Arbeiten erstellt werden.
@@ -126,7 +125,8 @@ die Aufnahmen in Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener
 2
 
 Die Aufnahmeberechtigung aufgrund eines Aufnahmeverfahrens (Empfehlung
-oder Prüfung) gilt nur für den nächstmöglichen Übertrittszeitpunkt. *
+oder Prüfung) oder aufgrund einer Passerellenlösung gemäss Artikel 32 gilt nur
+für den nächstmöglichen Übertrittszeitpunkt. *
 3
 
 Während des Schuljahrs sind Aufnahmen nur bei einem aus persönlichen
@@ -137,30 +137,31 @@ Zum Aufnahmeverfahren für die ordentlichen gymnasialen und für die Fachmittels
 die *
 a
 
-das 17. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben,
-in dem sie in den gymnasialen Bildungsgang im 9. Schuljahr eintreten wol len,
+das 17. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in den gymnasialen Bildungsgang im 9. Schuljahr eintreten wollen,
 b
-das 18. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben,
-in dem sie in das 10. Schuljahr eintreten wollen,
+das 18. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das 10. Schuljahr eintreten wollen,
 c
-das 19. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben,
-in dem sie in das 11. Schuljahr eintreten wollen.
+das 19. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das 11. Schuljahr eintreten wollen.
 5
-Kandidatinnen und Kandidaten, die aufgrund der Altersgrenze nicht zum Aufnahmeverfahren für einen ordentlichen gymnasialen Bildungsgang zugelassen
-werden, können sich für die Aufnahme in das entsprechende Schuljahr eines
-gymnasialen Bildungsgangs, der spezifisch auf die Bedürfnisse Erwachsener
-ausgerichtet ist, bewerben. *
+Bei Aufnahmen in Fachmittelschulbildungsgänge kann aus wichtigen Gründen
+von den Bestimmungen in Absatz 4 abgewichen werden. *
+6
+
+Zum Aufnahmeverfahren für gymnasiale Bildungsgänge, die spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet sind, werden in der Regel Kandidatinnen und Kandidaten zugelassen, die das 19. Altersjahr bei Ausbildungsbeginn
+abgeschlossen haben. *
 Art. 7
 Provisorische Aufnahme, Probezeit
 1
-Aufnahmen in Mittelschulbildungsgänge erfolgen provisorisch für eine Probezeit von einem Semester Dauer. Vorbehalten bleiben die Bestimmungen von Artikel 28.
+Aufnahmen in Mittelschulbildungsgänge erfolgen provisorisch für eine Probezeit von einem Semester Dauer. Vorbehalten bleiben die Bestimmungen von
+Artikel 28.
 2
 
-In der Mitte der Probezeit werden die Schülerinnen und Schüler, beziehungsweise deren Eltern über den Stand der Leistungen orientiert.
-
-4
+In der Mitte der Probezeit werden die Schülerinnen und Schüler, beziehungs weise deren Eltern über den Stand der Leistungen orientiert.
 
 433.121.1
+
+4
 
 3
 
@@ -187,8 +188,8 @@ Aufnahme oder den Austritt.
 4
 
 Das Hospitium kann von der Schulleitung jeweils um ein Semester verlängert
-werden. Es endet vor Beginn des ersten Semesters mit Erfahrungsnoten für die
-Abschlussprüfungen.
+werden. Es endet vor Beginn des ersten Semesters mit Erfahrungsnoten für
+die Abschlussprüfungen.
 Art. 9
 Gastschülerinnen und Gastschüler
 1
@@ -201,8 +202,7 @@ werden.
 Art. 10
 Änderung der Einstufung
 1
-Die Schulleitung kann Änderungen der Einstufung nach Anhören der Schülerin
-oder des Schülers beziehungsweise der Eltern vornehmen.
+Die Schulleitung kann Änderungen der Einstufung nach Anhören der Schülerin oder des Schülers beziehungsweise der Eltern vornehmen.
 Art. 11
 Promotionen
 1
@@ -222,7 +222,7 @@ Die Schulleitung entscheidet auf Antrag der Lehrerkonferenz über die Promotione
 oder für einzelne Schülerinnen und Schüler verschoben werden.
 4
 
-Fehlen für die Promotion massgebende Zeugnisnoten, ohne dass dafür wichtige Gründe vorliegen, muss die Schülerin oder der Schüler aus dem Bildungs gang austreten. Liegen wichtige Gründe vor, kann die Schulleitung auf Antrag
+Fehlen für die Promotion massgebende Zeugnisnoten, ohne dass dafür wichtige Gründe vorliegen, muss die Schülerin oder der Schüler aus dem Bildungsgang austreten. Liegen wichtige Gründe vor, kann die Schulleitung auf Antrag
 der Lehrerkonferenz entscheiden, dass der Zeugnistermin verschoben wird
 oder ein Ausbildungsjahr wiederholt werden darf.
 Art. 12
@@ -248,7 +248,8 @@ Die Zeugnisbemerkungen richten sich nach Anhang 1.
 Art. 13
 Wiederholungsmöglichkeit
 1
-Schülerinnen und Schüler haben nach der definitiven Aufnahme das Recht, innerhalb des Bildungsgangs einmal ein Ausbildungsjahr zu wiederholen.
+Schülerinnen und Schüler haben nach der definitiven Aufnahme das Recht,
+innerhalb des Bildungsgangs einmal ein Ausbildungsjahr zu wiederholen.
 2
 
 Die Schulleitung kann eine weitere Wiederholung bewilligen, wenn die Nichtpromotion auf wichtige unterrichtsfremde Gründe zurückzuführen ist.
@@ -262,10 +263,11 @@ Zeugnis
 Am Ende jedes Semesters wird der Schülerin oder dem Schüler ein Zeugnis
 ausgestellt.
 
-6
+433.121.1
 2
 
-433.121.1
+6
+
 Es enthält
 
 a*
@@ -298,8 +300,10 @@ c*
 
 Maturarbeiten, selbstständige Arbeiten der Fachmittelschule und Fachmaturarbeiten 10 Jahre,
 Semester- und Jahreszeugnisse 15 Jahre,
-Abschlusszeugnisse (Maturitätsausweise, Fachmittelschulausweise, Fachmaturitätszeugnisse, Ausweise über die Ergänzungsprüfung Passerelle
-Berufsmaturität – universitäre Hochschulen) unbefristet.
+Abschlusszeugnisse
+(Maturitätsausweise,
+Fachmittelschulausweise,
+Fachmaturitätszeugnisse, Ausweise über die Ergänzungsprüfung Passerelle Berufsmaturität – universitäre Hochschulen) unbefristet.
 
 2 Gymnasiale Bildungsgänge
 2.1 Aufnahmen
@@ -365,9 +369,9 @@ Andernfalls meldet sie die Schülerin oder den Schüler auf Antrag der Eltern
 bis Mitte Februar beim zuständigen Gymnasium zur Prüfung gemäss Artikel 19
 an.
 
-8
-
 433.121.1
+
+8
 
 Art. 19
 4 Prüfung
@@ -407,8 +411,7 @@ Die Eltern melden Schülerinnen oder Schüler bis Mitte Februar auf besonderem F
 Art. 22
 2 Aufnahmeentscheid
 1
-Die Schulleitung der prüfungsleitenden Schule ist die für die Aufnahmeprüfung
-zuständige kantonale Behörde.
+Die Schulleitung der prüfungsleitenden Schule ist die für die Aufnahmeprüfung zuständige kantonale Behörde.
 2
 
 Sie entscheidet über die Aufnahme gestützt auf das Ergebnis der Prüfung.
@@ -456,8 +459,8 @@ Bern in das 10. Schuljahr eines gymnasialen Bildungsgangs erfolgen aufgrund
 der Beurteilung der Volksschule oder einer Prüfung.
 2
 
-Schülerinnen und Schüler, die den nachobligatorischen Teil eines gymnasialen
-Bildungsgangs besuchen wollen, müssen im 9. Schuljahr in der Regel den Unterricht in einer «section préparant aux écoles de maturité (section p)» besuchen.
+Schülerinnen und Schüler, die den nachobligatorischen Teil eines gymnasialen Bildungsgangs besuchen wollen, müssen im 9. Schuljahr in der Regel den
+Unterricht in einer «section préparant aux écoles de maturité (section p)» besuchen.
 3
 
 Die Eltern melden Schülerinnen und Schüler, die den nachobligatorischen Teil
@@ -478,17 +481,15 @@ das Arbeits- und Lernverhalten.
 
 Aufgehoben durch DirektionsV vom 14.5.2013 über die Beurteilung und Schullaufbahnentscheide in der Volksschule, BSG 432.213.11
 
-10
-
 433.121.1
+
+10
 
 Art. 27
 3 Prüfungsfreier Übertritt, Anmeldung zur Prüfung
 1
-Schülerinnen und Schüler aus einer «section préparant aux écoles de maturité
-(section p)» treten aufgrund der Beurteilung in den nachobligatorischen Teil des
-gymnasialen Bildungsgangs über, wenn die Leistungen am Ende des ersten
-Semesters des 9. Schuljahrs folgenden Anforderungen genügen:
+Schülerinnen und Schüler aus einer «section préparant aux écoles de maturité (section p)» treten aufgrund der Beurteilung in den nachobligatorischen Teil
+des gymnasialen Bildungsgangs über, wenn die Leistungen am Ende des ersten Semesters des 9. Schuljahrs folgenden Anforderungen genügen:
 a
 
 in Französisch, Deutsch und Mathematik: drei Niveaus A (davon mindestens eines mit Note 5 oder besser, wenn keine der anderen Noten ungenügend ist; aber mindestens mit zwei Noten 5 oder besser, wenn die dritte
@@ -508,8 +509,8 @@ Art. 28
 1
 Aufgenommene Schülerinnen und Schüler aus einer «section préparant aux
 écoles de maturité (section p)» treten definitiv in das 10. Schuljahr an einem
-Gymnasium über, wenn die Leistungen am Ende des zweiten Semesters des 9.
-Schuljahrs folgenden Anforderungen genügen:
+Gymnasium über, wenn die Leistungen am Ende des zweiten Semesters des
+9. Schuljahrs folgenden Anforderungen genügen:
 a
 
 b
@@ -535,9 +536,7 @@ Schulleitung des zuständigen Gymnasiums.
 
 2
 
-Darin enthalten sind das Anmeldeformular, die Beurteilungsberichte des ersten Semesters des 9. Schuljahrs und des zweiten Semesters des 8. Schuljahrs;
-für Schülerinnen und Schüler, die für die Prüfung angemeldet sind, zusätzlich
-die Empfehlung der Schulleitung.
+Darin enthalten sind das Anmeldeformular, die Beurteilungsberichte des ersten Semesters des 9. Schuljahrs und des zweiten Semesters des 8. Schuljahrs; für Schülerinnen und Schüler, die für die Prüfung angemeldet sind, zu sätzlich die Empfehlung der Schulleitung.
 
 2.1.4 Aufnahmen auf Beginn des 10. und 11. Schuljahrs
 Art. 30
@@ -553,7 +552,8 @@ a*
 ein Schulwechsel aus zwingenden Gründen notwendig ist, insbesondere
 bei einem Wohnortswechsel oder wenn die Voraussetzungen für den Besuch eines Bildungsgangs, der besondere Begabungen unterstützt, nicht
 mehr erfüllt sind, und
-b * die Schülerin oder der Schüler in ein Gymnasium, dessen Maturitätsausweise schweizerisch anerkannt sind, oder in eine ausländische, auf universitäre Studien vorbereitende Mittelschule eintreten könnte oder diese bereits besucht und weiterhin besuchen könnte.
+b * die Schülerin oder der Schüler in ein Gymnasium, dessen Maturitätsausweise schweizerisch anerkannt sind, oder in eine ausländische, auf universitäre Studien vorbereitende Mittelschule eintreten könnte oder diese
+bereits besucht und weiterhin besuchen könnte.
 3
 Bei der prüfungsfreien Aufnahme aus einem Gymnasium, dessen Maturitätsausweise schweizerisch anerkannt sind, wird der Promotionsentscheid der abgebenden Schule übernommen.
 4
@@ -579,9 +579,9 @@ Passerellenlösungen auf Beginn des 11. Schuljahrs
 1
 Inhaberinnen und Inhaber von anerkannten Berufsmaturitätsausweisen werden auf Beginn des 11. Schuljahrs prüfungsfrei aufgenommen.
 
-12
-
 433.121.1
+
+12
 
 2
 
@@ -642,8 +642,9 @@ Zur Aufnahme müssen die Aufnahmebedingungen für den ordentlichen gymnasialen B
 Zusätzlich müssen die Schülerinnen und Schüler folgende Aufnahmebedingungen erfüllen:
 a*
 
-für Aufnahmen und Übertritte im Begabungsbereich Musik ein positives Ergebnis der Eignungsabklärung, die unter Einbezug von Expertinnen oder
-Experten des entsprechenden Fachbereichs einer Hochschule stattfindet,
+für Aufnahmen und Übertritte im Begabungsbereich Musik ein positives
+Ergebnis der Eignungsabklärung, die unter Einbezug von Expertinnen
+oder Experten des entsprechenden Fachbereichs einer Hochschule stattfindet,
 b * für die Aufnahmen und Übertritte im Begabungsbereich Gestalten ein positives Ergebnis der Eignungsabklärung, die unter Einbezug von Expertinnen oder Experten des entsprechenden Fachbereichs einer Hochschule
 stattfindet,
 c * für die Aufnahmen und Übertritte im Begabungsbereich Sport der Nachweis, dass das Potenzial für eine nationale Karriere vorhanden ist, und ein
@@ -677,9 +678,9 @@ Linie die Kriterien gemäss Absatz 1 massgebend.
 Schülerinnen und Schüler aus dem Kanton Bern haben Vorrang; vorbehalten
 bleiben interkantonale Vereinbarungen.
 
-14
-
 433.121.1
+
+14
 
 Art. 38
 
@@ -707,8 +708,9 @@ p)» im französischsprachigen Kantonsteil sind Beurteilung und Schullaufbahnent
 Art. 40
 Für die Promotion massgebende Zeugnisnoten
 1
-Die für die Promotion massgebenden Zeugnisnoten im gymnasialen Unterricht
-im 9. Schuljahr im deutschsprachigen Kantonsteil sowie ab 10. Schuljahr in beiden Kantonsteilen sind gemäss Lektionentafel die Noten in den folgenden Fächern:
+Die für die Promotion massgebenden Zeugnisnoten im gymnasialen Unterricht im 9. Schuljahr im deutschsprachigen Kantonsteil sowie ab 10. Schuljahr
+in beiden Kantonsteilen sind gemäss Lektionentafel die Noten in den folgenden
+Fächern:
 a
 b
 c
@@ -764,8 +766,7 @@ Zeugnisnoten, Zeugniseintrag
 Mit der Zeugnisnote wird die Gesamtleistung während der Zeugnisperiode bewertet. Im letzten Zeugnis des gymnasialen Bildungsgangs wird in den Promotionsfächern die Leistung im ganzen letzten Ausbildungsjahr bewertet.
 2
 
-Die Note für die Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Ist die Maturaarbeit nicht bewertbar,
-gilt Artikel 2 Absatz 2.
+Die Note für die Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Ist die Maturaarbeit nicht bewertbar, gilt Artikel 2 Absatz 2.
 3
 
 Die Zeugnisnote der Fächer, die aus mehreren Teilfächern zusammengesetzt
@@ -788,9 +789,9 @@ Ungenügendes Zeugnis im 1. Semester des 10. Schuljahrs
 Im deutschsprachigen Kantonteil können Schülerinnen und Schülern, die im
 ersten Semester des 10. Schuljahrs ein zweites aufeinander folgendes ungenügendes Zeugnis erhalten, das Ausbildungsjahr an einem Gymnasium wiederholen.
 
-16
-
 433.121.1
+
+16
 
 2
 
@@ -799,8 +800,9 @@ Schülerinnen und Schülern, die im ersten Semester des 10. Schuljahrs ein ungen
 wenn
 a
 
-die doppelte Summe aller Notenabweichungen von 4 nach unten die Summe aller Notenabweichungen von 4 nach oben um höchstens einen Punkt
-übertrifft und
+die doppelte Summe aller Notenabweichungen von 4 nach unten die
+Summe aller Notenabweichungen von 4 nach oben um höchstens einen
+Punkt übertrifft und
 b
 nicht mehr als vier Noten unter 4 erteilt werden.
 3
@@ -834,9 +836,8 @@ Art. 46
 Promotionsbedingungen
 1
 In Bildungsgängen, die besondere Begabungen unterstützen, müssen die
-Schülerinnen und Schüler sowohl die Promotionsbedingungen des ordentlichen
-gymnasialen Bildungsgangs gemäss Artikel 41 als auch die Bedingungen des
-besonderen Bildungsgangs erfüllen.
+Schülerinnen und Schüler sowohl die Promotionsbedingungen des ordentlichen gymnasialen Bildungsgangs gemäss Artikel 41 als auch die Bedingungen
+des besonderen Bildungsgangs erfüllen.
 Art. 47
 Begabungsbereiche Musik bzw. Gestalten
 1
@@ -858,23 +859,23 @@ Schule für Gestaltung und des besuchten Gymnasiums nach den Standards
 der professionellen Ausbildung beurteilt.
 4
 
-Die Schülerin oder der Schüler ist für die Ausbildung im besonderen Bildungsgang promoviert, wenn im betreffenden Begabungsbereich der Durchschnitt der
-massgebenden Teilnoten mindestens 4,5 und im Begabungsbereich Musik die
-Note im Hauptinstrument mindestens 5 beträgt.
+Die Schülerin oder der Schüler ist für die Ausbildung im besonderen Bildungsgang promoviert, wenn im betreffenden Begabungsbereich der Durchschnitt
+der massgebenden Teilnoten mindestens 4,5 und im Begabungsbereich Musik
+die Note im Hauptinstrument mindestens 5 beträgt.
 5
 
 In begründeten Fällen ist eine Promotion auch dann möglich, wenn die Promotionsbestimmungen der beteiligten Hochschule nicht erfüllt sind. Die Schulleitung des Gymnasiums entscheidet. *
 Art. 48
 Begabungsbereich Sport
 1
-Die Leistungen bzw. Fortschritte in der betreffenden sportlichen Disziplin werden nach den Standards des Sportverbands jährlich beurteilt. Sie werden durch
-die Trainingsleitenden in Bilanzgesprächen zusammen mit den Verantwortlichen der Schule erfasst und festgehalten. Aus den Bilanzgesprächen geht insbesondere die Aussicht für eine erfolgreiche weitere sportliche Laufbahn der
+Die Leistungen bzw. Fortschritte in der betreffenden sportlichen Disziplin werden nach den Standards des Sportverbands jährlich beurteilt. Sie werden
+durch die Trainingsleitenden in Bilanzgesprächen zusammen mit den Verantwortlichen der Schule erfasst und festgehalten. Aus den Bilanzgesprächen geht
+insbesondere die Aussicht für eine erfolgreiche weitere sportliche Laufbahn der
 Schülerin oder des Schülers hervor.
 2
 
 Die Schülerin oder der Schüler ist für die Ausbildung im besonderen Bildungsgang promoviert, wenn die Leistungen und Fortschritte in der betreffenden
-sportlichen Disziplin eine erfolgreiche weitere sportliche Laufbahn der Schülerin
-oder des Schülers annehmen lässt.
+sportlichen Disziplin eine erfolgreiche weitere sportliche Laufbahn der Schülerin oder des Schülers annehmen lässt.
 Art. 49
 Nichtpromotion
 1
@@ -889,9 +890,9 @@ Schulleitung entscheidet über die Einstufung im ordentlichen Bildungsgang.
 Sind nur die Promotionsbedingungen des besonderen Begabungsbereichs
 nicht erfüllt, entscheidet die Schulleitung sinngemäss zu Artikel 13 über die Einstufung im ordentlichen Bildungsgang.
 
-18
-
 433.121.1
+
+18
 
 4
 
@@ -953,11 +954,6 @@ Die Kandidatinnen und Kandidaten melden sich bis Ende März bei der Schulleitung
 2
 
 Eine Abmeldung ist bis 14 Tage vor Beginn der Prüfungen möglich. Die Prüfungsgebühr wird zurückerstattet.
-
-20
-
-433.121.1
-
 Art. 55
 Zulassung zur Prüfung
 1
@@ -966,12 +962,13 @@ mindestens während des letzten Schuljahrs besucht und für dieses ein vollstän
 Art. 56
 Wiederholung der Prüfung
 1
-Kandidatinnen und Kandidaten, welche die Prüfung ein erstes Mal nicht bestanden haben, haben das Recht, das letzte Schuljahr an der eigenen oder einer anderen Schule zu wiederholen.
+Kandidatinnen und Kandidaten, welche die Prüfung ein erstes Mal nicht bestanden haben, haben das Recht, das letzte Schuljahr an der eigenen oder einer anderen Schule zu wiederholen. Ein Wechsel in die Bildungsgänge, die
+spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind, ist nur bei wichtigen Gründen möglich. *
 2
 
-Sie dürfen eine zweite Prüfung ablegen, vorausgesetzt, dass sie
-
 a
+
+Sie dürfen eine zweite Prüfung ablegen, vorausgesetzt, dass sie
 
 den Unterricht des letzten Schuljahrs an der betreffenden Schule wiederholt haben und
 b
@@ -981,6 +978,11 @@ wiederum präsentiert haben.
 3
 Wer zweimal eine schweizerisch anerkannte Maturitätsprüfung nicht bestanden hat, wird zu keiner weiteren Maturitätsprüfung unter Aufsicht des Kantons
 zugelassen.
+
+433.121.1
+
+20
+
 Art. 57
 Umfang der Prüfung
 1
@@ -999,15 +1001,6 @@ festgelegt.
 
 Besteht ein Prüfungsfach aus mehreren Teilfächern, sind bei der Prüfung und
 der Bewertung alle Teilfächer zu berücksichtigen.
-
-1)
-
-BSG 439.181.1
-
-21
-
-433.121.1
-
 Art. 58
 Maturitätsfächer
 1
@@ -1032,6 +1025,14 @@ Immersionsfächer in der Immersionssprache geprüft.
 2
 
 In Bildungsgängen, die besondere Begabungen unterstützen, wird die Maturitätsprüfung in zwei Teilprüfungen aufgeteilt. Die erste Teilprüfung in den Fächern, welche gemäss Lektionentafel zu diesem Zeitpunkt abgeschlossen werden, findet ein Jahr vor Abschluss des Bildungsgangs statt.
+1)
+
+BSG 439.181.1
+
+21
+
+433.121.1
+
 3
 
 Werden die besonderen Begabungen in einem ordentlichen Bildungsgang unterstützt, kann die Maturitätsprüfung in zwei Teilprüfungen aufgeteilt werden.
@@ -1056,11 +1057,6 @@ Mündliche Prüfung
 1
 Die mündliche Prüfung wird von den Lehrkräften in Anwesenheit der Expertin
 oder des Experten abgenommen. Diese oder dieser ist berechtigt, die Kandidatinnen und Kandidaten im Rahmen der Prüfungszeit zusätzlich zu prüfen.
-
-22
-
-433.121.1
-
 2
 
 Die Expertin oder der Experte stellt durch geeignete Massnahmen sicher,
@@ -1082,12 +1078,16 @@ Schüler gemäss Artikel 60 Absätze 2 und 3.
 2
 Entsprechende Gesuche sind der Präsidentin oder dem Präsidenten der KMK
 mit einer Stellungnahme der Schulleitung in der Regel zwei Jahre vor Prüfungsbeginn einzureichen. *
+
+433.121.1
+
+22
+
 Art. 64
 Erfahrungs- und Prüfungsnoten
 1
-Für jedes Maturitätsfach mit Ausnahme der Maturaarbeit wird eine Erfahrungsnote ermittelt. Diese ist das ungerundete arithmetische Mittel der Zeugnisnoten
-des letzten Schuljahrs, in dem das Fach unterrichtet worden ist. Wird das Fach
-im ganzen letzten Ausbildungsjahr unterrichtet, so entspricht die Erfahrungsnote der Note im letzten Zeugnis des gymnasialen Bildungsgangs.
+Für jedes Maturitätsfach mit Ausnahme der Maturaarbeit wird eine Erfahrungsnote ermittelt. Diese ist das ungerundete arithmetische Mittel der Zeugnisnoten des letzten Schuljahrs, in dem das Fach unterrichtet worden ist. Wird
+das Fach im ganzen letzten Ausbildungsjahr unterrichtet, so entspricht die Erfahrungsnote der Note im letzten Zeugnis des gymnasialen Bildungsgangs.
 2
 
 An Mittelschulen privater Anbieter mit anerkanntem Maturitätsabschluss legt
@@ -1103,17 +1103,10 @@ Die Maturitätsnote in den fünf Prüfungsfächern ist das auf eine ganze oder
 halbe Zahl gerundete arithmetische Mittel aus der Erfahrungs- und Prüfungsnote. X,25 und X,75 werden aufgerundet.
 2
 
-Die Maturitätsnote für die Maturaarbeit ist die Zeugnisnote im ersten Semester
-des letzten Ausbildungsjahrs.
+Die Maturitätsnote für die Maturaarbeit ist die Zeugnisnote im ersten Semester des letzten Ausbildungsjahrs.
 3
 
-Die Maturitätsnote in den übrigen Maturitätsfächern ist die auf die nächstliegende ganze oder halbe Zahl gerundete Erfahrungsnote. X,25 und X,75 werden
-aufgerundet.
-
-23
-
-433.121.1
-
+Die Maturitätsnote in den übrigen Maturitätsfächern ist die auf die nächstliegende ganze oder halbe Zahl gerundete Erfahrungsnote. X,25 und X,75 werden aufgerundet.
 Art. 66
 Bestehensnorm
 1
@@ -1129,12 +1122,16 @@ nicht mehr als vier Noten unter 4 erteilt werden.
 Art. 67
 Feststellung der Ergebnisse
 1
-Im Anschluss an die Prüfung findet eine Sitzung einer bevollmächtigten Vertretung der KMK mit den Expertinnen und Experten sowie den prüfenden Lehrkräften statt. An der Schlusssitzung wird festgestellt, dass die Prüfungsergebnisse
-nach den Bestimmungen dieser Verordnung zustande gekommen sind.
+Im Anschluss an die Prüfung findet eine Sitzung einer bevollmächtigten Vertretung der KMK mit den Expertinnen und Experten sowie den prüfenden Lehrkräften statt. An der Schlusssitzung wird festgestellt, dass die Prüfungsergebnisse nach den Bestimmungen dieser Verordnung zustande gekommen sind.
 2
 
 Nach dieser Sitzung eröffnet die Schulleitung die Ergebnisse im Namen der
 KMK mit schriftlicher Rechtsmittelbelehrung.
+
+23
+
+433.121.1
+
 Art. 68
 Maturitätsausweis
 1
@@ -1160,10 +1157,6 @@ Art. 69 *
 
 …
 
-24
-
-433.121.1
-
 3 Fachmittelschulbildungsgänge
 3.1 Aufnahmen
 3.1.1 Aufnahmezeitpunkt
@@ -1180,6 +1173,11 @@ Aufnahmen aus dem 9. Schuljahr
 1
 Die Aufnahmen aus dem 9. Schuljahr erfolgen aufgrund einer Empfehlung der
 abgebenden Schule oder einer Prüfung.
+
+433.121.1
+
+24
+
 2
 
 Schülerinnen und Schüler aus einer privaten Schule können aufgrund einer
@@ -1211,13 +1209,7 @@ b
 der Teamfähigkeit und der Selbstkompetenz sowie
 der Qualität der Auseinandersetzung mit dem Berufsfeld im Rahmen des
 Berufswahlprozesses.
-
-25
-
-433.121.1
-
 3
-
 Die Beurteilung richtet sich im Übrigen sinngemäss nach Einzelheiten zum
 Empfehlungsverfahren für den Besuch des gymnasialen Unterrichts im 9.
 Schuljahr (Anhang 2).
@@ -1240,6 +1232,10 @@ Bewertungskriterien durchgeführt werden, ist möglich.
 
 Die Bestimmungen zum Prüfungsverfahren finden sich in Anhang 7a.
 
+25
+
+433.121.1
+
 Art. 75
 5 Aufnahmeentscheid aufgrund der Prüfung
 1
@@ -1253,7 +1249,9 @@ Art. 76
 6 Zulassungsbeschränkung
 1
 Im Falle von Zulassungsbeschränkungen gemäss Artikel 21 MiSV erhalten
-Kandidatinnen und Kandidaten mit positivem Empfehlungsentscheid bei der gemäss Artikel 74 durchgeführten Aufnahmeprüfung für alle eine Gutschrift von einem Punkt.
+Kandidatinnen und Kandidaten mit positivem Empfehlungsentscheid bei der
+gemäss Artikel 74 durchgeführten Aufnahmeprüfung für alle eine Gutschrift von
+einem Punkt.
 2
 
 Übersteigt die Zahl der aufzunehmenden Schülerinnen und Schüler die Aufnahmekapazität, werden diejenigen Kandidatinnen und Kandidaten mit den
@@ -1266,11 +1264,6 @@ Art. 77
 Aufnahmen von Kandidatinnen und Kandidaten, deren Alter mehr als ein Jahr
 über dem Referenzalter liegt, erfolgen aufgrund einer Prüfung gemäss Artikel
 74.
-
-26
-
-433.121.1
-
 2
 
 Die Kandidatinnen und Kandidaten melden sich bis Mitte Februar auf besonderem Formular bei der zuständigen Fachmittelschule zur Prüfung an.
@@ -1288,6 +1281,10 @@ die eine Kostengutsprache vorliegt.
 Die Aufnahme erfolgt gemäss Artikel 7 Absatz 1 provisorisch und sofern freie
 Plätze vorhanden sind. Regionale Schulabkommen bleiben vorbehalten.
 
+433.121.1
+
+26
+
 3.1.3 Aufnahmen auf Beginn des 10. Schuljahrs im
 französischsprachigen Kantonsteil
 Art. 79
@@ -1299,7 +1296,8 @@ Die Aufnahmen aus dem 9. Schuljahr erfolgen aufgrund der Beurteilung der
 abgebenden Schule oder einer Prüfung.
 2
 
-Die Eltern melden Schülerinnen und Schüler, die einen Fachmittelschulbildungsgang besuchen wollen, bis Ende Januar auf besonderem Formular bei ihrer Schulleitung an.
+Die Eltern melden Schülerinnen und Schüler, die einen Fachmittelschulbildungsgang besuchen wollen, bis Ende Januar auf besonderem Formular bei
+ihrer Schulleitung an.
 Art. 80
 2 Beurteilung
 1
@@ -1315,23 +1313,17 @@ c
 d
 
 Niveau AAA:
-Niveau AAB:
-Niveau AAC/ABB:
-Niveau BBB:
-
 12,5 Punkte,
+Niveau AAB:
 13 Punkte,
+Niveau AAC/ABB:
 13,5 Punkte,
+Niveau BBB:
 14 Punkte.
-
-27
-
-433.121.1
-
 3
-
-Falls eine oder mehrere Noten ungenügend sind, erfolgt eine Aufnahme, wenn
-das oben verlangte Total mit dem oder den daraus folgenden niedrigeren Niveaus erreicht wird.
+Falls eine oder mehrere Noten ungenügend sind, erfolgt eine Aufnahme,
+wenn das oben verlangte Total mit dem oder den daraus folgenden niedrigeren
+Niveaus erreicht wird.
 Art. 81
 3 Entscheid aufgrund der Beurteilung
 1
@@ -1340,8 +1332,7 @@ Beurteilung und eröffnet diesen den Eltern mit einer Verfügung.
 2
 
 Erfolgt keine prüfungsfreie Aufnahme, können die Eltern die Schülerin oder
-den Schüler bis Mitte Februar bei der zuständigen Fachmittelschule zur Prüfung
-gemäss Artikel 82 anmelden.
+den Schüler bis Mitte Februar bei der zuständigen Fachmittelschule zur Prüfung gemäss Artikel 82 anmelden.
 Art. 82
 4 Prüfung
 1
@@ -1349,6 +1340,10 @@ Die Prüfung findet vor Ende März statt.
 2
 
 Die Bestimmungen zum Prüfungsverfahren finden sich in Anhang 7b.
+
+27
+
+433.121.1
 
 Art. 83
 5 Aufnahmeentscheid aufgrund der Prüfung
@@ -1363,7 +1358,9 @@ Art. 84
 6 Zulassungsbeschränkung
 1
 Im Falle von Zulassungsbeschränkungen gemäss Artikel 21 MiSV erhalten
-Kandidatinnen und Kandidaten mit positivem Empfehlungsentscheid bei der gemäss Artikel 82 durchgeführten Aufnahmeprüfung für alle eine Gutschrift von einem Punkt.
+Kandidatinnen und Kandidaten mit positivem Empfehlungsentscheid bei der
+gemäss Artikel 82 durchgeführten Aufnahmeprüfung für alle eine Gutschrift von
+einem Punkt.
 2
 
 Übersteigt die Zahl der aufzunehmenden Schülerinnen und Schüler die Aufnahmekapazität, werden diejenigen Kandidatinnen und Kandidaten mit den
@@ -1379,11 +1376,6 @@ Aufnahmen von Kandidatinnen und Kandidaten, deren Alter mehr als ein Jahr
 2
 
 Die Kandidatinnen und Kandidaten melden sich bis Mitte Februar auf besonderem Formular bei der zuständigen Fachmittelschule zur Prüfung an. *
-
-28
-
-433.121.1
-
 Art. 86
 2 Aufnahmen aus anderen Kantonen
 1
@@ -1402,27 +1394,31 @@ bestehende Klasse eines Fachmittelschulbildungsganges aufgenommen werden, sofern
 2
 
 Die Aufnahmen erfolgen aufgrund einer Prüfung. Die Artikel 74 bis 78 bzw. Artikel 82 bis 86 gelten sinngemäss.
+
+433.121.1
 3
+
+28
+
+Auf eine Prüfung kann verzichtet werden, wenn *
 
 a
 
 b
 
-Auf eine Prüfung kann verzichtet werden, wenn *
 ein Schulwechsel aus zwingenden Gründen notwendig ist, insbesondere
 bei einem Wohnortswechsel oder wenn die Voraussetzungen für den Besuch eines Bildungsgangs, der besondere Begabungen unterstützt, nicht
 mehr erfüllt sind, und
-die Schülerin oder der Schüler in das entsprechende Schuljahr einer Fachmittelschule, deren Abschlussausweise schweizerisch anerkannt sind, eintreten könnte oder diese bereits besucht und weiterhin besuchen könnte.
+die Schülerin oder der Schüler in das entsprechende Schuljahr einer
+Fachmittelschule, deren Abschlussausweise schweizerisch anerkannt
+sind, eintreten könnte oder diese bereits besucht und weiterhin besuchen
+könnte.
 
 3.1.5 Aufnahmen besonders Begabter in ordentliche
 Fachmittelschulbildungsgänge
 Art. 88
 1
 Für die spezielle Förderung besonders Begabter in ordentlichen Fachmittelschulbildungsgängen gelten die Bestimmungen von Artikel 35 für den gymnasialen Bildungsgang sinngemäss.
-
-29
-
-433.121.1
 
 3.1.6 Aufnahmen in das Fachmaturitätsmodul
 Art. 89
@@ -1448,28 +1444,28 @@ Die Aufnahme in das Fachmaturitätsmodul Pädagogik erfolgt im deutschsprachigen
 a*
 
 ein Fachmittelschulausweis mit beiden Berufsfeldern Gesundheit und Soziale Arbeit vorliegt,
-b * die Summe der Fachmittelschulausweisnoten für die Fächer erste Landessprache, zweite Landessprache, Mathematik und Naturwissenschaften
-mindestens 16 Notenpunkte beträgt, wobei keine Einzelnote unter 3,5 liegen darf, und
+
+29
+
+433.121.1
+
+b*
+
+die Summe der Fachmittelschulausweisnoten für die Fächer erste Landessprache, zweite Landessprache, Mathematik und Naturwissenschaften mindestens 16 Notenpunkte beträgt, wobei keine Einzelnote unter 3,5
+liegen darf, und
 c * die Aufnahme spätestens ein Jahr nach dem Erwerb des Fachmittelschulausweises erfolgt.
 4
 Die Aufnahme in das Fachmaturitätsmodul Pädagogik erfolgt im französischsprachigen Kantonsteil, falls *
 a
-b
-
-c
 
 ein Fachmittelschulausweis mit den Berufsfeldern Pädagogik und Soziale
 Arbeit oder Gesundheit vorliegt,
-die Summe der Fachmittelschulausweisnoten für die Fächer erste Landessprache, zweite Landessprache, Mathematik und Naturwissenschaften
-mindestens 16 Notenpunkte beträgt, wobei keine Einzelnote unter 3.5 liegen darf, und
+b
+die Summe der Fachmittelschulausweisnoten für die Fächer erste Landessprache, zweite Landessprache, Mathematik und Naturwissenschaften mindestens 16 Notenpunkte beträgt, wobei keine Einzelnote unter 3.5
+liegen darf, und
+c
 die Aufnahme spätestens ein Jahr nach dem Erwerb des Fachmittelschulausweises erfolgt.
-
-30
-
-433.121.1
-
 5
-
 Die Aufnahme in das Fachmaturitätsmodul eines Berufsfelds, für welches kein
 Fachmittelschulausweis vorliegt, erfolgt unter Vorbehalt von Kompensationsleistungen gemäss Lehrplan. *
 6
@@ -1483,7 +1479,8 @@ Fachmaturitätsmodul anmelden.
 Art. 90
 Anforderungen an das Praktikum
 1
-Für das Berufsfeld Gesundheit muss das Praktikum in einer Institution des Bereichs Gesundheit absolviert werden und es besteht aus
+Für das Berufsfeld Gesundheit muss das Praktikum in einer Institution des
+Bereichs Gesundheit absolviert werden und es besteht aus
 a
 b
 
@@ -1498,6 +1495,10 @@ Für andere Berufsfelder entspricht das Praktikum mindestens den Minimalanforder
 4
 
 Über die Anerkennung des Praktikums entscheidet die Schulleitung der Fachmittelschule.
+
+433.121.1
+
+30
 
 3.2 Promotionen
 3.2.1 Promotionen im Fachmittelschulbildungsgang, der zum
@@ -1521,13 +1522,7 @@ Mathematik,
 Lernbereich Naturwissenschaften,
 Lernbereich Sozialwissenschaften,
 Lernbereich Musische Aktivitäten und Sport.
-
-31
-
-433.121.1
-
 2
-
 Im deutschsprachigen Kantonsteil sind im zweiten und dritten FMS-Jahr zusätzlich die Zeugnisnoten in den Lernbereichen Berufsfeld Gesundheit und
 Berufsfeld Soziale Arbeit für die Promotion massgebend. *
 3
@@ -1557,10 +1552,14 @@ Art. 93
 Zeugnisse
 1
 Die Zeugnisnote bewertet die Gesamtleistung während der Zeugnisperiode.
+
+31
+
+433.121.1
+
 2
 
-Die Zeugnisnote der Lernbereiche ist der gerundete Durchschnitt der Teilnoten
-(Zeugnisnoten der Teilfächer). Alle Teilnoten haben dasselbe Gewicht.
+Die Zeugnisnote der Lernbereiche ist der gerundete Durchschnitt der Teilnoten (Zeugnisnoten der Teilfächer). Alle Teilnoten haben dasselbe Gewicht.
 3
 
 Das Zeugnis äussert sich zum Arbeits- und Lernverhalten. *
@@ -1583,18 +1582,13 @@ Zeugnisnoten gesetzt werden.
 
 Die detaillierten Promotionsbestimmungen sind vorgängig in einer Vereinbarung zwischen der Schülerin oder dem Schüler beziehungsweise den Eltern
 und der Schulleitung schriftlich festzuhalten.
-
-32
-
-433.121.1
-
 4
 
 Für besonders begabte Schülerinnen und Schüler im französischsprachigen
-Kantonsteil kann die Berufsfeldnote durch die Note für den Unterricht im Bega bungsbereich ersetzt werden.
+Kantonsteil kann die Berufsfeldnote durch die Note für den Unterricht im Begabungsbereich ersetzt werden.
 
-3.2.2 Bewertung in den Fachmaturitätsmodulen Gesundheit und Soziale
-Arbeit *
+3.2.2 Bewertung in den Fachmaturitätsmodulen Gesundheit und
+Soziale Arbeit *
 Art. 95
 Leistungsbeurteilung
 1
@@ -1609,10 +1603,15 @@ Art. 96
 Praktikum
 1
 Wenn die Fachmaturität Gesundheit nicht parallel zu einem andern Bildungsgang erworben wird, kann das Praktikum nur angerechnet und bewertet werden, wenn der dazu gehörige Vorbereitungskurs vollständig absolviert wurde. *
+
+433.121.1
+
+32
+
 2
 
 Die Bewertung des Praktikums für die Berufsfelder Gesundheit und Soziale
-Arbeit bezieht sich auf die Fähigkeiten, auf die zu betreuenden beziehungsweise zu pflegenden Personen eingehen, sich abgrenzen, sich in den Betrieb ein fügen und Zusammenhänge verstehen zu können.
+Arbeit bezieht sich auf die Fähigkeiten, auf die zu betreuenden beziehungsweise zu pflegenden Personen eingehen, sich abgrenzen, sich in den Betrieb einfügen und Zusammenhänge verstehen zu können.
 3
 
 …*
@@ -1636,11 +1635,6 @@ Fallbeispiels und die Bearbeitung von erkannten Zusammenhängen und Problemfelde
 
 Die Fachmittelschule gibt verbindliche Termine für einzelne Arbeitsschritte im
 Zusammenhang mit der Fachmaturitätsarbeit vor. *
-
-33
-
-433.121.1
-
 4
 
 Nicht Einhalten von Terminen wird bei der Beurteilung des Teilbereichs
@@ -1668,6 +1662,11 @@ Art. 97a *
 1
 Im Fachmaturitätsmodul werden die schriftliche Fachmaturitätsarbeit sowie
 deren Präsentation bewertet.
+
+33
+
+433.121.1
+
 2
 
 Die Gesamtnote der Fachmaturitätsarbeit berechnet sich aus der Bewertung
@@ -1688,21 +1687,14 @@ einzufügen und Zusammenhänge verstehen zu können. Im Übrigen gilt Artikel
 
 3.3 Fachmittelschulausweis- und Fachmaturitätsprüfungen
 Art. 98
-
 Zeitpunkt der Prüfungen
-
-34
-
-433.121.1
-
 1
-
-Die Präsidentin oder der Präsident der Kantonalen Prüfungskommission Fachmittelschulen (KPFMS) bestimmt im Einvernehmen mit den Schulleitungen den
-Zeitpunkt der Prüfungen und den Prüfungsplan.
+Die Präsidentin oder der Präsident der Kantonalen Prüfungskommission
+Fachmittelschulen (KPFMS) bestimmt im Einvernehmen mit den Schulleitungen den Zeitpunkt der Prüfungen und den Prüfungsplan.
 Art. 98a * Sonderregelungen
 1
-Die Präsidentin oder der Präsident der KPFMS kann Sonderregelungen für die
-Prüfung einzelner Kandidatinnen oder Kandidaten bewilligen, insbesondere
+Die Präsidentin oder der Präsident der KPFMS kann Sonderregelungen für
+die Prüfung einzelner Kandidatinnen oder Kandidaten bewilligen, insbesondere
 a
 
 für Schülerinnen und Schüler mit geringen Kenntnissen in der Erst- bzw.
@@ -1710,12 +1702,17 @@ Zweitsprache gemäss Artikel 131,
 b
 für behinderte Schülerinnen und Schüler gemäss Artikel 132 und
 c
-für besonders begabte Schülerinnen und Schüler sinngemäss zu Artikel 60
-Absätze 2 und 3 sowie Artikel 94 Absatz 4.
+für besonders begabte Schülerinnen und Schüler sinngemäss zu Artikel
+60 Absätze 2 und 3 sowie Artikel 94 Absatz 4.
 2
 Entsprechende Gesuche sind der Präsidentin oder dem Präsidenten der
 KPFMS mit einer Stellungnahme der Schulleitung in der Regel spätestens zwei
 Jahre vor Prüfungsbeginn einzureichen.
+
+433.121.1
+
+34
+
 Art. 98b * Fachmittelschulausweis und Fachmaturitätszeugnis
 1
 Die Schule stellt Fachmittelschulausweise und Fachmaturitätszeugnisse nach
@@ -1731,14 +1728,6 @@ Für das Berufsfeld Soziale Arbeit wird das Fachmaturitätszeugnis erst ausgehä
 4
 
 Abhanden gekommene Fachmittelschulausweise und Fachmaturitätszeugnisse werden durch ein Duplikat mit Unterschrift der Vorsteherin oder des Vorstehers der Abteilung Mittelschulen ersetzt.
-
-1)
-
-BSG 439.181.1
-
-35
-
-433.121.1
 
 3.3.1 Fachmittelschulausweisprüfungen
 Art. 99
@@ -1767,7 +1756,14 @@ Art. 101
 Wiederholung der Prüfung
 1
 Kandidatinnen und Kandidaten, welche die Prüfung ein erstes Mal nicht bestanden haben, haben das Recht, das letzte Schuljahr an der eigenen oder einer anderen Schule zu wiederholen.
+1)
+
+BSG 439.181.1
+
+35
 2
+
+433.121.1
 
 Sie dürfen eine zweite Prüfung ablegen, vorausgesetzt, dass sie
 
@@ -1785,16 +1781,12 @@ Art. 102
 Umfang der Prüfung
 1
 Die Prüfung soll ermitteln, ob die Kandidatinnen und Kandidaten ausreichend
-auf höhere Fachschulen im gewählten Berufsfeld bzw. in den gewählten Berufsfeldern vorbereitet sind und bezüglich ihrer Allgemeinbildung die Fachhochschulreife erlangt haben.
+auf höhere Fachschulen im gewählten Berufsfeld bzw. in den gewählten
+Berufsfeldern vorbereitet sind und bezüglich ihrer Allgemeinbildung die Fachhochschulreife erlangt haben.
 2
 
 Einerseits ist die Fähigkeit zu logischem, intuitivem, analogem sowie vernetztem Denken, andererseits die Beherrschung von grundlegenden Kenntnissen,
 Fähigkeiten und Fertigkeiten zu prüfen. In der Prüfung ist auf klaren sprachlichen Ausdruck der Kandidatinnen und Kandidaten zu achten.
-
-36
-
-433.121.1
-
 3
 
 Die Prüfung erstreckt sich schwergewichtig auf das Unterrichtspensum der
@@ -1810,22 +1802,30 @@ Fachmittelschulausweisfächer
 Fachmittelschulausweisfächer (FMS-Ausweisfächer) in beiden Kantonsteilen
 sind: *
 a
-erste Landessprache (Deutsch oder Französisch),
 b
-zweite Landessprache (Französisch oder Deutsch),
 c
-dritte Sprache (Englisch),
 d
-Mathematik,
 e
-Lernbereich Naturwissenschaften,
 f
-Lernbereich Sozialwissenschaften,
 g
+h*
+
+erste Landessprache (Deutsch oder Französisch),
+zweite Landessprache (Französisch oder Deutsch),
+dritte Sprache (Englisch),
+Mathematik,
+Lernbereich Naturwissenschaften,
+Lernbereich Sozialwissenschaften,
 Lernbereich Musische Aktivitäten und Sport,
-h* …
+…
+
+433.121.1
 2
+
+36
+
 Weitere FMS-Ausweisfächer im deutschsprachigen Kantonsteil sind: *
+
 a * Lernbereich Berufsfeld Soziale Arbeit und
 b * Lernbereich Berufsfeld Gesundheit.
 3
@@ -1853,11 +1853,6 @@ Die KPFMS trägt die Gesamtverantwortung für die Prüfungen.
 
 Die Schulleitung ist für die ordnungsgemässe Durchführung der schriftlichen
 Prüfungen verantwortlich.
-
-37
-
-433.121.1
-
 3
 
 Die Expertin oder der Experte ist für die ordnungsgemässe Durchführung der
@@ -1885,6 +1880,11 @@ massgebenden Zeugnisnoten des letzten Schuljahrs. *
 
 An Mittelschulen privater Anbieter mit anerkanntem Fachmittelschulabschluss
 legt die Schulleitung die Erfahrungsnoten vor Beginn der Prüfungen durch Verfügung fest.
+
+37
+
+433.121.1
+
 3
 
 Die Prüfungsnote ist das ungerundete arithmetische Mittel der schriftlichen
@@ -1892,8 +1892,8 @@ und mündlichen Prüfungsnote eines Faches.
 Art. 109
 Note für die selbstständige Arbeit
 1
-Die Note für die selbstständige Arbeit wird aufgrund des Arbeitsprozesses, der
-schriftlichen Arbeit und ihrer Präsentation gesetzt.
+Die Note für die selbstständige Arbeit wird aufgrund des Arbeitsprozesses,
+der schriftlichen Arbeit und ihrer Präsentation gesetzt.
 2
 
 Sie wird den Kandidatinnen und Kandidaten spätestens sechs Wochen vor
@@ -1912,11 +1912,6 @@ Die FMS-Ausweisnote für die selbstständige Arbeit ist die Note gemäss Artikel
 Die FMS-Ausweisnote in den übrigen Fachmittelschulausweisfächern ist die
 auf die nächstliegende ganze oder halbe Zahl gerundete Erfahrungsnote. X,25
 und X,75 werden aufgerundet.
-
-38
-
-433.121.1
-
 Art. 111
 Bestehensnorm
 1
@@ -1927,13 +1922,15 @@ c
 
 der ungerundete Durchschnitt aller FMS-Ausweisnoten mindestens 4 beträgt,
 nicht mehr als drei FMS-Ausweisnoten unter 4 erteilt werden und
-die Summe aller Notenabweichungen von 4 nach unten nicht grösser als 2
-ist.
+die Summe aller Notenabweichungen von 4 nach unten nicht grösser als
+2 ist.
 
 Art. 112
 Feststellung der Ergebnisse
 1
-Im Anschluss an die Prüfung findet eine Sitzung einer bevollmächtigten Vertretung der KPFMS mit den Expertinnen und Experten sowie den prüfenden Lehrkräften statt. An der Schlusssitzung wird festgestellt, dass die Prüfungsergebnisse nach den Bestimmungen dieser Verordnung zustande gekommen sind.
+Im Anschluss an die Prüfung findet eine Sitzung einer bevollmächtigten Vertretung der KPFMS mit den Expertinnen und Experten sowie den prüfenden
+Lehrkräften statt. An der Schlusssitzung wird festgestellt, dass die Prüfungsergebnisse nach den Bestimmungen dieser Verordnung zustande gekommen
+sind.
 2
 
 Nach dieser Sitzung eröffnet die Schulleitung die Ergebnisse im Namen der
@@ -1942,8 +1939,10 @@ Art. 113 *
 
 …
 
+433.121.1
 Art. 114 *
 
+38
 …
 
 3.3.2 Fachmaturitätsprüfungen Gesundheit und Soziale Arbeit *
@@ -1968,10 +1967,6 @@ Die Prüfung besteht aus einer kurzen Präsentation der Arbeit und einer Verteid
 
 Die Prüfung erfolgt mündlich und dauert 30 Minuten.
 
-39
-
-433.121.1
-
 3
 
 Bewertet werden insbesondere die Klarheit der Präsentation und der Darstellung der Zusammenhänge und Problemfelder sowie die Argumentation bei der
@@ -1982,11 +1977,12 @@ Zuständigkeit
 Die KPFMS trägt die Gesamtverantwortung für die Prüfung.
 2
 
-Die Prüfung wird von der FMS-Betreuungsperson in Anwesenheit einer Expertin oder eines Experten der KPFMS abgenommen. Die Expertin bzw. der Experte ist berechtigt, im Rahmen der Prüfungszeit zusätzlich zu prüfen. *
+Die Prüfung wird von der FMS-Betreuungsperson in Anwesenheit einer Expertin oder eines Experten der KPFMS abgenommen. Die Expertin bzw. der
+Experte ist berechtigt, im Rahmen der Prüfungszeit zusätzlich zu prüfen. *
 3
 
-Die Bewertung erfolgt durch die FMS-Betreuungsperson und die Expertin bzw.
-den Experten. *
+Die Bewertung erfolgt durch die FMS-Betreuungsperson und die Expertin
+bzw. den Experten. *
 4
 
 Die Expertin oder der Experte stellt durch geeignete Massnahmen sicher,
@@ -1995,6 +1991,11 @@ Art. 119
 Bestehensnorm und Note der Fachmaturitätsarbeit
 1
 Die Prüfung ist bestanden, wenn sie mindestens als genügend bewertet wurde.
+
+39
+
+433.121.1
+
 2
 
 Die Fachmaturitätsarbeit wird mit einer Gesamtnote bewertet, wobei der
@@ -2005,9 +2006,9 @@ Wird die Prüfung als ungenügend bewertet, kann sie innert vier Wochen einmal w
 Art. 120
 Feststellung der Ergebnisse
 1
-Die Expertin oder der Experte ist von der KPFMS bevollmächtigt, am Ende der
-Prüfung nach Anhören der prüfenden Lehrkräfte und allenfalls der Vertretung
-des Praktikumsbetriebs festzustellen, dass das Prüfungsergebnis nach den Bestimmungen dieser Verordnung zustande gekommen sind.
+Die Expertin oder der Experte ist von der KPFMS bevollmächtigt, am Ende
+der Prüfung nach Anhören der prüfenden Lehrkräfte und allenfalls der Vertre tung des Praktikumsbetriebs festzustellen, dass das Prüfungsergebnis nach
+den Bestimmungen dieser Verordnung zustande gekommen sind.
 2
 
 Danach eröffnet die Expertin oder der Experte das Ergebnis im Namen der
@@ -2021,11 +2022,6 @@ Art. 121a * Anmeldung
 1
 Die Anmeldung zur Fachmaturitätsprüfung Pädagogik erfolgt spätestens bis
 31. Januar.
-
-40
-
-433.121.1
-
 Art. 121b * Zulassung
 1
 Die Kandidatin oder der Kandidat wird im deutschsprachigen Kantonsteil zu
@@ -2044,14 +2040,17 @@ zu den Prüfungen für die Fachmaturität Pädagogik zugelassen,wenn
 a
 b
 
-c
-
 der vierwöchige Fremdsprachenaufenthalt in einer deutschsprachigen Region nachgewiesen wird,
 das pädagogische Vorpraktikum von zwei Wochen für Kandidatinnen und
 Kandidaten mit einem Fachmittelschulausweis mit Berufsfeld Pädagogik
 und Soziale Arbeit beziehungsweise von vier Wochen für Kandidatinnen
-und Kandidaten mit einem Fachmittelschulausweis mit anderem Berufsfeld
-absolviert wurde und
+und Kandidaten mit einem Fachmittelschulausweis mit anderem Berufsfeld absolviert wurde und
+
+433.121.1
+c
+
+40
+
 die Gesamtnote für die Fachmaturitätsarbeit mindestens genügend ist.
 
 Art. 121c * Prüfung
@@ -2076,11 +2075,6 @@ oder des Experten abgenommen. Diese oder dieser ist berechtigt, die Kandidatinne
 
 Die Expertin oder der Experte stellt durch geeignete Massnahmen sicher,
 dass der Ablauf der Prüfung in einem Beschwerdefall dargelegt werden kann.
-
-41
-
-433.121.1
-
 Art. 121f * Bestehensnorm und Noten
 1
 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet.
@@ -2097,7 +2091,14 @@ die Summe der Notenabweichung der fünf Prüfungsfächer von 4 nach unten beträ
 
 Art. 121g * Feststellung der Ergebnisse
 1
-Im Anschluss an die Prüfung findet eine Sitzung einer bevollmächtigten Vertretung der KPFMS mit den Expertinnen und Experten sowie den prüfenden Lehrkräften statt. An der Schlusssitzung wird festgestellt, dass die Prüfungsergebnisse nach den Bestimmungen dieser Verordnung zustande gekommen sind.
+Im Anschluss an die Prüfung findet eine Sitzung einer bevollmächtigten Vertretung der KPFMS mit den Expertinnen und Experten sowie den prüfenden
+Lehrkräften statt. An der Schlusssitzung wird festgestellt, dass die Prüfungsergebnisse nach den Bestimmungen dieser Verordnung zustande gekommen
+sind.
+
+41
+
+433.121.1
+
 2
 
 Nach dieser Sitzung eröffnet die Schulleitung die Ergebnisse im Namen der
@@ -2114,24 +2115,18 @@ Aufnahmebedingung
 In den Vorbereitungskurs auf die Ergänzungsprüfung werden nur Studierende
 mit Berufsmaturitätsausweis aufgenommen.
 Art. 123
-Anmeldung, Schulgeld
+Anmeldung, Einschreibegebühr *
 1
 Die Kandidatinnen und Kandidaten für die kantonalen Bildungsgänge melden
-sich auf besonderem Formular bis Ende März bei der Schulleitung an. Gleich zeitig mit der Anmeldung sind die ersten 100 Franken des Schulgelds für das 1.
-Semester zu bezahlen.
+sich auf besonderem Formular bis Mitte März bei der Schulleitung an. Mit der
+Anmeldung wird die Einschreibegebühr fällig. *
 2
 
-Der Rest des Schulgelds für das 1. Semester ist bis Mitte Mai, das Schulgeld
-für das 2. Semester bis Ende Dezember zu bezahlen.
-
-42
-
-433.121.1
+…*
 
 3
 
-Bei Abmeldungen nach den Zahlungsterminen werden einbezahlte Schulgelder nicht zurückerstattet, ausser die Abmeldung erfolgt wegen Nichtbestehens
-der Berufsmaturitätsprüfung. *
+Als definitiv angemeldet gilt, wer bis Mitte Mai die Anmeldung schriftlich bestätigt hat. *
 Art. 123a * Lehrplan
 1
 Der Unterricht des Vorbereitungskurses auf die Ergänzungsprüfung richtet
@@ -2144,9 +2139,17 @@ Zur Ergänzungsprüfung an der betreffenden Schule wird zugelassen, wer
 a
 b
 
+1)
+
 den Unterricht regelmässig besucht und
 die im Rahmen des Unterrichts verlangten Arbeiten vollständig erledigt
 hat.
+
+SR 413.14
+
+433.121.1
+
+42
 
 Art. 125
 Ergänzungsprüfungen
@@ -2158,33 +2161,47 @@ Berufsmaturitätszeugnisses zu den universitären Hochschulen. *
 
 Die Kantonale Maturitätskommission übernimmt für die Ergänzungsprüfungen
 die gleichen Aufgaben wie für die gymnasialen Maturitätsprüfungen. *
+3
+
+Sie erlässt Weisungen für die Passerellenprüfungen. *
 
 4.2 Vorbereitungskurse auf den Eintritt in bestimmte
 Hochschulstudiengänge
 Art. 126
-Aufnahmeverfahren
+
+Aufnahmeverfahren für Vorbereitungskurse Gestalten bzw. Musik *
 1
-Für das Aufnahmeverfahren in Vorbereitungskurse im Bereich Gestalten gelten die Bestimmungen der Direktionsverordnung vom 6. April 2006 über die
-Berufsbildung, die Weiterbildung und die Berufsberatung (BerDV) 2).
+Im Aufnahmeverfahren für die Vorbereitungskurse Gestalten wird abgeklärt,
+ob das entsprechende Potenzial für ein Hochschulstudium vorhanden ist. *
 2
 
-Für das Aufnahmeverfahren in Vorbereitungskurse im Bereich Musik findet
-eine Abklärung statt, ob das Potenzial für ein Hochschulstudium vorhanden ist.
+Zur Aufnahmeprüfung wird zugelassen, wer mit einer Hausarbeit zu einem
+vorgegebenen Thema eine genügende Bewertung erzielt und über einen zum
+Hochschulstudium berechtigenden allgemeinbildenden Abschluss der Sekundarstufe II verfügt. *
+3
 
-1)
-2)
+In der Aufnahmeprüfung wird durch das Lösen von gestalterischen Aufgaben
+sowie einem Aufnahmegespräch die besondere Eignung abgeklärt. Die Bewertung der Aufnahmeprüfung erfolgt in Punkten. *
+4
 
-SR 413.14
-BSG 435.111.1
+Die aufnehmende Schule eröffnet den Kandidatinnen und Kandidaten den
+Aufnahmeentscheid mit einer Verfügung. *
+5
 
-43
+Bei Misserfolg kann die Prüfung zweimal wiederholt werden. *
 
-433.121.1
-
+Art. 126a *
+1
+Im Aufnahmeverfahren für die Vorbereitungskurse Musik wird abgeklärt, ob
+das entsprechende Potenzial für ein Hochschulstudium vorhanden ist.
 Art. 127
 Übertritt in die Hochschulstudiengänge
 1
 Der Übertritt in die Hochschulstudiengänge erfolgt gemäss der entsprechenden Hochschulgesetzgebung.
+
+43
+
+433.121.1
 
 5 Kantonale Mittelschulen
 5.1 Unterricht, Schuljahresbeginn, Unterrichts- und Klassenorganisation
@@ -2211,7 +2228,9 @@ Integration von Schülerinnen und Schülern mit geringen Kenntnissen in der Erst
 Für Schülerinnen und Schüler, die den Unterricht in der Erst- bzw. Zweitsprache erst seit dem 6. Schuljahr oder später besucht haben, wird das entsprechende Aufnahmeverfahren angepasst.
 2
 
-Die Schulleitung kann nach Anhören der Lehrkräfte in höchstens zwei Sprachfächern individuelle Lernziele verfügen. Vorbehalten bleiben Artikel 63 und 107.
+Die Schulleitung kann nach Anhören der Lehrkräfte in höchstens zwei
+Sprachfächern individuelle Lernziele verfügen. Vorbehalten bleiben Artikel 63
+und 107.
 3
 
 Sofern individuelle Lernziele verfügt worden sind, kann die Schulleitung der
@@ -2220,15 +2239,15 @@ zuständigen Behörde Sonderregelungen für das Abschlussverfahren beantragen. V
 
 Die Abteilung Mittelschulen kann auf Antrag der Schulleitung pro Schülerin
 oder Schüler höchstens 40 Stützlektionen bewilligen.
-
-44
-
-433.121.1
-
 Art. 132
 Integration von Behinderten
 1
 Für Behinderte kann die zuständige Schulleitung das Aufnahmeverfahren individuell anpassen.
+
+433.121.1
+
+44
+
 2
 
 Die Schulleitung kann nach Anhören der Lehrkräfte besondere Hilfsmittel erlauben, individuelle Lernziele festlegen oder die Dauer des Bildungsgangs
@@ -2236,7 +2255,8 @@ nachobligatorisch individuell verlängern. Diese Sonderregelungenwerden
 schriftlich festgehalten. Vorbehalten bleiben Artikel 63 und 107.
 3
 
-Die Schulleitung kann der zuständigen Behörde Sonderregelungen für das Abschlussverfahren beantragen. Vorbehalten bleiben Artikel 63 und 107.
+Die Schulleitung kann der zuständigen Behörde Sonderregelungen für das
+Abschlussverfahren beantragen. Vorbehalten bleiben Artikel 63 und 107.
 
 5.3 Absenzen und Dispensationen ab 10. Schuljahr
 Art. 133
@@ -2277,21 +2297,20 @@ Nicht voraussehbare Absenzen gelten insbesondere aus folgenden Gründen
 als entschuldigt:
 a
 b
+c
 
 Krankheit,
 Unfall,
+Todesfall in der Familie.
 
 45
 
 433.121.1
 
-c
-
-Todesfall in der Familie.
-Voraussehbare Absenzen können insbesondere aus folgenden Gründen als
-entschuldigt anerkannt werden:
 4
 
+Voraussehbare Absenzen können insbesondere aus folgenden Gründen als
+entschuldigt anerkannt werden:
 a
 b
 c
@@ -2311,7 +2330,8 @@ Häufen sich bei unmündigen Schülerinnen oder Schülern Absenzen oder Verspät
 Art. 135
 Dispensationen
 1
-Dispensationsgesuche sind spätestens acht Tage im Voraus schriftlich und begründet bei der Schulleitung einzureichen.
+Dispensationsgesuche sind spätestens acht Tage im Voraus schriftlich und
+begründet bei der Schulleitung einzureichen.
 2
 
 Dispensationen sind insbesondere möglich
@@ -2347,12 +2367,12 @@ Nicht begründete oder der Klassenlehrkraft nicht ordnungsgemäss gemeldete
 Absenzen gelten als unentschuldigt.
 2
 
-Bei unentschuldigten Absenzen können Massnahmen gemäss Artikel 44 MiSG
-[BSG 433.12] ergriffen werden.
-
-46
+Bei unentschuldigten Absenzen können Massnahmen gemäss Artikel 44
+MiSG [BSG 433.12] ergriffen werden.
 
 433.121.1
+
+46
 
 Art. 137
 
@@ -2397,8 +2417,8 @@ nach der Verordnung vom 2. Juli 1980 über die Taggelder und die Reiseentschädi
 
 Den Hauptexpertinnen und Hauptexperten werden die Taggelder und Spesen
 nach der Verordnung über die Taggelder und die Reiseentschädigungen der
-Mitglieder staatlicher Kommissionen sowie jährlich folgende nach Anzahl der zu
-Prüfenden im betreuten Fach abgestufte Entschädigung ausgerichtet: *
+Mitglieder staatlicher Kommissionen sowie jährlich folgende nach Anzahl der
+zu Prüfenden im betreuten Fach abgestufte Entschädigung ausgerichtet: *
 a*
 b*
 c*
@@ -2451,45 +2471,46 @@ Entschädigung für Maturitätsprüfungen-, FMS-Ausweisprüfungen
 und Fachmaturitätsprüfungen
 1
 Die Entschädigung der Expertinnen und Experten beträgt pro zweistündige
-Prüfung zwölf Franken, pro dreistündige Prüfung 18 Franken und pro vierstündige Prüfung 24 Franken. Es wird mindestens der Betrag für acht Prüfungen
-ausgerichtet.
+Prüfung 14 Franken, pro dreistündige Prüfung 20 Franken und pro vierstündige
+Prüfung 26 Franken. Es wird mindestens der Betrag für acht Prüfungen ausgerichtet. *
 2
 
-Die Entschädigung der Expertinnen und Experten beträgt für alle mündlich geprüften Fächer pro Kandidatin oder Kandidat 15 Franken. Es wird mindestens
-der Betrag für acht Prüfungen pro Halbtag oder zwölf Prüfungen pro Tag ausgerichtet.
-3
-
-Die Entschädigung der Expertinnen und Experten für die Korrektur der Fachmaturitätsarbeit und die Fachmaturitätsprüfung beträgt pauschal 150 Franken
-pro Kandidatin oder Kandidaten. *
-
-48
+Die Entschädigung der Expertinnen und Experten beträgt für alle mündlich
+geprüften Fächer pro Kandidatin oder Kandidaten 18 Franken, wobei pro Prüfungshalbtag mindestens der Betrag für sechs Prüfungen ausgerichtet wird.
+Pro Schule wird mindestens die Entschädigung für acht Prüfungen ausgerichtet. *
 
 433.121.1
 
+48
+
+3
+
+Die Entschädigung der Expertinnen und Experten für die Korrektur der Fachmaturitätsarbeit und die Fachmaturitätsprüfung beträgt pauschal 250 Franken
+pro Kandidatin oder Kandidaten. *
 4
 
 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.
 Art. 142
-Entschädigung für Schlusssitzung und Besprechungen
+Weitere Entschädigungen *
 1
-Die Entschädigung der Expertinnen und Experten für die Teilnahme an der
-Schlusssitzung oder an Besprechungen beträgt 15 Franken, sofern sie gleichentags an den Prüfungen beteiligt waren und dafür entschädigt werden.
+Für Besprechungen, die von einer Hauptexpertin oder einem Hauptexperten
+einberufen werden, richtet sich die Entschädigung der Expertinnen und Experten nach der Verordnung über die Taggelder und die Reiseentschädigung der
+Mitglieder staatlicher Kommissionen. *
 2
 
-In den übrigen Fällen richtet sich die Entschädigung der Expertinnen und Experten nach der Verordnung über die Taggelder und die Reiseentschädigung
-der Mitglieder staatlicher Kommissionen.
-Art. 142a * Entschädigung für Prüfungsevaluationen und -berichte
-1
-Die Entschädigung für die von der zuständigen Kommission oder der zuständigen Stelle der Erziehungsdirektion angeordneten Evaluationsberichte zu Prüfungsserien beträgt 300 Franken pro Prüfungsserie.
-2
+Für von der zuständigen Kommission oder der zuständigen Stelle der Erziehungsdirektion angeordnete Evaluationsberichte wird pro Prüfungsserie eine
+Entschädigung von 300 Franken ausgerichtet. *
+3
 
-Die Entschädigung für die Prüfungsberichte der Expertinnen und Experten zuhanden der Hauptexpertin oder des Hauptexperten beträgt 60 Franken pro Bericht.
+Für deutlich über die normale Beanspruchung hinausgehende Experten- oder
+Hauptexpertentätigkeiten, insbesondere im Zusammenhang mit Beschwerdeverfahren, kann durch die Präsidentin oder den Präsidenten der Prüfungskommission bzw. durch die Hauptexpertin bzw. den Hauptexperten eine Entschädigung von 30 Franken pro Stunde ausgerichtet werden. *
+Art. 142a * …
 Art. 142b * Entschädigung an Schweizerschulen im Ausland
 1
-Die Expertentätigkeit an Schweizerschulen im Ausland wird pauschal mit 3000
-Franken entschädigt. Diese Entschädigung umfasst Korrektur und Teilnahme an
-schriftlichen und mündlichen Prüfungen sowie das Verfassen eines Berichts zuhanden der Kantonalen Maturitätskommission. Zusätzlich werden die effektiven
-Spesen vergütet.
+Die Expertentätigkeit an Schweizerschulen im Ausland wird pauschal mit
+3000 Franken entschädigt. Diese Entschädigung umfasst Korrektur und Teilnahme an schriftlichen und mündlichen Prüfungen sowie das Verfassen eines
+Berichts zuhanden der Kantonalen Maturitätskommission. Zusätzlich werden
+die effektiven Spesen vergütet.
 Art. 143
 
 Ergänzungsprüfungen Passerelle Berufsmaturität – universitäre
@@ -2501,32 +2522,32 @@ Konferenz der Schulleitungen der Gymnasien
 1
 Der Präsidentin oder dem Präsidenten wird eine Entschädigung von 3000
 Franken pro Jahr ausgerichtet. *
-2
-
-Der Sekretärin oder dem Sekretär wird eine Entschädigung von 1500 Franken
-pro Jahr ausgerichtet.
 
 49
 
 433.121.1
 
+2
+
+Der Sekretärin oder dem Sekretär wird eine Entschädigung von 1500 Franken
+pro Jahr ausgerichtet.
 Art. 145
 Schulkommissionen
 1
-Den Präsidentinnen und Präsidenten der Schulkommissionen werden die Taggelder und Spesen nach der Verordnung vom 2. Juli 1980 über die Taggelder
-und die Reiseentschädigung der Mitglieder staatlicher Kommissionen sowie
-eine Entschädigung von 900 Franken pro Jahr ausgerichtet.
+Den Präsidentinnen und Präsidenten der Schulkommissionen werden die
+Taggelder und Spesen nach der Verordnung vom 2. Juli 1980 über die Taggelder und die Reiseentschädigung der Mitglieder staatlicher Kommissionen sowie eine Entschädigung von 900 Franken pro Jahr ausgerichtet.
 
 7 Übergangs- und Schlussbestimmungen
 Art. 146
 Aufnahmen
 1
-Die Aufnahmen in den gymnasialen Bildungsgang auf Beginn des 10. Schuljahrs im deutschsprachigen Kantonsteil erfolgen im Schuljahr 2008/09 nach bisherigem Recht.
+Die Aufnahmen in den gymnasialen Bildungsgang auf Beginn des 10. Schuljahrs im deutschsprachigen Kantonsteil erfolgen im Schuljahr 2008/09 nach
+bisherigem Recht.
 Art. 147
 Promotionen
 1
-Wer einen Bildungsgang nach bisherigem Recht begonnen hat, untersteht den
-Promotionsbestimmungen nach bisherigem Recht.
+Wer einen Bildungsgang nach bisherigem Recht begonnen hat, untersteht
+den Promotionsbestimmungen nach bisherigem Recht.
 2
 
 An den Gymnasien, welche am Schulversuch zur Jahrespromotion auf der
@@ -2550,17 +2571,17 @@ und fliessen in die Erfahrungsnoten ein. *
 Repetentinnen und Repetenten entscheiden zu Beginn der Repetition, nach
 welcher Bestehensnorm die Maturitätsprüfung bewertet werden soll: *
 a
-b
 
 entweder mit drei naturwissenschaftlichen Noten, zwei geistes- und sozialwissenschaftlichen Noten und einer Note für die Maturitätsarbeit
-oder mit einer naturwissenschaftlichen Note, einer geistes- und sozialwissenschaftlichen Note, jedoch ohne Note für die Maturitätsarbeit.
-
-50
 
 433.121.1
 
-4
+50
 
+b
+
+oder mit einer naturwissenschaftlichen Note, einer geistes- und sozialwissenschaftlichen Note, jedoch ohne Note für die Maturitätsarbeit.
+4
 Wer einen Fachmittelschulbildungsgang nach bisherigem Recht begonnen
 hat, schliesst diesen samt Fachmittelschulausweisprüfung und Prüfungswiederholungen nach bisherigem Recht ab.
 Art. 149
@@ -2584,7 +2605,8 @@ Art. T1-1 *
 1
 Schülerinnen und Schüler im deutschsprachigen Kantonsteil, die vor dem 1.
 August 2015 in einen FMS-Bildungsgang eingetreten sind, können im dritten
-Ausbildungsjahr einen der beiden Berufsfeld-Lernbereiche Gesundheit oder Soziale Arbeit gemäss dem bisherigen Artikel 91 Absatz 3 abwählen. Die FMSAusweisfächer richten sich nach dem bisherigen Artikel 103 und die Prüfungsfächer nach dem bisherigen Artikel 104.
+Ausbildungsjahr einen der beiden Berufsfeld-Lernbereiche Gesundheit oder
+Soziale Arbeit gemäss dem bisherigen Artikel 91 Absatz 3 abwählen. Die FMSAusweisfächer richten sich nach dem bisherigen Artikel 103 und die Prüfungsfächer nach dem bisherigen Artikel 104.
 
 A1 Anhang 1: Zeugnisbemerkungen (Artikel 7 und 12)
 Art. A1-1
@@ -2612,7 +2634,7 @@ promoviert, definitiv
 aufgenommen»
 
 «Zeugnis ungenügend, «Zeugnis ungenügend,
-Austritt»1)
+Austritt»2)
 Austritt»
 
 1. Semester des letzten Ausbildungsjahrs
@@ -2622,7 +2644,7 @@ promoviert»
 
 «Zeugnis ungenügend, «Zeugnis ungenügend,
 promoviert»
-nicht promoviert»2)
+nicht promoviert»3)
 
 2. Semester des letzten Ausbildungsjahrs
 
@@ -2637,8 +2659,32 @@ ungenügend»
 promoviert»
 
 «Zeugnis ungenügend, «Zeugnis ungenügend,
-nächste Promotion ge- nicht promoviert»3)
+nächste Promotion ge- nicht promoviert»4)
 fährdet»
+
+2)
+
+3)
+
+4)
+
+«Zeugnis
+ungenügend»
+
+bei zusätzlicher Probezeit gemäss Artikel 7: «Zeugnis ungenügend, weiteres Semester Probe zeit»
+wenn bereits ein Ausbildungsjahr gemäss Artikel 13 wiederholt worden ist: «Zeugnis ungenügend, Austritt»
+wenn bereits ein Ausbildungsjahr gemäss Artikel 13 wiederholt worden ist: «Zeugnis ungenügend, Austritt»
+
+433.121.1
+
+52
+
+Zeitpunkt
+
+Zeugnis genügend
+
+Zeugnis ungenüZeugnis ungenügend, zum ersten Mal gend, zum zweiten
+aufeinanderfolgenden Mal
 
 Erstes wiederholtes
 Semester bei Wiederholung eines Ausbildungsjahrs
@@ -2647,12 +2693,9 @@ Semester bei Wiederholung eines Ausbildungsjahrs
 promoviert»
 
 «Zeugnis ungenügend,
-Austritt»4)
+Austritt»1)
 
 2
-
-«Zeugnis
-ungenügend»
 
 Zeugnis unvollständig: «Zeugnis unvollständig, Austritt»
 
@@ -2663,30 +2706,13 @@ Art. A2-1 Allgemeines
 Die Beurteilung der Eignung für den Besuch des gymnasialen Unterrichts im
 9. Schuljahr richtet sich nach folgenden Grundsätzen:
 a
-b
-1)
-
-2)
-
-3)
-
-4)
 
 Massgebend für die Beurteilung sind die Sachkompetenz sowie das
 Arbeits- und Lernverhalten der Schülerinnen und Schüler in den in Artikel
 17 aufgeführten Fächern.
+b
 Die Beurteilung umfasst die Zeitspanne vom 1. August bis Mitte Januar.
-bei zusätzlicher Probezeit gemäss Artikel 7: «Zeugnis ungenügend, weiteres Semester Probezeit»
-wenn bereits ein Ausbildungsjahr gemäss Artikel 13 wiederholt worden ist: «Zeugnis ungenügend, Austritt»
-wenn bereits ein Ausbildungsjahr gemäss Artikel 13 wiederholt worden ist: «Zeugnis ungenügend, Austritt»
-wenn das letzte Ausbildungsjahr gemäss Artikel 56 oder 101 wiederholt wird: «Zeugnis ungenü gend»
-
-52
-
-433.121.1
-
 c
-
 Die Beurteilung der Sachkompetenz sowie des Arbeits- und Lernverhaltens erfolgt auf offiziellen Beurteilungsbogen durch die Lehrkräfte, welche
 die Schülerinnen und Schüler in den genannten Fächern unterrichten.
 d
@@ -2699,11 +2725,19 @@ Rahmen der Beurteilung den einzelnen Fall sorgfältig zu prüfen und gegebenenfa
 Art. A2-2 Empfehlung im Bereich Sachkompetenz
 1
 Massgebend für die Empfehlung sind die Anforderungen im Hinblick auf den
-gymnasialen Unterricht im entsprechenden Fach. Die Empfehlung im jeweiligen
-Fach ist direkt auf dem Beurteilungsbogen festzuhalten.
+gymnasialen Unterricht im entsprechenden Fach. Die Empfehlung im jeweiligen Fach ist direkt auf dem Beurteilungsbogen festzuhalten.
+1)
+
+wenn das letzte Ausbildungsjahr gemäss Artikel 56 oder 101 wiederholt wird: «Zeugnis ungenügend»
+
+53
+
+433.121.1
+
 2
 
-Für Schülerinnen und Schüler, welche einen Teil der Volksschule in einer anderen Sprache als der Unterrichtssprache absolviert haben, bzw. weniger als
+Für Schülerinnen und Schüler, welche einen Teil der Volksschule in einer
+anderen Sprache als der Unterrichtssprache absolviert haben, bzw. weniger als
 drei Jahre Unterricht in der zweiten Landessprache besucht haben, ist dies bei
 der Beurteilung der Sachkompetenz in der Erstsprache bzw. der zweiten Landessprache angemessen zu berücksichtigen.
 Art. A2-3 Empfehlung im Bereich Arbeits- und Lernverhalten
@@ -2730,11 +2764,6 @@ Für die Ermittlung der Empfehlung im Bereich Arbeits- und Lernverhalten werden 
 4
 
 Für eine Gesamtbewertung «Empfohlen» sind mindestens vier Teilbewertungen «Empfohlen» nötig.
-
-53
-
-433.121.1
-
 5
 
 Die Empfehlung im jeweiligen Fach ist auf dem Beurteilungsbogen festzuhalten.
@@ -2750,6 +2779,10 @@ Die Empfehlungen bezüglich Sachkompetenz sowie Arbeits- und Lernverhalten in de
 
 Für eine Qualifikation zum gymnasialen Unterricht im 9. Schuljahr muss in
 mindestens sechs von acht Teilbereichen ein «Empfohlen» stehen.
+
+433.121.1
+
+54
 
 A3 Anhang 3: Prüfungsverfahren für die Aufnahme in den
 gymnasialen Unterricht im 9. Schuljahr im deutschsprachigen
@@ -2783,26 +2816,6 @@ Französisch2)
 Mathematik 1 (Vorstellungsver- 60 Min.
 mögen, Kenntnisse und Fertigkeiten)
 
-1)
-
-2)
-
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
-seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Französisch oder in
-Englisch geprüft werden sollen.
-
-54
-
-433.121.1
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
 4
 
 Mathematik 2 (Mathematisierungsfähigkeit, Problemlöseverhalten)
@@ -2824,8 +2837,24 @@ a
 
 dass die Ziele und Inhalte des Lehrplans für das 8. Schuljahr zum Zeitpunkt der Prüfung erst zur Hälfte erarbeitet wurden, werden erlassen für
 Schülerinnen und Schüler des 8. Schuljahrs,
+
+1)
+
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
+seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Französisch oder in
+Englisch geprüft werden sollen.
+
+2)
+
+55
+
+433.121.1
+
 b
-dass die Ziele und Inhalte des Lehrplans für das 9. Schuljahr zum Zeitpunkt der Prüfung mindestens zur Hälfte erarbeitet wurden, werden erlassen für Schülerinnen und Schüler des 9. Schuljahrs.
+
+dass die Ziele und Inhalte des Lehrplans für das 9. Schuljahr zum Zeit punkt der Prüfung mindestens zur Hälfte erarbeitet wurden, werden erlassen für Schülerinnen und Schüler des 9. Schuljahrs.
 3
 Eine besondere Prüfungsvorbereitung seitens der Lehrkräfte ist nicht vorgesehen.
 
@@ -2852,31 +2881,10 @@ Erstsprache
 
 15 Min.
 
-1)
-2)
-
-Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
-seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-
-55
-
-433.121.1
-
-Nr.
-
-Prüfungsfach
-
-Schriftliche Prüfung
-
-Mündliche Prüfung)
-
 2
 
-Zweite Landessprache
-(Französisch)1)
-
-60 Min.
+Zweite Landessprache 60 Min.
+(Französisch)3)
 
 15 Min.
 
@@ -2884,9 +2892,9 @@ Zweite Landessprache
 
 Mathematik
 
-120 Min.
-
 15 Min.
+
+120 Min.
 
 2
 
@@ -2902,6 +2910,22 @@ werden in allen drei Fächern zusätzlich mündlich geprüft.
 2
 
 Wer in den schriftlichen und mündlichen Prüfungen mit den sechs Prüfungsnoten mindestens 24 Punkte erreicht, wird aufgenommen.
+1)
+2)
+
+3)
+
+Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der Erstsprache
+seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
+Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Französisch oder in
+Englisch geprüft werden sollen.
+
+433.121.1
+
+56
+
 Art. A4a-3 Prüfungspensen
 1
 Die Prüfungspensen richten sich nach dem Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr und berücksichtigen die Ziele und Inhalte des Lehrplans für das 9. Schuljahr.
@@ -2912,16 +2936,6 @@ préparant aux écoles de maturité (section p)» auf Beginn des 10.
 Schuljahrs im französischsprachigen Kantonsteil (Artikel 31)
 Art. A4b-1 Prüfungsart, Prüfungsdauer
 1
-
-1)
-
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der zweiten
-Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Französisch oder in
-Englisch geprüft werden sollen.
-
-56
-
-433.121.1
 
 Nr.
 
@@ -2941,10 +2955,8 @@ Erstsprache (Französisch)2)
 
 2
 
-Zweite Landessprache
+Zweite Landessprache 60 Min.
 (Deutsch)3)
-
-60 Min.
 
 15 Min.
 
@@ -2952,9 +2964,9 @@ Zweite Landessprache
 
 Mathematik
 
-120 Min.
-
 15 Min.
+
+120 Min.
 
 2
 
@@ -2966,13 +2978,26 @@ Art. A4b-2 Empfehlung
 Für Schülerinnen und Schüler der «sections préparant aux écoles de maturité
 (section p)», welche nicht prüfungsfrei in das 10. Schuljahr übertreten können,
 kann die Schulleitung auf Antrag der Klassenlehrkraft eine Empfehlung für den
-weiteren Besuch des gymnasialen Bildungsgangs aussprechen, falls abgestützt
-auf
+weiteren Besuch des gymnasialen Bildungsgangs aussprechen, falls abgestützt auf
 a
+1)
+2)
+
+3)
+
+Lernmotivation,
+Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft
+werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Deutsch oder in Englisch geprüft werden sollen.
+
+57
+
+433.121.1
+
 b
 c
 
-Lernmotivation,
 Fähigkeiten beim Auffassen und Verstehen sowie
 Leistungen beim Anwenden und Übertragen angenommen werden kann,
 dass die Schülerin oder der Schüler die Voraussetzungen für den gymnasialen Bildungsgang mit sich bringt.
@@ -2984,20 +3009,6 @@ zuzüglich von zwei Punkten bei gesprochener Empfehlung weniger als elf
 Punkte erreicht, wird abgewiesen. Alle übrigen Kandidatinnen und Kandidaten
 werden in allen drei Fächern zusätzlich mündlich geprüft. Aus den schriftlichen
 und mündlichen Prüfungen ergeben sich sechs Noten. Wer mit den sechs Prüfungsnoten zuzüglich von zwei Punkten bei gesprochener Empfehlung mindestens 26 Punkte erreicht, wird aufgenommen.
-1)
-2)
-
-3)
-
-Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft
-werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Deutsch oder in Englisch geprüft werden sollen.
-
-57
-
-433.121.1
-
 Art. A4b-4 Prüfungspensen
 1
 Die Prüfungspensen richten sich nach dem «plan d'études pour les écoles secondaires de langue française» und entsprechen den Anforderungen von Niveau A. Sie werden jährlich publiziert.
@@ -3034,13 +3045,31 @@ oder Französisch)2)
 
 2
 
-Zweite Landessprache
+Zweite Landessprache –
 (Französisch oder
 Deutsch)3)
 
-–
+1)
+2)
 
 20 Min.
+
+Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
+Kandidatinnen und Kandidaten mit geringen Kenntnissen in der Erstsprache (Unterricht seit
+dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft werden
+sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+
+433.121.1
+
+58
+
+Nr.
+
+Prüfungsfach
+
+Schriftliche Prüfung
+
+Mündliche Prüfung)
 
 3
 
@@ -3062,23 +3091,6 @@ Art. A5-2 Aufnahmebedingungen
 1
 Wer in den Prüfungen mit den Noten in den vier Prüfungsfächern mindestens
 16 Punkte erreicht, wird aufgenommen.
-
-1)
-2)
-
-3)
-
-Es kann eine Vorbereitungszeit von 15 Minuten vorgesehen werden.
-Kandidatinnen und Kandidaten mit geringen Kenntnissen in der Erstsprache (Unterricht seit dem
-6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft werden sollen,
-wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-[Kandidatinnen und Kandidaten mit geringen Kenntnissen in der zweiten Landessprache (Unterricht seit dem 6. Schuljahr oder später) können wählen, ob sie in der zweiten Landessprache
-oder in Englisch geprüft werden sollen.
-
-58
-
-433.121.1
-
 Art. A5-3 Prüfungspensen
 1
 Die Prüfungspensen richten sich im deutschsprachigen Kantonsteil nach dem
@@ -3087,9 +3099,9 @@ Lehrplan gymnasialer Bildungsgang 9. bis 12. Schuljahr, im französischsprachige
 
 Sie umfassen den Stoff bis und mit 10. Schuljahr.
 
-A6a Anhang 6a: Prüfungsverfahren für Aufnahme und Promotionen
-im gymnasialen Bildungsgang, der spezifisch auf die Bedürfnisse
-Erwachsener ausgerichtet ist (Artikel 38): 2. Semester
+A6a Anhang 6a: Prüfungsverfahren für Aufnahme und
+Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet ist (Artikel 38): 2. Semester
 Art. A6a-1 Prüfungsart, Prüfungsdauer
 1
 
@@ -3136,19 +3148,25 @@ Geschichte
 Art. A6a-2 Aufnahmebedingungen
 1
 Wer in den Prüfungen mit den vier Prüfungsnoten mindestens 16 Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist, wird aufgenommen.
-Art. A6a-3 Prüfungspensen
-1
-Die Prüfungspensen werden von der Schule auf Anfrage hin bekannt gegeben. Sie entsprechen dem im 1. Semester erarbeiteten Stoff.
 
-A6b Anhang 6b: Prüfungsverfahren für Aufnahme und Promotionen
-im gymnasialen Bildungsgang, der spezifisch auf die Bedürfnisse
-Erwachsener ausgerichtet ist (Artikel 38): 3. Semester
-Art. A6b-1 Prüfungsart, Prüfungsdauer
-1
+3)
+
+[Kandidatinnen und Kandidaten mit geringen Kenntnissen in der zweiten Landessprache (Unterricht seit dem 6. Schuljahr oder später) können wählen, ob sie in der zweiten Landessprache
+oder in Englisch geprüft werden sollen.
 
 59
 
 433.121.1
+
+Art. A6a-3 Prüfungspensen
+1
+Die Prüfungspensen werden von der Schule auf Anfrage hin bekannt gegeben. Sie entsprechen dem im 1. Semester erarbeiteten Stoff.
+
+A6b Anhang 6b: Prüfungsverfahren für Aufnahme und
+Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet ist (Artikel 38): 3. Semester
+Art. A6b-1 Prüfungsart, Prüfungsdauer
+1
 
 Nr.
 
@@ -3217,25 +3235,29 @@ Wer in der schriftlichen Prüfung mit den sechs Prüfungsnoten mindestens 24
 Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist, wird aufgenommen.
 2
 
-Wer in der schriftlichen Prüfung mit den sechs Prüfungsnoten weniger als 21,5
-Punkte erreicht, wird abgewiesen.
+Wer in der schriftlichen Prüfung mit den sechs Prüfungsnoten weniger als
+21,5 Punkte erreicht, wird abgewiesen.
 3
 
-Alle übrigen Kandidatinnen und Kandidaten werden in allen sechs Fächern zusätzlich mündlich geprüft. Danach ergeben die ungerundeten Durchschnitte aus
-schriftlicher und mündlicher Prüfung die Fachnote. Wer mit den sechs Fachnoten mindestens 24 Punkte erreicht und nicht mehr als zwei Noten unter 4 auf weist, wird aufgenommen.
+Alle übrigen Kandidatinnen und Kandidaten werden in allen sechs Fächern
+zusätzlich mündlich geprüft. Danach ergeben die ungerundeten Durchschnitte
+aus schriftlicher und mündlicher Prüfung die Fachnote. Wer mit den sechs
+Fachnoten mindestens 24 Punkte erreicht und nicht mehr als zwei Noten unter
+4 aufweist, wird aufgenommen.
+
+433.121.1
+
+60
+
 Art. A6b-3 Prüfungspensen
 1
 Die Prüfungspensen werden von der Schule auf Anfrage hin bekannt gegeben. Sie entsprechen dem in den ersten beiden Semestern erarbeiteten Stoff.
 
-A6c Anhang 6c: Prüfungsverfahren für Aufnahme und Promotionen
-im gymnasialen Bildungsgang, der spezifisch auf die Bedürfnisse
-Erwachsener ausgerichtet ist (Artikel 38): 4. Semester
+A6c Anhang 6c: Prüfungsverfahren für Aufnahme und
+Promotionen im gymnasialen Bildungsgang, der spezifisch auf die
+Bedürfnisse Erwachsener ausgerichtet ist (Artikel 38): 4. Semester
 Art. A6c-1 1. Prüfungsart, Prüfungsdauer
 1
-
-60
-
-433.121.1
 
 Nr.
 
@@ -3300,10 +3322,14 @@ Wer in der schriftlichen Prüfung mit den fünf Prüfungsnoten weniger als 18
 Punkte erreicht, wird abgewiesen.
 3
 
-Alle übrigen Kandidatinnen und Kandidaten werden in allen fünf Fächern zusätzlich mündlich geprüft. Danach ergeben die ungerundeten Durchschnitte aus
-schriftlicher und mündlicher Prüfung die Fachnote. Wer mit den fünf Fachnoten
-mindestens 20 Punkte erreicht und nicht mehr als zwei Noten unter 4 aufweist,
-wird aufgenommen.
+Alle übrigen Kandidatinnen und Kandidaten werden in allen fünf Fächern zusätzlich mündlich geprüft. Danach ergeben die ungerundeten Durchschnitte
+aus schriftlicher und mündlicher Prüfung die Fachnote. Wer mit den fünf Fachnoten mindestens 20 Punkte erreicht und nicht mehr als zwei Noten unter 4
+aufweist, wird aufgenommen.
+
+61
+
+433.121.1
+
 Art. A6c-3 Prüfungspensen
 1
 Die Prüfungspensen werden von der Schule auf Anfrage hin bekannt gegeben. Sie entsprechen dem in den ersten drei Semestern erarbeiteten Stoff.
@@ -3313,10 +3339,6 @@ Fachmittelschulbildungsgang auf Beginn des 10. bzw. 11.
 Schuljahrs im deutschsprachigen Kantonsteil (Artikel 74)
 Art. A7a-1 Prüfungsart, Prüfungsdauer
 1
-
-61
-
-433.121.1
 
 Nr.
 
@@ -3337,10 +3359,8 @@ Erstsprache
 
 2
 
-Zweite Landessprache
+Zweite Landessprache –
 (Französisch)2)
-
-–
 
 15 Min.
 
@@ -3374,12 +3394,6 @@ orientieren sich an den Anforderungen des Sekundarschulniveaus.
 Die Prüfungspensen für Prüfungen in das 11. Schuljahr entsprechen dem
 kantonalen Lehrplan für die Fachmittelschulen.
 
-A7b Anhang 7b: Prüfungsverfahren für die Aufnahme in den
-Fachmittelschulbildungsgang auf Beginn des 10. bzw. 11.
-Schuljahrs im französischsprachigen Kantonsteil (Artikel 82)
-Art. A7b-1 Prüfungsart, Prüfungsdauer
-1
-
 1)
 
 2)
@@ -3390,9 +3404,15 @@ Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in
 Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Französisch oder in
 Englisch geprüft werden sollen.
 
+433.121.1
+
 62
 
-433.121.1
+A7b Anhang 7b: Prüfungsverfahren für die Aufnahme in den
+Fachmittelschulbildungsgang auf Beginn des 10. bzw. 11.
+Schuljahrs im französischsprachigen Kantonsteil (Artikel 82)
+Art. A7b-1 Prüfungsart, Prüfungsdauer
+1
 
 Nr.
 
@@ -3411,13 +3431,13 @@ Erstsprache (Französisch)1)
 Zweite Landessprache
 (Deutsch)2)
 
-45 Min.
+60 Min. *
 
 3
 
 Mathematik
 
-45 Min.
+90 Min. *
 
 Art. A7b-2 Aufnahmebedingungen
 1
@@ -3437,6 +3457,18 @@ Maturitätsprüfungen (Artikel 59)
 Art. A8-1
 1
 
+1)
+
+2)
+
+Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft
+werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
+Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Deutsch oder in Englisch geprüft werden sollen.
+
+63
+
+433.121.1
+
 Nr.
 
 Prüfungsfach
@@ -3454,39 +3486,26 @@ bzw. Französisch)
 
 mündlich3)4)
 
-1)
-
-2)
-
 3)
 4)
 
-Kandidatinnen und Kandidaten mit geringen Französischkenntnissen (Unterricht in der Erstsprache seit dem 6. Schuljahr oder später) können wählen, ob sie nur in «Texte schreiben» geprüft
-werden sollen, wobei die Beurteilung die Dauer des Unterrichts in der Erstsprache berücksichtigt.
-Kandidatinnen und Kandidaten mit geringen Deutschkenntnissen (Unterricht in der zweiten Landessprache seit dem 6. Schuljahr oder später) können wählen, ob sie in Deutsch oder in Englisch geprüft werden sollen.
 Wird die mündliche Prüfung praktisch durchgeführt, dauert sie 20 Minuten.
-Bei Durchführung der mündlichen Prüfung in den modernen Fremdsprachen als Gruppenprüfung
-wird die Prüfungsdauer für die Gruppe so festgelegt, dass pro Kandidatin oder Kandidat 15 Minuten zur Verfügung stehen.
-
-63
+Bei Durchführung der mündlichen Prüfung in den modernen Fremdsprachen als Gruppenprüfung wird die Prüfungsdauer für die Gruppe so festgelegt, dass pro Kandidatin oder Kandidat 15
+Minuten zur Verfügung stehen.
 
 433.121.1
+
+64
 
 Nr.
 
 Prüfungsfach
 
-Schriftliche Prüfung
-
-Mündliche Prüfung
-
 2
 
-Zweite Landessprache
+Zweite Landessprache 180 Min.
 (Französisch bzw.
 Deutsch)
-
-180 Min.
 
 15 Min.
 
@@ -3520,6 +3539,10 @@ mündliche Prüfung
 (dritte Sprache)
 
 2
+
+Schriftliche Prüfung
+
+Mündliche Prüfung
 
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel 63.
 
@@ -3589,7 +3612,7 @@ Physik und Humanbiologie
 Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
 Die schriftliche Prüfung für Bildnerisches Gestalten als Schwerpunktfach oder als Ergänzungsfach dauert 240 Minuten.
 
-64
+65
 
 433.121.1
 
@@ -3599,19 +3622,17 @@ Lernbereich
 
 Prüfungsfach
 
+Schriftliche Prüfung
+
 6
 
 Berufsfeld Soziale Allgemeine
+–
 Arbeit
 Psychologie oder
 Pädagogik / Entwicklungspsychologie
 
-Schriftliche Prüfung
-
 Mündliche Prüfung
-
-–
-
 15 Min.
 
 2
@@ -3663,33 +3684,32 @@ Mathematik
 
 Informatik / IT
 
-–
-
-15 Min.
-
-–
-
-15 Min.
-
 5
 
 Berufsfeld Information & Kommunikation
 
+–
+
+15 Min.
+
 6
 
 Berufsfeld Soziale Allgemeine
+–
 Arbeit
 Psychologie oder
 Pädagogik/ Entwicklungspsychologie
+
+15 Min.
 
 2
 
 Vorbehalten bleiben Sonderregelungen für die Prüfungen gemäss Artikel
 98a. *
 
-65
-
 433.121.1
+
+66
 
 A9.2 Französischsprachiger Kantonsteil
 Art. A9-3
@@ -3831,7 +3851,7 @@ Pädagogik
 
 15 Min.
 
-66
+67
 
 433.121.1
 
@@ -3928,9 +3948,9 @@ Bern, 27. Mai 2008
 
 Der Erziehungsdirektor: Pulver
 
-67
-
 433.121.1
+
+68
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -4153,7 +4173,7 @@ BAG-Fundstelle
 10-59
 10-59
 
-68
+69
 Beschluss
 28.06.2010
 28.06.2010
@@ -4390,9 +4410,9 @@ BAG-Fundstelle
 12-5
 12-5
 
-69
-
 433.121.1
+
+70
 
 Beschluss
 28.11.2011
@@ -4453,8 +4473,12 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
 01.08.2015
 01.08.2015
+01.01.2016
 01.06.2015
 01.06.2015
 01.06.2015
@@ -4467,10 +4491,6 @@ Inkrafttreten
 01.06.2015
 01.06.2015
 01.06.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -4500,8 +4520,12 @@ Art. 142a
 Art. 142b
 Art. A3-3
 Art. 32 Abs. 3
+Art. 6 Abs. 2
+Art. 6 Abs. 5
+Art. 6 Abs. 6
 Art. 14a Abs. 1, c
 Art. 16 Abs. 3
+Art. 56 Abs. 1
 Art. 89 Abs. 2
 Art. 89 Abs. 2, a
 Art. 89 Abs. 2, b
@@ -4530,10 +4554,6 @@ Art. 103 Abs. 1
 Art. 103 Abs. 1, h
 Art. 103 Abs. 2
 Art. 103 Abs. 2, a
-Art. 103 Abs. 2, b
-Art. 103 Abs. 3
-Art. 107
-Art. 113
 
 Änderung
 eingefügt
@@ -4556,25 +4576,17 @@ eingefügt
 geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
 geändert
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4584,11 +4596,19 @@ eingefügt
 geändert
 aufgehoben
 geändert
-eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
+geändert
+eingefügt
 
 12-5
 12-5
@@ -4599,163 +4619,6 @@ aufgehoben
 15-47
 15-47
 15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-
-70
-Beschluss
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-
-433.121.1
-Inkrafttreten
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Element
-Titel 3.3.2
-Art. 115 Abs. 1
-Art. 119 Abs. 2
-Art. 121
-Titel 3.3.3
-Art. 121a
-Art. 121b
-Art. 121c
-Art. 121d
-Art. 121e
-Art. 121f
-Art. 121g
-Art. 123a Abs. 1
-Titel T1
-Art. T1-1
-Art. A9-1
-Art. A9-1 Abs. 1
-Art. A9-1 Abs. 2
-Art. A9-2
-Art. A9-2 Abs. 1
-Art. A9-2 Abs. 2
-Art. A9-3
-Art. A9-3 Abs. 1
-Art. A9-3 Abs. 2
-Art. A9-4
-Art. A9-4 Abs. 1
-Art. A9-4 Abs. 2
-Titel A10
-Art. A10-1
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
 15-47
 15-47
 15-47
@@ -4787,6 +4650,315 @@ BAG-Fundstelle
 15-47
 
 71
+Beschluss
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+
+433.121.1
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.08.2015
+01.08.2015
+01.01.2016
+
+Element
+Art. 103 Abs. 2, b
+Art. 103 Abs. 3
+Art. 107
+Art. 113
+Titel 3.3.2
+Art. 115 Abs. 1
+Art. 119 Abs. 2
+Art. 121
+Titel 3.3.3
+Art. 121a
+Art. 121b
+Art. 121c
+Art. 121d
+Art. 121e
+Art. 121f
+Art. 121g
+Art. 123
+Art. 123 Abs. 1
+Art. 123 Abs. 2
+Art. 123 Abs. 3
+Art. 123a Abs. 1
+Art. 125 Abs. 3
+Art. 126
+Art. 126 Abs. 1
+Art. 126 Abs. 2
+Art. 126 Abs. 3
+Art. 126 Abs. 4
+Art. 126 Abs. 5
+Art. 126a
+Art. 141 Abs. 1
+Art. 141 Abs. 2
+Art. 141 Abs. 3
+Art. 142
+Art. 142 Abs. 1
+Art. 142 Abs. 2
+Art. 142 Abs. 3
+Art. 142a
+Titel T1
+Art. T1-1
+Art. A7b-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+
+433.121.1
+
+72
+
+Beschluss
+27.05.2015
+
+Inkrafttreten
+01.01.2016
+
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Element
+Art. A7b-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A9-1
+Art. A9-1 Abs. 1
+Art. A9-1 Abs. 2
+Art. A9-2
+Art. A9-2 Abs. 1
+Art. A9-2 Abs. 2
+Art. A9-3
+Art. A9-3 Abs. 1
+Art. A9-3 Abs. 2
+Art. A9-4
+Art. A9-4 Abs. 1
+Art. A9-4 Abs. 2
+Titel A10
+Art. A10-1
+
+Änderung
+geändert
+
+BAG-Fundstelle
+15-47
+
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+
+73
 
 433.121.1
 
@@ -4800,8 +4972,11 @@ Art. 4 Abs. 3
 Art. 5 Abs. 3
 Art. 6
 Art. 6 Abs. 2
+Art. 6 Abs. 2
 Art. 6 Abs. 4
 Art. 6 Abs. 5
+Art. 6 Abs. 5
+Art. 6 Abs. 6
 Art. 14 Abs. 2, a
 Art. 14 Abs. 2, b
 Art. 14 Abs. 2, c
@@ -4820,6 +4995,7 @@ Art. 35 Abs. 3, c
 Art. 35 Abs. 4
 Art. 47 Abs. 5
 Art. 50 Abs. 3
+Art. 56 Abs. 1
 Art. 63 Abs. 2
 Art. 68 Abs. 4
 Art. 68 Abs. 5
@@ -4830,10 +5006,6 @@ Art. 85 Abs. 1
 Art. 85 Abs. 2
 Art. 87 Abs. 1
 Art. 87 Abs. 3
-Art. 89 Abs. 1
-Art. 89 Abs. 2
-Art. 89 Abs. 2, a
-Art. 89 Abs. 2, b
 
 Beschluss
 27.05.2008
@@ -4844,8 +5016,11 @@ Beschluss
 12.01.2009
 28.11.2011
 28.06.2010
+27.05.2015
 28.11.2011
 28.11.2011
+27.05.2015
+27.05.2015
 12.01.2009
 12.01.2009
 12.01.2009
@@ -4864,20 +5039,17 @@ Beschluss
 28.11.2011
 28.11.2011
 28.06.2010
-28.06.2010
-12.01.2009
-12.01.2009
-28.06.2010
-28.06.2010
-12.01.2009
-28.06.2010
-28.06.2010
-12.01.2009
-12.01.2009
-28.06.2010
 27.05.2015
-27.05.2015
-27.05.2015
+28.06.2010
+12.01.2009
+12.01.2009
+28.06.2010
+28.06.2010
+12.01.2009
+28.06.2010
+28.06.2010
+12.01.2009
+12.01.2009
 
 Inkrafttreten
 01.08.2008
@@ -4888,8 +5060,11 @@ Inkrafttreten
 01.03.2009
 01.01.2012
 01.08.2010
+01.01.2016
 01.01.2012
 01.01.2012
+01.01.2016
+01.01.2016
 01.03.2009
 01.03.2009
 01.03.2009
@@ -4908,6 +5083,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.08.2010
+01.01.2016
 01.08.2010
 01.03.2009
 01.03.2009
@@ -4918,10 +5094,6 @@ Inkrafttreten
 01.08.2010
 01.03.2009
 01.03.2009
-01.08.2010
-01.06.2015
-01.06.2015
-01.06.2015
 
 Änderung
 Erstfassung
@@ -4932,7 +5104,10 @@ aufgehoben
 eingefügt
 Titel geändert
 eingefügt
+geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -4942,16 +5117,17 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -4962,10 +5138,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 08-65
@@ -4976,8 +5148,11 @@ BAG-Fundstelle
 09-16
 12-5
 10-59
+15-47
 12-5
 12-5
+15-47
+15-47
 09-16
 09-16
 09-16
@@ -4996,23 +5171,24 @@ BAG-Fundstelle
 12-5
 12-5
 10-59
-10-59
-09-16
-09-16
-10-59
-10-59
-09-16
-10-59
-10-59
-09-16
-09-16
-10-59
 15-47
-15-47
-15-47
+10-59
+09-16
+09-16
+10-59
+10-59
+09-16
+10-59
+10-59
+09-16
+09-16
 
-72
+433.121.1
 Element
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 89 Abs. 2, a
+Art. 89 Abs. 2, b
 Art. 89 Abs. 2, c
 Art. 89 Abs. 2, d
 Art. 89 Abs. 3
@@ -5054,13 +5230,13 @@ Art. 100 Abs. 1, d
 Art. 103 Abs. 1
 Art. 103 Abs. 1, h
 Art. 103 Abs. 2
-Art. 103 Abs. 2, a
-Art. 103 Abs. 2, b
-Art. 103 Abs. 3
-Art. 107
 
-433.121.1
+74
 Beschluss
+28.06.2010
+27.05.2015
+27.05.2015
+27.05.2015
 27.05.2015
 27.05.2015
 27.05.2015
@@ -5099,15 +5275,15 @@ Beschluss
 28.11.2011
 28.11.2011
 28.11.2011
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
 27.05.2015
 27.05.2015
 27.05.2015
 
 Inkrafttreten
+01.08.2010
+01.06.2015
+01.06.2015
+01.06.2015
 01.06.2015
 01.06.2015
 01.06.2015
@@ -5146,16 +5322,16 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -5171,37 +5347,37 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
 geändert
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
+10-59
+15-47
+15-47
+15-47
 15-47
 15-47
 15-47
@@ -5240,16 +5416,16 @@ BAG-Fundstelle
 12-5
 12-5
 12-5
-15-47
-15-47
-15-47
-15-47
 15-47
 15-47
 15-47
 
-73
+75
 Element
+Art. 103 Abs. 2, a
+Art. 103 Abs. 2, b
+Art. 103 Abs. 3
+Art. 107
 Art. 107 Abs. 2
 Art. 108 Abs. 1
 Art. 111 Abs. 1, a
@@ -5274,6 +5450,10 @@ Art. 121d
 Art. 121e
 Art. 121f
 Art. 121g
+Art. 123
+Art. 123 Abs. 1
+Art. 123 Abs. 2
+Art. 123 Abs. 3
 Art. 123 Abs. 3
 Art. 123a
 Art. 123a Abs. 1
@@ -5281,6 +5461,206 @@ Art. 124
 Art. 124
 Art. 125 Abs. 1
 Art. 125 Abs. 2
+Art. 125 Abs. 3
+Art. 126
+Art. 126 Abs. 1
+Art. 126 Abs. 2
+Art. 126 Abs. 3
+Art. 126 Abs. 4
+
+433.121.1
+Beschluss
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+28.06.2010
+12.01.2009
+28.06.2010
+27.05.2015
+28.06.2010
+28.06.2010
+28.06.2010
+27.05.2015
+27.05.2015
+28.06.2010
+28.06.2010
+27.05.2015
+12.01.2009
+27.05.2015
+28.06.2010
+28.06.2010
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+12.01.2009
+27.05.2015
+28.11.2011
+27.05.2015
+28.11.2011
+28.11.2011
+28.11.2011
+28.11.2011
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2010
+01.03.2009
+01.08.2010
+01.08.2015
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2015
+01.08.2015
+01.08.2010
+01.08.2010
+01.08.2015
+01.03.2009
+01.08.2015
+01.08.2010
+01.08.2010
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.03.2009
+01.01.2016
+01.04.2012
+01.08.2015
+01.01.2012
+01.01.2012
+01.04.2012
+01.01.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+15-47
+15-47
+15-47
+15-47
+10-59
+09-16
+10-59
+15-47
+10-59
+10-59
+10-59
+15-47
+15-47
+10-59
+10-59
+15-47
+09-16
+15-47
+10-59
+10-59
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+09-16
+15-47
+12-5
+15-47
+12-5
+12-5
+12-5
+12-5
+15-47
+15-47
+15-47
+15-47
+15-47
+15-47
+
+433.121.1
+Element
+Art. 126 Abs. 5
+Art. 126a
 Art. 138 Abs. 1, b
 Art. 138 Abs. 1, c
 Art. 138 Abs. 2
@@ -5294,40 +5674,40 @@ Art. 140 Abs. 2
 Art. 140 Abs. 2, a
 Art. 140 Abs. 2, b
 Art. 140 Abs. 2, c
+Art. 140 Abs. 2, c,
+1.
+Art. 140 Abs. 2, c,
+2.
+Art. 141 Abs. 1
+Art. 141 Abs. 2
+Art. 141 Abs. 3
+Art. 141 Abs. 3
+Art. 142
+Art. 142 Abs. 1
+Art. 142 Abs. 2
+Art. 142 Abs. 3
+Art. 142a
+Art. 142a
+Art. 142b
+Art. 144 Abs. 1
+Art. 148 Abs. 1
+Art. 148 Abs. 2
+Art. 148 Abs. 3
+Titel T1
+Art. T1-1
+Art. A3-3
+Art. A7b-1 Abs. 1,
+Tabelle, "2" /
+"Schriftliche Prüfung"
+Art. A7b-1 Abs. 1,
+Tabelle, "3" /
+"Schriftliche Prüfung"
+Art. A9-1
 
-433.121.1
+76
 Beschluss
-28.06.2010
-12.01.2009
-28.06.2010
-27.05.2015
-28.06.2010
-28.06.2010
-28.06.2010
 27.05.2015
 27.05.2015
-28.06.2010
-28.06.2010
-27.05.2015
-12.01.2009
-27.05.2015
-28.06.2010
-28.06.2010
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-12.01.2009
-28.11.2011
-27.05.2015
-28.11.2011
-28.11.2011
-28.11.2011
-28.11.2011
 28.06.2010
 28.06.2010
 28.06.2010
@@ -5341,44 +5721,17 @@ Beschluss
 28.11.2011
 28.11.2011
 28.11.2011
+28.11.2011
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.08.2010
+01.08.2010
+01.08.2010
 01.08.2010
 01.03.2009
-01.08.2010
-01.08.2015
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2015
-01.08.2015
-01.08.2010
-01.08.2010
-01.08.2015
-01.03.2009
-01.08.2015
-01.08.2010
-01.08.2010
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.03.2009
-01.04.2012
-01.08.2015
 01.01.2012
-01.01.2012
-01.04.2012
-01.01.2012
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
-01.03.2009
 01.01.2012
 01.01.2012
 01.01.2012
@@ -5389,37 +5742,8 @@ Inkrafttreten
 01.01.2012
 
 Änderung
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
@@ -5430,47 +5754,20 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-10-59
-09-16
-10-59
-15-47
-10-59
-10-59
-10-59
 15-47
 15-47
-10-59
-10-59
-15-47
-09-16
-15-47
-10-59
-10-59
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-15-47
-09-16
-12-5
-15-47
-12-5
-12-5
-12-5
-12-5
 10-59
 10-59
 10-59
 10-59
 09-16
+12-5
 12-5
 12-5
 12-5
@@ -5480,23 +5777,112 @@ BAG-Fundstelle
 12-5
 12-5
 
-74
+28.11.2011
+
+01.01.2012
+
+eingefügt
+
+12-5
+
+27.05.2015
+27.05.2015
+12.01.2009
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+28.11.2011
+27.05.2015
+28.11.2011
+12.01.2009
+12.01.2009
+12.01.2009
+12.01.2009
+27.05.2015
+27.05.2015
+28.11.2011
+27.05.2015
+
+01.01.2016
+01.01.2016
+01.03.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2012
+01.01.2016
+01.01.2012
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.08.2015
+01.08.2015
+01.01.2012
+01.01.2016
+
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+15-47
+15-47
+09-16
+15-47
+15-47
+15-47
+15-47
+15-47
+12-5
+15-47
+12-5
+09-16
+09-16
+09-16
+09-16
+15-47
+15-47
+12-5
+15-47
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+15-47
+
+12.01.2009
+
+01.03.2009
+
+geändert
+
+09-16
+
+77
 Element
-Art. 140 Abs. 2, c,
-1.
-Art. 140 Abs. 2, c,
-2.
-Art. 141 Abs. 3
-Art. 142a
-Art. 142b
-Art. 144 Abs. 1
-Art. 148 Abs. 1
-Art. 148 Abs. 2
-Art. 148 Abs. 3
-Titel T1
-Art. T1-1
-Art. A3-3
-Art. A9-1
 Art. A9-1
 Art. A9-1 Abs. 1
 Art. A9-1 Abs. 2
@@ -5515,117 +5901,57 @@ Art. A10-1
 
 433.121.1
 Beschluss
-28.11.2011
+27.05.2015
+27.05.2015
+27.05.2015
+12.01.2009
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
+27.05.2015
 
 Inkrafttreten
-01.01.2012
+01.08.2015
+01.08.2015
+01.08.2015
+01.03.2009
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Änderung
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
-12-5
-
-28.11.2011
-
-01.01.2012
-
-eingefügt
-
-12-5
-
-12.01.2009
-28.11.2011
-28.11.2011
-12.01.2009
-12.01.2009
-12.01.2009
-12.01.2009
-27.05.2015
-27.05.2015
-28.11.2011
-12.01.2009
-27.05.2015
-27.05.2015
-27.05.2015
-12.01.2009
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-27.05.2015
-
-01.03.2009
-01.01.2012
-01.01.2012
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.08.2015
-01.08.2015
-01.01.2012
-01.03.2009
-01.08.2015
-01.08.2015
-01.08.2015
-01.03.2009
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-09-16
-12-5
-12-5
-09-16
-09-16
-09-16
-09-16
-15-47
-15-47
-12-5
-09-16
 15-47
 15-47
 15-47
