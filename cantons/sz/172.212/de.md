@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/85501/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/85503/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf-layout"
 ---
@@ -45,13 +45,13 @@ Die Stellung eingetragener Partnerinnen und Partner im Sinne des eidgenössische
 
 Die Gemeinderäte und der Regierungsrat üben die Aufsicht über den Bezug nach dieser Verordnung und über die Bezugsorgane aus.
 
-###### § 5 c) Bezugsorgane
+###### § 5[^5] c) Bezugsorgane
 
 <sup>1</sup> Der Gemeinderat bezeichnet die mit dem Bezug betraute Amtsstelle und gibt diese dem Finanzdepartement bekannt.
 
-<sup>2</sup> Die Finanzverwaltung ist zuständig für die Bezugsaufgaben des Kantons.
+<sup>2</sup> Das Amt für Finanzen ist zuständig für die Bezugsaufgaben des Kantons.
 
-###### § 6 4. Gläubiger der Bezugsforderungen
+###### § 6[^6] 4. Gläubiger der Bezugsforderungen
 
 <sup>1</sup> Gläubiger der nach dieser Verordnung zu beziehenden Forderungen sind:
 
@@ -60,7 +60,7 @@ Die Gemeinderäte und der Regierungsrat üben die Aufsicht über den Bezug nach 
 
 <sup>2</sup> Die berechtigten Gemeinwesen werden im Bezugsverfahren durch die Bezugsorgane vertreten.
 
-<sup>3</sup> In besonderen Fällen kann das Finanzdepartement die Vertretung der zuständigen Bezugsorgane durch die Finanzverwaltung anordnen.
+<sup>3</sup> In besonderen Fällen kann das Finanzdepartement die Vertretung der zuständigen Bezugsorgane durch das Amt für Finanzen anordnen.
 
 ###### § 7 5. Aufgaben der Bezugsorgane
 
@@ -84,7 +84,7 @@ Das Finanzdepartement erteilt Weisungen für den richtigen und einheitlichen Bez
 
 <sup>2</sup> Der Bezug der nichtperiodischen Steuern, der Nachsteuern, Bussen und Kosten erfolgt mittels einfacher Rechnungen.
 
-###### § 10[^5] 2. Rechnungsgrundlage – a) Periodische Steuern
+###### § 10[^7] 2. Rechnungsgrundlage – a) Periodische Steuern
 
 <sup>1</sup> Grundlage provisorischer Rechnungen für periodische Steuern sind in der Regel die Steuerfaktoren der letzten Steuererklärung oder der letzten rechtskräftigen Veranlagung. Eine provisorische Rechnung wird abgeändert, wenn sich wesentliche Abweichungen bei den voraussichtlichen Steuerfaktoren ergeben.
 
@@ -116,7 +116,7 @@ Nachsteuern, Bussen und Kosten werden nach Massgabe der sie festsetzenden Verfü
 
 <sup>3</sup> Schlussrechnungen sind innert 60 Tagen nach Versand der Verfügungen oder Entscheide und Rechnungen bei Beendigung der Steuerpflicht im Kanton sind sofort auszustellen.
 
-###### § 15[^6] b) Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
+###### § 15[^8] b) Nichtperiodische Steuern, Nachsteuern, Bussen und Kosten
 
 <sup>1</sup> Nichtperiodische Steuern sind gleichzeitig mit dem Versand der Veranlagungsverfügung in Rechnung zu stellen, Nachsteuern, Bussen und Kosten mit den sie festsetzenden Verfügungen oder Entscheiden.
 
@@ -154,7 +154,7 @@ Die nach dieser Verordnung zu beziehenden Forderungen werden in jedem Fall sofor
 
 Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bussen und Kosten aufgeschoben. Im Übrigen sind Forderungen auch vor ihrer rechtskräftigen Festsetzung zu entrichten.
 
-###### § 21[^7] 6. Skontoabzug
+###### § 21[^9] 6. Skontoabzug
 
 <sup>1</sup> Steuerpflichtige haben Anspruch auf 1 Prozent Skontoabzug, wenn sie den für das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
 
@@ -210,7 +210,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>2</sup> Ratenzahlungen sind in der Regel nicht über einen Zeitraum von mehr als einem Jahr vorzusehen.
 
-###### § 27a[^8] 11. Gerichtlicher Nachlassvertrag
+###### § 27a[^10] 11. Gerichtlicher Nachlassvertrag
 
 <sup>1</sup> Über ein Begehren um Durchführung eines gerichtlichen Nachlassvertrages entscheidet das Gericht.
 
@@ -218,7 +218,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Genehmigt das Gericht den Nachlassvertrag, gelten die Steuern, soweit Nachlass gewährt wurde, als erlassen.
 
-###### § 27b[^9] 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche private Schuldenbereinigung
+###### § 27b[^11] 12. Aussergerichtlicher Nachlassvertrag und einvernehmliche private Schuldenbereinigung
 
 <sup>1</sup> Über die Mitwirkung bei der Durchführung eines aussergerichtlichen Nachlassvertrages oder einer einvernehmlichen privaten Schuldenbereinigung nach Art. 333 ff. SchKG entscheiden die Bezugsorgane unabhängig der Höhe der Steuerforderung.
 
@@ -232,7 +232,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>4</sup> Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
 
-###### § 27c[^10] 13. Rückkauf von Verlustscheinen
+###### § 27c[^12] 13. Rückkauf von Verlustscheinen
 
 <sup>1</sup> Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die Erlassgrundsätze finden keine Anwendung.
 
@@ -308,7 +308,7 @@ Leistet die zur Sicherstellung verpflichtete Person innert der angesetzten Frist
 
 Die Bezugsorgane teilen bis 1. Juli jeden Jahres den Gemeinwesen, für welche der Steuerbezug besorgt wird, die Gesamtsumme der in Rechnung gestellten Steuern auf Formularen des Finanzdepartements mit.
 
-###### § 38[^11] b) Ablieferung und Abrechnung
+###### § 38[^13] b) Ablieferung und Abrechnung
 
 <sup>1</sup> Die Bezugsorgane stellen monatlich spätestens bis am 25. des Folgemonats den Gemeinwesen, für welche der Steuereinzug besorgt wird, auf dem Formular des Finanzdepartements oder einem EDV-Ausdruck, welcher die gleichen Informationen enthält, die Steuerabrechnung zu.
 
@@ -344,7 +344,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 ###### § 42 1. Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^12] Alle ihr widersprechenden Verordnungen[^13] und Weisungen werden damit aufgehoben.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^14] Alle ihr widersprechenden Verordnungen[^15] und Weisungen werden damit aufgehoben.
 
 <sup>2</sup> Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende Steuerperiode wird noch nach bisherigem Recht festgelegt.
 
@@ -356,16 +356,18 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d) und vom 10. Dezember 2014 (GS 24-25).
+[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25) und vom 9. Dezember 2015 (FHV, GS 24-60e).
 [^2]: SRSZ 172.200.
 [^3]: Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
 [^4]: SR 211.231.
-[^5]: Abs. 3 in der Fassung vom 21. November 2006.
-[^6]: Abs. 2 in der Fassung vom 10. Dezember 2013.
-[^7]: Abs. 1 in der Fassung vom 10. Dezember 2014.
-[^8]: Neu eingefügt am 21. November 2006.
-[^9]: Neu eingefügt am 21. November 2006.
+[^5]: Abs. 2 in der Fassung vom 9. Dezember 2015.
+[^6]: Abs. 3 in der Fassung vom 9. Dezember 2015.
+[^7]: Abs. 3 in der Fassung vom 21. November 2006.
+[^8]: Abs. 2 in der Fassung vom 10. Dezember 2013.
+[^9]: Abs. 1 in der Fassung vom 10. Dezember 2014.
 [^10]: Neu eingefügt am 21. November 2006.
-[^11]: Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
-[^12]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) und vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2450) in Kraft getreten.
-[^13]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
+[^11]: Neu eingefügt am 21. November 2006.
+[^12]: Neu eingefügt am 21. November 2006.
+[^13]: Abs. 1 und 2 in der Fassung vom und Abs. 3 bis 5 neu eingefügt am 22. Dezember 2009.
+[^14]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818) und vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) in Kraft getreten.
+[^15]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
