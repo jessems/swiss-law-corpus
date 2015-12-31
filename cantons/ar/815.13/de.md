@@ -3,267 +3,150 @@ jurisdiction: "AR"
 number: "815.13"
 title: "Verordnung über die Fleischkontrolle"
 lang: "de"
-version: "1996-11-18"
-source: "https://www.lexfind.ch/tolv/6822/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/815.13/versions/1055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1880"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.13
 
-Verordnung
-über die Fleischkontrolle
+Verordnung<br>über die Fleischkontrolle
+
 (FKV)
-vom 18. November 1996 (Stand 18. November 1996)
+
+vom 18.11.1996 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 39 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände1), Art. 43 der Verordnung des Schweizerischen Bundesrates vom 1. März 1995 über die Fleischhygiene 2) und Art. 74
-Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 19953),
+
+gestützt auf Art. 39 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände[^1], Art. 43 der Verordnung des Schweizerischen Bundesrates vom 1. März 1995 über die Fleischhygiene[^2] und Art. 74 Abs. 2 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^3],
+
 verordnet:
-Art. 1
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Lebensmittelkontrolle im Bereich der Tierhaltung und der Schlachtung.
 
-Diese Verordnung regelt den Vollzug der Lebensmittelkontrolle im Bereich
-der Tierhaltung und der Schlachtung.
-Art. 2
+###### Art. 2 Kontrollorgane
 
-Kontrollorgane
+<sup>1</sup> Die Kontrolle wird unter Aufsicht des Departements Gesundheit und Soziales ausgeübt durch: \*
 
-1
+- a) den Kantonstierarzt;
+- b) die Fleischinspektoren;
+- c) die Fleischkontrolleure.
 
-Die Kontrolle wird unter Aufsicht des Departements Gesundheit ausgeübt
-durch:
-a)
-b)
-c)
+###### Art. 3 Kantonstierarzt
 
-den Kantonstierarzt;
-die Fleischinspektoren;
-die Fleischkontrolleure.
+<sup>1</sup> Der Kantonstierarzt[^4] leitet und koordiniert die Tätigkeit der Kontrollorgane und sorgt für die Zusammenarbeit mit den Organen der übrigen Lebensmittelkontrolle[^5].
 
-1)
+<sup>2</sup> Er ist als ausserordentlicher Fleischinspektor tätig.
 
-LMG (SR 817.0)
-FHyV (SR 817.190)
-3)
-KV (bGS 111.1)
-2)
+###### Art. 4 Fleischinspektoren und Fleischkontrolleure
 
-614
+<sup>1</sup> Die Fleischinspektoren und Fleischkontrolleure werden vom Departement Gesundheit und Soziales ernannt. Der Regierungsrat regelt ihre Entschädigung. \*
 
-1
+<sup>2</sup> Wer sich als Fleischinspektor oder Fleischkontrolleur bewirbt, muss über ein entsprechendes Diplom[^6] verfügen. Ausserkantonale Diplome für Fleischkontrolleure werden anerkannt.
 
-815.13
-Art. 3
+###### Art. 5 Bau von Schlachtanlagen
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Schlachtanlagen dürfen nur mit Plangenehmigung des zuständigen Kontrollorgans gebaut oder umgebaut werden.
 
-Kantonstierarzt
+<sup>2</sup> Das Plangenehmigungsgesuch ist mit den nötigen Unterlagen[^7] bei der örtlich zuständigen Baubewilligungsbehörde zuhanden des Kantonstierarztes einzureichen.
 
-1
+<sup>3</sup> Der Kantonstierarzt entscheidet über die Plangenehmigung bei Kleinbetrieben. Gesuche für Grossbetriebe überweist er an das Bundesamt für Veterinärwesen.
 
-Der Kantonstierarzt1) leitet und koordiniert die Tätigkeit der Kontrollorgane
-und sorgt für die Zusammenarbeit mit den Organen der übrigen Lebensmittelkontrolle2).
-2
+<sup>4</sup> Die Zentralstelle für Baugesuche sorgt für die Koordination zwischen den beteiligten Amtsstellen.
 
-Er ist als ausserordentlicher Fleischinspektor tätig.
+###### Art. 6 Betrieb von Schlachtanlagen
 
-Art. 4
+<sup>1</sup> Wer eine Schlachtanlage betreibt, braucht eine Betriebsbewilligung des Kantonstierarztes.
 
-Fleischinspektoren und Fleischkontrolleure
+<sup>2</sup> Für neue oder umgebaute Schlachtanlagen ist die Betriebsbewilligung vor der Inbetriebnahme einzuholen.
 
-1
+<sup>3</sup> Die Betriebsbewilligung erlischt nach Ablauf von zehn Jahren. Sie wird auf Gesuch hin erneuert, sofern Bau und Betrieb der Schlachtanlage den geltenden Vorschriften entsprechen.
 
-Die Fleischinspektoren und Fleischkontrolleure werden vom Departement
-Gesundheit ernannt. Der Regierungsrat regelt ihre Entschädigung.
-2
+###### Art. 7 Krankes Schlachtvieh; Notschlachtanlagen
 
-Wer sich als Fleischinspektor oder Fleischkontrolleur bewirbt, muss über
-ein entsprechendes Diplom3) verfügen. Ausserkantonale Diplome für
-Fleischkontrolleure werden anerkannt.
-Art. 5
+<sup>1</sup> Der Kantonstierarzt bestimmt, wo kranke Tiere geschlachtet werden dürfen. Die Schlachtung ist zeitlich oder örtlich getrennt von anderen Tieren durchzuführen. Der Schlachttierkörper muss bis zum Abschluss der Fleischuntersuchung gekühlt und gesondert aufbewahrt werden.
 
-Bau von Schlachtanlagen
+<sup>2</sup> Die Gemeinden sorgen für die Bereitstellung von Schlachtanlagen, die sich für die Notschlachtung kranker und verunfallter Tiere eignen. Sie können sich für diese Aufgabe zusammenschliessen.
 
-1
+###### Art. 8 Schlachttier- und Fleischuntersuchung
 
-Schlachtanlagen dürfen nur mit Plangenehmigung des zuständigen Kontrollorgans gebaut oder umgebaut werden.
-2
+<sup>1</sup> Der Kantonstierarzt setzt für jeden Schlachtbetrieb die erforderliche Anzahl Fleischkontrolleure mit tierärztlichem Abschluss ein und regelt ihre Stellvertretung.
 
-Das Plangenehmigungsgesuch ist mit den nötigen Unterlagen4) bei der örtlich zuständigen Baubewilligungsbehörde zuhanden des Kantonstierarztes
-einzureichen.
-3
+<sup>2</sup> Die Fleischkontrolleure führen die Schlachttier- und Fleischuntersuchung nach den Weisungen des Kantonstierarztes durch. Verstösse gegen die Vorschriften des Tierschutzes und der Tierseuchenpolizei sowie Befunde nach Art. 56 FHyV sind dem Kantonstierarzt unverzüglich zu melden.
 
-Der Kantonstierarzt entscheidet über die Plangenehmigung bei Kleinbetrieben. Gesuche für Grossbetriebe überweist er an das Bundesamt für Veterinärwesen.
-4
+<sup>3</sup> Wo Hausgeflügel, Hauskaninchen, Wild[^8] und Fische in grosser Zahl geschlachtet und bearbeitet werden, ist die Fleischuntersuchung regelmässig durchzuführen.
 
-Die Zentralstelle für Baugesuche sorgt für die Koordination zwischen den
-beteiligten Amtsstellen.
-Art. 6
+<sup>4</sup> Der Kantonstierarzt kann den Fleischkontrolleuren weitere Aufgaben übertragen, sofern die Schlachttier- und Fleischuntersuchung dadurch nicht beeinträchtigt wird.
 
-Betrieb von Schlachtanlagen
+###### Art. 9 Ausschlachtung und Ermittlung des Schlachtgewichts
 
-1
+<sup>1</sup> Die Fleischkontrolleure überwachen die Einhaltung der Vorschriften über die Ausschlachtung und die Ermittlung des Schlachtgewichtes[^9].
 
-Wer eine Schlachtanlage betreibt, braucht eine Betriebsbewilligung des
-Kantonstierarztes.
-2
+<sup>2</sup> Sie orientieren die betroffenen Parteien unverzüglich über festgestellte Abweichungen. Bei groben Verstössen gegen die Vorschriften kann der Fleischkontrolleur den Schlachttierkörper beschlagnahmen.
 
-Für neue oder umgebaute Schlachtanlagen ist die Betriebsbewilligung vor
-der Inbetriebnahme einzuholen.
-1)
+###### Art. 10 Gebühren
 
-Zur Wahl des Kantonstierarztes: Art. 2 Tierseuchenverordnung (bGS 925.32)
-Vgl. V über die Lebensmittelkontrolle (bGS 815.11)
-3)
-Vgl. eidg. V über die Ausbildung der Kontrollorgane für die Fleischhygiene
-(SR 817.191.54)
-4)
-Vgl. Art. 9 FhyV
-2)
+<sup>1</sup> Der Regierungsrat setzt die Gebühren für die Tätigkeit der Kontrollorgane fest.
 
-2
+###### Art. 11 Rechtsschutz
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Gegen Verfügungen im Rahmen der Schlachttier- und Fleischuntersuchung kann innert fünf Tagen schriftlich Einsprache beim Kantonstierarzt geführt werden. Gegen den Einspracheentscheid steht innert fünf Tagen der Rekurs an das Departement Gesundheit und Soziales offen. \*
 
-815.13
+<sup>2</sup> Gegen andere Verfügungen der Kontrollorgane kann innert zwanzig Tagen Rekurs an das Departement Gesundheit und Soziales erhoben werden. \*
 
-3
+###### Art. 12 Ergänzende Bestimmungen
 
-Die Betriebsbewilligung erlischt nach Ablauf von zehn Jahren. Sie wird auf
-Gesuch hin erneuert, sofern Bau und Betrieb der Schlachtanlage den geltenden Vorschriften entsprechen.
-Art. 7
+<sup>1</sup> Soweit diese Verordnung keine besondere Bestimmung enthält, sind die Bestimmungen der Verordnung über die Lebensmittelkontrolle[^10] sinngemäss anwendbar.
 
-Krankes Schlachtvieh; Notschlachtanlagen
+###### Art. 13 Aufgehobene und geänderte Erlasse
 
-1
+<sup>1</sup> Die kantonale Fleischschauverordnung vom 1. Dezember 1960[^11] wird aufgehoben.
 
-Der Kantonstierarzt bestimmt, wo kranke Tiere geschlachtet werden dürfen. Die Schlachtung ist zeitlich oder örtlich getrennt von anderen Tieren
-durchzuführen. Der Schlachttierkörper muss bis zum Abschluss der Fleischuntersuchung gekühlt und gesondert aufbewahrt werden.
-2
+<sup>2</sup> Die kantonale Tierseuchenverordnung vom 13. Juni 1983[^12] wird wie folgt geändert:[^13]
 
-Die Gemeinden sorgen für die Bereitstellung von Schlachtanlagen, die sich
-für die Notschlachtung kranker und verunfallter Tiere eignen. Sie können
-sich für diese Aufgabe zusammenschliessen.
-Art. 8
+<sup>3</sup> Die kantonale Tierschutzverordnung vom 13. Juni 1983[^14] wird wie folgt geändert:[^15]
 
-Schlachttier- und Fleischuntersuchung
+###### Art. 14 Inkrafttreten
 
-1
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-Der Kantonstierarzt setzt für jeden Schlachtbetrieb die erforderliche Anzahl
-Fleischkontrolleure mit tierärztlichem Abschluss ein und regelt ihre Stellvertretung.
-2
+Lf. Nr. / Abl. 614
 
-Die Fleischkontrolleure führen die Schlachttier- und Fleischuntersuchung
-nach den Weisungen des Kantonstierarztes durch. Verstösse gegen die Vorschriften des Tierschutzes und der Tierseuchenpolizei sowie Befunde nach
-Art. 56 FHyV sind dem Kantonstierarzt unverzüglich zu melden.
-3
+# Änderungstabelle - Nach Beschluss
 
-Wo Hausgeflügel, Hauskaninchen, Wild1) und Fische in grosser Zahl geschlachtet und bearbeitet werden, ist die Fleischuntersuchung regelmässig
-durchzuführen.
-4
-
-Der Kantonstierarzt kann den Fleischkontrolleuren weitere Aufgaben übertragen, sofern die Schlachttier- und Fleischuntersuchung dadurch nicht beeinträchtigt wird.
-Art. 9
-
-Ausschlachtung und Ermittlung des Schlachtgewichts
-
-1
-
-Die Fleischkontrolleure überwachen die Einhaltung der Vorschriften über
-die Ausschlachtung und die Ermittlung des Schlachtgewichtes2).
-
-1)
-
-2)
-
-Mit Ausnahme von Zucht-Schalenwild, Wildschweinen, Bären und Nutrias. Vgl.
-Art.34 FHyV
-Vgl. eidg. Schlachtgewichtsverordnung (SR 817.190.4)
-
-3
-
-815.13
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Sie orientieren die betroffenen Parteien unverzüglich über festgestellte Abweichungen. Bei groben Verstössen gegen die Vorschriften kann der
-Fleischkontrolleur den Schlachttierkörper beschlagnahmen.
-Art. 10
-
-Gebühren
-
-1
-
-Der Regierungsrat setzt die Gebühren für die Tätigkeit der Kontrollorgane
-fest.
-Art. 11
-
-Rechtsschutz
-
-1
-
-Gegen Verfügungen im Rahmen der Schlachttier- und Fleischuntersuchung kann innert fünf Tagen schriftlich Einsprache beim Kantonstierarzt geführt werden. Gegen den Einspracheentscheid steht innert fünf Tagen der
-Rekurs an das Departement Gesundheit offen.
-2
-
-Gegen andere Verfügungen der Kontrollorgane kann innert zwanzig Tagen
-Rekurs an das Departement Gesundheit erhoben werden.
-Art. 12
-
-Ergänzende Bestimmungen
-
-1
-
-Soweit diese Verordnung keine besondere Bestimmung enthält, sind die
-Bestimmungen der Verordnung über die Lebensmittelkontrolle1) sinngemäss
-anwendbar.
-Art. 13
-
-Aufgehobene und geänderte Erlasse
-
-1
-
-Die kantonale Fleischschauverordnung vom 1. Dezember 19602) wird aufgehoben.
-2
-
-Die kantonale Tierseuchenverordnung vom 13. Juni 19833) wird wie folgt
-geändert:4)
-3
-
-Die kantonale Tierschutzverordnung vom 13. Juni 19835) wird wie folgt geändert:6)
-
-1)
-
-bGS 815.11
-bGS 815.13 (aGS III/335)
-bGS 925.32
-4)
-Änderungen wurden im betreffenden Erlass eingefügt
-5)
-bGS 925.32
-6)
-Änderungen wurden im betreffenden Erlass eingefügt
-2)
-3)
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-Art. 14
-1
-
-815.13
-
-Inkrafttreten
-
-Diese Verordnung tritt sofort in Kraft.
-
-5
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 18.11.1996 | 18.11.1996 | Erlass | Erstfassung | 614 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 18.11.1996 | 18.11.1996 | Erstfassung | 614 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+
+[^1]: LMG (SR 817.0)
+[^2]: FHyV (SR 817.190)
+[^3]: KV (bGS 111.1)
+[^4]: Zur Wahl des Kantonstierarztes: Art. 2 Tierseuchenverordnung (bGS 925.32)
+[^5]: Vgl. V über die Lebensmittelkontrolle (bGS 815.11)
+[^6]: Vgl. eidg. V über die Ausbildung der Kontrollorgane für die Fleischhygiene (SR 817.191.54)
+[^7]: Vgl. Art. 9 FhyV
+[^8]: Mit Ausnahme von Zucht-Schalenwild, Wildschweinen, Bären und Nutrias. Vgl. Art.34 FHyV
+[^9]: Vgl. eidg. Schlachtgewichtsverordnung (SR 817.190.4)
+[^10]: bGS 815.11
+[^11]: bGS 815.13 (aGS III/335)
+[^12]: bGS 925.32
+[^13]: Änderungen wurden im betreffenden Erlass eingefügt
+[^14]: bGS 925.32
+[^15]: Änderungen wurden im betreffenden Erlass eingefügt
