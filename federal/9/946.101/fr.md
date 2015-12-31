@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20130101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’Assurance suisse contre les risques à l’exportation
 (OASRE)
-du 25 octobre 2006 (Etat le 1er janvier 2013)
+du 25 octobre 2006 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 17, al. 2, 29, al. 5, et 31, al. 5, de la loi fédérale du
@@ -40,54 +40,89 @@ b.
 
 la livraison de marchandises et d’appareils exportés dans le cadre d’opérations d’exportation.
 
-Art. 2
-
-Réassurance
-
-L’ASRE peut conclure des contrats de réassurance dans le cadre de son activité.
-Art. 3
+Art. 22
+Art. 33
 
 Origine suisse ou part de valeur ajoutée suisse
 
-1 Une marchandise est d’origine suisse lorsqu’elle a été entièrement obtenue ou a
+1 Une marchandise est d’origine suisse si, aux termes des art. 9 à 16 de l’ordonnance
 
-fait l’objet d’une ouvraison ou d’une transformation suffisantes conformément aux
-art. 9 à 16 de l’ordonnance du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises2.3
-2 Une marchandise sans origine suisse doit avoir une part de valeur ajoutée suisse
+du 9 avril 2008 sur l’attestation de l’origine non préférentielle des marchandises4,
+elle a été entièrement obtenue sur le territoire ou y a fait l’objet d’une ouvraison ou
+d’une transformation suffisantes.
+2 Si la marchandise n’est pas d’origine suisse, la part de valeur ajoutée suisse dans la
 
-représentant au moins 50 % de la valeur de l’opération d’exportation. Dans des cas
-exceptionnels, l’ASRE peut également conclure, sur requête motivée, un contrat
-d’assurance lorsque cette part minimale n’est pas atteinte.
+part de la valeur de l’opération couverte par l’ASRE doit s’élever au moins à 50 %.
+On entend:
+a.
+
+par valeur ajoutée suisse, la différence entre le montant du contrat de l’opération d’exportation et la valeur des livraisons ou prestations étrangères
+sous-traitées entrant dans la fabrication du produit;
 
 RO 2006 4403
 1
 RS 946.10
 2
-RS 946.31
+Abrogé par le ch. I de l’O du 12 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2221).
 3
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 avril 2008 sur l’attestation de
-l’origine non préférentielle des marchandises, en vigueur depuis le 1er mai 2008
-(RO 2008 1833).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+4
+RS 946.31
 
 1
 
 946.101
+b.
 
 Commerce extérieur
 
-3 On
+par part de la valeur de l’opération couverte par l’ASRE, la différence entre
+la valeur de l’opération et les montants qui ne sont pas assurés par l’ASRE
+ou pour lesquels l’ASRE obtient une réassurance; si l’ASRE assure l’opération d’exportation uniquement contre le risque avant la livraison, la part de
+la valeur de l’opération couverte par l’ASRE équivaut aux coûts de revient
+dont la couverture est souhaitée.
 
-entend par valeur ajoutée la différence entre le montant du contrat de
-l’opération d’exportation et la valeur des livraisons ou prestations étrangères soustraitées entrant dans la fabrication du produit.
-Art. 4
+3 L’ASRE peut accorder l’assurance même si la part de valeur ajoutée suisse est
 
-Taux de couverture maximal
+inférieure à 50 %, pour autant que cela serve les buts visés à l’art. 5 LASRE et
+respecte les principes de politique commerciale énoncés à l’art. 6 LASRE. Ce faisant, elle tient compte en particulier des aspects suivants:
+a.
 
-1 Le taux de couverture maximal s’élève à 95 % du montant assuré.
-2 ...4
-2bis ...5
-3 Le preneur d’assurance ne peut pas racheter de pourcentage de couverture.
+la valeur ajoutée suisse réalisée en rapport avec les prestations nécessaires au
+succès de l’opération d’exportation, notamment la fabrication des composants essentiels, la recherche et le développement, ou les prestations en
+matière d’ingénierie, de planification et de services, est suffisamment importante;
 
+b.
+
+la part de valeur ajoutée suisse dans le chiffre d’affaires total de l’exportateur résultant des opérations d’exportation réalisées pendant une période
+déterminée est adéquate;
+
+c.
+
+la part moyenne de valeur ajoutée suisse de toutes les opérations d’exportation d’un exportateur qui sont assurées par l’ASRE et réalisées pendant une
+période déterminée est adéquate;
+
+d.
+
+l’opération d’exportation permet d’exporter de nouveaux produits ou
+d’ouvrir de nouveaux marchés.
+
+Art. 45
+
+Taux maximal de couverture
+
+1 Le taux maximal de couverture s’élève à 95 % du montant assuré.
+2 Le taux de couverture s’élève à 80 % au maximum pour l’assurance du crédit de
+
+fabrication. Dans des cas exceptionnels, l’ASRE peut, sur requête motivée, porter le
+taux de couverture à 95 % au plus.
+3 Le taux de couverture s’élève à 90 % au maximum pour la garantie de bonds. Dans
+
+des cas exceptionnels, l’ASRE peut, sur requête motivée, élever le taux de couverture jusqu’à concurrence du montant total.
+4 Pour le reste, le preneur d’assurance ne peut pas racheter de pourcentage de cou-
+
+verture.
 Art. 5
 
 Subsidiarité
@@ -96,8 +131,18 @@ Subsidiarité
 2 Elle peut assurer des risques couverts par le marché lorsque le preneur d’assurance
 
 ne dispose pas d’une offre d’assurance suffisante.
-3 La distinction entre les risques couverts par le marché et les risques non couverts
+5
 
+2
+
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+
+Assurance suisse contre les risques à l’exportation. O
+
+946.101
+
+3 La distinction entre les risques couverts par le marché et les risques non couverts
 par le marché se fonde sur la pratique de l’Union européenne.
 4 L’ASRE publie des critères de distinction.
 
@@ -129,32 +174,14 @@ demandée si la situation de fait et de droit ne change pas de manière notable.
 3 L’accord de principe est à durée déterminée. L’ASRE peut, sur demande, le pro-
 
 longer.
-
-4
-5
-
-2
-
-Cet al. n’est pas applicable du 1er mai 2009 au 31 déc. 2015 (ch. II des mod. du
-22 avril 2009; RO 2009 1625 et du 19 oct. 2011; RO 2011 4601).
-Introduit par l’O du 22 avril 2009 (RO 2009 1625). Abrogé par le ch. I de l’O du
-12 oct. 2011, avec effet au 1er nov. 2011 (RO 2011 4601).
-
-Assurance suisse contre les risques à l’exportation
-
 Art. 8
-
-946.101
 
 Devoir d’information et de diligence
 
 Le requérant s’engage:
-a.
-
-à fournir à l’ASRE toutes les informations importantes pour la conclusion
-du contrat d’assurance, notamment en ce qui concerne la corruption et
-l’environnement;
-
+a.6 à fournir à l’ASRE toutes les informations importantes pour la conclusion
+du contrat d’assurance, notamment en ce qui concerne la corruption,
+l’environnement et les droits de l’homme;
 b.
 
 à exposer les faits de manière complète et correcte et à communiquer à
@@ -175,33 +202,48 @@ de la régularité de l’opération d’exportation.
 
 au requérant.
 
+6
+
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+
+3
+
+946.101
+
+Commerce extérieur
+
 Section 3
 
 Conclusion du contrat d’assurance
 
-Art. 10
+Art. 107
 
 Formation du contrat d’assurance
 
-1 L’ASRE décide de la conclusion du contrat d’assurance dès que la procédure de
+1 L’ASRE décide de la conclusion de l’assurance dès que la procédure de demande
 
-demande et d’examen est achevée et que le preneur d’assurance a communiqué par
-écrit la conclusion de l’opération de base (opération d’exportation ou opération de
-financement liée à une opération d’exportation). Exceptionnellement, elle peut se
-prononcer avant la conclusion de l’opération de base lorsque les circonstances le
-justifient.
-2 Dans
+et d’examen est achevée et que le preneur d’assurance a communiqué par écrit la
+conclusion de l’opération d’exportation ou de l’opération de financement liée à une
+opération d’exportation (opération de base). Exceptionnellement, elle peut se prononcer sur la conclusion de l’assurance avant la conclusion de l’opération de base
+lorsque les circonstances le justifient.
+2 Dans sa décision, l’ASRE peut exclure des risques de l’assurance, limiter l’étendue
 
-sa décision, l’ASRE peut exclure des risques de l’assurance ou limiter
-l’étendue de celle-ci.
+de celle-ci ou l’assortir de charges ou de conditions.
+3 Si l’ASRE conclut l’assurance par un contrat de droit public, la situation est réglée
 
-3 L’ASRE confirme l’acceptation de l’assurance par une déclaration écrite et par
+de la manière suivante:
+a.
 
-l’envoi du contrat au preneur d’assurance.
-4 Si l’ASRE s’est écartée de la demande ou qu’elle a assorti l’assurance de charges
+l’assurance est considérée conclue avec l’envoi au preneur d’assurance du
+contrat d’assurance dûment signé;
 
-ou de conditions, le preneur d’assurance doit confirmer son acceptation dans le délai
-fixé par l’ASRE. A l’expiration de ce délai, l’ASRE n’est plus liée par sa déclaration.
+b.
+
+si l’ASRE s’écarte de la demande ou qu’elle assortit l’assurance de charges
+ou de conditions, l’assurance est considérée conclue si le preneur d’assurance déclare accepter l’assurance présentée par l’ASRE; l’ASRE lui fixe un
+délai pour donner son accord.
+
 Art. 11
 
 Examen des contrats
@@ -210,34 +252,42 @@ Examen des contrats
 
 nant l’opération de base assurée qu’exceptionnellement, lorsque les circonstances le
 justifient.
-
-3
-
-946.101
-
-Commerce extérieur
-
 2 Le preneur d’assurance supporte les risques liés aux vices éventuels du contrat
 
 concernant l’opération de base (risque de documentation), au droit applicable et au
 for élu.
-Art. 12
+Art. 128
 
 Monnaie
 
-1 Le contrat d’assurance est conclu en francs suisses.
-2 Sur demande, il peut être conclu dans une monnaie étrangère. L’ASRE détermine
+1 L’assurance est conclue en francs suisses.
+2 Sur demande, elle peut être conclue dans une monnaie étrangère. L’ASRE déter-
 
-quelles sont les monnaies étrangères autorisées et à quelles conditions.
-Art. 13
+mine quelles sont les monnaies étrangères admises et à quelles conditions.
 
-Teneur du contrat d’assurance
+7
+8
 
-1 Le contrat d’assurance se fonde sur les renseignements fournis par le preneur
+4
 
-d’assurance pendant la procédure de demande. Ces renseignements font partie
-intégrante du contrat d’assurance.
-2 Le contrat d’assurance contient en particulier:
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+
+Assurance suisse contre les risques à l’exportation. O
+
+Art. 139
+
+946.101
+
+Teneur de l’assurance
+
+1 L’assurance se fonde sur les renseignements fournis par écrit pendant la procédure
+
+de demande par le preneur d’assurance. Ceux-ci font partie intégrante de l’assurance.
+2 La décision ou le contrat de droit public contient en particulier les informations
+suivantes:
 
 a.
 
@@ -257,7 +307,7 @@ la durée de la responsabilité;
 
 e.
 
-le montant maximal assuré;
+le montant maximal;
 
 f.
 
@@ -273,29 +323,22 @@ les taux de couverture;
 
 i.
 
-les obligations du preneur d’assurance et les conséquences de l’inobservation de celles-ci.
+les obligations du preneur d’assurance et les conséquences de leur inobservation.
 
-3 L’ASRE fixe des conditions générales pour ses produits d’assurance. Celles-ci font
+3 L’ASRE fixe des conditions générales pour ses assurances. Ces conditions générales font partie intégrante de la décision ou du contrat de droit public.
+4 L’ASRE peut obliger le preneur d’assurance à prendre des mesures de surveillance
 
-partie intégrante du contrat.
-4 Dans le contrat, l’ASRE peut obliger le preneur d’assurance à prendre des mesures
-
-de surveillance spéciales pour l’opération assurée et à l’informer du déroulement de
-celle-ci.
-Art. 14
+particulières pour l’opération assurée et à l’informer du déroulement de celle-ci.
+Art. 1410
 
 Modification de la situation
 
-1 Le preneur d’assurance doit communiquer à l’ASRE sans tarder toute modification
+1 Le preneur d’assurance doit communiquer sans tarder à l’ASRE toute modification
 
-importante des éléments sur lesquels se fonde le contrat d’assurance.
-2 L’art. 10, al. 3 et 4, est applicable par analogie aux rectificatifs et aux adaptations
+importante des éléments sur lesquels se fonde l’assurance.
+2 Si une assurance conclue par un contrat de droit public doit être modifiée, l’art. 10,
 
-du contrat d’assurance. Les modalités sont réglées dans les conditions générales.
-
-4
-
-Assurance suisse contre les risques à l’exportation
+al. 3, s’applique par analogie.
 
 Section 4
 
@@ -305,16 +348,27 @@ Art. 15
 
 Primes administratives et primes d’assurance
 
-946.101
-
 1 L’ASRE perçoit:
 
 a.
 
+9
+10
+
 des primes administratives pour la couverture de ses frais liés à l’examen des
 demandes;
 
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+
+5
+
+946.101
 b.
+
+Commerce extérieur
 
 des primes d’assurance en contrepartie du risque assuré.
 
@@ -332,7 +386,7 @@ l’OCDE et du principe de l’autofinancement.
 rabais, la perception et le remboursement des primes.
 3 Il est soumis à l’approbation du Département fédéral de l’économie, de la forma-
 
-tion et de la recherche (DEFR)6, qui consulte préalablement le Département fédéral
+tion et de la recherche (DEFR)11, qui consulte préalablement le Département fédéral
 des finances (DFF).
 
 Section 5
@@ -350,10 +404,14 @@ prescrites.
 3 Si des restructurations sont possibles pour éviter ou diminuer le dommage, l’ASRE
 
 peut assurer après coup de nouveaux risques, en particulier des intérêts supplémentaires.
-4 Pour le surplus, les droits et les devoirs des parties en cas de sinistre sont réglés
+4 Pour le reste, les droits et les obligations de l’ASRE et du preneur d’assurance en
 
-dans la mesure du possible dans les conditions générales et, à titre complémentaire,
-dans le contrat d’assurance. Sont notamment visés:
+cas de sinistre sont réglés dans la mesure du possible dans les conditions générales
+et, à titre complémentaire, dans les conditions individuelles d’assurance; sont notamment visés:12
+
+11
+
+12
 
 6
 
@@ -369,16 +427,7 @@ c.
 
 les obligations de preuve;
 
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-5
-
-946.101
 d.
-
-Commerce extérieur
 
 les principes régissant la participation aux coûts avant et après l’indemnisation;
 
@@ -390,6 +439,15 @@ f.
 
 les droits de l’ASRE concernant l’inclusion de créances assurées dans des
 rééchelonnements de dettes et dans des restructurations.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 2221).
+
+Assurance suisse contre les risques à l’exportation. O
+
+946.101
 
 Section 6
 
@@ -405,9 +463,8 @@ conseil d’administration.
 2 Lorsqu’il nomme les membres du conseil d’administration, le Conseil fédéral tient
 
 compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
-3 La durée de la fonction des membres et leur âge limite sont régis par les art. 15 et
+3 …13
 
-16 de l’ordonnance du 3 juin 1996 sur les commissions7..
 Art. 19
 
 Organe de révision
@@ -441,18 +498,9 @@ Etablissement des comptes
 
 d’établissement du bilan et d’évaluation. Les dispositions concernant les finances de
 la Confédération fixent des exigences minimales.
+2 Les principes d’établissement des comptes, leurs modifications et leurs consé-
 
-7
-
-6
-
-[RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]
-
-Assurance suisse contre les risques à l’exportation
-
-946.101
-
-2 Les principes d’établissement des comptes, leurs modifications et leurs conséquences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
+quences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
 référence pour les évaluations sont publiés dans l’annexe des comptes annuels.
 3 Des provisions ne sont constituées que pour des engagements en cours qui reposent
 
@@ -461,6 +509,17 @@ sur un événement passé.
 
 des engagements futurs sont couverts par le capital propre. Les principes en matière
 de calcul du capital propre nécessaire pour que l’ASRE puisse couvrir durablement
+
+13
+
+Abrogé par le ch. I de l’O du 12 juin 2015, avec effet au 1er janv. 2016 (RO 2015 2221).
+
+7
+
+946.101
+
+Commerce extérieur
+
 les risques et le calcul proprement dit sont publiés dans l’annexe des comptes
 annuels.
 Art. 22
@@ -507,18 +566,16 @@ lement à leur part de créance incluse dans le traitement de la dette.
 
 sement anticipé des créances dans le cadre d’un rééchelonnement ne sont pas
 défrayés.
-
-7
-
-946.101
 Art. 25
-
-Commerce extérieur
 
 Modifications d’accords
 
 Le DEFR peut convenir de manière autonome de modifications de portée limitée
 d’accords de rééchelonnement au sens de l’art. 7, al. 1, LASRE.
+
+8
+
+Assurance suisse contre les risques à l’exportation. O
 
 Section 9
 
@@ -527,6 +584,8 @@ Surveillance
 Art. 26
 
 Plafond d’engagement
+
+946.101
 
 1 Le plafond d’engagement de l’ASRE au sens de l’art. 33, al. 2, LASRE est réexa-
 
@@ -564,56 +623,58 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-8
-9
-10
-
-8
+14
+15
+16
+17
 
 1.
 
 l’ordonnance du 15 juin 1998 sur la garantie contre les risques à
-l’exportation8;
+l’exportation14;
 
 2.
 
 l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur
-ajoutée suisse dans le cadre des garanties contre les risques à l’exportation9;
+ajoutée suisse dans le cadre des garanties contre les risques à l’exportation15;
 
 3.
 
 l’ordonnance du DFE du 1er décembre 1998 sur les monnaies susceptibles de
-donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère10;
-
-[RO 1998 1624, 2000 187 art. 21 ch.10]
-[RO 2002 4347]
-[RO 1999 617]
-
-Assurance suisse contre les risques à l’exportation
-
-946.101
+donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère16;
 
 4.
 
 l’ordonnance du DFE du 19 août 2002 concernant le classement de pays
 importateurs dans les catégories de pays établies en relation avec la garantie
-contre les risques à l’exportation11;
+contre les risques à l’exportation17;
+
+[RO 1998 1624, 2000 187 art. 21 ch.10]
+[RO 2002 4347]
+[RO 1999 617]
+[RO 2002 2782, 2004 1269]
+
+9
+
+946.101
+
+Commerce extérieur
 
 5.
 
 l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à
-l’exportation12;
+l’exportation18;
 
 6.
 
 l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime
-minimale pour les garanties contre les risques à l’exportation13.
+minimale pour les garanties contre les risques à l’exportation19.
 
 Art. 30
 
 Modification du droit en vigueur
 
-...14
+...20
 Art. 31
 
 Dispositions transitoires
@@ -629,7 +690,7 @@ et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’AS
 sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de
 garantie donnée, dans la mesure où la situation n’a pas changé de manière notable.
 Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la
-garantie contre les risques à l’exportation15 si le preneur d’assurance ne demande
+garantie contre les risques à l’exportation21 si le preneur d’assurance ne demande
 pas que le contrat soit conclu selon le nouveau droit.
 Art. 32
 
@@ -638,33 +699,24 @@ Institution de l’ASRE
 1 Les actifs et les passifs ainsi que les droits et les obligations sont transférés à
 
 l’ASRE au 1er janvier 2007 conformément à l’art. 39, al. 3, let. a, LASRE.
-2 L’ASRE
+2 L’ASRE soumet le bilan d’ouverture au 1er janvier 2007 à l’approbation du Con-
 
-soumet le bilan d’ouverture au 1er janvier 2007 à l’approbation du
-Conseil fédéral avant le 30 septembre 2007.
+seil fédéral avant le 30 septembre 2007.
 Art. 33
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-11
-12
-13
-14
-15
+18
+19
+20
+21
 
-[RO 2002 2782, 2004 1269]
+10
+
 [RO 1999 1542]
 [RO 1999 1543]
 Les mod. peuvent être consultées au RO 2006 4403 et 4703.
 [RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444.
 RO 2006 1801 art. 37 al. 1]
-
-9
-
-946.101
-
-10
-
-Commerce extérieur

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20130101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.101
 
 (SERV-V)
-vom 25. Oktober 2006 (Stand am 1. Januar 2013)
+vom 25. Oktober 2006 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5
@@ -38,51 +38,88 @@ b.
 
 die Lieferung von Waren und Geräten, die im Zusammenhang mit Exportgeschäften ausgeführt werden.
 
-Art. 2
+Art. 22
+Art. 33
 
-Rückversicherungen
-
-Die SERV kann im Rahmen ihrer Tätigkeit Rückversicherungsverträge abschliessen.
-Art. 3
-
-Schweizerischer Ursprung oder
-schweizerischer Wertschöpfungsanteil
+Schweizerischer Ursprung oder schweizerischer
+Wertschöpfungsanteil
 
 1 Eine Ware ist schweizerischen Ursprungs, wenn sie nach den Artikeln 9–16 der
 
-Verordnung vom 9. April 2008 2 über die Beglaubigung des nichtpräferenziellen
-Ursprungs von Waren vollständig gewonnen oder hergestellt oder ausreichend
-be- oder verarbeitet worden ist.3
-2 Ist eine Ware nicht schweizerischen Ursprungs, so muss der Mindestanteil der
+Verordnung vom 9. April 2008 4 über die Beglaubigung des nichtpräferenziellen
+Ursprungs von Waren im Inland vollständig gewonnen oder hergestellt oder ausreichend be- oder verarbeitet worden ist.
+2 Ist die Ware nicht schweizerischen Ursprungs, so muss der Anteil der schweizeri-
 
-schweizerischen Wertschöpfung am Auftragswert des Exportgeschäfts 50 Prozent
-betragen. In Ausnahmefällen kann die SERV auf begründetes Gesuch hin eine
-Versicherung auch abschliessen, wenn dieser Mindestanteil unterschritten wird.
-3 Als Wertschöpfung gilt die Differenz zwischen Auftragswert des Exportvertrages
+schen Wertschöpfung am von der SERV gedeckten Teil des Auftragswerts mindestens 50 Prozent betragen. Dabei gilt:
+a.
 
-und ausländischen Zu- und Unterlieferungen oder Leistungen.
+als schweizerische Wertschöpfung: die Differenz zwischen dem Auftragswert
+des Exportvertrags und dem Wert der ausländischen Zu- und Unterlieferungen oder Leistungen;
+
 AS 2006 4403
 1
 SR 946.10
 2
-SR 946.31
+Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 2221).
 3
-Fassung gemäss Anhang Ziff. 3 der V vom 9. April 2008 über die Beglaubigung des
-nichtpräferenziellen Ursprungs von Waren, in Kraft seit 1. Mai 2008 (AS 2008 1833).
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+4
+SR 946.31
 
 1
 
 946.101
-Art. 4
+b.
 
 Aussenhandel
+
+als von der SERV gedeckter Teil des Auftragswerts: die Differenz zwischen
+dem Auftragswert und den Beträgen, welche die SERV nicht versichert oder
+rückversichern lässt; versichert die SERV das Exportgeschäft nur gegen
+Risiken vor der Lieferung, so gelten die zur Versicherung beantragten
+Selbstkosten als von der SERV gedeckter Teil des Auftragswerts.
+
+3 Die SERV kann die Versicherung auch gewähren, wenn der schweizerische Wert-
+
+schöpfungsanteil unter 50 Prozent liegt, sofern dies ihren Zielen nach Artikel 5
+SERVG und geschäftspolitischen Grundsätzen nach Artikel 6 SERVG entspricht.
+Dabei berücksichtigt sie insbesondere folgende Gesichtspunkte:
+a.
+
+Die schweizerische Wertschöpfung, die im Zusammenhang mit erfolgsrelevanten Leistungen des Exportgeschäfts wie mit der Herstellung von
+Schlüsselkomponenten, mit Forschung und Entwicklung oder mit Engineering-, Planungs- und Serviceleistungen erzielt wird, ist von ausreichender
+Bedeutung.
+
+b.
+
+Der Anteil der schweizerischen Wertschöpfung am Gesamtumsatz der
+Exporteurin aus Exportgeschäften innerhalb eines bestimmten Zeitraums ist
+angemessen.
+
+c.
+
+Der durchschnittliche schweizerische Wertschöpfungsanteil aller von der
+SERV versicherten Exportgeschäfte einer Exporteurin, die innerhalb eines
+bestimmten Zeitraums getätigt werden, ist angemessen.
+
+d.
+
+Es werden neuentwickelte Produkte exportiert oder neue Märkte erschlossen.
+
+Art. 45
 
 Maximaler Deckungssatz
 
 1 Der maximale Deckungssatz liegt bei 95 Prozent des versicherten Betrags.
-2 …4
-2bis …5
-3 Die Versicherungsnehmerin kann keine Deckungsprozente zukaufen.
+2 Für die Fabrikationskreditversicherung beträgt der Deckungssatz maximal 80 Prozent. In Ausnahmefällen kann die SERV den Deckungssatz auf begründeten Antrag
+hin auf bis zu 95 Prozent erhöhen.
+3 Für die Bondgarantie beträgt der Deckungssatz maximal 90 Prozent. In Ausnah-
+
+mefällen kann die SERV den Deckungssatz auf begründeten Antrag hin bis zum
+vollen Garantiebetrag erhöhen.
+4 Im Übrigen kann die Versicherungsnehmerin keine Deckungsprozente zukaufen.
 
 Art. 5
 
@@ -96,6 +133,16 @@ hinreichenden Versicherungsangebote zur Verfügung stehen.
 
 sich an der Praxis in der Europäischen Union.
 4 Die SERV veröffentlicht Abgrenzungskriterien.
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+
+Schweizerische Exportrisikoversicherung. V
+
+946.101
 
 2. Abschnitt: Antrags- und Prüfungsverfahren
 Art. 6
@@ -124,37 +171,19 @@ abschliessen wird.
 3 Die grundsätzliche Versicherungszusage wird befristet. Die SERV kann sie auf
 
 Antrag verlängern.
-
-4
-5
-
-2
-
-Nicht anwendbar vom 1. Mai 2009 bis zum 31. Dez. 2015 (Ziff. II der Änd. vom
-22. April 2009 – AS 2009 1625 und 12. Okt. 2011 – AS 2011 4601).
-Eingefügt durch Ziff. I der V vom 22. April 2009 (AS 2009 1625). Aufgehoben durch
-Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Nov. 2011 (AS 2011 4601).
-
-Schweizerische Exportrisikoversicherung. V
-
 Art. 8
-
-946.101
 
 Informations- und Sorgfaltspflicht
 
 Die Antragstellerin ist verpflichtet:
-a.
-
-der SERV alle Informationen zu liefern, die für das Versicherungsgeschäft
-von Bedeutung sind, insbesondere Angaben zu Korruptions- und Umweltaspekten;
-
+a.6 der SERV alle Informationen zu liefern, die für das Versicherungsgeschäft
+von Bedeutung sind, insbesondere Angaben zu Korruptions-, Umwelt- und
+Menschenrechtsaspekten;
 b.
-
-den Sachverhalt vollständig und richtig darzustellen und Sachverhaltsänderungen der SERV unverzüglich mitzuteilen.
 
 Art. 9
 
+den Sachverhalt vollständig und richtig darzustellen und Sachverhaltsänderungen der SERV unverzüglich mitzuteilen.
 Entscheidgrundlagen
 
 1 Die SERV prüft den Antrag auf Grund der schriftlichen Angaben der Antragstelle-
@@ -168,34 +197,10 @@ Prüfung der Unbedenklichkeit als erforderlich erachtet.
 
 Antragstellerin ganz oder teilweise auferlegen.
 
-3. Abschnitt: Abschluss der Versicherung
-Art. 10
+6
 
-Zustandekommen des Versicherungsvertrages
-
-1 Die SERV entscheidet über den Abschluss des Versicherungsvertrages, sobald das
-
-Antrags- und Prüfungsverfahren abgeschlossen ist und die Versicherungsnehmerin
-den Abschluss des Grundgeschäftes (Exportgeschäft oder gebundenes Finanzierungsgeschäft) schriftlich mitgeteilt hat. In begründeten Ausnahmefällen kann die
-SERV vor Abschluss des Grundgeschäfts entscheiden.
-2 Die SERV kann beim Entscheid über den Antrag Risiken von der Versicherung
-
-ausschliessen oder den Umfang der Versicherung beschränken.
-3 Die SERV bestätigt die Annahme des Versicherungsantrags durch eine schriftliche
-
-Annahmeerklärung und die Zusendung des Versicherungsvertrages an die Versicherungsnehmerin.
-4 Ist die SERV vom Antrag abgewichen oder hat sie die Versicherung mit Auflagen
-
-oder Bedingungen versehen, so muss die Versicherungsnehmerin die Annahme
-innerhalb der von der SERV gesetzten Frist bestätigen. Nach ungenutztem Fristablauf
-ist die SERV nicht mehr an die Erklärung gebunden.
-Art. 11
-
-Prüfung der Verträge
-
-1 Die SERV prüft die Verträge betreffend das versicherte Grundgeschäft nur in
-
-begründeten Ausnahmefällen ausserhalb eines Versicherungsfalles.
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
 
 3
 
@@ -203,85 +208,132 @@ begründeten Ausnahmefällen ausserhalb eines Versicherungsfalles.
 
 Aussenhandel
 
-2 Die Versicherungsnehmerin trägt die Risiken für allfällige Mängel im Vertrag des
+3. Abschnitt: Abschluss der Versicherung
+Art. 107
 
-Grundgeschäfts (Dokumentenrisiko) sowie des anwendbaren Rechts und des vereinbarten Gerichtsstands.
-Art. 12
+Zustandekommen der Versicherung
 
-Währung
+1 Die SERV entscheidet über den Abschluss der Versicherung, sobald das Antrags-
 
-1 Der Versicherungsvertrag wird in Schweizer Franken abgeschlossen.
-2 Er kann auf Antrag in einer Fremdwährung abgeschlossen werden. Die SERV
+und Prüfungsverfahren abgeschlossen ist und die Versicherungsnehmerin den Abschluss des Export- oder des gebundenen Finanzierungsgeschäfts (Grundgeschäft)
+schriftlich mitgeteilt hat. In begründeten Ausnahmefällen kann die SERV vor Abschluss des Grundgeschäfts über den Abschluss der Versicherung entscheiden.
+2 Die SERV kann beim Entscheid Risiken von der Versicherung ausschliessen, den
 
-bestimmt die zugelassenen Fremdwährungen und die Voraussetzungen.
-Art. 13
+Umfang der Versicherung beschränken oder die Versicherung mit Auflagen oder
+Bedingungen versehen.
+3 Schliesst die SERV die Versicherung durch öffentlich-rechtlichen Vertrag ab, so gilt
 
-Inhalt des Versicherungsvertrages
-
-1 Der Versicherungsvertrag stellt auf die schriftlichen Angaben der Versicherungs-
-
-nehmerin im Antragsverfahren ab. Sie werden zu Bestandteilen des Versicherungsvertrages.
-2 Der Versicherungsvertrag enthält insbesondere:
-
+Folgendes:
 a.
 
-die Dokumentation des massgeblichen Sachverhalts;
+Die Versicherung gilt mit der Zusendung des unterzeichneten Versicherungsvertrags an die Versicherungsnehmerin als zustandegekommen.
 
 b.
 
-den Gegenstand der Deckung;
+Weicht die SERV vom Antrag ab oder versieht sie die Versicherung mit
+Auflagen oder Bedingungen, so gilt die Versicherung als zustandegekommen,
+wenn sich die Versicherungsnehmerin mit der von der SERV zugestellten
+Versicherung einverstanden erklärt; die SERV setzt ihr dafür eine Frist.
+
+Art. 11
+
+Prüfung der Verträge
+
+1 Die SERV prüft die Verträge betreffend das versicherte Grundgeschäft nur in
+
+begründeten Ausnahmefällen ausserhalb eines Versicherungsfalles.
+2 Die Versicherungsnehmerin trägt die Risiken für allfällige Mängel im Vertrag des
+
+Grundgeschäfts (Dokumentenrisiko) sowie des anwendbaren Rechts und des vereinbarten Gerichtsstands.
+Art. 128
+
+Währung
+
+1 Die Versicherung wird in Schweizer Franken abgeschlossen.
+2 Sie kann auf Antrag in einer Fremdwährung abgeschlossen werden. Die SERV
+
+bestimmt die zugelassenen Fremdwährungen und die Voraussetzungen.
+Art. 139
+
+Inhalt der Versicherung
+
+1 Die Versicherung beruht auf den schriftlichen Angaben, welche die Versiche-
+
+rungsnehmerin im Antragsverfahren macht. Sie sind Bestandteile der Versicherung.
+
+7
+8
+9
+
+4
+
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+
+Schweizerische Exportrisikoversicherung. V
+
+946.101
+
+2 Die Verfügung oder der öffentlich-rechtliche Vertrag enthält insbesondere folgende
+
+Angaben:
+a.
+
+Dokumentation des massgeblichen Sachverhalts;
+
+b.
+
+Gegenstand der Deckung;
 
 c.
 
-die gedeckten Risiken;
+gedeckte Risiken;
 
 d.
 
-den Haftungszeitraum;
+Haftungszeitraum;
 
 e.
 
-den Höchsthaftungsbetrag;
+Höchstbetrag;
 
 f.
 
-die Deckungseingriffs- und Weisungsrechte der SERV;
+Deckungseingriffs- und Weisungsrechte der SERV;
 
 g.
 
-die Entschädigungsvoraussetzungen;
+Entschädigungsvoraussetzungen;
 
 h.
 
-die Deckungssätze;
+Deckungssätze;
 
 i.
 
-die Pflichten der Versicherungsnehmerin und die Folgen von Pflichtverletzungen.
+Pflichten der Versicherungsnehmerin und die Folgen von Pflichtverletzungen.
 
-3 Die SERV legt für ihre Versicherungsprodukte allgemeine Geschäftsbedingungen
+3 Die SERV legt für ihre Versicherungen allgemeine Geschäftsbedingungen fest. Sie
 
-fest. Sie bilden einen integrierenden Vertragsbestandteil.
-4 Im
+sind Bestandteil der Verfügung oder des öffentlich-rechtlichen Vertrags.
+4 Die SERV kann die Versicherungsnehmerin verpflichten, das versicherte Geschäft
 
-Vertrag kann die Versicherungsnehmerin zu besonderen Überwachungsmassnahmen für das versicherte Geschäft und zur Meldung des Verlaufs der Geschäftsabwicklung verpflichtet werden.
-Art. 14
+mit besonderen Massnahmen zu überwachen und über die Geschäftsabwicklung zu
+informieren.
+Art. 1410
 
 Änderungen der Verhältnisse
 
 1 Die Versicherungsnehmerin muss der SERV wesentliche Änderungen der Grund-
 
-lagen, auf denen der Versicherungsvertrag beruht, unverzüglich melden.
-2 Muss der Versicherungsvertrag berichtigt oder angepasst werden, so findet Arti-
+lagen, auf denen die Versicherung beruht, unverzüglich melden.
+2 Muss eine Versicherung, die durch öffentlich-rechtlichen Vertrag abgeschlossen
 
-kel 10 Absätze 3 und 4 sinngemäss Anwendung. Die Einzelheiten werden in den
-allgemeinen Geschäftsbedingungen festgelegt.
-
-4
-
-Schweizerische Exportrisikoversicherung. V
-
-946.101
+wurde, geändert werden, so gilt Artikel 10 Absatz 3 sinngemäss.
 
 4. Abschnitt: Prämien
 Art. 15
@@ -301,7 +353,17 @@ Versicherungsprämien als Gegenleistung für das versicherte Risiko.
 
 2 Sie kann Vorschüsse verlangen.
 
+10
+
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+
+5
+
+946.101
 Art. 16
+
+Aussenhandel
 
 Prämientarif
 
@@ -311,7 +373,7 @@ der Eigenwirtschaftlichkeit.
 2 Er regelt insbesondere Grundsätze, Arten, Höhe, Zuschläge, Rabatte, Erhebung
 
 sowie Rückerstattung der Prämien.
-3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)6
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
 
 genehmigt den Prämientarif der SERV nach Anhörung des Eidgenössischen Finanzdepartements (EFD).
 
@@ -329,10 +391,14 @@ wirkt.
 3 Besteht die Möglichkeit schadenabwendender oder –mindernder Restrukturierun-
 
 gen, so kann die SERV zusätzliche Risiken, insbesondere zusätzliche Zinsen, nachträglich versichern.
-4 Im Übrigen werden die Rechte und Pflichten der Vertragsparteien im Versiche-
+4 Im Übrigen werden die Rechte und Pflichten der SERV und der Versicherungs-
 
-rungsfall soweit möglich in den allgemeinen Geschäftsbedingungen und ergänzend
-im individuellen Versicherungsvertrag festgelegt. Dies gilt namentlich für:
+nehmerin im Versicherungsfall soweit möglich in den allgemeinen Geschäftsbedingungen und ergänzend in den individuellen Versicherungsbedingungen festgelegt;
+dies gilt namentlich für:12
+
+11
+
+12
 
 6
 
@@ -348,16 +414,6 @@ c.
 
 die Nachweispflichten;
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-Die Anpassung wurde im ganzen Text vorgenommen.
-
-5
-
-946.101
-
-Aussenhandel
-
 d.
 
 die Kostenbeteiligungsgrundsätze vor und nach Entschädigung;
@@ -371,6 +427,16 @@ f.
 die Rechte der SERV betreffend den Einbezug von versicherten Forderungen
 in Umschuldungen und Restrukturierungen.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 2221).
+
+Schweizerische Exportrisikoversicherung. V
+
+946.101
+
 6. Abschnitt: Organisation der SERV
 Art. 18
 
@@ -382,9 +448,8 @@ lichen fachlichen Kompetenzen festlegt.
 2 Bei der Wahl des Verwaltungsrates berücksichtigt der Bundesrat das Anforde-
 
 rungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
-3 Amtszeitbeschränkung und Altersgrenze richten sich sinngemäss nach den Artikeln
+3 …13
 
-15 und 16 der Kommissionenverordnung vom 3. Juni 19967.
 Art. 19
 
 Revisionsstelle
@@ -419,22 +484,23 @@ kungen sowie der Bezug zu anerkannten Rechnungslegungsstandards und die Referenz
 3 Rückstellungen werden nur für bestehende Verpflichtungen, die auf einem Ereignis
 
 in der Vergangenheit beruhen, gebildet.
-7
-
-6
-
-[AS 1996 1651, 2000 1157, 2008 5945 Ziff. II. AS 2009 6137 Ziff. II 1]
-
-Schweizerische Exportrisikoversicherung. V
-
-946.101
-
 4 Die latenten Risiken der Geschäftstätigkeit der SERV, die in Zukunft zu Ver-
 
-pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit
-der SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
+pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit der
+SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
 Anhang der Jahresrechnung offen gelegt.
+
+13
+
+Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 2221).
+
+7
+
+946.101
 Art. 22
+
+Aussenhandel
 
 Versicherungsgeschäfte mit Delkredererisiko
 
@@ -476,12 +542,6 @@ Art. 25
 
 Das WBF kann Änderungen von Umschuldungsabkommen gemäss Artikel 7 Absatz 1 SERVG, die von beschränkter Tragweite sind, selbständig abschliessen.
 
-7
-
-946.101
-
-Aussenhandel
-
 9. Abschnitt: Aufsicht
 Art. 26
 
@@ -493,7 +553,13 @@ periodisch überprüft und bei Bedarf angepasst.
 2 Der Verwaltungsrat orientiert rechtzeitig über die Notwendigkeit einer Anpassung
 
 des Verpflichtungsrahmens.
+8
+
+Schweizerische Exportrisikoversicherung. V
+
 Art. 27
+
+946.101
 
 Berichterstattung
 
@@ -517,42 +583,47 @@ Art. 29
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-8
-9
-10
-11
-12
-13
-
-8
-
 1.
 
-Verordnung vom 15. Juni 19988 über die Exportrisikogarantie;
+Verordnung vom 15. Juni 199814 über die Exportrisikogarantie;
 
 2.
 
-Verordnung des EVD vom 18. November 20029 über den Mindestanteil der
+Verordnung des EVD vom 18. November 200215 über den Mindestanteil der
 schweizerischen Wertschöpfung für Exportrisikogarantien;
 
 3.
 
-Verordnung des EVD vom 1. Dezember 199810 über die Bezeichnung von
+Verordnung des EVD vom 1. Dezember 199816 über die Bezeichnung von
 Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
 
 4.
 
-Verordnung des EVD vom 19. August 200211 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
+Verordnung des EVD vom 19. August 200217 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
 
 5.
 
-Verordnung des EVD vom 8. März 199912 über die Erhebung von Gebühren
+Verordnung des EVD vom 8. März 199918 über die Erhebung von Gebühren
 für Exportrisikogarantien durch Organisationen der Wirtschaft;
 
 6.
 
-Verordnung des EVD vom 8. März 199913 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
+Verordnung des EVD vom 8. März 199919 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
+
+Art. 30
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…20
+
+14
+15
+16
+17
+18
+19
+20
 
 [AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
 [AS 2002 4347]
@@ -560,18 +631,14 @@ Verordnung des EVD vom 8. März 199913 über die Erhebung einer Mindestgebühr f
 [AS 2002 2782, 2004 1269]
 [AS 1999 1542]
 [AS 1999 1543]
+Die Änderungen können unter AS 2006 4403 konsultiert werden.
 
-Schweizerische Exportrisikoversicherung. V
-
-Art. 30
+9
 
 946.101
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…14
 Art. 31
+
+Aussenhandel
 
 Übergangsbestimmungen
 
@@ -586,7 +653,7 @@ haltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttrete
 des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im
 Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert
 haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September
-195815 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
+195821 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
 Abschluss des Vertrags nach neuem Recht beantragt.
 Art. 32
 
@@ -604,17 +671,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-14
-15
-
-Die Änderungen können unter AS 2006 4403 konsultiert werden.
-[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444.
-AS 2006 1801 Art. 37 Abs. 1]
-
-9
-
-946.101
+21
 
 10
 
-Aussenhandel
+[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444.
+AS 2006 1801 Art. 37 Abs. 1]
