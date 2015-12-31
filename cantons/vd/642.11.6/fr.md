@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/130109/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/130114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
@@ -38,15 +38,16 @@ Art. 2 3, 5, 7, 8
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception échelonnée des impôts des personnes physiques et des personnes morales (art. 223, al. 2 LI) est calculé au taux
-de :
+perception échelonnée des impôts des personnes physiquesA et des personnes moralesB (art. 223, al. 2 LIC ) est calculé au
+taux de :
 – 1,5 % l'an dès le 1er janvier 2001 ;
 – 2 % l'an dès le 1er mars 2001 ;
 – 1,5 % l'an dès le 1er mars 2002 ;
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
-– 0,5 % l'an dès le 1er janvier 2013.
+– 0,5 % l'an dès le 1er janvier 2013 ;
+– 0,25 % l'an dès le 1er janvier 2016.
 2
 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220, al. 1, 221,
 al. 2 et 223 LI) est calculé au taux de :
@@ -63,32 +64,35 @@ créancière est calculé aux taux prévus à l'alinéa 1.
 Art. 3 3, 4, 5
 1
 
-L'intérêt compensatoire (art. 217a, al. 3 LI A) en faveur du contribuable (personne physique) ou de la collectivité
-créancière est calculé au taux de :
+L'intérêt compensatoire (art. 217a, al. 3 LIA) en faveur du contribuable (personne physique) ou de la collectivité créancière
+est calculé au taux de :
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
-– 0,5 % l'an dès le 1er janvier 2013.
+– 0,5 % l'an dès le 1er janvier 2013 ;
+– 0,25 % l'an dès le 1er janvier 2016.
 2
 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme général d'échéance fixé par
 la loi annuelle d'impôt.
-3
-Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs par période fiscale ne
-sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
 
 642.11.6
 
 R. perception des contributions
 
+3
+
+Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs par période fiscale ne
+sont pas perçus. La compensation est réservée entre les intérêts en faveur du contribuable et de la collectivité créancière.
 Art. 4 3, 4, 5, 6, 8
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant l'aliénation d'un
-immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI A) au taux de :
+immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LIA) au taux de :
 – 1 % l'an dès le 1er janvier 2004 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
-– 0,5 % l'an dès le 1er janvier 2013.
+– 0,5 % l'an dès le 1er janvier 2013 ;
+– 0,25 % l'an dès le 1er janvier 2016.
 1bis
 L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221,
 al. 3 LI).
@@ -98,11 +102,12 @@ Art. 5 3, 4, 5, 8
 1
 
 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour suivant la date du décès ou
-de la déclaration d'absence (art. 58b LMSD A) au taux de :
+de la déclaration d'absence (art. 58b LMSDA) au taux de :
 – 1 % l'an dès le 1er janvier 2005 ;
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010 ;
-– 0,5 % l'an dès le 1er janvier 2013.
+– 0,5 % l'an dès le 1er janvier 2013 ;
+– 0,25 % l'an dès le 1er janvier 2016.
 2
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
 Art. 6
@@ -154,19 +159,19 @@ des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 8
 Pour le calcul des tranches 2010, il n'y a pas d'indexation se rapportant à la période fiscale 2010 pour l'impôt sur le revenu
 et la fortune.
-9
-Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour l'impôt sur le revenu
-des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
-10
-Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour l'impôt sur le revenu
-des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11.6
 
-11
+9
 
+Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+10
+Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+11
 Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 12
@@ -174,6 +179,9 @@ Pour le calcul des tranches 2014, l'indexation se rapportant à la période fisc
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 13
 Pour le calcul des tranches 2015, l'indexation se rapportant à la période fiscale 2015 est de 2% pour l'impôt sur le revenu
+et pour l'impôt sur la fortune des personnes physiques.
+14
+Pour le calcul des tranches 2016, l'indexation se rapportant à la période fiscale 2016 est de 1% pour l'impôt sur le revenu
 et pour l'impôt sur la fortune des personnes physiques.
 Art. 11 1
 
