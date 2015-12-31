@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822d/versions/2625/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822d/versions/2631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11690"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarifreglement<br>für die Luzerner Psychiatrie
 
-vom 18.01.2008 (Stand 01.01.2014)
+vom 18.01.2008 (Stand 01.01.2016)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -243,7 +243,7 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 <sup>1</sup> Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte:
 
-- a. Tarmed:
+- a. \* Tarmed:
 - b. Eidgenössische Analysenliste:
 - c. Physiotherapeutentarif:
 - d. Ergotherapeutentarif:
@@ -293,6 +293,7 @@ G 2008 64
 | § 17 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
 | § 20 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 | § 24 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 24 Abs. 1, a. | 17.12.2015 | 01.01.2016 | geändert | G 2015 376 |
 | § 26 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 \| G 2012 12 |
 | § 26 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 | § 27 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
@@ -314,6 +315,7 @@ G 2008 64
 | 13.12.2012 | 01.01.2013 | § 27 | geändert | G 2012 404 |
 | 13.12.2012 | 01.01.2013 | § 27a | eingefügt | G 2012 404 |
 | 21.11.2013 | 01.01.2014 | § 14 Abs. 1, a. | geändert | G 2014 595 |
+| 17.12.2015 | 01.01.2016 | § 24 Abs. 1, a. | geändert | G 2015 376 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 832.10
