@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.110"
 title: "Raumplanungsverordnung für den Kanton Graubünden"
 lang: "it"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/42195/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/42197/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7977"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla pianificazione territoriale del Cantone dei
 Grigioni (OPTC)
-del 24 maggio 2005 (stato 1 ottobre 2011)
+del 24 maggio 2005 (stato 1 gennaio 2016)
 
 emanata dal Governo il 24 maggio 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 105 della legge sulla pianificazione territoriale2) del Cantone dei Grigioni
@@ -69,83 +69,19 @@ strumenti di pianificazione. Esso provvede alla garanzia della qualità dei dati
 La sovranità sui dati spetta all'ente di pianificazione. Quest'ultimo è responsabile
 per la correttezza dei dati.
 3
-I dati attuali di pianificazione territoriale per le basi e gli strumenti di pianificazione del Cantone, delle corporazioni regionali e dei comuni vengono conservati presso
-il Servizio.
+I dati attuali di pianificazione territoriale per le basi e gli strumenti di pianificazione del Cantone, delle regioni e dei comuni vengono conservati presso il Servizio. *
 4
 Il Servizio promuove l'impiego dell'elaborazione elettronica dei dati nelle procedure.
 
 1.5. CONTRIBUTI A PRESTAZIONI DI PIANIFICAZIONE
 TERRITORIALE
-Art. 5
-Graduazione dei contributi di base
-1
-I contributi di base ai comuni vengono graduati come segue secondo la loro capacità finanziaria:
-Gruppo di capacità finanziaria
+Art. 5 *
 
-Pianificazioni
+…
 
-Basi / Progetti
+Art. 6 *
 
-1
-
-10%
-
-20%
-
-2
-
-15%
-
-25%
-
-3
-
-20%
-
-30%
-
-4
-
-25%
-
-35%
-
-5
-
-30%
-
-40%
-
-2
-
-801.110
-2
-
-I contributi di base alle corporazioni regionali vengono graduati come segue secondo la capacità finanziaria media dei comuni associati:
-Gruppo di capacità finanziaria
-
-Pianificazioni / Basi / Progetti
-
-1+2
-
-40%
-
-3
-
-45%
-
-4+5
-
-50%
-
-3
-
-Per la determinazione della capacità finanziaria media secondo il capoverso 2, la
-capacità finanziaria dei singoli comuni viene ponderata secondo il numero di abitanti.
-Art. 6
-Contributi suppletivi
-1
-Contributi suppletivi possono essere concessi per pianificazioni e progetti a carattere pilota o che generano sviluppi di interesse pubblico particolarmente degni di promozione.
+…
 
 2. Pianificazione cantonale
 2.1. PROCEDURA PER IL PIANO DIRETTORE
@@ -153,8 +89,13 @@ Art. 7
 Elaborazione, procedura di partecipazione
 1
 Il Servizio progetta il piano direttore cantonale. Esso collabora con i Dipartimenti,
-gli uffici, le corporazioni regionali e i comuni coinvolti, nonché con altre cerchie interessate.
+gli uffici, le regioni e i comuni coinvolti, nonché con altre cerchie interessate. *
+
 2
+
+801.110
+2
+
 Il Servizio espone pubblicamente la bozza di piano direttore cantonale per 30 gior ni nelle regioni interessate e presso il Cantone, e rende nota l'esposizione nel Foglio
 ufficiale cantonale. In caso di importanti progetti di piano direttore il periodo d'espo sizione viene adeguatamente prolungato.
 3
@@ -165,10 +106,6 @@ In caso di aggiornamenti si può rinunciare all'esecuzione di una procedura di p
 5
 Qualora per una pianificazione o un progetto di costruzione sia necessaria una mo difica del piano direttore, le esposizioni pubbliche necessarie vanno possibilmente
 coordinate.
-
-3
-
-801.110
 Art. 8
 Procedure dinanzi ad autorità federali, gestione
 1
@@ -185,8 +122,8 @@ CANTONALI
 Art. 9
 Elaborazione, esposizione pubblica, emanazione
 1
-Su incarico del Dipartimento e uditi i comuni e le corporazioni regionali interessate, il Servizio elabora bozze di piani di utilizzazione cantonali secondo la presente
-legge.
+Su incarico del Dipartimento e uditi i comuni e le regioni interessati, il Servizio
+elabora bozze di piani di utilizzazione cantonali secondo la presente legge. *
 2
 Il Servizio espone pubblicamente le bozze di piani di utilizzazione cantonali, insieme ad un eventuale rapporto d'impatto ambientale (RIA) ed eventuali domande per
 autorizzazioni supplementari, per 30 giorni nei comuni interessati e presso il Cantone e rende nota l'esposizione nell'organo di pubblicazione ufficiale dei comuni e nel
@@ -197,7 +134,12 @@ partecipanti.
 4
 Opposizioni contro domande per autorizzazioni supplementari vanno inoltrate al
 Servizio durante l'esposizione.
+
+3
+
+801.110
 5
+
 Una volta conclusa la procedura d'esposizione il Governo decide in merito all'emanazione dei piani. Per il coordinamento con eventuali autorizzazioni supplementari
 fanno stato per analogia le disposizioni inerenti l'approvazione dell'ordinamento
 base comunale.
@@ -206,27 +148,20 @@ base comunale.
 Art. 10
 Contratti quadro
 1
-Il Servizio sostiene le corporazioni regionali nell'adempimento dei compiti di pianificazione regionali. Esso può concludere con loro contratti quadro, in particolare in
-merito a programmi pluriennali, rapporti periodici, alla realizzazione del piano direttore cantonale e alla collaborazione.
-
-4
-
-801.110
+Il Servizio sostiene le regioni nell'adempimento dei compiti di pianificazione regionali. Esso può concludere con loro contratti quadro, in particolare in merito a pro grammi pluriennali, rapporti periodici, alla realizzazione del piano direttore cantonale e alla collaborazione. *
 Art. 11
 Procedura per piani direttori regionali
 1
-L'organo della corporazione regionale competente per l'elaborazione presenta al
-Servizio, per l'esame preliminare, bozze di piani direttori regionali. Il Servizio conclude la procedura d'esame preliminare entro sei mesi.
+L'organo della regione competente per l'elaborazione presenta al Servizio, per l'esame preliminare, bozze di piani direttori regionali. Il Servizio conclude la procedura
+d'esame preliminare entro sei mesi. *
 2
-L'organo competente della corporazione regionale espone pubblicamente le bozze
-di piani direttori regionali per 30 giorni nella regione e rende nota l'esposizione
-nell'organo di pubblicazione ufficiale da essa designato e nel Foglio ufficiale canto nale. In caso di importanti progetti di piano direttore esso prolunga in maniera adeguata il periodo d'esposizione. Per il resto, per la procedura di partecipazione fanno
-stato per analogia le disposizioni inerenti la partecipazione al piano direttore cantonale.
+L'organo competente della regione espone pubblicamente le bozze di piani direttori
+regionali per 30 giorni nella regione e rende nota l'esposizione nell'organo di pubblicazione ufficiale da essa designato e nel Foglio ufficiale cantonale. In caso di impor tanti progetti di piano direttore esso prolunga in maniera adeguata il periodo d'esposizione. Per il resto, per la procedura di partecipazione fanno stato per analogia le disposizioni inerenti la partecipazione al piano direttore cantonale. *
 3
-Una volta conclusa la procedura di partecipazione, l'organo competente della corporazione regionale decide in merito all'emanazione o a modifiche del piano direttore.
+Una volta conclusa la procedura di partecipazione, l'organo competente della regione decide in merito all'emanazione o a modifiche del piano direttore. *
 4
-I piani direttori regionali possono essere consultati presso la corporazione regionale
-o presso il Servizio.
+I piani direttori regionali possono essere consultati presso la regione o presso il
+Servizio. *
 
 4. Pianificazione locale
 4.1. PROCEDURA PER L'ORDINAMENTO BASE
@@ -236,7 +171,12 @@ Procedura d'esame preliminare
 I comuni sottopongono al Servizio, per l'esame preliminare, bozze di piani e prescrizioni soggetti ad approvazione, unitamente al rapporto di pianificazione, ad un
 eventuale RIA e alla documentazione per eventuali domande per autorizzazioni supplementari, che formano il presupposto per l'approvazione della pianificazione delle
 utilizzazioni.
+
+4
+
+801.110
 2
+
 Qualora per l'approvazione di un progetto siano necessarie autorizzazioni supplementari, il Servizio si esprime nel rapporto d'esame preliminare in merito alla possibilità di poterle autorizzare, sulla base delle prese di posizione delle autorità specializzate competenti.
 3
 In caso di revisioni parziali che non richiedono una consultazione interna
@@ -249,11 +189,7 @@ Una volta conclusa la procedura d'esame preliminare la Sovrastanza comunale
 espone pubblicamente la bozza di nuove prescrizioni e i nuovi piani, unitamente al
 rapporto di pianificazione, a un eventuale RIA e a eventuali domande per autorizzazioni supplementari, per 30 giorni nel comune e rende nota l'esposizione nell'organo
 di pubblicazione ufficiale del comune e nel Foglio ufficiale cantonale.
-5
-
-801.110
 2
-
 Durante l'esposizione pubblica chiunque può presentare proposte e sollevare obiezioni alla Sovrastanza comunale. Essa esamina le istanze e prende posizione in merito nei confronti dei partecipanti. Il risultato della procedura di partecipazione viene
 riassunto all'attenzione dell'organo decisionale.
 3
@@ -279,20 +215,22 @@ parti si può prescindere dalla notifica contemporanea.
 L'autorità di approvazione emana una decisione unica se
 1.
 nel caso concreto il Servizio e le autorità specializzate coinvolte si sono accordati in tal senso;
+
+5
+
+801.110
 2.
+3.
+4.
+
 il Dipartimento e le autorità specializzate lo hanno convenuto in generale per
 determinate autorizzazioni supplementari;
-3.
 sono state presentate prese di posizione di organizzazioni ambientaliste aventi
 diritto di ricorso o ricorsi di pianificazione rispettivamente opposizioni contro
 domande per autorizzazioni supplementari, oppure se
-4.
 esistono differenze tra le autorità specializzate e l'autorità di approvazione in
 merito al rilascio di autorizzazioni supplementari.
 
-6
-
-801.110
 4.2. PROCEDURA DEL PIANO DI QUARTIERE
 Art. 16
 Avvio
@@ -320,6 +258,10 @@ La Sovrastanza comunale stabilisce i requisiti per la configurazione delle singo
 parti del piano di quartiere e provvede affinché nella pianificazione si tenga conto
 degli interessi pubblici. Prima dell'esposizione pubblica essa sottopone le bozze per i
 piani di quartiere all'Ufficio del registro fondiario, affinché esso proceda ad un esame formale.
+
+6
+
+801.110
 Art. 18
 Esposizione pubblica, opposizione
 1
@@ -330,12 +272,7 @@ sull'ambiente (EIA), viene al contempo esposto pubblicamente anche il RIA. *
 L'esposizione del piano di quartiere viene resa nota nell'organo di pubblicazione ufficiale del comune. In caso di procedure con EIA, l'esposizione pubblica va resa nota
 contemporaneamente anche nel Foglio ufficiale cantonale. Gli interessati vengono
 informati per iscritto prima dell'esposizione del piano di quartiere.
-
-7
-
-801.110
 3
-
 Durante l'esposizione pubblica può essere presentata opposizione scritta e motivata
 alla Sovrastanza comunale. Per la legittimazione all'opposizione fanno stato gli stessi presupposti che fanno stato per il ricorso di pianificazione territoriale al Governo.
 4
@@ -367,7 +304,12 @@ Le quote parti alle spese di urbanizzazione e di attrezzatura da sostenere dagli
 tutte o di singole opere di urbanizzazione.
 3
 La bozza di ripartizione dei costi va trasmessa agli interessati dal piano di quartie re, con menzione della possibilità di prendere visione dei giustificativi.
+
+7
+
+801.110
 4
+
 Contro la bozza di ripartizione dei costi può essere presentata opposizione scritta e
 motivata alla Sovrastanza comunale entro 30 giorni dalla comunicazione. Qualora la
 ripartizione dei costi venga modificata in seguito a opposizioni, agli interessati deve
@@ -378,10 +320,6 @@ ripartizione dei costi e notifica la decisione agli interessati. Al contempo ven
 fatturate le quote parti alle spese.
 6
 Per la scadenza, l'incasso e la dilazione di quote parti alle spese fanno stato le di sposizioni inerenti la procedura contributiva.
-
-8
-
-801.110
 Art. 21
 Abrogazione o modifica di piani di quartiere
 1
@@ -413,7 +351,11 @@ L'esposizione pubblica va ripetuta qualora il comprensorio contributivo previsto
 venga modificato in seguito a opposizioni. Qualora le modifiche concernano soltanto
 singoli interessati, al posto di una nuova esposizione pubblica, deve essere loro data
 facoltà di presentare opposizione entro 30 giorni. *
+8
+
+801.110
 3
+
 Una volta conclusa la procedura d'esposizione, la Sovrastanza comunale emana il
 decreto d'avvio di procedura e lo notifica agli interessati e ad eventuali opponenti.
 Nel corso dell'ulteriore procedura non possono più essere sollevate obiezioni contro
@@ -426,11 +368,7 @@ Ripartizione dei costi
 1
 In seguito al passaggio in giudicato del decreto d'avvio di procedura e al collaudo
 dell'opera, la Sovrastanza comunale elabora la ripartizione dei costi.
-9
-
-801.110
 2
-
 La ripartizione dei costi comprende almeno un elenco dei costi complessivi
 dell'opera con menzione di eventuali sovvenzioni, un eventuale piano con zone con tributive, nonché la ripartizione dei costi tra le persone con obbligo contributivo
 comprese le spiegazioni.
@@ -460,6 +398,10 @@ parte, il pagamento di contributi esigibili per dieci anni al massimo, con o sen
 4
 La domanda di dilazione di contributi va inoltrata al comune entro 30 giorni dalla
 ricezione della fattura.
+
+9
+
+801.110
 Art. 27
 Mutamento delle condizioni
 1
@@ -473,9 +415,6 @@ senza indicizzazione.
 I contributi devono essere versati posticipatamente o rimborsati secondo la nuova
 ripartizione dei costi.
 
-10
-
-801.110
 4.4. PROCEDURA PER RICOMPOSIZIONI PARTICELLARI E
 RETTIFICHE DEI CONFINI
 Art. 28
@@ -502,6 +441,10 @@ delimitazione del comprensorio, nonché il modo dell'attuazione nell'organo di p
 delimitazione prevista del comprensorio per 30 giorni nel comune. *
 2
 Gli interessati devono essere informati per iscritto prima dell'esposizione.
+
+10
+
+801.110
 Art. 30
 2. Opposizione, decreto
 1
@@ -514,9 +457,6 @@ presentare opposizione entro 30 giorni. *
 Una volta conclusa la procedura di esposizione, l'autorità competente emana il decreto d'avvio di procedura e lo notifica agli interessati e ad eventuali opponenti. Nel
 corso dell'ulteriore procedura non possono più essere sollevate obiezioni contro la
 procedura in sé e il comprensorio.
-11
-
-801.110
 Art. 31
 Rilievo e esposizione del vecchio possesso
 1
@@ -552,7 +492,11 @@ l'epurazione dei diritti reali limitati, delle annotazioni e menzioni;
 il risarcimento in denaro per i plusvalori o minusvalenze non atti al congua glio con terreno;
 5.
 la ripartizione dei costi della ricomposizione particellare (chiave di riparto).
+11
+
+801.110
 2
+
 Dopo la verifica dei piani e degli inventari da parte dell'Ufficio del registro fondiario e dopo un'eventuale epurazione, l'autorità competente espone pubblicamente le
 bozze per 30 giorni nel comune e pubblica l'esposizione nell'organo di pubblicazione
 ufficiale del comune. Gli interessati vengono informati per iscritto prima dell'esposizione. *
@@ -565,11 +509,7 @@ presupposti che fanno stato per il ricorso di pianificazione territoriale al Gov
 2
 L'esposizione pubblica va ripetuta qualora la nuova assegnazione venga modificata
 in seguito a opposizioni. Qualora le modifiche concernano soltanto singoli interessati, al posto di una nuova esposizione pubblica, deve essere loro data facoltà di presentare opposizione entro 30 giorni. *
-12
-
-801.110
 3
-
 Una volta conclusa la procedura di esposizione, l'autorità competente provvede
 all'elaborazione dei documenti di mutazione, sulla cui base decide la ricomposizione
 particellare e notifica la decisione a tutti gli interessati e ad eventuali opponenti.
@@ -598,15 +538,16 @@ possibilità di prendere visione giustificativi.
 3
 Contro la bozza di ripartizione dei costi gli interessati possono presentare opposizione scritta e motivata all'autorità competente entro 30 giorni dalla comunicazione.
 Qualora la ripartizione dei costi venga modificata in seguito a opposizioni, agli interessati deve essere data facoltà di presentare nuovamente opposizione entro 30 giorni. *
+12
+
+801.110
 4
+
 Una volta conclusa la procedura di opposizione, l'autorità competente decide in
 merito alla ripartizione dei costi, notificando la decisione agli interessati. Al contem po vengono fatturate le quote parti alle spese.
 5
 Per la scadenza, l'incasso e la dilazione di quote parti alle spese fanno stato le di sposizioni inerenti la procedura contributiva.
 
-13
-
-801.110
 5. Norme edilizie cantonali
 5.1. DEFINIZIONI E PROCEDURE DI MISURAZIONE
 Art. 36 *
@@ -641,7 +582,12 @@ Superfici utili principali (SUP);
 2.
 Superfici utili secondarie (SUS), superfici di circolazione (SCIR) e superfici
 di costruzione (SC), nella misura in cui riguardino spazi posti oltre 1,60 m sopra il terreno di riferimento o sopra il terreno posto più in basso.
+
+13
+
+801.110
 3
+
 Non vengono computate:
 1.
 Tutte le superfici la cui altezza in luce è inferiore a 1,60 m;
@@ -652,12 +598,7 @@ I seguenti tipi di superfici utili secondarie (SUS): garage, rifugi, locali per 
 deposito dei rifiuti, casette da giardino per il deposito di attrezzi e simili, le gnaie, nonché stalle per il bestiame minuto.
 4
 La definizione delle superfici si conforma alla norma SIA 416.
-
-14
-
-801.110
 5
-
 Alle superfici computabili del fondo appartengono le superfici del fondo e le parcelle che si trovano nella zona edificabile corrispondente, incluse le superfici
 d'accesso alle abitazioni. Non vengono computate le superfici dell'urbanizzazione di
 base, generale e particolare.
@@ -698,15 +639,15 @@ a)
 capanna sul maggese: 50 m² SUL
 b)
 capanna per i falciatori: 15 m² SUL
+14
+
+801.110
 c)
 capanna d'alpe e dei pastori: SUL sec. necessità
 2
 Locali nelle stalle sono autorizzati fino ad una misura massima di 15 m² se sono
 soddisfatti i presupposti. Essi vanno eliminati qualora siano venuti meno i presupposti per l'autorizzazione.
 
-15
-
-801.110
 6. Diritto edilizio formale
 6.1. PROGETTI DI COSTRUZIONE NON SOTTPOSTI
 ALL'OBBLIGO DI LICENZA EDILIZIA
@@ -755,21 +696,19 @@ impianti sanitari fissi;
 8.
 impianti per la strutturazione del giardino quali sentieri, posti in giardino, tende parasole, scale, focolari da giardino, biotopi, trogoli per piante, opere
 d'arte, aste, escluso al di fuori delle zone edificabili;
+15
+
+801.110
 9.
+
 installazioni pubblicitarie come insegne di ditte, vetrine, pubblicità luminose e
 cartelli indicatori con una superficie fino a 1,5 m²;
 10. impianti di ricezione satellitare per radio e televisione con una superficie fino
 a 1,5 m²;
 11. cartelli e segnali come semafori, tavole di segnaletica stradale, segnaletica dei
 sentieri, segni di misurazione;
-16
-
-801.110
-12.
-13.
-
-segni non luminosi come croci fino a 3,0 m d'altezza, opere d'arte;
-impianti tecnici come impianti d'illuminazione stradale, centraline, idranti, dispositivi di misurazione, pali, stanghe, panchine;
+12. segni non luminosi come croci fino a 3,0 m d'altezza, opere d'arte;
+13. impianti tecnici come impianti d'illuminazione stradale, centraline, idranti, dispositivi di misurazione, pali, stanghe, panchine;
 14. dispositivi di sicurezza come
 a)
 reti da neve lungo le vie di comunicazione,
@@ -801,15 +740,17 @@ L'esenzione dall'obbligo della licenza edilizia non esonera dall'osservanza dell
 prescrizioni materiali e dalla richiesta di altre autorizzazioni. Qualora vi fossero indizi che con un progetto di costruzione che non necessita di una licenza potrebbero
 venire lese prescrizioni materiali, l'autorità edilizia comunale avvia d'ufficio, su richiesta del Servizio o su indicazione di terzi, la procedura per il rilascio della licenza
 edilizia.
+
+16
+
+801.110
 4
+
 Edifici e impianti ai sensi del capoverso 1 numeri 6, 7, 19, 21 e 22 devono essere
 eliminati dopo la scadenza della durata ammessa, quelli ai sensi del numero 14 dopo
 l'uso. La superficie utilizzata deve essere riportata allo stato originario. Le parti di
 edifici o di impianti eliminate devono essere smaltite o conservate in un posto auto rizzato.
 
-17
-
-801.110
 6.2. PROCEDURA PER IL RILASCIO DELLA LICENZA
 EDILIZIA
 6.2.1. Procedura ordinaria per il rilascio della licenza edilizia
@@ -842,6 +783,10 @@ relativa all'esame preliminare.
 In caso di modifiche di edifici e impianti già esistenti, nonché di piani approvati,
 dai piani deve risultare evidente lo stato dei relativi elementi strutturali prima e dopo
 la modifica (esistente: grigio/nero; nuovo: rosso; demolizione: giallo).
+
+17
+
+801.110
 Art. 43
 Modine
 1
@@ -849,12 +794,7 @@ Contemporaneamente all'inoltro della domanda di costruzione per progetti di cost
 e scarpate di oltre 0,8 m di altezza devono pure essere indicati mediante modine.
 2
 L'altezza del pianterreno va marcata sulle modine. Le pietre di confine devono essere dissotterrate.
-
-18
-
-801.110
 3
-
 Le modine possono essere tolte prima del passaggio in giudicato dell'evasione della
 domanda di costruzione solo con il consenso dell'autorità edilizia comunale. In ogni
 caso esse devono essere lasciate sul posto per tutta la durata dell'esposizione pubblica. Una volta passata in giudicato la decisione edilizia, le modine devono essere allontanate senza indugio.
@@ -887,18 +827,17 @@ alla durata e al luogo dell'esposizione, nonché alla possibilità d'opposizione
 Opposizioni devono essere inoltrate al comune durante il periodo dell'esposizione.
 Ai richiedenti deve essere data facoltà di prendere posizione in forma scritta entro 20
 giorni in merito a opposizioni.
+
+18
+
+801.110
 Art. 46
 Decisione edilizia
 1
 Una volta conclusa la procedura d'esposizione, nonché dopo aver richiesto le necessarie prese di posizione ad altre autorità interessate, l'autorità edilizia comunale
 decide in merito alla domanda di costruzione e ad eventuali opposizioni ed emana la
 decisione edilizia.
-
-19
-
-801.110
 2
-
 Le decisioni edilizie vanno notificate contemporaneamente ai richiedenti e ad
 eventuali opponenti. Esse devono essere motivate, nel caso in cui vengano respinte
 opposizioni o domande di costruzione.
@@ -933,17 +872,18 @@ Art. 49
 1
 Una volta inoltrati tutti i documenti il Servizio decide in merito alla domanda EFZ
 e ad eventuali opposizioni e rilascia il permesso EFZ, a condizione che siano soddisfatti i presupposti legali. In caso contrario esso respinge la domanda EFZ.
+
+19
+
+801.110
 2
+
 In merito a domande EFZ il Servizio decide entro un mese e mezzo dall'inoltro della documentazione completa della domanda di costruzione. Per progetti di costruzione che richiedono una consultazione interna all'Amministrazione o un'autorizzazione
 supplementare il termine per l'evasione è al massimo di tre mesi. Per progetti di costruzione con opposizioni, EIA o bisogno di coordinamento particolarmente grande
 il termine per l'evasione è al massimo di cinque mesi.
 3
 Dopo la ricezione, l'autorità edilizia comunale notifica il più presto possibile ai richiedenti e agli opponenti permessi EFZ ed eventuali decisioni su opposizione, in sieme alla licenza edilizia.
-20
-
-801.110
 4
-
 Le spese della procedura EFZ vengono fatturate con il permesso EFZ.
 
 6.2.2. Procedura di notifica
@@ -981,7 +921,7 @@ presa una decisione divergente.
 Per il resto fanno stato le disposizioni sulla procedura per il rilascio della licenza
 edilizia.
 
-21
+20
 
 801.110
 6.3. COORDINAMENTO
@@ -1023,7 +963,7 @@ la domanda EFZ.
 Per il resto fanno stato le prescrizioni sulla procedura per il rilascio della licenza
 edilizia.
 
-22
+21
 
 801.110
 6.3.2. Coordinamento delle decisioni
@@ -1064,7 +1004,7 @@ al Servizio mediante una presa di posizione provvisoria.
 2
 Qualora il Servizio ritenga soddisfatti i presupposti per il rilascio del permesso
 EFZ, esso svolge, insieme all'autorità interessata, un colloquio di conciliazione.
-23
+22
 
 801.110
 3
@@ -1107,7 +1047,7 @@ per l'autorizzazione supplementare. Essa controlla almeno la modinatura ed i pun
 fissi altimetrici. Allacciamenti ad impianti di approvvigionamento e di smaltimento
 pubblici vengono controllati prima della copertura.
 
-24
+23
 
 801.110
 2
@@ -1141,6 +1081,9 @@ Se l'autorità competente constata una violazione delle norme edilizie materiali
 corso dell'esame della domanda di costruzione inoltrata a posteriori, rispettivamente
 della domanda EFZ, essa dà l'avvio ad una procedura per il ripristino dello stato le gale e ad una procedura di contravvenzione.
 
+24
+
+801.110
 7. Disposizioni finali
 Art. 62
 Entrata in vigore, abrogazione del diritto previgente
@@ -1185,6 +1128,17 @@ Decisione
 13.09.2011
 13.09.2011
 13.09.2011
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+30.06.2015
+30.06.2015
 
 26
 
@@ -1211,6 +1165,17 @@ Entrata in vigore
 01.10.2011
 01.10.2011
 01.10.2011
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -1235,6 +1200,17 @@ Art. 35 cpv. 3
 Art. 36
 Art. 37
 Art. 37a
+Art. 4 cpv. 3
+Art. 5 cpv. 2
+Art. 7 cpv. 1
+Art. 9 cpv. 1
+Art. 10 cpv. 1
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 11 cpv. 3
+Art. 11 cpv. 4
+Art. 5
+Art. 6
 
 Cambiamento
 prima versione
@@ -1259,6 +1235,17 @@ modifica
 revisione totale
 revisione totale
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
 
 Rimando AGS
 2006, 4299
@@ -1279,7 +1266,17 @@ Rimando AGS
 2006, 5031
 2006, 5031
 2006, 5031
--
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-021
+2015-021
 
 801.110
 
@@ -1287,6 +1284,17 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 1
+Art. 4 cpv. 3
+Art. 5
+Art. 5 cpv. 2
+Art. 6
+Art. 7 cpv. 1
+Art. 9 cpv. 1
+Art. 10 cpv. 1
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 11 cpv. 3
+Art. 11 cpv. 4
 Art. 16 cpv. 1
 Art. 16 cpv. 3
 Art. 18 cpv. 1
@@ -1311,6 +1319,17 @@ Art. 37a
 Decisione
 24.05.2005
 24.10.2006
+23.06.2015
+30.06.2015
+23.06.2015
+30.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 12.12.2006
 12.12.2006
 12.12.2006
@@ -1335,6 +1354,17 @@ Decisione
 Entrata in vigore
 01.11.2005
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1360,6 +1390,17 @@ Cambiamento
 prima versione
 modifica
 modifica
+abrogazione
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -1382,6 +1423,17 @@ introduzione
 
 Rimando AGS
 2006, 4299
+2015-019
+2015-021
+2015-019
+2015-021
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2006, 5029
 2006, 5029
 2006, 5029
