@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20140701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.011
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° luglio 2014)
+del 4 aprile 2007 (Stato 1° gennaio 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
@@ -638,9 +638,12 @@ Designazione della merce
 1
 
 Carne e preparazioni di carne, ad eccezione della
-selvaggina
+selvaggina:
+– fino a 10 kg per persona
+– più di 10 kg per persona
 
 17.– il kg
+23.– il kg
 
 2
 
@@ -691,83 +694,87 @@ esenti
 Aliquota forfetaria
 (franchi)
 
-Nuovo testo giusta il n. II dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014
-(RU 2014 983).
+Nuovo testo giusta il n. II dell’O del DFF del 2 apr. 2014 (RU 2014 983). Aggiornato dal
+n. I dell’O del DFF del 5 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5655).
 
 631.011
 
 Dogane. O del DFF
 
 Allegato 226
-(art. 27)
+(art. 27 cpv. 1)
 
 Funzioni e gradi nel Corpo delle guardie di confine
 Funzioni
 
 Gradi
 
-Capo della divisione principale
 Capo del Corpo delle guardie di confine
+(capo della divisione principale e
+vicedirettore)
 
 Brigadiere nel Cgcf
 
-Capodivisione
-Comandante delle guardie di confine
-in una regione grande
+Sost. del capo del Corpo delle guardie
+di confine
 
 Colonnello nel Cgcf
 
-Caposezione
 Comandante delle guardie di confine
-in una regione media
-Comandante delle guardie di confine
-in una regione piccola
 
-Tenente colonnello nel Cgcf
-o maggiore nel Cgcf
+Colonnello o tenente colonnello nel
+Cgcf
 
-Sost. del comandante delle guardie di confine
-Sost. del caposezione
+Capo dell’ambito di comando
 
-Maggiore nel Cgcf, capitano nel
-Cgcf o primo tenente nel Cgcf
+Tenente colonnello o maggiore nel
+Cgcf
 
-Capogruppo di servizio
+Sost. del comandante delle guardie di confine Maggiore o capitano nel Cgcf
+Sost. del capo dell’ambito di comando
+Capo dell’ambito specializzato
 Ufficiale d’impiego
-Ufficiale di Stato maggiore
-Capo del servizio specialistico
+Capo dell’ambito di servizio
+Ufficiale di collegamento
+Ufficiale
 
-Capitano nel Cgcf o
-primo tenente nel Cgcf
+Capitano nel Cgcf
 
 Specialista
 
-Capitano nel Cgcf,
-primo tenente nel Cgcf,
-tenente nel Cgcf,
-aiutante di Stato maggiore
-nel Cgcf,
-aiutante nel Cgcf o
-sergente maggiore nel Cgcf
-
-Sost. del capogruppo di servizio
-
-Aiutante di Stato maggiore
-nel Cgcf,
-aiutante nel Cgcf o
-sergente maggiore nel Cgcf
+Primo tenente, tenente, aiutante di
+stato maggiore, aiutante o sergente
+maggiore nel Cgcf
 
 Caposervizio
 
-Aiutante di Stato maggiore
-nel Cgcf,
-aiutante nel Cgcf o
-sergente maggiore nel Cgcf
+Aiutante nel Cgcf
+
+Capoposto
+
+Primo tenente, tenente o aiutante nel
+Cgcf
+
+Capo squadra della Formazione speciale
+(SOFO)
+
+Aiutante nel Cgcf
+
+Sost. del capoposto
+Capo squadra
+
+Sergente maggiore nel Cgcf
+
+Sost. del capo squadra
+Capo del traffico turistico
+
+Sergente maggiore o sergente nel
+Cgcf
 
 26
 
-Aggiornato dal n. II dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
+Nuovo testo giusta il n. I del’O del DFF del 17 set. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4039).
 
 11
 
@@ -779,39 +786,19 @@ Funzioni
 
 Gradi
 
-Capoposto
-Capo della centrale d’intervento
-Capo squadra della Formazione speciale (FS)
-
-Aiutante nel Cgcf
-
-Sost. del capoposto
-Sost. del capo della centrale d’intervento
-Osservatore
-Capo squadra
-Capo del traffico turistico
-
-Sergente maggiore nel Cgcf
-
-Sost. del capo squadra
+Capo impiego
 Operatore
-
-Sergente maggiore nel Cgcf
-o sergente nel Cgcf
+Collaboratore specialista
 
 Sergente nel Cgcf
-Capo impiego
-Capo del gruppo mobile per la visita
-dei veicoli (GruMo)
-Sost. del capo del GruMo
-Collaboratore specialista con compiti particolari
+
 Guardia di confine
 Collaboratore specialista
 
-12
+Caporale o appuntato nel Cgcf o
+guardia di confine
 
-Caporale nel Cgcf, appuntato
-nel Cgcf o guardia di confine
+12
 
 Dogane. O del DFF
 
@@ -873,7 +860,7 @@ Regolamento del 2 dicembre 197134 concernente l’importazione in franchigia di 
 [RU 1965 40, 1987 2591]
 [RU 1972 616]
 [RU 2002 335, 2007 35 37]
-]RU 2002 4206]
+[RU 2002 4206]
 Raccolta del Foglio ufficiale militare (RFM) 88 921
 
 13
