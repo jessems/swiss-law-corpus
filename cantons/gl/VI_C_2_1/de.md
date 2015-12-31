@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/2/1"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/2/1/versions/1354/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/2/1/versions/1831/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6736"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI C/2/1
 
 Verordnung zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 21.11.2000 (Stand 01.01.2001)
+Vom 21.11.2000 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -210,6 +210,8 @@ beschliesst:
 
 <sup>1</sup> Die kantonale Steuerverwaltung gibt auf den Zeitpunkt der Fälligkeit der Steuer die allgemeinen Fälligkeits- und Zahlungstermine sowie die kantonalen Einzahlungsstellen öffentlich bekannt (Art. 163 Abs. 3 DBG).
 
+<sup>2</sup> Für die zweite Mahnung von definitiv geschuldeten Steuerbeträgen aufgrund der Schlussabrechnung, von Bussen sowie von Verzugszinsen, beträgt die Gebühr 50 Franken. \*
+
 ###### Art. 25 Zahlstellen
 
 <sup>1</sup> Zahlstellen sind die Poststellen und die Staatskasse des Kantons Glarus (Art. 163 Abs. 3 DBG).
@@ -247,12 +249,14 @@ SBE VII/8 360
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.11.2000 | 01.01.2001 | Erlass | Erstfassung | SBE VII/8 360 |
+| 10.11.2015 | 01.01.2016 | Art. 24 Abs. 2 | eingefügt | SBE 2015 49 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.2000 | 01.01.2001 | Erstfassung | SBE VII/8 360 |
+| Art. 24 Abs. 2 | 10.11.2015 | 01.01.2016 | eingefügt | SBE 2015 49 |
 
 [^1]: GS VI C/1/1
 [^2]: GS VI C/1/2
