@@ -1,224 +1,150 @@
 ---
 jurisdiction: "BS"
 number: "953.930"
-title: "Vereinbarung über die Beitragsleistung an Fahrten von Behinderten und mobilitätseingeschränkten Betagten"
+title: "Vereinbarung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen"
 lang: "de"
-version: "2011-05-15"
-source: "https://www.lexfind.ch/tolv/16594/de"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/953.930/versions/3724/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3841"
-format: "pdf"
+format: "lexwork"
 ---
 
-Fahrten von Behinderten: Vereinbarung mit BL
-
 953.930
 
-Vereinbarung über die Beitragsleistung an Fahrten von
-Behinderten und mobilitätseingeschränkten Betagten 1) 2)
-Vom 13. Oktober 1998 (Stand 15. Mai 2011)
-Der Kanton Basel-Landschaft und der Kanton Basel-Stadt, beide
-vertreten durch den Regierungsrat,
+Vereinbarung über die Beitragsleistung an Fahrten von mobilitätseingeschränkten Personen[^1]
+
+Vom 22. September 2015 (Stand 1. Januar 2016)
+
+Der Kanton Basel-Landschaft und der Kanton Basel-Stadt,
+
+beide vertreten durch den Regierungsrat,
+
 vereinbaren:
 
-§ 1. 3)
+###### § 1 Zweck
 
-Zweck
+<sup>1</sup> Mit dieser Vereinbarung wird die Beitragsleistung der Vertragsparteien an Fahrten von mobilitätseingeschränkten Personen im Gebiet des Tarifverbundes Nordwestschweiz TNW geregelt.
 
-Mit dieser Vereinbarung wird die Beitragsleistung der Vertragsparteien an Fahrten von Behinderten und mobilitätseingeschränkten Betagten im Gebiet des Tarifverbundes Nordwestschweiz TNW geregelt.
-1
+###### § 2 Berechtigte
 
-§ 2. 4)
+<sup>1</sup> Beiträge an Fahrten bei anerkannten Transportunternehmungen können von mobilitätseingeschränkten Personen beansprucht werden, wenn sie Wohnsitz in Basel-Landschaft oder Basel-Stadt haben und wenn sie aufgrund einer dauerhaften Behinderung öffentliche Verkehrsmittel nicht selbstständig benutzen können.
 
-Berechtigte
+<sup>2</sup> Jede Vertragspartei kann die Anspruchsberechtigung ihrer Kantonsbewohnerinnen und Kantonsbewohner mittels Verordnung des Regierungsrates von Einkommen und Vermögen abhängig machen.
 
-Beiträge an Fahrten bei anerkannten Transportunternehmungen
-können von Behinderten und mobilitätseingeschränkten Betagten beansprucht werden, wenn sie Wohnsitz in Basel-Landschaft oder Basel-Stadt haben und wenn sie aufgrund einer dauerhaften Behinderung öffentliche Verkehrsmittel nicht selbstständig benutzen können.
-2
-Die Anspruchsberechtigung ist durch ein Arztzeugnis auszuweisen.
-3
-Beiträge werden nur an Fahrten ausgerichtet, für die kein anderer
-Kostenträger aufkommt.
-4
-Behinderte Erwachsene und mobilitätseingeschränkte Betagte, welche ein eigenes Auto besitzen, an welches Beiträge einer Sozialversicherung geleistet wurden und das sie selbständig lenken können, sind
-nicht beitragsberechtigt. Vorbehalten bleiben Fahrten, die aus gesundheitlichen Gründen in Anspruch genommen werden.
-5
-Die Anzahl der beitragsberechtigten Fahrten sowie der ausgerichtete Beitrag an Fahrten für eine anspruchsberechtigte Person kann limitiert werden. Die Koordinationsstelle legt die Kriterien fest.
-6
-In Härtefällen können zusätzliche Fahrten bewilligt werden. Dafür
-wird die Gesamtsituation der bzw. des Gesuchstellenden, insbesondere deren bzw. dessen Einkommens- und Vermögenssituation, berücksichtigt.
-1
+<sup>3</sup> Der Regierungsrat legt die Grenzen für Einkommen und Vermögen unter angemessener Berücksichtigung vergleichbarer Angebote in anderen Kantonen sowie der bedarfsabhängigen Sozialleistungen fest.
 
-Genehmigt durch GRB vom 17. 12. 1998 (wirksam seit 4. 3. 1999).
-Titel in der Fassung der Beschlüsse der Regierungsräte der Kantone BaselLandschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit 15. 5.
-2011).
-3)
-§ 1 in der Fassung der Beschlüsse der Regierungsräte der Kantone BaselLandschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit 15. 5.
-2011).
-4)
-§ 2 in der Fassung der Beschlüsse der Regierungsräte der Kantone BaselLandschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit 15. 5.
-2011).
-1)
-2)
+<sup>4</sup> Die Anspruchsberechtigung ist durch ein Arztzeugnis auszuweisen.
 
-1
+<sup>5</sup> Beiträge werden nur für Fahrten ausgerichtet, für die kein anderer Kostenträger aufkommt.
 
-953.930
-§ 3.
+<sup>6</sup> Mobilitätseingeschränkte Personen, welche ein eigenes Auto besitzen, an welches Beiträge einer Sozialversicherung geleistet wurden und das sie selbstständig lenken können, sind nicht beitragsberechtigt.
 
-Basler Verkehrs-Betriebe · Förderung des öffentlichen Verkehrs
+<sup>7</sup> Vorbehalten bleiben Fahrten, die aus gesundheitlichen Gründen in Anspruch genommen werden.
 
-Durchführung
+###### § 3 Beiträge an Fahrten
 
-Zur Organisation und Durchführung besteht eine Koordinationsstelle Fahrten von Behinderten und mobilitätseingeschränkten Betagten
-beider Basel (im Folgenden: Koordinationsstelle). 5)
-2
-Der Koordinationsstelle gehören je drei, vom Regierungsrat gewählte Vertreterinnen und Vertreter der Vertragsparteien an.
-3
-Die Koordinationsstelle konstituiert sich selbst.
-4
-Der Vorsitz liegt alternierend alle zwei Jahre bei einer Vertragspartei.
-1
+<sup>1</sup> Jede Vertragspartei kann für sich nach vorgängiger Konsultation der Koordinationsstelle gemäss § 4 dieser Vereinbarung unter Berücksichtigung der jeweiligen Finanzierungsbeiträge mittels Verordnung des Regierungsrates (Basel-Landschaft) beziehungsweise mittels Verordnung des zuständigen Amtes (Basel-Stadt) festlegen:
 
-§ 4.
+- a. die Anzahl der beitragsberechtigten Fahrten pro Person (Fahrtenkontingent);
+- b. einen maximalen Jahresbeitrag pro Person (persönliches Kostendach);
+- c. einen Anteil der selbstzutragenden Fahrkosten (Selbstbehalt).
 
-Aufgaben
+<sup>2</sup> Zusätzliche Verwaltungskosten aufgrund von sich unterscheidenden Steuerungsmassnahmen werden von der jeweiligen Vertragspartei getragen.
 
-Der Koordinationsstelle werden folgende Kompetenzen und Aufgaben übertragen:
-a)
-Abschluss von Leistungsvereinbarungen mit Transportunternehmungen mit dem Ziel, das Bedürfnis an Fahrten bestmöglich zu befriedigen;
-b)
-Überprüfung der Qualität;
-c)
-Regelung der Verteilung der Beiträge;
-d) 6) Überprüfung der Arztzeugnisse und Ausstellung eines Ausweises über die Anspruchsberechtigung;
-e)
-Budgetierung der Kantonsbeiträge.
-2
-Die Koordinationsstelle wird in der operativen Umsetzung durch
-eine Geschäftsstelle unterstützt. 7)
-1
+<sup>3</sup> Die Koordinationsstelle gemäss § 4 dieser Vereinbarung kann in Härtefällen zusätzliche Fahrten und/oder einen zusätzlichen Subventionsbeitrag (Erhöhung des persönlichen Kostendachs) bewilligen.
 
-§ 5.
+<sup>4</sup> In Härtefällen wird die Gesamtsituation der beziehungsweise des Gesuchstellenden, insbesondere die Einkommens- und Vermögenssituation, berücksichtigt.
 
-Finanzierungsbeiträge
+###### § 4 Koordinationsstelle
 
-Die Vertragsparteien leisten einen Beitrag in Höhe von maximal
-2'600'000 Franken jährlich. 8)
-1bis
-… 9)
-2
-Die Koordinationsstelle erstattet der zuständigen Direktion/dem zuständigen Departement jährlich Bericht über die Menge und Qualitätder durchgeführten Fahrten und die Jahresrechnung.
-1
+<sup>1</sup> Zur Organisation und Durchführung der beitragsberechtigten Fahrten besteht eine Koodinationsstelle Fahrten für mobilitätseingeschränkte Personen beider Basel (Im Folgenden: Koordinationsstelle).
 
-§ 3 Abs. 1 in der Fassung der Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit
-15. 5. 2011).
-6)
-§ 4 Abs. 1 lit. d in der Fassung der Beschlüsse der Regierungsräte der Kantone Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam
-seit 15. 5. 2011).
-7)
-§ 4 Abs. 2 beigefügt durch die Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit
-15. 5. 2011).
-8)
-§ 5 Abs. 1 in der Fassung der Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit
-15. 5. 2011).
-9)
-§ 5 Abs. 1bis (eingefügt durch die Beschlüsse der Regierungsräte der Kantone Basel-Landschaft und Basel-Stadt vom 17. 8. / 12. 10. 2010) aufgehoben
-durch die Beschlüsse der Regierungsräte der Kantone Basel-Landschaft und
-Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit 15. 5. 2011).
-5)
+<sup>2</sup> Der Koordinationsstelle gehören je drei, vom Regierungsrat gewählte Vertreterinnen und Vertreter der Vertragsparteien an.
 
-2
+<sup>3</sup> Die Koordinationsstelle konstituiert sich selbst.
 
-Fahrten von Behinderten: Vereinbarung mit BL
+<sup>4</sup> Der Vorsitz liegt alternierend alle zwei Jahre bei einer Vertragspartei.
 
-953.930
+###### § 5 Aufgaben der Koordinationsstelle
 
-Die Koordinationsstelle wertet alle 4 Jahre aus, ob die Beitragsleistung der Vertragsparteien weiterhin nachhaltig und wirtschaftlich
-ist. 10)
-3
+<sup>1</sup> Der Koordinationsstelle werden folgende Kompetenzen und Aufgaben übertragen:
 
-§ 6.
+- a. Abschluss von Leistungsvereinbarungen mit Transportunternehmungen mit dem Ziel, das Bedürfnis an Fahrten bestmöglich zu befriedigen;
+- b. Überprüfung der Qualität;
+- c. Überprüfung der Arztzeugnisse und gegebenenfalls Prüfung der Einkommens- und Vermögensverhältnisse gemäss § 2 Abs. 2 dieser Vereinbarung und Ausstellung eines Ausweises über die Anspruchsberechtigung;
+- d. Budgetierung der Kantonsbeiträge;
+- e. Erlass von Verfügungen im Kanton Basel-Landschaft beziehungsweise Vorbereitung von Verfügungen zuhanden des für den Verfügungserlass zuständigen Amtes im Kanton Basel-Stadt bei Ablehnung einer beantragten Anspruchsberechtigung;
+- f. Festlegen des Kostenteilers der Vertragsparteien für die gemeinsame Geschäftsstelle gemäss § 7 dieser Vereinbarung;
+- g. Erlass eines Kundenreglements, in welchem die Modalitäten und Voraussetzungen der Inanspruchnahme von Fahrten sowie das Verfahren bei Missbräuchen geregelt werden.
 
-Kostenverteilung
+<sup>2</sup> Die Koordinationsstelle wird in der operativen Umsetzung durch eine Geschäftsstelle unterstützt.
 
-Die Kosten werden gemäss einem Schlüssel auf die Vertragsparteien
-aufgeteilt. Der Schlüssel für die Vertragsparteien wird unter Ausschluss der Leerfahrtenkilometer nach der Formel 11) berechnet:
-1
+<sup>3</sup> Die Aufsicht über die Geschäftsstelle obliegt der Koordinationsstelle.
 
-Km von Fahrtberechtigten ohne Leerfahrten aus BL bzw. BS in %
-+ Zahl der Fahrtberechtigten aus BL bzw. BS in % geteilt durch 2 =
-Kantonsanteil
-2
-… 12)
-3
-Der Schlüssel ist jeweils für zwei Jahre, beginnend mit den Jahren
-1999/2000, gültig. Die Koordinationsstelle berechnet den Schlüssel jedes zweite Jahr neu. 13)
-§ 7.
+###### § 6 Finanzierung
 
-Aufsicht
+<sup>1</sup> Jede Vertragspartei legt die Höhe ihrer finanziellen Beteiligung nach Bedarf und unter Berücksichtigung ihrer finanziellen Möglichkeiten separat fest.
 
-Die Koordinationsstelle untersteht dem Weisungsrecht der zuständigen Direktion / des zuständigen Departements. Diese üben die Aufsicht gemeinsam aus.
-1
+<sup>2</sup> Die Koordinationsstelle erstattet der zuständigen Direktion / dem zuständigen Departement jährlich Bericht über die Menge und Qualität der durchgeführten Fahrten und die Jahresrechnung.
 
-§ 8.
+###### § 7 Kostenverteilung
 
-Geltendmachung der notwendigen Mittel
+<sup>1</sup> Jede Vertragspartei subventioniert die Fahrten jener anspruchsberechtigten Personen, die Wohnsitz in ihrem Kantonsgebiet haben.
 
-Die notwendigen Mittel werden auf dem Budgetweg geltend gemacht.
-1
+<sup>2</sup> Die Kosten der Geschäftsstelle werden gemeinsam von den beiden Vertragsparteien getragen.
 
-§ 9.
+<sup>3</sup> Die Koordinationsstelle legt den Verteilschlüssel fest. Sie orientiert sich dabei an den nachstehenden Grundsätzen:
 
-Geltungsdauer, Anpassung
+- a. Hälftige Aufteilung der Kosten für Buchhaltung und operative Geschäftsführung;
+- b. Verteilung der Kosten für die Kundenadministration nach Anzahl anspruchsberechtigter Personen, die im Vorjahr mindestens eine Fahrt durchgeführt haben, je Vertragspartei.
 
-Die Vertragsparteien können die Vereinbarung auf Ende des dem
-Kündigungsjahr folgenden Jahres kündigen. Die Kündigungsmitteilung muss spätestens bis zum 31. Oktober des Kündigungsjahres in
-schriftlicher Form vorliegen.
-2
-Einvernehmliche Anpassungen sind jederzeit möglich.
-1
+<sup>4</sup> Bei einseitigen Anpassungen der Ausrichtung der Beiträge gemäss § 2 dieser Vereinbarung durch eine Vertragspartei, wird der Verteilschlüssel unterjährig geprüft.
 
-§ 10.
+<sup>5</sup> Der Verteilschlüssel wird jährlich auf der Basis der Zahlen des Vorjahres festgelegt.
 
-Inkraftsetzung
+###### § 8 Aufsicht
 
-Die Vereinbarung tritt unter Vorbehalt der Zustimmung der Parlamente am 1. Januar 1999 in Kraft.
-1
+<sup>1</sup> Die Koordinationsstelle untersteht dem Weisungsrecht der zuständigen Direktion / des zuständigen Departements. Diese üben die Aufsicht gemeinsam aus.
 
-§ 5 Abs. 3 beigefügt durch die Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit
-15. 5. 2011).
-11)
-§ 6 Abs. 1: Softwarebedingte, redaktionelle Ausformulierung der Formel.
-12)
-§ 6 Abs. 2 aufgehoben durch die Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit
-15. 5. 2011).
-13)
-§ 6 Abs. 3 in der Fassung der Beschlüsse der Regierungsräte der Kantone
-Basel-Landschaft und Basel-Stadt vom 21. 12. 2010 / 3. 5. 2011 (wirksam seit
-15. 5. 2011).
-10)
+###### § 9 Geltendmachung der notwendigen Mittel
 
-3
+<sup>1</sup> Die notwendigen Mittel werden auf dem Budgetweg geltend gemacht.
 
-953.930
+###### § 10 Geltungsdauer, Anpassung
 
-Basler Verkehrs-Betriebe · Förderung des öffentlichen Verkehrs
+<sup>1</sup> Die Vertragsparteien können die Vereinbarung auf Ende des dem Kündigungsjahr folgenden Jahres kündigen.
 
-Liestal, den 13. Oktober 1998
-Im Namen des Regierungsrates des Kantons Basel-Landschaft
-Die Präsidentin: Elsbeth Schneider-Kenel
-Der Landschreiber: Walter Mundschin
-Vom Landrat des Kantons Basel-Landschaft genehmigt am 16. Dezember 1998.
-Basel, den 13. Oktober 1998
-Im Namen des Regierungsrates des Kantons Basel-Stadt
-Die Präsidentin: Veronica Schaller
-Der Staatsschreiber: Dr. Robert Heuss
-Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 4. März
-1999.
+<sup>2</sup> Die Kündigungsmitteilung muss spätestens bis zum 31. Oktober des Kündigungsjahres in schriftlicher Form vorliegen.
 
-4
+<sup>3</sup> Einvernehmliche Anpassungen sind jederzeit möglich.
+
+###### § 11 Rechtspflege
+
+<sup>1</sup> Verfügungen der Koordinationsstelle[^2] können nach Massgabe des Rechts des Vertragskantons, in dem sich der zivilrechtliche Wohnsitz des Verfügungsadressaten beziehungsweise der Verfügungsadressatin befindet, angefochten werden.
+
+###### § 12 Schlussbestimmung
+
+<sup>1</sup> Diese Vereinbarung ersetzt die Vereinbarung von Fahrten von Behinderten und mobilitätseingeschränkten Betagten (Basel-Landschaft) beziehungsweise die Vereinbarung über die Beitragsleistung an Fahrten von Behinderten und mobilitätseingeschränkten Betagten (Basel-Stadt) vom 13. Oktober 1998[^3].
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Die Vereinbarung tritt nach Genehmigung durch den Landrat[^4] und nach Annahme in einer allfälligen Volksabstimmung im Kanton Basel-Landschaft am 1. Januar 2016 in Kraft.
+
+KB 17.10.2015
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.09.2015 | 01.01.2016 | Erlass | Erstfassung | KB 17.10.2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.09.2015 | 01.01.2016 | Erstfassung | KB 17.10.2015 |
+
+[^1]: Dieser Erlass trägt ein Doppeldatum und zwar 25. 8. / 22. 9. 2015. Systembedingt kann nur ein Datum angezeigt werden.
+[^2]: Für Basel-Stadt werden Verfügungen durch die Koordinationsstelle gemäss § 5 Abs. 1 lit. e dieser Vereinbarung vorbereitet und formell durch das zuständige Amt erlassen.
+[^3]: BL: SGS 480.11; GS 33.0620 / BS: SG 953.930.
+[^4]: Vom Landrat des Kantons Basel-Landschaft genehmigt am 19. November 2015.
