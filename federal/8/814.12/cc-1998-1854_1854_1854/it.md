@@ -5,18 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854"
 title: "Ordinanza del 1° luglio 1998 contro il deterioramento del suolo (O suolo)"
 short: "O suolo"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20120601-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1854_1854_1854/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1854_1854_1854-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+814.12
 Ordinanza
 contro il deterioramento del suolo
-
-814.12
-
 (O suolo)
-del 1° luglio 1998 (Stato 1° giugno 2012)
+del 1° luglio 1998 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visti gli articoli 29, 33 capoverso 2, 35 capoverso 1 e 39 capoverso 1 della legge del
@@ -53,11 +51,7 @@ Definizioni
 
 1 Il suolo è fertile quando:
 
-a.
-
-possiede una biocenosi ricca di specie e biologicamente attiva e una struttura
-del suolo tipiche per la sua posizione nonché una capacità di decomposizione intatta;
-
+a.2 possiede una biocenosi biologicamente attiva, una struttura, una composizione e uno spessore tipici per la sua posizione nonché una capacità di decomposi-zione intatta;
 b.
 
 permette la crescita e lo sviluppo normali o influenzati dall’uomo di piante e
@@ -68,27 +62,28 @@ c.
 permette una produzione vegetale di buona qualità che non mette in pericolo
 la salute dell’uomo e degli animali;
 
+RU 1998 1854
+1
+RS 814.01
+2
+Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
+
+1
+
+814.12
 d.
+
+Protezione dell’equilibrio ecologico
 
 non mette in pericolo la salute dell’uomo e degli animali che lo ingeriscono
 direttamente.
 
 2 È considerato deterioramento chimico del suolo il deterioramento derivante da
 sostanze naturali o artificiali (sostanze nocive).
-
-RU 1998 1854
-1
-RS 814.01
-
-1
-
-814.12
-
-Protezione dell’ambiente
-
 3 È considerato deterioramento biologico del suolo il deterioramento derivante in
 
-particolare da organismi geneticamente modificati, patogeni o alloctoni.2
+particolare da organismi geneticamente modificati, patogeni o alloctoni.3
 4 Sono considerate deterioramento fisico del suolo le modificazioni della struttura,
 
 della conformazione o dello spessore del suolo derivanti da interventi dell’uomo.
@@ -104,7 +99,7 @@ Art. 3
 
 Osservazione da parte della Confederazione
 
-1 L’Ufficio federale dell’ambiente (UFAM)3 gestisce in collaborazione con l’Ufficio
+1 L’Ufficio federale dell’ambiente (UFAM)4 gestisce in collaborazione con l’Ufficio
 
 federale dell’agricoltura (UFAG) una rete nazionale di osservazione del deterioramento del suolo (NABO).
 2 L’UFAM informa i Cantoni sui risultati dell’osservazione e li pubblica.
@@ -130,26 +125,26 @@ Valutazione
 1 La Confederazione e i Cantoni valutano il deterioramento del suolo sulla base dei
 
 valori indicativi, di guardia e di risanamento stabiliti negli allegati.
-2 In mancanza di valori indicativi, viene valutato caso per caso sulla base dei criteri
 
-che figurano nell’articolo 2 capoverso 1, se la fertilità del suolo è garantita a lungo
-termine.
-
-2
 3
+4
 
 2
 
-Nuovo testo giusta il n. 9 dell'all. 5 all'O del 9 mag. 2012 sull’impiego confinato, in
+Nuovo testo giusta il n. 9 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
 vigore dal 1° giu. 2012 (RU 2012 2777).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Di detta mod. è tenuto conto in tutto il presente testo.
 
-Deterioramento del suolo
+Deterioramento del suolo. O
 
 814.12
 
+2 In mancanza di valori indicativi, viene valutato caso per caso sulla base dei criteri
+
+che figurano nell’articolo 2 capoverso 1, se la fertilità del suolo è garantita a lungo
+termine.
 3 In mancanza di valori di guardia o di risanamento per determinate forme di utiliz-
 
 zazione del suolo, viene valutato caso per caso se il deterioramento del suolo presenta un pericolo concreto per la salute dell’uomo, degli animali o delle piante.
@@ -162,33 +157,53 @@ Art. 6
 
 Prevenzione del costipamento e dell’erosione del suolo
 
-1 Chi costruisce un impianto o coltiva il suolo deve scegliere e impiegare i veicoli, le
+1 Chi costruisce un impianto, coltiva o sfrutta in altro modo il suolo deve scegliere e
 
-macchine e gli apparecchi considerando le caratteristiche fisiche e l’umidità del
-suolo in modo da evitare costipamento o altre modifiche della sua struttura tali da
-pregiudicarne la fertilità a lungo termine.
+impiegare i veicoli, le macchine e gli apparecchi considerando le caratteristiche
+fisiche e l’umidità del suolo in modo da evitare costipamento o altre modifiche della
+sua struttura tali da pregiudicarne la fertilità a lungo termine.5
 2 Chi modifica il terreno o coltiva il suolo deve provvedere mediante modalità di
 
 costruzione e di coltivazione idonee, in particolare mediante tecniche di costruzione
 e di piantagione che impediscano l’erosione, la rotazione delle colture e la sistemazione di passaggi, a che la conservazione a lungo termine della fertilità del suolo non
 venga pregiudicata dall’erosione. Se a tale scopo sono necessarie misure comuni di
 più aziende, il Cantone le ordina, in particolare nel caso di erosione dovuta a scorrimento intensivo di rigagnoli d’acqua piovana di pendio.
-Art. 7
+Art. 76
 
 Utilizzazione del suolo asportato
 
-1 Chi asporta suolo deve utilizzarlo in modo da poterlo reimpiegare come suolo.
-2 Se il materiale terroso asportato viene reimpiegato come suolo (p. es. per ricoltiva-
+1 Chi asporta suolo deve utilizzarlo in modo da poterlo reimpiegare come suolo, in
 
-zioni o modificazioni del terreno), deve essere collocato in modo tale che:
+particolare il suolo dello strato superiore e di quello inferiore del suolo dev’essere
+asportato e depositato separatamente.
+2 Se il materiale terroso asportato dallo strato superiore e da quello inferiore del
+
+suolo viene reimpiegato come suolo (p. es. per ricoltivazioni o modificazioni del
+terreno), dev’essere collocato o aggiunto in modo tale che:
+
+5
+6
+
 a.
 
-la fertilità del suolo preesistente e di quello collocato venga pregiudicata da
-un deterioramento fisico al massimo per un breve periodo;
+qualsiasi deterioramento fisico a scapito della fertilità del suolo preesistente
+e di quello collocato o aggiunto venga ridotto a un periodo quanto più breve
+possibile;
 
 b.
 
-il suolo preesistente non subisca un deterioramento chimico ulteriore.
+il suolo preesistente non subisca un ulteriore deterioramento chimico e biologico.
+
+Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
+Nuovo testo giusta il n. 6 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti, in vigore dal
+1° gen. 2016 (RU 2015 5699).
+
+3
+
+814.12
+
+Protezione dell’equilibrio ecologico
 
 Sezione 4: Misure complementari in caso di suolo deteriorato
 Art. 8
@@ -204,12 +219,6 @@ mento del suolo aumenta sensibilmente, il Cantone ne accerta le cause.
 ria di protezione delle acque, protezione contro le catastrofi, igiene dell’aria, sostanze e organismi pericolosi per l’ambiente nonché in materia di rifiuti e deterioramento
 fisico del suolo sono sufficienti per impedire un ulteriore deterioramento nella
 regione in questione.
-3
-
-814.12
-
-Protezione dell’ambiente
-
 3 Se dette misure non sono sufficienti, il Cantone prende ulteriori misure giusta
 
 l’articolo 34 capoverso 1 LPAmb. Ne informa dapprima l’UFAM.
@@ -248,6 +257,12 @@ Inasprimento delle prescrizioni federali
 Quando per conservare la fertilità del suolo, oltre alle misure complementari cantonali o al loro posto, è necessario un inasprimento delle prescrizioni federali giusta
 l’articolo 33 LPAmb, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia, delle comunicazioni (DATEC) ne fa domanda al Consiglio federale.
 
+4
+
+Deterioramento del suolo. O
+
+814.12
+
 Sezione 5: Raccomandazioni della Confederazione
 Art. 12
 1 L’UFAM e gli altri Servizi federali interessati emanano raccomandazioni comuni
@@ -257,14 +272,8 @@ sull’applicazione della presente ordinanza. Collaborano con i Cantoni e con le
 
 settoriali con l’economia sono indicate ai fini dell’esecuzione della presente ordinanza.
 
-4
-
-Deterioramento del suolo
-
-814.12
-
 Sezione 6: Disposizioni finali
-Art. 134
+Art. 137
 
 Esecuzione
 
@@ -279,29 +288,29 @@ sull’obbligo di tutela del segreto.
 3 L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per
 
 i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-20085 sulla geoinformazione.6
+20088 sulla geoinformazione.9
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 9 giugno 19867 concernente le sostanze nocive nel suolo è abrogata.
+L’ordinanza del 9 giugno 198610 concernente le sostanze nocive nel suolo è abrogata.
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-4
-
-5
-6
 7
+
+8
+9
+10
 
 Nuovo testo giusta il n. II 11 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento
 e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
 (RU 2000 703).
 RS 510.620
-Introdotto dal n. 6 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore
+Introdotto dal n. 6 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
 dal 1° lug. 2008 (RU 2008 2809).
 [RU 1986 1147, 1996 2243 n. I 26]
 
@@ -309,13 +318,13 @@ dal 1° lug. 2008 (RU 2008 2809).
 
 814.12
 
-Protezione dell’ambiente
+Protezione dell’equilibrio ecologico
 
 Allegato 1
 (art. 5 cpv. 1)
 
-Valori indicativi, di guardia e di risanamento
-relativi a sostanze nocive inorganiche nel suolo
+Valori indicativi, di guardia e di risanamento relativi a sostanze
+nocive inorganiche nel suolo
 1
 11
 
@@ -323,10 +332,6 @@ Valori indicativi, di guardia e di risanamento
 Valori indicativi
 
 Sostanza nociva
-
-Tenore
-(mg/kg SS per i suoli con fino al 15 % di humus,
-mg/dm3 per i suoli con più del 15 % di humus)
 
 Cromo (Cr)
 Nichel (Ni)
@@ -338,6 +343,9 @@ Mercurio (Hg)
 Piombo (Pb)
 Fluoro (F)
 
+Tenore
+(mg/kg SS per i suoli con fino al 15 % di humus,
+mg/dm3 per i suoli con più del 15 % di humus)
 Tenore totale
 
 Tenore frazione solubile
@@ -376,9 +384,6 @@ Utilizzazioni
 con possibile assunzione
 diretta di terra*
 
-Tenore
-(mg/kg SS per i suoli con fino al 15 % di humus,
-mg/dm3 per i suoli con più del 15 % di humus)
 Piombo (Pb)
 
 Cadmio (Cd)
@@ -443,11 +448,15 @@ Profondità
 di prelievo
 (in cm)
 
+Tenore
+(mg/kg SS per i suoli con fino al 15 % di humus,
+mg/dm3 per i suoli con più del 15 % di humus)
+
 t = tenore totale
 
 814.12
 
-Deterioramento del suolo
+Deterioramento del suolo. O
 
 13
 
@@ -455,10 +464,6 @@ Valori di risanamento
 
 Categorie
 di utilizzazione
-
-Tenore
-(mg/kg SS per i suoli con fino al 15 % di humus,
-mg/dm3 per i suoli con più del 15 % di humus)
 
 Agricoltura,
 orticoltura
@@ -472,6 +477,10 @@ per bambini
 SS = sostanza secca
 
 2
+
+Tenore
+(mg/kg SS per i suoli con fino al 15 % di humus,
+mg/dm3 per i suoli con più del 15 % di humus)
 
 Profondità
 di prelievo
@@ -568,7 +577,7 @@ sostanze nocive vale la seguente tabella:
 
 814.12
 
-Protezione dell’ambiente
+Protezione dell’equilibrio ecologico
 
 Parametro
 
@@ -611,13 +620,13 @@ in mg/kg di sostanza secca per la densità apparente.
 
 814.12
 
-Deterioramento del suolo
+Deterioramento del suolo. O
 
 Allegato 2
 (art. 5 cpv. 1)
 
-Valori indicativi, di guardia e di risanamento
-relativi a sostanze nocive organiche nel suolo
+Valori indicativi, di guardia e di risanamento relativi a sostanze
+nocive organiche nel suolo
 1
 11
 
@@ -686,7 +695,7 @@ policlorurati
 
 12
 
-Protezione dell’ambiente
+Protezione dell’equilibrio ecologico
 
 Valori per gli idrocarburi aromatici policiclici (PAK)
 
@@ -752,12 +761,6 @@ Benzo(k)fluorantene, Benzo(a)pirene, Indeno(1,2,3c,d)pirene, Dibenz(a,h)antracen
 Benzo(g,h,i)perilene
 ** per via orale, cutanea e per inalazione
 
-10
-
-814.12
-
-Deterioramento del suolo
-
 13
 
 Valori per i Bifenili policlorurati (PCB)
@@ -773,8 +776,8 @@ Valori di risanamento
 Aree di gioco per bambini
 Orti e giardini per il proprio
 fabbisogno
-Agricoltura, orticoltura
-e giardinaggio
+
+10
 
 Tenori di PCB*
 (mg/kg SS per suoli con fino al 15 % di humus
@@ -799,6 +802,23 @@ di prelievo
 1
 
 0–20
+
+814.12
+
+Deterioramento del suolo. O
+
+Valori
+
+Agricoltura, orticoltura e
+giardinaggio
+
+Tenori di PCB*
+(mg/kg SS per suoli con fino al 15 % di humus
+mg/dm3 per suoli con più del 15 % di humus)
+
+Profondità
+di prelievo
+(in cm)
 
 3
 
@@ -831,12 +851,12 @@ in mg/kg di sostanza secca per la densità apparente.
 
 814.12
 
-Protezione dell’ambiente
+Protezione dell’equilibrio ecologico
 
 Allegato 3
 (art. 5 cpv. 1 e 6 cpv. 2)
 
-Valori indicativi per l’erosione di superfici coltive8
+Valori indicativi per l’erosione di superfici coltive11
 1
 
 Valori indicativi
@@ -874,7 +894,7 @@ variano fortemente nell’ambito di una parcella, l’erosione del suolo viene d
 delle osservazioni degli ultimi cinque anni. Come fattori vanno considerati la frequenza della formazione dei solchi di erosione, la loro profondità usuale e il loro
 numero.
 
-8
+11
 
 12
 
