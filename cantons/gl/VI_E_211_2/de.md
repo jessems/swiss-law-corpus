@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/2/versions/1063/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/2/versions/1791/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7475"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Jagdgesetz
 
 (Jagdverordnung)
 
-Vom 27.06.1990 (Stand 07.05.2006)
+Vom 27.06.1990 (Stand 01.01.2016)
 
 Der Landrat,
 
@@ -38,7 +38,8 @@ verordnet:
 - a. \* im Bezugsjahr mindestens das 20. Altersjahr vollenden;
 - b. \* die Eignungsprüfung für Jäger des Kantons Glarus, eines andern Kantons oder der Staaten Deutschland, Österreich und Liechtenstein bestanden haben und im Besitze des Fähigkeitsausweises oder eines entsprechenden Nachweises sind;
 - c. eine den Vorschriften entsprechende Haftpflichtversicherung zur Deckung von Schäden abgeschlossen haben, die Dritten durch die Ausübung der Jagd entstehen können;
-- d. den gesetzlichen Anforderungen entsprechende Jagdwaffen besitzen oder über zugelassene Jagdwaffen verfügen.
+- d. \* …
+- e. \* den Nachweis der Treffsicherheit erbringen.
 
 <sup>2</sup> Die Bewerber haben mit dem Antrag zum Patentbezug zu bescheinigen, dass sie die Voraussetzungen zum Erwerb einer Jagdberechtigung erfüllen und keine der in Artikel 3 erwähnten Verweigerungsgründe gegen sie vorliegen. \*
 
@@ -88,6 +89,16 @@ verordnet:
 <sup>2</sup> Die Jäger können durch Vermittlung der kantonalen Jagdbehörde kollektiv versichert werden. Sie haben die Versicherungsprämie beim Lösen des Patentes zu bezahlen. \*
 
 <sup>3</sup> Jäger, welche bereits genügend versichert sind, werden einer weitern Pflicht zur Versicherung enthoben. Sie haben beim Lösen des Patentes den Versicherungsnachweis zu erbringen. \*
+
+###### Art. 5a \* Nachweis der Treffsicherheit
+
+<sup>1</sup> Der Nachweis der Treffsicherheit ist jährlich zu erbringen.
+
+<sup>2</sup> Der Regierungsrat legt das Schiessprogramm fest. Das Schiessprogramm kann bis zur Erfüllung wiederholt werden.
+
+<sup>3</sup> Als Nachweis der Treffsicherheit gilt auch die erfolgreich absolvierte Schiessprüfung während der Jagdausbildung.
+
+<sup>4</sup> Gleichwertige ausserkantonale und ausländische Nachweise der Treffsicherheit werden anerkannt.
 
 ###### Art. 6 Patentarten
 
@@ -522,6 +533,9 @@ SBE IV/4 297
 | 15.02.2006 | 07.05.2006 | Art. 43 | totalrevidiert | SBE IX/6 298 |
 | 15.02.2006 | 07.05.2006 | Art. 46 Abs. 2 | geändert | SBE IX/6 298 |
 | 15.02.2006 | 07.05.2006 | Art. 46 Abs. 3 | geändert | SBE IX/6 298 |
+| 24.06.2015 | 01.01.2016 | Art. 2 Abs. 1, d. | aufgehoben | SBE 2015 27 |
+| 24.06.2015 | 01.01.2016 | Art. 2 Abs. 1, e. | eingefügt | SBE 2015 27 |
+| 24.06.2015 | 01.01.2016 | Art. 5a | eingefügt | SBE 2015 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -534,6 +548,8 @@ SBE IV/4 297
 | Art. 2 Abs. 1, b. | 22.11.1995 | 01.01.1996 | geändert | SBE VI/2 150 |
 | Art. 2 Abs. 1, b. | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
 | Art. 2 Abs. 1, b. | 23.02.2005 | 01.07.2005 | geändert | SBE IX/4 198 |
+| Art. 2 Abs. 1, d. | 24.06.2015 | 01.01.2016 | aufgehoben | SBE 2015 27 |
+| Art. 2 Abs. 1, e. | 24.06.2015 | 01.01.2016 | eingefügt | SBE 2015 27 |
 | Art. 2 Abs. 2 | 22.11.1995 | 01.01.1996 | geändert | SBE VI/2 150 |
 | Art. 2 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 298 |
 | Art. 2 Abs. 4 | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
@@ -556,6 +572,7 @@ SBE IV/4 297
 | Art. 5 Abs. 2 | 23.02.2005 | 01.07.2005 | geändert | SBE IX/4 198 |
 | Art. 5 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 298 |
 | Art. 5 Abs. 3 | 23.02.2005 | 01.07.2005 | geändert | SBE IX/4 198 |
+| Art. 5a | 24.06.2015 | 01.01.2016 | eingefügt | SBE 2015 27 |
 | Art. 6 Abs. 2 | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
 | Art. 6 Abs. 3 | 22.11.1995 | 01.01.1996 | eingefügt | SBE VI/2 150 |
 | Art. 6 Abs. 3 | 23.02.2005 | 01.07.2005 | geändert | SBE IX/4 198 |
