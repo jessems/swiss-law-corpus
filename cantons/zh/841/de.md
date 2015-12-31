@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "841"
 title: "Gesetz über die Wohnbau- und Wohneigentumsförderung"
 lang: "de"
-version: "2005-07-01"
-source: "https://zh.odat.ch/cc/841-049.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/841-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22170"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,13 +110,28 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 <sup>5</sup> Er bestimmt für den Fall vorübergehender Zweckentfremdungen, wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestbetrag dabei zu entrichten ist.
 
-###### § 14 Wohnbauförderung der Gemeinden
+# V. Wohnbauförderung der Gemeinden[^5]
+
+###### § 14 Verhältnis zum kommunalen Recht
 
 <sup>1</sup> Dieses Gesetz ist auf die Wohnbauförderung der Gemeinden anwendbar, soweit sie hierzu keine eigenen Bestimmungen erlassen haben.
 
 <sup>2</sup> Bestimmungen der Gemeinden über die Ausdehnung der Eigentumsbeschränkungen bedürfen der Genehmigung des Regierungsrates.
 
-###### § 15 Strafbestimmung
+###### § 14a[^5] Kommunale Wohnraumfonds
+
+<sup>1</sup> Die Gemeinden können kommunale Fonds zur Bereitstellung von preisgünstigen Mietwohnungen schaffen. Aus den Fonds werden zu diesem Zweck Beiträge oder zinslose bzw. zinsgünstige Darlehen ausgerichtet an:
+
+- a. den Erwerb von Baugrundstücken,
+- b. den Bau, den Erwerb und die Erneuerung von Mietwohnungen.
+
+<sup>2</sup> Rückzahlungen und Zinsen fliessen in die Fonds.
+
+<sup>3</sup> Die Gemeinden regeln die Voraussetzungen für die Gewährung von Beiträgen und Darlehen.
+
+# VI. Strafbestimmung[^5]
+
+###### § 15
 
 Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
 
@@ -124,7 +139,7 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
 - b. falsche Angaben über seine persönlichen und finanziellen Verhältnisse macht,
 - c. eine Wohnung ihrem Zweck entfremdet.
 
-# V. Schlussbestimmungen
+# VII.[^6] Schlussbestimmungen
 
 ###### § 16 Übergangsbestimmungen
 
@@ -144,3 +159,5 @@ Das Gesetz über die Förderung des Wohnungsbaus und des Wohneigentums vom 24. S
 [^2]: In Kraft seit 1. Juli 2005 (OS 60, 173).
 [^3]: ABl 2003, 1482.
 [^4]: LS 841.1.
+[^5]: Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^6]: Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
