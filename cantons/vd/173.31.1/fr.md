@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/100431/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/100444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.09.2015 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 organique du Tribunal cantonal
@@ -39,7 +39,7 @@ Art. 2
 
 Organisation
 COUR PLÉNIÈRE
-Constitution du Tribunal cantonal 5
+Constitution du Tribunal cantonal 5, 8
 a) Au début de la législature
 
 1
@@ -48,16 +48,16 @@ Après sa réélection et l'assermentation de ses membres, le Tribunal cantonal 
 président et son vice-président et constituer ses cours et sections pour l'année qui suit la réélection.
 2
 Il procède en outre à la désignation, pour cinq ans :
-a. du président de la Chambre des avocats et de son suppléant (art. 9 LPAv) ;
-b. du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg) ;
+a. du président de la Chambre des avocats et de son suppléant (art. 12 LPAv A) ;
+b. du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg B) ;
 c. ...
 d. du juge compétent en matière de rectification des dossiers de police judiciaire (art. 8b de la loi du 1er
-décembre 1980 sur les dossiers de police judiciaire) ;
+décembre 1980 sur les dossiers de police judiciaire C) ;
 e. des trois membres de l'organe de conciliation et d'arbitrage prévu par la loi du 12 novembre 2001 sur le personnel de
-l'Etat de Vaud (art. 53 LPers-VD).
+l'Etat de Vaud (art. 53 LPers-VD) D.
 Art. 3
 
-b) Pour chaque année 5
+b) En cours de législature8
 
 1
 
@@ -74,6 +74,8 @@ peines ;
 – un juge délégué aux offices des poursuites et des faillites et à l'Office cantonal du registre du commerce ;
 e. attribue les juges suppléants aux sections du Tribunal cantonal.
 2
+La Cour plénière désigne en outre, pour deux ans, le membre de la Chambre du stage et son suppléant (art. 15 LPAvA).
+3
 Lorsqu'un juge quittant sa charge est remplacé en cours d'année, la Cour plénière décide des mutations éventuelles et de
 l'affectation du nouveau juge.
 Art. 4
@@ -97,11 +99,11 @@ La Cour administrative est composée du président et du vice-président du Trib
 En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre
 juge, dans l'ordre d'élection.
 Art. 6
-Attributions juridictionnelles 2, 5
+Attributions juridictionnelles 2, 5, 8
 1
 La Cour administrative statue :
 a. sur les récusations (art. 50, al. 2 CPCA, 4a, al. 2 LVCPP B, 8a, al. 3, 5 et 7 CDPJ C, 22 LVLP D, 9 ss LPA-VD E) ;
-b. sur la récusation du président de la Chambre des avocats (art. 13 LPAv F) ;
+b. sur la récusation du président de la Chambre des avocats ou de la Chambre du stage (art. 17 LPAv F) ;
 c. sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg G).
 
 SECTION III
@@ -218,10 +220,10 @@ c) Anciens membres de la Cour administrative
 
 Le juge qui n'est plus membre de la Cour administrative peut, à son choix, reprendre place dans les cours ou sections
 auxquelles il était affecté précédemment ou demander à changer aux conditions de l'article 14.
+d) Préséance 5
+
 Art. 16
 1
-
-d) Préséance 5
 
 Le rang des juges cantonaux selon l'article 60 LOJV Adétermine :
 a. l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections (art. 9) et dans la
@@ -243,8 +245,8 @@ l'article 73 LOJV B, ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ C).
 Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en matière de :
 a. registre du commerce (art. 85 LOJV, 7 de la loi sur le registre du commerce) ;
 b. registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant l'engagement
-du bétail et la tenue des registres D) ;
-c. mesures de contrainte en matière de droit des étrangers (art. 19 LVLEtr E).
+du bétail et la tenue des registres) ;
+c. mesures de contrainte en matière de droit des étrangers (art. 19 LVLEtr).
 Art. 19 5
 
 …
@@ -253,7 +255,9 @@ Art. 20 3, 5
 
 …
 
-Art. 21 5
+Art. 21
+
+5
 
 …
 
@@ -293,8 +297,8 @@ R. organique du Tribunal cantonal
 Art. 26
 Chambre des recours pénale 5, 7
 1
-La Chambre des recours pénale a les attributions que désigne l'article 80 LOJVA ; elle statue en outre sur les recours
-contre les décisions rendues par l'Office d'exécution des peines et contre les décisions rendues sur recours par le Service
+La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV ; elle statue en outre sur les recours contre
+les décisions rendues par l'Office d'exécution des peines et contre les décisions rendues sur recours par le Service
 pénitentiaire, ainsi que sur tout recours au Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une
 autre section.
 2
@@ -327,7 +331,7 @@ Art. 30
 Troisième Cour de droit administratif et public
 1
 La troisième Cour de droit administratif et public connaît des recours dans les domaines suivants :
-– mesures administratives prises en application du titre deuxième de la LCR (CR) A ;
+– mesures administratives prises en application du titre deuxième de la LCR (CR) ;
 – action sociale (PS) ;
 – séjour et établissement des étrangers (PE) ;
 – bourses d'études et d'apprentissage (BO) ;
@@ -748,7 +752,7 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il abroge le règlement organique du Tribunal cantonal du 7 juillet 1992.
 
 en vigueur
-Etat au 01.09.2015
+Etat au 01.01.2016
 
 Tableau des modifications ( ROTC )
 
@@ -1175,8 +1179,6 @@ Alinéa(s)
 
 3
 
-En vigueur le
-
 Etat
 Modification
 
@@ -1199,6 +1201,70 @@ historique
 6
 
 1b
+
+Modification
+
+historique
+
+173.31.1-09
+
+En vigueur le
+
+modif. en
+bloc le 13.06.2017
+
+(RA/FAO 27.06.2017)
+
+ev le 01.09.2017
+
+(RA/FAO 27.06.2017)
+Actes liés
+
+Art.
+18
+
+Alinéa(s)
+3
+
+18
+26
+
+Etat
+Modification
+
+historique
+
+3c
+
+Abrogation
+
+historique
+
+1
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+26bis
+
+En vigueur le
+
+30
+
+1
+
+Modification
+
+historique
+
+79
+
+1
 
 Modification
 
@@ -1298,8 +1364,6 @@ Comm. B : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 Comm. C : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 Comm. D : Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres ( RSV
 211.45.1)
-Comm. E : Actuellement loi du 18.12.2007 d'application dans le Canton de Vaud de la législation fédérale
-sur les étrangers (RSV 142.11)
 
 Art. 22
 
@@ -1327,10 +1391,15 @@ Art. 26
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 Comm. A : Loi du 12 décembre 1979 d'organisation judiciaire (RSV 173.01)
 Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse
 (RSV 312.01)
+Comm. B : Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
+séjour et l'établissement des étrangers (RSV 142.11)
+
+Art. 26bis lien vers article
+Comm. A : Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
+séjour et l'établissement des étrangers (RSV 142.11)
 
 Art. 27
 
@@ -1343,6 +1412,8 @@ Art. 30
 lien vers article
 
 Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+Comm. B : Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le
+séjour et l'établissement des étrangers (RSV 142.11)
 
 Art. 36
 
@@ -1373,6 +1444,7 @@ Art. 48
 lien vers article
 
 Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+
 Art. 66
 
 lien vers article
