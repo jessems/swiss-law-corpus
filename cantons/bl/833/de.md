@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833"
 title: "Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/14652/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/14659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3496"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 833
 
 Ergänzungsleistungsgesetz zur AHV und IV
-Vom 15. Februar 1973 (Stand 1. Januar 2011)
+Vom 15. Februar 1973 (Stand 1. Januar 2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
@@ -47,7 +47,7 @@ Persönliche Auslagen
 Der Regierungsrat legt für Personen, die in Heimen oder Spitälern leben, die
 Höhe der Beiträge für persönliche Auslagen fest.
 
-1) SGS 100, GS 29.276
+1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 20. Mai 1973 angenommen.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -59,8 +59,7 @@ GS 25.130
 2
 § 2a *
 
-Anrechenbare Kosten in Alters- und Pflegeheimen und in
-Spitälern
+Anrechenbare Kosten in Alters- und Pflegeheimen und in Spitälern
 1
 Der Regierungsrat kann für Personen, die in Alters- und Pflegeheimen oder in
 Spitälern leben, die anrechenbaren Heim- und Spitalkosten begrenzen.
@@ -177,13 +176,14 @@ werden.
 § 13 *
 Finanzierung
 1
-Der jährlich auf den Kanton entfallende Anteil an die Aufwendungen für die
-Ergänzungsleistungen wird wie folgt getragen:
+Der auf den Kanton entfallende Anteil an den Aufwendungen für die Ergänzungsleistungen wird wie folgt getragen:
 a.
-68% vom Kanton,
+die Einwohnergemeinden tragen die jährlichen Ergänzungsleistungen für
+AHV-Beziehende, die in Heimen leben und die vor Erreichen des AHVAlters keine Ergänzungsleistungen bezogen haben, im Umfang desjenigen Anteils, der die jährlichen Ergänzungsleistungen für zu Hause lebende Personen übersteigt;
 b.
-32% von den Einwohnergemeinden anteilsmässig nach Massgabe ihrer
-Einwohnerzahl.
+der Kanton trägt die übrigen Ergänzungsleistungen.
+2
+Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 
 5 Schlussbestimmungen
 § 14 *
@@ -202,7 +202,6 @@ Inkrafttreten, Verordnung
 Der Landrat bestimmt das Inkrafttreten dieses Gesetzes. 3)
 2
 Der Regierungsrat erlässt die Verordnung zu diesem Gesetz. *
-
 1) GS 23.286
 2) GS 24.835
 3) Durch LRB vom 4. Januar 1973 rückwirkend auf den 1. Januar 1973 in Kraft gesetzt; vom Bund am 30. Juli 1973 genehmigt.
@@ -406,6 +405,26 @@ geändert
 
 GS 37.483
 
+28.01.2016
+
+01.01.2016
+
+§ 13
+
+totalrevidiert
+
+GS 2016.003
+
+28.01.2016
+
+01.01.2016
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2016.003
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.130
@@ -585,6 +604,16 @@ totalrevidiert
 
 GS 36.1180
 
+§ 13
+
+28.01.2016
+
+01.01.2016
+
+totalrevidiert
+
+GS 2016.003
+
 § 14
 
 25.06.2009
@@ -604,6 +633,16 @@ GS 36.1180
 geändert
 
 GS 34.305
+
+Anhang 1
+
+28.01.2016
+
+01.01.2016
+
+Name und Inhalt geändert
+
+GS 2016.003
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -638,6 +677,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+28.01.2016
+
+2016.003
+
+01.01.2016
+
+LRV 2015-329
 
 09.12.2010
 
