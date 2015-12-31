@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "717.110"
 title: "Verordnung betreffend den Vollzug des Gesetzes über die Ermittlung von Grundstückwerten vom 20. Juni 1968 und über die zu erhebenden Gebühren"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/717.110/versions/3529/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/717.110/versions/3564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4388"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend den Vollzug des Gesetzes über die Ermittlung von Grundstückwerten vom 20. Juni 1968 und über die zu erhebenden Gebühren
 
-Vom 25. November 1968 (Stand 1. Januar 2009)
+Vom 25. November 1968 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,9 +33,9 @@ erlässt nachstehende Verordnung:
 
 <sup>1</sup> Die Bekanntgabe von Detailpreisen gemäss § 3 Abs. 2 des Gesetzes erfolgt nur schriftlich. Sie setzt den Nachweis eines laufenden oder unmittelbar bevorstehenden Enteignungsverfahrens voraus.
 
-###### § 4 \*
+###### § 4
 
-<sup>1</sup> Begehren um eine amtliche Ermittlung des Verkehrswertes eines Grundstückes sind schriftlich dem Justiz- und Sicherheitsdepartement zuhanden der Bewertungskommission einzureichen.
+<sup>1</sup> Begehren um eine amtliche Ermittlung des Verkehrswertes eines Grundstückes sind schriftlich dem Bau- und Verkehrsdepartement zuhanden der Bewertungskommission einzureichen. \*
 
 - a) Bei Begehren gemäss § 5 Abs. 1 lit. a des Gesetzes ist die Zustimmungserklärung des Eigentümers beizulegen, sofern er nicht selbst der Antragsteller ist.
 - b) Bei Begehren gemäss § 5 Abs. 1 lit. b des Gesetzes hat die antragstellende Behörde ihren Antrag zu begründen.
@@ -96,7 +96,7 @@ KB 30.11.1968
 |---|---|---|---|---|
 | 25.11.1968 | 30.11.1968 | Erlass | Erstfassung | KB 30.11.1968 |
 | 09.12.2008 | 01.01.2009 | § 1 | totalrevidiert | - |
-| 09.12.2008 | 01.01.2009 | § 4 | totalrevidiert | - |
+| 15.09.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | KB 19.09.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -104,7 +104,7 @@ KB 30.11.1968
 |---|---|---|---|---|
 | Erlass | 25.11.1968 | 30.11.1968 | Erstfassung | KB 30.11.1968 |
 | § 1 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
-| § 4 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 4 Abs. 1 | 15.09.2015 | 01.01.2016 | geändert | KB 19.09.2015 |
 
 [^1]: SG 717.100.
 [^2]: Publiziert am 30. 11. 1968.
