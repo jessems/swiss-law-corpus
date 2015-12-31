@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "585.113"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/2730/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/2734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/887"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 585.113
 
 Brandschutzverordnung (BSV)
-Vom 23. März 2005 (Stand 1. Januar 2015)
+Vom 23. März 2005 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 2, 5, 8 Abs. 2 und 14 des Gesetzes über den vorbeugenden
@@ -25,21 +25,17 @@ Brandschutzvorschriften
 1
 Im Bereich des vorbeugenden Brandschutzes gelten *
 a) * die Brandschutznorm vom 1. Januar 2015 und die Brandschutzrichtlinien vom
-1. Januar 2015 gemäss Anhang, die das Interkantonale Organ Technische
-Handelshemmnisse gestützt auf Art. 6 der Interkantonalen Vereinbarung zum
-Abbau technischer Handelshemmnisse (IVTH) vom 23. Oktober 1998 2) für
-verbindlich erklärt hat;
+1. Januar 2015 gemäss den Anhängen 1–20, die das Interkantonale Organ
+Technische Handelshemmnisse gestützt auf Art. 6 der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) vom 23. Oktober
+1998 2) für verbindlich erklärt hat;
 b) * die Bestimmungen dieser Verordnung.
+1bis
+Für die zivile Nutzung von Schutzbauten (Zivilschutzanlagen und Schutzräume)
+des Kantons oder der Gemeinden zur Unterbringung von Personen gemäss § 16
+Abs. 1 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 3) gilt die Brandschutzerläuterung der Vereinigung Kantonaler Feuerversicherungen (VKF) für zivil genutzte
+Schutzbauten vom 6. November 2015 gemäss Anhang 21. *
 2
 …*
-§ 2
-Brandschutzgesuch, Verfahren, Anforderungen
-1
-Brandschutzgesuche für kommunale Brandschutzbewilligungen sind dem Gemeinderat der Standortgemeinde einzureichen.
-2
-Das Gesuchsverfahren für kantonale Brandschutzbewilligungen, eingeschlossen
-Gesuche um Vorentscheide, richtet sich nach dem Gesetz über Raumentwicklung
-und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 3). *
 
 1)
 2)
@@ -47,7 +43,7 @@ und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 3). *
 
 SAR 585.100
 SAR 950.050
-SAR 713.100
+SAR 851.200
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2005 S. 146
@@ -55,8 +51,15 @@ AGS 2005 S. 146
 1
 
 585.113
+§ 2
+Brandschutzgesuch, Verfahren, Anforderungen
+1
+Brandschutzgesuche für kommunale Brandschutzbewilligungen sind dem Gemeinderat der Standortgemeinde einzureichen.
+2
+Das Gesuchsverfahren für kantonale Brandschutzbewilligungen, eingeschlossen
+Gesuche um Vorentscheide, richtet sich nach dem Gesetz über Raumentwicklung
+und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1). *
 3
-
 Im Brandschutzgesuch ist darzustellen, mit welchen Massnahmen der gesetzliche
 Brandschutz erfüllt wird. Sind Alternativmassnahmen zu den vorgeschriebenen
 Massnahmen vorgesehen, hat die Bauherrschaft schriftlich in ausreichender Weise
@@ -68,40 +71,44 @@ a) Kommunale Brandschutzbewilligung *
 1
 Die Errichtung, Umgestaltung oder Zweckänderung aller feuerpolizeilich bedeutsamen Bauten bedarf vorbehältlich kantonaler Zuständigkeit einer Brandschutzbewilligung des Gemeinderats. Diese wird zusammen mit der Baubewilligung erteilt.
 2
-Die Aargauische Gebäudeversicherung unterstützt den Gemeinderat bei der Festlegung der notwendigen Brandschutzmassnahmen durch Arbeitshilfen wie Weisungen, Checklisten usw. *
+Die Aargauische Gebäudeversicherung unterstützt den Gemeinderat bei der Festlegung der notwendigen Brandschutzmassnahmen durch Arbeitshilfen wie Weisungen,
+Checklisten usw. *
 § 4
 b) Kantonale Brandschutzbewilligung *
 1
 Die Errichtung, der Umbau oder die wesentliche Änderung der nachfolgenden
-Bauten, Anlagen und Einrichtungen bedarf einer Bewilligung der Aargauischen
-Gebäudeversicherung: *
-a) * Beherbergungsbetriebe gemäss Art. 13 Abs. 2 lit. a [a] Brandschutznorm ab
-10 Personen sowie gemäss Art. 13 Abs. 2 lit. a [b] und [c] Brandschutznorm
-ab 15 Personen;
+Bauten, Anlagen und Einrichtungen bedarf einer Bewilligung der Aargauischen Gebäudeversicherung: *
+a) * Beherbergungsbetriebe gemäss Art. 13 Abs. 2 lit. a [a] Brandschutznorm ab 10
+Personen sowie gemäss Art. 13 Abs. 2 lit. a [b] und [c] Brandschutznorm ab
+15 Personen;
 b) * Verkaufsgeschäfte gemäss Art. 13 Abs. 2 lit. b Brandschutznorm;
 c) * Räume mit grosser Personenbelegung gemäss Art. 13 Abs. 2 lit. c Brandschutznorm mit mehr als 100 Personen;
 d) * Parking gemäss Art. 13 Abs. 2 lit. d Brandschutznorm;
 e) * Hochregallager gemäss Art. 13 Abs. 2 lit. e Brandschutznorm;
 f) * Hochhäuser gemäss Art. 13 Abs. 3 lit. c Brandschutznorm;
-g) * Bürobauten mit mindestens zwei oberirdischen Geschossen und mehr als
-600 m² Bruttogeschossfläche pro Stockwerk;
+g) * Bürobauten mit mindestens zwei oberirdischen Geschossen und mehr als 600
+m² Bruttogeschossfläche pro Stockwerk;
 h) * Schulen und Kindergärten, die nicht auf das Erdgeschoss beschränkt sind;
-i) * industrielle Betriebe gemäss Art. 5 des Bundesgesetzes über die Arbeit in
-Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 1);
-j) * gewerbliche Betriebe mit über 300 m² gewerblich genutzter Fläche, bei denen
+i) * industrielle Betriebe gemäss Art. 5 des Bundesgesetzes über die Arbeit in In dustrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 2);
+
+1)
+2)
+
+2
+
+SAR 713.100
+SR 822.11
+
+585.113
+j) *
+
+gewerbliche Betriebe mit über 300 m² gewerblich genutzter Fläche, bei denen
 eine besondere Brand- oder Explosionsgefahr besteht, wie Lösungsmittel und
 Holz verarbeitende Betriebe, Farbspritzanlagen, Autoreparaturwerkstätten,
 Apotheken, Drogerien, Herstellungsbetriebe chemisch-technischer Produkte
 usw.;
 k) * Lagerhäuser, -räume und -plätze ab einer Lagerfläche von 600 m² pro Stockwerk oder insgesamt 1800 m² Lagerfläche, ferner Lagerplätze ab 1800 m² Lagerfläche;
 l) * lufttechnische Anlagen für Gebäude, die unter die kantonale Bewilligungspflicht gemäss dieser Bestimmung fallen;
-1)
-
-2
-
-SR 822.11
-
-585.113
 m) * Anlagen zur Verarbeitung, zum Umschlag oder zur Lagerung von feuer- oder
 explosionsgefährlichen Stoffen, wie:
 1.
@@ -115,12 +122,12 @@ Flascheninhalt für gasförmige Medien;
 4.
 Tankstellen;
 5.
-stationäre Tankanlagen im Freien mit mehr als 2000 l für die Kategorien F 3 und F 4, zum Beispiel Heizöl, Dieselöl;
+stationäre Tankanlagen im Freien mit mehr als 2000 l für die Kategorien
+F 3 und F 4, zum Beispiel Heizöl, Dieselöl;
 n) * gewerbliche und industrielle Feuerungen mit mehr als 70kW Nennwärmeleistung, wie Trocknungsanlagen, Einbrennkabinen, Dampf- und Heisswasserkessel usw.;
 o) * Feuerungen für feste Brennstoffe mit automatischer Beschickung mit mehr als
 70 kW Nennwärmeleistung;
-p) * stationäre Verbrennungsanlagen mit mehr als 70 kW Nennwärmeleistung
-beziehungsweise Antriebsleistung für den Gebrauch von brennbaren oder verbrennungsfördernden Gasen, wie Sauerstoff, Acetylen, Flüssiggas, Erdgas
+p) * stationäre Verbrennungsanlagen mit mehr als 70 kW Nennwärmeleistung beziehungsweise Antriebsleistung für den Gebrauch von brennbaren oder verbrennungsfördernden Gasen, wie Sauerstoff, Acetylen, Flüssiggas, Erdgas
 usw.
 2
 …*
@@ -132,26 +139,20 @@ Die Aargauische Gebäudeversicherung kann Ausnahmen von der Pflicht zur vorgäng
 anderer technischer Einrichtungen auf dem Gebiete des Brandschutzes vor der Verwendung bewilligen, wenn *
 a)
 die brandschutztechnische Eignung offensichtlich oder notorisch ist;
-b) * die Verwendung nur vorübergehend vorgesehen ist, insbesondere zu Versuchszwecken. Die Aargauische Gebäudeversicherung legt die Frist für die
-Zertifizierung fest und verfügt die für die Sicherheit von Personen und Sachen
-erforderlichen Schutzmassnahmen.
-
-2. Kontrollen
-§ 6
-Kommunale Baukontrolle bei Feuerungsanlagen
-Der Gemeinderat führt in allen Gebäuden eine feuerpolizeiliche Baukontrolle
-durch, in denen ein- oder angebaute Feuerungsanlagen, insbesondere Kamine,
-Rauchkanäle, Feuermauern, Kunstöfen, Kunstwände, Backöfen, gemauerte (feste)
-Rauchkammern, feste Dörr- und Trockeneinrichtungen und dergleichen erstellt,
-umgebaut oder geändert werden.
-
-1
+b) * die Verwendung nur vorübergehend vorgesehen ist, insbesondere zu Versuchszwecken. Die Aargauische Gebäudeversicherung legt die Frist für die Zertifi zierung fest und verfügt die für die Sicherheit von Personen und Sachen erforderlichen Schutzmassnahmen.
 
 3
 
 585.113
+2. Kontrollen
+§ 6
+Kommunale Baukontrolle bei Feuerungsanlagen
+1
+Der Gemeinderat führt in allen Gebäuden eine feuerpolizeiliche Baukontrolle
+durch, in denen ein- oder angebaute Feuerungsanlagen, insbesondere Kamine,
+Rauchkanäle, Feuermauern, Kunstöfen, Kunstwände, Backöfen, gemauerte (feste)
+Rauchkammern, feste Dörr- und Trockeneinrichtungen und dergleichen erstellt, umgebaut oder geändert werden.
 2
-
 Der Ersteller beziehungsweise die Erstellerin ist verpflichtet, dem Gemeinderat die
 Fertigstellung des Rohbaus der Feuerungsanlage vor dem Anbringen des Verputzes
 zur Kontrolle zu melden. Der Gemeinderat hat die Anlage ohne Verzug besichtigen
@@ -162,6 +163,7 @@ sind die Mängel der Bewilligungsbehörde anzuzeigen, welche die Beseitigung der
 Mängel verfügt.
 § 7
 Abnahmekontrolle
+1
 Nach der Fertigstellung von Bauten und anderen bewilligungspflichtigen Anlagen
 und Einrichtungen führt die Bewilligungsbehörde eine Abnahmekontrolle durch.
 2
@@ -169,10 +171,9 @@ Die Bauherrschaft ist verpflichtet, der Bewilligungsbehörde die Fertigstellung 
 der Inbetriebnahme anzuzeigen.
 3
 Die Bewilligungsbehörde kann die Inbetriebnahme von einer Prüfung der Einhaltung der Brandschutzauflagen abhängig machen und die Vorlage von Attesten anerkannter Prüfstellen verlangen.
-1
-
 § 8
 Feuerschau
+1
 Zur Feststellung und Beseitigung von Brandschutzmängeln führen die Bewilligungsbehörden periodisch oder nach Bedarf im Einzelfall eine Feuerschau durch.
 2
 Der Kontrollturnus der kantonalen Feuerschau richtet sich nach der potenziellen
@@ -192,18 +193,19 @@ d)
 die Treppenhäuser und alle sonstigen Fluchtwege frei zugänglich sind;
 e)
 die vorgeschriebenen Löscheinrichtungen und -geräte einsatzbereit sind;
-f)
-Treibstoffe oder andere feuergefährliche Stoffe vorschriftsgemäss gelagert
-sind;
-g)
-Fahrzeuge, Geräte oder Maschinen mit Verbrennungsmotoren den Vorschriften entsprechend ein- oder aufgestellt sind;
-h)
-andere offensichtliche Mängel bestehen.
-1
-
 4
 
 585.113
+f)
+
+Treibstoffe oder andere feuergefährliche Stoffe vorschriftsgemäss gelagert
+sind;
+Fahrzeuge, Geräte oder Maschinen mit Verbrennungsmotoren den Vorschriften entsprechend ein- oder aufgestellt sind;
+andere offensichtliche Mängel bestehen.
+
+g)
+h)
+
 3. … *
 § 9*
 
@@ -212,10 +214,8 @@ andere offensichtliche Mängel bestehen.
 4. Schluss- und Übergangsbestimmungen
 § 10
 Aufhebung bisherigen Rechts
-Die Brandschutzverordnung (BSV) vom 6. August 1997 1) wird aufgehoben.
-
 1
-
+Die Brandschutzverordnung (BSV) vom 6. August 1997 1) wird aufgehoben.
 § 11
 Übergangsrecht
 1
@@ -303,6 +303,9 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+16.12.2015
+16.12.2015
+16.12.2015
 
 6
 
@@ -363,6 +366,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 3 Abs. 2
@@ -421,6 +427,9 @@ Anhang 17
 Anhang 18
 Anhang 19
 Anhang 20
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1bis
+Anhang Anhang 21
 
 Änderung
 geändert
@@ -477,6 +486,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -537,6 +549,9 @@ AGS 2014/6-17
 AGS 2014/6-17
 AGS 2014/6-17
 AGS 2014/6-17
+AGS 2015/6-38
+AGS 2015/6-38
+AGS 2015/6-38
 
 585.113
 
@@ -545,7 +560,9 @@ Element
 Ingress
 § 1 Abs. 1
 § 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. a)
 § 1 Abs. 1, lit. b)
+§ 1 Abs. 1bis
 § 1 Abs. 2
 § 2 Abs. 2
 §3
@@ -598,12 +615,15 @@ Anhang 17
 Anhang 18
 Anhang 19
 Anhang 20
+Anhang Anhang 21
 
 Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+16.12.2015
 05.11.2014
+16.12.2015
 05.11.2014
 25.05.2011
 05.11.2014
@@ -656,12 +676,15 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+16.12.2015
 
 Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 01.01.2015
+01.01.2016
 01.01.2015
 01.09.2011
 01.01.2015
@@ -714,11 +737,14 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
 
 Änderung
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -752,6 +778,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -777,7 +804,9 @@ AGS Fundstelle
 AGS 2014/6-17
 AGS 2014/6-17
 AGS 2014/6-17
+AGS 2015/6-38
 AGS 2014/6-17
+AGS 2015/6-38
 AGS 2014/6-17
 AGS 2011/4-2
 AGS 2014/6-17
@@ -830,6 +859,7 @@ AGS 2014/6-17
 AGS 2014/6-17
 AGS 2014/6-17
 AGS 2014/6-17
+AGS 2015/6-38
 
 7
 
@@ -23493,3 +23523,233 @@ werden. Die VKF publiziert dazu das erläuternde, laufend aktualisierte Verzeich
 Bauprodukten“ (www.praever.ch).
 
 9
+
+585.113
+
+Vereinigung Kantonaler Feuerversicherungen
+Association des établissements cantonaux d’assurance incendie
+Associazione degli istituti cantonali di assicurazione antincendio
+
+BRANDSCHUTZERLÄUTERUNG
+
+Zivil genutzte Schutzbauten
+
+06.11.2015 / 109-15de
+Anhang 21 zur Brandschutzverordnung (BSV) vom 23. März 2005 (SAR 585.113)
+
+© Copyright 2015 Berne by VKF / AEAI / AICAA
+
+Die aktuellste Ausgabe dieses Dokumentes finden Sie im Internet unter www.praever.ch/de/bs/vs
+
+Zu beziehen bei:
+Vereinigung Kantonaler Feuerversicherungen
+Bundesgasse 20
+Postfach
+CH - 3001 Bern
+Tel
+031 320 22 22
+Fax
+031 320 22 99
+E-mail
+mail@vkf.ch
+Internet www.vkf.ch
+
+BRANDSCHUTZERLÄUTERUNG
+
+109-15 Zivil genutzte Schutzbauten / 109-15de
+
+Inhaltsverzeichnis
+1
+
+Zweck
+
+4
+
+2
+
+Geltungsbereich
+
+4
+
+3
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+
+Brandschutztechnische Anforderungen
+Fluchtwege
+Türen und Ausgänge
+Inneneinrichtungen
+Kennzeichnung und Sicherheitsbeleuchtung
+Brandmeldeanlagen
+Löscheinrichtungen
+Qualitätssicherung
+
+4
+4
+4
+4
+5
+5
+5
+5
+
+4
+
+Verhalten im Brandfall
+
+5
+
+5
+
+Weitere Bestimmungen
+
+5
+
+6
+
+Schlussbestimmungen
+
+5
+
+7
+
+Gültigkeit
+
+6
+
+3
+
+109-15 Zivil genutzte Schutzbauten / 109-15de
+
+1
+
+BRANDSCHUTZERLÄUTERUNG
+
+Zweck
+Die vorliegende Brandschutzerläuterung zeigt sinngemäss die Anwendung von Brandschutzmassnahmen nach den Grundlagen der Vereinigung Kantonaler Feuerversicherungen
+(VKF) bei ziviler Nutzung von Schutzbauten (Zivilschutzanlagen und Schutzräumen) der
+Kantone oder Gemeinden sowie des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS).
+
+2
+
+Geltungsbereich
+Eine zivile Nutzung liegt vor, wenn sie nicht im Rahmen des Grundauftrages von Bevölkerungsschutz und Verteidigung stattfindet. Darunter fallen insbesondere Asylunterkünfte,
+Ausstellungen, Discos, Jugendtreffs, Probelokale, Schiesskeller, Vereinslokale, Ferienlager,
+Kurse oder Lagerräume.
+
+3
+
+Brandschutztechnische Anforderungen
+
+3.1
+
+Fluchtwege
+1 Bezüglich Fluchtweglängen / -breiten und Personenbelegung gelten grundsätzlich die
+Bestimmungen der Brandschutzrichtlinie „Flucht- und Rettungswege“.
+2 Fluchtwege müssen direkt oder über horizontale und vertikale Fluchtwege ins Freie führen. Fluchtröhren und Notausstiege gelten nicht als Fluchtwege im Sinne des Brandschutzes.
+3 Die gesamte Anlage ist als Nutzungseinheit zu betrachten. Die Brandabschnittsbildung
+innerhalb der Nutzungseinheit muss für technische Räume und Küchen gewährleistet werden.
+4 Die Fluchtweglängen gemäss Brandschutzrichtlinie „Flucht- und Rettungswege“ sind innerhalb der Nutzungseinheit einzuhalten. Im sicheren Bereich (horizontale und vertikale
+Fluchtwege) sind Überschreitungen zulässig.
+5 Innerhalb der Nutzungseinheit darf der Fluchtweg über mehrere Räume zu einem horizontalen oder vertikalen Fluchtweg führen.
+6 Bei einer Belegung von über 100 Personen sind zwei voneinander unabhängige Fluchtwege vorzusehen.
+
+3.2
+
+Türen und Ausgänge
+1 Die Panzertüren bei den Zugängen und Fluchtwegen müssen immer offen sein. Wo notwendig, sind als Abschlüsse Türen EI 30 einzubauen.
+2 Türen müssen in Fluchtrichtung geöffnet werden können. Wo Panzertüren eingebaut
+sind, darf von dieser Bestimmung abgewichen werden.
+
+3.3
+
+Inneneinrichtungen
+1 Für Ausstattungen dürfen keine leichtbrennbaren Materialien (Brandverhaltensgruppe RF4 oder Zuordnung als „Kein Baustoff“) verwendet werden.
+2 Dekorationen müssen aus schwerbrennbarem Material (Brandverhaltensgruppe RF2)
+sein.
+3 Die Materialien dürfen kein kritisches Brandverhalten (cr) aufweisen.
+
+4
+
+BRANDSCHUTZERLÄUTERUNG
+
+3.4
+
+109-15 Zivil genutzte Schutzbauten / 109-15de
+
+Kennzeichnung und Sicherheitsbeleuchtung
+1 Ausgänge und Fluchtwege sind mit sicherheitsbeleuchteten Rettungszeichen zu kennzeichnen.
+2 Räume und Fluchtwege sind mit einer Sicherheitsbeleuchtung zu versehen.
+3 Hindernisse wie Ecken und Schwellen sind zusätzlich mit nachleuchtenden Markierungen
+zu kennzeichnen.
+
+3.5
+
+Brandmeldeanlagen
+1 Ab einer Belegung von 50 Personen ist eine Brandmeldeanlage (Vollüberwachung) zu installieren, oder eine Dauerwache durch mindestens zwei Personen sicherzustellen.
+2 Es ist eine Fernalarmierung vorzusehen.
+3 Allfällige Brandfallsteuerungen sind objektspezifisch zu überprüfen.
+
+3.6
+
+Löscheinrichtungen
+Es sind geeignete Handfeuerlöscher gemäss Weisungen und Anforderungen der Brandschutzbehörde bzw. des VBS (armasuisse und Bundesamt für Bevölkerungsschutz) bereitzustellen.
+
+3.7
+
+Qualitätssicherung
+Zivil genutzte Schutzbauten werden in die Qualitätssicherungsstufe QSS 2 eingeteilt. Das
+Vorhandensein eines Brandschutzkonzepts ist sehr empfehlenswert. Brandschutzpläne sind
+zwingend erforderlich.
+
+4
+
+Verhalten im Brandfall
+1 Das zuständige Personal ist über die Massnahmen und das Verhalten im Brandfall zu informieren und entsprechend zu instruieren.
+2 Der Betreiber hat die Massnahmen sowie das Verhalten und die Alarmierung im Brandfall
+in einer Hausordnung zu veröffentlichen. Diese ist gut sichtbar anzuschlagen.
+
+5
+
+Weitere Bestimmungen
+Erlasse und Publikationen, die ergänzend zu dieser Brandschutzerläuterung zu beachten
+sind, werden im periodisch aktualisierten Verzeichnis der TKB-VKF aufgeführt (VKF, Postfach, 3001 Bern oder http://www.praever.ch/de/bs/vs).
+
+6
+
+Schlussbestimmungen
+1 Bei bestehenden Schutzbauten entscheidet die zuständige Brandschutzbehörde über die
+Zulässigkeit der zivilen Nutzung. Dies gilt auch für kurzfristige Nutzungen. Bei überwiegend
+militärisch genutzten Bauten ist das GS VBS die zuständige Behörde.
+2 Für die maximale Belegung ist vor allem die Personensicherheit massgebend und ergibt
+sich insbesondere aus den vorhandenen Fluchtwegen.
+3 Für bauliche Veränderungen und medientechnische Installationen ist die Genehmigung
+der zuständigen Stellen einzuholen.
+4 Lassen sich die baulichen und technischen Massnahmen bei bestehenden Schutzbauten
+ausnahmsweise nicht realisieren, ist eine zivile Nutzung unzulässig es sei denn, die Personensicherheit kann durch andere geeignete Massnahmen gleichwertig gewährleistet werden.
+5
+
+109-15 Zivil genutzte Schutzbauten / 109-15de
+
+BRANDSCHUTZERLÄUTERUNG
+
+5 Im Sinne von Artikel 12 „Brandschutznorm“ können die Schutzziele der Brandschutznorm,
+in Abstimmung mit der zuständigen Brandschutzbehörde, mit Alternativmassnahmen erreicht
+werden.
+
+7
+
+Gültigkeit
+Diese Brandschutzerläuterung gilt ab 06. November 2015.
+Genehmigt durch den Ausschuss Brandschutzvorschriften VKF am 06. November 2015.
+Diese Brandschutz- Erläuterung wurde im September / Oktober 2015 in Absprache mit dem
+Bundesamt für Bevölkerungsschutz (BABS), dem Armeestab und armasuisse Immobilien
+überarbeitet. Sie ersetzt die VKF-Brandschutzerläuterung 110-03 „Zivilschutzbauten und
+Truppenunterkünfte“.
+
+6
