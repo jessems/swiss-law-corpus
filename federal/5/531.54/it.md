@@ -4,8 +4,8 @@ sr: "531.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/337_337_351"
 title: "Decreto del Consiglio federale del 12 aprile 1957 concernente misure preventive di protezione delle persone giuridiche, società di persone e ditte individuali"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/337_337_351/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-337_337_351-20070101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/337_337_351/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-337_337_351-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e ditte individuali1
 
 531.54
 
-del 12 aprile 1957 (Stato 5 dicembre 2006)
+del 12 aprile 1957 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 16 della legge federale del 30 settembre 19552 concernente
@@ -24,8 +24,10 @@ la preparazione della difesa nazionale economica,
 decreta:
 
 Capo I. Trasferimento temporaneo della sede
-Possibilità di trasferimento
 Art. 1
+
+Possibilità di trasferimento
+
 Le persone giuridiche secondo il Codice civile svizzero3 (associazioni, art. 60 a 79;
 fondazioni, art. 80 a 894) e il Codice delle obbligazioni5 (società anonime, art. 620 a
 763; società in accomandita per azioni, art. 764 a 771; società a garanzia limitata, art.
@@ -66,11 +68,12 @@ RS 220
 1
 
 531.54
+Art. 2
 
-Difesa economica
+Approvvigionamento economico
 
 Deliberazione di trasferimento
-Art. 2
+
 1 Le persone giuridiche di diritto privato oppure pubblico, le società di persone e le
 
 ditte individuali possono deliberare il trasferimento della loro sede conformemente
@@ -95,11 +98,15 @@ incaricati della rappresentanza, a maggioranza semplice dei soci presenti.
 pubblico; se è presa all’estero, è bastevole l’osservanza delle forme legali valevoli in
 quel luogo. Questa norma si applica parimente per la delegazione dei poteri
 dell’organo amministrativo supremo a mandatari speciali.
-4 Nel caso di fondazioni, di società d’assicurazione, di banche o di direzioni di fondi,
-non è necessario che la deliberazione sia approvata dalle autorità di vigilanza.7
+4 Nel caso di fondazioni nonché di titolari di un’autorizzazione ai sensi delle leggi
+
+sui mercati finanziari secondo l’articolo 1 capoverso 1 della legge del 22 giugno
+20077 sulla vigilanza dei mercati finanziari (leggi sui mercati finanziari), non è
+necessario che la deliberazione sia approvata dall’autorità di vigilanza.8
+Art. 3
 
 Mutamento e revoca della deliberazione
-Art. 3
+
 1 Le persone giuridiche di diritto pubblico oppure privato, le società di persone e le
 
 ditte individuali il cui organo amministrativo supremo si trovi in territorio non occupato dal nemico, possono sempre deliberare un altro trasferimento della loro sede a
@@ -110,20 +117,10 @@ applicabili le norme previste per la prima.
 
 prima che esso sia divenuto efficace in virtù dell’articolo 10, sempre che siano
 osservate le disposizioni previste per la prima deliberazione.
-
-7
-
-2
-
-Nuovo testo giusta il n. I dell’O del 24 feb. 1982, in vigore dal 1° lug. 1982
-(RU 1982 527).
-
-Protezione delle persone giuridiche, società di persone e ditte individuali – DCF
-
-531.54
+Art. 4
 
 Iscrizione nel registro di commercio
-Art. 4
+
 1 La
 
 deliberazione di trasferimento della sede a un luogo scelto nella Svizzera
@@ -131,6 +128,20 @@ dev’essere notificata senz’indugio, per l’iscrizione, all’Ufficio canton
 di commercio del luogo nel quale si troverà quella sede. Come il trasferimento è
 divenuto efficace, la persona giuridica di diritto privato oppure pubblico, la società di
 persone o la ditta individuale è iscritta in detto registro.
+
+7
+8
+
+2
+
+RS 956.1
+Nuovo testo giusta il n. 6 del all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5413).
+
+Misure preventive di protezione delle persone giuridiche, società di persone
+e ditte individuali. DCF
+
+531.54
 
 2 La deliberazione di trasferimento della sede a un luogo scelto all’estero dev’essere
 notificata senz’indugio, per l’iscrizione, all’Ufficio federale del registro di commercio. Esso iscrive la persona giuridica di diritto privato oppure pubblico, la società di
@@ -152,9 +163,10 @@ contenute faranno piena fede dei fatti in esse accertati, salvo prova in contrar
 deliberazione di trasferimento della sede a un luogo scelto all’estero, quella può
 essere notificata direttamente alla rappresentanza diplomatica a consolare svizzera
 competente per il luogo scelto al quale la sede sarà trasferita.
+Art. 5
 
 Comunicazione alle autorità fiscali
-Art. 5
+
 1 L’Ufficio federale del registro di commercio indica all’Amministrazione federale
 
 delle contribuzioni e alle competenti autorità fiscali cantonali le persone giuridiche di
@@ -167,17 +179,28 @@ cantonali possono esigere dalle persone giuridiche di diritto privato oppure pub
 dalle società di persone e dalle ditte individuali, iscritte nel registro speciale, la
 prestazione di garanzie per le imposte dovute, ancorché non siano scadute oppure
 determinate con decisione passata in giudicato. Se si tratta di società di persone non
+considerate soggetti di diritto fiscale, l’ordine di prestare garanzie è diretto ai soci
+assoggettati personalmente alle imposte.
+
+3 L’ordine di prestare garanzia deve indicare l’importo da garantire; esso è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria conformemente
+all’articolo 80 della legge federale dell’11 aprile 18899 sulla esecuzione e sul fallimento. ...10
+
+9
+10
+
+RS 281.1
+Secondo e terzo per. abrogati dal n. II 43 dell’O dell’8 nov. 2006 concernente
+l’adeguamento di ordinanze del Consiglio federale alla revisione totale
+dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I del DCF del 4 lug. 1958, in vigore dal 15 lug. 1958 (RU 1958
+424).
 
 3
 
 531.54
 
-Difesa economica
+Approvvigionamento economico
 
-considerate soggetti di diritto fiscale, l’ordine di prestare garanzie è diretto ai soci
-assoggettati personalmente alle imposte.
-3 L’ordine di prestare garanzia deve indicare l’importo da garantire; esso è immediatamente esecutorio ed è equiparato a una sentenza giudiziaria conformemente
-all’articolo 80 della legge federale dell’11 aprile 18898 sulla esecuzione e sul fallimento. ...9
 4 L’ordine di prestare garanzie è equiparato a un decreto di sequestro conformemente
 
 all’articolo 274 della legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento. Il sequestro è operato dall’ufficio competente d’esecuzione, sul fondamento
@@ -185,16 +208,13 @@ d’un duplicato di detto ordine. Non è ammessa l’azione di revocazione previ
 nell’articolo 279 della medesima legge.
 5 Sono riservati altri mezzi di garanzia previsti nel diritto cantonale.
 
-Notificazione della deliberazione all’ufficio del registro di commercio
 Art. 6
+
+Notificazione della deliberazione all’ufficio del registro di
+commercio
+
 Per la notificazione della deliberazione di trasferimento della sede, è determinante il
 diritto comune, con riserva delle disposizioni seguenti:
-
-8
-9
-
-4
-
 a.
 
 la notificazione dev’essere fatta per iscritto;
@@ -229,18 +249,10 @@ registro di commercio può accettare notificazioni le quali non siano firmate
 conformemente alle prescrizioni o ancorché non possano essere prodotti tutti
 i documenti richiesti.
 
-RS 281.1
-Secondo e terzo per. abrogati dal n. II 43 dell’O dell’8 nov. 2006 concernente
-l’adeguamento di ordinanze del Consiglio federale alla revisione totale
-dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I del DCF del 4 lug. 1958 (RU 1958 424).
-
-Protezione delle persone giuridiche, società di persone e ditte individuali – DCF
-
-531.54
+Art. 7
 
 Documenti giustificativi
-Art. 7
+
 1 Le persone giuridiche di diritto privato oppure pubblico, le società di persone e le
 
 ditte individuali devono allegare alla notificazione un esemplare della deliberazione
@@ -255,12 +267,22 @@ ditte individuali iscritte nel registro di commercio devono altresì allegare un
 sul contenuto del registro di commercio dell’ufficio cantonale nel momento della
 notificazione.
 
-Tasse
+4
+
+Misure preventive di protezione delle persone giuridiche, società di persone
+e ditte individuali. DCF
+
 Art. 8
+
+531.54
+
+Tasse
+
 Le iscrizioni nel registro di commercio previste nel presente decreto sono assoggettate a tasse le quali sono stabilite dal Dipartimento federale di giustizia e polizia.
+Art. 9
 
 Modificazioni dell’iscrizione
-Art. 9
+
 1 Le persone giuridiche di diritto privato oppure pubblico, le società di persone e le
 
 ditte individuali che hanno fatto uso delle facoltà previste nell’articolo 1 devono
@@ -280,15 +302,10 @@ nella cui circoscrizione trovasi la nuova sede. A tale scopo essa tiene un regis
 speciale di commercio conformemente alle istruzioni date dall’Ufficio federale del
 registro di commercio e ne potrà rilasciare estratti i quali faranno piena fede dei fatti
 in esso accertati, salvo prova in contrario.
-
-5
-
-531.54
-
-Difesa economica
+Art. 10
 
 Efficacia del trasferimento della sede
-Art. 10
+
 1 Il Consiglio federale stabilisce, mediante decreto completivo, la data nella quale il
 
 trasferimento della sede diviene efficace.
@@ -301,9 +318,10 @@ della sede diviene efficace di diritto.
 ditte individuali le quali hanno deliberato di trasferire la sede sia a un luogo scelto da
 esse sia anche al luogo nel quale avrà sede il Governo costituzionale svizzero, avranno la sede in quest’ultimo. Se il Governo costituzionale svizzero non potesse adunarsi in alcun luogo della Svizzera né all’estero, sarà efficace il trasferimento della sede
 al luogo scelto da esse.
+Art. 11
 
 Effetti rispetto alla sede primitiva
-Art. 11
+
 1 A contare dal momento in cui il trasferimento della sede è divenuto efficace in virtù
 
 dell’articolo 10, la sede primitiva è soppressa di diritto.
@@ -312,6 +330,12 @@ dell’articolo 10, la sede primitiva è soppressa di diritto.
 zione, della direzione, della gestione, dell’amministrazione d’una fondazione, come
 anche ai procuratori, ai mandatari generali e alle persone aventi un potere qualsiasi di
 deliberazione o di rappresentanza, sono sospesi di diritto a contare dal trasferimento
+5
+
+531.54
+
+Approvvigionamento economico
+
 della sede della persona giuridica di diritto privato oppure pubblico, della società di
 persone o della ditta individuale, sin tanto che tali persone non possono esercitare
 nella nuova sede i loro poteri e mandati.
@@ -331,15 +355,11 @@ quali si trovino in territori occupati dalle forze nemiche o assoggettati al pot
 nemico o dei suoi alleati siano cancellate mediante un’iscrizione nel registro di
 commercio della sede principale oppure nel registro speciale dell’Ufficio federale del
 registro di commercio.
-6
-
-Protezione delle persone giuridiche, società di persone e ditte individuali – DCF
-
-531.54
+Art. 12
 
 Effetti rispetto alla nuova sede
 a. In generale
-Art. 12
+
 1 A contare dalla data stabilita nel decreto completivo previsto nell’articolo 10 o, in
 
 mancanza di essa, da quella in cui è efficace di diritto il trasferimento della sede, le
@@ -353,10 +373,23 @@ non stabilisca altrimenti.
 quando l’atto sia conforme alla legge del luogo nel quale è compiuto.
 4 Qualora una società la quale ha trasferito all’estero la sede intenda ridurre il capi-
 
-tale sociale, la relazione di revisione, di cui all’articolo 732 del Codice delle obbligazioni10, può essere allestita da un ufficio di revisione11 designato a unanimità dai tre
+tale sociale, la relazione di revisione, di cui all’articolo 732 del Codice delle obbligazioni11, può essere allestita da un ufficio di revisione12 designato a unanimità dai tre
 commissari speciali previsti nel capoverso 4 dell’articolo 14 del presente decreto; gli
 articoli 733 e 734 di detto Codice non sono applicabili. Le proposte di riduzione del
 capitale sociale devono essere approvate a unanimità dai tre commissari; essi invigilano sulla esecuzione. È riservato l’articolo 15 del presente decreto.
+11
+12
+
+6
+
+RS 220
+Ora: da un revisore particolarmente qualificato.
+
+Misure preventive di protezione delle persone giuridiche, società di persone
+e ditte individuali. DCF
+
+531.54
+
 5 Le controversie con le persone giuridiche di diritto privato oppure pubblico, le
 
 società di persone e le ditte individuali sono giudicate dai tribunali del luogo nel
@@ -366,25 +399,13 @@ siano invalidate in virtù del capoverso 4 dell’articolo 11.
 
 oppure pubblico, delle società di persone e delle ditte individuali, sono riservate le
 norme di diritto pubblico in vigore nel luogo nel quale la loro sede è trasferita.
+Art. 13
 
 b. Amministrazione
-Art. 13
+
 1 Le seguenti disposizioni sono applicabili non ostante qualsiasi disposizione legale,
 
 statutaria o contrattuale in contrario.
-
-10
-11
-
-RS 220
-Ora: da un revisore particolarmente qualificato.
-
-7
-
-531.54
-
-Difesa economica
-
 2 I poteri e i mandati conferiti ai membri dell’amministrazione, della direzione, della
 
 gestione, dell’amministrazione di una fondazione, come anche ai procuratori, ai
@@ -392,13 +413,14 @@ mandatari generali e alle persone aventi un potere qualsiasi di deliberazione o 
 rappresentanza, che sono stati eletti prima del trasferimento della sede e possono
 esercitare i loro poteri e mandati nella nuova sede, rimangono efficaci qualunque sia
 la durata di tali poteri e mandati stabilita per legge, statuto o contratto, in quanto e
-fino a quando non siano revocati.12
+fino a quando non siano revocati.13
 3 L’organo
 
 amministrativo supremo (consiglio d’amministrazione, consiglio di
-banca, gerenti, consiglio di fondazione od organi siffatti) può, prima o dopo il trasferimento della sede, designare organi e rappresentanti speciali e conferire ai medesimi i poteri e i mandati che giudica necessari, ancorché non ne abbia avuto facoltà
-dall’assemblea generale o dalle autorità di vigilanza su le fondazioni, le società
-d’assicurazione, le banche o i fondi d’investimento.13
+banca, gerenti, consiglio di fondazione od organi siffatti) può, prima o dopo il trasferimento della sede, designare organi e rappresentanti speciali e conferire ai medesimi
+i poteri e i mandati che giudica necessari, ancorché non ne abbia avuto facoltà
+dall’assemblea generale o dalle autorità di vigilanza sulle fondazioni e sui titolari di
+un’autorizzazione ai sensi delle leggi sui mercati finanziari.14
 
 4 Se lo statuto fa dipendere la validità delle deliberazioni dell’organo amministrativo
 
@@ -407,15 +429,33 @@ l’assemblea generale non è in numero conformemente al capoverso 1 dell’arti
 14, l’organo amministrativo supremo può completarsi per aggregazione; i membri in
 tale modo designati rimangono in carica fin tanto che l’assemblea non possa essere
 in numero.
-5 Le disposizioni del Codice delle obbligazioni14 concernenti la cittadinanza e il
+5 Le disposizioni del Codice delle obbligazioni15 concernenti la cittadinanza e il
 
 domicilio degli amministratori e gerenti delle persone giuridiche non sono applicabili
 fin tanto che la sede si trovi all’estero.
+Art. 14
 
 c. Assemblea generale
-Art. 14
+
 1 L’Assemblea generale delle società anonime la cui sede è trasferita all’estero è in
+
 numero ancorché in essa è rappresentata almeno una metà del capitale sociale. Essa
+13
+14
+15
+
+Nuovo testo giusta il n. I del DCF del 4 lug. 1958, in vigore dal 15 lug. 1958 (RU 1958
+424).
+Nuovo testo giusta il n. 6 del all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5413).
+RS 220
+
+7
+
+531.54
+
+Approvvigionamento economico
+
 può prendere tutte le deliberazioni e procedere a tutte le nomine a maggioranza assoluta dei voti spettanti alle azioni rappresentate, sempre che la legge o lo statuto non
 prescrivano un’altra maggioranza.
 2 Qualora sia rappresentato meno della metà, ma almeno un terzo del capitale socia-
@@ -425,22 +465,6 @@ generale può validamente approvare, a maggioranza assoluta dei voti spettanti a
 azioni rappresentate, il conto dei profitti e delle perdite, il bilancio e la relazione
 sulla gestione, deliberare sull’impiego degli utili netti e in particolare determinare il
 dividendo e dare il discarico.
-
-12
-13
-14
-
-8
-
-Nuovo testo giusta il n. I del DCF del 4 lug. 1958 (RU 1958 424).
-Nuovo testo giusta il n. I dell’O del 24 feb. 1982, in vigore dal 1° lug. 1982
-(RU 1982 527).
-RS 220
-
-Protezione delle persone giuridiche, società di persone e ditte individuali – DCF
-
-531.54
-
 3 Qualora sia rappresentato meno di un terzo del capitale sociale, l’assemblea gene-
 
 rale può validamente deliberare sugli oggetti menzionati nel capoverso 2 la maggioranza assoluta dei voti spettanti alle azioni rappresentate. In tale caso, le deliberazioni debbono nondimeno essere approvate, a maggioranza, da tre commissari speciali.
@@ -472,6 +496,13 @@ a maggioranza di almeno i tre quarti dei voti spettanti alle azioni rappresentat
 ma tenere parimente conto degli interessi nazionali svizzeri. Essi rispondono dei
 danni che cagionano tanto intenzionalmente come per negligenza grave. Essi possono essere sempre revocati mediante deliberazione presa in un’assemblea generale
 nella quale sia rappresentato almeno un terzo del capitale sociale e a maggioranza di
+8
+
+Misure preventive di protezione delle persone giuridiche, società di persone
+e ditte individuali. DCF
+
+531.54
+
 almeno i tre quarti dei voti spettanti alle azioni rappresentate. Qualora nell’assemblea
 fosse rappresentato meno di un terzo del capitale sociale, la deliberazione presa a
 maggioranza di tre quarti dev’essere approvata dal Governo costituzionale svizzero.
@@ -481,15 +512,10 @@ sia necessario, in un giornale del luogo al quale è stata trasferita la sede.
 9 Le disposizioni dei capoversi 1 a 8 sono applicabili per analogia alle altre persone
 
 giuridiche di diritto privato oppure pubblico la cui sede è trasferita all’estero.
-
-9
-
-531.54
-
-Difesa economica
+Art. 15
 
 d. Approvazione da parte del Governo costituzionale svizzero
-Art. 15
+
 1 Nessuna deliberazione dell’assemblea generale di persone giuridiche di diritto pri-
 
 vato oppure pubblico la cui sede è trasferita all’estero, presa in conformità
@@ -518,51 +544,54 @@ sociale.
 siano prestate bastevoli garanzie di pagamento delle imposte dirette e indirette (compresa l’imposta di liquidazione) le quali fossero dovute alla Confederazione oppure
 al Cantone nel quale era la sede.
 
-Capo II. Altre misure15
-Delegazione di poteri
+Capo II. Altre misure16
 Art. 16
+
+Delegazione di poteri
+
 1 La gestione e la rappresentanza delle persone giuridiche di diritto privato oppure
 
 pubblico e delle società di persone possono essere delegate dall’organo amministrativo supremo e, ove sia il caso, dai soci illimitatamente responsabili, in maniera
 irrevocabile e per un tempo determinato o indeterminato, il quale nondimeno non
 può eccedere la durata di validità del presente decreto.
 2 La presente disposizione si applica per analogia alle ditte individuali.
-3 La gestione e la rappresentanza di direzioni di banche o di fondi possono essere
+3 La gestione e la rappresentanza di titolari di un’autorizzazione ai sensi delle leggi
 
-delegate soltanto con l’approvazione delle autorità di vigilanza su le banche e i fondi
-di investimento, eccetto che una tale approvazione sia impossibile, attesa un’imminente o effettiva occupazione di tutto il territorio svizzero o di una parte di esso da
-forze nemiche.16
-
-15
+sui mercati finanziari possono essere delegate soltanto con l’approvazione delle
 16
 
-10
+Tit. introdotto dal n. II del DCF del 4 lug. 1958, in vigore dal 15 lug. 1958 (RU 1958 424).
 
-Tit. introdotto dal n. II del DCF del 4 lug. 1958 (RU 1958 424).
-Introdotto dal n. I del DCF del 6 mar. 1972 (RU 1972 533). Nuovo testo giusta il n. I
-dell’O del 24 feb. 1982, in vigore dal 1° lug. 1982 (RU 1982 527).
-
-Protezione delle persone giuridiche, società di persone e ditte individuali – DCF
+9
 
 531.54
 
-Assoggettamento a curatela
+Approvvigionamento economico
+
+autorità di vigilanza, eccetto che una tale approvazione sia impossibile a causa di
+un’effettiva o imminente occupazione di tutto il territorio svizzero o di una parte di
+esso da parte di forze nemiche.17
 Art. 17
+
+Assoggettamento a curatela
+
 1 Le persone giuridiche di diritto privato oppure pubblico, le società di persone e le
 
 ditte individuali, la cui sede è trasferita in virtù dell’articolo 10 oppure è mantenuta
 in una parte del territorio svizzero occupato o in pericolo imminente d’essere occupato da forza nemica, le quali non potessero validamente deliberare per mancanza
-d’amministratori, gerenti o rappresentanti cagionata dagli avvenimenti, sono assoggettate a curatela in applicazione analogica dell’articolo 393 del Codice civile svizzero17.
+d’amministratori, gerenti o rappresentanti cagionata dagli avvenimenti, sono assoggettate a curatela in applicazione analogica dell’articolo 393 del Codice civile svizzero18.
 2 L’istanza d’assoggettamento a curatela può essere presentata da qualsiasi persona o
 
 autorità che abbia interesse alla conservazione del patrimonio della persona giuridica, della società di persone e della ditta individuale, all’autorità tutoria di vigilanza
 del Cantone nel quale ha sede il Governo costituzionale svizzero. Ove occorra,
-l’Ufficio federale di giustizia18 del Dipartimento federale di giustizia e polizia emana
+l’Ufficio federale di giustizia19 del Dipartimento federale di giustizia e polizia emana
 le disposizioni opportune.
 
-Capo III. Cessione fiduciaria e trust19
-Diritto di costituzione
+Capo III. Cessione fiduciaria e trust20
 Art. 18
+
+Diritto di costituzione
+
 1 Le persone giuridiche di diritto privato oppure pubblico e le società di persone
 
 hanno facoltà, ancorché essa non fosse prevista in disposizioni speciali dello statuto
@@ -577,25 +606,36 @@ oppure pubblico e i membri illimitatamente responsabili di società di persone, 
 anche ai trusts e altri organismi già costituiti.
 
 17
-18
 
+18
 19
 
+20
+
+10
+
+Introdotto dal n. I del DCF del 6 mar. 1972 (RU 1972 533). Nuovo testo giusta il n. 6 del
+all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU
+2015 5413).
 RS 210
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
 (non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
-Nuovo testo del tit. giusta il n. II del DCF del 4 lug. 1958 (RU 1958 424).
+Nuovo testo del tit. giusta il n. II del DCF del 4 lug. 1958, in vigore dal 15 lug. 1958 (RU
+1958 424).
 
-11
+Misure preventive di protezione delle persone giuridiche, società di persone
+e ditte individuali. DCF
+
+Art. 19
 
 531.54
 
-Difesa economica
+Diritto di costituzione
 
-Disposizioni particolari
-Art. 19
-1 Le cessioni fiduciarie e la costituzione di trusts e di altri organismi analoghi possono concernere il patrimonio intero oppure parziale del cedente o del costituente.
+1 Le cessioni fiduciarie e la costituzione di trusts e di altri organismi analoghi pos-
+
+sono concernere il patrimonio intero oppure parziale del cedente o del costituente.
 2 Le cessioni fiduciarie, la costituzione di trusts o di altri organismi analoghi le quali
 
 concernano una parte notevole del patrimonio di una persona giuridica di diritto
@@ -607,16 +647,14 @@ può nondimeno essere contestata una cessione fiduciaria o la costituzione di un
 o di altro organismo analogo per la quale sia stata omessa una siffatta comunicazione.
 3 La cessione fiduciaria e la costituzione di un trust o d’un altro organismo analogo
 
-devono essere sottoposte per approvazione all’autorità di vigilanza, giusta l’articolo
-84 del Codice civile svizzero20, ove trattisi del patrimonio di una fondazione,
-all’autorità di vigilanza per le assicurazioni private, ove trattisi di attivi posti in
-Svizzera di compagnie svizzere d’assicurazione diretta o all’autorità di vigilanza su
-le banche e i fondi d’investimento ove trattisi di beni di banche, di direzioni di fondi
-o di fondi d’investimento, eccetto che una tale approvazione sia impossibile, attesa
-un’imminente o effettiva occupazione di tutto il territorio svizzero o di una parte di
-esso da forze nemiche.21
+devono essere sottoposte per approvazione all’autorità di vigilanza giusta
+l’articolo 84 del Codice civile21 ove trattisi del patrimonio di fondazioni oppure, ove
+trattisi del patrimonio dei titolari di un’autorizzazione ai sensi delle leggi sui mercati
+finanziari, all’autorità federale di vigilanza sui mercati finanziari, eccetto che una
+tale approvazione sia impossibile a causa di un’effettiva o imminente occupazione di
+tutto il territorio svizzero o di una parte di esso da parte di forze nemiche.22
 
-Capo IV22. Disposizioni finali
+Capo IV23. Disposizioni finali
 Art. 20
 1 Il presente decreto entra in vigore il 1° maggio 1957.
 2 Il Consiglio federale emanerà un’ordinanza d’esecuzione.
@@ -625,13 +663,20 @@ Art. 20
 incaricato dell’esecuzione del presente decreto. Qualora sia necessario, esso ha la
 facoltà di dichiarare in vigore il decreto completivo.
 
-20
 21
 22
+23
+
+RS 210
+Nuovo testo giusta il n. 6 del all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5413).
+Nuova numerazione giusta il n. II del DCF del 14 lug. 1958, in vigore dal 15 lug. 1958
+(RU 1958 424).
+
+11
+
+531.54
 
 12
 
-RS 210
-Nuovo testo giusta il n. I dell’O del 24 feb. 1982, in vigore dal 1° lug. 1982
-(RU 1982 527).
-Nuova numerazione giusta il n. II del DCF del 14 lug. 1958 (RU 1958 424).
+Approvvigionamento economico
