@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48317/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/48318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (EGzStPO)
-Vom 16. Juni 2010 (Stand 1. Januar 2013)
+Vom 16. Juni 2010 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung 2),
@@ -59,7 +59,7 @@ Art. 2
 Kantonale Straftatbestände
 1. Allgemein
 1
-Auf die nach kantonalem Recht strafbaren Handlungen finden die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches 1) sinngemäss Anwendung.
+Auf die nach kantonalem Recht strafbaren Handlungen finden die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches 2) sinngemäss Anwendung.
 2
 Sofern nicht ausdrücklich oder nach dem Sinn der Vorschrift nur die vorsätzliche
 Begehung mit Strafe bedroht ist, ist auch die fahrlässige Begehung strafbar.
@@ -67,29 +67,28 @@ Art. 3
 2. Verfahren
 1
 Die Verfolgung und Beurteilung von Straftaten nach kantonalem Recht richten sich
-nach der Strafprozessordnung2) beziehungsweise der Jugendstrafprozessordnung3).
+nach der Strafprozessordnung3) beziehungsweise der Jugendstrafprozessordnung4).
 2
 Vorbehalten bleiben besondere Verfahrensvorschriften.
 Art. 4
 Kommunale Straftatbestände
 1
 Die Zuständigkeit der Gemeinden zum Erlass von Strafbestimmungen richtet sich
-nach dem kantonalen Gemeindegesetz 4).
+nach dem kantonalen Gemeindegesetz 5).
 2
 Das Verfahren zur Verfolgung und Beurteilung von Straftaten nach kommunalem
-Recht richtet sich nach dem Verwaltungsrechtspflegegesetz 5), soweit sie nicht von
-Jugendlichen im Sinn des Jugendstrafgesetzes 6) verübt worden sind oder besondere
+Recht richtet sich nach dem Verwaltungsrechtspflegegesetz 6), soweit sie nicht von
+Jugendlichen im Sinn des Jugendstrafgesetzes 7) verübt worden sind oder besondere
 Verfahrensvorschriften bestehen. Das Verfahren gegen Jugendliche richtet sich nach
-der Jugendstrafprozessordnung7).
+der Jugendstrafprozessordnung8).
 3
 Die Gemeinden können ein Ordnungsbussenverfahren vorsehen. Die entsprechenden Bestimmungen dieses Gesetzes gelten sinngemäss.
 Art. 5
 Verfahrenssprache
 1
 Die Verfahrenssprachen der Strafbehörden im Kanton Graubünden richten sich
-nach dem kantonalen Sprachengesetz 8).
+nach dem kantonalen Sprachengesetz 9).
 
-1)
 2)
 3)
 4)
@@ -97,6 +96,7 @@ nach dem kantonalen Sprachengesetz 8).
 6)
 7)
 8)
+9)
 
 2
 
@@ -482,8 +482,7 @@ Art. 34
 Amtliche Sachverständige
 1
 Als amtliche oder dauernd bestellte Sachverständige im Sinn der Strafprozessord nung1) gelten insbesondere:
-a)
-die Bezirksärztinnen und -ärzte;
+a) * die Amtsärztinnen und -ärzte;
 b)
 der forensische Dienst der Psychiatrischen Dienste Graubünden;
 c)
@@ -805,23 +804,27 @@ Mit RB vom 21. Dezember 2010 auf den 1. Januar 2011 in Kraft gesetz.
 Beschluss
 16.06.2010
 07.12.2011
+13.01.2015
 
 16
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.01.2016
 
 Element
 Erlass
 Art. 27
+Art. 34 Abs. 1, a)
 
 Änderung
 Erstfassung
 totalrevidiert
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 350.100
 
@@ -829,20 +832,24 @@ AGS Fundstelle
 Element
 Erlass
 Art. 27
+Art. 34 Abs. 1, a)
 
 Beschluss
 16.06.2010
 07.12.2011
+13.01.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2013
+01.01.2016
 
 Änderung
 Erstfassung
 totalrevidiert
+geändert
 
 AGS Fundstelle
--
+2015-005
 
 17

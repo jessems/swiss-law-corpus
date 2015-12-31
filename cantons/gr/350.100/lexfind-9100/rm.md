@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.100"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48317/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/48318/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha introductiva tar il cudesch da procedura penala
 svizzer (LItCPP)
-dals 16-06-2010 (versiun dals 01-01-2013)
+dals 16-06-2010 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -144,7 +144,7 @@ procuratura directiva u dal procuratur directiv per giuvenils.
 La procura publica ha sia sedia uffiziala a Cuira e maina posts externs decentrals.
 4
 La regenza regla ils detagls da l'organisaziun ed ils lieus dals posts externs en
-in'ordinaziun1). Ella po divider la procura publica en partiziuns che vegnan per regla
+in'ordinaziun2). Ella po divider la procura publica en partiziuns che vegnan per regla
 manadas da las procuraturas publicas directivas e dals procuraturs publics directivs.
 Art. 8
 Cumposiziun
@@ -165,7 +165,7 @@ En cas da basegn po la regenza nominar procuraturas publicas extraordinarias e
 procuraturs publics extraordinaris sco er procuraturas extraordinarias e procuraturs
 extraordinaris per giuvenils.
 
-1)
+2)
 
 DG 350.110
 
@@ -541,8 +541,7 @@ Expertas ed experts uffizials
 1
 Sco expertas ed experts uffizials u nominads permanentamain en il senn dal
 cudesch da procedura penala1) valan en spezial:
-a)
-las medias districtualas ed ils medis districtuals;
+a) * las medias uffizialas ed ils medis uffizials;
 b)
 il servetsch forensic dals servetschs psichiatrics dal Grischun;
 c)
@@ -906,21 +905,25 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 16-06-2010
 07-12-2011
+13-01-2015
 
 Entrada en vigur
 01-01-2011
 01-01-2013
+01-01-2016
 
 Element
 relasch
 Art. 27
+Art. 34 al. 1, a)
 
 Modificaziun
 emprima versiun
 revisiun totala
+midada
 
 Publicaziun en la CUL
--
+2015-005
 
 17
 
@@ -930,20 +933,24 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 27
+Art. 34 al. 1, a)
 
 18
 
 Conclus
 16-06-2010
 07-12-2011
+13-01-2015
 
 Entrada en vigur
 01-01-2011
 01-01-2013
+01-01-2016
 
 Modificaziun
 emprima versiun
 revisiun totala
+midada
 
 Publicaziun en la CUL
--
+2015-005
