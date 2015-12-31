@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2015-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1413/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/641.1/versions/1501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen
 
 (Verwaltungsgebührentarif)
 
-Vom 11. März 1974 (Stand 1. April 2015)
+Vom 11. März 1974 (Stand 1. Januar 2016)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -27,46 +27,46 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 <sup>1</sup>
 
-- 1. Entscheide in Beschwerdesachen: 50 bis 4 400
+- 1. \* Entscheide in Beschwerdesachen: 55 bis 4 500
 - 2. \* …
-- 3. Namensänderung (Art. 30 ZGB): 105 bis 440
+- 3. \* Namensänderung (Art. 30 ZGB): 110 bis 450
 - 4. \* …
-- 5. Ermächtigung von Geldinstituten und Genossenschaften zur Viehverschreibung (Art. 885 ZGB): 180
+- 5. \* Ermächtigung von Geldinstituten und Genossenschaften zur Viehverschreibung (Art. 885 ZGB): 190
 - 6. \* …
-- 7. Andere Bewilligungen und Genehmigungen aller Art: 50 bis 4 400
+- 7. \* Andere Bewilligungen und Genehmigungen aller Art: 55 bis 4 500
 
 ###### § 2 B. Amtshandlungen des Erziehungsrates
 
 <sup>1</sup>
 
-- 8. Ausstellung eines Lehrerpatentes: 60
-- 9. Ausstellung von Diplomen und Maturitätszeugnissen an Schüler privater Lehranstalten: 60
-- 10. Zeugnisabschrift: 25
+- 8. \* Ausstellung eines Lehrerpatentes: 65
+- 9. \* Ausstellung von Diplomen und Maturitätszeugnissen an Schüler privater Lehranstalten: 65
+- 10. \* Zeugnisabschrift: 30
 
 ###### § 3 \* C. Amtshandlungen im Gesundheitswesen
 
 <sup>1</sup>
 
-- 11. Bewilligung zur Ausübung des Arzt-, Zahnarzt-, Tierarzt-, Apotheker- oder Chiropraktikerberufes: 120 bis 230
-- 12. Bewilligung zur Ausübung des freien Hebammenberufes: 50 bis 95
-- 13. Bewilligung zur Ausübung medizinischer Hilfsberufe: 50 bis 95
-- 14. Assistentenbewilligung: 50 bis 95
-- 15. Bewilligung zur Führung einer Privatapotheke oder einer Drogerie: 120 bis 230
-- 16. Bewilligung zur Eröffnung oder Verlegung einer Apotheke oder einer Drogerie: 440 bis 650
-- 17. Periodische Inspektion von Apotheken oder Drogerien: 70 bis 130
-- 18. Bewilligung zur Herstellung, zum Handel und zur Abgabe von Heilmitteln: 60 bis 330 (Verlängerung solcher Bewilligungen: die Hälfte)
-- 19. Ausserordentliche Inspektion durch Kantonschemiker, pro Inspektor und Halbtag: 270 bis 380
-- 20. Andere Bewilligungen aller Art: 50 bis 1150
+- 11. \* Bewilligung zur Ausübung des Arzt-, Zahnarzt-, Tierarzt-, Apotheker- oder Chiropraktikerberufes: 130 bis 240
+- 12. \* Bewilligung zur Ausübung des freien Hebammenberufes: 55 bis 100
+- 13. \* Bewilligung zur Ausübung medizinischer Hilfsberufe: 55 bis 100
+- 14. \* Assistentenbewilligung: 55 bis 100
+- 15. \* Bewilligung zur Führung einer Privatapotheke oder einer Drogerie: 130 bis 240
+- 16. \* Bewilligung zur Eröffnung oder Verlegung einer Apotheke oder einer Drogerie: 450 bis 700
+- 17. \* Periodische Inspektion von Apotheken oder Drogerien: 75 bis 140
+- 18. \* Bewilligung zur Herstellung, zum Handel und zur Abgabe von Heilmitteln: 65 bis 340 (Verlängerung solcher Bewilligungen: die Hälfte)
+- 19. \* Ausserordentliche Inspektion durch Kantonschemiker, pro Inspektor und Halbtag: 280 bis 390
+- 20. \* Andere Bewilligungen aller Art: 55 bis 1200
 
 ###### § 4 D. Amtshandlungen anderer kantonaler Behörden und Amtsstellen
 
 <sup>1</sup>
 
-- 20.<sup>bis</sup> \* Unterstellung von Stiftungen unter kantonale Aufsicht: 105 bis 440
-- 21. Adoption: 105 bis 440
+- 20.<sup>bis</sup> \* Unterstellung von Stiftungen unter kantonale Aufsicht: 110 bis 450
+- 21. \* Adoption: 110 bis 450
 - 22. \* …
 - 23. \* …
-- 24. Bewilligung zur Weiterveräusserung einer Liegenschaft vor Ablauf der Sperrfrist: 105 bis 1150
+- 24. \* Bewilligung zur Weiterveräusserung einer Liegenschaft vor Ablauf der Sperrfrist: 110 bis 1200
 - 25. \* …
 - 26. \* …
 - 27. \* Beglaubigung der Unterschrift von Privaten: 15
@@ -75,15 +75,15 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 29. \* Erstellung von Protokollauszügen und Abschriften einschliesslich Beglaubigung: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 30. Erstellen von Photokopien je Normalformatseite: 2
 - 31. \* Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-- 32. Zeugnisse und Bescheinigungen aller Art: 20 bis 45
-- 33. Beglaubigung der Unterschriften eines Heimatscheines: 6
-- 34. Kraftloserklärung eines Heimatscheines: 45
-- 35. Kraftloserklärung eines Passes: 45
-- 36. Persönlicher Steuerausweis: 9
-- 37. Prüfung der Jahresrechnung von Stiftungen pro Jahr: 50 bis 440
-- 38. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 50 bis 2400
-- 38.<sup>bis</sup> \* Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei: 2 000 bis 10 000
-- 38.<sup>ter</sup> \* Jährliche Abonnementsgebühren für eine private Sicherheitseinrichtung mit direkter Alarmierung der Polizei: 500 bis 5 000
+- 32. \* Zeugnisse und Bescheinigungen aller Art: 25 bis 50
+- 33. \* Beglaubigung der Unterschriften eines Heimatscheines: 7
+- 34. \* Kraftloserklärung eines Heimatscheines: 50
+- 35. \* Kraftloserklärung eines Passes: 50
+- 36. \* Persönlicher Steuerausweis: 10
+- 37. \* Prüfung der Jahresrechnung von Stiftungen pro Jahr: 55 bis 450
+- 38. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 55 bis 2500
+- 38.<sup>bis</sup> \* Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei: 2 100 bis 10 200
+- 38.<sup>ter</sup> \* Jährliche Abonnementsgebühren für eine private Sicherheitseinrichtung mit direkter Alarmierung der Polizei: 550 bis 5 100
 - 38.<sup>quater</sup> \* Der Polizeitransport einer Person, gegen die eine fürsorgerische Freiheitsentziehung angeordnet wurde, in eine geeignete Anstalt wird nach dem für die Benützung des Rettungsdienstes jeweils geltenden Gebührentarif[^4] in Rechnung gestellt.
 - 38.<sup>quinquies</sup> \* Verwaltungshandlungen im Zivilschutz: 50 bis 2400
 
@@ -92,28 +92,28 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 <sup>1</sup>
 
 - 39. \* …
-- 40. \* Aufsicht über Fideikommisse und Stiftungen sowie die Prüfung der Stiftungsrechnungen, soweit die Stiftungen nicht Bestandteil des Gemeindevermögens sind (Art. 84 ZGB und §§ 8 und 12 EG ZGB), pro Jahr: 50 bis 440
+- 40. \* Aufsicht über Fideikommisse und Stiftungen sowie die Prüfung der Stiftungsrechnungen, soweit die Stiftungen nicht Bestandteil des Gemeindevermögens sind (Art. 84 ZGB und §§ 8 und 12 EG ZGB), pro Jahr: 55 bis 450
 - 41. \* …
-- 42. Niederlassungs- oder Aufenthaltsbewilligung: 25
-- 43. Begutachtung von Wirtspatenten und von Alkoholverkaufspatenten: 50 bis 105
+- 42. \* Niederlassungs- oder Aufenthaltsbewilligung: 30
+- 43. \* Begutachtung von Wirtspatenten und von Alkoholverkaufspatenten: 55 bis 110
 - 44. \* …
 - 45. \* …
-- 46. Verschiebung der Polizeistunde: 50 bis 105
-- 47. Ausservormundschaftliche Aufbewahrung und Verwaltung von Wertschriften: jährlich 1 Promille des Betrages, mindestens: 25
-- 48. Bauanzeigen und Zustellung von Einsprachen: 15 bis 50
-- 49. Bewilligung kleinerer Umbauten: 50 bis 230
-- 50. Bewilligung grösserer Umbauten: 105 bis 1 150
-- 51. Bewilligung von Nebengebäuden: 50 bis 650
-- 52. Bewilligung von Einfamilien- und Reihenhäusern pro Haus: 105 bis 650
-- 53. Bewilligung von Wohn- und Geschäftshäusern 230 bis 2 200
-- 54. Bewilligung grösserer Geschäftshäuser und Fabrikbauten 440 bis 4 400
-- 55. Bewilligung von Einfriedungen und Stützmauern sowie des Einlegens von Leitungen: 25 bis 105
-- 56. Kontrolle von Schnurgerüsten: 25 bis 650
-- 57. Jede weitere Baukontrolle: 25 bis 65
-- 58. Bewilligung provisorischer Bauten jährlich: 50 bis 230
-- 59. Bewilligung von Lichtreklamen jährlich: 50 bis 230
-- 60. Benützung von öffentlichem Grund pro lfm Gerüst oder m² Boden, wöchentlich: 45 Rappen
-- 61. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 50 bis 2 400
+- 46. \* Verschiebung der Polizeistunde: 55 bis 110
+- 47. \* Ausservormundschaftliche Aufbewahrung und Verwaltung von Wertschriften: jährlich 1 Promille des Betrages, mindestens: 30
+- 48. \* Bauanzeigen und Zustellung von Einsprachen: 20 bis 55
+- 49. \* Bewilligung kleinerer Umbauten: 55 bis 240
+- 50. \* Bewilligung grösserer Umbauten: 110 bis 1 200
+- 51. \* Bewilligung von Nebengebäuden: 50 bis 700
+- 52. \* Bewilligung von Einfamilien- und Reihenhäusern pro Haus: 110 bis 700
+- 53. \* Bewilligung von Wohn- und Geschäftshäusern 240 bis 2 300
+- 54. \* Bewilligung grösserer Geschäftshäuser und Fabrikbauten 450 bis 4 500
+- 55. \* Bewilligung von Einfriedungen und Stützmauern sowie des Einlegens von Leitungen: 30 bis 110
+- 56. \* Kontrolle von Schnurgerüsten: 30 bis 700
+- 57. \* Jede weitere Baukontrolle: 30 bis 70
+- 58. \* Bewilligung provisorischer Bauten jährlich: 55 bis 240
+- 59. \* Bewilligung von Lichtreklamen jährlich: 55 bis 240
+- 60. \* Benützung von öffentlichem Grund pro lfm Gerüst oder m² Boden, wöchentlich: 50 Rappen
+- 61. \* Andere Verwaltungsentscheide, Bewilligungen, Genehmigungen, Kontrollen und Dienstleistungen aller Art: 55 bis 2 500
 
 ###### § 6 F. Amtshandlungen der Gemeindepräsidenten
 
@@ -126,32 +126,32 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 <sup>1</sup>
 
-- 64. Zustellung einer Kündigung: 15 bis 25
-- 65. Zustellung eines Gerichtsbefehls: 15 bis 25
-- 66. Aufnahme von Tatbeständen: 50 bis 230
-- 67. Zuschlag für den Zeitaufwand über 1⁄2 Stunde, pro 1⁄2 Stunde: 25
+- 64. \* Zustellung einer Kündigung: 20 bis 30
+- 65. \* Zustellung eines Gerichtsbefehls: 20 bis 30
+- 66. \* Aufnahme von Tatbeständen: 55 bis 240
+- 67. \* Zuschlag für den Zeitaufwand über 1⁄2 Stunde, pro 1⁄2 Stunde: 30
 
 ###### § 8 H. Amtshandlungen der Gemeinde- und Bürgerkanzleien
 
 <sup>1</sup>
 
-- 68. \* Beglaubigung einer Unterschrift: 15
+- 68. \* Beglaubigung einer Unterschrift: 20
 - 68.<sup>bis</sup> \* Beglaubigung einer Firma bei Einzelunterschrift: 25 bis 50, bei Kollektivunterschrift: 30 bis 50
 - 69. \* Beglaubigung eines Protokollauszuges, einer Abschrift oder von Kopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
 - 70. Erstellung von Photokopien je Normalformatseite: 2
 - 71. \* Beglaubigung von vorgelegten Protokollauszügen, Abschriften und Photokopien: 15 bis drei Seiten, danach zusätzlich 2 pro Seite
-- 72. Lebensschein: 9
-- 73. \* Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis: 15
-- 74. Zeugnisse und Bescheinigungen aller Art: 25 bis 230
-- 75. Amtliche Bekanntmachungen: 15 bis 50
+- 72. \* Lebensschein: 10
+- 73. \* Niederlassungs-, Aufenthaltbestätigung, Handlungsfähigkeitszeugnis: 20
+- 74. \* Zeugnisse und Bescheinigungen aller Art: 30 bis 240
+- 75. \* Amtliche Bekanntmachungen: 20 bis 55
 - 76. \* Aufnahme eines Wechselprotestes: 50 bis 500
 - 76.<sup>bis</sup> \* Wissenserklärungen (z.B. Eidesstattliche Erklärungen): 100 bis 4000
-- 77. Auskünfte an Drittpersonen: 6 bis 25
-- 78. Nachsenden der Ausweisschriften: 15
-- 79. Heimatschein: 25
-- 80. Heimatausweis: 15
-- 81. Verlängerung eines Heimatausweises: 6
-- 82. Bürgerrechtsbestätigung: 15
+- 77. \* Auskünfte an Drittpersonen: 7 bis 30
+- 78. \* Nachsenden der Ausweisschriften: 20
+- 79. \* Heimatschein: 30
+- 80. \* Heimatausweis: 20
+- 81. \* Verlängerung eines Heimatausweises: 7
+- 82. \* Bürgerrechtsbestätigung: 20
 - 83. ...[^5]
 - 84. ...[^6]
 
@@ -167,7 +167,7 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 - 87. \* Begründung der Gemeinderschaft: 300 bis 4000
 - 88. \* Öffentliche letztwillige Verfügung, Erb- und Verpfründungsvertrag: 300 bis 4000
 - 89. \* Vertrag auf Eigentumsübertragung, Vorvertrag, Begründung und Übertragung eines Kaufs-, Rückkaufs- und Vorkaufsrechts, Vermögensübertragung nach Fusionsgesetz: 300 bis 4000
-- 89.<sup>bis</sup> \* Errichtung und Änderung eines Grundpfandrechts: 200 bis 800
+- 89.<sup>bis</sup> \* Errichtung und Änderung eines Grundpfandrechts: 210 bis 850
 - 89.<sup>ter</sup> \* Vertrag auf Errichtung von Dienstbarkeiten und Grundlasten: 300 bis 4000
 - 89.<sup>quater</sup> \* Begründung von Stockwerkeigentum: 800 bis 10'000
 - 89. <sup>quinquies</sup> \* Ausschluss des Aufhebungsanspruchs bei Miteigentum, Aufhebung und Abänderung des gesetzlichen Vorkaufsrechts: 300 bis 800
@@ -188,26 +188,26 @@ beschliesst die Erhebung nachfolgender Gebühren für Amtshandlungen in Verwaltu
 
 <sup>1</sup>
 
-- 99. Aufbewahrung letztwilliger Verfügungen und Registereintrag (§ 68 EG ZGB): 25
-- 100. Siegelung der Verlassenschaft (§ 71 EG ZGB): 50 bis 230 (Ausserdem für jede mitwirkende Person eine Entschädigung pro 1⁄2 Stunde Zeitaufwand von: 25)
-- 101. Aufnahme eines Inventars (§ 72 EG ZGB): 50 bis 440 (Ausserdem für jede mitwirkende Amtsperson pro Stunde: 45)
-- 101.<sup>bis</sup> \* Öffentlicher Aufruf unbekannter Erben (§ 10 Ziff. 7 EG ZGB): 15 bis 540
-- 102. Eröffnung letztwilliger Verfügung durch die Erbteilungskommission einschliesslich Protokollierung: 50 bis 440 (Ausserdem für jede Eröffnungsverfügung: 15)
-- 103. Erbbescheinigung (Art. 559 ZGB), Mitteilung an den Testamentsvollstrecker (Art. 517 ZGB) und bezügliche Bescheinigung, je: 15 bis 50
-- 104. \* Aufnahme des Verzeichnisses über den Bestand des Vermögens, bezügliche Mitteilungen und Rechnungsruf (§ 75 f. EG ZGB) 50 bis 540
+- 99. \* Aufbewahrung letztwilliger Verfügungen und Registereintrag (§ 68 EG ZGB): 30
+- 100. \* Siegelung der Verlassenschaft (§ 71 EG ZGB): 55 bis 240 (Ausserdem für jede mitwirkende Person eine Entschädigung pro 1⁄2 Stunde Zeitaufwand von: 30)
+- 101. \* Aufnahme eines Inventars (§ 72 EG ZGB): 55 bis 450 (Ausserdem für jede mitwirkende Amtsperson pro Stunde: 50)
+- 101.<sup>bis</sup> \* Öffentlicher Aufruf unbekannter Erben (§ 10 Ziff. 7 EG ZGB): 20 bis 550
+- 102. \* Eröffnung letztwilliger Verfügung durch die Erbteilungskommission einschliesslich Protokollierung: 55 bis 450 (Ausserdem für jede Eröffnungsverfügung: 20)
+- 103. \* Erbbescheinigung (Art. 559 ZGB), Mitteilung an den Testamentsvollstrecker (Art. 517 ZGB) und bezügliche Bescheinigung, je: 20 bis 55
+- 104. \* Aufnahme des Verzeichnisses über den Bestand des Vermögens, bezügliche Mitteilungen und Rechnungsruf (§ 75 f. EG ZGB) 55 bis 550
 - 105. Teilung des Nachlasses, Bildung von Losen und Anordnung der Versteigerung des reinen Nachlasses: 2 % des reinen Nachlasses, mindestens der Betrag zur Deckung der ausgewiesenen Aufwendungen
-- 105.<sup>bis</sup> \* Begehren auf Verschollenerklärung: 50 bis 230
+- 105.<sup>bis</sup> \* Begehren auf Verschollenerklärung: 50 bis 240
 
 ###### § 12 M. Öffentliche freiwillige Versteigerungen
 
 <sup>1</sup>
 
-- 106. \* Versteigerung von Fahrhabe, lebender Inventur und Liegenschaften: Gebühr von 2 Promille des Zuschlagspreises, mindestens aber Fr. 590.–. Zusätzlich für jedes von den Behörden gestellte Mitglied der Gantbeamtung:
-  -  Behördemitglieder sowie gemeindliche Angestellte pro Std.: 120
-  -  Hilfsperson pro Stunde: 70
+- 106. \* Versteigerung von Fahrhabe, lebender Inventur und Liegenschaften: Gebühr von 2 Promille des Zuschlagspreises, mindestens aber Fr. 650.–. Zusätzlich für jedes von den Behörden gestellte Mitglied der Gantbeamtung:
+  -  Behördemitglieder sowie gemeindliche Angestellte pro Std.: 130
+  -  Hilfsperson pro Stunde: 75
 - 107. \* Bei Versteigerungen unter Leitung und Verantwortung einer vom Gemeinderat bestimmten Gantbeamtung: Wird der Auftrag zur Durchführung der Versteigerung vor deren Durchführung zurückgezogen, ist eine Gebühr für die Entgegennahme des Auftrags einschliesslich der Erstellung der Steigerungsbedingungen zu entrichten:
-  -  Für Fahrnis und lebende Inventur: 120 bis 240
-  -  Für Grundstücke: 240 bis 700
+  -  Für Fahrnis und lebende Inventur: 130 bis 250
+  -  Für Grundstücke: 250 bis 750
 
 ###### § 13 N. Allgemeine Bestimmungen
 
@@ -309,19 +309,116 @@ GS 20, 403
 | 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 97. | eingefügt | GS 2015/006 |
 | 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 98. | eingefügt | GS 2015/006 |
 | 11.12.2014 | 01.04.2015 | § 9 Abs. 1, 99. | eingefügt | GS 2015/006 |
+| 01.12.2015 | 01.01.2016 | § 1 Abs. 1, 1. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 1 Abs. 1, 3. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 1 Abs. 1, 5. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 1 Abs. 1, 7. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 2 Abs. 1, 8. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 2 Abs. 1, 9. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 2 Abs. 1, 10. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 11. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 12. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 13. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 14. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 15. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 16. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 17. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 18. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 19. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 3 Abs. 1, 20. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 20.<sup>bis</sup> | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 21. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 24. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 32. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 33. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 34. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 35. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 36. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 37. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 38. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 38.<sup>bis</sup> | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 4 Abs. 1, 38.<sup>ter</sup> | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 40. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 42. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 43. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 46. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 47. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 48. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 49. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 50. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 51. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 52. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 53. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 54. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 55. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 56. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 57. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 58. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 59. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 60. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 5 Abs. 1, 61. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 7 Abs. 1, 64. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 7 Abs. 1, 65. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 7 Abs. 1, 66. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 7 Abs. 1, 67. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 68. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 72. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 73. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 74. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 75. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 77. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 78. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 79. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 80. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 81. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 8 Abs. 1, 82. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 9 Abs. 1, 89.<sup>bis</sup> | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 99. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 100. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 101. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 101.<sup>bis</sup> | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 102. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 103. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 104. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 11 Abs. 1, 105.<sup>bis</sup> | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 106. | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 106., a) | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 106., b) | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 107., a) | geändert | GS 2015/060 |
+| 01.12.2015 | 01.01.2016 | § 12 Abs. 1, 107., b) | geändert | GS 2015/060 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.1974 | 01.04.1974 | Erstfassung | GS 20, 403 |
+| § 1 Abs. 1, 1. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 2. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
+| § 1 Abs. 1, 3. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 4. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
+| § 1 Abs. 1, 5. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 1 Abs. 1, 6. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
+| § 1 Abs. 1, 7. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 2 Abs. 1, 8. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 2 Abs. 1, 9. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 2 Abs. 1, 10. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 3 | 30.08.2001 | 17.11.2001 | totalrevidiert | GS 27, 229 |
+| § 3 Abs. 1, 11. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 12. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 13. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 14. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 15. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 16. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 17. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 18. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 19. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 3 Abs. 1, 20. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 20.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
+| § 4 Abs. 1, 20.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 21. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 22. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
 | § 4 Abs. 1, 23. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
+| § 4 Abs. 1, 24. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 25. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
 | § 4 Abs. 1, 26. | 29.06.2000 | 01.01.2001 | aufgehoben | GS 26, 709 |
 | § 4 Abs. 1, 27. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
@@ -329,26 +426,69 @@ GS 20, 403
 | § 4 Abs. 1, 28.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 4 Abs. 1, 29. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 4 Abs. 1, 31. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 4 Abs. 1, 32. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 33. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 34. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 35. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 36. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 4 Abs. 1, 37. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38. | 25.01.1996 | 01.07.1996 | geändert | GS 25, 229 |
+| § 4 Abs. 1, 38. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38.<sup>bis</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
+| § 4 Abs. 1, 38.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38.<sup>ter</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
+| § 4 Abs. 1, 38.<sup>ter</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 4 Abs. 1, 38.<sup>quater</sup> | 26.11.2006 | 01.01.2008 | eingefügt | GS 29, 22 |
 | § 4 Abs. 1, 38.<sup>quinquies</sup> | 30.09.2010 | 01.01.2011 | eingefügt | GS 30, 755 |
 | § 5 Abs. 1, 39. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 5 Abs. 1, 40. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
+| § 5 Abs. 1, 40. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 5 Abs. 1, 41. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
+| § 5 Abs. 1, 42. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 43. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 5 Abs. 1, 44. | 25.01.1996 | 01.07.1996 | aufgehoben | GS 25, 229 |
 | § 5 Abs. 1, 45. | 25.01.1996 | 01.07.1996 | aufgehoben | GS 25, 229 |
+| § 5 Abs. 1, 46. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 47. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 48. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 49. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 50. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 51. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 52. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 53. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 54. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 55. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 56. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 57. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 58. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 59. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 5 Abs. 1, 60. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 5 Abs. 1, 61. | 25.01.1996 | 01.07.1996 | geändert | GS 25, 229 |
+| § 5 Abs. 1, 61. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 6 Abs. 1, 62. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
 | § 6 Abs. 1, 63. | 30.08.2001 | 17.11.2001 | aufgehoben | GS 27, 203 |
+| § 7 Abs. 1, 64. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 7 Abs. 1, 65. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 7 Abs. 1, 66. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 7 Abs. 1, 67. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 68. | 27.09.2007 | 22.12.2007 | geändert | GS 29, 577 |
+| § 8 Abs. 1, 68. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 68.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 8 Abs. 1, 69. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 8 Abs. 1, 71. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 8 Abs. 1, 72. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 73. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
+| § 8 Abs. 1, 73. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 74. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 75. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 8 Abs. 1, 76. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 8 Abs. 1, 76.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
+| § 8 Abs. 1, 77. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 78. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 79. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 80. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 81. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 8 Abs. 1, 82. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 9 Abs. 1, 85. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 9 Abs. 1, 86. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 9 Abs. 1, 86.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
@@ -359,6 +499,7 @@ GS 20, 403
 | § 9 Abs. 1, 89. | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
 | § 9 Abs. 1, 89.<sup>bis</sup> | 27.09.2007 | 22.12.2007 | eingefügt | GS 29, 577 |
 | § 9 Abs. 1, 89.<sup>bis</sup> | 11.12.2014 | 01.04.2015 | geändert | GS 2015/006 |
+| § 9 Abs. 1, 89.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 9 Abs. 1, 89.<sup>ter</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 9 Abs. 1, 89.<sup>quater</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 9 Abs. 1, 89. <sup>quinquies</sup> | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
@@ -372,17 +513,30 @@ GS 20, 403
 | § 9 Abs. 1, 98. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 9 Abs. 1, 99. | 11.12.2014 | 01.04.2015 | eingefügt | GS 2015/006 |
 | § 10 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 11 Abs. 1, 99. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 11 Abs. 1, 100. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 11 Abs. 1, 101. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 11 Abs. 1, 101.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
+| § 11 Abs. 1, 101.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 11 Abs. 1, 102. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 11 Abs. 1, 103. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 11 Abs. 1, 104. | 30.08.2001 | 17.11.2001 | geändert | GS 27, 203 |
+| § 11 Abs. 1, 104. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 11 Abs. 1, 105.<sup>bis</sup> | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
+| § 11 Abs. 1, 105.<sup>bis</sup> | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 12 Abs. 1, 106. | 28.08.2003 | 01.01.2004 | geändert | GS 27, 837 |
+| § 12 Abs. 1, 106. | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 12 Abs. 1, 106., a) | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 12 Abs. 1, 106., b) | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 12 Abs. 1, 107. | 28.08.2003 | 01.01.2004 | geändert | GS 27, 837 |
+| § 12 Abs. 1, 107., a) | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
+| § 12 Abs. 1, 107., b) | 01.12.2015 | 01.01.2016 | geändert | GS 2015/060 |
 | § 13 Abs. 1, 114. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 13 Abs. 1, 116., c) | 26.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
 
 [^1]: BGS 111.1
 [^2]: BGS 211.1; § 19 EG ZGB ist heute aufgehoben.
-[^3]: Teuerungsbedingte Anpassung vom 17. Mai 2005 (GS 28, 343); in Kraft am 21. Mai 2005.
+[^3]: Teuerungsbedingte Anpassung vom 1. Dezember 2015 (GS 2015/060); in Kraft am 1. Januar 2016.
 [^4]: BGS 826.192
 [^5]: Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 [^6]: Aufgehoben durch Bundesrecht zu den Ausweisschriften.
