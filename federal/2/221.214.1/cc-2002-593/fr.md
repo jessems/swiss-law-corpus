@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/593"
 title: "Loi fédérale du 23 mars 2001 sur le crédit à la consommation (LCC)"
 short: "LCC"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-593-20030101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-593-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ sur le crédit à la consommation
 221.214.1
 
 (LCC)
-du 23 mars 2001 (Etat le 10
-
-décembre 2002)
+du 23 mars 2001 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 97 et 122 de la Constitution1,
@@ -127,10 +125,9 @@ e.
 
 aux contrats de crédit portant sur un montant inférieur à 500 francs ou supérieur à 80 000 francs;
 
-f.
+f.3
 
-aux contrats de crédit en vertu desquels le consommateur est tenu de rembourser le crédit soit dans un délai ne dépassant pas trois mois, soit en quatre
-paiements au maximum, dans un délai ne dépassant pas douze mois;
+aux contrats de crédit en vertu desquels le consommateur est tenu de rembourser le crédit dans un délai ne dépassant pas trois mois;
 
 g.
 
@@ -141,11 +138,16 @@ publics, en vertu desquels le consommateur a le droit de régler le coût desdit
 
 l’al. 1, let. e.
 
+3
+
 2
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
 
 Crédit à la consommation. LF
 
-Art. 8
+Art. 84
 
 221.214.1
 
@@ -153,12 +155,12 @@ Limitation
 
 1 Les contrats de leasing au sens de l’art. 1, al. 2, let. a, ne sont soumis qu’aux
 
-art. 11, 13 à 16, 17, al. 3, 18, al. 2 et 3, 19 à 21, 26, 29, 31 à 35, 37 et 38.
+art. 11, 13 à 16, 17, al. 3, 18, al. 2 et 3, 19 à 24, 25, al. 1 et 35, 26, 29 et 31 à 40.
 2 Les comptes liés à une carte de crédit ou à une carte de client avec une option de
 
 crédit ainsi que les crédits consentis sous la forme d’une avance sur compte courant
-ne sont soumis qu’aux art. 12 à 16, 17, al. 1 et 2, 18, al. 1 et 3, 19 à 21, 27, 30 à 35,
-37 et 38.
+ne sont soumis qu’aux art. 12 à 16, 17, al. 1 et 2, 18, al. 1 et 3, 19 à 24, 25, al. 1
+et 36, 27, 30 à 40.
 
 Section 3
 
@@ -172,6 +174,10 @@ Crédit au comptant
 
 un exemplaire du contrat.
 2 Il contient les indications suivantes:
+
+4
+5
+6
 
 a.
 
@@ -215,17 +221,22 @@ i.
 
 les garanties éventuellement demandées;
 
-j.
-
-la part saisissable du revenu, déterminée dans le cadre de l’examen de la capacité de contracter un crédit (art. 28, al. 2 et 3); les détails peuvent être
-consignés dans un document séparé, qui fait partie intégrante du contrat.
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1 LParl; RS 171.10).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1 LParl; RS 171.10).
 
 3
 
 221.214.1
-Art. 10
 
 Dispositions complémentaires et d’exécution du CO
+
+j.
+
+la part saisissable du revenu, déterminée dans le cadre de l’examen de la capacité de contracter un crédit (art. 28, al. 2 et 3); les détails peuvent être consignés dans un document séparé, qui fait partie intégrante du contrat.
+
+Art. 10
 
 Contrat portant sur le financement de biens ou de services
 
@@ -260,6 +271,8 @@ Contrat de leasing
 
 1 Le contrat de leasing est conclu par écrit; le preneur en reçoit une copie.
 2 Le contrat contient les indications suivantes:
+
+4
 
 a.
 
@@ -300,7 +313,11 @@ les éléments pris en compte lors de l’examen de la capacité de conclure un
 contrat de leasing (art. 29, al. 2); les détails peuvent être consignés dans un
 document séparé, qui fait partie intégrante du contrat.
 
+Crédit à la consommation. LF
+
 Art. 12
+
+221.214.1
 
 Crédit consenti sous la forme d’une avance sur compte courant ou
 sur compte lié à une carte de crédit ou à une carte de client avec
@@ -310,12 +327,6 @@ option de crédit
 
 compte courant ou sur compte lié à une carte de crédit ou à une carte de client avec
 option de crédit, le contrat est établi par écrit; le consommateur en reçoit une copie.
-4
-
-Crédit à la consommation. LF
-
-221.214.1
-
 2 Le contrat contient les indications suivantes:
 
 a.
@@ -380,6 +391,12 @@ contrat de crédit.
 
 jusqu’à l’expiration de la durée du crédit le montant déjà versé ou utilisé; il ne doit
 ni intérêts ni frais.
+5
+
+221.214.1
+
+Dispositions complémentaires et d’exécution du CO
+
 3 Le crédit est remboursable par paiements partiels égaux se succédant à des inter-
 
 valles d’un mois, sauf si le contrat prévoit des intervalles plus longs.
@@ -387,29 +404,25 @@ valles d’un mois, sauf si le contrat prévoit des intervalles plus longs.
 
 payer les redevances périodiques dues jusqu’alors. La perte de valeur de l’objet non
 couverte est à la charge du donneur.
-
-5
-
-221.214.1
 Art. 16
-
-Dispositions complémentaires et d’exécution du CO
 
 Droit de révocation
 
-1 Le consommateur peut révoquer par écrit, dans un délai de sept jours, son offre de
+1 Le consommateur peut révoquer par écrit, dans un délai de quatorze jours, son
 
-conclure le contrat ou son acceptation. Le droit de révocation ne s’applique pas aux
-cas prévus à l’art. 12, al. 4.
+offre de conclure le contrat ou son acceptation.7 Le droit de révocation ne s’applique
+pas aux cas prévus à l’art. 12, al. 4.
 2 Le délai de révocation commence à courir dès que le consommateur a reçu un
 
 exemplaire du contrat visé à l’art. 9, al. 1, 11, al. 1 ou 12, al. 1. Le délai est respecté
-si l’avis de révocation est remis à la poste le septième jour.
+si le consommateur remet son avis de révocation au prêteur ou à la poste le dernier
+jour du délai.8
 3 Si le prêt a été versé avant la fin du délai de révocation, l’art. 15, al. 2 et 3, est ap-
 
-plicable. L’art. 40f du code des obligations3 s’applique aux ventes à tempérament,
+plicable. L’art. 40f du code des obligations9 s’applique aux ventes à tempérament,
 aux contrats de crédit portant sur le financement de services et aux contrats de
-leasing.
+leasing. En cas d’usage abusif de la chose durant le délai de révocation, le consommateur doit une indemnité adéquate calculée en fonction de la valeur perdue de la
+chose.10
 
 Section 4
 
@@ -436,6 +449,25 @@ Demeure
 1 Le prêteur ne peut résilier le contrat que si les versements en suspens représentent
 
 au moins 10 % du montant net du crédit ou du paiement au comptant.
+7
+8
+9
+10
+
+6
+
+Nouvelle teneur selon le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation),
+en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
+Nouvelle teneur de la phrase selon le ch. II de la LF du 19 juin 2015 (Révision du droit de
+révocation), en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
+RS 220
+Phrase introduite par le ch. II de la LF du 19 juin 2015 (Révision du droit de révocation),
+en vigueur depuis le 1er janv. 2016 (RO 2015 4107; FF 2014 893 2883).
+
+Crédit à la consommation. LF
+
+221.214.1
+
 2 Le donneur de leasing ne peut résilier le contrat que si le montant en suspens est
 
 supérieur à trois redevances mensuelles.
@@ -446,23 +478,8 @@ Art. 19
 
 Exceptions du consommateur
 
-Le consommateur a le droit inaliénable d’opposer à tout cessionnaire4 les exceptions
-découlant du contrat de crédit à la consommation qui lui appartiennent.
-
-3
-4
-
-6
-
-RS 220
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC –
-RS 171.11).
-
-Crédit à la consommation. LF
-
+Le consommateur a le droit inaliénable d’opposer à tout cessionnaire11 les exceptions découlant du contrat de crédit à la consommation qui lui appartiennent.
 Art. 20
-
-221.214.1
 
 Paiement et garantie sous forme de lettres de change
 
@@ -511,6 +528,17 @@ l’opération en question porte sur un montant supérieur à 500 francs.
 
 l’al. 1, let. e.
 
+11
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC –
+RS 171.11).
+
+7
+
+221.214.1
+
+Dispositions complémentaires et d’exécution du CO
+
 Section 5
 
 Capacité de contracter un crédit
@@ -528,16 +556,9 @@ Centre de renseignements
 
 (centre de renseignements). Cette institution commune traite les données prévues
 aux art. 25 à 27.
-
-7
-
-221.214.1
-
-Dispositions complémentaires et d’exécution du CO
-
 2 Les statuts du centre de renseignements sont soumis à l’approbation du départe-
 
-ment compétent5. Ils prévoient des dispositions concernant:
+ment compétent12. Ils prévoient des dispositions concernant:
 a.
 
 la responsabilité en matière de traitement des données;
@@ -560,8 +581,8 @@ la sécurité des données.
 
 3 Le centre de renseignements est un organe fédéral au sens de l’art. 3, let. h, de la
 
-loi fédérale du 19 juin 1992 sur la protection des données6. Le Conseil fédéral édicte
-les dispositions d’exécution.
+loi fédérale du 19 juin 1992 sur la protection des données13. Le Conseil fédéral
+édicte les dispositions d’exécution.
 4 Sous réserve des compétences prévues par la loi fédérale du 19 juin 1992 sur la
 protection des données, le centre de renseignements est soumis à la surveillance du
 département compétent.
@@ -581,7 +602,20 @@ obligations qui leurs incombent en vertu de la présente loi.
 
 les cantons ont également accès aux données réunies par le centre de renseignements
 après avoir recueilli dans chaque cas l’assentiment du débiteur.
+
+12
+13
+
+8
+
+Département fédéral de justice et police
+RS 235.1
+
+Crédit à la consommation. LF
+
 Art. 25
+
+221.214.1
 
 Obligation d’annoncer
 
@@ -595,20 +629,7 @@ moins 10 % du montant net du crédit ou du prix au comptant (art. 18, al. 1).
 
 ceux-ci les modalités concernant le contenu, la forme et le moment de l’annonce
 obligatoire.
-
-5
-6
-
-8
-
-Département fédéral de justice et police
-RS 235.1
-
-Crédit à la consommation. LF
-
 Art. 26
-
-221.214.1
 
 Obligation d’annoncer les contrats de leasing
 
@@ -631,9 +652,9 @@ le montant des redevances mensuelles.
 redevances mensuelles.
 Art. 27
 
-Obligation d’annoncer les comptes liés à une carte de crédit
-ou à une carte de client avec option de crédit ou les crédits
-consentis sous la forme d’une avance sur compte courant
+Obligation d’annoncer les comptes liés à une carte de crédit ou à une
+carte de client avec option de crédit ou les crédits consentis sous la
+forme d’une avance sur compte courant
 
 1 Lorsque le consommateur fait usage de son option de crédit trois fois de suite, le
 
@@ -653,11 +674,14 @@ que le consommateur a la capacité de contracter un crédit.
 2 Le consommateur est réputé avoir la capacité de contracter un crédit lorsqu’il peut
 
 rembourser ce crédit sans grever la part insaisissable de son revenu visée à l’art. 93,
-al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite7.
+al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite14.
 3 La part saisissable du revenu est déterminée selon les directives concernant le cal-
 
 cul du minimum vital édictées par le canton de domicile du consommateur. Dans
 tous les cas, il sera tenu compte:
+
+14
+
 a.
 
 du loyer effectivement dû;
@@ -666,7 +690,14 @@ b.
 
 du montant de l’impôt dû, calculé d’après le barème de l’impôt à la source;
 
+RS 281.1
+
+9
+
+221.214.1
 c.
+
+Dispositions complémentaires et d’exécution du CO
 
 des engagements communiqués au centre de renseignements.
 
@@ -681,25 +712,15 @@ Examen de la situation financière du preneur de leasing
 1 Le donneur de leasing doit examiner la situation financière du preneur avant la
 
 conclusion du contrat.
-7
-
-RS 281.1
-
-9
-
-221.214.1
-
-Dispositions complémentaires et d’exécution du CO
-
 2 La capacité de contracter est admise lorsque le preneur peut payer les redevances
 
 sans grever la part insaisissable de son revenu au sens de l’art. 28, al. 2 et 3, ou lorsque des valeurs patrimoniales appartenant au preneur assurent le paiement des redevances.
 Art. 30
 
-Examen de la capacité de contracter un crédit pour les comptes
-liés à une carte de crédit ou à une carte de client avec option de
-crédit et pour les crédits consentis sous la forme d’une avance sur
-compte courant
+Examen de la capacité de contracter un crédit pour les comptes liés à
+une carte de crédit ou à une carte de client avec option de crédit et
+pour les crédits consentis sous la forme d’une avance sur compte
+courant
 
 1 La limite du crédit consenti dans le cadre d’un compte lié à une carte de crédit ou à
 
@@ -716,30 +737,37 @@ Etendue des renseignements relatifs au consommateur
 
 1 Le prêteur peut s’en tenir aux informations fournies par le consommateur sur ses
 
-sources de revenus et ses obligations financières (art. 28, al. 2 et 3) ou sur sa situation économique (art. 29, al. 2 et art. 30, al. 1).
+sources de revenus et ses obligations financières (art. 28, al. 2 et 3) ou sur sa situation économique (art. 29, al. 2, et 30, al. 1). Il peut cependant exiger du
+consommateur qu’il lui fournisse un extrait du registre des poursuites et une attestation de salaire ou, s’il n’exerce pas d’activité dépendante, d’autres documents attestant de ses revenus.15
 2 Font exception les informations manifestement fausses ou qui ne correspondent
 
 pas aux données fournies par le centre de renseignements.
-3 Si le prêteur doute de l’exactitude des informations fournies par le consommateur,
 
-il en vérifie la véracité au moyen de documents officiels ou privés, par exemple un
-extrait du registre des poursuites ou un certificat de salaire.
-Art. 32
-
-Sanction
-
-1 Si le prêteur contrevient de manière grave aux art. 28, 29 ou 30, il perd le montant
-
-du crédit qu’il a consenti, y compris les intérêts et les frais. Le consommateur peut
-réclamer le remboursement des montants qu’il a déjà versés, en application des
-règles sur l’enrichissement illégitime.
-2 Si le prêteur contrevient aux art. 25, 26 ou 27, al. 1, ou contrevient de manière peu
-
-grave aux art. 28, 29 ou 30, il ne perd que les intérêts et les frais.
+15
 
 10
 
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+
 Crédit à la consommation. LF
+
+221.214.1
+
+3 Si le prêteur doute de l’exactitude des informations fournies par le consommateur,
+
+il en vérifie la véracité au moyen de documents officiels ou privés. Il ne se contentera pas pour ce faire des documents prévus à l’al. 1.16
+Art. 3217
+
+Sanction
+
+1 Si le prêteur contrevient de manière grave aux art. 28, 29, 30 ou 31, il perd le
+
+montant du crédit qu’il a consenti, y compris les intérêts et les frais. Le consommateur peut réclamer le remboursement des montants qu’il a déjà versés, en application
+des règles sur l’enrichissement illégitime.
+2 Si le prêteur contrevient aux art. 25, 26 ou 27, al. 1, ou contrevient de manière peu
+
+grave aux art. 28, 29, 30 ou 31, il ne perd que les intérêts et les frais.
 
 Section 6
 
@@ -748,8 +776,6 @@ Taux annuel effectif global
 Art. 33
 
 Date et méthode de calcul
-
-221.214.1
 
 1 Le taux annuel effectif global est calculé à la conclusion du contrat de crédit à la
 
@@ -777,8 +803,22 @@ accordé au consommateur tel que défini à l’art. 5, y compris le prix d’ac
 
 a.
 
+16
+17
+
 les frais incombant au consommateur du fait de la non-exécution de l’une de
 ses obligations figurant dans le contrat de crédit;
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
+
+11
+
+221.214.1
+
+Dispositions complémentaires et d’exécution du CO
 
 b.
 
@@ -808,13 +848,8 @@ b.
 s’ils ont pour objet d’assurer au prêteur, en cas de décès, d’invalidité, de maladie ou de chômage du consommateur, le remboursement d’une somme
 égale ou inférieure au montant total du crédit, y compris les intérêts et autres
 frais.
-11
-
-221.214.1
 
 Section 7
-
-Dispositions complémentaires et d’exécution du CO
 
 Courtage en crédit
 
@@ -831,8 +866,43 @@ Section 8
 Publicité
 
 Art. 36
+
+Principe18
+
 La publicité relative à des crédits à la consommation est régie par la loi fédérale du
-19 décembre 1986 contre la concurrence déloyale8.
+19 décembre 1986 contre la concurrence déloyale19.
+
+18
+19
+
+12
+
+Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4111; FF 2014 3141 3163).
+RS 241
+
+Crédit à la consommation. LF
+
+Art. 36a20
+
+221.214.1
+
+Publicité agressive
+
+1 La publicité pour le crédit à la consommation ne doit pas être agressive.
+2 Les prêteurs définissent la publicité agressive de manière appropriée dans une
+
+convention de droit privé.
+3 Si aucune convention n’a défini la publicité agressive dans un délai raisonnable, ou
+
+s’il estime que la définition est insuffisante, le Conseil fédéral édicte une ordonnance
+à cet effet.
+Art. 36b21
+
+Disposition pénale
+
+Quiconque contrevient intentionnellement à l’interdiction de la publicité agressive
+est puni d’une amende de 100 000 francs au plus.
 
 Section 9
 
@@ -849,7 +919,7 @@ Art. 38
 
 Relation avec le droit cantonal
 
-La Confédération règle les contrats de crédit9 à la consommation de manière exhaustive.
+La Confédération règle les contrats de crédit22 à la consommation de manière exhaustive.
 Art. 39
 
 Régime de l’autorisation
@@ -865,26 +935,29 @@ l’autorisation est délivrée par le canton dans lequel le prêteur ou le cour
 entend exercer principalement son activité. L’autorisation accordée par un canton est
 valable dans toute la Suisse.
 
-8
-9
-
-12
-
-RS 241
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC –
-RS 171.11).
-
-Crédit à la consommation. LF
-
-221.214.1
-
 3 Une autorisation au sens de l’al. 2 n’est pas nécessaire lorsque le prêteur ou le
 
 courtier en crédit:
+20
+21
+22
+
+Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4111; FF 2014 3141 3163).
+Introduit par le ch. I de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4111; FF 2014 3141 3163).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33, al. 1, LREC; RS 171.11).
+
+13
+
+221.214.1
+
+Dispositions complémentaires et d’exécution du CO
+
 a.
 
 est soumis à la loi fédérale du 8 novembre 1934 sur les banques et les caisses
-d’épargne10;
+d’épargne23;
 
 b.
 
@@ -897,10 +970,8 @@ Conditions d’octroi de l’autorisation
 
 1 L’autorisation est octroyée si le demandeur:
 
-a.
-
-est fiable et que sa situation économique est saine;
-
+a.24 présente toutes les garanties d’une activité irréprochable et que sa situation
+économique est saine;
 b.
 
 possède les connaissances et la technique commerciales et professionnelles
@@ -934,36 +1005,28 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:11 1er janv. 2003
+Date de l'entrée en vigueur:25 1er janv. 2003
 Art. 39 et 40: 1er janv. 2004
 
-10
-11
+23
+24
+25
+
+14
 
 RS 952.0
+Nouvelle teneur selon le ch. I de la LF du 20 mars 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4111; FF 2014 3141 3163).
 ACF du 6 nov. 2002
 
-13
+Crédit à la consommation. LF
 
 221.214.1
-
-Dispositions complémentaires et d’exécution du CO
-
 Annexe 1
 (art. 33)
 
 Formule mathématique pour le calcul du taux annuel effectif
 global
-K=m AK
- –––––
-K=1 (1+i)tk
-
-=
-
-K’=m’ A’K’
-
-––––––
-K’=1 (1+i)tk’
 
 Les lettres et symboles employés dans la formule ont la signification suivante:
 K
@@ -996,46 +1059,40 @@ numéro d’ordre du dernier remboursement ou du dernier paiement de charges,
 
 tK
 
-l’intervalle, exprimé en années et fractions d’années, entre la date du prêt no 1
-et les dates des prêts ultérieurs no 1 à m,
+l’intervalle, exprimé en années et fractions d’années, entre la date du prêt no
+1 et les dates des prêts ultérieurs no 1 à m,
 
 tK’
 
-l’intervalle, exprimé en années et fractions d’années, entre la date du prêt no 1
-et les dates des remboursements ou des paiements de charges nos 1 à m’,
+l’intervalle, exprimé en années et fractions d’années, entre la date du prêt no
+1 et les dates des remboursements ou des paiements de charges nos 1 à m’,
 
 i
 
-taux effectif global qui peut être calculé (algébriquement, par approximations
-successives, ou encore par un programme d’ordinateur) lorsque les autres
-termes de l’équation ressortent du contrat ou sont connus d’une autre
+taux effectif global qui peut être calculé (algébriquement, par approximations successives, ou encore par un programme d’ordinateur) lorsque les
+autres termes de l’équation ressortent du contrat ou sont connus d’une autre
 manière.
-
-14
-
-Crédit à la consommation. LF
-
-221.214.1
-Annexe 2
-(art. 41)
-
-Abrogation et modification du droit en vigueur
-I
-La loi fédérale du 8 octobre 1993 sur le crédit à la consommation12 est abrogée.
-II
-Le droit en vigueur est modifié comme suit:
-…13
-
-12
-13
-
-[RO 1994 367]
-Les mod. peuvent être consultées au RO 2002 3846.
 
 15
 
 221.214.1
 
+Dispositions complémentaires et d’exécution du CO
+
+Annexe 2
+(art. 41)
+
+Abrogation et modification du droit en vigueur
+I
+La loi fédérale du 8 octobre 1993 sur le crédit à la consommation26 est abrogée.
+II
+Le droit en vigueur est modifié comme suit:
+…27
+
+26
+27
+
 16
 
-Dispositions complémentaires et d’exécution du CO
+[RO 1994 367]
+Les mod. peuvent être consultées au RO 2002 3846.

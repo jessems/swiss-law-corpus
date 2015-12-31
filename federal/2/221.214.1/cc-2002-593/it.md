@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/593"
 title: "Legge federale del 23 marzo 2001 sul credito al consumo (LCC)"
 short: "LCC"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-593-20030101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/593/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-593-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul credito al consumo
 221.214.1
 
 (LCC)
-del 23 marzo 2001 (Stato 10 dicembre 2002)
+del 23 marzo 2001 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 97 e 122 della Costituzione federale1;
@@ -36,8 +36,7 @@ forma di dilazione di pagamento, di mutuo o di altra analoga facilitazione finan
 
 a.
 
-i contratti di leasing su oggetti mobili che servono all’uso privato dell’assuntore del leasing e che, in caso di scioglimento anticipato del contratto di
-leasing, prevedono un aumento delle rate concordate;
+i contratti di leasing su oggetti mobili che servono all’uso privato dell’assuntore del leasing e che, in caso di scioglimento anticipato del contratto di leasing, prevedono un aumento delle rate concordate;
 
 b.
 
@@ -119,11 +118,10 @@ e.
 ai contratti di credito per importi inferiori a 500 franchi o superiori a 80 000
 franchi;
 
-f.
+f.3
 
 ai contratti di credito in base ai quali il consumatore è tenuto a rimborsare il
-credito o entro tre mesi, oppure in non più di quattro pagamenti rateali entro
-un periodo non superiore a dodici mesi;
+credito entro tre mesi;
 
 g.
 
@@ -136,11 +134,16 @@ pagamenti rateali.
 
 capoverso 1 lettera e.
 
+3
+
 2
+
+Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4111; FF 2014 2855 2875).
 
 Credito al consumo. LF
 
-Art. 8
+Art. 84
 
 221.214.1
 
@@ -148,10 +151,12 @@ Limitazione
 
 1 I contratti di leasing di cui all’articolo 1 capoverso 2 lettera a sottostanno solo agli
 
-articoli 11, 13–16, 17 capoverso 3, 18 capoversi 2 e 3, 19–21, 26, 29, 31-35, 37 e 38.
+articoli 11, 13–16, 17 capoverso 3, 18 capoversi 2 e 3, 19–24, 25 capoversi 1 e 35,
+26, 29 e 31–40.
 2 I conti connessi a carte di credito o a carte-cliente con opzione di credito e i crediti
 
-sotto forma di anticipo su conto corrente sottostanno solo agli articoli 12–16, 17 capoversi 1 e 2, 18 capoversi 1 e 3, 19–21, 27, 30–35, 37 e 38.
+sotto forma di anticipo su conto corrente sottostanno solo agli articoli 12–16,
+17 capoversi 1 e 2, 18 capoversi 1 e 3, 19–24, 25 capoversi 1 e 36, 27 e 30–40.
 
 Sezione 3: Forma e contenuto del contratto
 Art. 9
@@ -162,6 +167,10 @@ Crediti in contanti
 
 riceve un esemplare del contratto.
 2 Il contratto deve contenere le seguenti indicazioni:
+
+4
+5
+6
 
 a.
 
@@ -207,21 +216,26 @@ i.
 
 le garanzie eventualmente richieste;
 
-j.
-
-la parte del reddito che risulta pignorabile in seguito all’esame della capacità
-creditizia (art. 28 cpv. 2 e 3); i dettagli possono essere annotati in un documento separato dal contratto di credito al consumo; esso costituisce parte
-integrante del contratto.
+Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4111; FF 2014 2855 2875).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 
 3
 
 221.214.1
-Art. 10
 
 Disposizioni di complemento e d’applicazione del CO
 
-Contratto di credito per il finanziamento dell’acquisto
-di beni o servizi
+j.
+
+la parte del reddito che risulta pignorabile in seguito all’esame della capacità
+creditizia (art. 28 cpv. 2 e 3); i dettagli possono essere annotati in un documento separato dal contratto di credito al consumo; esso costituisce parte integrante del contratto.
+
+Art. 10
+
+Contratto di credito per il finanziamento dell’acquisto di beni o
+servizi
 
 Il contratto di credito avente per oggetto il finanziamento dell’acquisto di beni o
 servizi deve inoltre contenere le seguenti indicazioni:
@@ -288,8 +302,7 @@ g.
 
 una tabella, allestita secondo principi riconosciuti, da cui risulti l’importo
 che l’assuntore del leasing deve pagare, oltre alle rate già versate, in caso di
-scioglimento anticipato del contratto, e il valore residuo dell’oggetto del
-leasing al momento dello scioglimento;
+scioglimento anticipato del contratto, e il valore residuo dell’oggetto del leasing al momento dello scioglimento;
 
 h.
 
@@ -389,18 +402,18 @@ Art. 16
 
 Diritto di revoca
 
-1 Il consumatore può revocare entro sette giorni per scritto la proposta di conclusio-
+1 Il consumatore può revocare entro 14 giorni per scritto la proposta di conclusione
 
-ne del contratto o la dichiarazione di accettazione. Non vi è diritto di revoca nel caso
+del contratto o la dichiarazione di accettazione.7 Non vi è diritto di revoca nel caso
 di cui all’articolo 12 capoverso 4.
 2 Il termine di revoca decorre dal momento in cui il consumatore riceve un esempla-
 
 re del contratto giusta l’articolo 9 capoverso 1, 11 capoverso 1 o 12 capoverso 1. Il
-termine è osservato se la dichiarazione di revoca è consegnata alla posta entro il
-settimo giorno.
+termine è osservato se il consumatore consegna la dichiarazione di revoca al creditore o alla posta entro l’ultimo giorno del termine.8
 3 Qualora il credito sia stato versato prima della revoca del contratto, si applica
 l’articolo 15 capoversi 2 e 3. In caso di acquisto a rate, di fornitura di un servizio a
-credito o di contratto di leasing è applicabile l’articolo 40f del Codice delle obbligazioni3.
+credito o di contratto di leasing si applica l’articolo 40f del Codice delle obbligazioni9.10 In caso di uso abusivo della cosa durante il termine di revoca, il consumatore
+deve un’indennità adeguata calcolata in base alla perdita di valore della cosa.11
 
 Sezione 4: Diritti e obblighi delle parti
 Art. 17
@@ -417,33 +430,43 @@ spese corrispondenti alla durata del credito rimasta inutilizzata.
 
 fine di un trimestre del contratto. Il diritto all’indennità spettante al fornitore del
 leasing si determina in base alla tabella prevista dall’articolo 11 capoverso 2 lettera g.
+
+7
+8
+9
+10
+11
+
+6
+
+Nuovo testo giusta il n. II della LF del 19 giu. 2015 (Revisione del diritto di revoca), in
+vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+Nuovo testo del per. giusta il n. II della LF del 19 giu. 2015 (Revisione del diritto di
+revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+RS 220
+Nuovo testo del per. giusta il n. II della LF del 19 giu. 2015 (Revisione del diritto di
+revoca), in vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+Per. introdotto dal n. II della LF del 19 giu. 2015 (Revisione del diritto di revoca), in
+vigore dal 1° gen. 2016 (RU 2015 4107; FF 2014 863 2677).
+
+Credito al consumo. LF
+
 Art. 18
+
+221.214.1
 
 Mora
 
 1 Il creditore può recedere dal contratto se risultano impagate rate ammontanti ad
 
 almeno il 10 per cento dell’importo netto del credito o del prezzo in contanti.
-2 Il
+2 Il fornitore del leasing può recedere dal contratto se risultano impagate rate am-
 
-fornitore del leasing può recedere dal contratto se risultano impagate rate
-ammontanti a oltre tre pagamenti mensili.
-
+montanti a oltre tre pagamenti mensili.
 3 L’interesse di mora non può superare l’interesse convenuto per il credito al consu-
 
 mo o per il contratto di leasing (art. 9 cpv. 2 lett. b).
-
-3
-
-6
-
-RS 220
-
-Credito al consumo. LF
-
 Art. 19
-
-221.214.1
 
 Eccezioni del consumatore
 
@@ -497,19 +520,19 @@ l’ammontare del negozio in questione supera i 500 franchi.
 
 capoverso 1 lettera e.
 
+7
+
+221.214.1
+
+Disposizioni di complemento e d’applicazione del CO
+
 Sezione 5: Capacità creditizia
 Art. 22
 
 Principio
 
 L’esame della capacità creditizia ha lo scopo di impedire un eccessivo indebitamento del consumatore in seguito a un contratto di credito al consumo.
-
-7
-
-221.214.1
 Art. 23
-
-Disposizioni di complemento e d’applicazione del CO
 
 Centrale d’informazione per il credito al consumo
 
@@ -519,7 +542,7 @@ creditori istituiscono una Centrale d’informazione per il credito al consumo
 (Centrale d’informazione). Questa istituzione comune elabora i dati che le pervengono nell’ambito degli articoli 25–27.
 2 Gli statuti della Centrale d’informazione devono essere approvati dal dipartimento
 
-competente4. Essi disciplinano in particolare:
+competente12. Essi disciplinano in particolare:
 a.
 
 la responsabilità in materia di trattamento dei dati;
@@ -542,7 +565,7 @@ la sicurezza dei dati.
 
 3 La Centrale d’informazione è un organo federale ai sensi dell’articolo 3 lettera h
 
-della legge federale del 19 giugno 19925 sulla protezione dei dati. Il Consiglio
+della legge federale del 19 giugno 199213 sulla protezione dei dati. Il Consiglio
 federale emana le disposizioni d’esecuzione.
 4 Fatte salve le competenze previste dalla legge del 19 giugno 1992 sulla protezione
 
@@ -569,16 +592,8 @@ Obbligo di notifica
 1 Il creditore deve notificare alla Centrale d’informazione i crediti al consumo da lui
 
 concessi.
-2 Deve inoltre notificare alla Centrale d’informazione i versamenti di rate scaduti se
-
-ammontano almeno al 10 per cento dell’importo netto del credito o del prezzo in
-contanti (art. 18 cpv. 1).
-3 La Centrale d’informazione definisce negli statuti o in un regolamento fondato
-
-sugli stessi i dettagli concernenti contenuto, forma e momento della notifica.
-
-4
-5
+12
+13
 
 8
 
@@ -587,9 +602,16 @@ RS 235.1
 
 Credito al consumo. LF
 
-Art. 26
-
 221.214.1
+
+2 Deve inoltre notificare alla Centrale d’informazione i versamenti di rate scaduti se
+
+ammontano almeno al 10 per cento dell’importo netto del credito o del prezzo in
+contanti (art. 18 cpv. 1).
+3 La Centrale d’informazione definisce negli statuti o in un regolamento fondato
+
+sugli stessi i dettagli concernenti contenuto, forma e momento della notifica.
+Art. 26
 
 Obbligo di notifica per i contratti di leasing
 
@@ -607,14 +629,12 @@ c.
 
 l’ammontare delle rate mensili.
 
-2 Deve
+2 Deve inoltre notificare alla Centrale d’informazione i versamenti scaduti, se am-
 
-inoltre notificare alla Centrale d’informazione i versamenti scaduti, se
-ammontano almeno a tre rate del leasing.
+montano almeno a tre rate del leasing.
 Art. 27
 
-Obbligo di notifica per i conti connessi a carte di credito
-o carte-cliente
+Obbligo di notifica per i conti connessi a carte di credito o cartecliente
 
 1 Se il consumatore fa uso dell’opzione di credito tre volte di seguito, il creditore
 deve notificare l’importo scoperto alla Centrale d’informazione. Non vi è obbligo di
@@ -632,7 +652,7 @@ Esame della capacità creditizia
 la capacità creditizia del consumatore.
 2 Il consumatore è ritenuto capace di credito quando è in grado di rimborsare il
 
-credito al consumo senza gravare la parte impignorabile del reddito secondo l’articolo 93 capoverso 1 della legge federale dell’11 aprile 18896 sulla esecuzione e sul
+credito al consumo senza gravare la parte impignorabile del reddito secondo l’articolo 93 capoverso 1 della legge federale dell’11 aprile 188914 sulla esecuzione e sul
 fallimento.
 3 La parte pignorabile del reddito è determinata in base alle direttive sul calcolo del
 
@@ -653,16 +673,7 @@ degli obblighi notificati presso la Centrale d’informazione.
 4 Nella valutazione della capacità creditizia occorre presupporre un ammortamento
 
 del credito al consumo entro 36 mesi, anche qualora per contratto sia stata stipulata
-una durata maggiore. Ciò vale anche per crediti al consumo precedenti, nella misura
-in cui non siano ancora stati rimborsati.
-Art. 29
-
-Esame della capacità creditizia dell’assuntore del leasing
-
-1 Il fornitore del leasing deve esaminare la capacità creditizia dell’assuntore del
-
-leasing prima della conclusione del contratto.
-6
+14
 
 RS 281.1
 
@@ -672,6 +683,15 @@ RS 281.1
 
 Disposizioni di complemento e d’applicazione del CO
 
+una durata maggiore. Ciò vale anche per crediti al consumo precedenti, nella misura
+in cui non siano ancora stati rimborsati.
+Art. 29
+
+Esame della capacità creditizia dell’assuntore del leasing
+
+1 Il fornitore del leasing deve esaminare la capacità creditizia dell’assuntore del
+
+leasing prima della conclusione del contratto.
 2 La capacità creditizia è data quando l’assuntore del leasing può pagare le rate senza
 
 gravare la parte impignorabile del reddito ai sensi dell’articolo 28 capoversi 2 e 3 o
@@ -698,31 +718,44 @@ Art. 31
 
 Rilievo delle indicazioni fornite dal consumatore
 
-1 Il
+1 Il creditore può fare affidamento sulle indicazioni fornite dal consumatore in meri-
 
-creditore può fare affidamento sulle indicazioni fornite dal consumatore in
-merito alla situazione finanziaria (art. 28 cpv. 2 e 3) o alla situazione economica
-(art. 29 cpv. 2 e 30 cpv. 1).
-
+to alla situazione finanziaria (art. 28 cpv. 2 e 3) o alla situazione economica (art. 29
+cpv. 2 e 30 cpv. 1). Può chiedere al consumatore l’estratto del registro delle esecuzioni e un’attestazione del salario o, se questi non esercita un’attività dipendente,
+altri documenti che ne indichino il reddito.15
 2 Sono fatte salve le indicazioni manifestamente inesatte o in contraddizione con i
 
 dati di cui dispone la Centrale d’informazione.
 3 In caso di dubbio sull’esattezza delle indicazioni fornite dal consumatore, il credi-
 
-tore deve verificarle sulla base di pertinenti documenti ufficiali o privati, quali
-l’estratto del registro delle esecuzioni o un certificato di salario.
-Art. 32
+tore le verifica sulla base di pertinenti documenti ufficiali o privati. Non può limitare
+la verifica ai documenti indicati nel capoverso 1.16
+
+15
+16
+
+10
+
+Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4111; FF 2014 2855 2875).
+Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4111; FF 2014 2855 2875).
+
+Credito al consumo. LF
+
+Art. 3217
+
+221.214.1
 
 Sanzioni
 
-1 Il creditore che violi in modo grave le disposizioni degli articoli 28, 29 o 30 perde
+1 Il creditore che violi in modo grave l’articolo 28, 29, 30 o 31 perde l’importo del
 
-l’importo del credito concesso, compresi gli interessi e le spese. Il consumatore può
-esigere la restituzione delle prestazioni già fornite, secondo le norme sull’indebito
-arricchimento.
-2 Il creditore che violi gli articoli 25, 26 o 27 capoverso 1 o, in modo lieve, gli
+credito concesso, compresi gli interessi e le spese. Il consumatore può esigere la
+restituzione delle prestazioni già fornite, secondo le norme sull’indebito arricchimento.
+2 Il creditore che violi l’articolo 25, 26 o 27 capoverso 1 o, in modo lieve, l’arti-
 
-articoli 28, 29 o 30 perde unicamente gli interessi e le spese.
+colo 28, 29, 30 o 31 perde unicamente gli interessi e le spese.
 
 Sezione 6: Calcolo del tasso annuo effettivo
 Art. 33
@@ -732,12 +765,6 @@ Termine e metodo di calcolo
 1 Il tasso annuo effettivo è calcolato al momento della conclusione del contratto di
 
 credito al consumo secondo la formula matematica prevista nell’allegato 1.
-10
-
-Credito al consumo. LF
-
-221.214.1
-
 2 Il calcolo si basa sull’ipotesi che il contratto di credito rimanga in vigore per il
 
 periodo di tempo convenuto e che il creditore e il consumatore soddisfino gli obblighi nei termini convenuti.
@@ -777,7 +804,18 @@ distinti dal contratto di credito.
 
 3 Le spese di trasferimento di fondi, come pure le spese per la gestione di un conto
 
-destinato a ricevere gli importi addebitati a titolo di rimborso del credito, del pagamento degli interessi e delle altre spese sono considerate soltanto nel caso in cui il
+destinato a ricevere gli importi addebitati a titolo di rimborso del credito, del paga17
+
+Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4111; FF 2014 2855 2875).
+
+11
+
+221.214.1
+
+Disposizioni di complemento e d’applicazione del CO
+
+mento degli interessi e delle altre spese sono considerate soltanto nel caso in cui il
 consumatore non disponga di una adeguata libertà di scelta in materia e tali spese
 siano anormalmente elevate. Sono tuttavia incluse nel calcolo le spese di riscossione
 di tali rimborsi o di tali pagamenti, indipendentemente dal fatto che siano riscosse in
@@ -794,12 +832,6 @@ assicurano il rimborso al creditore, in caso di morte, invalidità, infermità o
 disoccupazione del consumatore, di una somma pari o inferiore all’importo
 totale del credito, compresi gli interessi e le altre spese.
 
-11
-
-221.214.1
-
-Disposizioni di complemento e d’applicazione del CO
-
 Sezione 7: Mediazione di crediti
 Art. 35
 1 Il consumatore non deve indennità alcuna all’intermediario che gli procura un
@@ -812,8 +844,42 @@ a carico del consumatore.
 
 Sezione 8: Pubblicità
 Art. 36
+
+Principio18
+
 La pubblicità per crediti al consumo è retta dalla legge federale del 19 dicembre
-19867 contro la concorrenza sleale.
+198619 contro la concorrenza sleale.
+Art. 36a20
+
+Pubblicità aggressiva
+
+1 La pubblicità per i crediti al consumo non deve essere aggressiva.
+2 I creditori definiscono in modo adeguato in una convenzione di diritto privato quale pubblicità è considerata aggressiva.
+3 Se la convenzione non è conclusa entro congruo termine o se la reputa insufficien-
+
+te, il Consiglio federale disciplina quale pubblicità è considerata aggressiva.
+
+18
+19
+20
+
+12
+
+Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111;
+FF 2014 2855 2875).
+RS 241
+Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111;
+FF 2014 2855 2875).
+
+Credito al consumo. LF
+
+Art. 36b21
+
+221.214.1
+
+Disposizione penale
+
+È punito con la multa fino a 100 000 franchi chiunque intenzionalmente contravviene al divieto di pubblicità aggressiva.
 
 Sezione 9: Diritto imperativo
 Art. 37
@@ -838,23 +904,13 @@ rilascio dell’autorizzazione. Qualora il creditore o l’intermediario non abb
 Svizzera, l’autorizzazione è rilasciata dal Cantone sul territorio del quale il creditore
 o l’intermediario intende esercitare principalmente la sua attività. L’autorizzazione
 rilasciata da un Cantone vale per tutta la Svizzera.
-
-7
-
-12
-
-RS 241
-
-Credito al consumo. LF
-
-221.214.1
-
 3 Nessuna autorizzazione secondo il capoverso 2 è necessaria qualora il creditore o
 
 l’intermediario:
 a.
 
-sia soggetto alla legge federale dell’8 novembre 19348 sulle banche e le casse di risparmio;
+sia soggetto alla legge federale dell’8 novembre 193422 sulle banche e le
+casse di risparmio;
 
 b.
 
@@ -866,9 +922,23 @@ Condizioni di rilascio dell’autorizzazione
 
 1 L’autorizzazione è rilasciata se il richiedente:
 
-a.
+a.23 è affidabile e la sua situazione economica è sana;
 
-è affidabile e la sua situazione economica è sana;
+21
+22
+23
+
+Introdotto dal n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 4111;
+FF 2014 2855 2875).
+RS 952.0
+Nuovo testo giusta il n. I della LF del 20 mar. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4111; FF 2014 2855 2875).
+
+13
+
+221.214.1
+
+Disposizioni di complemento e d’applicazione del CO
 
 b.
 
@@ -899,21 +969,18 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:9 1° gen. 2003
+Data dell’entrata in vigore:24 1° gen. 2003
 Art. 39 e 40: 1° gen. 2004
 
-8
-9
+24
 
-RS 952.0
+14
+
 DTF del 6 nov. 2002
 
-13
+Credito al consumo. LF
 
 221.214.1
-
-Disposizioni di complemento e d’applicazione del CO
-
 Allegato 1
 (art. 33)
 
@@ -938,7 +1005,7 @@ importo del rimborso o del pagamento di spese numero K’
 
 Σ
 
-sommatoria,
+sommatoria
 
 m
 
@@ -961,33 +1028,29 @@ numero 1 e le date dei rimborsi o pagamenti di spese da l a m’
 i
 
 tasso effettivo che può essere calcolato (algebricamente, oppure con successive approssimazioni, oppure con un programma di calcolatore)
-quando gli altri termini dell’equazione sono noti nel contratto o altrimenti
-
-14
-
-Credito al consumo. LF
-
-221.214.1
-Allegato 2
-(art. 41)
-
-Abrogazione e modifica del diritto vigente
-I
-La legge federale dell’8 ottobre 199310 sul credito al consumo è abrogata.
-II
-Le leggi federali seguenti sono modificate come segue:
-...11
-
-10
-11
-
-[RU 1994 367]
-Le mod. possono essere consultate alla RU 2002 3846.
+quando gli altri termini dell’equazione sono noti nel contratto o altrimen
+ti
 
 15
 
 221.214.1
 
+Disposizioni di complemento e d’applicazione del CO
+
+Allegato 2
+(art. 41)
+
+Abrogazione e modifica del diritto vigente
+I
+La legge federale dell’8 ottobre 199325 sul credito al consumo è abrogata.
+II
+Le leggi federali seguenti sono modificate come segue:
+…26
+
+25
+26
+
 16
 
-Disposizioni di complemento e d’applicazione del CO
+[RU 1994 367]
+Le mod. possono essere consultate alla RU 2002 3846.
