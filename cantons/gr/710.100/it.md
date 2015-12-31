@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "it"
-version: "2015-12-31"
-source: "https://www.lexfind.ch/tolv/43719/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/43721/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla gestione finanziaria del Cantone dei Grigioni
 (LGF)
-del 19 ottobre 2011 (stato 31 dicembre 2015)
+del 19 ottobre 2011 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
@@ -34,8 +34,8 @@ per analogia, per quanto non vi siano disposizioni speciali.
 Per i comuni politici la legge vale per quanto non valgano disposizioni cantonali
 divergenti o per quanto la legge non disciplini esplicitamente fattispecie cantonali.
 4
-Per le organizzazioni regionali e le corporazione di comuni, nonché per i comuni
-patriziali la legge vale per analogia, per quanto non vi siano disposizioni speciali.
+Per le regioni e le corporazioni di comuni, nonché per i comuni patriziali la legge
+vale per analogia, per quanto non vi siano disposizioni speciali. *
 Art. 2
 Beni patrimoniali e amministrativi
 1
@@ -66,8 +66,7 @@ Entrate, uscite e investimenti
 1
 Le entrate sono pagamenti di terzi che incrementano i beni patrimoniali o che vengono prestati per il finanziamento dei beni amministrativi.
 2
-Le uscite sono pagamenti a terzi che riducono i beni patrimoniali o prestazioni che
-vincolano i beni patrimoniali per l'adempimento di compiti pubblici.
+Un'uscita è un vincolo di beni patrimoniali per l'adempimento di compiti pubblici. *
 3
 Un investimento è una pratica finanziaria con la quale viene creato un valore libe ramente realizzabile.
 Art. 4
@@ -277,14 +276,13 @@ per le uscite supplementari fino a 50 000 franchi oppure, se superano tale impor
 710.100
 b)
 c)
-d)
 
 per le uscite supplementari annue fino al 20 per cento di un credito d'impegno;
 per le uscite supplementari, per quanto esse vengano compensate nello stesso
 anno d'esercizio con entrate supplementari o minori spese riferite allo stesso
 oggetto;
-per trasferimenti di crediti all'interno dei crediti di sviluppo delle singole categorie di strade.
-
+d) * per trasferimenti di crediti all'interno dei crediti di sviluppo delle singole categorie di strade nonché tra voci di sussidio identiche del conto economico e del
+conto degli investimenti.
 Art. 22
 Finanziamenti speciali
 1
@@ -319,15 +317,15 @@ Art. 25
 Principi
 1
 La presentazione dei conti si orienta ai principi dell'espressione al lordo, della limi tazione del periodo, della continuità, dell'essenzialità, della chiarezza, dell'affidabili tà, della possibilità di confronto e della costanza.
-2
-Tutti gli averi e gli impegni vanno registrati correntemente secondo il principio della scadenza.
+
 6
 
 710.100
+2
+
+Tutti gli averi e gli impegni vanno registrati correntemente secondo il principio della scadenza.
 3
-
 …*
-
 Art. 26
 Valutazione dei beni patrimoniali e del capitale di terzi
 1
@@ -517,7 +515,7 @@ Forma giuridica della concessione di sussidi
 Per quanto beneficiari e ammontare dei sussidi non siano prescritti dalla legge, i
 sussidi vengono in linea di massima accordati mediante decisione dell'autorità competente.
 2
-Per quanto opportuno, i sussidi possono essere accordati anche mediante un contratto di diritto pubblico e vincolati a un mandato di prestazioni. Simili contratti de vono contenere una clausola di disdetta.
+Per quanto opportuno, i sussidi possono essere accordati anche mediante un contratto di diritto pubblico e vincolati a un mandato di prestazioni. Simili contratti de vono contenere una clausola di disdetta oppure essere a tempo determinato. *
 Art. 41
 Riduzioni lineari di sussidi
 1
@@ -607,12 +605,11 @@ di prescrizione legali più lunghi.
 Art. 47
 Garanzia e pagamento
 1
-I sussidi possono essere garantiti soltanto nel quadro del preventivo. Al riguardo
-occorre tenere conto dell'urgenza e dell'importanza dei progetti.
+I sussidi possono essere garantiti soltanto se il loro versamento è assicurato nel
+quadro del preventivo e del piano finanziario. Al riguardo occorre tenere conto
+dell'urgenza e dell'importanza dei progetti. *
 2
-Se in base a legge o ordinanza la competenza per la concessione di sussidi spetta
-esplicitamente al Governo, esso può delegare questa competenza ai dipartimenti o ai
-servizi soltanto per sussidi esigui.
+…*
 3
 Il Governo stabilisce l'ammontare minimo dei sussidi per beneficiario e settore e
 fissa le ulteriori modalità d'esecuzione.
@@ -665,6 +662,22 @@ Art. 53a *
 Rinuncia al principio della limitazione d'imposta
 1
 Lo scioglimento della limitazione contabile attiva dovuta al principio della limita zione d'imposta viene addebitato direttamente al capitale proprio nell'anno dell'entrata in vigore dell'abrogazione dell'articolo 25 capoverso 3.
+Art. 53b *
+Scioglimento di accantonamenti per sussidi
+1
+Lo scioglimento degli accantonamenti avvenuti a seguito di garanzie di sussidio
+viene accreditato direttamente al capitale proprio al momento dell'entrata in vigore
+della revisione parziale dell'articolo 47 capoverso 1.
+
+1)
+2)
+
+Le modifiche del diritto previgente non vengono indicate.
+L'appendice non è contenuta nella CSC, vedi FUC 2011, 3705 segg.
+
+13
+
+710.100
 Art. 54
 Termine transitorio per i comuni
 1
@@ -675,15 +688,6 @@ agosto 2007.
 Il trasferimento di voci di bilancio e la nuova valutazione del bilancio vengono effettuati per il rispettivo momento dell'adeguamento.
 3
 Nel corso di un progetto di aggregazione il Governo può prolungare il termine transitorio di un anno.
-1)
-2)
-
-Le modifiche del diritto previgente non vengono indicate.
-L'appendice non è contenuta nella CSC, vedi FUC 2011, 3705 segg.
-
-13
-
-710.100
 Art. 55
 Termine transitorio per il Cantone
 1
@@ -712,6 +716,13 @@ Decisione
 19.10.2011
 04.12.2012
 04.12.2012
+13.01.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 15.12.2015
 15.12.2015
 
@@ -719,24 +730,52 @@ Entrata in vigore
 01.12.2012
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
 
 Elemento
 atto normativo
 Art. 38 cpv. 1
 Art. 38 cpv. 2
+Art. 1 cpv. 4
+Art. 3 cpv. 2
+Art. 21 cpv. 1, d)
 Art. 25 cpv. 3
+Art. 40 cpv. 2
+Art. 47 cpv. 1
+Art. 47 cpv. 2
 Art. 53a
+Art. 53b
 
 Cambiamento
 prima versione
 modifica
 modifica
+modifica
+modifica
+modifica
 abrogazione
+modifica
+modifica
+abrogazione
+introduzione
 introduzione
 
 Rimando AGS
+2015-005
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
 2015-049
 2015-049
 
@@ -747,34 +786,69 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 4
+Art. 3 cpv. 2
+Art. 21 cpv. 1, d)
 Art. 25 cpv. 3
 Art. 38 cpv. 1
 Art. 38 cpv. 2
+Art. 40 cpv. 2
+Art. 47 cpv. 1
+Art. 47 cpv. 2
 Art. 53a
+Art. 53b
 
 16
 
 Decisione
 19.10.2011
+13.01.2015
+15.12.2015
+15.12.2015
 15.12.2015
 04.12.2012
 04.12.2012
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 15.12.2015
 
 Entrata in vigore
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
 01.01.2013
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 31.12.2015
+01.01.2016
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
 abrogazione
 modifica
 modifica
+modifica
+modifica
+abrogazione
+introduzione
 introduzione
 
 Rimando AGS
+2015-005
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
 2015-049
 2015-049
