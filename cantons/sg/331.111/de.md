@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/72404/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/72410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über die
 Krankenversicherung
-vom 12. Dezember 1995 (Stand 1. Januar 2015)
+vom 12. Dezember 1995 (Stand 1. Januar 2016)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -243,8 +243,8 @@ Art. 12*
 
 Massgebendes Einkommen
 a) Grundlagen
-1. Personen mit zivilrechtlichem Wohnsitz im Kanton
-aa) Grundsatz
+1. ordentlich besteuerte Personen
+aa) Grundsatz*
 
 Grundlage für die Berechnung des massgebenden Einkommens bildet das nach
 kantonalem Steuerrecht12 ermittelte Reineinkommen der Steuerperiode des vorletzten Jahres vor dem Bezugsjahr für:*
@@ -347,7 +347,7 @@ als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet. 
 
 Art. 12bis*
 
-2. quellenbesteuerte Personen mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt im Kanton
+2. quellenbesteuerte Personen*
 
 Als massgebendes Einkommen gilt das der Quellensteuer zugrunde liegende definitive Brutto-Einkommen des vorletzten Jahres.
 1
@@ -364,28 +364,23 @@ Das Brutto-Einkommen wird zu 75 Prozent angerechnet.
 Die Steuerbehörde stellt die für die Berechnung der Anspruchsberechtigung notwendigen Steuerdaten zur Verfügung.
 4
 
+Das für Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der
+Europäischen Union ermittelte Einkommen wird in die Kaufkraft des Wohnlandes
+umgerechnet. Massgebend ist der Index nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien für den Anspruch auf Prämienverbilligung in der Europäischen
+Union, in Island und in Norwegen18.*
+5
+
 Art. 12ter*
 
-3. Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat
-der Europäischen Union*
-
-Als massgebendes Einkommen gilt das der Quellensteuer zu Grunde liegende
-letzte definitive Brutto-Einkommen der in der Schweiz obligatorisch versicherten
-Familienangehörigen mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der
-Europäischen Union.*
-1
-
-Das der Quellensteuer zu Grunde liegende letzte definitive Brutto-Einkommen
-wird zu 75 Prozent angerechnet.
-2
+18
 
 6
 
-331.111
-Das ermittelte Einkommen wird in die Kaufkraft des Wohnlandes umgerechnet.
-Massgebend ist der vom Bundesamt für Sozialversicherung veröffentlichte Index. 18
-3
+…*
 
+SR 832.112.51.
+
+331.111
 Art. 12quater* 4. Abweichung des massgebenden Einkommens von der wirtschaftlichen Leistungsfähigkeit
 Auf die wirtschaftliche Leistungsfähigkeit anstelle des ermittelten Einkommens
 wird nach Art. 11 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über
@@ -412,7 +407,7 @@ Art. 14*
 c) Kinderabzug
 
 Für jedes in der Schweiz wohnhafte Kind, für das eine Familienzulage nach dem
-Bundesgesetz über die Familienzulagen vom 24. März 2006 20 oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 195221 bezogen
+Bundesgesetz über die Familienzulagen vom 24. März 2006 20 oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 1952 21 bezogen
 wird, vermindert sich das massgebende Einkommen um Fr. 7000.–.*
 1
 
@@ -428,20 +423,6 @@ sind auf dem Anmeldeformular jenes Elternteils aufzuführen, der die Familienzul
 
 …*
 
-18
-19
-20
-21
-
-Das Eidgenössische Departement des Innern bestimmt jährlich den Umrechnungsfaktor je
-Mitgliedstaat der Europäischen Union gestützt auf die entsprechenden Statistiken von internationalen Organisationen.
-sGS 331.11.
-SR 836.2.
-SR 836.1.
-
-7
-
-331.111
 Für jedes in der Schweiz obligatorisch krankenversicherte nicht schulpflichtige
 oder in schulischer oder beruflicher Ausbildung stehende Kind bis zum vollendeten 25. Altersjahr einer Grenzgängerin oder eines Grenzgängers mit zivilrechtli chem Wohnsitz in einem Mitgliedstaat der Europäischen Union, für das in der
 Schweiz oder in einem Mitgliedstaat der Europäischen Union Familienzulagen bezogen werden, vermindert sich das massgebende Einkommen um Fr. 7000.–. *
@@ -449,8 +430,19 @@ Schweiz oder in einem Mitgliedstaat der Europäischen Union Familienzulagen bezo
 
 Art. 15*
 
+19
+20
+21
+
 …
 
+sGS 331.11.
+SR 836.2.
+SR 836.1.
+
+7
+
+331.111
 Art. 16*
 
 …
@@ -493,6 +485,14 @@ Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom
 d) den Selbstbehalt für die Krankenpflege-Grundversicherung.
 1
 
+Art. 20
+
+Mindestbetrag der Prämienverbilligung
+
+Eine Prämienverbilligung von weniger als Fr. 100.– je Person und Jahr wird nicht
+ausgerichtet.*
+1
+
 22
 23
 24
@@ -506,14 +506,6 @@ SR 142.31.
 SR 832.10.
 
 331.111
-Art. 20
-
-Mindestbetrag der Prämienverbilligung
-
-Eine Prämienverbilligung von weniger als Fr. 100.– je Person und Jahr wird nicht
-ausgerichtet.*
-1
-
 Art. 21*
 
 Aufteilung der Prämienverbilligung
@@ -539,9 +531,10 @@ Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlic
 Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis 31. Januar ein vorausgefülltes Anmeldeformular zu.*
 1
 
-Kein Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen
-Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des
-Steuergesetzes vom 9. April 199826 nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.*
+Kein vorausgefülltes Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen
+Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach
+Art. 177 des Steuergesetzes vom 9. April 199826 nach Ermessen veranlagt werden
+sowie Personen mit Einkommen und Vermögen Null.*
 2
 
 Personen, die kein vorausgefülltes Anmeldeformular erhalten haben, können ein
@@ -566,17 +559,17 @@ Personen nach Art. 9 Abs. 3 und Art. 9a Abs. 2 dieses Erlasses reichen das Anmel
 
 …*
 
+Art. 24*
+
 26
+
+…
 
 sGS 811.1.
 
 9
 
 331.111
-Art. 24*
-
-…
-
 Art. 24bis*
 
 Anrechenbarkeit der Ersatzleistungen an die Prämienverbilligung
@@ -666,7 +659,7 @@ Art. 32*
 
 Abrechnung der Prämienverbilligung
 
-Der Versicherer unterbreitet der Sozialversicherungsanstalt bis 31. Januar des Folgejahres die Abrechnung über die im laufenden Jahr ausbezahlte Prämienverbilligung.*
+Der Versicherer unterbreitet der Sozialversicherungsanstalt bis 31. Januar des Fol gejahres die Abrechnung über die im laufenden Jahr ausbezahlte Prämienverbilligung.*
 1
 
 Art. 32bis*
@@ -683,7 +676,7 @@ Art. 32ter*
 Meldungen der Versicherer an die Sozialversicherungsanstalt
 
 Die Versicherer melden der Sozialversicherungsanstalt:
-a) ob sie die Meldungen nach Art. 32bis dieses Erlasses den ver sicherten Personen zuordnen können innert 10 Tagen;
+a) ob sie die Meldungen nach Art. 32bis dieses Erlasses den versicherten Perso nen zuordnen können innert 10 Tagen;
 b) wesentliche Änderungen im Verhältnis zu den versicherten Personen nach
 Art. 106 c Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni
 199528 innert 10 Tagen;
@@ -943,6 +936,7 @@ Art. 10bis
 Art. 11
 Art. 11, Abs. 1
 Art. 12
+Art. 12
 Art. 12, Abs. 1
 Art. 12, Abs. 2, 1.
 Art. 12, Abs. 2, 5ter
@@ -951,8 +945,6 @@ Art. 12, Abs. 2, 5quinquies.
 Art. 12, Abs. 4
 Art. 12, Abs. 5
 Art. 12a
-Art. 12a
-Art. 12a, Abs. 2
 
 16
 
@@ -967,35 +959,31 @@ eingefügt
 geändert
 geändert
 geändert
-Artikeltitel
+Artikeltitel geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-aufgehoben
 eingefügt
 geändert
-Artikeltitel
+Artikeltitel geändert
 geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 aufgehoben
 geändert
-eingefügt
-Artikeltitel
 geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
+geändert
+eingefügt
 
 nGS-Fundstelle
 31–8
@@ -1070,15 +1058,7 @@ keine Angabe
 43–10
 2014-014
 46-6
-2014-014
-2014-027
-2014-014
-2014-015
-2014-015
-2014-014
-2014-014
-43-10
-2014-014
+2015-083
 
 02.07.2013
 16.12.2014
@@ -1087,15 +1067,7 @@ keine Angabe
 11.12.2007
 02.07.2013
 07.12.2010
-02.07.2013
-10.12.2013
-02.07.2013
-01.10.2013
-01.10.2013
-02.07.2013
-02.07.2013
-11.12.2007
-02.07.2013
+11.08.2015
 
 01.01.2014
 01.01.2015
@@ -1104,6 +1076,26 @@ keine Angabe
 keine Angabe
 01.01.2014
 keine Angabe
+01.01.2016
+
+2014-014
+2014-027
+2014-014
+2014-015
+2014-015
+2014-014
+2014-014
+43-10
+
+02.07.2013
+10.12.2013
+02.07.2013
+01.10.2013
+01.10.2013
+02.07.2013
+02.07.2013
+11.12.2007
+
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1112,23 +1104,21 @@ keine Angabe
 01.01.2014
 01.01.2014
 keine Angabe
-01.01.2014
-
-2014-014
-
-02.07.2013
-
-01.01.2014
 
 331.111
 Bestimmung
+Art. 12a
+Art. 12a, Abs. 2
 Art. 12b
 Art. 12c
 Art. 12c, Abs. 1
 Art. 12c, Abs. 2
 Art. 12c, Abs. 2
 Art. 12bis
+Art. 12bis
 Art. 12bis, Abs. 2
+Art. 12bis, Abs. 5
+Art. 12ter
 Art. 12ter
 Art. 12ter
 Art. 12ter, Abs. 1
@@ -1157,30 +1147,28 @@ Art. 20, Abs. 1
 Art. 21
 Art. 21, Abs. 2
 Art. 21, Abs. 3
-Art. 22
-Art. 22
-Art. 22, Abs. 1
-Art. 22, Abs. 1
-Art. 22, Abs. 2
-Art. 22, Abs. 2
 
 Änderungstyp
+Artikeltitel geändert
+aufgehoben
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Artikeltitel
-geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -1201,47 +1189,57 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-Artikeltitel
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2014-014
+
+Erlassdatum Vollzugsbeginn
+02.07.2013
+01.01.2014
+
+2014-014
 2014-014
 2014-014
 2014-027
 2014-027
 2015-033
 40-9
-2014-014
-37-8
-2014-014
+2015-083
 
-Erlassdatum
+02.07.2013
 02.07.2013
 02.07.2013
 10.12.2013
 10.12.2013
 16.12.2014
 06.12.2004
-02.07.2013
-04.12.2001
-02.07.2013
+11.08.2015
 
-Vollzugsbeginn
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2015
 keine Angabe
+01.01.2016
+
+2014-014
+2015-083
+37-8
+2014-014
+
+02.07.2013
+11.08.2015
+04.12.2001
+02.07.2013
+
 01.01.2014
+01.01.2016
 keine Angabe
 01.01.2014
 
+2015-083
 2014-014
 43-10
 45–10
@@ -1268,9 +1266,8 @@ keine Angabe
 43-10
 2014-014
 2014-014
-41-9
-2015-033
 
+11.08.2015
 02.07.2013
 11.12.2007
 08.12.2009
@@ -1297,9 +1294,8 @@ keine Angabe
 11.12.2007
 02.07.2013
 02.07.2013
-13.12.2005
-16.12.2014
 
+01.01.2016
 01.01.2014
 keine Angabe
 keine Angabe
@@ -1326,28 +1322,18 @@ keine Angabe
 keine Angabe
 01.01.2014
 01.01.2014
-keine Angabe
-01.01.2015
-
-2014-014
-2015-033
-2014-014
-2015-033
-
-02.07.2013
-16.12.2014
-02.07.2013
-16.12.2014
-
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
 
 17
 
 331.111
 Bestimmung
+Art. 22
+Art. 22
+Art. 22, Abs. 1
+Art. 22, Abs. 1
+Art. 22, Abs. 2
+Art. 22, Abs. 2
+Art. 22, Abs. 2
 Art. 22, Abs. 3
 Art. 22, Abs. 4
 Art. 22, Abs. 4
@@ -1382,19 +1368,18 @@ Art. 32
 Art. 32, Abs. 1
 Art. 32bis
 Art. 32ter
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 37, Abs. 1
-Art. 38bis
-Art. 38ter
-Art. 38quater
 
 18
 
 Änderungstyp
 geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1419,8 +1404,7 @@ geändert
 aufgehoben
 geändert
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -1428,17 +1412,23 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
 eingefügt
 
 nGS-Fundstelle
+41-9
+2015-033
+
+Erlassdatum Vollzugsbeginn
+13.12.2005
+keine Angabe
+16.12.2014
+01.01.2015
+
+2014-014
+2015-033
+2014-014
+2015-033
+2015-083
 2015-033
 2014-014
 2015-033
@@ -1466,7 +1456,11 @@ nGS-Fundstelle
 43-10
 2014-014
 
-Erlassdatum
+02.07.2013
+16.12.2014
+02.07.2013
+16.12.2014
+11.08.2015
 16.12.2014
 02.07.2013
 16.12.2014
@@ -1494,7 +1488,11 @@ Erlassdatum
 11.12.2007
 02.07.2013
 
-Vollzugsbeginn
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2016
 01.01.2015
 01.01.2014
 01.01.2015
@@ -1530,6 +1528,47 @@ keine Angabe
 2014-014
 2014-014
 2014-014
+
+02.07.2013
+16.12.2014
+02.07.2013
+16.12.2014
+04.12.2001
+02.07.2013
+02.07.2013
+02.07.2013
+
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+keine Angabe
+01.01.2014
+01.01.2014
+01.01.2014
+
+331.111
+Bestimmung
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+Art. 37, Abs. 1
+Art. 38bis
+Art. 38ter
+Art. 38quater
+
+Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+
+nGS-Fundstelle
 47-91
 47-91
 37-8
@@ -1539,14 +1578,7 @@ keine Angabe
 47-9
 2015-033
 
-02.07.2013
-16.12.2014
-02.07.2013
-16.12.2014
-04.12.2001
-02.07.2013
-02.07.2013
-02.07.2013
+Erlassdatum
 03.07.2012
 03.07.2012
 04.12.2001
@@ -1556,14 +1588,7 @@ keine Angabe
 13.12.2011
 16.12.2014
 
-01.01.2014
-01.01.2015
-01.01.2014
-01.01.2015
-keine Angabe
-01.01.2014
-01.01.2014
-01.01.2014
+Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1573,7 +1598,70 @@ keine Angabe
 keine Angabe
 01.01.2015
 
-331.111
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+31–8
+37–8
+37–8
+37–8
+37-8
+37-8
+37-8
+37-8
+37-8
+37-8
+37-8
+37-8
+37-8
+37–8
+37-8
+37-8
+39–15
+39–80
+39–80
+40-9
+41-9
+41-9
+41-9
+42–11
+42-11
+43–10
+43–10
+43–10
+43–10
+43-10
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 12.12.1995
@@ -1606,31 +1694,9 @@ Erlassdatum
 11.12.2007
 11.12.2007
 11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-08.12.2009
-07.12.2010
-13.12.2011
-13.12.2011
-13.12.2011
-03.07.2012
-03.07.2012
 
 Vollzugsbeginn
 01.01.1996
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1692,6 +1758,45 @@ Art. 2
 Art. 4
 Art. 11
 Art. 12a
+
+19
+
+331.111
+Erlassdatum
+11.12.2007
+11.12.2007
+11.12.2007
+11.12.2007
+08.12.2009
+07.12.2010
+13.12.2011
+13.12.2011
+13.12.2011
+03.07.2012
+03.07.2012
+04.12.2012
+02.07.2013
+02.07.2013
+02.07.2013
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2014
+
+Bestimmung
 Art. 12quater
 Art. 21
 Art. 30bis
@@ -1703,109 +1808,6 @@ Art. 38bis
 Art. 38ter
 Art. 34
 Art. 35
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-nGS-Fundstelle
-31–8
-37–8
-37–8
-37–8
-37-8
-37-8
-37-8
-37-8
-37-8
-37-8
-37-8
-37-8
-37-8
-37–8
-37-8
-37-8
-39–15
-39–80
-39–80
-40-9
-41-9
-41-9
-41-9
-42–11
-42-11
-43–10
-43–10
-43–10
-43–10
-43-10
-43-10
-43-10
-43–10
-43-10
-45–10
-46-6
-47-9
-47-9
-47-9
-47-91
-47-91
-
-19
-
-331.111
-Erlassdatum
-04.12.2012
-02.07.2013
-02.07.2013
-02.07.2013
-
-Vollzugsbeginn
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2014
-
-Bestimmung
 Art. 14
 Art. 4, Abs. 2
 Art. 5bis, Abs. 1
@@ -1880,29 +1882,7 @@ Art. 12ter
 02.07.2013
 02.07.2013
 02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
-02.07.2013
 
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1916,32 +1896,30 @@ Art. 14, Abs. 2
 Art. 14, Abs. 3
 Art. 14, Abs. 4
 Art. 17
-Art. 17bis, Abs. 1
-Art. 17bis, Abs. 2
-Art. 20, Abs. 1
-Art. 21, Abs. 2
-Art. 21, Abs. 3
-Art. 22, Abs. 1
-Art. 22, Abs. 2
-Art. 22, Abs. 4
-Art. 23, Abs. 1
-Art. 23, Abs. 2
-Art. 23, Abs. 3
 
 20
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 geändert
-Artikeltitel
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
 aufgehoben
 geändert
 aufgehoben
 eingefügt
-Artikeltitel
-geändert
+Artikeltitel geändert
 geändert
 aufgehoben
 geändert
@@ -1949,45 +1927,32 @@ geändert
 eingefügt
 aufgehoben
 geändert
-Artikeltitel
-geändert
+Artikeltitel geändert
 aufgehoben
 eingefügt
 eingefügt
 geändert
-Artikeltitel
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
+Artikeltitel geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
 
 nGS-Fundstelle
+43-10
+43-10
+43–10
+43-10
+45–10
+46-6
+47-9
+47-9
+47-9
+47-91
+47-91
 48-12
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
-2014-014
 2014-014
 2014-014
 2014-014
@@ -2026,6 +1991,17 @@ Erlassdatum
 02.07.2013
 02.07.2013
 02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
+02.07.2013
 
 Vollzugsbeginn
 01.01.2014
@@ -2036,8 +2012,30 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 
 Bestimmung
+Art. 17bis, Abs. 1
+Art. 17bis, Abs. 2
+Art. 20, Abs. 1
+Art. 21, Abs. 2
+Art. 21, Abs. 3
+Art. 22, Abs. 1
+Art. 22, Abs. 2
+Art. 22, Abs. 4
+Art. 23, Abs. 1
+Art. 23, Abs. 2
+Art. 23, Abs. 3
 Art. 25, Abs. 1
 Art. 26
 Art. 27, Abs. 1
@@ -2114,69 +2112,17 @@ Art. 14, Abs. 2bis
 Art. 22
 
 16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
 
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 
 Art. 22, Abs. 1
-Art. 22, Abs. 2
-Art. 22, Abs. 3
-Art. 22, Abs. 4
-Art. 23, Abs. 1
-Art. 23, Abs. 2
-Art. 23, Abs. 3
-Art. 31, Abs. 1
-Art. 31, Abs. 3
-Art. 38quater
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-Artikeltitel
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-Artikeltitel
 geändert
 geändert
 geändert
@@ -2185,9 +2131,34 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
 2014-014
@@ -2204,6 +2175,17 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
+2014-014
 2014-015
 2014-015
 2014-015
@@ -2213,15 +2195,6 @@ nGS-Fundstelle
 2014-027
 2014-027
 2014-027
-2015-033
-2015-033
-2015-033
-2015-033
-2015-033
-2015-033
-2015-033
-2015-033
-2015-033
 2015-033
 2015-033
 2015-033
@@ -2231,3 +2204,92 @@ nGS-Fundstelle
 2015-033
 
 21
+
+331.111
+Erlassdatum
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+11.08.2015
+
+Vollzugsbeginn
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2016
+
+Bestimmung
+Art. 22, Abs. 2
+Art. 22, Abs. 3
+Art. 22, Abs. 4
+Art. 23, Abs. 1
+Art. 23, Abs. 2
+Art. 23, Abs. 3
+Art. 31, Abs. 1
+Art. 31, Abs. 3
+Art. 38quater
+Art. 12
+
+11.08.2015
+
+01.01.2016
+
+Art. 12bis
+
+11.08.2015
+11.08.2015
+11.08.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+
+Art. 12bis, Abs. 5
+Art. 12ter
+Art. 22, Abs. 2
+
+22
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+eingefügt
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2015-033
+2015-033
+2015-033
+2015-033
+2015-033
+2015-033
+2015-033
+2015-033
+2015-033
+2015-083
+2015-083
+2015-083
+2015-083
+2015-083
