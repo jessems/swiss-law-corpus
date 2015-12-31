@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2014-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20140603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20140603-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 3 giugno 2014)
+del 14 marzo 2008 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -67,6 +67,8 @@ Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2
 
 1
 
+734.71
+
 Istallazioni elettriche
 
 Art. 2
@@ -80,10 +82,7 @@ a.
 programma previsionale: serie temporale, pattuita in livelli medi di potenza,
 relativa alla fornitura e all’acquisto di energia elettrica durante un determinato periodo di tempo;
 
-b.
-
-energia di compensazione: energia elettrica fatturata per compensare la differenza tra l’acquisto o la fornitura effettivi di un gruppo di bilancio e il relativo acquisto o la relativa fornitura secondo il piano previsionale;
-
+b.4 ...
 c.
 
 punto di immissione e punto di prelievo: punto della rete in cui un flusso di
@@ -97,13 +96,7 @@ conteggio per la tenuta continua del bilancio energetico e di potenza nel
 sistema dell’energia elettrica; vi rientrano in particolare la gestione del programma previsionale, la gestione dei dati di misurazione e la gestione del
 pareggio di bilancio;
 
-e.
-
-gruppo di bilancio: raggruppamento giuridico di operatori del mercato
-dell’energia elettrica per creare, rispetto alla società nazionale di rete,
-un’unità comune di misurazione e di conteggio all’interno della zona di
-regolazione Svizzera;
-
+e.5 ...
 f.
 
 consumatori finali con servizio universale: consumatori fissi finali e consumatori finali che rinunciano all’accesso alla rete (art. 6 cpv. 1 LAEl).
@@ -139,7 +132,13 @@ buzione di consumatori finali, produttori di energia elettrica e gestori di reti
 determinato livello di tensione nonché per la qualità minima della fornitura di energia elettrica per livello di rete.
 2 Emanano direttive per l’indennizzo in caso di cambiamento di allacciamento.
 
+4
+5
+
 2
+
+Abrogata dal n. I dell’O dell’11 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4789).
+Abrogata dal n. I dell’O dell’11 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4789).
 
 Approvvigionamento elettrico. O
 
@@ -156,7 +155,7 @@ di imputazione nella fornitura di energia
 1 La quota tariffaria per la fornitura di energia ai consumatori finali con servizio
 
 universale si basa sui prezzi di costo di una produzione efficiente e su contratti di
-acquisto a lungo termine del gestore della rete di distribuzione.4
+acquisto a lungo termine del gestore della rete di distribuzione.6
 2 Il gestore della rete di distribuzione è tenuto a motivare ai consumatori finali con
 
 servizio universale ogni aumento o diminuzione delle tariffe dell’energia elettrica.
@@ -165,7 +164,7 @@ l’aumento o la riduzione delle tariffe.
 3 Il gestore della rete di distribuzione è tenuto a notificare alla ElCom al più tardi
 
 entro il 31 agosto gli aumenti delle tariffe dell’energia elettrica con la motivazione
-comunicata ai consumatori finali.5
+comunicata ai consumatori finali.7
 Art. 5
 
 Garanzia di una rete sicura, performante ed efficiente
@@ -177,12 +176,11 @@ fine, tengono conto, oltre che delle direttive vincolanti:
 a.
 
 di regolamenti, norme e raccomandazioni di organizzazioni specializzate
-riconosciute, in particolare della «European Network of Transmission
-System Operators for Electricity (ENTSO-E)»;
+riconosciute, in particolare della «European Network of Transmission System Operators for Electricity (ENTSO-E)»;
 
 b.
 
-delle raccomandazioni dell’Ispettorato federale della sicurezza nucleare.6
+delle raccomandazioni dell’Ispettorato federale della sicurezza nucleare.8
 
 2 La società nazionale di rete concorda con i gestori di rete, i produttori e gli altri
 
@@ -198,9 +196,9 @@ conclusione del contratto.
 deve, per legge, adottare o disporre tutti i provvedimenti necessari a garantire la
 sicurezza della rete (art. 20 cpv. 2 lett. c LAEl). Se una disposizione della società
 
-4
-5
 6
+7
+8
 
 Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013
 (RU 2013 559).
@@ -210,6 +208,8 @@ Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 201
 (RU 2013 559).
 
 3
+
+734.71
 
 Istallazioni elettriche
 
@@ -221,7 +221,7 @@ spese di cui al capoverso 4 sono fatti valere al foro civile.
 6 L’Ufficio federale dell’energia (UFE) può fissare requisiti tecnici e amministrativi
 
 minimi per garantire una rete sicura, performante ed efficiente, nonché dichiarare
-vincolanti disposizioni tecniche e amministrative, norme e raccomandazioni internazionali di organizzazioni specializzate riconosciute.7
+vincolanti disposizioni tecniche e amministrative, norme e raccomandazioni internazionali di organizzazioni specializzate riconosciute.9
 Art. 6
 
 Piani pluriennali e informazione della ElCom
@@ -264,7 +264,7 @@ conto dei costi ed emanano a tal fine direttive trasparenti.
 
 per il calcolo dei costi computabili, in particolare:
 
-7
+9
 
 4
 
@@ -307,7 +307,7 @@ costi amministrativi;
 h.
 
 costi per i potenziamenti della rete necessari all’immissione di elettricità
-conformemente agli articoli 7, 7a e 7b della legge del 26 giugno 19988
+conformemente agli articoli 7, 7a e 7b della legge del 26 giugno 199810
 sull’energia;
 
 i.
@@ -340,7 +340,7 @@ all’allestimento del conto dei costi.
 
 7 I gestori di rete presentano alla ElCom il conto dei costi al più tardi entro il
 
-31 agosto.9
+31 agosto.11
 Art. 8
 
 Metrologia e processi informativi
@@ -356,12 +356,12 @@ servizio nel campo della metrologia e dei servizi informativi.
 
 misurazione e informazioni uniformi e non discriminatori necessari all’esercizio
 della rete, alla gestione del bilancio, alla fornitura di energia, all’imputazione dei
-costi, al calcolo dei corrispettivi per l’utilizzazione della rete e le procedure di conteggio nell’ambito della legge del 26 giugno 199810 sull’energia e dell’ordinanza del
-7 dicembre 199811 sull’energia. Tali prestazioni non possono essere fatturate ai
-8
-9
+costi, al calcolo dei corrispettivi per l’utilizzazione della rete e le procedure di conteggio nell’ambito della legge del 26 giugno 199812 sull’energia e dell’ordinanza del
+7 dicembre 199813 sull’energia. Tali prestazioni non possono essere fatturate ai
 10
 11
+12
+13
 
 RS 730.0
 Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
@@ -369,6 +369,8 @@ RS 730.0
 RS 730.01
 
 5
+
+734.71
 
 Istallazioni elettriche
 
@@ -460,7 +462,7 @@ acquisto e di costruzione si intendono esclusivamente i costi sostenuti per la c
 3 Per
 
 il calcolo degli interessi calcolatori annui sui beni patrimoniali necessari
-all’esercizio delle reti sono applicabili le regole seguenti:12
+all’esercizio delle reti sono applicabili le regole seguenti:14
 a.
 
 sono computabili quali beni patrimoniali necessari all’esercizio della rete, al
@@ -469,13 +471,13 @@ massimo:
 ai sensi del capoverso 2, e
 2. il capitale netto d’esercizio necessario all’esercizio della rete;
 
-b.13 il tasso d’interesse calcolatorio corrisponde al tasso dei costi medi del capitale investito (costo medio ponderato del capitale, «Weighted Average Cost
+b.15 il tasso d’interesse calcolatorio corrisponde al tasso dei costi medi del capitale investito (costo medio ponderato del capitale, «Weighted Average Cost
 of Capital», WACC).
-3bis Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) fissa annualmente il WACC conformemente all’allegato 1.14
+3bis Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) fissa annualmente il WACC conformemente all’allegato 1.16
 
-12
-13
 14
+15
+16
 
 Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013
 (RU 2013 559).
@@ -484,6 +486,8 @@ Nuovo testo giusta il n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 201
 Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
 
 7
+
+734.71
 
 Istallazioni elettriche
 
@@ -495,7 +499,7 @@ indici di prezzo ufficiali, in funzione del momento dell’acquisto e della cost
 Devono essere detratti i costi d’esercizio e i costi del capitale già fatturati per i beni
 patrimoniali necessari all’esercizio della rete. In ogni caso è computabile al massimo
 il valore di un impianto paragonabile. Dal valore così ottenuto deve essere detratto il
-20 per cento.15
+20 per cento.17
 Art. 14
 
 Utilizzazione transfrontaliera della rete
@@ -542,10 +546,10 @@ concessione di eccezioni di cui all’articolo 17 capoverso 6 LAEl.
 
 la società nazionale di rete fattura, proporzionalmente all’energia elettrica ricevuta
 dai consumatori finali, i seguenti costi:
-a.16 i costi per la gestione del sistema e dei dati di misurazione, la capacità di
+a.18 i costi per la gestione del sistema e dei dati di misurazione, la capacità di
 partenza senza alimentazione di rete e la capacità di servizio isolato dei
-15
-16
+17
+18
 
 8
 
@@ -564,7 +568,7 @@ La ElCom fissa ogni anno l’importo massimo;
 b.
 
 i costi per i potenziamenti della rete necessari all’immissione di elettricità
-conformemente agli articoli 7, 7a e 7b della legge del 26 giugno 199817
+conformemente agli articoli 7, 7a e 7b della legge del 26 giugno 199819
 sull’energia; e
 
 c.
@@ -623,15 +627,16 @@ in questione.
 mentari eccessivi nelle reti di distribuzione, questi non fanno parte dei costi di rete,
 bensì devono essere sostenuti in proporzioni adeguate dai produttori.
 
-17
+19
 
 RS 730.0
 
 9
 
-Istallazioni elettriche
-
+734.71
 Art. 17
+
+Istallazioni elettriche
 
 Imputazione dei costi tra reti e determinazione
 della potenza massima
@@ -652,8 +657,8 @@ clienti separati per consumatori finali comparabili è ammessa soltanto se i lor
 profili di acquisto differiscono tra loro in misura considerevole. Per i consumatori
 finali che utilizzano tutta o parte dell’energia prodotta per il consumo proprio ai
 sensi dell’articolo 2 capoverso 2 lettera a dell’ordinanza sull’energia del 7 dicembre
-199818, con un impianto di potenza allacciata inferiore a 10 kVA, ai fini della creazione di gruppi di clienti sono determinanti esclusivamente le caratteristiche di
-consumo.19
+199820, con un impianto di potenza allacciata inferiore a 10 kVA, ai fini della creazione di gruppi di clienti sono determinanti esclusivamente le caratteristiche di
+consumo.21
 2 A livelli di tensione inferiori a 1 kV per immobili usati tutto l’anno senza misurazione della potenza, la tariffa per l’utilizzazione della rete per i consumatori finali
 deve consistere per almeno il 70 per cento in una tariffa di lavoro non decrescente
 (centesimi per kWh).
@@ -673,8 +678,8 @@ ammortamento. Nella verifica fa riferimento ai valori comparativi internazionali
 rete o a tariffe dell’elettricità troppo elevati siano compensati mediante riduzione
 delle tariffe per l’utilizzazione della rete o delle tariffe dell’elettricità.
 
-18
-19
+20
+21
 
 10
 
@@ -728,17 +733,19 @@ importo deve essere preso in considerazione nel calcolo dei costi di cui all’a
 3 I potenziamenti della rete resi necessari dalle immissioni di elettricità da parte di
 
 produttori di energia conformemente agli articoli 7, 7a e 7b della legge del
-26 giugno 199820 sull’energia fanno parte delle prestazioni di servizio relative al
+26 giugno 199822 sull’energia fanno parte delle prestazioni di servizio relative al
 sistema della società nazionale di rete.
 4 Le rimunerazioni per i potenziamenti necessari della rete di cui al capoverso 3
 
 necessitano dell’approvazione della ElCom.
 
-20
+22
 
 RS 730.0
 
 11
+
+734.71
 
 Istallazioni elettriche
 
@@ -764,11 +771,11 @@ degli interessi di piccoli gruppi di bilancio.
 4 Ogni gruppo di bilancio designa un partecipante che rappresenti il gruppo di bilan-
 
 cio dinanzi alla società nazionale di rete e a terzi (responsabile del gruppo di bilancio).
-5 I gruppi di bilancio sono tenuti a pagare al gruppo di bilancio per le energie
+5 I gruppi di bilancio sono tenuti a pagare al gruppo di bilancio per le energie rinno-
 
-rinnovabili l’elettricità ritirata secondo l’articolo 7a della legge del 26 giugno 199821
-sull’energia in base al prezzo di mercato secondo l’articolo 3f capoverso 3
-dell’ordinanza del 7 dicembre 199822 sull’energia23.
+vabili l’elettricità ritirata secondo l’articolo 7a della legge del 26 giugno 199823
+sull’energia in base al prezzo di mercato secondo l’articolo 3bbis capoverso 2
+dell’ordinanza del 7 dicembre 199824 sull’energia.25
 Art. 24
 
 Gruppo di bilancio per le energie rinnovabili
@@ -779,25 +786,25 @@ dopo aver consultato la società nazionale di rete.
 2 Il responsabile del gruppo di bilancio per le energie rinnovabili fissa in direttive
 
 regole trasparenti e non discriminatorie per l’immissione di elettricità ai sensi
-dell’articolo 7a della legge del 26 giugno 199824 sull’energia. Tali direttive necessitano dell’approvazione dell’UFE. Il responsabile del gruppo di bilancio per le energie rinnovabili può stabilire rimunerazioni basate sul piano previsionale per le tecnologie a produzione comandabile. Il prezzo medio annuo deve tuttavia corrispondere
+dell’articolo 7a della legge del 26 giugno 199826 sull’energia. Tali direttive necessitano dell’approvazione dell’UFE. Il responsabile del gruppo di bilancio per le energie rinnovabili può stabilire rimunerazioni basate sul piano previsionale per le tecnologie a produzione comandabile. Il prezzo medio annuo deve tuttavia corrispondere
 almeno alle rimunerazioni secondo le appendici 1.1 fino a 1.5 dell’ordinanza del
-7 dicembre 199825 sull’energia.
+7 dicembre 199827 sull’energia.
 3 Può rifiutarsi di rimunerare l’elettricità ritirata ai sensi degli articoli 7a della legge
 del 26 giugno 1998 sull’energia, se il produttore non presenta in tempo utile le
 informazioni richieste o se infrange le regole.
 
-21
-22
 23
 24
 25
+26
+27
 
 12
 
 RS 730.0
 RS 730.01
-Nuova espr. giusta n. III dall’O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011
-4067). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4789).
 RS 730.0
 RS 730.01
 
@@ -812,15 +819,16 @@ nazionale di rete.
 
 del gruppo di bilancio per le energie rinnovabili proporzionalmente all’energia
 elettrica ricevuta dai consumatori finali ad essi attribuiti e a pagare al gruppo di
-bilancio per le energie rinnovabili il prezzo di mercato ai sensi dell’articolo 3j capoverso 2 dell’ordinanza del 7 dicembre 1998 sull’energia. Nel caso di un nuovo
-gruppo di bilancio, viene valutata l’energia elettrica ricevuta dai consumatori finali.
+bilancio per le energie rinnovabili il prezzo di mercato ai sensi dell’articolo 3bbis
+capoverso 2 dell’ordinanza del 7 dicembre 1998 sull’energia. Nel caso di un nuovo
+gruppo di bilancio, viene valutata l’energia elettrica ricevuta dai consumatori finali.28
 6 Il responsabile del gruppo di bilancio per le energie rinnovabili esige dalla società
 
 nazionale di rete la differenza tra le rimunerazioni per l’immissione di elettricità ai
 sensi dell’articolo 7a della legge del 26 giugno 1998 sull’energia e il prezzo di
-mercato secondo l’articolo 3f capoverso 3 dell’ordinanza del 7 dicembre 199826
+mercato secondo l’articolo 3bbis capoverso 2 dell’ordinanza del 7 dicembre 1998
 sull’energia, i costi per l’energia di compensazione del suo gruppo di bilancio e i
-costi di esecuzione.
+costi di esecuzione.29
 Art. 25
 
 Attribuzione dei punti d’immissione
@@ -828,7 +836,7 @@ Attribuzione dei punti d’immissione
 1 I punti di immissione con una potenza di allacciamento di non oltre 30 kVA,
 
 mediante i quali viene ritirata elettricità ai sensi dell’articolo 7a della legge del 26
-giugno 199827 sull’energia e che non sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati, nonché i punti di
+giugno 199830 sull’energia e che non sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati, nonché i punti di
 immissione, mediante i quali viene ritirata elettricità ai sensi dell’articolo 28a della
 legge del 26 giugno 1998 sull’energia, sono attribuiti in misura equivalente al gruppo di bilancio che rifornisce i consumatori finali fissi in questo comprensorio.
 2 I punti di immissione, mediante i quali viene ritirata elettricità ai sensi dell’arti-
@@ -845,25 +853,31 @@ elettricità generata da energia rinnovabile.
 2 L’energia di regolazione può, per quanto tecnicamente possibile, essere acquisita
 
 anche oltre confine.
-3 La società nazionale di rete fissa i prezzi dell’energia di compensazione in modo
+3 I produttori, i cui impianti immettono in rete l’elettricità secondo gli articoli 7 o 7a
 
-tale da incentivare un impiego efficiente dell’energia di regolazione e della potenza
-di regolazione messa in riserva su tutto il territorio svizzero e da evitare abusi. I
-prezzi dell’energia di compensazione si basano su quelli dell’energia di regolazione.
-Se dalla vendita di energia di compensazione risulta un guadagno, il relativo importo
-deve essere preso in considerazione nel calcolo dei costi di cui all’articolo 15 capoverso 2 lettera a.
+della legge del 26 giugno 1998 sull’energia e che vendono alla società nazionale di
+rete la fornitura fisica di elettricità o parte di essa come energia di regolazione, non
 
-26
-27
+28
+29
+30
 
-RS 730.01
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4789).
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4789).
 RS 730.0
 
 13
 
+734.71
+
 Istallazioni elettriche
 
-Capitolo 4a:28
+ricevono nessuna rimunerazione supplementare per questa elettricità secondo gli
+articoli 7 o 7a della legge sull’energia.31
+
+Capitolo 4a:32
 Informazioni sul mercato all’ingrosso dell’energia elettrica
 Art. 26a
 
@@ -873,7 +887,7 @@ Obbligo d’informazione
 
 elettrica dell’UE ed è tenuto a rilasciare informazioni alle autorità dell’UE o degli
 Stati membri ai sensi del Regolamento (UE) n. 1227/2011 (Regolamento UE
-REMIT)29 deve fornire contemporaneamente le medesime informazioni, nella stessa
+REMIT)33 deve fornire contemporaneamente le medesime informazioni, nella stessa
 forma, anche alla ElCom.
 2 Alla ElCom devono essere forniti, in particolare, dati concernenti:
 
@@ -902,6 +916,13 @@ mercati dell’energia elettrica.
 6 Sono considerati prodotti energetici all’ingrosso i seguenti contratti e derivati,
 
 indipendentemente dal fatto che siano negoziati in borsa o in altro modo:
+
+31
+32
+33
+
+14
+
 a.
 
 i contratti relativi al trasporto e alla fornitura di energia elettrica che non
@@ -912,7 +933,18 @@ b.
 i derivati relativi alla produzione, al commercio, alla fornitura e al trasporto
 dell’energia elettrica.
 
+Nuovo testo giusta il n. I dell’O dell’11 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 4789).
+Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
+R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente
+l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a
+GU L 326 dell’8.12.2011, pag. 1.
+
+Approvvigionamento elettrico. O
+
 Art. 26b
+
+734.71
 
 Elaborazione dei dati da parte della ElCom
 
@@ -921,21 +953,7 @@ Elaborazione dei dati da parte della ElCom
 mazione.
 2 La ElCom stabilisce il momento della prima fornitura dei dati.
 
-28
-29
-
-14
-
-Introdotto dal n. I dell’O del 30 gen. 2013, in vigore dal 1° lug. 2013 (RU 2013 559).
-R (UE) n. 1227/2011 del Parlamento europeo e del Consiglio del 25 ott. 2011 concernente
-l’integrità e la trasparenza del mercato dell’energia all’ingrosso, testo conformemente a
-GU L 326 dell’8.12.2011, pag. 1.
-
-Approvvigionamento elettrico. O
-
 Art. 26c
-
-734.71
 
 Sistema informativo
 
@@ -968,19 +986,21 @@ Pubblicano le direttive su un unico sito Internet liberamente accessibile. Se no
 riescono ad accordarsi su queste direttive in tempo utile o se queste non sono adeguate, l’UFE può emanare disposizioni di esecuzione in questi settori.
 5 Per il ricorso a organizzazioni private si applicano per analogia gli articoli 23–25
 
-dell’ordinanza del 7 dicembre 199830 sull’energia.
+dell’ordinanza del 7 dicembre 199834 sull’energia.
 
-Sezione 2: Modifica del diritto vigente
-Art. 28
-Le modifiche del diritto vigente sono disciplinate nell’allegato.
-
-30
+34
 
 RS 730.01
 
 15
 
+734.71
+
 Istallazioni elettriche
+
+Sezione 2: Modifica del diritto vigente
+Art. 28
+Le modifiche del diritto vigente sono disciplinate nell’allegato.
 
 Sezione 3: Disposizioni transitorie
 Art. 29
@@ -989,7 +1009,7 @@ Misurazione del profilo di carico con trasmissione automatica
 dei dati
 
 I produttori con condizioni di raccordo di cui all’articolo 28a della legge del
-26 giugno 199831 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
+26 giugno 199835 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
 cui all’articolo 8 capoverso 5, indipendentemente dalla loro potenza di allacciamento.
 Art. 30
 
@@ -1012,7 +1032,7 @@ ElCom secondo l’articolo 20 capoverso 1 deve riportare gli altri costi nella r
 trasporto e illustrare in che modo questi non sono coperti dal corrispettivo per
 l’utilizzazione della rete.
 
-Sezione 4:32
+Sezione 4:36
 Disposizioni transitorie della modifica del 12 dicembre 2008
 Art. 31a
 
@@ -1022,16 +1042,10 @@ fattore di correzione
 1 Il tasso d’interesse per i beni patrimoniali necessari all’esercizio relativi ad impian-
 
 ti messi in esercizio prima del 1° gennaio 2004 è, nel periodo 2009–2013, inferiore
-di un punto percentuale al tasso d’interesse di cui all’articolo 13 capoverso 3 lettera b. Agli investimenti effettuati per questi impianti dopo il 31 dicembre 2003 si
-applica il tasso d’interesse di cui all’articolo 13 capoverso 3 lettera b.
-2 I gestori di impianti di cui al capoverso 1, che non sono stati oggetto di una nuova
-valutazione o che sono stati ammortizzati in modo lineare durante una durata di
-utilizzazione uniforme e adeguata fissata secondo l’articolo 13 capoverso 1 oppure
-durante un periodo più lungo, possono chiedere alla ElCom che il tasso d’interesse
-per questi impianti possa essere computato senza la riduzione di cui al capoverso 1.
+di un punto percentuale al tasso d’interesse di cui all’articolo 13 capoverso 3 lette-
 
-31
-32
+35
+36
 
 16
 
@@ -1042,10 +1056,17 @@ Approvvigionamento elettrico. O
 
 734.71
 
+ra b. Agli investimenti effettuati per questi impianti dopo il 31 dicembre 2003 si
+applica il tasso d’interesse di cui all’articolo 13 capoverso 3 lettera b.
+2 I gestori di impianti di cui al capoverso 1, che non sono stati oggetto di una nuova
+valutazione o che sono stati ammortizzati in modo lineare durante una durata di
+utilizzazione uniforme e adeguata fissata secondo l’articolo 13 capoverso 1 oppure
+durante un periodo più lungo, possono chiedere alla ElCom che il tasso d’interesse
+per questi impianti possa essere computato senza la riduzione di cui al capoverso 1.
 3 Se il corrispettivo per l’utilizzazione della rete per il 2009 è inferiore a quello
 
 dichiarato per il 2008, la ElCom può approvare per il 2009 l’applicazione del corrispettivo del 2008.
-Art. 31b33
+Art. 31b37
 Art. 31c
 
 Applicazione delle nuove tariffe, pubblicazione e rimborso
@@ -1070,19 +1091,31 @@ agli organi giudiziari.
 possono essere adeguate agli articoli 13 capoverso 4, 15 capoverso 2 lettera a, 31a–
 31c, se l’interesse pubblico per l’applicazione di queste disposizioni prevale sull’interesse privato per l’attuazione della decisione.
 
-Sezione 5: Entrata in vigore34
+Sezione 5: Entrata in vigore38
 Art. 32
 
-…35
+…39
 
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° aprile 2008.
 2 L’articolo 11 capoversi 1 e 4 entra in vigore il 1° gennaio 2009.
 3 L’articolo 2 capoverso 2 lettera d entra in vigore il 1° gennaio 2010.
 4 Il numero 2 dell’allegato (ordinanza sull’energia) entra in vigore come segue:
 
-33
-34
-35
+37
+38
+39
+
+Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
+Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
+
+17
+
+734.71
+
+18
+
+Istallazioni elettriche
 
 a.
 
@@ -1098,15 +1131,11 @@ c.
 
 le altre disposizioni del numero 2 dell’allegato entrano in vigore il 1° gennaio 2009.
 
-Abrogato dal n. I dell’O del 30 gen. 2013, con effetto dal 1° mar. 2013 (RU 2013 559).
-Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
+734.71
 
-17
+Approvvigionamento elettrico. O
 
-Istallazioni elettriche
-
-Allegato 136
+Allegato 140
 (art. 13 cpv. 3bis)
 
 Determinazione del costo medio ponderato del capitale
@@ -1168,29 +1197,30 @@ Le variazioni del tasso d’interesse esente da rischi per il capitale di terzi
 vengono prese in considerazione già nel caso in cui il relativo valore limite
 sia superato, in senso positivo o negativo, una sola volta. Il supplemento di
 solvibilità viene fissato in funzione dell’entità del tasso d’interesse esente da
-rischi per il capitale di terzi. Se quest’ultimo è uguale o inferiore al 2 per
-cento, il valore del supplemento di solvibilità è determinato in base alla
-media degli ultimi cinque anni. Se il tasso d’interesse esente da rischi per il
+rischi per il capitale di terzi. Se quest’ultimo è uguale o inferiore allo 0,5 per
+cento, il valore del supplemento di solvibilità è determinato in base alla media degli ultimi cinque anni. Se il tasso d’interesse esente da rischi per il
+capitale di terzi è superiore allo 0,5 per cento, il valore del supplemento di
 
-36
+40
 
-18
+Introdotto dal n. II dell’O del 30 gen. 2013 (RU 2013 559). Aggiornato dal n. I dell’O del
+4 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5685).
 
-Introdotto dal n. II dell’O del 30 gen. 2013, in vigore dal 1° mar. 2013 (RU 2013 559).
-
-Approvvigionamento elettrico. O
+19
 
 734.71
 
-capitale di terzi è superiore al 2 per cento, il valore del supplemento di solvibilità è determinato in base alla media annua dell’anno civile precedente.
-2.4
+Istallazioni elettriche
 
-3
+solvibilità è determinato in base alla media annua dell’anno civile precedente.
+2.4
 
 Sulla base dei calcoli effettuati dall’UFE e dopo aver consultato la ElCom, il
 DATEC determina ogni anno il tasso medio di costo del capitale e lo pubblica in Internet e nel Foglio federale. La determinazione avviene ogni anno
 entro la fine del mese di marzo, per la prima volta entro il 31 marzo 2013 per
 il 2014.
+
+3
 
 Tasso d’interesse esente da rischi per il capitale proprio
 
@@ -1212,18 +1242,18 @@ d. uguale o maggiore del 5 per cento e minore
 del 6 per cento,
 e. uguale o maggiore del 6 per cento,
 
-3.3
-
-4
-
 2,5 per cento;
 3,5 per cento;
 4,5 per cento;
 5,5 per cento;
 6,5 per cento.
 
+3.3
+
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione (n. 2.2) sono: 3, 4, 5 e 6 per cento.
+
+4
 
 Premio per i rischi di mercato
 
@@ -1253,16 +1283,18 @@ del 5,5 per cento,
 c. uguale o maggiore del 5,5 per cento,
 5,5 per cento.
 
-19
+20
 
-Istallazioni elettriche
+734.71
+
+Approvvigionamento elettrico. O
 
 4.4
 
-5
-
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione (n. 2.2) sono: 4,5 e 5,5 per cento.
+
+5
 
 Beta levered
 
@@ -1289,18 +1321,18 @@ c. uguale o maggiore di 0,35 e minore di 0,45,
 d. uguale o maggiore di 0,45 e minore di 0,55,
 e. uguale o maggiore di 0,55,
 
-5.4
-
-6
-
 0,2;
 0,3;
 0,4;
 0,5;
 0,6.
 
+5.4
+
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
 preso in considerazione (n. 2.2) sono: 0,25, 0,35, 0,45 e 0,55.
+
+6
 
 Tasso d’interesse esente da rischi per il capitale di terzi
 
@@ -1310,54 +1342,66 @@ Il tasso d’interesse esente da rischi per il capitale di terzi corrisponde al
 rendimento medio annuale delle obbligazioni della Confederazione con scadenza a cinque anni pubblicato per l’anno civile precedente (rendimento di
 obbligazioni «zero coupon»).
 
-6.2
+6.2.
 
 Si applicano i seguenti valori forfettari:
-a. minore del 2,0 per cento,
-b. uguale o maggiore del 2,0 per cento e minore
-del 2,5 per cento,
-c. uguale o maggiore del 2,5 per cento e minore
-del 3,0 per cento,
-d. uguale o maggiore del 3,0 per cento e minore
-del 3,5 per cento,
-e. uguale o maggiore del 3,5 per cento e minore
-del 4,0 per cento,
-f. uguale o maggiore del 4,0 per cento e minore
-del 4,5 per cento,
+a. minore dello 0,5 per cento:
+b. uguale o maggiore dello 0,5 per cento e minore
+dell’1 per cento:
+c. uguale o maggiore dell’1 per cento e minore
+dell’1,5 per cento:
+d. uguale o maggiore dell’1,5 per cento e minore
+del 2 per cento:
+e. uguale o maggiore del 2,0 per cento e minore
+del 2,5 per cento:
+f. uguale o maggiore del 2,5 per cento e minore
+del 3,0 per cento:
 
-20
+0,50 per cento;
+0,75 per cento
+1,25 per cento
+1,75 per cento
+2,25 per cento
+2,75 per cento
 
-2,00 per cento;
-2,25 per cento;
-2,75 per cento;
-3,25 per cento;
-3,75 per cento;
-4,25 per cento;
-
-Approvvigionamento elettrico. O
-
-g.
-h.
-
-uguale o maggiore del 4,5 per cento e minore
-del 5,0 per cento,
-uguale o maggiore del 5,0 per cento,
+21
 
 734.71
 
-4,75 per cento;
-5,00 per cento.
+Istallazioni elettriche
 
-6.3
+g.
+h.
+i.
+j.
+k.
+
+uguale o maggiore del 3,0 per cento e minore
+del 3,5 per cento
+uguale o maggiore del 3,5 per cento e minore
+del 4,0 per cento:
+uguale o maggiore del 4,0 per cento e minore
+del 4,5 per cento:
+uguale o maggiore del 4,5 per cento e minore
+del 5,0 per cento:
+uguale o maggiore del 5,0 per cento:
+
+3,25 per cento
+3,75 per cento
+4,25 per cento
+4.75 per cento
+5,00 per cento
+
+6.3.
 
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
-preso in considerazione (n. 2.3) sono: 2,0, 2,5, 3,0, 3,5, 4,0, 4,5 e 5,0 per
-cento.
+preso in considerazione (n. 2.3), sono 0,5, 1,0, 1,5, 2,0, 2,5, 3,0, 3,5, 4,0, 4,5
+e 5,0 per cento.
 
 7
 
-Supplemento di solvibilità, inclusi i costi di emissione
-e di acquisizione
+Supplemento di solvibilità, inclusi i costi di emissione e di
+acquisizione
 
 7.1
 
@@ -1371,44 +1415,65 @@ solvibilità e il tasso d’interesse medio dei titoli di debito esenti da risch
 Per i costi di emissione e di acquisizione sono computabili 50 punti base,
 pari allo 0,5 per cento.
 
-7.3
+7.3.
 
 Alla somma del supplemento di solvibilità e dei costi di emissione e di
 acquisizione si applicano i seguenti valori forfettari:
-a. minore dello 0,625 per cento,
+a. minore dello 0,625 per cento:
 0,50 per cento;
-b. uguale o maggiore dello 0,625 per cento
-e minore dello 0,875 per cento,
-0,75 per cento;
-c. uguale o maggiore dello 0,875 per cento
-e minore dell’1,125 per cento:
-1,00 per cento;
-d. uguale o maggiore dell’1,125 per cento
-e minore dell’1,375 per cento,
-1,25 per cento;
-e. uguale o maggiore dell’1,375 per cento,
-1,50 per cento.
+b. uguale o maggiore dello 0,625 per cento e minore
+dello 0,875 per cento:
+0,75 per cento
+c. uguale o maggiore dello 0,875 per cento e minore
+dell’1,125 per cento:
+1,00 per cento
+d. uguale o maggiore dell’1,125 per cento e minore
+dell’1,375 per cento:
+1,25 per cento
+e. uguale o maggiore dell’1,375 per cento e minore
+dell’1,625 per cento:
+1,50 per cento
+f. uguale o maggiore dell’1,625 per cento e minore
+dell’1,875 per cento:
+1,75 per cento
+g. uguale o maggiore dell’1,875 per cento:
+2,00 per cento
 
 7.4
 
 I valori limite il cui superamento, in senso positivo o negativo, deve essere
-preso in considerazione (n. 2.3) sono: 0,625, 0,875, 1,125 e 1,375 per cento.
+preso in considerazione (n. 2.3), sono 0,625, 0,875, 1,125, 1,375, 1,625 e
+1,875 per cento.
 
-21
+22
+
+Approvvigionamento elettrico. O
+
+8.
+
+734.71
+
+Disposizione transitoria della modifica del 4 dicembre 2015
+Per l’anno tariffario 2016 il calcolo del costo medio ponderato del capitale si
+determina sul diritto previgente.
+
+23
+
+734.71
 
 Istallazioni elettriche
 
-Allegato 237
+Allegato 241
 (art. 28)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…38
+…42
 
-37
-38
+41
+42
 
-22
+24
 
 Originario all.
 Le mod. possono essere consultate alla RU 2008 1223.
