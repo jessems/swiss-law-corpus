@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/1271/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/2063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>zum Verwaltungsorganisationsgesetz \*
 
-Vom 06.06.1983 (Stand 01.06.2015)
+Vom 06.06.1983 (Stand 01.01.2016)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -94,7 +94,9 @@ beschliesst:
 - 17. Hochbauamt
 - 18. Jugendanwaltschaft
 - 19. Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
-- 20. Kantonales Laboratorium
+- 20. \* Amt für Lebensmittelsicherheit und Veterinärwesen
+- 20.1 \* Amt für Gesundheit
+- 20.2 \* Standortförderung Baselland
 - 21. Kantonales Sozialamt
 - 22. Landwirtschaftliches Zentrum Ebenrain
 - 23. Lufthygieneamt beider Basel
@@ -191,7 +193,7 @@ GS 28.448
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/932)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3936)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -220,6 +222,10 @@ GS 28.448
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.048 |
 | 16.04.2015 | 01.06.2015 | § 4 Abs. 1, Bst. 39. | eingefügt | GS 2015.026 |
 | 16.04.2015 | 01.06.2015 | Anhang 1 | Inhalt geändert | GS 2015.026 |
+| 12.11.2015 | 01.01.2016 | § 4 Abs. 1, Bst. 20. | geändert | GS 2015.068 |
+| 12.11.2015 | 01.01.2016 | § 4 Abs. 1, Bst. 20.1 | eingefügt | GS 2015.068 |
+| 12.11.2015 | 01.01.2016 | § 4 Abs. 1, Bst. 20.2 | eingefügt | GS 2015.068 |
+| 12.11.2015 | 01.01.2016 | Anhang 1 | Inhalt geändert | GS 2015.068 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -242,12 +248,16 @@ GS 28.448
 | § 3a Abs. 2 | 18.10.2012 | 01.07.2013 | geändert | GS 38.338 |
 | § 4 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.879 |
 | § 4 Abs. 1, Bst. 3. | 21.03.2013 | 01.04.2013 | aufgehoben | GS 38.96 |
+| § 4 Abs. 1, Bst. 20. | 12.11.2015 | 01.01.2016 | geändert | GS 2015.068 |
+| § 4 Abs. 1, Bst. 20.1 | 12.11.2015 | 01.01.2016 | eingefügt | GS 2015.068 |
+| § 4 Abs. 1, Bst. 20.2 | 12.11.2015 | 01.01.2016 | eingefügt | GS 2015.068 |
 | § 4 Abs. 1, Bst. 39. | 16.04.2015 | 01.06.2015 | eingefügt | GS 2015.026 |
 | § 4 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | GS 34.257 |
 | § 12a | 09.09.1985 | 01.10.1985 | eingefügt | GS 29.87 |
 | § 12b | 17.12.1996 | 31.12.1996 | eingefügt | GS 32.721 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.048 |
 | Anhang 1 | 16.04.2015 | 01.06.2015 | Inhalt geändert | GS 2015.026 |
+| Anhang 1 | 12.11.2015 | 01.01.2016 | Inhalt geändert | GS 2015.068 |
 
 [^1]: SGS 140, GS 28.436
 [^2]: GS 18.17, aufgehoben (GS 28.502).
