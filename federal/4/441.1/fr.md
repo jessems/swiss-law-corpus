@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/821"
 title: "Loi fédérale du 5 octobre 2007 sur les langues nationales et la compréhension entre les communautés linguistiques (Loi sur les langues, LLC)"
 short: "LLC"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20100101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/821/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-821-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur les langues nationales et la compréhension
-entre les communautés linguistiques∗
+entre les communautés linguistiques
 
 441.1
 
 (Loi sur les langues, LLC)
-du 5 octobre 2007 (Etat le 1er janvier 2010)
+du 5 octobre 2007 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 4, 18 et 70 de la Constitution1,
@@ -71,8 +71,13 @@ c.
 à encourager le plurilinguisme individuel et institutionnel dans la pratique
 des langues nationales;
 
+d.
+
+à sauvegarder et à promouvoir le romanche et l’italien en tant que langues
+nationales.
+
 RO 2009 6605
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -85,12 +90,7 @@ FF 2006 8575
 
 441.1
 
-Langues. Arts. Culture
-
-d.
-
-à sauvegarder et à promouvoir le romanche et l’italien en tant que langues
-nationales.
+Langues
 
 Art. 3
 
@@ -155,11 +155,6 @@ les commissions extraparlementaires de la Confédération.
 2 Dans la mesure où les objectifs fixés dans la présente loi l’exigent, le Conseil
 
 fédéral peut prévoir:
-
-4
-
-2
-
 a.
 
 que certaines dispositions de la présente section s’appliquent aux organisations ou aux personnes extérieures à l’administration fédérale visées à
@@ -172,13 +167,7 @@ que l’attribution de concessions ou de mandats ainsi que l’allocation d’ai
 financières soient liées à l’obligation de respecter certaines dispositions de la
 présente section.
 
-RS 172.010
-
-Loi sur les langues
-
 Art. 5
-
-441.1
 
 Langues officielles
 
@@ -186,6 +175,16 @@ Langues officielles
 
 Le romanche est langue officielle dans les rapports avec les personnes de cette
 langue.
+4
+
+2
+
+RS 172.010
+
+441.1
+
+L sur les langues
+
 2 Les autorités fédérales utilisent les langues officielles dans leur forme standard.
 
 Art. 6
@@ -242,25 +241,25 @@ Conseil fédéral et administration fédérale
 
 de l’administration fédérale travaillent, au choix, en allemand, en français ou en
 italien.
+2 Les organes fédéraux auxquels la législation sur le personnel de la Confédération
+
+donne le statut d’employeur fournissent les outils nécessaires.
 
 3
 
 441.1
 
-Langues. Arts. Culture
+Langues
 
-2 Les organes fédéraux auxquels la législation sur le personnel de la Confédération
-
-donne le statut d’employeur fournissent les outils nécessaires.
 Art. 10
 
 Publications en allemand, en français et en italien
 
 1 Les actes législatifs fédéraux et les autres textes qui doivent faire l’objet d’une
 
-publication en vertu de la loi du 18 juin 2004 sur les publications officielles5 ou
-d’autres dispositions du droit fédéral sont publiés en allemand, en français et en
-italien, à moins que la loi n’en dispose autrement.
+publication dans le Recueil officiel ou la Feuille fédérale en vertu de la loi du 18 juin
+2004 sur les publications officielles5 ou d’autres dispositions du droit fédéral, sont
+publiés en allemand, en français et en italien, à moins que la loi n’en dispose autrement.6
 2 Les documents sont publiés simultanément en allemand, en français et en italien.
 
 Art. 11
@@ -309,24 +308,27 @@ doit être disponible dans au moins une des langues officielles de la Confédér
 la version authentique des accords multilatéraux dont la publication est obligatoire.
 3 Des dérogations sont possibles, en vertu de l’art. 14, al. 2, de la loi du 18 juin 2004
 
-sur les publications officielles6 ou de dispositions particulières de la législation
+sur les publications officielles7 ou de dispositions particulières de la législation
 fédérale.
 
 5
 6
+7
 
 4
 
 RS 170.512
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis
+le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
 RS 170.512
-
-Loi sur les langues
 
 441.1
 
+L sur les langues
+
 Section 3
-Promotion de la compréhension et des échanges entre
-les communautés linguistiques
+Promotion de la compréhension et des échanges entre les
+communautés linguistiques
 Art. 14
 
 Echanges scolaires
@@ -389,7 +391,7 @@ portant sur les quatre régions linguistiques du pays;
 
 441.1
 
-Langues. Arts. Culture
+Langues
 
 b.
 
@@ -445,9 +447,9 @@ b.
 l’encouragement du plurilinguisme, à tous les niveaux d’enseignement, des
 enseignants et des apprenants dans les langues officielles du canton.
 
-Loi sur les langues
-
 441.1
+
+L sur les langues
 
 Section 5
 Sauvegarde et promotion des langues et des cultures romanche et
@@ -512,7 +514,7 @@ aides financières et en évalue l’impact.
 
 441.1
 
-Langues. Arts. Culture
+Langues
 
 Section 7
 
@@ -530,17 +532,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur7:
-1er janvier 2010
+Date de l'entrée en vigueur8: 1er janvier 2010
 Ch. I de l'annexe en même temps que l'ordonnance sur les langues
 
-7
+8
 
 8
 
 ACF du 4 déc. 2009 (RO 2009 6612)
 
-Loi sur les langues
+L sur les langues
 
 441.1
 Annexe
@@ -549,31 +550,16 @@ Annexe
 Abrogation et modification du droit en vigueur
 I
 La loi fédérale du 6 octobre 1995 sur les aides financières pour la sauvegarde et la
-promotion des langues et des cultures romanche et italienne8 est abrogée.
+promotion des langues et des cultures romanche et italienne9 est abrogée.
 II
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
+...10
 
-1. Loi du 18 juin 2004 sur les publications officielles9
-Art. 15
-Abrogé
-
-2. Loi fédérale de procédure civile fédérale du 4 décembre 194710
-Art. 4, al. 1
-...
-
-3. Loi fédérale du 15 juin 1934 sur la procédure pénale11
-Art. 97, al. 2
-...
-
-8
 9
 10
-11
 
-RO 1996 2280 2514
-RS 170.512
-RS 273. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 312.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+[RO 1996 2280 2514]
+Les mod. peuvent être consultées au RO 2009 6605
 
 9
 
@@ -581,4 +567,4 @@ RS 312.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 10
 
-Langues. Arts. Culture
+Langues
