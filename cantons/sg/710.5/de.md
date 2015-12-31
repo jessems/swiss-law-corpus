@@ -1,187 +1,288 @@
 ---
 jurisdiction: "SG"
 number: "710.5"
-title: "Gesetz zur Förderung des öffentlichen Verkehrs"
+title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/710.5/versions/1224/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/710.5/versions/2004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15644"
 format: "lexwork"
 ---
 
 710.5
 
-Gesetz<br>zur Förderung des öffentlichen Verkehrs
+Gesetz<br>über den öffentlichen Verkehr
 
 (GöV)
 
-vom 25.09.1988 (Stand 01.01.2014)
+vom 17.11.2015 (Stand 01.01.2016)
 
-Der Grosse Rat des Kantons St.Gallen
+Der Kantonsrat des Kantons St.Gallen
 
-hat von der Botschaft des Regierungsrates vom 13. Oktober 1987[^1] Kenntnis genommen und
+hat von der Botschaft der Regierung vom 20. Januar 2015[^1] Kenntnis genommen und
 
 erlässt
 
-gestützt auf Art. 17 Abs. 4 der Kantonsverfassung vom 16. November 1890[^2]
+als Gesetz:[^2]
 
-als Gesetz:[^3]
+# (1.) I. Allgemeine Bestimmung
 
-# (1.) I. Allgemeine Bestimmungen
+###### Art. 1 Zweck
 
-###### Art. 1 Verkehrsförderung a) Zweck
+<sup>1</sup> Dieser Erlass bezweckt die Stärkung des öffentlichen Personenverkehrs nach wirtschaftlichen Grundsätzen im Rahmen einer integrierten, auf den Fern- und Güterverkehr und auf die Raumordnung abgestimmten Verkehrspolitik.
 
-<sup>1</sup> Dieses Gesetz bezweckt die Förderung des öffentlichen Verkehrs durch Massnahmen zugunsten eines umweltverträglicheren Personenverkehrs.\*
+<sup>2</sup> Die Umsetzung des Erlasses:
 
-###### Art. 2 b) Grundsatz
+- a) stärkt das Gesamtverkehrssystem des Kantons;
+- b) fördert eine umweltgerechte, wirtschaftliche und allen Bevölkerungskreisen zugängliche Mobilität;
+- c) leistet einen wesentlichen Beitrag zur Entlastung des Strassennetzes.
 
-<sup>1</sup> Staat und politische Gemeinden fördern durch Vereinbarungen den öffentlichen Agglomerations- und Regionalverkehr sowie den Ortsverkehr mit regionaler Bedeutung.\*
+# (2.) II. Planung
 
-<sup>2</sup> Die politischen Gemeinden sorgen für leichten Zugang zu Bahnhöfen und Haltestellen sowie bei Bedarf für Abstellplätze für Zweiräder.
+###### Art. 2 öV-Programm
 
-###### Art. 3\* Eisenbahngesetzgebung
+<sup>1</sup> Der Kantonsrat beschliesst zur Planung des öffentlichen Personenverkehrs ein mehrjähriges öV-Programm.
 
-<sup>1</sup> Soweit der Bund Beiträge an technische Verbesserungen nach der Eisenbahngesetzgebung[^4] leistet, richtet sich der kantonale Beitrag nach dem Einführungsgesetz zum eidgenössischen Eisenbahngesetz.[^5]
+<sup>2</sup> Das öV-Programm:
 
-###### Art. 4 Agglomerationsverkehr
+- a) zeigt die langfristigen Entwicklungsmöglichkeiten und Ziele des öffentlichen Verkehrs auf;
+- b) unterstützt die strategische Planung des erforderlichen Verkehrsangebots und der Infrastrukturvorhaben im öffentlichen Personenverkehr;
+- c) stellt das für die Programmperiode geplante Verkehrsangebot und die geplanten Infrastrukturvorhaben dar;
+- d) zeigt die Finanzierung des geplanten Verkehrsangebots und der geplanten Infrastrukturvorhaben auf.
 
-<sup>1</sup> Der Agglomerationsverkehr umfasst bestimmte Linien[^6], die innerhalb überbauter, zusammenhängender Gebiete Kerngemeinden erschliessen.
+<sup>3</sup> Es wird mit den übergeordneten Bundesprogrammen und dem Strassenbauprogramm zeitlich und inhaltlich abgestimmt.
 
-###### Art. 5 Regionalverkehr
+###### Art. 3 Einbezug der politischen Gemeinden a) Grundsatz
 
-<sup>1</sup> Der Regionalverkehr umfasst bestimmte Linien[^7], die Teilgebiete und Schwerpunkte von Regionen erschliessen oder verbinden.
+<sup>1</sup> Der Kanton berücksichtigt bei Erarbeitung und Umsetzung des öV-Programms die Interessen der politischen Gemeinden.
 
-###### Art. 6 Ortsverkehr mit regionaler Bedeutung
+###### Art. 4 b) Koordination
 
-<sup>1</sup> Der Ortsverkehr mit regionaler Bedeutung umfasst bestimmte Linien[^8] mit erheblichem überörtlichem Verkehr.
+<sup>1</sup> Die politischen Gemeinden koordinieren ihre Anliegen zum öffentlichen Personenverkehr auf regionaler Ebene.
 
-# (2.) II. Förderungsmassnahmen
+<sup>2</sup> Der Kanton bezieht die politische Gemeinde, die einen erheblichen Ortsverkehr aufweist, direkt in die Planung ein.
 
-###### Art. 7 Arten
+# (3.) III. Beiträge
 
-<sup>1</sup> Der öffentliche Verkehr wird gefördert durch:
+## (3.1.) 1. Infrastruktur
 
-- a) technische Massnahmen;
-- b)\* betriebliche Massnahmen bei Versuchsbetrieben;
-- c)\* …
-- d) Tarifverbunde.
+###### Art. 5 Bahninfrastrukturfonds a) jährliche Einlage
 
-<sup>2</sup> Beiträge für betriebliche Massnahmen bei Versuchsbetrieben beschränken sich auf den Verkehr nach Art. 2 Abs. 1 lit. a dieses Gesetzes.\*
+<sup>1</sup> Kanton und politische Gemeinden tragen den Anteil des Kantons St.Gallen an der jährlichen Einlage in den Bahninfrastrukturfonds des Bundes.[^3]
 
-###### Art. 8 Technische Massnahmen
+###### Art. 6 b) zusätzliche oder alternative Massnahmen
 
-<sup>1</sup> Technische Massnahmen sind insbesondere:
+<sup>1</sup> Kanton und politische Gemeinden können zusätzliche oder alternative Massnahmen zu den Bahninfrastrukturvorhaben des Bundes finanzieren.[^4]
 
-- a) Bauten, Anlagen und Verkehrseinrichtungen, welche die Verkehrsbedienung erheblich verbessern;
-- b) erstmalige Beschaffung von Fahrzeugen, die für betriebliche Massnahmen des Agglomerations- und Regionalverkehrs im Sinn dieses Gesetzes erforderlich sind;
-- c)\* …
+###### Art. 7 c) Vorfinanzierung
 
-###### Art. 9 Betriebliche Massnahmen
+<sup>1</sup> Kanton und politische Gemeinden können Beiträge des Bundes für Bahninfrastrukturvorhaben innerhalb und ausserhalb des Kantonsgebiets vorfinanzieren[^5], wenn das Vorhaben dem öffentlichen Verkehr im Kanton, vorwiegend dem Personenverkehr, dient.
 
-<sup>1</sup> Betriebliche Massnahmen bei Versuchsbetrieben sind insbesondere:\*
+###### Art. 8 Infrastrukturvorhaben ausserhalb des Bahninfrastrukturfonds a) Bahninfrastruktur
 
-- a) Erweiterung und Verdichtung des Verkehrsangebots auf bestehenden Linien;
-- b) Verlängerung bestehender Linien;
-- c) Betrieb neuer Linien;
-- d)\* Einführung von linienverkehrsähnlichen Fahrten.
+<sup>1</sup> Kanton und politische Gemeinden können Beiträge an den Bau und Ausbau von Bahninfrastruktur, die nicht über den Bahninfrastrukturfonds des Bundes finanziert wird[^6], gewähren.
 
-###### Art. 10\* …
+<sup>2</sup> Die Bahninfrastruktur dient vorwiegend dem öffentlichen Personenverkehr.
 
-###### Art. 11 Tarifverbunde
+<sup>3</sup> Der Beitrag wird an die Betreiberin der Infrastruktur ausgerichtet und entspricht höchstens den anrechenbaren Kosten.
 
-<sup>1</sup> Tarifverbunde sind Absprachen zwischen Verkehrsunternehmen. Sie ermöglichen die Verwendung eines einzigen Fahrausweises zu einem von Verkehrsmittel und Umsteigeort unabhängigen Tarif.
+###### Art. 9 b) Bushöfe
 
-###### Art. 12 Grenzüberschreitende Massnahmen
+<sup>1</sup> Der Kanton kann Beiträge für den Bau und Ausbau von regionalen Bushöfen gewähren.
 
-<sup>1</sup> Grenzüberschreitende Massnahmen werden gefördert, wenn sich die Interessierten ausserhalb des Kantons angemessen beteiligen.
+<sup>2</sup> Der Beitrag wird an die Bauherrschaft ausgerichtet und beträgt höchstens 50 Prozent der anrechenbaren Kosten.
 
-<sup>2</sup> Für kurze Teilstrecken ausserhalb des Kantons kann ausnahmsweise auf die Beteiligung verzichtet werden.
+###### Art. 10 c) anrechenbare Kosten
 
-# (3.) III. Finanzierung
+<sup>1</sup> Anrechenbar sind die notwendigen Kosten, abzüglich Eigenleistungen der Bauherrschaft und Leistungen oder Beiträge Dritter.
 
-## (3.1.) 1. Staatsbeitrag
+<sup>2</sup> Die Regierung regelt die Einzelheiten durch Verordnung.
 
-###### Art. 13 Anrechenbare Kosten
+## (3.2.) 2. Betrieb
 
-<sup>1</sup> Anrechenbare Kosten sind:
+###### Art. 11 Ordentliche Abgeltung a) Voraussetzungen
 
-- a)\* für technische Massnahmen: Kosten für Landerwerb, Projektierung und Bau sowie für die erstmalige Beschaffung von Fahrzeugen nach Art. 8 lit. b dieses Erlasses nach Abzug einer zumutbaren Eigenleistung des Beitragsempfängers und von Leistungen des Bundes oder Dritter;
-- b)\* für betriebliche Massnahmen bei Versuchsbetrieben: nach der Planrechnung ungedeckte Kosten des bestellten Verkehrsangebots;
-- c)\* …
-- d)\* für Tarifverbunde: Verwaltungskosten und die durch den Tarifverbund entstehende Kostenunterdeckung bei den beteiligten Verkehrsunternehmen. Ausgenommen sind Verwaltungskosten und Kostenunterdeckung, die durch Abgeltungen abgedeckt werden.
+<sup>1</sup> Ordentliche Abgeltungen werden geleistet, wenn:
 
-###### Art. 14 Höhe
+- a) das Angebot auf einer von der Regierung bezeichneten Linie erbracht wird;
+- b) die Vorgaben an Wirtschaftlichkeit und Nachfrage erfüllt sind.
 
-<sup>1</sup> Der Kanton trägt:\*
+<sup>2</sup> Die Regierung legt die Vorgaben an Wirtschaftlichkeit und Nachfrage durch Verordnung fest. Sie unterscheidet dabei zwischen Mindestvorgaben und Zielvorgaben.
 
-- a)\* die anrechenbaren Kosten für technische Massnahmen nach Art. 13 Bst. a dieses Gesetzes;
-- b)\* 40 Prozent der anrechenbaren Kosten für betriebliche Massnahmen bei Versuchsbetrieben nach Art. 13 lit. b dieses Gesetzes. Soweit diese Ortsverkehr mit regionaler Bedeutung betreffen, werden 25 Prozent der anrechenbaren Kosten übernommen;
-- c)\* …
-- d)\* 50 Prozent der anrechenbaren Kosten für Tarifverbunde nach Art. 13 Bst. d dieses Erlasses.
+###### Art. 12 b) gemeinsam mit dem Bund bestellte Angebote
 
-###### Art. 15 Voraussetzungen
+<sup>1</sup> Kanton und politische Gemeinden tragen den Anteil des Kantons St.Gallen an der Abgeltung für das mit dem Bund bestellte Angebot des regionalen Personenverkehrs.[^7]
 
-<sup>1</sup> Voraussetzungen für den Staatsbeitrag an betriebliche Massnahmen bei Versuchsbetrieben sind:\*
+###### Art. 13 c) ohne Bund bestellte Angebote
 
-- a)\* …
-- b) eine im Vergleich zu anderen Verkehrsunternehmen der Region angemessene Tarifgestaltung;
-- c) Abschreibungen im Rahmen der eidgenössischen Vorschriften für konzessionierte Eisenbahn-, Trolleybus-, Automobil- und Schiffahrtsunternehmen.
+<sup>1</sup> Kanton und politische Gemeinden können weitere Angebote, Angebotsverbesserungen oder Tariferleichterungen für den öffentlichen Personenverkehr bestellen.[^8]
 
-<sup>2</sup> Staatsbeiträge an technische Massnahmen können davon abhängig gemacht werden, dass auf körperlich Behinderte angemessen Rücksicht genommen wird.
+<sup>2</sup> Sie gelten den Transportunternehmen die laut Planrechnung ungedeckten Kosten ab.
 
-###### Art. 16\* …
+<sup>3</sup> Die ungedeckten Kosten bemessen sich sachgemäss nach der Bundesgesetzgebung.
 
-## (3.1<sup>bis</sup>.) 1<sup>bis</sup> Vorfinanzierung\*
+###### Art. 14 Ausserordentliche Abgeltung a) für Versuchsbetriebe
 
-###### Art. 16<sup>bis</sup>\* Beiträge des Bundes
+<sup>1</sup> Kanton und politische Gemeinden können für einen Versuchsbetrieb ausserordentliche Abgeltungen gewähren.
 
-<sup>1</sup> Der Kanton kann Beiträge des Bundes an technische Massnahmen für den Personen- oder Güterschienenverkehr innerhalb und ausserhalb des Kantonsgebiets vorfinanzieren, wenn die Massnahmen dem öffentlichen Personenverkehr im Kanton dienen.
+<sup>2</sup> Als Versuchsbetrieb gilt die Erweiterung oder Verdichtung eines Verkehrsangebots, wenn aufgrund der Planrechnung anzunehmen ist, dass das erweiterte oder verdichtete Verkehrsangebot die Zielvorgaben nicht erreichen wird.
 
-<sup>2</sup> Die Vorfinanzierung erfolgt durch:
+<sup>3</sup> Die ausserordentliche Abgeltung wird für höchstens vier Jahre gewährt und an das Transportunternehmen ausgerichtet.
 
-- a) zinsvergünstigte oder zinslose Darlehen;
-- b) Beteiligung an den Zinskosten von Vorfinanzierungen Dritter.
+###### Art. 15 b) von der Gemeinde bestellte ergänzende Angebote
 
-## (3.2.) 2. Beiträge der politischen Gemeinden
+<sup>1</sup> Die politische Gemeinde kann mit Zustimmung des Kantons ergänzende Angebote für den öffentlichen Personenverkehr auf ihrem Gemeindegebiet bestellen.
 
-###### Art. 17\* Grundsatz
+<sup>2</sup> Sie trägt die Kosten des von ihr bestellten Angebots.
 
-<sup>1</sup> Politische Gemeinden, denen aus der Förderungsmassnahme unmittelbarer Nutzen erwächst, tragen die nichtgedeckten anrechenbaren Kosten.
+###### Art. 16 Linien ins Ausland
 
-<sup>2</sup> Diese Bestimmung wird auf technische Massnahmen nach Art. 8 dieses Erlasses nicht angewendet.\*
+<sup>1</sup> Kanton und politische Gemeinden gewähren bei Linien ins Ausland nur für den im Kanton liegenden Teil eine Abgeltung.
 
-<sup>3</sup> Die nichtgedeckten anrechenbaren Kosten aus Tarifverbunden werden nach Art. 4 des Einführungsgesetzes zum eidgenössischen Eisenbahngesetz vom 7. Februar 1971[^9] auf die politischen Gemeinden verteilt.\*
+<sup>2</sup> Für den Linienabschnitt im Ausland kann eine Abgeltung gewährt werden, wenn das Angebot überwiegend schweizerischem Verkehr dient.
 
-###### Art. 18 Vorschüsse
+###### Art. 17 Fahrzeuge a) Gleichstellung von Menschen mit Behinderung
 
-<sup>1</sup> Der Staat kann Beiträge der politischen Gemeinden bevorschussen.
+<sup>1</sup> Kanton und politische Gemeinden können Beiträge an die Mehrkosten einer vorzeitigen[^9] Anpassung von Fahrzeugen an die Vorgaben des BG über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen vom 13. Dezember 2002[^10] gewähren.
 
-<sup>2</sup> Die Gemeinden verzinsen die Vorschüsse.
+<sup>2</sup> Der Beitrag wird als einmalige Abgeltung an das Transportunternehmen ausgerichtet.
 
-## (3.3.) 3. Rückerstattung von Beiträgen
+###### Art. 18 b) Massnahmen zur Steigerung der Energieeffizienz
 
-###### Art. 19 Pflicht zur Rückerstattung
+<sup>1</sup> Kanton und politische Gemeinden können Beiträge an die Mehrkosten, die durch Massnahmen zur Steigerung der Energieeffizienz von Fahrzeugen entstehen, gewähren.
 
-<sup>1</sup> Beiträge sind ganz oder teilweise zurückzuerstatten, wenn der Beitragsempfänger:
+<sup>2</sup> Der Beitrag wird als einmalige oder als wiederkehrende Abgeltung an das Transportunternehmen ausgerichtet.
 
-- a) seine Pflichten nicht erfüllt;
-- b)\* Verkehrseinrichtungen ohne Zustimmung der Regierung veräussert, Dritten darüber ein Verfügungsrecht einräumt oder ihrem Zweck entfremdet;
-- c) den Betrieb einstellt oder dieser zwangsliquidiert wird;
-- d) die Konzession verliert.
+## (3.3) 3. Weitere Beiträge
 
-<sup>2</sup> …\*
+###### Art. 19 Tarifverbund
 
-## (3.4.) 4. Zusatzleistungen und Tariferleichterungen
+<sup>1</sup> Kanton und politische Gemeinden können Beiträge gewähren an:
 
-###### Art. 20 Eidgenössische Transportgesetzgebung
+- a) die Verwaltungskosten eines Tarifverbundes;
+- b) die bei den Transportunternehmen durch den Tarifverbund entstehenden Einnahmenausfälle.
 
-<sup>1</sup> Der Staat kann Zusatzleistungen und Tariferleichterungen nach der eidgenössischen Transportgesetzgebung[^10] verlangen. Die Übernahme der Entschädigung durch den Staat und die politischen Gemeinden richtet sich nach Art. 14 und 17 dieses Gesetzes.
+<sup>2</sup> Ausgenommen sind Verwaltungskosten und Einnahmenausfälle, die durch Abgeltungen abgedeckt werden.
 
-## (3.5.) 5. Beiträge aus verkehrsrelevanten Einrichtungen\*
+<sup>3</sup> Der Beitrag wird an die Trägerschaft des Tarifverbundes ausgerichtet.
 
-###### Art. 20a\* Beitragspflicht a) Grundsatz
+###### Art. 20 Koordination
 
-<sup>1</sup> Die Betreiberin oder der Betreiber einer verkehrsrelevanten Einrichtung beteiligt sich an der Abgeltung der ungedeckten Kosten des öffentlichen Verkehrs, wenn die Einrichtung:
+<sup>1</sup> Der Kanton kann Beiträge für die Koordination nach Art. 4 Abs. 1 dieses Erlasses gewähren.
+
+<sup>2</sup> Der Beitrag wird an die koordinierende Organisation ausgerichtet. Beiträge an eine politische Gemeinde sind ausgeschlossen.
+
+###### Art. 21 Projekte betreffend Zusammenarbeit
+
+<sup>1</sup> Der Kanton kann Beiträge für Projekte, welche die Zusammenarbeit im öffentlichen Verkehr unterstützen, gewähren.
+
+<sup>2</sup> Der Beitrag wird an die Trägerschaft des Projekts ausgerichtet.
+
+# (4.) IV. Zuständigkeiten und Verfahren
+
+###### Art. 22 Grundsatz
+
+<sup>1</sup> Beiträge werden vom Kanton zugesprochen.
+
+<sup>2</sup> Ausgenommen sind Abgeltungen für Bestellungen der politischen Gemeinde nach Art. 15 dieses Erlasses. Diese werden von der politischen Gemeinde zugesprochen, die das Angebot bestellt hat.
+
+###### Art. 23 Zuständigkeit a) Kantonsrat
+
+<sup>1</sup> Der Kantonsrat beschliesst über Beiträge an die Infrastruktur, wenn der einzelne Beitrag Kanton und politische Gemeinden zusammen mit wenigstens 6 Mio. Franken belastet.
+
+###### Art. 24 b) Regierung
+
+<sup>1</sup> Die Regierung beschliesst über Beiträge an die Infrastruktur, wenn der einzelne Beitrag Kanton und politische Gemeinden zusammen mit weniger als 6 Mio. Franken und mehr als 1 Mio. Franken belastet.
+
+###### Art. 25 c) Departement
+
+<sup>1</sup> Das zuständige Departement:
+
+- a) bestellt zusammen mit dem Bund das Angebot des regionalen Personenverkehrs und spricht die entsprechenden Abgeltungen zu;
+- b) bestellt die weiteren Angebote, Angebotsverbesserungen und Tariferleichterungen und spricht die entsprechenden Abgeltungen zu;
+- c) beschliesst über Beiträge an die Infrastruktur, wenn der einzelne Beitrag Kanton und politische Gemeinden zusammen mit höchstens 1 Mio. Franken belastet;
+- d) spricht Abgeltungen nach Art. 17 und 18 sowie Beiträge nach Art. 19 ff. dieses Erlasses zu;
+- e) schliesst die Vereinbarungen über Beiträge ab;
+- f) überprüft jährlich, ob alle Angebote die Vorgaben an Wirtschaftlichkeit und Nachfrage erfüllen.
+
+###### Art. 26 Form der Beitragsgewährung
+
+<sup>1</sup> Beiträge werden schriftlich vereinbart oder verfügt. Vorbehalten bleiben die Formvorschriften des Bundesrechts.
+
+###### Art. 27 Anwendbares Recht a) Beiträge
+
+<sup>1</sup> Auf Beiträge, die nicht nach Bundesrecht ausgerichtet werden, finden folgende Bestimmungen des eidgenössischen Subventionsgesetzes vom 5. Oktober 1990[^11] sachgemäss Anwendung:
+
+- a) Gesuch und Auskunftspflicht[^12];
+- b) Überprüfung der Aufgabenerfüllung[^13];
+- c) Baubeginn und Anschaffungen[^14];
+- d) Projektänderungen[^15];
+- e) Nichterfüllung oder mangelhafte Erfüllung[^16];
+- f) Zweckentfremdung und Veräusserung[^17];
+- g) Widerruf der Beitragsverfügung[^18];
+- h) Rücktritt von der Vereinbarung[^19].
+
+###### Art. 28 b) Bestellverfahren
+
+<sup>1</sup> Das Bestellverfahren für Angebote, an die der Bund keine Leistungen erbringt, richtet sich sachgemäss nach den Bestimmungen für gemeinsame Bestellungen von Bund und Kantonen[^20]. Die zuständige Dienststelle des Kantons handelt anstelle des Bundesamtes für Verkehr.
+
+<sup>2</sup> Liegt für die Bestellperiode noch kein Budget vor, erfolgt die Bestellung unter dem Vorbehalt der Genehmigung des Budgets durch den Kantonsrat.
+
+###### Art. 29 c) Rechnungswesen von konzessionierten Transportunternehmen
+
+<sup>1</sup> Die Bestimmungen des Bundes über das Rechnungswesen von konzessionierten Transportunternehmen[^21] gelten sinngemäss für Unternehmen, die als Konzessionär Abgeltungen nach Art. 13 dieses Erlasses erhalten oder für den Konzessionär auf vertraglicher Basis Transportleistungen zur Erfüllung der Konzession erbringen.
+
+<sup>2</sup> Die zuständige Dienststelle des Kantons handelt anstelle des Bundesamtes für Verkehr.
+
+# (5.) V. Finanzierung und Auszahlung
+
+###### Art. 30 Form der Beiträge
+
+<sup>1</sup> Beiträge werden geleistet als:
+
+- a) A-fonds-perdu-Beitrag;
+- b) zinsvergünstigtes oder zinsloses Darlehen;
+- c) Bürgschaft für Darlehen Dritter;
+- d) Beteiligung an den Zinskosten von Vorfinanzierungen Dritter.
+
+###### Art. 31 Auszahlung durch Kanton
+
+<sup>1</sup> Der Kanton zahlt die Beiträge einschliesslich der Gemeindeanteile aus.
+
+<sup>2</sup> Ausgenommen sind Abgeltungen für Bestellungen der politischen Gemeinde nach Art. 15 dieses Erlasses. Diese werden von der politischen Gemeinde ausbezahlt, die das Angebot bestellt hat.
+
+###### Art. 32 Beteiligung der Gemeinden a) Grundsatz
+
+<sup>1</sup> Die politischen Gemeinden tragen zusammen 50 Prozent der Beiträge, die von Kanton und Gemeinden gemeinsam ausgerichtet werden.
+
+<sup>2</sup> Ausgenommen sind Abgeltungen für Versuchsbetriebe.
+
+<sup>3</sup> Die Beteiligung der politischen Gemeinden am Anteil des Kantons St.Gallen an der jährlichen Einlage in den Bahninfrastrukturfonds des Bundes beträgt jährlich höchstens 17 Mio. Franken.
+
+###### Art. 33 b) Verteilschlüssel
+
+<sup>1</sup> Die einzelnen Gemeindeanteile richten sich nach der Erschliessung der politischen Gemeinde durch den öffentlichen Verkehr und nach der Einwohnerzahl.
+
+<sup>2</sup> Die Erschliessung wird nach der Zahl der gewichteten fahrplanmässigen Abfahrten auf dem Gemeindegebiet bemessen.
+
+<sup>3</sup> Die Regierung regelt die Einzelheiten. Sie legt insbesondere fest:
+
+- a) die Faktoren für die Gewichtung der fahrplanmässigen Abfahrten;
+- b) die Voraussetzungen, unter denen die Abfahrten ganz oder teilweise einer anderen Gemeinde als der Standortgemeinde angerechnet werden können.
+
+###### Art. 34 c) Abgeltung für Versuchsbetriebe
+
+<sup>1</sup> Die Standortgemeinden tragen zusammen 50 Prozent der Abgeltung an den Versuchsbetrieb.
+
+<sup>2</sup> Sie regeln die interne Aufteilung der Abgeltung durch Vereinbarung.
+
+<sup>3</sup> Können sich die Standortgemeinden nicht einigen, verfügt das zuständige Departement die Aufteilung nach freiem Ermessen.
+
+# (6.) VI. Beiträge aus verkehrsrelevanten Einrichtungen
+
+###### Art. 35 Beitragspflicht a) Grundsatz
+
+<sup>1</sup> Die Betreiberin oder der Betreiber einer verkehrsrelevanten Einrichtung beteiligt sich an den Abgeltungen nach diesem Erlass, wenn die Einrichtung:
 
 - a) allein oder zusammen mit benachbarten verkehrsrelevanten Einrichtungen überwiegende Ursache dafür ist, dass der Standort durch den öffentlichen Verkehr neu erschlossen oder die bestehende Erschliessung ausgebaut wurde oder werden muss;
 - b) einen erheblichen Einfluss darauf hat, dass die bestehende Erschliessung des Standorts durch den öffentlichen Verkehr aufrecht erhalten werden muss;
@@ -195,24 +296,24 @@ als Gesetz:[^3]
 
 <sup>3</sup> Kann die verkehrsrelevante Einrichtung nicht einer bestimmten Betreiberin oder einem bestimmten Betreiber zugeordnet werden, ist die Grundeigentümerin oder der Grundeigentümer beitragspflichtig.
 
-###### Art. 20b\* b) Ausnahme
+###### Art. 36 b) Ausnahme
 
 <sup>1</sup> Keine Beitragspflicht besteht bei verkehrsrelevanten Einrichtungen, die von der öffentlichen Hand betrieben werden.
 
-###### Art. 20c\* Beitragshöhe a) Grundsatz
+###### Art. 37 Beitragshöhe a) Grundsatz
 
 <sup>1</sup> Die Beitragshöhe richtet sich nach den ungedeckten Kosten der Angebote des öffentlichen Verkehrs, welche die verkehrsrelevante Einrichtung erschliessen, und nach dem Nutzen aus diesen Angeboten für die Beitragspflichtige oder den Beitragspflichtigen.
 
 <sup>2</sup> Der Beitrag beträgt höchstens:
 
-- a) 75 Prozent der ungedeckten Kosten des bestellten Verkehrsangebots;
-- b) 100 Prozent der Abgeltung des Kantons nach Art. 1 Bst. c und Art. 2 des Einführungsgesetzes zum eidgenössischen Eisenbahngesetz vom 7. Februar 1971[^11].
+- a) 75 Prozent der laut Planrechnung ungedeckten Kosten des bestellten Verkehrsangebots;
+- b) 100 Prozent des st.gallischen Anteils an der Abgeltung nach Art. 12 dieses Erlasses.
 
-###### Art. 20d\* b) bei mehreren Beitragspflichtigen
+###### Art. 38 b) bei mehreren Beitragspflichtigen
 
-<sup>1</sup> Leisten mehrere Beitragspflichtige Beiträge an ein Angebot des öffentlichen Verkehrs, ist die Summe ihrer Beiträge nicht höher als der Höchstsatz nach Art. 20c Abs. 2 dieses Erlasses.
+<sup>1</sup> Leisten mehrere Beitragspflichtige Beiträge an ein Angebot des öffentlichen Verkehrs, ist die Summe ihrer Beiträge nicht höher als der Höchstsatz nach Art. 37 Abs. 2 dieses Erlasses.
 
-###### Art. 20e\* c) Festlegung 1. durch Vereinbarung
+###### Art. 39 c) Festlegung 1. durch Vereinbarung
 
 <sup>1</sup> Der Beitrag wird durch Vereinbarung zwischen der oder dem Beitragspflichtigen und der Standortgemeinde festgelegt.
 
@@ -220,252 +321,70 @@ als Gesetz:[^3]
 
 <sup>3</sup> Das zuständige Departement kann die Standortgemeinde anweisen, mit der Betreiberin oder dem Betreiber einer verkehrsrelevanten Einrichtung Verhandlungen über einen Beitrag aufzunehmen.
 
-###### Art. 20f\* 2. durch Verfügung
+###### Art. 40 2. durch Verfügung
 
 <sup>1</sup> Das zuständige Departement legt den Beitrag durch Verfügung fest, wenn:
 
 - a) sich die oder der Beitragspflichtige und die Standortgemeinde nicht auf einen Beitrag einigen können;
 - b) eine Vereinbarung nicht genehmigt wird und innert zwei Monaten nach Rechtskraft des Entscheids über die Nichtgenehmigung keine neue, genehmigungsfähige Vereinbarung zustande kommt.
 
-###### Art. 20g\* Bezug und Aufteilung der Beiträge
+###### Art. 41 Bezug und Aufteilung der Beiträge
 
 <sup>1</sup> Die Standortgemeinde zieht den Beitrag jährlich ein.
 
-<sup>2</sup> Der Beitrag wird nach den Bestimmungen der Einführungsgesetzgebung zum Eisenbahngesetz[^12] an den Gemeindeanteil angerechnet.
+<sup>2</sup> Der Beitrag wird an ihren Gemeindeanteil angerechnet.
 
-# (4.) IV. Organisation
+# (7.) VII. Schlussbestimmungen
 
-## (4.1.) 1. Behörden
+###### Art. 42 [^22]
 
-###### Art. 21\* Kantonsrat
+###### Art. 43 [^23]
 
-<sup>1</sup> Der Kantonsrat beschliesst:
+###### Art. 44 Übergangsbestimmungen
 
-- a) ein mehrjähriges Programm über die geplanten Förderungsmassnahmen und deren Finanzierung;
-- b) die Förderungsmassnahmen im Einzelnen und mit dem Voranschlag den erforderlichen Kredit;
-- c) Vorfinanzierungen und Beiträge an technische Massnahmen, die den Staat mit mehr als Fr. 6 000 000.– belasten.
+<sup>1</sup> Bestehende Vereinbarungen mit Betreibern von verkehrsrelevanten Einrichtungen über Beiträge an Angebote des öffentlichen Verkehrs dürfen von den Bestimmungen von Art. 35 bis Art. 37 dieses Erlasses abweichen:
 
-###### Art. 22\* Regierung a) Aufgaben
+- a) bis zum Ablauf der vereinbarten Geltungsdauer;
+- b) bis zur Kündigung der Vereinbarung;
+- c) bis zum Eintritt eines vereinbarten Auflösungsgrundes.
 
-<sup>1</sup> Die Regierung:
+###### Art. 45 [^24]
 
-- a) …
-- b) schliesst Vereinbarungen über Vorfinanzierungen und über technische Massnahmen ab;
-- c) beschliesst Vorfinanzierungen und Beiträge an technische Massnahmen bis Fr. 6 000 000.–;
-- d) stellt Pflicht und Umfang der Rückerstattung von Beiträgen fest.
-
-###### Art. 23 b) Anordnungen
-
-<sup>1</sup> Können sich die politischen Gemeinden über Förderungsmassnahmen oder Beitragsleistungen nicht einigen, so verfügt die Regierung.\*
-
-<sup>2</sup> Die Beiträge bemessen sich insbesondere nach der Bedeutung der Förderungsmassnahme für die einzelnen Gemeinden.
-
-<sup>3</sup> Die politischen Gemeinden und die zuständigen Regionalplanungsgruppen werden angehört.
-
-###### Art. 24 Departement
-
-<sup>1</sup> Das zuständige Departement:[^13]
-
-- a) vollzieht dieses Gesetz, soweit nichts anderes bestimmt ist;
-- b)\* setzt Beiträge für betriebliche Massnahmen bei Versuchsbetrieben sowie an Tarifverbunde fest und schliesst die Vereinbarungen ab;
-- c) kann die politischen Gemeinden, denen aus der Förderungsmassnahme unmittelbarer Nutzen erwächst, verpflichten, den Zugang zu Bahnhöfen und Haltestellen zu verbessern und Abstellplätze für Zweiräder zu bauen;
-- d) informiert über das Verkehrsangebot.
-
-## (4.2.) 2. Verkehrskommission
-
-###### Art. 25 Aufgabe
-
-<sup>1</sup> Die Verkehrskommission wird zu geplanten Förderungsmassnahmen angehört.
-
-###### Art. 26 Zusammensetzung
-
-<sup>1</sup> Der Verkehrskommission gehören an:
-
-- a) der Vorsteher des zuständigen Departementes[^14] als Vorsitzender;
-- b) je ein Vertreter der Regionalplanungsgruppen;
-- c) ein Vertreter des Bundes;
-- d)\* höchstens fünf von der Regierung gewählte Verkehrsfachleute.
-
-## (4.3.) 3. Verfahren
-
-###### Art. 27 Beitragsgesuch
-
-<sup>1</sup> Das Beitragsgesuch ist schriftlich einzureichen.
-
-<sup>2</sup> Ihm sind beizulegen:
-
-- a)\* für technische Massnahmen: Projektbeschrieb, Baupläne, Kostenvoranschlag, Angaben über die Finanzierung und Geschäftsbericht des Beitragsempfängers;
-- b)\* für betriebliche Massnahmen bei Versuchsbetrieben: Streckennetz, Fahrplanentwurf und Voranschlag der Erfolgsrechnung.
-
-###### Art. 28 Vereinbarung
-
-<sup>1</sup> Rechte und Pflichten der Beteiligten werden schriftlich vereinbart. Der Staat kann sich ein Mitwirkungsrecht ausbedingen.
-
-<sup>2</sup> Wird mit der Durchführung einer Massnahme ohne ausdrückliche Zustimmung vor Abschluss der Vereinbarung begonnen, so können Beiträge gekürzt werden.
-
-<sup>3</sup> Bis zu 80 Prozent des Beitrags können nach dem Stand der Arbeiten in Teilzahlungen geleistet werden.
-
-###### Art. 29 Abrechnungen
-
-<sup>1</sup> Mit der Schlussabrechnung über die technischen Massnahmen ist der Vollzug zu bestätigen.
-
-<sup>2</sup> Bei betrieblichen Massnahmen bei Versuchsbetrieben sind jährlich Geschäftsbericht und Erfolgsrechnung mit statistischen Angaben über Verkehrs- und Betriebsleistungen einzureichen.\*
-
-<sup>3</sup> Bei Tarifverbunden ist jährlich über die Einnahmenausfälle der beteiligten Verkehrsunternehmen schriftlich zu berichten.
-
-# (5.) V. Schlussbestimmungen
-
-###### Art. 30 [^15]
-
-###### Art. 31 [^16]
-
-###### Art. 32 Übergangsbestimmungen a) Staatsbeiträge
-
-<sup>1</sup> Staatsbeiträge werden zugesichert:
-
-- a)\* für technische Massnahmen, wenn diese im Hinblick auf den Fahrplanwechsel vom 31. Mai 1987 oder später in Betrieb genommen wurden und die Finanzierung nicht mit Eigenmitteln des Verkehrsunternehmens vorgesehen war. Die anrechenbaren Kosten werden um die Amortisationsbeträge bis zum Vollzugsbeginn dieses Gesetzes gekürzt;
-- b) für betriebliche Massnahmen und Tarifverbunde, wenn diese ab 31. Mai 1987 verwirklicht wurden.
-
-<sup>2</sup> Für betriebliche Massnahmen und Tarifverbunde werden Staatsbeiträge an die anrechenbaren Kosten nach Art. 13 lit. b und d dieses Gesetzes geleistet, wenn diese ab Vollzugsbeginn dieses Gesetzes entstehen.
-
-###### Art. 33\* …
-
-###### Art. 34 Vollzugsbeginn
-
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.\*
-
-###### Art. 35 Finanzreferendum
-
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^17] dem obligatorischen Finanzreferendum.
-
-nGS 40–76
+nGS 2016-015
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 40–76 | 25.09.1988 | 01.01.1989 |
-| Art. 1, Abs. 1 | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 2, Abs. 1 | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 3 | geändert | 45–77 | 03.08.2010 | *keine Angabe* |
-| Art. 7, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 7, Abs. 1, c) | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 7, Abs. 2 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 8, Abs. 1, c) | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 9, Abs. 1 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 9, Abs. 1, d) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 10 | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 13, Abs. 1, a) | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 13, Abs. 1, a) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 13, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 13, Abs. 1, c) | aufgehoben | 33–110 | 18.06.1997 | *keine Angabe* |
-| Art. 13, Abs. 1, d) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 14, Abs. 1 | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 14, Abs. 1, a) | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 14, Abs. 1, a) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 14, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 14, Abs. 1, c) | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 14, Abs. 1, d) | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 15, Abs. 1 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 15, Abs. 1, a) | aufgehoben | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 16 | aufgehoben | 32–102 | 06.11.1997 | *keine Angabe* |
-| Gliederungstitel 3.1<sup>bis</sup>. | eingefügt | 45–77 | 03.08.2010 | *keine Angabe* |
-| Art. 16<sup>bis</sup> | eingefügt | 45–77 | 03.08.2010 | *keine Angabe* |
-| Art. 17 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
-| Art. 17, Abs. 2 | geändert | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 17, Abs. 3 | eingefügt | 2013-006 | 06.08.2013 | 01.01.2014 |
-| Art. 19, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 19, Abs. 2 | aufgehoben | 33–110 | 18.06.1998 | *keine Angabe* |
-| Gliederungstitel 3.5. | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20a | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20b | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20c | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20d | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20e | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20f | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 20g | eingefügt | 2014-021 | 06.08.2013 | 01.01.2014 |
-| Art. 21 | geändert | 45–77 | 03.08.2010 | *keine Angabe* |
-| Art. 22 | geändert | 45–77 | 03.08.2010 | *keine Angabe* |
-| Art. 23, Abs. 1 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 24, Abs. 1, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 26, Abs. 1, d) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 27, Abs. 2, a) | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 27, Abs. 2, b) | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 29, Abs. 2 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
-| Art. 32, Abs. 1, a) | geändert | 33–110 | 18.06.1998 | *keine Angabe* |
-| Art. 33 | aufgehoben | 32–102 | 06.11.1997 | *keine Angabe* |
-| Art. 34, Abs. 1 | geändert | 32–19 | 09.01.1997 | *keine Angabe* |
+| Erlass | Grunderlass | 2016-015 | 17.11.2015 | 01.01.2016 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 25.09.1988 | 01.01.1989 | Erlass | Grunderlass | 40–76 |
-| 09.01.1997 | *keine Angabe* | Art. 7, Abs. 1, b) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 7, Abs. 2 | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 9, Abs. 1 | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 9, Abs. 1, d) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 13, Abs. 1, b) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 14, Abs. 1, b) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 15, Abs. 1 | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 15, Abs. 1, a) | aufgehoben | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 19, Abs. 1, b) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 23, Abs. 1 | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 24, Abs. 1, b) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 26, Abs. 1, d) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 27, Abs. 2, b) | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 29, Abs. 2 | geändert | 32–19 |
-| 09.01.1997 | *keine Angabe* | Art. 34, Abs. 1 | geändert | 32–19 |
-| 18.06.1997 | *keine Angabe* | Art. 13, Abs. 1, c) | aufgehoben | 33–110 |
-| 06.11.1997 | *keine Angabe* | Art. 16 | aufgehoben | 32–102 |
-| 06.11.1997 | *keine Angabe* | Art. 33 | aufgehoben | 32–102 |
-| 18.06.1998 | *keine Angabe* | Art. 1, Abs. 1 | geändert | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 2, Abs. 1 | geändert | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 7, Abs. 1, c) | aufgehoben | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 8, Abs. 1, c) | aufgehoben | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 10 | aufgehoben | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 13, Abs. 1, a) | geändert | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 14, Abs. 1, a) | geändert | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 14, Abs. 1, c) | aufgehoben | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 19, Abs. 2 | aufgehoben | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 27, Abs. 2, a) | geändert | 33–110 |
-| 18.06.1998 | *keine Angabe* | Art. 32, Abs. 1, a) | geändert | 33–110 |
-| 23.09.2007 | *keine Angabe* | Art. 17 | geändert | 43–38 |
-| 03.08.2010 | *keine Angabe* | Art. 3 | geändert | 45–77 |
-| 03.08.2010 | *keine Angabe* | Gliederungstitel 3.1<sup>bis</sup>. | eingefügt | 45–77 |
-| 03.08.2010 | *keine Angabe* | Art. 16<sup>bis</sup> | eingefügt | 45–77 |
-| 03.08.2010 | *keine Angabe* | Art. 21 | geändert | 45–77 |
-| 03.08.2010 | *keine Angabe* | Art. 22 | geändert | 45–77 |
-| 06.08.2013 | 01.01.2014 | Art. 13, Abs. 1, a) | geändert | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Art. 13, Abs. 1, d) | geändert | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Art. 14, Abs. 1 | geändert | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Art. 14, Abs. 1, a) | geändert | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Art. 14, Abs. 1, d) | geändert | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Art. 17, Abs. 2 | geändert | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Art. 17, Abs. 3 | eingefügt | 2013-006 |
-| 06.08.2013 | 01.01.2014 | Gliederungstitel 3.5. | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20a | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20b | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20c | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20d | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20e | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20f | eingefügt | 2014-021 |
-| 06.08.2013 | 01.01.2014 | Art. 20g | eingefügt | 2014-021 |
+| 17.11.2015 | 01.01.2016 | Erlass | Grunderlass | 2016-015 |
 
-[^1]: ABl 1987, 1999.
-[^2]: Aufgehoben, nGS 25-61 (sGS 111.1).
-[^3]: Abgekürzt GöV. nGS 23–80. Vom Grossen Rat erlassen am 13. April 1988; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 25. September 1988; in Vollzug ab 1. Januar 1989.
-[^4]: Art. 56 des eidgenössischen Eisenbahngesetzes vom 20. Dezember 1957, SR 742.101.
-[^5]: sGS 713.1.
-[^6]: Siehe Art. 22 lit. a dieses G.
-[^7]: Siehe Art. 22 lit. a dieses G.
-[^8]: Siehe Art. 22 lit. a dieses G.
-[^9]: sGS 713.1.
-[^10]: BG über den Transport im öffentlichen Verkehr (Transportgesetz) vom 4. Oktober 1985, SR 742.40; eidgV über den Transport im öffentlichen Verkehr (Transportverordnung) vom 5. November 1986, SR 742.401.
-[^11]: sGS 713.1.
-[^12]: Art. 3 und 7 Bst. d des Einführungsgesetzes zum eidgenössischen Eisenbahngesetz (sGS 713.1) sowie Art. 16 der Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz (sGS 713.11).
-[^13]: Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
-[^14]: Volkswirtschaftsdepartement; Art. 21 lit. d GeschR, sGS 141.3.
-[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^17]: sGS 125.1.
+[^1]: ABl 2014, 274 ff.
+[^2]: Abgekürzt GöV. Vom Kantonsrat erlassen am 16. September 2015; nach unbenützter Referendumsfrist rechtsgültig geworden am 17. November 2015; in Vollzug ab 1. Januar 2016.
+[^3]: Art. 57 des eidg Eisenbahngesetzes vom 20. Dezember 1957, SR 742.101.
+[^4]: Art. 58b des eidg Eisenbahngesetzes vom 20. Dezember 1957, SR 742.101.
+[^5]: Art. 58c des eidg Eisenbahngesetzes vom 20. Dezember 1957, SR 742.101.
+[^6]: Art. 49 Abs. 3 des eidg Eisenbahngesetzes vom 20. Dezember 1957, in der Fassung vom 21. Juni 2013, in Vollzug ab 1. Januar 2016.
+[^7]: Art. 28 Abs. 1 des BG über die Personenbeförderung vom 20. März 2009, SR 745.1.
+[^8]: Art. 28 Abs. 4 des BG über die Personenbeförderung vom 20. März 2009, SR 745.1, und Art. 30 ff. der eidgV über die Abgeltung des regionalen Personenverkehrs vom 11. November 2009, SR 745.16.
+[^9]: Art. 9 der eidgV über die behindertengerechte Gestaltung des öffentlichen Verkehrs vom 12. November 2003, SR 151.34.
+[^10]: SR 151.3.
+[^11]: BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^12]: Art. 11 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^13]: Art. 25 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^14]: Art. 26 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^15]: Art. 27 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^16]: Art. 28 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^17]: Art. 29 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^18]: Art. 30 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^19]: Art. 31 des BG über Finanzhilfen und Abgeltungen vom 5. Oktober 1990, SR 616.1.
+[^20]: Art. 31a ff. des BG über die Personenbeförderung vom 20. März 2009, SR 745.1, und Art. 11 ff. der eidgV über die Abgeltung des regionalen Personenverkehrs vom 11. November 2009, SR 745.16.
+[^21]: Art. 35 ff. des BG über die Personenbeförderung vom 20. März 2009, SR 745.1, und V des UVEK über das Rechnungswesen der konzessionierten Unternehmen vom 18. Januar 2011, SR 742.221.
+[^22]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^23]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^24]: Der Vollzugsbeginn wird nicht aufgeführt.
