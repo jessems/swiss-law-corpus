@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52066/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52069/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinaziun tar la lescha davart l'assicuranza d'edifizis dal
 chantun Grischun (ordinaziun tar la lescha davart
 l'assicuranza d'edifizis; OAE)
-dals 26-10-2010 (versiun dals 01-01-2015)
+dals 26-10-2010 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -66,8 +66,9 @@ a)
 ils indrizs e las construcziuns liadas al lieu che cumpletteschan l'edifizi e che
 appartegnan al proprietari da l'edifizi, al locatari, al fittadin u al gestiunari dal
 stabiliment;
-b)
-stabiliments per producir energia alternativa.
+b) * stabiliments per producir energia alternativa;
+c) * construcziuns annexas ch'èn colliadas fixamain cun l'edifizi sco bargias,
+garaschas, pergolas.
 2
 Chaussas secundaras han il medem destin sco la chaussa principala.
 3
@@ -99,13 +100,13 @@ l'assicuranza da bains movibels.
 Art. 5
 Edifizis betg assicurads
 1
-Betg assicurads èn edifizis cun ina valur da nov da main che 20 000 francs.
+Betg assicurads èn edifizis cun custs da construcziun da main che 20 000 francs. *
 Art. 6
-Objects sumegliants ad edifizis
 1
-Objects sumegliants ad edifizis èn products immobigliars da l'activitad da
-construcziun ch'èn construids or da material durabel e che na valan betg sco edifizis
-en il senn da la lescha.
+…*
+
+Objects sumegliants ad edifizis
+
 Art. 7
 Resalva persunala
 1
@@ -380,7 +381,9 @@ Debitur da las premias
 Il quint da premias sto vegnir pajà da quella persuna ch'è proprietaria da l'edifizi il
 mument da la facturaziun.
 2
-La premia vegn messa a quint en total per edifizi. *
+Sch'in edifizi è en proprietad da pliras persunas, designeschan quellas ina
+represchentanza ch'è cumpetenta per la facturaziun. En cas che quai vegn tralaschà,
+designescha l'assicuranza d'edifizis la represchentanza. *
 3
 En cas da proprietad en condomini è la cuminanza da proprietaris en condomini la
 debitura da la premia. *
@@ -417,7 +420,6 @@ Tschains da l'indemnisaziun per il donn
 Donns da passa 20 000 francs vegnan tschainsids. Ils tschains vegnan pajads per la
 valur actuala. Prestaziuns supplementaras tenor l'artitgel 39 da la lescha na vegnan
 betg tschainsidas.
-
 7
 
 830.110
@@ -433,10 +435,10 @@ Il tschains correspunda al tschains da referenza da l'uffizi federal d'abitaziun
 Art. 34
 Dretg transitoric
 1
-La divisiun dals edifizis en classas d'edifizis e da supplement tenor las disposiziuns
-executivas vertentas, inclusiv eventualas reducziuns per las premias supplementaras,
-valan fin a la proxima stimaziun uffiziala respectivamain fin che l'assicuranza
-d'edifizis fa in nov giudicament da las ristgas.
+La divisiun dals edifizis en classas d'edifizis tenor las disposiziuns executivas
+vertentas e l'incassament d'ina premia da ristga elementara per edifizi valan fin a la
+proxima stimaziun uffiziala respectivamain fin che l'assicuranza d'edifizis fa in nov
+giudicament da las ristgas. *
 Art. 34a *
 
 Disposiziuns transitoricas tar la revisiun parziala dals 25 da
@@ -445,12 +447,41 @@ november 2014
 Tut ils quints da premias ch'èn vegnids fatgs a partir dal 1. da schaner 2015 inclusiv
 ils quints da premias per las assicuranzas per il temp da construcziun vegnan
 calculads tenor il nov reglament da tariffas.
+Art. 34b *
+
+Disposiziun transitorica tar la revisiun parziala dals 30 da zercladur
+2015
+1
+Las proprietarias ed ils proprietaris sco er las administraturas ed ils administraturs
+da proprietad collectiva d'edifizis e d'objects sumegliants ad edifizis che n'èn betg pli
+assicurads suenter questa revisiun parziala vegnan infurmads il pli tard 3 mais avant
+che la revisiun parziala entra en vigur davart l'exclusiun da lur edifizis ed objects da
+l'assicuranza.
+2
+Edifizis che n'eran betg assicurads obligatoricamain avant che questa revisiun
+parziala è entrada en vigur e ch'èn integrads da nov en l'assicuranza, èn assicurads a
+partir da:
+a)
+la dumonda a l'assicuranza d'edifizis;
+b)
+la dumonda a l'uffizi da stimaziun;
+c)
+la proxima stimaziun da revisiun.
 Art. 35
 Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur ensemen cun la lescha davart l'assicuranza
 d'edifizis dal chantun Grischun dals 15 da zercladur 20101).
+
+1)
+
+8
+
+1. da schaner 2011
+
+830.110
 2
+
 Ils suandants relaschs vegnan abolids per quest termin:
 a)
 disposiziuns executivas tar la lescha davart l'assicuranza d'edifizis dal chantun
@@ -467,21 +498,19 @@ da bains movibels dals 11 da schaner 19715);
 e)
 ordinaziun davart la stimaziun da donns dals 10 da december 1970 6).
 
-1)
 2)
 3)
 4)
 5)
 6)
 
-8
-
-1. da schaner 2011
 CUL 2000, 3894; DG 830.120
 CUL 1970, 392; DG 830.200
 CUL 1993, 2915; DG 830.300
 CUL 1971, DG 830.400
 CUL 1990, 2420; DG 830.500
+
+9
 
 830.110
 
@@ -529,6 +558,15 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+
+10
 
 Entrada en vigur
 01-01-2011
@@ -573,6 +611,13 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -617,6 +662,13 @@ Art. 29 al. 2
 Art. 29 al. 3
 Art. 30 al. 2
 Art. 34a
+Art. 3 al. 1, b)
+Art. 3 al. 1, c)
+Art. 5 al. 1
+Art. 6 al. 1
+Art. 29 al. 2
+Art. 34 al. 1
+Art. 34b
 
 Modificaziun
 emprima versiun
@@ -661,6 +713,13 @@ midada
 integraziun
 integraziun
 integraziun
+midada
+integraziun
+midada
+aboliziun
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2014-032
@@ -704,14 +763,23 @@ Publicaziun en la CUL
 2014-032
 2014-032
 2014-032
-
-9
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
+2015-020
 
 830.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 1, b)
+Art. 3 al. 1, c)
+Art. 5 al. 1
+Art. 6 al. 1
 Art. 9 al. 4
 Art. 11 al. 1
 Art. 11 al. 1, c)
@@ -750,14 +818,19 @@ Art. 24
 Art. 28 al. 1
 Art. 28 al. 3
 Art. 29 al. 2
+Art. 29 al. 2
 Art. 29 al. 3
 Art. 30 al. 2
+Art. 34 al. 1
 Art. 34a
-
-10
+Art. 34b
 
 Conclus
 26-10-2010
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 25-11-2014
 25-11-2014
 25-11-2014
@@ -796,12 +869,19 @@ Conclus
 25-11-2014
 25-11-2014
 25-11-2014
+30-06-2015
 25-11-2014
 25-11-2014
+30-06-2015
 25-11-2014
+30-06-2015
 
 Entrada en vigur
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2015
 01-01-2015
 01-01-2015
@@ -840,12 +920,19 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2016
 01-01-2015
 01-01-2015
+01-01-2016
 01-01-2015
+01-01-2016
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+midada
+aboliziun
 integraziun
 midada
 midada
@@ -884,11 +971,18 @@ aboliziun
 midada
 midada
 midada
+midada
 integraziun
+integraziun
+midada
 integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-020
+2015-020
+2015-020
+2015-020
 2014-032
 2014-032
 2014-032
@@ -927,6 +1021,11 @@ Publicaziun en la CUL
 2014-032
 2014-032
 2014-032
+2015-020
 2014-032
 2014-032
+2015-020
 2014-032
+2015-020
+
+11
