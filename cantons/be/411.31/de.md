@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.31"
 title: "Grossratsbeschluss betreffend die Umschreibung der römisch-katholischen Kirchgemeinden des Kantons Bern"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/118386/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/118393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21492"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Grossratsbeschluss
 betreffend die Umschreibung der römisch- katholischen Kirchgemeinden
 des Kantons Bern
-vom 06.06.2012 (Stand 01.01.2015)
+vom 06.06.2012 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 108 der Kantonsverfassung (KV) 1), Artikel 8 des Gesetzes
@@ -26,8 +26,8 @@ beschliesst:
 Art. 1
 Kirchgemeinden
 1
-Die Kirchgemeinden der römisch-katholischen Landeskirche des Kantons sind
-im Anhang umschrieben.
+Die Kirchgemeinden der römisch-katholischen Landeskirche des Kantons
+sind im Anhang umschrieben.
 Art. 2
 Namen der Kirchgemeinden
 1
@@ -43,8 +43,8 @@ Mit Bewilligung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirekt
 4
 
 Französischsprachige Kirchgemeinden im deutschsprachigen Kantonsteil und
-deutschsprachige Kirchgemeinden im französischsprachigen Kantonsteil führen
-einen Namen in ihrer Sprache. Pfarrämter einer sprachlichen Minderheit in einer anderssprachigen Mehrheitskirchgemeinde dürfen in ihren amtlichen Dokumenten eine Übersetzung des Kirchgemeindenamens verwenden.
+deutschsprachige Kirchgemeinden im französischsprachigen Kantonsteil führen einen Namen in ihrer Sprache. Pfarrämter einer sprachlichen Minderheit in
+einer anderssprachigen Mehrheitskirchgemeinde dürfen in ihren amtlichen Dokumenten eine Übersetzung des Kirchgemeindenamens verwenden.
 
 1)
 
@@ -54,9 +54,9 @@ BSG 410.11
 12-89
 2)
 
-2
-
 411.31
+
+2
 
 Art. 3
 Beziehung zu den Einwohnergemeindegrenzen
@@ -71,8 +71,7 @@ a
 b
 
 Durchschneidet die Grenze ein Grundstück, muss sie verlegt werden. Die
-neue Grenze verläuft entweder entlang einer Grundstückgrenze oder einer
-natürlichen Grenze (Bachbett, Weg, Strasse, Eisenbahn).
+neue Grenze verläuft entweder entlang einer Grundstückgrenze oder einer natürlichen Grenze (Bachbett, Weg, Strasse, Eisenbahn).
 Grenzen gemäss Buchstabe a können durch Verfügung der zuständigen
 Stelle der Justiz-, Gemeinde- und Kirchendirektion verlegt werden,
 1. wenn die beteiligten Kirchgemeinden und die unmittelbar betroffenen
@@ -134,8 +133,7 @@ Verwaltungsregion Seeland, Verwaltungskreis Biel/Bienne
 
 Kirchgemeinde Biel und Umgebung umfassend die Gemeinden:
 a
-Bellmund, Biel/Bienne, Evilard, Brügg, Ipsach, Ligerz, Nidau, Orpund,
-Port, Safnern, Sutz-Lattrigen und Twann-Tüscherz;
+Bellmund, Biel/Bienne, Evilard, Brügg, Ipsach, Ligerz, Nidau, Orpund, Port, Safnern, Sutz-Lattrigen und Twann-Tüscherz;
 b * vom französischsprachigen Verwaltungskreis Berner Jura die
 Einwohnergemeinden Orvin, Péry-La Heutte, Romont (BE) und Sauge.
 Kirchgemeinde Pieterlen umfassend die Gemeinden: Lengnau b. Biel,
@@ -157,13 +155,12 @@ Merzligen, Müntschemier, Oberwil bei Büren, Radelfingen, Rüti bei
 Büren, Schüpfen, Seedorf (BE), Siselen, Studen, Täuffelen, Treiten,
 Tschugg, Vinelz, Walperswil, Wengi und Worben;
 b
-vom Verwaltungskreis Biel/Bienne die Gemeinden Aegerten, Mörigen,
-Scheuren und Schwadernau.
-
-4
-Art. A1-4
+vom Verwaltungskreis Biel/Bienne die Gemeinden Aegerten, Mörigen, Scheuren und Schwadernau.
 
 411.31
+Art. A1-4
+
+4
 Verwaltungsregion Emmental-Oberaargau, Verwaltungskreis
 Oberaargau
 
@@ -188,9 +185,7 @@ Oberburg, Rüegsau, Rumendingen, Rüti bei Lyssach und Wynigen;
 b
 vom Verwaltungskreis Bern-Mittelland die Einwohnergemeinde Bäriswil.
 12. Kirchgemeinde Utzenstorf umfassend:
-a
-die Gebiete der Einwohnergemeinden Aefligen, Alchenstorf, Bätterkinden, Ersigen, Hellsau, Höchstetten, Kernenried, Kirchberg, Koppigen, Niederösch, Oberösch, Rüdtligen-Alchenflüh, Utzenstorf, Wiler
-bei Utzenstorf, Willadingen und Zielebach;
+a * die Gebiete der Einwohnergemeinden Aefligen, Alchenstorf, Bätterkinden, Ersigen, Hellsau, Höchstetten, Kernenried, Kirchberg, Koppigen, Rüdtligen-Alchenflüh, Utzenstorf, Wiler bei Utzenstorf, Willadingen und Zielebach;
 b * vom Verwaltungskreis Bern-Mittelland die Einwohnergemeinde Fraubrunnen.
 13. Kirchgemeinde Langnau i. E. umfassend: die Einwohnergemeinden Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub und Trubschachen.
 Art. A1-6
@@ -199,9 +194,7 @@ Deutschsprachige Verwaltungsregion Bern-Mittelland, Verwaltungskreis Bern-Mittel
 1
 14. Römisch-katholische Gesamtkirchgemeinde Bern und Umgebung umfassend:
 14.1 Kirchgemeinde Dreifaltigkeit, Bern, umfassend: das Stadtgebiet links der
-Aare, ohne die den Kirchgemeinden St. Antonius, St. Mauritius, St. Michael und Heiligkreuz zugeteilten Gebiete und vom rechten Aareufer das untere Kirchenfeld von der Schönaubrücke längs des nordwestlichen Randes
-des Dählhölzliwaldes bis zum Jubiläumsplatz, von da der Luisenstrasse
-folgend bis zur Englischen Anlage und zur Aare hinunter.
+Aare, ohne die den Kirchgemeinden St. Antonius, St. Mauritius, St. Michael und Heiligkreuz zugeteilten Gebiete und vom rechten Aareufer das untere Kirchenfeld von der Schönaubrücke längs des nordwestlichen Randes des Dählhölzliwaldes bis zum Jubiläumsplatz, von da der Luisenstrasse folgend bis zur Englischen Anlage und zur Aare hinunter.
 
 5
 
@@ -211,8 +204,8 @@ folgend bis zur Englischen Anlage und zur Aare hinunter.
 Aare, nach Süden begrenzt durch die Nydeggbrücke, hinweg durch den
 Alten Aargauerstalden und die Ostermundigenstrasse bis zur Einmündung
 des Pulverweges, diesem folgend bis zur Bolligenstrasse, die Bolligenstrasse nach Nordosten bis zur Kreuzung mit dem Schermenweg, dem
-Schermenweg nach Nordwest bis zum Wankdorfplatz, Papiermühlestrasse
-nach Norden bis zur Gemeindegrenze Ittigen, dieser entlang zur Aare hinunter.
+Schermenweg nach Nordwest bis zum Wankdorfplatz, Papiermühlestrasse nach Norden bis zur Gemeindegrenze Ittigen, dieser entlang zur Aare
+hinunter.
 14.3 Kirchgemeinde St. Antonius, Bern-Bümpliz, umfassend:
 a
 von der Stadt Bern das Gebiet südlich der Linie Murtenstrasse, Bümplizstrasse (exklusive), Unterführung der Bümplizstrasse/Bern–Neuenburg-Bahn, der Bahnlinie Bern–Neuenburg folgend bis zur
@@ -239,28 +232,28 @@ die Einwohnergemeinde Muri.
 a
 die Einwohnergemeinde Ostermundigen;
 
-6
-
 411.31
 b
 
+6
+
 das Stadtgebiet, das nicht der Kirchgemeinde St. Marien zugeteilt ist
-und im Süden durch die Ostermundigenstrasse zwischen Einmündung Pulverweg und Gemeindegrenze gegen die Kirchgemeinde Bruderklaus abgetrennt wird;
+und im Süden durch die Ostermundigenstrasse zwischen Einmündung Pulverweg und Gemeindegrenze gegen die Kirchgemeinde
+Bruderklaus abgetrennt wird;
 c
 die Einwohnergemeinden Bolligen und Ittigen, ohne das zur Kirchgemeinde Heiligkreuz gehörende Gebiet (Worblaufen), begrenzt ab
 Gemeindegrenze Bern durch die Autobahn A1, sowie die Einwohnergemeinde Stettlen.
 14.7 Kirchgemeinde St. Martin, Worb, umfassend: die Einwohnergemeinden
 Vechigen und Worb.
 14.8 Kirchgemeinde St. Franziskus, Zollikofen, umfassend die Einwohnergemeinden:
-a * Bangerten b. Dieterswil, Deisswil bei Münchenbuchsee, Diemerswil,
-Jegenstorf, Iffwil, Kirchlindach (ausgenommen Herrenschwanden und
-Stuckishaus), Mattstetten, Moosseedorf, Münchenbuchsee, UrtenenSchönbühl, Wiggiswil, Zollikofen und Zuzwil;
-b * Bangerten und Rapperswil.
+a * Deisswil bei Münchenbuchsee, Diemerswil, Jegenstorf, Iffwil, Kirchlindach (ausgenommen Herrenschwanden und Stuckishaus), Mattstetten, Moosseedorf, Münchenbuchsee, Urtenen-Schönbühl, Wiggiswil, Zollikofen und Zuzwil;
+b * Rapperswil.
 14.9 Kirchgemeinde Heiligkreuz, Bern, umfassend:
 a
 das Stadtgebiet Engehalbinsel, nördlich der Linie Stauwehr–Studerstrasse–Seftausteg;
 b
-die Einwohnergemeinde Bremgarten, von der Einwohnergemeinde Ittigen das Gebiet westlich der Autobahn A1 (Worblaufen), von der
+die Einwohnergemeinde Bremgarten, von der Einwohnergemeinde
+Ittigen das Gebiet westlich der Autobahn A1 (Worblaufen), von der
 Einwohnergemeinde Kirchlindach die Ortschaften Herrenschwanden
 und Stuckishaus (inkl. Halensiedlung), Meikirch, von der Einwohnergemeinde Wohlen die Ortschaften Uettligen und Oberdettigen.
 14.10
@@ -291,13 +284,13 @@ Osten bis zur Grenze der Gemeinde Kehrsatz;
 c
 die Einwohnergemeinden Belp, Gelterfingen, Kaufdorf, Kehrsatz, Kirchenthurnen, Niedermuhlern, Rümligen, Toffen und Wald BE.
 14.12 Paroisse de langue française de Berne et environs: umfassend die Gebiete der zur Gesamtkirchgemeinde Bern und Umgebung zusammengeschlossenen Kirchgemeinden. Sie besteht aus allen römisch-katholischen
-Konfessionsangehörigen französischer Sprache. Die Mitglieder der französisch römisch-katholischen Kirchgemeinde können in die Kirchgemeinde
-des Wohnortes übertreten.
+Konfessionsangehörigen französischer Sprache. Die Mitglieder der französisch römisch-katholischen Kirchgemeinde können in die Kirchgemeinde des Wohnortes übertreten.
 2
 
 15. * Kirchgemeinde Konolfingen umfassend: die Gebiete der Einwohnergemeinden Arni, Biglen, Bowil, Brenzikofen, Freimettigen, Grosshöchstetten,
 Häutligen, Herbligen, Konolfingen, Landiswil, Linden, Mirchel, Niederhünigen, Oberdiessbach, Oberhünigen Oberthal, Oppligen, Schlosswil, Walkringen und Zäziwil.
-16. * Kirchgemeinde Münsingen umfassend: die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen, Tägertschi und Wichtrach.
+16. * Kirchgemeinde Münsingen umfassend: die Gebiete der Einwohnergemeinden Allmendingen, Kiesen, Münsingen, Rubigen, Tägertschi und
+Wichtrach.
 Art. A1-7
 
 Deutschsprachige Verwaltungsregion Oberland, Verwaltungskreis
@@ -306,16 +299,16 @@ Thun
 1
 
 17. Kirchgemeinde Thun umfassend:
-a * die Einwohnergemeinden des Verwaltungskreises Thun ohne die Ortschaften Niederstocken und Oberstocken der Einwohnergemeinde
-Stocken-Höfen und Reutigen;
+a * die Einwohnergemeinden des Verwaltungskreises Thun ohne die
+Ortschaften Niederstocken und Oberstocken der Einwohnergemeinde Stocken-Höfen und Reutigen;
 b
 vom Verwaltungskreis Bern-Mittelland die Gebiete der Einwohnergemeinden Gerzensee, Jaberg, Kirchdorf, Lohnstorf, Mühledorf BE,
 Mühlethurnen, Noflen, Riggisberg und Rüeggisberg.
 
-8
+411.31
 Art. A1-8
 
-411.31
+8
 Verwaltungskreis Obersimmental-Saanen
 
 1
@@ -336,8 +329,7 @@ die Einwohnergemeinden Gemischten Gemeinden Aeschi bei Spiez,
 Därstetten, Diemtigen, Erlenbach im Simmental, Krattigen, Oberwil
 im Simmental, Spiez und Wimmis;
 b
-vom Verwaltungskreis Thun die Einwohnergemeinden Niederstocken,
-Oberstocken und Reutigen.
+vom Verwaltungskreis Thun die Einwohnergemeinden Niederstocken, Oberstocken und Reutigen.
 Art. A1-10 Verwaltungskreis Interlaken-Oberhasli
 1
 
@@ -409,6 +401,18 @@ Inkrafttreten
 
 01.01.2015
 
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
+28.10.2015
+
+01.01.2016
+
 Element
 Erlass
 Art. A1-1 Abs. 1,
@@ -433,6 +437,12 @@ Art. A1-1 Abs. 1,
 2.
 Art. A1-2 Abs. 1,
 7., b
+Art. A1-5 Abs. 1,
+12., a
+Art. A1-6 Abs. 1,
+14.8, a
+Art. A1-6 Abs. 1,
+14.8, b
 
 Änderung
 Erstfassung
@@ -482,9 +492,21 @@ geändert
 
 14-110
 
-10
+geändert
+
+15-88
+
+geändert
+
+15-88
+
+geändert
+
+15-88
 
 411.31
+
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -498,9 +520,15 @@ Art. A1-2 Abs. 1,
 Art. A1-3 Abs. 1,
 9., a
 Art. A1-5 Abs. 1,
+12., a
+Art. A1-5 Abs. 1,
 12., b
 Art. A1-6 Abs. 1,
 14.8, a
+Art. A1-6 Abs. 1,
+14.8, a
+Art. A1-6 Abs. 1,
+14.8, b
 Art. A1-6 Abs. 1,
 14.8, b
 Art. A1-6 Abs. 2,
@@ -552,6 +580,14 @@ geändert
 
 13-97
 
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
 06.11.2013
 
 01.01.2014
@@ -568,6 +604,14 @@ geändert
 
 13-100
 
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
+
 06.11.2013
 
 01.01.2014
@@ -575,6 +619,14 @@ geändert
 geändert
 
 13-97
+
+28.10.2015
+
+01.01.2016
+
+geändert
+
+15-88
 
 06.11.2013
 
