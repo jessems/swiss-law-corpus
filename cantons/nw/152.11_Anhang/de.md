@@ -3,16 +3,17 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/68055/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/68057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang Aufgaben und gliederung der Direktionen 1
+152.11_Anhang Aufgaben und Gliederung der Direktionen 1
 I.
 
 Staatskanzlei
+
 1 Die Staatskanzlei (STK) ist für folgende Aufgabenbereiche zuständig:
 
 a.
@@ -92,7 +93,7 @@ Datenschutz
 II.
 
 Finanzdirektion
-3 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Finanzdirektion (FD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -129,13 +130,13 @@ Finanzverwaltung
 Finanz- und Rechnungswesen
 
 2. 11
+3.
 
 Budget, Staatsrechnung, Finanzplanung
 
-3.
-
 Verwaltung des Finanzvermögens und der Fonds
 
+3a. 14
 4.
 
 Staatsanleihen, Darlehen
@@ -171,12 +172,11 @@ Mobiliar, Maschinen und Geräte
 12. 6
 c.
 
+Inkasso der Steuern (inkl. Feuerwehrpflichtersatz)
+
 Pflegefinanzierung (Beitragsleistungen)
 
 Steueramt
-
-d.
-
 1.
 
 Steuern von Kanton und Gemeinden
@@ -189,11 +189,11 @@ Direkte Bundessteuer
 
 Verrechnungssteuer
 
-4.
-
-Inkasso der Steuern (inkl. Feuerwehrpflichtersatz)
-
+4. 14
 5.
+d.
+
+…
 
 Schatzungen von Grundstücken, einschliesslich Steuerschatzung
 
@@ -212,9 +212,9 @@ Auszubildende
 
 4.
 
-Verwaltungsorganisation mit Führungsstruktur und –instrumenten sowie Organisationsentwicklung
+Verwaltungsorganisation mit Führungsstruktur und -instrumenten sowie Organisationsentwicklung
 
-4 Der Finanzdirektion sind zugewiesen:
+2 Der Finanzdirektion sind zugewiesen:
 
 a.
 
@@ -252,7 +252,7 @@ III.
 
 Baudirektion
 
-5 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Baudirektion (BD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -343,10 +343,8 @@ Amt für Raumentwicklung
 
 Raumordnung, Kantonsplanung und Ortsplanung
 
-1a. 12
-
-Baukoordination
-
+1a. 12 Baukoordination
+1b. 15 Zweitwohnungen
 2.
 
 Bauten und Anlagen ausserhalb der Bauzonen
@@ -365,7 +363,7 @@ Fusswege
 
 Projektbewilligungen gemäss Flurgenossenschaftsgesetzgebung
 
-6 Der Baudirektion sind zugewiesen:
+2 Der Baudirektion sind zugewiesen:
 
 a. 11
 
@@ -379,7 +377,7 @@ IV.
 
 Justiz- und Sicherheitsdirektion
 
-7 Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Justiz- und Sicherheitsdirektion (JSD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -405,9 +403,6 @@ Kommunikation und Öffentlichkeitsarbeit
 Controlling
 
 6. 11
-
-…
-
 7.
 
 Aufsicht über Gemeinden und Gemeindeverbände (ohne Rechnungswesen)
@@ -439,6 +434,8 @@ b.
 c.
 
 d.
+
+…
 
 …
 
@@ -537,6 +534,8 @@ Kriminal-, Verkehrs- und Sicherheitspolizei einschliesslich Staatsschutz
 
 Seepolizei
 
+e.
+
 3.
 
 Sprengstoffe
@@ -548,8 +547,6 @@ Waffen
 5.
 
 Strafregister
-
-e.
 
 Amt für Militär und Bevölkerungsschutz
 1.
@@ -580,7 +577,7 @@ Notorganisation, Führungsstab
 
 Nationale Sicherheitskooperation
 
-8 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
+2 Der Justiz- und Sicherheitsdirektion sind zugewiesen:
 
 a.
 
@@ -633,7 +630,7 @@ V.
 
 Bildungsdirektion
 
-9 Die Bildungsdirektion (BiD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Bildungsdirektion (BiD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -673,18 +670,20 @@ Ausbildungsbeiträge (Stipendien und Darlehen)
 Aufsicht über private Bildungsinstitutionen
 
 Amt für Volksschulen und Sport
+
 1.
 
 Volksschulen
 
 1a. 3
-2.
+
+c.
 
 Sonderpädagogik
 
-Heilpädagogische Schule
+2.
 
-c.
+Heilpädagogische Schule
 
 3.
 
@@ -763,7 +762,7 @@ Denkmalpflege
 
 Kulturgüterschutz (ohne Archivbereich)
 
-10 Der Bildungsdirektion sind zugewiesen:
+2 Der Bildungsdirektion sind zugewiesen:
 
 a.
 
@@ -785,11 +784,9 @@ VI.
 
 Landwirtschafts- und Umweltdirektion
 
-11 Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Landwirtschafts- und Umweltdirektion (LUD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
-
-b.
 
 Direktionssekretariat
 1.
@@ -813,6 +810,7 @@ Kommunikation und Öffentlichkeitsarbeit
 Controlling
 
 6.
+b.
 
 Beziehungen zu den Korporationen
 
@@ -820,10 +818,6 @@ Amt für Landwirtschaft
 1.
 
 Förderung der Landwirtschaft
-
-c.
-
-d.
 
 2.
 
@@ -846,9 +840,13 @@ Viehversicherung
 
 baulicher und stofflicher Gewässerschutz in der Landwirtschaft
 
-7.
+7. 13
 
-Wohnbausanierung
+c.
+
+d.
+
+…
 
 8.
 
@@ -964,7 +962,7 @@ Bergregal, Nutzung des Untergrundes
 
 Kantonsgeologie
 
-12 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
+2 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
 
 a.
 
@@ -974,7 +972,7 @@ VII.
 
 Gesundheits- und Sozialdirektion
 
-13 Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
+1 Die Gesundheits- und Sozialdirektion (GSD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -1022,7 +1020,7 @@ Institutionen im Gesundheitswesen
 
 4.
 
-Patientenrechte und –pflichten
+Patientenrechte und -pflichten
 
 5.
 
@@ -1081,19 +1079,21 @@ Sozialhilfe (ohne Bereich Amt für Asyl und Flüchtlinge)
 
 3.
 
-Pflegekinderaufsicht und –bewilligung
+Pflegekinderaufsicht und -bewilligung
 
 4.
 
 Adoption
 
 5. 8
-6.
-
-Amtsbeistandschaft
-Bewährungshilfe
 
 d.
+
+Amtsbeistandschaft
+
+6.
+
+Bewährungshilfe
 
 7.
 
@@ -1123,7 +1123,7 @@ aufgenommene Personen sowie für anerkannte Flüchtlinge
 
 Rückkehrberatung
 
-14 Der Gesundheits- und Sozialdirektion sind zugewiesen:
+2 Der Gesundheits- und Sozialdirektion sind zugewiesen:
 
 a.
 
@@ -1161,7 +1161,7 @@ VIII.
 
 Volkswirtschaftsdirektion
 
-15 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
+1 1 Die Volkswirtschaftsdirektion (VD) ist für folgende Aufgabenbereiche zuständig:
 
 a.
 
@@ -1269,10 +1269,8 @@ Konsumkredit
 
 Wirtschaftliche Landesversorgung
 
-18. 10
+18. 10 Bewilligung für das Anbieten von Risikoaktivitäten
 c.
-
-Bewilligung für das Anbieten von Risikoaktivitäten
 
 Betreibungs- und Konkursamt
 
@@ -1307,7 +1305,7 @@ Regionalpolitik
 
 Tourismus
 
-16 Der Volkswirtschaftsdirektion sind zugewiesen:
+2 Der Volkswirtschaftsdirektion sind zugewiesen:
 
 a.
 
@@ -1368,4 +1366,16 @@ Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1283; in Kraft
 
 12
 
-Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, 2144; in Kraft seit 1. Januar 2015
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014. 2144; in Kraft seit 1. Januar 2015
+
+13
+
+Fassung gemäss Regierungsratsbeschluss vom 22. September 2015, A 2015, 1518; in Kraft seit 1. Januar 2016
+
+14
+
+Fassung gemäss Regierungsratsbeschluss vom 1. Dezember 2015, A 2015, 1979; in Kraft seit 1. Januar 2016
+
+15
+
+Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2015, A 2015, 2025; in Kraft seit 1. Januar 2016
