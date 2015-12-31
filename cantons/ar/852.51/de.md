@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/803/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/1069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Interkantonalen Vereinbarung für Soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2013)
+vom 11.12.2007 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -31,7 +31,7 @@ verordnet:
 
 ###### Art. 2 Verbindungsstelle
 
-<sup>1</sup> Das Amt für Soziale Einrichtungen des Departements Gesundheit ist die Verbindungsstelle nach Art. 10 IVSE.
+<sup>1</sup> Das Amt für Soziale Einrichtungen des Departements Gesundheit und Soziales ist die Verbindungsstelle nach Art. 10 IVSE. \*
 
 <sup>2</sup> Im Anwendungsbereich von Art. 1 Abs. 2 melden die Einrichtungen die Aufnahme von Personen der Verbindungsstelle.
 
@@ -48,7 +48,7 @@ verordnet:
 
 ###### Art. 4 b) Zuständigkeit
 
-<sup>1</sup> Das Departement Gesundheit ist zuständig für den Entscheid über die Anerkennung. Für Einrichtungen gemäss Art. 3 lit. a und d erfolgt der Entscheid über die Anerkennung auf Antrag des für die fachliche Aufsicht zuständigen Departements.
+<sup>1</sup> Das Departement Gesundheit und Soziales ist zuständig für den Entscheid über die Anerkennung. Für Einrichtungen gemäss Art. 3 lit. a und d erfolgt der Entscheid über die Anerkennung auf Antrag des für die fachliche Aufsicht zuständigen Departements. \*
 
 ###### Art. 5 c) Voraussetzungen und Widerruf
 
@@ -70,8 +70,8 @@ verordnet:
 
 <sup>1</sup> Die wirtschaftliche Aufsicht übt aus:
 
-- a) Das Departement Gesundheit über die Einrichtungen nach Art. 3 lit. a – c mit Ausnahme des Teils Sonderschule der Sonderschulen mit Internat;
-- b) das Departement Bildung über die Einrichtungen nach Art. 3 lit. d sowie über den Teil Sonderschule der Sonderschulen mit Internat; Art. 4 bleibt vorbehalten. Das Departement Bildung informiert das Departement Gesundheit über die Ergebnisse.
+- a) \* Das Departement Gesundheit und Soziales über die Einrichtungen nach Art. 3 lit. a – c mit Ausnahme des Teils Sonderschule der Sonderschulen mit Internat;
+- b) \* das Departement Bildung und Kultur über die Einrichtungen nach Art. 3 lit. d sowie über den Teil Sonderschule der Sonderschulen mit Internat; Art. 4 bleibt vorbehalten. Das Departement Bildung und Kultur informiert das Departement Gesundheit und Soziales über die Ergebnisse.
 
 <sup>2</sup> Dem zuständigen Departement sind insbesondere einzureichen:
 
@@ -163,7 +163,7 @@ verordnet:
 
 ###### Art. 15 Beiträge der Unterhaltspflichtigen
 
-<sup>1</sup> Der Beitrag der oder des Unterhaltspflichtigen nach Art. 22 IVSE beträgt Fr. 25.– je Tag. Für die Sonderschulen mit Internat sowie für Einrichtungen der externen Sonderschulung gelten spezielle Vorschriften. Diese werden durch das Departement Bildung erlassen.
+<sup>1</sup> Der Beitrag der oder des Unterhaltspflichtigen nach Art. 22 IVSE beträgt Fr. 25.– je Tag. Für die Sonderschulen mit Internat sowie für Einrichtungen der externen Sonderschulung gelten spezielle Vorschriften. Diese werden durch das Departement Bildung und Kultur erlassen. \*
 
 <sup>2</sup> Von der Sozialhilfe übernommene Beiträge der Unterhaltspflichtigen werden nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^5] weiterverrechnet. Abweichende Vereinbarungen über gegenseitige Rückerstattungspflichten bleiben vorbehalten.
 
@@ -189,15 +189,25 @@ Lf. Nr. / Abl. 1056
 | 11.12.2012 | 01.01.2013 | Art. 9 Abs. 1, a), 3. | geändert | 1241 / 2012, S. 1504 |
 | 11.12.2012 | 01.01.2013 | Art. 12 Abs. 1 | geändert | 1241 / 2012, S. 1504 |
 | 11.12.2012 | 01.01.2013 | Art. 12 Abs. 3, a) | geändert | 1241 / 2012, S. 1504 |
+| 11.05.2015 | 01.01.2016 | Art. 2 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1, a) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1056 |
+| Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1, a) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 9 Abs. 1, a), 3. | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 12 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 12 Abs. 3, a) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: IVSE (bGS 852.5)
 [^2]: KV (bGS 111.1)
