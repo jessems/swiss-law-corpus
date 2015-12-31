@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/61872/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11690"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822d
 Tarifreglement
 für die Luzerner Psychiatrie
-vom 18. Januar 2008 (Stand 1. Januar 2014)
+vom 18. Januar 2008 (Stand 1. Januar 2016)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 20061, *
@@ -459,9 +459,8 @@ Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen L
 
 Taxpunktwerte
 Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte:
-a.
-Tarmed:
-Fr. 1.80
+a. * Tarmed:
+Fr. 1.70
 b.
 Eidgenössische Analysenliste:
 Fr. 1.–
@@ -544,6 +543,7 @@ Ingress
 § 17 Abs. 1
 § 20 Abs. 1
 § 24
+§ 24 Abs. 1, a.
 § 26
 § 26 Abs. 1
 § 27
@@ -558,6 +558,7 @@ Beschlussdatum
 15.12.2011
 13.12.2012
 15.12.2011
+17.12.2015
 15.12.2011
 13.12.2012
 13.12.2012
@@ -572,6 +573,7 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2012
+01.01.2016
 01.01.2012
 01.01.2013
 01.01.2013
@@ -589,6 +591,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 Fundstelle G
@@ -600,6 +603,7 @@ G 2012 404
 G 2011 408
 G 2012 404
 G 2011 408
+G 2015 376
 G 2011 408 | G 2012 12
 G 2012 404
 G 2012 404
@@ -623,6 +627,7 @@ Beschlussdatum
 13.12.2012
 13.12.2012
 21.11.2013
+17.12.2015
 
 Inkrafttreten
 01.02.2008
@@ -637,6 +642,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2014
+01.01.2016
 
 Element
 Erlass
@@ -651,6 +657,7 @@ Ingress
 § 27
 § 27a
 § 14 Abs. 1, a.
+§ 24 Abs. 1, a.
 
 Änderung
 Erstfassung
@@ -664,6 +671,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -679,3 +687,4 @@ G 2012 404
 G 2012 404
 G 2012 404
 G 2014 595
+G 2015 376
