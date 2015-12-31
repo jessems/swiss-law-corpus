@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20151001-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung, VUV)
-vom 19. Dezember 1983 (Stand am 1. Oktober 2015)
+vom 19. Dezember 1983 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -74,7 +74,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2 Die Vorschriften über die Verhütung von Berufsunfällen gelten nicht für:
 
@@ -133,9 +133,9 @@ SR 746.1
 Aufgehoben durch Ziff. II der V vom 6. Nov. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 4228).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 2. Kapitel:
 Pflichten der Arbeitgeber und der Arbeitnehmer im allgemeinen
@@ -194,7 +194,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2 Ist der gleichzeitige Einsatz mehrerer persönlicher Schutzausrüstungen notwendig,
 
@@ -255,9 +255,9 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 Eingefügt durch Ziff. I der V vom 6. Okt. 1997 (AS 1997 2374). Fassung gemäss Ziff. I
 der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1091).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 2 Die Übertragung solcher Aufgaben an einen Arbeitnehmer entbindet den Arbeitge-
 
@@ -330,7 +330,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2. Abschnitt: Pflichten des Arbeitnehmers
 Art. 11
@@ -388,11 +388,11 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
 
-832.30
-
-Verordnung
+Verordnung über die Unfallverhütung
 
 Art. 11b24
+
+832.30
 
 Richtlinien über die Beizugspflicht
 
@@ -455,7 +455,7 @@ SR 822.116
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 Art. 11dbis 28
 
@@ -526,9 +526,9 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2374).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 2 Die Arbeitsärzte nehmen die ärztlichen Untersuchungen vor, die zur Erfüllung
 
@@ -584,7 +584,7 @@ Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 3. Kapitel: Sicherheitsanforderungen
 1. Abschnitt: Gebäude und andere Konstruktionen
@@ -645,11 +645,11 @@ gestalten, dass sie von den Arbeitnehmern sicher begangen werden können.
 sturz von Arbeitnehmern verhindern.
 10
 
-832.30
-
-Verordnung
+Verordnung über die Unfallverhütung
 
 Art. 18
+
+832.30
 
 Ortsfeste Leitern
 
@@ -716,7 +716,7 @@ Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2 Auf Abschrankungen oder Geländer kann verzichtet oder ihre Höhe verringert
 
@@ -779,11 +779,11 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Anhang 4 Ziff. II 9 der V vom 19. Mai 2010 über die Produktesicherheit,
 in Kraft seit 1. Juli 2010 (AS 2010 2583).
 
-832.30
-
-Verordnung
+Verordnung über die Unfallverhütung
 
 Art. 26
+
+832.30
 
 Gestaltung und Reinigung
 
@@ -840,7 +840,7 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 832.30
 Art. 29
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 Zündquellen
 
@@ -901,11 +901,11 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1393).
 
-832.30
-
-Verordnung
+Verordnung über die Unfallverhütung
 
 Art. 32
+
+832.30
 
 Feuerungsanlagen für technische Zwecke
 
@@ -962,7 +962,7 @@ Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 3. Abschnitt: Arbeitsumgebung
 Art. 3351
@@ -1026,11 +1026,11 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 
-832.30
-
-Verordnung
+Verordnung über die Unfallverhütung
 
 Art. 37
+
+832.30
 
 Instandhaltung und Abfallbeseitigung
 
@@ -1090,7 +1090,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 832.30
 Art. 40
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 Brandbekämpfung
 
@@ -1153,9 +1153,9 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 3683).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 men getroffen werden, die aufgrund der Eigenschaften dieser Stoffe notwendig
 sind.61
@@ -1214,7 +1214,7 @@ Bezeichnung gemäss Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 entscheidet auf gemeinsamen Antrag der SUVA und des SECO über die Einzelheiten dieser Mitwirkung, insbesondere über die Zuständigkeit zum Erlass von
 Verfügungen.64
@@ -1292,7 +1292,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 
-Verordnung
+Verordnung über die Unfallverhütung
 
 832.30
 
@@ -1353,7 +1353,7 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 832.30
 2.
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 kombinierte Transportsysteme, die namentlich aus Band- und Kettenförderern, Becherwerken, Hänge- und Rollenbahnen, Dreh-, Verschiebe- und
 Kippvorrichtungen, Spezialwarenaufzügen, Hebebühnen oder Stapelkranen
@@ -1420,11 +1420,11 @@ erlassen.
 Eingefügt durch Art. 17 Abs. 2 der Druckgeräteverwendungsverordnung vom
 15. Juni 2007, in Kraft seit 1. Juli 2007 (AS 2007 2943).
 
-832.30
-
-Verordnung
+Verordnung über die Unfallverhütung
 
 Art. 51
+
+832.30
 
 Fachorganisationen
 
@@ -1493,7 +1493,7 @@ Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 19
 832.30
 c.
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 die Information und Instruktion der Arbeitgeber und Arbeitnehmer im Betrieb sowie die Information der Durchführungsorgane und die Aus- und Weiterbildung ihrer Mitarbeiter fördern;
 
@@ -1551,9 +1551,9 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1393).
 Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 b.
 
@@ -1612,7 +1612,7 @@ zung zusammen und koordiniert gleichartige Bestrebungen.
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 Dritter Titel: Vollzug der Vorschriften über die Arbeitssicherheit
 1. Kapitel: Kontrolle, Anordnungen und Vollstreckung
@@ -1668,9 +1668,9 @@ Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 Eingefügt durch Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2374).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 2 In dringenden Fällen verzichtet das Durchführungsorgan auf die Ermahnung und
 
@@ -1727,7 +1727,7 @@ Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2 Die
 
@@ -1786,9 +1786,9 @@ SR 172.021
 Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 2 Bevor der Arbeitgeber den Antrag stellt, muss er die betroffenen Arbeitnehmer
 
@@ -1865,7 +1865,7 @@ SR 822.111
 832.30
 c.
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 folgende Betriebsdaten:
 1. Identifikationsnummer des Betriebs gemäss der Verordnung vom
@@ -1929,9 +1929,9 @@ technischen und organisatorischen Massnahmen, damit ihre Daten vor Verlust und
 SR 431.903
 SR 431.03
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder Entwendung geschützt
 sind.
@@ -1989,7 +1989,7 @@ allgemeine Erfahrung und die Erkenntnisse der Wissenschaft berücksichtigen. Sin
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 die Betriebsverhältnisse nicht genügend abgeklärt oder ist das Ausmass der Gefährdung nicht voraussehbar, so kann eine Unterstellung vorläufig für die Dauer von
 höchstens vier Jahren verfügt werden.
@@ -2031,24 +2031,24 @@ Ausnahmen von der Meldepflicht bewilligen.
 2 Den Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen unter-
 
 stehende Arbeitnehmer, über deren Eignung kein Entscheid vorliegt, müssen spätestens 30 Tage nach Empfang der Mitteilung der SUVA ärztlich untersucht werden.
-3 Arbeitnehmer, die für Arbeiten unter Druckluft, wie Caisson- oder Taucherarbei-
+3 Arbeitnehmer, die für Arbeiten im Überdruck wie Bauarbeiten in Druckluft und
 
-ten, vorgesehen sind, müssen sofort gemeldet werden. Die Eintrittsuntersuchung
-muss vor der Arbeitsaufnahme erfolgen. Der Arbeitnehmer darf nicht bei der gefährdenden Arbeit beschäftigt werden, bevor die SUVA zu seiner Eignung Stellung
-bezogen hat.
+Taucherarbeiten vorgesehen sind, müssen sofort gemeldet werden. Die Eintrittsuntersuchung muss vor der Arbeitsaufnahme erfolgen. Der Arbeitnehmer darf nicht bei
 
 32
 
+Verordnung über die Unfallverhütung
+
 832.30
 
-Verordnung
-
+der gefährdenden Arbeit beschäftigt werden, bevor die Suva dazu Stellung bezogen
+hat.92
 4 Die SUVA kann auch bei anderen Tätigkeiten und Expositionen die Eintrittsunter-
 
 suchungen vor der Arbeitsaufnahme durchführen lassen oder selbst durchführen,
 wenn bereits kurzdauernde Einsätze zu einer Gefährdung der Arbeitnehmer führen
 können oder der Eignungsentscheid für die weitere Ausbildung der Arbeitnehmer
-bedeutsam ist.92
+bedeutsam ist.93
 Art. 73
 
 Kontrolluntersuchungen
@@ -2087,28 +2087,31 @@ während welcher der Arbeitnehmer ihr ausgesetzt war, angeben. Die Entscheide
 3 Das Kontrollbüchlein wird vom Arbeitgeber aufbewahrt. Dieser hat es bei der
 
 Auflösung des Arbeitsverhältnisses dem Arbeitnehmer zuhanden des neuen Arbeitgebers auszuhändigen.
-Art. 77
+92
 
-Nichterfüllung der Untersuchungspflicht
+93
 
-1 Wird eine Eintrittsuntersuchung oder eine Kontrolluntersuchung nicht fristgerecht
-
-durchgeführt, so darf der Arbeitnehmer bei der gefährdenden Arbeit nicht beschäf92
-
+Fassung gemäss Art. 61 der V vom 15. April 2015 über die Sicherheit der Arbeitnehmerinnen und Arbeitnehmer bei Arbeiten im Überdruck, in Kraft seit 1. Jan. 2016
+(AS 2015 1187).
 Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
 
 33
 
 832.30
+Art. 77
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
-tigt oder weiterbeschäftigt werden, solange die Untersuchung nicht nachgeholt worden ist und die SUVA zur Eignungsfrage (Art. 78) nicht Stellung genommen hat.
+Nichterfüllung der Untersuchungspflicht
+
+1 Wird eine Eintrittsuntersuchung oder eine Kontrolluntersuchung nicht fristgerecht
+
+durchgeführt, so darf der Arbeitnehmer bei der gefährdenden Arbeit nicht beschäftigt oder weiterbeschäftigt werden, solange die Untersuchung nicht nachgeholt worden ist und die SUVA zur Eignungsfrage (Art. 78) nicht Stellung genommen hat.
 2 Entzieht sich der Arbeitnehmer einer Vorsorgeuntersuchung und erwirbt er in der
 
 Folge eine damit zusammenhängende Berufskrankheit, verschlimmert sich diese
 oder erleidet er wegen der in seiner Person liegenden Gefährdung einen Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG gekürzt
-oder verweigert.93
+oder verweigert.94
 
 3. Kapitel: Ausschluss gefährdeter Arbeitnehmer
 Art. 78
@@ -2123,7 +2126,7 @@ mit.
 2 Die Nichteignung kann nur dann verfügt werden, wenn der Arbeitnehmer bei der
 
 weiteren Ausübung seiner bisherigen Tätigkeit einer erheblichen Gefährdung ausgesetzt ist. Sie kann befristet oder dauernd sein. Die Verfügung muss auf die Beratungs- und Entschädigungsmöglichkeiten (Art. 82, 83 und 86) verweisen.
-3 …94
+3 …95
 
 Art. 79
 
@@ -2141,12 +2144,9 @@ Wirkung der Entscheide
 
 Frist gültig, für die eine Kontrolluntersuchung (Art. 73) angesetzt worden ist. Die
 Gültigkeit endet jedoch vorzeitig, wenn die Eignung in der Zwischenzeit durch
-Krankheitserscheinungen oder einen Unfall in Frage gestellt wird. In diesem Falle
-muss der Arbeitgeber die SUVA orientieren.
-2 Lautet die Verfügung auf bedingte Eignung, so hat der Arbeitnehmer die ihm zum
-Schutz seiner Gesundheit auferlegten Verpflichtungen einzuhalten.
-93
+
 94
+95
 
 34
 
@@ -2155,10 +2155,14 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994, mit
 Wirkung seit 1. Okt. 1994 (AS 1994 1947).
 
+Verordnung über die Unfallverhütung
+
 832.30
 
-Verordnung
-
+Krankheitserscheinungen oder einen Unfall in Frage gestellt wird. In diesem Falle
+muss der Arbeitgeber die SUVA orientieren.
+2 Lautet die Verfügung auf bedingte Eignung, so hat der Arbeitnehmer die ihm zum
+Schutz seiner Gesundheit auferlegten Verpflichtungen einzuhalten.
 3 Lautet eine Verfügung auf befristete oder dauernde Nichteignung, so darf der
 
 Arbeitnehmer die gefährdende Arbeit nicht oder nicht vor Ablauf der angesetzten
@@ -2166,7 +2170,7 @@ Frist aufnehmen. Ist er bereits mit einer solchen Arbeit beschäftigt, so muss e
 auf den von der SUVA festgesetzten Zeitpunkt verlassen.
 4 Der Arbeitgeber ist für den Vollzug der Verfügung mitverantwortlich.
 
-Art. 8195
+Art. 8196
 
 Nichtbefolgung einer Verfügung
 
@@ -2183,27 +2187,16 @@ Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer kann vo
 der SUVA persönliche Beratung beanspruchen. Die SUVA hat ihn über die praktische Tragweite des Ausschlusses umfassend zu informieren und ihm die Stellen
 bekannt zu geben, an die er sich bei der Suche eines geeigneten Arbeitsplatzes
 wenden kann.
-Art. 82a96
+Art. 82a97
 
 Gebühren
 
-Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198297 über
+Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198298 über
 die Unfallversicherung gilt sinngemäss.
 
-2. Abschnitt: Übergangstaggeld
-Art. 83
-
-Anspruch
-
-Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer erhält
-vom Versicherer ein Übergangstaggeld, wenn er wegen des Ausschlusses für kurze
-Zeit in erhebliche erwerbliche Schwierigkeiten gerät, insbesondere wenn er seinen
-Arbeitsplatz unverzüglich verlassen muss und keinen Lohn mehr beanspruchen
-kann.
-
-95
 96
 97
+98
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3921).
@@ -2215,8 +2208,18 @@ SR 832.202
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
+2. Abschnitt: Übergangstaggeld
+Art. 83
+
+Anspruch
+
+Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer erhält
+vom Versicherer ein Übergangstaggeld, wenn er wegen des Ausschlusses für kurze
+Zeit in erhebliche erwerbliche Schwierigkeiten gerät, insbesondere wenn er seinen
+Arbeitsplatz unverzüglich verlassen muss und keinen Lohn mehr beanspruchen
+kann.
 Art. 84
 
 Höhe und Dauer
@@ -2231,7 +2234,7 @@ Art. 85
 Auszahlung
 
 1 Das Übergangstaggeld wird monatlich im Nachhinein ausbezahlt.
-2 …98
+2 …99
 
 3. Abschnitt: Übergangsentschädigung
 Art. 86
@@ -2262,24 +2265,23 @@ ein entsprechendes Gesuch stellt.
 
 2 Konnte der Arbeitnehmer innerhalb der in Absatz 1 Buchstabe b erwähnten Frist
 
-von zwei Jahren wegen Krankheit, Mutterschaft, Unfall, Militärdienst oder Arbeitslosigkeit die gefährdende Arbeit während mehr als einem Monat nicht ausüben, so
-wird die Frist um die Dauer der Verhinderung verlängert.
-3 Hat der Arbeitnehmer die gefährdende Arbeit einzig deshalb nicht während der in
-
-Absatz 1 Buchstabe b festgesetzten Dauer von 300 Tagen verrichtet, weil dies angesichts der Art dieser Arbeit praktisch ausgeschlossen war, so hat er trotzdem Anspruch auf die Übergangsentschädigung, wenn er die Arbeit regelmässig ausgeübt
-hat.
-
-98
+von zwei Jahren wegen Krankheit, Mutterschaft, Unfall, Militärdienst oder Arbeits99
 
 36
 
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3921).
 
+Verordnung über die Unfallverhütung
+
 832.30
 
-Verordnung
+losigkeit die gefährdende Arbeit während mehr als einem Monat nicht ausüben, so
+wird die Frist um die Dauer der Verhinderung verlängert.
+3 Hat der Arbeitnehmer die gefährdende Arbeit einzig deshalb nicht während der in
 
+Absatz 1 Buchstabe b festgesetzten Dauer von 300 Tagen verrichtet, weil dies angesichts der Art dieser Arbeit praktisch ausgeschlossen war, so hat er trotzdem Anspruch auf die Übergangsentschädigung, wenn er die Arbeit regelmässig ausgeübt
+hat.
 Art. 87
 
 Höhe und Dauer
@@ -2295,7 +2297,7 @@ Berufskrankheit, die mit der in der Verfügung bezeichneten Arbeit zusammenhäng
 so kann die Übergangsentschädigung an diese Leistungen ganz oder teilweise angerechnet werden.
 3 Die Übergangsentschädigung wird während höchstens vier Jahren ausgerichtet.
 
-Art. 8899
+Art. 88100
 
 Auszahlung
 
@@ -2307,14 +2309,29 @@ Art. 89
 1 Trifft das Übergangstaggeld oder die Übergangsentschädigung mit anderen Sozial-
 
 versicherungsleistungen zusammen, so wird es oder sie nach Artikel 69 ATSG
-gekürzt.100
+gekürzt.101
 2 Die Übergangsentschädigung wird nach Artikel 21 Absätze 1 und 4 ATSG gekürzt
 
-oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:101
+oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:102
 a.
 
 die Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen
 nicht befolgt hat;
+
+100
+
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+101 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+102 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+
+37
+
+832.30
+
+Kranken- und Unfallversicherung
 
 b.
 
@@ -2323,21 +2340,6 @@ die verbotene Arbeit nicht aufgegeben hat oder
 c.
 
 die Auflagen einer bedingten Eignungsverfügung nicht eingehalten hat.
-
-99
-
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-100 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-101 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-
-37
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
 
 Fünfter Titel: Finanzierung
 1. Kapitel: Arbeitssicherheit
@@ -2375,7 +2377,7 @@ e.
 
 die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission;
 
-f.102 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 12. Juni 2009103 über die Produktesicherheit im Bereich der
+f.103 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 12. Juni 2009104 über die Produktesicherheit im Bereich der
 Arbeitssicherheit.
 Art. 92
 
@@ -2383,22 +2385,21 @@ Verwendung des Prämienzuschlages
 
 Die SUVA führt über die Verwendung des Prämienzuschlages eine gesonderte
 Rechnung, die sie mit einem Bericht alljährlich bis Ende Juli des folgenden Jahres
-dem Bundesrat zur Genehmigung und der Koordinationskommission zur Kenntnis
-unterbreitet. Der genehmigte Bericht wird der Öffentlichkeit zugänglich gemacht.
-
-102
+103
 
 Eingefügt durch Ziff. II 1 der V vom 27. März 2002 (AS 2002 853). Fassung gemäss
 Anhang 4 Ziff. II 9 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit
 1. Juli 2010 (AS 2010 2583).
-103 SR 930.11
+104 SR 930.11
 
 38
 
+Verordnung über die Unfallverhütung
+
 832.30
 
-Verordnung
-
+dem Bundesrat zur Genehmigung und der Koordinationskommission zur Kenntnis
+unterbreitet. Der genehmigte Bericht wird der Öffentlichkeit zugänglich gemacht.
 Art. 93
 
 Voranschlag
@@ -2462,7 +2463,7 @@ Verhütung von Berufsunfällen und Berufskrankheiten befreit.
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2. Kapitel: Verhütung von Nichtberufsunfällen
 Art. 98
@@ -2506,23 +2507,23 @@ Nichtberufsunfällen für die BfU.
 2 Die Versicherer rechnen über die Verwendung des Prämienzuschlages gesondert
 ab.
 
-Art. 101104
+Art. 101105
 
 Sechster Titel: …
-Art. 102 und 103105
+Art. 102 und 103106
 
-104
+105
 
 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
 (AS 2000 2917).
-105 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+106 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 3921).
 
 40
 
-832.30
+Verordnung über die Unfallverhütung
 
-Verordnung
+832.30
 
 Siebter Titel: Schlussbestimmungen
 Art. 104
@@ -2539,29 +2540,29 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 23. Dezember 1960106 über die Verhütung von Berufskrankheiten;
+die Verordnung vom 23. Dezember 1960107 über die Verhütung von Berufskrankheiten;
 
 b.
 
-die Verordnung vom 8. Mai 1968107 über die Koordination der Durchführung des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes
+die Verordnung vom 8. Mai 1968108 über die Koordination der Durchführung des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes
 auf dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
 
 c.
 
-die Verfügung vom 9. Februar 1970108 des Eidgenössischen Departementes
+die Verfügung vom 9. Februar 1970109 des Eidgenössischen Departementes
 des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 1965109 betreffend Zusammensetzung und Entschädigung der gemäss
+die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 1965110 betreffend Zusammensetzung und Entschädigung der gemäss
 Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
 
 Art. 106
 
 Änderung bisherigen Rechts
 
-…110
-Art. 107111
+…111
+Art. 107112
 Art. 108
 
 Übergangsbestimmungen
@@ -2570,14 +2571,14 @@ Art. 108
 
 schen Weisungen sowie die rechtskräftigen Verfügungen über die Unterstellung von
 Betrieben unter die Vorschriften über die medizinischen Vorbeugungsmassnahmen
-der Verordnung vom 23. Dezember 1960112 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung
+der Verordnung vom 23. Dezember 1960113 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung
 oder Nichteignung.
-106
 107
 108
 109
 110
 111
+112
 
 [AS 1960 1660]
 [AS 1968 617]
@@ -2586,13 +2587,13 @@ oder Nichteignung.
 Die Änderungen können unter AS 1983 1968 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 1. April 2015, mit Wirkung seit 1. Okt. 2015
 (AS 2015 1091).
-112 [AS 1960 1660]
+113 [AS 1960 1660]
 
 41
 
 832.30
 
-Verhütung von Unfällen und Berufskrankheiten
+Kranken- und Unfallversicherung
 
 2 Bestehende Gebäude und andere Konstruktionen sowie bestehende technische Ein-
 
@@ -2611,11 +2612,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmung der Änderung vom 1. Juni 1993113
+Schlussbestimmung der Änderung vom 1. Juni 1993114
 Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
 dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel 11b.
 
-113
+114
 
 42
 
