@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51065/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51066/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Lescha davart la giurisdicziun administrativa (LGA)
-dals 31-08-2006 (versiun dals 01-01-2011)
+dals 31-08-2006 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -32,11 +32,11 @@ Persunas privatas han il medem status sco in'autoritad administrativa, uschenava
 ch'ellas decidan ademplind las incumbensas publicas che vegnan delegadas ad ellas
 dal chantun.
 Art. 2
-Autoritads cirquitalas e communalas
+Autoritads regiunalas e communalas *
 1
-Per la procedura administrativa davant autoritads cirquitalas e communalas vegnan
+Per la procedura administrativa davant autoritads regiunalas e communalas vegnan
 applitgads ils princips generals da procedura sco er las disposiziuns davart
-l'interpretaziun, davart la rectificaziun, davart la revisiun sco er davart l'execuziun.
+l'interpretaziun, davart la rectificaziun, davart la revisiun sco er davart l'execuziun. *
 
 1)
 2)
@@ -908,8 +908,7 @@ Cun il recurs pon vegnir fatgas valair:
 a)
 violaziuns da dretgs constituziunals e politics sco er dal princip da la
 precedenza dal dretg surordinà;
-b)
-violaziuns da l'autonomia da las vischnancas, dals circuls e d'autras
+b) * violaziuns da l'autonomia da las vischnancas, da las regiuns e d'autras
 corporaziuns da dretg public sco er da las baselgias chantunalas.
 Art. 60
 Termin
@@ -1392,6 +1391,9 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
+13-01-2015
+13-01-2015
 
 Entrada en vigur
 01-01-2007
@@ -1419,6 +1421,9 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -1446,6 +1451,9 @@ Art. 43 al. 2
 Art. 43 al. 2, c)
 Art. 43 al. 2, d)
 Art. 43 al. 3
+Art. 2
+Art. 2 al. 1
+Art. 59 al. 1, b)
 
 Modificaziun
 emprima versiun
@@ -1473,6 +1481,9 @@ midada
 integraziun
 integraziun
 midada
+midada dal titel
+midada
+midada
 
 Publicaziun en la CUL
 2010, 2551
@@ -1487,6 +1498,9 @@ Publicaziun en la CUL
 2010, 2551
 2010, 2551
 2010, 2551
+2015-005
+2015-005
+2015-005
 
 25
 
@@ -1495,6 +1509,8 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2
+Art. 2 al. 1
 Titel 2.1.
 Titel 2.1.2.
 Art. 6a
@@ -1507,6 +1523,7 @@ Art. 43 al. 2
 Art. 43 al. 2, c)
 Art. 43 al. 2, d)
 Art. 43 al. 3
+Art. 59 al. 1, b)
 Art. 63 al. 1, c)
 Art. 63 al. 1, d)
 Art. 63 al. 1, e)
@@ -1524,6 +1541,8 @@ Art. 85 al. 4
 
 Conclus
 31-08-2006
+13-01-2015
+13-01-2015
 16-06-2010
 16-06-2010
 16-06-2010
@@ -1536,6 +1555,7 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
 05-12-2006
 05-12-2006
 05-12-2006
@@ -1551,6 +1571,8 @@ Conclus
 
 Entrada en vigur
 01-01-2007
+01-01-2016
+01-01-2016
 01-01-2011
 01-01-2011
 01-01-2011
@@ -1563,6 +1585,7 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
 01-05-2007
 01-05-2007
 01-05-2007
@@ -1578,6 +1601,8 @@ Entrada en vigur
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
 midada
 midada
 integraziun
@@ -1594,6 +1619,7 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 midada
 integraziun
@@ -1604,6 +1630,8 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2015-005
+2015-005
 2010, 2551
 2010, 2551
 2010, 2551
@@ -1616,4 +1644,5 @@ Publicaziun en la CUL
 2010, 2551
 2010, 2551
 2010, 2551
+2015-005
 -
