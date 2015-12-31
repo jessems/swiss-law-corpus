@@ -3,172 +3,105 @@ jurisdiction: "AR"
 number: "621.12"
 title: "Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/7427/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.12/versions/1009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2053"
-format: "pdf"
+format: "lexwork"
 ---
 
 621.12
 
-Gesetz
-über die steuerbegünstigten
-Arbeitsbeschaffungsreserven
+Gesetz<br>über die steuerbegünstigten Arbeitsbeschaffungsreserven
+
 (ABRG)
-vom 24. April 1988 (Stand 1. Januar 1989)
+
+vom 24.04.1988 (Stand 01.01.2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
-gestützt auf Art. 15 und Art. 22 Abs. 1 des Bundesgesetzes vom 20. Dezember 19851) über die Bildung von steuerbegünstigten Arbeitsbeschaffungsreserven sowie auf Art. 30 Ziff. 1 der Kantonsverfassung,
+
+gestützt auf Art. 15 und Art. 22 Abs. 1 des Bundesgesetzes vom 20. Dezember 1985[^1] über die Bildung von steuerbegünstigten Arbeitsbeschaffungsreserven sowie auf Art. 30 Ziff. 1 der Kantonsverfassung,
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> Zur Förderung einer ausgeglichenen Konjunktur sowie zur Verhütung von Arbeitslosigkeit können die Unternehmen der privaten Wirtschaft durch jährliche Einlagen steuerbegünstigte Arbeitsbeschaffungsreserven bilden («Reserven »).[^2]
 
-Zur Förderung einer ausgeglichenen Konjunktur sowie zur Verhütung von
-Arbeitslosigkeit können die Unternehmen der privaten Wirtschaft durch jährliche Einlagen steuerbegünstigte Arbeitsbeschaffungsreserven bilden («Reserven »).2)
-2
+<sup>2</sup> Kanton und Gemeinden gewähren den Unternehmen, die nach dem Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven Reserven ausscheiden, Steuervergünstigungen.
 
-Kanton und Gemeinden gewähren den Unternehmen, die nach dem Bundesgesetz über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven
-Reserven ausscheiden, Steuervergünstigungen.
-3
+<sup>3</sup> Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten die Bestimmungen des Bundesrechts.
 
-Soweit dieses Gesetz nichts Abweichendes bestimmt, gelten die Bestimmungen des Bundesrechts.
-Art. 2
+###### Art. 2 Berechtigte Unternehmen
 
-Berechtigte Unternehmen
+<sup>1</sup> Zur Bildung von Reserven sind Unternehmen mit mindestens zehn Arbeitnehmern berechtigt.[^3]
 
-1
+###### Art. 3 Jährliche Einlagen und Höchstbestand[^4]
 
-Zur Bildung von Reserven sind Unternehmen mit mindestens zehn Arbeitnehmern berechtigt.3)
+<sup>1</sup> Die jährlichen Einlagen gelten als geschäftsmässig begründet, soweit sie 15 Prozent der Berechnungsgrundlage[^5] nicht übersteigen und mindestens Fr. 10 000.– erreichen.
 
-1)
+<sup>2</sup> Die Reserven dürfen 20 Prozent der massgebenden jährlichen Lohnsumme im Sinne der AHV-Gesetzgebung nicht übersteigen. Der Regierungsrat kann diesen Satz für besonders kapitalintensive Unternehmen auf 30 Prozent erhöhen.
 
-SR 823.33
-Vgl. Art. 1 BG
-3)
-Im Einvernehmen mit dem Bundesrat im Sinne von Art. 2 Abs. 2 des BG
-2)
+###### Art. 4 Freigabe und Verwendung der Reservevermögen[^6]
 
-278
+<sup>1</sup> Soweit das Bundesgesetz für die Freigabe der Reservevermögen durch die Bundesbehörden die Mitwirkung der Kantone vorsieht, gilt das Departement Bau und Volkswirtschaft als zuständige Behörde. \*
 
-1
+###### Art. 5 Bemessung der Steuervergünstigung[^7]
 
-621.12
-Art. 3
+<sup>1</sup> Die jährlichen Einlagen in die Arbeitsbeschaffungsreserven gelten bei den direkten Steuern als geschäftsmässig begründete Aufwendungen.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Die Arbeitsbeschaffungsreserven sind steuerrechtlich den offenen Reserven gleichgestellt, die aus versteuertem Einkommen oder Reinertrag gebildet werden.
 
-Jährliche Einlagen und Höchstbestand1)
+###### Art. 6 Nachträgliche Besteuerung[^8]
 
-1
+<sup>1</sup> Kanton und Gemeinden besteuern den aufgelösten Reservenbetrag, wenn das Unternehmen:
 
-Die jährlichen Einlagen gelten als geschäftsmässig begründet, soweit sie
-15 Prozent der Berechnungsgrundlage2) nicht übersteigen und mindestens
-Fr. 10 000.– erreichen.
-2
+- a) den Verwendungsnachweis nicht ordnungsgemäss erbringt;
+- b) die Betriebstätigkeit einstellt;
+- c) den Sitz oder eine Betriebsstätte ins Ausland verlegt.
 
-Die Reserven dürfen 20 Prozent der massgebenden jährlichen Lohnsumme im Sinne der AHV-Gesetzgebung nicht übersteigen. Der Regierungsrat
-kann diesen Satz für besonders kapitalintensive Unternehmen auf 30 Prozent erhöhen.
-Art. 4
+<sup>2</sup> Auf dem aufgelösten Reservenbetrag ist getrennt vom übrigen Einkommen oder Ertrag eine volle Jahressteuer zum Höchstsatz geschuldet. Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
 
-Freigabe und Verwendung der Reservevermögen3)
+###### Art. 7 Verfahren[^9]
 
-1
+<sup>1</sup> Das Verfahren über die Festsetzung der Steuervergünstigung und die nachträgliche Besteuerung richtet sich nach den Bestimmungen des Steuergesetzes.
 
-Soweit das Bundesgesetz für die Freigabe der Reservevermögen durch die
-Bundesbehörden die Mitwirkung der Kantone vorsieht, gilt das Departement
-Volks- und Landwirtschaft als zuständige Behörde.
-Art. 5
+###### Art. 8 Strafbestimmungen[^10]
 
-Bemessung der Steuervergünstigung4)
+<sup>1</sup> Die unrechtmässige Erlangung einer Steuervergünstigung unterliegt den Strafbestimmungen des Steuergesetzes.
 
-1
+###### Art. 9 Vollzugsvorschriften
 
-Die jährlichen Einlagen in die Arbeitsbeschaffungsreserven gelten bei den
-direkten Steuern als geschäftsmässig begründete Aufwendungen.
-2
+<sup>1</sup> Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 
-Die Arbeitsbeschaffungsreserven sind steuerrechtlich den offenen Reserven gleichgestellt, die aus versteuertem Einkommen oder Reinertrag gebildet werden.
-Art. 6
+###### Art. 10 Inkrafttreten
 
-Nachträgliche Besteuerung5)
+<sup>1</sup> Dieses Gesetz findet erstmals Anwendung für die Veranlagung des Steuerjahres 1989.
 
-1
+<sup>2</sup> Reserven nach diesem Gesetz können erstmals für die in das Jahr 1988 fallenden Geschäftsabschlüsse gebildet werden.
 
-Kanton und Gemeinden besteuern den aufgelösten Reservenbetrag, wenn
-das Unternehmen:
-a)
-b)
-c)
+Lf. Nr. / Abl. 278
 
-1)
+# Änderungstabelle - Nach Beschluss
 
-den Verwendungsnachweis nicht ordnungsgemäss erbringt;
-die Betriebstätigkeit einstellt;
-den Sitz oder eine Betriebsstätte ins Ausland verlegt.
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 24.04.1988 | 01.01.1989 | Erlass | Erstfassung | 278 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
-Vgl. Art. 4 Abs. 1 und 2 BG
-Vgl. Art. 3 BG
-3)
-Vgl. Art. 8–13 BG
-4)
-Vgl. Art. 14 BG
-5)
-Vgl. Art. 16 BG
-2)
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 24.04.1988 | 01.01.1989 | Erstfassung | 278 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-Ausserrhodische Gesetzessammlung
-
-621.12
-
-2
-
-Auf dem aufgelösten Reservenbetrag ist getrennt vom übrigen Einkommen
-oder Ertrag eine volle Jahressteuer zum Höchstsatz geschuldet. Die Verrechnung mit Verlusten aus dem laufenden oder aus früheren Geschäftsjahren ist ausgeschlossen.
-Art. 7
-
-Verfahren1)
-
-1
-
-Das Verfahren über die Festsetzung der Steuervergünstigung und die
-nachträgliche Besteuerung richtet sich nach den Bestimmungen des Steuergesetzes.
-Art. 8
-
-Strafbestimmungen2)
-
-1
-
-Die unrechtmässige Erlangung einer Steuervergünstigung unterliegt den
-Strafbestimmungen des Steuergesetzes.
-Art. 9
-
-Vollzugsvorschriften
-
-1
-
-Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Vorschriften.
-Art. 10
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz findet erstmals Anwendung für die Veranlagung des Steuerjahres 1989.
-2
-
-Reserven nach diesem Gesetz können erstmals für die in das Jahr 1988
-fallenden Geschäftsabschlüsse gebildet werden.
-
-1)
-2)
-
-Vgl. Art. 69 ff. StG (bGS 621.11)
-Vgl. Art. 110 ff StG (bGS 621.11)
-
-3
+[^1]: SR 823.33
+[^2]: Vgl. Art. 1 BG
+[^3]: Im Einvernehmen mit dem Bundesrat im Sinne von Art. 2 Abs. 2 des BG
+[^4]: Vgl. Art. 4 Abs. 1 und 2 BG
+[^5]: Vgl. Art. 3 BG
+[^6]: Vgl. Art. 8–13 BG
+[^7]: Vgl. Art. 14 BG
+[^8]: Vgl. Art. 16 BG
+[^9]: Vgl. Art. 69 ff. StG (bGS 621.11)
+[^10]: Vgl. Art. 110 ff StG (bGS 621.11)
