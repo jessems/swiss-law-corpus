@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.11"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/45409/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8465"
 format: "pdf"
 ---
@@ -33,17 +33,9 @@ d) de protéger les pâturages boisés en raison de leurs fonctions et de
 leurs valeurs paysagère, naturelle et économique;
 e) de contribuer à protéger la population et les biens de grande valeur
 contre les catastrophes naturelles.
-2
-
-Elle définit les bases de la politique forestière cantonale.
-
-3
-
-Elle exécute et complète la législation forestière fédérale.
-
-4
-
-Elle régit l'ensemble des forêts sises sur le territoire cantonal.
+2 Elle définit les bases de la politique forestière cantonale.
+3 Elle exécute et complète la législation forestière fédérale.
+4 Elle régit l'ensemble des forêts sises sur le territoire cantonal.
 
 Terminologie
 
@@ -66,25 +58,21 @@ s'appliquent
 1
 
 921.11
-2
-
-Sont assimilés aux forêts :
+2 Sont assimilés aux forêts :
 
 a) les forêts pâturées, les pâturages boisés;
 b) les surfaces non boisées ou improductives d'un bien-fonds forestier,
 telles que les vides ou les surfaces occupées par des routes forestières
 ou d'autres constructions ou installations forestières;
 c) les biens-fonds faisant l'objet d'une obligation de reboiser.
-3
+3 Ne sont pas considérés comme forêts les groupes d'arbres ou d'arbustes
 
-Ne sont pas considérés comme forêts les groupes d'arbres ou d'arbustes
 isolés, les haies, les allées, les jardins, les parcs et les espaces verts, les
 cultures d'arbres en terrain nu destinées à une exploitation à court terme,
 ainsi que les buissons et les arbres situés sur ou à proximité immédiate
 des installations de barrages.
-4
+4 Les surfaces boisées qui atteignent ou dépassent les limites suivantes
 
-Les surfaces boisées qui atteignent ou dépassent les limites suivantes
 sont de la forêt :
 a) surface comprenant une lisière appropriée : 800 m2;
 b) largeur comprenant une lisière appropriée : 12 m;
@@ -100,18 +88,20 @@ forêt
 
 Art. 4 1 L'aire forestière ne doit pas être diminuée. Son extension est
 évitée dans la mesure du possible.
-2
+2 Afin de concourir à un bon équilibre sylvopastoral, les pâturages boisés
 
-Afin de concourir à un bon équilibre sylvopastoral, les pâturages boisés
 doivent être maintenus dans leur étendue et dans leur diversité; la surface
 herbagère ne doit, en principe, pas être diminuée.
-3
+3 La création volontaire de nouvelles forêts est soumise à l'autorisation de
 
-La création volontaire de nouvelles forêts est soumise à l'autorisation de
-l'Office de l'environnement19), après consultation des instances
+l'Office de l'environnement19), après consultation
 concernées, notamment le Service de l'économie rurale.
 Valorisation du
 bois indigène
+
+des
+
+instances
 
 Art. 5 L'Etat encourage la valorisation du bois indigène, comme matériau
 et comme source d'énergie, dans les constructions des collectivités
@@ -132,9 +122,9 @@ compétence
 Art. 6 1 Le défrichement de forêt au sens de la législation forestière
 fédérale est soumis à autorisation du Canton ou de la Confédération.
 
-2
+2 Le
 
-Le Département de l'Environnement et de l'Equipement (dénommé ciaprès : "le Département") est compétent pour les défrichements relevant
+Département de l'Environnement et de l'Equipement (dénommé ciaprès : "le Département") est compétent pour les défrichements relevant
 du Canton; il statue sur les oppositions.
 b) Conditions
 
@@ -163,13 +153,11 @@ publié dans le Journal officiel par le secrétariat communal, après contrôle
 du dossier de demande par l'Office de l'environnement19). Le dossier établi
 par le requérant, conformément aux directives du Département, est
 déposé publiquement auprès du secrétariat communal pendant 30 jours.
-2
+2 Des oppositions peuvent être déposées, dans ce même délai, auprès du
 
-Des oppositions peuvent être déposées, dans ce même délai, auprès du
 secrétariat communal, à l'intention de l'Office de l'environnement19).
-3
+3 L'article 19, alinéa 2, de la loi sur les constructions et l'aménagement du
 
-L'article 19, alinéa 2, de la loi sur les constructions et l'aménagement du
 territoire (LCAT)3) s'applique par analogie à la définition de la qualité pour
 former opposition. L'article 46 de la loi fédérale sur les forêts est réservé.
 
@@ -200,59 +188,26 @@ Art. 10 1 Lorsque, exceptionnellement, l'autorisation de défrichement a été
 accordée sans compensation en nature de même valeur, une taxe de
 compensation est prélevée. Elle correspond au montant économisé. Le
 Département fixe le montant de la taxe dans la décision de défrichement.
-2
+2 Le produit de la taxe est versé au fonds cantonal de conservation de la
 
-Le produit de la taxe est versé au fonds cantonal de conservation de la
 forêt.
 Compensation
 de la plus-value
 
-Art. 11 1 Les avantages considérables résultant de l'octroi d'une
-autorisation de défrichement doivent être équitablement compensés, dans
-la mesure où la compensation n'a pas lieu en vertu des dispositions
-d'application de l'article 5, alinéa 1, de la loi fédérale du 22 juin 1979 sur
-l'aménagement du territoire (LAT)4).
-2
+Art. 1121) Les avantages et les inconvénients majeurs qui résultent de
+mesures d'aménagement en forêt sont compensés conformément aux
+dispositions de la loi sur les constructions et l'aménagement du territoire 3).
 
-Il y a avantage considérable au sens de l'article 9 de la loi fédérale sur
-les forêts lorsque la valeur du terrain, dans sa nouvelle affectation après le
-défrichement, dépasse le quintuple de sa valeur avant le défrichement,
-compte tenu des frais des mesures de compensation prescrites et des
-éventuels frais d'équipement.
-3
-
-La contribution de plus-value correspond à 50 % de l'avantage
-considérable tel que défini à l'alinéa 2. Lorsque la valeur officielle n'est pas
-modifiée, il est tenu compte du rendement financier effectif de la nouvelle
-affectation.
-4
-
-En même temps qu'il octroie l'autorisation de défrichement, le
-Département indique qu'une contribution de plus-value sera prélevée, dont
-le montant sera déterminé dans le cadre d'une procédure distincte. Le
-dépôt d'une caution peut être exigé à titre de sûreté.
-
-4
-
-921.11
-
-5
-
-La contribution, ainsi que la caution qui s'y rapporte, est due par le
-requérant ou ses ayants cause.
 Affectation de la
 contribution de
 plus-value
 
-Art. 12 1 La contribution de plus-value revient à raison de 50 % à l'Etat et
-de 50 % à la commune du lieu de défrichement.
-2
+Art. 12 1 La part de la contribution de plus-value qui concerne la forêt
+revient à raison de 50 % à l'Etat et de 50 % à la commune du lieu
+concerné par la mesure d'aménagement.21)
+2 La part de l'Etat est versée au fonds de conservation de la forêt.
+3 La part des communes est versée dans un fonds affecté à des mesures
 
-La part de l'Etat est versée au fonds de conservation de la forêt.
-
-3
-
-La part des communes est versée dans un fonds affecté à des mesures
 forestières d'intérêt public.
 Fonds cantonal
 de conservation
@@ -262,10 +217,13 @@ Art. 13 1 Le fonds est alimenté par :
 a) les taxes de compensation et les contributions de plus-value prélevées
 en application des articles 10 et 11;
 b) les intérêts du fonds.
-2
+2 Les ressources du fonds servent à financer des mesures de conservation
 
-Les ressources du fonds servent à financer des mesures de conservation
 de la forêt.
+4
+
+921.11
+
 3
 
 Le Gouvernement règle, par voie d'ordonnance, les modalités de
@@ -278,26 +236,18 @@ forestière
 Art. 14 1 Quiconque prouve un intérêt digne d'être protégé peut demander
 à l'Office de l'environnement19) de constater si un bien-fonds est à
 considérer ou non comme forêt.
-2
+2 Lors de l'établissement et de la révision des plans de zones et des plans
 
-Lors de l'établissement et de la révision des plans de zones et des plans
 spéciaux au sens de la législation sur les constructions et l'aménagement
 du territoire, l'Office de l'environnement19) procède à la constatation de la
 nature forestière là où les zones à bâtir confinent ou confineront à la forêt.
 Il consulte les instances concernées, notamment le Service de l'économie
 rurale. Il communique sa décision au Service de l'aménagement du
 territoire qui l'intègre dans la décision d'approbation des plans.
-3
+3 Le Parlement fixe, par voie de décret, la procédure, qui comprend une
 
-Le Parlement fixe, par voie de décret, la procédure, qui comprend une
 procédure d'opposition préalable.
-4
-
-Le Département édicte les directives nécessaires.
-
-5
-
-921.11
+4 Le Département édicte les directives nécessaires.
 
 SECTION 3 : Forêts et aménagement du territoire
 Autorisation de
@@ -309,15 +259,13 @@ Art. 15 1 L'Office de l'environnement19) donne son préavis avant la
 délivrance de l'autorisation de construire nécessaire aux constructions et
 aux installations forestières (bâtiments forestiers, voies de desserte,
 ouvrages de protection, etc.).
-2
-
-Le Département édicte les directives nécessaires.
+2 Le Département édicte les directives nécessaires.
 
 b) Petites
 constructions
 non forestières
 
-3
+3 Pour les petites constructions ou installations non forestières en forêt,
 
 Inclusion de
 forêts dans
@@ -328,10 +276,13 @@ Art. 16 L'inclusion de forêts dans une zone d'affectation est subordonnée
 à une autorisation de défricher. L'article 4, lettre b, de l'ordonnance
 fédérale du 30 novembre 1992 sur les forêts (OFo)5) est réservé.
 
-Pour les petites constructions ou installations non forestières en forêt,
 une autorisation exceptionnelle au sens de l'article 24 de la loi fédérale sur
 l'aménagement du territoire ne peut être délivrée qu'en accord avec l'Office
 de l'environnement19).
+
+5
+
+921.11
 
 SECTION 4 : Accès aux forêts et circulation en forêt
 Accès aux
@@ -340,9 +291,8 @@ piétons
 Art. 17 1 Dans les limites de l'article 699 du Code civil suisse (CC)6),
 toutes les forêts sont accessibles aux piétons. La pose de clôtures et de
 barrières est interdite, sauf dans les cas prévus par la loi.
-2
+2 L'Office de l'environnement19), après consultation de la commune et des
 
-L'Office de l'environnement19), après consultation de la commune et des
 propriétaires, est compétent pour ordonner ou pour autoriser les mesures
 visant à empêcher l'accès aux zones forestières dont la conservation est
 menacée ou dans lesquelles un intérêt public rend nécessaires pareilles
@@ -352,17 +302,11 @@ en forêt
 
 Art. 18 1 Les activités de sport et de loisirs qui portent atteinte à la
 conservation des forêts sont interdites à l'intérieur des peuplements.
-2
+2 L'Office de l'environnement19) peut interdire ces activités sur les voies qui
 
-L'Office de l'environnement19) peut interdire ces activités sur les voies qui
 servent à l'exploitation et à l'entretien des forêts (routes, pistes de
 débardage, layons non stabilisés) lorsqu'elles peuvent y causer des
 dommages importants.
-
-6
-
-921.11
-
 Manifestations
 en forêt
 
@@ -370,9 +314,7 @@ Art. 19 1 Les manifestations importantes en forêt pouvant porter préjudice
 à la forêt, à la flore et à la faune sont soumises à une autorisation de
 l'Office de l'environnement19). Les organisateurs des manifestations
 requièrent préalablement l'accord des propriétaires.
-2
-
-Le Département édicte les directives nécessaires.
+2 Le Département édicte les directives nécessaires.
 
 Circulation des
 véhicules à
@@ -390,23 +332,26 @@ b) Interdiction
 
 2
 
+Conformément à la législation fédérale, la circulation des véhicules à
+moteur en forêt et sur les routes forestières est interdite. Cette interdiction
+s'applique même en l'absence de signalisation.
+
+6
+
+921.11
+
 c) Exceptions
 1. En général
 
 3
 
-Conformément à la législation fédérale, la circulation des véhicules à
-moteur en forêt et sur les routes forestières est interdite. Cette interdiction
-s'applique même en l'absence de signalisation.
 Sont autorisés à circuler sur les routes forestières et, en cas de
 nécessité, dans le peuplement forestier, les véhicules servant à la gestion
 forestière ainsi qu'à la surveillance et à l'exploitation de réseaux autorisés
 (eau, énergie, télécommunications, chemins pédestres, pistes de ski de
 fond, etc.). Les exceptions prévues par la législation fédérale sur les forêts
 sont réservées.
-4
-
-Sont autorisés à circuler sur les routes forestières seulement :
+4 Sont autorisés à circuler sur les routes forestières seulement :
 
 a) les chasseurs au bénéfice d'un permis de chasse valable, pendant les
 jours de chasse aux cervidés et au chamois, ainsi que pour le transport
@@ -419,6 +364,10 @@ des communes
 
 5
 
+d) Signalisation
+
+6 Le conseil communal établit le plan de signalisation des routes forestières
+
 Pour autant qu'aucun intérêt public ne s'y oppose, les communes
 peuvent autoriser la circulation sur les routes forestières qui servent
 d'accès à des zones de détente reconnues, à des fermes-auberges, à des
@@ -426,30 +375,18 @@ pâturages boisés, etc., dans le cadre d'un plan de signalisation. Une
 convention annexée au plan règle la participation de la commune, des
 propriétaires et des autres personnes intéressés aux frais d'entretien.
 
-7
-
-921.11
-
-d) Signalisation
-
-6
-
-Le conseil communal établit le plan de signalisation des routes forestières
 ouvertes à la circulation et le soumet au Département pour approbation. La
 procédure, qui comprend un dépôt public, est réglée par voie de décret.
 Les frais de la signalisation des routes forestières ouvertes à la circulation
 peuvent être mis à la charge des personnes auxquelles la mesure profite.
 SECTION 5 : Protection contre d'autres atteintes
-
 Distance des
 constructions par
 rapport à la forêt
 
 Art. 21 1 Les constructions et les installations analogues sont interdites à
 moins de 30 mètres de la forêt.
-2
-
-Sont exceptées :
+2 Sont exceptées :
 
 a) les constructions et les installations forestières;
 b) les constructions et les installations situées à proximité de la limite des
@@ -460,25 +397,24 @@ L'Office de l'environnement19) peut autoriser des dérogations si la
 conservation, le traitement et l'exploitation de la forêt ne sont pas
 compromis et en tenant compte de la situation et de la hauteur prévisible
 du peuplement.
-4
+7
 
-La distance par rapport à la forêt peut être agrandie ou diminuée pour un
+921.11
+4 La distance par rapport à la forêt peut être agrandie ou diminuée pour un
+
 secteur déterminé par un alignement établi conformément à la législation
 sur les constructions et l'aménagement du territoire. Une réduction de la
 distance par rapport à la forêt ne peut être approuvée qu'avec l'accord de
 l'Office de l'environnement19).
-5
+5 L'octroi des dérogations est réglé par des directives du Département.
 
 Substances
 dangereuses
 pour
 l'environnement
 
-L'octroi des dérogations est réglé par des directives du Département.
-
-1
+1 L'autorisation exceptionnelle d'utiliser des substances
 Art. 22
-L'autorisation exceptionnelle d'utiliser des substances
 dangereuses en forêt, conformément à la législation sur la protection de
 l'environnement, est délivrée par l'arrondissement forestier.
 2
@@ -492,11 +428,6 @@ bétail
 
 Art. 23 1 En règle générale, le propriétaire d'un pâturage est tenu de le
 clôturer, à ses frais, afin de protéger la forêt.
-
-8
-
-921.11
-
 2
 
 Dans les pâturages boisés, la répartition spatiale du boisement et la
@@ -507,13 +438,12 @@ Feux
 
 Art. 24 1 Les feux ne sont autorisés en forêt, ou à proximité, que s'il n'en
 résulte aucun risque pour celle-ci.
-2
+2 Les petits feux de campeurs, pique-niqueurs, etc., sont tolérés. Ils sont
 
-Les petits feux de campeurs, pique-niqueurs, etc., sont tolérés. Ils sont
 surveillés et ne peuvent être quittés qu'après leur extinction.
 3
 
-En cas de sécheresse, l'Office de l'environnement19) peut décider
+En cas de sécheresse, l'Office de l'environnement 19) peut décider
 l'interdiction de tout feu en forêt.
 Autres
 utilisations
@@ -526,14 +456,16 @@ gestion de la forêt sont interdites.
 Si des raisons importantes ne permettent pas d'éviter de telles
 utilisations, ces dernières sont soumises à l'autorisation de l'Office de
 l'environnement19) qui fixe les conditions et les charges.
-3
 
-Au besoin, le Gouvernement ordonne le rachat par le propriétaire de la
+8
+
+921.11
+3 Au besoin, le Gouvernement ordonne le rachat par le propriétaire de la
+
 forêt des droits qui créent un préjudice, si nécessaire par voie
 d'expropriation.
-4
+4 Toute convention conclue par le propriétaire de forêt avec des tiers, pour
 
-Toute convention conclue par le propriétaire de forêt avec des tiers, pour
 permettre la pratique de sports ou de loisirs, doit être approuvée par
 l'arrondissement forestier. Les articles 18 et 19 sont réservés.
 CHAPITRE III : Protection contre les catastrophes naturelles
@@ -546,14 +478,9 @@ l'érosion et les chutes de pierres, ainsi que d'endiguer des torrents
 forestiers lorsque des personnes ou des biens importants sont menacés.
 Le propriétaire et les bénéficiaires des mesures participent équitablement
 aux frais.
-2
+2 Au cas où le propriétaire ne s'exécuterait pas dans le délai imparti, le
 
-Au cas où le propriétaire ne s'exécuterait pas dans le délai imparti, le
 Département fait réaliser les travaux.
-
-9
-
-921.11
 3
 
 Des méthodes aussi respectueuses que possible de la nature sont
@@ -566,9 +493,8 @@ base
 Art. 27 1 L'Office de l'environnement19) fait établir les documents de base
 relatifs aux dangers dus aux glissements de terrain, à l'érosion et aux
 chutes de pierres, ainsi qu'aux torrents forestiers à endiguer.
-2
+2 Il assure la coordination avec les autres services concernés du Canton et
 
-Il assure la coordination avec les autres services concernés du Canton et
 de la Confédération.
 CHAPITRE IV : Gestion des forêts
 SECTION 1 : Principes
@@ -577,6 +503,10 @@ Gestion
 Art. 28 Le propriétaire est responsable de la gestion de sa forêt. Il tient
 compte de la législation et de l'aménagement forestier. Il peut recourir aux
 conseils de l'Office de l'environnement19).
+
+9
+
+921.11
 
 Forêts
 domaniales
@@ -598,19 +528,14 @@ du propriétaire.
 b) Réserves
 forestières
 
-2
+2 Après consultation des propriétaires et des communes, le Gouvernement
 
-Après consultation des propriétaires et des communes, le Gouvernement
 peut classer des forêts en réserves forestières pour assurer la
 conservation de la diversité des espèces végétales et animales. Le
 classement en réserves forestières fait l'objet d'une mention au registre
 foncier.14)
-
-10
-
-921.11
-
 SECTION 2 : Aménagement forestier
+
 But
 
 Art. 30 1 L'aménagement forestier a pour but de garantir durablement la
@@ -619,36 +544,34 @@ qualité, leurs fonctions protectrice et sociale, ainsi que leurs valeurs
 naturelles et paysagères. Il définit le développement souhaitable de la
 forêt, compte tenu des intérêts publics et privés et des principes d'une
 sylviculture respectueuse de la nature.
-2
+2 Il sert de base à l'octroi des subventions.
 
 Coordination,
 prescriptions
 
-Il sert de base à l'octroi des subventions.
-
-1
+1 L'aménagement forestier tient compte des documents
 Art. 31
-L'aménagement forestier tient compte des documents
 scientifiques existants (géologie, climatologie, pédologie, etc.) et des
 inventaires officiels. Il est coordonné avec les autres planifications ayant
 force obligatoire.
-2
+2 Le Département édicte les prescriptions en matière d'aménagement et de
 
-Le Département édicte les prescriptions en matière d'aménagement et de
 gestion.
 Information et
 participation
 
 Art. 32 1 Les autorités cantonales et communales informent la population
 sur les objectifs et le déroulement de l'aménagement forestier.
-2
+2 La participation des communes, de la population et des propriétaires de
 
-La participation des communes, de la population et des propriétaires de
 forêts doit être assurée lors de l'établissement du plan directeur cantonal
 des forêts.17)
-3
 
-Les observations et les propositions motivées sont consignées dans un
+10
+
+921.11
+3 Les observations et les propositions motivées sont consignées dans un
+
 rapport et portées à la connaissance des autorités chargées de l'adoption
 et de l'approbation.
 SECTION 3 : Plans d'aménagement forestier
@@ -658,13 +581,7 @@ Art. 33 1 L'aménagement forestier s'articule autour des plans suivants :
 a) plan directeur cantonal des forêts;
 b) plan de gestion forestière;
 c) plans découlant d'autres législations et portant sur l'aire forestière.17)
-2
-
-Il comprend en outre la documentation de base.
-
-11
-
-921.11
+2 Il comprend en outre la documentation de base.
 
 Documentation
 de base
@@ -684,24 +601,27 @@ politique forestière cantonale ainsi que les mesures propres à les atteindre.
 Il indique les fonctions attribuées aux massifs forestiers et précise les
 principes de gestion applicables dans les secteurs présentant un intérêt
 public important.17)
-2
+2 Le Département organise l'information et la participation du public, ainsi
 
-Le Département organise l'information et la participation du public, ainsi
 que la consultation des communes, des services cantonaux et des milieux
 concernés.
 3
 
 Le Gouvernement soumet le plan directeur cantonal des forêts au
 Parlement pour ratification.
-4
+4 Dès l'entrée en vigueur de la décision du Parlement, le plan directeur
 
-Dès l'entrée en vigueur de la décision du Parlement, le plan directeur
 cantonal des forêts lie les autorités cantonales et communales.
-5
+5 Le
 
-Le plan directeur cantonal des forêts est révisé tous les vingt ans au
+plan directeur cantonal des forêts est révisé tous les vingt ans au
 moins. Le Gouvernement procède aux modifications mineures; il en
 informe les autorités concernées.
+
+11
+
+921.11
+
 Effets pour les
 propriétaires de
 forêts
@@ -713,15 +633,9 @@ a) un plan de gestion forestière (art. 37);
 b) une convention;
 c) une décision fondée sur la présente loi;
 d) un plan ou une mesure fondés sur une autre législation.
-2
+2 Elles peuvent également être mises en œuvre par le biais du conseil et
 
-Elles peuvent également être mises en œuvre par le biais du conseil et
 de la vulgarisation.
-
-12
-
-921.11
-
 Plan de gestion
 forestière
 
@@ -729,24 +643,19 @@ Art. 37 1 Sur la base de l'analyse de la gestion passée et de l'état actuel
 du domaine forestier, le plan de gestion forestière définit les objectifs de la
 gestion future et les mesures nécessaires, dans le respect de la législation
 et des planifications cantonales et communales. En particulier, il détermine
-le volume de bois exploitable au regard d'une production durable.17)
+le volume de bois exploitable au regard d'une production durable. 17)
 2
 
 Sont soumis à l'obligation d'établir un plan de gestion forestière les
 propriétaires de forêts et les communautés forestières, à partir d'une
 surface de cinquante hectares.
-3
+3 Le Gouvernement peut obliger tout propriétaire, syndicat de gestion ou
 
-Le Gouvernement peut obliger tout propriétaire, syndicat de gestion ou
 communauté forestière, dont la forêt remplit une fonction importante, à
 établir un plan de gestion succinct.
-4
+4 Toute surexploitation doit être compensée les années suivantes.
+5 Le plan de gestion forestière est soumis pour approbation à l'Office de
 
-Toute surexploitation doit être compensée les années suivantes.
-
-5
-
-Le plan de gestion forestière est soumis pour approbation à l'Office de
 l'environnement19), qui désigne les mesures d'intérêt public ayant un
 caractère obligatoire pour le propriétaire. Le plan de gestion forestière des
 forêts domaniales est approuvé par le Gouvernement.
@@ -757,10 +666,14 @@ Art. 38 1 Les propriétaires de forêts publiques tiennent une comptabilité
 forestière. Une ordonnance du Gouvernement en règle le contenu ainsi
 que les compétences de l'Office de l'environnement19) en matière de
 contrôle.
-2
+2 Le rendement des forêts est affecté en priorité aux soins culturaux et à
 
-Le rendement des forêts est affecté en priorité aux soins culturaux et à
 l'amélioration des structures de l'exploitation forestière.
+
+12
+
+921.11
+
 Fonds de
 réserve forestiers
 
@@ -771,15 +684,9 @@ fonds d'exploitation et un fonds d'anticipation.
 L'Office de l'environnement19) peut, sur demande, dispenser les
 propriétaires de forêts publiques peu étendues de l'obligation de constituer
 des fonds de réserve.
-3
+3 L'alimentation, l'utilisation et le contrôle des fonds sont réglés par une
 
-L'alimentation, l'utilisation et le contrôle des fonds sont réglés par une
 ordonnance du Gouvernement.
-
-13
-
-921.11
-
 SECTION 5 : Exigences relatives à la main-d'œuvre
 Formation
 minimale
@@ -797,29 +704,28 @@ bois
 Art. 41 1 Tout abattage d'arbres en forêt est soumis à l'autorisation de
 l'ingénieur forestier d'arrondissement. Ce dernier est responsable des
 martelages.
-2
-
-Font exception :
+2 Font exception :
 
 a) les coupes de bois martelées par un ingénieur forestier titulaire du
 certificat fédéral d'éligibilité, conformément à un plan de gestion
 approuvé;
 b) l'exploitation annuelle de moins de vingt-cinq mètres cubes par
 propriétaire.
-3
+3 L'autorisation d'exploitation peut être délivrée sous certaines conditions.
 
-L'autorisation d'exploitation peut être délivrée sous certaines conditions.
 Elle est refusée si la coupe compromet une fonction importante de la forêt
 ou si les conditions fixées pour les précédentes coupes n'ont pas été
 respectées. Le versement d'une caution peut aussi être exigé.
 Coupes rases
 
 Art. 42 1 Les coupes rases sont interdites.
-2
+2 Elles peuvent toutefois être autorisées par l'ingénieur compétent pour le
 
-Elles peuvent toutefois être autorisées par l'ingénieur compétent pour le
 martelage dans les cas suivants :
 a) régénération d'essences de lumière;
+13
+
+921.11
 b) transformation de peuplements manifestement inadaptés à la station;
 c) nécessités phytosanitaires;
 d) protection des personnes ou des biens de grande valeur.
@@ -831,19 +737,12 @@ partage
 
 Art. 43 1 La vente et le partage de forêts appartenant à des collectivités
 publiques sont soumis à l'autorisation du Gouvernement.
-2
+2 Le partage de parcelles forestières d'autres catégories de propriétaires
 
-Le partage de parcelles forestières d'autres catégories de propriétaires
 est soumis à l'autorisation du Département.
+3 Lorsque la vente ou le partage sont aussi soumis à autorisation en vertu
 
-14
-
-921.11
-
-3
-
-Lorsque la vente ou le partage sont aussi soumis à autorisation en vertu
-de la loi fédérale du 4 octobre 1991 sur le droit foncier rural7), l'autorisation
+de la loi fédérale du 4 octobre 1991 sur le droit foncier rural 7), l'autorisation
 est délivrée par l'autorité désignée par la législation cantonale en la
 matière, en accord avec le Département.
 CHAPITRE V : Prévention et réparation des dommages aux forêts
@@ -856,15 +755,13 @@ abiotique
 
 Art. 44 1 Le propriétaire de forêt est tenu de prendre les mesures propres
 à empêcher le développement de maladies et de parasites.
-2
+2 Le Département édicte des directives pour les mesures à prendre lorsque
 
-Le Département édicte des directives pour les mesures à prendre lorsque
 la conservation de la forêt est compromise par des maladies, des attaques
 de parasites ou des dommages provoqués par le vent, la neige mouillée, le
 givre ou par d'autres causes.
-3
+3 Au besoin, l'arrondissement forestier ordonne les mesures préventives et
 
-Au besoin, l'arrondissement forestier ordonne les mesures préventives et
 curatives. En cas d'inexécution dans le délai imparti, il fait réaliser les
 mesures aux frais du propriétaire.
 Catastrophe
@@ -884,6 +781,11 @@ forestier cantonal.
 En cas de surpopulation de certaines espèces mettant en péril la
 conservation de forêts, en particulier leur régénération naturelle sans
 protection des arbres, le Département ordonne les mesures à prendre.
+
+14
+
+921.11
+
 CHAPITRE VI : Formation professionnelle
 Apprentissage
 de forestierbûcheron
@@ -896,9 +798,6 @@ L'Office de l'environnement19) exerce notamment les compétences
 suivantes :
 a) il ratifie les contrats d'apprentissage;
 b) il surveille le déroulement de l'apprentissage;
-15
-
-921.11
 c) il surveille l'enseignement professionnel;
 d) il organise les examens intermédiaires et finals en collaboration avec
 l'école professionnelle;
@@ -933,9 +832,8 @@ CHAPITRE VII : Information
 
 Information
 
-1
+1 Le Département et les conseils communaux veillent à
 Art. 51
-Le Département et les conseils communaux veillent à
 l'information des autorités, des milieux concernés et de la population, sur le
 rôle et l'état des forêts, ainsi que sur l'économie forestière et l'industrie du
 bois.
@@ -943,6 +841,11 @@ bois.
 
 A cette fin, le Département peut recueillir des données statistiques
 auprès des propriétaires de forêts.
+
+15
+
+921.11
+
 CHAPITRE VIII : Organisation
 SECTION 1 : Généralités
 Organisation
@@ -952,23 +855,17 @@ Art. 52 L'organisation forestière comprend :
 a) l'Office de l'environnement19);
 b) les triages forestiers.
 
-16
-
-921.11
-
 Division
 territoriale
 
 Art. 53 1 Le territoire cantonal est divisé en arrondissements forestiers
 rattachés à l'Office de l'environnement19).
-2
+2 Le nombre et les tâches des arrondissements forestiers sont fixés par
 
-Le nombre et les tâches des arrondissements forestiers sont fixés par
 décret du Parlement. La délimitation exacte des arrondissements est de la
 compétence du Gouvernement.
-3
+3 Les arrondissements forestiers sont divisés en triages, conformément à
 
-Les arrondissements forestiers sont divisés en triages, conformément à
 l'article 56.
 Conditions
 d'éligibilité
@@ -993,6 +890,11 @@ celles qui relèvent de la politique forestière.
 
 Le Parlement règle l'organisation de l'Office de l'environnement19) et
 définit ses attributions par voie de décret.
+
+16
+
+921.11
+
 SECTION 3 : Le triage forestier
 But, constitution
 et organisation
@@ -1007,14 +909,8 @@ propriétaires de forêts, avec le concours de l'arrondissement forestier. En
 règle générale, ils comprennent également les forêts privées des bans
 communaux concernés. Les triages sont soumis à l'approbation du
 Département.
+3 Chaque triage est dirigé par au moins un garde forestier dont le poste
 
-17
-
-921.11
-
-3
-
-Chaque triage est dirigé par au moins un garde forestier dont le poste
 correspond à une occupation à plein temps et dont les conditions
 d'engagement sont analogues à celles du personnel de l'Etat. Si un triage
 occupe plusieurs gardes, la commission de triage détermine si la direction
@@ -1023,9 +919,9 @@ est assumée collégialement ou si elle est confiée à l'un d'eux.16)
 
 Le Gouvernement règle, par voie d'ordonnance, la constitution et
 l'organisation des triages.
-5
+5 Sauf
 
-Sauf cas exceptionnel, une commission est constituée dans le but de
+cas exceptionnel, une commission est constituée dans le but de
 coordonner les activités du triage.
 6
 
@@ -1037,26 +933,34 @@ Garde forestier
 de triage
 
 Art. 57 1 Les tâches du garde forestier sont notamment les suivantes :
+
+
+
+
+
 direction et exécution de travaux forestiers confiés par le propriétaire;
 coordination de l'activité des propriétaires forestiers;
 collaboration à l'aménagement forestier;
 martelage des coupes dans les forêts privées et dans les forêts publiques
 par délégation de l'ingénieur forestier compétent selon l'article 41, alinéas
 1 et 2;
-vulgarisation forestière;
-collaboration à l'exercice de la police forestière;
-récolte de données statistiques.
-2
+ vulgarisation forestière;
+ collaboration à l'exercice de la police forestière;
+ récolte de données statistiques.
 
-Les attributions du garde forestier sont précisées dans un règlement de
+17
+
+921.11
+
+2 Les attributions du garde forestier sont précisées dans un règlement de
+
 service.
 CHAPITRE IX : Communautés forestières
 But et
 constitution
 
-1
+1 Dans le but de réunir leurs efforts pour réaliser des
 Art. 58
-Dans le but de réunir leurs efforts pour réaliser des
 infrastructures ou des améliorations foncières, plusieurs propriétaires
 peuvent se grouper en communauté, conformément à la législation sur les
 améliorations foncières.
@@ -1065,11 +969,6 @@ améliorations foncières.
 Pour la gestion et l'exploitation en commun de leurs forêts, les
 propriétaires peuvent se constituer en communauté au sens de l'article 21
 de la loi d'introduction du Code civil suisse8).
-
-18
-
-921.11
-
 CHAPITRE X : Financement
 SECTION 1 : Principes
 Principes
@@ -1077,24 +976,23 @@ généraux
 
 Art. 59 1 Les frais de gestion, d'entretien et d'exploitation des forêts sont
 assumés par leurs propriétaires.
-2
-
-Participent aux frais des propriétaires de forêts :
+2 Participent aux frais des propriétaires de forêts :
 
 a)
 la Confédération, conformément à sa législation forestière;
 17)
-le Canton, en vertu de la présente loi et pour les mesures d'intérêt
 b)
+le Canton, en vertu de la présente loi et pour les mesures d'intérêt
 public qu'il impose aux propriétaires de forêts;
-c)17) la commune municipale pour les mesures d'intérêt public qu'elle
+17)
+c)
+la commune municipale pour les mesures d'intérêt public qu'elle
 impose aux propriétaires de forêts;
 d)
 les tiers, dans une proportion équitable, pour les prestations de la
 forêt dont ils sont bénéficiaires.
-3
+3 Le propriétaire ne peut prétendre à un dédommagement équitable de la
 
-Le propriétaire ne peut prétendre à un dédommagement équitable de la
 part des collectivités concernées que si les contraintes qui lui sont
 imposées restreignent ou renchérissent ses activités de gestion ou
 entraînent une perte de rendement.
@@ -1102,10 +1000,14 @@ entraînent une perte de rendement.
 
 En cas de litige quant au dédommagement, l'action de droit
 administratif est ouverte.18)
-4
+4 L'octroi de subventions ou de crédits d'investissement est subordonné au
 
-L'octroi de subventions ou de crédits d'investissement est subordonné au
 respect des obligations imposées par la législation forestière.
+
+18
+
+921.11
+
 Tâches
 financées par
 l'Etat
@@ -1114,9 +1016,8 @@ Art. 60 1 L'Etat supporte les dépenses du service forestier requis pour
 conserver l'aire forestière et garantir les fonctions protectrices de la forêt,
 pour exercer la police forestière, effectuer le martelage des coupes et
 assurer la vulgarisation.
-2
+2 Lorsque le service forestier de l'Etat est requis pour d'autres tâches dans
 
-Lorsque le service forestier de l'Etat est requis pour d'autres tâches dans
 l'intérêt et à la demande des propriétaires de forêts, ceux-ci en supportent
 les dépenses.
 Forme de la
@@ -1128,9 +1029,6 @@ publics peut avoir les formes suivantes :
 a) indemnité convenue contractuellement;
 b) participation directe aux mesures prises par le propriétaire;
 c) subvention;
-19
-
-921.11
 d) crédit d'investissement.
 
 Droit applicable
@@ -1165,9 +1063,13 @@ b) promotion de la biodiversité de la forêt;
 c) gestion des forêts;
 d) sauvegarde des forêts à haute valeur paysagère;
 e) promotion de la fonction sociale de la forêt.16)
-2
 
-Le Canton peut octroyer des subventions pour la mise en place de la
+19
+
+921.11
+
+2 Le Canton peut octroyer des subventions pour la mise en place de la
+
 signalisation des routes forestières ainsi que, dans des circonstances
 particulières, pour d'autres mesures.
 Taux de la
@@ -1183,15 +1085,9 @@ propriétaire ou de tiers ne peut raisonnablement pas être exigée.16)
 
 Elle est accordée dans les limites des moyens disponibles portés au
 budget.
-3
+3 Lorsque les demandes de subventions excèdent les moyens disponibles,
 
-Lorsque les demandes de subventions excèdent les moyens disponibles,
 le Gouvernement fixe un ordre de priorité.
-
-20
-
-921.11
-
 4
 
 L'ordre de priorité permet à l'Etat de refuser ou de reporter des
@@ -1211,9 +1107,8 @@ des subventions
 Art. 68 1 En cas de négligence évidente dans l'entretien d'ouvrages
 subventionnés, le Canton exige leur remise en état ou le remboursement
 des subventions reçues.
-2
+2 L'Etat peut exiger le remboursement total ou partiel de ses subventions
 
-L'Etat peut exiger le remboursement total ou partiel de ses subventions
 s'il y a changement de l'affectation d'installations de transport ou de
 reboisements, ou si des mesures subventionnées ont été exécutées de
 manière défectueuse ou incomplète.
@@ -1222,24 +1117,26 @@ conditions
 
 Art. 69 La procédure et les conditions d'octroi de subventions, ainsi que le
 barème y relatif, sont fixés par voie de décret.
-SECTION 3 : Crédits d'investissement
 
+20
+
+921.11
+
+SECTION 3 : Crédits d'investissement
 Rôle de l'Etat
 
 Art. 70 1 L'Etat gère les crédits mis à disposition par la Confédération en
-vertu des articles 40 et 41 de la loi fédérale sur les forêts1) et des articles
+vertu des articles 40 et 41 de la loi fédérale sur les forêts 1) et des articles
 60 à 64 de l'ordonnance fédérale sur les forêts5).
-2
+2 Si le bénéficiaire d'un crédit d'investissement ne s'acquitte pas de son
 
-Si le bénéficiaire d'un crédit d'investissement ne s'acquitte pas de son
 obligation de rembourser, l'Etat effectue le remboursement à sa place.
 Garanties
 
 Art. 71 1 L'Etat exige des garanties suffisantes pour le remboursement
 des prêts.
-2
+2 Lorsque le crédit est octroyé à un particulier pour des travaux liés à un
 
-Lorsque le crédit est octroyé à un particulier pour des travaux liés à un
 bien-fonds, l'Etat dispose d'une hypothèque légale, conformément à
 l'article 88 de la loi d'introduction du Code civil suisse8).
 Ordre de priorité
@@ -1247,10 +1144,6 @@ Ordre de priorité
 Art. 72 Lorsque les demandes de crédits d'investissement excèdent les
 moyens mis à disposition par la Confédération, le Gouvernement fixe un
 ordre de priorité.
-
-21
-
-921.11
 
 Procédure et
 conditions
@@ -1266,20 +1159,18 @@ sont punies d'une amende de 20 000 francs au plus, à moins qu'elles ne
 constituent un délit ou une contravention en vertu de la loi fédérale sur les
 forêts1). Dans les cas graves, l'amende peut être portée à 50 000 francs. Si
 l'auteur a agi par négligence, il est passible de l'amende.15)
-2
+2 La tentative et la complicité sont punissables.
+3 Si l'infraction a été commise dans le cadre de la gestion d'une personne
 
-La tentative et la complicité sont punissables.
-
-3
-
-Si l'infraction a été commise dans le cadre de la gestion d'une personne
 morale, d'une société de personnes, d'une collectivité ou d'un
 établissement de droit public, ceux-ci répondent solidairement des
 amendes, émoluments et frais. En procédure pénale, ils ont les droits
 d'une partie.
-4
 
-L'Etat a également les droits d'une partie dans une procédure pénale.
+21
+
+921.11
+4 L'Etat a également les droits d'une partie dans une procédure pénale.
 
 CHAPITRE XII : Voies de droit, exécution, expropriation
 Opposition et
@@ -1288,9 +1179,8 @@ recours
 Art. 75 1 Sauf dispositions contraires, les décisions prises en application
 de la présente loi peuvent faire l'objet d'une opposition et d'un recours
 conformément au Code de procédure administrative9).
-2
+2 Le recours contre la décision du Service de l'aménagement du territoire,
 
-Le recours contre la décision du Service de l'aménagement du territoire,
 prise en vertu de l'article 14, alinéa 2, est régi par la législation sur les
 constructions et l'aménagement du territoire.
 3
@@ -1308,19 +1198,12 @@ Art. 76 1 En présence d'une situation illicite, l'Office de l'environnement
 ordonne19) le rétablissement de l'état conforme à la loi. Il impartit un délai
 approprié à l'obligé pour s'exécuter, sous menace d'exécution par
 substitution.
+2 Lorsque les mesures ordonnées n'ont pas été exécutées dans le délai ou
 
-22
-
-921.11
-
-2
-
-Lorsque les mesures ordonnées n'ont pas été exécutées dans le délai ou
-ne l'ont pas été de la manière prescrite, l'Office de l'environnement19) les
+ne l'ont pas été de la manière prescrite, l'Office de l'environnement 19) les
 fait exécuter aux frais de l'obligé.
-3
+3 L'Office de l'environnement19) est l'autorité de police des constructions
 
-L'Office de l'environnement19) est l'autorité de police des constructions
 pour toutes les constructions et installations en forêt. Dans ce cas, la
 procédure de rétablissement de l'état conforme à la loi et d'exécution pas
 substitution est régie par la législation sur les constructions et
@@ -1330,9 +1213,7 @@ Expropriation
 Art. 77
 pour :
 
-1
-
-Le droit d'expropriation peut être exercé en matière forestière
+1 Le droit d'expropriation peut être exercé en matière forestière
 
 a) l'acquisition de biens-fonds ou de servitudes nécessaires pour assurer
 la conservation de forêts;
@@ -1341,17 +1222,13 @@ l'entretien des ouvrages ou des installations de protection contre les
 catastrophes naturelles;
 c) le rachat de droits et de charges qui compromettent ou perturbent les
 fonctions ou la gestion de la forêt (art.25).
-2
 
-Le droit d'expropriation appartient au Gouvernement.
+22
 
-3
-
-Lorsque l'intérêt public le justifie, il peut attribuer ce droit à des tiers.
-
-4
-
-La loi sur l'expropriation10) est applicable pour le surplus.
+921.11
+2 Le droit d'expropriation appartient au Gouvernement.
+3 Lorsque l'intérêt public le justifie, il peut attribuer ce droit à des tiers.
+4 La loi sur l'expropriation10) est applicable pour le surplus.
 
 CHAPITRE XIII : Dispositions transitoires et finales
 Modification du
@@ -1367,11 +1244,6 @@ La loi d'introduction du Code civil suisse8) du 9 novembre 1978 est
 modifiée comme il suit :
 Article 88, alinéa 1, lettre e
 …12)
-
-23
-
-921.11
-
 Dispositions
 transitoires
 
@@ -1399,6 +1271,10 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
 
+23
+
+921.11
+
 Les articles 21, 25, 28, 29, alinéa 1, 30, 31, 32, 33, 34, 35, 36, 37 et 77, alinéa 1,
 lettre c, ont été approuvés par le Département fédéral de l'environnement, des
 transports, de l'énergie et de la communication le 30 novembre 1998
@@ -1410,62 +1286,38 @@ l'environnement, des transports, de l'énergie et de la communication le 17 avri
 2009
 
 1)
-2)
-3)
 
 RS 921.0
 RSJU 101
-RSJU 701.1
-
-24
-
-921.11
-4)
-
-RS 700
-RS 921.01
-6)
-RS 210
-7)
-RS 211.412.11
-8)
-RSJU 211.1
-9)
-RSJU 175.1
-10)
-RSJU 711
-11)
-RSJU 751.11
-12)
-Texte inséré dans ladite loi
-13) er
-1 janvier 1999
-14)
-Nouvelle teneur selon le ch. l de la loi du 19 novembre 2003, en vigueur depuis le
+3) RSJU 701.1
+4) RS 700
+5) RS 921.01
+6) RS 210
+7) RS 211.412.11
+8) RSJU 211.1
+9) RSJU 175.1
+10) RSJU 711
+11) RSJU 751.11
+12) Texte inséré dans ladite loi
+13) 1er janvier 1999
+14) Nouvelle teneur selon le ch. l de la loi du 19 novembre 2003, en vigueur depuis le
 1er février 2004
-15)
-Nouvelle teneur selon le ch. XXVll de la loi du 22 novembre 2006 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-16)
-Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
+15) Nouvelle teneur selon le ch. XXVll de la loi du 22 novembre 2006 modifiant les actes
+législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
+16) Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
-17)
-Nouvelle teneur selon le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1er janvier
+17) Nouvelle teneur selon le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1er janvier
 2009
-18)
-Introduit par le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1er janvier 2009
-19)
-Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+18) Introduit par le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1 er janvier 2009
+19) Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
 Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
 1er janvier 2008 (RSJU 172.111)
-20)
-Introduit par le ch. l de la loi du 17 décembre 2014 portant modification des actes
-législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1er août
+20) Introduit par le ch. l de la loi du 17 décembre 2014 portant modification des actes
+législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1 er août
 2015
-5)
+21) Nouvelle teneur selon le ch. V de la loi du 9 septembre 2015 portant adaptation de la
+législation en matière de gestion de la zone à bâtir, en vigueur depuis le 1 er janvier
+2016
+2)
 
-25
-
-921.11
-
-26
+24
