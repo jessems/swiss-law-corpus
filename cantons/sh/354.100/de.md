@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.100"
 title: "Polizeigesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/71819/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/71821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14212"
 format: "pdf"
 ---
@@ -43,8 +43,7 @@ heit, Ruhe und Ordnung. Sie trägt durch Information, Beratung und
 andere geeignete Massnahmen zur Verhütung von Straftaten und
 Unfällen bei und unterstützt die Behörden bei der Durchsetzung der
 Rechtsordnung, soweit die Anwendung von Zwang gegen Personen und Sachen eine polizeiliche Mitwirkung erfordert. Weiter
-nimmt sie andere, ihr durch die Gesetzgebung übertragenen Auf10)
-gaben wahr.
+nimmt sie andere, ihr durch die Gesetzgebung übertragenen Aufgaben wahr. 10)
 2 Die polizeilichen Aufgaben sind bürgernah, rationell und effizient
 zu erfüllen.
 1
@@ -212,8 +211,7 @@ Polizei
 
 Art. 13
 Der Bestand der Schaffhauser Polizei wird durch Beschluss des Bestand
-5)
-Kantonsrates festgelegt.
+Kantonsrates 5) festgelegt.
 Art. 14
 In der Stadt Schaffhausen und der Gemeinde Neuhausen am Polizeistationen,
 Rheinfall wird jedenfalls eine Polizeistation betrieben. Der Regie- weitere
@@ -244,7 +242,7 @@ rung der Zusammenarbeit wird eine zwölfköpfige Polizeikommissi- Zusammensetzun
 on gebildet. Dabei sind die Regionen angemessen zu berücksichtigen.
 2
 Die Kommission setzt sich zusammen aus:
- dem zuständigen Mitglied des Regierungsrates als Präsident
+− dem zuständigen Mitglied des Regierungsrates als Präsident
 bzw. als Präsidentin;
 1
 
@@ -258,26 +256,24 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-
+−
 
 dem zuständigen Mitglied des Stadtrates Schaffhausen als Vizepräsident bzw. als Vizepräsidentin im jährlichen Wechsel mit
 einem Vertreter bzw. einer Vertreterin der anderen Gemeinden;
- zwei vom Regierungsrat gewählten Mitgliedern des Kantonsra5)
-tes ;
- zwei vom Stadtrat Schaffhausen gewählten Mitgliedern des
+− zwei vom Regierungsrat gewählten Mitgliedern des Kantonsrates 5);
+− zwei vom Stadtrat Schaffhausen gewählten Mitgliedern des
 Grossen Stadtrates;
- dem zuständigen Mitglied des Gemeinderates Neuhausen am
+− dem zuständigen Mitglied des Gemeinderates Neuhausen am
 Rheinfall;
- zwei auf Vorschlag der Gemeinden vom Regierungsrat gewählten Mitgliedern;
- dem Kommandanten oder der Kommandantin mit beratender
+− zwei auf Vorschlag der Gemeinden vom Regierungsrat gewählten Mitgliedern;
+− dem Kommandanten oder der Kommandantin mit beratender
 Stimme;
- zwei auf Vorschlag der Personalorganisationen vom Regierungsrat gewählten Verbandsmitgliedern mit beratender Stimme.
+− zwei auf Vorschlag der Personalorganisationen vom Regierungsrat gewählten Verbandsmitgliedern mit beratender Stimme.
 3 Die Polizeikommission kann bei Bedarf weitere Personen mit beratender Stimme beiziehen.
 Art. 17
 Aufgaben
 
-1 Der Polizeikommission obliegt die Vorberatung und Antragstellung zuhanden des Regierungsrates hinsichtlich Budget, Leistungsauftrag, Ernennung der Kommandantin oder des Komman4)
-danten , Personalbestand und Gebührenregelung bei Grossveranstaltungen.
+1 Der Polizeikommission obliegt die Vorberatung und Antragstellung zuhanden des Regierungsrates hinsichtlich Budget, Leistungsauftrag, Ernennung der Kommandantin oder des Kommandanten 4), Personalbestand und Gebührenregelung bei Grossveranstaltungen.
 2 Ihr können weitere Geschäfte zur Vorberatung und Antragstellung
 übertragen werden, welche die Zusammenarbeit mit den Gemeinden betreffen.
 
@@ -330,20 +326,14 @@ Massnahmen gegen die pflichtigen Personen gemäss Art. 19
 nicht oder nicht rechtzeitig möglich oder nicht erfolgversprechend sind und die betroffenen Personen ohne erhebliche eigene Gefährdung und ohne Verletzung höherwertiger Pflichten
 in Anspruch genommen werden können.
 
-Art. 21
-
-4)
-
+Art. 21 4)
 1 Angehörige der Polizei in Zivil legitimieren sich vor jeder Amts- Ausweispflicht
 handlung mit dem Polizeiausweis, sofern die Umstände dies zulassen.
 2 Wer polizeilich angehalten wird, kann von Angehörigen der Polizei
 in Uniform die Nennung des Namens und der Dienststelle verlangen. Diese sind zur Auskunft verpflichtet, sofern die Umstände es
 zulassen.
 
-Art. 21a
-
-11)
-
+Art. 21a 11)
 1 Wenn es zur Erfüllung ihrer Aufgaben nötig ist, darf die Polizei ei- Personen- und
 Sachkontrolle
 ne Person anhalten, um deren Identität festzustellen.
@@ -364,11 +354,9 @@ möglich ist oder wenn der Verdacht besteht, dass die Angaben unrichtig sind.
 Die Polizei kann angehaltene Personen verpflichten, mitgeführte
 Sachen vorzuzeigen oder Behältnisse zu öffnen.
 
-Art. 21b
+Art. 21b 11)
 Erkennungsdienstliche
 Massnahmen
-
-11)
 
 1 Kann die Identität einer Person nicht festgestellt werden, ist die
 Polizei befugt, erkennungsdienstliche Massnahmen vorzunehmen,
@@ -385,14 +373,12 @@ Bevölkerung
 
 Die Polizei informiert die Bevölkerung, wenn öffentliche Interessen
 eine Aufklärung gebieten. Diese Interessen sind gegenüber denjenigen von beteiligten Privaten oder des Gemeinwesens abzuwägen.
-Art. 23
+Art. 23 10)
 
 Bearbeitung von
 Daten
 
 8
-
-10)
 
 Die Polizei bearbeitet die für die Erfüllung ihrer Aufgaben erforderlichen Daten. Die Führung einer Registratur bedarf der Bewilligung
 des zuständigen Departementes.
@@ -412,17 +398,13 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-Art. 23a
-
 354.100
 
-11)
-
+Art. 23a 11)
 Der vereinfachte Informationsaustausch mit Schengen-Staaten zu InformationsDatenausErmittlungszwecken richtet sich sinngemäss nach den Bestimmun- und
 tausch mit
 gen des Bundesgesetzes über den Informationsaustausch zwi- Schengenschen den Strafverfolgungsbehörden des Bundes und denjenigen Staaten
-der anderen Schengen-Staaten vom 12. Juni 2009 (Schengen1)
-Informationsaustausch-Gesetz, SIaG) .
+der anderen Schengen-Staaten vom 12. Juni 2009 (SchengenInformationsaustausch-Gesetz, SIaG) 1).
 2 Tauscht die Polizei mit anderen Schengen-Staaten Personendaten aus, die zum Zweck der Verhütung, Ermittlung oder Verfolgung
 von Straftaten oder der Vollstreckung strafrechtlicher Sanktionen
 erhoben oder bearbeitet werden, kommen die direkt anwendbaren
@@ -442,20 +424,15 @@ den und geeignete Hilfsmittel einsetzen.
 damit die betroffene Person Gelegenheit erhält, die an sie gerichtete Anordnung ohne Zwangsanwendung zu befolgen, und sich Unbeteiligte entfernen können. Von der Androhung kann nur abgesehen werden, wenn die Umstände sie nicht zulassen.
 3 Im Übrigen richtet sich die Anwendung polizeilichen Zwanges
 sinngemäss nach dem Bundesgesetz über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsgesetz, ZAG) vom 20. März
-2)
-11)
-2008 , soweit keine besonderen Regelungen bestehen.
+2008 2), soweit keine besonderen Regelungen bestehen. 11)
 
-Art. 24a
-
-6)
-
+Art. 24a 6)
 1 Die Polizei kann eine Person, die ihre Mitbewohner ernsthaft an Polizeiliches
 Leib und Leben gefährdet, aus der gemeinsamen Wohnung und Wegweisungsrecht und
-deren unmittelbarer Umgebung wegweisen und die Rückkehr vorü- Rückkehrverbot
-bergehend, längstens für 14 Tage, verbieten. Mit der Wegweisung bei häuslicher
+deren unmittelbarer Umgebung wegweisen und die Rückkehr vo- Rückkehrverbot
+rübergehend, längstens für 14 Tage, verbieten. Mit der Wegwei- bei häuslicher
 Gewalt
-können Anordnungen wie Verbot des Betretens des Arbeitsplatzes
+sung können Anordnungen wie Verbot des Betretens des Arbeits-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -467,7 +444,7 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-oder ein Verbot der Kontaktaufnahme durch Fernmeldemittel verbunden werden.
+platzes oder ein Verbot der Kontaktaufnahme durch Fernmeldemittel verbunden werden.
 2 Die Polizei hebt das Rückkehrverbot und die damit zusammenhängenden Anordnungen auf, sobald anzunehmen ist, dass von
 der weggewiesenen Person keine Gefährdung der Mitbewohner
 mehr ausgeht und wenn die gefährdete Person diese freiwillig wieder in die Wohnung aufnimmt oder sie die Aufhebung ausdrücklich
@@ -485,19 +462,12 @@ nach der mündlich eröffneten Wegweisung, zuzustellen.
 kann die polizeiliche Verfügung auf Antrag der Beteiligten bis zum
 Entscheid des Zivilrichters, maximal jedoch um 14 Tage, verlängert
 werden.
-
+Art. 24b 12)
+Art. 24c 6)
 Vollzug der
 Wegweisung
 
 10
-
-Art. 24b
-
-12)
-
-Art. 24c
-
-6)
 
 Die Polizei kann der weggewiesenen Person alle Schlüssel zur
 Wohnung abnehmen.
@@ -514,12 +484,9 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-Art. 24d
-
 354.100
 
-10)
-
+Art. 24d 10)
 Wenn die Gefährdung nicht auf andere Weise abgewendet wer- Polizeilicher
 Gewahrsam
 den kann, kann die Polizei Personen in Gewahrsam nehmen, die
@@ -532,16 +499,12 @@ aber 24 Stunden in Gewahrsam behalten werden.
 3 Sobald die in Gewahrsam genommene Person ansprechbar ist,
 muss sie über die Massnahme orientiert und über ihre Rechte aufgeklärt werden. Ihre Stellungnahme sowie Ort, Zeit und Umstände
 der Anhaltung sind schriftlich festzuhalten.
-4 Bei Minderjährigen sowie Personen unter umfassender Beistandschaft ist ohne Verzug eine für die elterliche Sorge oder Obhut zuständige Personen beziehungsweise der Beistand oder die
-Beiständin zu benachrichtigen.
+4 Bei Minderjährigen sowie Personen unter umfassender Beistandschaft ist ohne Verzug eine für die elterliche Sorge oder Obhut zuständige Personen beziehungsweise der Beistand oder die Beiständin zu benachrichtigen.
 5
 Die Kosten werden in der Regel der betroffenen Person auferlegt.
 1
 
-Art. 24e
-
-11)
-
+Art. 24e 11)
 Die Polizei ist befugt, für die Dauer von maximal 24 Stunden Per- Wegweisung
 und Fernhaltung
 sonen von einem Ort wegzuweisen oder fernzuhalten, wenn sie:
@@ -555,10 +518,7 @@ hindern.
 Die Kosten werden in der Regel der betroffenen Person auferlegt.
 1
 
-Art. 24f
-
-11)
-
+Art. 24f 11)
 Die Polizei kann zur Informationsbeschaffung oder zur Gefahren- Observation
 abwehr Personen ausserhalb des geschützten Geheim- beziehungsweise Privatbereichs offen oder verdeckt beobachten. Die
 Beobachtungen sind zeitlich und örtlich zu begrenzen.
@@ -573,30 +533,27 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-Art. 24g
 Verdeckte
 Ermittlung
 ausserhalb von
 Strafverfahren
-
-11)
 
 Die Polizei kann zur Erkennung und Verhinderung von Straftaten
 eine verdeckte Ermittlung anordnen, wenn
 a) hinreichende Anzeichen bestehen, dass es zu strafbaren Handlungen kommen könnte;
 b) die besondere Schwere oder Eigenart der in Betracht fallenden
 Straftat den Eingriff rechtfertigen und
-c) andere Massnahmen erfolglos geblieben sind, aussichtslos
-oder unverhältnismässig erschwert wären.
+c) andere Massnahmen erfolglos geblieben sind, aussichtslos oder unverhältnismässig erschwert wären.
 2 Als verdeckte Ermittlerinnen oder Ermittler dürfen nur Angehörige
 der Polizei eingesetzt werden. Die Polizeikommandantin oder der
-Polizeikommandant kann sie mit einer Legende ausstatten und ihnen auch im Falle der Befragung als Auskunftsperson oder Zeuge
-im Strafverfahren Anonymität zusichern.
+Polizeikommandant kann sie mit einer Legende ausstatten und
+ihnen auch im Falle der Befragung als Auskunftsperson oder Zeuge im Strafverfahren Anonymität zusichern.
 3 Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten
 Ermittlers bedarf der Genehmigung des Zwangsmassnahmengerichts. Das Genehmigungsverfahren richtet sich sinngemäss nach
-3)
-der Schweizerischen Strafprozessordnung .
+der Schweizerischen Strafprozessordnung 3).
 4 Für tatverdachtsbezogene Ermittlungen bleiben die strafprozessualen Bestimmungen vorbehalten.
+
+Art. 24g 11)
 1
 
 Art. 25
@@ -634,10 +591,7 @@ tungen
 2 Die Veranstalter können zudem zu einem angemessenen Ordnungs- und Sicherheitsdienst verpflichtet werden.
 3 Das Nähere regelt der Regierungsrat auf dem Verordnungsweg.
 
-Art. 27
-
-10, 13)
-
+Art. 27 10, 13)
 Personen, die Sicherheitsdienstleistungen erbringen (Sicherheits- Private
 angestellte), und natürliche und juristische Personen, die Sicher- Sicherheitsdienstleistungen
 heitsdienstleistungen anbieten und erbringen (Sicherheitsunternehmen), bedürfen einer Bewilligung der Schaffhauser Polizei.
@@ -659,10 +613,7 @@ beeinträchtigen und zur Verwechslung mit Polizeiorganen führen könnte.
 Widerhandlungen werden mit Busse bestraft.
 1
 
-Art. 27a
-
-11)
-
+Art. 27a 11)
 1
 Eine Bewilligung als Sicherheitsangestellte erhält eine Person, Bewilligungsvorauswenn
 setzungen
@@ -703,12 +654,10 @@ Der Erwerb und Besitz von Waffen sowie das Waffentragen richten sich nach der Bu
 2 Der Regierungsrat erlässt auf dem Verordnungsweg die notwendigen Ausführungsbestimmungen.
 
 IX. Kosten und Beiträge 10)
-Art. 28a
+Art. 28a 11)
 Kosten
 
 14
-
-11)
 
 Wer polizeiliche Massnahmen leichtfertig verursacht oder besondere polizeiliche Leistungen beansprucht, wird in der Regel zum Ersatz der Kosten verpflichtet.
 
@@ -729,8 +678,7 @@ Die Beiträge basieren auf dem Landesindex der Konsumentenpreise von 104,0 Punkt
 100 Punkte). Die Anpassung an den Geldwert erfolgt durch den
 Regierungsrat jeweils auf den 1. Januar, sofern sich der Landesindex der Konsumentenpreise seit der letzten Anpassung um mindestens ein Prozent verändert hat.
 3 Ergeben sich im Bereich der Sicherheits- und der Verkehrspolizei
-ausserordentliche Ertragssteigerungen bzw. Mehreinnahmen, Einsparungen infolge Wegfalls von Aufgaben oder Mehrkosten auf5)
-grund neuer Bundesvorschriften, so hat der Kantonsrat durch
+ausserordentliche Ertragssteigerungen bzw. Mehreinnahmen, Einsparungen infolge Wegfalls von Aufgaben oder Mehrkosten aufgrund neuer Bundesvorschriften, so hat der Kantonsrat 5) durch
 Dekret die Höhe der Gemeindebeiträge anteilsmässig anzupassen.
 
 X.
@@ -741,17 +689,13 @@ Art. 30
 Verfahren, Aufsicht und Rechtsschutz im Polizeiwesen richten Aufsicht,
 sich unter Vorbehalt abweichender Regelungen nach den Bestim- Rechtsschutz,
 Verantmungen des Gesetzes über den Rechtsschutz in Verwaltungssa- wortlichkeit
-10)
-chen.
+chen. 10)
 2 Die Verantwortlichkeit des Kantons und der polizeilichen Organe
 richtet sich nach den Bestimmungen des Haftungsgesetzes und
 des Personalgesetzes.
 1
 
-Art. 30a
-
-11)
-
+Art. 30a 11)
 Der Einzelrichter des Kantonsgerichtes ist zuständig für die Über- Rechtsschutz
 bei Zwangsprüfung:
 massnahmen
@@ -776,13 +720,11 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-Art. 30b
+Art. 30b 11)
 Richterliche
 Entscheide
 gemäss
 ViCLASKonkordat
-
-11)
 
 Für die Verlängerung der Frist zur Löschung von Daten gemäss
 Art. 13 Abs. 1 lit. b der Interkantonalen Vereinbarung über die
@@ -791,10 +733,8 @@ kantonalen Gericht ausgesprochen, der Täter wegen Schuldunfähigkeit freigespro
 1 lit. f ViCLAS-Konkordat), entscheidet das Kantonsgericht.
 
 XI. Schluss- und Übergangsbestimmungen
-Art. 31
+Art. 31 10)
 Vollzugsbestimmungen
-
-10)
 
 Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Vorschriften, insbesondere zu Art. 14, 15, 23, 24d,
 24e, 26, 27, 27a, 28 und 28a.
@@ -896,9 +836,7 @@ sofern sie nicht vorher entlassen wird.
 Art. 295 Abs. 1
 Andere nur auf Antrag zu verfolgende strafbare Handlungen
 können vom Geschädigten unter gleichzeitiger Stellung des
-Strafantrages gemäss Art. 208 bei der Schaffhauser Polizei
-oder bei einer anderen Strafverfolgungsbehörde zur Anzeige
-gebracht werden, und es findet alsdann das ordentliche Strafverfahren statt.
+Strafantrages gemäss Art. 208 bei der Schaffhauser Polizei oder bei einer anderen Strafverfolgungsbehörde zur Anzeige gebracht werden, und es findet alsdann das ordentliche Strafverfahren statt.
 
 4. Gesetz über das Gastgewerbe und den Handel mit
 alkoholhaltigen Getränken vom 15. August 1983:
@@ -946,7 +884,7 @@ ermächtigen, bei bestimmten geringfügigen Übertretungen einen festen Bussenbe
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 19
 
@@ -973,11 +911,9 @@ Art. 36
 Inkrafttreten
 
 1 Dieses Gesetz tritt nach der Annahme durch das Volk auf einen
-1)
-vom Regierungsrat festzulegenden Zeitpunkt in Kraft .
-2)
+vom Regierungsrat festzulegenden Zeitpunkt in Kraft 1).
 2
-Es ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen. Es ersetzt das Gesetz über die
+Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen. Es ersetzt das Gesetz über die
 Organisation der Kantonspolizei vom 20. Mai 1968.
 
 Fussnoten:
@@ -992,9 +928,8 @@ Fussnoten:
 April 2005 (Amtsblatt 2004, S. 1643, 2005 S. 432).
 8) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 913, S. 1545).
-9) Fassung gemäss RRB vom 21. Oktober 2008, in Kraft getreten am
-1. Januar 2009 (Amtsblatt 2008, S. 1559).
 10) Fassung gemäss G vom 2. April 2012, in Kraft getreten am 1. November 2012 (Amtsblatt 2012, S. 493, S. 1580).
+11) Eingefügt durch G vom 2. April 2012, in Kraft getreten am 1. November 2012 (Amtsblatt 2012, S. 493, S. 1580).
 
 20
 
@@ -1004,13 +939,14 @@ Polizeigesetz
 
 354.100
 
-11) Eingefügt durch G vom 2. April 2012, in Kraft getreten am 1. November 2012 (Amtsblatt 2012, S. 493, S. 1580).
 12) Aufgehoben durch G vom 2. April 2012, in Kraft getreten am 1. November 2012 (Amtsblatt 2012, S. 493, S. 1580).
 13) Natürliche und juristische Personen, die bei Inkrafttreten dieser Gesetzesänderungen Sicherheitsdienstleistungen erbringen oder anbieten, sind berechtigt, ihre Tätigkeit bis zum Entscheid über das Bewilligungsgesuch, längstens aber während sechs Monaten, bewilligungsfrei auszuüben.
+14) Fassung gemäss RRB vom 27. Oktober 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1513).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 21
 
@@ -1018,36 +954,27 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeigesetz
 
-Gesetzesanhang
-
-9)
-
+Gesetzesanhang 14)
 Beiträge der Schaffhauser Gemeinden für Leistungen der Schaffhauser Polizei gemäss Art. 29 des Polizeigesetzes
 
 Gemeinde
 Stadt Schaffhausen
 Neuhausen am Rheinfall
-Altdorf
 Bargen
 Beggingen
 Beringen
-Bibern
 Buch
 Buchberg
 Büttenhardt
 Dörflingen
 Gächlingen
-Guntmadingen
 Hallau
 Hemishofen
-Hemmental
-Hofen
 Lohn
 Löhningen
 Merishausen
 Neunkirch
 Oberhallau
-Opfertshofen
 Ramsen
 Rüdlingen
 Schleitheim
@@ -1057,39 +984,35 @@ Stetten
 Thayngen
 Trasadingen
 Wilchingen
+
 22
 
 Beitrag in Franken
-3'749'438
-278'933
-1'116
-1'116
-2'499
-31'553
-1'116
-1'116
-3'692
-1'528
-3'692
-4'374
-1'116
-16'894
-1'528
-2'499
-1'116
-3'068
-6'751
-3'068
-13'010
-1'986
-1'116
-7'655
-2'499
-13'010
-3'692
-31'553
-3'692
-51'848
-2'499
-10'142
+3'671'146
+272'927
+1'092
+2'445
+31'966
+1'092
+3'612
+1'495
+3'612
+4'280
+16'530
+1'495
+3'002
+6'606
+3'002
+12'730
+1'943
+7'490
+2'445
+12'730
+3'612
+30'874
+3'612
+50'099
+2'445
+9'924
+
 Schaffhauser Rechtsbuch 1997
