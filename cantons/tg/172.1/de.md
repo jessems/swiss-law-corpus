@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/87328/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/87329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Juni 2015)
+vom 19. Dezember 1989 (Stand 1. Januar 2016)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -132,8 +132,7 @@ Behandlung der Korrespondenzen
 1 Die Korrespondenzen werden einem Departement oder der Staatskanzlei zur Erledigung oder Ablage überwiesen.
 § 17 *
 Beantwortung parlamentarischer Vorstösse
-1 Für die mündliche Beantwortung parlamentarischer Vorstösse unterbreiten das
-zuständige Departement oder die Staatskanzlei einen schriftlichen Entwurf. Der Regierungsrat legt die Grundzüge der Beantwortung verbindlich fest.
+1 Für die mündliche Beantwortung parlamentarischer Vorstösse unterbreiten das zuständige Departement oder die Staatskanzlei einen schriftlichen Entwurf. Der Regierungsrat legt die Grundzüge der Beantwortung verbindlich fest.
 § 18
 Beschlussfassung
 1 Jedes Mitglied ist zur Stimmabgabe verpflichtet.
@@ -299,6 +298,12 @@ Anhang 2
 01.01.2014
 01.06.2014
 
+Anhang 2
+
+08.12.2015
+
+01.01.2016
+
 6
 
 Änderung
@@ -334,6 +339,7 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 
 Amtsblatt
 keine Angabe
@@ -366,6 +372,7 @@ ABl. 19/2014
 ABl. 14/2015
 ABl. 50/2013
 ABl. 19/2014
+ABl. 50/2015
 
 172.1
 
@@ -427,8 +434,7 @@ die Rechtsetzung und instruiert im Beschwerdeverfahren des Regierungsrates.
 Departement für Inneres und Volkswirtschaft (DIV)
 Generalsekretariat;
 Inneres: Staatsarchiv; Amt für Informatik; Amt für Geoinformation.
-Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt; Bildungs- und
-Beratungszentrum Arenenberg; Veterinäramt.
+Volkswirtschaft: Amt für Wirtschaft und Arbeit; Landwirtschaftsamt inklusive Betrieb Bildungs- und Beratungszentrum Arenenberg; Veterinäramt.
 Das Departement verkehrt auch mit den Landeskirchen, übt die allgemeine Aufsicht
 über die Gemeinden aus, ist zuständig für die Rechtsetzung in Wahl- und Abstimmungsangelegenheiten, die Wirtschaftsförderung, den Öffentlichen Verkehr und den
 Tourismus, das Flurwesen sowie Energiefragen.
@@ -439,14 +445,15 @@ Erziehung: Amt für Volksschule; Amt für Mittel- und Hochschulen; Amt für Beru
 Kultur: Kantonsbibliothek; Kulturamt; Amt für Archäologie.
 Das Departement ist auch zuständig für Kinder-, Jugend- und Familienfragen sowie
 für die Verwaltung des Lotterie- und des Sportfonds. Es verkehrt mit der Pädagogischen Hochschule Thurgau.
-1) Fassung gemäss RRB vom 29. April 2014, in Kraft gesetzt auf den 1. Juni 2014.
+1) Fassung gemäss RRB vom 8. Dezember 2015, in Kraft gesetzt auf den 1. Januar 2016.
 
 1
 
 172.1
 Departement für Justiz und Sicherheit (DJS)
 Generalsekretariat;
-Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Massnahmenzentrum Kalchrain; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagdund Fischereiverwaltung;
+Justiz: Amt für Handelsregister und Zivilstandswesen; Grundbuch- und Notariatsinspektorat; Konkursamt und Betreibungsinspektorat; Staatsanwaltschaft; Amt für
+Justizvollzug; Strassenverkehrsamt; Eichamt; Migrationsamt; Jagd- und Fischereiverwaltung;
 Sicherheit: Kantonspolizei; Amt für Bevölkerungsschutz und Armee; Feuerschutzamt.
 Das Departement ist auch zuständig für die Justizverwaltung, das Bürgerrechts- und
 Pflegekinderwesen; Fragen betreffend Aufenthalt und Niederlassung, die Gewerbepolizei sowie den Straf- und Massnahmenvollzug. Es verkehrt mit der kantonalen
@@ -464,8 +471,10 @@ Generalsekretariat;
 Finanzen: Personalamt; Finanzkontrolle; Finanzverwaltung; Steuerverwaltung;
 Soziales: Sozialamt des Kantons Thurgau; Sozialversicherungszentrum Thurgau;
 Amt für Gesundheit; Kantonsapotheker; Kantonales Laboratorium.
-Der Kantonsärztliche Dienst ist Teil des Amtes für Gesundheit.
+Der Kantonsärztliche Dienst, der Kantonszahnarzt und die Sanitätsnotrufzentrale
+144 sind Teil des Amtes für Gesundheit.
 Das Departement verkehrt mit der Thurgauer Kantonalbank, der Spital Thurgau AG
-und der Pensionskasse Thurgau. Es ist auch für das Salzregal sowie für die Medienpolitik zuständig.
+und der Pensionskasse Thurgau. Es ist für das Salzregal sowie für die Medienpolitik
+zuständig.
 
 2
