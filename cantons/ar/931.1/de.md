@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "931.1"
 title: "Gesetz über den Wald"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/6507/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1751"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Gesetz
 über den Wald
 (Kantonales Waldgesetz)
-vom 28. April 1996 (Stand 1. Januar 1997)
+vom 28. April 1996 (Stand 1. Januar 2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 gestützt auf Art. 44 Abs. 1 und 3 der Verfassung des Kantons Appenzell
-A.Rh. vom 30. April 19951) und Art. 50 Abs. 1 des Bundesgesetzes vom 4.
+A.Rh. vom 30. April 1995 1) und Art. 50 Abs. 1 des Bundesgesetzes vom 4.
 Oktober 1991 über den Wald2),
 beschliesst:
 
@@ -48,17 +48,16 @@ Das Gesetz findet Anwendung auf alle Wälder im Sinne des Bundesrechts.5)
 
 KV (bGS 111.1)
 Waldgesetz (WaG; 921.0), im folgenden kurz: Bundesgesetz
+3)
 vgl. Art. 44 Abs. 3 KV
 4)
 BG und zugehörige V (Waldverordnung; WaV; SR 921.01, im folgenden kurz: bundesrätliche Verordnung)
 5)
 vgl. Art. 2 des Bundesgesetzes
-2)
-3)
-
-590
-
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 590
 1
+2)
 
 931.1
 
@@ -73,8 +72,7 @@ die Bestockung einwachsender Flächen mindestens 15 Jahre alt ist.6)
 3
 
 Das rechtlich geschützte Waldareal umfasst den gesamten Lebensraum
-des Waldes und schliesst namentlich den Waldsaum ausserhalb der
-Stammfüsse mit ein.
+des Waldes und schliesst namentlich den Waldsaum ausserhalb der Stammfüsse mit ein.
 Art. 3
 1
 
@@ -232,7 +230,8 @@ Benützung von Motorfahrzeugen3)
 1
 
 Der Forstdienst bezeichnet unter Mitwirkung der Unterhaltspflichtigen die
-Waldstrassen, die neben forstlichem ausnahmsweise auch anderem Motorfahrzeugverkehr dienen, und trifft die notwendigen Massnahmen.
+Waldstrassen, die neben forstlichem ausnahmsweise auch anderem
+Motorfahrzeugverkehr dienen, und trifft die notwendigen Massnahmen.
 2
 
 Er regelt im Einvernehmen mit den Jagdorganen die Benützung der Waldstrassen zu Jagdzwecken; die Regelung ist in die jährlichen Jagdvorschriften aufzunehmen.
@@ -245,7 +244,8 @@ Art. 13
 Das Reiten, das Fahren und der Viehtrieb sind nur auf befestigten oder besonders signalisierten Wegen gestattet; vorbehalten bleiben Fahrten zur Bewirtschaftung des Waldes sowie bestehende Viehtriebrechte.
 2
 
-Der Forstdienst kann die notwendigen Massnahmen zum Schutze des Lebensraumes Wald treffen.
+Der Forstdienst kann die notwendigen Massnahmen zum Schutze des
+Lebensraumes Wald treffen.
 
 1)
 2)
@@ -268,8 +268,8 @@ Nachteilige Nutzungen
 1
 
 Nachteilige Nutzungen, wie Weidgang, Streuenutzung, Niederhaltung oder
-andere schädliche Einwirkungen, sind innerhalb von drei Jahren seit Bekanntwerden durch das Departement Volks- und Landwirtschaft abzulösen;
-in begründeten Fällen kann die Frist verlängert werden.
+andere schädliche Einwirkungen, sind innerhalb von drei Jahren seit Bekanntwerden durch das Departement Bau und Volkswirtschaft abzulösen; in
+begründeten Fällen kann die Frist verlängert werden. *
 2
 
 Nachteilige Nutzungen dürfen nur bewilligt werden, sofern sie die Waldfunktionen nicht übermässig beeinträchtigen.
@@ -355,8 +355,9 @@ a) Kantonale Waldplanung
 
 1
 
-Die kantonale Waldplanung hält für das gesamte Kantonsgebiet die Standortverhältnisse, die Waldfunktionen und deren Gewichtung fest und äussert
-sich über allgemeine Ziele und Massnahmen der Waldbewirtschaftung.
+Die kantonale Waldplanung hält für das gesamte Kantonsgebiet die
+Standortverhältnisse, die Waldfunktionen und deren Gewichtung fest und
+äussert sich über allgemeine Ziele und Massnahmen der Waldbewirtschaftung.
 2
 
 Sie wird unter Mitwirkung der Waldeigentümerinnen und -eigentümer, der
@@ -429,7 +430,7 @@ a) Saatgut und Pflanzen
 Für Anpflanzungen sind heimische und standortgerechte Arten mit bekannter Herkunft zu verwenden.
 2
 
-Der Forstdienst vermittelt Saatgut und Pflanzen.1)
+Der Forstdienst vermittelt Saatgut und Pflanzen. 1)
 
 3
 
@@ -502,7 +503,8 @@ a) Ausbildung und Beratung
 
 1
 
-Der Kanton fördert die Aus- und Weiterbildung des Forstpersonals und anderer Personen, die Waldarbeit verrichten.
+Der Kanton fördert die Aus- und Weiterbildung des Forstpersonals und
+anderer Personen, die Waldarbeit verrichten.
 2
 
 Er beteiligt sich an interkantonalen Försterschulen.
@@ -610,8 +612,8 @@ Strafbestimmung
 
 1
 
-Wer Vorschriften dieses Gesetzes und der darauf gestützten Verordnungen verletzt, wird, soweit nicht Strafbestimmungen des Bundesrechtes1) zur
-Anwendung kommen, mit Busse bestraft.
+Wer Vorschriften dieses Gesetzes und der darauf gestützten Verordnungen
+verletzt, wird, soweit nicht Strafbestimmungen des Bundesrechtes 1) zur Anwendung kommen, mit Busse bestraft.
 Art. 33
 
 Kantonsrat
@@ -647,11 +649,13 @@ Mit dem Inkrafttreten sind aufgehoben:
 a)
 b)
 
-1)
-
 das Forstgesetz vom 24. April 19834)
 die Verordnung vom 14. November 19835) zum Forstgesetz vom 24.
 April 1983.
+
+Art. 14, 15, 16, 17, 18 und 19 vom eidg. Departement des Innern genehmigt
+am 6. Juni 1996
+1)
 
 vgl. Art. 42 ff. des Bundesgesetzes
 EG zum RPG (bGS 721.1)
@@ -669,7 +673,42 @@ Ausserrhodische Gesetzessammlung
 
 931.1
 
-Art. 14, 15, 16, 17, 18 und 19 vom eidg. Departement des Innern genehmigt
-am 6. Juni 1996
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+
+Element
+Art. 14 Abs. 1
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
 
 11
+
+931.1
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 14 Abs. 1
+
+12
+
+Beschluss
+11.05.2015
+
+Inkrafttreten
+01.01.2016
+
+Änderung
+geändert
+
+Lf. Nr. / Abl.
+1287 / 2015, S. 588
