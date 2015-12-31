@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.250"
 title: "Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39342/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245114/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7711"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha davart la construcziun d'abitaziuns socialas e la
 meglieraziun da las relaziuns d'abitar en il territori da
 muntogna
-dals 10-03-1985 (versiun dals 01-01-2007)
+dals 10-03-1985 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 10 da mars 19851)
 
@@ -77,17 +77,17 @@ en il senn da l'artitgel 3 da questa lescha, e quai en il rom dal preventiv chan
 annual. *
 3
 La premissa per ina contribuziun chantunala è la garanzia d'ina contribuziun da la
-vischnanca u da terzas persunas.
+vischnanca u da terzas persunas. Quai na vala betg en cas da meglieraziuns da las
+relaziuns d'abitar en il territori da muntogna. *
 4
-Il cussegl grond fixescha la contribuziun da terzas persunas e da la vischnanca en il
-rom da la forza finanziala.
+Il cussegl grond fixescha la contribuziun da terzas persunas e da la vischnanca. *
 Art. 5
 Finanziaziun
 1
 Las expensas che resultan da questa lescha per il chantun ston vegnir finanziadas
 cun meds publics generals.
 2
-L'ordinaziun executiva 1) fixescha l'import annual maximal per prestaziuns dal
+L'ordinaziun executiva2) fixescha l'import annual maximal per prestaziuns dal
 chantun en il senn da l'artitgel 3 da questa lescha.
 Art. 6
 Organisaziuns d'utilitad publica
@@ -107,13 +107,13 @@ Scumond d'alienaziun e d'utilisaziun per in auter intent
 Per objects, per ils quals vegnan pretendidas prestaziuns tenor questa lescha, po
 vegnir stabilì in scumond d'alienaziun e d'utilisaziun per in auter intent ch'è limità a
 maximalmain 25 onns. En quest cas è permessa ina midada da maun mo cun il
-consentiment dal chantun e da la vischnanca da domicil u da terzas persunas ch'èn
-anc participadas.
+consentiment da las autoritads, da las instituziuns u da las persunas che han pajà
+contribuziuns. *
 2
 L'approvaziun sto vegnir dada, sche la nova proprietaria u il nov proprietari
 s'oblighescha en il contract da cessiun, da surpigliar senza resalvas las pretensiuns e
 cundiziuns ch'èn cumbinadas cun l'agid.
-1)
+2)
 
 2
 
@@ -157,7 +157,7 @@ Dretg da pegn legal
 1
 Per dumondas da restituziun en il senn da l'artitgel 11 da questa lescha exista in
 dretg da pegn legal da la communitad tenor l'artitgel 836 dal cudesch civil svizzer, il
-qual suonda las grevezzas inscrittas.1)
+qual suonda las grevezzas inscrittas.3)
 2
 Il dretg da pegn sto vegnir inscrit en il register funsil.
 Art. 13
@@ -167,7 +167,7 @@ Ils dretgs da cumpra e da precumpra, ils scumonds d'alienaziun e d'utilisaziun p
 in auter intent sco er las ulteriuras pretensiuns e cundiziuns ston vegnir nudadas en il
 register funsil sco restricziuns da la proprietad da dretg public.
 
-1)
+3)
 
 CS 210
 
@@ -179,17 +179,17 @@ Art. 14
 Entrada en vigur
 1
 Questa lescha vegn messa en vigur da la regenza suenter ch'ella è vegnida
-acceptada dal pievel.1)
+acceptada dal pievel.4)
 Art. 15
 Ordinaziun executiva
 1
-Il cussegl grond relascha in'ordinaziun executiva. 2)
+Il cussegl grond relascha in'ordinaziun executiva.5)
 Art. 16
 Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 meglieraziun da las relaziuns d'abitar en ils territoris da muntogna dal chantun
-Grischun dals 6 da zercladur 19713).
+Grischun dals 6 da zercladur 19716).
 Art. 17
 Disposiziuns transitoricas
 1
@@ -197,9 +197,9 @@ Las dumondas ch'èn vegnidas inoltradas avant l'entrada en vigur da questa lesch
 ston vegnir tractadas tenor il dretg vertent, uschenavant ch'i na vegn betg inoltrada
 ina dumonda cumplementara.
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 4
 
@@ -213,21 +213,36 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 10-03-1985
 31-08-2006
+18-11-2014
+18-11-2014
+18-11-2014
 
 Entrada en vigur
 01-01-1986
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
 Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 8 al. 1
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 3332
+2014-031
+2014-031
+2014-031
 
 5
 
@@ -237,20 +252,35 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 8 al. 1
 
 6
 
 Conclus
 10-03-1985
 31-08-2006
+18-11-2014
+18-11-2014
+18-11-2014
 
 Entrada en vigur
 01-01-1986
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 3332
+2014-031
+2014-031
+2014-031

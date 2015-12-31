@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "950.250"
 title: "Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/39342/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7711"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den sozialen Wohnungsbau und die
 Verbesserung der Wohnverhältnisse im Berggebiet
-Vom 10. März 1985 (Stand 1. Januar 2007)
+Vom 10. März 1985 (Stand 1. Januar 2016)
 
 Vom Volke angenommen am 10. März 19851)
 
@@ -70,16 +70,15 @@ dieser keine Leistungen ausrichtet, eigenständig gewährt werden.
 Über die Zusicherung von Kantonsbeiträgen im Sinne von Artikel 3 dieses Gesetzes entscheidet im Rahmen des jährlichen kantonalen Budgets die Regierung endgültig. *
 3
 Voraussetzung für einen kantonalen Beitrag ist die Zusicherung eines Beitrages
-durch die Gemeinde oder Dritte.
+durch die Gemeinde oder Dritte. Dies gilt nicht bei Verbesserungen der Wohnverhältnisse im Berggebiet. *
 4
-Der Grosse Rat setzt den Beitrag Dritter und der Gemeinde im Rahmen der Finanzkraft fest.
+Der Grosse Rat setzt den Beitrag Dritter und der Gemeinde fest. *
 Art. 5
 Finanzierung
 1
-Die dem Kanton aus diesem Gesetz erwachsenden Ausgaben sind durch allgemeine
-Staatsmittel zu finanzieren.
+Die dem Kanton aus diesem Gesetz erwachsenden Ausgaben sind durch allgemeine Staatsmittel zu finanzieren.
 2
-Die Vollziehungsverordnung1) setzt den jährlichen Höchstbetrag für Leistungen des
+Die Vollziehungsverordnung2) setzt den jährlichen Höchstbetrag für Leistungen des
 Kantons im Sinne von Artikel 3 dieses Gesetzes fest.
 Art. 6
 Gemeinnützige Organisationen
@@ -97,12 +96,12 @@ Veräusserungs- und Zweckentfremdungsverbot
 1
 Auf Objekten, für die Leistungen aus diesem Gesetz beansprucht werden, kann ein
 auf höchstens 25 Jahre befristetes Veräusserungs- und Zweckentfremdungsverbot
-festgelegt werden. In diesem Fall ist eine Handänderung nur mit Zustimmung des
-Kantons und der Standortgemeinde oder noch beteiligter Dritter zulässig.
+festgelegt werden. In diesem Fall ist eine Handänderung nur mit Zustimmung der
+Behörden, Institutionen oder Personen zulässig, welche Beiträge geleistet haben. *
 2
 Die Genehmigung ist zu erteilen, wenn sich der neue Eigentümer im Übernahmevertrag verpflichtet, die mit der Wohnbauhilfe verbundenen Auflagen und Bedingungen vorbehaltlos zu übernehmen.
 
-1)
+2)
 
 2
 
@@ -112,11 +111,10 @@ BR 950.260
 Art. 9
 Kaufs- und Vorkaufsrecht
 1
-Zur Sicherung des Zweckes kann sich der Kanton ein auf höchstens 25 Jahre befristetes Kaufs- und Vorkaufsrecht zu den Selbstkosten, erhöht um den Mehrwert des
-Eigenkapitals, vorbehalten.
+Zur Sicherung des Zweckes kann sich der Kanton ein auf höchstens 25 Jahre befristetes Kaufs- und Vorkaufsrecht zu den Selbstkosten, erhöht um den Mehrwert
+des Eigenkapitals, vorbehalten.
 2
-Der Kanton kann das Kaufs- und Vorkaufsrecht der Standortgemeinde oder Trägern
-des gemeinnützigen Wohnungsbaues abtreten.
+Der Kanton kann das Kaufs- und Vorkaufsrecht der Standortgemeinde oder Trägern des gemeinnützigen Wohnungsbaues abtreten.
 Art. 10
 Weitere Auflagen und Bedingungen
 1
@@ -126,9 +124,8 @@ An die Gewährung von Leistungen können weitere Auflagen und Bedingungen gebund
 Art. 11
 Sanktionen
 1
-Werden Auflagen und Bedingungen nicht eingehalten oder Behörden durch unwahre oder unvollständige Angaben irregeführt oder eine solche Irreführung versucht,
-sind zugesicherte Leistungen ganz oder teilweise zu sistieren und allfällige Bürgschaften zu kündigen. Bereits bezogene Leistungen sind samt Zins und Zinseszins
-sowie Umtriebskosten zurückzuzahlen.
+Werden Auflagen und Bedingungen nicht eingehalten oder Behörden durch unwahre oder unvollständige Angaben irregeführt oder eine solche Irreführung versucht, sind zugesicherte Leistungen ganz oder teilweise zu sistieren und allfällige
+Bürgschaften zu kündigen. Bereits bezogene Leistungen sind samt Zins und Zinseszins sowie Umtriebskosten zurückzuzahlen.
 2
 Fehlbare Gesuchsteller oder aus der Zusicherung Berechtigte können von der weiteren Gewährung von Leistungen ausgeschlossen werden. Ist der Fehlbare an Arbeiten oder Lieferungen für das unterstützte Objekt beteiligt, so kann ihm die Mitwirkung bei diesen oder künftigen Objekten untersagt werden.
 3
@@ -137,7 +134,7 @@ Art. 12
 Gesetzliches Pfandrecht
 1
 Für Rückforderungen im Sinne von Artikel 11 dieses Gesetzes besteht ein gesetzliches, den eingetragenen Belastungen nachgehendes Pfandrecht der Gemeinwesen
-gemäss Artikel 836 des Schweizerischen Zivilgesetzbuches 1).
+gemäss Artikel 836 des Schweizerischen Zivilgesetzbuches3).
 2
 Das Pfandrecht ist im Grundbuch einzutragen.
 Art. 13
@@ -146,7 +143,7 @@ Anmerkungen im Grundbuch
 Kaufs- und Vorkaufsrechte, Zweckentfremdungs- und Veräusserungsverbote sowie
 weitere Auflagen und Bedingungen sind als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch anzumerken.
 
-1)
+3)
 
 SR 210
 
@@ -158,25 +155,25 @@ Art. 14
 Inkraftsetzung
 1
 Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in
-Kraft gesetzt.1)
+Kraft gesetzt.4)
 Art. 15
 Vollziehungsverordnung
 1
-Der Grosse Rat erlässt eine Vollziehungsverordnung 2).
+Der Grosse Rat erlässt eine Vollziehungsverordnung5).
 Art. 16
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Verbesserung der
-Wohnverhältnisse im Berggebiet des Kantons Graubünden vom 6. Juni 19713) aufgehoben.
+Wohnverhältnisse im Berggebiet des Kantons Graubünden vom 6. Juni 19716) aufgehoben.
 Art. 17
 Übergangsbestimmungen
 1
 Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche sind nach bisherigem
 Recht zu behandeln, sofern kein Ergänzungsgesuch eingereicht wird.
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 4
 
@@ -190,21 +187,36 @@ AGS 1971, 75
 Beschluss
 10.03.1985
 31.08.2006
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.01.1986
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
 Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 8 Abs. 1
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 3332
+2014-031
+2014-031
+2014-031
 
 5
 
@@ -214,20 +226,35 @@ AGS Fundstelle
 Element
 Erlass
 Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 8 Abs. 1
 
 6
 
 Beschluss
 10.03.1985
 31.08.2006
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.01.1986
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 3332
+2014-031
+2014-031
+2014-031
