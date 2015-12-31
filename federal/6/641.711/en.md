@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "en"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150501-en-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20160101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ provided for information purposes only and has no legal force.
 Ordinance
 for the Reduction of CO2 Emissions
 (CO2 Ordinance)
-of 30 November 2012 (Status as of 1 May 2015)
+of 30 November 2012 (Status as of 1 January 2016)
 
-Please note: this translation does not yet include the amendments of 1.1.2016
+Please note: this translation does not yet include the amendments of 1.5.2016
 
 The Swiss Federal Council,
 on the basis of the CO2 Act of 23 December 20111 (CO2 Act),
@@ -238,7 +238,7 @@ Taxation
 
 meet(s) at least the current state of the art, and
 provide(s) for measures that lead to an increase in emission reductions
-as measured against the reference scenario defined in Article 6 paragraph 2 letter d,;
+as measured against the reference scenario defined in Article 6 paragraph 2 letter d;
 
 c.
 
@@ -1310,32 +1310,24 @@ a.
 installations used exclusively for the research, development and testing of
 new products and processes;
 
-b.
-
-installations used primarily for the disposal of hazardous waste in accordance with Article 3 paragraph 2 of the Technical Ordinance on Waste
-(TOW) of 10 December 199041.
-
+b. 41 installations used primarily for the disposal of hazardous waste in accordance with Article 3 letter c of the Waste Management Ordinance of 4 December 201542 (WastMA).
 3 For thermal fuels used in fixed installations that are not taken into account, the CO2
 
 levy is not refunded.
-Art. 43a42
+Art. 43a43
 
 Withdrawal
 
 An ETS company may, no later than 1 June, apply to withdraw from the ETS with
 effect from the beginning of the following year if it permanently ceases to meet the
 conditions of Article 40 paragraph 1 or 42 paragraph 1.
-Art. 44
 
-Ruling
-
-The FOEN rules regarding the participation of companies in the ETS and regarding
-fixed installations not taken into account in accordance with Article 43.
 38
 39
 40
 41
 42
+43
 
 18
 
@@ -1345,6 +1337,8 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
+Amended by Annex 6 no 2 of the Waste Management Ordinance of 4 Dec. 2015, in force
+since 1 Jan. 2016 (AS 2015 5699).
 SR 814.600
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -1352,6 +1346,13 @@ Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 641.711
 
 CO2 Ordinance
+
+Art. 44
+
+Ruling
+
+The FOEN rules regarding the participation of companies in the ETS and regarding
+fixed installations not taken into account in accordance with Article 43.
 
 Section 2:
 
@@ -1381,7 +1382,7 @@ described in Annex 9 and taking account of European Union regulations.
 the maximum quantity available minus the reserve in accordance with Article 45
 paragraph 2, then the FOEN reduces the emission allowances allocated to individual
 ETS companies pro rata.
-Art. 46a43
+Art. 46a44
 
 Allocating emission allowances free of charge to new ETS
 participants
@@ -1395,7 +1396,7 @@ accordance with Article 45 paragraph 2 from the start of its participation in th
 
 lation or after a significant increase in physical capacity, then it is allocated emission
 allowances free of charge in accordance with Articles 46 and 46c.
-Art. 46b44
+Art. 46b45
 
 Reduction of emission allowances to be allocated free of charge
 
@@ -1403,18 +1404,8 @@ Reduction of emission allowances to be allocated free of charge
 
 companies is reduced from the beginning of the following year if:
 
-43
 44
-
-a.
-
-a physical change in a fixed installation leads to a reduction of at least
-10 percent in the installed capacity of a unit decisive for emission allowances to be allocated free of charge (sub-installation); physical modifications
-that serve solely to reduce greenhouse gas emissions are excluded;
-
-b.
-
-the company’s operations cease.
+45
 
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -1427,10 +1418,20 @@ Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 Taxation
 
+a.
+
+a physical change in a fixed installation leads to a reduction of at least
+10 percent in the installed capacity of a unit decisive for emission allowances to be allocated free of charge (sub-installation); physical modifications
+that serve solely to reduce greenhouse gas emissions are excluded;
+
+b.
+
+the company’s operations cease.
+
 2 In the case of partial closures, the quantity of emission allowances allocated free of
+
 charge annually to an ETS company is reduced from the beginning of the following
 year as follows:
-
 a.
 
 by 50 percent if the sub-installation’s activity rate is reduced by at least
@@ -1446,7 +1447,7 @@ c.
 by 100 percent if the sub-installation’s activity rate is reduced by at least
 90 percent.
 
-Art. 46c45
+Art. 46c46
 
 Increase in the emission allowances to be allocated free of charge
 
@@ -1468,24 +1469,16 @@ free of charge for the production of electricity.
 with Article 46b paragraph 2, the free-of-charge allocation is adjusted accordingly as
 of the following year.
 
-Art. 4746
+Art. 4747
 
 Auction of emission allowances
 
 1 The FOEN regularly auctions to ETS companies all the emission allowances that
 
 have not been allocated free of charge.
-2 If it suspects agreements affecting competition or unlawful practices by dominant
 
-companies , FOEN may cancel the auction without accepting a bid. It must report
-any suspicion to the competition authorities.
-3 It may award an ETS company a limited quantity of emission allowances at the
-
-price corresponding to the result of the auction simultaneously carried out.
-4 It may commission private organisations to conduct the auction.
-
-45
 46
+47
 
 20
 
@@ -1498,7 +1491,16 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 CO2 Ordinance
 
-Art. 47a47
+2 If it suspects agreements affecting competition or unlawful practices by dominant
+
+companies , FOEN may cancel the auction without accepting a bid. It must report
+any suspicion to the competition authorities.
+3 It may award an ETS company a limited quantity of emission allowances at the
+
+price corresponding to the result of the auction simultaneously carried out.
+4 It may commission private organisations to conduct the auction.
+
+Art. 47a48
 
 Participation in the auction and the binding nature of
 auction bids
@@ -1525,7 +1527,7 @@ Emission reduction certificates
 
 1 The maximum quantity of emission-reduction certificates that an ETS company
 
-may surrender is calculated as follows:48
+may surrender is calculated as follows:49
 a.
 
 for fixed installations that have already been taken into account in the ETS in
@@ -1539,8 +1541,25 @@ for the remaining fixed installations and greenhouse gas emissions:
 
 2 For fixed installations that in the years 2013–2020 have only been intermittently
 
-taken into account in the ETS, the maximum quantity of emission-reduction certificates is reduced according to the applicable duration.49
-Art. 4950
+taken into account in the ETS, the maximum quantity of emission-reduction certificates is reduced according to the applicable duration.50
+
+48
+49
+50
+
+Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
+
+21
+
+641.711
+Art. 4951
+
+Taxation
 
 Recalculation of the quantity of emission-reduction certificates
 
@@ -1548,12 +1567,6 @@ Recalculation of the quantity of emission-reduction certificates
 
 maximum quantity of emission-reduction certificates is recalculated with
 effect from the beginning of the following year if:
-
-47
-48
-49
-50
-
 a.
 
 a physical change in at least one fixed installation leads to a significant increase or reduction in a sub-installation’s installed capacity;
@@ -1566,21 +1579,6 @@ c.
 
 the activities of the essential parts of the company’s fixed installations are
 reduced by at least half.
-
-Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
-
-21
-
-641.711
-
-Taxation
 
 2 The maximum quantity of emission-reduction certificates for fixed installations in
 
@@ -1615,8 +1613,13 @@ new activities specified in Article 40 paragraph 2.
 
 plan to the FOEN for approval no later than three months after the deadline for the
 submission of the application to participate specified in Article 42 paragraph 2 or
-2bis.51
+2bis.52
 3 The monitoring plan must specify how the company ensures that:
+
+51
+52
+
+22
 
 a.
 
@@ -1628,20 +1631,6 @@ b.
 the greenhouse gas emissions are as completely, consistently and accurately
 recorded as is technically and operationally possible and economically feasible;
 
-c.
-
-the measurement, calculation and documentation of greenhouse gas emissions are traceable and transparent.
-
-4 An ETS company amends the monitoring plan if it no longer meets the require-
-
-ments of paragraph 3 or if an amendment is necessary due to a change under Articles
-46b and 46c. It submits the amended monitoring plan to the FOEN for approval.52
-
-51
-52
-
-22
-
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -1651,7 +1640,15 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 CO2 Ordinance
 
-Art. 5253
+c.
+
+the measurement, calculation and documentation of greenhouse gas emissions are traceable and transparent.
+
+4 An ETS company amends the monitoring plan if it no longer meets the require-
+
+ments of paragraph 3 or if an amendment is necessary due to a change under Articles
+46b and 46c. It submits the amended monitoring plan to the FOEN for approval.53
+Art. 5254
 
 Monitoring report
 
@@ -1711,7 +1708,10 @@ complete and traceable.
 informs the FOEN without delay.
 
 53
+54
 
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
@@ -1735,7 +1735,7 @@ emissions of the fixed installations that have been taken into account.
 2 An ETS company meets these obligations each year by 30 April for the greenhouse
 
 gas emissions of the previous year.
-Art. 55a54
+Art. 55a55
 
 Case of hardship
 
@@ -1781,7 +1781,7 @@ the linking of the Swiss ETS with the European Union Emissions Trading System
 comes into force by 31 December 2018.
 6 It transfers back the additional emission-reduction certificates delivered in accord-
 
-ance with paragraph 3 to the company by 31 December 2018 if a convention regard54
+ance with paragraph 3 to the company by 31 December 2018 if a convention regard55
 
 24
 
@@ -1812,9 +1812,9 @@ emission allowances allocated to the company free of charge for that year.
 
 Section 5:
 
-Emissions Trading Registry55
+Emissions Trading Registry56
 
-Art. 5756
+Art. 5757
 
 Principles
 
@@ -1834,7 +1834,7 @@ trade them, must have a personal account.
 accordance with Article 5, for emission reductions in accordance with Article 12, or
 for emission reductions arising from a target agreement with an emissions target in
 accordance with Article 12a may have them issued directly to a third party’s operator or personal account.
-Art. 5857
+Art. 5858
 
 Opening an account
 
@@ -1842,13 +1842,13 @@ Opening an account
 
 to open an account.
 
-55
 56
 57
+58
 
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -1903,14 +1903,13 @@ opened. This includes in particular criminal record certificates.
 6 It opens the requested account after reviewing the information and supporting
 
 documents and as soon the applicant as has paid the fee.
-
 Art. 59
 
 Address for service
 
 1 Any company or person with a personal account under Article 57 must designate
 
-an address for service in Switzerland for the following persons:58
+an address for service in Switzerland for the following persons:59
 a.
 
 for companies, the person entitled to represent the company, or for persons,
@@ -1920,14 +1919,11 @@ b.
 
 the authorised representatives for the account; and
 
-c.59
-
-the transaction validators.
-
+c.60 the transaction validators.
 2 Paragraph 1 does not apply if the account was opened before 1 January 2012.
 
-58
 59
+60
 
 26
 
@@ -1940,7 +1936,7 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 CO2 Ordinance
 
-Art. 59a60
+Art. 59a61
 
 Rejection of account opening
 
@@ -1952,12 +1948,9 @@ a.
 
 the transmitted information or documents are incorrect or not traceable;
 
-b.
-
-the company, the managing director or one of the persons mentioned in the
-introductory sentence has been sentenced in the preceding ten years for
-money laundering or criminal offences against property or due to other criminal offences in connection with emission trading or stock-market legislation.
-
+b.62 the company, the managing director or one of the persons mentioned in the
+introductory sentence has been convicted in the preceding ten years of money laundering or criminal offences against property or of other criminal offences in connection with emission trading or the legislation on financial
+market infrastructures.
 2 It suspends the account opening or entry if an investigation is pending against the
 
 company or a person mentioned in paragraph 1 letter b due to one of the criminal
@@ -1967,7 +1960,7 @@ offences described in paragraph 1 letter b.
 in the ETS, then the FOEN opens a frozen account to which the emission allowances
 allocated under Article 46 are credited. The account remains frozen until the reasons
 that led to the rejection of the account opening have been eliminated.
-Art. 6061
+Art. 6063
 
 Entry in the Emissions Trading Registry
 
@@ -1998,18 +1991,21 @@ CO2 sequestration (CCS).
 ances for the second commitment period 2013–2020 in the form of an electronic
 database.
 
-60
 61
+62
+63
 
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
+Amended by Annex 1 No 8 of the Financial Market Infrastructure Ordinance of 25 Nov.
+2015, in force since 1 Jan. 2016 (AS 2015 5413).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
 27
 
 641.711
-Art. 6162
+Art. 6164
 
 Taxation
 
@@ -2039,7 +2035,7 @@ attestations to be transferred.
 ferred when the transaction validator consents to the transfer.
 5 The transaction is carried out according to a standardised procedure.
 
-Art. 6263
+Art. 6265
 
 Registry management
 
@@ -2058,12 +2054,12 @@ Art. 63
 Exclusion of liability
 
 The Confederation accepts no liability for any losses incurred due to:
-a.64 errors in transactions involving emission allowances, emission-reduction
+a.66 errors in transactions involving emission allowances, emission-reduction
 certificates, attestations and auction bids;
 
-62
-63
 64
+65
+66
 
 28
 
@@ -2086,7 +2082,7 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 CO2 Ordinance
 
-Art. 6465
+Art. 6467
 
 Account freezing and closure
 
@@ -2099,7 +2095,7 @@ regulations are adhered to or the investigation is concluded.
 
 sion-reduction certificates or attestations and that have not been used for at least a
 year.
-Art. 6566
+Art. 6568
 
 Data protection
 
@@ -2108,8 +2104,8 @@ Data protection
 tronically publish data held in the Emissions Trading Registry.
 2 The Emissions Trading Registry includes the following data:
 
-65
-66
+67
+68
 
 a.
 
@@ -2119,8 +2115,8 @@ b.
 
 for the following persons, contact details and data in accordance with proof
 of identity:
-1. persons in accordance with Article 57 paragraphs 1–3;
-2. bid validators;
+1. persons in accordance with Article 57 paragraphs 1–3,
+2. bid validators,
 3. authorised auction agents;
 
 c.
@@ -2158,9 +2154,14 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 29
 
 641.711
-Art. 6667
 
 Taxation
+
+Chapter 5:
+
+Commitment to reduce greenhouse gas emissions
+
+Art. 6669
 
 Requirements
 
@@ -2212,7 +2213,7 @@ company may emit by the end of 2020.
 2 The FOEN calculates the emissions target on the basis of a linear reduction course.
 3 The linear reduction course is based on Article 31 paragraph 3 of the CO2 Act and:
 
-67
+69
 
 30
 
@@ -2240,6 +2241,12 @@ measures;
 f.
 
 on the portion of produced electricity that, in comparison with 2012, has additionally been used outside the company;
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
+
+641.711
+
+CO2 Ordinance
 
 g.
 
@@ -2248,13 +2255,6 @@ on the portion of district heating or cooling produced;
 h.
 
 on the extent to which CO2 levies can be saved.
-
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
-
-641.711
-
-CO2 Ordinance
 
 4 A company that was under a reduction commitment in the years 2008–2012 and
 
@@ -2313,10 +2313,10 @@ Application for the determination of a reduction commitment
 
 to the FOEN by 1 September of the previous year. On request, the FOEN may
 appropriately extend the application deadline. It issues guidelines on the form of the
-application.68
+application.70
 2 The application must contain information about:
 
-68
+70
 
 a.
 
@@ -2330,7 +2330,6 @@ years;
 c.
 
 the emissions target or measures target that the company strives for.
-
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
@@ -2342,7 +2341,7 @@ Taxation
 
 2bis The proposal for the measures target must be prepared in consultation with a
 private organisation commissioned by the FOEN in accordance with Article 130
-paragraph 6.69
+paragraph 6.71
 3 The FOEN may request additional information if required for the determination of
 reduction commitments, particularly about:
 
@@ -2350,7 +2349,7 @@ a.
 
 the state of the art of the technology used at the company;
 
-b.70
+b.72
 
 already implemented greenhouse-gas-effective measures, their effect and financing;
 
@@ -2385,7 +2384,7 @@ directly related to the company’s activity.
 
 2 The procedure is described in Articles 6–11.
 
-Art. 7271
+Art. 7273
 
 Monitoring report
 
@@ -2395,9 +2394,9 @@ report to a private organisation commissioned by the FOEN in accordance with
 Article 130 paragraph 6, which forwards the monitoring report to the FOEN.
 2 The monitoring report must contain:
 
-69
-70
 71
+72
+73
 
 32
 
@@ -2446,7 +2445,7 @@ Amendment of the emissions target
 
 exceed or fall short of the reduction course due to a significant and permanent
 change in production amount or product mix or due to the procurement of heating or
-cooling from a third party:72
+cooling from a third party:74
 a.
 
 in three consecutive years by at least 10 percent per year; or
@@ -2468,7 +2467,7 @@ Amendment of the measures target
 1 The FOEN amends the measures target if the company’s greenhouse gas emissions
 
 change significantly due to a change in production amount or product mix or due to
-the procurement of heating or cooling from a third party.73
+the procurement of heating or cooling from a third party.75
 2 It takes account of the criteria in Article 68 paragraph 3.
 
 Art. 75
@@ -2481,8 +2480,8 @@ been issued attestations in accordance with Article 12 may have emission reducti
 certificates taken into account towards meeting its reduction commitments to the
 following extent:
 
-72
-73
+74
+75
 
 a.
 
@@ -2508,7 +2507,7 @@ Taxation
 
 2 The extent to which emission-reduction certificates are taken into account in ac-
 
-cordance with paragraph 1 is as follows:74
+cordance with paragraph 1 is as follows:76
 a.
 
 for a company that was only intermittently subject to a reduction commitment in the years 2013–2020: correspondingly reduced for this time period;
@@ -2518,7 +2517,7 @@ b.
 for a company that, in comparison with 2012, produces additional electricity
 that is used outside the company: increased by 50 percent of the required increase in additional reduction performance;
 
-c.75 for a company under paragraph 1 letter a, the emissions or measures target of
+c.77 for a company under paragraph 1 letter a, the emissions or measures target of
 which has been amended: increased or reduced in accordance with the
 amendment; the quantity of eligible emission-reduction certificates are
 thereby reduced to a maximum of 8 percent of five times the average allowed emissions annually in this period, minus the emission-reduction certificates that were taken into account in the years 2008–2012.
@@ -2558,8 +2557,8 @@ Publication of information
 The FOEN may subject to the preservation of manufacturing and trade secrecy,
 publish:
 
-74
-75
+76
+77
 
 34
 
@@ -2636,32 +2635,28 @@ c.
 
 it is used exclusively for the research, development and testing of new products and processes; or
 
-d.
+d.78 its main function is the disposal of municipal or hazardous waste in accordance with Article 3 letters a and c respectively WastMA79.
 
-its main function is the disposal of municipal or hazardous waste in accordance with Article 3 paragraph 1 or 2 TVA76.
+78
+79
 
+Amended by Annex 6 no 2 of the Waste Management Ordinance of 4 Dec. 2015, in force
+since 1 Jan. 2016 (AS 2015 5699).
+SR 814.600
+
+35
+
+641.711
 Art. 83
+
+Taxation
 
 Permissible compensation measures
 
 1 The following are permissible to meet a compensation obligation:
 
-a.77 domestic emission-reduction projects and programmes self-implemented by
+a.80 domestic emission-reduction projects and programmes self-implemented by
 the power plant operator that meet the requirements of Articles 5 and 5a;
-
-76
-77
-
-SR 814.600
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
-
-35
-
-641.711
-
-Taxation
-
 b.
 
 investment in installations for the domestic production of heat or electricity
@@ -2687,7 +2682,7 @@ that are attributable to non-refundable payments from the Confederation, cantons
 communes for promoting renewable energies, energy efficiency or climate protection are only attested to the applicant if it proves that the emission reductions have
 not otherwise been claimed by the competent public body. Emission reductions that
 are attributable to surcharges obtained in accordance with Article 15b of the Energy
-Act of 26 June 198878 are not attested.79
+Act of 26 June 198881 are not attested.82
 3 For the calculation of emission reductions that have been achieved through invest-
 
 ments under paragraph 1 letter b, the CO2 emissions that on average arise from the
@@ -2724,20 +2719,14 @@ if the CO2 emissions are not compensated in accordance with the contract.
 
 the FOEN. If the parties fail to reach an agreement, then the power plant operator
 may request the FOEN for a ruling regarding the Confederation’s contractual offer.
-Art. 85
-
-Tasks of the cantons
-
-The cantons inform the FOEN:
-a.
-
-78
-79
+80
+81
+82
 
 36
 
-annually about the existing power plants within the canton;
-
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
 SR 730.0
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -2745,6 +2734,15 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 641.711
 
 CO2 Ordinance
+
+Art. 85
+
+Tasks of the cantons
+
+The cantons inform the FOEN:
+a.
+
+annually about the existing power plants within the canton;
 
 b.
 
@@ -2770,7 +2768,7 @@ they convert fossil gases for combustion purposes to gases for use as motor
 fuels in accordance with Annex 10.
 
 2 CO2 emissions from motor fuels that, in accordance with Article 17 of the Mineral
-Oil Tax Act of 21 June 199680, are entirely exempt from mineral oil tax, need not be
+Oil Tax Act of 21 June 199683, are entirely exempt from mineral oil tax, need not be
 compensated.
 
 Art. 87
@@ -2804,12 +2802,17 @@ Compensation rate
 1 CO2 emissions that result from the use as energy of motor fuels released for con-
 
 sumption in the relevant year must be compensated. The compensation rate is:
-
-80
-
 a.
+83
 
 for 2014 and 2015: 2 percent;
+SR 641.61
+
+37
+
+641.711
+
+Taxation
 
 b.
 
@@ -2823,18 +2826,10 @@ d.
 
 for 2020: 10 percent.
 
-SR 641.61
-
-37
-
-641.711
-
-Taxation
-
 2 The CO2 emissions of each motor fuel are calculated using the emissions factors
 
 listed in Annex 10.
-Art. 9081
+Art. 9084
 
 Permissible compensation measures
 
@@ -2855,7 +2850,7 @@ that are attributable to non-refundable payments from the Confederation, cantons
 communes for promoting renewable energies, energy efficiency or climate protection are only attested to the applicant if it proves that the emission reductions have
 not otherwise been claimed by the competent public body. Emission reductions that
 are attributable to surcharges obtained in accordance with Article 15b of the Energy
-Act of 26 June 199882 are not attested.
+Act of 26 June 199885 are not attested.
 Art. 91
 
 Meeting the compensation obligation
@@ -2870,24 +2865,18 @@ in 2020 are taken into account.
 
 grammes must be proven by means of a verified monitoring report that meets the
 requirements of Article 9. A monitoring report and accompanying verification report
-per project and programme are to be submitted to the FOEN.83
+per project and programme are to be submitted to the FOEN.86
 4 To meet a compensation obligation, the company or person submits a detailed and
 
 transparent report on the costs of each tonne CO2 compensated. For selfimplemented projects and programmes, development costs and operational expenses
-are to be separately documented.84
-5 The following data and documents are managed in a FOEN-administered database
+are to be separately documented.87
 
-per person with a compensation obligation:
-a.
-
-81
-82
-83
 84
+85
+86
+87
 
 38
-
-the extent of the compensation obligation;
 
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -2900,6 +2889,13 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 641.711
 
 CO2 Ordinance
+
+5 The following data and documents are managed in a FOEN-administered database
+
+per person with a compensation obligation:
+a.
+
+the extent of the compensation obligation;
 
 b.
 
@@ -2924,7 +2920,7 @@ information about the costs of each tonne CO2 compensated;
 
 g.
 
-development and operating costs of self-implemented projects or programmes.85
+development and operating costs of self-implemented projects or programmes.88
 
 Art. 92
 
@@ -2955,6 +2951,10 @@ Art. 93
 Subject to the levy
 
 The production, extraction and import of the following are subject to the CO2 levy:
+
+88
+89
+
 a.
 
 coal;
@@ -2963,16 +2963,7 @@ b.
 
 other thermal fuels listed in Article 2 paragraph 1 of the CO2 Act insofar as
 they are subject to a mineral oil tax under the Mineral Oil Tax Act of
-21 June 199686.
-
-Art. 94
-
-Rate of the levy
-
-1 The levy shall be increased as follows:
-
-85
-86
+21 June 199689.
 
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
@@ -2981,8 +2972,13 @@ SR 641.61
 39
 
 641.711
+Art. 94
 
 Taxation
+
+Rate of the levy
+
+1 The levy shall be increased as follows:
 
 a.
 
@@ -3057,11 +3053,14 @@ the CO2 levy
 istration (FCA) in the prescribed form.
 2 It must include:
 
+a.
 40
 
-a.
-
 a complete compilation of the CO2 levy paid;
+
+641.711
+
+CO2 Ordinance
 
 b.
 
@@ -3071,19 +3070,15 @@ c.
 
 the quantity and type of acquired thermal fuels;
 
-641.711
-
-CO2 Ordinance
-
 d.
 
 the applicable rate of the CO2 levy.
 
 3 The FCA may demand further evidence if required for determining the refund.
 
-Periodicity of the refund for companies exempt from the CO2 levy
-
 Art. 98
+
+Periodicity of the refund for companies exempt from the CO2 levy
 
 1 An application for refund may cover a period of 1–12 months.
 2 It must be submitted by 30 June for the CO2 levy paid for:
@@ -3146,15 +3141,17 @@ Art. 102
 Minimum amount and refund fee
 
 1 Refund amounts of less than 100 francs per request will not be paid out.
-2 A fee of 5 percent of the refund is charged per application, amounting to at least 50
 
-but no more than 1000 francs.
 41
 
 641.711
-Art. 103
 
 Taxation
+
+2 A fee of 5 percent of the refund is charged per application, amounting to at least 50
+
+but no more than 1000 francs.
+Art. 103
 
 Deferral of the refund
 
@@ -3187,7 +3184,7 @@ Information from the cantons
 
 1 If a canton wants to receive global financial assistance from the Confederation, it
 
-must provide the SFOE with information regarding:87
+must provide the SFOE with information regarding:90
 a.
 
 the estimated expected CO2 reduction that can be achieved through the
@@ -3197,7 +3194,7 @@ b.
 
 the planned implementation of the programme.
 
-2 The SFOE forwards the information to the FOEN.88
+2 The SFOE forwards the information to the FOEN.91
 
 Art. 106
 
@@ -3205,17 +3202,13 @@ Programme agreement
 
 1 The SFOE enters into a programme agreement with a canton for the granting of
 
-global financial assistance on the basis of the information provided under Article 105.89
-2 The programme agreement in particular defines:
-
-a.
-87
-88
-89
+global financial assistance on the basis of the information provided under Article 105.92
+90
+91
+92
 
 42
 
-the programme goal;
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -3226,6 +3219,12 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 641.711
 
 CO2 Ordinance
+
+2 The programme agreement in particular defines:
+
+a.
+
+the programme goal;
 
 b.
 
@@ -3246,10 +3245,10 @@ communication.
 3 The length of the programme agreement does not exceed five years.
 4 The SFOE and the cantons establish standard criteria for the use of the global
 
-financial assistance in each programme agreement.90
+financial assistance in each programme agreement.93
 5 The cantons set standard contribution rates for each of the individual measures in
 
-consultation with the SFOE.91
+consultation with the SFOE.94
 Art. 107
 
 The amount of global financial assistance
@@ -3264,7 +3263,7 @@ Art. 108
 Payments
 
 The global financial assistance is provided in tranches.
-Art. 10992
+Art. 10995
 
 Implementation costs
 
@@ -3278,22 +3277,11 @@ implementation expenses.
 2 Out of the same funds, the SFOE is compensated no more than a million francs per
 
 year for programme communication.
-Art. 11093
 
-Reporting and control
-
-1 The canton submits to the SFOE an annual report on the use of global financial
-
-assistance. The report contains information on:
-a.
-90
-91
-92
 93
+94
+95
 
-the emission reductions achieved in total and by each individual measure;
-Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
-(AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -3304,8 +3292,18 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 43
 
 641.711
+Art. 11096
 
 Taxation
+
+Reporting and control
+
+1 The canton submits to the SFOE an annual report on the use of global financial
+
+assistance. The report contains information on:
+a.
+
+the emission reductions achieved in total and by each individual measure;
 
 b.
 
@@ -3345,7 +3343,7 @@ Deficient performance
 
 1 The SFOE withholds the global financial assistance for all or part of the duration of
 
-the programme agreement if the canton:94
+the programme agreement if the canton:97
 a.
 
 fails to comply with its reporting obligation under Article 110 paragraph 1;
@@ -3356,22 +3354,25 @@ culpably causes a significant disruption of its own performance.
 
 2 When the programme agreement expires, if it turns out that the canton’s perfor-
 
-mance has been deficient, then the SFOE requires an improvement within an appropriately defined deadline.95
+mance has been deficient, then the SFOE requires an improvement within an appropriately defined deadline.98
 3 If the deficiencies are not rectified, then the reclaim is determined in accordance
 
-with Article 28 of the Subsidies Act of 5 October 199096.
+with Article 28 of the Subsidies Act of 5 October 199099.
 Art. 113
 
 Cooperation
 
 The Confederation and cantons work closely together to implement the programme.
 
-94
-95
 96
+97
+98
+99
 
 44
 
+Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+(AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
@@ -3407,7 +3408,7 @@ loan.
 
 2 It only guarantees loans granted by a bank in accordance with the Federal Act of
 
-8 November 1934 on Banks and Savings Banks97 or another appropriate lender.
+8 November 1934 on Banks and Savings Banks100 or another appropriate lender.
 3 The guarantee may secure all or part of the loan but may not exceed three million
 
 francs.
@@ -3440,7 +3441,7 @@ the requirements of Article 114.
 3 The FOEN may request additional information if it is required for assessing the
 
 application.
-4 It may require collateral to secure the guarantee in well-founded cases.98
+4 It may require collateral to secure the guarantee in well-founded cases.101
 
 Art. 116
 
@@ -3450,8 +3451,8 @@ Notification obligation and reporting
 
 delay during the duration of the guarantee about:
 
-97
-98
+100
+101
 
 a.
 
@@ -3471,19 +3472,19 @@ Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 Taxation
 
-2 It must submit a report every quarter to the FOEN on:99
+2 It must submit a report every quarter to the FOEN on:102
 
 a.
 
 the status of the guaranteed loans;
 
-b.100 the course of business and its expected development; and
-c.101 the liquidity and financial structure.
+b.103 the course of business and its expected development; and
+c.104 the liquidity and financial structure.
 3 It provides the business report, balance sheet and statement of financial perfor-
 
 mance to the FOEN annually. These must be submitted no later than three months
-following their completion.102
-Art. 117103
+following their completion.105
+Art. 117106
 
 Implementation
 
@@ -3514,11 +3515,11 @@ Financing
 antees.
 3 The sum of the guarantees may never exceed 500 million francs.
 
-99
-100
-101
 102
 103
+104
+105
+106
 
 46
 
@@ -3566,12 +3567,12 @@ years later.
 a.
 
 providers of mandatory health insurance under the Federal Act of
-18 March 1994 on Health Insurance104 (HInsA);
+18 March 1994107 on Health Insurance (HInsA);
 
 b.
 
-providers of military insurance under the Federal Act of 19 June 1992 on
-Military Insurance105 (MilIA).
+providers of military insurance under the Federal Act of 19 June 1992108 on
+Military Insurance (MilIA).
 
 3 Insurers distribute the portion of the revenue to the public in even payments to all
 
@@ -3605,8 +3606,8 @@ of the collection year.
 
 amounts is balanced in each subsequent year.
 
-104
-105
+107
+108
 
 SR 832.10
 SR 833.1
@@ -3640,7 +3641,7 @@ Art. 123
 Compensation of the insurers
 
 For the expenses for implementation of this Ordinance as well as the Ordinance of
-12 November 1997 on the Incentive Tax on Volatile Organic Compounds106, insurers shall be compensated a total of 30 cents per insured person who, as of 1 January
+12 November 1997109 on the Incentive Tax on Volatile Organic Compounds, insurers shall be compensated a total of 30 cents per insured person who, as of 1 January
 of the collection year, meets the requirements of Article 120 paragraph 3.
 
 Section 4:
@@ -3679,7 +3680,7 @@ tion to the employees’ qualifying salary for OASI two years before the collect
 year. Salaries subsequently corrected due to employer reviews will not be taken into
 account.
 
-106
+109
 
 48
 
@@ -3694,7 +3695,7 @@ CO2 Ordinance
 community by offsetting them against employers’ contributions due in the collection
 year or by a pay-out to employers. Amounts of 50 francs or more that cannot be
 offset will be paid out. In the event of changes being made, amounts of 50 francs or
-more will be offset or paid out.107
+more will be offset or paid out.110
 Art. 126
 
 Organisation
@@ -3722,10 +3723,10 @@ Promotion of basic and advanced training
 
 1 In cooperation with the cantons and professional organisations in accordance with
 
-Article 1 of the Federal Act of 13 December 2002 on Vocational and Professional
-Education and Training108, the FOEN shall promote the basic and advanced training
-of persons engaged in activities related to the reduction of greenhouse gas emissions
-or coping with the consequences of increased greenhouse gas concentrations in the
+Article 1 of the Federal Act of 13 December 2002111 on Vocational and Professional
+Education and Training, the FOEN shall promote the basic and advanced training of
+persons engaged in activities related to the reduction of greenhouse gas emissions or
+coping with the consequences of increased greenhouse gas concentrations in the
 atmosphere.
 2 Within the scope of authorised financial assistance, the FOEN shall provide grants
 
@@ -3750,11 +3751,11 @@ c.
 measures for coping with the consequences of increased greenhouse gas
 concentrations in the atmosphere.
 
-107
+110
 
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-108 SR 412.10
+111 SR 412.10
 
 49
 
@@ -3774,9 +3775,9 @@ from passenger cars. It is supported by the FEDRO.
 4 The FOEN in consultation with the SFOE implements the provisions relating to
 
 attestations for domestic emission reductions and the promotion of technologies for
-reducing greenhouse gas emissions.109
+reducing greenhouse gas emissions.112
 4bis The SFOE in consultation with the FOEN implements the provisions relating to
-global financial assistance for the energy-efficient renovation of buildings.110
+global financial assistance for the energy-efficient renovation of buildings.113
 5 In consultation with the SFOE, the FOEN implements provisions relating to the
 
 promotion of basic and advanced training.
@@ -3792,12 +3793,12 @@ Greenhouse gas inventory
 2 Based on the greenhouse gas inventory, it calculates whether the reduction target
 
 under Article 3 of the CO2 Act has been met. To this end, CO2 emissions from fossilthermal power plants and emission reductions achieved within the scope of compensations agreements until 2020 will not be taken into account.
-Art. 132
+Art. 132114
 
 Compensation for expenses
 
-Compensation for implementation expenses is 1.9 per cent of the receipts received
-from the CO2 levy (receipts).111 If receipts increase, the DETEC appropriately
+Compensation for implementation expenses is 1.6 per cent of the receipts received
+from the CO2 levy (receipts).115 If receipts increase, the DETEC appropriately
 reduces the percentage in consultation with the Federal Department of Finance.
 Art. 133
 
@@ -3806,16 +3807,16 @@ Controls and disclosure obligations
 1 Implementation authorities may at any time carry out controls without prior notifi-
 
 cation, particularly of ETS companies, companies with reduction commitments,
-companies and persons obliged to pay the CO2 levy and companies and persons that
-have applied for refunds of the CO2 levy.
-109
+112
 
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-110 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+113 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-111 Amended by No I of the DETEC Ordinance of 7 Nov. 2013, in force since 1 Jan. 2014
-(AS 2013 3841).
+114 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Jan. 2015
+(AS 2014 3293).
+115 Amended by No I of the DETEC Ordinance of 24 Sept. 2015, in force since 1 Jan. 2016
+(AS 2015 3939).
 
 50
 
@@ -3823,6 +3824,8 @@ Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 
 CO2 Ordinance
 
+companies and persons obliged to pay the CO2 levy and companies and persons that
+have applied for refunds of the CO2 levy.
 2 The implementation authorities must on request:
 
 a.
@@ -3846,11 +3849,11 @@ a.
 FEDRO to transmits to the SFOE the data required for the calculation and
 the collection of the penalty for large-scale importers (Art. 31);
 
-b.112 the FOEN transmits to the SFOE the data required for the assessment of:
+b.116 the FOEN transmits to the SFOE the data required for the assessment of:
 1. applications for the issuance of attestations (Art. 7, 12 and 12a),
 2. applications for the determination of a reduction commitment, and
 3. monitoring reports (Art. 9, 52, 72 and 91);
-c.113 the FCA transmits to the FOEN the data required for the assessment of:
+c.117 the FCA transmits to the FOEN the data required for the assessment of:
 1. the fulfilment of a compensation obligation for motor fuels,
 2. monitoring reports (Art. 9, 52, 72 and 91), and
 3. applications for the issuance of attestations (Art. 7, 12 and 12a);
@@ -3861,7 +3864,7 @@ levy.
 
 2 The FCA and the Swiss Organisation for Compulsory Stockpiling of Oil Products
 
-(Carbura) may exchange data in order to implement provisions relating to the compensation of CO2 emissions from motor fuels.114
+(Carbura) may exchange data in order to implement provisions relating to the compensation of CO2 emissions from motor fuels.118
 Art. 135
 
 Amendments to the Annexes
@@ -3881,27 +3884,26 @@ c.
 Annex 5 number 3: for the determination of the average unladen weight of
 passenger cars registered for the first time in the previous year;
 
-d.
-
-Annex 7: if additional economic sectors are subject to similar framework
-conditions;
-
-112
+116
 
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-113 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+117 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-114 Amended by Annex No 1 of the Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014
+118 Amended by Annex No 1 of the Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014
 (AS 2013 4479).
 
 51
 
 641.711
+d.
 
 Taxation
 
-dbis.115 Annex 9 no. 3: if Decision 2010/2/EU116 is amended;
+Annex 7: if additional economic sectors are subject to similar framework
+conditions;
+
+dbis.119 Annex 9 no. 3: if Decision 2010/2/EU120 is amended;
 e.
 
 Annex 11: corresponding to increases in the rate of the levy (Art. 94, para. 1).
@@ -3915,30 +3917,31 @@ Repeal of current legislation
 The following ordinances are being repealed:
 1.
 
-CO2 Crediting Ordinance of 22 June 2005117;
+CO2 Crediting Ordinance of 22 June 2005121;
 
 2.
 
-CO2 Ordinance of 8 June 2007118;
+CO2 Ordinance of 8 June 2007122;
 
 3.
 
-DETEC Ordinance of 27 September 2007 on the National Emissions Trading Registry119;
+DETEC Ordinance of 27 September 2007123 on the National Emissions
+Trading Registry;
 
 4.
 
-CO2 Compensation Ordinance of 24 November 2010120;
+CO2 Compensation Ordinance of 24 November 2010124;
 
 5.
 
-Ordinance of 16 December 2011121 on the Reduction of CO2 Emissions from
+Ordinance of 16 December 2011125 on the Reduction of CO2 Emissions from
 Passenger Cars.
 
 Art. 137
 
 Changes to current legislation
 
-…122
+…126
 
 Section 2:
 
@@ -3951,21 +3954,18 @@ Conversion of unused emission allowances
 1 Emission allowances that have not been used in the years 2008–2012 shall be
 
 converted on 30 June 2014:
-a.
-
-115
-116
-
-117
-118
 119
 120
+
 121
 122
+123
+124
+125
+126
 
 52
 
-for ETS companies: into emission allowances in accordance with this Ordinance;
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 2010/2/EU COMMISSION DECISION of 24 December 2009 determining, pursuant to
@@ -3985,6 +3985,10 @@ The revision may be reviewed under AS 2012 7005.
 
 CO2 Ordinance
 
+a.
+
+for ETS companies: into emission allowances in accordance with this Ordinance;
+
 b.
 
 for companies with reduction commitments: into credits to compensate a
@@ -4001,13 +4005,13 @@ its converted into attestations in accordance with paragraph 1 letter b.
 Art. 139
 
 Carry-over of unused emission-reduction certificates
-from the 2008–2012 period123
+from the 2008–2012 period127
 
 1 ETS companies, companies with reduction obligations and power plant operators
 
 may apply to the FOEN to carry-over a maximum of as many unused emissionreduction certificates from the 2008–2012 period into the 2013–2020 period as it is
 anticipated they will be permitted to surrender to meet their obligations under this
-Ordinance. 124
+Ordinance. 128
 2 Only emission reduction certificates that comply with the requirements of Article 4
 
 may be carried over.
@@ -4019,10 +4023,10 @@ Switzerland’s international commitments.
 for the carry over.
 5 Emission-reduction certificates that have not been carried over can be surrendered
 
-towards meeting commitments under this Ordinance by 30 April 2015 if they comply with the requirements of Article 4.125
+towards meeting commitments under this Ordinance by 30 April 2015 if they comply with the requirements of Article 4.129
 6 Emission-reduction certificates that have not been carried over will be cancelled by
 
-the FOEN after 30 April 2015.126
+the FOEN after 30 April 2015.130
 Art. 140
 
 Attestations for domestic emission-reduction projects
@@ -4035,16 +4039,15 @@ domestic compensation projects before 1 January 2013.
 
 1 January 2013 and confirmed by the FOEN are eligible for application by
 31 December 2014 for attestations for emission reductions under this Ordinance.
-
-123
+127
 
 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-124 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+128 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-125 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+129 Amended by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-126 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
+130 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
 
 53
@@ -4087,7 +4090,7 @@ with Article 51 by 1 September 2013.
 3 ETS companies that wish to be exempted from the obligation to participate in the
 
 ETS starting in 2013 must submit an application to do so by 1 June 2013.
-Art. 143127
+Art. 143131
 Art. 144
 
 Commitment to reduce greenhouse gas emissions
@@ -4110,7 +4113,7 @@ Legally authorised power plants
 
 following apply until 31 December 2020:
 
-127
+131
 
 54
 
@@ -4131,7 +4134,7 @@ CO2 Ordinance
 
 2 Paragraph 1 does not apply to power plants that fall within the scope of the Federal
 
-Decree of 23 March 2007128 on the Compensation of CO2 Emissions from Gas-fired
+Decree of 23 March 2007132 on the Compensation of CO2 Emissions from Gas-fired
 Combined-cycle Power Plants.
 Art. 146
 
@@ -4154,7 +4157,7 @@ its participation in the ETS from 2013.
 application for a determination of its reduction commitment is rejected, then it must
 fully repay the refunded amounts with interest.
 
-Section 2a:129
+Section 2a:133
 Transitional Provisions to the Amendment of 8 October 2014
 Art. 146a
 
@@ -4174,7 +4177,7 @@ October 2014 must no later than 30 April 2015:
 a.
 
 be transferred into the emissions trading registry of another contractual party
-under Annex B of the Kyoto Protocol of 11 December 1997130; or
+under Annex B of the Kyoto Protocol of 11 December 1997134; or
 
 b.
 
@@ -4186,13 +4189,13 @@ be voluntarily cancelled under the rules of the Kyoto Protocol.
 rules of the Kyoto Protocol.
 3 Expired emission-reduction certificates will be cancelled.
 
-128
-129
+132
+133
 
 AS 2008 5
 Inserted by No I of the Ordinance of 8 Oct. 2014, in force since 1 Dec. 2014
 (AS 2014 3293).
-130 SR 0.814.011
+134 SR 0.814.011
 
 55
 
@@ -4334,7 +4337,7 @@ NF3
 
 Taxation
 
-Annex 2131
+Annex 2135
 (Art. 4 para. 2 let. b)
 
 Emission reductions achieved abroad that will not be counted
@@ -4381,23 +4384,22 @@ their counting would contravene Swiss foreign and development policy.
 
 3. Number 1 letter a does not apply to:
 
-131
+135
 
 a.
 
 emission reduction certificates from projects that have been registered before
 1 January 2013 in accordance with Article 12 of the Kyoto Protocol of
-11 December 1997132;
+11 December 1997136;
 
 b.
 
 emission reduction certificates for emission reductions achieved before 1
 January 2013 from projects in accordance with Article 6 of the Kyoto Protocol of 11 December 1997.
 
-Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
-2014
-(AS 2014 3293).
-132 SR 0.814.011
+Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
+1 Dec. 2014 (AS 2014 3293).
+136 SR 0.814.011
 
 58
 
@@ -4405,7 +4407,7 @@ Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
 
 CO2 Ordinance
 
-Annex 3133
+Annex 3137
 (Art. 5 let. a)
 
 Domestic emission reductions for which no attestations will be
@@ -4427,7 +4429,7 @@ research and development or information and consultation;
 
 d.
 
-the use of fuels derived from renewable resources that do not meet the requirements of the Mineral Oil Tax Act of 21 June 1996134 and associated
+the use of fuels derived from renewable resources that do not meet the requirements of the Mineral Oil Tax Act of 21 June 1996138 and associated
 implementing regulations;
 
 e.
@@ -4438,11 +4440,11 @@ f.
 
 the replacement of fossil heating boilers with fossil heating boilers.
 
-133
+137
 
 Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
 2014 (AS 2014 3293).
-134 SR 641.61
+138 SR 641.61
 
 59
 
@@ -4461,7 +4463,7 @@ Calculation of decisive CO2 emissions
 
 1.1
 
-Petrol motor and manual gear change135:
+Petrol motor and manual gear change139:
 CO2 = 0.047 m + 0.561 p + 56,621
 
 1.2
@@ -4490,7 +4492,7 @@ CO2: combined mass of the CO2 emissions in g/km
 m:
 
 unladen weight of the passenger cars in accordance with Article 7 of
-the VTS136 on Technical Requirements for Road Vehicles in running
+the VTS140 on Technical Requirements for Road Vehicles in running
 condition in kg
 
 p:
@@ -4501,7 +4503,7 @@ Rounding of the CO2 mass
 
 The combined CO2 mass is rounded to the nearest whole number as follows:
 
-135
+139
 
 a.
 
@@ -4515,7 +4517,7 @@ rounded up.
 
 Only passenger cars with real mechanical gear shifts with the code «m?» in accordance
 with FEDRO’s list of abbreviations are deemed to have manual gear change.
-136 SR 741.41
+140 SR 741.41
 
 60
 
@@ -4523,7 +4525,7 @@ with FEDRO’s list of abbreviations are deemed to have manual gear change.
 
 CO2 Ordinance
 
-Annex 5137
+Annex 5141
 (Art. 28 para. 1)
 
 Calculation of the target
@@ -4546,7 +4548,7 @@ a:
 
 0.0457 (gradient of the straight line of the target value)
 
-m: unladen weight of the passenger car in accordance with Article 7 VTS138 on
+m: unladen weight of the passenger car in accordance with Article 7 VTS142 on
 Technical Requirements for Road Vehicles in running condition in kg
 Mi,t: average unladen weight of the importer’s passenger cars registered for the
 first time in the reference year i in kg
@@ -4564,11 +4566,11 @@ In 2012 , 1493 kg
 In 2013, 1492 kg
 In 2014 , 1507 kg
 
-137
+141
 
 Revised by No I of the DETEC Ordinance of 9 May 2014 (AS 2014 1103) and
 5 March 2015, in force since 1 May 2015 (AS 2015 1043).
-138 SR 741.41
+142 SR 741.41
 
 61
 
@@ -4576,7 +4578,7 @@ Revised by No I of the DETEC Ordinance of 9 May 2014 (AS 2014 1103) and
 
 Taxation
 
-Annex 6139
+Annex 6143
 (Art. 40 para. 1)
 
 Companies obliged to participate in the ETS
@@ -4587,8 +4589,7 @@ the ETS:
 Combustion of fossil or partial fossil fuels with a total rated thermal input of
 over 20 MW; excluded is the combustion of fossil or partial fossil fuels in
 fixed installations whose main function is the disposal of municipal waste in
-accordance with Article 3 paragraph 1 of the Technical Ordinance on Waste
-of 10 December 1990140;
+accordance with Article 3 letter a of the WastMA144;
 
 2.
 
@@ -4633,11 +4634,12 @@ day;
 12. Manufacture of glass including glass fibre with a melting capacity of over
 20 tonnes per day;
 
-139
+143
 
-Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since 1 Dec.
-2014 (AS 2014 3293).
-140 SR 814.600
+Revised in accordance with No II of the Ordinance of 8 Oct. 2014 (AS 2014 3293), and
+Annex 6 No 2 of the Waste Management Ordinance of 4 Dec. 2015, in force since 1 Jan.
+2016 (AS 2015 5699).
+144 SR 814.600
 
 62
 
@@ -4675,7 +4677,7 @@ over 100 tonnes per day;
 
 Taxation
 
-Annex 7141
+Annex 7145
 (Art. 42 para. 1 letter a and 66 para. 1 letter a)
 
 Activities that qualify for participation in the ETS or for
@@ -4735,7 +4737,7 @@ of wire products, chain and springs;
 wires and cables;
 16. Manufacture of watches and clocks;
 
-141
+145
 
 64
 
@@ -4762,11 +4764,11 @@ cooling networks or is delivered to companies that are engaged in the activities
 
 Taxation
 
-Annex 8142
+Annex 8146
 (Art. 45 para. 1)
 
-Calculation of the maximum available quantity
-of emission allowances
+Calculation of the maximum available quantityof emission
+allowances
 1. The maximum total quantity of emission allowances available each year to all
 ETS companies as a whole is calculated as follows:
 Capi = [∑ ØFZ + ∑ Øemissions ] * [1 – (i-2010) * 0.0174]
@@ -4790,7 +4792,7 @@ in 2013
 2. The quantity referred to in number 1 is reduced if an ETS company that produced
 its needed heat from fossil fuels draws the heat for the first time from a fossilthermal power plant under Article 22 of the CO2 Act.
 
-142
+146
 
 66
 
@@ -4801,7 +4803,7 @@ Revised in accordance with No II of the Ordinance of 8 Oct. 2014, in force since
 
 CO2 Ordinance
 
-Annex 9143
+Annex 9147
 (Art. 46 para. 1)
 
 Calculation of emission allowances to be allocated free of charge
@@ -4884,7 +4886,7 @@ Uncoated paperboard
 0.248
 0.237
 
-143
+147
 
 Revised in accordance with No II of the Ordinance of 8 Oct 2014, in force since 1 Dec.
 2014 (AS 2014 3293).
@@ -5043,10 +5045,10 @@ Adaptation factors
 3.1
 
 For sectors and subsectors that are not listed in the Annex to Decision
-2010/2/EU144, the quantities calculated in accordance with numbers 2 and 4
+2010/2/EU148, the quantities calculated in accordance with numbers 2 and 4
 are multiplied by the following of adaptation factors:
 
-144
+148
 
 2010/2/EU COMMISSION DECISION of 24 December 2009 determining, pursuant to
 Directive 2003/87/EC of the European Parliament and of the Council, a list of sectors and
@@ -5167,7 +5169,7 @@ Annex 10
 
 Motor fuels for which CO2 emissions must be compensated
 Customs tariff
-number145
+number149
 
 2710. 1211
 
@@ -5216,7 +5218,7 @@ at 15 °C
 at –161.5 °C
 at 0 °C, 1 bar
 
-145
+149
 
 SR 632.10 Annex
 
@@ -5295,30 +5297,16 @@ of 540 kg/m3
 
 CO2 Ordinance
 
-Annex 11146
+Annex 11150
 (Art. 94 para. 2)
 
-Tariff of the CO2 levy for thermal fuels:
-60 francs per tonne CO2
+Tariff of the CO2 levy for thermal fuels: 60 francs per tonne CO2
 Customs tariff
-number147
+number151
 
 Description
 
-levy
-Fr.
-per 1000 kg
-
 2701.
-1100
-1200
-1900
-2000
-2702.
-
-1000
-2000
-2704. 0000
 
 Coal; briquettes, ovoids and similar solid fuels manufactured
 from coal:
@@ -5334,13 +5322,27 @@ Lignite, whether agglomerated or not, excluding jet:
 Coke and semi-coke of coal, of lignite or of peat, whether or
 not agglomerated; retort carbon
 
-141.60
-141.60
-141.60
-141.60
-135.60
-135.60
-170.40
+levy
+Fr.
+per 1000 kg
+
+1100
+1200
+1900
+2000
+2702.
+
+1000
+2000
+2704. 0000
+
+198.20
+198.20
+198.20
+198.20
+190.70
+190.70
+238.60
 per 1000 l
 at 15 °C
 
@@ -5373,11 +5375,11 @@ those containing biodiesel and other waste oils:
 – – – – heating oils:
 – – – – – extra light
 
-140.40
-140.40
-140.40
-151.20
-159.00
+194.90
+194.90
+194.90
+211.70
+222.60
 per 1000 kg
 
 1999
@@ -5385,20 +5387,20 @@ per 1000 kg
 – – – – – medium, having a sulphur content
 – – – – other distillates and products:
 
-190.20
+266.30
 
-146
+150
 
-Amended by No II of the DETEC Ordinance of 7 Nov. 2013, in force since 1 Jan. 2014
-(AS 2013 3841).
-147 SR 632.10 Annex
+Amended by No II of the DETEC Ordinance of 24 Sept. 2015, in force since 1 Jan. 2016
+(AS 2015 3939).
+151 SR 632.10 Annex
 
 73
 
 641.711
 
 Customs tariff
-number147
+number
 
 Taxation
 
@@ -5411,12 +5413,12 @@ at 15 °C
 
 – – – – – gas oil
 
-159.00
+222.60
 per 1000 kg
 
 – – – – – other
 
-190.20
+266.30
 per 1000 l
 at 15 °C
 
@@ -5448,13 +5450,13 @@ Petroleum gases and other gaseous hydrocarbons:
 – – other:
 – – – other
 
-157.80
+220.10
 
-69.00
-91.20
-105.60
-117.20
-117.20
+97.40
+127.70
+147.80
+163.8
+163.80
 per 1000 kg
 
 2190
@@ -5474,11 +5476,11 @@ petroleum oils or of oils obtained from bituminous minerals:
 – – not calcined
 – – calcined
 
-153.60
-173.40
+216.7
+243.60
 
-174.00
-174.00
+244.00
+244.00
 per 1000 l
 at 15 °C
 
@@ -5494,5 +5496,5 @@ from bituminous minerals:
 – other (only fossil portion)
 thermal fuels from other fossil source materials
 
-157.80
-140.40
+220.10
+194.90
