@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.111"
 title: "Ausführungsbestimmungen zum Veterinärgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/618/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/818.111/versions/1696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13336"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Veterinärgesetz
 
-vom 11.01.2011 (Stand 01.01.2011)
+(AB VetG)
+
+vom 11.01.2011 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -40,7 +42,7 @@ beschliesst:
 
 ###### Art. 3 Datenbank für die Registrierung
 
-<sup>1</sup> Die Animal Identity Service AG (ANIS) registriert als kantonale Stelle die mit Mikrochip oder mit Tätowierung gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV[^3].
+<sup>1</sup> Die Identitas AG registriert in der Datenbank AMICUS als kantonale Stelle die mit Mikrochip gekennzeichneten Hunde von im Kanton Obwalden wohnhaften Hundehaltern und Hundehalterinnen gemäss den Artikeln 16, 17 und 18 TSV[^3]. \*
 
 ###### Art. 4 Massnahmen bei Hunden
 
@@ -105,6 +107,16 @@ hat dies innert 30 Tagen dem Kantonstierarzt oder der Kantonstierärztin schrift
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 2011 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2011, 4
+
+Ursprüngliches Inkrafttreten: 1. Januar 2011
+
+geändert durch:
+
+- Nachtrag vom 1. Dezember 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 69)
+
 OGS 2011, 4
 
 # Änderungstabelle - Nach Beschluss
@@ -112,12 +124,14 @@ OGS 2011, 4
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.01.2011 | 01.01.2011 | Erlass | Erstfassung | OGS 2011, 4 |
+| 01.12.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | OGS 2015, 69 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.01.2011 | 01.01.2011 | Erstfassung | OGS 2011, 4 |
+| Art. 3 Abs. 1 | 01.12.2015 | 01.01.2016 | geändert | OGS 2015, 69 |
 
 [^1]: GDB 818.1
 [^2]: SR 916.40 (Art. 32)
