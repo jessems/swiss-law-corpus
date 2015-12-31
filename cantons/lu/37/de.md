@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/54351/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. Oktober 2015)
+vom 6. Mai 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -121,13 +121,13 @@ Führung des Finanzhaushaltes,
 b.
 Finanzaufsicht über die Gemeinden,
 c. * …
+cbis. * innerkantonaler Finanzausgleich,
 d.
 Erhebung von Steuern,
-e.
-Durchführung von Güterschatzungen,
 1
 
 Nr. 37
+e.
 f.
 g.
 h. *
@@ -138,6 +138,7 @@ l.
 m.
 
 3
+Durchführung von Güterschatzungen,
 zentrale Bewirtschaftung der Verlustscheine,
 Personalwesen,
 Informatikdienstleistungen,
@@ -194,18 +195,17 @@ Instruktion der Rechtsmittelentscheide des Regierungsrates, welche Beschwerden
 oder Entscheide anderer Departemente betreffen,
 c. * …
 d. * …
-e. * innerkantonaler Finanzausgleich,
+e. * …
 f.
 allgemeine Gemeindefragen sowie das Gemeindewesen, soweit nicht andere Departemente zuständig sind,
 g. * Gemeindeförderung,
-h.
-Organisation und Durchführung von Wahlen und Abstimmungen,
 1
 
 4
 
 Nr. 37
 
+h.
 i.
 j. *
 k.
@@ -223,6 +223,7 @@ v.
 w.
 x.
 
+Organisation und Durchführung von Wahlen und Abstimmungen,
 Bürgerrechts- und Zivilstandswesen,
 Zivilsachen,
 Handelsregisterwesen,
@@ -269,14 +270,6 @@ i.
 zentrale Dienste (Postdienst, Telefonzentrale).
 1
 
-3 Gliederung der Departemente in Dienststellen
-§ 8
-1
-
-Die Departemente der kantonalen Verwaltung werden wie folgt gegliedert:
-a. * Bau-, Umwelt- und Wirtschaftsdepartement
-1.
-Departementssekretariat
 3
 
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
@@ -285,24 +278,24 @@ Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 Nr. 37
 
 5
+
+3 Gliederung der Departemente in Dienststellen
+§ 8
+1
+
+Die Departemente der kantonalen Verwaltung werden wie folgt gegliedert:
+a. * Bau-, Umwelt- und Wirtschaftsdepartement
+1.
+Departementssekretariat
 2.
-3. *
-4.
-5.
-
-b.
-
-c. *
-
-d.
-
-e.
-
 Dienststelle Landwirtschaft und Wald
-Dienststelle Raum und Wirtschaft
+3. * Dienststelle Raum und Wirtschaft
+4.
 Dienststelle Umwelt und Energie
+5.
 Dienststelle Verkehr und Infrastruktur; Leitung: Kantonsingenieur oder -ingenieurin
 6. * …
+b.
 Bildungs- und Kulturdepartement
 1.
 Departementssekretariat
@@ -313,7 +306,7 @@ Dienststelle Gymnasialbildung
 4.
 Dienststelle Berufs- und Weiterbildung
 5. * Dienststelle Hochschulbildung und Kultur
-Finanzdepartement
+c. * Finanzdepartement
 1. * Departementssekretariat
 2.
 Dienststelle Finanzen
@@ -325,6 +318,7 @@ Dienststelle Immobilien
 Dienststelle Steuern
 6. * Dienststelle Informatik
 7. * …
+d.
 Gesundheits- und Sozialdepartement
 1.
 Departementssekretariat
@@ -334,6 +328,7 @@ Departementssekretariat
 4.
 Dienststelle Soziales und Gesellschaft
 5. * Dienststelle Wirtschaft und Arbeit
+e.
 Justiz- und Sicherheitsdepartement
 1. * Departementssekretariat
 2. * Dienststelle Gemeinden, Handelsregister und Staatsarchiv
@@ -346,21 +341,20 @@ Amt für Migration
 Strassenverkehrsamt
 8. * Dienststelle Militär, Zivilschutz und Justizvollzug
 9. * …
+
+6
+
+Nr. 37
 10. * …
 11. * …
 12. * …
 13. * …
 14. * …
 15. * Dienstaufsicht: Staatsanwaltschaft
-
-6
-
-Nr. 37
-
-f.
-
 Staatskanzlei
 1. * administrativ zugeordnet: Finanzkontrolle, kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte
+
+f.
 
 4 Schlussbestimmungen
 § 9
@@ -393,12 +387,14 @@ Erlass
 § 3 Abs. 1, j.
 §4
 § 4 Abs. 1, c.
+§ 4 Abs. 1, cbis.
 § 4 Abs. 1, h.
 § 4 Abs. 1, i.
 §5
 § 5 Abs. 1, b.
 § 6 Abs. 1, c.
 § 6 Abs. 1, d.
+§ 6 Abs. 1, e.
 § 6 Abs. 1, e.
 § 6 Abs. 1, g.
 § 6 Abs. 1, j.
@@ -438,6 +434,7 @@ Beschlussdatum
 05.06.2007
 21.12.2004
 06.12.2011
+24.11.2015
 11.12.2007
 15.06.2007
 05.06.2007
@@ -445,6 +442,7 @@ Beschlussdatum
 01.09.2015
 01.09.2015
 06.12.2011
+24.11.2015
 16.03.2007
 29.11.2005
 01.09.2015
@@ -483,6 +481,7 @@ Inkrafttreten
 01.01.2008
 01.01.2005
 01.01.2012
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -490,6 +489,7 @@ Inkrafttreten
 01.10.2015
 01.10.2015
 01.01.2012
+01.01.2016
 01.07.2007
 01.01.2006
 01.10.2015
@@ -528,6 +528,7 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -535,6 +536,7 @@ eingefügt
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -573,6 +575,7 @@ G 2011 235
 G 2007 177
 G 2004 637
 G 2011 380
+G 2015 341
 G 2007 497
 G 2007 208
 G 2007 177
@@ -580,6 +583,7 @@ G 2011 235
 G 2015 224
 G 2015 224
 G 2011 380
+G 2015 341
 G 2007 33
 G 2005 404
 G 2015 224
@@ -659,6 +663,8 @@ Beschlussdatum
 01.09.2015
 01.09.2015
 01.09.2015
+24.11.2015
+24.11.2015
 
 Inkrafttreten
 01.07.2003
@@ -704,6 +710,8 @@ Inkrafttreten
 01.10.2015
 01.10.2015
 01.10.2015
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -749,6 +757,8 @@ Erlass
 § 6 Abs. 1, c.
 § 6 Abs. 1, d.
 § 7 Abs. 1, bbis.
+§ 4 Abs. 1, cbis.
+§ 6 Abs. 1, e.
 
 Änderung
 Erstfassung
@@ -794,6 +804,8 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2003 127
@@ -839,3 +851,5 @@ G 2014 369
 G 2015 224
 G 2015 224
 G 2015 224
+G 2015 341
+G 2015 341
