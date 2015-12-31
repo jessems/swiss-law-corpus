@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/22/1/2"
 title: "Statuten für den Abwasserverband Glarnerland"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/22/1/2/versions/990/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/22/1/2/versions/2003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6864"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ VIII B/22/1/2
 
 Statuten für den Abwasserverband Glarnerland
 
-Vom 12.06.2012 (Stand 01.01.2013)
+Vom 12.06.2012 (Stand 01.01.2016)
 
-(Genehmigt vom Regierungsrat des Kantons Glarus am 22. Januar 2013, und vom Amt für Umwelt und Energie des Kantons St. Gallen am 8. Januar 2013)
+Der Abwasserverband Glarnerland,
+
+gestützt auf Artikel 3 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über den Gewässerschutz[^1] sowie der Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten vom 19. Juli 1977 zwischen den Kantonen St. Gallen und Glarus[^2], \*
+
+erlässt:
 
 # 1. Zusammenschluss und Aufgabe
 
@@ -29,9 +33,9 @@ Vom 12.06.2012 (Stand 01.01.2013)
 
 ###### Art. 3 Zweck des Verbandes
 
-<sup>1</sup> Der Verband bezweckt die Sammlung und Reinigung des im Einzugsgebiet des Verbandes anfallenden Abwassers. Dies wird durch den Bau, Betrieb, Unterhalt und Erneuerung der Verbandsanlagen, namentlich der Kläranlage in Bilten, der Sammelkanäle, welche für den Anschluss der Mitgliedgemeinden und wichtigen Ortsteile an die Kläranlage erforderlich sind, und der Sonderbauwerke erreicht.
+<sup>1</sup> Der Verband bezweckt die Sammlung und Reinigung des im Einzugsgebiet des Verbandes anfallenden Abwassers sowie die Verarbeitung und Entsorgung der dabei entstehenden Abfälle. Dies wird durch den Bau, Betrieb, Unterhalt und Erneuerung der Verbandsanlagen, namentlich der Kläranlage in Bilten, der Sammelkanäle, welche für den Anschluss der Mitgliedgemeinden und wichtigen Ortsteile an die Kläranlage erforderlich sind, der Sonderbauwerke und der Verarbeitungsanlagen für Klärschlamm erreicht. \*
 
-<sup>2</sup> Der Verband kann weitere organisatorische und technische Massnahmen treffen oder unterstützen, die geeignet sind, die Abwasserbehandlung in den Verbandsanlagen zu fördern, zu verbessern oder zu ergänzen. Dies schliesst alle erforderlichen Massnahmen, namentlich auch Beteiligungen an öffentlich-rechtlichen Körperschaften oder privatrechtlichen Gesellschaften, mit ein, die einem wirtschaftlicheren Betrieb der Verbandsanlagen dienen.
+<sup>2</sup> Der Verband kann weitere organisatorische und technische Massnahmen treffen oder unterstützen, welche geeignet sind, die Auslastung der Verbandsanlagen und die Wirtschaftlichkeit des Betriebs derselben zu fördern, zu verbessern oder zu ergänzen. Dies umfasst insbesondere die Behandlung und Verarbeitung weiterer Stoffe und Materialien in den eigenen Anlagen und die Produktion von Energie aus erneuerbaren Quellen, die Energierückgewinnung oder die Beteiligungen an öffentlich-rechtlichen Körperschaften oder privatrechtlichen Gesellschaften. \*
 
 <sup>3</sup> Nicht unter den Verbandszweck fallen Vorbehandlungsanlagen für Industrieabwasser.
 
@@ -331,7 +335,7 @@ Vom 12.06.2012 (Stand 01.01.2013)
 
 ###### Art. 44 Interkantonale Vereinbarung der Kantone Glarus und St. Gallen
 
-<sup>1</sup> Diese Statuten unterstehen der Vereinbarung zwischen den Kantonen Glarus und St. Gallen vom 19. Juli 1977 über den Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten[^1].
+<sup>1</sup> Diese Statuten unterstehen der Vereinbarung zwischen den Kantonen Glarus und St. Gallen vom 19. Juli 1977 über den Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten[^3].
 
 SBE 2013 02
 
@@ -340,11 +344,19 @@ SBE 2013 02
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 12.06.2012 | 01.01.2013 | Erlass | Erstfassung | SBE 2013 02 |
+| 13.07.2016 | 01.01.2016 | Ingress | geändert | SBE 2018 01 |
+| 13.07.2016 | 01.01.2016 | Art. 3 Abs. 1 | geändert | SBE 2018 01 |
+| 13.07.2016 | 01.01.2016 | Art. 3 Abs. 2 | geändert | SBE 2018 01 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.06.2012 | 01.01.2013 | Erstfassung | SBE 2013 02 |
+| Ingress | 13.07.2016 | 01.01.2016 | geändert | SBE 2018 01 |
+| Art. 3 Abs. 1 | 13.07.2016 | 01.01.2016 | geändert | SBE 2018 01 |
+| Art. 3 Abs. 2 | 13.07.2016 | 01.01.2016 | geändert | SBE 2018 01 |
 
-[^1]: GSVIII B/22/1/1
+[^1]: GS VIII B/21/1
+[^2]: GS VIII B/22/1/1
+[^3]: GSVIII B/22/1/1
