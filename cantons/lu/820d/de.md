@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "820d"
 title: "Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital"
 lang: "de"
-version: "2015-01-22"
-source: "https://srl.lu.ch/api/de/texts_of_law/820d/versions/2219/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/820d/versions/2891/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Tarife für die stationäre und ambulante Behandlung von 
 
 (Tarifreglement LUKS)
 
-vom 27.10.2011 (Stand 22.01.2015)
+vom 27.10.2011 (Stand 01.01.2016)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
@@ -221,11 +221,11 @@ Damit sind sämtliche Leistungen abgegolten mit Ausnahme von Materialien und Med
 <sup>1</sup> Kommt keine Einigung mit den Sozialversicherungspartnern zustande oder tritt eine Krankenkasse dem Vertrag nicht bei oder tritt der Patient selbst als Garant für die Leistungen der Halbprivat- oder Privatabteilung ein, gelten die folgenden Tagespauschalen als Zuschlagsleistung zu den DRG nach § 15 oder zu den Tagespauschalen nach § 14. \*
 
 - 1. Luzern, Sursee und Wolhusen
-  -  Wohnsitz in der Schweiz, Aufenthalt/Hotellerie: Fr. 350.– Halbprivatabteilung, Fr. 500.– Privatabteilung
-  -  Wohnsitz im Ausland, Aufenthalt/Hotellerie: Fr. 450.– Halbprivatabteilung, Fr. 650.– Privatabteilung
+  -  Wohnsitz in der Schweiz, Aufenthalt/Hotellerie: Fr. 500.– Halbprivatabteilung, Fr. 650.– Privatabteilung
+  -  Wohnsitz im Ausland, Aufenthalt/Hotellerie: Fr. 600.– Halbprivatabteilung, Fr. 800.– Privatabteilung
 - 2. Luzerner Höhenklinik Montana
-  -  Wohnsitz in der Schweiz, Tagespauschale: Fr. 350.– Halbprivatabteilung, Fr. 500.– Privatabteilung
-  -  Wohnsitz im Ausland, Tagespauschale: Fr. 450.– Halbprivatabteilung, Fr. 600.– Privatabteilung
+  -  Wohnsitz in der Schweiz, Tagespauschale: Fr. 500.– Halbprivatabteilung, Fr. 650.– Privatabteilung
+  -  Wohnsitz im Ausland, Tagespauschale: Fr. 600.– Halbprivatabteilung, Fr. 750.– Privatabteilung
 
 <sup>2</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
@@ -304,6 +304,10 @@ G 2011 303
 | § 15 Abs. 1, f. | 19.12.2013 | 01.01.2014 | eingefügt | G 2014 12 |
 | § 15 Abs. 3 | 13.12.2012 | 01.01.2013 | aufgehoben | G 2012 395 |
 | § 21 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
+| § 21 Abs. 1, 1., a. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
+| § 21 Abs. 1, 1., b. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
+| § 21 Abs. 1, 2., a. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
+| § 21 Abs. 1, 2., b. | 22.10.2015 | 01.01.2016 | geändert | G 2016-42 |
 | § 22 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
 | § 22 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
 | § 25 | 19.12.2013 | 01.01.2014 | geändert | G 2014 12 |
@@ -331,6 +335,10 @@ G 2011 303
 | 19.12.2013 | 01.01.2014 | § 25 | geändert | G 2014 12 |
 | 19.12.2013 | 01.01.2014 | § 26a | eingefügt | G 2014 12 |
 | 22.01.2015 | 22.01.2015 | § 25 Abs. 1, m. | geändert | G 2015 76 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 1., a. | geändert | G 2016-42 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 1., b. | geändert | G 2016-42 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 2., a. | geändert | G 2016-42 |
+| 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 2., b. | geändert | G 2016-42 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
