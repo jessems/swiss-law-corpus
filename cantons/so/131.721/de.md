@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.721"
 title: "Verordnung zum Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/181051/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/181056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32120"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung zum Gesetz über den
 direkten Finanzausgleich
 (Finanzausgleichsverordnung)
-Vom 1. April 2003 (Stand 1. Januar 2010)
+Vom 1. April 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 85 des Gesetzes über den direkten Finanzausgleich vom
@@ -58,12 +58,12 @@ GS 98, 93
 1
 
 131.721
+2
+
 Als nicht eigenwirtschaftliche Spezialfinanzierungen gelten alle gebührenfinanzierten Spezialfinanzierungen oder gleichartige, ausgelagerte
 Werkbereiche, welche ergänzend mit Steuermitteln finanziert werden dürfen. Darunter fallen insbesondere die Bereiche Wasserversorgung, Forstwirtschaft, Werkhof, Feuerwehr, Altersheime oder Liegenschaftenverwaltungen.
 3
 Als eigenwirtschaftliche Spezialfinanzierungen gelten jene Spezialfinanzierungen oder gleichartige, ausgelagerte Werkbereiche, welche vollständig über Gebühren finanziert werden müssen. Darunter fallen insbesondere die Bereiche Gas-, Elektra- und Gemeinschaftsantennenanlagen, Abwasser- und Kehrichtentsorgung.
-2
-
 § 3
 b) Abschreibungen (§ 7 Abs. 1 lit. b FAG)
 1
@@ -101,7 +101,8 @@ An Stelle der Vorfinanzierungen können zusätzliche Abschreibungen, Einlagen in
 Die Vorfinanzierungen sind spätestens nach Abschluss des Investitionsvorhabens zugunsten der Laufenden Rechnung aufzulösen. Dabei sind in diesem Masse zusätzliche Abschreibungen vorzunehmen.
 4
 Sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird, ist
-die Vorfinanzierung zugunsten der Laufenden Rechnung aufzulösen, spätestens jedoch fünf Jahre nach ihrer erstmaligen Bildung.
+die Vorfinanzierung zugunsten der Laufenden Rechnung aufzulösen,
+spätestens jedoch fünf Jahre nach ihrer erstmaligen Bildung.
 5
 Auf Gesuch kann das zuständige Amt in begründeten Fällen Vorfinanzierungen über die Dauer von 5 Jahren hinaus bewilligen.
 2
@@ -137,9 +138,10 @@ Mass überschreiten
 (§ 7 Abs. 1 lit. b FAG)
 1
 Der Nettoaufwand aus dem Kapitaldienst und den Finanzliegenschaften,
-welcher für eine höhere Nettoverschuldung als 5'000 Franken pro Einwohner geleistet wird, wird vom Steuerbedarf in Abzug gebracht.
+welcher für eine höhere Nettoverschuldung als 5'000 Franken pro
+Einwohner geleistet wird, wird vom Steuerbedarf in Abzug gebracht.
 2
-Als Nettoaufwand aus dem Kapitaldienst gilt der Saldo der Rubrik Kapitaldienst (Funktionsnummer 940) abzüglich der Buchverluste auf Kapitalanlagen (Kontoart 330), zuzüglich der Buchgewinne auf Kapitalanlagen
+Als Nettoaufwand aus dem Kapitaldienst gilt der Saldo der Rubrik Kapi taldienst (Funktionsnummer 940) abzüglich der Buchverluste auf Kapitalanlagen (Kontoart 330), zuzüglich der Buchgewinne auf Kapitalanlagen
 (Kontoart 424) und der Erträge aus dem Verwaltungsvermögen (Kontoart
 425, 426). Als Nettoaufwand aus Liegenschaften des Finanzvermögens
 (Funktionsnummer 942) gilt der Saldo der Rubrik Liegenschaften des Finanzvermögens abzüglich der Abschreibungen Finanzvermögen (Kontoart
@@ -160,6 +162,8 @@ der Massnahme.
 3
 
 131.721
+2
+
 Als Sanierungsmassnahmen gelten Forderungsverzichte, Schenkungen,
 Zinserlasse oder erfolgswirksame Auflösungen von Rücklagen.
 3
@@ -175,11 +179,10 @@ einen Steuerkraftindex von weniger als 100 Indexpunkten ausweisen,
 c)
 einen durchschnittlichen Steuerfuss festgesetzt haben, der sich aus
 dem Steuerfuss für natürliche und juristische Personen ergibt, der
-über dem entsprechenden Durchschnitt der Gesamtheit der Einwohnergemeinden liegt und
+über dem entsprechenden Durchschnitt der Gesamtheit der
+Einwohnergemeinden liegt und
 d)
 eine Nettoverschuldung von über 5'000 Franken pro Einwohner ausweisen.
-2
-
 § 8
 
 g) Stille Reserven infolge Auslagerung von öffentlichen Aufgaben
@@ -217,7 +220,7 @@ Als Erschliessungsbeiträge gelten Beiträge für das Erstellen einer neuen
 oder für den Ausbau einer bestehenden Strasse.
 2
 Wenn der Erschliessungsbeitrag kleiner ist als der nach der Verordnung
-über Grundeigentümerbeiträge und –gebühren1) massgebende, so wird die
+über Grundeigentümerbeiträge und –gebühren 1) massgebende, so wird die
 Differenz vom Steuerbedarf in Abzug gebracht.
 1)
 
@@ -226,10 +229,10 @@ Differenz vom Steuerbedarf in Abzug gebracht.
 BGS 711.41.
 
 131.721
-Erschliessungsbeiträge sind in der Gemeinderechnung grundsätzlich in
-der Investitionsrechnung zu verbuchen.
 3
 
+Erschliessungsbeiträge sind in der Gemeinderechnung grundsätzlich in
+der Investitionsrechnung zu verbuchen.
 § 11
 
 j) Anrechnung der Überschüsse der eigenwirtschaftlich geführten
@@ -298,7 +301,8 @@ Anspruch auf einen Investitionsbeitrag nach § 16 Absatz 1 FAG hat nur
 die beitragsberechtigte Gemeinde. Sie hat das entsprechende Gesuch einzureichen.
 4
 Der Investitionsbeitrag kann direkt an die Trägerin des Projektes ausgerichtet werden, sofern eine Abtretungserklärung der beitragsberechtigten
-Gemeinde vorliegt. Der entsprechende Investitionsbeitrag wird beim Kostenanteil der beitragsberechtigten Gemeinden in Abzug gebracht.
+Gemeinde vorliegt. Der entsprechende Investitionsbeitrag wird beim
+Kostenanteil der beitragsberechtigten Gemeinden in Abzug gebracht.
 § 16
 Projektkriterien (§ 18 FAG)
 1
@@ -406,15 +410,14 @@ BGS 131.722.
 7
 
 131.721
-Für die Beitragszusicherung sind zusätzlich zu den Gesuchsunterlagen
-einzureichen:
+3
+
+Für die Beitragszusicherung sind zusätzlich zu den Gesuchsunterlagen einzureichen:
 a)
 ein Auszug aus dem Protokoll der Gemeindeversammlung über die
 Projekt- und Kreditbewilligung;
 b)
 Angaben über weitere Beiträge von Bund, Kanton und Dritten.
-3
-
 § 21
 c) Beitragskürzungen (§ 26 Abs. 3 FAG)
 1
@@ -465,12 +468,13 @@ Der Beitrag wird nach Eingang der Projektabrechnung (Schlussabrechnung), der Mac
 8
 
 131.721
-Als beitragsberechtigte Aufwendungen gelten die anteilsmässigen tatsächlichen Kosten für die Erstellung einer Machbarkeitsstudie wie Sitzungsgelder, Seminaraufwendungen oder Honorare für externe Experten.
+6
+
+Als beitragsberechtigte Aufwendungen gelten die anteilsmässigen
+tatsächlichen Kosten für die Erstellung einer Machbarkeitsstudie wie Sitzungsgelder, Seminaraufwendungen oder Honorare für externe Experten.
 7
 Der Beitragssatz an den Aufwendungen nach Absatz 6 abzüglich der Beiträge Dritter beträgt einen Drittel. Beiträge unter 1000 Franken werden
 nicht ausgerichtet.
-6
-
 § 24
 
 Beiträge zum Ausgleich einer Schlechterstellung aufgrund von
@@ -487,8 +491,8 @@ Ausserordentliche Aufwandminderungen oder Erträge werden bei der
 Berechnung des Steuerbedarfes während drei Jahren seit dem Zusammenschlusses bereinigt.
 § 24bis* Beiträge zur Unterstützung von Zusammenschlüssen mit strukturell schwachen Gemeinden (§ 30ter FAG)
 1
-Anspruchsberechtigt sind Einwohnergemeinden, welche den Zusammenschluss mit einer anderen Einwohnergemeinde formell beschlossen haben und deren Strukturstärkeindex einen negativen Wert (-1, -2, oder -3)
-aufweist.
+Anspruchsberechtigt sind Einwohnergemeinden, welche den Zusammenschluss mit einer anderen Einwohnergemeinde formell beschlossen haben
+und deren Strukturstärkeindex einen negativen Wert (-1, -2, oder -3) aufweist.
 2
 Der Strukturstärkeindex bemisst sich nach
 a)
@@ -500,7 +504,7 @@ der Erreichbarkeit (Gewichtung 25%).
 3
 Die Anspruchsberechtigung wird periodisch neu erhoben.
 4
-Der Beitrag für Projektkosten oder Vorbereitungsarbeiten nach § 30ter Absatz 1 litera a FAG beträgt 30‘000 Franken pro Fusionsprojekt.
+Der Beitrag für Projektkosten oder Vorbereitungsarbeiten nach § 30 ter Absatz 1 litera a FAG beträgt 30‘000 Franken pro Fusionsprojekt.
 5
 Beim Beitrag nach § 30ter Absatz 1 litera b FAG erhält die neu zusammengeschlossene Gemeinde während maximal sechs Jahren mindestens jene
 Beiträge oder zahlt maximal jene Abgaben, welche die jeweiligen Einzelgemeinden vor dem Zusammenschluss gemeinsam erhalten oder geleistet
@@ -555,11 +559,12 @@ Kirchgemeinde des Basisjahres ermittelt.
 b) Staatssteueraufkommen
 1
 Das Staatssteueraufkommen einer Kirchgemeinde ist die Summe der
-Staatssteuern der in der Kirchgemeinde steuerpflichtigen natürlichen Personen bei einem Satz von 100 %, vermehrt oder vermindert um die Steuerausscheidungen.
+Staatssteuern der in der Kirchgemeinde steuerpflichtigen natürlichen Personen bei einem Satz von 100 %, vermehrt oder vermindert um die Steuer ausscheidungen.
 § 33
 c) Steuerbedarf
 1
-Der Steuerbedarf einer Kirchgemeinde ist die bereinigte Summe ihrer Gemeindesteuer.
+Der Steuerbedarf einer Kirchgemeinde ist die bereinigte Summe ihrer
+Gemeindesteuer.
 2
 Als Bereinigungsgrössen gelten:
 a)
@@ -590,7 +595,8 @@ pro Einzelobjekt 30’000 Franken überschreiten;
 5.
 Abschreibungen auf Darlehen und Beteiligungen des Verwaltungsvermögens, welche über die kaufmännischen Grundsätze hinausgehen;
 6.
-Abschreibungen auf den Aktiven des Finanzvermögens, sofern sie das Mass der Entwertung oder die zulässigen Abschreibungssätze nach § 4 lit. c) und d) überschreiten;
+Abschreibungen auf den Aktiven des Finanzvermögens, sofern sie das Mass der Entwertung oder die zulässigen
+Abschreibungssätze nach § 4 lit. c) und d) überschreiten;
 7.
 Abschreibungen auf dem Bilanzfehlbetrag.
 3
@@ -609,12 +615,13 @@ d) Basisjahr (§ 70 Abs. 2 FAG)
 Das Basisjahr liegt drei Jahre hinter dem Geltungsjahr.
 
 3. Übergangs- und Schlussbestimmungen
-§ 35
-
-Anspruch auf Investitionsbeiträge nach altem Recht (§ 98bis Abs. 2
+3.1. Übergangsbestimmungen*
+Anspruch auf Investitionsbeiträge nach altem Recht (§ 98 bis Abs. 2
 FAG)
 1
 Gesuche, welche bis 31. Dezember 2003 bei der zuständigen Stelle eingereicht werden, werden nach altem Recht behandelt, sofern eine vollständige Schlussabrechnung bis 31. Dezember 2006 vorliegt.
+§ 35
+
 § 36
 
 Einschränkungen bei der Berechnung des Steuerbedarfs aufgrund
@@ -622,15 +629,25 @@ des Inkraftsetzungszeitpunktes
 1
 Die Berechnung des Steuerbedarfs des Basisjahres 2000 erfolgt nach altem Recht.
 2
-Für die Berechnung des Steuerbedarfs für das Basisjahr 2001 wird die Spezialfinanzierung Abwasser als nicht eigenwirtschaftlich geführte Spezialfinanzierung behandelt.
+Für die Berechnung des Steuerbedarfs für das Basisjahr 2001 wird die
+Spezialfinanzierung Abwasser als nicht eigenwirtschaftlich geführte Spezialfinanzierung behandelt.
+
+11
+
+131.721
 § 37
 Änderung von Erlassen
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
-11
+3.2. Übergangsbestimmungen zur Teilrevision vom
+16. Dezember 2014*
+§ 37bis* Geltungsbereich
+1
+Mit dem Inkraftreten der Verordnung über den Finanz- und Lastenausgleich der Einwohnergemeinden (Finanz- und Lastenausgleichsverordnung, FILAV EG) vom 16. Dezember 20141) hat die vorliegende Verordnung
+für die Einwohnergemeinden keine Geltung mehr.
 
-131.721
+3.3. Schlussbestimmungen*
 § 38
 Inkrafttreten der Finanzausgleichsverordnung
 1
@@ -646,51 +663,76 @@ Die Verordnung ist neu zu drucken.
 § 38bis* Aufhebung des bisherigen Rechts
 1
 Die Verordnung zum Gesetz über den direkten Finanzausgleich vom
-28. Januar 19861) ist aufgehoben.
+28. Januar 19862) ist aufgehoben.
 Die Einspruchsfrist ist am 26. Juni 2003 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 4. Juli 2003.
 
 1)
+2)
 
 12
 
+BGS 131.731.
 GS 90, 340 (BGS 131.721).
 
 131.721
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 21.10.2003
 21.10.2003
 21.10.2003
 07.09.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
 01.01.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 38 Abs. 1
 § 38 Abs. 2
 § 38bis
 § 24bis
+Titel 3.1.
+Titel 3.2.
+§ 37bis
+Titel 3.3.
 
 Änderung
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
--
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
 
 13
 
 131.721
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 24bis
+Titel 3.1.
+Titel 3.2.
+§ 37bis
+Titel 3.3.
 § 38 Abs. 1
 § 38 Abs. 2
 § 38bis
@@ -699,21 +741,37 @@ Element
 
 Beschluss
 07.09.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 21.10.2003
 21.10.2003
 21.10.2003
 
 Inkrafttreten
 01.01.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2004
 01.01.2004
 01.01.2004
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
 
 GS Fundstelle
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
+GS 2014, 70
 -
