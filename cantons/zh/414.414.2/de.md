@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.414.2"
 title: "Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-10-01"
-source: "https://zh.odat.ch/cc/414.414.2-090.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/414.414.2-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23624"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,19 +22,19 @@ beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1[^1] Definition
+###### § 1 Definition
 
-<sup>1</sup> Mit Ergänzungsstudien erweitern Lehrpersonen der Primarstufe und der Sekundarstufe I das Fächerprofil ihres Stufendiploms. Ein erfolgreich abgeschlossenes Ergänzungsstudium führt zur Lehrbefähigung im gewählten Fach.
+<sup>1</sup> Mit Ergänzungsstudien erweitern Lehrpersonen der Primarstufe und der Sekundarstufe I das Fächerprofil ihres Stufendiploms. Das Ergänzungsstudium führt zu einer Lehrbefähigung im gewählten Fach und wird mit einem Erweiterungsdiplom abgeschlossen.[^4]
 
 <sup>2</sup> Die Ergänzungsstudien erfüllen die gleichen Anforderungen wie die Regelstudiengänge, die gemäss Entscheid der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) schweizerisch anerkannt sind. Die Anforderungen für kantonale Ergänzungsstudien (ohne EDK-Anerkennung) können abweichen.
 
 ###### § 2 Verhältnis zu den Vorschriften für die Regelstudiengänge
 
-Für Ergänzungsstudien[^4] gelten, soweit dieses Reglement keine abweichenden Bestimmungen enthält, die für die Regelstudiengänge anwendbaren Vorschriften.
+Für Ergänzungsstudien[^5] gelten, soweit dieses Reglement keine abweichenden Bestimmungen enthält, die für die Regelstudiengänge anwendbaren Vorschriften.
 
 ###### § 3 Unterrichtsorganisation
 
-Ergänzungsstudien[^4] können berufsbegleitend absolviert werden. Sie starten zu Semesterbeginn.
+Ergänzungsstudien[^5] können berufsbegleitend absolviert werden. Sie starten zu Semesterbeginn.
 
 ###### § 4[^1] Status
 
@@ -52,21 +52,22 @@ Die Angebote werden regelmässig publiziert.
 
 Ein Ergänzungsstudium für ein bestimmtes Fach wird durchgeführt, wenn genügend Anmeldungen vorliegen. Über die Durchführung entscheidet die zuständige Abteilungsleitung.
 
-###### § 8[^5] Kosten
+###### § 8[^6] Kosten
 
-Die Gebühren richten sich nach der Weisung zu den Gebühren an der Pädagogischen Hochschule Zürich[^6].
+Die Gebühren richten sich nach der Weisung zu den Gebühren an der Pädagogischen Hochschule Zürich[^7].
 
 # B. Aufbau und Organisation des Studiums
 
-###### § 9[^1] Zulassung
+###### § 9[^4] Zulassung
 
-<sup>1</sup> Voraussetzung für die Zulassung zu einem Ergänzungsstudium ist vorbehältlich der Abs. 2 und 3 ein gültiges Lehrdiplom der Stufe, für die eine zusätzliche Lehrbefähigung angestrebt wird. Der Anmeldung haben die Bewerberinnen und Bewerber eine Kopie ihres Stufendiploms beizulegen.
+<sup>1</sup> Zugelassen werden Bewerberinnen und Bewerber, die:
 
-<sup>2</sup> Zugelassen werden auch Studierende der PHZH, welche anstelle des Stufendiploms einen Notenauszug vorweisen, weil sie einzelne Prüfungen wiederholen oder Leistungsnachweise nachreichen müssen.
+- a. über ein von der EDK anerkanntes Lehrdiplom der betreffenden Stufe verfügen oder
+- b. an der PHZH das Studium für Quereinsteigende mit einem kantonalen Lehrdiplom der betreffenden Stufe abgeschlossen oder ein kantonales Stufendiplom SEK I erworben haben.
 
-<sup>3</sup> Für Lehrpersonen, die sich für ein kantonales Ergänzungsstudium anmelden, setzt die Zulassung eine Lehrbefähigung für ein Fach derselben Stufe voraus. Die Prorektoratsleitung Ausbildung kann für einzelne Fächer zusätzliche Anforderungen festlegen.
+<sup>2</sup> Sie haben der Anmeldung eine Kopie ihres Stufendiploms beizulegen.
 
-<sup>4</sup> Lehrpersonen mit einem ausländischen Stufendiplom können zu Ergänzungsstudien[^4] zugelassen werden, wenn eine Berufszulassung der EDK für die gewählte Stufe vorliegt.
+<sup>3</sup> Ausnahmsweise können Studierende der PHZH, welche die Zulassungsvoraussetzungen noch nicht erfüllen, unter Vorbehalt des Erwerbs des Stufendiploms zum Ergänzungsstudium zugelassen werden. Die Prorektoratsleitung Ausbildung regelt die Einzelheiten.
 
 ###### § 10[^1] Studienbeginn, Unterbruch und Verlängerung der Ausbildung
 
@@ -78,23 +79,17 @@ Die Gebühren richten sich nach der Weisung zu den Gebühren an der Pädagogisch
 
 Die Prorektoratsleitung Ausbildung bestimmt auf Antrag der zuständigen Abteilungsleitung die zu erfüllenden Module bzw. Kreditpunkte und legt fest, wie die Diplomnote zustande kommt.
 
-###### § 12 Vorleistungen
+###### § 12[^4] Anrechnung von Vorleistungen
 
-<sup>1</sup> Auf Tertiärstufe erworbene Vorleistungen können angerechnet werden.
-
-<sup>2</sup> Die Anrechnung von Vorleistungen kann ganz oder teilweise rückgängig gemacht werden, wenn darauf aufbauende Leistungen im Ergänzungsstudium[^4] ungenügend sind.
-
-<sup>3</sup> Im Einzelfall entscheidet die zuständige Abteilungsleitung.[^1]
+Die Anrechnung von Vorleistungen richtet sich nach der Richtlinie für die Anrechnung bereits erbrachter Studienleistungen.
 
 ###### § 13 Anforderungen, Prüfungen und Bestehensnorm
 
 <sup>1</sup> Die zu erreichenden Ziele sowie die Prüfungsanforderungen und Bewertungsgrundsätze entsprechen denjenigen des entsprechenden Regelstudiengangs.
 
-<sup>2</sup> Die Prorektoratsleitung Ausbildung entscheidet über mögliche Abweichungen für kantonale Ergänzungsstudien.[^7]
+<sup>2</sup> Die Prorektoratsleitung Ausbildung entscheidet über mögliche Abweichungen für kantonale Ergänzungsstudien.[^8]
 
-###### § 14[^1] Auflagen
-
-Sofern das Fach, für das eine zusätzliche Lehrbefähigung erworben wird, während der Ausbildung bereits unterrichtet wird, kann die Prorektoratsleitung Ausbildung auf Antrag der zuständigen Abteilungsleitung Auflagen festlegen, die den zeitlichen Ablauf des Ergänzungsstudiums regeln.
+###### § 14[^9]
 
 ###### § 15[^1] Diplomurkunde
 
@@ -111,23 +106,25 @@ Sofern das Fach, für das eine zusätzliche Lehrbefähigung erworben wird, währ
 
 <sup>4</sup> Die absolvierten Ausbildungsmodule, die Diplomnote und die Kreditpunkte werden auf einem Beiblatt zur Diplomurkunde ausgewiesen.
 
-<sup>5</sup> Die Aushändigung der Diplomurkunde setzt die Begleichung der vollständigen Studiengebühr voraus.
+<sup>5</sup> ...[^9]
 
 # C. Schlussbestimmung
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt mit Ausnahme von § 8 Abs. 2 und 4 nach der Genehmigung durch den Schulrat[^8] auf das Herbstsemester 2007 in Kraft und wird in der kantonalen Gesetzessammlung und im Internet publiziert.
+<sup>1</sup> Dieses Reglement tritt mit Ausnahme von § 8 Abs. 2 und 4 nach der Genehmigung durch den Schulrat[^10] auf das Herbstsemester 2007 in Kraft und wird in der kantonalen Gesetzessammlung und im Internet publiziert.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^11]
 
 [^1]: Fassung gemäss B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
 [^2]: OS 64, 71.
 [^3]: LS 414.10.
-[^4]: Fassung gemäss B vom 7. September 2009 (OS 64, 573). In Kraft seit 1. Oktober 2009.
-[^5]: Fassung gemäss B vom 3. Juni 2015 (OS 70, 285; ABl 2015-07-17). In Kraft seit 1. Oktober 2015.
-[^6]: LS 414.410.5.
-[^7]: Eingefügt durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
-[^8]: Vom Schulrat genehmigt am 28. Juni 2007.
-[^9]: Aufgehoben durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
-[^10]: Fassung gemäss B vom 1. Dezember 2008 (OS 64, 74). In Kraft seit 1. Januar 2009.
+[^4]: Fassung gemäss B vom 2. September 2015 (OS 70, 377; ABl 2015-09-18). In Kraft seit 1. Januar 2016.
+[^5]: Fassung gemäss B vom 7. September 2009 (OS 64, 573). In Kraft seit 1. Oktober 2009.
+[^6]: Fassung gemäss B vom 3. Juni 2015 (OS 70, 285; ABl 2015-07-17). In Kraft seit 1. Oktober 2015.
+[^7]: LS 414.410.5.
+[^8]: Eingefügt durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
+[^9]: Aufgehoben durch B vom 2. September 2015 (OS 70, 377; ABl 2015-09-18). In Kraft seit 1. Januar 2016.
+[^10]: Vom Schulrat genehmigt am 28. Juni 2007.
+[^11]: Aufgehoben durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
+[^12]: Fassung gemäss B vom 1. Dezember 2008 (OS 64, 74). In Kraft seit 1. Januar 2009.
