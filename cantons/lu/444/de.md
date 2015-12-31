@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2015-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/2601/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/2606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.02.2015)
+vom 02.07.2013 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -57,11 +57,7 @@ beschliesst:
 
 <sup>2</sup> Sie trifft alle Entscheide im Bereich der Berufsmaturität, die nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
 
-###### § 4 Koordinationsgruppe Aufnahmeprüfungen
-
-<sup>1</sup> Die Koordinationsgruppe Aufnahmeprüfungen besteht aus fünf bis zehn Mitgliedern, die von der Dienststelle Berufs- und Weiterbildung eingesetzt werden.
-
-<sup>2</sup> Sie ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahmeprüfungen in die Berufsmaturitätsangebote. Die Dienststelle Berufs- und Weiterbildung kann ihr weitere Aufgaben übertragen.
+###### § 4 \* …
 
 ###### § 5 Berufsmaturitätskonferenz
 
@@ -126,7 +122,7 @@ beschliesst:
 
 <sup>2</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
 
-<sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme gilt als Probezeit.
+<sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme in ein schulisch organisiertes Angebot gilt als Probezeit. \*
 
 <sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
 
@@ -169,9 +165,11 @@ beschliesst:
 - b. die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2 nicht übersteigt und
 - c. nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
 
-<sup>2</sup> Freifächer zählen nicht für die Promotion. Im Übrigen legt die Schulleitung im Einvernehmen mit der Dienststelle Berufs- und Weiterbildung die Promotionsfächer fest.
+<sup>2</sup> … \*
 
-<sup>3</sup> Wer ein schulisch organisiertes Angebot besucht und in einem Semester nach einer provisorischen Promotion die Bedingungen der definitiven Promotion nicht erfüllt, kann einmal ein Schuljahr wiederholen oder muss die Schule verlassen. Über den Umfang der Wiederholung entscheidet die Schulleitung.
+<sup>3</sup> Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal das Schuljahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den Umfang der Wiederholung entscheidet die Schulleitung. \*
+
+<sup>3<sup>bis</sup></sup> Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen. \*
 
 <sup>4</sup> Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
@@ -255,7 +253,12 @@ G 2013 296
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 02.07.2013 | 01.08.2013 | Erstfassung | G 2013 296 |
+| § 4 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
+| § 12 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
 | § 13a | 06.01.2015 | 01.02.2015 | eingefügt | G 2015 22 |
+| § 15 Abs. 2 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
+| § 15 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
+| § 15 Abs. 3<sup>bis</sup> | 10.11.2015 | 01.01.2016 | eingefügt | G 2015 315 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -263,6 +266,11 @@ G 2013 296
 |---|---|---|---|---|
 | 02.07.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 296 |
 | 06.01.2015 | 01.02.2015 | § 13a | eingefügt | G 2015 22 |
+| 10.11.2015 | 01.01.2016 | § 4 | aufgehoben | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 12 Abs. 3 | geändert | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 2 | aufgehoben | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 3 | geändert | G 2015 315 |
+| 10.11.2015 | 01.01.2016 | § 15 Abs. 3<sup>bis</sup> | eingefügt | G 2015 315 |
 
 [^1]: SRL Nr. 430
 [^2]: SRL Nr. 430
